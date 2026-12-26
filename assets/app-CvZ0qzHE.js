@@ -1,0 +1,1 @@
+import{r as e}from"./core-C9VaBKBY.js";var t;{let e=t||={};e.Nsis=`nsis`,e.Msi=`msi`,e.Deb=`deb`,e.Rpm=`rpm`,e.AppImage=`appimage`,e.Pacman=`pacman`,e.App=`app`}async function n(){return e(`plugin:app|version`)}export{n as getVersion};
