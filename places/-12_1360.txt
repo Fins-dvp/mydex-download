@@ -1,0 +1,707 @@
+-1.11264	136.01726	3	School	SD Angkasa Lanud Manuhua Biak	Jalan Condronegoro, Kelurahan Snerbo, Distrik Samofa, Kabupa
+-1.11856	136.07008	14	Shop	Pace Pulau	Jl.Mansinyas No.329 belakang gudang maju makmur, RT4, RW 3
+-1.12119	136.01826	46	Hotel	Negara Hotel	Jalan Jenderal A Yani
+-1.12789	136.06348	11	School	Akademi Teknik Biak	Dafuar Samofa
+-1.13010	136.01265	24	Church	GBI ROCK Inggiri	jalan sorido raya
+-1.13149	136.04207	43	Hotel	Sinar Kayu CV	Jalan Selayar 1
+-1.13444	136.07707	7	Church	GKI Betel Maryendi	Maryendi - Biak
+-1.13456	136.06427	10	Restaurant	PUTRA JAYA elektronik	Jl. Yafdas
+-1.13502	136.06340	3	Restaurant	Pasar Central Darfuar	Biak
+-1.13515	136.06290	43	Travel	Terminal Darfuar, Biak, Papua	terminal darfuar,biak,papua
+-1.13560	136.04752	48	Restaurant	Megaria Restaurant	Jalan Jenderal Sudirman
+-1.13585	136.06230	14	Bank	Bank Papua Darfuar	Jln. Poros Biak Utara km 7
+-1.13626	136.06229	30	Other places	Puskesmas Ridge	Darfuar
+-1.13654	136.06267	25	Government office	Kantor Distrik Samofa	Biak Numfor
+-1.13827	136.06071	13	Church	GKI Efrat Darfuar Church	Jln Raya Wardo - Korem
+-1.13953	136.06224	52	Other places	Kampus Akademi Teknik Biak	Biak Numfor
+-1.13972	136.06186	9	School	Akademi Teknik Biak	Dafuar Samofa
+-1.14129	136.02971	23	Church	GKI Petra Wapoga	Jl. Raya Sorido
+-1.14227	136.02756	35	Church	GKI Pengharapan Nikakam	Biak Numfor
+-1.14268	136.02974	42	Other places	PT. Wapoga Biak	Jl. Sorido KM 12 Yendidori
+-1.14476	136.03845	9	Restaurant	Kios Insrom	Jl. Raya Sorido
+-1.14484	136.03844	18	Government office	Upw	Insrom
+-1.14665	136.04271	67	Other places	Sma Negeri 3 Biak	Jl. Sorido Raya. Desa: Insrom
+-1.14747	136.04051	41	School	PAUD Warbekaf Ferat	Biak Numfor
+-1.14773	136.04114	20	Church	GKI Ferat Insrom	Jalan Raya Sorido Ds Insrom
+-1.14802	136.04121	51	Other places	Insrom	Jl.Sorido Raya
+-1.14813	136.04193	36	School	SD YPK Insrom	Biak Numfor
+-1.14956	136.05176	29	School	SD Ypk Sorido	Biak Numfor
+-1.14976	136.06966	17	Church	Gki Bukit Moria Adainasnosen	GKI Bukit Moria Adainasnosen
+-1.15018	136.05357	7	Government office	Rumah Paguyuban Satker PJN IX Biak Serui	Jl. Raya Sorido
+-1.15025	136.04482	35	Other places	Kios Wanes	Jalan Raya Sorido 3
+-1.15028	136.04228	6	School	SMP Negeri 5 BIAK	Jln.Sorido.Raya
+-1.15080	136.07632	15	Church	Pastoran Mgr.John Philip Saklil,Pr Paroki Kerahiman Ilahi BIak	Kompleks BTN Ridge
+-1.15093	136.04572	28	Church	Gereja Gpt Kristus Raja Inggiri	Biak Numfor
+-1.15095	136.04308	37	Other places	Gki Bahtera Kelepasan Inggiri - Biak Papua	Kampung Inggiri
+-1.15136	136.07542	67	Other places	Mahapani Ekspedisi	Pabrik Daur Ulang Plastik Amanah Recycle Biak, Ridge, Jl. Ma
+-1.15146	136.07841	1	School	Institut Cinta Tanah Air	Jl. Petrus Kafiar, Brambaken, Samofa, Biak Numfor Regency, P
+-1.15147	136.07840	7	School	Sekolah Tinggi Ilmu Hukum - STIH Biak-Papua	Jalan Petrus Kafiar (Belakang RSUD/PT.BIP Biak)
+-1.15176	136.09070	5	School	Smks Kesehatan Terpadu	JL. BRONCO RIDGE I BIAK
+-1.15180	136.04637	8	Church	GPDI Salem Inggupi	Jl. Raya Sorido
+-1.15187	136.04102	14	Restaurant	Batu Pica Inggiri BIAK	Biak Numfor
+-1.15267	136.07668	17	Hospital	Komp Btn Ridge Blkng Rsud Biak	Ridge Biak Papua
+-1.15273	136.09050	47	Other places	Perumahan Artamakmur Regency	Biak Numfor
+-1.15277	136.04782	5	Cafe	Kedai Yaswar	Jalan Raya Sorido Inggiri Biak Kota
+-1.15295	136.07057	27	School	SD YPK V Yafdas	Jl. Yafdas
+-1.15363	136.04930	15	Government office	Kampung Inggupi	Jln. Sorido Raya
+-1.15385	136.06766	32	Government office	Kantor Komisi Penanggulangan AIDS	jl. Yafdas Dalam, Komplx Kantor PU
+-1.15390	136.09096	62	Other places	Bienji House Beauty Clinic	Biak Numfor
+-1.15405	136.07713	2	School	Institut Cinta Tanah Air	Jl. Petrus Kafiar, Brambaken, Samofa, Biak Numfor Regency, P
+-1.15416	136.07622	55	Other places	BTN Ridge 1	Jl. Petrus Kafiar
+-1.15427	136.07791	15	School	Pascasarjana Magister Hukum STIH Biak-Papua	Jl. Petrus Kafiar Biak
+-1.15431	136.04497	3	Mosque	Masjid Baiturrahim	Jl. Raya Sorido
+-1.15431	136.07150	6	Government office	Tpu Yafdas	Yafdas.Biak Papua
+-1.15433	136.07619	14	School	SD YPPK Santo Yosep 3 BTN Ridge Biak	Perum BTN Ridge 1
+-1.15442	136.07758	14	School	SMA Katolik Yos Sudarso	Jl. Petrus Kafiar No.Rigde 1
+-1.15442	136.07933	36	School	Kampus D3 Keperawatan	Biak Numfor
+-1.15525	136.07913	25	Sport	Sanggar Senam AI2	Perumahan Dokter Spesialis, Belakang RSUD BIAK, Jl. Petrus K
+-1.15527	136.06958	68	Other places	Yafdas	Biak Numfor
+-1.15631	136.04988	9	Church	GSG GKI HIB Sorido	Biak Numfor
+-1.15634	136.07503	2	Church	GPdI Hermon	Jl. Petrus Kafiar
+-1.15641	136.07085	5	Church	Gereja Abigail KBS Yafdas	Yafdas
+-1.15651	136.06509	64	Other places	RVR Home	Yafdas
+-1.15652	136.09370	23	School	Kantor MTs DDI Babussalam	Biak Numfor
+-1.15666	136.08911	17	Government office	Asrama Yahukimo Biak	Biak Numfor
+-1.15672	136.09816	5	Church	GPDI Filadelfia	Jl. Adibai Sumberker Samofa
+-1.15679	136.06972	21	Park	Yafdas - Biak Kota	jalas yafdas
+-1.15690	136.08928	37	Church	GBI Rock Biak	Biak Numfor
+-1.15692	136.07410	21	Restaurant	Three C Caffe and Resto	Kios Putih, Belakang
+-1.15698	136.09395	59	Other places	Yayasan DDI Babussalam	JL. Tanjung Pinang
+-1.15729	136.07187	14	Hotel	Srafa Inn Hotel	Jalan Sriwijaya 21
+-1.15739	136.04645	70	Other places	Pastoran Room Katholik	JL. Profesor Muhammad Yamin
+-1.15745	136.06009	34	Other places	Wadido Sorido	Sorido Biak Papua
+-1.15759	136.07851	9	Hospital	RSUD - Ridge Biak Numfor Papua	Biak Numfor
+-1.15761	136.05115	33	Pharmacy	Biak Farma Apotik	Jalan Sriwijaya Mandouw Samofa
+-1.15770	136.07835	39	Other places	Ruang Operasi Rsud Kab Biak	Biak Numfor
+-1.15774	136.07283	17	School	Yafdas,sd Inpres Yafdas	Biak Numfor
+-1.15779	136.07477	33	Restaurant	RM Restu Bundo	Biak Numfor
+-1.15790	136.04715	32	Other places	SMP Negeri 3	Jalan Sorido Raya
+-1.15790	136.07602	3	Government office	Kantor Kelurahan Brambaken	Jl. Sriwijaya
+-1.15792	136.07678	21	Government office	Koramil 1708-01/Biak Kota	Ritz
+-1.15796	136.08330	15	Church	Gereja Sion Kamorffuar	Waupnor Sup Biak
+-1.15797	136.07928	34	Health	Igd Rsud Biak	Biak Numfor
+-1.15799	136.07782	37	Health	Ruang Bersalin Rsud Biak	Jln.sriwijaya Ridge II Biak
+-1.15800	136.07913	40	Other places	RSUD - Ruang Bedah Transit Biak	Biak Numfor
+-1.15800	136.07921	43	Other places	Kantor Pmi Biak	Biak Numfor
+-1.15818	136.07808	41	Other places	Laboratorium Rsud Biak Numfor	Jalan Sriwijaya 1
+-1.15819	136.07877	14	Clinic	Poliklinik Anak Rsud Biak	Biak Numfor
+-1.15828	136.07864	6	Hospital	Regional General Hospital Biak	Jalan Sriwijaya Ridge 1
+-1.15829	136.08110	1	School	SMP YPK Biak	jl sriwijaya ridge 2
+-1.15830	136.07877	5	Bank	Bank BRI KK RSUD Biak	RSUD Biak, Jl. Sriwijaya
+-1.15840	136.07837	12	Hospital	Rumah Sakit Umum Daerah Biak Numfor	Jl. Sriwijaya
+-1.15858	136.07953	9	Restaurant	Smas Ypk 1 Biak	Biak Numfor
+-1.15860	136.06903	8	Pharmacy	Apotek Sehat	Jl. Yafdas
+-1.15867	136.05887	37	Other places	Kampung Babrinbo Biak	Biak Numfor
+-1.15879	136.07825	10	Restaurant	Rm Bunaken	Jl. Sriwijaya
+-1.15894	136.08928	7	Church	Gereja Kristen Indonesia Klasis Biak Selatan	Jalan Jenderal A Yani
+-1.15895	136.07861	19	School	Alumni Sma Ypk 1 Biak	Jalan Sriwijaya 2
+-1.15913	136.09624	9	School	Institut Ilmu Sosial dan Ilmu Politik	Jalan Condronegoro Samofa, BIAK, Indonesia
+-1.15914	136.09363	10	Church	Narwastu	Biak Numfor
+-1.15924	136.07288	63	Other places	Sedot wc biak	Jalan Papandayan 2 15
+-1.15926	136.06505	66	Beauty and barber	Nailed It Beauty Bar by Irna	Jl. Raya Sorido
+-1.15935	136.08105	-20	Gas station	SPBU Fajar Papua	Jl. Sriwijaya
+-1.15938	136.08620	17	Government office	Asrama Yahukimo Biak	Biak Numfor
+-1.15940	136.07884	30	Other places	Gereja GKI Ebenhaezer Ridge	Jl. Sriwijaya
+-1.15959	136.08116	55	Other places	SRiwijaya ridge 2 biak	Jalan Sriwijaya 2
+-1.15961	136.07832	30	Other places	Prodi D-III Kebidanan Biak	jl. sungai Musi Ridge I
+-1.15963	136.07730	68	Other places	Segitiga Lompo Batang Ridge Biak	Biak Numfor
+-1.15966	136.06177	17	Hotel	Perumnas Sorido Biak	Biak Numfor
+-1.15967	136.08345	16	Hotel	Srafa Inn	Jl. Sriwijaya No.21
+-1.15982	136.09312	17	Government office	KPU Kabupaten Biak Numfor	Jl.Tanjung Kirana Mandouw Dalam
+-1.15984	136.08031	29	School	TKIT Permata Insani	Jl. Sungai Musi
+-1.15986	136.09285	4	Government office	KPU Biak Numfor	jl. kirana, mandouw dalam
+-1.15990	136.07863	36	Church	Kompleks Pelayaran	Unnamed Road
+-1.16009	136.05646	33	Other places	Toko Horukie Biak	Jl. Raya Sorido Biak Horukie Toko
+-1.16018	136.04756	58	Other places	Palang Merah Indonesia	JL Sriwijaya Ridge II, Komplek RSUD Biak
+-1.16018	136.08781	56	Other places	Posyandu Kinsus	Biak Numfor
+-1.16021	136.05734	53	Other places	Yennyabo Beachsorido Biak Papua	SORIDO RAYA
+-1.16032	136.06129	7	Mosque	Masjid Al-Mukminin	Jl. Raya Sorido No.68
+-1.16035	136.05124	16	Bank	PT Bank Mandiri (Persero) Tbk	Jalan Jendral Sudirman 1
+-1.16041	136.06297	7	Shop	Wapoga Mutiara Industries	Jalan Sorido Yendidori Raya Km. 12
+-1.16046	136.08481	39	Cafe	Pop Ice Shalom	Biak Numfor
+-1.16050	136.07883	52	Other places	Kompleks Perumahan DPU Ridge II	Biak Numfor
+-1.16067	136.08714	21	School	SD Inpres Mandouw	Biak Numfor
+-1.16077	136.05952	32	Restaurant	Bibit Unggul. CV	Biak Numfor
+-1.16081	136.09236	35	School	TK Aisyiyah Bustanul Athfal	Biak Numfor
+-1.16086	136.07977	33	Restaurant	Waroenk Mammie	Unnamed Road
+-1.16087	136.04753	41	Bank	Koperasi Serba Usaha Saswar	JL. Samuel, Komplek Dolog
+-1.16088	136.04758	34	Other places	SMA Yos Sudarso	Jalan Petrus Kafiar, Brambaken, Biak Kota, Biak
+-1.16089	136.04756	34	School	TK Hang Tuah	Jalan Aru I/4
+-1.16096	136.04755	39	School	TPA Nurul Hidayah	Jalan Sungai Brantas Ridge II, Mandala, Biak Kota, Biak
+-1.16098	136.06210	50	Other places	Radio Perkasa Fm Biak	Jalan Raya Sorido 18
+-1.16099	136.07573	47	Other places	Lapangan Sospol Ridge I	Brambaken Samofa
+-1.16103	136.04799	64	Other places	Irian Jaya Sehat PT	JL. Dolog
+-1.16104	136.04813	67	Other places	Pastori Jemaat Mandouw	JL. Sriwijaya Ridge, Mandala
+-1.16116	136.08334	6	Cafe	Fijea Coffee Shop	Jalan Sungai Ciliwung 2
+-1.16134	136.09444	34	Other places	Komplek Taruna jln Taruna Mandouw	Biak Numfor
+-1.16138	136.08650	49	Other places	Rental Mobil Honai	Jl. Sriwijaya
+-1.16145	136.07191	2	Government office	Kelurahan yafdas	Jl. David Randongkir
+-1.16147	136.09015	3	Church	Gereja GKI Getsemani Mandouw	Jln.Sriwijaya, Mandouw, Biak-Papua
+-1.16147	136.09177	15	School	Smp Plus Putra Permata	Biak Numfor
+-1.16149	136.06262	36	Restaurant	kedai Dapur Ayu	Jl. Sisingamangaraja
+-1.16153	136.07146	5	Church	Gereja Abigail KBS Yafdas	Yafdas
+-1.16156	136.09625	12	Shop	CV.Maju Makmur Biak_Papua	Jalan Mandouw Baru
+-1.16157	136.06386	15	Government office	Balai Latihan Kerja Biak	Balai Latihan Kerja Biak
+-1.16157	136.08865	55	Other places	Rental Mobil Mandouw	Jl. Sriwijaya
+-1.16161	136.08704	67	Other places	Menulis	Jalan Sungai Brantas 4
+-1.16163	136.04756	31	Other places	SMA Negeri 1 Biak	Jalan Yafdas 1
+-1.16172	136.06383	25	Government office	LLK UKM Biak	Jalan Sorido Raya
+-1.16172	136.08759	19	Park	Taman Adam Manggara	Desa Mandouw
+-1.16173	136.04771	34	Hotel	Instia Hotel	Jalan Wolter Monginsidi
+-1.16175	136.07655	28	School	Tk Dharma Wanita	Biak Numfor
+-1.16176	136.08295	24	Mosque	Mosque Nurul Hidayah	Jl. S Ciliwung
+-1.16179	136.08978	7	Restaurant	Warung Makan Padang Lintas Raya	rumah makan Padang, Jl. Sriwijaya No.7
+-1.16181	136.08833	52	Other places	Taman Mandow	Brambaken Samofa
+-1.16190	136.08778	2	Restaurant	Ikan Bakar Kole Kole	Mandouw Samofa
+-1.16191	136.08253	14	Hotel	Komp. SKB Ridge 2 Biak	Jl. Sungai Asahan
+-1.16192	136.07712	3	School	SD Negeri 2 Ridge	jalan ridge 1 biak
+-1.16196	136.06171	48	Other places	Gereja GKI Rindu Sion Mnubepyom	Jl. Sorido Raya Depan Perumnas Sorido
+-1.16196	136.06435	13	Government office	Uptd Kphl Biak Numfor	Jalan Raya Sorido 6
+-1.16209	136.08286	51	School	Sanggar Kegiatan Belajar Kabupaten Biak Numfor	Jalan Sungai Ciliwung, Ridge II
+-1.16212	136.07634	27	Church	GKPMI Nafiri Sion	Jl. Dempo No.12 depan mesjid An Nur dekat Kediaman Bupati
+-1.16221	136.08340	13	Government office	Skb Biak Numfor	Biak Numfor
+-1.16228	136.08102	33	School	SD Sup Byaki Fyadi	Biak Numfor
+-1.16233	136.08006	29	Other places	SMA Sup Byaki Fyadi	Jl. Bronco
+-1.16238	136.04785	63	Other places	Irian Bhakti. PD	Jalan Jenderal Ahmad Yani 16, Mandala, Biak Kota, Biak
+-1.16238	136.04787	30	Mosque	Masjid Almukninin	Ds Sorido,Sorido,Biak Kota, BIAK, Indonesia
+-1.16238	136.04927	58	Other places	Perusahaan Listrik Negara	Jalan Komodor Laut Yos Sudarso 8
+-1.16249	136.08374	12	Hotel	Asrama Kodim Biak Papua	Biak Numfor
+-1.16250	136.09070	71	Other places	Minyak Oles & Daun Bungkus Alvino	Kabupaten Biak Numfor
+-1.16256	136.07892	18	Beach	Batu Picah Biak Utara	Biak Numfor
+-1.16260	136.09050	23	School	Smks Kesehatan Terpadu	JL. BRONCO RIDGE I BIAK
+-1.16264	136.04956	9	Mosque	Masjid Darussalam	Komplek Merpati
+-1.16272	136.06517	17	School	SMPN 3 Biak Kota	Jl. Sorido Raya
+-1.16276	136.08452	17	Hotel	Pondok Indah Biak Papua	Biak Numfor
+-1.16287	136.09444	53	Other places	Komplek Perumahan Kosek Iv Blok E-2	Biak Numfor
+-1.16302	136.06609	3	School	Ruang TU SMAN 1 Biak	Jl. Raya Sorido
+-1.16303	136.06528	22	Bank	Bank BRI Unit Kampung Baru Biak	Jl. Raya Sorido
+-1.16303	136.08543	33	Government office	UPT Panti Sosial BIAK	Brambaken Samofa
+-1.16306	136.06525	6	School	Smp Negeri 3 Biak Kota	Biak Numfor
+-1.16308	136.06525	28	Shop	Istana Fotcopy	Jl. Raya Sorido
+-1.16310	136.06677	49	Other places	GMKI Cabang BIAK	Jalan. Nazareth, Yafdas
+-1.16312	136.06529	86	ATM	Bank BRI	Bank Rakyat Indonesia
+-1.16313	136.06541	4	Bank	Bank Papua	Jl. Raya Sorido
+-1.16333	136.08630	40	Other places	Panti Sosial Binanetra Biak	Jln Ridge 2
+-1.16335	136.06696	28	Mosque	Masjid Baitun Nur	Biak Numfor
+-1.16341	136.07957	14	School	Kampus Stkip Biak	Biak Numfor
+-1.16346	136.09241	28	Mosque	Masjid Ar-Raudhah KOSEK III	Biak Numfor
+-1.16354	136.06693	36	Other places	Segi Tiga Kampung Baru Biak	Biak Numfor
+-1.16356	136.07483	28	Government office	LPSE Kabupaten Biak Numfor	Jl. Gunung Lawu, Ridge I, Guest-House (Samping Kediaman Bupa
+-1.16360	136.07764	5	Sport	Lapangan Tenis Korem Biak	Jl. Papandayan
+-1.16373	136.08476	53	Other places	Yokoa Ardan	R3PW+97Q, Jl. Tj. Raya, Mandouw, Kec. Samofa, Kabupaten Biak
+-1.16376	136.08481	71	Other places	Kretek Papua Biak	Mandouw, Kec. Samofa, Kabupaten Biak Numfor, Papua
+-1.16381	136.08443	29	Place of worship	Vihara Buddha Dharma Biak	Biak Numfor
+-1.16385	136.08760	50	Other places	Perumahan	Jl. Sungai Brantas
+-1.16385	136.09291	16	Hotel	Kosekhanudnas Mandouw BIAK	KOSEKHANUDNAS MANDOUW BIAK
+-1.16405	136.07037	56	Other places	SD Inpres Samofa	Biak Numfor
+-1.16417	136.05719	40	Other places	Kelapa Gading Griya Sorido	Jl. Jendral Sudirman
+-1.16462	136.06741	16	Shop	Toko Selaras	Jl. Sujarwo Condronegoro
+-1.16463	136.06786	32	Other places	Rahmat Rijalun Computer Clinic	Jln. Condronegoro No. 4 Kampung Baru, Biak - Papua
+-1.16473	136.06752	63	Other places	CV. Syibill Arizta Penjahit Arizta	Jl. Condronegoro
+-1.16474	136.08258	48	Other places	Kompleks Perumahan DPU Ridge II	Biak Numfor
+-1.16484	136.06905	8	Beach	Yendidori Beach	Biak Numfor
+-1.16487	136.07678	15	Hotel	Asrama TKBM	Biak Numfor
+-1.16488	136.06635	14	Church	Gereja Tiberias Kampung Baru Biak	Biak Numfor
+-1.16490	136.09837	64	Other places	Qwerty Reload	Jln.Baru Perumahan Guru (Samping Perumahan Kelapa Gading) So
+-1.16495	136.09679	6	Restaurant	Toko Biak Indah	Jl. Raya Maraw
+-1.16510	136.06473	18	Church	Gereja Kristen Protestan Maluku Indonesia Tiberias Biak Kota	Biak Numfor
+-1.16525	136.05573	18	Church	Gki Yahweh Samau	Sorido
+-1.16528	136.09016	27	Government office	LPP RRI Biak	LPP RRI BIAK
+-1.16529	136.06537	37	Other places	Kampung Babrinbo Biak	Biak Numfor
+-1.16534	136.07320	56	Other places	Pemda dalam II	Jl. Pemda II
+-1.16534	136.09752	53	Other places	Tugu Tentara Kompi C	Jl. Raya Maraw
+-1.16541	136.07112	9	Church	Gereja GKI Elohim Snerbo	Snerbo, Biak
+-1.16547	136.09329	19	Church	Gki Raja Damai Korem 173 Pvb	Biak Numfor
+-1.16566	136.07349	41	Other places	PKBH BIAK Kyadiren	Jalan Condronegoro 1
+-1.16587	136.07925	14	Beach	Pantai Wari - Biak Utara	Biak Numfor
+-1.16588	136.08226	17	Government office	Kota Biak Numfor, Papua, Indonesia	Biak Numfor
+-1.16597	136.06644	28	Shop	MR.DIY	Jl. Sisingamangaraja
+-1.16608	136.09010	15	Government office	DP3AKB	Jl. Majapahit
+-1.16611	136.07094	37	Other places	SMP Yapis Biak	Jalan Condronegoro 14
+-1.16619	136.07286	16	Government office	Kantor Bawaslu Kabupaten Biak Numfor	Jl. Condronegoro
+-1.16625	136.09082	47	Other places	Korem 173 Praja Vira Braja	Biak Numfor
+-1.16626	136.08501	28	Shop	KIO JUNA	Jl. Marsudi
+-1.16626	136.08501	44	Shop	Samofa	Jl. Marsudi
+-1.16637	136.07845	24	Restaurant	Blackdawn Food & Bakery	New Blackdawn Food and Bakery, Jl.Condronegoro,Numfor,Biak
+-1.16637	136.07845	28	Health	Agen Varash Matoa Indah Biak	Toko Matoa Indah Jl. condronegoro samofa biak - papua
+-1.16642	136.08983	14	Cafe	Black Area Café	Jl. Majapahit
+-1.16643	136.07101	45	Beauty and barber	Dlard 4 Barbershop	Jalan Condronegoro
+-1.16645	136.08975	24	Sport	Cassanova Gym	Brambaken Samofa
+-1.16651	136.07924	47	Other places	Bar Twenty One	Jl. Condronegoro
+-1.16657	136.08733	8	Hospital	RSUD Biak Numfor	Biak Numfor
+-1.16662	136.06628	55	Other places	Rental mobil RESTU	samping MR. DIY, Jl. Sisingamangaraja
+-1.16667	136.09999	11	School	Akademi Pariwisata Petrus Kafiar Biak	Jl. Raya Poros Adibai-Sumberker
+-1.16667	136.09999	13	Government office	Dinas Koperasi Dan Ukm Biak	Biak Numfor
+-1.16667	136.09999	14	Church	GKI Sandik Mansren	kampung karyendi
+-1.16667	136.09999	14	School	Taman Burung dan Taman Anggrek Biak	jalan raya bosnik\n
+-1.16667	136.09999	15	Beach	Pantai Warmas	Biak TIMUR
+-1.16667	136.09999	15	Government office	Dinas Pemuda dan Olahraga Kab. Biak Numfor	Biak Numfor
+-1.16667	136.09999	15	Hospital	Rsud Biak Ruang Perawatan Bedah Wanita	Jl.sri Wijaya
+-1.16667	136.09999	17	Beach	Pantai Wari, Biak Utara, Papua, Indonesia	Biak Numfor
+-1.16667	136.09999	17	School	SMPN 3 Biak Kota	Jl. Sorido Raya
+-1.16667	136.09999	17	Sport	Sanggar Senam, Dansa & Yoga Karmul	Karang Mulia
+-1.16667	136.09999	18	Government office	Asrama Yahukimo Biak	Biak Numfor
+-1.16667	136.09999	19	Hotel	Kota biak	Biak Numfor
+-1.16667	136.09999	20	Cafe	Kopi Garda Mas Biak	Biak Numfor
+-1.16667	136.09999	22	Government office	Kantor Distrik Yawosi	Kampung Indawi
+-1.16667	136.09999	23	Restaurant	Es Campur Jl. Pramuka, Biak	Jalan Pramuka
+-1.16667	136.09999	27	Cafe	Putri Arwo RM & Cafe	Jl. Pramuka
+-1.16667	136.09999	27	School	Smk Ypk1 Biak Papua	Teuku Umar
+-1.16667	136.09999	28	Health	Agen Varash Papua	Jalan Sisingamangaraja 2
+-1.16667	136.09999	29	Cafe	Limoenn.id	Jl Sisingamangaraja ( Depan Lapangan Cendrawasih )
+-1.16667	136.09999	35	Other places	Ambrozia City	Biak Numfor
+-1.16667	136.09999	37	Other places	Bandar Udara Internasional Frans Kaisiepo	Jl.moh Yamin
+-1.16667	136.09999	38	Health	Ruang Bersalin Rsud Biak	Jln.sriwijaya Ridge II Biak
+-1.16667	136.09999	4	Hotel	Hotel Asana Biak	Jln MOH.YA NO
+-1.16667	136.09999	42	Other places	Dermaga Pelabuhan Biak	Biak Numfor
+-1.16667	136.09999	42	Other places	Dermaga Pertamina Biak	Wapnour
+-1.16667	136.09999	42	Other places	Panti Sosial Binanetra Biak	Jln Ridge 2
+-1.16667	136.09999	42	Other places	Stasiun Psdkp Biak	Biak
+-1.16667	136.09999	43	Other places	DJOIS Salon	Jln. aru AL & Jln. Ds.Yan Mamoribo
+-1.16667	136.09999	43	Other places	Pelabuhan Kota Biak	Biak Numfor
+-1.16667	136.09999	48	Other places	EO Yaswar Byak	Jl. Sorido raya Biak Papua
+-1.16667	136.09999	48	Other places	SMA N 7 Supiori Barat	Kamp. Amyas Distrik Supiori Barat
+-1.16667	136.09999	51	Other places	Insrom	Jl.Sorido Raya
+-1.16667	136.09999	51	Other places	SMA N 7 Supiori Barat	Kamp. Amyas Distrik Supiori Barat
+-1.16667	136.09999	53	Other places	K-link Solusi Anda	Jl.Sorido Raya Kampung Inggiri
+-1.16667	136.09999	54	Travel	Biak padaido divers	desa mokmer
+-1.16667	136.09999	58	Travel	Biak Tours	Jln. Sriwijaya Biak
+-1.16667	136.09999	7	School	Sekolah Tinggi Ilmu Hukum - STIH Biak-Papua	Jalan Petrus Kafiar (Belakang RSUD/PT.BIP Biak)
+-1.16672	136.07936	0	Gas station	Agen Distributor Mesin Pom Mini Biak	Jl. Condronegoro No.4
+-1.16674	136.09515	41	Other places	BTN Korem	Kompleks BTN Korem Permai Blok F2/11
+-1.16676	136.08942	6	Government office	Kantor Bpkad Kab. Biak Numfor	Biak Numfor
+-1.16679	136.06847	60	Other places	Pompa Air Snerbo	Jl. Condronegoro
+-1.16689	136.09048	21	Mosque	Masjid Miftakhul Jannah	Jalan Tumpang 1 No.105
+-1.16692	136.06252	65	Other places	Mandala Biq Travel	Unnamed Road
+-1.16692	136.09421	13	Beach	Pantai Tanjung Barari	Biak Numfor
+-1.16693	136.08859	1	Restaurant	BBC	Bbc.cafe&Resto, Jl. Pd. Indah
+-1.16711	136.08328	27	Mosque	Masjid Albaytu	Biak Numfor
+-1.16714	136.08623	71	Other places	Sadewa Online Shop	Biak Numfor
+-1.16721	136.08269	26	Church	Balai Kerajaan Saksi-Saksi Yehuwa Biak	Biak Numfor
+-1.16738	136.08112	4	Minimarket	Toko Matoa	Jl. Bronco
+-1.16741	136.07780	51	Other places	Koops AU III	Biak Numfor
+-1.16743	136.06528	8	Church	Gereja Bahtera Nuh	BABRINBO
+-1.16753	136.09093	22	School	SD Kartika Jaya VI-2	Biak Numfor
+-1.16762	136.08304	3	Cafe	Kedai Kopi Pace Papua	Biak Numfor
+-1.16775	136.07767	42	Other places	Markas Komando Operasi TNI-AU III	Jl. Condronegoro
+-1.16775	136.08200	33	Other places	Apotek FARMA CARE Samofa	jl. condronegoro No.6(samping cafe black dawn)
+-1.16778	136.09085	63	Other places	TK Kartika VI-15	Jl Majapahit
+-1.16787	136.08182	15	Shop	Pace Pulau	Jl.Mansinyas No.329 belakang gudang maju makmur, RT4, RW 3
+-1.16792	136.06610	39	Other places	Rental Motor Mika	Jalan Sisingamangaraja
+-1.16795	136.08731	33	Shop	Nata Shop Biak	Biak Numfor
+-1.16813	136.08537	3	Mosque	Masjid Al Ikhlas	Jl. Wandamen
+-1.16832	136.08585	21	School	TK YPK Immanuel Agung Samofa	Jl. Wandamen
+-1.16839	136.08272	46	Other places	Perum Satrad 242	Jl. Condronegoro
+-1.16839	136.09705	26	Restaurant	Restoran Laura	Jl. Angkasa
+-1.16841	136.09702	16	Restaurant	Warkop Laura	Jl. Angkasa
+-1.16843	136.08685	15	Church	Gereja Advent Jemaat Samofa	samofa
+-1.16845	136.08850	41	Other places	Markas Komando Brimob Kompi-1 Batalyon-C Pelopor Biak	Jln.Majapahit samofa Biak
+-1.16845	136.09865	8	Hospital	Puskesmas Sumberker	Jalan Raya Sumberker
+-1.16846	136.08430	4	School	IISIP Yapis Biak	Jl. Condronegoro
+-1.16847	136.08705	17	Church	Gmahk Jemaat Samofa Biak	Biak Numfor
+-1.16856	136.08713	17	Restaurant	Restoran New 99 Samofa Biak	Samofa
+-1.16863	136.08406	7	School	SD Yapis 2	Jl. Condronegoro
+-1.16865	136.08928	21	Government office	Mako Brimob Biak	Jl. Majapahit No.1
+-1.16870	136.08504	3	School	SMAS YAPIS	Jl. Condronegoro 14-14 Biak Papua 98117, Jl. Condronegoro
+-1.16872	136.08818	15	Hotel	Asrama Brimob Samofa	Jl. Etna
+-1.16876	136.09700	58	Beauty and barber	Djois Wedding Organizer	Jl. Ds Yan Mamoribo Angkasa-Samofa pas depan SD inpres Angka
+-1.16905	136.09674	4	School	SDN Inpres Angkasa	Samofa, Kabupaten Biak Numfor, Papua
+-1.16929	136.08553	18	Church	Gereja GKI Imanuel Agung Samofa	Jl. Condronegoro
+-1.16944	136.08936	2	Government office	BAPPEDA Kabupaten Biak Numfor	Jl. Majapahit
+-1.16954	136.08847	37	Minimarket	Toko Artha Graha	Biak Numfor
+-1.16991	136.09569	26	Mosque	Masjid Syuhada	Biak Numfor
+-1.17007	136.09015	51	Other places	Gedung Wanita Biak	Biak
+-1.17008	136.06940	3	Shop	Blackdawn Spesial Sapi	Jalan Condronegoro, Samofa Biak. (Sebelah bakso salatiga)
+-1.17008	136.09692	37	Church	GKI Kristus Raja Angkasa	Jl. Angkasa
+-1.17010	136.09392	33	Other places	Tk Angkasa, LANUD Manuhua Biak	Jl. Hercules L.3 No. 13 Lanud Manuhua
+-1.17010	136.09392	47	Other places	Amires	Raya bosnik kel.karang mulia,kec.samofa,Biak
+-1.17017	136.08841	42	Other places	Dpd Pks Biak	Jl. Etna No. 6 Samofa
+-1.17029	136.08951	11	Government office	Dinas Kependudukan dan Catatan Sipil	Jl. Ahmad Yani No.746
+-1.17032	136.09129	42	Other places	Dinas Lingkungan Hidup Kabupaten Biak Numfor	Jl. Majapahit No.1
+-1.17033	136.09064	3	Government office	Inspektorat Kabupaten Biak Numfor	Jln. Majapahit
+-1.17035	136.05217	18	Church	Gki Yahweh Samau	Sorido
+-1.17038	136.09622	38	Beauty and barber	Echa Salon	Biak Numfor
+-1.17052	136.08957	17	Bank	Bank BRI UNIT Samofa	Jl. Majapahit
+-1.17053	136.08763	35	Cafe	Angkringan Pak Pras	Biak Numfor
+-1.17055	136.08749	39	Restaurant	Angkringan ADK	Jl. Condronegoro
+-1.17065	136.09088	20	Restaurant	Mie Ayam & Bakso	Wamena Kota Wamena
+-1.17068	136.09038	3	Government office	Kantor Bupati Biak Numfor	Jalan Majapahit 1
+-1.17086	136.05275	7	Beach	BMJ - Biak	B.M.J Pelabuhan
+-1.17092	136.06737	61	Other places	Pijat Refleksi Kang Heri	Jl. Sisingamangaraja
+-1.17100	136.06731	30	Other places	ALASKA Laundry	Jl. Sisingamangaraja
+-1.17106	136.09106	56	Other places	PT. WAR Besrendi	Biak Numfor
+-1.17113	136.06750	5	Restaurant	Rumah Makan Dapoer Clara	Jl. Sisingamangaraja No.12
+-1.17118	136.08806	57	Beauty and barber	Kireina Beauty House	Jln Condronegoro Samofa
+-1.17119	136.06767	29	Cafe	Kedai D'celebes	Jl. Sisingamangaraja
+-1.17122	136.09174	15	Government office	Kantor Pertanahan Kabupaten Biak Numfor	Jl. Angkasa Trikora No 01
+-1.17134	136.08904	37	Other places	Lembaga Pemasyarakatan Klas IIB Biak	Jl. Condronegoro
+-1.17141	136.08873	8	Restaurant	Nasi goreng depan Lapas	Jl. Condronegoro
+-1.17144	136.08829	37	Restaurant	Nasi Goreng Solo	Jl. Condronegoro
+-1.17146	136.06807	16	Cafe	Cafe Ksep	Jalan Sisingamangaraja
+-1.17148	136.06790	38	Cafe	Bolen Biak	Ruko Paskhas, Jl. Sisingamangaraja
+-1.17150	136.08893	51	Car and motorbike	Pencucian Mobil dan Motor Banyumas	Jl. Condronegoro
+-1.17151	136.09116	28	Other places	Pengadilan Negeri Biak	Jl. Majapahit No.1
+-1.17151	136.09120	24	Government office	Humas Pro_Biak	Jalan Majapahit 1
+-1.17159	136.05069	10	Sport	Dermaga Ex Pt. Baik Mina Jaya - bmj	Kampung Samau Sorido
+-1.17161	136.08913	45	Shop	AFe12 Reload	Jl. Condronegoro
+-1.17197	136.08929	16	Government office	Kantor Kelurahan Samofa	Jl. Condronegoro
+-1.17200	136.08984	33	Beauty and barber	Dlard 4 Barbershop	Jl. Condronegoro
+-1.17208	136.09161	4	Government office	Kantor Kementerian Agama Kabupaten Biak Numfor	Karang Mulia Samofa
+-1.17233	136.09161	38	Other places	Kemenag Biak Numfor	Jl. Majapahit
+-1.17234	136.09064	58	Other places	Aula BPS Biak Numfor	Biak Numfor
+-1.17237	136.09102	3	Government office	DPMK Biak Numfor	Jl. Angkasa
+-1.17239	136.09013	72	Other places	SPX Express Samofa Hub	Jl. Majapahit
+-1.17247	136.09006	14	Government office	Kesbangpol BIAK	Jalan Majapahit 1
+-1.17248	136.09058	14	Government office	Badan Pusat Statistik Kabupaten Biak Numfor	Biak Numfor
+-1.17256	136.09009	25	Restaurant	Restoran New 99 Samofa Biak	Biak Numfor
+-1.17264	136.08994	43	Shop	Rezeki biak	Jalan Majapahit 2
+-1.17277	136.08426	14	Beach	Pantai Parai Biak	Biak Numfor
+-1.17289	136.05301	18	Beach	Pantai Adoki	
+-1.17306	136.09192	55	Travel	PT Ekowisata Papua Tour and Travel	Biak Numfor
+-1.17318	136.09023	7	Cafe	Sarabba Jalur 2 Baru	Jl. Majapahit No.748
+-1.17326	136.09494	4	Cafe	Pondok Kopi Honai	Jl. Angkasa
+-1.17346	136.09122	12	Government office	Dinas Koperasi Dan Ukm Biak	Biak Numfor
+-1.17348	136.09018	16	Restaurant	RM.Minang Jalur Dua	Jl. Majapahit
+-1.17356	136.05258	1	Hotel	Nirmala Biak Beach Hotel	Jalan Sorido No.26
+-1.17358	136.09032	7	Restaurant	Warung Mbok Yem	Jl. Majapahit
+-1.17362	136.09094	29	Restaurant	Resto Jakarta Daerah Biak	Biak Numfor
+-1.17363	136.09030	20	Restaurant	OK Bento Biak	Jalan Majapahit 748
+-1.17365	136.08217	30	Church	Gereja Masehi Advent	Perumnas Sumberker
+-1.17401	136.09351	25	Church	Gbgp Filadelfia Biak	Biak Numfor
+-1.17408	136.07170	25	Restaurant	R.M angkasa biak	Jln sisingamangaraja
+-1.17414	136.09184	42	Other places	Kantor Kejaksaan Biak	Biak Numfor
+-1.17415	136.07414	11	Government office	Saramom Biak - Papua	Biak Numfor
+-1.17422	136.07141	32	Other places	Rental Nusantara	Jl. Sisingamangaraja
+-1.17442	136.09044	2	Hotel	Asana Hotel _Biak	Jl. Prof Muh Yamin SH
+-1.17458	136.07129	45	Other places	Rental Mobil ARU	Biak Numfor
+-1.17463	136.07239	35	Restaurant	warung makan pangkep	Jl. Sisingamangaraja
+-1.17465	136.09103	4	Government office	KPPN Biak	Jl. Majapahit
+-1.17476	136.07262	13	Restaurant	RM. Padang Sari Kapau	Biak Numfor
+-1.17477	136.07265	21	Restaurant	Warung Makan Sari Kapau Nusantara	Jl Sisingamangaraja
+-1.17483	136.07277	40	Shop	Adi busana	Biak Numfor
+-1.17486	136.09306	26	Other places	SMP Negeri 2 Biak Kota	Jalan Majapahit Kelurahan Karang Mulia Kecamatan Samofa
+-1.17492	136.09091	5	Government office	BV Vietnam	Jln. Majapahit, Biak Numfor
+-1.17494	136.09958	11	Beach	Dwar	Dwar, Biak Utara
+-1.17497	136.07385	12	Beach	Pantai Anggopi / Kali Imbansus	Biak Timur, Kampung Anggopi
+-1.17498	136.07300	46	Restaurant	Bakso Kikil Sapi Pak Anton	Jl. Sisingamangaraja
+-1.17501	136.07338	40	Shop	Toko Star	Jalan Bosnik Raya
+-1.17507	136.07570	12	Mosque	Aqidatul Muttaqin Mosque	Jln. Sisingamangaraja, Kompleks LANUD Manuhua
+-1.17533	136.07385	26	Restaurant	Coto Makassar Bantimurung	Biak Numfor
+-1.17568	136.07492	53	Car and motorbike	Dicky Kabayan Motor Papua	Jl. Sisingaangaraja depan dishub biak numfor
+-1.17572	136.09189	66	Other places	Manggaprouw	Biak Numfor
+-1.17579	136.07503	34	Restaurant	RM. Sanjaya Resto	Jalan Sisingamangaraja Samofa
+-1.17581	136.07570	13	Cafe	Kopi Daeng Biak	jl.sisingamanga raja
+-1.17587	136.07404	26	Government office	Dishub Kab. Biak Numfor	Jl. SISINGAMANGARAJA
+-1.17594	136.09325	15	Church	Gereja Kemah Injil Indonesia Jemaat Petra	Jl. SMP N 2 Dalam Kel. Karang Mulia Distrik Samofa Kab. Biak
+-1.17601	136.09113	43	Shop	Toko Rezeki senang hati biak	Jl. Majapahit No.8
+-1.17616	136.08965	36	Church	Gereja Kristen Indonesia Immanuel Mokmer	Jalan Paray Pantai
+-1.17634	136.09557	40	Other places	PLTD Karang Mulia	Jl. Bosnik Raya Biak
+-1.17638	136.07590	4	Hotel	Hotel Sinar Kayu	Jl. Bosnik Raya
+-1.17651	136.09734	41	Other places	Komp.Ngudikaryo Mandiri Dalam	Biak Numfor
+-1.17651	136.09807	11	Mosque	Masjid Al Husna	Jl. Bosnik Raya Komplek Ngudikaryo Karang Mulia Biak Papua
+-1.17667	136.07661	41	Travel	Jl. Sisingamangaraja Biak D	Biak Numfor
+-1.17670	136.08199	37	Other places	Biak (kabupatenhuvudort i Indonesien)	Biak Numfor
+-1.17671	136.07767	30	Other places	Rental Mobil Biak Persada	Jl. Sisingamangaraja
+-1.17684	136.07024	37	Other places	DJOIS Salon & WO	Jl. Aru 4, Waupnor
+-1.17709	136.09477	32	Other places	Yayasan Rumsram	JL Raya Bosnik depan PLTD II Karang mulia Samofa
+-1.17714	136.09567	14	Government office	Kantor Lurah Karang Mulia	Biak Numfor
+-1.17725	136.08864	20	Sport	Lapangan Putra Angkasa Lanud Manuhua	Jalan Sisingamangaraja
+-1.17727	136.09207	65	Other places	Indonesia Local Managed Marine Area	Jl. Raya Bosnik No.1
+-1.17737	136.08815	25	Government office	Dishub BIAK Numfor	jalan sisingamangaraja
+-1.17743	136.06837	21	School	SD Inpres Aru	Biak Numfor
+-1.17745	136.07904	22	Restaurant	RM sukacita	Biak City
+-1.17746	136.06093	6	Hospital	RSAL Dr. R Gandhi A.T Biak	Waupnor Biak Kota
+-1.17747	136.06093	19	Hospital	Rumah Sakit KitaLoka	JL Jenderal Sudirman, Komplek Lanal, Waupnor, Biak Kota
+-1.17752	136.05615	29	Beach	Pantai Water Basis	Biak Numfor
+-1.17758	136.09181	6	Restaurant	Phinisi Cafe & Resto Biak	Near TOKO MANDIRI BARU, Jl. Raya Bosnik
+-1.17759	136.09540	28	Restaurant	Sate Kambing Mandiri	Karang Mulia Samofa
+-1.17765	136.05603	27	Sport	Dermaga Water Basis AL Biak	Biak Numfor
+-1.17766	136.09259	17	Beach	Pantai Tanjung Barari	Biak Numfor
+-1.17768	136.08900	11	Car and motorbike	Hasjrat Abadi Toyota	Jl. Sisingamangaraja No.9
+-1.17771	136.08977	-21	Gas station	Pertamina Gas Station	Jl. Sisingamangaraja
+-1.17781	136.09248	35	Cafe	Chique Cafe Biak	Ruko Mandiri, Jl. Raya Bosnik
+-1.17783	136.07526	18	Hotel	Objek Wisata Kuburan Tua Padwa Pante	Distrik Yendidori Biak
+-1.17783	136.08893	20	Shop	PT Hasjrat Yamaha Marine Biak	Jl. Sisingamangaraja No.9
+-1.17802	136.09293	42	Car and motorbike	Bengkel Mandiri Motor	Jl. Raya Bosnik
+-1.17809	136.09157	4	School	SD Inpres Mandala	Jl. Raya Dolog
+-1.17812	136.08826	24	Attraction	Dewan Adat Byak	Biak Numfor
+-1.17816	136.09392	4	Cafe	Kopi Aten Byak	Jl. Raya Bosnik
+-1.17817	136.08347	3	Hospital	Rumah Sakit Auri Biak	Auri BIAK
+-1.17819	136.08328	25	Hospital	Klinik Pratama Manuhua	Jl. Sisingamangaraja
+-1.17824	136.08678	26	Cafe	Limoenn.id	Jl Sisingamangaraja ( Depan Lapangan Cendrawasih )
+-1.17825	136.08322	5	Hospital	RS TNI AU Lanud Manuhua	Jl. Sisingamangaraja
+-1.17828	136.08794	21	Attraction	Museum Cenderawasih	Jl. Jend. Ahmad Yani
+-1.17829	136.09419	5	Minimarket	Ivy San Supermarket	Karang Mulia Samofa
+-1.17843	136.07623	17	Beach	Tanjung Karang Mnubei Yobdi, Biak Utara	Biak Numfor
+-1.17848	136.07983	51	Other places	Gereja Kristen Injili Maranatha	Burokub Biak Kota
+-1.17853	136.07968	18	Church	GKI Maranatha Biak	Biak Numfor
+-1.17856	136.08189	37	Restaurant	Lalapan Satria Perasa	Jl. Sisingamangaraja
+-1.17858	136.08208	11	Cafe	Warkop Merdeka	Jl. Sisingamangaraja
+-1.17863	136.08205	44	Other places	Rian Laundry	Jalan Yos Sudarso
+-1.17863	136.08281	25	Restaurant	R.M angkasa biak	Jln sisingamangaraja
+-1.17863	136.08281	40	Other places	Gereja Maranatha Biak	Jl.Sisingamangaraja
+-1.17866	136.09508	59	Car and motorbike	Cucian Racing	Jalan Bosnik Raya Mandiri
+-1.17868	136.08165	10	Minimarket	T-Are 28	Opsi depan POM AD, Biak
+-1.17869	136.08235	33	Shop	cv. putri collection	Jl. Sisingamangaraja
+-1.17874	136.08441	17	Shop	Kembang Lia Biak Papua	Jalan Sisingamangaraja 24
+-1.17875	136.08182	39	Restaurant	Warung Makan Dua Sahabat	Biak Numfor
+-1.17880	136.07231	48	Other places	Marina	Jl. Jkt No.27
+-1.17882	136.07237	7	Cafe	Balissa Coffee	Jl. Jkt No.27
+-1.17889	136.08575	49	Other places	Kejaksaan Negeri Biak Numfor	Jl. Sisingamangaraja
+-1.17893	136.09891	21	Government office	KPU Biak Numfor	Biak Numfor
+-1.17898	136.07851	72	Other places	Electro Depot Deal	Jalan Salak 1825
+-1.17904	136.07286	6	Church	Gereja GKI Bethesda KBS Saramom	Saramom
+-1.17904	136.07671	14	Restaurant	Pasar impres	Biak pasar inpres
+-1.17905	136.09149	29	Mosque	Masjid Al Huda Dolog Biak	Jl. Raya Dolog
+-1.17910	136.07643	31	Other places	Smk Ypk 2 Biak	Dr.SAM RATULANGI
+-1.17923	136.07387	16	Government office	Saramom Biak - Papua	Biak Numfor
+-1.17936	136.08423	19	Church	Gereja Kalvari Pentakosta Missi	Jl.selat Sunda
+-1.17936	136.09586	29	Shop	Pancing Shop Hamonangan	Jalan Suci 43
+-1.17937	136.08260	24	School	TK Ade Irma Suryani Nasution	Jl. Imam Bonjol
+-1.17950	136.08382	50	Other places	Info Mediator Bfi Biak Numfor	Jalan Selat Sunda 17
+-1.17956	136.08485	14	Restaurant	Es Campur Jl. Pramuka, Biak	Jl. Pramuka
+-1.17959	136.08398	39	Other places	BFI Finance Indonesia PT	Jalan Selat Sunda 17
+-1.17960	136.09816	34	Mosque	Masjid Al-Ijtihad	Biak Numfor
+-1.17965	136.08102	1	School	SMP Negeri 1 Biak Kota	Jl. Selat Karimata No.3
+-1.17967	136.07158	41	Other places	Mantri Saleh Kompleks Tni Al Biak	Kompleks TNI AL
+-1.17969	136.08434	15	Shop	Ummu Baby and Kids Biak	JL. SELAT SUNDA NO. 7B RUKO BARU, DEPAN SD IMPRES FANDOY, BI
+-1.17970	136.08340	5	Hospital	Klinik Tefila	Jl. Selat Sunda
+-1.17978	136.08372	58	Other places	SD Inpres Fandoi	Jl. Selat Sunda No.08
+-1.17982	136.07753	22	School	SD YPK 1 Biak	Biak Numfor
+-1.17983	136.08434	3	School	Sekolah Sd Negeri 1 Biak Kota	Jalan Selat Sunda 10
+-1.17986	136.08246	4	Cafe	Koffie Kitong Papua	Jalan Imam Bonjol 56
+-1.17986	136.09491	58	Other places	Reza-reza Pet Shopee	Jalan Suci 21
+-1.17987	136.07487	8	Beach	Yendidori Beach	Biak Numfor
+-1.17989	136.08247	0	Restaurant	KFC Hadi Biak	Hadi Biak, Jl. Imam Bonjol No.56
+-1.17993	136.08246	5	Restaurant	Hadi Supermarket & Department Store	Jl. Imam Bonjol No.56
+-1.17993	136.08255	30	Beauty and barber	Yopie Salon	Jl. Imam Bonjol
+-1.17994	136.07483	28	Restaurant	Toko Usta	Jl. Selayar No.78
+-1.17997	136.08693	28	Other places	Cendrawasih Stadium	Jl. Sisingamangaraja
+-1.18000	136.08218	14	Restaurant	Swiss-Café™	Jl. Raya Imam Bonjol No.46 Fandoi Biak, Papua
+-1.18000	136.08246	35	Hotel	hotel maju	Jl. Imam Bonjol No.56
+-1.18008	136.07555	1	Restaurant	Supernova	Jl. Airlangga
+-1.18008	136.09488	6	Church	Siloam Biak	Jl. Suci No.3, RT.01/RW.07
+-1.18009	136.07088	41	Other places	Laha Bandara Pattimura Ambon	Biak Numfor
+-1.18009	136.07355	59	Other places	Lapangan Sepak Bola Betesda	Biak Numfor
+-1.18011	136.08224	2	Hotel	Swiss-Belhotel Cendrawasih	Jl. Imam Bonjol No.46
+-1.18012	136.07111	42	Other places	Kompleks Tni Al Biak	Biak Numfor
+-1.18012	136.08244	28	Cafe	Hadi Cafe	Jl. Imam Bonjol No.56
+-1.18013	136.07660	30	Restaurant	Aru Bakery Biak	Jl. Sam Ratulangi No.290
+-1.18015	136.09502	24	Church	GBGP Pelayanan Rumah Doa Segala Bangsa	Dolog Jalan Suci
+-1.18016	136.07559	14	Cafe	SuperNova Cafe dan Family Karaoke	Jl.Teuku Umar
+-1.18021	136.09016	1	Hotel	Hotel Of Hasel	Jl. Esau No.37 Mandala Pulau Biak
+-1.18022	136.07808	23	Beach	Urfu Pantai	Biak Numfor
+-1.18022	136.09180	42	Beauty and barber	Rezza salon bridal & decoration	Jalan Raya Dolog 133
+-1.18024	136.08287	34	Other places	Agency BFI Biak Numfor	Jalan Selat Sunda 17
+-1.18031	136.07980	32	Cafe	Bungkoez	Jl. Pangeran Diponegoro
+-1.18034	136.07419	4	School	SD INPRES Saramom	Saramom, Papua, Indonesia
+-1.18035	136.08173	72	Other places	Pelita Kasih	Jl. Imam Bonjol No.43
+-1.18037	136.07713	25	Pharmacy	Apotek Betesda Farma	Jalan Teuku Umar 2
+-1.18042	136.08475	8	Church	GKIP Jemaat Sion Biak Papua	Jl. Pramuka No.35
+-1.18043	136.08221	52	Other places	Bakso Lapangan Tembak Biak	Lapangan Terbang Boruku Auri Samofa
+-1.18049	136.07535	35	Beauty and barber	Shania Skin Clinic	Ruko Pasar Inpres
+-1.18049	136.08199	9	Sport	Catalina Dive Center Biak	Jl. Selat Bali
+-1.18049	136.08421	14	School	Smp Negeri 4 Yendidori	Biak Numfor
+-1.18050	136.08984	14	Cafe	@Hasel 2 discotik & caffe	Biak Numfor
+-1.18051	136.07774	34	Other places	Fresa	Jl. Sam Ratulangi No.290
+-1.18052	136.09402	21	Church	Gereja Pekabaran Injil Jalan Suci Lokal Biak	Jl. Raya Dolog No.31
+-1.18054	136.06465	31	Church	GKI Bahtera Injil Sorido Angkatan Laut	Biak Numfor
+-1.18057	136.09317	14	Travel	Kantor Asdp Biak	Jln Suci Dolok
+-1.18062	136.07533	58	Other places	Kijeq Pulsa	Jalan Airlangga 8
+-1.18063	136.07520	15	Shop	Pasar Inpres Biak	Biak Numfor
+-1.18063	136.09453	58	Other places	Mes Merpati	Gang Komplex Merpati - Mes Merpati
+-1.18066	136.08621	45	School	Aurora Kursus Mengemudi Mobil	Jl. Raya Dolog
+-1.18067	136.07866	22	School	SD Negeri Inpres Burokub	Biak Numfor
+-1.18068	136.08563	22	Government office	Kantor Camat Biak Kota	Jl. Paramuka
+-1.18069	136.07712	39	Other places	penas	Jalan Mawar, RT.001/RW.001
+-1.18071	136.07478	10	Travel	Terminal Pasar Inpres	Jl. Erlangga No.6
+-1.18073	136.08215	5	Cafe	Kedai Kongkow	Jl. Imam Bonjol No.35
+-1.18081	136.08223	3	Hotel	Hotel Manna	Jl. Imam Bonjol
+-1.18086	136.07648	42	Other places	Robuki Village	ROBUKI
+-1.18090	136.08989	36	Pharmacy	Apotik Hasel	Jl. Raya Dolog
+-1.18090	136.09351	34	Cafe	Cafe Lidya	Jl. Raya Dolog No.31
+-1.18091	136.08215	27	Shop	Venus Elektronik	Jalan Sisingamangaraja Samofa
+-1.18092	136.08943	1	Shop	AtaraJasa	Jl. Raya Dolog
+-1.18098	136.08229	17	Bank	Bank Danamon Biak Imam Bonjol	Jl. Imam Bonjol
+-1.18098	136.09377	63	Other places	CV. Romos	Biak Numfor
+-1.18099	136.09001	33	Other places	Sekretariat RAPI Wilayah 09 Biak Numfor	Jl. Raya Dolog
+-1.18100	136.07529	20	Bank	Bank BRI UNIT Biak Kota	Jl. Erlangga
+-1.18101	136.08241	23	Shop	Galilea komputer biak	Biak, Jl. Imam Bonjol No.44
+-1.18105	136.08467	5	Mosque	Masjid Al-Bilal	Kompleks Patina Kelurahan
+-1.18107	136.08061	15	Church	Gereja SILOAM Aspol Biak	asrama polisi
+-1.18110	136.07529	41	Other places	Dr. Sainur Biak Papua	Biak Numfor
+-1.18112	136.08243	1	Hotel	Hotel Basana Inn	Jl. Imam Bonjol
+-1.18112	136.08995	16	Beach	Anggaduber Beach, Oridek	Distrik Oridek
+-1.18114	136.08849	38	Beauty and barber	Salon Reza	Jalan Raya Dolog 14b
+-1.18114	136.08942	8	Church	GBI ELIM	Jl. Raya Dolog
+-1.18116	136.07529	36	Bank	PT BPR Irian Sentosa Cabang Biak	Jl. Erlangga No.39
+-1.18117	136.08749	30	Shop	Harisma Cell	Mandala Biak Kota
+-1.18120	136.08528	22	Church	Gereja Kemah Injil Indonesia	Jalan Pramuka
+-1.18129	136.08038	30	Other places	Polres Biak Numfor	Biak Numfor
+-1.18134	136.08012	24	School	Tk Bhayangkari	Biak Numfor
+-1.18135	136.07951	51	Sport	Trigana Air Service PT	Jalan Prof M Yamin Bandara Frans Kaisepo
+-1.18142	136.08260	11	Beach	Dwar	Dwar, Biak Utara
+-1.18145	136.08408	27	Church	Maranatha Church	Jl.Sisingamangaraja No. 337
+-1.18147	136.06694	4	Mosque	Masjid Al-Falah	Komplek Lanal
+-1.18150	136.08237	16	Minimarket	Jalan Imam Bonjol Biak Kota	Jln Imam Bonjol
+-1.18164	136.08292	15	Church	GKI Rehobot Fandoy	Jl. Silas Papare
+-1.18165	136.08049	10	Mosque	Masjid Al Hafidz Asrama Polres Biak Numfor	Jln. Selat Bangka, Kompleks Asrama Polisi
+-1.18165	136.08089	13	Hotel	Aspol Biak	Biak Numfor
+-1.18169	136.08217	20	Restaurant	Apotek Sinar	Jalan Imam Bonjol 25
+-1.18170	136.07750	31	Other places	SMKS YPK 1 Biak	Jln. Teuku Umar
+-1.18178	136.08009	40	Other places	Aspol. Polres Biak	Jln Diponeggoro
+-1.18178	136.08514	69	Car and motorbike	Sinar Maros	jln.pramuka
+-1.18181	136.08234	14	Restaurant	RESTAURANT 99	Imam Bonjol Street
+-1.18181	136.09279	59	Other places	Jln. Samuel	Jl. Raya Dolog
+-1.18182	136.08232	60	Beauty and barber	Merlina Salon Spa dan Refleksi	Jl. Imam Bonjol No.32
+-1.18183	136.08243	33	Shop	Fantasy Mobile Biak	Jalan Imam Bonjol 29
+-1.18195	136.08495	68	Other places	Jezen	Jalan Pramuka 5
+-1.18201	136.07921	14	Church	GKI MARANATHA BIAK	Jl. Sisingamangaraja
+-1.18208	136.08519	23	Pharmacy	Apotek Bintang Terang	Jalan Pramuka Fandoi Biak Kota
+-1.18217	136.07483	36	Other places	Pelabuhan Biak Numfor	Wapnor
+-1.18226	136.07895	41	Beauty and barber	Pangkas Rambut Rr-Jaya	Jalan sedap malam
+-1.18233	136.08505	13	Hospital	Klinik Bioenergi Cendrawasih	Jl. Pramuka
+-1.18234	136.07152	32	Car and motorbike	Pt. Pertamina - Depot Biak	Jalan Jenderal Sudirman 110
+-1.18237	136.08299	31	Mosque	Masjid Al amin	Jl. Silas Papare
+-1.18239	136.06924	25	Beach	Pantai Saramom	Biak Numfor
+-1.18246	136.07147	13	Restaurant	Dermaga Pertamina Depot Biak	Biak Numfor
+-1.18249	136.09279	15	School	Paud Elizabeth Biak	biak, Jl. Raya Dolog
+-1.18250	136.08080	45	Travel	Agung Ticket and Cargo	Jl. Selat Makassar
+-1.18257	136.08078	50	Travel	PT Dewi Agung Mulia Tour	Jl. Selat Makassar No.16
+-1.18257	136.09065	40	Other places	Aredox	Biak Numfor
+-1.18259	136.08063	33	Cafe	Esteler 08	Jl. Selat Makassar
+-1.18261	136.08032	3	Minimarket	Rayhan'K 1	Jl. Selat Makassar
+-1.18266	136.08443	5	Shop	Arya Fish Store	Jl. Budaya no. 7-Patina
+-1.18268	136.07965	23	Government office	DPMPTSP Kab Biak Numfor	Fandoi Biak Kota
+-1.18268	136.08208	6	Minimarket	Rejeki Toko	Jl. Imam Bonjol No.17
+-1.18269	136.07480	17	Shop	Pegadaian	Jl. Airlangga
+-1.18271	136.08444	17	Cafe	Kedai Arya	Jalan budaya-patina Fandoi Biak Kota
+-1.18278	136.08047	14	Restaurant	Pasar Lama , Jln Selat Makassar	Biak Numfor
+-1.18278	136.08047	14	Restaurant	Pasar rakyat papua	Jl. Selat Makassar
+-1.18280	136.07509	6	Church	Gereja GKI Effata Waupnor	EFATA WAUPNOR
+-1.18280	136.08080	7	Pharmacy	Apotek Agung Biak	Jalan Bosnik Raya Fandoi Biak Kota
+-1.18281	136.08224	20	Pharmacy	Apotek Kimia Farma Imam Bonjol	Jl. Imam Bonjol No.16
+-1.18284	136.08206	27	Shop	Outlet Penjualan HP Laptop dan Aksesoris Sinar Pagi	Fandoi Biak Kota
+-1.18287	136.08307	31	Travel	Qianzi Fastpay Olshop and Travel	Jl. Silas Papare
+-1.18290	136.08081	14	Mosque	Masjid Babussalam	Biak Numfor
+-1.18291	136.07928	8	Beauty and barber	SafiraBeauty Care	Jl. Pangeran Diponegoro No.157
+-1.18295	136.08275	37	Shop	Sinar Pagi Elektronik	Jl. Selat Madura No.3
+-1.18301	136.08272	32	Restaurant	Mie Pangsit Bangka	sebelah bengkel Sinar Pagi, Jl. Selat Madura
+-1.18306	136.07721	3	Government office	Subag Program Dinkes Biak Numfor	Burokub Biak Kota
+-1.18309	136.08240	18	Restaurant	Toko Tunas Jaya	Jl. Selat Madura No.2A
+-1.18309	136.08240	35	Cafe	Teh Poci Biak Papua	Jl. Selat Madura No.2
+-1.18311	136.08165	5	Hotel	Arumbai Hotel	Jl. Imam Bonjol No.2
+-1.18318	136.07869	47	Other places	Yayasan Buddha Tzu Chi Biak	Jalan Sedap Malam
+-1.18326	136.08315	12	Government office	Pusdal LH Papua	Sorong Modern City B2 No. 21-23
+-1.18330	136.07343	45	Other places	Nusa Indah Bar	Waupnor Biak Kota
+-1.18330	136.08223	21	Restaurant	Rumah Makan Jakarta	Jalan Imam Bonjol 10
+-1.18331	136.08351	8	Restaurant	Warung Makan El-Shaddai	Jl. Selat Madura No.13
+-1.18332	136.08131	39	Pharmacy	Herlina Farma Apotik	Jalan Selat Makassar 7
+-1.18334	136.08372	3	Hotel	Nirmala Hotel (Kota)	Jl. Selat Madura No.13
+-1.18335	136.08391	28	Car and motorbike	Sinar Pagi CV	Jalan Selat Madura 13
+-1.18340	136.07584	26	Government office	UPT Karantina Pertanian Biak	Biak Numfor
+-1.18340	136.08351	23	Restaurant	Ikan Bakar Pak Salim	Biak Numfor
+-1.18342	136.08340	3	Hotel	Hotel Dahlia	Jalan Selat Madura No. 6 Samofa
+-1.18348	136.08389	32	Church	GPDI Jemaat Sion Biak Kota	Jl. Selat Madura
+-1.18350	136.08232	45	Shop	Safira Store Biak	Jl. Imam Bonjol No.2
+-1.18353	136.08202	6	School	SD Negeri Inpres Karang Mulia	Jalan Bosnik Raya, Mandala, Biak Kota, Biak
+-1.18363	136.07828	28	Shop	Asia Toko	Jl. Jend. Sudirman No.43
+-1.18363	136.08054	14	Bank	Bank BRI KC Biak	Jl. Jend. Sudirman No.16
+-1.18364	136.07423	55	Other places	Bravo Print Biak	Jl. Jend. Sudirman No.92
+-1.18366	136.07628	12	Hospital	Puskesmas Biak Kota	Jl.Dr Sam Ratulangi
+-1.18370	136.07950	5	Pharmacy	Apotek Papua Sehat	Taman Tugu Adipura, Jl. Pangeran Diponegoro
+-1.18372	136.08026	66	ATM	Bank BRI ATM	Jl. Jend. Ahmad Yani No.16
+-1.18372	136.08028	80	ATM	Bank BRI CRM	Jl. Jend. Ahmad Yani No.16
+-1.18374	136.07573	30	Other places	Kantor Pos Cabang Biak Waupnor	Waupnor Biak Kota
+-1.18375	136.08424	17	Hotel	Hotel Belle Palace	Jl. Selat Madura No.8
+-1.18376	136.07825	34	Government office	Stasiun Radio Pantai Klas III Biak	Jl. Jend. Ahmad Yani
+-1.18376	136.07974	35	Government office	Kampung Yensama	Kampung Yenusi Distrik Biak Timur Kab. Biak Numfor Papua
+-1.18376	136.08441	61	Beauty and barber	Salon Syakira	Jl. Selat Madura
+-1.18378	136.07335	15	Shop	Horukie Smart TB	Jalan Jenderal Sudirman 11
+-1.18378	136.07832	66	Other places	Biak timur	Bosnik
+-1.18378	136.08006	5	Restaurant	Toko Roti Nirwana	Jl. Jend. Ahmad Yani
+-1.18381	136.08064	30	Shop	Alaska Mobile	Jl. Jend. Sudirman No.17-18
+-1.18382	136.07513	29	Other places	PT. PELNI - Cabang Biak	Jalan Jenderal Sudirman 37
+-1.18382	136.07840	18	Sport	Derich Fitness	Burokub Biak Kota
+-1.18383	136.08270	43	Other places	Kantor LBH Kyadawun GKI Klasis Biak Selatan	Biak Numfor
+-1.18384	136.08115	22	Restaurant	RM. Pondok Bambu	Jl. Jend. Sudirman
+-1.18385	136.08270	4	School	Kantor Kopertis Wil Xiv Papua Dan Papua Barat	Jalan Ahmad Yani 14
+-1.18387	136.08371	30	Other places	Sekolah Alkitab Biak	Jl.Jend. Ahmad Yani
+-1.18388	136.07367	57	Sport	Matabori PT EMKL	Jalan Jenderal Sudirman 6
+-1.18388	136.08171	61	Other places	Fajar Lintas Irja Lines	Jl. Jend. Sudirman No.4
+-1.18392	136.07999	27	Other places	PT. PELNI - Cabang Biak	Jalan Jenderal Sudirman 37
+-1.18392	136.07999	50	Other places	Info PELNI BIAK	Jalan Jenderal Sudirman 37
+-1.18394	136.07933	56	Sport	Garuda Indonesia PT Persero Tbk	Jalan Jenderal Sudirman III, Biak
+-1.18394	136.08266	28	Health	Agen Varash Matoa Indah Biak	Toko Matoa Indah Jl. condronegoro samofa biak - papua
+-1.18395	136.07933	69	Other places	Manunggal Pratama Mandiri	Jalan Jenderal Sudirman, Biak
+-1.18399	136.08228	15	Bank	Bank Papua	Jl. Jend. Ahmad Yani No.1
+-1.18400	136.08162	29	Other places	DIBIAKCOM	Jl. Jend. Sudirman No.4
+-1.18401	136.08041	39	Beauty and barber	Itje Salon	Depan kantor BRI Cabang Biak
+-1.18401	136.08212	20	Church	Gereja Bethel Indonesia El Shaddai	Jl. Imam Bonjol No.2
+-1.18402	136.08234	52	Other places	Lembaga Bantuan HUKUM Kyadawun	Jalan Ahmad Yani 14
+-1.18409	136.07599	46	Other places	PT. Pelindo IV Biak	Biak Numfor
+-1.18410	136.08072	59	Other places	Bank Rakyat Indonesia	Jalan Jenderal Sudirman 16
+-1.18417	136.07967	36	Other places	Dinas Sosial Kabupaten Biak Numfor	Jl. Jend. Sudirman No.31
+-1.18428	136.08115	19	Government office	Kantor Distrik Yawosi	Kampung Indawi
+-1.18430	136.08470	13	Hospital	Klinik Elisabeh	Jalan Pramuka Fandoi Biak Kota
+-1.18431	136.07857	-8	Gas station	Spbu	Burokub Biak
+-1.18432	136.08228	30	Bank	Bank Mandiri	Jalan Ahmad Yani 14
+-1.18434	136.08240	25	Travel	Traffic Light Pasar Ikan Biak	Biak Numfor
+-1.18435	136.08173	17	Restaurant	Komplek Pasar Ikan Biak	Biak Numfor
+-1.18436	136.08171	37	Travel	Kantor Imigrasi Kelas II Biak	Jl. Jend. Sudirman No.01
+-1.18449	136.08348	21	School	SMP YPK Ruth Yenures Biak	Jalan Jend. Ahmad Yani. Kelurahan Yenures
+-1.18452	136.08429	13	Restaurant	Depot Afifah	Jl. Jend. Ahmad Yani
+-1.18460	136.08815	19	Church	GBGP Petrus Yenures	Biak Numfor
+-1.18462	136.08452	6	Restaurant	Warung Makan Barokah	Fandoi Biak Kota
+-1.18468	136.08260	33	Sport	MTC Field	Biak Numfor
+-1.18468	136.08360	17	Restaurant	Mie ayam irian bakti	Biak Numfor
+-1.18468	136.08383	74	ATM	ATM BNI KCU Biak	Jl. Imam Bonjol No.23
+-1.18482	136.08940	16	Place of worship	Gedung Sekolah Minggu Naomi Rut 2	Biak Numfor
+-1.18483	136.08939	11	Government office	Kantor Lurah Mandala Biak Papua	Biak Numfor
+-1.18483	136.09697	20	Church	Gereja Elisabeth	Biak Numfor
+-1.18483	136.09697	36	Other places	Bandara biak	Mandala Kel., Biak Kota, Biak Numfor, Indonesia
+-1.18490	136.08745	24	Government office	Dispenda Biak	Jl. Ahmad Yani
+-1.18500	136.08565	2	Hotel	Hotel Mapia	Jl. Jend. Ahmad Yani No.23
+-1.18501	136.08739	26	Government office	Bapenda Kab biak numfor	Jalan Jenderal Sudirman 29
+-1.18502	136.08455	26	Shop	CK Bandana	Jalan Ahmad Yani 32
+-1.18504	136.08202	6	Hotel	Hotel Solo	Jl. Woltermongonsidi
+-1.18507	136.09685	30	Church	Gereja Pantekosta Di Indonesia Karmel	Perumnas Sumberker Bl E Desa Mandala Biak Kota Mandala Biak
+-1.18514	136.08775	28	Government office	Kantor UPPD Samsat Biak	Jalan Ahmad Yani 32
+-1.18518	136.08649	2	School	SMP Yppk Biak	Jalan Jenderal Ahmad Yani Mandala Biak Kota
+-1.18520	136.08745	46	Restaurant	Alvino Daun Bunkus	R37Q+RXQ, Jl. Jend. Ahmad Yani, Mandala, Kec. Biak Kota, Kab
+-1.18520	136.08746	27	Mosque	PD DMI Biak Numfor	Jalan Ahmad yani
+-1.18567	136.08945	47	Other places	Sd Smp Ypk Rut Biak Numfor	Mandala Biak Kota
+-1.18568	136.08728	3	School	SD Yapis 1 Biak	masjid baiturrahman biak
+-1.18570	136.08731	5	Mosque	Masjid Agung Baiturrahman	Jl. Jend. Ahmad Yani
+-1.18571	136.07692	41	Travel	Pelabuhan Laut Biak	Biak Numfor
+-1.18580	136.09019	7	Park	Taman Kecil Firdaus	Jl. M Yamin
+-1.18588	136.08736	27	School	Smk Ypk1 Biak Papua	Teuku Umar
+-1.18610	136.08401	22	Government office	Dinas Kelautan dan Perikanan Kabupaten Biak Numfor	Wolter Monginsidi
+-1.18611	136.08719	25	School	TK Yapis Biak	Mandala Biak Kota
+-1.18612	136.08380	3	Hotel	Intsia Beach Hotel	Jl. Walter Monginsidi No.7
+-1.18621	136.08371	14	Restaurant	Intsia Food Court	Jalan Walter Monginsidi 7
+-1.18621	136.08990	32	Other places	Telkom Biak	Biak Numfor
+-1.18628	136.08813	10	Shop	Mahapani Computer	Belakang Masjid Baiturrahman, Jl. Yenures
+-1.18636	136.08844	9	Hotel	Yenures Bawah Biak Papua	Yenures Bawah Biak Papua
+-1.18653	136.09056	15	Church	Gereja Gki Karmel Bosnik	Biak Numfor
+-1.18655	136.09070	35	Beach	Water Basis	Biak Numfor
+-1.18656	136.08951	9	Church	GKI Rut Yenures	jl.ahmad yani, kompleks Jl. Yenures
+-1.18682	136.08679	7	Beach	Banyu Biru Biak	Jl.ds.rumanum.no 1
+-1.18688	136.09166	40	Other places	SD YPPK Santo Yoseph	Jl. M Yamin
+-1.18698	136.09232	19	School	TK Sukaria Biak	Biak Numfor
+-1.18712	136.08459	41	Other places	Speed Boat Harbor Tip Top	Jl. Walter Monginsidi
+-1.18721	136.09381	2	Hotel	Asana Biak Papua	Jalan Prof Muhammad Yamin 4
+-1.18730	136.08835	17	Beach	Yenures Pantay City	Biak Numfor
+-1.18805	136.09299	26	Restaurant	Soto Ayam Kampung	Jl. Yos Sudarso
+-1.18836	136.09474	2	Hotel	Agung Hotel	Mandala Biak Kota
+-1.18840	136.09010	17	Beach	Zeruney Beach	Jln Yosurdaso
+-1.18862	136.09247	34	Other places	PT. PLN Persero Area Biak	Biak Numfor
+-1.18874	136.09549	31	Other places	Connect Group	Biak Numfor
+-1.18889	136.09853	15	Restaurant	Mie Ayam Kantor pos	Biak, Papua
+-1.18893	136.09779	33	Other places	Kantor Pos Mandala Biak	Biak Numfor
+-1.18894	136.09781	4	Hotel	Hotel Asana Biak	Jln MOH.YA NO
+-1.18906	136.09738	17	Government office	Dinas Peternakan dan Pertanian Tanaman Pangan	jln prof. moch yamin kabupaten biak numfor
+-1.18909	136.09630	10	Church	GKII Jemaat Filadelfia Biak	Jln. Maesa Dalam. Mandala, Dist
+-1.18920	136.09773	6	Government office	Dinas Pendidikan	Jl. Cenderawasih No.1
+-1.19018	136.09772	11	School	Smas Ypk 2 Biak	Jalan Yos Sudarso 31
+-1.19038	136.09758	11	Church	Gereja GKI Marthen Luther Mandala	Jl. Cenderawasih No.1

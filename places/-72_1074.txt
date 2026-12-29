@@ -1,0 +1,499 @@
+-7.10003	107.46901	43	Other places	Kampung cai, Rancaupas Ciwidey	Ciwidey
+-7.10003	107.47105	28	Bank	mandiri mitra usaha	Jl. Raya Ciwidey
+-7.10007	107.47118	19	Bank	Bank Mandiri Bandung Ciwidey	Jl. Raya Ciwidey No.Km.18
+-7.10029	107.43437	15	Cafe	Kedai kopi sidikjari	Jalan Lebak Muncang 3
+-7.10034	107.47012	32	Other places	Polsek Pasir Jambu	Jalan Bhayangkara 1
+-7.10037	107.46545	38	Other places	Puskesmas Ciwidey	Jl. Babakan Tiga No.66, RT.01/RW.01
+-7.10038	107.46547	46	Other places	Dr. Bartolomeus Tarigan	Jl. Babakan Tiga No.72
+-7.10040	107.47305	12	Sport	DAF Sport Hall	Unnamed Road
+-7.10042	107.43320	5	Market	Gravfarm indonesia	Kp Cikiray, Rt01, RW.16
+-7.10047	107.47066	14	Bank	Bank Mitra	Jalan Raya Ciwidey
+-7.10047	107.47617	4	School	MTsN 2 Bandung	Suka Maju No.21
+-7.10049	107.46703	45	Other places	Pamekarsari	RW.2
+-7.10050	107.45810	29	Cafe	Perkebunan Sukaati Sinumbra	Jalan Sukaati
+-7.10060	107.46538	28	Government office	Desa Rawabogo Juara	Jalan Babakan Tiga 22
+-7.10062	107.47060	8	Shop	Toko Owl baby shop & kids jalan raya ciwidey	Jl. Raya Ciwidey No.33
+-7.10063	107.46094	55	Other places	NAM Project	Gang Gurame Kp Jl. Ciloa No.17-18, RT.02/RW.06
+-7.10076	107.46407	43	Other places	Psr.cibereum,Ciwidey,Kab.Bandung	Bandung
+-7.10081	107.46543	50	Beauty and barber	Dwi Salon and Wedding Service	Bandung
+-7.10083	107.46500	39	Other places	Saluran Cibeureum	Bandung
+-7.10089	107.47031	27	Restaurant	Kedai Ndeso	Jalan Raya Ciwidey, Kampung Warung, Kelurahan Tenjolaya, Kec
+-7.10090	107.46417	42	Other places	Pasirtilil	Bandung
+-7.10090	107.46567	14	Cafe	Mecra Food & Coffee	Jl. Babakan Tiga Komplek Ruko Perhutani No.52, RT.001/RW.001
+-7.10091	107.45923	9	School	SD Negeri 04 Baru Tunggul	Kp Neglasari
+-7.10101	107.47073	30	Shop	Jaya Sepuh Toko	Jalan Cibeureum
+-7.10103	107.45373	1	Hotel	Silver Oak Family Guest House Ciwidey	Jl. Raya Ciwidey - Patengan (Kp. Datar Puspa) Alamendah, Ciw
+-7.10103	107.45373	10	Restaurant	Warung Samawa Kawah Putih	Parkiran motor Wisata Kawah Putih Ciwidey
+-7.10104	107.47021	39	Beauty and barber	Salon ciwidey, Beebrow Studio	Jalan Kp. Wr
+-7.10105	107.45374	18	Hotel	Barusen hills	Ciwidey Kel., Ciwidey, Bandung, Indonesia
+-7.10105	107.45374	21	Restaurant	Jual bibit Ikan ciwidey graskap ikan pemakan rumput gulma eceng gondok	Ciwidey Kel., Ciwidey, Bandung Kabupaten, Indonesia
+-7.10105	107.45374	37	Other places	Villa Asri Ciwidey	Jl. Sukajadi No. 3-Payocokan Ciwidey
+-7.10105	107.45374	41	Other places	Granada Hills Ciwidey	ciwidey
+-7.10105	107.45374	50	Other places	Baraya Urang Gambung	Jalan Gambung 89
+-7.10105	107.45374	8	Hotel	Ciwidey valley resort	Ciwidey Kel., Ciwidey, Bandung Kabupaten, Indonesia
+-7.10106	107.45786	63	Other places	Fb pro #	Jalan Ciloa 11
+-7.10107	107.46024	42	Beauty and barber	Ciloa Ciwidey	Bandung
+-7.10107	107.46453	8	Sport	Bengkel Sepeda Abah Atip	Jl. Otong Kardana
+-7.10110	107.45565	2	School	MTs MA Ulul Albab	Jl. Gombong Kp. Pasirmala, RT.003/RW.017
+-7.10121	107.46591	48	Beauty and barber	Rima Salon	Jl. Gudang Belerang No.7, RT./Rw/RW.01/02
+-7.10124	107.43188	37	Restaurant	Warung teh ubi Sukahaji	Kp.sukahaji, RT.02/RW.16
+-7.10124	107.46909	57	Other places	Soto Bandung Sarasa	Jalan Raya kampung Warung 11
+-7.10126	107.46870	16	Government office	Ciwidey Tiris	Bandung
+-7.10139	107.40861	37	Other places	Gunung Tambakruyung	Bandung
+-7.10140	107.46086	36	Other places	Bangun Lestari CV	Jalan Ciloa 33 Rt. 002/04
+-7.10142	107.43246	3	School	MIS BIRRUL WALIDAIN (YPP Darul ULUM Al-Jama'ah) Sukahaji Lebakmuncang	Jalan Lebak Muncang 24
+-7.10144	107.46868	42	Restaurant	Surabi Cinta	Jl. Pagersari
+-7.10156	107.46614	58	Beauty and barber	Neng Salon and Rias Pengantin	Gg. Hidayah III
+-7.10158	107.47140	30	Other places	Ahass Track 3	Jalan Raya Ciwidey 28
+-7.10160	107.46545	49	Other places	Gudang Teh Stasiun Ciwidey	Bandung
+-7.10170	107.46349	15	Cafe	Dapur Bodjo	Jl. Otong Kardana ( Ciwidey Kulon)
+-7.10174	107.45861	10	School	SD Negeri 1 Cukang Genteng	Kp Sindangsari
+-7.10174	107.46254	25	School	Pesantren Raudhatul Ikhwan	Bandung
+-7.10180	107.46946	3	Cafe	Warkop kopdar	Jl. Kp. Wr
+-7.10191	107.43103	22	Hotel	Vila Ozzo Ciwidey	Panundaan-Margamulya No.22
+-7.10192	107.46485	43	Other places	Rumah Tahfidz Mifaro	Jalan Siliwangi 38
+-7.10194	107.46534	28	Shop	Puspa ayu elektronik	Jalan Siliwangi 35
+-7.10195	107.45866	33	School	Madrasah Sindanglayung	Jalan Salamanjah
+-7.10206	107.46976	3	Hotel	Sindang Reret Ciwidey	Jalan Provinsi Ciwidey KM 22
+-7.10207	107.46487	65	Other places	Fuyung Bintang Motor Ciwidey	Jalan Siliwangi 26
+-7.10208	107.46429	10	Shop	Tanzhop	Jl. Otong Kardana No.56
+-7.10210	107.46035	33	Other places	SMP Negeri 1 Pasirjambu	Jalan Setasiun Cisandari 6
+-7.10216	107.47272	72	Other places	DINDA Jasa Pesta	kp. Nenggeng, RW.05
+-7.10219	107.46259	49	Other places	Kantor RW 14 Mumunggang	RT.VFX7+937kulonRT.03/RW.13
+-7.10220	107.46893	43	Other places	Rumah Tahfidz Mifaro	Jalan Siliwangi 38
+-7.10227	107.43878	26	Hotel	Kp. Tonjong	Bandung
+-7.10227	107.46955	14	Restaurant	Sindang Reret Restoran	Jl. Ciwidey
+-7.10231	107.45995	38	Bank	Koperasi Aneka Usaha Agroberry	Kp Cilastari No.780, RT.001/RW.02
+-7.10232	107.43814	48	Other places	Toko Mini Grosir " Alfitra"	Alam endah 803
+-7.10236	107.43805	62	Other places	Ciwidey Pendopo	Bandung
+-7.10236	107.46391	8	Shop	PD Rohanah Ciwidey	Jl. Otong Kardana No.4
+-7.10240	107.46526	36	Beauty and barber	Pap's Barber Shop	Jl. Siliwangi No.28
+-7.10245	107.46528	14	Restaurant	Fabian Kebab Ciwidey	Jalan Siliwangi 30
+-7.10248	107.46959	51	Other places	Cimanggu	Ciwidey
+-7.10252	107.45842	50	Other places	Gedung Serba Guna Mayang Arum	Jalan Raya Ciwidey KM/2
+-7.10253	107.46361	45	Other places	Eyang ComCell Service HP Dan Barang Elektronik Jual-Beli PCB Dan Rongs	Ciwidey Kulon,Rt 002 / Rw 013 No 22
+-7.10257	107.46330	7	Cafe	Sangrai kopi ciwidey	Jl. Bhayangkara No.8
+-7.10262	107.46521	51	Other places	Puspa ayu Elektronik	jl.siliwangi ciwidey
+-7.10266	107.45053	15	Restaurant	Sindang Reret (saung sawah)	Ciwidey
+-7.10267	107.46371	8	Shop	Sumber Manis	Jl. Alun - Alun Utara
+-7.10269	107.46381	21	Government office	Kantor Desa Ciwidey	Jl. Bhayangkara No.315
+-7.10270	107.46418	46	Other places	Lapangan Danalaga	Jl. Bhayangkara No.2
+-7.10272	107.46301	49	Other places	Agen asuransi bumiputera 1912 syariah ciwidey	jl. raya soreang - banjaran, cipetir 334 lt. 2
+-7.10272	107.46322	6	Restaurant	Warung Nasi Sugema	Jl. Alun - Alun Utara No.12
+-7.10274	107.46248	2	School	SMA Al Amanah	Jl. Raya Ciwidey No.3
+-7.10277	107.46519	23	Car and motorbike	Terang Motor	Kp Warung 47
+-7.10280	107.46361	11	Cafe	Coffee-Ter	Jl. Alun - Alun Utara No.305
+-7.10282	107.46209	9	Restaurant	Seblak Nyonyor Prasmanan Ciwidey	JL. Alun - Alun Utara, Jl. Bhayangkara Mumunggang No.3
+-7.10282	107.46529	13	Minimarket	Yomart Ciwidey	Jl. Siliwangi No.67
+-7.10283	107.45013	8	School	MIS Rancagede	JL. Kehutanan No.Km. 2
+-7.10287	107.47180	40	Hotel	Villa Injuk 05	Naggeng
+-7.10295	107.46364	3	Cafe	Mountain Grounds Coffee and Eatery	Jl. Alun - Alun Utara Jl. Bhayangkara No.305
+-7.10296	107.43256	14	Mosque	Masjid Jami Al Kasturi	Babakan Lampit
+-7.10298	107.46100	10	Park	Kebun Teh Rancabali-Ciwidey	Bandung
+-7.10300	107.42760	39	Other places	Ci Kukuk (vattendrag i Indonesien, lat -7,10, long 107,43)	Bandung Kabupaten
+-7.10305	107.46483	42	Other places	Polsek Ciwidey	Jl. Bhayangkara No.294
+-7.10306	107.46323	39	Restaurant	Sate DJ Ciwidey	Bandung
+-7.10307	107.45123	66	Other places	Mekar Palindo. PT	JL. Lebak Muncang, Rw. IX, Cilampeni Ketapang
+-7.10308	107.46516	28	Cafe	Baladngupi	Balad Ngupi, Pasirjambu, Bandung, West Java 40972
+-7.10312	107.46190	38	Bank	Pt. Bpr Nbp 30	Jl. Bhayangkara No.348
+-7.10312	107.46248	53	Other places	SDN Ciwidey Kota	Jl. Bhayangkara
+-7.10314	107.43248	39	Other places	Al Kasturi Cottage	Jl. Babakan Lampit, RT 01/RW 09, Desa Panundaan
+-7.10314	107.46296	7	Government office	KUA Kec. Ciwidey	Jl. Bhayangkara No.327
+-7.10315	107.46167	34	Restaurant	Warung Tenda Sarinah	Jl. Bhayangkara No.28
+-7.10315	107.46220	22	Government office	UPTD TK/SD Kecamatan Ciwidey	Jl. Bhayangkara No.346
+-7.10319	107.46089	18	School	MTs Persis 43 Al-Manar	Jalan Raya Sukasari No. 85 Ciwidey
+-7.10326	107.46188	28	Restaurant	Mie Bakso Mas Boy	Jl. Raya Ciwidey - Rancabali No.359
+-7.10326	107.46391	35	Park	Ciwidey	Jl. Raya Ciwidey
+-7.10326	107.46828	29	Restaurant	Sangu Liwet bu ika	Jl.soreang ciwidey km 25,pasirjambu
+-7.10327	107.46323	11	Mosque	Luhuren Menara Mesjid Agung Ciwidey	Ciwidey
+-7.10328	107.45170	25	School	Sdn Sindangsari	Cikaray Sindang Sari No.44
+-7.10328	107.46268	5	Mosque	Masjid Besar Ciwidey	Jalan Raya Ciwidey
+-7.10328	107.46387	13	Park	Takoci (Taman Kota Ciwidey)	Jalan Alun-alun Ciwidey
+-7.10328	107.46407	9	Park	Alun-Alun Ciwidey	Jl. Raya Ciwidey - Rancabali Jl. Raya Ciwidey No.3
+-7.10328	107.46836	32	Shop	Harapan Jaya	Jl. Raya Ciwidey No.12
+-7.10330	107.45335	56	Other places	PT Kartini Teh Nasional	Bandung
+-7.10333	107.46253	7	Restaurant	Warung Nasi Mitra Sunda	Jl. Bhayangkara Jl. Raya Ciwidey - Rancabali
+-7.10333	107.46400	23	School	Universitas budi Bakti Ciwidey	Jalan Bhayangkara 60
+-7.10333	107.46400	28	Hotel	PURI MAS Ciwidey - PT.Viorabumi Dirgantara	Jl.Tenjolaya Margamulya Pasir Jambu Ciwidey
+-7.10333	107.46400	36	Other places	Econique Patuha Resort by Pelangi	Jalan Raya Ciwidey-Patengan 7
+-7.10333	107.46400	47	Other places	Desa Wisata Lebakmuncang	desa lebakmuncang kecamatan ciwidey kabupaten bandung provin
+-7.10333	107.46400	54	Other places	Infoticiwidey	Bandung
+-7.10334	107.49029	30	Other places	SMK PIB Pasirjambu	Jl. Gambung
+-7.10335	107.46227	25	Pharmacy	Apotek RAFIDAH	Jl. Bhayangkara No.90
+-7.10337	107.46286	39	School	TK Budi Mekar	Jl. Bhayangkara No.327
+-7.10337	107.46521	39	Other places	Metro Jaya Elektronik	Jalan Siliwangi 8
+-7.10338	107.46632	27	Park	Pasar Lama Ciwidey	Jalan raya ciwidey
+-7.10345	107.46291	21	Shop	Oppo Store Ciwidey	Jl. Bhayangkara depan mesjid agung No.327
+-7.10348	107.46516	12	Health	Bidan NY. Usriyah	Jl. Siliwangi No.06
+-7.10349	107.46381	5	Shop	Toko Mas Ratu Ciwidey	Jalan Bhayangkara 297
+-7.10350	107.46334	28	Restaurant	Mie Baso Ojolali	Jl. Raya Ciwidey No.30
+-7.10350	107.46426	19	Bank	Bank BRI UNIT Ciwidey	Jl. Bhayangkara No.179
+-7.10351	107.46464	14	Shop	Pusat Gadai Indonesia - Bhayangkara	Jl. Bhayangkara, RT/RW 002/007, Desa
+-7.10356	107.46358	47	Sport	Lion parcel Taman kota Ciwidey	Pinggir Erafone
+-7.10356	107.46362	4	Restaurant	Donat Madu Ciwidey	Jl. Bhayangkara No.311
+-7.10356	107.46450	57	Other places	Mitra Mm	Bandung
+-7.10358	107.46435	25	Shop	Arra Interior Design & Furniture	Jalan Bhayangkara 169
+-7.10359	107.46318	45	Government office	Koramil Ciwidey	Jl. Pajagalan Lama
+-7.10359	107.46323	27	Sport	Sewa Alat Camping Ciwidey	Jl. Pajagalan Lama No.3, Ciwidey, Kec. Ciwidey (Samping Kant
+-7.10365	107.46036	47	Other places	Griya Sukasari	Bandung
+-7.10365	107.46427	28	Restaurant	CFC alun alun CIWIDEY	No Jl. Raya Ciwidey No.3
+-7.10365	107.46517	-13	Alfamart	Alfamart	Jl. Stasion Selatan No.02, RT.01/RW.06
+-7.10371	107.45347	32	Hotel	Villa Daffa Ciwidey	Cikaray Sindang Sari
+-7.10372	107.46519	40	Shop	TB. Libra Jaya	Jl. Propinsi
+-7.10374	107.46481	24	Restaurant	Mie Kocok Bogarasa	Jalan Bhayangkara Ciwidey
+-7.10379	107.46009	56	Other places	Yayasan Darul Ilmi	JL. Bhayangkara Gang Kholifah, RT. 01/15
+-7.10379	107.46325	35	Restaurant	Bakso Juara	Jl. Pajagalan Lama No.28
+-7.10383	107.45374	28	Restaurant	Ciwidey Kebun Strawberry	Jalan Ciwidey
+-7.10384	107.46781	44	Other places	Drg. Iwan Mulyawan	Jl. Raya Ciwidey No.19
+-7.10385	107.45342	23	Restaurant	Xiujank.ciwidey	Bandung
+-7.10386	107.46770	70	Other places	Yang Terkasih Invitation	Jalan Tenjolaya 4
+-7.10388	107.45392	30	Cafe	Our Coffee Ciwidey	Sindangsari No.44
+-7.10391	107.46049	12	Hotel	𝗩𝗜𝗟𝗟𝗔 & 𝗢𝗨𝗧𝗕𝗢𝗨𝗡𝗗 𝗖𝗜𝗪𝗜𝗗𝗘𝗬	Bandung
+-7.10393	107.46185	54	Travel	Kampung ciwidey	Jalan Raya Ciwidey
+-7.10395	107.46305	30	Other places	Kantor Pos and Giro	Jl. Pajagalan Lama No.8
+-7.10397	107.46320	5	Sport	Sanggar Senam Kusma	Jl. Pajagalan Lama No.41
+-7.10397	107.46748	63	Car and motorbike	Jl.kampung warung	Jl. Kp. Wr
+-7.10399	107.46008	14	Clinic	Dokter Asep Deni	Bandung
+-7.10399	107.46295	15	Church	Gkp Ciwidey	Bandung
+-7.10399	107.46319	3	Restaurant	Kedai Dores	Jl. Pajagalan Lama No.41
+-7.10399	107.46381	21	School	SDN Cwidey 04	Jalan Bhayangkara 51
+-7.10402	107.45402	14	Hotel	Astakaia Cottage	Jl. Sindangsari RT 04 RW 21
+-7.10403	107.46510	8	Restaurant	RM. Anjungan Minang	Jl. Raya Ciwidey
+-7.10404	107.46534	70	Other places	Mitra Jaya Teknik Listrik	Jl. Raya Ciwidey No.1
+-7.10404	107.46736	45	Restaurant	Mie Baso Akup	Jalan Raya
+-7.10409	107.45997	17	Park	Taman Kelinci Ciwidey	Jalan Raya Ciwidey 8
+-7.10409	107.46755	6	Shop	Optik Sulthan	Jl. Raya Ciwidey
+-7.10411	107.45957	27	School	SD Negeri Ciwidey 03	Jl. Bhayangkara No.KM.1 2, RW.17
+-7.10411	107.46308	53	Other places	Pos Pemadam Kebakaran Ciwidey	Bandung
+-7.10411	107.46452	53	Other places	Service Komputer Ciwidey	Pajagalan lama Ciwidey Belakang Erafone
+-7.10414	107.46742	30	Bank	BNI Ciwidey	Jl. Raya Ciwidey No.56
+-7.10417	107.46552	49	Other places	Lpk Inori Kami	Jl. Raya Soreang - Ciwidey Komplek Masjid Darussalam Rt 03 R
+-7.10418	107.46478	48	Shop	Toko Abang	Simpang Ciweday Marga Muliya
+-7.10418	107.46577	27	Restaurant	Rumah Makan Saung Sari	Jalan Raya Ciwidey 21
+-7.10426	107.46669	53	Car and motorbike	Bintang Firdaus	Jl. Raya Ciwidey
+-7.10428	107.45923	5	Sport	Siliwangi Outdoor Ciwidey	Jl.babakantiga No.127 Ciwidey (Depan SMAN 1 Ciwidey)
+-7.10428	107.46632	14	Travel	Amanah Stable & Leisure	Simpang Ciweday Margamulya 33
+-7.10430	107.45959	33	Bank	Teras Bri Sukasari	Bandung
+-7.10431	107.45972	25	Hotel	Sindang Reret I	Jalan Raya Ciwidey
+-7.10432	107.46690	38	Restaurant	Mie Ayam Baso Wonogiri Mas Ariel	Bandung
+-7.10433	107.48877	6	School	SDN Papakmanggu	SDN Papakmanggu
+-7.10436	107.45598	67	Other places	Ulwa's store	Jalan Kehutanan 2
+-7.10437	107.46700	53	Other places	Bidan Riyanni	Jalan Raya Ciwidey 4
+-7.10437	107.46708	43	Beauty and barber	Dewi Salon Muslimah	Jl. Kp. Wr., RT.03/RW.06
+-7.10439	107.46587	31	Government office	Pln Ciwidey	Jl. Bhayangkara
+-7.10440	107.44632	60	Car and motorbike	Anjani motor	Jalan Sindangsari 3
+-7.10442	107.46602	30	Clinic	H. Ahmad Sukri	Jl. Raya Ciwidey
+-7.10444	107.46590	39	Church	Sherlyne Motor	Jl..bhayangkara ciwidey
+-7.10449	107.45490	10	Cafe	BolBol bananaNuget	Cikaray Sindang Sari No.34
+-7.10450	107.46599	41	Pharmacy	Jamaras Apotek	Jalan Bayangkara 181
+-7.10453	107.45869	47	Other places	Day Tea Indonesia	JL. Raya ciwidey km 72 .Kp pasirjambu rt 03/ 02 kecamatan ma
+-7.10455	107.46449	28	Restaurant	Hana Cake and Bakery	Jl. Mawar
+-7.10457	107.45874	6	Shop	Uchi parfum Sukasari Ciwidey	Jl. Raya Sukasari, RT.002/RW.019
+-7.10464	107.45866	34	Pharmacy	Apotek Alisha Pharma	Jl. Raya Sukasari, RT.002/RW.019
+-7.10465	107.45850	43	Beauty and barber	Arista Salon Jl.sukasari,ciwidey,bandung Jawa Barat	Jl.sukasari
+-7.10465	107.48975	28	Shop	Soepandi Tech	Jalan Raya Gambung
+-7.10466	107.45859	32	Health	Klinik Salma	Jl. Patengan No.410
+-7.10469	107.43639	22	Mosque	Masjid babakan lampit	Bandung
+-7.10469	107.45874	51	Car and motorbike	Berkah Kurnia Oil	Jl.Raya Ciwidey No.14, Sukasari, Ciwidey
+-7.10469	107.47468	3	Government office	Pasir Jambu Regency	Suka Maju
+-7.10471	107.45823	29	Cafe	Nuansa CAFFE	Bandung
+-7.10473	107.45825	6	Hotel	Adventure Camp Glamping Lakeside Rancabali	Jalan Situ Patengan 4
+-7.10477	107.45831	19	Shop	Sukasari Service Ponsel	Jalan Raya Sukasari 37
+-7.10479	107.45891	43	Other places	PT Agri Wangi Sentosa - Patuahwattee Tea Plantation	Ciwidey
+-7.10480	107.45812	67	Travel	Dhidu 82	ciwaruga lembang bandung
+-7.10486	107.46714	30	Shop	Yomart Mini Market	Jalan Bayangkara 319
+-7.10489	107.45673	6	School	TK and Kober Miramontana	Cikaray Sindang Sari No.3
+-7.10495	107.44247	26	School	Sekolah Dasar Negeri Rancagede	Rancagede
+-7.10499	107.43459	38	Hotel	Pondok Batu KasuR	Batu Kasur
+-7.10499	107.45823	25	Shop	CK Bandana	Jalan Raya Ciwidey 29
+-7.10501	107.46408	33	Other places	RXPrinting Ciwidey	Kampung Cihanjawar No.RT02 RW.05
+-7.10509	107.45797	41	Shop	Superbugs Distro & Clothing	jl.sukasari mekar No.29
+-7.10510	107.45783	27	Restaurant	Sindang Reret Ciwidey	Jl.Raya Provinsi Ciwidey
+-7.10511	107.45364	47	School	PKBM Srikandi Ciwidey	Kp.Lengka Rt.01Rw.27 No.04
+-7.10526	107.47137	10	Restaurant	Pasirlamping Bbq Resto And Art Perform	Cidura Regency Blok A1 No. 1
+-7.10527	107.45730	33	Park	Pusat Rehabilitasi Primata Jawa - The Aspinall Foundation	Jalan Raya Ciwidey KM/2
+-7.10547	107.45750	30	Restaurant	Kedai Chicken Yeah	Bandung
+-7.10548	107.42651	12	Hotel	OYO Homes 91128 Desa Wisata Lebakmuncang Ciwidey Syariah	OYO Homes 91128 Desa Wisata Lebakmuncang Ciwidey, Kabupaten
+-7.10555	107.45721	45	Restaurant	Warnas Azkha	Jl. Raya Ciwidey - Rancabali No.38
+-7.10556	107.45763	7	Minimarket	Toko Pancing Abah Barokah	Jl. Raya Ciwidey - Rancabali
+-7.10581	107.45724	10	Shop	Caraka Cellular	Jl. Raya Ciwidey - Rancabali No.216
+-7.10587	107.46188	57	Other places	Kp,sukalaksana	Bandung
+-7.10594	107.46632	35	Other places	SINDY Servicecenter	Jl. Terusan Ps. Cibeureum, Ciwidey, Kec. Ciwidey, Kabupaten
+-7.10612	107.47165	56	Other places	Asparagus Indonesia	Desa, Cidura Regency Blok D No.5
+-7.10623	107.45700	65	Other places	MS Laundry Ciwidey	Kp. Purnamasari No.24, RT.2/RW.20
+-7.10627	107.45321	42	Other places	Tabrik City	Bandung
+-7.10632	107.45660	19	School	Sma Negeri 1 Ciwidey	Ciwidey
+-7.10653	107.48511	37	Other places	Ci Tisuk	Bandung
+-7.10662	107.45597	29	Hotel	Hotel Pondok Selly	Jl. Raya Ciwidey - Rancabali No.KM 1
+-7.10669	107.45504	17	School	Pondok Pesantren Wafaul Ummah	Jalan Haur Koneng
+-7.10685	107.47136	10	Hotel	Cidura Regency	pasirjambu - ciwidey
+-7.10695	107.45583	2	Hotel	Purnama	Jl. Raya Ciwidey - Rancabali No.24-16
+-7.10707	107.42567	14	Restaurant	Rose Garden Coffe	Jalan Simpang Ciwidey Margamulya 13
+-7.10715	107.45530	30	Other places	SMK Al-Wafa	Jl.Raya Ciwidey-Rancabali Km.02, Jl. Raya Ciwidey - Rancabal
+-7.10741	107.44859	27	School	Sdn Curug	Bandung
+-7.10766	107.42580	21	School	SD N Nanjung	Simpang Ciweday Margamulya No.30
+-7.10782	107.45473	9	Shop	Sindy Cell Group Ciwidey Bandung	Jalan Raya Ciwidey
+-7.10783	107.49204	8	Restaurant	Tahu H.Ateng	Jl. Gambung
+-7.10785	107.44051	12	Hotel	OYO Homes 90992 Eco Tourism Desa Panundaan Ciwidey Syariah	Kp Balemoyan Rt 02 Rw 018 Panundaan, Ciwidey, Kabupaten Band
+-7.10798	107.45429	41	Other places	BJM Barjuy Jaya Motor	jl pasir suling
+-7.10798	107.45468	14	Restaurant	Omoji Cafe and Resto	Jalan Raya Ciwidey-Rancabali 7
+-7.10804	107.42435	33	Mosque	Masjid Nurul Falah	Jalan Sukahaji, Lebakmuncang
+-7.10836	107.45389	18	Restaurant	Ronde Jahe Ciwidey	Bandung
+-7.10846	107.46875	54	Other places	Ganasabrang	bandung,ciwidey
+-7.10862	107.45358	9	Restaurant	Rumah Makan Sindang Ponyo	Jl. Raya Ciwidey - Rancabali No.64 Km, RW.01
+-7.10863	107.45374	36	Beauty and barber	RSa Beautycare ( Klinik Kecantikan Ciwidey )	Jl. Raya Ciwidey, Haur Koneng, RT.001/RW.023
+-7.10864	107.45365	33	Other places	Ciweday	Ciweday
+-7.10866	107.45379	4	Hospital	Klinik Ratnasari Sehat	Simpang Ciweday Margamulya No.43
+-7.10904	107.43822	22	Hotel	Adrin Mansion	Panundaan-Margamulya No.59
+-7.10931	107.47977	12	Hotel	OZT Blessed	Jl. Telaga
+-7.10961	107.45239	12	Restaurant	RM Sangkan Hurip	Bandung
+-7.10964	107.45255	28	Restaurant	Rumah Makan Ayam Penyet Peer	Jl. Raya Ciwidey - Patengan No.18
+-7.10970	107.45939	18	School	SDN Cihanjawar II	Jalan Margamulya 2
+-7.10980	107.45247	61	Other places	Hen Hen Center	Jl. Raya Ciwidey - Rancabali No.680
+-7.11005	107.45901	29	Other places	SMK Taruna Harapan Bangsa	Kp. Tabrik, Desa Margamulya, Kec. Pasirjambu, Kabupaten Band
+-7.11014	107.45208	7	Cafe	Warkop	Jalan Raya Ciwidey 23
+-7.11016	107.43917	4	Hotel	Hotel cotage ciwidey alkasturi	jl baru Tunggul km 17 desa alam Endah kec rancabali
+-7.11052	107.45290	15	Park	Kawah Putih - Ciwidey Bandung	Bandung
+-7.11067	107.45109	9	Sport	Campervan Ranca Upas	Jl. Raya Ciwidey - Patengan No.KM. 11, Patengan
+-7.11109	107.45064	60	Other places	Korsel	Jalan Raya Ciwidey 2
+-7.11111	107.43799	42	Other places	Desa Wisata Panundaan	Jalan Raya Ciwidey 509
+-7.11114	107.45052	32	Restaurant	Sindang Ponyo	Bandung
+-7.11114	107.48778	55	Other places	Anabil Garden	Balong Tulungan
+-7.11124	107.44048	2	Hotel	Ciwidey Hills Radhina	Panundaan-Margamulya No.33
+-7.11128	107.45040	40	Other places	Majlis Dzikir dan Riyadhoh S'cap	Legok, Panundaan, Ciwidey Bandung Jawabarat
+-7.11128	107.49685	24	Hotel	Yudistira	Bandung Kabupaten
+-7.11131	107.44894	31	Hotel	Hotel Prana Tirta	Bandung, Jalan Kawah Putih, Ciwidey, Indonesia
+-7.11171	107.44991	14	Restaurant	Sate ayam dan kambing mad ura	Alun-alun Ciwidey,Bandung
+-7.11176	107.42372	30	Hotel	Villa Kayu Ciwidey	Bandung Regency
+-7.11183	107.47128	40	Other places	Perumahan Bumi Ciwidey Indah Blok B 6 No.14	Perumahan Bumi Ciwidey Indah No.14a Blok B 6
+-7.11194	107.47169	56	Other places	Joss.Studio	Kelurahan No.88
+-7.11206	107.44047	31	Cafe	Goodboy Coffee	Bandung
+-7.11212	107.44064	4	Restaurant	Rumah Nenek - Resto & Cafe	Jl. Raya Provinsi Jl. Raya Ciwidey - Rancabali No.614
+-7.11220	107.44064	19	Restaurant	Sate Maranggi	Bandung
+-7.11232	107.49786	23	Hotel	Villa Palalangon	Jl. Gambung
+-7.11235	107.46884	55	Other places	SMP IT Baiturrido	Bandung
+-7.11236	107.45757	35	School	SDN Margamulya 02	Marga Mulya No.17
+-7.11247	107.44852	4	Hotel	Abang Hotel Ciwidey	Jl. Raya Ciwidey Patenggang No.500
+-7.11262	107.44817	41	Restaurant	NATARASA Resto & Cottage	Jl. Raya Ciwidey No.502, RT.04/RW.15
+-7.11270	107.45415	38	Other places	Salon ciwidey	Lio margamulya
+-7.11276	107.42326	32	Hotel	Villa Ciwidey Mas Agung	Simpang Ciweday Margamulya No.21
+-7.11277	107.45087	29	Hotel	Hotel Nugraha	Jalan Ciwidey - Rancabali, Panundaan, West Java, Indonesia
+-7.11280	107.44798	3	Hotel	Pondok Stevia Ciwidey	Jl. Raya Ciwidey - Rancabali No.52
+-7.11282	107.44772	68	Other places	Natural Strawberry Coffee	Jalan Ciwidey-Rancabali, Kampung Langkob
+-7.11285	107.45695	53	Other places	FayuGroup	Alisenda Desa Margamulya Kecamatan Pasirjambu
+-7.11286	107.44855	42	Hotel	D'lato Villa & Kebun	Jl. Raya Ciwidey - Rancabali Jl. Raya Ciwidey No.KM 500
+-7.11291	107.44218	24	Shop	Toko Benang Az-Zahra	Simpang Ciweday Marga Muliya No.59
+-7.11292	107.43984	33	Hotel	Bumi Agro Alam Lestari	Jl. Raya Ciwidey - Rancabali No.6
+-7.11307	107.43973	28	Travel	Kawah Putih Information	Jl. Raya Ciwidey Patengan Km.11, Ciwidey, Bandung, Jawa Bara
+-7.11309	107.45135	29	Government office	PPS Desa Margamulya	Jalan Margamulya 6
+-7.11314	107.43907	3	Hotel	RedDoorz @ Pondok Winagung Ciwidey	Jl. Raya Ciwidey - Rancabali No.18
+-7.11321	107.44138	36	Other places	Patuha Mountain	Patenggang
+-7.11322	107.43920	3	Hotel	OYO 428 Pondok Winagung Hotel	Jl. Raya Ciwidey - Rancabali No.18
+-7.11332	107.43966	53	Other places	Kolam Renang Argo Walini	Jl Ciwidey
+-7.11334	107.44281	23	Mosque	Masjid Jami Ar-Roja	Jl. Raya Ciwidey - Rancabali No.53
+-7.11351	107.45088	35	Cafe	DnD King Ciwidey	Kp. Nagrak No.03/014
+-7.11354	107.44689	17	Hotel	Penginapan NUGRAHA	Ciwidey - patengan
+-7.11363	107.44707	5	Hotel	Igloo Camp Ranca Upas	Jl. Raya Ciwidey - Patengan No.KM. 11, Patengan, Kec. Rancab
+-7.11366	107.44702	5	Cafe	CS Me Cafe	Jl. Raya Ciwidey - Patengan no. 795 Kp. Babakan Jampang
+-7.11366	107.44704	4	Shop	HATTA ponsel	Jl raya ciwidey patengan
+-7.11375	107.44312	8	Government office	Kantor Desa Panundaan	Jalan Raya No.593
+-7.11379	107.44317	39	Other places	Villa Batu Alam Endah	Jln. Raya Situ Patengang Km.8 Barutunggul- Rancabali, Ciwide
+-7.11385	107.44676	22	Hotel	Penginapan Arum Asih	Jl. Raya Ciwidey
+-7.11391	107.44333	34	Other places	Desa Panundaan	Jalan Raya Panundaan No.593
+-7.11406	107.43970	34	Other places	Cikembang - Ciwidey	Bandung
+-7.11412	107.44367	5	Hotel	Sapadia Guesthouse Ciwidey	Jalan Simpang NO. 40
+-7.11421	107.44353	12	Hotel	OYO Homes 90991 Eco Tourism Desa Panundaan Ciwidey 2 Syariah	Kp Balemoyan Rt 002 Rw 018 Panundaan, Ciwidey, Kabupaten Ban
+-7.11450	107.44582	34	Car and motorbike	Cuci Motor Mobil Warsafe	Jl. Raya simpang
+-7.11457	107.42303	35	Travel	Amanah Stable & Leisure	Jalan Simpang Ciwidey Margamulya 33
+-7.11480	107.43681	28	Shop	Bandung - Kebun Strawberry	Bandung
+-7.11482	107.43678	13	Hotel	Villa Alkatiri	Ciwidey
+-7.11497	107.44496	18	Restaurant	Rumah Makan Ampera	Jl. Raya Ciwidey - Rancabali
+-7.11499	107.46769	24	School	SDN Tenjolaya 02	Bandung
+-7.11520	107.44493	-5	Indomaret	Indomaret Panundaan Rancabolang	Simpang Ciweday Marga Muliya
+-7.11522	107.43761	37	Other places	Happy Farm Ciwidey	Jalan Raya Ciwidey
+-7.11530	107.42269	9	Hotel	Villa Yambo	Bandung
+-7.11543	107.44456	-24	Alfamart	Alfamart	Simpang Kendeng No.30
+-7.11565	107.44464	6	Sport	GOR KGPC Simpang	Simpang Kendeng No.30
+-7.11569	107.48898	5	School	SDN Kutawaringin	Balong Tulungan
+-7.11571	107.43668	3	Hotel	Pondok Winagung Hotel&Resto	Jalan Raya Ciwidey 13
+-7.11601	107.43749	37	Mosque	Masjid Ar Romlan	Bandung
+-7.11632	107.43611	37	Beauty and barber	Salon nita	kp Arca, RT.03/RW.27
+-7.11634	107.49602	20	Cafe	D'LanC Lanang Coffee Camp	dekat Cisondari, Pasirjambu, Bandung, Jawa Barat
+-7.11634	107.49602	40	Other places	SDN Cisondari 03	Jalan Cisondari
+-7.11664	107.44939	41	Park	Serratura kennel	Bandung
+-7.11667	107.47200	44	Shop	Dark Light	Kp pangajaran No.191, RT.005 rw007/RW.07
+-7.11692	107.41769	50	Other places	ciwidey valey camp	Jlr. Ciwidey
+-7.11697	107.42587	29	Hotel	Villa Paniisan	Bandung
+-7.11703	107.43565	15	Park	Kawah Putih - Ciwidey Bandung	Bandung
+-7.11723	107.41829	59	Other places	"Legok Kondang Village Lodge "different way to stay""	Jalan Legok Kondang
+-7.11724	107.41798	59	Other places	"Legok Kondang Village Lodge "different way to stay""	Jalan Legok Kondang
+-7.11727	107.42236	14	Hotel	Villa Jeruk Ciwidey	Jl. Ciwidey
+-7.11727	107.43547	65	Other places	D'Pupla	Bandung
+-7.11728	107.41779	41	Other places	Bukit Legok Kondang	Bandung
+-7.11729	107.41785	9	Hotel	Glamping Legok Kondang Lodge	Jl. Kurunangan
+-7.11738	107.41808	31	Other places	Habema Lake	Distrik Tailarek, Jayawijaya
+-7.11748	107.43529	16	School	Sdn Panundaan Rancabali	Bandung
+-7.11801	107.43883	39	Mosque	Masjid As Syifa	Panundaan
+-7.11805	107.43488	72	Other places	Sweety Strawberry Food	Jl. Raya Ciwidey - Rancabali No.km 08
+-7.11828	107.42756	8	Hotel	𝗩𝗜𝗟𝗟𝗔 & 𝗢𝗨𝗧𝗕𝗢𝗨𝗡𝗗 𝗖𝗜𝗪𝗜𝗗𝗘𝗬	Bandung
+-7.11835	107.49986	27	Sport	Barusen Hills	Jl. Lewiliang Bogor
+-7.11848	107.42531	5	Hotel	SDN Pasirluhur	Sdn Pasirluhur
+-7.11851	107.43422	33	Restaurant	Saung Katineung	Jl. Raya Patengan KM.5
+-7.11865	107.44646	24	Mosque	Masjid Uswatun Hasanah	Kubang, Sindang Kerta, Sugihmukti
+-7.11873	107.44649	21	Mosque	Masjid Nurus Salam	Jl. Kp. Muara
+-7.11901	107.49995	59	Other places	Villa Barusen Hills	
+-7.11927	107.43867	53	Other places	CIPTA GRAHA printing	Jalan Citiwu 07
+-7.11955	107.44108	13	Hotel	Villa Kopi Ciwidey, Homestay & Wisata Alam	Jl, Simpang Kendeng, Sugihmukti, Kec. Pasirjambu, Kabupaten
+-7.11982	107.43214	36	Restaurant	Bebek unti restaurant	Jl. Raya Ciwidey - Rancabali No.6
+-7.11992	107.43185	2	Restaurant	Rumah Makan Bebek Unti	Jalan Raya Ciwidey - Rancabali
+-7.11997	107.43201	2	Hotel	Puri Sakanti Nature Family Resort	Jl. Raya Ciwidey - Rancabali No.6
+-7.11999	107.44214	37	Cafe	Saung Pamekaran	Simpang Kendeng No.103
+-7.12024	107.46403	67	Other places	Paguyuban Saur Sepuh Pertiwi	Kp.cipongpok No.03/17
+-7.12029	107.44166	21	School	SDN Ciranjang 01	Bandung
+-7.12039	107.43282	21	Hotel	Car Wash N Motel Pondok Ngaso	Jl. Raya Ciwidey - Rancabali No.720
+-7.12053	107.42546	17	Hotel	Villa Pasir Luhur	Jl. Ciwidey - Patenggang, Pasir Luhut, Ciwidey
+-7.12053	107.44173	16	Government office	Kantor Desa Sugihmukti	Bandung
+-7.12060	107.49182	38	Sport	Lapang Sepak Bola Babakan	Bandung
+-7.12084	107.44162	61	Other places	Discotik	jl.sukajadi bandung
+-7.12090	107.42880	30	Other places	MTs PPI 219 Rancabali	Jalan Alamendah 2
+-7.12115	107.44371	28	Hotel	Saung Cantigi	Bandung
+-7.12133	107.43243	30	Shop	Regar Orchids	Jalan Raya Ciwidey - Patenggang KM 5 No. 730, Kampung Cilast
+-7.12139	107.42570	38	Cafe	Dava Samar Caffe	Jl. Alamendah
+-7.12155	107.42645	38	Restaurant	Saung Berkah	Jl. Raya Ciwidey - Rancabali
+-7.12159	107.42573	12	Restaurant	Teras Boedak Tiloe	Jl. Raya Ciwidey - Patengan No.803
+-7.12159	107.42639	28	Restaurant	Saung Boboko	Jl. Raya Ciwidey - Rancabali No.795
+-7.12169	107.42494	14	Cafe	Goedang Cof'Tea	Jl. Kurunangan
+-7.12169	107.42690	14	Restaurant	Garden berry resto	Jln rancabali - ciwidey km 06
+-7.12172	107.42411	45	Other places	dokter Tirawan Sutedja	Jl. Legok Kondang No.26
+-7.12176	107.44485	57	Other places	Kaca kaca	Jl Simpang Kendeng
+-7.12183	107.42706	0	Restaurant	Bambooberry Resto & Cafe	Jl. Raya Ciwidey - Rancabali No.KM 6
+-7.12185	107.43217	17	Restaurant	Warung Paluh Ciwidey	Bandung
+-7.12202	107.42887	23	Restaurant	Yuriberry	ciwidey km 5 no 782 alam endah, Rancabali
+-7.12205	107.42831	41	Park	Mulberry X berriesfamilly farm	Cilastari, RT.001/Rw022/RW.Desa :
+-7.12206	107.44822	43	Travel	𝓒𝓾𝓴𝓾𝓵 𝓢𝓾𝓷𝓻𝓲𝓼𝓮 𝓟𝓸𝓲𝓷𝓽, 𝓑𝓪𝓷𝓭𝓾𝓷𝓰	Jalan Sukaluyu 18
+-7.12208	107.42528	18	Mosque	Masjid Agung Alun Alun Ciwidey	Bandung
+-7.12230	107.42647	51	Other places	Pemandian Air Panas Ciwalini, Ciwidey Bandung	Ciwidey
+-7.12231	107.42752	8	Restaurant	Warung Nasi Situ Hyang	Jl. Raya Ciwidey - Rancabali No.795
+-7.12233	107.41809	5	Hotel	Bubu Jungle Resort & Resto	Jl. Raya Ciwidey - Rancabali Patenggang No.KM, RW.39
+-7.12243	107.42365	32	Bank	Bank Nusantara Parahyangan PT Tbk	Jalan Legok Kondang 36
+-7.12245	107.42328	17	Hotel	Villa Tagar Hidayah	Lebak Muncang, Ciwidey
+-7.12249	107.42764	-20	Gas station	SPBU 34-40909 Ciwidey	Ciwidey
+-7.12251	107.42901	8	School	Sekolah Menengah Pertama 1 Rancabalik	Bandung, Jalan Alamendah, Ciwidey, Indonesia
+-7.12259	107.42223	67	Other places	Fashion wanita	legok kunci rt 04/07
+-7.12259	107.46588	30	Other places	SMP Mekar Rahayu	Cicukang
+-7.12261	107.42012	39	Other places	My Imah Urang	VCHC+C3, Lebakmuncang, Kec. Ciwidey, Kabupaten Bandung, Jawa
+-7.12271	107.42320	55	Other places	Lebak muncang CiWiDey	Bandung
+-7.12271	107.42402	52	Other places	Penangkaran Rusa Rancaupas	Bumi Perkemahan Rancaupas
+-7.12275	107.42393	1	Hotel	Suka Rasa Endah Cottage	Jalan Babakan Jampang 820, Rt 01, Rw 17, KM 6, Ciwidey, Alam
+-7.12276	107.43299	10	Restaurant	Resto guest house Dan Kopi Luwak	Jl. Raya Ciwidey - Rancabali
+-7.12277	107.43303	25	Cafe	Careuh Coffee	Jl. Raya Ciwidey - Patengan
+-7.12282	107.42622	22	Hotel	Villa ciwidey	Bandung
+-7.12317	107.47382	31	Park	Bumi Kami	Bandung
+-7.12357	107.43088	12	Restaurant	Ikan Bakar Ciwidey	Jalan Raya Rancabali 83
+-7.12407	107.42277	9	Restaurant	Saung Gawir Restaurant	Jl. Raya Ciwidey - Rancabali No.KM.6
+-7.12497	107.43615	18	Hotel	Langkob City	Langkob,jawa Barat,indonesia
+-7.12522	107.42184	28	Other places	Panen Segar	Jl. Raya Ciwidey - Rancabali
+-7.12589	107.42133	1	Hotel	Silver Oak Family Guest House Ciwidey	Bandung
+-7.12608	107.42214	25	School	SMP Negeri 1 Rancabali	Jl. Legok Kondang No.95
+-7.12627	107.42207	29	Restaurant	Ranca bali steak & resto	Rancabali
+-7.12719	107.42004	24	Restaurant	Jifa's Capcin	190, Jl. Raya Ciwidey - Patengan
+-7.12731	107.42263	55	Other places	Strawberry Farm Ciwidey	Bandung
+-7.12740	107.41009	37	Other places	Ci Karancang	Bandung
+-7.12776	107.42717	18	Hotel	Langkob City	Langkob,jawa Barat,indonesia
+-7.12780	107.42197	12	Bank	Pasar Barutunggul	Alamendah
+-7.12795	107.41929	61	Other places	Sinapeul	Jl kp sinapeul, RW.11
+-7.12803	107.43269	38	Restaurant	Uje Cake and Catering	Bandung
+-7.12829	107.41920	9	Shop	Rizal Reload	Jl.Raya Ciwidey-Rancabali KM.7 No.890, sinapeul, Ciwidey
+-7.12873	107.41932	15	Restaurant	Dapur Seblak Teh Ike Sinapeul	Jl. Kurunangan
+-7.12916	107.43242	65	Other places	Cipanawa	Jl. Raya Ciwidey - Rancabali
+-7.12927	107.42015	1	Park	Ciwidey Park	Jalan Alamendah 11
+-7.12931	107.41946	33	Hotel	F&J Strawberry Farm and Bungalow	Bandung
+-7.12995	107.42602	14	School	Pesantren Al Ittifaq Ciburial Alamendah Rancabali Ciwidey	Kawasan Terpadu Pontren Al-Ittifaq
+-7.13021	107.42563	3	Restaurant	Kopontren Al Ittifaq	KP Jl. Ciburial, RT.03/RW.10
+-7.13027	107.40027	36	Other places	Gunung Tikukur	Bandung
+-7.13039	107.42592	4	Restaurant	Pesantren Al	Kawasan Terpadu Pontren Al-Ittifaq
+-7.13043	107.42710	26	Other places	MAS Alif Al-Ittifaq	Jl. Ciburial No.RT 03/10
+-7.13044	107.42650	42	School	Al-ittifaq	Bandung
+-7.13046	107.41921	1	Hotel	Ms Hotel Ciwidey	Bandung
+-7.13066	107.41206	24	Hotel	Patuha Ecotourism And Natural Attractions	Bandung
+-7.13069	107.41949	12	Bank	Pasar Barutunggul	Alamendah
+-7.13081	107.41896	34	Restaurant	BBQ Grill Home Service Ciwidey (sudutbarbekyu)	Jl. Kurunangan No.6
+-7.13093	107.41945	14	School	SMKN 1 Rancabali Kampus 2	Jalan Kurunangan 6
+-7.13108	107.41129	49	Other places	ranca_upas	Wisata Ciwidey Bandung Selatan, Jalan Raya Rancabali 2
+-7.13108	107.41159	32	Other places	Patuha Resort	Jl. Situ Patengan No.Km.8
+-7.13120	107.42038	39	Sport	Lapangan Sepak Bola Alamendah	Barutunggul No.km 05
+-7.13170	107.41952	29	Government office	Kantor Desa Alamendah	Jl. Raya Ciwidey - Patengan No.16
+-7.13175	107.41952	40	Other places	Puskesmas Rancabali	Jln Taman Unyil No.7
+-7.13203	107.41868	7	Hotel	Villa Batu Alam Endah	Jl. Raya Ciwidey - Rancabali
+-7.13229	107.41860	9	Hotel	Selaras Homestay Ciwidey	Jl. Raya Ciwidey - Patengan No.6
+-7.13243	107.41833	47	Other places	Katar Unit 06 Cipanawa	Kp.Cipanawa, Desa Alamendah, Kec.rancabali
+-7.13247	107.42033	19	School	SDN Barutunggul 02	Sdn Burutunggal 03, Jl. Alamendah No.26
+-7.13249	107.40842	40	Other places	ranca_upas	Bandung
+-7.13250	107.41833	41	Shop	ANAK MAMI Collection	Jalan Raya Ciwidey-Rancabali 29
+-7.13254	107.41949	46	Hotel	Home Stay Bah Carli	Jalan Alamendah 3
+-7.13259	107.42424	28	Hotel	Villa nurely	ciwidey
+-7.13280	107.41832	29	Other places	Kampung Strawberry Bungalow and Restaurant	Jalan Raya Ciwidey – Rancabali KM. 7 Panyocokan Ciwidey
+-7.13299	107.41854	10	Hotel	Kampoeng Strawberry	Jalan Raya Ciwidey - Rancabali KM 7
+-7.13301	107.42235	38	Restaurant	NURELY Strowbery	Jl. Alamendah
+-7.13303	107.42252	14	Shop	Warung Al Fazza	Jalan Alamendah
+-7.13315	107.41273	4	Cafe	Roots Koffie Punceling	
+-7.13326	107.41771	50	Other places	Kebun Strawberry 65	Jalan Raya Ciwidey - Patengan
+-7.13353	107.41273	13	Restaurant	Rasamala Cafe and Resto	Bandung
+-7.13462	107.41614	18	Restaurant	Barutunggul Ciwidey Bandung	Bandung
+-7.13485	107.40759	45	Other places	Strawberry Simpang Raya	Jalan Simpang Raya
+-7.13490	107.41595	28	Hotel	Penginapan villa hotel ciwidey valley	Ciwidey valley resort
+-7.13499	107.41600	27	Other places	Ciwidey Valley Resort	Ciwidey Valley Resort, Jl. Barutunggul No.KM. 17
+-7.13507	107.41459	14	Hotel	Soll Marina Hotel serpong	Jl Raya Serpong Km 7
+-7.13511	107.42624	9	Hotel	Ciwidey Homestay	Jalan Kampung Cibodas 1
+-7.13516	107.42852	42	Government office	Kartor RW 05 Cibodas	jalan cibodas
+-7.13521	107.42644	53	Other places	Metaglamp	Jalan Kampung Cibodas 2
+-7.13540	107.41668	27	Hotel	Pondok Gembyang Air Panas Alam	Jl. Raya Ciwidey - Patengan No.KM 38
+-7.13548	107.41659	15	Restaurant	Rumah Makan Pondok Gembyang	Jl. Raya Ciwidey - Patengan KM.38
+-7.13609	107.40665	10	Hotel	Emte Highland Resort	Jalan Raya Ciwidey-Rancabali
+-7.13609	107.40665	26	Hotel	Patuha Ecotourism And Natural Attractions	Bandung
+-7.13657	107.42628	43	Other places	Pondok Pesantren Al Ittifaq	Ciburial, Alam Endah, Rancabali, Alamendah, Kec. Rancabali
+-7.13690	107.45979	37	Other places	Ci Genteng	
+-7.13722	107.41634	30	Park	Punceuling Camp	Bandung
+-7.13864	107.40162	13	Restaurant	eMTe Highland Resort	Bandung Kabupaten
+-7.13889	107.41251	43	Other places	Pasir Punceling	Bandung
+-7.13989	107.40009	47	Shop	Kios Endah Jaya	Jalan Babakan Jampang 885
+-7.14027	107.40044	30	Restaurant	Cigadog Lestari	Ciwidey
+-7.14070	107.40057	10	Hotel	Cigadog Residence	Jl. Raya Ciwidey - Patengan
+-7.14121	107.41625	11	Restaurant	Pinisi Resto Ciwidey	situ patenggang, ciwidey
+-7.14121	107.41625	52	Other places	Penangkaran Rusa Rancaupas	Bumi Perkemahan Rancaupas
+-7.14147	107.41538	30	Park	Punceuling Camp	Bandung
+-7.14370	107.43010	37	Other places	Ci Widey (periodiskt vattendrag)	Bandung
+-7.14420	107.40600	54	Other places	Ciwalini Hot Spring	Patengan
+-7.14550	107.46180	37	Other places	Ci Londok	Tenjolaya
+-7.14622	107.42570	57	Other places	Sarekat Kopi indonesia	Bandung
+-7.14697	107.44973	6	Park	Barusen Hills	Gambung Ciwidey, Cisondari, Kec. Pasirjambu, Kabupaten Bandu
+-7.14917	107.40555	37	Other places	Gunung Batukorsi	Bandung
+-7.15628	107.43776	39	Other places	Pasir Tanjakanbima	Bandung
+-7.15638	107.43804	41	Other places	Pasir Taneuhhideung	Bandung
+-7.15750	107.45194	39	Other places	Gunung Parung	Bandung
+-7.16568	107.40227	52	Other places	White Crater	Patengan
+-7.16645	107.40405	15	Park	Kawah Putih	Jalan White crater
+-7.16654	107.40214	43	Travel	Sunan Ibu Kawah Putih	Rancabali
+-7.16811	107.40065	57	Other places	Sunan Ibu Sunrise Point	Bandung
+-7.17221	107.40076	46	Other places	PT Agri Wangi Sentosa - Patuahwattee Tea Plantation	Ciwidey
+-7.17388	107.45721	37	Other places	Gunung Puncaklawang	Bandung
+-7.17972	107.42722	38	Other places	Project Patuha Unit-1 Geothermal Power Plant	Patuha
+-7.18056	107.40194	36	Other places	Gunung Patuha II	Bandung
+-7.18083	107.48277	38	Other places	Gunung Careuh	Bandung
+-7.18166	107.43445	39	Other places	Gunung Urug	Bandung
+-7.18262	107.42130	38	Other places	Project Patuha Unit-1 Geothermal Power Plant	Patuha
+-7.18272	107.42128	38	Other places	Project Patuha Unit-1 Geothermal Power Plant	Patuha
+-7.19220	107.44569	36	Other places	Ci Karang (periodiskt vattendrag i Indonesien, Jawa Barat, lat -7,19	
+-7.19260	107.43899	37	Other places	Ci Lenggang	
+-7.19480	107.46840	40	Other places	Ci Kasur	Tenjolaya
+-7.19524	107.49436	36	Other places	Gunung Waringin	Bandung
+-7.19637	107.42953	43	Other places	LKP & Playgroup Tunas Unggul	Jalan Bkr 68
+-7.19637	107.47491	37	Other places	Gunung Dewata	Bandung
+-7.19667	107.42999	14	School	SMP Negeri 9 Banjar	Jalan raya batulawang
+-7.19667	107.42999	14	Sport	Saung Panah	Jalan Dr Husein Kartasasmita 126
+-7.19667	107.42999	34	Other places	MTs Al-Azhar Citangkolo	Jl.pesantren No.02 Citangkolo Kujangsari Kec.Langensari Kota
+-7.19667	107.42999	41	Other places	Limbah alam	rt13 RW 03 DUSUN PASIRNAGARA DESA CIBEUREUM kec Banjar
+-7.19667	107.42999	43	Other places	Cv.harlena persada	jl.cimargas-banjar km6 kampung cipariuk rt01/rw01 desa negla
+-7.19806	107.44693	46	Other places	Pasir Cacing	Bandung
+-7.19866	107.43786	37	Other places	Ci Pandak	Bandung
+-7.19938	107.46126	58	Other places	Chakra Dewata, PT	Ds. Tenjolaya, Pasir Jambu

@@ -1,0 +1,1679 @@
+-1.50168	103.60589	31	School	SD 100/IX Jambi Tulo	Maro Sebo
+-1.50930	103.66553	41	Shop	Warkop Mbak Jum Aselole	Unnamed Rd No.Kec
+-1.51088	103.66508	38	Other places	PT.BNP	Muaro Jambi
+-1.51378	103.67284	65	Other places	Musim Mas PT	Jalan Raya Pelabuhan Talang Duku
+-1.51474	103.66250	54	Other places	PT KTN	Jambi
+-1.51882	103.66934	39	Travel	Indonesia Port Corporation || Pelabuhan Indonesia II (Persero) Cab. Ja	Muaro Jambi
+-1.51942	103.67032	61	Other places	Cv.perintis Lintas Talang Duku (Pelita Group)	Desa
+-1.52015	103.65952	39	Shop	Eurasiawood Industries	Talang Duku, Tebat Patah
+-1.52385	103.66959	68	Other places	KBPC	Taman Rajo
+-1.53238	103.66550	39	Church	Mesjid Jami'atus Saadah	Muaro Jambi
+-1.53307	103.61066	39	Other places	Bank BRI Unit sidomukti Cs_0811342428	Jl Sultan Thaha
+-1.53498	103.66136	37	Other places	Pondok Pesantren Darut Tauhid Muara Kumpeh Jambi	Jl.Pelabuhan Talang Duku Muara Kumpeh Jambi-Indonesia
+-1.53770	103.66238	31	Other places	MAN 3 Muaro Jambi	Jl. Pelabuhan Talang Duku No.RT.006
+-1.54420	103.66027	35	Mosque	Masjid Nurul Hidayah Talang Duku	Djambi
+-1.54464	103.64931	8	Shop	PT. Sabang Raya Indah Dock & Yard	Kebun Raya Jambi, Jalan Padang km 138
+-1.54744	103.65740	41	Other places	Pelabuhan Batubara Pt.prima Dito Nusantara pt.pdn	Djambi
+-1.55066	103.65386	35	Other places	Pelabuhan PT Universal Support	Kumpeh
+-1.55353	103.65889	35	Other places	Pelabuhan PT Universal Support	Kumpeh
+-1.55664	103.64359	36	Other places	Jembatan Batanghari II (Auduri 2)	Jl. Jembatan Batanghari II
+-1.55703	103.63222	25	Cafe	RTRI Group	Jl. KH. A. Majid, RT.05
+-1.55731	103.66628	34	Shop	Pemancingan Tirta Bumi	Kumpeh Ulu
+-1.55758	103.62990	1	School	Pondok Pesantren Al Jauharen	Jl.KH.A.Majid RT 04 kelurahan tanjung johor kecamatan pelaya
+-1.55887	103.67789	39	Other places	Sekretariat Bp Pudak Lentera Milenial	Jl. Rawa Pudak, Pudak, Kumpeh Ulu, Muaro Jambi
+-1.56178	103.65601	19	Restaurant	Seblak teteh ina	Jl.pelabuhan
+-1.56257	103.67006	62	Other places	Madrasah Darul Quran Azzikri	Muaro Jambi
+-1.56269	103.65598	13	Travel	Pangkalan Ojek Simpang Muaro Kumpeh	Jambi
+-1.56282	103.65629	33	Beauty and barber	Aldi Salon	Jl. Desa Pudak
+-1.56291	103.65733	31	Other places	TK Khalifah PULAU Mentaro Kumpeh	Jalan Jambi-Suak Kandis 44
+-1.56296	103.65615	41	School	LKP Cepat Srijaya	Jl. Jambi Suak Kandis Jl. Desa Pudak No.KM 06
+-1.56306	103.65717	41	Other places	UPTD Puskesmas Rawat Inap Muara Kumpeh	Jl. Jambi Suak Kandis No.KM.6
+-1.56316	103.65713	16	Hospital	Puskesmas Induk Kumpeh	Puskemas Perawasan Muara Kumpeh
+-1.56320	103.65897	5	School	ponpesjauharulfalahalislamy	Jl. Jambi Suak Kandis KM. 19 Desa Sungai Terap
+-1.56333	103.65810	17	Sport	Muaroo Kumpeh City	Jambi
+-1.56375	103.65683	26	Other places	Pon-Pes Kumpeh Daaru Attauhiid	Jl.Jambi-Suak Kandis Km 6
+-1.56394	103.66061	54	Other places	Pos DAMKAR KUMPE ULU	Jalan Jambi-Suak Kandis 44
+-1.56433	103.66590	42	Restaurant	Citra Restoran	Jalan Jambi
+-1.56435	103.64647	54	Other places	X Multimedia SMKN 1 Sungai penuh	Kota sungai penuh
+-1.56460	103.64661	5	Restaurant	Pure Pesanggrahan	Jl. Raden Fatah
+-1.56473	103.66588	8	Government office	Kantor Camat Kumpeh Ulu	Jalan Jambi-Suak Kandis
+-1.56492	103.64687	14	Cafe	Mbiyen Kopi	Jalan Raden Fatah, Sejinjang, East Jambi, Jambi City
+-1.56512	103.66641	34	Shop	Toko Surya Kumpeh	Muaro Jambi
+-1.56532	103.65714	34	Other places	Pondok Pesantren Darut Tauhid Muara Kumpeh Jambi	Jl.Pelabuhan Talang Duku Muara Kumpeh Jambi-Indonesia
+-1.56538	103.66708	34	Shop	Merpati Ring Ryu	Muaro Jambi
+-1.56593	103.64873	24	Government office	Kantor Kelurahan Sijenjang ,kecamatan Jambi Timur Kota Jambi	Jambi
+-1.56622	103.64909	52	Other places	Terminal Angdes Sijenjang	Jambi
+-1.56638	103.67223	3	Minimarket	SRC.Raya Pulau Mentaro	Jambi suak-kandis KM 45 desa pulau mentaro
+-1.56674	103.67838	27	Restaurant	Bakso Palapan	Kumpeh Ulu
+-1.56689	103.67850	41	Other places	CMBK Club Mantenan Big Kumpeh	Jalan Jambi-Suak Kandis 4
+-1.56705	103.64926	53	Other places	SDN Negeri 162 Rayon 23	Jambi
+-1.56725	103.68993	18	Restaurant	Kota Karang City	Jambi
+-1.56727	103.64962	42	Other places	Cucian Motor-Mobil Kirana Wash Sejinjang	Jln.Raden FattaH Rt.05 Sejinjang - Jambi Timur
+-1.56732	103.68134	18	Restaurant	Bay Mart	Unnamed Road
+-1.56761	103.65295	4	Mosque	Masjid Ar-Rafah Ma. Kumpeh	Jl. Pelabuhan Talang Duku No.51
+-1.56762	103.68218	7	Restaurant	Bakso Mulyo	Unnamed Road
+-1.56763	103.64899	24	Restaurant	Nasi UDUK VIVI Sejinjang	Jambi
+-1.56767	103.64845	58	Other places	TK Darmawanita	JL. Kom L Yos Sudarso, No. 94, 37361
+-1.56772	103.64980	33	Restaurant	Mie AyAm Bakso Ayo Mampir	Jambi
+-1.56776	103.65044	47	Restaurant	Toko TE	Jalan Pelabuhan Talang Duku, Sijinjang, Jambi Timur
+-1.56780	103.68617	18	Government office	Kantor Kepala Desa Kota Karang	Jalan Jambi-Suak Kandis
+-1.56792	103.65255	35	Other places	Jembatan Kumpeh	Jambi
+-1.56797	103.65112	12	Restaurant	Fresh Hill	Jalan Yos Sudarso
+-1.56843	103.62555	72	Other places	Delapan photography	Jl.temenggung jakfar Rt.03 kel. Tahtul yaman kec. Pelayangan
+-1.56889	103.64722	1	Shop	Tropi Mart Sijenjang	Jalan Yos Sudarso
+-1.56961	103.68763	45	Other places	Kota karang	Jl. Jambi Suak Kandis No.9
+-1.56966	103.62292	52	Other places	Bengkel Poros Desa	Desa Panca Bakti
+-1.56966	103.62292	52	Other places	Wahana Panca Bakti 2023	Desa Panca Bakti
+-1.56993	103.62268	28	Restaurant	sangdewa.jb	Jl.KH.A.Majid Rt.05 Kel.Tahtul Yaman
+-1.57006	103.63528	64	Other places	Lingga Harapan PD	Jalan Raden Patah, Rt. 04
+-1.57011	103.63393	52	Other places	SMP Negeri 23 Jambi	Jalan Raden Fatah
+-1.57033	103.64601	34	Shop	Toko Kerajinan Wong Ndeso	Jl. Yos Sudarso
+-1.57076	103.64542	4	Shop	Toko Gembira kota jambi	Jalan Yos Sudarso 8
+-1.57080	103.64539	47	Sport	Sumini Bengkel	Jalan Kom L Yos Sudarso 8
+-1.57085	103.64998	58	Other places	Pasar Tradisional 46	Jl. Lkr. Timur II
+-1.57114	103.63264	23	School	SD Negeri 162 Kota Jambi	Jl. Raden Fatah RT.05 Kel.Sijenjang Kec. Jambi Timur Kota Ja
+-1.57117	103.64548	27	Other places	PT Mitra Mandiri Tower	Jl. Yos Sudarso
+-1.57168	103.64519	36	School	SD Negeri 82	Jalan Yosephat Sudarso
+-1.57204	103.63251	28	School	Madrasah Tsanawiyah Negeri Sijenjang	Jalan Raden Fatah
+-1.57217	103.64423	2	Mosque	Masjid Ar Rahmah	Jl. Yos Sudarso No.28b
+-1.57232	103.64468	8	Shop	NR Fashion	Jl. Yos Sudarso No.28b
+-1.57255	103.64339	18	Restaurant	Es krim kumpeh	Jalan Yos Sudarso 55
+-1.57300	103.62012	27	Park	Tahtul Yaman Kota Jambi Sebrang "Taman Kojase"	jambi
+-1.57327	103.64316	28	Other places	PT. Lingga Harapan Arthess	Jl. Yos Sudarso RT.05 Kel. Sejenjang Kec. Jambi Timur Kota J
+-1.57350	103.62777	38	Other places	CV. Putra Batang	Jl. Pelabuhan
+-1.57386	103.60311	64	Other places	Nisart Wedding	Jl. KH. M. Thayib No.36
+-1.57391	103.60154	6	School	MTs Negeri Olak Kemang	Jl. KH. Hasan Anang No.59
+-1.57416	103.60881	6	School	Senior High School 7 Jambi	Jalan KH. M. Zuhdi, Ulu Gedong, Danau Teluk
+-1.57422	103.63882	18	Restaurant	Ayam Geprek	Depan fresh hill saejinjang
+-1.57440	103.60136	18	Government office	KUA Kecamatan Danau Teluk Kota Jambi	Jambi
+-1.57472	103.61040	72	Other places	Fitri Digital kreator	Jln kh m zuhdi
+-1.57473	103.61974	47	Church	Makam Al Habib Husin bin Ahmad Baraqbah	Jl. H. Tomok
+-1.57475	103.61115	27	Restaurant	Warung zalfa oca	Jalan Sungai Gelam 6
+-1.57475	103.61115	29	School	walipeetu	jl. K.H. M Arsyad Sitte
+-1.57494	103.62788	43	Other places	Batanghari Tembesi PT	Jalan Raden Patah
+-1.57522	103.61423	53	Beauty and barber	Sr12 skin care muara bungo	jalan batang hari
+-1.57566	103.64028	22	Restaurant	Bakso Bengawan Solo	Jl. Yos Sudarso No.28
+-1.57568	103.62043	51	Other places	Puskesmas Tahtul Yaman	Jl. H. Tomok
+-1.57610	103.62672	39	Other places	PT. Hok Tong	Jl. Raden Fatah No.RT.07
+-1.57612	103.61237	48	Other places	Jembatan Ijo Bento Berayun	Jl. KH. M. Zuhdi
+-1.57624	103.63978	5	School	Smk Veteran Jambi	Jalan Yos Sudarso 8
+-1.57625	103.63961	23	Cafe	Cafe dirty's jambi	jalaln yos sudarso sijenjang
+-1.57625	103.63961	4	School	SMK Negeri 9 Merangin	JL. Sultan Thaha No : 02 Desa Tambang Emas A1
+-1.57625	103.63961	4	Shop	Toko Gembira kota jambi	Jalan Yos Sudarso 8
+-1.57719	103.60100	30	Other places	SD Negeri 54 Kota Jambi	Jalan KH Hasan Anang 36
+-1.57719	103.60100	45	Other places	SD Negeri 54 Kota Jambi	Jln. KH. Hasan Anang No.28, RT.08, Kel. Olak Kemang, Kec. Da
+-1.57745	103.63957	39	Other places	Pabrik Air Aki DuA Lampu Atom	Jl. Yos sudarso no 56
+-1.57831	103.60657	28	Mosque	Masjid Al Aqsho	Tlk
+-1.57834	103.63821	41	Restaurant	Delico Ice Cream Kumpeh	Jambi
+-1.57891	103.65079	45	Shop	Wana Perintis. PT	Jalan Orang Kayo Pingai 103
+-1.57898	103.61028	46	Shop	Bogor Toko	Jalan Mr M Roem 28
+-1.57930	103.60169	12	Government office	Kantor Camat Danau Teluk Kota Jambi	Jambi
+-1.57962	103.65083	92	ATM	ATM Bank Central Asia	Jalan Orang Kayo Pingai, Talang Banjar
+-1.57980	103.61774	46	Other places	Angkasa Raya Djambi	Jalan KH Ahmad Tomok 42
+-1.57983	103.61874	36	Other places	Polsek Pelayangan	Kode Pos, Jl. H. Tomok
+-1.58012	103.60186	8	School	Sekolah Menengah Pertama Negeri 3 Kota Jambi	Jl. KH. Hasan Anang
+-1.58057	103.68056	26	Shop	Subur Pudak	Jalan Kumpeh Ulu 7
+-1.58075	103.62695	43	Restaurant	Rumah tempoyak	Jl. Raden Fattah
+-1.58095	103.60201	1	Hospital	RSUD H. Abdurrahman Sayoeti	Jl. KH. Hasan Anang, Olak Kemang, Danau Tlk., Kota Jambi, Ja
+-1.58143	103.63711	31	Sport	Taman Nasional Berbak	Jalan Kom L Yos Sudarso Km 4
+-1.58158	103.60550	43	Church	Pusat Pengajian Majelis Sirojutholibin	Jl. K.H. A. Somad
+-1.58164	103.60770	54	Other places	Bmb Foto Copy	Jambi
+-1.58164	103.60770	7	Health	Dinas Kesehatan Kabupaten Kerinci	Jambi
+-1.58182	103.60911	45	Beauty and barber	Stokis HWI Jambi	Jl. KH. A Somad RT.07 Kel.Ulu gedong Kec.Danau teluk
+-1.58187	103.62344	37	Other places	PT. Pertamina (persero) Terminal BBM Jambi	Kasang
+-1.58223	103.61314	26	School	PONPES Darul Muhtadin	Jambi
+-1.58236	103.60638	49	Travel	Kampung wisata ulugedong	jambi
+-1.58272	103.61497	61	Other places	KUA Pelayangan	Jl. K.H A. Shomad
+-1.58307	103.61532	29	Other places	Kecamatan Pelayangan	Jalan K H A Somad 1
+-1.58330	103.63541	27	Government office	KPPBC madya tipe B Jambi	Jalan Yos Sudarso 3
+-1.58333	103.61665	13	Government office	Jambi province	Jambi
+-1.58340	103.63487	6	School	TK Kartika II-25	Jl. Yos Sudarso No.42
+-1.58364	103.62590	25	School	SD Negeri 190	Jambi
+-1.58373	103.60323	57	Other places	Man Olak Kemang Jambi	JL.KH. HASAN ANANG
+-1.58376	103.63426	20	Government office	Batalyon Infanteri Raider 142	Jambi
+-1.58393	103.61507	28	Shop	IWAPI Jambi Batik Jambi " Angso Putih "	Jalan K H M Jafar 17
+-1.58394	103.63265	40	Other places	Tunasraya Nursery Jambi Official	Jl. Yos Soedarso, Jambi Timur
+-1.58395	103.63264	18	Restaurant	jhonnia.cafe	Jln.yossudarso
+-1.58402	103.61069	20	Cafe	Metamor Coffee	Jalan Lintas Tebo-Bungo Km.4, Tebo Tengah, Jambi
+-1.58403	103.62954	47	Shop	Bata Toko	Jalan Sultan Taha 71
+-1.58410	103.63053	41	Shop	Saudara Busana Toko	Jl. Yos Sudarso No.59
+-1.58411	103.61227	53	Other places	Basecamp Forum Indonesia Muda Regional Jambi	Jl. K.H. M. Ja'far
+-1.58411	103.63108	5	Gas station	Pertamina Trans Kontinental. PT	Jl. Yos Sudarso No.36
+-1.58419	103.61449	8	Pharmacy	Toko Obat ChaCha	Jl. KH. M. Ja'afar
+-1.58429	103.60139	17	Shop	Raff Plastik & Tbk	Dekat Kantor Pos, Jl. KH. Hasan Anang No.RT 4, Olak Kemang
+-1.58430	103.61446	30	Car and motorbike	Haviz Motor	jl. kh. m. ja'afar kel.arab melayu kec. pelayangan
+-1.58430	103.63260	4	School	SMK Negeri 9 Merangin	JL. Sultan Thaha No : 02 Desa Tambang Emas A1
+-1.58431	103.63031	71	Other places	TB Very Jaya	Jalan Sultan Thaha 53
+-1.58431	103.63032	39	Hotel	Anda Jaya Hotel	Jalan Sultan Thaha 135
+-1.58438	103.67453	24	Mosque	mushola Nurul iman	Muaro Jambi
+-1.58444	103.63097	42	Other places	Pln Up3 Jambi	Jambi
+-1.58444	103.63097	47	Restaurant	Madu Murni Jambi	jambi
+-1.58444	103.63097	66	Other places	Perumahan Griya Ananda	Jambi
+-1.58444	103.63097	66	Other places	Shraya Living	Jambi
+-1.58444	103.63097	66	Other places	Tanah Rumah Jambi	Jambi
+-1.58444	103.63097	68	Other places	Smatourtravel	Jambi
+-1.58444	103.63097	69	Car and motorbike	DITA HONDA Wiltop	Jambi
+-1.58444	103.63097	69	Car and motorbike	Jasuma Daihatsu Sipin Jambi	Jambi
+-1.58444	103.63097	69	Car and motorbike	Zay Astra Daihatsu Jambi	Jambi
+-1.58444	103.63097	69	Other places	Omiy AI	Jambi
+-1.58444	103.63097	70	Other places	Modal Usaha	JAMBI
+-1.58444	103.63097	71	Other places	Defri Mandala Pinjaman dana tunai	JAMBI
+-1.58444	103.63097	71	Other places	Ettaku Residence	Jambi
+-1.58444	103.63097	72	Other places	Jasa konsultan pajak	jambi
+-1.58444	103.63097	72	Other places	Puspa Sales Advisor Jambi	Jambi
+-1.58444	103.63097	73	Other places	Fatamo.id	Jambi
+-1.58444	103.63106	46	Restaurant	Pembasmi Naga	jambi
+-1.58445	103.62806	41	Cafe	SKY Garden Cafe	Jalan Sultan Thaha 6
+-1.58454	103.62807	54	Other places	Sadewi Justice Law Firm	Jalan Raden Pamuk 58
+-1.58457	103.61373	28	Restaurant	Ancol Kota Jambi	Jalan K H M Jafar
+-1.58460	103.61320	7	Restaurant	Hisana Fried Chicken Arab Melayu	Seberang Jambi ID, Jl. KH. M. Ja'afar
+-1.58461	103.63087	30	Cafe	Warung Kopi Mujur	Jl. Yos Sudarso No.59
+-1.58473	103.62643	57	Sport	DEC Xpress Kota Jambi	Jalan Raden Pamuk 3
+-1.58473	103.62643	68	Other places	baruna	Jalan Raden Pamuk 3
+-1.58473	103.62849	29	Other places	Toko Aseng Buah	Jalan Raden Pamuk
+-1.58475	103.61398	46	Other places	Jembatan Pedestrian	Jambi
+-1.58475	103.62884	18	Shop	Planet Surf	Jalan Sultan Thaha 17
+-1.58478	103.61244	14	Mosque	Masjid Jami' Baalawy	Jln. KH. M. Jaafar No.16 Kel. Arab Melayu Kec. Pelayangan Ko
+-1.58478	103.62934	22	Restaurant	Warung Kito Sijenjang	Jalan Yos Sudarso 1
+-1.58482	103.61497	26	Government office	Desa Lubuk Lawas	Jln. M. Darwis
+-1.58485	103.60920	21	Shop	Sanggar Batik Jambi Mawarda	JL. KH M. Jakfar, Mudung Laut, Pelayangan
+-1.58486	103.62912	27	Bank	Bank Mega Syariah	Jalan Sultan Thaha Sjaifuddin, Komplek Ruko WTC Batanghari B
+-1.58487	103.63026	21	Restaurant	Soto Betawi and Sate Buk Wati	Kasang
+-1.58488	103.61201	32	Car and motorbike	gentala_speedshop	Genss accessories\nJl. K.H. A. Somad No.1, Ulu Gedong, Danau
+-1.58492	103.68783	19	Shop	Distributor Resmi Moreskin Lip Cream Matte NASA 082269914599	Jalan Raya Kasang Pudak
+-1.58492	103.68783	19	Shop	Pupuk cair organik nasa kasang pudak 082269914599	Jalan Raya Kasang Pudak
+-1.58494	103.62093	53	Other places	Pelabuhan Pasir Kasang	Jambi
+-1.58500	103.62552	42	Restaurant	RestuMama	Rumah
+-1.58503	103.63311	15	Government office	Kantor Kelurahan Kasang Jaya	Jambi
+-1.58505	103.60036	29	Other places	MTs Putri As'ad	Jl. K.H.A. Qodir Ibrahim No.45
+-1.58508	103.62061	43	Other places	Tepian Sungai Batanghari	Jambi
+-1.58512	103.62419	43	Other places	Pondok Lintang jbi	Perumahan Rialita Regency A_07 Kasang Pudak
+-1.58515	103.62849	47	Restaurant	Pindang II Putri Rumah Makan	Jalan Brigjen Katamso 40
+-1.58518	103.61185	54	Mosque	Masjid Nurul Falah	Jalan K H M Jafar 6
+-1.58521	103.60249	18	Mosque	Masjid Ihsaniyah Seberang Kota Jambi	Jalan Kh. Ibrahim
+-1.58523	103.60239	44	Other places	Pondok Pesantren As'ad	Jalan K H Ibrahim 45
+-1.58524	103.62336	46	Other places	Jerambah mekar lestari & puri angsa asri 2	Jalan Raden Pamuk
+-1.58527	103.60384	49	Travel	Darmawan Tour & Travel Jambi	Jalan K H Ibrahim 36
+-1.58527	103.61020	37	Shop	Pengrajin Batik Jambi Al Hadad	Jambi
+-1.58536	103.62605	38	Other places	Pasar Inpres Kasang Jambi	Jambi
+-1.58540	103.62342	10	Shop	Ramayana WTC jambi	Jambi
+-1.58540	103.62587	27	Bank	Bank Bri	Jl. Dokter Setia Budi
+-1.58540	103.68739	37	Other places	Klinik Pratama Dewi	Jalan Raya Kasang Pudak
+-1.58541	103.62343	43	Other places	Terminal BBM Pertamina Jambi	Jl. Raden Pamuk
+-1.58541	103.63318	18	Minimarket	S.a.j	Jalan Prabu Siliwangi
+-1.58542	103.62342	53	Other places	Tepian Batang Hari Rivers	Jalan Sultan Thaha
+-1.58556	103.62130	70	Other places	Rahu Vision	Jambi
+-1.58559	103.60490	37	Mosque	Masjid Raudhotul Jannah	Jl. K. H. Ibrahim No.RT.01
+-1.58559	103.62544	14	Bank	Bri Cs_0811342428 unit Kasang Jaya	Jl. Dokter Setia Budi Kasang, Kec. Jambi
+-1.58561	103.63775	65	Beauty and barber	Shoebath	Jl. Prabu Siliwangi
+-1.58562	103.62142	41	Other places	Kubera Property	Jalan Raden Pamuk 48
+-1.58578	103.61019	4	Shop	Sanggar Batik Selaras	Jalan KH Jakfar Mudung Laut - Pelayangan
+-1.58582	103.63560	53	Other places	PT Agri Yasa Abadi	Jalan Prabu Siliwangi 019
+-1.58590	103.63409	43	School	Sdn 60 Kota Jambi	Jalan Prabu Siliwangi 012
+-1.58594	103.61993	48	Shop	Quenzha interior design	Kasang
+-1.58595	103.63301	28	Government office	Biro Jasa Bahriatul	RT 07
+-1.58599	103.60600	25	Shop	Batik Jambi Zhorif	Jl. K. H. Ibrahim
+-1.58599	103.62009	42	Beauty and barber	Citra Beauty Salon	Jl. Raden Pamuk No.36
+-1.58602	103.63521	52	Other places	Ican puyuh kasang	Jalan Prabu Siliwangi 09
+-1.58606	103.63572	27	School	SD Negeri 60/IV	Jl. Prabu Siliwangi
+-1.58617	103.68643	39	Shop	Vinnaka Hijab	Muaro Jambi
+-1.58620	103.61958	44	Other places	Sungai Batang Hari	Angso duo
+-1.58628	103.63824	28	School	SMP Negeri 12 Kota Jambi	Jl. Prabu Siliwangi No.36141
+-1.58637	103.68692	21	Shop	Toko CAHAYA BARU sungai bahar unit 22	pasar unit 22, sungai bahar
+-1.58640	103.63683	67	Beauty and barber	desymakeupjbi_	Jl. Prabu Siliwangi, RT.12/RW.No.36
+-1.58647	103.62788	72	Other places	Galih photography	Lrg. Kartika
+-1.58649	103.62951	42	Other places	Pt. Puninar Logistics, Jln. Jambi - Palembang Km 12 Pondok Meja Jambi	Jalan Batas Jambi-Pal Sepuluh KM/15
+-1.58649	103.65215	9	School	SD Negeri 84	Jalan Orang Kayo Pingai 6
+-1.58661	103.62627	27	Restaurant	Rm Aneka Sari Jambi	Jalan Dr Setia Budi 39
+-1.58674	103.61977	43	Other places	PT Pertamina Ep Asset 1 Jambi Kasang Ancol	Jambi
+-1.58684	103.68779	63	Other places	SMP, SMA, SMK Darma Pertiwi	JL TUGU AMD RT 06
+-1.58695	103.62911	14	Mosque	Masjid Al-Ikhlash	Jl. Brigjend Katamso, rt:03, Kasang Jaya, Jambi Timur, 36141
+-1.58707	103.61685	37	Other places	Menara Gentala Arasy	Jambi Seberang
+-1.58715	103.62896	14	School	Bunda Jambi	Jalan Brigjen Katamso 54
+-1.58721	103.61884	25	Government office	Rumah Dinas KAPOLDA Jambi	Tim. Kasang Kec. Jambi Tim
+-1.58724	103.64068	68	Other places	Werang	Jambi
+-1.58726	103.62800	25	Cafe	Dine & Chat, K. Jeruk	Jambi
+-1.58731	103.62389	45	Shop	Dunia Keramik Toko	Jalan Dr Setiabudi 25
+-1.58732	103.63917	7	School	TK Mardhinah	Jl. Prabu Siliwangi
+-1.58734	103.61834	30	Restaurant	Jajanan Kaki 5 Ancol Jambi	Jalan Raden Mattaher
+-1.58734	103.62632	17	Mosque	Masjid Istiqamah Kasang	Jambi
+-1.58750	103.62672	27	Mosque	Masjid Istiqomah Muhammadiyah	Jl. Guntur No.02, RT.08/RW.08
+-1.58756	103.63996	31	Mosque	Masjid Darussalam	Jalan Prabu Siliwangi 24
+-1.58761	103.62655	6	School	SMK Muhammadiyah Kota Jambi	Jl. Guntur No.02, RT.08
+-1.58767	103.62910	50	Car and motorbike	Cucian Mobil UB	Jambi
+-1.58773	103.62916	22	Shop	AJ Interior	Jl. Brigjend Katamso
+-1.58773	103.63937	30	School	SD Negeri 197	Jambi
+-1.58775	103.61932	42	Other places	Hiswana Migas Jambi	Jl. Fatmawati No.19
+-1.58783	103.61786	42	Other places	Ancol Tanggo Rajo	Jalan Sultan Thaha
+-1.58784	103.62910	59	Other places	rengginang ubi eyang	Jl. Brigjend Katamso No.RT.12
+-1.58785	103.62353	25	Restaurant	Kwetiau Aliang	Jl. Dokter Setia Budi
+-1.58785	103.62543	34	Hospital	Rumah Sakit Budhi Graha	Jalan Dr Setiabudi 5
+-1.58789	103.62359	27	Government office	SDN Bukitsari	bukitsari
+-1.58794	103.62275	28	Restaurant	Kantin Enie	Jln Panglima Polim
+-1.58801	103.62904	70	Car and motorbike	Poles kaca jambi	Jl. Brigjend Katamso No.54
+-1.58803	103.61757	48	Other places	Tanggo Rajo	Jl. Raden Pamuk No.20-21
+-1.58815	103.62374	39	School	Lucky House	Tim
+-1.58817	103.64013	35	Beauty and barber	Griya Cantikku	Jl. Prabu Siliwangi
+-1.58818	103.61840	5	Government office	Rumah Dinas Gubernur Propinsi Jambi	Jalan Sultan Thaha 1
+-1.58823	103.61761	40	Shop	rumah plafon Jambi	Jambi
+-1.58826	103.62003	63	Other places	Tanjung Johor Wood Industry	Jalan RS Fatmawati 25
+-1.58830	103.61651	52	Other places	Kawasan Wisata Tanggo Rajo	Jalan Sultan Thaha
+-1.58841	103.64146	44	Restaurant	Ibrahim	Pasar Kasang, JL. Setia Budi, Kios B No. 25 A, Jambi Timur
+-1.58849	103.61582	33	Sport	Legend Billiard	Mall Wtc Batanghari, Jalan Sultan Thaha 17
+-1.58853	103.61584	27	Park	Tahtul Yaman Kota Jambi Sebrang "Taman Kojase"	jambi
+-1.58856	103.61686	34	Other places	Jembatan Gentala Arasy Jambi	Jembatan Gentala Arasy, Jambi
+-1.58861	103.61636	30	Restaurant	Kedai MUI WTC	WTC Batanghari Blok BH 23, RW.27
+-1.58861	103.62673	16	Government office	Kantor Lurah Kelurahan Kasang	Tim
+-1.58863	103.61706	39	Other places	Btn kantor cabang jelutung Cs_083187065050	Jalan sumatra no 1 Jelutung
+-1.58864	103.61548	14	Restaurant	Jigo Ramen WTC Batanghari	Jalan Sultan Thaha 17 WTC Batang Hari - Ground Floor, Kota J
+-1.58867	103.61603	74	ATM	Bank Tabungan Negara PT Persero Tbk	Jalan Sultan Thaha 119
+-1.58869	103.61591	14	Restaurant	Ta Wan Restaurant	WTC Batanghari
+-1.58871	103.61564	71	Other places	Puri Margatani. PT	Jalan Sultan Thaha, RT. 9
+-1.58872	103.61515	1	Restaurant	Solaria	Mall WTC Batanghari, Ground Floor
+-1.58872	103.61605	1	Shop	Hypermart WTC Jambi	WTC Batanghari Jambi, Jl. Sultan Thaha No.17
+-1.58873	103.61600	1	Cafe	Sky Cafe	Jalan Sultan Thaha 17
+-1.58877	103.61588	14	Restaurant	Deuseyo Korean BBQ & Jjigae	Jalan Sultan Thaha 17, Ps. Jambi, Kec. Ps. Jambi, Kota Jambi
+-1.58877	103.61738	2	Restaurant	Kopitiam Ancol Jambi	Sebelah Kantor Pos atau dekat Rs Bhayangkara, Jl. Sultan Tha
+-1.58878	103.61596	12	Shop	Skechers Wiltop Trade Center Jambi (WTC Mall Jambi)	Jl. Sultan Thaha No.17, Ps. Jambi, Kec. Ps. Jambi
+-1.58878	103.62286	14	Government office	PLN Sektor Pembangkitan Jambi PT	DR. Setia Budi
+-1.58879	103.62248	11	School	Yayasan Abdi Karya Utama	JL. Doktor Setiabudi No.544
+-1.58879	103.64124	41	Other places	Menara Doa Gbi Ceria	Komplek Ruko Ceria Mall Kapuk
+-1.58881	103.61594	41	Other places	HW Helen's Play Mart Jambi	Jl. Sultan Thaha No.17
+-1.58882	103.61594	35	Shop	KKV WTC Batanghari	Jl. Sultan Thaha No.17
+-1.58885	103.61536	2	Restaurant	A&W Restaurants	Lt. Dasar Unit 01A Jl. Sultan Thaha No. 17
+-1.58886	103.61639	4	School	Yayasan Jami' Alfalah	Jalan Sultan Thaha 58
+-1.58887	103.61589	34	Other places	Cinema XXI	WTC Jambi, Jl. Sultan Thaha No.17
+-1.58888	103.61576	44	Other places	Sungai Batang Hari	Angso duo
+-1.58888	103.61581	23	Shop	The Executive	Jalan Sultan Thaha No.17
+-1.58888	103.61598	32	Shop	Giordano - Mall WTC JAMBI	Jl. Sultan Thaha
+-1.58889	103.61924	66	Other places	Wijaya Karya. PT Persero	Jalan Cut Mutia 5
+-1.58890	103.61584	0	Hotel	WILTOP	Jl. Sultan Thaha No.17
+-1.58890	103.61588	22	Shop	Executive WTC Jambi	Jl. Sultan Thaha
+-1.58891	103.61540	71	Other places	Amadeus Fashion	Mall Wtc Batanghari, Jalan Sultan Thaha 17
+-1.58891	103.61599	8	Shop	Levis	Block G3, Ground Flr, World Trade Center, Jl. Sultan Thaha N
+-1.58892	103.61542	14	Restaurant	Antarasa	WTC BatangHari
+-1.58892	103.61600	6	Shop	Elizabeth Jambi	Mall WTC Batanghari, Jl. Sultan Thaha No.17 Lt. Dasar Blok B
+-1.58892	103.61601	9	Shop	Kidz Station	Wiltop Trade Center Jambi, Jl. Sultan Thaha No.17 1st Floor
+-1.58892	103.61602	42	Restaurant	Saiyo Rumah Makan	Jl. Sultan Thaha No.17
+-1.58893	103.61590	27	Cafe	Kedai Kopi Kulo Wtc Batanghari	Mall WTC Batanghari Jambi
+-1.58894	103.61565	1	Cafe	J.CO Donutes and Coffee	Jl. Sultan Thaha No.17
+-1.58894	103.63348	70	Other places	Service HP (Abu zahran)	Jl. Taruma Negara Lorong Remba, RT.14/RW.No.28
+-1.58897	103.61703	26	Other places	Kantor Pos Indonesia	Jl. Sultan Thaha No.5
+-1.58897	103.63020	9	School	Sekolah Dasar Negeri 23	Jl. Brigjend Katamso No.16
+-1.58898	103.61563	15	Restaurant	A and W Restoran	Wiltop Trade Center, Jl. Sultan Thaha No.17
+-1.58898	103.61924	6	Hotel	Hotel Yuliana Noor	Jl. Cut Mutia No.4
+-1.58899	103.61572	1	Restaurant	KFC	Wiltop Trade Center, Jl. Sultan Saha, Beringin, Pasar
+-1.58899	103.61654	14	Restaurant	Rumah Makan Dendeng Batokok 6	Jalan Sultan Thaha
+-1.58900	103.61610	39	Shop	Anugrah Bungo Lestari	Jalan Sutan Thaha
+-1.58902	103.61670	8	Restaurant	Salero Bundo	Jalan Sultan Thaha 105
+-1.58904	103.61517	31	Other places	Grapari Telkomsel Wtc Jambi	Mall Wtc Batanghari, Jalan Sultan Thaha 17
+-1.58904	103.61537	1	Restaurant	IchibanSushi_ID	Mall Wtc Batanghari, Jalan Sultan Thaha 17
+-1.58906	103.61816	11	Mosque	Masjid Az-Zikra	(komplek rumah dinas gubernur), Jl. Raden Mattaher
+-1.58906	103.61916	10	Restaurant	Soto Melati	Muaro Jambi
+-1.58906	103.61916	52	Other places	Media Jambi	Jalan Cut Mutia 4
+-1.58907	103.61938	49	Other places	Kantor DPD Golkar Provinsi Jambi	Jl. Cut Mutia No.3
+-1.58908	103.63477	31	Clinic	Tukang Gigi Jambi - Indah Jaya	Jl. Taruma Negara Lrg. Mangga No.33, RT.16
+-1.58909	103.61531	43	Shop	Wrangler - Mall Wtc Batanghari	Jl. Sultan Thaha No.17
+-1.58909	103.62033	41	Other places	Sucofindo. PT Persero	Jalan Fatmawati 25
+-1.58911	103.61522	16	Shop	WTC jambi (AW)	Mall WTC Batanghari, Ground Floor
+-1.58911	103.61546	31	Shop	C&F Parfumery	Jalan Sultan Thaha 17
+-1.58911	103.61679	58	Other places	Kirana Sekernan PT	Jalan Sultan Thaha 4
+-1.58912	103.61794	16	Hospital	Endoscopy RS Bhyangkara	Jl. Raden Mattaher No.3
+-1.58913	103.61529	66	Other places	CALAiS Artisan Bubble Tea & Coffee	WTC Batanghari Jambi
+-1.58913	103.63091	41	Sport	PB Speed	Jl. Brigjend Katamso No.15
+-1.58914	103.61557	62	Other places	Bungo Pantai Bersaudara. PT	Jalan Sultan Thaha 774
+-1.58915	103.61563	12	Shop	K-One Gaming & Accessories	k-one games & aksesoris
+-1.58915	103.61563	41	Beauty and barber	Johnny Andrean	Mall WTC Batanghari, Ground Floor
+-1.58916	103.61555	41	Other places	Bank Jambi	Utomo, Jalan Orang Kayo Pingai 21
+-1.58917	103.61549	17	Cafe	Excelso WTC Jambi	Jalan Sultan Thaha No.17. Lantai Dasar Mall WTC Jambi Pasar
+-1.58918	103.61563	29	Shop	Optik Melawai	WTC Batanghari Jambi, Jl. Sultan Thaha No.31 LT. Dasar Blok
+-1.58920	103.61513	37	Shop	Eiger	Jalan Sultan Thaha Lt.1
+-1.58920	103.63084	30	Sport	Hall Rudi	jalan taruma negara lorong haji mat beken simpang jawo
+-1.58923	103.61524	14	Cafe	Starbucks	Jalan Sultan Thaha, WTC Batanghari Ground Floor
+-1.58923	103.61541	5	Restaurant	Oto Bento	Mall WTC Batanghari 3rd Floor
+-1.58924	103.61501	17	Car and motorbike	Vespa union wiltop Jambi	Jalan Sultan Thaha 56
+-1.58924	103.61542	14	Shop	Kirana Furniture	Jl. M. Husni Thamrin No. 27
+-1.58925	103.61940	64	Other places	Abieb & Friends	Jl. Cut Mutia No.8
+-1.58926	103.61758	48	Other places	Rt.02 Kasang Ancol Jambi Official	Jalan Fatmawati
+-1.58929	103.61613	14	Bank	Bank Jambi Cabang Sutomo	Jl. Dokter Sutomo No.8
+-1.58929	103.61799	1	Hospital	Rumah Sakit Bhayangkara Jambi	Jl. Raden Mattaher No.3
+-1.58930	103.61851	19	School	Rumah Guru Pelita	Jalan Raden M Taher 17C
+-1.58930	103.63561	8	Restaurant	Sate Madura simpang jawo	Jambi Timur
+-1.58932	103.61849	17	Shop	Optik Ganesha	Jalan Raden Mattaher 137
+-1.58933	103.61496	2	Sport	Evolve Gym and Fitness Center	Lantai 3
+-1.58934	103.61606	49	Other places	TK Telkom Jambi	Jalan Dr Sutomo 2
+-1.58935	103.63067	67	Other places	fb pro	Jalan Brigjen Katamso 01
+-1.58936	103.61671	26	Shop	Deli Florist Muara Bungo, Jambi	Jalan Sapat 25
+-1.58936	103.63814	12	Car and motorbike	Daihatsu Jambi	Jambi
+-1.58939	103.61507	4	Cafe	Coffee Time WTC	Mall WTC Batanghari 3rd Floor
+-1.58941	103.61501	63	Other places	Happy Kids	Jalan Palem Selatan IV Bl MC/77 Perum Pd Chandra Indah Indah
+-1.58942	103.67940	35	Other places	Umroh Premium Rabbani Tour Jambi	Jalan Raya Kasang Pudak 8
+-1.58942	103.67940	72	Other places	Rabbani Tour Indonesia	Jalan Raya Kasang Pudak 8
+-1.58943	103.61652	32	Other places	Djernih. CV	Jalan Dr. Sutomo 3
+-1.58944	103.61554	5	Shop	Planet Surf	WTC batang hari
+-1.58944	103.61761	45	Shop	Flegon Abadi. PT	Jalan Dr AK Gani
+-1.58946	103.62608	6	School	SD Negeri 86 Kota Jambi	SD Negri 85 Kota Jambi
+-1.58946	103.63557	34	Restaurant	Mie Ayam Buser	Jalan Taruma Negara
+-1.58946	103.63699	25	Mosque	Masjid Baitunur	Tanjung Sari, East
+-1.58947	103.61461	25	Restaurant	Rm Nikmat Kuala Tungkal	Jalan Sriwijaya
+-1.58948	103.61428	26	Other places	Inul Vizta KTV	Jl. Sultan Thaha No.141
+-1.58949	103.61494	64	Other places	Windu Karya Indah PT	Jalan Sultan Thaha 85
+-1.58949	103.61552	15	Restaurant	Rumah Makan Permata Minang	Jl. Sultan Thaha
+-1.58949	103.67908	29	Restaurant	aneka kue tradisional	Jalan Raya Kasang Pudak 7
+-1.58952	103.61504	36	School	SMA Negeri 3 Kab Tebo	Jalan Kejaksaan Negeri, Muara Tebo
+-1.58955	103.67798	43	Shop	TAF Wallpaper	Jalan Raya Kasang Pudak 4
+-1.58963	103.61488	5	Shop	Ramayana Jambi	Jl. Sultan Thaha
+-1.58963	103.61631	14	Shop	Mitra Stempel Merek Spanduk	Jalan Dr Sutomo 10
+-1.58963	103.61635	35	Hotel	Hoktong	Jl. Dokter Sutomo No.12
+-1.58963	103.61637	36	Shop	Jambi Computer Center	WTC Matahari, JL Prof Dr Moch Yamin SH Jl. Dokter Sutomo
+-1.58964	103.61367	28	Shop	Venus Silver	Mall Wtc Batanghari, Jalan Sultan Thaha 17
+-1.58965	103.68082	43	Other places	SMPN 08 muaro jambi	kasang pudak
+-1.58966	103.61639	8	Restaurant	Sejahtera Toko	Jl. Dokter Sutomo No.12
+-1.58967	103.62626	26	Other places	SDN 85 Jambi Timur	Jalan Panglima Polim 14
+-1.58968	103.61785	62	Other places	Hok Tong PD PT	Jalan Dr Ak Gami 2
+-1.58969	103.61521	27	Beauty and barber	Blesa	Jl. Sultan Thaha
+-1.58969	103.67853	29	Other places	Rupa Karya	Jalan Raya Kasang Pudak 11
+-1.58973	103.61518	41	Cafe	Dindo teko Indonesia	Jl. Sultan Thaha No.12
+-1.58973	103.61953	23	Mosque	Masjid At Taqwa	Jl. Dokter Setia Budi No.55
+-1.58974	103.61963	38	Restaurant	Yusra	Jalan Rasuna Said 2
+-1.58974	103.61963	4	School	Taman Pendidikan Al Quran Al Hambali	Jalan Rasuna Said 2
+-1.58983	103.61469	62	Other places	CitraRaya City	Mall Wtc Batanghari, Jalan Sultan Thaha 17
+-1.58984	103.61548	11	Hotel	Hotel Sri Ramayana	Jl. Dr. Sam Ratulangi No.4
+-1.58985	103.61507	25	Restaurant	Bakmie Teng An	Jl. Sultan Thaha
+-1.58986	103.61537	68	Other places	Mitra Diesel Toko	Jalan RA Kartini 22
+-1.58987	103.61597	34	Car and motorbike	Sabar Subur Elektronik	Jalan KH Wahid Hasyim 70-74
+-1.58987	103.62293	35	Other places	Yayasan Sikok Jambi	Jl. Dara Jingga No.49 A
+-1.58988	103.63315	14	Restaurant	Kantin Remba	Jl Taruma Negara No 3 RT 14
+-1.58991	103.63770	20	Minimarket	Zalmah Water	Jl. Prabu Siliwangi
+-1.58992	103.64865	25	School	SMPN 15 Kota Jambi	Unnamed Road
+-1.58994	103.61501	21	Restaurant	Clover Sky Lounge	Jl. Sultan Thaha No.60
+-1.58996	103.61359	53	Other places	Mr. John Photo	Jambi
+-1.58997	103.61569	38	Shop	Aneka Keramik Toko	JL. Dr Jl. Dr. Sam Ratulangi No.7, RT.001/RW.01
+-1.58997	103.61571	9	Shop	Keramik Impor China	Jl. Doktor Wahidin
+-1.58997	103.62787	24	Restaurant	Popeye Seafood	Jalan Panglima Polim 82
+-1.58998	103.61501	31	Hotel	Infinity Hotel-Ho	Jambi
+-1.58998	103.61507	29	Beauty and barber	Dr. Barbershop	jln. Ra. Kartini (8) Unit 2 Kel. Wirotho Agung, Rimbo Bujang
+-1.58998	103.61507	42	Other places	Sablon Cup Jambi	Jl. RA. Kartini, Pasir Putih, RT. 38 Kel. Talang Bakung Kec
+-1.58998	103.61581	43	Shop	Toko Anugrah	Jalan Kyai Haji Wahid Hasyim 1
+-1.58998	103.62818	40	Sport	PB Fajar	Jl. Guntur No.Rt 06
+-1.59000	103.60999	12	School	Kumon H. Adam Malik - Beringin	Jl. H. Adam Malik No. 11 RT. 23 Kel. The Hok
+-1.59000	103.60999	13	Government office	Sungai Gelam	Sunga Gelam
+-1.59000	103.60999	17	Government office	Aula Griya Mayang Rumah Dinas Walikota Jambi	Telanai Pura
+-1.59000	103.60999	17	Restaurant	Crumbly Lampung	Jalan Pattimura 2
+-1.59000	103.60999	21	Shop	Jambi Tactical Gear	Sm Malik Ibrahim, lrg Remaja broni. Sebelah kantor PDAM Bron
+-1.59000	103.60999	21	Shop	Usaha baru berkah material bangunan	Jl depati parbo RT 17 pematang sulur, Telanaipura
+-1.59000	103.60999	24	Cafe	Coffee Shop Jambi / Toko Kopi Khas Jambi	Jl. Perintis, BTN Bungo Cipta Graha Blok A.08 Dusun Sungai M
+-1.59000	103.60999	24	School	Himatesi FT UNJA	Jl. Tri Brata KM 11 Desa Pondok Meja, Mestong, Muaro Jambi
+-1.59000	103.60999	24	Shop	Jasa Sewa pakaian adat, jas dan Tari	Jalan Sunan Gunung Jati 18
+-1.59000	103.60999	26	Beauty and barber	Juragan Bioglass MCI Jambi	Jalan Asia 1 34
+-1.59000	103.60999	26	Other places	Pondok Pesantren Nurul Iman	Jalan Lintas Jambi Palembang 18
+-1.59000	103.60999	26	Restaurant	Warung Kombes 44	Jalan mesjid nurul jannah
+-1.59000	103.60999	28	Cafe	Jarwos Cafe And Shisa	Jl. Singadikane
+-1.59000	103.60999	28	Restaurant	Pempek Jambii	Jalan Sersan Anwar Bay 40
+-1.59000	103.60999	29	Park	Tahtul Yaman Kota Jambi Sebrang "Taman Kojase"	jambi
+-1.59000	103.60999	29	Shop	TOKO BUKU ELSA Medika	Jalan TP Sriwijaya 50
+-1.59000	103.60999	29	Shop	Toko Rizky siulak	pasar senen siulak
+-1.59000	103.60999	40	School	Alfa Academy	Jalan Kapten A Hasan 3
+-1.59000	103.60999	44	Other places	Majelis Al-Awwabien Miftahussa'adah Rotibul Hadad Jambi	RT.06 Kel.Tanjung Pasir
+-1.59000	103.60999	44	Other places	Wisata Penjelejahan	Jambi
+-1.59000	103.60999	48	Other places	Laundry Simply Fresh Jambi	Jalan Platuk 1 No.98 Kel.Handil Jaya Kec. Jelutung
+-1.59000	103.60999	48	Travel	Kampung wisata ulugedong	jambi
+-1.59000	103.60999	49	Other places	INTAN Studio Photo	Pasar Singkut, Sarolangun, Jambi
+-1.59000	103.60999	50	Other places	Stokis Batrisyia Herbal	Jl. Kolonel Amir Hamzah, di samping RS. Sungai Kambang
+-1.59000	103.60999	52	Other places	Kanvas Betta Jambi	Jln. Jambi-Muara Bulian Km. 13
+-1.59000	103.60999	53	Other places	ARTHA Prints	Ds.Mendalo Indah
+-1.59000	103.60999	53	Other places	Bisnis Cetak Stempel dan Pembuatan Mesin Stempel Warna	Jambi
+-1.59000	103.60999	54	Travel	Explore Kerinci	Jl. Muradi - Kerinci
+-1.59000	103.60999	8	Park	Taman Sanggar Batik	Jambi
+-1.59000	103.60999	9	Cafe	Kafe In Coffee Shop Jambi	Jl. Sultan Agung, Simp. Pulai, Kel. Murni, Kota Jambi, Murni
+-1.59000	103.63969	45	Other places	Karya Mandiri School	Jl. Prabu Siliwangi No.24, RT.23
+-1.59002	103.60996	33	Bank	Bank Mega Syariah Unit M2S – KC. Jambi Angso Duo	Jalan Sultan Thaha 15
+-1.59002	103.61927	39	Other places	PT.SUCOFINDO (Persero)	Jl. Fatmawati No. 25
+-1.59003	103.61489	1	Hotel	Infinity Hotel Jambi	Jl. Sultan Thaha No.60
+-1.59004	103.61608	36	Other places	Nivico Toko	JL. Kyai Haji Wahid Hasyim, No. 114 RT 006/02, Orang Kayo Hi
+-1.59005	103.61390	22	Cafe	J.CO Donutes and Coffee	WTC Batanghari, Ground Floor
+-1.59006	103.61471	35	Other places	Pasar Angso Duo Baru Jambi	Jl. Sultan Thaha, Kec. Pasar Jambi
+-1.59006	103.62653	18	Mosque	Masjid Al Amin Rajawali Kota Jambi	Jl. Panglima Polim RT14
+-1.59009	103.61407	19	Shop	Toko Keizy	Jambi
+-1.59012	103.61528	47	Car and motorbike	Badorai CV	Jalan RA Kartini
+-1.59014	103.61371	30	Other places	Masterpiece Family KTV WTC Batang Hari	Jalan Pangeran Antasari Pasar No.26 Blok B25
+-1.59014	103.63318	58	Other places	Dokter umum dr.HENGKY INDRADJAJA	Jl. Taruma Negara
+-1.59019	103.61806	60	Other places	Lelap Family Reflexology	Lelap Family Reflexologi, Jalan Dr Ak Gami 4
+-1.59024	103.62225	29	Restaurant	suasana malam	kelurahan rajawali Jambi timur
+-1.59024	103.63016	40	School	ADABi-The Series	Jalan Brigjen Katamso 64
+-1.59025	103.62902	36	Clinic	drg. Nina Marwan	Lrg Raja Batu No.95 Rt09, RW.10
+-1.59027	103.61368	22	Bank	Bank Mega	Jalan Gatot Soebroto 102-104
+-1.59027	103.61472	26	Shop	Pasar Burung Masjid Raya	Jambi
+-1.59028	103.61673	6	Hotel	RedDoorz Plus near WTC Batanghari Mall	Jl. Dokter Sutomo No.9
+-1.59028	103.61673	7	Hotel	Hotel Pinang	Jl. Dokter Sutomo No.9
+-1.59032	103.61517	47	Shop	Panasonic Jaya Toko	Jalan KH Wahid Hasyim 75
+-1.59033	103.61489	15	Mosque	Masjid Raya Jambi	jalan wahidin
+-1.59033	103.61852	33	Mosque	Masjid Unja Kampus Pasar	Jambi
+-1.59033	103.63551	37	Restaurant	Mie Ayam Bakso BP	Simp Pesona
+-1.59034	103.61473	6	Bank	Bri	Jalan Jenderal Gatot Subroto
+-1.59038	103.61369	18	Cafe	Pandeka Batusangkar	Jalan Jendral Sudirman, Limo Kaum, Batusangkar
+-1.59041	103.63322	26	Restaurant	Warung Sarapan Mbak Yuli Remba	Jl. Taruma Negara, RT.12
+-1.59046	103.61574	11	Shop	Toko Sanjaya Electronic	Jl. Dr. Sam Ratulangi No.35
+-1.59047	103.63551	35	Restaurant	Gorengan simpang pesona	Jl. Taruma Negara
+-1.59050	103.63374	14	Restaurant	Kebab dan Burger KANIT	Jalan Taruma Negara, Tj. Pinang, Kec. Jambi Tim., Kota Jambi
+-1.59052	103.61552	24	Restaurant	Pagi Raya Rumah Makan	Jalan KH Wahid Hasyim 40-42
+-1.59052	103.61668	8	Shop	Sutomo Sport And Music	Jalan Dr Sutomo 11
+-1.59052	103.61694	33	Bank	Bank Danamon Indonesia	Jalan Doktor Sutomo 21
+-1.59052	103.63627	49	Other places	Polsek Jambi Timur	Jl. Prabu Siliwangi No.20
+-1.59053	103.61537	32	Other places	Graha Tani	Jalan K H A Wahid Hasim 35
+-1.59053	103.61584	42	Shop	Indonesia Toko	Jl. KH. Wahid Hasyim No.45
+-1.59054	103.62999	41	Hotel	Mutiara Indah Hotel	Jalan Panglima Saman 72
+-1.59057	103.63237	31	Government office	Kantor Urusan Agama	Jl. Taruma Negara
+-1.59058	103.63242	12	Government office	KUA Jambi Timur	Jl. Taruma Negara No.36146, RT.12
+-1.59059	103.61435	18	Restaurant	Kota Karang City	Jambi
+-1.59060	103.61855	40	Other places	Pusat Informasi Magister Teknologi Pendidikan S2 UNJA	Jalan Raden Mattaher 16
+-1.59060	103.63232	3	Government office	Kantor Lurah Tanjung Pinang	Jl. Taruma Negara No.RT.12
+-1.59061	103.61578	9	Shop	Pioner Toko	JL. Dr Sam Ratulangi, No.74, Pasar Jambi, 36113
+-1.59061	103.63474	25	Mosque	Masjid Nurul Hidayah	Jl. Taruma Negara
+-1.59062	103.61614	14	Clinic	Apotik Anak & Ibu praktek Dr.Panji,SpA	Jambi
+-1.59063	103.61598	34	Restaurant	RM. Bogor Baru	Jl. Dr. Moh. Roem No.20
+-1.59063	103.61863	31	Other places	Kampus Pascasarjana Unja	Telanaipura
+-1.59063	103.65266	9	Hotel	YELLO Hotel Jambi	Yello Hotel Jambi
+-1.59065	103.61509	7	Mosque	Mesjid Raya Magatsari, Pasar Jambi	Jambi
+-1.59065	103.63023	32	Other places	Rudy Agung Laksana. PT	Jl. Brigjend Katamso No.153
+-1.59066	103.61472	14	Mosque	Magat Sari Grand Mosque	Jalan Orang Kayo Hitam, Arab Melayu, Pasar Jambi, Jambi City
+-1.59068	103.61346	34	Other places	Century 21 Batanghari Jambi	Ruko WTC Blok A 39
+-1.59070	103.61687	1	Church	Gereja Kristen Protestan Jambi	Jalan Dr Sutomo 48/51
+-1.59074	103.61337	8	Shop	Toko Zaren	Jl. Doktor Wahidin No.7
+-1.59074	103.61716	36	Pharmacy	Jambi Waras. PT	Jalan KH Utomo Jambi Pasar Jambi Jambi City
+-1.59074	103.62266	20	Shop	Waroeng Bacot DD	Rajawali Kel., Jambi Timur, Jambi, Indonesia
+-1.59074	103.62906	20	Hospital	RSUD Rd. Mattaher Jambi	Telanaipura
+-1.59075	103.61691	21	Bank	Mandiri Micro Business Unit Jambi Dr. Sutomo	Jalan Doktor Sutomo
+-1.59075	103.61883	4	Shop	Gallery Phone Accessories	Jl. Raden mataher pasar-jambi(depan bca lama)
+-1.59077	103.61423	48	Shop	Toko perak husni	Jl. KH Alwi Ahmad Sahab
+-1.59078	103.61585	20	Restaurant	Mie Asiang	Jalan Sam Ratulangi
+-1.59080	103.63171	13	Shop	Mega Rich toys	Deretan Puskesmas, Jalan Taruma negara no.154, Simpang Jawo
+-1.59081	103.61694	6	Government office	Kantor Lurah Pasar Jambi	Jl. Dokter Sutomo
+-1.59083	103.61884	18	School	Gedung Unja Pasar	Jambi
+-1.59085	103.61632	12	Restaurant	CFC	Jl. Sisingamangaraja No.54, Ps. Jambi, Kec. Ps. Jambi, Kota
+-1.59085	103.62076	31	Beach	Aula Asrama Haji	Jambi
+-1.59086	103.61491	29	Shop	Toko Buku Indonesia	Mall Wtc Batanghari, Jalan Sultan Thaha 17
+-1.59088	103.61670	56	Other places	Kantor Notaris Julfikar	Jalan Dr Sutomo 34
+-1.59088	103.67714	54	Other places	Travel Umroh Hemat Rabbani Tour Jambi	Jalan Raya Kasang Pudak 12
+-1.59089	103.61481	45	Restaurant	Sop Ayam	Jl. K. H. Ibrahim alei ahmad (pasar burung
+-1.59091	103.61565	5	Shop	Optik Melawai	Mall WTC Batang Hari, Ground Floor Blok B 1, 2, 3, 29, 30, 3
+-1.59091	103.61699	32	Other places	Nurdin Hamzah and Co	Jalan Dr Sutomo 10
+-1.59092	103.61699	63	Other places	Koperasi Swadarma Jambi	Jalan Dr Sutomo 20
+-1.59094	103.61897	28	Other places	Gedung Putro Retno	Jl. Raden Mattaher
+-1.59095	103.61495	51	Other places	Yamaha Music Club	Jambi
+-1.59095	103.61874	15	School	Universitas Jambi Kampus Pasar	Jl. Raden Mattaher No.21
+-1.59096	103.60885	53	Other places	Pasar Angso Duo Baru	Jl. Sultan Thaha
+-1.59099	103.61449	70	Other places	Tukang Gigi Sentosa	Jalan KH. A Jl. KH. Wahid Hasyim No.56
+-1.59103	103.61416	28	Sport	Bike Maju Jaya	Jalan KH Wahid Hasyim 53
+-1.59103	103.61510	38	Shop	Toko Mas Mandala	Jl. Doktor Wahidin No.48
+-1.59104	103.61716	17	Government office	kecamatanpasarjambi	Jalan Dr Sutomo 15
+-1.59104	103.63117	35	School	SDN 13/IV	Jl. Taruma Negara No.82
+-1.59109	103.61519	12	Church	YHS Church Jambi	http://www.facebook.com/yhsjambi Gereja YHS @ Mall WTC Batan
+-1.59112	103.61602	34	Hotel	Selamat Hotel	NO WA O&I685OO7O, Jl. Sisingamangaraja No.33
+-1.59113	103.61623	41	Shop	Gang Mega Cell Toko	Jalan Sisingamangaraja 1
+-1.59114	103.61521	38	Other places	Sumber Baut Jambi	Jalan Prof Dr Ir Sutami 36
+-1.59116	103.61223	27	Hotel	Pasar Tradisional Modern ANGSO DUO Kota Jambi	Jalan. Sultan thaha. no: pasar kota jambi
+-1.59116	103.61601	10	Shop	Star Elektronik	Jl. Dr. Sam Ratulangi
+-1.59120	103.61703	6	Bank	Bank Internasional Indonesia KC Jambi	Jalan Doktor Sutomo 54
+-1.59121	103.61431	34	Sport	Toko Sepeda Benny	36113, Jl. KH. Wahid Hasyim No.77
+-1.59122	103.61382	23	Shop	WTC Batanghari	Jalan Sultan Thaha 17
+-1.59123	103.63079	36	Restaurant	Bakso Mantep	Tanjung Pinang
+-1.59124	103.61525	14	Shop	Toko Mas Surya	Jl. Doktor Wahidin No. 43, Ps. Jambi, Kec. Ps. Jambi, Kota J
+-1.59124	103.63055	46	Shop	Mei Florist	Jl. Pakubuwono No.86
+-1.59125	103.63047	32	Other places	Klinik Simpang Jawo	Jl. Taruma Negara
+-1.59126	103.61662	14	Government office	Bri Pusat Pasar Jambi	Jambi
+-1.59129	103.61546	6	Restaurant	Pasar Sitimang Jambi	Jl. Doktor Wahidin
+-1.59130	103.61189	58	Other places	Kantor Perwakilan Asuransi MAG	Jalan Sultan Thaha, Pasar Jambi, Gedung Bank Panin Komplek R
+-1.59130	103.61530	14	Bank	Bank Panin	Komplek Ruko Mall WTC Batanghari
+-1.59130	103.61709	10	Bank	Bni 46 Jambi	Jambi
+-1.59130	103.63009	7	Shop	Abc Petshop	Jl. Brigjend Katamso
+-1.59134	103.61598	30	Other places	Warzone Production	Jalan Sam Ratulangi 1
+-1.59134	103.67703	4	Restaurant	Minimarket Aseng	Jalan Raya
+-1.59137	103.61591	40	Other places	Bank Mandiri Samratulangi	Jambi
+-1.59137	103.61662	56	Other places	BRI Cabang Jambi	Jalan Dr. Sutomo 42
+-1.59138	103.63017	14	School	Tk Edelweis	Jalan Kom. Pol. Ahmat Bastari
+-1.59139	103.60878	38	Other places	Angso Duo Modern	Jalan M Husni Thamrin 11
+-1.59139	103.63019	27	Restaurant	Nasi Uduk Simpang Jawo	Jl. Jawa
+-1.59141	103.61783	5	Restaurant	Mie Celor Mang Yayan	Jl. Putri Pinang Masak No.19 Ps
+-1.59143	103.61196	36	Hotel	Hotel Anda	Jambi
+-1.59143	103.61739	2	Restaurant	Jajanan Xaverius 1	Putri Pinang Masak
+-1.59143	103.61740	13	Restaurant	Mie celor mang kodir	Jl. Putri Pinang Masak
+-1.59143	103.62961	-4	Indomaret	Indomaret Bastari	Jl. Kom. Pol. Ahmat Bastari
+-1.59145	103.61685	6	Bank	Bri Kanca Jambi	Jl. Dokter Sutomo No.12
+-1.59145	103.63562	4	Government office	Kantor Lurah Tanjung Sari	Jl. Taruma Negara No.26 Kel, RT.12/03/RW.03
+-1.59146	103.61794	28	Hospital	RS Santa Theresia Sechure Parking	Jl. Putri Pinang Masak No.19ps
+-1.59148	103.61510	9	Shop	Istana Anak-Anak Jambi	Jambi
+-1.59148	103.61552	7	Bank	Bank BRI Teras Pasar Rombeng	Jl. MH Thamrin
+-1.59148	103.61622	32	Sport	King Sport & Music Store	Jalan Dr Sam Ratulangi 107
+-1.59148	103.61774	14	Restaurant	Ayam Geprek Jeng Putri	Jalan Putri Pinang Masak, Pasar Jambi, Jambi City
+-1.59148	103.67696	43	Shop	Khampia Store	Muaro Jambi
+-1.59152	103.61516	31	Other places	Robin Textile	Jl. Doktor Wahidin No.3 & 4. RT.01 RW.1 Kel.OKH
+-1.59153	103.61623	67	Other places	Sperpat JAMBI	Jalan Sam Ratulangi 47q
+-1.59154	103.62276	12	Shop	Khalid phonsel Jambi	Jln. Dr setiabudi no 20 kel. Rajawali kec. Jambi timur kota
+-1.59155	103.62952	26	Pharmacy	Apotek Poligon	Jl. Kom. Pol. Ahmat Bastari No.99
+-1.59157	103.61530	35	Shop	Toko Mas RATU	Jalan Doktor Wahidin Ps. Jambi Kec. Ps
+-1.59159	103.61601	34	Shop	Suara Agung Aqua Elektronik-Pasar Jambi	Jl. Dr. Sam Ratulangi No.1A
+-1.59161	103.61068	31	Hotel	Infinity Hotel-Ho	Jambi
+-1.59161	103.61317	42	Other places	Jambi Water Filter Shop	Pasar Mama Jl.Serma Ishak Mayang
+-1.59161	103.61339	68	Other places	rumahkomersiljambi	Kota Jambi
+-1.59163	103.62930	8	Restaurant	Kios Madu Al-JamBee	Jambi
+-1.59164	103.61522	20	Shop	sinar indah textile	Jl. Doktor Wahidin No.42
+-1.59164	103.61630	47	Shop	Sinabudi Toko	Jalan Dr Sam Ratulangi 66
+-1.59164	103.65068	9	School	SMA Negeri 9 Jambi	JL. BERDIKARI
+-1.59165	103.60887	11	Shop	Toko Bumbu Khadafi	Jambi
+-1.59165	103.62456	22	Restaurant	Navy's Garden Cafe	Jl. Panglima Polim
+-1.59166	103.62299	43	Other places	Kampung Bantar Legolla	Jalan Dr Setia Budi 6
+-1.59168	103.61530	35	Shop	Sumatera Gold & Jewellery	Jl. Doktor Wahidin No.49A
+-1.59168	103.61543	62	Other places	Asli Toko Emas	Jalan Dr Wahidin 31
+-1.59168	103.61705	40	Other places	Biara Suster FMM	Jl. Dokter Sutomo No.Samping
+-1.59168	103.62363	53	Sport	Elduo Express hub panglima polim	Jambi
+-1.59169	103.61604	6	Shop	Cahaya Angkasa Elektronik	Jl. Dr. Sam Ratulangi
+-1.59170	103.62341	-21	Indomaret	Indomaret	Jalan Panglima Polim Kel Rajawali Kasang Kec. Jambi Tim. lua
+-1.59172	103.61765	22	Government office	KPKNL Jambi	Jalan Dokter Sutomo 19
+-1.59175	103.61633	46	Clinic	Tukang Gigi sembuh	Jl. KH. Wahid Hasyim
+-1.59175	103.62884	56	Other places	Putra Dirgahayu Sejahtera	Jalan Kompol Ahmad Bastari 10
+-1.59176	103.61497	17	Shop	Toko Mitra Jaya Jambi	Jl. Dr. Y. Leimena No.22
+-1.59176	103.61536	25	Shop	Toko Emas JEWEL	Jl. Doktor Wahidin No.57A
+-1.59176	103.61691	7	Church	GKPJ	Jl. Dokter Sutomo No.48-51
+-1.59176	103.62340	5	Restaurant	Kei kopitiam	Jambi
+-1.59176	103.62881	4	Minimarket	Toko Bahan Kue Paramita	Jalan Kompol Ahmad Bastari 8
+-1.59177	103.62907	15	Cafe	Roti Bakar Restu	Jl. Kompol Ahmad Bastari Kel. Tanjung Pinang Kasang Jambi Ti
+-1.59178	103.61821	2	Church	Pastoran St. Teresia	Jl. Raden Mattaher No.19
+-1.59178	103.62225	14	Restaurant	Nasi minyak cek ka	Jalan Letkol M. Insya 15a, Rajawali, East Jambi, Jambi City
+-1.59179	103.62922	27	Restaurant	Sate Setia Kawan	Jl. Kom. Pol. Ahmat Bastari
+-1.59181	103.62330	27	Cafe	Warnet SERVO	jalan Panglima Polim
+-1.59183	103.61872	40	Car and motorbike	77 Motor Toko	Jalan Raden Mattaher 2
+-1.59183	103.62320	15	School	Sd Islam Plus Tahfiz Attaufiq Kota Jambi	Jalan Panglima Polim
+-1.59183	103.62366	34	Other places	OYO Life 92707 D-akomiba Residence	Jalan Amangkurat No.9, Rajawali
+-1.59186	103.62347	36	Other places	PG-TK-SD Islam Plus Tahfizh Attaufiq	Jl. Letkol M. Insya No.2
+-1.59187	103.60916	42	Restaurant	Toko Hikmah	Pasar angso duo jambi
+-1.59187	103.61694	28	Restaurant	"Bakmie Pangsit "Asui""	Talang Banjar
+-1.59187	103.61835	10	Church	Gereja Santa Theresia	Jalan Raden Mattaher 19
+-1.59188	103.61524	25	Shop	Toko Mas Pak Tani	Jlan latuhary No.18
+-1.59188	103.61828	66	Other places	Mr. Jhon Photo	Jalan Raden Mataher 27
+-1.59192	103.62338	40	Other places	Yayasan TK-SD At Taufik	Jambi
+-1.59193	103.61858	33	Restaurant	International Restaurant	Jalan Raden Mattaher
+-1.59193	103.62406	38	Shop	Putra Batanghari Persada	Jl. Panglima Polim No.670
+-1.59194	103.62179	1	Shop	Sultan Laptop Jambi	Jl. Letkol M. Insya No.21
+-1.59195	103.61826	3	Hospital	RS. Bhayangkara Jambi	Jalan Raden Mattaher 3
+-1.59195	103.62350	26	School	Taman Kanak-Kanak Islam At Taufiq	Jl. Letkol M. Insya No.2
+-1.59197	103.61412	56	Other places	Defitri Gorden	Jalan WR Supratman 8
+-1.59198	103.62300	14	Cafe	Kafe Pupu	Jalan Letkol M. Insya 15a, Rajawali, East Jambi, Jambi City
+-1.59199	103.61339	46	Restaurant	Purnama Group Rumah Makan	Jalan Doktor Insiyur Sutami 25
+-1.59199	103.61620	34	Restaurant	Martabak Barokah Al Rasyid	Jl. W.R. Supratman
+-1.59201	103.61351	45	Shop	Busana Tekstil Toko	Jalan Ir Sutami
+-1.59203	103.61684	43	Restaurant	Nikmat Rumah Makan	Jalan Dr Sutomo 13
+-1.59203	103.62391	28	Restaurant	Putra Nelayan Resto	Jambi
+-1.59205	103.62124	58	Travel	Muara Jambi Temple Tour	Jalan Letkol M Insyah 31
+-1.59206	103.61449	17	Shop	@gang siku, pasar jambi	Jambi
+-1.59207	103.61058	11	Cafe	Starbucks Indonesia	Jalan Sultan Thaha 147
+-1.59207	103.61871	60	Other places	Bahari Gembira Ria	Jalan Raden Mattaher 29
+-1.59208	103.61525	41	School	Toko Sahabat Setia	Jalan Doktor Wahidin Sudirohusodo 61
+-1.59208	103.61541	5	Shop	Toko Mas Asia	Jl. Doktor Wahidin No.73
+-1.59208	103.61865	62	Other places	Grolia Agency	Jalan Raden Mattaher 15
+-1.59210	103.61053	29	Cafe	BURGO LAKSO "angsoduo" - Cek Da	Jalan Sultan Thaha 141
+-1.59210	103.61111	4	Hotel	Hotel Sarina	Jl. Dewi Sartika No.2
+-1.59210	103.61332	55	Other places	Angsa Dua CV	Jl. Sultan Thaha Psr Angso Duo No.636112
+-1.59210	103.61793	13	Hospital	Rumah Sakit Dr. Bratanata	Jalan raden mataher jambi
+-1.59211	103.61359	38	Restaurant	Dua Angsa Toko	Jalan Prof Dr Ir Sutami 42
+-1.59211	103.61691	1	Bank	BCA KCU Jambi	Jl. Dokter Sutomo No.50-50A
+-1.59211	103.61847	63	Other places	Akapone Toko	JL. Raden Mattaher, No. 17 B, Orang Kayo Hitam, Pasar Jambi
+-1.59212	103.61633	0	Hotel	Hotel Duta	Jl. Dr. Sam Ratulangi No.65-68
+-1.59212	103.61718	0	Hospital	Rumah Sakit Santa Theresia	Jl. Dokter Sutomo No.19
+-1.59213	103.61340	8	Shop	Multi ACC Toys	Jl. Ir. Sutami No.47
+-1.59213	103.61425	37	Shop	Toko Baju Awi	Jl. W.R. Supratman No.19
+-1.59214	103.61293	19	Shop	Toko Bunga Jambi Zuyyin Florist	jalan dewi sartika
+-1.59214	103.61533	31	Shop	Toko Mas Laris Manis	Jalan Doktor Wahidin Orang Kayo Hitam Kec. Ps
+-1.59214	103.61687	14	Bank	BCA Prioritas	Jl. Dr. Sutomo 50-50A
+-1.59215	103.62139	38	Travel	Blue Horizon Tours & Travel	Jalan Letkol M Insyah 31
+-1.59216	103.61031	21	Hotel	Amaris Hotel Muara Bungo	Jambi
+-1.59219	103.61419	14	Shop	Toko SBJ Wadimor	Jln Wr Supratman
+-1.59219	103.61430	18	Restaurant	Martabak Almadina	Jl. W.R. Supratman
+-1.59219	103.61444	11	Shop	Putri Toko	JL. Wage Rudolf Supratman, No. 1, Orang Kayo Hitam, Pasar Ja
+-1.59220	103.60982	3	Hotel	T-One Hotel	Jl. Sultan Thaha pasar angso 2 No.depan
+-1.59220	103.61351	42	Pharmacy	Agung Farma Toko	JL. Prof DR Ir Sutami, 7 RT 008, Jambi, 36111
+-1.59220	103.61635	37	Other places	Suara Agung. CV	Jl. Dr. Sam Ratulangi No.79
+-1.59221	103.61636	32	Shop	Service Center Sony	Jl. Dr. Sam Ratulangi No.79
+-1.59225	103.61352	29	Shop	Sport Station Ramayana	Jalan Prof Dr Ir Sutami 48
+-1.59226	103.61003	2	School	SD Islam Al-Falah 2 Jambi	Qitarabu Simpang Kawat Jambi, Jalan HOS Cokroaminoto 19
+-1.59226	103.61007	30	Other places	viztajambi	Jl.Sultan Thaha No.1.61.62.63 Komplek ruko mall WTC Batangha
+-1.59226	103.61860	45	Other places	Salon Steven	Jalan Raden M Taher 83
+-1.59226	103.63573	52	Other places	Dr. Cici Lia	Jambi
+-1.59227	103.61594	32	Cafe	Toko Es Deddy	Jl. W.R. Supratman No.17
+-1.59228	103.62898	28	Mosque	Masjid Al Muhajirin	Tanjung Pinang, East
+-1.59230	103.62447	70	Other places	Suryadillah Shop	Jl. Panglima Polim No.RT. 020
+-1.59232	103.60020	29	Other places	Premium Printing	Jln Danau Sipin Rt 26 Kel. Legok Kec. Danau Sipin
+-1.59232	103.61539	16	Shop	Pasar Los Jambi	Jambi
+-1.59233	103.61917	38	Hotel	Asrama Militer	Jl. Dara Jingga
+-1.59233	103.62450	10	Restaurant	Panyalai Raya Rumah Makan	Jl. Panglima Polim No.19 RT 016/04
+-1.59235	103.61358	42	Shop	Bima Jaya Toko	Jalan Ir Sutami 53
+-1.59235	103.61642	4	Shop	Megatama Elektronik	Jl. Dr. Sam Ratulangi No.95
+-1.59235	103.61694	5	Bank	Maybank	Jl. Dokter Sutomo No.54
+-1.59235	103.61842	57	Other places	Dharma Wanita Persatuan Provinsi Jambi	Jl. Raden Mattaher No.8
+-1.59236	103.63209	30	Mosque	Masjid Baitunnur	Jambi
+-1.59237	103.61468	16	Shop	Toko Seragam Sekolah Taufik	Jl. W.R. Supratman No.39
+-1.59237	103.62414	28	Restaurant	Siomay Mang Aceng Xaverius	Jalan Soetomo
+-1.59238	103.61467	8	Shop	Gesper Jaya Jambi	Jl. W.R. Supratman No.39
+-1.59238	103.62841	64	Beauty and barber	Salon Hartanto Dj	Jl. Kom. Pol. Ahmat Bastari
+-1.59239	103.61643	37	Shop	Warzone	Jl. Dr. Sam Ratulangi No.01
+-1.59239	103.62100	6	Restaurant	RM. Simpang Ruso	Jl. Taruna Jaya
+-1.59240	103.61590	27	Shop	Matahari Department Store Plaza Angso Duo	Jalan Gatot Subroto 53
+-1.59240	103.61642	8	Restaurant	Aneka Sari Rumah Makan	JL. Dr Sam Ratulangi 87, Jambi, 36113
+-1.59240	103.62063	24	Shop	Mm Ukm	Jalan Raden Mattaher
+-1.59242	103.63576	54	Other places	Kopkelkes Jambi	Jalan Amangkurat 10
+-1.59242	103.63576	56	Other places	MI Al Hidayah Jambi Timur	Jalan Amangkurat 10
+-1.59243	103.65308	30	Restaurant	RM Ade Karya	Jl. Lkr. Timur II No.06, RT.27/RW.07
+-1.59244	103.62013	22	Shop	AL JOK	Jalan Rasuna Said
+-1.59247	103.61958	27	Government office	Kantor Lurah Rajawali	Jambi
+-1.59248	103.61813	8	School	SMP Negeri 1 Jambi	Jl. DR. Ciptomangunkusumo No.22
+-1.59248	103.62376	4	School	Sekolah Menengah Atas Muslimat YPWI	Jalan KH a Hasyim Azhari 33
+-1.59250	103.61773	9	Shop	Era Toko	Jalan Dr Cipto Mangunkusumo 60
+-1.59250	103.62822	27	Other places	Klinik Utama Selecta Jambi	JALAN AKHMAT BASTARI No.49
+-1.59251	103.61539	37	Shop	Toko Mas Rajawali	Jl. Doktor Wahidin No.81
+-1.59251	103.62034	22	Restaurant	Sate Padang Doni	Jl. Sri Rejeki
+-1.59253	103.62598	43	Shop	Creata Indonesia	Jalan Panglima Polim Raya, Blok C10, 127
+-1.59254	103.62913	46	Shop	Irene Florist (Bouquet & Florist Supplier)	Jalan Kol Pol Ahmad Bastari
+-1.59256	103.61700	54	Other places	Golden Palacace CV	Jalan Dr Sutomo 58
+-1.59256	103.63875	54	Other places	Rajawali TOUR and Travel	Jalan Mangkurat 41
+-1.59256	103.64071	33	Other places	SMK PGRI 4 Jambi	Jalan A.Mangkurat, RT.06
+-1.59258	103.62005	39	Restaurant	Soto Tangkar Mak Gue	Jalan Letkol M Insyah 2
+-1.59258	103.62005	53	Other places	Ayam bakar bumbu Bali AA Dani kota Jambi depan sekolah SD ATtaufik j	Jalan Letkol M Insyah 2
+-1.59259	103.61723	2	Bank	Bank CIMB Niaga	Jl. Dokter Sutomo No.31
+-1.59259	103.62700	37	Other places	Nata Buana Tour and Travel	Jl. Panglima Polim Jl. Pandawa
+-1.59260	103.61151	45	Shop	Labi Labi Toko	Jalan Dewi Sartika 14
+-1.59260	103.61584	9	Shop	Anwar Fashion	Jl. Doktor Wahidin
+-1.59261	103.62420	55	Other places	Hidayat	Lrg. Hidayat No.Rt. 013
+-1.59262	103.61707	14	Car and motorbike	Cakrawala Toko	Jalan Dr Sutomo 60
+-1.59262	103.61916	29	Travel	Pkbi Daerah Jambi	Jalan Dara Jingga 49
+-1.59263	103.61362	45	Shop	Pertanian Toko	Jalan Ir Sutami 35
+-1.59263	103.61761	47	Shop	Willy Musik Toko	JL. Dr Jl. Cipto Mangunkusumo No.15
+-1.59269	103.62394	25	Government office	Kantor Lurah Rajawali	Jambi
+-1.59269	103.62561	6	Shop	Citra Kencana Furniture	Jl. Panglima Polim No.17
+-1.59271	103.61890	4	Hospital	Klinik PPTI	JL. Dr Jl. Cipto Mangunkusumo
+-1.59271	103.63171	70	Other places	Kayu Sumatra CV	Jalan Kopral Ramli Kompl Ratu Daha Indah Bl G/8
+-1.59272	103.62830	21	Pharmacy	Apotek Swadaya Farma	Jl. Kom. Pol. Ahmat Bastari
+-1.59274	103.66503	59	Other places	Perintis Lintas Talangduku CV	Jalan Serunai Malam 3, 88A RT. 011
+-1.59275	103.61595	9	Shop	Dua Angsa CV	JL Dr Wahidin Sudirohusodo 105 RT 004/06, Pasar Jambi, Jambi
+-1.59275	103.62533	58	Beauty and barber	Salon Maria	Jl. Panglima Polim No.19A, RT.20
+-1.59279	103.62532	28	Restaurant	Mie Hijau	Jl. Panglima Polim No.19B
+-1.59282	103.61656	8	Car and motorbike	TGT	Jl. Dr. Sam Ratulangi No.103
+-1.59282	103.63580	46	Other places	Aprilia Jaya Gorden	Jalan Gajah Mada 10
+-1.59283	103.62543	27	School	Akper Gapu	Jl. Fatahillah
+-1.59285	103.61552	10	Shop	omega gallery shoes	Jl. Veteran No.10
+-1.59285	103.61589	18	Shop	Taniel 19 House	Jalan Wahidin Sudirohusodo 82
+-1.59286	103.61591	6	Shop	Harum Manis	Jl. Doktor Wahidin
+-1.59286	103.62490	14	Restaurant	Dessert sweet fatqia	Jalan Panglima Polim 24, Rajawali, Kec. Jambi Tim., Kota Jam
+-1.59289	103.61565	1	Shop	Toko Emas Gunung Sari	Jl. Veteran
+-1.59289	103.61642	26	Restaurant	sateberingin	Jalan Sam Ratulangi 80
+-1.59290	103.61330	57	Other places	Gitaswara Prapitasari PT Radio	Jalan Prof DR Ir Sutami 62
+-1.59290	103.62607	53	Other places	Hni Hpai BC 2 Cabang Jambi	Jalan Panglima Polim 03
+-1.59291	103.61642	53	Other places	Pasar Kota Jambi	Jambi
+-1.59292	103.62406	42	Health	Passion	Jl. KH. Hasyim Ashari No.83
+-1.59294	103.61193	23	Shop	Cara Daftar Member Nasa 085266000278	Jambi
+-1.59294	103.61601	47	Other places	SR Photo Studio	JL. Dr Wahidin Sudirohusodo No.92
+-1.59295	103.61348	11	Shop	Toko Dy Gesper	Jl. Dr. Ir Sutami
+-1.59295	103.61635	39	Shop	Toko Jam Westar	Jl. Doktor Wahidin
+-1.59295	103.61639	6	Shop	Visi Optik Toko	Jl. Doktor Wahidin No.129
+-1.59295	103.62624	28	Restaurant	My jelly boba	Jl. Panglima Polim No., 42
+-1.59296	103.62022	2	Sport	Rebound Gym	Jl. Sri Rejeki No.44
+-1.59296	103.66497	24	Government office	Perumahan Borobudur	Muaro Jambi
+-1.59297	103.61615	7	Health	Klinik Pratama Asisi	Jl. Doktor Wahidin Deda No.Rt 19
+-1.59298	103.67521	14	Mosque	Masjid Ilal Jannah	Muaro Jambi
+-1.59300	103.62602	31	Restaurant	Nasi Goreng RAJAWALI	Jl. Panglima Polim No.26
+-1.59300	103.64038	37	School	Perum BTN Tanjung Sari	Jambi
+-1.59303	103.61259	40	Shop	Big Land Toko	Jalan MH Thamrin 50
+-1.59303	103.61562	24	Shop	Karyawan Bombay Pasar Jambi	Jalan Veteran 31
+-1.59304	103.61550	28	Shop	JuSa TiCha	Jl. Veteran No. 09 (Simpang Bata)
+-1.59305	103.61358	26	School	Town For Kids	Jl. Ir. Sutami No.61, RW.63
+-1.59306	103.61351	14	Restaurant	RM Purnama Group	Jalan Husni Thamrin 88, Orang Kayo Hitam, Kec. Ps. Jambi, Ko
+-1.59306	103.61783	50	Other places	PT. Telkom	Jambi
+-1.59309	103.61852	39	Health	Vapiliun Eka Paksi Rs Bratanata	Jambi
+-1.59311	103.61539	22	Shop	Toko Serba Indah	36111, Jl. Veteran No.20
+-1.59311	103.62617	26	Restaurant	ES Rajawali	Jambi
+-1.59313	103.61832	23	Hospital	Paviliun Wirasakti	RS Dr. Bratanata
+-1.59314	103.61916	29	Car and motorbike	Candi Motor ( AC Mobil Jambi )	Jl. Dara Petak No.29
+-1.59316	103.62402	7	Restaurant	Nasi Goreng Kambing Kang Ucuf	Jl. KH. Hasyim Ashari
+-1.59317	103.61411	30	Other places	Mulia Gorden	Jl. Husni Thamrin No.53
+-1.59317	103.61565	18	Shop	libertyjambi	Jalan Veteran 35
+-1.59317	103.61565	37	Sport	Sport Champion Toko	Jalan Veteran 31
+-1.59318	103.61334	18	Hospital	Apotek Prima Husada	Jalan M. Husni Thamrin 31
+-1.59318	103.61535	47	Shop	Total Comp Techology	Jl. Veteran No.29
+-1.59318	103.61565	9	Hotel	Wisma Saudara	Jalan Veteran 29
+-1.59318	103.62833	37	Restaurant	RM Lokasari	Jambi
+-1.59319	103.61391	33	Other places	Toko INDRA Furniture	Jl. Husni Thamrin No.60
+-1.59319	103.61559	39	Beauty and barber	Amelia Salon	Jl. Gatot Subroto
+-1.59320	103.62623	2	Restaurant	Ken N Resto	Jalan Panglima Polim 34
+-1.59320	103.62823	29	Hotel	Namber Hotel	Jalan Beringin 39
+-1.59321	103.61230	18	School	SD Negeri 02 Kota Jambi	Jalan M Husni Thamrin 39
+-1.59321	103.61350	25	Shop	Optik Internasional	Jl. Dr. Ir Sutami
+-1.59322	103.61120	6	School	Politeknik Jambi	Jalan Dewi Sartika 45-47
+-1.59322	103.61375	13	Hospital	Pasar Simpang Mangga	Jambi
+-1.59322	103.61541	29	Shop	Toko Hebring Fashion	Jl. Veteran No.29
+-1.59322	103.61703	31	Park	taman Lingkaran	Jalan Doktor Wahidin Jambi Timur Orang Kayo Hitam Kec. Ps
+-1.59322	103.62711	23	Bank	Bank BCA	Pasar Besar Kota Jambi
+-1.59323	103.61379	14	Shop	Columbus	Jl. Ir. Sutami No.61
+-1.59323	103.61655	44	Shop	Kijang Mas Toko	Jl. Mr. Assaat No.3-5
+-1.59324	103.62371	18	Church	GKI JAMBI	Jl. KH. Hasyim Ashari No.93-94
+-1.59325	103.61429	27	Other places	Modern Furniture Jambi	Jl. MH Thamrin No.48 D
+-1.59325	103.61545	15	Shop	Liberty Store Pasar	Jalan Veteran 29
+-1.59325	103.61655	9	Shop	Toko Sahabat Sprei	JL. Mr. assa'at No.3, RT.10/RW.05
+-1.59326	103.62728	5	Shop	Central Music	Jalan Panglima Polim
+-1.59327	103.61446	15	Shop	Mahkota furniture jambi	Jl. Husni Thamrin
+-1.59327	103.61718	65	Other places	Joni Javana	Jambi
+-1.59327	103.67507	43	Beauty and barber	Andesta	Jalan Raya Kasang Pudak
+-1.59330	103.61284	71	Other places	MasaKini Travel & umroh	jln kh dewantar
+-1.59330	103.61456	43	Sport	Dag Dig Dug Billyard Centre	Jl. Husni Thamrin No.24
+-1.59331	103.61459	6	Hotel	Hotel Surya	Jalan M H Thamrin 48
+-1.59334	103.61378	28	Shop	Kirana Furniture	Jl. Husni Thamrin
+-1.59335	103.67259	36	Hotel	Mabes Genius Abadi	Lrg. Timbul
+-1.59336	103.61343	42	Shop	K7 Store	pasar jambi
+-1.59336	103.61343	72	Other places	Ela Citra Raya Jambi	Citra Raya Jambi Mendalo, Jambi
+-1.59336	103.62074	46	Car and motorbike	Kreasi Jok	Jl. Sri Rejeki No.73, RT.06
+-1.59337	103.61535	36	Shop	Toko Sepatu London	Jl. Veteran No.33
+-1.59337	103.62252	11	School	SMP Negeri 10	Komplek Tri Tura, Jl. Pangeran Diponegoro
+-1.59338	103.61855	14	Hospital	RS. Dr. Bratanata	Jl. Raden Mattaher No. 33
+-1.59340	103.63020	8	Shop	Bakul Sprei Rfx	Jl. Amangkurat No.58
+-1.59342	103.61291	17	Hotel	Alpine guesthouse	Jambi
+-1.59342	103.61332	6	Hospital	Prima Diagnostik	Jalan MH Thamrin 30
+-1.59342	103.61337	8	Shop	KL.KOBLEN Furniture	No. 48 D 36111, Jl. MH. Thamrin
+-1.59343	103.61365	53	Other places	Abadi Convention Center	Jl. H. Moh. Bafadhal No.19
+-1.59344	103.61297	16	Shop	Optik Tiara	Jl. Husni Thamrin No.53
+-1.59344	103.61375	34	Shop	Ace Furniture	Jalan M Husni Thamrin 32
+-1.59344	103.61410	10	Shop	Tysia Furniture	Jl. M. Husni Thamrin No.24
+-1.59344	103.61483	26	Shop	Yennie Furniture	Jl. Husni Thamrin
+-1.59345	103.61621	23	Restaurant	Gantino Baru Rumah Makan	Jl. Mr. Assaat No.16
+-1.59345	103.62701	7	Restaurant	Susu Kedelai Segar Sehat	Jl. Panglima Polim
+-1.59345	103.62778	26	Restaurant	Warung Bandung Te'A	Jambi
+-1.59346	103.61642	54	Other places	0852-6464-7264, Agen Bio Spray Merangin, Bio Spray Jambi	Jl Bangko Kerinci, KM42
+-1.59347	103.60884	25	Government office	Komda Lansia Provinsi Jambi	Jl. Sultan Thaha No.58
+-1.59347	103.62689	43	Pharmacy	Apotek Pendawa	Jl. Panglima Polim
+-1.59347	103.62992	30	Beauty and barber	Salon Gembira	Jl. Amangkurat No.33
+-1.59348	103.64558	49	Other places	PT Rimba Palma Sejahtera Lestari	Jl. Berdikari
+-1.59350	103.62698	22	Restaurant	Bak Mie Pendawa	Jalan Panglima Polim 11
+-1.59350	103.62849	23	Restaurant	Mie Ahuat	Jambi
+-1.59351	103.61796	39	Shop	Toko Perlengkapan Dara Jingga	Jambi
+-1.59351	103.62370	33	Restaurant	Rumah Makan Rinken	Jl. KH. Hasyim Ashari
+-1.59352	103.61269	13	Hospital	Klinik Apotek Pembina	Jalan M Husni Thamrin
+-1.59353	103.62504	27	School	Asrama STIKes Garuda Putih	Jl. KH. Hasyim Ashari
+-1.59353	103.65086	22	School	SD Negeri 161	Jambi
+-1.59355	103.61449	43	Shop	Multi Furniture Jambi	Jl. Husni Thamrin No.26
+-1.59355	103.63008	28	Restaurant	Sate Madura Pak Heri	Talang Banjar
+-1.59357	103.60571	23	Health	Bidan Latifah Nur AM.Keb	Lorong Kadet Legiman No.30-27
+-1.59357	103.65032	47	Shop	Erdian Collection	JL. Gunung Semeru, RT. 022
+-1.59359	103.62362	71	Other places	Dimensi Photography	Jl. KH. Hasyim Ashari No.128
+-1.59360	103.61636	3	Shop	Putra Sentosa Furniture	Jl. Mr Assa'at No.17
+-1.59361	103.62774	8	Restaurant	Rumah Makan SAMUDRA	Jl. Panglima Polim
+-1.59362	103.61533	66	Other places	Itaaaaaaa	Jalan Veteran 12
+-1.59364	103.61868	6	Hospital	Rumah Sakit DKT	Jalan Orang Kayo Hitam 16
+-1.59364	103.62885	4	Cafe	NgeMiL DuLu	Jl. Amangkurat No.57 RT.011/000
+-1.59365	103.62345	14	Restaurant	Mom & Wis 2	Jalan KH Hasyim Ashari 97, Rajawali, Kec. Jambi Tim., Kota J
+-1.59365	103.62885	33	Restaurant	Bakso Mang Kabul	Jl. Amangkurat
+-1.59365	103.68388	4	Shop	Pt. Patel Trading	Unnamed Road
+-1.59369	103.61507	36	Shop	Al Marzan	Jalan Veteran 09
+-1.59369	103.62785	47	Beauty and barber	Salon Merry Dan Bridal	Jambi
+-1.59369	103.62798	30	Restaurant	Nasi gemuk lili	Jl. Panglima Polim
+-1.59369	103.63158	29	Shop	Jualan Batik Jambi	Jalan Amangkurat 9
+-1.59369	103.63561	32	Other places	Rental Kamera Studio JD	Jl. Singosari
+-1.59370	103.61526	35	Restaurant	Safari Restoran	Jalan Veteran 29
+-1.59370	103.62811	3	Shop	Raja Kuota Perdana Internet	Jl. Panglima Polim
+-1.59371	103.62449	14	Pharmacy	Apotek Pendawa	Jl. Panglima Polim No. 16
+-1.59371	103.62762	20	Restaurant	RM. Samudera	Jambi
+-1.59371	103.63610	46	Restaurant	Src saiful	Jambi
+-1.59372	103.61703	7	Bank	PT. BPR Central Niaga Abadi	Jl. Cipto Mangunkusumo No.12 A-B
+-1.59372	103.62794	11	Restaurant	Alea House Shabu and BBQ	Jl. Panglima Polim
+-1.59373	103.61607	6	Cafe	E-Jambi.net	Jl. Mr. Assaat No.24
+-1.59373	103.61692	15	Shop	Kios Buah	Jalan Cipto Mangun Kusumo
+-1.59373	103.62756	3	Restaurant	Mie Celor Popeye	Jln Panglima Polim. Tanjung Pinang Kasang. Jambi Timur
+-1.59374	103.61403	66	Other places	Laboratorium Prima Husada	Medical Center
+-1.59375	103.62370	14	Restaurant	Bakmi Aboeng	Jalan Kyai Haji Hasyim Ashari No. 97
+-1.59376	103.61597	7	Restaurant	Hulala Restoran	Jl. Mr. Assaat No.28
+-1.59378	103.62511	57	Other places	PT. Penta Valent	Jl. KH. Hasyim Ashari
+-1.59378	103.62756	8	Restaurant	Popeye Seafood	Jl. Panglima Polim No.82
+-1.59379	103.61753	17	Government office	Gedung BKOW Provinsi Jambi	Jalan Raden M Taher 20
+-1.59380	103.61531	43	Shop	1001 Accessories	Jl. Raden Mattaher No.21
+-1.59382	103.62375	5	Restaurant	Yummy Sapo Mie & Pempek	Ex Tozz, Jl. KH. Hasyim Ashari, RT.21/RW.05
+-1.59382	103.64594	27	School	Mts Asas Islamiyah Jambi	Jambi
+-1.59383	103.62791	5	Restaurant	Putra Nelayan RESTO	Jl. Panglima Polim No.30
+-1.59384	103.62878	2	Government office	Kantor Kecamatan Jambi Timur	Jl. Amangkurat No.1
+-1.59385	103.61605	18	Restaurant	Restoran Internasional	Jalan Mr Assaat 35
+-1.59385	103.61787	4	School	Akademi Keperawatan Garuda Putih	Jl. Raden Mattaher No.35
+-1.59387	103.61596	46	Shop	Geraldin	Pasar Mayang Sari JL. Mr. A'at
+-1.59387	103.61600	33	Hotel	99 Hotel	NO WA O&I685OO7O,JL. Mr Assaat 24-25, Orang Kayo Hitam,Pasar
+-1.59387	103.62743	42	Travel	Samudra Holiday	Jl. Panglima Polim No.80
+-1.59388	103.61129	18	Shop	SUPER CELL Rimbo Bujang	jalan poros samping hotel grand ratu
+-1.59389	103.61569	73	Beauty and barber	Febri MM Salon	Jalan Mr Assaat 27/28
+-1.59390	103.63159	31	Restaurant	Tekwan Rama Dila	Jl. Amangkurat
+-1.59396	103.61127	12	School	Kindergym Jambi	Jl. Husni Thamrin No.20
+-1.59398	103.62894	28	Other places	Intan Rent Car	Jl. Amangkurat No.46, RT.14
+-1.59399	103.63190	16	Shop	Cahaya Filter Jambi	Cahaya Filter jalan kebersihan
+-1.59399	103.63194	27	Restaurant	Bakso Mantep	Jl. Amangkurat
+-1.59399	103.63222	11	Cafe	JDnet	jln amangkurat tanjung sari kasang dalam
+-1.59400	103.62048	14	Cafe	Dimsum minako Rajawali	Jalan Sri Rejeki 34, RT.010, Rajawali, Kec. Jambi Tim., Kota
+-1.59401	103.61675	29	Restaurant	Ayam Geprek De'Prek	Jl. Cipto Mangunkusumo No.48
+-1.59401	103.61935	30	Other places	Kantor POS KARYA MAJU JAMBI " INFO Lowongan Kerja "	jalan ks tubun no 4 rt 14 Kel. Simpang IV Sipin Kec. Telanai
+-1.59401	103.62891	7	Shop	CNI Jambi	Lorong samping kantor Camat, Jl. Amangkurat No.46, RT.14
+-1.59403	103.62228	18	Place of worship	Vihara Putra Maitreya	Jl. Taruna Jaya No.29
+-1.59404	103.61135	36	Shop	Kamus buah	Jalan M Husni Thamrin 13
+-1.59405	103.60827	14	Mosque	Masjid Agung Al-Falah	Jl. Sultan Thaha No.60
+-1.59405	103.61580	1	Shop	raja ponsel	Jalan Mr Assaat 72
+-1.59405	103.61709	32	Bank	Bank CNA	Jalan Dr ciptomangunkusumo
+-1.59405	103.62791	28	Car and motorbike	Rajawali Carwash	Jl. Panglima Polim No.82
+-1.59406	103.60764	31	Other places	Klinik Bidan Nuri	Jambi
+-1.59407	103.61768	46	Other places	Mr John Photo - Bridal	Lorong Batang Hari 52
+-1.59407	103.61835	28	Restaurant	"Bakmie Pangsit "Asui""	Talang Banjar
+-1.59408	103.61564	37	Shop	Sudik Cellular	Jalan Raden Mattaher 11
+-1.59409	103.61600	44	Beauty and barber	Hongkong Salon	Jl. Mr. Assaat No.47
+-1.59411	103.61525	37	Shop	AK Phone	Jl. Raden Mattaher Kel No.11
+-1.59412	103.61646	64	Other places	Dr. Kartika Kemala, Sp.DV (Dokter Spesialias Penyakit Kulit dan Kelami	Apotek Kimia Farma, Jl. Raden Mattaher No.40
+-1.59413	103.61858	18	Government office	Kantor Lurah Sulanjana	Jl
+-1.59414	103.61755	4	Church	Catholic Church of St. Theresia	Jl. Raden Mattaher No.19
+-1.59414	103.62370	47	Restaurant	Kedai Djogja Nusantara	Ashari, Restoran Tungkal Seafood, Jl. KH. Hasyim Ashari No.9
+-1.59415	103.61080	14	Shop	Modern Furniture	Jalan MH Thamrin 48
+-1.59415	103.61650	6	Pharmacy	Apotek Kimia Farma	Jl. Raden Mattaher No.40
+-1.59415	103.61964	38	Clinic	Drg Irwan Patiselani	Jl. Orang Kayo Hitam No.30A
+-1.59416	103.61365	14	Restaurant	Pembibitan Karet BPTP Pal 16	Jalan Komplek Abadi 1
+-1.59416	103.61365	45	School	Outbound Management Jambi	Jalan Komplek Abadi 1
+-1.59417	103.61615	41	Restaurant	Christine Cake and Bakery	Jalan Mr Assaat 40
+-1.59417	103.63358	25	Government office	Kantor Kecamatan Jambi Timur	Jalan Amangkurat 1
+-1.59418	103.61092	6	Hotel	Makmur Hotel	Jalan M Husni Thamrin 14
+-1.59418	103.61570	9	Shop	Bombay Textille	Pasar Jambi
+-1.59418	103.65278	34	Other places	ohmigoo	Kasang pudak, Muaro Jambi
+-1.59419	103.61536	56	Other places	UOB	Jl. Raden Mattaher No.15 A
+-1.59420	103.60914	9	Mosque	Masjid Agung 1000 Tiang Jambi	Jambi
+-1.59421	103.61416	28	School	Pondok Pesantren Bidayatul Ulum Jambi	Jalan Desa Tunss Mudo Rt. 05
+-1.59421	103.62665	14	Health	Apotik Kasih Ibu	Jl. Orang Kayo Hitam No. 3
+-1.59421	103.62804	5	Shop	Toko Rezeki Jaya	Jalan Kom. Pol. Zainal Abidin 20
+-1.59422	103.61632	69	ATM	ATM UOB - UOB KCU Jambi	JL. R. Mattaher No. 34 - 35, Kel. Orang Kayo Hitam, Jambi
+-1.59423	103.61412	38	Shop	Surya Jaya Cell	Jl. Gatot Subroto No.84
+-1.59423	103.61494	6	Shop	Arjuna Textile Jambi	Jl. Gatot Subroto No.876
+-1.59423	103.61683	13	Restaurant	Pasar Buah Kota Jambi	Jl. Raden Mattaher No.21
+-1.59424	103.61439	41	Shop	Jaya Bersama	Jl. Gatot Subroto No.84
+-1.59425	103.61875	43	Other places	Ppat Syahrit Tanzil,Sh	Jl. Orang Kayo Hitam No.16
+-1.59425	103.62718	14	Restaurant	Pempek plaju	Jalan panglima polim
+-1.59427	103.61682	22	Shop	Optik Utama	Jl. Raden Mattaher
+-1.59428	103.61494	20	Car and motorbike	Sentral Yamaha Jambi	Jl. Gatot Subroto No.135
+-1.59428	103.61594	8	Cafe	Holland Cafe	Jalan Raden Mattaher 43
+-1.59428	103.61615	43	Cafe	Chocolate'Qu Cafe & Resto	Jambi
+-1.59430	103.65336	52	Other places	Arraihan Residence	Jln. SMAN 9 No. 1 RT. 28 Kel. Payo Selincah Kec. Paal Merah
+-1.59431	103.62085	14	Sport	Centro Bike	Jalan Hayam Wuruk, Jambi
+-1.59435	103.61629	33	Restaurant	Nasi Uduk Grenadi	Jambi
+-1.59438	103.61426	43	Beauty and barber	Salon Ana Komplek Abadi Pasar Jambi	Jambi
+-1.59438	103.61463	24	Restaurant	Bambang Sop (Ceker, Tulang, Sumsum)	Jl. Gatot Subroto
+-1.59438	103.61639	49	Other places	Excellent auto rental	Jl. MH. Thamrin Simpang Tiga Rawang, Sungai Penuh
+-1.59438	103.61944	35	Other places	Panti Pijat Sehat	Jalan Orang Kayo Hitam 134
+-1.59439	103.62349	14	Cafe	Kopi Cuan	Rajawali
+-1.59439	103.63114	22	Cafe	Intan Net	Jalan Amangkurat 44
+-1.59440	103.62813	58	Other places	Kosmetik JAMBI Oriflame	Jalan Brigjen Katamso 16
+-1.59443	103.61540	30	Other places	Artha Citra Cellular	Jalan Raden M Taher 10
+-1.59443	103.61561	25	Hotel	Simpang Bata	Jalan Dr. Wahidin
+-1.59445	103.61898	2	Restaurant	Bakmi Pangsit Jambi	Jalan Orang Kayo Hitam 39
+-1.59446	103.61424	54	Other places	Sekretariat GBi Abadi rayon 14 jambi	Jl. Gatot Subroto
+-1.59446	103.61650	8	Minimarket	Toko Zainul	Jl. Cipto Mangunkusumo
+-1.59447	103.62340	41	Shop	CINDY CELL	Jl. KH. Hasyim Ashari
+-1.59449	103.61588	32	Shop	Metro Komputer	Jl. Raden Mataher No.49
+-1.59450	103.62821	58	Beauty and barber	Klinik Kecantikan - Skinserv Clinic	Jl. Kompol Zainal Abidin No.20A
+-1.59451	103.61629	9	Shop	Dynasty Music Centre	Jl. Raden Mattaher No.42
+-1.59451	103.63446	19	Restaurant	Bakso Mutiara Super	Jl. Amangkurat
+-1.59451	103.64948	54	Other places	CAKRA Buwana mayang manggurai	Jalan Gunung Semeru 26
+-1.59452	103.61075	44	Shop	Tamrin Toko	Jalan MH Thamrin 45
+-1.59452	103.61958	9	School	Sekolah Menengah Atas Negeri 4 Muara Bungo	Jalan Orang Kayo Hitam
+-1.59453	103.61630	52	Beauty and barber	Tokyo Salon	Jl. W.R. Supratman No.20
+-1.59454	103.61949	63	Other places	Yong Ma Service Indonesia	Jalan Orang Kayo Hitam 24/15, Sulanjana, Jambi Timur
+-1.59455	103.61919	10	Cafe	Instinct Coffee	Jalan Orang Kayo Hitam 20
+-1.59455	103.62826	70	Other places	Sun rise kids learning center	Jl. Kompol Zainal Abidin No.15 A
+-1.59456	103.62077	6	Restaurant	Prima Sari Cake and Bakery	Jl. Sri Rejeki No.10
+-1.59457	103.61628	3	Restaurant	Saimen Bakery & Resto	Jalan Lintas Tengah Sumatera Aur Kec. Sarolangun
+-1.59457	103.62077	6	Restaurant	PRIMASARI Cake & bakery	Jl. Sri Rejeki No.10
+-1.59458	103.61462	24	Shop	Toko Indonesia Textile	Jalan Gatot Subroto 78
+-1.59461	103.61686	2	Pharmacy	Apotek KDA Online	JL. Halim Perdana Kusuma No. 71 Kel. Sungai Asam Kec. Pasar
+-1.59461	103.61686	8	Pharmacy	Apotek KDA pasar	Jl. Halim Perdana Kusuma No.71
+-1.59462	103.61467	25	Restaurant	Cfc Abadi	Jalan Gatot Subroto
+-1.59464	103.62328	33	Beauty and barber	Vels Salon and Studio	Jl. KH. Hasyim Ashari No.97-109
+-1.59464	103.63006	31	Restaurant	Dapoer Masakan Mamak	Jl. Gn. Selamat No.4
+-1.59466	103.61419	16	School	SMP Negeri 42 Kabupaten Tebo	Desa Muaro Ketalo
+-1.59466	103.61697	41	Other places	Perpustakaan SMK Negeri 1 Jambi	Sungai Asam Pasar Jambi Jambi City
+-1.59469	103.61987	32	Other places	SMA Muhammadiyah	Jalan Orang Kayo Hitam, Komplek Islamic Centre, Pasir Putih
+-1.59469	103.62334	52	Other places	Joy Sanggar	Jalan KH a Hasyim Azhari 2
+-1.59469	103.62820	30	Beauty and barber	Klinik Kecantikan Kusuma	Jl. Kompol Zainal Abidin No.6
+-1.59470	103.61137	29	Other places	Happup Jambi Husni Thamrin	Jalan M Husni Thamrin 8
+-1.59470	103.61137	41	Sport	Rgf Sport Kota Jambi	Jalan M Husni Thamrin 10
+-1.59470	103.61552	30	Hotel	Resto Hotel Grand Abadi	Jalan Gatot Subrpto
+-1.59472	103.63479	34	Car and motorbike	Bengkel cinta saudara	Jl. Amangkurat No.8
+-1.59473	103.61388	5	Church	Gereja Mawar Sharon Jambi	Jl. Raden Mattaher
+-1.59473	103.61388	8	Sport	Eiger Talang Banjar Jambi	Jalan Orang Kayo Hitam 27
+-1.59474	103.61375	1	Hotel	Abadi Hotel and Convention Center	Jl. Gatot Subroto No.92-98
+-1.59474	103.61404	48	Other places	Shanghai Room Grand Abadi Hotel	Grand Abadi Hotel Jambi
+-1.59474	103.61485	18	Cafe	HoHo - Warung Kopi - Jambi	Jambi
+-1.59474	103.61485	18	Restaurant	Kopi Hoho	Jl. Gatot Subroto No.36
+-1.59474	103.62011	46	Car and motorbike	Anugrah Mandiri Toko	Jalan Rangkayo Hitam 18 Rt. 08
+-1.59475	103.61423	4	Shop	Konter HP M-Store Abadi	Jl. Komp. Abadi
+-1.59476	103.61603	36	Other places	Perfin. PT	JL. Tempoa 2 No.19
+-1.59476	103.62067	72	Other places	J&T Express	Jl. Sri Rejeki No.50
+-1.59476	103.63714	38	Restaurant	Pempek Eka	Jl. Singosari No.17
+-1.59477	103.61456	28	Government office	Tanjung balai	Jalan Jenderal Gatot Subroto
+-1.59477	103.61568	4	Restaurant	Restoran Terkenal	Jl. Mr. Assaat No.124
+-1.59478	103.61469	9	Shop	Master phone	Pasar Malioboro, JL. Iskandar Muda No. 13
+-1.59480	103.63395	31	Mosque	Langgar baiturrohim	Lorong Mutiara
+-1.59481	103.61439	28	Shop	Megaphone	Jl. Komp. Abadi
+-1.59481	103.67086	53	Other places	Cinta Saudara Mandiri Ekspedisi	Kasang Pudak, Muaro Jambi
+-1.59482	103.61064	50	Other places	GLOW Spa, Massage & Salon	Lorong Suka Damai 2
+-1.59482	103.61317	29	Park	Water park	Abadi Suite Hotel & Tower Jambi by Tritama Hospitality, Jala
+-1.59482	103.61442	72	Other places	M2N Laundry	Jalan Gatot Subroto 17/18AB
+-1.59482	103.61485	7	Shop	Toko Mubarak	Jl. Ir. Sutami No.29
+-1.59482	103.61494	31	Restaurant	Kwetiaw sapi A HOCK	Jalan Gatot Soebroto
+-1.59483	103.61595	57	Other places	Agro Mitra Madani PT	Jalan Jenderal A Thalib Kompl Telanai Indah Estate Bl F/6
+-1.59484	103.61639	23	Car and motorbike	Daya Anugrah Mandiri PT	Jalan Sentot Ali Basya
+-1.59485	103.61606	25	Car and motorbike	Astra International. PT Tbk	Jalan Adam Malik 6
+-1.59485	103.62821	38	Hospital	Medisa Skin Care	Jalan Brigjen Katamso 4
+-1.59487	103.61426	40	Sport	ID Express Jambi	Jalan Gatot Subroto 12
+-1.59487	103.61426	42	Sport	ID Express Jambi	Jl. Gatot Subroto No.11, Sungai Asam, Kec. Ps. Jambi, Kota J
+-1.59488	103.61485	7	Shop	Prima Moda Textile	Jl. Gatot Subroto No.93
+-1.59489	103.60847	45	Other places	WTC 21	Mall WTC Batanghari 3rd Floor
+-1.59489	103.61706	36	Restaurant	RM Palito Nyalo	Jambi
+-1.59490	103.61485	48	Other places	Madrasah Al-Khairiyah	Jalan Jenderal Gatot Subroto 46
+-1.59491	103.61757	35	Other places	Polsek Pasar	Terminal Rawasari Ps Jl. Halim Perdana Kusuma
+-1.59494	103.61374	29	Market	Pancoran	Pancoran
+-1.59494	103.62006	56	Other places	Asiatic Mas Corporation Group	Jalan Orang Kayo Hitam 18
+-1.59495	103.61060	37	Beauty and barber	Lettisia Gianti Salon and Bridal	Jl. MH Thamrin
+-1.59495	103.61075	25	Health	Apotek Avicenna	Beringin Pasar Jambi Jambi City
+-1.59495	103.61591	38	Restaurant	RM.Padepokan	Simpang Jelutung
+-1.59496	103.61566	27	Mosque	Masjid Al-Muharram	Jalan KH A. Dahlan, RT. 02
+-1.59496	103.62170	1	School	Maitreyawira School Jambi	Jalan Taruna Jaya 1
+-1.59499	103.61701	20	Restaurant	Kapau Jaya	Jambi
+-1.59500	103.61468	26	Restaurant	Sabak Seafood	Jl. Gatot Subroto No.92
+-1.59500	103.61999	16	Restaurant	Nick's Steik & Resto	Jalan Orang Kayo Pingai 2
+-1.59500	103.62063	41	Shop	zonborce	Jalan Sri Rezeki 64
+-1.59503	103.61401	90	ATM	ATM BNI	Jambi
+-1.59503	103.61607	39	Car and motorbike	Dealer Honda	Jalan Pangkalan Bulian
+-1.59503	103.62292	32	Other places	PT Jambi Niaga Valasindo	Jl. KH. Hasyim Ashari
+-1.59503	103.62314	6	Pharmacy	Apotek Metta	Jalan KH. Hasyim Ashari No. 5, Rajawali, Jambi Timur
+-1.59505	103.61485	32	Beauty and barber	Wella Salon	Jl. Gatot Subroto No.95
+-1.59506	103.61597	68	Other places	aisha gorden jambi	Jalan Supratman 15
+-1.59509	103.62026	44	Other places	ANGSA DUA textile JAMBI	CJ57+988, Jl. KH. Wahid Hasyim, Orang Kayo Hitam, Kec. Ps. J
+-1.59510	103.61557	70	Other places	Heppy Toko	Jalan Mr Assaat 59
+-1.59510	103.61629	69	Other places	Starjaya PD	Jalan Kasang Pudak 22
+-1.59510	103.61971	12	Hotel	Dancenter Excellent Kost	Jalan MW Maramis, Kel. Sulanjana, Kota Jambi, Indonesia, Jam
+-1.59511	103.61624	57	Other places	NH Plaza	Jalan MH Thamrin 2
+-1.59511	103.62544	8	Shop	Andri GoldFish	Jl. Fatahillah No.09, RT.023
+-1.59512	103.60399	18	Restaurant	Gado2 Dan Mie Goreng Flamboyan Legok,jambi	Jambi
+-1.59512	103.61640	43	Pharmacy	Sentosa Toko	Jalan M Roem 31
+-1.59513	103.61483	37	Shop	Mega Elektronik Toko	Jl. Gatot Subroto No.93
+-1.59513	103.61483	43	Pharmacy	Sidhakarya	Jl. Gatot Subroto No.93
+-1.59513	103.61485	57	Other places	Mega PT	Jl. Gatot Subroto No.93
+-1.59513	103.61906	19	School	Olympia College of English	Jl. Darma Karya No. A1 Kel. Kenali Asam Bawah Kec. Jambi Tim
+-1.59515	103.60787	28	Other places	Yayasan Jami' Al-Falah Jambi	Jl. Sultan Thaha No.58 B
+-1.59515	103.60872	2	Hotel	wiltophoteljambi	Jalan Sultan Thaha 17
+-1.59516	103.61681	22	Restaurant	Ayam Geprek Mak Gembul	Jalan Halim Perdanakusuma 9
+-1.59517	103.62045	38	Other places	SMPN 26 Tanjung Jabung Timur	Jl. Orang Kayo Hitam, Lagan Tengah
+-1.59517	103.62202	4	Cafe	Kopi Manja Jambi	Jl. Taruna Jaya Jl. Rusa No.29
+-1.59519	103.60254	31	Pharmacy	Merapi Utama Pharma. PT	Jalan Brigjen Slamet Riyadi 4
+-1.59520	103.61867	44	Car and motorbike	Honda Sentosa Bengkel	JL. Sersan Zuraidah, 33 RT 001/02, Jambi, 36134
+-1.59520	103.62056	29	Restaurant	Kantin Orient	Jl. Orang Kayo Hitam No.53
+-1.59520	103.62278	6	Restaurant	RM Sari Nikmat	Jl. KH. Hasyim Ashari No.39
+-1.59521	103.62132	25	Minimarket	Citra Media Mini Market	Jalan Orang Kayo Hitam 19
+-1.59521	103.62132	6	Bank	BPR Central Dana Mandiri	Jalan Orang Kayo Hitam 32
+-1.59522	103.60786	2	School	SD Islam Al Falah Jambi	Jambi
+-1.59522	103.61533	37	Shop	Mayang Sari. PT	Jl. Mr. Assaat No.3, 36111 Blok A
+-1.59522	103.61941	26	Other places	SD Negeri 1 Jambi	Jalan Maria Walanda Waramis
+-1.59524	103.60853	19	Shop	Levi's	Jalan Sultan Thaha 17
+-1.59524	103.62534	12	Shop	Skechers Lippo Plaza Jambi	Jl. Mayor Abd. Kartawirana RT.15
+-1.59525	103.61583	2	Hotel	Hotel Pundi Rezeki	Jalan ST Iskandar Muda 84
+-1.59526	103.60246	72	Other places	Qori Toko	JL. Brigjen Slamet Riyadi No.RT. 010
+-1.59526	103.61592	4	Shop	Toko Buku Hottong	Sungai Asam Pasar Jambi Jambi City
+-1.59526	103.62801	24	Car and motorbike	Variasi Mobil 3 Daytona	Jl. Kompol Zainal Abidin No.7
+-1.59526	103.67257	23	School	SD Negeri 061 IX Kasang Pudak	Jl. Raya Kasang Pudak
+-1.59526	103.67257	53	Other places	Puri Indah Pudak	jl raya kasang pudak kec kumpe ulu
+-1.59528	103.62276	5	Restaurant	Bakmi Akheng	Jl. KH. Hasyim Ashari No.109
+-1.59528	103.62380	53	Other places	Air Port Sultan Taha Jambi	Jambi
+-1.59530	103.61559	7	Restaurant	Martabak India Malabar	Jalan H.M.O. Bafadhal RT.10 RW.02
+-1.59530	103.61965	20	School	SMP Negeri 9 Kota Jambi	Jl. Maria Walanda Maramis
+-1.59531	103.61604	63	Other places	Klinik Bersalin Harapan Ibu	JL. Pembayun No.7
+-1.59531	103.62296	26	Other places	Xpress Professional Laundry	Jl. KH. Hasyim Ashari No.5
+-1.59532	103.61469	19	Restaurant	Nasi Sop and Pecel Lele Teteh Eka	Jl. Gatot Subroto
+-1.59532	103.62809	69	Other places	Indra Ramadhan	Jalan Brigjen Katamso 03
+-1.59533	103.61064	70	Beauty and barber	Madonna Salon	Jalan MH Thamrin 60
+-1.59533	103.61539	41	Other places	Tropi Market (Jambi City)	Jambi
+-1.59533	103.61847	40	School	Kembaren Tempat Pendaftaran Belajar Mengemudi	Jl. Sersan Zuraida No.41
+-1.59534	103.60445	57	Other places	D'Jasa	Jl. Slamet Riyadi No.41, RT.10/RW.04
+-1.59534	103.60701	50	Other places	PDAM Tirta Mayang Customer Service Office	Jl. Letkol Slamet Riyadi, Solok Sipin, Telanaipura
+-1.59534	103.61082	31	Shop	Arindah Furniture Toko	Jl. Mr. As'saat
+-1.59534	103.62260	14	Restaurant	Mie Akheng	Jl. Orang Kayo Hitam
+-1.59535	103.61507	7	Shop	Software Shop	Jalan Mr. Assaat Sungai Asam Kec. Ps
+-1.59536	103.60836	0	Restaurant	Kopi Melantjong	Pasar Jambi, Jl. Sultan Agung
+-1.59536	103.62376	41	Restaurant	Jambi Food Center	Jalan Mayor Abd Karta Winara 16
+-1.59537	103.61069	34	Travel	Kerta Gaya Pusaka PT	Jalan MH Thamrin
+-1.59537	103.61842	36	Other places	Lion Parcel - Rawasari (PASAR JAMBI)	Jl. Sersan Zuraida No.16-17
+-1.59537	103.61952	50	Other places	Scout Spenlan Jambi	JL. MW Maramis, Sulanjana, Kec. Jambi Tim., Kota Jambi, Jamb
+-1.59538	103.60072	22	Government office	TPU Singkawang	Jl. Slamet Riyadi
+-1.59538	103.60886	14	Shop	Grosiran Souvenir Jambi	Jalan Slamet Riyadi
+-1.59539	103.62269	37	Restaurant	Nasi Goreng Surabaya Cak Danang	Jl. KH. Hasyim Ashari
+-1.59540	103.62091	1	Hotel	Evan Hotel Jambi	Jl. Orang Kayo Hitam No.07
+-1.59540	103.62124	15	Restaurant	Rumah Makan 71 Seafood & Kwetiau	Jalan Orang Kayo Hitam 34
+-1.59541	103.62252	6	Mosque	Masjid Taqwa	Jalan Talang Banjar, Jambi Timur, Sulanjana, Jambi Tim
+-1.59541	103.62800	34	School	Yayasan Sathya Sai Ananda	Jalan KH Zainal Abidin
+-1.59542	103.61008	65	Other places	Bahri Batik	Jalan Dewi Sartika 7
+-1.59543	103.61464	4	Hotel	Hotel Wisata	Jl. Gatot Subroto No.132-134
+-1.59543	103.62088	40	Pharmacy	Kasih Ibu Apotek	Jalan Orang Kayo Hitam 3
+-1.59543	103.67267	7	Restaurant	Ayam Geprek Mbak Wulan 1	Jl. Raya Kasang Pudak No.Rt 06
+-1.59544	103.60304	45	Beauty and barber	Dian Salon	Jl. Slamet Riyadi
+-1.59544	103.61855	48	Other places	Tzu Chi Jambi	Jalan Sersan Zuraida 54
+-1.59545	103.62192	7	Minimarket	Toko Asoka	Jl. Taruna Jaya
+-1.59546	103.61738	15	Restaurant	Pasar Terminal Rawasari	Jambi
+-1.59547	103.61453	52	Other places	Pasar Rombeng	Jambi
+-1.59547	103.61709	29	Shop	Pasar Jambi	Jl. Halim Perdana Kusuma
+-1.59548	103.61457	45	Shop	Suratman	JL. Abdul Chatab Lr Teratai l, RT. 018
+-1.59549	103.60321	4	Hospital	Pusat Alat Bantu Dengar Indonesia	Jl. Slamet Riyadi
+-1.59549	103.61359	3	Cafe	Padamaran Coffee Shop	Hotel Abadi, Jalan Jenderal Gatot Subroto 92
+-1.59550	103.61495	14	Shop	Maxcomp Phone	Jalan Gatot Subroto 39
+-1.59551	103.60749	18	Restaurant	Rumah Makan Sihombing	Jalan Sultan Agung 15
+-1.59551	103.62046	37	Restaurant	Nasi Gemuk Bu Kom	Komplek PU
+-1.59551	103.67065	36	Shop	Nf Gallery jambi	Lorong Gotong Royong
+-1.59553	103.62152	34	Restaurant	Bakmi Pangsit Acai	Jl. Orang Kayo Hitam No.57
+-1.59553	103.67680	55	Other places	Rumah Nisa Najwa	Muaro Jambi
+-1.59554	103.60800	36	Shop	Diranda	Jl. Slamet Riyadi No.29
+-1.59554	103.61533	20	Restaurant	Mandala Swalayan	Jl. Camar I No.94-93
+-1.59554	103.61903	16	Hospital	R. Fisioterapi R.S dr.bratanata (DKT)	Jambi
+-1.59554	103.62212	2	Hotel	The Difan Hotel	Jl. Orang Kayo Hitam No.14
+-1.59555	103.60016	49	Other places	Lorong cendana	Jl. Slamet Riyadi
+-1.59555	103.60753	50	Other places	PDAM benteng	Jl. Sultan Thaha No.58b
+-1.59555	103.61486	94	ATM	ATM Bank Danamon	Jl. Gatot Subroto No.1
+-1.59555	103.62814	5	Sport	Candy Motor	Jl. Kompol Zainal Abidin
+-1.59555	103.63223	45	Restaurant	Syfa Pempek	Jl. Pakubuwono
+-1.59556	103.60017	27	Restaurant	Bakoel steak & shake jambi	Jalan Slamet Riyadi 37
+-1.59557	103.61355	3	Restaurant	Lotus Oriental Restaurant	Abadi Suite Hotel & Tower, Jalan Prof HM O Bafadhal No. III
+-1.59557	103.62200	45	Shop	Toko Saudara	Jalan Orang Kayo Hitam 5
+-1.59558	103.62079	5	Restaurant	Lazatta	Jl. Otto Iskandar Dinata Komplek PU No.25, RT.03/RW.01
+-1.59558	103.62216	8	Cafe	My Kitchen Jambi	Jalan Orang Kayo Hitam talang banjar
+-1.59558	103.62815	29	Car and motorbike	Mael Motor	Jl. Kompol Zainal Abidin
+-1.59561	103.61713	50	Other places	Maju Raya	Jl. Halim Perdana Kusuma Kelurahan No.35, RT.15
+-1.59562	103.60297	7	Minimarket	Gemudi Media	Lorong Cendana Broni
+-1.59562	103.62151	2	Restaurant	Mie Pangsit Aseng	Jl. Orang Kayo Hitam No.38
+-1.59562	103.62229	25	Restaurant	Kwetiau Hance Jambi	Jl. Orang Kayo Hitam No.58
+-1.59562	103.62259	8	Shop	Manggo Meubel Jambi	Jalan KH a Hasyim Azhari 13
+-1.59562	103.63634	32	Other places	Citra Nusantara School	Langit Biru No.10
+-1.59564	103.60708	26	Restaurant	Anak Lempow	Simpang Desa Manjuto Gunung Raya Kerinci
+-1.59564	103.62236	39	Travel	Antartika Tour. PT	Jl. Orang Kayo Hitam No.10
+-1.59565	103.62177	19	Restaurant	Mie Pangsit Edi	Jl. Orang Kayo Hitam No.45
+-1.59565	103.62800	4	Car and motorbike	Kw1 Motor	Jl. Kompol Zainal Abidin
+-1.59565	103.62815	38	Restaurant	Dogan jelly	Jl. Kompol Zainal Abidin
+-1.59566	103.60411	37	Restaurant	Gado Gado Broni	Jl. Slamet Riyadi
+-1.59566	103.60989	56	Other places	Mitra Baja	Jl: Merbabu No.RT 011
+-1.59566	103.62108	8	Restaurant	Javorie Kitchen's - Warung MasJoe	Jalan KH a Hasyim Azhari 124
+-1.59567	103.62155	27	Shop	Telesindoshop Lippo Plaza Jambi	Jambi
+-1.59567	103.62280	28	Health	Akupresur Ny. Yuli Susianti	Jalan KH. Hasyim Ashari No. 9
+-1.59569	103.61414	14	Hotel	Matahari II Hotel Jl.Prof.DR.Hamka-Jambi	Jalan Prof HMO Bafadhal
+-1.59569	103.61831	39	Car and motorbike	AS Motor	Jalan Camar No.I, Sungai Asam, Ps
+-1.59570	103.60326	49	Other places	Toko Ida Aquarium Broni	Jambi
+-1.59570	103.60453	25	Travel	Graha Malika	Jl. Slamet Riyadi No.36
+-1.59571	103.61497	34	Government office	Perpustakaan Kantor BKKBN Kab. Tanjung Jabung Barat	Jalan Gatot Subroto 92
+-1.59571	103.61500	13	Restaurant	Rick's Kitchen Jambi	Jalan Gatot Subroto 53
+-1.59571	103.62229	70	Other places	Tanggung Jawab	Jalan Orang Kayo Hitam 8
+-1.59571	103.62846	43	Car and motorbike	Asoka Car Wash	Jalan Jenderal Sudirman 58
+-1.59572	103.63164	25	Church	Gereja Baptis Indonesia Kalvari	Jl. Gn. Selamat, RT.19/RW.No.1B
+-1.59573	103.61593	40	School	Bitec	Jalan Pangeran Diponegoro
+-1.59573	103.62158	39	Beauty and barber	Hongkong Salon	Jl. Mr. Assaat No. 47, Pasar, Kota Jambi
+-1.59573	103.62273	33	Hotel	Sariwangi Hotel	Jalan Prof Dr Sri Sudewi Maschun Sofwan
+-1.59574	103.61482	37	Restaurant	Nasi Uduk Pecel Lele Ayam Mbak Sum	Jl. Gatot Subroto No.29
+-1.59575	103.62090	6	Restaurant	RM Sumatera 1	Jl. Otto Iskandar Dinata No.51
+-1.59577	103.60549	23	Shop	Maestro Adi Perkasa	Jambi
+-1.59577	103.64888	19	Mosque	Masjid Nurul Jannah	Jalan Gunung Semeru
+-1.59578	103.60773	41	Other places	Djambi Waras, PT	Jalan Sultan Thaha 4
+-1.59579	103.60932	8	Restaurant	Ayam Panggang Masje	Jl. KH Ahmad Dahlan No.56
+-1.59579	103.61346	0	Hotel	Abadi Suite Hotel	Jalan Prof HMO Bafadhal 111
+-1.59579	103.61499	33	Restaurant	Leko	Jalan Gatot Subroto 93
+-1.59580	103.62090	26	Restaurant	Mie Pangsit Ayam One One	Jl. Orang Kayo Hitam No.57
+-1.59581	103.60577	70	Other places	Rumah Peduli Yatim	Jl. Slamet Riyadi
+-1.59581	103.60768	4	School	Direct Corporation	Jalan Sultan Thaha 2
+-1.59581	103.61451	11	Shop	Istana Jilbab Collection	Jalan K. H. Wahid Hasyim, Pasar, Sungai Asam, Ps
+-1.59582	103.61459	42	Restaurant	Embun Pagi Badaso	Jl. Gatot Subroto No.33
+-1.59582	103.61536	63	Other places	Pelita Sari Prima Jadi	Jalan Kemakmuran Rt. 005 Rw. 002
+-1.59582	103.61578	63	Other places	Zahira Textil Toko	Jalan Dr Y Leimena 24
+-1.59585	103.62223	53	Other places	Muara Jambi CV	Jalan Orang Kayo Hitam 18
+-1.59586	103.61519	39	Other places	Serba Ada Bang Irwan	Jalan Gatot Subroto 31
+-1.59587	103.60337	49	Other places	Kantor Pos Karya	Jambi, telanai pura
+-1.59587	103.60925	1	Cafe	Delicious Cafe & Hangout	Jln K Ahmad dahlan unit 2 Rimbo Bujang
+-1.59587	103.61490	9	Restaurant	Pizza Go Jambi	Jalan Gatot Subroto 25
+-1.59587	103.61607	43	Other places	Golden Start English Course	Jalan Iskandar Muda 73
+-1.59588	103.66273	36	Government office	Perumahan Mutiara Zahra 3	Jalan Tanjung Nangko
+-1.59589	103.61892	14	Shop	jambi pet care	Jln. Halim Perdana Kusuma No. 11
+-1.59591	103.60754	15	School	Institusi Ipi-Leppindo Jambi	Jalan Sultan Agung 18
+-1.59591	103.60944	60	Other places	Kantor Departemen Agama	Jl. KH Ahmad Dahlan
+-1.59592	103.61559	26	Cafe	Agent Property Terpecaya	Jambi
+-1.59593	103.61459	9	Restaurant	Sora Bistro	Jl. Mayor Jenderal H. Muhammad Yusuf Singadekane, Sungai Put
+-1.59595	103.61556	18	Hotel	Mayangsari I Hotel	Jalan Camar III 88-90
+-1.59596	103.60406	28	School	Program Studi Pendidikan Bahasa dan sastra Indonesia Universitas Batan	Jln. Slamet Riyadi Broni, Jambi
+-1.59596	103.60406	52	Other places	Abid Grafichs Advertising	jl Slamet Riyadi broni Jambi
+-1.59596	103.60406	54	Other places	Shorum mobil	broni
+-1.59597	103.61532	4	Hotel	Novita Hotel	Jalan Gatot Subroto 44
+-1.59598	103.61526	53	Other places	sumber textile	Toko sumber textile,jl gatot subroto,pasar jambi,jambi kota
+-1.59599	103.60550	26	Travel	Multazam Utama Tour	Jl. Letkol Slamet Riyadi No.19A2, Murni, Telanaipura
+-1.59600	103.62080	5	Pharmacy	Apotek OTTISTA Jambi	Jl. Otto Iskandar Dinata No.45, RT. 7
+-1.59600	103.62276	27	Car and motorbike	Otomotif Shop Jambi	Jl. Orang Kayo Hitam
+-1.59601	103.61644	62	Other places	Kahwa Jaya Sawmill	Pasir Panjang, Danau Teluk, Kota Jambi
+-1.59601	103.62289	31	Restaurant	Pempek 888	Jl. Orang Kayo Hitam No.14
+-1.59602	103.61704	4	Shop	Toko Am	Jl. Sersan Zuraida
+-1.59603	103.61009	35	Clinic	Praktik Dokter Gigi Bersama	Jalan KH Ahmad Dahlan 2b
+-1.59603	103.61747	57	Travel	PT. Saung Bulian Tour & Travel	Jl. Halim Perdana Kusuma
+-1.59604	103.60558	61	Other places	Cv. Virgo Creations	Jalan Letkol Slamet Riyadi 19
+-1.59604	103.61845	34	Other places	Restu Bunda Care	\nhttps://maps.app.goo.gl/ZrU211cALn8AhFYU8
+-1.59604	103.63957	26	Hotel	Lapangan Langit Biru Tj.Sari	Jambi
+-1.59605	103.60471	34	Other places	smppertiwi_1kotajambi	Jalan Letkol Slamet Riyadi 25
+-1.59605	103.61466	2	Cafe	Ornji coffee	Jl. Gatot Subroto No.27, RT.02
+-1.59606	103.62296	42	Restaurant	Pempek Surya 28	Jalan Mayor ABD Kartawirana No 15B RT08 Kel.Sulanjana
+-1.59607	103.62299	34	Restaurant	Bakmie Khek Jambi	Jl. Orang Kayo Hitam No.22
+-1.59607	103.62321	38	Restaurant	Martabak Sinar Bangka	Jl. Orang Kayo Hitam
+-1.59608	103.61028	7	Shop	Meubel Anugrah	Jl. KH Ahmad Dahlan No.60
+-1.59609	103.61607	31	School	SD Negeri 6/IV Kota Jambi	Jambi
+-1.59609	103.61612	66	Other places	Lega Hati PD	Jalan Mr M Roem 16
+-1.59609	103.61613	64	Other places	MK Express	Jalan Letkol M Isa 28
+-1.59609	103.61732	33	Restaurant	Bakso Goyang Lidah Priangan	Jambi
+-1.59610	103.61536	9	Restaurant	Distributor Nasa Muara Bungo	Hasan, Jalan Gatot Subroto 92
+-1.59611	103.61002	57	Other places	Dr. H. Firdaus Abu Bakar	Jl. KH Ahmad Dahlan No.02
+-1.59611	103.61411	24	Hotel	Airy Eco Syariah HM Bafadhal	Jl. H. Moh. Bafadhal No.108
+-1.59612	103.60951	31	School	TK Ais	JL. KH Akhmad Dahlan, No. 10 RT 010, 36112
+-1.59613	103.61574	24	Hotel	Dalia Hotel	Jalan Sultan Iskandar Muda 100
+-1.59614	103.62250	25	Hospital	Klinik Dokter Asianto Supargo	Jambi
+-1.59616	103.61267	33	Other places	Angso Duo Modern	Jalan M Husni Thamrin 11
+-1.59616	103.61496	103	ATM	ATM Bank Central Asia	Jalan Jenderal. Gatot Subroto 92-98
+-1.59616	103.61526	45	Other places	Lembaga Pemantau,Penyelamat Lingkungan Hidup	Jalan Gatot Subroto 44
+-1.59617	103.61568	38	School	LP3I	JL. Singadekone
+-1.59617	103.62245	7	Pharmacy	Apotek Kito	Jl. Pangeran Diponegoro No.152
+-1.59619	103.61403	5	Mosque	Masjid Ilham Sei Asam	Jl. H. Moh. Bafadhal No.19
+-1.59620	103.61755	34	Park	Simpang Karya	Karya Telanaipura
+-1.59620	103.62070	17	Clinic	Praktik Drg. Parlin Situmeang	Jambi
+-1.59621	103.61428	12	Hotel	OYO 3435 Hotel Matahari 2 Syariah	Jalan Haji Muhammad Bafadhal, Jambi
+-1.59621	103.61924	19	School	TK Trisula Perwari	Jl. Maria Walanda Maramis No.5
+-1.59623	103.60021	3	Government office	Kantor Lurah Solok Sipin Kec.danau Sipin Jambi	Jalan Letkol Slamet Riyadi
+-1.59623	103.62242	14	Restaurant	Blue Ocean Seafood	Jl. Pangeran Diponegoro No.1c
+-1.59623	103.67816	48	Other places	CBS skincare	lrg batanghari 1 kasang pudak, perumahan grand warna residen
+-1.59624	103.60634	6	Hospital	Klinik Benteng	Jl. Prof. DR. Hamka No.15
+-1.59624	103.60703	2	Attraction	People's Struggle Museum	Jl. Sultan Agung Lap. Banteng No.12
+-1.59624	103.60992	7	Restaurant	Najma Food	Jl. KH Ahmad Dahlan
+-1.59624	103.62331	30	Restaurant	RM Kuetiaw Aek and Bakpao 27	Jl. Orang Kayo Hitam No.62
+-1.59625	103.61024	42	Shop	Pesona Jati Pelaminan	Jl. KH Ahmad Dahlan
+-1.59625	103.61645	65	Other places	Semen Padang PT	Jalan Lingkar Selatan Palmerah
+-1.59627	103.60286	7	Restaurant	Kedai Jawo	Lorong Ampera Jl. KH. Mas Mansyur
+-1.59627	103.61588	58	Other places	SMP Negeri 8	Jalan Sunan Giri
+-1.59627	103.65051	63	Other places	Alex Sejahtera Gudang Beras	Jalan Berdikari
+-1.59628	103.60989	45	Shop	Ghania Syar'i	Jl. KH Ahmad Dahlan No.8
+-1.59628	103.61423	36	Other places	Atri Distribusindo PT	Jalan Hasanuddin
+-1.59629	103.60275	5	Restaurant	Pempek Furqon Jambi	Jl. KH. Mas Mansyur, RT 001/ RW 000, Kel
+-1.59629	103.63864	34	Cafe	Flomanise	Jambi
+-1.59631	103.61433	48	Restaurant	Nisa	Jl. Prof. HMO Bafadhal
+-1.59631	103.62611	17	Restaurant	Ayam Tulang Lunak Pewaris	Jl. Orang Kayo Hitam
+-1.59632	103.60958	3	School	SMP Muhammadiyah 1 Kota Jambi	Jl. KH Ahmad Dahlan No.10
+-1.59633	103.60988	5	School	Kursus Bahasa Inggris LIA Jambi	Lembaga Bahasa LIA JAMBI
+-1.59633	103.61716	4	School	FA Sekolah Mode	Jalan Halim Perdanakusuma 2
+-1.59633	103.61716	43	Shop	FA Mode School	Jalan Halim Perdanakusuma 2
+-1.59633	103.62386	4	Mosque	Masjid Darul Muttaqin	Jl. Orang Kayo Hitam
+-1.59634	103.61588	60	Other places	Madrasah Aliyah Negeri Kuala Tungkal	Jalan Kalimantan Ujung
+-1.59636	103.60638	45	Pharmacy	Apotek Bhakti Askes	Jl. Prof. DR. Hamka No.19
+-1.59636	103.61462	2	Shop	RJP Starphone Gatot Subroto	Jalan Gatot Subroto No.27, Sungai Asam, Kecamatan Pasar Jamb
+-1.59637	103.62374	34	Restaurant	Sate Madura Pak Heri	Jl. Mayor Abd. Karta Wirana No.RT.10
+-1.59640	103.60598	56	Other places	Sanggar Seni Rasi	Jalan Prof Dr Hamka 16
+-1.59643	103.61256	46	Restaurant	Rumah Makan Ayam Goreng Djogja	Jalan Profesor Haji Muhammad Bafadhal 29
+-1.59643	103.62584	2	Shop	Matahari	Jalan Mayor Abd Karta Winara 15
+-1.59645	103.62372	20	Restaurant	Nasi Goreng Djakarta Ndut	Jl. Orang Kayo Hitam No.62
+-1.59648	103.61419	73	Other places	Sumber Cahaya Sarana	Jalan Pakubuwono, RT. 19/06 No. 95
+-1.59649	103.61733	13	Hotel	Mexicana Hotel	Jalan Halim Perdana Kusuma 10
+-1.59649	103.61734	39	School	LKP Via Komputer	Jalan Halim Perdana Kusuma 19-50, Kel. Sungai Asam Kec. Pasa
+-1.59651	103.60619	7	Government office	Kantor Camat Danau Sipin	Jl. Prof. DR. Hamka No.19b
+-1.59651	103.61539	14	Hotel	Jambi Raya Hotel1	Jl. Camar I No.45-48
+-1.59651	103.61563	39	Mosque	Masjid Yamp	IAIN Sultan Thaha Saefuddin, Simpang 4, Telanaipura, Sungai
+-1.59651	103.61588	26	Mosque	Masjid Muhammadiyah	Jl. Sumatera Kel. Jelutung Kec. Kotabaru
+-1.59652	103.62037	38	Shop	YS 100 Persen Madu Hutan Murni	Jl. Otto Iskandar Dinata No.56
+-1.59652	103.62410	43	Beauty and barber	Kail Barbershop	Jl. Abdul Kartawirana No.RT. 10
+-1.59654	103.62370	28	Restaurant	Toko aan	Jalan Orang Kayo Hitam
+-1.59655	103.61172	35	Restaurant	D'co cafe makalam jambi	Jembatan makalam
+-1.59655	103.62024	14	School	SMP Taman Budaya	Jl. Otto Iskandar Dinata No.4
+-1.59655	103.62582	5	Shop	Hypermart Lippo Plaza Jambi	Jalan Abd Kartawirana, Talangbanjar, Jambi
+-1.59656	103.62417	29	Restaurant	Saimen Bakery & Resto	Jl. Orang Kayo Hitam
+-1.59656	103.62582	42	Other places	Matahari Lippo Plaza Jambi	Lippo plaza
+-1.59658	103.61585	31	Hotel	City Hotel	Jalan KHA Wahid Hasyim 106
+-1.59658	103.61942	3	Church	HKBP Kebun Kelapa	Jl. Otto Iskandar Dinata No.51
+-1.59660	103.61553	29	Mosque	Masjid al Munawaroh	Jalan Umar
+-1.59660	103.61553	52	Other places	Panti Asuhan Aisyiyah Muhammadiyah	Jalan Umar
+-1.59660	103.61778	45	Shop	Santo Furniture	Jalan Muhammad Husni Thamrin 28
+-1.59661	103.61931	35	School	Sempoa SIP	Jl. Maria Walanda Maramis No.75, RT.14
+-1.59661	103.67582	14	Hotel	Perumahan Puri Angsa Asri	Muaro Jambi
+-1.59663	103.61751	3	Shop	Toko Bunga Indah	Jl. Halim Perdana Kusuma No.26
+-1.59664	103.61453	32	Shop	E-Shop Komputer	Jl. Gatot Subroto No.10
+-1.59664	103.61453	32	Shop	E-Shope	Jl. Gatot Subroto No.10
+-1.59665	103.61720	25	Mosque	Masjid Al-Aqsha	Jl. Halim Perdana Kusuma
+-1.59665	103.62403	22	Pharmacy	Toko Sukses	Jl. Mayor Abd. Karta Wirana
+-1.59665	103.62588	37	Other places	Cinépolis	Lippo Plaza Jambi Jalan Mayor Abd Kartawirana, RT.15
+-1.59665	103.62601	4	Restaurant	CFC	Jl. Mayor Abd. Karta Wirana No.15, Budiman, Kec. Jambi Tim
+-1.59666	103.61578	14	Bank	Bank Danamon Indonesia PT Tbk	Jalan Dr Sutomo 21
+-1.59666	103.61578	34	Shop	Nansari Prima Plywood PT	Dusun Aro, JAMBI, JAMBI
+-1.59667	103.61328	35	Sport	Garuda Indonesia	Jalan Profesor HMO Bafadhal 111
+-1.59667	103.61578	32	Other places	Danau Sigombak,tebo	Jambi
+-1.59667	103.61580	14	Restaurant	Warung sop PAK AMAT	Jln.Prof.Dr sumantri Brojonegoro
+-1.59667	103.62045	0	Restaurant	Yayuk Seafood	Jl. Otto Iskandar Dinata No.58
+-1.59667	103.62585	2	Restaurant	CirengPop	Jl. Mayor Abdul Kartawirana, RT 15, Talang Banjar, Tim., Kot
+-1.59667	103.62607	6	Cafe	Maxx Coffee	Budiman East Jambi Jambi City
+-1.59668	103.61364	64	Other places	Anjungan Hiswana Pura	Jalan HMO Bafadhal 9
+-1.59668	103.61504	64	Car and motorbike	Arisky Jaya	Jambi, Jalan Lingkar Selatan, Tanjung Lumut, Indonesia
+-1.59670	103.61269	34	Other places	Jembatan Makalam	JL. MHO Bafadhal 6 RT 012/05, Jambi, 36134
+-1.59671	103.62005	72	Other places	info Indihome by Telkomsel wilayah Jambi	jl Yusuf singadekane
+-1.59672	103.62144	53	Other places	PT. Niaga Guna Kencana	Jl. Pangeran Diponegoro No.20
+-1.59673	103.60721	7	Car and motorbike	Cahaya Motor	Jl. Sultan Agung No.10
+-1.59673	103.62005	1	Church	GPIB Marturia Jambi	Jl. Otto Iskandar Dinata
+-1.59674	103.61052	33	Other places	SD Negeri 45	Jalan MH Thamrin Bl 11/4
+-1.59674	103.62184	32	Bank	BPR Mitra Lestari PT	Jalan Pangeran Diponegoro 84
+-1.59675	103.61545	5	Mosque	Masjid Nurul Hikmah	Talang Bakung, South
+-1.59675	103.62042	38	Beauty and barber	House Of Beauty Violet	Jalan Otto Iskandardinata 59A
+-1.59675	103.62582	41	Restaurant	Uncle K	Jalan M.A Kartawiraba
+-1.59676	103.61248	39	Shop	HP Store-in-Store Eleven Computer Sungai Asam	Jl. Gatot Subroto No.07
+-1.59676	103.64286	41	Other places	MTsN Jambi Timur @Selincah	Jambi
+-1.59677	103.61482	24	Shop	Graha Cellular	Jl. Gatot Subroto No.14
+-1.59677	103.63447	21	Shop	Toko CAHAYA BARU sungai bahar unit 22	pasar unit 22, sungai bahar
+-1.59678	103.60278	60	Beauty and barber	Lovena Makeup & Gallery	Lorong K.H. Mas Mansyur Lorong Cendana Broni No.45
+-1.59678	103.62157	51	Other places	Kantor PT NGK	Jalan P. Diponegoro 67
+-1.59679	103.61501	1	Shop	Eleven Komputer	Jl. Gatot Subroto No.7
+-1.59679	103.62489	6	Restaurant	Popo Kopitiam	Jl. Orang Kayo Hitam
+-1.59679	103.62637	14	Bank	Nobu National Bank	Jl. Mayor Abdul Karta Wirana RT.15, No GF 19A,Gedung Lippo P
+-1.59681	103.62518	27	Restaurant	Mie pangsit ayam Tomas	Gg. Keluarga, RT.60/RW.No 04
+-1.59681	103.66751	24	Restaurant	Pasar Tradisional Tanjung Nangko	Muaro Jambi
+-1.59683	103.61475	64	Other places	I Service Laptop	Jl. Gatot Subroto
+-1.59683	103.61896	20	Restaurant	Andra's Cakes	Jalan Husein Sastra Negara No.69, Rt.14, Kel
+-1.59683	103.62610	39	Other places	Ma'had Al Qosim	Desa Mekar Jaya Kecamatan Sungai Gelam
+-1.59683	103.62810	53	Travel	Pelayaran Sukses Sindo Damai. PT	Jalan Brigjen Katamso 44
+-1.59686	103.60736	33	Restaurant	R.M Sibolis	Jalan Sultan Agung
+-1.59686	103.61475	24	Shop	Toko Grosir Lingerie	Jalan Gatot Subroto 46
+-1.59686	103.61986	3	Church	Sdac Otista Jambi	Jl. Otto Iskandar Dinata
+-1.59686	103.62496	2	Restaurant	Pempek SumSel	Jl. Orang Kayo Hitam No.1, RT.15
+-1.59686	103.62507	15	Restaurant	Pempek Selamat T. Banjar	Jl. Abd Kartawirana
+-1.59688	103.62505	17	Restaurant	Kwetiau Achun	Jl. Orang Kayo Hitam
+-1.59689	103.62528	16	Bank	nanobank syariah	Jambi
+-1.59690	103.61784	69	Other places	Lambur Sawmill PT	Jalan Halim Perdana Kusuma 110
+-1.59690	103.64264	39	Other places	MTS State East Jambi	Jl Berdikari Kel Py Selincah Kec Paal Merah
+-1.59692	103.60832	20	Mosque	Masjid Nurul Jannah	Jambi
+-1.59692	103.61506	39	Other places	Acer Exclusive Store	Jalan Gatot Subroto 7
+-1.59694	103.62153	6	Shop	CMC Komputer	Belakang Koni, Deretan Sekolah Sariputra, Seberang NGK, Jl
+-1.59694	103.62583	41	Restaurant	Ratu Sunda	Jalan Orang Kajo Hitam 29
+-1.59694	103.68029	11	Hospital	Rumah Bersalin Harapan Kita	Jalan M Taher
+-1.59695	103.60668	14	Restaurant	Roti Ridho Baru	Jalan Prof. DR. Hamka, Murni, Kec. Telanaipura, Kota Jambi
+-1.59695	103.68031	53	Other places	Asiatic Persada PT	Jalan Kol M Taher 3
+-1.59696	103.61575	56	Other places	Indomobil Finance Indonesia	Jalan Depati Parbo
+-1.59697	103.61392	58	Other places	Sun Life Financial. PT	Jalan Prof HMO Bafadhal 10
+-1.59697	103.61526	67	Other places	Avrist Assurance PT	Jalan Jenderal Gatot Subroto 29 B/11
+-1.59700	103.62509	6	Restaurant	Ayam Keprabon	Jl. Orang Kayo Hitam
+-1.59702	103.62494	54	Other places	Gelora Sriwijaya	Jambi
+-1.59704	103.62157	6	Restaurant	Mie Pangsit Sulanjana	Jl. Pangeran Diponegoro No.45
+-1.59705	103.60710	35	Shop	Bersama Motor	Jambi
+-1.59705	103.61974	69	Car and motorbike	Orchid Wash	Jl. Otto Iskandar Dinata No.59
+-1.59705	103.62107	3	Shop	The pets inn sulanjana	Jl. Pangeran Diponegoro
+-1.59705	103.65533	14	Church	Gereja Katolik St. Maria Ratu Rosari	JL. Baru
+-1.59706	103.61450	22	Mosque	Masjid Aqsho	Sungai Asam, Pasar
+-1.59706	103.62542	24	Cafe	Jagung Bakar Sun Lie	Jalan Mayor Abd Karta Winara 14
+-1.59708	103.63319	14	Restaurant	My Waffles	Jl. Sultan Agung
+-1.59708	103.65395	6	Restaurant	Lapo CentuRy	Jl. Lkr. Timur II
+-1.59709	103.62522	6	Restaurant	Pempek Terang Bulan	Jl. Mangkubumi No.65
+-1.59709	103.63428	14	Bank	Bank Mandiri	Jl. Orang Kayo Pingai No.11-12 Talang banjar
+-1.59709	103.63428	14	Hotel	Hotel Tepian Angso	Jln. Orang Kayo Pingai No. 928 Talang Banjar Pasar Baru Jamb
+-1.59709	103.63453	31	Hotel	Mess Pasar Baru Square	Jambi
+-1.59710	103.62502	6	Cafe	Kopi Ketje Lippo Plaza Jambi	Jalan Mayor Abd Karta Winara 15
+-1.59710	103.62523	7	Bank	Bank Pundi Dana Mandiri	Jl. Mayor Abd. Karta Wirana No.07-08, RT.14
+-1.59710	103.62532	6	Cafe	Kopi Janji Jiwa	Jl. Mayor Abd. Kartawirana No.14
+-1.59711	103.61031	56	Other places	KJA Juliater Sihombing CA	Jl. M. Husni Thamrin No.02 Kel. Beringin Kec. Pasar, Beringi
+-1.59712	103.61517	33	Shop	Jamatul Makwa	Jl. Gatot Subroto No.29
+-1.59713	103.60725	11	Shop	GL Furindo Furniture	Jl. Sultan Agung No.30
+-1.59713	103.61480	40	Restaurant	Kerambah Ikan Muzani	JL. Dr Siwabessy No.8, RT.009
+-1.59714	103.61485	6	Shop	Seven Computer	Jl. Gatot Subroto No.45
+-1.59714	103.61533	65	Sport	Sriwijaya Air PT	Jalan Jenderal Gatot Subroto 127
+-1.59714	103.62164	47	School	LKP Hosana	Jalan Pangeran Diponegoro 1 Rt. 08 Rw. 02, Kel. Sulanjana
+-1.59716	103.61517	23	Shop	Komputer Jambi	Jl. Gatot Subroto No.29
+-1.59716	103.61518	25	Mosque	Masjid Darussabiqin	Jl. Gatot Subroto No.29
+-1.59717	103.61373	14	Cafe	Poodak Foodcourt Corner	Jambi
+-1.59717	103.62139	39	Restaurant	Gado Gado Sulanjana	Jambi
+-1.59717	103.62546	29	Other places	Rumah Printing	Jl. Mayor Abd. Karta Wirana No.3, RT.14
+-1.59717	103.62788	53	Car and motorbike	Jaya Oil	Jalan Brigjen Katamso
+-1.59718	103.61520	10	Shop	PT. Sinar Bahri Ceria	Jl. Gatot Subroto No.29
+-1.59720	103.66703	18	School	Golden Star Kids	Jalan Raya Kasang Pudak
+-1.59721	103.61232	55	Other places	Gatra Kembang Paseban	Jalan Kop Ud Syaring 106
+-1.59721	103.61390	29	Car and motorbike	Top Motor	Jalan Prof. HMO Bafadhal No.12 RT.:19 RW:01
+-1.59722	103.60706	13	Bank	Bank Muamalat Cabang Jambi	Jl. Sultan Agung No.14-15
+-1.59722	103.62527	2	Restaurant	Pempek Asiong	Jl. Orang Kayo Hitam No.17-18
+-1.59722	103.62540	24	Cafe	Jiwa Toast	Jambi
+-1.59723	103.60732	12	Hotel	Hotel O Benteng Kost	Jalan Sultan Agung, Pasar Jambi, Kota Jambi, Indonesia, Jamb
+-1.59723	103.62933	56	Other places	Inul vista	Ruko WTC BATANGHARI
+-1.59724	103.63451	52	Other places	Pos Satpam Pasar Baru Square	Komplek Pasar Baru Square, Jl. Orang Kayo Pingai
+-1.59725	103.61803	73	Travel	Bintang Bali PT	Jalan Halim Perdanakusuma 110
+-1.59725	103.62579	31	Restaurant	RM Setia Jaya	Jambi
+-1.59725	103.62883	6	Sport	Sanggar Senam dan Yoga Herlin	Jl. Kompol Zainal Abidin Lorong Kuningan No.34, RT.02/RW.01
+-1.59725	103.63445	64	Other places	Griya Cantik Dewi Susan jambi	Perumahan Teguh Permai 4 12a
+-1.59728	103.60842	26	Government office	Balai Penyuluhan KB Kecamatan Pasar Jambi	Jalan Letmud Nangcuk Kalkap
+-1.59730	103.61807	66	Other places	Hawai Foto	Jalan Halim Perdanakusuma 21
+-1.59730	103.62577	70	Beauty and barber	Inasa Clinic	Jl. Orang Kayo Hitam
+-1.59731	103.62572	22	Bank	BPR Prima Jambi Mandiri	Jalan Mayor Abd. Kartawirana 47-48 Rt. 016
+-1.59733	103.60999	60	Other places	Komplek Bougenville	Jalan Pinang 10
+-1.59735	103.62587	32	Other places	Alat Foto Shop	parkir Lippo Mall, Jl. Mayor Abd. Karta Wirana depan pintu k
+-1.59737	103.61642	72	Other places	PusatPromo	Jl. Halmahera
+-1.59738	103.61531	42	Shop	Game Sansonik Toko	Jalan Jenderal Gatot Subroto 34
+-1.59738	103.64825	51	Other places	KerupukMasgimo	Jambi
+-1.59738	103.65036	58	Travel	Sumber Waras. PO	Jalan Sentot Alibasa 53
+-1.59739	103.61573	43	Mosque	Musholla Nurul Mukminin	Suka Karya, Baru City
+-1.59739	103.61587	33	Other places	Binadaya Nusaindah	Jl. Gatot Subroto Kompl Abadi Bl B/9
+-1.59740	103.60264	26	Mosque	Masjid Baiturrahman	Lorong K.H. Mas Mansyur
+-1.59740	103.62656	33	Restaurant	Nasi Goreng Surabaya	Jl. Mayor Abd. Karta Wirana No.41
+-1.59741	103.60698	34	Hotel	oyobentengkost	Jalan Sultan Agung 10A
+-1.59743	103.60333	71	Other places	Kesatuan Aksi Mahasiswa Muslim Indonesia	Jalan KH Mas Mansyur 54
+-1.59743	103.62082	52	Other places	PGSI Jambi	Jambi
+-1.59743	103.66697	32	Car and motorbike	Bengkel AJT MOTOR	Jl. Raya Kasang Pudak
+-1.59744	103.62118	25	Other places	Vihara Sakya Kirti	Jalan Pangeran Diponegoro 56
+-1.59745	103.60717	26	Restaurant	Pondok Princess Resto and Wedding	Jl Sultan Agung Murni (Depan Bank Muamalat)
+-1.59745	103.60733	18	School	IPI Leppindo Jambi	Jalan Sultan Agung 18-19
+-1.59745	103.63424	36	Beauty and barber	Salon Jambi	Pasar Baru Square 12a
+-1.59745	103.65618	3	Church	GBI Payo Selincah	lorong kendali sodo No.rt 29
+-1.59747	103.62136	32	Place of worship	Vihara Asa Lukita Swara	JL. P Diponegoro, Lorong Koni, No. 18, Rajawali
+-1.59747	103.62604	28	Restaurant	Valentine Bakery and Resto	Jalan Mangkubumi 20
+-1.59747	103.62644	4	Restaurant	Restaurant Rio	Jalan Orang Kayo Hitam
+-1.59750	103.60714	68	Car and motorbike	Mutiara Motor	Jl. Sultan Agung No.30
+-1.59750	103.61497	39	Car and motorbike	NET CELLINDO JAMBI GATSU (SERVICE HP - SPAREPART HP)	Jl. Gatot Subroto No.142D - E, Sungai Asam, Kec. Pasar Jambi
+-1.59750	103.61803	6	Bank	Bank BRI Pasar Jambi	Jl. Halim Perdana Kusuma No.45
+-1.59751	103.60732	37	Shop	Beringin Penjahit	Jalan Sultan Agung
+-1.59752	103.61478	11	Restaurant	Indah Rasa Rumah Makan	Jalan Jenderal Gatot Subroto 36
+-1.59754	103.62668	9	Restaurant	Martabak India Assalam	Jalan Rang Kayo Hitam RT. 15
+-1.59755	103.60721	5	Pharmacy	Apotik Sari Asih 1	Jalan Sultan Agung 70
+-1.59755	103.63454	51	Other places	PT. Bangoen Djambi Tjipta	Jalan M Yusuf Nasri 30
+-1.59758	103.60714	21	Restaurant	Pondok Iga Bakar Jambi	Jl. Sultan Agung No.1E
+-1.59759	103.61313	68	Beauty and barber	Angel Salon	Jalan Sumatra 54
+-1.59759	103.61803	23	Shop	Premium Jambi	Jalan Halim Perdanakusuma 58
+-1.59759	103.62637	29	Shop	Moment	Jl. Pangeran Diponegoro No.31
+-1.59759	103.62671	18	Minimarket	Toko Surya Harapan Sentosa	WA ADMIN : O&2I5OOO6I3, Jl. Kompol Zainal Abidin No.16
+-1.59759	103.62677	28	Shop	Baja Logam	INFO WA ADMIN:O&2I2OO2O3I, Jl. Kompol Zainal Abidin No.16
+-1.59760	103.62688	-21	Alfamart	Alfamart Pamenang	Jln. Lintas Sumatera Kel. Pamenang Kec. Pamenang Kab. Merang
+-1.59761	103.61538	38	Minimarket	Tutik	Pasar Sabak Timur, JL. Paduka Berhala, Tanjab Timur
+-1.59761	103.61539	43	Minimarket	Tajuddin	Pasar Sabak Timur, JL. Paduka Berhala, Tanjab Timur
+-1.59761	103.62589	28	Government office	Kantor Kelurahan Budiman	Jl. Mangkubumi No.50
+-1.59762	103.61507	7	Restaurant	Bumbu Desa Restaurant	Jalan Gatot Subroto 3
+-1.59762	103.61539	10	Minimarket	H. Doto	Pasar Sabak Timur, JL. Paduka Berhala, Tanjab Timur
+-1.59762	103.62639	22	Restaurant	Restoran Rio	Jalan ABD Kartawirana No. 6, Budiman
+-1.59763	103.63468	50	Other places	Pasar Baru Square	Jl. Ps. Baru Square blok E8-9
+-1.59764	103.61535	36	Beauty and barber	Yonita Salon	JL. Jendral Gatot Subroto, No. 93, Cempaka Putih, Jelutung
+-1.59764	103.62667	39	Restaurant	Snow Bowl	Jln. Mayor Abdul Kartawirana
+-1.59764	103.63697	37	Other places	Yayasan Sahabat	Jalan Orang Kayo Pingai 1
+-1.59765	103.62761	38	Hotel	CK Homestay Syariah	Jl. Kompol Zainal Abidin No.16
+-1.59767	103.61880	28	Other places	Yayasan Insan Madani	Jl. Otto Iskandar Dinata No.15
+-1.59768	103.60038	39	Shop	Shabira Lapak Balita	Lorong Sakura
+-1.59768	103.61506	49	Beauty and barber	Amelia Salon	Jl. Gatot Subroto No.39, RT.09
+-1.59768	103.61612	25	Shop	zona_mart	ZonaMart, Jl. K. H. Dewantara, Tungkal IV Desa, Kec. Tungkal
+-1.59768	103.62066	35	School	Sekolah Tinggi Agama Islam Ma'arif	Jambi
+-1.59768	103.62445	2	Restaurant	Saoenk Kito	Jl Jl. Erlangga No.40, RT.14
+-1.59769	103.60893	32	Other places	SMK Prasasti Karang Berahi	Lorong Pinang No.32
+-1.59769	103.61504	14	Hotel	Gusti Abadi PT	Jalan Jenderal Gatot Subroto 92-98
+-1.59769	103.61504	14	Restaurant	The Classio	Jl. Gatot Subroto no.3
+-1.59770	103.61546	45	School	Kursus Menjahit Mutiara	Jalan Jenderal Gatot Subroto 119
+-1.59771	103.61515	10	School	SMP Negeri 2	Jalan Jenderal Gatot Subroto
+-1.59774	103.61459	27	School	English First	Jalan Jenderal Gatot Subroto 92
+-1.59775	103.61550	21	Restaurant	Xiang Fei	Jalan Gatot Subroto 44
+-1.59777	103.61520	36	Other places	Vivi Photo Toko	Jalan Jenderal Gatot Subroto 47/99
+-1.59777	103.62064	24	Sport	Taekwondo Indonesia Pengprov Jambi	Sakyakirti Buddhist Temple, Jalan Pangeran Diponegoro 56
+-1.59779	103.60135	17	Government office	CEC Kampung Inggris Jambi	Jalan Lingkar Timur 1 34
+-1.59779	103.60135	17	Government office	Kampung Babi	Lorong Cendana
+-1.59779	103.62054	66	Other places	Graha Kartika Kencana. PT	Jalan P Diponegoro 10
+-1.59779	103.62692	18	Shop	Batanghari Pusako Abadi	Jalan Orang Kayo Pingai 19
+-1.59781	103.61500	44	Shop	Sarindo PT	Jalan Jenderal Gatot Subroto 64
+-1.59781	103.61529	47	Shop	New Ginza Textille	Jl. Gatot Subroto No.52
+-1.59781	103.62657	34	Restaurant	WAWTEG	Jambi
+-1.59782	103.61607	67	Other places	Pengobatan Tradisional H.M. Dony Wijaya	Jl. Camar II
+-1.59782	103.62065	36	Travel	Terminal Rawasari Pasar Jambi	Jambi
+-1.59782	103.62661	40	Restaurant	Pecel Lele Sedap	Jl. Mayor Abd. Karta Wirana No.14
+-1.59783	103.61827	6	Shop	Diva Cash and Credit Jambi	Sungai Asam, Kec. Ps. Jambi, Kota Jambi, Jambi 36123
+-1.59783	103.61858	9	Restaurant	Megh Savour	Jl. Otto Iskandar Dinata No.35
+-1.59783	103.66086	48	Other places	Graphic Solution Jambi	Jalan Batas Jambi-Pal Sepuluh KM/15
+-1.59785	103.62210	27	Restaurant	Kue Roti	Jl. Orang Kayo Hitam
+-1.59786	103.61486	58	Other places	MAA PT Asuransi Jiwa	Jalan Gatot Subroto
+-1.59786	103.61530	31	Other places	Andalas Lounge and Bar	Jalan Gatot Subroto 44
+-1.59786	103.62716	15	Restaurant	Martabak Mesir MUHAJIR	Jambi
+-1.59788	103.60345	31	Travel	Po. Batu Mukti Putra	Jl. KH. Mas Mansyur No.41d
+-1.59788	103.60716	31	Restaurant	RM. Ikan Bakar Uda Eri	Jl. Prof. DR. Hamka
+-1.59790	103.60349	33	Travel	PT. Nada Salwa Tour Perkasa	Perumahan Safira Resident Blok A No. 06 RT. 31 Kel. Talang B
+-1.59790	103.61031	24	Government office	TPU Kebun Jahe	Jl. Husni Thamrin
+-1.59790	103.61600	56	Other places	SMPN 13 Jambi	Jalan Kh.A Tomok, Pelayangan, Sungai Asam, Ps
+-1.59791	103.63537	72	Other places	MyRep KoJa	Jl. Singosari Rt 25, talang Banjar
+-1.59791	103.67390	32	Other places	Perumahan Berlian	Perumahan Puri Angsa Asri 20
+-1.59792	103.61522	28	Car and motorbike	Autopia	Jl. Gatot Subroto No.3
+-1.59794	103.60853	22	Government office	Kantor Kelurahan Beringin	Jambi
+-1.59794	103.61520	72	Other places	LIP Group Kota Jambi	Jl. Gatot Subroto No.3
+-1.59794	103.61520	73	Other places	Furqon Lip House Jambi	Jalan Gatot Subroto 4
+-1.59795	103.62058	44	Other places	Puskesmas Koni	Jl. Pangeran Diponegoro No.53
+-1.59796	103.60684	47	Travel	Cahaya Malika Tour & Travel	Jalan Sultan Agung 7
+-1.59797	103.62576	72	Other places	Dalek Hutani Esa PT	Jalan Mangku Bumi 27
+-1.59798	103.60692	29	Restaurant	Pondok Sate Abah Isa Murni	Murni
+-1.59798	103.62734	24	Restaurant	Rm. Rasa Nikmat Baru	Jl. Orang Kayo Hitam, RT.No=32 RT=16/RW.= 00
+-1.59799	103.60688	6	Restaurant	RM Hawa Jaya	samping murni furniture, Jl. Sultan Agung
+-1.59799	103.62770	26	Restaurant	Simpang 4 Talang Banjar	Talang Banjar
+-1.59802	103.62555	38	Restaurant	Pempek Acuan	Jl. Mangkubumi No.94, RT.14
+-1.59803	103.61525	47	Car and motorbike	Yamaha Jambi	Jl. Gatot Subroto No.06, Sungai Asam, Kec. Ps. Jambi, Kota J
+-1.59803	103.61562	29	Minimarket	Kahar	Pasar Sabak Timur, JL. Paduka Berhala, Tanjab Timur
+-1.59803	103.62774	26	Restaurant	Rumah Makan Sambaladotanak 7 Saudara	Jambi
+-1.59804	103.61553	35	Restaurant	Pempek Idola	Jl. Gatot Subroto
+-1.59804	103.62605	40	Restaurant	Valentine Cake House	Jl. Mangkubumi
+-1.59805	103.60741	50	Other places	Kementerian Agama Kota Jambi	Jl. Prof. DR. Hamka No.5
+-1.59805	103.61526	72	Car and motorbike	Salsa Honda	Talang Banjar
+-1.59806	103.61822	1	Shop	Kursus Jahit FA	depan koni, Jl. Halim Perdana Kusuma No.02 Kel
+-1.59807	103.61617	14	School	Alumni Smp Negeri 2 Kota Jambi	Jalan Jenderal Gatot Subroto 169
+-1.59807	103.62404	36	Shop	Gudang Balon	Jalan Erlangga No.25, Budiman, Jambi Timur
+-1.59809	103.60474	25	Mosque	Masjid Al-Ittihad	Murni, Telanaipura
+-1.59809	103.60711	3	Restaurant	Tempoyak & Pindang Bu' Ainun	Jambi
+-1.59809	103.60751	2	Government office	Kantor Kemenag Kota Jambi	Jalan Prof Dr Hamka 5
+-1.59815	103.61283	10	Shop	HP Store-in-Store EShop Komputer Sungai Asam	Jl. Gatot Subroto No.10
+-1.59815	103.61533	14	Shop	Matahari Department Store Plaza Angso Duo Jambi	Jalan Gatot Subroto 53
+-1.59815	103.61543	32	Clinic	Praktik Drg P Sitanggang	Jambi
+-1.59816	103.62820	9	Hotel	Tepian Angso Hotel	Jalan Orang Kayo Pingai 928
+-1.59818	103.62076	6	School	Sekolah Menengah Pertama Sariputra	Jl. Pangeran Diponegoro No.55
+-1.59820	103.61892	34	Other places	Stadium Tri Lomba Juang	Jl. Halim Perdana Kusuma No.40
+-1.59823	103.60741	49	Other places	Perkasa Teknik	Jl. Prof. DR. Hamka, Beringin, Kec. Ps. Jambi, Kota Jambi, J
+-1.59825	103.61546	29	Shop	Amazone Game Station	Jalan Gatot Subroto 4
+-1.59825	103.61546	33	Other places	SDS Darul Hikmah	SDS Darul Hikmah, Jl. Dr. Rajiman No.09
+-1.59825	103.63618	32	Other places	Polsekta Jambi timur	Jalan Prabu siliwangi 02
+-1.59826	103.61377	73	Other places	Sales Mora Republic jambi	Jalan orang Kayo pingai
+-1.59828	103.61568	29	Restaurant	Nasi Uduk Lamongan	Jl. Gatot Subroto No.29a
+-1.59828	103.62089	41	Other places	SMP Sari Putra	Jl. Pangeran Diponegoro No.55
+-1.59828	103.63022	24	Bank	Bank Panin PT Tbk	Jalan Orang Kayo Pingai 171
+-1.59829	103.62111	39	Other places	smk negri 4 kota jambi	jl. Urip sumoharjo no.31
+-1.59830	103.62996	1	Indomaret	Indomaret Orang Kayo Pingai	Jl. Orang Kayo Pingai No.38
+-1.59831	103.61491	12	Bank	Bank Syariah Mandiri Area Jambi	Jalan Jenderal Gatot Subroto 127
+-1.59831	103.62737	72	Sport	SM Travel	Jl. Mayor Abd. Karta Wirana No.02 RT.018
+-1.59831	103.62889	16	Pharmacy	Apotek Kardika dan Laboratorium Prodia	Jl. Orang Kayo Pingai No.40
+-1.59831	103.62930	15	Bank	Bank Bni Talang Banjar	Jl. Orang Kayo Pingai
+-1.59832	103.63173	7	School	SDN 86 Kota Jambi	Jalan Orang Kayo Pingai 27
+-1.59833	103.63013	29	Other places	Edsoft Solutions	Jln. Kapt.A.Bakarudin Rt.03 Kel.Rawasari Kec.Alam Barajo
+-1.59833	103.63025	23	Restaurant	Parabola JAMBI	Jalan Orang Kayo Pingai 35
+-1.59835	103.63076	35	Restaurant	Kecap Dua Ayam	Jalan Orang Kayo Pingai 61
+-1.59835	103.63076	8	Restaurant	Sate Padang Dua Putra	Jl. Orang Kayo Pingai
+-1.59835	103.63359	14	Restaurant	Rm. Minang Saiyo	Jalan Orang Kayo Pingai 78
+-1.59837	103.61581	32	Car and motorbike	Suzuki Dealer	Jalan Jenderal Gatot Subroto 57
+-1.59837	103.63020	49	Other places	Bakso & Pempek Garuda	Jalan Orang Kayo Pingai 61
+-1.59838	103.63190	4	Restaurant	Pasar Baru - Talang Banjar Kota Jambi	Jl Orang Kayo Pingai Seberang Toko Neo Pasar Baru Lama
+-1.59839	103.61578	28	School	المعهد الإسلامي السلفي "الباقيات الصالحات" _ Abshah	Jami, Jalan Gatot Subroto 92
+-1.59840	103.61553	24	Shop	Toko Indonesia Textile	Jalan Gatot Subroto 78
+-1.59840	103.67097	7	School	SMP Negeri 8 Muaro Jambi	Jl. Raya Kasang Pudak
+-1.59843	103.61582	1	Car and motorbike	Yamaha Flagship Shop	Jl. Gatot Subroto No.06
+-1.59844	103.63040	30	Restaurant	Paku aji	paku aji
+-1.59844	103.65414	9	Car and motorbike	Rombeng 015/jual beli parts motor seken	Jalan Lingkar Timur I 32
+-1.59845	103.61553	5	Church	GBI Jl Gatot Subroto Jambi	Jl. Gatot Subroto Jambi
+-1.59846	103.62917	4	Bank	BCA KCP Talang Banjar	Jl. Orang Kayo Pingai
+-1.59847	103.63133	11	Shop	Toko Besi Berkat	Jalan Orang Kayo Pingai
+-1.59848	103.62798	50	Other places	Pusat Therapy Choyang	Jl. Kompol Zainal Abidin No.13
+-1.59849	103.62914	14	Bank	Bank Central Asia	Jalan Orang Kayo Pingai 11
+-1.59849	103.64619	37	Cafe	KOPI PAMAN	Jalan Berdikari 13
+-1.59850	103.62901	7	Car and motorbike	Yamaha Mataram Sakti Talang Banjar	Jl. Orang Kayo Pingai
+-1.59850	103.63004	7	Bank	BRI Unit Talang Banjar	Jl. Orang Kayo Pingai No.41
+-1.59851	103.63004	4	Restaurant	Ikan Bakar Jaring Nelayan "JN"	Jalan Orang Kayo Pingai 111
+-1.59852	103.61584	13	Shop	Optik Mitra	8, Jl. Gatot Subroto No.rt.18
+-1.59852	103.62786	37	Hospital	Medisa Skin Care	Jalan Brigjen Katamso 4
+-1.59852	103.62810	14	Cafe	Coffee Stories	Jalan Kompol Zainal Abidin 13, Budiman, Kec. Jambi Tim., Kot
+-1.59853	103.63120	38	Pharmacy	Apotik 69	JL. Rangkayo Pingai No.19
+-1.59854	103.61559	6	Shop	Graha Cellular	Jl. Gatot Subroto No.14
+-1.59854	103.63047	2	Restaurant	Rumah Makan Ayam Bakar Golosor	Jalan Orang Kayo Hitam 5
+-1.59855	103.64801	45	Travel	Rental Mobil Jambi D&S	Jl. Gn. Semeru
+-1.59856	103.61587	11	Restaurant	Sei and Co	Jl. Gatot Subroto No.9
+-1.59856	103.62949	33	Other places	Bengkel Cokro	Jl. Orang Kayo Pingai
+-1.59857	103.63342	27	Car and motorbike	Mantap Variasi MOBIL JAMBI	Jalan Gunung Semeru 26
+-1.59858	103.60912	31	Other places	HappyPuppy	Jalan M.Husni Thamrin
+-1.59859	103.62777	24	Restaurant	Lesehan Wong Djogja	Talang Banjar
+-1.59859	103.63033	6	Bank	BTPN Syariah	Jl. Orang Kayo Pingai No.38
+-1.59859	103.63120	8	Hotel	Kost Biree Jambi	Jl. Orang Kayo Pingai No.17
+-1.59860	103.61385	29	Shop	Jambi Central Kain Kiloan	Jambi
+-1.59861	103.60800	8	Shop	Plaza Dekor	Jl. Husni Thamrin
+-1.59861	103.63070	14	Shop	Toko 88	Jalan Orang Kayo Pingai 27
+-1.59861	103.63087	29	Shop	Moment Party Decoration	Jalan Mayor Abd Karta Winara 17
+-1.59861	103.63293	6	Shop	Neo Plastik & Foods	Jl. Orang Kayo Pingai
+-1.59862	103.60682	44	Other places	Batavia Prosperindo Finance	JL. Sultan Agung, No. 08 RT 07 RW 03, Kelurahan Murni, Kecam
+-1.59862	103.61720	25	Restaurant	Nasi Goreng Kambing Gatsu	Jl. Gatot Subroto
+-1.59864	103.61598	32	Shop	Matahari Putra Prima	Jalan Gatot Subroto 44
+-1.59864	103.62765	22	Car and motorbike	Jasela Honda	Jalan GR Djamin Datuk Bagindo 66
+-1.59865	103.60976	47	Other places	Family Jaya Jambi	Jl. Leimena No.41 Pasar Jambi
+-1.59865	103.63042	36	Travel	Pesona Jambi	Jalan Orang Kayo Pingai 22
+-1.59867	103.62764	64	Other places	Reyhondamotorjambi	Jalan GR Djamin Datuk Bagindo 66
+-1.59868	103.61693	39	Other places	Tiki	Jln.jend sudirman no10
+-1.59869	103.60275	19	Restaurant	Pempek& nasi Goreng Wong Kito	rt08 kel, kots, Jl. KH. Mas Mansyur lrg pasar simpang pulai
+-1.59869	103.61437	58	Other places	Radio Manggis	Jl. RJM Suryaningrat No.201
+-1.59869	103.61601	24	Church	Gereja Kristus di Indonesia	Jalan Gatot Subroto 92-98
+-1.59869	103.62794	69	Car and motorbike	Kw 2 motor	Jalan Kompol Zainal Abidin 56
+-1.59870	103.62060	20	Restaurant	Mie Celor Mang Ceper	Jalan sulanjana
+-1.59871	103.60947	21	Restaurant	Warung Kang Nana	Lorong Pinang No.32
+-1.59873	103.60893	39	Other places	VIP Reflexologi	Jalan Husni Thamrin
+-1.59873	103.62044	26	Government office	Kantor Lurah Talang Jauh	Jl. Pangeran Diponegoro No.77, RT.08
+-1.59873	103.62759	59	Other places	Persekutuan Gereja Gereja Di Indonesia	Jl. Gr. Djamin Datuk Bagindo No.21
+-1.59877	103.62042	64	Other places	LG Electronics Indonesia PT	Jalan P Diponegoro 4
+-1.59878	103.60923	36	Restaurant	Dapoer Mak Ani	Jambi
+-1.59878	103.62792	46	Other places	Yayasan Haka	Jl. Gr. Djamin Datuk Bagindo
+-1.59879	103.60670	17	Hospital	Apotek Amadeo	Jalan Sultan Agung
+-1.59879	103.60748	5	Mosque	Masjid Rahmatullah Segi Tiga Emas	Jl. Prof. DR. Hamka
+-1.59879	103.63250	7	Shop	Optik Mulia	Jl. Bhayangkara No.32
+-1.59881	103.60668	8	Restaurant	Sate ayam dan kambing	Jl. Sultan Agung
+-1.59881	103.60693	66	Other places	Telanai 21 Theatre	Jalan Sultan Agung 99
+-1.59883	103.61603	7	Shop	All Craft Payet	Dekat Vegasus Kreasindo, Jl. Gatot Subroto No.8
+-1.59884	103.60689	28	Shop	Fatih Kid's Branded	Jalan Sultan Agung 22
+-1.59884	103.62789	2	Car and motorbike	BestBuddyShop.com	Jl. Sultan Datuk Bagindo No.16-17
+-1.59885	103.61625	34	Other places	Western Union	Jl Dr Soetomo 54
+-1.59885	103.62756	51	Other places	Diah honda	Jl.gr djamin datuk bagindo (Nusantara Sakti)
+-1.59887	103.61847	28	Other places	Finwinner Agency	Jalan Halim Perdana Kusuma Sungai Asam Kec. Ps
+-1.59889	103.62045	6	Government office	Kantor Lurah Sungai Asam	Jl. Pangeran Diponegoro
+-1.59890	103.66631	31	Health	Bidan Jumini	Muaro Jambi
+-1.59892	103.62547	46	Restaurant	Dapur Mama Moii	Jl. Mangkubumi No.32
+-1.59892	103.62584	53	Other places	Rumah Packaging Indonesia	Jl. Mangkubumi No. 102 RT. 14, Lorong Duren
+-1.59893	103.61668	28	Pharmacy	Apotek Kimia Farma	Jalan Jenderal Gatot Subroto 2
+-1.59896	103.62455	3	Place of worship	Vihara Tri Agung	Jl. Budiman No.20, RT.10
+-1.59898	103.60863	30	Other places	XL Center	Komplek Ruko Ceria Toserba Blok B N0. 1-3
+-1.59900	103.60907	27	Shop	Soluna furniture	Jambi
+-1.59900	103.61594	60	Other places	DHL Express	Jalan Jenderal Gatot Subroto 9/115
+-1.59900	103.62762	54	Car and motorbike	Mega Jaya Ban	Jl. Gr. Djamin Datuk Bagindo
+-1.59902	103.62784	4	Sport	Thrive Fitness	Jl. Gr. Djamin Datuk Bagindo
+-1.59903	103.60631	25	Car and motorbike	Sentral Yamaha Jambi	Jalan Sultan Agung
+-1.59903	103.60656	21	Car and motorbike	Sabang Raya Motor Murni	Jl. Sultan Agung
+-1.59903	103.60763	28	Restaurant	Adila Snack	Jalan Raden M Taher 44
+-1.59903	103.62766	34	Other places	212 LAUNDRY-Distributor jambi	Jalan GR Djamin Datuk Bagindo 19
+-1.59903	103.67086	17	Government office	Pemakaman Katolik Pondok Meja	Jambi
+-1.59906	103.60688	17	Restaurant	Rumah makan Rohma Jaya	Jalan Prof. Dr. Hamka
+-1.59906	103.62600	65	Other places	Vega's Frame	Jalan Mangkubumi 05
+-1.59907	103.60653	38	School	Madrasah Tsanawiyah Masniyah	JL. Sultan Agung, No. 33, Murni, Talang Bakung, 36135, Jl. S
+-1.59907	103.60679	39	Other places	Hawa Jaya Foodmart	Jl. Sultan Agung Murni
+-1.59908	103.63012	39	Other places	PT. Mensa Bina Sukses	Jl. Orang Kayo Pingai
+-1.59909	103.60655	44	Restaurant	My Waffles	Jalan Sultan Agung
+-1.59909	103.61602	42	School	Jambi International School	Jalan Jenderal Gatot Subroto Kompl Abadi Bl B
+-1.59910	103.60654	28	Restaurant	Murni Area	Jalan Sultan Agung
+-1.59910	103.62920	36	Beauty and barber	Claudy Beauty Care	Jl. Gn. Kidul
+-1.59911	103.61369	1	Restaurant	Martabak Roxy Kampung Manggis	Jl. H. Moh. Bafadhal
+-1.59911	103.61620	4	Shop	Samsung Experience Store	Jl. Gatot Subroto No.155
+-1.59912	103.60834	18	Cafe	Pondok Daun Jambi	Jambi
+-1.59912	103.61759	52	Other places	Pt. Jambi Prima Coal	Jambi
+-1.59912	103.62780	17	Car and motorbike	Dealer Motor Honda Jambi	Jalan GR Djamin Datuk Bagindo 45
+-1.59912	103.62789	21	Restaurant	Siobak AFONG	Jambi
+-1.59912	103.63440	69	Other places	Rumah Kue Fatimah	Jalan Orang Kayo Pingai 3
+-1.59914	103.60300	29	Mosque	Langgar Darul Ittihad	RT. 07, 36121, Jl. KH. Mas Mansyur
+-1.59914	103.60867	37	Other places	Matahari Departement Store	Pasar
+-1.59915	103.60835	7	Shop	Tiara Optik	Jalan MH Thamrin 69A
+-1.59916	103.62124	22	Restaurant	Pempek OtaPia	Jambi
+-1.59917	103.61304	15	School	SD Negeri 18/IV Sungai Asam	Jalan HMO. Bafadhal No.RT. 10
+-1.59917	103.62925	8	Sport	Update Billiard	Jl. Bhayangkara No.102
+-1.59918	103.62022	50	Other places	Dinas Pendidikan Kabupaten Muara Bungo	Jambi
+-1.59919	103.61703	42	Restaurant	Riski Jaya Toko	Jalan Camar II 86
+-1.59920	103.62144	17	School	Yayasan Sari Putra	Jambi
+-1.59922	103.61605	32	Other places	Pegadaian Cabang Jambi	Jalan Gatot Subroto 204
+-1.59922	103.61856	33	Restaurant	Joy Kitchen Jambi	Jl. Halim Perdana Kusuma
+-1.59922	103.64848	65	Other places	Interior jambi	Lorong Sriwijaya 17
+-1.59923	103.60646	61	Other places	RRI pro 2	Jalan Sultan Agung 9
+-1.59923	103.62614	10	Hospital	Depo Sanga Sanga Jambi	https://kutus-kutus-jambi.business.site/
+-1.59923	103.62614	53	Other places	Rumahku,Rumahmu dan Rumah kita	Jln Mangkubumi
+-1.59924	103.62768	12	Restaurant	Nasi Uduk and Seafood PakLek	Jl. Gr. Djamin Datuk Bagindo No.7
+-1.59925	103.63234	0	Hotel	Hotel Jambi Prima	Jl. Bhayangkara No.22
+-1.59926	103.60252	48	Restaurant	Aneka Kue Adit	Jalan Sultan Agung
+-1.59926	103.62389	36	School	SDN 163 Jambi	Jl. Erlangga No.rt 07
+-1.59927	103.62769	24	Restaurant	Lesehan Ikan Bakar Paklek	Jl. Gr. Djamin Datuk Bagindo No.7
+-1.59928	103.60663	26	Restaurant	Gado2 dan soto ayam famili	Jl. Sultan Agung No.RT.17
+-1.59930	103.61366	25	Restaurant	Martabak India Malabar	Jl. H. Moh. Bafadhal
+-1.59930	103.61858	26	Hotel	Penginapan	Jl Soekarno Hatta
+-1.59931	103.61343	28	Restaurant	Saleem by Roxy	Jl. H. Moh. Bafadhal No.46
+-1.59931	103.64836	69	Other places	Griya Sehat Kakek Nenek	Jl. Gn. Semeru Lrg. Sriwijaya
+-1.59932	103.61635	0	Hotel	Hotel Odua Weston Jambi	Jl. Gatot Subroto No.57
+-1.59932	103.63238	52	Travel	Diva Tour & Travel	Jalan Bhayangkara 30E
+-1.59935	103.60648	29	Restaurant	Rm. Mentari	Jalan Sunan Agung
+-1.59935	103.61346	22	Restaurant	Nasi Minyak Kampung Manggis	Apotek Kampung Manggis, Jalan Makalam 12
+-1.59936	103.60658	3	Cafe	Warkop Mentari	Jl. Sultan Agung No.1
+-1.59937	103.60656	32	Pharmacy	Apotik Simpang Pulai	Optik Simpang Pulai, Jalan Sultan Agung 90
+-1.59937	103.62106	41	Cafe	Mie Goreng Ala Jambie	My Home's
+-1.59938	103.61665	39	Restaurant	Kedai mama	Jl. Andalas Bukit Suban Sarolangun
+-1.59938	103.63568	58	Other places	Gilingan Bakso Putra Bungsu	Pasar Rakyat
+-1.59938	103.64892	13	Clinic	Rebeè Dental Care	Seberang Puskesmas Payo Selincah
+-1.59939	103.64884	44	Restaurant	Rumah Makan Ummi Selincah	Jalan Sentot Ali Basya
+-1.59939	103.64885	24	Clinic	Puskesmas Payo Selincah	Jalan . Sentot Alibasha
+-1.59940	103.60930	5	Restaurant	Clover Sky Garden Resto	Infinity Hotel 10th Floor
+-1.59940	103.64885	44	Shop	Toko Salju	Jalan Sentot Ali Basya, Payo Selincah, Payo Selincah, Jambi
+-1.59941	103.60859	25	Shop	Ceria Electronic Furniture Super Store	Jalan M Husni Thamrin 18
+-1.59941	103.60870	1	Hotel	Ceria Hotel	Jalan M. Husni Thamrin 18
+-1.59941	103.65095	62	Other places	M-1 Rent Car	Jambi
+-1.59943	103.62523	13	School	SD Negeri 141/IV Kota Jambi	Jl. Erlangga No.01, RT.11
+-1.59944	103.60655	39	Hotel	Hotel Mustika	Jalan Sultan Agung 81
+-1.59944	103.62768	1	Car and motorbike	Planet Jaya Variasi Mobil	Jl. Gr. Djamin Datuk Bagindo
+-1.59945	103.60658	65	Other places	Promo akhir tahun toyota jambi	agung toyota sipin jambi
+-1.59946	103.61885	59	Other places	Yayasan Penyandang Cacat	Jl. Camar No.3
+-1.59947	103.60653	1	Restaurant	Pondok Pindang Sarinande	Jl. Sultan Agung No.4
+-1.59951	103.61604	39	Cafe	Warung Indomie Bang Nain	Unnamed Road
+-1.59952	103.61863	54	Other places	Eks bioskop Sumatera 21	Jl. Halim Perdana Kusuma No.8-11
+-1.59952	103.62749	34	Church	BEST Church Jambi	Jl. Gr. Djamin Datuk Bagindo
+-1.59955	103.60645	28	Shop	Screamous Clothing	Jalan Sultan Agung 2
+-1.59955	103.61605	9	Restaurant	Dapur Lina Vegetarian	Jl. Makalam
+-1.59956	103.62763	34	Restaurant	Kwetiau Aek	Jambi
+-1.59958	103.62744	38	Other places	Nusantara Surya Sakti Jambi	Jalan GR Djamin Datuk Bagindo 39
+-1.59959	103.60643	51	Travel	Kantor Bina Insani Tour	Jl. Sultan Agung No.7
+-1.59959	103.60809	27	Beauty and barber	Serious Cut Barber Shop	Jl. Sri Gunting
+-1.59959	103.60889	24	Hotel	Octopuss Wellness Hotel & Spa	Jl. Husni Thamrin No.12 - 15
+-1.59959	103.62746	6	Car and motorbike	Dealer Honda NSS Jambi - KRU11	Jalan GR Djamin Datuk Bagindo 39
+-1.59959	103.62749	8	Restaurant	Bakso Sukat	Jalan Zainal Abidin, Jambi City
+-1.59959	103.65156	30	Mosque	Man 3 Kota Jambi	Jalan Majapahit 2
+-1.59960	103.62975	18	Mosque	Masjid Nurussalam	Jambi
+-1.59961	103.60698	39	Hotel	Marketing Octopuss Wellness Hotel	Jalan M Husni Thamrin 12
+-1.59962	103.62751	64	Other places	Drg. Melya Zoffa Dental Beauty Care	Jl. Djamin Datuk Bagindo
+-1.59964	103.60647	38	Car and motorbike	Toyota Utama	Jl. Sultan Agung No.8
+-1.59964	103.60807	6	Sport	Alpine futsal	Jl. Husni Thamrin Jl. Sri Gunting No.rt 04
+-1.59964	103.61963	14	Government office	Kantor Pelayanan Kekayaan Negara dan Lelang (KPKNL) Jambi	Jl. Dr. Sutomo Nomor 17 Jambi
+-1.59967	103.60873	17	Shop	Po Ceria Travel Mall Kapuk	Jambi
+-1.59968	103.61629	23	Shop	Variasi Indah Phone	Jl. Gatot Subroto No.56
+-1.59968	103.62946	56	Beauty and barber	Angel Salon	Jalan Yose Rizal 36 B/90
+-1.59969	103.61674	53	Travel	Weston Adventure and Travel	Hotel Odua Weston Jambi, Jl. Gatot Subroto No.57
+-1.59970	103.66721	43	Other places	Perumahan Singgasana	Muaro Jambi
+-1.59971	103.62006	9	Shop	Toko ABC Elektrik	Jl. Pangeran Diponegoro No.39
+-1.59972	103.60648	37	Shop	Rumah Oleh Oleh JamJay	Jalan Sultan Agung No.10, Kel. Murni, Telanaipura
+-1.59972	103.61716	36	Car and motorbike	Garuda car wash	Gatot subroto
+-1.59973	103.63210	33	Other places	Depot Isi Ulang Air Minum Gerin Water	Jl. Bhayangkara
+-1.59975	103.60691	35	Car and motorbike	Shop&Drive Thamrin Jambi	Jl. Husni Thamrin
+-1.59976	103.60876	6	Cafe	Raibow Coffee Shop	Ceria Hotel
+-1.59977	103.60674	-15	Alfamart	Alfamart	Jl. Husni Thamrin Kel No.Rt. 05
+-1.59980	103.61987	55	Other places	Joy Sanggar	JL. KH Hasyim Azhari, No. 16-17, RT. 007, Rajawali, Jambi Ti
+-1.59981	103.60809	31	Other places	Alpine Futsal and Edutech Center	Jambi
+-1.59985	103.60799	8	Hotel	Alpine Kost	Jl. Sri Gunting
+-1.59986	103.60629	1	Shop	Optik Simpul	tugu pers, optik MD care, Jl. Sultan Agung No.RT.09
+-1.59986	103.60709	17	Park	Tugu Pers	Jalan Sultan Agung Lb. Bandung Kec. Ps
+-1.59988	103.60874	1	Hotel	Hotel Ratu Duo	Komplek Mall Kapuk, Jl. M. Husni Thamrin No.18
+-1.59988	103.63232	45	Shop	Putra Sumber Utama Timber	Jalan Bhayangkara 23B/14
+-1.59989	103.62092	43	Other places	Kelenteng Hok Kheng Tong	Talang Jauh Jelutung Jambi City
+-1.59990	103.63266	28	Restaurant	Sapo Mie Alak	Jalan bhayangkara
+-1.59991	103.60321	14	Shop	Eleven Komputer	Jl. Gatot Subroto
+-1.59994	103.60522	64	Other places	ES kelapa Kebun Jahae	Jalan kebun jahe depan kuburan
+-1.59994	103.61689	27	School	Immanuel Tuition Center	Jalan Gatot Subroto 69
+-1.59996	103.61531	31	Restaurant	Roti Imut	Jalan Kolonel Abunjani
+-1.59997	103.60668	31	Other places	PT Indo Gracia Mandiri	Jl. Sultan Agung No.23 Kel

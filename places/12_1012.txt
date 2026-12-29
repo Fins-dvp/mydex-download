@@ -1,0 +1,339 @@
+1.20874	101.24667	43	Other places	Kantor Kua Pinggir	Jl. Perumahan Mutiara Indah
+1.20922	101.24659	35	Other places	Perumahan Mutiara Indah	Jl. Lintas Duri - Pekanbaru
+1.21072	101.22597	56	Other places	TK Nur Ikhlas	Jl. Bengkalis Indah
+1.21351	101.23975	-22	Gas station	Spbu 14.287.6121	Jalan Lintas Pekanbaru-Bangkinang 13
+1.21394	101.23855	18	Restaurant	RM Minang Raya Indah	Jalan Raya Lintas Sumatera
+1.21394	101.23920	-17	Gas station	SPBU Balairaja	Bengkalis
+1.21475	101.23684	6	Church	Gereja Katolik Santo Stefanus	Balai Raja - Duri
+1.21514	101.23750	19	Church	HKBP Ressort Pardomuan, Duri	Jl. Gereja, Sebanga Duri
+1.21632	101.23495	17	Mosque	Mesjid Ubudiyah Balairaja	Bengkalis
+1.21662	101.23473	6	Shop	Bundo Bangunan	Unnamed Road
+1.21685	101.23464	28	Restaurant	Rumah Makan Uni Eti	Jalan arengka
+1.21701	101.23129	41	Other places	Sopo Aek Siborgung	Balai Raja
+1.21750	101.23222	16	Church	HKBP Base Camp Lutheran Church	Balai raja
+1.21763	101.23366	29	Government office	Kantor Lurah Balairaja	Jalan Raya Lintas Sumatera
+1.22032	101.22991	20	Government office	Kantor Lurah Balai Raja	Jl Duri-kandis
+1.22037	101.23026	31	Other places	Korwil Pendidikan Kec. Pinggir	Jl. Jendral Sudirman Kel. Balairaja
+1.22066	101.22278	32	Other places	Kampus Idbs Balai Raja	Bengkalis
+1.22083	101.22214	4	Shop	Halalmart Uham	Gg. Darul Aitaam, RT.004/RW.002
+1.22236	101.22673	28	Restaurant	Rumah Makan Uni Eti	Jalan arengka
+1.22236	101.22673	46	Other places	Canva	Bengkalis
+1.22519	101.22390	56	Other places	BKL PT	Jalan Lintas Sumatera Utara
+1.22625	101.22568	45	Other places	Perumahan Gardenia Balairaja	Jalan Raya Lintas Sumatera
+1.23510	101.22891	40	School	SMPN 4 Pinggir	Pinggir
+1.23568	101.21998	39	Other places	Helipad Chevron	Chevron Duri Camp
+1.23592	101.22021	48	Other places	Heliport Pertamina Hulu Rokan Duri	Komplek PT. Pertamina Hulu Rokan Duri
+1.23814	101.20066	19	School	SMPS Cendana Mandau	Kompleks Talang, Chevron Duri Camp
+1.23851	101.20885	28	School	SD Cendana Duri	Kompleks Krakatau, Chevron Duri Camp
+1.23862	101.20321	32	Park	Taman Kupu-Kupu	Chevron Duri Camp
+1.23888	101.26953	26	Mosque	Masjid Al Hamdi	Mandau
+1.23914	101.20643	17	Minimarket	Warung MAU	Komplek Masjid Agung Ushuluddin PHR Duri
+1.24015	101.21816	29	Government office	TPU Balai Raja	Komplek PT. Pertamina Hulu Rokan Duri, Balai Raja
+1.24023	101.20628	55	Other places	Lapangan Ushuluddin	Kompleks Krakatau, Chevron Duri Camp
+1.24026	101.20598	7	Mosque	Masjid Agung Ushuludin	Komplek PT. Pertamina Hulu Rokan Duri
+1.24127	101.25405	15	Restaurant	Talang mandi	Talangmandi
+1.24155	101.25413	14	Mosque	Masjid Istiqomah Duri	Talang Mandi Kel., Mandau, Bengkalis, Indonesia
+1.24155	101.25413	15	Restaurant	Talang mandi	Talangmandi
+1.24157	101.20674	24	School	TK Cendana PHR Duri	Komplek PT. Pertamina Hulu Rokan Duri
+1.24169	101.21054	14	Sport	Krakatau Tennis Court	Chevron Duri Camp
+1.24175	101.20541	20	School	SLB Cendana Duri	JL Raya Komplek, Mandau, Komplek Krakatau
+1.24175	101.22638	33	Mosque	Masjid Ana'im	Bengkalis
+1.24331	101.29656	42	Car and motorbike	Bengkel Mitra Service Jaya	Jalan Gajah Mada Km 9
+1.24387	101.20424	22	Sport	Krakatau Soccer Field PHR Duri	Komplek PT. Pertamina Hulu Rokan Duri
+1.24387	101.22014	14	Park	Pulai Park	Chevron Duri Camp
+1.24430	101.20273	28	Other places	GOR Gelora	Chevron Duri Camp
+1.24470	101.20554	13	School	SMAS Cendana PHR Duri	Komplek PT. Pertamina Hulu Rokan Duri
+1.24493	101.20234	32	Hotel	Wisma Pudu	Bengkalis
+1.24499	101.22222	19	School	SMA Negeri 5 Pinggir	Bengkalis
+1.24550	101.20290	39	Other places	Chevron Duri Swimming Pool	Chevron Duri Camp
+1.24561	101.20261	14	Restaurant	Snack Bar	Chevron Duri Camp
+1.24601	101.24129	31	Other places	Hki Pirmatoba	Jalan Danau Toba 2
+1.24611	101.20504	14	Sport	Chevron Duri Softball Field	Chevron Duri Camp
+1.24661	101.20166	4	Hotel	Wisma Antara	Komplek PT. Pertamina Hulu Rokan Duri
+1.24676	101.20483	13	Gas station	Pertamina Hulu Rokan Movie Theater	Komplek PT. Pertamina Hulu Rokan Duri
+1.24680	101.20482	39	Other places	Movie Theatre	Kompleks Merapi, Chevron Duri Camp
+1.24787	101.20277	31	Other places	Kompleks Merapi	Chevron Duri Camp
+1.24830	101.21651	7	Park	Taman Kaswarina	Camp CPI Pematang Pudu Kec. Mandau
+1.24840	101.22310	30	Other places	klinik Pratama dr. Amri	Jl. Suriname
+1.24863	101.20105	61	Other places	Widuri Club Main Hall	CPI Camp
+1.24910	101.21305	48	Other places	PT Chevron Pacific Indonesia	Bengkalis
+1.24920	101.20291	8	Hotel	Wisma Pelita	Kompleks Merapi, Chevron Duri Camp
+1.24927	101.21256	20	Travel	Terminal CPI Sebanga	Jl. Jend Sudirman
+1.24945	101.25093	49	Other places	PT Permata Citra Rangau	Mandau
+1.24963	101.20746	52	Other places	Komplek Merapi	Bengkalis
+1.24983	101.23952	5	Church	GKPA Duri	Jl. Selamat
+1.24993	101.20195	3	Hotel	Wisma Bekasap	Komplek PT. Pertamina Hulu Rokan Duri
+1.24999	101.22314	48	Other places	Kampoeng Suriname, Duri, Indonesia	jalan suriname. titian antui\n\n\n
+1.25012	101.20921	1	Hospital	Chevron Hospital	Pematang Pudu Mandau
+1.25021	101.22243	12	Mosque	Masjid Al-Muawanah	Jl. Suriname Jl. Sebanga
+1.25039	101.22742	33	Park	Kebun Melati	Jalan Stadion
+1.25045	101.22223	14	Restaurant	Nasi Goreng SBY	Jl. Lintas Sumatera
+1.25052	101.22224	27	Restaurant	Pecel Lele Agung Joyo	Bengkalis
+1.25066	101.20152	5	Sport	Merapi Tennis Court	Chevron Duri Camp
+1.25080	101.22078	39	Other places	IDESS PT. PDSI WK Rokan	Komp. Sinabung
+1.25088	101.23779	39	Cafe	Kedai Kasur Ridho Ilaahi	Jl. Sebanga
+1.25091	101.20224	14	Sport	Chevron Duri Bowling Alley	Chevron Duri Camp
+1.25103	101.23520	19	Hospital	Puskesmas Sebanga Duri	Jalan Gajah Mada Titian Antui Kec. Pinggir
+1.25105	101.23901	21	Minimarket	Anugerah Printing	8f652c499d10513
+1.25119	101.20057	39	Other places	Widuri Club	Chevron Duri Camp
+1.25121	101.22198	35	Cafe	Cafe Suriname	Bengkalis
+1.25131	101.20193	3	Restaurant	Mess Hall	Chevron Duri Camp
+1.25142	101.20692	39	Other places	Chevron Duri Camp	Duri
+1.25151	101.20319	14	Cafe	Rock’an Cafe	Kompleks PHR Duri
+1.25155	101.20317	31	Restaurant	Library Cafe	Pematang Pudu Mandau
+1.25165	101.20201	36	Other places	Fire & Emergency Response Bekasap	Chevrond Duri Camp
+1.25165	101.22182	13	Restaurant	Pondok Nasi Goreng Sinar Yuanda	Jl. Lintas Sumatera
+1.25166	101.20213	39	Other places	MPR (Multi Purpose Room)	Komp. Merapi
+1.25173	101.23108	21	Church	Gereja HKI RESORT SEBANGA,DURI	Bengkalis
+1.25177	101.22994	23	Church	GPDI Bethesda	Titian Antui, Pinggir
+1.25194	101.22190	12	Restaurant	Rumah Makan Padang KDD	Jl. Lintas Sumatera Simp. 3 (Sebanga
+1.25199	101.21432	31	Sport	Paintball Field	Duri Chevron Camp
+1.25203	101.23086	18	Church	HKBP Ressort Pardomuan, Duri	Jl. Gereja, Sebanga Duri
+1.25219	101.23045	18	Church	Gereja Advent	Jalan Gajah Mada
+1.25232	101.20414	6	Sport	Merapi Volleyball Court	Chevron Duri Camp
+1.25234	101.22170	37	Restaurant	Restoran Kubang Family	Jalan Lintas Timur, Kelurahan No.12
+1.25270	101.22148	35	Restaurant	Rumah Makan Salero Sidi	Bengkalis
+1.25273	101.22300	18	Restaurant	Pasar Sebanga	Bengkalis
+1.25279	101.22578	7	Church	HKBP Pardomuan Duri Lutheran Church	Jl. Gereja
+1.25283	101.20055	28	Other places	Golf Chevron Duri	Komplex Chevron Duri
+1.25284	101.22597	18	Sport	Sanggar Senam Geisah Sebanga	Bengkalis
+1.25288	101.20364	14	Restaurant	Jesslyn K Cake Bakery	Kompleks Merapi, Chevron Duri Camp
+1.25294	101.20381	2	Restaurant	Commissary	Kompleks Merapi, Chevron Duri Camp
+1.25313	101.21637	4	School	SMAS IT Mutiara	Kompleks Sebanga, Chevron Duri Camp
+1.25314	101.22140	33	Restaurant	Bakso Margoroso	Bengkalis
+1.25317	101.21570	44	Other places	YPIT Mutiara Duri	Komplek PT. Pertamina Hulu Rokan Duri
+1.25322	101.22365	-20	Indomaret	Indomaret Gajah Mada 41 Duri	Jl. Suka Ramai No.13
+1.25322	101.23033	41	Other places	Sopo Muara Nauli	Bengkalis
+1.25325	101.22840	14	Church	Gereja Katholik ST Yosef	Mandau
+1.25326	101.22301	14	School	SDN 47 Mandau	Jl. Tuanku Tambusai Kec. Mandau Kab. Bengkalis
+1.25326	101.22437	1	Church	GBI Mawar Saron	Jl. Suka Ramai
+1.25334	101.22162	9	Travel	Loket Makmur/halmahera Sebanga Duri	Duri
+1.25335	101.22343	6	Shop	Menara ponsel	Jalan Gajah Mada, Kelurahan No.87
+1.25336	101.22147	17	Cafe	Simp.tiga Sebanga -Duri	Jln.gajah mada sebanga duri
+1.25337	101.22277	6	Hospital	Klinik Dian Husada	Jl. Gajah Mada
+1.25337	101.22546	60	Beauty and barber	Salon Kasih	Jl. Gajah Mada
+1.25341	101.22430	10	Church	Gereja Advent	Jalan Gajah Mada
+1.25341	101.22652	7	Shop	Klcc ponsel	Jl.gajah mada sebanga. Kel
+1.25342	101.22155	3	Restaurant	Ampera Jaso Mandeh	Jl. Gajah Mada
+1.25344	101.22179	40	Restaurant	Diar Bakery and Cake Shop	Jalan Gajah Mada (Simpang, Jl. Sebanga No.Kelurahan
+1.25344	101.22513	4	School	SMA Santo Yosef Duri Riau	Jalan Gajah Mada 107
+1.25346	101.22231	32	Health	Klinik BPM Sri Pujiati	Jl. Gajah Mada No.323
+1.25348	101.22895	4	Church	Gereja Katolik Paroki Santo Yosef	Jl. Gajahmada Sebangga No.107
+1.25349	101.21437	14	School	Duri Training center	Camp Chevron Duri
+1.25349	101.21449	20	School	PHR Duri Training Centre	Komplek PT. Pertamina Hulu Rokan Duri
+1.25351	101.22589	13	Church	Gbis Kristus Jawaban	Jerukmanis Sebanga -Duri
+1.25351	101.23692	6	Church	Gereja HKBP Pardomuan	Jalan Gereja 49
+1.25352	101.22812	1	School	TK Santo Yosef Duri	Jl. Gajah Mada
+1.25355	101.21621	6	School	SDS IT Mutiara	Kompleks Sebanga, Chevron Duri Camp
+1.25355	101.22272	34	Other places	Pemerintah Desa Tasik Serai	Bengkalis
+1.25357	101.22826	22	Hospital	R S Santo Yosef	Jalan Gajah Mada
+1.25357	101.22858	48	Other places	SMP Swasta Santo Yosef	Bengkalis
+1.25358	101.22999	40	Bank	Cu Berrsama Duri	Jl. Gajah Mada
+1.25360	101.22897	1	School	SD Santo Yosef Duri Riau	jl. Gajah Mada
+1.25360	101.23106	7	Restaurant	Hosanna Motor Service	Jl. Gajah Mada No.201
+1.25372	101.22143	38	Other places	Sebanga Duri, Bengkalis, Riau	Bengkalis
+1.25373	101.21274	39	Other places	Wisma Mutiara	Camp Chevron Duri
+1.25375	101.22573	11	Church	GKPI Sebanga Duri	Duri Sebanga
+1.25385	101.21519	59	Car and motorbike	Ahmad Yusuf Duri	Jl.lintas Duri-Dumai depan gate 125 kulim
+1.25389	101.21174	24	Travel	Land Transportation	Bengkalis
+1.25394	101.23324	16	Church	Gbi Jl Sempurna	Jl. Sempurna
+1.25396	101.23920	27	Church	HKBP Resor Parsaoran Sebanga	Jl. Inpres, Sebanga. Duri, Riau. Indonesia. 28884, Jl. Inpre
+1.25413	101.21152	28	Other places	Chevron Duri Transport	Chevron Duri Camp
+1.25448	101.22114	42	Other places	Dumai	Bengkalis
+1.25452	101.22565	38	Other places	Sopo Sola Gracia Jl jeruk manis sebanga-duri	jln jeruk manis-sebanga duri
+1.25455	101.20579	28	Other places	Fire & Emergency Response Bekasap	Chevrond Duri Camp
+1.25460	101.20784	58	Other places	FM Outdoor Maintenance	Duri Camp
+1.25470	101.22559	58	Other places	Gedung Solagracia	Jalan Jeruk Manis 9 No.Sebanga
+1.25474	101.20884	14	Bank	Bank Mandiri WhatsApp:083151777799	Kompleks Pertamina Duri
+1.25476	101.20918	14	Bank	Bank Center	Kompleks Pertamina Duri
+1.25483	101.21792	31	Other places	CPI - OMO Office	Chevron Pacific Indonesia Camp
+1.25485	101.20911	12	Bank	Mandiri - caltex	Komplek CPI
+1.25496	101.21468	23	Church	GPIB Bukit Zaitun Duri	Komplek PT. Pertamina Hulu Rokan Duri
+1.25497	101.20648	57	Other places	Complex Chevron Duri	Bengkalis
+1.25503	101.20522	29	Sport	Kingbikestore	Jl. Kerinci 04 Perumahan Pertamina Hulu Rokan, Kabupaten Ben
+1.25520	101.21974	43	Other places	Smpn 2 Mandau	Comp CPI Duri
+1.25531	101.20837	7	Clinic	Duri Eye Center	Jl. Hangtuah No. 14 (Sebelah Masjid Besar Arafah) Kel. Air J
+1.25555	101.23018	21	School	TK Bina Citra Kasih	Bengkalis
+1.25564	101.21796	39	Other places	Kolam Berenang Grand Zuri Hotel	Jalan Hangtuah
+1.25568	101.22130	18	Church	Gereja GKPi Sebanga Resort Duri	Bengkalis
+1.25575	101.21920	34	Other places	Smansamandau	Bengkalis
+1.25578	101.21783	7	Mosque	Mesjid Raya Komplek Singgalang	Bengkalis
+1.25591	101.21861	26	School	Sdn 1 Mandau	Komplek Pendidikan Sebanga
+1.25595	101.22269	48	Other places	MDA Ar Rahmah	Unnamed Road
+1.25600	101.21162	40	Other places	Syam-Syam Building	Komp CPI
+1.25611	101.21970	5	School	SMA Negeri 1	Komplek PT. Pertamina Hulu Rokan Duri
+1.25615	101.21150	40	Other places	Syam-Syam Building	Komp CPI
+1.25618	101.22815	39	Mosque	Masjid Mujahidin	Bengkalis
+1.25636	101.21049	50	Other places	Tampart Gallery Custom Hand Painted Jacket Hoodie Tshirt Pants	Jl. Mawar, Balik Alam, Kec. Mandau, Kabupaten Bengkalis, Ria
+1.25719	101.20832	18	School	Sekolah Tinggi Ilmu Ekonomi Harapan Duri	Jl. Pipa Air Bersih, Balai Makam
+1.25720	101.20676	42	Other places	Rantau Kopar Rangau	Bengkalis
+1.25723	101.22189	49	Other places	Syahril Agoes	Jl. Pahlawan, Talang Mandi, Mandau, Kabupaten Bengkalis
+1.25756	101.20988	39	Other places	Main Office - PT PHR Duri	Chevron Duri Camp
+1.25765	101.21005	52	Other places	CPI - OMO Office	Chevron Pacific Indonesia Camp
+1.25800	101.21066	42	Other places	Duri Main Office West	Duri Camp
+1.25850	101.22099	7	School	TK Islam	Jl. Utama No.74
+1.25862	101.21455	29	Car and motorbike	Rian Daihatsu Riau	Jl. Jendral Sudirman Kel. Balik Alam, Kec. Mandau, Kab. Beng
+1.25926	101.22402	26	Mosque	RA Nur Hikmah	Bengkalis
+1.25930	101.21301	42	Travel	Als PO	JL. Raya Duri Pekanbaru
+1.25949	101.21246	26	Car and motorbike	Suka Fajar PT Ltd	Jalan Jenderal Sudirman 29
+1.25951	101.21280	5	Church	HKBP Duri CPI Ressort Duri	Kompleks Chevron Duri
+1.25954	101.21278	28	Mosque	Masjid Raya Cpi	Komp. Sebanga
+1.25955	101.21306	31	Car and motorbike	Capella Honda Duri	Jalan Hang Tuah 32
+1.25962	101.21310	12	Hotel	Dancenter Penginapan Bm Prima	jl.pendawa RT 11/RW 03. Desa Bathin Bethuah, Talang Mandi, K
+1.25963	101.21317	32	Car and motorbike	Tempel Ban	Jl. Hangtuah No.199
+1.25967	101.21309	34	School	TK Islam Kesuma	Jl. Hangtuah No.199
+1.25968	101.21308	39	Government office	Yayasan Gereja Betania	JL. Karang Anyar II No.17 RT. 01/11
+1.25970	101.21314	65	Travel	Sinar Agung Travel	Jalan Hangtuah 199
+1.25973	101.21304	46	School	MTs Swasta Al Mujahidin	Dusun Bhakti
+1.25973	101.21326	51	Other places	Transportasi Gas Indonesia	Jl. Hangtuah No.199
+1.25974	101.21301	7	School	SMA Negeri 4	Jalan Batin Betuah
+1.25978	101.21315	55	Other places	Smps Pelopor Mandau	Jl. Sejahtera No.01
+1.25982	101.21299	41	Car and motorbike	Febiola Yamaha Alfa Scorpii	Jl. Jend. Sudirman
+1.25982	101.22081	18	Government office	Kantor Kelurahan Talang Mandi	Talang Mandi, Mandau
+1.25987	101.21356	34	School	SD Negeri 11 Duri Timur	Jalan Gaya Baru, Buluh Kasap Dumai Timur, Duri
+1.26011	101.21214	43	Shop	Handal Logistik Nusantara	Jl. Desa Harapan No.44
+1.26017	101.21270	10	Restaurant	Batagorind.id	Jalan. Mawar, No 16 J
+1.26028	101.21207	34	Other places	Junior High School 3 Mandau	Jalan Pelita I Simp Padang Duri Tim. Kec. Mandau
+1.26028	101.21233	70	Other places	CV Citra Manggala Karya	Jl. Perjuangan Km No.5
+1.26032	101.20554	24	Shop	Petani Gathering Station (GS)	Jl. Rangau - Duri Km 20, Ladang Minyak Petani
+1.26035	101.21233	38	Shop	Toko Fanisela	Jalan Hang Juah, Duri, Talang Mandi
+1.26055	101.20094	19	Restaurant	Ayam Geprek dan Nasi Kebuli Aghniya	Jalan Rangau-Duri
+1.26062	101.21408	32	Church	Gereja Kristen Protestan Indonesia	Jalan Jeruk Manis Sebanga Komplex GKPI Sebanga Talang Mandi
+1.26065	101.21205	6	Church	GKPI Maranatha	Jalan Rokan Talang Mandi Kec. Mandau
+1.26083	101.20970	31	Other places	O & M Laboratory PT Pertamina Hulu Rokan, Duri	Jalan Pematang Pudu
+1.26127	101.20739	14	Restaurant	Rumah Ice Cream	Jln. Sebanga lintas duri - pekanbaru
+1.26268	101.22267	18	Mosque	GABUS - CPI Operation Office	CPI HOUU Duri Field
+1.26290	101.21483	40	Other places	HCT IPM North - Duri	Bengkalis
+1.26355	101.21680	54	Other places	HCT North Area	Chevron Duri Camp
+1.26395	101.20919	29	Other places	Humas Polsek Mandau	Polsek Mandau \nJl. Jendral Sudirman
+1.26405	101.20987	64	Other places	Dowell Schlumberger Indonesia	Jalan Balairaja Km 11
+1.26408	101.20927	13	Church	Gbis Kristus Jawaban	Jerukmanis Sebanga -Duri
+1.26408	101.20927	14	Church	Gereja Hkbp Komplek Chevron Duri	Duri
+1.26408	101.20927	36	Other places	Fire & Emergency Response Bekasap	Chevrond Duri Camp
+1.26408	101.20927	42	Other places	Duri Main Office West	Duri Camp
+1.26408	101.20927	47	Other places	Kkb - Mtf Riau	Jl. Hangtuah No.171, Air Jamban, Kec. Mandau, Kabupaten Beng
+1.26408	101.20927	5	Clinic	Duri Eye Center	Jl. Hangtuah No. 14 (Sebelah Masjid Besar Arafah) Kel. Air J
+1.26408	101.20927	54	Other places	T&DO Bekasap - PG&T	CPI Duri Camp
+1.26408	101.20927	6	School	sdm.duri	JL. MASJID IHSAN NO.11 DURI, KEL. BALIK ALAM, KEC. MANDAU
+1.26417	101.22400	64	Other places	Kayangan Office PHR	Bengkalis
+1.26500	101.20100	40	Other places	Batang Serosa, Mandau, Bengkalis	Bengkalis
+1.26524	101.26765	36	Other places	Sekolah Tinggi Teknik Nusantara Mandiri	JL. Abdurrahman
+1.26601	101.21275	21	Car and motorbike	Astra Isuzu Duri Bengkalis	Jl. Jenderal Sudirman Kelurahan No.16
+1.26609	101.21464	32	Car and motorbike	Bengkel Cipta Abadi	Jln Sawah Baru Dekat Polsek
+1.26622	101.21720	31	Other places	Monumen 2M Barrel Minyak Duri	Chevron Duri Field
+1.26636	101.21223	35	Cafe	Kedai Kopi Kita	Bengkalis
+1.26649	101.21000	50	Other places	Bandara udara sukarno hatta	Bengkalis
+1.26680	101.21128	20	School	Sabrina Mengemudi	Bengkalis
+1.26685	101.21122	50	Other places	DPC PKS Mandau	Jalan Jenderal Sudirman No. 22, Mandau
+1.26686	101.21106	14	Restaurant	Ambun Suri	Depan Gate 2 Jalan Sudirman
+1.26712	101.21037	29	Restaurant	Kedai Nasi Mbak Nen	Bengkalis
+1.26717	101.21031	35	Other places	King's Tailor	Bengkalis
+1.26735	101.20943	17	School	PAUD Tunas Ceria	Jalan Raya Lintas Sumatera
+1.26786	101.20412	48	Other places	TK Islam Anugerah	Jl. Jenderal Sudirman
+1.26795	101.20797	39	Other places	DPC PKS Mandau	Jl. Jend. Sudirman
+1.26812	101.20310	11	School	Sma Negeri 2 Mandau	Bengkalis
+1.26818	101.20982	14	School	PAUD Terpadu Tunas Ceria	Jalan Teratai
+1.26842	101.20219	31	Government office	Koramil Mandau	Jl. Anggur Merah No.3
+1.26851	101.20828	69	Other places	Z5 Karya Las	Gg. Aneka
+1.26873	101.20010	52	Other places	Fitri Zakiyah,S.H.,M.Kn	Bengkalis
+1.26876	101.21306	28	Sport	Golden Futsal	Jalan Jawa
+1.26880	101.20378	2	School	SMAN 2 Mandau	Jl. Jenderal Sudirman, Duri
+1.26899	101.20007	2	Church	Gereja HKI Simpang Padang Duri	Jl.bakti Batang Serosa, Duri, Riau
+1.26903	101.20257	39	Other places	Simpang Jengkol, KOta Duri	Bengkalis
+1.26903	101.20288	29	Travel	Loket Bus NPM Duri	simpang pokok jengkol, Jl. Jend. Sudirman
+1.26919	101.20321	36	Other places	Permata Digital Printing	Jalan Sudirman 1
+1.26920	101.20347	23	School	TK Permata Bunda	Jalan Jenderal Sudirman 11
+1.26920	101.20372	37	Other places	Loket Bus Bintang Utara Jln Jend.sudir	Jalan Jenderal Sudirman 2
+1.26921	101.20590	2	School	SMP Negeri 4 Mandau	Jl. Jenderal Sudirman, Duri, Mandau
+1.26926	101.20368	5	Cafe	Tentang Kopi Pokok Jengkol	Jl. Jenderal Sudirman No.2
+1.26930	101.20260	14	Restaurant	Kedai Kopi Mie Haji Syahlan	Jalan Jenderal Sudirman No. 114
+1.26930	101.20335	13	Restaurant	Sari Sunda	Jalan Jenderal Sudirman 102
+1.26935	101.20224	28	Restaurant	Mie Goreng Mas Dul Duri	Jl. Jenderal Sudirman
+1.26936	101.20213	6	Government office	Kantor Kelurahan Batang Serosa	Jl. Jenderal Sudirman No.46D
+1.26936	101.21210	30	School	SDN 13 Gajah Sakti	Bengkalis
+1.26941	101.20241	38	Car and motorbike	Bengkel Honda AHASS Asia Servis	Jl. Jenderal Sudirman No. 115, Balik Alam, Mandau
+1.26952	101.20202	11	Government office	Kua Kecamatan Mandau	Duti
+1.26952	101.20205	35	Other places	Kantor Urusan Agama Duri	Jl. Sudirman
+1.26979	101.20219	10	Restaurant	Rm. Parsito	Jl. Jenderal Sudirman
+1.26983	101.20226	14	Restaurant	Bakmi Siantar Parsito Daging Babi	Bengkalis
+1.26986	101.20188	1	Bank	BPR NBP 24	Jl. Jenderal Sudirman No.24
+1.26992	101.21429	16	Mosque	Masjid Nurul Ikhlas	Jl. Jawa
+1.26998	101.20203	13	Cafe	Renol Cafe	Jln. Jend. Sudirman - Duri
+1.26999	101.20180	39	Other places	Dokter Erry Franto, SpOG	Jl. Jend. Sudirman
+1.27007	101.21732	39	Other places	W & E Limbat RMTC - WWDR	WWDR
+1.27016	101.21764	17	Hotel	Patin Office	Gate 117 ( soeharto )
+1.27017	101.21018	7	Church	HKBP Smirna Resort	Bengkalis
+1.27022	101.20809	30	School	Rumah Tahfidz Muhammad Al-Fatih	Jl. Jawa
+1.27024	101.20172	7	Restaurant	D'Geprek Cafe and Resto	Jl. Jenderal Sudirman No.Kel, RW.24
+1.27036	101.20166	14	Restaurant	Pecel lele sembodo Duri	Jl. Jenderal Sudirman
+1.27037	101.20164	9	Pharmacy	Apotek Kimia Farma 934	Jl. Jenderal Sudirman
+1.27038	101.20205	38	Other places	Mie Parsito Jln Sudirman	Bengkalis
+1.27039	101.20192	33	Other places	Mitsubishi morots riau	Bengkalis
+1.27042	101.20188	2	Hotel	Penginapan Fajar Indah	Jl. Jenderal Sudirman No.24
+1.27052	101.21110	46	Shop	Gudang Amanah Store	Jl. Sudirman
+1.27052	101.21110	71	Other places	Herba Store	Jalan Jawa 128
+1.27060	101.20161	52	Other places	SMPN 4 Mandau	Jalan Jend Sudirman Kelurahan Gajah Sakti
+1.27067	101.20146	5	Restaurant	Rm Pecel Lele Sunan Bonang	Jl. Sudirman Duri
+1.27069	101.20172	1	Hospital	RS Permata Hati Mandau	Jl. Jenderal Sudirman No.37
+1.27071	101.20226	44	Other places	Kota Doeri	Bengkalis
+1.27077	101.20174	62	Other places	Ambulance RSPH	Jl. Jenderal Sudirman No.37
+1.27083	101.20197	29	Other places	Klinik Utama Permata Hati Bandung	Jl. TKI Raya no 99A
+1.27087	101.20135	5	Restaurant	Vanhollano Bakery Duri Sudirman	Jl. Jenderal Sudirman No.47
+1.27097	101.20139	55	Other places	Aan Photography	Jalan Jenderal Sudirman 11
+1.27098	101.20151	3	Shop	Rashiq Store Duri	Jl. Jenderal Sudirman
+1.27099	101.20128	31	Shop	Optik Pelangi	Jl. Jenderal Sudirman
+1.27100	101.20680	16	Church	HKBP Bukit Karmel Duri Lutheran Church	Jl. Trisakti
+1.27112	101.20017	1	Church	GPdI Hosanna Duri	Gg. Sepakat No.10
+1.27119	101.20134	8	Shop	DJBO Cellular	Jl. Jenderal Sudirman
+1.27132	101.20104	34	Other places	Toko Cat Mutiara Warna Duri	Jl. Jenderal Sudirman
+1.27141	101.20134	33	Restaurant	Toko Sinar Mars	Jl. Jenderal Sudirman
+1.27146	101.20099	21	Restaurant	Rumah Makan Simpang Raya	Jl. Jenderal Sudirman No.49 A
+1.27148	101.20459	13	Church	Gereja Hkbp Emplasmen Sidamanik	Sidamanik
+1.27157	101.20111	34	Restaurant	Bakso Sri Rejeki	Jl. Jenderal Sudirman No.2
+1.27161	101.20095	49	Other places	Notaris Riama Gultom	Jl. Jenderal Sudirman No.53
+1.27176	101.20084	24	Restaurant	Pecel Lele & Seafood Sunan Bonang	Jl. Jenderal Sudirman No.50
+1.27183	101.20098	47	Beauty and barber	Wella Salon Duri	Jl. Jenderal Sudirman No.58
+1.27191	101.20837	6	Restaurant	Mie Goreng Solo Pakde Yoto	Jalan Jawa Duri Riau
+1.27197	101.21046	27	Other places	Senayan Hidroponik	Jalan Jawa
+1.27206	101.20679	60	Beauty and barber	Pangkas Rambut Mahkota	Jl. Jawa No.74
+1.27209	101.20066	28	Other places	JNE Ekspedisi	Jl. Jenderal Sudirman
+1.27210	101.20081	17	Mosque	Mushola Ikhwan	Jl. Jenderal Sudirman No.63
+1.27239	101.20071	33	Other places	Diamond Taylor	Jl. Jenderal Sudirman No.185
+1.27240	101.20047	36	Shop	Toko Antar Tani	Bengkalis
+1.27247	101.20060	9	Sport	Dunia Pancing	Jl. Jenderal Sudirman
+1.27252	101.20038	43	Shop	Sejati Teknik Duri	Toko sejati didepan toko obat jaya sehat/disamping saudah ba
+1.27283	101.20002	1	Shop	La Vape Duri	sebrang bank Danamon, Jl. Jenderal Sudirman
+1.27285	101.20031	31	Hospital	Klinik Muhammadiyah	Jl. Jenderal Sudirman No.46d
+1.27290	101.20026	27	Other places	family grafika	Jl. Jenderal Sudirman No.46d
+1.27341	101.20029	15	Car and motorbike	Suzuki DURI - RIAU	Jalan Sudirman 126
+1.27341	101.20029	15	Car and motorbike	Suzuki Trada Duri	Jalan Jenderal Sudirman KM 125
+1.27341	101.20029	73	Car and motorbike	Caissy BIT DURI	Jalan Jenderal Sudirman KM 125
+1.27359	101.20274	58	Other places	Pagaruyung Fish Farm	Bengkalis
+1.27386	101.20300	26	School	SDN 29 Gajah Sakti Duri	Jl. Mulia No.kec
+1.27421	101.20921	36	Other places	Gkpi Gloriapatri	Jalan Jawa Gg. Rahayu
+1.27466	101.20741	21	Mosque	MDA Al Mubarokah	Jl. Damai II
+1.27505	101.21371	31	Other places	SDN 3 Mandau	7649+554 Komplek Pendidikan Sebanga, Talang Mandi, Kec. Mand
+1.27534	101.20187	18	Hotel	Jl.mulia,Duri	Bengkalis
+1.27539	101.20367	14	Hotel	Hotell grand zuri	Jl.jendral sudiman
+1.27576	101.23820	53	Other places	Fire & Emergency Response 5U	Duri north
+1.27618	101.20002	52	Other places	Duri-PKU	jalan gaya baru
+1.27702	101.20715	22	Mosque	Mushola Almukarramah	Bengkalis
+1.27725	101.20510	17	Shop	Krafisyah Store	Jalan Damai 907
+1.27733	101.20829	25	Mosque	Musolla ibadurrahman	Gg. Rapi
+1.27751	101.20484	8	Shop	Galeri Mikhayla	Jl. Damai No.Kelurahan
+1.27771	101.20341	4	Sport	GOR PBSI Duri	Jln Gayabaru
+1.27780	101.20284	26	Clinic	Praktek Umum Dr. DENI DELYUZAR	Jl. Gaya Baru
+1.27799	101.20222	47	School	Madrasah Ibtidaiyah Swasta Hj Kamisih	Tim
+1.27810	101.20200	7	Government office	Kantor Kelurahan Duri Timur	Tim
+1.27864	101.20175	5	Hospital	Rs Aad	Duri Timur Mandau
+1.27890	101.20463	25	Car and motorbike	Rahmad Suzuki Riau	Jalan Desa Maju KM 125
+1.27914	101.20158	19	Mosque	Mesjid Baiturrahman	Jl. Alhamra
+1.27973	101.20699	18	Mosque	Musholla Darul Ullumuddin	Bengkalis
+1.28228	101.20246	39	Other places	Aquatic Residence 2	Jl Stadion (dekat RSUD)
+1.28238	101.20237	53	Other places	Riau24jam	Jl Subrantas, Kecamatan Mandau, Kabupaten Bengkalis, Provins
+1.28426	101.20201	25	Mosque	Masjid Bustanul Ibadah	Tim
+1.28518	101.20094	17	Shop	Matahari Mandau SQuare Duri City	Jl. Sudirman
+1.28538	101.20293	65	Other places	Gg bambu kuning	Gg. Bambu Kuning
+1.28821	101.20056	37	Restaurant	Roclat Pisang	Jl. Karang Anyer No.100
+1.28824	101.20143	3	Mosque	Masjid At Taqwa Karang Anyar	Jl. Karang Anyer No.100
+1.29042	101.20030	22	School	SDN 12 Air Jamban	Bengkalis

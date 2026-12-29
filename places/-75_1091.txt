@@ -1,0 +1,538 @@
+-7.40004	109.17442	2	Cafe	Kedai Baraya	Unnamed Road
+-7.40010	109.12357	34	School	Pos PAUD Kencana Sari	Banyumas
+-7.40018	109.10717	47	Other places	Tb Tunggal Jaya Berkah	Banyumas
+-7.40020	109.13049	18	School	Smas Muhammadiyah Boarding School Zam-Zam	JL. RAYA PERNASIDI CILONGOK
+-7.40033	109.12769	48	Other places	Agastya Property	Jalan Raya Curug Cipendok, Betonan Karang Tengah RT.9/RW. 1
+-7.40033	109.13777	39	Car and motorbike	Lpk Surya Kusuma Ajibarang	Purwokerto
+-7.40034	109.13055	28	Sport	tszamzamputra	Jalan Pernasidi 21
+-7.40037	109.13023	39	Other places	pondok pesantren muhammadiyah zam zam cilongok banyumas	Jl Raya Pernasidi No 9
+-7.40039	109.13060	55	Other places	Modern Ponpes Zam Zam	Jl. Raya Pernasidi No.09
+-7.40041	109.13515	35	Other places	Pernasidi	Purwokerto
+-7.40044	109.13020	22	Government office	Kantor KUA Cilongok	Jl. Raya Cilongok
+-7.40045	109.12898	26	Sport	Lapangan Desa Pernasidi	Banyumas
+-7.40051	109.13070	10	Park	Resto Kampoeng Situ Elok	Jl. Raya Pernasidi Cilongok Banyumas
+-7.40054	109.13069	14	Mosque	Masjid Baitul Mattien	JL Pernasidi, Cilongok
+-7.40059	109.12476	56	Other places	Zhafran Trans	Desa Cikidang Rt 01/01
+-7.40062	109.12965	36	Other places	bengkel bubut surya teknik	jalan dusun II pernasidi
+-7.40062	109.12965	48	Other places	ASTRA MOTOR HONDA purwokerto	Pernasidi Kel., Cilongok, Purwokerto, Indonesia
+-7.40062	109.16582	2	Restaurant	Warung Nyamplungan	Banyumas
+-7.40063	109.10698	27	Other places	Rgroup Server PULSA	JL SAKHUJI DESA LESMANA RT3 RW05 KECAMATAN AJIBARANG
+-7.40063	109.10698	51	Other places	Aby Group	Jalan Lesmana 1
+-7.40065	109.10585	37	Shop	FATMA CELL	Banyumas
+-7.40069	109.13087	26	Shop	Es Pokatcok.86	jl. raya cilongok, banyumas, jawa tengah
+-7.40069	109.13087	30	Other places	SMP Negeri 1 Cilongok	Jalan Raya Pernasidi Kecamatan Cilongok - Banyumas
+-7.40069	109.14331	6	Mosque	Masjid Tablighul Hidayah Bedolan	Jl. Bedolan Jl. Masjid
+-7.40071	109.12982	56	Other places	Koramil 23 Cilongok	Banyumas
+-7.40075	109.13032	16	Restaurant	Warung Soto Sokaraja Bakso	Banyumas
+-7.40085	109.10560	7	Shop	Qita Electrik	Lesmana Ajibarang
+-7.40087	109.10282	23	Sport	Lapangan Lesmana	Banyumas
+-7.40090	109.16520	44	Other places	Pondok Pesantren Putra Putri Nurul Huda	Banyumas
+-7.40092	109.11375	54	Other places	Cantika Griya Wedding	Banyumas
+-7.40112	109.17676	35	Restaurant	Selera Rasa	04, rt06
+-7.40120	109.10433	35	Restaurant	Sate Banaran Lesmana	Banyumas
+-7.40121	109.13084	23	School	POS PAUD Ngudi Rahayu	Banyumas
+-7.40128	109.10410	35	Other places	Desa Lesmana kec. Ajibarang	Banyumas
+-7.40133	109.12441	50	Other places	PT Putra Banyu Mili	Banyumas
+-7.40133	109.13271	2	Car and motorbike	Astra Motor Cilongok	Jl. Nasional 9
+-7.40142	109.13316	27	School	SMP N 1 Cilongok	Purwokerto
+-7.40153	109.13381	38	Other places	Kantor Pos Cilongok	Jalan Raya Cilongok Cilongok Banyumas Dusun II Pernasidi Ban
+-7.40155	109.13522	39	Other places	Klinik Haskara Medika Dr. Imam	Jl. Raya Cilongok
+-7.40159	109.10233	48	Other places	Pl4net Komputer	Jalan Raya Ajibarang 2
+-7.40168	109.13398	32	Car and motorbike	Yamaha Global Nusantara Motor	Jl. Ajibarang - Purwokerto
+-7.40169	109.13367	36	Shop	Klinik Metalik	Dusun I Pernasidi Cilongok
+-7.40173	109.13762	27	Cafe	WS Cafetaria	Banyumas
+-7.40175	109.13440	31	Other places	Bengkel Mobil Wisanggeni	Jl. Bumiayu-Purwokerto
+-7.40175	109.13772	34	Cafe	AR 28	Banyumas
+-7.40176	109.13390	29	Other places	Puskesmas 1 Cilongok	Jln. Raya Cilongok - Ajibarang, Desa Cikidang, Kec. Cilongok
+-7.40179	109.13374	18	Shop	Latifah Cell	Jl. Ktr. pos No.depan
+-7.40182	109.10169	30	Other places	PT. Albasia Cipta Sejahtera	Raya Lesmana No.6 km 3
+-7.40183	109.13544	17	Restaurant	ICY Ice Cream Shop	Jl P dan K Pernasidi
+-7.40189	109.19944	31	Restaurant	Cireng Mba Kasri	Jl. Kertawibawa
+-7.40215	109.13514	4	Bank	KSP Bhina Raharja Banyumas	Jl. Ajibarang - Purwokerto
+-7.40222	109.13438	59	Other places	Head of Representative Office Telkom Cilongok	Jalan Raya Cilongok
+-7.40226	109.13547	47	Other places	KUD Rukun Tani	Jl. Raya Cilongok No.15
+-7.40231	109.13541	7	Restaurant	Warung Makan Mbok Dikem	Jl. Baitul Hikmah
+-7.40233	109.13490	6	Cafe	Angkringan Dinda Cilongok	Jl. Ajibarang - Purwokerto No.13
+-7.40236	109.14095	52	Other places	Bengkel Las Pangestu Jaya	Jl. Bedolan
+-7.40238	109.13571	21	Bank	Bank BRI Unit Pernasidi	Jl. Ajibarang - Purwokerto No.Km.7,5, RT.1/RW.3
+-7.40238	109.14091	14	Restaurant	Nurulhana Cake N Donuts	cilongok RT 4 RW 4..BeLpas barat wisata pereng cilongok
+-7.40238	109.14947	7	School	SD Negeri 01 Rancamaya	Jalan Raya Rancamaya
+-7.40243	109.13580	31	Restaurant	Mie Ayam Siwan	Banyumas
+-7.40245	109.10371	14	School	RA Fatimah	Jalan Raya Kalibenda
+-7.40246	109.13541	10	Shop	TB. Cilongok Keramik	WA ADMIN: O&2I5OOO3I7, Jl. Bumiayu-Purwokerto
+-7.40247	109.13655	33	Other places	Pernasidi	Purwokerto
+-7.40249	109.11353	26	Other places	Pondok Pesantren Al-Mumtazah	Jalan Banjarsari 1
+-7.40249	109.19595	23	School	MSDA 1 Karang Talun	Banyumas
+-7.40258	109.13617	-21	Alfamart	Alfamart	Jl. Raya Cilongok No
+-7.40258	109.19653	5	Shop	Oinori Souvenir	Karangtalun, RT.01/RW.04
+-7.40269	109.13995	58	Other places	Sweet 17	Jalan Raya Cilongok 14
+-7.40271	109.13644	11	Health	Klinik Pratama Hakasari Medika	JL. Raya Pernasidi, Cilongok
+-7.40274	109.14011	27	Restaurant	Pasar Pick Up	Jl. Kalimanggis Utara
+-7.40277	109.13965	48	Other places	Pt. Karunia Tirto Mulyo	Jl. Kalimanggis Utara, RT.02/RW.04
+-7.40279	109.13625	30	Restaurant	Angkringan Mas Nanang	Jl. Ajibarang - Purwokerto No.13
+-7.40284	109.11379	65	Other places	Lufi LA birdfarm	Jalan Banjarsari 1
+-7.40285	109.14091	48	Other places	Madrasah Misbakhulkhoir Belpas	Cilongok 53162
+-7.40292	109.13701	-24	Indomaret	Indomaret Cilongok	Jl. Raya Pernasidi Rt.006/003 Ds.Pernasidi Cilongok
+-7.40292	109.13705	30	Minimarket	Toko indo	8f8d8d6ec015972
+-7.40297	109.13725	5	Shop	Meubel Putra Budi	Banyumas
+-7.40301	109.13738	10	Mosque	Masjid At-Taqwa	Banyumas
+-7.40309	109.14908	62	Other places	Undangan dan foto dipurwokerto (ummahdesain)	Jl. KH. Thoyyib, RT.05/RW.05
+-7.40311	109.13688	11	Shop	Raja Elektronik	Jl. Raya Cilongok No.34
+-7.40325	109.13960	17	Market	Pasar Hewan Cilongok	Purwokerto
+-7.40326	109.13725	16	Restaurant	Selatan Pasar Cilongok	Banyumas
+-7.40329	109.14918	28	School	TK Diponegoro	TK Diponegoro 37 Cilongok
+-7.40331	109.13743	9	Restaurant	Ida Fast Tronik	Jl. Nasional 9
+-7.40333	109.18804	42	Other places	Desa Jipang,kec. Karanglewas	jl.M Nurhakim
+-7.40334	109.13748	3	Cafe	Javari Caffe dan Resto	Cilongok Kel., Cilongok, Banyumas, Indonesia
+-7.40334	109.13748	33	Other places	SMK Ma'arif NU 1 Cilongok - Banyumas	Banyumas
+-7.40335	109.13754	15	School	Pondok Pesantren Tahfizhul Qur'an Zuwaina	Jalan Raya Nayatirta
+-7.40335	109.13754	26	School	Al masda	Jl. Rancamaya, Dusun II, Rancamaya, Kec Cilongok, Kab Banyum
+-7.40335	109.13754	38	Car and motorbike	Bengkel Motor TOM'S SPEED	desa cikidang kec. cilongok kab. banyumas 53162
+-7.40335	109.13779	8	Restaurant	Minang Raya	Jl. Ajibarang - Purwokerto
+-7.40337	109.13644	5	Government office	Kantor Kecamatan Cilongok	Banyumas
+-7.40354	109.16597	22	Hotel	Agrowisata Bulak Barokah	Banyumas
+-7.40360	109.14886	20	Mosque	Masjid Al - Islakh Cilongok Wetan	JL. KH Thoyib Desa No.10, RT.05/RW.05
+-7.40365	109.17003	5	School	MI Ma'arif NU 1 Langgongsari	Banyumas
+-7.40369	109.13847	39	Shop	Mia Fashion	Banyumas
+-7.40369	109.16697	21	Hotel	Hotel Sinar Rahayu, Pangandaran	Pangandaran
+-7.40377	109.13902	47	Car and motorbike	Honda Istana Carindo Purwokerto	Jl. S . Parman
+-7.40393	109.16635	13	Restaurant	Sate Wringin	Banyumas
+-7.40401	109.13873	33	Other places	Polsek Cilongok	Jl. Raya Cilongok No.171
+-7.40404	109.14144	18	Shop	Kawaii Aquatic	Banyumas
+-7.40413	109.13919	15	Shop	Bagus Kaca Aluminium	Jalan Ajibarang Secang Cilongok
+-7.40413	109.13944	14	Government office	Pasar Cilongok	Jl. Belpas
+-7.40432	109.14137	65	Other places	Stockist Hidup Cerah Sejahtera	Pager Aji, RT. 04 RW. 09, Cilongok
+-7.40437	109.13960	52	Other places	D'Faz Cell	Jl Raya Cilongok no 303
+-7.40438	109.14519	39	Other places	KSH Phone	Jalan Raya Cilongok 5
+-7.40447	109.13982	16	Government office	Kantor Kel Balai Desa Cilongok	Banyumas
+-7.40449	109.13984	5	Bank	Bank Mandiri	Jl. Nasional 9
+-7.40451	109.19019	4	School	SD Negeri Jipang	Jl. Moh. Nurhakim No.1
+-7.40453	109.12148	18	Hotel	Cikidang,cilapar	Purwokerto
+-7.40456	109.14021	8	Cafe	Warung Kopi Biasa	P & K, Jalan, RT.004/RW.02
+-7.40471	109.19028	31	Beauty and barber	Wida Salon	Jl. H. Nurhakim No.2 rt 01/1
+-7.40472	109.13983	35	Other places	Playgroup Sabilulmutaqin	Jalan Lingkar Barat Ajibarang 5
+-7.40477	109.14093	36	Bank	BRI Unit Cilongok	Banyumas
+-7.40481	109.15450	7	Restaurant	Sate Ana Buntu	Jalan Dusun 2 31
+-7.40483	109.14021	28	Cafe	Cafe moro	MORO
+-7.40492	109.14111	6	Shop	Lancar Cell	Jl. Ajibarang - Purwokerto
+-7.40494	109.19017	2	Minimarket	Src Susi Mart	Jl. H. Nurhakim
+-7.40518	109.14876	37	Other places	MS Motor Cilongok	Banyumas
+-7.40518	109.17045	40	Other places	Enha Corp	Jalan Langgonsari 7
+-7.40524	109.14113	14	Sport	Lapangan Sepak Bola Cilongok	Jalan Raya Cilongok
+-7.40525	109.16673	7	Restaurant	Sate Ana Buntu	Jalan Dusun 2 31
+-7.40532	109.14128	28	Hospital	Paviliun Supardjo Roestam RSUD Prof. Dr. Margono Soekarjo	Purwokerto
+-7.40532	109.19136	47	Restaurant	Warung Sembako Mba Iroh	Banyumas
+-7.40558	109.13805	8	Restaurant	Toko Rizqi	Jl. Pertiwi
+-7.40576	109.18987	31	Other places	Percetakan Zalera Creative	RT.02/RW.02
+-7.40580	109.14021	30	Other places	Gedung IPHI Cilongok	Jl. Kalimanggis Raya
+-7.40581	109.13763	17	Cafe	Zezo Cafe	Banyumas
+-7.40591	109.14385	7	School	TK Pertiwi Cilongok	Jalan Raya Cilongok
+-7.40591	109.19034	28	Shop	Nemo Galery	Jl. H. Nurhakim No.Rt 3, RT.3/RW.1
+-7.40598	109.14211	29	Other places	Milagros Banyumas Purwokerto	Pageraji Cilongok Banyumas
+-7.40599	109.14207	27	School	SMP Ma'arif NU 1 Cilongok	JL. Masjid Kauman, RT. 7, RW. 1, Cilongok, Cilongok, Cilongo
+-7.40602	109.14440	50	Other places	Lapak Rongsok Mindik	Jl. Raya Cilongok
+-7.40605	109.14425	14	Shop	Riyan Honda Motor	Jl. Nasional No.9, Glempang, Cilongok, Kec. Cilongok, Kabupa
+-7.40605	109.14425	54	Other places	Andre Tatum Service	Jl. Kalibenda - Sawangan, Durensawit, Kalibenda, Kec. Ajibar
+-7.40605	109.14425	6	Park	Wisata Pereng Cilongok	Jalan Raya Cilongok 5
+-7.40606	109.17055	28	Health	Genzi Khitan	Jalan Dr. R Soekardi 5
+-7.40607	109.14145	49	Other places	widymotret	Widy Motret Studio, Cilongok
+-7.40607	109.14898	39	Shop	GSM Service hp	Jl.H.Toyyib No.44
+-7.40617	109.14104	3	School	MTs Maarif NU 1 Cilongok	Jalan Raya
+-7.40626	109.14205	44	Other places	Milagros Banyumas Purwokerto	Pageraji Cilongok Banyumas
+-7.40633	109.10189	-18	Gas station	Pertashop Kalibenda	Jl. Banjar Sari, RT.002/RW.001
+-7.40640	109.10258	27	Mosque	Masjid Jami Nurul Ikhsan	Banyumas
+-7.40646	109.19042	30	Car and motorbike	Montiku	RT.04 rw01
+-7.40648	109.12106	18	Hotel	Cikidang,cilapar	Purwokerto
+-7.40649	109.14133	32	Shop	AbangPutih Cell	Jl. Masjid Jl. Kauman
+-7.40650	109.14561	43	Shop	Berkah Kicau Na Bird	Banyumas
+-7.40651	109.17073	37	School	PAUD Nurhidayah 3	Jl. Balai Desa Langgongsari No.Desa
+-7.40658	109.14130	18	School	TK Diponegoro 36 Cilongok	Jl. Masjid Jl. Kauman
+-7.40664	109.19804	31	Restaurant	Es Krim Satria	Pasir lor kauman kulon, RT.03/RW.02
+-7.40665	109.18913	18	Shop	Toko Fajar Listrik	Banyumas
+-7.40689	109.18325	49	Other places	Lenggerang City	Banyumas
+-7.40714	109.18362	41	Cafe	Juke Cafe	Jl. Desa Karanggude Kulon
+-7.40735	109.13974	65	Other places	Kandang MF Shamo	Jl. Kalimanggis Raya No.184
+-7.40740	109.19051	14	Beauty and barber	Himawaru Parfume	Gg. Juanda RT 05 RW 01
+-7.40751	109.13963	32	Shop	Zeenanda Make Up and Wedding	Jl. Kalimanggis Raya
+-7.40751	109.19005	52	Other places	Madrasah Salafiyah Al Ittihad Jipang	Jl. H. Nurhakim
+-7.40752	109.18497	14	School	SD Negeri 3 Karanggude	Banyumas
+-7.40754	109.13968	9	Shop	ZEE Coll Ecoprint - Premium Botanical Print	Jalan Kalimanggis Raya, Rt.06/01, Cilongok, Kecamatan Cilong
+-7.40773	109.14886	58	Other places	PT Samator Indo Gas Tbk	Jl. Raya Cilongok, RT.001/RW.006
+-7.40778	109.14098	25	Restaurant	Garasi Kuliner	Purwokerto
+-7.40795	109.14725	57	Other places	Sweet 17	Jln. Raya Cilongok No. 14
+-7.40806	109.14500	34	Other places	Cilongok Banyumas Jateng	Purwokerto
+-7.40810	109.14044	33	Restaurant	Warung Rujak & Mendoan Bude Topo	Perbatasan, Jl. Petir Kulon Jl. Kauman, RT.2/RW.2
+-7.40822	109.11153	24	Sport	Lapangan Bola Desa Banjarsari	Banyumas
+-7.40827	109.19137	32	Beauty and barber	Synopsis Barbershop	Jl. Moh. Nurhakim No.32
+-7.40841	109.15130	36	Other places	ID Express Cilongok	Banyumas
+-7.40845	109.19754	57	Other places	Madrasah Al-Ittihad 2 Pasir Lor	Banyumas
+-7.40861	109.11127	24	School	SD Negeri Banjarsari	Banyumas
+-7.40862	109.19071	51	Other places	PT Karsa Amarta Investama	Jl. Kertawibawa, Mutiara Land Blok B.05
+-7.40869	109.15186	11	Restaurant	TOKO ALMI family	grumbul pliken, Dusun III, Langgongsari, Kec. Cilongok, Kabu
+-7.40869	109.15186	21	Park	Lapangan Krida Remaja Kasegeran	H44W+QXP, Seger, Kasegeran, Kec. Cilongok, Kabupaten Banyuma
+-7.40869	109.15186	29	School	Smpn 1 Cilongok	cilongok
+-7.40869	109.15186	47	Shop	Mamo planterbag	cilongok
+-7.40869	109.15186	48	Other places	Wisata Germanggis	GERMANGGIS Area, Dusun Manggala km 5, Karangtengah, Cilongok
+-7.40871	109.10876	35	Other places	Rumah Sunat "Amanah"	Banjarsari, Ajibarang
+-7.40878	109.19810	6	Restaurant	Mie Ayam Pak Fuad	Jl. Balai Desa
+-7.40885	109.19816	36	Other places	Pasir Kulon Rt003rw002	Pasir Kulon Rt003/Rw002
+-7.40889	109.19820	52	Beauty and barber	Salon Ghozi	Banyumas
+-7.40907	109.10565	57	Other places	Khalimah Sangkar	Jalan Banjarsari 1
+-7.40927	109.11690	26	Other places	Pondok Pesantren Al-Mumtazah	Jalan Banjarsari 1
+-7.40932	109.18554	63	Other places	Drupadi Kebons	Banyumas
+-7.40951	109.15363	33	Cafe	Angkringan Rafli	Banyumas
+-7.40951	109.19645	4	School	Madrasah Ibtidaiyah Maarif NU 2 Pasir Kidul	Gg. Pesayangan 2, RT.04/RW.5
+-7.40955	109.17083	34	Other places	ID Express Cilongok	Banyumas
+-7.40959	109.15321	34	Other places	Pageraji	Pageraji, Cilongok, Banyumas, Central Java 53162, Indonesia
+-7.40962	109.19828	21	Restaurant	Sate H. Dori 1	Gg. Pesayangan 2
+-7.40967	109.15321	-15	Gas station	SPBU Pageraji Cilongok	Jalan Ajibarang- Purwokerto
+-7.40999	109.19571	31	Mosque	Masjid ASY-SYAFA'AH	Banyumas
+-7.41012	109.16282	6	Cafe	Howie Coffee Corner	Purwokerto
+-7.41041	109.19650	42	Beauty and barber	Clorismen Purwokerto	Gg. Pesayangan 2
+-7.41044	109.19779	22	School	Tk Diponegoro 53 Pasir Kulon	Purwokerto
+-7.41078	109.15830	30	School	SD Negeri 1 Pageraji	Banyumas
+-7.41096	109.19869	26	Sport	DELTA Fitness purwokerto	Jl Kertawibawa Pasirwetan Karanglewas, pas pertigaan
+-7.41108	109.17154	26	Cafe	Kedai Mie Ayam Tafa	Jl. Desa Karang Kemiri Rt 01 Rw 06 no.3, Karangjengkol, Kara
+-7.41118	109.17258	9	Mosque	PP. Salafiyah Al-Ikhlas Langgongsari	Jalan Langgonsari 8
+-7.41129	109.15849	48	Other places	Ssb Aji Tunas Muda	Jl. Lingkar Pondok No 24 Rt 03/04 Pageraji Cilongok
+-7.41139	109.13412	27	School	SD Negeri 2 Cipete	Jalan
+-7.41171	109.19932	50	Other places	SMP Muhammadiyah 1 Purwokerto	Jl.Perintis Kemerdekaan
+-7.41178	109.15968	7	School	TK Diponegoro 35 Pageraji	Jalan Raya Karang Kemiri
+-7.41179	109.13441	5	Minimarket	Warung Pak Siwan	Jl. Syed Abdussomad
+-7.41211	109.14803	69	Other places	RN Tour and Catering	RT.04/RW.06
+-7.41219	109.10007	67	Other places	Travel Purwokerto - Jakarta	Jalan Raya Kalibenda 2
+-7.41219	109.16031	37	Other places	Playgroup Sabilulmutaqin	Jalan Lingkar Barat Ajibarang 5
+-7.41243	109.16120	26	School	Les Baca Ahe Karangtengah	Jalan Karang Tengah 1
+-7.41246	109.17003	17	School	Pondok Pesantren Yabisa	Pageraji Cilongok Banyumas
+-7.41253	109.16156	29	Car and motorbike	Good Real Accessories	dusun II, Desa Pageraji, Kecamatan Cilongok, Kabupaten Banyu
+-7.41262	109.16267	35	Other places	Laskarcelluler	jalan raya pageraji kec.cilongok banyumasa jawa tengah
+-7.41271	109.16161	52	Other places	Kompleks Ponpes Daarul Hikmah	Jalan Raya Pageraji
+-7.41274	109.16324	34	Shop	TICOM CELL	Jl. Raya Pageraji
+-7.41305	109.13929	7	Shop	Tyas Pelangi Official	Jl. Kalimanggis Raya
+-7.41343	109.10079	73	Other places	Mitra Abadi Tehnik	Jl. Kalibenda - Sawangan, RT.02/RW.02
+-7.41361	109.16767	32	Shop	Varia Usaha Beton PT	Ds Pager Aji
+-7.41372	109.16992	21	Mosque	Masjid Daarul Awwabiin	Kebontebu, Pageraji, Cilongok
+-7.41377	109.10059	52	Other places	akung farm kalibenda	jalan kalibenda -sawangan , desa kalibenda, kecamatan Ajibar
+-7.41393	109.17401	45	Other places	Pondok Pesantren Putra Putri Nurul Huda	Banyumas
+-7.41401	109.14455	3	School	SD Negeri 2 Cilongok	Jalan Dukuh Klewih 24
+-7.41416	109.19852	19	Restaurant	Duren Kebon	Banyumas
+-7.41421	109.16833	26	Car and motorbike	HEBI MOTOR	Jl. Raya Pageraji No.RT.004/RW.003
+-7.41442	109.17089	13	Cafe	JANE KEDAI	Desa Pageraji Rt3 RW3
+-7.41450	109.19276	3	Sport	Yuma Khi Futsal	Jln Raya Jipank
+-7.41459	109.19952	36	Other places	Untung Lancar Toko	Jalan Kertawibawa
+-7.41463	109.17185	6	Shop	UD. Surya Tegel	Jl. Raya Langgongsari, RT.02/RW.01
+-7.41467	109.12813	37	Mosque	Masjid Darul Muttaqin	Banyumas
+-7.41468	109.17341	2	Restaurant	GMM Witduit	Langgongsari Kel., Cilongok, Purwokerto, Indonesia
+-7.41468	109.17341	32	Mosque	Masjid Nurul Huda | Banyumas	Desa Langgongsari
+-7.41468	109.17341	4	Restaurant	Mie Ayam Dondoman	Dusun II, Desa Langgongsari, Kecamatan Cilongok
+-7.41484	109.17574	14	Shop	Toko Genteng Purwokerto	Jalan Raya Nasional Langgongsari, Cilongok
+-7.41486	109.17501	39	Other places	Ma'el Steam dan cuci helm (Helm resik)	Jalan Langgong Sari Kalipoh, RT.6/RW.2
+-7.41492	109.18005	23	Sport	Lapangan Bonavita	Banyumas
+-7.41495	109.17734	39	Other places	Eka Jaya Teknik	jalan. assalam 1 karang kemiri rt 4 rw 5 kec karang lewas
+-7.41502	109.17825	28	Car and motorbike	Bengkel AB Parts and Service	Jl. Ajibarang - Purwokerto
+-7.41514	109.19904	60	Other places	Pojok Homestead Banyumas	Purwokerto
+-7.41549	109.19028	19	Shop	Waroenk Gorden	Karanggude, Rt 5/2
+-7.41560	109.16053	68	Other places	Jomad Motovlog	Jalan Raya Karang Kemiri 10
+-7.41571	109.18377	46	Restaurant	Nyaplok	RT.02/RW.04
+-7.41599	109.12793	16	School	TK Diponegoro	RT.01/RW.02
+-7.41607	109.19604	36	Church	Tomb of Syekh Maqdum Wali	Sawah, Purwokerto Barat
+-7.41613	109.17880	7	Car and motorbike	Syandana Mobilindo	Jl. Ajibarang - Purwokerto
+-7.41618	109.18153	41	Travel	SiMom Nasi Bento Nasi Box	Banyumas
+-7.41620	109.18214	44	Other places	ArdyLass Mandiri pwt	Jalan Raya Karang Kemiri 19
+-7.41621	109.18498	49	Other places	KUA District of Karanglewas	Jl. Ajibarang - Purwokerto No.KM. 15, RT.003/RW.004
+-7.41649	109.18205	35	Other places	Polsek Karang Lewas	Banyumas
+-7.41658	109.18107	12	Church	GPdI Filadelfia Karangkemiri Karanglewas	GPdI Filadelfia Karangkemiri, No 3 RT 03/III
+-7.41664	109.18326	35	Other places	BJM Upvc Division	Jalan Raya Jl. Raya Karangkemiri No.333, RT.02 RW04
+-7.41665	109.18437	55	Other places	Permana Mandiri Chicken	Banyumas
+-7.41666	109.18324	26	Car and motorbike	Pasindo Mobil	Jl. Raya Karangkemiri
+-7.41669	109.18240	3	Mosque	Masjid Al Hilal Karangkemiri	Jl. Nasional No.9
+-7.41670	109.18159	45	Restaurant	Warung Makan Bu Rusmiasih	Banyumas
+-7.41672	109.18271	12	Restaurant	Warung Sate H. Dori 3	Jl. Raya Karangkemiri No.Km. 8, RT.2/RW.3
+-7.41676	109.18307	9	Shop	Pandawa Data	Jl. Raya Karangkemiri
+-7.41676	109.19749	45	Other places	Mbah Ansori Pasir Wetan	Banyumas
+-7.41680	109.19630	18	Government office	Komplek Makam Syekh Maqdum Wali	Purwokerto
+-7.41682	109.12905	5	Restaurant	Bakso Kamil Dan Ayam Bakar	Jalan Desa Cipete
+-7.41683	109.18781	43	Shop	TB. Suyud Mulyo	Banyumas
+-7.41692	109.15679	24	Sport	Lapangan Desa Pageraji	Banyumas
+-7.41693	109.18345	33	Restaurant	Pratama Buah All Fresh	Jl Raya Karangkemiri Kecamatan Karanglewas
+-7.41703	109.18394	1	Hospital	Puskesmas Karanglewas	Jl. Ajibarang Secang
+-7.41711	109.18364	18	Restaurant	Memory Garden	Jalan Karanggude
+-7.41716	109.18413	37	Restaurant	Mie Ayam and Bakso Eling-Eling	Banyumas
+-7.41728	109.19837	5	Shop	Khansa Elektrik	Pekuncen lor Pasir kulon, RT.2/RW.1 Jl selatan smp 4 kebarat
+-7.41741	109.16920	21	School	Ruwaq Al-Madinah	Jl. Penatusan No.03/01
+-7.41742	109.18334	39	Other places	Cv. Grafisa Multindo	Karangkemiri RT 01 RW 03 No. 17 Karanglewas, Banyumas
+-7.41753	109.18277	35	Shop	Warung Pak Samsul Sam	Unnamed Road No.53161
+-7.41753	109.18513	14	Pharmacy	Fh Farmasi Dr Jaya, Sp.a	Desa karang kemiri, RT.04/RW.03, Kecamatan karanglewas, Kec
+-7.41754	109.18899	42	Shop	Vie Cell	Jalan Desa
+-7.41757	109.19578	27	Other places	SMK Ma'arif NU 2 Karanglewas	Jl. Syekh Maqdum Wali
+-7.41758	109.12782	53	Other places	SINAR LAS	cipete rt03/01 cilongok
+-7.41758	109.18816	48	Other places	Alnos Service Handphone	Desa Karanggude Kulon Rt 08 Rw 01 Kecamatan Karanglewas Ruma
+-7.41768	109.18424	12	Government office	Kantor Kecamatan Karanglewas	Turanggal Karangkemiri Karanglewas
+-7.41771	109.19353	6	Restaurant	Warung Makan Belong	Jl. Ketapang
+-7.41772	109.19366	7	Restaurant	Mie Ayam Satria 11	Jl. Moh. Nurhakim
+-7.41773	109.18500	48	Other places	Koperasi Peternak Satria MILBA	Jalan Raya Karang Kemiri
+-7.41773	109.18814	66	Other places	Ovalis Desain Grafis	Jl. Desa Karanggude Kulon No.: 22, RT.08/RW.01
+-7.41774	109.18381	55	Other places	Balai penyuluh KB kec karanglewas	Jl. Raya Karangkemiri No.49
+-7.41778	109.18552	51	Other places	Amarta Jaya Konstruksi	Jalan Karangkemiri 19
+-7.41782	109.18549	10	Restaurant	Dapoer Sahara	Jl. Raya Karangkemiri, RT.04/RW.04
+-7.41796	109.19280	57	Other places	Naturindo cabang purwokerto	Purwokerto
+-7.41803	109.18307	71	Other places	Intiland Bintang Utama	Jl. Bumiayu Purwokerto
+-7.41816	109.18584	32	Cafe	WA Cellular	RT.04/RW.04
+-7.41817	109.13413	17	Cafe	Zezo Cafe	Banyumas
+-7.41835	109.18647	43	Hotel	Bukit Mas	Karangklesem
+-7.41835	109.18647	50	Other places	SDN 1 Tamansari	Banyumas
+-7.41848	109.19132	6	School	SMP Negeri 4 Purwokerto	Jalan Karanggude
+-7.41858	109.18922	32	Cafe	Ruang seduh coffee & roastery	Jalan Karanggude 6
+-7.41860	109.19435	40	Shop	Gallery Barang Bekas	Bar
+-7.41865	109.18700	13	Restaurant	Ohinii Chicken	Jl. Singa Perbangsa, Belakang Pasar Karanglewas, Purwokerto
+-7.41865	109.18700	31	Car and motorbike	Astra Motor Purwokerto	Jl. Laksamana Yos sudarso Karanglewas
+-7.41865	109.18700	64	Other places	Lencana Purwokerto 2	Pasirwetan 5/1 no. B02\nKec.karanglewas\nKab. Banyumas\nPurw
+-7.41868	109.19090	26	Restaurant	Ayam Bakar, Ayam Panggang, Ayam goreng Enak Purwokerto, Aneka sambal s	Jl. Raya Karanggude, RT.6/RW.1
+-7.41868	109.19451	7	Cafe	Riverside Coffee Shop	Cimeleng Jalan Patimura No.70 Karanglewas
+-7.41872	109.13850	14	Restaurant	Angkringan Pendopo	Bentala, Cilongok
+-7.41875	109.19076	33	Restaurant	Bakso Pak Slamet	Jl. Bumiayu-Purwokerto
+-7.41877	109.18923	47	Shop	Naturindo Fit Purwokerto	Jl. Ajibarang Secang No.24, RT.005/RW.001/RW
+-7.41878	109.19479	26	Government office	Makam Mbah Mbilung	Purwokerto
+-7.41879	109.19450	47	Other places	Hutan Kota Karanglewas	Jl. Patimura
+-7.41886	109.13914	30	Shop	Asmiru Store	Jl. Bondet
+-7.41888	109.19083	7	Shop	Kebaya Purwokerto	Jl. Raya Karanggude, RT.4/RW.1
+-7.41892	109.18834	25	Restaurant	Warung Makan Barokah	Jl. Raya Karanglewas, Karanglewas
+-7.41893	109.18941	14	Shop	Logawa Kopi Banyumas	Desa Karanggude Kulon RT 07 RW 01, Karanglewas
+-7.41899	109.17661	47	Car and motorbike	Sabrina Paint	RT.3/RW.2
+-7.41916	109.18948	58	Beauty and barber	Salon Wahyu	Jl. Raya Karanggude No.35
+-7.41929	109.13853	36	Mosque	Masjid Al Hikmah	jl.masjid alhikmah
+-7.41930	109.18267	30	School	RA Diponegoro 212	Jl. Temanggal Desa RT 01 RW 03 Temanggal
+-7.41961	109.13800	33	Shop	Semar Phone, konter service dan accesories	Jl. Kalimanggis Raya
+-7.41961	109.19012	10	School	Lpbk Satria Purwokerto	Jalan Raya Banyumas 13
+-7.41978	109.16202	47	Restaurant	Toko Santi pageraji	Jl. Sindangkasih
+-7.41990	109.19756	35	Restaurant	Rocket Chicken	Jl. Patimura No.224
+-7.41991	109.19756	44	Car and motorbike	Rahayu Motor	Jalan Kapten Pattimura 399
+-7.41993	109.19740	6	Cafe	Angkringan Bang Barok	JL Kapt Pattimura, Blok F/288 RT 001/01, Purwokerto, 53136
+-7.42003	109.19848	6	Shop	Morodadi Toko	Jalan Kapt Pattimura 309
+-7.42004	109.19711	29	Beauty and barber	Classic Barbershop Purwokerto	Jalan Patimura No. 929 Karanglewas
+-7.42009	109.19711	27	Other places	TORA GROSIR	Jalan Patimura, Pasir Kidul RT 04/06, Dusun II, Pasir Kidul
+-7.42009	109.19857	43	Shop	Wim's Busana Muslim & Parfum	Banyumas
+-7.42011	109.16298	5	Restaurant	Hebi Mart	Jl. Raya Pageraji No.RT.004/RW.003, Dusun II, Pageraji, Kec
+-7.42018	109.19602	5	Attraction	Museum Jenderal Sudirman	Jalan Patimura Karanglewas Lor Purwokerto Barat Karanglewas
+-7.42019	109.19884	13	Shop	Saraya Butik Pusat	Jl. Kapt Pattimura No.225
+-7.42023	109.19759	53	Other places	ULAZ MKU Dana Mentari Muhammadiyah	Jalan Pattimura 395
+-7.42024	109.19878	10	Sport	Toko Sepeda BUDI JAYA	Jl. Patimura No.228
+-7.42028	109.12111	41	Other places	Kali Bengang (vattendrag)	
+-7.42031	109.19900	6	Shop	Rama Sakti Pusat Perhiasan Emas	Banyumas
+-7.42033	109.19961	46	Health	Pusat kesehatan kejantanan pria	Ponorogo Jawa Timur
+-7.42035	109.18505	49	Restaurant	Nasi Kotak	Banyumas
+-7.42037	109.16295	33	Other places	Waroeng Atribut Banser Ori	Jalan Raya Pageraji 4
+-7.42037	109.19855	25	Bank	Bank BRI Unit Karanglewas	Jl. Patimura No.32
+-7.42037	109.19885	1	Shop	Toko emas samiaji	Jalan patimura ruko no10
+-7.42039	109.19865	2	Shop	Toko Sumber Rejeki	Jalan Kapt. Patimura Ruko pasar No.51
+-7.42039	109.19979	0	Shop	Toko Emas Gajah Sakti	Jl. Kapt. Patimura No.204
+-7.42043	109.19846	46	Other places	Pasar Karanglewas Lor	Jl. Patimura
+-7.42044	109.19941	31	Shop	Semanding. TB	Jl. Patimura No.226
+-7.42046	109.19859	31	Other places	Toko Emas Putera Karanglewas	Jalan Kapt. Patimura No.50
+-7.42051	109.19932	16	Restaurant	Pasar Pagi Karanglewas	Banyumas
+-7.42054	109.20000	8	Shop	Toko Ekaria	Jl. Kapten Patimura No.301
+-7.42055	109.19997	14	Shop	Pusat Gadai Indonesia - Patimura	Jl. Patimura No 194 RT 001 RW 01,Kelurahan Karanglewas Lor
+-7.42056	109.19944	14	Shop	Toko Mas Gajah	Banyumas
+-7.42058	109.19980	14	Shop	Mitra Food Purwokerto	Jalan Pattimura 226
+-7.42071	109.18701	45	School	Les Privat Vio	Jalan Taman Sari 3
+-7.42086	109.19969	14	Restaurant	Toko Tembakau Moro Jodho 1 Pasar Kliwon Karanglewas Lor	Pasar Kliwon
+-7.42093	109.19960	4	Shop	Toko Emas Surya	KIOS TIMUR PASAR KLIWON
+-7.42124	109.12139	23	School	KB Tunas Taqwa 2 Banjarsari	Jalan Banjarsari 1
+-7.42141	109.19754	27	Restaurant	Norits Pizza HQ	Banyumas
+-7.42183	109.19913	28	School	TK Pertiwi Karanglewas Lor	Purwokerto
+-7.42183	109.19952	8	Restaurant	Rumah Sayur 3R	Jl. Penatus Kertawangsa No.6
+-7.42222	109.19360	41	Other places	Kali Mengaji	Banyumas
+-7.42225	109.18873	32	Other places	Ahe Karanggude Kulon	Jl Raya Ajibarang Secang, Rt 6/1, Karanggude Kulon, Kecamata
+-7.42225	109.18873	69	Other places	Tamansangkar	Jalan Taman Sari 3
+-7.42239	109.18907	28	Restaurant	DKF Fried Chicken Danasri	Jl. Raya Tamansari No.58
+-7.42273	109.18925	7	School	SMP Negeri 1 Karanglewas	Jl. Raya Tamansari
+-7.42307	109.18948	30	School	STIE Semarang Rombel Purwokerto	Gedung LP2ES PURWOKERTO- Tamansari, Kec. Karanglewas, Kabupa
+-7.42309	109.19791	5	Hotel	Srijoyo Kost Putri	Jl. Achmadi, RT.3/RW.2
+-7.42362	109.11417	47	Other places	Igir Jurig	Banyumas
+-7.42389	109.17436	5	Travel	Valeryan Trans	pejogol RT002/002 barat
+-7.42396	109.10137	45	Restaurant	Gendis Muda	RT.05/RW.02
+-7.42501	109.14135	31	Shop	arsyi service	Banyumas
+-7.42542	109.19856	26	School	Yellow Course	Banyumas
+-7.42549	109.19930	26	Shop	Wenny Shop	Desa Karanglewas Kidul rt 04/01 Kec. KarangLewas Banyumas ma
+-7.42559	109.12292	42	Other places	BATUANTEN	Batuanten
+-7.42579	109.14094	24	School	SDN Sudimara	Banyumas
+-7.42591	109.12843	30	Other places	TK Diponegoro 51 Batuanten	Batuanten
+-7.42620	109.14049	44	Other places	Service Handphone	Cilongok Sudimara
+-7.42646	109.18501	36	Shop	MK.hijab	Jalan Karangkemiri 11
+-7.42659	109.14041	4	Restaurant	Mie Ayam 3 Putri	Jl. Raya Sudimara No.Rt 05/02
+-7.42660	109.14036	41	Health	Saelik Official	Banyumas
+-7.42683	109.18755	45	Other places	ArdyLass Mandiri pwt	Jalan Raya Tamansari 26
+-7.42765	109.19935	17	Hotel	Ma'had Alfaruq purwokerto	Ma'had Alfaruq Karang Lewas Purwokerto
+-7.42770	109.19942	34	Other places	Pondok Pesantren Mahad Al-Faruq	Jl. Kyai Kusyaeri No.1, RT.004/RW.003
+-7.42774	109.12853	42	Other places	Madin Al Kaitsar Ponpes. Biroyatul Huda Batuanten	Batuanten - Cilongok
+-7.42781	109.19982	62	Other places	Aqiqah Purwokerto	Jl. Praka Nanuri No.34
+-7.42782	109.17651	23	Government office	Desa Pejogol	Jalan Raya
+-7.42782	109.17709	31	Restaurant	SRC Hani	Banyumas
+-7.42787	109.12828	7	Mosque	Masjid Batuanten	Banyumas
+-7.42792	109.12877	6	School	MTs SA Biroyatul Huda	Jl. H. Ismail Batuanten Rt 01/01 Cilongok, Banyumas
+-7.42800	109.17860	22	School	SD Negeri 1 Pejogol	Banyumas
+-7.42825	109.12679	52	Other places	Totto Pro Audio	Jl. H. Ismaili Desa Batuanten
+-7.42855	109.17371	6	Government office	Pejogol, Kec. Cilongok	Banyumas
+-7.42893	109.19860	63	Other places	Griya Penanganan Cidera Olahraga	Jl. Singa Wedana
+-7.42964	109.17460	48	Beauty and barber	Oemah Cukur	Pejogol, RT.07/RW.03
+-7.43049	109.12726	13	Sport	Lapangan Batuanten	Banyumas
+-7.43052	109.12789	10	School	SD Negeri 1 Batuanten	Banyumas
+-7.43080	109.17941	14	Shop	Jati Mulus Meubel	Jalan Raya Pejogol 1
+-7.43106	109.17924	5	Government office	Pejogol, Kec. Cilongok	Banyumas
+-7.43123	109.18783	25	School	SD Negeri 1 Tamansari	Banyumas
+-7.43241	109.18023	30	Restaurant	Mie Ayam & Bakso Bu Candra	Banyumas
+-7.43271	109.13629	32	Other places	SD Negeri 2 Batuanten	Jl. Dukuh Maen
+-7.43331	109.11023	41	Church	GKI Ajibarang	Jalan Sawangan 1
+-7.43336	109.11984	44	Other places	Kali Lunjar	Banyumas
+-7.43372	109.11413	47	Shop	Nazifa.shop	jingkang kecamatan ajibarang
+-7.43394	109.18938	5	Government office	Kantor Balai Desa Tamansari	Tamansari Karanglewas
+-7.43403	109.19398	5	School	Madrasah Ibtidaiyah Maarif NU 01 Babakan	JL. H. Muslim, Babakan Karanglewas
+-7.43407	109.18071	9	Car and motorbike	Nusantara Sakti Cilongok	Jalan Raya Pejogol 3
+-7.43421	109.10096	36	Mosque	Masjid Darul Muttaqin	Jl. Raya Ajibarang-Kaliwangi
+-7.43428	109.19464	9	School	SD Negeri Karangwelas 01	Jalan Karangwelas
+-7.43440	109.18944	40	School	biMBA AIUEO Tamansari	RT.001 RW004
+-7.43473	109.18573	10	Gas station	Pom Mini Berkah N Lidi-Q	Banyumas
+-7.43516	109.11018	40	Other places	Kali Badak	Banyumas
+-7.43528	109.11893	37	Other places	Kali Tapen	Banyumas
+-7.43535	109.10196	21	Sport	Lapangan Desa Sawangan	Banyumas
+-7.43695	109.14833	7	School	SDN 2 Kasegeran	Unnamed Road
+-7.43824	109.13555	26	Shop	Ruhan Guitar Bamboo & Solid	jl.bantar dawa
+-7.44108	109.14323	26	Mosque	Masjid Umar Bin Khattab	Jalan Raya
+-7.44111	109.13611	39	Other places	Kali Wadas (vattendrag i Indonesien, Jawa Tengah, lat -7,44, long 109	
+-7.44131	109.10797	5	School	SMP PGRI 2 Ajibarang	Jl. Raya Ajibarang-Purwojati No.km.7
+-7.44212	109.14539	4	Government office	Kantor Balai Desa Kasegeran	Kasegeran Cilongok
+-7.44219	109.14677	41	Pharmacy	Arafah Herbal	Banyumas
+-7.44234	109.14652	29	Other places	MI Muhammadiyah 1 Kasegeran	Jl. Raya Kasegeran No.KM. 06
+-7.44243	109.14760	51	Other places	Rukun abdijaya	Kasegeran Kel., Cilongok, Banyumas, Indonesia
+-7.44271	109.13597	33	School	MI Muhammadiyah 2 Kasegeran	Kasegeran RT 01/04, Cilongok
+-7.44393	109.10789	15	School	Pencak Silat Maruyung Kolat Ponpes Al Muhajirin Jingkang - Pusat Purwo	Banyumas
+-7.44621	109.10587	22	Sport	Lapangan Kaliwulan	Jingkang, Ajibarang
+-7.44655	109.10710	7	Government office	Balai Desa Jingkang	Raya Purwojati Km. 7, Jl. Ajibarang-Purwok
+-7.44659	109.10687	57	Other places	SDN 1 Jingkang	Banyumas
+-7.44667	109.11388	40	Other places	Kali Wulan	Banyumas
+-7.44678	109.16035	2	Hospital	Puskesmas II Cilongok	Jl. Raya Jatisaba, RT.6/RW.2
+-7.44826	109.16300	13	Shop	Haho Cell	Jl. Raya Jatisaba
+-7.44836	109.19414	62	Other places	Anjani Wedding	Jl. Radualas
+-7.44839	109.16324	34	Shop	Extra Black 1	Jalan Desa Panusupan 15
+-7.44845	109.17529	37	Beauty and barber	Selfi Beauty Salon	RT.01/RW.03
+-7.44893	109.16895	20	Shop	Graha Planterbag	Banyumas
+-7.44893	109.16955	64	Other places	Raja planterbag	panusupan
+-7.44941	109.16673	23	Mosque	Masjid Jami Baiturrohman	Jalan
+-7.45000	109.12165	35	Other places	Gunung Pulasari	Banyumas
+-7.45029	109.10819	24	School	PKBM Sunan Kalijaga	Banyumas
+-7.45038	109.16988	23	Government office	Balai Desa Panusupan	Jalan
+-7.45048	109.16987	36	Other places	TK Pertiwi Panusupan	Jalan Desa Panusupan 15
+-7.45194	109.19851	8	School	SD Negeri 2 Karanganyar	JL. Desa Karanganyar, RT. 3 RW. 3, Karanganyar, Patikraja
+-7.45583	109.13471	37	Other places	Gunung Gripis	Banyumas
+-7.45583	109.15276	39	Other places	Gunung Batur (kulle i Indonesien, Jawa Tengah, lat -7,46, long 109,15)	
+-7.45917	109.16730	25	School	SD Negeri Panusupan 3	Banyumas
+-7.45917	109.17104	56	Car and motorbike	Ngudi Service	Banyumas
+-7.46000	109.18750	38	Other places	Kali Tenggulun	
+-7.46134	109.10770	41	Cafe	Warkop Podjok Pasar kalitapen	Jalan Raya
+-7.46138	109.10494	54	Other places	MTs SA Hidayatul Mubtadiin	Banyumas
+-7.46167	109.14172	49	Other places	Lestari Art GRC	Jalan Raya Kaliputih 5
+-7.46178	109.10754	9	Shop	Pasar Kalitapen	Jl. Raya Kalitapen
+-7.46205	109.17659	8	Shop	Chomprat Shop	Desa, RT.03/RW.02
+-7.46288	109.10732	22	Sport	Wisata Gunung Putri Banyumas	Desa Kalitapen Purwojati Banyumas Jawa Tengah
+-7.46297	109.19720	52	Other places	Hamfara Land Sokawera Purwokerto	Jl. Bukit Cinta Desa Sokawera Banyumas
+-7.46302	109.17545	27	Other places	Samudera Planterbag Purwokerto	Banyumas Regency
+-7.46337	109.19918	14	Pharmacy	Patikraja Apotik	Ds Patikraja
+-7.46388	109.11971	39	Other places	Igir Garung	Banyumas
+-7.46397	109.10793	32	School	PAUD Pelita Azzahra	Banyumas
+-7.46425	109.13615	29	Mosque	Masjid Miftahul Huda	Banyumas
+-7.46425	109.14043	17	Hotel	Kaliputih,kec Purwojati	Banyumas
+-7.46432	109.13647	5	School	SDN Kaliputih	Jalan Dudukan No. 42 Desa Kaliputih Kecamatan Purwojati
+-7.46461	109.10918	-17	Gas station	Pertashop Kalitapen	Jl. Raya Purwojati
+-7.46470	109.13661	17	Hotel	Kaliputih,kec Purwojati	Banyumas
+-7.46483	109.13656	14	School	SD Negeri Kaliputih	Jalan Dudukan 42
+-7.46673	109.10114	55	Other places	TBM IQRO Kaliwangi	Jalan Raya Kaliwangi 2
+-7.46737	109.19912	24	Mosque	Masjid Baitul Mujahidin	Jl. Desa Kedungwuluh
+-7.46839	109.11213	33	Hotel	Ponpes At-Taqwa	Banyumas
+-7.46889	109.18222	37	Other places	Gunung Cimelang	Banyumas
+-7.47018	109.14707	30	Restaurant	warung AREMPO	Banyumas
+-7.47022	109.14384	1	School	SD Negeri 2 Karangmangu	Jl. Semingkir RT03/RW03 Karangmangu, Purwojati
+-7.47086	109.14706	38	Restaurant	Raja Planterbag Production	Jalan Raya
+-7.47191	109.14725	29	Shop	Prayoga Technik	Poncol Rt. 3, RT.3/RW.5
+-7.47193	109.14765	32	School	MI Ma'arif NU Jatisaba	Unnamed Road
+-7.47212	109.13593	5	Restaurant	SRC JE Mart	jl inpres Karangmangu RT 05/01
+-7.47237	109.11266	4	School	MI Ma'arif NU 1 Kaliwangi	Jl. Raya Purwojati - Ajibarang RT. 04, RT.04/RW.02
+-7.47263	109.11631	51	Other places	Garasi Djava Elf Purwojati	Jl.Papringan rt 4/ rw 1
+-7.47300	109.15999	6	School	SDN 4 Panusupan	Banyumas
+-7.47314	109.12534	68	ATM	BJ Reload	Jalan Inpres 6
+-7.47355	109.12482	42	Health	Puskesmas Purwojati Kab.Banyumas	Jalan Inpres 1
+-7.47401	109.10172	28	School	SD Negeri Kaliwangi 2	Banyumas
+-7.47417	109.10999	40	Other places	Kali Pengasinan (vattendrag i Indonesien, Jawa Tengah, lat -7,47, long	Banyumas
+-7.47435	109.13218	3	School	MI Muhammadiyah Gentawangi	Jalan Inpres Gentawangi
+-7.47548	109.16016	43	Other places	Gosu calluler	Jalan Desa Panusupan 15
+-7.47639	109.10806	39	Other places	Kali Pelumbungan	Banyumas
+-7.47658	109.17432	27	School	Tk Pertiwi 2 Karangendep	Banyumas
+-7.47689	109.12240	12	School	SMK Negeri 1 Purwojati Kensapuja -Banyumas	Jl. Raya Inpres Klapasawit No.07 Purwojati Kab. Banyumas Jaw
+-7.47695	109.12231	27	Sport	Bukit berbunga	jln.IMPRES NO 1 Klapa sawit
+-7.47810	109.15819	51	Other places	Darsono	jln panusupan legok.. cilongok banyumas
+-7.47818	109.12163	37	Other places	Lapangan Krida Taruna Karangtalun Lor	lapangan Krida Taruna Karangtalun Lor
+-7.47831	109.12045	41	Other places	Humas SMKN 1 Purwojati	Jalan Inpres 7
+-7.47866	109.12034	15	Mosque	Masjid Jami' Baitul Mutaqien	Jalan Inpres
+-7.47884	109.14003	41	Hotel	Remaja Hotel	Jalan KH Moch. Syafi'I 246
+-7.47902	109.12030	31	Pharmacy	Apotek Fideliya	Banyumas
+-7.47908	109.12034	45	Shop	Naera Atelier	Klapasawit
+-7.48000	109.10638	41	Other places	Kali Ula (periodiskt vattendrag)	Banyumas
+-7.48066	109.11062	5	School	SD Negeri Karangtalun Lor 1	JL. Karangmangli
+-7.48068	109.10960	52	Other places	Dawuan KangeN WATER	Desa Karangtalun Lor rt 01 Rw 03 Kec.Purwojati
+-7.48243	109.11270	32	Car and motorbike	Bengkel Alat Berat	Jl. Wiramenggala
+-7.48299	109.11346	29	Other places	Teknik Computer	RT.01/RW.04
+-7.48300	109.11339	29	Other places	Engineer Dawuan	Banyumas
+-7.48302	109.11341	29	Shop	3 Tunggal Bonsai	Banyumas
+-7.48308	109.14031	37	School	SMK Cendekia Perkasa	Jalan Desa Petir 3
+-7.48324	109.11362	48	Other places	Khinos Tools	Desa Karangtalun Lor RT01/RW04 , Kec. Purwojati
+-7.48327	109.14056	48	Car and motorbike	Kharisma Motor	Jalan Raya Banteran Utr 150, Wangon, Purwokerto
+-7.48333	109.11308	65	Other places	Karunia tower	Banyumas
+-7.48333	109.20000	36	Other places	Bengkel Las & Aluminium	Jalan Patik Raja 8
+-7.48392	109.14066	57	Other places	SMP Muhammadiyah 13	Jalan Jayadiwangsa, Kalikranji, Karangmangu
+-7.48393	109.11959	26	Other places	Smkn 1 Purwojati	KLAPA SAWIT KECAMATAN PURWOJATI
+-7.48410	109.14066	29	School	SMK Widya Manggala	JL. Mayor Jenderal Sungkono
+-7.48433	109.12016	41	Other places	Humas SMKN 1 Purwojati	Jalan Inpres 7
+-7.48446	109.18481	9	School	SD Negeri Cilaku Karangendep	Jalan Giri Saloka 13
+-7.48556	109.11444	40	Other places	Kali Putih (vattendrag i Indonesien, Jawa Tengah, lat -7,49, long 109	
+-7.48556	109.11444	43	Other places	Kali Glinggang	
+-7.48639	109.10750	40	Other places	Kali Bojong (vattendrag i Indonesien, Jawa Tengah, lat -7,49, long 109	
+-7.48670	109.12083	49	Other places	Kali Blender	Banyumas
+-7.48765	109.10023	9	School	SD Negeri 1 Gerduren	Banyumas
+-7.48768	109.10030	44	Other places	SMK Negeri 1 Purwojati	Jalan karangtalun kidul kecamatan purwojati
+-7.48781	109.10078	52	Car and motorbike	Teguh Motor	Karangtalun kidul kec. Purwojati Banyumas
+-7.48859	109.10326	22	Government office	Kantor Desa Karang Talun Kidul	Jl. Karang Talun Kidul
+-7.48867	109.10361	7	School	SD Negeri 01 Karang Talun Kidul	Jalan Karang Talun Kidul
+-7.48955	109.11642	7	Restaurant	Bakmi Gapitna	Jalan Raya Inpres Purwojati
+-7.48957	109.11753	8	Restaurant	MAESTRO	Jl. Purwojati - Cilongok
+-7.48963	109.11729	10	Shop	Nibras House Purwojati Banyumas	Jl. Purwojati - Cilongok
+-7.48967	109.11547	3	Minimarket	Syafa Phone Cell	Jalan Raya Inpres Purwojati
+-7.48973	109.11969	51	Other places	Koramil 18 Purwojati	JL Inpres, RT 3 RW 01, Purwojati
+-7.48975	109.11725	7	Shop	Mafaza Baby n kids shop	Jl. Purwojati - Cilongok
+-7.48977	109.11774	2	Shop	Toko Anjas Mara	Jl. Inpress No. 1 Desa Purwojati Kecamatan Purwojati
+-7.48977	109.11787	27	Bank	Bank BRI Unit Purwojati	Jl. Inpres No.1, RT.1/RW.1
+-7.48980	109.11720	14	Shop	Pasar Purwojati	Banyumas
+-7.48983	109.11745	45	Other places	Terminal Purwojati	Banyumas
+-7.48983	109.11795	29	Other places	Kantor Pos	Jl. Inpres.Karangmangu
+-7.48985	109.11891	60	Other places	Yayasan Guru Ngaji Indonesia Banyumas	Jalan Raya Inpres Purwojati 1
+-7.48986	109.10346	34	Other places	CV Jati Lestari	Jl. Karang Talun Kidul
+-7.48988	109.11501	2	School	SMP Negeri 1 Purwojati	Banyumas
+-7.48988	109.11697	7	Restaurant	Bakso Tip-Top Pak Tawin	Jalan Raya Inpres Purwojati
+-7.49000	109.11879	18	Park	Taman Desa Purwojati	Jalan Inpres
+-7.49047	109.10326	19	Shop	Toko Jati Lestari	Banyumas
+-7.49068	109.12025	32	Other places	BMT Purwojati	JL Inpres, RT 02 RW 02, Purwojati
+-7.49095	109.12361	50	Other places	Fanspage Ansor Purwojati	Gedung MWC NU lt. 1 jln. Impres
+-7.49131	109.12027	29	Cafe	Latar Umah Coffee	Banyumas
+-7.49139	109.12066	26	Other places	MA Al Hidayah Purwojati - Banyumas	Jalan Inpres 245
+-7.49163	109.12019	25	Government office	Kantor Camat Purwojati	Jalan Raya Inpres Purwojati
+-7.49220	109.12038	12	Hotel	Hotel O Putri Kinasih	Jalan Sekolahan No.15, Sudagaran, Sebelah Barat, Alun Alun B
+-7.49316	109.12114	27	Other places	Pondok Pesantren Al Hidayah Purwojati,Banyumas	Banyumas
+-7.49347	109.12132	30	Other places	Puskesmas Purwojati	JL Inpres No.1
+-7.49351	109.12125	67	Beauty and barber	Serba Skin Care	Purwojati 1/3
+-7.49353	109.12149	47	Other places	Sanggar Bakti Pramuka Kwartir Ranting Purwojati	Purwojati
+-7.49379	109.12179	20	Government office	Kantor Kecamatan Purwojati	Jl. Inpres No.311
+-7.49394	109.11971	30	Other places	MTs Ma'arif NU 1 Purwojati	Purwojati
+-7.49480	109.12235	47	Other places	Toko Aki Mobil Dan Motor Banyumas DST Wa/TLP 0857 4774 7024	Jalan Raya Inpres Purwojati 1
+-7.49527	109.17472	37	Other places	Gunung Payung	Banyumas
+-7.49709	109.12247	4	Government office	KUA Purwojati	Jl. Raya Purwojati
+-7.49709	109.12250	43	Other places	Penyuluh Agama Islam Kec. Purwojati	KUA PURWOJATI
+-7.49877	109.10867	35	Cafe	Prapen Lewok Mbulu	Banyumas
+-7.49899	109.12228	1	School	SD Negeri 2 Purwojati	Jl. Inpres, RT.01/RW.05

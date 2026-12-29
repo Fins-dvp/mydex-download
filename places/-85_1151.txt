@@ -1,0 +1,965 @@
+-8.40004	115.18032	45	Travel	Baru Organic adventure	jalan raya marga apuan, br baru Tabanan, Bali
+-8.40022	115.14888	39	Sport	Yudhajaya109	babahan, penebel
+-8.40048	115.17412	24	Place of worship	Pura Melanting Bunutin	Tabanan
+-8.40055	115.14864	32	Health	Bidan Ni Wayan Kasihati,A.Md,Keb	Tabanan
+-8.40123	115.13699	11	Hotel	Ti Amo Bali	Jl. Raya Batukaru-Penebel Desa Mengesta
+-8.40123	115.19350	43	Other places	Punjuan,luwus,baturiti,tabanan,bali,indonesia!	Tabanan
+-8.40132	115.14802	23	Place of worship	Pura Dalem (Ubung - Kupang - Dukuh - Penebel)	Penebel
+-8.40149	115.14783	9	Hotel	Ti Amo Bali	Jl. Raya Batukaru-Penebel Desa Mengesta
+-8.40150	115.14807	21	Place of worship	Pura Bale Agung Babahan	Jalan Raya Babahan
+-8.40163	115.18104	16	Government office	Kantor Perbekel Desa Baru	Jl. Raya Marga-Apuan
+-8.40216	115.19646	70	Car and motorbike	KMS Custom and Paint	Sebelah Warung Anugerah, Jl. Perean Tengah
+-8.40268	115.19638	9	Restaurant	Rumah Bali Luwus	Jl. Denpasar Singaraja
+-8.40282	115.14730	9	Shop	Toko MW Babahan	Jl. Batukaru
+-8.40348	115.19403	33	School	SD Negeri 4 Luwus	Br. Palian
+-8.40354	115.11683	69	Other places	Parameswari Productions	Jalan Penatahan - Batukau, Banjar Penganggahan, Tengkudak, P
+-8.40357	115.19379	28	Place of worship	Pura Taman Sekar Punjuan	Tabanan
+-8.40359	115.19741	34	Restaurant	Nasi Guling Luwus	Jalan Luwus
+-8.40374	115.19795	18	Place of worship	Pura Dalem Desa Adat Luwus	Jl. Raya Denpasar - Gilimanuk
+-8.40377	115.18478	6	Hotel	Arya Amed Beach Resort	Jalan Raya Bunutaan
+-8.40443	115.19681	9	Restaurant	Wr.Makan Mang Kios	Jl. Perean Tengah
+-8.40458	115.18036	36	Other places	GaLeng Indah	Banjar Tua 10
+-8.40458	115.18037	37	Other places	AsBakKu	Banjar Tua 10, Marga, Tabanan, Indonesia
+-8.40484	115.18627	30	Beach	Pantai Sanur	
+-8.40516	115.19659	12	Shop	Rumah Tu7u	"Km From Bedugul Area 3, Luwus Village"
+-8.40538	115.19684	50	Car and motorbike	Bengkel Mobil Melah Sari	Jl. Raya Denpasar - Gilimanuk
+-8.40543	115.18051	35	Other places	Tv Lg	Banjar Tua 10
+-8.40543	115.18053	9	Shop	JemuranKu	Banjar Tua 10
+-8.40544	115.18045	57	Other places	Wantilan Banjar Tua	Tua Marga 30
+-8.40546	115.18704	47	Other places	Br dinas bayan	Tabanan
+-8.40547	115.19685	51	Other places	Bali Heritage Pigs	Tabanan
+-8.40547	115.19685	7	Hotel	Batak Legacy	Jl. Gunung Agung, Baturiti
+-8.40547	115.19691	14	Restaurant	RM Taliwang As-Siddiq	Jalan Raya Bedugul
+-8.40547	115.19691	43	Other places	Kopdit Kubu Gunung KCP Baturiti	Jalan Raya Bedugul, Baturiti, Tabanan
+-8.40548	115.19685	24	Hotel	Bali treehouse	Jalan Raya Bedugul-Baturiti
+-8.40548	115.19685	26	Shop	Top karya mebel	Jln.raya luwus baturiti
+-8.40551	115.19715	32	Sport	Lapangan Serma Mudera	Jl. Raya Lawas
+-8.40569	115.19785	35	Government office	Setra Adat Luwus	Jl. Perean Tengah
+-8.40575	115.18944	14	Hotel	Green Tree House	Jalan Raya Pengosekan
+-8.40649	115.19716	28	Shop	Fortune Electronic Pancasari	Jalan Raya Bedugul-Baturiti 20
+-8.40655	115.18688	34	Other places	Bayan Ancient Tree	Desa Tua Marga
+-8.40699	115.18687	6	Restaurant	Famo Cafe Kayu Putih	Jalan Subak
+-8.40733	115.18073	48	Other places	Bengkel Merta Ayu	Jalan Marga Apuan
+-8.40739	115.18043	33	Beauty and barber	Salon Pertiwi	Jl. Raya Marga-Apuan
+-8.40795	115.19404	55	Other places	Rumah Mojan	Banjar Mojan, Mekarsari, Baturiti
+-8.40800	115.19736	30	Other places	Pesraman Puncak Giri Kusuma	Raya Br.Belah Jl. Mekarsari - Baturiti Bedugul
+-8.40801	115.18040	5	Shop	Chandra Wangi Flowers	Br. Tua, Marga, Tabanan
+-8.40803	115.13052	48	Other places	Piling Village (Penebel - Tabanan)	Desa Piling
+-8.40808	115.18027	63	Other places	Jamatawedding	jl Marga-Apuan, Desa Tua, Marga
+-8.40823	115.18033	47	Other places	Bengkel Merta Ayu	Jalan Marga Apuan
+-8.40828	115.13074	33	Shop	Toko Nadi Dulang Bali	Tabanan
+-8.40840	115.13976	9	Hotel	Ti Amo Bali	Jl. Raya Batukaru-Penebel Desa Mengesta
+-8.40842	115.13498	43	Other places	Pangkung Bebengan	Tabanan
+-8.40842	115.13970	42	Other places	Banjar Adat Kedampal,Kec Penebel,Kab Tabanan	Tabanan
+-8.40852	115.14603	1	Restaurant	Warung Rindu Babahan	Jalan Raya Babahan 4
+-8.40861	115.13976	14	Government office	Kantor Desa Mengesta	Jl. Jatiluwih-Mengesta
+-8.40885	115.17084	38	Other places	Tukad Marga	Tabanan
+-8.40938	115.18096	43	Shop	Bos Anom	Jl. Raya Marga-Apuan No.19
+-8.40939	115.19739	4	Restaurant	Warung Babi Guling Depot Betty	Jalan Luwus - Perean Tengah
+-8.40946	115.18024	44	Hotel	Gang Desa Tua	Jl. Raya Marga-Apuan No.19
+-8.40949	115.18880	30	Restaurant	Sandi Restaurants	Jalan Nyang Nyang Sari 2
+-8.40949	115.18880	8	Hotel	Villas	Jalan Umalas II 74
+-8.40949	115.18881	38	Restaurant	Sunset Grill	Jalan Labuan Sait 432
+-8.40951	115.18891	19	Government office	Rajiv Gandhi Seva Kendra	Lalpura bali pali
+-8.40952	115.18103	33	Hotel	Pondok saya	Jl. Raya Marga-Apuan No.19
+-8.40952	115.18890	14	Hotel	Ayu Beach Inn	Jln. Poppies Lane I
+-8.40952	115.18890	15	Hotel	Nihiwatu Resort	Jalan Kuta Square C/4
+-8.40952	115.18890	47	Other places	Pasar Beringkit	Beringkit
+-8.40952	115.18891	61	Other places	Alicorn	Jalan Blok 2 8
+-8.40953	115.18885	39	Car and motorbike	Banyuwangi Motor UD	Jalan Jenderal A Yani 152
+-8.40953	115.18890	38	Cafe	Tandjung Sari Cafe	Jalan Batu Jimbar Sanur
+-8.40953	115.18890	56	Other places	Mount Batur	
+-8.40953	115.18897	7	Restaurant	Bluefin	Jalan Kartika Plaza, Bali, Indonesia
+-8.40953	115.18899	14	Hotel	Alas Petulu Cottages	Jalan Tirta Tawar Br. Kutuh Kelod Bali
+-8.40953	115.18899	15	Hotel	Pondok Sari Hotel	Jl. Raya Kuta Jl. Nyang Nyang Sari No.78
+-8.40953	115.18899	30	Hotel	Bali Sorgawi Hotel	Jalan Legian Kelod, Kuta Beach Bali
+-8.40953	115.18899	32	Hotel	Pondok Abian Homestay	Sangsit Village Bali
+-8.40953	115.18900	32	Hotel	Purnama Beach Villa	Jl. IB. Mantra Gang Pura Erjeruk Bali
+-8.40953	115.18900	34	Hotel	The Kayana Hotel	Jalan Raya Petitenget Bali
+-8.40955	115.18023	65	Other places	Jamata Group Productions	Jl. Raya Marga-Apuan
+-8.40958	115.18894	25	Hotel	Bali Lovina Beach Cottages	Batu Ngongkong 88
+-8.40997	115.13967	30	Car and motorbike	Dika Motor Repair	Jalan Raya
+-8.41005	115.16825	6	Place of worship	Pura Batur Sri Murti	Jl. Pemanis
+-8.41007	115.13206	48	Other places	Piling Village (Penebel - Tabanan)	Desa Piling
+-8.41018	115.16776	22	School	Bakti Wiyasa Art Studio	Jl. Pemanis
+-8.41020	115.13144	16	Church	Gereja Katolik St. Mikael	Banjar Dinas Piling Tengah
+-8.41026	115.15336	32	Place of worship	Pura Puseh Lan Desa Br. Gunung, Penebel Tabanan	Br. Gunung Penebel Tabanan
+-8.41073	115.13645	40	Other places	Pangkung Pawal	Tabanan
+-8.41076	115.12003	32	Car and motorbike	Bengkel Tangkas Teknik	Jl. Penatahan - Wongayagede No.33
+-8.41097	115.18050	63	Other places	Desa Adat Tua	Jl. Raya Marga-Apuan
+-8.41100	115.17995	37	Other places	Taman Usada Bali	Jalan Marga-Apuan, Banjar Baru, Desa Baru
+-8.41107	115.19828	16	Government office	Bale Benih Luwus	Jalan Raya Denpasar-Singaraja
+-8.41120	115.16692	22	Place of worship	Pura Pengungangan	Jl. Pemanis
+-8.41142	115.18063	13	Government office	Desa Tua Kecamatan Marga	Jln. Raya Marga-Apuan
+-8.41153	115.13849	29	Place of worship	Pura Luhur Pakusari	Tabanan
+-8.41177	115.18041	31	Other places	Oasis Dekorasi	Banjar Tua Marga
+-8.41197	115.18052	34	Shop	Maxi Production	Jl. Raya Marga-Apuan No.12
+-8.41208	115.18745	35	Sport	Odysseys Surf	Pantai Kuta
+-8.41223	115.15310	34	Restaurant	Sate Lilit Jack Hoki	br.gunung-penebel-tabanan
+-8.41279	115.18073	18	Church	Griya Watulumbang Manuaba Cau Tua	Jl. Raya Marga-Apuan
+-8.41304	115.17495	8	Restaurant	Birdhill Restaurant	Jl. Bangkiang Sidem, Keliki, Kec. Tegallalang
+-8.41306	115.10107	44	Other places	Tukad Binah	Sangketan
+-8.41320	115.10100	41	Other places	Pangkung Lengis	
+-8.41349	115.13882	14	Restaurant	Laklak Men Bayu	Jl. Krisna
+-8.41365	115.16805	7	Restaurant	Warung Uma Manis	Jl. Pemanis
+-8.41381	115.15424	44	Other places	Tukad Sunantaya	Tabanan
+-8.41400	115.16318	14	Government office	Desa Biaung	Desa Biaung, Kecamatan Penebel
+-8.41451	115.18101	2	Sport	Cau Chocolates Bali	Dusun Cau, Desa Tua, Marga
+-8.41482	115.18110	31	Restaurant	Warung Babi Guling Buk Eka	Jl. Raya Marga-Apuan
+-8.41487	115.17966	6	Minimarket	Sakha Minimarket	Jl. Raya Marga-Apuan
+-8.41490	115.11469	42	Other places	Tukad Puakan	Tabanan
+-8.41499	115.18144	19	School	Mahajaya Agrowisata	Tua Marga
+-8.41510	115.18143	51	Travel	Asana Bali Tour	Jl. Raya Marga-Apuan
+-8.41512	115.19810	48	Other places	Karmataru	Jalan Raya Denpasar Bedugul, Luwus Baturiti
+-8.41539	115.18164	45	Other places	geria cau wisesa manuaba	Jl. Cau Apuan
+-8.41564	115.11281	14	Cafe	Homeland Coffee & Eatery	Jalan Subak Puakan ke selatan 20meter
+-8.41566	115.11270	3	Cafe	Homeland Chill	Tabanan
+-8.41577	115.19794	39	Other places	Pancaran Berkat School - Baturiti	Jalan Raya Baturiti, Bedugul
+-8.41580	115.18378	36	Other places	Taman Rekreasi Kolam Renang Campuhan Yeh Kakul	Jln. Jurusan Tua
+-8.41588	115.11391	19	Church	Jeroan Gusi Puakan	Banjar Puakan, Desa Tengkudak Kecamatan Penebel, Kabupaten T
+-8.41590	115.12225	20	Hotel	Root and Rise Cabins	Desa, Riang Ancut, Jl. Raya Kutuh Kaja, Subamia, Kec. Penebe
+-8.41605	115.11692	15	Restaurant	Sandan Natural	Bangli, Baturiti, Tabanan Regency, Bali 82191, Indonesia
+-8.41616	115.18207	55	Other places	Pura Bale Agung Desa Pakraman Tua	Tua Marga
+-8.41632	115.12235	44	Travel	Ultraviolet Tours Bali	Penganggahan, Tengkudak, Penebel, TABANAN
+-8.41634	115.18147	23	Hotel	Griya Satya Graha	Jl. Cau Apuan
+-8.41652	115.15013	40	Shop	Radha Aquatic	Tabanan
+-8.41667	115.14999	3	Cafe	Batu Karu Coffee Estate	Br Gunungsari, Jatiluwih
+-8.41667	115.14999	46	Other places	Sastra Bali Luxury	Nusa Dua 5
+-8.41675	115.14499	31	Beauty and barber	Prada Salon & Makeup Artist	Jalan Buruan 6
+-8.41693	115.14287	17	Restaurant	Warungdtaman	Br.Ubung
+-8.41716	115.17513	69	Other places	Tegal Seneng	Jl. Raya Marga-Greseh
+-8.41745	115.14903	70	Other places	Suka Asih UD	Ds Jegu Br Ngis Kelod,Penebel, DENPASAR, Indonesia
+-8.41747	115.14941	42	Cafe	PradaHouse	Jl. Penebel - Biaung No.87
+-8.41751	115.14919	43	Car and motorbike	Made Pande Blacksmith Bali	dukuh kawan
+-8.41758	115.15999	39	Other places	CAU Chocolate Factory	Cau Chocolates, Jl. Raya Marga-Apuan, Cau, Marga
+-8.41759	115.14552	38	Restaurant	Sederhana Cakes and Cookies	Jl. Raya Babahan Senganan
+-8.41760	115.14904	34	Bank	BPR Penebel. PT	Jalan Pasar 17
+-8.41767	115.14687	14	Hotel	Ti Amo Bali	Jalan Raya Batukaru-Penebel Desa Mengesta
+-8.41775	115.14920	13	Hotel	Dukuh Penebel	Tabanan
+-8.41784	115.14592	27	Minimarket	Simple Cell	Jl. Raya Babahan Senganan
+-8.41785	115.19874	20	Restaurant	Warung Aris	Jl. Perean Tengah
+-8.41804	115.11994	33	Place of worship	Pura Pedanga Puluk Puluk	Puluk-puluk
+-8.41808	115.15214	31	Restaurant	Warung Pa'TuT	Jalan
+-8.41829	115.14880	49	Other places	Hara Bali	Mengesta, Penebel
+-8.41829	115.14880	51	Other places	Dadia Pangeran Tangkas Kori Agung Br. Keridan	Tabanan
+-8.41841	115.16029	26	Restaurant	Kubu Bali Pedals	Unnamed Road
+-8.41846	115.12230	30	Other places	Restu Trigona	Jl. Penatahan - Wongayagede No.44
+-8.41859	115.14916	14	Market	Somya Pertiwi	Wongaya Betan 82152, Mengesta, Penebel, Kabupaten Tabanan, B
+-8.41876	115.19923	45	Sport	Santika Gym Baturiti	Jalan Bedugul-Singaraja 13
+-8.41885	115.18140	32	Cafe	Warung Tibet Cau	Unnamed Road
+-8.41916	115.10241	17	Hotel	TambaValley	TAMBA VALLEY Sangketan , Penebel , Tabanan Regency
+-8.41931	115.15082	34	Place of worship	Pura Luhur Kubontingguh	Tabanan
+-8.41936	115.18146	35	Place of worship	Griya Lebah Cau	cau
+-8.41937	115.17879	41	Other places	Alam Desa Homestay	Jalan Raya Marga Apuan, Desa Tua, Kecamatan Marga
+-8.41938	115.14683	56	Other places	Wantilan Kupang	Tabanan
+-8.41939	115.14703	32	Place of worship	Pura Dalem	Tabanan
+-8.41942	115.19933	4	Restaurant	Warung Made Perean	Tabanan
+-8.41961	115.18168	57	Other places	Griya Kemenuh	Tabanan
+-8.41972	115.17844	2	Sport	Cau Chocolates Bali	Dusun Cau, Desa Tua, Marga
+-8.41983	115.10827	59	Other places	Terapi Tulang Pekak Alit Bongli	Tabanan
+-8.41983	115.16405	48	Other places	Penglukatan Sudamala Lembah Tulis	Tabanan
+-8.42000	115.15222	42	Other places	Telabah Balan Kuning	Tabanan
+-8.42004	115.10831	40	Car and motorbike	Kelang Kelung Motor	Jalan Raya Batukaru
+-8.42007	115.14497	47	Other places	Kecamatan Penebel	Tabanan
+-8.42030	115.15584	24	Place of worship	Pura Batur Arya Munang Sunantaya	Jl. Penebel - Biaung
+-8.42030	115.19913	51	Other places	SGF Satria Game Farm	Perean Puseh Baturiti
+-8.42037	115.19589	18	School	SMA Negeri 1 Baturiti	Tabanan
+-8.42040	115.19138	40	Other places	Tubagus Oky Farm	Tabanan
+-8.42044	115.19990	16	Restaurant	Warung Paniki	Jl. Perean Tengah No.87-65
+-8.42046	115.19967	2	Cafe	Tegal Sari Luwak coffee	Jl. Perean Tengah No.56
+-8.42051	115.14539	42	Other places	Penebel Kaja	banjar penebel kaja
+-8.42058	115.19974	21	Restaurant	Ananta Boga Resto	Jalan Raya Denpasar-Singaraja 56
+-8.42059	115.14536	26	Government office	Kantor Perbekel Desa Penebel	Jl. Raya Babahan Senganan No.13
+-8.42061	115.14552	57	Other places	Balai Banjar Penebel Kaja	Jl. Raya Babahan Senganan No.13
+-8.42088	115.14545	13	Restaurant	Laklak Men Bayu Penebel	Jl. Krisna
+-8.42088	115.16339	67	Other places	PM Shop	Br
+-8.42132	115.12039	41	Other places	Kaki Gunung Batukaru	Tabanan
+-8.42164	115.14520	39	Other places	Koramil Penebel	Tabanan
+-8.42169	115.14510	9	School	SD Negeri 1 Penebel	Jalan Jurusan Penebel-Tabanan
+-8.42187	115.12374	27	Cafe	Kampung siputu	Tabanan
+-8.42194	115.14520	28	Restaurant	Nasi Lawar Penatih	Jl. Raya Babahan Senganan
+-8.42201	115.18250	35	Shop	Yataniri Gardening & Plants	Banjar Cau, Desa Tua (Google Map : Yataniri Gardening & Plan
+-8.42204	115.18243	31	Other places	Satnde Bee Farm	Br. Cau, Desa Tua, Kecamatan Marga, Kabupaten Tabanan, Provi
+-8.42205	115.14499	65	ATM	ATM Bank BPD Bali Capem Penebel	Jl. Batukaru
+-8.42221	115.15893	53	Car and motorbike	Germe	jln penebel tabanan
+-8.42226	115.16029	18	Government office	Kantor Perbekel Desa Biaung	Jalan Penebel-Biaung
+-8.42236	115.10452	24	Hotel	Penatahan	Tabanan
+-8.42255	115.13143	23	Restaurant	New Earth School: Cooking, Growing and Healing	Penatahan, Penebel
+-8.42265	115.14520	60	Other places	Puri Gede Penebel Saren Kaler	Jl. Kresna No.3
+-8.42272	115.13063	36	Place of worship	Pura Puseh Banjar Mongan	Tabanan
+-8.42283	115.12695	51	Other places	Balai Banjar Penatahan Kaja	Desa Penatahan, Penebel
+-8.42292	115.14475	7	Shop	Sun Grosir Penebel	Jln Raya Babahan, Banjar Penebel Kaja
+-8.42298	115.14298	8	School	SMP Negeri 1 Penebel	Tabanan
+-8.42307	115.14478	2	Restaurant	Pasar Penebel	Jalan Raya Pasar Penebel
+-8.42316	115.14406	34	Restaurant	Warung Madura	jalan raya
+-8.42318	115.14504	50	Other places	Puri Gede Penebel	Jl. Raya Babahan Senganan
+-8.42328	115.14486	6	Restaurant	Tu Mart	Jl. Raya Babahan Senganan No.10
+-8.42331	115.19843	28	Place of worship	Pura Beji Meninting	Jl. Banjar Bunyuh
+-8.42332	115.12059	31	Hotel	Tikanadi ᬢᬶᬓᬦᬵᬥᬶ	Tabanan
+-8.42336	115.14487	32	Restaurant	Warung Nadi	Tabanan
+-8.42345	115.14885	14	Government office	Kantor Desa Adat Banjar Karadan	Tabanan
+-8.42398	115.14332	57	Other places	Farm Boster 21	Tabanan
+-8.42404	115.14460	20	Place of worship	Pura Taman Sari	Jl. Raya Babahan Senganan No.24
+-8.42406	115.14401	6	Shop	Aditya Poultry Shop	jalan pasar hewan 28 penebel
+-8.42438	115.14383	32	Other places	KUD Penebel	JL Pasar Penebel
+-8.42463	115.14401	28	Shop	Permata Sari	Jl. Ps. Hewan
+-8.42473	115.14388	48	Other places	Pasar Senggol Penebel	Jl. Ps. Hewan No.19
+-8.42473	115.17732	25	Other places	Mutiara Bunda Clinic	Jl. Raya Marga-Apuan
+-8.42479	115.14455	5	Shop	Toko Bagus	Jl. Ps. Hewan
+-8.42479	115.19563	16	Restaurant	Warung Desa	Br Perean, Desa Perean ,Baturiti
+-8.42480	115.13261	2	Hotel	Bali Silent Retreat	Jl. Banjar Mongan
+-8.42484	115.14384	35	Sport	Dedik GYM	Jl. Ps. Hewan
+-8.42500	115.18222	41	Other places	Tukad Kajang	Tabanan
+-8.42510	115.14399	8	Restaurant	Puja Aquatic	Toko Rumahan, Depan balai banjar penebel kelod, Jl. Ps. Hewa
+-8.42510	115.18957	39	Travel	Wisata Perean Bali Eco Village	Tabanan
+-8.42510	115.18957	53	Other places	SD Negeri 1 Perean	Br. perean
+-8.42514	115.14427	4	Minimarket	Toko Mj2 Fotokopi	Jl. Raya Babahan Senganan No.8
+-8.42515	115.14452	8	Shop	MM Cell Penebel	Jl. Raya Babahan Senganan No.11
+-8.42520	115.12415	43	Sport	See Bali Adventures	ATV adventure
+-8.42534	115.19563	14	Shop	Good wire 96 Vape House	Perean, Kec. Baturiti, Kabupaten Tabanan
+-8.42539	115.19569	72	Beauty and barber	AYS GLOW	Banjar Perean
+-8.42540	115.12437	14	Sport	BaliMX Motocross Park	Jalan Penatahan - Wongayagede
+-8.42545	115.18957	58	Other places	Pura Batur Perean-"Patilasan Ida Bhatara Shri Arya Sentong"'	Desa Perean Baturiti Tabanan Bali
+-8.42566	115.14423	14	Mosque	Masjid An Nur Penebel	Jalan Raya Penebel Tabanan
+-8.42571	115.17709	12	Minimarket	Toko Rama Putra	Jalan Raya Pertiga
+-8.42594	115.19434	20	Place of worship	Puri Pasek Perean	Tabanan
+-8.42596	115.19443	42	Other places	Kampung Inggris Bali	Desa Perean, Kecamatan Baturiti Tabanan Bali (Samping Puri P
+-8.42612	115.14455	30	Other places	Pura Luhur Ketut	Jalan Raya Penebel, Br. Penebel Kelod
+-8.42623	115.14452	41	Bank	Bank BRI	Jl. Raya Buruan No.28
+-8.42664	115.11794	32	Hotel	Svarga Uma	Br Tingkihkerep, Desa Tengkudak, Kec Penebel, Tabanan
+-8.42685	115.14377	9	Restaurant	DaLa Koffie	Jl. Batukaru Cepag Sebelah Utara Lapangan Umum
+-8.42713	115.16944	18	Hotel	Payangan Kaja Ds.marga Tabanan	Tabanan
+-8.42728	115.14424	46	Shop	Wardana Warung	Jl. Batukaru No.Br
+-8.42738	115.16572	45	Other places	Samsara Samudra	Hanging Gardens Of Bali
+-8.42745	115.19470	3	Place of worship	Pura Agung Perean	Pura Agung Perean
+-8.42752	115.19343	43	Other places	Pura Manik Janglap, Perean	Tabanan
+-8.42753	115.14420	7	Minimarket	MNM Family Mart	Jl. Raya Buruan No.107
+-8.42779	115.17686	7	Shop	Warung 45	Jl. Raya Marga-Apuan No.45
+-8.42782	115.14431	18	Cafe	Gandadi Garasi Coffee	Tabanan
+-8.42782	115.14445	17	Minimarket	Audadi Mart	Jl. Raya Buruan No.53
+-8.42802	115.19408	49	Other places	Puri Ageng Perean	Tabanan
+-8.42812	115.14131	2	School	SMA Negeri 1 Penebel	Jl. Pitera No.49
+-8.42812	115.17614	28	Place of worship	Pura Dalem Semingan	Jl. Raya Marga-Apuan
+-8.42840	115.19440	37	Other places	𝕻𝖚𝖗𝖎 𝕻𝖊𝖗𝖊𝖆𝖓, 𝕭𝖆𝖙𝖚𝖗𝖎𝖙𝖎-𝕿𝖆𝖇𝖆𝖓𝖆𝖓-𝕭𝖆𝖑𝖎	Tabanan
+-8.42849	115.16759	26	Place of worship	Pura Dalem Jemeng	Tabanan
+-8.42872	115.19968	60	Beauty and barber	Glory Beauty Salon	Jl. Perean Tengah No.13
+-8.42882	115.19341	61	Other places	Jeroan Delod Peken Perean	Tabanan
+-8.42894	115.14399	31	Beauty and barber	Prada Salon & Makeup Artist	Jalan Buruan 6
+-8.42894	115.14413	51	Car and motorbike	Kata’S Motor	Jl. Raya Buruan
+-8.42896	115.14407	14	Restaurant	Waroeng HEAVEN	Jalan Raya Buruan
+-8.42912	115.19949	22	Restaurant	Pasar Tradisional Perean	Jl. Perean Tengah No.6-10
+-8.42924	115.19709	26	Place of worship	Pura Yeh Gangga	Pekraman Tengah
+-8.42926	115.19938	44	Other places	Pura Manik Janglap, Perean	Tabanan
+-8.42933	115.19438	28	School	Tk Wija Kusuma Ii	Tabanan
+-8.42944	115.14386	38	Other places	Subak Aya I, Ubung, Penebel, Tabanan	Br. Ubung, Penebel, Tabanan, Bali
+-8.42955	115.14388	29	Bank	Koperasi Danu Jaya	Tabanan
+-8.42984	115.19913	17	Government office	Kantor Perbekel Desa Perean Tengah	Jl. Perean Tengah No.2
+-8.42989	115.19187	25	Place of worship	Pura Dalem Purwa Perean	Tabanan
+-8.42998	115.19808	42	Car and motorbike	Subur Motor	Jalan Raya Perean
+-8.43042	115.19881	36	Shop	Queen Berry Store	Jl. Perean Tengah
+-8.43051	115.19879	7	Shop	Toko Arta Nadhi	Jl. Raya Denpasar
+-8.43060	115.16833	11	School	SD Negeri 2 Payangan	Banjar Dinas Payangan Kaja, Desa Payangan, Kecamatan Marga
+-8.43100	115.14566	27	Place of worship	Pura Puseh Lan Bale Agung	Desa Pekraman Pohgending
+-8.43144	115.14564	17	Place of worship	Pura Batur Kawitan Arya Sentong	Desa Pekraman Pohgending
+-8.43168	115.19511	21	Place of worship	Pura Dalem Perean	Jalan ke setra, 82191
+-8.43178	115.19506	32	Church	Setra Gandamayu	Banjar Perean, Desa Perean, Kecamatan Baturiti, Tabanan
+-8.43179	115.19862	38	Shop	Nak Bali Store	Jl. Raya Denpasar
+-8.43188	115.14545	19	Place of worship	Pura Merajan Gusti Agung Pasek Gelgel	Desa Pakraman Pohgending,Penebel,Tabanan,Bali
+-8.43210	115.14493	30	Travel	Agrowisata Pondok Indi Penebel	Br. Pohgending, Des. Pitra, Kec.Penebel
+-8.43238	115.19841	27	Restaurant	BR KUKUB Perean tengah	br kukub perean tengah
+-8.43253	115.14316	10	Shop	Amerta Bambu	Jl. Batukaru
+-8.43256	115.19842	29	Minimarket	Dany Photo Studio	Jl. Raya Denpasar
+-8.43261	115.17793	13	Shop	Ratna Garden	Banjar Semingan Desa Petiga-Marga Tabanan
+-8.43270	115.12479	41	Other places	Pangkung Pulukpuluk	Tabanan
+-8.43284	115.17699	65	Other places	Meru Dekorasi	Jalan Raya Marga - Apuan
+-8.43289	115.19838	12	Shop	Galaxy CELL Perean	singaraja, banjar Tuka, Jl. Raya Denpasar
+-8.43303	115.19832	6	Attraction	Balai Banjar Tuka	Jl. Raya Denpasar No.102
+-8.43303	115.19866	13	Hotel	Tom Pakubon	Jl. Raya Denpasar Singaraja
+-8.43312	115.14552	53	Other places	Dsn. Pohgending	Desa pitra
+-8.43318	115.14532	46	Beauty and barber	Rama Salon and Spa	Jalan Poh Gending
+-8.43343	115.12962	51	Other places	Desa Penatahan Penebel Tabanan	(Banjar kekeran)
+-8.43344	115.13468	47	Other places	Pangkung Pejan	Tabanan
+-8.43355	115.14181	2	Restaurant	Pasar Penebel	Jalan Raya Pasar Penebel
+-8.43355	115.14476	14	Place of worship	Pura Dalem Desa Pekraman Pohgending	Tabanan
+-8.43395	115.12678	44	Car and motorbike	Komang Motor	Jl. Penatahan - Wongayagede
+-8.43396	115.14330	32	Other places	Mandala Suci	Jl.Raya Tabanan - Penebel
+-8.43406	115.12491	61	Other places	Yeh Panes Penatahan	Tabanan
+-8.43417	115.14306	16	Hotel	Pondok Petung	Tabanan
+-8.43421	115.12234	24	Restaurant	New Earth School: Cooking, Growing and Healing	Penatahan, Penebel
+-8.43438	115.14297	17	Bank	Ksp Artha Adi Guna	Jl. Raya Petung - Penebel
+-8.43442	115.16792	17	Government office	Kantor Desa Payangan Marga Tabanan	Kantor Desa Payangan Marga
+-8.43446	115.14346	33	Other places	Mandala Suci	Jl.Raya Tabanan - Penebel
+-8.43452	115.14307	16	Cafe	Depot ersa	Jl. Raya Buruan No.48
+-8.43460	115.19767	7	Restaurant	Warung Makan Bu Dika Sedana	Jl. Raya Denpasar
+-8.43460	115.19781	37	Car and motorbike	Brother 66	Jl. Raya Denpasar
+-8.43462	115.15482	26	Other places	Cixmotor	jl.merpati desa tajen
+-8.43468	115.19798	1	Restaurant	Warung R'R'R	Jl. Raya Denpasar
+-8.43473	115.14259	36	Restaurant	Khris Frozen food	Jl. Batukaru
+-8.43490	115.12369	43	Other places	Tukad Pusut	Tabanan
+-8.43501	115.17751	43	Other places	Garden 43	br dinas petiga semingan
+-8.43505	115.19777	33	Restaurant	Warung Sakura	Jl. Raya Denpasar
+-8.43508	115.14299	46	Shop	Arta Mulia Shop	Jln Raya Penebel no.58,kecamatan penebel,kabupaten Tabanan,B
+-8.43517	115.17973	31	Place of worship	Pura Dalem Samping Wani	Tabanan
+-8.43521	115.12584	55	Other places	Ud. Omni Center	Jl. Penatahan - Wongayagede
+-8.43532	115.13797	50	Other places	Pabrik BeGuling Pan Juli	Banjar Nyuling Desa Pitra
+-8.43547	115.14268	39	Other places	Kantor Pos Penebel	Jalan Raya Penebel Wongaya Gede Penebel Pitra Penebel
+-8.43554	115.17696	53	Other places	Gaia Island Of Dogs Bali	Petiga
+-8.43564	115.14292	4	Minimarket	Putra Mart	Jl. Raya Buruan
+-8.43592	115.12556	31	Place of worship	Pura Puseh Desa Adat Penatahan	Jalan Raya Batu Kauh
+-8.43596	115.15421	32	Restaurant	Warung Memei	Tabanan
+-8.43598	115.19672	9	Restaurant	Billys D'desa	Tabanan
+-8.43607	115.14230	49	Beauty and barber	YND ink tattoo	jln.raya petung,penebel
+-8.43620	115.17206	27	Place of worship	Pura Dalem Desa Adat Kalibalang	Tabanan
+-8.43624	115.15415	19	Shop	Warung Gina	Jl. Merpati
+-8.43626	115.19701	34	Beauty and barber	Salon Era Dan Spa	Jl. Raya Denpasar
+-8.43631	115.12549	6	Restaurant	Warung V and V	Jl. Pura Batukaru
+-8.43651	115.14255	39	Other places	Polsek Penebel	Jl. Batukaru No.33
+-8.43657	115.12551	18	Hotel	Penatahan Rock City	Tabanan
+-8.43664	115.12641	6	Shop	Toko Luhur Rahayu	Jl. Pura Batukaru No.55
+-8.43667	115.14277	30	Other places	UPTD Puskesmas Penebel	Jl. Raya Buruan
+-8.43670	115.19676	0	Restaurant	Warung Dedari	Jl. Raya Denpasar
+-8.43675	115.15400	34	Hotel	Griya Telaga Tajen	Jl. Merpati
+-8.43684	115.12645	21	Restaurant	Jaja Bali Jaen	Jalan Raya Batukaru No 82, Ds Sesandan, Wanasari Tabanan
+-8.43695	115.15388	29	Other places	Sri Ayu Laundry	Jl. Merpati
+-8.43699	115.14251	6	Government office	Balai Penyuluhan KB	Jl. Batukaru No.29
+-8.43710	115.14253	7	Government office	Kantor Camat Penebel	Sekretariat JTB Jatiluwih Tabanan Bersatu
+-8.43723	115.12469	18	Restaurant	Warung Nasi Kuning Biang Rika	Jl. Pura Batukaru No.59
+-8.43727	115.15162	70	Other places	Pondok Dewi Yanti	Banjar Tajen Dauh Yeh, Desa Tajen, Penebel, Tabanan ,Bali
+-8.43739	115.19637	6	Gas station	Spbu	Jalan Raya Denpasar 102
+-8.43747	115.19659	2	Sport	prabhu gym	Jl. Raya Denpasar
+-8.43750	115.12838	34	Beauty and barber	Salon Bisma	Jl. Pura Batukaru
+-8.43765	115.10084	9	Place of worship	Pura Seming	Br. Temukuaya
+-8.43770	115.12453	32	Other places	Puskesmas Penebel II	Tabanan
+-8.43776	115.12682	6	Restaurant	Mr K Pizza and Burger Station	Jl. Pura Batukaru No.59
+-8.43781	115.14310	30	Other places	Kubu Petung	Jl Raya Buruan Penebel
+-8.43785	115.14252	13	Restaurant	Warung Makan Nangbagia	Jln Penebel. Buruan
+-8.43788	115.17711	53	Other places	Peternakan Tresna Utama	Tabanan
+-8.43790	115.12958	10	Bank	Bank BRI UNIT Rejasa	Jl. Penatahan - Wongayagede
+-8.43792	115.17709	36	Car and motorbike	Tugus Astra Motor	Tabanan
+-8.43792	115.17709	47	Other places	Bali Village Academy	https://www.google.com/search?q=ilc+bali+village&rlz=1C1CHBF
+-8.43792	115.17709	52	Other places	SD Negeri 3 Payangan	Tabanan
+-8.43792	115.17709	66	Other places	Karya Loka Art	Banjar Marga Dauh Puri
+-8.43792	115.17709	68	Other places	Green House Property	Tabanan
+-8.43792	115.17709	72	Other places	Invitation Love	Marga
+-8.43792	115.19620	38	Restaurant	UD. Panen Raya	Tabanan
+-8.43794	115.15253	34	Attraction	Griya manik tajen	Tabanan
+-8.43804	115.12439	6	School	SD Negeri 1 Penatahan	Unnamed Road
+-8.43804	115.19617	35	Restaurant	Nasi Lawar Klungah	Jalan Raya Bedugul,Perean
+-8.43825	115.14187	16	Restaurant	Selip Daging dan Bumbu Pak Wilson	Pohgending kawan (petung) Selatan kantor camat penebel 100mt
+-8.43825	115.17747	25	Park	Sunflowers Garden	Jalan Raya Wisnu Marga
+-8.43839	115.14427	11	Hotel	Campuhan Guesthouse	Jl. Raya Buruan Gang Pura Campuhan No.9
+-8.43855	115.13046	27	Place of worship	Pura Puseh lan Desa - Desa Pakraman Penatahan	Jln. Raya Batukaru Penatahan - Penebel
+-8.43859	115.14159	2	Restaurant	Kedai Damai	Tabanan
+-8.43860	115.19582	21	Restaurant	Warung Segening	Jl. Raya Denpasar No.102
+-8.43874	115.14211	53	Travel	Taman Campuhan	Jl. Raya Buruan No.69
+-8.43877	115.13894	43	Other places	Br dinas nyuling	Tabanan
+-8.43887	115.14225	39	Government office	BBI Penebel	Tabanan
+-8.43888	115.12627	15	Government office	Kantor Perbekel Desa Penatahan	Tabanan
+-8.43898	115.13090	4	Hotel	Yeh Panes Bali	Jalan Raya Batukar, Desa Penatahan
+-8.43901	115.12492	60	Other places	Anugrah segara	Tabanan
+-8.43903	115.13007	21	Restaurant	DS Fried Chicken	Jl. Buruan - Penatahan
+-8.43905	115.12685	18	Sport	Lapangan Bima Sakti	Penatahan
+-8.43908	115.13850	28	Place of worship	Pura Anyar Desa Pekraman Nyuling	Jl. Br. Nyuling
+-8.43916	115.12378	31	Restaurant	Warung Ina Jani	Tabanan
+-8.43922	115.14345	38	Place of worship	Pura Campuhan	Tabanan
+-8.43925	115.12957	13	School	SMP Negeri 2 Penebel	No Jl. Buruan - Penatahan No.35
+-8.43972	115.12340	42	Restaurant	Neyza Cell	Tabanan
+-8.43972	115.15384	29	Other places	Godson Bali Kennel	Tabanan
+-8.43996	115.13001	3	Restaurant	Putra Dana	Tabanan
+-8.44002	115.14156	16	Hotel	Pondok Petung	Tabanan
+-8.44008	115.12997	34	Sport	Espa Yeh Panes	Jalan Raya Batukaru, Penatahan, Penebel, Tabanan
+-8.44022	115.14162	40	Beauty and barber	Mirah Salon	Jl. Raya Penebel, Banjar Pohgending Kawan
+-8.44023	115.15273	36	Place of worship	Pura Dadia Pasek Gelgel Tajen	Tabanan
+-8.44033	115.19490	31	Other places	PT Sariguna Primatirta Perean	Jl. Dusun Selat
+-8.44034	115.12289	24	Cafe	Warung sembriwing	Tabanan
+-8.44037	115.10294	53	Other places	Putri Bali1 Penebel	Banjar Temukuaya, Desa Pesagi, Penebel
+-8.44057	115.15251	29	Other places	SDN 2 Tajen	Jl. Merpati
+-8.44059	115.14156	5	Restaurant	Warung kak okta	Jl. Batukaru Jl. Raya Buruan
+-8.44060	115.19498	33	Shop	Toko Wijaya	Jl. Raya Denpasar
+-8.44077	115.15314	14	Beach	Notoprajan	Tabanan
+-8.44084	115.13053	30	Restaurant	Warung LAIS	Tabanan
+-8.44107	115.13052	32	Restaurant	Warung Nasi Men Baru	Jl. Buruan - Penatahan
+-8.44185	115.14135	46	Car and motorbike	Bengkel mobil PERSADA	Tabanan
+-8.44195	115.14114	9	Cafe	T and J MusiCoffee	Jl. Raya Buruan No.114
+-8.44197	115.14115	66	Car and motorbike	Nadi Bengkel Cat	Jl. Raya Buruan
+-8.44224	115.11909	41	Other places	Tukad Klimgah	Tabanan
+-8.44241	115.10732	45	Other places	Tukad Gambih	Tegallinggah
+-8.44246	115.17765	38	Shop	Stand Ayu Andi	Jl. Raya Marga-Apuan
+-8.44269	115.18947	45	Other places	Tukad Gangga	Badung
+-8.44277	115.17760	12	Minimarket	San Stan	Jl. Raya Marga-Apuan
+-8.44331	115.16286	26	Place of worship	Pura Dalem Payangan	Jl. Gelagah
+-8.44333	115.13163	13	Hotel	Pondok Yeh Desa	Br dinas
+-8.44334	115.17614	29	Travel	Desa Coklat Bali	jl. Raya Marga - Apuan, Dusun Cau, Tabanan, Bali
+-8.44350	115.19285	41	Other places	Selat,perean,tabanan	Tabanan
+-8.44353	115.11861	29	Place of worship	Pura Taman Suci	Desa Tegallinggah
+-8.44360	115.11629	37	Other places	Bendungan Tegallinggah	Tabanan
+-8.44363	115.11814	18	Hotel	Pondok Cenik Penebel Tabanan	Tabanan
+-8.44369	115.11860	30	Place of worship	Pura Batur	Jl. Raya Tegallinggah
+-8.44370	115.13541	53	Other places	Banjar Nyeleket	Banjar, Jl. Batukaru Cepag
+-8.44379	115.19282	44	Sport	Santika Gym Baturiti	Jalan Raya Mengwi 3
+-8.44380	115.11828	6	Government office	Kantor Desa Tegallinggah	Desa Tegallinggah
+-8.44394	115.15128	26	Place of worship	Pura Dalem	Jl. Merpati
+-8.44420	115.10796	18	Place of worship	Pura Batu Belig	Jl. Batukaru
+-8.44494	115.14038	29	Car and motorbike	Maradona Motor	Jalan Jurusan Penebel-Tabanan
+-8.44562	115.17564	51	Other places	Cau Chocolates Bali	Jl. Raya Marga-Apuan, Cau, Kec. Marga, Kabupaten Tabanan, Ba
+-8.44571	115.14021	27	Car and motorbike	Dunia Ban Penebel	Jl. Raya Buruan
+-8.44582	115.14017	9	Shop	Luna Orchid Bali	Jl. Raya Buruan
+-8.44582	115.19153	31	Place of worship	Pura Dalem Sawah	Jl. Raya Denpasar No.87
+-8.44590	115.10026	18	Government office	Kantor Perbekel Desa Pesagi	Kantor Perbekel Desa Pesagi
+-8.44615	115.14022	13	Minimarket	Amerta Bambu	Jalan Jurusan Penebel-Tabanan
+-8.44617	115.13087	50	Other places	Kubu Bang Bhara Bara	Br.Sigaran No.Ds
+-8.44620	115.13300	12	Restaurant	Wr. Jendra	Br Sigaran, Jegu, Penebel, Tabanan, Bali
+-8.44637	115.18433	28	Place of worship	Pura Luhur Toya Bubuh	Desa Petiga, Marga
+-8.44691	115.17698	24	Sport	Rasi Maharani Menari	Jln Raya Marga Apuan Semingan Marga Tabanan
+-8.44692	115.13250	37	Other places	Natural Hot Spring Penatahan, Tabanan	Penatahan - Batukaru,Penebel,Tabanan-Bali indonesia
+-8.44693	115.13187	39	Restaurant	Dapoer Alin	Tabanan
+-8.44715	115.12969	34	Place of worship	Pura Ulun Suwi Subak Jegu	Tabanan
+-8.44781	115.11183	54	Other places	Kampung Terlena	Penebel Tabanan
+-8.44787	115.13477	11	Restaurant	Warung Amel	Jl. Batukaru Cepag
+-8.44815	115.19472	29	Restaurant	Warung MAKAN Bondowoso	Mangwi tani
+-8.44820	115.16837	57	Other places	br umabali	Unnamed Road
+-8.44820	115.19640	33	Other places	Warung Devi	Jl. Pratu Imade Sagelut
+-8.44844	115.14737	34	Other places	Pondok Pandawa CAMP	PONDOK PANDAWA CAMP, Biaung, Kec. Penebel, Kabupaten Tabanan
+-8.44852	115.13099	15	Place of worship	Pura Dalem Desa Jegu	Jegu
+-8.44858	115.17216	49	Other places	Balai Banjar Dinas Umabali	Tabanan
+-8.44894	115.16620	54	Other places	Subak Guama	Desa Batannyuh Kelod, Marga, 82181
+-8.44915	115.19225	47	Shop	Khrisna Mart	Jl. Gajah Mada
+-8.44917	115.16749	41	Other places	Telabah Umbali	Tabanan
+-8.44917	115.17198	52	Other places	UD Sari Umabali	Banjar Umabali No.9
+-8.44918	115.13409	4	Shop	Warung Bu Dodik	Jl. Buruan - Penatahan
+-8.44923	115.15498	25	Place of worship	Pura Pucak Bungan Kapal	Unnamed Road
+-8.44948	115.13379	9	School	SD 1 dan 2 Jegu	Jegu,Penebel ,Tabanan
+-8.44949	115.15816	51	Other places	Jegeg Bagus Spa	Jl. Tunjuk - Marga
+-8.44971	115.18970	-25	Indomaret	Indomaret Kuwum	Jl. Raya Denpasar No.16
+-8.45043	115.13341	30	Attraction	JEGU Rock City	Jl. Gunung Batukaru
+-8.45062	115.18547	8	Hotel	Villa Aroha	Jalan Petitenget
+-8.45066	115.13383	49	Beauty and barber	Dewitri Salon	Tabanan
+-8.45072	115.12260	34	Place of worship	Pura PEMAKSAN Br Tatag	Tabanan
+-8.45084	115.13620	71	Other places	Sabana Motor	Jl. Benana Kaja
+-8.45103	115.13962	2	Restaurant	Warung Nadi 99	Jl. Raya Buruan
+-8.45117	115.13957	14	Restaurant	Taman Alas Permata Sari	Jl. Raya Buruan
+-8.45139	115.18906	42	Other places	Pura Melanting Desa Kuwum	Ds.kuwum
+-8.45206	115.14787	69	Other places	Gusti Wahyu Photography	Jl. Merpati
+-8.45207	115.18891	27	Other places	Dodok Motor	Br. Kuwum Ds. Kuwum Mengwi
+-8.45254	115.13868	27	Other places	Mayakosha Pesagi Camping Ground	Munduk Juwet, Pesagi, Kec. Penebel, Kabupaten Tabanan, Bali
+-8.45259	115.13189	58	Other places	Puri Oka Jegu	Tabanan
+-8.45263	115.19348	7	Cafe	Warung Buk Ida	Jl. Gatotkaca
+-8.45286	115.13193	25	Government office	Kantor Kepala Desa Jegu	Tabanan
+-8.45291	115.13165	13	Minimarket	Warung Bu Wisnu	8f8db590c81651d
+-8.45292	115.13227	28	Place of worship	Pura Puseh Desa Pakraman Jegu	jegu
+-8.45310	115.15547	26	Place of worship	Pura Puseh Desa Pakraman Jegu	jegu
+-8.45333	115.14764	34	Place of worship	Pura Batur Sari Cepik	Tabanan
+-8.45380	115.16819	55	Other places	Pura Dalem Geluntung	Marga Dajan Puri
+-8.45395	115.18776	48	Other places	smartfrencentermengwi	Jalan Raya Mengwitani 5
+-8.45401	115.19316	56	Other places	Pure Honey Bali	Br.Balangan
+-8.45421	115.17467	25	Place of worship	Pura Puseh Geluntung	Jl. Raya Marga-Apuan
+-8.45440	115.13857	12	Park	Br. Buruan Kaja, Penebel, Tabanan	Desa Buruan, Penebel, Tabanan
+-8.45442	115.17503	26	Shop	Yan Suprix Cell	Tabanan
+-8.45454	115.13863	1	Shop	Toko Mebel Grahanadi	Jl. Batukaru
+-8.45454	115.18755	15	Hotel	Griya Punia Manuaba Kuwum	Badung
+-8.45465	115.19265	4	Restaurant	Sari Madu Sedana	Jalan Gatot Kaca. Banjar Balangan, no5
+-8.45475	115.19269	29	Other places	Balangan Bee Farm	Jl. Gatotkaca, Kuwum
+-8.45485	115.13856	40	Other places	Desa Adat Buruan	Desa Buruan, Kecamatan Penebel, Kabupaten Tabanan - Bali
+-8.45506	115.13864	4	Restaurant	Warung Dayuh	Jl. Batukaru No.96
+-8.45507	115.19259	27	Other places	Madu Kele Kele Bali	Jl. Gatotkaca
+-8.45521	115.18657	53	Other places	Panjak Dalem Sari	Br. Kuwum Mengwi Badung Bali Indonesia
+-8.45545	115.13850	7	Place of worship	Pura Kawitan Pangeran Tangkas Kori Agung Buruan	Jl. Batukaru
+-8.45552	115.18709	6	Cafe	D'Cupliz madu	Jalan Kuwum 2
+-8.45554	115.17459	2	Shop	Amora BK Shop	Jl. Raya Marga-Apuan No.60
+-8.45595	115.13842	29	Shop	Toko Yuda	Jl. Batukaru No.17
+-8.45606	115.18717	14	Sport	Dina gym	Kuwum,badung
+-8.45677	115.16556	18	Shop	Flora Tani Garden	Tabanan
+-8.45697	115.17129	12	Government office	Kantor Perbekel Desa Geluntung	Jalan
+-8.45698	115.12875	41	Church	Gria Ole Jegu	Tabanan
+-8.45706	115.13853	9	Cafe	CyberCamp Net & Wifi Corner	Jalan Raya Penebel 32
+-8.45707	115.13860	30	Other places	Pkbm Dharma Santhi	Jl. Batukaru No.32
+-8.45726	115.17155	15	Hotel	Banjar geluntung,desa marga - tabanan	Tabanan
+-8.45730	115.17386	34	Bank	Koperasi Cahaya Dana Abadi	Br. Dinas Tengah Semeton No 46
+-8.45731	115.13846	47	Other places	Balienduro.com	Jalan Raya Penebel, Tabanan 82152, Indonesia
+-8.45731	115.13846	72	Other places	Cerita Menuang Rasa	Jl. Raya Penebel, Pitra, Kec. Penebel, Kabupaten Tabanan, Ba
+-8.45741	115.18601	9	Government office	Perbekel Desa Kuwum	Jl. Raya Denpasar
+-8.45747	115.18601	22	School	TK Bhakti Yoga Kumara	Desa Kuwum, Mengwi
+-8.45748	115.13855	44	Shop	anarihampersbali	Jalan Raya Penebel 3
+-8.45807	115.12328	42	Other places	Banjar Dinas Bendul, Desa Jegu, Penebel	Br Bendul Ds Jegu
+-8.45809	115.13866	27	Travel	Maradona Transport & Dekorasi	Jl. Raya Buruan, Desa Buruan Kaja, Kec. Penebel
+-8.45809	115.13866	8	Car and motorbike	Toko Perdana Aki	Jalan Buruan, Tabanan 82152, Indonesia
+-8.45816	115.17107	9	Park	Kubu Asri Garden	Tabanan
+-8.45840	115.18426	51	Other places	Penginapan Jelita	Jl. Raya Denpasar
+-8.45856	115.13703	48	Other places	SD Negeri 2 Buruan	Tabanan
+-8.45867	115.13842	2	Shop	R-Cell	Jl. Batukaru
+-8.45894	115.15255	27	Place of worship	Pura Dalem Munduk Sangkur	Tabanan
+-8.45896	115.12254	39	Other places	Bengkel Sapi Bali	Jalan Selamat Banjar Bendul Desa Jegu Penebel Tabanan Bali
+-8.45896	115.17043	35	Other places	SD Negeri 2 Peken Belayu	Banjar Dinas Gunungsiku, Kec Marga, Kab Tabanan, Kode Pos :
+-8.45907	115.18684	28	Restaurant	Nasi Babi Guling Luwus	Luwus
+-8.45928	115.13822	15	Minimarket	Terobtis Peralatan Pesta	Jalan Raya Penebel
+-8.45942	115.13689	45	Other places	Durencabe Farm	Desa Buruan, Kecamatan Penebel Tabanan
+-8.45975	115.13679	27	Hospital	Pondok Sehat Bubidan	Jalan Batukaru, Banjar Buruan Kaja, Penebel
+-8.45998	115.17038	41	Other places	Geltu Rock Town	Tabanan
+-8.46040	115.13969	19	Sport	Lapangan Umum Buruan	Tabanan
+-8.46056	115.13828	42	Other places	Banjar Buruan, Penebel Tabanan, Bali	Banjar Buruan Tengah, Penebel
+-8.46063	115.13753	27	Sport	Little Ranch Tabanan	Jalan Batukaru 71
+-8.46063	115.13753	46	Other places	Pengelola PKBM Kec. Penebel	Jalan Batukaru 71
+-8.46066	115.13820	35	Bank	LPD Desa Adat Buruan	Jl. Batukaru No.63-71
+-8.46072	115.12627	41	Other places	Banjar Dinas Bendul, Desa Jegu, Penebel	Br Bendul Ds Jegu
+-8.46084	115.14986	39	Other places	Sengauk Garden	Tabanan
+-8.46092	115.14020	16	Government office	Kantor Perbekel Buruan, Penebel, Tabanan	Desa Buruan, Penebel, Tabanan
+-8.46164	115.11561	29	Government office	Desa Rejasa	Jalan Desa
+-8.46170	115.18634	23	Restaurant	Warung Bu Ani	No 1759, Jl. Raya Denpasar
+-8.46196	115.13837	34	Government office	BPP Penebel	Jl. Batukaru No.91-77
+-8.46205	115.19193	72	Other places	SMA Negeri 3 Mengwi	Jl. Gatotkaca No.Br
+-8.46221	115.11791	21	Government office	Kantor Perbekel Desa Rejasa	Jl. Raya
+-8.46233	115.17358	37	Other places	Kenari merah bali	Jalan Kenanga 12
+-8.46238	115.17326	18	Place of worship	Br. Anyar Marga Dajan Puri Tabanan	Tabanan
+-8.46245	115.17306	42	Other places	Pura Dalem Rangkan	Tabanan
+-8.46276	115.13565	13	Hotel	Br Benana Kelod, Ds Buruan, Penebel	Tabanan
+-8.46338	115.17146	28	Place of worship	Pura Bale Agung Sembung	Jalan Wisnu-Marga
+-8.46340	115.17248	7	School	SD Negeri 4 Marga	Jl. Kenyeri
+-8.46363	115.18055	4	Restaurant	Rekreasi Keluarga TIRTA MAS	Br. Pasekan, Sembung, Mengwi
+-8.46366	115.17100	21	Restaurant	Warung Gerobak Intan	Jl. Raya Marga-Apuan
+-8.46388	115.11771	64	Other places	Rejasa kelod	Tabanan
+-8.46410	115.13812	30	Beauty and barber	Salon Rista	Jl. Batukaru No.106
+-8.46434	115.17062	42	Restaurant	Jus Buah	Jl. Raya Marga-Apuan No.46
+-8.46444	115.13810	9	Shop	R Gadget	Jl. Batukaru No.106
+-8.46463	115.16856	12	Hotel	Br Kikik,Marga	Tabanan
+-8.46485	115.15216	52	Car and motorbike	Dika Edy Motor	Jl. Tunjuk
+-8.46500	115.17046	49	Other places	PrimeCare Physio	Jalan Wisnu-Marga, Tabanan 82181, Indonesia
+-8.46501	115.17045	16	Shop	Warung sea food	Jalan Wisnu-Marga
+-8.46501	115.17045	31	Other places	Techno Service	Jalan Wisnu Marga, Kecamatan Marga
+-8.46502	115.17042	17	Shop	Pasar marga Tabanan	Jalan wisnu marga
+-8.46502	115.17042	43	Other places	Subak Bali School	Jln Wisnu Marga Cau Tua
+-8.46502	115.17042	52	Other places	Maxtu Photography	Jln. Wisnu Marga, Tabanan - Bali
+-8.46502	115.17042	9	Restaurant	Warung Segara Wangi Br.tengah, marga tabanan	Jl.wisnu marga tabanan, Bali
+-8.46534	115.12698	39	Car and motorbike	Mobil Car Care - Danan Jaya	Jl. Jegu Riang Gede,Jegu
+-8.46553	115.17738	18	Beach	Pantai Pandawa	Pura Dalem Segara, Pasih Munggu, Desa Munggu, Mengwi
+-8.46557	115.16350	24	Park	Taman Pujaan Bangsa Margarana	Jl. Wisnu Marga
+-8.46573	115.16987	51	Other places	Jero Kukuh Marga	Jl. Raya Marga-Apuan No.18
+-8.46577	115.18472	56	Other places	Lapangan Tembak Perbakin Badung	Jalan Raya Sembung Mengwi
+-8.46578	115.16997	43	Other places	Pramita Beauty Salon	jln. wisnu, belayu, marga, tabanan
+-8.46578	115.16997	73	Other places	Triska Wifi Bali	Jalan Wisnu Marga, Batannyuh, Belayu
+-8.46584	115.11231	3	School	SD No 7 Dalung	Jln.Bringin Br.Tuka Desa Dalung
+-8.46599	115.16340	11	Government office	Taman Pujaan Bangsa Makam Pahlawan Margarana	Jalan Margarana
+-8.46610	115.15321	67	Other places	Koperasi Sedana Putra	Jl. Wisnu Marga
+-8.46612	115.16335	33	Other places	Puputan Margarana	Jalan Margarana
+-8.46620	115.15175	71	Other places	SD Negeri 1 Tunjuk	Desa Tunjuk, Kecamatan Tabanan, Kabupaten Tabanan
+-8.46630	115.16268	59	Other places	Wantilan TPB Margarana	Br. Kelaci
+-8.46642	115.15630	34	Park	Pancoran Solas	Tabanan
+-8.46644	115.16942	4	School	SD Negeri 1 Marga Dajan Puri	Jl. Raya Marga-Apuan No.19
+-8.46648	115.16943	41	Beauty and barber	Flamita SALON	jalan wisnu, Marga, Tabanan, Bali
+-8.46652	115.16351	32	Other places	Margarana National Monument	Kelaci, Marga Dauh Puri, Marga, Marga Dauh Puri, Marga, Kabu
+-8.46653	115.16275	58	Other places	Bumi Perkemahan Pramuka Margarana	Jl. Tunjuk Marga No.28
+-8.46662	115.10027	43	Other places	Pangkung Pesagi	Pesagi
+-8.46668	115.15197	15	Sport	Lapangan Desa Tunjuk	Tunjuk Tabanan
+-8.46674	115.13708	6	Restaurant	LC Food Factory	Jalan Batukaru, Tabanan 82181, Indonesia
+-8.46685	115.15302	30	Beauty and barber	Tunjuk Ink Tattoo Parlor	Jl. Tenten
+-8.46687	115.10254	19	Hotel	Pondok Meru Meru	Penebel
+-8.46694	115.15331	25	Minimarket	Warung Nadine	Jl. Tunjuk
+-8.46698	115.13729	13	Restaurant	Warung Babi Guling Andi Jaya	Jl. Batukaru
+-8.46705	115.13557	18	Hotel	Sandan,pondok dauh setra	Tabanan
+-8.46707	115.17254	37	Other places	Kenari merah bali	Jalan Kenanga 12
+-8.46730	115.16879	41	Other places	Jero Bebalang Marga	Jl. Raya Marga-Apuan No.15
+-8.46771	115.15335	34	Cafe	Semesta Coffee Bali	Jl. Wisnu Marga
+-8.46773	115.16123	29	School	SD Negeri 1 Marga Dauh Puri	Br. Dinas Ole
+-8.46775	115.15388	28	Government office	Kantor Perbekel Desa Tunjuk	Jl. Wisnu Marga
+-8.46776	115.18396	4	School	SMP Negeri 4 Mengwi	Jl. Raya Denpasar
+-8.46780	115.14709	41	Other places	Tukad Legung	Tabanan
+-8.46784	115.18537	22	Shop	Wr. Ceusar JC	Jl. Raya Denpasar
+-8.46785	115.15105	48	Other places	Kandang Pitik Tunjuk	Unnamed Road
+-8.46790	115.15607	2	School	SMP Negeri 4 Tabanan	Jl. Wisnu Marga
+-8.46791	115.15134	30	Other places	Athas Education Centre	Jln. Tunjuk selatan - Beng, Desa Tunjuk
+-8.46793	115.15394	19	School	Tk widya sastra	Jalan Raya Tunjuk Tabanan
+-8.46798	115.15580	54	Other places	Restu Aditya Printing	Tabanan
+-8.46799	115.15289	8	Restaurant	Warung Minguk	Jl. Tunjuk
+-8.46800	115.15508	27	Restaurant	Mak Wanda Resto	Tabanan
+-8.46804	115.16299	6	Restaurant	Ayam Geprek Kremes	Banjar Dinas Kelaci, Jl. Wisnu Marga
+-8.46808	115.12115	16	Church	Griye Tasik	br dinas ngis kaja
+-8.46809	115.16451	30	Restaurant	D'Poel Nasi Jinggo	jalan pasenetan No.1
+-8.46826	115.16373	25	Hotel	Grya Agung Kelaci	Jalan Tunjuk Marga No.28
+-8.46839	115.13707	7	Restaurant	D'Greens	Jl. Batukaru No.112
+-8.46845	115.18015	5	Cafe	Golden Valley Waterfall Side ECO CAFE	Jl.Kayu Putih - Munduk
+-8.46849	115.18016	1	Hospital	Klinik Sada Jiwa Bali	Banjar Pasekan, Sembung, Mengwi
+-8.46849	115.18016	33	Other places	Sada Jiwa Senior Living	Desa Sembung
+-8.46861	115.15800	19	Church	Griya Ole Marga	Tabanan
+-8.46861	115.16051	8	Shop	Circa	Jl. Wisnu Marga
+-8.46871	115.16618	7	School	SMP Negeri 1 Marga	Jalan Wisnu-Marga
+-8.46874	115.15999	39	Other places	Elde Creative	Jalan Wisnu Marga Dauh Puri
+-8.46881	115.15807	38	Other places	kedaitangkil	Kedai Tangkil
+-8.46894	115.15791	28	Other places	Warung Ombay	Kec. Marga No.45
+-8.46910	115.13701	5	Restaurant	Warung BOS K	Jl. Batukaru No.115
+-8.46927	115.18401	11	Church	Pura Dalem Paruman	Badung
+-8.46953	115.17110	27	Other places	Polsek Marga	Jln. Marga
+-8.46956	115.18510	7	Shop	Cahaya Permata	ADMIN : O&2I5OOO3I9, Jl. Raya Denpasar
+-8.46963	115.16733	14	Place of worship	Pura Puser Tasik Marga	Desa
+-8.46969	115.15865	3	Place of worship	Griya Gede Ole Watulumbang	Jl. Ciung Wanara No.28
+-8.46974	115.18268	46	Car and motorbike	Rai motor	Br. Dajan Peken
+-8.46981	115.16718	61	Beauty and barber	Mona Salon	Jl. Wisnu Marga
+-8.46985	115.16728	10	Shop	Koprok Store	Jl. Wisnu Marga
+-8.46986	115.17533	18	Hotel	Banjar Lebah Marga Tabanan	Banjar Lebah Marga
+-8.46990	115.18483	15	Government office	Kantor Desa Sembung	Jalan Raya Denpasar 219
+-8.46993	115.18486	63	Other places	Banjar Pasekan	Banjar Ambengan Jl. Pasekan
+-8.46994	115.16756	57	Other places	Puri Oka Marga	Jl. Wisnu Marga No.02
+-8.46994	115.16841	41	Other places	Peken Marga, medagang laris manis	Tabanan
+-8.47000	115.16897	15	Hotel	Br. Tembau - Marga	Tabanan
+-8.47010	115.16778	15	Place of worship	Pura Baleagung Desa Marga	Desa Marga Kec. Marga
+-8.47019	115.16415	61	Other places	Binar Decor Bali	Jl. Pesenetan
+-8.47019	115.18480	20	Car and motorbike	Yamaha Agung Motor Sembung	Mengwi, Jl. Raya Denpasar
+-8.47021	115.17155	23	Place of worship	Pura Luhur Pucak Gedong	Tabanan
+-8.47032	115.13718	13	Sport	Abhima Gym	Jl. Batukaru No.115
+-8.47035	115.16879	30	Restaurant	Jaya Fried Chicken	Jl. Wisnu Marga
+-8.47035	115.16895	7	Shop	Lavani Bali	Jl. Wisnu Marga
+-8.47038	115.16918	6	Shop	Man Vape Shop	JL. Wisnu Marga-apuan, Br. Tembau Marga, Tabanan Bali
+-8.47042	115.13727	34	Car and motorbike	Maitra Car Wash	Jl. Batukaru
+-8.47043	115.16936	37	Other places	Gria Urat Mara Marga Tababan	Banjar Tembau Marga Tabanan
+-8.47047	115.18447	7	Restaurant	Bakso milineal	Jl. Raya Denpasar
+-8.47065	115.15279	23	Place of worship	Pura Penglurah Desa Tunjuk	Jalan
+-8.47074	115.15244	16	Church	Griya Kemenuh Baleran Tunjuk	Jl. Tunjuk
+-8.47074	115.16893	23	Church	Pamerajan Ageng Pande Beratan Dadia Marga	Br. Dinas Tembau, Kec. Marga
+-8.47077	115.10616	41	Other places	Pangkung Kebon	Rejasa
+-8.47083	115.13699	2	Restaurant	Nami Rasa Restaurant	Jl. Batukaru
+-8.47084	115.18346	37	School	SD No. 1 Sembung	Badung
+-8.47092	115.17558	65	Other places	Pertigaan Setra Gang Setan	Jl. Kekeran Manikgunung
+-8.47097	115.18423	29	Shop	Kios Burung Dhana Bird	Pasar Sembung Lama, Arah Wisata Sangeh.Br.Dajan Peken, Desa
+-8.47102	115.18368	47	Restaurant	Aksara Bali Group	Jl. Arjuna No.38
+-8.47105	115.15848	21	Shop	Mahataksu Leather Craft	Jl. Ciung Wanara
+-8.47106	115.13497	50	Other places	Espa Hot Springs Resort	Batukaru
+-8.47106	115.16990	3	Restaurant	Pasar Tradisional Marga	Jl. Wisnu Marga No.11
+-8.47111	115.16836	17	Cafe	Cafe Tibah	Jl. Wisnu Marga
+-8.47115	115.16756	34	Church	Geriya Keramas Kusuma	Jl. Raya Marga-Apuan No.5
+-8.47128	115.12004	14	Shop	Neraro Workshop	Jl. Nakula. Br. Ngis Kelod, Jegu Penebel
+-8.47132	115.12003	19	Restaurant	Paon Omank	Jl Nakula Gg Jepun 48, Ngis
+-8.47134	115.12034	44	Shop	Aditya UD	Br Penebel Klod
+-8.47134	115.18926	42	Other places	Mabes Fod Korlap Utara	BR. PEMPATAN SEMBUNG MENGWI
+-8.47148	115.15242	14	Shop	Toko Ayu Dewata	tunjuk tengah, tunjuk, tabanan
+-8.47149	115.10237	44	Other places	Tukad Mawa	Rejasa
+-8.47149	115.15230	43	Other places	UD Rio Setiawan	Tabanan
+-8.47151	115.13694	4	Shop	CV Guna Amerta	Jl. Batukaru No.115
+-8.47155	115.18341	58	Other places	Griya Made Manuaba Sembung	JL.Arjuna,Banjar Dajan Peken Sembung
+-8.47159	115.18327	14	Shop	Pasar Sembung Mengwi	Badung
+-8.47166	115.13693	9	Restaurant	Warung Nasi Nanang Mang	Jl. Batukaru No.115
+-8.47169	115.15209	41	Other places	Oemah Jait Restu	Banjar Tunjuk Tengah
+-8.47181	115.19199	29	Park	Tanah Wuk, Wisata Lembah Sangeh	
+-8.47182	115.16708	41	Restaurant	Yoga Wirayadnya	Unnamed Road
+-8.47184	115.15239	4	Shop	UD. Bahagia	Jl. Tunjuk
+-8.47196	115.11982	3	Hotel	Bali Homestay Program	Br. Ngis Kelod - Desa Jegu
+-8.47199	115.10502	34	Place of worship	Griya Gede Mas Pacut	Jl. Pacut
+-8.47205	115.15919	17	Hotel	Br Ole Marga	Tabanan
+-8.47205	115.16716	18	Hotel	Banjar Lebah Marga	Banjar Lebah Marga
+-8.47218	115.18306	41	Other places	Griya Gede Sembung	Jl. Yudistira, sembung. Mengwi
+-8.47219	115.18362	-13	Alfamart	Alfamart	Jalan Raya Denpasar
+-8.47219	115.18367	41	Travel	Br. Dajan Peken Sembung Mengwi, Jl. Raya Denpasar - Singaraja	Badung
+-8.47221	115.15864	32	Other places	Margarana National Monument	Kelaci, Marga Dauh Puri, Marga, Marga Dauh Puri, Marga, Kabu
+-8.47227	115.17091	29	Sport	Puslat Latihan Bakti Negara Marga	Jl. Wisnu Marga No.31
+-8.47232	115.13676	25	Cafe	Fly Cafe and Resto	Jalan Raya Peneben Tabanan 4
+-8.47249	115.16997	34	Restaurant	Warung Mek Dony	Jl. Wisnu Marga
+-8.47250	115.16985	5	Pharmacy	Apotek Dewata Bali Farma	Jl. Wisnu Marga
+-8.47251	115.18283	38	Other places	Jero Gede Sembung	Jl. Yudhistira ,banjar pasekan, Sembung
+-8.47254	115.18871	5	Shop	Pratama Cell	Br. Pempatan, Sembung
+-8.47257	115.15855	47	Hotel	Dek Udy Home	Jl. Ciung Wanara No.67
+-8.47271	115.16988	-6	Alfamart	Alfamart	Jl. Wisnu Marga
+-8.47284	115.15201	43	Other places	Paonmenmaha	Jl. Tunjuk
+-8.47284	115.18487	8	Restaurant	Warung Be Genyol Paon Niang	Jl. Abimanyu
+-8.47286	115.18312	54	Other places	Club Ananta Kara	Badung
+-8.47287	115.15224	4	Restaurant	Warung JK	Jl. Tunjuk
+-8.47288	115.15228	31	Shop	Toko Maha Gayatri	Jl. Tunjuk
+-8.47290	115.18310	49	Beauty and barber	Dina Salon	Jl. Raya Denpasar No.Desa
+-8.47291	115.19371	26	Place of worship	Pura Dalem Surya	Desa Sembung
+-8.47306	115.14526	42	Other places	Tukad Munti	Tabanan
+-8.47307	115.18317	51	Other places	Pondok Rudraksha Mas	Badung
+-8.47308	115.18317	28	Restaurant	Pianna Creative Park	Banjar Pasekan, Desa Sembung, Kecamatan Mengwi
+-8.47315	115.15220	12	Place of worship	Pura Pamerajan Pasimpangan Grya Sakti Manuaba	Jl. Tunjuk
+-8.47318	115.16990	12	Bank	Bank BPD Bali	Jl. Wisnu Marga
+-8.47322	115.18304	8	Shop	Putra Cell	Jl. Raya Denpasar
+-8.47324	115.18312	38	Pharmacy	Apotek Adikara	Jl. Raya Denpasar No.219
+-8.47340	115.18291	47	Restaurant	Kelepon Beringkit	Jalan Denpasar - Tabanan
+-8.47361	115.13677	10	Shop	Ery Motor	Jl. Batukaru No.72
+-8.47367	115.13665	32	Shop	Dsanie Cell	Br.sandan Tegeh, Jl. Batukaru
+-8.47370	115.10560	37	Other places	Bendungan Meliling	Tabanan
+-8.47370	115.17004	7	Shop	Pegadaian UPC Marga	Jl. Wisnu, Br. Basa, Marga
+-8.47372	115.13678	3	Shop	Purnama Elektronik	Jl. Batukaru
+-8.47383	115.16997	58	Beauty and barber	One Barbers	Jalan Raya Wisnu
+-8.47390	115.16912	65	Other places	Made Peri Montor	Jl. Wisnu Marga No.39
+-8.47419	115.16531	26	Place of worship	Pura Pucak Penataran	Marga Tabanan
+-8.47453	115.15221	56	Other places	Wijaya Dupa Wangi	Br
+-8.47454	115.17029	50	Other places	PT. Urban Asia Industri	Banjar Pekilen
+-8.47462	115.15068	24	Place of worship	Taman Beji Toya Tabah	Jl. Tunjuk
+-8.47464	115.18286	24	Hotel	Strawberry Hills Hotel, Bedugul	Badung
+-8.47467	115.15223	51	Other places	Andi Jaya Konstruksi	Tabanan
+-8.47467	115.17027	12	Government office	Desa Adat Belayu	Desa Adat Belayu
+-8.47472	115.18297	21	Bank	Bank BPD Bali Capem Sembung	Jl. Raya Denpasar
+-8.47492	115.16337	45	Shop	Larissa Mahaputri Wedding	
+-8.47494	115.16334	45	Other places	Bengkel mobil balon motor	Ds. Tegal jadi,Br.Tegal jadi, kec. Marga
+-8.47496	115.18404	34	School	SD Negeri 4 Sembung	Jl. Nakula II
+-8.47518	115.18893	25	School	SDN 2 Sembung	Jl. Pandu II No.27
+-8.47528	115.17025	8	Bank	Koperasi Marga Jati Utama	Jl. Wisnu Marga No.39
+-8.47538	115.17023	52	Other places	Kantor Pos Marga	Jl. Wisnu Marga
+-8.47543	115.13660	5	Shop	Laksmi Narayana Online	Jl. Batukaru
+-8.47545	115.14266	10	Shop	Banu Farm Orchid	Jl. Sekartaji
+-8.47552	115.17126	27	Place of worship	Pura Dalem Dampal Marga	Tabanan
+-8.47553	115.15173	61	Other places	Sanggar Seni Kembang Bali	Tunjuk kelod, Desa Tunjuk
+-8.47556	115.15105	42	Other places	UD Rio Setiawan	Tabanan
+-8.47566	115.19051	37	Bank	LPD Desa Adat Sembung Sobangan	Jl. Pandu II
+-8.47569	115.18909	36	Sport	Lapangan Voly Bvc Sembung	Jl. Pandu No.I
+-8.47577	115.18252	6	Restaurant	Warung Radhia	Jl. Raya Denpasar
+-8.47578	115.15179	21	Place of worship	Pura Puseh	Jalan Tunjuk Tengah, Desa Pakraman Tnjuk
+-8.47594	115.10794	29	Restaurant	Warung Fajar	Jl. Raya Timpag
+-8.47595	115.19558	14	Shop	UD. Tri Jaya	Gg. Sembung
+-8.47598	115.13349	55	Other places	Kandang Goes Becak	Tabanan
+-8.47614	115.19054	61	Other places	Pot dari Buah Kelapa Utuh	Br. Dangin Bingin, Jl. Pandu II
+-8.47637	115.13332	52	Other places	Geria Taman Intaran	Unnamed Road
+-8.47642	115.15175	11	Shop	Toko Diva Tunjuk	Jl. Tunjuk
+-8.47642	115.15175	3	Shop	Diva Cell & Fotocopy Desa Tunjuk	Br.Tunjuk Kelod Desa Tunjuk Kec.Tabanan
+-8.47661	115.13589	26	Cafe	Kopi Cangkir Bali	JL. Batukaru. 8, Banjar Sandan Dangin Yeh
+-8.47661	115.16856	20	Restaurant	JOF - Jatiluwih Organic Farm	Jl. Batu Luwih Kawan, Jatiluwih, Penebel, Kabupaten Tabanan
+-8.47661	115.16856	23	Restaurant	DS Corner	jalan tendean gang cempaka kediri tabanan
+-8.47661	115.16856	35	Other places	Mapindo Tabanan	Perumnas sanggulan indah,kediri, Tabanan, Indonesia
+-8.47661	115.16856	44	Other places	WARUNG_SMART_BUMDes	Tabanan
+-8.47661	115.16856	45	Other places	Smile Pet Spa	Jln.Astasura, Peguyangan Kaja, Denpasar Utara
+-8.47661	115.16856	50	Other places	Jatiluwih Bee Honey Farm	jatiluwih kesambahan kaja
+-8.47661	115.16856	51	Other places	BTCom	Tabanan
+-8.47667	115.13599	39	Travel	Bali Différent	Jalan Batukaru, Gang Beji. Banjar Sandan Dangin Yeh. Desa Se
+-8.47672	115.15174	41	Bank	LPD Desa Pekraman Tunjuk	Tabanan
+-8.47679	115.15150	64	Other places	Bale Adat Desa Adat Tunjuk	Jl. Tunjuk
+-8.47682	115.14420	42	Other places	Kenzie Bee Farm	Br, Jl. Sekartaji Desa
+-8.47685	115.15179	16	Place of worship	Pura Desa Adat Tunjuk	Jl. Tunjuk
+-8.47693	115.13611	4	Minimarket	@warung umi artha flora	Buruan, Penebel, Kabupaten Tabanan, Bali
+-8.47694	115.12753	53	Travel	Haris Bali Tour	Tabanan
+-8.47699	115.13337	22	Church	Griya Mas Intaran	Jl. Batukaru br.sandan dauh yeh
+-8.47715	115.17053	8	Shop	Toko Listrik Citra Cahaya Teknik	Jl. Wisnu Marga No.39
+-8.47716	115.17443	35	Place of worship	Pura Ibu Sakti Bianglalah	Br. Selanbawak Kelod
+-8.47721	115.17054	5	Shop	Aura Optikal	Jl. Wisnu Marga
+-8.47722	115.15151	14	Place of worship	Sanggah Gede Kebayan Delod Bale Agung	Tabanan
+-8.47722	115.17059	9	Shop	Griya Plastik	Jl. Wisnu Marga
+-8.47730	115.13631	-19	Alfamart	Alfamart Sesandan	BR. DINAS SANDAN DANGIN YEH WANASARI TABANAN TABANAN
+-8.47752	115.17042	9	Shop	kinan.florist	Tabanan
+-8.47766	115.14917	33	Other places	Taman Sari Buwana	Banjar Beng UtaraTunjuk
+-8.47767	115.15150	26	Cafe	Warung Bakso Men Taris	Tabanan
+-8.47770	115.18468	13	Pharmacy	Mitha Farma	Jalan Nakula 2 4
+-8.47773	115.13593	27	Restaurant	Warung Lemo	Sandan Wanasari
+-8.47781	115.17038	7	Sport	Antara gym	Jl. Wisnu Marga
+-8.47789	115.13609	9	Restaurant	The Lemo Restaurant	Jl. Batukaru
+-8.47803	115.13622	25	Church	Griya Jumpung Sesandan	Tabanan
+-8.47804	115.13684	44	Other places	Manemeka Djamoe	Jalan Raya Batukaru
+-8.47817	115.14892	7	School	SD Negeri 3 Tunjuk	Jl. Beng Tunjuk
+-8.47821	115.19004	35	Other places	Yayasan Wahyu Lestari Buana	Jl. Pandu II, Br. Anyar, Desa Sembung, Mengwi, Badung, Bali
+-8.47824	115.18287	41	Other places	Kakkasub	Jalan Raya Bedugul-Sembung
+-8.47847	115.17052	38	Other places	Daya Motor Marga	Jl.Raya Wisnu, MARGA,TABANAN
+-8.47853	115.17043	2	Car and motorbike	Agung Motor	Jalan Wisnu Marga Marga
+-8.47863	115.17033	42	Other places	Ahm Honda Marga. Jln Wisnu Blayu	Tabanan
+-8.47887	115.15032	33	Place of worship	Pura Dalem Tunjuk	Tabanan
+-8.47888	115.18276	56	Other places	Balai Banjar Belang Sembung	Jalan Raya Bedugul-Sembung
+-8.47889	115.18272	17	Place of worship	Pura dalem gede Sembung	Jln denpasar - singaraja
+-8.47890	115.13605	30	Other places	warung Abdi Mesari	Jl. Batukaru
+-8.47897	115.13597	19	Restaurant	Warung Jepun	Jl. Batukaru No.82
+-8.47911	115.13341	14	Restaurant	Warung K-Nol	Jl Batukaru
+-8.47941	115.17390	25	Place of worship	Pura Pidengan	Jl. Kekeran Manikgunung
+-8.47943	115.13593	7	Restaurant	Warung Makan Dhayu 2 (Ulam Carik)	Jl. Batukaru
+-8.47953	115.13481	6	Park	Bali Butterfly Park Tabanan	Jl. Batukaru No.76
+-8.47962	115.13473	35	Other places	Bali Butterfly Park Taman Kupu	Jalan Batukaru, Sandan Wanasari, Tabanan, Indonesia
+-8.47966	115.15154	50	Beauty and barber	Rama Salon	Jl. Tunjuk
+-8.47987	115.17046	52	Other places	Kenzie CELL	Jl. Wisnu Br. Basa Marga Tabanan ( sebelah utara bank BRI ma
+-8.47988	115.14274	21	Place of worship	Pura Luhur Sekartaji	Tabanan
+-8.48023	115.13156	45	Other places	Bali Butterfly Park	Jalan Batukaru Sesandan Buruan Penebel
+-8.48026	115.17448	10	Restaurant	Toko Krisna Sejahtera	Jl. Kekeran Manikgunung
+-8.48032	115.17037	7	Shop	Toko Gopi Busana Bali	Jl. Wisnu Marga
+-8.48042	115.11005	26	School	SD Negeri 1 Kesiut	Tabanan
+-8.48043	115.10896	18	Place of worship	Griya Gede Mundeh	Jl. Kesiut, Kesiut
+-8.48056	115.19322	54	Other places	Pondok Rudraksha Mas	Subak Mungkagan, br.dangin Bingin
+-8.48059	115.17028	15	Hospital	Pusk Marga 1	Tabanan
+-8.48063	115.17035	55	Other places	UPTD Puskesmas Marga I	Jl. Wisnu Marga
+-8.48069	115.18294	52	Other places	SPO 1437 Baleran - Mengwi	Jalan Raya Denpasar-Singaraja, Sebelah Utara Wiro's
+-8.48070	115.17048	13	Bank	BRI Bank Marga Unit	Jl. Wisnu Marga
+-8.48075	115.18301	21	Restaurant	IKAN BAKAR Jimbaran di Mengwi	Desa Denkayu Jln. Raya Denpasar-Singaraja
+-8.48088	115.17023	12	Government office	Kantor Camat Marga	Jl. Wisnu Marga
+-8.48123	115.10933	39	Park	Sepeda Liar Mini Bike Park	Unnamed Road
+-8.48154	115.11476	37	Place of worship	Pura Ulon Kesiut	Tabanan
+-8.48160	115.15119	17	Sport	Markas Besar Jagiran	Tabanan
+-8.48162	115.13570	-18	Gas station	Maha Pertamini Bali	Jl. Raya Wanasari No.85
+-8.48172	115.13543	17	Government office	Kantor Desa Wanasari	Jl. Raya Wanasari No.74
+-8.48174	115.17047	58	Other places	PLN MARGA	Jl. Wisnu Marga
+-8.48177	115.15116	30	Car and motorbike	Bahagia Family Car Wash	Gg. Asem
+-8.48183	115.14811	36	Other places	Wincup Bali	Jl. Beng Tunjuk
+-8.48194	115.17043	54	Beauty and barber	Mulia Dewi Salon	Jl. Wisnu Marga
+-8.48203	115.13671	58	Other places	Banten Hindu Bali - Dhama Ayu	Jl. Batukaru
+-8.48240	115.17029	6	Pharmacy	Apotek Kasih Farma	Jl. Wisnu Marga
+-8.48252	115.17039	5	Minimarket	Widi Cell	Jl. Wisnu Marga
+-8.48294	115.14772	37	Place of worship	Merajan Agung Ki Bendesa Beng	Jl. Beng Tunjuk
+-8.48311	115.13557	35	Shop	Toko Sinar Mas	Jl. Batukaru
+-8.48400	115.13485	16	Government office	Desa Peken Belayu	Jalan Wisnu
+-8.48405	115.18812	40	Other places	Kantor Balai Benih Utama	Br Tegalnarungan
+-8.48416	115.15220	31	Place of worship	Pura Prajapati Desa Adat Tunjuk	Jl. Selat Buahan
+-8.48431	115.13537	60	Other places	Banjar Wanasari Baleran	Jl. Raya Wanasari
+-8.48437	115.18823	24	Government office	Bpp mengwi	Unnamed Road
+-8.48453	115.17392	38	Other places	Br. Manikgunung	Tabanan
+-8.48455	115.10834	43	Other places	Paratani Kesiut	Desa Kesiut , Kerambitan Tabanan
+-8.48465	115.13505	28	Cafe	Kekayon Coffee	Jalan Batu Karu 55
+-8.48474	115.14730	3	Restaurant	WBC Cafe	Jl. Beng Tunjuk
+-8.48482	115.18314	6	Bank	BPR Sentral Ekonomi Nusantara	Jalan Raya Mandung 50, Denpasar
+-8.48529	115.13535	21	Place of worship	Pura Desa Wanasari	Jl. Raya Wanasari No.52
+-8.48547	115.18391	7	Restaurant	Warung Makan Sari Sembung	Jl. Raya Denpasar
+-8.48553	115.17072	15	Place of worship	Pura Puncak Penataran	Jl. Wisnu Marga No.22
+-8.48559	115.13582	44	Restaurant	TUMI Desserts	Jalan Gunung Batukaru
+-8.48586	115.10295	23	Hotel	Sambian Eco Lodge	Unnamed Road
+-8.48589	115.10278	19	Hotel	Sirya farm House	kerambitan desa timpag banjar sambian undagi
+-8.48596	115.10291	21	Restaurant	Sambian Undagi Restoran	Jl. Sambian Undagi
+-8.48606	115.10789	24	Place of worship	Pura Prajapati	Unnamed Road, Kerambitan
+-8.48612	115.14742	42	Other places	Chika Walet Mandiri	Br. Beng Selatan
+-8.48618	115.17059	39	Other places	Toko wiwit	Jalan Raya Wisnu 8
+-8.48632	115.13602	37	Place of worship	Pura Puser Geni	Jl. Batukaru
+-8.48641	115.18414	14	Restaurant	Warung Makan Jaya Asih	Jalan Denpasar-Singaraja, Sembung, Kec. Mengwi, Kabupaten Ba
+-8.48665	115.12405	62	Other places	Koperasi Unit Desa Jegu	Jalan Jegu
+-8.48680	115.17039	44	Other places	Kawan Komputer	Jalan Raya Wisnu 2
+-8.48683	115.13744	33	Place of worship	Pura Muntig Wanasari	Jl. Br Tengah
+-8.48689	115.13595	32	Place of worship	Pura Batur Wanasari	Tabanan
+-8.48692	115.13577	47	Other places	Pura Batur Wanasari Tabanan	Jalan Wanasari-Buruan
+-8.48694	115.15548	50	Other places	Yeh Pudeh	Tabanan
+-8.48695	115.10244	31	Place of worship	Pura Puseh Desa Pakeraman Sambian	Dusun Jl. Sambian Undagi
+-8.48697	115.13509	40	Other places	Griya Sangging Wanasari	Gg. Bima No.45
+-8.48699	115.10242	34	Restaurant	Pura Puseh Sambian Undagi	Unnamed Road
+-8.48702	115.17010	29	Government office	Kantor Desa Kuwun	Jalan Raya Wisnu
+-8.48745	115.13414	37	Restaurant	Wanasari Tengah	Gg. Nakula
+-8.48753	115.13514	27	Hotel	Griya Tengah Wanasari	Jl. Raya Wanasari No.46
+-8.48797	115.16974	24	Shop	Blossom Florist Bali	Jalan Raya Wisnu 46
+-8.48798	115.13509	70	Other places	Jero Menesa	Jl. Batukaru No.32
+-8.48807	115.15496	44	Other places	Pangkung Ulun	Tabanan
+-8.48815	115.17300	6	School	SD Negeri 1 Selanbawak	Jalan Desa Selanbawak
+-8.48851	115.17612	49	Other places	UD. Alam Cangi Asri	Jl. Kekeran Manikgunung
+-8.48852	115.18484	15	Restaurant	Warung Babi Guling Belayu	Jalan Raya Sembung - Mengwi
+-8.48856	115.17841	18	Bank	LPD Kekeran	Banjar Dinas Kekeran No.Desa
+-8.48863	115.17460	9	Minimarket	Toko Nisa Cell	8f8db592394d608
+-8.48868	115.17312	38	Other places	Br. Manikgunung	Tabanan
+-8.48873	115.16061	66	Other places	Bali Trust Ride	banjar dinas kuwum ancak bija, marga, tabanan, bali, indones
+-8.48877	115.16938	33	Shop	Gudang Konveksi	Tabanan
+-8.48879	115.17800	18	Hotel	Br. Kekeran, Selanbawak, Marga-Tabanan	Tabanan
+-8.48889	115.13493	60	Other places	Griya Buruan Wanasari Tabanan	Jl. Batukaru No.20
+-8.48889	115.16749	39	Other places	Pangkung Kebeng	Tabanan
+-8.48898	115.18188	39	Cafe	Luwak Coffee Tegal Amerta	Jalan Raya Bedugul, Pancasari, Sukasada
+-8.48904	115.18146	55	Other places	VK wedding	banjar kekeran desa selanbawak
+-8.48918	115.17861	31	Place of worship	Pura Prancak	Br. Kekeran
+-8.48919	115.17815	13	Government office	Kantor Prebekel Desa Selanbawak	Br.kekeran,desa Selanbawak,kecamatan Marga,kabupaten Tabanan
+-8.48930	115.18301	16	Church	Pura Dalem Anyar Natar Sari	Badung
+-8.48931	115.18218	35	Other places	PT. Urban Asia Industri	Jl. Selanbawak. 3 Lingkungan Br. Dinas Pekilen Ds
+-8.48935	115.15068	9	School	PKBM Windu Segara	Banjar Buahan Utara
+-8.48961	115.16421	7	Shop	UD. Tommy Busana	Jl. Kuwum III
+-8.48976	115.18455	29	Restaurant	Warung Lalapan Oma	Jl. Denpasar-Singaraja
+-8.48983	115.18465	52	Other places	secret garden village bedugul	Jl raya denpasar bedugul
+-8.48997	115.17372	7	Shop	Bija Ukir	Jl. Kekeran Manikgunung No.17
+-8.49000	115.18457	31	Car and motorbike	Bengkel Mobil JANA MOTOR	Jalan Raya Denpasar-Bedugul
+-8.49004	115.18449	5	Restaurant	Ayam Betutu Bu tony	Jl. Raya Denpasar
+-8.49012	115.18443	5	Restaurant	Cakdoell Mengwi	Jl. Denpasar-Singaraja Banjar Binong No.Km. 24
+-8.49035	115.18462	-21	Alfamart	Alfamart	Jl. Dps. Singaraja Lingk. Binong
+-8.49040	115.18307	47	Car and motorbike	Bengkel PT Anggi Motor	Badung
+-8.49061	115.16868	42	Other places	Kuwum Mambal Marga	Desa Kuwum
+-8.49074	115.10431	52	Travel	Imade Bali	Banjar Sarasidi, Desa Sembung Gede. Kecamatan Kerambitan. Ta
+-8.49075	115.10397	44	Other places	Waroeng Metta	Jl. Sarasidi
+-8.49094	115.16889	29	Car and motorbike	Yan Big Motor	Jl. Wisnu Marga
+-8.49096	115.10429	68	Travel	Karuna Bali Tour Driver	Jl. Sarasidi
+-8.49125	115.18543	3	Shop	PT. Indomarco Prismatama Cabang Bali	Jalan Mengwi 2
+-8.49145	115.16904	30	Shop	toko wiwit	Tabanan
+-8.49146	115.18567	32	Other places	Kantor Cabang Bali	Jl. Denpasar-Singaraja No.29
+-8.49156	115.10329	3	Hotel	Banjar Sarasidi	Banjar Sarasidi, Desa Sembung Gede, Kerambitan
+-8.49162	115.18574	22	Indomaret	Indomarco Prismatama PT	Jalan Raya Mengwi - Singaraja 17
+-8.49164	115.18472	2	Indomaret	Indomaret Wherdi Buana	Jl. Raya Denpasar
+-8.49176	115.16800	27	Other places	Bucu Sari	Jl. Wisnu Marga Gg. Kamboja No.:4
+-8.49178	115.10328	27	Place of worship	Merajan Agung Kebayan Sarasidi	Jl. Sarasidi
+-8.49182	115.17213	29	Place of worship	Pura Khayangan Dalem Kekeran Manikgunung	Marga Tabanan
+-8.49185	115.16920	29	Place of worship	Pura Puseh Desa Adat Kuwum	Jl. Wisnu Marga
+-8.49197	115.14862	6	Shop	Chenung Tattoo	Jalan Kaler
+-8.49214	115.18472	32	Restaurant	Warung Surabaya Muslim	Jl. Denpasar-Singaraja No.29
+-8.49217	115.12337	18	Shop	Bibit Tanaman Buah Tabanan	Riang Gede
+-8.49227	115.15015	32	Place of worship	Pura Luhur Hyang Api	Jl. Buahan
+-8.49227	115.19912	60	Other places	Griya Kawan Banjar Ambengan	Unnamed Road
+-8.49234	115.18539	26	Other places	PT. Bali Beton Mandiri	Jl. Denpasar-Singaraja Br. Binong Desa
+-8.49236	115.15454	20	Shop	Pondok Nuansa Marga	Tabanan
+-8.49236	115.18474	25	Restaurant	Warung Makan Mesari	Jl. Raya Denpasar
+-8.49249	115.18291	65	Other places	Isyana pig farm	Badung
+-8.49275	115.10281	67	Beauty and barber	Tiara Beauty Lash	Br, Jl. Sarasidi
+-8.49276	115.17929	9	Sport	Bali Yoga Teacher Training center	Bali Yoga Teacher Training center
+-8.49277	115.16942	35	Place of worship	Pura Dalem Wisesa	Jl. Wisnu Marga
+-8.49281	115.19434	35	Shop	Lapak Nyelang Margi	Unnamed Road
+-8.49303	115.16829	23	Place of worship	Pura Dalem Rangkan Kuwum	dusun kuwum
+-8.49314	115.18274	43	Other places	Ternak Muda Mandiri	Br. Pekilen, Selanbawak, Marga
+-8.49316	115.16322	22	Restaurant	Mentiks Bali	Jln wisnu marga, kuwum v
+-8.49327	115.16943	19	Government office	setre kuwum	Jl. Wisnu Marga No.22
+-8.49332	115.18441	45	Hotel	Pod Bali Chocolate Factory	Badung
+-8.49333	115.16949	13	Government office	Desa Peken Belayu	Jalan Wisnu
+-8.49333	115.16949	26	Minimarket	Toko Made	Jalan Wisnu Marga Tabanan Bali
+-8.49336	115.18455	18	Restaurant	Pod Chocolate Junglegold Factory	Jl. Denpasar-Singaraja No.29
+-8.49341	115.10229	14	Place of worship	Pura Tri Kahyangan Desa Adat Sarasidi	Br. Sarasidi
+-8.49343	115.18461	0	Cafe	Pod Chocolate	Desa Werdhi Buana, Br. Binong, Mengwi, Badung
+-8.49345	115.14997	33	Hotel	Dajan Bingin Buahan Tabanan	Jl. Buahan No.18
+-8.49354	115.10262	6	Church	Griya Mas Timbul Br. Sarasidi	Br. Sarasidi, Desa Sembung Gede, Kec. Kerambitan
+-8.49361	115.18457	14	Restaurant	Pod Origin NOW LOCATED AT MENGWI, BALI	Jalan Denpasar-Singaraja 29, Werdi Bhuwana, Mengwi, Badung R
+-8.49369	115.13418	38	Restaurant	Warung Ba Bi Ku	Jalan Batukaru-Wanasari
+-8.49378	115.16992	14	Restaurant	Nini Jero Resto	Jalan Wisnu Marga, Kuwum
+-8.49383	115.18272	57	Other places	Diva Computer	Br. Dinas Pekilen Desa Selanbawak Marga
+-8.49389	115.11721	41	Other places	Pangkung Riangkubu	
+-8.49392	115.18602	14	Restaurant	Tk Ganesa	Wanasari
+-8.49403	115.18123	26	Hotel	Buyan resort, Bedugul, Bali	Jalan Raya Denpasar - Singaraja
+-8.49409	115.10251	4	Hotel	Pondok Sarasidi	Br. Sarasidi, Desa Sembung Gede, Kec. Kerambitan, Kab. Taban
+-8.49421	115.14971	14	Government office	Kantor Perbekel Desa Buahan	Jl. Buahan
+-8.49423	115.15428	43	Other places	Br. Pengembungan, Tegaljadi, Marga, Tabanan	Tabanan
+-8.49423	115.15428	43	Other places	Mekel Pengembungan	Banjar Pengembungan
+-8.49436	115.14965	25	Minimarket	Bumdes Amerta Sari	Jl. Buahan
+-8.49451	115.17000	6	School	SD Negeri 1 Kuwum Marga	Jl. Wisnu Marga No.67
+-8.49453	115.14966	36	Church	Pura Luhur Puseh	Tabanan
+-8.49458	115.16237	48	Other places	Kuwum Graha Asri 1	ancak
+-8.49464	115.18479	13	Shop	JATI Karya2	Br.binong
+-8.49469	115.17775	31	Place of worship	Pura Sakti Kekeran	Desa Selanbawak
+-8.49481	115.19476	53	Other places	Klinik Hewan UPT PPK	Sobangan
+-8.49501	115.16993	38	Clinic	Pagar Bali Hipnoterapi - Master Yan Pager Suardana	Jalan Wisnu No. 49 Br. Kuwum Tegallinggah Desa Kuwum
+-8.49501	115.18629	36	Other places	Mirah地产投资开发集团	Jalan Raya Anyar 24
+-8.49509	115.14928	22	Place of worship	Merajan Kawitan Putra Upon Upon	Gg. Asem
+-8.49514	115.14959	31	Other places	Desa Adat Buahan	Desa Buahan, Kecamatan Tabanan
+-8.49520	115.19965	1	School	SD No 1 Ayunan	Jl. Rajawali No.189
+-8.49541	115.14793	4	Place of worship	Pura Luhur Batur Pucangan Buahan	Jl. Batur Pucangan
+-8.49549	115.15065	5	Shop	WSM Art	Jl. Kelod Kangin
+-8.49588	115.14944	34	Hotel	Puri Pucangan Buahan	Tabanan
+-8.49589	115.13852	50	Other places	Yeh Gugungan	Wanasari
+-8.49598	115.14903	29	Place of worship	Merajan Ageng Ki Tegehan Buahan	Jl. Buahan
+-8.49619	115.19572	25	Place of worship	Pura Luhur Dalem Puri Puser Jagat	Badung
+-8.49630	115.17300	41	Other places	Tukad Cangi	Tabanan
+-8.49648	115.13519	58	Other places	Bali Video Editor	Jl. Batukaru, Griya Tengah, Wanasari, Belodan
+-8.49658	115.10116	59	Car and motorbike	Bengkel Mobil Gulf	BANJAR SARASIDI
+-8.49685	115.17033	42	Other places	Bpm Wikantari	Jalan Raya Wisnu 45
+-8.49704	115.18249	31	Hotel	Pekilen Sawah Sight	Badung
+-8.49705	115.14815	13	Cafe	Kopi Cipir Bali	Jl. Buahan
+-8.49715	115.15137	32	Place of worship	Pura Luhur Dukuh Sakti	Tabanan
+-8.49725	115.19606	37	Place of worship	Pura Puseh Gunung Agung Sanggulan	Jl. Cok Agung Tresna
+-8.49731	115.16761	6	School	SMA Negeri 1 Marga	Jl. Catu Suci
+-8.49731	115.19460	28	Other places	Distributor Ms Glow Center	Br. Tengah, Desa Sobangan, Mengwi, Badung
+-8.49750	115.16695	69	Other places	Catu Glamping	Jalan Bukit Catu
+-8.49759	115.19379	73	Other places	Anita Photobooth bali	sobangan ,mengwi
+-8.49768	115.19231	48	Beauty and barber	Sari's Salon	jl surapati ,br tegalnarungan, ds sobangan
+-8.49773	115.14863	7	Shop	Putra Home Garden	Br. Buahan Tengah
+-8.49781	115.13934	12	Place of worship	Pura Dalem Abianlalang	Wanasari
+-8.49795	115.14966	51	Other places	Buahan channel	Buahan channel
+-8.49803	115.13880	61	Other places	Banjar Abianlalang	Jl. Abianlalang
+-8.49808	115.16999	18	Restaurant	AngkringanPatjaring	jalan raya wisnu
+-8.49809	115.16984	31	Beauty and barber	Angge Ayuning Salon	Jl. Wisnu Marga
+-8.49812	115.16967	21	Sport	Margarana Futsal	Tabanan
+-8.49840	115.18448	57	Other places	Blue Ice	Badung
+-8.49843	115.15355	40	Other places	Br Pagutan Ds Tegaljadi Marga Tabanan	Tabanan
+-8.49847	115.19366	15	Bank	LPD Adat Sobangan	Desa Adat Sobangan
+-8.49855	115.19296	29	Other places	Puskesmas Sobangan	Jalan Proklamasi
+-8.49860	115.16992	5	Sport	MyFit Studio and Fitness Centre	Jl. Wisnu Marga No.114
+-8.49873	115.19292	14	Government office	Kantor Desa Sobangan	Desa Adat Sobangan
+-8.49880	115.14092	22	Hotel	Kubu Permata Celagi	Jl. Celagi No.1
+-8.49918	115.18387	50	Other places	Coca-Cola Amatil Indonesia Mengwi Plant	Jl. Raya Mengwi
+-8.49921	115.18308	25	Shop	Larissa Mini Market	Jalan Wisnu marga
+-8.49932	115.13584	8	Hotel	Penginapan Dekill	Jl. Batukaru No.100X
+-8.49951	115.15339	44	Other places	SDN 1 Tegaljadi	Desa Tegaljadi Kecamatan Marga
+-8.49962	115.18423	2	Health	Klinik Pratama Tunas Harapan	Jl. Raya Denpasar-Bedugul Mengwi
+-8.49984	115.15337	18	Hotel	Banjar Dinas Tegaljadi	Banjar Dinas Tegaljadi, Desa Tegal Jadi, Kecamatan Marga
+-8.49995	115.13975	11	Restaurant	Warung andini	Jalan Raya Celagi 84
+-8.50000	115.18300	10	Hotel	Home-bience Hostel	Jalan Pura Batu Pageh, Ungasan
+-8.50000	115.18300	11	Shop	Gynan Busana	Jl. Alas Arum Depan Bale Br. Negara Kaja, Sading, Mengwi
+-8.50000	115.18300	13	Pharmacy	Mitha Farma	Jalan Nakula 25
+-8.50000	115.18300	14	Hotel	Muaya Villas	Jalan Jempiring 2
+-8.50000	115.18300	14	Sport	Bali Apollo Dive & watersport	Nikko, Jalan Pratama 68X
+-8.50000	115.18300	18	Restaurant	RAJA BOGA	Jalan Raya Banjar Aseman Abiansemal Badung
+-8.50000	115.18300	42	Other places	MM Auto Mobil	Jalan Raya Denpasar - Gilimanuk 9
+-8.50000	115.18300	48	Other places	Mekar Mesari Agro	Jalan Dalang Gang 1 3
+-8.50000	115.18300	50	Beauty and barber	Bu Ari Salon	Jalan Raya Perang Lukluk Darmasaba
+-8.50000	115.18300	52	Other places	Rey Anugrah	Banjar Aseman, Desa Abiansemal
+-8.50000	115.18300	52	Other places	SMK Seni Ukir Tangeb	jln.raya tangeb
+-8.50000	115.18300	52	Travel	BaliSuka tour	Jalan Bhineka Jati Jaya XI 27
+-8.50000	115.18300	54	Other places	Merta Property	mutiara kampial nusa dua

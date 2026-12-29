@@ -1,0 +1,737 @@
+-6.70097	108.19263	26	Shop	Frutonary Garden	Sukawana, Kertajati
+-6.70195	108.12897	34	Other places	Antranaya City	Majalengka
+-6.70417	108.11667	37	Other places	Ci Panassaat	Majalengka
+-6.70486	108.16541	42	Shop	Saung Bagus Rangin Syadziliyah	
+-6.70663	108.17843	36	School	TK Bhudi Dharma	Jalan
+-6.70795	108.17718	50	Other places	Sukawana Villa's	Jl. Kertawinangun Kertajati
+-6.70796	108.17719	29	Car and motorbike	Autozone Carwash	Jalan Raya Kertawinangun, Kertajati
+-6.70802	108.17696	32	Shop	TB. Tani Jaya	Majalengka
+-6.70973	108.16944	20	Shop	Saluran Cianjing	Majalengka
+-6.70975	108.12638	21	Government office	Kantor Desa Palasari	Desa Palasari
+-6.70983	108.12749	29	School	PKBM Wijayakusumah	Jl. Jaladustan - Ujungjaya
+-6.71036	108.17418	5	School	SDN Kertawinangun II	Unnamed Road
+-6.71044	108.10244	36	Cafe	warung git	Sumedang
+-6.71062	108.13179	60	Other places	Bumi Kuwu Onthel	Mariuk
+-6.71077	108.10036	29	Cafe	Warung Badami	Sumedang
+-6.71082	108.17271	9	Shop	Toko Butik Ananda Kidstore | Toko Pakaian Anak	Jl.Bale Desa Kertajati Blok Selasa 1, Kec.kertajati
+-6.71140	108.10181	48	Beauty and barber	Jagoan Mamah Barbershop	Sumedang
+-6.71140	108.10197	30	Other places	JM_Barber	jl.karamat ujungjaya sumedang
+-6.71144	108.10195	21	Restaurant	SRC Sri Rezeki	jl.kramatjaya No.59, RT.01/RW.05
+-6.71158	108.10655	27	Government office	Taman Pemakaman Umum Embah Dalem Suria Nata	Sumedang
+-6.71161	108.17400	24	Hospital	Puskesmas Pembantu Desa Kertawinangun	Jalan Raya Kertajati
+-6.71163	108.12454	29	School	SDN Ujungjaya 3	Sumedang
+-6.71197	108.10709	30	Other places	SMPN 1 Ujungjaya	Sumedang
+-6.71197	108.10712	50	Other places	RA Mathlaunnajah	Jalan Desa Ujungjaya 29
+-6.71199	108.17394	36	Health	Bunda Evi Silvia	Depan bale, Jan.raya kadipaten Jatitujuh
+-6.71218	108.10367	35	Shop	Karya Mulya Tb	Unnamed Road
+-6.71222	108.17388	16	Shop	Saluran Irigasi Cilutung Barat	Majalengka
+-6.71226	108.10111	15	Cafe	Bopa Ujungjaya Sumedang	Sumedang
+-6.71243	108.10352	10	Shop	Toko Anugrah	Jl. Pasar Desa
+-6.71250	108.12611	36	Other places	Ci Bihbul (vattendrag)	Sumedang
+-6.71250	108.17435	-14	Gas station	Pom Mini Plus	Jl. Blk. Wesel
+-6.71270	108.10408	41	Other places	Pasar Ujungjaya	Sumedang
+-6.71278	108.19055	37	Other places	Bangawanburung	Majalengka
+-6.71302	108.10435	29	Sport	Lapang Bola Ujungjaya	Desa Ujungjaya-Ujungjaya
+-6.71322	108.10429	7	Cafe	Pancong Caesar	Jl. Jaladustan - Ujungjaya
+-6.71328	108.10410	24	Shop	Toko Mae	Jl Bopa No.33, RT.003/RW.009
+-6.71333	108.10439	29	Other places	Gass Croot Steam Speed	Sumedang
+-6.71348	108.10503	22	Restaurant	Ayam Bakar Mayoran	Jl. Jaladustan - Ujungjaya
+-6.71387	108.10407	4	Government office	Kantor Kepala Desa Ujungjaya	Jl.Ujungjaya Kertajati No.42
+-6.71418	108.17130	2	Hotel	Fieris Hotel Kertajati	Majalengka
+-6.71429	108.10597	13	Mosque	Masjid Al-Falaq	Sumedang
+-6.71466	108.10368	15	Bank	Bank BRI Ujung Jaya	RT.01/RW.03
+-6.71477	108.10124	40	Other places	Papa Heind	Jl. Aput No.26 Rt.02 Rw. 10 desa Ujungjaya Kec. Ujungjaya
+-6.71481	108.10267	6	School	SDN Margajaya	Gang H.Abdul Majid
+-6.71482	108.17050	43	Other places	PT. Lintas Marga Sedaya (LMS)	Jalan Kertajati
+-6.71501	108.17194	22	Shop	Saluran Minar	Majalengka
+-6.71550	108.17139	14	School	Smks Pelita Nusantara Kertajati	Jalan Raya Pakubeureum Kertajati
+-6.71630	108.10345	38	Bank	BMT El-Falah	Sumedang
+-6.71632	108.10500	37	Other places	Pondok Pesantren Mathla'un Najah	JL. Ujungjaya, blok gawang
+-6.71635	108.10342	35	Beauty and barber	Gerai Kerudung SAE	Sumedang
+-6.71666	108.18305	22	Shop	Saluran Kisal	Majalengka
+-6.71671	108.10358	41	Other places	Polsek Ujung Jaya	Jln Ujungjaya No.14, RT.91/RW.11
+-6.71755	108.10337	35	Pharmacy	Apotek Rafi	Sumedang
+-6.71768	108.10329	27	Restaurant	RM Sate Ujungjaya	Sumedang
+-6.71801	108.10338	24	Restaurant	Warung Om Kumis Gordah	Sumedang
+-6.71807	108.10405	30	Other places	Puskesmas Ujungjaya	Jalan Raya Cijelag-Kamurang 156
+-6.71857	108.10455	21	School	MTsN 5 Sumedang	Sumedang
+-6.71885	108.10523	32	Other places	Agen Jne Ujungjaya	Jl. Cijelag
+-6.71888	108.16941	27	Mosque	Masjid Al istiqomah	Majalengka
+-6.71894	108.10558	37	Mosque	Musholla Darul Jam'i Desa jungjayaU	Sumedang
+-6.71909	108.10898	14	Government office	Kantor Kecamatan Ujung Jaya	Jalan Raya Kosambian
+-6.71910	108.10548	13	Government office	Kantor Pemerintah KUA Ujungjaya	Jalan Raya Ali Sadikin KM 8 Ujungjaya
+-6.72044	108.16653	15	Shop	G7AKM Clothing Apparel DTG - Sablon Digital	Jalan Desa Paku Beureum 3
+-6.72103	108.10882	30	Other places	JM_Barber	jl.karamat ujungjaya sumedang
+-6.72103	108.10882	50	Other places	SDN Kramatjaya	Ujungjaya
+-6.72131	108.10908	71	Restaurant	Ojek Ujung jaya	Ujung Jaya
+-6.72217	108.15816	42	Other places	Saluran Panadahan	Majalengka
+-6.72235	108.17403	17	Mosque	Masjid Nurul Huda	Pakubeureum_kertajati
+-6.72246	108.17336	6	Mosque	Mushola Al Ikhlas	Pakubeureum Kertajati Majalengka
+-6.72250	108.16568	6	Restaurant	Warung Makan Saung Joglo	Jl. Kertajati - Kadipaten blok pangumbahan, RT.01/RW.01
+-6.72286	108.14161	35	Hotel	H Sanda Hj Kaspi	Sumedang
+-6.72320	108.16630	4	Restaurant	RM. SUGEMA Kadipaten	Jl. Jatibarang - Kadipaten
+-6.72342	108.16647	2	Hotel	Aluky Hotel	"Jalan Jatibarang NO. 17, Blok Pangumbahan"
+-6.72349	108.16624	35	Other places	Bandara Kertajati International Airport	Bandara Kertajati Internasional Airport
+-6.72349	108.17377	43	Other places	Raja Laundry Majalengka	Blok Cibeureum, RT.008/RW.002
+-6.72361	108.12806	36	Other places	Ci Gabusan	Ujungjaya
+-6.72363	108.16661	50	Beauty and barber	Paku Beureum, Kerta Jati	Pakubeureum
+-6.72477	108.14484	10	Government office	Kantor Desa Kudangwangi	Kantor Desa Kudangwangi
+-6.72483	108.17319	8	Cafe	Warung Teh Dede	Unnamed Road
+-6.72495	108.16795	34	Other places	MIS PUI Pakubeureum 1	Raya Kadipaten, Kertajati
+-6.72541	108.16768	5	Restaurant	Sumber Rejeki Mart	Pakubeureum Kertajati
+-6.72569	108.16924	6	Government office	Bale Desa Pakubeureum	Jln Desa Pakubeureum Kertajati
+-6.72600	108.11584	21	Shop	Toko Baju Teh Uky	Jl Aput no 10, Ujung Jaya
+-6.72600	108.11584	27	Restaurant	Warung Seblak Tulang Mamah Aji	jalan bopa, Gang biedah
+-6.72600	108.11584	28	Government office	Pemdes Kudangwangi	Sumedang
+-6.72600	108.11584	32	Other places	MTs Negeri 5 Sumedang	Ujung Jaya
+-6.72639	108.18500	40	Other places	Ci Deres (vattendrag i Indonesien, lat -6,73, long 108,19)	Kadipaten
+-6.72946	108.14742	16	Hotel	Kulinyar	Sumedang
+-6.72988	108.12017	2	School	SMK Pelita Al-Ikhsan	Jl. Raden Ali Sadikin No.16
+-6.73016	108.14841	49	Car and motorbike	Ato dinamo motors	Dsn.kulinyar desa kudang wangi kec.ujung jaya.kab sumedang
+-6.73173	108.12061	12	Shop	Smk WIN ujungjaya	Jalan Raya Kosambian
+-6.73216	108.11777	6	School	SD Negeri Paseh I	Jalan Raden Ali Sadikin 30
+-6.73333	108.11138	41	Other places	Pasir Embutan	Sumedang
+-6.73428	108.12358	42	Other places	Seblak borojol	dsn.borojol ds.sukamulya kec.ujungjaya kab.sumedang
+-6.73464	108.12354	-11	Gas station	SPBU Pertamina 34-45318	Kadipaten
+-6.74053	108.13295	43	Car and motorbike	Bengkel Soehe 69 Motor	Jalan Raya Kosambian 03
+-6.74088	108.13369	53	Other places	Mts N 5 Sumedang	Pasir Wetan,Ds Kebon cau-Ujungjaya
+-6.74139	108.13000	36	Other places	Ci Kosambian	Ujungjaya
+-6.74232	108.14068	43	Other places	Pasir tengah, Keboncau, Ujungjaya	Sumedang
+-6.74261	108.13573	84	ATM	Brilink Keboncau	Ujungjaya
+-6.74268	108.14323	30	School	SDN Girijaya	Sumedang
+-6.74370	108.13686	30	Government office	Taman Sampurna	Sumedang
+-6.74387	108.19967	16	Shop	Limansya	Jalan Protokol 3
+-6.74387	108.19974	47	Restaurant	Dapur Pepes	Jalan Protokol 3 RT. 002 RW. 001
+-6.74417	108.13886	8	Sport	BHD Galatama	Jl. Raden Ali Sadikin
+-6.74468	108.19974	51	Restaurant	DapOer MAMAH IKAH	blok jumat desa gandu dawuan
+-6.74470	108.13847	24	Hospital	Yayasan Karya Asih Mandiri Klinik Rawat Inap Kebon Ceu	Ujungjaya
+-6.74480	108.13829	19	Health	Klinik Kebon Cau Rawat Inap	Sumedang
+-6.74482	108.14064	43	Car and motorbike	Bengkel Soehe 69 Motor	Jl.kosambian No.44, RT./rw/RW.03/02
+-6.74539	108.13998	18	Cafe	Kebon Cau Sumedang	Jalan Raya Kosambian
+-6.74560	108.13961	14	Mosque	Mesjid Al Ikhlas	Jl. Raya Cijelak
+-6.74571	108.15726	21	Cafe	Abah Cafe Dan Resto	Kadipaten, Jalan Raya Pasar Balong 999
+-6.74571	108.15726	40	Other places	Pesantren Baitut Tholibin	Majalengka
+-6.74633	108.13996	56	Other places	Klinik Doktor Jaga 24 Jam	Sumedang
+-6.74661	108.17207	24	Mosque	Masjid Al Falah	JL Bantar Nagara, Kadipaten
+-6.74662	108.17207	34	Mosque	Masjid Al Barokah	JL. Pasir, Kadipaten
+-6.74686	108.13987	-21	Alfamart	Alfamart Palabuan	Jl. Cijelang, Ujung Jaya Cikamurang Palabuan, RT.003/RW.004
+-6.74698	108.17884	53	Other places	Peternakan Kalkun Desa Pagandon, Kadipaten, Majalengka	Peternakan Kalkun Desa Pagandon
+-6.74750	108.18200	38	Other places	SD Negeri Pagandon	Majalengka
+-6.74774	108.16071	48	Restaurant	Sate kerang madura	Jalan Majalengka 2
+-6.74774	108.16071	67	Other places	GEMA AURA	Majalengka kadipaten
+-6.74774	108.16071	67	Other places	Kritik Layar	Jakarta
+-6.74774	108.16071	71	Other places	AXI ADIRA Majalengka	Majalengka
+-6.74774	108.16071	72	Other places	Honda Helmi Motor Majalengka Official	Majalengka
+-6.74836	108.18233	29	Cafe	Toko Rofa	Majalengka
+-6.74839	108.19888	10	Hotel	Aksaland Majalengka	752X+JHR, Gandu, Kec. Dawuan
+-6.74868	108.18308	62	Other places	Madrasah Ibtidaiyah Negeri	Ds Pagandon
+-6.74897	108.14341	14	Restaurant	Sari Puntang	Sumedang
+-6.74902	108.17171	44	Shop	Ira Toko	Jalan Raya Barat 23
+-6.74907	108.17194	64	Other places	Pribumi Toko	Jalan Raya Timur 52
+-6.74911	108.19870	56	Other places	Rumah Komersil Subsidi Sumedang	Jalan Parigi Lama 5
+-6.74911	108.19870	57	Other places	Restoe Boemi Rancakalong Sumedang	Jl. Lebak Tulang Desa Nagarawangi, Kec. Rancakalong (Samping
+-6.74917	108.15221	37	Other places	Ci Lutung	Majalengka
+-6.74920	108.17246	46	Shop	Sidomukti Toko	Jalan Terminal Bus 105
+-6.74933	108.15991	40	Restaurant	Meat Point	Jl. Brawijaya, Dukubitung, Kadipaten
+-6.74940	108.19866	29	Mosque	Masjid LDII Gandu	Majalengka
+-6.74981	108.15881	66	Other places	Via Cake	Blok Ngalambang Ds Babakan Anyar Kadipaten
+-6.74983	108.15972	20	Restaurant	Tahu Sumedang Upeng	Jl. Brawijaya
+-6.74999	108.15811	22	Mosque	Masjid Jami Al Hidayah	desa
+-6.75001	108.18933	45	Shop	Toko Risqy	Jl. Siliwangi
+-6.75042	108.18302	62	Other places	ALEX Beta Farm	Majalengka
+-6.75077	108.19752	42	Other places	PB. Sri Padi Jaya	Jl. Kesatuan
+-6.75083	108.14082	39	Other places	Ci Sema (vattendrag i Indonesien, lat -6,75, long 108,14)	Sumedang
+-6.75141	108.13567	43	Other places	Tegalwangon Sumedang	Ujungjaya
+-6.75160	108.19431	5	Restaurant	Saung Zildan	Blk. Minggu, RT.03/RW.03
+-6.75179	108.13567	24	Mosque	Mesjid Jami Al-Huda	sumedang
+-6.75179	108.19096	29	Restaurant	Aneka Kue Bu Noor	Unnamed Road
+-6.75188	108.14535	33	Travel	Jembatan Gantung Palabuan	Dusun Jl. Balerante
+-6.75221	108.19759	47	Cafe	Kopitian Coffee & Tea	Jl. Kesatuan No.10
+-6.75241	108.18956	33	Other places	Denis Pulsa	Jl. Rasdi No.07
+-6.75252	108.19562	28	Other places	SMP Negeri 2 Dawuan	JL. Utara Blok: Senin Ds. Gandu Kec. Dawuan Kab. Majalengka
+-6.75268	108.19576	28	Restaurant	Hong Kong Mien	Jalan Protokol 1
+-6.75274	108.19129	22	Cafe	Genteng	Jalan Pangeran Muhammad 4
+-6.75281	108.19466	35	Other places	Ria Cell-Com	Depan balai
+-6.75289	108.19450	13	Minimarket	Warung Zivana	Dusun 2
+-6.75292	108.13804	27	Other places	Desa Palabuan - Ujungjaya	Jalan Empang 3
+-6.75292	108.18983	13	Mosque	Masjid Jami Baiturrahman	Desa Genteng, Kec. Dawuan
+-6.75294	108.16501	46	Other places	Lapangan sepakbola Karangsambung brawijaya	Majalengka
+-6.75305	108.19402	50	Other places	Aboed Grafika Indonesia	Jalan Siliwangi 1
+-6.75307	108.19100	51	Other places	APICMotion Studio	Jl. Siliwangi
+-6.75308	108.19435	20	Mosque	Masjid Jami Al-Islah	Samping masjid jami Al-Islah, jl proklamasi
+-6.75317	108.19220	42	Other places	Ahbaaburrosul	blok selasa desa genteng kec. dawuan
+-6.75326	108.19434	24	Cafe	KEDAI SOSIS Bandung	Jalan Protokol 1
+-6.75333	108.19000	37	Other places	Balai Desa Genteng	Desa Genteng, Dawuan
+-6.75372	108.16547	20	School	SMK KARNAS Kadipaten	Majalengka
+-6.75375	108.19471	29	Beauty and barber	Salon RAdja	Jl protokol desa gandu blok Jumat rt01 RW 01
+-6.75376	108.19608	1	Indomaret	Indomaret Cideres Kadipaten	Samping Rumah Sakit Cideres
+-6.75382	108.16422	26	School	SMPN 2 Kadipaten	Majalengka
+-6.75406	108.16090	20	Church	Gereja Kristen Pasundan	Jalan Brawijaya 3
+-6.75412	108.19333	18	Government office	Balai Desa Gandu	Jalan Protokol, Gandu, Dawuan
+-6.75423	108.19494	14	Shop	Toko Limansya Furniture	Jalan Protokol 3
+-6.75424	108.16155	16	Restaurant	Sate Kambing PPM	Majalengka
+-6.75444	108.19739	44	Other places	TK Budi Asih III	jln apolo no 13 desa gandu kec dawuan
+-6.75480	108.13254	50	Other places	Smks Widya Nusantara Sumedang	Jalan Raya Cijelag 8
+-6.75483	108.16191	52	Other places	Aneka gordyn kadipaten	pasar balong kadipaten
+-6.75485	108.19563	34	Restaurant	Nasi Goreng Soto Ayam Mang Galing	Blok Rabu Desa Gandu
+-6.75537	108.13443	43	Other places	Tegalwangon Sumedang	Ujungjaya
+-6.75548	108.18985	65	Beauty and barber	Pangkas Rambut Asar	Gang musholla At. Taqwa No.Rt 001, RW.004
+-6.75551	108.19508	14	School	SD Negeri Pasirmalati I	Jalan Protokol
+-6.75561	108.19483	59	Other places	Hanouruzhu Repuplic	Jl. Protokol No.3
+-6.75581	108.16340	41	Bank	BPR BKDP Jatitujuh. PD	Ds Jati Tujuh
+-6.75607	108.16267	2	Mosque	Masjid At-Thohir	Jalan Brawijaya 7
+-6.75636	108.19565	29	Government office	Makam Umum Desa Gandu	Majalengka
+-6.75646	108.17063	40	Other places	Cimoyan City	Jalan Raya Cimoyan
+-6.75687	108.19555	33	Other places	Klinik Gandu Medisha Dr Sanny	Jl protokol desa gandu blok kamis desa gandu
+-6.75693	108.19684	10	Hotel	Anugerah Srikandi Kost	Blok Mawarsari II, RT.03 RW04
+-6.75707	108.19171	7	School	RA Alhidayah Bojong Cideres	Jl. Pancasila No.08, RT.005/RW.003
+-6.75746	108.19344	35	Other places	Sanggar Seni cineur	Jl.pakauman Ds.Bojong Cideres Kec.dawuan
+-6.75811	108.19440	33	Other places	Sahara Laundry	Jl. Pakauman No.19
+-6.75834	108.16576	49	Other places	Bakso Mercon Cenghar	Pick Up Point Mekarsari Kadipaten, Jalan Brawijaya 10
+-6.75840	108.16595	6	Restaurant	Teras makan Mang Agung	Jl. Brawijaya No.5
+-6.75842	108.19997	48	Car and motorbike	Redd-G Gandasari	Jalan raya Cirebon Bandung,, Gandasari Kecamatan Kasokandel
+-6.75854	108.13805	57	Car and motorbike	Asep Motor Bengkel	Dusun Tolengas, Tomo
+-6.75854	108.16286	36	Shop	TB Murni Baru	Jalan Cangkring Kulon
+-6.75856	108.16569	19	Restaurant	Rumah makan saung karuhun	Jalan Brawijaya 2
+-6.75859	108.16642	62	Car and motorbike	reddgbrawijaya	Jalan Brawijaya 7
+-6.75867	108.19963	35	Car and motorbike	Agus Putra Ban Kasokandel	Jl. Desa Kasokandel, Kasokandel
+-6.75882	108.16746	5	School	MTs Negeri Karang Sambung	Jl. Brawijaya No.102
+-6.75889	108.19174	53	Other places	Bojong cideres	Jl. Pancasila
+-6.75900	108.19232	32	Restaurant	Khiyaarinaa Resto & Store	Majalengka
+-6.75905	108.19639	17	Church	GKP Bethesda	Jl. Protokol blok cempakasari desa No.20, RT.002/RW.011
+-6.75952	108.16496	19	Hotel	Jatiraga	Jl. Jatiraga Barat
+-6.75960	108.16726	26	Mosque	Masjid Al-Kautsar	Majalengka
+-6.75960	108.19442	19	Mosque	Masjid Besar Al Ghufron	Jl. Pakauman No.48
+-6.75983	108.18932	39	Other places	Perumahan Grand Hegar Dawuan	Jl. Raya Cirebon - Bandung
+-6.76006	108.16591	40	Other places	Kantor Desa Kadipaten	Majalengka
+-6.76006	108.17517	6	School	Pesantren Islam Al-Irsyad Tengaran	Blok Jl. Jombol No.094, RT.002/RW.006
+-6.76009	108.16811	27	Shop	Triple M Cell	Majalengka
+-6.76010	108.19693	18	School	TK Simpay Asih	RT.2/RW.04
+-6.76011	108.16586	40	Restaurant	Bakso sopo sinar saluyu	Jl. Jatiraga Barat
+-6.76019	108.13847	18	Mosque	Masjid Besar Nurul Iman	Jalan Raya Cijelag-Tomo
+-6.76026	108.19449	1	Shop	Ariera Phone	Jl. Pakauman
+-6.76030	108.19265	39	Other places	Klinik Utama Bedah Siti Maryam	Jl. Raya Barat Cideres No.6
+-6.76033	108.19245	6	Car and motorbike	Yamaha Bahana Kadipaten	Jl. Raya No.9
+-6.76038	108.13869	37	Hotel	Setuju Hotel	Jalan Raya Tomo 69
+-6.76039	108.19826	10	Hotel	Cideres Holiday Home	Jl. Kesatuan No.28
+-6.76040	108.12778	10	Restaurant	Rm. Kembar (sege)	Jalan Raya Cijelag
+-6.76040	108.13688	3	Government office	Kantor Desa Tomo	Jl. Nasional 5 No.1945
+-6.76051	108.13868	-10	Rest area	Rest Area Tomo	Jalan Raya Cijelag-Tomo 69
+-6.76052	108.16915	52	Other places	Alba Cuci Helm	Jl. Raya Cimoyan
+-6.76055	108.19172	32	Other places	SMK Kehutanan Negeri Kadipaten	Jalan Raya Bandung-Cirebon 21
+-6.76057	108.13939	5	Hospital	Puskesmas Poned Tomo	Jalan Raya Cijelag-Tomo
+-6.76057	108.19308	22	Restaurant	Dapoer Dua Putra	Sebelah Barat RSUD Cideres, Jl. Raya Cipaku, RT.001/RW.001De
+-6.76058	108.19422	4	Hospital	Ruang VIP RSUD Cideres	Jl. Raya Barat Cideres
+-6.76059	108.19111	66	Car and motorbike	Vergina Motor	Jalan Timur Raya KasokandaDawuan, KADIPATEN, Indonesia
+-6.76060	108.19212	16	Bank	Bank BRI Dawuan	Jl. Raya Barat Cideres No.90
+-6.76061	108.13958	17	Government office	Desa Marongge	Sumedang
+-6.76061	108.13958	29	Other places	Tirta Quanta	Tomo Kel., Tomo, Sumedang, Indonesia
+-6.76061	108.13958	35	Other places	Cilengar City	Tomo
+-6.76065	108.19357	29	Restaurant	Ayam Bakar Cobek	Majalengka
+-6.76070	108.19722	1	School	SDN Gandasari II	Jl. Raya Timur Cideres
+-6.76071	108.14376	26	Restaurant	Rumah Makan Pesona Rasa Amelia	Jl. Raya Tomo No.23
+-6.76071	108.19766	71	Other places	Ulamm	JL. Raya Cideres Komplek Ruko Cipaku Permai No.3.A
+-6.76073	108.16920	31	Mosque	Masjid Jami Al-Huda	Kadipaten
+-6.76075	108.18967	45	Shop	GeHaDe BettaFish	Perum Grand Hegar Dawuan No.B27
+-6.76076	108.19396	31	Restaurant	Sorabi Ema Olin	Nasional5
+-6.76083	108.19492	3	Hospital	RSUD Cideres	Jl. Raya Barat Cideres No.180
+-6.76086	108.14156	26	Other places	Smk Yppm Tomo	Jalan Jati 24
+-6.76088	108.17523	25	Mosque	Mushola Baiturrahman	Jl. Jombol
+-6.76090	108.19784	-6	Indomaret	Indomaret Cideres	Jl. Raya Barat Cideres No.Ds
+-6.76091	108.19460	1	Hospital	Rumah Sakit Umum Cideres	Jalan Raya Cideres 180
+-6.76091	108.19680	33	School	SLB BC Gelora Karya	Jalan Raya Cideres, Dawuan
+-6.76092	108.16859	34	Other places	Waroeng Pit	Jl. Raya Cimoyan
+-6.76092	108.19526	18	Hospital	IGD Rumah Sakit Cideres	Majalengka
+-6.76095	108.19785	52	Car and motorbike	RJM otomotif	jl cirebon-bandung samping indomaret gandasari kasokandel
+-6.76097	108.19534	1	Indomaret	Indomaret Cideres Kadipaten	Samping Rumah Sakit Cideres
+-6.76097	108.19534	43	Other places	Cimoyan City	Jalan Raya Cimoyan
+-6.76101	108.14438	-14	Gas station	SPBU Tomo 3445317	Jl. Raya Cirebon - Bandung No.77
+-6.76101	108.19777	44	Car and motorbike	Radistia Jaya Motor	Majalengka
+-6.76104	108.18993	-11	Indomaret	Indomaret Cideres Kadipaten	Samping Rumah Sakit Cideres
+-6.76106	108.19147	58	Other places	Terminal Cipaku	Majalengka
+-6.76111	108.14314	16	School	SMPN 1 Tomo	Jalan Raya Cijelag-Tomo
+-6.76113	108.16958	14	Church	Majlis Ta'lim Al-Huda, Dk.Warung Timur	Dukuh warung timur
+-6.76118	108.19842	30	Government office	Kantor Kepala Desa Gandasari	Jalan Raya Girimukti
+-6.76119	108.16724	17	Shop	Mandiri Cell Kadipaten	Majalengka
+-6.76123	108.19541	38	Restaurant	Rumah Makan Padang Caniago	Majalengka
+-6.76134	108.19139	31	Other places	Terminal Kadipaten	Majalengka
+-6.76138	108.16729	7	Shop	Bebe Petshop Kadipaten	Jl. Brawijaya No.13
+-6.76143	108.19536	17	Church	GKP Cideres	Cipaku Kadipaten
+-6.76148	108.19433	32	Minimarket	Toko Azriel Jaja Sunarya	Majalengka
+-6.76156	108.18134	7	School	KUMON Bumi Sawala Baru	Perumahan Bumi Sawala Baru Blok C - 23 nomor 1
+-6.76156	108.18800	29	Other places	Cimoyan City	Jalan Raya Cimoyan
+-6.76158	108.13295	6	Hospital	Puskesmas Tomo	Jalan Raya Tomo
+-6.76158	108.16693	28	School	TPQ Al Hidayah	Jl. Jatiraga Barat No.timur
+-6.76158	108.16998	71	Other places	Pondok Pesantren Ar Roudloh	Dukuh warung timur
+-6.76162	108.14730	49	Mosque	Masjid Tolengas	Jalan Raya Cijelag-Tomo
+-6.76163	108.17019	23	Church	Majelis Rotib Dukuh Warung Timur Ar Roudloh	warung timur, Dukuh
+-6.76165	108.16768	46	Car and motorbike	Redd-G Car Wash	Jl. Brawijaya No. 11 Dukuh Warung No, Desa
+-6.76165	108.19005	57	Other places	arieraphone	Jalan Dawuan 16
+-6.76168	108.18393	53	Other places	Gedung Serba Guna Gsg Dpd Ldii	Majalengka
+-6.76173	108.18707	15	Government office	Pasar Hewan Kadipaten	Majalengka
+-6.76174	108.16822	39	Car and motorbike	Mobil™ Car Care	Jl. Brawijaya No 11,Karangsambung
+-6.76175	108.13460	27	Other places	Polsek Tomo	Jl. Raya Tomo No.289, RT.02/RW.06
+-6.76188	108.13359	36	Other places	Jembatan Cimanuk Tomo	Jalan Raya Cijelag-Tomo
+-6.76188	108.13485	6	Restaurant	Pecel Lele Pak Wiro	Jl. Raya Tomo
+-6.76188	108.17376	4	School	SMP Al-Hidayah Majalengka	JL. Dusun Jl. Jombol
+-6.76190	108.13573	22	Government office	Asrama POLHUT	Tomo
+-6.76190	108.16756	27	Restaurant	Sabana Fried Chicken	Jl. Brawijaya No.84
+-6.76190	108.16873	27	Cafe	Sono Coffee	Jl. Brawijaya No.1
+-6.76192	108.16763	9	Restaurant	Pecel lele SEDAP MALAM	Kadipaten-Jati Tujuh No.16
+-6.76192	108.17474	14	Restaurant	Sambal Jengkol Kisana	Blok Cibatu, Munjul, Kec. Majalengka, Kabupaten Majalengka
+-6.76194	108.14046	5	School	MTSN Sumedang 2	Jl. Raya Cirebon - Bandung No.1945
+-6.76194	108.16872	15	Beauty and barber	The Reborn Perfume	Jl. Raya Cimoyan
+-6.76194	108.16872	41	Other places	Reborn Parfume - Zona Wangi Kadipaten & Majalengka	Jalan Brawijaya 89
+-6.76209	108.18417	5	School	SMK PGRI Dawuan	JL. Raya Timur Kadipaten
+-6.76210	108.13473	26	Government office	Kantor Kecamatan Tomo	Sumedang
+-6.76216	108.16730	30	Hospital	Klinik Ibnu Sina	Jalan Brawijaya
+-6.76218	108.16797	1	Cafe	Trois Coffee Shop	Jl. Brawijaya No.07
+-6.76232	108.18719	44	Car and motorbike	Roma 88 Car Wash	Jl. Raya Cirebon - Bandung
+-6.76233	108.18042	5	Clinic	Stockist Milagros Majalengka	Bumi Sawala Baru, Blok G10
+-6.76233	108.18096	36	Mosque	Masjid Miftahul Jannah	Perumahan Bumi Sawala Baru 7
+-6.76235	108.14687	17	School	Sukaresmi Desa Tolengas Kec Tomo Sumedang	Sukaresmi Desa Tolengas Kec. Tomo - Sumedang
+-6.76238	108.16832	4	Shop	Toko Citra Toy's	Jl. Brawijaya
+-6.76246	108.16824	14	Beauty and barber	DAN+DAN Kadipaten Majalengka	Jl. Raya Kadipaten, Rt. 04/04, Blok Gordah,Kab Majalengka
+-6.76249	108.17111	21	School	SMK Kehutanan Kadipaten Majalengka	Jalan Raya Timur Sawala Kotak Pos 20
+-6.76250	108.14750	28	Hospital	Klinik Ibnu Sina	Jalan Brawijaya
+-6.76260	108.16823	51	Car and motorbike	Suzuki cdbp kadipaten	Kadipaten, Jalan Raya Pasar Balong 999
+-6.76267	108.12671	47	Cafe	Tahu Sumedang CiptaRasa	Jl. Rd. Ali Sadikin Dusun, Jl. Raya Cijelag No.KM, RW.30
+-6.76268	108.18744	17	Government office	Taman Makam Pahlawan Sawala	Sawala, Kadipaten - Majalengka
+-6.76270	108.18743	20	Shop	Pasar ternak regional	Makam pahlawan Sawala
+-6.76272	108.16781	69	Other places	Kadipaten Formos Laundry	Jalan Gordah 11
+-6.76273	108.17168	55	Other places	Lion Parcel Dawuan Kadipaten	Jl. Desa Dawuan No.41 2, RT.2/RW.2
+-6.76275	108.14841	54	Other places	MA Miftahul Jannah	Jl. Sumedang-Kadipaten
+-6.76280	108.16854	34	Restaurant	Warteg Hegar	Majalengka
+-6.76281	108.18169	1	Car and motorbike	Mitshubishi TEJA Berlian Kadipaten	"Jl. Raya Timur Kadipaten, Dawuan"
+-6.76282	108.16850	5	Restaurant	Bakso Bandara	Jl. Ps. Balong Desa No.16
+-6.76285	108.16891	11	Church	GKP Jemaat Zhending/Kadipaten	Jl. Brawijaya No.3
+-6.76286	108.16853	44	Restaurant	Warung Potlot 88	Jl. Ps. Balong Desa No.16
+-6.76287	108.18134	17	Hotel	Bumi Sawala Baru Dawuan Majalengka	Perumahan Bumi Sawala Baru 6
+-6.76288	108.17172	33	Shop	Fadilah Mumtaz Store	Jl. Desa Dawuan, RT.002/RW.002
+-6.76289	108.18134	13	Restaurant	RM. Jembar Rasa, Kadipaten	Jalan Raya Timur Jombol
+-6.76291	108.18103	3	Car and motorbike	Dealer Mobil Suzuki, Cinta Damai	SAMPING SPBU DAWUAN,KADIPATEN
+-6.76292	108.16846	10	Bank	BPR Wahana Sentra Artha	Jl. Ps. Balong No.169
+-6.76292	108.18411	28	School	SD Negeri Dawuan	Majalengka
+-6.76293	108.16984	43	Other places	Sd Negeri 1 Kadipaten	Majalengka
+-6.76294	108.17068	40	Restaurant	Grouu Baby Food Outlet Majalengka	Jl. Pesantren No.15
+-6.76294	108.17085	15	Health	Bidan Nuniek Fatma	Majalengka
+-6.76304	108.19739	57	Other places	Pajajaran Residence Gandasari	Unnamed Road
+-6.76305	108.18172	12	Car and motorbike	MITDI TEJA OTOMOTIF MITDI TEJA OTOMOTIF, PT	Jl. Raya Timur Kadipaten, Dawuan
+-6.76305	108.18355	27	Car and motorbike	Bengkel mobil mulya lestari	Jalan raya timur sawala
+-6.76306	108.16846	7	Hotel	AR20 Guest House and Resto	Jalan Pasar Balong, Desa No. 20
+-6.76307	108.18077	-13	Gas station	SPBU Majalengka	Majalengka
+-6.76311	108.16829	7	Indomaret	Indomaret Pasar Balong	JL. Pasar Balong, Blok Gordah RT 04 RW04
+-6.76311	108.16923	52	Other places	Pegadaian Kadipaten	Jl. Brawijaya No.49
+-6.76314	108.17941	47	Car and motorbike	Prapatan Motor Toko	Jalan Raya Timur Blok Selasa 111
+-6.76318	108.18090	1	Car and motorbike	Suzuki Kadipaten	Jl. Raya Timur No.311
+-6.76318	108.18132	5	Government office	Komplek Bdlhk Kadipaten	Jalan Raya Timur Jombol
+-6.76318	108.18188	35	Restaurant	Warung Khas Sunda Lotek Bu Aan	Unnamed Road
+-6.76325	108.18217	14	Restaurant	Madinah Delifoods	Jln Raya Bandung Cirebon, Sebelum arboretum, Kel. Gunungsari
+-6.76325	108.18217	39	Car and motorbike	Erik seles Yamaha Bahana	Jalan raya cideres 09
+-6.76325	108.18217	52	Car and motorbike	Dika Sales Yamaha Bahana	Jalan Raya Timur 2
+-6.76326	108.16737	42	Shop	King Elektronik	Jalan Kios Pasar Lawas
+-6.76326	108.17363	24	School	TK Al Hidayah	Blok, Jl. Jombol No.01/06
+-6.76328	108.18162	30	Other places	Faskes dr. Iman Wahyudi	Jalan Desa Balida
+-6.76338	108.16814	10	Car and motorbike	Gugum Berdikari Motor Kadipaten	Majalengka,kadipaten doar
+-6.76338	108.16814	39	Shop	maskip91	Jalan Raya Timur 45
+-6.76345	108.16821	8	School	SDN 2 Kadipaten	Jl. Majalengka-Kadipaten No.169
+-6.76351	108.17152	7	Shop	Sheila Kitchen	Jl. Desa Dawuan No.3, RT.03/RW.01
+-6.76352	108.16989	4	Church	Gereja Kristen Pasundan Kadipaten	Jalan Brawijaya
+-6.76362	108.16856	3	Restaurant	Nangkring Kadipaten	Jl. Ps. Balong Jl. Babakan No.27
+-6.76364	108.15141	38	Restaurant	Sentral Tahu Sumedang 3D Bersaudara	Jalan Raya Cijelag-Tomo
+-6.76365	108.16851	-23	Alfamart	Alfamart	Jl. Ps. Balong, RT.04/RW.08
+-6.76370	108.16807	46	Other places	Republik Base Camp	Gordah, Desa No.9, RT.03/RW.004
+-6.76372	108.18381	22	School	SKMA Negeri Kadipaten	Jalan Raya Bandung-Cirebon
+-6.76375	108.12553	2	School	SMA Negeri Tomo	Jl. Rd. Ali Sadikin Dusun, Jl. Raya Cijelag No.KM.30
+-6.76376	108.18419	22	School	SMK Kehutanan Negeri Kadipaten	Jl. Raya Cirebon - Bandung No.867
+-6.76377	108.16838	8	Shop	Gemilang Phone Flash	Jl. Ps. Balong
+-6.76384	108.16816	25	Shop	JC Computer	jln raya kadipaten blok gordah no 05 45452, Jl. Majalengka-K
+-6.76386	108.17363	14	Restaurant	Mie Ayam dan Baso ''SEMARIA''	Jlnl. Pasar Balong
+-6.76388	108.19983	49	Other places	MTs Wijaya Surya	Majalengka
+-6.76390	108.16993	5	Pharmacy	Apotik dan Klinik Sehati	Kadipaten-Jati Tujuh No.2
+-6.76390	108.16995	12	Government office	Gedung Pgri Kadipaten	Pick Up Point Mekarsari Kadipaten, Jalan Brawijaya 10
+-6.76390	108.16995	47	Other places	Bakso Mercon Cenghar	Pick Up Point Mekarsari Kadipaten, Jalan Brawijaya 10
+-6.76391	108.12872	14	Mosque	Masjid Raya Nyalindung	Sumedang - tomo
+-6.76391	108.18318	9	Bank	Western Union	Jl Raya Timur No 9 Kadipaten
+-6.76392	108.18259	14	School	Balai Pendidikan dan Pelatihan Lingkungan Hidup dan Kehutanan Kadipate	Sawala Kotak Pos 11, Jalan Raya Timur
+-6.76395	108.16979	8	Mosque	Masjid At-Thoohir	Jl. Brawijaya No.1
+-6.76397	108.16850	35	Restaurant	Pamanah Rasa	Jalan Raya Pasar Balong 28
+-6.76397	108.18260	14	School	Kelas Balai Diklat LHK Kadipaten	Sawala Kotak Pos 11, Jalan Raya Timur
+-6.76405	108.15428	23	Market	Mangga Gedong Gincu Pak Momon	Jl. Tomo - Kadipaten
+-6.76408	108.15285	32	Shop	Ratu Parfum & Kosmetik	Sumedang
+-6.76410	108.16817	27	Restaurant	RM Family Surya	Jl. Ps. Balong No.32
+-6.76415	108.15405	38	Restaurant	Rumah Makan Tanggamus	Sumedang
+-6.76416	108.17000	31	Restaurant	Baso Super Jos	Kadipaten-Jati Tujuh No.109
+-6.76420	108.18275	28	Bank	Bank Mandiri Tbk Kadipaten	Jl. Raya Timur Kadipaten
+-6.76425	108.12786	24	School	Akademi Kebidanan Respati	Jl.Raya Bandung – Cirebon KM 75, Tomo Sumedang
+-6.76427	108.16840	7	Hotel	Pelangi Hotel Kadipaten	Jalan Raya Pasar Balong 20
+-6.76427	108.16840	7	Hotel	Pelangi Hotel Syariah	Jl. Majalengka-Kadipaten No.28
+-6.76434	108.16814	39	Hotel	Penginapan Saputra	Jl. Ps. Balong No.741
+-6.76435	108.16868	46	Shop	Rodi PD	Jalan Pasar Balong 14, RT. 001 / RW. 08
+-6.76438	108.16839	33	Restaurant	Ketoprak Brebes	Majalengka
+-6.76444	108.12666	35	Other places	Ci Jelag	Sumedang
+-6.76446	108.16819	61	Other places	Perkumpulan Tennis Sakapura	JL Pasar Balong, Pekalipan
+-6.76453	108.17066	3	Hotel	Hotel Libra	Jl. Brawijaya No.38
+-6.76456	108.17428	16	Sport	Azreena GYM	Jl. Jombol
+-6.76458	108.16835	35	Restaurant	Mie Ayam Dan Bakso Samaria	Jlnl. Pasar Balong
+-6.76458	108.17019	51	Other places	Anjai Seger	Jalan Brawijaya 6
+-6.76463	108.16835	37	Restaurant	Kedai Pasar Balong	Jl. Ps. Balong
+-6.76466	108.16593	48	Other places	Cikempar-kadipaten	Majalengka
+-6.76473	108.16813	37	Car and motorbike	Astro Motor	Jl. Ps. Balong
+-6.76476	108.17867	28	Other places	Polsek Kadipaten	Jl. Raya Timur
+-6.76477	108.12734	9	Restaurant	Rumah Makan Kabita	jalan baru
+-6.76480	108.12725	46	Restaurant	Tahu Sumedang	Sumedang
+-6.76485	108.16819	34	Other places	Western Union	Bandarudara Internasional Jawabarat Lt 1
+-6.76489	108.16965	9	Restaurant	Nyurabiii	Jalan Raya Timur 62
+-6.76490	108.15089	39	Shop	Adysta Collection	Situsari
+-6.76490	108.17152	59	Other places	Central Pengobatan Tgk Rizal	Jl. Desa Dawuan
+-6.76491	108.16815	22	Restaurant	RM. Fajar	Jl. Ps. Balong Blok Gordah No.01, RT.01/RW.04
+-6.76492	108.16975	10	Shop	Optik B Riski Kadipaten	Jl. Raya Timur Jombol No.2, Dawuan, Kec. Kadipaten, Kabupate
+-6.76494	108.17074	53	Other places	Berkah Alumunium Majalengka	Jl. Raya Timur
+-6.76495	108.16817	23	Restaurant	Bolu Kukus Mangga Gedong Maja	Jl. Ps. Balong No.47
+-6.76496	108.17045	33	Other places	Toko Plastik Albarokah	Jl. Raya Timur No.20
+-6.76496	108.17060	39	Cafe	Lontong Padang Sederhana	Jl. Raya Cirebon - Bandung No.22
+-6.76497	108.17812	9	Hospital	Main Clinic Livasya	Raya Cirebon-Paliman Dawuan Kec. Dawuan
+-6.76498	108.12378	-20	Indomaret	Indomaret Cijelag	8f8c16821974463
+-6.76499	108.16943	33	Car and motorbike	Planet Motor Toko	Jalan Raya Timur Blok Ampera 35
+-6.76501	108.16912	4	Shop	Toko Mas Abadi	Jl. Sadewa No.6
+-6.76501	108.17027	14	Restaurant	Rm Bakakak Ayam Bakar & Goreng Eyang Uti	jalan Raya Timur Kadipaten - Cirebon
+-6.76502	108.15913	26	Other places	Mercu Buana Rice Mill	Jl. Sumedang-Kadipaten
+-6.76502	108.17113	14	Car and motorbike	Planet Ban Raya Timur Dawuan	Jl. Raya Timur No 27, Rt 002, Rw 001,Kadipaten
+-6.76503	108.17046	1	Restaurant	Kedai T'Entin	Jl. Raya Timur No.20
+-6.76503	108.17058	6	Restaurant	Rocket Chicken	Jl. Raya Timur
+-6.76504	108.16940	29	Other places	Ksp makmur mandiri sawala kadipaten	Jalan Raya Timur 37
+-6.76506	108.16788	14	Hotel	Hotel Family @ Kadipaten - Majalengka	Jalan Pasar Cibasong 41
+-6.76506	108.17034	9	Restaurant	Dimsum Hiro Kadipaten	Jl. Raya Timur No.20
+-6.76506	108.17789	25	Other places	RS Livasya Majalengka	Jl. Raya Timur III No.875
+-6.76507	108.17022	9	Shop	Q-Me Games Computer Kadipaten	Jl. Raya Timur No.2
+-6.76507	108.17831	8	Shop	Alesha fashion kadipatenn	Jln raya cirebon bandung samping polsek kadipaten, Jl. Raya
+-6.76508	108.17017	36	Restaurant	Nasi Goreng A Ukir	Lapang Sedar Kadipaten
+-6.76508	108.17115	32	Car and motorbike	Planet Ban Kadipaten	Jl. Brawijaya No.162
+-6.76510	108.16730	42	Other places	Dr.santi susanti.y	Majalengka
+-6.76511	108.16790	16	Restaurant	RM. Padang jaso Bundo	Jalan Abdul Halim
+-6.76513	108.16955	28	Restaurant	Ayam Bakar Mina Kadipaten	Jl. Raya Timur No.8, RT.03/RW.08
+-6.76513	108.17133	32	Restaurant	Nasi Padang Kadipaten	Majalengka
+-6.76514	108.16985	1	Shop	Permata Optikal	Jl. Sumedang-Kadip
+-6.76515	108.17152	38	Shop	Theda Motor	Jl. Raya Timur
+-6.76516	108.17040	25	Hotel	Wisma 22	Jalan Raya Bandung-Cirebon
+-6.76516	108.17040	3	Government office	Balai Diklat LHK Kadipaten	Jln. Raya Timur - Sawala
+-6.76516	108.17040	3	Shop	Parama Special Cream For Men	Jalan Raya Timur 25
+-6.76516	108.17040	35	Car and motorbike	Fajar Motor 3 Kadipaten	Jalan Raya Timur 878
+-6.76517	108.16933	52	Other places	gema drilling majalengka	Jalan Raya Ciborelang 3
+-6.76517	108.16946	40	Shop	Pelangi Fashion Store	Jl. Raya Timur No.34
+-6.76517	108.17071	37	Health	Jasa Infus/Suntik Vit C Majalengka	Jalan Kadipaten 1
+-6.76519	108.16985	31	Other places	Toko Kurnia Jaya Diesel	Jl. Raya Timur No.32 64km
+-6.76521	108.16994	1	Shop	Merdeka Optikal	Jalan KH Abdul Halim No.162/Jalan Raya Timur Kadipaten No. 3
+-6.76524	108.16892	31	Restaurant	Warung Arkhan	Jl. Raya Cirebon - Bandung No.20
+-6.76526	108.15829	9	Restaurant	Toko Mangga Berkah Ajeng	Jl. Raya Cirebon - Bandung No.16
+-6.76526	108.16914	6	Restaurant	Sambel Gledeg Kadipaten	Jl. Raya Timur No.09
+-6.76526	108.16995	28	Car and motorbike	Kecil Oil Toko	Jalan Raya Kadipaten 27
+-6.76526	108.16995	29	Shop	Tanza Led Variasi	kamun kadipaten
+-6.76526	108.16995	41	Car and motorbike	Deler Mitra Jaya Motor Kadipaten Majalengka	Jl.Doar Selatan Desa Liangjulang Kec.Kadipaten
+-6.76526	108.16995	48	Other places	Pagandon Quail Farm PQF	desa Pagandon dusun III/blok bojong pagandon RT/RW 01/02 kec
+-6.76526	108.17096	30	Bank	BRI Unit Kadipaten	Jl. Raya Cirebon - Bandung
+-6.76527	108.17089	39	Car and motorbike	CK Bandana	Jalan Raya Timur Kadipaten 17
+-6.76528	108.15905	9	Hotel	Hotel Amellia	Jalan Raya Tanjung Sari 8
+-6.76528	108.17486	38	Other places	Dr Zarmeidi Jombol Kadipaten	Majalengka
+-6.76529	108.16962	12	Shop	Ria Busana Kadipaten	Jl. Raya Timur No.35
+-6.76530	108.16955	16	Clinic	Klinik Dr.Indra Kusuma, SpOG	kadipaten
+-6.76530	108.17008	39	Other places	Pusat Gadai Indonesia - Kadipaten	Jl. Raya Timur RT/RW 003/008
+-6.76530	108.17105	27	Other places	Kantor Pos Kadipaten	Jl. Raya Timur No.9
+-6.76530	108.17596	47	Other places	Pusat Service AC Majalengka	Jalan Raya Kadipaten 10
+-6.76532	108.16920	3	Bank	Panin Bank KCP Kadipaten	Jalan Raya Timur Kadipaten
+-6.76532	108.16923	50	Other places	Eci fajar Gallery pengantin	Jalan Raya Timur 3
+-6.76532	108.17197	42	Other places	TK Badruzaman	Jalan Raya Timur 2
+-6.76533	108.17155	47	Shop	Aneba Kerajinan Bubut Kayu	Jalan Raya Timur 62
+-6.76535	108.16917	68	Car and motorbike	Bahana motor	Jln raya cideres no. 9
+-6.76535	108.17133	30	Car and motorbike	Surya Kartika Agung Kadipaten	Jl. Brawijaya No.167 Kadipaten Majalengka Kode pos
+-6.76536	108.17108	39	Other places	FIF Kadipaten	Jl.Brawijaya No.47 Kadipaten
+-6.76536	108.17799	2	School	SMP Negeri 1 Kadipaten	Jalan Raya Timur
+-6.76538	108.16887	14	Restaurant	RM Sate Abah Jenggot Kadipaten	Jalan Raya Timur 14
+-6.76538	108.17151	12	Bank	BTPN KCP Kadipaten	Jl. Raya Timur No. 02, Desa Kadipaten, Kec. Kadipaten
+-6.76538	108.17219	53	Other places	PG Rajawali II PT	Jalan Kadipaten Raya 13, Kadipaten
+-6.76538	108.17742	27	Restaurant	Baso Kliwon	Jl. Raya Cirebon - Bandung No.867
+-6.76542	108.16814	26	Government office	Lampu merah Kadipaten	Jl. Raya Kadipaten
+-6.76544	108.16794	26	Restaurant	Rumah Makan Baso Culan	Jl. Sumedang-Kadip No.25
+-6.76544	108.17188	39	Other places	Telkom Kadipaten	Jl. Raya Timur No.121
+-6.76545	108.17151	5	Car and motorbike	Ito Suzuki Majalengka	Jalan Raya Timur 308
+-6.76545	108.17151	5	Car and motorbike	Sidik Suzuki Kadipaten	Jalan Raya Timur 308
+-6.76545	108.17151	67	Other places	Majalengka Selatan	Jalan Raya Timur 22
+-6.76546	108.17107	83	ATM	ATM Bank Mandiri	Jalan Raya Timur 124
+-6.76547	108.16824	41	Other places	Parapatan Kadipaten	Jl. Nasional 5 No.999
+-6.76549	108.17480	8	School	Jombol Kadipaten	Majalengka
+-6.76550	108.16000	7	Restaurant	Ida bakery	Jalan sawala - kadipaten
+-6.76550	108.16788	35	Restaurant	Rumah Makan Penuh Selera	Majalengka
+-6.76551	108.16747	36	Shop	Almira grosir	Jalan Sadewa 9a
+-6.76553	108.16793	14	Shop	Pusat Gadai Indonesia - Raya Barat	Jl. Raya Barat
+-6.76554	108.16745	14	Health	RSK Bedah Budi Kasih	Jalan Majalengka-Kadipaten No.Km.7
+-6.76554	108.17241	41	School	MTs Al-Ma'sum Malausma	Jalan Raya Timur 37
+-6.76556	108.17181	25	Hospital	Gkpb Mdc Kadipaten	Jalan Raya Bandung-Cirebon
+-6.76557	108.17187	36	Other places	CV. Ys Comindo	CV. Ys Comindo
+-6.76557	108.17209	43	Other places	Vista Jaya Tour and Travel Majalengka	Gg. Panday No.1445, RT.002/RW.013
+-6.76562	108.17078	35	Shop	Bintang Terang Toko	Jalan Pasar Kadipaten 101
+-6.76563	108.17217	14	Bank	Bank BJB Payment Point Samsat Kadipaten	Jalan Raya Timur 124
+-6.76564	108.16804	10	Shop	Pom Minyak Goreng	Jl. Nasional 5 No.45, RT.02
+-6.76564	108.17222	39	Other places	Samsat Outlet Kadipaten Majalengka	jl raya timur kadipaten
+-6.76564	108.17709	5	Car and motorbike	Fajar Motor	Jl. Raya Timur
+-6.76565	108.17195	6	Restaurant	Batagor Siomay Intansari	Jl. Raya Timur
+-6.76566	108.16785	44	Restaurant	Kartim	Pasar Kadipaten Los A No. 246, JL Raya Sadewa, No. 47, Kadip
+-6.76567	108.17192	30	Cafe	Susu Murni Bagja Yoghurt	Jl. Raya Timur
+-6.76567	108.17213	105	ATM	ATM Bank BJB	Jl. Raya Panumbangan No.242
+-6.76569	108.16759	7	Hotel	New Nusa Indah Hotel	Jl. Raya Barat No.24
+-6.76570	108.13421	51	Mosque	Masjid Nurul Iman	Sumedang
+-6.76571	108.16905	34	Shop	Toko Kain HERLIN	Jl. Sadewa No.5 6, Pasar
+-6.76575	108.16750	32	Restaurant	Rumah makan saputra	Jalan Raya Kadipaten
+-6.76578	108.16809	24	Restaurant	Baso UEH Kadipaten	Jalan
+-6.76578	108.17219	4	Restaurant	Bakso Mas Pur	Majalengka
+-6.76578	108.17688	10	Shop	Dooms Helm Sawala	Unnamed Road
+-6.76579	108.16933	41	Shop	Sampurna Toko	Jalan Sadewa 17
+-6.76581	108.16924	27	School	SDN 1 Kadipaten	Jalan Sadewa 42
+-6.76581	108.17268	13	Restaurant	Rm. Lezat Roti Bakar & Seafood	Jalan Raya Timur 126
+-6.76583	108.16699	31	Beauty and barber	Beauty Salon	Jl. Raya Barat Jl. Tlk. Jambe Utara No.13, RT.01/RW.06
+-6.76585	108.16866	3	Shop	Toko 17 Elektronik	Jalan Pasar Kadipaten No.20-21
+-6.76586	108.12198	36	Hotel	Setuju Hotel	Jalan Raya Tomo 69
+-6.76589	108.16307	66	Other places	sumaja news	sumedang and majalengka
+-6.76589	108.16811	33	Other places	Offset Printing IR-IR Son	Majalengka
+-6.76592	108.16881	6	Shop	Fortuna Elektro	komplex pasar kadipaten no 15
+-6.76594	108.16021	-22	Alfamart	Alfamart	Jl. Raya Tolengas No.161, RT.003/RW.002
+-6.76594	108.16934	7	Shop	Toko Hiburan Furniture	Jl. Sadewa No.108
+-6.76594	108.17059	47	Shop	Nando Berdikari	berdikari motor kadipaten
+-6.76595	108.16933	18	Shop	Mandiri Furniture	Jl. Sadewa No.15
+-6.76595	108.19902	33	Other places	Perumahan Alam Jaya Asri	Desa Gandasari
+-6.76596	108.16811	32	Restaurant	Akbar Fried Chicken	Majalengka
+-6.76596	108.16925	35	Restaurant	Empal Gentong Pak TOTO (Alm)	depan toko mas sampurna, Jl. Sadewa
+-6.76596	108.17670	33	Health	Klinik Jantung Hasna Medika Majalengka	Majalengka
+-6.76598	108.12258	-18	Gas station	Spbu 34.45324 Cijelag - Sumedang	Jl. Raya Cirebon - Sumedang KM 75 ds Cijelag - Tomo - Sumeda
+-6.76598	108.16676	26	Shop	Bombay Textile Kadipaten	Jl. Raya Barat Jl. Tlk. Jambe Utara No.10
+-6.76599	108.17683	22	Bank	Bank Syariah Mandiri. PT	Jalan Raya Timur Kadipaten 4
+-6.76600	108.16026	16	Travel	PO. Widia	Jl. Raya Cirebon - Bandung No.161
+-6.76602	108.17398	13	Bank	Bank BNI Kadipaten	Jl. Raya Timur No.50
+-6.76603	108.16904	16	Restaurant	Baso Sido Makmur Mas Kliwon	Jl. Sadewa No.3 4 Komplek Pasar
+-6.76603	108.16949	41	Pharmacy	Sadewa Apotik	Jalan Sadewa 21
+-6.76607	108.17284	19	Restaurant	Mie Ayam Baso Goyang Lidah	Ruko Kadipaten
+-6.76608	108.16077	37	Restaurant	RM & Tahu Sumedang 3D Bersaudara	Jalan Raya Tomo
+-6.76608	108.16923	24	Restaurant	Tania Surtini	Jalan Sadewa 87
+-6.76608	108.16978	36	Shop	Toko Mas Pintu Tiga	Jl. Sadewa Desa No.16
+-6.76609	108.16942	66	Other places	Yunda Wangi	Surya, Jalan Sadewa 105
+-6.76609	108.17010	35	Restaurant	Tujuh Belas Swalayan	Jl.Terminal Lama Ruko No.107
+-6.76610	108.16517	15	Government office	Balai Desa Kadipaten	Jalan Raya Barat 1
+-6.76610	108.17027	7	Shop	17 Swalayan & 17 Living	Jalan Sadewa 107
+-6.76613	108.17031	7	Beauty and barber	Sehati 99 Optikal	Jl. Sadewa
+-6.76613	108.17039	8	Shop	Sinar Abadi furniture	Jl. Sadewa No.103
+-6.76613	108.17328	33	Shop	Toko Gama Pratama	Jl. Raya Timur
+-6.76613	108.17495	4	Restaurant	Sentra Kuliner Kadipaten	Jl. Bandung - Palimanan No.867
+-6.76614	108.16190	18	Restaurant	RM Sederhana	Jalan Raya Tolengas-Sumedang
+-6.76615	108.17113	20	Pharmacy	Apotek Aquarius	Jl. Ampera No.145, RT.002/RW.09
+-6.76616	108.17491	-14	Alfamart	Alfamart	Jl. Raya Timur No.62, RT.01/RW.12
+-6.76617	108.16678	32	Car and motorbike	Kawasaki Motor	Jalan Raya Barat 9
+-6.76617	108.16846	68	Other places	Kemasantara	jalan sadewa rt/rw 3/1, dusun brenjuk ,desa purwodadi kecama
+-6.76622	108.16434	10	School	DKM Al FALAH Tanjungsari	Jalan Sadewa 110
+-6.76622	108.16434	48	Other places	MI KMI Tanjungsari 006	Jalan Raya Barat 112
+-6.76622	108.16594	3	School	Pondok Pesantren Lirboyo V Cabang Majalengka	Tegalaren, Kec. Ligung, Kabupaten Majalengka, Jawa Barat 454
+-6.76622	108.16620	17	Hotel	Nusa Indah Hotel	Jalan Raya Barat 24
+-6.76622	108.17399	24	Bank	Bank Negara Indonesia Kadipaten	Majalengka
+-6.76623	108.17419	3	Restaurant	Rm.ibu Uun	Jl.raya Sawla
+-6.76624	108.16634	21	Church	GPdI Kadipaten	Jl. Raya Cirebon - Bandung No.19
+-6.76624	108.16708	11	Shop	Gaul Furnitur Kadipaten	Jl. Tlk. Jambe Utara No.38
+-6.76624	108.17502	24	Cafe	Cafe Saben	Jl. Raya Timur No.62
+-6.76625	108.17422	31	Restaurant	Chicken Ku	Majalengka
+-6.76626	108.17287	41	Other places	PT. Leetex Garment Indonesia	Jalan raya bandung cirebon desa sinar jati sinarjati kec. Da
+-6.76627	108.17310	39	Shop	Eko Jaya Gelas PD	Jl. Raya Timur Blok Jombol No.14
+-6.76627	108.17457	58	Other places	Warkop Net Abah Iman	Jombol
+-6.76628	108.17456	15	Restaurant	Rm. Ibu Rini, Sawala-Kadipaten	Majalengka
+-6.76631	108.16101	42	Car and motorbike	Service Per Mobil Warga Saluyu	Jl. Nasional 5
+-6.76634	108.16086	8	Government office	Kecamatan Tomo Kabupaten Sumedang	Jalan Raya Tomo No. 291
+-6.76638	108.16424	42	Other places	Jembatan Cilutung	Majalengka
+-6.76639	108.16801	14	Mosque	Masjid Al Firdaus Kadipaten	Jl Raya Utara
+-6.76644	108.16220	36	Other places	Klinik Aulia	Jl. Tolengas
+-6.76646	108.16993	5	Church	Gereja Katolik Kristus Bangkit	Jl. Ampera
+-6.76650	108.16587	39	Other places	Sumedang - Majalengka Border	Jalan Tomo
+-6.76651	108.17021	16	Hotel	Penginapan Sindangmulya	Jl. Pasar
+-6.76652	108.16462	15	Hotel	Penginapan Enggal	Jl. Raya Barat No.155
+-6.76653	108.16615	50	Other places	NURANI KOMPUTER DAN CELLULAR Kalapadua Lemahsugih Majalengka	Jalan Raya Barat
+-6.76654	108.16655	22	Bank	Adira Finance Majalengka	Jalan Raya Barat 10
+-6.76654	108.16655	25	Bank	Mandala Multifinance Kadipaten	Jalan Raya Barat 10
+-6.76657	108.16555	14	Sport	Imay Gym	kadipaten
+-6.76663	108.16788	25	Restaurant	Bebek Lamongan	Jalan Teluk Jambe Kadipaten
+-6.76665	108.16480	16	Hotel	Penginapan Sindangmulya	Jl. Pasar
+-6.76666	108.16743	35	Hotel	Jl. Kertajati - Kadipaten No.180	Jl. Kertajati - Kadipaten No.180
+-6.76667	108.14999	37	Other places	Ciwulan (vattendrag i Indonesien)	Sumedang
+-6.76667	108.16828	20	Shop	Pasar Kadipaten	Majalengka
+-6.76671	108.16563	21	Cafe	Abah Cafe Dan Resto	Kadipaten, Jalan Raya Pasar Balong 999
+-6.76671	108.16563	21	Restaurant	Ayam Bakar	Jalan Pasar Lawas Kadipaten
+-6.76675	108.15510	40	Other places	Perum Griya Inti Asri	Sumedang
+-6.76675	108.18014	13	Restaurant	NasgorOrtega Kadipaten	Perumahan Griya Prima Pesona B1/6
+-6.76684	108.16542	12	Gas station	Spbu 34-45405	Jl. Raya Barat Blok Cihaliwung No.1
+-6.76684	108.18044	11	Restaurant	Nasi Goreng & Martabak Ortega	Jl. Raya Timur Kadipaten, Perum Griya Prima Pesona Blok B3 N
+-6.76697	108.16731	67	Other places	P3MI PT Nakayoshi Jaya Abadi	Jl. Jatiwangi - Majalengka No.38, Sukaraja Kulon, Kec. Jatiw
+-6.76697	108.16731	73	Sport	Riffa Express Majalengka - Jasa paket Internasional	palasah ,jatiwangi , kabupaten majalengka
+-6.76703	108.16730	11	Shop	Teluk Jambe Utara	Majalengka
+-6.76708	108.16823	24	Restaurant	Bubur Ayam BBC	Jalan Siliwangi 27
+-6.76714	108.18034	6	Cafe	Coffee Ksi & Warunk Makan Ksi	Jalan Raya Timur Kadipaten
+-6.76716	108.12454	27	Other places	FaGi Hydrofarm	Dusun Rumah Bapa RW Iming Jalan Raya Cijelag RT/RW No.01/03
+-6.76716	108.17961	35	Other places	LPK Mandiri Gakkou	Jl. Raya Cirebon - Bandung Perum Griya Pesona No.Blok A
+-6.76722	108.16550	47	Other places	Mr.Green Laundry Kadipaten	jl. raya kadipaten depan spbu sawala
+-6.76722	108.16550	53	Other places	BASO Pengkolan MAS Al	Jalan Raya Kadipaten, Kampung Babakan Cikempar, Samping Roni
+-6.76722	108.16550	53	Other places	Majalengka scaffolding	jl.raya kadipaten depan SPBU sawala
+-6.76725	108.16798	25	Restaurant	Rumah Makan Putri Ilham	Majalengka
+-6.76725	108.18054	5	Restaurant	Nasgor Ortega B3/18 Kadipaten	Perumahan Griya Prima Pesona B3/18
+-6.76727	108.16532	4	Mosque	Masjid Nurul Islam	Jl. Raya Barat
+-6.76731	108.16826	32	Restaurant	Ayam Bakar Rinjani	Jl. Majalengka-Kadipaten No.30
+-6.76734	108.16817	25	Restaurant	Bubur Ayam AQQ	Jl. Majalengka-Kadipaten No.30
+-6.76745	108.16967	42	Car and motorbike	Permata motor kadipaten	Jln Doar Utara Kadipaten
+-6.76745	108.16967	46	Car and motorbike	Hadad Berdikari Motor Jaya Kadipaten	Kadipaten
+-6.76745	108.16967	46	Car and motorbike	Rizal Berdikari Motor Kadipaten	Kadipaten
+-6.76749	108.16527	28	Shop	Bombaytextilekadipaten	Jalan Raya Barat 10
+-6.76751	108.17970	42	Other places	Perumahan Griya Prima Pesona Kadipaten	Jl. Bandung - Palimanan No.867
+-6.76758	108.16792	18	Bank	BRI Unit Pasar Kadipaten	Jl. Siliwangi
+-6.76758	108.16817	8	Restaurant	Martabak Alphabet	Jl. Majalengka-Kadipaten No.33
+-6.76759	108.16782	11	Sport	Toko Novika	JL. Kolonel S. Sukani No.34
+-6.76767	108.17161	50	Other places	Yayasan Ni'mal Maula Majalengka	Jl. Tanggul Irigasi No.21 RT/RW 03/03 Blok Jatiraga Timur De
+-6.76768	108.16654	60	Other places	Abadi Genteng Jatiwangi	Jalan Raya Sukaraja - Jatiwangi - Majalengka Sukaraja Jawa B
+-6.76770	108.16672	65	Other places	Mitra Genteng	Ds Sukaraja Wetan Blok Senen
+-6.76770	108.17296	34	Other places	lapangsedar - sawala	Kadipaten
+-6.76779	108.16697	42	School	Madrasah Tsanawiyah Negeri Palasah	Jalan Weragati Palasah
+-6.76780	108.16698	42	School	Yayasan Darurrahman	Jalan Ranji Kulon
+-6.76781	108.16817	58	Other places	Jatiwangi PG	Jl. Siliwangi No.33
+-6.76800	108.16675	30	Mosque	Masjid Al Junaedi As Saedah	JL. Tanjungkerta, Jatiwangi
+-6.76800	108.16817	9	Restaurant	Sate & Empal Turki	Jl. Pasar Lawas
+-6.76807	108.15696	43	Shop	Alenka Sneakers	Tomo Residence Park, Blok G11
+-6.76808	108.16676	32	Mosque	Masjid Al Ikhlas	Maga, Jatiwangi
+-6.76815	108.16789	30	Restaurant	Hisana Fried Chicken Kadipaten	Jl. Siliwangi Dusun Teluk Jambe Selatan
+-6.76816	108.16734	26	Car and motorbike	Lien's sticker variasi	Jalan Siliwangi 13
+-6.76834	108.16787	5	Hotel	Arya Hotel	Jl. Siliwangi Jl. Tlk. Jambe Utara No.Selatan
+-6.76838	108.16721	45	Other places	Pindie Berdikari Kadipaten	Jalan siliwangi Desa Liangjulang Kecamatan Kadipaten
+-6.76839	108.16759	45	Other places	Alun Alun Majalengka	Jl. Raya Majalengka
+-6.76840	108.16708	45	Other places	Raka cell Acc&Sperpart	Jalan Kamun 39
+-6.76843	108.16023	24	Restaurant	Nasi Bakar Amd	Jalan Fatmawati
+-6.76852	108.16852	26	Beauty and barber	Combeett A-Funk Salon	Blok Pasar Lawas Jl. Siliwangi No.06, RT.01/RW.10
+-6.76855	108.16817	60	Beauty and barber	Salon Sanggar Sae	Jl. Majalengka-Kadipaten No.01
+-6.76860	108.16786	43	Beauty and barber	Khinkin Salon	Jl. TI Jambe Sel. No.23
+-6.76903	108.16533	27	School	Majlis nurul jannah	jalan raya
+-6.76903	108.16533	47	Other places	Almira salon&barbershop	jln.eyamg rama
+-6.76904	108.16776	41	Car and motorbike	Bengkel Cat & Body Mobil Majalengka	Jl. Siliwangi Jl. Tlk. Jambe Utara
+-6.76971	108.16781	11	Shop	Toko Grosir UCI	Jl. Siliwangi
+-6.76972	108.12056	35	Other places	Ci Kalong (periodiskt vattendrag i Indonesien, Jawa Barat, lat -6,77	Sumedang
+-6.76984	108.16995	25	Park	Rajawali Water Park	Majalengka
+-6.76992	108.16773	62	Other places	OK BOSS laundry	Kadipaten
+-6.76992	108.16991	42	Other places	Kolam Renang Surya Kadipaten	Jl. Majalengka-Kadipaten No.7
+-6.77010	108.16791	4	Restaurant	Nasi Goreng Chef Dadan	Blok: pakauman Desa: Liangjulang Kecamatan: kadipaten sebran
+-6.77013	108.16791	9	Bank	Western Union	Jl Siliwangi Ruko Surya Kadipaten Trade, Center No 7 8
+-6.77033	108.16070	53	Other places	MTsN 6 Sumedang	Dsn. Gamlung, RT.04, RW.06
+-6.77037	108.16818	29	Beauty and barber	Riana Salon	Jalan Majalengka-Kadipaten 7
+-6.77046	108.16766	31	Cafe	Kedai Kopi toebroek	Jalan raya kadipaten
+-6.77048	108.16792	5	Shop	Olivia Cell Merah	Jl. Siliwangi No.37
+-6.77053	108.16860	15	Shop	Surya Toserba, Kadipaten	Majalengka
+-6.77062	108.16819	48	Shop	Optik Tiara K	Area Komplek Surya Toserba Kadipaten No.16
+-6.77066	108.16843	14	Shop	Surya Department Store	Jalan Siliwangi 13
+-6.77067	108.17654	41	Other places	Putat Timur Liang Julang Kadipaten	Putat Timur
+-6.77070	108.16811	14	Shop	Surya Baby and Kids Shop	Jalan Siliwangi 40
+-6.77075	108.17505	48	Other places	Putat Barat	Majalengka
+-6.77083	108.16801	42	Other places	Karang Taruna Sabaraya	Jl.Abdul Muchyi No 1,Desa BabakanAnyar,Kec.Kadipaten,Kab.Maj
+-6.77103	108.16795	51	Other places	Berlian Motor	Jalan Siliwangi 44
+-6.77144	108.17373	27	Hospital	Prodia	Jalan Raya Jombol-Dawuan Rt. 01/05
+-6.77161	108.16814	2	School	MTs Prakarya Kadipaten	Jl. Doar Utara No. 41
+-6.77212	108.16689	17	Restaurant	Roti Bakar Wa Kumis	Blok Doar Utara Rt03/rw05 No 5 Kadipaten-majalengka
+-6.77213	108.17438	38	Other places	Service AC	Majalengka
+-6.77233	108.17454	31	Other places	Toko Putra Kurnia Teknik	Jln. Lapangsari no. 28, RT.01/RW.13
+-6.77240	108.17709	20	Restaurant	Mie Ayam & Bakso 46	Blok lapang sari desa liangjulang kec. Kadipaten Majalengka
+-6.77272	108.16831	15	Car and motorbike	PT. Permata Motor Kadipaten	Jl. Doar Utara No.18
+-6.77285	108.16836	8	Minimarket	Yamaha Permata Kadipaten	Lumpia HAMZAH, Kadipaten
+-6.77319	108.16848	59	Beauty and barber	Man's Salon	Jl. Siliwangi doar utara No.5
+-6.77336	108.17361	34	Cafe	Warung Emih Magnet Emih	Majalengka
+-6.77344	108.12315	34	Restaurant	Kedai 22	dsn, cikalong
+-6.77387	108.17680	52	Other places	Lapang Sari 7A	Jalan Lapangsari, RT.6/RW.13
+-6.77402	108.17807	48	Beauty and barber	Nath Barber	Jl. Raya Heuleut
+-6.77403	108.17319	19	Government office	Desa Lapangsari, Kadipaten, Majalengka	Majalengka
+-6.77418	108.16643	11	Car and motorbike	Yamaha Permata Kadipaten	jl doar utara desa liangjulang kec.kadipaten kab. majalengka
+-6.77428	108.17314	5	School	SMA Negeri 1 Kadipaten	Jl. Lapangsari No. 61 Kadipaten
+-6.77432	108.17339	29	Mosque	Masjid Lapangsari	Majalengka
+-6.77435	108.17351	28	Shop	Pujasari Kebon Kakek	Blok Lapangsari Desa Liangjulang Kecamatan Kadipaten
+-6.77461	108.16869	8	Car and motorbike	Dealer Honda Berdikari Motor Jaya	Jl. Siliwangi No.1
+-6.77475	108.16875	8	Restaurant	Warung Lesehan Mamah Ferry	Jalan Pasar Lawas Kadipaten
+-6.77507	108.16884	39	Other places	Jc Hardware Comp	Majalengka
+-6.77507	108.16884	57	Other places	Baso Bandara Majalengka	Jalan Pasar Cibasong 16
+-6.77510	108.16893	29	Restaurant	Warung seafood lezat Kadipaten	Jl. kadipaten
+-6.77519	108.16925	7	School	SDN Liangjulang 1	JL Liangjulang Doar Selatan
+-6.77564	108.10727	68	Other places	KUD Cijeungjing	Jalan PTLA Parakan Kondang
+-6.77583	108.16935	47	Car and motorbike	Yamaha Permata Motor Kadipaten	Jl. Doar Utara No.18
+-6.77585	108.11714	-7	Gas station	Spbu Cikalong	Nasional5
+-6.77597	108.11693	-4	Gas station	SPBU Tomo,Kadipaten	Sumedang
+-6.77638	108.10943	50	Other places	Pasir Gending	Sumedang
+-6.77713	108.17526	16	School	SMPN 3 Kadipaten	Majalengka
+-6.77719	108.14895	52	Other places	Tolengas	Majalengka
+-6.77804	108.17496	14	Restaurant	Magnet Seblak Emih	Unnamed Road
+-6.77806	108.10528	36	Other places	Ci Bihbul (periodiskt vattendrag i Indonesien, Jawa Barat, lat -6,78	Sumedang
+-6.77841	108.17446	36	Restaurant	Seblak gholin	Gg.cipta karya 7 kebon kopi lapang cibogo
+-6.77889	108.10306	39	Other places	Ci Pangarakan	Sumedang
+-6.77898	108.17760	49	Other places	Karisma Pajajaran Property	Jalan Raya Heuleut 30
+-6.77954	108.17734	28	School	SMP Negeri 2 Panyingkiran	Majalengka
+-6.77972	108.16778	36	Other places	Bendung Kamun	Majalengka
+-6.77979	108.17702	23	School	Yayasan Al - Anshar	Jl. Raya Taneuh Beureum Blok Sabtu Rt. 005 Rw. 002 Desa Kulu
+-6.78056	108.18131	30	School	Pondok Pesantren Miftahul Muta'alimin	cikenong, Jalan Raya Heuleut, Heuleut
+-6.78074	108.11134	24	Park	Citengah Sumedang, West Java Indonesia	Citengah
+-6.78077	108.11629	15	Government office	Desa Karyamukti Kabupaten Sumedang	Jl. Karyamukti No. 07 Desa Karyamukti Kecamatan Tomo
+-6.78112	108.13194	40	Other places	Pasir Batu	Sumedang
+-6.78128	108.17660	58	Other places	Percetakan BNJ Digital Printing	Majalengka
+-6.78163	108.17060	39	Other places	Pusat Grosir Kelapa Hijau Dan Kelapa Muda Majalengka	Jl. Siliwangi Blok Kamun No.17 Desa Liangjulang, Kec.Kadipat
+-6.78214	108.17062	11	Beauty and barber	Essenzo Nusantara	Jalan Siliwangi No.57 Rt/Rw 002/003 Blok Kamun
+-6.78217	108.11551	36	School	SDN Bantargintung	Sumedang
+-6.78238	108.17462	26	School	SDN Heuleut I	Majalengka
+-6.78249	108.17072	14	Shop	Kantor Apache Majalengka	Jalan Siliwangi 18
+-6.78257	108.17157	49	Other places	Karisma Pajajaran Property	Jalan Raya Heuleut 30
+-6.78274	108.17503	29	Other places	Pondok Pesantren Mansyaul Huda Kadipaten	Jl. Pesantren No. 728 Heuleut Kadipaten
+-6.78397	108.10145	7	Shop	Nadya Furniture	Dusun Caricangkas RT02 RW04 No.21
+-6.78408	108.17152	0	Car and motorbike	Berdikari Kadipaten	Jalan Siliwangi 11
+-6.78408	108.17152	71	Other places	Dio Berdikari Motor Kadipaten	Jalan Siliwangi 11
+-6.78418	108.17142	2	Hospital	Puskesmas Kadipaten	Jl. Siliwangi No.11
+-6.78470	108.17149	30	Other places	USG Majalengka	Jalan Siliwangi 44
+-6.78470	108.17149	49	Car and motorbike	PT. Honda Berdikari mitra jaya motor	Majalengka
+-6.78480	108.17133	41	Other places	SMKN 1 Kadipaten	Jl. Siliwangi No.30 Blk. Kamun
+-6.78505	108.17105	2	School	SMK Negeri 1 Kadipaten	Jalan Siliwangi 30
+-6.78567	108.17233	4	Mosque	Masjid Nurul Amal	Jl. Siliwangi RT03/RW11, Blok Jamiasih, Liangjulang, Kadipat
+-6.78577	108.17058	9	Shop	Rosi Outlet	Jl. Liangjulang
+-6.78632	108.17282	3	School	Jamiasih	Jalan Siliwangi
+-6.78667	108.17305	35	Other places	GrosirKelapa Hijau Majalengka	Jl Siliwangi Blok Kamun RT 3 RW 3 Desa Liangjulang Kecamatan
+-6.78683	108.17313	26	Shop	Raka Cellular	Jalan Siliwangi 11
+-6.78683	108.17313	29	Restaurant	Ali Tobacco	Teluk Jambe Selatan
+-6.78692	108.17219	52	Beauty and barber	Treatmeesalon	Liangjulang kamun kadipaten
+-6.78755	108.17478	15	Government office	Kantor Kecamatan Kadipaten	Jl. Raya Heuleut No.2
+-6.78768	108.17322	-23	Alfamart	Alfamart Liangjulang	Jl. Liangjulang No.104
+-6.78777	108.17360	38	School	Ra Al Khalifah	Majalengka
+-6.78780	108.17367	53	Other places	Desy Wedding Mua Majalengka	Desa Heuleut blok sabtu
+-6.78783	108.17892	14	School	SMP Plus Wardatul Jannah	Jalan Pesantren Blok Jumaah RT. 001 RW. 005
+-6.78825	108.17312	29	Mosque	Masjid Al-Haqq Persis	Jalan Liangjulang
+-6.78833	108.10167	37	Other places	Ci Peles (vattendrag i Indonesien, lat -6,79, long 108,10)	Sumedang
+-6.78898	108.17452	24	Government office	kantor Desa Liangjulang	Jl. Kh. Abdul Halim
+-6.78941	108.17487	8	School	Formadiksi Instbunas	Jalan Siliwangi 121
+-6.78953	108.17516	39	Shop	Harmony Music Studio and Store	Kode Pos 45452, Jl. Siliwangi No.113, RT.003/RW.005
+-6.79028	108.17525	21	Government office	Kantor DSE Cimanuk Cisanggarung	Majalengka
+-6.79036	108.17641	1	School	Institut Budi Utomo Nasional	Jl. Siliwangi, Ds. Heuleut, Kec. Kadipaten
+-6.79056	108.13832	41	Other places	Pasir Pajagan	Sumedang
+-6.79080	108.16803	63	Other places	PB RHM	Blok 2 samping KUA Kec panyingkiran kab Majalengka
+-6.79108	108.16829	65	Travel	Holiday Tour and Travel	Jl. Desa Blok 1, Jl. Desa Leuwiseeng No.14, RT.01/RW.01
+-6.79113	108.17644	37	Other places	Universitas Majalengka	Jalan KH Abdul Halim No 103, Majalengka
+-6.79138	108.16943	39	Car and motorbike	Tbe Service Hp	blok 2
+-6.79142	108.17469	41	Other places	Gardu Induk Kadipaten	Majalengka
+-6.79167	108.15584	39	Other places	Pasir Tege	Sumedang
+-6.79168	108.16682	54	Other places	Pondok Pesantren Al Anwar Leuwiseeng	Jl. Kaum No.37, RT./RW/RW.008/004
+-6.79199	108.17691	62	Car and motorbike	Fariz Jaya Motor	Majalengka
+-6.79215	108.17809	26	Hotel	Perum Griya Asri	Jl. Kh. Abdul Halim No.60
+-6.79234	108.17746	26	Other places	Restu Bunda - Mebeul Kadipaten	jl.kh abdulhalim no 115, heuleut-kadipaten
+-6.79273	108.18407	35	Shop	Mantri Jaya Bird Farm	Babakan Waru
+-6.79320	108.16839	20	Sport	Lapang Bola Desa Leuwiseeng	Jl. Desa Leuwiseeng
+-6.79396	108.18449	44	Shop	Dee Mila Makeup Wedding	Babakan Waru No 062 Blok, RT.003/RW.005
+-6.79425	108.18035	53	Other places	Pondok Pesantren Bani Amin	Jl. Kh. Abdul Halim No.60
+-6.79512	108.12445	37	Other places	Gunung Congkang	Sumedang
+-6.79567	108.10090	43	Other places	Cilengar City	Tomo
+-6.79597	108.18046	49	Beauty and barber	Hayati Salon Andir	Jalan Siliwangi
+-6.79612	108.16536	38	Other places	Ci Deres	Majalengka
+-6.79638	108.18056	6	Hospital	Klinik 24 Jam Medika	Jl. Siliwangi No.60
+-6.79660	108.18068	0	Restaurant	Kerang BaHe	Jl. Siliwangi Andir No.60
+-6.79665	108.18060	42	Restaurant	Liena Cakes	Klinik 24 Jam Panyingkiran Medika, Dekat bahe seafood, Jl. D
+-6.79794	108.18140	26	Restaurant	Ichi Bento Restaurant	Jalan Siliwangi 28
+-6.79797	108.16881	43	Shop	Desy Shop	Unnamed Road
+-6.79813	108.18213	46	Other places	Puri Kencana Kartini	jl siliwangi, panyingkiran, majalengka
+-6.79915	108.18200	46	Other places	Pusdiklat Satpam PT Cahaya Tangguh Perkasa	Jl. Siliwangi No.007
+-6.79968	108.18019	40	Other places	BTN AndiR PanyingKiRan	Majalengka

@@ -1,0 +1,339 @@
+-7.00099	109.05114	45	Shop	Black White Cloth	Jl. Taman Sirna Raga No.10
+-7.00120	109.05268	27	Sport	Lapangan Sepak Bola Pagerbarang	Tegal
+-7.00128	109.01668	29	Other places	SMPIT Sofwaniyah	Jl. Jembatan Pager Ayu Jatirokeh, Songgom
+-7.00128	109.01668	53	Other places	Cah jatirokeh	jalan faisol jatirokeh
+-7.00129	109.01668	41	Other places	Pondok Pesantren Salafiyah Al Falah Jatirokeh-Songgom-Brebes	Brebes
+-7.00169	109.01648	30	Other places	syifakosmetikjatirokeh	jalan raya barat jatirokeh depan penjahit muslim
+-7.00205	109.00876	51	Other places	Make up TGR Tika griya rias	Tegallurung kidul
+-7.00219	109.08504	51	Other places	Agen Ayam Potong Muji Jaya	Slarang Lor RT 01/005
+-7.00262	109.09972	71	Other places	suratulem	Desa Dukuhdamu Rt.03/Rw.01 Kec. Lebaksiu Kab. Tegal - Jawa T
+-7.00268	109.04747	49	Other places	Man 2 Tegal	Jalan Gamprit 1
+-7.00302	109.05389	3	School	SMA Negeri 1 Pagerbarang	Jl. Raya Utara Pagerbarang
+-7.00441	109.06817	43	School	Majelis Dzikr Ihyaul Maut	Tegal
+-7.00447	109.05167	5	Mosque	Masjid Besar Baitul Mutaqin Pagerbarang	Jl. Taman Sirna Raga No.13
+-7.00491	109.05360	49	Other places	Laundry Asisten GOSOK	jalan raya pagerbarang margasarai
+-7.00500	109.09678	54	Other places	Wallpaper dinding tegal	ds.slrangkidul kec.lebaksiu. kab.tegal
+-7.00528	109.05349	10	Restaurant	Kedai nasi goreng sederhana wa dalban	jl.raya surokidul kec,pagerbarang
+-7.00541	109.05470	28	School	SD Negeri Pagerbarang 01	Tegal
+-7.00587	109.03586	26	Government office	Desa Karanganyar Kec.Pagerbarang Kab.Tegal	Jl.KH.Ma'shum No.1 Desa Karanganyar Kec.Pagerbarang
+-7.00588	109.05579	30	Other places	Polsek Pagerbarang	Jalan Raya Timur, Pagerbarang 52462
+-7.00590	109.03885	53	Other places	MTs Darussalam Karanganyar	MI Darussalam, Jl Kh Mashum Karanganyar, Kec Pagerbarang, Ka
+-7.00613	109.04163	17	Shop	Pasar Karanganyar Pagerbarang	Tegal
+-7.00620	109.03969	49	Other places	Darussalam123	Karanganyar Kec.Pagebarang
+-7.00627	109.05350	25	Bank	BRI Unit Pagerbarang	Jl. Raya Sel
+-7.00640	109.05609	16	Government office	Bpp Kecamatan Pagerbarang	Tegal
+-7.00679	109.05334	70	Other places	Sabun HNI Original	Jalan Pramuka 4
+-7.00701	109.01393	41	Other places	Kampung Baru Kebonan	Jalan Raya Jati Rokeh
+-7.00702	109.06744	33	Health	Bidan Sri Sunarti	Tegal
+-7.00710	109.05321	33	Other places	KUA Kecamatan Pagerbarang	Jl. Raya Sel. No.5
+-7.00713	109.08913	45	School	Min 1 Tegal	Tegal
+-7.00720	109.06626	25	School	SMPN 1 Pagerbarang	Jl. Raya Sel. No.42
+-7.00728	109.06718	26	Other places	Puskesmas Pagerbarang Kab.tegal	jl.raya desa randusari
+-7.00728	109.06718	33	Other places	Puskesmas Pagerbarang Kab.tegal	jl.raya desa randusari
+-7.00784	109.07230	50	Other places	blessing music studio	Randusari Rt3/4
+-7.00855	109.04615	47	Other places	GP ANSOR Pagerbarang Dukuh	Jalan Gamprit 1
+-7.00863	109.05348	62	Other places	Pengobatan Patah Tulang H Zaenal	Jl. Margasari - Jatibarang No.2
+-7.00869	109.04613	40	Other places	MAN 2 Tegal	Jl. Gamprit No.1
+-7.00881	109.04561	35	Cafe	Es Kelapa Muda Almubarok SP	Tegal
+-7.00883	109.01234	53	Other places	Zahits Photo Studio - Jatirokeh Brebes	Jl. Raya jatirokeh
+-7.00972	109.06847	39	Other places	Apotek Randusari Farma	Desa Randusari
+-7.00978	109.04148	6	Mosque	Masjid Jami' Al Ikhlas KRPGB	RT.03/RW.01
+-7.00998	109.08677	16	Church	Baitul Mukaromah Mushala	Tegal
+-7.01010	109.05344	4	Restaurant	Warung Sate Piralas	Depan Pertashop, Desa Rajegwesi, Jl. Margasari - Jatibarang
+-7.01094	109.09026	54	Other places	Balik Ndesa	Jl. Semboja - Desa Semboja - Kec. Pagerbarang - Kab. Tegal
+-7.01123	109.06892	12	Mosque	Masjid Nurul Huda	Jl. Raya Randusari No.37
+-7.01124	109.09042	29	Other places	Berkah Teknik	Jl. Slarang Kidul No.55
+-7.01149	109.00494	51	Other places	FKMBI	MUSHOLLA BAITUL ITTIHAD
+-7.01151	109.00493	53	Other places	Bumbu Runcing	\nDusun Rawalumbu Rt 03/05 Desa Geger kunci,Kec Songgom,Breb
+-7.01151	109.04391	47	Other places	GP ANSOR Pagerbarang Dukuh	Jalan Gamprit 1
+-7.01174	109.00924	14	Shop	Berkah Yusip Cell	Geblug, Jatimakmur
+-7.01181	109.00552	16	Hotel	Jatimakmur Songgom Brebes	Brebes
+-7.01239	109.06921	46	Other places	Pasar Ketembreng	Jalan Raya, RT.05/RW.03
+-7.01248	109.06914	24	Restaurant	Pecel lele LALA	Jl. Raya Randusari-balapulang (Pasar Ketembreng Randusari)
+-7.01302	109.09041	32	School	SD Negeri Slarang Kidul 01	RT.04/RW.04
+-7.01341	109.09205	26	Mosque	Masjid Jamie Darussalam	Tegal
+-7.01343	109.06965	14	Restaurant	Nasi Ponggol Jati Rakyat	Desa Randusari RT 8 RW 3
+-7.01347	109.09076	72	Car and motorbike	Bospurel Garage	Depan Apotik Slarang Farma, Rumah No.02, RT.06/RW.03
+-7.01348	109.06018	33	School	SDN Jatiwangi 2	Tegal
+-7.01350	109.00548	14	Government office	Pemerintah Desa Jatimakmur	Desa Jatimakmur
+-7.01423	109.05359	57	Other places	Agen Bis Sinar Jaya Rajegwesi	Pekauman Kulon
+-7.01459	109.09022	27	Other places	Wallpaper Tegal Brebes	Jl. Slarang Kidul
+-7.01486	109.05369	41	Shop	Distronine Store	Jl Raya Pagerbarang No.Desa
+-7.01579	109.05499	37	Cafe	Warung Rujak Ibu Ru	rajegwesi
+-7.01582	109.05347	28	Restaurant	Sega Warsa Pagerbarang	Tegal
+-7.01599	109.05868	48	Other places	Kantor Urusan Agama (KUA) Pagerbarang	Tegal
+-7.01611	109.05939	14	Cafe	Warung Ridho Ingsun	Sidomulyo RT 06 / RW 02
+-7.01618	109.05389	18	Shop	Amira cell	Tegal
+-7.01618	109.05389	35	Other places	Padepokan Santri Wonk Alus	Jl Rimbani No 38 Rt 02 Rw 02 Desa Srengseng - Kec Pagerbaran
+-7.01633	109.05476	33	Restaurant	Sate Koyor Ibu Robiah	Unnamed Road
+-7.01671	109.07140	39	Other places	Suskoco Sachid Sh Mh Mm	jalan Raya randusari Mulyoharjo kecamatan Pagerbarang Kabupa
+-7.01697	109.00737	23	Health	Apotek Sahabat Farma | Brebes	Jl. Raya Jatirokeh No.40 Kec.Songgom Kab.Brebes (depan Indom
+-7.01849	109.05222	31	Restaurant	Toko Sembako DANU MERTA	Tegal
+-7.02029	109.06976	31	Shop	IP Music Studio	Jati Wangi
+-7.02043	109.07397	19	Mosque	Masjid Jami Baiturrohman	Tegal
+-7.02094	109.05328	31	Sport	Lapangan Bola Desa Rajegwesi	Tegal
+-7.02180	109.07666	56	Other places	PT Raja Fahad jaya	Jatibarang balapulang
+-7.02181	109.07545	31	Government office	Balaidesa Mulyoharjo	Tegal
+-7.02332	109.07162	20	School	Ponpes Sholahuddin Tegal	Jl. Raya Mulyoharjo
+-7.02362	109.09052	41	Shop	Wartel Semboja Indah	Jalan Semboja
+-7.02521	109.08933	23	Government office	Balai Desa Semboja	Jl. Semboja No.12
+-7.02628	109.00413	40	Other places	Songgom Berkibar	Songgom Berkibar, Songgom, Songgom lor, Songgom, Brebes
+-7.02747	109.06624	27	Other places	SMAN 1 Pagerbarang	Jl. Raya Utara Pagerbarang, Pagerbarang Kabupaten Tegal
+-7.02868	109.08954	14	School	Ma'had Darul Musthofa Al Mujtaba	Jln.Darul Musthofa
+-7.02944	109.00064	5	School	SDN Songgom 04	Jalan Raya Jati Rokeh 78
+-7.03089	109.00119	43	Mosque	Mushola Baitul Ulya	Brebes
+-7.03162	109.07674	52	Car and motorbike	Major motor	Jl jatibarang - margasari desa sidomulyo barat
+-7.03187	109.00076	19	Sport	Lapangan Bola Sokadana Songgom Lor	Songgom lor Kec.Songgom kab Brebes
+-7.04120	109.07124	43	Other places	Kastiyol Agro Farm	Pagerbarang Kel., Pagerbarang, Tegal Kabupaten, Indonesia
+-7.04189	109.09843	22	Restaurant	Warung Makan Sederhana	Jl. Jurusan Jatibarang
+-7.04268	109.03120	5	School	SD Negeri Srengseng 02	Desa Srengseng 001/003, Kecamatan Pagerbarang
+-7.04327	109.04752	46	Other places	P3G	sekretariat P3G RT 01/RW 04 grumbyang,Srengseng,pagerbarang
+-7.04407	109.09914	15	Mosque	Masjid jami Al Mujahidin	Jl balapulang raya
+-7.04433	109.02591	25	Government office	Kuburan Kulon	Tegal
+-7.04457	109.03075	39	Shop	Rizki AL Mulk Srengseng	Tegal
+-7.04468	109.02707	28	Minimarket	Zeni Cell	Margasari
+-7.04479	109.09956	38	Restaurant	AL carbon kevlar	Tegal
+-7.04497	109.02932	5	Government office	Balai Desa Srengseng	Jl. Mawar No.70, RT.02/RW.02
+-7.04503	109.03079	35	Other places	SMAN 1 Pagerbarang	Jl. Raya Utara Pagerbarang, Pagerbarang Kabupaten Tegal
+-7.04512	109.03065	6	Mosque	Masjid Jami Nurul Amal	Jl. Margasari - Jatibarang No.16
+-7.04524	109.02987	4	Shop	Syifa Cell	Jl. Mawar No.9, RT.01/RW.02
+-7.04656	109.02454	52	Other places	SDN Jatilaba 04	Tegal
+-7.04671	109.02440	6	Mosque	Masjid Darun Ni'mah	Jl. Raya Jatilaba, RT.02/RW.11
+-7.04741	109.02602	2	Restaurant	Kedai Kantil	Jl. Antasena Raya No.14, RT.03/RW.03
+-7.04762	109.03000	26	Government office	Balai Desa Jati Laba	Jatilaba
+-7.04798	109.02830	62	Other places	Mas Dony	Jalan Antasena Raya 10
+-7.04837	109.02852	69	Beauty and barber	Pangkas Rambut 4.20 !	Jl. Antasena Raya No.24
+-7.04845	109.09927	61	Other places	Balakurawa Sablon dan Percetakan	Tegal
+-7.04851	109.02859	24	Shop	Ahlam Cell (master of repair ponsel)	Jl. Antasena Raya
+-7.04852	109.02940	28	Other places	Jedag-Jedug Bisnis	Jatilaba 02/12 no5
+-7.04871	109.03057	15	Government office	Koperan jedug wetan	jatilaba
+-7.04874	109.09834	29	Mosque	Mushola Baitus Salam	Jl. Modes Balapulang Wetan
+-7.04930	109.09780	33	Sport	Green Futsal	Jl. St. No.55
+-7.04933	109.03167	2	Shop	Arfan Cell	Jalan Margasari 3
+-7.04945	109.02959	43	Beauty and barber	Pangkas Rambut RAMORA	Jl. Jatilaba No.RT 01/11
+-7.04951	109.09785	17	Shop	Pasar Balapulang	Jl. St
+-7.04964	109.09630	50	Other places	Stasiun Balapulang	
+-7.04964	109.09812	3	Restaurant	Toko Emas Mulia Jaya Putra	Jl. St. No.177
+-7.05000	109.08298	21	Restaurant	Waroéng Kagét Balapulang - Brug Gantung	Jalan Raya Barat 6
+-7.05000	109.08298	38	Other places	Arie Cellular	ARIECELLULAR
+-7.05012	109.02931	7	School	RA Muslimat NU 39	Jl. Margasari - Jatibarang
+-7.05029	109.02923	27	Cafe	Sor Kersem Nevill	Tegal
+-7.05034	109.09862	3	Pharmacy	Apotik Balapulang	JL. Stasiun, No. 165, Balapulang
+-7.05042	109.09866	5	Cafe	Kedai TrotoarT	Jl. St
+-7.05076	109.09885	58	Beauty and barber	Yan Salon	Jl. Nasional 6
+-7.05079	109.09880	9	Restaurant	Warung Makan Mba Nok	Jl. Raya Balapuang
+-7.05084	109.02988	26	Sport	Lapangan Jatilaba	Tegal
+-7.05100	109.09803	34	Hotel	GBI Balapulang	Tegal
+-7.05123	109.09865	28	Bank	Bank Rakyat Indonesia	Jalan Raya Barat Lebaksiu
+-7.05125	109.09872	22	Bank	Bank BRI Unit Balapulang	Jl. Nasional 6
+-7.05132	109.09864	48	Travel	Agen Bus Sinar Jaya Balapulang	Tegal
+-7.05176	109.09695	41	Shop	Panda Mebel	Jl.Stasiun RT/RW: 002/002,NO 14
+-7.05184	109.09848	45	Minimarket	Toko Asli Sung	Jl. Tegal - Cilacap No.42
+-7.05221	109.09872	-15	Indomaret	Indomaret Balapulang Kulon	Jl. Raya Balapulang, RT.06/RW.01
+-7.05228	109.09811	56	Other places	Spot Studio Foto	Jl. Merpati No.12
+-7.05241	109.09669	49	Other places	Lapangan olahraga	Tegal
+-7.05248	109.09987	6	Shop	Jati indah furnitur	Jl. Agus Salim No.Desa
+-7.05255	109.09864	27	Restaurant	Warung Sate Usman	Jl. Raya Balapulang - Banjaranyar Kel
+-7.05261	109.09967	32	Mosque	Mushola Nurul Janah	Jl. Agus Salim
+-7.05264	109.09745	23	Hospital	Klinik Pratama Rawat Inap Mutiara	Tegal
+-7.05269	109.09865	8	Restaurant	D'Kriuk Chicken Balapulung	Jl. Tegal - Cilacap No.16
+-7.05271	109.09955	8	Shop	Devy Fashion Store	Jl. Kh Agus Salim No.1, RT.002/RW003
+-7.05308	109.09854	12	Shop	Grand Media Stationery	Jl. Raya Pramuka No.66A
+-7.05386	109.08105	39	Other places	Arie Cellular	ARIECELLULAR
+-7.05392	109.09837	16	Government office	Telkom Balapulang	Jalan Pramuka 54
+-7.05478	109.06609	26	Clinic	Totok saraf Tsjb	totok saraf tsjb Cibunar balapulang
+-7.05505	109.09866	5	School	SD Negeri Balapulang Kulon 05	JL Raya Selatan Balapulang, Balapulang
+-7.05529	109.09819	29	Other places	Polsek Balapulang	Jl. Raya Jejeg - Balapulang
+-7.05536	109.09940	12	Government office	UPTD DPU Kecamatan Balapulang	Jl. Mangga No.42
+-7.05542	109.09810	5	Restaurant	Toko Mas Mulia Jaya Balapulang	Pasar Balapulang
+-7.05571	109.08186	40	Other places	Dukuh Mangir Balapulang Kulon-TEGAL	Jl.Mulia, Dukuh Mangir, Balapulang, Balapulang Kulon, Kec.Ba
+-7.05571	109.09943	6	Cafe	Kedai Mabrook	Jalan Mangga 1
+-7.05583	109.08392	49	Other places	Hutan Jati	Balapulang
+-7.05617	109.09413	20	Shop	Lion Parcel Balapulang	Jl. Veteran No.1, RT.05/RW.03
+-7.05652	109.09701	27	Other places	Puskesmas Balapulang	Jl. Veteran No.1
+-7.05666	109.09794	28	Restaurant	Bumbu Kering Martabak	Jl. SDN 1 Lebaksiu
+-7.05678	109.09756	71	Other places	Griyaasri Balapulang Kulon	Jalan Raya Tegal-Purwokerto 1
+-7.05727	109.09757	20	School	TK Tunas Rimba	Tegal
+-7.05745	109.09791	11	Government office	Kantor KPH Balapulang	Balapulang-Tegal
+-7.06209	109.03718	32	Other places	Danau Beko Margasari, Tegal, Jawa Tengah	Jatilaba, Kec. Margasari, Tegal, Jawa Tengah 52463
+-7.06565	109.03769	33	School	SDN Karangdawa 02	Tegal Kabupaten
+-7.06721	109.03714	12	Mosque	Masjid Al Mujahidin	Jl. Kedawung
+-7.06765	109.03339	5	Government office	Kantor Kepala Desa Karangdawa	Jl. Karang Dawa No.5
+-7.06805	109.04258	53	Other places	Arsy Zam Zam	jln.angrek 3 karangasem,karangdawa,margasari
+-7.06821	109.03940	38	Minimarket	Tresno Coklat	Tegal
+-7.07192	109.03604	26	School	MI Asy-Syafiiyah 01 Karangasem	Karangdawa
+-7.07258	109.03457	-20	Alfamart	Alfamart karangdawa	Jl. Margasari - Jatibarang, RT.02/RW.01
+-7.07267	109.00623	28	Minimarket	Agen Brilink Ilham	Jalan
+-7.07325	109.01105	69	Other places	Malu Studio	Tegal
+-7.07354	109.03343	54	Other places	Pondok Pesantren Assafiyah	JL Raya Karangasem - Margasari
+-7.07357	109.04105	68	Other places	KARWET.Karang Asem Wetan	Tegal
+-7.07381	109.03812	5	School	SD Negeri Karangdawa 03	JL. Anggrek, No. 1 RT. 2 RW. 3, Karangasem, KarangdawaMargas
+-7.07419	109.08727	2	Shop	PT Pusat Hebel Bata Ringan Indonesia	Jl. Raya No.RT.04, RT.04/RW.01
+-7.07454	109.01537	41	Other places	Lapangan Desa.kalisalk	Tegal
+-7.07499	109.01277	32	Other places	Balai Muhammadiyah Kalisalak	Jl. Kalisalak - Margasari No.46, RT.01/RW.08
+-7.07533	109.08701	14	School	SDN Surokidul 03	Jalan Raya Jatibarang - balapulang Km 2
+-7.07533	109.08701	29	Other places	SD Negeri Banjaranyar 03	Jl.Raya Timur Banjaranyar Kecamatan Balapulang Kabupaten Teg
+-7.07536	109.01748	41	Other places	Lapangan Desa.kalisalk	Tegal
+-7.07542	109.01404	35	Other places	Danau Beko Clinguk Margaayu Margasari	Marga Ayu
+-7.07546	109.01408	43	Other places	Jembatan Fanvora	jln.kh.abdul latif
+-7.07569	109.01577	23	Mosque	Musholla Baetul Mu'minin	Jalan
+-7.07589	109.08699	7	Cafe	Konangan Balane	Jalan Raya Tegal Purwokerto, Balapulang Kulon ( Komplek Perh
+-7.07603	109.08752	31	Other places	Madrasah Kaligimber	Jalan Nasional Gg. 6 No.66A
+-7.07674	109.08646	21	Restaurant	PT Jordan Bakery Tegal	Jalan Baladulang
+-7.07714	109.04884	67	Other places	Bulake Ki Kasid	Jl. Bukasari
+-7.07745	109.08649	5	School	SMP Negeri 2 Balapulang	Jl. Raya
+-7.07797	109.04876	11	Mosque	Masjid Bukasari	Tegal
+-7.07977	109.04829	36	School	MI Hidayatul Mujahidin	Jl. Bukasari
+-7.08036	109.04847	7	School	SDN Jembayat 03	Jl. Bukasari, RT.1/RW.10
+-7.08051	109.04877	32	Shop	MH Screen Printing	Jl. Bukasari
+-7.08053	109.04865	52	Beauty and barber	Pangkas Rambut Skawan	Jl. Bukasari depan SDN No.03
+-7.08194	109.08422	4	Gas station	Taman Rusa Spbu Banjaranyar	Tegal
+-7.08333	109.08298	67	Other places	Avena-Fit	Danasari, Banjaranyar, Kec. Pekuncen, Kab. Banyumas
+-7.08466	109.08334	29	School	TK Pertiwi	Sebelah utara balai No.02, RT.06
+-7.08475	109.04776	25	Mosque	Masjid Dukuh Gayam	Jembayat
+-7.08526	109.08209	50	Other places	Tikungan Banjaranyar	Banjaranyar
+-7.08557	109.07498	46	Restaurant	Jajan Pelosok	RT.3/RW.2
+-7.08559	109.07315	39	Other places	Arie Cellular	ARIECELLULAR
+-7.08566	109.07097	31	Mosque	Masjid Baiturrokhim	Tegal
+-7.08589	109.08322	-24	Alfamart	Alfamart	Jl. Raya Banjaranyar, RT.06/RW.02
+-7.08597	109.05269	51	Other places	Vr Project Jembayat	Desa jembayat rt 01 rw 01 no 16
+-7.08606	109.05207	27	Mosque	Masjid At Taqwa	Jl. Tegal - Cilacap
+-7.08654	109.05050	43	Other places	Salkat Laundry Tegal	Tegal
+-7.08660	109.05841	26	Mosque	Masjid Cilangkap Jembayat	Tegal
+-7.08661	109.07698	6	Shop	Edwin Distro & Edwin Cloth	Jl. Tegal - Cilacap, RT.06/RW.05
+-7.08664	109.07557	4	Mosque	Mesjid Nurul Islam	Jalan Raya Banjaranyar
+-7.08669	109.07226	7	School	SD Negeri Kaliwungu 01	Raya Kaliwungu
+-7.08669	109.07462	9	Restaurant	Rumah Makan Ibu Ina Ayam Goreng	Raya Kaliwungu No.9, RT.1/RW.2
+-7.08672	109.07245	13	Government office	Pemdes Kaliwungu	Desa Kaliwungu Kecamatan Balapulang
+-7.08678	109.05643	20	Rest area	Rest Area Rancakeling	Tegal
+-7.08688	109.08071	56	Other places	SD Negeri Banjaranyar	Tegal
+-7.08710	109.07125	46	Other places	Abu Shifan Therapy	Rumah Therapy Stroke Abu Shifan\nDs. Kaliwungu Blok Sawo Rt
+-7.08711	109.06784	10	Bank	Bank Pembangunan Daerah Jawa Tengah	Jalan Raya Margasari 58
+-7.08722	109.08191	12	Mosque	Masjid Jami' Nurul Islam	JL. Margasari - Slawi‎
+-7.08742	109.08552	1	School	SMK Negeri 2 Slawi	Jl. Jendral A. Yani Procot Slawi Kab.Tegal Indonesia
+-7.08753	109.08247	8	Restaurant	MM Cipta Sari	Jalan Raya
+-7.08760	109.04469	64	Other places	Showroom Mumin Motor	JL. Raya
+-7.08764	109.08307	1	Restaurant	Pasar Banjaranyar	Jl. Tegal - Cilacap
+-7.08781	109.04756	23	Cafe	Copyou	Raya
+-7.08782	109.05549	29	Other places	Smk Bina Nusantara Mandiri Bisma	RANCA KELING NO. 1
+-7.08812	109.04251	23	School	Mts Nurul Ulum	Jl. Raya Jembayat - Margasari
+-7.08851	109.05031	36	Cafe	Pos Spa	03, jl.Cendana 2 No.RT 03
+-7.08894	109.04926	50	Travel	Travel Jembayat	jl cendana No.rt 04/03, RT.03/RW.04
+-7.08924	109.08723	26	Restaurant	Nasi Goreng Sugiono Retak	Banjaranyar
+-7.08933	109.08773	10	Shop	Bian Toys	Jl. Raya Banjaranyar
+-7.08944	109.08726	0	School	SMA Negeri 1 Balapulang	Tegal
+-7.08945	109.06525	68	Other places	Tanah Jatilawang	Tegal
+-7.08947	109.02534	17	Restaurant	Pt Kenlee Margasari	margasari
+-7.09031	109.04767	29	Hotel	Majlis Ta'lim Na'am Jembayat	Jembayat
+-7.09038	109.04887	28	Restaurant	Warung Sate Tanuji	Tegal
+-7.09064	109.05272	34	Cafe	Warkop Rizal Joke	Jl. Ranoa
+-7.09094	109.09276	42	Beauty and barber	Bengkel Cantik	Tegal
+-7.09102	109.09320	35	Shop	NJ Bordir Computer dan Alkap Sekolah	Tegal
+-7.09116	109.09352	32	Shop	Ayu Lestari Variasi	Jl. Raya Banjaranyar
+-7.09125	109.02506	53	Other places	Tpk.Perhutani Margasari	Unnamed Road
+-7.09133	109.09402	33	Restaurant	Mie Ayam Mali Jaya	Tegal
+-7.09138	109.08884	58	Other places	Gardu Induk Balapulang PLN	Tegal
+-7.09166	109.05385	24	Mosque	Masjid Darussalam	jembayat
+-7.09176	109.02557	43	Shop	Optik Riski Margasari	Jl. Tegal-Bumiayu, Margasari, Kec. Margasari, Kab. Tegal, Ja
+-7.09191	109.02554	34	Other places	JaLLsung production	Jl.Raya Utara Desa, No No.KM.01
+-7.09193	109.02352	46	Other places	Stasiun Margasari	Tegal
+-7.09199	109.02549	14	Shop	Pkbm Setia Bhakti Margasari	Jl Raya Utara Margasari km 01
+-7.09202	109.09361	28	Sport	Lapangan Batuagung	Tegal
+-7.09229	109.02590	46	Shop	TB. Surya Tani	Tegal
+-7.09229	109.09375	27	School	SD Negeri Batuagung 01	Tegal
+-7.09240	109.02367	1	Cafe	Kedai Konangan	Jl. Raya Margasari
+-7.09242	109.02792	7	Bank	Pegadaian Margasari	Jl. Tegal - Cilacap
+-7.09243	109.02360	46	Other places	Jawa Dwipa Printing	Tegal
+-7.09244	109.02736	39	Restaurant	Warung Mie Ayam dan Bakso 89	Jl. Raya Tegal - Purwokerto
+-7.09245	109.02586	15	Travel	Pangkalan Bis Margasari	Tegal
+-7.09245	109.02731	11	Shop	Gita Busana	Jl. Raya Jembayat - Margasari
+-7.09249	109.02724	6	Shop	Toko Baru Margasari	Wa O&l2lllOO74O, Jl.Depan Pasar Margasari Desa No.24
+-7.09249	109.02843	4	Bank	Bank BRI Unit Margasari	Jl. Bisma
+-7.09250	109.02696	19	Restaurant	Pondok Bakso H. Munawir	Jl. Raya Tegal - Purwokerto
+-7.09261	109.02658	14	Shop	Pusat Gadai Indonesia - Margasari	Jl. Raya Margasari RT. 001 RW. 01
+-7.09266	109.02525	24	Pharmacy	Apotek Berkah Farma	Jl. Raya Margasari No.62
+-7.09266	109.02530	18	Car and motorbike	Toko Tunas Karya	Jl. Raya Margasari No.58
+-7.09268	109.02487	12	Shop	Hani Salon	Jl. Raya Margasari No.62
+-7.09271	109.02293	31	Other places	Sekolah Menengah Pertama Muhammadiyah Margasari	Jalan Margasari Raya
+-7.09272	109.02534	14	School	Sd Negeri Kaligayam 02 Kecamatan Margasari	Jalan Anggrek I 1
+-7.09272	109.02534	28	Restaurant	Trie Lee Yoon	Brebes
+-7.09272	109.02534	29	Other places	Danau Beko Margasari, Tegal, Jawa Tengah	Jatilaba, Kec. Margasari, Tegal, Jawa Tengah 52463
+-7.09272	109.02534	33	Other places	Tambah jaya-Bengkel Las	jln raya karangdawa margasari tegal
+-7.09272	109.02534	67	Other places	Kata Kata Remaja	Jalan H Gadung 60
+-7.09272	109.02577	7	Shop	Toko Zulian Busana Store	Jl. Raya Margasari
+-7.09276	109.02596	24	Restaurant	Roti Bakar Margasari	Tegal
+-7.09277	109.02329	5	Mosque	Masjid Ar Rokhmah	Jl. Raya Margasari
+-7.09282	109.02555	-21	Indomaret	Indomaret Margasari	Jl. Raya Margasari Ds. Margasari
+-7.09283	109.02371	39	Other places	Ponpes Ar Rasyid Kesambi	Kesambi Prupuk Selatan
+-7.09283	109.02499	33	Cafe	Kedai Es Cream WAFFEL	Jl. Tegal - Cilacap
+-7.09283	109.02506	13	Restaurant	Rocket Chicken	Jl. Raya Margasari
+-7.09284	109.02300	20	School	SMP Muhammadiyah Margasari	Jl. Raya Barat
+-7.09284	109.02859	27	Other places	Polsek Margasari	Jl. Bisma No.1
+-7.09286	109.02444	68	Other places	Les Baca Ahe Margasari	Tegal
+-7.09287	109.02715	21	Restaurant	Pasar Margasari	Jl. Raya Margasari No.KM.23
+-7.09307	109.00513	47	Cafe	Teras Cafe	Jalan Tentara Pelajar 59
+-7.09315	109.02614	27	Other places	Toko Emas Lilis	Jl. Pendawa
+-7.09316	109.01999	14	Alfamart	Alfamart Alun-Alun Margasari ( Pangkalan Java Trans Travel )	Jalan Raya Margasari Tegal
+-7.09316	109.02202	33	Shop	OPTIK OVA	Tegal
+-7.09326	109.01945	48	Restaurant	Kafe Teras Adhellea	Tegal
+-7.09328	109.02078	41	Other places	KUA Kecamatan Margasari	Jl. Kalisalak - Margasari No.54
+-7.09328	109.02122	35	Restaurant	Lesehan Bebek Terbang	Tegal
+-7.09329	109.02079	9	Hospital	Poned Margasari	Jl Raya Lapangan Barat Margasari
+-7.09331	109.01829	69	Other places	Synergy Property	Jl. Raya Prupuk - Tegal, Pakulaut, Kec. Margasari
+-7.09336	109.01810	36	School	Balai Muhammadiyah Margasari	Tegal
+-7.09336	109.01980	23	Restaurant	Warung Makan Bu Sus	Tegal
+-7.09349	109.01868	25	Shop	Rimba Alam Production	jl raya barat margasari No.5
+-7.09356	109.01754	61	Car and motorbike	Bengkel Motor Farid	Tegal
+-7.09360	109.01503	33	Other places	Pos Indonesia. PT	Jalan Raya Margasari Margasari Kec. Margasari
+-7.09360	109.01672	29	School	SMK Muhammadiyah Margasari	Jalan Raya Pakulaut
+-7.09373	109.01964	42	Other places	SD Islam Alfalah	Tegal
+-7.09380	109.02015	29	Other places	Alun - Alun Margasari	Tangkilan margasari
+-7.09387	109.01954	26	Mosque	Masjid Jami' At-Taqwa Margasari	Tegal
+-7.09387	109.02701	9	School	SDN Margasari 01/03	Jalan Raya Pasar Margasari - Kecamatan Margasari
+-7.09402	109.01995	7	Hospital	Puskesmas Margasari	Margasari Tegal
+-7.09409	109.01967	31	School	SDN Margasari 04	Tegal
+-7.09413	109.02842	17	Restaurant	Toko Swalayan Mini Mart Kud Margasari	Tegal
+-7.09418	109.02567	14	Church	Gereja Katolik St. Fransiskus Xaverius	Jln Bisma margasari
+-7.09426	109.02033	56	Other places	SDN Margasari	Tegal
+-7.09428	109.02566	7	Restaurant	Baso Sukowati Margasari	Jl. Bisma
+-7.09434	109.02560	6	Restaurant	Baso Rudal Soekowati	Jl. Pendawa samping Kantor Kecamatan Margasari, Tegal
+-7.09455	109.02740	3	School	SMP Negeri 1 Margasari	SMPN 01 Margasari, Jl. Lap. Timur
+-7.09462	109.01839	10	Shop	Nazfa Collection	Jl. Abdul Rosul
+-7.09466	109.01726	6	Shop	Toko Mugi Berkah	Jl. Sanjem
+-7.09473	109.01891	14	School	Rumah Belajar Margasari ( Ahe, Ase dan Prisma )	Jl. Abdul Rosul No.06, RT.01/RW.06 Margasari Tegal
+-7.09477	109.01891	39	Travel	Java Trans Travel Margasari	Jl. Abdul Rosul No.06, RT.01/RW.06
+-7.09506	109.02448	8	Restaurant	Warung Makan Selera	Jl. Bisma No.93
+-7.09507	109.02554	6	School	MTS Nu Miftahul Ulum	Jl. Karangjati No.22
+-7.09534	109.02361	1	School	SMK Bhakti Praja Margasari	JL. Lugu No.52463
+-7.09538	109.02306	20	Park	desa margasari	Tegal
+-7.09539	109.02510	51	Other places	MA NU Miftahul Ulum	margasari
+-7.09548	109.02382	7	Restaurant	Pondok Mie Ayam Bakso Solo	Jl. Bisma
+-7.09553	109.02766	28	Restaurant	Agiska LokLok	Tegal
+-7.09572	109.02353	6	School	SD Negeri Margasari 07	Jalan Bisma
+-7.09578	109.01698	59	Other places	Percetakan santo	Jl. Raya Margasari Karangbenda, RT.01/RW.07
+-7.09595	109.01077	36	Other places	SMK Maarif NU Margasari 52	JL.RAYA SELATAN
+-7.09616	109.01035	56	Other places	Klinik dr. Afik	Jalan Raya
+-7.09640	109.01328	37	Hotel	Andrias 2302	Jl. Mertayuda No.84
+-7.09642	109.02602	37	Other places	Radio Margasari	Jln.Cempaka 1, Dk Jl. Karangjati No.48, RT.01/RW.02
+-7.09689	109.02491	48	Restaurant	Lesehan lemprakan	Jalan Margasari 4
+-7.09693	109.01711	49	Other places	Kepriphone - Servis HP dan Paytren Margasari	Karang benda jl sanjem Rt 04 Rw 06 no 12
+-7.09716	109.00945	7	Shop	ABR Furniture	Depan spbu, Jalan raya barat
+-7.09722	109.00995	24	Cafe	Defiz Cafe	Jalan Raya Pakulaut
+-7.09726	109.09270	4	Government office	Balai Desa Batu Agung	Kec. Balapulang
+-7.09730	109.02744	41	Other places	Gereja Katolik St FX Margasari	Tegal
+-7.09733	109.02477	67	Other places	djingga79 Farm	Jalan Margasari 3
+-7.09739	109.02697	7	Mosque	Masjid Baiturrohman	Jl. Wanasari
+-7.09740	109.00926	35	Beauty and barber	Salon I'im	Jalan Raya
+-7.09740	109.00974	-7	Gas station	SPBU Margasari	Jalan Raya
+-7.09741	109.02501	4	Shop	Toko Emas Arjuna Putra Margasari	Jln. Raya Margasari no.81
+-7.09754	109.00977	8	Restaurant	Kupat Dengkil Pak Kidi	Jl. Raya Margasari
+-7.09818	109.00914	61	Beauty and barber	Bella Salon	Perempatan Ajir, Jl. Bisma
+-7.09874	109.01099	14	Cafe	Menyapa Coffe	jl. srigunting
+-7.09874	109.01207	9	Shop	DJoy Cloth	Jl. Sri Gunting
+-7.09904	109.01858	27	School	SD Ma'arif NU marga ayu	Jl. H Utsman RT. 004 RW. 002 Desa Marga Ayu Kec. Margasari K
+-7.09904	109.01858	33	Other places	Warung Gapela dan pijat urut totok jaripetir	jln Garuda pakulaut blok suling Tegal, Indonesia
+-7.09904	109.01858	53	Other places	MWC NU Margasari - Santrine NU	Tegal
+-7.09904	109.01858	63	Car and motorbike	Dodolan motor area tegal	margasari
+-7.09916	109.01429	42	Other places	Raja Ngurak	Jl. Sri Gunting
+-7.09954	109.00732	32	Mosque	Masjid baiturokhim	Tegal
+-7.09980	109.01745	32	Shop	Dunia Tas Margasari	Tegal

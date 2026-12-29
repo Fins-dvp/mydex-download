@@ -1,0 +1,962 @@
+-7.20047	109.08993	41	Other places	Kali Koneng	Tegal
+-7.20094	109.02177	-17	Gas station	SPPBE PT Setia Kawan Gas	Jl. Raya Tonjong No.50
+-7.20172	109.07806	41	Other places	Kali Glempang	Brebes
+-7.20226	109.05453	30	Other places	MA Al Hikmah 1 Benda	Jl. Raya Benda. Belakang Akbid KH Putra Al-Hikmah Ds.Benda K
+-7.20441	109.06229	3	Government office	Kantor Camat Sirampog	Jalan Raya Plank Bumiwan
+-7.20444	109.03917	36	Other places	Kali Glagah (periodiskt vattendrag i Indonesien, Jawa Tengah, lat -7,2	Brebes
+-7.20520	109.05798	6	Hospital	Puskesmas Sirampog	Jl. Raya Sirampog No.Km 09
+-7.20522	109.05666	10	Shop	Jawir Flasher	Jl.gunung kembang kec.sirampog
+-7.20551	109.05482	44	Shop	D'Ns Bird Farm	Benda Sirampog
+-7.20554	109.06467	41	Other places	Alam Sewu Kembang Nursery	Jl.Karang Anyar No.18 RT 03 RW 04 Mendala Kecamatan Sirampog
+-7.20555	109.05538	15	Government office	Kantor KUA Sirampog	Jalan Raya Plank Bumiwan
+-7.20561	109.05882	3	School	SMA Negeri 1 Sirampog	Jl. Raya Sirampog No.Km. 09
+-7.20564	109.05404	53	Other places	UPK DAPM Mandiri	Jl. Manggis Sanganjaya
+-7.20614	109.07515	17	Travel	Mendala Munggangsari sirampog - UMC	jalan raya mendala munggangsari sirampog
+-7.20645	109.06476	35	Other places	MTs Nurul Huda Mendala	Brebes
+-7.20664	109.05351	31	Mosque	Masjid Abdurrouf	Brebes
+-7.20677	109.05338	46	Restaurant	Hanizcake	Brebes
+-7.20760	109.05196	19	School	Ibnu Mas'ud	Benda Sirampog Brebes
+-7.20760	109.05196	24	School	MTs Ma'arif NU 3 Plompong, Sirampog	Kr mangu, Plompong, Sirampog, Brebes
+-7.20760	109.05196	3	School	SMK Al Hikmah 1 Sirampog	Benda, Sirampog, Brebes, Jawa Tengah
+-7.20760	109.05196	5	School	PPTQ Darul Hikmah	Dusun Banjar sari Kel.Manggis Kec. Sirampog\n
+-7.20760	109.05196	5	School	STIT Al Hikmah Benda	Jl. Raya Bulakwungu, Benda, Sirampog, Brebes
+-7.20761	109.05198	18	Sport	Sirampog	Sirampog
+-7.20761	109.05198	27	Cafe	Sewajarnya CAFE	Sirampog, Brebes, Indonesia
+-7.20761	109.05198	28	Other places	Pondok Pesantren Al Hikmah 1 Benda Sirampog Brebes	Jl. Kh. Zaruki No.13, Benda Satu, Benda, Kec. Sirampog, Kabu
+-7.20761	109.05198	3	Hotel	Darul Ghuroba' Alhikmah	Benda Kec. Sirampog Kab. Brebes Jawa Tengah
+-7.20761	109.05198	35	Other places	Pondok Pesantren Muhammadiyah H. Tafsir Sirampog	Alamat : Jl. Raya Gunung Kembang, Des. Manggis, Kec. Sirampo
+-7.20761	109.05198	54	Other places	Sridadi Community	Sirampog
+-7.20806	109.09032	28	Mosque	Masjid Baitussabil	Padanama, Mendala Kec. Sirampog, Kab. Brebes, Jawa Tengah
+-7.20818	109.02125	11	School	MTs Yanuris 2	Balapusuh
+-7.20818	109.02125	34	Other places	Kedai kopi dan jamu"kangen kekasih	pertigaan karangjongkeng selatan,kasihan,purwodadi
+-7.20840	109.05238	29	Other places	MA Takhassus Al Qur'an Darul Hikmah	Dusun Banjar sari, RT 001 Rw 001 Kel. Manggis Kec. Sirampog
+-7.20844	109.07539	2	Hotel	Darul Huffadz Sirampog	jalan raya sirampog, RT 01 RW 01 DESA SRIDADI, kec. sirampog
+-7.20851	109.07896	9	Cafe	Obyek Wisata Bukit Green Hill	Jl. Bumiayu -Tuwel
+-7.20871	109.02130	35	School	MTs Nurul Hikmah Barupring	Brebes
+-7.20879	109.07008	10	Cafe	Kedai Ulva 019	Jl.raya sirampog Karang Anyar No.18 RT 03 RW 04 Mendala Keca
+-7.20879	109.07008	13	Park	Taman Wisata Green Hills Sirampog	Jl Mendala Karang Pucung
+-7.20879	109.07008	16	Travel	Mendala Munggangsari sirampog - UMC	jalan raya mendala munggangsari sirampog
+-7.20879	109.07008	31	Other places	Twinstudio_sirampog	jl. mendala depan wisata green hill sirampog
+-7.20879	109.07008	41	Other places	Alam Sewu Kembang Nursery	Jl.Karang Anyar No.18 RT 03 RW 04 Mendala Kecamatan Sirampog
+-7.20912	109.07301	48	Other places	Mts Muhammadiyah Sirampog	Jalan Mendala RT 03 RW 01 Sirampog
+-7.20914	109.07297	11	Government office	Desa Dawuhan	Jl. Raya Paingan No. 01 Desa Dawuhan, Kecamatan Sirampog
+-7.20914	109.07297	11	School	PP 'Aasyiqul Qur'an Sirampog	Jl. Raya Mendala-Sirampog
+-7.20914	109.07297	30	Other places	SMP Muhammadiyah 1 Sirampog	Jln. Raya Mendala - Sirampog
+-7.20945	109.09251	37	Cafe	Warung Seblak Mbak Ria	Jl. Bumiayu -Tuwel
+-7.20953	109.08656	7	School	SMP Muhammadiyah 1 Sirampog	Jl. Raya Sirampog
+-7.20953	109.09167	26	Mosque	Mushola Nurhidayatulloh	padanama, Mendala, Jawa Tengah
+-7.20972	109.08662	2	Pharmacy	Apotek Barokah	Jl. Bumiayu -Tuwel
+-7.20992	109.08680	26	School	Madinatul Qur'an Mlayang	karang pucung rt 01 rw 2 desa mlayang kec. sirampog
+-7.21072	109.05058	47	Car and motorbike	AGEN 25 - Nusantara Sakti	Jalan manggis sanganjaya
+-7.21099	109.02022	61	Other places	Zeta Agro Corporation	Jalan Raya Paguyangan
+-7.21118	109.08998	30	Mosque	Masjid YAMP	Brebes
+-7.21160	109.08994	53	Other places	Smks Ma Arif Nu 03 Sirampog	JL. PAKISHAJI KALIGIRI SIRAMPOG BREBES
+-7.21177	109.04262	28	School	SD Negeri Kaliloka	Brebes
+-7.21213	109.09096	7	Shop	Sinar Abadi Putri	Sebrang MTS Ma'Arif, Jl. Raya Pakis H., RT.04/RW.04
+-7.21214	109.09077	27	School	MTs Maarif NU Kaligiri	Brebes
+-7.21235	109.09122	69	Car and motorbike	Bengkel Jab Motor	Jl. Raya Pakis H
+-7.21261	109.01955	14	School	Madrasah Ibtida'iyah, Tsanawiyah, dan Aliyah Manba'ul Ulum	Jalan Yamansari Jetak, Benda
+-7.21261	109.01955	43	Other places	Penjualan , Rental / Sewa Mobil, Biro Travel	Jl. Raya Bumiayu - Tonjong Selatan Pom Bensin Kalisalak, Ben
+-7.21272	109.01982	30	Cafe	Atmos Garden Coffee and Eatery	Jalan Raya Bumiayu Tegal
+-7.21272	109.01987	14	Restaurant	Atmos Cafe & Resto Bumiayu	Atmos Cafe & Resto Bumiayu
+-7.21310	109.04478	22	Sport	Sanggar Rafela Bumiayu	Dk. Manggis, Kaliloka, RT 04, RW 01, Kec. sirampog , Brebes
+-7.21326	109.01929	26	Cafe	Duwo Srikandi	Jl. Raya Tegal - Purwokerto
+-7.21350	109.05657	1	School	PPTQ Darul Hikmah	Dusun Banjar sari Kel.Manggis Kec. Sirampog\n
+-7.21367	109.04894	47	Other places	Sanganjaya, Jawa Tengah, Indonesia	Sanganjaya, Manggis, Sirampog
+-7.21388	109.01897	16	Restaurant	Warung Nasi Ciamis Jln Raya Kalisalak	Jln Raya Kalisalak Bumiayu
+-7.21401	109.05725	53	Other places	MTS Darul Aziz	jl duku banjarsari
+-7.21491	109.02887	37	Mosque	Masjid Nurul At Taqwa	Jalan Karang Benda, Sirampok, Benda
+-7.21500	109.03721	42	Other places	Kali Paseh	Brebes
+-7.21505	109.01878	29	Restaurant	RM Seribu Rasa	Jl.kalisalakBumiayu
+-7.21531	109.01881	8	Restaurant	RM Kali Salak	Jalan raya bumiayu brebes
+-7.21562	109.01861	-10	Gas station	SPBU 44.522.08 Kalisalak	Jl. Raya Bumiayu - Ajibarang
+-7.21574	109.01849	39	Other places	Dieng Kledung Pass Hotel	Jl. Raya Wonosobo - Parakan KM 17
+-7.21588	109.04802	30	Other places	SMK Muhammadiyah 1 Sirampog	Jl. Desa Manggis No.2
+-7.21597	109.04780	6	School	SMP Muhammadiyah 2 Sirampog	SMK Muhammadiyah Sirampog, Jl. Manggis
+-7.21612	109.04807	38	Sport	Ptm Wira Mandiri	PTM WIRA MANDIRI Manggis Sirampog Brebes Jateng
+-7.21623	109.01842	72	Car and motorbike	Ilma New Honda	Tonjong
+-7.21624	109.02537	25	Shop	Toko Azman	Kaligadung
+-7.21658	109.03251	44	School	AKBID KH Putra Al Hikmah 1	Brebes
+-7.21661	109.02644	30	Other places	Pondok Pesantren Manba'ul Ulum Jetak	Brebes
+-7.21667	109.06699	42	Other places	Guci Dawuhan Sirampog	jl.gucci culon no.01 blok g dawuhan sirampog
+-7.21696	109.06554	32	School	SMP N 3 Tonjong	Brebes
+-7.21698	109.03402	42	Other places	Bulakwungu	jln raya benda - sirampog
+-7.21699	109.03390	47	Restaurant	Agen Beras Alam Jaya	JL Pesantren, RT 3 RW 4, Benda, Sirampog, Bumiayu
+-7.21703	109.03431	62	Other places	Baja Ringan Bumiayu	Brebes
+-7.21724	109.03247	13	Hotel	Daarul Ghuroba' Al Hikmah	Dusun Bulakwungu, Desa Benda, Kec Sirampog, Brebes
+-7.21726	109.03320	63	Other places	Benda Fotocopy	JL Benda, RT.1/RW.4
+-7.21751	109.06573	31	Mosque	Masjid Baitul Muqorrobin	Jl. Pejarakan, RT.002/RW.003
+-7.21759	109.02213	14	School	Darul Ghuroba Putra	Jl. Bulakwungu, Jetak, Benda
+-7.21760	109.01907	44	Shop	Langit Farm	Jl. Kaligadung
+-7.21795	109.03407	95	ATM	Bank BRI CRM UNIT Kaliloka	Jl. Raya Benda No.15
+-7.21796	109.04761	5	Mosque	Masjid Al-Fudhola	Jl. Desa Manggis No.2
+-7.21797	109.01724	2	School	TK Wiyata Hati	Jl. Raya Kalisalak
+-7.21808	109.06972	6	School	المعهد العالى الحكمة ٢	Brebes
+-7.21847	109.04685	21	Gas station	Pom Bensin Mini	Jl. Desa Manggis No.2
+-7.21862	109.06926	43	Other places	Dukuh Siroyom, Mlayang, Sirampog	Jalan Raya Bumijawa 9
+-7.21863	109.01693	27	Car and motorbike	Aneka Motor Service Kalisalak	Jalan Raya Kalisalak Kalisalak
+-7.21867	109.03476	31	Other places	Mtsalhikdua School	Yayasan Pendidikan Pondok Pesantren Al Hikmah 2
+-7.21870	109.06916	42	Shop	Rtcklt Cloth	Dukuh Siroyom
+-7.21885	109.01697	44	Other places	Penjualan , Rental / Sewa Mobil, Biro Travel	Jl. Raya Bumiayu - Tonjong Selatan Pom Bensin Kalisalak, Ben
+-7.21965	109.03745	39	Other places	Percetakan Saelan	Jl. Raya Benda 1 RT. 01 RW. 01 Sirampog Brebes
+-7.21976	109.03772	37	Shop	Nafa Elnair Studio	Ponpes Al-Hikmah, Jl.Benda 1 No.2
+-7.21983	109.03757	35	Shop	Toko IQRO Fashion	Arah ponpes Alhikmah 2, Jl. Raya Kaliloka No.40-41, RT.03/RW
+-7.21988	109.03708	30	Other places	Arfa Jaya Cemerlang Aluminium	Jl. Ponpes Al Hikmah 1 Benda No.34, Benda 1
+-7.21991	109.03658	47	Shop	Dinamis foto	Brebes
+-7.21991	109.03807	7	Restaurant	Warung Sate Mangler	Jl. Raya Kaliloka Desa
+-7.22002	109.03670	14	School	SD Negeri Benda 01	Jalan Raya Benda 9
+-7.22005	109.03645	4	School	Smk Muhammadiyah 1 Sirampog	JL RAYA MANGGIS KALILOKA
+-7.22010	109.03636	4	Restaurant	Toko Jitun	Pertigaan Benda Sirampog
+-7.22022	109.03635	6	Restaurant	Dhea Mart	Jl. Ponpes Al Hikmah 1 Benda
+-7.22035	109.04047	41	Other places	Kali Tlahab	Brebes
+-7.22037	109.01608	54	Other places	PT Satria Bumikerta Amida Farma	Brebes
+-7.22039	109.03691	14	School	Ptq Al Amin Putri	Benda Satu, Benda
+-7.22048	109.03635	15	Hotel	Pondok Pesantren Al-Hikmah, Benda Sirampog, Brebes, Jateng	Ds. Benda - Kec. Sirampog
+-7.22051	109.01568	62	Other places	Novi Wedding Gallery	Jl. Raya Tegal - Purwokerto, RT.04/RW.03
+-7.22053	109.03568	3	Hotel	Ponpes Alhikmah 1 Benda Sirampog	ponpes Alhikmah 1
+-7.22054	109.04330	16	Restaurant	Ayam goreng	Jl Raya Benda, Blok Mi, kr Tengah, Sirampog
+-7.22063	109.03413	28	Other places	Kolam Renang Riski Jaya	Jl KH Zaruki Karang Tengah Benda Sirampog
+-7.22064	109.03391	6	Restaurant	Waroeng Sawo	Jl. Kh. Zaruki No.34, RT.01RW/RW.03 Desa
+-7.22065	109.03564	32	School	SMK Al Hikmah 1 Benda Sirampog	Jl. Bumiayu - Tuwel
+-7.22081	109.03476	34	Shop	Iqro Fashion	Jl. Kh. Zaruki No.06
+-7.22082	109.03755	26	School	Pesantren Alhikmah 2 Benda	Brebes
+-7.22098	109.04111	39	Other places	IQRO Fashion & Marsho snack	jl raya benda (pertigaan) Rt 02 RW 01 benda satu, benda kec
+-7.22099	109.03548	4	Shop	IQRO Fashion serba 35rb	Jl.Raya Benda 2
+-7.22110	109.03857	11	School	Madrasah Muallimin Muallimat Al-Hikmah 2 Benda	ujung benda
+-7.22117	109.03535	36	Cafe	Master Chiken	Jl. Ponpes Al Hikmah 1 Benda
+-7.22121	109.03241	39	Other places	Azcorporation Travel And Rent	Jl.kh zaruqi benda sirampog (depan gedung farmasi)
+-7.22121	109.03242	14	Park	Garasi Pp Al-Hikmah1 Benda	karang tengah
+-7.22126	109.03775	17	School	Ponpes Al Hikmah 2 Benda Sirampog	Brebes
+-7.22137	109.03290	34	Other places	SMK Al Hikmah 2 Sirampog	JL. Masjid Jami
+-7.22139	109.03565	63	Beauty and barber	Griya Ayu	Desa Manggis, RT 1 RW 1, Sirampog
+-7.22157	109.03836	28	Other places	SMK Wicaksana Al Hikmah Sirampog	Jalan Raya Masjid al-Hikmah 17
+-7.22158	109.03271	6	School	SD Negeri Benda 03	Jl.Kh.Muchyidin Karang Mulya
+-7.22159	109.03743	38	School	PP TAHFIDZUL QUR'AN Al Amin (EL-Balonk)	Brebes
+-7.22164	109.01253	43	Other places	SMP N 2 Tonjong	tonjong brebes
+-7.22193	109.01482	29	Car and motorbike	Bengkel Mobil & Motor Azmi Jaya	Jl. Kaligadung Sebelah Utara Indomaret Utara No. 3
+-7.22199	109.01484	3	Cafe	Atmos Garden Coffe and Eatery	Jalan Raya Tegal-Purwokerto, Dusun Kalisalak, Benda, Kab. Br
+-7.22199	109.03409	32	Other places	PPS Al Hikmah 1	Brebes
+-7.22208	109.08463	27	Mosque	Masjid Al istiqomah	Dukuh, RT.2/RW.02
+-7.22210	109.03736	3	School	Malhikdua School	Pondok Pesantren Al Hikmah 2
+-7.22212	109.03825	36	Other places	MA Al Hikmah 2	Benda Sirampog
+-7.22215	109.03826	4	School	SMP Al-Hikmah Sirampog	Pondok Pesantren Al Hikmah 2
+-7.22231	109.03875	34	Sport	Lapangan Tsania	Brebes
+-7.22260	109.03856	20	Restaurant	Amertha Group	Jalan Raya Benda 9
+-7.22260	109.03856	4	School	Madrasah Aliyah Al Hikmah 1 Benda	Jalan Raya Benda 9
+-7.22266	109.03855	19	School	LKP Koba Mirai Japan Bumiayu	Pondok Pesantren Al-Hikmah 2 Desa Benda Kec.Sirampog
+-7.22267	109.01505	41	Other places	Prempatan Kali Gadung	Brebes
+-7.22274	109.03851	32	Other places	Radio Tsania FM	Radio Tsania FM, Jalan Ponpes Al Hikmah 2 Benda, Benda, Sira
+-7.22306	109.01483	41	Other places	Kebun Watukumpul	WATUKUMPUL - KALIJURANG- TONJONG
+-7.22313	109.03996	25	Cafe	Ben Ngopi Al Hikmah Dua	Desa Benda 1, RT.003/RW.001
+-7.22326	109.03374	48	Other places	Klinik Pratama RIZQINA	Brebes
+-7.22331	109.03384	25	School	Osis Madrasah Aliyah Al hikmah 1	Jl.Belakang Akbid KH Putra MA Al Hikmah 1 Benda Sirampog Bre
+-7.22401	109.04855	40	Other places	Kali Nagasari	Plompong
+-7.22450	109.01532	60	Car and motorbike	Bengkel Mobil Yafi Motor	Jl. Kaligadung No.26
+-7.22453	109.05737	51	Other places	Perguruan Muhammadiyah Plompong	Desa Plompong, Sirampog, Brebes Jawa Tengah
+-7.22476	109.01529	56	Other places	Dhyantie Convention Hall	Brebes
+-7.22488	109.01513	4	Hotel	Anggraeni Hotel Bumiayu	Jalan Raya Tonjong Bumiayu Penggarutan Bumiayu Lebak Penggar
+-7.22512	109.05742	32	Other places	MA Muhammadiyah Plompong	MA MUHAMMADIYAH PLOMPONG
+-7.22514	109.05723	53	Other places	SMK Ma'arif NU 1 Sirampog	Brebes
+-7.22514	109.05726	31	Other places	SD Negeri Plompong 01	JL. Raya Plompong Krajan. Sirampog
+-7.22525	109.05876	6	Bank	BRILink Mukhson Plompong	Raya Jl. Plompong No.2
+-7.22566	109.05807	32	Other places	Smk Muhammadiyah 2 Sirampog - Plompong	Jalan Raya Plompong 1
+-7.22615	109.01582	37	Hospital	Rumah Sakit Ibu dan Anak Mutiara Bunda	Jalan Brebes
+-7.22642	109.05815	30	Mosque	Masjid Baitul Izzah Plompong	Brebes
+-7.22722	109.07999	40	Other places	Kali Klampean	
+-7.22828	109.08849	40	Other places	Dukuh Siroyom, Mlayang, Sirampog	Jalan Raya Bumijawa 9
+-7.22843	109.08001	40	Mosque	Masjid Yamp	Mandala, Sirampog, Dukuhmakam, Sridadi
+-7.22917	109.02936	1	Beauty and barber	Griya SR12	Jl. Penggarutan, RT.2/RW.01
+-7.22940	109.01392	-13	Indomaret	Indomaret	Jalan Pangeran Diponegoro 162
+-7.23030	109.02251	46	Other places	Joglo Alit Bumiayu	Dukuh Pojok Penggarutan, Bumiayu
+-7.23095	109.02119	20	Government office	Balai Desa Penggarutan	Jalan
+-7.23099	109.01344	3	Mosque	Masjid Aisyah	Jl. Raya Talok
+-7.23112	109.02197	50	Other places	Basecamp apytop dekorasi	Jalan
+-7.23141	109.01266	64	Other places	SMP Negeri 5	Jalan Pangeran Diponegoro
+-7.23155	109.01281	4	School	SMK Semesta Bumiayu	Jalan Pangeran Diponegoro, Km. 1 Bumiayu
+-7.23161	109.01291	15	Shop	Optik B Riski Bumiayu	Jalan Pangeran Diponegoro 227
+-7.23172	109.01282	50	Other places	Fajar Astra Brebes 2	Jalan Pangeran Diponegoro 147
+-7.23189	109.01264	19	School	SMA Bustanul Ulum NU Bumiayu	Jalan P Diponegoro 9
+-7.23193	109.01303	39	Other places	WOM Finance Bumi Ayu	Jalan Diponegoro 118
+-7.23207	109.05931	12	Mosque	Cirenduku	Jl. Cirendu Plompong
+-7.23214	109.01441	49	Other places	lembah sakinah bumiayu	Jl. Lingkar Jl. Raya Talok
+-7.23246	109.06010	30	Hotel	Cirendu	Jl. Kubang Sari Cirendu Plompong
+-7.23250	109.07500	44	Other places	Gunung Sumping	Wanareja
+-7.23277	109.01279	35	Other places	Paket Baraka cab bumiayu	jl.pangeran di ponegoro no 3\n\n
+-7.23277	109.01279	36	Other places	Paket Baraka cab bumiayu	Jalan Pangeran Diponegoro 37
+-7.23303	109.01177	37	Shop	Ilham Sejati Mebel	Brebes
+-7.23304	109.01437	42	School	Lembaga Pendidikan Primagama	Jalan KH A Bashori 3, Bumiayu
+-7.23350	109.01405	19	Shop	Telur Asin AA 2	Perumahan Lembah Sakinah No.rt09 Blok i7, RW.06
+-7.23352	109.01424	64	Other places	Indihome Bumiayu	perum lembah sakinah blok J9
+-7.23381	109.01122	8	Restaurant	Warung Mas Aan Resto	ruko perum. diamond talok bumi ayu No. 3 Jl. raya bumi ayu p
+-7.23383	109.01120	8	Shop	Malvindependent Store	Jl. Raya Talok
+-7.23402	109.01040	17	School	SMA Bustanul Ulum NU Bumiayu	Jalan P Diponegoro 9
+-7.23409	109.01080	33	Restaurant	Telor Asin Yesss	Jalan P Diponegoro 29
+-7.23409	109.01080	54	Other places	IHB Bumiayu	Jalan Bumiayu-Tonjong 16
+-7.23415	109.01096	20	Shop	Toko Kitab Media Siswa	Brebes
+-7.23421	109.01088	37	Shop	Age Cellular	Perumahan Diamond Regensi Blok. Kioss No. 16, Jalan Diponego
+-7.23428	109.01083	28	Other places	Bumiayu Komputer	Brebes
+-7.23430	109.01080	25	School	Les Privat Sinau Bumiayu	Jalan Timur lapangan asri rt04 RW 03 no 19 dukuhturi bumiayu
+-7.23431	109.01086	31	Restaurant	Bakso Arema Bumiayu	Brebes
+-7.23452	109.01144	47	Other places	Diamond Regency	Unnamed Road
+-7.23452	109.01643	-20	Alfamart	Alfamart	Jl. Lingkar
+-7.23467	109.01672	5	Restaurant	RM Sakalibel Bumiayu	Jl. Raya Talok
+-7.23475	109.01049	21	Hospital	RSU Muhammadiyah Siti Aminah	Jl.P.Diponegoro Jatisawit Bumiayu 52273. Telp.(0289)432209 F
+-7.23475	109.01049	24	Restaurant	Abah Seafood Kepiting bambu	Jalan P Diponegoro
+-7.23475	109.01049	43	Other places	Wisata Bumiayu	Jalan P Diponegoro
+-7.23500	109.02028	42	Other places	Kali Onje	Brebes
+-7.23510	109.01074	1	School	SMA Negeri 1 Bumiayu	Jalan P. Diponegoro No. 02, Bumiayu
+-7.23561	109.01714	-23	Gas station	SPBU Sakalibels Bumiayu	Brebes
+-7.23589	109.00927	9	Bank	Western Union	Jl P Diponegoro No 66
+-7.23589	109.00942	58	Other places	Brebes Selatan News	Jalan P Diponegoro 9
+-7.23597	109.01694	-11	Gas station	SPBU 44.522.16 Bumiayu	Jalan Raya Bumiayu
+-7.23598	109.01698	-13	Gas station	SPBU Brebes Lingkar Talok TAC	Lingkar km 0, 5 Talok Bumiayu Brebes
+-7.23599	109.00938	22	Park	Perumahan Diamond	Jalan Raya Talok Taloksari Dukuhturi Kec. Bumiayu
+-7.23599	109.00938	4	School	Universitas Muhadi Setiabudi	Alamat: Jl. P. Diponegoro Km 2 Pesantunan Wanasari Brebes
+-7.23600	109.00935	27	Sport	Lapangan PT KAI Talok	Jalan P Diponegoro
+-7.23611	109.01729	17	Restaurant	Warung Pojok H. Kuseri	Jalan Raya Penggarutan
+-7.23624	109.01614	22	School	Paud dan Taman Penitipan Anak Haifa	Perumahan Bumi Indah Sakalila No.blok C77
+-7.23645	109.02164	4	Shop	Irfan Bengkel Parabola	Jl. Raya Adisana No.rt 5, RT.5/RW.1
+-7.23659	109.02128	27	Other places	Zona Cetak Sablon Manual	Jl. Raya Adisana
+-7.23679	109.06273	6	School	SD Negeri Plompong 02	Jl. Ciku No.02
+-7.23695	109.01057	14	Cafe	W. Singasari Kopi	Talok Sari Desa Dukuhturi
+-7.23698	109.00723	31	Other places	Pasar Talok Bu	Talok Dukuhturi Bumiayu Brebes Jawa Tengah Indonesia
+-7.23712	109.00702	36	Restaurant	Warung Bu Kus	Pasar Talok, Jl. Raya Talok, RT. 06 / RW. 05, Dukuhturi, Bre
+-7.23728	109.02076	28	Mosque	Masjid Baitul Atiq	Brebes
+-7.23737	109.00951	46	Car and motorbike	Panj NSS Bumiayu	bumiayu
+-7.23737	109.00951	53	Other places	SURYA CELL Bumiayu	Bumiayu, Brebes, Jawa Tengah
+-7.23742	109.00758	39	Other places	Pasar Talok - Bumiayu	Brebes
+-7.23747	109.00978	27	Other places	Stasiun Bumiayu	Brebes
+-7.23749	109.00981	46	School	Yayasan Bustanul Ulum	Jalan Dukuhturi
+-7.23763	109.04375	59	Other places	Dukuh Tengah	jl dukuh tengah adisana
+-7.23773	109.00782	17	Shop	Talok-Bumiayu (jateng)	Brebes
+-7.23779	109.01595	40	Cafe	Warkidrel	Brebes
+-7.23786	109.00790	2	Shop	Toko Buku Alex Talok	Jl. Pangeran Diponegoro No.10, RT.05/RW.05
+-7.23790	109.00777	16	School	Sma Bu Nu Bumiayu	Jl. P. Diponegoro
+-7.23825	109.01202	5	School	TK Pembina	Jl. H. Mansyur Jl. Raya Talok, RT.02/RW.05
+-7.23834	109.02241	6	Mosque	Masjid Nurul Huda Adisana	Jl. Raya Adisana No.RT01 RW 01
+-7.23839	109.00800	8	Minimarket	Warung Pak Dul	Pasar Talok, JL Raya Talok, RT 6 RW 5, Bumiayu
+-7.23849	109.00792	32	Shop	Boemy Computer	Talok, RT 3 RW 4, Bumiayu
+-7.23853	109.00752	28	Shop	Pabrik Kaos	Jl. Raya Talok
+-7.23867	109.00887	60	Other places	Djingga Home studio	Jl. H. Iskhak Jl. Raya Talok No.4
+-7.23879	109.05962	37	Other places	Muara Cilontar	Brebes
+-7.23888	109.09731	46	Other places	Guci Dawuhan Sirampog	jl.gucci culon no.01 blok g dawuhan sirampog
+-7.23895	109.00620	34	Car and motorbike	Yamaha Harry Motor	Jalan Pangeran Diponegoro 152 Rw. 01
+-7.23895	109.01220	38	Restaurant	Keraca Mbak As	Brebes
+-7.23896	109.02845	63	Other places	Kedung pucung arch	Jl. Dukuh Kweni
+-7.23920	109.00703	12	Cafe	Samasta Coffee	Jl. Raya Talok
+-7.23926	109.00705	35	Other places	Santera Hill	jl. raya talok, Dukuhturi, Bumiayu, (depan samasta coffee)
+-7.23942	109.00694	64	Other places	Asosiasi Bawang Merah Indonesia	Jl. Pangeran Diponegoro
+-7.23947	109.00655	44	Other places	SMA Bustanul Ulum	Jl. Pangeran Diponegoro No.42
+-7.23964	109.00690	3	Shop	Optik B Riski Bumiayu	Jalan Diponegoro 234
+-7.23967	109.00662	2	School	Kanzul Ilmi Center	Jl. Raya Talok
+-7.23972	109.02692	39	School	Ra Masyithoh	Jl. Dukuh Kweni No.16, RT.01/RW.03
+-7.24001	109.01077	31	Shop	Dayu Aquatic	Brebes
+-7.24011	109.01106	54	Other places	Firman Tas	talok tengah, Jl. Kalimarong I No.rt.03, RW.5
+-7.24060	109.00528	5	Car and motorbike	Astra Motor Brebes 2 - Bumiayu	Jalan Diponegoro 565
+-7.24060	109.00528	66	Car and motorbike	Mekar Jaya Abadi Motor	Jalan Diponegoro 565
+-7.24060	109.00590	69	Other places	Jirolu PHOTOGRAPHY	Dukuh Lebak Jl. Raya Talok No.14
+-7.24098	109.01637	44	Restaurant	Warung Bapak Tasrip	Jl. Lingkar KM.2
+-7.24163	109.00673	14	Shop	Toko Emas H.A. Putri	Jl. Kalierang No.427 Bumiayu
+-7.24212	109.01662	20	Mosque	Masjid Jami Baitul Muttaqien	Jl. Lingkar
+-7.24216	109.00839	65	Other places	Madrasah Tsanawiyah Negeri Bantarkawung	Jalan Bantar Kawung
+-7.24257	109.03213	53	Other places	MTs Muhammadiyah Baruamba	Jl
+-7.24358	109.00766	70	Other places	Madrasah Aliyah Al	Jalan Pondok Pesantren Al Hikmah 2
+-7.24374	109.00711	34	Bank	KUD Kaliwadas	JL. Kaliwadas Raya, KM. 2
+-7.24377	109.08150	28	Shop	Deniks Group	Jl.Astana damar, Dukuh. Banjarsari,Manggis,Sirampog,Brebes,J
+-7.24385	109.01669	4	Restaurant	Rm Mega Rasa	Jl. Lingkar
+-7.24392	109.00668	25	Government office	Bagian Hukum Setda Kab.Brebes	Jalan Raya Diponegoro 155
+-7.24408	109.00729	30	Hospital	Rumah Sakit Umum Siti Asiyah	Jalan Pasar Hewan 15
+-7.24413	109.00636	26	School	SMA Muhammadiyah Bumiayu	Jalan KH Akhmad Dahlan Km 1, Bumiayu
+-7.24465	109.00720	47	Other places	SD Negeri 03 Jatisawit	Jalan Rumono, RT. 001
+-7.24481	109.00655	32	Other places	Ceria Laundry at Helm spa Bumiayu	Brebes
+-7.24501	109.00655	8	Shop	Tripio Computer Bumiayu	Jl. Pangeran Diponegoro No.127
+-7.24503	109.00665	38	Other places	Bumiayu	Jalan Raya P. Diponegoro Bumiayu
+-7.24560	109.00907	21	Cafe	Ratawit Coffee & Eatery	Jln Lapangan Asri Karangtuang Rt 06 Rw 04 Dukuhturi Bumiayu
+-7.24619	109.00969	43	Other places	Karangtuang-bumiayu	Brebes
+-7.24628	109.01587	51	Other places	ringroad bumiayu	Brebes
+-7.24640	109.00669	48	Other places	Koramil 08 Bumiayu	Jl. Pejagan - Bumiayu
+-7.24664	109.00648	34	Other places	Western Union	Jl Raya Utara No 188 Bumiayu
+-7.24666	109.00635	3	Bank	Bank BRI Kanca Bumiayu	Brebes
+-7.24666	109.00635	38	Bank	BRI KC Bumiayu	Jl. Pangeran Diponegoro No.195
+-7.24667	109.00616	39	Other places	PT Bank Rakyat Indonesia (Persero) Tbk Kantor Cabang Bumiayu	Jalan Raya Utara No. 77
+-7.24668	109.00658	29	Other places	Kantorpos Bumiayu	Dukuhturi Bumiayu
+-7.24670	109.00651	14	Car and motorbike	Ana Nusantara Sakti	Jalan Diponegoro 187
+-7.24670	109.00651	46	Car and motorbike	Zidd	Jalan Diponegoro 185
+-7.24670	109.00651	54	Other places	Dealer Resmi NSS Bumiayu	Jalan Diponegoro 185
+-7.24670	109.05629	39	Other places	Pagar Nusa Ciklenteng	Ponpes Faidlul Hikmah, Ciklenteng, Cilibur, Paguyangan
+-7.24678	109.00913	6	School	SMP Muhammadiyah Bumiayu	Jl. Lapangan Asri No.25
+-7.24678	109.05639	57	Other places	Pesantren Faidlul Hikmah	Jalan Paguyangan, Desa Cilibur, Kec. Bumiayu
+-7.24681	109.00659	18	Health	Klinik Metalik Bumiayu	Jalan Raya Diponegoro 187
+-7.24681	109.00659	32	Other places	Nusantara-sakti Bumiayu	Jalan Diponegoro 185
+-7.24696	109.00634	5	Shop	Samarashop Bumiayu	Jalan H Nawawi, RT.5/RW.2
+-7.24696	109.00638	38	Shop	Magenta Cell	Brebes
+-7.24696	109.00948	36	School	SDN Dukuhturi 02	Jl. Lapangan Asri No.11
+-7.24699	109.00653	22	Car and motorbike	Astra Motor Bumiayu	JL. P Diponegoro 600 RT 001/004
+-7.24701	109.05074	24	School	SMK Muhammadiyah 2 Paguyangan	Jalan Kenangan
+-7.24713	109.00656	40	Other places	Astra Motor Brebes 2 - Honda	Jalan Raya Diponegoro
+-7.24736	109.05101	30	Other places	Gor Berkah Cilibur	Ciklenteng Kidul Cilibur Paguyangan
+-7.24749	109.00922	22	Restaurant	RM. Pring Asri Puyuhan	Jl. Lapangan Asri No.Desa
+-7.24753	109.02455	41	Other places	SMP Negeri 3 Bumiayu	Brebes
+-7.24761	109.05206	50	Other places	NU Ranting Cilibur	Gedung NU Ranting Cilibur, Jl. Munggangsari No.9, RT.005/RW
+-7.24776	109.06699	33	Other places	Ahe Cilibur	Dk. Karang Gandul RT 01 RW 06 Desa Cilibur
+-7.24777	109.00642	55	Other places	Insta Bumiayu	Brebes
+-7.24779	109.00632	12	Car and motorbike	Naga Mas Motor Bumiayu	Jalan Pangeran Diponegoro 126
+-7.24790	109.00648	44	Other places	GEEK Studio 2 Bumiayu	Jl. Lapangan Asri No.171
+-7.24790	109.00777	14	Government office	Kantor Kecamatan Bumiayu	Lor Lapangan Asri
+-7.24791	109.00760	39	Beauty and barber	Kafil Salon Asmara Nada	Brebes
+-7.24797	109.00719	13	Hotel	Pruwatan Krajan, Bumiayu	Depan Masjid At-Taqwa Balai Desa Pruwatan
+-7.24797	109.00719	15	Government office	Terminal Bus Bumiayu agen resmi sinar jaya	Terminal Bus Bumiayu
+-7.24798	109.00676	27	Restaurant	Warung Sate dan Gule Kambing Ibu Kun	Jl. Lapangan Asri
+-7.24798	109.00706	7	Restaurant	Warung Tongseng Mas Rafa	DUKUHTURI RT.07/03
+-7.24802	109.00637	19	Shop	syifa.olshop.bumiayu	Dukuh Kecepit, RT05/RW05, Kel, Kaliwadas, Kec. Bumiayu, Jawa
+-7.24802	109.00637	23	School	Lkp Diva Komputer Dan Private	Langkap
+-7.24802	109.00637	32	Other places	Mtsalhikdua School	Yayasan Pendidikan Pondok Pesantren Al Hikmah 2
+-7.24802	109.00637	54	Other places	Sabun Home Made Bumiayu ASYA SOAP	Jl. Lapangan Asri
+-7.24804	109.00794	32	Restaurant	Es teh desa bang aji	Jl. Lapangan Asri
+-7.24808	109.00626	42	Other places	Karangtuang-bumiayu	Brebes
+-7.24809	109.00620	14	Shop	Bintang Cell Bumiayu	Jalan Diponegoro
+-7.24810	109.00661	13	Restaurant	Bakmi Jogja Bumiayu	Jl.Diponegoro
+-7.24814	109.05260	14	School	Cercle Patrimonial Français	Jalan Munggangsari CIlibur Desa Cilibur
+-7.24822	109.00731	40	Other places	Lapangan Asri Bumiayu	Brebes
+-7.24830	109.00636	2	Minimarket	Toko Lima Bumiayu	Jl. Pangeran Diponegoro
+-7.24834	109.00617	17	Restaurant	Mie Ayam Bakso Pak Timin	Jl. Pejagan - Bumiayu
+-7.24834	109.00868	15	Restaurant	Telur Asin AA	Jl. Timur Lap. Asri No.6, RT.5/RW.3
+-7.24835	109.00626	26	Restaurant	Nasi Goreng Mawud	depan Naga Mas Motor Bumiayu
+-7.24837	109.01574	4	Cafe	Breezel Coffee and Space	Jl. Lingkar
+-7.24845	109.00867	19	Restaurant	Savana Salad Food Drink	Jln.timur lapangan asri rt 05/03 no.6 rt.5 rw.3 no.6
+-7.24861	109.00620	38	Cafe	Mas Juice	Brebes
+-7.24861	109.00636	14	Shop	Pusat Gadai Indonesia	Jl. Raya Bumiayu Utara RT. 005 RW. 02, Desa Bumiayu
+-7.24877	109.00629	20	Cafe	Gila Duren	Jl. Pangeran Diponegoro No.195
+-7.24878	109.00638	0	Car and motorbike	Nusantara Sakti Bumiayu	Jalan P Diponegoro 249
+-7.24889	109.00526	41	Other places	Kali Santri	Brebes
+-7.24891	109.01726	53	Other places	Benih/bibit lele bumiayu	DS.glempang Kel.adisana Kec.bumiayu
+-7.24899	109.00618	29	Shop	Depo Bangunan Anyar	Jl. Diponegoro, Jatisawit - Bumiayu. Brebes
+-7.24901	109.00694	1	Restaurant	Rizky Jaya Frozen Foods	tk masyitoh nu, Dukuhturi Kecamatan Bumiayu Jalan Lapangan a
+-7.24903	109.00615	25	Restaurant	Soto Pak Jay	Jl. Pangeran Diponegoro No.142
+-7.24914	109.00612	11	Car and motorbike	Rosalina Honda Brebes	Jalan Diponegoro 185
+-7.24926	109.00613	24	Restaurant	Leker Bumiayu	Jl. Pangeran Diponegoro No.142
+-7.24931	109.00584	16	Bank	Bank Mandiri	Jalan Pangeran Diponegoro, Winduaji
+-7.24931	109.00615	13	Shop	Rascellindo	Jl. Pangeran Diponegoro No.140
+-7.24940	109.00610	7	Restaurant	Soto Putra Sokaraja	Kalisantri Bumiayu
+-7.24941	109.02402	53	Other places	Terminal Bis Bumiayu	Jalan Lingkar Luar Bumiayu
+-7.24942	109.00621	8	Restaurant	Waroeng Hot Plate	Jl. Pejagan - Bumiayu No.195
+-7.24946	109.00624	2	Shop	Gadai Sakti Bumiayu	Jl. Pangeran Diponegoro No.140
+-7.24965	109.00587	52	Other places	Marketing Adira Tegal - Bumiayu	Jalan Raya Diponegoro 601
+-7.24971	109.00465	28	Hospital	Rumah Sakit Bhakti Asih	Jalan Pangeran Diponegoro 125 Rw. 11
+-7.24975	109.00728	3	School	SMP Islam Ta'allumul Huda Bumiayu	Jalan Haji Siti Aminah 10
+-7.24977	109.00299	8	Hotel	Kramat Mburi BRI Bumiayu	Brebes
+-7.24983	109.00621	12	Shop	Fajar Agung Optik	bumiayu
+-7.24995	109.00666	10	Restaurant	Warung makan Adep-adep Bu Roso	Jl Hasyim As'ari, RT./RW/RW.01/03
+-7.25000	109.00000	14	Hotel	Aikess Air Kesehatan Jatisawit Bumiayu	jatisawit
+-7.25000	109.00000	23	School	SD N Cinanas 04	Karang anyar
+-7.25000	109.00000	24	School	SMK Muhammadiyah Bumiayu	pagenjahan
+-7.25000	109.00000	26	Market	Ukm kaligadung	pertigaan kaligadung
+-7.25000	109.00000	27	Restaurant	Warung eti olos	Jl.desa jipang blok galaksi kec.bantarkawung
+-7.25000	109.00000	3	School	Farmasi Universitas Peradaban	Jalan Raya Pagojengan
+-7.25000	109.00000	32	Other places	Permata Residence Bumiayu	jalan lingkar langkap Bumiayu
+-7.25000	109.00000	34	Restaurant	Langkap menggala bumiayu	bumiayu
+-7.25000	109.00000	42	Shop	Koleksi Cantik fk	Jl. Yamansari, RT 01/07 Jetak Benda Sirampog Brebes
+-7.25000	109.00000	46	Other places	SahabArt Kalilangkap	Kalilangkap
+-7.25000	109.00000	51	Other places	Daerah.Bumiayu	Cinanas,Jawa tengah Indonesia
+-7.25000	109.00000	53	Other places	Sabun Home Made Bumiayu ASYA SOAP	Jl. Lapangan Asri
+-7.25000	109.00000	9	Government office	Balai Desa Negaradaha	Brebes
+-7.25009	109.01711	34	Other places	Abata Printing Bumiayu	Depan Toserba Jadi Baru, Jl. Lingkar
+-7.25009	109.01931	35	Other places	Blere Bumiayu	Adisana
+-7.25017	109.00638	15	Car and motorbike	Surya Utama Perkasa CV	Jalan Raya Diponegoro 600
+-7.25023	109.01742	4	Shop	Toserba Jadi Baru	Jl. Raya Langkap
+-7.25028	109.00602	13	Restaurant	Bakmi Jogja Bumiayu	Jl.Diponegoro
+-7.25031	109.00359	4	School	SMK Al Huda Bumiayu	Dukuh Bandung, Bumiayu
+-7.25033	109.09393	40	Other places	Kali Keruh	Brebes
+-7.25034	109.00829	13	School	SD Islam Ta'allumul Huda Bumiayu	Jl. Hj. Siti Aminah
+-7.25036	109.04051	23	Sport	Lapangan Bola Langkap Planjan	Jalan Kenangan
+-7.25037	109.02768	32	Mosque	Masjid Al-Azhar	Brebes
+-7.25039	109.01730	24	Restaurant	Mie Yamin 33	Jl. Lingkar Bumiayu (Depan Toserba Jadi Baru)
+-7.25049	109.00616	25	Shop	Toko Siep	Jl. Pangeran Diponegoro
+-7.25054	109.00615	22	Car and motorbike	Nusantara SAKTI PURBO Asmoro	Jalan Pangeran Diponegoro 247
+-7.25054	109.00615	27	Car and motorbike	Ika Honda	Jalan Diponegoro 185
+-7.25054	109.00615	4	Car and motorbike	Honda Nusantara Sakti Bumiayu	Jalan Pangeran Diponegoro 247
+-7.25054	109.00615	53	Car and motorbike	Dina Honda bumiayu	Jalan P Diponegoro 249
+-7.25067	109.00124	11	Restaurant	Toko Remaja	Pert Glodok Baru Harco Bl D/6
+-7.25069	109.00645	51	Other places	Banyu Anget Project Office	Jl. Hj. Siti Aminah No.5
+-7.25070	109.00671	42	Other places	Eltomo Isi Ulang Pulsa	Jalan Haji Siti Aminah 23
+-7.25070	109.00671	58	Other places	Kolam Renang	Jalan Haji Siti Aminah 23
+-7.25071	109.00098	44	Restaurant	Warung Riya	JL H. Marzuki No.19
+-7.25073	109.00619	5	Restaurant	Roti Bakar Azka	Jl. Hj. Siti Aminah
+-7.25079	109.00590	19	Hospital	Rumah Sakit Umum Siti Aminah	Jalan Pangeran Dipenogoro
+-7.25081	109.04792	14	Shop	Ruri Aquatics (Ikan Chana Snackhead Dan Ikan Hias, Aquarium Aquascape	BERAN CILIBUR
+-7.25084	109.00845	26	School	SD Negeri Dukuhturi 01	JL. Haji. A. Djamali No.28, RT.006/RW.002
+-7.25087	109.00623	14	Restaurant	Bakso Jenggot & Mie ayam	Jl. Pangeran Diponegoro No.223
+-7.25090	109.00143	63	Other places	RR Cell	Jl. K.H. Ahmad Dahlan No.16
+-7.25090	109.00591	62	Other places	SMAN 1 Bumiayu Live	Jalan Diponegoro 2
+-7.25091	109.06203	40	Beauty and barber	Kumambang , Bumiayu	jln kumambang
+-7.25096	109.00595	14	Pharmacy	Apotek Aisyiyah Bumiayu	Jalan Diponegoro 155
+-7.25097	109.02670	6	School	TK Aisyiyah Bustanul Athfal Langkap	Jalan Kenangan Dk. Gembol Langkap Bumiayu
+-7.25099	109.00611	23	Restaurant	Roti Gembong Gedhe	Jl. Pejagan - Bumiayu No.10
+-7.25102	109.00613	39	Other places	Bkia	Klinik Pratama Aisyiyah Cab. Bumiayu
+-7.25103	109.00587	6	Health	Klinik Aisyiyah Cabang Bumiayu	Jalan Diponegoro 155
+-7.25103	109.00587	7	Health	Klinik Aisyiyah Cabang Bumiayu	Jalan Diponegoro 155
+-7.25117	109.02025	45	Other places	Domas Chanel	Glempang RT 05 RW 02 desa adisana kecamatan bumiayu kabupate
+-7.25120	109.00122	37	Shop	Toko Harapan Maju	Jl. Kalierang, RT.03/RW.03
+-7.25121	109.00599	28	Hotel	Family Hotel	Jalan Teuku Umar, Tanjungbalaikarimun
+-7.25122	109.00600	8	Restaurant	Sinar Minang	Jl. Pangeran Diponegoro No.10
+-7.25131	109.02056	15	Restaurant	AA Store Bumiayu	glempang rt 05 rw 02 desa adisana kecamatan bumiayu
+-7.25136	109.00530	27	School	SD Muhammadiyah Bumiayu	Brebes
+-7.25143	109.09220	41	Other places	Kali Kemandu	Brebes
+-7.25149	109.00759	19	Mosque	Masjid Istiqlal	Brebes
+-7.25150	109.00613	24	Sport	Toko Sepeda Ibu Atun	Jl. Pangeran Diponegoro No.233
+-7.25152	109.01746	58	Car and motorbike	Mentari Motor	Jl. Lingkar KM.1
+-7.25172	109.02055	7	Shop	Rumah Eshan	Jl. Adisana Raya Jl. Raya Langkap No.RT 05/02
+-7.25186	109.00867	61	Other places	New BumiARTyou Studio	Brebes
+-7.25190	109.00509	29	Other places	Muhammadiyah Boarding School Bumiayu	Jl. Kaumman
+-7.25195	109.00625	12	Car and motorbike	Firman Nagamas Motor	Jalan Diponegoro 109
+-7.25201	109.01920	40	Other places	Perumahan Citra Adisana Residence	Adisana Bumiayu
+-7.25206	109.00626	24	Minimarket	Quantum	8f8d89d4c14bb92
+-7.25206	109.00626	44	Travel	New Bumiayu Trans	Jalan Raya Diponegoro 155
+-7.25206	109.04845	39	Other places	Animal Company Bird And Fish Shop	Beran legok 005/004 cilibur Paguyangan
+-7.25207	109.00002	30	Hotel	Cirendu	Jl. Kubang Sari Cirendu Plompong
+-7.25215	109.00618	4	Shop	Rayyan Kids	Jalan Diponegoro 108
+-7.25224	109.00632	1	Shop	Surya Cell 1 Bumi Ayu	Jl. Pangeran Diponegoro
+-7.25228	109.00603	4	Restaurant	Baru Swalayan	Jl. Bumiayu-Tonjong
+-7.25230	109.00618	26	Car and motorbike	MyCar Autoservice Brebes	Jalan Pangeran Diponegoro 144
+-7.25230	109.00620	27	Car and motorbike	HONDA Brebes3	Brebes
+-7.25230	109.00620	47	Car and motorbike	HONDA NAGA MAS - Yudi Ratama	Jalan Pangeran Diponegoro 114
+-7.25230	109.01766	4	Cafe	Sembawang Cafe	Jl. Lingkar
+-7.25234	109.00620	1	Shop	Barkah Sport & Music	Dukuhturi, Bumiayu, Kabupaten Brebes
+-7.25235	109.00620	12	Shop	Toko Batik SJ1	Jl. Pangeran Diponegoro No.114
+-7.25244	109.00607	6	Mosque	Masjid Agung Bumiayu	Jl. jendral diponegoro
+-7.25245	109.00613	14	Hospital	RS Roemani Muhammadiyah	Jl.wonodri No.22
+-7.25246	109.00406	26	School	Smp Bu Nu Bumiayu	Brebes
+-7.25250	109.09472	41	Other places	Kali Gronggong (periodiskt vattendrag)	Brebes
+-7.25253	109.02299	52	Other places	Balai Desa Langkap	Jalan Kenangan
+-7.25254	109.00386	8	School	SD Negeri Bumiayu 02	Jl. Kaumman
+-7.25266	109.01086	14	Bank	PT. Bank Mandiri KCP Bumiayu WhatsApp:083151777799	Bumiayu
+-7.25268	109.01720	32	Other places	@Terminal Bumiayu	Terminal Bus Bumiayu
+-7.25269	109.00613	14	Shop	Raja Kasur Dukuhturi	Dukuhturi, Selatan
+-7.25269	109.00613	6	Shop	Dropzone Cellullar	Jl. Pangeran Diponegoro No.10
+-7.25270	109.00414	35	Shop	Gaya Muda Tailor	Brebes
+-7.25270	109.00630	4	Shop	Toko Sukses Bumiayu	Jalan Diponegoro 186
+-7.25273	109.00757	41	Government office	Kuburan Pengempon	Brebes
+-7.25280	109.01717	41	Travel	Agen bus DMI bumiayu	Brebes
+-7.25283	109.01715	5	Travel	Terminal Bus Bumiayu	Bumiayu kecamatan Bumiayu Kabupaten Brebes, Jawa Tengah
+-7.25288	109.01711	16	Government office	Terminal Bus Bumiayu agen resmi sinar jaya	Terminal Bus Bumiayu
+-7.25290	109.00616	45	Car and motorbike	Rafi Honda Nusantara Sakti Bmy	Bumiayu
+-7.25290	109.00616	46	Car and motorbike	Balqis honda NSS Tanjung	Bumiayu
+-7.25299	109.00651	25	Government office	Bagian Hukum Setda Kab.Brebes	Jalan Diponegoro 141
+-7.25300	109.02512	58	Other places	Langkap Karang Sempu	Jl. Cilibur - Bumiayu
+-7.25304	109.00599	6	Restaurant	Ketan Pencok Ibu Bariyah	Jl. Pangeran Diponegoro
+-7.25305	109.00112	6	Mosque	Masjid Uswatun Khasanah Lama	Jl. H Iksan Bandung Dage
+-7.25307	109.01740	32	Other places	@Terminal Bumiayu	Terminal Bus Bumiayu
+-7.25309	109.00443	3	Hospital	Klinik Rawat Inap Siti Amaliyah	Jl. Yudhakerti
+-7.25311	109.00639	89	ATM	Bank BRI ATM - UNIT BRI BUMIAYU KOTA	Gg. Pengempon
+-7.25312	109.00526	54	Other places	tk handayani bumiayu	Jln. Ikhsan Turmudzi Kauman Bumiayu
+-7.25314	109.00514	8	Shop	Batik Merdeka	Jl. KH. Ihsan Turmudi No. 8 Kec. Bumiayu
+-7.25319	109.00483	11	Cafe	MJ Cafe	Jl lingkar pagojengan ( sebelah timur SMK Al madinah Pagojen
+-7.25319	109.00483	11	Mosque	Masjid Raya Al-Furqon Pruwatan	Desa Pruwatan kecamatan Bumiayu, Brebes, Jawa Tengah
+-7.25319	109.00483	11	Sport	Agro Wisata Pruwatan	Bumiayu Kel., Bumiayu, Brebes, Indonesia
+-7.25319	109.00483	15	Hospital	Puskesmas Desa Pruwatan	Pruwatan Kecamatan Bumiayu Kabupaten Brebes, Jawa Tengah
+-7.25319	109.00483	16	Shop	AA Collections	glempang rt 05 rw 02 desa adisana, bumiayu
+-7.25319	109.00483	17	Government office	Kali Gintung - Desa Pruwatan	Kali Gintung, Desa Pruwatan, Bumiayu, Jawa Tengah
+-7.25319	109.00483	17	Sport	Bumiayu Asri	Bumiayu
+-7.25319	109.00483	18	School	GKHW SMP Muhammadiyah Bumiayu	Jalan KH Ahmad Dahlan KM/1
+-7.25319	109.00483	23	Travel	Bumiayu, Jawa Tengah	Bumiayu, Jawa Tengah
+-7.25319	109.00483	26	Other places	SMP Negeri 2 Bumiayu	Jalan Raya Diponegoro 41
+-7.25319	109.00483	27	Shop	Pakaian Wanita Terbaru	Bumiayu kecamatan Bumiayu Kabupaten Brebes, Jawa Tengah
+-7.25319	109.00483	28	Other places	Al-Ma'had Subulussalam	Jl. Pon Pest Subulussalam
+-7.25319	109.00483	28	Restaurant	Ayam Bakar Mas Eko	JL PODOK ALHIKMAH, BENDA, KELURAHAN BENDA, KECAMATAN SIRAMPO
+-7.25319	109.00483	29	Travel	Pangkalan Angkudes 02 - Desa Pruwatan	Pruwatan Kecamatan Bumiayu Kabupaten Brebes, Jawa Tengah
+-7.25319	109.00483	33	Other places	Ceria Laundry at Helm spa Bumiayu	Brebes
+-7.25319	109.00483	34	Other places	Terminal Bumiayu	Bumiayu, Brebes Jawa Tengah
+-7.25319	109.00483	35	Other places	Lapangan Asri Bumiayu	Jalan lapangan Asri, Bumiayu, Jawa Tengah
+-7.25319	109.00483	39	Other places	MTs Al-Ishlah Laren Bumiayu	Jalan Raya Diponegoro 16
+-7.25319	109.00483	4	Government office	Penanjung 3 - Desa Pruwatan	Perumahan Bumiayu Permai Raya 1
+-7.25319	109.00483	41	Car and motorbike	Bengkel Anjaya Motor	jl raya laren bumiayu
+-7.25319	109.00483	44	Other places	Alodie Baby Spa	Jl.KH.Nasucha no.36 Krajan RT02 RW02 Bumiayu
+-7.25319	109.00483	44	Other places	Pruwatan, Jawa Tengah	Pruwatan Kecamatan Bumiayu Jawa tengah
+-7.25319	109.00483	46	Other places	Adifa Company	Jl. Lingkar, Dukuhturi, Kec. Bumiayu
+-7.25319	109.00483	47	Other places	Prapatan - Desa Pruwatan	Pruwatan Kecamatan Bumiayu, Jawa Tengah
+-7.25319	109.00483	48	Other places	Bumiayu Land	Bumiayu Kel., Bumiayu, Brebes, Indonesia
+-7.25319	109.00483	48	Other places	Kali Pemali - Desa Pruwatan	Pruwatan, Kecamatan Bumiayu, Jawa Tengah
+-7.25319	109.00483	5	Hospital	RSU Allam Medica	Jalan Raya Diponegoro 601
+-7.25319	109.00483	5	Shop	Pasar Wage Bumiayu	Jalan Jenderal Sudirman KM/1
+-7.25319	109.00483	5	Travel	Terminal Bus Bumiayu	Bumiayu kecamatan Bumiayu Kabupaten Brebes, Jawa Tengah
+-7.25319	109.00483	55	Other places	Quinland ID	Brebes
+-7.25319	109.00483	6	Government office	TEGAL Munding - Pruwatan	Pruwatan Kecamatan Bumiayu Kabupaten Brebes, Jawa Tengah
+-7.25319	109.00483	7	Sport	Cipanas Kulon - Buaran	Buaran Kecamatan Bumiayu Kabupaten Brebes, Jawa Tengah
+-7.25319	109.00483	8	School	LPK YACO Bumiayu Brebes	Dk karang dempul jatisawit Rt 06 RW 05kecamatan Bumiayu kabu
+-7.25320	109.05250	24	School	SMK Ma'arif NU 2 Cilibur, Paguyangan	Gedung Smk Ma'arif NU 2 Cilibur Paguyangan Brebes
+-7.25321	109.05231	6	School	SMP Maarif NU Paguyangan	Jl. Beran, RT.02/RW.03
+-7.25323	109.00609	-16	Alfamart	Alfamart	Jl. Pangeran Diponegoro
+-7.25324	109.00628	4	Shop	Toko Prima Cat Propan	JLN. RAYA DIPONEGORO 231 BUMIAYU 52273 0289-430364 Sebelah S
+-7.25328	109.02998	49	Other places	Jembatan kereta api sakalibel (saka lima belas)	Bumiayu
+-7.25334	109.00635	19	Restaurant	Ngemikuy	Jalan Pangeran Diponegoro, Dukuhturi
+-7.25334	109.00635	23	Restaurant	kedai_seafood_barokah	Jl Pangeran Diponegoro 586 Jatisawit Bumiayu
+-7.25335	109.00462	26	Other places	SMP An-Nuriyyah Bumiayu	Jl. Bandung No. 55
+-7.25337	109.00420	29	Shop	Yayas Luph'na Dagoel	Jalan Karangturi 17
+-7.25341	109.00340	17	Shop	Munaa Drum and Marching Equipment	Jl. Yudhakerti, RT.01/RW.01
+-7.25344	109.00847	46	School	SMK Unggulan Maarif NU 2	Jl. Attaqwa
+-7.25345	109.00423	32	Shop	CHACA Collection	Jl. Yudhakerti No.23
+-7.25347	109.00244	27	Other places	Pondok Pesantren Jamsu Izzul Islami	Jl. Yudhakerti No.60
+-7.25348	109.00848	32	Other places	LPP The Cordova	Jl. Attaqwa No.16
+-7.25354	109.00728	57	Other places	Percetakan DELIMA	Brebes
+-7.25356	109.00410	38	Restaurant	Bakul Gorengan	Brebes
+-7.25357	109.00560	64	Other places	Eki Decoration and Planner	Jl Barat PLN No.1A, RT.02/RW.01
+-7.25357	109.00628	39	Other places	Telkom bumiayu	Depan Terminal Lama
+-7.25364	109.00569	13	Clinic	Klinik Gigi Afiat	Jl. PLN No.14
+-7.25365	109.01563	10	Shop	Pasar Seng Bumiayu	Jl. K.H. Ahmad Dahlan No.Km. 1
+-7.25366	109.00588	10	Shop	Toko Enyonge (Barat)	Jl. PLN No.9
+-7.25366	109.00597	43	Shop	Mahkota Elektronik	Jl. PLN No.8
+-7.25368	109.01700	8	Restaurant	Warkop Bang Marno	JL Ahmad Dahlan, No. 3, Bumiayu
+-7.25369	109.00554	29	Other places	PLN Bumiayu	Jalan PLN 18
+-7.25369	109.00585	7	Pharmacy	Apotik Afiat 1	Jl. PLN No.14
+-7.25369	109.00746	12	Mosque	Masjid At-Taqwa	Desa Pruwatan, Kecamatan Bumiayu, Brebes, Jawa Tengah
+-7.25370	109.00586	69	Other places	Drg. Rozikin	Jl. PLN No.14
+-7.25370	109.00587	31	Other places	Banyu Biru Swimming Club	Jl PLN No. 11 Rt. 04. Rw. 01 Dk Kamp Baru
+-7.25370	109.00589	6	Restaurant	Nasi Liwet Kang Usep Bumiayu	Jalan PLN 14
+-7.25372	109.00602	50	Other places	Praktik dokter rahmat,dian	Praktik Dokter & Dokter Gigi Rahmat Dian
+-7.25372	109.01782	32	Car and motorbike	Tommy MOTOR	Perempatan Lampu merah Terminal, Jl. Lingkar
+-7.25374	109.04998	28	School	MI Nurul Yaqin	Jl. Cilibur - Bumiayu
+-7.25376	109.01704	4	Shop	Toko Besi Chikal Baja	Psan Antar, 200Meter Dari RSUD Bumiayu, Jl. K.H. Ahmad Dahla
+-7.25379	109.01782	-21	Alfamart	Alfamart Adisana Bumiayu	Jl. Lingkar KM.2
+-7.25380	109.01716	33	Car and motorbike	BSA Motor Bumiayu	Jl. K.H. Ahmad Dahlan No.8
+-7.25383	109.00654	6	Bank	BCA KCP Bumiayu	Jl. Kalierang No.Ruko 3-5
+-7.25383	109.00759	18	Shop	Nyandang	jalan tonjong bumiayu
+-7.25383	109.00759	22	School	SDIT Binaul Izzah Bumiayu	Jalan Lingkar Bumiayu Perum Sakalila
+-7.25383	109.00759	57	Other places	Dukuhturi,bumiayu	Jalan Bumiayu-Tonjong 16
+-7.25386	109.05347	8	Pharmacy	Apotek Cilibur	Jalan Munggangsari Beran Wetan, RT.3/RW.2
+-7.25387	109.00661	29	Bank	Bank BRI Bumiayu Kota	Jl. Pangeran Diponegoro No.263
+-7.25391	109.03965	28	Restaurant	Langkap menggala bumiayu	bumiayu
+-7.25395	109.00641	19	Government office	Bumiayu	masjid agung bumiayu
+-7.25399	109.00645	38	Shop	Remaja Mode	Jalan Pangeran Diponegoro
+-7.25401	109.00675	7	Restaurant	Soto Betawi Kedai Sohib	Jl. Attaqwa
+-7.25407	109.01244	35	Other places	Golden Star Bumiayu	Golden Star Bumiayu Bumiayu, Jl. K.H. Ahmad Dahlan
+-7.25409	109.01618	18	Restaurant	Dapoer Desa	Jalan A. Dahlan, Bumiayu, Blere, Adisana
+-7.25410	109.01683	4	Restaurant	Dapoer Mbak Ihut	Jl. Cilibur - Bumiayu No.89
+-7.25412	109.01637	8	Cafe	Red Hot	Jalan KH Ahmad Dahlan
+-7.25414	109.00542	5	Minimarket	Warung Alex	Pasar Induk, JL Raya Bumiayu, RT.01/RW.01
+-7.25419	109.01637	22	Cafe	Mie Kiwaa	Jalan Tenaga Listrik 18
+-7.25421	109.00625	4	Restaurant	Pasar Induk Bumiayu	Jl. P. Diponegoro Bumiayu
+-7.25423	109.01160	5	School	SMA Islam Ta'allumul Huda	SMA Islam Ta'alumul Huda Bumiayu, Jl. K.H. Ahmad Dahlan
+-7.25424	109.01543	14	Cafe	Dué Cafe	Jl. KH. Ahmad Dahlan
+-7.25425	109.00428	7	School	Pondok Pesantren Roudlotus Sholihah	Jl.rs siti amaliyah
+-7.25426	109.01762	11	Mosque	Masjid Jami Nurul Iman	terminal bus, Jl. Lingkar sebelah selatan
+-7.25428	109.00654	2	Shop	PanglimaPonselbumiayu	Jalan Pangeran Diponegoro, Dukuhturi
+-7.25432	109.01036	6	Restaurant	Warunge Ma'e	Jl. K.H. Ahmad Dahlan No.89
+-7.25432	109.01577	6	School	Ponpes_albannapgy	Kedung Banteng PaguyanganBrebes, Central Java
+-7.25435	109.01550	5	Shop	Griya Hijrah Bumiayu	Jl. K.H. Ahmad Dahlan
+-7.25435	109.01575	16	Restaurant	Bakso Timin and Bistro	Jl. KH Ahmad Dahlan (timur SMA Muhammadiyah bumiayu)
+-7.25435	109.01575	33	Car and motorbike	Dealer Yamaha SBR	KH Ahmad Dahlan DK Krajan Dekat RSUD BUMIAYU
+-7.25438	109.01649	39	Restaurant	Rotimanings Bakehouse	komplek Family Food Court Amazing, Jl. K.H. Ahmad Dahlan No
+-7.25440	109.01160	14	Government office	Perumahan Bumi Sari Ayu	Jalan Kh. Ahmad Dahlan
+-7.25440	109.01160	16	Cafe	S'cafe & RESTO	Jalan Ahmad Dahlan 31
+-7.25440	109.01160	46	Shop	Andi Florist	Dsn. Sumurjaya RT. 013 RW. 04 Desa Segaran Kecamatan Batujay
+-7.25442	109.01137	22	Restaurant	Bakso Timin	Jalan KH Ahmad Dahlan BUMIAYU\nsebelah Timur SMA MUHAMADIYAH
+-7.25442	109.01137	6	Minimarket	Yamaha Sumber Baru Rezeki	Jl KH Ahmad Dahlan sebelah timur RSUD Bumiayu
+-7.25442	109.01137	6	Shop	Story Salesyamaha SBR	JL K.H. Ahmad Dahlan Krajan Dua Kalierang
+-7.25443	109.01221	17	Shop	Brayan Maju Bumiayu	jln k.h ahmad dahlan
+-7.25444	109.01050	41	Bank	Bank Bumiayu Bangun Citra	Jl. K.H. Ahmad Dahlan No.85
+-7.25444	109.01648	15	Cafe	Le Co Kedai Kopi	Jl. K.H. Ahmad Dahlan No.1
+-7.25445	109.01226	6	Minimarket	Yamaha Sumber Baru Rezeki	Jl KH Ahmad Dahlan sebelah timur RSUD Bumiayu
+-7.25448	109.01163	47	Other places	Baitulmal FKAM Cab Brebes	Jalan KH Ahmad Dahlan 81
+-7.25449	109.00652	34	Shop	Toko Farhan	Jl. Bumiayu-Tonjong No.10
+-7.25453	109.01022	14	Restaurant	Kaf Fried Chicken Bumiayu Raya	Jl Kh ahmad Dahlan no 89
+-7.25453	109.01092	3	Hospital	Rumah Sakit Umum Bumiayu	Jl. Kalierang
+-7.25458	109.01064	14	Hospital	RSUD Bumiayu	Jl. K.H. Ahmad Dahlan No.KM. 1
+-7.25461	109.00649	2	Restaurant	Warung Bakso Meteor	Pasar Induk Bumiayu, Jl. Pangeran Diponegoro
+-7.25461	109.01291	6	Sport	Fitspace	Jl. K.H. Ahmad Dahlan
+-7.25464	109.01134	7	Hospital	Gedung IGD, LABORATORIUM, KAMAR OPERASI	Jl. K.H. Ahmad Dahlan No.89
+-7.25465	109.00972	1	School	SMP Negeri 1 Bumiayu	Jl. K.H. Ahmad Dahlan No.15
+-7.25470	109.00380	45	Car and motorbike	Sumber Jaya Motor	Jl. Raya Talok
+-7.25470	109.01540	14	School	SMA Muhammadiyah Brits	Jalan KH Ahmad Dahlan 1
+-7.25470	109.01540	19	School	SMA Muhammadiyah Bumiayu	Jl. K.H. Ahmad Dahlan No.1
+-7.25473	109.00365	7	Shop	Toko Jawa	Jl. H. Ali Mahnuri No.29
+-7.25478	109.00957	25	Mosque	Masjid Al Mubarokah	Jalan KH Achmad Dahlan Kalierang
+-7.25483	109.00551	11	Mosque	Kantor Balai Desa Bumiayu	JL H. Marzuki No.19
+-7.25484	109.00873	34	School	Bimbel Cendekia 01 Bumiayu	sena, Jln. Kantor P&K no. 5 Kalierang - Bumiayu (utara gedun
+-7.25485	109.01292	28	Restaurant	RM Bu Nani	Jl. K.H. Ahmad Dahlan
+-7.25486	109.00928	2	Shop	Toko TUJUH BELAS BUMIAYU	Jl. K.H. Ahmad Dahlan No.17 RT 03/01
+-7.25488	109.00330	31	School	SD Negeri Bumiayu 01	Jl. KH. Arobi Ali Jl. Karangturi
+-7.25491	109.01324	7	Restaurant	Angkringan Soto Bathok Bu Nani	Brebes
+-7.25498	109.01398	20	Shop	3 Ratu Plaza	Jalan KH Ahmad Dahlan KM/1
+-7.25498	109.01398	53	Other places	IPM SMA Muhammadiyah Bumiayu	Jalan KH Ahmad Dahlan KM/1
+-7.25502	109.00668	31	Other places	Jembatan Kali Keruh	Jl. Pangeran Diponegoro
+-7.25507	109.00759	15	Market	Pasar PKL Kalierang	Kalierang Samping Polsek Bumiayu
+-7.25507	109.00759	23	Cafe	Lans Corner	Jl Raya Pasarwage Bumiayu
+-7.25507	109.00759	33	Other places	Santera Hill	jl. raya talok, Dukuhturi, Bumiayu, (depan samasta coffee)
+-7.25507	109.00759	9	Shop	Bintang Cell Bumiayu	Jalan Diponegoro (Depan Pasar Induk Bumiayu/Sebelah Toko Rem
+-7.25508	109.00759	39	Other places	Bkia	Klinik Pratama Aisyiyah Cab. Bumiayu
+-7.25509	109.00770	27	Car and motorbike	Dealer Yamaha SBR	KH Ahmad Dahlan DK Krajan Dekat RSUD BUMIAYU
+-7.25509	109.00770	36	Other places	Tiga Ratu Plaza	Tiga Ratu Plaza
+-7.25522	109.00879	8	Shop	Cocoklogi Digiprint	Jl. K.H. Ahmad Dahlan
+-7.25522	109.00884	9	Shop	Boyled Distro	Jl. K.H. Ahmad Dahlan
+-7.25527	109.00887	50	Other places	SMP Kerabat Kita	Jalan KH A. Dahlan Bumiayu, RT. 6, RW. 1
+-7.25534	109.00906	43	Other places	Eks Bioskop Sena	Jalan KH Ahmad Dahlan 15
+-7.25537	109.00864	34	Other places	Klinik Pratama Faisal Amri	Krajan Dua, Kalierang, Kecamatan Bumiayu
+-7.25538	109.00388	59	Travel	Mecca Trans Bumiayu Travel & Tour Pariwisata	Jl. K. Abas No.30, RT.004/RW.003
+-7.25543	109.00696	18	Health	Quinmedika ID	Jalan Pangeran Diponegoro 24
+-7.25548	109.00472	8	Shop	Sakura Collection	Dukuh Jl. Karangturi, RT.02/RW.03
+-7.25550	109.00905	28	Other places	SMK Kerabat Kita	Jl. KH. Ahmad Dahlan No.2
+-7.25551	109.00722	68	Other places	Praktek Drh Mauli	Jalan KH Ahmad Dahlan 5
+-7.25554	109.00786	62	Other places	Ainazura Curly	Brebes
+-7.25555	109.00677	8	Hospital	Puskesmas Bumiayu	Jl. Kawedanan No.1
+-7.25567	109.06118	48	Other places	Candi Pangkuan	Jl.candi pangkuan dkh
+-7.25569	109.01781	70	Car and motorbike	Anto Buzz	Jl. Pagenjahan Kalierang No.2
+-7.25574	109.00715	30	Other places	Polsek Bumiayu	Jl. Pangeran Diponegoro
+-7.25579	109.00642	49	Other places	Kantor Urusan Agama (KUA) Bumiayu	Jl. Kawedanan No.7
+-7.25579	109.00660	30	School	TK Putra	Jalan Raya Diponegoro
+-7.25590	109.00716	5	Church	Gereja Kristen Indonesia	Sebelah Polsek
+-7.25596	109.00660	2	Government office	Pendopo Ex Kawedanan	Jl. Kawedanan
+-7.25596	109.00928	61	Beauty and barber	AGE barber shop	Brebes
+-7.25609	109.01444	5	Cafe	Due Cafe	pertashop, Jl. K.H. Ahmad Dahlan belakang No.Km 1
+-7.25614	109.01632	1	School	SMK Muhammadiyah Bumiayu	Jl. Pagenjahan Kalierang
+-7.25614	109.02110	28	Shop	Bumi Damai	Brebes
+-7.25616	109.00975	36	School	SD Kalierang	Brebes
+-7.25619	109.01613	52	Other places	Balai Desa Kalierang	Brebes
+-7.25622	109.00889	12	Shop	Alex Jok Bumiayu	Samping Exs.Bioskop SENA Bumiayu
+-7.25623	109.00906	38	Restaurant	Eno sweetsmile bumiayu	Brebes
+-7.25623	109.01823	26	Beauty and barber	Black Sweet Salon	Jl Lingkar, Langkap
+-7.25624	109.00888	4	Cafe	Kopisoten	RT.:06 Rw:/RW.01
+-7.25629	109.00716	7	Restaurant	Harum Snack Bumiayu | Bumiayu	Jln Diponegoro No 344 Kalierang, Bumiayu
+-7.25630	109.03046	21	Park	Dealova Langkap Bumiayu	Jalan Kenangan
+-7.25634	109.00379	40	Shop	Rumah Balon Bumiayu	Jl. KH. Marzuqi RT.01 RW 04 di. Sawangan Desa BumiayuKec
+-7.25635	109.00897	27	Hospital	Klinik Utama Ahmad Kamali	Jl. KH. Arobi Ali Krajan II No.3
+-7.25637	109.00703	38	Restaurant	Toko Sido Dadi	Jl. Pangeran Diponegoro No.42
+-7.25638	109.00970	40	Other places	Lapangan Pendawa	Pendawa Kalierang
+-7.25643	109.01059	39	Restaurant	Warung Dodo	Pasar Induk Bumiayu, JL H. Marzuki
+-7.25654	109.02156	5	Sport	Gor Sudoro Langkap Bumiayu	Krajan Langkap Bumiayu
+-7.25655	109.02618	39	Other places	SMP Negeri 3 Bumiayu	Jl.raya Cimerak Baru Bantarkawung
+-7.25656	109.00717	27	Restaurant	Toko Harapan Baru	Brebes
+-7.25660	109.01064	13	Shop	Toko Emas H. Aminah Djamali	Jalan Kalierang, Pongkuron, Kalierang, Kec. Bumiayu
+-7.25670	109.00739	13	Restaurant	Wedang Uwuh Kalierang Bumiayu	Apotik Kalierang, Jalan Ahmad Dahlan 29
+-7.25671	109.01826	32	Other places	Permata Residence Bumiayu	jalan lingkar langkap Bumiayu
+-7.25672	109.00979	50	Other places	Rumah Buket Bumiayu	Rumah Grafika Bumiayu, Dk. Krajan RT 03 RW 02 Kalierang Komp
+-7.25674	109.00958	61	Other places	Rumah Grafika Bumiayu	Dk. Krajan 2
+-7.25689	109.01897	31	Other places	GRIYA PERMADANI Bumiayu	Jl Diponegoro Dukuhturi Bumiayu
+-7.25702	109.00725	6	Minimarket	Toko Sidorejo	Jl. Pangeran Diponegoro No.368
+-7.25710	109.00732	39	Pharmacy	Apotek Jalur Sehat	Jl. Pangeran Diponegoro No.372
+-7.25712	109.01549	55	Other places	ELCORZA	Jl. Pagenjahan Kalierang
+-7.25717	109.00727	25	Shop	Toko Batik Anda	Jl. Kalierang No.380
+-7.25718	109.03004	11	Cafe	LAVA JAVA Coffee House	68th Pancurawis Street, Langkap
+-7.25721	109.01527	27	Mosque	Masjid Al Jalal Pagenjahan	Jln. Pancurawis Pagenjahan Kalierang
+-7.25721	109.01856	13	Restaurant	H.subali Raja Sate Bumiayu Jawa Tengah	Brebes
+-7.25722	109.02527	41	Other places	Kali Cilebak	Brebes
+-7.25723	109.07500	37	Other places	Gunung Cipetung	Brebes
+-7.25724	109.00932	6	Restaurant	Warung Priyo	Pasar Induk Bumiayu, Jl. Pangeran Diponegoro
+-7.25724	109.01797	39	Other places	RSUD BUMIAYU	jl kh ahmad dahlan
+-7.25727	109.00748	33	Shop	Abad Putra Electronic	Jl. Nasional 6
+-7.25728	109.00735	1	Shop	Toko Jakarta Elektronik	Jalan Kalierang 427
+-7.25728	109.00745	2	Shop	Presiden Komputer dan Selular	Jl. Kalierang No.67, RT.02/RW.02
+-7.25735	109.00809	64	Other places	nandaoemahpaes	Jalan Kalierang 6
+-7.25745	109.00980	31	Beauty and barber	Albarra Barberhouse Bumiayu	Brebes
+-7.25748	109.00672	41	Other places	Kalierang Pungkuran Bumiayu	Brebes
+-7.25750	109.00528	40	Other places	Kali Erang	Brebes
+-7.25764	109.00756	12	Shop	Toko Emas H.A. Putri	Jalan Kalierang 427
+-7.25765	109.01285	2	Restaurant	Azzam herbal	Jalan
+-7.25765	109.01869	57	Car and motorbike	Pendawa Automotive	Brebes
+-7.25776	109.01278	10	Shop	Buku Bumiayu	Jalan Kalierang 6
+-7.25783	109.00763	18	Shop	Wiramode Bumiayu	Jalan Diponegoro 440
+-7.25786	109.00749	45	Shop	Toko Busana Asyifa	Jl. Kalierang
+-7.25790	109.04217	41	Beauty and barber	Kumambang , Bumiayu	jln kumambang
+-7.25817	109.00034	61	Other places	Sumber Berkah	Karang Turi, RT 3 RW 2, Bumiayu, Dukuh Bandung
+-7.25833	109.08721	41	Other places	Guning Tretepan	Brebes
+-7.25842	109.00673	6	Restaurant	Es pisang ijo pudings 2	Jl. Seroja No.12
+-7.25849	109.00803	33	Car and motorbike	Cahaya Motor II	Jalan P Diponegoro 574, Bumiayu, Bumiayu
+-7.25876	109.01085	23	Hotel	Sapphire TownHouse Bumiayu	Jl. Pancurawis
+-7.25877	109.01977	4	Bank	Graha Arsindi	Jl. Lingkar
+-7.25878	109.00783	37	Shop	TOKO SINDY Busana	Brebes
+-7.25883	109.00765	10	Shop	Ladistro Busana	Jl. Kalierang, RT.6/RW.3
+-7.25885	109.00439	35	School	Azkiya Stir Mobil Bumiayu	Jl. Seroja RT. 06 RW. 04
+-7.25886	109.00489	0	School	SD Islam Al Husna	Jl. Seroja, RT.06/RW.04
+-7.25902	109.02320	32	Restaurant	Mie Ayam Pak Tapsir	Brebes
+-7.25904	109.00771	45	Shop	Azzahra Boutique	Jl. Seroja, RT 02 RW 04, Kampung baru
+-7.25910	109.00796	37	Other places	Dealer Honda Bumiayu	Jl. P. Diponegoro (Depan BRI Bumiayu)
+-7.25917	109.06165	37	Other places	Gunung Jerukjingga	Brebes
+-7.25928	109.00786	26	Restaurant	Warung Makan Pertelon	Brebes
+-7.25928	109.00984	2	Restaurant	Waroeng Majapahit	Jl. Majapahit
+-7.25930	109.00801	37	Shop	Toko Emas H. Abu Bakar Djamali	Jl. Kalierang No.481
+-7.25936	109.00808	31	Shop	Aqeela Baby Shop and Baby Spa	Jl. Kalierang No.483
+-7.25941	109.00808	2	Shop	Swalayan Tiga Ratu Bumiayu	JL. P. Diponegoro No.487
+-7.25946	109.00793	18	Shop	Central Fashion Store	Jalan Diponegoro 448
+-7.25965	109.00791	4	Sport	Toko Sepeda Prima Jaya	Jl. Raya Laren
+-7.25969	109.01756	47	Other places	Langkap	Brebes
+-7.25970	109.00868	7	Pharmacy	Famili Putra Apotik	Jalan Raya Kalierang 145
+-7.25990	109.00755	1	Shop	Raja Kasur Bumiayu	Jl. Raya Pasar Hewan, RT.3/RW.4
+-7.25990	109.00786	45	Other places	SLB Mutiara Hati Bumiayu	Jalan Jenderal Sudirman 12
+-7.25997	109.00751	10	Restaurant	Bakso Bang Heri	Jl. Pasar Wage RT4 / RW 4, Kalierang, Bumiayu
+-7.25997	109.00831	19	Bank	BNI Bumiayu	Jl. Pangeran Diponegoro No.2
+-7.26000	109.00836	29	Restaurant	Ramona Bakery	Krajan Jatisawit Bumiayu
+-7.26015	109.01058	42	Bank	Bank Pembangunan Daerah Jawa Tengah	Jalan Raya Jatisawit 20
+-7.26018	109.00558	0	Hospital	RSU Siti Asiyah Bumiayu	Jalan Pasar Hewan 15
+-7.26020	109.00584	22	Government office	TPU Munggang	dk Munggang
+-7.26020	109.00680	51	Car and motorbike	Adrenalin Motor	Jl. Raya Laren - Pasar Wage, Kalierang
+-7.26022	109.02479	18	Restaurant	Mie Ayam Boim Nawawi Karang Jati Bumiayu	Brebes
+-7.26023	109.00694	14	Restaurant	Bakso Remaja Bumiayu	desa munggang Jl. Ps. Wage
+-7.26029	109.00593	5	Shop	Pasar Wage Bumiayu	Jalan Jenderal Sudirman KM/1
+-7.26036	109.00875	7	Shop	Rumah Rabbani Bumiayu	Jl. Pangeran Diponegoro No.528 A
+-7.26043	109.01042	35	Restaurant	Sari Rasa	Jl. Majapahit No.1
+-7.26048	109.02217	33	Travel	Agen Rosalia Indah Bumiayu	Terminal Bis Bumiayu, Block B 16
+-7.26057	109.00592	12	Beauty and barber	Ievhy Shop	Jl. Bumiayu - Bantarkawung Raya
+-7.26060	109.00692	26	School	TK Abata Munggang	Brebes
+-7.26065	109.00889	34	Cafe	Angkringan Si Jo	Jl. Pangeran Diponegoro No.539
+-7.26071	109.00900	12	Bank	Bank Syariah Bas	Brebes
+-7.26072	109.00911	18	Restaurant	Jatisawit Jl.diponegoro No.527 Bumiayu	Jl.Diponegoro No.527 Jatisawit
+-7.26074	109.00884	15	Restaurant	Bakso Apollo	Brebes
+-7.26075	109.00557	25	Minimarket	Oca Celluler Servis Hp	Jalan Jend Sudirman
+-7.26075	109.00907	40	Other places	Pelangi Baby Shop Jl P Diponegoro No 5 Jatisawit Bumiayu Brebes	Brebes
+-7.26076	109.00497	10	Shop	RIZZ MUSIC Production	Jalan Jenderal Sudirman KM/1
+-7.26077	109.00330	50	Other places	Gedung NU Bumiayu	Jl. Ps. Wage
+-7.26077	109.00562	5	Restaurant	Dapur Emboke	Jl.pasar Hewan Depan R.S Siti Aisiyah Bumiayu
+-7.26083	109.01051	2	Restaurant	Seblak Mantan	Jl. Rumono No.20
+-7.26089	109.00370	34	Cafe	Rumah Makan Kasihku	Jl. Bumiayu - Bantarkawung Raya No.184
+-7.26100	109.01112	8	Restaurant	DUREN Larang	Jl. Rumono No.20
+-7.26103	109.00764	28	Beauty and barber	Waty Salon and Spa	Jl. H. Yasin
+-7.26119	109.00825	23	Government office	Kantor Desa Jatisawit	Jalan Kalierang
+-7.26120	109.00979	49	Other places	SD Negeri 03 Jatisawit	Jalan Rumono, RT. 001
+-7.26122	109.01176	61	Travel	Pelita Tour	Jl. Rumono
+-7.26124	109.00919	3	Shop	Setia Purnama Keramik	Jl. Raya Jatisawit No.36
+-7.26126	109.00294	7	Minimarket	Jare Waja Baud	Jalan Raya
+-7.26128	109.00890	37	Restaurant	Buryam Prapatan Jatisawit	Brebes
+-7.26139	109.02693	42	Other places	Kali Majapahit (periodiskt vattendrag i Indonesien, lat -7,26, long 10	Brebes
+-7.26141	109.00298	42	Shop	Maju Jaya	Brebes
+-7.26144	109.00278	3	Cafe	Ei co cafe & resto	Pasar hewan
+-7.26150	109.00213	14	Cafe	Lan's Corner	Jl. Ps. Wage
+-7.26153	109.00944	35	Shop	X Pressi Cell	Jl. Tegal - Cilacap
+-7.26155	109.00782	47	Cafe	Warkop Bang Ir	Talok, RT 5/5
+-7.26159	109.00192	9	Restaurant	Waroeng Sawah	Jl. Bumiayu - Bantarkawung Raya No.11
+-7.26160	109.00777	22	Restaurant	Warung Ella	Jl. H. Yasin, RT.3/RW.3
+-7.26163	109.00951	6	Restaurant	Pasar Cilik Jatisawit Bumiayu	Jl. Bumiayu-Purwokerto
+-7.26163	109.05030	25	Mosque	Masjid Miftahul Jannah	Brebes
+-7.26172	109.00025	40	Other places	Klinik Aulia Rizqi BUMIAYU	Brebes
+-7.26176	109.00768	34	Restaurant	Warung Bu Elly	JL Jati Sawit Paguyangan, RT.61/RW.03
+-7.26178	109.00977	-8	Alfamart	Alfamart	Jl. Raya Jatisawit
+-7.26180	109.00960	32	Restaurant	Warung Makan Ibu Yayu	Jl. Ps. Gang Cilik P
+-7.26182	109.00904	3	Restaurant	RM Sate Gule Kambing Pak Kasrun	Jl. H. Yasin No.2
+-7.26200	109.00003	28	Other places	Widyo Video Shooting	Perumahan Saphire Regency B2
+-7.26203	109.00965	16	Car and motorbike	Surya Utama Perkasa CV	Jalan Raya Diponegoro 600
+-7.26203	109.00980	2	Cafe	LaPesona	samping dealer honda super, Jl. Pangeran Diponegoro No.526
+-7.26210	109.00997	32	Pharmacy	Apotek jasa medika	Jl. Pangeran Diponegoro
+-7.26210	109.02164	3	School	Yayasan Nurul Hidayah	Jl. Lingkar, Nanggerang, Cikuya
+-7.26211	109.00040	6	Restaurant	Waroeng mam-mam	Jl. Jenderal Sudirman No.11
+-7.26236	109.08527	52	Other places	Pangkas Rambut 86	jl. nurul hikmah tretepan pandansari
+-7.26256	109.01014	7	Restaurant	RM Sinar Minang Jatisawit	Depan Rs Alam Medika, Jl. Pangeran Diponegoro
+-7.26256	109.01915	14	Sport	Putra Futsal Bumiayu	Jatisawit Bumiayu
+-7.26259	109.01070	5	Hospital	@alam medica bumiayu	Brebes
+-7.26261	109.01057	14	Hospital	Rsu Allam Medica	Jl Pangeran Diponegoro
+-7.26311	109.01083	11	Beauty and barber	Ms Glow Bumiayu Brebes	Jl. Pangeran Diponegoro No.525
+-7.26311	109.08699	9	Mosque	masjid trerepan pandansari	Brebes
+-7.26329	109.01060	39	Other places	ADL Stationery (Bumiayu)	Dukuhtengah, Jatisawit, Kec. Bumiayu, Kabupaten Brebes
+-7.26357	109.00747	39	Other places	SMK Ma'arif NU 01	JL. PINTU AIR PURBANALA TEGONG JATISAWIT BUMIAYU
+-7.26365	109.01115	14	Shop	Pusat Gadai Indonesia - Desa Jatisawit	Jl. Raya P Diponegoro Desa Jatisawit
+-7.26370	109.01115	3	Shop	SN Furniture	Jl. Nasional 6
+-7.26375	109.01129	58	Car and motorbike	BAYU BRAJA	Jl. Pangeran Diponegoro No.625
+-7.26377	109.01104	5	Restaurant	Warung Makan Mbah Suki	Jl. Pangeran Diponegoro
+-7.26377	109.01736	25	School	Paguyubane wong muncang	Jalan Daha 10
+-7.26386	109.01128	22	Shop	Sesetelvibe	Jalan Raya Jatisawit 25
+-7.26386	109.01128	61	Other places	Vrend's Store	Bumiayu, Jatisawit, Krajan 2. Jl. Hj Yasin no 18
+-7.26391	109.00807	6	Cafe	Warung pojok purbanala	Jl. Raya Jatisawit, RT.3/RW.4
+-7.26393	109.00817	36	Other places	New Lapak Purki	Dukuh Purbanala Jatisawit \n
+-7.26394	109.01167	13	Sport	Putra Futsal Bumiayu	Dukuhtengah Jatisawit Bumiayu
+-7.26398	109.01115	17	School	LKP Koba Mirai Japan Bumiayu	Jalan Raya Masjid al-Hikmah 17
+-7.26407	109.01144	16	Restaurant	Rocket Chicken	Jl. Pangeran Diponegoro No.595
+-7.26407	109.01148	46	Other places	SDN Kalierang 05	kalierang
+-7.26415	109.01126	12	Car and motorbike	Cahaya Motor Bumiayu	Jl. Pangeran Diponegoro No.648
+-7.26418	109.02364	-17	Gas station	SPBU Kaliwadas 44 522 13	Bumiayu
+-7.26422	109.01139	8	Restaurant	Rumah Makan Endah Wareg	Jl. Raya Jatisawit No.600
+-7.26424	109.02361	51	Other places	SURYA CELL Bumiayu	Bumiayu, Brebes, Jawa Tengah
+-7.26426	109.02369	-20	Gas station	SPBU Negaradaha Bumiayu	Negara Daha Bumiayu
+-7.26433	109.00692	15	Shop	MFA Coustic	Dukuh purbanala No.rt03/04
+-7.26446	109.01185	9	Restaurant	RM. Srikandi Ayam Kampung	Jl. Bumiayu-Purwokerto No.648
+-7.26449	109.01180	27	Restaurant	Warung bakso	JL. kalierang BUMIAYU
+-7.26452	109.01096	1	Restaurant	Intan Coffee & Resto	Jl.H Yahya No 34,Jatisawit,Bumiayu
+-7.26452	109.01096	5	Restaurant	RM. INTAN PALASAN Spesial Ayam Kampung & Sambal Ijo	Jl. H. Yahya No.34
+-7.26452	109.06844	34	Hotel	Dhafin Variasi	Dk.Cirumnyang, RT.3/RW.4
+-7.26457	109.01170	38	Shop	Gawor Motor	Jalan Raya
+-7.26459	109.01186	36	Car and motorbike	Posyandu Cempaka	RT.6/RW.4
+-7.26461	109.02379	13	Restaurant	Rumah Makan Sahabat Alam	Jl. Lingkar No.1
+-7.26476	109.00774	36	Other places	New Lapak Purki	Dukuh Purbanala Jatisawit \n
+-7.26479	109.01302	5	School	SD Jatisawit 04	Karangdempul, Jatisawit, Bumiayu, Belakang Pom Bensin
+-7.26479	109.02322	27	Other places	SMP Negeri 2 Bumiayu	Jl Raya Pruwatan No 41 Bumiayu
+-7.26491	109.01261	37	Restaurant	Ayam goreng PALASAN	Depan pasar cilik
+-7.26495	109.01671	35	School	Sanggar Rias Rose Allena	Komp.jatisawit Residence Kav 30/31/32
+-7.26500	109.01213	37	Car and motorbike	Cucian Motor Bu Toyibah	Jl. Raya Jatisawit, RT.02/RW.07
+-7.26500	109.02465	7	Hotel	Hotel Fisa	Jl. Lingkar No.39, RW.KM. 02
+-7.26506	109.01256	72	Other places	Unit Layanan Modal Mikro Bumi Ayu	Jl. Raya Jatisawit Bumi Ayu No.509
+-7.26510	109.02350	51	Other places	Waterboom Sahabat Alam	Brebes
+-7.26512	109.01238	4	Hotel	Hotel Salsa Dalila	Jl. Pangeran Diponegoro No.600
+-7.26532	109.06764	8	School	SD Negeri Ragatunjung 03	Jl. Durokhim
+-7.26535	109.01721	43	Government office	Jatisawit Residence	Gg. Mawar 1
+-7.26536	109.01701	71	Travel	Assayfa Berkah Wisata	Residen, Perumahan Gg. Mawar 1 No.13 / 68
+-7.26546	109.01267	45	Shop	Warung Leni	RT.06/RW.03
+-7.26547	109.01261	-4	Gas station	SPBU Jatisawit Bumiayu	Dukuhtengah Jatisawit Bumiayu
+-7.26554	109.06767	32	School	SMP Negeri 04 Satu Atap	DK. CIRUMYANG, RT.004/RW.004
+-7.26557	109.01257	53	Other places	SURYA CELL Bumiayu	Bumiayu, Brebes, Jawa Tengah
+-7.26562	109.01290	49	Other places	SDN Jatisawit 01	Brebes
+-7.26567	109.01263	67	Car and motorbike	Astra Motor	Jalan Diponegoro 180
+-7.26572	109.01238	5	Hospital	RSU Muhammadiyah Siti Aminah Bumiayu	Jl. Pangeran Diponegoro
+-7.26573	109.01275	32	School	SD Negeri Jatisawit 03	Girang, RT/RW. 3/2, Jatisawit Girang, Jatisawit, Losari
+-7.26580	109.01251	43	Shop	Rumah Edu	No. 05 RT.02 RW.07, Jatisawit
+-7.26590	109.03342	27	School	Dukuh Mingklik	Brebes
+-7.26595	109.03453	63	Other places	Percetakan Daytoha Advertising	Jl. Karangsalam
+-7.26600	109.01279	7	Church	GKI Bumiayu	Jalan Kalierang 1
+-7.26616	109.01633	26	Government office	Pemdes Jatisawit	Jalan Raya Jatisawit 25
+-7.26617	109.01299	8	Restaurant	Ayam Geprek Sai	Jl. Pangeran Diponegoro
+-7.26626	109.01548	23	Park	Lapangan Muncang Bumiayu	Muncang Jatisawit Bumiayu
+-7.26635	109.01409	17	Restaurant	Sate Kambing H. Nur Soleh	Jl. Daha
+-7.26638	109.01507	5	Shop	Asa Printer Center	Asa Printer Center, Jl. Daha No.26
+-7.26640	109.01408	16	Restaurant	Sate Gule Nursholeh Karangdempul	Brebes
+-7.26642	109.01477	27	Church	Musala Istiqomah Karangdempul	Brebes
+-7.26664	109.02457	1	School	SMA Nurul Hayah	Jl.Lingkar Provinsi RT 001 RW 003
+-7.26664	109.02457	28	Other places	Angkringan Saestu	Jalan lingkar Selatan Bumiayu
+-7.26696	109.01357	72	Car and motorbike	Sahabat Variasi Motor	Brebes
+-7.26705	109.02441	48	Other places	Negaradaha	Negaradaha Kec. Bumiayu
+-7.26717	109.02432	49	Other places	Primkoveri 19 Unit Bumiayu	Jl. Lingkar Raya no 1 km 1,5 Negaradaha Bumiayu
+-7.26720	109.02821	29	School	SD Negeri Negaradaha	Brebes
+-7.26722	109.01830	14	Minimarket	Pasar Pedurungan	Jalan Fatimah Raya
+-7.26723	109.07472	36	Other places	Gunung Tugel	Brebes
+-7.26725	109.03365	37	Other places	Kali Arus	Brebes
+-7.26751	109.01851	14	Hospital	Rumah Sakit Umum Daerah Bumiayu	JL. KH. Ahmad Dahlan
+-7.26757	109.01379	14	Car and motorbike	Ardhy Honda Bumiayu	Brebes
+-7.26757	109.01379	48	Restaurant	Undangan Digital	bumiayu
+-7.26757	109.01379	67	Other places	Mas Pur Official	Jawa Tengah
+-7.26757	109.01379	67	Other places	melly	bumiayu
+-7.26757	109.01379	72	Car and motorbike	Saiq Juragan Motor	Bumiayu
+-7.26766	109.01822	49	Beauty and barber	Pangkas Rambut Keren-Pasar Wage Bumiayu	Jl. Pasar hewan bumiayu
+-7.26790	109.01411	30	Restaurant	RM. Lombok Ijo Mbah Man	Jalan Raya
+-7.26793	109.01432	52	Car and motorbike	Anugerah AHASS	Jl. Pangeran Diponegoro
+-7.26811	109.02375	1	Hospital	RS Harapan Sehat	Brebes
+-7.26824	109.01452	1	Restaurant	ACC Super Sambal Bumiayu	Jl. Pangeran Diponegoro No.75, RT.04/RW.7
+-7.26850	109.01472	5	Health	Klinik Haza Medika	Jl. Pangeran Diponegoro No.709
+-7.26871	109.02822	27	Hospital	Puskesmas Negaradaha	Dekat
+-7.26878	109.01528	42	Shop	Toko Yanti	Jl. Pangeran Diponegoro, RT.02/RW.3
+-7.26881	109.01533	24	Shop	Jakarta foam pusat	Jalan Diponegoro 545
+-7.26893	109.02340	6	School	Kampus 3 UMUS Bumiayu	Jl. Lingkar
+-7.26922	109.02327	20	Travel	PO. Dedy Jaya Pariwisata Bumiayu	Jl. Lingkar
+-7.26969	109.01540	46	Shop	DhaniaStore2	Brebes
+-7.26991	109.02742	62	Other places	Bumiayu Karya	Pass depan kantor balai, Jl. Trunawijaya
+-7.26998	109.02762	9	Government office	Balai Desa Negaradaha	Brebes
+-7.27018	109.01842	11	Cafe	MJ Cafe	Jl lingkar pagojengan ( sebelah timur SMK Al madinah Pagojen
+-7.27018	109.01842	36	Other places	SMP Muhammadiyah 01 Paguyangan	Jalan Raya Grengseng No. 34 RT.02/01 Desa Taraban, Kecamatan
+-7.27019	109.01833	55	Other places	SMK Islam Al Madina	Jl.taman Sari No. 04 Tegal Munding
+-7.27030	109.09235	23	School	SMP Negeri 2 Paguyangan	Brebes
+-7.27032	109.01820	7	School	Ponpes_albannapgy	Kedung Banteng PaguyanganBrebes, Central Java
+-7.27056	109.09351	17	Government office	Balai Desa Pandansari	Dukuh Igirpandan, RT.006/RW.006
+-7.27138	109.01695	7	Car and motorbike	Warung Jok Terminal Lama	JL, RT.2/RW.1
+-7.27148	109.01658	2	School	SMK AMILIA Paguyangan	JL Raya Jl. Paguyangan No.100
+-7.27200	109.01707	16	Government office	Pos Pemadam Kebakaran Bumiayu	Jalan Kalierang
+-7.27277	109.02132	42	Other places	Hadroh Annujum Amanina	Kumambang, Cilibur, Paguyangan
+-7.27308	109.01819	40	Other places	Klinik Asyifa Medika	Brebes
+-7.27336	109.04169	31	School	SDN Ragatunjung 05	Brebes
+-7.27362	109.07111	38	Other places	Gunung Sijeruk	Brebes
+-7.27370	109.01740	56	Other places	Umah Sablon Bumiayu Restore	Desa pagojengan,Damsari RT 05 RW 01, KEC PAGUYANGAN
+-7.27390	109.00825	32	Shop	Kanaya Hijab	Brebes
+-7.27390	109.01859	8	Car and motorbike	Toha Motor	JL. Raya Damsari, Pagojengan, Bumiayu
+-7.27473	109.01903	20	Government office	SAMSAT Bumiayu Paguyangan	Brebes
+-7.27479	109.02058	8	School	SD Negeri Pagojengan 01	Dukuh Riwan Jl. Raya Waru, RT.006/RW.004
+-7.27480	109.01891	28	Other places	Kantor Samsat	Jalan Raya Pagojengan
+-7.27491	109.02016	-9	Alfamart	Alfamart	Jalan Bumiayu-Tonjong 13
+-7.27498	109.02032	67	Other places	Ani Salon	Jalan Raya Jatisawit 674
+-7.27521	109.04509	40	Other places	Kali Gombong	Brebes
+-7.27522	109.02321	60	Other places	B.A.E music	dukuh waru
+-7.27599	109.02128	46	Restaurant	Dapur Yu Samroh	Dukuh waru
+-7.27633	109.02304	26	Mosque	Dukuh waru Pagojengan	Brebes
+-7.27650	109.02081	42	Cafe	Sparta Net	Jalan Raya Pagojengan 1
+-7.27682	109.09466	68	Other places	Penerbit Antares Media	Jl. Pandansari, RT.01/ RW04, Dukuh Taman, Pandansari, Kec. P
+-7.27754	109.02069	33	School	TK Aisyiyah Pagojengan	Dk
+-7.27766	109.02119	23	Mosque	Masjid Al Hidayah, Paguyangan	Pagojengan
+-7.27782	109.02148	39	Cafe	Garasi Ibu Negara Coffee Enthusiast	Glempang no.3, RT.02/RW.02
+-7.27810	109.02179	39	Other places	Prima Baja Bumiayu	Jalan Raya Pagojengan 1
+-7.27810	109.04914	18	Government office	Kantor Balai Desa Ragatunjung	Brebes
+-7.27822	109.08018	25	School	Desa Sijampang	Brebes
+-7.27874	109.02574	15	Hotel	Perumnas Palm Indah Paguyangan	Brebes
+-7.27900	109.02299	3	School	Universitas Peradaban	Jalan Raya Pagojengan Km 3 Kec. Paguyangan Kab. Brebes Jawa
+-7.27900	109.02299	52	Other places	Tax Center Universitas Peradaban	Jl. Raya Pagojengan Km 3 Paguyangan
+-7.27904	109.02273	28	Other places	SMP 01 Paguyangan	Jalan Raya Pagojengan
+-7.27920	109.05555	27	Mosque	Masjid Al Hidayah	Dk
+-7.27955	109.09955	36	Other places	Cagar Alam Telaga Ranjeng	
+-7.27964	109.02308	23	Government office	Kantor Kepala Desa Pagojengan	Brebes
+-7.27979	109.04404	26	Shop	Tj Sari Kretek	Brebes
+-7.27999	109.02345	54	Other places	Perumahan palm indah	Brebes
+-7.28047	109.04662	43	Other places	Kali Grayang	Brebes
+-7.28107	109.04377	34	Hotel	Rustam Kasminah Tanjungsari Kretek Paguyangan	Unnamed Road
+-7.28144	109.02589	27	School	Farmasi Universitas Peradaban	Brebes
+-7.28150	109.02542	20	Mosque	Masjid Kampus Alfiah Nasucha	Brebes
+-7.28155	109.01290	6	School	SD Negeri Taraban 04	Jl. Dk Lo
+-7.28158	109.03806	14	Restaurant	Posko Mbako	Dukuh Kretek Desa Krajan RT 003 RW 004
+-7.28172	109.02438	26	Other places	Alfa Z Stiker	Jl. Nasional 6
+-7.28188	109.02513	28	Other places	Peradaban University	Jalan Raya Pagojengan 1
+-7.28206	109.02463	60	Other places	Kendhil Moment	Pagojengan, Paguyangan
+-7.28207	109.06933	71	Other places	jembatan kalibuntu	Jl. Kaligua
+-7.28282	109.03454	17	Hotel	Kretek Albarokah	Brebes
+-7.28306	109.05499	41	Other places	Kali Jampang	Brebes
+-7.28361	109.01205	30	Sport	Rizki Futsal	desa
+-7.28391	109.02574	49	Other places	Smk Bara Trikora II Paguyangan	JL. RAYA PAGUYANGAN
+-7.28391	109.02692	26	Shop	PT. Intiniaga Tunas Sejahtera Bumiayu Brebes	Jl. Pangeran Diponegoro No.184
+-7.28401	109.05566	1	Cafe	Teras Padi Resto, Taman, dan Cafe	Brebes
+-7.28408	109.02647	22	Shop	Azkhaz Komputer	Jalan Raya Paguyangan 4
+-7.28408	109.02647	28	Other places	SDN Taraban 05	Dk. Karanganyar, DesaTaraban
+-7.28498	109.04063	38	Other places	Desa Kretek Paguyangan	Kretek
+-7.28556	109.03000	35	Other places	Stasiun Kretek	Brebes
+-7.28572	109.05691	32	Mosque	Masjid Al-Ikhlas Al Vorgan	RT.06/RW.3
+-7.28606	109.01180	10	Shop	Toko SRC KK	Dk krajan rt05 rw07
+-7.28632	109.05103	24	School	SMK Nurul Huda Pesanggrahan Keretek Paguyangan	Brebes
+-7.28632	109.05103	47	Other places	SMK Nurul Huda NU	Jl. Kaligua, Pesanggrahan
+-7.28655	109.02946	18	School	Kampus STIE Islam Bumiayu	Jl Raya Pagojengan KM 3 Paguyangan, Brebes, Jawa Tengah 5227
+-7.28671	109.05257	4	Sport	Pemancingan Pondok	Pesanggrahan Paguyangan
+-7.28674	109.04172	36	Other places	SMP Muhammadiyah 01 Paguyangan	Jalan Raya Grengseng No. 34 RT.02/01 Desa Taraban, Kecamatan
+-7.28715	109.05253	14	School	MTs Nurul Huda	payudan daleman
+-7.28738	109.02900	71	Other places	Kaosan Grengseng	Brebes
+-7.28750	109.05739	45	Other places	Smks Nurul Huda Nu Paguyangan	JL. RAYA PTP NUSANTARA IX KALIGUA-PASANGGRAHAN-KRETEK-PAGUYA
+-7.28783	109.02915	42	Other places	Pasar Grengseng	Jl. Raya Grengseng, Taraban
+-7.28894	109.05900	46	Sport	Asik	Ds Pagongan
+-7.28951	109.04198	19	Cafe	Prapatan Karang Mangu	Jalan Pertigaan Kaligoa
+-7.28957	109.02982	51	Other places	SMK Muhammadiyah	Jalan Raya Bumiayu - Ajibarang
+-7.28962	109.04153	34	Government office	Balaidesa Kretek	Brebes
+-7.28963	109.04221	6	School	SD Negeri Kretek 01	Jalan Pertigaan Kaligoa
+-7.28973	109.04150	17	Government office	Kantor Kepala Desa Kretek	Jl. Kaligua No.6
+-7.28978	109.01003	16	Hotel	Karanganyar Taraban	karanganyar taraban
+-7.28999	109.03481	2	School	SMP Nurusshibyan Paguyangan	Brebes
+-7.29008	109.03083	26	Restaurant	Dkriuk grengseng paguyangan	Brebes
+-7.29033	109.03711	41	Shop	Warung Rosidah	Jalan Raya Bumi Ayu Purwokerto, Km. 4, 5
+-7.29051	109.03107	27	Restaurant	Rumah Makan Berkah Jaya	P25J+RF2JalanGrengsong
+-7.29064	109.03120	-9	Indomaret	Indomart Paguyangan Bumiayu	Brebes
+-7.29065	109.04346	33	Mosque	Mushola al-ikhsan	Brebes
+-7.29071	109.03124	24	Sport	Pertigaan Kaligua	Jalan
+-7.29076	109.03716	34	Shop	Warung H. Sudarsono	Jalan Raya Bumi Ayu Purwokerto, Km. 4, 5
+-7.29076	109.05592	59	Other places	SMP BU Paguyangan	Jalan Raya Petuguran 154 RT. 04 RW. 05
+-7.29079	109.02935	28	School	Dk Grengseng	Dk grengseng, RT.5/RW.1
+-7.29096	109.03143	15	Pharmacy	Apotek Sido Waras	Taraban, RT 02 RW 01, Sirampog, Bumiayu, Dkuh Grengseng, RT
+-7.29115	109.05726	59	Other places	SMP Puspo Paguyangan	Jalan Raya 225 RT. 02 RW. 03
+-7.29134	109.03168	94	ATM	BRI Unit Taraban	Jl. Pangeran Diponegoro No.51
+-7.29146	109.03159	18	Clinic	dr Heri/dr Mudrikah	Brebes
+-7.29254	109.05724	18	School	SMKS Muhammadiyah Paguyangan	Jl. Raya Paguyangan
+-7.29262	109.01061	16	Hotel	Karanganyar Taraban	karanganyar taraban
+-7.29270	109.03257	45	Shop	CV. Akka Jaya Makmur Furniture	Jl. Paguyangan No.51
+-7.29271	109.01704	46	Shop	Azhkaz Toko PC Gaming	Pengasinan
+-7.29290	109.05294	36	Shop	Untung Maruyunk	Brebes
+-7.29334	109.00249	39	Other places	Igir Karanganyar	Brebes
+-7.29336	109.02962	19	Shop	Konveksi Dianiza Clothing	DK. Sijoho Desa Pakujati
+-7.29424	109.02762	28	Other places	Sijoho - Desa Pakujati	
+-7.29445	109.03373	16	School	Kampus STIE Islam Bumiayu	Jl Raya Pagojengan KM 3 Paguyangan, Brebes, Jawa Tengah 5227
+-7.29472	109.02416	47	Other places	Igir Pengasinan	Brebes
+-7.29475	109.03503	3	School	STMIK Muhammadiyah Paguyangan Brebes	JL.PAGUYANGAN ,Sebelah utara kantor polisi paguyangan,brebes
+-7.29478	109.03537	18	Shop	Karanganyar.,paguyangan	Brebes
+-7.29495	109.03387	25	Government office	Kantor Desa Paguyangan	Brebes
+-7.29503	109.03415	31	Health	Klinik Pratama Afiat Medika	Jl. Raya Paguyangan (Sebelah Masjid Ahmad Dahlan)
+-7.29513	109.02964	31	Cafe	Omaeh Mz Ugie Prudential	Brebes
+-7.29515	109.03446	3	Mosque	Ahmad Dahlan Mosque	Jalan
+-7.29520	109.02973	62	Other places	Harian Merdeka	Dk.Bantarmangu, RT.01/RW.05
+-7.29634	109.03453	20	School	SD Negeri Paguyangan 02	JL. Raya Paguyangan, No. 05 RT. 08 RW. 04, Paguyangan
+-7.29670	109.03516	1	Hospital	Klinik Altaz Medika	Jl. Paguyangan No.18
+-7.29670	109.03800	26	Restaurant	Pusat British Propolis	Jl Oendoyo, RT.5/RW.04
+-7.29679	109.03523	27	Other places	Polsek Paguyangan	Jl. Paguyangan
+-7.29753	109.02723	36	Other places	SMP Ma'arif NU 01 Pekuncen	Banyumas
+-7.29761	109.03571	33	Restaurant	Warung Makan Ibu Retno	Jl. Paguyangan
+-7.29852	109.03618	39	Other places	Qiana photocopy center	Jalan Raya Paguyangan 14
+-7.29883	109.03638	13	Restaurant	Warung Lalaban Betutu Bu Siti	paguyangan
+-7.29891	109.03667	20	Pharmacy	Apotek Nina Farma	RT.03/RW.04
+-7.29892	109.03664	53	Beauty and barber	NN Skin Care	Brebes
+-7.29903	109.03678	-17	Alfamart	Alfamart	Jl. Paguyangan
+-7.29924	109.03633	45	Restaurant	WARUNG MADURA Basmallah	Jl. Raya Pakujati
+-7.29924	109.03640	6	Mosque	Masjid Besar Darussholihin	Paguyangan
+-7.29947	109.03567	9	Cafe	Warung Putu	Paguyangan, jl tirta husada, depan sd 01
+-7.29949	109.03569	31	Car and motorbike	Bengkel Mobil Paguyangan	Jl. Raya Pakujati
+-7.29990	109.03738	63	Other places	Radio TOPFM	Brebes

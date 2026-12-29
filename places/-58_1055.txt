@@ -1,0 +1,431 @@
+-5.70003	105.58194	4	Government office	Dinas Tenaga Kerja dan Transmigrasi Lampung Selatan	Jl. Mustafa Kemal No.25 Kelurahan Way Urang
+-5.70006	105.55943	4	Hotel	Alau Alau Boutique Resort Hotel	Jalan Sinar Laut No.81
+-5.70021	105.58467	8	Restaurant	Pondok Pindang Pedagan Asli	Jl. Soekarno Hatta
+-5.70036	105.58259	28	Car and motorbike	Yamaha Kalianda	Jalan. Kol. Makmun Rasyid Way Urang
+-5.70070	105.58547	46	Shop	Bento Cell	JL. Lintas Sumatera, No. 201, Bakauheni
+-5.70079	105.55997	29	Beach	Laguna Helau Beach	
+-5.70087	105.58467	26	Other places	Polsek Kalianda	Jl. Lintas Sumatera No.22
+-5.70140	105.58379	40	Other places	SMKN 1 Kalianda	Jl. Soekarno Hatta Komplek Ragom Mufakat II, Way Urang, Kec
+-5.70153	105.58556	66	Other places	Perintis CV	JL. Raya Kayubi
+-5.70168	105.58530	35	School	Pasantren Ushuluddin	Jalan Raya
+-5.70176	105.58595	15	Restaurant	Bakso dan Mie Ayam HARI	Way Urang Kalianda
+-5.70189	105.58599	53	Other places	Kapal Ferry Mustika kencana	Bakauheni harbour
+-5.70206	105.58649	43	Other places	Kantor Notaris Eko Budi Setiyanto SH MKn	Lampung Selatan
+-5.70247	105.58280	29	Other places	Puskesmas Wayurang	Ragom Mufakat II
+-5.70282	105.58114	14	Mosque	Masjid Nurul Huda	Ragom Mufakat II Blok D No. 15
+-5.70336	105.58070	22	School	TK Pembina	Lampung Selatan
+-5.70340	105.58640	67	Beauty and barber	Sanggar Tapis Muakhi	JL. Raya Palembang No.296
+-5.70342	105.58754	59	Other places	Simpur jaya	Dusun IV Simpur Jaya
+-5.70349	105.58632	26	Cafe	BumRang Hotspot	Jl. Cengkeh 1 Blok A 151
+-5.70360	105.57963	24	Government office	BKD Lampung Selatan	JL. MUSTAFA KEMAL KOMPLEK PEMDA
+-5.70406	105.58723	8	Cafe	Waroeng Oesman	Jl. Lintas Sumatera No.22
+-5.70411	105.58648	35	Restaurant	Pecel lele ayah akbar	Halaman simpang raya
+-5.70433	105.58499	7	Cafe	Kafenara	Jl. Pemda
+-5.70444	105.58563	35	School	PAUD Senyum Ananda	jl kamboja 2
+-5.70508	105.58800	8	Government office	Rumah Dinas Bupati Lampung Selatan	Jalan Lintas Sumatra Kalianda Kedaton Kec. Kalianda
+-5.70532	105.58150	52	Other places	Graha Abiya Maisan Huntara	Jl. Seandanan
+-5.70601	105.58774	54	Other places	Sanggar senam kirey kalianda	Simpang Kalianda-Bakauheni, Lampung Selatan 35513, Indonesia
+-5.70732	105.58977	9	Beach	SanggarBeach.lpg	Jl.Sanggar
+-5.70779	105.58958	3	School	SMK Negeri 2 Kalianda	Jl. Soekarno-Hatta Km No.52
+-5.70787	105.58507	37	Hospital	Azzam Orthopedic Kalianda	Perum Sinar Waluyo, Jl. Kemuning 1 No.Kel
+-5.70799	105.58546	39	Other places	Kemuning 1 Kalianda Permai	Jalan Kemuning 12
+-5.70819	105.58748	25	Park	Taman Kain Inuh	Lampung Selatan
+-5.70853	105.58494	57	Other places	Ahmad Al Akhran	Lampung Selatan
+-5.70886	105.59227	46	Other places	SD Aisyiyah Kalianda	Jalan Lukah Krinjing
+-5.70935	105.58470	47	Other places	Ragom Mufakat 1	Ragom Mufakat No.1
+-5.70946	105.58418	45	Car and motorbike	Helma Honda	way urang
+-5.70946	105.58418	49	Other places	Paud senyum ananda way urang kalianda lampung selatan	jl. kamboja3 perum bumi way urang
+-5.70948	105.58544	65	Other places	Korean First Lampung	Ragom Mufakat 1 Blok C12, RT.001/RW.007
+-5.70990	105.58504	35	Travel	Pantai Mbeach Lampung	Desa Merak Belantung Kec. Kalianda
+-5.70999	105.58137	36	School	SD Negeri 3 Way Urang	Jl. Lintas Sumatera
+-5.71007	105.58143	19	Sport	Banding Resort	banding
+-5.71023	105.58260	31	School	TK Dharma Wanita	JL. Pratu M Amin
+-5.71043	105.58282	52	Other places	Alumni SMK Cahya Kartika Palas	Jalan Pulau Tegal 1
+-5.71053	105.58274	29	Restaurant	Lapangan pemda	Jalan kesuma bangsa
+-5.71086	105.56966	26	Beach	panai ketang,kalianda	Lampung Selatan
+-5.71123	105.58735	31	Restaurant	Rumah Makan Simpang Raya	Kedaton Kalianda
+-5.71124	105.58527	10	Beach	Pantai Semukuk	Pauh Tanjung Iman
+-5.71136	105.58737	23	Restaurant	Kebab Turki Baba Rafi	Samping Alfamart simpang raya
+-5.71145	105.56829	13	Beach	Pantai Ketang	Lampung Selatan
+-5.71164	105.58733	-6	Alfamart	Alfamart Way Urang	Jalan Lintas Sumatera 003
+-5.71168	105.58725	16	Restaurant	RM. Simpur Kuring, Kalianda	Jalan Soekarno Hatta , Depang Kodim Kalianda
+-5.71169	105.58744	21	Restaurant	Bakso Son Hajisony	Jl. Lintas Sumatera No.45 A Km. 54
+-5.71172	105.58746	36	Sport	Indah Cargo	Jl. Lintas Sumatera No.Km. 54, RW.No. 45
+-5.71176	105.58737	26	Travel	Alkhan Tour and Travel	KM. 54, No. 45B, Jalan Lintas Sumatera, Way Urang, Kalianda
+-5.71194	105.58902	13	Sport	PanTai Bagus KaLianda Lampung SeLaTan	Lampung Selatan
+-5.71243	105.58774	46	Other places	Kodim 0421 Lampung Selatan	Jl. Lintas Sumatera No.Km. 45
+-5.71244	105.58731	5	Cafe	D'sas Cafe & Resto	Depan Kodim 0421, Jl. Lintas Sumatera No.Km 57
+-5.71255	105.58784	39	Restaurant	RM Pindang Sehat	Jl. Lintas Timur Sumatera No.16, Way Urang, Kalianda, Kabupa
+-5.71274	105.58717	1	Government office	SAMSAT Lampung Selatan	Jalan Raya Bakauheni No.KM. 66
+-5.71356	105.58282	28	Government office	Kantor Dinas PU Kabupaten Lampung Selatan	Way Urang Kalianda
+-5.71397	105.58630	21	Government office	Dinas Ketahanan Pangan	Lampung Selatan
+-5.71411	105.58382	46	Other places	Mako Satpol PP dan Damkar Lampung Selatan	Jl. Mustafa Kemal No.32
+-5.71412	105.58401	3	Government office	BPS Lampung Selatan	Jl. Mustafa Kemal No.24
+-5.71416	105.58249	19	Government office	Dinas Sosial Lampung Selatan	Unnamed Road
+-5.71427	105.58347	11	Government office	Dinas Pendidikan Lampung Selatan	Lampung Selatan
+-5.71431	105.58591	2	Government office	Kantor Kementerian Haji Dan Umrah Kabupaten Lampung Selatan	Jalan Indra Bangsawan 5
+-5.71438	105.58606	1	Government office	KP2KP Kalianda	Jl. Indra Bangsawan No.42
+-5.71441	105.58765	67	Other places	Saburai TV	Jl. Lintas Sumatera
+-5.71443	105.58780	54	Other places	Graha pena Radar Lamsel	Jalan soekarno hatta
+-5.71452	105.59612	27	School	SD Aisyiyah Kalianda	Lampung Selatan
+-5.71456	105.58231	21	Government office	Dinas Perikanan Lampung Selatan	Jl. Mustafa Kemal No.14
+-5.71460	105.58656	29	Government office	Kantor Badan Perencanaan Pembangunan Daerah Lampung Selatan	jl. Mustafa Kemal No.43, RW.Lam
+-5.71478	105.58391	18	Government office	Disdukcapil Lampung Selatan	Lampung Selatan
+-5.71480	105.58389	42	Other places	Kantor Capil Kalianda	Lampung Selatan
+-5.71488	105.58371	1	Government office	Dinas Tenaga Kerja dan Transmigrasi Lampung Selatan	Jl. Mustafa Kemal No.25 Kelurahan Way Urang
+-5.71493	105.58245	42	Other places	Kwarcab Lampung Selatan	Jl. Mustafa Kemal No. 17, Way Urang
+-5.71500	105.58715	8	Government office	Pengadilan Agama Kalianda	Jl. Kolonel Makmun Rasyid
+-5.71515	105.58524	5	Government office	Kesbangpol Lampung Selatan	Way Urang Kalianda
+-5.71517	105.58538	39	Government office	Badan Kesatuan Bangsa dan Politik Lampung Selatan	Way Urang Kalianda
+-5.71521	105.58318	20	Government office	Dinas Tanaman Pangan Hortikultura dan Perkebunan	Jalan Kesuma Bangsa 16
+-5.71525	105.58627	21	Government office	Badan Pertanahan Nasional	Jl. Indra Bangsawan No.2
+-5.71527	105.58678	21	Government office	Dinas Pariwisata Kabupaten Lampung Selatan	Jl. Kusuma Bangsa
+-5.71530	105.58578	21	Government office	BKD Lampung Selatan	Jalan Mustafa Kemal
+-5.71544	105.58669	28	School	SD Negeri 1 Campang Tiga	Sukamaju-Simpang Kalianda
+-5.71545	105.58260	22	Government office	Dinas Perpustakaan dan Arsip	Lampung Selatan
+-5.71554	105.58584	8	Government office	ATR/BPN Kantah Lampung Selatan	Kalianda, Jl. Indra Bangsawan No.2
+-5.71562	105.58149	16	Government office	Dinas Perternakan Kabupaten Lampung Selatan	Lampung Selatan
+-5.71564	105.58473	22	Government office	BPKAD Kabupaten Lampung Selatan	Jl. Mustafa Kemal No. 1 Kalianda
+-5.71567	105.58525	16	Government office	Dinas PMD Kabupaten Lampung Selatan	Jl. Zainal Abidin
+-5.71589	105.58239	4	Government office	DLH Lam Sel	JL. MUSTAFA KEMAL NO 11
+-5.71607	105.58495	10	Government office	Kantor Bupati Lampung Selatan	Jalan Za Pagar Alam 1
+-5.71628	105.58494	15	Government office	Aula Raja Basa Setda Kabupaten Lampung Selatan	Jl. Kusuma Bangsa No.16
+-5.71630	105.58427	20	Government office	Dinas Pemberdayaan Perempuan dan Perlindungan Anak	Jl. Mustafa Kemal No. 31
+-5.71651	105.58334	21	Government office	Dinas Dalduk Dan Kb Kab. Lamsel	Simpang Kalianda-Bakauheni 9
+-5.71662	105.58417	6	Government office	Dinas Perkim	Way Urang Kalianda Way Urang Kec. Kalianda
+-5.71691	105.58408	4	Government office	Kantor Inspektorat Kabupaten Lampung Selatan	Jl. Mustafa Kemal No.1
+-5.71693	105.58701	4	Mosque	Kubah Intan Mosque	Jl. Kolonel Makmun Rasyid No.16
+-5.71698	105.58395	22	Clinic	Optik Kurnia 2 Kalianda	Jl.Kusuma Bangsa, Kalianda Lampung Selatan
+-5.71705	105.58327	5	Government office	Dinas Kesehatan Lampung Selatan	Jl. Trans sumatera
+-5.71709	105.57040	24	Beach	Pantai Pasir Putih	Jalan Lintas Sumatra
+-5.71714	105.58615	50	Other places	Tugu Adipura Jaya Kota Kalianda	Lampung Selatan
+-5.71714	105.58875	6	Mosque	Masjid Al-Falah	Jalan Kesuma Bangsa Wayurang
+-5.71720	105.58759	14	Mosque	Mesjidil Agung Kalianda	Lampung Selatan
+-5.71721	105.58591	37	Other places	Lapangan Pemda Lampung Selatan	Jalan Kol. Makmun Rasyid
+-5.71724	105.58566	35	Other places	Alun-Alun Pemda Kalianda Lampung Selatan	Kalianda
+-5.71726	105.58402	31	Other places	Aula Rimau Bappeda Lampung Selatan	Jl. Mustafa Kemal No.1
+-5.71739	105.58757	54	Other places	Gerbang kota Kalianda	Jalan soekarno hatta lintas sumata km 55
+-5.71742	105.58415	2	Government office	Bappeda Kabupaten Lampung Selatan	Jl. Kolonel Makmun Rasyid No.16
+-5.71744	105.58530	21	Government office	Lapangan Pemda LAM-SEL	Jalan Rasuna sahit
+-5.71753	105.58533	67	Other places	Ibrahim mose	kabupaten Lampung
+-5.71765	105.58602	53	Other places	Gedung Serba Guna	Jl. Kusuma Bangsa
+-5.71777	105.58916	3	Car and motorbike	Mitsubishi Budi Berlian	Jl. Trans Sumatera KM No.46
+-5.71779	105.58505	3	Government office	Gedung DPRD Kabupaten Lampung Selatan	Jalan Kolonel Makmun Rasyid 16
+-5.71779	105.58725	31	Car and motorbike	Adra Oil And Car Wash	Lampung Selatan
+-5.71781	105.58925	46	Car and motorbike	Mitsubishi Motors	Palas jaya
+-5.71790	105.58914	28	Cafe	Kedai Kopi Pacar Hitam	Jalan Trans Sumatera (Samping Dealer Honda Kedaton
+-5.71815	105.58574	4	Cafe	Kopi Janji Manis	Jl Kol. Makmun Rasyid
+-5.71818	105.58167	6	School	TKIT Al Mumtaza	Jl. Lorong Usaha Bersama
+-5.71827	105.58960	17	Car and motorbike	Ahm Honda Kalianda Lampung Selatan	Lampung Selatan
+-5.71847	105.58147	33	Other places	Lembaga Kesejahteraan Sosial (Lks) Al Hanif	jalan lorong usaha bersama
+-5.71860	105.57703	12	Beach	Pantai KeduWarna	Lampung Selatan
+-5.71873	105.58550	3	Hospital	RS Siti Khodijah	Jl. Kolonel Makmun Rasyid No.59
+-5.71910	105.58946	25	Restaurant	Rumah Makan Kurnia Baru	Lampung Selatan
+-5.71943	105.59526	30	Car and motorbike	Tunas Dwipa Matra PT	Jalan Trans Sumatera
+-5.71983	105.59319	39	Bank	BPR Dana Master Bahtera	Jalan Trans Sumatera
+-5.71985	105.58550	20	Restaurant	pecel lele TEH OKAY	Jl. Kolonel Makmun Rasyid No.16
+-5.72005	105.58530	30	Mosque	Masjid Al-Ikhlas	Jl. Kolonel Makmun Rasyid
+-5.72070	105.58641	53	Other places	SMP Negeri 1 Kalianda	Jalan Kol Makmun Rasyid 152
+-5.72071	105.58773	66	Other places	Perumahan Candi Regency	Perumahan candi girang
+-5.72098	105.59238	45	Other places	Notaris PPAT Rudi Hartono	Komplek Pertokoan Kalianda Trade Center, Jl. Lintas Sumatera
+-5.72099	105.58525	63	Beauty and barber	Barbershop Sakhiy 2	Jl. Sinar Laut
+-5.72102	105.58739	22	Hotel	Nirwana Hotel Kalianda	Jalan Kolonel Makmun Rasyid 29
+-5.72109	105.58482	7	Health	Bidan Eka	Jl. Sinar Laut No.21
+-5.72114	105.58457	4	Restaurant	Waroeng Garazie	Jl. Sinar Laut, RT.02/RW.01
+-5.72130	105.58703	33	Other places	SMAN1Kalianda	Jalan Kesuma Bangsa 149
+-5.72156	105.59190	10	Mosque	Masjid Agung Kalianda, Lampung Selatan	Lampung Selatan
+-5.72160	105.59736	-10	Gas station	POM Bensin Sebayak	Lampung Selatan
+-5.72181	105.59315	31	Travel	KBIHU Latansa Zikrallah	Simpang Kalianda-Bakauheni 45
+-5.72183	105.58785	60	Other places	Febri Yamaha Lampung	jalan kolonel Makmun Rasyid wayurang kalianda
+-5.72187	105.58351	42	Cafe	Keiv Cafe	Jl. Sinar Laut
+-5.72192	105.59312	39	Other places	Kalianda Kota, Bandar Lampung	Lampung Selatan
+-5.72193	105.58627	35	Other places	Pengadilan Agama Kalianda	Jalan Kolonel Makmun Rasyid 48
+-5.72195	105.59199	25	Shop	Bintang Cell	Jalan Lintas Sumatera 2
+-5.72196	105.59203	48	Other places	Pimpinan Daerah 'Aisyiyah Lampung Selatan	Jalan Lintas Sumatera 05
+-5.72202	105.59202	9	School	STAI YASBA Kalianda	Jalan Lintas Sumatera 1
+-5.72202	105.59224	30	Other places	SMK Muhammadiyah 1 Kalianda	Jalan Lintas Sumatera 17
+-5.72203	105.59187	5	Shop	Deden Cutting Sticker	Jl. Kusuma Bangsa
+-5.72206	105.59359	58	Other places	Isma Umi Green Coffe	Jalan Raden Intan 1
+-5.72206	105.59361	43	Other places	KBNU Lampung Selatan	Jln.Lintas Sumatera, Way Lubuk Kalianda
+-5.72206	105.59738	12	Restaurant	Holland Bakery	Jl. Lintas Sumatera km 62, Lampung Selatan
+-5.72207	105.59747	49	Other places	Kantor UPT Dinas Pasar dan Kebersihan Kec. Kalianda	Kalianda
+-5.72229	105.59924	34	Restaurant	Warung Bakso Kita Wong Solo	Jl. Lintas Sumatera No.46
+-5.72232	105.58337	8	School	tk xaverius kalianda	Jl. Sinar Laut
+-5.72242	105.59329	12	Restaurant	RM Palapa Jaya	Jl. Lintas Sumatera No.45
+-5.72251	105.59959	42	Other places	Asrama SMAN 2 Kalianda	JL. TRANS SUMATERA
+-5.72277	105.59817	3	Restaurant	Tiga Saudara Empat	Bakauheni - Kayu Agung Toll Rd
+-5.72290	105.59881	18	School	SMA Negeri 2 Kalianda	Jl. Lintas Sumatera
+-5.72291	105.59638	34	Shop	Siliwangi	Jalan Raya Lintas Sumatera
+-5.72384	105.58174	18	Beach	Pantai Kedu Sinar Laut	Lampung Selatan
+-5.72416	105.58807	49	Other places	Pemandian Way Belerang Kalianda, Lampung Selatan	Sukamandi Kalianda, Lampung Selatan
+-5.72455	105.58827	58	Beauty and barber	Rias NW	Jl.kolonel makmun rasyid gg. Masjid lk 03 rt/rw 02/01
+-5.72465	105.59488	49	Other places	Pondok Pesantren Sulaimaniyah Puteri Lampung	Unnamed Road
+-5.72486	105.59354	12	Mosque	Masjid Bani' Hasan	Jl. Raden Intan
+-5.72510	105.59202	14	Government office	Kantor Camat Kalianda	Lampung Selatan
+-5.72519	105.58790	39	Other places	Kantor Kelurahan Way Urang Kalianda	Lampung Selatan
+-5.72529	105.58775	30	Bank	Bank BTPN KCP Kalianda	Lampung Selatan
+-5.72555	105.58793	47	Other places	Satlantas Polres Lampung Selatan	Jalan Kesuma Bangsa 149
+-5.72571	105.59248	32	Other places	Mulya Auto Cool	Jl. Raden Intan
+-5.72586	105.58795	12	Shop	Yatta Kalianda	Jl. Kusuma Bangsa No.175
+-5.72600	105.58781	32	School	SD Negeri 1 Way Urang	Lampung Selatan
+-5.72606	105.58810	39	Other places	Kantor Kelurahan Way Urang Kalianda	Lampung Selatan
+-5.72608	105.58997	33	School	TK Kemala Bhayangkari	Asrama Polres Lampung Selatan
+-5.72647	105.58782	16	Bank	Bank BRI Kantor Cabang Kalianda	Jl. Kusuma Bangsa No.175
+-5.72667	105.58770	46	Other places	yamaha kalianda	jl.kol.makmun rasyid
+-5.72668	105.58753	14	Bank	Bank BRI Cs_0811342428 KC Kalianda	Jl. Kolonel Mamun Rasyid No. 50
+-5.72670	105.58813	1	School	SMA Negeri 1 Kalianda	JL. Zainal Abidin Pagar Alam No.149
+-5.72671	105.58780	18	Car and motorbike	Yamaha Lautan Teduh	Jl. Kolonel Makmun Rasyid 35511 No.166
+-5.72677	105.59615	55	Other places	Panti Asuhan Harapan Bangsa	Jl. Lettu Rohani No.10-B
+-5.72692	105.58836	28	School	Pramuka SMA N 1 Kalianda	Jalan Kesuma Bangsa 149
+-5.72697	105.59607	57	Other places	UPTD Pelayanan Sosial Asuhan Anak Harapan Bangsa	Jl. Batin Tjindar Bumi No.06
+-5.72701	105.59478	14	School	SMP Muhammadiyah 1 Kalianda	Jl. KH. A. Dahlan Jl. Kedaton No.17
+-5.72736	105.59357	27	Shop	Pengrajin Kusen Berkah Mandiri 2 Lintas Sumatera WayLubuk Kalianda Lam	Jl Lintas Sumatera Way Lubuk Kalianda Lampung Selatan
+-5.72742	105.58541	47	Other places	Perum lubuklestari Kalianda	jl.sukajaya. wai lubuk, Kalianda Lampung selatan
+-5.72742	105.59551	27	Shop	Wijaya Gorden kalianda	Jl. Kedaton
+-5.72746	105.59286	3	School	Stai Yasba	Yayasan Pembangunan Kalianda Lampung Selatan, JL. Tjindar Bu
+-5.72750	105.58822	27	Other places	SMP Negeri 1 Kalianda	Jalan Kolonel Makmun Rasyid 152
+-5.72751	105.58791	28	Cafe	Kopi Janji Manis	Jl. Kol Makmun Rasyid, Way Urang, Kalianda
+-5.72751	105.58791	49	Other places	Salwa Vina Fashion Store Kalianda	Jalan Kesuma Bangsa 164c
+-5.72755	105.59660	5	Hospital	RSUD Dr. H. Bob Bazar	Jl. Lettu Rochani No.14 B
+-5.72759	105.59323	23	Hospital	Rumah Sakit Umum Kalianda	Jalan Lettu Rohani 14
+-5.72764	105.58855	63	Other places	Kantor Polres kalianda	Lampung selatan
+-5.72764	105.59200	51	Other places	Stadion Radin Intan	Stadion Radin Intan
+-5.72770	105.58874	9	Mosque	Masjid Agung Kalianda, Lampung Selatan	Lampung Selatan
+-5.72777	105.58808	28	Other places	Toko Detty Foto Copi Dan Cetak Foto	Jl. Kolonel Makmun Rasyid No.158
+-5.72782	105.59060	33	Beauty and barber	Salon ayu	Jl. Batin Tjindar Bumi
+-5.72783	105.59031	36	Mosque	Masjid Al Mukhlisin	Jl. Batin Tjindar Bumi
+-5.72785	105.58793	36	Restaurant	Mie Apo Kalianda	Jl. Kusuma Bangsa
+-5.72785	105.59126	43	Other places	SMA Pembangunan Kalianda	JL. Tjindarbumi No.266
+-5.72787	105.59475	63	Other places	Ini Percetakan and Setya Konveksi	Lampung Selatan
+-5.72789	105.58500	9	Beach	Kalianda beach	Lampung Selatan
+-5.72791	105.58807	17	Cafe	Club Healthy Ceria	Jl. Kolonel Makmun Rasyid
+-5.72798	105.59116	12	Government office	kejari_lamsel	jl. batin cindar bumi no.262, kalianda, lampung selatan (kej
+-5.72798	105.59116	27	School	SMK Swasta Pembangunan Kalianda	Lampung Selatan
+-5.72813	105.58693	21	Beach	Pantai Sanggar	Lampung Selatan
+-5.72815	105.58977	10	Shop	WONA	Jl. Batin Tjindar Bumi
+-5.72816	105.59235	30	Other places	PT. Golden Communication TDC Kalianda	Jalan Raden Intan 255
+-5.72823	105.58784	40	Restaurant	RM. Uduk Sanggar	Lampung Selatan
+-5.72837	105.59658	38	Hospital	Ruang Kebidanan	Lampung Selatan
+-5.72847	105.58781	9	Beach	SanggarBeach.lpg	Jl.Sanggar
+-5.72874	105.58784	11	Hotel	Hotel Kalianda	Jl. Kusuma Bangsa No.163
+-5.72875	105.58855	3	Hotel	Hotel Nirwana Kalianda	Jl. Kolonel Makmun Rasyid No.18
+-5.72898	105.59241	10	Car and motorbike	Dealer Honda Kalianda	jl.Raden Intan Dealer Honda Nusantara Sakti-kalianda
+-5.72906	105.59276	8	Government office	Kota Baru Lampung Selatan	Lampung Selatan
+-5.72911	105.59634	32	Government office	Desa kedaton	Lampung Selatan
+-5.72933	105.59283	30	Other places	WBP Law Office	Jl. Raden Intan No.03
+-5.72935	105.59270	7	Restaurant	Kobamart	Jalan Raden Intan 52
+-5.72937	105.58855	3	Shop	D9 Guitar Kalianda	Jalan Kesuma Bangsa 164
+-5.72937	105.58865	10	Shop	GSM Cellular Lampung	Jalan Kusuma Bangsa 180
+-5.72941	105.59735	36	School	TPQ At Tauhid	Lampung Selatan
+-5.72943	105.59718	21	Mosque	Masjid. Atauhid	Jl. Way Ketunjung
+-5.72949	105.58842	5	Shop	Citra Cell Group	Jl. Kusuma Bangsa No.169
+-5.72957	105.59371	34	Shop	Belle Florist Kalianda	Gang Al Irsyad ( masuk gang samping BANK MANDIRI, Jl. Raden
+-5.72957	105.59379	62	Other places	Yayasan Al Irsyad Al Islamiyyah	Jl. Raden Intan Gang Al Irsyad
+-5.72966	105.59299	32	Bank	BPR Eka Bumi Artha. PT	Jl. Raden Intan
+-5.72973	105.58875	29	Shop	Osakha Collections	Jl. Kusuma bangsa Way Urang
+-5.72998	105.59316	33	Shop	La Florist	Lampung Selatan
+-5.73003	105.59289	59	Other places	PT. PNM ULaMM Kalianda	Jl. Raden Intan
+-5.73008	105.58878	16	Hospital	Klinik Hidayah Ibu - Kalianda	Lampung Selatan
+-5.73010	105.58911	16	Restaurant	RM Ragil	JL. Kusuma Bangsa, No. 169, Wayurang, Lampung Selatan, 35551
+-5.73022	105.58908	3	Restaurant	Jaya Bakery Kalianda	Jl. Kusuma Bangsa No.36
+-5.73025	105.59328	7	Bank	Bank Mandiri KCP Kalianda	Jl. Lubuk Timbangan
+-5.73035	105.59315	5	Shop	TeknisiLife Service	Jl. Raden Intan, Kota Baru
+-5.73039	105.58958	4	School	Universitas Muhammadiyah Kalianda - Umkal	Jl. Trans Sumatera, Kelurahan Way Urang, Kecamatan Kalianda
+-5.73043	105.59319	25	Shop	Logam Mandiri Cellular	Lampung Selatan
+-5.73053	105.58953	40	Other places	Kantor BPJS Kesehatan Kab Lampung Selatan	Jl. Kusuma Bangsa No.175
+-5.73074	105.59357	7	Minimarket	Fif Group Kalianda	8f8c132dc8427a1
+-5.73078	105.59335	14	Shop	Beby G Cell Acc	Jalan Raden Intan
+-5.73090	105.59357	13	Bank	Bank Bni Kalianda	Hub_Cs, Jl. Lubuk Timbangan
+-5.73097	105.59347	9	Shop	Optik Fokus	Jl. Lubuk Timbangan No.12b
+-5.73124	105.59094	7	Shop	BOS VAPOR vapestore	Jl. Kusuma Bangsa Gg.Kalibata No.28
+-5.73133	105.59640	71	Other places	Patriot Lorong 3	Lampung Selatan
+-5.73141	105.58996	21	Shop	Titiwangi	candipuro
+-5.73141	105.58996	41	Other places	Taman Anak Sejahtera Babul Hikmah	Lampung Selatan
+-5.73141	105.58996	51	Other places	Mitra Hunian Bandar Lampung	Gang Nusantara 1 3
+-5.73146	105.58987	11	Shop	Toko Beras Ijem Pasar Pasuruan Lam-Sel	Pasar Pasuruan Kec.Pengahan
+-5.73146	105.58987	13	Beach	Pantai Titian Mutiara	Kalianda Kel., Kalianda, Lampung Selatan, Indonesia
+-5.73146	105.58987	2	Shop	Toko Panca Raya Kalianda	Toko Panca Raya
+-5.73146	105.58987	24	Government office	SD N Cugung	Desa cugung
+-5.73146	105.58987	24	Shop	Plafon PVC kalianda	Kalianda Kel., Kalianda, Lampung Selatan, Indonesia
+-5.73146	105.58987	27	Other places	LKS Babul Hikmah	Jl. Pesantren Babul Hikmah dusun V Umbul Tengah Kedaton Kali
+-5.73146	105.58987	32	Car and motorbike	Astra Bengkel	Astra Bengkel, Unnamed Road, Kuala Sekampung, Sragi, Kabupat
+-5.73146	105.58987	37	Other places	Uqy Phonsel	Jl. Kolonel Makmun Rasyid, Way Urang, Kalianda, Kabupaten La
+-5.73146	105.58987	44	Other places	Pondok Pesantren Darul Muta'alimin 06 Sumber Agung	Jl. Muta'alimin Sidorukun Desa Sumber Agung Kec. Waysulan Ka
+-5.73146	105.58987	48	Other places	Ikatan Santri Alumni Babul Hikmah	Sekretariat Jln. Pondok Pesantren Dusun V Umbul Tengah Desa
+-5.73146	105.58987	5	Shop	Toko 44 Pasar Lama	Lampung Selatan
+-5.73146	105.58987	51	Other places	Senkom kabupaten Lampung selatan	jl. kesuma bangsa Gg. kalibata way urang kalianda lampung Se
+-5.73146	105.58987	53	Other places	Karang Taruna BAKTI JAYA	Lampung Selatan
+-5.73146	105.58987	58	Other places	Ahmad Al Akhran	Lampung Selatan
+-5.73146	105.58987	6	Hotel	Kalianda Beach Resort	Jalan Kesuma Bangsa NO. 76
+-5.73146	105.58987	7	Government office	Dinas Kesehatan Kabupaten Lampung Selatan	Jl. Mustafa Kemal No.6
+-5.73146	105.58987	7	School	Sdn 1 Way Huwi	JL.AIRAN RAYA
+-5.73146	105.58987	8	Government office	Dinas Kominfo Lampung Selatan	Jalan Mustafa Kemal No. 11
+-5.73146	105.58987	9	Government office	Desa Wai Muli Timur	Pesisir Desa Wai Muli Timur Kecamatan Rajabasa Kabupaten Lam
+-5.73146	105.58987	9	School	Al Hamid Cintamulya	Lampung Selatan
+-5.73148	105.59348	38	Other places	Koba Link	Jl. Raden Intan No 243 RT 02 LK 06 Kota Baru
+-5.73154	105.58998	15	Restaurant	Raja Liwet Kalianda	Lampung Selatan
+-5.73156	105.59363	39	Bank	BRI Unit Kalianda	Lampung Selatan
+-5.73159	105.59364	66	ATM	Bank BRI ATM	Jl. Raden Intan
+-5.73168	105.59023	2	Hotel	Hotel Way Urang	Jl. Kusuma Bangsa
+-5.73172	105.59366	13	School	TK IT Alhakim	No. 243 Kotabaru, Jl. Raden Intan
+-5.73172	105.59366	40	Other places	TK It Al Hakim Kids	Jl. Raden Intan No 243
+-5.73176	105.59381	22	School	LKP DCC Kalianda	Jl. Raden Intan No.243
+-5.73179	105.59344	38	Shop	King Frozen	Jl. Raden Intan
+-5.73183	105.59009	54	Beauty and barber	Msglow Beauty Ravika	Jl. Kusuma Bangsa
+-5.73185	105.59037	8	Cafe	Kalibata Coffee and Resto	Jl. Kusuma Bangsa No.102
+-5.73189	105.59010	33	Other places	Bunga Cell	JL. Pasar Impres
+-5.73203	105.59058	14	Restaurant	RM. Ikan Bakar Kalianda	Lampung Selatan
+-5.73210	105.59344	39	Travel	Wisata KENAL Lampung	Jalan Raden Intan 236
+-5.73220	105.59436	21	Sport	Hans GYM Kalianda	Unnamed Road
+-5.73221	105.59009	12	Mosque	Masjid Besar Nurul Amal	Jl. Kusuma Bangsa
+-5.73228	105.59034	17	Shop	Optik Bayu	jln kesuma bangsa\n
+-5.73241	105.59369	30	Restaurant	Pecel Lele Ibu Gendut Kalianda	Jalan Kota Baru
+-5.73245	105.59115	30	Bank	Bank Danamon	Jalan Kesuma Bangsa
+-5.73250	105.59036	50	Other places	Komplek PEMDA LAMSEL	Kalianda, Lampung Selatan
+-5.73258	105.59065	6	Shop	LOGAM Service Kalianda	Jl. Kusuma Bangsa No.41
+-5.73259	105.59059	36	Shop	Salwa Hijab	Jl. Kusuma Bangsa No.41
+-5.73260	105.59068	43	Other places	Kota Kalianda, Pintu Gerbang Sumatera	Lampung Selatan
+-5.73261	105.59039	31	Other places	Plasa Telkom Kalianda	Jl. Kusuma Bangsa No.3
+-5.73262	105.59093	2	Shop	TokoPito Kalianda	Jl.Pasar Inpres No.153
+-5.73262	105.59103	62	Other places	Master Bein Celluler	Jl. Pasar Inpres
+-5.73264	105.59087	30	Shop	Toko Ibu Tiara	JL. Pasar Inpress
+-5.73279	105.59325	40	Shop	Kencana Baru	JL. Pasar Inpres No.234 235, RW.Wayurang
+-5.73280	105.59101	1	Shop	Logam Cell	Jl. Pasar Inpress, Kalianda
+-5.73291	105.59347	21	Restaurant	Bakso rudal	Lampung Selatan
+-5.73298	105.59230	33	Shop	Toko Amco Jam	Jl. Lubuk Timbangan No.135
+-5.73302	105.59352	37	Shop	King Cell	Lampung Selatan
+-5.73314	105.59328	41	Travel	Terminal Kalianda	Lampung Selatan
+-5.73316	105.59057	36	Hotel	Green House	Jl. Kusuma Bangsa No.2
+-5.73317	105.59343	24	Restaurant	Bakso kantep	Lampung Selatan
+-5.73321	105.59399	36	Bank	BPR Eka Bumi Artha. PT	Jalan Radin Intan
+-5.73329	105.59363	35	Restaurant	Mie Ayam Gajah Mungkur	Jl. Raden Intan
+-5.73334	105.59157	28	School	SMA N 2 Kalianda	JL. TRANS SUMATERA
+-5.73338	105.59085	14	Bank	Bank Bukopin PT Tbk	Jalan Kesuma Bangsa 39
+-5.73343	105.59290	5	Restaurant	Pasar Impres Kalianda	Pasar Impres, Pasar Inpres
+-5.73347	105.59068	6	Shop	Grosir Sandal Lampung	Jl. Kusuma Bangsa No.6 B
+-5.73348	105.59219	43	Shop	Toko Jilbab Myfanny Hijab	Pasar Inpress
+-5.73351	105.59926	27	Other places	Al Hanif Cendikia Indonesia	jalan lorong usaha bersama kalianda
+-5.73351	105.59926	44	Other places	Perum lubuklestari Kalianda	jl.sukajaya. wai lubuk, Kalianda Lampung selatan
+-5.73351	105.59926	53	Other places	Pantai KEDU	Jalan Sinar Laut, Kalianda
+-5.73351	105.59926	53	Travel	Pantai Guci Batu Kapal.area Camping Dan Wisata	jl.pesisir maja kecamatan kalianda.lampung-selatan
+-5.73352	105.59924	44	Car and motorbike	khonita Tdm Kalianda	Way Urang, Kec. Kalianda, Kabupaten Lampung Selatan, Lampung
+-5.73352	105.59924	46	Car and motorbike	Dewi honda	Kalianda
+-5.73352	105.59924	47	Car and motorbike	DIMAS HONDA-in Aj	Way Urang, Kalianda, Kode pos 35551
+-5.73352	105.59924	56	Travel	Gunung Rajabasa	Kalianda
+-5.73352	105.59924	69	School	Bimbel Abdinegara Kalianda	Kalianda
+-5.73352	105.59924	70	Car and motorbike	Intan Honda Kld	Kalianda
+-5.73371	105.59086	7	Restaurant	Pempek Kembar	Jalan Kusuma Bangsa No.41, Kalianda
+-5.73376	105.59096	3	Shop	DeltaCell Kalianda	Jalan Kusuma Bangsa 12
+-5.73402	105.59383	39	Shop	Toko Lancar	Lampung Selatan
+-5.73409	105.59305	6	Beauty and barber	Toko SAP Kosmetik	Pasar, Jl. Inpres
+-5.73415	105.59089	44	Restaurant	Pondok Makan	JL. Kusuma Bangsa, No. 18, Wayurang, Lampung Selatan, 35551
+-5.73415	105.59289	36	Restaurant	Otak otak fitri	Pasar inpres
+-5.73425	105.59338	9	Mosque	Masjid Darussalam	Jalan Mangku Bumi Kelurahan Wayurang
+-5.73442	105.59092	41	Shop	Lancar II Colection	Jl. Kusuma Bangsa
+-5.73459	105.59397	26	Mosque	Masjid Nurul Falah	Pauh Tanjung Imam, Kalianda
+-5.73468	105.59117	34	Shop	iTech Be Your Self	Lampung Selatan
+-5.73472	105.59132	19	Bank	Bank Lampung	Jalan Veteran
+-5.73475	105.59097	8	Shop	Toko Sepatu Asep Nuryasin	Jl. Kusuma Bangsa
+-5.73507	105.59339	8	Beauty and barber	Toko Kosmetik Mila	Pasar Kalianda, JL Kusuma Bangsa Blok A3
+-5.73515	105.59404	26	Mosque	Masjid Ketang	Ketang W Urang, Kalianda
+-5.73542	105.59351	27	Mosque	Masjid Al-Mu'minun	Pematang Jambu, Padang Cermin, Lampung Selatan
+-5.73544	105.59129	54	Beauty and barber	Yana	Jalan Kusuma Bangsa 73
+-5.73547	105.59422	73	Car and motorbike	Gie TDM Honda Lampung	JL Trans Sumatera Depan Masjid Agung Kalianda
+-5.73548	105.59440	3	Car and motorbike	Nss Kalianda	Lampung Selatan
+-5.73553	105.59372	6	School	PP. Miftahul Huda 606	Pondok Pesantren Miftahul Huda 606 Dusun Banyumas Desa Agom
+-5.73554	105.59122	36	School	Bailum	Jl. Kusuma Bangsa No.33
+-5.73559	105.59367	34	Mosque	Masjid Nurul Saadah	Karang Pucung, Katibung, Lampung Selatan
+-5.73560	105.59327	32	Mosque	Masjid Al Mustofa	Suka Bakti, Palas Kalianda
+-5.73561	105.59337	41	Mosque	Masjid Al Huda	Pulau Tengah, Palas Kalianda
+-5.73569	105.59133	46	Shop	Konter Gz Cellular	MASJID AL-HIDAYAH, JL. KESUMA BANGSA, KARET KALIANDA, DIDEPA
+-5.73571	105.59378	25	Government office	Kantor Kelurahan Kalianda	Jl. Lubuk Timbangan
+-5.73572	105.59126	24	Bank	Bank KB Bukopin KCP Kalianda	Jl. Kusuma Bangsa
+-5.73582	105.59389	26	Shop	Toko 44 impres kalianda	Jalan pasar impres kalianda depan hour telkom
+-5.73585	105.59377	41	Shop	212 Center Handphone	Jl. Raden Intan
+-5.73587	105.59373	42	Shop	Konter HP 212 Cell	Jl. Raden Intan
+-5.73588	105.59373	32	Restaurant	Best Meat Rawa Rawa Kalianda	Jl. Raden Intan No.102
+-5.73590	105.59321	72	Other places	ghaniya polding	Jalan Sumber Jaya 1
+-5.73590	105.59376	44	Other places	Kemukus Undercover	Desa Kemukus
+-5.73591	105.59372	43	Shop	CV. Bhanda	JL Desa Tetaan, Kalianda
+-5.73592	105.59375	14	Shop	BB Petshop & Poultry Birdshop	Jalan Raden Intan 33
+-5.73594	105.59109	16	Beach	Pantai Karet Kalianda	Karet
+-5.73594	105.59129	38	Other places	Umbul Tempe Pasar Inpres	umbul tempe
+-5.73594	105.59403	70	Other places	Rajawali Galery	Jalan Branti Raya 641
+-5.73606	105.59109	23	Restaurant	Rumah Makan Sartika	Jalan kusuma bangsa
+-5.73610	105.59130	14	Restaurant	Ayam Bakar Sartika	Jl. Kusuma Bangsa No.41
+-5.73617	105.59114	17	Restaurant	Mie Ayam Bakso Duta	Jl. Kusuma Bangsa No.50
+-5.73618	105.59119	17	Minimarket	Karet Kalianda	Jl. Kusuma Bangsa No.50
+-5.73625	105.59384	27	School	SMA N 2 Kalianda	JL. TRANS SUMATERA
+-5.73639	105.59259	10	School	SMP Islam	Jalan Tamimi Rahman, Way Urang
+-5.73646	105.59234	37	Other places	TK ABA Kalianda	Lampung Selatan
+-5.73649	105.59129	17	Cafe	Kopi Dari Hati	WA - 081369680175 Kel. Kalianda Kec. Kalianda Kab. Lampung S
+-5.73653	105.59657	30	Sport	Zafaqieh Sport Arena	Lampung Selatan
+-5.73655	105.59435	47	Other places	Klinik Yasmin	Jl. Serma M. Tamimi Rahman
+-5.73657	105.59428	17	Hospital	Klinik Dr. Marzuqi Sayuti	jl. Tamimi Rahman No.176
+-5.73659	105.59211	35	School	Yayasan Kebidanan Hampar Baiduri	Jalan Serma Tamimi Rahman
+-5.73670	105.59459	11	Shop	Gavaku outlet	Jl. Serma M. Tamimi Rahman
+-5.73673	105.59119	21	Car and motorbike	Roni_SUZUKI Kalianda	Jl. Kusuma Bangsa, Kalianda, Kec. Kalianda, Kabupaten Lampun
+-5.73680	105.59281	37	Sport	A.R Rawa-Rawa	Jl. Serma M. Tamimi Rahman No.194
+-5.73694	105.59586	14	Hospital	Puskemas Kalianda	Jalan Veteran Atas
+-5.73704	105.59141	14	Hotel	Hotel Beringin Kalianda	Jl. Kusuma Bangsa No.76
+-5.73713	105.59686	59	Other places	Kantor KUA	Jalan A. Panguriseng
+-5.73720	105.59143	47	Restaurant	Kedai Mie Kalianda	Jl. Kusuma Bangsa No.LK. 04
+-5.73725	105.59506	36	Restaurant	Pecel Lele Pak Ubak	Lampung Selatan
+-5.73726	105.59922	69	Other places	Alibisong Design	Penengahan Pios
+-5.73737	105.59150	44	Car and motorbike	RIKI HONDA	Jalan Kusuma Bangsa 41
+-5.73739	105.59919	37	Shop	Hikmah Busana	Pasar Sidomulyo JL. Gajah Mada
+-5.73745	105.59654	32	Restaurant	Bakso Mang Nok	Jl. Veteran Atas
+-5.73771	105.59151	9	Shop	JO Store	Jl. Kusuma Bangsa No.41
+-5.73784	105.59138	19	Restaurant	Bakso jember	Jl. Kusuma Bangsa No.69
+-5.73786	105.59148	22	School	Alpha Generation Kalianda	Jalan Kusuma Bangsa 81
+-5.73798	105.59124	47	Other places	Adira Finance	Jl. Kusuma Bangsa No. 88A, RT 002 / RW 001
+-5.73804	105.59148	12	Shop	GSM Cellular Lampung	Jalan Kusuma Bangsa 180
+-5.73804	105.59148	65	Other places	Cimol Geh	Jalan Kusuma Bangsa 180
+-5.73804	105.59473	6	Shop	Yodaria Sablon & Konveksi	Jl. Veteran Atas No.6
+-5.73805	105.59132	7	Shop	Toko Berdatu	Jl. Kusuma Bangsa
+-5.73812	105.59145	52	Other places	ANTON FOTO DIGITAL,Kalianda	kalianda
+-5.73813	105.59985	41	Shop	Indri	JL. Kusuma Bangsa, No. 734, Wayurang
+-5.73814	105.59126	3	Restaurant	Toserba Pamungkas	Jl. Kusuma Bangsa No.94
+-5.73824	105.59142	57	Other places	Anton Photo Studio Kalianda	Jl. Kusuma Bangsa No.115
+-5.73829	105.59132	1	Shop	DeltaCell Kalianda	Jalan Kusuma Bangsa 12
+-5.73829	105.59132	34	Other places	Depan JNE Kalianda	Jalan Kusuma Bangsa 12
+-5.73850	105.59137	34	Restaurant	Pondok Sate M Saleh	Jl. Kusuma Bangsa
+-5.73856	105.59146	23	Sport	Padepokan Cakra Sejati	Jl. Kusuma Bangsa No.50
+-5.73872	105.59149	18	Shop	Victory Cell Pasar Lama	Jalan Veteran 186
+-5.73886	105.59130	39	Restaurant	Otak-Otak Baraya	Jl. Serma Ibnu Hasyim No.50
+-5.73892	105.59113	47	Travel	Gucibatu Kapaltour	Jl. Pesisir maja. Kalianda. Lampung-selatan
+-5.73913	105.59399	32	Other places	Wisma Belerang Kalianda	Jalan Way Belerang
+-5.73922	105.59145	40	Shop	Warung Emak Mursilah	Lampung Selatan
+-5.73940	105.59083	25	Church	GPdi Victory	Jl. Kusuma Bangsa
+-5.73987	105.59035	15	Shop	Toko 44 Pasar lama kalianda	Jalan Serma Ibnu Hasyim 152
+-5.74002	105.59659	45	Other places	Kantor Redaksi Gerbang Krakatau	Lingkungan 04 Sukamandi Kelurahan Bumi Agung, Kalianda Lampu
+-5.74274	105.59483	27	Beach	Pantai Dermaga	Kalianda
+-5.74290	105.59086	3	Sport	Habit Space	Jalan Kusuma Bangsa 180
+-5.74305	105.59220	35	Other places	MTs Al-Khairiyah Bumi Agung	Jl. Pratu Umar
+-5.74311	105.58978	14	Beach	Pantai Kedu Kalianda	Lampung Selatan
+-5.74313	105.58878	22	Restaurant	Kuliner Mak IDA	Dermaga Boom
+-5.74325	105.58822	36	Other places	Wisata kuliner Mak IDA Dermaga Boom Kalianda	Dermaga Boom
+-5.74328	105.58825	28	Beach	Dermaga Bom Kalianda	Lampung Selatan
+-5.74329	105.58813	56	Other places	Dermaga boom	Jl. Lubuk Timbangan
+-5.74338	105.58849	14	Restaurant	Fitri Kuliner	Jalan Pesisir 430
+-5.74557	105.58772	38	Other places	MTQ Dewan Dakwah Lampung	Jl. Raya Wawasan Dusun Cinta Jaya Kecamatan Tanjungsari Kabu
+-5.74600	105.59299	39	Other places	Bumi Agung (Kalianda)	Lampung Selatan
+-5.74614	105.58706	2	Hotel	Pondok Air Panas Kalianda	Jalan Pratu M. Amin 480
+-5.74766	105.58677	42	Other places	TPI Dermaga Bom Kalianda, Kalianda, Lampung Sltn, Lampung rno	TPI Dermaga Bom Kalianda, Kalianda, Lampung Selatan, Lampung
+-5.75138	105.58652	12	Beach	Laut Maja Kalianda	Maja Kalianda
+-5.75426	105.58689	19	Beach	Pesisir Pantai Rajabasa - Kalianda	Lampung
+-5.76037	105.58399	23	Beach	Gucibatukapal Camping Wisata	Jl. Pesisir
+-5.76189	105.58323	10	Beach	Pantai Semungkuk Kalianda Lampung Selatan	Lampung Selatan
+-5.76412	105.58884	28	Mosque	Masjid Nurussalam Pauh Saka	Lampung Selatan
+-5.76528	105.58842	53	Other places	Lampung selatan kalianda pesisir jondong	Desa Jondong
+-5.76879	105.58664	50	Other places	Hkbp kalianda ressot panjang	Lampung Selatan
+-5.76970	105.58886	54	Other places	MTS / MA Al-Khairiyah Tengkujuh	Jl. Pesisir
+-5.77325	105.58569	6	School	SD N 1 Kota Guring	Jalan Raya Desa Tanjung Gading
+-5.77581	105.58528	18	School	Tanjung gading	Jl. Pesisir
+-5.77616	105.58486	56	Travel	Ganda Dempo Loket	Jalan Terminal Induk Rajabasa Loket 19
+-5.77919	105.58349	29	Travel	objek wisata titian mutiara Beach	jl pesisir desa betung kec rajabasa kab lam sel
+-5.78436	105.58396	45	Other places	Bengkel Las Kembang Api Teknik	Jl. Pesisir, RT.006/RW.03
+-5.78469	105.58387	9	Beach	Wisata Setigi Batu Beach	Jl Pesisir Kec Rajabasa
+-5.79472	105.58476	26	Beach	Pantai Canti Kalianda	Lampung Selatan
+-5.79567	105.58584	54	Travel	Wisata Anak Gunung Krakatau	jalan pesisir desa canti kecamatan rajabasa lampung selatan
+-5.79885	105.58623	24	Mosque	Masjid Al Ikhlas	Lampung Selatan

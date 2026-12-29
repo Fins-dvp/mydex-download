@@ -1,0 +1,694 @@
+-7.70161	113.49664	3	School	MI Azzainiyah II	Dusun, Jl. Karanganom
+-7.70407	113.47823	6	Beach	Pantai Duta	Randu Tatah - Paiton
+-7.70552	113.48578	44	Other places	Paiton Windu Perdana PT	Ds Sumberrejo Tambak, Paiton, Paiton
+-7.70874	113.48192	33	Other places	SMK Darul Hikmah	Jln. Patukangan Randutatah Paiton
+-7.70957	113.48090	43	Other places	Pondok Pesantren Nurul Hasyimi Randutatah	Patukangan, Jalan Pondok Pesantren No.KM. 02, RT.08/RW.03
+-7.70977	113.49814	9	School	Fakultas kesehatan Universitas Nurul Jadid	Jalan PP Nurul Jadid Paiton
+-7.71002	113.49697	4	School	SMK Nurul Jadid	Jl. Kyai Haji Zaini Mun'im
+-7.71016	113.49815	2	School	Universitas Nurul Jadid	Jl. PP Nurul Jadid
+-7.71068	113.49648	23	School	Madrasah Aliyah Nurul Jadid (MANJ)	PP. Nurul Jadid Karanganyar Paiton
+-7.71095	113.49646	34	Other places	Ma Nurul Jadid	Pondok Pesantren Nurul Jadid, Desa Karanganyar
+-7.71113	113.49575	7	School	Ponpes Nurul Jadid	Jalan Raya Paiton
+-7.71120	113.49556	14	School	Pondok Pesantren Nurul Jadid	Probolinggo
+-7.71129	113.49671	20	School	Sekolah Tinggi Teknologi Nurul Jadid	Agribisnis Nurul Jadid, Jalan Paiton 1
+-7.71146	113.49554	14	School	SMP Nurul Jadid	Jalan Raya Paiton
+-7.71160	113.49757	48	Other places	Klinik Az-Zainiyah	Probolinggo
+-7.71246	113.49803	9	Restaurant	Warung rizqi	Jl. KH. Zaini Mun'im
+-7.71248	113.49722	7	School	PP Nurul Jadid Paiton	Jln. KH. Zaini Mun'im Karanganyar Paiton Probolinggo
+-7.71257	113.49799	7	Restaurant	Bakso Bu Maryam	Jl. KH. Zaini Mun'im RT.01/RW.01 Karang Anom
+-7.71286	113.49624	25	School	SMA Nurul Jadid	Jalan Kyai Haji Zaini Mun'im
+-7.71290	113.49489	41	School	Madrasah Ibtidaiyah Nurul Mun'im	Probolinggo
+-7.71295	113.49492	14	School	MI Nurul Mun'im	Jalan Raya Karanganyar
+-7.71311	113.49805	10	Shop	Qibs Hijab	Jl. KH. Zaini Mun'im RT.01/RW.01 Karang Anom
+-7.71354	113.49310	0	Hotel	Wilayah Zaid Bin Tsabit	Jl. KH. Zaini Mun'im
+-7.71363	113.49789	11	Shop	AR Computer	Probolinggo
+-7.71427	113.49759	45	Shop	LAMEGAS Toserba	Jl. PP Nurul Jadid
+-7.71436	113.49343	10	School	Madrasah Ibtidaiyah Az Zainiyah	Jalan Karanganyar
+-7.71440	113.47300	52	Other places	Smk Darul Hikmah	Jl. Petukangan
+-7.71582	113.49772	15	Hotel	LPBA Nurul Jadid	PP. Nurul jadid Paiton Probolinggo
+-7.71668	113.49755	18	Cafe	Rumah Alpukat Paiton	Probolinggo
+-7.71668	113.49755	28	School	Prodi Ilmu al-Qur'an dan Tafsir - IQT Universitas Nurul Jadid	Jl. PP. Nurul Jadid Karanganyar Paiton Probolinggo
+-7.71668	113.49755	52	Other places	Firqoh Hadrah Az-Zainiyyah	Jl KH. Zaini Mun'im Karanganyar
+-7.71672	113.49995	17	Shop	Abie Anugerah Game	Jl. pakuniran 361 Sukodadi, paiton
+-7.71672	113.49995	24	Park	Dpc Projo Kabupaten Probolinggo	Perum Griya Permai Blok A-13 Sidodadi
+-7.71672	113.49995	26	School	Bhakti Pertiwi Full Day School	Jl Raya Pakuniran - Paiton
+-7.71672	113.49995	50	Car and motorbike	Firdaus Motor Workz	JL.raya tanjung ( depan masjid Tanjung )
+-7.71758	113.49619	34	Other places	SMK Nurul Jadid Paiton Probolinggo	Probolinggo
+-7.71778	113.49745	8	Minimarket	Percetakan Pesona Tanjung	Jl. KH. Zaini Mun'im
+-7.71806	113.49729	53	Other places	Joki Paiton	JOKI PAITON. Perumahan De Tanjung Raya No. H3, Jl. Situbondo
+-7.71820	113.48941	34	School	Pondok Pesantren Al Hidayah	Kalikajar Kulon, Paiton
+-7.71848	113.49712	33	Other places	Brelian	Jl. KH Zaini Mun'im Karanganyar Paiton Probolinggo
+-7.71879	113.48067	9	School	Excellent Language	Jl. KH. Zaini Mun'im
+-7.71983	113.48901	37	School	Pondok Pesantren Bustanul Abidin	Jalan Raya Jabung Sisir, Paiton, Paiton
+-7.71983	113.49731	9	School	RA Masyitoh V	Jl. PP Nurul Jadid
+-7.72011	113.49357	34	Shop	Hoki Figs Garden	Jalan Dusun Krajan 1
+-7.72035	113.49334	64	Other places	SMA Tunas Luhur	Jalan Sumber Anyar
+-7.72035	113.49334	66	Other places	Madrasah Ibtidaiyah Tarbiyatul Islamiyah	Jalan Sidodadi
+-7.72035	113.49334	9	School	SMP Bhakti Pertiwi	Jalan Sukodadi
+-7.72035	113.49338	10	School	MI Az Zainiyah 3 Randumerak	Jalan Dusun Krajan 1
+-7.72035	113.49338	17	School	Miftahul huda probolinggo	Jalan Ronggojalu 6
+-7.72035	113.49338	3	Park	Waterboom Ayu Rezeki Park Official Account	Jl. KH. Mansyur Krajan 1, Krepangan Selatan, Kerpangan, Kec
+-7.72035	113.49338	40	Mosque	Pemuda Blok Masjid Al Ikhsan	Jalan Dusun Krajan 1
+-7.72035	113.49338	48	Other places	PP Nurul Istifadah	Jalan Dusun Krajan 1
+-7.72035	113.49343	14	School	SD Negeri 01 Sumberanyar	Jalan Sumber Anyar
+-7.72039	113.49343	39	School	SD Negeri 01 Petunjungan	Jalan Petunjungan
+-7.72057	113.49829	6	School	MI Al Islamiyah	Jl. Raya Panglima Sudirman
+-7.72066	113.49686	39	Minimarket	Agen tebu ijo	Probolinggo
+-7.72067	113.46675	65	Other places	Surya Windu Pertiwi PT	Ds Jabung Sisir, Paiton, Paiton
+-7.72072	113.49480	63	Other places	SMP Negeri 2 Sumberasih	Jalan Bucor Wetan
+-7.72072	113.49830	16	Mosque	Masjid Baitis Salam Karang Anyar	Probolinggo
+-7.72075	113.49394	42	School	Madrasah Tsanawiyah Azzainiyah	Jl. Randumerak No.RT. 002/01
+-7.72080	113.49422	5	School	𝘼𝙨𝙧𝙖𝙢𝙖 𝙄'𝙙𝙖𝙙𝙞𝙮𝙖𝙝 𝙉𝙪𝙧𝙪𝙡 𝙅𝙖𝙙𝙞𝙙	Pondok Pesantren Nurul Jadid, Jl. KH. Zaini Mun'im, Dusun Tj
+-7.72085	113.49431	31	School	Yayasan Pondok Pesantren Nurul Qadim	Jalan Kalikajar
+-7.72093	113.49443	39	School	Yayasan Pendidikan Mambaul Hasan	JL. Sumberejo
+-7.72094	113.49441	30	School	SMK Negeri 1 Kotaanyar	Jalan Kotaanyar
+-7.72099	113.49437	9	School	SD Negeri Sambirampak Lor	JL. Sambirampak Lor, Kotaanyar
+-7.72099	113.49445	45	School	Madrasah Tsanawiyah Sunan Ampel	Jalan Pakuniran 912
+-7.72100	113.49100	29	Other places	Smks Mambaul Ulum	Jl. Pesantren Sukodadi No. 09
+-7.72103	113.49437	52	Other places	Laboratorium Klinik Nadia	Jalan Sukodadi 363
+-7.72111	113.49458	42	Other places	TK Insan Terpadu	Jalan Sumber Anyar, Paiton
+-7.72117	113.49770	6	Shop	Amigos Cellular	Jl. Raya Panglima Sudirman No.23
+-7.72119	113.49448	7	School	SD Negeri 01 Bucor Kulon	JL. Bucor Kulon
+-7.72128	113.49699	-2	Alfamart	Alfamart	Jl. Raya Tj
+-7.72133	113.49760	4	Shop	Pusat Laptop-komputer-printer Paiton Probolinggo (klinik laptop paiton	Jl. Raya Paiton No.KM 133
+-7.72135	113.49564	68	Other places	Yayasan Yotahdzibun Nasyin	JL. Sogaan, RT. 001/04
+-7.72137	113.49653	16	Shop	philips	Jalan Raya Jabung Sari
+-7.72138	113.49489	66	Other places	Organisasi Muhammadiyah	Jalan Panglima Besar Sudirman 642
+-7.72165	113.49579	69	Other places	Yayasan YPI Ruhul Amin	JL. Gondosuli
+-7.72165	113.49600	14	Shop	Basmalah Paiton	Jalan Raya
+-7.72166	113.49564	5	Cafe	STMJ Tanjung - Paiton	jalan raya paiton
+-7.72171	113.49525	72	Other places	Pangansari Utama PT	Jalan Raya Paiton
+-7.72179	113.49501	63	Other places	Siemens Indonesia PT	Jalan Raya Surabaya-Situbondo Km 141
+-7.72192	113.49490	41	Hotel	Maritim Batubara Pertama PT	Jalan Raya Paiton KM 141
+-7.72192	113.49490	41	Hotel	Maritim Batubara Pertama PT	Jalan Raya Surabaya - Situbondo, Km 141
+-7.72196	113.49461	45	Shop	Gatut Koco Toko	Jalan Bucor Kulon
+-7.72207	113.49477	37	Other places	Man Karanganyar Paiton	Karanganyar Paiton
+-7.72242	113.49502	62	Other places	Bawean Putra	Jalan Sukodadi
+-7.72268	113.49055	30	Other places	Tanjung Marina Paiton	jl.raya panglima sudirman, paiton -situbiondo, pas depan kit
+-7.72283	113.49242	35	Church	Gereja Kristus Tuhan	Jalan Raya Paiton 233
+-7.72300	113.49307	10	Restaurant	Tiga Berlian PT	Jalan Raya Jabung 358
+-7.72302	113.49370	34	Shop	Kitoz Store	Probolinggo
+-7.72329	113.49278	16	Restaurant	wapo tanjung paiton	Probolinggo
+-7.72354	113.49274	10	School	Madrasah Ibtidaiyah Raudlatus Shibyan	Jalan Plampang,Paiton, PAITON, Indonesia
+-7.72356	113.49719	11	Shop	Showroom Adi Wijaya	Jl. H. Mansur
+-7.72378	113.49212	33	Other places	Sadhana Arifnusa PT	Ds Montong Baan 234, N/a
+-7.72401	113.49661	37	Beauty and barber	Rias Pengantin Ayu Make Up	Probolinggo
+-7.72428	113.48912	9	School	Excellent Language	Jl. KH. Zaini Mun'im
+-7.72444	113.48867	-13	Gas station	SPBU Probolinggo Randu Merak TAC	Jl. Raya randu merak dusun krajan karanganyar kec. paiton ka
+-7.72505	113.48849	34	Other places	Toko Mittra Motor	7FFQ+W78, Dusun Kebon, Sidodadi, Kecamatan Paiton
+-7.72584	113.49325	42	Other places	Perum Griya Permai Sidodadi	Probolinggo
+-7.72604	113.49300	30	Restaurant	INHaza Frozen Food	Unnamed Road
+-7.72648	113.47987	53	Other places	Ms Glow Store Paiton	Jl. KH.Zaini Mun'im, Krajan Karanganyar Paiton
+-7.72670	113.48233	34	Restaurant	Warung Duta	Jl. Pantura, RT.03/RW.02
+-7.72684	113.48181	46	Other places	PT Catur Karsa Inkrisuba	Probolinggo
+-7.72696	113.48183	23	School	Pondok Pesantren Nurul Jadid	Jalan Raya Karanganyar, Paiton, Probolinggo, East Java
+-7.72735	113.48055	6	Government office	Kantor Desa Randumerak	Jl. Raya Paiton
+-7.72948	113.48112	32	School	TPQ Darul Istiqamah	Jl. Dusun Krajan-1
+-7.72950	113.47357	34	Car and motorbike	Bengkel Mobil Hamada	Jl. Raya Sukolilo, RT.9/RW.2
+-7.73034	113.47163	54	Other places	SMP Nurul Jadid	Jalan Raya Paiton
+-7.73090	113.47075	8	School	SDN 1 Jabung Sisir	Jalan Raya Jabung Sari
+-7.73093	113.47113	39	Shop	Candies Collection	Jl. Raya Sukolilo RT.18/RW.04 Candi
+-7.73102	113.47867	32	Cafe	Kedai Joe Kopi	Dekat Kedai Joe Kopi, Jl. Kalikajar Kulon
+-7.73125	113.48752	54	Other places	SDN Pondokkelor II	Jl. Yudasatria
+-7.73229	113.49558	36	Clinic	Dokter Gigi Effrin Paiton	Dusun alasmalang rt17rw04
+-7.73405	113.46600	27	Restaurant	Wisata paiton	Probolinggo
+-7.73445	113.46535	48	Car and motorbike	Mittra AC	Jalan Panglima Sudirman 5
+-7.73454	113.46493	28	Hospital	Puskesmas Jabungsisir	Jalan Jabung Sisir
+-7.73500	113.47166	15	Place of worship	Candi Jabung	Dusun Candi Jabung Candi Paiton
+-7.73513	113.46433	57	Other places	UD. Surya Kencana	Probolinggo
+-7.73526	113.46609	55	Other places	Kampung Kita songa probolinggo jatim	Pajarakan desa condong Probolinggo
+-7.73528	113.47166	12	Government office	Kabupaten Probolinggo	Probolinggo Kabupaten
+-7.73599	113.47186	36	Other places	Wisata Candi Jabung Desa Jabung Candi Kecamatan Paiton Probolinggo	Desa Jabung Candi Kecamatan Paiton Kabupaten Probolinggo
+-7.73615	113.47198	9	School	Raudlatul Istiqomah	Pondok Pesantren Raudlatul Istiqomah, RT.04/RW.01, Krajan, D
+-7.73632	113.49513	30	School	MTsS Tarbiyatul Islamiyah	Jl. H. Mansur
+-7.73716	113.46113	25	Restaurant	Warung Sate Gule Kambing Muda Budiyah	Jabung Sisir
+-7.73755	113.41701	51	Travel	Pelabuhan Sapi Kalibuntu Kraksaan	Jalan Pelabuhan 381
+-7.73760	113.41672	33	Other places	MTs Nurul Islam	Jl. Pelabuhan Kalibuntu No.381
+-7.73833	113.47826	59	Other places	Ners Praktik Mandiri Yusuf Hermansyah	Probolinggo
+-7.73945	113.41920	43	Other places	PP. Syekh Abdul Qodir Al-Jailani	Probolinggo
+-7.73946	113.45843	42	Other places	SMP Al Khairiyah Kraksaan	Jl. Raya panglima sudirman
+-7.73946	113.45843	56	Other places	Kencana Emas Kraksaan	jalan panglima Sudirman
+-7.74019	113.41914	10	Beach	Pantai Kalibuntu Kraksaan	Jl. Ir. Juanda kalibuntu
+-7.74031	113.45786	28	School	Pesantren Nurul Anwar	Jalan Jabung Sisir
+-7.74055	113.40320	35	Travel	Pelabuhan Kalibuntu Kraksaan	Jl. Pelabuhan Kalibuntu
+-7.74083	113.41824	15	Shop	Roni A-Cell	Dusun Sambilangan 2, Kalibuntu, Kec. Kraksaan, Kabupaten Pro
+-7.74117	113.42126	63	Other places	Abon ikan	dusun gilin rt4
+-7.74140	113.41959	35	Travel	Kalibuntu Beach	Kalibuntu Kraksaan Probolinggo
+-7.74229	113.45546	40	Other places	Wisma Pengadengan Sejahtera - wps	Kraksaan
+-7.74261	113.44857	31	Shop	Nine Adventure and Technology	Perum. WPS Blok S-3
+-7.74261	113.45444	5	Government office	Kantor Desa Asembakor	Jl. Kraksaan No.125
+-7.74378	113.45314	48	Other places	Istana Asba Residence	Jalan Panglima Sudirman
+-7.74386	113.48189	33	Mosque	Masjid Baitur Rohim	Jalan Jabung Wetan, Paiton, Paiton
+-7.74463	113.45405	14	Hotel	Perum Istana Asba	Probolinggo
+-7.74472	113.45007	14	Hotel	Wisma Pengadengan Sejahtera	Probolinggo
+-7.74472	113.45007	51	Other places	Wisma Pengadengan Sejahtera	Probolinggo
+-7.74476	113.42513	34	Mosque	Masjid At Taqwa	Probolinggo
+-7.74491	113.45171	17	Restaurant	Lesehan Bagas Jaya	Probolinggo
+-7.74497	113.45052	65	Other places	DJONE_Studio	Jalan Panglima Sudirman C/3
+-7.74552	113.42048	47	Other places	My Clean Laundry Kraksaan	Probolinggo
+-7.74582	113.45027	57	Other places	Holistic Zone Oriental Klinik Akupunktur	Jalan Panglima Sudirman B/9
+-7.74598	113.45040	65	Other places	Sahabat Pelajar Digital	Wisma Pengadengan Sejahtera 5 Blok Y-17
+-7.74639	113.42818	47	Other places	Mts Miftahul Afkar	JL. WALISONGO
+-7.74645	113.45016	16	Hotel	Perum Griya Palm Rahmani	Jl. Raya Panglima Sudirman
+-7.74658	113.44900	36	Other places	Kota Baru Kraksaan	Kraksaan
+-7.74704	113.45528	28	Mosque	Masjid at-Taqwa Dusun Krajan Desa Asembakor Kraksaan	Probolinggo
+-7.74709	113.44971	16	Car and motorbike	Toko Sumber Cakrawala	Probolinggo
+-7.74724	113.44968	9	Cafe	Sandang Mami	Jl. Raya Panglima Sudirman No.12
+-7.74731	113.42551	32	Government office	Perum Bumi Konang Indah	Perumahan
+-7.74838	113.44850	-24	Gas station	SPBU Kebon Agung Probolinggo	Jl. Raya Kebonagung
+-7.74869	113.44872	21	Church	GBIS Anugerah Kraksaan	Jalan KH Abdurrahman Wahid 4
+-7.74873	113.41913	6	School	MTs Darul Ulum Kraksaan	Jl. IR. H. Juanda No.436
+-7.74892	113.44865	10	School	Pesantren Darul Lughah Wal Karomah	Probolinggo
+-7.74892	113.44865	13	Cafe	Sebatas Cafe	Jalan Pesantren Kraksaan Wetan 2
+-7.74892	113.44865	15	Shop	Haera	jln abdulrahmanwahid timur kantor jne sidomukti kraksaan pro
+-7.74892	113.44865	16	Shop	Nibras House pajarakan	Jln.condong 715 ketompen Pajarakan Probolinggo Jawa timur
+-7.74892	113.44865	19	School	Sdit Permata Kraksaan Probolinggo	Jalan Raya Kebon Agung 2
+-7.74892	113.44865	23	School	Fakultas Tarbiyah	kraksaan
+-7.74892	113.44865	27	Sport	Probowangi Fishing	Kraksaan, Probolinggo, Indonesia
+-7.74892	113.44865	32	Travel	Biro Perjalanan Wisata Cahaya Ilahi	Jl. Sahara Kebonagung Kota Kraksaan, Perumahan Kraksaan Land
+-7.74892	113.44865	42	Other places	PONPES ZAINUL HASAN _ Genggong	aula pusat pondok pesantren zainul hasan genggong
+-7.74892	113.44865	44	Other places	MI Sirojul Hasan Sentul	Jl. Sekar Sari Dusun Janti Rt 06 RW 02 Desa Sentul Kec. Gadi
+-7.74892	113.44865	45	Other places	PP. Syekh Abdul Qodir Al-Jailani	Probolinggo
+-7.74892	113.44865	49	Other places	Dwarna Kaos	Pandean
+-7.74892	113.44865	49	Other places	Raudhatul Hasaniyah 1 Genggong	Probolinggo
+-7.74892	113.44865	5	Cafe	Happy cafe and resto	Jl Pangsud no 277
+-7.74892	113.44865	64	Beauty and barber	Kaindi Beautycare	Jalan Raya Kebon Agung 2
+-7.74903	113.42603	5	Restaurant	Ismail Snack	Jl. Yos Sudarso Perumahan
+-7.74943	113.42587	6	Shop	Rumah Bayi Kahuripan	Ruko Gaza Residence
+-7.74946	113.44574	16	Cafe	Kopi Metro	Jalan Raya Sumber 3
+-7.74955	113.41920	45	Other places	Pesantrennurulquran	patokan
+-7.74963	113.42742	28	Other places	Perum Gaza Residence	Dusun Kenari RT. 002 RW. 007 Desa Sidopekso
+-7.74976	113.44598	32	Other places	rayan regancy	Kraksaan, Jalan Panglima Sudirman 55B
+-7.74976	113.44780	38	Bank	Koperasi Unit Desa Subur	JL Jambangan, Besuk
+-7.74983	113.44593	44	Other places	Perum Raya Regency	Probolinggo
+-7.74984	113.44088	33	Travel	Biro Perjalanan Wisata Cahaya Ilahi	Jl. Sahara Kebonagung Kota Kraksaan, Perumahan Kraksaan Land
+-7.75000	113.44747	29	Restaurant	Hot Hot Cool Restaurant - HHC Rest	Kraksaan
+-7.75008	113.44753	15	Hotel	Hotel Saragi	Jl. Pantura No.2
+-7.75012	113.41994	3	Minimarket	Prima Photocopy Kraksaan	Jl. IR. H. Juanda No.107A
+-7.75038	113.44738	24	Restaurant	Warteg Bu Wiwik	Jl. Pantura No.2
+-7.75056	113.42075	43	Restaurant	Toko Mannah Bakery	Jalan Panglima Sudirman
+-7.75065	113.44567	32	Shop	Maritza Fashion	Jalan Raya Sumber 3
+-7.75069	113.43905	63	Other places	Perum New Kraksaan Land	Blok E5
+-7.75069	113.48734	51	Other places	Koperasi Syubbanul Muslimin	Jl Kh. Hasyim mino Pondok Pesantren Nurul Qadim Kalikajar Ku
+-7.75078	113.48666	22	School	PP. Nurul Qodim	Probolinggo
+-7.75100	113.43030	48	Other places	Smas Al Khairiyah	JL.PANGSUD SUMBERLELE
+-7.75101	113.49270	18	Restaurant	Pasar Gampin Kalikajar Wetan	Paiton
+-7.75111	113.42146	6	Shop	TOKO Millenia brand	JL IR H JUANDA. PATOKAN
+-7.75134	113.48774	64	Other places	Wedness Co	Probolinggo
+-7.75158	113.49229	22	School	MI. Miftahul Ulum	Probolinggo
+-7.75163	113.42660	29	Restaurant	Hot Hot Cool Restaurant - HHC Rest	Kraksaan
+-7.75167	113.42146	31	Travel	Nur Haramain Mulia Tour & Travel	Jalan Ir H Juanda 41
+-7.75178	113.44604	71	Other places	Samawa Properti Mr Albat	Griya Samawa Sumberlele
+-7.75179	113.48794	4	School	Ponpes Nurul Qadim	Jl. KH. Hasyim / K. Mino, Kalikajar kulon, Paiton
+-7.75198	113.42126	13	Restaurant	Mj Swalayan	Jalan Juanda
+-7.75198	113.42126	27	Other places	STEBI Badri Mashduqi	Jalan Juanda 370
+-7.75227	113.43844	68	Other places	Mutiara Property Indonesia	Jl Sahar Karangdampit Sidopekso, Kraksaan ,Kab. Probolinggo
+-7.75231	113.42316	42	Other places	SMP Badridduja FDS	Probolinggo
+-7.75245	113.42161	29	Other places	Al-Mashduqiah	Jalan Juanda 370
+-7.75262	113.44566	15	Park	SL Park, Kraksaan	Probolinggo
+-7.75275	113.44534	18	School	Pondok Pesantren Al Khairiyah	Probolinggo
+-7.75277	113.43684	27	Shop	Arka service handphone	Jl. Sahara Gg. 04 No.20
+-7.75291	113.44516	2	Cafe	Kedai terminalbambu kraksaan	jln raya sumberlele
+-7.75295	113.44488	-19	Alfamart	Alfamart Green Garden Sumberlele	Jl. Raya Kraksaan No.B8-B9-B10
+-7.75326	113.44440	12	Car and motorbike	viar probolinggo AMHJ	jln pB sudirman no 24G
+-7.75326	113.44440	33	Government office	Bagian perekonomian dan pembangunan kota probolinggo	Jalan Panglima Sudirman 19
+-7.75330	113.44532	6	School	SMK Al-Khairiyah	Jl. Raya Panglima Sudirman
+-7.75345	113.44446	33	Beauty and barber	Ifa Beauty	Ruko Green Garden
+-7.75367	113.44331	49	Car and motorbike	Cuci Salju Arjuna	Ruko Green Garden Kraksaan
+-7.75368	113.44160	21	Government office	Kelurahan KebonAgung	Jalan Panglim Sudirman
+-7.75390	113.42479	30	Other places	Thecom PUSAT	thecom kraksaan Jalan Ahmad Yani
+-7.75392	113.43975	28	Other places	Swimming Pool Tirta Lestari	Gg. 4 No.9
+-7.75402	113.42502	21	School	Pesantren Badridduja	Probolinggo
+-7.75411	113.40778	19	Government office	Kantor Desa Asembagus	Unnamed Road
+-7.75415	113.43945	41	Beauty and barber	Perawatan Immotal	PERUM KARANG ASRI No.17
+-7.75418	113.44184	26	School	PAUD Aminah Mukri	Jalan Raya Situbondo KM 125 Kraksaan
+-7.75424	113.40758	2	School	SDN Asembagus Kraksaan	Jl. Patimura No.20
+-7.75443	113.42612	14	Hotel	Samawa Village Kraksaan	jalan Yos sudarso\n
+-7.75460	113.49258	33	Shop	Ridho Cell	Probolinggo
+-7.75465	113.44148	13	Minimarket	Tb. Prima Baja	Jalan Panglima Sudirman
+-7.75469	113.42450	22	Mosque	Musholla PP. Al-Mabrur	Jl. Sunan Kudus No.09
+-7.75470	113.44167	56	Car and motorbike	Royal Auto Car Wash	Jl. Pantura No.99
+-7.75473	113.42450	31	School	SD Islam M Ishak Bin Ramzan	Jl. Sunan Kudus No.09
+-7.75483	113.42483	48	Shop	Miss Cimory	Bulu Wetan, Bulu, Kec. Kraksaan, Kabupaten Probolinggo, Jawa
+-7.75536	113.43972	5	Restaurant	Wapo Cafe Shop	Jl. Kebon Agung, RT.01/RW.01
+-7.75540	113.42628	29	Other places	SMK Dharma Siswa Kraksaan	Jalan Yos Sudarso 58
+-7.75544	113.43931	29	Other places	nuansadessert	Jl.Panglima Sudirman (Depan RS Graha Sehat)
+-7.75554	113.43906	36	Bank	Ksu Alam Raya Makmur	Jl. Raya Kebonagung
+-7.75570	113.43951	3	Hospital	Graha Sehat Hospital	Jl. Raya Panglima Sudirman No.02
+-7.75580	113.42619	61	Other places	Wiens Baby Kids Spa	Jl. Yos Sudarso No.kav.01
+-7.75584	113.41975	31	Other places	Pondok Pesantren Nurul Quran	Jl. IR. H. Juanda No.49
+-7.75586	113.41988	6	School	Pondok Pesantren Nurul Qur'an	Jalan Juanda 41
+-7.75596	113.42875	46	Beauty and barber	Sariayu Salon and Clinic	Jl Yos Sudarso Kaplingan Gg Damai
+-7.75598	113.48841	33	Mosque	Masjid Saka Sembilan	Unnamed Road
+-7.75599	113.41962	48	Other places	PonPes Nurul Qur'an	Jalan Ir H Juanda 41
+-7.75607	113.43889	44	Other places	Radio Prosa FM	Kios Pasar Kebonagung, Jl. Raya Panglima Sudirman
+-7.75615	113.42117	26	Shop	Ruko Mini Anik Collection	Jalan Ir H Juanda 41
+-7.75627	113.43842	5	Cafe	Angkringan Pantura	Jl. Raya Panglima Sudirman No.9
+-7.75632	113.43811	3	Restaurant	Ayam Penyet Probolinggo	Jalan Panglima Sudirman
+-7.75634	113.41988	47	Other places	Pondok Pesantren Tarbiyatul Akhlaq	Jl. IR. H. Juanda No.35
+-7.75673	113.42490	15	Mosque	TK Darussalam, kraksaan	Probolinggo
+-7.75680	113.42256	40	Other places	Kali Kertosono	Probolinggo
+-7.75691	113.43698	32	Restaurant	Sate Madura Stadion gelora merdeka Kraksaan	Probolinggo
+-7.75702	113.42409	17	Beach	Pantai Kalibuntu Kraksaan	Kalibuntu
+-7.75705	113.42631	57	Other places	Mi Nahdlatul Ulama	Probolinggo
+-7.75735	113.43423	12	Restaurant	Rumah Temen	belakang pombensin kebonagung
+-7.75738	113.43507	27	Minimarket	Toko Melati Makmur	Jalan Panglima Sudirman
+-7.75742	113.42648	4	Government office	Kantor Kelurahan Kraksaan Wetan	Jl. Yos Sudarso No.60
+-7.75753	113.43575	37	Other places	Polsek Kraksaan	Jl. Raya Panglima Sudirman
+-7.75755	113.43714	33	Cafe	Putra Berung	Jl. Dr. Sutomo
+-7.75765	113.43443	49	Other places	UD. Bromo Diesel	Jalan Raya Kebonagung No.2A
+-7.75775	113.43958	33	Shop	RR Busana	Jl. Dr. Saleh, RT.01/RW.01
+-7.75777	113.43405	47	Restaurant	LALAPAN BAK LULUK malam hari	Jl. Raya Panglima Sudirman No.2-121
+-7.75784	113.43533	44	Shop	Perumahan Sudirman Residence	Jl Raya Panglima Sudirman, No 1 Kraksaan
+-7.75791	113.43486	6	Government office	Pengadilan Negeri Kraksaan	Jalan Panglima Sudirman 5
+-7.75795	113.43484	42	Other places	KORAMIL 0820/12 Kraksaan	Jl. Raya Panglima Sudirman No.5
+-7.75818	113.43449	53	Restaurant	bintu yusuf_halalan mubarokan food & catering	pasar kebonagung kraksaan
+-7.75838	113.43330	30	Other places	PT HM Sampoerna	Jalan Pb. Sudirman No. 17 Sidomukti
+-7.75844	113.42602	39	Other places	Sabun Cupir Rakora Office	Jl. Krajan/Sunan Kalijaga No. 118, Kraksaan Wetan, Kraksaan
+-7.75845	113.41680	29	Church	GPdI Yesus Jawaban Kraksaan	Probolinggo
+-7.75853	113.42331	4	Cafe	Sentra Pemasaran Kopi Rengganis	Jl. Air Terjun Kalipedati Desa Kalianan Rt11 Rw 3 Krucil Pro
+-7.75861	113.42598	36	School	SD Negeri Kraksaan Wetan 2	Jl. Yos Sudarso No.11
+-7.75863	113.43970	17	School	SMK Tamansiswa 2 Kota Probolinggo	Jalan Dr Saleh 1
+-7.75864	113.40679	34	Other places	Istana Kaca	Jl. Patimura RT.1 RW. 1, Semampir, Kraksan
+-7.75868	113.43084	26	Cafe	Metro	Jl. Raya Panglima Sudirman No.2
+-7.75869	113.43665	39	Other places	Stadion Gelora Merdeka Kraksaan	Jalan Panglima Sudirman
+-7.75873	113.47206	50	Other places	PPT.Produksi Peti Telur	Alassumur_Lor Block Terong
+-7.75878	113.40685	6	Shop	Aba Akik	Jl. Patimura RT. 1 RW. 2, Semampir, Keraksaan
+-7.75879	113.43146	33	Shop	Toko Sumber Abadi Putri	Probolinggo
+-7.75880	113.41286	34	Clinic	ADC Praktek Dokter Gigi Mohammad Taufik	Jl. Mayjen Sutoyo No.59
+-7.75888	113.41425	4	Government office	Pengadilan Agama Kraksaan	Jl. Mayjend Sutoyo No.69
+-7.75893	113.43782	32	Shop	Phenom Store	Jl. Dr. Sutomo No.5
+-7.75907	113.41374	42	Other places	SMP Negeri 2 Kraksaan	Jalan Mayjen Sutoyo 34
+-7.75908	113.41555	17	Restaurant	Soto Pak Koya	Jl. Mayjend Sutoyo No.10
+-7.75909	113.41360	36	Other places	Wongtop Stuido	Jalan Mayjen Sutoyo 91
+-7.75909	113.41486	43	Other places	SMPN 1 Kraksaan	Jln. W R Supratman
+-7.75909	113.42963	10	Shop	Embek Topi	Jl. Raya Panglima Sudirman No.159
+-7.75911	113.42975	40	Other places	Suwanji Petshop Dan Pancing	Probolinggo
+-7.75911	113.42975	52	Other places	Gunung Harta Kraksaan	Kraksaan, Jalan Panglima Sudirman 55B
+-7.75912	113.41600	0	School	SD Al-Irsyad Kraksaan Probolinggo	Jl. Mayjend Sutoyo No.217
+-7.75913	113.43761	28	Restaurant	Bakso Putra Rengganis Kraksaan	Jalan Dr. Sutomo
+-7.75914	113.41633	50	Other places	PLN UPJ Kraksaan	Jalan rengganis
+-7.75920	113.41282	11	Hospital	Klinik Gayaza	No Jl. Mayjend Sutoyo No.1
+-7.75923	113.42983	16	Shop	Diva Supermarket Kraksaan	Jalan Panglima Sudirman
+-7.75934	113.41530	3	Government office	KUA Kecamatan Kraksaan	Jalan Mayjen Sutoyo 35A
+-7.75934	113.41644	3	School	SDLB Dharma Asih	Jl. Mayjen Sutoyo No.56
+-7.75934	113.44057	52	Other places	Rapidcomp	Jl. Dr. Saleh
+-7.75938	113.41435	31	Other places	RonggoFm Kraksaan	Jalan Letjen Suprapto 3
+-7.75941	113.41431	3	School	SMKN 1 Kraksaan	Jalan Tenis 10
+-7.75942	113.41730	41	Shop	B-JO Barokah Jaya Online	Jl. Mayjend Sutoyo No.280, RT./RW:/RW.003/003
+-7.75942	113.41884	5	Hotel	Hotel Alliya	Jl. Mayjend Sutoyo No.115
+-7.75946	113.42997	6	Restaurant	Rumah Makan Diva Asri	Jalan Panglima Sudirman
+-7.75947	113.42994	40	Restaurant	Diva Resto	Jalan Kraksaan
+-7.75948	113.41846	44	Other places	Praktek Dokter H. Alam S. Hidayat	Jl. Mayjend Sutoyo No.136
+-7.75954	113.41677	40	Other places	BROMO FM Probolinggo	Jalan Rengganis 1
+-7.75956	113.41679	6	Mosque	Islamic Center Kraksaan	Jalan Rengganis 1
+-7.75957	113.42952	7	Restaurant	Diva Swalayan	Jl. Raya Panglima Sudirman No.57 No.56
+-7.75958	113.41912	53	Other places	Alfa Media Agency	Jl. Mayjend Sutoyo No.146
+-7.75965	113.42427	12	Restaurant	Warung Ikan Bakar Pak Sabar	Jl. Dusun Sidomukti Jl. Nasional 1 No.1, RW.1
+-7.75965	113.42811	4	Minimarket	UD Orbit Jaya	Jl. Raya Panglima Sudirman No.52
+-7.75968	113.41515	7	Restaurant	Rawon Blitar	Jl. Tenis No.04
+-7.75970	113.41280	45	Other places	Puskesmas Kraksaan	Jl. Mayjend Sutoyo No.10
+-7.75971	113.40656	41	School	SDN Semampir II	Probolinggo
+-7.75971	113.42691	71	Other places	Samawa Properti Mrs. Ningsih	Kraksaan
+-7.75972	113.43087	62	Other places	Toko Sumber Rejeki	Jalan Panglima Sudirman
+-7.75978	113.42747	23	Shop	KIC Komputer Kraksaan - Probolinggo	Jalan P B Sudirman 38C
+-7.75980	113.42667	7	Shop	Mentari Cell	Jl. Raya Panglima Sudirman No.190
+-7.75982	113.41514	41	Cafe	Warung Kopi P. Nan	Jl. Tenes
+-7.75982	113.41662	40	Other places	Bromo Telecenter	Jl. Rengganis No.1
+-7.75988	113.40790	5	Minimarket	Toko Gembira	Gg. 5 Jl. Patimura No.20
+-7.75993	113.41632	30	Hotel	Guest House Pemda Kabupaten Probolinggo	Jl. Rengganis No.1
+-7.75994	113.41585	3	Government office	Satpol PP Kabupaten Probolinggo	Jalan Rengganis 4
+-7.75994	113.42643	43	Park	Perempatan lampu merah Kraksaan Wetan	Jl. Kp. Melayu No.147-153
+-7.75998	113.41460	20	Cafe	Kedai Milenial PKL Kota Kraksaan	Probolinggo
+-7.75998	113.41702	65	Other places	Kantor PC GP Ansor Kota Kraksaan	Jl. Rengganis No.97
+-7.75999	113.40681	46	Other places	HM Steel	Jl. Raya Ngoro No 36
+-7.75999	113.42492	39	Other places	Cafe jongkok	Jalan Panglima Sudirman 268
+-7.76000	113.41000	27	Government office	Rutan Kelas IIB Kraksaan	Jalan Panglima Sudirman 71
+-7.76001	113.41774	27	Beach	Bentar Beach	Probolinggo
+-7.76001	113.43800	5	Government office	Samsat Kraksaan	Jl. Dr. Saleh
+-7.76010	113.42624	5	Shop	Asian Cellular	Jl. Raya Panglima Sudirman No.75
+-7.76013	113.42339	17	Restaurant	Warteg Bu Wiwik	Kic Kraksaan It Center, Jalan Panglima Sudirman 41
+-7.76013	113.42628	12	Restaurant	Warung Nasi Bu Ami	Jl. Raya Panglima Sudirman No.131
+-7.76014	113.43906	16	Park	SL Park, Kraksaan	Probolinggo
+-7.76021	113.40851	8	School	PMB UNZAH Genggong	Jalan P B Sudirman 364
+-7.76027	113.40617	6	School	PBA UNZAH Genggong	Jalan Raya Panglima Sudirman 360
+-7.76031	113.41276	35	Restaurant	Ayam Goreng Remaja Jaya	Jl. Mayjend Sutoyo No.8
+-7.76031	113.41578	16	Mosque	Masjid Agung AR RAUDLAH Kraksaan Probolinggo	Bca Kraksaan, Jalan Panglima Sudirman 246
+-7.76034	113.40621	4	School	Universitas Islam Zainul Hasan	Jl. Raya Panglima Sudirman No.360
+-7.76034	113.40621	4	School	Universitas Islam Zainul Hasan Genggong	Jalan P B Sudirman 364
+-7.76040	113.42325	17	Shop	Delta Supermarket Kraksaan	Jalan Panglima Sudirman
+-7.76045	113.42445	12	Bank	Mandiri ATM KCP Probolinggo Kraksaan	Jl. Raya Panglima Sudirman
+-7.76048	113.42332	2	Shop	DELTA Superstore Kraksaan	PB SUDIRMAN 199B KRAKSAAN
+-7.76052	113.42216	3	School	SMA Taman Madya Kraksaan	Jalan Panglima Sudirman
+-7.76052	113.42295	14	School	SMA Taman Madya Kraksaan	Jalan Panglima Sudirman
+-7.76054	113.41039	36	Shop	Pendowo Limo Merpati Putih Perus	JL. Raya Wangkal, Wangkal
+-7.76054	113.42417	20	Sport	Istana Sepeda	Jl. Raya Panglima Sudirman No.268
+-7.76054	113.42426	12	Shop	Istana Cell	Jl. Raya Panglima Sudirman No.368
+-7.76059	113.41794	32	Other places	Futsal Arena	Jalan Panglima Sudirman
+-7.76061	113.42267	3	Shop	Soponyono Cell Kraksaan	Jl. Raya Panglima Sudirman No.254
+-7.76062	113.42178	11	Shop	Birunya Cinta Ponsel Kraksaan	Jalan Panglima Sudirman 123
+-7.76066	113.42348	1	Shop	I ponsel Kraksaan	Jl. Raya Panglima Sudirman Flamboyan No.180
+-7.76067	113.42293	49	Other places	Kantor Pos	Jalan PB Sudirman
+-7.76069	113.43976	25	Cafe	KPK cafe	Jalan Dr Saleh 1
+-7.76070	113.41164	25	Restaurant	Rocket Chicken	Jalan PB. Sudirman 88
+-7.76072	113.41361	38	Park	Taman Indah	Kraksaan, Jalan Panglima Sudirman 55B
+-7.76073	113.42287	21	Shop	Toko Kids Star	Toko kids star,Jl. Raya Panglima Sudirman sidokumpol, no2, R
+-7.76073	113.42348	30	Shop	Ponsel Store	Jl. Raya Panglima Sudirman No.179
+-7.76076	113.42329	6	Shop	Palapa Cell	Jl. Raya Panglima Sudirman No.238
+-7.76077	113.41615	25	Shop	Aloon-aloon Kraksaan	Kraksaan, Jalan Panglima Sudirman 55B
+-7.76083	113.42252	32	Pharmacy	Apotek Sehat Farma	Jalan Panglima Sudirman
+-7.76085	113.42225	40	Shop	Zam Zam Collections	Jl. Raya Panglima Sudirman No.225
+-7.76087	113.42002	24	School	SD Muhamadiyah Kraksaan	Jalan Panglima Sudirman Kraksaan
+-7.76088	113.41476	6	Restaurant	Bakso Permata	Jl Panglima Soedirman
+-7.76088	113.41621	46	Hotel	Sakura Hotel	Jalan PB Sudirman 350, Kraksaan
+-7.76092	113.42223	29	Shop	Toko Rainbow Accessories	Jl. Raya Panglima Sudirman No.135
+-7.76093	113.41637	38	Restaurant	Yusya Grosir	Jalan Panglima Sudirman 89
+-7.76093	113.41973	26	Restaurant	Bakso Permata	Jl Panglima Soedirman
+-7.76094	113.41030	45	Shop	Sinar Terang Elektronik	Jalan Sukokerto 336
+-7.76094	113.41684	22	Cafe	Pojok Alun - Alun	Probolinggo
+-7.76094	113.42333	21	Shop	Buket Mama Florist Kraksaan	Jalan Panglima Sudirman 234
+-7.76096	113.42010	10	Mosque	Masjid At Taqwa	Unnamed Road
+-7.76097	113.41689	28	Restaurant	Martabak Corner	Jl. Rengganis
+-7.76097	113.41776	45	Other places	Bank BCA kraksan	Jln panglima sudirman
+-7.76099	113.41067	55	Other places	Perusahaan Umum Perhutani	Jalan Panglima Besar Sudirman 258
+-7.76099	113.41196	24	School	TK Kemala Bhayangkari	Jl. Raya Panglima Sudirman No.136
+-7.76100	113.41499	25	School	Hmps Pai Unzah	Jalan Panglima Sudirman 360
+-7.76100	113.41499	43	Other places	Telkom	Kraksaan, Jalan Panglima Sudirman 55B
+-7.76100	113.41953	68	Car and motorbike	Soponyono Motor	Jl. Raya Panglima Sudirman No.121
+-7.76102	113.41778	7	Bank	BCA KCP Kraksaan	Jl. Raya Panglima Sudirman No.99 B
+-7.76103	113.41830	17	Bank	Bank Mandiri Kraksaan	Jl. Raya Panglima Sudirman
+-7.76104	113.41466	4	Shop	Pegadaian Kraksaan	Jl. Raya Panglima Sudirman
+-7.76104	113.41602	65	Other places	Kalluna	Jalan Panglima Sudirman 114
+-7.76104	113.41618	57	Other places	KSU Alam Raya Makmur Kraksaan	Jalan Kebon Agung
+-7.76111	113.41024	36	School	Yayasan Al Irsad Al Islamiyah	Jalan Letjen Sutoyo 217
+-7.76111	113.41026	34	School	SMK Dharma Siswa	Jalan Kom L Yos Sudarso 58
+-7.76112	113.41024	43	Shop	Toko Terus Jaya	Jalan PB Sudirman 230
+-7.76113	113.41009	71	Other places	Amina basic	Kepiting Arto Moro Kraksaan, Jalan Panglima Sudirman 134
+-7.76113	113.41735	7	Government office	Kantor Kecamatan Kraksaan	Jl. Raya Panglima Sudirman No.160
+-7.76115	113.42052	32	Car and motorbike	Dealer Yamaha Kraksaan Motor	Jl. Pangeran Sudirman
+-7.76115	113.42175	55	Other places	SMP Santo Paulus	Jalan Mayjend Panjaitan 2
+-7.76115	113.43688	42	Other places	Perumahan Kebon Agung Indah	Jl. Mawar No.38
+-7.76117	113.40623	32	Mosque	Masjid Al-Barokah	Jembatan, Jl. Pangeran Sudirman
+-7.76117	113.41521	-13	Indomaret	Indomaret Alun-Alun Kraksaan	Jl. Raya Panglima Sudirman No.134
+-7.76118	113.40984	9	School	SD Negeri 01 Rangkang	Jalan Rangkang
+-7.76120	113.40975	29	Other places	KPU Kabupaten Probolinggo	Jl. Raya Panglima Sudirman No.440
+-7.76121	113.41010	32	Other places	SMP Negeri 1 Pajarakan	Jalan Condong Pajarakan, Pajarakan
+-7.76121	113.41918	2	Shop	Mebel laris kraksan	Jalan Juanda 6
+-7.76122	113.41366	25	Shop	Toko RAINBOW Accessoriess	Jalan Panglima Sudirman 134
+-7.76123	113.40634	25	School	SMP Taruna Islam Al-Kautsar	Probolinggo
+-7.76123	113.40950	65	Other places	SMA Unggulan Zainul Hasan	Jalan Raya Genggong, Pajarakan
+-7.76123	113.41843	52	Car and motorbike	Honda CV Lombok Mas Motor	Jl. Raya Panglima Sudirman No.180
+-7.76124	113.40895	38	Hotel	Srikandi Hotel and Restaurant	Jalan Raya Kb Agung 8
+-7.76124	113.41381	34	Beauty and barber	Pangkas Rambut Masa Kini	Jl. Raya Panglima Sudirman No.84
+-7.76124	113.41647	37	Car and motorbike	Toko Samudra	Jalan Panglima Sudirman
+-7.76126	113.41079	53	Other places	Dinas PU Pengairan	Jalan Panglima Sudirman
+-7.76127	113.41166	50	Other places	Rutan Kraksaan	Jalan P B Sudirman 57
+-7.76127	113.41871	34	Restaurant	Warung Cak Mat	Jl. Raya Panglima Sudirman No.268
+-7.76128	113.41003	53	Other places	Cafe jongkok	Jalan Panglima Sudirman 268
+-7.76128	113.41003	6	Car and motorbike	Istana Sepeda Listrik Kraksaan Uwinfly	Jalan Panglima Sudirman 268
+-7.76129	113.41122	1	Cafe	Fea Coffea	Jl. Raya Panglima Sudirman No.47
+-7.76129	113.41132	38	Restaurant	Yusya Grosir	Jalan Panglima Sudirman 89
+-7.76129	113.41191	5	Cafe	Warung and Cafe	Jl. Raya Panglima Sudirman No.248
+-7.76129	113.41228	14	Car and motorbike	Planet Ban Panglima Sudirman Patokan	Jl. Panglima Sudirman No 224 Rt 002 Rw 002,Kel Patokan, Kec
+-7.76129	113.41995	7	Restaurant	Bakso Solo TnT	Jl. Raya Panglima Sudirman No.180
+-7.76129	113.42477	6	School	KB & TK Bintang Harapan	Jl. K.H. Abdurrahman Wahid No.6
+-7.76130	113.41316	49	Other places	Rutan Kelas IIB Kraksaan	Jl. Raya Panglima Sudirman No.69
+-7.76131	113.40636	45	School	FHQ Nisa Kreatif	Jalan Jenderal Sudirman 1
+-7.76131	113.41024	10	School	SMA Model Zaha	JL. Raya Genggong
+-7.76131	113.41029	28	Other places	Kantor Kejaksaan Negeri Kraksaan	Jalan Panglima Sudirman 41
+-7.76131	113.41805	5	Restaurant	Happy Bakery and Cafe	Jl. Raya Panglima Sudirman No.277
+-7.76133	113.40945	39	Shop	Sinar Harapan	JL. Kom L Jl. Yos Sudarso No.3
+-7.76133	113.41015	38	School	SMP Alassumur Lor	JL. Alas Sumur Lor, Besuk
+-7.76134	113.41012	9	School	SMP Taman Dewasa	Jl. Raya Panglima Sudirman
+-7.76134	113.41018	58	Other places	Yayasan Rafiatul Islam	JL. Sentong Krejengan, Krejengan
+-7.76134	113.41026	21	School	MTs Nurul Islam	Jl. Mayjend Sutoyo No.1
+-7.76134	113.41172	36	Shop	ikong vape	Jl. Raya Panglima Sudirman
+-7.76140	113.41396	28	Restaurant	Soto Ayam Kampung Pak Timan	Probolinggo
+-7.76142	113.41383	28	Restaurant	Depot Mama	Jl. Raya Panglima Sudirman No.247
+-7.76143	113.40781	45	Cafe	Ahli Kunci Semampir	Jl. Raya Panglima Sudirman No.28
+-7.76143	113.41311	9	Restaurant	Warung Bubur Ayam Jakarta	Jl. Raya Panglima Sudirman No.86
+-7.76144	113.41340	57	Beauty and barber	Hawai barbershop baru	Jl. Raya Panglima Sudirman No.108-94
+-7.76145	113.41785	1	Cafe	Happy cafe and resto	Jl Pangsud no 277
+-7.76147	113.41501	2	Government office	Dinas Pendidikan	Jl. Raya Panglima Sudirman No.128
+-7.76147	113.43671	10	Hospital	Di RS waluyo Jati kraksaan	Probolinggo
+-7.76148	113.41367	45	Shop	Tani Makmur - Produsen Padi Unggul & Toko Pertanian	Jalan Panglima Sudirman 381
+-7.76149	113.41241	14	Government office	RUTAN KLAS IIB KRAKSAAN	Jalan Raya Panglima Sudirman No. 69 Kraksaan
+-7.76150	113.41794	0	Sport	Happy Fitness Center	Jalan Panglima Sudirman 277
+-7.76151	113.40686	63	Other places	CUT Studio	Jl. Raya Panglima Sudirman No.22
+-7.76151	113.41717	11	Bank	Bank Jatim Kraksaan	Jl. PB. Sudirman
+-7.76152	113.40345	27	Shop	Pasar Baru Probolinggo	Jalan Panglima Sudirman
+-7.76152	113.41216	28	Health	Klinik pratama dr.yuliawaty soetio	Jalan Panglima Sudirman 440
+-7.76152	113.41216	43	Other places	SMPN 1 Kraksaan	Jln. W R Supratman
+-7.76154	113.41264	1	Indomaret	Indomaret TMCE Krajan	Kraksaan, Jalan Panglima Sudirman 55B
+-7.76154	113.41705	34	Shop	Rumah Milik Sendiri	Jalan Jenderal Ahmad Yani 30
+-7.76156	113.40722	17	Restaurant	RM Padang Kraksaan	Jalan Raya Pajarakan
+-7.76157	113.41212	36	Restaurant	Soto Ayam Lamongan	Depan TK. Besi modern, Timur Dinas kesehatan kraksaan, Barat
+-7.76157	113.43806	58	Other places	Rumah Sakit Umum Daerah Waluyo Jati	Jl. Dr. Sutomo No.1
+-7.76159	113.40078	26	Restaurant	Cafe Jongkok	Jl. Raya Panglima Sudirman No
+-7.76159	113.42197	24	Restaurant	Sego Njamoer Kraxan	Jalan Mayjen D I Panjaitan 9
+-7.76162	113.40296	35	Car and motorbike	Vidi Jaya Vulkanisir	Jl. Raya Panglima Sudirman No.371
+-7.76162	113.41715	47	Other places	Sasana Krida	Jalan Panglima Sudirman
+-7.76163	113.41196	12	Government office	Dinkes kab. Probolinggo	Probolinggo
+-7.76163	113.41649	32	Government office	Balaikota Probolinggo Jawatimur	Jalan Panglima Sudirman
+-7.76163	113.43782	2	Hospital	IGD RSUD Waluyo Jati Kraksaan	Jalan Dr Sutomo 1
+-7.76164	113.40369	11	Shop	Izza Mubarok Konveksi	Probolinggo
+-7.76164	113.40804	37	Car and motorbike	Handy's Moto	Jl. Raya Panglima Sudirman No.32
+-7.76166	113.41014	9	School	SD Negeri 02 Semampir	Jl. Mayjend Sutoyo No.1
+-7.76167	113.40764	12	Shop	Hikmah Collection Kraksaan	Jl. Raya Panglima Sudirman
+-7.76173	113.42503	6	Restaurant	Sate Gule Ramna	Jl. K.H. Abdurrahman Wahid, RT.01/RW.02
+-7.76174	113.40293	11	Restaurant	Pasar Buah Semampir, Kraksaan	Kepiting Arto Moro Kraksaan, Jalan Panglima Sudirman 134
+-7.76174	113.42484	28	Restaurant	sate kambing kraksaan	Jalan Brigjen Katamso
+-7.76175	113.47573	14	Restaurant	Soto Kokot Pak No / Bu Mut	Dusun krajaan 1
+-7.76176	113.41610	26	Beauty and barber	Ecordis Barbershop	Jl. Raya Panglima Sudirman No.533, Semampir
+-7.76176	113.41610	44	Car and motorbike	Aditya Astra Daihatsu Probolinggo	Jalan Panglima Sudirman 475
+-7.76176	113.41610	51	Other places	Dealer Mobil Suzuki Jatim	Jalan Panglima Sudirman 475
+-7.76177	113.41402	43	Shop	Apolo Toko	Jalan Panglima Sudirman 82
+-7.76178	113.40154	24	Hotel	Perumahan Semampir Indah 2	Jalan Raya
+-7.76178	113.43639	35	Other places	Smk Saqa	Jl. Wahidin Sudirohusodo No.19
+-7.76178	113.44065	37	Cafe	Wakoel	Jl. Dr. Sutomo No.71
+-7.76179	113.40678	37	Other places	Dwarna Kemasan	Jl. Panglima Besar Sudirman No. 301 (Sebelah barat Bengkel H
+-7.76182	113.40065	-13	Gas station	Pom Bensin Kraksan Probolinggo	Semampir Kraksaan
+-7.76183	113.40927	9	Car and motorbike	Budi Jaya Variasi Kraksaan	Jl. Letjen MT Haryono No.172
+-7.76184	113.41196	31	Other places	Dinas Kesehatan Kab Probolinggo	Panglima Soedirman
+-7.76184	113.42286	18	Church	Smpk St. Paulus Kraksaan	Probolinggo
+-7.76185	113.41386	11	School	I-tutor.Kraksaan	Jalan Panglima Sudirman 403
+-7.76186	113.40084	5	Government office	KPU Kab. Probolinggo	Jalan Panglima Sudirman 440
+-7.76189	113.44164	41	Restaurant	Warung Tokyo	Jl. Dr. Sutomo
+-7.76190	113.42194	52	Other places	sd katolik santo pius	Probolinggo
+-7.76191	113.40092	32	Restaurant	Bakwan Moro Seneng - Pom Semampir	Jl. Raya Panglima Sudirman No.59
+-7.76192	113.41745	50	Other places	Perpustakaan Umum	Jl. A. Yani No.18
+-7.76193	113.44169	53	Other places	Smp Negeri 3 Kraksaan	Probolinggo
+-7.76194	113.44138	29	Other places	Miti Oke	Jl Dr. Sutomo No 54 Kandangjati Kulon
+-7.76196	113.40005	-13	Gas station	SPBU Probolinggo Semampir TAC	JlRaya Semampir kel.Semampir kec. kraksaan kab.Probolinggo 6
+-7.76197	113.41418	17	Government office	Forum LLAJ Dishub Kab. Probolinggo	Jalan Raya Panglima Sudirman 27
+-7.76197	113.41418	44	Shop	Perumahan Sudirman Residence	Jalan Raya Panglima Sudirman 27
+-7.76198	113.41608	3	Government office	Kantor Bupati Probolinggo Kraksaan	Probolinggo
+-7.76199	113.43835	8	Pharmacy	Apotek KPRI Waluyo Jati	Jl. Argopuro No.18
+-7.76201	113.41624	33	Other places	Auditorium Madakaripura	Jl.Panglima Sudirman
+-7.76203	113.43635	2	Health	Heal Health Center	Jl. Wahidin Sudirohusodo No.7
+-7.76206	113.41612	14	Government office	Prokopim Pemkab Probolinggo	Probolinggo
+-7.76210	113.41647	22	Government office	Badan Keuangan Daerah Kabupaten Probolinggo	Jl. Raya Panglima Sudirman No.214
+-7.76213	113.43613	9	Hospital	Rumah Bersalin Sartika	Jl. Wahidin Sudirohusodo No.7a
+-7.76218	113.41671	63	Other places	Bordir Melati	Jalan Letjen. Suprapto, Kraksaan, Probolinggo
+-7.76218	113.47281	26	Shop	Cahaya Cell Anjal	Jalan Raya Alas Kandang
+-7.76220	113.40174	30	Other places	PRObolinggo Pannier	PROnier - Perumahan Semampir Indah 2 Pasar buah
+-7.76222	113.43841	38	Other places	Klinik Bersalin Aminah	Jl. Argopuro No.4
+-7.76224	113.41724	3	Shop	KraksaanLaptop	Jalan Jenderal Ahmad Yani 3
+-7.76233	113.43635	22	Hospital	Klinik Sartika	Probolinggo
+-7.76239	113.41603	4	Government office	BKPSDM Kabupaten Probolinggo	Jl. Raya Panglima Sudirman No.134
+-7.76240	113.42174	14	School	Pondok Pesantren Darullughah Wal Karomah	Jl. Mayjen Panjaitan No.12
+-7.76242	113.41696	29	School	Pondok Pesantren Al Mabrur	JL. Sunan Kudus, No. 9, Kraksaan
+-7.76242	113.42766	36	Other places	Berkah Sablon .ID	Jl. Kp. Melayu
+-7.76245	113.41728	7	Hospital	Puskesmas Krejengan	Jalan Krejengan Puskesmas
+-7.76245	113.42091	12	School	MAS Darul Lughah Wal Karomah	Jl. Mayjen Panjaitan No.12
+-7.76246	113.41718	36	Restaurant	Rumah makan padang	Probolinggo
+-7.76249	113.41718	38	Cafe	Warunge	Jalan Jenderal Ahmad Yani 3
+-7.76250	113.41716	29	Hospital	Rumah Sakit Bersalin Siti Fatimah	Jalan Letjen Suprapto 55
+-7.76255	113.41303	53	Other places	Hunian Islami Probolinggo	Pajarakan
+-7.76259	113.41604	42	Restaurant	Rujak Cingur Satumi	Probolinggo
+-7.76260	113.42149	33	Other places	Sidomukti Residence-Kraksaan	Jalan Mayjen D I Panjaitan 5
+-7.76260	113.42149	9	Church	Gereja Katholik Kraksaan	Jalan Mayjend Panjaitan 2
+-7.76261	113.43961	14	Mosque	Masjid Al Hidayah	Jl. Kandang Jati Kulon
+-7.76291	113.40918	34	Other places	Dwarnaland Printing	Ruko Kraksaan Square, Jl. Letjen MT Haryono No.5
+-7.76293	113.42142	39	Other places	SMK Mandiri Kraksaan	Jalan Mayjen D I Panjaitan 13
+-7.76303	113.43456	23	Government office	Taman Makam Pahlawan	Kandang Jati
+-7.76304	113.41428	13	Restaurant	Warung Adem	Jl. RA Kartini No.214
+-7.76320	113.40130	26	Other places	Lazismu Kabupaten Probolinggo	Perumahan Semampir Indah II No.C29
+-7.76325	113.41305	51	Travel	Biro Ronggo Wisata	Jalan Letjen Suprapto 3
+-7.76326	113.42751	31	Other places	Kampung Melayu Kraksaan	Kampung Melayu RW: 02 RT: 01/02/03/04
+-7.76337	113.42397	71	Other places	UD. Asik	JL. Desa Seloguding Wetan, Kraksaan
+-7.76338	113.42560	53	Other places	Pondok Pesantren Darul Ilmi	Jalan Brigjen Katamso 314
+-7.76339	113.43456	42	Other places	SMK Syekh Abdul Qodir Al Jailani	Jl. Wahidin Sudirohusodo
+-7.76345	113.42707	43	Other places	nuansadessert	Jl.Panglima Sudirman (Depan RS Graha Sehat)
+-7.76345	113.42707	53	Restaurant	bintu yusuf_halalan mubarokan food & catering	pasar kebonagung kraksaan
+-7.76347	113.42707	30	Other places	Pondok Pesantren Badridduja	Jalan Sunan Kudus 2, Kel. Kraksaan Wetan Kec. Kraksaan Kab
+-7.76348	113.41499	2	Sport	Samba Futsal	Jl. RA Kartini, RT.06/RW.05
+-7.76348	113.41691	39	Beauty and barber	Berlin Salon	Jl. A. Yani No.33
+-7.76353	113.40882	3	Hotel	Pesanggarahan Semampir	Jl. Letjen MT Haryono No.202
+-7.76355	113.42409	7	Shop	Govint Cellular	Jl. Imam Bonjol No.13
+-7.76357	113.42203	35	Restaurant	Pizza Apaya Kraksan	Jalan Mayjen D I Panjaitan 9
+-7.76357	113.42554	33	Shop	Parfume Store	Jl. Imam Bonjol
+-7.76359	113.42345	9	Restaurant	Dapur Juna	Jl. Imam Bonjol
+-7.76364	113.43982	37	School	SDN 2 Kandangjati Kulon	Probolinggo
+-7.76368	113.45123	23	School	RA Zainul Anwar	ALASSUMUR KULON KRAKSAAN
+-7.76370	113.47334	17	Government office	Kantor Desa ALASKANDANG BESUK	Paiton
+-7.76374	113.42372	14	School	SMPN 1 RSBI Kraksaan	Jl. Imam Bonjol
+-7.76375	113.42369	28	School	SMPN 1 RSBI Kraksaan	Jl. Imam Bonjol
+-7.76377	113.40893	31	Other places	Niki Undangan & Souvenir	Jl. MT. Haryono No.211
+-7.76379	113.43292	24	Hotel	Rumah Wahidin	Jalan Dr Wahidin Sudirohusodo 9
+-7.76381	113.42193	17	Cafe	sudutnyopee_kraksaan	Probolinggo
+-7.76387	113.42210	41	Other places	Zahira Clothing & Textile	Jl. K.H. Abdurrahman Wahid No.64, Flamboyan, Sidomukti, Kec
+-7.76388	113.41578	3	School	SDN Sidomukti I Kraksaan	Jalan R A Kartini 22
+-7.76390	113.42142	33	Shop	Soponyono Cellular	Jl. Diponegoro No.1A
+-7.76394	113.42414	17	School	SMA Negeri 1 Kraksaan	Jl. Imam Bonjol No.13
+-7.76396	113.42840	71	Other places	Himalaya Studio Music	Jl. Kampung Melayu RT. 1 RW. 1
+-7.76397	113.41648	28	School	AHA Right Brain School	Jln.R.A Kartini No.23
+-7.76398	113.42191	3	Government office	Dinas Perpustakaan dan Kearsipan Kabupaten Probolinggo	Jl. Imam Bonjol
+-7.76399	113.40999	9	Shop	Naufal Hijab	Jl. Letjen S. Parman
+-7.76402	113.42145	2	Restaurant	Soponyono Swalayan	Supermarket Soponyono
+-7.76405	113.42056	27	Cafe	Warung Bibinia	Jl. Diponegoro
+-7.76407	113.41698	38	Bank	KSU Solusi Artha Mandiri	Jalan R A Kartini 15
+-7.76408	113.40871	49	Other places	Dwarna Kaos	Pandean
+-7.76410	113.40932	29	Other places	Toko Emas Gadjah Kraksaan	Semampir Indah 1 139
+-7.76415	113.41983	37	Shop	Toko Si'ar	Jl. Diponegoro No.14
+-7.76416	113.41714	19	Restaurant	Ngeteh Nusantara	Jalan R A Kartini 15
+-7.76418	113.41707	38	Restaurant	Warung Bu Rachman - Rujak Cingur Tahu Campur	Jalan Kartini
+-7.76426	113.45291	9	Indomaret	Indomart	Jalan Drm soetomo
+-7.76428	113.42513	51	Other places	Pc Ipnu Kraksaan	Jl. K.H. Abdurrahman Wahid No.100
+-7.76431	113.41782	9	Cafe	Be Yourdrink	Jln.R.A Kartini No.12
+-7.76431	113.41886	6	Shop	Thecom Pusat Kraksaan	Jln Diponegoro Klojen Ruko SAVANA
+-7.76432	113.40868	38	Restaurant	Bakso Solo dan Mie Ayam Ceker Pak Har	Jl. Letjen MT Haryono No.210
+-7.76432	113.41910	11	Minimarket	Gedank Cell Kraksaan	Jalan Imam Bonjol
+-7.76434	113.42208	40	Other places	Perpusda Kab Probolinggo	Probolinggo
+-7.76435	113.42208	4	School	BLK (Balai Latihan Kerja) Kraksaan	Jalan Imam Bonjol
+-7.76436	113.41822	64	Other places	Citra Photo Kraksaan	Jl. Diponegoro No.37
+-7.76437	113.44707	18	School	PonPes Darul Ilmi Sidomukti Kraksaan Probolinggo	Jl KH Abdurrahman Wahid 314 Sidomukti Kraksaan Probolinggo
+-7.76439	113.43056	3	Sport	Dragon Billiard'S	Jl. Wahidin Sudirohusodo
+-7.76442	113.41081	45	Restaurant	Kedai ngemil 95	Jl. Hasanudin No.79
+-7.76447	113.41853	8	Cafe	Ind Green Cafe	Jalan Diponegoro 37
+-7.76451	113.40874	44	Shop	Surya Zhafran	Stan Pasar Semampir, Jl. Letjen MT Haryono No.08
+-7.76455	113.41860	65	Other places	Klinik Dr. Hj. Yessi	Jl. Diponegoro No.31
+-7.76456	113.41252	2	Hospital	RSIA Siti Fatimah	Jl. Letjens Suprapto No.55
+-7.76457	113.41815	23	Minimarket	Sanggar Senam Soponyono Kraksaan	Jalan
+-7.76460	113.42119	7	School	Smkn 2 Kraksaan	JL. DIPONEGORO NO.5
+-7.76474	113.41675	43	Other places	Bulu Land	Bulu
+-7.76474	113.41675	49	Other places	Griya Samawa Kraksaan	kraksaan
+-7.76476	113.41550	15	Cafe	sudutnyopee_kraksaan	Probolinggo
+-7.76476	113.41550	28	Restaurant	warunge mb' nia depan SMKN 2 Kraksaan	jln diponegoro depan SMKN 2 Kraksaan
+-7.76476	113.41550	28	Shop	Griya Azna Probolinggo	Jln Diponegoro no 1 kraksaan probolinggo
+-7.76480	113.45114	31	Beauty and barber	Salon Putri Diana	Jl. Dr. Sutomo No.29
+-7.76482	113.40849	4	Minimarket	Toko Basmalah Sidogiri Semampir	Jl. Letjen MT Haryono No.315 208, Ps
+-7.76487	113.40862	21	Shop	Bintang Diesel	Probolinggo
+-7.76487	113.42758	36	Cafe	Angkringan Den Bagus	Jl. K.H. Abdurrahman Wahid No.59
+-7.76493	113.40849	4	Shop	Toko Nyonya Ipunk Rabbani	Jl. MT. Haryono No.4088
+-7.76498	113.42633	47	Other places	Kantor IPPNU Kota Kraksaan	Jl. K.H. Abdurrahman Wahid No.100
+-7.76499	113.41330	8	Mosque	Masjid Perumahan Bulu Indah	Jalan Diponegoro
+-7.76513	113.45158	23	Government office	Kantor Desa Kandangjati Wetan	Probolinggo Kabupaten
+-7.76518	113.41338	22	Mosque	Masjid At Taubah	Probolinggo
+-7.76539	113.41795	51	Other places	Puyuh Kraksaan	Probolinggo
+-7.76575	113.45145	36	Minimarket	Barata Shop	8f8d8489192b25c
+-7.76576	113.41632	9	Restaurant	Mawar Cake and Bakery	Perumahan Bumi Bulu Indah Block I No 8
+-7.76608	113.40820	35	Shop	SimpleOne Store	Jl. Letjen MT Haryono No.386
+-7.76608	113.43954	48	Other places	Majelis Alwaly	kelurahan kandangjati kulon kraksaan
+-7.76641	113.40724	39	Other places	Pesantren Ar-Rofi'iyyah Semampir Kraksaan Probolinggo	Semampir
+-7.76644	113.40881	26	Mosque	Masjid Jami' ANNUR	Probolinggo
+-7.76654	113.42819	53	Other places	Pondok Pesantren Darul Ilmi	Jalan Brigjen Katamso 314
+-7.76667	113.41700	17	Government office	Pemerintah Desa Palangbesi, Kec. Lumbang, Kab. Probolinggo, JAWA TIMUR	35.13.220.005
+-7.76667	113.41700	18	Government office	Desa Bago, Kec. Besuk,Kab.probolinggo	jawa timur
+-7.76667	113.41700	22	School	MTs. Sirojul Islam	Kraksaan
+-7.76667	113.41700	27	Shop	TOKO Millenia brand	JL IR H JUANDA. PATOKAN
+-7.76667	113.41700	39	Other places	KIC Komputer Kraksaan	Jalan Panglima Sudirman 41
+-7.76667	113.41700	49	Other places	Setda Pemkab Probolinggo	Jl. PANGSUD
+-7.76683	113.42837	42	Other places	Pondok Pesantren Tahfidhil Quran Riyadlus Sholihin	Dusun Krajan
+-7.76689	113.42841	25	Shop	Dubai Moslem Wear	Rangkang, Kraksaan
+-7.76703	113.46107	19	Government office	Balai Uji Kendaraan Bermotor	Probolinggo
+-7.76723	113.40799	40	Bank	Bank BRI UNIT Krejengan	Jl. MT. Haryono
+-7.76729	113.45415	13	Hotel	Alaskandang	
+-7.76736	113.46142	63	Other places	Gudang SRG Alassumur	Gudang SRG alassumur - Kraksaan
+-7.76748	113.42838	17	School	Pondok Pesantren Syekh Abd. Qodir Al Jailani	Probolinggo
+-7.76748	113.45974	48	Car and motorbike	Mutiara mahkota jaya	Jl. Raya Dr. Sutomo No.68
+-7.76782	113.40785	28	Government office	Kantor Desa Bulu	Probolinggo
+-7.76786	113.46124	35	Cafe	Vescoffee	Probolinggo
+-7.76805	113.46107	6	Government office	Kantor Desa	Dsn kantor, RT.001/RW.006
+-7.76827	113.42864	14	School	Madrasah Ibtidaiyah Syekh Abdul Qodir Aljailani	Ds. Jogosari 10
+-7.76842	113.44197	49	Other places	PP. Kanzus Sholawat	Gg. Srikandi No.RT/RW 01/04
+-7.76890	113.41071	40	Shop	Fanaticloth	Kantor, Selatan
+-7.76917	113.42906	51	Other places	Pondok Pesantren Darul Hadi	Jl. Dusun Krajan-1
+-7.76954	113.46497	7	Minimarket	Zelfin Cell	Jalan Dusun Wakaf, RT.4/RW.3
+-7.77104	113.40983	46	Shop	Toko Berkah	jl. bundaran HI
+-7.77114	113.40977	29	Car and motorbike	Mahesa Variasi Motor	jl letjen suprapto desa bulu kec kraksaan
+-7.77129	113.47398	8	Shop	Jaya Vision Probolinggo	Blok kavlingan utara pertigaan yang menuju Kraksaan
+-7.77148	113.43480	8	Government office	Pemerintah Desa Rangkang	Jalan Rangkang 1
+-7.77166	113.47175	7	Restaurant	Warung Pak Pani	Krajan, RT.002/RW.001
+-7.77170	113.40661	64	Other places	Dokter Hewan S Adi Pratowo	Jl. Moh. T. Haryono
+-7.77171	113.47229	7	Restaurant	Ayam Geppak	Jl. Raya Kraksaan-Besuk
+-7.77180	113.43728	1	School	Pondok Pesantren Hati Toroyan	Pondok Pesantren HATI Toroyan
+-7.77194	113.40942	53	Other places	Mawar Saron Kids Ministry	Probolinggo
+-7.77222	113.47433	35	Car and motorbike	Gaza Jaya Motor	Jl. Raya Besuk
+-7.77292	113.40903	46	Other places	Desa Bulu Kec. Kraksaan Kab. Probolinggo	Jalan Letjen Suprapto 17
+-7.77318	113.47451	6	Shop	i Ponsel Besuk	Jl. Raya Besuk No.02
+-7.77324	113.47453	9	Shop	Rakyat Ponsel	Jl. Raya Besuk No.12
+-7.77325	113.47464	53	Other places	Real Creative Company	jalan raya besuk agung, Utara puskesmas besuk. 67283
+-7.77356	113.48070	45	Other places	Kantor Desa Randu Jalak	Probolinggo
+-7.77389	113.47477	49	Other places	Puskesmas Besuk	Jl. Raya Besuk No.12
+-7.77390	113.43846	7	School	SD Negeri Rangkang	Jl. Rangkang Timur Desa No.1
+-7.77391	113.47458	0	Restaurant	Bakso Pandawa Besuk	Jl. Raya Besuk No.12
+-7.77451	113.41058	39	Shop	Dian Optik	Jl. Letjen suprapto Jl. Letjen suprapro No.112, RT.01/RW.02
+-7.77458	113.40630	44	Other places	Jembatan Desa Sentong	Jalan Raya Krejengan
+-7.77459	113.44079	44	Other places	Desa Rangkang	kraksaan
+-7.77580	113.42772	43	Cafe	Warung Bali	Jl. Desa Widoro RT. 01 / RW. 01 Sukun
+-7.77627	113.43522	14	School	Pp DWK 3	Gebangan
+-7.77667	113.43443	40	Other places	Kali Sumberkawung	
+-7.77740	113.45625	46	Other places	Nusantara Network Official	Krajan, Krampilan, Kec. Besuk
+-7.77742	113.40703	8	School	MTs Al-Muttahidah	JL. KH. ROFII ABD. KARIM
+-7.77757	113.45818	11	Government office	Kantor Desa Krampilan	Krampilan Kec. Besuk
+-7.77760	113.47581	25	School	Ra Raudlatussalam Besuk	Mis Raudlatussalam, Jl. Raya Besuk No.242
+-7.77792	113.47553	7	Restaurant	Pasar Besuk	Jalan Raya
+-7.77856	113.40893	16	Mosque	Masjid Jami' Al-Ma'shumi	Probolinggo
+-7.77856	113.47577	8	Bank	Mandiri Mitra Usaha Besuk	Jalan Raya
+-7.77864	113.40791	22	Hotel	Desa Sentong	Unnamed Road
+-7.77888	113.40523	43	Other places	PP. Syekh Abdul Qodir Al-Jailani	Probolinggo
+-7.77905	113.47575	6	Mosque	Masjid Besar Raudlatul Jannah	Jalan Raya Besuk
+-7.77935	113.40862	21	School	SMP Islam Irtiqoiyah	Jln. Bani Qomarizzaman, RT.03/RW.01
+-7.78055	113.47626	40	Restaurant	Warung soto koya ayam kampung bu fir	Depak kantor camat Besuk
+-7.78061	113.47645	21	Government office	Kantor Kecamatan Besuk	Probolinggo
+-7.78116	113.47662	27	Other places	Polsek Besuk	Jl. Raya Besuk 40
+-7.78123	113.42643	14	Government office	Ponpes Az Zahir Widoro Krejengan Probolinggo	Krejengan
+-7.78131	113.47675	8	Bank	Bank BRI UNIT Besuk	Jl. Raya Besuk No.142
+-7.78272	113.42911	38	Other places	Ahbaabul Musthofa	Kraksaan
+-7.78293	113.49377	63	Other places	Madrasah Diniyah Nurus Salam	Unnamed Road
+-7.78355	113.43477	48	Other places	PP Nurul Istifadah	Dusun Krajan 1 Desa Gebangan
+-7.78513	113.40675	25	School	Al-Mukhlas EEC	Dusun Krajan 003/002 Bulu Kraksaan
+-7.78519	113.47700	7	School	SMP Negeri 1 Besuk	Jalan Raya
+-7.78533	113.47889	19	Government office	KUA Kec. Besuk	Jalan Raya Besuk
+-7.78568	113.43790	7	School	MTsS Nurud Da'wah	JL. Penanggan, No. 97-A, Sokaan
+-7.78693	113.42689	49	Other places	Tanaszaha Ranting Krejengan	Jl. Raya Krejengan
+-7.78756	113.48093	53	Beauty and barber	Shofia Salon	Probolinggo
+-7.78775	113.49348	55	Other places	Sewa mobil,elf,bus,probolinggo	Probolinggo
+-7.78791	113.48109	21	Mosque	Masjid Istikmal	Unnamed Road
+-7.78917	113.43777	43	Other places	Kali Pakem (vattendrag i Indonesien, lat -7,79, long 113,44)	
+-7.78953	113.48308	2	School	MTs. Syafiiyah Besuk	Jl. Raya Besuk No.247
+-7.78966	113.48289	4	School	Mas Bahrul Ulum	Jalan Raya Besuk 247
+-7.79070	113.42666	40	Other places	Stockist nasa probolinggo n.2202	STOCKIST NASA PROBOLINGGO N.2202
+-7.79146	113.42661	28	Government office	Kantor Desa Dawuhan	Krejengan
+-7.79159	113.41668	28	Shop	Mesin giling tebu	Jalan Dusun Krajan 1
+-7.79172	113.42779	29	School	MTs Al Husna	JL. KH. Mokhazin
+-7.79270	113.40603	36	Other places	Pondok Pesantren Rofi'atul Islam	Jl. Bani Qomarizzaman
+-7.79270	113.40603	48	Other places	Batik Tulis Dewirengganis	krejengan
+-7.79271	113.40603	3	Hospital	Puskesmas Krejengan	Jl. Raya Krejengan No.82 Krejengan
+-7.79341	113.40614	33	Other places	Polsek Krejengan	Jalan Raya Krejengan
+-7.79342	113.49743	57	Other places	SD Negeri Sindetanyar	Probolinggo
+-7.79368	113.40685	55	Other places	MA Zainul Hasan 3	Jalan Pahlawan 4
+-7.79375	113.40675	67	Other places	ddwms__	Jalan Desa Widoro 4
+-7.79396	113.40849	27	Other places	Perpustakaan Desa Krejengan	Dandan, Krejengan, Probolinggo, Jawa Timur
+-7.79411	113.40572	7	Mosque	Masjid Jami Mambau Khairat Krejengan	Jalan Raya Krejengan
+-7.79467	113.40907	23	Church	PP Robithatul Islam	Jln. Pahlawan no 212 Rt/Rw 03/02 Motten
+-7.79514	113.42808	24	Government office	Kantor Desa Kedung Caluk	Krejengan
+-7.79519	113.40592	25	Shop	Kantor Desa Krejengan	Raya Krejengan
+-7.79623	113.45580	28	Government office	Kantor Desa Matekan	Besuk-kidul
+-7.79779	113.40763	10	Hotel	Rumah Dinas Dokter Krejengan	Raya Krejengan 81
+-7.79792	113.40769	4	Hospital	Puskesmas Krejengan	Jl. Raya Krejengan No.82 Krejengan
+-7.79863	113.40046	29	School	MA Zainul Hasan 3 Krejengan	Probolinggo
+-7.79931	113.49717	57	Other places	Tamyra Wedding Gallery	Dsn. Nangger Desa, RT./RW/RW.014/005
+-7.79958	113.40544	61	Other places	MTs Sunan Ampel	Krajan, Krajan Desa
+-7.79966	113.40594	30	Other places	Pondok Pesantren Subulul Maarif	Kamal Kuning, Krajengan

@@ -1,0 +1,988 @@
+-2.62428	111.65559	71	Car and motorbike	TMS Daihatsu Pbun Choirul	Kampung Baru
+-2.62940	111.60644	43	Hotel	Mawar Losmen	JL Belimbing Manis, Raja, Arut Selatan
+-2.64067	111.66354	9	School	Entrepreneur Ponpes Dar Al-Raudhah	Jl. Pangkalan Bungur Sei Tatas Kel. Baru
+-2.65446	111.64526	6	Restaurant	Warung Apung Kita Jua	Jalan Teringin
+-2.65472	111.67326	55	Other places	SMPN 6 arsel	Pangkalan Bun
+-2.65485	111.65755	31	Cafe	RayaSurf	Kotawaringin Barat
+-2.65540	111.69890	40	Shop	BsmBan Pangkalanbun	Baru South Arut
+-2.65543	111.69894	66	Car and motorbike	caroline tms daihatsu pangkalanbun	jl.ah yani km 02 pangkalanbun / depan brits hotel pangkalanb
+-2.65701	111.67405	35	Beauty and barber	EN Salon	Jl. Kopong
+-2.65919	111.65024	28	Restaurant	Royal Juice Pangkalan Bun	Jalan G.M Arsyad
+-2.66024	111.65163	45	Other places	Tudung Saji Roundabout	Jl. H.Delima
+-2.66050	111.63209	8	Government office	Kantor Bupati Kotawaringin Barat	Jalan Sutan Syahrir Madurejo Kec. Arut Sel
+-2.66055	111.69532	16	Government office	Balai Uji Dishub Pangkalanbun	Pangkalan Lima Pangkalanbun
+-2.66219	111.65303	17	Car and motorbike	Borneo Isuzu Pangkalan Bun	Jl. A. Yani KM 2,3 (Simpang L
+-2.66220	111.65314	43	Other places	Po.agung Mulia Pangkalanbun	Pangkalan Bun
+-2.66224	111.65275	69	Other places	Toyota Pangkalan Bun	Jalan Ahmad Yani 22
+-2.66239	111.65353	4	Restaurant	Warung Makan Acil Haji	Kotawaringin Barat
+-2.66240	111.64957	45	Shop	Costco	Kotawaringin Barat
+-2.66242	111.64958	5	Cafe	Hukum Kopi	Jl. GM. Arsad
+-2.66248	111.64878	10	Sport	Reff Lure	Gg. Seluang Maram
+-2.66248	111.64964	54	Other places	Gedung Serbaguna Balai Bahaum	Jalan G. M. Arsyad
+-2.66250	111.67339	55	Other places	SMPN 6 arsel	Pangkalan Bun
+-2.66267	111.65215	46	Car and motorbike	Tayu Motor	Jl. Ahmad Yani pertokoan venus No.31 & 32
+-2.66311	111.65177	41	Car and motorbike	Ira Toyota Auto2000 Pangkalan Bun	Jl. Ahmad Yani No.Km.2
+-2.66315	111.65157	55	Other places	Toko Dunia Tani Pangkalan Bun	Jl. Ahmad Yani No.KM. 2
+-2.66323	111.65226	18	Shop	Sepeda Kita Pangkalan Bun	Jalan A Yani 20
+-2.66323	111.65226	26	Cafe	Cafe Anggur 27 Pangkalan Bun	Jalan A Yani 20
+-2.66323	111.65226	51	Other places	LAZ Sidogiri Kalimantan Tengah	Jalan A Yani 20
+-2.66341	111.65186	39	Other places	Po. Logos Pangkalan Bun	Jalan Ahmad Yani
+-2.66342	111.65202	48	Other places	Tamara Com Net & Service	Jalan Ahmad Yani 25
+-2.66347	111.65202	23	Travel	P.O Bus Logos	Jl. Ahmad Yani No.Km.1, RW.5
+-2.66354	111.65207	1	School	Pondok Pesantren Ar-Raudhah	Jalan Ahmad Yani 3
+-2.66354	111.65207	52	Car and motorbike	Dealer isuzu p.bun	Jalan Ahmad Yani 3
+-2.66354	111.65207	52	Car and motorbike	Rara Anzon Toyota	Jalan Ahmad Yani 3
+-2.66376	111.64812	27	Shop	AL Hawwa Baby and Kids	Jl. GM. Arsad No.RT.18
+-2.66388	111.65117	42	Restaurant	Kedai QTA Berkah	Kotawaringin Barat
+-2.66389	111.65501	37	Car and motorbike	New Rangga Motor	Jl. Ahmad Yani No.km 3 5
+-2.66466	111.67266	34	Travel	Mardika Travel	Jalan Ahmad Yani 22
+-2.66475	111.65073	29	Car and motorbike	Central Ban	Jl. Ahmad Yani
+-2.66484	111.68920	53	Other places	Bundaran Pangkalan Lima	Jl. Simpang Runtu
+-2.66484	111.69273	61	Other places	Shoyoesh Clothing and Printing	Jl. Ahmad Yani No.Km.8, RT.32/RW.10
+-2.66496	111.67493	2	Shop	Optik B Riski Pangkalanbun	Jl. Ahmad Yani, Baru, Kec. Arut Sel
+-2.66496	111.67493	39	Car and motorbike	Daihatsu pangklan bun	Jalan A.Yani No Km 02
+-2.66496	111.67493	41	Car and motorbike	Auto2000 Toyota Pangkalan BUN	Auto2000 Toyota Pangkakan Bun Jl. A.yani kel.baru Di Depan B
+-2.66496	111.67493	72	Car and motorbike	Armada Bisnis Isuzu	Jalan ahmad yani kel. Baru Arut Selatan
+-2.66498	111.64695	14	Restaurant	Pasar Tembaga Indah	Kelurahan Baru, Arsel
+-2.66498	111.65662	25	Restaurant	Saung Indah Resto	Kotawaringin Barat
+-2.66501	111.65629	15	Car and motorbike	Setitik Embun	Indonesia
+-2.66507	111.65627	53	Car and motorbike	Septhi Wira Toyota PangkalanBun	JL.A Yani Km kelurahan baru pangkalanBun
+-2.66516	111.67352	7	Cafe	abinza coffe	Jl. Ahmad Yani No.km 5, RW.5
+-2.66518	111.64799	7	Restaurant	SZA Food	Jl. GM. Arsad, RT.16/RW.06
+-2.66518	111.65020	36	Shop	Raja Murah Kalimantan II	Kotawaringin Barat
+-2.66518	111.65658	48	Other places	PT Daya Kobelco Cmi Pangkalan Bun	Jalan A Yani 20
+-2.66529	111.67283	39	Restaurant	Toko Perabotan Si Abang Pelingkau	Jl. Ahmad Yani
+-2.66532	111.64802	36	Health	Klinik Bidan Shofie	Kotawaringin Barat
+-2.66532	111.65611	12	Car and motorbike	PT.Anzon Auto Plaza	Baru South Arut
+-2.66536	111.64966	52	Car and motorbike	Fitri toyota pangkalanbun	Jalan Ahmad Yani 18a
+-2.66543	111.67979	29	School	SMK Pesantren Darul Ulum Panglima Kobar	Pangkalan Bun
+-2.66552	111.64999	26	Other places	Pratu Borneo Motor	ahmad yani KM2
+-2.66554	111.64982	29	Other places	Neza print	Jl. Ahmad Yani No.Km 2, RT.22
+-2.66555	111.64673	28	Shop	Hidroponik syifa fram tatas	Jalan G M Arsyad 21
+-2.66559	111.65662	12	Car and motorbike	Dealer Mobil Honda Trio Pangkalan Bun	Jl. Jenderal Ahmad Yani No.Km. 3,5
+-2.66560	111.64980	25	Car and motorbike	Informasi Toyota Kalimantan	Jl. A. Yani km. 2
+-2.66573	111.64655	1	Cafe	Pojok Durian	Jl. GM. Arsad
+-2.66575	111.67867	1	School	Pondok Pesantren Ar-Raudhah	Jalan Ahmad Yani 3
+-2.66582	111.65741	31	Car and motorbike	Iiskitty Daihatsu TMS Pangkalan Bun	Jalan Ahmad Yani 8
+-2.66582	111.65741	33	Car and motorbike	Wulan Daihatsu P.BUN	jl.ahmad yani km.02 kel.baru kec.arut selatan
+-2.66582	111.65741	62	Car and motorbike	Lutfi Daihatsu Pbun	Jalan Ahmad Yani 1
+-2.66582	111.65741	70	Car and motorbike	Winna Tms Daihatsu Pbun	Jalan Ahmad Yani 1
+-2.66582	111.65741	71	Car and motorbike	Desti Daihatsu	Jalan A Yani 20
+-2.66586	111.68912	63	Other places	Yosindra Canary	Kalimantan
+-2.66611	111.64631	8	Restaurant	Igomart	Jl. GM. Arsad
+-2.66614	111.64642	37	Cafe	Chicken Chili	Jalan G M Arsyad 21
+-2.66617	111.64547	9	Restaurant	Gusti Tobacco	Jl. GM. Arsad
+-2.66638	111.64863	15	Car and motorbike	Daihatsu Pangkalanbun	Jl. A. Yani Km 2
+-2.66653	111.64843	31	Other places	Daihatsu pangkalanbun	Kotawaringin Barat
+-2.66660	111.66959	19	Car and motorbike	Wuling Pangkalan Bun marsha	Jalan Ahmad Yani 3
+-2.66660	111.66959	28	Car and motorbike	Karel Honda Trio Raya	Jalan Ahmad Yani 3
+-2.66660	111.66959	34	Car and motorbike	Afour Auto Detailing Pangkalan Bun	Jalan Ahmad Yani 3
+-2.66660	111.66959	39	Car and motorbike	Wira Toyota Pangkalan bun	Jalan Ahmad Yani 3
+-2.66660	111.66959	40	Car and motorbike	INFO Toyota Pangkalan BUN	Jalan Ahmad Yani 3
+-2.66660	111.66959	40	Car and motorbike	Rety Honda Trio Mobil Pangkalan Bun	Jalan Ahmad Yani 3
+-2.66660	111.66959	45	Car and motorbike	Ratih Ratih	Jalan A Yani 20
+-2.66660	111.66959	52	Car and motorbike	Ari Daihatsu Pangkalan Bun	jl a.yani no 3,kotawaringin barat,pangkalan bun,kalimntan te
+-2.66660	111.66959	52	Car and motorbike	Victory 88 Auto	Jl. A. Yani km 3,5
+-2.66660	111.66959	53	Car and motorbike	Dealer isuzu p.bun	Jalan Ahmad Yani 3
+-2.66660	111.66959	53	Car and motorbike	Pangkalan Bun Promo Mobil Honda	Jln. A. Yani Km. 3,5 , Pelingkau, Pangkalan Bun, Indonesia
+-2.66660	111.66959	53	Car and motorbike	Rara Anzon Toyota	Jalan Ahmad Yani 3
+-2.66665	111.64838	13	Car and motorbike	Emen Tri Mandiri Sejati Daihatsu Pangkalanbun	pangkalanbun KelBaru Arut Sel. Baru Kec. Arut Sel
+-2.66666	111.64838	17	Restaurant	Rumah Makan Bambu Kuning	Jl. Ahmad Yani
+-2.66679	111.64866	3	Car and motorbike	Emen Tri Mandiri Sejati Daihatsu Pangkalanbun	pangkalanbun KelBaru Arut Sel. Baru Kec. Arut Sel
+-2.66686	111.64549	23	Shop	Syabil Shop Pernak Pernik PBun	Jl. Temenggung
+-2.66686	111.64549	68	Car and motorbike	Dewi Wuling Pangkalan Bun	Jl. GM Arsad
+-2.66688	111.66219	44	Travel	CV Nurcomp Travel	Jl. Ahmad Yani Gg. Mihau No.81, RT.21/RW.Natai Palingkau
+-2.66700	111.65339	50	Other places	Gereja Pantekosta Isa Almasih	Kotawaringin Barat
+-2.66707	111.65781	12	Car and motorbike	Trio Motor Pangkalan Bun	Jalan Ahmad Wongso 1
+-2.66708	111.64803	14	Restaurant	Warung Kuning	Jalan Jenderal Ahmad Yani
+-2.66732	111.65983	1	Car and motorbike	Srikandi Diamond Indah Motors	Jl. Ahmad Yani No.22
+-2.66733	111.66060	52	Car and motorbike	Victory 88 Auto	Jalan A Yani 20
+-2.66733	111.66060	57	Car and motorbike	Unsu Honda KalTeng	Jalan A Yani 20
+-2.66733	111.66060	61	Other places	Deler Daihatsu	Jalan A Yani 20
+-2.66733	111.66060	68	Car and motorbike	Gina daihatsu pangkalanbun	Jalan A Yani 20
+-2.66735	111.64776	35	Car and motorbike	Honda Trio Raya	JL A.Yani, KM. 3
+-2.66742	111.65943	40	Restaurant	Rumah Makan Uning	Kotawaringin Barat
+-2.66742	111.66027	71	Car and motorbike	Mitra Mitsubishi Pangkalan Bun	Jln Kawitan 2
+-2.66750	111.65638	29	Sport	Padepokan Persinas Asad Kelompok Baru	Jl. Natai Arahan Gg. Dermawan
+-2.66765	111.66021	7	Car and motorbike	Kawasaki Pangkalanbun	Jalan Ahmad Yani 16
+-2.66771	111.64462	20	Mosque	Al-Jihad Mosque	Jl. GM. Arsad No.Rt.16
+-2.66779	111.68742	33	Restaurant	Mie Ayam Solotigo	Jl. Ahmad Yani
+-2.66782	111.66028	51	Mosque	Masjid Khairullah Mukti	Jalan Ahmad Yani km.11
+-2.66782	111.66028	66	Other places	Clothing & Printing	Jalan Ahmad Yani 8
+-2.66782	111.66029	71	Car and motorbike	Aris Tms Daihatsu Pangkalan Bun	Jalan Ahmad Yani 20
+-2.66785	111.64342	22	Shop	Budiman Cell	Kotawaringin Barat
+-2.66785	111.66028	39	Travel	Aptrevel	Jalan Ahmad Yani KM/18
+-2.66798	111.64899	28	Church	Gereja kalimantan evangelis Pangkalan Bun	Pangkalan Bun
+-2.66814	111.63480	32	Church	GPdI Raja Seberang	Kotawaringin Barat
+-2.66815	111.64920	2	Hotel	Brits Hotel Pangkalan Bun	Jalan. Ahmad Yani km 2 Kel. Baru Kec. Arut Selatan
+-2.66820	111.64919	6	Mosque	Masjid Baitur Rahim, Pangkalan Bun	Jl. A. Yani, Gg. Kadadiut
+-2.66821	111.64710	18	School	SD Negeri 3 BARU	Pangkalan Bun
+-2.66833	111.64682	19	Restaurant	Rumah Makan Apin	Jalan A. Yani
+-2.66836	111.64207	33	Restaurant	RM. Dua Putra	Jalan Sukma Arianingrat
+-2.66838	111.64400	32	Shop	Rina Innut	Jl. GM. Arsad
+-2.66839	111.64208	48	Other places	kabe_project	Jl Sukma Arianingrat Kel. Baru deretan masjid Nurul Qolbi
+-2.66849	111.64222	7	Shop	Mahrani Salon	Jl. Sukma Aryaningrat
+-2.66849	111.64887	14	Hotel	Swiss Bell Internasional Hotel Pangkalan Bun	Jalan Ahmad Yani 87
+-2.66852	111.68288	70	Car and motorbike	Aniy Toyota Pangkalanbun	Jl.A.yani km 2.5 kel.baru kec.arut selatan
+-2.66852	111.68288	71	Car and motorbike	Putri wira toyota	Jl.A.yani km 2.5 Kel.baru Kec.Arut selatan
+-2.66868	111.64140	3	Car and motorbike	isuzupangkalanbun	Jalan ahmad yani Simpang L
+-2.66871	111.64016	45	Other places	Rental mobil kp.baru	Jl. Sukma Aryaningrat No.Kelurahan, Baru, Arut Sel
+-2.66872	111.66197	27	Other places	PHC Natai Palingkau	Jl. Ahmad Yani No.Km. 4, RW.5
+-2.66880	111.64158	47	Restaurant	Warung Makan KELUARGA	Kotawaringin Barat
+-2.66884	111.64639	8	School	LKP Aria	Jl. Ahmad Yani No.KM 1, RW.5
+-2.66885	111.64132	6	Shop	Fa Daster	Jl. Sukma Aryaningrat
+-2.66888	111.64474	50	Beauty and barber	Potong Rambut Talaen	Jl. HM IDRIS No.01
+-2.66889	111.63966	67	Other places	wifi pangkalanbun	jl. berunai
+-2.66897	111.66163	19	School	Samping Mesjid Al Fajar Pangkalan Bun	Kotawaringin Barat
+-2.66914	111.66203	16	Mosque	Masjid al-Fajar	Pangkalan Bun
+-2.66915	111.64375	31	Hotel	Mess HD Pangkalan Bun	Jl. Padat Karya No.RT 15
+-2.66917	111.64079	29	Restaurant	Rocket Chicken	Kotawaringin Barat
+-2.66920	111.64843	27	Other places	Lembaga Pendidikan Islam Al-Hasyimiyyah	Jl. Ahmad Yani
+-2.66923	111.64060	7	Restaurant	Warung Makan Pak Rahul	Jl. Sukma Aryaningrat
+-2.66926	111.64164	68	Other places	Kusuma Hati. CV	Jalan Sukma Aria Ningrat, PANGKALANBUN, KALIMANTAN TENGAH
+-2.66926	111.64462	8	Hotel	Hotel Patta Rajasa	Jl. Matnor
+-2.66927	111.64056	43	Shop	Toko Arief	Jl. Sukma Arianingrat 05/02
+-2.66928	111.64062	8	Restaurant	Warung Makan Martapura	Jl. Sukma Aryaningrat
+-2.66928	111.66253	26	Other places	MAN Pangkalan Bun	Jl. Ahmad Yani No.Km 4, RW.5
+-2.66934	111.64032	42	Other places	Ponti Suri Diesel	jln.sukma Aria Ningrat no. 001
+-2.66939	111.63720	44	Restaurant	Chew Chicken	Jl. Berunai
+-2.66943	111.67809	57	Other places	Perum.Citra Puri Indah	West Kotawaringin Regency
+-2.66946	111.63975	10	Shop	Toko Aneka Hasil Bumi	Jl. Sukma Aryaningrat No.29, RT.06/RW.02
+-2.66949	111.68999	42	Other places	Griya Bumi Permai	Pangkalan Bun
+-2.66954	111.64597	22	Pharmacy	Apotek NH Farma	Jalan Ahmad Yani 25
+-2.66962	111.63989	21	Shop	Jaka Disc	JL. Sukma Arianingrat
+-2.66969	111.63945	39	Shop	Brotherhood Distro	Jalan Sukma Arianingrat Baru Kec. Arut Sel
+-2.66969	111.64579	26	Other places	Klinik Utama Hastarini	Kotawaringin Barat
+-2.66971	111.64581	9	Hospital	Klinik Mata Pangkalan Bun	Baru South Arut
+-2.66973	111.64575	23	Restaurant	Warung Nasi Goreng Babat	Jl. Ahmad Yani No.2
+-2.66975	111.64565	63	Other places	Praktek Umum Dr. M. Erman Subarkah	Kotawaringin Barat
+-2.66976	111.63943	32	Cafe	Janji Jiwa and Jiwa Toast	Jl. Sukma Aryaningrat No.19
+-2.66987	111.63719	24	Shop	Toko emas CAHAYA	pasar baru indra sari, Jl. H. Udan Said Blk. D No.01
+-2.66987	111.66588	10	Car and motorbike	Anzon Toyota PangkalanBun	Jl. Ahmad Yani, Baru, Arut Sel., Kabupaten Kotawaringin Bara
+-2.66987	111.66588	11	Sport	TAMAN AGRO wisata keluarga	JL. AHMAD YANI DS. KUMPAI BATU ATAS
+-2.66987	111.66588	24	Cafe	Geladak Cafe & Resto	Jl. Ahmad Yani km 1. Kec Arut Selatan. Kotawaringin Barat
+-2.66987	111.66588	30	Travel	PO. LOGOS	Jalan Ahmad Yani 3
+-2.66987	111.66588	35	Other places	KAJA Production	Jl. Ahmad Yani KM. 9 (Setelah Bundaran Pangkalan Lima), Kel
+-2.66989	111.64532	17	Shop	Jaya Electronic	Jl. Ahmad Yani
+-2.66992	111.64564	18	Shop	Sepeda Kita Pangkalan Bun	Jalan A Yani 20
+-2.66992	111.64564	25	Cafe	Cafe Anggur 27 Pangkalan Bun	Jalan A Yani 20
+-2.66992	111.64564	46	Other places	LAZ Sidogiri Kalimantan Tengah	Jalan A Yani 20
+-2.67001	111.63891	6	Shop	GPS Cellular	Jl. Sukma Aryaningrat No.6
+-2.67001	111.64517	42	Shop	Mastercomp	Kotawaringin Barat
+-2.67004	111.63964	28	School	SD Negeri 1 Baru	Jl. Sukma Aryaningrat
+-2.67006	111.63625	5	Restaurant	Pasar Indra Sari	8f8cb4da5c14aa6
+-2.67014	111.64500	2	Shop	NET COM	Kotawaringin Barat
+-2.67020	111.63873	31	Pharmacy	Toko Obat Sukma	Jl. Sukma Aryaningrat
+-2.67021	111.63833	1	Hotel	Hotel Mutiara	Jalan Sukma Arianingrat
+-2.67023	111.63937	8	Hotel	Hotel Novada	Jl. Sukma Aryaningrat No.6
+-2.67027	111.63876	3	Hotel	Zam Zam Hotel	Jalan Kampung Baru
+-2.67028	111.63856	5	Bank	Bank BRI UNIT Raja	Jl. Sukma Arianingrat No.RT.4
+-2.67029	111.64487	3	Car and motorbike	Trio Motor	Jl. Jenderal Ahmad Yani Km. 2,5 No. 44, RT.17/RW.06
+-2.67029	111.65125	16	Sport	Sanggar Senam Nani	Jalan Salak I 11
+-2.67034	111.64649	17	Beach	Pantai Tanjung Penghujan, Teluk Bogam	Pangkalan Bun
+-2.67035	111.63822	4	Car and motorbike	Toko Misbar Helm Pangkalanbun - Seberang Kantor Kelurahan Baru	Jln. Paku Negara - Pangkalan Bun (Seberang Jalan Kantor Kelu
+-2.67042	111.63829	5	Bank	Bank Syariah Indonesia	Jl. Sukma Arianingrat No.14
+-2.67042	111.63850	37	Shop	Pusat Supplier Grosir Tas Kalimantan	KLINIK PONSEL JLN, SUKMA ARYA NINGRAT, NO 06, SAMPING SDN 1
+-2.67051	111.64965	40	Other places	Man Kotawaringin Barat	Pangkalan Bun
+-2.67056	111.63554	35	Other places	Pondok Pesantren Waladul Amin	Jl Pangeran Antasari
+-2.67060	111.63845	21	School	TK. Berunai	Kotawaringin Barat
+-2.67064	111.64492	42	Restaurant	Pondok Lesehan Nasi Uduk Pandawa	Kotawaringin Barat
+-2.67069	111.63776	34	Shop	Galaxy cell	Jl. Sukma Aryaningrat
+-2.67069	111.63820	21	Bank	Bank Mega	Jl. Sukma Aria Ningrat
+-2.67075	111.64101	15	Hospital	Klinik Bersalin Harapan Bunda	Baru South Arut
+-2.67076	111.64021	7	Mosque	Musholla Al Amin	Jl. GM. Arsad
+-2.67078	111.63767	7	Shop	Pasar baru PANGKALAN BUN	Pangkalan Bun
+-2.67078	111.63792	11	Shop	Toko Dapur Kita Pangkalan Bun	Jl. Sukma Aryaningrat
+-2.67079	111.65089	42	Other places	Sungai Tembaga Kampung Baru Pangkalanbun	Kotawaringin Barat
+-2.67093	111.63930	34	Other places	Royal cb	Jalan G M Arsyad 48
+-2.67093	111.64447	12	Bank	Bank Mandiri Pangkalan Bun	Jalan Ahmad Yani 68
+-2.67105	111.63729	9	School	YPI Al-Hamidi	Dsn. Manju Timur, Ds. Paopale Laok, Kec. Ketapang
+-2.67108	111.63722	8	Restaurant	Warung Soto Ayam Kampung	pasar indra sari
+-2.67116	111.64361	43	Car and motorbike	Risky MR	Jalan Ahmad Yani 3
+-2.67116	111.64361	6	Government office	Kecamatan Pangkalan Lada	Jalan Jenderal Ahmad Yani KM/40
+-2.67118	111.65618	13	Shop	PT Kalimantan Pratama Mandiri	Jl. Natai Arahan
+-2.67119	111.64399	11	Restaurant	Depot Bakso Rudal	Jl. Ahmad Yani
+-2.67120	111.63792	24	Restaurant	Rumah Makan Bu Haji Banjar	Kotawaringin Barat
+-2.67126	111.63693	3	Mosque	Sirajul Muhtadin Mosque	Jl. Pangeran Antasari
+-2.67128	111.63684	33	Other places	Bali Indah Pangkalan Bun	Kotawaringin Barat
+-2.67131	111.64394	13	Restaurant	Mr. Dhie Steak	Jl. Ahmad Yani
+-2.67137	111.63705	13	Restaurant	Roti Raja	Jl. Pangeran Antasari
+-2.67141	111.63700	8	Shop	Toko Dani	Jl. Pangeran Antasari
+-2.67145	111.64413	62	Other places	Al Steam Cuci Motor	Jl. Ahmad Yani No.54
+-2.67146	111.63691	14	Restaurant	kerupuk & amplang	Jalan Pangeran Antasari 3
+-2.67146	111.63691	50	Other places	Sno Baby Spa	Jalan Pangeran Antasari 8
+-2.67148	111.64407	14	Shop	Optik Universal Sampit	Jalan A Yani 51
+-2.67150	111.63685	37	Other places	Sungai arut pangkalanbun	jl pangeran Antasari
+-2.67151	111.63705	62	Travel	Pelabuhan Indonesia III PT Persero	Jalan Pangeran Antasari, Gg Kelapasawit, Raja Arut Selatan
+-2.67151	111.63706	23	Mosque	Masjid Baitus Syakur	Jalan P Antasari
+-2.67154	111.63686	33	Restaurant	Angkringan Budhe	P. Antasari (depan Bali Indah Photo)
+-2.67154	111.64379	35	Restaurant	Rumah Makan Gadih Minang	Jl. Ahmad Yani No.km 2
+-2.67156	111.63840	15	Bank	BNI Udan Said	Jl. H. Udan Said
+-2.67158	111.63680	9	Restaurant	Bebek Goreng Petruk	Jl. Pangeran Antasari No.1
+-2.67159	111.63824	13	Hotel	Hotel Citra Agung	Jl. H. Udan Said
+-2.67163	111.63803	17	Restaurant	Wr Solo Baru	Pangkalan Bun
+-2.67166	111.63808	21	Restaurant	RM. Solo Baru	Jl. H. Udan Said No.14
+-2.67170	111.63690	44	Beauty and barber	Ashiya Cosmetik & Aksesories pakaian	Jl.pangeran antasari
+-2.67171	111.63825	7	Hotel	Housekeeping Mercure Pangkalanbun	Jl. H. Udan Said
+-2.67174	111.65533	34	Car and motorbike	Dealer Suzuki	Jalan Jenderal Ahmad Yani 14
+-2.67175	111.64361	37	Restaurant	Tk. Himpundoa	Jl. GM. Arsad
+-2.67181	111.62237	48	Pharmacy	Adwaay Apotik	Jalan Sutan Syahrir Pangkalanbun
+-2.67184	111.64778	23	Restaurant	Kemang Pangkalan Bun	Jl. Matnoor, gang Ketutu, sebermg Fortune Cell
+-2.67185	111.64384	20	Bank	PT BPR Pelangi	Jl. Ahmad Yani No.46A
+-2.67190	111.63409	38	Other places	Pangkalan Bun, Arut Selatan, Kotawaringin Barat	Pangkalan Bun
+-2.67191	111.63390	17	Attraction	Astana Alnursari, Kotawaringin Lama	Pangkalan Bun
+-2.67194	111.63631	25	Hospital	optik nasional	Jalan Pangeran Antasari
+-2.67203	111.64330	12	Church	GPdI Eben-Haezer	Hp. 081349036869, Jl. Ahmad Yani No.26
+-2.67204	111.64314	57	Other places	PT. Sawit Mandiri Lestari	Kotawaringin Barat
+-2.67216	111.64771	6	Shop	Kalila Shop	Jl. Matnor
+-2.67217	111.63576	19	Hotel	Mahkota Hotel	Jl. Pangeran Antasari
+-2.67221	111.63835	3	Shop	Duta Mode Pangkalanbun	Jalan H Jalan H. Udan Said Baru South Arut
+-2.67222	111.63829	57	Car and motorbike	Indra Motor Jaya	Jl. H. Udan Said No.4
+-2.67223	111.63831	26	Cafe	Warkop Mba Yayu	Jl. H. Udan Said No.4
+-2.67227	111.64287	22	Pharmacy	Apotek NH Farma	Jalan Ahmad Yani 25
+-2.67227	111.64287	40	Other places	Taxi Miyadi	Jalan Ahmad Yani 25
+-2.67227	111.64287	55	Other places	Syailendra	Jalan Ahmad Yani 25
+-2.67228	111.64308	15	Car and motorbike	Suzuki Mitra Putra Profitamas	Jl. A. Yani KM. 1,5 No. 25
+-2.67229	111.63599	13	Pharmacy	Apotek Nova Farma	Jl. Pangeran Antasari No.208
+-2.67231	111.63588	8	Car and motorbike	Budiana Motor	Jalan Pangeran Antasari 156
+-2.67238	111.63863	34	Shop	Borneo Toko	Jl. H. Udan Said No.13
+-2.67240	111.64787	71	Other places	Distributor Pvc Pangkalan Bun	JL.MATNOR KEL,BARU KEC.ARUT SELATAN KAB.KOTAWARINGIN BARAT D
+-2.67240	111.64787	71	Other places	PT Sutra Tour Hidayah Pangkalan Bun	Jl Matnor Kelurahan Baru ( Pertokoan Ponpes Safiinatun Naja
+-2.67240	111.64787	72	Other places	plafonpvc pangkalan bun	JL. MATNOR KEL.BARU KEC.ARUT SELATAN
+-2.67241	111.63577	53	Other places	ivana bakery	Jalan Pangeran Antasari 53
+-2.67241	111.63846	18	Shop	Dhany Electronic	Jl. H. Udan Said
+-2.67241	111.63857	17	Shop	Mulya Gorden	depan duta mode, Jl. H. Udan Said No.09
+-2.67241	111.63857	43	Other places	Mulya Decoration Pangkalan Bun	Jalan Haji Udan Said 9
+-2.67242	111.63926	15	Restaurant	Tani Mart	Jalan Iskandar 23
+-2.67248	111.63861	26	Car and motorbike	Golden Auto	Jl. H. Udan Said No.7
+-2.67249	111.63863	72	Other places	Asmiatun Toko	Jl. H. Udan Said No.13
+-2.67250	111.63863	9	Pharmacy	Apotek Udan Said	Jl. H. Udan Said no. 13 RT/RW 09/3
+-2.67251	111.63580	63	Other places	BNI Pati	Jalan Pangeran Antasari 15
+-2.67252	111.64269	8	Car and motorbike	Showroom Dua Putra	Jalan Ahmad Yani 22
+-2.67254	111.63847	25	Bank	Bank Sinarmas Pangeran Antasari Kotwaringin Barat	Jalan Sukma Arianingrat
+-2.67258	111.63873	39	Car and motorbike	Garasi auto detailing	Jalan Ra Kartini, RT 17 RW 03, Purbasari, Pangkalan lada, Ka
+-2.67258	111.63873	65	Other places	Mitsubishi Eric Kalteng Kalsel	kalimantan
+-2.67259	111.63562	2	Pharmacy	Apotek Bintang Sehat	Jl. Pangeran Antasari No.17
+-2.67261	111.63853	4	Bank	Sinarmas Multi Finance P.Bun	Jl. H. Udan Said
+-2.67263	111.63875	37	Restaurant	Edi Siswanto Toko	Jalan Udan Said
+-2.67264	111.63536	8	Shop	Mezora Busana dan Hijab	Jl. Pangeran Antasari
+-2.67267	111.63868	39	Other places	Asuransi Sinar Mas	Jalan Haji Udan Said 1
+-2.67271	111.63563	16	Shop	Ponsel Anda	Jl. Pangeran Antasari
+-2.67274	111.63529	14	Bank	Bank Central Asia	Jalan Antasari 22
+-2.67279	111.64276	26	Cafe	Warung Kopi Senang Hati	Jalan Ahmad Yani
+-2.67280	111.63528	8	Restaurant	Rumah Bakar Semangat 47	Jalan Pangeran Antasari, Baru, Arut Sel
+-2.67283	111.63512	42	Shop	Wijaya Cell	P.antasari
+-2.67289	111.63494	4	Restaurant	Roti Gembong Gembul Pangkalan Bun	Sebrang Apotek Asy Syifa, Jl. Pangeran Antasari
+-2.67289	111.63499	1	Hotel	Alibaba Hotel	Jl. Pangeran Antasari No.2
+-2.67291	111.63748	46	Other places	kabe_project	Jl Sukma Arianingrat Kel. Baru deretan masjid Nurul Qolbi
+-2.67301	111.64223	61	Car and motorbike	Sungai Bu'un Motor Service & Gantioli	Jl. Ahmad Yani No.22
+-2.67304	111.63480	42	Cafe	Kedai Nona	samping puskesmas Arsel, Jl. Pangeran Antasari
+-2.67304	111.64682	27	Minimarket	Baratha MALL	Jalan paku negara
+-2.67313	111.63461	42	Shop	Realme store	Jl. Pangeran Antasari
+-2.67313	111.64249	21	Restaurant	Padang Restaurant Batang Agam	Jl. Ahmad Yani No.KM.1
+-2.67317	111.63889	56	Other places	gorden dan interior	Jl. H. Udan Said No.09
+-2.67319	111.65311	53	Car and motorbike	Bengkel 99	Jl. Natai Arahan
+-2.67321	111.63990	55	Other places	PT Sawit Sumbermas Sarana	Jl. H. Udan Said No.47
+-2.67323	111.63920	0	Hotel	Mercure Pangkalan Bun	Jl. H. Udan Said
+-2.67324	111.64227	64	Car and motorbike	Lian Cheng Motor	Kotawaringin Barat
+-2.67327	111.63441	6	Shop	Central Cell	Jl. Pangeran Antasari
+-2.67334	111.64166	27	Bank	Multi Usaha Abadi	Jalan Iskandar
+-2.67337	111.63461	35	Restaurant	Rm. Lima dua	Jl. Pangeran Antasari
+-2.67344	111.62917	31	Church	GBI Raja Seberang	Kode Pos 7411, l. MajaJl, Jl. Ma Jambek gg. Danau No.7, RT.K
+-2.67348	111.63435	9	Shop	Super Cell	Jl. Pangeran Antasari
+-2.67349	111.62917	15	School	TK Kasih Anak Bangsa	Jl. Ma Jambek
+-2.67350	111.64117	5	Sport	Warung Pancing Valia	Jl. Ahmad Yani
+-2.67350	111.65273	8	School	Sekolah Dasar Negeri 2	Jalan Jenderal Sudirman, Sidorejo, Arut Sel
+-2.67356	111.63424	13	Shop	Prima Ponsel	Jl. Pangeran Antasari
+-2.67357	111.63865	42	Other places	PT Citra Borneo Indah	Tanjung Lingga
+-2.67363	111.63493	45	Restaurant	Bakso Podas Kamarawaan	Kotawaringin Barat
+-2.67376	111.63972	37	Restaurant	Depot Ayu	Jalan Ahmad Yani
+-2.67381	111.63794	43	School	SD Negeri 5 Baru	Jl. Pangkalan Bungur RT. 27
+-2.67386	111.64005	4	Car and motorbike	Syaiful Toyota Pangkalanbun	Jl Ahmad Yani KM 2
+-2.67388	111.63318	61	Beauty and barber	Salon E'Frend	Jl. Pangeran Antasari
+-2.67390	111.63348	31	Travel	Aneka Utama Travel	Jl. Pangeran Antasari
+-2.67394	111.63119	11	Cafe	Cafe Tepi Arut	Jl.P.Antasari
+-2.67394	111.63934	52	Car and motorbike	Dealer isuzu p.bun	Jalan Ahmad Yani 3
+-2.67394	111.63934	52	Car and motorbike	Rara Anzon Toyota	Jalan Ahmad Yani 3
+-2.67395	111.65215	11	Travel	Terminal Natai Suka	Terminal Natal Suka
+-2.67397	111.63363	32	Shop	Top Cell	Jl. Pangeran Antasari
+-2.67403	111.63900	33	Shop	Ameliya Baby Kids	Jl. Pakunegara
+-2.67404	111.63102	15	Shop	Pasar Saik, Pasar Tradisional, Pasar Lama , Pasar Pinggir Sungai Arut	Pangkalan Bun
+-2.67404	111.63356	32	Shop	Toko Arofah	Jl. Pangeran Antasari
+-2.67407	111.63121	39	Restaurant	Tepi Arut Coffee & Eatery	Gg. Remaja
+-2.67408	111.63352	54	Other places	Applebase Service Iphone & Android Pangkalanbun	Jl. Pangeran Antasari
+-2.67409	111.63908	14	Shop	Toko Misbar Helm Pangkalanbun	Jalan Paku Negara - Pangkalan Bun
+-2.67414	111.63898	34	Cafe	Senja Kita Caffe	Jalan Pakunegara Sidorejo Kec. Arut Sel
+-2.67415	111.63935	56	Other places	PT. Citra Borneo Indah	Jalan Haji Udan Said 47
+-2.67417	111.63969	5	Government office	Dinas Tanaman Pangan Hortikultura dan Perkebunan	JL. Jend Ahmad Yani No.04
+-2.67419	111.63895	47	Shop	SR Florist	Jl. Pakunegara
+-2.67433	111.63311	43	Shop	Sumber Niaga	Jl. Pangeran Antasari No.120
+-2.67440	111.63258	8	Restaurant	Thunder Fried Chicken	Samping PM, Jl. Pangeran Antasari
+-2.67441	111.63290	36	Shop	Optik Internasional	Kotawaringin Barat
+-2.67445	111.63863	11	Car and motorbike	Duta Indah Motor	Jl. Pakunegara No.35A
+-2.67449	111.63547	14	School	SD Negeri 2 Baru	Gg. Gusti M. Sa'ad
+-2.67475	111.63287	8	Hospital	Puskesmas Arut Selatan	Jl. Pangeran Antasari
+-2.67479	111.63194	32	Cafe	Ama thai tea	Kotawaringin Barat
+-2.67479	111.63400	23	Sport	Lapangan Tenis Kodim	Komplek Kodim 1014
+-2.67488	111.62999	33	Other places	Kantor Satpolair Polres Kobar	Jl. Pangeran Antasari No.109
+-2.67489	111.63115	51	Other places	Sat Damkar Kobar	Jalan Pangeran Antasari
+-2.67489	111.63174	2	Hotel	Gloria Rooms	Jl. Pangeran Antasari
+-2.67491	111.63163	28	Bank	Bank Danamon	Jl. Pangeran Antasari Desa No.135, RT./RW/RW.01/01
+-2.67495	111.63814	43	Car and motorbike	DUTA INDAH Pakunegara	Jl. Pakunegara
+-2.67497	111.63381	14	Bank	BRI KC Pangkalan Bun Cs_0811342428	jalan Antasari
+-2.67508	111.63164	5	Shop	Toko Padushy Hijab	Raja South Arut
+-2.67509	111.63121	3	Bank	Bank BRI Kantor Cabang Pangkalan Bun	Jl. Pangeran Antasari
+-2.67513	111.63799	45	School	English Academy Center Pangkalanbun	Jl. Pakunegara No.1
+-2.67518	111.63168	37	Cafe	Kopi Danz	Jl. Bukit Raja
+-2.67519	111.65040	7	School	Pondok Pesantren An Naba	Jl. Matnor
+-2.67520	111.63114	36	Travel	Brata Raya Travel	Kotawaringin Barat
+-2.67521	111.63805	37	Beauty and barber	DailyCuttink Barbershop	Jl. Pakunegara, RW.nomer 26B
+-2.67524	111.63152	24	Park	Taman Semangat 45	Jl. Pangeran Antasari
+-2.67524	111.63800	46	Beauty and barber	Face Your Ink Tattoo	Jl. Pakunegara No.26
+-2.67526	111.63078	15	Bank	BPR Marunting Sejahtera	Jl. Pangeran Antasari
+-2.67533	111.63103	51	Other places	Satuan Pemadam Kebakaran	Jl. Pangeran Antasari
+-2.67535	111.63191	7	Car and motorbike	Permata Motor	Depan Istana Kuning, Jl. Pangeran Antasari No.RT.04
+-2.67537	111.63781	33	Restaurant	Depot Solo Sate Kambing	Jl. Pakunegara
+-2.67539	111.63036	10	Government office	Bea Cukai Pangkalan Bun	Gg. Rengas 2
+-2.67541	111.63653	7	Restaurant	Pentol yono	Gg. Sesepat No.133
+-2.67541	111.63791	8	Shop	Maestro X Heroic Store	Jl. Pakunegara
+-2.67545	111.63093	48	Other places	Baznas Kotawaringin Barat	Jl. Pangeran Antasari
+-2.67552	111.63080	47	Other places	realme store pangkalanbun	jalan pangeran antasari
+-2.67555	111.63772	63	Other places	Bukit Telawi	Jalan Pakunegara 8, Pangkalan Bun
+-2.67567	111.63063	17	Shop	Ramayana Optik	JL. Pangeran Antasari, No. 132 A, Raja Arut Selatan, 74114
+-2.67568	111.63013	8	Car and motorbike	Smart Finance Pangkalan Bun	Jl. Pangeran Antasari No.109
+-2.67570	111.63318	8	School	Mikiyai Gede	Jl. Pangeran Adipati Gg. Beringin No.RT.12
+-2.67585	111.63475	8	Restaurant	Dapoer Novita Hamed	Jl. Pangeran Adipati Gg. Beringin
+-2.67592	111.64625	45	Other places	TK Islam Ar-Rahman	Kotawaringin Barat
+-2.67593	111.62980	6	Bank	Bank BNI Pangkalan Bun	Jl. Pangeran Antasari
+-2.67607	111.62817	34	Shop	Toko Eka Jaya	Jl. Pangeran Antasari No.8
+-2.67607	111.63026	1	Hotel	Hotel Mahkota	Jalan Pangeran Antasari 303
+-2.67607	111.63026	73	Travel	dimsum pelangi pangkalanbun	Jalan Pangeran Antasari 1
+-2.67615	111.62934	34	Travel	WAHYU Travel & Rental	jl.cilik riwut III pangkalanbun
+-2.67616	111.62785	15	Shop	Pasar Saik, Pasar Tradisional, Pasar Lama , Pasar Pinggir Sungai Arut	Pangkalan Bun
+-2.67617	111.62962	1	Hotel	Hotel Abadi	Jl. Pangeran Antasari
+-2.67620	111.63680	43	Sport	Friend's Fishing	Jl. Pakunegara No.26
+-2.67621	111.63277	29	Shop	Toko Buku Nirwana	Jl. PRA Kusuma Yudha No.09 RT.10 Kel.Raja Kec.Arut Selatan K
+-2.67623	111.62950	19	Pharmacy	Apotek Antasari	Jl. Pangeran Antasari No.148
+-2.67626	111.63296	26	Shop	Sinar 789 Steel	pangkalambun
+-2.67640	111.63675	34	Hotel	Beta Trijaya Hotel	Jl. Pakunegara No.28-A
+-2.67642	111.63193	22	Sport	Istana kuning pangkalanbun	Kotawaringin Barat
+-2.67643	111.63529	21	Mosque	Masjid Baburrahmah	Gg. Beringin
+-2.67644	111.62933	45	Cafe	Warung Nunung	Jl. Pangeran Antasari No.120
+-2.67644	111.63657	9	Shop	Baby and Kids	Jl. Pakunegara No.1
+-2.67645	111.62993	14	Sport	Muscle (iduna) gym	Jl udan said
+-2.67648	111.62826	12	Shop	Toko Mas Kemilau	Jl. Pangeran Antasari No.8
+-2.67654	111.63656	47	School	Bimbel Brain Academy Ruangguru Pangkalan Bun Pakunegara	Jl. Pakunegara No.1
+-2.67656	111.62817	8	Bank	Bank Lingga Sejahtera	Jl.Pangeran Antasari No.40, Pangkalan Bun, Kalimantan Tenga
+-2.67660	111.62862	44	Shop	Stars	Jalan Pangeran Diponegoro 43
+-2.67662	111.62820	47	Shop	Toko Rizki Jaya	Jl. Pangeran Antasari No.109
+-2.67667	111.63255	28	Other places	Mutiara Pangkalan Bun	Toko Mutiara
+-2.67667	111.63599	34	Car and motorbike	Bengkel Manfaat Motor	Jl. Pakunegara
+-2.67672	111.62893	67	Other places	Bina Usaha UD	Jalan Pangeran Antasari 109
+-2.67672	111.62947	15	Cafe	Iduna Cafe	Jl. Rangga Santrek No.42
+-2.67685	111.65346	16	Hotel	BTN Griya Mura Permai	Jl. Natai Arahan
+-2.67686	111.63336	19	School	Genius	Jl. Pangeran Adipati
+-2.67687	111.62773	16	Mosque	Masjid Jami Nurul Huda	Jl. Pangeran Antasari
+-2.67691	111.62935	65	Other places	Jakarta Motor	Jalan Rangga Santrek 2
+-2.67694	111.62800	69	Other places	"WB Photo Studio"	Jalan Pangeran Antasari 13
+-2.67694	111.62800	71	Car and motorbike	Irma_honda_mobilpangkalanbun	PangkalanBun
+-2.67694	111.62827	8	Shop	Toko Mas Saukani	Jl. Belimbing Manis
+-2.67694	111.63197	26	Other places	BPS Kabupaten Kotawaringin Barat	Jalan Pangeran Diponegoro 1
+-2.67698	111.62816	11	Restaurant	Surya Kencana Swalayan	Jl. Pangeran Antasari
+-2.67698	111.63155	30	Church	Makam Kerajaan	Kotawaringin Barat
+-2.67698	111.65295	41	Other places	Griya Mura Permai	Jalan Natai Arahan
+-2.67703	111.62760	38	Shop	Toko Buku Fitri	Kotawaringin Barat
+-2.67703	111.63080	34	Restaurant	Bakso Balungan	Kotawaringin Barat
+-2.67703	111.63534	-10	Gas station	SPBU 64.741.03 Pakunegara	Jl. Pakunegara
+-2.67703	111.63551	-22	Gas station	Pertamina	Jl. Pakunegara No.56a
+-2.67704	111.62859	21	Cafe	Angkringan Sanak Anum	Jl. Belimbing Manis
+-2.67704	111.65214	45	Other places	aicekobar	Jalan Natai Arahan 84
+-2.67707	111.62943	17	Cafe	Namu Café • 나무 카페	Jl. Rangga Santrek No.25
+-2.67709	111.63062	8	Restaurant	Ahong Cafe & Bakery	Jl. PRA. Kesumayudha
+-2.67709	111.63075	7	Shop	Distro Patriot	Jl. PRA. Kesumayudha
+-2.67712	111.63173	36	Restaurant	Sajian Sunda Sambara RESTO	Jalan Pangeran Diponegoro 1
+-2.67712	111.63173	49	Other places	Plaza Optik Pangkalan Bun	Jalan Pangeran Diponegoro 1
+-2.67714	111.62742	45	Shop	Toko Kebaya Hanira	jalan patik suradilaga belakang seqra salon
+-2.67717	111.62775	38	Restaurant	ABC Toko	Jl. Pangeran Antasari No.8
+-2.67721	111.62729	45	Shop	Aneka Busana	Kotawaringin Barat
+-2.67721	111.63662	34	Shop	Pasar Burung Panggung	Kotawaringin Barat
+-2.67723	111.62967	8	Car and motorbike	Abadi Motor	Jl. Rangga Santrek
+-2.67724	111.62811	66	Other places	Dayatech	pangkalan bun
+-2.67724	111.62811	73	Car and motorbike	Fry Astra Daihatsu	Pangkalan Bun
+-2.67731	111.62806	14	Shop	Pasar Indra Kencana	Jl. Pangeran Antasari
+-2.67731	111.62954	36	Shop	Pasifik Textile	Jalan Pra Kesumayudha
+-2.67732	111.62799	32	Hotel	Candiagung Hotel	Jalan Patih Suryadilaga 41
+-2.67732	111.62985	8	Restaurant	Pelangi Supermarket	JL. Prakusumayudha, No. 29, Arut Selatan, 74151
+-2.67733	111.63170	5	Shop	Toko Queen	dkt istana kuning atas, Jl. Pangeran Diponegoro No.5
+-2.67734	111.62795	66	Car and motorbike	Bayu Anzon Toyota Pbun	Pangkalan Bun
+-2.67734	111.62795	72	Other places	Cv aksara sinergi baja	pangkalan bun kalimantan tengah
+-2.67734	111.63481	18	Clinic	Drg. Akkas M.shammy	Jalan Pakunegara 10
+-2.67737	111.63371	29	School	SDN 5 Raja	Jl. Pakunegara
+-2.67738	111.63011	14	Shop	Toko Cantik Collection	Jl. Pangeran Antasari
+-2.67738	111.63701	28	Restaurant	Fajar Baru	Jalan Ratu Mangku Raja Kec. Arut Sel
+-2.67741	111.62870	10	Shop	Dinar Toko	Jalan Belimbing Manis
+-2.67741	111.65144	53	Other places	Ponti Makmur Warehouse	Kotawaringin Barat
+-2.67746	111.62696	5	Hotel	Hotel Bahagia	Jl. Pangeran Antasari
+-2.67747	111.62855	7	Shop	Toko Mas Maju Jaya	Jl. Belimbing Manis No.21
+-2.67748	111.62705	36	Sport	Sanggar senam SONIA	Jl. Pangeran Antasari
+-2.67749	111.62974	33	Shop	Toko Arena	Kotawaringin Barat
+-2.67750	111.62700	15	Bank	Bank BRI Unit Arut Selatan	Jl. P. Antasari RT.01 No.1
+-2.67752	111.62872	7	Shop	Toko Crystal Arloji	Jalan Belimbing Manis 10, Pangkalanbun
+-2.67757	111.62747	31	Hotel	Latansa Hostel	Jl. Pangeran Antasari No.8
+-2.67758	111.62951	36	Restaurant	Warung Sate Solo Jeng Sri	Kotawaringin Barat
+-2.67761	111.62786	56	Other places	Pasar Indra Kencana	Jl. PRA. Kesumayudha
+-2.67766	111.62946	32	Restaurant	Warung Makan Tentrem	Jl. PRA Kusumayudha
+-2.67766	111.63483	31	Restaurant	Sri Sech Cakes and Cookies	Jl. Pakunegara No.40,, Kel
+-2.67769	111.62472	47	Travel	Wisata Bugamraya	Pangkalan Bun
+-2.67769	111.63674	60	Other places	PT. Kapuas Prima Coal (temporary office n rest area)	Jalan Ratu Mangku 16
+-2.67772	111.65186	63	Car and motorbike	Cucian Truck LINDUNG TINJAU	Jl. Natai Arahan
+-2.67774	111.63575	30	Other places	Istana Pangeran Mangkubumi	Jl. Pakunegara
+-2.67774	111.64004	28	Travel	Travel Media Pangkalanbun	Pangkalan Bun
+-2.67777	111.63461	48	Shop	Cahaya Helm	Jl. Pakunegara
+-2.67777	111.65117	58	Car and motorbike	Bengkel Mobil Rohim	Jalan Natai Arahan
+-2.67781	111.62648	23	Pharmacy	Apotik Pondok Sehat	Jalan Pangeran Antasari, Mendawai, Arut Sel
+-2.67786	111.62669	42	Shop	Abdussamad Toko	Jalan P Antasari
+-2.67786	111.62669	8	Hotel	Abadi Hotel and Convention Center	Jalan P Antasari, Pangkalanbun
+-2.67786	111.62770	30	Shop	Nisa Toys	Jalan Rangga Santrek 9
+-2.67788	111.62518	21	Restaurant	Rusma Kerupuk Gandum	Gg. Melur 3
+-2.67793	111.62794	51	Other places	Radit taylor	Jl. Patih Suradilaga
+-2.67793	111.62849	28	Hotel	Standard Houseboat	Jalan Pra Kesumayudha 6
+-2.67794	111.62897	39	Restaurant	Kedai Tiga Miyadi	Jl. Belimbing Manis No.44
+-2.67795	111.63453	6	Restaurant	WM. Melati Seafood	Jl. Pakunegara
+-2.67799	111.62783	1	Shop	Bagus Store	Pasar Indrakencana, Jl. Pangeran Antasari No.70 Blok B
+-2.67803	111.62566	28	Bank	Bank Rakyat Indonesia	Jalan P Antasari 141
+-2.67803	111.62566	42	Shop	Idola Toko	Jalan P Antasari 103
+-2.67809	111.62588	13	Pharmacy	Apotek Medica Farma	Jalan P.Antasari. Kel. Mendawai
+-2.67812	111.62790	7	Shop	iluva fashion	Jl. PRA. Kesumayudha
+-2.67822	111.62707	24	Restaurant	Warung Gado-Gado Illin	toko sarana hidup, jln prakusumayuda belakang
+-2.67822	111.63426	3	Hotel	Hotel Grand Diamond	Jl. Pakunegara
+-2.67822	111.63531	7	School	SMK Sirojut tholibin	sumber agung, pangkalan lada , Kotawaringin Barat, Kalimanta
+-2.67824	111.62823	38	Restaurant	Lamongan Pak De	Jalan Pasanah - Swalayan Borner
+-2.67825	111.63721	72	Other places	Willy laundry	Jl. Ratu
+-2.67827	111.63392	0	Hotel	Hotel Diana	Jl. Pakunegara No.18 RT. 17
+-2.67828	111.62584	7	Shop	Lifestyle center	Jl. Pangeran Antasari
+-2.67829	111.63277	36	Hospital	Rumah Bersalin Kasih Ibu	Jalan BTN Lago
+-2.67829	111.63458	31	Shop	Central Toys	Jl. Pakunegara
+-2.67831	111.63371	26	Other places	Astuti Snack	Jl. Pakunegara
+-2.67832	111.62788	17	Shop	Gloria Walet	JL Prakusumayudha, 4
+-2.67832	111.63708	34	Health	Solusi Sehat Bersama Kutus-Kutus	Jalan Ratu Mangku 16
+-2.67837	111.63345	2	Sport	Raja Ampat Dive Lodge	Mansuar Island, Raja Ampat, Indonesia
+-2.67839	111.63101	59	Other places	PT Roading Multi Makmur Indonesia	Jl. Pangeran Diponegoro No.05
+-2.67842	111.62643	22	Restaurant	Wadah Cemal Cemil Pangkalan Bun	Jl. P. Antasari
+-2.67844	111.62519	63	Other places	BNI Pati	Jalan Pangeran Antasari 15
+-2.67848	111.62546	35	Pharmacy	Apotek H. Imam Syafi'i	Jl. Pangeran Antasari
+-2.67852	111.62560	7	Hotel	Hotel Tiara	Jl. Pangeran Antasari
+-2.67858	111.64245	15	Park	Taman Kota Manis Pangkalan Bun	jalan hm rafi i
+-2.67861	111.62534	7	Cafe	Mrdoodle Pangkalan Bun	Jalan Pangeran Antasari
+-2.67861	111.62727	46	Shop	Al Masarrah Carpet	Jl pra kusuma yudha
+-2.67863	111.63478	6	School	TK Islam Al Ikhlas	Jl. Pakunegara Gg. Ramania
+-2.67864	111.62716	2	Hotel	Jamrud Syariah Hotel	Jl. PRA. Kesumayudha No.3-35
+-2.67864	111.63148	38	Other places	Jumbo Juice	Jalan Pangeran Diponegoro
+-2.67867	111.63001	13	Restaurant	Coto Menggala Kampoeng Radja	Jl. Abdul Syukur No.67
+-2.67870	111.63163	34	Restaurant	Jus Jumbo I	Jalan Pangeran Diponegoro
+-2.67875	111.62704	31	Restaurant	Soto Mekar Lestari	Jl. PRA. Kesumayudha
+-2.67876	111.62556	56	Beauty and barber	Yessy Salon	Jalan Pangeran Antasari Mendawai Kec. Arut Sel
+-2.67877	111.62446	62	Other places	Mendawai Putra	Jalan Pangeran Antasari 40
+-2.67886	111.64238	26	Shop	Sinar 789 Steel	pangkalambun
+-2.67886	111.64238	52	Other places	Genis Laundry	pangkalan bun - kalimantan tengah
+-2.67886	111.64238	54	Travel	Orangutan Tanjung Puting	Kampung Raja RT 03
+-2.67886	111.64238	71	Car and motorbike	TMS Daihatsu Pbun Choirul	Kampung Baru
+-2.67889	111.62664	8	Restaurant	Ayam Goreng Krokup	Jl. Prakusuma Yudha No.34
+-2.67890	111.63129	28	Restaurant	Rumah Makan Dunia Laut	Jalan Pangeran Diponegoro
+-2.67898	111.63129	43	Other places	Gedung Nu Kotawaringin Barat	Pangkalan Bun
+-2.67898	111.63129	6	Sport	Eigerdiponegoro	Jalan Diponegoro 22A
+-2.67899	111.63026	65	Other places	Pantai Kubu Bahagia PT Radio	Jalan H Abdul Syukur 23
+-2.67899	111.65071	5	Shop	Toko Baja Mulia	Jalan Natai Arahan
+-2.67900	111.62504	7	Hotel	Mess Matahari	jl pangeran antasari no 4 Rt 13 Rw 05
+-2.67902	111.62584	15	Government office	Kantor Kelurahan Mendawai	Jl. DAH Hamzah
+-2.67902	111.65021	20	Restaurant	Bakmie Singkawang Anyiu 88	Jalan Natai Arahan
+-2.67904	111.62499	28	Beauty and barber	Liwa Barbershop	Jl. Pangeran Antasari No.19, RT.13
+-2.67905	111.62557	34	School	TK Kartika 5	Jl. DAH Hamzah No.27
+-2.67906	111.62283	44	Restaurant	Lanting River View	Jl. Perwira Gang Sarigading 2 No.RT 6
+-2.67908	111.62484	51	Other places	Sega Service Hp Pangkalan bun	Jl. Pangeran Antasari, RT.4/RW.no 5
+-2.67912	111.62560	46	Shop	El Comindo Celluler	Jl. DAH Hamzah No.27
+-2.67922	111.63213	25	Shop	Star Com	Jl. Pakunegara
+-2.67926	111.62474	26	Shop	Yuni Olshop Pangkalanbun	Jalan Pangeran Antasari 26
+-2.67926	111.62474	45	Beauty and barber	Ryan Salon dan Rias Pengantin	Jalan pangeran antasari rt18 kelurahan mendawai
+-2.67926	111.62474	51	Other places	Summer Drink's	Jalan Pangeran Antasari Kelurahan Mendawai
+-2.67926	111.62476	8	Bank	Bank Lingga Sejahtera	Jl.Pangeran Antasari No.40, Pangkalan Bun, Kalimantan Tenga
+-2.67927	111.62801	71	Other places	Shinta Buana PT Radio	Jalan Abdullah Mahmud, Raja, Arut Selatan, Pangkalanbun
+-2.67928	111.63643	52	Other places	Pemandian Putri Tujuh	Kotawaringin Barat
+-2.67934	111.64418	30	Other places	PCNU Kobar	Jl. Padat Karya (rambutan) Gg Asam bubuk II RT.26 Kel. Sidor
+-2.67936	111.62900	9	Cafe	Nasi Bakar ALONG	Jl. Alipandi Sarjen
+-2.67937	111.62079	40	Other places	Kelurahan Mendawai Sebrang	Pangkalan Bun
+-2.67938	111.62486	54	Other places	Borneonews	Jl. Pangeran Antasari No.40
+-2.67938	111.62609	32	Restaurant	Rumah Makan Meranti	Jl. DAH Hamzah
+-2.67947	111.62395	52	Other places	PT.Mendawai Putra Mandiri	Jalan Pangeran Antasari 25
+-2.67949	111.62973	13	Government office	Aula Kantor Kelurahan Raja	Jl. Abdul Syukur
+-2.67955	111.63097	25	Hotel	Avillahotel	Pangkalan Bun
+-2.67955	111.63196	32	Car and motorbike	ramada bengkel p bun	Jl. Pakunegara
+-2.67958	111.62621	30	Restaurant	KALIMAYA	JL. DAH Hamzah Pangkalan Bun Kalteng ( Depan Masjid Mujahidi
+-2.67960	111.62613	29	Restaurant	Warung Makan Sop Buntut Tuban	Jalan D. A. H. Hamzah
+-2.67961	111.62714	42	School	TK tunas banua	jln. abdullah mahmud Gg.cempaka kelurahan mendawai
+-2.67969	111.62581	13	Restaurant	Warung Acil Ijum	Jl. PRA. Kesumayudha
+-2.67973	111.63102	18	School	SMP Negeri 1 Arut Selatan	Jl. Pangeran Diponegoro
+-2.67973	111.63769	43	Shop	Toko Rohani CHARISMATA	Jl. Ratu Mangku No.Rt. 16
+-2.67985	111.62627	13	Mosque	Masjid Mujahidin	Jl. DAH Hamzah No.22
+-2.67990	111.62631	28	School	TK Mujahidin	Jl. DAH Hamzah No.22
+-2.68001	111.63015	55	Other places	Madrasah Aliyah Tarmili	Jl. Abdul Syukur No.23
+-2.68007	111.62991	17	Sport	Lapangan Tarmili	Jl. Abful Syukur, Kel. Raja
+-2.68008	111.62658	34	Restaurant	ABG Lengkuas	Jalan Pangeran Antasari
+-2.68011	111.62383	3	Shop	Butik Naifa and Naifa Baby and Kids	Jl. Pangeran Antasari
+-2.68016	111.63319	61	Other places	Gudang PLN UP3 PANGKALANBUN	Kotawaringin Barat
+-2.68031	111.62395	35	School	TK Anggrek 2 Mendawai	Kotawaringin Barat
+-2.68037	111.62226	38	Other places	Pangkalan Bun, Arut Selatan, Kotawaringin Barat	Pangkalan Bun
+-2.68038	111.62666	60	Other places	Kiosjaya	Jl. DAH Hamzah No.18
+-2.68039	111.62523	6	Shop	Fashion Kids Branded	Jl. PRA. Kesumayudha
+-2.68040	111.62919	10	School	Sman 1 Pangkalan Bun	JL. ALI PANDI SARJAN NO. 44
+-2.68045	111.62521	12	Restaurant	Happy Mart	Jl pra kusumayudha No. 2 RT.19 Kel.Mendawai
+-2.68045	111.62677	3	Cafe	Kedai Paradise	Jl. DAH Hamzah
+-2.68057	111.63088	45	School	SD Negeri 1 Raja	Jalan Pangeran Diponegoro 26
+-2.68059	111.62611	34	Restaurant	Bakso Gelora Teratai	Gg. Teratai I
+-2.68061	111.62337	39	Other places	Rian Salon	jalan antasari
+-2.68064	111.62490	37	Other places	Praktek Dokter Untung Surapati	Jl. PRA. Kesumayudha
+-2.68069	111.62383	6	School	SDN 7 Mendawai	Jalan D A H Hamzah 53
+-2.68070	111.62299	34	Mosque	Nur Awaliyah Mosque	Kotawaringin Barat
+-2.68072	111.63850	24	Church	GSJA Suara Kenabian Ministry	Jl. Ratu Mangku
+-2.68074	111.63831	59	Car and motorbike	Bengkel Las AKM	Jl. Ratu Mangku No.16
+-2.68077	111.62698	38	Other places	Klinik Sartop	Jalan D A H Hamzah 53
+-2.68078	111.62749	23	Restaurant	Mie Ayam Bakso Rahma	Jl. DAH Hamzah No.14a
+-2.68080	111.62855	29	Cafe	Rm. Telaga Biru	Pangkalan Bun
+-2.68082	111.62486	29	Restaurant	Rumah Makan Padang Minang Jaya	Jl. PRA. Kesumayudha
+-2.68086	111.62223	16	Cafe	Bundaran Jam Mendawai	Area bundaran jam mendawai
+-2.68094	111.62640	43	Cafe	Teratai Coffee	Kotawaringin Barat
+-2.68094	111.62995	36	Restaurant	Warung Bakso Pentol Arjuna	Kotawaringin Barat
+-2.68096	111.62735	44	Travel	Pantai ANDAK	JL.HUSIN HAMZAH RT02_DESA SABUAI_KEC.KUMAI (KOBAR)
+-2.68110	111.63831	31	Church	Gereja GKKD	Jalan Ratu Mangku No
+-2.68111	111.62980	26	School	TK Kemala Bayangkari	Jl. Termili
+-2.68116	111.64888	28	Mosque	Masjid Nurul Ikhsan	Jl. Natai Arahan No.16
+-2.68126	111.63400	39	Other places	Bank BNI Pangkalan Bun l Whatshapp 0816868673	Pangeran Antasari 123
+-2.68133	111.65055	19	Government office	Dukcapil KOBAR	Pangkalan Bun
+-2.68134	111.62880	28	Shop	Lituhayu Fashion Store	Kotawaringin Barat
+-2.68135	111.62131	72	Other places	Koperasi Korindo	Jalan Perwira
+-2.68135	111.62877	8	Government office	Desa Natai Raya	Jl. Pangkalan Lima IQ
+-2.68136	111.63855	72	Other places	klinik Terapi alat vital pria & lemah syahwat Terbaik kota Pangkalan b	Arah pasar burung, Jl. Ratu Mangku No.27
+-2.68148	111.62890	37	Restaurant	Bakso Sabar Menanti	Kotawaringin Barat
+-2.68161	111.62962	33	School	Aula Patria Tama	Jl. Tarmili
+-2.68165	111.64874	38	Restaurant	Lamongan Pak De	Jalan Pasanah - Swalayan Borner
+-2.68166	111.63069	30	Other places	Polres Kotawaringin Barat	Jl. Pangeran Diponegoro
+-2.68168	111.62910	7	Cafe	Astorya	Jl. H. Abdullah Mahmud
+-2.68175	111.62396	31	Restaurant	Coto Manggala	Kotawaringin Barat
+-2.68177	111.63850	60	Other places	PT. Kapuas Prima Coal (temporary office n rest area)	Jalan Ratu Mangku 16
+-2.68177	111.63850	66	Other places	Spesialis Biang Kejantanan Pangkalan Bun Kalimantan Tengah	Jalan Ratu Mangku 16
+-2.68189	111.62392	30	Restaurant	INNA Cookies	JL PRA KUSUMA YUDHA KEL MENDAWAI
+-2.68195	111.62335	27	Mosque	Masjid Al-Kautsar	Jl. PRA. Kesumayudha No.73, RT.19
+-2.68197	111.62813	45	Restaurant	Sugar Castle	Jl. DAH Hamzah No.12, RT.16
+-2.68215	111.63073	71	Car and motorbike	Ari Mitsubishi Pangkalan Bun	jl pangeran diponegoro
+-2.68218	111.62472	17	Hospital	Puskesmas Mendawai	Jalan Abdul Ancis
+-2.68226	111.62212	8	School	SD Negeri 8 Mendawai	Jl. Abdul Ancis
+-2.68227	111.62324	34	Beauty and barber	Alinzha Salon	depan rumah Pa Rasid, Alinzha salon, Jl. Hasanudin Seberang
+-2.68235	111.63041	12	Restaurant	Rm.ayam Bakar Wong Solo Pangkalanbun	Jalan Pangeran Diponegoro 34b
+-2.68243	111.63927	33	Other places	CV. Gratia Computer	Jl. Kawitan I No.81
+-2.68244	111.62136	28	Car and motorbike	Sari Toyota Pangkalan Bun	Auto 2000 Pangkalan Bun
+-2.68244	111.62136	51	Car and motorbike	Septhi Wira Toyota PangkalanBun	JL.A Yani Km kelurahan baru pangkalanBun
+-2.68244	111.62834	7	Hotel	Borneo Orangutans Camp Leakey	jln. geriliya RT 06 kumai hulu
+-2.68251	111.64305	14	Restaurant	Momy fatin	Jalan Kawitan 34
+-2.68253	111.63074	54	Beauty and barber	Salon New Look	Jl. Pangeran Diponegoro No.12
+-2.68255	111.63132	5	Church	Gereja katolik ST.Paulus Pangkalan Bun	Pangkalan Bun
+-2.68257	111.64307	3	Restaurant	Sophia	new york
+-2.68258	111.64133	30	Shop	Borneo Halim Group	Kotawaringin Barat
+-2.68260	111.63734	61	Travel	Kalpataru Adventures Borneo	Jl. Kawitan II No.64
+-2.68267	111.62857	0	Hotel	Grand Kecubung Hotel	Jalan Domba 1
+-2.68267	111.63734	6	Bank	CU Remaung Kecubung	Jl. Kawitan II No.RT. 05
+-2.68267	111.64017	60	Travel	Yessoe	Jalan Kawitan 68
+-2.68268	111.63052	31	Restaurant	Ayam Bakar Soggo	Jl. Pangeran Diponegoro
+-2.68272	111.64092	47	Other places	Adira Finance Pangkalan Bun Lamandau	Jl. Kawitan I, Sidorejo, Kec. Arut Sel., Kabupaten Kotawarin
+-2.68276	111.63622	50	Other places	Smks Bhakti Indonesia Medika	Jalan Kawitan 2 7
+-2.68277	111.64382	34	Car and motorbike	Bengkel Mobil Pitstop	Jl. Kawitan I
+-2.68278	111.63586	47	Other places	Smks Harapan Pangkalan Bun	JL. KAWITAN I
+-2.68284	111.63048	48	Other places	Wong Solo Pangkalan Bun	Jl Pangeran Diponegoro
+-2.68286	111.64304	8	Restaurant	Warung Makan Sate Pasanah	Jl. Kawitan I
+-2.68294	111.62086	23	Church	Mosque Nurusy Syajaroh	Jl. Abdul Ancis
+-2.68305	111.61806	4	Car and motorbike	Toko Misbar Helm Pangkalanbun - Seberang Kantor Kelurahan Baru	Jln. Paku Negara - Pangkalan Bun (Seberang Jalan Kantor Kelu
+-2.68307	111.63853	28	Car and motorbike	Unggul Sentosa Motor	Jl. Kawitan I
+-2.68308	111.62817	16	Hotel	Hotel Sampuraga	Pangkalan Bun
+-2.68313	111.63839	42	Beauty and barber	Potong Rambut RG	Kotawaringin Barat
+-2.68316	111.64491	41	Other places	BFI Finance Arut Selatan - BFI Pangkalan Bun	Jl. Pasanah Jl. Kawitan I No.RT.23
+-2.68317	111.62577	32	Other places	Beringin Digital Printing	Jl. Hasanudin
+-2.68317	111.64492	9	Shop	Artha Computer	Jl. Kawitan I
+-2.68319	111.62949	30	Shop	Humaira Jubah Syar'i	Jl. Tarmili
+-2.68319	111.63381	7	Cafe	Kedai Seribu	Jl. Singa Maruta
+-2.68320	111.62663	6	Cafe	Imaji	depan hotel andika, Jl. Hasanudin No.27, RT.16
+-2.68322	111.63176	27	School	TK. Cahaya Mulia	Jl. Macan
+-2.68331	111.62605	11	Hotel	Andika Hotel	Jl. Hasanudin No.20A
+-2.68333	111.61665	38	Other places	Pangkalan Bun, Arut Selatan, Kotawaringin Barat	Pangkalan Bun
+-2.68333	111.61700	12	Government office	Desa Simpang Berambai	Pangkalan Banteng, Kotawaringin Barat
+-2.68333	111.61700	13	Hotel	Perum Griya Dara Indah	Jl.DPR
+-2.68333	111.61700	15	Mosque	Masjid NURUL HUDA Sungai Melawen	Ds.Sungai melawen RT.12 RW.04 Kec.Pangkalan lada
+-2.68333	111.61700	17	School	Balai Desa Sungai melawen	jl.a.yani km.32 pangkalan lada
+-2.68333	111.61700	17	Shop	Citimall Pangkalan Bun	pangkalan bun
+-2.68333	111.61700	18	Shop	Platinum Computer	Jl. Niaga No.02 Nanga Bulik - LAMANDAU
+-2.68333	111.61700	20	School	Ypp uniq tombo ati cabwil lamandau	Rimba jaya kec,sematu jaya - lamandau
+-2.68333	111.61700	22	School	SMP ABDI Pangkalan BUN	Jalan Ahmad Yani 87
+-2.68333	111.61700	25	Cafe	Cimot steam n coffe corner	jl.jendral sudirman rt14,simpang telkom
+-2.68333	111.61700	25	Government office	Desa Lada Mandala Jaya	Jl. Slamet Riyadi
+-2.68333	111.61700	25	Restaurant	Kedaiku Pangkalanbun	Raja,Arut Sel.,Kabupaten Kotawaringin Barat,Kalimantan Tenga
+-2.68333	111.61700	27	Cafe	Kelapa Gading Resto & Cafe	Jl. Raya Batu Belaman-Kumai
+-2.68333	111.61700	27	Hotel	Penginapan Wahyu Lestari	pangkalan lada
+-2.68333	111.61700	27	Restaurant	Ayam Goreng Presto Raja Pangkalan Bun	Jln. Abdul Kadir (Dekat Hotel Pattara Jasa)
+-2.68333	111.61700	27	Shop	Wholesale DATU VAPOR STORE Distribution	Jalan Iskandar 16
+-2.68333	111.61700	28	Restaurant	Go kunyah kunyah	Pangkalan Bun
+-2.68333	111.61700	28	Restaurant	Royal Juice Pangkalan Bun	Jalan G.M Arsyad
+-2.68333	111.61700	30	Restaurant	INNA Cookies	JL PRA KUSUMA YUDHA KEL MENDAWAI
+-2.68333	111.61700	34	Travel	Edukasi Anak Pintar	Jl. Sultan Syahrir Depan RS Sultan Imanuddin
+-2.68333	111.61700	36	Other places	Pangkalan Bun	Pangkalan Bun
+-2.68333	111.61700	4	Government office	Disdikbud Kotawaringin Barat	Kotawaringin Barat
+-2.68333	111.61700	46	Other places	PT.Astra Agro Lestari Tbk, Pangkalan Bun, Kalteng	Simpang Astra,Pangkalan Lada
+-2.68333	111.61700	47	Travel	Orangutan HouseBoat Tour	Pangkalan Bun
+-2.68333	111.61700	48	Government office	Visit kotawaringin barat	Dinas Pariwisata Kotawaringin barat
+-2.68333	111.61700	49	Other places	MTsN Pangkalan Bun	Jl. Tjilik Riwut I
+-2.68333	111.61700	5	Restaurant	Borneo Supermarket Lamandau	Jl. Batu Bantanggui Nanga Bulik
+-2.68333	111.61700	53	Travel	Pongi Venture	dermaga balai taman nasional tanjung puting
+-2.68333	111.61700	56	Other places	Kuliner Pangkalan Bun	Jl. jendral Sudirman, Sidorejo
+-2.68333	111.61700	7	Restaurant	Halal Mart HNI Pangkalan Bun	JL.Pangeran Diponegoro RT.01 Kelurahan Madurejo Pangkalan Bu
+-2.68335	111.63319	41	Beauty and barber	Yongky BarberShop 93 PangkalanBun	Jalan Singa Maruta 49
+-2.68337	111.62741	38	School	Madrasah Tsanawiyah	Jalan Sultan Hasanudin Gg Seroja, Mendawai, Arut Selatan, Pa
+-2.68340	111.62936	13	School	SD Negeri 4 Sidorejo	Jalan Domba 41
+-2.68342	111.62843	56	School	Primagama Pangkalan Bun	Jl. Domba No.19
+-2.68346	111.63510	2	School	LPP Enter 3	Jl. Kawitan II
+-2.68347	111.64590	51	Other places	x korindo 93	Jalan Pasanah 102
+-2.68353	111.62833	30	Hotel	Bone Hotel	Jl. Domba No.21
+-2.68356	111.62753	23	School	SD Negeri 2 Mendawai	Jalan Hasanuddin 52
+-2.68361	111.63559	53	Other places	Yessoe Travel	Kotawaringin Barat
+-2.68369	111.62820	42	Restaurant	Waroeng Buryam Ft. Mieyam Simpang 3 Kang Baha	Jl. Hasanudin
+-2.68370	111.62836	43	Other places	Sdn 1 Sidorejo	Jalan Domba 41
+-2.68372	111.63071	17	Car and motorbike	Honda	Jl. Pangeran Diponegoro
+-2.68376	111.64764	37	Other places	Bundaran Borneo	Pangkalan Bun
+-2.68379	111.63702	23	Church	Gereja Imanuel	Jalan Salak, Battang, Wara Bar
+-2.68380	111.63059	53	Other places	PT Bintang Sembilan Putra	Jalan Pangeran Diponegoro 42
+-2.68382	111.62827	22	Shop	Maju jaya gorden pangkalanbun	Jlan hasan nudin no 3 kelurahan sidorejo pangkalanbun
+-2.68384	111.64686	7	Restaurant	PT Papasamsu	Jl. Kawitan I
+-2.68388	111.63966	54	Other places	Gadai Bpkb Motor Tanpa Survey Pangkalan Bun	Jl. Kawitan I, Sidorejo, Kec. Arut Sel., Kabupaten Kotawarin
+-2.68391	111.63065	6	Shop	Optik Internasional	Jl. Pangeran Diponegoro No.42
+-2.68399	111.62834	39	Restaurant	Warung Cak To	Kotawaringin Barat
+-2.68400	111.63374	25	School	Enter Driving	Jl. Pangeran Diponegoro
+-2.68402	111.63425	67	Other places	Rental mobil	Jl. Kawitan II No.19
+-2.68404	111.61797	28	Shop	ULUH ITAH screen printing	Jalan Perwira 12
+-2.68404	111.64490	64	Other places	CV. Forty Mahakarya Aprilindo	Jl. Kawitan Gg. Unta II No.70
+-2.68407	111.62776	55	Sport	Meratus Line PT	Jalan Hasanuddin 2
+-2.68408	111.62850	14	Hotel	Sampuraga Losmen	Jalan Domba
+-2.68411	111.63122	43	Other places	Gereja Imanuel Pangkalan Bun	Jalan Diponegoro Pangkalan Bun Kalteng
+-2.68413	111.63008	6	Pharmacy	Apotek Hasanudin	Jl. Hasanudin No.3 RT. 03, Sidorejo, Kec. Arut Sel., Kabupat
+-2.68415	111.64704	2	Restaurant	Borneo Swalayan	Jl. Kawitan I
+-2.68419	111.63696	39	Other places	Tk Islam Darul Ulum	Jalan Diponegoro 10
+-2.68420	111.63127	46	Car and motorbike	Yova Mitsubishi	Jalan Pangeran Diponegoro 18
+-2.68422	111.62039	27	Church	GPdI Bukit Hermon	Jl. Abdul Ancis
+-2.68441	111.64387	28	School	Lmki Pangkalan Bun	Pangkalan Bun
+-2.68443	111.64957	37	Restaurant	Pizza Qu	Jalan Pasanah 2
+-2.68445	111.63046	68	Car and motorbike	Bengkel mobil gumilang	Kotawaringin Barat
+-2.68445	111.63106	27	Restaurant	Ratu Cempedak	jalan A yani
+-2.68454	111.63103	28	Restaurant	The Seed	Jl. Diponegoro
+-2.68457	111.63120	68	Other places	Cahaya Interior	Jl. Pangeran Diponegoro No.40 RT.02
+-2.68457	111.63626	23	School	SMA ABDI Pangkalan Bun	Jalan Kawitan 34
+-2.68458	111.63633	46	School	Sma Swasta Katolik Santo Aloysius Gonzaga Pangkalan Bun	Jl. Kawitan I No.34
+-2.68459	111.63869	36	Travel	Borneo Hijau Travel	Jl. Kawitan I
+-2.68462	111.63100	8	Shop	I am Fashion Store pangkalanbun	Jl. Pangeran Diponegoro
+-2.68468	111.64494	44	Shop	Delta kaos p.bun	Gg. Onta III
+-2.68471	111.63332	37	Restaurant	Kedai Kimchi	Kotawaringin Barat
+-2.68472	111.63216	2	Hotel	Avilla Hotel	Jalan Pangeran Diponegoro 43
+-2.68477	111.63634	1	Restaurant	Borneo Supermarket	Jalan Kawitan 5
+-2.68477	111.63634	14	Hotel	Asrama Putra St. Aloysius Gonzaga Pangkalan Bun	Jalan Kawitan 34
+-2.68477	111.63634	70	Other places	SMAS Katolik St Aloysius Gonzaga Pangkalan Bun	Jalan Kawitan I 40
+-2.68492	111.63124	68	Other places	Surya Theatre	Jalan P Diponegoro
+-2.68494	111.63179	8	Hotel	Hotel Avilla	Jl. Pangeran Diponegoro No.81
+-2.68496	111.63535	4	Shop	Ponti Suri Teknik	Jl. Kawitan I
+-2.68496	111.63580	31	Pharmacy	Toko Obat Nanda Medica	Jl. Kawitan I No.48
+-2.68499	111.61957	43	Other places	PT Korindo Aria Bima Sari	Pangkalan Bun
+-2.68500	111.61635	21	Shop	Kencana Baru - Amang Sprei	Jl Sukma Aria Ningrat deretan Masjid Nurul Qolbi
+-2.68500	111.63140	26	Mosque	Masjid Al Amin	Jalan Pangeran Diponegoro, Pangkalan Bun, Sidorejo, Arut Sel
+-2.68508	111.63174	10	Car and motorbike	DUTA INDAH MOTOR Iskandar	JL.ISKANDAR
+-2.68519	111.63198	30	Restaurant	Toko Buah The Semongko	Kotawaringin Barat
+-2.68520	111.64787	24	School	SMK Negeri 1 Pangkalan Bun	Jl. Pasanah
+-2.68525	111.63200	35	Restaurant	Bubur Ayam Sindang Heula	Jl. Kawitan I
+-2.68533	111.63177	44	Shop	GAUL sport	Jl. Pangeran Diponegoro No.2
+-2.68539	111.63176	33	Clinic	Optik Satria	Kotawaringin Barat
+-2.68546	111.63100	31	Government office	Palang Merah Indonesia	Jalan Sultan Hasanuddin 45
+-2.68553	111.62576	2	School	Yanbu'ul Quran 6	gang seroja
+-2.68569	111.63081	34	Other places	Bunda Carpet Wash	jl.bhakti no.6, beklakang stadion sampuraga telp.08524906265
+-2.68588	111.63222	59	Other places	Vista Media Digital Printing	Jl. Pangeran Diponegoro
+-2.68597	111.62035	41	Other places	Home Club Febby	Jalan Abdul Ancis Kelurahan Mendawai Rt 10 dpn Puskesmas Men
+-2.68610	111.62928	14	Restaurant	Sampuraga Food Corner	Jl. Sutan Syahrir
+-2.68616	111.63245	53	Other places	Istana Arabian	Jl. Iskandar, Madurejo, Kec. Arut Sel., Kabupaten Kotawaring
+-2.68616	111.63296	27	Bank	Bank Pembangunan Daerah Kalimantan Tengah	Jalan P Diponegoro 112
+-2.68621	111.63216	33	Church	Gereja Kristen Evangelis	Jalan Pangeran Diponegoro, Pangkalanbun
+-2.68630	111.63088	4	Government office	Kantor Kelurahan Sidorejo	Jl. Kelinci
+-2.68631	111.62890	46	Other places	B & B Press	Jl Sutan Syahrir Kelurahan Sidorejo
+-2.68635	111.62948	37	Restaurant	Mie Ayam Sampuraga	Jl. Merpati, RT.008/RW.000
+-2.68635	111.63284	5	School	Untama (Universitas Antakusuma)	Jalan Iskandar 73
+-2.68636	111.64860	64	Other places	dika sticker	Jl. Pasanah
+-2.68637	111.62471	43	School	MIN Mendawai	Kotawaringin Barat
+-2.68637	111.62961	36	Restaurant	Mie Remaja	Jl. Kelinci
+-2.68638	111.63162	30	Restaurant	Delight House	Jl. Merpati No.36A
+-2.68638	111.65054	18	Church	GBI Bukit Sion	Gg. Rusa
+-2.68639	111.62907	2	Shop	Raja Murah Kalimantan Accessories	Jl. Sutan Syahrir No.38
+-2.68649	111.63271	24	Restaurant	Rumah Makan Dunia Laut	Jl. Pangeran Diponegoro No.61
+-2.68657	111.62082	34	Church	GPdI Korindo	Pangkalan Bun
+-2.68666	111.63306	14	Restaurant	Warung Giras	jln Diponegoro no51 seberang kuburan skip
+-2.68675	111.64898	46	Other places	Anita Medical Clinic	Ruko Jl. Pasanah sebelum SMK 1
+-2.68679	111.65141	39	Other places	Dusdusan Pangkalan Bun	Pangkalan Bun
+-2.68689	111.65123	6	Mosque	Masjid Baitul Hidayah	Pangkalan Bun
+-2.68698	111.65164	32	Hospital	Klinik Asih Husada	Jalan Pasanah
+-2.68701	111.64940	16	Shop	Butik Pasanah	Jl.Pasanah
+-2.68701	111.64940	31	Other places	Sumber Berkah Batako Dan Sumur Bor	jalan samari 2 .gang sirsak komplek sampuraga baeu
+-2.68711	111.64908	53	Other places	Majelis Rijalul Hikmah	Pangkalan Bun
+-2.68712	111.64925	37	Other places	Kawitan AC	Jl. Kawitan I No.RT.17
+-2.68739	111.62215	33	Restaurant	Pasar Korindo	Kotawaringin Barat
+-2.68739	111.62215	58	Other places	Pasar Korindo	Kotawaringin Barat
+-2.68743	111.63383	20	Car and motorbike	Tiga Berlian	Jl. Pangeran Diponegoro No.RT. 017
+-2.68762	111.65161	14	Bank	BCA KCP Pangkalan Bun WhatsApp:083826394555	Jl. Ahmad Yani RT. 015 RW. 004
+-2.68768	111.62406	52	Other places	Perumahan Bukit Asri	Kotawaringin Barat
+-2.68788	111.63378	21	Restaurant	Warung Mie Bakso & Ayam Jawa Indah	RT 01
+-2.68790	111.62216	71	Other places	Waringin Jaya Percetakan	Jalan Pakunegara
+-2.68790	111.63088	28	Shop	Bengkel Spesialis AC Mobil Pangkalan Bun	Jalan Ahmad Yani 19
+-2.68795	111.62780	7	Government office	Kantor Bupati Kotawaringin Barat	Jalan Sutan Syahrir Madurejo Kec. Arut Sel
+-2.68796	111.63007	28	Other places	OF-UK Indonesia	Jl. Merak No.67, RT.08
+-2.68796	111.64960	26	Restaurant	Rumah Makan Mamah Novi	Jalan Pasanah 12A
+-2.68808	111.62738	23	Restaurant	RM Kartosuro	Jalan Sudirman
+-2.68811	111.63094	28	Sport	Gedung Olahraga Koni	Kotawaringin Barat
+-2.68817	111.63336	14	Restaurant	Tahu Campur dpn Wrg. Fadila	Jln. Hasanudin
+-2.68820	111.63393	26	Car and motorbike	Dealer Mitsubishi PT Murni Berlian Motors	Jl. Pangeran Diponegoro No.RT. 012
+-2.68822	111.62273	70	Other places	LYZA Indonesia	Jalan Samari 2
+-2.68825	111.63394	51	Other places	Mitsubishi Pangkalanbun	Jl. Pangeran Diponegoro No.RT. 012, Sidorejo, Kec. Arut Sel
+-2.68827	111.62724	28	Shop	Toko Nashwa Collection	Jalan Jend. Sudirman
+-2.68838	111.62807	19	Government office	KPKNL PangkalanBun	Jl. Sutan Syahrir No.46
+-2.68840	111.62200	32	Shop	Permata Kecubung Toko	Jalan P Ratuanom Kusumayudha 5
+-2.68842	111.62817	6	Government office	Dinas Ketahanan Pangan	Jl. Sutan Syahrir No.47
+-2.68846	111.65219	31	School	TK Permata Bangsa	Jl. Pasanah Gg. Banteng 4
+-2.68857	111.62823	14	Cafe	Es Teh S.O.L.O Pangkalanbun	Jl Sutan Syahrir Kelurahan Sidorejo
+-2.68859	111.62694	43	Beauty and barber	Tiara Day and Spa	Jl. Jenderal Sudirman Depan SDN 02 No.06
+-2.68859	111.62847	16	Government office	Dinas Perindustrian Perdagangan Koperasi dan UKM	Jalan Sultan Syahrir 62
+-2.68870	111.63271	31	Sport	Gedung Olahraga Bulutangkis Prima	RT.03
+-2.68873	111.62182	20	Government office	Kantor Kementerian Agama Kab. Kotawaringin Barat	Sutan Syahrir no 38. Kode pos 74111
+-2.68878	111.62211	41	Shop	Matahari Toko	Jalan Pra Kusumayudha 38
+-2.68880	111.62245	58	Other places	Bangun Jaya Alam Permai	Jalan P Banteng Amin Jaya, Sidorejo, Arut Selatan, Pangkalan
+-2.68882	111.62232	23	Hospital	Rumah Sakit Umum Daerah Sultan Imanuddin	Jalan Sultan Imanuddin, Pangkalan Bun
+-2.68882	111.62237	51	Other places	Mitra Intertrans Forwarding PT	Jalan Sultan Hasanuddin 1
+-2.68882	111.63543	6	Shop	Dwijaya atk	Jalan Pangeran Diponegoro 54B
+-2.68886	111.62933	9	Government office	Dinas Tenaga Kerja dan Transmigrasi	Jl. Sutan Syahrir No.28
+-2.68894	111.62234	7	School	Sekolah Dasar Negeri 01 Mendawai	Jalan Amir Hamzah, Mendawai, Arut Selatan, Pangkalanbun
+-2.68897	111.62695	26	School	SD Negeri 2 Sidorejo	Jl. Jenderal Sudirman
+-2.68902	111.63503	55	Other places	AhliWeb.com	Jalan Sutan Sahrir 11
+-2.68906	111.62169	10	Shop	Firdaus Jewellery Store	Jalan Belimbing Manis Raja Kec. Arut Sel
+-2.68907	111.63478	-22	Gas station	SPBU Pangeran Diponegoro	Jl. Pangeran Diponegoro
+-2.68908	111.62266	33	Restaurant	Pelangi Supermarket	Jalan Prakusumayudha 29 Arut Selatan
+-2.68912	111.62258	64	Other places	Sasana Sahabat Kompak Jaya	JL. Alipandi Sarjen, No. 60 RT 009, Raja, Arut Selatan, 7411
+-2.68914	111.64919	62	Other places	Pulau Baru PT	Jalan Pasanah
+-2.68919	111.62244	30	Government office	TK Mujahidin	Jalan Dah Hamzah Mendawai Arut Selatan
+-2.68920	111.62183	46	Restaurant	Padang Beringin Rumah Makan	Jalan Udan Said, Baru, Arut Selatan, Pangkalanbun
+-2.68920	111.62960	39	Other places	Kantorpos Pangkalan Bun	Jl. Sutan Syahrir No.26
+-2.68926	111.62243	39	Hotel	Sampuraga Losmen	Jalan Domba
+-2.68932	111.62280	62	Other places	TPA Nurul Hidayah	Jalan Abdul Ancis
+-2.68934	111.64906	62	Other places	Commerce Finance PT	Jalan Pasanah 116
+-2.68946	111.62938	42	Other places	Kantor PWI Kotawaringin Barat	Kotawaringin Barat
+-2.68953	111.63017	7	Government office	Badan Pendapatan Daerah	Jl. Sutan Syahrir No.22
+-2.68961	111.64939	23	Cafe	Pondok Es Teler 116	Jl. Pasanah No.116 kel
+-2.68973	111.63499	28	Shop	Optik Universal	Jl. Pangeran Diponegoro
+-2.68975	111.62783	26	Restaurant	Barbeque TYO	Jalan Padat Karya, Gang Kemiri No 84. kelurahan Sidorejo
+-2.68980	111.62988	30	Other places	Labkesda Kobar	Jl. Sutan Syahrir No.27
+-2.68987	111.64918	39	Other places	Marketing Bfi Finance Cabang Pangkalan Bun	Jalan Pasanah 1
+-2.68988	111.62637	2	Restaurant	Toko Shiety Snack	Jl. Jenderal Sudirman
+-2.68993	111.62836	45	Shop	Look Ayu Butik	Jl. Padat Karya
+-2.68996	111.63112	39	Other places	Pengadilan Negeri Pangkalan Bun	Jalan Sutan Syahrir 16
+-2.68998	111.63011	8	Government office	Dinas Pemuda dan Olahraga	Jl. Sutan Syahrir No.62
+-2.68999	111.63122	43	Government office	IAD Daerah Kotawaringin Barat	Jalan Sutan Syahrir 16
+-2.69006	111.64854	18	Church	GPdI Pasanah	Jl. Pasanah Gg. Pisang
+-2.69007	111.63194	7	Restaurant	Halal Mart HNI Pangkalan Bun	JL.Pangeran Diponegoro RT.01 Kelurahan Madurejo Pangkalan Bu
+-2.69015	111.63010	18	Government office	Kantor Kementerian Agama Kab. Kotawaringin Barat	Jalan Sultan Syahrir 62
+-2.69021	111.63493	8	Shop	Berkat Istana Digital Print dan Toko Bunga	Jl. Pangeran Diponegoro No.21, RT.01
+-2.69024	111.63095	24	Restaurant	Sampuraga lama	Jl. Sutan Syahrir
+-2.69025	111.62543	66	Other places	Praktek Umum dr. Lilik S. Umroh	Jl. Jenderal Sudirman
+-2.69025	111.62833	17	Shop	Raja Murah Kalimantan	BUTIK LIA, Toko Raja Murah Kalimantan Alamat : Belakang kant
+-2.69029	111.63153	28	Other places	Perpustakaan Daerah Kotawaringin Barat	Jalan Sutan Syahrir 16
+-2.69035	111.62843	5	Shop	Andesko Accesories Hp	Jl. Padat Karya
+-2.69037	111.63112	9	Government office	Dinas Perindustrian dan Perdagangan Kotawaringin Barat	Jalan Sutan Syahrir 26
+-2.69052	111.63525	35	Other places	Toko Karima	Jl. Pangeran Diponegoro
+-2.69052	111.63525	45	Shop	Toko Karima	Jl. Pangeran Diponegoro
+-2.69053	111.62811	30	Restaurant	Garden Steak Pangkalan Bun	Jl. Padat Karya
+-2.69054	111.64105	70	Other places	MIS Nurul Islam	Jl. H Jl. Maid Badir No.Rt. 10
+-2.69058	111.63525	50	Beauty and barber	MHS Barbershop	Kotawaringin Barat
+-2.69058	111.64915	16	School	TK Palapa	Pangkalan Bun
+-2.69064	111.62794	26	Restaurant	Mie Ayam Super Power	Jl. Padat Karya
+-2.69067	111.64983	47	Other places	PT Putra Niaga Sejahtera	Kotawaringin Barat
+-2.69070	111.63195	31	Government office	Kantor BKD Kotawaringin Barat	Kotawaringin Barat
+-2.69076	111.63538	17	Restaurant	Pizza Hut Indonesia (Official)	Jalan Iskandar 3
+-2.69086	111.63210	27	Government office	Badan Kepegawaian Kabupaten Kotawaringin Barat	Jl. Sutan Syahrir
+-2.69088	111.63524	15	Car and motorbike	Shooting21	Jalan AH Nasution 92
+-2.69088	111.63524	18	Beach	Pantai Kita Sabuai	Desa Sabuai
+-2.69088	111.63524	33	Travel	Tanjung Puting National Park	Central Borneo
+-2.69088	111.63524	43	Shop	Quabena	online
+-2.69088	111.63524	46	Hotel	Guest House Bu Slamet	D/a gang matoa depan pakultas hukum
+-2.69088	111.63524	47	Shop	Borneo Rak Kalteng	Jl. Iskandar, Madurejo, Kec. Arut Selatan
+-2.69088	111.63524	51	Other places	Apt Antares Farma	Jalan Kawitan II 36
+-2.69088	111.63524	69	Other places	okoktaviasr	gang pulut RT.006
+-2.69089	111.63100	22	Travel	Come2borneo	Gurita I 38X
+-2.69089	111.63100	49	Other places	Kota manis pangkalanbun	jln pangeran Antasari
+-2.69089	111.63100	53	Other places	gubux_store_pangkalanbun	(SEVENDAY STORE) alamat rambutan kelurahan sidorejo
+-2.69102	111.63020	30	Other places	Laboratorium Klinik Terra	Jl. Sudirman SH No.3
+-2.69105	111.64915	3	Cafe	Kopi Petik Cafe	Jl. Pasanah
+-2.69110	111.63258	18	Government office	UDD PMI Cab Kotawaringin Barat	Jalan Sultan Syahrir 17
+-2.69114	111.63544	4	Restaurant	Barokah Bakery	Jalan Diponegoro 22A
+-2.69118	111.61917	49	Other places	Iskandar Airport, Pangkalanbun	palangkaraya
+-2.69119	111.63547	36	Pharmacy	Toko Obat Surya Sehat	Jl. Pangeran Diponegoro
+-2.69120	111.63367	42	Other places	Tk Islam Darul Ulum	Jln.P.Diponegoro RT.01 Kel.madurejo,Kec.Arut Selatan ,P.Bun
+-2.69123	111.64899	21	Pharmacy	Apotek Nur Rahmah	Jalan Pasanah Madurejo Kec. Arut Sel
+-2.69124	111.63580	21	Restaurant	Depot Sate Solo	Jl. Pangeran Diponegoro
+-2.69131	111.63054	27	Hospital	Vvip Kebidanan Rsud Sultan Imanuddin Pangkalan Bun	Kotawaringin Barat
+-2.69131	111.64502	7	Sport	Class Billiard	Jl. Alpukat
+-2.69147	111.63244	10	Hospital	RS Umum Daerah Sultan Imanuddin-ER	Pangkalan Bun
+-2.69150	111.63621	23	Shop	Barata Department Store	Madurejo South Arut
+-2.69160	111.63388	20	Government office	Protokol dan Komunikasi Setda Kobar	Jalan Sutan Syahrir 2
+-2.69164	111.63338	2	Government office	Dinas Sosial Kabupaten Kotawaringin Barat	Jl. Sutan Syahrir
+-2.69170	111.62578	38	Other places	SMK Muhammadiyah Pangkalan Bun	Pangkalan Bun
+-2.69173	111.62567	27	Shop	Fefa Grosir Acc Murah Pbun	Jalan Jenderal Sudirman
+-2.69183	111.62897	39	Other places	Kantor BPJS Kesehatan Pangkalanbun	Jl. Sudirman SH
+-2.69184	111.63113	28	Other places	RSUD Sultan Imanuddin Pangkalan Bun	Jalan Sultan Syahrir 17
+-2.69189	111.63575	4	Bank	Bank Kalteng Cabang Pangkalan Bun	Jl. Pangeran Diponegoro No.42, RT.01
+-2.69192	111.63652	3	Shop	toko perlengkapan hidroponik dan distributor NASA pangkalanBun	Jl. Iskandar No.39
+-2.69197	111.64821	49	Other places	Ladiesv antipelakor	Jalan Pasanah 2
+-2.69201	111.63300	16	Government office	Samsat Pangkalan Bun	Jalan Sutan Syahrir 16
+-2.69206	111.63334	13	Cafe	Sultan Cafe & Resto	Jalan Sutan Syahrir, Madurejo, Arut Selatan, Kotawaringin ba
+-2.69209	111.62630	27	Other places	Plasa Telkom Pangkalan Bun	Jl. Kasan Rejo Street
+-2.69215	111.64769	60	Other places	Warung Grafis	Jl. Pasanah
+-2.69220	111.64806	1	School	SMP Negeri 2 Arut Selatan	Jl. Pasanah No.26 Kel
+-2.69221	111.63351	5	Shop	Mebel Al Amin	Jl. Sutan Syahrir
+-2.69226	111.63643	30	Other places	Duta Phone Service HP	Jl. Iskandar No.42
+-2.69228	111.63692	29	Other places	Rumah Sakit Harapan Insani	Jl. Iskandar No.88
+-2.69231	111.63591	42	Other places	Diamedia	Jl. Sutan Syahrir
+-2.69239	111.63437	7	Government office	Kantor Bupati Kotawaringin Barat	Jalan Sutan Syahrir Madurejo Kec. Arut Sel
+-2.69241	111.63694	43	Other places	GraPari Telkomsel	Kotawaringin Barat
+-2.69250	111.63380	28	Other places	INTAN Bakery Pangkalan Bun	Jalan Sultan Syahrir 62
+-2.69252	111.63700	28	Shop	tap_pangkalanbun	Jalan Iskandar 99
+-2.69253	111.63701	2	Cafe	Oikos Cafe	Jl. Iskandar No.111
+-2.69255	111.63749	3	Restaurant	Quizas Resto Cafe	Jl. Iskandar No.15
+-2.69261	111.63855	29	School	SD Negeri 3 Madurejo	Jl. Iskandar
+-2.69263	111.63680	11	Pharmacy	Apotek Iskandar	Jalan Iskandar 99
+-2.69268	111.63764	14	Restaurant	Arsela Hotel Pangkalan Bun	Jalan Iskandar 15
+-2.69278	111.63143	13	Hospital	Paviliun Akasia	Madurejo South Arut
+-2.69281	111.63386	25	Government office	KPPN Pangkalan Bun	Jl. Sutan Syahrir No.9
+-2.69283	111.63727	47	Other places	Menara Agung Halim Land	Jalan Iskandar 2D
+-2.69284	111.63272	50	Other places	SMK Bhakti Indonesia Medika	Jl. Sutan Syahrir No.11
+-2.69284	111.63272	50	Other places	Smks Bhakti Indonesia Medika	Jalan Kawitan 2 7
+-2.69285	111.61409	3	School	SDS Alam Bina Insan	Jalan Cilik Riwut 4
+-2.69286	111.63291	2	School	STIKES Borneo Cendekia Medika	Jl. Sutan Syahrir No.11
+-2.69289	111.63519	33	Government office	Badan Pengelola Keuangan dan Aset Daerah Kotawaringin Barat	Jl.Sultan Sahrir
+-2.69296	111.63557	33	Government office	Dinas Pendidikan dan Kebudayaan Kabupaten Kotawaringin Barat	Jl. Sutan Syahrir
+-2.69298	111.63757	27	Shop	Galery Kecubung Borneo	Jl. Iskandar No.64
+-2.69302	111.63535	9	Government office	Bpkad Kobar	Jalan Sultan Syahrir 41
+-2.69303	111.63404	22	Government office	Dinas PU Kotawaringin Barat	Pangkalan Bun, Jl. Sutan Sharir
+-2.69308	111.62730	7	Restaurant	Khadeejah Bakery	Jl. Kasan Rejo No.76
+-2.69310	111.61957	46	Other places	Perumahan sunrase garden	Gg. Sunrise 3
+-2.69318	111.63789	27	Government office	Kantor Kelurahan Madurejo	Kotawaringin Barat
+-2.69326	111.61971	22	Restaurant	Kurma muda pangkalan bun	Jln. Iskandar
+-2.69330	111.63105	39	Shop	NaraCollectionn Store	Jalan Sultan Imanuddin Belakang Kantor Samsat. Ruko Hijau Ki
+-2.69337	111.61749	31	Restaurant	Wiwit bakul sayur	Jl Cilik Riwut 1 Rt 14 kelurahan sidorejo rumah 87, Dekat mu
+-2.69342	111.63747	2	Shop	Datuvapordistribution	jl. Iskandar RT.07 Madurejo, Pangkalanbun, Kotawaringin Bara
+-2.69347	111.63979	60	Other places	NOAH Vetcare Pangkalan Bun	Jalan Malijo 15
+-2.69348	111.63750	2	Restaurant	Dunia Keramik	Jl. Iskandar (Sebrang Samudra Ban)
+-2.69352	111.62495	52	Other places	honda_suryautamaputra	Jalan Jenderal Sudirman 45
+-2.69352	111.62730	10	Shop	AA Furniture Pbun	Kotawaringin Barat
+-2.69356	111.63759	30	Restaurant	Kedai Buncu	Jalan Iskandar
+-2.69359	111.63412	5	Government office	Kantor Imigrasi Kelas III TPI Kotawaringin Barat	Edy Suwargono No. 1
+-2.69364	111.63926	15	Restaurant	Marunting Catering	Jl. Malijo
+-2.69374	111.63000	15	Shop	Salsabila Jewelry	Jalan Sultan Imanuddin Madurejo Kec. Arut Sel
+-2.69374	111.65250	18	Sport	GOR Agape	Jl. Patahu
+-2.69376	111.63791	42	Shop	Al Qirani Store	Jl. Iskandar
+-2.69377	111.63930	20	Shop	Borneo Store Pangkalan Bun	Samping Plaza Optik & Optik Universal, Jl. Pangeran Diponego
+-2.69379	111.62499	7	Restaurant	Simpang Penantian Bamban	Jl. Jenderal Sudirman
+-2.69383	111.64221	10	School	Rumah Belajar Sega	Madurejo
+-2.69390	111.63826	33	Restaurant	Edam Burger	Iskandar Street
+-2.69398	111.62975	48	Shop	Soleha Socks	Jl. Sultan Imanuddin
+-2.69418	111.62883	9	Shop	Giana Kids and Baby	Jl. Sultan Imanuddin
+-2.69425	111.61919	3	Shop	Shiety Shop and Snack	Jl. Cilik Riwut 1 Gang Fatahillah 2, Perumahan Sunrise Garde
+-2.69428	111.63943	40	Other places	BPJS Ketenagakerjaan Kantor Cabang Pangkalan Bun	Pangkalan Bun
+-2.69432	111.62070	45	Other places	Perumahan Sunrise Garden no.71B Gg.Sunrise XI	Jl. Jendral Sudirman Gg. Tiung Perumahan Sunrise Garden 11
+-2.69433	111.62108	8	Restaurant	Lesehan Rumah GELAGA	Jl. Jenderal Sudirman Gg. Tiung
+-2.69433	111.63866	13	Bank	Bank BTN KCP Pangkalan Bun	Jl. Iskandar Street
+-2.69437	111.63866	4	Clinic	Al Kids Center	Jl. Iskandar
+-2.69443	111.64507	14	School	SMP 2	Jalan Pasanah
+-2.69447	111.62517	3	Government office	Lembaga Pemasyarakatan Klas Iib Pangkalan Bun	Jalan Jenderal Sudirman 51
+-2.69448	111.65131	31	Shop	TOKO KITA	Jl H Mustalim Deltamas No.4
+-2.69455	111.63851	20	Restaurant	Bakso Moro Seneng	Jalan Iskandar
+-2.69475	111.63914	35	Car and motorbike	Suzuki Delta Pangkalan Bun	Jalan Iskandar 5
+-2.69481	111.63874	22	Cafe	Retorika Coffe	Jl.iskandar Dpn Ktr.bpjs
+-2.69484	111.62782	16	Church	Gereja GKE Maranatha	Jl. Kasan Rejo Street
+-2.69494	111.64182	28	Shop	Poliklinik RSUD Sultan Imanuddin	Pangkalan Bun
+-2.69495	111.62447	29	Mosque	Masjid DARUL FAIDZIN	Perumahan BAMBU KUNING
+-2.69496	111.63910	29	Restaurant	Rumah Makan Sederhana	Jembatan Menuju Kolam
+-2.69497	111.64181	58	Other places	KPAD Kab KOBAR	Pangkalan Bun, KOBAR
+-2.69499	111.63876	54	Other places	Kantor Notaris PPAT Muhammad Ramdhanie	Jl. Iskandar
+-2.69500	111.64175	29	Mosque	Masjid AN-NUR	Jalan Moestalim
+-2.69508	111.64349	5	Restaurant	Borneo Supermarket	Jl.Pasanah, Kel Madurejo Kec.Arut Selatan
+-2.69519	111.64338	63	Beauty and barber	Lienda salon & spa	Jl. Malijo No.RT 13
+-2.69521	111.63911	17	Shop	Pegadaian Pangkalan Bun	Jl. Iskandar
+-2.69534	111.64154	47	Travel	Wisata Bugamraya	Pangkalan Bun
+-2.69544	111.63896	24	Mosque	Masjid Al Istiqomah	Iskandar Street
+-2.69553	111.62361	9	Restaurant	warung geprek DPR	Jl. Jenderal Sudirman
+-2.69556	111.64128	26	Cafe	Warmerce	Jl. Malijo, Jl. LKMD 1 Jl. Jati No.12
+-2.69557	111.62320	43	Other places	Pangkalanbun, Kotawaringin Barat	Pangkalan Bun
+-2.69563	111.63923	24	Restaurant	Warung Sate Ayayan	Jl. Iskandar
+-2.69564	111.62760	14	Sport	Substokist Mci Pbun	ktr.plaza telkom/ aldo net bamban samping plaza, Jl. Kasan R
+-2.69572	111.64419	68	Other places	Ade Pajar Pirdianto	Jalan Malijo 1
+-2.69574	111.64443	31	Restaurant	Pondok Nasi Pecel dan Es Puter Bu Rahayu	Jl. Malijo No.RT. 14
+-2.69578	111.65122	49	Other places	SDIT Al-Manar	Jl. Haji Moestalim, RT.16/RW.04
+-2.69582	111.62753	61	Other places	LBD Sinar Putih	Jl. Kasan Rejo No.2
+-2.69582	111.65127	29	Other places	Sekolah Islam Terpadu Al Manar	Jl. Haji Moestalim, RT.16/RW.04
+-2.69589	111.64315	57	Other places	Perum Kelapa Gading	Gang Kelapa Gading
+-2.69590	111.63901	6	Restaurant	Terpal	Jln. Iskandar
+-2.69601	111.62053	35	Mosque	Masjid Al Aqsha	Sidorejo, South Arut
+-2.69610	111.64252	6	Shop	briyanelektronikpangkalanbun	Jalan Pasir Panjang 3
+-2.69624	111.64375	41	Car and motorbike	Carwash Alfa	jln malijo
+-2.69632	111.64481	8	Shop	Start Cell	Jl. Malijo
+-2.69635	111.62794	14	Cafe	Ada Kopi	Jl. Ahmad Wongso II https://maps.app.goo.gl/RfHvU9uQoUgg7Yk1
+-2.69635	111.62823	33	Beauty and barber	Potong Rambut Empat Mata	Jl. Kasan Rejo No.2
+-2.69637	111.65109	16	School	SMPIT Al-Manar Pangkalan Bun	Pangkalan Bun
+-2.69643	111.63933	19	Cafe	Angkringan Gaul	Jl. Iskandar
+-2.69654	111.62752	66	Other places	Pijat Urat Kebugaran Pak Tris	Jl. Ahmad Wongso
+-2.69663	111.63823	3	Cafe	Teras Kopi Pangkalan Bun	Jl. Delima No.32
+-2.69672	111.64259	32	Minimarket	Toko Zimam	8f68965b46b2ca3
+-2.69673	111.62121	67	Other places	PT Griya Indah Khatulistiwa 🏡	Jalan Tjilik Riwut II 8
+-2.69673	111.62121	68	Other places	SD Negeri 5 Sidorejo	Jalan Tjilik Riwut II 8
+-2.69677	111.64742	8	Cafe	Pondok Pempek Palembang Lintang Milenial	Jl. H. Moestalim
+-2.69707	111.63598	54	Other places	Delima Residence (Kost Exclusive)	Kotawaringin Barat
+-2.69715	111.63927	33	Shop	Mahodenk Hero	Jalan Iskandar Madurejo Kec. Arut Sel
+-2.69715	111.64501	26	School	LMKI	Jalan Malijo 42
+-2.69715	111.64501	42	Other places	Fakultas Pertanian, Untama Pangkalan Bun	Jalan Malijo 42
+-2.69715	111.64501	56	Other places	Graha Hastina	Jalan Malijo 42
+-2.69730	111.62182	70	Other places	Ari Bird Farm	Jl. Kasan Rejo 3
+-2.69734	111.64493	2	Hospital	RS Citra Husada, Pangkalan Bun	Jalan Malijo 42
+-2.69734	111.64524	20	Hospital	Halaman Rumah Sakit Citra Husada Pangkalan Bun	Pangkalan Bun
+-2.69736	111.62296	47	Shop	Yesatria	Jl.Rajawali rt 22 Sidorejo
+-2.69789	111.64052	38	Restaurant	ADN sayur	Jl.Iskandar Madurejo Gg.Sayur
+-2.69790	111.61752	4	Hotel	Almas Guest House Syariah	Jl. Jenderal Sudirman
+-2.69806	111.63573	41	Clinic	Praktek Dokter Gigi Noormaya Sari	Kotawaringin Barat
+-2.69828	111.63985	4	Restaurant	Resto Kita Jua	Jl. Iskandar
+-2.69836	111.64175	36	Mosque	Mushollah Al-Utsman	Jalan Malijo 42
+-2.69845	111.64765	18	Hotel	Perumahan Griya Rasa Permai	Unnamed Road
+-2.69873	111.64436	18	Bank	BMT Bina Muslim Mandiri	Jalan Malijo 42
+-2.69885	111.62360	7	Shop	Nashwa Collection	Jl. Rajawali 3
+-2.69898	111.63998	3	Shop	Datuvapordistribution	jl. Iskandar RT.07 Madurejo, Pangkalanbun, Kotawaringin Bara
+-2.69898	111.63998	6	Cafe	IKC	Bundaran Pancasila
+-2.69899	111.61314	25	Church	Pondok Pesantren Haddadil Qulub	Kotawaringin Barat
+-2.69904	111.63346	22	Shop	BeeBee Kidswear	Jl. Delima
+-2.69909	111.63142	19	Shop	Bakul Buku Pangkalan Bun	Jl. Delima Perum Griya Mentari No.4, RT.8
+-2.69915	111.63367	39	Other places	Kantor Notaris & PPAT Ardhi Harpo, S.H., M.Kn	Jl. Delima
+-2.69931	111.61696	33	Restaurant	BBQ Kedai nunaa	Jl. Jenderal Sudirman, RT.15/RW.no 46
+-2.69936	111.63361	14	Sport	Juvenza Futsal	Jl. Delima, RT.008/RW.003
+-2.69945	111.64011	12	Restaurant	Rumah Cemilan	Jl. Iskandar RT 17 (depan musholla kompi) Kel. Madurejo Kec
+-2.69945	111.64474	16	Shop	ponsel_js	jl.malijo\n
+-2.69946	111.64455	35	Other places	Teras Kopi Pangkalanbun	Jl. Malijo, Madurejo, Arut Sel., Kabupaten Kotawaringin Bara
+-2.69949	111.64017	59	Other places	Armada Finance	Jl. Iskandar
+-2.69951	111.64471	21	Hotel	Makarim Guest House Syariah	Jl. Malijo
+-2.69971	111.63966	8	School	SD Negeri 02 Madurejo	Jalan Iskandar, Madurejo, Arut Selatan, Pangkalanbun
+-2.69971	111.63988	66	Other places	Koperasi Telkomsel	Jalan Iskandar
+-2.69971	111.64789	26	Cafe	Kahawa Coffee Roastery	Jl. Pancasila
+-2.69976	111.64501	30	Sport	Planet Futsal	Jl Malijo
+-2.69991	111.64030	21	Shop	Andesko Acslesories HP	Jl. iskandar
+-2.69991	111.64030	24	Hotel	Mimi Guest House Syariah Pangkalan Bun Kotawaringin Barat Kalimantan T	jln Iskandar Madurejo km 165 Komplek SPBU Panjung
+-2.69991	111.64030	28	Cafe	Tagukopi	Jl. Iskandar\n
+-2.69991	111.64030	38	Other places	Green Aquarium	Jl. Iskandar

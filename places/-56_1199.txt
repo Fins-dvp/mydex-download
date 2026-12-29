@@ -1,0 +1,893 @@
+-5.50064	119.92556	3	Minimarket	Hafris midi	Jl. Poros Sinoa Depan SD Inpres
+-5.50087	119.92516	6	School	SD Inp. Sinoa	Jl. Poros Sinoa No.17
+-5.50109	119.98471	73	Other places	Cv. Sipappa' Farm	Teko, Desa Mappilawing Kecamatan Eremerasa Kabupaten Bantaen
+-5.50113	119.92580	51	Other places	TBM Paladang	Janna-jannaya, Desa Bonto Majannang, Kecamatan Sinoa, Kabupa
+-5.50148	119.92515	28	Restaurant	Pasar Kecamatan Sinoa	Bantaeng
+-5.50155	119.92356	40	Other places	Puskesmas Sinoa	Bonto Maccini Sinoa
+-5.50206	119.99377	11	Government office	Kecamatan Gantarang Keke	Kecamatan Gantarang Keke, Kabupaten Bantaeng, Propinsi Sulaw
+-5.50311	119.99841	27	Mosque	Musholla Nurul Marhamah	Dongkokang
+-5.50364	119.99826	4	Park	Taman Yuhyi	Jl. Poros Ermes
+-5.50445	119.95399	14	Mosque	Samata Kelurahan Karatuang	Samata, Karatuang
+-5.50632	119.99725	28	School	SD Inpres Lonrong	Bantaeng
+-5.50805	119.98314	27	School	SD Neg.11 Sarroanging	Bantaeng
+-5.51084	119.92166	41	Other places	Moncong Pontoatu	Bantaeng
+-5.51275	119.99477	12	Government office	Kantor Desa lonrong	Desa Lonrong Kec. Eremerasa Kab. Bantaeng
+-5.51320	119.90890	37	Other places	Balang Sinoa	
+-5.51348	119.97928	39	Other places	Lapangan Pullaweng	Pullaweng
+-5.51365	119.99368	49	Other places	SD Negeri 16 Lonrong	Bantaeng
+-5.51380	119.94476	49	Other places	Air Terjun Bisappu, Bantaeng	
+-5.51394	119.95357	29	Mosque	Masjid Nurul Muminin	Jalan Giring-Giring, Karatuang, Bantaeng, Karatuang, Kec. Ba
+-5.51437	119.97900	13	School	SMA Negeri 1 Eremerasa	PULLAUWENG
+-5.51464	119.97933	40	Other places	Btn Griya Eremerasa Permai	Pallowweng
+-5.51474	119.98090	1	School	SMPN 1 Eremerasa	Jl. Pahlawan Pullauweng
+-5.51519	119.90985	61	Other places	SD INPRES Salluang	Bonto salluang
+-5.51519	119.99102	14	Restaurant	Roemah Roti Bantaeng	Bonto Lonrong Desa Lonrong
+-5.51535	119.99137	48	Other places	PT. Karunia Tirtamas Abadi	Kp Bontolonrong
+-5.51559	119.98828	21	Shop	Nara Sound System Electone	Bantaeng
+-5.51564	119.98828	28	Mosque	Masjid Nurul Jamaah	Bantaeng
+-5.51586	119.98758	31	Beauty and barber	Salon Jeng Ayu	Jl. Poros Ermes
+-5.51688	119.98045	16	Government office	Pullauweng Desa Ulugalung Kec. Eremerasa Kab. Bantaeng	Pullauweng kecamatan ere meresa
+-5.51753	119.95751	5	School	Ahlu Shuffah Darul Arqam Muhammadiyah	Jalan Ke Kp Allu
+-5.51779	119.95766	41	School	SMP Ahlu Shuffah Muhammadiyah Karatuang	Jl. Poros Allu - Karatuang
+-5.51806	119.98033	42	Other places	TK Negeri Pertiwi Pullauweng	Bantaeng
+-5.51851	119.96896	63	Other places	Sd Neg 12 Ulugalung Kec. Eremerasa	Bantaeng
+-5.51860	119.97894	1	Government office	Kantor Camat Eremerasa	Jl. Mawar
+-5.51863	119.97900	42	Other places	Sekolah Dasar Inpres Pullauweng	Pullauweng,kec Eremerasa Kab.Bantaeng
+-5.51878	119.97939	16	Mosque	Masjid Raya Nurul Qalam	Jl. Al Muhajirin Pullauweng
+-5.51910	119.97952	16	Government office	Pullauweng Desa Ulugalung Kec. Eremerasa Kab. Bantaeng	Pullauweng kecamatan ere meresa
+-5.51972	119.96004	35	Mosque	Masjid Lailatur Qadri	Kayu Loe, Bantaeng Sub-District
+-5.52018	119.93413	28	Sport	Borong Ganjeng	Bantaeng
+-5.52209	119.97801	34	Cafe	Warkop Atiga	Bantaeng
+-5.52300	119.97659	33	Hotel	Dapoko	Jl. Ke Kp. Dapoko
+-5.52334	119.97716	30	Other places	Mts As'adiyah Dapoko	Dapoko Desa Ulugalung Kecamatan Eremerasa
+-5.52492	119.97543	53	Other places	Rumah jamur	Dapoko Desa Ulugalung kec Eremerasa\n\n
+-5.52549	119.94290	56	Other places	BTN Graha Pesona Mangarabbe	Bantaeng
+-5.52629	119.96209	23	School	Ahlu Shuffah Darul Arqam Muhammadiyah	Jalan Ke Kp Allu
+-5.52637	119.94344	26	School	SD Inpres Mangngarabbe	Jalan Kel. Bonto Rita
+-5.52704	119.99659	56	Other places	LukFih Komputer	Bantaeng
+-5.52784	119.99885	49	Other places	Pupuk Paten Viral	BATUKARAENG
+-5.52886	119.94894	22	Shop	JS salempang wisuda express	Jl. Kareng Kasia Kel. Bonto Rita Perumahan Bukit Tomuda Reso
+-5.53019	119.90313	17	Government office	Kecamatan Bissappu	Kecamatan Bissappu, Kabupaten Bantaeng, Propinsi Sulawesi Se
+-5.53019	119.90313	18	Restaurant	AINUN Laundry BTN KAILI	Btn. Aura Mustika Kaili Blok A/3
+-5.53019	119.90313	34	Other places	BTN Bukit Indah Assalam	Jl. Poros Permandian Air Terjun Bissappu, Bontolebang
+-5.53019	119.90313	36	Other places	Percetakan IdPrinting	Bantaeng
+-5.53019	119.90313	39	Beauty and barber	ADHY Barber Shop	Jl.Monginsidi 2 Be'lang,Bissappu
+-5.53019	119.90313	49	Other places	LBH Butta Toa Bantaeng	BTN SASAYA BLOK A5 No.9 Kel. Bontosunggu, Kec. Bissappu
+-5.53019	119.90313	50	Other places	Ilham Laundry, Jl. Pahlawan Cabodo	Bantaeng
+-5.53020	119.94751	42	Other places	Btn Tomuda	Talak Talak Kelurahan Bonto Rita
+-5.53127	119.94305	50	Other places	Perumahan Bukit Villamas	Unnamed Road
+-5.53177	119.94304	7	Mosque	Masjid Shiratal Mustaqim	Bonto Rita Bissappu
+-5.53262	119.93935	18	Government office	Dinas Pekerjaan Umum Dan Penataan Ruang Kabupaten Bantaeng	Jl. Lkr. Barat, Bonto Atu, Bissappu, Kabupaten Bantaeng, Sul
+-5.53283	119.94778	30	Other places	Wahdah Islamiyah Bantaeng	Jl. Bakri Kampung Kayangan
+-5.53373	119.94710	54	Other places	Majelis zikir Bantaeng	Bantaeng
+-5.53389	119.94495	36	School	SLB Sofia Bantaeng	Jl. KR. Kasia
+-5.53420	119.93792	44	School	Mardia Teacher	Jalan Hasanuddin 8
+-5.53421	119.93791	28	School	Kursus Mengemudi LPK Pelita Bonto Atu	Btn Griya Blok AIV No.9
+-5.53422	119.96696	9	Mosque	Masjid Babul Jannah Cappa 'bori	Jl.poros dapoko, dusun cappa 'bori
+-5.53472	119.93694	30	Government office	Griya Bonto Atu	Bantaeng
+-5.53486	119.94324	27	Park	Mahardika Flora	Pandang-Pandang No.09 Bonto Tiro, Kecamatan, Sinoa Kabupaten
+-5.53502	119.93725	51	Other places	Btn Bonto Atu	Unnamed Road
+-5.53522	119.92764	52	Other places	Griya Hana Lestari	Bantaeng
+-5.53524	119.94341	66	Other places	Paradaeng Outdoor	Jl. KR. Kasia No.50
+-5.53543	119.94337	1	Shop	Bombeck Vape Store	Jl. KR. Kasia
+-5.53568	119.93504	16	Government office	Bonto Atu Ksm Peduli	Jl Lingkar Bonto Atu
+-5.53571	119.94115	42	Restaurant	Ahidna Kitchen	Jalan Lingkar Barat Kelurahan Bonto Atu Kecamatan Bissappu
+-5.53582	119.93515	44	Other places	Pondok Pesantren Al Ihsan Wahdah Islamiyah Bantaeng	Jl. Lkr. Barat
+-5.53611	119.93414	45	Shop	Green Lino Residence	Jl. Lkr. Barat
+-5.53729	119.93963	23	School	SMP Negeri 2 Bissappu	Jl. St Jl. Hasanuddin
+-5.53753	119.94080	15	Sport	Himalayabantaeng	Jl. Hasanuddin Lr. 2
+-5.53763	119.94128	1	School	Sekolah kita	Jalan Sultan Hasanuddin 8
+-5.53775	119.95389	18	Restaurant	Warung Kampung Tua	Bantaeng
+-5.53782	119.95377	17	Restaurant	Waroeng Kampoeng Toa	Jl. Lkr. Barat Jl. Merpati Baru No.Ujung
+-5.53789	119.93111	38	Other places	Perumahan Herlita Residence	Jl. pahlawan sasayya
+-5.53789	119.94099	27	School	SMA Negeri 1 Bissappu	Jl. St. Hasanuddin No.8
+-5.53791	119.93840	32	Other places	Ambae.exe	Jl. T. A. Gani IV Lr. 4 No.12
+-5.53792	119.94025	5	Government office	Kantor Lurah Bonto Atu	Jl.T.A.Gani
+-5.53793	119.93993	16	Government office	UPT PALD Dinas PUPR	Bantaeng
+-5.53797	119.93120	62	Other places	Herlita Residence	Sulawesi
+-5.53803	119.95431	6	Cafe	Lingkar Kopi	Jl. Lkr. Barat
+-5.53813	119.95368	5	Cafe	Cafe Leblanc	Jl. Lkr. Barat
+-5.53815	119.93829	45	Other places	AMBAE.co.id | Bantaeng	Jl. T. A. Gani IV Lr. 4 No. 12 Bantaeng
+-5.53829	119.95268	6	Mosque	Masjid Baitul Izza	Jl. Merpati Baru
+-5.53838	119.94049	42	Other places	Kolam Renang Kr. Pawiloi Belang	Jl. St Jl. Hasanuddin
+-5.53842	119.94009	7	Restaurant	Bakso Gaish	Jln Sultan Hasanuddin \n
+-5.53849	119.93940	12	School	SMP Negeri 3 Bissappu	Jalan T A Gani 25
+-5.53861	119.94047	60	Other places	ADM Be'lang	be'lang
+-5.53870	119.93960	31	Health	Rumah Sunat Bantaeng	Jalan T A Gani 25
+-5.53880	119.94023	34	Restaurant	Korket Belang	Jalan Ta. Gani
+-5.53886	119.95666	7	Hospital	Klinik Pratama Pelangi Medika	Jl. Lkr. Barat
+-5.53895	119.93116	18	Travel	Perumahan Taman Sasayya Permai	Bantaeng
+-5.53896	119.95654	4	School	Ponpes Darul Ilmi Al-Islamy Dongkokang Bantaeng	Jl. Permandian Eremerasa, Desa Lonrong-Dongkokang, Kecamatan
+-5.53900	119.93929	27	School	SMA Negeri 1 Bantaeng	Jalan TA. Gani 23
+-5.53903	119.92461	20	Hotel	BTN green valley blok A3	Green valley
+-5.53910	119.93970	-20	Alfamart	Alfamart	Jl. T.A. Ghani, RT.01/RW.01
+-5.53921	119.93964	14	Restaurant	Pallubasa Tiara	Jalan TA. Gani 6
+-5.53935	119.95550	31	Mosque	Surau Iftikarul Amin III	Jalan Lingkar Kel. Pallantikang
+-5.53937	119.94182	60	Other places	Bantaeng raya farm	Jl. Hasanuddin
+-5.53937	119.94192	66	Other places	Kandang Puyuh Bantaeng	Jln Hasanuddin
+-5.53942	119.95351	5	Cafe	Coffee Classic	Jl. Merpati Baru
+-5.53952	119.94227	22	Cafe	Ibranet & Game Centre	Jalan T A Gani 9
+-5.53972	119.93881	14	Mosque	Mesjid Muhajirin	Jl.T.A.Gani Be'lang,Bissappu,Bantaeng,Sul-Sel.Indonesia
+-5.53980	119.93733	9	Shop	Belang Sport	Jl. T.A. Gani 5 No.23
+-5.53992	119.94448	5	School	SD Negeri 20 Tala-Tala	Jl. Bakri, RT.01/RW.01
+-5.53996	119.94352	66	Other places	MWD Wahdah Islamiyah	Jl. Bakri
+-5.54006	119.96355	26	Government office	Balai Penyuluh KB Kecamatan Bantaeng	Jl. S. Calendu No.24
+-5.54014	119.93890	14	Bank	Bank Bri Bantaeng	Be'lang
+-5.54018	119.93901	2	Health	Klinik Kesehatan Keluarga Azzahra	Be'lang, Jl. TA. Gani No.30
+-5.54024	119.94019	50	Beauty and barber	Adhy Salon	Bonto Atu Bissappu
+-5.54029	119.93904	35	Health	Rumah Sunat Bantaeng	Jalan T. A. Gani No. 30 Be’lang
+-5.54040	119.94045	42	Beauty and barber	ADHY Barber Shop	Jl.Monginsidi 2 Be'lang,Bissappu
+-5.54057	119.94415	3	Restaurant	Rumah Makan Kepiting Bakri 37	Jl. Bakri No.37
+-5.54059	119.96318	2	School	SD Inpres Jagong	JL. Sungai Calendu Malilingi,Kec. 23509
+-5.54065	119.93848	45	Other places	Ekky Laundry	Jl. T. A. Gani 3 No.10
+-5.54067	119.93024	39	Other places	Teras Sablon Bantaeng	BTN LABANDOE ASAYYA
+-5.54068	119.93024	25	Shop	Lanteboeng SP	Bantaeng
+-5.54070	119.95377	2	School	SDN Inpres Teladan Merpati	Jl. Merpati No.92411
+-5.54078	119.92006	41	Other places	Camba Lojong	Camba lojong
+-5.54079	119.93919	67	Other places	TMC Inc	Jl. TA. Gani No.3
+-5.54087	119.93832	14	Cafe	Ibranet & Game Centre	Jl. T.A. Gani No. 9
+-5.54089	119.92651	35	School	SDN 74 Bira Bira	Bantaeng
+-5.54090	119.93697	5	Hotel	Wisma Bintang	Jl. T. A. Gani 3
+-5.54091	119.93846	22	Shop	AIM57 Vape Shop	Jl. TA. Gani No.09
+-5.54093	119.94292	2	Sport	Monginsidi Gym Kab. Bantaeng	Jl. Mongisidi
+-5.54114	119.94048	17	Shop	Rapih Textil	pasar sentral
+-5.54115	119.93901	10	Restaurant	Toko Bir Syein	Jalan T.A. Gani 4
+-5.54122	119.92561	3	Government office	Kantor Dinas Perhubungan dan Infokom Kabupaten Bantaeng	Jl. Pahlawan Sasayya, Bissappu
+-5.54123	119.94218	5	Restaurant	Ayam Potong SalfaRafa	Jl. T. A. Gani 3 No.20c
+-5.54126	119.91403	47	Other places	BTN Bukit Indah Assalam	Jl. Permandan Alam Bissappu
+-5.54127	119.94485	35	Restaurant	Ranasa Food and Drink	Jl. Bakri No.22
+-5.54127	119.94492	39	Shop	Ayradina Shop	Jalan Bakri 22
+-5.54133	119.92564	41	Travel	Terminal Sasaiya Bantaeng	Bantaeng
+-5.54133	119.94471	12	Cafe	Warkop Baru	Jl. Bakri
+-5.54136	119.96159	2	Beauty and barber	Toko Ratna Behel Shop	Jl. Lkr. Barat
+-5.54141	119.93698	34	Car and motorbike	Rama Bengkel	Jl. TA. Gani No.1
+-5.54141	119.94564	14	School	SD Islam Terpadu Wahdah Islamiyah	Jalan Bakri
+-5.54147	119.93827	37	Beauty and barber	Salon Beauty irsan Be'lang dpn Pabrik es kota Bantaeng	T.a gani
+-5.54151	119.93720	8	Restaurant	Warung Pak Dimas	Jl. TA. Gani No.1
+-5.54153	119.94244	38	Restaurant	Warung Bakso & Mie	Bantaeng
+-5.54155	119.93959	23	Shop	Fitrah Phone Service	Bonto Sunggu Bissappu
+-5.54157	119.93320	21	Cafe	Kopi Bantaeng	Gedung 3 Sentra IKM Pengolahan Kopi Banyorang, Jl. Kemakmura
+-5.54159	119.93793	32	Shop	Kimora Collection	Jl. TA. Gani No.2
+-5.54160	119.94022	12	Bank	Bank Mandiri Bantaeng	Jl. Mannappiang
+-5.54161	119.92480	16	Government office	Balai Pengujian Kendaraan Bermotor	Bonto Sunggu Bissappu
+-5.54161	119.94487	16	Shop	Sederhana Cell	Bantaeng
+-5.54162	119.93974	5	Cafe	Warkop Montalas 77	Unnamed Road
+-5.54164	119.93812	27	Other places	SD Inpres Be'lang	Jl. TA. Gani
+-5.54164	119.93996	19	Park	Terminal Bantaeng	Bantaeng
+-5.54166	119.94231	7	Shop	Zaqina Phone	Jl. TA. Gani
+-5.54167	119.94368	17	Market	Pasar Cengke, Swalayan Bantaeng	Bantaeng
+-5.54170	119.94603	15	School	Sdit Wahda Islamiya Bantaeng	Kampung Kayangan
+-5.54173	119.93954	24	Shop	Rama Cell	Bonto Atu Bissappu
+-5.54178	119.93953	64	Other places	Stickerinbaju	Terminal Pasar Bantaeng
+-5.54178	119.93970	38	Other places	AZKA Cell & Laundry	btn green valley
+-5.54178	119.94373	19	Cafe	Warkop 55	Bantaeng
+-5.54180	119.93959	37	Cafe	Warkop Muttiara	Bantaeng
+-5.54181	119.94327	5	Restaurant	Warung Bakso Mas Dodo	Jl. Mangga No.40a
+-5.54184	119.93958	41	Other places	An-Noer Digital Print	komp. terminal pasar baru
+-5.54184	119.95323	10	Shop	Ceisa Florist Bantaeng	Jl. Merpati Baru
+-5.54187	119.94898	58	Other places	Ruang OSIS SMKN 1 Bantaeng	Jl. Elang Baru No.7
+-5.54188	119.94127	13	Shop	Pasar Sentral Bantaeng	Bantaeng
+-5.54200	119.96215	3	Shop	Toko Buku Jisrul Ilmi	Jl. S. Calendu
+-5.54204	119.94094	47	Beauty and barber	Salon Delima	Jl. Monginsidi 2
+-5.54205	119.94082	48	Bank	Teras Digital Bri	Jalan Monginsidi No.2
+-5.54207	119.94160	35	Other places	AR Cell	Kompleks pasar sentral
+-5.54208	119.93984	9	Shop	Toko Nugraha	Bonto Sunggu, Bissappu
+-5.54208	119.94123	5	Shop	Dhita Cell Smartphone	Jl. T. A. Gani 3 No.20c
+-5.54209	119.94022	41	Beauty and barber	Sabrina Salon	Jl. Monginsidi 2
+-5.54209	119.94154	24	Shop	Rain Cell	Komp.Pasar Baru No.57
+-5.54211	119.94026	6	Shop	Toko Prima Jaya	Jalan Monginsidi No.2
+-5.54216	119.94181	40	Shop	Toko Sentral Bangunan	Jalan Monginsidi No.2
+-5.54222	119.94199	22	Shop	Kios Agung	Jalan Monginsidi No.2
+-5.54231	119.94317	13	Mosque	Masjid Nurul Huda	Jl. Mangga
+-5.54236	119.96132	25	Shop	Warung Gembira Ria	jl.sungaj calendu (poros ermes) sebelum Dapoko' kanan jalan
+-5.54237	119.94389	8	Shop	Toko Arazka Grosir	Jl. Ketela
+-5.54238	119.90163	14	Government office	Pemadam Kebakaran Kab. Bantaeng	Jalan Pahlawan
+-5.54238	119.90163	35	Other places	AZKA Cell & Laundry	btn green valley
+-5.54238	119.94386	24	Cafe	Kedai Kopi H. Dullah	Jalan Ketela Tappanjeng Kec. Bantaeng
+-5.54239	119.92928	17	Government office	Taman Makam Pahlawan Kabupaten Bantaeng	Bantaeng
+-5.54239	119.94381	41	Pharmacy	Apotek JM Jaya Farma	Jl. Ketela
+-5.54239	119.95640	17	Beach	Bantaeng Wonderfull	Kawasan Wisata Kuliner Pantai Seruni
+-5.54241	119.93597	16	Hotel	Cabodo Jln Pahlawan Bantaeng	Jln.pahlawan Cabodo
+-5.54242	119.92995	17	Mosque	Masjid Nurul Falah Sasayya	Bantaeng
+-5.54250	119.93285	32	Other places	Kantor Kelurahan Bonto Atu	Bonto Atu
+-5.54250	119.94318	8	Pharmacy	Apotek Srikandi	Jl. Mangga
+-5.54250	119.94882	2	School	SMK Negeri 1 Bantaeng	Jl. Elang No.7
+-5.54254	119.94450	39	Beauty and barber	Fataregha Salon	Lorong Sunyi
+-5.54257	119.95232	7	Shop	Enigma Store	Jalan Merpati Pallantikang Kec. Bantaeng
+-5.54258	119.95267	17	Restaurant	Merpati Baru	Jalan Merpati Baru 27
+-5.54267	119.94598	43	Other places	Lorong sunyi	Lorong Sunyi
+-5.54271	119.94305	20	Cafe	Cicip Kopi Kedai	Tappanjeng Bantaeng Sub-District
+-5.54273	119.94421	2	Restaurant	Pasar Kecil Bakri	Jl. Manggis No.33
+-5.54276	119.95152	72	Other places	Kantor Superior Net	Jl. Merpati Baru
+-5.54278	119.94301	5	Pharmacy	Apotik Sehat	Jl. Mangga
+-5.54278	119.95095	61	Other places	Strosist Screen Printing	Jl. Elang Baru
+-5.54278	119.95227	9	Bank	Koperasi Radar	Jl. Merpati Baru No.11
+-5.54280	119.93045	32	Shop	Tk. Yumna	Jl. Poros Jeneponto Bantaeng
+-5.54281	119.94572	16	Hotel	Jl.Lorong Sunyi II	Bantaeng
+-5.54287	119.93019	12	Restaurant	Songkolo Bagadang,bantaeng	Bantaeng
+-5.54293	119.92379	1	Car and motorbike	Sentosa Jaya Motor	Jalan Lingkar 30
+-5.54293	119.93782	52	Other places	Adiza Farma & Skin Care	Jl. Pahlawan tangga-tangga
+-5.54296	119.94296	9	Shop	Gembira Celluler	Jl. Mangga No.47A
+-5.54297	119.94334	6	Cafe	Warkop Daeng Nai	Tappanjeng Bantaeng Sub-District
+-5.54297	119.95219	50	Other places	Oase	Jl. Merpati No.7
+-5.54298	119.94166	21	Shop	Toko Pelita Jaya	Jl. Monginsidi Jl. Komp. Ps. Baru
+-5.54301	119.94423	4	Cafe	Warkop Toko Bone	Jalan Manggis 20
+-5.54302	119.94307	34	Shop	Vivo Store Galeri Ponsel Manggis	Jl. Manggis No.13-17
+-5.54303	119.94308	10	Car and motorbike	Victor Motor Toko	Jalan Mangga 25
+-5.54304	119.94368	28	Shop	Bantaeng Phone Cell	Jl. Manggis
+-5.54305	119.94325	66	Other places	Toko Tani	Jl. Manggis No.13-17
+-5.54305	119.94395	6	Shop	Rhea Ponsel	Jl. Manggis No.7
+-5.54306	119.94395	4	Shop	Erwin Store	Jl. Manggis No.17, Toko Erwin lantai 1. 92451
+-5.54308	119.94329	45	Shop	Tk. Mega Anugrah Indah	Jl. Manggis
+-5.54308	119.94342	7	School	TK Kemala Bhayangkara	Jl. Manggis No.2
+-5.54309	119.93829	28	Other places	Markas Damkar Bantaeng	Jl.pahlawan
+-5.54310	119.94292	44	Shop	story by Marina perdana	Jalan Mangga 50
+-5.54310	119.95027	11	Hospital	PMK Sehat Btg	Jalan Merpati 21
+-5.54311	119.94377	13	Restaurant	Bonk Cafe	Jl. Manggis No.14
+-5.54312	119.93825	5	Shop	PT Baja Lestari Indotama	Jalan Pahlawan 11
+-5.54312	119.94391	14	Minimarket	SRC Cahaya Semarang	Jalan Manggis 17
+-5.54312	119.94513	6	Shop	88 cell	Jl. Manggis No.67
+-5.54313	119.94231	37	Other places	Msglow Bantaeng Store	Jl. mangga , toko kedua dari jalan raya
+-5.54313	119.94472	8	Shop	Prima Meubel	Jl. Manggis No.43
+-5.54314	119.94864	16	Sport	A3studio Senam	Jl. Elang No.9
+-5.54317	119.95555	8	Minimarket	Bispol	8f95002318b5c8e
+-5.54318	119.94072	0	Shop	Freedom Cell Bantaeng	Jl. KH. Dewantoro Tangnga-tangnga No.116
+-5.54318	119.94333	25	Shop	Afiat Store Celuler	Jl. Manggis Kab. Bantaeng
+-5.54319	119.94427	19	Car and motorbike	Cahaya Motor	Jl. Manggis No.30
+-5.54319	119.94746	27	Shop	Afifah babyshop	Garegea
+-5.54320	119.94627	64	Other places	Sekretariat Saka Bhayangkara Pangkalan Polres Bantaeng	Bantaeng
+-5.54321	119.93770	32	Hotel	Pondok Karya Damai	Jl. Pahlawan No.68
+-5.54322	119.93807	2	Government office	Dinas Lingkungan Hidup	Jalan Pahlawan, No. 55, Bonto Sunggu, Bissappu
+-5.54322	119.94474	8	Shop	Toko Mujur	Jl. Manggis
+-5.54323	119.94463	7	Shop	Toko Sinar Electronic	Jl. Manggis
+-5.54324	119.93832	42	Restaurant	Warung Masja	Jl. Pahlawan
+-5.54324	119.94382	34	Shop	Mandiri Cell	Bantaeng
+-5.54324	119.94558	7	Shop	Pegadaian PT Persero	Jalan Manggis 5
+-5.54325	119.93834	15	Government office	Kantor Bapedalda Bantaeng	Jalan Pahlawan 66
+-5.54325	119.94209	6	School	Rumah Quran Darul Hijrah	Jl. Mangga, lrg. 3, Pa'Bineang
+-5.54326	119.93829	40	Other places	BSB Bantaeng	Bantaeng
+-5.54327	119.92790	24	School	TK Wirda Ananda	Bantaeng
+-5.54327	119.94646	33	Other places	Polsek Kota Bantaeng	Jl. Manggis No.79
+-5.54327	119.94742	40	Mosque	Masjid Nurul Khaerat Garegea	Bantaeng
+-5.54328	119.93771	34	Restaurant	Sarilaut (warung pak dimas Surabaya)	Lampu Merah Dekat Pemadam, Jl. Pahlawan JL. POROS
+-5.54328	119.94281	2	Shop	marinaperdana	Jalan Mangga 32
+-5.54328	119.94281	42	Shop	Marina Perdana official	Jl. Mangga No.51
+-5.54330	119.92702	30	Other places	Pt Kawi Pusaka Raharja	Bantaeng
+-5.54330	119.94283	6	Shop	M Cell	Jl. Mangga No.11
+-5.54330	119.94508	40	Shop	Toko Subur	Jl. Manggis No.64
+-5.54333	119.93887	41	Other places	Pekuburan Islam Tangnga2	Bantaeng
+-5.54333	119.94291	2	Shop	Laga Cell	Jl. Mangga No.42a
+-5.54333	119.95100	10	Restaurant	Coto Bakar Warung "AL" Bantaeng	Jalan PGRI Belakang Stadion Olahraga Lamalaka
+-5.54333	119.95100	20	Shop	Kaila citra sewa baju bodo	Jl sungai calendu samping kiri bengkel dg.nyallu
+-5.54333	119.95100	26	Travel	Samata Ongol	Samata Rua
+-5.54333	119.95100	31	Other places	Balang Institute	Balla Temboka, Jl. Bolu No. 11, RT2/RWII Maricaya Kelurahan
+-5.54333	119.95100	33	Beach	Pantai marina	Bantaeng
+-5.54333	119.95100	4	School	Ponpes Darul Ilmi Al-Islamy Dongkokang Bantaeng	Jl. Permandian Eremerasa, Desa Lonrong-Dongkokang, Kecamatan
+-5.54333	119.95100	40	Other places	Muntea Highland	Bantaeng
+-5.54333	119.95100	41	Other places	Jembatan Pelangi Bantaeng	Pattaneteang,tompobulu
+-5.54333	119.95100	41	Other places	Morowa - bantaeng	bonto mate'ne
+-5.54334	119.93570	21	Government office	Kantor Kelurahan Bonto Sunggu	Jl. Pahlawan Cabodo, Bissappu, Kabupaten Bantaeng, Sulawesi
+-5.54336	119.93548	37	Other places	𝗛𝗲𝗿𝗹𝗶𝘁𝗮 𝗥𝗲𝘀𝗶𝗻𝗱𝗲𝗻𝗰𝗲 𝟮	JL.Lingkar Kel.Bontosunggu Kec.Bisappu
+-5.54337	119.92391	39	Car and motorbike	Berkah Motor	Jalan Lingkar Sasayya 18
+-5.54337	119.94012	4	Minimarket	Alfa Midi	Tappanjeng Bantaeng Sub-District
+-5.54337	119.94283	4	Shop	IMHA Cell	Jl. Mangga
+-5.54337	119.94290	8	Shop	Toko Aslam	Jl. Mangga No.40
+-5.54337	119.94593	29	Cafe	Hope Cafe	Jl. Manggis
+-5.54338	119.95657	7	Cafe	Warkop Koko Komplen	Jl. Elang
+-5.54340	119.94634	16	Restaurant	Fadillah Cell	Jl. Manggis
+-5.54343	119.93875	29	Car and motorbike	Bintang terang	Jl. Raya Lanto
+-5.54344	119.94575	14	Shop	Toko Emas Surya	Jalan Manggis 60
+-5.54344	119.94736	34	Other places	NAS Studio Photography	Jl. Manggis No.89
+-5.54344	119.94737	1	Cafe	Narasi Kopi Bantaeng	Jl. Manggis
+-5.54345	119.95721	24	School	IRMUS SMK Negeri 1 Bantaeng	Jalan Elang 56
+-5.54346	119.94276	26	Restaurant	Warung mas tua	Jl. Mangga No.39
+-5.54346	119.94276	32	Restaurant	Warung mas tua	Jl. Mangga No.39
+-5.54346	119.95062	8	Cafe	Warkop 45 Pirasi	Jl. Merpati Baru No.32
+-5.54346	119.95149	21	Mosque	Masjid Raya Bantaeng	Jalan Elang
+-5.54346	119.95213	24	Cafe	Warkop Satu Wadah	Jl. Merpati Baru
+-5.54346	119.96104	19	Minimarket	Sahar Cell 02	jln sungai calendu Mappilawing
+-5.54347	119.94666	31	Other places	Jenny Cell	Jl. Manggis No.98
+-5.54347	119.94688	9	Mosque	Masjid Nurul Askari	Jl. Manggis No.184
+-5.54348	119.95203	29	Restaurant	Kedai Almer	Jl. Merpati Baru
+-5.54348	119.95210	25	Shop	Vision Optical	jln. seruni
+-5.54349	119.95212	27	Cafe	Pecado Coffee and Gaming Zone	Bantaeng
+-5.54350	119.93484	63	Beauty and barber	Khairah Beauty Studio	Jl. Poros Jeneponto Bantaeng
+-5.54353	119.93197	21	Cafe	Kopi Bantaeng	Gedung 3 Sentra IKM Pengolahan Kopi Banyorang, Jl. Kemakmura
+-5.54359	119.94185	50	Other places	PT. Wahana Alam Sejahtera	Bantaeng
+-5.54360	119.93490	35	Beauty and barber	RHW Make Up Art Studio	Jl. Pahlawan Cabodo No 141
+-5.54360	119.94281	24	Shop	CK Bandana	HIMALAYA OUTDOOR, Jl Mangga Tappanjeng (Depan Toko Sukma Pas
+-5.54361	119.94801	32	Other places	Praktek Dr H Agus Rusfandi	Jl. Elang No.4
+-5.54361	119.95366	4	Mosque	Syekh Abdul Gani Mosque	Jl. Elang
+-5.54362	119.94741	14	Hotel	AsPol Bantaeng	Jln. Manggis
+-5.54363	119.94777	1	Cafe	Corner Coffee	Jl. Kartini
+-5.54364	119.94179	23	Mosque	Mushalla Nurul Fajri Aisyiyah	Jl. KH. Dewantoro
+-5.54366	119.93433	72	Other places	Es Pisang Ijo Mama KhaKay	Jl Pahlawan Cabodo
+-5.54366	119.94284	29	Restaurant	Warung Maju Mapan	Bantaeng
+-5.54366	119.94369	2	Church	Gpdi Efrata Bantaeng	Jl. Nenas No.33
+-5.54366	119.94948	35	Other places	Kantor Kecamatan Bantaeng	Jl. Elang
+-5.54367	119.94328	16	Sport	GOR Futsal Bantaeng	Jl.Delima
+-5.54368	119.93909	19	Restaurant	Bawakaraeng restaurant	Pahlawan St
+-5.54370	119.95061	15	Alfamidi	Alfamidi Elang	Bantaeng
+-5.54373	119.94879	22	Government office	kphbialo	Jalan Elang 9
+-5.54377	119.93234	1	Shop	Toko mamy badar rezky	Jl. Poros Jeneponto Bantaeng
+-5.54377	119.94889	31	Other places	Toko Majaya	Jl. Elang
+-5.54378	119.94266	3	School	SD Muhammadiyah	Jl. Mangga No.17
+-5.54378	119.95093	27	Other places	Puskesmas Kota Bantaeng	Jl. Elang
+-5.54379	119.94366	18	School	Paud Kartini	Jl. Nenas No.23
+-5.54380	119.94775	34	Car and motorbike	Mandala Finance	Jl. Kartini No.10
+-5.54381	119.92692	39	Beauty and barber	Haynish barbershop	Jl. Poros Jeneponto Bantaeng
+-5.54382	119.94090	42	Shop	Delta Cell	Jalan Mangga, Tappanjeng, Kec. Bantaeng
+-5.54382	119.94931	6	Hotel	Kost EZAR	Jl. Elang No.14
+-5.54384	119.94349	7	Cafe	Warkop H Agnas	Jl. Jambu
+-5.54384	119.95115	29	Cafe	Runako Cafe & Lounge	Jl. Elang No.27
+-5.54386	119.92699	-24	Rest area	Rest Area Sasayya	Sasayya, Bantaeng
+-5.54386	119.94994	19	Restaurant	Warung Elang	Hagemony Coffee 2.0 Elang
+-5.54386	119.95089	43	Health	Pkm Kota Bantaeng	Bantaeng
+-5.54386	119.95120	32	Beauty and barber	Boob Barber Shop	Jl. Elang
+-5.54386	119.96370	14	Hotel	BM HOTEL Bantaeng	Jalan Bolu 1
+-5.54386	119.96370	26	Cafe	Corner Coffee Bantaeng	Bantaeng
+-5.54386	119.96370	44	Mosque	Masjid Nurul Khaerat Garegea	Garegea
+-5.54386	119.96370	53	Other places	Lensy parfum	Bantaeng
+-5.54387	119.94057	14	Shop	Boutiqe Raisya	Jalan Pahlawan
+-5.54387	119.94306	43	Other places	Wahdah Islamiyah Bantaeng	Jl. Delima No.14, Kel. Tappanjeng, Kec. Bantaeng
+-5.54387	119.94965	6	Restaurant	Ayam Bakar Semarang	Jalan Elang
+-5.54391	119.94037	12	Mosque	Masjid Al Jamiatul Khairath	Jl. Pahlawan
+-5.54394	119.95003	40	Other places	Gedung Pramuka	Pallantikang Bantaeng Sub-District
+-5.54394	119.95148	3	Shop	Galeri Ponsel	Jalan Elang 2
+-5.54394	119.95148	45	Other places	DPD II KNPI Kabupaten Bantaeng	Gedung PEMUDA /KNPI Bantaeng\nJl. Elang, Pallantikang, Kec
+-5.54395	119.95036	53	Other places	Kwarcab Bantaeng	Jl. Elang
+-5.54395	119.95250	32	Other places	Amnita Cell	Jl. Elang No.8
+-5.54397	119.95057	7	Restaurant	Warung Mpok Anti	Jl. Elang
+-5.54397	119.95280	31	Other places	Pramuka SMKN 1 Bantaeng	Jalan Elang 7
+-5.54398	119.94191	20	Shop	Pyramid Com	Jalan Abdullah Bonto Sunggu Bissappu
+-5.54398	119.95151	35	School	SD Negeri No. 2 Bantaeng	Jalan Elang Pallantikang Kec. Bantaeng
+-5.54401	119.94486	3	Government office	Kantor Lurah Tappanjeng	Jl. Rambutan No.13
+-5.54402	119.95033	73	Other places	Kwartir Cabang Gerakan Pramuka Bantaeng	jl. Elang
+-5.54402	119.95083	5	Restaurant	Waroeng Kampoeng Toa	Jalan Elang
+-5.54403	119.94191	30	Beauty and barber	Salon Nurul	Jl. Monginsidi Baru No.1
+-5.54404	119.94294	16	Restaurant	Jln Delima	Jl.Delima
+-5.54409	119.94096	37	Cafe	AII Toast X Ranah	Bantaeng
+-5.54409	119.95147	28	School	SD Negeri 2 Lembang Cina	Bantaeng
+-5.54410	119.94160	23	Cafe	Warkop Pandawa	Bantaeng
+-5.54411	119.95119	18	Travel	Warkop Pemuda	Bantaeng
+-5.54414	119.95287	5	School	IRMUS SMK Negeri 1 Bantaeng	Jalan Elang 56
+-5.54415	119.95435	48	Shop	kedai naira	Jl Elang Baru
+-5.54416	119.94250	72	Car and motorbike	Victor motor	Jl. Mangga No.7, RW.9
+-5.54417	119.96016	10	Clinic	Confidental Point Bantaeng	Jalan S Calendu 48
+-5.54418	119.94308	60	Other places	Foto Harapan Haya	Jl. Delima No.17
+-5.54419	119.94575	43	Beauty and barber	Salon Athifah	Jalan Rambutan Pallantikang Kec. Bantaeng
+-5.54420	119.95190	26	Cafe	Warkop Panrita 44	Jl. Merpati
+-5.54423	119.93394	40	Other places	Klinik Bidan Desa	Jl.Pahlawan Cabodo
+-5.54424	119.94256	36	Shop	Toko Monitor Elektronik	Jl. Mangga
+-5.54425	119.94666	61	Other places	ANA Interior Bantaeng	Jl. Rambutan No.40
+-5.54427	119.94337	8	Shop	Store Dayana Baby and kids	Jl. Nenas No.1-23
+-5.54428	119.92452	0	Restaurant	Coto Nurul Amin	Jl. Poros Jeneponto Bantaeng, RT.1/RW.2
+-5.54428	119.94691	32	Other places	Aula Bhayangkari Polres Bantaeng	Jl. Rambutan No.35
+-5.54430	119.94350	2	Restaurant	Bakso Goyang Lidah Bantaeng	Jl. Nenas No.48
+-5.54431	119.94302	17	Government office	Kua Kec. Bantaeng	Jl. Delima
+-5.54431	119.95490	58	Other places	MTs Ma'arif Tumbel Gani	Jl. Bungung Barania
+-5.54432	119.94750	29	Other places	Klinik Bhayangkara Polres Bantaeng	Jl. Kartini
+-5.54434	119.95409	21	Mosque	Masjid Ruhul Amin Tumbel Gani	Jl. Elang
+-5.54438	119.94950	10	Restaurant	Toko Jamu Amal Sehat	Jl. Bangau
+-5.54439	119.94344	57	Other places	Qaizar Sablon	Jl. Nenas
+-5.54441	119.93465	56	Other places	Jalan pahlawan Cabodo	Bantaeng
+-5.54441	119.94761	36	Other places	Praktek dr. Isnawaty Nur	Jl. Kartini No.15
+-5.54442	119.94679	15	School	Daily London	Jl. Rambutan
+-5.54443	119.94878	20	Mosque	Masjid Nurul Yaqin	Jl. Bangau No.21
+-5.54444	119.95045	4	Restaurant	Warung Nana	Jl. Bangau No.8
+-5.54445	119.95192	17	Mosque	Masjid Nurul Tarbiyah	Jl. Merpati
+-5.54446	119.94984	73	Car and motorbike	Daeng bengkel	Bantaeng
+-5.54447	119.94248	30	Hotel	Pondok Musafir	Jl. Seruni No.8A
+-5.54449	119.93884	15	Hotel	Marella Sunrise Resort	Tanjung Bira Beach
+-5.54450	119.94836	32	Restaurant	Ayam Potong Bangau	Bantaeng
+-5.54459	119.95226	42	Other places	PPDB smapat 2021	Jalan Merpati
+-5.54460	119.95190	53	Other places	Smart Scout	Jalan Elang 52
+-5.54463	119.94292	30	Shop	Fian Cell Raya Lanto	Bantaeng
+-5.54468	119.94466	14	Restaurant	Rumah Makan Bina Ria	Jl. Mangga
+-5.54468	119.95248	37	Other places	Sman4bantaeng	Bantaeng
+-5.54469	119.94306	14	Bank	BNI Bantaeng	Jl. Raya Lanto
+-5.54474	119.95937	13	Shop	MBS Celluler	Jalan Sungai Bialo I Pallantikang Kec. Bantaeng
+-5.54475	119.94750	6	Mosque	Musholla Ar-Rochani Rujab Kapolres Bantaeng	Jl. Kartini No.1
+-5.54476	119.94284	35	Shop	Toko Cahaya	Jl. Raya Lanto
+-5.54480	119.93224	16	Government office	Konekmi	Kalumpang RT 002 RW 001
+-5.54480	119.94235	4	Hotel	Radit Cell	Jl. Seruni No.3
+-5.54482	119.94325	26	Restaurant	Warung SAUNK NALA	jl. Raya Lanto samping hotel ahriani dekat alfamidi kabupate
+-5.54483	119.94324	40	Other places	Lapangan Bontobangun	Bontobangun Kecamatan Rilau ale
+-5.54487	119.94329	14	Restaurant	Toko Hawai Baru	Jl. Manggis
+-5.54491	119.94347	16	Shop	Bombay Textile	Jalan Raya Lanto Tappanjeng Kec. Bantaeng
+-5.54492	119.94757	9	Park	Gedung Balai Kartini	Jl. Kartini
+-5.54493	119.94487	16	School	SD Inpres Tappanjeng	Tappanjeng Bantaeng Sub-District
+-5.54494	119.94360	-15	Alfamidi	Alfamidi Raya lanto bantaeng	8f9500230a3545e
+-5.54495	119.92245	8	Restaurant	Toko Rahmat	Jl. Poros Jeneponto Bantaeng
+-5.54498	119.92311	8	Shop	Butta Toa Cell	Jl. Beloparang
+-5.54498	119.94469	42	Beauty and barber	THUYAmakeup Studio	Jalan Nangka 1
+-5.54501	119.94317	3	Hotel	Pondok Sera	Jalan Raya Lanto 46
+-5.54501	119.94736	35	Other places	PT PLN (Persero) ULP Bantaeng	Jl. Kartini
+-5.54507	119.94347	39	Beauty and barber	Asri Salon	Bantaeng
+-5.54509	119.94787	23	Hotel	Guest House Balai Kartini	Jalan Kartini
+-5.54510	119.94614	43	Other places	Wahdah Islamiyah Bantaeng	Jl. Delima No.14, Kel. Tappanjeng, Kec. Bantaeng
+-5.54511	119.92274	7	Shop	JM Store Bantaeng	Jl. Beloparang
+-5.54511	119.94364	17	Restaurant	COTO Bantaeng H. Modding	Jalan Lanto 57
+-5.54512	119.94271	9	Cafe	BlueMoon Space	Jl. Seruni No.10
+-5.54515	119.94366	4	Restaurant	RM Aroma Selera	Jl. Raya Lanto
+-5.54517	119.92094	7	Restaurant	JuniorS Farm	Kab. Bantaeng
+-5.54517	119.94751	16	Bank	Bank Mandiri Cabang Bantaeng	Bantaeng
+-5.54519	119.94418	1	Minimarket	Alfa Midi	Tappanjeng Bantaeng Sub-District
+-5.54519	119.94713	14	Bank	Bank BRI Cs_0811342428	Jl. Kartini No.17
+-5.54525	119.94386	4	Restaurant	Warung sate Bumiayu	Jl. Raya Lanto
+-5.54526	119.94724	15	Bank	Bank BRI KC Bantaeng	Jl. Kartini No.17
+-5.54526	119.94724	5	Bank	Bank BRI KC Bantaeng	Jl. Kartini No.17
+-5.54528	119.94393	29	Restaurant	Warung Mas Anto	Jl. Raya Lanto
+-5.54528	119.94436	2	Hotel	Hotel Ahriani	Jalan Lanto 39
+-5.54532	119.90854	3	School	SMAN 6 Bantaeng	Jalan Poros Bungloe
+-5.54533	119.94402	25	Car and motorbike	SBJ GROUP	Jalan Lanto 9
+-5.54533	119.94402	27	Other places	Plaza Telkom Bantaeng	Jalan Lanto 114
+-5.54533	119.94402	27	Pharmacy	King Farma Apotik	Jalan Lanto 25
+-5.54534	119.94485	14	Church	Gereja Katolik Siti Fatima Bantaeng	Jl. Raya Lanto No. 45
+-5.54534	119.94746	39	Other places	TK Tunas Bangsa	Bantaeng
+-5.54536	119.94408	25	Restaurant	Bakso Mas Gondrong	Bantaeng
+-5.54541	119.94866	9	Government office	Kantor Kelurahan Pallantikang	Pallantikang Bantaeng Sub-District
+-5.54545	119.94800	9	Government office	PKK Kabupaten Bantaeng	Jl. Gelatik Bantaeng
+-5.54546	119.94198	14	Mosque	Masjid Jami Rahmat Tappanjeng	Jl. Seruni No.8
+-5.54548	119.94736	1	Church	Gereja Toraja Jemaat Bantaeng	Jl. Kartini No.4
+-5.54549	119.94456	31	School	SMP Negeri 1	Jalan Raya Lanto
+-5.54550	119.94090	47	Shop	Vlog Apa Adanya	Pa'rasangan Beru Desa Bonto Karaeng Kecamatan Sinoa Kabupate
+-5.54550	119.94090	51	Other places	TBM Paladang	Janna-jannaya, Desa Bonto Majannang, Kecamatan Sinoa, Kabupa
+-5.54550	119.94455	51	Other places	TK Asyiyah	Jalan Raya Lanto 47
+-5.54550	119.95614	9	Restaurant	TOKO MITHA	Jl. Elang
+-5.54551	119.94440	13	Restaurant	BFC Bantaeng Fried Chicken	Jl. Raya Lanto, RT.02/RW.05
+-5.54555	119.94596	63	Other places	Sekret PD IPM Bantaeng	Jalan Lanto 57
+-5.54555	119.95756	25	Government office	Kantor Lurah Mallilingi	Jl. S. Calendu
+-5.54557	119.94475	8	Church	Gereja Katolik St. Maria de Fatima	Jl. Raya Lanto No.45
+-5.54557	119.95797	14	School	Sd Negri 8 Kalimbaung	Jalan S. Calendu
+-5.54562	119.94643	48	Other places	sonshoot.selfphoto.bantaeng	Jalan kartini
+-5.54569	119.94977	21	Mosque	Masjid Jannatul Musafirin	Jln Kakaktua
+-5.54569	119.95151	3	Government office	Kantor Badan Pusat Statistik Kabupaten Bantaeng	Jl. Merpati No.19
+-5.54575	119.94716	25	Restaurant	Warung Barokah Tenda Biru	Jl. Kartini
+-5.54576	119.94627	33	Other places	MAS Muhammadiyah Bantaeng	Jalan Lanto 57
+-5.54579	119.94386	8	Shop	Toko Besi Baja Lestari	Bantaeng
+-5.54582	119.94543	35	Shop	Irda Hijab	Jl. Raya Lanto
+-5.54583	119.94528	21	Cafe	Warkop Oei	Jl. Raya Lanto
+-5.54583	119.94554	27	Other places	MTs Muhammadiyah Bantaeng	Tappanjeng Bantaeng Sub-District
+-5.54587	119.95662	41	Other places	SMA Negeri 4 Bantaeng	jln.elang
+-5.54590	119.94402	23	Cafe	Cafe Panser	Jl. Seruni
+-5.54593	119.94521	33	Other places	Workshop Industri Pengolahan Rumput Laut	Jalan Dr. Ratulangi
+-5.54594	119.94593	10	Mosque	Masjid Raya Bantaeng	Jalan. Raya Lanto Kab.Bantaeng
+-5.54596	119.94424	3	Cafe	Cafe & Resto 57	Jl. Seruni
+-5.54596	119.95315	43	School	Edutama	Jalan Pemuda 05
+-5.54603	119.94535	2	Government office	Dinas Perikanan Dan Kelautan Bantaeng	Jalan Lanto 67
+-5.54604	119.95142	15	School	SDN 3 Lembang Cina	Jalan Merpati 23
+-5.54614	119.94450	39	Shop	Vision Optical	Jl. Seruni
+-5.54615	119.94437	42	Restaurant	Sendu Burger & Kebab	Trotoar Lapangan Hitam Seruni, Bantaeng
+-5.54615	119.94714	91	ATM	ATM Bank Sulsel	Bantaeng
+-5.54615	119.94765	13	Government office	Kantor PDAM Kabupaten Bantaeng	Jl. Gagak
+-5.54617	119.95708	35	Hotel	Mess Pemda Bantaeng	Jl. S. Calendu
+-5.54620	119.94579	27	Pharmacy	Apotek Iniplus	Bantaeng
+-5.54622	119.95746	7	Government office	DPRD Bantaeng	Jalan S Bialo 3
+-5.54623	119.94584	5	Shop	New Isnu	Jl. Raya Lanto
+-5.54624	119.94620	8	Cafe	Warkop Pena	Jl. Raya Lanto No.57C
+-5.54624	119.94621	9	Cafe	Ngehnoom Outlet Raya Lanto	Jl. Raya Lanto No.57C
+-5.54626	119.94587	35	Other places	Mesjid Raya Kabupaten Bantaeng	Jln Andi Mannappiang
+-5.54627	119.94640	23	Hotel	Wisma Malilingi	Jl. Raya Lanto No.51
+-5.54628	119.94306	35	Restaurant	Mahkota Cafe Pempek Seruni	Jl. Seruni
+-5.54631	119.91720	4	Mosque	Masjid Besar Khaeriyah	Bantaeng
+-5.54631	119.91789	31	Other places	Puskesmas Bissappu	Jl. Poros Jeneponto Bantaeng
+-5.54632	119.95737	36	Other places	Rezeki Murni Mandiri	Jl. Sungai Bialo I No.3
+-5.54633	119.91784	13	Restaurant	Konro Bantaeng	beloparang
+-5.54634	119.94810	3	Shop	Toko Zulkisna Karel	Jl. Gagak, RT.002/RW.001
+-5.54635	119.94849	40	Other places	RuMah JaBatan BupaTi BaNtaENG	Bantaeng
+-5.54635	119.94862	6	Government office	Rujab Bupati Bantaeng	Jalan Gagak 2
+-5.54636	119.95119	22	School	Calistung School Bantaeng By Semesta	Jl. Rambutan Depan Aula Bhayangkari\nASPOL+BANTAENG
+-5.54637	119.95132	62	Other places	Rumah Azis	Jl. Merpati
+-5.54638	119.94305	24	Cafe	Simple.up Cafe	Jl. Seruni
+-5.54641	119.94440	8	Cafe	Wen's Cafe N Resto	Seruni kelurahan tappanjeng
+-5.54643	119.94884	24	Government office	Gedung Wanita. Kab. Bantaeng	Jalan Manggis
+-5.54644	119.94710	28	Park	Taman Kartini	Jl. Kartini No.3
+-5.54645	119.94794	27	Other places	PDAM Bantaeng	Jalan Gagak 2
+-5.54646	119.94802	15	Government office	Gedung PKK	Bantaeng
+-5.54646	119.95046	21	Sport	Lapangan LOMPO battang	Asrama Kalokko Bantaeng
+-5.54649	119.95112	9	Shop	Pasar Maba	Jalan Merpati 17
+-5.54650	119.94641	29	Restaurant	Warung 99	Bantaeng
+-5.54657	119.94324	35	Cafe	Orange Cafe	Jl. Laut Arafuru
+-5.54660	119.94509	18	Beach	Warung Biru	Jl. Seruni No.51
+-5.54665	119.95243	7	Shop	Silmy Cell	Jl. Pemuda
+-5.54666	119.94727	10	Government office	Pos Pelayanan Lalulintas Terpadu Kab. Bantaeng	Jl. Raya Lanto
+-5.54666	119.94894	42	Other places	Gedung Pertiwi	Pallantikang Bantaeng Sub-District
+-5.54671	119.95238	4	Minimarket	BP Mart Pemuda	Jalan Pemuda, Bantaeng 92413, Indonesia
+-5.54671	119.95238	43	Other places	SLB Negeri 1 Bantaeng	Jl. Pemuda, Kelurahan Pallantikang, Kecamatan Bantaeng, Kabu
+-5.54672	119.94754	6	Government office	Mall Pelayanan Publik	Bantaeng
+-5.54676	119.94695	7	Government office	Kantor Pengawas Sekolah Kab. Bantaeng	Jalan Dahlia 2
+-5.54679	119.94933	7	School	Sekolah Dasar Negeri 11 Tino	Kampung Tino Jeneponto
+-5.54681	119.94486	25	Sport	Sport Center Pantai Seruni	Kawasan Pantai Seruni
+-5.54681	119.95100	59	Other places	Kantor DPC PDI-Perjuangan Kab. Bantaeng	Jl. Merpati
+-5.54681	119.95232	52	Other places	Dapur Bantaeng	Jl. Pemuda No.7
+-5.54685	119.94913	15	Government office	TP PKK Bantaeng	Jl. Gagak, Pallantikang, Kecamatan Bantaeng
+-5.54686	119.94579	39	Other places	Sport Center Bantaeng	Jalan Seruni
+-5.54688	119.94923	8	Government office	Perusahaan Daerah Air Minum	Bantaeng
+-5.54691	119.94714	5	Cafe	Turatea Coffee Bantaeng	Jl. Raya Lanto No.53
+-5.54691	119.94836	25	Park	Lapangan Bawakaraeng	Bantaeng
+-5.54691	119.95638	5	Mosque	Masjid Rahmatullah Kalimbaung	Jl. S. Calendu No.45
+-5.54696	119.94925	61	Beauty and barber	Yunita MakeUp Art	Jl. Gagak No.4
+-5.54698	119.94910	17	School	TK Negeri Pertiwi	Bantaeng
+-5.54699	119.90952	28	Mosque	Masjid Miftahul Jannah Panaikang Kel.Bonto Manai Kecamatan Bissappu Ka	Bantaeng
+-5.54700	119.94524	31	Other places	Taman Bermain Anak	jalan seruni
+-5.54701	119.94872	22	Sport	Lapangan Tennis Rujab	Bantaeng
+-5.54701	119.94933	8	School	SMP Swasta Syekh Muhammad Ja'far	Jl. Sungai Calendu No.92411
+-5.54701	119.94934	65	Other places	Komite Nasional Pemuda Indonesia Bantaeng	Jl. Elang
+-5.54701	119.94935	59	Other places	Panti Asuhan Raodatuljannah	Jl. Sungai Calendu No.92411
+-5.54702	119.94733	8	School	TK Yustikarini	Jl. Raya Lanto
+-5.54702	119.94933	7	School	Sekolah Dasar Negeri 03	Jl. Sungai Calendu No.92411
+-5.54706	119.94951	59	Beauty and barber	Salon Kembar	Pallantikang Bantaeng Sub-District
+-5.54711	119.94966	15	Restaurant	D' Taman Cafe and Resto	Jl. Gagak
+-5.54719	119.94798	49	Other places	Kirei Beauty Bantaeng	Jalan Lanto 92
+-5.54720	119.94675	55	Other places	SLB Negeri 1 Bantaeng	Jl. Dahlia No.2
+-5.54722	119.94923	27	School	Madrasah Tsanawiyah Muhammadiyah	Jl. Raya Lanto No.47
+-5.54722	119.94923	56	Other places	Madrasah Tsanawiyah Muhammadiyah	Jl. Raya Lanto No.47
+-5.54723	119.94395	20	Cafe	CafeShoot	Pantai Jl. Seruni
+-5.54723	119.94753	21	Government office	Kantor Pelayanan Perbendaharaan Negara Bantaeng	Jl. Raya Lanto No.112
+-5.54727	119.95229	29	Government office	Pemakaman Umum Bakarayya	Jalan Gagak
+-5.54728	119.94569	33	Cafe	D Gonny Cafe & Karaoke	Jl. Seruni
+-5.54729	119.95095	9	Restaurant	D'Bravo Seafood & Warkop	Jalan Merpati Raya
+-5.54730	119.94566	26	Restaurant	Warung Sari Laut Cak Irul	Jl. Seruni
+-5.54733	119.94759	1	Government office	Kantor Kppn Bantaeng	Jalan Lanto 114
+-5.54735	119.95389	57	Other places	Mas edy dental gigi. 082332829389	jl Ratulangi lembang
+-5.54736	119.94572	40	Cafe	Dclub	Jalan Seruni Pallantikang Kec. Bantaeng
+-5.54736	119.95547	44	Other places	Art Studio Kalimbaung	Jl. Sungai Calendu
+-5.54739	119.94938	17	Bank	Bank Sulselbar	Jalan Andi manappiang
+-5.54748	119.94729	15	Restaurant	Jln Dahlia Bantaeng	Jl Dahlia
+-5.54749	119.95059	22	Sport	GOR Malilingi	Jl. Merpati
+-5.54750	119.94865	43	Restaurant	Kedaita'	Jl. Raya Lanto
+-5.54752	119.95084	29	Other places	UPT Sipakatau	Depan GOR Malilingi, Jl. Merpati No.2
+-5.54754	119.94797	1	School	SMP Negeri 1 Bantaeng	Jl. Raya Lanto No.92
+-5.54765	119.95078	32	Cafe	AR Kedai	Jl. Merpati
+-5.54768	119.95016	7	School	SMK Darul Ulum Panaikang	Jalan Raya Panaikang, Bontomanai, Bissappu, Pallantikang, Ke
+-5.54771	119.91341	14	School	SMP Negeri 1 Bissappu	Beloparang 17 Pallantikang Kec. Bantaeng
+-5.54773	119.91482	37	Other places	Pompes Tahfidz Darul Ulum Jampea	Jalan Poros Bontobaru
+-5.54773	119.91482	51	Other places	Andi Mukim Panaikang Bantaeng Distributor Produk NASA	Poros Jeneponto Bantaeng Panaikang Bontomanai Bissappu Kab B
+-5.54773	119.94451	14	Restaurant	Aganta Coffee	Jalan Seruni
+-5.54775	119.94451	40	Cafe	Kafe Selfie	Jalan Jagoa
+-5.54776	119.94451	41	Shop	Rumah Oleh Oleh	Jl. Seruni
+-5.54782	119.94873	25	Restaurant	Ayam Bakar Semarang	Jalan Elang
+-5.54784	119.91213	72	Beauty and barber	Al faras bridal	Bantaeng
+-5.54784	119.94730	23	Sport	Lapangan Panjat Tebing	Jl. Dahlia
+-5.54784	119.94732	42	Other places	Wall Fpti Bantaeng	Jl. Dahlia
+-5.54790	119.94537	31	Sport	Sport Center Seruni	Jl. Seruni
+-5.54790	119.96112	57	Other places	Syasya Tech	Jl. Arakeke
+-5.54797	119.94955	60	Other places	Lembaga Swadaya Masyarakat	Jl. Sungai Calendu No.1
+-5.54802	119.91324	26	Other places	KUA Bissappu	PANAIKANG, JALAN RAYA, BONTO LEBANG, BISSAPPU
+-5.54802	119.95056	51	Other places	SDN 4 Lembang Cina	Jalan Mawar 26
+-5.54806	119.94583	40	Other places	Rutan Bantaeng	Bantaeng
+-5.54810	119.94476	6	Cafe	LDR Cafe	Pantai Seruni
+-5.54812	119.94489	27	Cafe	Cafe Yetti.R	Jl. Seruni
+-5.54813	119.91412	31	Restaurant	Warung Bakso & Mie Pangsit Sanjaya	Jl. Poros Jeneponto Bantaeng
+-5.54814	119.91312	56	Other places	Panaikang Bantaeng	panaikang
+-5.54814	119.94566	2	Government office	PGRI Kab Bantaeng	Jln PGRI Raya
+-5.54814	119.94978	31	Cafe	Sari Laut Mas Nar Mangga Dua	JL. Raya Lanto
+-5.54815	119.94707	8	Cafe	Triplecloud Cafe	Jl. Dahlia
+-5.54816	119.91315	12	Bank	BRI Unit Bontomanai	Beloparang
+-5.54816	119.94492	29	Cafe	Cafe Cece	Jl. Laut Jawa
+-5.54817	119.94985	1	Hotel	Hotel Kirei Bantaeng	Jl. Raya Lanto No.69
+-5.54819	119.94691	5	Cafe	Cupten Coffee	Jalan Dahlia
+-5.54824	119.94534	13	Mosque	Masjid An-Nur Islamic Sport Center	Jl. Seruni
+-5.54828	119.94968	4	Shop	Delta Komputer	Jl. Raya Lanto No.12
+-5.54829	119.94969	-9	Indomaret	Indomaret Raya Lanto	Jl. Raya Lanto
+-5.54831	119.94537	16	Mosque	Masjid Sport Centre	Bantaeng
+-5.54832	119.94595	12	Government office	Kab. Bantaeng	Bantaeng, Sulawesi Selatan, Indonesia
+-5.54834	119.94546	18	Cafe	Cafena Indoku	Jl. Seruni
+-5.54834	119.94631	43	Other places	Permandian Ermes Bantaeng	Bantaeng
+-5.54835	119.94501	6	Cafe	History Cafe & Resto	Jl. Seruni
+-5.54835	119.94620	24	Cafe	Kafe Istana Salad	Jl. Seruni
+-5.54835	119.95184	27	Mosque	Masjid Jabal Rahmat	Jalan Pemuda
+-5.54836	119.94653	32	Other places	Markas Kodim 1410 Bantaeng	Bantaeng
+-5.54838	119.95020	27	Restaurant	Warung Pojok 277	Jl. Merpati
+-5.54839	119.91287	5	Government office	Kantor Camat Bissappu	Beloparang
+-5.54842	119.94508	13	Cafe	Hagemony Cafe Pantai Seruni	Bantaeng
+-5.54842	119.94633	8	Sport	Lapangan Basket Seruni	Jalan Seruni
+-5.54847	119.94558	19	Cafe	Purity Coffee Shop	Pantai Seruni, Kec Bantaeng, Kab. Bantaeng
+-5.54849	119.95222	58	Other places	Butta Toa Trans Morowali	Jl. Pemuda
+-5.54849	119.95931	24	Hotel	BTN Tamarunang	Jl. Sungai Bialo I
+-5.54850	119.94593	4	Beach	Pantai seruni	Jl. Mawar
+-5.54850	119.94594	18	Cafe	Cafe Riska	Pantai Seruni
+-5.54853	119.94614	26	Beach	Bantaeng Beach	Bantaeng
+-5.54853	119.95102	28	Car and motorbike	Sentral Budi Jaya	Jl. Pemuda No.9
+-5.54856	119.95952	42	Other places	Kompleks BTN. Tamarunang Permai Bantaeng	Jln. S. Bialo
+-5.54858	119.95752	53	Car and motorbike	Bengkel Karya Bakti	Jln. Sungai Bialo
+-5.54864	119.95182	8	Sport	G-Sport	Pallantikang Bantaeng Sub-District
+-5.54868	119.94666	14	Cafe	Tamara Food Truck	Jl. Seruni
+-5.54868	119.94704	29	Hospital	BPJS Center Lt.2 RS Bantaeng	Jalan Teratai Pallantikang Kec. Bantaeng
+-5.54869	119.94616	6	Park	Taman Seruni	Jl. Seruni
+-5.54870	119.94534	13	Cafe	Shakeholic Cafe	Jl. Seruni
+-5.54875	119.95980	16	Hotel	Rumahnya Putri di BTN Arakeke Blok E1 No. 12	BTN. Arakeke Permai
+-5.54875	119.95980	25	Shop	Bintang Sc27	jl.samratulangi,maricayya
+-5.54877	119.94616	21	Restaurant	Tamara foodbox	Tribun pantai seruni
+-5.54883	119.94668	17	Beach	Bantaeng Wonderfull	Kawasan Wisata Kuliner Pantai Seruni
+-5.54886	119.95001	60	Other places	RD Photograph	Jln. Merpati, Bantaeng.\n Sulawesi Selatan
+-5.54899	119.95098	4	Car and motorbike	Suzuki Budi Jaya	Jl. Raya Lanto No.2
+-5.54900	119.94811	22	Hospital	RSU Lama	Pallantikang Bantaeng Sub-District
+-5.54903	119.97475	14	Government office	KPU Bantaeng	Jl. A Mannappiang, Lamalaka, Kec. Bantaeng, Kabupaten Bantae
+-5.54903	119.97475	28	Government office	Dinas Koperasi, UKM & Perdagangan Kab.Bantaeng	Bantaeng
+-5.54903	119.97475	28	School	Kalman Madrasah Bantaeng	JL. A. MANNAPPIANG
+-5.54904	119.94879	17	Hotel	Hotel Seruni Bantaeng	Jl. Teratai No.56
+-5.54904	119.94987	4	Mosque	Masjid Nurul Jihad	Jl. Kenanga
+-5.54904	119.95794	24	School	Ma'had Manarul Ilmi Bantaeng	Jl. Sungai Bialo I
+-5.54905	119.91136	43	Health	Pustu Panaikang Kab. Bantaeng	Panaikang
+-5.54911	119.94883	21	Hotel	Pondok Teratai Indah	Jalan Teratai, Pallantikang, Kec. Bantaeng
+-5.54913	119.95130	7	Hotel	Pondok Dafina	Jl. Raya Lanto
+-5.54917	119.94855	7	Pharmacy	Apotik Bunga Wangi	Jl. Teratai
+-5.54918	119.94984	31	Cafe	tata.net	Jalan Merpati 24
+-5.54918	119.94984	44	Other places	PPDB smapat 2021	Jalan Merpati
+-5.54920	119.91032	6	School	SD Negeri 25 Panaikang	Kampung Panaikang, Kel
+-5.54922	119.94853	39	Other places	Bukit Sinoa Bantaeng	Bantaeng
+-5.54925	119.95825	6	Shop	Mario Petshop and Animal Care	Jl. S. Bialo II No.10
+-5.54929	119.94662	2	Hospital	Apotik RSUD Anwar Makkatutu	Jl. Teratai
+-5.54931	119.95715	95	ATM	Bank BRI ATM	Jl. S. Bialo
+-5.54939	119.94777	14	Hospital	UTDRS Prof. Dr. H. M. Anwar Makkatutu	Jalan Teratai
+-5.54939	119.95213	7	Shop	Bintang Sahar Cell	Jl. Ratulangi
+-5.54940	119.95630	24	Mosque	Masjid Kurnia Ilahi	Jl. S. Calendu No.5
+-5.54941	119.95212	28	Mosque	Masjid Raodatul Jannah	Jl. Ratulangi
+-5.54943	119.94669	30	Hospital	Rumah sakit Bantaeng	Jalan Teratai 21
+-5.54952	119.96022	9	Shop	Flow studio	Jalan Kestadion No 1 Bantaeng Sulawesi Selatan 92411 Indones
+-5.54958	119.94659	23	Hospital	Hospital Prof. Dr. A. Makkatutu	Jl. Teratai No.20
+-5.54960	119.95239	3	Cafe	Kedai Sarabba Daeng Sido	Jl. Ratulangi
+-5.54961	119.91019	29	School	MTs Maarif Panaikang	PANAIKANG
+-5.54963	119.91068	44	Other places	13 Puyuh Petelur	Bantaeng
+-5.54963	119.95957	25	Other places	Laga Laundry	Jalan poros BTN Jl. Arakeke
+-5.54967	119.96457	25	Shop	Puri Taman Lembang Blok E5	Jl. Kestadion
+-5.54973	119.95697	26	Other places	Polres Bantaeng	Jl. S. Bialo
+-5.54976	119.95872	32	Cafe	Warkop Kraton 87	Bantaeng
+-5.54977	119.96114	8	Hotel	Wisma Arakeke (bulanan)	Jl. Kestadion No.1
+-5.54986	119.95283	8	Government office	Kantor Baznas Kabupaten Bantaeng	Jl. Ratulangi No.06
+-5.54987	119.95284	39	Shop	Max Computer	JL Dr. Samratulangi No.4A
+-5.54987	119.95288	6	Bank	Koperasi Berkat	JL Dr. Samratulangi No.5
+-5.54988	119.95284	50	Other places	Darmawati	JL Dr. Samratulangi, No. 42
+-5.54992	119.91089	16	Mosque	Masjid Besar Nurur Rahmat Panaikang Kec. Bissappu	Bantaeng
+-5.54993	119.95295	31	Other places	J&T Express	Jl. Ratulangi No.9
+-5.54994	119.95692	8	Cafe	D'Kost Cafe and Resto	Jl. S. Bialo
+-5.54996	119.94912	5	School	SD Negeri 04 Lembang Cina	Jalan Mawar Kelurahan Pallantikang,Kecamatan Bantaeng
+-5.54996	119.95686	8	Cafe	Paradish Coffee space	Jl. S. Bialo
+-5.54998	119.95250	7	Restaurant	Pagulung Tembakau	Maricayya, Jl. Ratulangi
+-5.55006	119.95692	15	Cafe	Kedai Sotta	Jl. S. Bialo
+-5.55008	119.95691	38	Hotel	Pondok fatur	Jl. S. Bialo
+-5.55012	119.95406	17	Attraction	Balla Lompoa	Letta Bantaeng Sub-District
+-5.55013	119.90886	40	Beauty and barber	Eka Owner Behel	panaikang, Jl. Poros Campagaloe
+-5.55014	119.94887	44	Other places	Pondok pesantren As'adiyah Kaloling	Borong kalukua
+-5.55016	119.95440	36	Other places	Mami Apoo Cake House	Jl. S. Calendu
+-5.55018	119.95989	55	Other places	Klinik Dr. Takudaeng	Jl. Kearakeke
+-5.55030	119.94854	15	Beach	Pantai Borkal Bantaeng	Jln Mawar Borkal City Bantaeng
+-5.55031	119.95992	33	Health	Klinik Azzahrah Medika	Jl. H. Solthan Kompleks Pemda Arakeke
+-5.55034	119.95885	16	Shop	Pasar Traditional Lambocca	Lambocca
+-5.55043	119.95483	51	Other places	Tim Patmor Res Bantaeng	Jl. sungai calendu
+-5.55043	119.95703	12	Restaurant	Ayam Geprek Bungsu	Jl. S. Bialo No.II No.24
+-5.55045	119.95407	1	Restaurant	Warung bakso ping pong "mas fendi"	jl ratulangi
+-5.55050	119.95361	-7	Alfamart	Alfamart	Jl. Sam Ratulangi
+-5.55052	119.96504	16	Bank	BTN Puri Lembang	Bantaeng
+-5.55053	119.95022	33	Other places	SMP 2 Bantaeng	Jalan Mawar 26
+-5.55055	119.95464	54	Other places	Foolish Studio	Jl Ratulangi
+-5.55057	119.96486	31	Other places	Gedung Guru Pgri Bantaeng	Jl. A. Manappiang
+-5.55058	119.95356	6	Mosque	Masjid Ar Rafiq	Jl. Bolu No.1
+-5.55062	119.95396	22	Restaurant	Ayam geprek mbak adhe	Jl. Ratulangi
+-5.55062	119.95419	60	Other places	Radio kesehatan bantaeng 91,5fm	Jalan Ratulangi 7
+-5.55067	119.95409	14	Cafe	GarasiKu Cafe	Letta Bantaeng Sub-District
+-5.55070	119.96446	26	Car and motorbike	Tangkasa Car Wash	Jl. Kestadion
+-5.55074	119.91042	27	Shop	13 Cat Shop	Jl. Poros Jeneponto Bantaeng
+-5.55077	119.96431	27	Cafe	Gamacca Caffee	Jl. Lembang (Belakang Stadion Mini Bantaeng)
+-5.55078	119.96503	39	Other places	Tangkasa Laundry	jl.pgri raya
+-5.55087	119.95496	20	Car and motorbike	CV Jaya Motor Honda	Jl. Ratulangi No.11a
+-5.55093	119.95512	29	Restaurant	Rumah Makan Simpang Sari	Jalan DR Ratulangi 64
+-5.55100	119.95532	6	Pharmacy	Apotek Mitra Farma	Jl. Ratulangi No.14
+-5.55101	119.95528	4	Health	Klinik Utama Mitra Medika Mandiri	Jl. Ratulangi No.3
+-5.55103	119.95500	20	Shop	Azka Printer	Jalan Ratulangi 4
+-5.55109	119.95304	31	Other places	Balang Institute	Balla Temboka, Jl. Bolu No. 11, RT2/RWII Maricaya Kelurahan
+-5.55111	119.95430	53	Other places	Daarut Taqwa	Letta
+-5.55114	119.95556	21	School	TK Negeri Pertiwi Letta	Jl. Ratulangi
+-5.55124	119.95616	34	Pharmacy	Citra Persada	Jalan Kakatua 14
+-5.55124	119.95719	32	Hotel	Pondok Gerindra	Jl. S. Bialo No.76
+-5.55126	119.95570	7	Beauty and barber	Eni Kosmetik Bantaeng	Jl. Ratulangi
+-5.55126	119.95609	47	Shop	Nuboya Store	Jl. Ratulangi No.97
+-5.55129	119.95589	14	Government office	Kantor Kelurahan Letta	Jalan Ratulangi Letta Kec. Bantaeng
+-5.55131	119.95576	7	Restaurant	Dapur Amirah	Jl. Ratulangi No.5
+-5.55131	119.96353	52	Other places	Pemandian Eremerasa Kabupaten Bantaeng	Kecamatan Eremerasa
+-5.55138	119.95663	3	School	SD Negeri 7 Letta	Letta Bantaeng Sub-District
+-5.55140	119.95606	16	School	MTs Nahdlatut Thawalib Tompong	Jl. Ratulangi
+-5.55150	119.90999	56	Other places	Panaikang Bantaeng	panaikang
+-5.55153	119.96652	9	Government office	Dinas Pariwisata	Jl. Andi Mannappiang Lamalaka
+-5.55155	119.95696	14	Health	Mitra Medica Mandiri	Jalan Ratulangi 14
+-5.55167	119.95700	4	Cafe	Soerabi Coffee and Cafe	Jl. Ratulangi No.88
+-5.55169	119.95792	71	Other places	Utria Laundry	Jl. Ratulangi
+-5.55171	119.95750	20	School	SD Negeri 9 Lembang	Jalan Dr. Ratulangi
+-5.55177	119.91011	46	Beauty and barber	Fany Bridal House	Jl. Poros Jeneponto Bantaeng
+-5.55200	119.95563	21	Mosque	Masjid Taqwa Tompong	Jl. Bete-Bete
+-5.55200	119.96661	6	Government office	Badan Kepegawaian dan Pengembangan Sumber Daya Manusia	Jl. Sungai Bialo I
+-5.55201	119.95973	41	Restaurant	Dapur aji ati	jl.ratulangi Lembang, Bantaeng
+-5.55203	119.96636	6	Government office	Kantor PMD	Lamalaka Bantaeng Sub-District
+-5.55204	119.96668	7	Government office	BKPSDM Kab. Bantaeng	Jl. Andi Mannapiang
+-5.55217	119.95602	33	Car and motorbike	RR BENGKEL	Jl. Bete-Bete
+-5.55220	119.95988	43	Other places	TK Handayani PGRI	Jalan Lingkar Timur, kelurahan Lembang, Kecamatan Bantaeng
+-5.55220	119.96697	34	Government office	Kantor BAPPEDA Kabupaten Bantaeng	Jl. A Mannappiang
+-5.55225	119.95597	38	Other places	Rumah Bersejarah Balla Bassia	Jl. Bete-Bete No.21
+-5.55228	119.95598	40	Other places	Balla Bassia	Jl. Bete-Bete No.21
+-5.55233	119.96465	55	Other places	Stadion Mini Bantaeng	Jalan Ratulangi Lembang Kec. Bantaeng
+-5.55234	119.96095	15	Government office	Badan Ketahanan Pangan dan Pelaksana Penyuluhan Kab. Bantaeng	Jl.DR Ratulangi
+-5.55237	119.96811	65	Other places	Seruni Kaos	Jln.A.Mannappiang
+-5.55238	119.96413	45	Other places	Stadion Mini Lamalaka	Lembang Bantaeng Sub-District
+-5.55242	119.96751	30	Other places	ATR BPN Bantaeng	Jl. Sungai Bialo I No.8
+-5.55247	119.96685	5	Government office	Samsat Bantaeng	Jl. Andi Mannappiang Kel. Lembang Kec. Bantaeng
+-5.55250	119.95657	4	Restaurant	Kedai Sara'ba Ratulangi	Jalan Ratulangi 7
+-5.55253	119.96065	20	Mosque	Masjid Jami Nurul Jama'ah Lembang	Jl. Ratulangi
+-5.55258	119.96419	16	Government office	Dispora Kab. Bantaeng	Jl. A. Mannappiang Kab. Bantaeng
+-5.55271	119.95560	16	Government office	Tompong	Bantaeng
+-5.55272	119.95509	16	Hotel	Tompong City	Jl. Bete-bete Tompong Bantaeng
+-5.55272	119.95509	27	Shop	Althaf Meuble	jl. bete-bete � tompong
+-5.55272	119.96681	22	Cafe	Kopi Bantaeng	Gedung 3 Sentra IKM Pengolahan Kopi Banyorang, Jl. Kemakmura
+-5.55276	119.95989	61	Other places	Aroma Kandang	Bantaeng
+-5.55278	119.96803	20	Government office	Laboratorium Lingkungan Hidup	Jl. A Mannappiang No.1
+-5.55283	119.96617	2	Government office	Dinas Pertanian Kabupaten Bantaeng	Kompleks Pemda Bantang, Jl. Sungai Bialo I
+-5.55284	119.96720	1	Government office	Kantor Kementerian Agama Kabupaten Bantaeng	Jl. A Mannappiang
+-5.55287	119.96248	14	Government office	Dinas Pertanian Kabupaten Bantaeng	JL. Andi. Mannappiang (Kompleks Pemda Bantaeng)
+-5.55287	119.96248	20	Government office	Dinas Tenaga Kerja Dan Perindustrian Bantaeng	Jalan Andi Mannappiang
+-5.55287	119.96248	26	School	Dinas Pendidikan dan Kebudayaan Kab.Bantaeng	Jl.Andi Manappiang
+-5.55287	119.96248	27	Restaurant	Toko dua jaya bantaeng	jalan andi mannappiang
+-5.55287	119.96248	41	Other places	Ma'had Manarul Ilmi Bantaeng	Ma'had Manarul Ilmi Bantaeng. Jl. A Mannappiang
+-5.55289	119.95723	6	Cafe	BM Cafe Bantaeng	JL.Bete-bete
+-5.55289	119.96727	20	School	TK Perwanida	Jalan Mannappiang
+-5.55291	119.96375	8	Cafe	Konijiwa Lamalaka	Jl. H. Solthan
+-5.55294	119.95399	44	Other places	Binanga Lantebong	Bantaeng
+-5.55295	119.96152	3	Government office	Kantor Bawaslu Kab. Bantaeng	Jl. Ratulangi
+-5.55295	119.96748	19	Government office	Dinas Kependudukan dan Catatan Sipil	Jl. A Mannappiang
+-5.55297	119.96217	23	Government office	UPTD Pengolahan dan Pemasaran Hasil Pertanian	Jl. Ratulangi No.9
+-5.55298	119.96841	25	Government office	Dinas Perumahan, Permukiman, Pertanahan	Bantaeng
+-5.55299	119.95715	7	Shop	Hasni Baju Bodo	Jl. Bete Bete
+-5.55299	119.96632	12	Government office	Dinas Tenaga Kerja dan Perindustrian	JL. Andi Mannapiang
+-5.55299	119.96754	30	Other places	Kantor Capil Bantaeng	Jalan Andi Mannapian
+-5.55299	119.96792	39	Other places	Kantor Pelayanan Pajak Pratama Kab.Bantaeng	Jl.Andi Mannapiang
+-5.55303	119.96755	20	Government office	BKKBN Bantaeng	Bantaeng
+-5.55305	119.96173	-25	Gas station	Mr. Clean Car Wash	Jalan Ratulangi 9
+-5.55305	119.96173	6	Car and motorbike	Jaya Motor Bantaeng	Jalan Ratulangi 9
+-5.55308	119.96227	29	Cafe	Sunrice Cafe	Jl. Ratulangi
+-5.55309	119.91008	43	Other places	Perc. Zakhi	Bantaeng
+-5.55313	119.96683	8	Government office	Kantor Dinas Pendidikan, Pemuda, dan Olahraga Kabupaten Bantaeng	Jl. Sungai Bialo I No.72
+-5.55317	119.96808	43	Other places	Dinas Kesehatan	Jl. Andi Mannapiang No.22
+-5.55318	119.96712	6	Government office	Bpkd Kab. Bantaeng	Jln Andi Mannappiang
+-5.55318	119.96722	21	Government office	Dinas Pengelolaan Pendapatan Keuangan Dan Aset Daerah Kab. Bantaeng	Bantaeng
+-5.55319	119.96814	33	Other places	Dinkes Kabupaten Bantaeng	Andi manappiang
+-5.55319	119.97112	28	Government office	Karang Taruna Kab. Bantaeng	Jl.Andi Mannappiang
+-5.55321	119.96561	31	Cafe	Rumah Ngopi Pertanian	Bantaeng
+-5.55323	119.96824	11	Government office	Ruang Rapat Klik Baik	Jl. Sungai Bialo I
+-5.55333	119.96609	32	Sport	Lapangan Tenis Kantor DPRD	Bantaeng
+-5.55340	119.96298	17	Government office	Pemkab Bantaeng	Bantaeng
+-5.55340	119.96298	26	Government office	Kabupaten Bantaeng	Jalan Mannappiang 5
+-5.55340	119.96298	34	Government office	Kantor Bupati Bantaeng	Jalan Mannappiang 5
+-5.55342	119.96394	14	Cafe	Soerabi Van Java Bantaeng	Jl. Andi Mannapiang (Poros Makassar-Bantaeng)
+-5.55342	119.96577	7	Government office	Pengadilan Agama Bantaeng	Jl. A Mannappiang No.1
+-5.55346	119.96757	12	Government office	Kantor Kesbangpol Bantaeng	Jl. A Mannappiang
+-5.55350	119.96261	-9	Alfamart	Alfamart	Jalan A Mannappiang Nipa-Nipa Pajukukang
+-5.55355	119.96281	5	Restaurant	RM. Aroma Laut	JL Dr. Samratulangi No.130
+-5.55355	119.96474	7	Restaurant	RM. Kita Lamalaka	Lamalaka Bantaeng Sub-District
+-5.55355	119.96779	2	Government office	KPP Pratama Bantaeng	Jalan Masjid Raya 24
+-5.55359	119.97341	27	Beach	Marina Beach	Korong Batu
+-5.55360	119.96736	53	Other places	Ssfc Pengda Bantaeng Official	Jl. Andi Manappiang
+-5.55361	119.96408	61	Other places	Boetta Ilmoe	Bantaeng
+-5.55361	119.96702	4	Government office	Kantor Bupati Bantaeng	Jln A. Mannappiang
+-5.55362	119.96368	40	Cafe	99 Vape Store & Cafe	Jl. Sungai Bialo I
+-5.55362	119.96415	30	Other places	LBH Butta Toa	Jl. Ratulangi
+-5.55365	119.96432	14	Restaurant	Rumah Makan MINI	Jl. A Mannappiang
+-5.55367	119.90940	42	Other places	MTs Muhammadiyah Panaikang	Jalan Panaikang 40
+-5.55367	119.96429	7	Shop	Mini cell	Jl. Ratulangi
+-5.55367	119.96500	52	Other places	Dinas Kesehatan Kab. Bantaeng	Jln. Andi Manampiang
+-5.55368	119.96518	29	Government office	Pemerintah Kabupaten Bantaeng	Bantaeng
+-5.55369	119.96439	7	Shop	qayza center celluler	Jl.DR.Ratulangi
+-5.55371	119.96432	21	Mosque	Masjid Ar-Rahman Arakeke	Jalan Arakeke Permai, Perumahan Arakeke Permai, Kelurahan Le
+-5.55377	119.96712	9	Government office	Bagian Perekonomian Setda Kab. Bantaeng	Jalan Mannappiang 5
+-5.55384	119.90999	28	School	SD Negeri 25 Panaikang	Bantaeng
+-5.55386	119.96652	18	Park	DPRD Kab. Bantaeng	Lamalaka Bantaeng Sub-District
+-5.55387	119.96418	22	Park	Taman Lamalaka	Lembang Bantaeng Sub-District
+-5.55396	119.90903	23	School	SMK Darul Ulum Panaikang	JL. RAYA PANAIKANG
+-5.55397	119.97443	28	Other places	SMK PGRI Bantaeng	Lamalaka Bantaeng Sub-District
+-5.55400	119.90894	37	Other places	SMA Neg 14 Jeneponto	jl.wisata bossolo,kec.rumbia,kab.jeneponto
+-5.55402	119.96516	5	Beach	Pantai Lamalaka	A. Manapping - Dr. Ratulangi
+-5.55405	119.96368	36	Beach	Pujasera Pantai Bantaeng	Pantai lamalaka
+-5.55414	119.96695	37	Government office	Ruangan Kerja Wakil Bupati Bantaeng	Bantaeng
+-5.55423	119.96629	-8	Alfamart	Alfamart Prs Mannapiang Bntg	JL. ANDI MANNAPIANG KEL. LAMALAKA / KEC. BANTAENG KAB. BANTA
+-5.55426	119.96643	3	Mosque	Masjid Nurul Falah	Jl. A Mannappiang
+-5.55431	119.96786	43	Other places	Kejaksaan Negeri Bantaeng	Jl. A Mannappiang No.9
+-5.55433	119.96667	16	Cafe	Warkop Bang Noval	Jalan Andi Mannappiang
+-5.55437	119.96832	15	Government office	Inspektorat Bantaeng	Jl. A. Manappiank
+-5.55443	119.96820	42	Other places	Es Teler Mantap, Lamalaka	Jl. A. Mannappiang
+-5.55445	119.96893	32	Other places	Pengadilan Negeri Bantaeng	Jalan Mannappiang
+-5.55466	119.97313	49	Other places	BILIK PAJAK Bantaeng	Kantor Bupati
+-5.55467	119.97301	36	Other places	Btn Lamalaka Indah L Iv	BTN Lamalaka Indah
+-5.55475	119.96844	17	Park	Taman Ujung Labbu	Jl. A Mannappiang
+-5.55483	119.97025	28	Government office	Dinas Kehutanan Dan Perkebunan Kabupaten Bantaeng	Jalan Mannappiang
+-5.55485	119.96944	63	Other places	Gudang Bulog Lembang	Bantaeng
+-5.55495	119.97438	29	Other places	Kantor Advokat Fajri Karel & Rekan	kode Pos, Kompleks BTN Lamalaka Indah Lr.3 No.20
+-5.55512	119.97000	15	Sport	Lapangan Tembak Anoa	jl andi manappiang
+-5.55513	119.98500	-9	Alfamart	Alfamart	Jalan Poros Bantaeng-Bulukumba
+-5.55534	119.97365	15	Hotel	Hotel Alam Jaya	Jalan Mannappiang 40
+-5.55544	119.97281	31	Other places	Kejaksaan Negeri Bantaeng	Jalan Mannappiang 9
+-5.55555	119.97114	29	Other places	BPJS Ketenagakerjaan Bantaeng Lamalaka	Jl. Andi mannappiang
+-5.55558	119.97110	46	Cafe	Warkop Romantis	Jl. Andi Mannappiang
+-5.55561	119.97014	29	Other places	SDN 17 Ujung Labbu Bantaeng	Jl. A Mannappiang
+-5.55574	119.97247	8	Mosque	Masjid Nurul Aziz	Jalan Mannappiang
+-5.55580	119.97353	-13	Gas station	Pertamina Lamalaka	Bantaeng
+-5.55590	119.97195	4	Restaurant	Rumah Makan Citra Minang	Jl. Andi Mannappiang No.45
+-5.55595	119.97036	41	Other places	Ujung Labbu Lorong Tengah	Bantaeng
+-5.55598	119.97349	-13	Gas station	Pertamina Lamalaka	Bantaeng
+-5.55612	119.97520	1	Government office	KPU Kab. Bantaeng	A Jl. A Mannappiang
+-5.55617	119.97372	-22	Gas station	SPBU Lamalaka Bantaeng	Jalan Mannappiang
+-5.55624	119.97233	4	Restaurant	Dapoer Lamalaka	Jl.Andi Mannappiang
+-5.55632	119.97546	15	Government office	Kantor Satpol PP Kabupaten Bantaeng	Jl. A Mannappiang
+-5.55633	119.98100	22	Mosque	Masjid Nurul Karim Kampung Gusung	Bantaeng
+-5.55639	119.97411	11	Bank	Bank Sulselbar Cabang Bantaeng	Hub (O82I_7I7734I
+-5.55640	119.98068	43	Beauty and barber	Lamalaka Kmpn Gusung	Bantaeng
+-5.55660	119.97512	15	Government office	Dinas Koperasi UKM dan Perdagangan	Jl. A. Manappiang
+-5.55671	119.97540	14	Government office	@ofiCee BPBD kab. Bantaeng	Bantaeng
+-5.55756	119.99415	37	Other places	Rumah Pengobatan Ruqyah As-Salam Lumpangang	Lumpangang Pa'jukukang Bantaeng Propinsi Sulawesi selatan
+-5.55764	119.97749	21	School	Yayasan Pesantren Al Ihsan Wahdah Islamiyah -YPIWI-Bantaeng	Bantaeng
+-5.55764	119.97749	25	Cafe	Konijiwa	Bantaeng
+-5.55764	119.97749	27	Health	Puskesmas Kota Bantaeng	Bantaeng
+-5.55764	119.97749	28	Restaurant	Coto Nurul Amin Bantaeng	Bantaeng
+-5.55764	119.97749	28	School	SD Inpres Tamabongong	Bantaeng
+-5.55764	119.97749	50	Other places	RS. Anwar Makkatutu Bantaeng	Bantaeng
+-5.55764	119.97749	50	Other places	Sn Residence Bantaeng	Bantaeng
+-5.55765	119.99329	39	Other places	Paud Babussa'adah Lumpangang	Lumpangang
+-5.55772	119.99496	24	Mosque	Masjid Besar Babussaadah Lumpangan	Bantaeng
+-5.55775	119.97746	21	Restaurant	Consultan Ice Cream n Coffe	Bantaeng, Indonesia
+-5.55775	119.97746	23	Government office	Bantaeng,Kelurahan Pallantikang	Bantaeng, Indonesia
+-5.55775	119.97746	24	Government office	KUA Tompobulu Bantaeng	Bantaeng
+-5.55775	119.97746	27	Sport	TRIAS GYM Bantaeng	Jl.Raya Lanto
+-5.55775	119.97746	29	Shop	FAJAR CELL	Bantaeng
+-5.55775	119.97746	40	Car and motorbike	Bengkel las An-nuur Bantaeng	Bantaeng
+-5.55775	119.97746	41	Other places	Asrilnet - Eremerasa	Jl. Pahlawan No.127 Pullauweng (Official Residence - Asril W
+-5.55775	119.97746	42	Other places	TK Negeri Pertiwi Pullauweng	Bantaeng
+-5.55775	119.97746	45	Other places	TK It Tahfidz Qur'an Nurul Izzah	Jl. Lingkar Kel. Mallilingi Kec. Bantaeng Kab. Bantaeng
+-5.55775	119.97746	46	Travel	Bantaeng Trans Makassar	Bantaeng
+-5.55775	119.97746	59	Other places	PT Renner Inti Internasional Pupuk paten	Kota Bantaeng
+-5.55775	119.97746	59	Other places	Workshop Industri Pengolahan Rumput Laut	Jalan Dr. Ratulangi
+-5.55775	119.99468	38	Other places	Dr. Hikmawaty K.Mars	Jl. A. Yani
+-5.55776	119.99459	27	Shop	Toko Pakaian Ni_Sa	desa biangloe
+-5.55779	119.97774	67	Other places	mas gigi	Bantaeng
+-5.55782	119.97800	14	Restaurant	Lingkar Kopi	Jalan Lingkar Barat
+-5.55782	119.97800	40	Other places	Boddia Town House	Cambalojong
+-5.55782	119.97800	70	Other places	Perumahan Subsidi Bumi Pajukukang Mas	Bantaeng
+-5.55783	119.97768	46	Travel	Ojek Online Draiv Bantaeng	Bantaeng
+-5.55784	119.97745	71	Other places	Asrul R	Bantaeng
+-5.55787	119.98749	50	Other places	Dr. Megawati Sp.PD	Jl. Pinang Raya
+-5.55793	119.97863	13	Government office	Kantor Lurah Lamalaka	Jl. A Mannappiang
+-5.55796	119.99674	21	School	TK Negeri Pertiwi Biangkeke	Unnamed Road
+-5.55798	119.97847	3	School	SD Negeri 10 PASORONGI	Jalan Ke Bulukumba
+-5.55804	119.98569	35	Car and motorbike	Ora Motor	Bantaeng
+-5.55805	119.98400	32	Other places	MTSS Ma'arif Lasepang	Jl. Pendidikan Lasepang Kabupaten
+-5.55805	119.99417	31	Shop	LUMPANGANG	Bantaeng
+-5.55807	119.97919	21	Bank	Bank BRI UNIT Lamalaka	Jl. Sungai Bialo I
+-5.55807	119.97993	18	Hotel	Pasorongi, Bantaeng	Lamalaka Pasorongi
+-5.55808	119.98422	36	Other places	Lembaga Pendidikan Maarif NU	JL Pendidikan Lasepang
+-5.55812	119.98372	38	Other places	Puskesmas Lasepang	Jl. A Mannappiang
+-5.55813	119.98367	28	Restaurant	Coto Nurul Amin Bantaeng	Bantaeng
+-5.55821	119.99599	25	School	Kelurahan Lamatti	Jl. Leppakomai
+-5.55823	119.98631	21	Government office	Balai Benih Ikan Rappoa	Rappoa Pajukukang
+-5.55825	119.98267	28	Other places	Ponpes DDI Mattoanging Bantaeng	Mattoanging kel. Lamalaka
+-5.55825	119.98590	13	Government office	Kantor Desa Rappoa	Rappoa Pajukukang
+-5.55825	119.99686	55	Other places	KUD Arnas	Jalan Kp Lumpangan
+-5.55828	119.98488	17	Mosque	Masjid Nurussadah	Jalan Ke Bulukumba
+-5.55836	119.98232	7	Shop	Mattoanging Store	Jl. Pendidikan No.15
+-5.55837	119.99735	9	Government office	Kantor Desa Biangkeke	Jalan Ke Bulukumba
+-5.55853	119.99794	3	School	SDN 40 Lumpangan	Jalan Ke Bulukumba
+-5.55855	119.99718	20	Mosque	Masjid Nurul Quba	Jalan Ke Bulukumba
+-5.55863	119.98438	14	Government office	Lasepang Kab.bantaeng	lasepang
+-5.55867	119.99835	36	Other places	PT Cipta Niaga Semesta Subbranch Bantaeng	Jl. Pinang Raya
+-5.55870	119.98201	21	Mosque	Mesjid Tabarru Mattoanging	Jalan Ke Bulukumba
+-5.55870	119.99309	43	Other places	Binanga Lumpangang	Bantaeng
+-5.55884	119.99839	-3	Alfamart	Alfamart	Jl. Poros Bantaeng Bulukumba Kampung Galea Rt. 01 Rw. 005 Ke
+-5.56378	119.90858	50	Other places	BKB Nusa Indah Bonto Jai	Desa Bonto Jai
+-5.56503	119.91777	30	Government office	Pelabuhan Bantaeng	Unnamed Road
+-5.56575	119.91576	21	School	SD Inpres Mattoanging	Desa Bonto Jai, Kec. Bissappu
+-5.56934	119.90990	30	Other places	Kalla Toyota Bantaeng	Jl. Pahlawan Kota Bantaeng
+-5.56941	119.91089	5	Government office	Kantor Desa Bonto Jai	Tino Toa, Bonto Jai, Kec.Bissappu, Kab.Bantaeng, SULSEL
+-5.57008	119.90946	6	School	SD Negeri 26 Tino Toa	Kampung Tino Mattoangin
+-5.57045	119.91079	36	Government office	Tino Toa Bantaeng	Bantaeng
+-5.57170	119.91000	23	Mosque	Masjid Jami Baitusyakirin	Bantaeng
+-5.57321	119.91056	18	Park	Taman Adipura Bantaeng	Bonto Jai Bissappu
+-5.57336	119.91013	14	Restaurant	Bakso Batas	sebelah Rest Area, Desa Bonto jai, Jalan poros Depan tugu ad
+-5.57793	119.90534	12	Hospital	Puskesmas Tino	Tino Tarowang
+-5.57871	119.90545	10	Government office	Kantor Desa Tino	Tino, Jalan Poros Jeneponto - Bantaeng
+-5.58643	119.90003	6	Hotel	Wisata Kelapa Muda Janeponto	Janeponto

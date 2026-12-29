@@ -1,0 +1,768 @@
+-3.00003	120.19781	13	Bank	Mandiri Taspen	jalan a.djemma
+-3.00003	120.19781	14	Car and motorbike	Dealer Mitsubishi Palopo	Jalan Jenderal Sudirman 73
+-3.00003	120.19781	43	Other places	Miliader Ijabah Berkah	Jl. Andi Djemma
+-3.00004	120.19781	27	Shop	D'stars Celluler palopo	jln.andi djemma
+-3.00004	120.19781	39	Other places	Praktek Dr.hamzakir	Andi Djemma
+-3.00004	120.19781	5	Car and motorbike	Kreditplus MultiFinance Cab.Palopo	JLN Andi Kambo, surutanga Kec. wara timur
+-3.00004	120.19781	53	Other places	PMR Wira SMAN 3 Kota Palopo	Jalan Andi Djemma
+-3.00004	120.19970	69	Car and motorbike	Jonson Service Motor	Jl. Andi Tenriadjeng No.76
+-3.00004	120.19971	34	Beauty and barber	Juliana Salon	Jl. Andi Tenriadjeng No.76
+-3.00005	120.19969	7	Bank	Koperasi Pesantren Putri	Jl. Andi Tenriadjeng No.76
+-3.00006	120.19086	42	Other places	Asrama Tentara 721	jln. oputosappaile asrama 721
+-3.00007	120.19569	10	Shop	Toko Mebel Tunggal	Jl. Manennungeng
+-3.00010	120.19827	4	Restaurant	Kios Jalangkote Malaja	Jl. H. Andi Kasim No.5
+-3.00011	120.19870	42	Health	Bekam home service palopo	kota palopo
+-3.00011	120.19870	69	Car and motorbike	Honda Motor Luwu Raya	kota palopo
+-3.00011	120.19870	71	Other places	Hafisa Acci Perumahan	Kota Palopo
+-3.00012	120.19341	13	Cafe	Warkop Tower	Jl. KH. A. Dahlan No.41
+-3.00012	120.19350	24	Restaurant	Warung Makan dan Minum	Palopo
+-3.00012	120.19411	44	Shop	Toko Star	JL Mangga, Ruko PNP No. 25
+-3.00012	120.19554	3	Shop	Matahari swalayan	Jalan rambutan
+-3.00013	120.19800	27	Beauty and barber	Aiz Barber and Coffee Shop	Jl. Andi Tenriadjeng
+-3.00013	120.19999	33	Hospital	Rumah Sakit Umum Sawerigading	Jalan Samiun 2
+-3.00014	120.19567	33	Shop	Toko Cahaya Belawa	Jalan Mangga 21
+-3.00014	120.19779	3	Cafe	HillnTiffcafe	Jln.A.jemma (ex.jendral sudirman)
+-3.00014	120.19803	8	Restaurant	Sari Laut Selera Kita	Jesus Kota Palopo
+-3.00015	120.19569	14	Shop	Madani Tekstil	Jl Rambutan Sentral Palopo
+-3.00018	120.19851	8	Shop	In Cellular	Jl. H. Andi Kasim No.1
+-3.00020	120.19415	71	Beauty and barber	Salon Erna	Jl. Mangga No.28
+-3.00020	120.19798	31	Restaurant	sari laut mas gareng	Jl. Jenderal Sudirman No.108
+-3.00021	120.19796	36	Restaurant	Ice Cream Roll Hulala	Jl. Andi Djemma No.1
+-3.00022	120.19862	17	Cafe	Feel Tea	Jl. H. Andi Kasim
+-3.00023	120.18575	47	Bank	Koperasi Permita Utama	Jl. Tandipau No.17
+-3.00024	120.18864	28	School	Fakultas Tehnik Sipil Univ.AndiJemma	Jln.Tandipau
+-3.00024	120.19879	7	Shop	Makota Butik	Jalan Haji Ahmad Jl. H. Andi Kasim No.13
+-3.00025	120.19845	57	Travel	M83 Tour and Travel	Jalan Andi Djemma 9
+-3.00027	120.19334	3	Shop	Warren Store	Jl. KH. A. Dahlan
+-3.00027	120.19785	31	Restaurant	Hill & Tiff Seafood	Jalan Andi Djemma
+-3.00029	120.19807	5	Hospital	Klinik Mitra Husada	Jalan Jenderal Sudirman 108
+-3.00030	120.19558	3	Bank	Kantor BRI Rambutan	Jl. Manennungeng No.14
+-3.00031	120.19418	14	Restaurant	Toko Beras IIN	Jalan Mangga
+-3.00033	120.18586	4	Restaurant	WRC. Warung Cobek	Jalan Tandipau 20
+-3.00033	120.19411	40	Shop	Z Phone	Jl. Mangga
+-3.00034	120.19408	37	Bank	Bank Central Asia	Jalan Mangga
+-3.00034	120.19788	41	Bank	Bank Papua	Palopo
+-3.00035	120.19565	4	Bank	BRI Unit Rambutan	Jalan Rambutan 13
+-3.00038	120.19578	21	Minimarket	Matahari Market	Jl. Manennungeng No.73-97
+-3.00042	120.18599	19	Government office	UPTD PJU Kota Palopo	Palopo
+-3.00043	120.19414	70	Other places	Rahmat Textile	JL Mangga, Ruko PNP No. 19-20
+-3.00043	120.19805	33	Restaurant	Restoran Merica	Jl. Jenderal Sudirman
+-3.00044	120.19437	16	Restaurant	Bukan_resto	Kota Palopo
+-3.00044	120.19437	45	Other places	Yamaha palopo	kota palopo
+-3.00044	120.19907	10	Shop	Toko Silva	Jl. H. Andi Kasim No.18
+-3.00046	120.19395	38	Sport	Toko Queen Sport	Jl. Mangga
+-3.00046	120.19798	7	Restaurant	Nasi Kuning & Nasi Uduk Malundra	Jl. Andi Djemma No.141
+-3.00048	120.19907	34	Restaurant	Pisang Ijo La'Emiral	JL H. A Jl. H. Andi Kasim No.16A
+-3.00049	120.19420	32	Restaurant	Warung Pugalu	JL Mangga, Ruko PNP No. 22
+-3.00049	120.19865	54	Other places	MIS Palopo	Jalan Andi Djemma 9
+-3.00049	120.19865	54	Other places	MIS Palopo	Jalan Khm Kasim 10
+-3.00052	120.19802	3	Sport	Xsport	Jalan Andi Djemma
+-3.00052	120.19974	60	Other places	Sekolah Dunia Anak Islam	Jl. H. Andi Kasim No.23
+-3.00054	120.19317	0	Shop	Mega Plaza Palopo	Mega Plaza, Jl KH Ahmad Dahlan No.38 Lt. 3
+-3.00054	120.19350	17	Minimarket	Misi Pasaraya	252V+2J8, Jl. KH. A. Dahlan, Amasangan, Kec. Wara, Kota Palo
+-3.00055	120.19930	33	Car and motorbike	Rejeki Sejati Motor Toko	JL. Lagaligo 1
+-3.00056	120.19317	6	Restaurant	Social Barn Coffee	Mega Plaza Lt. 4 Jl KH Ahmad Dahlan No.38
+-3.00056	120.19947	17	Cafe	RR Coffee House	Jalan Khm Kasim 10
+-3.00057	120.18875	4	Church	Gereja Kibaid Palopo	Jalan Batara 54
+-3.00057	120.19982	5	Cafe	YurGelato	Jl. Andi Kambo
+-3.00060	120.19581	30	Other places	Balqis Podomoro Land	Jalan Rambutan 12
+-3.00063	120.19982	9	Restaurant	Es dawet ayu asli Banjarnegara	Jl. Andi Kambo
+-3.00064	120.19649	39	Other places	Fero honda Daya motor Palopo	Jalan Jenderal Sudirman 134
+-3.00069	120.19838	2	Restaurant	Golqi Chicken Andi Djemma Palopo	Jl. Andi Djemma No.90
+-3.00072	120.19320	16	Restaurant	Misi Kuring Restaurant	Mega Plaza, Jl KH Ahmad Dahlan No.38 Lt.4
+-3.00073	120.19366	36	Shop	Toko Buku MBC	Unnamed Road
+-3.00073	120.19611	10	Shop	Mellys	Jl. Abd Kadir Daud No.20
+-3.00073	120.19809	10	Restaurant	Nasi Goreng Sederhana	Jl. Andi Djemma No.143
+-3.00074	120.19510	10	Restaurant	Pusat Niaga Palopo	Jl. Manennungeng
+-3.00075	120.19823	7	Cafe	Warkop 31	Jl. Jenderal Sudirman
+-3.00075	120.19926	16	Restaurant	Rotea	Jalan K H Abdul Hasyim 70
+-3.00080	120.19130	47	Other places	Kompi C Yonif 721	Jl. Opu Tosappaile No.48
+-3.00081	120.19431	8	Shop	Pegadaian Pasar Sentral	Jl. Mangga No.5
+-3.00083	120.17155	20	Mosque	Masjid Al-Hidayah	Palopo
+-3.00083	120.17190	19	Shop	Sahabat "servis Electronic"	palopo
+-3.00083	120.19808	10	Shop	Sea Collection	Jl. Andi Djemma No.38a
+-3.00086	120.19440	13	Shop	In Fashion Store	Ruko Pasar Sentral, Jl. Mangga No.8
+-3.00088	120.19336	5	Sport	Mars Gym	Jl. KH. A. Dahlan
+-3.00088	120.19417	17	Shop	Toko Strawberry	dekat BRI, Jl. Mangga No.18
+-3.00088	120.19610	21	Shop	Sumber Musik	WA O&5l-l3ll-l85OJl, Jl. Manennungeng No.22
+-3.00088	120.19969	67	Other places	KEDAI FR	cakalang, Jln Andi kambo perempatan, Jl. Malaja
+-3.00091	120.19350	58	Other places	RPC48	Jalan KH Ahmad Dahlan 28
+-3.00091	120.19971	33	Beauty and barber	Salon Dila	Jl. Andi Kambo
+-3.00092	120.19577	35	Shop	Toko Harapan Baru	Jalan Rambutan. 17-18 Pasar Sentral
+-3.00094	120.19579	45	Shop	Toko Sahabat Karib	JL Mangga, Ruko PNP No. 19
+-3.00099	120.19438	40	Other places	Pegadaian PT Persero	Jalan Mangga 5
+-3.00099	120.19603	15	Shop	Toko Setia Budi	Jl. Manennungeng No.22
+-3.00102	120.19820	2	Shop	Aneka Jaya Palopo	Jl. Andi Djemma No.90
+-3.00103	120.19077	19	Church	Gereja Sidang Jemaat Allah	Jalan Opu Tosappaile 135
+-3.00105	120.19826	28	Restaurant	Mie Bakso Bandung	Palopo
+-3.00110	120.19410	9	Bank	BRI Unit PasaR SenTrAL	Palopo
+-3.00110	120.19421	27	Shop	Kiebesi Baliem Bajubodo	Jl. Mangga No.22
+-3.00111	120.18320	46	Shop	Toko Rosmila II	JL. KH Ahmad Dahlan, Tampotikka, Wara
+-3.00113	120.19384	27	Hotel	Agro Waterboom Palopo	Palopo
+-3.00120	120.19575	41	Shop	Toko Prima Mode	Ruko Pusat Niaga, Jl. Manennungeng No.A9
+-3.00120	120.19591	3	Shop	tokoistanamainanpalopo	Jalan Rambutan 11
+-3.00121	120.19825	7	Shop	Bi Gadget Palopo	Jalan Jenderal Sudirman 108
+-3.00121	120.19843	12	Restaurant	AR Burger	Jl. Andi Djemma No.85
+-3.00126	120.18545	7	Church	KPA GBI Palopo	Jalan Tandipau 32
+-3.00126	120.19992	0	Shop	MD Computer Palopo	Jl. Andi Kambo
+-3.00127	120.19104	60	Other places	Tepbek VII 44-04-C	Jl. Opu Tosappaile No.54
+-3.00127	120.19867	6	School	Sd surutanga	Jalan Andi Djemma 91
+-3.00129	120.19433	23	Beauty and barber	Toko Perdana	Jalan Mangga, Ruko PNP 3-4
+-3.00131	120.19806	48	Other places	Warisan Buel	Jalan Andi Djemma 105
+-3.00135	120.19837	31	Car and motorbike	Cuci Mobil Idola	Jl. Andi Djemma
+-3.00139	120.19109	23	Hotel	Pondok labombo	jln. masuk pantai labombo depan residence
+-3.00140	120.19437	10	Shop	Toko Ria Makmur	Seberang Bank sempurna, Sentral, Jl. Mangga No.13
+-3.00140	120.19720	59	Other places	Sekretariat Kokop	Jl. Abd Kadir Daud No.53
+-3.00141	120.19591	6	Shop	Toko Aneka Kasur	JL Mangga, Ruko PNP No. 4-6
+-3.00143	120.19606	7	Shop	Toko Sinar Jaya	Jl. Manennungeng No.79
+-3.00146	120.17160	31	Other places	Permandian Alam Bora	Palopo
+-3.00146	120.19105	59	Other places	Subdenzibang 042/XIV Palopo	Jl. Opu Tosappaile
+-3.00148	120.18867	34	Other places	Daihatsu MRM Kalla Group Cabang Palopo	Palopo
+-3.00148	120.18867	52	Other places	Ratona Residence	Songka pantai II
+-3.00148	120.19442	15	Bank	Maybank Kota Palopo	Jl. Mangga
+-3.00150	120.19883	41	Shop	Benzar	Jalan Andi Djemma 21
+-3.00152	120.19617	24	Restaurant	Toko Cahaya Sukses	mio, Jl. Manennungeng No.87
+-3.00157	120.19166	62	Other places	Toko Maju Bersama	Palopo
+-3.00157	120.19891	25	School	Akademi Kebidanan Muhammadiyah	Jalan Jenderal Sudirman Km 3
+-3.00160	120.19431	15	Bank	Bank Sahabat Sampoerna	Jl. Mangga No.54
+-3.00162	120.19849	36	Cafe	Street Coffee Palopo	Lapangan Pancasila
+-3.00163	120.19850	12	Shop	Bata	JL. DURIAN NO. 28-29 PALOPO JL.DURIAN NO 28-29
+-3.00164	120.19619	14	Shop	Madani Tekstil	Jl Rambutan Sentral Palopo
+-3.00164	120.19856	27	Hotel	Wisma surya	Palopo
+-3.00167	120.18346	26	School	SD Negeri 2 Pinceppute	Palopo
+-3.00169	120.19442	17	Travel	Roti Roll Sentral Palopo	Jalan Mangga
+-3.00169	120.19450	43	Shop	Sinar Agung	JL Mangga, Ruko PNP No. 11
+-3.00173	120.19588	32	Sport	JAMAR GYM	Jl. Manennungeng
+-3.00173	120.19731	6	Church	𝐆𝐄𝐑𝐄𝐉𝐀 𝐈𝐍𝐉𝐈𝐋𝐈 𝐃𝐈 𝐈𝐍𝐃𝐎𝐍𝐄𝐒𝐈𝐀 𝐆𝐈𝐃𝐈 𝐁𝐀𝐃𝐔 𝐊𝐄𝐋𝐀𝐒𝐈𝐒 𝐆𝐈𝐋𝐎𝐁𝐀𝐍𝐃𝐔	𝐉𝐋𝐍 𝐆𝐈𝐋𝐎𝐁𝐀𝐍𝐃𝐔
+-3.00173	120.19831	30	Other places	Percetakan Lagaligo	Palopo, Jl. Wecudai No.2
+-3.00174	120.19094	2	Restaurant	Warung Bakso Lumayan II	Jl. Opu Tosappaile No.48
+-3.00174	120.19434	32	Other places	Toko Wiratani	Jl. Mangga No.64
+-3.00175	120.19621	35	Shop	Top Toko	Jl. Manennungeng No.99
+-3.00175	120.19883	28	School	LP2TI klinik computer	Jalan Yusuf arief 21
+-3.00176	120.19423	12	Restaurant	Bakso Lumayan	Jalan Opu Tosappaile - Palopo
+-3.00177	120.18877	31	Travel	Citra Travel	Jalan kehutanan perumahan citra batara permai blok B5
+-3.00180	120.19274	34	Minimarket	Kios Berkat	8f952e828a66654
+-3.00181	120.19579	16	Sport	Logata Palopo	Palopo
+-3.00182	120.19849	41	Other places	Kantor Harian Palopo Pos	Palopo
+-3.00185	120.19148	28	School	TK Estika	Jalan KH Ahmad Dahlan 28
+-3.00185	120.19445	71	Other places	Toko Tri Sakti	Jalan Mangga 66
+-3.00185	120.19543	48	Shop	Ghaniyya Fashion	Ruko PNP, Dangerakko, Jl. Durian No.18
+-3.00186	120.19584	33	Restaurant	Soto Betawi Cab. Karebosi	Pelataran Lagota
+-3.00187	120.19055	31	Other places	SMK Kartika Bhakti	Jl. Opu Tosappaile No.50
+-3.00187	120.19055	6	School	Smks Kartika Wirabuana 2 Palopo	Jalan Oputosappaile 50
+-3.00187	120.19547	39	Other places	Bandara Internasional Hasanuddin	Maros
+-3.00190	120.19449	33	Car and motorbike	Toko Sinar Jaya Motor	Jalan Mangga 74-76
+-3.00190	120.19906	31	School	SMK Muhammadiyah Palopo	JL. Jend. Sudirman KM.3, KM.3, Binturu, Wara Selatan
+-3.00191	120.19454	31	Shop	Toko Rahmat	JL Mangga, Ruko PNP No. 17
+-3.00193	120.19446	41	Hospital	Allure Aesthetic Clinic	Jalan Mangga 74
+-3.00194	120.19527	67	Other places	Pusat Niaga Palopo	Ruko PNP, No. 14, Jl. Durian
+-3.00195	120.18000	44	Other places	Buntu Boting	Palopo
+-3.00195	120.18851	15	Church	Glow Fellowship Centre	Jl. Batara
+-3.00196	120.19847	44	Restaurant	Kantin Mas Alif	Jl. Wecudai
+-3.00197	120.19516	34	Shop	Toko Suka Hati	Jl. Manennungeng No.16-22
+-3.00197	120.19565	32	Other places	Lagota	Jalan Durian
+-3.00197	120.19683	13	Cafe	TerasKopi	Jl. Anggrek Lapangan Pancasila
+-3.00198	120.19360	30	Hotel	Palopo	Jl. Durian No.102
+-3.00199	120.19462	37	Car and motorbike	faiz yamaha	palopo
+-3.00202	120.19878	3	Cafe	Finare	Jl. Andi Djemma No.103
+-3.00205	120.18506	12	Gas station	SPBU Tunas 31	Jl. Tandipau No.43
+-3.00205	120.19079	23	Government office	CDK Wilayah IV Palopo	Palopo
+-3.00205	120.19466	31	Shop	Toko Istana Mainan	Ruko Pasar Sentral, Jl. Manennungeng No.11
+-3.00205	120.19649	60	Other places	Panel Utama Toko	Jl. Manennungeng No.63
+-3.00206	120.18919	50	Other places	Perumahan Villa Surya Batara	Perumahan villa surya, Jl. Batara No.c/8
+-3.00206	120.19476	32	Shop	Jihan shop	Ruko PNP, Jl. Durian No.2
+-3.00208	120.19080	28	Restaurant	Warung Mie Ayam Bakso OPSAL	Jl. Opu Tosappaile
+-3.00213	120.19859	12	Pharmacy	Apotek Diza Farma	Palopo
+-3.00214	120.19593	14	Shop	Bata	Durian
+-3.00214	120.19929	20	School	Panti Asuhan Al-Muhaymin	Jl. Andi Kambo No.14
+-3.00215	120.18522	16	Gas station	SPBU 7491905 CV Tunas Tiga Satu	Palopo
+-3.00215	120.19830	6	Restaurant	Kedai Mabi	Teras Toko Faqih, Jl. We Cudai
+-3.00215	120.19888	3	Shop	Libra Komputer Palopo	Jl. Andi Djemma
+-3.00219	120.19598	57	Other places	Toko Harapan Sentral	Jalan Durian, Blok C 7
+-3.00220	120.19078	15	Government office	Dinas Transmigrasi Kota Palopo	Jl. Opu Tosappaile
+-3.00220	120.19862	8	Cafe	Enzyme Eatery	Palopo
+-3.00221	120.19884	41	Other places	Go-Jek Office Palopo	Jalan Andi Djemma 103
+-3.00223	120.19031	28	Cafe	Nicofee Es Teler and Es Buah	Jl. Opu Tosappaile No.56
+-3.00223	120.19801	32	Other places	Sanyo Electronic Service and Spareparts	Jl. Wecudai No.12, 91921
+-3.00225	120.19440	43	Shop	Toko Evelyn	dekat lampu merah, Jl. Mangga
+-3.00225	120.19612	24	Shop	Toko bonanza	Jl. Durian
+-3.00226	120.19884	8	Restaurant	Toko Kue Madinah	Depan Enzyme, Jl. Andi Djemma
+-3.00228	120.19861	18	Cafe	Cafe Enzim	Palopo
+-3.00230	120.19479	42	Shop	Depot Musik Toko	Pusat Niaga, Jl. Mangga No.19 Blok AA-2
+-3.00233	120.19076	5	Government office	Dinas Tenaga Kerja	Palopo
+-3.00233	120.19566	28	Government office	BULOG Cabang Palopo	Palopo
+-3.00235	120.19520	15	Shop	Toko Sumber Mas	Jalan Sultan Hasanuddin 79
+-3.00236	120.19892	5	Restaurant	Mie Kering Jensud	Palopo
+-3.00240	120.19825	8	Restaurant	Rumah Makan Sumatra	Jl. We Cudai
+-3.00241	120.19510	6	Shop	Subur Emas	Jl. Manennungeng No.79
+-3.00241	120.19519	31	Shop	Toko Emas Paris	Jl. Durian No.15D
+-3.00241	120.19822	32	Other places	Perc. Amalia Palopo	Percetakan amalia .. jalan wecudai samping toko bahan kue AR
+-3.00245	120.19514	29	Shop	Toko perhiasan Emas Sejahtera	Jl. Durian No.9D
+-3.00250	120.19484	27	Shop	Toko Damai Celluar	Palopo
+-3.00251	120.19479	25	Shop	Toko Emas Logam Mas	Jl. Durian
+-3.00252	120.19493	37	Shop	Toko Sentral Mas	Jl. Durian No.D8
+-3.00254	120.19871	7	Hospital	Rumah Sakit At Medika	Jl. Andi Djemma No.6
+-3.00255	120.19608	28	Shop	Toko Metro Elektronik	Jl. Durian No.1 Blok A
+-3.00257	120.19801	28	Beauty and barber	Salon dan Perawatan Khusus Wanita By Abisali	Jl. Merdeka
+-3.00257	120.19801	37	Beauty and barber	Elsarah.wellness	Jl. Merdeka
+-3.00257	120.19877	23	Cafe	Warung Lesehan JendSoed	Jalan Jenderal Soedirman
+-3.00259	120.19375	52	Other places	YPA Handayani Palopo	Jl. Durian No.92
+-3.00259	120.19594	34	Shop	Toko Palopo Harmonis	Jl. Durian No.5 Blok A
+-3.00261	120.19444	19	Restaurant	RB_CELL	Jl. durian
+-3.00261	120.19589	36	Other places	Handayani Toko	Jalan Durian, No. Bl A/9, Tampotikka
+-3.00262	120.19020	33	Other places	Minoom	Jl. Opu Tosappaile No.60
+-3.00262	120.19801	43	Other places	Klinik	Unnamed Road
+-3.00266	120.19649	61	Other places	Toko Mitra palopo	Jalan Rambutan 22
+-3.00267	120.19576	28	Shop	Toko Qadar	Jl. Manennungeng No.79
+-3.00267	120.19907	29	Government office	TPU Surutanga	91921,, Jl. Andi Djemma
+-3.00268	120.19637	45	Other places	Ppa Iguana	Jl. Ahmad Razak depan Alfamart palopo
+-3.00268	120.19770	14	Shop	Toko Harmonis	Jl.Durian
+-3.00269	120.19106	3	Government office	Kantor Lurah Lagaligo	Jl. Durian
+-3.00269	120.19901	35	Beauty and barber	Salon Nita	Jalan Andi Djemma 11
+-3.00271	120.19357	27	Shop	Toko Hero	Jl. Durian No.102
+-3.00272	120.19344	59	Car and motorbike	Anugerah Motor	JL. LAGALIGO No.104
+-3.00273	120.18969	59	Other places	Asrama polisi	Opputossapaile
+-3.00276	120.19636	61	Other places	Sinar Harapan Toko	Jalan Rambutan 93
+-3.00276	120.19675	9	Sport	Ruko palopo Sports	Jalan Rambutan 141
+-3.00279	120.19466	45	Bank	BPR Daramandiri PT	Jalan Mangga Ruko Pusat Niaga Palopo 8
+-3.00279	120.19466	53	Mosque	Masjid Nurassaddiah	Palopo
+-3.00280	120.19260	11	Government office	Kantor Bawaslu Kota Palopo	Amasangan Wara
+-3.00283	120.19588	33	Other places	Terminal Palopo	Palopo
+-3.00283	120.19890	43	Other places	Mandala Finance Cabang Palopo	Palopo
+-3.00285	120.19653	18	Shop	Sports Station	Ruko Ahmad yani Jl. Ahmad Yani Blok A7No. 025
+-3.00288	120.19370	11	Sport	Jaya Sepeda	Jl. Durian
+-3.00288	120.19798	1	Hotel	Wisma Harmoni	Jl. Wecudai No.7
+-3.00289	120.19804	17	Hotel	Rai's Hotel	jl. jendral sudirman palopo
+-3.00291	120.19453	44	Car and motorbike	Marannu Motor	Jl. Mangga No.24
+-3.00292	120.19502	67	Other places	Aldi Aldo Cell	Jalan Mangga, Komplek Terminal, Dangerakko
+-3.00295	120.19804	6	Hotel	Grand Illa Hotel	Palopo
+-3.00296	120.19993	54	Other places	Pusat Pelayanan Toyota Kalla Palopo	Jalan Andi Djemma, Palopo 91912, Indonesia
+-3.00299	120.19478	12	Travel	Perwakilan Bintang Zahira	Jl. Ahmad Yani No.24
+-3.00299	120.19482	52	Travel	Litha and Co	Jl. Mangga Komplek Terminal No.32
+-3.00302	120.19283	48	Other places	PT.Harindo Tri Makmur	jln. durian no.122
+-3.00302	120.19650	22	Shop	Toko Raja Oleh Oleh	Jl. Manennungeng No.147
+-3.00303	120.19237	38	Restaurant	Jaluk Dua	Palopo
+-3.00303	120.19345	8	Car and motorbike	Reza Motor	Jl. Durian No.111
+-3.00304	120.19460	7	School	Smart Education	jl. guttu patalo
+-3.00307	120.19460	4	Car and motorbike	prima motor palopo	Jl. Mangga
+-3.00312	120.18994	7	Mosque	Masjid Hidayatul Ikhlas	Jl. Opu Tosappaile No.16
+-3.00312	120.19632	59	Travel	PO. Bintang Marwah	Jl. Manennungeng
+-3.00312	120.19935	39	Shop	Qhia Stiker	Palopo
+-3.00313	120.19041	12	Government office	KPPN Palopo	Jalan Opu Tosappaile 17
+-3.00313	120.19253	0	Hotel	Hotel Mulia Indah	Jalan Mangga 42
+-3.00313	120.19253	20	Shop	Ata Collect	Jl.rambutan (samping kfc)
+-3.00313	120.19327	12	Government office	Kantor Bulog Palopo	Jalan Durian 25
+-3.00318	120.19233	9	Shop	Marva Jaya Palopo	Jl. Dr. Ratulangi, Salobulo, Kec. Wara Utara, Kota Palopo, S
+-3.00318	120.19816	38	Church	Gereja Marannu Takkkalala	Jalan Jenderal Sudirman
+-3.00318	120.19958	4	Shop	HP Store-in-Store Centro Computer Wara	Jl. Andi Djemma No.68
+-3.00319	120.19510	35	Cafe	Warung Berkah	Jalan Mangga 26
+-3.00321	120.19366	22	Church	GKY Palopo	Jalan Durian 112
+-3.00321	120.19660	8	Shop	Smartphone Outlet	Jl. Manennungeng No.151
+-3.00322	120.19476	32	Shop	Addi textil	Jl. Mangga
+-3.00323	120.19345	50	Other places	BULOG Subdivre Palopo	Palopo
+-3.00326	120.19271	35	Other places	Gereja Kristus Yesus Palopo	Jl. Durian No.79
+-3.00326	120.19611	65	Travel	Perwakilan PO Manggala Trans	Jl. Manennungeng
+-3.00327	120.19288	51	Other places	Mpm Finance	Jalan Durian 2
+-3.00328	120.19939	13	Beauty and barber	Anna Online Shop	Toko Anna Online Shop, Jl. Andi Djemma
+-3.00330	120.19470	34	Car and motorbike	Kin Motor	Jl. Mangga No.40
+-3.00332	120.19162	34	Other places	Balai Rasdiana Center	Lagaligo Wara
+-3.00335	120.19614	38	Other places	Primadona Bus	Jalan Rambutan 11
+-3.00335	120.19895	46	Other places	Raja Karpet	jln jend sudirman
+-3.00336	120.19180	57	Beauty and barber	Alesha Salon	Palopo
+-3.00336	120.19540	33	Mosque	Masjid Al Barokah Terminal Dangerakko Palopo	Terminal Dangerakko
+-3.00337	120.18492	37	Car and motorbike	Jempol	Jl. Tandipau No.37
+-3.00337	120.18996	-9	Alfamart	Alfamart Opsal Palopo	Jalan Salak 13
+-3.00337	120.19663	0	Restaurant	KFC	Jl. Manennungeng No.157
+-3.00338	120.18982	28	School	Yayasan Kemala Bhayangkari Paud Kelompok Bermain	Jl. Opu Tosappaile No.22
+-3.00338	120.19485	68	Travel	Alam Indah	JL Mangga, Kel. Tompotikka, Jl. Mangga
+-3.00339	120.19928	5	Restaurant	Durian BAPER	Durian BAPER, Outlet Andi Djemma Palopo
+-3.00341	120.19659	5	Bank	Bank BTN kcp Palopo	Jln.rambutan
+-3.00341	120.19932	44	Car and motorbike	Mitsubishi Otoku Palopo	Jl. Andi Djemma
+-3.00341	120.19932	53	Other places	Hill&Tiff Seafood	jln, Andi Djemma,palopo, pertigan malajja
+-3.00341	120.19932	70	Car and motorbike	Dealer Astra Daihatsu	Jln. Andi jemma
+-3.00343	120.19472	49	Car and motorbike	Gowa Motor Toko	Jalan Mangga 46
+-3.00345	120.19786	40	Shop	Sanelectro	Jl. Wecudai No.7
+-3.00346	120.19536	13	Mosque	Masjid Terminal Kota Palopo	Palopo
+-3.00347	120.19484	39	Car and motorbike	Jaya Motor plp	Jalan Mangga
+-3.00347	120.19942	57	Health	Rumah Sakit Mega Buana Palopo	Jalan Andi Djemma
+-3.00348	120.19952	40	Restaurant	Bubur Ayam Chibi Chibi	Palopo
+-3.00349	120.19934	25	Car and motorbike	Erwinsyah	Jln Andi Djemma
+-3.00349	120.19934	43	Other places	Pupuk Nasa Palopo, Call 0811 4140 0647	Jl. Andi Djema
+-3.00350	120.19648	33	Restaurant	Rumah Makan Panjalu	Jl. Manennungeng No.12
+-3.00351	120.19482	53	Other places	Pt. Mega Finance	Jalan Mangga
+-3.00351	120.19655	38	Other places	Primadona Bus	Jalan Rambutan 11
+-3.00351	120.19675	8	Shop	Toko Zona Mainan	Jl. Manennungeng
+-3.00352	120.18983	17	Hospital	Rs.Tentara Palopo Sulsel	Palopo
+-3.00352	120.19921	9	Cafe	Rabbids	Jl. Andi Djemma No.108
+-3.00352	120.19952	1	Shop	Centro Electronics and Furnitures	Jl. Andi Djemma No.68
+-3.00353	120.18196	49	Other places	KSP Wahyu Mandiri	Jl. Pemuda 2 Blok A No. 01 Binturu
+-3.00354	120.19028	33	Restaurant	Dapur Jenk Elly	Jl. Salak No.6
+-3.00354	120.19540	33	Mosque	Masjid Al Barokah Terminal Dangerakko Palopo	Terminal Dangerakko
+-3.00355	120.19128	0	Cafe	Kata Kopi Palopo	Jl. Durian No.100
+-3.00355	120.19666	30	Travel	Bintang Timur	Jl. Manennungeng No.161
+-3.00356	120.19650	24	Shop	Waf Clothing	Jl. Manennungeng, Ruko Terminal No.21 E
+-3.00356	120.19926	14	Car and motorbike	Mobil Mitsubishi Palopo	Jalan Andi Djemma 62
+-3.00357	120.19716	39	Other places	Viriel Phone	Palopo
+-3.00358	120.19027	70	Other places	ismi SHM	jalan Salak Palopo
+-3.00358	120.19781	2	Restaurant	Nanda stiker	Jl. Djafar Tawakkal No.14
+-3.00360	120.19736	16	Restaurant	Warung Jembol	Jl. Kelapa
+-3.00361	120.18983	3	Restaurant	Warung Bunda Joko	Jl. Opu Tosappaile No.10
+-3.00362	120.19116	34	Restaurant	Mie Hokky	Jl. Lagaligo (Ex, Jl. Durian
+-3.00363	120.19922	44	Cafe	Alive Coffee and Corner	Jl. Andi Djemma
+-3.00364	120.19032	27	Shop	Ain Shop	Jl. Andi Tadda, Pontap, Kec. Wara Tim
+-3.00368	120.19550	18	Travel	Terminal Dangerako Palopo	Jl. Kelapa No.4
+-3.00369	120.19678	13	Shop	Terminal Cell Palopo	Palopo
+-3.00369	120.19860	29	Restaurant	Foody Moody	Jl. Djafar Tawakkal
+-3.00370	120.19479	59	Car and motorbike	Satelit Motor	Jl. Mangga No.58 & 56
+-3.00371	120.19162	39	Car and motorbike	Bengkel Iwan	Durian
+-3.00371	120.19654	25	Sport	Star Billiard Palopo	jln rambutan (ruko PNP) palopo
+-3.00372	120.19653	1	Cafe	Warkop Pojok Palopo	Jl. Sultan Hasanudin No.22 Jl. Kelapa No.22
+-3.00372	120.19826	17	Restaurant	Surabiku	Jl. Djafar Tawakal no. 25 D
+-3.00374	120.19611	31	Other places	Terminal Selullar	Jalan Kelapa 3
+-3.00374	120.19794	48	Cafe	Emwe	Tompotika Wara
+-3.00375	120.18934	32	Other places	Polres Palopo	Jln. Opsal
+-3.00376	120.19494	51	Car and motorbike	Terminal Motor	Jl. Mangga
+-3.00377	120.19070	8	Restaurant	Soto Ayam Koya Jalur Dua	Jl. Durian Jalur Dua nomer No.182
+-3.00377	120.19070	9	Restaurant	Bakso Sentral Jalur 2	Jalur Dua
+-3.00377	120.19072	0	Church	Gereja Yesus Hidup Sejati (YHS) Palopo	Jl. Opu Tosappaile No.48
+-3.00377	120.19139	22	Bank	Bank btpn	Lagaligo Wara
+-3.00377	120.19630	35	Travel	Piposs	Palopo
+-3.00377	120.19655	1	Clinic	Klinik Pratama Kimia Farma Palopo	Jalan Kelapa 86
+-3.00377	120.19679	7	Car and motorbike	Suracojaya Palopo	Jl. Kelapa
+-3.00377	120.19946	11	Shop	Icon Cell Palopo	Jalan Jenderal Sudirman 108
+-3.00378	120.19943	5	Shop	Griya Batik Palopo	Jl. Andi Djemma
+-3.00379	120.18976	29	Other places	PT Asuransi Jiwasraya	Jl. Opu Tosappaile No.79
+-3.00379	120.19984	10	Car and motorbike	Hadji Kalla PT	Jalan Jenderal Sudirman 97
+-3.00380	120.19478	39	Car and motorbike	Benteng Jaya Smartphone Service	Jl. Mangga No.59, Lagaligo, Kec. Wara
+-3.00380	120.19617	26	Bank	Indosurya Palopo	Jalan Kelapa 19
+-3.00380	120.19775	35	Shop	Bee Cell	Palopo
+-3.00381	120.19662	14	Bank	Bank Panin	Dangerakko Wara
+-3.00382	120.19627	41	Cafe	Sempowae wifi	btn hatraco
+-3.00382	120.19942	21	Car and motorbike	Hyundai Palopo Official	TOYOTA Palopo, Jalan Andi Djemma 136
+-3.00382	120.19942	42	Car and motorbike	Selviarnanda Kalla Toyota Palopo	Jalan Jenderal Sudirman 138
+-3.00383	120.19624	36	Shop	Mulia Cell pas depan bank bca	Jl. Kelapa.5LagaligoKec. WaraKota
+-3.00384	120.19597	68	Other places	Pustu Dangerakko	Jl. Kelapa No.29
+-3.00384	120.19932	7	Hospital	Rumah Perawatan Rs At Medika	Jl. Jenderal Sudirman No.152
+-3.00385	120.18495	48	Bank	KSP Wahyu Mandiri	Jl. Tandipau No.77
+-3.00385	120.19646	14	Hotel	Hotel Palopo	Jl. Kelapa
+-3.00387	120.19489	41	Shop	Toko Ria Makmur	Jalan Jenderal Sudirman
+-3.00387	120.19611	22	School	Fakultas Teknik Universitas Andi Djemma	Jalan Hasanuddin 9
+-3.00387	120.19644	14	Bank	Bank Central Asia	Jalan Kelapa 4
+-3.00387	120.19644	7	Bank	Bank BCA	Jl. Kelapa No.5A
+-3.00388	120.19669	32	Car and motorbike	Toko ANEKA PRIMA DIESEL	Jl. Kelapa
+-3.00389	120.18962	17	Bank	Bank BRI KK Polres Palopo	Jl. Opu Tosappaile No.62
+-3.00390	120.19659	8	Shop	Toko Sumber Berkat	Jalan Kelapa 86
+-3.00390	120.19773	36	Other places	Adipura	Jalan Anggrek 22
+-3.00390	120.19984	29	Other places	Pengadilan Agama Palopo	Jl. Andi Djemma
+-3.00391	120.19946	8	Cafe	The Icon Cafe	Jl. Andi Djemma No.105 a/b
+-3.00391	120.19954	40	Other places	Dr.syahriani,sp.pd	Jl. Jendral Sudirman
+-3.00392	120.19485	38	Shop	Java Elektronik	Jalan Mangga 60
+-3.00393	120.19558	6	Mosque	Masjid Al-Barakah	Komplek Pertokoan Terminal
+-3.00394	120.19501	27	Shop	On My Gadget Care	jln mangga
+-3.00394	120.19501	52	Other places	On My Gadget Care	jln mangga
+-3.00394	120.19550	32	Restaurant	Warung Coto Mangkasara	Jl. Kelapa No.13-25
+-3.00394	120.19606	10	Hotel	Wisma Sulawesi	Jl. Kelapa No.9
+-3.00394	120.19920	25	Mosque	Masjid SMU Palopo	Jalan Jenderal Sudirman, Wara, Tompotika
+-3.00395	120.19955	35	Cafe	Kopi Brew Palopo	Jl. Andi Djemma No.110
+-3.00396	120.14465	54	Other places	Benteng Bukit Kambo	Wara
+-3.00397	120.19609	3	Hotel	Palopo Hotel	Jalan Kelapa 11
+-3.00397	120.19938	23	Car and motorbike	Jalankote Master Palopo	
+-3.00397	120.19938	49	Car and motorbike	PT. MRM Dealer Daihatsu luwu Raya	Jalan Andi Kambo 87
+-3.00397	120.19944	14	Cafe	The Icon Coffee & Tea	Jln. Andi Djemma
+-3.00399	120.19955	11	Shop	Maharaja Computer	Jl. Andi Djemma No.110
+-3.00403	120.19495	4	Shop	Makassar Ponsel	Jl. Mangga
+-3.00403	120.19949	26	Clinic	Praktek drg.Andi Ajmal, Sp.Pros.,MM	Jl. Andi Djemma No.110
+-3.00404	120.19548	8	Restaurant	Coto Mangkasara	Jalan Kelapa
+-3.00405	120.19805	13	Clinic	Dr Kartini Badruddin	Jln. H. Jafar Jl. Djafar Tawakkal No.14
+-3.00405	120.19955	40	Other places	PT. Esta Dana Ventura KCU Palopo	Jl. Andi Djemma
+-3.00405	120.19984	33	Other places	Arayu Clinic Palopo	Jalan Khm Kasim 4
+-3.00407	120.19550	57	Car and motorbike	Mega Mas Motor	Jl. Kelapa No.25
+-3.00409	120.19982	10	Restaurant	Warung Coto begadang Daeng Otha	Jl. Andi Djemma
+-3.00410	120.19487	-14	Indomaret	Indomaret	Lagaligo Wara
+-3.00414	120.19480	1	Car and motorbike	Honda Palopo	Jl. Kelapa
+-3.00414	120.19585	10	Shop	Toko Sinar Rempah	JL. Kelapa, No. 54, Tampotikka, Wara
+-3.00414	120.19962	21	Shop	EIGER Palopo	Jalan Andi Djemma 2
+-3.00415	120.19962	32	Shop	Erafone Ruko Sudirman Palopo 2	Palopo
+-3.00423	120.19328	21	Bank	Bank CIMB Niaga	Jalan Kelapa 272
+-3.00426	120.18793	1	Shop	Prima Komputer	Jl. Batara No.33
+-3.00431	120.18961	28	Church	GSJA Talitakum Palopo	Palopo
+-3.00435	120.19469	3	Shop	OPPO Service Center	Jl. Kelapa No.20
+-3.00435	120.19489	44	Other places	Hasamitra Cabang Palopo	Palopo
+-3.00436	120.19486	17	Bank	BPR hasamitra	Jalan Kelapa
+-3.00440	120.19474	12	Shop	OPPO Store - Palopo	Jl. Kelapa No.20
+-3.00441	120.19465	35	Other places	Daeng Laundry Palopo	Jalan Kelapa 19
+-3.00441	120.19788	26	Other places	Laundry Karpet	Jl. Anggrek Non Blok No.101
+-3.00443	120.19451	31	Travel	KTCC Palopo	Jl. Kelapa
+-3.00443	120.19977	16	Bank	BNI Syariah KCP Palopo	Jalan Andi Djemma
+-3.00444	120.19077	19	Church	Gereja Toraja Imanuel Palopo	Jl. Opu Tosappaile No.48
+-3.00444	120.19972	25	School	AMTC Palopo	Tompotika Wara
+-3.00445	120.19501	71	Car and motorbike	Mhala Yamaha	jl kelapa, dangerakko
+-3.00446	120.19305	12	Mosque	Masjid Nurul Huda	Jl. Kelapa No.9
+-3.00448	120.19397	23	Park	Sand Variasi (Car Audio & Accesoris)	Jln. Kelapa
+-3.00449	120.19498	1	Minimarket	Toko Witama Baru	JL Guntu Patalo No.80
+-3.00450	120.19984	48	Other places	J&T Ekspress	Jl. A.Kambo No.75
+-3.00450	120.19987	5	Bank	Bank Syariah Indonesia KC Mikro Palopo	Jl. Andi Djemma No.150
+-3.00452	120.19742	25	Shop	CK Bandana	Jalan Anggrek 20
+-3.00454	120.19487	28	Other places	PT World Innovative Telecommunication	Jl. Mangga
+-3.00454	120.19790	36	Hotel	Pondok Fathur	Jl. Anggrek
+-3.00459	120.19994	28	Restaurant	Orange Bakery Shop	Tompotika Wara
+-3.00461	120.18510	4	Hotel	Wisma Paldar	Jl. Tandipau No.29
+-3.00461	120.18769	21	Church	GPIL Jemaat Wara Tirowali	Jalan Batara
+-3.00463	120.18940	46	Other places	Cetak Label Roll	0878-3886-5004 (Bu Okvi) - Jln. Opu Tosappaile
+-3.00464	120.18290	18	Church	GPdI Agape Palopo	Palopo
+-3.00465	120.19080	51	Other places	Notaris EDY HAJI MAISENG, SH.,M.Kn	Jl. Salak No.92
+-3.00469	120.19165	31	Shop	Arc Audio Palopo	Palopo
+-3.00471	120.18517	20	School	SMA Veteran RI Kota Palopo	Jl. Tandipau No.29
+-3.00471	120.19988	41	Other places	Kampus Ami Palopo	Andi Djemma
+-3.00472	120.19630	27	Other places	Gereja Kristen Kalam Kudus - GKKK Palopo	Jalan Kelapa 1
+-3.00477	120.19500	25	Health	Bidan Rosmiati	Jln.guttupatalo
+-3.00478	120.19997	28	Other places	Atlantic Maritime Training Centre Palopo	Jalan Andi Djemma 152
+-3.00482	120.19396	36	Restaurant	Selera Cobek	Jalan Kelapa
+-3.00483	120.19991	6	Restaurant	Cv. Sinar Bangunan Palopo	Jl. Andi Djemma No.156
+-3.00484	120.19906	3	Hospital	Puskesmas Wara Kota Palopo	Tompotika Wara
+-3.00486	120.19381	7	Restaurant	Warung Citra	Jl. Kelapa
+-3.00486	120.19496	1	Hotel	Hotel Harapan	Jalan Mangga 100
+-3.00491	120.18769	13	Hotel	Wisma Jasmin	Jalan Batara, Boting
+-3.00497	120.19828	50	Car and motorbike	Bengkel Arsil	Jl. Anggrek No.28
+-3.00498	120.19332	1	Bank	Bank Mega	Jl. Kelapa No.60
+-3.00499	120.18566	33	Car and motorbike	Depot Jaya Motor	Jl. Tandipau No.29
+-3.00501	120.19505	47	Car and motorbike	Rejeki Perkasa Motor	JL Wecudai, No. 100, Tompo Tikka, Polopo
+-3.00501	120.19867	47	Shop	Peramu Organik	Palopo
+-3.00502	120.18900	2	Cafe	Kam Sia Boba	Jl. Opu Tosappaile No.21
+-3.00502	120.19527	35	Beauty and barber	Salon Mia	JL Guntu Patalo No.18
+-3.00504	120.19357	7	Bank	Bank Sinarmas	Jl. Kelapa
+-3.00505	120.19139	27	School	YP2K Handayani Luwu Raya	Jl. Salak No.92
+-3.00507	120.19346	63	Beauty and barber	Salon Ocha	Jalan Kelapa 4
+-3.00507	120.19346	8	Shop	Toko Sumber Berkat	Jalan Kelapa 86
+-3.00507	120.19833	25	Cafe	Oesman Coffee	Unnamed Road
+-3.00508	120.19337	30	Beauty and barber	Kirey Salon	Jl. Kelapa No.58
+-3.00513	120.18779	30	Other places	W.S.I Palopo	Bappeda Kota Palopo, Jalan Batara 19
+-3.00513	120.19334	17	Shop	Honda Sanggar Laut Selatan Cabang Palopo	Jalan Kelapa 272
+-3.00513	120.19334	44	Other places	MY PHONE SHOP Palopo	Palopo
+-3.00513	120.19334	54	Car and motorbike	Promo Honda Palopo	Palopo
+-3.00515	120.19286	14	Car and motorbike	Armor Modification	No. 11A-B, Seberang Toko Astika, Jalan Kelapa
+-3.00515	120.19299	67	Car and motorbike	Ade Suzuki Mobil Palopo	Jalan Kelapa 70
+-3.00515	120.19299	8	Shop	Marva Jaya Kelapa	Jalan Kelapa 71
+-3.00516	120.19146	52	Other places	Telkom palopo	Palopo
+-3.00516	120.19285	47	Other places	Artha Prima Finance Cabang Palopo PT	Jalan Kelapa 72
+-3.00517	120.19518	25	Restaurant	Kedai Surabaya	Jl. Mangga No.4
+-3.00518	120.19300	51	Other places	dr. Bidasari Jamil	Jl. Kelapa No.28 A
+-3.00519	120.18765	37	Other places	PT Aneka Gas Industri	Jl. Batara No.45
+-3.00519	120.19319	36	Car and motorbike	Sumba Motor	Jl. Kelapa No.35
+-3.00519	120.19615	2	Mosque	Masjid Al Muttaqin	Jl. Wecudai, RT.02/RW.03
+-3.00521	120.19855	42	Hospital	Praktek Dokter Gigi Rahmi	Tompotika Wara
+-3.00523	120.18870	27	Car and motorbike	acarwash_id	Jalan Oputosappaile 88
+-3.00525	120.19302	51	Car and motorbike	Sinar Jaya Motor	Palopo
+-3.00527	120.19647	52	Other places	Kelurahan Dangerakko	Palopo
+-3.00533	120.19848	2	Hotel	Wisma Arista	non blok Palopo, Jl. Anggrek No.44
+-3.00534	120.19279	32	Beauty and barber	Precious Studio Palopo	Jl. Kelapa
+-3.00535	120.19289	52	Other places	Rumahaksesorisbundapalopo	Jalan Kelapa 20
+-3.00537	120.19246	27	Other places	Gereja Kristen Kalam Kudus - GKKK Palopo	Jalan Kelapa 1
+-3.00538	120.18615	18	School	BB Brothers Course - kursus	Jl. Tandipau (Depan SMA Veteran samping Estadana Palopo) Kel
+-3.00542	120.19260	70	Other places	Alina Auto Gallery	Jalan kelapa jurusan Bank Mega depan bengkel sejati motor
+-3.00543	120.14701	19	Cafe	Vertical Cafe Kambo	Jl. Poros, RT.RW.2/RW.RT.1
+-3.00546	120.18859	32	Other places	The Royal MiCasa	Jl. Opu Tosappaile No.82
+-3.00549	120.19276	6	Car and motorbike	Marannu Oto	Jl. Kelapa No.71
+-3.00551	120.19270	32	Car and motorbike	Sejati Motor	Jl. Kelapa No.90
+-3.00555	120.10751	38	Other places	Buntu Kambo	Palopo
+-3.00556	120.19169	29	Other places	Kedai Ponsel	Jalan Kelapa
+-3.00557	120.19234	61	Car and motorbike	Sand's Modification	Jl. Kelapa
+-3.00557	120.19939	1	Hotel	Awana Hotel	Jl. Latammacelling Anggrek Nonblok, Kel. Lagaligo, Kec. Wara
+-3.00558	120.18231	8	Church	Gereja Toraja Jemaat Sion	Jl. Tandipau
+-3.00559	120.19467	22	Government office	Dispora Kota Palopo	jl. guttu patalo kompleks GOR
+-3.00561	120.19967	49	Other places	Perumahan Griya Sitrah Palopo	Jalan Jend. Sudirman Palopo
+-3.00564	120.19247	33	Car and motorbike	Ahmad Knalpot Palopo	Jl. Kelapa
+-3.00565	120.18863	5	Shop	Aufa Cell	Jl. Opu Tosappaile
+-3.00566	120.19482	12	Sport	Gor Lagaligo Palopo	Gor Palopo
+-3.00566	120.19523	4	Sport	Gedung Olahraga Lagaligo	Jalan Mangga Lagaligo Wara
+-3.00568	120.19234	59	Car and motorbike	Bengkel Las HIDUP BARU	Jl. Kelapa No.45
+-3.00572	120.19230	17	Car and motorbike	Dana Tunai BPKB dan Mobil Bekas	Jl. Jendral Sudirman KM 03 Binturu, Kota Palopo
+-3.00572	120.19868	38	Other places	dr. Rahmi Djamil Sp.Og	Jl. Anggrek nonblok No.8
+-3.00572	120.19897	37	Shop	UD. Merry Perkasa	Jalan KH M. Razak 33
+-3.00573	120.18978	55	Other places	The House Laundry	Jl. Opu Tosappaile Gang Kalongkong No.73, RT.01.RW05
+-3.00573	120.19799	25	School	Sekretariat Mapala UNCP	Palopo
+-3.00575	120.19188	46	Other places	Broto gamefarm	Jl.A.Bintang
+-3.00577	120.19968	9	Restaurant	Ayam Crispi Moh. Za.a	Jalan Andi Jemma
+-3.00578	120.18758	35	Beauty and barber	ChieNails	Jl. Batara
+-3.00585	120.18839	9	Shop	Alekawa	Jl. Opu Tosappaile No.94
+-3.00586	120.18687	23	Mosque	Masjid Nurur Rahmah	Jl. Tandipau
+-3.00587	120.19169	50	Other places	Gadai BPKB Adira Palopo	Jalan Kelapa 47
+-3.00592	120.19536	9	Government office	Kantor Camat Wara	Jl. Mangga
+-3.00592	120.19787	32	Other places	Kampus 1 Uncokro Palopo	Palopo
+-3.00598	120.19207	22	School	SD Negeri 32 Lagaligo	Jl. Salak No.13
+-3.00603	120.19824	47	Other places	Fakultas Teknik Komputer	Dangerekko Jl. Latamacelling No.6
+-3.00607	120.19173	54	Other places	Vihara Cakrawala dharma	Palopo
+-3.00612	120.19707	33	School	Perpustakaan I UNCP	Palopo
+-3.00615	120.19206	14	Restaurant	Warung Bakso Iting	Jl. Salak
+-3.00615	120.19471	34	Government office	Koni Kota Palopo	Jl. Guttupatllo
+-3.00616	120.19596	7	Government office	Kantor Lurah Dangerakko	Jl. Wecudai
+-3.00616	120.19611	33	Car and motorbike	Bengkel nyonk	Jl. Wecudai No.36
+-3.00617	120.19827	34	Restaurant	DEPOT TELUR Anggrek Palopo	Jalan Anggrek 4
+-3.00617	120.19827	53	Other places	Bengkel Las Restu Ibu	Jalan Anggrek 4
+-3.00624	120.19778	47	Bank	Bank Syariah Dana Moneter	Jl. Anggrek No.7A
+-3.00624	120.19796	4	School	Universitas Cokroaminoto Palopo	Jl. Latamacelling
+-3.00624	120.19834	7	Hospital	Klinik BPJS Prof. Iskandar	Jl. Anggrek No. 6, Dangerekko, Wara
+-3.00625	120.19548	6	School	SDN 11 Dangerakko	jalan guttu patalo
+-3.00628	120.19882	54	Other places	Markas Komando SIPALA SMAN 3 Palopo	Jl. Andi Djemma No.52
+-3.00630	120.19840	32	Cafe	Kantin Payingkul	Jl. Anggrek No.1 Blk A. no
+-3.00632	120.19097	36	Restaurant	New Rumah Makan Sedap	Palopo
+-3.00633	120.19107	56	Other places	Sumber Berkat CCTV	Jl. Kelapa No.90
+-3.00642	120.19824	14	Cafe	WARKOP ANGGREK BB21	Jl Anggrek
+-3.00644	120.19251	3	Mosque	Masjid Nur Afiat	Jl. Salak No.10
+-3.00645	120.19103	47	Beauty and barber	Salon Wati	Jl. Kelapa No.55
+-3.00645	120.19112	35	Restaurant	Rm Khas Manado	Jalan Durian
+-3.00646	120.18764	73	Other places	MJL laundry	jln tandipau samping SPBU kota palopo
+-3.00650	120.19456	19	Sport	Lapangan Tembak Perbakin Palopo	Pelataran GOR, Jl. Guttu Patalo
+-3.00653	120.19821	5	Cafe	Numeric Coffee	Jl. Anggrek No.B2
+-3.00656	120.18777	50	Other places	Percetakan Nurul Iman	JL.Kelapa Dekat Mesjid Nurul Iman
+-3.00656	120.19700	25	Beach	Palopo	Palopo
+-3.00657	120.19750	18	Government office	𝐊𝐞𝐥𝐮𝐫𝐚𝐡𝐚𝐧 𝐀𝐫𝐬𝐞𝐧𝐚𝐥	Palopo
+-3.00659	120.19359	33	Other places	Stadion Lagaligo	Jalan Anak Kaji
+-3.00660	120.18763	5	School	SD Negeri 23 Batara	Jl. Tandipau No.16
+-3.00661	120.19515	53	Other places	Radio Acca FM	Jl. Mangga No.1
+-3.00677	120.18980	33	Car and motorbike	Suzuki Palopo Megahputra Sejahtera	Jl. Kelapa No.70
+-3.00679	120.19870	2	Minimarket	Depot Air Minum Halal	JL Latamacelling, Blok A No. 5, Dangerekko, Wara
+-3.00682	120.19899	8	Sport	Lap. Basket SMAN 3 Palopo	Anggrek Blok A
+-3.00688	120.18796	27	Mosque	Masjid Nurul Iman	Jl. Pong Simpin No.2
+-3.00688	120.19938	39	Other places	Sekretariat Daerah Kota Palopo	Jalan Andi Djemma
+-3.00690	120.19011	8	Shop	Marva Jaya Kelapa	Jalan Kelapa 71
+-3.00690	120.19016	64	Beauty and barber	CK Lashes	Jl. Kelapa No.71
+-3.00690	120.19709	3	Mosque	Masjid Al-Munawwar	Jl. Anggrek No.3
+-3.00696	120.19009	34	Other places	Arin Cell	Jl. Kelapa No.71
+-3.00696	120.19848	22	Restaurant	Warung Kapurung Mandiri	disamping bank mandiri kota Jalan Andi Djemma Tompotika Wara
+-3.00696	120.19961	32	Other places	Kantor Kelurahan Pajalesang	Jalan Pajalesang
+-3.00700	120.18947	53	Other places	cv. karatuan	Jalan Kelapa 74
+-3.00700	120.18970	17	Car and motorbike	Astra Daihatsu Palopo	Palopo
+-3.00700	120.19710	2	Cafe	Figura Kopi	Jl. Latamacelling
+-3.00713	120.19699	32	Other places	SDIT IBNU SINA Palopo	Palopo
+-3.00716	120.18977	5	Cafe	seNAT coffee	Jl. Kelapa No.77
+-3.00717	120.18971	8	Car and motorbike	UD. Saputra Jaya Motor	Jl. Kelapa No.77
+-3.00721	120.14641	17	Cafe	Cafe Pesona Kampong	Palopo
+-3.00721	120.18961	15	Church	Gereja Kristen Parousia	Jl. Kelapa No.79
+-3.00722	120.18958	7	Car and motorbike	UD. Sinta Motor	Jl. Kelapa No.79
+-3.00729	120.18793	67	Other places	ART Media Multimedia Production	Palopo
+-3.00747	120.19585	29	School	SD Negeri 63 Ponjalae Baru	Palopo
+-3.00749	120.18752	36	Car and motorbike	Cuci Motor Fakhri	JL Pongsimpin, Mungkajang
+-3.00753	120.19672	47	Other places	Percetakan adipura	Jl. Anggrek no. 22 non blok dekat jembatan bolong
+-3.00753	120.19672	65	Other places	Krakeen sablon	Jalan Anggrek 26
+-3.00754	120.18898	-22	Alfamart	Alfamart	Jl. K.H. Ahmad Razak No.85
+-3.00756	120.18884	8	Shop	BUNRIS MCI	perumahan villa permata mutiara, jl. khm. razak No.11 blok d
+-3.00763	120.19908	41	Restaurant	Papa Dud's Merienda House	Jl. Anggrek Blok AA No 1
+-3.00765	120.18919	56	Other places	Panda Hidroponik	Jl. K.H. Ahmad Razak No.81
+-3.00769	120.19729	10	Restaurant	Bakmi Alaku	Jalan Anggrek 8
+-3.00769	120.19729	13	Restaurant	Btn Anggrek blok CC5	jln anggrek blok CC5
+-3.00769	120.19729	22	Shop	Toko Anggrek Plastik	Jalan Anggrek 4
+-3.00769	120.19729	9	Shop	Toko Anggrek Plastik	Jalan Anggrek 4
+-3.00769	120.19729	9	Shop	Toko Rafa Jaya Plastik	Jalan Anggrek 6
+-3.00774	120.19530	-20	Indomaret	Indomaret Latamacelling	8f952e82836bd91
+-3.00775	120.19551	34	Other places	Sempowae Computer	Jl. Latamacelling
+-3.00776	120.19375	37	Other places	Gedung Kesenian Kota Palopo	Jl. Salak
+-3.00776	120.19789	41	Other places	Anggrek Laundry	Perum BTN Anggrek Jl. Anggrek No.8 Blok. f
+-3.00776	120.19940	6	School	SD DDI 2	Jl.anggrek
+-3.00779	120.19324	6	Cafe	Kedai Bang UQ	Jl. Salak No.16
+-3.00780	120.19564	32	Car and motorbike	Bengkel Karya Bersama	JL Latamacelling No.59
+-3.00782	120.19685	68	Other places	Depot Telur Anggrek	Btn Anggrek blok j no 5
+-3.00783	120.18950	1	Cafe	Monte Cafe	Jl. K.H. Ahmad Razak No.40
+-3.00786	120.18655	49	Other places	Asrama 4	Palopo
+-3.00786	120.19422	39	Cafe	Cuci Motor 27	Palopo
+-3.00788	120.19737	35	Hotel	Kost Anggrek Resident Palopo	Blk. H-I No.7
+-3.00790	120.19041	43	Other places	Galuh Graha Cipta	Jl. K.H. Ahmad Razak, Pajalesang, Wara
+-3.00791	120.19983	28	Government office	Kantor Kemenag Kota Palopo	Palopo
+-3.00793	120.19692	40	Beauty and barber	Unnie.id Skincare and Stuff	ex, BTN ANGGREK, Jl. Puang H. Daud No.6, Dahlia Raya No.6 BL
+-3.00794	120.18951	38	Restaurant	Kios Arif	sempowae
+-3.00795	120.19413	3	Church	GPT Petra	Jl. Wecudai
+-3.00796	120.19962	4	Mosque	Masjid Asy Syura	Jl. Anggrek
+-3.00805	120.18991	6	School	AKPER Sawerigading	Jalan K.H.M Razak Binturu Wara Sel
+-3.00805	120.19384	55	Car and motorbike	Aldi Motor	JL Wecudai, No. 48, Tompo Tikka, Wara
+-3.00806	120.18977	52	Other places	Galuh Rizky Utama	Jl. K.H. Ahmad Razak, Pajalesang, Wara
+-3.00810	120.19501	15	Health	Jinan Herbal Store	Jl. poros andi tadda kota palopo
+-3.00810	120.19501	4	Restaurant	Algazalih Food Supplies Palopo	jalan pong simping kelurahan murante kecamatan mungkajang
+-3.00810	120.19501	45	Other places	Sekolah Sablon Indonesia	Jalan Wecudai 4
+-3.00810	120.19501	52	Other places	Fixcolour	Jalan Anggrek 24A
+-3.00810	120.19501	9	Cafe	Sempowae wifi	Jalan Patiandjala
+-3.00813	120.18745	34	Beauty and barber	Salon La Vecchia	Panjelesang Wara
+-3.00813	120.19112	21	Mosque	Masjid Pesona Baitullah	Palopo
+-3.00817	120.19800	3	Restaurant	Waroenk Ibu Hj.Syam	jalan anggrek
+-3.00821	120.19648	21	Hotel	Pondok Wasiat	Jalan Anggrek 6
+-3.00829	120.18982	31	Other places	Klinik Arsitek Mulawarman Nasr	Jl. K.H. Ahmad Razak No.177
+-3.00829	120.19006	31	Other places	PT Galuh Group Palopo	Jl. K.H. Ahmad Razak, Pajalesang, Wara
+-3.00829	120.19754	61	Other places	Spiritkita	Jalan Anggrek 10
+-3.00830	120.18620	32	Clinic	Rumah dr. Fatmaemy	Jl. Pongsimpin
+-3.00833	120.19371	46	Restaurant	Warung Bakso Super	Jl. Wecudai No.49
+-3.00834	120.18732	17	Restaurant	Toko Gudang Rabat Mangga Dua	Jl. Pong Simpin
+-3.00835	120.18799	5	Sport	Mangga Dua Futsal Centre	Jalan Pongsimpin 15
+-3.00835	120.19741	5	Restaurant	Lesehan Alisyah	Jajag Gambiran
+-3.00836	120.18804	59	Other places	Lapangan Futsal Mangga Dua	Jl. Pong Simpin No.10
+-3.00840	120.19008	39	Other places	Ruang Inspirasiku	Jl. K.H. Ahmad Razak, Pajalesang, Wara
+-3.00841	120.19130	41	Other places	Komplek Pesona Tana Luwu	Jl. K.H. Ahmad Razak
+-3.00842	120.19838	26	School	SMA Cokroaminoto Palopo	Palopo
+-3.00847	120.18712	20	Cafe	The Brother coffee & Tea	jln pongsimpin tongkrongan sahabat mangga dua
+-3.00854	120.19617	50	Other places	Sutra Sengkang	jl. bete-bete, perumnas tompotikka bogar, blok d
+-3.00854	120.19617	51	Other places	Dwarna Laundry	Jl.A.Kambo No.A
+-3.00858	120.19641	14	Cafe	Jembatan Putih, Palopo	Palopo
+-3.00863	120.19729	46	Shop	Butik Adisty	Jl. Dahlia raya
+-3.00870	120.18548	7	Church	Gereja Toraja Jemaat Elim Palopo	Jl. Pong Simpin
+-3.00876	120.19984	37	Restaurant	Dapur NAYYA	belakang kantor perpustakaan, Jl. Anggrek
+-3.00877	120.18652	57	Other places	PT. Aldy Utama	Jl. Pong Simpin No.22
+-3.00877	120.19982	28	Cafe	Kopi Kopi Malam	Lapangan Pancasila Tompotika Wara
+-3.00880	120.19030	48	Other places	KSP Wahyu Mandiri Palopo	Jalan Tandipau 81
+-3.00887	120.18948	43	Other places	Sahabat Muh Mulawarman Nasaruddin《MMN》Songko Cella Community	Palopo
+-3.00889	120.19986	21	Cafe	Warkop Pancasila	Jalan Anggrek 21
+-3.00892	120.19273	7	Cafe	Nomina Kopi	Jalan Wecudai 34
+-3.00892	120.19839	23	School	Universitas Cokroaminoto Palopo	Jalan Anggrek 10
+-3.00896	120.18948	30	Other places	Arsitek Palopo - Ir. MH. Mulawarman, IAI & Co	Jl. K.H. Ahmad Razak, Pajalesang, Wara
+-3.00900	120.18939	52	Other places	Galuh Rizky Utama	Jl. K.H. Ahmad Razak, Pajalesang, Wara
+-3.00905	120.19266	65	Other places	Perkumpulan Wallacea	Jl. Wecudai No.36A
+-3.00911	120.17532	17	Hotel	Bora Kel. Mungkajang	BORA
+-3.00913	120.19529	20	Bank	Bank CIMB Niaga	Jalan Kelapa 272
+-3.00913	120.19529	27	Restaurant	Kompleks cempaka	kompleks cempaka
+-3.00913	120.19529	28	Restaurant	RM. Sido mampir	Andi Mahmud
+-3.00913	120.19529	33	Restaurant	SL. Moro Seneng	Jalan Oputosappaile
+-3.00913	120.19529	46	Other places	Kpa.sakral palopo	Jln.beo,no 3,kompleks pasar perumnas
+-3.00913	120.19529	51	Other places	Yamaha palopo	kota palopo
+-3.00922	120.19888	59	Other places	Salon Citra	Jalan Anggrek, Blok B 10
+-3.00923	120.18650	35	Cafe	Warung Sup Ubi Bakso	Jl. Pong Simpin No.23
+-3.00925	120.18649	0	Restaurant	Lunatha Drink & Food	Jl. Pong Simpin No.23
+-3.00926	120.14928	20	Shop	D'Boss Vapestore	JL. Andi Kambo (ex merdeka) Depan RSU ST Madyang Kota Palopo
+-3.00926	120.14928	6	Travel	Bukit Kambo Highland, Kota Palopo	Jl.Kambo, Mungkajang
+-3.00926	120.14928	8	Restaurant	Jalkot Anbiya	Palopo
+-3.00927	120.19895	0	Hotel	BM Residence Hotel	Jl. Anggrek Blk. EE No.10
+-3.00933	120.19154	41	Hotel	Hotel Jakarta Palopo	Jalan kyai Achmad Razak
+-3.00934	120.19248	46	Shop	Lops2nd Store	Jl. Wecudai No.67
+-3.00937	120.19558	20	School	TPA Bina Sejahtera - Hj. Subaedah Pateha, S.pd	Jalan Kelapa 33
+-3.00937	120.19558	26	Hotel	Kos anugerah palopo	Jalan Benteng Raya 12
+-3.00937	120.19558	29	Shop	Toko Pangan Saripati	Palopo
+-3.00937	120.19558	30	Car and motorbike	Winda mitsubishi palopo	Jl A.Djemma, Kota Palopo, Sulawesi Selatan 91921
+-3.00937	120.19558	35	Sport	Fit & Health Studio Palopo	Palopo
+-3.00937	120.19558	36	School	Stikes KAMI	Palopo
+-3.00937	120.19558	6	Beach	MAIKA Beach House	Jalan Pemuda ( Belakang Kantor KPU Kota Palopo )
+-3.00950	120.18363	26	School	Gedung Insyana	Palopo
+-3.00955	120.18636	19	Restaurant	Sushi Hana	Jl. Pong Simpin No.31
+-3.00957	120.19785	37	Shop	Sewa Jas Palopo	Jalan Puang H. Daud (ex, jl Dahlia Raya
+-3.00962	120.19231	1	Hotel	Hotel Warna Palopo RedPartner	Jalan Wecudai
+-3.00963	120.19228	59	Other places	Wisma	Jl. Wecudai
+-3.00965	120.19987	60	Other places	Anggrek BB 16	Kita Palopo, Jl. Anggrek Blok BB 16
+-3.00971	120.18836	34	Other places	Villa Permata Mutiara Palopo	Palopo
+-3.00976	120.19852	40	Other places	Dahlia I	Palopo
+-3.01027	120.19756	55	Beauty and barber	Tika Make Up	Palopo
+-3.01031	120.18662	24	Restaurant	Resto Agumi Palopo	Jalan Lorong Idaman 1 8
+-3.01068	120.19837	45	Restaurant	Donut Dut	Jl. Puang H. Daud No.37
+-3.01078	120.18993	13	Government office	Perumahan Pajalesang	Palopo
+-3.01080	120.19300	22	Hotel	Pondok labombo	jln. masuk pantai labombo depan residence
+-3.01080	120.19300	32	Other places	Perumahan Cakalang Mas	Perm. Cakalang Mas
+-3.01080	120.19300	50	Other places	Travel Palopo Makassar AC	Jln Beo Perumnas
+-3.01085	120.19307	39	Other places	Bandara Internasional Hasanuddin	Maros
+-3.01086	120.19011	11	Church	Gereja Toraja Jemaat Pajalesang	Jl. Pajalesang Lr. 1
+-3.01094	120.18564	4	Government office	Dinas Pemadam Kebakaran dan Penyelamatan Kota Palopo	Jalan Pongsimpin 41
+-3.01096	120.19469	17	Mosque	Masjid Nurul Muhajirin	Jl. KH. Ahmad Razak Sempowae
+-3.01100	120.18562	9	Hotel	RedDoorz at Hotel Horas Palopo	Jl. Pong Simpin No.41
+-3.01100	120.19567	10	Restaurant	Pukis Palopo	Jl. Patiandjala No.38
+-3.01105	120.18569	1	Hotel	Hotel Horas Palopo	Jl. Pong Simpin No.41
+-3.01106	120.19962	17	Restaurant	Ayam Geprek M.Al	Jl. Dahlia IV No.99
+-3.01109	120.18554	29	Other places	MONEY Laundry	Jl.Pongsimpin No.41
+-3.01111	120.19781	13	School	Fakultas Kehutanan Universitas Andi Djemma	Jl. Puang H. Daud No.4a
+-3.01112	120.19865	63	Other places	Berkah abadi motor	Jl. Puang H. Daud No.39
+-3.01117	120.19801	12	School	Gedung Rektorat Universitas Andi Djemma	Jl. Puang H. Daud No.4
+-3.01120	120.19055	25	Mosque	Masjid Istiqamah	Jalan Pong Simpin 21
+-3.01120	120.19869	29	Restaurant	Ainun Kitchen	Jl. Dahlia Raya No.99
+-3.01131	120.19392	47	Pharmacy	Apotek Alfa Medika	Jl. K.H. Ahmad Razak
+-3.01133	120.19039	7	Mosque	Masjid Al Amanah	Jalan Wecudai, Dangerakko
+-3.01135	120.19411	34	School	STIH Damarica Palopo	Jalan KH M Razak Kompl STM Palapa
+-3.01139	120.16167	39	Other places	Buntu Mungkajan	Palopo
+-3.01140	120.19843	40	Other places	Kampus 4 Unanda Fakultas Ekonomi Manajemen	Palopo
+-3.01143	120.19659	11	School	Pesantren MBS Muhammadiyah Kota Palopo	Jalan K.H.Ahmad Dahlan
+-3.01147	120.18504	50	Other places	Asera Tirta Posidonia PT	Palopo
+-3.01150	120.19613	7	Restaurant	Sop Ubi Sempowae	Jl. Patiandjala No.38
+-3.01165	120.19831	14	School	Sekretariat Mapala Unanda Palopo	Jalan Dahlia Raya
+-3.01167	120.19835	43	School	UKM Seni Modies Unanda	Kampus Univ. Andi Djemma
+-3.01173	120.19899	7	Mosque	Pondok Pesantren Datok Sulaiman	Palopo
+-3.01174	120.18955	12	Church	Gkmi Palopo Jln.panjalesang Sulsel	Jln.Panjelesang (sulsel)
+-3.01176	120.19627	15	School	Smks Analisis Kimia Mandala Bhakti Palopo	SAMPOWAE NO. 77
+-3.01177	120.19881	11	School	Pusat Studi Sagu Universitas Andi Djemma	Jl. Puang H. Daud No.4
+-3.01181	120.19627	36	Other places	SMK Analis Mandala Bhakti Palopo	Jl. Patiandjala no. 77 kel. Dangerakko Kec. Wara
+-3.01181	120.19665	24	School	SMA Muhammadiyah Palopo	Jalan KH Ahmad Dahlan 77
+-3.01182	120.19434	6	Restaurant	Sarang Awan home cafe	Jl. K.H. Ahmad Razak No.45
+-3.01186	120.19666	53	Other places	Kavling Syariah Miliarder Ahli Surga	Jl. K.H. Ahmad Razak, Panjelesang, Wara
+-3.01189	120.18938	43	Restaurant	Bubuk Minuman Palopo	Jl. Pajalesang gang ke 3 lr. 1
+-3.01193	120.19440	9	Cafe	Kopipai	Jl. K.H. Ahmad Razak No.45
+-3.01204	120.19530	7	Restaurant	Warung Makan Rindang Kenyang	lorong depan SPBU, Jl. K.H. Ahmad Razak
+-3.01212	120.19077	67	Other places	Chaca Nurcanna Attas	jln pajalesang
+-3.01214	120.18500	5	School	TK Pelangi	Jl. Pong Simpin No.17
+-3.01216	120.19264	20	Church	GPIL Jemaat Lagaligo	Jl. KH. Ahmad Razak Lrg. 2
+-3.01216	120.19894	26	Other places	PMDS Putri Palopo	Jalan H. Puang Daud
+-3.01242	120.19497	-5	Gas station	Josila Tri Makmur PT	K.H.M Razak
+-3.01242	120.19501	-9	Gas station	SPBU Pertamina	Jalan K.H.A. Razak Palopo Panjelesang Wara
+-3.01248	120.18392	30	Car and motorbike	Pasta Garasi Scooter Bambu Kuning	Jl. Pengairan
+-3.01257	120.19867	6	School	Pesantren Modern Datok Sulaiman Bagian Putri	Jalan H. Puang Daud
+-3.01265	120.19863	24	School	Gerbang Belakang pesantren Datuk Sulaiman putri	Jl. Puang H. Daud
+-3.01284	120.18443	48	Other places	PT Bandar Trisula Depo Palopo	Jl. Pong Simpin
+-3.01345	120.19528	23	School	SMK Teratai Palopo	Jl. KH. M Jl. K.H. Ahmad Razak
+-3.01357	120.18949	18	Government office	Kelurahan Pajalesang, Kec. Wara	Pajalesang Raya
+-3.01385	120.18925	18	Government office	Kantor Lurah Pajalesang	Palopo
+-3.01388	120.18388	26	Mosque	Masjid Istiqamah	Jl. Pong Simpin No.21
+-3.01394	120.18915	9	Hospital	Pos Keskel Pajalesang	Panjelesang Wara
+-3.01397	120.19736	44	Cafe	Eltris Cafe	Jl. K.H. Ahmad Razak
+-3.01399	120.19684	12	Clinic	doktergigipalopo	jl. ahmad razak kelurahan tompo tikka kota palopo (samping a
+-3.01406	120.18368	6	Pharmacy	Apotek edha farma	Jl. Pong Simpin
+-3.01415	120.18345	11	Cafe	Kopi Galung	Jl. Pong Simpin
+-3.01435	120.15321	11	Travel	Bukit Kambo Highland, Kota Palopo	Jl.Kambo, Mungkajang
+-3.01448	120.15318	8	Hotel	Kambo Highland	Jl. Bukit
+-3.01476	120.18338	4	School	SMP Negeri 6 Palopo	JL. Pong Simping, Kotif
+-3.01481	120.18551	72	Other places	Wash.in Laundry	Samping Kantor Lurah, Jl. Pong Simpin
+-3.01506	120.17706	69	Other places	Aisyah Production Studio	Palopo
+-3.01554	120.18227	18	Restaurant	Juragan tepi sawah	j l. Pongsimpin (Samping Dinas Pemadam Kebakaran Palopo)
+-3.01559	120.19507	28	Hotel	Rosyida Hotel	Jalan Gunung Lompobattang 11
+-3.01596	120.19927	2	Government office	Kantor Kelurahan Binturu	Jl. Andi Kaddiraja
+-3.01608	120.16708	27	School	SDN 4 Malimongan	Jl.Manenungan
+-3.01608	120.16710	27	Other places	Perumda Tirta Mangkaluku Palopo	Jl. Pongsimpin No. 22 Palopo
+-3.01616	120.18634	31	Other places	Puskesmas Mungkajang	Mungkajang, Kota Palopo
+-3.01700	120.15381	18	Restaurant	Kedai Alang Puyuh	Palopo
+-3.01701	120.18445	36	Hotel	Pondok Mutiara Indah	Palopo
+-3.01722	120.17218	23	Mosque	Masjid Al Khaeriyah	Jalan Jenderal Sudirman Palopo Surutanga Wara
+-3.01869	120.17912	15	Government office	BPBD Kota Palopo	Palopo
+-3.01892	120.18147	49	Other places	Kpa.sakral palopo	Jln.beo,no 3,kompleks pasar perumnas
+-3.01905	120.18264	25	Government office	Komp. Berlian Lestari	Palopo
+-3.01931	120.18067	3	Government office	Kantor Kecamatan Mungkajang	Jalan Pongsimpin Poros Latuppa
+-3.01955	120.18050	4	Government office	Dinas Pemadam Kebakaran dan Penyelamatan Kota Palopo	Jalan Pongsimpin 41
+-3.02031	120.17918	17	Restaurant	Lembang_pekan	jl. pongsimpin (samping damkar)
+-3.02045	120.17867	24	Hotel	Hotel Agro Wisata	Jalan Pongsimpin 61
+-3.02096	120.17859	45	Other places	Perum Pesona Mungkajang Permai	Palopo
+-3.02110	120.17597	29	Bank	KOPKAR TIRTA MANGKALUKU PDAM Kota Palopo	Jl. Pongsimpin No. 22 Mungkajang Kota Palopo
+-3.02119	120.17705	3	Cafe	Bistro 74 Palopo	Jalan Poros Pongsimpin
+-3.02121	120.17692	4	Minimarket	Keday Tegar Maccirinna	Unnamed Road
+-3.02134	120.17621	41	Other places	PDAM Palopo	Jl. Pong Simpin No.14
+-3.02170	120.17827	52	Car and motorbike	ALAT MOTOR TRAIL /supermoto	JLN. PONGSIMPIN SAMPING RUMAH MAKAN JURAGAN TEPI SAWAH KOTA
+-3.02307	120.16224	37	Other places	Latuppa	Jl. Pongsimpin km. 6
+-3.02382	120.17752	40	Beauty and barber	PLN Bakaru Palopo	Palopo
+-3.02404	120.15742	49	Other places	Sungai Jodoh	Murante Mungkajang
+-3.02405	120.17406	31	Park	Waterboom Agro Wisata	Palopo
+-3.02435	120.17361	1	Hotel	Hotel Agro Wisata Palopo	JL. Pongsimping, Tampotikka,Wara, Palopo, 91921, Jl. Pong Si
+-3.02457	120.17366	29	Bank	KOPKAR TIRTA MANGKALUKU PDAM Kota Palopo	Jl. Pongsimpin No. 22 Mungkajang Kota Palopo
+-3.02469	120.14859	29	Cafe	Solatacafe_plp	Jln Mungkasa
+-3.02570	120.13190	24	Hotel	Wisata Air Terjun Latuppa	Latuppa Mungkajang
+-3.02754	120.17284	24	Hotel	Perumahan Graha Peta Permai	Palopo
+-3.02774	120.17876	23	Government office	Kantor Kelurahan Peta	Palopo
+-3.02806	120.17553	29	Hotel	Perumahan Griya Bukit Peta	Kode Pos, Griya Bukit Peta No.Blok.A
+-3.02813	120.17852	36	Mosque	Masjid An-Nur	Jl. Andi Bintang No.8
+-3.03362	120.19883	23	Government office	Perumahan Jirana Permai	Palopo
+-3.03376	120.18965	32	School	SD Negeri 33 Kaluku Lajuk	Wara
+-3.03692	120.18652	11	Health	Puskesmas Sendana Peta	Palopo
+-3.04053	120.19411	36	Other places	Perumahan GRIYA Sitrah 2	jl. andi massimpuang, kel. sendana, kec. sendana
+-3.04083	120.15945	37	Other places	Buntu Pangka	Palopo
+-3.04182	120.19051	30	School	SD Negeri 33 Kaluku Lajuk	Wara
+-3.04199	120.19054	48	Travel	Bulawan Travel	Jl. Andi Bintang, Kel. Mawa, Kec. Sendana
+-3.04245	120.19058	12	Hotel	Hotel O Edotel Smkn 5 Palopo Near Bukit punai	Jln. Andi Paso Sendana, Sendana, Kec. Sendana, Kota Palopo
+-3.05239	120.19633	28	School	SD 56 Bulantua	Jl opu tohalide
+-3.05361	120.17528	38	Other places	Buntu Simbuang	Palopo
+-3.05781	120.17300	51	Other places	Rumah Kita Palopo	Palopo
+-3.05861	120.16055	36	Other places	Buntu Lobo	Palopo
+-3.06060	120.14748	57	Other places	Smk Negeri 5 Palopo	JLN. ANDI PASO SENDANA KOTA PALOPO
+-3.06530	120.14574	18	School	SMPIT - SMAIT WI Palopo	Jln Andi Bintang Kel. Peta Kec. Sendana
+-3.06975	120.17145	47	Other places	SD Negeri 536 Sapang	Desa Posi, Kec. Bua
+-3.07222	120.13666	46	Other places	Buntu Bentengbatu	Palopo
+-3.07660	120.16849	37	Other places	Buntu Kalaja (kulle)	
+-3.08027	120.15276	39	Other places	Buntu Malenyong	Luwu
+-3.08361	120.17360	37	Other places	Buntu Malepong	Luwu
+-3.09086	120.16244	25	Restaurant	Tape "An-Nur" Cabang Palopo Jl.Gagak II No.86 Perumnas Balandai	Palopo
+-3.09500	120.17834	38	Other places	Buntu Tameng	Luwu
+-3.09778	120.16473	39	Other places	Buntu Solongan	Sulawesi

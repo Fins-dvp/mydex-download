@@ -1,0 +1,486 @@
+-3.80001	119.64872	56	Beauty and barber	23 Beauty	Jl. Dr. Wahidin Sudiro Husodo
+-3.80001	119.65118	11	Government office	Gedung SKB Kab.Pinrang	Jl.Let.S.Parman
+-3.80003	119.65087	6	Sport	Gedung Olahraga Andi Makkulau	Jl. Letjend S.Parman
+-3.80003	119.65143	48	Other places	Study Centre Pinrang	Jalan Poros Pare
+-3.80005	119.65060	4	School	TK Kemala Bhayangkari	Jl. Letjend S.Parman
+-3.80006	119.64877	72	Other places	RedApple Pinrang	ex. Andi Pawelloi, Jl. Dr. Wahidin Sudiro Husodo
+-3.80007	119.64858	29	Car and motorbike	Auto Sha Variasi	Pinrang
+-3.80011	119.64780	18	School	Kompleks SDN Mabbulo Sibatang Kec. Watang Sawitto Pinrang	Jalan Dr. Wahidin Sudirohusodo 51
+-3.80022	119.65149	47	Other places	Gedung Perpustakaan, Arsip dan Dokumentasi	Jalan Jenderal Sudirman 56
+-3.80027	119.64869	4	Shop	Toko Pancing Mas	Jl. Dr. Wahidin Sudiro Husodo No.4
+-3.80027	119.64927	35	Shop	A-M Kids Shop	Unnamed Road
+-3.80043	119.65173	16	Cafe	Warkop Doctor	Jl. Jenderal Sudirman No.120
+-3.80045	119.65166	14	Shop	Alfa midi	Jl. Jenderal Sudirman
+-3.80052	119.65175	22	Pharmacy	Apotik AA Farma	Jl. Jenderal Sudirman No.120
+-3.80057	119.65203	0	Alfamidi	Alfamidi Jensud Pinrang	jl. jendral sudirman pinrang sulawesi selatan
+-3.80068	119.65196	24	Bank	Bank BRI UNIT Sawitto	Jl. Jenderal Sudirman
+-3.80071	119.65177	6	Shop	Butik Hatije	Jalan Jend. Sudirman Depan BRI Unit Sawitto
+-3.80072	119.65181	41	Beauty and barber	JS Salon	Pinrang
+-3.80093	119.65342	22	School	SD Islam Terpadu Al-Insan	Pinrang
+-3.80097	119.65179	22	Shop	New Agung	Jalan Jenderal Gatot Subroto
+-3.80113	119.64177	68	Beauty and barber	Ameera Beauty Home	Jl. Briptu Suherman
+-3.80116	119.65176	8	Hotel	Hotel Azka Permata	Jl. Jenderal Sudirman No.80
+-3.80125	119.65198	45	Other places	Notaris P.P.A.T YUSMIATI YUSUF	Pinrang
+-3.80127	119.64899	1	Shop	Manrapi Computer	Jl. Jend. Sukawati
+-3.80136	119.65195	29	Car and motorbike	Ovoclean Car Wash and Detailing	Pinrang
+-3.80147	119.69296	-17	Gas station	SPBU tiroang	Jalan Poros Pinrang Pakkie Tiroang
+-3.80148	119.69294	69	Car and motorbike	Neni Yamaha Suracojaya Pinrang	Jln.Poros Pinrang Pare (Rubae Sammping Pertamina)
+-3.80156	119.64826	6	Cafe	Kopitta Pinrang	Jl. Ir. H. Juanda
+-3.80157	119.64700	17	Bank	BNI Cab. Pinrang	Jalan Jend. Sudirman (Poros Parepare-Pinrang)
+-3.80157	119.64924	7	Restaurant	Sop Ubi Mertua	Jl. Jend. Sukawati No.40
+-3.80158	119.64919	32	Cafe	Pinrang Happy Drink	Jl. Jend. Sukawati
+-3.80158	119.64920	-23	Alfamart	Alfamart Sukawati	Jl. Jend. Sukawati No.Kel
+-3.80166	119.65197	32	Restaurant	Rumah Makan Cahaya	Pinrang
+-3.80166	119.69276	16	Gas station	Pertamina	Pakkie Tiroang
+-3.80187	119.64914	23	Government office	Kejaksaan Negeri Pinrang	Pinrang
+-3.80193	119.65019	4	School	SD Negeri 16 Pinrang	Jl. Husni Tamrin
+-3.80200	119.64935	24	Cafe	Rumah Kopi Sawittoss	Jalan Sukawati
+-3.80201	119.64940	1	Cafe	Kopi Roemah	Jl. Jend. Sukawati No.9
+-3.80201	119.65171	8	Government office	Dispusipda Pinrang	Jalan Jenderal Sudirman 56
+-3.80203	119.65170	7	Bank	BNI Pinrang	Jl. Jenderal Sudirman
+-3.80211	119.64180	39	Other places	Jual Beli Kayu "Mubarok Sejuta"	Jln. Briptu Suherman (Jl.Lingkar) Gg. Hidayah Macorawalie, P
+-3.80215	119.64155	39	Sport	Gudang Karton - Gudang Kardus Pinrang	Jln. Briptu Suherman (Jl. Lingkar) Macorawalie, Watang Sawit
+-3.80216	119.64229	14	Shop	Uzi Store Branded Kidswear	Jl. Briptu Suherman
+-3.80219	119.64236	39	Other places	Fashdu In. Aza Pinrang	Jl. Briptu Suherman Pinrang (Jl.Lingkar)
+-3.80221	119.65899	39	Restaurant	Warung Itik Kita Bersama	Lerang Lerang
+-3.80225	119.64223	39	Other places	Bekam Fasdu Sunat Lem Modern Pinrang	Jl. Briptu Suherman
+-3.80229	119.64942	27	School	Sma Swasta Lasinrang	Jl. Jend. Sukawati No.40
+-3.80235	119.64201	39	Other places	Griya Almunium Pinrang	Jln. Briptu Suherman (Jl. Lingkar) Gg. Hidayah, Macorawalie
+-3.80238	119.66161	13	Restaurant	Warung Bebek Hj. Arafah	Lerang-Lerang
+-3.80239	119.65200	1	Cafe	Hollywood Coffee and Resto	Jl. Poros Pinrang - Parepare
+-3.80239	119.66135	34	Restaurant	Nasu Palakko	Benteng Sawito Paleteang
+-3.80240	119.62501	6	School	UPT SD Negeri 20 Pinrang	Jl. Poros Patobong - Pinrang No.17
+-3.80247	119.65104	52	Other places	IKA '99 Pinrang	Jl. Jend. Urip Sumohardjo No. 2
+-3.80251	119.64954	7	Cafe	Warkop Bang Ali	Jl. Jend. Sukawati
+-3.80253	119.65089	52	Other places	IKA '99 Pinrang	Jalan Urip Sumiharjo 2
+-3.80256	119.62472	19	Mosque	Masjid Nuruttaubah Awang-Awang	Pinrang
+-3.80258	119.64944	52	Other places	Sudut Lagi Pinrang	Jl. Sukawati
+-3.80269	119.65227	40	Other places	Pinrang,macorowalie	Pinrang
+-3.80270	119.65012	2	School	NLC Nigella Learning Center	Jl.Jend Jl. Urip Sumoharjo No.2
+-3.80275	119.65102	46	Other places	SMAN 1 Pinrang	Jl. Urip Sumoharjo No. 2 Pinrang
+-3.80281	119.65177	2	Hotel	Hotel Fathir Pinrang	Jl. Jend. Sudirman
+-3.80287	119.64942	5	Government office	Dinas Koperasi & UKM Kabupaten Pinrang	Jl. Jend. Sukawati No.40
+-3.80291	119.65573	22	Mosque	Masjid Munirah Pinrang	Pinrang
+-3.80292	119.65122	2	School	SMA Negeri 1 Pinrang	Jl. Jend Jl. Urip Sumoharjo No.2
+-3.80299	119.65205	34	Restaurant	RM Pak Tjomot Pinrang	Jalan Jenderal Sudirman Macorawalie Watang Sawitto
+-3.80306	119.64986	36	Other places	MTs Negeri Pinrang Official	Jln. Bulu Pakoro
+-3.80309	119.65162	11	Mosque	Masjid Jami' Nurul Yaqin	Jalan Jenderal Sudirman
+-3.80313	119.65574	11	Restaurant	Warung Nasu Palekko Isran	Pinrang
+-3.80322	119.64932	57	Other places	PLN PT	Jalan Suakawati
+-3.80322	119.64981	0	Hotel	MS Hotel	Jl. Jend. Sukawati No.171
+-3.80323	119.65585	8	Cafe	Warung Bebek & Cafe	Jl Beruang No 27 Kel Maccorawalie, Kec Watang Sawitto
+-3.80324	119.64938	39	Other places	PT PLN Area Pinrang	Jl. Jend. Sukawati No.24
+-3.80324	119.65205	17	Restaurant	Sari Laut Pak Ella	Macorawalie Watang Sawitto
+-3.80325	119.65359	9	Restaurant	D'Nifah BbeQ Food court	Jalan Beruang Kota Pinrang
+-3.80327	119.65369	16	Cafe	Stmj kopi Pinrang	jl. Andi Isa POSKO SAR Pinrang
+-3.80331	119.65279	8	Cafe	Nitha Cafe	Jl. Beruang
+-3.80331	119.65590	14	Restaurant	Rm.pallako Jln.landak Pinrang	Jl.landak
+-3.80333	119.65359	3	Restaurant	B'beQ	Jl. Beruang No.27
+-3.80335	119.65369	36	Shop	Toko Pancaran Pinrang	Jl. Beruang No.27
+-3.80336	119.65348	33	Mosque	Mas Pp Al Urwatul Wutsqaa	JL. K.H. ABDUL MUIN YUSUF NO. 01 BENTENG
+-3.80338	119.64970	57	Other places	Bang Udin pinrag	jln.tirta sawitto
+-3.80340	119.64974	24	School	Universitas Terbuka Pokjar Pinrang	Jl. Jend. Sukawati No.23
+-3.80341	119.65379	2	Restaurant	Rumah Makan Raja Bebek	Jl. Beruang
+-3.80341	119.65883	42	Other places	Tk Mawar Tawakkal	Pinrang
+-3.80358	119.65171	34	Other places	Remake Industri Sablon	Jalan poros Pinrang-pare
+-3.80367	119.65211	43	Other places	Remaja Jaya Toko	Jalan Sultan Hasanuddin
+-3.80372	119.66182	21	Restaurant	Joglo Cafe and Resto	Pinrang
+-3.80386	119.64963	15	Government office	Kantor Pelayanan Pajak Pinrang	Jalan Sukawati
+-3.80392	119.64971	36	Restaurant	Coto Makassar Paraikatte	Jl. Jend. Sukawati No.30
+-3.80395	119.64990	20	Cafe	Cafe Classic	Jl. Jend. Sukawati No.40
+-3.80399	119.64967	7	Government office	KP2KP Pinrang	Jl. Jend. Sukawati No.30
+-3.80402	119.65224	49	Other places	Kompleks Pergudangan Bulog Maccorawalie	Pinrang
+-3.80404	119.64977	18	Government office	Dinas Kelautan dan Perikanan	Macorawalie Watang Sawitto
+-3.80406	119.64960	21	Restaurant	CBezt Fried Chicken	Jalan Jenderal Sukowati 11
+-3.80406	119.69852	4	Minimarket	Toko Gemilang	Jl. Poros Pinrang Rappang No.KM.6
+-3.80432	119.65189	7	Cafe	Exotico	Pinrang
+-3.80473	119.65203	29	Restaurant	Rahma Cake	Macorawalie Watang Sawitto
+-3.80478	119.64967	15	Government office	Kantor Bpn Pinrang	Pinrang
+-3.80480	119.65010	70	Other places	Rumah Printing Shankhara	Jl. Jend. Sukawati Lr 1 ( Gong No.2000
+-3.80484	119.64935	5	Shop	Toko Pirba	Jl.Jend.Sukawati (Belakang Kantor Pertanahan)
+-3.80488	119.65291	10	Hotel	Hotel Shafira	Jl. Singa No.14
+-3.80498	119.64622	37	Health	Sikhas Wocare	Jl. Ir. H. Juanda
+-3.80498	119.64866	17	Mosque	Masjid Taqwa Al-Munawarah	D.I Panjaitan
+-3.80501	119.65288	61	Beauty and barber	Pangkas Rambut NEMO	Jl. Singa No.14
+-3.80503	119.65189	50	Other places	Klinik Four eF medica	Jl. Jenderal Sudirman No.144
+-3.80503	119.65348	0	Hotel	Homestay Tirtasari	Jl. Singa No.20
+-3.80505	119.65294	2	Restaurant	Resto & Cafe Anggie	Jl. Singa No.14
+-3.80511	119.65191	29	Cafe	Teras Kopi	Jalan Jenderal Sudirman 179
+-3.80512	119.64818	26	Restaurant	Pecel Pasar Pagi	Pinrang
+-3.80514	119.64873	32	Other places	Ponpes Darul Hadits Pinrang	Pinrang
+-3.80514	119.64873	4	Government office	KPU Kabupaten Pinrang	Pinrang
+-3.80514	119.64873	51	Other places	Almira Cosmetics	Jalan andi pawelloi baru no.46. Depan (seb utara) lapangan l
+-3.80517	119.64998	30	Other places	Pengadilan Negeri Pinrang	Jalan Jenderal Sukowati 11
+-3.80517	119.65199	50	Other places	Azasi karaoke	Jl. Jenderal Sudirman
+-3.80520	119.65189	37	Hospital	Pkm Lanrisang	Jalan poros pinrang jampue
+-3.80527	119.65015	41	Other places	Mie Larizz	Jl Sukawati
+-3.80538	119.65031	39	Other places	Maxim Pinrang	Jl. Jend. Sukawati, Macorawalie, Kec. Watang Sawitto, Kabupa
+-3.80544	119.65283	1	School	SD Tahfidzul Qur'an Darussalam (SD TaQu)	Jl. Jenderal Sudirman Lorong Fatimah
+-3.80550	119.65276	2	School	Madrasah Aliyah Diniyah Terpadu Madinah School	Jl. Jenderal Sudirman Lorong Fatimah
+-3.80555	119.64951	10	Sport	Ahmad Astra Daihatsu	Jl. Jendral Sudirman
+-3.80555	119.64951	17	Government office	INMAS Kemenag Pinrang	jl.Bintang
+-3.80555	119.64951	27	Other places	Pondok Pesantren Tassbeh Baitul Qur'an	Jln. Serigala ( ulutedong, carawali )
+-3.80555	119.64951	28	Restaurant	Peco'ladang Cafe & Resto	Jl Briptu Suherman
+-3.80555	119.64951	46	Other places	PT. kalla Toyota Pinrang	KALLA TOYOTA PINRANG
+-3.80560	119.65039	7	Cafe	Kedai Tehpoci Cikal	Jl. Jend. Sukawati
+-3.80561	119.65187	17	Government office	Dpc Gerindra	Jalan Sultan Hasanuddin
+-3.80571	119.64694	25	Beauty and barber	Klinik Sepatuku	Jl. Ir. H. Juanda I (Ex Lorong Pajero)
+-3.80574	119.65093	4	Restaurant	Kedai Roti CaNai Pinrang	Jalan Hertasning Macorawalie Watang Sawitto
+-3.80580	119.65090	7	Restaurant	Seafood Idaman Pinrang	Jl. Hertasning
+-3.80582	119.65025	5	Government office	Mal Pelayanan Publik Kabupaten Pinrang	Jl. Jend. Sukawati
+-3.80583	119.65018	3	Government office	Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu	Jl. Jend. Sukawati No.40
+-3.80583	119.65204	29	Car and motorbike	Aswar Honda Internusa Pinrang	jalan jendral sudirman
+-3.80584	119.65009	4	Government office	Dpmptsp Kab. Pinrang	Pinrang
+-3.80588	119.65185	7	Cafe	Sinestesia Barber & Lounge	Jalan Jendral Sudirman
+-3.80607	119.65030	8	Government office	Kantor Dinas Kependudukan dan Pencatatan Sipil Pinrang	Jalan Jenderal Sukawati 40
+-3.80608	119.65159	2	Restaurant	Eureka coffee	Jl. Hertasning
+-3.80609	119.64921	38	Other places	Graha Lasinrang	Perum Graha Lasinrang Pinrang
+-3.80612	119.64963	27	Government office	Kantor Inspektorat Kab. Pinrang	Jalan Jenderal Gatot Subroto 2
+-3.80618	119.65004	35	Cafe	BOX J-21 D'gode	jl. bintang
+-3.80618	119.65004	37	Other places	Disdukcapil Pinrang	Jl. Sukowati
+-3.80619	119.65177	21	Bank	Bank Mega	Jl. Jenderal Sudirman No.201
+-3.80629	119.65086	11	Cafe	Warkop Bang UDIN	Jl. Jend. Sukawati No.40
+-3.80629	119.65347	66	Other places	Pinrang Studio Dokumentasi	Jl. Kijang No.13
+-3.80633	119.65182	6	Car and motorbike	Tunas Honda - Cabang Pinrang	Samping The M Hotel, Jl. Jenderal Sudirman
+-3.80638	119.64928	3	Government office	Dinas Sosial	Jl. Jenderal Gatot Subroto No.40
+-3.80638	119.65074	3	Hotel	Nirwana Hotel	Jl. Jend. Sukawati No.41
+-3.80638	119.65323	22	School	STIKES Baramuli Pinrang	Jalan Pole Baramuli KM 3
+-3.80639	119.64879	4	Government office	Dinas Pertanian dan Hortikultura	Jl. Jenderal Gatot Subroto No.8
+-3.80644	119.65208	36	Other places	Pondok Tahfidz Darussalam Pinrang	Jalan Serigala Kel.Maccorawalie Kec. Watang Sawitto Kab. Pin
+-3.80644	119.65208	43	Other places	Adira Nasabah Di Pinrang Sulawesi - Gadai Bpkb Mobil Motor - Pinjaman	sulawesi selatan
+-3.80644	119.65208	44	Shop	PARIA Meubel	Jalan Briptu Suherman(Jalan Lingkar)
+-3.80644	119.65208	45	Car and motorbike	Patma Yamaha Suraco Jaya Pinrang	Sulawesi selatan
+-3.80644	119.65208	71	Car and motorbike	arman Daihatsu sulsel	Daihatsu
+-3.80645	119.65189	5	Car and motorbike	Tunas Dwipa Matra	samping Bank Mega, Jl. Jenderal Sudirman No.158
+-3.80650	119.65180	4	Hotel	The M Hotel	Jl. Jenderal Sudirman
+-3.80651	119.64709	44	Other places	Rapid Water Demineral - Air Murni	Jl.Dr.Wahidin Sudiro Husodo
+-3.80657	119.65208	20	Hotel	Wisma Putri	Pinrang
+-3.80660	119.65126	26	Restaurant	iilfood Rice Bowl	Pinrang
+-3.80661	119.65087	12	Government office	Kantor Pertanahan Pinrang	Jl. Jend. Sukawati No.40
+-3.80663	119.64833	3	Cafe	Lidi Coffee	Jl. Jenderal Gatot Subroto
+-3.80665	119.64825	9	Government office	Bawaslu Kabupaten Pinrang	Jl. Jenderal Gatot Subroto No.mor 15
+-3.80665	119.65192	27	Church	Ibadah YHS Pinrang	Jalan Sultan Hasanuddin
+-3.80667	119.65185	13	Government office	Kantor BPJS	Pinrang
+-3.80669	119.64879	6	Restaurant	Warung Kapurung Palopo Enak	Jalan Jenderal Gatot Subroto 5
+-3.80670	119.64978	5	Government office	DPRD Kabupaten Pinrang	Jl. Jenderal Gatot Subroto No.1
+-3.80671	119.64906	4	Government office	Dikbud Kab.pinrang	Jln. Sukawati
+-3.80671	119.65178	25	School	MY STAR English School	Jl. Jend Sudirman no 162
+-3.80676	119.65050	52	Other places	Sekretariat Forum Anak Bumi Lasinrang	Jl. Jend. Sukawati, Macorawalie, Kec. Watang Sawitto
+-3.80677	119.65174	14	Travel	BMA Trans Travel	Jl.Jend.Sudirman No.162
+-3.80677	119.66306	72	Other places	Okesih-Solusi Acara & Undangan	Jalan Lasinrang 27
+-3.80678	119.64862	10	Government office	Kantor PGRI Kabupaten Pinrang	Pinrang
+-3.80684	119.65224	43	Other places	Remake Industry	Jalan Jend Sudirman (Depan Klinik Fatir)
+-3.80690	119.64929	19	Government office	Dinas Pendidikan Dan Kebudayaan Kab. Pinrang	Jl. Jenderal Gatot Subroto No.3
+-3.80696	119.65317	14	Shop	Distributor Sepatu Jingga Pinrang	Jalan Kijang
+-3.80698	119.65002	43	Other places	Sekretariat Dewan Pinrang	Pinrang
+-3.80699	119.64602	36	Beauty and barber	Kiah Kosmetik Store	Depan Kantor Samsat, Jl. Jenderal Gatot Subroto
+-3.80702	119.65414	66	Other places	Gudang LPG PT Gasifa Mulya Persada	Jl. Pelanduk No.14
+-3.80704	119.64467	15	Cafe	Warkop Amure	Pinrang
+-3.80712	119.64416	2	Government office	Dinas Lingkungan Hidup Kabupaten Pinrang	Macorawalie Watang Sawitto
+-3.80712	119.64429	23	Government office	Dinas KPK Kab. Pinrang	Jalan Ir H Juanda 7
+-3.80714	119.64530	2	School	Dikbud Pinrang Kab	Jalan Jenderal Gatot Subroto 3
+-3.80716	119.65075	2	Government office	Kantor Kecamatan Watang Sawitto	Jl. Jend. Sukawati No.40
+-3.80722	119.64526	47	Other places	360.id Studios & HQ	Jl. Jenderal Gatot Subroto No.3
+-3.80722	119.66458	50	Other places	BTN Graha Lasinrang	Jl. Serigala
+-3.80723	119.64526	9	Shop	Toko UPStationery	Jl. Jenderal Gatot Subroto No.3
+-3.80725	119.66492	35	Other places	Rental Mobil Pinrang Hks	BTN GRAHA LASINRANG BLOK D1
+-3.80726	119.66631	29	Shop	Dapoer Naira	BTN Graha Lasinrang No.110 Blok D
+-3.80730	119.64505	17	Government office	Dinas PSDA Kab. Pinrang	Macorawalie Watang Sawitto
+-3.80736	119.64559	14	Government office	Dinas Perhubungan Kabupaten Pinrang	Macorawalie Watang Sawitto
+-3.80739	119.66461	38	Other places	Graha Lasinrang	Perum Graha Lasinrang Pinrang
+-3.80740	119.64523	12	Government office	Dinas PMD	Jl. Jenderal Gatot Subroto No.2
+-3.80747	119.65203	52	Beauty and barber	Salon putry beauty care	Jl jend sudirman depan sejahtera
+-3.80748	119.64627	8	Government office	Samsat Pinrang	Macorawalie Watang Sawitto
+-3.80749	119.64568	3	Government office	Dishub Kominfo Kabupaten Pinrang	Jalan Jenderal Gatot Subroto 28
+-3.80751	119.65649	30	Mosque	Masjid Al-Munawwarah	Pinrang
+-3.80774	119.65194	8	Restaurant	Es oyen Pinrang kang cis	Jl. Jenderal Sudirman
+-3.80776	119.64444	8	Restaurant	Warung Warna Warni	Jl. Ir. H. Juanda
+-3.80781	119.65122	25	Cafe	Warkop Jonsong	Jl. Jend. Sukawati
+-3.80783	119.65206	36	Car and motorbike	Taskiah Motor	Macorawalie Watang Sawitto
+-3.80786	119.65178	25	Cafe	Caffe O	Macorawalie Watang Sawitto
+-3.80789	119.65098	1	Health	Dinas Kesehatan Kabupaten Pinrang	Jl. Jend. Sukawati No.52
+-3.80800	119.65115	51	Other places	Mc Doughnuts Cafe	Jalan Jenderal Sukowati 11
+-3.80801	119.65209	3	School	PMI Kabupaten Pinrang	Jl. Sultan Hasanuddin
+-3.80801	119.65209	44	Cafe	Paku Lima Cafe	Jalan Sultan hasanuddin
+-3.80803	119.65127	16	Park	Taman Pintar	Jl. Jend. Sukawati No.40
+-3.80804	119.64704	33	Other places	SMA Lasinrang	Jalan Jenderal Sukawati
+-3.80828	119.65054	10	Government office	Kantor Bappeda Kabupaten Pinrang	Macorawalie Watang Sawitto
+-3.80829	119.65217	22	Cafe	Cafe Lidi	Jalan Serigala Macorawalie Watang Sawitto
+-3.80831	119.65222	14	Cafe	Lidi Coffe & Hangout	Jl. Sultan Hasanuddin
+-3.80834	119.65186	1	Shop	TOKO ADIFA	jl.jendral sudirman
+-3.80836	119.64456	-19	Gas station	SPBU Pertamina Maccorawalie	Pinrang
+-3.80850	119.65391	14	Restaurant	MIE NAGA	MIE NAGA PINRANG, Jl. Jenderal Sudirman, Macorawalie, Watang
+-3.80850	119.65391	14	Restaurant	Mie Ayam Gangsar	Jl. Serigala No.27
+-3.80855	119.65098	45	Car and motorbike	Petroasia Lubricant	Jl. Serigala No.10 Kel. Macorawalie Kec. Watang Sawitto Kab
+-3.80856	119.65269	64	Other places	SD Negeri 161	Jl. Serigala
+-3.80860	119.65164	3	Hospital	Klinik Belpi	Jalan Jenderal Sudirman 168
+-3.80861	119.64669	8	Government office	Kantor Pengadilan Agama Kab.Pinrang	Pinrang
+-3.80867	119.65091	29	Government office	BKD Kabupaten Pinrang	Jl. Jend. Sukawati No.40
+-3.80871	119.64661	37	Other places	Pengadilan Agama Pinrang	Kelurahan Maccorawlie, Jl. Bintang
+-3.80885	119.65076	20	Government office	Badan Pendapatan Daerah Kabupaten Pinrang	Jl. Bintang
+-3.80888	119.65565	14	Restaurant	Sumber Abadi Cafe N Resto	Jl. Serigala
+-3.80891	119.64861	14	Bank	BRI KK Polres	Jl. Bintang
+-3.80892	119.64731	10	Restaurant	AW Factory Pinrang	AW FACTORY PINRANG, Macorawalie, Kec. Watang Sawitto, Kabupa
+-3.80892	119.65198	32	Restaurant	Bakso Maju Mapan	Jl. Poros Pinrang - Parepare
+-3.80892	119.65206	87	ATM	Bank BRI CRM KC Pinrang	Jl. Jend. Sudirman No.237
+-3.80895	119.65237	12	Bank	BRI Cabang Pinrang	Jalan Jenderal Sudirman 257
+-3.80896	119.65237	17	Bank	Kanca BRI Pinrang	Pinrang
+-3.80896	119.65237	21	Mosque	Mesjid Fathir	Jalan Kijang
+-3.80897	119.64795	70	Other places	mas anang pelapon	pinrang sulawesi selatan
+-3.80904	119.65589	56	Other places	Futsal Srigala	Pinrang
+-3.80906	119.64701	19	Government office	Kantor KPUD Pinrang	Pinrang
+-3.80907	119.64672	13	Government office	Kantor Dinas Periwisata, Pemuda dan Olahraga	Macorawalie Watang Sawitto
+-3.80907	119.65749	26	Church	Gereja Katolik Paroki Santa Faustina, Pinrang	Jl. Serigala
+-3.80912	119.65757	30	Church	Gereja Katolik St. Yosep	Jl. Serigala
+-3.80914	119.64937	58	Other places	KesbangPol Pinrang	Jalan Bintang 1
+-3.80915	119.64643	4	Cafe	Vibes Koffie	Jl. Bintang
+-3.80915	119.65211	52	Other places	Kantor Pemadam Kebakaran Kab. Pinrang	Jalan Sultan Hasanuddin
+-3.80918	119.64697	6	Government office	Kantor Komisi Pemilihan Umum	Jl. Bintang
+-3.80918	119.64778	33	Other places	Polres Pinrang	Jl. Bintang No.3
+-3.80918	119.65222	23	Government office	BPBD Kab. Pinrang	Pinrang
+-3.80921	119.65689	23	School	TK Pembina Pinrang	Jl. Serigala Pinrang
+-3.80925	119.64990	3	Government office	Kantor Bupati Pinrang	Jl. Jend Sukowati No.40
+-3.80926	119.64342	32	Other places	A's Dekorasi	Jl. Ir. H. Juanda
+-3.80927	119.64771	3	Cafe	Salemba Coffee	Jln. Jend Sudirman, Maccorawalie
+-3.80929	119.64997	19	Government office	UML Kab. Pinrang	Jalan Bintang No. 1 Pinrang
+-3.80931	119.65031	48	Other places	Barbershop warrior	jalan Ahmad Yani depan smk baramuli pinrang
+-3.80933	119.65223	31	Other places	D'Markaz	Jl. Jenderal Sudirman (samping BPBD)
+-3.80936	119.64944	40	Other places	PPID Kabupaten Pinrang	Jl. Bintang No.1
+-3.80937	119.64996	59	Other places	Ruang Pola Kantor Bupati Pinrang	Pinrang
+-3.80938	119.65192	35	Restaurant	Coto Makassar Hj. Empo	Pinrang
+-3.80939	119.65724	39	Sport	Royal Metro Sky Padel	Jl. Serigala Jl. Carawali
+-3.80942	119.64935	27	Government office	Bidang Pengembangan e-Government	Jl. Bintang No.1
+-3.80942	119.64940	3	Government office	Dinas Komunikasi dan Informatika Kabupaten Pinrang	Macorawalie Watang Sawitto
+-3.80943	119.64867	10	Government office	Departemen Agama Kab.Pinrang	Jalan Bintang
+-3.80944	119.64978	18	Government office	UML Kab. Pinrang	Jalan Bintang No. 1 Pinrang
+-3.80944	119.65741	17	Church	GPIB Immanuel Parepare	Jl. Serigala
+-3.80945	119.64722	1	Restaurant	Kedai Azzahra	Jl. Bintang
+-3.80945	119.64876	29	Government office	Kementrian Agama Pinrang	Pinrang
+-3.80948	119.64169	14	School	SMA Negeri 3 Unggulan Pinrang	Jl. Ir. H. Juanda No. 7
+-3.80948	119.64326	8	Shop	Umegazor Meubel	Jl. Basuki Rahmat
+-3.80950	119.64735	3	Cafe	Cafe and Resto AL	Jl. Bintang
+-3.80953	119.64745	44	Other places	Sekretariat DPD PKS Kabupaten Pinrang	Jl. Bintang
+-3.80955	119.64812	13	Government office	Disperindag-ESDM Pinrang	Jalan Bintang 1
+-3.80955	119.64812	24	Government office	Pemkab Pinrang Hadir	Jalan Bintang 1
+-3.80955	119.64812	27	Government office	Badan Kepegawaian dan Pengembangan SDM Pinrang	Jalan Bintang 1
+-3.80956	119.64223	27	Other places	Rumah Bermain TK Islam ESchool Pinrang	Jl. Ir. Juanda No.165 Kel. Maccorawalie Kec.Watang Sawitto
+-3.80956	119.65181	8	Cafe	Kobass Coffee	Jl. Ir. H. Juanda, Macorawalie, Watang Sawitto
+-3.80958	119.64866	14	Place of worship	Kantor Kementerian Agama	Jalan Bintang 2
+-3.80961	119.64222	11	Cafe	Cemilang Pinrang	Jalan Ir H Juanda 7
+-3.80961	119.65231	30	Cafe	Warkop aB Gapensi	Jl. Jenderal Sudirman
+-3.80965	119.64865	14	Government office	INMAS Kemenag Pinrang	Jalan Bintang
+-3.80965	119.65193	62	Other places	PSC 119 Pinrang	Pinrang
+-3.80967	119.64774	22	Minimarket	Koperasi Ma'unah Kemenag	8f95232ab404a40
+-3.80973	119.64209	2	School	SMA Negeri 11 Pinrang	Jl. Ir. H. Juanda
+-3.80974	119.64830	14	Bank	KSPPS Wira Mandiri	Jl. Bintang No.45
+-3.80977	119.65152	39	Restaurant	Es Campur 17	Pinrang
+-3.80978	119.64808	19	Government office	Badan Keuangan Daerah Kabupaten Pinrang	Jalan Bintang Macorawalie Watang Sawitto
+-3.80980	119.65221	4	Government office	Kantor Kelurahan Macorawalie	Jl. Jenderal Sudirman
+-3.80995	119.64830	3	Cafe	dgodefoodcourt	Jl. Bintang, Macorawalie, Wattang Sawitto
+-3.80997	119.64798	42	Car and motorbike	NSSYus	Jl. Bintang Macorawalie, Kec. Watang Sawitto
+-3.81002	119.65466	26	Other places	Percetakan Goeboek	Jalan Macan Utara, Kel. Maccorawalie, Kec. Watang Sawitto
+-3.81005	119.65596	59	Other places	Rumah Aspirasi RMS	Jl. Kancil
+-3.81006	119.64687	30	Shop	Fajrin Book Store	Pinrang
+-3.81007	119.64701	20	School	Rumah Quran As-Sunnah	Jl. Bintang
+-3.81007	119.64841	35	Cafe	BOX J-21 D'gode	jl. bintang
+-3.81008	119.65218	0	Restaurant	KFC Pinrang	Jalan Poros pare-pare -Pinrang
+-3.81011	119.64828	28	Government office	KN Pinrang	Jalan Sukawati 20
+-3.81011	119.64872	70	Car and motorbike	Cakra Variasi Motor	Pinrang
+-3.81012	119.65135	13	Mosque	Masjid Al Munawwar	mesjid al munawwir
+-3.81014	119.66334	60	Beauty and barber	Makeup by miraldha MUA Pinrang	Jl. Serigala
+-3.81025	119.65111	12	Church	Singga Di Masjid Agung Pinrang	Masjid Agung Pinrang
+-3.81028	119.65343	61	Other places	Asia iman wisata pinrang	Jalan Macan 1
+-3.81029	119.65356	30	Beauty and barber	ARTA salon	Jl. Macan No.20
+-3.81035	119.65096	14	Place of worship	Great Mosque of Al-Munawir	Jalan Bintang 31
+-3.81035	119.66338	46	Beauty and barber	Rhasmi salon	Jl. Serigala
+-3.81036	119.65089	16	Mosque	Mesjid AL-Munawir Kab. Pinrang	mesjid al munawwir
+-3.81042	119.65102	34	Other places	LTQ Al-Munawwir Pinrang	Jalan Bintang 1
+-3.81057	119.65168	14	Mosque	Masjid Agung Al-Munawwir Pinrang	Jalan Jenderal Sudirman
+-3.81062	119.66486	15	Mosque	Mesjid Darussalam Sawitto	Sawito
+-3.81064	119.65429	51	Car and motorbike	RP-Stickers	Jl. Macan Pinrang
+-3.81071	119.64957	41	Other places	DPC Partai Demokrat Pinrang	Jalan Bintang 100
+-3.81088	119.65221	4	Hotel	Hotel Atiqah Syariah	Jl. Jenderal Sudirman
+-3.81092	119.65627	6	School	SD Negeri Inpres Ulutedong	Jl. Macan LB 1 No.143
+-3.81104	119.65511	96	ATM	ATM Bank BRI KK RSUL	Jl. Macan
+-3.81107	119.66553	49	Other places	PSMP Ancab Corawali	Corawali
+-3.81112	119.65514	13	Hospital	Rumah Sakit Lasinrang	pinrank sulawesi utara, indonesia
+-3.81121	119.60798	39	School	RA UMDI Bua-Bua II	Jl. Poros Patobong - Pinrang
+-3.81123	119.65238	14	Restaurant	Richeese Factory Pinrang	257 Jalan Jenderal Sudirman
+-3.81130	119.65145	39	Other places	LPP Suara Bumi Lasinrang	Halaman Mesjid Almunawir, Kel. Macorawalie, Kec. Watang Sawi
+-3.81136	119.65572	33	Hospital	Unit Transfusi Darah RS Lasinrang	Pinrang
+-3.81137	119.65110	9	Restaurant	JalangKote Bintang	Jl. Bintang
+-3.81141	119.65110	20	Shop	Toko Bintang Foto Copy	Jl. Bintang
+-3.81146	119.65491	15	Hospital	Di Rumah sakit umum Lasinrang pinrang	PINRANG
+-3.81155	119.65231	4	Bank	Bank Sulselbar Cabang Pinrang	jln. jend. sudirmn
+-3.81155	119.65308	68	Other places	Karya Nusantara	Jl. Macan
+-3.81159	119.65489	14	Hospital	RSUD Lasinrang	Jl. Macan No.22
+-3.81180	119.65648	43	Other places	Dinafian Residence	Jl. Macan Belakang RSUD Lasinrang
+-3.81182	119.66370	52	Other places	Semua Bisa Umroh	Jl. Cempaka (perempatan Jl. Ambo Dondi)
+-3.81193	119.65179	61	Other places	Asia iman wisata pinrang	Jalan Macan 1
+-3.81202	119.65195	33	Other places	PT An-Nur Maarif	Jl. Jenderal Sudirman
+-3.81227	119.66154	4	School	SMP Negeri 5 Pinrang	Unnamed Road
+-3.81236	119.65201	57	Car and motorbike	Bossque Car Wash	Pinrang
+-3.81238	119.65133	54	Other places	Rizky Aluminium	jalan bintang sebelah selatan masjid Agung Al Munawwir pinra
+-3.81241	119.65219	35	Restaurant	Coconut Shake Pinrang	Jl. Poros Pinrang - Parepare
+-3.81256	119.64098	4	Mosque	Masjid As Sunnah	Jln. Ir. Juanda (ex Jln Jampu)
+-3.81262	119.65202	13	Cafe	Cafe Melati 2	Pinrang
+-3.81272	119.65221	17	Shop	Meubel Pinrang	jalan poros Pinrang Rappang alecalipo
+-3.81277	119.65225	3	Restaurant	Lapak Pemadam Kelaparan	Jl. Jend. Sudirman
+-3.81296	119.66305	27	Mosque	Masjid Darul Abrar Perumnas Carawali Pinrang	Unnamed Road No.91215
+-3.81298	119.64628	55	Car and motorbike	Azizah Motor	Jl. Briptu Suherman
+-3.81303	119.66400	41	Other places	Remake Industry	Jalan Jend Sudirman (Depan Klinik Fatir)
+-3.81325	119.65230	3	Cafe	Kafe Kobass Ulutedong	Poros Pinrang - Parepare, Jl. Jend. Sudirman
+-3.81347	119.66449	57	Other places	Lasinrang Printing	Perumnas Corawali Blok B No 58
+-3.81347	119.66699	61	Other places	UD Putry	Pinrang
+-3.81439	119.65659	10	Bank	Bri KCU Lasinrang	Jalan Jenderal Sudirman
+-3.81439	119.66058	27	Other places	Pondok Pesantren Tassbeh Baitul Quran	Jl. Serigala
+-3.81449	119.64983	19	School	SD Negeri 285 Pinrang	Jln.briptu Suherman No.61 Pinrang
+-3.81453	119.65205	41	Travel	Cataleya Travel Pinrang	Jalan Jendral Sudirman Ulutedong, Jl. Jenderal Sudirman
+-3.81494	119.65454	22	Mosque	Masjid An Nur	Pinrang
+-3.81563	119.66693	53	Other places	Maestro Music Entertainment🎹🚩	JL.Serigala Kab.Pinrang
+-3.81582	119.65269	37	Clinic	Dr. Hj. Sri Wahyuni Hatta	Perumahan BTN Taman Pelangi, JL Pinrang, No. 6
+-3.81612	119.65178	71	Car and motorbike	Alfian.Astra Daihatsu	Jalan Jenderal Sudirman 25
+-3.81625	119.65221	26	School	SMP Negeri 1 Pinrang	Jalan Sultan Hasanuddin
+-3.81673	119.65176	52	Other places	Ridwan Amin Oi Daihatsu	Jl. Jenderal Sudirman, Bentengnge, Kec. Watang Sawitto, Kabu
+-3.81819	119.65002	14	Mosque	Mesjid Darussalam Lapalopo	Lapalopo Jalan Poros Pinrang Pare2 KM 8 Pinrang
+-3.81838	119.65157	3	Car and motorbike	Kalla Toyota Pinrang	Jalan Jenderal Sudirman No 10A Pinrang, Macorawalie
+-3.81842	119.65169	4	Car and motorbike	Toyota Hadji Kalla Pinrang	Jalan Jenderal Sudirman 18
+-3.81870	119.65434	31	Restaurant	Teras Empang Rubae	Pinrang
+-3.81873	119.65514	42	Other places	Danau Rubae,pinrang Sulsel	Rubae
+-3.81943	119.65362	46	Other places	Pondok Modern Regency	Jalan Lumbung Padi
+-3.81950	119.65154	39	Car and motorbike	Pos Rubae	Jalan Jenderal Sudirman 45
+-3.82017	119.65565	27	School	Tk Aisyiyah Pinrang Selatan	Pinrang
+-3.82103	119.65133	33	Other places	Astra pinrang	Jln. Sultan hasanuddin
+-3.82103	119.65133	40	Other places	Sumber Baru Motor Yamaha Pinrang	Jalan Sultan Hasanuddin
+-3.82103	119.65133	47	Car and motorbike	Astra Honda Motor Pinrang	Jl. Sultan Hasanuddin Depan RS.Khadijah
+-3.82118	119.65130	42	Other places	TK TPA MAYA Pinrang	Jl. Sultan Hasanuddin
+-3.82124	119.65123	23	Mosque	Masjid Nurul Huda	Jl. Jenderal Sudirman
+-3.82179	119.65751	22	School	Pondok Pesantren Darul Ulum	Pinrang
+-3.82182	119.66321	15	Hotel	Perumahan Griya Halida Pinrang	Maccorawalie
+-3.82193	119.66279	13	Hotel	Perumahan Griya Halida Pinrang	Maccorawalie
+-3.82245	119.65046	13	Hotel	Hotel Sawitto Indah Pinrang	Pinrang
+-3.82264	119.64863	18	Hotel	Btn Palm Hijau	Pinrang
+-3.82297	119.65115	35	Restaurant	Bakso Mas Sarno	Pinrang
+-3.82306	119.65131	68	Other places	makanjafactory	Jalan Sultan Hasanuddin 67
+-3.82307	119.65131	27	Shop	Prima Elektronik	Jalan Sultan Hasanuddin 57
+-3.82346	119.65099	43	Shop	New Bombay Textil	Jalan Sultan Hasanuddin 183
+-3.82351	119.65100	47	Other places	BANK KB Bukopin	Pinrang
+-3.82378	119.66257	22	Bank	Btn Graha Andika Pinrang	Pinrang
+-3.82384	119.65111	48	Other places	Sterium Game Center	Jalan Sultan Hasanuddin 28
+-3.82393	119.63651	17	Mosque	Masjid Nurul Iman	Pinrang
+-3.82403	119.63584	40	Other places	Dusun Aluppang Desa Padakkalawa	Pinrang
+-3.82427	119.65504	18	Beach	"Pantai Lowita" Suppa - Ujung Lero Sulawesi Selatan	Pinrang
+-3.82470	119.65770	30	Car and motorbike	INA Kalla Toyota	Jalan Jenderal Sudirman 9
+-3.82508	119.65052	2	Hospital	RS D'dela Medical Pinrang	Jalan Poros Pinrang 7
+-3.82532	119.65048	5	Cafe	Warkop 69	Bentengnge Watang Sawitto
+-3.82547	119.62090	69	Other places	Asap Gesekan	Jl. Poros Jampue
+-3.82629	119.65003	51	Other places	Pt Atina	Pinrang
+-3.82642	119.62102	63	Other places	Bunda Titu	Jalan poros jampue
+-3.82667	119.68833	42	Other places	Salo Camara	
+-3.82704	119.64972	5	Car and motorbike	Suraco Yamaha Cab. Pinrang	Jl. Poros Pinrang - Pare-pare, Bentengnge, Watang Sawitto
+-3.82711	119.64983	3	Car and motorbike	Yamaha Suracojaya	Jl. Sultan Hasanudin
+-3.82816	119.64944	-18	Gas station	Spbu Sawitto	Bentengnge Watang Sawitto
+-3.82819	119.64950	-18	Gas station	Pertamina	Bentengnge Watang Sawitto
+-3.82850	119.64948	48	Other places	Madyan tour & travel Umrah dan Haji khusus	Jl Poros Langnga sebelum btn Pinrang Permai
+-3.82850	119.64948	54	Other places	Aqsha Graha Lasinrang	Jl. Poros Pare-pinrang desa Makkawaru
+-3.82854	119.64944	45	Travel	Sao Dare’ Pumalilling	Jl.Poros Pinrang-Enrekang Desa Malimpung
+-3.82899	119.64531	48	Other places	perumahan berkah residence	jln HR sekkang mas
+-3.82909	119.64560	66	Other places	The Opecs Hala Madridista Sejati	Pinrang
+-3.82981	119.63187	34	Other places	Pondok Pesantren Ittihadiyah Tanreassona	Tanreassona
+-3.82982	119.63398	42	School	MI DDI Tanreassona	Tanreassona (kampung Guru) Jalan Poros Jampue KM 4 Pinrang
+-3.83019	119.64856	54	Other places	Perumahan Sekkang Mas	Jl. LHR Sekkang Mas
+-3.83026	119.64616	41	Beauty and barber	Poultry Manager Pro	Kompleks BTN Sekkang Mas, Jl. Poros Pinrang - Parepare No.5
+-3.83051	119.64555	63	Other places	BTN Sekkang Mas Blok J. 17	BTN Sekkang Mas No.17 Blok J
+-3.83117	119.64782	17	Restaurant	Rumah Makan Lesehan Ridho	Jl. Poros Pinrang - Pare KM. 5, Bentenge
+-3.83248	119.62670	44	Other places	Galeri Konveksi	jalan jendral sudirman
+-3.83288	119.62418	22	School	UPT SMP Negeri 2 Mattiro Bulu	Padakkalawa
+-3.83457	119.64644	43	Other places	BTN HAMUS Kab.pinrang	jln.mandiri lingkungan bulu Kel.manarang
+-3.83457	119.64644	53	Other places	Hamus Resident II	jl. mandiri, kel. Manarang, Kec. Mattiro bulu
+-3.83547	119.64685	28	Sport	Helm Apik (Helmets Predator)	Jalan Poros Pinrang 7
+-3.83575	119.64542	7	Mosque	Masjid Daarul Aqsha	Pinrang
+-3.83618	119.63380	35	Other places	Rutan Pinrang	Pinrang
+-3.83846	119.61966	42	Other places	Tk Nurul Taqwa Padakkalawa	padakkalawa
+-3.84070	119.64304	51	Other places	Arca Mobil Travel	Jl. Poros Pinrang - Parepare
+-3.84276	119.64171	13	Government office	Dinas Peternakan Dan Perkebunan Kab.pinrang	jalan poros pinrang pare
+-3.84280	119.61599	28	Hospital	Puskesmas Pembantu Lalle	Padakkalawa Mattiro Bulu
+-3.84667	119.62339	36	School	SD Negeri 210 Pinrang	UPT SD NEGERI 210
+-3.84704	119.64007	18	Sport	Baruga Sport Pinrang	Jl poros Pinrang enrekang
+-3.84704	119.64007	46	Car and motorbike	Firman SJAM Pinrang	Jalan poros pinrang-pare
+-3.84704	119.64007	46	Other places	Visual Studio Photography	Jl. Poros Patobong - Pinrang
+-3.84704	119.64007	46	School	Madrasahku	Pinrang
+-3.84704	119.64007	46	Shop	Amhir aulia plafon pvc	pinrang
+-3.84704	119.64007	46	Shop	Samaturue Plafon Pvc	Pinrang
+-3.84704	119.64007	49	Other places	Ud.DianPinrang	Pinrang
+-3.84704	119.64007	70	Car and motorbike	Mansur Daihatsu	pinrang
+-3.84704	119.64007	70	Other places	Aditya astra honda	Pinrang
+-3.84738	119.63991	15	Car and motorbike	Ardi Honda Pinrang	Jl Sultan Hasanuddin, depan RS ST Khadijah
+-3.84738	119.63991	46	Other places	UPT SDN 275 Pinrang	Jalan poros Pinrang-Pare
+-3.84745	119.63988	17	Cafe	Cafe Tani	Pinrang
+-3.84745	119.63988	44	Other places	SMKN 3 Pinrang	Jl. Poros Pinrang Parepare
+-3.84952	119.63872	13	Mosque	Masjid Nurul Ikhlas	Jalan Poros Pinrang
+-3.85060	119.63837	8	Restaurant	Rumah Makan Palakko Padaidi	Jalan poros pinrang pare pare, lapalopo
+-3.85107	119.63158	28	Sport	Lapangan PANJAT TEBING, CORA PINRANG	Desa Padaelo Kecamatan Mattirobulu Kabupaten Pinrang
+-3.85132	119.63811	21	Mosque	Mushallah Arrahman Guru Bua	Bua Lapalopo, Jl. Poros Pinrang - Parepare
+-3.85175	119.63131	9	Government office	Kantor Desa Padaelo	Unnamed Road
+-3.85208	119.63403	59	Other places	UD HRT Kayu	Unnamed Road
+-3.85219	119.63416	23	Mosque	Masjid Fastabiqul Khairat	Pinrang
+-3.85524	119.63525	30	Government office	KUA Mattiro Bulu	Pinrang
+-3.85540	119.63557	23	Government office	Kantor Camat Mattiro Bulu	Lapalopo
+-3.85549	119.63673	24	Mosque	Masjid Besar Darussalam Lapalopo Kec. Mattirobulu	Jalan Poros Pare-Pinrang
+-3.85729	119.63268	31	Other places	SMAN 7 Pinrang	Jalan Poros Pinrang KM/13
+-3.85865	119.63331	49	Other places	Pondok Pesantren Tahfidzul Quran Sohwatul Ummah	Unnamed Road
+-3.85869	119.63586	24	Government office	Pemkab Pinrang Hadir	Jalan Bintang 1
+-3.85869	119.63586	30	Other places	MTs DDI Sokang	Jalan Poros Pinrang-Polman KM/32
+-3.85869	119.63586	39	Other places	Bunga Komputer	Jalan Poros Pinrang Rappang 21
+-3.85869	119.63586	52	Other places	Puskesmas MattiroBulu	Jalan Poros Pinrang-Polman 4
+-3.86082	119.63535	34	Hotel	Jalan Elang Kota Pinrang	Jalan Elang Pinrang
+-3.86362	119.63442	17	Hotel	Karangan,pinrang Sulawesi Selatan	jln poros pinrang pare pare
+-3.86416	119.62396	13	Mosque	Mesjid Ar Rahman Karangang Barat	Paero
+-3.86624	119.63348	17	Mosque	Masjid Darunnajah Karangang	Pinrang
+-3.86630	119.63361	39	Other places	Pondok Pesantren Manaratul Awwabin	Karangang mattiro bulu Pinrang
+-3.86638	119.64972	37	Other places	Bulu Manarang	Pinrang
+-3.86663	119.63153	22	School	Pon-Pes Darul Qur'an At-Taqwa DDI Jampue	Pinrang
+-3.86802	119.66242	55	Other places	Mas Muhammadiyah Punnia	JL.A.WAHID NO.1 PUNNIA LABUMPUNG
+-3.87220	119.63205	44	Car and motorbike	Rina Yamaha Suraco Pinrang	Jl. Poros Pinrang Pare pare, Rubae
+-3.87220	119.63206	42	Car and motorbike	Yamaha Pinrang	Jalan Poros Pinrang Pare Ruba'e
+-3.87220	119.63206	52	Car and motorbike	Bengkel Ganti Oli, Ban & Pencucian	Jln. Poros pinrang
+-3.87235	119.63188	18	Restaurant	DonutKuy	Jl. Poros Pinrang - Parepare, Kel. Padaidi, Kec. Mattiro Bul
+-3.87235	119.63188	68	Other places	Kretekpinrang	Jln.kamboja kel Pacongan kec Paleteang kota pinrang
+-3.87375	119.63160	43	Other places	Dusun Aluppang Desa Padakkalawa	Pinrang
+-3.87450	119.63136	6	School	SD Negeri 79 PINRANG	Jalan Poros Pinrang
+-3.87540	119.63003	15	Government office	Kantor Lurah Padaidi	Barugae, jalan masuk kantor lurah
+-3.87666	119.66833	40	Other places	Bulu Lakera	Pannanrang
+-3.87778	119.66138	39	Other places	Bulu Lompongan	Pinrang
+-3.87794	119.63049	17	Mosque	Mesjid Hidayatul Mukhlishin	Barugae, kelurahan padaidi
+-3.87874	119.63065	8	Shop	Dua Putri Cell	Jl. Poros Pinrang - Parepare
+-3.87881	119.63067	32	Hospital	Puskesmas Barugae	Padaidi Mattiro Bulu
+-3.87894	119.63052	8	Hospital	Puskesmas Mattiro Bulu	Padaidi Mattiro Bulu
+-3.87942	119.63062	6	Shop	Toko Rafi	Jl. Poros Pinrang - Parepare
+-3.88001	119.63089	24	Cafe	D-Gode Cafe	Pinrang
+-3.88013	119.61873	18	Mosque	Mesjid Nurul Falah Pao	Pinrang
+-3.88059	119.68805	50	Other places	Ltq Fatwa Qadhi Bennu	Desa Alitta
+-3.88067	119.64358	28	Other places	Pondok Pesantren Ittihadiyah Tanre Assona Pinrang	Jalan Poros Polmas 1
+-3.88138	119.68282	50	Other places	TK Sejahtera Alitta	Desa Alitta
+-3.88139	119.69221	39	Other places	Bulu Dua	Pinrang
+-3.88184	119.63138	31	Other places	RN Laundry	Jl. Poros Pinrang - Parepare Dekat Jembatan kariango
+-3.88212	119.61482	24	Government office	Kantor Desa Amassangang	Pinrang
+-3.88220	119.63136	64	Beauty and barber	Griya Wedding LaBeonk Art Planner	Jl. Poros Pinrang - Parepare
+-3.88257	119.63441	31	Sport	Lapangan Bola Kariango	Pinrang
+-3.88263	119.63103	2	Mosque	Masjid Darul Ikhlas	Kariango, Mattiro Bulu
+-3.88266	119.63141	1	Restaurant	Toko Halil Cell	Kariango I, Desa Pananrang, Kec.Mattiro Bulu, Kab.Pinrang (J
+-3.88281	119.63142	48	Beauty and barber	Galeri Pengantin Angge Salon	Pinrang
+-3.88286	119.63197	43	Shop	Buket i4.gift	Jln Allita, Kariango
+-3.88294	119.63118	5	Restaurant	Toko Aisyah	Kariango, Jl. Poros Pinrang - Parepare
+-3.88302	119.61530	27	Mosque	Masjid Jami Nurul Yaqin	Pinrang
+-3.88322	119.63428	27	Shop	Bella Store	Jl. Alitta
+-3.88350	119.63062	35	School	RA DDI Kariango	Pinrang
+-3.88389	119.67222	52	Other places	Bulu Masakoni	Sulawesi
+-3.88573	119.63097	7	Cafe	Kireina Sweetness Cafe	Unnamed Road
+-3.88666	119.66610	40	Other places	Bulu Lacori	Sulawesi
+-3.88695	119.63126	11	Cafe	Gardukopi	Pinrang
+-3.88722	119.63129	6	Government office	Kantor Desa Pananrang	Kariango III
+-3.88929	119.63158	47	Other places	cancistudio	Jl. Poros Pinrang - Parepare
+-3.89153	119.63025	6	Restaurant	Warung Sokko Begadang Adnan	Jl. Poros Pinrang - Parepare
+-3.89525	119.62993	28	Mosque	Masjid Raudhatul Jannah	Pinrang
+-3.89891	119.62759	31	Other places	Aikon Workshop	Kariango, desa pananrang
+-3.89950	119.63049	44	Other places	Smkn 3 Pinrang	Jalan Poros Pinrang KM/13

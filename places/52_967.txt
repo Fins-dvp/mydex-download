@@ -1,0 +1,576 @@
+5.20017	96.70393	9	Shop	Azura Satellite Service	Jl. Mayor. H. Abdullah Yacob
+5.20018	96.70186	31	Other places	Klinik Meutuah Bireuen	Bireuen
+5.20018	96.70186	9	Clinic	Rs Meutuah	Bireuen
+5.20020	96.70235	40	Cafe	Warkop Bapak	Jl. Raya Bireuen - Takengon
+5.20020	96.76931	1	Cafe	Jati Coffee	Bireuen
+5.20025	96.70247	9	Cafe	Nie Group	Jalan Takengon/Gayo/ Tgk.Chik Ditiro 07
+5.20028	96.78940	16	School	SMA Negeri 1 Peusangan	Jl. Banda Aceh - Medan Blang Asan Matangglumpangdua
+5.20028	96.78940	22	Shop	UB. Polem Garden	Jln. Medan - Banda Aceh, Gpg. Baroe / Paya Meuneng, Matang G
+5.20028	96.78940	39	Other places	Giri Matang	Desa Gampong Putoh
+5.20028	96.78940	44	Other places	Galeri Investasi BEI - IAI Almuslim Aceh - First Asia	Kampus IAI Almuslim Aceh
+5.20028	96.78940	47	Other places	Foto Copy Nagaya	Depan Kampus Timur - Almuslim
+5.20028	96.78940	52	Other places	Bangpren Abiedole	galaxy phone jalan medan-b. aceh simpang empat lampu merah m
+5.20034	96.70427	27	Government office	Kabupaten Bireun, Aceh Indonesia	Bireuen
+5.20036	96.70861	11	School	SMA Negeri 2 Bukit Beuner Meuria	JL. Tritit Simpang 3 Bener Meuria, Bireuen
+5.20037	96.76945	26	Health	Istana Lebah Madu	JL. Jangka Dua, Lr. Raja Diayon, Ds. Matang Mesjid, Kec. Peu
+5.20037	96.76945	3	Travel	Blang Mane Peusangan Selatan Bireuen	Jl. Al Muslim Km.15, Kecamatan Peusangan Selatan
+5.20037	96.76945	50	Other places	BLANG CUT Peusangan	Blang Cut. Kec. Peusangan. Kab. Bireun
+5.20041	96.76932	30	School	Almuslim University	Bireuen
+5.20047	96.70247	4	Restaurant	Paparon's Pizza	Jl. Raya Bireuen - Takengon
+5.20048	96.76980	14	Restaurant	Sate Matang Tubaka	Jalan Banda Aceh–Medan
+5.20048	96.76983	17	Cafe	Habiby Corner Coffee Shop	Jalan Medan-B. Aceh, samping SPBU Paya Meuneng
+5.20059	96.70232	45	Other places	Lazismu Bireuen	Jalan medan banda aceh tutu leupe simpang cureh kec kota jmu
+5.20059	96.77012	17	Restaurant	Resto- Habibie Matang Glp Dua	Bireuen
+5.20060	96.70124	45	Shop	Loren Jelita Perabot	Jalan Gayo 26 -28
+5.20067	96.77046	1	Park	KK Doorsmeer	Matang Sagoe, Peusangan, Kabupaten Bireuen, Aceh
+5.20068	96.70203	10	Pharmacy	Bahagia Toko	Jalan Ramai 27,Kota Bireuen,Jeumpa
+5.20069	96.70488	33	Shop	Tempel Ban Kasem Jaya	Bireuen
+5.20071	96.70296	1	School	Universitas Muhammadiyah Mahakarya Aceh	Jl. Gayo Simpang IV No.2
+5.20072	96.70697	39	Other places	Bank Aceh Syariah Bireuen | 08174921095	Jl Malikussaleh 12
+5.20075	96.70232	31	Car and motorbike	Zaki Suzuki Aceh	Jl.Banda Aceh - Medan, Bireun
+5.20081	96.70108	64	Other places	Kilang Padi	Jl Janka 1
+5.20082	96.75764	53	Other places	Warkop CELL	jalan cot ijue, Blang Rambong, Peusangan, Bireuen, Indonesia
+5.20084	96.70462	32	Other places	Terminal Kota Bireuen	Jalan Medan - Banda
+5.20095	96.71828	17	School	SMA Negeri 3 Bireuen	Unnamed Road
+5.20095	96.76957	17	Restaurant	Kutaraja	Bireuen
+5.20099	96.71090	18	Shop	Pondo Network	Jalan Irigasi Pasar Induk Cureh, Geulanggang Baro, Bireuen
+5.20111	96.70556	3	Mosque	Masjid Al-Amin	Jl. Medan - Banda Aceh
+5.20113	96.70364	17	Bank	Bank Aceh Cabang Bireuen	Jl. Sultan Iskandar Muda
+5.20113	96.70663	9	Cafe	Sukma Bangsa Bireuen's Canteen	Jalan Cot Keutapang
+5.20115	96.70245	48	Other places	Roxie Catshop	Jl. Tgk. Chik Ditiro No 11 simpang 4, Kota Bireuen (Arah Tak
+5.20123	96.70773	61	Other places	Madrasah Ibtidaiyah Negeri Alue Kuta	Jalan Mesjid 3
+5.20132	96.70272	41	Clinic	Praktek Drg. Sri Artati	Jalan Prof. A. Madjid
+5.20132	96.79886	8	Mosque	Masjid Sunnah At Taqwa Pante Gajah	Peusangan
+5.20137	96.70503	52	Other places	Pos Lalu Lintas Polres Bireuen	Jl. Lintas Sumatera
+5.20137	96.72308	22	School	TKIT Azkiya Bireun	Jln Banta Ahmad
+5.20141	96.70387	11	Cafe	Sagoe Kupi Bireuen	Jalan B.Aceh - Medan Depan Terminal Lama Bireuen
+5.20141	96.70479	17	Government office	Telkom Bireuen	Jalan Banda Aceh - Medan
+5.20141	96.70497	8	Shop	Ori Cell	Jalan Banda Aceh-Medan 5
+5.20143	96.70296	6	Cafe	Sp4 Kupi Bireuen	Bireuen
+5.20143	96.70798	14	Shop	Blackstreet ID Distro	jalan medan-banda cureh
+5.20143	96.76861	15	Restaurant	Mie Paknek	Jalan Bireuen-Batas Kota Lhoksumawe
+5.20143	96.78915	14	Restaurant	Matang Glp Dua Menasah Timu	Bireuen
+5.20144	96.70316	4	Shop	Mexico Electronic	Jl. Medan - Banda Aceh No.9
+5.20144	96.70346	51	Car and motorbike	Rahmat Motor	Jl. Medan - Banda Aceh No.5
+5.20144	96.70709	21	Pharmacy	Apotek Az-Zahra	Jl. Sultan Malikussaleh No.35
+5.20144	96.78900	44	Other places	Pustaka Guahira	Jl. Jangka No.130B
+5.20145	96.70700	23	Shop	ICC Bireuen	Jalan Medan-B.aceh geulanngang gampong
+5.20146	96.70422	20	Restaurant	Toko Kue Union Baru	Jl. Medan - Banda Aceh
+5.20146	96.70688	30	Shop	Juang Karya Bireuen	Jl. Medan - Banda Aceh
+5.20147	96.70318	14	Cafe	D'Banta Coffee Premium	Jl. Medan - Banda Aceh
+5.20149	96.70264	35	Restaurant	RM Amanda Ayam Pop	Jl. Medan - Banda Aceh No.5
+5.20150	96.70719	31	Other places	MTsN Model Gandapura	Jalan Medan - Banda Aceh
+5.20151	96.72626	14	School	Universitas almuslim	Matang glp dua
+5.20154	96.70151	19	Hotel	Hotel Fajar	Jalan Medan - Banda Aceh 47
+5.20154	96.70206	7	Bank	Bank BRI Cabang Bireuen	Utama, Jalan Jati 533
+5.20154	96.70599	6	Shop	Studio One Ponsel	Jl. Malikussaleh No.27
+5.20155	96.70512	5	Shop	Amdacell	Jalan Medan - Banda Aceh No.285/9, Simpang Arjun, Depan Telk
+5.20155	96.70562	20	Cafe	Rumoh Kupi	Bireuen
+5.20156	96.70546	32	Shop	G2 Cell & Xiaomi Shop	Jl. Medan - Banda Aceh
+5.20157	96.70473	15	Bank	Bank Bca Kcp Bireuen	Jalan T Nyak Arif
+5.20157	96.70535	62	Other places	Pair Ponsel	Jl. Prof. A. Majid Ibrahim No.2
+5.20157	96.70547	27	Restaurant	Sate matang	Jl. Medan - Banda Aceh
+5.20157	96.70601	31	Hospital	drg.Mikail: Klinik Gigi Ibnu Sina	Jl. Lintas Sumatera
+5.20158	96.70542	3	Cafe	Bina Ata Kana	Jl. Medan - Banda Aceh No.1
+5.20159	96.70176	3	Shop	Optik Malawe	Jln. Sultan Iskandar Muda No.03
+5.20160	96.70161	27	Bank	BSI KCP Bireuen 1	Jl. Iskandar Muda No.102
+5.20161	96.70415	58	Other places	Wareh Nagasari Bireuen	Jl. Ps. Ikan Lama No.2
+5.20161	96.70615	22	Cafe	Publik Kopi	Unnamed Road
+5.20163	96.70402	5	Shop	Zona Cellular	Jalan Lintas Banda Aceh - Medan
+5.20164	96.70479	31	Beauty and barber	Lilis Salon	Jl. Mawar
+5.20165	96.70118	15	Cafe	Warkop Atra Juang	Bireun Meunasah Capa Juang City
+5.20167	96.70382	12	Cafe	Ariee Kupie	Jl. H. Abubakar
+5.20168	96.70129	23	Cafe	Atra Juang Kupi	Jalan Medan - Banda Aceh
+5.20170	96.70834	6	Shop	Salwa Florist	Jl. Medan - Banda Aceh
+5.20171	96.70033	5	Shop	Mitra 96 Bireuen	Depan Lapangan VOA, Jl. Medan - Banda Aceh
+5.20173	96.70055	38	Other places	Astakari	Geulanggang teungoh Kota Juang Kabupaten Bireuen Aceh
+5.20173	96.70349	12	Cafe	Uroe Malam	Jl. Pasar Lama
+5.20173	96.70542	11	Minimarket	Optik Tiara	8f6556604666cc6
+5.20174	96.70226	16	Bank	Bank Negara Indonesia	Jalan Rel Kereta Api, Geudon, Kota Juang, Bireuen, Nanggroe
+5.20176	96.70039	23	School	SD Islam Kuttab	SD Islam Kuttab Cot Gapeueh Dusun Tgk. Diibu, Desa Bireuen M
+5.20179	96.70111	14	Restaurant	Sate Geuregoek Bireun	Bireuen
+5.20180	96.70191	13	Shop	Master Toys	Jalan Sultan Iskandar Muda No. 692 Simpang 4 Bireuen
+5.20180	96.70468	44	Shop	Apple Shop Bag Collection	Jl. Mawar
+5.20181	96.70161	22	Shop	Toko A. Rahman	Jl. Medan - Banda Aceh
+5.20181	96.70772	33	Shop	Haritsa Babyshop	Jl. Bireuen
+5.20182	96.70220	38	Other places	Bundaran Simpang Empat	Bireuen
+5.20183	96.70170	61	Other places	FIFGROUP Kios T Kota Juang Bireun	Jl. Medan - Banda Aceh
+5.20183	96.70309	0	Restaurant	Kfc Suzuya Mall Bireuen	Samping Kantor Pos, Jalan Sultan Malikul Saleh Sp. 4
+5.20183	96.70310	2	Shop	Suzuya Mall Bireuen	Jl. Malikussaleh
+5.20183	96.70512	1	Shop	C2P Pusat Service HP	Jl. Prof. A. Majid Ibrahim No.4
+5.20184	96.70118	24	Shop	Elite Ponsel	Jl. Lintas Sumatera
+5.20185	96.70776	37	Other places	CUT LENY RIAS Pengantin	BIREUN, ACEH
+5.20185	96.70779	54	Travel	Kasturi Travel	Jl. Medan - Banda Aceh
+5.20186	96.70083	32	Shop	Mega Baru Grosir	Jalan Bireuen-Batas Kota Lhoksumawe
+5.20189	96.70074	22	Cafe	VOA Kupi	JL. Medan - B. Aceh, No. 71, Juang
+5.20190	96.70286	14	School	SD Negeri 8 Simpang Mamplam	Jalan Ramai 26
+5.20192	96.70094	5	Restaurant	RM. Minang Raya	Jl. Medan - Banda Aceh
+5.20192	96.70130	22	Bank	Bank Aceh, Cab. Bireuen	Jalan Sultan Iskandar Muda
+5.20192	96.70528	39	Other places	Afkar Smartphone	Jalan Prof. A. Majid Ibrahim
+5.20194	96.70219	33	Other places	PT Pegadaian Syariah (Cabang Bireuen)	Jl. Kolonel Husein Yusuf No.1
+5.20196	96.70231	30	Restaurant	King Fried Chicken	Jl. Kolonel Husein Yusuf
+5.20196	96.70813	33	Car and motorbike	Alfa Motor	Jalan T.Ubiet Geulanggang Gampong
+5.20198	96.70536	41	Shop	All Smartphone	Jl. Prof. A. Majid Ibrahim
+5.20198	96.72371	34	Other places	Gedung SKB Bireuen	Bireuen
+5.20199	96.70182	4	Cafe	Warkop Indaco Baru	Jalan Andalas 49
+5.20199	96.70867	4	Cafe	Rileks Coffee	Jalan Banda Aceh—Medan
+5.20200	96.70200	29	School	Paud Nurul Fata	Jl. Cut Meutia No.633
+5.20201	96.70023	17	Cafe	Sagoe Voa Coffee	Bireuen
+5.20201	96.70235	68	Other places	2P Bireuen	Husen Yusuf, Jl. kol katamso
+5.20202	96.70854	9	Shop	Solusindo Computer	Jalan Sultan Malikussaleh Medan B. Aceh Cureh No. 15
+5.20204	96.70460	13	Restaurant	Mie Limpak	Jalan Mawar Kota Bireun Kota Juang
+5.20207	96.70253	35	Cafe	Frost Ice Cream	Pos Nongkrong, Sp.IV Bireuen
+5.20209	96.70219	9	Cafe	DCoffee Break	Bireun City Juang City
+5.20212	96.70426	24	Government office	Kantor Pajak Pratama Bireuen	Jalan Medan-Banda
+5.20212	96.70469	46	Car and motorbike	Kubota	Jalan Mawar Kota Bireun Kota Juang
+5.20213	96.70476	61	Car and motorbike	Prima motor	Jl. Mawar
+5.20213	96.70518	47	Shop	Star Lem	Jl. Prof. A. Majid Ibrahim
+5.20216	96.78487	53	Other places	SD Negeri 16 Peusangan	Matangglumpangdua, Meunasah Dayah
+5.20218	96.70899	61	Other places	AW Advertising	Bireuen
+5.20220	96.70415	39	Beauty and barber	Tukang Pangkas Mahkota	Jalan Pasar Ikan Lama No. 27
+5.20221	96.76638	47	School	Simpang Ummulqura	Jl. Raya Nasional Jl. Lintas Sumatera
+5.20222	96.71164	34	Car and motorbike	Petronas Azis Motor	Jl. Medan - Banda Aceh
+5.20223	96.70260	42	Cafe	Pos Jus	B.Aceh - Medan
+5.20226	96.70261	27	Shop	Pos Cell	DI SAMPING KANTOR POS / POS NONGKRONG BIREUEN
+5.20226	96.79733	13	School	RA At-Taqwa	Jl. Masjid At-Taqwa Pante Gajah Kec. Peusangan
+5.20227	96.72101	8	Cafe	Andini Cafe Shop	Bireuen
+5.20232	96.70230	20	Restaurant	Warung rajafad	Unnamed Road
+5.20232	96.70502	39	Other places	Funland	Jl. T. Nyak Arief No. 227
+5.20236	96.70081	45	Shop	Cinta Ilmu Toko	Jl. PHR - Voa No.643
+5.20236	96.70232	4	Restaurant	Nasi Bebek AYAH DOLY	Jl. Kolonel Husein Yusuf
+5.20238	96.70234	14	Cafe	Sp.4 bireun	jln medan bnda aceh
+5.20239	96.71243	4	Hotel	djarwalhotel_	Jalan Medan Banda Aceh
+5.20240	96.70391	4	Shop	Toko Aqsa	Jl. H. Abubakar
+5.20241	96.71426	16	Mosque	Masjid Jami' Al-Ikhlas	Jalan medan-b.aceh
+5.20244	96.70431	8	Shop	TOKO RIMO	Jl. Ramai
+5.20245	96.71122	7	Cafe	Oslo Coffee and Meal	Jl. Medan - Banda Aceh
+5.20246	96.70238	14	Restaurant	Warung Habiby	Jalan Gayo Alun Alun Kota Juang
+5.20246	96.78903	14	School	Perpustakaan Guahira	Jalan Jangka 130
+5.20247	96.70258	4	Shop	Swiss Ponsel	jalan kol zein yusuf
+5.20247	96.71146	39	Other places	Yayasan AGC	Jalan Medan-Banda Aceh 1
+5.20247	96.71146	44	Other places	Bakso Mas Rian	Jalan Elak Geulanggang Gampong Kota Juang
+5.20247	96.71296	2	School	Yayasan Askafia	Jln.Medan Banda Aceh Geulanggang Kota Juang Kab Bireuen Aceh
+5.20248	96.70264	4	Shop	Juragan Handphone Second	Jl. Kolonel Husein Yusuf
+5.20248	96.71291	16	Shop	Simbadda	Jalan Lintas Medan - Jalan Banda Aceh Geulanggang Teungoh Ko
+5.20249	96.70500	4	Restaurant	AON Resto	Jl. Ramai No.26
+5.20250	96.70033	47	Shop	M Nur S.A.G	JL. Pasar Tingkat No.697
+5.20250	96.70266	14	Shop	ASC Service HP Bireuen	Jalan Kolonel Husein Yusuf 6
+5.20250	96.70305	25	Beauty and barber	Duta cosmetic	Jl. Ramai No.22
+5.20250	96.70377	2	Shop	𝗠𝗢𝗗𝗘 𝐒𝐓𝐎𝐑𝐄	Jl. Ramai No.28
+5.20251	96.70335	7	Shop	Toko Rakan Jaya Elektronic	Jl. Ramai No.22
+5.20251	96.70470	5	Cafe	Cekka Kopi	Jl. Mawar
+5.20251	96.70538	18	Beach	Pantai Laut Samudra Aceh	Kuala Raja
+5.20252	96.70240	27	Cafe	BOSS Coffee	Jalan gayo
+5.20252	96.70342	30	Shop	Bina Guna	Jalan Ramai 18
+5.20252	96.70396	18	Car and motorbike	Juang jaya mobil	Jln medan banda aceh CUREH BIREUEN
+5.20252	96.70396	43	Other places	RSU Telaga Bunda 2 Cot Gapu	Jln. Banda Aceh - Medan
+5.20252	96.70396	71	Car and motorbike	Inspirasi Outfit	Jalan medan banda aceh
+5.20253	96.71173	39	Shop	Rangkang Store	Jl. Banda Aceh - Medan, Kompleks Bengkupi Geulanggang
+5.20254	96.70503	37	Shop	Endorse Store	Jl. Ramai No.26
+5.20256	96.70885	12	School	Institut Agama Islam Bireuen	Paya Lipah
+5.20257	96.70885	41	Other places	Jabal Pinus	Paya Meuneng
+5.20258	96.70233	36	Restaurant	RM Suwo Minang	Jl. Kolonel Husein Yusuf
+5.20258	96.70261	26	Restaurant	Mekar Indah House Ware	Jalan Ramai 2
+5.20258	96.70865	35	Other places	Gunung Alimun Aceh	Gunung Sala
+5.20258	96.71230	21	Restaurant	Rumah Makan Tigo Putra	Jl. B.Aceh - Medan
+5.20259	96.71392	4	Hotel	djarwalhotel_	Jalan Medan Banda Aceh
+5.20260	96.70396	33	Shop	Toko Mega Baru	Jl. Ramai
+5.20261	96.70128	42	Cafe	Dagang Sepakat Indah	Jl. Cut Meutia No.633
+5.20262	96.70110	1	Restaurant	Penang Market	Jalan Listrik 650
+5.20262	96.70129	27	Shop	NA Underwear	Jl. Cut Meutia No.633
+5.20262	96.70506	61	Other places	Buble bar	Jalan Mawar
+5.20264	96.71847	47	Other places	MA Muhammadiyah Bireuen	Geulanggang Baro Komplek Mesjid Taqwa Muhammadiyah Bireuen
+5.20265	96.70274	6	Pharmacy	Apotek Mitra	Jl. Ramai No.7
+5.20265	96.71389	3	Restaurant	Ayam Penyet Cak Soleh	Jalan Medan Banda Aceh Geulanggang Teungoh Kota Juang
+5.20267	96.70283	15	Cafe	Cita Rasa	Jl. Ramai No.02
+5.20267	96.71180	44	Beauty and barber	Divo Salon	Geulanggang Gampong Juang City
+5.20268	96.70902	15	Mosque	Mesjid Agung Sasaniah Champia	Jl. AbiyaDoktor Bireuen, Aceh
+5.20268	96.70961	7	Government office	Kantor BNNK Bireuen	Bireuen
+5.20270	96.71293	4	Shop	Bireuen Pet Care	Jl. Medan - Banda Aceh
+5.20273	96.71326	8	Cafe	Warkop Alakadar	Jl. Lintas Sumatera
+5.20274	96.70111	33	Other places	Sate Tumin	Jalan Pasar Bertingkat
+5.20274	96.70480	6	Restaurant	Bread Top Bireuen	Jl. Mawar
+5.20275	96.70165	39	Shop	Warna Kids Bireuen	Jl. Cut Meutia No.637
+5.20275	96.70172	5	Shop	Toko Ichlas	Jl. Cut Meutia No.633
+5.20275	96.70546	17	Restaurant	Pho Pho 98	Jl. Ramai No.26
+5.20276	96.70174	4	Shop	Junior kids	Kota bireuen kec kota juang kab bireuen, Jl. Cut Meutia
+5.20276	96.71400	37	Shop	Ibnu Asyir Madu Hutan Asli	Bireuen
+5.20277	96.70072	27	Cafe	Warung Kopi Nikmat	Jl. Listrik No.642
+5.20277	96.71916	28	School	Pontren Muhammadiyah Boarding School Bireuen	Jl. Putro Bungsu
+5.20278	96.70305	3	Shop	Rakan Digital	Jalan Ramai 16
+5.20282	96.70098	6	Shop	Putri Duta Perabot	Jl. Cut Meutia No.633
+5.20283	96.72023	37	Restaurant	Rumah Makan dan Catering Kuliner Bireuen	Jln Teratai
+5.20285	96.70150	30	Shop	Mega Perabot Toko	Jl. Listrik No.647
+5.20287	96.70516	14	Cafe	Warkop Sagoe Dewi	Simpang Jl. Ramai
+5.20289	96.70213	41	Pharmacy	Asli Toko	Jalan Ramai 57
+5.20289	96.70402	71	Other places	Vita Tex	Jalan Andalas, Kota Bireun
+5.20290	96.70454	7	Cafe	Kitamura	Jalan andalas
+5.20291	96.70237	39	Cafe	Warkop Tenang	Jalan Gayo
+5.20292	96.70215	63	Beauty and barber	Evan Salon	Jl. Ps. Ikan Lama
+5.20292	96.70477	35	Cafe	Putra Espresso	Jalan Andalas Kota Bireun Kota Juang
+5.20293	96.70395	32	Other places	Bireuen Muda Tailor	Jl. Andalas
+5.20296	96.70070	18	Shop	Toko Putra Jaya Bireuen Jln.pasar Bertingakat	Bireuen
+5.20297	96.70344	8	Sport	Pakisco STD	Depan tugu
+5.20297	96.71499	5	School	SMK Kesehatan Muhammadiyah	Jalan Medan-Banda Aceh 3
+5.20298	96.70006	35	Shop	Toko baju anak	Jalan Lapangan voa
+5.20298	96.70242	43	Other places	Tugu "Monas" - Kota Juang - Bireuen- Aceh	Bireuen
+5.20298	96.70340	41	School	Sekolah Menengah Kejuruan Kimia	Jl. Ramai No.26
+5.20299	96.73913	49	Other places	Senja Indah	Jalan paya kareueng Desa Cot Girek Kec. Peusangan
+5.20300	96.70641	58	Other places	Sonya Manis PT Radio	Jalan Pemuda 15
+5.20303	96.71654	3	Government office	Dinas Pupr Bireuen	Geulanggang Teungoh Kota Juang
+5.20305	96.70383	25	Hotel	The Pade hotel	Banda Aceh
+5.20306	96.70497	10	Cafe	Login Container Coffee	Jalan Andalas, Kota Bireun
+5.20307	96.70467	14	Cafe	Indaco Baru	Jl. Andalas
+5.20307	96.70473	23	Restaurant	Chicken Station	Jl. Andalas
+5.20307	96.70532	18	Church	GMI Eben Haezer Bireuen	Jalan bengkel
+5.20309	96.70421	17	Pharmacy	Apotik Paten	Bireun City Juang City
+5.20310	96.70351	42	Restaurant	Mie Bumbu Kacang Wakni	Jalan Bakti 30
+5.20310	96.70441	9	Shop	Sabar	Jl. Andalas No.57
+5.20311	96.70271	45	Sport	Sentosa	Jl. Andalas
+5.20312	96.70150	66	Other places	Strategis.id Aceh	Jln Laksamana Malahayati
+5.20312	96.70287	19	Restaurant	Mie Ayam Hoki Bireuen	Jl.T.Hamzah Bendahara; Depan Meunasah Kulaa Batee Bireuen. A
+5.20312	96.70324	45	Shop	Nila Permata	Jl. Andalas No.26
+5.20313	96.70318	67	Other places	Matcha Mood	Jalan Bakti 18
+5.20313	96.71929	58	Car and motorbike	Ucot Doorsmeer	JL Medan - Banda Aceh, Cot Gapu
+5.20314	96.70300	33	Other places	Telaga Parfume	Jl. Andalas No.16
+5.20314	96.70323	35	Shop	Toko Mas TIARA baru	Jalan Andalas panglima polem 19
+5.20314	96.70396	9	Cafe	Gayoeng Kupi	Jl. Andalas
+5.20315	96.70299	32	Shop	Toko KANA Plastik	Jl. Andalas T. Panglima Polem No.16
+5.20315	96.70302	2	Cafe	Warkop Ulee Gajah	Jl. Andalas T. Panglima Polem No.18
+5.20315	96.70386	60	Other places	NN Tex	Jalan Andalas, Kota Bireun
+5.20316	96.70309	30	Restaurant	Mie Ulee Gajah	24211, Bireuen, Indonesia
+5.20318	96.70230	10	Shop	86 Toys	Jl. Jati
+5.20322	96.70471	16	Restaurant	Rex Rel Bireuen	Jalan Rel Kereta Api
+5.20323	96.70102	51	Other places	Ruang rawat bedah RSUD dr. Fauziah Bireuen	Jalan T. Hamzah Bendahara
+5.20325	96.71625	32	Sport	J&T Cargo Bireuen	Jl. Medan-Banda Aceh, Gelanggang Teungoh, Kec. Kota Juang, K
+5.20326	96.70296	10	Beauty and barber	Roma Cosmetik	Jl. Andalas No.15
+5.20327	96.70121	34	Shop	Utama cosmetik salon & barber	Jl. Jati No.533
+5.20329	96.71752	23	Shop	ASD Mart	Jalan Sultan Iskandar Muda 9
+5.20334	96.70535	8	Church	Gereja Methodist	Jalan Profesor Jalan Prof. A. Majid Ibrahim 100
+5.20335	96.70610	40	Shop	Ramayana	Jalan Matang Glumpang Dua No.253
+5.20337	96.70699	14	Cafe	Nocturnal	Jl. pemuda
+5.20339	96.70718	51	Other places	Berkah Laundry Bireuen	Bireuen
+5.20340	96.70106	7	Shop	Toko Mis B	JL. Pang Deurih Jl. Jati No.27
+5.20340	96.70119	31	Shop	Miswar	Jl. Jati No.532
+5.20342	96.70525	26	Church	Vihara Buddha Bireuen	Jl. Rel Kereta Api No.88 90, RW.92
+5.20342	96.78661	7	School	SD Negeri 16 Peusangan	Jln.Tgk Di Hagu Meunasah Dayah
+5.20344	96.70228	7	Cafe	Ratu Baru	Bate Kureng
+5.20344	96.70255	48	Other places	juang_gym_bireuen_18	Bireuen
+5.20345	96.70508	35	Hotel	Penginapan BERLIAN	Jl. T. Chik Peusanga
+5.20348	96.70238	12	Shop	Setia Karpet	Jl. Kolonel Husein Yusuf
+5.20348	96.71722	48	Other places	DPD KNPI Kabupaten Bireuen	Jl. Medan - Banda Aceh
+5.20349	96.70233	16	Shop	Najwa ponsel	Ruko Setia Karpet 2, Jl. Kolonel Husein Yusuf No.4
+5.20349	96.70431	61	Other places	Sate Tumin	Jalan Pasar Bertingkat
+5.20351	96.70406	14	Restaurant	Dhapu Sate Apa Muh (Sate H. Syam)	Jl. T. Chik Peusanga
+5.20351	96.71780	34	Other places	Pengadilan Negeri Bireuen	Bireuen
+5.20352	96.71833	14	Car and motorbike	Dialer mobil suzuki aceh	Bireuen
+5.20354	96.70676	4	School	Darul Abrar Bireuen	Jalan Pemuda 35
+5.20356	96.70718	35	Cafe	satupintu	Jl. Pemuda No.45
+5.20356	96.71765	40	Other places	Madu Alam Darussalam	ASDC Building, Jl. Sultan Malikussaleh
+5.20357	96.70261	53	Other places	Fkc syariah aceh	Kota Bireun Kel., Kota Juang, Bireuen, Indonesia
+5.20358	96.71757	16	Government office	BNN Kabupaten Bireuen	Jl. Dayah Darul Istiqamah No. 66, Geulanggang Gampong
+5.20359	96.70049	34	Car and motorbike	Dealer Suzuki Juwita Bireuen	Jalan Medan - B.Aceh Kota Bireuen
+5.20360	96.70241	9	Cafe	De Faree Coffee	depan pendopo, Jl.kol husen yusuf I No.01
+5.20361	96.70599	29	Attraction	Museum Kota Lhokseumawe	Bireuen
+5.20364	96.71861	19	Car and motorbike	PT Armada Banda Jaya	Jl. Raya Medan - Banda Aceh, Matang Glumpang 2
+5.20365	96.71752	58	Other places	ASD Cooperative Building	Jalan Lintas Medan Jl. Medan - Banda Aceh
+5.20367	96.70487	22	Restaurant	Burger Presiden	Jl. Yoesoef Bahroen
+5.20367	96.71859	18	Car and motorbike	Suzuki Armada ACEH	Simpang BTN, Cot Gapu
+5.20368	96.70382	40	Other places	Rek Kota Bireuen	Rek Bireuen
+5.20368	96.70518	7	Restaurant	RM Padang Pak Jal	Jl. Yoesoef Bahroen
+5.20369	96.70497	21	Minimarket	Subaru Swalayan	Jalan langgar
+5.20372	96.70168	2	Pharmacy	Apotek Kimia Farma	Jl. T. Hamzah Bendahara No.19-21
+5.20372	96.70361	31	Other places	Rex Kota Juank	Jalan Langgar
+5.20373	96.70161	8	Restaurant	Lili Coffee & Bakery	Jalan T Hamzah Bendahara
+5.20373	96.70168	61	Other places	dr.Junita,Sp.PD	Jl. T. Hamzah Bendahara No.19
+5.20373	96.70190	0	Car and motorbike	Honda 88 Bireuen	Jalan T Hamzah Bendahara 44
+5.20374	96.70171	34	Other places	Nadine 88 Medical Aesthetic	Jl. T. Hamzah Bendahara No.10
+5.20375	96.70121	39	Restaurant	SATE PADANG Agustiar Amir	Jl. T. Hamzah Bendahara
+5.20376	96.70524	7	Restaurant	Mie Pangsit Apilin	Jl. Yoesoef Bahroen
+5.20377	96.70518	8	Cafe	WD Coffe and Resto	Jl. Yoesoef Bahroen
+5.20378	96.70116	21	Cafe	Warung kopi-mochas	Jalan T Hamzah Bendahara 26
+5.20378	96.70116	7	Cafe	Chekdun Coffee Shop	Jalan T Hamzah Bendahara 26
+5.20379	96.70031	33	School	TK Hasanul Basri	JL. Cot Jabet, No. 11, Gandapura
+5.20379	96.70033	27	School	TK Raudhatul Hasanah	Bireuen
+5.20379	96.71730	62	Other places	Aceh Media Digital	Jl. Medan - Banda Aceh
+5.20380	96.70058	9	Mosque	Meunasah Kulah Batee	Bireun City Juang City
+5.20380	96.70113	5	Hotel	Nanggroe Aceh Darussalam	Provinsi Nanggroe Aceh Darussalam
+5.20381	96.70107	14	Shop	Octopus Vapor Bireuen	Jalan T. Hamzah Bendahara
+5.20382	96.70167	35	Cafe	Local Coffee	Jl. T. Hamzah Bendahara
+5.20383	96.70090	19	Cafe	Coffee.in Roastery	Jl. T. Hamzah Bendahara
+5.20383	96.70262	22	Cafe	Gloria Coffeeshop	aceh
+5.20385	96.70024	14	Cafe	Kuba Kupi	566 Jalan Jati
+5.20385	96.70396	9	Shop	Maktabah Dayah Aceh	Jl. Yoesoef Bahroen
+5.20386	96.71281	65	Other places	Rumoh Bekam Ruqyah Bireuen	Bireuen
+5.20386	96.71580	33	School	Sempoa SIP Bireuen	Jln. Medan Banda Aceh, Gampong Geulanggang Tengoh, Kecamatan
+5.20387	96.70978	8	School	Darul Istiqamah	Jalan Rel Kereta Api 6
+5.20390	96.70419	12	Mosque	Meunasah Kota Bireuen	Jl. Yoesoef Bahroen
+5.20390	96.71773	6	Shop	yamani.store.bireuen	Yamani Store, Jl. Medan - B.Aceh (Depan Kantor Dinas PU/Pant
+5.20391	96.70119	17	Cafe	Warkop UK88 Bireuen	Bambe Driyorejo
+5.20393	96.70116	16	Beach	Pantai Laut Samudra Aceh	Kuala Raja
+5.20393	96.70116	21	Mosque	Masjid Badrussalam	Cot Gapu
+5.20393	96.70116	63	Other places	Buble bar	Jalan Mawar
+5.20397	96.70103	31	Hotel	Hotel emerald garden,medan	Bireuen
+5.20399	96.70374	27	Other places	Alun-Alun Kota Juang	Jalan T. Hamzah Bendahara
+5.20401	96.70311	2	Bank	Bsi Kc Bireun	Jl. T.H Chik-Johan Alamsyah No. 1
+5.20406	96.70062	2	Cafe	GRAND Coffee	Jl. Mayjend Jl. T. Hamzah Bendahara
+5.20406	96.71051	6	School	Dayah Darul Khairat	Jl. Pemuda
+5.20407	96.70064	28	Restaurant	Pho2 98	jln bengkel no:175 d/t
+5.20407	96.70064	29	Shop	DPONSEL	dponsel
+5.20407	96.70064	38	Other places	RN SPA	jln. ali basyah sp. adam batre bireun
+5.20407	96.70064	7	Shop	Cv. Helmi Teknik Steel - Bengkel Las	juli meunasah tambo,juli,bireuen,aceh
+5.20407	96.70086	32	Restaurant	Bakso Zidan	Jl. T. Hamzah Bendahara
+5.20409	96.70078	67	Other places	Umuda di Yueb Bak Mee	Jl. T. Hamzah Bendahara
+5.20411	96.70034	44	Bank	Bank Aceh Syariah Cabang Bireuen	Jalan T Hamzah Bendahara 44
+5.20412	96.70042	7	Shop	Toko Niar Bros and Florist	Jl. T. Hamzah Bendahara
+5.20413	96.70085	36	Restaurant	Es Kelapa Muda	Jalan T. Hamzah Bendahara
+5.20414	96.70145	59	Other places	Dinas.Pendidikan dan Kebudayaan	Bireuen
+5.20415	96.70084	18	Restaurant	Nasi uduk pondok indah	24211, Bireuen, Indonesia
+5.20415	96.70084	23	Government office	Gampong Bireuen Meunasah Teungku Digadong	Jl. Gayo KM 1 Kota Juang Bireuen Nanggroe Aceh
+5.20415	96.70084	29	Cafe	takkat.coffee	Bireuen
+5.20415	96.70084	29	Restaurant	Mie Ulee Gajah	24211, Bireuen, Indonesia
+5.20415	96.70084	36	Other places	Bakso 88 bireuen	24211, Bireuen, Indonesia
+5.20415	96.70084	51	Other places	PT Kenaf Diwana Sanjaya	Bireuen
+5.20415	96.72001	1	Hospital	RSU Jeumpa Hospital	Jl. Medan - Banda Aceh No.Km. 220, RW.No. 102
+5.20418	96.71166	31	Shop	Konter Khairul Cell	Jln. Rel kereta api
+5.20419	96.71995	12	Cafe	Canopy Cafe	Jl. Medan - Banda Aceh No.100
+5.20423	96.79281	17	Beach	Pante Gajah, Peusangan, Bireuen	Bireuen
+5.20424	96.71817	30	Other places	PT PLN ULP Bireuen	Jalan Medan - Banda Aceh Cot Gapu
+5.20427	96.70318	36	School	Uptd Sdn 1 Bireuen	Jl. Andalas No.4
+5.20427	96.70332	39	Other places	Zain Property Bireuen	Jl. Laksamana Malahayati, Pulo Kiton, Kec. Kota Juang
+5.20427	96.71146	24	School	Zaweeya Islamic Center	Geulanggang Teungoh
+5.20429	96.75758	4	Hospital	Puskesmas Cot Ijue	Gampong Baroh Peusangan
+5.20440	96.70256	9	Government office	Meuligoe Bireuen	Alun-alun Kota Bireun
+5.20454	96.70380	41	Other places	Kantor Sekretariat Gampoeng Bandar Bireuen	Jl. Bakti Bandar Bireuen
+5.20455	96.70296	32	School	SD N 21 Bireuen	JL Laksamana Malahayati, Kampung Baru Kota Juan
+5.20464	96.70190	28	Shop	Tasbih & Gelang Karomah	Jln.Juli-Takengon, Sp Jambu Merah Km 2,8 ( Juli Meunasah Jok
+5.20471	96.70234	9	Government office	DPKP Kab. Bireuen	Bireuen
+5.20477	96.78551	45	Shop	Nasrudin	Bireuen
+5.20490	96.70348	39	School	SD Negeri 5 Bireuen	Jl. Malem Diwa, Desa Bandar, Jl. Bakti No.17 32
+5.20491	96.71179	26	Other places	SMPIT Muhammadiyah Bireuen Boarding School	Jl. Putro Bungsu Desa Geulanggang Teungoh Kec. Kota Juang Ka
+5.20491	96.71179	53	Other places	Kolenk jig fishing accesories	Jl. Karang Rejo no.12 Kel. Bandar Bireuen kec. Kota juang ka
+5.20491	96.71321	44	Shop	Riska Ananda	Geulanggang Tengoh
+5.20493	96.70274	14	Government office	Kantor DPRK Bireuen	Jl. Laksamana Malahayati No.1
+5.20498	96.72090	6	Sport	Stadion Cot Gapu Bireuen	Jalan Medan - Banda
+5.20500	96.70169	69	Other places	Kios cell servis hp | Bireuen	kutablang
+5.20500	96.70170	10	School	Universiti Al-Muslim Bireuen	Jln. Matangglumpangdua Peusangan
+5.20500	96.70170	11	School	Dayah Asy-Syafi'iyah	Blang Panjoe, Kecamatan Kutablang
+5.20500	96.70170	11	School	Madrasah Aliyah Negeri Jangka	Bugak Krueng - Jangka
+5.20500	96.70170	14	Shop	Toko DH Fotocopy	Jln Ujong Raja Desa Keude Tambue, Kec. Sp. Mamplam
+5.20500	96.70170	18	Restaurant	Uncle Bakso Lava	Jl. Medan-Banda Aceh, Desa Geurugoek
+5.20500	96.70170	21	Cafe	Warung kopi-mochas	Jalan T Hamzah Bendahara 26
+5.20500	96.70170	22	Shop	Bengkel IT Matangglumpangdua	Jln. Mon Eungkoet No. 4 Matangglumpangdua
+5.20500	96.70170	22	Sport	Maskot Nelayan 2	Jalan Ramai 15
+5.20500	96.70170	23	Restaurant	Pondok Wak yed	Kuala raja, kuala, Bireueun
+5.20500	96.70170	23	School	Gandapura Soccer School	Lapangan Utama Gandapura Jl.Medan-Banda Aceh Km241. Kecamata
+5.20500	96.70170	24	Hotel	Kota Juang Bireuen Aceh Indonesia	Bireuen
+5.20500	96.70170	26	School	IAI Al Aziziyah Samalanga	Samalangan
+5.20500	96.70170	33	Other places	Desa Cot Jrat,Kota Juang,Bireuen	Jl.Lintas BTN-TANOEH MIRAH
+5.20500	96.70170	35	Other places	KUA Jeumpa Bireuen	Jalan Banda Aceh-Medan KM 196
+5.20500	96.70170	36	Other places	Funland	Jalan T Nyak Arief 179
+5.20500	96.70170	47	Other places	Al Madinah Ro	JL. MEDAN-BANDA ACEH, BLANG BLADEH, KEC. JEUMPA BIREUEN
+5.20500	96.70170	48	Car and motorbike	joel jaya mobil	jln medan-B.aceh
+5.20500	96.70170	51	Other places	Lembah Gunung Geureudong	Bireuen
+5.20500	96.70170	51	Other places	Mandiri Kewirausahaan	Kampus IAI Almuslim Aceh
+5.20500	96.70170	54	Other places	SMP Negeri 2 Simpang Mamplam	Jalan Ujong Raja Desa Keude Tambue, Kec. Simpang Mamplam
+5.20500	96.70170	6	Cafe	Warkop Sedap Malam2	Jln. Medan ~ B. Aceh Ds. Geulanggang Teungoh Kec. Kota Juang
+5.20500	96.70170	6	School	SDN Negeri 8 Juli	Jalan Blang Barat,Juli Seutuy,Kecamatan Juli
+5.20500	96.70170	67	Other places	HMI Cabang Bireuen	Bireuen
+5.20500	96.70170	8	School	SMA Swasta NURUL ISLAM	Jalan Banda Aceh-Medan KM 202
+5.20500	96.70223	41	Other places	Aula Setda Kabupaten Bireuen Lt 3	Bireuen
+5.20500	96.70307	7	School	SD Negeri 3 Peudada	Blang kubu, Peudada
+5.20500	96.73700	37	Other places	Cot Girek, Peusangan, Bireuen	Bireuen
+5.20504	96.72149	3	Cafe	Purnama Coffee Shop	Jalan Lintas Medan - Banda
+5.20508	96.70271	16	Government office	Kantor Kecamatan Kota Juang	Jl. Laksamana Malahayati
+5.20509	96.72133	5	Hotel	Hotel Purnama Raya	Bireuen
+5.20510	96.71333	7	Restaurant	Nara Ayam Potong	Unnamed Road
+5.20518	96.70170	43	Other places	YPI darussa'adah teupin raya aceh cabang cot tarom baroh	cot tarom baroh
+5.20528	96.72251	54	Other places	Edi McDO and Partners Law Firm	depan SMUN1
+5.20532	96.70216	48	Other places	Pemadam Kebakaran Kabupaten Bireuen	Bireuen
+5.20533	96.70221	23	Restaurant	Zaraziq_cofferesto	Bireuen
+5.20544	96.72323	23	Government office	BPS Kabupaten Bireuen	Jalan Medan-Banda Aceh KM 215
+5.20545	96.70240	27	Restaurant	Samuti kota	gandapura
+5.20546	96.72334	35	Other places	Kantor Sim Polres Bireuen	Bireuen
+5.20548	96.72321	17	Restaurant	Bakso Ruwais	Jl. Lintas Sumatera
+5.20552	96.70268	29	Other places	Polsek Sektor Kota Juang Bireuen	Jl. Pendidikan Bireun
+5.20552	96.72201	5	School	SMA Negeri 1 Bireuen	Jl. Medan - Banda Aceh
+5.20553	96.72320	30	Cafe	Ruwais Kupi	Jl. Medan - Banda Aceh
+5.20553	96.72324	17	Cafe	Om Wari Coffee Ambassador	Jl. Lintas Medan - Jl. Banda Aceh
+5.20554	96.70277	48	Other places	Toko Biotani Aceh	Jl. Cot tufah - samuti. Desa Cot mane kec. Ganda pura Bireue
+5.20567	96.72513	32	Other places	Man Bireuen	Cot Gapu Juang City
+5.20571	96.72114	18	School	SMP Negeri 2 Bireuen	Bireuen
+5.20572	96.70334	22	School	TK Pertiwi	Bireuen
+5.20583	96.73138	13	Sport	Paya Kaneueng	Bireuen
+5.20585	96.70252	22	Government office	Dinas Perpustakaan dan Kearsipan Kabupaten Bireun	Bireuen
+5.20612	96.72581	42	Other places	Kejaksaan Negeri Bireuen	Jl. Medan - Banda Aceh
+5.20615	96.70725	40	Restaurant	Wak Doi	JL. Utama No.27
+5.20616	96.72810	15	Mosque	Masjid Al Mujahidin Mukim Geudong	Bireuen
+5.20619	96.76011	17	Restaurant	Bakso Gaul	Bireuen
+5.20622	96.70312	1	Hotel	Hotel Graha Buana	Jl. Laksamana Malahayati No.12
+5.20622	96.72827	5	Government office	Building Islamic Development	Jalan Malikussaleh
+5.20623	96.70289	10	School	SMP Negeri 1 Bireuen	Jl. Laksamana Malahayati
+5.20623	96.76240	45	Shop	Rayyaan. TB	JL. Cot Iju, No. 35, Bale Stoy, Peusangan
+5.20628	96.72659	19	Government office	Pemerintah Kabupaten Bireuen	cot gapu
+5.20630	96.72713	9	Government office	Pusat Pemerintahan Kabupaten Bireuen	Jl. Sultan Malikulssaleh Cot Gapu Kabupaten Bireuen
+5.20630	96.72714	43	Other places	Gampong Bireuen Meunasah Teungku Digadong Kota Juang Bireuen Aceh	prof ismuha
+5.20631	96.72715	19	Government office	BNN Kabupaten Bireuen	Jl. Dayah Darul Istiqamah No. 66, Geulanggang Gampong
+5.20632	96.72714	1	Restaurant	Ayam Penyet Presiden	jln. Medan - B. Aceh, Cot Gapu, (depan kantor Bupati), Kecam
+5.20637	96.73100	33	Sport	Lapangan Futsal Galacticos	sagoe
+5.20638	96.72702	25	Restaurant	Pesen.djajan	Bireuen
+5.20641	96.72696	5	Shop	Jagat Komputer	Jl. Medan - Banda Aceh
+5.20641	96.73121	33	Sport	Futsal Galacticos	sagoe
+5.20644	96.72775	2	Government office	Kantor Pertanahan Kabupaten Bireuen	Jl. Medan-Banda Aceh, Cot Gapu
+5.20650	96.70318	31	Other places	Gr’On Barbershop	Jl. Laksamana Malahayati depan SMPN 1
+5.20652	96.72366	34	Government office	Dinas Pengairan, Pertambangan dan Energi Kab. Bireuen	Jalan Cot Ijo 1
+5.20655	96.79156	21	Cafe	Crang Siroeng City	Peusangan
+5.20656	96.72840	5	Government office	Kantor Pelayanan Pajak Pratama	Jl. Medan - Banda Aceh
+5.20658	96.70203	41	Other places	Lapangan Kp Baru	Bireuen
+5.20663	96.72913	1	Government office	KPP Pratama Bireuen	Jalan Medan - Banda Aceh Cot Gapu Kota Juang
+5.20664	96.72816	-11	Gas station	SPBU 14.243.427	Jalan Medan–Banda Aceh
+5.20671	96.71673	2	Hospital	Jeumpa Hospital	Jalan Banda Aceh-Medan KM 220
+5.20693	96.76915	14	Shop	Aby Jaya Prabot	Gp Cot Keuranji
+5.20693	96.79891	7	Mosque	Masjid Jami Baitul Ghafur	Pante pisang, Peusangan, Bireuen, Nanggroe Aceh Darussalam
+5.20695	96.73083	17	Cafe	De Kontana Cafe	Cot Gapu Juang City
+5.20698	96.72163	9	School	SMK Negeri 1 Bireuen	Jalan Taman Siswa 2
+5.20706	96.75767	26	Government office	PPMG Wil.III Perwakilan Bireuen	Jalan Tanoh Mirah Cot Ieju Peusangan
+5.20707	96.72790	0	Gas station	SPBU Cot Gapu	Bireuen
+5.20711	96.70354	21	Shop	Daster Fenny	Jln.laksamana-malahayati setelah star hijab masuk lorong seb
+5.20713	96.71163	11	Shop	Jelita Perabot	Jalan Gayo 617
+5.20714	96.72459	49	Other places	Stadion Bola PSSB	Jalan Medan - Banda Aceh
+5.20718	96.72379	5	Government office	Kantor Kemenag Kab. Bireuen	Bireuen
+5.20723	96.72449	47	Other places	Cot Gapu Stadium	Jalan Medan - Banda Aceh No.Desa Cot Gapu Kota Juang
+5.20724	96.75880	27	Health	Edward Medical Center	Jl. Medan - Banda Aceh No.65
+5.20729	96.72639	4	Government office	Kantor Bupati Bireuen	Cot Gapu Juang City
+5.20745	96.72658	25	Government office	Inspektorat Kabupaten Bireuen	Bireuen
+5.20751	96.75811	1	Mosque	Masjid Baitul Huda	Cot Iju Peusangan
+5.20757	96.72581	12	Government office	Dinas Penanaman Modal Perdagangan Koperasi Dan UKM	Bireuen
+5.20758	96.73203	15	Cafe	Meuligoe HRD Coffee	Cot gapu Bireuen,jl Medan Banda Aceh
+5.20759	96.72636	20	Government office	Bagian Pemerintahan Umum Setdakab Bireuen	Jalan Medan–Banda
+5.20774	96.73142	8	School	STIKES Payung Negeri Aceh Darussalam	Jl. Lintas Sumatra
+5.20780	96.70258	5	School	MIN 12 Bireuen	Jl. Tgk Di Pulo
+5.20781	96.72385	28	School	SD Negeri 16 Bireuen	Bireuen
+5.20781	96.72666	6	Government office	Dinas Kependudukan dan Pencatatan Sipil Kabupaten Bireuen	Jl. Sultan Malikussaleh No.Km. 220
+5.20782	96.73240	1	Hotel	Hotel Meuligoe	Jl. Medan - Banda Aceh No.77
+5.20783	96.73167	14	Restaurant	Gading Coffee & Resto	Jalan Medan-Banda Aceh 165
+5.20786	96.70237	24	Restaurant	Basreng Aceh Store	Jl. Laksamana Malahayati. Desa, Pulo Kiton, Kec. Kota Juang
+5.20788	96.75528	42	Other places	Waterboom Cot Ijeu	Cot Iju
+5.20802	96.73173	1	Hospital	Klinik Mata Gading Bireuen	Jl. Lintas Sumatera
+5.20810	96.72434	30	Government office	Kantor Keuchiek Gampong Cot Gapu	Cot Gapu Juang City
+5.20813	96.72364	21	Mosque	Masjid Badrussalam	Cot Gapu
+5.20823	96.70818	59	Other places	Dayah Darul Inayah	Bireuen
+5.20838	96.73320	69	Other places	Muda Beujaya	Jl. Medan - Banda Aceh
+5.20842	96.72332	52	Other places	Kolam Renang Ceria Water Fun	Bireuen
+5.20847	96.70341	12	Health	Rs Avicenna Bireuen	RS. Avicenna Bireuen, Jl. Laksamana Malahayati No.Desa, Lhok
+5.20850	96.70338	24	Cafe	Cafe Gedung Putih	Jl. Laksamana Malahayati, Pulo Kiton, Kota Juang, Kabupaten
+5.20864	96.73705	54	Other places	Toko Besi Putra Delia	Jl. Medan - Banda Aceh No.km 222
+5.20866	96.73319	11	School	SD Negeri 02 Peudata	Jl. Medan - Banda Aceh
+5.20868	96.75554	24	Restaurant	Jambo Mie Adi	Bireuen
+5.20878	96.73238	42	Beauty and barber	vende_clinic	Jalan Medan-Banda Aceh 165
+5.20900	96.75600	38	Other places	Cot Ieju	Bireuen
+5.20927	96.75253	56	Other places	Kantor Yayasan Searah Cita Nusantara (SCN)	Jalan Medan - Banda Aceh, Desa Cot Buket, Kec. Peusangan
+5.20963	96.73917	39	Sport	RR SmartPay + J&T	Jalan Panglima Muda
+5.20968	96.73914	33	Minimarket	Depot Air Quarasa	Jalan Panglima Muda
+5.20977	96.73895	14	Cafe	Warung Kopi Duakana	Jalan Medan-Banda Aceh KM. 220
+5.20979	96.70538	33	Restaurant	Dapur Pak Cik	Unnamed Road
+5.20980	96.70003	17	Restaurant	Pizza House Bireuen	Bireuen
+5.20982	96.74979	31	Other places	Polres Bireuen	Jl. Medan - Banda Aceh
+5.20983	96.72687	35	Cafe	Bestie	Jalan Elak Desa, Cot Gapu
+5.20990	96.73967	14	Restaurant	Depot Air Minum Quarasa	Jalan Banda Aceh–Medan
+5.20999	96.73345	4	Cafe	Ayah Kupi	Rest Area, Jalan Elak
+5.21024	96.73558	39	Car and motorbike	Doorsmer Sagoe	Jl. Elak
+5.21030	96.70391	67	Other places	Permodalan Nasional Madani. PT Persero	Jalan Iskandar Muda 14
+5.21035	96.73952	14	Cafe	Agam Kupi	Jalan Banda Aceh–Medan km 222
+5.21037	96.75789	41	Other places	Dayah Nurul Jadid	Jln. Medan Banda aceh, Dayah Terpadu Nurul Jadid Cot Iju Kec
+5.21054	96.74273	48	Other places	SMP Negeri 3 Bireuen	Jalan Medan-Banda Aceh KM 220
+5.21062	96.70387	45	Shop	Hendra	JL. Utama Geudong, No. 42, Kota Juang
+5.21064	96.73942	51	Other places	Asyraf Reload	Bireuen
+5.21085	96.74905	36	Cafe	Cerita Kita Caffee	Bireuen
+5.21091	96.71582	24	Shop	Juang Interior	Bireuen
+5.21119	96.74876	31	Shop	Hagu Mandiri Stainlees Steel	Jalan Banda Aceh Medan Depan Polres Bireuen
+5.21142	96.73832	39	Other places	Rumah Anggur (Garden & Coffee)	Cot Bada Barat
+5.21166	96.70560	24	Restaurant	raisa r.o dan R4 juang gas	Jalan Utama Geudong Alue 14
+5.21168	96.74146	31	Other places	Dayah Isyrafi Darussa'adah	Jalan Darussa'adah Cot Girek
+5.21193	96.79447	-20	Gas station	SPBU Pante Piyeu	Jl. Jangka
+5.21203	96.70418	24	Cafe	Cafe Gedung Putih	Jl. Laksamana Malahayati, Pulo Kiton, Kota Juang, Kabupaten
+5.21223	96.70324	13	Mosque	Masjid Besar Kota Juang Al-Furqan	Jl. Laksamana Malahayati
+5.21235	96.71600	25	School	UPTD SD Negeri 7 Bireuen	Bireuen
+5.21255	96.74337	46	Other places	Cotbada Studio	Peusangan
+5.21256	96.74370	27	Government office	Cot Bada Tunong	Cot Bada Tunong
+5.21256	96.74370	27	Government office	Ruang Rasa Pedesaan	Cot Bada Tunong
+5.21257	96.70354	7	Hospital	RS Avicenna Bireuen	Jl. Laksamana Malahayati No.1
+5.21259	96.74321	30	Cafe	Warkop Wali	Jl. Peusangan
+5.21287	96.70187	0	Gas station	SPBU Bireuen	Jalan Simpg 3
+5.21289	96.75309	28	School	Dayah Mdi Nicah	Peusangan
+5.21384	96.70314	50	Other places	CF Cemerlang Jaya	Bireuen
+5.21413	96.70384	32	Restaurant	Bakso Lava	Jl. Laksamana Malahayati
+5.21446	96.70389	19	Restaurant	Bakso Barcelona	Jl. Laksamana Malahayati
+5.21467	96.70416	43	Cafe	Kopikiki	desa gedung alue
+5.21536	96.73547	12	Cafe	Rumah Anggur	desa Cot bada barat, kec peusangan
+5.21537	96.79466	8	Shop	UD Sinar Abadi	Jl. Jangka
+5.21645	96.79457	51	Car and motorbike	Bengkel Nacara Servis	Bireuen
+5.21703	96.78636	6	Government office	Krueng Baroe Mesjid	Krueng Baro Mesjid, Peusangan, Kabupaten Bireuen, Aceh, Indo
+5.21783	96.76240	35	Cafe	Juhari	JL. Cot Ijo No.15
+5.21829	96.76297	11	Hospital	Klinik Pratama Geutanyoe	Bireuen
+5.21970	96.76265	28	School	TK Nurul Ikhsan	Kemukiman Baleseutuy
+5.22000	96.72300	13	Hotel	Cot Glumpang, Kuala, Bireuen	Bireuen
+5.22008	96.74657	12	Cafe	Jameun Kupie	JAMEUN KUPIE
+5.22008	96.76390	14	Cafe	OmBe Kuphie	Balestui, Peusangan
+5.22039	96.70422	2	Restaurant	Ayam geprek Bunda Rizki	Jl. Laksamana Malahayati
+5.22118	96.76481	37	School	SD Negeri 6 Peusangan	Bireuen
+5.22142	96.74673	28	School	MA Swasta Darussaadah	Matangglumpangdua
+5.22232	96.71712	27	Shop	Alltechcell Bireuen	Jalan Medan - Banda Aceh 5
+5.22234	96.77470	12	Hotel	Abeuk Jaloh, Jangka, Bireuen	
+5.22247	96.70998	29	Mosque	Masjid Jami Al-Ikhlas	Jl. Kuala
+5.22265	96.78772	53	Mosque	Masjid Jami' Ibadurrahman	Bireuen
+5.22300	96.73099	36	Other places	Balee Kuyun, Kuala, Bireuen	
+5.22315	96.71148	36	Other places	Cot Batee, Kuala, Bireuen	Desa Cot Batee
+5.22400	96.76400	37	Other places	Cot Rabo Tunong, Peusangan, Bireuen	
+5.22400	96.77099	12	Hotel	Abeuk Jaloh, Jangka, Bireuen	
+5.22413	96.73682	8	Beach	Pantai kuala raja Bireuen, Aceh	Bireuen
+5.22419	96.73732	40	Other places	Santri Babul Jannah	Cot Keumude
+5.22500	96.71300	36	Other places	Cot Batee, Kuala, Bireuen	Desa Cot Batee
+5.22685	96.72379	42	Other places	Cot Lagasawa	Bireuen
+5.22700	96.72198	42	Other places	Cot Lagasawa	Bireuen
+5.23245	96.77473	25	Restaurant	jamboe bineh blang	Jangka
+5.23375	96.72858	33	School	Dayah Babul Asyraf Malikussaleh	Unnamed Road
+5.23400	96.75300	36	Other places	Cot Puuk, Peusangan, Bireuen	
+5.23481	96.70518	29	Beach	Pantai Kuala	Alue Buya Pasi
+5.23485	96.79099	21	Mosque	Masjid Jami' Lamkuta	Jl. Jangka No.KM. 4 5
+5.23490	96.77505	24	Cafe	Kantin Jambo Bineh Blang	Jangka
+5.23627	96.71080	14	Hospital	Uptd Puskesmas Kuala Bireuen	Kecamatan Kuala
+5.23691	96.79077	31	Cafe	Warkop lamkrueng coffe	Jalan
+5.23856	96.70540	32	Beach	Pantai jomblang	
+5.23879	96.70455	35	Beach	Pantai jomblang	Bireuen
+5.23938	96.78921	38	Other places	Barat Lanyan, Jangka, Bireuen	Bireuen
+5.24000	96.79200	38	Other places	Barat Lanyan, Jangka, Bireuen	Bireuen
+5.24164	96.79156	46	Other places	Dayah Madinatuddiniyyah Minhajul Ibad	Bireuen
+5.24185	96.78918	26	School	PAUD Hijratul Ula	Bireuen
+5.24235	96.78094	30	Hospital	Puskesmas Jangka	Matangglumpangdua
+5.24251	96.78134	8	School	MI Negeri Lamkuta	Jl. Jangka No.Km. 4-5
+5.24273	96.77879	33	Cafe	Warkop Lamra fc	Jl. Jangka Alue Bie
+5.24517	96.79211	37	Other places	SMKN 1 Peusangan	Matang glumpangdua
+5.24701	96.79414	12	School	Dayah Baitul Faizin Al-Aziziyah	Jangka
+5.24837	96.73071	8	Beach	Pantai kuala raja Bireuen, Aceh	Bireuen
+5.24852	96.73136	36	Restaurant	pondok lesehan biru	Bireuen
+5.24861	96.74277	42	Other places	Krueng Lancak	
+5.24865	96.76906	40	Restaurant	Ummiyah Ahmad	JL. Cot Iju-Jangka Gampoeng Tanoh Anoe, No. 43 T, Jangka
+5.24882	96.76955	25	Restaurant	Ayam Penyet and Geprek Liminchu	Dusun H Harun
+5.25000	96.74249	38	Other places	Krueng Kuala Raja	
+5.25000	96.74899	38	Other places	Alue Buya Pasi, Jangka, Bireuen	
+5.25059	96.79803	22	Restaurant	ERIK OPPO	Jalan Jangka 8
+5.25104	96.79214	37	Other places	Kantor UPK BKAD Rahmat Mandiri	Jalan Makam Habib Bugak Bireuen, Aceh
+5.25129	96.78711	25	Shop	Abuyuza Fig Garden	Jalan Pulo 1
+5.25129	96.78711	4	Cafe	BSD Premium Coffee Bireuen	Jl. Gajah Pulo Ara
+5.25157	96.79191	45	Other places	SMAN 1 Jangka	JL.DESA JANGKA ALUE U
+5.25268	96.79010	26	Government office	Kantor Camat Jangka	Jalan
+5.25292	96.79056	33	Beauty and barber	Poji Barbershop & Salon	Jalan Jangka 3
+5.25293	96.78992	20	Government office	UPTD KB Kecamatan Jangka	Gedung Serba Guna Kecamatan Jangka, Kabupaten Bireuen, Propi
+5.25303	96.78264	30	School	UPTD SD Negeri 1 Jangka Bergerak Bersama	Jalan Jangka 4
+5.25312	96.78893	24	Government office	KUA Kec. Jangka	Jangka Alue
+5.25312	96.79012	46	Other places	Polsek Jangka	Jalan
+5.25443	96.78877	35	Other places	Sma Negeri 1 Jangka	Jalan Jangka 6
+5.25500	96.77099	37	Other places	Alue Bie Pusong, Jangka, Bireuen	Bireuen
+5.25546	96.78646	31	School	MTsN 7 Bireuen	Bireuen
+5.25633	96.78712	36	Sport	Lapangan Sepakbola PSPU Jangka	Bireuen
+5.26009	96.78451	15	Beach	Pantai Laut Jangka Bireuen	Bireuen
+5.26019	96.78474	16	Beach	Pantai Jangka	Bireuen

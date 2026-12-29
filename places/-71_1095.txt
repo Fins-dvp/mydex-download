@@ -1,0 +1,611 @@
+-7.00050	109.54661	46	Car and motorbike	Pradika motor	Jl. Bukur rt1, RT.1/RW.1
+-7.00067	109.54665	13	School	SMP Negeri 3 Bojong	Bukur Jawa Tengah Indonesia
+-7.00104	109.58189	38	Hotel	De Afta Residence	Pekalongan
+-7.00149	109.58905	7	School	MTs Al Utsmani	Kajen
+-7.00168	109.58801	14	Mosque	Masjid Agung UIN K.H Abdurrahman Wahid	Rowolaku, Kec. Kajen, Kabupaten Pekalongan
+-7.00174	109.58950	7	Restaurant	Pusat Herbal Naturindo	Jalan Pahlawan (sebelah Indomart), Kabupaten Pekalongan, Gej
+-7.00187	109.59177	22	School	SMP Negeri 2 Kajen	Jl. Pahlawan No.737
+-7.00202	109.59087	29	Other places	Perpustakaan Fastikom UMPP	Jalan Pahlawan No, 10 Kajen Pekalongan
+-7.00202	109.59087	30	Other places	STN Beton Ready Mix Pekalongan	Jl. Pahlawan KM. 21 Gejlig, Kajen
+-7.00202	109.59087	42	Other places	Barbershop kajen	Pekalongan
+-7.00202	109.59087	48	Other places	Faza Car Audio	jln. pahlawan no.497 kajen, kab. Pekalongan
+-7.00202	109.59087	48	Other places	RCS Garden depan kampus IAIN Kajen Pekalongan	Jalan Pahlawan
+-7.00202	109.59087	52	Other places	KPI IAIN Pekalongan	Jl. Pahlawan, Rowolaku Kajen Pekalongan
+-7.00202	109.59087	53	Other places	Septi Sapphire Pekalongan	Kajen
+-7.00202	109.59087	58	Other places	DR Yu Skin Kajen	Jl Pahlawan, Kebun dan sawah, Gejlig, Kec Kajen, Kab Pekolan
+-7.00203	109.59000	4	School	MI Salafiyah NU Al Utsmani	Jl. Masjid
+-7.00222	109.58028	42	Other places	Kali Gejlig	Pekalongan
+-7.00244	109.53909	26	Park	Pintu Air Gembiro	Pekalongan
+-7.00278	109.59058	66	Other places	SDN 03 Gejlig	Jl. Pahlawan
+-7.00305	109.59180	6	School	Graha Cendekia Al-Karomah	JI. Pahlawan Gang SMPN 2 Dk No.01/09
+-7.00397	109.59065	34	Mosque	Masjid Al Ikhlas	Jalan Mahoni Raya 70
+-7.00438	109.50726	30	Mosque	Masjid Jami Attaqwa Kalimade	Desa Kalimade Kecamatan Kesesi
+-7.00452	109.50112	32	Restaurant	Tenda Dahar Mas Bean	Jalan Raya Srinahan
+-7.00501	109.55161	11	Mosque	Masjid Makam Siti Ambariyah	Pekalongan
+-7.00508	109.50199	8	Restaurant	Nasi Goreng Om Mawod	Jl. Raya Srinahan No.184
+-7.00515	109.57397	12	Restaurant	Warung Soto Ayam PolPan	padukuhan polepanjang sambiroto
+-7.00516	109.50195	28	Mosque	Masjid Attakwa Srinahan	Jl. Raya Srinahan No.184, RT.005/RW.002
+-7.00548	109.50210	37	Cafe	Sans Angkringan	Pekalongan
+-7.00553	109.59002	33	Other places	Toko Kaca dan Aluminium Bintang Timur	Jl. Raya Gejlig
+-7.00592	109.50368	39	Government office	Balai Desa Srinahan	Pekalongan
+-7.00601	109.50124	64	Other places	MTs Rifaiyah Kesesi	Jl. Raya Kesesi - Comal
+-7.00627	109.51101	31	Other places	Apta Studio Kesesi	(Depan Sekolahan TK Mardisiwi) Brijahan Kulon,Desa Ponolawen
+-7.00648	109.55115	39	Other places	Kali Poncong	Pekalongan
+-7.00679	109.51360	39	Other places	Ganda Fotocopy & Print	Jl. raya kesesi - sragi
+-7.00702	109.50002	5	School	SMK Rifaiyah Kesesi	Jl. Raya Kesesi - Comal
+-7.00741	109.59020	29	Car and motorbike	Emi Jaya Car Wash	Jl. Pahlawan No.607
+-7.00754	109.57642	67	Other places	Bibit Lele Jiponk Farm	Pekalongan
+-7.00757	109.59071	47	Cafe	Kedai Kekinian	Perum Graha asri Gumiwang No.16
+-7.00803	109.59109	40	Other places	Perumahan Griya Panorama Sejahtera	Dk. Gumiwang Desa Gejlig Kec. Kajen-Gejlig
+-7.00880	109.58832	11	Restaurant	Aniqou Mie Lidi Kenangan	Gg. Gerdu
+-7.00985	109.58865	6	Shop	Toko Kaca Bramasari	Jalan Raya Gejlig 28
+-7.00990	109.51270	42	Other places	Perum Griya Kesesi Indah	Pekalongan
+-7.01020	109.58938	29	Restaurant	Soto Bebek Topari	Pekalongan
+-7.01027	109.51363	33	Restaurant	Bakso Komar	Pekalongan
+-7.01058	109.58646	14	Restaurant	Rumah Dara Cake&Gift	Gejlig kidul, Ds.Gejlig Rt002 Rw004, Kajen
+-7.01103	109.58913	7	School	SMK Muhammadiyah Kajen	Jalan Pahlawan Gejlig
+-7.01124	109.58906	46	Other places	Griya Duta Nirwana	Desa Gejlig, Kec. Kajen
+-7.01124	109.58906	50	Other places	Perumahan subsidi pekalongan	Dusun Gumiwang, Desa Gejlig, Kec. Kajen
+-7.01173	109.51360	22	Restaurant	Mie Ayam Bang Andi	Pekalongan
+-7.01191	109.59961	63	Other places	Pekalongan Trending	Desa Wonosari Kec. karanganyar
+-7.01216	109.56595	42	Other places	Kali Salit	Pekalongan
+-7.01281	109.58873	27	Government office	Makam Gejlig	Jalan Pahlawan Kajen
+-7.01295	109.51339	42	Car and motorbike	Dealer Toyota Pekalongan	Jalan Puri Raya C km.3
+-7.01298	109.51332	7	School	SMA Negeri 1 Kesesi	Jl. Raya Kaibahan
+-7.01316	109.54049	25	Cafe	Wisata Ciblon Sigesing	Jl. Raya Watu Gajah
+-7.01360	109.50043	10	Shop	Izaa jilbab	Pasar
+-7.01371	109.59007	59	Other places	Sapphire Residence	Jalan Lintas Gejlig
+-7.01379	109.50107	33	Restaurant	Bakso dan Mie Ayam Gajah Mungkur	Jl. Raya Kesesi - Srinahan
+-7.01383	109.50069	53	Other places	Kedai Bakso dan Mie ayam Mas Romi	Jl.Raya kesesi Ruko Pasar Kesesi. Seberang BANK BKK KESESI
+-7.01387	109.50036	9	Cafe	Es Campur dan Es Dawet Josht	Jl. Bahurekso
+-7.01394	109.58890	28	Shop	Wedang rakyat	jln diponegoro gumiwang kajen
+-7.01396	109.51665	31	Car and motorbike	Dio Nasmoco Pekalongan	jalan raya kalibanger KM 3
+-7.01396	109.51665	32	Car and motorbike	Bagus Toyota Pekalongan	jalan raya kalibanger km 3
+-7.01397	109.50047	4	Bank	Bank BRI UNIT Kesesi	Jl. Raya Kesesi Utara
+-7.01399	109.50124	11	Shop	Pasar Kesesi	Kesesi, Pekalongan, Jawa Tengah
+-7.01408	109.50203	21	School	SMP Negeri 1 Kesesi	Jl. Raya Kesesi
+-7.01409	109.50148	32	Restaurant	Kang Bejo	Pekalongan
+-7.01413	109.50093	37	Restaurant	Toko Baru Jaya	Pekalongan
+-7.01418	109.50115	27	Shop	Putra Amanah	Jalan Raya
+-7.01433	109.56207	47	Other places	Alfar Cetak	Rumah sebelah No.49, RT.3/RW.2
+-7.01438	109.51270	33	Other places	Puskesmas Kesesi 1	Jalan raya
+-7.01440	109.50305	8	School	SDN 02 Kesesi	Jalan Raya
+-7.01444	109.50296	14	Restaurant	Waroenk Majikan	Jalan Raya Sragi 50
+-7.01446	109.50233	5	Shop	Nibra's House Kesesi	Jl. Bahurekso Jl. Kauman No.38B, RT.06/RW.09
+-7.01446	109.50442	5	Shop	agungjayakomputer.com	Jl. Raya Kesesi Utara No.184 Kec.Kesesi
+-7.01465	109.51267	47	Other places	Polsek Kesesi	Pekalongan
+-7.01466	109.50360	33	Pharmacy	Apotek Prisma Farma	Jl. Bahurekso No.42
+-7.01466	109.50430	10	Restaurant	Komplek Terminal Kessesi	Jl. Bahurekso
+-7.01467	109.50352	3	Minimarket	AHASS Persada Motor Kesesi	Jl. Kauman
+-7.01467	109.50352	59	Car and motorbike	AHASS Honda Kesesi	Jl. Kauman
+-7.01468	109.50380	9	Park	Stadion Kesesi	Jalan Raya Kesesi Kesesi Utara Kesesi
+-7.01474	109.57948	66	Other places	Halona Vacation Transport	Perumahan Wisma Pratama Asri blok U 03
+-7.01479	109.50517	28	Shop	Bharata Laptop & Komputer	Samping BENGKEL SHEVA MOTOR, Depan warung SATE MBQ ZULU atau
+-7.01481	109.50449	10	Government office	Kesesi Kota, kec. Kesesi - PKL	Kesesi Kota, kec. Kesesi - PKL
+-7.01482	109.50470	19	Restaurant	Tiny contruction	Pekalongan
+-7.01484	109.50388	26	Cafe	STARnet	starnet kesesi
+-7.01491	109.50550	38	Shop	Toko Tirto Putra	Pekalongan
+-7.01494	109.50511	28	Restaurant	Warung Makan Sate Mbak Zulu	Pekalongan
+-7.01496	109.50549	23	Car and motorbike	Bikers fantastik motor	jl kesesi sragi
+-7.01496	109.50549	27	Restaurant	Kedai 46 Net	Jalan Raya Kesesi 15
+-7.01496	109.50549	28	Restaurant	Ayam Goreng Lamongan Pak Korib Kesesi	Ruko Depan Perum Perhutani Kesesi
+-7.01496	109.50549	47	Beauty and barber	Yutaka salon & barber shop	jalan raya kesesi..depan pom bensin kesesi rujo no 1 dari ti
+-7.01496	109.50549	53	Other places	Poles Kaca	Desa sukorejo kec.kesesi kab.pekalongan
+-7.01501	109.50636	3	School	SMP Muhammadiyah Kesesi	Jl. Raya Kesesi Timur No.524
+-7.01502	109.50558	23	Cafe	Djepang coffe&food	Jl. Raya Kesesi, Kauman, Kesesi, Kec. Kesesi, Kabupaten Pema
+-7.01503	109.50545	43	Restaurant	Toko Buah Pandawa	Pekalongan
+-7.01504	109.50606	9	Cafe	Sipaling angkringan	Jl. Bahurekso
+-7.01515	109.50659	9	Shop	Nuansa Plafon PVC	Jl.kesesi depan spbu kesesi pekalongan
+-7.01517	109.50608	54	Other places	Kesesi Mart	Jalan Raya
+-7.01529	109.50591	17	Shop	Dimas Komputer	Jalan Raya Kesesi 501
+-7.01530	109.50747	39	Beauty and barber	Bellezza Kosmetik and Parfum	Jalan Raya Kesesi - kajen
+-7.01532	109.51327	4	Government office	Kantor Kecamatan Kesesi	Jl. Raya Sragi - Kesesi
+-7.01536	109.50764	8	Shop	Namira Cell	Jalan Raya
+-7.01539	109.50699	-9	Gas station	Pombensin Kesesi	jl. raya Kesesi depan Pombensin
+-7.01543	109.58857	31	Car and motorbike	Bengkel GO Motor Bakoel Oli	Pekalongan
+-7.01545	109.50749	36	Shop	Kawan Busana	Jalan raya kesesi kajen samping indomaret kesesi
+-7.01546	109.50813	22	Shop	Kesesi Raya	Jl. Bahurekso
+-7.01549	109.50845	16	Shop	Bayuphone Kesesi	Jl.raya Kesesi Pekalongan. (Depan Rocket Chiken)
+-7.01551	109.50841	14	Restaurant	Diplomat cafe and resto	Jalan Raya Kesesi
+-7.01568	109.50971	57	Car and motorbike	Suryamas motor kesesi	Jl. Raya Kesesi
+-7.01572	109.50953	14	Travel	Tunastours Umrah dan Haji Plus Pekalongan	Jalan Raya Kesesi Kajen
+-7.01576	109.51331	3	School	SDN 01 Kaibahan	Jl.Raya No.3
+-7.01600	109.51246	11	Restaurant	dapoer ijoroyo	Jl. Raya Kesesi
+-7.01601	109.51050	40	Restaurant	Gian Takoyaki	Jalan
+-7.01603	109.51198	18	Shop	Loela Parfume	Jalan Raya Kesesi 8
+-7.01603	109.51198	25	School	SMK NU Kesesi	raya Kaibahan\n
+-7.01603	109.51198	38	School	Bakat Academy	Cibubur
+-7.01603	109.51198	48	Travel	Agen Umroh di Pekalongan	Jalan Raya Kesesi-Kaibahan (sebelah barat pom Bensin)
+-7.01603	109.51198	51	Other places	Seblak Presmanan Seuhah	Jalan Raya Kesesi 3
+-7.01603	109.51276	2	Shop	Cempakawangi parfum	jalan raya kesesi - kajen ( dekat kantor pos kesesi )
+-7.01608	109.51340	37	Restaurant	Warung Makan Bu Ra'ati	Jl. Raya Sragi - Kesesi
+-7.01609	109.51350	10	Government office	Perempatan kota Klairan	Jl.Raya Kaibahan Kesesi
+-7.01610	109.58831	27	Government office	Perum Puri Mutiara Gejlik Kajen	Jalan Pahlawan Kajen
+-7.01619	109.51257	8	Restaurant	Ikan Bakar Rizky	Jalan Raya Kesesi
+-7.01620	109.51496	37	Other places	Kelurahan Kaibahan Kesesi	Jl.Raya Kaibahan Kesesi
+-7.01622	109.51172	31	Cafe	Amellia Caffe	Pekalongan
+-7.01629	109.58748	73	Other places	Sandhy Putramakmur PT	Jalan Raya Kajen
+-7.01632	109.51520	30	Other places	Percetakan IDE BAGUS	Kaibahan Kesesi
+-7.01636	109.51936	35	Other places	PPDB SMK NU Kesesi	Jl. Raya Kaibahan - Kajen
+-7.01636	109.59705	26	Mosque	Masjid Baitussalam Serang Asem	Pekalongan
+-7.01640	109.51426	8	Restaurant	Warung Kluban Pecel Mak Saminah	Jalan Raya
+-7.01650	109.51562	52	Other places	Ucrit Beng Beng Store	Jl. Raya Kesesi
+-7.01653	109.51604	16	Travel	Gandhi Trans	Kel.Kaibahan kec.Kesesi Kan.Pekalongan
+-7.01657	109.58865	17	Restaurant	F.A.A Corp - BFK	Gang Kawedanan Pintu Gendul Kajen
+-7.01660	109.51622	2	School	Sdn Kaibahan 02 Kab. Pekalongan	Jalan Raya Kaibahan 45
+-7.01672	109.51790	38	Shop	Hafa Photo Copy	Jalan Raya Kaibahan
+-7.01695	109.51947	3	School	Smk Nu Kesesi	Jalan Raya
+-7.01707	109.51877	51	Other places	SMP NU Kesei	Pekalongan
+-7.01710	109.58228	30	Restaurant	Rice bowl mami kara	Perumahan Balai Agung residence, Blk. B No.2
+-7.01720	109.52052	66	Other places	Salon Rumah Cantik	Jalan Raya Kaibahan 2
+-7.01721	109.58257	73	Other places	Gemilang Phone Service	Perumahan Balai Agung residence, Blk. C no 4
+-7.01731	109.52232	30	Mosque	Masjid Jami' Al Istiqomah	Jl. Raya Kesesi No.76
+-7.01732	109.52186	39	Other places	Toko Sumber Berkah	Jl Raya kaibahan kajen ,dk kremon desa karangrejo ,kec keses
+-7.01750	109.52319	36	Hotel	Ds.jagung kec.kesesi kab.pekalongan jawa tengah	Pekalongan
+-7.01750	109.52319	48	Shop	Optikpuas.kesesi	Jl. Raya Kesesi Ruko Gk/28
+-7.01750	109.52319	50	Car and motorbike	BMS "Balelo Mendhem Speed"	Kesesi
+-7.01751	109.52319	21	Restaurant	Kios burung teguh	Jalan Raya Kesesi 15
+-7.01791	109.53335	23	Pharmacy	Apotek Gema Farma	Pekalongan
+-7.01793	109.58089	37	Other places	Pesona KEBON AGUNG	Jl. Raya Pahlawan Kajen, kab. pekalongan
+-7.01817	109.52796	24	Mosque	Masjid Darul Muttaqin	Jalan Raya Karangrejo
+-7.01861	109.54471	42	Other places	Kali Reni	Pekalongan
+-7.01878	109.52410	23	School	PAUD Insan Robbani Kesesi	Ds. Karangrejo, Kesesi
+-7.01893	109.58760	69	Car and motorbike	Yoyok Speed	Pekalongan
+-7.01919	109.58203	30	Other places	Laundry Amalina	Jl. Wisma Pratama Asri
+-7.01934	109.54937	15	Mosque	Masjid Baitur Rohmah	Pekalongan
+-7.01973	109.53808	53	Travel	Wisata Ciblon Sigesing	desa watu gajah kec. kesesi
+-7.02026	109.54510	8	Hospital	Puskesmas Kesesi 2	Jalan Raya Jagung 35
+-7.02032	109.58593	25	Restaurant	Warung Lamongan Pak Deh	Pekalongan
+-7.02067	109.51586	4	School	SMK Muhammadiyah Kesesi	Jl. Raya Karyomukti
+-7.02112	109.58591	22	Restaurant	Bakso balungan dan soto betawi	Jl. Teuku Umar
+-7.02116	109.54867	4	Shop	SRC Diyah Jaya	Jl. Bahurekso
+-7.02137	109.58556	-10	Gas station	SPBU Pertamina Gejlig Kajen	Jalan Raya
+-7.02140	109.58412	6	School	SMK Muhammadiyah Kajen	Jl. Pahlawan
+-7.02152	109.57504	10	Shop	Batik GSM	Perum GSM, Jl. Mawar No.25 blok E
+-7.02155	109.58480	38	Other places	Pimpinan Daerah Muhammadiyah Kabupaten Pekalongan	Jl. Pahlawan
+-7.02191	109.58456	11	School	Politeknik Muhammadiyah Pekalongan	Unnamed Rd
+-7.02202	109.58443	17	Mosque	Mesjid Raya Al Khuzaimah-Kajen	Jalan Pahlawan
+-7.02206	109.58489	-8	Indomaret	Indomaret Pahlawan Kajen	8f8d88aa462035a
+-7.02209	109.58445	32	Other places	Lazismu Pekalongan	Jl. Pahlawan No.10
+-7.02219	109.55447	27	School	Ponpes Daarul Musthofa	jalan Bahurekso
+-7.02223	109.58949	45	Other places	Gedung IBI	Jl. Teuku Umar
+-7.02228	109.54848	27	Restaurant	Kedai 46 Net	Jalan Raya Kesesi 15
+-7.02229	109.57610	47	Hotel	Amaranthy 21	Perumahan Amaranthy Jl. Mekar Agung No.21, RT.02/RW.08
+-7.02248	109.55214	66	Other places	Marwah Skincare	Jalan Bahurekso 35
+-7.02252	109.55220	43	Restaurant	Bakso Petongewu	Pekalongan
+-7.02275	109.51137	41	Other places	Kali Gosek	Pekalongan
+-7.02276	109.56401	52	Beauty and barber	Gema Beauty Center	Jl. Bahurekso Kajen
+-7.02277	109.56406	32	Other places	Tugu Nol Kilometer Kajen	Jl. Bahurekso, Kajen, Pekalongan
+-7.02280	109.56579	36	Clinic	Dr. Paramita SS	Pekalongan
+-7.02284	109.56399	22	Government office	Sangkan Joyo	Jl. Bahu Rekso km 2
+-7.02286	109.59093	26	Beauty and barber	Cahaya Estetika Kajen	Jl. Teuku Umar
+-7.02288	109.59311	42	Cafe	Bunga In Kajen	Jl. Teuku Umar No.1
+-7.02304	109.59003	3	Government office	Dinas Perhubungan Kabupaten Pekalongan	Jl. Sindoro No.4
+-7.02307	109.59061	4	Government office	Pengadilan Agama Kajen	Jl. Teuku Umar No.9
+-7.02312	109.57452	47	Other places	Perum GSM Blok C 40	Jl. Kenanga IV No.BLOK C40
+-7.02313	109.55286	40	Beauty and barber	Pusat Gbee Glow Beauty	Dukuh gumanti, RT.2/1/RW.norumah 17
+-7.02314	109.58388	37	Cafe	Dextu Internet and Game Online	Pekalongan
+-7.02314	109.59060	19	Shop	Rumah Ihram Adhwatex	Jalan Teuku Umar 9
+-7.02317	109.58401	36	Car and motorbike	Bengkel fuad jok mobil	Jl. Pahlawan No.497
+-7.02317	109.59151	44	Other places	Raharjo Group	Jalan Teuku Umar 36
+-7.02317	109.59151	45	Other places	STain Residence	Jalan Teuku Umar 36
+-7.02323	109.59106	29	Government office	Kantor Kementerian Agama Kabupaten Pekalongan	Jl. Krakatau No.7
+-7.02334	109.59100	32	Other places	Kantor Kemenag Kabupaten Pekalongan	Jl. Krakatau 7 Kajen
+-7.02334	109.59457	28	Pharmacy	Herbal Medicine Indonesia	Jalan Teuku Umar 12
+-7.02335	109.59165	5	Government office	Dinas Pendidikan Kabupaten Pekalongan	Pekalongan
+-7.02337	109.59522	65	Other places	Klik Fisio	Jl. Teuku Umar
+-7.02339	109.59430	36	Car and motorbike	Bengkel Mugi Lancar Motor	Jl. Teuku Umar, RT.002/RW.008
+-7.02340	109.59491	9	Mosque	Masjid Baiturrohim	Jl. Teuku Umar
+-7.02344	109.59231	4	Government office	BPBD Kab Pekalongan	Jln. Sumbing No. 2 Kajen
+-7.02349	109.59498	4	Restaurant	WarungMakan Pring Petung	Jl. Teuku Umar, Kec. Kajen, Pekalongan, Jawa Tengah 51161
+-7.02349	109.59498	52	Other places	LBH Ansor Kabupaten Pekalongan	Jalan Teuku Umar 3
+-7.02355	109.56556	1	Government office	Kejaksaan Negeri Kabupaten Pekalongan	Jalan Teuku Umar 1
+-7.02364	109.59000	7	Government office	Dinas Kelautan dan Perikanan Kab Pekalongan	Jl. Sindoro No.9
+-7.02372	109.59056	7	Government office	Dinas Perindustrian dan Perdagangan	Jl. Krakatau
+-7.02373	109.58364	3	Restaurant	Bakso dan Mie Ayam Clariska	Jl. Pahlawan
+-7.02373	109.58369	25	Cafe	Sambal bakar kronyos	Pekalongan
+-7.02378	109.59137	35	Government office	Bidang Didikan Dasar Dindikbud Kabupaten Pekalongan	Kajen
+-7.02381	109.59527	54	Other places	Perumahan Korpri Tanjungsari	Pekalongan
+-7.02401	109.59175	8	Government office	Bkpsdm Kabupaten Pekalongan	Jalan Sumbing No. 1 Kajen
+-7.02405	109.59585	70	Other places	MCO. Fahmi iqbaldi	Jalan Teuku Umar 93
+-7.02411	109.59059	3	Government office	Dinas Sosial	Jl. Krakatau No.4
+-7.02417	109.59046	4	Government office	Dinas Komunikasi dan Informatika Kabupaten Pekalongan	Jl. Krakatau No.2
+-7.02425	109.58350	15	Restaurant	R.m Barokah 2	Pekalongan
+-7.02437	109.58303	34	Other places	Western Union	Jl Pahlawan No 9D, Tanjung Kulon Kajen
+-7.02438	109.58289	55	Beauty and barber	Alesha Nailart Kajen	Tambor
+-7.02439	109.59098	24	Government office	Inspektorat Kabupaten Pekalongan	Jl. Krakatau No.1
+-7.02447	109.58304	52	Other places	LPK Budhi Mulia	Jl. Pahlawan
+-7.02454	109.57188	11	Government office	Balai Desa Kebonagung	Jl. Bahureksa Kajen No.18
+-7.02460	109.56830	17	Mosque	Mushola Alhidayah Gutoko Kebonagung Kajen	Pekalongan
+-7.02463	109.57121	26	Sport	Lapangan Kebonagung Kajen	Jl. Bahureksa Kajen No.18
+-7.02463	109.57302	29	Restaurant	Bakso Mie Ayam GSM Mas Nur	Perum Griya Sarana Mukti
+-7.02469	109.57298	42	Other places	Pusat_Kecantikan_GBc	Jl Bahurekso, Desa keboangung ( depan pasar hewan kajen(runa
+-7.02474	109.58959	7	Government office	Mal Pelayanan Publik Kabupaten Pekalongan	Jl. Sindoro No.6
+-7.02476	109.59293	18	Government office	Laboratorium Kesehatan Masyarakat Kabupaten Pekalongan	Jl. Rinjani No.3
+-7.02487	109.58358	42	Other places	Bintang Computer	Jl. Cinta Perum Arrayyan Blok B. 10
+-7.02490	109.58250	16	Shop	OPTIK B RISKI Kajen	Jl. Mandurorejo Kajen No.446 (Depan SMA 1 Kajen) Nyamok, Kec
+-7.02502	109.57487	3	Cafe	TongRit coffee	jln bahurekso kebonagung kajen
+-7.02504	109.58273	14	School	Institut Agama Islam Negeri Kabupaten Pekalongan	Jalan Pahlawan Kajen 2
+-7.02504	109.59101	14	Government office	Setda Kajen	Pekalongan
+-7.02504	109.59151	5	Government office	LPSE Kabupaten Pekalongan	Jl. Krakatau No.2
+-7.02506	109.59145	89	ATM	ATM Bank Jateng Cabang Kajen	Jl. Sumbing
+-7.02507	109.58263	27	Bank	BRI KCP Kajen	Jl. Pahlawan
+-7.02508	109.57361	11	Shop	Tb. Inti Perkasa	Jl. Bahureksa Kajen
+-7.02509	109.59651	57	Other places	Omah Dzaka	Perumahan korpri No.46, RT.01/RW.08
+-7.02517	109.59262	13	Government office	Gedung Dprd Kabupaten Pekalongan	Pekalongan
+-7.02521	109.59303	3	Health	Dinas Kesehatan Kabupaten Pekalongan	Jl. Rinjani No.2
+-7.02529	109.57479	39	Mosque	Mushola AL Bejo	Jl. Bahureksa Kajen
+-7.02533	109.57944	29	Health	Mufidah Bidan Homecare Kajen	Jl. Bahurekso, Dukuh Sibedug, RT.01/RW.06
+-7.02537	109.57625	36	Other places	PMI Kab. Pekalongan	Pekalongan
+-7.02539	109.59114	10	Government office	Kantor Bupati Pekalongan	Pekalongan
+-7.02542	109.57531	39	Pharmacy	Griya Sehat	Jl. Bahureksa Kajen No.18
+-7.02542	109.57619	60	Other places	Markas PMI Kabupaten Pekalongan	Jl. Bahureksa Kajen No.45
+-7.02560	109.59106	7	Government office	Pemerintah Kabupaten Pekalongan	Jalan Alun Alun Utara 1
+-7.02583	109.56768	27	Beauty and barber	Warung Andalan Sedia Herbal Bergaransi	Perum GSM Blok D No 4 Desa Kebonagung Kecamatan Kajen
+-7.02591	109.57812	-1	Indomaret	Indomaret Kajen 2	Jl. Bahurekso No.427
+-7.02594	109.58167	65	Other places	Waluyo service	Sebedug Kajen
+-7.02597	109.58163	15	School	KSPMS FEBI UIN Gusdur Pekalongan	Jalan Pahlawan 36
+-7.02599	109.58170	34	Shop	Adena Phonsell	Jl. Pahlawan No.9A
+-7.02601	109.57937	2	Shop	Qonitahijab	Belakang pasar kajen samping mushola. kec kajen kab pekalong
+-7.02602	109.58974	14	Government office	BPKD Kabupaten Pekalongan	Jl. Sindoro No.7
+-7.02605	109.58211	47	Shop	UNIQuee	Pekalongan
+-7.02610	109.57848	25	Restaurant	Rumah Makan Mas Akbar	jalan bahurekso km 1
+-7.02610	109.57854	2	Hospital	Klinik Ady Farma	Jl. Bahurekso KM.1 RT 01/06 sibedug Kebonagung
+-7.02613	109.59028	38	Other places	Dinas Kearsipan dan Perpustakaan Kabupaten Pekalongan	Jl. Krakatau No.3
+-7.02613	109.59317	44	Other places	Kantor Satlantas Polres Pekalongan	Pekalongan
+-7.02620	109.57885	28	Car and motorbike	Ahass Wahana Motor 2	Jl. Raya Bahurekso Sibedug
+-7.02621	109.57904	10	Cafe	Waroeng Kopi Aura	Jl. Bahureksa Kajen No.17
+-7.02630	109.59060	11	Restaurant	Wadai Kukus Thailand	Jl. Krakatau Jl. Alun Alun Utara
+-7.02635	109.57911	14	Shop	Pusat Gadai Indonesia - Kajen	Jl. Bahureksa,Kel Kebonagung
+-7.02649	109.57995	24	Restaurant	Sppg Sibedug Kajen	Jalan Bahureksa, Rt 2 Rw 6 Dukuh
+-7.02656	109.58152	5	Shop	Wijaya Cell	Sebelah utara tugu 0km pas lampu merah, Jl. Pahlawan No.488
+-7.02657	109.59183	15	Government office	GPU Kajen, Kab.Pekalongan	Pekalongan
+-7.02664	109.58035	26	Restaurant	Warung Makan Na'im	Jl. Bahureksa Kajen No.18
+-7.02664	109.58053	56	Other places	Fotocopy Siswa	Jl. Bahureksa Kajen
+-7.02666	109.58102	16	Park	Prapatan Sibedug Kajen	Sibedug
+-7.02667	109.58965	11	Government office	Dinas Kependudukan dan Catatan Sipil Kabupaten Pekalongan	Jl. Sindoro No.5
+-7.02670	109.58060	29	Restaurant	Warung Makan H. Djahuri	Jl. Bahureksa Kajen
+-7.02672	109.58108	42	Restaurant	Toko Manis	Pekalongan
+-7.02672	109.58274	39	Other places	Bank Syariah Mandiri KCP Kajen WhatsApp:083161811440	Jalan Mandurorejo No.59
+-7.02675	109.59441	25	Mosque	Masjid Al Muhtaram W/ 789 Others	Kajen
+-7.02680	109.59153	19	Park	Alun-Alun Kajen	Jl. Mandurorejo Kajen
+-7.02681	109.58166	56	Beauty and barber	Kajen Barber Shop and Salon	Tambor, Jalan Mandurorejo
+-7.02681	109.58234	15	Pharmacy	Apotik Kajen Mandurorejo 476 Kajen	Pekalongan
+-7.02683	109.58900	7	Mosque	Masjid Al Muhtaram Kajen	Jl. Krakatau No.1 Kajen
+-7.02683	109.59122	3	Restaurant	Alun2,Kajen,Pekalongan	Pekalongan
+-7.02684	109.58163	24	Bank	Koperasi Al Firdaus Pekalongan	Jl. Mandurorejo Tanjungkulon, Kajen
+-7.02686	109.58022	7	School	AKN Kajen	Jl. Bahureksa Kajen
+-7.02687	109.58937	36	Restaurant	Sego Megono Raya	Pekalongan
+-7.02690	109.58247	46	Shop	Nibras House Kab Pekalongan Kajen	Gg. Kawedanan No.437
+-7.02691	109.58204	13	Sport	Gedung Pgri Kajen Kab.pekalongan	Jl. Mandurorejo
+-7.02691	109.58254	18	Bank	Bank BTN KCP Kajen	Gang Kawedanan
+-7.02693	109.58362	15	Health	Klinik pangeran	podosugih
+-7.02694	109.58224	17	Restaurant	Bakoel Eskrim	Jl. Mandurorejo Kajen No.476
+-7.02694	109.58233	2	Shop	Optik Puas	Jl. Mandurorejo Kajen
+-7.02695	109.55346	1	Restaurant	Sego Kucing Jogja - S.K.J Pekalongan	Jalan Tentara Pelajar 57
+-7.02695	109.58237	8	Cafe	Kopi Dari Hati	Jl. Tambor
+-7.02698	109.58115	43	Other places	Tugu Cibedug	Bunderan Sibedug, Kajen
+-7.02700	109.58270	3	Restaurant	Rumah Makan Padang Bundo Cinto	Jl. Mandurorejo Dk, RT.13/RW.06
+-7.02702	109.58288	6	Restaurant	Ayam Bakar Madu Panggang Bang Dul	Jl. Mandurorejo
+-7.02702	109.58371	15	Health	Klinik Veri	Jl. Mandurorejo Kajen No.458
+-7.02702	109.58452	36	Shop	Powersell Toko Hanphone	Jl. Mandurorejo Kajen No.447
+-7.02703	109.58358	11	Shop	CK Bandana	Jalan Mandurejo 19
+-7.02707	109.58199	43	Travel	Getas Wonopringgo	Pertigaan Getas
+-7.02708	109.58401	1	Car and motorbike	Astra Motor Pekalongan	Jl. Mandurejo No.446
+-7.02709	109.58255	31	Restaurant	Bebek goreng mbak Yuli	Jalan Mandurorejo
+-7.02711	109.58201	25	Other places	Aqiqah Plus Kajen	Jl.Mandurorejo No.01 Kajen
+-7.02711	109.58513	29	Other places	Kospin JASA	JL. Mandurejo No.436
+-7.02716	109.58164	8	Cafe	Segara Kajen	Jl. Mandurorejo Kajen
+-7.02721	109.58117	3	Park	Taman Dadi Kajen	Perempatan Sibedug, Nol Kilometer Kajen, Kajen, Pekalongan
+-7.02731	109.58439	17	Restaurant	Bakso Gajah Mungkur	Jl. Mandurorejo Kajen
+-7.02732	109.58688	8	Restaurant	Joe Steak	depan kantor pos, Jl. Mandurorejo No.446
+-7.02733	109.58995	27	Park	Taman Mandurorejo Kajen	Pekalongan
+-7.02736	109.58701	11	Restaurant	Lesehan aldan pekalongan	tambor, nyamok ,kajen
+-7.02736	109.59028	14	Sport	Octopus Premium Sepeda Listrik Kajen	Jl. Mandurorejo No. 4 Nyamuk Kajen
+-7.02736	109.59028	6	School	Dewan Ambalan SMA Negeri 1 Kajen	Jalan Mandurorejo, Kajen
+-7.02737	109.58705	4	Restaurant	Warung Lesehan Riziq	Jl. Mandurorejo
+-7.02739	109.58836	27	Shop	CK Bandana	YAFFA ACCESSORIES, Jl Mandurorejo No 411 Nyamok Kajen
+-7.02741	109.58751	14	Restaurant	Geprek Kajen Ayam&Miegacoin Tanpamsgtetapenak Halal, Sehat&Nikmat	Jl.Mandurorejo, Tambor, Nyamok, Kajen
+-7.02742	109.58457	5	Restaurant	Sate Gule Madura Bp. H. Sholeh (cabang 2) ruko kapugu	Jl. Mandurorejo Kajen No.446
+-7.02743	109.58832	7	Shop	Seply Store Pekalongan Griya Yumnafila	Jalan pahlawan utara km 0 \n(depan pegadaian kajen)\nDsn. Ta
+-7.02744	109.58823	2	Shop	Outlet Abika Kabupaten Pekalongan	Jln Mandurorejo (sebelah Alfamart depan BKK Kajen) pekalonga
+-7.02745	109.58763	2	Shop	Lubada Jaya	Jl. Mandurorejo Kajen Jl. Tambor
+-7.02745	109.59290	12	Bank	Bank Jateng KC Kajen	Jl. Rinjani No.1A
+-7.02746	109.58949	26	Other places	Bawaslu Kab Pekalongan	Jalan Mandurorejo
+-7.02753	109.59151	50	Other places	Aqiqah Plus Kajen	Jl.Mandurorejo No.01 Kajen, Nyamok, Kec. Kajen
+-7.02753	109.59151	69	Travel	Mmbtravel.pkl	jl. Mandurejo nyamok kajen pekalongan
+-7.02755	109.58695	17	Shop	OPTIK B RISKI Kajen	Jl. Mandurorejo Kajen No.446 (Depan SMA 1 Kajen) Nyamok, Kec
+-7.02755	109.58695	29	Other places	Rumah Terapi Kajen	Jln kandaseda.tanjungkulon dukuh kmranggon. kajen
+-7.02756	109.58408	5	Bank	BPR Bank Surya Yudha Branch Pekalongan	Jl. Mandurorejo Kajen No.504
+-7.02757	109.58772	46	Health	EPZA Clinic Kajen	Jl. Mandurorejo Kajen No.343
+-7.02762	109.58648	35	Other places	Kantor Pos Kajen 51161	Pekalongan
+-7.02764	109.58770	3	Bank	BPR BKK Kabupaten Pekalongan	Jl. Mandurorejo No.344
+-7.02767	109.58614	15	School	SMA Negeri 1 Kajen	Jl. Mandurorejo Kajen No.446
+-7.02768	109.58743	34	School	Dewa Computer	Jalan Mandurorejo No.345
+-7.02772	109.58770	62	Other places	dr. Arif Dharmawan, Sp.OG, M.Kes | Dokter kandungan kajen | Klinik Keh	Jl.Mandurorejo No.343
+-7.02772	109.58999	36	Cafe	Warkop Ketan Bakar	Jl. Alun Alun Utara
+-7.02773	109.57716	36	Restaurant	Nasi Padang Buyuang	Jalan Mandurorejo Kajen
+-7.02775	109.58974	50	Other places	Lapak Kopi	Jalan Mandurorejo
+-7.02779	109.58932	30	Restaurant	Lesehan Mbak Rya	Jl Mandurorejo Kajen Kabupaten PEKALONGAN
+-7.02780	109.58776	42	Other places	0853 2903 6883 USG 4D Dokter Kandungan Terdekat Kajen EPZA Clinic	EPZACLINIC Jl. Mandurorejo No. 343 Kajen Pekalongan (Sebelah
+-7.02785	109.58813	6	Cafe	Loemento Cafe and Resto	Jl. Mandurorejo Kajen No.447-245
+-7.02787	109.57214	7	Mosque	Masjid Agung UIN K.H Abdurrahman Wahid	Rowolaku, Kec. Kajen, Kabupaten Pekalongan
+-7.02793	109.58065	40	Other places	N2N Sticker Kajen	Jalan Bima 481
+-7.02795	109.59207	40	Shop	Pekan Raya Kajen	Jl. Mandurejo No.1
+-7.02795	109.59271	38	Cafe	Angkringan bang Saprol	Jl. Mandurorejo Kajen
+-7.02798	109.59251	35	Other places	OPTIK PUAS	Jalan Mandurorejo No475
+-7.02799	109.58044	7	Shop	Toko Sepatu HS Kajen	Jl. Diponegoro No.791
+-7.02808	109.59312	8	Shop	Seply Store Pekalongan Griya Yumnafila	Jalan pahlawan utara km 0 \n(depan pegadaian kajen)\nDsn. Ta
+-7.02813	109.59410	7	School	SDN Tanjungsari Kajen	Jalan Mandurorejo No.50
+-7.02815	109.58056	0	Shop	Yaffa Accessories	Jl. Diponegoro
+-7.02815	109.59303	38	Restaurant	Sup Buah Duren Bang Maman	Pekalongan
+-7.02818	109.59138	18	Park	Taman Pendopo Kajen	Jl. Mandurorejo Kajen No.447
+-7.02820	109.59347	20	Restaurant	Rocket Chicken Kajen	Jl. Mandurorejo Kajen No.34
+-7.02824	109.59402	43	Other places	Karina Jenny	Pekalongan
+-7.02826	109.59382	25	Restaurant	Sate Ayam Indramayu	Jl. Mandurorejo Kajen
+-7.02831	109.57758	71	Other places	CV Sanjaya Liftcor	Pekalongan
+-7.02836	109.58066	13	Shop	Toko karangan bunga di pekalongan	Kajen
+-7.02837	109.58676	60	Other places	KUA Kecamatan Kajen	Pekalongan
+-7.02844	109.58913	48	Other places	Gedung Kesenian	Jalan Mandurorejo
+-7.02844	109.59454	-16	Alfamart	Alfamart	Gg. Kawedanan
+-7.02845	109.59538	27	Restaurant	nasi goreng bang zivan	Jalan Mandurorejo
+-7.02847	109.59138	15	Government office	Pendopo Kabupaten Pekalongan	Kajen Pekalongan
+-7.02847	109.59138	41	Shop	Nur Collection	Kajen Pekalongan
+-7.02847	109.59544	29	Cafe	Warmindo and foodtruck	Jl. Mandurorejo Kajen
+-7.02848	109.59383	28	Restaurant	Pondok Makan & Lesehan Kulu Asri	Desa Kulu
+-7.02849	109.59139	2	Shop	Toko Nafasa kajen	Jln.Mandurorejo kajen
+-7.02851	109.59487	7	Shop	Butik Eticha Griya Yumnafila	Jalan Mandurorejo
+-7.02852	109.59487	40	Beauty and barber	Ofha Salon	Jl mandurorejo Timur Alun2 Kajen
+-7.02856	109.59302	70	Travel	Surya Wisata	Gg. Kawedanan No.82
+-7.02856	109.59552	8	Restaurant	Bintang Resto & Cafe	Jalan Mandurorejo
+-7.02856	109.59567	7	Shop	Beelshop	Jl. Mandurorejo
+-7.02857	109.59899	5	Restaurant	Warung Makan Pring Petung	Jl. Teuku Umar
+-7.02860	109.59640	8	Shop	Mutif Corp	Jalan Mandurejo 84A
+-7.02862	109.59534	41	Restaurant	Warung Makan Bu Mus	Jl. Mandurorejo Kajen
+-7.02867	109.59662	6	Restaurant	Gulai Kepala Ikan Pak Oetoet	Jl. Teuku Umar No.67
+-7.02868	109.57999	11	Shop	Teras Keke Gandarum Butik Dina Oka	Jl. Diponegoro lingkungan No.774, RT.10/RW.04
+-7.02869	109.58755	67	Other places	Graha Narapati	Nyamok, Kajen, Kab. Pekalongan, Jawa Tengah
+-7.02869	109.59653	59	Other places	Marketing Rumah dan Tanah Kab.Pekalongan	Tanjungkulon, Kajen
+-7.02879	109.58028	30	Other places	Praktek Dokter Lily Gunawan	Jl. Diponegoro No.779
+-7.02900	109.58998	11	Government office	Perjahitan konveksi	Jalan pekajangan
+-7.02905	109.59138	7	Government office	Kantor Bupati Kab.Pekalongan	Jalan Mandurejo, Kab.Pekalongan
+-7.02906	109.59627	54	Other places	Radio kfm	Jalan Mandurejo
+-7.02911	109.57986	2	Shop	Bigen Cell	Jl. Diponegoro No.771
+-7.02922	109.58727	29	Shop	Al-Faiz Digitalprint & Souvenir	Jl. Nyamok Dk. Tambor, RT.07/RW.03
+-7.02925	109.59886	14	Government office	KPU Kabupaten Pekalongan	Jl. P. Mandurorejo No.84 A
+-7.02926	109.57931	35	Other places	Kampus 1 Muhammadiyah Kajen	Pekalongan
+-7.02932	109.59925	28	Mosque	Masjid Baitussalam	Jl Kyai Sinangu
+-7.02972	109.59909	26	School	SMA PGRI 2 Kajen	Jalan Mandurorejo Timur
+-7.02975	109.58205	67	Other places	Praktek Dokter Gigi Pritia	Jalan
+-7.02981	109.57987	7	School	SMP Negeri 1 Kajen	Jl. Diponegoro No.769
+-7.02989	109.57895	4	School	MTs Muhammadiyah Kajen	Jl. Diponegoro No.754
+-7.03000	109.55389	42	Other places	Kali Kajongan	
+-7.03001	109.57917	15	School	SD Muhammadiyah Kajen	Jl. Diponegoro No.814
+-7.03005	109.57898	6	Mosque	Masjid Al-Ikhlas Kajen	Jl. P. Diponegoro No.754
+-7.03022	109.57918	8	Bank	BTM Kajen	Jl. Diponegoro No.759
+-7.03051	109.57898	8	Shop	TB.Priangan Dua	Jalan Pasar Kajen No.756
+-7.03058	109.52197	16	School	Smp2 Kesesi, Pekalongan	Jl. Raya Karyomukti Kesesi Pekalongan
+-7.03101	109.57916	53	Other places	Pekan Raya Kajen 2024	Jl. Mandurorejo Kajen, Tambor, Nyamok, Kec. Kajen
+-7.03115	109.59740	5	Restaurant	D'mancing Pemancingan Resto and Kolam Renang	belakang SMA PGRI 2, Jl. Singosari
+-7.03118	109.57867	32	Restaurant	Warung Makan Mbak Kiptiyah	komplek kjos pasar Jl. Diponegoro No.66
+-7.03118	109.58005	17	Government office	Kajen, Pekalongan, Jawa Tengah	Jalan Diponegoro Kajen
+-7.03146	109.57903	51	Other places	Terminal Lama Kajen	Pekalongan
+-7.03149	109.57847	2	Restaurant	Pasar Kajen	Pekalongan
+-7.03154	109.58810	8	School	Pondok Pesantren Tahfidzul Qur'an Asy-Syifaa' Nyamok Kajen Pkl	Pekalongan
+-7.03167	109.57835	1	Shop	Toko emas kendi kajen	kios pasar kajen Jl. Diponegoro No.23 24
+-7.03171	109.57967	7	School	SD Islam Kajen	JL. Singosari, RT. 9/RW. 4, Cokrah Kajen
+-7.03191	109.57288	54	Other places	Klinik Pratama PKU Muhammadiyah Kajen	Pekalongan
+-7.03212	109.57835	43	Restaurant	Toko Pojok Sarwono	Pekalongan
+-7.03213	109.57318	61	Other places	Lapangan Nasional Kajen	Jl. Lap. Nasional
+-7.03227	109.57820	7	Shop	Toko Ditanara Busana	Jl. Diponegoro
+-7.03231	109.57944	4	Shop	toko Ande cell	Jl. Singosari No.678
+-7.03234	109.57815	35	Car and motorbike	Dealer Yamaha SIP Kedungwuni	3MF4+PMC, Jalan Raya, Jayan Kidul, Kertijayan, Kec. Buaran
+-7.03235	109.58970	14	Government office	Dinas Pekerjaan Umum Dan Penataan Ruang Kabupaten Pekalongan	Jalan Singosari
+-7.03237	109.59957	62	Other places	Pt Bina Artha Adi Pratama Kajen	Jalan Singosari
+-7.03240	109.57815	70	Other places	ChicUpdate.id	Pringrejo
+-7.03249	109.59838	7	Restaurant	Warung Swike Bu Rohimah	Jl. Singosari
+-7.03250	109.59840	28	Cafe	Warung Gerobak	Jl. Singosari
+-7.03252	109.57792	16	Government office	Kantor Kecamatan Kajen	Jl. Diponegoro No.469
+-7.03253	109.57986	27	School	Tk Muslimat Nu Kajen	Pekalongan
+-7.03255	109.57808	34	Other places	Cv.berkah Jaya Abadi - 2 putri	pringsurat rt01 rw01 kajen pekalongan
+-7.03255	109.58771	8	School	SDN 01 Nyamok	Jl. Singosari
+-7.03259	109.58311	7	Shop	PKL Vapestore Kajen	Jl. Singosari No.732
+-7.03268	109.58687	29	Other places	Bengkel Dinamo Roffi Putra	jl.singosari kajen kabupaten pekalongan
+-7.03269	109.58308	50	Other places	Perum Mutiara Permai 1 Dan 2 Kajen	Jalan Singosari
+-7.03270	109.58421	26	Shop	irwantolutfiyanti	Jalan Singosari 9
+-7.03271	109.57801	11	Shop	Rena Parfume	Jl. Diponegoro
+-7.03272	109.57958	42	Other places	Pdam Kab Pekalongan	Pekalongan
+-7.03273	109.58549	25	Shop	Batik Luwes Ayu	Jalan Singosari 9
+-7.03289	109.59312	23	Shop	Bee Batik	kajen
+-7.03291	109.57692	20	Shop	Kebun Budidaya Anggrek Pekalongan	Lingkungan Bandungan Wetan Rukun Tetangga 007 Rukun Warga 00
+-7.03310	109.57774	36	Bank	Autorefill	Jl. Diponegoro No.168
+-7.03318	109.57664	68	Other places	Gema Kota Santri	Jl. Alun Alun Utr No.1
+-7.03326	109.57752	48	Shop	Meubel Abrori	Jl. Diponegoro No.451
+-7.03339	109.57732	5	Mosque	Masjid Jami Kajen	Jl. Diponegoro
+-7.03343	109.57778	38	Hotel	Perumahan Permata Residence Kajen	Jl. Diponegoro
+-7.03353	109.52370	49	Other places	Karang Taruna Cipta Mulia	Jalan Karyomukti Kesesi
+-7.03356	109.57761	14	Car and motorbike	Planet Ban Raya Diponegoro Kajen	Jl. Diponegoro No 671, Rt. 012, Rw. 004,Kec. Kajen
+-7.03362	109.57747	12	Shop	Toko Sumber Abadi	Pasar Kajen No.630
+-7.03372	109.52349	14	School	Smp2 Kesesi, Pekalongan	Jalan Raya Karyomukti Kesesi Pekalongan
+-7.03373	109.58925	7	Restaurant	Toko Rades Nyamok	Jl. Raya Tj. Kulon - Kajen No.1
+-7.03375	109.57635	71	Other places	Koperasi Bina Swadaya	Ruko Sibedug Kios 2, Kajen
+-7.03382	109.57753	37	Shop	Toko Plastik Riski Abadi	Jalan Diponegoro
+-7.03385	109.57661	38	Government office	Tpa Aisyiyah	Jalan Diponegoro 754
+-7.03402	109.57710	23	Shop	sherly.petshop	Diponegoro,kajen
+-7.03404	109.57710	14	Restaurant	F.A.A Corp - BFK	Gang Kawedanan Pintu Gendul Kajen
+-7.03404	109.57710	53	Other places	Hasbuna Jaya Mandiri	Jalan Diponegoro 103
+-7.03407	109.57702	47	Shop	L&D Store	Jl. Diponegoro
+-7.03416	109.57739	3	School	SMP NU Kajen	Jl. Diponegoro No.204
+-7.03419	109.57603	11	School	SD Negeri 01 Kajen	Jl. Tentara Pelajar
+-7.03431	109.57718	10	Shop	FS.ID Pusat Laptop & Komputer	Jl. Diponegoro No.204B
+-7.03435	109.57683	33	Shop	Lintang Celana Murah	Kajen Jl.diponegoro Rt.03/01 no.156
+-7.03437	109.57706	43	Restaurant	Bawang grosir kajen	Pekalongan
+-7.03447	109.57697	30	Restaurant	Delizia Bakery and Cake	Jl. Diponegoro No.150
+-7.03460	109.57471	60	Other places	Asrama Polsek Kajen Blok timur no. 25	Kajen
+-7.03467	109.57665	14	Bank	BRI Unit Kajen	Jl. Diponegoro No.148
+-7.03476	109.57657	33	Bank	Bank BRI Teras Pasar Kajen	Jl. Diponegoro
+-7.03481	109.57652	47	Sport	Toko Sido Mulyo Kajen	Jl. Diponegoro No.146, RT.03/RW.01
+-7.03500	109.57662	14	Government office	KKG PAI Kabupaten Pekalongan	Pekalongan
+-7.03501	109.57661	14	Government office	Rumah Dinas Wakil Bupati Pekalongan	Jl. Diponegoro
+-7.03508	109.57643	14	Shop	Oemah Dhahar Daffa	Jalan Diponegoro 216
+-7.03508	109.57643	34	Mosque	Mushola Al-Majid Gandarum Kajen	Pekalongan
+-7.03529	109.57645	54	Other places	Kantor Lurah Kajen	Jalan Diponegoro
+-7.03532	109.57591	50	Other places	Polsek Kajen	Jl. Pangeran Diponegoro No.140
+-7.03545	109.57275	6	Cafe	Warung Makan Upin Ipin	Jl. Ki Ageng Giring
+-7.03555	109.57596	11	Car and motorbike	Mas Win Astra	Pekalongan
+-7.03566	109.57452	5	School	BLC AHE Pekalongan	Pekalongan
+-7.03579	109.57143	-1	Alfamart	Alfamart Kajen Baru	Jl. Raya Kajen, RT.01/RW.01
+-7.03580	109.59620	25	Shop	UMI Textile	Jl. Kendasada
+-7.03583	109.57810	9	Restaurant	Bunda Fara Kitchen	Jl. Diponegoro, Gg. Kawedanan Lingk, RT.03/RW.01
+-7.03584	109.57783	14	Shop	Oemah Dhahar Daffa	Jalan Diponegoro 216
+-7.03586	109.57397	43	Shop	batik_garutan_pekalongan	Jalan Raya Pekiringan Alit 3
+-7.03592	109.57551	38	Health	ahli gigi	Jl. Diponegoro
+-7.03602	109.57406	28	School	UPTD Pendidikan Kajen	Jalan Raya Pekiringan Alit
+-7.03611	109.57485	52	Other places	Koramil 03 Kajen	Jl. Ki Ageng Giring
+-7.03612	109.57572	8	Shop	Meubel Haji Umar	Jl. Kyai Sinangu No.1
+-7.03613	109.56447	40	Other places	Pondok Pesantren Ki Ageng Giring	Pekalongan
+-7.03639	109.56194	38	Other places	Kali Kajen (vattendrag)	Pekalongan
+-7.03640	109.57552	3	Minimarket	Toko Pandongane	Jl. Diponegoro No.111
+-7.03647	109.54980	32	School	SD Negeri 01 Langensari	Pekalongan
+-7.03656	109.55988	59	Other places	Green Panorama 1 Kajen	Jl. Raya Ki Ageng Giring, Pekiringan Alit, Kajen, Pekalongan
+-7.03660	109.56478	38	Shop	Arsylla Cell	Pekalongan
+-7.03676	109.57546	36	Restaurant	Larisa Bakery	Jl. Diponegoro No.111, RT.:002 rw001, kajen kidul
+-7.03680	109.55725	51	Other places	Klinik H Burhan	Pekiringan Alit
+-7.03718	109.57434	27	Restaurant	Warung Makan Barokah	Pekalongan
+-7.03730	109.56486	13	School	SDN 01 Pekiringan Alit	Jl. Ki Ageng Giring
+-7.03739	109.57484	27	Other places	Terminal Kajen	Jl. Diponegoro Kajen
+-7.03766	109.57481	32	Shop	Burggerd Shop	Jl. Diponegoro terminal No.depan
+-7.03777	109.52490	29	Mosque	Masjid Baiturohim Karyomukti	Pekalongan
+-7.03824	109.56804	38	Shop	Bengkel Fahroni	Pekalongan
+-7.03828	109.52328	5	Mosque	Musalla Al Ikhlas	Jl. Raya Karyomukti No.347
+-7.03862	109.56322	42	Other places	Kali Bandar	Pekalongan
+-7.03900	109.56732	21	Shop	PKL Vapehome	dukuh kembon, Pekiringan Alit
+-7.03901	109.57389	16	Hotel	Hotel Terang Bulan	Watubelah, Jl. Diponegoro No.122
+-7.03907	109.56720	32	Shop	Rumah Celana	Dukuh Desa No.RT 02
+-7.03909	109.59608	26	Restaurant	Mie Resto	Jl. Kendasada No.05, RT.05/RW.02, Kemranggon, Tj. Kulon, Kec
+-7.03917	109.52250	42	Other places	Kali Bubak	
+-7.03919	109.56015	13	Government office	Balai Desa Pekiringan Alit	Jl. Ki Ageng Giring No.2
+-7.03941	109.57381	11	Shop	Qonitahijab	Belakang pasar kajen samping mushola. kec kajen kab pekalong
+-7.03941	109.57381	17	Government office	Alun-alun Kajen Pekalongan	Kajen
+-7.03941	109.57381	24	Cafe	Linggo coffe	Kajen Kel., Kajen, Pekalongan, Indonesia
+-7.03941	109.57381	24	School	hmjpai_iainpekalongan	Rowolaku, Kec. Kajen, Pekalongan, Jawa Tengah 51161
+-7.03941	109.57381	28	Other places	GRIYA sehat KAJEN pekalongan	𝐣𝐚𝐥𝐚𝐧 𝐦𝐚𝐧𝐝𝐮𝐫𝐨𝐫𝐞𝐣𝐨 𝐤𝐚𝐣𝐞𝐧
+-7.03941	109.57381	3	Government office	Kemenag Kab. Pekalongan	Jl. Krakatau No. 7
+-7.03941	109.57381	4	Shop	Distributor Rahnem Rauna Griya yumnafila Pekalongan	jln Mandurorejo no 411 Sebelah Alfamart depan BKK Kajen, kaj
+-7.03941	109.57381	48	Other places	Paguyuban Genjring Sokoaji	Jalan Sokoyoso 5
+-7.03942	109.56013	4	Minimarket	CS Mart	Pekalongan
+-7.03976	109.57348	41	Restaurant	Soto Sedaap Boyolali	Jl. Diponegoro No.123
+-7.03980	109.57796	53	Beauty and barber	LASINA salon ( Spesialis Pelurusan rambut )	Jl. Kyai Sinangu
+-7.04000	109.59165	39	Other places	Kali Godeg (vattendrag i Indonesien, Jawa Tengah)	Pekalongan
+-7.04012	109.53222	23	Hotel	Kwasen	Pekalongan
+-7.04013	109.57866	14	Shop	SW Farm	JL KYAI SINANGU
+-7.04017	109.55838	41	Cafe	Warung Swike Pak Edi	Pekalongan
+-7.04042	109.57280	17	Cafe	Gspcafe.id	GSPCAFE.ID
+-7.04049	109.57867	39	Car and motorbike	SW GARAGE	Sinangoh Prendeng
+-7.04078	109.57848	7	Restaurant	Ayam Bakar & Goreng Tumbas Mriki	Jl. Kyai Sinangu
+-7.04097	109.57298	31	School	PKBM ARUM	Pekalongan
+-7.04108	109.55634	36	Other places	Alodia School	Jalan Ki Ageng Giring 2
+-7.04135	109.57255	27	School	SDN 02 Pekiringan Alit	Jl. Diponegoro No.49
+-7.04162	109.57884	33	Shop	Rizky Cell	Jl. Kyai Sinangu
+-7.04200	109.53485	25	Hotel	Kwasen	Pekalongan
+-7.04300	109.58291	61	Other places	Ky. Sinangu Farm	Pekalongan
+-7.04333	109.58771	67	Other places	Sekolah Dasar Negeri 01 Sinangoh Prendeng	Ds Sinangoh Prendeng 2
+-7.04336	109.53053	33	Mosque	Masjid At Taufiq Kwasen	Dukuh Swangan
+-7.04362	109.55046	28	School	SDN Wonorejo 1	Dk
+-7.04363	109.54984	2	Shop	Naysheila Fashion	Jalan Ki Ageng Giring 9
+-7.04375	109.54646	56	Beauty and barber	Cahaya Salon and Rias Pengantin	Ki Ageng Giring
+-7.04389	109.54305	57	Other places	Queen Laundry	Jl. Raya Ageng Giring
+-7.04408	109.57098	12	Church	GPdI EbenHaezer Kajen	Jl. Diponegoro
+-7.04450	109.59460	46	Other places	Sokoaji Sokoyoso	RT.01/RW.01
+-7.04460	109.59487	60	Car and motorbike	Pablo Motor	Jl. Desa Sokoyoso No.2, RT.01/RW.01
+-7.04573	109.53675	30	School	SDN 01 Podosari	Jl. Raya Desa Podosari
+-7.04624	109.58862	9	Restaurant	Soto Mak Iyu	jalan Depok, RT.02/RW.06
+-7.04651	109.59607	2	Government office	Balai Desa Sokoyoso	Dusun Krajan, RT. 02 RW. 01, Sokoyoso, Kajen
+-7.04658	109.56709	50	Other places	مكتبــة دار الأثــر الإسلاميــة - Darul Atsar Al Islamiyyah	Jalan Diponegoro 103
+-7.04658	109.56709	53	Travel	Batik Indo Tour & Travel	Jalan Diponegoro 103
+-7.04673	109.56754	33	Other places	Alif Print Kajen	Dk. Bandar Utara Gg. Sukamandi No.12, RT.03/RW.06
+-7.04681	109.53314	36	Shop	dio jeans konveksi	Pekalongan
+-7.04702	109.56940	38	Restaurant	WARUNG MAKAN SEDERHANA Mba Gemoy	Pekalongan
+-7.04704	109.56514	63	Other places	Wiwit Servis Elektronik	Pekalongan
+-7.04750	109.59722	40	Other places	Kali Tengah (periodiskt vattendrag i Indonesien, Jawa Tengah, lat -7,0	Pekalongan
+-7.04772	109.56940	41	Sport	Lapangan Remaja Gandarum	Pekalongan
+-7.04782	109.56871	2	Cafe	Kedai Kopi Volkadot	Jl. Diponegoro
+-7.04783	109.56851	27	Restaurant	geprek_jadugpandowo	kajen. jl diponegoro. gandarum
+-7.04796	109.57216	47	Beauty and barber	Lestari glow pekalongan	Jl. Karagan Utara No.26, RT.2/RW.10
+-7.04807	109.56862	31	Other places	Plafon PVC KAJEN	jln diponegoro desa gandarum
+-7.04851	109.57400	40	Other places	Perumahan Griya Kajen Indah Gandarum	Jl. Jeruk Raya No.280, RT.002/RW.012
+-7.04879	109.57282	31	Other places	Distributor Resmi MCI Gandarum Kajen	Gg. Anggrek III No.40
+-7.04887	109.57206	16	Restaurant	Rembulan	51161, Pekalongan, Indonesia
+-7.04907	109.56676	10	Restaurant	Lesehan aldan pekalongan	tambor, nyamok ,kajen
+-7.04909	109.56680	2	Restaurant	Warung Lesehan Riziq	Tambor, Nyamok, Kec. Kajen, Pekalongan, Jawa Tengah 51161
+-7.04909	109.56680	20	School	SMA 1 Kajen - Kab. Pekalongan	Kajen
+-7.04909	109.56680	26	School	UKM-F Dycres UIN Gusdur Pekalongan	Kajen
+-7.04909	109.56680	27	Hotel	Perum Griya Mustika 3	Gejlig, Kec. Kajen, Kabupaten Pekalongan, Jawa Tengah 51161
+-7.04909	109.56680	33	Other places	Perpustakaan Umum Kabupaten Pekalongan	Jalan Krakatau no. 03 Kajen, Kab. Pekalongan
+-7.04909	109.56680	34	Other places	Mal Pelayanan Publik Kabupaten Pekalongan	Jl. Sindoro No. 6 Kajen
+-7.04909	109.56680	68	Other places	sekarbabyspahomecare	Kajen
+-7.04919	109.57257	35	Mosque	Mushola Al Firdaus	Perum Griya Kajen Indah
+-7.04920	109.56757	42	Shop	Warung Gendis	Jalan Raya
+-7.04949	109.56774	32	Car and motorbike	Cucian Mobil Padang Jaya	Gg. Nurmeng
+-7.04964	109.58249	31	Cafe	Kopi Teros	Jl. Pesindon Raya
+-7.04978	109.56744	17	Health	Terapi Sehat Bidan Rowina Kajen Pekalongan	Jalan Raya
+-7.04986	109.56734	54	Other places	Baby Spa	Jl. Diponegoro
+-7.04993	109.56827	67	Other places	Kreator Jalanan	jalan lapangan remaja
+-7.04997	109.59755	8	School	SDN 01 Sokoyoso	Dukuh Kembang Jl. Desa Sokoyoso, RT.05/RW.02
+-7.05000	109.54999	37	Other places	Boearan	
+-7.05021	109.56684	6	Mosque	Masjid Jami Yasmin Gandarum	Jalan Diponegoro
+-7.05069	109.56659	35	Other places	Mom and BabySpa Bidan Rowina	Gandarum Kel., Kajen, Pekalongan Kabupaten, Indonesia
+-7.05069	109.56659	54	Other places	STAIN Residence	Gandarum Kajen kab Pekalongan
+-7.05100	109.56635	33	Government office	Balai Desa Gandarum	Jl. Diponegoro No.102
+-7.05109	109.56651	8	Cafe	Kedai Kita	Jl. Diponegoro
+-7.05117	109.56651	26	Shop	Slamet Plavon Pvc	Jalan Diponegoro
+-7.05139	109.55639	39	Other places	Kali Buaran (periodiskt vattendrag i Indonesien, Jawa Tengah, lat -7,0	Pekalongan
+-7.05175	109.56599	3	School	SDN 01 Gandarum	Jalan Diponegoro 142
+-7.05196	109.58533	1	Shop	Toko Kaca Bramasari	Jalan Raya Gejlig 28
+-7.05227	109.56605	19	Shop	Distributor PVC pekalongan	Pekalongan, Indonesia
+-7.05233	109.56625	17	Shop	Pusat pvc pekalongan	Pekalongan, Indonesia
+-7.05256	109.58212	43	Beauty and barber	Rias & Sewa Kebaya BJ	Dukuh Krajan, RT. 04 / RW.01, Desa. Sabarwangi, Kajen, Pekal
+-7.05285	109.58921	27	Other places	Puskesmas Kajen 2 Official	Ds. Sokoyoso, Kecamatan Kajen. Kab. Pekalongan
+-7.05288	109.56499	21	Shop	Hanum Boutique	dk buaran, RT.01/RW.03
+-7.05304	109.58514	68	Other places	montana parfume	jl raya km 0 ruko mentari no 15 sibedug kajen
+-7.05325	109.56116	26	Shop	Rizki Plafon PVC	Dk Bandar Utara RT 1 RW 6\nDS. Gandarum\nKec. Kajen
+-7.05339	109.59849	6	School	SMP Negeri 4 Kajen	Jl. Desa Sokoyoso No.SMP 4
+-7.05362	109.57001	51	Beauty and barber	jek_barber	JEK BARBER cuts & shave\nKaragan Utara, Gandarum, Kec. Kajen
+-7.05372	109.58508	61	Other places	Ponpes Kyai Gede Kajoran	Pekalongan
+-7.05476	109.52580	12	Restaurant	Waroeng Pojok MBA Fifi	Pekalongan
+-7.05517	109.53908	18	Government office	Tambakroto Kajen	Jl.raya Kajen Kandangserang Km 7
+-7.05700	109.58694	28	Park	Lapangan Buper Desa Kajongan	Pekalongan
+-7.05881	109.51552	54	Other places	Cengkreng	gang krengas
+-7.05888	109.56611	30	Other places	SMP Negeri 4 Kajen	Jl. Sokoyoso Kajen, Kab. Pekalongan
+-7.06112	109.51276	39	Other places	Gunung Gersuk	Pekalongan
+-7.06237	109.53551	46	Other places	perumahan baity janaty residence	gejlik kajen
+-7.06326	109.53951	17	Government office	Balai Desa Tambakroto	Desa Tambakroto
+-7.06333	109.53906	18	Government office	Tambakroto Kajen	Jl.raya Kajen Kandangserang Km 7
+-7.06343	109.59837	16	Hotel	Desa Pringsurat Kajen	Desa pringsurat Kajen
+-7.06528	109.55832	41	Other places	Kali Kebrok	
+-7.06621	109.55341	61	Other places	CPJF Semarang 8	Pekalongan
+-7.06655	109.53751	23	Government office	Tambakroto	Pekalongan
+-7.06659	109.50770	27	School	SD N 01 Windurojo	Serang, Windurojo Kecamatan Kesesi
+-7.06733	109.50774	25	Mosque	Masjid Windurojo	Pekalongan
+-7.06768	109.55305	54	Other places	Iswara_creativ	ds. kalijoyo - Kajen
+-7.06778	109.53777	41	Other places	Kali Deng (periodiskt vattendrag i Indonesien, lat -7,07, long 109,54)	Pekalongan
+-7.06797	109.58379	42	School	SD Negeri 02 Kebonagung Kajen	Jalan Gutoko
+-7.06916	109.50768	61	Restaurant	servis elektronik	Jl. Raya Desa Windurojo rt003
+-7.06922	109.53490	43	Other places	TK Aisyiyah Tambakroto	Desa tambakroto,kecamatan kajen
+-7.07067	109.56657	39	Other places	Kali Lemberang	Pekiringan Ageng
+-7.07179	109.50912	51	Travel	Pekalongan - Djakarta	Pekalongan
+-7.07469	109.58486	38	Shop	Arinka Collection	Pekalongan
+-7.07777	109.56277	41	Other places	Igir Punggangasem	Pekalongan
+-7.08167	109.51028	37	Other places	Gunung Lesung	Windurojo
+-7.08667	109.52971	42	Other places	Kali Guci (periodiskt vattendrag i Indonesien, lat -7,09, long 109,53)	Pekalongan
+-7.08683	109.53055	39	School	SD Negeri 01 Tajur	Ds.tajur.kec.kandangsera
+-7.08945	109.50611	38	Other places	Gn. Siglutak	Pekalongan
+-7.08996	109.57735	5	Restaurant	Ndoroglompong	Dukuh Sadang Linggo Asri Kajen
+-7.09017	109.57738	14	Sport	Octopus Premium Sepeda Listrik Kajen	Jalan Mandurorejo 4
+-7.09017	109.57741	14	Shop	Toko Nafasa kajen	Jalan Mandurorejo kajen
+-7.09050	109.57369	27	Shop	olshop_pangestu	jl.raya linggoasri kajen
+-7.09050	109.57369	8	Shop	Toko Nafasa kajen	Jln.Mandurorejo kajen
+-7.09139	109.55916	38	Other places	Igir Simangli	Pekalongan
+-7.09333	109.53833	41	Other places	Kali Tenggiling	
+-7.09334	109.54861	41	Other places	Igir Sipranji	Pekalongan
+-7.09951	109.58540	13	Park	Linggo Asri	Pekalongan - Banjarnegara

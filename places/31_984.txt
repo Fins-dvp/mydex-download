@@ -1,0 +1,538 @@
+3.10003	98.48643	39	Other places	Adira Finance Satelit Kaban Jahe	Jalan Bambu Runcing
+3.10003	98.48759	9	Cafe	Kedai Kopi Tiga Serangkai Lama	Lau Cimba Kabanjahe
+3.10004	98.49430	2	Health	Klinik Utama Elia	Jl. Mariam Ginting No.1
+3.10005	98.49026	10	Mosque	Masjid Taufiq, Samura, Kabanjahe	Jalan Samura
+3.10006	98.48589	5	Restaurant	Rasa Sayang	Jl. Kapten Bangsi Sembiring No.142
+3.10007	98.48689	34	Shop	Sopan Karya Keramik	Jl. Bambu Runcing No.17
+3.10008	98.49082	25	Hospital	Bakti Murni	Jalan Letjen Jalan Letnan Rata Perangin-Angin 18
+3.10012	98.48916	43	School	YPK GBKP	Jalan Kapten Selamat Ketaren 35
+3.10014	98.48614	25	Restaurant	Iyo 24	JL K. Bangsi Sembiring, No. 24, Padang Mas, Karo
+3.10014	98.48920	29	Other places	Kantor Moderamen GBKP	Jl. Kapten Pala Bangun No.66
+3.10016	98.48681	25	Cafe	Warkop Cahaya	Karo
+3.10016	98.48719	37	Minimarket	Bangun	Jl. Kapt. Upah Tendi Sebayang No.16
+3.10017	98.48578	14	Restaurant	My Bakso	Jalan Kapten Bangsi Sembiring No. 142
+3.10017	98.48912	37	Other places	Kantor PAUD GBKP	Jalan Mariam Ginting 16
+3.10020	98.48743	50	Other places	Klinik Gigi HARMONIS	Jl. Letnan Mumah Purba No.67
+3.10020	98.49067	2	School	St. Yoseph Kindergarten and Elementary School	Jl. Letnan Rata Perangin-Angin
+3.10022	98.48606	23	Church	GBI Pagi Sore	Jalan Kapten Bangsi Sembiring 22A
+3.10022	98.48784	13	Shop	Deras 2	Pasar Kabanjahe, JL Letnan Mumah Purba, Kabanjahe, Karo
+3.10022	98.49129	26	Other places	Pasqua CCTV	Jl. Letnan Rata Perangin-Angin No.20
+3.10023	98.48664	39	School	Kantor Dinas Pendidikan Kabupaten Karo	Pasar Kabanjahe, Jalan Kapten Bangsi Sembiring 73A
+3.10023	98.48664	53	Other places	PT TELKOM Indonesia KC Kabanjahe	Pasar Kabanjahe, Jalan Kapten Bangsi Sembiring 73A
+3.10024	98.49297	28	Restaurant	Bakso Evi	Jl. Pahlawan No.24
+3.10025	98.48643	28	School	Spekta Academy Tanah Karo	Pasar Kabanjahe, Jalan Kapten Bangsi Sembiring 73A
+3.10026	98.48483	56	Car and motorbike	Bengkel chio	Jl. Kapten Bom Ginting No.13
+3.10026	98.48648	33	Beauty and barber	Toko serba baru	Jalan kapten bangsi sembiring no.51, Padang mas
+3.10027	98.48611	13	Restaurant	Pasar Kaget Kabanjahe	Jalan Kota Cane
+3.10027	98.48675	26	Restaurant	Central asia	Jl. Sisinga Mangaraja
+3.10032	98.48656	4	Cafe	Roti Bakar AHENG	Jalan Sisinga Mangaraja 2
+3.10032	98.48665	14	Restaurant	Pizza Kampung	Jalan Sisinga Mangaraja 2
+3.10033	98.48642	39	Restaurant	Rumah Makan Tiga Putri	Jl. Kapten Bangsi Sembiring
+3.10035	98.48924	69	Other places	GONAN	Jalan Kapten Pala Bangun 6
+3.10035	98.49293	18	School	Kursus Menjahit Keluarga Sembiring	Jalan Pahlawan 22
+3.10036	98.49019	13	Health	Klinik Bakti Murni Kabanjahe	Jl. Letnan Rata Perangin-Angin No.5, RW.9
+3.10037	98.48666	12	Restaurant	RM Selera	Jl. Sisingamangaraja No.1/3
+3.10039	98.49132	26	School	SD Negeri 040449 Kabanjahe	Jl. Letnan Rata Perangin-Angin No.11
+3.10042	98.48633	7	Restaurant	R.M Iyo 34	Jl. Kapten Bangsi Sembiring No.132
+3.10042	98.48862	30	Car and motorbike	Serasi Servis	Jl. Kristen No.12
+3.10044	98.48666	39	Other places	Galeri Tenun Trias Tambun	Jl. Kapten Bangsi Sembiring Jl. Sisinga Mangaraja No.#01
+3.10045	98.49467	28	Car and motorbike	Bengkel Sebayang	Karo
+3.10046	98.48711	14	Shop	Toko mas surbakti	Jalan Letnan Mumah Purba 69
+3.10047	98.49117	5	Church	Gereja Katolik Santa Perawan Maria	Jl. Letnan Rata Perangin-Angin No.13
+3.10047	98.49718	25	Hotel	GKPI Resort Kabanjahe	Karo
+3.10048	98.48940	33	Other places	Tiga Bar Lounge Balcony	Jl. Kapten Pala Bangun
+3.10052	98.48636	22	Hospital	Klinik Pratama Dr. Fu	Karo
+3.10052	98.48671	16	Pharmacy	Apotik Vita Sari	Jl. Simpang Empat
+3.10053	98.48728	31	Other places	Penjahit Masa Kini	Jalan Letnan Mumah Purba Kabanjahe
+3.10055	98.48674	33	Beauty and barber	Toko Kita	Jl. Kapten Bangsi Sembiring No.45
+3.10057	98.48690	30	Shop	Harmonis Optical	Jl. Letnan Mumah Purba No.71
+3.10057	98.48870	18	Shop	Toko Bangun 17	Jalan Abdul Kadir No.17
+3.10060	98.48690	47	Restaurant	Nina	Jl. Letnan Mumah Purba No.87
+3.10063	98.48761	19	Restaurant	Pasar Pajak Kabanjahe	Jl. Kapten Bangsi Sembiring
+3.10066	98.49250	51	Other places	Vihara Mandalagiri Maitreya	Jl. Letnan Rata Perangin-Angin No.10
+3.10067	98.49242	12	Cafe	Donda	Jl. Letnan Rata Perangin-Angin
+3.10069	98.48861	27	Restaurant	Toko Garuda Baru	jalan abdul kadir No.30
+3.10069	98.49255	6	Restaurant	Rumah Makan Khas Batak Asima	Jl. Letnan Rata Perangin-Angin No.33 - 37
+3.10075	98.48763	14	Sport	Pajak Kaban Jahe	Karo
+3.10075	98.48884	36	Shop	Toko Bunga Armesin	Jl. Abdul Kadir No.7
+3.10075	98.49274	1	School	SMP Maria Goretti	Jl. Letnan Rata Perangin-Angin No.18a
+3.10077	98.48441	25	School	Les Ceria	Jl. Mesjid No.56
+3.10077	98.48888	22	Shop	Boho Store	jalan abdul kadir No.5 & 7
+3.10081	98.49014	9	Hotel	Komplek Konen Kabanjahe	Karo
+3.10083	98.48806	10	Government office	Pajak Daging Kabanjahe P.Barus	Karo
+3.10083	98.48917	14	Sport	Kantor Pac Pp Kabanjahe	Karo
+3.10083	98.49283	13	Restaurant	Bakso Mas Monggo	Jl. Pahlawan
+3.10087	98.48947	48	Shop	Sentratiket.com	Jl. Kapten Pala Bangun
+3.10090	98.49348	7	Cafe	Kede Depo	Jl. Letnan Rata Perangin-Angin No.44
+3.10092	98.48924	32	Other places	Toko perabot family	Jl. Kapten Pala Bangun No.#33 37
+3.10093	98.48703	33	Shop	Toko Siska	Jl. Kapten Bangsi Sembiring No.329
+3.10094	98.48717	32	Shop	Sembiring Jaya Toko	Jalan Kapt Bangsi Sembiring
+3.10096	98.49551	3	Restaurant	Rumah Soup Mak Rey	Jl. Mariam Ginting No.44
+3.10097	98.48892	17	Shop	Ria Busana Kabanjahe	Karo
+3.10097	98.48913	30	Other places	Tugu Catur	Jl. Kapten Pala Bangun
+3.10097	98.48930	37	Restaurant	Rumah Makan Muslim Empat Sehat	Jl. Kapten Pala Bangun No.31
+3.10100	98.48750	29	Bank	Koperasi PMJ Bontang	jalan kapten bangsi Sembiring simpang 4 Lau cimba ( Samping
+3.10101	98.48521	32	Cafe	Coffe Shop Kopi Kito	Jl. Mesjid No.31B
+3.10102	98.48686	14	Shop	Toko Mas Milala Kabanjahe	Jalan Kapten Bangsi Sembiring 118
+3.10103	98.48519	20	Mosque	Masjid Taqwa Muhammadiyah	Jl. Mesjid
+3.10103	98.49294	30	Other places	Perpustakaan Daerah	Padang MAS Kabanjahe
+3.10105	98.49284	13	Government office	Dinas Arsip Dan Perpustakaan Karo	JL. Pahlawan, Gung Leto
+3.10105	98.49300	21	Government office	Kantor Kelurahan Gung Leto	Jalan Pahlawan Kabanjahe
+3.10108	98.48512	18	Hospital	Klinik Siti Khadijah	Jl. Mesjid
+3.10109	98.48616	13	Shop	Pajak Jln Mesjid Kabanjahe	Jalan Letnan Bengkel
+3.10110	98.48692	38	Shop	Tk.Mas Sukatendel	Jl. Kota Cane
+3.10112	98.48716	4	Shop	Milala Optik	Jalan Kapten Bangsi Sembiring 122
+3.10112	98.49564	14	Restaurant	Tuku Burger	Kabanjahe
+3.10114	98.49917	24	School	Yayasan JEMARI KASIH	Jalan Letnan Mumah Purba no. 20
+3.10118	98.48721	9	Shop	Geem Goonzei	Jl. Kapten Bangsi Sembiring
+3.10121	98.49551	6	Cafe	Karobica Coffee Cafe	Jl. Mariam Ginting No.42, Kel
+3.10122	98.48543	34	Other places	Embang Pasiung Squad	Jalan Mesjid
+3.10123	98.48735	6	Shop	Naibaho	Pasar Kabanjahe, Kios No. 157B, JL Kapten Bangsi Sembiring
+3.10123	98.49981	41	Other places	Gbkp Rg Jalan Katepul	Jalan Katepul Kabanjahe
+3.10125	98.48707	3	Minimarket	Tunas tani	Jl. Kapten Bangsi Sembiring
+3.10125	98.48735	19	Shop	Sastrawati	Pasar Kaban Jahe, Kios No. 282B, JL Kapten Bangsi Sembiring
+3.10130	98.49125	30	School	TK Pembina	Karo
+3.10132	98.48962	9	Shop	Cahaya Bulan Batik	Jl. Sudirman No.14
+3.10133	98.48723	47	Travel	cindy aulia	Jalan Kapten Bangsi Sembiring 199A
+3.10133	98.48913	44	Other places	stasion KT	Jalan Sudirman
+3.10134	98.48730	13	Restaurant	UD Bumbu Arsik Nd Faizal	Karo
+3.10135	98.48839	33	Beauty and barber	Ida Salon Kabanjahe	Jalan Pasar Baru Jl. Padang Mas I No.5
+3.10136	98.48714	32	Pharmacy	Betesda	JL K. Bangsi Sembiring, No. 96, Padang Mas, Karo
+3.10136	98.49526	15	Cafe	Maspon Kabanjahe	Karo
+3.10138	98.48717	3	Bank	Bank Permata Kabanjahe	Jl. Kapten Bangsi Sembiring No.92
+3.10141	98.49285	16	Government office	Dinas Ketenagakerjaan Dan Koperasi UKM	Jl. Pahlawan No.19
+3.10143	98.48898	7	Restaurant	H and W Kitchen and Bar	Jl. Kapten Pala Bangun
+3.10145	98.48895	8	Restaurant	RM Bonaris Dua	Jl. Kapten Pala Bangun No.46
+3.10146	98.49131	30	Cafe	Warkop nael's brothers	Jl. Kartini Kelurahan Gung Leto
+3.10146	98.49380	41	Other places	Kaki Gunung Sinabung	Karo
+3.10147	98.48839	50	Beauty and barber	Salon Mejile Aku	Jalan Kapten Pala Bangun
+3.10148	98.48945	7	Shop	Toko Buku Q-Store	Jalan kapten pala bangun, sudirman no.7-9
+3.10148	98.49174	54	Other places	Jambur Dalihan Natolu	Jl. Kartini No.3
+3.10148	98.49583	-21	Alfamidi	Alfamidi Mariam.Ginting	Jl. Mariam Ginting
+3.10149	98.48732	8	Shop	Bukit Mas Jewellery	Jl. Kapten Bangsi Sembiring No.91A
+3.10149	98.49239	6	Church	GKPI Kabanjahe	Karo
+3.10150	98.49290	0	Restaurant	Bob's Cafe and Kuliner	Jl. Pahlawan
+3.10152	98.48718	36	Restaurant	Toko sanjaya	Jl. Kapten Bangsi Sembiring No.90
+3.10153	98.48895	24	Restaurant	Rumah Makan Muslim Puja Kesuma	Jl. Kapten Pala Bangun No.38
+3.10154	98.48968	7	Shop	Toko Jawak	Jl. Sudirman No.20
+3.10156	98.48891	37	Shop	Dhincka Monaza Cloth & Bag	Jl. Kapten Pala Bangun No.38
+3.10156	98.48902	3	Shop	Endy Ponsel	Jl. Kapten Pala Bangun No.23 c
+3.10158	98.49036	26	Other places	Bank Nbp 15	Jalan Letjen Jamin Ginting 26
+3.10162	98.48763	36	Restaurant	Kolding pondok salero	Pusat Pasar Kabanjahe, Jl. Kapten Bangsi Sembiring
+3.10162	98.48980	28	Beauty and barber	Ray Salon	Jl. Sinabung
+3.10163	98.49031	6	Shop	Waroeng Handphone	Jl. Sudirman No.36
+3.10164	98.48998	5	Shop	Chelsea Ponsel	Jl. Sudirman
+3.10164	98.49040	4	Bank	PT BPR NBP 15 Cabang Kabanjahe	Jl. Kapten Pala Bangun
+3.10165	98.48975	34	Other places	TK Mas Permata	Jl. Sudirman No.#26
+3.10165	98.49012	11	Shop	wincellkabanjahe	Jalan Sudirman 197
+3.10166	98.49711	20	Travel	Simpang katepul	Simpang katepul
+3.10168	98.48998	21	Shop	Tyo Ard Celular	Plza kabanjahe no No.89
+3.10168	98.49004	2	Church	GBI Lifesprings Kabanjahe PLAZA	KABAN JAHE PLAZA
+3.10171	98.49063	30	Shop	Mari Ponsel	Jl. Sudirman
+3.10172	98.49058	8	Sport	Tasima Pancing	Jl. Sudirman
+3.10172	98.49352	1	Gas station	POM Bensin Halilintar II	Jl. Jamin Ginting
+3.10175	98.49046	3	Restaurant	Kiniulin Bistro	Jalan Sudirman 34
+3.10175	98.49047	21	Shop	Dion ponsel	Karo
+3.10176	98.49034	12	Shop	Arka Cell	plasa kabanjahe No.135
+3.10176	98.49049	14	Shop	Abel Ponsel	Jalan Sudirman 210
+3.10178	98.48913	44	Beauty and barber	Jovie salon	Jalan kapten pala bangun, Komplek Kabanjahe plaza no.17
+3.10178	98.48930	55	Beauty and barber	Tika Salon	Karo
+3.10179	98.48810	49	Other places	Pasar Baru	Padang MAS, Jl. Kapten Bangsi Sembiring No.I
+3.10179	98.49006	13	Cafe	Bunga Ponsel	Jalan Sudirman 87
+3.10179	98.49348	27	Cafe	Soccer Cafe Kabanjahe	Jalan Pahlawan 11
+3.10180	98.48880	24	Hotel	Hotel Pelindung Atas	Jl. Kapten Bangsi Sembiring Jl. Padang Mas II No.14-20
+3.10180	98.49046	28	Shop	Goorky Ponsel	Karo
+3.10183	98.48983	16	Shop	Bukit Ponsel Plaza	Plaza
+3.10184	98.49001	8	Shop	Barselona ponsel	Jl. Sudirman plaza No.89
+3.10184	98.49567	39	Other places	Kantor Notaris Rica Angelia Barus Sh Mkn	Jalan Mariam Ginting 3
+3.10184	98.49633	23	Pharmacy	Rumah Produksi MKP Simalem	Jalan Katepul 3
+3.10185	98.49081	42	Shop	Arda Tech Store	Jalan Sudirman 93
+3.10186	98.49791	28	Restaurant	Bakso Surabaya	Jalan Katepul
+3.10187	98.48873	49	Beauty and barber	Aisa Beauty Salon	Jl. Padang Mas II
+3.10187	98.49040	53	Other places	Kabanjahe Plaza	Jl. Sudirman No.Kelurahan
+3.10188	98.49010	47	Shop	V Cell Kabanjahe	Jl. Sudirman No.25
+3.10190	98.49963	14	Shop	Chantiqa Parfume Shop	Jl. Katepul No.39
+3.10193	98.49839	37	Cafe	Romi Internet Cafe	Jl. Katepul No.17A Kelurahan Gung Negeri Kecamatan Kabanjahe
+3.10195	98.49564	7	Clinic	Klinik Mata SMEC Kabanjahe	Jl. Perwira No.1-2
+3.10197	98.49256	6	Restaurant	X.O.id	Jalan Pahlawan 18
+3.10197	98.49659	22	Hotel	Hotel Simole Kabanjahe	Jalan Katepul
+3.10199	98.49262	6	Cafe	X/O Cafe	Jalan Pahlawan 12
+3.10200	98.48786	36	Car and motorbike	Ira Clara Pelawi Yamaha	Berastagi
+3.10201	98.43275	43	School	Kopi Sirumbia	Jl. Komp. Pertanian
+3.10202	98.49606	21	Travel	Titipan Kilat KGP Express	Jl. Mariam Ginting Lige No.33
+3.10203	98.48891	26	Restaurant	Rumah Makan Selera Sama	Jl. Kapten Pala Bangun No.19 c
+3.10203	98.48891	5	Shop	J3 Ponsel	Jl. Kapten Pala Bangun No.19c
+3.10205	98.48681	14	Hotel	Gapela Kabanjahe	jln kapten bangsi sembiring
+3.10207	98.48759	4	Pharmacy	Apotik sari gunung	Jl. Kapten Bangsi Sembiring No.58
+3.10207	98.49057	10	Shop	Rawat Kebaya	Rawat Kebaya, Plaza Kabanjahe, Jl. Sudirman No.74-75 Lt. I
+3.10207	98.49794	43	Hospital	Puskesmas Pembantu Gung Nege	Jalan Katepul 48
+3.10210	98.49060	4	Shop	Putra PonseL Plaza Kabanjahe	Plaza kabanjahe, Jl. Sudirman Kios
+3.10212	98.49563	35	Restaurant	Istana bakso	Jl. Perwira
+3.10213	98.49052	34	Other places	Penjahit nd berando br ginting	Jalan Sudirman 76
+3.10215	98.48789	20	Cafe	Kedai Kopi Lomfat	Jl. Kapten Bangsi Sembiring No.27
+3.10215	98.48829	37	Shop	Toko depari	Jl. Kapten Bangsi Sembiring Jl. Padang Mas II
+3.10217	98.49168	66	Other places	Djames Studio	Jl. Sudirman
+3.10224	98.48785	31	Restaurant	Rumah Makan Bonaris	Jl. Kapten Bangsi Sembiring No.31
+3.10224	98.48785	34	Restaurant	Rumah Makan Mewah	Jalan kapten bangsi sembiring no.46, Padang mas
+3.10225	98.48884	34	Beauty and barber	Abadi Salon/ Dekorasi pelaminan Kabanjahe	Jalan Kapten Pala Bangun 34
+3.10226	98.48814	25	Cafe	Tambar Muas	Karo
+3.10228	98.48825	24	Cafe	Kedai kopi sejati	Jl. Kapten Bangsi Sembiring Jl. Padang Mas II No.10
+3.10228	98.48871	33	Beauty and barber	Body Wisma Pangkas	Jl. Kapten Pala Bangun No.27
+3.10229	98.49534	14	Cafe	Pivot cofee	4F2W+W5P, Jl. Perwira, Padang MAS, Kec. Kabanjahe, Kabupaten
+3.10232	98.48794	8	Restaurant	RM Lompat	Jl. Padang Mas
+3.10233	98.48875	8	Bank	Bank Sumut	Jl. Kapten Pala Bangun No.3
+3.10234	98.49553	29	Beauty and barber	Barberhood	Jl. Perwira
+3.10237	98.48872	8	Cafe	Kede kopi rizky	Jl. Kapten Pala Bangun
+3.10238	98.48796	23	Restaurant	Pondok Salero Bakso Urat	Jalan kapten bangsi sembiring no.25, Padang mas
+3.10239	98.49625	46	Other places	SMK Swasta GBKP Kabanjahe	Jalan Jamin Ginting 14
+3.10247	98.48865	17	Shop	Cv Penjahit Mode	Jl. Kapten Pala Bangun
+3.10249	98.48782	30	Pharmacy	Apotek Via Farma Tigabinanga	jl. kpt Jl. Kapten Bangsi Sembiring No.42
+3.10249	98.49287	49	Other places	DPC Partai Demokrat	Jl. Sudirman No.35
+3.10249	98.49323	15	Restaurant	Ayam Penyet Nazwa	Jl. Sudirman No.09
+3.10250	98.48865	2	Restaurant	big and big cafe	Jl. Kapten Pala Bangun No.22-24
+3.10250	98.49288	12	Government office	Gedung Serba Guna Kaban Jahe	Karo
+3.10252	98.49687	46	Other places	Kantor Telkom Kabanjahe	Jl. Mariam Ginting No.22112 no 32
+3.10254	98.48803	32	Shop	Toko Osaka Elektronik	Jl. Kapten Bangsi Sembiring No.23
+3.10260	98.48781	32	School	STIKes Arta Kabanjahe Official	Sumber Mufakat, Kabanjahe, Karo Regency, Sumatera Utara
+3.10262	98.48850	49	Travel	Efata Tour and Travel	Jalan Kapten Pala Bangun
+3.10262	98.49268	19	Church	Gereja GJAI Kabanjahe	Gg. Maranatha
+3.10263	98.49267	30	Car and motorbike	AutoClean Waterless Kabanjahe	Jalan Pahlawan 3
+3.10268	98.48798	16	Shop	Gelora ponsel	Jl. Kapten Bangsi Sembiring No.86
+3.10268	98.49380	39	Other places	Jln;sudirman K.jahee	Karo
+3.10268	98.49673	53	Other places	Kabanjahes	Karo
+3.10272	98.49026	8	Government office	Dinas Pertanian Kab. Karo	Jalan Veteran 20
+3.10272	98.49371	51	Other places	Ibrena SENT	Jalan Sudirman 10
+3.10272	98.49482	20	Cafe	Warkop Sapo Barung	Jl. Sudirman No. 78, Gungleto, Kabanjahe, Jl. Sudirman
+3.10274	98.49513	61	Other places	DPD Partai NasDem Karo	Jl. Sudirman No.80
+3.10278	98.48817	7	Shop	Kartika Ponsel	Jl. Kota Cane No.11
+3.10278	98.49677	36	Travel	Loket PAS Kabanjahe	Karo
+3.10279	98.48802	28	Restaurant	Youlanda Bakery and Cake Shop	Jl. Kapten Bangsi Sembiring
+3.10282	98.49662	17	Restaurant	Ayam Penyet Kita-Kita	Jl. Mariam Ginting
+3.10283	98.48853	14	Bank	BRI Unit Tiga Baru	Jalan Kapten Pala Bangun No. 18
+3.10283	98.48962	6	Government office	Kantor DPRD Kab. Karo	Jl. Veteran No.43
+3.10289	98.48880	17	Park	Taman Kota Kabanjahe	Jl. Veteran
+3.10290	98.48767	55	Other places	Kantor DPRD TK II Karo	Karo
+3.10291	98.49549	25	Church	Gereja Katolik	Jalan Perwira 3
+3.10292	98.48998	5	Government office	Capil Kabupaten Karo	Jl. Veteran
+3.10294	98.49085	28	Government office	Rumah Dinas Bupati Karo	Karo
+3.10295	98.48817	24	Shop	Jumatiga ponsel	Jalan Kapten Bangsi Sembiring 3
+3.10296	98.48843	39	Other places	SMP Kemala Bayangkari 2	Jl. Bayangkara No.1
+3.10298	98.49241	28	Other places	Kantor Kemenag Kab. Karo	Jln. Pahlawan Ujung
+3.10298	98.49241	40	Other places	Edisi Kegiatan Belajar	Jl. Pahlawan No.22 Simp. 6 Kabanjahe
+3.10299	98.48842	37	Restaurant	Martabak meisya	rumah makan 45, Tugu bambu runcing
+3.10302	98.48986	5	Government office	Kantor Camat Kabanjahe	Kabanjahe
+3.10302	98.49196	27	Hotel	Hotel Simarjarunjung	Simarjarunjung
+3.10305	98.49707	8	Travel	Loket PT Lalupa Karona	Jl. Mariam Ginting
+3.10305	98.49739	5	Cafe	Cafe Sumberta	Jl. Mariam Ginting Gg. Cipta
+3.10306	98.48874	30	Other places	Kantorpos Kabanjahe	Jl. Veteran
+3.10306	98.49860	53	Other places	PT TELKOM Indonesia KC Kabanjahe	Pasar Kabanjahe, Jalan Kapten Bangsi Sembiring 73A
+3.10309	98.49637	31	Restaurant	Rumah Proses Jerra Coffee	Jl. Mariam Ginting Gg. Keluarga No.7
+3.10312	98.48897	17	Bank	Bank BRI Unit Kabanjahe Kota	Jl. Veteran No.2
+3.10315	98.48891	3	Cafe	Cinur Coffee	Jl. Veteran No.1
+3.10317	98.49190	2	Government office	Dinas Ketahanan Pangan dan Perikanan Kab. Karo	Jl. Veteran
+3.10317	98.49538	32	Other places	Agapetos Fellowship	Jl. Perwira No.30
+3.10318	98.49541	49	Beauty and barber	W JAL barber	Jl. Perwira No.32
+3.10321	98.48991	7	Church	Keluarga Besar GBI RG Mart Kabanjahe, Tiga Panah, Kinepen	Jalan Veteran 76
+3.10324	98.48840	30	Other places	Monumen Bambu Runcing	Karo
+3.10326	98.49287	28	School	Dinas Pendidikan Kabupaten Karo	Jl. Veteran
+3.10327	98.49160	2	Church	GSRI Kabanjahe	Jl. Veteran No.45
+3.10327	98.49542	24	Cafe	Lapo Tuak Sitanggang	Jl. Perwira No.24
+3.10328	98.48801	47	Shop	CP Cahaya Motor Kabanjahe	Jl. Kapten Bangsi Sembiring No.#03
+3.10328	98.48988	37	Other places	Graparikios Kaban Jahe	Jl. Veteran No.76
+3.10328	98.49689	27	Church	Ruang Sekolah Minggu	Jalan Jamin Ginting 14
+3.10328	98.49689	38	Other places	Kantor Klasis Kabanjahe Tigapanah	Jalan Jamin Ginting 14
+3.10328	98.49728	3	Restaurant	Rumah Makan Aceh Ismi	Jalan Sidikalang - Medan No.88
+3.10329	98.48969	8	Cafe	Toko Kopi Berastagi Pak RM	Seberang gedung DPRD, No. 25 A, Jl. Veteran No.25 A
+3.10330	98.49708	42	Travel	Loket Sampri Kabanjahe	Karo
+3.10334	98.49277	7	Government office	Disdik Kab. Karo	Jalan Veteran 54
+3.10335	98.48937	23	Cafe	Arih Ersada Warkop	Jl. Veteran
+3.10336	98.48892	28	Restaurant	Rumah Makan Muslim 45 Maspon	Jl. Kapten Bangsi Sembiring
+3.10336	98.48898	2	Restaurant	Sate Mak Aciak Kabanjahe	Jl. Veteran No.18
+3.10337	98.49299	62	Other places	Kantor Notaris dan PPAT Pelita Sebayang	Jalan Veteran 57-A
+3.10338	98.48885	11	Shop	Lumos Party Stuff	Jl. Veteran No.11
+3.10338	98.49020	24	Sport	Karo Fighting Academy	Jl. Veteran No.29
+3.10339	98.48778	51	Other places	ASTRI ponsel	jalan simpang petarum perbulan
+3.10340	98.48872	23	Cafe	Cafe Bersama	Jl. Veteran kampung dalam No.5
+3.10340	98.48879	16	Cafe	Bersama Kafe	Jl.Veteran
+3.10340	98.48964	37	Other places	Grapari Kios	No.25 B-C, Jl. Veteran
+3.10341	98.49183	9	Cafe	Warkop Cemara	Jl. Veteran No.50
+3.10342	98.49070	34	Other places	SD Negeri 04 Kabanjahe	Jl. Veteran No.58
+3.10344	98.48742	41	Other places	Tk Eklesia Kabanjahe	Jalan Kiras Bangun 1
+3.10344	98.49045	5	Bank	Bank BNI Kabanjahe	Jl. Veteran No.19
+3.10345	98.48722	6	Church	Kantor GBKP Majelis Klasis Kabanjahe	Jalan Kiras Bangun 1
+3.10346	98.45245	17	Church	Gpdi Solagratia Nangbelawan	Nangbelawan
+3.10348	98.49742	5	Car and motorbike	Setia Motor	Karo
+3.10349	98.49104	14	School	DD's Kursus Musik Kabanjahe	Jalan Veteran 35
+3.10352	98.49747	15	Sport	EIGER kabanjahe	Jalan Letjen Jamin Ginting 19
+3.10354	98.49039	14	Bank	BNI KC Kabanjahe	Jalan Veteran No. 19
+3.10355	98.49728	13	Cafe	Nakkok.id	Jalan Mariam Ginting 16
+3.10358	98.49351	7	Bank	Bank BRI KC Kabanjahe	Jl. Veteran No.100
+3.10359	98.49536	12	Church	Gereja Injili Kasih Indonesia	Jl. Perwira No.12
+3.10360	98.48863	38	Beauty and barber	Nangin salon	Jl Bhayangkara No.2
+3.10360	98.49120	58	Other places	Kantor Pengacara Mutiara Purba	JL. Veteran 114, Gung Leto
+3.10362	98.49744	50	Other places	Air Bersih Kabanjahe 0822-6000-5148	Jalan Jamin Ginting 14
+3.10365	98.49672	25	Other places	M. Bangun Fotocopy dan Stempel	Terminal Bawah Tigabaru, Jl. Veteran No.37
+3.10366	98.48839	14	Restaurant	AO Cafe Inklusi	Jalan Kiras Bangun 1
+3.10367	98.49306	21	School	Public Elementary School No 040448	Jl. Veteran No.17
+3.10368	98.49702	42	Car and motorbike	Bengkel Devit Sinurat	Jl. Mariam Ginting Gg. Masa No.7
+3.10369	98.49644	12	Travel	KGP Express - KGP Kabanjahe	Jalan Mariam Ginting 33
+3.10369	98.49644	37	Sport	Kantor ID Express Kabanjahe	Jl. Selamat Ketaren
+3.10370	98.49209	27	Shop	Toko Bangun	Jalan Veteran
+3.10370	98.49355	71	ATM	ATM BRI Cabang Kabanjahe	Jl. Veteran No.100
+3.10371	98.49249	21	Government office	Taman Makam Pahlawan	Jl. Veteran No.90
+3.10372	98.49084	8	School	Panti Asuhan Pengepkepen	JL. Veteran, Kampung Dalam
+3.10376	98.49384	38	Cafe	CAFE Bersama	Jalan Veteran 2
+3.10376	98.49384	45	Other places	Jeruk Kabanjahe	Jalan Veteran 23
+3.10376	98.49400	18	Restaurant	RM Minang Sejati	Komp terminal 3 baru, Jl. Veteran
+3.10378	98.49049	41	Other places	Ayu Laundry kbj	Jalan Milala 106
+3.10379	98.49359	39	Health	APOTEK ORAETLABORA	Jl. Veteran No. 61
+3.10379	98.49371	66	Other places	Kantor Notaris dan PPAT Sri Maria	Depan Polres, Jl. Veteran No.65
+3.10380	98.49392	8	Restaurant	Pondok Citra minang	Jl. Veteran No.68
+3.10381	98.49076	11	Church	Gereja Bala Keselamatan Korps	Jl. Milala No.2
+3.10381	98.49172	39	Government office	Uptd Pelayanan Sosial Anak Kabanjahe	Jl. Veteran No.43
+3.10381	98.49392	10	Cafe	Aftab Place	Jl. Veteran No.68
+3.10382	98.49399	26	Hospital	Lab Prodia Kabanjahe	Karo
+3.10383	98.48854	37	Other places	Percetakan dan Toko Buku GBKP Abdikarya	Jl. Kiras Bangun No.1
+3.10384	98.49283	40	School	MMC Kabanjahe	Jalan Veteran 61
+3.10384	98.49425	46	Clinic	Dokter Gigi Marsal Tarigan	Ruko Gedung GBI RG Mart, Jl. Veteran No.76
+3.10391	98.49421	10	Church	GBI RGMART Kabanjahe	Karo
+3.10393	98.49068	14	Cafe	Sinalsal Cafe	Jalan Meliala No.1 Kampung Dalam
+3.10394	98.49358	35	Government office	Call Centre 110	Jl. Veteran No.45
+3.10394	98.49760	23	Shop	Kepili Jaya	Jl. Mariam Ginting No.43
+3.10395	98.49448	5	Cafe	Karya Dharma	Jl. Veteran No.66
+3.10397	98.49500	7	Restaurant	Ha'rum Bebek Pecak	Jl. Veteran No.102
+3.10398	98.42194	47	Other places	Lau Bakel	Kabanjahe
+3.10399	98.49445	16	Shop	UD Agung Computer	Jl. Veteran No.80
+3.10399	98.49483	14	Bank	Mandiri KCP Berastagi	Jalan Veteran No. 29
+3.10400	98.49359	27	Other places	Polres Tanah Karo	Jl. Veteran No.45
+3.10402	98.48837	14	Church	Gereja Gbkp Kota Kabanjahe	Karo
+3.10403	98.49713	17	Church	Gpi Kabanjahe	Karo
+3.10404	98.49472	4	Bank	Bank Mandiri Kabanjahe	Jl. Veteran
+3.10408	98.49429	49	Other places	Azka Laundry	Jl. Veteran No.51
+3.10409	98.49073	27	Beauty and barber	Tata Salon	Jalan Veteran 9
+3.10409	98.49908	55	Other places	SMA Negeri 2 Kaban Jahe	Jalan Jamin Ginting, Indonesia
+3.10410	98.49809	10	Shop	Prima Jaya	No.6 A, Jl. Mariam Ginting
+3.10411	98.49371	72	Other places	Budaya Karo PT Radio	Jl. Veteran
+3.10413	98.49429	17	Restaurant	Warung Tanjung K3e	Karo
+3.10413	98.49457	34	Other places	Western Union	Jl Veteran No 2 Kabanjahe
+3.10415	98.49456	2	Cafe	Gicana Coffee	Jl. Veteran No.Kelurahan
+3.10417	98.43247	48	Other places	GBKP Runggun Sirumbia Klasis Kabanjahe-Sukarame	Kabanjahe
+3.10419	98.49450	27	Other places	Marketing Motor BFI Finance Kabanjahe	Jalan Veteran 57
+3.10419	98.49450	28	Other places	PT BFI Finance Cabang Karo	Jl. Veteran
+3.10422	98.49548	26	Clinic	Klinik Praktek Dokter Gigi drg. Yosida Br Pinem	Jl. Veteran No.118
+3.10422	98.49801	41	Hotel	Combe Martin Hotel & Cafe	Jalan Mariam Ginting 6
+3.10426	98.49477	3	Shop	INDAH PRIMA sadanioga	Jalan Veteran 51
+3.10428	98.49497	44	Other places	FIF Group Cabang Kabanjahe	Jl. Veteran No.59 A
+3.10429	98.49687	36	Other places	Stasiun Bis Kabanjahe	Karo
+3.10430	98.49617	29	Restaurant	RM Mariras	Jl. Veteran No.6
+3.10434	98.49044	37	Other places	Kampung Dalam, Kabanjahe	Karo
+3.10437	98.49626	24	Restaurant	Toko Bangun	Jl. Veteran No.Simpang, RW.4
+3.10439	98.49643	18	Hotel	Terminal Tiga Baru	Kelurahan
+3.10443	98.49543	13	Restaurant	Sea Food. Barokah 21 Kabanjahe	Karo
+3.10446	98.48812	30	Other places	Ykpd Gbkp Alpha Omega	Jalan Kiras Bangun 1
+3.10447	98.49589	33	Bank	PT ITC Multifinance Cabang Tanah Karo	Jl. Veteran
+3.10448	98.49590	33	Bank	Itc Finance Mitra Setia Anda	Jl. Veteran
+3.10448	98.49638	34	Other places	Terminal Kabanjahe	BANK RAKYAT INDONESIA-Tiga Baru, Jalan Veteran 18
+3.10449	98.49641	18	Shop	Kawan Baik	Terminal Tiga Baru, Jl. Veteran Kelurahan No.1A
+3.10451	98.49290	26	Hotel	GKPI Resort Kabanjahe	Karo
+3.10454	98.49455	9	Hospital	Balai Pengobatan Devi	JALAN VETERAN
+3.10456	98.49599	12	Restaurant	Quality Fried Chicken Kabanjahe	Karo
+3.10457	98.49601	19	Restaurant	Bread One	Jl. Mariam Ginting No.34
+3.10458	98.49308	29	Church	Gereja Katolik Santa Perawan Maria Diangkat ke Surga	Jalan Veteran
+3.10461	98.49452	43	Other places	Jln Vetran Kabanjahe	Karo
+3.10467	98.49831	51	Other places	Stasiun Bis Berastagi	Pasar Berastagi
+3.10472	98.48893	38	Government office	Rumah Tahanan Negara Kabanjahe	Jl Bhayangkara No.1
+3.10473	98.48891	6	Government office	Rutan Kabanjahe	Jl Bhayangkara No.1
+3.10474	98.49705	38	Other places	Spktpolrestanahkaro	Karo
+3.10474	98.49811	2	Mosque	Masjid Agung Kab. Karo	Jl. Meriam Ginting
+3.10478	98.49693	6	Hospital	Klinik Dr Herman Bangun kabanjahe	Jl. Veteran
+3.10480	98.49702	38	Car and motorbike	Ira Clara Pelawi Yamaha	Berastagi
+3.10480	98.49763	13	Restaurant	Bakso Granat Saeroso	Jl. Veteran No.158
+3.10481	98.49635	51	Travel	Terminal Bus Kabanjahe	Jl. Veteran
+3.10485	98.49721	27	Beauty and barber	Tata Salon	Jalan Veteran 9
+3.10486	98.49683	20	Bank	BRI Unit Tiga Baru	Jl. Veteran
+3.10487	98.49710	54	Other places	UD Sura Ernala	Jl. Veteran No.95
+3.10490	98.49698	23	Restaurant	Ola Pizza. Kbj	ola pizza.kbj
+3.10491	98.49726	38	Bank	PNM Cabang Kabanjahe	Jl. Veteran
+3.10493	98.49751	19	Restaurant	Majestyk Bakery and Cake Shop	Jl. Veteran No.4
+3.10496	98.49742	-23	Indomaret	Indomaret Majestyk Veteran	Jl. Veteran No.4
+3.10496	98.49969	1	Shop	Tigan Barat	Jl. Samura No.21
+3.10498	98.49595	53	Other places	jalan veteran	Jl. Veteran
+3.10498	98.49762	26	Restaurant	Mannan Korean BBQ and Shabu	jalan veteran no 99
+3.10498	98.49998	9	Cafe	Ghaziya Cafe & Resto	Jl. Samura
+3.10502	98.48863	38	Other places	Asrama Bhayangkara Kabanjahe	Karo
+3.10502	98.49844	47	Hotel	Riau	Karo
+3.10502	98.49850	26	Gas station	Meri Di Antar Jemput Di Spbu Jl Lkr Kabanjahe Jl Jaminginting	Karo
+3.10503	98.49556	38	Other places	Radio RBK FM Kabanjahe	Gg. Kembang No.6
+3.10503	98.49844	-10	Indomaret	Indomaret upah tendi	Jl.Veteran
+3.10503	98.49848	37	Cafe	Si jok De La Cafe	Jln. Jamin ginting depan apotek mako farma samping greja GBK
+3.10503	98.49850	66	Other places	Kabanjahe	Jl. Veteran No.75
+3.10511	98.49722	54	Other places	GURUKINAYAN-simalem	Kedai Kopi Goerq, Jalan Veteran 4
+3.10511	98.49870	44	Travel	Putri Cahaya Travel	Jl. Letjen Jamin Ginting No.14
+3.10512	98.49821	53	Mosque	Masjid Muhajirin	Karo
+3.10521	98.48974	27	School	Spekta Academy Tanah Karo	Pasar Kabanjahe, Jalan Kapten Bangsi Sembiring 73A
+3.10521	98.48974	41	Car and motorbike	Dealer Yamaha Ketaren Kabanjahe	KETAREN KABANJAHE
+3.10521	98.48974	50	Other places	Wisma Matalauta	Jalan Rakutta Brahmana, Kacaribu, Kec. Kabanjahe, Kabupaten
+3.10521	98.48974	52	Other places	MTs Swasta Ad-Dakwah Kabanjahe	Jl. Samura Gg. Madrasah Kabanjahe
+3.10521	98.48974	66	Other places	Risma Syahriani	kabanjahe ketaren
+3.10523	98.49823	23	Hotel	Hotel Simole Kabanjahe	Jalan Katepul
+3.10525	98.49938	17	Restaurant	Kopi Garasi Kabanjahe	Karo
+3.10535	98.49806	2	Hotel	Guest House Simole	Jl. Veteran No.158a
+3.10538	98.49898	15	Cafe	Air Tebu Asli & Kopi	Jalan Mariam Ginting 3
+3.10545	98.49863	-22	Gas station	SPBU Tiga Baru	Jalan Veteran
+3.10553	98.49673	14	Cafe	Kedai Kopi Philip/Dogol	Jalan Veteran Gg. Sempakata
+3.10558	98.48441	50	Other places	Vila Wilson	Jl. Kiras Bangun
+3.10558	98.49886	54	Other places	Rani ali steel bengkel las	Jln. Jamin Ginting, Gg. Persada Indah, lorong jati v
+3.10561	98.49826	35	Cafe	Simole Cafe	Simp. Tiga
+3.10565	98.49882	21	Pharmacy	Apotek Mako Farma	Lrg. 3
+3.10588	98.49329	32	Cafe	Martabak banditz kabanjahe	Karo
+3.10592	98.48595	61	Car and motorbike	Bengkel Las Anugrah	Karo
+3.10592	98.49796	30	Other places	Humas Polres Karo	Jalan Veteran 45
+3.10598	98.49941	1	Cafe	Blackbeans Koffie Karo	Jl. Letjen Jamin Ginting No.20 A
+3.10606	98.49988	15	Government office	Disperindag Kab. Karo	Jl Jamin Ginting
+3.10613	98.49980	11	Government office	Dinas Perindustrian & Perdagangan Kab. Karo	Jalan Mariam Ginting 26
+3.10619	98.49580	31	School	KB AZIZI Kabanjahe	Gg. Pendidikan
+3.10626	98.48561	31	Other places	GBKP Kabanjahe Kota	Jalan Kiras Bangun 1
+3.10626	98.48561	54	Other places	Pak Sembiring	Jalan Kiras Bangun 1
+3.10635	98.49976	7	Restaurant	Bakso Roso	Jl. Letjen Jamin Ginting
+3.10643	98.49989	31	Other places	Klinik Lenora	Jalan Jamin Ginting 14
+3.10647	98.49940	2	Government office	Kejaksaan Negeri Karo	Jl. Letjen Jamin Ginting
+3.10657	98.49958	33	Government office	PDAM Tirta Malem	Jl. Letjen Jamin Ginting No.11A
+3.10658	98.49997	37	Cafe	Kantin Erde	Jl. Letjen Jamin Ginting
+3.10668	98.49588	26	Other places	GPdI Haleluya Kabanjahe	Jalan Veteran 48
+3.10679	98.49980	28	Shop	Samudera Dimsum Kabanjahe	Jalan Jamin Ginting 11A
+3.10699	98.48521	44	Car and motorbike	Dermaga Motor Ban	Jalan Simpang Empat 6
+3.10714	98.49687	5	School	Paud Hana Kids	Gg. Sempakata
+3.10770	98.48819	39	Other places	Gbkp Runggun Rumah Kabanjahe	Kabanjahe
+3.10793	98.48708	42	Other places	Juma Gelung, Desa Rumka Simalem	Kabanjahe
+3.10806	98.48733	10	Hotel	Desa Rumah Kabanjahe	Desa Rumah Kabanjahe
+3.10810	98.48779	36	Other places	Rumka 23 Music Studio	Jl. Kapten Bom Ginting
+3.10830	98.49432	28	Church	Gereja Kemuliaan Sion	Jl. Besar Delitua Bunu Raya
+3.10843	98.48811	16	Hotel	Rumka Simalem	Kabanjahe
+3.10877	98.48824	38	Church	GBKP Rumah Kabanjahe	Kabanjahe
+3.10893	98.48064	11	Cafe	Warkop Thank You	Jl. Kiras Bangun No.simpang
+3.10906	98.48013	2	Cafe	Kedei Simpang Nangbelawan	Jl. Kiras Bangun
+3.10955	98.48872	31	Other places	KSU Mitra Artha Dana Mandiri	Jl. Letnan Mumah Purba No. 34 A Kabanjahe
+3.11000	98.42499	38	Other places	Beganding, Simpang Empat, Karo	
+3.11017	98.48990	37	School	SDN 044824 Rumah Kabanjahe	Kabanjahe
+3.11018	98.49750	23	Cafe	Warkop Mikel	Karo
+3.11075	98.48051	69	Other places	Juma Belagen	Jl. Kiras Bangun
+3.11086	98.48964	30	Mosque	Masjid Amal Bhakti	Kabanjahe
+3.11089	98.48834	38	Other places	Tongging Merek	
+3.11113	98.43243	12	Government office	Beganding Village	Beganding
+3.11237	98.49303	6	School	SD Rahayu Chandra Bethania	Jln. Jamin Ginting, Gg. Gelombang. TOPC desa Ketaren, Kabanj
+3.11256	98.49367	54	Other places	Ribu Herbal	Jl jamin Ginting gg persada indah Kabanjahe Karo
+3.11362	98.49888	43	Other places	Rumah Jajan BUNDA	JL. Lintas Merek - Saribudolok
+3.11436	98.46222	25	Church	Gbkp Rg. Surbakti Ii Ndokum Siroga	JL. Pemerintahan, Desa Ndokum Siroga
+3.11742	98.46859	11	Mosque	Masjid Taqwa Desa Budaya Lingga	Desa Lingga Kecamatan Simpang Empat
+3.11747	98.47523	28	Church	Gereja Katolik Stasi Santo Petrus, Lingga	3°07'02.8N 98°28'30.9E
+3.11850	98.46706	37	Church	GBKP Runggun Lingga	Simpang Empat
+3.11915	98.46750	43	Other places	Desa Budaya Lingga Simalem	Desa Budaya Lingga
+3.11948	98.46657	26	Cafe	Kede kopi ngarut	Karo
+3.11951	98.46590	6	Cafe	Kede Kopi Nd.luther	Unnamed Road
+3.12003	98.46585	32	Travel	Simpei Art & Sanggar Nggara Simbelin	Lingga, Simpang Empat, Karo Regency
+3.12054	98.47027	27	Church	KAKR GBKP Runggun Lingga	Jalan Desa Budaya Lingga
+3.12071	98.46566	67	Other places	Rumah Adat Lingga	Unnamed Road
+3.12248	98.42191	33	Restaurant	BPK Bima Pandia	Karo
+3.12367	98.42487	14	Cafe	Kede Kopi Trio Tarigan	Unnamed Road
+3.12505	98.44093	40	Other places	GBKP Rg. Surbakti	Desa Surbakti
+3.12530	98.41668	42	Other places	Lao Rimsu	Karo
+3.12702	98.42923	14	Cafe	Sarune Coffe	Jl. Beganding
+3.12891	98.43358	27	Other places	Villa Ganding	Jalan Simpang Empat desa Beganding
+3.13365	98.46074	47	Hotel	Yani Bikers Shop	Karo
+3.13401	98.45330	42	Other places	Desa surbakti, Sp empat.. Kab Karo	Karo
+3.13533	98.45455	32	Church	GBKP Surbakti	Karo
+3.13761	98.45295	23	School	SD Negeri 043951 Surbakti	Unnamed Road
+3.13849	98.45467	7	School	Madrasah Aliyah Negeri Kabanjahe	JL. Samura, Gung Negeri
+3.13863	98.45462	35	Church	Gereja Pantekosta di Indonesia	Jalan Kota Cane 358
+3.13871	98.45734	39	Church	GKPS Syaloom Resort K	Jalan Mariam Ginting
+3.13933	98.45419	72	Other places	Ponten Kaban Kilang Padi	Jalan Raya Tiga Lingga K Berteng
+3.13949	98.46321	72	Other places	Vina Salon	Jl. Kiras Bangun No.36
+3.13964	98.45370	34	Church	Gereja BNKP	Jalan Katepul
+3.13975	98.45478	42	Hotel	Marina Hotel	Jl. Padang Sidempuan No.27
+3.14007	98.46564	7	School	SMP Negeri 2 Simpang Empat	JL. Simpang Empat
+3.14012	98.45441	14	Pharmacy	Imanuel Apotik	Jalan Kapt Upah Tendi Surbakti Kabanjahe
+3.14013	98.45442	43	Shop	Harmonis Optical	Jalan Let Mumah Purba 24
+3.14013	98.45442	59	Other places	Kantor Notaris dan PPAT Aswin Ginting	Jalan Kapt Bangsi Sembiring 57
+3.14018	98.45445	34	School	Yayasan Perguruan Immanuel	JL. Katepul, Gung Negeri
+3.14020	98.45882	23	Church	Gereja Katolik Stasi Santo Lukas, Surbakti/Simpang Empat	Jl. Simpang Empat
+3.14022	98.46252	13	Hospital	Puskesmas Simpang Empat	Ndokum Siroga Simpang Empat
+3.14052	98.44298	15	Government office	Jdih Kpu Labuhanbatu	Jalan WR Supratman 51
+3.14052	98.45401	9	Shop	Abdi Karya Toko	Jalan Tigan Derket Surbakti Kabanjahe
+3.14057	98.46041	35	School	MI An Nahwa	Karo
+3.14058	98.46236	39	Other places	Koramil Simpang Empat	Karo
+3.14061	98.44020	13	Minimarket	Warung Senggol	8f650d054d2bb83
+3.14085	98.45631	45	Shop	Tarigan Daniel Toko	JL. Letjen Abdul Kadir, No. 58, Padang Mas
+3.14086	98.45631	72	Other places	Purba Sari UD	JL. Mariam Ginting, No. 32, Lau Cimba
+3.14097	98.46005	59	Beauty and barber	Kayra Salon	Jl. Simpang Empat
+3.14101	98.45996	44	Other places	Klinik Odelia	Jl. Kiras Bangun
+3.14119	98.46080	29	Mosque	Masjid Al-Mukhlishin Ndokum Siroga	Karo
+3.14123	98.46020	9	Restaurant	Kedai Terracess	Jl. Simpang Empat No.159
+3.14129	98.46117	39	Other places	GBKP Surbakti 2 Ndokum Siroga	Simpang Empat
+3.14181	98.46159	19	Cafe	Warkop Surbakti Coffee Shop	Ndokum Siroga Simpang Empat
+3.14188	98.45353	40	School	Sekolah Perawat Kesehatan Kabanjahe	Jalan Kapten Selamat Ketaren 8
+3.14189	98.45358	28	School	Madrasah Tsanawiyah Negeri	JL. Samura Gg. Madrasah, Gung Negeri
+3.14201	98.46198	11	Government office	Kantor Camat Simpang Empat	Jl. Pemerintahan No.1
+3.14212	98.44997	42	Other places	Kairos Cornerstone Community	Jalan Gundaling 6
+3.14212	98.44997	44	Other places	Kairos Cornerstone Community	Gundaling 1, Berastagi, Karo Regency, North Sumatra, Indones
+3.14227	98.46190	86	ATM	Bank BRI	Jl. Udara
+3.14253	98.46212	35	Bank	BRI Unit Simpang Empat	Karo
+3.14410	98.46419	7	Shop	Toko Naradit	Unnamed Road
+3.14478	98.46499	40	Other places	GBKP Surbakti 2 Ndokum Siroga	Simpang Empat
+3.14486	98.46531	29	Church	Gbkp Rg. Surbakti Ii Ndokum Siroga	JL. Pemerintahan, Desa Ndokum Siroga
+3.14817	98.46830	31	Other places	gudang Sinabung	Jl. Simpang Empat
+3.15135	98.45229	59	Other places	Gudang Wortel Jhonnery	Jl. Lau Kawar No.201
+3.15251	98.48189	11	Church	Gereja GBKP Lingga julu	Simpang Empat
+3.15275	98.47762	23	Mosque	Masjid Al-Hidayah	desa No.ujung
+3.15553	98.47607	15	Church	Gereja Gbkp Gajah	Karo
+3.15755	98.49709	72	Other places	Marini Photo Studio	Perumahan green residence2, block asoka No.916
+3.15801	98.49636	28	Other places	SLB Negeri Berastagi	Jalan Udara
+3.15814	98.49734	56	Other places	Perumahan Green Residence Berastagi	Karo
+3.15841	98.47776	29	Travel	Mentam Tour & Travel Berastagi	Jalan Udara
+3.15967	98.47584	20	Church	Gereja Katolik St. Theresia dari Avila	Desa Hamparan Gajah
+3.15991	98.45213	34	Other places	Danau Lau Kawar	Desa Kuta Gugung, Kecamatan Simpang Empat, Kabupaten Karo
+3.16034	98.49318	24	School	SD Negeri 045952	Karo
+3.16152	98.47935	30	Hotel	Desa Gajah	Karo
+3.16178	98.49400	29	Church	GBKP Gurusinga	Karo
+3.16185	98.48952	25	Mosque	Masjid Baitur Rahim	Simpang Empat
+3.16200	98.40500	39	Other places	Bekerah, Naman Teran, Karo	
+3.16300	98.48499	38	Other places	Bulan Baru	Karo
+3.16306	98.49469	30	Church	Gereja Katolik Stasi Gurusinga	Karo
+3.16385	98.49712	16	Hotel	Jhoni Milala & The Suno	Deleng kutu
+3.16465	98.48280	7	Church	GBKP Desa Gajah	Desa GAJAH Kec: SIMPANG EMPAT KAB: KARO
+3.16945	98.48586	7	Hotel	Berastagi Cottage	Jalan Gundaling Berastagi Berastagi
+3.16956	98.48623	65	Other places	Jakarta Lloyd PT	JL. Medan
+3.16986	98.48564	66	Other places	KUD Brastagi	Jalan Penghasilan
+3.17003	98.48580	34	Shop	Pulau Mas	JL. Pasar/Penghubung, No. 245
+3.17011	98.48779	28	Hotel	Panggabean GM Hotel	Jalan Merdeka
+3.17316	98.43516	50	Travel	Gunung Sinabung	Lau Kawar, Naman Teran
+3.17317	98.43517	8	School	Smp Swasta Siempat Teran Naman	Jln Kutambelin Gung Pinto Ds Naman Teran
+3.17322	98.49342	49	Other places	Juma Pasar	Karo
+3.17500	98.44971	37	Other places	Lau Kempang	
+3.17565	98.44810	28	Restaurant	Sukandebi	Naman Teran
+3.17629	98.49076	34	Cafe	Warkop Koperasi	Merdeka
+3.17634	98.47158	67	Beauty and barber	Chelsea	JL. Bioskop Ria No.2
+3.17673	98.49590	47	Car and motorbike	Deni Kurniawan Auto2000 Padangsidimpuan	Jalan Sudirman 228
+3.17686	98.49668	1	School	Filadelfia School Karo	Jl. Udara No.Ujung
+3.17686	98.49757	40	Church	Gereja Batak Karo Protestan Moderamen	Jalan Udara, Brastagi
+3.17721	98.49630	16	Church	Gpdi Filadelfia	Karo
+3.17841	98.44765	19	Cafe	Warkop Singgah Dulu	Naman Teran
+3.17843	98.49771	4	Restaurant	Rubia Petshop	Jl. Udara
+3.17984	98.44872	6	Church	GBKP Runggun Sukandebi	Unnamed Road
+3.18021	98.49925	62	Other places	Radio Inganta Gray FM	Karo
+3.18086	98.49988	46	Other places	Gedung KWK	Jl. Udara
+3.18472	98.42776	39	Other places	Lau Pertumbungen	
+3.18495	98.42642	28	Mosque	Masjid Yamp	Sukanalu, Simpang 4, Sukanalu
+3.18561	98.43777	18	Church	GBKP Naman	Naman Teran
+3.18831	98.43958	6	Government office	Kantor Camat Naman Teran	Jl
+3.19000	98.42832	42	Other places	Lau Kumpawa	
+3.19047	98.45626	36	School	SD Ujung Teran	Merdeka
+3.19412	98.49353	23	Government office	Jambur Desa Merdeka	Karo
+3.19438	98.49368	33	Other places	Sabah Tambak Simalem	jln sabah tambak
+3.19487	98.49429	43	Other places	Desa Merdeka	Desa Merdeka Kec. Merdeka
+3.19639	98.42889	37	Other places	Lau Kuta Mbelin	
+3.19651	98.40788	13	Cafe	Fefica Cafe	Jl. Lau Kawar
+3.19694	98.49706	17	Mosque	Masjid Nur Huda	Karo
+3.19710	98.49686	24	Church	GBKP Merdeka	Jl. Merdeka
+3.19955	98.49948	10	Church	Gereja Katolik Santa Maria Stasi Merdeka	Desa merdeka Kec Merdeka
+3.19964	98.45899	41	Other places	Desa Ujung Teran	Berastagi

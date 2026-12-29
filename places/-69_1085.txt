@@ -1,0 +1,591 @@
+-6.80137	108.52460	14	Mosque	Masjid Baiturrohmah	Jalan Raya Cirebon
+-6.80151	108.52445	12	Mosque	Masjid Maitul Rohman Ci Rebon	Jalan Raya Beber
+-6.80167	108.52429	33	Government office	Balai Desa Kondangsari	Cirebon Kabupaten
+-6.80170	108.52433	21	Government office	Kantor Kuwu Kondangsari	Jalan Jend Sudirman
+-6.80208	108.52441	43	Other places	Graha Beber Raya	Cirebon Kabupaten
+-6.80285	108.52406	22	Shop	Azzam putra dekorasi tenda	jln.ciwangi,beber
+-6.80286	108.52395	47	Shop	Cakrawalamusik	beber cirebon
+-6.80318	108.51422	48	Shop	Prasetya Cellular	Blok Pagedangan
+-6.80328	108.52403	19	Shop	Grosir Parabola Cctv	Ds. Beber, Gg. Mushola Al-barokah, Kec. Beber, Kab. cirebon
+-6.80334	108.53972	53	Other places	Pasir Munjul	Jawa
+-6.80420	108.52007	49	Other places	Aluminium Cirebon Kazim	Jl. Mustika, Beber, Kec. Beber, Kabupaten Cirebon, Jawa Bara
+-6.80431	108.50130	20	Sport	Lapangan Bola Sindangkempeng	Jl. Desa sindangkempeng
+-6.80444	108.50173	20	School	SD Negeri Tarikolot	Kuningan
+-6.80525	108.50104	12	School	SMPN 2 Pancalang	Jalan Desa Sindangkempeng, Sindangkempeng, Pancalang
+-6.80560	108.52090	53	Other places	Smks Nusantara Beber Cirebon	JL. RAYA CIAWIGAJAH NO. 67
+-6.80560	108.52090	53	Other places	Smks Nusantara Beber Cirebon	Jalan Jenderal Sudirman 67
+-6.80563	108.52329	13	Sport	Lapangan Bola Bina Muda FC	Jalan Raya
+-6.80573	108.59361	53	Other places	Anak-anak sibayu putra	Kecamatan Greged. Desa Gemulung tonggoh. Blok cimaranti
+-6.80589	108.52299	26	Park	Kota Alam Taman Beber	Cirebon Kabupaten
+-6.80589	108.59045	71	Other places	Marga Aspal Perkasa	Jl. RA Kartini No. 01, Desa Durajaya. Kecamatan Greged
+-6.80591	108.52143	7	Restaurant	SA Mart	Unnamed Road
+-6.80617	108.50028	31	School	SMKN 6 Kuningan	Jalan Raya
+-6.80622	108.59768	53	Other places	Community The One Shella	Dawuan Sela, Buntet, Astanajapura,Cirebon, Jawa barat, 45181
+-6.80632	108.59786	9	Shop	Toko Hj. Eri	Dusun 3 Dawuan Sela Desa Buntet
+-6.80642	108.59602	35	Other places	Arif Decor List	Jl. Kedung Maung
+-6.80656	108.50088	17	Shop	midang.co	Jl. Raya Pancalang, Sindangkempeng Kuningan Jawa Barat
+-6.80674	108.55236	26	Church	Pondok Pesantren Nurulhuda	Jawa
+-6.80700	108.52091	68	Other places	MIS Jaga Syara Beber	Jl. Dewi Sartika No.21
+-6.80743	108.52042	3	School	SMK Shipping Buana Bahari	Jalan Dewi Sartika
+-6.80762	108.59320	7	Mosque	Musala Bani Harun	Dusun guna karya, RT.2/RW.08
+-6.80763	108.57185	31	School	GattmoY Berada	Gattmoy Lebak Mekar Greged
+-6.80776	108.50739	61	Other places	Bendung Cirongkob	Unnamed Road
+-6.80804	108.52314	12	Restaurant	Rm Syabila	Cirebon Kabupaten
+-6.80807	108.51520	4	Gas station	Pom Mini Ciwangi	Jl. Ciwangi
+-6.80840	108.52335	6	Hospital	Puskesmas Beber	Jalan Jenderal Sudirman No. 53, Beber, Kec. Beber
+-6.80868	108.58231	37	School	SDN 1 Lebak Mekar	Cirebon
+-6.80895	108.56220	22	Restaurant	RM. Palinggihan Beber - Cirebon Selatan (West Java)	Cirebon Kabupaten
+-6.80901	108.55554	31	Other places	Puskesmas Nanggela	Beber
+-6.80910	108.50680	37	Other places	Ci Bacang (vattendrag i Indonesien, lat -6,81, long 108,51)	
+-6.80926	108.55386	34	Other places	Pondok Pesantren Darurrohim	Beber
+-6.80933	108.57340	30	Mosque	Musala Al Mubarok Buah Bedul Kidul	Cirebon Kabupaten
+-6.80946	108.57368	27	Minimarket	Toko Rizquna	Jalan Karanganyar
+-6.80984	108.57795	44	Other places	Pengrajin Bedug Masjid Ukir	Beber, Kec. Beber, Kabupaten Cirebon, Jawa Barat 45172
+-6.80988	108.50629	45	Other places	Ci Golempang	Kuningan
+-6.81013	108.57729	41	Restaurant	Nasi Lengko Ibu Enoh	DS
+-6.81028	108.55966	9	Restaurant	Kelapa Muda KABENGBAT	Jl. RA. Kartini Blok Cikaramat
+-6.81035	108.56127	34	Restaurant	Mie Ayam Wa9e	Jl. Beber - Dura Jaya, Desa
+-6.81042	108.56263	5	School	SMK Lestari Gumulung Lebak	Smk Lestari Gumulung Lb
+-6.81096	108.59998	13	School	SMK Yanuda Tama	Kiraba
+-6.81099	108.57909	28	School	MTS Darul Muttaqin	Cirebon
+-6.81108	108.56568	43	Other places	MA Terpadu Suwargi Buwana Djati	Madrasah Saliyah Terpadu
+-6.81122	108.53426	43	Travel	Fajaria Group	Jl. RA Kartini Durajaya - Greged Kabupaten Cirebon - Jawa Ba
+-6.81123	108.55807	36	Other places	Ci Karamat	Cirebon Kabupaten
+-6.81163	108.52330	53	Other places	Pandawa Lima Cirebon	Jln Raya beber km 17 depan Alfamart halimpu Beber _ Cirebon
+-6.81250	108.57441	27	School	SD Negeri 1 Gumulung Lebak	Jalan Raya Gumulung
+-6.81333	108.57046	6	School	MTs Al-Maijah	Jl, RT.002/RW.1
+-6.81334	108.57093	48	Shop	Etalase Azrina	Komplek YPIA Al-Maijah, Blok Gumulung, RT.002/RW.001
+-6.81335	108.59464	53	Other places	Anak-anak sibayu putra	Kecamatan Greged. Desa Gemulung tonggoh. Blok cimaranti
+-6.81340	108.52406	3	Shop	Beber Jaya	Jl. Raya Beber, Cirebon Kabupaten, Indonesia
+-6.81357	108.59514	25	School	SDN 2 Munjul	Jati Sawit
+-6.81388	108.59566	53	Other places	MUNJUL jatisawit	Jl. Gemulung Lebak-Merta Pada
+-6.81394	108.55778	8	Car and motorbike	Berlian Motor	Gemulung-Lebak Kamarang, Sindang Kempeng, Kec. Greged, Kabup
+-6.81483	108.57206	13	School	Ma Terpadu Suwargi Buwana Djati Cirebon	Desa Gumulung Lebak Kecamatan Greged Kabupaten Cirebon
+-6.81483	108.57206	25	School	SMK Lestari Gumulunglebak	Blok Kalanganyar Gumulungl ebak Kec, Greged
+-6.81491	108.57206	45	Shop	Bedug Lokanata Arta	Dusun 01 Dayeuh Desa Gumulung Lebak Kec Greged
+-6.81491	108.57206	67	Other places	OBITO	gumulung lebak
+-6.81491	108.57206	71	Other places	Anna Nurture Mom, Baby, and Kids Care	Desa Gumulunglebak, Kecamatan Greged, Kabupaten Cirebon
+-6.81535	108.52348	20	Hotel	hotel asri (asia toserba)	Jl karanggetas
+-6.81536	108.52352	37	School	SD Negeri 2 Beber	Cirebon Kabupaten
+-6.81543	108.52329	14	Mosque	Masjid Nurul Huda	Jalan Kondang Sari
+-6.81544	108.52332	31	Restaurant	Sate Beber Cirebon	Raya Cirebon Cilimus, Kondangsari
+-6.81544	108.57160	35	Other places	Madrasah Tsanawiyah Almaijah	Jalan Gumulung Lebak
+-6.81556	108.52361	22	Restaurant	Warung Sate H Suab	Cirebon Kabupaten
+-6.81612	108.52353	28	Bank	PD BPR Beber	Cirebon Kabupaten
+-6.81619	108.52344	29	School	TK Sari Asih	Cirebon Kabupaten
+-6.81620	108.52354	9	Hotel	Multimedia Pondok Pesantren Tanwirul Qulub	Jalan Jenderal Sudirman 25
+-6.81633	108.52335	5	Shop	Libracell Beber	Jl. Raya Beber Jendral Sudirman No.62 Ds, RT.01/RW.06
+-6.81661	108.58678	42	Other places	RA Miftahul Huda Gumulungtonggoh	Jl. Pendeuy
+-6.81667	108.51700	46	Car and motorbike	Agung Jaya Motor	jl.raya beber -cirebon
+-6.81717	108.54438	28	Mosque	Masjid Nurussalam	Jawa
+-6.81721	108.58472	45	Shop	Toko ipah	Jl. Gemulung Lebak-Merta Pada
+-6.81744	108.52350	31	Restaurant	Warung Ayam Geprek Randi	Jalan Jenderal Sudirman
+-6.81811	108.57502	50	Other places	Yayasan Al-Istiqomah	blok PJR Desa Gumulung tonggoh Kecamatan Greged
+-6.81811	108.57502	53	Other places	Salwa rias pengantin	Jalan Gumulung Tonggoh 1
+-6.81819	108.52336	36	Bank	Bank BRI UNIT Beber	Jendral Sudirman No.85
+-6.81865	108.57912	71	Other places	Pos PJR	Cirebon
+-6.81897	108.52373	62	Other places	Adelia Interior	Jl. Cirebon Kuningan
+-6.81920	108.56769	37	Other places	Ci Benda (vattendrag i Indonesien, Jawa Barat, lat -6,82, long 108,57)	Cirebon
+-6.81953	108.52456	14	Restaurant	Ayam Panggang Mbah Dinem Kuningan	Jalan Jenderal Sudirman 49h
+-6.81975	108.56028	62	Other places	Permata Foto Studio	Jl. Imam Bonjol No.Desa
+-6.82016	108.56025	27	Mosque	Masjid Jami al-Hidayah	Cirebon Kabupaten
+-6.82030	108.53931	45	Beauty and barber	FufufafaSecond	Beber/Durajaya
+-6.82034	108.52348	9	Restaurant	Rumah Makan Palinggihan	Jalan Kuningan - Cirebon, Wanayasa, Beber, Wanayasa, Kec. Be
+-6.82035	108.54115	31	School	SMK Al-Karim	Jawa
+-6.82040	108.52354	29	Shop	ARKA JAYA Plafon PVC	Komplek pertokoan kondang SAri Regency - beber
+-6.82040	108.52357	67	Other places	Dwi Property	Kondangsari
+-6.82041	108.52362	68	Other places	Saung WIra	Jl Raya Kuningan, Wanayasa, Kec. Beber, Kabupaten Cirebon, J
+-6.82041	108.52362	70	Other places	Rumah Keandra Skyview	Jl. Raya Beber
+-6.82146	108.53500	11	Mosque	Masjid Hidayatul Muttaqin	Jl. R.A Kartini No. 39 Desa Durajaya Kecamatan Greged Kab. C
+-6.82147	108.54991	14	Alfamart	Alfamart	Jalan Raya Greged 66 RT. 01 RW. 03
+-6.82148	108.53516	28	School	SD Negeri 2 Durajaya	Beber
+-6.82209	108.52460	33	Other places	Rumah Ningrat Kayangan	Jalan Jenderal Sudirman 5
+-6.82210	108.52450	71	Other places	DK Teknik	Jalan Beber 3
+-6.82213	108.52377	3	Restaurant	Fajar Toserba Beber	Jalan Raya
+-6.82222	108.52382	10	Shop	Toko Pengrajin Genjring Gemulung	jlan raya beber tepatnya samping toserba fajar beber cirebon
+-6.82222	108.52382	39	Shop	Toko Bedug & Rebana M Rofii	Cirebon Kabupaten
+-6.82222	108.55666	18	Shop	Saluran Cikaramat	Cirebon Kabupaten
+-6.82223	108.52380	50	Other places	POLSEK Beber	Cirebon Kabupaten
+-6.82244	108.52377	17	Government office	Kecamatan Beber Kab. Cirebon	Jalan Jenderal Sudirman 51
+-6.82244	108.52377	22	Shop	Oppo Fans Cirebon	Jalan Jenderal Sudirman 62
+-6.82279	108.52406	8	School	SDN 1 Beber	Jl. Raya Cirebon-Cilimus No.39
+-6.82313	108.52433	28	School	Kobong Sugeng Hijau	Jl. Raya Ciperna
+-6.82314	108.53451	14	Beauty and barber	Elfazza Perfume Durajaya	Jalan Beber - Durajaya
+-6.82353	108.57001	65	Other places	Jual Bedug Masjid	Jalan Perjuangan Kebondalem 9
+-6.82363	108.56267	47	Restaurant	Takoyaki Sahuap	Dusun Manis, RT./003/RW./002
+-6.82373	108.55221	40	Other places	Kali Rancagoci	Jawa
+-6.82381	108.57170	26	Other places	PKBM Berlian	Jl. Perjuangan Kb. Dalem
+-6.82391	108.53238	9	Health	LokerCirebon.info	Durajaya Kec. Greged, Jl. Pemuda No.23
+-6.82393	108.54298	31	Other places	Ypi Khidmatuna	Kampung Jatimekar, Desa Jatipancur, Kecamatan Greged
+-6.82395	108.52865	25	Restaurant	Sate Ciganceng	Beber-Dura Jaya No.13
+-6.82398	108.52944	29	Shop	Toko Cemerlang Indah	Cirebon Kabupaten
+-6.82403	108.52698	32	School	PAUD Ummi	Cirebon Kabupaten
+-6.82406	108.57361	45	Shop	Ya Allah Izinkan Hamba Mu Mengucapkan Laa Ilaaha Illallah Di Akhir Naf	Adhin Phoetra
+-6.82406	108.57361	68	Other places	Engkaulah Yang Satu Pujaan Hatiku Sucinya Cintaku Hanyalah Untukmu Say	Adhin Phoetra
+-6.82411	108.52993	14	Shop	Pusat Gadai Indonesia - Greged	Jl. R.A Kartini RT. 001 RW. 01 Desa Durajaya
+-6.82413	108.52675	22	Hotel	Perumahan Griya Beber Indah	Cirebon Kabupaten
+-6.82413	108.53040	42	Cafe	Kedai Gregethan	Desa Durajaya Kecamatan Greged Kabupaten Cirebon
+-6.82413	108.55991	31	Car and motorbike	Berlian Cirebon Motor	Jl. Imam Bonjol
+-6.82415	108.53050	32	Restaurant	Diana Pop Chicken	Cirebon Kabupaten
+-6.82419	108.53055	7	Pharmacy	Apotek durajsya	blok mandiangin, Jl, Durajaya Kamarang
+-6.82430	108.53069	41	Other places	Pangkalan lpg3kg Idi Rosidi	kmp Mekar Asih RT.001/RW.004 Desa Durajaya kecamatan greged
+-6.82430	108.53212	51	Other places	Netsmedia	Cirebon
+-6.82434	108.52583	4	Shop	King Cloth Distro	Beber-Dura Jaya
+-6.82442	108.52119	37	Other places	Ci Kondang	Cirebon Kabupaten
+-6.82442	108.52455	55	Beauty and barber	Wati Salon	Cirebon Kabupaten
+-6.82443	108.52512	36	Cafe	Warkop Beber	Jalan Durajaya
+-6.82443	108.53120	20	Government office	Kantor Kuwu Durajaya	Cirebon Kabupaten
+-6.82447	108.52465	43	Beauty and barber	Nabila Salon	Jl. Dura Jaya Desa
+-6.82492	108.53385	46	Other places	GMT Audio Lab. Recording	KMP. MEKAR ASIH DURAJAYA GREGED
+-6.82524	108.57529	22	Sport	Lapangan Cijulang Gumulung Tonggoh	Cirebon
+-6.82550	108.52446	-9	Alfamart	Alfamart Beber	JL.RAYA BEBER RT.03 RW.02 DESA BEBER KECAMATAN BEBER KAB. CI
+-6.82631	108.53517	7	School	Yayasan Titian Cahaya Iman	Kp. Mekarasih
+-6.82654	108.52417	39	Restaurant	RM. Padang Uni Bilqis	Jl. Raya Ciperna
+-6.82660	108.59610	37	Other places	Ci Kuya	
+-6.82716	108.53592	26	Shop	Desa Jatipancur	Desa Jatipancur
+-6.82724	108.52364	4	Shop	Beber Jaya	Jl. Raya Beber, Cirebon Kabupaten, Indonesia
+-6.82788	108.57452	6	School	Pondok Pesantren An-nur Ciburuy	Jln Ciburuy Blok kliwon RT 02 RW 05
+-6.82800	108.52347	59	Other places	toko azka	Jalan Raya Beber 203
+-6.82868	108.52352	23	School	SMP Negeri 1 Beber	Jalan Jend Sudirman
+-6.82875	108.52383	34	School	SMPN 1 Beber	Smpn 1 Beber, Jl. Raya Beber No.215
+-6.82931	108.55833	18	Government office	Pemdes Greged	Cirebon
+-6.83014	108.55145	21	Mosque	Mushola Nurul Balad Bakom	Jawa
+-6.83020	108.54215	17	Shop	Jasmine Cirebon	Jl. Beber-Durajaya (Samping praktek dr. Eli Toyibah)
+-6.83030	108.52238	54	Other places	Sekolah Islam Terpadu Fajar Hidayah	Jl. Raya Beber No.203
+-6.83071	108.53888	50	Other places	Tiga Dara Karaoke Majalengka	Majalengka
+-6.83093	108.58544	43	Other places	Sdn 1 Belawa	Desa Belawa
+-6.83111	108.52204	35	Mosque	Masjid An-Nuridah	Cirebon
+-6.83201	108.51631	20	Hotel	The trans hotel Bandung	Jalan gatot subroto
+-6.83207	108.50462	71	Other places	Jual beli Bibit ikan bawal nila patin gurame emas patalagan	Balai Benih ikan patalagan, RT.2/RW.6warung
+-6.83209	108.50258	28	School	SDN 1 Patalagan	Kuningan
+-6.83218	108.53832	48	Shop	Toko Angga	Depan Bale Desa Cikancas
+-6.83220	108.52207	24	School	SMA Negeri 1 Beber	Jalan Raya Beber 233
+-6.83222	108.54833	40	Other places	Kali Bendo (vattendrag i Indonesien, Jawa Barat, lat -6,83, long 108,5	
+-6.83224	108.50179	33	Mosque	Masjid Baiturahmat Patalagan	Kuningan
+-6.83242	108.53850	29	Shop	Cikancas	Cikancas
+-6.83242	108.53850	53	Other places	Graha PayTren Syariah GPS	Perbatasan Durajaya Cikancas RT.001/RW.004 kmp. Mekar Asih D
+-6.83242	108.53850	53	Other places	Koperasi Pemasaran Keluarga Harapan Prima	Jl. Cut Nya Dien No. 27 Dusun Margasuta RT 003 RW 005 Desa C
+-6.83242	108.53850	54	Other places	Pangkalan Lpg3kg	kmp. Mekar Asih RT 001/RW 004 Durajaya diperbatasan Cikancas
+-6.83252	108.50211	36	Other places	BUMDesa Talaga Sari	Wilayah 3
+-6.83252	108.50214	28	Government office	Balai Desa Patalagan	Kuningan
+-6.83254	108.55704	29	Car and motorbike	Berlian Cirebon Motor	Jalan Imam Bonjol Sindang Kempeng Kec. Greged Kab. Cirebon
+-6.83254	108.55704	50	Other places	Ranting PAGAR NUSA Kamarang	Jalan Jenderal Ahmad Yani 02
+-6.83271	108.55696	28	School	SD Negeri 1 Greged	Beber
+-6.83276	108.52393	19	Hotel	Beber Grand Estate	Grand Estate.17, blok E
+-6.83292	108.52131	32	Restaurant	Sate Bu Inah	Jalan Raya Cirebon
+-6.83303	108.52139	11	Restaurant	Pondok Sate dan Sop Kambing Ibu Inah	Jalan Ry Cirebon - Kuningan
+-6.83315	108.58252	32	Restaurant	Warung Sate Midun Saputra	Cirebon Kabupaten
+-6.83316	108.52435	11	Restaurant	Pawon Mulia Lestari	Jalan Beber 19a
+-6.83322	108.58176	42	Other places	Damos Warna Kreasi Advertising	Jalan
+-6.83325	108.58362	48	Travel	Kuya Belawa	Jl.KH Hasyim Ashari Belawa
+-6.83325	108.58362	49	Travel	Kuya Belawa	Jl.KH Hasyim Ashari Belawa
+-6.83342	108.51973	29	Park	Curug sidomba	Kuningan
+-6.83356	108.57719	27	School	TK Melati	Cirebon Kabupaten
+-6.83362	108.57706	13	Government office	Kantor Balai Desa Wangkelang	Jalan Raya Desa Wangkelang 7
+-6.83364	108.55658	54	Other places	harvesmoon farm	jl. imam bonjol
+-6.83398	108.57483	25	School	SDN 1 Wangkelang	Cirebon Kabupaten
+-6.83402	108.51867	37	Other places	Sinar Tenda	Cirebon
+-6.83404	108.52078	-4	Gas station	SPBU Pertamina Halimpu	Cirebon
+-6.83411	108.59084	47	Other places	MTs Swasta Nurul Ikhsan	Jalan Kh. Hasyim Asyari
+-6.83413	108.51826	0	Gas station	SPBU Bandorasa	Jalan Cilimus-Kuningan
+-6.83414	108.58122	42	Shop	Grage Hijab	Gg. Penggilingan Blk. B, RT.03/RW.Rt 02
+-6.83419	108.53659	30	School	SDN 1 Cikancas	Jawa
+-6.83431	108.57383	39	Other places	SMA NU Lemahabang	Jl. Raya Pande No. 09 Lemahabang
+-6.83440	108.52315	69	Other places	Potguppy	Jl. Grand Estate Beber
+-6.83491	108.52003	23	Hotel	Griya Halimpu indah	halimpu kecamatan beber
+-6.83524	108.52023	64	Other places	PT. Mandiri Technology Digital	Blok Sindureja, RT.10/RW.03
+-6.83577	108.51189	32	Other places	SDN 2 Halimpu	Jalan Desa Halimpu
+-6.83630	108.52996	27	School	SD Negeri 2 Cikancas	Cirebon Kabupaten
+-6.83687	108.52112	67	Beauty and barber	Aura Skin Care	Jl. Desa blok Sumajaya
+-6.83741	108.51848	43	Other places	Athutar tarbiyatul athfal halimpu	desa halimpu
+-6.83770	108.52409	47	Shop	Toko Iha	Cirebon Kabupaten
+-6.83872	108.54469	27	Government office	Katar Kamaranglebak	Desa kamarang Lebak Kecamatan Greged Kabupaten Cirebon
+-6.83921	108.51763	32	Restaurant	RM. Barokah	Jl. Raya Desa
+-6.83968	108.51677	39	Other places	Graha Beber Raya Cirebon	Jl. Raya beber KM 9 Kecamatan Beber
+-6.83968	108.51677	39	Other places	Griya halimpu indah perumahan	kecamatan beber cirebon
+-6.83976	108.51652	18	Government office	Kantor Kec Beber	Jl. Raya Cirebon Kuningan Desa
+-6.83982	108.59229	37	Other places	Ci Buganggeureung	Jawa
+-6.83990	108.52160	37	Other places	Ci Pariuk	Cirebon Kabupaten
+-6.84001	108.51703	7	Restaurant	RM Nilam Sari	Jl. Pangeran Diponegoro No.Desa
+-6.84058	108.51782	35	Car and motorbike	Glinding KustomCycles	Kmp. Depok RT. 2 RW. 5 No. 213 Desa Sindangkasih Kec. Beber
+-6.84067	108.51720	2	Shop	Dedurenan	Jalan Raya Kuningan Cirebon, Wanayasa
+-6.84082	108.51687	39	Other places	Perumahan Alam Indah Estate	Jl. Jenderal Sudirman Depok Sindangkasih
+-6.84087	108.51681	28	Car and motorbike	Tambal Ban Jaya Abadi	Jl. Raya Beber
+-6.84097	108.51684	15	Restaurant	Rumah Makan Nasiriweuh	Jalan Jenderal Sudirman KM/12
+-6.84111	108.51694	43	Shop	Furniture Murah	Jl. Raya Beber No.51
+-6.84200	108.51628	41	Restaurant	Simpang Tiga Depok	Jalan Raya
+-6.84226	108.51613	7	Restaurant	RM Sate Simpang Tiga Depok	Jalan Raya
+-6.84255	108.51556	35	Restaurant	Rumah Makan Simpang Tigo	Cirebon Kabupaten
+-6.84281	108.51562	29	Restaurant	Warung Bacool	Cirebon Kabupaten
+-6.84292	108.51537	2	Restaurant	RM Palinggihan Bu Hj Eti	Jalan Kuningan - Cirebon
+-6.84314	108.59696	67	Other places	RUMAH TERAPI AA.GEMOY CIREBON (Kang Budi)	Jl. Citaman, RT.01/RW.02
+-6.84333	108.51442	44	Shop	Raisha Dekorasi Tenda	Cirebon Kabupaten
+-6.84400	108.51322	62	Other places	Kayu Hikmah	Jalan Raya Sampora, Km. 16
+-6.84404	108.51105	27	Government office	Panorama Bukit Halimpu	Unnamed Road
+-6.84424	108.51368	17	Shop	Zainul mandiri decoration	jln raya cirebon kuningan desa sampora kecamatan cilimus kab
+-6.84448	108.51380	2	School	Pondok Pesantren Abdan Syakuro	Jalan Raya Beber
+-6.84453	108.51048	52	Other places	Berkah Dekorasi	Jalan Sampora 73
+-6.84456	108.51054	46	Shop	Mitra Jaya Tenda	Jl. Sampora No.34, RT.011/RW.004, Sampora, Kec. Cilimus, Kab
+-6.84472	108.51346	39	Other places	Villa Saung Wira	Jl Raya Kuningan
+-6.84482	108.51051	27	School	Dauroh Qur'an Mongaji	Tugu Mutiara Sampora, Cilimus Kuningan
+-6.84482	108.51051	53	Other places	Kartika Jaya Dekorasi	Jl. Baru Sampora, Desa Sampora, Cilimus, Kuningan, Jawa Bara
+-6.84482	108.51051	56	Other places	Sahrul konveksi dekorasi tenda	jalan sampora
+-6.84482	108.51051	63	Other places	Yeyen Tenda Decoration	cilimus sampora
+-6.84482	108.51051	69	Other places	jayendra dekorasi tenda	Kuningan
+-6.84482	108.51051	71	Other places	3s Tenda dekorasi murah	Sampora
+-6.84482	108.51051	73	Other places	Rumah Ningrat Sampora Official	Sampora
+-6.84484	108.55716	18	School	Politeknik SCI	Desa Panambangan Kecamatan Sedong
+-6.84484	108.55716	27	Other places	SMK Ibnu Khaldun	Jalan Ciwado, Desa Penambangan, Sedong
+-6.84484	108.55716	32	Other places	SMP Negeri 2 Sedong	4HQP+HF5, Sedong Lor, Kec. Sedong, Kabupaten Cirebon, Jawa B
+-6.84484	108.55716	40	Other places	Om Anthasena	BLOK PARENCA DESA PANAMBANGAN KEC. SEDONG
+-6.84489	108.51080	32	Shop	Stiker Label Kemasan	Jalan Raya Beber 1
+-6.84526	108.51228	4	Restaurant	Rumah Makan Sederhana	jl. pangeran dipenogoro Desa. wanayasa Kec. beber kab. cireb
+-6.84566	108.51169	38	Restaurant	Warung Rena	Kuningan
+-6.84578	108.51183	41	Other places	AKA Wisata	Jl. Pangeran Diponegoro No.62
+-6.84594	108.51109	41	Travel	Pool Aka Wisata	Jl. Pangeran Diponegoro No.62
+-6.84596	108.54874	7	Alfamart	Alfamart	Jalan Sindang Laut 54
+-6.84610	108.56768	26	Mosque	Masjid Al Karomah	Putat
+-6.84618	108.50957	9	Mosque	Masjid Al-Mukralim	Kuningan
+-6.84621	108.51175	29	Mosque	Mushola Nurul Falah	Kuningan
+-6.84640	108.54800	37	Other places	STIE Pasundan Bandung	JL Turangga No 37 41, Bandung
+-6.84640	108.54800	37	Other places	Universitas Brawijaya	Jl. Veteran Malang
+-6.84640	108.54800	37	Other places	Universitas Muhammadiyah Sidoarjo	Jl. Majapahit 666 B, Sidoarjo
+-6.84640	108.54800	37	Other places	Universitas Pesantren Tinggi Darul Ulum	Kompleks Pondok Pesantren Darul Ulum, Peterongan Kec Jombang
+-6.84652	108.54600	27	Other places	Puskesmas Kamarang	Jl. Jenderal Ahmed Yani
+-6.84658	108.54621	10	Government office	Kamarang Tandang Makalangan	Jalan Ahmad Yani No 64A Kamarang, Greged Kab. Cirebon
+-6.84675	108.51020	47	Shop	Ananda Dekorasi	jln wanayasa kecamatan beber cirebon jawa barat
+-6.84687	108.51331	73	Other places	Loemina's Studio	Blok Desa No.RT.04/02
+-6.84693	108.51795	33	School	TK Beringin Bhakti	Cirebon Kabupaten
+-6.84701	108.51764	6	School	SDN 1 Sindangkasih	Jl. Sekolahan
+-6.84729	108.51012	32	Restaurant	Ikan Laut Bakar Muara Angke	Kuningan
+-6.84755	108.51719	29	Other places	MTs Al-Hidayah	Jl. Pangeran Suryanegara Jl. Pangeran Diponegoro No.62
+-6.84798	108.52195	27	Pharmacy	OAse Herbal	Jalan Pangeran Diponegoro 2
+-6.84799	108.51913	34	School	PAUD Al-Banin	Cirebon Kabupaten
+-6.84852	108.50777	12	Shop	Konveksi Mulya Jaya Tenda	Jalan Pahing 200
+-6.84854	108.55233	27	Sport	Lapangan Bola ORAY DEPA	Cirebon Kabupaten
+-6.84873	108.50885	3	Restaurant	RM. SEHATI Sampora	Jl. Sampora
+-6.84882	108.50845	51	Mosque	Masjid Sampora	Kuningan
+-6.84896	108.50828	46	Other places	Mekar jaya tenda	Jl. Sampora No.29 Rt 13 / 05, Sampora, Kec. Cilimus, Kabupat
+-6.84899	108.50803	49	Other places	Tugu Mutiara Village	Kuningan
+-6.84899	108.50893	43	Other places	PUTRA JAYA TENDA. Penjual Perlengkapan Tenda Pesta Dan Sarung Kursi	Jalan Cilimus 12
+-6.84916	108.58861	18	Shop	Saluran Watulintang	Jawa
+-6.84917	108.55267	8	School	Pondok Pesantren Wasiat Sinuhun Jati	Jl. Kauman No. 06, Dusun 01, Blok, Gg. Pajaten, RT.001/RW.00
+-6.84922	108.50712	17	Shop	Barja Jaya Tenda	JALAN DESA SAMPORA DUSUN KLIWON RT 024 RW 009 KEC CILIMUS KA
+-6.84934	108.50736	25	Shop	Wijaya Tenda	Dusun Pahing, RT.08/RW.03
+-6.84940	108.50732	31	Other places	Yadi Jaya Tenda	jln.balai desa Sampora
+-6.84944	108.50750	52	Other places	Kabupaten Kuningan	Jl. Sampora No.88, RW.02
+-6.84948	108.50214	48	Other places	Konveksi sanjaya tenda	jl raya sampora blok vazaten
+-6.84951	108.50800	17	Attraction	Tugu Ikan Kuningan	Tugu Ikan Kuningan
+-6.84951	108.55436	72	Other places	Prakasa CCTV Cirebon	desa panambangan kecamatan cirebon
+-6.84954	108.50204	52	Other places	Seblak teh elis	Jalan Desa Sampora
+-6.84958	108.50770	16	Restaurant	Restoran Jalan Baru Kuningan	Kuningan
+-6.84972	108.57278	42	Other places	Seel, Central Java	Cilimus
+-6.84978	108.50761	6	Minimarket	Palma Indonesia	Jl. Sampora No.74
+-6.84985	108.50793	46	Restaurant	NM Dekorasi	Jalan Desa Sampora 1
+-6.84990	108.50217	72	Other places	Fauzi Jaya Tenda Dekorasi	Jalan Raya Sampora 49
+-6.84993	108.50739	14	Restaurant	Tahu Sumedang Renyah	Jalan Raya Cilimus
+-6.84995	108.50178	28	School	Ponpes as-Shidqu	Kuningan
+-6.85007	108.52061	67	Other places	Ahli Patah Tulang H. Suratman	Jl. Nyi Rambutkasih
+-6.85017	108.50805	70	Other places	Konveksi primadona dekorasi	Jalan Desa Sampora 2
+-6.85026	108.55659	2	School	SDIT Ibnu Khaldun	Desa Panambangan
+-6.85027	108.50860	17	Restaurant	Kakamara Food and Drinks	Jl. Raya Cilimus
+-6.85033	108.50188	70	Other places	Mahara Dekorasi Tenda	Jalan Desa Sampora 6
+-6.85089	108.59879	66	Other places	Griy Sakha Ciawi 2	Ciawiasih
+-6.85095	108.59931	18	School	SMPN 1 Susukanlebak	Pasawahan No.24
+-6.85098	108.50136	42	Shop	Rayanna Dekorasi Tenda	Desa Sampora Kec. Cilimus Kab. Kuningan Prov. Jawa barat RT
+-6.85115	108.59838	6	Shop	PD Unggul Jaya Putra	PD UNGGUL JAYA PUTRA\n4HXX+H93, Ciawiasih, Susukanlebak, Cir
+-6.85120	108.50596	46	Shop	Glow Tenda	desa sampora kecamatan cilimus kabupaten Kuningan Jawa Barat
+-6.85120	108.50596	47	Shop	Rahma Jaya Dekorasi	desa sampora
+-6.85120	108.50596	69	Other places	Alhena Tenda Utama	jln. Smpn 3 cilimus No. 228 desa. Sampora kec. Klari
+-6.85125	108.50430	44	Shop	Konveksi rajinus jaya tenda	jln.desa sampora kec.cilimus kab.kuningan,jawa barat
+-6.85129	108.50450	55	Other places	Fotocopy Abang	Jl. Sampora No.193
+-6.85138	108.50139	46	Shop	NEW ADELIA TENDA Penjual sarung kursi napolly,sarung kursi futura,saru	Ds.sampora, RT.13/RW.05
+-6.85144	108.50586	39	Shop	Pembuatan Dekorasi Tenda Murah	Jl. Raya Sampora Dusun Manis Desa Sampora Kecamatan Cilimus
+-6.85159	108.50752	25	Other places	Pesantren Putri As Shodiqot	Jalan Raya Sampora 9
+-6.85170	108.50721	23	School	Smpn I Cilimus	Kuningan
+-6.85173	108.50693	36	Other places	Ponpes Assidqu Sampora Kab.kuningan	Sampora
+-6.85173	108.59512	7	Park	Alun-alun Desa Ciawi Asih	Jalan Putat
+-6.85176	108.56578	18	School	MTs Al-Munthohir Putat	Jawa
+-6.85186	108.50552	46	Other places	Dekorasi Tenda Pesta	Jalan Raya Sampora - Kuningan
+-6.85187	108.50552	12	Shop	Konveksi Mulya Jaya Tenda	Jalan Pahing 200
+-6.85188	108.50743	25	School	Pondok Pesantren Asshidqu	Jalan Raya Cirebon Kuningan No.KM 10
+-6.85193	108.50519	19	Mosque	Masjid Baitul Mamur	Jalan Citanduy 6
+-6.85207	108.59557	42	Other places	Lapangan Ciawi Asih Susukan Lebak Kab. Cirebon	Lapangan Ds. Ciawi Asih Kec. Susukan Lebak Kab. Cirebon Jawa
+-6.85214	108.50545	72	Other places	Vaza Tenda Decoration	jalan raya Sampora blok manis pajaten samping masjid Baitul
+-6.85215	108.50453	33	Other places	Kang Yatno Dekorasi	Jl. Sampora
+-6.85216	108.59467	25	Travel	Pangkalan Fadillah Tour and Travel	Jl. Sindanglaut-Ciawi Gajah No.11
+-6.85223	108.52932	20	Shop	Embrio Multi Agro	Jalan Pangeran Diponegoro 20
+-6.85231	108.50069	31	Other places	Konveksi Arief Tenda	Dusun Jl. Wage, RT.19/RW.07
+-6.85236	108.50523	20	Restaurant	Bakso Malang CJDW	Jl. Raya Cilimus
+-6.85256	108.50445	5	Shop	Khyara jaya tenda	Blok vazaten, RT.02/RW.01
+-6.85259	108.50103	32	Other places	Abhipraya jaya tenda	Jalan Balai Jl. Dayeuh, RT.14/RW.05
+-6.85263	108.56190	29	Shop	FAJAR Toserba	Jalan Raya Putat Desa Putat Kec.Sedong Kab.Cirebon
+-6.85279	108.54456	73	Other places	Wedding Memories	Dusun manis, RT.008/RW.003
+-6.85289	108.50007	27	Shop	Konveksi Purnama Tenda	Jalan Desa Kaliaren 20
+-6.85293	108.50425	32	Other places	Vizya decoration	RT.03/RW.01
+-6.85307	108.50356	41	Shop	arshaka jaya tenda	Jalan Siliwangi 1
+-6.85314	108.56269	10	Mosque	Masjid Al-Karomah	Balai Desa Putat
+-6.85325	108.50372	34	Shop	Toko listrik	Jl. Sampora
+-6.85329	108.59050	32	School	Mts aL-hidaYah ciawi Japura	Cirebon
+-6.85341	108.58871	27	School	SD Negeri 2 Ciawijapura	Jl. Kuningan - Sindang Laut
+-6.85343	108.50364	60	Other places	Toko perlengkapan dekorasi tenda, sarung kursi dll	Desa sampora dusun wage rt21/rw08
+-6.85344	108.59245	53	Beauty and barber	Pangkas Rambut Rahayu	Jl, Jl. Sindanglaut-Ciawi Gajah No.Desa
+-6.85346	108.50369	19	Shop	UD:raja tenda jaya	jl.babakan RT 025 / RW 09 dusun Kliwon,desa Sampora,kecamata
+-6.85358	108.51260	18	Hotel	Sewa Kasur	Blok karang anyar
+-6.85372	108.56460	10	Sport	ORAY DEPA	Jalan Guna Raya 2
+-6.85378	108.59374	17	Restaurant	Warung Sate Hj Muslimah	Jl. Raya Ciawijapur
+-6.85385	108.50040	7	Shop	Pangestu Lancar Tenda	Gg. Damai
+-6.85400	108.50059	28	Restaurant	Franchise Bento Fried Chicken	jalan Sampora blok wage
+-6.85427	108.55372	43	School	smpit ibnu khaldun cirebon	Jl. Ciwado Blok Cibonteng
+-6.85431	108.59231	49	Other places	TPQ Asy-syahida	Unnamed Road
+-6.85431	108.59603	34	Cafe	Warkop Golpin	Cirebon Kabupaten
+-6.85455	108.50069	51	Other places	Gallery Gorden Kuningan	Jalan Cilimus 17
+-6.85457	108.56239	23	Mosque	Masjid Al Iman	Jalan Windujaya, Putat
+-6.85462	108.50142	59	Other places	Karomah Jaya Tenda	Jalan Wage 12
+-6.85469	108.50248	36	Shop	SF Koi Center	Jalan Cirebon - Kuningan Km. 25 RT 01 RW 01 No.1
+-6.85470	108.55730	37	Other places	Ci Peureu (vattendrag)	
+-6.85471	108.59292	42	Cafe	Mpey Official	Jl. Abdul Rahman Blok Manis, RT./008/RW./002
+-6.85475	108.56728	10	Restaurant	Tembakau Akbar	Blok asem amis rt003, RT.amis rt003/RW.002
+-6.85477	108.50742	29	Other places	PT Zebra Asaba Industries	Jl. Lkr. Sampora-Cilimus-Panawuan No.8
+-6.85480	108.54359	37	Other places	Ci Maung	Beber
+-6.85480	108.55536	40	Beauty and barber	IZTY Beauty Salon	Paleben, Sedong Kidul - Sedong
+-6.85504	108.50143	63	Other places	NN Dekorasi Tenda	Jalan Desa Sampora 9
+-6.85505	108.50139	56	Other places	Faeyza Jaya Tenda	jln. Raya Caracas - Mandirancan Desa Sampora Rt/Rw 027/010 C
+-6.85523	108.50149	63	Other places	Fauziah Dekorasi Tenda	Jalan Desa Kaliaren 5
+-6.85547	108.50191	20	Shop	Dekorasi pesta AGUNG JAYA TENDA	Jalan Desa Kaliaren 2
+-6.85548	108.56241	42	Restaurant	Waroeng Sayur Ibu Rumiti	Jawa
+-6.85592	108.55167	41	Other places	Om Anthasena	BLOK PARENCA DESA PANAMBANGAN KEC. SEDONG
+-6.85644	108.58932	23	Government office	Bawaslu Kota Cirebon	Jl. Siliwangi
+-6.85644	108.58932	70	Other places	Portal Loker	Cirebon Kabupaten
+-6.85667	108.50888	41	Other places	Pasir Bongcina	Kuningan
+-6.85682	108.50330	31	Shop	Pojok Mutif_Athar Store Caracas	JL. KALIJAGA DUSUN PON A RT14, RW.04
+-6.85688	108.57021	9	Shop	Cindy Cell	Jalan, Jl. Sindanglaut-Ciawi Gajah No.11
+-6.85694	108.50314	19	Hospital	Pusat Herbal Kuningan	cilimu kuningan
+-6.85694	108.50333	7	Shop	Myhazza Style	Jl. Kalijaga, dusun pon A, RT.014/RW.004
+-6.85694	108.55087	8	School	Yayasan Nurul Hadid	Cirebon Kabupaten
+-6.85697	108.58895	19	Cafe	Warkop Setempat	Jl. Kuningan - Sindang Laut
+-6.85698	108.50177	11	Shop	Roxy Jamu Seduh 2	Jalan Raya
+-6.85723	108.50047	40	Other places	PKBM Succes Jaya	Kuningan
+-6.85743	108.50163	25	Restaurant	Kelapa Manis	Kuningan
+-6.85746	108.58876	31	Travel	Cekai steam	Jl. Kuningan - Sindang Laut
+-6.85747	108.57182	56	Other places	Bengkel CBP Modifikasi Speed	Jl. Sindanglaut-Ciawi Gajah No.11
+-6.85750	108.50347	26	Other places	Yayasan Islam Ar Ruhama Caracas Kuningan Jawa Barat	jalan raya caracas-sindanglaut
+-6.85767	108.50166	43	Other places	Rumah Ningrat Untukmu	Sampora dan Caracas
+-6.85770	108.55099	8	Government office	Pemdes Panambangan Maju	Jalan Gardu 1
+-6.85773	108.55084	45	Other places	MTs Al Ishlah Panambangan	JL. Gardu, No. 1
+-6.85785	108.50159	47	Other places	paradise_dekorasi_tenda	Jln. Sampora cilimus
+-6.85787	108.55056	31	Mosque	Masjid Al Mujahiddin	Cirebon Kabupaten
+-6.85791	108.50172	25	Hotel	Hotel Caracas Indah	Jl. Raya Cilimus No.107
+-6.85801	108.50020	48	Other places	TrusmiLand Kuningan	jalan mandirancan Caracas
+-6.85802	108.50055	41	Other places	Caracas Mountain View Blok D	Jl. Caracas Mountain View
+-6.85809	108.50135	14	Minimarket	Bawang Goreng Sultan - Premium	Ruko The Salad Depan Pom Bensin Caracas Jalan Raya Cirebon K
+-6.85823	108.50151	18	Shop	Medal Surya Furniture	Kuningan
+-6.85824	108.50108	12	Restaurant	Waroeng Caracas	Jl. Raya Cilimus No.66
+-6.85832	108.57375	26	Hotel	Pon-Pes As-Salaam	desa Panonganlor
+-6.85844	108.55034	18	Restaurant	Anekha Frozen Food	Jl. Gardu
+-6.85845	108.50129	30	Restaurant	Toko Intan	Jalan Raya
+-6.85846	108.50529	8	Shop	Baqoel Iboe	BTN Caracas Permai Blok A No.58
+-6.85847	108.50130	1	Cafe	Makaya Coffee	Simpang Tiga, Jl. Raya Cilimus
+-6.85847	108.58148	72	Other places	Basecamp MNC	Jawa
+-6.85850	108.50140	36	Other places	Klinik Pradipa	Jalan Raya
+-6.85856	108.57433	50	Other places	Smpn 1 Sedong	smpn1sedong@yahoo,com
+-6.85886	108.50091	34	Restaurant	Bubur Sop Ayam RD18	bundaran
+-6.85891	108.50057	0	Minimarket	MasterMart Caracas	Jl. Raya Cilimus No.168
+-6.85894	108.50111	14	Shop	Pusat Gadai Indonesia	Jl. Caracas, RT. 000 RW. 000,Kelurahan Caracas
+-6.85896	108.50003	-23	Gas station	Pom bensin caracas	Raya Kasab
+-6.85896	108.50105	60	Other places	Bunderan Caracas	Kuningan
+-6.85900	108.50390	44	Other places	Stadion Bola Hikmat Caracas	Jl. Caracas-Cibuntu
+-6.85903	108.50400	26	Health	Four Moms	Jalan Desa Caracas 12
+-6.85903	108.50403	59	Other places	Irawan Dekorasi Tenda	Jalan Caracas 30
+-6.85903	108.50643	57	Other places	BTN Caracas Permai	Kuningan
+-6.85907	108.50376	42	Sport	Mantari Futsal Club	Kuningan
+-6.85908	108.50082	39	Car and motorbike	Whandie Variasi	jl.raya Caracas bundaran caracas
+-6.85918	108.50435	7	Restaurant	Kedai Nasi Bakar Hejo Daun	Jl. Caracas-Cibuntu
+-6.85919	108.57772	7	School	SD Negeri 1 Putat	Putat, RT. 011/04, Sedong, Sindanglaut
+-6.85923	108.50088	26	Car and motorbike	Sangkuriang Motor Service	Jl. Raya Cilimus
+-6.85931	108.50683	24	Shop	Elin Cell	Jln. Baru desa kawung luwuk Rt/12 Rw/03 dusun pahing kec. Ci
+-6.85938	108.50697	59	Other places	Perum Griya Panorama Caracas	Jl. Caracas-Cibuntu
+-6.85940	108.50046	57	Other places	Pasundan Indonesia	Jalan Raya Caracas 143
+-6.85958	108.56394	44	Shop	Wijaya Cell Konter Service Hp	Jalan Raya Putat - Windujaya
+-6.85961	108.50068	44	Cafe	Aka Kedai	Kuningan
+-6.85989	108.50066	-22	Gas station	SPBU Pertamina Caracas Cilimus	Jl. Raya Caracas Cilimus
+-6.85994	108.57616	72	Other places	Rd Cellular	Desa Panongan Kec.Sedong Kab.Cirebon
+-6.86018	108.51252	51	Other places	SPBE PT. Prama Bina Wisesa	Jl. Caracas-Cibuntu No.94
+-6.86019	108.50278	41	Shop	Adenur Dekorasi Tenda	Jalan Wage 7
+-6.86038	108.50027	24	Hotel	Bumi Ibu Homestay	Jalan Raya Caracas 36
+-6.86042	108.50011	9	Shop	Western Union	Jl Raya Cilimus No 46, Dusun Manis Kec Cilimus
+-6.86062	108.50005	43	Other places	Tanabaru Caracas	Desa Caracas
+-6.86062	108.50005	43	Shop	Media Store	Jakarta
+-6.86090	108.57731	24	Government office	Kantor Kuwu Panongan	Cirebon Kabupaten
+-6.86099	108.57949	25	Restaurant	Toko Arif	Jl. Sindanglaut-Ciawi Gajah No.7
+-6.86111	108.51416	38	Other places	Pasir Gajahngambung	Kuningan
+-6.86120	108.58643	39	Other places	SMK Bina Bangsa Sedong	Jl. Sindanglaut-Ciawi Gajah No.10, RT.01
+-6.86122	108.58620	16	School	SMP Negeri 2 Sedong	Jl. Sindanglaut-Ciawi Gajah No.10, RT.01
+-6.86124	108.50092	45	Other places	Setu Kepuh Caracas	Kuningan
+-6.86127	108.55085	46	Other places	Lapangan voli desa kertawangun blok bokis	Desa kertawangun, RT.01/RW.01
+-6.86127	108.58016	8	School	SDN 2 Panongan	Jl. Sindanglaut-Ciawi Gajah No.11
+-6.86131	108.58736	9	Restaurant	RR Rasa Raos	Rasa Raos RR, Depan Puskesmas
+-6.86132	108.58701	36	Other places	Puskesmas Sedong	Jl. Kuningan - Sindang Laut No.6
+-6.86158	108.58157	44	Other places	Polsek Sedong	Jl. Sindanglaut-Ciawi Gajah No.11
+-6.86170	108.51665	28	Sport	Lapangan Sepak Bola Cibuntu	Jalan Raya Caracas-Sindanglaut
+-6.86177	108.51998	39	Restaurant	Gilang Bettafarm	Kuningan
+-6.86181	108.58107	5	Government office	Kantor Kecamatan Sedong	Jl. Raya Siliwangi No. 01, Panongan, Sedong
+-6.86188	108.50460	17	School	SMK Negeri 1 Cilimus	Jalan Wage, Caracas
+-6.86192	108.53146	6	Hotel	Desa Ciawigajah	Cirebon
+-6.86195	108.50079	36	School	RA Prima Cendekia	Jl. Setu Komara
+-6.86235	108.53136	9	Government office	Kantor Kuwu Ciawigajah	Ciawigajah
+-6.86251	108.52775	37	Other places	Nail Land Hills	Jl. Sindang Laut - Ciawi Gajah
+-6.86253	108.58413	35	Restaurant	Nurjanah Water	Jalan, Jl. Sindanglaut-Ciawi Gajah No.76
+-6.86255	108.57797	59	Other places	Padumukan Demang Batulintang	Cirebon Kabupaten
+-6.86272	108.58437	14	Shop	Pusat Gadai Indonesia - Sedong	Jl. Siliwangi, Desa Sedong Lor
+-6.86274	108.58462	5	Restaurant	By Chick Geprek and Burger	Jl. Sindanglaut-Ciawi Gajah No.11
+-6.86285	108.57717	36	Other places	Bendungan Batulintang	Cirebon Kabupaten
+-6.86300	108.54110	37	Other places	Ci Tutut	Cilimus
+-6.86301	108.58535	1	Restaurant	Toko kasanto	Jl. Raya Panongan Sedong Cirebon
+-6.86308	108.58570	25	Shop	Sukses Cell	Cirebon Kabupaten
+-6.86310	108.58558	22	Bank	Bri Unit Sedong	sedong
+-6.86314	108.58574	39	Car and motorbike	Bengkel RR OIL Sedong Cirebon	jl.siliwangi ds.sedonglor kec.sedong
+-6.86315	108.58560	74	ATM	Bank BRI CRM	Jalan Siliwangi 2
+-6.86315	108.58588	12	Hotel	OYO 95121 Id Oba Internal - Hotel Cir Cirebon	sedong Lori, Cirebon
+-6.86328	108.58500	24	Government office	Kantor Kepala Desa Sedong Lor	Cirebon Kabupaten
+-6.86333	108.50033	45	Minimarket	2N Dekorasi Tenda	Jalan Wage 20
+-6.86341	108.58593	40	Other places	Pasar Sedonglor	Jalan Setu
+-6.86353	108.50028	14	Government office	Balai Desa Caracas	Jl. Wage No.4
+-6.86371	108.58588	47	Other places	Jems Studio	Jl. Setu Sedong Pasar No.11
+-6.86423	108.51027	9	School	Yayasan Karantina Tahfizh Al-Qur'an Nasional (YKTN Pusat)	Pondok Pesantren Karantina Tahfizh Al-Qur'an Nasional, Jl. H
+-6.86476	108.51786	23	Shop	LNUHA Gallery Seserahan	Seserahan Kuningan, Jl. Tari Kolot, Cibuntu, Cigandamekar
+-6.86479	108.50031	42	Shop	Dzanira Collection	Jl. H. Bakri No.74, RT.01/RW.01
+-6.86484	108.50049	6	School	SMK Swadaya PUI Kuningan	Jl. H. Bakri No.94
+-6.86509	108.53066	38	Other places	Macaroni RR9Rahayu	Cirebon
+-6.86604	108.58487	24	Mosque	Masjid Darussalam	Cirebon Kabupaten
+-6.86607	108.50034	73	Other places	Minyak Herbal	Kuningan
+-6.86610	108.53539	38	Other places	Ci Cawi	Cilimus
+-6.86665	108.50047	29	School	SDN 4 Cilimus	Jl. H. Bakri
+-6.86666	108.51137	18	Shop	Saluran Cibacang	Kuningan
+-6.86670	108.51019	36	Other places	Ci Awi (periodiskt vattendrag i Indonesien, Jawa Barat, lat -6,87, lon	Kuningan
+-6.86673	108.50237	7	School	MI PUI Cilimus	JL. Haji Bakri, Cilimus
+-6.86681	108.50112	7	Restaurant	Blue Soft Ice Cream	Jl. H. Bakri Belakang Pasar
+-6.86683	108.50055	27	School	MTs PUI Cilimus	Jl. H. Bakri No.158
+-6.86718	108.50277	41	Other places	Kantor Uptd Pupr Cilimus	Kuningan
+-6.86800	108.50590	37	Other places	Bendung Cibacang	Kuningan
+-6.86823	108.50165	53	Other places	Al Amin Tour & Travel	Jalan Haji Bakri 86
+-6.86839	108.50056	51	Other places	Yayasan Darul Muttaqin Cilimus	Dusun Pahing Desa Cilimus Kec. Cilimus
+-6.86840	108.58330	6	School	SD Negeri 3 Sedong Lor	Jalan Setu
+-6.86941	108.50008	66	Other places	Samira cilimus	Jalan Cilimus 12
+-6.86985	108.50368	3	School	Ponpes Al-Kautsar Cilimus Kuningan	Kuningan
+-6.86988	108.50382	7	School	Ponpes Al-Kautsar Putri Cilimus Kuningan Jawa Barat	Jl. Baru Lingkar Sampora Cilimus, Kebonbalong Cilimus
+-6.87050	108.52029	36	Other places	Ci Gintung (vattendrag i Indonesien, Jawa Barat, lat -6,87, long 108,5	Kuningan
+-6.87062	108.50046	42	Other places	Halimpu Kuningan, Cirebon	Kuningan
+-6.87068	108.58189	7	Cafe	Kopi Gincu	Cirebon Kabupaten
+-6.87069	108.50420	4	Restaurant	Waroeng Balong	Jl. Baru
+-6.87083	108.54584	39	Other places	Pasir Salawe	Cirebon Kabupaten
+-6.87095	108.58145	25	Restaurant	Mangga Gedong Gincu Sedong	Jl. Setu Sedong
+-6.87116	108.52695	37	Other places	Ci Bacang	Cirebon
+-6.87172	108.58572	52	Other places	TKN Satap Karangwuni	Unnamed Road
+-6.87183	108.58583	28	School	SD Negeri 2 Karangwuni	Cirebon Kabupaten
+-6.87220	108.55779	37	Other places	Ci Kangkung	Cilimus
+-6.87252	108.50339	35	School	SDN 5 Cilimus	Kuningan
+-6.87281	108.58540	3	Government office	Kantor Desa Karangwuni Kec. Sedong Kab. Cirebon	Jalan Raya Sawah Tonggoh No. 01 Kec. Sedong
+-6.87331	108.59048	9	Sport	Setu Sedong - Cirebon	Sedong Kidul - Cirebon - Jawa Barat
+-6.87363	108.54935	7	School	Pondok Pesantren Nurul Hadid	Jalan Pasir Kepuh, Winduhaji
+-6.87394	108.54247	35	Mosque	Masjid Al Barokah	Winduhaji
+-6.87532	108.50103	21	Car and motorbike	D2D Car & Motor Clinic	Jalan Raya Cilowa 17
+-6.87535	108.50021	48	Shop	Rompok Reptile	Perumahan, Jl. Griya Cilimus Indah No.mor 3 Blok F
+-6.87540	108.50038	58	Other places	Btn Cilimus Blok D No.8	Perumahan Jl. Griya Cilimus Indah No.8
+-6.87540	108.50053	35	Other places	Griya Cilimus Indah D.9	Kompek Griya Cilimus Indah No.D.9
+-6.87571	108.50130	34	Park	BTN Griya Cilimus Indah	Unnamed Road
+-6.87634	108.52795	21	Attraction	Makam Buyut Bewu Pasiripis	Jl. Babakan Jati
+-6.87635	108.50124	66	Other places	Samira cilimus	Jalan Cilimus 12
+-6.87639	108.50115	13	Pharmacy	Stokis Milagros Cilimus - Kuningan	Jalan Cilimus 12
+-6.87643	108.58150	67	Sport	trevel Al akhmad trans	jl setu sedong
+-6.87672	108.50185	72	Other places	Riena's Klik & Pilih	Panawuan, Kec. Cigandamekar
+-6.87732	108.51196	30	Mosque	Tajug Miftahul Hidayah	Hampelas
+-6.87735	108.50237	52	Other places	MP Photography and Videography	Kuningan
+-6.87757	108.50963	37	Cafe	Kedai Pandang	Jl. Panawuan - Koreak
+-6.87780	108.58298	37	Other places	Bendung Sedong	
+-6.87801	108.51495	24	School	Pondok Pesantren Pusaka Khas Ciwedus	Jl. K.H. Shobari
+-6.87805	108.57693	48	Other places	Setu Sedong	Jawa
+-6.87809	108.52551	51	Other places	MTs Swasta Pui Ciwedus	Jalan Kyai Haji Shobari 70
+-6.87850	108.50542	54	Other places	UPTD Pendidikan Cigandamekar	Jalan Raya Panawuan
+-6.87861	108.50001	57	Other places	PNM Mekaar Cigandamekar	Kuningan
+-6.87861	108.51499	39	Other places	SMA PUI Ciwedus Timbang	Jalan KH. Syaubari No.77
+-6.87863	108.50040	8	Restaurant	RUJAK BUAH ULEG panawuan	Jl. Panawuan - Koreak No.032
+-6.87865	108.50041	45	Minimarket	Tokuca	Jln penawuhan komplek BTN groa cilimus indah blok ruko no. 7
+-6.87865	108.50618	4	Shop	Aura Gallery	Samping Alfamart, Simpang, jalan baru jalan baru Panawuan
+-6.87866	108.50041	45	Minimarket	Toko 57	Jln penawuhan komplek BTN groa cilimus indah blok ruko no. 7
+-6.87868	108.50385	46	Shop	Cowboy Store	JL. Raya lingkar timur Cigandamekar
+-6.87871	108.50615	7	Restaurant	Warung nasi maju jaya	Jln raya
+-6.87876	108.50094	9	Cafe	Podjok Susu	Jl. Panawuan - Koreak No.46
+-6.87880	108.50043	45	Minimarket	Tokuca	Simpang tiga panauan
+-6.87884	108.50394	20	Government office	Kantor Pemerintahan Desa Panawuan	Jalan Raya Panawuan
+-6.87885	108.52442	37	Shop	Lingga Buana. PD	Dusun Kliwon, RT 018/05, Babakanjati
+-6.87888	108.57069	30	Other places	Taman Teknologi Pertanian Sedong	Kabupaten Cirebon
+-6.87915	108.51480	69	Other places	Diction Net	Jl. Hantap-Ciwedus
+-6.87922	108.51353	3	Hotel	Montana Hotel Kuningan	Jalan Raya Panawuan 128
+-6.87924	108.55363	69	Other places	Bengkel Las Tiga putra	jl masjid attaubah
+-6.87932	108.50043	7	Cafe	Roti Bakar Dan Martabak Manis Bentang Rasa	Jl. Panawuan-Sangkanurip No.121
+-6.87953	108.50038	31	Restaurant	Martabak Mini M	Jalan Raya Panawuan
+-6.87975	108.50976	14	Hospital	Klinik Pratama Kirana Medika	Kuningan
+-6.87982	108.50045	14	Cafe	Blue Sky 4	Jl. Panawuan-Sangkanurip No.31
+-6.88004	108.58189	28	Bank	Bank Rakyat Indonesia	Ds Sedong
+-6.88024	108.50053	6	Sport	Pemancingan Galatama Putra Panawuaan	Jl. Panawuan-Sangkanurip
+-6.88027	108.52563	7	School	Yayasan Asy-syaubariyah Ciwedus	Jalan KH Idris 49
+-6.88033	108.51052	23	Government office	Kantor Urusan Agama Kecamatan Cigandamekar	Kuningan
+-6.88039	108.52666	16	Shop	Sukses Jaya Tenda	timbang, cigandamekar
+-6.88045	108.50091	32	Hotel	Sangkan Hurip Kuningan Hiyel	l. Raya Panawuan No.128
+-6.88113	108.50069	41	Other places	Villa Sangkanhurip 1	Jalan Raya Panawuan
+-6.88117	108.50314	39	Attraction	Narada art gallery	Unnamed Road
+-6.88119	108.53606	9	Government office	Jalaksana kab.kuningan	Jalaksana
+-6.88124	108.51501	20	Mosque	Masjid Jami Al-Falah	Kuningan
+-6.88132	108.51573	8	Restaurant	Tahu Lamping Timbang Sari	Jl. Panawuan - Koreak
+-6.88139	108.51254	62	Other places	Pondok Pesantren Nurul Huda	Kuningan
+-6.88149	108.51614	48	Cafe	Kedai Neng Izza	Desa Timbang Rt/Rw 002/006
+-6.88168	108.51283	20	School	MTs Nurul Huda Timbang	Kuningan
+-6.88169	108.51520	12	Government office	Balai Desa Timbang	Desa Timbang
+-6.88170	108.51622	47	Restaurant	Toko Uun	Desa timbang gang cipulus Plang Niko) Rt/Rw 17/02
+-6.88183	108.52745	38	Other places	UPTD Puskesmas Cigandamekar	Jalan Raya Panawuan
+-6.88186	108.51435	71	Other places	PT Andalan Nusantara Group	Dusun 2
+-6.88189	108.51450	5	School	TK Melati	Jl. Paleben No.32, RT.002/RW.005
+-6.88205	108.51944	43	Other places	KUA Cigandamekar	Kuningan
+-6.88311	108.51752	39	Shop	Box Sembako	Jl. Panawuan - Koreak
+-6.88398	108.56380	14	Place of worship	Irmas Nurul Iman Desa Windujaya	Jalan Raya Windujaya
+-6.88418	108.54012	27	Hotel	Karangmuncang	Cilimus
+-6.88433	108.50031	15	Sport	Tennis Court Tirtasanita	Jl. Panawuan-Sangkanurip No.98
+-6.88482	108.51911	38	Other places	Perumahan Green Nirwana Residence	Jl. Karang Muncang - Japara
+-6.88516	108.54959	31	Restaurant	Desa koreak	Kuningan
+-6.88546	108.52007	28	Other places	Pemerintah Desa Babakanjati	Jl Desa RT 009 RW 004 Dusun 04 Desa Babakanjati Kecamatan Ci
+-6.88563	108.50006	18	Hotel	Hotel Kencana Sangkanhurip managed by PT. Kencana Adhiguna Sastradipur	Jl. Cipanas Raya No.127
+-6.88564	108.50018	15	Hotel	Hotel Rahayu	Jl. Panawuan-Sangkanurip No.121
+-6.88580	108.50005	2	Hotel	Cipanas Hotel	Jl. Raya Sangkanurip, RT06/RW02 Sangkanhurip
+-6.88584	108.54333	42	Other places	Pasir Jati	Kuningan
+-6.88597	108.52038	53	Other places	Obat Patah Tulang Herbal Tiens	Jl. Cantilan Sangkanmulya RT 18 / 005 Kecamatan Cigandamekar
+-6.88650	108.52634	8	Government office	Desaku karangmuncang Kec. Cigandamekar Kab.kuningan	Jl. Raya Karangmuncang-japara
+-6.88706	108.51824	53	Other places	Bengkel Las Hadewelder	Perum green nirwana, blok C22
+-6.88757	108.55145	22	School	SMPN 1 Cigandamekar	Kuningan
+-6.88760	108.50443	37	Government office	Pemakaman Simenyan Sangkanurip	Kuningan
+-6.88798	108.50013	24	Restaurant	Warung Agus Kumis	Kuningan
+-6.88802	108.50007	71	Beauty and barber	Anes Salon	Jln moch.rais depan parkiran pemandian sangkanhurip
+-6.88820	108.54600	37	Other places	Ci Pancar (vattendrag i Indonesien, Jawa Barat, lat -6,89, long 108,55	Kuningan
+-6.88825	108.52063	9	Government office	Desaku karangmuncang Kec. Cigandamekar Kab.kuningan	Jl. Raya Karangmuncang-japara
+-6.88852	108.52040	19	Restaurant	Toko Rohim	desa karangmuncang
+-6.88862	108.59526	39	Other places	Pasir Batukarung	Jawa
+-6.88866	108.52205	46	School	SDN 1 Karangmuncang	Jl. Manis
+-6.89000	108.50317	45	Shop	Looks Store	Cilimus kuningan
+-6.89032	108.50494	18	Restaurant	Restorasi Grage Sangkanhurip	Jalan Raya Cipanas 3
+-6.89054	108.50034	71	Other places	Qaireen 1012	Jl. Raya Sangkanurip Gg. Pasigaran No.13, RT.10/RW.03
+-6.89054	108.51100	30	Other places	Wisata Sangkanhurip Alami Kuningan	Jalan Pemandian Air Panas Sangkanhurip 210
+-6.89090	108.50300	36	Other places	Ci Kenden	Kuningan
+-6.89148	108.51082	6	Hotel	Hotel Kencana Kuningan	Jalan Raya Cipanas 208
+-6.89152	108.51015	7	School	MTs Negeri Sangkanurip	JL. Raya Sangkanurip, No. 02, Sangkanurip, Cigandamekar
+-6.89399	108.50411	31	Church	Musala Miftahul Ulum	Blok Batukarut
+-6.89423	108.55585	45	Mosque	Masjid Jami Raudhatul Muttaqin	Kuningan
+-6.89500	108.52722	39	Other places	Gunung Munjulkelir	Kuningan
+-6.89506	108.51754	50	Other places	Haura Medika	Jl. Karang Muncang - Japara
+-6.89558	108.51707	70	Other places	Barokah Print	RT. 12 RW. 06 Dusun 3 Pon Desa
+-6.89598	108.51884	48	Travel	Balangko waterpark	dusun pahing desa japara kecamatan japara
+-6.89617	108.51929	29	Other places	Puskesmas Japara	Jalan Payong, Cengal, Japara
+-6.89631	108.51913	9	Cafe	Wamena Coffe	Dusun 3 Pon RT/RW 011/006
+-6.89667	108.55231	28	School	Pesantren Nurul Huda	Kuningan
+-6.89675	108.51958	22	School	SMPN 1 Japara	Kuningan
+-6.89697	108.52037	7	School	SMK Negeri 1 Japara	Jl. Raya Puskesmas
+-6.89806	108.54916	40	Other places	Pasir Bentang	Kuningan

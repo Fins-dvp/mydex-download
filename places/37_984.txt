@@ -1,0 +1,637 @@
+3.70256	98.43483	18	Sport	Giant Hill Circuit	Jl. Sudama
+3.70589	98.42573	33	Other places	Khanza Laundry	Jl. Nusa Indah
+3.71414	98.40092	3	School	Sma Swasta Al-Ihsan Wampu	Jl. Abadi
+3.71422	98.40053	32	Other places	SMK Sri Wampu	Jl. Pertumbukan
+3.71439	98.42432	41	Cafe	Foya coffee	Jl. Proklamasi
+3.71442	98.42545	20	Government office	Kantor Desa Banyumas	Jl. Ibadah
+3.71497	98.40156	44	Other places	Sungai Remis	Stabat
+3.71640	98.42509	22	School	Man Stabat 1	Jalan Proklamasi 54
+3.71640	98.42509	27	Other places	MAN 3 Langkat Official	Jalan Proklamasi 54
+3.72060	98.49963	6	School	SMA Swasta Pabaku	Jalan Pringgondani
+3.72327	98.40552	53	Other places	Kuta kuta nari''	Pertumbukan Kel., Wampu, Langkat, Indonesia
+3.72482	98.49535	35	Mosque	Musholla At Taqwa	Langkat
+3.72484	98.49923	46	Restaurant	Bakso Upang	Jl. Binjai - Stabat
+3.72632	98.49432	68	Other places	Bella17	Hamparan perak
+3.72635	98.49495	43	Other places	SMP Negeri 3 Stabat	Jalan Binjai - Stabat KM 35 6
+3.72637	98.46820	7	Government office	Cabdis Pendidikan Stabat	Jl. Palang Merah, Kwala Bingai, Kec. Stabat
+3.72637	98.49824	34	School	MIN 6 Langkat	Jalan Teuku Amir Hamzah 50
+3.72637	98.49824	53	Other places	Mega Finance Stabat Langkat	Jalan Teuku Amir Hamzah 12
+3.72682	98.49524	33	School	SD Negeri 050668 Lubuk Dalam	Jalan Binjai-Tanjung Pura KM 35.5
+3.72749	98.49660	23	School	SMP Swasta PAB 13 Kwala Begumit	Langkat
+3.72823	98.40891	40	Other places	Sungai Singlar	Stabat
+3.72826	98.43486	-11	Indomaret	Indomaret	Jalan K.H.Z. Arifin 21
+3.73002	98.43192	58	Other places	Kiprut Musik	Jl. Proklamasi Lingkungan X Purwosari Kelurahan Kw. Bingai
+3.73034	98.43132	9	Cafe	Warnet RPC-Net	Jl. Proklamasi Lingkungan X
+3.73048	98.43113	50	Other places	Media Printing	Jln. Proklamasi, Wismorejo Lingk. XI Jl. Pasar VII
+3.73112	98.43369	71	Other places	Selfina	Jl. Proklamasi No.7 A
+3.73130	98.43364	72	Other places	Barcode Digital	Jalan Proklamasi 9
+3.73182	98.43407	1	Restaurant	Taman Tropis	Jl. Jend. Sudirman - Perdamaian Stabat
+3.73182	98.43407	12	Shop	Emperan KQ5 Stabat	Jalan Stabat 6
+3.73182	98.43407	14	Restaurant	Dimsum Shusi Stabat	Perum Taman Citra Gemilang, Jln. D. I. Panjaitan, Blok A No
+3.73182	98.43407	2	Restaurant	Sobat Bagoes Stabat	Jl.jenderal Sudirman kec STABAT kab Langkat
+3.73182	98.43407	26	Cafe	Aroma Gayo	Stabat, Langkat, Indonesia
+3.73182	98.43407	26	Shop	Rizqina Tour	Jalan Ahmad Yani Depan Mesjid Nurul Hasanah Stabat
+3.73182	98.43407	28	Health	RSU. Putri Bidadari	Jalan KH Zainul Arifin 9
+3.73182	98.43407	49	Other places	sabun_mandi_mutiaraqu	jl. sudirman ling III mesra perdamaian stabat langkat SUMUT
+3.73182	98.43407	50	Other places	SMK Pertambangan Purnama Langkat	JL. Karya Bakti DSN II Timur Desa Suka Makmur Kecamatan Binj
+3.73182	98.43407	51	Other places	Edulang Academy - Edu Techno Langkat	Langkat
+3.73182	98.43407	53	Other places	Distributor Sop100 Subarashi AFC Langkat Stabat	Langkat
+3.73182	98.43407	6	Government office	Alun-Alun Stabat	Jln. Proklamasi
+3.73182	98.43407	7	Cafe	Tazokraf Cafe Creative	Jl. Pasar I Stabat Lama Kec. Wampu Kab. Langkat
+3.73184	98.49287	3	Cafe	Kios Kopi	Jl. Binjai - Stabat Simpang Bengkel No.99
+3.73192	98.49248	21	Car and motorbike	Fawwaz Mobil	Jalan KH Zainul Arifin 101
+3.73246	98.43330	64	Other places	The Ocean Studio	Jl. Proklamasi
+3.73271	98.43341	39	Other places	Mega Cemerlang Cleaning Langkat- Jasa Cuci Kasur terdekat	Jl. Jend. Sudirman, Perdamaian, Kec., Kabupaten Langkat
+3.73300	98.43389	23	Cafe	Seven Days Cafe Stabat	Langkat
+3.73300	98.43389	25	Restaurant	Toko ramayani	TOKO RAMAYANI\nJl. Batu 8, Dusun 3, Kebun Balok, Wampu, Kabu
+3.73300	98.43389	26	School	Smk Al Maksum Stabat	Stabat
+3.73300	98.43389	26	Sport	gianthillcircuit	Langkat
+3.73300	98.43389	28	School	SDIT HAMAS Stabat	Langkat
+3.73300	98.43389	53	Other places	Smas Persiapan Stabat	Langkat
+3.73300	98.43389	62	Travel	Hanzhal Tour Haramain Sumatera	Jln UDKP Linkungan 3 Payamabar
+3.73321	98.45097	63	Other places	Radio Anggraini Kalamaira	Jalan damai 4
+3.73326	98.45036	53	Other places	Smk Swasta Napsiah	Jalan Letnan Jenderal Suprapto 10
+3.73341	98.45169	36	Other places	WOM Finance Cabang Stabat	Jalan Sudirman Link III Karya
+3.73374	98.45203	66	Other places	Ladia Galaska Utama	JL. Sudirman, No. 12, Stabat, 20815
+3.73414	98.49590	42	Travel	Simpang Bengkel Stabat	Langkat
+3.73426	98.49020	6	Government office	Dishub Langkat	Jalan Binjai-Tanjung Pura
+3.73452	98.45119	45	Restaurant	Diki Bakeri	Jalan Paya Mabar Rel Stabat Langkat Stabat, Langkat
+3.73481	98.43534	24	School	SD Negeri 050661	Jl. Proklamasi No.48
+3.73484	98.43590	18	Restaurant	RM Mandailing	Jl. Proklamasi
+3.73485	98.45146	47	Restaurant	Sri Kandi	Jalan Pangkalan Brandan
+3.73495	98.43597	64	Other places	XBE Laundry	Jl. Proklamasi Jl. Ps. 6 No.Simpang
+3.73511	98.45104	47	Shop	Jumbo Toko	Jalan Perniagaan 32/110
+3.73521	98.43376	26	Sport	Lapangan Fusal Komplek Pemda	Komplem Pemda
+3.73533	98.44481	3	Government office	Satlantas Stabat	Jalan Proklamasi Stabat
+3.73533	98.44485	22	Government office	Satpas Polres Langkat	Langkat
+3.73589	98.43150	21	Cafe	Kamasa Coffee and Caffe	Komplek Perumahan Pemda,stabat
+3.73641	98.44496	20	Hotel	Asrama Polres Langkat	Langkat
+3.73664	98.44502	61	Other places	Al-Hidayah	Jl. Proklamasi No.41
+3.73666	98.44502	57	Other places	Badan Narkotika Nasional	Jl. Proklamasi No.34
+3.73686	98.43371	23	Bank	Ruang Rapat PT. Bank SUMUT Cabang Stabat	Jalan KH Zainul Arifin 52D
+3.73687	98.43803	6	Cafe	Blackbeans Koffie Simpang Bupati Stabat	Jl. Proklamasi
+3.73702	98.44479	36	Other places	Sumatera Toko	Jalan Pajak Baru 12-14
+3.73716	98.44433	25	Sport	Toko Murah Sepeda Stabat	Jalan Hang Tuah 12
+3.73760	98.43884	37	Other places	Kantor Notaris Yuni Surbakti	JL T Amir Hamzah, No. 174, Kuala Gumit, Langkat
+3.73778	98.48972	20	Restaurant	Bebek Presto & Ayam Penyet	Jalan Sudirman 8
+3.73807	98.44891	37	Cafe	Cafe Mas No	JL Binjai - Bukit Lawang, Bukit Lawang, Bahorok, Langkat
+3.73813	98.44220	3	Government office	SAMSAT Stabat	Langkat
+3.73843	98.44186	33	Mosque	Masjid Darussalam	JL. Pangeran Diponegoro No.1
+3.73843	98.44611	47	Other places	Dinas Perikanan Dan Kelautan Pemkab Langkat	Jalan Kartini 11
+3.73844	98.44568	56	Other places	Dinas Koperasi Usaha Kecil Menengah Dan Penanaman Modal Daerah	Jalan Kartini 7
+3.73879	98.44736	48	Other places	Gedung Pramuka Kabupaten Langkat	Langkat
+3.73883	98.44553	24	Government office	Disperindag Kab. Langkat	Jalan Kartini 5
+3.73884	98.44656	27	Other places	Cabang Dinas Pendidikan Wilayah II Binjai Langkat	Kwala Bingai 1
+3.73919	98.44688	23	Restaurant	Ayam Penyet Cindelaras	Langkat
+3.73924	98.46006	10	Shop	Imam Ponsel	Toko Imam Ponsel Dusun Tani (Depan Masjid Raya Al-Huda) Desa
+3.73936	98.44154	31	Other places	Polres Langkat	Langkat
+3.73970	98.43712	72	Other places	Wiranda Building	Jalan Garuda Komplek Pemda
+3.73973	98.48528	57	Other places	Kolam Renang Dendang Tirta	Jl Tengku Amir Hamzah
+3.73979	98.44118	35	Other places	RF Laundry	Jalan Proklamasi 6
+3.73980	98.48511	38	Car and motorbike	Rimbun Jaya Mobil	Langkat
+3.73990	98.44085	18	School	SDLB Negeri 057704 Stabat	Langkat
+3.73991	98.43873	30	Government office	Kantor Kelurahan Sidomulyo	Jl. Tendean
+3.73997	98.44547	53	Other places	Yayasan Haji Maksum Abidin Sholeh	JL. Sei Batang No.4
+3.74012	98.44416	30	Government office	Dinas PU Langkat	Jl. Tengku Amir Hamzah No.3
+3.74014	98.44607	30	Other places	Dinas Perumahan dan Kawasan Permukiman	Jl. Diponegoro
+3.74016	98.44785	17	Government office	BKD Langkat	Jl. Perintis Kemerdekaan No.5
+3.74021	98.44693	16	Government office	Kantor Departemen Agama	Langkat
+3.74024	98.44246	9	Government office	Kejaksaan Negeri - Langkat	Langkat
+3.74025	98.44245	17	Government office	Kejari Stabat	Jalan Proklamasi 49
+3.74028	98.44718	7	Government office	Penmad Langkat	Jalan Diponegoro No. 1 Stabat
+3.74033	98.44891	44	Other places	PPP Langkat	Jl. T.Putra Aziz
+3.74036	98.44369	8	Government office	Kantor Capil Stabat	Langkat
+3.74042	98.44807	2	Government office	Dinas Sosial Kabupaten Langkat	Jalan Imam Bonjol 65
+3.74045	98.44695	5	Government office	Kemenag Langkat	Jalan Diponegoro 1
+3.74047	98.44920	3	School	Akper Pemkab Langkat	Putra Langkat, Jalan KH Zainul Arifin 5
+3.74065	98.44979	24	School	Akademi Kebidanan Pemda Langkat	JL. Putra Aziz No.2
+3.74071	98.43924	35	Car and motorbike	Bengkel Permata Stabat	jalan sutoyo
+3.74081	98.44720	30	Other places	MUI Kabupaten Langkat	Komplek Kemenag Langkat, Jl. Diponegoro No.1
+3.74101	98.44235	16	Government office	BNN Kabupaten Langkat	Jalan Proklamasi 52
+3.74102	98.44234	51	Other places	PT. Nuritex Berkah Nusantara	Jl. Proklamasi, Link XI Wismoreja Kwala Bingei, Kec. Stabat
+3.74102	98.44794	40	Other places	Kantor KPH Upt Wil 1 Stabat	Langkat
+3.74108	98.44867	17	Government office	Kantor Inspektorat Kab.Langkat	Langkat
+3.74116	98.44318	30	Other places	Pengadilan Negeri Stabat	Jl. Proklamasi No.49
+3.74118	98.45180	52	Other places	Pemerintah Kabupaten Langkat	Langkat
+3.74120	98.44937	29	Church	Gereja GBKP Rg. Tanah Merah	Tanah Merah
+3.74125	98.41782	50	Other places	LSM PAKAR Langkat	Jl. Ampi, Desa Pantai Gemi, Kecamatan Stabat
+3.74128	98.44998	14	Government office	BPS Kabupaten Langkat	Langkat
+3.74132	98.45112	65	Other places	SD Negeri 050660 Kwala Bingai	Langkat
+3.74135	98.44588	13	Government office	Kantor DPRD Kabupaten Langkat	Jl. Pusara No.1
+3.74143	98.48190	30	Car and motorbike	Sulthan Workshop	Sulthan Workshop
+3.74146	98.44904	41	Government office	Kantor Kesbang Dan Politik	Langkat
+3.74147	98.44877	34	Other places	Dinas Pariwisata Kabupaten Langkat	Jln. Imam Bonjol Stabat
+3.74152	98.44861	6	Cafe	Sepukul Coffee Shop	Jl. Imam Bonjol No.64
+3.74165	98.44956	6	Government office	Dinkes Kab. Langkat	Jl. Imam Bonjol No. 53
+3.74166	98.44986	17	School	Perpustakaan Umum Langkat	Jl. Chairil Anwar
+3.74177	98.44945	14	Government office	Dinas Kesehatan Langkat	Jalan Imam Bonjol 58
+3.74197	98.44213	8	Shop	Kedai Kak Sri	Jl. Sutoyo
+3.74206	98.44337	4	Government office	Pengadilan Agama Stabat	Jl. Proklamasi No.46
+3.74209	98.43670	34	Other places	TOKO NUR-A'LIM ADVERTISING	PCVP+2M8, Sidomulyo, Kecamatan Stabat
+3.74226	98.44746	15	Government office	Langkat Command Centre	Jln. Proklamasi
+3.74232	98.44360	30	Other places	PT PLN ULP Stabat	Jl. Proklamasi
+3.74240	98.44757	6	Government office	Ruang Sekda Kab. Langkat	Jalan T. Amir Hamzah 1
+3.74270	98.44749	8	Government office	Kantor Bupati Langkat	Jl. Tengku Amir Hamzah No.1
+3.74271	98.48229	48	Other places	Kolam Renang Dendang Tirta	Jl. Jend. Sudirman 5 No.13, RW.5
+3.74279	98.48188	7	Restaurant	boksa bakso beranak	Jalan Binjai
+3.74280	98.45008	3	Government office	PMI Kabupaten Langkat (Unit Donor Darah)	Jl. Imam Bonjol No.4
+3.74288	98.44935	23	Government office	Badan Pengelola Keuangan dan Aset Daerah	Jl. Khaiaril Anwar No.1
+3.74290	98.44452	16	Park	Taman Digital Stabat	Jalan Proklamasi
+3.74294	98.44440	49	Other places	Telkom Stabat	Langkat
+3.74308	98.45193	1	School	SMK 1 Stabat	JL KH WAHID HASYIM SMKN 1 STABAT
+3.74308	98.45193	52	Other places	OSIS SMKN 1 Stabat	Jalan KH Wahid Hasyim 3
+3.74314	98.45016	41	Other places	Bpjs Ketenagakerjaan Stabat	Jl.KHZ.Arifin Stabat
+3.74315	98.44385	2	Cafe	CAFE ABADI	Jalan M. T. Haryono Lingut, Kwala Bingai, Kecamatan Stabat
+3.74318	98.44471	77	ATM	ATM BRI Plasa Telkom Stabat	Jl. Proklamasi
+3.74318	98.45067	4	Government office	Bapenda Langkat	Jl. Imam Bonjol No.1
+3.74319	98.44922	14	Government office	Dinas Pertanian Dan Ketahanan Pangan Kabupaten Langkat	Jl. Imam Bonjol
+3.74320	98.44824	2	Government office	Bappeda Kabupaten Langkat	Jl. Tengku Amir Hamzah
+3.74326	98.44611	8	Government office	Alun-Alun Stabat	Jln. Proklamasi
+3.74328	98.45132	30	Church	Mesjid SMK N 1 Stabat	Jl. KH. Wahid Hasyim
+3.74329	98.45039	3	Government office	Badan Pendapatan Kab. Langkat	Jalan Khairil Anwar stabat
+3.74334	98.44444	18	Government office	Koperasi Desa Kelurahan Merah Putih Kelurahan Kwala Bingai	Jl. M. T. Haryono Lingut
+3.74347	98.45055	8	Government office	Kantor Bpn Kabupaten Langkat	Langkat
+3.74353	98.43811	2	Mosque	Masjid Al-Hidayah Kelurahan Sidomulyo	Sidomulyo, Kecamatan Stabat
+3.74419	98.44995	35	Government office	Dinas Perindustrian dan Perdagangan Kabupatrn Langkat	Jl. Kartini No.5
+3.74426	98.46500	50	Other places	Shopiewlik Snack	STABAT, PERUMAHAN LANGKAT BERSERI BLOK D 09
+3.74439	98.43633	14	School	Raudhatul Athfal Al Hidayah	Jalan Karya Bakti
+3.74448	98.46536	53	Other places	Rumah Sehat Bayu Six	Jl. Klp. Sawit
+3.74460	98.44847	30	Other places	Perpustakaan Langkat	Jalan Khairil Anwar 2
+3.74471	98.46917	36	Other places	Mikronlabs	Lingk. IV Jl. Sempurna
+3.74473	98.44781	32	Other places	Pendopo Jentera Malay	Jl. Chairil Anwar
+3.74490	98.44269	27	Health	STIKes PUTRA ABADI Langkat	Jalan Sudirman 12
+3.74493	98.45013	15	Government office	Dinas Pmd Kab. Langkat	Langkat
+3.74495	98.44572	2	Restaurant	Dapoer Alun-Alun	Langkat
+3.74495	98.44982	6	Government office	Dinas Pendidikan Dan Pengajaran Kabupaten Langkat	Jalan Kartini 7
+3.74529	98.46523	16	Hotel	Prumnas Kelapa sawit STABAT	Langkat
+3.74551	98.48034	38	Shop	Setia Budi	Jalan Jenderal Sudirman 100
+3.74554	98.45099	24	School	Kantor MAS Ulumul Quran	Langkat
+3.74563	98.47962	59	Other places	Rumah Pan Partai Amanat Nasional Kabupaten Langkat	Langkat
+3.74577	98.44827	45	Other places	Gedung MABMI	Jl. Proklamasi No.45, Banyumas
+3.74583	98.46404	10	Restaurant	Dapoer Kak Nanda	Jl. Klp. Sawit No.54 Blk A
+3.74585	98.44997	71	Other places	PERUMDA Air Minum Tirta Wampu Kabupaten Langkat	Jl. K. H. Wahid Hasyim No.1
+3.74588	98.44913	40	Other places	Gedung Pkk Kab.langkat	Langkat
+3.74594	98.41730	71	Other places	Kakugo Dunia Sparepart	Binjai
+3.74605	98.44714	28	Government office	Rumdis Wkl Bupati	Langkat
+3.74637	98.44872	27	Other places	Dinas Perhubungan Kabupaten Langkat	Jl. Proklamasi No.17
+3.74640	98.45031	33	Mosque	Masjid Al	Jalan Tengku Amir Hamzah RW.4
+3.74642	98.44863	33	School	SD Negeri 058107	Jl. Proklamasi No.17
+3.74643	98.44760	16	Government office	Kantor Bkkbn, Stabat	Langkat
+3.74645	98.44819	57	Beauty and barber	Pangkas Atok	Jl. Proklamasi
+3.74657	98.46737	14	Church	HKBP Ress. Stabat Lutheran Church	Jl. Sempurna
+3.74692	98.44476	32	Other places	SIT Iqro Stabat	Sidomulyo Stabat
+3.74700	98.42100	11	Beach	Pantai Gemi, Stabat, Langkat	
+3.74716	98.44873	8	Shop	Istana Kado Pelangi	Jl. Proklamasi No.21
+3.74718	98.45840	43	Beauty and barber	Jl Kartini Asrama	jl.kartini
+3.74723	98.46735	6	Church	Gereja Katolik Santa Elisabet Stasi Stabat	Jl. Sempurna
+3.74728	98.44995	7	School	SMA Negeri 1 Stabat	Jl. Proklamasi No. 3 Abadijaya
+3.74729	98.42473	52	Other places	Ladang Andak	Pante Gemi
+3.74744	98.44937	68	Other places	Nasa Grafika Printing	Langkat
+3.74745	98.47756	39	Cafe	CS Cafe	Jl. Jend. Sudirman
+3.74747	98.44938	8	Cafe	Zhako	Jl. Proklamasi
+3.74774	98.45161	34	Cafe	UK Coffe	Jl. Ade Irma Suryani No.23
+3.74781	98.44229	30	Other places	Permata Asri	Jl. Karya Bakti
+3.74782	98.46736	10	Church	Gkps Stabat	Jl. Sempurna
+3.74784	98.44032	11	Shop	Emperan KQ_5	Jalan Stabat 6
+3.74790	98.44019	39	Other places	Kompleks Wiranda Asri	Jalan Sidomulyo
+3.74795	98.44969	4	Cafe	Unclesix Coffee and Eatery	Jl. Proklamasi No.10
+3.74798	98.45021	28	Restaurant	Ayam Penyet Cindelaras	Jl. Proklamasi No.9
+3.74801	98.44995	45	Shop	Madani Collection	Jl. Proklamasi No.10
+3.74807	98.47287	29	School	SD Negeri 050662 Perdamaian	Jl. Murni Perdamaian
+3.74814	98.47677	58	Other places	Buana Estate Perkebunan Cinta Raja PT	Jalan Stabat Km 10
+3.74815	98.45029	16	Restaurant	Cindelaras Hinai	Jl. Negara, Hinai
+3.74819	98.45106	53	Other places	Mega Finance Stabat Langkat	Jalan Teuku Amir Hamzah 12
+3.74824	98.45056	40	Other places	Kantor Notaris Dewi Kartini Batubara	Jl. Proklamasi
+3.74824	98.45056	42	Other places	Kantor Notaris & Ppat Dewi Kartini Batubara, Sh	Langkat
+3.74825	98.44637	14	School	STIKES Putra Abadi	Jl. Letjen R. Soeprapto No.10
+3.74828	98.44640	56	Other places	SMKN 1 Stabat	Jl. Letjen R. Soeprapto No.10
+3.74844	98.44874	15	Restaurant	Bakso Putra Bengawan Stabat Langkat	Jalan Proklamasi
+3.74850	98.45039	17	Cafe	Lirasa Cafe	Madrasah Aliyah Negeri 1 Stabat Man 1 Stabat, Jalan Proklama
+3.74850	98.45579	7	School	Smks Yapim Taruna Stabat	JL. JEND. SUDIRMAN
+3.74851	98.45078	40	Restaurant	Sirip Biru	Jl. Proklamasi
+3.74856	98.45047	17	Government office	Jalan Proklamasi Stabat	Jalan Proklamasi Stabat
+3.74857	98.44633	7	School	Universitas Putra Abadi Langkat	Jalan Letjen R Soepratpo 10
+3.74858	98.45061	35	Other places	My Printing	Jl. Proklamasi No.7
+3.74859	98.44845	21	School	Yayasan Perguruan Harapan Stabat	Jalan S. Parman
+3.74859	98.44845	32	Other places	MAN 3 Langkat Official	Jalan Proklamasi 54
+3.74860	98.42628	38	Other places	Sungai Singlar	Stabat
+3.74863	98.45061	3	Restaurant	Ayam Geprek Stabat	Unnamed Road
+3.74863	98.45851	10	Place of worship	Vihara Avalokitesvara	Langkat
+3.74867	98.45094	28	Cafe	Stabat Food And Coffee	Langkat
+3.74875	98.47675	38	Other places	Perkasa FM Langkat	Jalan Jendral Sudirman KM 38.9 Simpang Bukit Mas, Kelurahan
+3.74883	98.46526	52	Other places	Jamur Tiram Stabat	Jl. Sempurna No.42
+3.74894	98.47597	15	Cafe	Yaafi Cake and Coffee	Langkat
+3.74899	98.45095	46	Shop	Madani konveksi & Percetakan	Jl. Proklamasi No.10
+3.74907	98.46542	39	Other places	Wisma Serasi Hall Stabat	Langkat
+3.74914	98.44225	41	Government office	Pemakaman Muslim	Jl. Mesjid Kelurahan
+3.74930	98.45134	39	Other places	Madani Grafika Stabat	Jalan Proklamasi
+3.74937	98.45139	17	Restaurant	Mie Aceh Om King	jalan proklamasi
+3.74948	98.47269	67	Other places	Stockis Koku Oil Budi	Jl. Murni Perdamaian
+3.74953	98.45156	5	Shop	Kennia Baby Shop	Jl. Proklamasi No.18
+3.74960	98.45349	34	Cafe	Enjoy coffee	Langkat
+3.74961	98.44650	34	Travel	Mager Delivery	Jl. Letjend, Jl. S. Parman Jl. Kurnia II
+3.74961	98.45341	7	Restaurant	Dapoer Aini	Jl. Sederhana No.4
+3.74974	98.47543	1	Shop	Jepara Prabot	Jl. Jend. Sudirman
+3.74980	98.45214	32	Shop	Toko amanah kids	Jl. Proklamasi
+3.74989	98.47532	55	Other places	The Stabat Pavilion	Jalan Jenderal Sudirman, Perdamaian
+3.74990	98.45161	33	Restaurant	RM. Stabat	Jalan KH Zainal Arifin
+3.74990	98.45213	68	Other places	Sikose Laundry	Jalan Proklamasi 1
+3.74994	98.47167	28	Other places	Lifa Aquarium	jln jendral sudirman perdamaian stabat
+3.74996	98.45837	17	Church	GKI Sumut Kwala Bingei	Jl. Kartini
+3.75000	98.45237	32	Shop	Vieon	Jl. Proklamasi
+3.75000	98.46670	1	School	Mentari School	Jalan Binjai-Tanjung Pura 4
+3.75000	98.46670	12	Government office	Desa Pertumbukan, Wampu	Jln Abadi
+3.75000	98.46670	18	School	PT Nishida Group Indonesia	Jalan Proklamasi Kelurahan Kwala Bingai
+3.75000	98.46670	18	Shop	AR Ponsel	Jalan Perjuangan 4
+3.75000	98.46670	2	School	Institut Jam'iyah Mahmudiyah Langkat	Jl. Syekh M. Yusuf no.24 Tanjung Pura
+3.75000	98.46670	2	School	Perguruan Tamansiswa Sawit Seberang	Jalan Taman Siswa 37
+3.75000	98.46670	20	Shop	PIZAR MiniMarket 'Service HP & Loket Online	Pizar Ponsel Minimarket
+3.75000	98.46670	25	Hotel	Dreamland Tangkahan	Desa Namo Sialang Tangkahan
+3.75000	98.46670	26	Other places	Humas SMK N 1 Stabat	JL. KH WAHID HASYIM STABAT
+3.75000	98.46670	31	Other places	Langkat Heritage Institute	Tg. Pura
+3.75000	98.46670	39	Other places	Yayasan Pendidikan Nurul Iman Telaga Jernih	Langkat
+3.75000	98.46670	47	Other places	Runswell Garage	Jln. Padang Tualang (Depan Rumah Belanda)
+3.75000	98.46670	49	Other places	Kota stabat	jalan kota stabat
+3.75000	98.46670	5	School	SDIT Almaksum Stabat	Jl. Sei Batang Serangan No 4 Kelurahan Kwala Bingai
+3.75000	98.46670	53	Other places	CV Mandiri Pratama	Jl. Purnosari Lingkungan X Kel. Kwala Bingai (Depan Perumaha
+3.75000	98.46670	53	Other places	Hmi Komisariat Fak Tarbiyah Stai-Jm Tanjung Pura	Jalan Proklamasi 49
+3.75000	98.46670	54	Other places	TPI Basilam	PEKANBARU
+3.75000	98.46670	58	Other places	Hantaran Stabat, Binjai dan Medan	3.7715124, 98.4661803
+3.75001	98.45240	5	Shop	Woelan Wedding Galery	Pos, Jl. Proklamasi Kelurahan No.9
+3.75004	98.43742	5	Cafe	Angkringan Kopikiri	Perum Taman Citra Gemilang, Jl. D.I. Pandjaitan No.6 Blok A
+3.75008	98.47506	12	Health	Dr. Muhammad Balada Amin	Jl. Jend. Sudirman No.58
+3.75008	98.47506	32	Other places	Praktek Dokter Amin	Jalan Jenderal Sudirman 57
+3.75010	98.45889	4	Cafe	2RD Car Wash & Cafe	Jalan Binjai-Tanjung Pura 10A
+3.75018	98.43725	14	Shop	Emperan KQ5 Stabat	Jalan Stabat 6
+3.75018	98.47347	38	Other places	Klinik Pratama Putri Ayu Stabat	Jl. Jend. Sudirman No.34
+3.75019	98.45257	7	Shop	Balqis Hijab	Jl. Proklamasi No.7
+3.75019	98.46152	32	Other places	Yuan Jaya Reben	Abah Fried Chicken Stabat, Kwala Bingai 31
+3.75021	98.46671	12	Restaurant	Rumah Makan Berdikari	Jl. Lintas Sumatera Link II Setia No.28
+3.75021	98.47299	-7	Indomaret	Indomaret	Jalan Sudirman 7
+3.75021	98.47355	33	Restaurant	Mie Sop Kampung	Jalan Jenderal Sudirman
+3.75027	98.47260	7	Pharmacy	Apotek Perdamaian	Gg. Sudi Jl. Jend. Sudirman
+3.75028	98.47229	42	Other places	Kantor Notaris & PPAT Fitri Yanti Tambun	Jl. Jend. Sudirman No.mor 25
+3.75029	98.46609	68	Travel	Biring Tour Traveling	Jalan Jenderal Sudirman 2
+3.75029	98.47060	11	Restaurant	RM. Istana	Jl. Jend. Sudirman
+3.75035	98.46496	68	Other places	Pintubaitullah.id	Jalan Jenderal Sudirman 23
+3.75035	98.47047	54	Other places	AyaDaihatsu Sumut	Jalan Jenderal Sudirman 175
+3.75041	98.46838	60	Other places	Andre Foto Copy	Jl. Jend. Sudirman No.140
+3.75042	98.46783	72	Other places	Barcode aman4h	jl jendral sudirman
+3.75043	98.45245	3	Restaurant	Andaliman	Jalan Proklamasi 2
+3.75043	98.46358	11	Cafe	Lajor Kopi	Perdamaian Kec. Stabat
+3.75043	98.46861	27	Other places	Klinik Pratama Doa Ibu	Jl. Jend. Sudirman No.56
+3.75045	98.46721	5	Restaurant	Bakso Solo 21 Mas Iyar	Jl. Jend. Sudirman No.9
+3.75046	98.46346	15	Restaurant	Bakso Granat Fn	Langkat
+3.75046	98.46770	49	Other places	Yayasan Sinar Ittihadiyah Langkat	Jl. Binjai - Stabat
+3.75046	98.46780	33	School	SDIT Plus Az-Zahra Dendang	Jendral Sudirman km 38 Kelurahan Dendang
+3.75046	98.47289	6	Restaurant	Bakso Emperan	Jl. Jend. Sudirman No.15
+3.75047	98.45894	30	Car and motorbike	2RD Car Wash	Jl. Jend. Sudirman No.7
+3.75047	98.46142	42	Cafe	MOIZ Coffee & Roastery	Jl. Jend. Sudirman No.54
+3.75047	98.47295	50	Other places	Ms stabat	Jln Karya desa Perdamaian kec Stabat kab langkat
+3.75047	98.47347	26	Other places	Yapim Taruna Stabat	Jl. Jend. Sudirman
+3.75049	98.46114	28	Restaurant	ayam penyet wulan dari	Jl. Jend. Sudirman
+3.75049	98.46144	2	Restaurant	Rumah Makan Anggrek	Jl. J. Sudirman Lintas Medan Jl. Banda Aceh No.54 Perdamaian
+3.75050	98.46473	46	Other places	Ega Kumala	Jl. Jend. Sudirman No.27
+3.75051	98.47166	14	Shop	Panglong Sinar Harapan	Jalan Jenderal Sudirman 30
+3.75052	98.46129	34	Other places	Grapari Telkomsel Stabat	Jl. Stabat Binjai
+3.75052	98.46397	69	Other places	Rumah Sakit Sri Muktiningsih	AH25 No.54
+3.75053	98.46125	34	Restaurant	Vicke Cheese Cake	Jl. Jend. Sudirman Jl. Karya No.14, RT.G RW/RW.LK.1
+3.75053	98.46378	32	Other places	Kazan Parfum Stabat	Jl. Jend. Sudirman
+3.75053	98.46874	35	Cafe	Coffee Break Stabat	Jalan surdirman perdamaian
+3.75054	98.46060	6	Bank	Bank BRI UNIT Stabat	Jl. Jend. Sudirman Linkungan I Karya No.14B
+3.75055	98.45921	9	Travel	Loket Sempati Star Stabat	Jl. Binjai - Stabat No.49B
+3.75055	98.45966	21	Restaurant	Sultan Food and Coffeeshop	Jl. Jend. Sudirman No.8
+3.75055	98.46100	39	Other places	Dr. Nur Aflah, Sp.OG	Langkat
+3.75056	98.47002	18	Restaurant	Rujak USMAN	Jalan Jenderal Sudirman 100
+3.75056	98.47025	52	Other places	Kantor Notaris Nilawati	Jl. Jend. Sudirman No.6f
+3.75056	98.47231	13	Mosque	Mesjid Nurul Huda	Jl. Lintas Sumatera
+3.75057	98.47069	33	Health	Praktek Bidan Mandiri S. Mulianta Sitepu	Jl. Jend. Sudirman No.KM 33, RW.5
+3.75058	98.45501	7	Restaurant	Selma Rumah Susu	Jl. Jend. Sudirman No.12 H
+3.75059	98.45387	39	Car and motorbike	Stabat Viar	Jalan Binjai-Tanjung Pura 10
+3.75059	98.45689	39	Other places	Ganesha Operation Stabat	Jalan Jendral Sudirman No. 29 B
+3.75060	98.45441	39	Restaurant	Ayam Penyet Mas Alan 77 Rezky Lamongan Nasi Uduk	Langkat
+3.75060	98.45547	10	Restaurant	Crazy crab bunda	Jl. Jend. Sudirman No.21bc
+3.75060	98.46795	6	Cafe	Burger Khibo	Jl. Jend. Sudirman No.104
+3.75061	98.46236	21	Cafe	kosta3647	Jalan Jenderal Sudirman 40
+3.75062	98.45342	35	Car and motorbike	Trekker Motor Audio	Jl. Jend. Sudirman No.1
+3.75063	98.45434	16	School	Ganesha Operation Stabat	Jl. Jend. Sudirman No.29BC
+3.75064	98.45381	17	Restaurant	Lesehan Lembur Kemuning Stabat	Langkat
+3.75065	98.45408	55	Travel	Elsasya Utama	Jl. Jend. Sudirman
+3.75066	98.45373	6	Cafe	Warkop Soedirman	Jl. Binjai - Stabat No.8
+3.75067	98.45350	39	Restaurant	Rumah Soto dan Sop Trekker	Jl. Jend. Sudirman No.1
+3.75068	98.46548	43	Sport	JNE Stabat	Jln.K.H Zainul Arifin No.12 Stabat
+3.75068	98.46776	26	Car and motorbike	Daya Daihatsu Langkat Official	Jl. Jend. Sudirman No.174
+3.75069	98.46550	7	Cafe	Mie Aceh Putra	Langkat
+3.75069	98.46774	22	School	PonPes Daarul Uluum Fathul Jamiil	Dusun Ampera, Desa Pantai Cermin, Kec. tanjung pura
+3.75071	98.46571	28	Government office	Gipateda - SP Langkat Stabat	pasar baru. desa tanjung ibus. kecamatan secanggang. kabupat
+3.75071	98.46798	17	Restaurant	Warkop De Dimsum Perdamaian Stabat	Langkat
+3.75072	98.46265	28	Car and motorbike	Hankook Masters Madani Auto Service	Jl. Jend. Sudirman
+3.75075	98.46036	8	Cafe	Kafe Kolding Stabat	Jalan Jenderal Sudirman 1
+3.75075	98.46201	56	Beauty and barber	Ayang Salon Syantik	Langkat
+3.75077	98.45297	41	Restaurant	Jln.lintas stabat	Langkat
+3.75077	98.46082	59	Car and motorbike	73MS Carwash	Jalan Jenderal Sudirman 21
+3.75077	98.46603	-17	Gas station	SPBU Perdamaian Stabat	Gg. Sudi Jl. Medan - Banda Aceh No.5
+3.75078	98.46011	8	Restaurant	Bakso Pakde Solo	Jl.SUDIRMAN
+3.75079	98.45358	50	Other places	Ms stabat	Jln Karya desa Perdamaian kec Stabat kab langkat
+3.75079	98.46384	4	Restaurant	ayam presto cabe hijo	Langkat
+3.75080	98.46738	32	Other places	MandiriCom	Jalan Jenderal Sudirman 98
+3.75083	98.45450	3	Sport	Rahman Sport	Jl. Jend. Sudirman
+3.75083	98.46232	55	Car and motorbike	Multi Ban	Jl. Jend. Sudirman No.74
+3.75083	98.46739	9	Car and motorbike	Hadid jaya mobil	Jalan sudirman Perdamaian Kec. Stabat Stabat
+3.75085	98.45126	36	Cafe	Kruni 19 Kuphi	Jalan
+3.75089	98.45308	59	Other places	Bundaran Stabat	Langkat
+3.75091	98.45348	1	Restaurant	Aisyah Swalayan	Jl. Jend. Sudirman No.9
+3.75091	98.45425	39	Other places	WOM Finance Cabang Stabat	Jalan Sudirman Link III Karya
+3.75095	98.46356	17	Restaurant	Cabe Ijo stabat	Langkat
+3.75095	98.46397	11	Cafe	Sobat BAGOES Stabat	Jalan Jenderal Sudirman 40
+3.75097	98.45400	42	Travel	Sumber Jaya Motor I Stabat PT	Jalan Jenderal Sudirman 7
+3.75098	98.44696	37	Other places	Sungai Sikundur	Langkat
+3.75098	98.45492	2	Restaurant	Sop Ponorogo	Jalan Binjai-Tanjung Pura 12h
+3.75098	98.46074	29	Restaurant	Resto Kedaton	jln. jend. soedirman
+3.75098	98.47257	40	Other places	Klinik Pratama Putri Ayu	Jl. Lintas Sumatera No.32
+3.75099	98.45291	15	Mosque	Masjid Sah Stabat	Langkat
+3.75099	98.45386	41	Travel	Sumber Jaya Motor I Stabat PT	Jalan Jenderal Sudirman 7
+3.75102	98.45821	61	Other places	PT Perkebunan Nusantara	Langkat
+3.75102	98.46186	42	Other places	Wisma Serasi Hall Stabat	Langkat
+3.75105	98.46725	35	Other places	SMA/SMK Swasta YAPIM Taruna Stabat	Jl. Jendral Sudirman Kel. Perdamaian Kec. Stabar Kab. Langka
+3.75110	98.46016	32	Other places	PT. Sumber Jaya Motor	Jalan Jenderal Sudirman 7
+3.75112	98.47244	30	Other places	MIN 15 Langkat	Jl. Jend. Sudirman
+3.75116	98.46522	14	Restaurant	Taman Tropis	Jalan Jenderal Sudirman - Perdamaian Stabat
+3.75121	98.45273	16	Shop	Simpang Maut Stabat	Langkat
+3.75121	98.46617	26	Pharmacy	Toko obat eva farma	Jalan Binjai-Tanjung Pura
+3.75124	98.46407	24	Church	GPdI Kemenangan Stabat	Jalan Jendral Sudirman Gg.Titi Putih No.1 Dusun, Jl. Bambuan
+3.75125	98.45052	3	Restaurant	Kamerun Soup & Sate	Kampung Kruni
+3.75125	98.45052	53	Other places	IRMNI suko beno	suko beno dusun II desa kw. begumit
+3.75125	98.45052	57	Other places	Tutorial Pertanian	jln udk paya mabar sei mati stabat
+3.75134	98.45718	38	Restaurant	Bahagia	Jalan Jenderal Sudirman 8
+3.75139	98.45309	4	Hotel	Hotel Grand Stabat	Jl. KH. Zainul Arifin No.12
+3.75141	98.45287	34	Shop	jl.kh zainal arifin	jl.kh.zainal arifin stabat
+3.75145	98.45602	26	School	Sekolah Tinggi Keguruan dan Ilmu Pendidikan Al Maksum Langkat	Jalan Sei Batang Serangan
+3.75153	98.45307	26	Shop	Mecca	Jl. KH. Zainul Arifin No.22
+3.75158	98.46523	62	Other places	Wonosari Residence	Perdamaian, Kecamatan Stabat, Kabupaten Langkat, Sumatera Ut
+3.75164	98.45604	1	School	SDIT Almaksum Stabat	Jl. Sei Batang Serangan No 4 Kelurahan Kwala Bingai
+3.75167	98.45283	39	Shop	Mode Fashion	Jl. KH. Zainul Arifin
+3.75168	98.45596	6	School	Smks Al Masum Stabat	Jalan Sei Batang Serangan 4
+3.75170	98.45296	41	Other places	Lapangan Merdeka	Proklamasi 0
+3.75176	98.46973	32	Other places	Valdo_Nursery	jln Garuda lingkungan 7 damai kelurahan perdamaian stabat
+3.75176	98.46973	65	Other places	Mamak Azka	Jalan Stabat 3
+3.75181	98.45593	25	School	PKBM Al-Maksum	Jl. Sei Batang Serangan No.4
+3.75183	98.45315	22	Car and motorbike	Stabat	Langkat
+3.75191	98.45319	53	Beauty and barber	LYZA Salon	Langkat
+3.75193	98.45281	14	Restaurant	Trans Family Bakery and Cake Shop	Jl. KH. Zainul Arifin No.9
+3.75205	98.46770	39	Other places	Kantor Hukum Said Firhad Assegaf., SH dan Rekan	Perdamaian, Kec. Stabat, Kabupaten Langkat, Sumatera Utara
+3.75205	98.46770	41	Cafe	Batang Garing Coffee	Jl. Tengku Mahmudin, Stabat Lama Barat, Wampu
+3.75205	98.46770	46	Other places	mira_salonstabat	jl utama Perdamaian
+3.75205	98.46770	46	Shop	Fashion kamu	Stabat
+3.75205	98.46770	67	Beauty and barber	Kibo Haircuts	Jl Kamboja, Stabat, Langkat
+3.75205	98.46770	70	Beauty and barber	Anna Sulam alis	Stabat
+3.75207	98.46719	65	Other places	Yuvi Art Tattoo	Jalan Stabat 2
+3.75210	98.46770	73	Other places	Al Maksum Residence by Mulia Property	Jl. Wonorejo, Dendang, Kec. Stabat, Kab. Langkat
+3.75227	98.47457	34	Church	Pemakaman Muslim Tuan Syech HM. Arsyad Thalib Lubis	jalan TUAN SYECH HM. ARSYAD THALIB LUBIS
+3.75228	98.46815	42	Other places	Perumahan Tiara Ara Condong	Jl. Raya Ara Condong Stabat, Langkat
+3.75231	98.46712	58	Other places	Buana Estate Perkebunan Cinta Raja PT	Jalan Stabat Km 10
+3.75240	98.45332	41	Shop	Joni Perabot	Jalan KH Zainal Arifin 57
+3.75240	98.46390	8	Restaurant	Rumah Makan Ajo Minang Jaya	Jl. Jend. Sudirman
+3.75245	98.45266	8	Government office	Kantor Camat Stabat	Jl. KH. Zainul Arifin No.17
+3.75259	98.45280	29	School	Smks Yapim Taruna Stabat	JL. JEND. SUDIRMAN
+3.75271	98.46684	6	Clinic	Drg Nur Suri Wulandari	Jl. S. Parman No. 101 Stabat, Kab. Langkat, SUMUT
+3.75272	98.46757	59	Other places	Fakta Unik	Jalan Stabat 38
+3.75277	98.45290	3	School	SMP Negeri 1 Stabat	Jl. Zainul Arifin No.10
+3.75280	98.45247	-15	Indomaret	Indomaret	Jl. Lintas Sumatera No.25
+3.75290	98.45319	9	Bank	PT. Bank Sumut Cabang Stabat	stabat
+3.75290	98.46735	12	Park	Komplek tasri taman Stabat asri	Langkat
+3.75298	98.45284	14	Restaurant	SS Fried Chicken	Langkat
+3.75309	98.45308	41	Other places	Bank Mandiri KCP Stabat	Jl. KH. Zainul Arifin No.32
+3.75312	98.45283	33	Shop	Roxy Cellular	Kwala Bingai Stabat
+3.75316	98.45315	14	Minimarket	Es Lebah, stabat	Jl.ZainuL arifin
+3.75323	98.45287	4	Restaurant	Master Bread	Jl. KH. Zainul Arifin No.15
+3.75329	98.45289	7	Cafe	Cafe Bakso	Jl. KH. Zainul Arifin No.19
+3.75346	98.45284	4	Bank	Bank Muamalat KCP Medan Stabat	Jl. KH. Zainul Arifin No.23
+3.75351	98.44994	11	School	SMP Swasta Hangtuah	Jl. Palang Merah
+3.75356	98.46723	35	Other places	Perumahan Stabat Asri	Jalan Perniagaan , Stabat
+3.75361	98.45287	11	Car and motorbike	Dealer Yamaha Champion Motor	Jl. KH. Zainul Arifin No.29
+3.75363	98.46770	26	Government office	Kesatuan Pengelolaan Hutan Wilayah I Stabat	Jalan Imam Bacai Tembeleng 66
+3.75377	98.45308	27	Shop	Levy Busana	Langkat
+3.75380	98.45292	4	Bank	BCA KCP Kas Stabat	Jl. KH. Zainul Arifin No.33
+3.75381	98.45066	14	Restaurant	Ayam Geprek Mozarella	Depan SMP Hangtuah, Jl. Palang Merah Lingkungan VII
+3.75381	98.45289	14	Bank	Bank Central Asia	Jalan KH Zainul Arifin 33
+3.75390	98.45208	31	Other places	Kantorpos Stabat	Langkat
+3.75395	98.45666	28	Government office	Polres Langkat	Kelurahan Kwala Bingai
+3.75406	98.45313	25	Cafe	Malkom Coffee and Resto	Jl. KH. Zainul Arifin
+3.75408	98.44824	30	Other places	Puskesmas Stabat	Jl. Palang Merah
+3.75410	98.45206	7	School	SMA Muhammadiyah 19 Stabat	JL. KESEHATAN
+3.75416	98.45306	4	Shop	WOR Vape	Jl. KH. Zainul Arifin No.34
+3.75417	98.45277	47	Other places	Koramil 07 stabat	Jalan Binjai-Tanjung Pura
+3.75418	98.45270	54	Other places	Koramil Stabat	Jl. KH. Zainul Arifin No.100
+3.75423	98.45284	31	Restaurant	Rumah Makan Stabat	Jl. KH. Zainul Arifin No.36
+3.75427	98.45678	7	Government office	Penmad Langkat	Jalan Diponegoro No. 1 Stabat
+3.75432	98.44254	25	School	Tk Islam Asmira	Langkat
+3.75433	98.45306	51	Car and motorbike	TOMI AUDIO	Jl. KH. Zainul Arifin
+3.75434	98.45300	17	Restaurant	Waroeng Emperan	Jalan Zainal Arifin 38
+3.75435	98.45287	33	Cafe	Ginting Durian	Langkat
+3.75445	98.45721	13	Health	Bimaristan Mobile	Jalan Stabat 22
+3.75451	98.45285	24	Restaurant	Bakso & Pangsit Al Barokah	Langkat
+3.75455	98.45249	30	Clinic	Dr. Natigor Sipahutar SPd	Jl. KH. Zainul Arifin No.47
+3.75458	98.45406	5	Hotel	Sentosa Kost and Homestay	Jl. Wampu
+3.75467	98.45289	24	Restaurant	Celwij Sea Food	Langkat
+3.75470	98.45557	19	Mosque	Masjid Al-Ikhwan Kompleks Sanggar	Jl. Sei Batang Serangan No.kel
+3.75472	98.45287	4	Restaurant	Rumah Makan Humairah	Jl. KH. Zainul Arifin No.59
+3.75495	98.45282	28	Church	Gereja HKBP Moria Stabat	Jl. KH. Zainul Arifin
+3.75498	98.45075	11	Restaurant	Wks	Jalan Sudirman 12
+3.75505	98.45351	41	Car and motorbike	Champion Motor	Jalan KH Zainul Arifin 29
+3.75506	98.47690	16	Park	Taman Pojo Srita Indah	Perdamaian Stabat
+3.75524	98.45287	11	Restaurant	Bakso, Mie Ayam Gajah Mungkur	Jalan Zainul Arifin 5A
+3.75524	98.45375	18	Shop	Pajak Baru Stabat, Pasar Tradisional	Langkat
+3.75526	98.45306	43	Beauty and barber	IMA Salon Hair & Beauty	Jln. KHZ Arifin No.43
+3.75528	98.49693	38	Other places	Sungai Dendang (vattendrag i Indonesien, Sumatera Utara)	
+3.75538	98.45690	32	Other places	K-Link Stabat City	Langkat
+3.75540	98.45543	11	School	Ypi Dinul Hasanah	Jl.wampu
+3.75540	98.45543	34	Other places	Yayasan Pendidikan Islam Dinul Hasanah	Jl. Wampu No.33
+3.75544	98.45324	66	Car and motorbike	Sinar Service	JL. Kyai Haji Zainul Arifin, No. 76, Stabat Baru Stabat, 208
+3.75545	98.45051	41	Other places	Kantor Advokat Ukurta Toni Sitepu, Sh	Langkat
+3.75550	98.47665	26	Cafe	Warkop Trisno Wonk	Jl. Wonosari
+3.75553	98.45016	5	Sport	Toko Murah Sepeda Stabat	Jl. Hangtuah No.05 Stabat, Langkat, Sumatera Utara
+3.75553	98.45016	53	Other places	Ameera Mekkah Stabat	Jl. Tj. Pura No.km.44, RW.3, Stabat Lama Bar., Kec. Stabat
+3.75554	98.46799	61	Other places	Ronggo Bibit	Jalan Stabat 7
+3.75556	98.45308	10	Bank	BRI Kantor Cabang Stabat	Jalan Perniagaan 122
+3.75559	98.44750	3	School	SMA Swasta Persiapan	Jalan Perniagaan 31a
+3.75560	98.45266	26	Bank	Ulamm Stabat	Langkat
+3.75563	98.45303	83	ATM	Bank BRI ATM	Jl. KH. Zainul Arifin No.37
+3.75565	98.45261	16	Shop	Pegadaian Upc Pasar Stabat	Langkat
+3.75569	98.45268	2	Cafe	Kantor Kupie	Jl. KH. Zainul Arifin
+3.75578	98.45300	28	Health	RSU Surya	JL. KH Zainal Arifin No.8
+3.75582	98.46086	38	Shop	butik bude	Langkat
+3.75583	98.45302	51	Other places	Adira Finance	Jl. KH. Zainul Arifin
+3.75584	98.45115	16	Shop	All Computer	Jalan Penerangan Lingkungan II (Belakang Tangsi, Polsek
+3.75605	98.47285	19	School	yaspen panca karya	Jalan Wonosari
+3.75618	98.47863	24	Mosque	Masjid ar rahman	Langkat
+3.75627	98.46687	55	Other places	Tutorial Pertanian	jln udk paya mabar sei mati stabat
+3.75643	98.45243	32	Other places	Polsek Stabat	Jl. Tanjunggut Nyak Din
+3.75656	98.47802	9	Shop	quin olshop	Jl. Anggrek
+3.75671	98.46162	7	Sport	Liano Futsal Center	Jl. Bambuan
+3.75674	98.45257	6	Shop	ZIFF fashion Outlet	Jl. Lintas Sumatera No.17
+3.75678	98.45274	38	Car and motorbike	Satria Indonusa Perkasa	Jalan Kyai Haji Zainul Arifin 3 A, Stabat Baru Stabat
+3.75689	98.47385	32	Restaurant	Nasi Lemak & Lontong Ahiong	Langkat
+3.75705	98.45185	52	Other places	Rumah Sakit INSANI	Jalan Perniagaan 36
+3.75707	98.47894	51	Other places	Pesantren Jabal Rahmah	Jl. Lintas Sumatera
+3.75707	98.49016	28	School	SD Negeri 050659 Stabat	Stabat
+3.75710	98.47356	9	Cafe	Ho Phing Chun	Unnamed Rd
+3.75717	98.45280	41	Other places	MTsS Al Washliyah Stabat	Jalan KH Zainal Arifin 8
+3.75721	98.45040	47	Other places	Prudential Life Assurance	Komplek Ruko, Jl. Stabat City Jl. KH. Z. Arifin No.39 Blok A
+3.75721	98.45293	41	Travel	Carter Mobil Stabat	Jl. K. H. Zainal Arifin No. 1 & 2
+3.75734	98.45210	66	Other places	Laboratorium Shinly	Jl. KH. Zainul Arifin No.20
+3.75741	98.45105	18	Shop	Penamas Stabat City	Komp, Jl. Stabat City No.AA 21 - 22
+3.75749	98.47865	47	Other places	SMP Swasta Putra Jaya Stabat	Jalan Wonosari 59
+3.75752	98.45126	43	Other places	Karaoke Keluarga Stabat K2s	Langkat
+3.75754	98.45204	34	Shop	jl.kh zainal arifin	jl.kh.zainal arifin stabat
+3.75755	98.45110	20	Restaurant	alaska fried chicken	Jl KH Zainul Arifin
+3.75756	98.45136	37	Other places	Lapangan Stabat City Stabat	Langkat
+3.75757	98.45114	6	Cafe	Neo Cafe Stabat	AH25 No.31
+3.75763	98.47847	28	Other places	Tuk Smk Putra Jaya	Jalan Wonosari 59
+3.75763	98.47849	26	Other places	SMKS TI Putra Jaya Stabat	Jl. Wonosari No.59
+3.75764	98.47900	41	Other places	Mega Cemerlang Langkat	Jalan Wonosari 59
+3.75767	98.45219	39	Beauty and barber	Dermalicious Skin Clinic	Jalan Zainal Arifin 20
+3.75770	98.45220	15	Restaurant	Mie Aceh Sigli	Langkat
+3.75771	98.45209	70	Other places	Kakugo Dunia Sparepart	Binjai
+3.75771	98.45209	73	Other places	Barcode digit4l	Stabat
+3.75773	98.45130	6	Restaurant	Swalayan stabat City	Jl. KH. Zainul Arifin
+3.75775	98.47919	54	Other places	MtsN Stabat	Langkat
+3.75796	98.45186	11	Cafe	Tst Djarot Stabat city	Jl. KH. Zainul Arifin No.96
+3.75798	98.45181	32	Other places	SMP negeri 3 Stabat	Jalan KH Zainul Arifin 9
+3.75800	98.45185	9	Bank	BNI Stabat	Jl. KH. Zainul Arifin No.09
+3.75802	98.47843	2	School	SMK TIK Jabal Rahmah	Jl. Wonosari No.N0 59
+3.75807	98.45206	13	Restaurant	Restoran Stabat Seafood	Jl. K.H.Zainal Arifin No.24A-B
+3.75808	98.45486	6	School	MIS Ummul Qura	Jalan H. M. Arief
+3.75813	98.45177	25	Car and motorbike	PT Groliar Mentari Wisesa	Jalan KHZ. Arifin No.9
+3.75813	98.45236	18	Car and motorbike	Fawwaz Mobil	Jalan KH Zainul Arifin 101
+3.75813	98.45236	24	Shop	Toyota Perintis Flamboyan	Jalan KH Zainul Arifin 101
+3.75813	98.45236	31	Car and motorbike	Marketing Daya Daihatsu Langkat	Jalan KH Zainul Arifin 101
+3.75828	98.45279	42	Other places	Stabat City Kab.Langkat,Sumut	Langkat
+3.75839	98.45233	9	Beauty and barber	Dewi Dona Kosmetik dan Salon Suplier	Jl. H. M. Arif No.68
+3.75840	98.45174	39	Car and motorbike	Mobil Car Care - Medan Motor	Jakqn KH. Zainul Arifin No 17B Stabat Baru
+3.75840	98.45210	53	Other places	DW RUTAN Pangkalan Brandan	Jl. Stasiun No. 09 Pangkalan Brandan
+3.75842	98.45172	8	Shop	Wahyu ponsel	Jl. KH. Zainul Arifin No.96
+3.75845	98.45238	38	Other places	Dr H Juni Hardi Tarigan	Jl. H. M. Arif
+3.75847	98.45189	5	Bank	Bank Syariah Indonesia	Jl. Lintas Sumatera No.17
+3.75848	98.45189	35	School	CFC	Jl. Lintas Sumatera No.17
+3.75850	98.45189	4	Hospital	Klinik Saqina	Stabat Baru Stabat
+3.75859	98.45163	11	Shop	Optik Asean	Jl. KH. Zainul Arifin
+3.75873	98.45440	52	Other places	premium audio elektrik Sumatra Utara	jln h.m Arif no 3 Stabat
+3.75874	98.45160	65	Car and motorbike	Prima Motor	Langkat
+3.75874	98.45168	33	Restaurant	Rumah Makan Talago Dewi	Jl. Lintas Sumatera No.17
+3.75876	98.45177	8	Shop	Vivi Ponsel	Asian Highway No.25
+3.75877	98.45153	32	Other places	Bumble Bees Learning Centre	Jalan K.H.Z. Arifin 166
+3.75880	98.45306	8	Cafe	Warung Kopi	Jl. Kutab
+3.75881	98.45159	24	Restaurant	Pagi Malam	Jl. Lintas Sumatera No.17
+3.75899	98.45636	72	Beauty and barber	Eunoia beauty salon	Jl. H. M. Arif
+3.75907	98.45152	73	Other places	Foto Ridwan	Jl. KH. Zainul Arifin No.37
+3.75910	98.45100	43	Other places	PT.Selaras Cahaya Mandiri	jl KH Zainul Arifin - Stabat city
+3.75913	98.45745	20	School	Sekolah Cahaya Kasih	JL. Musyawarah No.02
+3.75925	98.45683	17	Mosque	Masjid Istiqomah	Langkat
+3.75929	98.45317	11	Church	Gereja Protestan di Indonesia Lembah Pujian	Langkat
+3.75935	98.45179	49	Car and motorbike	Daya Daihatsu Langkat - Khaidir	Jalan KH Zainal Arifin 97
+3.75963	98.45128	6	Shop	Eiger Stabat	Jl. KH. Zainul Arifin, Kwala Bingai
+3.75976	98.45125	7	Restaurant	Sate Budi Luhur	Jl. KH. Zainul Arifin No.71-73
+3.75979	98.45142	14	Restaurant	Garden Resto	Jalan KH Zainul Arifin
+3.75983	98.47837	7	Restaurant	Bakso bang yok	Jl. Wonosari
+3.75988	98.47943	5	Restaurant	Roemah Enak	Jalan Jendral Sudirman, Simpang Sanggar, Stabat
+3.76025	98.45131	53	Other places	Sinar jaya optical	Jalan KH Zainul Arifin 91
+3.76042	98.45124	8	Shop	Stabat Phone Store	Jl. Perniagaan No.10
+3.76047	98.45153	8	Bank	PT BPR NBP 22 Cabang Stabat	Jl. Perniagaan No.15
+3.76048	98.45096	32	Other places	Yuan Jaya Reben	Abah Fried Chicken Stabat, Kwala Bingai 31
+3.76051	98.45186	27	Shop	Jumbo Perabot Stabat	Jl. Perniagaan
+3.76055	98.45578	16	Shop	Pajak Baru Stabat, Pasar Tradisional	Langkat
+3.76063	98.45191	8	Restaurant	Pasar Kaget Stabat	Langkat
+3.76064	98.45303	39	Clinic	drg David Chandra	Jl. Kutab
+3.76072	98.45049	14	School	Smk Alwashliyah Stabat	Jalan KH Zainal Arifin 13
+3.76077	98.45357	49	Other places	Wiranda Asri 3	Jl. Singlar Kel.Pantai Gemi Kec.Stabat
+3.76099	98.45464	15	Pharmacy	Apotik Sentral	Jl. Perniagaan No.77
+3.76103	98.45415	31	Shop	Toko Baju Stabat	Jalan Perniagaan 73
+3.76103	98.45497	9	Shop	Central Fashion	Jl. Perniagaan
+3.76106	98.45348	35	Shop	Danis Gorden	Jalan Perniagaan 6
+3.76106	98.45360	7	Shop	Toko Batik Sultan Stabat	Jalan Perniagaan 7
+3.76113	98.45393	7	Minimarket	Toko Edi	Jl. Perniagaan No.62
+3.76114	98.45319	7	Restaurant	Singgalang Jaya	Jl. Perniagaan Jl. Pajak No.19
+3.76115	98.45403	34	Other places	Vigo Toko	Jalan Perniagaan 2
+3.76121	98.45392	53	Other places	Instructor & Consultant BrainGym, Trainer SIP, Character Building	Jalan Perniagaan 77E
+3.76131	98.45596	11	Indomaret	Indomaret Perniagaan Stabat	Jl. Perniagaan
+3.76156	98.45067	13	Cafe	7day Cafe Stabat	Stabat
+3.76163	98.45637	35	Sport	Semangat Baru	JL Perniagaan, Bo 24 E, Lingkungan V
+3.76169	98.45666	26	Shop	Jati Baru	Jl. Perniagaan No.26
+3.76206	98.45015	37	Shop	D' Sunkist	Jl. KH. Zainul Arifin No.43
+3.76213	98.45048	8	Car and motorbike	Dirgantara Motor	Jl. KH. Zainal Arifin No.342
+3.76214	98.46396	34	Other places	SMA TPI Basilam Kec.Wampu	Jl. Emplasmen Kebun Besilam
+3.76230	98.45728	16	Shop	Pegadaian Upc Pasar Stabat	Langkat
+3.76230	98.49519	38	Other places	Sungai Belengking	
+3.76234	98.45051	32	Restaurant	RM.Pusako mandeh	Jl. Medan - Banda Aceh
+3.76257	98.45025	40	Other places	Stabat,Kota Pemburu Dollar	Langkat
+3.76265	98.44990	2	Mosque	Masjid Raya Stabat	JL. KH. Zainul Arifin, No. 130, Jl. KH. Zainul Arifin No.130
+3.76267	98.45816	40	Other places	Parfum Laundry Amanah Stabat	Jl. Umar Baki Payamabar Sei Mati \nPPI Ibadurrahman Stabat
+3.76273	98.45009	34	Other places	Sungai Wampu Stabat	Langkat
+3.76339	98.45862	27	Restaurant	Yasperg Pabaku Stabat	Jalan Pringgondani 813
+3.76339	98.45862	27	School	Akbid Langkat	stabat
+3.76339	98.45862	28	Shop	Hendra Ponsel	Langkat
+3.76339	98.45862	34	Other places	Smk Negri 1 Stabat	Jalan KH Wahid Hasyim 3
+3.76380	98.45901	4	Shop	Subur Houseware	Jl. Perniagaan No.3C
+3.76391	98.47737	20	Mosque	Nurul Hidayah Mosque	Langkat
+3.76412	98.45953	7	Cafe	Rian Caffe	Jl. Perniagaan No.81
+3.76425	98.45968	43	Other places	Wiranda Group	Jl. Perniagaan, Stabat Baru
+3.76425	98.45968	51	Other places	MTsS PROF DR H MOHD HATTA	Jalan Perniagaan
+3.76441	98.47079	53	Other places	Kandang Domba Praja Fitri	Langkat
+3.76457	98.45982	34	Other places	Perumahan Stabat Asri	Jalan Perniagaan , Stabat
+3.76595	98.46166	6	Restaurant	Warung Buk Nur Stabat	Jl. Perniagaan Lingkungan VI
+3.76608	98.46590	47	Other places	Pesantren Ibadurrahman Stabat	Jl UDKP
+3.76612	98.49892	26	Shop	svs.vaporstabat	Langkat
+3.76627	98.46590	14	School	MA Ibadurrahman	Jalan Paya Mabar 16
+3.76639	98.46590	63	Other places	Ratih Herbalis	Langkat
+3.76654	98.47503	34	School	SD Negeri 053974 Paya Mabar	Jalan
+3.76687	98.46276	3	Cafe	Sini Aja	Jl. Perniagaan
+3.76692	98.46271	28	School	SMA Bintang Langkat	Ulu Brayun, Desa Ara Condong
+3.76692	98.46271	51	School	Rumah Humaira	Jl. Perniagaan No 2F Kelurahan Stabat Baru Kecamatan Stabat
+3.76728	98.47047	68	Other places	Perumahan Grand Asri	Jalan
+3.76759	98.42805	31	Other places	SMP Negeri 4 Stabat	Jl. Tanah Sepuluh
+3.76794	98.46465	38	School	MTsS Prof. Dr. H. Mohd. Hatta	Jalan Perniagaan 235
+3.76801	98.46423	2	Shop	Sinar prabot stabat	Jalan Perniagaan 33b
+3.76801	98.46423	31	Other places	Perumahan Di Stabat	Jln. Perniagaan, Desa. Ulu Brayun. Kec. Stabat
+3.76820	98.46469	24	School	Yayasan Prof. Dr. H. Mohd. Hatta	Jl. Perniagaan
+3.76878	98.44503	41	Other places	MTsN 3 Langkat	Stabat
+3.76964	98.44279	-1	Gas station	Spbu 14 208 1160	Jl. Raya Banda Aceh-Medan Km.44,01, Desa Stabat Lama Barat
+3.77060	98.46860	32	Restaurant	Kafe Pak Alang	Jalan Secanggang
+3.77073	98.46760	27	School	SMA Bintang Langkat	Ulu Brayun, Desa Ara Condong
+3.77073	98.46760	9	Hotel	Perumahan Najwa Permai Stabat	Dsn 1 Ulu Brayun Desa Ara Condong
+3.77151	98.41115	27	School	SMKIT Ar-Rahman Wampu	Jl. Ps. I
+3.77181	98.46861	33	Restaurant	Kafe Pak Alang	Jalan Secanggang
+3.77205	98.46830	72	Other places	Artrisa Production	Perumahan Citra Stabat, Blok. D, No.5, Desa Ara Condong, Kec
+3.77208	98.41846	7	Cafe	Tazokraf Cafe Creative	Jl. Pasar I Stabat Lama Kec. Wampu Kab. Langkat
+3.77228	98.42542	23	Government office	Perumahan Graha Abad Madani	Langkat
+3.77233	98.48347	9	Shop	Toko Nawin Elektronik dan Prabot	Jalan Perniagaan 90
+3.77243	98.46864	48	Other places	Perumahan Citra Stabat	Langkat
+3.77392	98.40398	50	Other places	Puskesmas Stabat Lama	Wampu
+3.77405	98.47166	2	Minimarket	Pembibitan Ikan Ucup Gurame Langkat	Dusun XI Ulubrayun No.Desa
+3.77408	98.47189	39	Minimarket	Keluarga Alm.Amiruddin	8f6508b4b3a57ab
+3.77461	98.47269	8	School	SMA Bintang Langkat	Jl. Ulubrayun
+3.77513	98.43452	29	Health	Vip Room RS Putri Bidadari Stabat	Stabat
+3.77539	98.43486	14	Health	Rumah Sakit Umum Putri Bidadari	Jalan Stabat Jalan Tj. Pura, RT.02/RW.07
+3.77563	98.47420	49	Other places	Perumahan Tiara Stabat	ulu brayun ara condong
+3.77570	98.47310	55	Other places	Smas Panca Karya	Jalan Wonosari 1
+3.77795	98.43694	34	Sport	Bm Pan Taekwondo Club	Desa Jentera
+3.77886	98.43077	10	Government office	Kantor Kepala Desa Jentera	Jl. Lintas Sumatera No.17
+3.77995	98.43031	6	Hospital	Rsu Norita	Jalan Lintas Sumatra 17
+3.78024	98.42995	8	School	MIS Ulul Ilmi	Jl. Jend. Sudirman No.17
+3.78040	98.47980	3	Shop	Panglong Karya Baru	Jl. Stabat-Secanggang dusun II
+3.78062	98.42992	34	Other places	Ryan furniture	Dusun Baru, jaya Desa
+3.78145	98.42901	9	Restaurant	Bakso Pangsit Mas Tresno	Langkat
+3.78236	98.48022	18	Hotel	Najwa Permai	jl. Stabat - Secanggang Dsn I Ulu Brayun Desa Ara Condong Ke
+3.78427	98.42670	35	Travel	Sangkur Sakti	Jl. Medan - Banda Aceh
+3.78488	98.45404	11	Restaurant	kedai ifat	Bar
+3.78519	98.45087	43	Other places	Dondong City	Jalan Dondong 3
+3.78731	98.42681	23	School	SD Negeri 053983 Sukajadi	Langkat
+3.79017	98.48129	27	Mosque	Masjid Jami' Ashabirin	Secanggang
+3.79516	98.42522	43	Other places	Perkebunan Tanjung Beringin, Hinai, Langkat	Perkebunan Tanjung Beringin, Hinai, Langkat
+3.79547	98.44249	25	School	SPN Hinai Polda Sumut	Jl. Dharana Lastarya No.95
+3.79568	98.49477	8	Sport	Ppm Sports Centre	Gg veteran Jl. Paya Kangkung No.45
+3.79647	98.46792	42	Other places	BRILink Anjani Trevel	Dusun VI Gelegar Durian Lingga Namuterasi
+3.79854	98.42577	-11	Gas station	Spbu Psr 9 Hinai Langkat	Jalan Binjai-Tanjung Pura
+3.79876	98.42555	-23	Indomaret	Indomaret	Jl. Medan - Banda Aceh
+3.79932	98.42536	24	Cafe	Waroeng RFC	Jl. Medan - Banda Aceh
+3.79976	98.42460	49	Other places	Ahza Jaya Berkah	Tanjung beringin,desa suka jadi,Kecamatan Hinai

@@ -1,0 +1,409 @@
+2.10164	100.81496	11	Government office	Kejaksaan Rohil	Jalan perkantoran Batu 6
+2.10193	100.81813	41	Other places	Kemenag Rokan Hilir	Bagansiapiapi
+2.10270	100.83729	16	Shop	Bee Parfum & Laundry	Jl. Kecamatan, bt.4, Bagan Punak Meranti, Bagansiapiapi, Kab
+2.10343	100.82466	13	Government office	Dinas Pendidikan	Jalan Purna Mtq Batu 6 Arah Laut
+2.10358	100.82187	13	Government office	Dinas Perumahan Rakyat dan Kawasan Permukiman	Komplek Perkantoran BT 6
+2.10413	100.82223	42	Other places	Kantor Bapemas Rokan Hilir	Rokan Hilir
+2.10442	100.82301	31	Government office	Dinas Pertanian dan Peternakan Kabupaten Rokan Hilir	Rokan Hilir
+2.10498	100.80971	15	Government office	Trending Topik	
+2.10501	100.83517	26	School	SDN 007 Pedamaran	Pekaitan
+2.10541	100.82440	13	Government office	Dinas Ketahanan Pangan Dan Pertanian Kab. Rohil Riau	Komplek Purna MTQ
+2.10583	100.82594	3	Government office	Dinas Koperasi dan UMKM Kabupaten Rokan Hilir	Komplek Perkantoran Batu 6 Museum Ikan, Jl. Arena MTQ Lt. 2
+2.10609	100.83054	54	Other places	Kantor Satlantas Bangko	Rokan Hilir
+2.10624	100.82649	3	Attraction	Museum Tionghoa	Bagan Punak Pesisir Bangko
+2.10697	100.82709	24	Attraction	Museum Melayu	Rokan Hilir
+2.10801	100.82848	28	Government office	Gedung Haji	Rokan Hilir
+2.10801	100.82919	21	Government office	Dinas Kehutanan Kabupaten Rokan Hilir	Bagan Punak Bangko
+2.10808	100.82933	21	Mosque	Masjid Khairunnas	Rokan Hilir
+2.10827	100.82898	13	Government office	Dinas Lingkungan Hidup Kab.rohim	Rokan Hilir
+2.10972	100.82766	11	Government office	Kantor Pertanahan Rokan Hilir	Rokan Hilir
+2.11018	100.82685	47	Other places	Dinas Kependudukan dan Pencatatan Sipil	Rokan Hilir
+2.11029	100.82721	13	Government office	Disdukcapil Kab.Rohil	Rokan Hilir
+2.11040	100.82552	23	Government office	Dinas Pekerjaan Umum dan Penataan Ruang	Jl. Lintas Bagansiapiapi - Ujung Tj
+2.11070	100.82552	18	Government office	Dinas Perhubungan Kabupaten Rokan Hilir	Rokan Hilir
+2.11131	100.82660	10	Government office	Bapenda Kab.rohil	Rokan Hilir
+2.11177	100.82449	17	Government office	Metrologi Kab. Rokan Hilir	Rokan Hilir
+2.11398	100.82513	47	Other places	Hutan Kota Bagansiapiapi	Jl. Lintas Bagansiapiapi - Ujung Tj
+2.11400	100.82357	8	Hotel	Armarosa Hotel Bagansiapiapi	Jl. Kec. No.Kelurahan
+2.11408	100.82378	18	Restaurant	Warung Selera	Jalan Lintas Bagan Siapi api Ujung Tanjung Kelurahan Bagan P
+2.11438	100.82384	37	Restaurant	Ampera Uda Awak	Jalan Lintas Batu 6 Bagan Punak
+2.11655	100.82335	10	Restaurant	Ayam Penyet Keluarga	Jl. Lintas Bagansiapiapi - Ujung Tj
+2.11659	100.82362	31	Restaurant	Rumah Makan Erka	Jalan Lintas Bagan Siapiapi - Ujung Tanjung Kelurahan Bagan
+2.11806	100.82231	4	Government office	KPU Kab Rokan Hilir	Rokan Hilir
+2.11913	100.82196	19	Shop	Aka Toner	Jalan Lintas Bagan Siapi Api Ujung Tanjung Kelurahan
+2.11960	100.82173	-5	Gas station	SPBU Batu 4	Batu 4 , BAA
+2.12000	100.80900	41	Other places	Bagan Punak Pesisir	
+2.12438	100.82013	29	School	SD Negeri 017 Bagan Punak Meranti	Bagansiapiapi
+2.12635	100.82150	14	School	SMK Negeri 1 Bangko	Lintasan ujung tanjung
+2.12700	100.86500	37	Other places	Bagan Punak, Bangko, Rokan Hilir	
+2.12898	100.81648	54	Other places	Depot Air Minum Isi Ulang Nefazri	Jl. Kec. No.191
+2.13153	100.81640	41	Other places	Asrama Tahfidz Al-Quran Daarul Muqoomah Bagansiapiapi	Jl. Kecamatan
+2.13334	100.82663	29	Shop	KitaMart Bagansiapiapi	Jalan Kecamatan Kelurahan Bagan Punak
+2.13460	100.81517	42	Other places	Radio Diva Nusantara 101,7 fm	Jalan Kecamatan 6
+2.13626	100.81451	32	Cafe	Kedai Kopi Anggi	Jl. Lintas Bagansiapiapi - Ujung Tj
+2.13728	100.80976	15	Mosque	Masjid Nurul Huda	Bangko
+2.13991	100.81365	48	Travel	Terminal Bagan Siapiapi	Bagan Punak Bangko
+2.14015	100.81363	27	Mosque	Musholla Al Muhajirin	Bagansiapiapi Jl. Lintas Bagansiapiapi - Ujung Tj
+2.14053	100.80984	40	Other places	Pelabuhan Hulu	Rokan Hilir
+2.14058	100.81315	-8	Indomaret	Indomaret Bagan Punak	8f652a91566db1b
+2.14153	100.81262	51	Other places	Zhaff Cafe	Jl. Lintas Bagansiapiapi - Ujung Tj
+2.14159	100.81061	69	Beauty and barber	Nsuee Jannah makeup	Jl.kecamatan, gg rukun Jl. Pusara I
+2.14164	100.81284	36	Hotel	Rumah Pakih Mohammad Bakir	Jl. Kec
+2.14274	100.81200	24	Restaurant	Ayam Penyot Keluarga	Kecamatan
+2.14300	100.81108	12	Hotel	Pondok Belanja BAGAN	Jl. Kecamatan , 200 meter dari indomaret Bagan Punak ( jika
+2.14302	100.81229	7	Mosque	Masjid Al Kautsar	Jl. Kec
+2.14349	100.80727	41	School	SDN 018 Bagan Hulu	Jl. Pelabuhan Hulu
+2.14362	100.81367	26	Cafe	Kopitiam Ceria	Jl. Kecamatan
+2.14381	100.80816	39	Other places	Pelabuhan Hulu	Rokan Hilir
+2.14391	100.81165	8	Minimarket	CITTO Reklame	Jl. Kec. Kelurahan No.5
+2.14420	100.80809	8	School	Akbid Tuti Rahayu	Jl. Pelabuhan Hulu No.110
+2.14443	100.81129	11	Government office	Badan Rohil Creative Network	Rokan Hilir
+2.14443	100.81129	14	Government office	Kantor Imigrasi Bagansiapiapi	Jalan Gedung Nasional 78
+2.14443	100.81129	16	Government office	Bappeda Rohil	Jalan Perniagaan 82
+2.14443	100.81129	21	Hotel	Hotel bagan	Hotel bagan
+2.14443	100.81129	44	Car and motorbike	Hose Motor	Rokan Hilir
+2.14443	100.81129	5	Government office	Wan Dodi Rokan Hiilir	Rokan Hilir
+2.14456	100.81122	45	Other places	PT Alfa scorpii Ujung ng Tanjung	jl Lintas BAA ujung Tanjung
+2.14470	100.80927	45	Other places	Fotocopy Aya	Jl. Pelabuhan Hulu
+2.14490	100.80680	38	Shop	PPOB Athiya	Jl. SMA 2
+2.14496	100.80153	52	Mosque	Masjid Al-Huda Bagansiapiapi	Jl. Satria Tangko
+2.14499	100.80740	51	Other places	Kantor Gp Ansor	Rokan Hilir
+2.14500	100.80897	14	Mosque	Masjid Taqwa Muhammadiyah	Jl. Pelabuhan Hulu
+2.14502	100.80926	26	School	SMA Negeri 2	Rokan Hilir
+2.14513	100.81491	61	Beauty and barber	Bianca Hair Beauty Salon	jln gotong royong
+2.14609	100.80589	57	Other places	Panti Asuhan Puteri Aisiyah	Rokan Hilir
+2.14657	100.80866	15	Government office	Kantor Lurah Bagan Hulu	JL. PELABUHAN HULU
+2.14705	100.80984	36	School	Aneka Jaya Komputer	Jl. Pahlawan
+2.14794	100.80806	27	Hotel	Oma Shaffer	JL. Jauhari mais
+2.14802	100.80858	1	Hotel	Hotel Grand	Jalan Pelabuhan Hulu 1b
+2.14802	100.80858	52	Other places	Mustakim wisata	Jalan Pelabuhan Hulu 1
+2.14822	100.81520	47	Other places	Raja Kosmetik	Jalan pahlawan
+2.14827	100.80843	46	Shop	Rumah Rajut RnB	Jl. Perwira No.229A
+2.14837	100.80927	50	Other places	Yayasan Baiturrahmah Rokan Hilir	Rokan Hilir
+2.14838	100.80954	5	Hotel	Wisma Asri	Jl. Pahlawan
+2.14842	100.80961	10	Shop	Toko Busana Anak	Jl. Pahlawan
+2.14855	100.80827	12	Shop	Soto Bagan Mak Butet	Jalan Perwira 207
+2.14855	100.80900	-11	Gas station	SPBU Batu 4	Batu 4 , BAA
+2.14889	100.80901	6	Restaurant	Kayla Kfc	Jalan Jenderal Sudirman, Bintan, Dumai Tim
+2.14900	100.84900	37	Other places	Bagan Hulu, Bangko, Rokan Hilir	
+2.14909	100.80932	29	Minimarket	Pahlawan Reklame	Jl. Pahlawan
+2.14933	100.80949	60	Beauty and barber	Rumah Cantik Humaira	Jl. Pahlawan No.Kelurahan
+2.14965	100.80937	14	Restaurant	Bakso Wong Inyong	Jl. Pahlawan
+2.14980	100.80626	48	Beauty and barber	Qirey beauty	gg sdn Jl. Perniagaan No.003
+2.15000	100.81699	1	Shop	Ryand ponsel.tanah merah	jalan ujung tanjung - bagan siapi api
+2.15000	100.81699	13	Cafe	JOY CAFE	Jl. Pahlawan
+2.15000	100.81699	13	Hotel	Pondok Belanja BAGAN	Jl. Kecamatan , 200 meter dari indomaret Bagan Punak ( jika
+2.15000	100.81699	15	Government office	Trending Topik	
+2.15000	100.81699	18	Hotel	Waterboom Nagamas Bagansiapiapi	Jl.Perniagaan gg.mangga
+2.15000	100.81699	19	Shop	Diana Ponsel	Jln Lintas Bagansiapiapi - Sungai Sialang Parit 3
+2.15000	100.81699	21	School	Lembaga Pendidikan Kursus Mengemudi Nayla	Jalan Kecamatan 23
+2.15000	100.81699	22	Government office	Bawaslu Rokan Hilir	Jl. SGB
+2.15000	100.81699	27	Bank	BankNgajup	Pematang Ibul
+2.15000	100.81699	27	School	Global EDU	Jalan Sentosa 17B
+2.15000	100.81699	32	Other places	SMAN 1 Bangko	Jalan Nasional 2
+2.15000	100.81699	37	Car and motorbike	Bengkel LAS Cahaya Pahlawan	Jl. Pahlawan Bagan Hulu kec. bangko
+2.15000	100.81699	50	Other places	Suzuki Bagansiapiapi	Rokan Hilir
+2.15000	100.81699	53	Other places	Gallery Undangan & Yassin	Jl. Pahlawan No. 102 Bagansiapiapi
+2.15000	100.81699	54	Other places	Paloma Shopway Rokan Hilir	Rokan Hilir
+2.15000	100.81699	57	Other places	Rohil	pusara hilir
+2.15000	100.81699	61	Other places	Bagansiapiapi-Rohil	Bagansiapiapi
+2.15063	100.80714	8	Shop	Buah Hati Mama	Jl. Perniagaan No.307
+2.15092	100.80946	38	Cafe	Kedai Kopi Wak Luncai	Rokan Hilir
+2.15156	100.80935	58	Other places	Optima Grafika	Jl. Lintas Bagansiapiapi - Ujung Tj
+2.15200	100.80774	1	Cafe	Manjiw.co (coffeshop)	Jl. Perwira No.151
+2.15207	100.80937	5	Pharmacy	Apotek Hanan Farma	Jl. Lintas Bagansiapiapi - Ujung Tj
+2.15207	100.81224	55	Beauty and barber	Rumah Chantik Arsyila Drw Skincare	Jl. Pahlawan gang muhtar maaruf No.30
+2.15219	100.80754	34	Restaurant	Ruslinda عبد مطلب	Jalan Perwira 121
+2.15221	100.80783	14	Car and motorbike	Hose Motor, Bagansiapiapi	Jalan Perwira No. 66 A/B
+2.15239	100.80945	29	Shop	Alfais Distro & Clothing	Rokan Hilir
+2.15240	100.80944	27	Shop	Baby Shop Moms & Kids	Rokan Hilir
+2.15250	100.80657	15	Restaurant	Bakar Tongkang	Rokan Hilir
+2.15268	100.80943	38	Other places	Lembaga Mengemudi Duta Aliesha	Jalan Pahlawan 84
+2.15280	100.80938	35	Other places	Rumah Cantik Alesha	Jl. Pahlawan No.Kelurahan
+2.15344	100.80959	6	Restaurant	Warung Berkah Syafiq	Bagan Timur Bangko
+2.15353	100.80746	36	Government office	Badan Kepegawaian dan Pengembangan Sumber Daya Manusia Kabupaten Rokan	Jl. Perwira
+2.15358	100.81238	35	Hotel	Natama Kost Rokan Hilir	Jl. Madrasah
+2.15372	100.80949	17	Restaurant	Werung mie aceh	Jl pahlawan
+2.15376	100.80951	32	Cafe	Titik Temu Bagansiapiapi	Jl. Pahlawan No.102
+2.15384	100.80750	12	Government office	Kantor Samsat Bagansiapiapi	Jl. Perwira No.102
+2.15387	100.80943	38	Other places	Kantor KLO BPJS Kesehatan Rokan Hilir	Jl. Pahlawan
+2.15402	100.80444	18	Hotel	Waterboom Nagamas Bagansiapiapi	Jl.Perniagaan gg.mangga
+2.15415	100.80743	32	Government office	SDN 002 Bagan Kota	Jl. Perwira
+2.15426	100.80966	8	Restaurant	Toko Kelontong Pahlawan Zamsan	Jalan Pahlawan Kelurahan Bagan Timur
+2.15427	100.80966	4	Restaurant	Rumah Makan Sederhana	Jl. Pahlawan No.Kelurahan
+2.15442	100.80965	34	Hotel	Penginapan Dunia Baru	Jl. Pahlawan No.Kelurahan
+2.15454	100.80479	22	Sport	MR.GYM Bagansiapiapi	Jl. Perniagaan No.Gg
+2.15497	100.80960	43	Restaurant	Dapur Radin	Rokan Hilir
+2.15504	100.80959	63	Other places	Klinik Gigi drg. Intan Doloksaribu	Jl. Pahlawan No.62
+2.15516	100.80648	4	Restaurant	Ikan Bakar Wan Bagansiapai	Rokan Hilir
+2.15570	100.80967	64	Beauty and barber	Pangkas Rambut Mahkota	Jl. Pahlawan
+2.15605	100.80617	15	Place of worship	Kelenteng Tji Kong	Bar
+2.15607	100.80862	9	Shop	Toko Gunung Jati	Jl. Mesjid No.Kelurahan
+2.15607	100.80895	34	Restaurant	OSB Vitamin Otak	Jl. Mesjid No.3
+2.15612	100.80653	32	Other places	Toko puesan batik bagansiapiapi	Perniagaan no135/b
+2.15612	100.80759	27	Car and motorbike	Hose Motor	Jl. Perwira Kelurahan No.66
+2.15614	100.80765	64	Other places	Toko Karya Maju	Jl. Perwira No.31
+2.15615	100.80964	8	Mosque	Masjid Raya Al Ihsan	Jalan Pahlawan Kel. Bagan Timur Bagansiapiapi
+2.15622	100.80810	31	Restaurant	Ampera Intan	Jl. Mesjid
+2.15652	100.80984	5	Minimarket	Bagan Siapi Api Pahlawan 1 Indomaret	Jalan Lintas Bagansiapiapi - Ujung Tj. Bagan Tim. Bangko
+2.15657	100.80765	5	Shop	Lizzas Computer	Jl. Perwira No.48 B
+2.15666	100.80886	57	Other places	Asrama Guru Bintang Laut	Rokan Hilir
+2.15672	100.80968	43	Restaurant	Gerai Ayam Kalasan Rizqi	Rokan Hilir
+2.15678	100.80769	47	Other places	Kantor DPC PKB Kabupaten Rokan Hilir	Jl. Perwira
+2.15688	100.80978	45	Other places	KLINIK dr. AZIZAH	Jl. Pahlawan
+2.15695	100.80979	13	Travel	Mentari Travel Bagansiapiapi	Jalan Pahlawan 61
+2.15708	100.80969	8	Cafe	Warkop Mie Aceh	Jl. Pahlawan No.Kelurahan
+2.15713	100.80627	33	Bank	Bank BRI Unit Bagan Siapi Api	Jl. Perniagaan No.110 B
+2.15718	100.80875	46	Other places	Rutan Bagan Siapi-api	Jl. Lintas Bagansiapiapi - Ujung Tj. No.160
+2.15728	100.80817	32	School	""Sekolah Setia Budi ""	Jalan Merdeka Bagan Tim. Bangko
+2.15728	100.80850	2	Government office	Lapasbagansiapiapi	Jl. Dr. Pratomo No.224
+2.15745	100.81692	15	Attraction	Museum Bagansiapiapi Tempo Doeloe	Rokan Hilir
+2.15757	100.80961	8	Hospital	Rsud Rm Pramoto	Bagan Timur Bangko
+2.15761	100.80958	42	Other places	Bank Riaukepri Bagansiapiapi	Jalan Perdagangan
+2.15765	100.82339	10	School	Yayasan Mutiara ILMU Bagansiapiapi	Jl.Siak Kelurahan Bagan Timur Kecamatan Bangko Kabupaten Rok
+2.15771	100.81620	11	Shop	Jualan sembako	jl kampung baru
+2.15774	100.81710	26	Mosque	Musholla Al-Furqon	Jl. Bahagia Gang Al-Furqon
+2.15784	100.80624	16	Government office	Bappeda Rohil	Jalan Perniagaan 82
+2.15785	100.80772	32	Other places	Kantor Polisi	Rokan Hilir
+2.15789	100.80733	15	Restaurant	Ayam Penyet J-328	Jl. Riau No.6B
+2.15789	100.81010	40	Other places	Kantor PLN Ranting Bagan Siapiapi	Rokan Hilir
+2.15789	100.81599	39	Hospital	Rumah Sakit Umum Daerah	Jalan Dr Pratomo 1
+2.15791	100.81641	47	Restaurant	Kulup	Pasar Pajak Baru, JL Arifin Ahmad, Km. 45, Bagan Batu, Rokan
+2.15793	100.80627	26	Cafe	Bobatea bagansiapiapi	Jl. Perniagaan
+2.15798	100.80639	27	Government office	Inspektorat kab. Rohil	Rokan Hilir
+2.15800	100.80628	30	Cafe	Kedai Kopi Dwiana	Jl. Perniagaan No.76b
+2.15809	100.81581	6	School	SMA Negeri 1	Jalan Gedong Nasional,Bagan Barat,Bangko, Bagansiapi-api
+2.15810	100.80669	2	Hotel	Hotel Kesuma	Jl. Riau Kelurahan No.22-24B
+2.15810	100.81562	36	Hotel	Indah Hotel	Jalan Syahbandar 4B
+2.15813	100.81601	36	Government office	Yayasan Klenteng	Jalan Sumatera 8
+2.15814	100.80630	5	Restaurant	Quality Fried Chicken	Jl. Perniagaan
+2.15815	100.81558	27	Hotel	Horison Hotel	Jalan Perdagangan 67-69
+2.15816	100.81632	59	Other places	SMP Negeri	Jalan SGB Bagan Barat Bangko Bagan Tim. Bagansiapi-Api
+2.15816	100.81633	9	School	Sekolah Muhammadiyah	Jalan Pahlawan, Bagan Timur, Bangko, Bagansiapi-Api
+2.15832	100.80989	6	Restaurant	Bolu Komojo Fatma	Jl. Pahlawan No.Kelurahan
+2.15854	100.80541	33	Other places	Kantor Pengawasan dan Pelayanan Bea dan Cukai Bagansiapiapi	Jalan Perdagangan 24
+2.15863	100.80636	20	Hospital	Klinik Pratama dr Atan	Jl. Perniagaan No.52 B
+2.15863	100.80784	38	Mosque	Musholla Catur Sakti	Rokan Hilir
+2.15866	100.80631	8	Restaurant	Laris Manis	Jl. Perniagaan No.50
+2.15870	100.81645	32	Shop	Surya Emas Toko	JL. Perdagangan, No. 71, Bagansiapi-Api
+2.15879	100.80629	42	Cafe	Tua Ting Kopi Tiam	Jl. Perniagaan No.44
+2.15882	100.80634	8	Cafe	Kedai Kopi Medan Baru	Jl. Perniagaan No.44
+2.15883	100.80783	36	Government office	Rumah Dinas Bupati Rohil	Rokan Hilir
+2.15883	100.80991	4	Pharmacy	Apotik Mitra Farma	Jl. Pahlawan, RT.5/RW.003
+2.15884	100.80694	1	Hotel	Hotel Rasa Sayang	Jl. Manggis
+2.15886	100.80836	21	School	SD Bintang Laut Bagansiapiapi	Jalan Mawar 42
+2.15897	100.80760	30	Other places	plasa telkom bagansiapiapi	Jl. Perwira No.04
+2.15897	100.80862	24	Church	Gereja Katolik St. Petrus & Paulus	Rokan Hilir
+2.15898	100.80947	40	School	SMP Bintang Laut Bagansiapi	Jl. Mawar
+2.15899	100.80981	30	School	TK Setia Budi	Jl. Pahlawan
+2.15906	100.80757	23	Shop	Sinar jaya ponsel	Jalan mawar
+2.15906	100.80991	51	Other places	Baznas Rokan Hilir	Jln.pahlawan Kota Bagansiapiapi,Rokan Hilir
+2.15909	100.81401	67	Other places	Bahagia Bordir	Jl. Bahagia No.40, RT.01/RW.3
+2.15914	100.80942	31	Cafe	JOY CAFE	Jl. Pahlawan
+2.15917	100.80862	16	Shop	Pegadaian Bagansiapiapi	Rokan Hilir
+2.15921	100.80997	35	Shop	Rumah Baju	Jl. Pahlawan No.Kelurahan
+2.15929	100.80517	16	Church	GPdI Bagansiapiapi	Rokan Hilir
+2.15934	100.80054	5	Restaurant	RM. Nikmat	Jl. Bakti No.Kelurahan
+2.15934	100.80935	42	Other places	Sma Setiabudi Bagansiapiapi	Jalan Merdeka 66
+2.15935	100.80640	39	Restaurant	Nasi UdUk MbaK yU	Jalan perniagaan simp, Depan bank rohil, Jl. Sungai Garam
+2.15936	100.80769	28	Other places	Kantor Pos Bengkalis	Jl pahlawan no 1 Bengkalis
+2.15944	100.80560	19	Cafe	Kedai Kopi Andi	Jl. Riau Jl. Sungai Garam
+2.15947	100.80654	1	Bank	Bank Rokan Hilir	Jl. Perniagaan
+2.15947	100.80776	40	Cafe	Semasa Coffe & Eatery	Jl. Perwira
+2.15953	100.80894	18	Government office	Sekretariat DPRD Rohil	Rokan Hilir
+2.15953	100.80970	43	Government office	Buana Reflexy	Jl. Merdeka No.79
+2.15953	100.80977	13	Restaurant	Rm Fajar Sari Bagansiapiapi	jalan merdeka
+2.15954	100.80356	22	Government office	Bawaslu Rokan Hilir	Jl. SGB
+2.15954	100.80939	40	Other places	Yayasan Perguruan Setia Budi	Jl. Merdeka
+2.15954	100.81336	31	Hotel	Rumah Kost Homestay Pak Joni	Rokan Hilir
+2.15957	100.80949	6	Restaurant	Toko Hoky	Jl. Merdeka No.68 B
+2.15957	100.81081	42	Beauty and barber	Fanbase Fuji Utami	Jalan Bahagia 109
+2.15958	100.80801	17	Government office	Kantor Bpkad badan Pengelola Keuangan & Aset Daerah Kab.rohil	Jalan Merdeka 1
+2.15958	100.80878	38	Cafe	Kedai Kopi LABU AE	Jl. Mawar No.651
+2.15958	100.80912	2	Restaurant	Teman Ngopi	Jl. Merdeka
+2.15960	100.80949	14	Shop	Lh Store	Jalan Merdeka No.Kelurahan
+2.15961	100.80798	6	Government office	Kantor Lama Bupati Rokan Hilir	Jalan Merdeka Bagan Kota Bangko
+2.15961	100.80841	39	Restaurant	Ayam Bakar Basah Mbak Mul	Jalan Merdeka Riau
+2.15962	100.80363	36	Government office	KP2KP Bagansiapiapi	Jl. Pelabuhan Baru No.9
+2.15962	100.80687	17	Beach	Pantai Lagoi, Pulau Bintan	Rokan Hilir
+2.15964	100.81360	51	Other places	Baznas Rokan Hilir	Jln.pahlawan Kota Bagansiapiapi,Rokan Hilir
+2.15968	100.80902	46	Restaurant	Kwetiau Al.El	halaman kantor DPRD lama, Jl. Merdeka
+2.15968	100.80942	5	Shop	Toko Mega Jaya Furniture	Jl. Merdeka No.53-55E
+2.15969	100.80762	30	Government office	Bagian Bina Kesejahteraan Rakyat Sekretariat Daerah Kab. Rokan Hilir	Jalan Merdeka 48
+2.15970	100.80504	41	Cafe	Kedai Kopi AHU	Jl. Pelabuhan Baru No.8
+2.15970	100.80946	34	Restaurant	Ampera Putra Minang	Jl. Merdeka No.61
+2.15971	100.80775	3	Shop	Jj Frozenfood/Jj Ponsel	Jl. Perwira
+2.15973	100.80921	33	Cafe	Duwa Coffee	Jl. Merdeka No.79
+2.15974	100.80642	43	Sport	SEGA Playground & Cafe	Jalan Perniagaan 10B
+2.15976	100.80939	47	Cafe	Snowy Haven	Jl. Merdeka No.49 B
+2.15978	100.80775	27	Shop	Palapa Ponsel	Jl. Merdeka
+2.15982	100.80700	40	Other places	Bangko pusako	BANK NEGARA INDONESIA-Bagan Siapi-API, Jalan Merdeka 18
+2.15984	100.80759	6	Shop	Lucky Ponsel	Jl. Merdeka No.61
+2.15985	100.80756	7	Cafe	Blue Ocean Cafe	Jln. Merdeka
+2.15986	100.80888	24	Government office	kantor dpmptsp	Jl. Merdeka No.8F
+2.15987	100.80772	24	Shop	Plaza HP	Jl. Merdeka No.27b
+2.15988	100.80723	4	Restaurant	SSFC Fried Chicken	Jalan Merdeka Kelurahan Bagan Kota
+2.15988	100.80988	11	Cafe	Kedai Kopi WIRA	Rokan Hilir
+2.15991	100.80680	9	Shop	Toko Payung Mas	Jl. Merdeka No.8B
+2.15993	100.80885	22	Government office	Kantor Kelurahan Bagan Kota	Bagan Timur Bangko
+2.15994	100.80724	12	Cafe	Da Jia Kopitiam	Jl. Merdeka Kelurahan No.17B
+2.15994	100.80846	4	Bank	Bank BRI	Jl. Merdeka No.43
+2.15994	100.80876	7	Government office	Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten Rohil	Jl. Mawar
+2.15995	100.80711	26	Restaurant	Toko Sahabat Bagansiapiapi	Jalan satria no 13 f bagankota
+2.15996	100.80658	11	Government office	Dekranasda Rokan Hilir	Jl. Merdeka
+2.15997	100.80785	6	Attraction	Dekranasda Rohil	Bagan Kota Bangko
+2.15998	100.80633	42	Other places	Galeri Rumah Tamadun	BANK NEGARA INDONESIA-Bagan Siapi-API, Jalan Merdeka 18
+2.15998	100.80633	43	Car and motorbike	Tama Yamaha	Garaha Yamaha Bagan Batu, KM 4
+2.16000	100.80854	6	Bank	BRI Cabang Bagansiapiapi	Jalan Merdeka 43
+2.16000	100.80984	29	Other places	Lembaga Bimbingan Belajar Smartgama	Jalan Pahlawan, Kelurahan No.96
+2.16001	100.80644	21	Restaurant	Pasar Pelita	Jl. Perniagaan
+2.16001	100.81015	43	Other places	Yayasan Perguruan Wahidin	Rokan Hilir
+2.16002	100.80779	34	Government office	Sinaboi, Bangko, Batu Hampar, Pekaitan	rokan hilir
+2.16005	100.80803	37	Other places	Bagan Kota, Bangko, Rokan Hilir	Rokan Hilir
+2.16007	100.80494	19	Hospital	Klinik Fatima	Rokan Hilir
+2.16009	100.81368	52	Other places	Puskesmas Rantau Panjang Kiri	Rokan Hilir
+2.16010	100.80920	33	School	Pengurus Sekolah Setiabudi	JL. Merdeka, No. 66-E, Bagan Hulu, Bangko
+2.16011	100.80700	27	Bank	Bank Bni Bagan Siapi-Api	Jl. Merdeka No.24
+2.16015	100.80991	30	Shop	Bank Prioritas Bagansiapiapi	Jl. Pahlawan No.Kelurahan
+2.16017	100.80729	7	Restaurant	Es Kolding Wak Ujang	Jl. Sentosa No.Kelurahan
+2.16026	100.80721	39	Shop	Kevin Fashion	Jl. Sentosa Kelurahan No.9b
+2.16032	100.80814	21	Church	GMI Bagansiapiapi	Jl. Aman
+2.16037	100.80527	24	Mosque	Masjid Muslimin	Rohil
+2.16042	100.80807	14	Church	Gereja Methodist	JL Aman, Bagan Kota, Bangko, 28911
+2.16043	100.80444	13	Hotel	Hotel indah	Jl. Syahbandar
+2.16048	100.80797	26	School	SD Methodist	Rokan Hilir
+2.16054	100.80749	17	Church	PKMI Gereja METHODIST bagan siapiapi	Rokan Hilir
+2.16065	100.80652	6	Shop	Andy Ponsel	Jl. Perdagangan No.Kelurahan
+2.16066	100.80868	26	Restaurant	Nature Cafe	Jl. Mawar No.47-651
+2.16072	100.80315	20	Hotel	Mahera Hotel Bagansiapiapi	jl.utama No.17 RT 007 RW 002 Kel.Bagan Barat
+2.16073	100.80666	28	Hotel	Wisma Dragon	Jl. Perniagaan Kelurahan No.30B
+2.16076	100.80202	17	Mosque	Mesjid Agung	Jalan Utama
+2.16078	100.80321	41	Other places	Kantor DPC Hanura ROHIL	Jalan Utama 47B
+2.16080	100.80857	27	Cafe	Baganjajanyuk	Jl. Merdeka
+2.16081	100.80018	4	Church	GKPI Bagansiapiapi	Jl. Utama
+2.16083	100.80405	5	Government office	Wan Dodi Rokan Hiilir	Rokan Hilir
+2.16084	100.80379	29	Government office	Kantor Camat Bagansiapiapi	Rokan Hilir
+2.16088	100.80787	45	Cafe	Kedai Kopi Jhon	Jl. Kelenteng
+2.16090	100.80170	15	Church	Sma Methodist Bangko	Rokan Hilir
+2.16090	100.80198	12	Government office	Kantor Imigrasi Kelas II Bagan Siapiapi	Gedung Nasional, Jl. Utama No.78
+2.16090	100.81090	15	Place of worship	Vihara Sakyamuni	Jl. Siak No.20 F
+2.16092	100.80147	51	Other places	Kantor Gp Ansor	Rokan Hilir
+2.16093	100.81005	23	Shop	Toko Pakar Parfum	Jl. Pahlawan No.Kelurahan
+2.16094	100.80666	20	Shop	Surya Ponsel	Rokan Hilir
+2.16100	100.85499	41	Other places	Bagan Timur	
+2.16103	100.80807	7	Place of worship	Klenteng In Hok Kiong	Jl. Aman
+2.16104	100.80389	39	Other places	Studio 38c	Jalan utama gg utama1 \nBagansiapiapi\nRokanhilir
+2.16104	100.80677	6	Shop	Charles Ponsel	Jl. Kelenteng
+2.16104	100.80733	31	Cafe	Kedai Kopi Bahagia	Jl. Kelenteng No.Kelurahan
+2.16104	100.81123	35	School	SD Negeri 004 Bagan Timur	Rokan Hilir
+2.16105	100.80619	25	Restaurant	Wies Bakery	Jl. Utama No.Kelurahan
+2.16110	100.80702	5	Pharmacy	Apotek Harapan Jaya	Jl. Sentosa
+2.16110	100.81317	31	Cafe	Cafe A Hanan A	Rokan Hilir
+2.16111	100.80801	18	Restaurant	Restoran Mikado	No. 3B, KelBagansiapiapi
+2.16116	100.80489	19	Government office	Gedung serba guna Kab.Rohil	Jalan Gedung Nasional
+2.16117	100.80661	5	Minimarket	Toko Obat Duta Harapan	Jl. Perdagangan No.40B
+2.16118	100.81461	36	Travel	Berkah Jaya Rentcar	Jl. Siak No.75
+2.16120	100.80994	23	School	TK TRISULA	Rokan Hilir
+2.16128	100.80743	26	Other places	IP Plaza	Jl. Perniagaan
+2.16132	100.80648	7	Restaurant	Rumah Makan Lubuk Idai	Jl. Perdagangan No.Kelurahan
+2.16133	100.80657	6	Restaurant	Toko Kue HH	Jalan Perdagangan, Kelurahan No.45 B
+2.16135	100.80493	32	Other places	SMAN1 BANGKO, Bagansiapiapi-Rohil	Rokan Hilir
+2.16136	100.80861	2	Cafe	Java Coffee	Rokan Hilir
+2.16139	100.80667	31	Restaurant	Mieso Bacok	Jl. Perdagangan No.Kelurahan
+2.16150	100.80701	42	Other places	Bank Riaukepri Bagansiapiapi	Jalan Perdagangan
+2.16157	100.80297	9	Mosque	Masjid Al Ikhlas	Rokan Hilir
+2.16169	100.80786	42	Other places	Kpu Rokan Hilir	Jl. Kecamatan Km. 4 Bagansiapiapi
+2.16170	100.80656	10	Cafe	Kedai Kopi Darman	Jl. Perdagangan No.77B
+2.16174	100.81000	-19	Gas station	Pertamini Digital	Jl. Pahlawan
+2.16176	100.80880	5	Hotel	Hotel Lion	Jl. Mawar Kel No.7
+2.16182	100.80723	6	Minimarket	Beyond Cell	Jl. Sentosa No.Kelurahan
+2.16187	100.80671	0	Clinic	Optik Matahari	Jl. Perdagangan No.68
+2.16190	100.80733	6	Shop	Mi Cell	Jl. Sentosa Kelurahan No.59
+2.16191	100.80811	67	Other places	credit / chas motor baru yamaha	ujung tanjung
+2.16199	100.80206	25	Cafe	KAMALNET	Jalan Imigrasi 2
+2.16205	100.80723	30	Shop	Redo Fashion	Jl. Sentosa No.Kelurahan
+2.16205	100.80761	25	Hotel	Bagan Siapi-api	Rokan Hilir
+2.16207	100.80774	31	Other places	Yayasan Marga Huang Bagansiapiapi	Rokan Hilir
+2.16208	100.80040	14	Restaurant	Sate Pakde Peni	Jalan Pulau Baru
+2.16208	100.80598	31	Restaurant	Mie Tiau	Bar
+2.16210	100.80762	8	Park	Taman Kota	Jalan sentosa
+2.16210	100.80898	13	Place of worship	Vihara Buddhasasana	Jl. Sumatera
+2.16214	100.80396	56	Other places	SDN 006 Bangko	Rokan Hilir
+2.16214	100.80878	4	Bank	Bank Syariah Indonesia KCP Bagan Siapiapi	Jl. Mawar No.1
+2.16217	100.80666	5	Restaurant	Ang Kau Ban	Jl. Perdagangan
+2.16220	100.80664	38	Pharmacy	Apotik Rokan Jaya	Jl. Perdagangan
+2.16222	100.80700	46	Shop	Vanness Cell 2	5R64+VRJBagan KotaKec
+2.16222	100.80809	24	Cafe	kedai kopi ofu	Jl. Sumatera
+2.16225	100.80795	59	Other places	Klinik Faizah	Dekat, Jl. Sumatera
+2.16227	100.80070	32	Restaurant	Ampera Mutiara Khas Minang	Jl. Sumatera Laut No.Kelurahan
+2.16228	100.80855	7	Restaurant	Rm. Ampera Minang	Jl. Sumatera No.Kelurahan
+2.16229	100.80721	5	Shop	Vannes Cellular	Jl. Sumatera
+2.16231	100.81061	24	Hotel	hotel kent	Jl. Bawal
+2.16232	100.80650	27	Restaurant	Kedai Kopi Bali	Bar
+2.16233	100.80527	1	Cafe	Coffee Uyang Bagan	Jl. SGB No.26
+2.16233	100.80772	6	Church	Gereja GPI Balam Km 21	Jl. Lintas Sumatera-Riau Balam Km 21, Kec. Bangko Pusako
+2.16233	100.80772	9	Health	Apotek dan Laboratorium Temah Mulyo	JL. Lintas Sumatera KM 4, Bahtera Makmut Kota, Bagan Sinemba
+2.16234	100.80218	65	Beauty and barber	Pangkas Idola	Jl. Sumatera No.Kelurahan
+2.16236	100.80475	39	Other places	Cucian Motor 88 (Depan Smpn 1 Bangko)	Jalan sumatera laut
+2.16237	100.80856	5	Clinic	Optik Asean	Jl. Sumatera No.75, E No.Kelurahan
+2.16238	100.80798	8	Restaurant	Pasar Buah dan Bakery Papa dan Mama	Jl. Sumatera
+2.16241	100.80663	3	Cafe	Kedai Kopi Asim	Jl. Perdagangan No.81b
+2.16241	100.80976	23	Restaurant	Pasar Datuk Rubiah	Jl. Sumatera
+2.16242	100.80740	7	Hotel	Wisma Sriwijaya	Jl. Sumatera No.Kelurahan
+2.16243	100.80676	12	Cafe	Kedai kopi CLASSIC	Jl. Sumatera
+2.16243	100.80704	37	Cafe	Kedai Kopi Ataw	Rokan Hilir
+2.16244	100.80685	5	Sport	Toko Sepeda SUNLI	Jalan Sumatera 7
+2.16253	100.80007	48	Other places	Pujasera	Jl. Pulau Baru
+2.16258	100.80669	26	Cafe	Kedai Kopi ASEAN	Bagan Kota Bangko
+2.16267	100.80460	18	School	SMP Negeri 1 Bangko	Jl. Sumatera Laut
+2.16279	100.80673	50	Other places	Yayasan Marga Lie Bagansiapiapi	Jl. Perdagangan No. 86
+2.16280	100.80780	58	Other places	Karaoke Ktv Family	Jl. Bintang No.5
+2.16283	100.80324	16	Church	Gereja HKBP Rumbai	Rokan Hilir
+2.16293	100.80658	4	Cafe	Warkop Baa	Jl. Perdagangan No.Kelurahan
+2.16311	100.80782	7	Restaurant	Rumah makan Pak Nayan	Jl. Bintang No.Kelurahan
+2.16317	100.80348	16	Church	HKBP Resort Bagansiapiapi	Rokan Hilir
+2.16333	100.80659	11	Cafe	B'Kafe	Jl. Perdagangan No.127
+2.16337	100.80784	39	Beauty and barber	Vida Salon	Jl. Bintang No.Kelurahan
+2.16340	100.80668	3	Cafe	Kedai Kopi Gang Mangga	Jl. Perdagangan
+2.16341	100.80499	4	School	SMA Muhammadiyah Bagansiapiapi	Jl. SGB
+2.16352	100.80659	14	Restaurant	Warkop Markas Net Cafe & Minzi Pao	Jalan Perdagangan 131
+2.16360	100.80745	11	Hotel	Jia Xiang Hotel (Hometown)	Bagansiapiapi, Riau
+2.16367	100.80669	28	Restaurant	Kwetiaw Siong	Jl. Perdagangan No.110
+2.16384	100.81023	9	Shop	Putra Accessories	Jl. Pahlawan No.23F
+2.16385	100.80787	46	Shop	Fhatil jaya	Jl. Bintang No.7-59
+2.16390	100.80795	28	Restaurant	Warung Podomoro	Jl. Bintang
+2.16403	100.80024	10	Restaurant	Cave A6 Asix	Jl. Pulau Baru B
+2.16438	100.80658	63	Beauty and barber	Sisi Salon	Jl. Perdagangan No.Kelurahan
+2.16447	100.80061	58	Other places	PLTD PLN Bagansiapiapi	Jl. Pulau Baru
+2.16448	100.80672	23	Cafe	Quin Cafe	Jl. Perdagangan No.140-144
+2.16455	100.80888	36	Cafe	Kopi Awie 88	Jalan Satria No.Kelurahan
+2.16490	100.80656	33	Cafe	KOPITIAM de_LAPAN	Jl. Perdagangan E No.181
+2.16494	100.81023	15	Cafe	Kedai Kopi Kak Rita	Jalan TANGKO
+2.16503	100.81165	27	Shop	Rumah Mode ArRos	Jl. Satria No.Kelurahan
+2.16513	100.80672	8	Hotel	Hotel Mulia	Jl. Perdagangan No.158
+2.16516	100.80665	25	Restaurant	Kari Peng Le-Ha	Jalan Perdagangan No 191, West Bagan, RT./RW/RW.019/005
+2.16517	100.81018	17	Shop	Cafe Abu Bakar Bagansiapiapi	Rokan Hilir
+2.16525	100.81020	7	Restaurant	Cafe Abubakar	Jl. Pusara Hilir No.45, RT.03/RW.01
+2.16526	100.80679	5	Shop	Toko Audio Music Elektronik	Jl. Perdagangan Kelurahan No.160 E
+2.16598	100.81033	26	Restaurant	Rumah Brownies Al-Fazza	Jalan Pusara 16
+2.16611	100.80661	32	Church	Kelenteng Marga GUI 魏 & Marga Niu 粱	Jl. Perdagangan
+2.16617	100.80741	8	Restaurant	Rumah Makan Hai Bian Cu	Jl. Sedar
+2.16688	100.80370	27	Church	GBKP Bagansiapiapi	Jl. Toba Gg.Sempurna
+2.16710	100.80582	43	Hotel	Hotel megagoh	Jl. SGB
+2.16737	100.80663	13	Cafe	Heci	Jl. Perdagangan No.273e
+2.16783	100.81028	9	Cafe	Kodai Kopi Tekonang	Jl. Pusara Hilir No.Kelurahan
+2.16800	100.80739	7	Shop	Tony Stone	Jl. Sedar No.139E
+2.16802	100.80798	11	School	SMA Bintang Laut Bagansiapiapi	Jl. Bintang Bagansiapiapi
+2.16849	100.80805	14	Church	GBI	Rokan Hilir
+2.16954	100.81448	44	Restaurant	Gembira Rumah Makan	Nariba Plaza, JL Bintang Hillir
+2.17065	100.80881	38	Other places	Keraton Alfarabi	Jalan Jambu 9
+2.17079	100.80860	12	Hospital	Puskesmas Bagansiapiapi	Jalan Jambu 22
+2.17079	100.81067	6	Mosque	Taqwa Muhammadiyah Mosque	Jl. Pusara Hilir
+2.17094	100.80710	50	Other places	Kantor Pemasaran & Iklan Posmetro Rohil	Jalan Jambu Nomor 67 A
+2.17368	100.80678	61	Other places	Posmetro Rohil	Jl. Jambu
+2.17677	100.80838	44	Shop	Rumah hijau bintang	Jl. Bintang No.445
+2.18186	100.81160	73	Other places	Tasya Gultom Alfa scorpii	Bangko kanan
+2.18387	100.81220	39	Other places	Jaya88 Rent Car	Jalan Pusara Hilir
+2.18810	100.81235	36	Other places	Polsek Bangko Pusako	Rokan Hilir
+2.19237	100.81271	39	Minimarket	Kios Wawan KMP	Jalan, RT.1/RW.1
+2.19312	100.81467	35	Other places	Pesantren Hamalatul Quran Riau	Rokan Hilir

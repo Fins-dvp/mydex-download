@@ -1,0 +1,429 @@
+1.70140	128.01648	3	Church	Gereja Elim Tanjung Niara	Tanjung Niara
+1.70145	128.00693	14	Restaurant	Rumah Makan Medan	Jalan Trans Halmahera Utara
+1.70145	128.00896	15	Church	GSJA Air Hidup Tobelo	Mahia
+1.70174	128.01546	6	Shop	Pt.makmur Utama Kencana Tobelo	Desa Tanjung Niara Kec Tobelo Tengah Dusun 2 RW 04 RT 05
+1.70194	128.01210	38	School	Pondok Karmel	Unnamed Road
+1.70200	128.01718	11	Government office	Kantor Desa Tanjung Niara	Jalan A Hueting
+1.70220	128.01938	10	Beach	Pantai Tanjung Niara Wosia	Gosoma
+1.70230	128.01404	7	Church	Gereja Elim Eden Tanjung Niara	Halmahera Utara
+1.70235	128.01216	12	Church	GMAHK Jemaat Agape Mahia Tobelo	Mahia, Tobelo Tengah, Kab Halmahera Utara, Maluku Utara
+1.70273	128.01416	15	School	SD GMIH Wosia	Jl. Villa Hermosa
+1.70288	128.02121	6	Church	Gereja GMIH Genesaret Tanjung Niara	Desa Tanjung Niara
+1.70304	128.01031	17	Government office	Puskesmas Tobelo Timur	Halmahera Utara
+1.70324	128.00546	43	School	STIKES	Halmahera Utara
+1.70334	128.00533	16	Church	Gereja GMIH Betlehem Wosia Tobelo	Wosia
+1.70390	128.01471	12	School	Smp Negeri 6 Halmahera Utara	Halmahera
+1.70399	128.01033	20	Shop	Chello Laundry	Lorong SPBU Wosia Tobelo Tengah
+1.70514	128.01369	37	Other places	Smp n 6 Halut	Mahia
+1.70576	128.00572	10	Church	Gereja Sion WKO	Desa WKO
+1.70588	128.00482	55	Other places	Desa Wko	Halmahera Utara
+1.70625	128.00861	42	Travel	Lion Tobelo	Halmahera Utara
+1.70630	128.00674	7	Church	Gereja Efata Wko	WKO
+1.70640	128.01001	-14	Gas station	SPBU Wosia	Mahia Central Tobelo
+1.70641	128.00555	57	Other places	Lapangan WKO	Halmahera Utara
+1.70642	128.00874	8	Car and motorbike	Cv. Lion Honda motor	Wosia
+1.70644	128.00984	18	Shop	Patramart Tobelo	Patramart Wosia
+1.70645	128.01003	-6	Gas station	PERTAMINA	Halmahera Utara
+1.70654	128.00723	24	Cafe	Kedai Ayla	Halmahera Utara
+1.70654	128.00978	6	Cafe	Coffee Daily	Samping Patramart
+1.70657	128.01321	22	Restaurant	Kedai Glevin	Halmahera Utara
+1.70661	128.00778	9	Restaurant	RM Tarakani	Desa WKO
+1.70665	128.00719	8	Restaurant	Patra Mart	Kompleks SPBU Tobelo
+1.70667	128.01027	16	Restaurant	RM Barokah 99	Halmahera Utara
+1.70670	128.00697	7	Restaurant	Patra Mart	Kompleks SPBU Tobelo
+1.70672	128.00856	15	Bank	Saro Nifero Credit Union Tobelo	Halmahera Utara
+1.70680	128.00583	15	Beach	Pantai Weluang Saumlaki Olilit timur	saumlaki olilit timur
+1.70684	128.01666	46	Shop	Frozen Food Tobelo	Lorong SD Inpres Wosia
+1.70696	128.01198	42	Shop	Victoria Photo Copy	Halmahera Utara
+1.70716	128.01189	1	Hotel	Bryken Hotel	Wosia, Tobelo Tengah
+1.70720	128.01010	34	Shop	Anugerah Motor & Cake	Jl. O.sasingen
+1.70721	128.01288	37	Other places	Apotik Sehat Dr.devie WKO Tobelo Halmahera-Utara	Jalan P Bangidjo 1
+1.70736	128.01250	55	Beauty and barber	Clairen Salon	Jl. Villa Hermosa
+1.70741	128.01016	34	Other places	Von Valka pet shop	Halmahera Utara
+1.70751	128.01273	28	School	SD Impres Wosia	Halmahera
+1.70753	128.01010	39	Other places	Vila Hermosa tobelo	Halmahera Utara
+1.70769	128.01242	19	Alfamidi	Alfamidi Wosia	Halmahera Utara
+1.70773	128.01456	55	Other places	Komplex Pang Mabo	Wosia
+1.70792	128.01038	11	Hotel	HOTEL Villa Hermosa	jln parayangan depan spbu wosia
+1.70793	128.01270	15	Church	Gereja Elim.Wosia-Tobelo	Halmahera Utara
+1.70811	128.01270	4	Church	Gmih Jemaat Elim Wosia	Wosia
+1.70859	128.00545	25	School	Sekolah Tinggi Ilmu Kesehatan Halmahera	jl WKO
+1.70895	128.00983	39	Other places	Vila Hermosa tobelo	Halmahera Utara
+1.70905	128.00511	19	Church	Gmih Pniel Wiko	Halmahera Utara
+1.70983	128.01492	27	School	SD Inpres 3 Wosia	Unnamed Road
+1.71043	128.00996	23	Shop	Toko Bangunan SENTOSA	O.Sasingan
+1.71048	128.01157	11	Sport	Pelabuhan TPI Tobelo	Halmahera
+1.71073	128.00504	17	School	Stikes Halmahera	jln. wko
+1.71085	128.01138	1	Government office	PLN Tobelo	Jalan Popoje Bangidjo
+1.71092	128.01251	14	Church	GPDi Embun Hermon	Halmahera Utara
+1.71101	128.00961	9	Church	Gereja GMIH Betlehem Wosia Tobelo	Wosia
+1.71101	128.01154	57	Beauty and barber	Joy Salon	Halmahera Utara
+1.71102	128.01201	8	Hotel	Hotel Kita	Halmahera Utara
+1.71120	128.00140	35	Church	GBI Yesus Itu Tuhan	Unnamed Road
+1.71123	128.00539	33	Other places	Given Meuble Tobelo	Halmahera Utara
+1.71125	128.00616	35	Other places	Laboratorium Klinik Prodia	jalan R. Tuhehay, Desa WKO, Kec. Tobelo Tengah, Kab
+1.71126	128.01389	37	School	SMP Negeri 3	Desa
+1.71133	128.00980	6	Church	Gereja GMIH Getsemani Wosia	Wosia
+1.71138	128.01144	17	Shop	Toko Sejahtera	Samping Kantor PLN
+1.71175	128.01109	17	Pharmacy	Apotik Cendrawasih	Wosia Central Tobelo
+1.71176	128.01552	20	Church	GPdI Mahanaim Wosia	WOSIA
+1.71178	128.00830	34	Restaurant	Toko Murrah Merriah	Lrg. Salak No.05
+1.71181	128.01099	16	Sport	MG SPORTS GYM fitness centre	Jalan Raya
+1.71203	128.01668	4	Government office	Kantor Dinas Kelautan dan Perikanan Kabupaten Halmahera Utara	Wosia Central Tobelo
+1.71206	128.01033	41	Other places	Golden Star Wosia	Jalan R Tuhehay
+1.71206	128.01120	14	Car and motorbike	PT. Nengmeypratama Malut Maluku - Hino Tobelo	JL. Popoje Bangijo
+1.71209	128.01106	4	Shop	Toko Mega Utama Tobelo	Jln wosia (DEPAN PEREMPATAN TPI) samping dealer Hino
+1.71231	128.01082	41	Other places	R.M Fe-Fin Wosia Tobelo	Halmahera Utara
+1.71232	128.01649	15	Sport	Pelabuhan TPI Tobelo	Halmahera Utara
+1.71233	128.01131	1	Hotel	Marahai Park Hotel	Jl. Kemakmuran
+1.71235	128.01205	11	Cafe	Aer Goraka TPI	Unnamed Road
+1.71244	128.01205	23	Cafe	Radifira Kafe and Karaoke	Halmahera Utara
+1.71250	128.01070	31	Restaurant	Rumah Makan Fe Fin	Gosoma Tobelo
+1.71253	128.01718	23	Government office	Pelabuhan Perikanan Pantai Tobelo	Halmahera Utara
+1.71263	128.01100	25	Restaurant	RM. MaEsaan Tinoor	Wosia
+1.71272	128.01387	71	Other places	Zok Tobelo	Jalan TPI, Wosia
+1.71286	128.01425	68	Other places	J&T Cargo Tobelo (SFI002A)	Jl. TPI Desa Wosia Kecamatan Tobelo Tengah
+1.71300	128.01059	11	Restaurant	RM Seafood Sumber Rejeki	Jln kemakmuran
+1.71312	128.01535	7	Church	Gereja Yesus Alfa dan Omega Tobelo	Jalan Tpi
+1.71324	128.01392	7	Church	GMAHK Jemaat Galilea	Jln TPI
+1.71331	128.01059	19	Restaurant	RM Seafood Joko Tingkir	Unnamed Road
+1.71346	128.00117	18	Government office	Pekuburan Islam Tobelo	Jalan Togutil Man Desa Gosoma Kec. Tobelo
+1.71358	128.01033	23	Bank	BANK Modern Express	Halmahera Utara
+1.71367	128.01027	14	Shop	Kantor Bpjs Tobelo	Halmahera Utara
+1.71369	128.00439	66	Other places	Aiden Bridal and Wedding Solution	Gereja Rehobot, Jl Kaliseratus Gosoma Barat Samping
+1.71375	128.00403	18	Church	Gereja Rehobot Jemaat Imanuel Gamsungi	Halmahera Utara
+1.71376	128.01141	32	Hotel	Penginapan Pipin Lestari	Jl. Kemakmuran
+1.71387	128.00429	3	Church	Gedung Gereja Rehobot Tobelo	Unnamed Road
+1.71390	128.01041	22	Shop	Ezara Petshop	Kompleks ruko sektor 7, Jln kemakmuran No.Desa blok Aa
+1.71392	128.01050	27	Other places	Dokter Ponsel	JL. Kemakmuran Pondok Salak Wosia
+1.71397	128.01033	42	Other places	Wosia Kantor Pajak	Wosia Kantor Pajak
+1.71449	128.01004	2	Government office	Kantor Pelayanan Pajak Pratama Tobelo	Tobelo
+1.71453	128.01346	6	School	Smks Nusantara Tobelo	JL. BELAKANG PLN TOBELO
+1.71556	128.01021	13	Bank	Bank BRI Cabang Tobelo	Jl. Raya Trans Halmahera
+1.71589	128.01059	46	Other places	BFI Finance Tobelo	Jl. Kemakmuran
+1.71593	128.01056	8	Bank	PT BFI Finance Indonesia Tbk Cab Tobelo	Jalan Komplek PLN
+1.71607	128.00966	3	Church	Gereja Bethany	JL. Raya Wosia. KM 1
+1.71671	128.01103	12	Government office	Kantor Desa Rawajaya Tobelo	Rawajaya
+1.71675	128.01076	19	Church	Gereja Kalvari Betlehem Tobelo	Wosia
+1.71679	128.01038	14	Hotel	Wisma Mulia	Halmahera Utara
+1.71695	128.01056	47	Travel	Media 69 Travel	Jl. Kemakmuran
+1.71704	128.00647	50	Other places	PT Firma Agung Tobelo X.100	Halmahera Utara
+1.71725	128.01224	39	Other places	Maloha fotostudio	Jl. Pasar Blakang
+1.71759	128.00491	14	Bank	Bank BRI Tobelo [5225]	Gosoma
+1.71761	128.00493	40	Restaurant	Coto Makasar Marimoi	Marimoi Tobelo
+1.71762	128.01050	34	Shop	Toko Tumanurung Gowa Cell	Jl. Kemakmuran
+1.71793	128.00793	24	Hotel	Greenwosia new	Jl. KH. Ahmad Dahlan
+1.71799	128.00343	39	Other places	MA Alkhairaat Tobelo	PDAM Road
+1.71805	128.00362	47	Other places	MTsS AlKhairaat Tobelo	Pertokoan Sriwijaya Buana 1, 1°43'05.0N 128°00'13., Jl. Sriw
+1.71823	128.00777	19	School	Mis Muhammadiyah Tobelo	Jl. KH. Ahmad Dahlan
+1.71831	128.01060	12	Government office	KPPN Tobelo	Jalan Kemakmuran
+1.71835	128.00401	27	Other places	Ponpes Alkhairaat	Halmahera Utara
+1.71835	128.01279	13	Bank	BRI Unit Tobelo	Jl. Sinar Mas
+1.71835	128.01279	33	Other places	PLTD Tobelo	Desa rawajaya , Pltd tobelo
+1.71843	128.01045	40	Other places	Kantor Pelayanan Perbendaharaan Negara Tobelo	Jl. Kemakmuran
+1.71856	128.01230	18	Government office	Kantor Pertanahan Kabupaten Halmahera Utara	Jl. Kamp. Baru PLN
+1.71867	128.00504	36	Other places	Gereja Siloam Baru Gosoma	Desa Gosoma Kecamatan Tobelo,Kab.halmahera Utara
+1.71874	128.01204	19	Mosque	Masjid Al-Muhajirin	Jl. Kampung Baru
+1.71889	128.01526	41	Other places	Pelabuhan Container Tobelo	Halmahera Utara
+1.71894	128.01509	66	Sport	Container Ship Port	Halmahera Utara
+1.71895	128.01074	38	Restaurant	Saskara Kopi Paste	Gosoma Tobelo
+1.71907	128.01080	41	Shop	Monstarica Country	Jln. Kemakmuran
+1.71912	128.01085	23	Shop	Blackbox Tobelo	Jl. Kemakmuran
+1.71922	128.01007	41	Other places	Berkat Studio Foto	Jln Sengkanaung Tobelo
+1.71926	128.01085	8	Cafe	Dean Cafe & Resto Tobelo	jln. sengkanaung no.444 (tk. berkat jaya) lantai 2&3
+1.71927	128.00972	43	Shop	Konter Miravelle Cell - Servis & Aksesoris HP	Depan Pasar Modern, Jl Sengkanaung
+1.71928	128.00951	11	Shop	Pasar Modern Tobelo	Jalan Sengkanaung, Halmahera Utara 97762, Indonesia
+1.71929	128.01036	7	Hotel	Penginapan Gloria Tobelo	Jl. Sengkanaung
+1.71933	128.00993	29	Shop	R&R Collection	Jl. Sinar Mas
+1.71935	128.00975	32	Other places	Home Shopping Japan Center's 49	Jalan Sengkanaung Tobelo, Samping Pegadaian
+1.71939	128.01027	31	Restaurant	Rm Mutiara gosoma	Jl. Sengkanaung
+1.71940	128.00844	37	Restaurant	Coto makassar dua putri	Halmahera Utara
+1.71943	128.01106	23	Restaurant	Warung Lesehan Ibu Ida	Jl. Kemakmuran
+1.71945	128.01054	29	Hotel	Penginapan Indah Fanny	Unnamed Road
+1.71951	128.00986	20	Shop	Optik Mandiri	Jln Sengkanaung, Depan Pasar Moderb
+1.71951	128.01001	5	Shop	R&R Solution	Jl. Sinar Mas No.10-12
+1.71953	128.00655	28	Shop	Bella Store Tobelo	Jl. KH. Ahmad Dahlan
+1.71957	128.00859	19	Restaurant	Dean bakery and resto	Jl. Sengkanaung No.444
+1.71961	128.01160	41	Other places	Toko Mitra Tani	Jl. Pasar Blakang
+1.71970	128.01021	25	Shop	Fortune Cellular	JL.KEMAKMURAN - TOBELO
+1.71974	128.00436	28	School	SMK Islam Tobelo	Jl.kuburan Cina
+1.71974	128.01009	16	Shop	50cent Celluler Tobelo	Jln. Sinar Mas Gosoma
+1.71976	128.01115	21	Cafe	De Coffee	Jl. Pasar Blakang
+1.71978	128.01013	28	Shop	New Bombay Textile	Gosoma Tobelo
+1.71982	128.01355	48	Other places	Terbit Penginapan	Halmahera Utara
+1.71986	128.00511	35	School	SD Islamiyah I Tobelo	Halmahera Utara
+1.71989	128.00993	18	Shop	sumber ponsel	Jalan Ruko Sinar Mas
+1.71989	128.01088	17	Hotel	Wisma Salsabila, Tobelo, Halmahera Utara	Halmahera Utara
+1.71990	128.01105	49	Beauty and barber	Arthena Barbershop	Jl. Kemakmuran
+1.71992	128.01016	16	Shop	Bulan Indah 77 Cell	Halmahera Utara
+1.71998	128.01122	28	Car and motorbike	Hasjrat Abadi Tobelo TOYOTA dan DUNLOP	Jl. Kemakmuran
+1.72003	128.01103	38	Hotel	Hj Sioen Guest House	Jalan H. Simange
+1.72005	128.01100	13	Health	Klinik Dokter Hengky	Jl. Kemakmuran
+1.72010	128.00471	33	School	SMP Islam Tobelo	Gosoma (Smp ISLAM Tobelo)
+1.72010	128.01122	39	Other places	Lion Parcel - Niamara	Jl. Bhayangkara,Gamsungi
+1.72031	128.00745	16	Mosque	Masjid Nurul Yaqin	Jl. Kejaksaan Belakang Kantor KUA Tobelo
+1.72038	128.01019	35	Shop	Central Phone	Jl. Sinar Mas
+1.72040	128.01128	40	Sport	Lion Parcel Tobelo	Jl. Kemakmuran, Rawajaya
+1.72045	128.01109	26	Church	GBI Yesus Itu Tuhan	Jl. Kemakmuran
+1.72049	128.01031	54	Beauty and barber	Yopie Salon	Gosoma Tobelo
+1.72052	128.00969	22	Hotel	Grand Bali	Tobelo Halmahera Utara Maluku
+1.72058	128.01019	27	Shop	Serba Motor	Gosoma Tobelo
+1.72061	128.00922	43	Car and motorbike	Toko/bengkel Ayu Motor Tobelo	jl.puskesmas desa gosoma kab.tobelo - halmahera utara
+1.72073	128.00980	9	Hospital	Puskesmas Tobelo	Gosoma Tobelo
+1.72084	128.01030	53	Other places	The Boss Karaoke & Bar	Jl. Sinar Mas
+1.72089	128.01016	32	Shop	Kitty Cell	Jln. Sinar Mas, Gamsungi, Tobelo
+1.72090	128.00728	21	Beach	Kupa-kupa Beach	Desa kupa-kupa
+1.72091	128.01323	41	Other places	Pelabuhan Container Tobelo	Halmahera Utara
+1.72094	128.00243	27	Church	Gereja Rehobot	Jl. PDAM
+1.72096	128.01114	23	Bank	Bank Mega	Jl. Kemakmuran
+1.72108	128.00844	33	Hotel	Penginapan Subaim	Unnamed Road
+1.72108	128.01129	12	Bank	Bank Mandiri Tobelo	Jl. Kemakmuran No.345
+1.72115	128.00226	46	Other places	Kantor PDAM tobelo	Halmahera Utara
+1.72136	128.01076	10	Restaurant	HOKY Supermarket	Gosoma Tobelo
+1.72145	128.01326	19	Shop	Toko Bulan Indah	Jl. Sultan Hasanuddin
+1.72158	128.01332	38	Other places	CV .Venus Dist,Tobelo	Jl Hasanudin,Rawajaya,Tobelo
+1.72160	128.01009	19	Restaurant	MC. Chokent Bakery	Halmahera Utara
+1.72161	128.00818	26	Restaurant	Mie Gajah Mungkur	Gosoma Tobelo
+1.72163	128.00612	16	Bank	Pt. Bank Perkreditan Rakyat Bobato Lestari	Halmahera Utara
+1.72164	128.01160	40	Restaurant	Galaxy Mart	Jl. Kemakmuran Tobelo
+1.72166	128.00790	54	Other places	Lapangan Hibualamo	Kompleks Hibualamo
+1.72168	128.01195	3	Restaurant	Resto Kampoeng Planet	Halmahera Utara
+1.72169	128.01189	7	Restaurant	Kampoeng Planet. Galaxy Mart	jln.kemakmuran tobelo
+1.72172	128.01137	58	Other places	Kiki Koko Studio Foto	Jl. Kemakmuran
+1.72177	128.00438	13	Cafe	OZ Cafe Tobelo	Halmahera Utara
+1.72177	128.00438	28	Restaurant	Kantin Gratis Anak Yatim Ponpes Alkhairaat Tobelo	Halmahera Utara
+1.72177	128.00438	29	Cafe	Abugunungbox Coffeeshop	Gosoma Kel., Tobelo, Halmahera Utara, Indonesia
+1.72177	128.00438	35	Other places	Carmel Computer Tobelo	Gosoma Kel., Tobelo, Halmahera Utara, Indonesia
+1.72177	128.00438	54	Other places	Kao	Gosoma Kel., Tobelo, Halmahera Utara, Indonesia
+1.72180	128.00226	8	Sport	Acos Gym	Jl. PDAM
+1.72185	128.00407	66	Beauty and barber	Jj Beauty Studio	Gosoma
+1.72191	128.00496	47	Car and motorbike	FEBRI Suzuki Malut	Desa Gosoma Kec. tobelo Kab. halmahera Utara
+1.72199	128.00490	20	School	SD GMIH 3 Tobelo	Jl. PDAM
+1.72200	128.01149	6	Shop	Rajawali Elektronik	Gosoma Tobelo
+1.72213	128.00140	32	Other places	SMP PGRI Tobelo	Jln. Pekuburan Cina Tobelo
+1.72227	128.00755	38	Hotel	Rumah Dinas KPPN Tobelo	Halmahera Utara
+1.72229	128.01154	5	Bank	BNI KLN Tobelo	Jl. Kemakmuran No.46
+1.72230	128.00832	32	Other places	Dido Computer Tobelo	Jl. Halu, Desa Gosoma (Depan Gereja Tua)
+1.72245	128.00464	51	Other places	DPC Partai Demokrat Halmahera Utara	Halmahera Utara
+1.72253	128.00545	33	Hotel	JJ Guest House	Jln. PDAM
+1.72255	128.01241	41	Other places	Pasar Rawajaya Tobelo	Halmahera Utara
+1.72261	128.00223	28	Restaurant	Tampa Makang BOS	Jalan Pam, Halmahera Utara 97762, Indonesia
+1.72262	128.00671	40	Car and motorbike	Gosoma Bengkel Extrime	Gosoma
+1.72263	128.01146	42	Shop	Konter Rezky Cell	Halmahera Utara
+1.72264	128.00922	22	School	SD Inpres Gamsungi	Gosoma
+1.72269	128.01248	29	Shop	Kreasi Hijab	Jl. Sultan Hasanuddin I
+1.72273	128.00995	16	School	AKBID Makariwo Halmahera Tobelo	Halmahera Utara
+1.72275	128.00203	19	Restaurant	Warung Makan Garuda	Jl. PDAM
+1.72282	128.00471	16	Church	Gereja Siloam Baru Gosoma	Jalan Halu
+1.72283	128.00975	33	Church	Tabernakel Church Tobelo	Lorong Hitam
+1.72288	128.01096	16	Church	Gereja Bethel Indonesia	Jln.Kemakmuran
+1.72293	128.00182	32	Other places	Koperasi ANDES	gosoma, belakang SMP PGRI jln PDAM
+1.72293	128.00916	21	Cafe	Sudut Hati Tobelo	Lorong Hitam
+1.72307	128.01152	19	Pharmacy	Apotek Pelita Farma Tobelo	Gosoma Kel., Tobelo, Halmahera Utara, Indonesia
+1.72307	128.01160	15	Clinic	Dr. Felix Gunarso, Sp.A	Tobelo
+1.72309	128.00171	8	Church	Gereja Bukit Kasih Baru Gosoma	Gosoma
+1.72321	128.01166	38	Shop	Toko Plastik Victory	Halmahera Utara
+1.72322	128.01093	50	Other places	Presiden Bioskop	Jalan Fron Kp
+1.72324	128.01102	14	Restaurant	Nasbag Ma'Udo	New Plaza NASBAG (nasi kuning bagadang) MANADO MA'UDO Kode P
+1.72324	128.01518	17	Government office	Kantor UPP Kelas III Tobelo	Halmahera Utara
+1.72349	128.00148	13	Church	Gereja GMIH Imanuel Gosoma	Jl. PDAM
+1.72356	128.01196	3	Restaurant	Sinar Harapan Mart	Jl. Kemakmuran
+1.72358	128.00966	20	Hotel	Gosom	Halmahera Utara
+1.72360	128.01204	47	Other places	Tobelo Halmahera Maluku Utara	Jl. Pasar Blakang
+1.72363	128.01161	34	Restaurant	Bakso Goyang Lidah	Gosoma Tobelo
+1.72363	128.01166	37	Restaurant	Bakso Mandalika	Halmahera Utara
+1.72368	128.01118	39	Other places	Apotek Senayan	Jalan huboto
+1.72373	128.01028	14	Hotel	Johana Hotel	Gosoma
+1.72376	128.01198	36	Beauty and barber	Valentine Salon	Rawajaya Tobelo
+1.72378	128.00816	37	School	PPA ID301 - Siloam Gosoma	Halmahera Utara
+1.72385	128.01176	18	Shop	Toko Maju Dop	Simpang empat pelabuhan tobelo, Jl. Kemakmuran
+1.72386	128.01291	25	Government office	Kantor Bantu Pelayanan Bea dan Cukai Tobelo	Jln Pelabuhan Tobelo
+1.72387	128.00226	31	Minimarket	Perusahaan Daerah Air Minum	Jalan Kubur Cina Gosoma Tobelo
+1.72389	128.00232	27	Pharmacy	Prima Farma Apotik	Jalan Kemakmuran
+1.72389	128.00232	28	Hospital	Rumah Sakit Umum Daerah Tobelo	Jalan Bhayangkara
+1.72389	128.00232	50	Other places	Presiden Bioskop	Jalan Fron Kp
+1.72391	128.01172	1	Government office	PLN Tobelo	Jalan Popoje Bangidjo
+1.72391	128.01172	19	School	LKP Kairos Akademy	Wari Tobelo Halmahera Utara
+1.72391	128.01172	28	Other places	Sekolah Manggala Perkasa	Jln. Wisma Hati Kudus, Desa Gosoma
+1.72391	128.01172	4	School	Rahai School	Halmahera Utara
+1.72391	128.01172	43	Other places	Smp BPD Ngeba Pasir Putih	Jln cempaka wangi,RT.04,RW.01.P.Putih
+1.72391	128.01172	47	Other places	Kreasi Cake	Jl. Pasar Rawajaya Tobelo Kab.Halmahera Utara
+1.72391	128.01172	69	Beauty and barber	Karen's Makeup Tobelo	Halmahera Utara
+1.72396	128.01251	17	Hotel	Penginapan Esterlina	Jl. Pelabuhan
+1.72397	128.01239	15	Bank	Bri Cabang Tobelo	Halmahera Utara
+1.72401	128.01163	39	Shop	Nabila Fashion	Jl. Kemakmuran
+1.72402	128.00987	57	Other places	Markas Pmi Halut	Halmahera Utara
+1.72403	128.00829	61	Beauty and barber	Pangkas rambut sumatra	Jl. Sinar Mas
+1.72406	128.01274	9	Shop	Konter Pelabuhan Tobelo	Jln. Pelabuhan Tobelo
+1.72409	128.00204	26	Restaurant	Mie Ayam & Bakso Wonogiri Mas Gimo	Jl. PDAM
+1.72426	128.00955	12	Church	GPdI NARWASTU	Jln. AR Nada Gosoma
+1.72426	128.01170	18	Pharmacy	Apotek Prima Farma	jl. Kemakmuran, Tobelo
+1.72442	128.00958	13	Hotel	Losmen kita	Jl. Karianga
+1.72447	128.01160	13	Restaurant	Rumah Makan Chokent	Halmahera Utara
+1.72449	128.01157	66	Other places	Rejeki Studio Foto	Halmahera Utara
+1.72450	128.00804	9	Cafe	Caffe Paddock	Desa Gosoma
+1.72451	128.00302	0	Gas station	Pertamina. PT - Depot Tobelo	Halmahera Utara
+1.72453	128.00328	24	Church	GSJA ISA AL MASIH Tobelo	Tobelo
+1.72456	128.01045	22	Hotel	Griya Bali	Halmahera Utara
+1.72459	128.00677	19	Sport	Lapangan Karianga	Karianga
+1.72460	128.01268	9	Mosque	Masjid At-Taqwa Dufa-Dufa Tobelo	Dufa-Dufa Pantai
+1.72463	128.01155	37	Shop	Toko Muda Mudi	Jl. Kemakmuran
+1.72477	128.01266	54	Other places	TIKI Tobelo	Angin Mamiri, Jl. Pelabuhan
+1.72478	128.01266	40	Other places	Distributor Halal Mart HNI HPAI Tobelo	Angin Mamiri, Jl. Pelabuhan
+1.72483	128.00970	23	School	SD Negeri 4 Tobelo	Halmahera Utara
+1.72485	128.00391	35	Other places	SD Islamiyah Tobelo	Jl. Pekuburan Cina Gosoma Tobelo
+1.72485	128.01335	32	Other places	Pelabuhan Speed Tobelo Morotai	Dufa-dufa
+1.72489	128.00793	34	Restaurant	Mie Ayam Mas Le	Gamsungi Tobelo
+1.72491	128.01163	34	Sport	Toko BAHAGIA Tobelo	Jl. Kemakmuran
+1.72494	128.00568	14	Mosque	Masjid Alhikmah Karianga	Jalan Lapangan Karianga
+1.72501	128.00108	70	Other places	Golden Star Pub	Jalan IA
+1.72501	128.00146	13	Cafe	My Home Cafe	Gamsungi Tobelo
+1.72502	128.01155	42	Travel	Travel Bahagia	Jl. Kemakmuran, Desa Gamsungi
+1.72510	128.00024	6	Car and motorbike	Wuling Kumala Tobelo	Ruko Gamsungi, Jl Lambouw, Desa
+1.72510	128.00827	14	Government office	Bpjs Kesehatan Halmahera Utara	Jln.karianga Gamsungi
+1.72521	128.00328	68	Car and motorbike	Aspol	Halmahera Utara
+1.72521	128.00664	16	Government office	BPBD Kab.halut	Jalan Kawasan Pemerintahan 1A
+1.72522	128.01152	32	Pharmacy	Ap. Halmahera Farma	Jl. Kemakmuran No.1
+1.72526	128.00786	40	Restaurant	RM. Maryam	Sungai Poso 54. Makassar
+1.72526	128.00919	60	Car and motorbike	Latansa Cuci Mobil	Halmahera Utara
+1.72528	128.00127	7	School	SLB Negeri Tobelo	Jalan Rsu
+1.72534	128.01167	33	Shop	Toko Sumber Bangunan	Hub Wa: O&I373O6&O34
+1.72535	128.01048	16	Government office	Sekretariat Bawaslu Kab. Halmahera Utara	Depan Masjid Agung Kota Tobelo
+1.72536	128.00990	39	Restaurant	Lapak Ngemil Tobelo	Jl. Karianga
+1.72541	128.01123	39	Car and motorbike	Toko Nusantara Motor Tobelo	Jl. Karianga Tobelo Desa Gosoma
+1.72548	128.01160	30	Shop	Sinar Mas Cellular	Jl. Kemakmuran
+1.72548	128.01164	39	Shop	Distro Blo Outlet	Samping Toko, Jl. Kemakmuran
+1.72550	128.00232	15	Pharmacy	Apotek Senayan	Gamsungi
+1.72550	128.00232	35	Other places	PT.Bank MalukuMalut Cab.Tobelo	Gamsungi
+1.72560	128.00633	9	Restaurant	Bunda Naufal Kitchen	Jl. Karianga
+1.72565	128.00285	39	Other places	Noni Soya (Soybean Milk)	Jl. Bhayangkara, Gosoma
+1.72565	128.01147	22	Shop	Optik International	Jln. Kemakmuran
+1.72568	128.01205	15	Beach	Dufa-Dufa Pantai, Tobelo - Maluku Utara	Halmahera Utara
+1.72572	128.00140	30	School	Akademi Kebidanan Makariwo	Halmahera Utara
+1.72577	128.01154	26	Shop	Gramedia	Gamsungi Tobelo
+1.72585	128.00998	40	Mosque	Masjid Raya Tobelo	Halmahera Utara
+1.72586	128.00998	18	Mosque	Masjid Agung Al-Amin	Desa Gamsungi
+1.72592	128.01137	50	Beauty and barber	Kings’s Studio Barbershop	Halmahera Utara
+1.72593	128.00354	18	Restaurant	RM Saskara	Aspol
+1.72594	128.00015	8	Church	Sentrum Lembah Kemuliaan Tobelo	Gamsungi
+1.72594	128.01138	40	Shop	Toko Prince	Jl. Kemakmuran
+1.72603	128.00841	29	Mosque	Masjid Nurul Fajri	Halmahera Utara
+1.72604	128.00444	30	Other places	Polsek Tobelo	jl.kawasan pemerintahan
+1.72610	128.01132	4	Pharmacy	Apotek Kimia Farma Tobelo	Jl. Kemakmuran
+1.72611	128.01016	15	Hotel	Wisma Cempaka Sari	Halmahera Utara
+1.72612	128.00595	35	Other places	Pengadilan Negeri Tobelo	Jalan Siswa
+1.72616	128.00421	23	Church	IFGF Tobelo	Jl. Bhayangkara
+1.72618	128.00899	25	Restaurant	Rumah Makan Barokah	Jalan Bhayangkara
+1.72621	128.00531	18	Church	Gereja Masehi Advent Tobelo	Halmahera Utara
+1.72622	128.00209	63	Other places	Gaprimas PT	Ds Gamsungi TOBELO
+1.72622	128.00938	42	Shop	Servis HP Tobelo - Casing Mania Tobelo	Jl. Sinar Mas, Gosoma, Kec. Tobelo, Kabupaten Halmahera Utar
+1.72623	128.00204	42	Shop	Gamalama Toko	Jl. Kemakmuran
+1.72636	128.00555	32	Pharmacy	Apotek EL RAFA	Unnamed Road
+1.72641	128.00938	36	Cafe	Kedai Kopi	Gamsungi Tobelo
+1.72650	128.00511	28	Other places	SMP Negeri 1 Halmahera Utara	Jln.Siswa
+1.72659	128.00937	22	Restaurant	Warung Bakso Pak Kumis	belakang masjid raya
+1.72664	128.00812	14	Government office	Balai Penyuluh Kb Kec. Tobelo	Halmahera Utara
+1.72670	128.01128	11	Shop	toko rejeki bangunan tobelo	JALAN KEMAKMURAN GAMSUNGI
+1.72670	128.01137	24	Restaurant	Waroeng Family	Jalan Kemakmuran
+1.72685	128.00189	12	Government office	Kantor Desa Gamsungi	Jalan Kampung Baru Aspol
+1.72690	128.00916	22	Shop	PT.Makassar Megaputra Prima - TDC Telkomsel Distribution Center Tobelo	Halmahera Utara
+1.72696	128.00706	54	Other places	Lapangan Hibualamo	Kompleks Hibualamo
+1.72698	128.00804	6	Government office	Kantor Camat Tobelo	Jl. Bhayangkara Kode Poa 97762
+1.72703	128.00941	36	Restaurant	Warung Makan Sop Saudara	Halmahera Utara
+1.72709	128.00890	46	Shop	Antiq Gallery	Jl. Bhayangkara
+1.72711	128.00981	29	Pharmacy	Apotik Ajawali	Halmahera Utara
+1.72711	128.00996	38	Other places	Rumah Nutrisi Morene	Jln.bhayangkara
+1.72715	128.00970	12	Shop	Konter HP Ratu 77 Ponsel	Gamsungi Tobelo
+1.72718	128.01025	17	Hotel	Hotel Meraksi Flower	Halmahera Utara
+1.72721	128.00993	18	Bank	Bank Syariah Indonesia	Gamsungi
+1.72724	128.00963	27	Restaurant	RM Arto Moro	Halmahera Utara
+1.72730	128.01054	4	Hotel	Juliana Hotel	Halmahera Utara
+1.72732	128.00990	26	Restaurant	Restoran Sari Bundo	Gamsungi Tobelo
+1.72734	128.01007	14	Restaurant	RM Barokah	Halmahera Utara
+1.72735	128.01018	20	Car and motorbike	Bintang Timur Motor	Jln Hibualamo
+1.72737	128.00781	63	Other places	Komando Rayon Militer (Koramil) Tobelo	Lina, Jalan
+1.72737	128.01132	2	Hotel	Bianda Hotel	Jalan Kemakmuran Tobelo Gamsungi Halmahera Utara
+1.72738	128.01025	42	Other places	JNE Express Tobelo	Jln.Bhayangkara,Gamsungi
+1.72746	128.01041	22	Hotel	President Hotel	Jalan MH Thamrin 59
+1.72752	128.00832	15	Cafe	Stunting Cafe Tobelo	Halmahera Utara
+1.72753	128.01105	45	Beauty and barber	Barbershop Pixma	Jalan Bayangkara
+1.72761	128.01117	39	Other places	Kantor Notaris	Halmahera Utara
+1.72763	128.01114	8	Restaurant	Kampoeng Planet. Galaxy Mart	jln.kemakmuran tobelo
+1.72774	128.00804	16	Hotel	Asrama Koramil Tobelo	Jl. Prajurit
+1.72814	128.01007	10	Mosque	Masjid Jami	Kampung Cina Tobelo
+1.72817	128.01085	14	Restaurant	Popeda Halmahera	Jl. Kemakmuran
+1.72821	128.00674	18	Beach	Lopon Beach,galela	Halmahera Utara
+1.72823	128.00195	54	Other places	Sekolah Kristen Tunas Anugerah	Halmahera Utara
+1.72824	128.01047	13	Hotel	Zhafira House	Pusat Kota Tobelo, Halut
+1.72843	128.01091	16	Restaurant	RM Podo Moro	kampung cina
+1.72854	128.01015	17	Restaurant	Kampong China Tobelo	Halmahera Utara
+1.72865	128.01100	49	Other places	PT Labrosco Yal	Halmahera Utara
+1.72884	128.01082	31	Restaurant	Bakso MENTARI Tobelo	Jl. sampulai
+1.72950	128.01085	13	Bank	Bank Maluku Tobelo	Jl. Kemakmuran Tobelo
+1.72970	128.00381	57	Beauty and barber	MGK Barbershop	MGK Barbershop, Kampung Baru Aspol
+1.72998	128.00995	36	Other places	Sinode GMIH	Halmahera Utara
+1.73004	128.00720	16	Church	Gereja Bethel Indonesia	Jln.Kemakmuran
+1.73006	128.01041	54	Other places	Smas Kristen Nusa Damai Posi-Posi Rao	POSI-POSI RAO
+1.73025	128.00784	37	Other places	PPA GMIH	Jalan Kemakmuran 7
+1.73027	128.00606	16	Restaurant	Kampong China Tobelo	Halmahera Utara
+1.73027	128.00607	17	Hotel	Seminari Menengah St. Yosep, Tobelo	Jl. Gonzalo-Gura Belakang-Kab. Halmahera Utara
+1.73032	128.01990	29	Beach	Pantai Kumo	Halmahera Utara
+1.73033	128.00798	33	Other places	Plasa Telkom Tobelo	Jln. RS Bethesda No. 5 Desa Gamsungi
+1.73052	128.00864	45	Other places	Sd Gmih 4 Tobelo	Jln RS. Bethesda
+1.73059	128.00586	17	Church	Gereja Bait-El Tobelo Gamsungi	Halmahera Utara
+1.73072	128.00984	14	Hospital	Rumah Sakit BETHESDA	Jln Kemakmuran
+1.73073	128.00984	7	Hospital	RS Bethesda Tobelo	Jalan Kemakmuran Gamsungi Tobelo
+1.73082	128.00369	20	Cafe	FLAPI	Jl. Z. Duan
+1.73082	128.01006	25	Beach	Pantai Pilawang	Halmahera Utara
+1.73085	128.01013	18	Hotel	Elizabeth Hotel	Jl. Kemakmuran
+1.73087	128.00844	30	Other places	SMA Kristen Tobelo	Jl. Rumah Sakit Bethesda Tobelo
+1.73090	128.01025	14	Hotel	Elizabeth Inn - Tobelo	Jl. Kemakmuran
+1.73118	128.00372	26	School	SD Naskat Bintang Timur	Halmahera Utara
+1.73118	128.00995	37	Pharmacy	Apotek AVIA	Jl. Kemakmuran
+1.73138	128.00627	18	Church	Gereja Katolik Santa Maria Tobelo	Gura Belakang
+1.73141	128.00978	22	Shop	Toko Taruna	Jl. Kemakmuran
+1.73155	128.00240	11	Church	GMIH Elim Damai Gura	Gura Belakang
+1.73156	128.00270	35	Other places	ISBOL	Av. Piraí,pasando el 3er anillo externo #31,32
+1.73166	128.00977	26	Sport	Club Nutrisi Marahai	Gura Tobelo
+1.73167	128.00424	42	Restaurant	Satu Hati Cafe & Resto	Desa Gura, jl. Gonsalo (Kompleks Gereja Katolik)
+1.73190	128.00616	16	School	Smp Katolik Bintang Laut Tobelo	Jl. Gonzalo Gura Belakang
+1.73207	128.00552	17	School	Tk Gonzalo Velozo	Halmahera Utara
+1.73216	128.00198	7	Church	Gereja Nita Tobelo	Tobelo
+1.73221	128.00786	13	Mosque	Masjid An Nur	Halmahera Utara
+1.73254	128.00894	54	Other places	Gura Muka	Jl. Kemakmuran
+1.73258	128.00911	14	Hotel	Bianda Hotel	Jalan Kemakmuran Tobelo
+1.73258	128.00911	3	Restaurant	Galaxy Mart Tobelo	JL. Kemakmuran Tobelo
+1.73277	128.00328	47	Church	Youth Hosanna Malut	Halmahera Utara
+1.73291	128.00835	41	Other places	Rmh Lya Litimi Gurdep Tobelo	Gura, Maluku Utara
+1.73349	128.00423	27	School	Tk elim gura	Halmahera Utara
+1.73366	128.00867	29	Cafe	Coffee Corner Tobelo	Jl. Kemakmuran No.61
+1.73437	128.00504	17	Beach	Pantai Kumo Tobelo	Halmahera Utara
+1.73459	128.00017	12	Restaurant	Poli Grand, Meeting Hall Tobelo North Halmahera	Mkcm, Tobelo
+1.73470	128.00468	30	Other places	SMK Gotong Royong Tobelo	Jl. Elim No.34
+1.73506	128.00410	2	Restaurant	Tempat Makan On the On The	Gura belakang
+1.73534	128.00032	61	Other places	Ruko poligrand	Halmahera Utara
+1.73535	128.00188	13	Government office	Dinas Satpol	Tobelo
+1.73540	128.00060	54	Other places	Kriya Meubel	RT.16/04
+1.73542	128.00620	23	Shop	StarCom	Jl. Elim No.9
+1.73550	128.00661	10	Church	Gereja Elim Gura	Jalan Elim
+1.73592	128.00626	22	School	SD Naskat	Jalan Desa Gura Tobelo
+1.73601	128.00485	5	Government office	Kantor Penyuluhan Pertanian Kab.Halmahera Utara	Jln.AMD No.3
+1.73603	128.01024	18	Beach	Tanjung Pilawang	Halmahera Utara
+1.73746	128.00676	27	Restaurant	Tobelo Networks	Halmahera Utara
+1.73751	128.00673	26	Shop	Paloma Tobelo	Halmahera Utara
+1.73765	128.00600	29	Restaurant	Rumah Makan Tinoor	Halmahera Utara
+1.73775	128.00720	5	Hotel	Greenland Hotel	GURA MUKA.JALAN SAMPING APMS TOBELO, TOBELO.HALMAHERA UTARA
+1.73807	128.00606	6	School	SD bertingkat Tobelo	Jalan Gura
+1.73809	128.00301	14	Church	Gereja GMIH Gloria Ngidiho	Halmahera Utara
+1.73815	128.01062	53	Other places	Sanggar Seni Dabiloha	Tanjung Pilawang, Desa Gura
+1.73843	128.01019	13	Restaurant	Resto Pilawang Indah	Tanjung Pilawang, Gura, Tobelo
+1.73855	128.00339	43	Other places	Jemaat Hilasmos, Gura	Halmahera Utara
+1.73858	128.00412	22	Restaurant	RM. Pesbukers	Gura Tobelo Gura Tobelo
+1.73891	128.00861	5	Beach	Pante Bowens	pante bowens
+1.73899	128.00920	5	Cafe	22 Caffe	Unnamed Road
+1.73935	128.00302	36	Church	Majelis Ta'Lim & Tpq Ar-Raudatul 'Ulum Alhabib Husen Albaar	Halmahera Utara
+1.73993	128.00142	3	Church	GPKDI Keluarga Allah Tobelo	Jl
+1.74376	128.00163	38	Other places	Mesjid Nur Sa'adah Kkgw	Halmahera Utara
+1.74407	128.00084	34	Other places	Kelapa Gading Wari	Kelapa GADING Wari
+1.74440	128.00089	39	Other places	Kompleks KKGW Halut	Wari MALUKU INDONESIA
+1.75000	128.00000	34	Other places	Kelapa Gading Wari	Kelapa GADING Wari

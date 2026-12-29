@@ -1,0 +1,484 @@
+-7.10069	112.71324	1	School	Indosmart Course	Jl. Taman Ilmu No.01
+-7.10100	112.75977	25	Mosque	Miftahul Jannah Mosque	Bangkalan
+-7.10111	112.76805	37	Other places	Gunung Colah	Bangkalan
+-7.10116	112.71540	29	Mosque	Masjid Nurul Hidayah	Jl. Makmun Bawah No.03
+-7.10161	112.71517	27	School	SDN Buluh	Bangkalan
+-7.10224	112.78552	36	Shop	Konveksi Pak Abdul	Bangkalan
+-7.10239	112.76165	40	Restaurant	Toko Meracang Ima	Bangkalan
+-7.10488	112.75156	26	Mosque	Masjid Agung Mulia	Bangkalan
+-7.10520	112.75231	31	Other places	MTS Agung Mulia	Dsn Jati Raya Desa
+-7.10610	112.79854	6	Restaurant	Rumah makan pajar sodiq	Jl. Raya Suramadu, RT.1/RW.2
+-7.10616	112.79814	14	Restaurant	RM. Tera' bulan (masakan khas madura) bangkalan	Jl. Raya ketengan no.69
+-7.10631	112.79937	67	Other places	PT Top Walet Indonesia	Bangkalan
+-7.10661	112.78767	66	Other places	Madrasah Al-Fatihiyah Dusun Sebarih	Petapan
+-7.10703	112.72623	33	School	LPPM UTM Offical	Jl. Raya Telang, Kamal
+-7.10833	112.71054	42	Other places	Kali Tellang	
+-7.10959	112.76598	50	Other places	Sanggra agung	Sanggra agung
+-7.11109	112.71267	34	Other places	Seha Residence Kamal Madura	Jl. Raya-Telang Kamal, Madura
+-7.11278	112.72500	54	Other places	Unit Kegiatan Kerohanian Kristen Trunojoyo Madura	Telang, Madura, Indonesia
+-7.11335	112.78713	29	School	Ponpes Fathul Huda Al-Qorrobiyah	JLN
+-7.11383	112.71268	64	Other places	Sekretariat HMI Cabang Bangkalan	Bangkalan
+-7.11434	112.71210	20	Government office	Perumahan Puri Telang Indah	Jl. Raya Telang No.KM 7
+-7.11476	112.78652	14	School	MTSS Al-Qorrobiyah	Jalan Temor Leke
+-7.11583	112.73360	40	Other places	Kali Bunta	
+-7.11604	112.78034	23	School	Pondok Pesantren Al Ihsani	Dsn keramat ds petapan kec labang
+-7.11692	112.79519	54	Other places	Terapi Pemandian Sumber Petapan	Jalan Raya Suramadu
+-7.11793	112.71500	50	Other places	G-Print Corner	Graha Kamal Permai Blok B6 No 3 Gili Timur
+-7.11857	112.77160	17	School	Yayasan pendidikan sosial AL-Asy'ary	Pangloros,Ba'engas,kec.labang,Bangkalan
+-7.11857	112.77160	19	Shop	Toko Alaskenik	Pertigaan Labang Menuju UTM
+-7.11857	112.77160	8	School	PPs Raudlatul Ulum Suramadu	Kh moh noer morkepek ba'engas labang bangkalan
+-7.11857	112.77160	9	School	Madrasah Roudlotul Hidayah	Kwanyar
+-7.11858	112.77151	21	Restaurant	Kebab Briboz	Cungker, Sukolilo Bar., Kec. Labang
+-7.11912	112.79946	2	Mosque	Masjid Agung Sumber Petapan	Dsn. Somber, Desa. Petapan, Kec. Labang, Bangkalan
+-7.12116	112.79449	18	Beach	Camplong Beach,sampang-Madura	Depot Slamet, Jalan Kedungdoro 65
+-7.12143	112.79391	42	Other places	Suramadu Highway	Bangkalan
+-7.12197	112.77242	53	Mosque	Masjid Maskid Imarotul Fitriyah	Labang
+-7.12258	112.79297	27	Sport	Lapangan Kerapan Sapi Sanggra Agung	Kecamatan Socah
+-7.12265	112.79417	26	Restaurant	warung pojok UDIN	Bangkalan
+-7.12275	112.79316	32	Government office	Pos Karantina Pertanian Wilker Suramadu	Bangkalan
+-7.12292	112.79332	14	Cafe	Tol Suramadu Di Warung Kopi	Bangkalan
+-7.12306	112.79308	48	Other places	POLSEK Sukolilo	Jalan Raya Suramadu
+-7.12308	112.79328	19	Shop	Pusat oleh-oleh khas Madura Suramadu	Jalan Raya Suramadu
+-7.12354	112.79234	29	Cafe	Pos Pantau PSTI Cak Hasim	Bangkalan
+-7.12356	112.79338	42	Other places	Suramadu Highway	Bangkalan
+-7.12356	112.79338	53	Other places	Pos Polisi Petapan	Bangkalan
+-7.12362	112.71703	44	Cafe	Selalu Cafe	Perumahan Zaenah Regency Blok E 21
+-7.12396	112.71891	40	Hotel	Kos Yadita 2	Graha Trunojoyo blok. G 6
+-7.12399	112.71781	27	School	Pondok Mahasiswa UTM	Jalan Raya Telang Permai
+-7.12407	112.71648	58	Other places	Inkcloth studio II	Telang Nisa Blok. A, No. 9
+-7.12430	112.71319	11	School	Teknik Informatika Universitas Trunojoyo	Jalan Raya Telang 2
+-7.12430	112.71319	49	Other places	UKM Ihfadz UTM	Jalan Raya Pedeng 2
+-7.12431	112.71304	4	Cafe	Shelter Kopi	Jalan Raya Pedeng 2
+-7.12481	112.71738	31	Cafe	DNA Coffee	Bangkalan
+-7.12489	112.71648	47	Hotel	Kos Texas	Jl. Raya Telang No.11
+-7.12498	112.71936	14	Bank	Bank BTN Kamal Cs_083187065050	Jl. Jend. A. Yani, Perumahan Telang Inda
+-7.12516	112.72013	17	Restaurant	Kampus Universitas Trunojoyo	Bangkalan
+-7.12521	112.71574	-19	Alfamart	Alfamart	Jl. Telang Blok Utm, Jl Telang Indah I
+-7.12521	112.71596	44	Hotel	Kost Putri Kania Dekat UTM	Jl. Raya Telang No.7
+-7.12523	112.71776	4	Cafe	Abell Kafe	Jl. Raya Telang No.1
+-7.12524	112.71592	56	Other places	IMTIYAZ Print & Copy	Timur Alfamart Telang, Jl. Raya Telang No.5
+-7.12526	112.71535	52	Other places	Mentoring PAI UTM	Jalan Raya Telang 2
+-7.12527	112.71548	32	School	Bem Feb Utm	Jl. Raya Telang
+-7.12527	112.71737	70	Other places	UTG 1 Universitas Telur Gulung	Jalan Raya
+-7.12527	112.72958	21	Hotel	Pondok Lavina UTM	Jalan Raya Telang
+-7.12528	112.71586	22	School	Fakultas Hukum Universitas Trunojoyo Madura	jl. raya telang
+-7.12528	112.71586	22	School	Ukm Fip Pena	Jl. Raya Telang, Kecamatan Kamal, Kabupaten Bangkalan, Madur
+-7.12528	112.71586	23	Cafe	praja_cafe	Jl. Raya Telang, Telang Timur, Telang, Kamal, Kabupaten Bang
+-7.12528	112.71867	1	Cafe	Kopi Joy	Jl. Raya Telang No.69
+-7.12530	112.71935	8	Bank	BTN KCP Kamal	Jl. Jend. A. Yani
+-7.12531	112.71771	9	Restaurant	SRC Abell	Jalan Raya Telang, Perumahan Telang Inda, Telang
+-7.12531	112.71941	62	Other places	Perumahan Graha Trunojoyo	Bangkalan
+-7.12532	112.71970	6	Cafe	Eskobar UTM	Jl. Raya Telang No.81
+-7.12533	112.71969	31	Restaurant	Warung makan MADURASA	Jl. Raya Telang No.81
+-7.12534	112.71960	9	Mosque	Masjid Imam Syafii	Bangkalan
+-7.12534	112.72079	38	Restaurant	Rumah Makan La Tansa	Bangkalan
+-7.12537	112.71627	44	Hotel	Kost Putri Berkah	Jl. Raya Telang No.13-7
+-7.12538	112.72036	31	Other places	Ebece Komputer	Simpang 3, Jl. Raya Telang
+-7.12540	112.71906	26	Other places	Ebece Digital Print	Tellang Kamal
+-7.12542	112.71648	47	Hotel	Kos Ritia	Jl. Raya Telang No.15
+-7.12543	112.71925	6	Shop	WN waters	Bangkalan
+-7.12545	112.71727	17	School	Kampus UTM	Telang, Kamal, Bangkalan Madura Jawa Timur Indonesia 69162
+-7.12551	112.72517	8	Cafe	Athena coffee	Jl. Kembar
+-7.12553	112.71291	39	Cafe	Zero Net	Jalan Raya Telang
+-7.12556	112.72025	16	School	UTM (Universitas Trunojoyo Madura)	Kampus Unijoyo, Telang, PO. BOX 2 Kamal - Bangkalan
+-7.12556	112.72025	36	Other places	UDevArt	Kecamatan Larangan
+-7.12556	112.72487	49	Other places	Bem Fisib Utm	Sekber FISIB Ged. RKB-E Lt.03 UTM, Jl. Raya Tellang, Kamal
+-7.12558	112.71957	50	Other places	Pesona Trunojoyo Residence	Jalan Raya Telang 58
+-7.12559	112.72247	39	Other places	WDK (Warung Depan Kampus)	Jalan Raya Telang Kampus Unijoyo
+-7.12560	112.71442	18	School	Sekolah Tercinta SMKN 1 KAMAL	Jalan Raya Telang 3
+-7.12563	112.71432	34	Other places	SMA Negeri 1 Kamal	Jalan Raya Pedeng 2
+-7.12563	112.71432	42	Other places	KKN Universitas Trunojoyo Madura	Jalan Raya Pedeng 2
+-7.12563	112.71432	43	Other places	KKN Universitas Trunojoyo Madura	Jalan Raya Telang 2
+-7.12567	112.72028	14	Cafe	Coffeshop Kedai 79	Jalan Raya Telang
+-7.12574	112.71699	15	School	UTM (Universitas Trunojoyo MaduraY	Bangkalan
+-7.12586	112.72176	21	Health	Klinik Kesehatan UTM	Kampus Universitas Trunojoyo Madura, Jl. Raya Telang, Kamal
+-7.12597	112.72264	30	Other places	Gedung Auditorium UTM	Universitas Trunojoyo Madura
+-7.12605	112.72488	28	School	Gedung Pertemuan-Utm	Bangkalan
+-7.12610	112.71541	46	Other places	Salon kecantikan, Spa,Rias manten & Kursus Salon	500m dari Pintu Gerbang Telang Asri, Gg Anggrek Blok Q4-Tela
+-7.12611	112.71584	64	Other places	Bina Insan Berkarya	Jalan Telang Indah II 9
+-7.12612	112.72379	38	School	Sekretariat UKM MENWA UTM	Bangkalan
+-7.12612	112.72380	33	School	BEM KM-UTM	telang kamal
+-7.12619	112.71366	13	School	Kampus UTM	Telang, Kamal, Bangkalan Madura Jawa Timur Indonesia 69162
+-7.12626	112.71512	36	Shop	Ayunin Butik	Jl. Telang Indah Barat
+-7.12629	112.71612	45	Other places	Suramadu Hills	Jl. Raya Telang, Telang Timur, Telang, Kamal
+-7.12631	112.71421	32	Clinic	Unicare Health Clinic	Jl. Telang Indah Barat Gang Masjid Baitul Amal
+-7.12640	112.71367	4	Mosque	Masjid Baitul Amal	Perumahan Jl. Telang Indah Timur
+-7.12645	112.71449	39	Other places	Kost Cp2 (CAHAYA PUTRI 2)	Jl, Raya Telang Gg, Masjid
+-7.12647	112.71303	7	Cafe	Warkop Biasane	Jl. Nasional 21
+-7.12647	112.71672	17	Hotel	Telang indah. Kamal	Jalan Telang Indah II 12
+-7.12650	112.71447	12	Hotel	Kost Murah Dekat Universitas Trunojoyo	Perumahan Telang Indah 10
+-7.12651	112.71451	34	Other places	Cahaya Putri (Sanggar Senam,Fitness Centre )	Jalan Raya Telang Gg
+-7.12656	112.72193	24	School	Lab Konversi Energi Teknik Mesin UTM	Jalan Raya Telang, Perumahan Telang Inda, Kecamatan Kamal, B
+-7.12662	112.72292	62	Other places	LabTI, Manajemen Informatika, UTM	Jalan Raya Telang
+-7.12665	112.72646	42	Other places	Kindi Studio	Kindi Studio Jln. Raya Tellang indah Gang 1 Timur kampus UTM
+-7.12673	112.72302	30	School	Lab Komputer Universitas Trunojoyo	Kamal
+-7.12715	112.71326	35	Restaurant	Warung Lalapan Lamongan	Bangkalan
+-7.12717	112.72366	53	Other places	Dakwah Kampus UTM	Jl. Raya Telang, Kamal-Bangkalan
+-7.12729	112.72451	63	Other places	Ruang Rapat Rektor Universitas Trunojoyo Madura	Jalan Raya Telang Kamal Bangkalan
+-7.12734	112.72209	37	Sport	Lapangan Futsal Porgafta	Bangkalan
+-7.12738	112.75244	38	Hotel	Reka Village Regency	Jalan Telang Indah Timur Madura Madura
+-7.12741	112.72466	35	Hotel	Guest House UTM	Bangkalan
+-7.12747	112.72276	60	Other places	Perpus Lama UTM	Perumahan Telang Inda Tellang Kamal
+-7.12759	112.71758	61	Other places	Sekretariat IMM Bangkalan	Gg. 6 No.2
+-7.12830	112.72454	30	Other places	Fakultas Ekonomi dan Bisnis UTM	Universitas Trunojoyo Madura
+-7.12838	112.79081	15	Cafe	Tol Suramadu Di Warung Kopi	Bangkalan
+-7.12840	112.72319	32	Other places	Fakultas Teknik UTM	Universitas Trunojoyo Madura
+-7.12843	112.72198	62	Other places	Sekber Ukm-Fp Utm	Jl. Taman Kampus Utara
+-7.12843	112.79109	-23	Gas station	SPBU Pertamina By Pass Suramadu	Morkepek Timur Morkepek Labang
+-7.12861	112.72330	55	Other places	Fakultas Keislaman	Universitas Trunojoyo Madura
+-7.12864	112.72379	50	Other places	TUK KP UTM	Gedung Fakultas Pertanian Lt. 3 Universitas Trunojoyo Madura
+-7.12894	112.75770	30	Shop	Service Elektronik Iwan Joss	Bangkalan
+-7.12912	112.71331	4	Church	Gereja Katolik Stasi Maria Immaculata, Telang	Jl. Raya Kamal
+-7.12917	112.72226	3	School	University of Trunojoyo Madura	Kampus UTM, Jl. Raya Telang
+-7.12925	112.72493	28	Other places	Gedung Cakra UTM	Universitas Trunojoyo Madura
+-7.12928	112.72451	33	Other places	UPT Perpustakaan Universitas Trunojoyo Madura	Jl. Raya Telang
+-7.12942	112.79781	68	Other places	Produk Promosi	kapas madya
+-7.12947	112.71351	13	Church	GKJW Jemaat Bangkalan	Jl. Raya Telang
+-7.12950	112.72533	57	Other places	Lab. Rekayasa Proses & Bioindustri	Universitas Trunojoyo Madura
+-7.12980	112.72598	20	Restaurant	Kantin UTM	Jl. Asrama
+-7.12980	112.77644	24	Mosque	Masjid Jami Ponpes Imariah	Labang
+-7.12991	112.72247	32	School	Sekretariat UKMF Kesenian ABSTra	Faculty of Social Sciences and Humanities - UTM, Universitas
+-7.12992	112.72533	67	Other places	Laboratorium Sosial dan Humaniora	Bangkalan
+-7.13000	112.72401	54	Other places	Fakultas Ilmu Pendidikan	PO BOX, Jl. Raya Telang No.02
+-7.13000	112.72421	29	Park	Plang Nama Fakultas Ilmu Pendidikan	Bangkalan
+-7.13030	112.77531	14	Restaurant	Dapur G3	Sendang Dajah
+-7.13042	112.72392	54	Other places	Gedung RKB F UTM	Universitas Trunojoyo Madura
+-7.13043	112.72490	15	School	UTM (Universitas Trunojoyo MaduraY	Bangkalan
+-7.13049	112.75964	54	Other places	SMKS Informatika Al Qalam	Jl. Raya Jukong Desa No.02
+-7.13049	112.79874	52	Other places	Dana Gaib Nyata	Dusun Paoran Tengah, RT.002/RW.002, Paoran Tengah, Paoran, K
+-7.13076	112.77394	38	Other places	Smkn 1 Labang	jL.raya Labang
+-7.13130	112.77373	7	School	SMK Negeri 1 Labang	Labang
+-7.13168	112.71294	7	Cafe	Telang Cafe	Jl. Raya Bangkalan-Kamal
+-7.13335	112.71329	36	Government office	Gili Asri Blok B	Tim., Kamal, Kabupaten Bangkalan, Jawa, Gili Asri No.B4 Blok
+-7.13341	112.79066	34	Restaurant	Nasi Bebek Putri Kemuning	Bangkalan
+-7.13412	112.71597	43	Other places	Gili Asri Residence, Kamal Bangkalan	Jalan Kalianget
+-7.13417	112.71722	57	Restaurant	Indah Logistik Cargo Agen Kamal	Jl. Graha Kamal Permai No.5 Blok B7
+-7.13436	112.71587	42	Other places	Perum Graha Kamal Permai	Unnamed Road
+-7.13438	112.71682	58	Other places	Graha Kamal Permai CD/02	Bangkalan
+-7.13486	112.71470	53	Other places	Pusat Konveksi Termurah, Pesan Almamater Murah, Pesan Jaket Murah	Jalan Perumahan Graha Kamal Permai C3/1
+-7.13493	112.79005	13	Restaurant	Rumah Makan Tunggal	Jl. H. Moh. Noer
+-7.13505	112.79008	44	Other places	Sejahtera Abadi Packaging	Jl. Raya Suramadu, Dusun Keramat, Petapan, Kec. Labang, Kabu
+-7.13507	112.71805	18	Shop	Vapor Kamal New	Jalan Perumahan Graha Kamal Permai C3/11
+-7.13517	112.71385	39	Restaurant	pentol kabul	Jl. Graha Kamal Permai
+-7.13518	112.71406	7	Cafe	Jebbing Coffee	Unnamed Road
+-7.13523	112.71325	39	Car and motorbike	Anik Motor	Depan perumahan, Jalan Graha Kamal Permai
+-7.13526	112.71343	42	Other places	Graha Trunojoyo	Telang Indah
+-7.13567	112.71342	28	Restaurant	Warung Mas Adie	Ds bindung, gili anyar, kamal, bangkalan
+-7.13666	112.71368	59	Other places	Perumahan Gilih Asri Residence	Pertokoan Gili Asri Residence Blok B No. 1-4 , Desa Keluraha
+-7.13677	112.78999	37	Restaurant	Rumah Makan Saru	Jalan Raya Suramadu
+-7.13795	112.78512	54	Other places	Kantor desa morkepek	Bangkalan
+-7.13824	112.78864	39	Other places	PPs Raudlatul Ulum Suramadu	Jl. KH. Moh Noer
+-7.13838	112.78927	2	Restaurant	Toko Basmalah Suramadu	Jalan Khm. Noer
+-7.13893	112.77363	6	Restaurant	Pasar Baru Labang	Jalan Samudera
+-7.13893	112.77541	43	Other places	Griya Reka Bangkalan	Bangkalan
+-7.13895	112.77543	39	Other places	De Pangpong village suramadu	Jalan Penjaringan Asri V 10
+-7.13906	112.78924	45	Sport	Morkepek	Bangkalan
+-7.13922	112.78968	-22	Indomaret	indomaret Soga	Jalan Haji Mohammad Noer
+-7.13938	112.78076	38	School	Pondok Pesantren Al Hudrowiyah	Jalan Tambak Agung Sukolilo
+-7.13971	112.78216	33	Other places	Prima Stable	Jl. Raya Labang
+-7.13997	112.77734	34	Other places	Deiz Printing	Jalan Raya
+-7.14058	112.77392	52	Other places	HN CELL	JL RAYA LABANG DEPAN PASAR LABANG
+-7.14109	112.77395	24	Restaurant	Pasar Rebuen Labang	Bangkalan
+-7.14120	112.77394	41	Restaurant	Toko Sahabat	pasar
+-7.14209	112.78863	37	Restaurant	Nasi Bebek Ayam Bumbu Hitam	Jl. H. M. Noer Morkepek Timur
+-7.14212	112.77906	56	Other places	Talon Permai	Bangkalan
+-7.14284	112.78281	22	Sport	Lapangan Labang Baru	Bangkalan
+-7.14319	112.72128	9	Bank	Western Union	Jl Trunojoyo 19, Banyuajuh Kamal
+-7.14337	112.78242	26	Mosque	Masjid Syaichona Labang Baru	Bangkalan
+-7.14371	112.71347	33	Travel	Bikru Zamzam Wisata	Jalan Raya Kamal, Gili Anyar, Kamal
+-7.14459	112.78919	28	Travel	Taman Budaya Sentra IKM Suramadu	Morkepek Timur, Ba'engas, Kec. Labang
+-7.14501	112.74923	27	Mosque	Masjid Al Mubarok	Bangkalan
+-7.14585	112.78927	47	Shop	Zeinius.cpro	Taman Budaya Sentra IKM, Jl. H. Moh. Noer
+-7.14655	112.74695	14	School	Smp Negeri 4 Kamal	Desa Lembena
+-7.14716	112.79282	13	School	Pondok Pesantren Al-akhyar Tambak agung	Dusun Tambak Agung, Desa Baengas, Kecamatan Labang
+-7.14729	112.79294	5	School	SDN Ba'engas 2	Jl. Tambak Agung
+-7.14735	112.79272	26	Travel	Arrohah_cafe	Desa Kesek.Kecamatan Labang (Arrohah cafe)
+-7.14756	112.77663	69	Other places	Mission Decoration	Bangkalan
+-7.14777	112.79305	27	Mosque	Masjid Al Jabbariyah	tambak agung
+-7.14797	112.72525	25	Mosque	Masjid Sumber Kuning	Gili Timur, Kamal, Labeng, Gili Tim
+-7.14835	112.79305	33	Other places	Ponpes Assanusiyah Dalem Timur	Tambak Agung
+-7.14862	112.79403	39	School	Smps Ujung Baru	Tambak Agung Ba'engas Labang
+-7.14884	112.79050	8	Restaurant	Warunk Majapahit	Kamp Tambak agung barat, desa ba'engas, kec labang
+-7.14910	112.77424	29	Other places	SMPN 1 Labang	Jalan Samudra 5
+-7.14925	112.77434	46	Other places	De Pangpong Village	Pangpong kec. Labang
+-7.14950	112.71475	61	Other places	Pln Kamal	Gili Anyar, Kamal
+-7.15002	112.79998	39	Other places	Kali Soga	Bangkalan
+-7.15023	112.71574	47	Pharmacy	Songoyudan Apotik	Jalan Gili V 29
+-7.15191	112.75000	37	Park	Jakarta	Kamal
+-7.15241	112.77824	27	School	Sdn Pangpong	Bangkalan
+-7.15252	112.71139	34	School	SD Negeri Gili Barat	Jalan Raya Tajungan 10
+-7.15254	112.71611	8	Restaurant	Waroeng Lalapan CJDW	Jl. Trunojoyo No.39
+-7.15255	112.78396	32	Restaurant	Warung TeSoMad Suramadu	madura, Accessroad Suramadu sisi Madura
+-7.15262	112.71626	32	Restaurant	Mie Ayam Bakso Solo Pak Gendut	Jln. Trunojoyo Kecamatan Kamal
+-7.15288	112.71634	52	Car and motorbike	Aji Motor	Jl. Trunojoyo
+-7.15299	112.71635	73	Other places	Sedot Wc Bangkalan Termurah	Kamal
+-7.15311	112.71634	8	Restaurant	Ayam Bakar Rengsolo	Jl. Trunojoyo
+-7.15314	112.71638	47	School	Kharisma Fokus Bangkalan	Tengginah, Kamal, Kec. Kamal, Kabupaten Bangkalan, Jawa Timu
+-7.15322	112.79579	38	Other places	Di Makamnya Sunan Dalem Kolak	Dsn Kolak Sukolilo Barat Labang 69163 Bangkalan
+-7.15323	112.78340	25	Restaurant	Bakso Mercon	Desa Pang Pong
+-7.15324	112.79602	11	Government office	Komplek Makam Sunan Dhalem	Bangkalan
+-7.15379	112.71815	43	Minimarket	Agen Air Axology	JL. Telang Indah, Gang 4, No. 23
+-7.15385	112.71657	38	Other places	Perumahan Cendana I	Jl. Trunojoyo
+-7.15416	112.71879	28	Shop	CK Cigarskruie	Jalan Mangga Raya 32
+-7.15418	112.71606	38	Other places	Gsc Universitas Trunojoyo Bangkalan Madura	Telang, Kamal
+-7.15418	112.71868	8	Shop	Yasmin Mimi	Jl. Mangga Raya No.32
+-7.15419	112.71876	44	Other places	Yasmin Cat House	Jalan Mangga Raya 32
+-7.15421	112.71577	42	Other places	Freeze Tech Servis AC	Perumahan Cendana 1, Blok F8 Garasi/Gudang
+-7.15437	112.71692	7	Restaurant	Mie Endes Kamal	Jl. Trunojoyo No.31
+-7.15445	112.72045	18	Hospital	Perumnas kamal	Jalan Nangka III 12
+-7.15447	112.72079	30	Restaurant	Rokok Rempah CK Kamal	Jl. Nangka V No.10
+-7.15448	112.74316	28	Restaurant	Toko Naura Jaya	Jalan Raya Labang Kamal
+-7.15460	112.71998	27	Other places	SMP Darul Hidayah	Jl. Simpang 3 Dusun Ra’as, Geger, Bangkalan
+-7.15466	112.71667	30	Mosque	Masjid Al-Ihsan	Jl. Trunojoyo No.61
+-7.15466	112.71777	3	School	SDN Banyuajuh 3 Kamal	Jalan Manggis 14
+-7.15472	112.71786	42	Restaurant	Sate Merah	Jalan Manggis 9
+-7.15476	112.78220	9	Restaurant	Warung Tanean Suramadu	Jl. Tol Suramadu
+-7.15479	112.71916	39	Restaurant	Sosis Bakar Aisyah	Jalan Mangga III 19
+-7.15480	112.72146	35	Other places	SD Negeri Burneh 3	Jalan Nangka 94
+-7.15499	112.71700	42	Pharmacy	Arini Apotik	Jl. Trunojoyo No.48
+-7.15513	112.71818	60	Other places	Statoskop	Perumnas Jl. Mangga Raya No.1
+-7.15523	112.72031	24	Mosque	Masjid Al-Amien Perumnas Kamal	Jl. Nangka VII
+-7.15526	112.78238	55	Travel	Desa Planggiran	madura
+-7.15527	112.72047	8	School	KB RA Al-Amien	Jl. Nangka VII Perumnas
+-7.15530	112.70890	24	Hotel	Perumahan Gili Anyar 2000	Bangkalan
+-7.15531	112.71756	37	Clinic	Praktek dr. Fadhori	Jl. Jambu Raya No.7-11
+-7.15535	112.71755	26	Restaurant	Depot KARATE Bu Bakri	Jl. Jambu Raya
+-7.15537	112.71769	62	Other places	Dokter Fadhori	Jl. Jambu Raya, Perumnas, Desa
+-7.15542	112.71764	47	Other places	Perumnas Kamal	Jl. Salak VIII
+-7.15543	112.71773	52	Other places	Bravo	Bangkalan
+-7.15553	112.78177	24	Government office	Suramadu Bridge Monitoring Building	Km 0 Access Madura
+-7.15566	112.71811	55	Other places	Slb Pgri Kamal	Jalan Jambu Raya 2
+-7.15566	112.71845	65	Other places	Jl. Jambu raya no. 35 perumnas kamal	Jl. Jambu Raya No.35
+-7.15570	112.71898	35	Other places	Pelabuhan Timur	Kamal
+-7.15571	112.72115	66	Other places	Es Kacang Ijo	Depan Aka Jaya Jalan Raya Perumnas, Indonesia
+-7.15578	112.71732	4	Shop	Toko kenzie cell	Jl. Trunojoyo No.13
+-7.15581	112.79736	1	School	MA Nurul Iman	Jl. KH. Dimyathi No.Los No.128
+-7.15597	112.79725	14	School	Pondok Pesantren Addimyathi Nurul Iman	Jalan KH Addimyathi 128
+-7.15602	112.77431	30	Other places	Internusa Jaya Cetak Undangan	kesek utara no155, Jl. Raya Labang
+-7.15608	112.72282	40	Other places	Tpai Imamul Kholil Perumnas	Jalan Salak I 9
+-7.15612	112.71745	11	Shop	Dawam Parfum	Jl. Trunojoyo
+-7.15612	112.71772	30	Cafe	CAPO Corner	Pertokoan Niaga Kamal Blok B No.19, Sebelah utara SPBU (POM
+-7.15618	112.71926	61	Other places	D'Dengklek's Motorcycle Wash	Jl. Jambu Raya No.57
+-7.15636	112.71971	54	Other places	Zahra Studio	Jl. Jambu Raya No.65
+-7.15636	112.79758	53	Other places	PP Addimyathy	Sukolilo Barat - Labang - Madura
+-7.15657	112.79607	66	Beauty and barber	Jelita Rias	Jl. KH. Dimyathi
+-7.15667	112.71809	15	Mosque	Masjid Al Ikhsan	Jalan P Trunojoyo
+-7.15673	112.71771	51	Other places	Agricultural Training Center - ATC	Fakultas Pertanian Universitas Trunojoyo Madura
+-7.15689	112.71768	-1	Gas station	Tahu Tek Depan Pom Bensin Kamal	Jl. Trunojoyo
+-7.15692	112.71762	5	Bank	Bank Jatim	Jl. Trunojoyo Desa
+-7.15703	112.71774	50	Other places	Ahli Tusuk Jarum	Jalan Nangka VIII 8
+-7.15718	112.79368	22	Health	BPM Ny. Azizah Bambang	Bangkalan
+-7.15719	112.71796	1	Car and motorbike	Mustika Motor Kamal	Jl. Trunojoyo No.9
+-7.15720	112.72261	18	Hospital	Perumnas kamal	Jalan Nangka III 12
+-7.15730	112.79525	39	Other places	BULMA Lab	Gang Bulma Jl. KH. Dimyathi, Mormakam, Sukolilo Bar., Kec. L
+-7.15740	112.79916	20	Restaurant	Kebab Briboz	Cungker, Sukolilo Bar., Kec. Labang
+-7.15752	112.79920	36	School	LKP. El Hikmah Education Center	Jl. Raya Sukolilo Timur No.15
+-7.15758	112.79423	15	School	Pondok Pesantren Internasional Ummul Quro	Jl KH Abd. Rohim No 5
+-7.15760	112.71783	16	Hospital	RSIA Aslamy	Jalan Jambu Raya Perumnas Desa Perumahan Kamal Banyu Ajuh Ka
+-7.15760	112.71783	3	School	SDN Banyuajuh 3 Kamal	Jalan Manggis 14
+-7.15764	112.71795	5	Restaurant	Nadia Bakery	Jl. Trunojoyo No.30A
+-7.15768	112.72247	60	Beauty and barber	Barber Shop SEJATI	Jl. Jambu Raya Perumahan No.87
+-7.15781	112.79809	41	Other places	LPI YASI	Bar
+-7.15789	112.71807	7	Cafe	Stasiun kopi kamal	Jl. Trunojoyo No.19
+-7.15789	112.79750	6	Mosque	Masjid Al Jihad Sukolilo	Jl. Raya Sukolilo
+-7.15790	112.79671	7	Cafe	Blandongan Sukolilo Barat	Bangkalan
+-7.15795	112.72253	8	Cafe	Mr J Fresh Juice	Jalan Jambu Raya 80
+-7.15798	112.71811	7	Shop	Toko Adiva Cell	Jl. Trunojoyo No.20
+-7.15798	112.78831	33	Other places	POLSEK Sukolilo - Bangkalan	Jl. Sukolilo Barat, Dsn. Jungkar
+-7.15809	112.71815	7	Restaurant	Rumah Makan Moro Kangen	Jl. Raya Kamal
+-7.15809	112.79670	72	Other places	Yuk Umroh Disini	Kejawan, Sukolilo Barat, Kec. Labang, Kab. Bangkalan, Madura
+-7.15810	112.75560	37	Other places	Batuporon	Kamal
+-7.15810	112.78180	48	Other places	Smas Islam Yasi	Jalan Raya Darmo 17
+-7.15810	112.78449	25	Restaurant	Kedai Nazla	Bar
+-7.15810	112.78458	31	Restaurant	Bakso Putri Solo	Jalan Raya Kwanyar Barat
+-7.15812	112.79026	22	Restaurant	Kebab Briboz	Cungker, Sukolilo Bar., Kec. Labang
+-7.15813	112.78423	42	Other places	Pintu Tol Suramadu Sisi Madura	Bangkalan
+-7.15815	112.77434	6	Mosque	Masjid Al-amin kesek	Jl. Raya Labang
+-7.15816	112.78868	48	Other places	UGD Puskesmas Labeng	Jl. Raya Sukolilo Barat No.140
+-7.15820	112.78871	29	Other places	Puskesmas Sukolilo	Jl. Raya Sukokilo Barat No.140
+-7.15823	112.78168	68	Other places	Faizah Fauziyah	Jalan Raya Sukalilo 17
+-7.15824	112.79494	7	School	RA Al Islamiyah Labang	Jl.masjid Al Muttaqien
+-7.15865	112.78168	37	Travel	Taman Budaya Sentra IKM Suramadu	Morkepek Timur, Ba'engas, Kec. Labang
+-7.15874	112.74121	35	Other places	De Pangpong village millenial suramadu	Jalan Raya pangpong morkepek labang
+-7.15908	112.72189	29	School	PAUD Anggrek	Jl. Jambu Raya No.106
+-7.15909	112.77753	40	Restaurant	Rujak Cingur Bu Sri	Jalan KS Tubun
+-7.15910	112.72258	54	Other places	Kontraktor Jawa Timur	Jalan Sukun 8
+-7.15925	112.71876	4	School	MIN 1 Bangkalan	Jl. Trunojoyo No.5
+-7.15933	112.73370	56	Other places	Tanjung Perak Anchorage	Selat Madura, Tanjung Perak
+-7.15937	112.71873	7	Shop	Toko Buku Pustaka Fillah	Jalan Trunojoyo 51
+-7.15939	112.79432	26	Restaurant	Kutai Sukbar	Bangkalan
+-7.15952	112.72179	10	Restaurant	Toko AIS	Perumnas Jl. Jambu Raya No.161
+-7.15957	112.78288	19	School	SDN Sukolilo Barat 2 Labang	Jl. Raya SekarBungoh
+-7.15957	112.78288	43	Other places	Perumahan Kwanyar Residence	Jalan Raya Kwanyar Barat, Bangkalan 69163, Indonesia
+-7.15968	112.78275	35	Other places	Soponyo Nasi Bebek Suramadu	Sekarungu
+-7.15972	112.78282	23	Restaurant	Bebek Soponyono	Sekarbungoh
+-7.15977	112.72306	37	Other places	Dani Jamu Tradisional	JL Mangga Raya, No. 16, Pasar Baru Kamal, Kios BB, No. 18
+-7.15987	112.73018	40	Shop	Ali Rabbit Farm	Labang
+-7.15987	112.77560	36	Travel	Pantai Goa Petapa	Jl. Raya sukolilo timur, Kec. Labang, Kab. Bangkalan
+-7.15994	112.76795	45	Other places	Pangkalan Amunisi Lanal-Arsenal TNI AL	Jalagatra Batuporon
+-7.15996	112.72151	25	Church	Gpib Air Hidup Kamal, Bangkalan	Jl. Jambu Raya
+-7.15999	112.77478	16	Restaurant	Difa Ikan Hias & Burger	Bangkalan
+-7.16001	112.71905	36	Bank	Bank BRI UNIT Kamal	Jl. Trunojoyo No.51
+-7.16001	112.73384	29	Mosque	Masjid Al-Kabir Kebun	Bangkalan
+-7.16005	112.77441	51	Other places	Kokoh Exa Nusantara	JI. Raya Sukolilo, Tebul, Kwanyar Bangkalan 69163
+-7.16005	112.77654	68	Other places	Perahu Cinta	Jl. Raya Sukolilo
+-7.16017	112.72606	14	Hotel	TaLon Permai KamaL-Madura	Bangkalan
+-7.16076	112.72265	9	Restaurant	Rujak Soto Bu Sugik	Jln. Fc. Forsa, RT.02/RW.03
+-7.16080	112.71896	32	Other places	Menara Suci travel	Jl.Raya Deandles KM 32 Sekapuk - Gosari Gang XVI Gosari Ujun
+-7.16085	112.72186	70	Travel	Wisata Jawa Timur	Jawa Timur
+-7.16101	112.77197	41	Other places	Kali Korok	Bangkalan
+-7.16104	112.72470	34	Restaurant	Warung Rujak Soto Apalah Apalah	Jl. Sumbersari Kamal Blok K
+-7.16110	112.71921	36	Restaurant	Sapalira Bebek Bumbu Ireng	Bangkalan
+-7.16113	112.72132	5	Restaurant	Basecamp Kamal	Jl. Sumbersari, RT.04/RW.03
+-7.16114	112.77227	53	Other places	Wisata Alam Kesek	Unnamed Road
+-7.16131	112.71939	39	Beauty and barber	Shinta Salon	Jalan Kusuma Bangsa 7
+-7.16133	112.73333	29	School	SD Negeri Kebun 1	Bangkalan
+-7.16138	112.77152	32	Cafe	Arrohah Cafe	Jalan Basis TNI-Al
+-7.16184	112.71938	54	Other places	Jl. Trunojoyo Kamal	Bangkalan
+-7.16201	112.71950	21	Health	Jamu madura	Jalan Trunojoyo 30
+-7.16217	112.71964	34	Restaurant	Lesehan Maulid	Jalan Raya, RW.RT1 RW2
+-7.16217	112.71964	8	Restaurant	Mangkok Si Ncip	Jl. Kusuma Bangsa No.12
+-7.16271	112.73645	40	Cafe	Black & White Cafe	Bangkalan
+-7.16275	112.71985	3	Shop	Taskita Bangkalan	Jalan Trunojoyo 18
+-7.16276	112.72005	29	Other places	mustikamotorkamal	Jalan Trunojoyo 9
+-7.16359	112.73257	67	Other places	SD Negeri 02 Telang	Dsn Telang Timur
+-7.16360	112.73273	41	Shop	Kirana Cell	Jl. KH. Sujiono Waji Gg. II
+-7.16380	112.72086	6	School	SMP Negeri 1 Kamal	Jl. Kusuma Bangsa II
+-7.16387	112.71981	39	Other places	POLSEK Kamal	NASIONAL21
+-7.16392	112.72022	38	School	Smpn 01 Bangkalan	Jalan Trunojoyo 2
+-7.16405	112.72025	72	Travel	DK Tour and Travel	Jl. Trunojoyo perumnas kamal
+-7.16407	112.72060	47	Other places	Puskesmas Kamal	Jl. Kusuma Bangsa No.23
+-7.16417	112.72086	46	Other places	Fm motor bengkel	jln sumber sari05 banyuajuh kamal bkln
+-7.16451	112.73315	44	Government office	TK Al Aziz	Jalan Raya Karbungoh 17
+-7.16462	112.72822	3	Sport	Padepokan Luhur Naga Putih	Jl. KH. Sujiono Waji Gg. III
+-7.16480	112.73249	11	School	SD Negeri 01 Sukolilo Timur	Dusun Sukolilo Timur 56, Kamal
+-7.16481	112.73250	36	School	SD Negeri 06 Banyuajuh	Jalan Sukun II 1
+-7.16481	112.73251	72	Other places	TK Hang Tuah 13	Jalan Nusa Indah 1
+-7.16497	112.71937	20	Shop	Agen grosir Sarung Donggala	Unnamed Road
+-7.16502	112.73270	70	Other places	Madrasah Tsanawiyah Swasta Hidayatud Diniyah	Jalan Masjid Rohmatullah, Kamal, Kamal
+-7.16548	112.72080	36	Shop	Faza Cell	Jl. Kusuma Bangsa No.IV
+-7.16568	112.72597	29	Restaurant	Rumah Rujak Sosis Deplong	Jl. KH. Sujiono Waji
+-7.16569	112.72099	1	Restaurant	Pasar Baru Kamal	Jl. Kusuma Bangsa No.Desa
+-7.16576	112.72100	17	Shop	Pasar Kamal	Jalan Raya Kamal
+-7.16593	112.73792	26	Sport	Lapangan Bulutangkis Gor Nusantara	Jalan Raya Labang Kamal
+-7.16665	112.72118	38	Clinic	Pelayanan Kesehatan Gigi Drg. Juga	Jl. Kusuma Bangsa No.28 B
+-7.16682	112.72027	21	Mosque	Masjid Karang Anyar	Bangkalan
+-7.16723	112.75677	48	Other places	Bandara Udara Sjamsudin Noor Banjarmasin	Banjarmasin, Jalan Sukodono V 40A
+-7.16745	112.72614	49	Other places	Madin Al-Istikmal	Kmp. Barat Leke Rt 02 Rw 06 Kamal Bangkalan
+-7.16778	112.71899	27	School	Pondok Mahasiswa UTM	Jalan Raya Telang Permai
+-7.16778	112.71899	34	Mosque	Mesjid Kamal	Jalan Raya Kamal
+-7.16778	112.71899	40	Other places	Yasmin Cat House	Jalan Mangga Raya 32
+-7.16778	112.71917	41	Other places	Kamal Harbour	
+-7.16783	112.72093	28	Restaurant	Mie Ayam Pangsit 88	Bangkalan
+-7.16792	112.71928	38	Cafe	Warkop Emok	Kamp.sawah, Jl. Sumbersari Kamal
+-7.16812	112.74323	48	Other places	Lapangan Jalagatra Batuporon TNI AL	Jalagatra Batuporon
+-7.16835	112.72160	7	Minimarket	Jamu Seduh Iboe	Jl. Raya Kamal
+-7.16836	112.71976	42	Shop	TwinFClothing	Kamp
+-7.16848	112.74242	33	Mosque	Masjid At-Taqwa Jalagatra	Wisma Jalagatra Batuporon
+-7.16868	112.72194	39	Other places	Hokben sebelah Pagadaian	Jl. Raya Kusuma Bangsa
+-7.16939	112.72312	45	Other places	Kampung baru kamal	Bangkalan
+-7.16959	112.75368	48	Other places	Patkamla Batuporon	Jalagatra Batuporon
+-7.16964	112.72179	39	Other places	Kantor PT. Propindo Wira Utama	Jl. Raya Kamal no 8, Kamal
+-7.16964	112.72684	1	School	Sdit Ulil Albab Kamal	Jl. Sumbersari No.22 Banyuajuh Kamal
+-7.16970	112.73613	2	School	SMP Negeri 1 Katibung	Tanjung Jati
+-7.16984	112.72124	22	Shop	Cakraningrat ship model	paseraman kamal
+-7.16988	112.73637	13	Restaurant	Bakso Mercon Dan Mie Ayam Cak Yon Tanjakan Tanjung Jati	bakso Mercon Tanjakan Tanjung Jati Kamal
+-7.17054	112.72684	67	Other places	Kantor pos kacab. Kamal	Jalan Raya kamal
+-7.17065	112.72979	21	Restaurant	SnyaS	Jl. Letnan Abdullah
+-7.17072	112.72156	50	Other places	Ponpes Alharomain	Bangkalan
+-7.17072	112.72306	9	School	Yayasan Al-Ja'fary	Bangkalan
+-7.17075	112.73291	20	Mosque	Masjid Sabilil Muhtadin Al Aziziyah	Bangkalan
+-7.17079	112.72623	31	School	SLB PGRI Kamal	Jalan Raya Kamal 02
+-7.17083	112.72695	13	Sport	Sepeda Listrik Kwanyar	Jl. Raya Kosadah (TULSA SEPEDA LISTRIK) di Google map
+-7.17085	112.73289	29	Cafe	activitea.id	Bangkalan
+-7.17091	112.73466	67	Beauty and barber	Seraddin	Bangkalan
+-7.17106	112.72533	33	School	Kb & Tk Ywka	Jalan Raya Kamal
+-7.17107	112.73859	25	Cafe	Warung Rampak Naong	Jalan Batu Rubuh, Kamal
+-7.17111	112.74072	14	Restaurant	Waroeng Pesisir	jln. basis TNI-AL, Jl. Baturubuh No.56
+-7.17118	112.72229	27	School	SD Negeri Kamal 1	Jalan Raya Kamal 02
+-7.17126	112.72636	57	Beauty and barber	NR Beauty Salon	Unnamed Road
+-7.17150	112.72236	30	Cafe	Warkop Ophas	Bangkalan
+-7.17150	112.72267	14	Health	Kamal Apotik	Jalan Raya Kamal
+-7.17151	112.72268	28	Other places	Ben Santosa PT	Jalan Raya Kamal
+-7.17165	112.72225	3	Restaurant	RM Asia Dua	Jl. Raya Kamal No.11
+-7.17166	112.71971	37	Car and motorbike	Gapura Shipyard Kamal Madura	Kamal Madura Jawa Timur Indonesia
+-7.17167	112.72546	42	Other places	PELTIM (Pelabuhan Timur) kamal-madura	Bangkalan
+-7.17171	112.72244	14	School	MDA Tanwirul Amal Kamal	Jalan Raya Kamal 01
+-7.17192	112.72496	47	School	Yayasan Madrasah Tanmirul	Jalan Raya Kamal
+-7.17193	112.72591	32	Restaurant	Warong sate labeng Bok Samik	Kamal timur bekas pelabuhan dermaga 2
+-7.17205	112.72269	18	Mosque	Masjid Baitul Amal Kamal Bangkalan	Jalan Raya Kamal 1
+-7.17207	112.73180	29	Mosque	Masjid agung Trenggalek	Alun alun
+-7.17213	112.72227	37	Shop	Hijab Welda	Bangkalan
+-7.17219	112.72603	34	Restaurant	Cafe Tasek	Jl pelabuhan timur
+-7.17224	112.72247	34	Mosque	Mesjid Kamal	Jalan Raya Kamal
+-7.17237	112.72443	30	Bank	BPR Dana Kerja Putra	Jalan Raya Kamal 60
+-7.17237	112.72467	11	Shop	Toko Aneka 68	Jl. Raya Kamal No.68
+-7.17243	112.72285	-13	Indomaret	Indomaret Kamal	Jl. Raya Kamal No.20
+-7.17312	112.72304	33	Cafe	Warung kopi jenaka	Warung kopi jenaka
+-7.17363	112.72215	12	Hotel	Kost Murah Dekat Universitas Trunojoyo	Perumahan Telang Indah 10
+-7.17363	112.72215	52	Beauty and barber	Se_Raddin	jln letnan abdullah no5 rt1 rw2 tannung jati kamal
+-7.17384	112.72295	8	Restaurant	Warung Siwil Bu Fat	Jalan Pesisir Pantai Kejawan
+-7.17530	112.72263	42	Other places	Pelabuhan Asdp Kamal	Bangkalan
+-7.17530	112.72272	13	Hotel	Madura Sea Port City	Seaport
+-7.19350	112.74181	51	Other places	Sherly Wuling Surabaya	Surabaya
+-7.19496	112.74664	12	Government office	Fasharkan Surabaya	Jalan Macan Tutul 1
+-7.19539	112.74159	54	Other places	Kri 591 Surabaya	Surabaya
+-7.19545	112.73951	39	Other places	Monumen Jalesveva Jayamahe	Armada Timur Ujung
+-7.19605	112.74295	58	Other places	KRI Dewaruci	Komando Markas Armada Timur
+-7.19634	112.73403	48	Other places	Kantor Kesyahbandaran Utama Tanjung Perak	Surabaya
+-7.19636	112.73257	45	Other places	Port Harbour	Jalan Kalimas
+-7.19638	112.73389	42	Restaurant	Amanda Rumah Makan	Jalan Jamrud Utr 3
+-7.19663	112.73415	14	Government office	Kantor Syahbandar Kelas Utama Tanjung Perak Surabaya	Jl. Kalimas Baru No. 194
+-7.19681	112.73280	35	Other places	PT Pelindo Properti Indonesia	Terminal Penumpang Gapura Surya Nusantara, Lantai 2
+-7.19684	112.73383	22	Government office	Surabaya Anchorage Area	At Sea
+-7.19684	112.73399	33	Other places	Kantor Adpel Tanjung Perak	Jalan Kalimas Baru
+-7.19685	112.73414	43	Other places	KM. Dorolonda Sandar Tanjung Perak Surabaya	Surabaya
+-7.19689	112.73254	39	Travel	Gedung Gapura Surya Pelabuhan Tanjung Perak Surabaya	Surabaya
+-7.19693	112.73302	10	Government office	Pelabuhan Tanjung Perak Surabaya	Surabaya
+-7.19695	112.73250	35	Sport	Pelabuhan zamrud,perak,surabaya	Tanjung perak
+-7.19695	112.73499	36	Other places	Kali Mas (vattendrag i Indonesien, Jawa Timur)	Surabaya
+-7.19697	112.73231	36	Travel	Surabaya North Quay	Jl. Jamrud Utara
+-7.19698	112.73272	38	Other places	Terminal Gapura Nusanta Surya	Jln. Tanjung Perak
+-7.19700	112.73170	43	Other places	port of Surabaya	Surabaya
+-7.19705	112.73179	48	Other places	SPPI III DPC Tanjung Perak	Jalan Tanjung Perak Barat 610
+-7.19710	112.73158	43	Other places	Terminal Penumpang Gapura Surya Nusantara	Jalan Tanjung Perak
+-7.19713	112.73191	42	Other places	Terminal Jamrud Pelindo III Surabaya	Surabaya
+-7.19717	112.73372	9	Government office	Kantor Syahbandar Utama Tanjung Perak	Jl. Kalimas Baru No.194
+-7.19720	112.73158	42	Other places	Terminal Roro Jamrud Selatan	Surabaya
+-7.19728	112.73244	52	Travel	Terminal Berlian, Tanjung Perak	Tanjung Perak
+-7.19732	112.73171	52	Travel	Biro Perjalanan Umum	Kantor Syahbandar Utama Tanjung Perak, Jalan Kalimas Baru 19
+-7.19752	112.73143	32	Other places	Dermaga Jamrud Utara Tanjung Perak	Jalan Tanjung Perak
+-7.19755	112.73189	11	Travel	Tanjung Perak	Tanjung Perak
+-7.19757	112.73225	5	Church	GPIB Bahtera Hayat Surabaya	Jl. Laksda M.Natsir, Tanjung Perak. Surabaya, Jawa Timur
+-7.19758	112.73432	53	Other places	Harmoni Perkasa Exspress	Jl. Kalimas Baru No.609
+-7.19761	112.73414	26	School	Alumnus Osis SMA MUJAHIDIN	Jalan Perak Barat 275
+-7.19763	112.73388	45	Travel	CV Nur Warda Travel	Jalan Kalimas Baru 194
+-7.19778	112.73467	53	Travel	KMP Selat Madura I	Jalan Kalimas Baru
+-7.19804	112.73434	51	Other places	ASDP Indonesia Ferry PT Persero	Jalan Kalimas Baru 194AGed Pelabuhan Penyeberangan Lt 2
+-7.19808	112.72638	42	Sport	Pelabuhan Jamrud Utara	Surabaya
+-7.19829	112.73301	52	Sport	PT. Pelabuhan Indonesia	Jl. Perak Timur No.620
+-7.19830	112.73254	50	Sport	Pelindo III Surabaya	Jalan Tanjung Perak Barat 610
+-7.19830	112.73254	6	Bank	PT Pelabuhan Indonesia III (Persero)	Jalan Tanjung Perak Barat 610
+-7.19849	112.73427	70	Other places	Chanel PapaAy	Jalan Kalimas Baru 2
+-7.19853	112.73177	39	Other places	PT Pelindo Daya Sejahtera	Jl. Perak timur 610
+-7.19859	112.73389	1	Mosque	Masjid Baitul Hakam	JL. Kalimas Baru, No.121, Perak Timur, Pabean Cantikan
+-7.19866	112.73053	15	Beach	Pelabuhan Jamrut Selatan	Surabaya
+-7.19866	112.73390	29	Shop	Rima Herbal Nasa	Jalan Kalimas Baru 121
+-7.19881	112.73465	42	Shop	Maju Makmur CV	Jalan Kalianget 40-42
+-7.19897	112.72952	38	Other places	Dermaga Jamrud Selatan	Jalan Berlian
+-7.19904	112.73189	34	Other places	Terminal RORO Jamrud	Jl. Perak Bar. No.437
+-7.19905	112.72942	37	Other places	Dermaga Jamrud Selatan	Jalan Berlian
+-7.19945	112.73391	47	Other places	Kantor Polisi KPPP Tanjung Perak	Tanjung Perak
+-7.19955	112.73175	47	Other places	Kapal ASDP WICITRA DHARMA	Surabaya
+-7.19957	112.73489	25	Travel	Pelabuhan Rakyat	Surabaya
+-7.19966	112.73398	36	Travel	Antar Lintas Samudera PT	Perkantoran Citra Kalianget Indah, Block A16, 2nd Floor
+-7.19967	112.73427	49	Other places	Terminal Tanjung Perak	Surabaya
+-7.19968	112.73272	48	Other places	Surabaya/Terminal Jamrud	Jalan Tanjung Perak Barat
+-7.19969	112.74063	9	Restaurant	Kantin PT PAL	Jalan Ujung Semampir
+-7.19970	112.73466	23	Government office	Pelabuhan Kalimas	Jl. Kalimas Baru No.136, RT.002/RW.10
+-7.19971	112.73434	6	Government office	Kantor Kesyahbandaran dan Otoritas Pelabuhan Utama Tanjung Perak	Jalan Kalimas Baru 194
+-7.19975	112.73311	9	Restaurant	RM Tanase	Jl. Perak Timur No.564 B4
+-7.19980	112.73400	36	Other places	Polres Pelabuhan Tanjung Perak	Jl. Kalianget No.1
+-7.19982	112.73400	26	Other places	Surabaya Polres Tanjung Perak	Surabaya
+-7.19986	112.73357	39	Other places	Monumen Jalesveva Jayamahe (MONJAYA)	Kawasan Pangkalan TNI AL Armatim
+-7.19987	112.73332	48	Other places	PT Surya Bintang Timur	PT. Surya Bintang Timur, Jl. Perak Timur No.564 A, RW.99

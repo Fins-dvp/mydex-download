@@ -1,0 +1,838 @@
+-8.20001	113.61462	4	Government office	Kantor Desa Gumukmas	Jalan Ahmad Yani
+-8.20007	113.68546	8	Restaurant	Jejak Rasa by Kedai Toebruk	Jl. Moh. Yamin Utara Ruko Grand No.101
+-8.20011	113.62396	21	School	Madrasah Aliyah Annuriyyah	Jl. Dharmawangsa No.86
+-8.20011	113.69641	61	Other places	Aqiqah Jember by Dapur Yasmin	perumahan pondok mutiara, Blk. A No.47
+-8.20012	113.61458	50	Other places	Pondok Pesantren An Nur HA	Jl. Argopuro No.47
+-8.20012	113.69205	15	Cafe	Kopi Jember	Jember
+-8.20012	113.69205	44	Other places	SMP Negeri 5 Jember	Jember
+-8.20013	113.61458	53	Other places	Majelis Bersholawat Rosul - Masbro An Nur	Jalan Argopuro 47
+-8.20013	113.65305	70	Other places	Wawan Teknik	Jl Otista No.Rt02 Rw 01
+-8.20014	113.62655	8	Shop	Toko Rara Busana	Jl. Dharmawangsa Gg. Lumbung Jl. Dharmawangsa No.5
+-8.20018	113.61411	39	Shop	Tikungan onlinestore	Jalan Argopuro 43
+-8.20018	113.61459	25	Restaurant	Afa Cokelat Jember	Jl. Argopuro No.48
+-8.20018	113.62449	4	School	MTs ANNURIYYAH	Jl. Dharmawangsa Desa No.142
+-8.20020	113.61439	6	School	MA Swasta an-Nur	Jalan Argopuro
+-8.20021	113.64057	20	Cafe	Warkop Pakdhe	Perum Griya Mangli Indah No.Q 25
+-8.20022	113.68791	11	Cafe	Rumah Seduh Kupiku	Jl. Moh. Yamin Jl. Bumi Tegal Besar No.CC-9
+-8.20024	113.69931	8	Restaurant	Warung Ayam Bakar Bu Wiwik	Jl. Basuki Rahmat No.117A
+-8.20024	113.69939	14	Restaurant	Martabak Ivory	jl basuki rahmad 117B
+-8.20025	113.68890	17	School	Darul Izzah	Sumberan Karanganyar, Ambulu, Jember, Jawa timur, Indonesia
+-8.20025	113.68890	26	Shop	Rumah Anggrek Raihanah	Perumahan bumi este Muktisari Blok A no.1 Kaliwates (50 m ar
+-8.20028	113.68325	1	School	Kuttab Al-Fatih	Jl. Moh. Yamin Gg Damai, RT.3/RW.15
+-8.20029	113.69607	44	Travel	Mutiara Travel	Perumahan Pondok Mutiara Regency
+-8.20029	113.69630	64	Other places	CV. Pafina Jaya	Jember
+-8.20032	113.69933	32	Restaurant	Ayam Penyet & Ayam Geprek TOMBO LUWE Mang Uung	Jl. Basuki Rahmat No.117B
+-8.20033	113.68543	17	Restaurant	Resto Nasi Kebuli Sulthan	Jl. Moh. Yamin
+-8.20035	113.69912	17	Restaurant	Mie Apong Cabang Muktisari	Jl.Basuki Rahmat
+-8.20036	113.68519	29	Other places	Nadhif Avia Utama	Pertokoan Grand Tegal Besar Square
+-8.20038	113.62161	67	Other places	Pandan Wangi. PT	Jalan Dharmawangsa 7880
+-8.20038	113.68542	9	Minimarket	Al Izzah Mart	Pertokoan Grand Tegal Besar Square, Jl. Moh. Yamin
+-8.20038	113.69922	38	Restaurant	Warung Hidayah	Jl. Basuki Rahmat
+-8.20039	113.68546	14	Shop	Apotek Raja Media	Ruko Tegal Besar Square Kav 2
+-8.20041	113.64218	25	Restaurant	Yaba's Food	Perum griya mangli indah DA7
+-8.20043	113.68516	28	Car and motorbike	Amrymobilbos	Jalan Muhammad Yamin 6
+-8.20043	113.68516	39	Shop	Fikri Sport	Jalan Muhammad Yamin 6
+-8.20043	113.68516	51	Car and motorbike	Nerazzurri Showroom Mobil Second Jember	Jl. H. Abdul Mukit Sumuran-Ajung-Jember
+-8.20044	113.65337	53	Other places	Sd Negeri Mangli 01 Jember	Jember
+-8.20046	113.69801	36	Health	Suharti Bidan	Jalan Jenderal Basuki Rachmad 217
+-8.20048	113.65316	32	Car and motorbike	Rolper Arema	Jalan Otto Iskandardinata
+-8.20049	113.68534	7	Restaurant	COD ( Chicken Of The Day ) Cab Fried Chicken Tegal Besar	Ruko Grand TegalBesar Square, Jl. Moh. Yamin Blk. H No.5
+-8.20049	113.68535	10	Car and motorbike	No Limit Variasi Mobil	Ruko Grand TegalBesar Square, Jl. Moh. Yamin
+-8.20049	113.68556	12	Cafe	Kedai Cagak 21 Kopi Nasi Bakar	Jember
+-8.20049	113.69946	-11	Indomaret	Indomaret	Jl. Basuki Rahmat 117
+-8.20050	113.61411	64	Other places	Quantum Media Indonesia	Jl. Argopuro No.44
+-8.20050	113.68535	53	Other places	Melindo Tegal Besar	Ruko R06
+-8.20051	113.68552	12	Cafe	Cafe Cagak 21	Jalan Moh Yamin 15
+-8.20051	113.69106	20	Hotel	Perumahan Bumi Tegal Besar	Perumahan, Jl. Bumi Tegal Besar Blk. DM No.49G
+-8.20053	113.62399	15	Mosque	Masjid Nurul Hikmah	Jalan Dharmawangsa
+-8.20053	113.65334	52	Travel	Summer Holiday Tour Travel and Entertainment	Jl. Otto Iskandardinata No.21
+-8.20053	113.68568	46	Other places	Hendra Jaya Driving Range	Jalan Moh Yamin 15
+-8.20054	113.68543	5	Sport	Rilan Sport	Grand Tegal Besar Square, Jl. Moh. Yamin
+-8.20054	113.68559	29	Park	Jasa Taman Jember	Jl. Moh. Yamin No.15
+-8.20058	113.61400	34	School	Kursus Mengemudi Al Hikmah	Jl. Argopuro No.42
+-8.20058	113.69913	7	Cafe	Warles Kelingking	Jl. Basuki Rahmat No.136
+-8.20062	113.61373	38	Shop	Tikungan onlinestore	Jalan Argopuro 43
+-8.20062	113.68230	57	Travel	R3 Trans Tour, Travel & Ekspedisi	Jl. Moh. Yamin No.03
+-8.20063	113.65330	70	Other places	VisitJember	Rinjani Resto, Jalan Basuki Rahmat 66
+-8.20063	113.69940	14	Restaurant	Castila	Ruko Depo Air Minum MKD, Jalan Perumahan Taman Gading
+-8.20064	113.66641	43	Other places	Pondok Pesantren Al-Barokah An-Nur Khumairoh	Unnamed Rd No.68175
+-8.20066	113.68833	56	Other places	CV Adi Jaya Lintasmarga	Perum Bumi Tegal Besar Blok CE No. 2, Jl. Bumi Tegal Besar B
+-8.20068	113.62144	73	Travel	Kios Ticket Perjalanan	Jl. Dharmawangsa No.12
+-8.20070	113.69997	27	Cafe	Angkringan Balsa	Taman Gading, Jember
+-8.20072	113.69279	60	Travel	79Trans Jember Travel and Tour	Jl. Bumi Tegal Besar No.16 Blok EI
+-8.20078	113.65331	31	Restaurant	Bakso & Mie Ayam Solo Wonogiri	Jember
+-8.20084	113.61390	71	Other places	CV Media Baru Publisher	Jl. Argopuro Kecamatan No.38, RT.003/RW.022
+-8.20086	113.62029	6	School	SD Islam Ar-Risalah	Jl. Dharmawangsa No.166-B
+-8.20086	113.68822	66	Other places	Tunas Subur	Jl. Bumi Tegal Besar Blk. CB No.11
+-8.20087	113.63990	39	Other places	Kebun Diskusi Rakyat Bumi Lintang Songo	Perumahan Griya Mangli Indah CC34
+-8.20087	113.64092	64	Other places	Maditech	Perum griya mangli No.2 blok dd
+-8.20088	113.62237	8	Shop	Toko Besi Tujuh Jaya Steel	Jl. Dharmawangsa No.118
+-8.20088	113.62564	-3	Gas station	Aneka Gas Industri	Jalan Dharmawangsa 84
+-8.20091	113.64131	62	Other places	Griya Fayfa Baby and Kids Spa	Perum Griya Mangli Indah Blk R14
+-8.20093	113.66698	39	Shop	Garasi Playstation Game Space	Gg. Perintis Jl. Raung, Klanceng, Ajung, Kec. Ajung, Kabupat
+-8.20098	113.66683	32	Restaurant	Pondok Makan Kendi Garden	Jember
+-8.20104	113.62188	44	Other places	PT Samator Gas Industri	Jl. Dharmawangsa No.112
+-8.20104	113.65240	28	Other places	Pondok Pesantren Ainul Yaqin	Jalan Otista 11
+-8.20105	113.62651	1	Sport	Mauren Sport	Jl. Dharmawangsa Gg. Lumbung
+-8.20105	113.68793	26	Hotel	Bumi Tegal Besar CA24, Tegal Besar, Kaliwates, Kabupaten Jember	Jl. Bumi Tegal Besar
+-8.20109	113.61342	63	Other places	Pemancar RRI	Jalan Argopuro 27
+-8.20110	113.61359	5	School	SMP PGRI Rambipuji	Jalan Argopuro
+-8.20111	113.65348	35	Other places	Surya Galvalum Bondowoso	Jl. Diponegoro no. 23 Bondowoso
+-8.20113	113.69591	47	Church	x6 smaga	Sma Negeri 3, Jalan RE. Martadinata
+-8.20114	113.62165	35	Cafe	Kedai Panaongan	Jl. Dharmawangsa No.129
+-8.20114	113.69948	45	Shop	La Verte	Jl. Basuki Rahmat No.147
+-8.20117	113.69904	38	Shop	Dpo Scaffolding Jember	Jl. Basuki Rahmat No.154
+-8.20120	113.61392	14	Restaurant	Ikan Goreng Cianjur Jember	Perumahan. Argopuro Boulevard Ab 25-31
+-8.20123	113.62122	30	Car and motorbike	Pandawa Glass	Jl. Dharmawangsa No.67
+-8.20131	113.62367	8	School	MI Kaliwining	Dusun Krajan RT/RW 004/004
+-8.20131	113.65292	31	Other places	Madiq Riyadlul Qori'in	RT03, RW.01
+-8.20133	113.68984	26	Restaurant	Resto Sulthan	Resto sulthan, Pertokoan grand tegal besar square, Jl. Moh
+-8.20139	113.62095	53	Other places	Tk Dewi Masyithoh 07 Sukoreno	lamongan Gg. IV
+-8.20146	113.68557	29	Other places	UD Jaya Subur Jember	Jl. Moh. Yamin No.89
+-8.20147	113.65376	39	Other places	Sharp Electronics Indonesia. PT	Jalan Otto Iskandardinata 41
+-8.20150	113.61338	62	Other places	Rajawali Perus	Jl. Argopuro No.124
+-8.20151	113.62055	6	Shop	Toko Elektronik	Jl. Dharmawangsa No.139
+-8.20153	113.69714	17	Shop	Baju Anak Murah Jember	Perumahan pondok gede blok AA 6 B
+-8.20156	113.61977	26	Restaurant	Warung Nasgor Cak Pur	Dharmawangsa
+-8.20156	113.68957	43	Restaurant	Mayachi Cake And Bakery	Jl M yamin, perum Bumi Tegal Besar blok DA no 6 RT 1 RW 44
+-8.20159	113.68839	14	Restaurant	Dapur Soponyono	BLOK CA/11 Jalan Bumi Tegal Besar
+-8.20159	113.68908	14	Park	Lapangan Bumi Tegal Besar	Tegal Besar
+-8.20162	113.61967	9	Travel	Punjul Travel	Jl. Dharmawangsa No.124
+-8.20163	113.62008	45	Other places	Terminal Bus Kota Jember	Jl. Dharmawangsa Kaliwining Rambipuji
+-8.20163	113.62008	67	Other places	JARAN Goyang"	jln Darmawangsa 85 kaliwining Rambipuji Jember, jatim
+-8.20163	113.62948	52	Other places	Jember CCTV	Jl. Dharmawangsa
+-8.20164	113.61319	35	Shop	BLUE CELL	Jl. Argopuro No.21
+-8.20169	113.69746	65	Other places	Klinik Akupressure	Jalan Jenderal Basuki Rachmad 210
+-8.20170	113.69892	7	Restaurant	Mie Gobyos	Jl. Basuki Rahmat No.154
+-8.20172	113.61945	61	Other places	Torelenggi	Jl. Dharmawangsa No.126
+-8.20173	113.61314	13	Cafe	Milla Bonsai	Jalan Argopuro 2
+-8.20175	113.62080	16	School	Pondok Pesantren An Nuriyah	Jalan Dharmawangsa 142
+-8.20178	113.61922	42	Travel	Pasir Putih Papuma Jember	Jember
+-8.20178	113.69685	5	School	SD Asy-Syafa'ah Jember	Basuki Rahmat V/31 Jember
+-8.20181	113.61987	4	Shop	CV. Rajawali Putra	Jl. Dharmawangsa No.145
+-8.20185	113.61941	30	School	Lembaga Bimbingan Belajar Primagama	Jalan Dharmawangsa 169
+-8.20185	113.68784	30	Other places	bengkelprint.jember	Perumahan Graha Tegalbesar 1
+-8.20188	113.61328	60	Beauty and barber	Potong Rambut	Jl. Argopuro No.10
+-8.20189	113.68787	28	Pharmacy	Temuputih Curcuma Zedoaria KPPT Mekarsari Jakarta	Perum Bumi Tegal Besar, Jember
+-8.20190	113.69669	6	School	SMA Negeri 3 Jember	Jalan Jenderal Basuki Rahmat 19
+-8.20193	113.68942	63	Other places	Konselor Laktasi dan Baby Spa	Perum Jl. Bumi Tegal Besar No.DA 12
+-8.20194	113.68771	48	Restaurant	The Kautsar Label	Perum Bumi Tegal Besar
+-8.20196	113.61315	7	Restaurant	Pecel Pedes Mbok Di	Jl. Argopuro
+-8.20199	113.69147	45	Other places	Perumahan Bumi Tegal Besar Blok EC-21	Jl. Moh. Yamin Blk. EC No.21
+-8.20200	113.69871	39	Other places	Lion Parcel - Raissa Gassania Ashmaylca Indonesia	Jalan Basuki Rahmat No 162, Kab. Jember
+-8.20205	113.61298	34	Shop	argopuro elektro	Jl. Argopuro No.15
+-8.20221	113.61870	32	Cafe	Cafe and Resto Nelayan	Jl. Dharmawangsa V
+-8.20222	113.61848	14	Car and motorbike	MADANI MITRA MANDIRI SHOWROOM (Kantor MMM MOBIL)	Jl. Semeru Perempatan Lampu Merah No.1, Krajan, Ajung, Kec
+-8.20227	113.69008	45	Other places	Perumahan Bumi Tegal Besar blok DD-39	Jember
+-8.20229	113.61288	8	Cafe	Cafe macho	Jl. Argopuro No.9-15
+-8.20229	113.61800	5	Shop	Furniture Kerajinan Ukir - Jember	JL. Rengganis Rambigundam (Dusun Krajan Lor)
+-8.20230	113.68998	46	Other places	Perum Bumi Tegal Besar Blok DD 15	Jember
+-8.20236	113.61819	29	Car and motorbike	Hino Jember	Jl. Dharmawangsa No.47
+-8.20237	113.68774	47	Other places	PT. Abra Yamaku Indonesia	Jember
+-8.20238	113.64027	34	Restaurant	Rohma Jasa Catering	Perumahan Griya Mangli Indah 9
+-8.20238	113.64027	50	Other places	PT. Berkah Joyo Mandiri	Perum Mangli Indah Permai Jln.HM Yasin no.37 Mangli Kaliwate
+-8.20238	113.64027	67	Other places	Pinjaman Dana Tunai/Kredit Mobil	Jalan Giya Mangli Indah 4
+-8.20238	113.69874	70	Car and motorbike	TrxDrive AUTO	Kaliwates
+-8.20242	113.68690	14	Restaurant	Mie Ayam & Bakso Tunggal Rasa 4	Perumahan Bumi Tegal Besar
+-8.20246	113.68705	10	Shop	Mutia Hijab Jember	Jl. Bumi Tegal Besar Blk. AI No.15
+-8.20247	113.65421	42	Other places	Villa Ajung Bumi Asri	jl. Otto Iskandardinata, Ajung
+-8.20250	113.69586	10	School	SMPN 08 Jember	Jl. Basuki Rahmad No. 25, Kaliwates
+-8.20251	113.69859	68	Other places	UD. R K R Jitu jaya	Jalan Basuki Rahmat 162
+-8.20254	113.69263	42	Minimarket	Khayza Olshop Jember	Jl. Bumi Tegal Besar No.12A Blok FG
+-8.20255	113.68548	15	Shop	Depo Bata	Jalan Bumi Tegal Besar 10
+-8.20255	113.68548	37	Other places	Queen Kutai Cluster & Vilonia Queen Cluster	Jalan Moh Yamin Tegal Besar
+-8.20256	113.68644	22	Restaurant	Lalapan pangestu Bumi Tegal Besar	Perum Bumi Tegal Besar
+-8.20257	113.68548	3	Cafe	Queen Cafe & Resto Jember	Jember
+-8.20257	113.68548	56	Other places	Kinansyah Group	jln M.Yamin, Tegal Besar, Kaliwates
+-8.20258	113.68680	11	Shop	Calianna Official	Jalan Kabupaten
+-8.20260	113.68654	3	Restaurant	Soto Banjar Sambang Borneo - Soto Ayam Jember Khas Kalimantan	Ruko, Jl. Bumi Tegal Besar No.3 Blok A3
+-8.20262	113.61275	67	Other places	666 Trans	Perumahan Argopuro RV3 No. 8
+-8.20263	113.65414	27	Car and motorbike	Automas Bengkel Mobil	Jl.Otista No.2
+-8.20264	113.61713	39	Car and motorbike	Mobil™ Car Care	Jl Darmawangsa No 27 Dusun Gayan Desa Kaliwining
+-8.20267	113.69069	28	Restaurant	Resto Sultan	Jalan Moh Yamin 4
+-8.20270	113.68537	-18	Alfamart	Alfamart	Jl. Moh. Yamin Kel No.123
+-8.20271	113.68710	10	Shop	Moli Petshop	Jl. Bumi Tegal Besar No.9
+-8.20272	113.69067	3	School	nadhif.avia.utama	Jalan Moh Yamin 4
+-8.20276	113.68832	13	Restaurant	RRTB Culinary	Jalan Bumi Tegal Besar 26
+-8.20278	113.61262	63	Other places	cek sound	Jalan Argopuro 3
+-8.20278	113.64304	41	Other places	Kali Semanggir	Jember
+-8.20281	113.69273	38	Cafe	SUSU Kedelai Mboys	Perumahan Bumi Tegal Besar Blok FH RW.3 Karanganyar
+-8.20282	113.68939	32	Other places	Pesona Atap Sejati	BTB, Perumahan Bumi, Blk. BM No.20
+-8.20284	113.61278	48	Shop	Aisyah Collection	Depan gudang poling PTP X, Jl. Argopuro
+-8.20284	113.69689	3	Car and motorbike	Mobil Kulak 88	Jl. Basuki Rahmat No.112
+-8.20285	113.61057	41	Other places	Gudang Karang Rambipuji	Desa Gudang Karang
+-8.20287	113.61244	60	Other places	PTP Nusantara X Rambipuji	Jember
+-8.20287	113.69485	29	Hotel	Villa Muktisari	Jl. Basuki Rahmad
+-8.20293	113.68875	71	Other places	Pijat Bayi Bu Anik	Perumahan Bumi Blk. DI
+-8.20297	113.61082	43	Other places	AMD Furniture	Jl. Pemuda
+-8.20298	113.68838	26	Restaurant	Sego Sambel Jeroan Jember	Jalan Bumi Tegal Besar BD/11
+-8.20300	113.61642	27	Mosque	Masjid Baitul Mukhlisiin	Jember
+-8.20303	113.68832	6	Restaurant	SSJ Sego Sambel Jember	Bumi Tegal Besar Blok BD.11
+-8.20303	113.69666	70	Car and motorbike	Bengkel Purnomo	Jl. Basuki Rahmat GG SMP 8 No.6, RT.003/RW029
+-8.20303	113.69670	39	Car and motorbike	Mobil Car Care	Jl Basuki Rahmat GG SMP 8, No 6, RT003/RW029,Tegal Besar
+-8.20310	113.62688	6	Restaurant	Warung Lalapan M3 Dharmawangsa	Jl. Dharmawangsa Gg. Lumbung No.28
+-8.20312	113.61546	13	Restaurant	Soto Ayam Madura H Khaliq	Jl. Dharmawangsa No.47
+-8.20318	113.69001	58	Travel	Anugerah Travel	Perumahan Bumi Tegal Besar Blok BT No.20A Jalan Bumi Tegal B
+-8.20318	113.69463	56	Other places	East West Seed	Jember
+-8.20325	113.61521	1	Shop	Ahmad Cell	Jl. Dharmawangsa No.13
+-8.20328	113.61442	39	Other places	Stasiun Rambipuji	Jl. Dharmawangsa No. 184
+-8.20328	113.68777	33	Mosque	Masjid Al-Istiqomah	Jember
+-8.20333	113.61403	39	Car and motorbike	Wuling Perkasa Jember Yafi	Jalan Dharmawangsa 47
+-8.20333	113.61403	45	Car and motorbike	Wuling Jember Adhistyp	Jalan Dharmawangsa 47
+-8.20333	113.61403	69	Car and motorbike	Wuling jember official	Jalan Dharmawangsa 47
+-8.20335	113.69809	-24	Indomaret	Indomaret	Jalan Imam Bonjol 6
+-8.20337	113.69801	14	Restaurant	SR Basuki Rahmat	Jl. Basuki Rahmat
+-8.20341	113.69814	31	Bank	Bank BRI Unit Tegal Besar	Jalan Basuki Rahmat 128
+-8.20342	113.61467	3	Shop	Fitri Collection	Jl. Dharmawangsa No.184
+-8.20343	113.65467	-19	Alfamart	Alfamart	Jl. Otto Iskandardinata No.67
+-8.20347	113.61288	17	Shop	Gubug Sandangan Store	jalan Argopuro ( depan gudang poling PTP X ) , Rambigumdam
+-8.20352	113.68885	64	Other places	Dapur Bu Maman	Perum Bumi Tegal Besar Blok BJ 12
+-8.20355	113.61570	23	Car and motorbike	Rajawali Motor	Jalan Raya Rambipuji 88
+-8.20357	113.61263	30	Mosque	Masjid Al Hikmah Rambigundam	Jember
+-8.20359	113.61235	17	Cafe	K-Lang Rest Area	jl Argopuro, Rambigundam, Rambipuji
+-8.20360	113.61404	38	Shop	Toko Pancing Maharani	Jl. Dharmawangsa No.200
+-8.20363	113.61392	10	Restaurant	Soto Lamongan Stasiun Rambipuji	Jl. Dharmawangsa No.12a
+-8.20363	113.61452	28	Shop	Toko Ramai Pecah Belah	Jl. Dharmawangsa No.27
+-8.20363	113.68981	55	Other places	Ovel Rentcar	Perum, Jl. Bumi Tegal Besar Blk. B No.11, RT.005/RW.018
+-8.20370	113.69767	4	School	SDN Tegal Besar 2	Jalan Basuki Rahmat 196
+-8.20378	113.64079	29	Shop	Seribu Mainan	Perumahan Griya Mangli Indah 18
+-8.20381	113.65254	33	Other places	MI Salafiyah Syafiiyah	Jl. Cendrawasih No.21, RW.011
+-8.20387	113.65250	45	Other places	khasjember.id	Jalan Cendrawasih 39
+-8.20388	113.61335	51	Other places	Gita salon	Jln rengganis Rambigundam Rambipuji Jember
+-8.20389	113.61227	36	Restaurant	Warung Rujak Cingur Mbak Mila	Jl. Argopuro No.227
+-8.20395	113.61330	32	Restaurant	Rawon Pecel Stasiun Rambipuji	Jember
+-8.20396	113.61330	23	Cafe	Kedai Pejalan Rambipuji	Pertokoan Mutiara stasiun Rambipuji, Jl. Dharmawangsa No.02
+-8.20396	113.61331	33	Shop	Sumber Jaya 2	Jalan Dharmawangsa 9
+-8.20396	113.65376	1	Shop	Jember Market Art PSJ	Jalan Cendrawasih 112
+-8.20397	113.61384	1	Bank	PT. BPR Bintang Niaga	Jl. Dharmawangsa No.29
+-8.20397	113.65495	34	Shop	CAHAYA Fashion	Jl. Otto Iskandardinata
+-8.20404	113.68279	38	Other places	Sewa Mobil Wijaya Rentcar	Jln.Moh Yamin, Nomer yang tertera di akun resmi kami cuma 08
+-8.20417	113.64648	47	Other places	Air Reverse Osmosis Pancakarya	Jalan Cendrawasih 174
+-8.20422	113.69753	34	Shop	La.Verte, pernak-pernik pernikahan dan kotak kado	Jember
+-8.20424	113.68796	38	Restaurant	SOPONYONO Resto	Jalan Bumi Tegal Besar 10
+-8.20425	113.61218	38	Cafe	Warkop Pak Salim	Jember
+-8.20425	113.68775	52	Beauty and barber	Salon Early	Jember
+-8.20433	113.65041	39	Other places	Mutiara Rasa Jember	Jl. Cendrawasih 60 Pancakarya
+-8.20433	113.65471	27	Car and motorbike	𝙁𝘼𝙃𝙈𝙄 𝙈𝙈𝙈 𝙈𝙊𝘽𝙄𝙇	Jember
+-8.20433	113.68940	40	Other places	MoroWangi Laundry Jember	Jember
+-8.20435	113.68935	40	Other places	Laundry Morowangi	Jl Perum Bumi Tegal Besar Blok BR14R
+-8.20437	113.69724	23	Government office	SMK Raudlatul Akbar	Jalan Jenderal Basuki Rachmad 58
+-8.20439	113.61271	30	Other places	Polsek Rambipuji	Jl. Dharmawangsa No.47
+-8.20439	113.65517	41	Shop	Distributor Nagitachip	Villa Ajung Bumi Asri Blok A 8 Dusun Klanceng RT/RW. 001/002
+-8.20440	113.65500	39	Other places	Multimedia Cellular	Jalan Otto Iskandardinata
+-8.20440	113.65774	4	Hotel	Perum Villa Ajung Bumi Asri	Jl. Otto Iskandardinata
+-8.20441	113.69966	34	Shop	Trifash Grosir Fashion	Perumahan Muktisari Blok L 12
+-8.20445	113.69731	-17	Alfamart	Alfamart	Jalan Basuki Rachmat 155
+-8.20447	113.61173	14	Shop	Mebel Gajah Mada	Jalan Gajah Mada 8
+-8.20449	113.69717	32	Other places	CV Becomindo	Jl. Basuki Rahmat No.208
+-8.20453	113.68311	23	Mosque	Masjid Sukri Adenan	Perumahan Taman Anggrek Regency
+-8.20457	113.61198	28	Bank	Bank Jatim KCP Rambipuji	Jl. Gajah Mada
+-8.20458	113.69716	36	Shop	Toko Putra Fajar Jaya	Jl. Basuki Rahmat No.210A
+-8.20462	113.61146	14	Bank	Bank BNI KCP Rambipuji	Jalan Gajah Mada 15
+-8.20462	113.62685	4	School	SDN Kaliwining 06	Unnamed Road
+-8.20463	113.68322	8	School	Yayasan Pendidikan Fair Course	Jl. Taman Anggrek Regency D1 No. 5
+-8.20464	113.61144	5	Shop	Toko Mulia Baru (MELINDO)	Jl. Gajah Mada No.18
+-8.20466	113.61169	10	Pharmacy	Apotik Semesta Group Rambipuji	Jl. Gajah Mada No.1
+-8.20468	113.61158	37	Restaurant	Depot Rawon Pecel Rambi	Jalan Darmawangsa
+-8.20472	113.61154	23	Bank	Bank Bni Rambipuji	Jl. Gajah Mada No.15
+-8.20472	113.61179	-11	Indomaret	Indomaret Rambipuji	Jl. Mangun Sarkoro Gg. Kav. Jl. Gajah Mada No.3
+-8.20472	113.63971	40	Other places	Kali Kerang (vattendrag i Indonesien, lat -8,20, long 113,64)	Jember
+-8.20474	113.61108	40	Bank	Bina Artha Ventura	Jember
+-8.20477	113.65520	32	Beauty and barber	MMC Ajung	Jl. Otista
+-8.20478	113.61127	37	Shop	Indra Jaya Corp	Jl. Gajah Mada
+-8.20482	113.61101	14	Car and motorbike	Planet Ban Jalan Gajahmada Rambipuji	Jl. Gajah Mada No 33 Rt 03 Rw 22,Kelurahan Rambi Puji, Kec
+-8.20484	113.61324	54	Other places	Rumah Seni jati Belanda Rambipuji	Rambipuji
+-8.20485	113.61123	69	Beauty and barber	Salon pasifik	Jember
+-8.20487	113.65971	42	Other places	Pergudangan Ajung Tegalbesar Jember	Jember
+-8.20491	113.67776	59	Other places	SMP Plus Darushollah	Jalan Krajan Tegal Besar, Tegal Besar, Kaliwates, Limbung Sa
+-8.20493	113.69855	24	Restaurant	Handayani Warung dan Catering	Perum Muktisari RK 6
+-8.20495	113.69748	24	Government office	Kantor Kelurahan Tegal Besar	Kelurahan Tegal Besar, Kaliwates
+-8.20497	113.61078	6	School	TK ABA 1 Rambipuji	Jl. Gajah Mada No.7
+-8.20501	113.69833	33	Restaurant	Muktisari RK5	Perum Muktisari RK 5
+-8.20508	113.60997	15	Car and motorbike	Selvi Sales Honda Surya Gemilang Motor	Jember
+-8.20513	113.68288	17	Cafe	Kedai C'moy Tahu	Jl. M Yamin ( Depan Alfamart) Taman Anggrek Tegal Besar
+-8.20517	113.69697	32	Other places	Puskesmas Kaliwates	Jl. Basuki Rahmat No.199
+-8.20525	113.61021	10	Bank	Bank Central Asia	Jalan Gajah Mada 35
+-8.20526	113.65562	18	Mosque	Masjid Jamik An Nur Ajung Jember	Jember
+-8.20527	113.60966	7	Shop	Viktori Elektronik	Jl. Gajah Mada No.50
+-8.20528	113.68329	28	Shop	Madu Bungah	Perumahan Jl. Taman Anggrek Regency No.D1-19
+-8.20531	113.68928	53	Car and motorbike	Bengkel Mobil RESTU SAHRI	Perumahan Griya Permata Buana, Jl. Basuki Rahmat no E 88
+-8.20535	113.65575	1	School	SDN Ajung 03	Jl. Otto Iskandardinata
+-8.20538	113.60934	24	Car and motorbike	Anugerah Motor Jember	Jalan Gajah Mada 53
+-8.20538	113.60934	53	Car and motorbike	Info motor honda jember	Jalan Gajah Mada 53
+-8.20541	113.62695	32	Beauty and barber	Tas cukur aku	Jl. Bedadung, RT.003/RW.006
+-8.20545	113.68921	34	Restaurant	Dapoer Idjo Ibu Fatim	Griya Permata Buana D-14 Jalan Basuki Rahmat Gumukbago
+-8.20547	113.60976	62	Car and motorbike	Ahass ASM Jember	Jl. Gajah Mada No.49-51
+-8.20547	113.62701	2	Shop	Toko Aang Seluler	Jl. Bedadung
+-8.20548	113.69658	43	Restaurant	Roemah Lodeh Ti2k	Jl. Basuki Rahmat No.220
+-8.20558	113.65970	56	Other places	Besi Pak Wahyu	Pergudangan Pesona Ajung Park
+-8.20559	113.68926	42	Other places	Perum Griya Permata Buana	Muktisari
+-8.20561	113.60911	64	Other places	Rahmad Jaya One FotoCopy	Jl. Gajah Mada No.76
+-8.20561	113.68212	39	Car and motorbike	mobilbos Jember jual beli mobil bekas Dan pinjam dana	Jalan M Yamin Tegal besar jember
+-8.20565	113.60940	28	Car and motorbike	Roni Honda	Jalan Gajah Mada 53
+-8.20565	113.61179	8	School	Smp Negeri 1 Rambipuji	Jl. dr. Soetomo, no. I Rambipuji
+-8.20565	113.69687	42	Sport	UPT BLK Jember	Jalan Basuki Rahmat 203
+-8.20566	113.61063	54	Other places	Cellcutter Alat Kitan Elektrik	Jl. DR. Sutomo GG 4 No.17 RT 04 RW 22
+-8.20568	113.68031	14	Shop	Sean Leather Craft	Tegal Besar Residence Blok E 08 Kaliwates
+-8.20569	113.68050	24	Shop	Garnado Craft	residence
+-8.20573	113.68239	41	Other places	Taman Anggrek Regency	Jl. Taman Anggrek Regency No.D6/30
+-8.20574	113.68159	16	Shop	Media Nusantara	Perumahan Istana Tegal Besar Cluster Demak B19 Kaliwates Jem
+-8.20574	113.68159	23	School	Bimbel OLC Edukasi IPDN TNI POLRI CPNS Kedinasan	JL.Moh Yamin Kaliwates Jember Jawa Timur
+-8.20576	113.68551	27	Cafe	Lotus Cafe n' Resto	Jember
+-8.20578	113.65768	49	Other places	Lapangan Bola Ajung	Jalan M. H. Thamrin
+-8.20583	113.60008	55	Other places	Tk.Assuniyah	Jember
+-8.20584	113.68401	25	Government office	Perumahan Tegal Besar Estate	Lingk. Karang Anyar Jl. Moh. Yamin
+-8.20585	113.60909	2	School	SMA Muhammadiyah 1 Rambipuji	Jl. Gajah Mada No.61
+-8.20586	113.65487	48	Other places	Herolanda LB	Jl. Anjasmara
+-8.20588	113.68441	38	Shop	Kurnia Sejati	Jember
+-8.20588	113.69526	26	Other places	SMA Negeri 3 Jember	Jalan Jenderal Basuki Rahmat 19
+-8.20590	113.65843	9	Minimarket	Sub Terminal Ajung Jember	Jalan M. H. Thamrin
+-8.20593	113.60881	3	Car and motorbike	Rajawali Motor	Jl. Gajah Mada No.86
+-8.20593	113.65459	34	Other places	KUA Kecamatan Ajung	Jl. Semeru
+-8.20597	113.65556	4	Restaurant	Pasar Ajung	Jl. Anjasmara
+-8.20598	113.69604	14	Restaurant	Anugrah Minang	No.230 Jalan Basuki Rahmat
+-8.20601	113.60892	66	Other places	Pupuk Sriwidjaja	Kaliwining 158
+-8.20601	113.60893	79	ATM	Bank Mandiri	Jalan Gajah Mada 59-59
+-8.20612	113.60883	28	Restaurant	Ayam Songkem jember	jl. gajah mada XIV/107
+-8.20616	113.60272	52	Other places	Jembatan Kali Putih	Jember
+-8.20619	113.69017	29	School	Madrasah Tsanawiyah Swasta Sirojul Ulum	JL. Seputih, No. 1, Tegal Waru
+-8.20623	113.68091	13	Restaurant	RRTB Culinary	Jalan Bumi Tegal Besar 26
+-8.20623	113.68091	17	Cafe	Kedai C'moy Tahu	Jl. M Yamin ( Depan Alfamart) Taman Anggrek Tegal Besar
+-8.20623	113.68091	20	Shop	Jilbab Jember	Queen Gardenia blok Orchid A18, Tegalbesar, Kaliwates (googl
+-8.20623	113.68091	26	Shop	Murah Jaya Toko dan Konstruksi Bangunan	Jember
+-8.20623	113.68091	46	Other places	Nu Amoorea Jember	Perumahan istana tegal besar cluster Blambangan B31
+-8.20623	113.68091	48	Other places	Warta TV	Perumahan Green Garden Residence 34
+-8.20628	113.66306	30	Other places	Perumahan Grand Permata Ajung	Jalan Mh Thamrin
+-8.20635	113.65571	24	Car and motorbike	Bakul Mobil Jember	Jalan Mangga 11
+-8.20640	113.60850	30	Pharmacy	Apotek Mulya Putra	Jl. Gajah Mada No.83
+-8.20642	113.66344	5	Hotel	Grand Permata Ajung	Jl. MH. Thamrin
+-8.20646	113.68246	34	School	Kursus Mengemudi Mentari	Perum Garha Citra Mas BLOK K24
+-8.20648	113.69572	14	Restaurant	Mixue	Jl Basuki Rahmad
+-8.20653	113.60834	35	Restaurant	Sate Ayam Bu Ani	Jl. Gajah Mada No.95
+-8.20654	113.66337	43	Other places	TK Angrek Ajung Jember	Jalan MH Thamrin 143
+-8.20654	113.68259	48	Restaurant	Dian's Bakery	Unnamed Road
+-8.20659	113.68610	14	Restaurant	D'bronto Resto	Jl. Moh. Yamin No.194, Area Sawah/Kebun, Tegal Besar, Kec. K
+-8.20669	113.60831	68	Beauty and barber	barberhubjember	Jalan Gajah Mada 68
+-8.20670	113.69569	8	Restaurant	Warung Warna	No. 68132, Jl. Basuki Rahmat No.244
+-8.20672	113.68165	14	Mosque	Masjid At-Taqwa	Perum Garha Citra Mas
+-8.20675	113.61127	17	Cafe	warung kopi NONGGO	Jl. DR. Sutomo No.09
+-8.20675	113.68507	9	Restaurant	Warung Kikil Nikmat	Jl. Moh. Yamin
+-8.20693	113.61211	67	Other places	Bintang Utama UD	Jalan Jayanegara 33
+-8.20699	113.68452	53	Other places	JEKCO	Jalan M Yamin Kel Tegal Besar Kec. Kaliwates
+-8.20700	113.60759	13	Restaurant	Rawon Rambi	Jl. Gajah Mada No.128
+-8.20700	113.68250	49	Other places	Graha Citra Mas	Graha Citra mas No.M-23
+-8.20704	113.60737	67	Other places	adeeva trans	Jalan Dharmawangsa 136
+-8.20705	113.68490	10	Restaurant	Bebek Leegong	Jl. Moh. Yamin
+-8.20706	113.68329	28	Hotel	Perumahan Graha Citra Mas Blok O23	Graha Citra Mas, Perumahan Blok O23
+-8.20708	113.61122	40	Cafe	Es Coklat V	Jl. DR. Sutomo No.depan
+-8.20716	113.68600	26	Shop	Jember Laptop	Perumahan New Tegal Besar Cluster 8
+-8.20723	113.69544	53	Other places	Làngkawi Jaya Accu	Jl.basuki Rahmad 223.Gladak Pakem
+-8.20723	113.69544	6	Car and motorbike	Toko Langkawi Jaya Accu	Jl. Basuki Rahmat No.223
+-8.20725	113.61128	61	Beauty and barber	Inexz Salon and Spa	Jalan Mangunsarkoro 42
+-8.20732	113.60823	33	School	SD Rambipuji 1	Jl. Mangunsarkoro
+-8.20743	113.69569	35	Beauty and barber	Toko Glossary Cosmetik	Jl. Basuki Rahmat No.231
+-8.20746	113.60884	44	Other places	PLN ULP Rambipuji	Jl. Dharmawangsa No.42
+-8.20746	113.69509	6	Shop	Marks Jember	Jl. Basuki Rahmat No.264
+-8.20756	113.66328	32	School	Pondok Pesantren Al Imam Asy Syafii	Jalan MH Thamrin Gg Kepodang 5
+-8.20761	113.69849	51	Other places	Pondok Pesantren Minhajul Atsar	Jl. Wolter Monginsidi Gg. V
+-8.20766	113.60884	38	Restaurant	Tentang Kamu Drink	Kantor Camat Rambipuji, Jl. Mangunsarkoro No.18
+-8.20770	113.69518	38	Shop	Honda Ahass	Jember
+-8.20775	113.60954	37	Other places	wbcourse rambipuji	Jl Mangunsarkoro, Rambipuji
+-8.20780	113.60876	16	Government office	Kantor Kecamatan Rambipuji	Jember
+-8.20783	113.60778	15	Sport	Alun Alun Jember	jember
+-8.20784	113.60696	41	Shop	Ark	Jember
+-8.20784	113.61279	39	Bank	KPN Eka Pakti	JL. Ki S Mangunsarkoro No.14
+-8.20784	113.68508	63	Other places	Vanny Aplikasi	Jl. New Tegal Besar Cluster No.8
+-8.20784	113.69636	41	Shop	Buku Sunnah Jember	Perumahan Muktisari Blok BBB 9, Kranjingan Pakem
+-8.20787	113.68254	5	Mosque	Masjid At-Taqwa	Perumahan Graha Citra Mas
+-8.20791	113.68910	27	Other places	Rabbani Residence	Unnamed Road
+-8.20792	113.60730	26	Bank	PT BPR Rambi Artha Putra	Jl. Dr. Wahidin Sudirohusodo No.3
+-8.20795	113.60749	12	Shop	ND FASHION	Jl. Samanhudi
+-8.20795	113.68282	18	Shop	Toko Pertanian Roemah Benih	Perum Graha Citra Mas Blok S No 4
+-8.20801	113.60773	34	Cafe	Warkop Lesehan	Jl. Samanhudi No.28 stand pasar
+-8.20802	113.69998	66	Other places	Reparasi Sepatu Jember Dengan Mesin	Jalan Wolter Monginsidi 47
+-8.20803	113.60674	23	Pharmacy	Apotek Maulana 5	Jember
+-8.20805	113.65710	40	Restaurant	warung nusantara	Jl. KH. Sirat
+-8.20811	113.65761	14	Restaurant	Dapur A2	Jalan KH Sirat, Krajan, Ajung, Kec. Ajung, Kabupaten Jember
+-8.20813	113.60715	4	Restaurant	Pasar Rambipuji	8f8da22a5d5351c
+-8.20813	113.69645	8	Shop	Gaya Elektronik	Jln basuki rahmat Perum bumi este muktisari tahap 03 blok BB
+-8.20818	113.68938	36	Other places	Yayasan Lorong Faradisa	D13 Rabbani Residence
+-8.20818	113.68941	3	Sport	Lofagym - Rabbani Residence | Gym Khusus Wanita | Gym Khusus Muslimah	D13 Rabbani Residence
+-8.20820	113.60851	28	School	TK Pertiwi	Jl. WR Soepratman No.07
+-8.20823	113.60858	18	Government office	Rambipuji City Jember	Jember
+-8.20829	113.60709	62	Other places	Waroeng Cofe	100MFrom Rambipuji
+-8.20832	113.60887	36	Cafe	Kedai Coffee	Jl. WR Soepratman
+-8.20835	113.69215	42	Mosque	Masjid Al Amien	Perumahan Indah Pemali
+-8.20837	113.60828	29	Other places	Kantor Pos Rambipuji	Jl. Samanhudi
+-8.20837	113.60884	31	Government office	Balai Penyuluhan Keluarga Berencana Kecamatan Rambipuji	Jl. WR Soepratman No.70
+-8.20837	113.69716	9	School	Emasaji Kursus Mengemudi & Biro Jasa	Perum. Bumi Este Muktisari, Blok BBG No.14-15 Tahap, RW.3
+-8.20847	113.61950	27	Car and motorbike	Roni Honda	Jalan Gajah Mada 53
+-8.20852	113.68471	64	Other places	abimanyutour	Perumahan Rabbani Residence 11
+-8.20853	113.68907	14	School	Kuttab Rabbani	Perumahan Rabbani Residence 3
+-8.20855	113.60619	55	Beauty and barber	Salon Ira and Barbershop	Jl. Gajah Mada No.135
+-8.20855	113.60694	9	Restaurant	Hardiman	Pasar Rambipuji Blok R No. 54, JL Dr. Wahidin SH, No. 21, Ra
+-8.20864	113.68475	43	Health	Hipnoterapi Jember	Perumahan Taman Gading 9
+-8.20865	113.68526	26	Hotel	New Tegal Besar Cluster	Jl. Moh. Yamin
+-8.20867	113.60554	23	Government office	Desa Rambipuji	Jalan Gajah Mada 184
+-8.20876	113.68497	27	Car and motorbike	Raja Diskon Mobil Suzuki Jember	Perumahan New Tegal Besar Cluster 19
+-8.20880	113.60645	47	Beauty and barber	Ratna Salon	Jl. WR Soepratman
+-8.20882	113.60671	15	Mosque	Masjid Besar Ash-Shirothol Mustaqim	Jl. WR Soepratman No.22
+-8.20884	113.60649	22	Cafe	Omah Uenak Cafe and Resto	Jember
+-8.20888	113.68484	47	Other places	Drwskincare Jember	Perumahan Rabbani Residence 5
+-8.20889	113.60651	17	Sport	Point gym	Jember
+-8.20894	113.60474	17	Restaurant	Soto Madura Rambipuji, Jl. Gajah Mada 226 Rambipuji Jember Jawa Timur	Jember
+-8.20899	113.68519	66	Other places	Jempolindo	Perumahan New Tegal Besar Cluster 25
+-8.20903	113.60096	33	Car and motorbike	Cristal Car and Motorcycle Wash	Jl. Ahmad Yani
+-8.20904	113.68948	14	Mosque	Masjid Abdillah Rabbani Residence	Pakem
+-8.20908	113.60553	36	Restaurant	Warung Mbak Ima	Jember
+-8.20910	113.69239	18	Hotel	Perum Indah Pemali Jember	Jember
+-8.20913	113.69431	11	Shop	Bolobolo Baby Shop	Jl. Basuki Rahmat No.263
+-8.20922	113.69405	14	Restaurant	Wisata Kuliner Jember	Jalan Basuki Rahmat, Pakem, Kranjingan, Sumbersari, Jember R
+-8.20923	113.69902	31	Other places	Gemilang Usaha Mandiri	Jalan Wolter Monginsidi V no. 66
+-8.20932	113.60624	54	Other places	LKP Tenses Rambipuji	Jember
+-8.20940	113.60154	32	Car and motorbike	Aneka Mobil 86	Jalan Jayanegara 25
+-8.20940	113.60529	41	Bank	Bank BRI Unit Rambipuji	Jl. Gajah Mada No.169
+-8.20944	113.60858	36	Other places	Mabes Al-Hasby Pusat	Jember
+-8.20947	113.60411	26	Shop	Hoki Music	Jl. Gajah Mada No.230
+-8.20951	113.69416	3	School	SDN Kranjingan 01	Jalan Basuki Rahmat 268
+-8.20953	113.60494	33	Restaurant	C'Bezt Fried Chicken	Jl. Gajah Mada
+-8.20953	113.69405	38	Shop	Toko Jamu	Jl. Basuki Rahmat No.265
+-8.20954	113.69410	47	Shop	Depo Plafon PVC Jember	Jl. Basuki Rahmat No.265
+-8.20963	113.60497	29	Restaurant	Rujak Cingur Rambipuji	Jl. Gajah Mada
+-8.20965	113.60472	-17	Indomaret	Indomaret Gajah Mada Rambipuji	Jl. Gajah Mada No.124
+-8.20976	113.65630	31	Shop	Pt. Aneka Karya Unggul	Jember
+-8.20979	113.69373	10	Restaurant	Soto Segeeer Solo	Jl. Basuki Rahmat No.290
+-8.20982	113.60242	50	Car and motorbike	Dieler tossa kaisar	Jl. Jayanegara No.2
+-8.20985	113.69472	29	Beauty and barber	Bianca Salon Muslimah	+- 6 rumah timur lampu merah, Gladak Pakem, Jl. Wolter Mongi
+-8.20986	113.60223	53	Other places	Pertigaan Rambipuji-Balung	Jl. Jayanegara No.25
+-8.20997	113.60188	9	Restaurant	Warung Pojok	Jl. Rambipuji - Balung No.6
+-8.21003	113.69331	54	Other places	Kranjingan	Jl. Basuki Rahmat No.298
+-8.21003	113.69855	29	Other places	PT. Cefila	Jl. Walter Monginsidi No. 88 AB
+-8.21004	113.66505	15	Mosque	Masjid Baitul Amanah Darul Ulum	Jalan M. H. Thamrin
+-8.21008	113.60450	40	Shop	Az Cell	Jl. Gajah Mada No.185
+-8.21011	113.60313	31	Car and motorbike	Yamaha Sip Rambipuji	Jl. Gajah Mada No.238-240
+-8.21022	113.69571	34	Other places	PHC Gladak Pakem	Jl. Wolter Monginsidi No.25
+-8.21027	113.60435	32	Other places	pencapar benih semangka	Jl. Gajah Mada puskesmas No.depan
+-8.21033	113.69353	6	Restaurant	Dapoer Echo64	Jl. Basuki Rahmat No.285
+-8.21045	113.60443	40	Other places	Puskesmas Rambipuji	Jalan Gajah Mada
+-8.21051	113.69323	17	Beach	Pantai Payangan	AmbuLu
+-8.21058	113.60468	14	Government office	Balai Desa Rambipuji Kec. Rambipuji	Jalan Dharmawangsa 232
+-8.21064	113.60394	18	Government office	Kantor Desa Rambipuji	National Rte 3 No.226
+-8.21069	113.60088	5	School	TK Tunas Rimba	Jl. Airlangga No.14
+-8.21073	113.69301	69	Other places	Kutus Kutus Asli Bali	Jl. Basuki Rahmat No.314
+-8.21075	113.69320	36	Restaurant	Waung Bu Ernik	Jl. Basuki Rahmat No.293
+-8.21104	113.65683	39	Bank	Bank BRI Ajungmangli	Jl. Semeru
+-8.21112	113.69270	14	Restaurant	Pasar Pakem	Jalan Basuki Rahmat 272
+-8.21114	113.63192	39	Other places	MARGA ADHIKA FARM	Jembatan Gantung 1, bedadung wetan,Darmawangsa, Tugusari, Ka
+-8.21115	113.69383	17	Mosque	Masjid Al Baitul Muhibbin	Jalan Basuki Rahmat
+-8.21116	113.66743	56	Car and motorbike	𝗠𝗼𝗯𝗶𝗹 𝗝𝗲𝗺𝗯𝗲𝗿.𝗶𝗱	Jalan Semeru 89
+-8.21119	113.69297	14	Car and motorbike	Planet Ban Basuki Rahmat Kranjingan Jember	Jl. Basuki Rahmat 83 Rt 3 Rw 3 Kel Kranjingan,Kec Sumbersari
+-8.21122	113.67683	53	Car and motorbike	Check Point	Jl. MH. Thamrin No.166
+-8.21127	113.69292	-11	Alfamart	Alfamart	Jl. MH Thamrin
+-8.21134	113.66712	35	Other places	Sadewa	Jl. MH. Thamrin
+-8.21144	113.60071	28	Cafe	Wisata Gumuk Gong	Jl. Raya Lumajang - Jember
+-8.21152	113.67526	64	Other places	SMP Negeri 2 Rambi Puji	Jalan Widuri 1
+-8.21175	113.60435	44	Other places	Hendcoffee roastery	Gumuk limo rt19 rw17 nogosari Rambipuji jember
+-8.21175	113.60435	50	Other places	Rumah Seni jati Belanda Rambipuji	Rambipuji
+-8.21221	113.66856	65	Other places	Sukmo Property	Jl.MH. Thamrin, Ajung, Kec. Ajung
+-8.21225	113.66859	65	Other places	Pupuk Paten Sawit	Jl. MH. Thamrin Desa Ajung, Kecamatan Ajung
+-8.21229	113.65682	12	Hotel	Hotel Bukit Beringin Indah	Jl. Semeru No.89
+-8.21230	113.68977	4	School	Sekolah Tinggi Dirasat Islamiyyah Imam Syafi'i	Gg. Kepodang No.5
+-8.21232	113.66866	32	Sport	Indah Logistik Cargo Jember	Jalan MH Thamrin 143
+-8.21242	113.68998	56	Other places	Redaksi Konsultasi Islam	Jl. MH. Thamrin Gg. Kepodang No.5
+-8.21244	113.66866	9	Sport	Rambo Sports 3	Jl. MH. Thamrin No.124
+-8.21247	113.65683	8	Cafe	Angkringan BIG BOSS	Jl. Semeru
+-8.21247	113.69169	34	Clinic	Gemilang Psikologi	Jl. MH. Thamrin No.6
+-8.21249	113.69105	40	Other places	Ubud Arts Gallery Jember 1	pakem
+-8.21256	113.60563	21	Shop	Mulia Baru	Jalan Gajah Mada 12
+-8.21256	113.60563	54	Other places	Gg Scorpion Rambipuji	Jalan Gajah Mada 12
+-8.21260	113.69189	33	Car and motorbike	Sejati. CV	Jalan M H Thamrin 1
+-8.21266	113.67564	67	Other places	Rumah wifi	Perumahan Ajung Residence 11
+-8.21268	113.69148	30	Travel	Bosowa Taxi Jember	Jl. MH. Thamrin No.12
+-8.21270	113.69150	16	School	Stdi Imam Syafi'I	Jalan M H Thamrin 5
+-8.21270	113.69150	57	Other places	Konsultasi Islam	Jalan M H Thamrin 5
+-8.21270	113.69150	6	Hospital	Rumah Sakit Umum Daerah Kalisat	Jalan M H Thamrin 23
+-8.21288	113.69001	12	Minimarket	Dismart	Jl. MH. Thamrin
+-8.21292	113.69015	7	Shop	Aab Cell	Jl. MH. Thamrin No.35
+-8.21321	113.60045	63	Other places	Achen Laundry	Jl. Airlangga No.8
+-8.21336	113.66624	39	Other places	Jember Sport Garden Stadium	Ajung Kulon Ajung
+-8.21361	113.67074	40	Shop	Afifah hijab jember	Jember
+-8.21376	113.68670	68	Other places	Syamilah Publishing	Jalan M H Thamrin 3
+-8.21387	113.65295	26	Cafe	Pusat Penelitian Kopi dan Kakao Indonesia	Kebun Renteng, Jenggawah, Jember
+-8.21391	113.68312	46	Other places	SD Negeri 05 Tegal Besar Gumuk Bagu	Jalan M H Thamrin 31
+-8.21395	113.68509	49	Car and motorbike	ANH Motor 2	Jl. MH. Thamrin No.125
+-8.21396	113.68419	40	Other places	Perum Bhayangkara Indah	Jl. MH. Thamrin No.141
+-8.21397	113.65675	29	Other places	PT Karisma Indoagro Universal	Jl. Semeru No.89
+-8.21397	113.67119	52	Other places	Perumahan grand permata Ajung jember	Jalan M H Thamrin 5
+-8.21400	113.68458	29	Car and motorbike	Karyo Bengkel+	Jl. MH Thamrin gg. Remaja, Ajung Wetan Jember
+-8.21411	113.67243	66	Other places	Pupuk PATEN GOLD Indonesia	Jl. MH. Thamrin No.55
+-8.21414	113.67263	14	School	TK Anggrek Ajung	Jalan MH Thamrin 124
+-8.21419	113.67722	8	Hospital	Rumah Sakit Umum Daerah Kalisat	Jalan MH Thamrin 31
+-8.21421	113.67243	56	Other places	Perumahan Griya Asri Ajung	Jl. MH. Thamrin No.55
+-8.21421	113.67683	39	Other places	PTPN 1 REGIONAL 4 Kebun Tembakau Ajong Gayasan	Jalan MH Thamrin 143
+-8.21426	113.69181	2	Hotel	Karunia Hotel Jember	Jl. Mr Wahid
+-8.21429	113.67731	2	Alfamart	Alfamart Ajung 2	8f8da23835867ac
+-8.21431	113.67797	8	Restaurant	Warung Bu DAMARA	Jl. MH. Thamrin No.49
+-8.21441	113.65623	29	Car and motorbike	Jayeng Onderstel	Jl. Semeru No.89
+-8.21441	113.68308	25	Beauty and barber	PT.Priskila Prima Makmur	Jalan M H Thamrin 146
+-8.21442	113.67804	51	Car and motorbike	Bengkel Mobil DNF	Jl. MH. Thamrin No.36a
+-8.21451	113.67681	16	Mosque	Masjid Al Fitrah	Gayasan
+-8.21475	113.67632	53	Other places	Klinik Pratama Nusa Medika Ajong Gayasan	Jl. MH. Thamrin No.39
+-8.21503	113.68665	8	School	TK Imam Syafi'i	Jl. MH Thamrin Gg Damri Gladak Pakem Sumbersari Jember
+-8.21537	113.66904	52	Other places	TPQ Qiraati Ismailiyah	Jember
+-8.21553	113.69990	19	School	Smp Negeri 8 Jember	Sumbersari
+-8.21566	113.60760	16	Park	ϑȋ̝̊̅̄ȋ̝̊̅̄ lapangan rambipuji.....���	Jember
+-8.21591	113.68642	27	Other places	SDI Imam Syafi'i Jember	Jalan M H Thamrin 3
+-8.21614	113.68715	26	School	SMPI IS	Jember
+-8.21615	113.69165	4	Cafe	Cafe Karkoen	Jl. Mr Wahid No.21
+-8.21623	113.68658	27	Other places	SDI Imam Syafi'i Jember	Jalan M H Thamrin 3
+-8.21679	113.69150	64	Other places	Gudang Sistem Resi Gudang	Dusun Besuk
+-8.21695	113.67227	36	Other places	tpqarrohman	Jl. Raden Jantoro
+-8.21709	113.68676	14	Restaurant	Bamboo Rejo Warung	MH. Thamrin gang sebelah Damri
+-8.21713	113.69298	49	Other places	Adeeva Group Indonesia	Jl. Mr Wahid, Besuk, Wirowongso, Ajung
+-8.21732	113.69221	33	Restaurant	Nasi Pecel Bu Minda	Jember
+-8.21748	113.60224	53	Other places	Rambipuji Asri	Gumuk Dempet
+-8.21801	113.65630	28	School	SD Negeri Pancakarya 01	Jalan Otto Iskandardinata
+-8.21818	113.66122	20	School	SMP Negeri 1 Ajung	Jember
+-8.21820	113.66762	22	Shop	Rumah Bibit Gibran	Jln Azzura dsn loncatan desa mangaran kec Ajung
+-8.21820	113.66762	60	Other places	Jember Edu Garden	Ajung
+-8.21831	113.65600	18	Shop	Pusat Custom Kreatif	Jalan Arjuna 3
+-8.21838	113.69275	4	School	Smks Darul Falah	Jalan Curah Udang 23
+-8.21850	113.69250	19	Health	Klinik Ibnu Sina Sejahtera	Dusun Curah Buntu RT 05/RW 09 No. 24, Jenggawah
+-8.21862	113.69968	39	Car and motorbike	Bengkel Citra Nagraz 24	Jl. Mr Wahid No. 41
+-8.21863	113.60855	48	Shop	Adil Makmur PBK	JL Trisno Gambar
+-8.21894	113.65356	8	Cafe	Koplak Food	dusun Gumuksegawe
+-8.21900	113.60720	26	Government office	Kantor Desa Kaliwining	Jember
+-8.21903	113.65629	15	Sport	Planet Gym	Jember
+-8.21913	113.67655	32	Mosque	Masjid Baiturrahman	Jl.Kh.Moh.Iksan-Ajung
+-8.21915	113.65594	6	Mosque	Masjid Baitul Ghufron	Jalan Semeru, Ajung
+-8.21949	113.60739	42	Other places	Jl bedadung Kaliwining Rambipuji	Jember
+-8.21977	113.60822	8	School	SDN Kaliwining 07	Jl. Bedadung No.65
+-8.21982	113.68208	8	School	MIS Fathus Salafi Ajung	Jl. Moh.Thohir No.48
+-8.21999	113.65613	14	Restaurant	Bebek Pakde Jember	jl Semeru, Desa pancakarya ajung jember, rumah pinggir jl ra
+-8.22006	113.61376	38	Car and motorbike	Lux Motor	Jember
+-8.22104	113.68253	51	Other places	GPN Gubuk Pustaka Ndalung	Dsn. Limbung Sari, Ds. Ajung
+-8.22160	113.60950	39	Other places	Margha Adhika	Jembatan Gantung 1, bedadung wetan,Darmawangsa, Tugusari, Ka
+-8.22189	113.63110	34	School	TPQ Qiraati Raudhatul Jannah	Jember
+-8.22263	113.65580	40	Beach	Lautan indah	ambulu
+-8.22263	113.65580	44	Restaurant	Nuryanto Jember	jember
+-8.22263	113.65580	73	Other places	Hyperklin	wuluhan
+-8.22279	113.65518	26	Sport	Lapangan Desa Pancakarya	Jember
+-8.22315	113.61452	62	Other places	Yayasan Abul Abbas	Curah Suko, Kaliwining
+-8.22453	113.61786	18	School	SMA Muhammadiyah 1 Rambipuji	Jalan Gajah Mada 61
+-8.22476	113.66500	17	Government office	Puskesmas Ajung	Jalan Curah Kates 100
+-8.22503	113.60632	40	School	Mi abul abbas	Jember
+-8.22536	113.60629	3	Gas station	Pom Mini Curah Suko	Jember
+-8.22546	113.65551	13	Shop	CV Bumi Mas Perkasa	Jl. Semeru No.888
+-8.22598	113.69485	33	School	Madrasah Ibtidaiyah Darul Falah	Jember, Jalan Curah Udang-Wirowongso, Ajung, Indonesia
+-8.22599	113.61423	18	Park	Puslitkoka : Eduwisata Coco Park	Pusat Penelitian Kopi dan Kakao Indonesia, Kebun Percobaan K
+-8.22600	113.65562	5	Restaurant	Warung Kembang	Jl. Semeru No.89
+-8.22638	113.61602	7	School	MTS NU Al Badar	Jl. K. Masrur No.09
+-8.22700	113.60538	20	Sport	Lapangan Curahsuko	Jember
+-8.22779	113.61591	37	Shop	Toko Sejahtera	Jember
+-8.22782	113.60977	18	Hotel	Argum city	jl.argum 03 kaliwining rambipuji jember
+-8.22804	113.60485	35	School	SDN Kaliwining 03	Jember
+-8.22883	113.69315	39	Other places	PT. Benih Citra Asia	Jember
+-8.22885	113.65553	8	School	SD Negeri 03 Pancakarya	Jalan Semeru, Ajung, Jember, East Java
+-8.22892	113.65551	36	Car and motorbike	SPPBE PT Mega Hulu Energi	Jl. Semeru No.99
+-8.22895	113.67667	14	School	Paud Terpadu TK- KB Al- Ridho Sumuran Ajung	Jalan PTP N Sumuran 11 Dusun Sumuran RT.004 RW. 023
+-8.22895	113.67667	41	Other places	Paud Terpadu TK- KB Al- Ridho Sumuran Ajung	JL.PTP N Sumuran No. 11 Dusun Sumuran RT.004 RW. 023 Ds. Aju
+-8.22988	113.65527	30	Other places	MTs Ma'arif Ambulu	Langon Ambulu
+-8.22998	113.66795	1	Shop	Munada - Bibit Buah Unggul	Jl.pp.salafiyah RT 3 RW 9
+-8.23092	113.68418	32	School	Madrasah Diniyah Al-Hikmah	Jalan KH M. Ihsan Sumuran 83
+-8.23188	113.66652	51	Other places	Hamimart	Jln. pondoklabu. klompangan. ajung
+-8.23213	113.66643	28	Restaurant	Ayam Kampung Ajung Lestari	jl. H Abu Bakar No 26. RT 02 RW 09 Dusun curah kates Desa Kl
+-8.23213	113.66643	31	Other places	Tukang Taman Jember	Jalan Curah Kates (Kh. Khothib Abdul Karim) Dsn. Curah Kates
+-8.23248	113.65481	68	Travel	PT. Alfath Sejahtera Mandiri	JL Raya No No.29
+-8.23256	113.63279	24	Shop	Mebel Mangaran Jember	Jember
+-8.23262	113.67156	33	School	Pasifik Bintang Sembilan	Jl. Ponpes Salafiyah No.1
+-8.23290	113.65960	53	Other places	Smks Tunas Bangsa	MANGARAN
+-8.23301	113.65543	38	Other places	Posbakum Desa Klompangan	Jl. Curah Kates No.40
+-8.23302	113.65603	31	Other places	Puskesmas Ajung	Jl. Curah Kates No.100
+-8.23308	113.67214	35	Other places	keyfa garden	Jl. PP. Salafiyan
+-8.23334	113.68386	42	School	Ra Sunan Drajat	Jalan Sunan Drajat 9
+-8.23337	113.67205	37	Cafe	Warung Jeglek	Jember
+-8.23351	113.68145	31	Mosque	Musholla Nurul Falah	Jember
+-8.23361	113.63313	29	Mosque	Masjid Al-Husna	Jember
+-8.23367	113.68417	32	School	Ponpes Salafiyah Curahkates	Klompangan Ajung
+-8.23374	113.67390	8	Cafe	Warkop A Satu	Jl. Curah Kates
+-8.23427	113.67517	61	Other places	SDN Klompangan 01	Jember
+-8.23434	113.65443	33	Restaurant	Bakso Puas Khas Jember Cak To Klompangan	Jl. Raya Ambulu
+-8.23449	113.60585	59	Other places	SMA Argopuro	Jalan Lapangan 39
+-8.23452	113.67404	56	Other places	PANCAFARM Abadi Sejahtera	Dsn. Curahkates
+-8.23473	113.68365	6	School	Smks Kesehatan Bina Mitra Husada	JALAN RS PRAWIRODIRJO NO 1A
+-8.23484	113.67887	16	Sport	Lapangan Sumuran	Jember
+-8.23534	113.64025	60	Other places	Madrasah Diniyah As Sathoriyah	Jember
+-8.23558	113.60860	40	School	Pondok Pesantren Kasyiful Ulum II	Jalan KH Alwi 01
+-8.23575	113.60554	29	Hospital	Puskesmas Panti	Jember
+-8.23580	113.60379	25	Mosque	Masjid Curah Banteng	Jember
+-8.23583	113.65607	34	Other places	MTs Swasta Miftahul Ulum	Jalan Rumah Sakit Prawiro 01
+-8.23587	113.65573	14	Mosque	Masjid Al Mubarok	Gumuk Segawe
+-8.23587	113.65574	28	Mosque	Masjid Baitul Ghufron	Krasak Pancakarya, Ajung, Gumuk Segawe, Klompangan
+-8.23633	113.65421	12	Mosque	Masjid Baitul Ijabah	Jl Semeru, Ajung
+-8.23672	113.61407	15	Cafe	Kopi Luwak Liar Jember	
+-8.23693	113.65542	64	Other places	AY Manuk	Jl. Jenderal Gatot Subroto IV, Tembaan, Kepatihan, Kec. Kali
+-8.23736	113.65023	66	Travel	Garasi Mirza Trans	Jember
+-8.23795	113.60781	10	School	SD Negeri 09 Nogosari	Jalan Gumuk Limo Gosari, Rt. 22/04
+-8.23798	113.64724	14	Government office	Kantor Desa Sukamakmur	Jalan Ptpn XII 3
+-8.23798	113.64749	36	Government office	Posbankum Desa Sukamakmur	Jember
+-8.23837	113.65847	26	Hotel	Manarul Huda	Jember
+-8.23862	113.65484	8	School	MTs Al FALAH Ajung Jember	Jln. Argopuro no. 64 - Dsn. Durenan, Ds. Klompangan, Kec. Aj
+-8.23946	113.65459	29	Shop	Aliya Cell	Jl.argopuro
+-8.23995	113.60754	68	Other places	Bus medali mas	Jalan Dharmawangsa 83
+-8.23995	113.65462	15	Shop	Haziq Kurma Jember - Kurma & Oleh-Oleh Umroh & Haji	Jalan Argopuro 99
+-8.23995	113.65462	71	Car and motorbike	SuzukiJember Bagoes	ajung
+-8.24022	113.60733	56	Other places	Perkebunan Nusantara X	Jalan Kb Kertosari Argopuro 3
+-8.24163	113.69479	39	Other places	Notohadi Negoro Airport	Jl. Bandara Noto Hadinegoro
+-8.24195	113.65987	44	Other places	sewa terop Jember Azura Decoration	jl. klanceng putih Ajung
+-8.24195	113.65987	46	Other places	SMK AL-Ishlah Ajung Jember	Jember
+-8.24195	113.65987	46	Other places	Travel Jember Surya Arie Jaya	jl. klanceng putih Gg. relaksa Ajung kec. Ajung
+-8.24195	113.65987	52	Other places	Ayonge Laundry	Jalan Krajan 142
+-8.24195	113.65987	61	Other places	Akar Bahar crafmen Art "Andhika koko"	Ajung krajan
+-8.24195	113.69943	40	Other places	Kali Merawan	
+-8.24205	113.63842	8	School	Pondok Pesantren Assathoriyah	Ds Plalangan Sukamakmur, Jenggawah
+-8.24245	113.69373	35	Sport	Notohadinegoro Drag Circuit	Bandara Notohadinegoro
+-8.24257	113.64326	35	Other places	Milenial Hidroponik	Unnamed Road
+-8.24325	113.69578	39	Other places	Bandar Udara Notohadinegoro (JBB)	Jl. Renes Wirowongso
+-8.24339	113.69576	43	Other places	sewa terop Jember Azura Decoration	jl. klanceng putih Ajung
+-8.24343	113.67606	14	School	SMA Negeri 1 Jenggawah	Jalan Temporejo Jenggawah
+-8.24525	113.60429	46	Other places	Hendcoffee roastery	Gumuk limo rt19 rw17 nogosari Rambipuji jember
+-8.24537	113.65324	13	Government office	Kantor Kecamatan Ajung Jember	Jember
+-8.24648	113.65331	27	Beach	Pantai Payangan	Jember
+-8.24949	113.65172	15	Shop	syrhahidroponik_jember	Kec. Ajung, Ds. Sukamakmur, Dsn. Plalangan Rt 07 Rw 03
+-8.24987	113.67619	53	Other places	Latar Ijo Garden Solution	Latar Ijo
+-8.25050	113.67625	38	Shop	Sumber Masagung II	Jl. Kawi No.75, 68171
+-8.25129	113.67588	39	Cafe	Warung Cak Sadi	jl, Gayasan A, dusun
+-8.25151	113.67445	64	Other places	Madrasah Ibtidaiyah Miftahul Ulum 2	Jalan Pd Labu, Ajung, Jenggawah, Jawa Tengah
+-8.25190	113.67406	62	Other places	Buana Jember Bengkel	Jalan Kawi 147-149
+-8.25371	113.66685	13	Minimarket	Toko Huda 1997 Jember	dusun gayasan A rt/rw 05/06 kecamatan jenggawah
+-8.25376	113.65095	28	Other places	Buana Engineering	Jl. Kawi No.149
+-8.25396	113.67484	55	Other places	SMA Negeri 1 Jenggawah	Jalan Temporejo Jenggawah, Jenggawah
+-8.25584	113.65065	26	Other places	Ibad Copy Center	Langsepan, Jl. Kawi
+-8.25632	113.65041	5	Bank	BRI Jenggawah	Jalan Raya Mangli Ambulu KM 15
+-8.25638	113.61149	48	Other places	Cipta Sejati Ranting Jenggawah	Jember
+-8.25649	113.61691	44	School	SDN Mangaran 02	Jl.PTPN XII Kebun Renteng Ajung
+-8.25656	113.61119	8	Car and motorbike	Cendana Mobil Jember	Jereng Barat Desa Gugut Kecamatan Rambipuji
+-8.25657	113.63399	59	Beauty and barber	Holip Salon	Jember
+-8.25660	113.61143	21	Cafe	Puslit Kopi & Kakao Indonesia	Jember
+-8.25661	113.61126	4	Cafe	Vicco - Outlet Kopi dan Kakao	Jl Renteng
+-8.25663	113.61151	15	Park	Puslitkoka : Eduwisata Coco Park	Pusat Penelitian Kopi dan Kakao Indonesia, Kebun Percobaan K
+-8.25676	113.68418	7	Mosque	Masjid Baiturrohim	Jl. Dusun Babatan
+-8.25685	113.65073	32	Other places	Polsek Jenggawah	Jl. Kawi
+-8.25694	113.68169	28	Car and motorbike	Ams modified	Jl. Dusun Babatan
+-8.25719	113.68100	31	School	SD Negeri Jenggawah 05	Jenggawah
+-8.25753	113.65054	37	Shop	PT Pegadaian	Jl. Argopuro
+-8.25795	113.67412	18	Sport	Lapangan Basket Jenggawah	Arena J-SQUADS Basketball Alun-alun Jenggawah
+-8.25795	113.67412	53	Car and motorbike	DEDI MOTOR	jenggawah jember jawa timur
+-8.25795	113.67412	68	Other places	Rumah Sehat Ibnu Sina	Jember
+-8.25795	113.67412	8	School	UIN KH. Achmad Siddiq Jember	Jember, Indonesia
+-8.25820	113.63782	17	Cafe	ALBA Coffee Roaster	Jember
+-8.25881	113.65025	25	Shop	Jgw.Handicraft	Jl. Kawi Rt. 7 Rw. 3 Jenggawah Jember
+-8.25886	113.64484	69	Other places	Meria Shop Acc	RT.2/RW.2
+-8.25952	113.69569	39	Other places	Reban Farm	Pondok lalang wonojati Kec Jenggawah
+-8.25952	113.69569	49	Other places	Tanah Kavling "Pesona Jenggawah Jember"	jenggawah wonojati pondok lalang
+-8.25957	113.65013	23	Mosque	Masjid Raudlotul Jannah	Jl. Kawi
+-8.26027	113.65022	8	Shop	Artha Jaya Shoes	Jl. Kawi
+-8.26107	113.64655	44	Other places	Al-Ishlah	Jember
+-8.26131	113.65007	7	Restaurant	Basko Cak Met & Sate Umar Madura	Jl. Kawi
+-8.26145	113.64677	35	School	TK Plus Al Ishlah Jenggawah	Jl. Mataram
+-8.26145	113.65007	9	Shop	Toko Emas Surya Jenggawa	Jl. Kawi
+-8.26149	113.64993	35	School	SD Negeri Jenggawah 01	Jember
+-8.26161	113.65004	14	School	SDN Jenggawah 04	Dusun Curah Buntu kecamatan Jenggawah
+-8.26161	113.65004	69	Other places	ExploreIde.com	Dusun Curah Buntu - Kec. Jenggawah - Kab. Jember
+-8.26169	113.64999	4	Shop	Pasar Jenggawah	Utara Pasar Jenggawah Barat Jalan
+-8.26184	113.64992	46	Restaurant	Fatlan	Pasar Jenggawah Blok A2 No. 113, JL Kawi, No. 13, Jenggawah
+-8.26198	113.64880	38	Hotel	yusvanoto	Jalan Mataram 7
+-8.26228	113.69535	51	Other places	Panti Asuhan Yayasan Cahaya Darul Ulum	selatan bandara 606 meter Talang
+-8.26238	113.65039	34	Mosque	Musholla Al Falah	Jember
+-8.26264	113.64963	7	Shop	ABC Elektronik	Jl. Kawi
+-8.26289	113.64964	30	Other places	orzora jenggawah	Jalan Kawi 11
+-8.26306	113.64970	43	Other places	NASA jenggawah jember JATIM	Jalan Kawi 65
+-8.26308	113.64959	33	Other places	Distributor NASA Jenggawah	jl Kawi 65 Jenggawah krajan RT 03 RW 1
+-8.26310	113.64958	27	Car and motorbike	FMS joyoroyo	Jl. Kawi No.67
+-8.26311	113.64958	24	Cafe	Kedai Radja Terang Bulan dan Martabak Jenggawah	Jl. Kawi No.67
+-8.26335	113.64931	14	Restaurant	Nasgor Suramadu	Jl Kawi
+-8.26353	113.65115	8	School	MA Ma'arif NU Jenggawah	KODE POS, Jl. KH. Wahid Hasyim No.18
+-8.26354	113.64929	18	Car and motorbike	Sultan Goda Jenggawah	Depan kecamatan Jenggawah ,jl.kawi,bringin lawang,wonojati,j
+-8.26358	113.66839	25	Mosque	Masjid Baiturrohman Gayasan B	Jember
+-8.26369	113.64917	4	Restaurant	Ayam Bakar Mbak Vera	Jalan kawi dusun krajan desa jenggawah kecamatan jenggawah k
+-8.26369	113.66455	24	Restaurant	"Gurami Bakar "Bu Wiras""	Gayasan Jenggawah
+-8.26375	113.64940	13	Shop	Cakra Silver	Jalan Kawi 106
+-8.26380	113.66549	11	Sport	Potlot 14 Internet Zone	Jalan A Yani 1
+-8.26380	113.66549	68	Other places	TK Dharma Wanita	Jalan A Yani 1
+-8.26388	113.64919	34	Beauty and barber	Salon Ervin	Jl. Kawi No.66
+-8.26388	113.64952	38	Restaurant	Mie Ayam Om Sapik	Jl. Kawi No.77
+-8.26395	113.64934	67	Other places	Multi Sentosa Teknik CV	Jalan Kawi 77
+-8.26413	113.64903	21	Restaurant	Nasi Pecel Pincuk Jenewa Mbak Neny	Pasar Jenggawah
+-8.26414	113.64902	14	Shop	Green Parfum	Jalan Kawi
+-8.26429	113.64893	29	Other places	Trisa Jaya Makmur	Jl. Kawi No.78
+-8.26459	113.64906	5	Restaurant	Ayam Geprek Pipo	Jl. Kawi No.78
+-8.26492	113.62492	72	Other places	Rika Channel	Dusun patemon, Desa Mangaran, Kecamatan Ajung
+-8.26506	113.63722	4	School	SMP Negeri 2 Ajung	Jalan Nusa Indah 100
+-8.26539	113.63902	17	School	SDN Mangaran 01	Jember
+-8.26548	113.66054	46	Other places	Posbankum Desa Jenggawah	Kode Pos 68171, Jl. Semeru No.32
+-8.26553	113.66264	28	School	MI Jam'iyatul Mubtadiin	Jember
+-8.26554	113.64851	16	Cafe	COTI Coffee	Jl. Kawi No.106
+-8.26568	113.66245	13	Restaurant	DC Orindo	Jember
+-8.26570	113.66264	44	Other places	SERVIS HP JC Ponsel Jenggawah Center	Jl. KH. Wahid Hasyim
+-8.26602	113.64838	10	Shop	Nusa Indah Truss	Krajan
+-8.26603	113.64853	16	Restaurant	Nasi Pecel Pincuk Wonk Jenewa	Jember
+-8.26617	113.64830	11	Restaurant	Ayam Geprek Sai Jenggawah	Jl. Kawi No.118
+-8.26624	113.64861	43	Other places	Puskesmas Jenewa	Jember
+-8.26638	113.64906	34	School	SDN Jenggawah 07	Jember
+-8.26648	113.64870	39	Other places	Lapangan Kecamatan Jenggawah	Jalan Kawi
+-8.26656	113.66353	37	Restaurant	Waroeng bu irfan	Jl. KH. Wahid Hasyim
+-8.26660	113.65382	22	Sport	Gunung Jenggawah Jember	Jember
+-8.26667	113.63299	26	Shop	Alif cake's	Jalan raya kawi
+-8.26671	113.64795	46	Other places	Sukses tailor	Jalan Kawi 129
+-8.26678	113.64808	15	Shop	Orindo 3.0 Jenggawah	Jalan Kawi 129
+-8.26699	113.64841	12	Park	Alun-Alun Jenggawah	Jl. Kawi
+-8.26726	113.64779	22	Shop	Toko Murah Jenggawah	Jl. Kawi No.144
+-8.26736	113.64832	13	Sport	Lapangan Basket Jenggawah	Arena J-SQUADS Basketball Alun-alun Jenggawah
+-8.26763	113.64742	12	Mosque	Masjid NURULFALAH, Bringin Lawang, Wonojati, Jenggawah	Bringin Lawang, Wonojati, Jenggawah
+-8.26784	113.64832	33	Restaurant	Bakso Solo & Mie Ayam Mas Dwi	Jl. Tempurejo
+-8.26784	113.66940	48	Other places	Latar Ijo Garden Solution	Latar Ijo
+-8.26787	113.64822	34	Restaurant	Kampez Jenggawah	Jember
+-8.26797	113.64896	42	Other places	Puskesmas Jenggawah	Jl. Kawi No.139
+-8.26803	113.64843	25	Restaurant	Warung Qta	Jl. Tempurejo No.8
+-8.26829	113.64762	19	Government office	Kantor Kecamatan Jenggawah	Jl. Ahmad Yani No.3
+-8.26833	113.64741	33	Car and motorbike	Sumber Urip Motor	Jl. Kawi
+-8.26975	113.64683	71	Car and motorbike	Agus Mrdona	Jalan Ahmad Yani 35
+-8.26984	113.64693	67	Other places	Abi advertaising	Jalan Ahmad Yani 24
+-8.26985	113.65016	37	Car and motorbike	fajar jok mobil jember	Jl. Tempurejo No.38
+-8.26997	113.64677	40	Other places	Dr. Hj Sulistin. N	Jl. Ahmad Yani No.43
+-8.27004	113.63765	40	Other places	YSPDI Royatul Islam	patemon
+-8.27006	113.64668	23	Government office	Taman Makam Pahlawan	Jember
+-8.27019	113.64974	29	School	Tpq As-Shobier	Jember
+-8.27030	113.64450	16	Sport	Lapangan Cendana	Jember
+-8.27081	113.64704	31	Church	GPdI El Roi Jenggawah	Jl. Kawi
+-8.27083	113.64458	42	Other places	Gunung Mandigu Mumbulsari	Jember
+-8.27111	113.64603	49	Beauty and barber	Family Salon	Jalan Ahmad Yani
+-8.27144	113.64518	31	School	SMK Penerbangan Jember	Jember
+-8.27184	113.64577	12	Mosque	Masjid NURULFALAH, Bringin Lawang, Wonojati, Jenggawah	Bringin Lawang, Wonojati, Jenggawah
+-8.27203	113.65190	7	Cafe	Jati Caffe	Jl. Tempurejo
+-8.27263	113.65259	44	Other places	Jati Park	Jember
+-8.27291	113.65260	36	School	RA Mambaul Ulum	Jalan Tempur Rejo 27
+-8.27310	113.64473	25	Government office	Taman Makam Pahlawan	Jember
+-8.27312	113.64471	38	Shop	Isolasi Cutting Sticker	Jl. Kawi
+-8.27343	113.64452	53	Car and motorbike	DEDI MOTOR	jenggawah jember jawa timur
+-8.27347	113.64452	41	Other places	TBBI Bringin Lawang	Jalan Ahmad Yani 106
+-8.27406	113.64371	21	Shop	Avi Elektronik Service	Jember
+-8.27412	113.65420	1	School	SMPN 1 Jenggawah	Jl. Tempurejo No.63
+-8.27449	113.64326	21	Hospital	Klinik Pratama Kasih Ibu	Jl. Kawi No.36
+-8.27465	113.65449	5	Shop	Galeri Ami Aulia	Griya Wonojati A II
+-8.27474	113.65451	32	Other places	Distributor Claykoi Penjernih Air Kolam/Aquarium keruh, 0822-3127-4749	perumnas wonojati a no.2 Jenggawah
+-8.27479	113.65369	6	Government office	Kantor Desa Wonojati	Jl. Tempurejo No.60
+-8.27479	113.65453	16	Shop	Tlp/WA : 0852-1380-3535, Agen Gamis Syar'i AULIA Fashion di Banyuwangi	Perumnas Wonojati A2 Jenggawah
+-8.27491	113.65406	2	Government office	Kantor KUA Jenggawah	Jalan Tempur Rejo
+-8.27514	113.64207	32	Other places	Polsek Jenggawah	Jalan Kawi 23
+-8.27518	113.64287	66	Other places	LD MWCNU Jenggawah	Jalan Ahmad Yani 106
+-8.27537	113.64301	40	Shop	Arasy Kids	Jl. Ahmad Yani Jl. Raya Lambau No.2
+-8.27541	113.66100	34	Other places	Jasa Pengeboran SUMUR JEMber	jl tempurejo Wonojati cangkring Jember jawatimur
+-8.27544	113.64311	71	Other places	PintarNgoding Studio	Jl. Ahmad Yani Jl. Raya Lambau No.2
+-8.27619	113.64227	47	Beauty and barber	Salon BUGIS	jln.ahmad yani/jenewa
+-8.27625	113.65381	24	Sport	Lapangan Wonojati	Jember
+-8.27647	113.65783	3	Shop	Azka Cell	Jl. Tempurejo No.27
+-8.27668	113.69803	49	Other places	Arloga produktion	Jember
+-8.27697	113.65903	42	Other places	Tulis art	Jl. Tempurejo cangkring jenggawah
+-8.27743	113.65984	46	Other places	SDN Cangkring 01	Jember
+-8.27752	113.64069	-15	Gas station	SPBU/POM Bensin Jenggawah	Jalan Ahmad Yani
+-8.27772	113.66136	24	School	SMPT Madinatul Ulum Jenggawah	Jalan Tempurejo 20
+-8.27777	113.64059	42	Other places	TBBI Bringin Lawang	Jalan Ahmad Yani 106
+-8.27790	113.66138	47	Other places	Pondok Pesantren Madinatul Ulum	Jember
+-8.27795	113.61268	28	School	Pondok Pesantren Al Khafidhi	Ds Gumuksari Nogosari, Rambipuji
+-8.27803	113.64031	65	Other places	Slatem96 Car Wash	Jember
+-8.27821	113.64021	58	Other places	Mayangsari PT	Jalan Kertonegoro,Jenggawah, JENGGAWAH, Indonesia
+-8.27838	113.66157	3	School	SMK Madinatul Ulum	Jl. Tempurejo No.20-24
+-8.27920	113.66085	58	Other places	Distributor Pupuk AM5+	Jln. Rambipuji No.60 Desa Gumelar Kec Balung
+-8.28044	113.64536	50	Other places	SMP Plus Al Karim	Jl. Sekar putih No. 77 Desa Wonojati Kec. Jenggawah
+-8.28044	113.64538	51	Other places	Galeri AMI Aulia Fashion Jember, wa: 0852-1380-3535	Wonojati Kel., Jenggawah, Jember, Indonesia
+-8.28131	113.63760	47	Restaurant	Bebek Ca'oci	Jl. Kawi
+-8.28238	113.63728	49	Other places	UD. Sumber Mulia	Jalan Ahmad Yani
+-8.28280	113.65434	26	School	Yayasan Mamba'ul Hikam	Dusun Krajan, Desa
+-8.28300	113.63607	53	Other places	MTs Syirkah Salafiyah	Jember
+-8.28310	113.63611	30	Health	Pondok Pesantren Addimyati	Jalan Ahmad Yani
+-8.28323	113.63460	19	School	SMK Addimyati	Jember
+-8.28323	113.63464	3	School	WAHYU DIII	Mangaran
+-8.28373	113.63568	4	Shop	Bilbana	Jl. Ahmad Yani No.164
+-8.28400	113.63564	10	Hotel	Pondok_lalang city,jenggawah,jember,jatim,indonesia	Jember
+-8.28554	113.66885	8	Shop	Sakera Production	Unnamed Road
+-8.28574	113.69401	59	Beauty and barber	Najiyah Salon	Super Galaxy
+-8.28636	113.63491	6	Cafe	Kedai Kopi Pak Pho	Jl. Kawi
+-8.28639	113.63496	14	Cafe	Senja Kopi Jenggawah	PJ7P+C2R, Jl. Kawi, Pd. Lalang, Wonojati, Kec. Jenggawah, Ka
+-8.28649	113.67020	39	Other places	Numa Brandu Desain & Konveksi	Jl. Tempurejo No.Ds, Cangkring Baru, Cangkring, Kecamatan Je
+-8.28662	113.67027	14	Shop	Numa Brand Konfeksi Dan Bordir Komputer	Bersebelahan Pas Bagian Timur Masjid Dzikrul Ghafilin Cangkr
+-8.28714	113.67273	36	Mosque	Musholla al Barokah	Jember
+-8.28719	113.66663	24	Cafe	Kedai Kopi Ibra	Jember
+-8.28750	113.66566	16	Clinic	Nanang ahli gigi	Nanang ahli gigi (JEMBER)\nCangkring Baru, Cangkring, baru
+-8.28750	113.66566	29	Other places	SUMUR BOR JEMber kita	SUMUR BOR Jember Mas Alwi Jatimulyo Jenggawah
+-8.28750	113.66566	32	Other places	Sasdental	Jln. Tempurjo no. 90 Cangkring Baru, Jenggawah
+-8.28750	113.66566	33	Other places	Jasa Pengeboran SUMUR JEMber	jl tempurejo Wonojati cangkring Jember jawatimur
+-8.28832	113.64133	22	Mosque	Masjid miftahul falah	Jember
+-8.28866	113.64745	38	Cafe	Rafi Cafe	Jember
+-8.28886	113.66728	27	Clinic	S.A.S Ahli Gigi Jember	Jl. Tempurejo No.No.90
+-8.28904	113.63308	25	School	TK Syirkah Salafiyah	Jl. Ahmad Yani
+-8.28964	113.67072	22	Restaurant	Pabrik Claykoi Penjernih Air Kolam Ikan, Wa: 0822-3127-4749	perumnas wonojati blok A dua
+-8.28979	113.66714	14	Sport	Lapangan Voli Brc Cangkring	Jl. Tempurejo, Cangkring Baru, Cangkring, Kec. Jenggawah, Ka
+-8.28986	113.62473	58	Other places	BENGKEL LAS hari wijaya	Jl. Kemuningsari
+-8.28988	113.69252	38	Cafe	PANGAOPAN	Dsn Tempuran
+-8.28994	113.60097	28	Pharmacy	Apotek Rahayu	Rambipuji
+-8.28994	113.69241	35	Shop	Toko Boneka dan Gift Store Handicraft	Jember
+-8.29001	113.63192	24	Restaurant	Soto Madura H. Khaliq	Jalan Kertonegoro
+-8.29010	113.66640	43	Shop	Tanean Sarong	RT./RW:/RW.001/023
+-8.29047	113.63022	41	Other places	Gang Satean	Gang Satean Krajan Utara Kertonegoro
+-8.29072	113.63091	17	Restaurant	Sate Umar Madura	Jl. Jember - Ambulu
+-8.29084	113.62601	52	Car and motorbike	Mandiri Mobilindo	jl Kemuningsari Desa kemuningsari Kidul
+-8.29122	113.69357	10	Park	Taman Galaxy	Area Sawah/Kebun Tempurejo
+-8.29131	113.69310	21	Park	Super Galaxy	Jember
+-8.29201	113.62852	35	Restaurant	Lapis Kukus Tugu Malang - Jenggawah Jember	Jl. Kemuningsari No.2
+-8.29263	113.62997	21	Restaurant	kedai mama endang	Jalan Kertonegoro 64
+-8.29318	113.64122	35	Other places	MIS Nawa Kartika	Jember
+-8.29325	113.62898	8	Restaurant	Rumah makan MBak heni	Jl. Jember - Ambulu
+-8.29375	113.62801	39	Other places	Lapangan Kertonegoro	Jember
+-8.29410	113.62846	39	Other places	Puskesmas Kemuningsari Kidul	Jalan Ambulu
+-8.29439	113.61973	14	Cafe	Cafe Teras Mbok Mintul	dusun kemuning sari Kidul jenggawah jember
+-8.29452	113.62827	14	Restaurant	Nasi Pecel Mbak Daffa	Lapanga Kertonegoro
+-8.29498	113.62756	25	Restaurant	Depot Sate Madura	Jalan Kertonegoro
+-8.29520	113.65636	30	School	Pondok Pesantren Almansurin	Ds Pancakarya Krasak
+-8.29554	113.62911	55	Other places	MTs Darul Hikam	Jember
+-8.29600	113.62889	31	Other places	Ponpes Darul Hikam	Kertonegoro Jenggawah
+-8.29611	113.67014	31	Mosque	Masjid Darussalam	Curahrejo Cangkring
+-8.29639	113.62987	36	School	SDN Kertonegoro 04	Jember
+-8.29659	113.61875	23	Mosque	Masjid Attohiri	Jember
+-8.29672	113.62605	25	Other places	Kolam Renang Arul Jaya	Jl. Jember - Ambulu
+-8.29673	113.62723	14	Cafe	Triloka Cafe	Kertonegoro
+-8.29675	113.62432	22	Mosque	Masjid Babussalam	Jember
+-8.29691	113.62569	31	Shop	Mebel Bang Hasyim	Jalan Kertonegoro
+-8.29692	113.65609	9	School	SD Negeri 06	JL. Langsepan
+-8.29693	113.65609	41	School	SD Negeri Suka Makmur 2	JL. Suka Makmur, RT.003/RW.04
+-8.29694	113.65621	38	School	Yayasan Yaspintar	Jl. Balung No.57
+-8.29695	113.65622	70	Other places	Adimyati CV	JL. Ahmad Yani No.146
+-8.29700	113.65627	62	Other places	Koperasi Agrobisnis Tarutama Nusantara	Jalan Semeru 86
+-8.29701	113.65621	9	School	SD Negeri 04 Tempurejo	Jalan Karanganyar, Tempurejo, Jenggawah, Jawa Tengah
+-8.29757	113.62539	36	Pharmacy	Apotek Surya	Jember
+-8.29772	113.63020	5	School	SMP Negeri 2 Jenggawah	Jl. Flamboyan Sruni No.77
+-8.29782	113.62904	20	School	Ponpes nur aziziy ajmaliyah	Jl Flamboyan
+-8.29817	113.64039	37	Travel	Andalan Jaya Trans	Jl. Flamboyan sruni krajan
+-8.29831	113.62378	14	School	Pondok Pesantren Al Ina Roh	Jalan Ambulu Kertonegoro, Jenggawah, Jawa Tengah
+-8.29840	113.60729	36	Cafe	Warung Kopi Bu Paini	Jember
+-8.29854	113.63178	36	Beauty and barber	Vinza Distributor Resmi MSI	Jl. Flamboyan Dusun
+-8.29902	113.68169	28	Other places	AK Center	Jl. Ki Hajar Dewantara
+-8.29905	113.68317	28	Other places	Puskesmas Tempurejo	Jl. KH. Abdul Aziz No.119
+-8.29912	113.67666	4	School	SMK Baitul Hikmah	JL. CUT NYADIN 2
+-8.29915	113.68185	42	School	SDN Tempurejo 01	Jl. KH. Abdurrahman No.132
+-8.29931	113.67900	96	ATM	Bank BRI Unit Tempurejo	Jl. KH. Abdurrahman No.87
+-8.29946	113.67895	50	Other places	Bentala	Dusun Kauman Desa Tempurejo Kecamatan Tampurejo
+-8.29951	113.67919	39	Other places	Kantor Camat Ambulu	Jl. Raya Suyitman 120
+-8.29954	113.61145	35	Cafe	Warung Pojok Prapatan Kertonegoro	Jl. Cempaka No.20
+-8.29960	113.67873	39	Car and motorbike	Ahass Tempurejo	Jl. KH. Abdurrahman No.79-83, Tempurejo, Kec. Tempurejo, Kab
+-8.29962	113.61151	17	Sport	Pemancingan Telaga Putri	Jl. Sahara Kertonegoro, RT.06/RW.10
+-8.29966	113.64815	22	Shop	UD.Beton Putro Mulyo	Jember
+-8.29966	113.64815	33	Other places	SMA Negeri Jenggawah	Jalan Tempurejo 76 Jenggawah
+-8.29966	113.64815	39	Other places	Pondok Pesantren Al Inaroh _ معهد الإنارة الإسلامي	Jenggawah
+-8.29966	113.64815	44	Other places	SMP PLUS Darul Hikmah	Jln. Dimaruddin X no 15 Cangkring - Jenggawah
+-8.29966	113.64815	49	Other places	Perdana Alumunium Jember	Jember
+-8.29966	113.64815	69	Other places	Jasa Kanopi, Pagar Jember	Jenggawah
+-8.29980	113.62157	20	Hotel	Al inaroh	Wuluhan
+-8.29986	113.67825	61	Beauty and barber	Dendy Salon	Jember
+-8.29993	113.67797	17	Shop	Agen Gamis Syar'i Aulia	Jl. KH. Abdurrahman No.63

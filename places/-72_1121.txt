@@ -1,0 +1,831 @@
+-7.10001	112.18520	6	Cafe	Warung BanyuBiru	Jalan Raya Lamongan-Babat
+-7.10003	112.18204	12	Church	Gereja Katolik Santa Maria	Jl. Raya Bedahan No.64
+-7.10003	112.18610	37	Car and motorbike	UD. Bintang Motor	Jl. Raya Pendem No.11A
+-7.10005	112.18584	8	Cafe	Kopi Ketan Dulur Dewe	Jl. Nasional 1 No.53
+-7.10005	112.19044	35	Other places	Media Grafika Printing -MGP	Jl. Raya Plaosan (depan MTSN Model), Babat, Lamongan
+-7.10005	112.19044	52	Other places	Bfibabat - Pembiayaan BPKB	Jl. Raya Plaosan - Depan Pasar Agrobis Babat
+-7.10007	112.18422	35	Car and motorbike	Ahass Bahagiamotor	Jalan Raya Bedahan 89
+-7.10008	112.18625	43	Shop	Toko kaca subur	Jl. Brawijaya No.2
+-7.10010	112.19112	44	Other places	Asrama Pelajar Lukmanul Hakim	Jalan Raya Plaosan 71
+-7.10011	112.18661	17	Minimarket	Sania Cell	Jalan Pantura Plaosan
+-7.10012	112.18723	43	Restaurant	Moro Bakery	Jl. Raya Plaosan - Babat No.51
+-7.10016	112.19134	14	Cafe	Pasar Agrobis Babat	Jl. Raya Tuban - Surabaya
+-7.10017	112.17672	35	Other places	Akhsanu Panca Agung. PT	Jalan Bedahan 58
+-7.10018	112.19081	17	Shop	Pasar Agrobis M. Amdi Buah	Lamongan
+-7.10020	112.17615	3	Cafe	Joker Coffee	Jl. Raya Babat No.277
+-7.10022	112.17619	5	Shop	Joker Second Store	Jl. Raya No.277
+-7.10023	112.19095	2	Minimarket	Pondok Jaya Cell	Jalan Raya Babat - Tuban Stand Pasar Blok AA No
+-7.10024	112.18314	4	School	SMP Negeri 1 Babat	Jl. Raya Bedahan No.1
+-7.10025	112.18475	27	School	SMA Empat Lima I	Jl. Raya Bedahan Babat No.89
+-7.10026	112.19096	8	Restaurant	Toko Perdana Buah Agrobis	Jl. Raya Bedahan No.55
+-7.10026	112.19141	21	Restaurant	Warung Tiara 79 agrobis	Jl. Pantura
+-7.10027	112.19065	62	Travel	Widji. PO	JL Raya Babad-Lamongan
+-7.10029	112.18638	32	Restaurant	Warung Rahayu	Jalan Raya Plaosan No.29-31
+-7.10031	112.17080	26	Shop	Cheva Adventure Store Lamongan	Lamongan
+-7.10032	112.12524	28	Other places	Abs Sport Tuban	jl.boan-Kebomlati \n
+-7.10034	112.19222	8	Cafe	Kapten Coffe Agrobis	pasar agrobis semando Blok H, RT.3
+-7.10035	112.19116	62	Other places	Kedungpring, Lamongan	Lamongan
+-7.10036	112.19121	5	Restaurant	Warung Tany AGROBIS	Jl. Raya Bedahan No.55
+-7.10037	112.19272	31	Other places	PT. PLN ULP Babat	Jl. Pantura No.151
+-7.10038	112.19152	21	Restaurant	CHI-CHI (Lamonganan)	Pasar Agrobis Semando
+-7.10039	112.18690	39	Other places	Print Digital Tekhno.com	Jl Nasional 1, Plaosan, Kec. Babat, Kabupaten Lamongan, Jawa
+-7.10040	112.18050	40	Other places	Praktek Dokter Kurniawan Sugiharto	Lamongan
+-7.10040	112.19646	57	Car and motorbike	Semando Bengkel	Jalan Raya Plaosan 18
+-7.10042	112.18711	26	Other places	MTs Negeri 1 Lamongan	Jalan Plaosan 15
+-7.10043	112.17613	3	Minimarket	Nafi Frozen	Jl. Raya Babat No.354
+-7.10043	112.18488	3	School	SMK NU 5 Babat	Jl. Raya Bedahan No.89
+-7.10044	112.17064	60	Other places	Kelurahan Babat	Gg. Melati No.7, RT.02/RW.02
+-7.10045	112.17503	7	Car and motorbike	Glory Motor	Jl. Raya Babat No.49
+-7.10045	112.18887	19	Restaurant	Warung Tany Seafood	Lamongan
+-7.10047	112.15528	29	Car and motorbike	Mili klinik motor widang	Mili Klinik Motor, Jl. Cincim Lama Dsn.Klewer Kel/Desa :Ngad
+-7.10048	112.17513	39	Other places	SMK Muhammadiyah 5 Babat Lamongan Jawa Timur	Jl. Rumah Sakit No. 15 - 17 Babat
+-7.10048	112.19226	9	Restaurant	Soto Ayam Lamongan Cak Umam	Jl. Pasar Agrobis Semando Blok H, RT.4
+-7.10050	112.17956	35	Other places	Kim Architect	Jl. Masjid No.4, RT.3/RW.1
+-7.10050	112.18958	6	Shop	Jakarta Ponsel Babat Dua	Jl. Pantura No.100
+-7.10052	112.19038	20	Cafe	Warkop Laili	Raya Plaosan (Depan Pasar Agrobis
+-7.10054	112.17920	32	Shop	Ayouna Moslem Boutique	Jl. Masjid No.4
+-7.10054	112.19027	23	Shop	Batik Cell service Hp Babat	Jl. Raya Bedahan No.102
+-7.10057	112.19037	27	School	MTS Negeri Babat	Jalan Raya Lamongan-Babat
+-7.10061	112.19099	12	Hospital	RS Nahdlatul Ulama Babat	Jalan Raya Lamongan-Babat 20
+-7.10062	112.17399	43	School	TK Kemala Bhayangkari	Jl. Raya Babat - Bojonegoro No.346
+-7.10063	112.19124	26	Other places	Abimanyu Laundry	Jalan Masjid 11
+-7.10065	112.17252	35	Restaurant	Lyly Bakery Cake and Donut	Jalan Raya Karanggeneng
+-7.10066	112.18951	38	Cafe	Biliar 3 Putri & Caffe	Jl. Raya Plaosan - Babat No.22
+-7.10068	112.17721	16	Restaurant	Depot Mira	Jl. Raya Simpang Tiga No.100, Bedahan, Babat
+-7.10068	112.18794	13	Hotel	Hotel Lima Jaya	Jl. Raya Plaosan - Babat No.20
+-7.10069	112.17625	35	School	MI Islamiyah Babat	Jl. Raya Lama No.9
+-7.10069	112.18984	3	Gas station	SPBU Pertamina	Jl. Raya Bulu Trate Babat
+-7.10070	112.17342	12	Beauty and barber	Tambangan Cosmetics Babat	Jl. Raya Babat - Sukorame No.99
+-7.10070	112.17732	47	Restaurant	Warung Mita Rasa	Jalan Raya Simpang 3
+-7.10073	112.17659	64	Other places	Federal International Finance	Jl. Raya No.52
+-7.10075	112.19782	2	Hospital	RSU Muhammadiyah Babat	Jl. Raya Babat - Sukorame Surabaya No.Km. 4
+-7.10079	112.17391	2	Sport	Agape Gym	Jalan Raya 152
+-7.10080	112.16930	21	School	SMP Empat Lima Babat	Jalan Raya 152
+-7.10086	112.17314	7	Car and motorbike	Mpm Motor Babat	Jl. Raya Babat Jl. Tanggul Rejo
+-7.10086	112.17402	26	Restaurant	Jiankang Babat Ice Cream and Dessert	Jl. Raya Babat No.99
+-7.10088	112.17228	89	ATM	ATM Mandiri	Jalan Raya Babat
+-7.10089	112.17278	13	Cafe	Belikopi	Jl. Raya Babat - Bojonegoro No.96
+-7.10089	112.17303	32	Restaurant	Warung Cak Mad	Jl. Raya Babat No.775
+-7.10092	112.16915	25	Bank	Bank Panin PT Tbk	Jalan Raya Babad 219
+-7.10094	112.17153	35	Restaurant	WAKUL (Warung Kuliner)	Jl. Raya Babat - Bojonegoro No.245
+-7.10097	112.17203	8	Government office	Pos UPT Pelayanan Pengelolaan Hasil Hutan	Jl. Raya Babat - Bojonegoro No.221
+-7.10097	112.19601	26	Government office	PLN Babat	Lamongan
+-7.10098	112.17142	5	Bank	BRI Unit Babat	Jl. Raya Babat No.222
+-7.10098	112.17381	2	Sport	Agape Gym	Jalan Raya 152
+-7.10098	112.19873	53	Other places	Station pasar turi	Lamongan
+-7.10099	112.19556	15	Restaurant	RM Asih Jaya Prasmanan	Jalan Raya No.KM 2
+-7.10099	112.19771	27	Cafe	Kopi giras sidomakmur - GSM	jalan raya semando babat, lamongan
+-7.10101	112.17146	57	Other places	SMP Negeri 1 Babat	Jalan Raya Bedahan 1
+-7.10103	112.16752	23	Shop	Kank0221 Production	Jalan Olahraga 20
+-7.10103	112.16923	43	Other places	MTSS YPPI 1945 Babat	Jl. Raya Babat No.152
+-7.10104	112.15051	25	Government office	Desa Kalisari Kec. Baureno Kab. Bojonegoro	kalisari
+-7.10104	112.15051	52	Other places	AllTop Aqiqah Lamongan Call. 0857 3602 0151	Dusun Sekalang Desa Kalisari Baureno Bojonegoro
+-7.10104	112.15051	54	Other places	Peternak Susu Kambing Etawa WA 0857-3602-0151 AllTop Farm	Dsn. Sekalang Ds. Kalisari Kec. Baureno
+-7.10104	112.17267	38	Other places	Gunung Pegat Babat	Lamongan
+-7.10104	112.17267	38	Other places	Stasiun Kereta Api Babat - Jawa Timur Indonesia	Lamongan
+-7.10104	112.17278	7	Shop	Sinarindo Cell	Jl. Raya Babat - Sukorame No.302
+-7.10107	112.17288	47	Car and motorbike	Fiza Motor	Jl. Raya Babat - Bojonegoro No.115F
+-7.10108	112.17159	29	Restaurant	Warung Sate Dan Gule Kambing Bima Sami'in	Jalan Nasional Jl. Tanggul Rejo No.20
+-7.10108	112.17644	31	School	Smk Negeri 1 Baureno	Jalan Kepoh Baru, Babad, Jawa Tengah
+-7.10108	112.17644	8	School	SMP Negeri 1 Sukorame	Ketapas, Ngimbang, Tanggul Rejo, Babat, Babad
+-7.10108	112.17654	36	School	TK Kuncup Harapan	Kauman, Rt. 001 Rw. 01
+-7.10108	112.17654	36	School	TK Lestari	Supenuh
+-7.10109	112.17056	7	Bank	BPR Ulintha Ganda. PT	Jl. Raya Babat - Bojonegoro No.195
+-7.10109	112.17100	38	Shop	Syifa Karpet Lamongan	Babat Lamongan No 190
+-7.10110	112.17133	34	Other places	Western Union	Jl Raya 204 Babad
+-7.10111	112.17653	11	Bank	BPR Rukun Karya Sari	Jalan Kedung Pring, Babad, Jawa Tengah
+-7.10114	112.17178	26	Beauty and barber	Paldo Barbershop Babat #1	Jl. Raya Babat - Bojonegoro No.284
+-7.10114	112.17640	66	Other places	SMP Kedungpring	Jalan Raya Kedung Pring, Kedungpring, Tanggul Rejo, Babat, B
+-7.10114	112.17641	9	School	SD Negeri 06	Jalan Gotong Royong 107
+-7.10115	112.17640	10	School	SD Negeri 03 Mojorejo	Jalan Raya Modo 5
+-7.10116	112.17030	1	Restaurant	Wingko Babat Loe Lan Ing	Jl. Raya Babat - Bojonegoro No.189
+-7.10117	112.17142	48	Other places	Toko Obat Herbal Di BABAT 081295722242	Babat Kel., Babat, Lamongan, Indonesia
+-7.10117	112.17142	53	Other places	Pijat Lutfi anwar	Pijat Lutfi anwar \nDesa kebalanpelang, RT.2 rw3, Kebalan Pe
+-7.10118	112.16764	1	School	SMA Muhammadiyah 1 Babat	Jl. Raya No.180
+-7.10120	112.17135	16	Bank	Bank Jatim PT	Jalan Raya Babad 226-228
+-7.10121	112.17119	13	Shop	TOKO bunga BABAT 085104398600 wa	pasar babat
+-7.10121	112.17119	51	Other places	Raudlatul Muta'allimin Moropelang corporation	Jl. Gresik - Babat Ds. Moropelang Kec. Babat
+-7.10122	112.16946	34	Pharmacy	Assalam Apotik	Jalan Raya 152
+-7.10122	112.17020	10	Restaurant	Wingko elok 77	Jalan Raya 152
+-7.10122	112.17020	47	Other places	Agen M Biopro Lamongan, Pusat Mbiopro Lamongan	Jalan Raya Babat, Kecamatan Babat
+-7.10122	112.17020	5	School	SDN Nguwok	Jalan Raya Babat 7
+-7.10123	112.17123	23	Sport	Toko Sepeda dan Mesin Jahit Vanilla	Jl. Raya Babat
+-7.10125	112.16945	33	Other places	Klinik Pratama Rawat Inap YPPI 1945	Jl. Raya Babat No.175
+-7.10125	112.17092	40	Bank	KSU Kencana Makmur	Jl. Raya Babat - Bojonegoro
+-7.10125	112.17117	44	Beauty and barber	Paris 2 Barbershop	Jl. Raya Babat No.270
+-7.10127	112.16526	14	Shop	indonesaw	Tanggul Rejo
+-7.10128	112.17142	14	Car and motorbike	Planet Ban Jalan Raya Babat	Jl. Raya Babat Rt 002 Rw 004 No 08
+-7.10129	112.16900	39	Other places	Gedung Garuda Babat	Lamongan
+-7.10130	112.17139	6	Minimarket	Toko Shanly Pak H. Tomo	Jl. Raya Babat - Bojonegoro No.276
+-7.10131	112.16824	23	Bank	Bsi Kcp Lamongan Babat	Jl. Raya Babat No.158
+-7.10133	112.16839	35	Other places	Polsek Babat	Jl. Raya Babat No.159
+-7.10133	112.16839	35	Other places	Polsek Babat	Jl. Raya Babat No.159
+-7.10133	112.17022	4	Cafe	Anak Hebat Indonesia	Jl. Raya Babat Lamongan (Kantor Pos)
+-7.10133	112.17022	4	Restaurant	MIE AYAM SOLO wijaya	Jln.raya babat depan polsek babat
+-7.10139	112.16992	64	Other places	TK Bhayangkari	Jl. Raya Babat - Bojonegoro No.268
+-7.10140	112.17271	25	Hospital	RS. Muhammadiyah Babat	Jalan KH A. Dahlan 14
+-7.10142	112.17036	66	ATM	ATM Mandiri LMG CB RAYABABAT	Jl. Raya Babat - Bojonegoro No.258
+-7.10146	112.12923	12	Restaurant	Nggowok city_indonesia	Bojonegoro
+-7.10148	112.16599	18	Hotel	Tanggul Rejo Babat-Lamongan	Lamongan
+-7.10149	112.17122	29	School	MTs Ar Rohmah Tlogorejo Sukodadi Lamongan	Jl. Tlogo-Bandung
+-7.10149	112.17122	49	Other places	PT. Farfasa NURUL QOLBI	Jalan Raya Jombang 70
+-7.10151	112.16843	47	Other places	Kantor Polisi Sektor Babat	Jalan Raya Babat
+-7.10159	112.16579	69	Other places	Flash Store	l. Sultan Agung Kalongan
+-7.10159	112.16833	14	Bank	Bank Central Asia	Jalan Raya Babat 233
+-7.10163	112.16592	5	School	SD Muhammadiyah 1 Babat	Jalan Tanggul Rejo 2
+-7.10163	112.17102	43	Other places	Pesantren Dafi	Jl. Masjid Baiturrohim, Miru, Sekaran
+-7.10164	112.16826	7	Shop	Mitra Optik	Jl. Raya Babat No.232
+-7.10164	112.16840	27	Cafe	Warung Angkringan	Raya babat
+-7.10165	112.16736	7	Shop	Toko Karpet Lamongan	Babat Lamongan No 190
+-7.10165	112.17625	54	Other places	Pondok Pesantren Babussalam	Jl. Sumowiharjo
+-7.10171	112.16772	38	Shop	Toko LIS'A PARFUM	Jl. Raya Babat samping smu muhammadiya No.226
+-7.10173	112.17628	3	Cafe	Warkop Giras	Jl. Gotong Royong
+-7.10174	112.14400	61	Other places	d1n Teknik Service	Jl. Bengawan Solo No.632
+-7.10174	112.16757	58	Other places	Suzana Foto	JL. Raya Babad No.205
+-7.10175	112.16748	9	Shop	Ray Gorden	Jl. Raya Babat - Bojonegoro No.216
+-7.10180	112.19004	42	Other places	Perumahan	Jl. Griya Agung Permata
+-7.10182	112.16685	37	Sport	Sidodadi Bike	Jalan Raya No. 121 Babad
+-7.10182	112.18847	8	Cafe	Godong Sloben	Jl. Bulaksari No.88
+-7.10184	112.16572	26	Restaurant	Indah Fm griya sehat griya cerdas	Jalan Tanggul Rejo 7
+-7.10184	112.17643	41	Other places	Jembatan Babat Lamongan	Babat Lamongan
+-7.10189	112.18855	19	Restaurant	Warung Bu Wahyu	Lamongan
+-7.10194	112.16701	69	Other places	BMT Artha Pudhi Kencana	Jalan Babat - Caruban 226
+-7.10199	112.17223	11	Hotel	Rumah Kost Jangkar (Dian Miftah)	Jl. Muhyiddin No.09, RT.01/RW.04
+-7.10199	112.17517	36	Shop	3N Sportwear	Jl. Perintis Jl. Tanggul Rejo No.111
+-7.10200	112.16474	14	Cafe	SamMie	Tanggul Rejo
+-7.10200	112.16671	6	Restaurant	Roti Bakar Setya Telkom Babat	Jl. Raya Babat No.190-182
+-7.10202	112.17496	27	Shop	SA Sound System Specialist Production	Jl. Perintis No.107
+-7.10210	112.16804	18	Mosque	Masjid Jami Babat	Jl. Raya Babat - Bojonegoro No.88
+-7.10212	112.17381	5	School	Bimbel SLC	Jl. Perintis No.85
+-7.10213	112.17614	55	Car and motorbike	Bengkel Inti Jaya Motor	Jl. Gotong Royong No.183
+-7.10214	112.16676	60	Other places	Plasa Telkom Babat Lamongan	Lamongan
+-7.10215	112.16590	46	Travel	Era tour & Travel	Jalan Raya 152
+-7.10219	112.17392	30	School	Yayasan Panti Asuhan Muhammadiyah Babat	Jalan Perintis 107
+-7.10221	112.16688	60	Other places	Sandal Hotel	Jl. Pendidikan No.12
+-7.10223	112.16665	31	Cafe	Angkringan Van Java	Jl. Raya Babat No.204
+-7.10223	112.16675	39	Other places	Bank Mandiri Babat WhatsApp:083161811440	Jl.Raya Babat lamongan
+-7.10224	112.17220	31	Mosque	Masjid Muhiddin Babat	Lamongan
+-7.10225	112.16616	25	Restaurant	Gule Dan Sate Kambing H. Sopyan	Jl. Raya Babat No.99
+-7.10225	112.17132	5	Cafe	Exx Coffee	Jl. Cokroaminoto No.45
+-7.10225	112.18015	27	School	TK Al Wardah Terpadu II	Jl. Kragan - Rembang - Surabaya No.26
+-7.10230	112.17612	21	Shop	CK Bandana	Jalan Gotong Royong 100
+-7.10232	112.16610	2	Restaurant	Depot Setia Wingko 77 ELOK Babat	Jalan Raya No 95 Depan Kantor Pegadaian Babat
+-7.10232	112.17108	20	Mosque	Musholla Al Istiqomah	Jl. Cokroaminoto No.12
+-7.10232	112.17114	35	School	Mi Yppi 1945	Jl. Cokroaminoto No.43
+-7.10232	112.17612	9	Sport	Everest Adventure store	Jl. Gotong Royong
+-7.10237	112.16661	39	Other places	Kantor Pos Babat	Jl. Raya Babat - Bojonegoro No.204
+-7.10238	112.16911	2	School	SLB Empat Lima Babat	Jl. Kauman No.42
+-7.10238	112.16927	23	School	TK Al Wardah II	Jl. Kauman No.42
+-7.10240	112.16586	12	Shop	Bahagia Jaya Fashion	Jl. Raya Pasar Babat No. 235
+-7.10240	112.16598	45	Other places	Sate Kambing Pasar Babat	Jl Raya Pasar Babat
+-7.10242	112.17341	44	Other places	Pondok Pesantren Muhammadiyah Al-Aqsho	Jl. Pramuka Kelurahan Babat No.137
+-7.10244	112.16981	14	Bank	Bank Syariah Indonesia KCP Lamongan Babat	Jalan Raya 219
+-7.10245	112.17617	9	Shop	Putra Sumber Mahkota	Jl. Gotong Royong No.208
+-7.10248	112.18904	30	Other places	Mekarsari Agro	Jl. Bulaksari Baru No.16 Blok B
+-7.10254	112.16621	29	Bank	Pegadaian Babat	Jl. Raya Babat - Bojonegoro No.234
+-7.10255	112.16595	1	Shop	Toko Awam Elektronik	Jl. Raya Babat No.226
+-7.10256	112.16562	33	Shop	Toko Emas Condong	Jl. Raya Babat No.221
+-7.10256	112.17554	35	Shop	PT Mitra Server Bersama	Jl. Pramuka Kelurahan Babat No.177
+-7.10258	112.17423	45	Other places	Ariane Terop Audio Sound	Jl. Pemuda No.20
+-7.10259	112.16933	29	Other places	Smpn 1 Babat	Jalan Raya Bedahan Babat
+-7.10260	112.17525	47	Beauty and barber	B&B Cosmetik Olshop	Jl. Pramuka Kelurahan Babat No.147
+-7.10267	112.17064	45	Shop	Harisa Gallery	Jl. Olah Raga No.18
+-7.10268	112.16554	37	Restaurant	Warung Sate Gule Kambing Chici Sami'in	Jl. Raya Babat No.221
+-7.10268	112.16554	37	Restaurant	Warung Sate Gule Kambing Chici Sami'in	Jl. Raya Babat No.221
+-7.10279	112.16812	3	School	Mi Attahdzibiyah Babat	Jalan Masjid Besar Babat
+-7.10279	112.17338	45	Other places	Klinik Permata Bunda	Jalan Gotong Royong 202
+-7.10280	112.16692	1	Restaurant	Awam Swalayan	Jl. Pendidikan No.5
+-7.10283	112.16702	45	Restaurant	Toko Madura	Jl. Pendidikan No.05
+-7.10287	112.16909	31	School	Pondok IT Babat	Jl. Madrasah No.40B
+-7.10288	112.17045	39	Other places	Media NU Babat	Jalan Kartini 97
+-7.10288	112.18865	29	Other places	MAN 2 Lamongan	Jl. Bulaksari No.2 Nomor No.269
+-7.10289	112.17065	5	Cafe	Warkop Masdi	Jl. Olah Raga No.29
+-7.10289	112.18892	26	School	Sekretariat OSIS MAN 2 Lamongan	Lamongan
+-7.10292	112.17319	18	Government office	Ponpes Karangasem Paciran Lamongan	Jalan Pondok Paciran
+-7.10292	112.17354	26	Other places	Cleanwash Laundry Babat	Jl. Pramuka Kelurahan Babat No.145, RT.01 RW07
+-7.10294	112.17592	9	Shop	Nikita Baby Shop and Kids	Jl. Gotong Royong, RT.02/RW.07
+-7.10295	112.17592	7	Cafe	Warung ireng puteh	Jl. Gotong Royong No.198B
+-7.10301	112.16698	1	Shop	Toko Makmur Babat	Jl. Pendidikan No.12
+-7.10303	112.17589	0	Minimarket	Optik Lingga	Jl. Gotong Royong No.198E
+-7.10305	112.16759	34	Other places	Alamanda Coffee Roastery	Alamanda Coffee Roastery
+-7.10308	112.16569	1	Shop	Toko Alif Fashion	Pasar Babat Blok F5 19, Jl. Raya Babat - Bojonegoro No.19
+-7.10319	112.16708	46	Other places	Bani H. Zainuri	Jalan Pendidikan 18
+-7.10321	112.17177	8	School	SMK Muhammadiyah 5 Babat	Jl. Rumah Sakit No.15-17
+-7.10321	112.17374	27	Shop	Pinkupinmu indonesia jqya	Jalan Pramuka 133
+-7.10321	112.17374	6	Government office	Babat lamongan	Jalan Pramuka 133
+-7.10324	112.16576	6	Shop	Stars	Jalan Raya Babat Lamogan, Desa No.53
+-7.10324	112.16933	52	Other places	Smks Nu Mambaul Ulum Modo	Lamongan
+-7.10325	112.17249	33	Other places	AL FAZZA Stationery	Jl. Pramuka Kelurahan Babat No.158
+-7.10326	112.16821	4	School	Madrasah Ibtidaiyah PPI Bintang Sembilan	Jl. Madrasah No.22
+-7.10327	112.16821	53	Other places	Sedot wc babat lamongan 085731005360	jl. babat lamongan
+-7.10330	112.16714	38	School	Kursus Komputer Safecom House	Jl. Pendidikan No.13
+-7.10330	112.17109	30	Other places	SDN Babat 7	Jl. Pramuka Kelurahan Babat No.105
+-7.10330	112.17190	68	Other places	Ashuri grab babat Lamongan	Jalan Rumah Sakit 15
+-7.10335	112.14849	58	Other places	Polindes Pencol Baureno	Lamongan
+-7.10335	112.16930	39	Other places	SMA N 1 Pringsewu	Jalan Olahraga 1
+-7.10340	112.17111	34	Cafe	Angkringan AK	Jl. Pramuka Kelurahan Babat
+-7.10341	112.17029	54	Other places	RMI NU Babat	Jalan Kartini 97
+-7.10341	112.17029	57	Other places	LPNU Babat	Jalan Kartini 97
+-7.10341	112.17176	31	School	Islamik Muhlibat	Kampus 2 SMK Muh 5, Jl. Rumah Sakit No.15 - 17
+-7.10341	112.17197	57	Other places	Dr. Wulyanto	Jl. Gotong Royong No.48
+-7.10343	112.16888	34	Other places	SMPK Bukit Raya Serawai	Jln. Olah Raga No. 1 Kec. Serawai Kab. Sintang - KALIMANTAN
+-7.10350	112.13356	27	Government office	Balai Desa Tanggungan	Unnamed Road
+-7.10350	112.17100	9	Government office	Kantor Kelurahan Babat	Jln. Gotong Royong
+-7.10351	112.17303	2	School	Smk-Ti Muhammadiyah 11 Paciran	jl. pondok modern paciran lamongan
+-7.10353	112.17023	56	Other places	Kantor MWCNU Babat	Jl. Kartini
+-7.10366	112.17017	9	Cafe	Oxy Drink	Jl. Kartini No.126
+-7.10367	112.17089	38	Other places	Gedung Pendopo Graha Waskita Babat	Jl. Gotong Royong
+-7.10368	112.16580	17	Shop	Toko Jaya Abadi Plaosan	Jl. Raya Babat No.252
+-7.10374	112.17303	47	Restaurant	Toko Madu ASIFA	Jl. Sumowiharjo No.111, RT.3/RW.7
+-7.10375	112.16863	14	School	SMA Negeri 1 BABAT	Jalan Sumowiharjo 30
+-7.10376	112.17380	1	Shop	PAS OPKA Celluler	Jl. Gotong Royong No.160
+-7.10378	112.17155	6	Hospital	Puskesmas Babat	Jl. Gotong Royong No.140
+-7.10379	112.14691	43	Restaurant	Aqiqah Termurah Call 0857-3602-0151 AllTop Aqiqah	Dusun sekalang Desa Kalisari
+-7.10380	112.12129	31	Shop	Offline Store Parlent Furniture	Gg. Mbah Yadi. Dsn. Boan Rt 6, RW.1
+-7.10383	112.17331	71	Other places	Dikasih Diskon	Jalan Gotong Royong 150
+-7.10389	112.16602	3	Restaurant	Warung Sederhana Bu Temon 1	Jl. Raya Babat No.234-14
+-7.10390	112.17229	33	Other places	zee photo studio	Jl. Gotong Royong No.115b
+-7.10392	112.17229	8	Shop	Kynar Reload	Jl. Gotong Royong No.115
+-7.10393	112.17097	19	Government office	Pendopo Babat	Jalan Olahraga
+-7.10400	112.16434	25	Cafe	Pantai Sumantri	Jalan Raya Babat - Bojonegoro No.234, Babat
+-7.10400	112.16598	9	Cafe	Ipink Kopi 79	Jalan Raya
+-7.10405	112.17139	8	Government office	Kementerian Agama	Jl. Gotong Royong No.105
+-7.10405	112.17167	50	Other places	Neko Ice Cream Babat	Jalan Gotong Royong 8
+-7.10405	112.17167	8	Restaurant	Istana sambal babat	Jalan Gotong Royong 177A
+-7.10405	112.17233	40	Shop	Toko Plastik Ragil Jana	Jl. Gotong Royong No.128
+-7.10406	112.17071	0	Church	GPdI FIladelfia Babat	Jl. Olah Raga No.40
+-7.10407	112.17164	33	Shop	UD. Jati Indah	Jalan Gotong Royong Babat 209
+-7.10412	112.17123	27	Shop	Mitra Jaya Securindo	Jl. Gotong Royong Babat
+-7.10412	112.17162	67	Other places	Koperasi Jasa Keuangan Syariah BMT Mulia	Jalan Gotong Royong 32
+-7.10414	112.16606	8	Shop	Toko Putra Tiga Jaya	Jl. Raya Babat - Bojonegoro No.234
+-7.10416	112.16610	38	Restaurant	Warung ''Podo Moro''	Lamongan
+-7.10416	112.17068	33	Beauty and barber	FJ Barbershop	Jl. Gotong Royong No.97
+-7.10417	112.16872	38	Health	Klinik Islam Babat	Lamongan
+-7.10417	112.17183	8	Restaurant	Bakso Bersaudara	Jl. Gotong Royong No.120
+-7.10419	112.17030	38	Shop	Putra Mahkota. UD	Jl. Gotong Royong No.95
+-7.10423	112.16592	18	Shop	agengaudio5758	Jln. Raya Babat
+-7.10432	112.17336	12	Cafe	Gerbong Cafe	Jl. Sumowiharjo
+-7.10433	112.16572	31	Beauty and barber	shoes babat	jl babat jombang no 140 banaran babat lamongan
+-7.10438	112.17094	14	Cafe	warung kopi pak agus	Jalan Raya Babat Depan Gedung Garuda
+-7.10440	112.16614	3	Restaurant	Pasar Babat	Jl. Raya Babat - Bojonegoro
+-7.10443	112.16895	33	Hospital	Bp islam	Jl. Gotong Royong No.67
+-7.10444	112.17035	63	Other places	Hisyam Cell	Jalan Gotong Royong Babat 95
+-7.10446	112.17307	1	Shop	A'LA Stiker Sawo	Jl. Sumowiharjo
+-7.10447	112.16895	16	Restaurant	Ayam Geprek Sa'i	Jl. Gotong Royong No.67D
+-7.10448	112.16882	36	Shop	G and D Cellular	Jl. Gotong Royong No.65a
+-7.10453	112.18201	41	Restaurant	Lontong Lodeh Mbak Yepi Kastin	Jl. Bulaksari No.216
+-7.10462	112.16846	7	Restaurant	Bakso Solo Sobat	Jl. Gotong Royong No.59
+-7.10468	112.16601	48	Shop	Gori Cell Babat 3	Jalan Raya 219
+-7.10474	112.16846	33	Other places	Toko H. Tholib	Jl. Gotong Royong No.58
+-7.10486	112.16647	32	Shop	Mayar plastik	pasar babat, Stand dalam Blk sf3
+-7.10489	112.16858	23	Cafe	Warkop Angkringan Mburi Omah	Belakang pak brewok, Jl. Gotong Royong No.RT01, RT.01 RW08/R
+-7.10491	112.16791	6	Pharmacy	Apotek Faradist	Jl. Gotong Royong
+-7.10491	112.18151	37	School	SD Negeri Sogo	Lamongan
+-7.10498	112.17311	9	Shop	Pasar Burung Sawo	Lamongan
+-7.10504	112.16599	39	Restaurant	Wingko Babat Cap Kelapa Muda	Raya, Jl. Raya Babat - Bojonegoro No.262
+-7.10513	112.16717	2	Hospital	Rumah Sakit Muhammadiyah Babat	Jl. KH. Ahmad Dahlan No.14
+-7.10516	112.16585	54	Other places	Bank BNI Babat	Jalan Raya Babat Lamongan, Gedu, Banaran
+-7.10525	112.17323	34	Beauty and barber	Salon Dora	Jl. Sumowiharjo, RT.03/RW.10
+-7.10530	112.16582	4	Bank	BNI Kantor Cabang Pembantu Babat	Jl. Raya Babat No.264
+-7.10533	112.16726	65	Travel	PT Ayu Indah Tour and Travel	Jl. Gotong Royong No.30
+-7.10534	112.16714	4	Hospital	RS.muhamamadiyah Lamongan	Jalan KH Ahmad Dahlan 14
+-7.10534	112.16727	55	Sport	Lion Parcel Pusat Babat	Jl. Gotong Royong No.30
+-7.10542	112.18326	25	Mosque	Masjid Al Fatah	Lamongan
+-7.10547	112.16619	34	Other places	UPT Pasar Umum Babat	Lamongan
+-7.10552	112.16693	8	Shop	Anugerah Gemilang Plastik	Jl. Gotong Royong No.20
+-7.10555	112.16757	46	Other places	Kalog Babat	stasiun babat
+-7.10557	112.16637	28	Restaurant	Warung Makan Mbak Elly	Lamongan
+-7.10561	112.14948	18	Mosque	Masjid Baiturrohman, Dusun Jepuro, Desa Ngadipuro, Kecamatan Widang, K	Lamongan
+-7.10567	112.16629	39	Other places	Simpang Tiga Babat Lamongan	Lamongan
+-7.10568	112.16599	24	Restaurant	Takoyaki Dan Okonomiyaki	Jalan Jombang 37
+-7.10569	112.16592	31	Cafe	Warung kopi Bu'Lenny	Jl. Raya Babat
+-7.10569	112.17091	23	Hotel	The Damar Gilang KA Residence	Jl. Sunan Drajad Gilang KA, RT.03/RW.11
+-7.10573	112.16774	19	Restaurant	Bakso Solo Pak Min	Jalan Stasiun RT 01/RW 11 Gilang
+-7.10575	112.16647	7	Sport	Feny Sport	Jl. Gotong Royong No.8
+-7.10579	112.16578	3	Restaurant	Mie Ayam Solo Pak Kabul	Jl. Nasional 20
+-7.10579	112.16648	37	Beauty and barber	Salon Yusi	Jalan Gotong Royong 91
+-7.10579	112.18083	27	Other places	Media Grafika Printing -MGP	Jl. Raya Plaosan (depan MTSN Model), Babat, Lamongan
+-7.10583	112.18089	41	Other places	Combi Prima Grafika	Jl. Pendidikan
+-7.10590	112.16864	41	Other places	Babat Train Station	Lamongan
+-7.10590	112.18088	3	Shop	Kalifa Fashion	Combi Prima Grafika, Jl. Pendidikan No.G.4
+-7.10591	112.18085	40	Other places	Sentra Blangko Undangan	Combi Prima Grafika, Jl. Pendidikan No.G.4
+-7.10594	112.18230	62	Other places	Batara Rent Car	Jl. Pendidikan, RT.02/RW.04
+-7.10597	112.16862	26	Restaurant	Sego Pecel Stasiun	Lamongan
+-7.10602	112.18198	31	Other places	Babat Grafika	Jl. Pendidikan No.G. 4
+-7.10603	112.18141	72	Beauty and barber	Yuniata Olshop	Jl. Pendidikan, RT.2/RW.4
+-7.10616	112.17081	6	Restaurant	Warung Sambelan Asapan Mangut	Lapangan Sawonggaling, Jl. Sunan Giri, RT.03/RW.11
+-7.10624	112.16833	28	Other places	Stasiun Kereta Api Babat - Jawa Timur Indonesia	Lamongan
+-7.10625	112.16590	39	Other places	Goricell Babat	Jalan Jombang 40
+-7.10625	112.16814	18	Restaurant	Warung Nasi Pecel Tiara Stasiun	Jalan Stasiun No.8 Gilang
+-7.10635	112.16595	42	Other places	Kaca film	Jln raya babat , Bojonegoro...barat pom bensin Banaran
+-7.10635	112.16881	35	Other places	Stasiun Babat	Lamongan
+-7.10635	112.16881	36	Other places	Stasiun Tuban	Lamongan
+-7.10639	112.17296	35	Other places	English Action	Jalan Sawonggaling
+-7.10645	112.16599	3	Shop	Srijaya Cell	Jl. Raya Babat - Jombang No.17
+-7.10646	112.16603	5	Shop	Optik B Riski Babat	Gedu, Banaran, Kec. Babat
+-7.10662	112.17088	27	Cafe	Warung Vespa	Jl. Sunan Drajad Gilang Baru No.6, RT.001/RW012
+-7.10669	112.16698	28	Restaurant	Warung Hikmah	Jl.Gudang stasiun
+-7.10672	112.16588	14	Restaurant	Pecel Stasiun Babat	Stasiun Babat
+-7.10675	112.16474	37	Cafe	Mr Pay Coffee Club 77	Jl. Nasional No.20
+-7.10691	112.16652	58	Other places	CV. SentikoArts	Jl. St. KA No.12, RT.02/RW.03
+-7.10693	112.16454	70	ATM	ATM Bank BCA 6863 - Indomaret Babat III	Jln Raya Babat
+-7.10697	112.16583	14	Car and motorbike	PO.Sumber Rejeki Barokah Trans	Jalan Jombang 52
+-7.10698	112.14278	27	Mosque	Masjid Jami' Baitunnajah	Kalisari, RT 03 / RW 01, Baureno
+-7.10702	112.17162	42	Other places	Lapangan Sawunggaling, Babat lamongan	Lamongan
+-7.10703	112.16605	20	Cafe	Warung Kopi POTAS	Lamongan
+-7.10707	112.17121	17	Sport	Lapangan Sawonggaling	Lamongan
+-7.10708	112.16598	40	Restaurant	Rumah Makan dan Ngopi	Jl. St
+-7.10715	112.16938	7	Shop	Family Outdoor Babat Lamongan	Jl. Sunan Kalijogo No.29
+-7.10722	112.16840	31	Other places	Gilang Residential - Babat	Jl. Sunan Kali Jogo
+-7.10733	112.16589	3	Shop	Hi Tech Dot Com	Jl. Raya Babat - Jombang Jl. Raya Babat - Sukorame No.31
+-7.10736	112.17085	43	Other places	Pp Ihyaul Ulum Gilang Babat Lamongan	Sumowiharjo
+-7.10742	112.17290	37	Sport	Lion Parcel Pos Babat	Sawo Jl. Sumowiharjo No.120
+-7.10745	112.16412	28	Shop	KJ H.A Sukandar	Jl. Bojonegoro No.57
+-7.10747	112.17422	72	Other places	Keong evi sawo	Jl. Langgarwakaf
+-7.10762	112.14022	26	School	Ponpes Tanwiriyah	Bojonegoro
+-7.10762	112.16364	12	Mosque	Masjid Jami' Santren Banaran	Jalan Bojonegoro Santren-Banaran
+-7.10772	112.17295	7	Cafe	Warung Biasa	Jl. Sumowiharjo No.116
+-7.10783	112.17004	43	Other places	Pp Ihyaul Ulum Gilang Babat Lamongan	Sumowiharjo
+-7.10791	112.14027	50	Other places	MI Tanwiriyah	Kalisari, Baureno
+-7.10792	112.16361	7	Shop	Putra Mandiri Cell	Jl. Bojonegoro No.51
+-7.10819	112.17113	3	Government office	UPT Dinas Pendidikan Kecamatan Babat	Jl. Sumowiharjo No.95A
+-7.10821	112.16777	1	Mosque	Al Ishlah Mosque	Jl. Sumowiharjo No.25
+-7.10824	112.16943	6	School	Pondok Pesantren Ihya'ul Ulum Gilang	Jl. Sumowiharjo
+-7.10827	112.16781	5	Mosque	Masjid Al-Ishlah Gilang - Babat	Jalan Sumowiharjo 46
+-7.10829	112.17147	23	School	SD Negeri 3 Babat	Jl. Sumowiharjo No.95
+-7.10830	112.16321	60	Car and motorbike	Tambal Ban 24 Jam	Lamongan
+-7.10830	112.17003	28	Shop	Toko Al Mubarak	Jalan Sumowiharjo 55
+-7.10832	112.17026	33	Restaurant	Warung Rujak Cingur Mbak Sri	Jl. Sumowiharjo
+-7.10842	112.16963	27	Restaurant	Warung Mie Ayam Bu Yayuk Gilang	Jl. Sumowiharjo No.59
+-7.10842	112.17135	28	Shop	Pratama Sport	jalan sumowiharjo
+-7.10842	112.17135	40	Other places	Bisnis Moment Fajar Abadi	Jl. Belakang Masjid Jami Gg.H.Djamaluddin III No.166 Sungai
+-7.10842	112.17135	51	Other places	Cozy vape	Jln. Gotong Royong - Babat Lamongan kampoeng coffe premium\n
+-7.10850	112.17069	14	Restaurant	Kebab Duta Ladzidz	Jalan Sumowiharjo 108
+-7.10854	112.16724	30	Other places	Pawon Jasmin	Jl. Sumowiharjo No.34
+-7.10858	112.17326	2	Sport	Arsen Sport Arena	Timur SMA Negeri 1
+-7.10859	112.16727	7	Restaurant	Warung Lesehan F&F	Jl. Sumowiharjo No.34
+-7.10866	112.16969	26	Mosque	Masjid Al Marwah	Jl. Sumowiharjo No.86
+-7.10877	112.17186	34	School	SMA Negeri 1 Babat	Jl. Sumowiharjo No.1
+-7.10879	112.16053	14	Bank	Bank Syariah Mandiri KCP Babat WhatsApp:083161811440	Jl Raya Jombang Babat
+-7.10882	112.16679	69	Beauty and barber	A Love Mom Baby and Kids Treatment	Jl. Sumowiharjo Jl. Liposos, RT.4/RW.13
+-7.10882	112.18024	67	Other places	Linggar Djati Wedding	Jl. Sawah Pakah
+-7.10887	112.16592	45	Restaurant	Omah Dhinar	Jl. Sumowiharjo No.1
+-7.10900	112.16592	29	Other places	KD Computer	Jl. Sumowiharjo No.4
+-7.10907	112.16582	8	Shop	Warung Mbak Ut	Jl. Sumowiharjo No.2
+-7.10913	112.16458	14	Bank	BRI KCP Babat Cs_0811342428	Jl Raya Babat No 227
+-7.10914	112.14880	39	Other places	Kali Semarmendem	Lamongan
+-7.10933	112.16232	42	Cafe	Angkringan 6	Lamongan
+-7.10936	112.16737	59	Other places	DDY TEKNIK (service dinamo dan trafo toroid/kotak sekala max 7kva)	Jl. Liposos, RT.04/RW.13
+-7.10942	112.16603	40	Other places	Galery Pusoko	Lamongan
+-7.10945	112.16543	46	Shop	goricellbabatdua	Jl. Raya Babat - Jombang No.64
+-7.10964	112.17316	53	Other places	Yura Regency	Keramat
+-7.10965	112.16176	7	Shop	Aniefia Camera Babat	ANIe'FIA CAMERA, Jalan Raya Babat Lamongan, Babat, kabupaten
+-7.10967	112.16423	14	School	smk patria babat	jl jombang no 4
+-7.10967	112.17390	23	School	Al Barokah Channel	Jl. Sunan Ampel Babat
+-7.10986	112.16543	5	Restaurant	Smart Sambal Babat 1	Jl. Raya Babat - Jombang No.102
+-7.10998	112.14831	19	Government office	Desa Kalisari Kec. Baureno Kab. Bojonegoro	kalisari
+-7.11006	112.16561	37	Restaurant	Wakop Bu Lis	Lamongan
+-7.11017	112.17039	31	School	SMK NU Al Barokah	Jalan Sunan Ampel 67
+-7.11020	112.17059	51	Other places	Alba Tour & Travel	Jalan Sunan Ampel 67
+-7.11025	112.17028	46	Shop	weweh id	Jl. Sunan Ampel No.54
+-7.11026	112.16106	3	Shop	Ajls Steel	Jl. Raya Bojonegoro Banaran Babat Lamongan
+-7.11034	112.16551	13	Shop	Jakarta Ponsel	Jl. Raya Babat - Jombang No.67
+-7.11073	112.16041	6	Restaurant	Davina Pizza	Jl. Raya Babat - Bojonegoro No.109
+-7.11078	112.18047	35	Other places	Alamanda Coffee Roastery	Alamanda Coffee Roastery
+-7.11082	112.16624	5	Hotel	Kost Zam-Zam	Jalan Babat-Jombang Rt 01/Rw 05, Banjaran, Pesantren, Bowo R
+-7.11094	112.16550	1	Pharmacy	Halal Mart HNI HPAI Al Falah Babat	Jalan Jombang 37
+-7.11096	112.16139	35	Other places	Toko Dylan Barokah Jaya	Jl. Sultan Agung
+-7.11098	112.16550	12	Restaurant	Locafore Cafe Babat Lamongan	Jalan Jombang 40
+-7.11106	112.16180	42	Other places	Kalongan Kulon Kampung Kreatif	Jl. Sulran Agung. Babaran Rt6Rw2 Babat Lamongan
+-7.11111	112.16540	16	Restaurant	Bakso Granat Jl Jombang Babat	BABAT
+-7.11118	112.16566	32	Beauty and barber	Nia Salon	Jalan Jombang Roworejo GG.4
+-7.11119	112.16526	18	Restaurant	Barokah Mbak Nur	Jl. Raya Babat Jombang Sendangrejo Ngimbang
+-7.11139	112.16540	18	Restaurant	Takoyaki Dan Okonomiyaki	jl. jombang babat, roworejo gang 5. kec, babat kab, lamongan
+-7.11151	112.16531	3	Restaurant	Omah Geprek	Jl. Raya Babat Jombang Sendangrejo Ngimbang No.89
+-7.11164	112.16531	47	Car and motorbike	Bengkel Setel Pelk Ndemo	Jalan Raya Jombang
+-7.11167	112.15388	37	Restaurant	Warung Amel	Jl. Cincim Lama Jl. Sekalang
+-7.11168	112.16540	50	Other places	Jaya Abadi Elektronik	Jalan Raya Jombang 43
+-7.11190	112.15636	43	Other places	Gerdu Banaran Babat	Lamongan
+-7.11193	112.16507	26	Mosque	Masjid Ar Roudloh	Purworejo, Babat, Santren, Banaran
+-7.11196	112.16509	5	Restaurant	Warung Cendrawasih	Jl. Raya Babat - Jombang No.124
+-7.11201	112.16528	14	School	SMP Empat Lima Babat	Jalan Raya Jombang 83
+-7.11204	112.15862	7	Restaurant	Warung TIARA 2 Babat	Jalan Raya Babat Bojonegoro No.103 Gerdu
+-7.11217	112.16473	46	Other places	KLINIK BANARAN (dr. Hj. JIJIN B IRODATI)	Jl. Raya Babat - Jombang
+-7.11222	112.15877	39	Other places	Ssnewpro Studio	jl raya Babat Bojonegoro Gerdu Banaran babat lamongan
+-7.11229	112.16516	63	Other places	Sumiati UD	Ds Banaran,Babat, BABAD, Indonesia
+-7.11259	112.16509	28	Restaurant	Ayam Bakar Kalasan, Jl. jombang Babat	jl. jombang
+-7.11285	112.16452	39	Car and motorbike	Mobil Car Care	Jl Jombang Babat, No 5A,Lamongan
+-7.11285	112.16516	34	Hotel	Perum Graha Rowo Permai	Unnamed Road
+-7.11288	112.15403	43	Restaurant	Warung Ojo Lali Botok Jambal	Jl. Cincim Lama, RT.03/RW.07
+-7.11295	112.16502	29	Shop	Bintang Arut Babat	Jl Jombang No.5
+-7.11304	112.16573	3	Cafe	Kopi Tepi Sawah	Jl. Raya Babat - Jombang Perum Graha Rowo
+-7.11315	112.15421	38	Shop	Dr. W Smile Cell & Teknik	Jl. Cincim Lama, RT.03/RW.07
+-7.11322	112.15729	32	Other places	PT Supralita Mandiri	Jl. Raya Babat - Bojonegoro No.88
+-7.11340	112.16587	25	School	Madrasah Ibtidaiyah Mathlabul Huda	Jalan Raya Jombang
+-7.11341	112.16589	27	School	PBI -UT BABAT Lamongan	Jalan Jombang 40
+-7.11341	112.16589	72	Other places	kecantikan dan kesehatan	Jalan Jombang 40
+-7.11347	112.16674	29	Car and motorbike	Bintang Arut	Jalan Raya Babat Jombang Sendangrejo Ngimbang 5
+-7.11348	112.16492	39	Cafe	Rumah Ngopi	Jl. Raya Babat - Jombang No.5
+-7.11349	112.15623	7	Shop	Toko Besi AJLS	Wa: O&2I5OOO2&I, Jl. Raya Babat - Bojonegoro
+-7.11372	112.16486	52	Other places	Selecta Grafika Babat	Jalan Raya Jombang 78
+-7.11373	112.15734	2	School	Yayasan Al-Mubtadi'in	Jl. A. Yani 77 Gerdu Banaran Babat Lamongan
+-7.11380	112.16499	32	Other places	Fif Group Babat	Jalan babat jombang 287
+-7.11384	112.15771	48	Other places	SMK Terpadu Al-Mubtadi'in	Jl. A. Yani, RT.01/RW.07
+-7.11385	112.15565	24	Restaurant	Omah Mie & Bakso	Jl. Bojonegoro No.143
+-7.11400	112.15537	-15	Alfamart	Alfamart	Jl.Raya Bojonegoro Babat Rt 01 Rw 07 Kel.Banaran Kec. Babat
+-7.11407	112.15527	37	Restaurant	Wr.Lalapan Cak Roy	Jl. Raya Babat - Bojonegoro
+-7.11407	112.16508	1	Cafe	Kopi Siippp Babat	Jalan Raya Jombang 99
+-7.11415	112.16508	28	Other places	Mahkota Love Garden	Jalan Raya Jombang 99
+-7.11421	112.18649	37	Shop	Konveksi Al Madinah H. Ainur Rosyid	Lamongan
+-7.11423	112.18954	94	ATM	Brilink Isi Ulang Aqua	Unnamed Road
+-7.11455	112.16433	16	School	SMK Patria Babat	Jalan Jombang 4
+-7.11457	112.15485	28	Restaurant	Depot Ridho Prasmanan	Jalan Raya Baureno
+-7.11458	112.15424	26	Attraction	Perbatasan Bojonegoro dan Lamongan	Jalan Babat - Caruban 249
+-7.11518	112.16483	14	Restaurant	Muphus	No.297 Jalan Raya Babat Jombang Sendangrejo Ngimbang
+-7.11530	112.18813	39	Other places	Mi Hayatul Islam Gendongkulon	Jl. Pendidikan No 28 Desa Gendongkulon Kecamatan Babat Kabup
+-7.11546	112.16441	50	Other places	Fam waterpark	Jl. Babat Jombang
+-7.11556	112.16463	27	Cafe	Locafore Cafe and Eatery	Jl. Raya Babat - Jombang No.16
+-7.11561	112.15344	26	Mosque	Masjid Al Ihklas	Jalan Bulak Banteng Lor Masjid 22-B,Bulak Banteng,Kenjeran
+-7.11574	112.16414	2	Restaurant	Keraton BBJ	Jl. Raya Babat Jombang Sendangrejo Ngimbang No.16
+-7.11577	112.13719	41	Other places	Kali Wangon	Kalisari
+-7.11602	112.16473	33	Cafe	Warkop CMI	Jl. Raya Babat - Jombang No.16
+-7.11642	112.16341	38	Other places	Kolam Renang Mercedes	Jalan Raya Babat Jombang RT 01/RW 01
+-7.11650	112.16459	49	Other places	N.A Swimming School	Jl. Raya Babat - Jombang No.44
+-7.11667	112.13333	42	Other places	Kali Bundek	
+-7.11667	112.16437	39	Other places	Fads Sticker	Jl.jombang babat sumur alas
+-7.11690	112.10532	14	Restaurant	Jagal Sapi Showan Hadi	Kebon, Ngablak, Kauman, Baureno, Bojonegoro Rt/Rw 007/004
+-7.11694	112.16568	62	Other places	Mantenanyuk Undangan Pernikahan	RT.01/RW.01
+-7.11721	112.16444	12	Restaurant	Warung Sambal	Bojonegoro
+-7.11728	112.10513	34	School	ponpes attaslimiyah ngablak	Bojonegoro
+-7.11731	112.18723	73	Other places	Pondok Pesantren Sokolimo Gendongkulon	desa gendongkulon
+-7.11751	112.12540	36	Travel	Pt. Gpro Solution Indonesia	Dsn. Panasan, RT 011/RW005, Ds. Bumiayu
+-7.11758	112.10561	39	School	MI Tarbiyatussibyan Kauman	Bojonegoro
+-7.11777	112.16415	6	Mosque	Masjil Al-Falah Sumur Alas Gajah	Bojonegoro
+-7.11778	112.10432	42	Other places	Desa Kauman, Baureno, Bojonegoro	Bojonegoro
+-7.11793	112.16510	6	Pharmacy	Halal Mart HNI HPAI Al Falah Babat	Jalan Jombang 37
+-7.11831	112.10761	32	Mosque	Masjid Al Hidayah Dalem	Bojonegoro
+-7.11834	112.15089	31	Other places	SD Negeri Gajah II Baureno	Dr. Wahidin RT 2/RW 3 Desa Gajah
+-7.11834	112.15089	32	Other places	Majelis Rotib Sarkub	MAJELIS ROTIB SARKUB : SARKUB PUSAT NYELLL ~ Masjid Darul Mu
+-7.11845	112.15050	11	Restaurant	RM. Gajah Mada	Jl. Raya Babat - Bojonegoro No.128
+-7.11850	112.16442	0	Shop	U-Link Computer	Keraton BBJ ke selatan 300m, sebelahnya Bazzar, Jl. Raya Bab
+-7.11866	112.16438	6	Shop	Nashabad Comp	Jl. Raya Babat - Jombang Jl. Podang Indah Karangkembang No.4
+-7.11873	112.16434	37	Restaurant	Azamku Fried Chicken	Bojonegoro
+-7.11883	112.16431	47	Other places	PPS Karang Kembang Babat	desa karang kembang Babat
+-7.11887	112.16717	39	Other places	Markas Majelis Rohatul Qolb	Podang - Karangkembang
+-7.11900	112.16402	35	Shop	Toko Pojok	Jalan Raya Babat, Blok U-B 50
+-7.11905	112.16402	44	Cafe	Warung mbak reny	JL Raya Babat, Blok U-B, No. 50, Babat
+-7.11908	112.19643	56	Other places	MI Hidayatussibyan	Jl. Pendidikan No.130
+-7.11911	112.14996	25	Cafe	Zhafran Kedai Kopi	Jl. Raya Babat - Bojonegoro No.249
+-7.11911	112.16892	25	Cafe	Twin Cafe	Jl. Kartini
+-7.11943	112.16431	2	Pharmacy	Apotek dewi kasih	Jl. Podang Indah Karangkembang
+-7.11951	112.17143	4	Car and motorbike	Ratu Queen Motor	Podang Karangkembang Babat No.99
+-7.11956	112.14973	11	Restaurant	Depot Ibu Mashudah	Jl. Raya Babat - Bojonegoro No.249
+-7.11958	112.16409	10	Cafe	Kopiku Coffee	Jl. Raya Babat - Jombang No.78
+-7.11970	112.16402	59	Car and motorbike	Cuci Mobil Nona Motor	Jl. Babat - Jombang No 78
+-7.11973	112.16509	57	Other places	Podang Indah Free Hotspot	Bojonegoro
+-7.11975	112.16401	6	Restaurant	Muphus Seafood Babat	Podang, Karangkembang, Kec. Babat, Kabupaten Lamongan, Jawa
+-7.11998	112.16690	3	Restaurant	Smart Sambal Podang	Jl. Podang Indah Karangkembang
+-7.12008	112.10567	25	School	SDN Kauman	Bojonegoro
+-7.12023	112.16462	39	Restaurant	Rahayu Bakso	Bayeman - Bojonegoro
+-7.12039	112.16378	1	Cafe	Mahkota Cafe & Resto	Jalan Jombang 88
+-7.12043	112.16396	50	Other places	Mahkota Radio 90,50 Fm	Jalan Raya Jombang
+-7.12081	112.14838	63	Other places	Depo Babat Bojonegoro	Bojonegoro
+-7.12100	112.14819	4	Restaurant	Depot Anugrah Bayeman	Jl. Raya Babat - Bojonegoro No.528
+-7.12106	112.10571	24	School	Pondok Pesantren Ribath Assalam Sukodono	Unnamed Road
+-7.12119	112.16939	66	Other places	Kemitraan Q-Drink	Jalan Kartini 11
+-7.12121	112.14802	40	Restaurant	Warung Makan Barokah	Jl. Babat - Bojonegoro No.529, RW.06
+-7.12130	112.14783	-6	Gas station	Pom bensin Bunder	Bunder
+-7.12136	112.14794	41	Travel	Rumah Makan "barokah Resto" Travel Dan Pariwisata	Bojonegoro
+-7.12137	112.16943	48	Restaurant	Toko sayur khasanah	Jl. Kartini No.02/02
+-7.12158	112.18782	7	Mosque	Masjid Mujahidin	Dusun Gendong Kulon, Gendong Kulon
+-7.12168	112.15022	37	Other places	Ngaji Ati Mayangkawis	Pondok Pesantren al Falah, Jalan Serma Abdullah 130
+-7.12242	112.16379	10	Mosque	Masjid Nurul Muttaqin	Asrama Kompi A Yonzipur 5/ABW, Jl. Raya Babat Jombang Sendan
+-7.12250	112.10538	8	Shop	Magda Cell	Jl. Gajah Bolong, RT.07/RW.03
+-7.12274	112.19065	47	Other places	Perumahan Mutiara Citra Residence	Perumahan Mutiara Citra Residence Blok G No 08
+-7.12278	112.16389	15	Hospital	Karangkembang Hospital Care Unit	Lamongan
+-7.12295	112.16370	8	Restaurant	Bakso Manohara	Jalan Babat Jombang, Ngimbang No.74 Karangasem
+-7.12323	112.17055	18	Hotel	Podang karang kembang RT-01 RW-01	Jl. Kartini No.1
+-7.12327	112.16365	31	Restaurant	Bakso & Mie Ayam Cakep	Jl. Raya Babat Jombang Sendangrejo Ngimbang
+-7.12329	112.16364	7	Cafe	Terminal Coffee Corner	Jl. Raya Babat Jombang Sendangrejo Ngimbang No.454
+-7.12332	112.10446	38	Cafe	Warung kopi KJJ	Dusun Baureno Utara Rt 06 rw 03 Baureni
+-7.12357	112.10506	34	Cafe	De Sayo Cafe	Jl. Gajah Bolong, RT.06/RW.03
+-7.12369	112.14661	44	Other places	Gardu Induk Babat	Jl. Raya Babat - Bojonegoro No.21
+-7.12371	112.16309	57	Other places	Pt.Padma Wisesa Babat	Lamongan
+-7.12379	112.16339	26	Cafe	Omah Kopi Cak Lut	Jl. Raya Babat - Jombang No.23
+-7.12388	112.19488	37	Cafe	Warkop Yuk In	Lamongan
+-7.12390	112.15707	8	Cafe	Coffee Rasta	Unnamed Road
+-7.12392	112.16089	38	Cafe	Kedai Tandon	Bojonegoro
+-7.12393	112.16360	39	Sport	Gudang Bulog Babat Lamongan	Karangkembang Kecamatan Babat
+-7.12397	112.16324	48	Travel	Desa Pucakwangi, Babat	Lamongan
+-7.12399	112.16409	57	Other places	Gudang Bulog Karang Kembang	Jl. Raya Babat Jombang Karang Asem
+-7.12406	112.17394	26	Hospital	Rumah Sehat Alami'Naila'	Ds.pucakwangi kec.babat
+-7.12432	112.15836	9	Shop	Sedjati Flora	desa gajah,Baureno,bojonegoro
+-7.12433	112.14355	28	School	SMK Nasional Baureno	Jalan Bojonegoro 3
+-7.12435	112.17106	23	Hotel	lookman tailor	RW.RT4/2
+-7.12444	112.10172	43	Other places	Graha MWCNU Baureno	Jl. Babat - Bojonegoro No.292
+-7.12445	112.14995	20	Shop	Lisin Cell	Unnamed Road
+-7.12448	112.10169	8	School	Madrasah Aliyah Swasta Tanwirul Qulub	Jl. Babat - Bojonegoro No.305
+-7.12462	112.10149	54	Other places	Tk pertiwi baureno	jl raya baureno\n
+-7.12464	112.10123	25	Mosque	Masjid Besar Baiturrohman	Jalan Raya
+-7.12464	112.17370	31	Other places	Perumahan Bukit Puncak Wangi Islamic Residence	Ds.Pucak wangi Babat-Lamongan
+-7.12465	112.14486	4	School	MI Mansyaul Huda	Jalan Raya Batureno- Gunungsari
+-7.12472	112.17555	38	Travel	Desa Pucakwangi (administrativ by i Indonesien, Jawa Timur)	Lamongan
+-7.12476	112.10162	34	Restaurant	Warung Lesehan Lalapan Khas Lamongan	Bojonegoro
+-7.12481	112.14476	3	Mosque	Masjid Jami' Hidayatullah	Jl. Raya Babat - Bojonegoro No.21
+-7.12482	112.14457	10	Mosque	Masjid Al-Ukhuwah	Desa Gunungsari, Kec. Baureno
+-7.12488	112.10336	27	Shop	Perdana Cell Baureno	depan kantor pos, Jl. Raya Baureno
+-7.12491	112.10133	62	Other places	Pabrik paving PT Inti Karya Sukses	Raya pasinan baureno
+-7.12499	112.10040	32	Other places	Distributor sepeda listrik	Jalan Raya Baureno 317
+-7.12504	112.15908	36	Shop	Gajah Mudha Phone	Bojonegoro
+-7.12505	112.14459	24	Restaurant	Angkringan Ben Lemu	Jl. Raya Babat - Bojonegoro
+-7.12506	112.10363	31	Other places	Kantor Pos Baureno	Jl. Raya Baureno No.240
+-7.12506	112.15179	26	Mosque	Masjid Al Imarotul Islamiyah	Bojonegoro
+-7.12523	112.15885	25	Mosque	Masjid Al-Abror	Bojonegoro
+-7.12526	112.10407	8	Cafe	Warkop Arya	Jl. Raya Baureno No.238
+-7.12531	112.10457	11	Pharmacy	Apotek Sahara	Jl. Raya Baureno No.237
+-7.12534	112.10441	23	Shop	Trubus frozen food	Jl puskesmas desa ngemplak kec baureno
+-7.12537	112.14365	42	Other places	Gunungsari Regency Bojonegoro	Bojonegoro
+-7.12537	112.17059	34	Cafe	Warung kopi lek tajam	Lamongan
+-7.12539	112.10643	50	Other places	Koramil Baureno	Jalan Raya Baureno
+-7.12541	112.10645	6	Restaurant	Cak Irul Flower	jl raya borno,dpn koramil borno
+-7.12551	112.10519	51	Other places	PPKH Kec. Baureno	Jl. Babat - Bojonegoro
+-7.12554	112.10607	14	Restaurant	Gajah Bolong City	Bojonegoro
+-7.12558	112.10519	22	Government office	Kantor Kecamatan Baureno	Jl. Raya Baureno No.152
+-7.12564	112.10667	31	Cafe	Song-Song Coffee	Jl. Babat - Bojonegoro No.239
+-7.12564	112.14297	6	Restaurant	Depot Asih Jaya	Jl. KH. Hasyim Asyari
+-7.12586	112.10048	2	Shop	hokky keramik baureno	Jalan Raya Baureno 16
+-7.12587	112.10783	3	Cafe	Warung Kopi JMP	Jl. Babat - Caruban No.239
+-7.12589	112.14386	8	Shop	Arofah Fotocopy	Jalan Babat - Bojonegoro No. 23 Karan Gunungsari
+-7.12591	112.10036	39	Pharmacy	Apotek boureno group	Jl. Babat - Bojonegoro No.2
+-7.12591	112.10766	45	Shop	Dunia Hijab	Baureno
+-7.12593	112.17223	40	Restaurant	Paytren	Jalan Dr Sutomo 23
+-7.12597	112.17229	8	School	MI Muhammadiyah 03 Pucakwangi Babat	Jl. DR. Sutomo, RT.003/RW.002
+-7.12598	112.10055	48	Hotel	Perumahan DP 0%	bojonegoro,tuban,lamongan,jombang
+-7.12602	112.10044	14	Restaurant	Warung Pak Dul	Jalan Raya Baureno 7
+-7.12602	112.10068	23	Government office	Kadungrejo	Kadungrejo Baureno Bojonegoro
+-7.12602	112.10869	53	Other places	seblak prasmanan bhatari	Jalan Raya Jombang 72A
+-7.12609	112.10080	52	Other places	Lapangan Baureno	Bojonegoro
+-7.12613	112.14343	47	Beauty and barber	Rica Salon and Wedding	Jl. Raya Gunungsari, RT.24/RW.05
+-7.12618	112.14036	38	Cafe	Warkop "Kopi Kita" Free Wifi	Bojonegoro
+-7.12618	112.16273	23	Government office	Makam Karang Asem	Lamongan
+-7.12636	112.10040	28	Other places	Pemerintah Desa Baureno	Jl Raya Baureno No. 316 Desa Baureno Kecamatan Baureno
+-7.12639	112.10135	14	School	MTsS Islamiyah	Jalan Raya Baureno 17
+-7.12648	112.17332	4	Government office	Kantor Desa Pucakwangi	Jl. DR. Sutomo
+-7.12654	112.10046	8	Car and motorbike	Molis Bojonegoro	R32V+8R7, RT.01/RW.01, Sawah, Brangkal, Kec. Kepoh Baru, Kab
+-7.12654	112.10486	11	Cafe	Kopi mewah	Gajah bolong
+-7.12655	112.15822	35	Mosque	Musholla Al - Furqon	Desa Gajah, RT. 03 / 03, Baureno
+-7.12655	112.18788	14	Hotel	Masno Bird Farm 01	RT02/RW06Dusun
+-7.12676	112.16314	1	School	SDN Nguwok	Jalan Raya Babat 7
+-7.12678	112.10600	53	Other places	Toko Reklame Indonesia	Ngrandu, Baureno, Kec. Baureno
+-7.12691	112.13927	39	Other places	BRI Unit Bojonegoro - 0811-34-2428	Jl. Di.Panjaitan No.6, Bojonegoro
+-7.12691	112.14018	5	Mosque	Masjid Al-Mu' Aawanah	Jalan Raya
+-7.12691	112.17478	13	Hotel	Hotel Niagara Lawang	Lamongan
+-7.12704	112.17355	28	Mosque	Masjid At-Taqwa	Pucak wangi, RT.04/RW.01
+-7.12707	112.10140	8	Cafe	Warung kopi giras tumbu	Jl. Ahmad Yani
+-7.12710	112.11279	4	Restaurant	Rm Utama 2 Baureno	Jalan Raya Baureno
+-7.12711	112.11274	14	Restaurant	Rumah Makan Utama 2	Jalan Babat - Bojonegoro No.KM 07
+-7.12712	112.16314	14	School	Ponpes al-Maruf	Jalan Raya Jombang
+-7.12724	112.13766	45	Other places	MI Mansyaul Huda Gunungsari, Baureno	Komplek Masjid Hidayatullah Gunungsari - Baureno - Bojonegor
+-7.12728	112.13709	2	Shop	PAGIcell Gunungsari	Jl. Raya Gunungsari
+-7.12735	112.10194	6	Sport	Pandawa Gym	Jl. Ahmad Yani No.388
+-7.12742	112.16322	11	School	MI Mathlabul Huda	Jl. Raya Babat Jombang Sendangrejo Ngimbang No.224
+-7.12744	112.10214	34	Other places	Madu Indonesiaku	Jl. Ahmad Yani No.398
+-7.12748	112.10201	72	Other places	Ecotara Indonesia	Jl. Ahmad Yani No.398B
+-7.12752	112.11481	31	Other places	Kantor Pos Baureno	Jln.Raya babat
+-7.12767	112.11485	34	Other places	Western Union	Jl Raya Baureno No 240, Kec Baureno
+-7.12768	112.11520	6	Shop	Aisha Store	Jl, RT.03/RW.02
+-7.12780	112.13955	39	Car and motorbike	Gasrong Variasi	Toko variasi, Jl. Babat - Bojonegoro, RT.14/RW.04, Kemiri, G
+-7.12781	112.11592	26	Government office	Kantor DESA TROJALU	Jl. Raya No.92
+-7.12793	112.12180	34	Other places	Koperasi Simpan Pinjam Karya Agung	Jalan Raya Baureno
+-7.12814	112.12897	60	Other places	MTSS Islamiyah	Yaspira
+-7.12815	112.12488	72	Other places	Omy apparel	Jalan Bojonegoro 3
+-7.12815	112.12923	41	Other places	Madrasah Aliyah Rahmatullah	Jalan PGA No.17 A
+-7.12817	112.13285	3	Shop	Aneka Elektronik Baureno	Jl. Bojonegoro
+-7.12824	112.10355	26	Cafe	Pados Kopi	Jl. Ahmad Yani No.417
+-7.12832	112.12923	45	Other places	MI Mansyaul Huda Gunungsari, Baureno	Komplek Masjid Hidayatullah Gunungsari - Baureno - Bojonegor
+-7.12836	112.10393	32	Cafe	Coffee JPL	Bojonegoro
+-7.12841	112.12910	42	Other places	Yaspira	Bojonegoro
+-7.12846	112.14030	40	Cafe	Wr.sendang	jalan sendang
+-7.12861	112.11919	5	Restaurant	Warung Sate Gule Semar Mendem Pak Lan	Jl. Babat - Bojonegoro, RT.RW.08/RW.04
+-7.12863	112.11993	59	Other places	Jembatan Semar Mendem	Jl. Babat - Bojonegoro
+-7.12868	112.10426	38	Church	GPDi Mahanaim Boureno	Jl. Ahmad Yani No.489
+-7.12874	112.12946	28	Shop	Arofah	Jl. Raya Gunungsari Baureno (Sebelah SDN Gunungsari 1)
+-7.12886	112.12404	47	Shop	Sumber Rejeki PS	Jl. Babat - Bojonegoro, RT.04/RW.01
+-7.12894	112.12127	-14	Gas station	SPBU Pertamina Trojalu	Ds. Trojalu, Kec. Baureno
+-7.12894	112.17583	18	School	SMPN 4 Babat	Jalan Dr. Sutomo Desa Pucakwangi
+-7.12895	112.16308	43	Other places	Sumber.jaya.trans	Jalan Raya Jombang 305
+-7.12896	112.12688	62	Other places	Art Print	Ds
+-7.12898	112.12506	9	Shop	Kencana Phone	Jl. Babat - Bojonegoro No.KM 05
+-7.12899	112.12687	54	Other places	Gallery Design BJN	Dsn. Mbutoh, RT.03/RW.01
+-7.12903	112.12811	5	Government office	Kantor Kepala Desa Tulungagung	Jalan Raya Baureno 54
+-7.12907	112.12556	24	School	Sekolah Robot Smansaba	Jl. A.yani no 554B Baureno, Bojonegoro, 62192
+-7.12907	112.12556	44	Shop	meilia_hijab	Bojonegoro
+-7.12952	112.12453	57	Travel	Kantor ALFIS Tour & Travel	Bojonegoro
+-7.12965	112.18142	27	Cafe	Muhlibat Coffee	Jalan DR. Sutomo, Dusun Pereng, Kampung Muhammadiyah
+-7.12974	112.17131	23	Sport	Bukit Puncak Wangi	Jl. Raya Babat No. 209, Babat
+-7.12979	112.10623	30	Cafe	warkop rolas	Jl. Ahmad Yani
+-7.12982	112.12412	22	Government office	Sppg Tulungagung Baureno	RT.09/RW.02
+-7.13012	112.13063	46	Shop	Industri Kasur Lantai Purnaji	Jl. Raya Baureno
+-7.13045	112.16259	38	Other places	Gunung Pegat Babat	Lamongan
+-7.13047	112.12521	26	Mosque	Masjid Baiturrohman	Baureno
+-7.13052	112.10242	52	Other places	Lapangan Baureno	Bojonegoro
+-7.13053	112.10246	1	School	State Senior High School 1 Baureno	Jl. Ahmad Yani No.554B
+-7.13085	112.16178	23	Restaurant	Warung sego gunung	Karang kembang
+-7.13090	112.10569	27	School	Desain Permodelan dan Informasi Bangunan-DPIB Smk Negeri 1 Baureno	Jalan Raya Jurusan Kepohbaru 258
+-7.13093	112.16180	12	Cafe	Kedai Kopi Lembah Cinta	Gunung pegat, Jl. Raya Babat Jombang Sendangrejo Ngimbang
+-7.13109	112.13795	69	Other places	SMPN 3 Baureno	Bojonegoro
+-7.13130	112.10529	39	Other places	Lsp P1 SMKN 1 Baureno	Jalan Raya Jurusan Kepohbaru 258
+-7.13136	112.10523	26	School	SMP Darussalam Baureno	Baureno
+-7.13189	112.12621	33	Other places	MASSEL Mobil	Jl. Masjid No.15/04
+-7.13207	112.16112	12	Cafe	Kopi Tebing	Sumuragung Baureno Bojonegoro
+-7.13212	112.16105	38	Other places	Tebing Nguwok	Nguwok, Modo, Lamongan
+-7.13265	112.14378	46	Other places	Mandiri Jaya Trans	Bojonegoro
+-7.13406	112.16254	-12	Indomaret	Indomaret Babat Jombang	Jalan Raya Jombang 16
+-7.13465	112.16291	43	Other places	MI ITN	JL.Moroseneng No.25 Desa. Nguwok Kec. Modo
+-7.13505	112.19501	29	Church	Hadrah Kebondalem	Kebondalem Sumengko
+-7.13517	112.13877	7	Cafe	Satu hati group	Satu Hati Group
+-7.13518	112.13877	27	Restaurant	Dobu Cafe	SERNING, Rt. 16
+-7.13563	112.10376	-6	Gas station	SPBU Pertamina	Bojonegoro
+-7.13628	112.11294	36	Hotel	Panca Ramadhan House	Jl. Brawijaya Gg. Kenanga No.04, RT.032/RW.005
+-7.13665	112.16382	15	Restaurant	Pasar Sapi	Jalan Raya Jombang
+-7.13692	112.16359	30	Other places	Yayasan PRING Hawais At-Taubah	Desa yungyang kec.Modo kab.Lamongan
+-7.13740	112.11590	24	Government office	Balai Desa Sugihwaras	Jl. Brawijaya No.143
+-7.13773	112.11327	12	Restaurant	Pentol Ling Ling	Gg. Cemp. No.37
+-7.13837	112.17925	24	Shop	Aqeyla Shop	Gunungrejo, Kedungpring
+-7.13859	112.16366	21	Cafe	Nauna Coffee	Jubak Nguwok
+-7.13869	112.17513	32	Mosque	Masjid Muhammadiyah Baiturrohman	Lamongan
+-7.13870	112.18559	25	Mosque	Masjid Sabililah	Lamongan
+-7.13876	112.16366	1	Shop	Elite Keramik	Jl. Raya Babat - Jombang Jubak No.88
+-7.13876	112.16366	4	Shop	Hokpankeramikbabat1	jl raya babat- jombang , desa nguwok babat (depan indomaret
+-7.13918	112.10331	12	Car and motorbike	Na2nk Motor 2	Jl. Raya Baureno - Kepoh Baru, RT.16/RW.07
+-7.13918	112.10331	14	Shop	Nanak Motor	Jalan Raya Baureno - Kepoh Baru, RT.16/RW.07
+-7.13921	112.16313	4	School	MTs Ma'arif NU Nguwok	Jalan Raya Jombang 99
+-7.13928	112.10311	27	Shop	Talun Jaya	Bojonegoro
+-7.13928	112.16364	6	School	Pondok Pesantren Bustanul Muta'allimin	Dsn. Jubak No.015/006
+-7.13932	112.16119	43	Other places	Krupuk Rambak Sapi Mantap	Jln kh abdurrosyid, RT.13/RW.06
+-7.13933	112.11329	61	Beauty and barber	Wijaya Salon	Bojonegoro
+-7.14071	112.16372	25	School	Kursus Bahasa Korea Babat Lamongan	Jalan Raya Jombang 2
+-7.14075	112.11770	30	Other places	Bunda Cell & Percetakan	JLN.AIRLANGGA GG.BONAWATI NO.07 A, RT.08/RW.01
+-7.14095	112.16328	32	Other places	MTs Islamiyah Nguwok	Jl. Raya Babat - Jombang No.02
+-7.14095	112.16409	26	Cafe	Dampo awang coffe	Jl. Raya Babat - Jombang
+-7.14104	112.16329	8	School	SMA Islam Modo	JL.RAYA BABAT JOMBANG NGUWOK MODO
+-7.14117	112.16332	36	School	Yayasan Islamiyah Nguwok	Jalan Raya Jombang
+-7.14182	112.10637	27	Other places	Kartika Laundry	Bojonegoro
+-7.14196	112.16383	-13	Gas station	SPBU Pertamina Nguwok	Jl. Raya Babat - Sukorame
+-7.14217	112.16428	-16	Gas station	Pom Nguwok	Lamongan
+-7.14363	112.16262	35	School	MI Islamiyah Nguwok	Jl. Moroseneng
+-7.14366	112.16427	43	Shop	AyanaKids BabyShop	Lamongan
+-7.14369	112.15196	34	Government office	Taman Pendidikan Al Quran	Dukoh Sumuragung
+-7.14423	112.15179	21	Shop	NUsantara Mart Sumberrejo	Jl. PUK komplek wali songo sumur agung sumberrejo Bojonegoro
+-7.14429	112.17881	63	Other places	Bumi property	RT.1 rw3/RW.Dupiro
+-7.14444	112.14361	41	Other places	Kali Cawak	Bojonegoro
+-7.14459	112.17997	30	School	SD Negeri Gunungrejo 1	Kedungpring
+-7.14462	112.16513	4	Cafe	Sablah Coffee	Jl. Babat-Kedungpring, RT.02/RW.01
+-7.14471	112.16436	16	Cafe	Kopi Telon Wifi	Jl. Raya Babat - Jombang No.19
+-7.14474	112.18150	24	Shop	Aqeyla Shop	Gunungrejo, Kedungpring
+-7.14525	112.19196	73	Beauty and barber	Thomas's Barbershop	Jl. Banjar
+-7.14549	112.16706	33	Other places	Yayasan Berkas Bersinar Abadi	desa nguwok kecamatan modo lamongan jawa timur
+-7.14677	112.19907	50	Other places	SMA Nahdlatul Ulama Kedungpring	Jln. Brawijaya No.27
+-7.14711	112.19893	3	School	SMP Terpadu Nurul Ummah	Jalan Brawijaya Normor 27
+-7.14761	112.13560	14	Cafe	Kedai Naila Ice Tea & Warung Nasi Pecel	rt21 RW05 Dsn Tulung DS karangan Kec Kepohbaru
+-7.14916	112.15248	44	Other places	Kali Besur	Lamongan
+-7.15250	112.15749	41	Other places	Kali Tlebung	
+-7.15376	112.13206	16	Mosque	Masjid Baiturrohim	Jalan Pendidikan
+-7.15671	112.12067	24	Mosque	Masjid Al-Falah	Bojonegoro
+-7.15835	112.16649	28	Restaurant	Agen susu kambing etawa	desa mojorejo, kecamatan modo
+-7.15858	112.13865	39	Mosque	Masjid Al-Huda	Bojonegoro
+-7.15911	112.16646	4	Mosque	Masjid Darul Falah	Jl. Jombang
+-7.15938	112.16664	16	Mosque	Masjid At-taqwa Desa Nguwok Kec Modo	Lamongan
+-7.15955	112.12122	41	Other places	Sembung Desa Betet	Sembung,Desa Betet
+-7.16004	112.16682	68	Other places	Mulya Estu	JL Jombang, No. 67, Babat
+-7.16080	112.16477	29	School	Tpq Tarbiyatul Athfal	Lamongan
+-7.16109	112.10100	22	Government office	Kantor Desa Bumirejo	Desa Bumirejo Bumirejo Kec. Kepohbaru
+-7.16166	112.18071	30	Cafe	Warkop Ludin	Lamongan
+-7.16175	112.16692	36	Other places	Puskesmas Karangpilang	Jl. Raya Babat - Jombang No.122
+-7.16344	112.15008	41	Other places	SDN Sambungrejo	Dsn. Mambung Ds. Sambungrejo Kec. Modo Kab. Lamongan
+-7.16392	112.17138	37	Mosque	Masjid Al Mustaqim	Karangtengah, Mojodadi
+-7.16400	112.17175	32	Mosque	Masjid Miftahul Huda	Karangtengah, Mojodadi
+-7.16619	112.10948	46	School	Madrasah Ibtidaiyah Islamiyah	JL. Rajekwesi, RT. 012/RW. 002, Bumirejo, Kepoh Baru, Jl. Du
+-7.16650	112.10818	29	Hotel	Kasun jombang	Bojonegoro
+-7.16690	112.10688	2	School	SDN Bumirejo	Dusun Jombang Desa Bumirejo Kecamatan Kepohbaru
+-7.16713	112.19843	13	Hotel	Tlanak City	Lamongan
+-7.16723	112.19736	9	Cafe	Joker Coffee	Jl. Ahmad Yani Tlanak timur Kel
+-7.16729	112.13113	20	Cafe	Warkop Bu Yoyok	RT.10/RW.03
+-7.16751	112.13169	70	Other places	Terapi berlian kalimantan	Unnamed Road
+-7.16780	112.19771	53	Other places	POC NASA - pupuk organik cair	agronasa
+-7.16792	112.19864	47	Shop	ASHA MUSIC	Lamongan
+-7.16794	112.18513	36	Cafe	Warkop pendi	Jalan Untung Suropati 86
+-7.16803	112.19770	6	Pharmacy	Apotek Tlanak	Jl. Ahmad Yani No.6
+-7.16837	112.19799	36	Cafe	SINGO Coffee	Jl. Ahmad Yani No.33
+-7.16845	112.16814	39	Other places	ACUM BABAD	R5J9+J7C, Jl. Raya Babat, Karangtengah, Mojodadi, Kec. Kedun
+-7.16854	112.13071	33	Cafe	Warkop Pakan Burung Keke	desa mudung Rt 10/Rw 03 mudung jipo kepohbaru
+-7.16908	112.19820	21	Gas station	Pom Bensin Mini	Lamongan
+-7.16930	112.19729	13	Hotel	Tlanak City	Lamongan
+-7.16948	112.19825	34	Other places	PT Juragan Kreatif Nusantara - Jasa Digital Marketing & Branding	Rumah Depan Balai, RT.:03 RW:/RW.03, Tlanak Timur, Tlanak, K
+-7.16982	112.19839	29	Shop	Nibras House Kedungpring	Jl. Ahmad Yani No.01, RT.02/RW.03
+-7.17013	112.19849	13	Hospital	Puskesmas Kedungpring	Jl. Ahmad Yani No.02
+-7.17029	112.17081	39	Other places	Zamzam Rent Decoration +5758	TAKERAN RT :003/ RW:003 Desa MOJODADI KEC.KEDUNGPRING LAMONG
+-7.17111	112.19846	28	Government office	Kantor Desa Tlanak	Lamongan
+-7.17113	112.15117	6	School	SD Negeri Sidomulyo 1	Jalan Pendidikan
+-7.17130	112.19827	57	Other places	Prapatan tlanak	indonesia
+-7.17151	112.16857	35	Shop	Ahad Elektro	JL. Raya, RT. 01 RW. 02, Bandung Diwek
+-7.17156	112.12596	13	Mosque	Masjid Istiqomatul Kubro Desa Tlanak	Desa Tlanak, Mudung, Kepohbaru
+-7.17220	112.10624	22	Shop	Syifa Karpet	nglumber
+-7.17308	112.10170	1	School	Pondok Pesantren Darul Istiqomah	Woro
+-7.17315	112.10165	39	Other places	Ponpes Darul Istiqomah Woro Bojonegoro	Woro Kepohbaru
+-7.17386	112.10220	14	School	Padepokan Pkba (Pendidikan Khusus Bahasa Al-Quran)	Diponegoro
+-7.17412	112.19141	64	Other places	Dhavidlee Production	kandangan
+-7.17453	112.19285	29	Mosque	Masjid Al Abror	Lamongan
+-7.17472	112.19282	1	School	SMK Muhammadiyah 7 Kedungpring	Jalan KH Rowi 5
+-7.17548	112.12691	20	Restaurant	Pasar Jipo	Bojonegoro
+-7.17548	112.12691	45	Other places	Pasar Jipo	Bojonegoro
+-7.17550	112.14693	54	Other places	Mutiara emas	Modo
+-7.17559	112.12726	43	Shop	Sahabat Pelajar Fida Toko	Desa Jipo
+-7.17589	112.12751	30	Other places	SMP Wahid Hasyim Kepohbaru	Jl. TPI Wahid Hasyim No.210
+-7.17590	112.12747	41	Other places	Kb/Ra NURUL UMMAH 16 JIPO	Jalan Tpi Wahid Hasyim 210
+-7.17607	112.12711	13	Mosque	Masjid Istiqomatul Kubro Desa Tlanak	Desa Tlanak, Mudung, Kepohbaru
+-7.17617	112.12935	18	School	KB Harapan Bunda Prayungan	KH. Wakhid Hasyim
+-7.17630	112.12931	48	Cafe	Warkop Mak Seh	RT.07/RW.02
+-7.17679	112.13190	32	Shop	Adira Grafika and Cell	Jl. TPI Wahid Hasyim No. 301, Desa Jipo RT 08 RW 02, Kepoh B
+-7.17854	112.12529	11	Shop	Toko kang santri jipo	pesantren al mahrusiyah desa jipo kec kepohbaru lab bojonego
+-7.17873	112.12509	37	School	Pon Pes Al-Mahrusiyah Jipo	Jl. Poros
+-7.17944	112.14016	20	School	MIM Kedungwaras	Desa Kedungwaras
+-7.18041	112.16725	64	Other places	Ruang Bunda Lifa	Jalan Pendidikan 2
+-7.18063	112.19790	29	Cafe	Laristo Kopi	Jl. Basuki Rahmat Jl. Nasional 1 No.RT.01, RT.01/RW.01
+-7.18088	112.15135	34	Shop	Toko Pertanian Mulyo Tani	RT.05/RW.01
+-7.18221	112.19723	28	Restaurant	Depot Rizqi Kedungpring	Jalan Basuki Rahmad 19
+-7.18254	112.19729	24	Government office	Kua Kecamatan Kedungpring	Jl. Basuki Rahmat No.5
+-7.18277	112.19693	3	Restaurant	Toko Axsa	Jl. Basuki Rahmat
+-7.18278	112.19728	32	Other places	SMA Persatuan Kedungpring	Kandangrejo, Kedungpring
+-7.18333	112.18300	42	Other places	Perguruan Muhammadiyah Kedungpring	Lamongan
+-7.18353	112.19701	15	Cafe	Kedai Nayda	Jl. Basuki Rahmat No.4
+-7.18373	112.19707	42	Other places	Koramil Kedungpring	Lamongan
+-7.18377	112.19679	4	School	SMP Empat Lima 1 Kedungpring	Jl. Basuki Rahmat No.14
+-7.18379	112.19678	27	Other places	Islam School Kedungpring	Jl. Basuki Rahmat No.14
+-7.18411	112.19698	43	Other places	Polsek Kedung Pring	Jalan Raya Kedungpring
+-7.18469	112.19685	-2	Alfamart	ALFAMART	Jalan Basuki Rahmad
+-7.18486	112.19688	7	Government office	Kantor Camat Kedungpring	Kedungpring
+-7.18498	112.14780	33	Other places	Kedungwaras Modo	Lamongan
+-7.18523	112.12598	70	Car and motorbike	YBC poject, Bengkel Modifikasi mobil	Unnamed Road
+-7.18587	112.19944	2	Restaurant	Bakso Inggil	Jalan Kedungpring 14
+-7.18595	112.19667	49	Other places	Pondok Pesantren Hidayatul Akbar	Lamongan
+-7.18627	112.14799	40	School	Madin Tarbiyatul Athfal Gowah	Jln Masjid Jami'Gowah Sidodowo Modo
+-7.18635	112.14795	28	Other places	Tsanawiyah Asrorus Syifa'	Kedungwaras Modo
+-7.18644	112.14796	31	Hotel	Rumah Kepala Desa Kedungwaras	Landeyan
+-7.18652	112.19681	30	Restaurant	Bakso Bintang	Jl. Basuki Rahmat, RT.1/RW.2
+-7.18673	112.17074	22	Cafe	Warkop Kenzo	Jl. Babat - Jombang RT.01 RW.02 Babat
+-7.18690	112.19516	28	Other places	BP Muhammadiyah Kedungpring	Jl. Masjid No.6, RW.7
+-7.18694	112.19638	6	Clinic	Pring Dental Care	Ruko barat pasar kedungpring
+-7.18695	112.19572	31	Restaurant	Warung Barokah	Jl. Kedungpring - Sugio No.11
+-7.18696	112.19333	53	Other places	Azkiyah	Jalan Masjid 19
+-7.18696	112.19980	41	Other places	TUGU BRIMOB kedungpring monumen sejarah	Lamongan
+-7.18698	112.19624	27	Clinic	Drg. Rio Jeffri Sudarko	Jl. Kalen - Kedungpring No.15
+-7.18699	112.19500	55	Other places	Warkojus	Jl. Kalen - Kedungpring
+-7.18702	112.19666	11	Sport	Apolo Pasar Kedungpring	Lamongan
+-7.18704	112.19375	51	Mosque	Masjid Nurul Hidayah Desa Kandangrejo Kecamatan Kedungpring	Jalan Pembangunan
+-7.18707	112.19607	47	Restaurant	Kana Bakery Kedungpring	Jl. Pasar Kedungpring No.27
+-7.18708	112.19540	27	Bank	Bank BRI Kedungpting	Lamongan
+-7.18710	112.19548	12	Cafe	Mojopahit Coffee	Jl. Basuki Rahmat, RT.04/RW.01
+-7.18716	112.14673	27	Mosque	Masjid Baiturrohim	Landeyan No.62275
+-7.18717	112.19685	22	Shop	Pasar Kedungpring	Lamongan
+-7.18739	112.19812	41	Shop	nis mystore	Jl. Pemuda No.436 (Pos Tingkat, RT.1/RW.2
+-7.18742	112.17058	6	Restaurant	Toko Ajik Agen Es Wawan Dan Aneka Sosis	Jl. Raya Babat No.14A
+-7.18772	112.19620	14	Cafe	Justice Coffe	Jl.Ki Among Sugondo
+-7.18788	112.17136	33	Other places	Nisa Terminal Cell	Belakang SD Negeri 1, Ds. Kalen Rt.05 Rw.02 Kalen Kedungprin
+-7.18788	112.18526	42	Cafe	MJ Coffee	Lamongan
+-7.18798	112.18504	7	School	SD Negeri Warungering	Jalan Pembangunan
+-7.18815	112.18334	21	Mosque	Masjid Al Wahab	Jalan Pembangunan
+-7.18817	112.18156	35	Other places	DESA Warungering	Balai Desa Warungering Warungering, Kedungpring, Warungering
+-7.18863	112.16990	61	Other places	Ziffa Wedding MUA Lamongan	Kalen belakang GOR, RT./Rw/RW.05/01
+-7.18891	112.17096	24	Mosque	Masjid Miftahul Huda	Jl. Raya Babat No.16
+-7.18892	112.14709	13	Shop	ShollaCell Grafika Agen Brilink	Lamongan
+-7.18929	112.14831	17	Government office	Kantor Desa Kedungwaras	Lamongan
+-7.18934	112.14599	61	Other places	Ranjung	Lamongan
+-7.18943	112.17084	8	Government office	DESA KALEN, Kec. Kedungpring, Kab. Lamongan	Jalan Raya Jombang 13
+-7.18946	112.17413	52	Other places	SMK NU 1 Kedungpring	Jl. Kalen - Kedungpring No.15
+-7.18946	112.17465	61	Beauty and barber	N-Star Salon	Jalan
+-7.18946	112.17470	7	Restaurant	Warung Nasi Jagung Saudara	Depan tower indosat, Jl. Kalen - Kedungpring
+-7.18956	112.19881	30	Other places	Dany Laundry	Unnamed Road
+-7.18963	112.17284	8	School	SMP Empat Lima 2	Jalan Pembangunan
+-7.18972	112.17306	52	Other places	Ltp garage	Jl raya kalen-kedungpring
+-7.18981	112.17136	30	Restaurant	Pasar Kalen	Jl. Kacangan - Balongwangi
+-7.19006	112.17112	7	Mosque	Masjid Baitul Muttaqin	Jl. Bojonegoro - Jombang No.108
+-7.19046	112.19936	7	School	SD Negeri Kedungpring 2	Jl. Waduk Prijetan
+-7.19074	112.19950	29	Cafe	Yopy Motor	Jl. Waduk Prijetan, RT.RW.RT2/RW.RT2 RW2
+-7.19184	112.16754	33	Health	Rumah Sehat Sumber Waras	Lengkir. RT/RW: 01/05, Desa
+-7.19238	112.10120	47	Other places	Assalam Aqiqah Bojonegoro	
+-7.19251	112.17333	39	Other places	Waduk Kalen	Lamongan
+-7.19408	112.17168	34	Other places	Lion Parcel Kedungpring	Jl. Raya Babat No.110
+-7.19471	112.19056	47	Other places	DANY Laundry	Kedungpring Kel., Kedungpring, Lamongan, Indonesia
+-7.19474	112.19057	10	Hospital	Klinik rawat inap az-zahra	Jl. Ahmad Yani. Desa Sidomlangean Kec.Kedungpring
+-7.19474	112.19057	37	Shop	Mbuh	Kalangan, Kedungpring
+-7.19474	112.19057	43	Other places	FITRA AUDIO system	Dsn. Sempu Ds. Dradahblumbang Kec. Kedungpring
+-7.19474	112.19057	46	Other places	Sma 45 Kedungpring	utara lapangan kedungpring
+-7.19498	112.17062	22	Shop	New PT Intekraft Furniture Industry	Jalan Raya Babat
+-7.19562	112.17188	57	Other places	Bahagia Bright Laundry	Jl. Raya Babat
+-7.19648	112.17184	5	School	SMP Muhammadiyah 13	Jl. Raya Babat No.108
+-7.19742	112.18262	19	School	Ujian Kemampuan Bahasa Jepang Praktis JTEST	Jalan Gunung Sahari 2
+-7.19790	112.17223	28	Other places	Dewata Industrindo Forestry	Jl. Bojonegoro - Jombang No.12
+-7.19857	112.11853	44	School	MI Islamiyah Simorejo	Bojonegoro
+-7.19937	112.17257	33	Other places	PT. Tanahmas Kencana Abadi	Jl. Raya Babat- Sukorame Jombang KM 11
+-7.19966	112.12328	24	School	SDN 1 Jatipayak	Lamongan

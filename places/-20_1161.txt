@@ -1,0 +1,529 @@
+-1.90001	116.18580	9	Hospital	Instalasi Gizi RSUD Panglima Sebaya	Jalan Dr Cipto Mangunkusumo
+-1.90002	116.18584	8	Hospital	Rumah Sakit Muhammadiyah Tana Paser	Tanah Grogot
+-1.90005	116.19178	35	Restaurant	Bakso Obat Lapar	Jl. Pangeran Mentri
+-1.90008	116.19163	17	Mosque	Masjid Ldii Tanah Grogot	Paser
+-1.90008	116.19224	9	Mosque	Masjid Agung	Jalan Kyai Haji Akhmad Dahlan
+-1.90011	116.18652	34	Cafe	Kopi Sedekah	Paser
+-1.90018	116.19161	0	Shop	Toko Buku Ikhlas	Paser
+-1.90033	116.19186	17	Mosque	Masjid Miftahul Huda	Jalan Pangeran Menteri
+-1.90042	116.19306	8	Shop	Toko AbA	rumah pojok pertigaan ketiga, Jl. Pangeran Menteri Gang Sera
+-1.90058	116.18696	62	Other places	Sekretariat PMII Paser	Jl. DR. Cipto Mangunkusumo
+-1.90069	116.18695	47	Other places	NU Center Kabupaten Paser	Jl. DR. Cipto Mangunkusumo
+-1.90081	116.18696	40	Other places	Gedung NU	Jl. DR. Cipto Mangunkusumo
+-1.90087	116.19490	2	Restaurant	Kedai Sampan Tradisional	Paser
+-1.90109	116.19082	24	Restaurant	Rm. Wong Nyong	Paser
+-1.90110	116.19074	35	Beauty and barber	Eyelash ternyaman	Jl. Pangeran Mentri
+-1.90113	116.19065	7	Cafe	Sailor Coffee Food and Dessert	Jl. Pangeran Mentri
+-1.90121	116.18781	3	Health	Hj. Fatmah Eva Medical Clinic	Paser
+-1.90126	116.19472	29	Other places	Mojitos Mocktail Grogot	Jl. Kapten Piere Tendean No.85
+-1.90142	116.18786	62	Car and motorbike	Pencucian Motor dan Mobil	Jl. DR. Cipto Mangunkusumo
+-1.90149	116.19063	38	Restaurant	Rm. Kharisma	Tanah Grogot
+-1.90150	116.19052	22	Restaurant	RM Royan	Jl. Pangeran Mentri
+-1.90151	116.19231	56	Other places	Perkebunan Nusantara XIII	Ds Bekoso Long Pinang
+-1.90154	116.18449	22	Shop	Toko Nirmala	Jalan H Odang 72A
+-1.90161	116.19133	70	Other places	KUD Rukun Karya	Ds Suliliran Baru
+-1.90165	116.19237	38	Shop	Tanah grogot	Paser
+-1.90166	116.19236	35	School	Bekoso	Jl. Tanah Grogot
+-1.90174	116.19185	20	Shop	Me.Fone	Jalan Untung Suropati 72
+-1.90176	116.18859	42	Other places	Dpc Pdi Perjuangan Kab Paser	Jl Cipto Mangunkusumo
+-1.90185	116.19524	17	Cafe	BlackWhite Coffee	Jalan Kapten Piere Tendean 137
+-1.90189	116.19244	69	Other places	Marketing Graha Nuna Grogot	Untung Suropati
+-1.90199	116.19928	29	Other places	Majelis Ta'lim Dzikir Hadhratil Karimah Tana Paser	Jalan KH Ahmad Dahlan 2
+-1.90203	116.18909	58	Other places	UPC Pangeran Menteri	Jl. DR. Cipto Mangunkusumo
+-1.90218	116.18896	28	Other places	BPJS Kesehatan Kabupaten Paser	Jl. DR. Cipto Mangunkusumo No.22, RT.03/RW.04
+-1.90219	116.18977	4	Hospital	Klinik Permata Bunda	Jl.Pangeran Mentri
+-1.90233	116.19688	27	Car and motorbike	Bengkel Vespa DC2 Vespart	76211 Jl. Kapten Piere Tendean, Gg. Qadar No.123
+-1.90242	116.18609	38	Other places	Labkesda Tana Paser	Paser
+-1.90246	116.18974	58	Other places	Dani Ardianto	Jl. Sultan Ibrahim Chaliluddin No.72
+-1.90253	116.19902	6	Mosque	Musholla Miftahul Jannah	Paser
+-1.90280	116.18922	10	Government office	Kec.Tanah Grogot	Jl. Pangeran Mentri
+-1.90287	116.19044	8	Restaurant	Bubur Ayam Mama Rama	Jl. Sultan Ibrahim Chaliluddin
+-1.90292	116.18609	30	Shop	Prolink Variasi Grogot	Jl. Kusuma Bangsa
+-1.90292	116.19102	39	Other places	Samsat Tana Paser	JL. S. I. Khaliluddin Kabupaten Paser
+-1.90300	116.19096	3	Government office	Kantor Samsat	l Jl. Sultan Ibrahim Chaliluddin
+-1.90305	116.19546	38	Shop	Rigby Gallery	Paser
+-1.90306	116.18925	31	Restaurant	Bubur Ayam Barokah	Jl. Pangeran Mentri
+-1.90307	116.18960	38	School	SDN 014 Tanah Grogot	Jl. Pangeran Mentri
+-1.90308	116.19082	14	Government office	Pendopo Bupati Paser	Paser
+-1.90311	116.18693	29	Car and motorbike	Rini Mitsubishi	Jalan Kusuma Bangsa km.3
+-1.90313	116.19076	26	Restaurant	Restaurant Gema Sari	No.92 (Depan Kantor Samsat, Jl. Sultan Ibrahim Chaliluddin
+-1.90314	116.19102	85	ATM	ATM BPD Kaltim	Jl. Sultan Ibrahim Chaliluddin
+-1.90315	116.18644	12	Shop	JMSteel Tanah Grogot	jl notosunardi
+-1.90315	116.18644	18	Restaurant	Depot Musafir Kilo 7	Paser
+-1.90315	116.18644	18	Shop	Me.Fone	Jl. Untung Suropati No. 074
+-1.90315	116.18644	2	School	Sempoa SIP Paser Pratama	Tanah Grogot Kel., Tanah Grogot, Paser, Indonesia
+-1.90315	116.18644	21	Restaurant	Geprek Musashi Chicken	Paser
+-1.90315	116.18644	21	Restaurant	Roti Bakar Khas Bandung Tanah Periuk	Paser
+-1.90315	116.18644	23	Sport	Raka Gorden & Wallpaper	Jln.Negara Kam 142 Tanjung - Kuaro
+-1.90315	116.18644	28	Cafe	Erempe Coffee	Paser
+-1.90315	116.18644	28	Car and motorbike	Sakka Astra Honda Grogot	Tanah Grogot Kel., Tanah Grogot, Paser, Indonesia
+-1.90315	116.18644	32	Restaurant	Mawka Bakery	Paser
+-1.90315	116.18644	49	Other places	Borneo Jaya Interior	Tanah Grogot Tanah Grogot, Tana Paser, Indonesia
+-1.90315	116.18644	52	Other places	Dealer Resmi Suzuki Samekarindo Indah Seluruh kalimantan Timur	tanah grogot\n
+-1.90315	116.18644	57	Other places	Pondong baru	Paser
+-1.90316	116.18930	8	Government office	Kantor Capil Tanah Grogot	Paser
+-1.90321	116.19125	45	Government office	Baznas Kabupaten Paser	Jalan Sultan Ibrahim Khaliluddin No 101
+-1.90322	116.19052	26	Government office	Gudang Arsip dan Mess Pengadilan Agama Tanah Grogot	Jl. Sultan Ibrahim Chaliluddin
+-1.90324	116.19154	13	Government office	Kantor Kementrian Agama	Jl. Sultan Ibrahim Chaliluddin No.29
+-1.90344	116.19604	42	Shop	Carisa Baby Shop	Paser
+-1.90352	116.18884	47	Restaurant	Barokah foods Telur gulung	Jl. Pangeran Mentri
+-1.90356	116.19984	28	Shop	Bojengsport N Rm Humairah	Jln Ahmad Yani No 120
+-1.90359	116.19948	8	Hotel	Tiara Hotel	Jl. Jend. Ahmad Yani
+-1.90361	116.19175	51	Other places	Pt. Pucuk Jaya	Paser
+-1.90365	116.19592	31	Beauty and barber	Salon Pitri	Tanah Grogot
+-1.90368	116.18726	58	Other places	Foto Copy	Paser
+-1.90369	116.19217	21	Government office	UPT Metrologi Legal Kabupaten Paser	Jl. Sultan Ibrahim Chaliluddin No.21
+-1.90373	116.18725	61	Other places	Callofduty mobile	Jalan Kusuma Bangsa 4
+-1.90378	116.18879	28	School	SMP Muhammadiyah Tanah Grogot	Jalan Pangeran Mentri 96
+-1.90380	116.18915	50	Other places	pencucian_azka19	Jl. Sultan Ibrahim Khaliludin
+-1.90381	116.18909	9	Hospital	Klinik Budi Mulia	Jalan Kusuma Bangsa 1
+-1.90384	116.18879	53	Other places	LDII Paser	Jl Pangeran Mentri, GG 354
+-1.90390	116.18890	9	Hotel	Hotel Bumi Paser - Tanah Grogot	Jl. Pangeran Mentri
+-1.90395	116.19210	31	Restaurant	Ayam Bakar Mulut Nyonyor	Jln.Sultan Ibrahim Khaliluddin (Bawah Gunung SMAN 1
+-1.90396	116.18728	48	Other places	SDIT Al-Khawarizmi	Paser
+-1.90396	116.19500	22	Cafe	Jangkar cafe hotel bumi paser	Paser
+-1.90398	116.18764	33	Other places	Toyota Auto 2000 Grogot	Jalan Kusuma Bangsa km.02
+-1.90398	116.19260	11	Government office	Badan Pertanahan Nasional	Jl. Sultan Ibrahim Chaliluddin
+-1.90413	116.18845	48	Shop	Toko Naila	Jl. Pangeran Mentri
+-1.90416	116.19104	38	Other places	Tanah Grogot, Kab. Paser	Paser
+-1.90425	116.19267	4	Shop	TOKO "almond"	JL.SI KHALILUDIN 78
+-1.90434	116.19009	29	Cafe	280 Degree Cafe	Jl. R. A Kartini
+-1.90436	116.19009	4	Hotel	Hotel Indah	Jl. R. A Kartini
+-1.90447	116.19885	8	School	Good Day English	Jl. Jend. Ahmad Yani
+-1.90450	116.19012	33	Other places	Mesin Tetas Paser	Jl. RA Kartini
+-1.90454	116.18858	32	Beauty and barber	Alisha Salon Khusus Wanita	Jln kusuma bangsa gang seratai kilo 1
+-1.90454	116.19035	32	Restaurant	Sate Madura Abang Roni	Jl. RA Kartini RT. 13 No.21a
+-1.90465	116.19617	54	Car and motorbike	SRS Variasi Mobil	Jalan Kapten Piere Tendean, Pabrik Piring
+-1.90466	116.19619	34	Other places	Pabrik Piring	Paser
+-1.90467	116.18875	10	Shop	GIE Shop	Jl. Jenderal Sudirman
+-1.90470	116.19588	14	Restaurant	Royal Bulgogi & Shuki Ghaping	Jalan DI. Panjaitan
+-1.90470	116.19618	5	Shop	Buen Muslim	Jl. Kapten Piere Tendean Jl. Pabrik Piring
+-1.90473	116.19386	24	School	SMA NEGERI 1 Tanah Grogot	Jln. Sultan Ibrahim Khaliluddin
+-1.90473	116.19612	62	Beauty and barber	Sikatbosku	samping bengkel variasi mobil SRS gabung toko Buenmuslim, Jl
+-1.90476	116.19028	9	Restaurant	Warung Nganjuk	Jl. R. A Kartini
+-1.90480	116.19108	3	Government office	Dinas Pertanian	Jl. R. A Kartini
+-1.90486	116.19347	29	Other places	CPRINT Refill and Service Printer	Jl. Sultan Ibrahim Chaliluddin, RT.013/RW.004
+-1.90487	116.19897	69	Other places	Laundry Ambal Payurupiah	Jl. Jend. Ahmad Yani Gg. Kartika No.1 No. 96B
+-1.90497	116.19347	2	Shop	Cprint Tanah Grogot	Jl. S. I. Khaliluddin RT.013 RW.004
+-1.90499	116.19362	42	Government office	Dinas Perizinan PASER	Jl. Sultan Ibrahim Chaliluddin
+-1.90505	116.19339	9	Cafe	Pempek Mama Roro	Jl. Wahab Sahrani
+-1.90506	116.18909	34	Other places	Pengadilan Negeri Tanah Grogot	Jl. Jenderal Sudirman
+-1.90506	116.19190	3	School	SH Terate Rayon SMAN 1 Tanah Grogot	JL. ST. IBRAHIM KHALILUDDIN TANAH GROGOT
+-1.90507	116.18874	4	Government office	Kejaksaan Negeri Paser	Jalan Kusuma Bangsa 54
+-1.90524	116.19839	22	Restaurant	Soto Lamongan	Jalan Kelapa Gading Boulevard TN 25
+-1.90532	116.18906	14	School	Sekolah Tinggi Ilmu Ekonomi Widya Praja	Jl. Jenderal Sudirman No.149
+-1.90534	116.19175	21	Sport	Gedung Bulutangkis	Jl. Tanah Grogot
+-1.90534	116.19370	24	Government office	Kantor Dewan Pendidikan	Paser
+-1.90539	116.19157	58	Other places	Sanggar Seni Kemilau Paser	Jl. R. A Kartini
+-1.90539	116.19329	42	Other places	Dinas Pendidikan Kab Paser Kaltim	Paser
+-1.90545	116.19075	19	Government office	Kantor Inspektorat Kabupaten Paser	Paser
+-1.90549	116.19270	27	Other places	PT. Abu Salman Properti	Jl. A. Wahab Syahrani, Gg. Rindani, RT.13/RW.03
+-1.90554	116.19691	39	Pharmacy	Apotek GP Sehat	No.5 76211, Jl. Kapten Piere Tendean
+-1.90556	116.18790	22	School	TK Al-Azhar Tanah Grogot	Paser
+-1.90556	116.19395	23	Cafe	King Boba Paser	Jl. Sultan Ibrahim Chaliluddin
+-1.90562	116.18941	23	Restaurant	Bakso Daging Iris	Paser
+-1.90563	116.19790	16	Cafe	Kedai Noobie	Jl. St Abd Rahman
+-1.90563	116.19791	64	Other places	AlFirah Laundry	Paser
+-1.90564	116.18884	39	Other places	STIE Wira Putra Tanjung	Jl. Jenderal Sudirman No.153
+-1.90566	116.19643	5	Hospital	Klinik Hana Medica Tanah Grogot	Paser
+-1.90568	116.19003	24	Government office	KPH Telake	Paser
+-1.90568	116.19123	39	Cafe	Kedai Fasqo	Jl. R. A Kartini
+-1.90570	116.19707	18	Shop	Bee V8 Bengkel Vapor	Jl. Kapten Piere Tendean
+-1.90573	116.19434	36	Hotel	Perum Kideco	Paser
+-1.90576	116.19156	62	Other places	Sekretariat Kwartir Cabang Paser	Tana Paser
+-1.90591	116.19160	13	Hotel	Gedung Pramuka Kwarcab Paser	Jl. R. A Kartini
+-1.90593	116.19476	32	Other places	Pencucian Azka	Paser
+-1.90597	116.19131	31	Restaurant	Pondok Tinutuan	Jl. R. A Kartini
+-1.90605	116.19015	18	Government office	KPHP Kendilo	Jl. Jenderal Sudirman
+-1.90607	116.18998	42	Other places	GRAHA Studio	Jalan Jenderal Sudirman 6
+-1.90609	116.19833	44	Car and motorbike	Dealer Resmi Suzuki KalTim	tanah grogot
+-1.90609	116.19833	44	Car and motorbike	Zaka Honda	Jalan Modang RT 006 RW 003 Tanah Grogot Kabupaten Paser Prov
+-1.90609	116.19833	46	Other places	Gadai BPKB Adira Paser	Jalan Kusuma Bangsa 14
+-1.90609	116.19833	66	Other places	Rara Suzuki Tanah Grogot	Tanahgrogot
+-1.90609	116.19833	72	Car and motorbike	Harga Terbaik Daihatsu Grogot	Tanah Grogot, Kab. Paser
+-1.90612	116.19725	36	Restaurant	RM Salero Bundo	Jl. Jend. Ahmad Yani
+-1.90615	116.19833	39	Car and motorbike	Agent BFI Finance	Tanah Grogot
+-1.90619	116.19082	2	Government office	KPU Kab Paser	Jalan Jenderal Sudirman 13
+-1.90621	116.19441	43	Shop	Noura Sunnah	JL. Sultan ibrahin Khaliluddin, Tanjakan Lapangan Basket SMA
+-1.90628	116.19250	18	Shop	emerde_foodfrozen	Jalan RA Kartini 93
+-1.90633	116.19192	6	Restaurant	Toko Liyana Cake	Jl. Wahab Sahrani
+-1.90642	116.19080	39	Car and motorbike	Diamond Motor	Jalan Jenderal Sudirman 38
+-1.90674	116.19711	12	Cafe	Ricari Cofee Lovers	Tanah Grogot
+-1.90677	116.19217	36	Restaurant	Warung Sate Sekar	Depan Telkom, Jl. R. A Kartini
+-1.90680	116.18906	27	Government office	Kuburan Muslimin Semumun	Jalan Wahab Sabrani
+-1.90681	116.19470	10	Restaurant	Tweety FC Tanah Grogot	Jl. Sultan Ibrahim Chaliluddin
+-1.90682	116.19211	33	Other places	Plasa Telkom Tanah Grogot	Jl. R. A Kartini No.27
+-1.90682	116.19661	17	Government office	Kantor Pemadam Kebakaran	Jl. Jendral Ahmad Yani
+-1.90690	116.19905	34	Restaurant	Waroeng Lalapan Mbah Ti x Ngeteh Solo	Jalan Sultan Abdurahman No.43
+-1.90692	116.19083	40	Other places	TUNAS JAYA Tanah Grogot	Jl.R.A Kartini
+-1.90692	116.19083	51	Other places	Pt Bfi Finance Tanah Grogot	Jl. RA. KARTINI
+-1.90693	116.19083	10	Shop	Pusat Stationery sekolah Toko Pintar	Jalan RA Kartini 93
+-1.90693	116.19083	25	Sport	Mancing	Jl. R.A kartini
+-1.90704	116.18739	29	Cafe	Ceritalama Billiard	Unnamed Road
+-1.90704	116.19073	10	Hospital	Klinik Stepnik Medika	Jl. Jenderal Sudirman
+-1.90712	116.19250	3	Shop	Bintang Mobile Cellular (BMC)	Jl. R. A Kartini
+-1.90714	116.19697	10	Restaurant	Bread Brother	Jl. Jend. Ahmad Yani
+-1.90716	116.19125	17	Car and motorbike	Astra Internasional Tbk- Honda Grogot Sales Office	Jalan R A Kartini 27
+-1.90725	116.19700	33	Sport	Megapool Center Billiard	Paser
+-1.90727	116.19143	4	Car and motorbike	Astra Motor Grogot	Jl. Jenderal Sudirman No.RT. 004, RT.No.25/RW.05
+-1.90730	116.19410	2	Shop	Skynet Computer	Jl. Sultan Ibrahim Chaliluddin Gg. Citra 2 No.33
+-1.90730	116.19451	46	Restaurant	Kambing Guling H. Nano	Jalan RA Kartini 93
+-1.90732	116.19746	10	Mosque	Masjid Agung	Jalan Kyai Haji Akhmad Dahlan
+-1.90737	116.19398	39	Other places	SkyNET Computer Tanah Grogot	Jl.S.I.Khaliludin Gg.Citra2 No.33 Tanah Grogot
+-1.90741	116.19186	19	Car and motorbike	Toyota Auto2000 Tanah Grogot	Jalan Jenderal Sudirman 2
+-1.90741	116.19186	71	Other places	Arbayah Astra Motor Tanah Grogot	Jalan Jenderal Sudirman 2
+-1.90742	116.19190	6	Car and motorbike	Serba Mulia Abadi PT	Jalan Jenderal Sudirman Jalur 11
+-1.90743	116.19190	-19	Gas station	SPBU Jend Sudirman	Jalan Jenderal Sudirman
+-1.90743	116.19297	6	Restaurant	Rm. Pecel Madiun	Jalan R. A Kartini Tanah Grogot
+-1.90743	116.19415	17	Government office	Tana Paser, Kab.paser, Kalimantan Timur	Paser
+-1.90744	116.19154	4	Car and motorbike	Yamaha Tanah Grogot	Jl. Jenderal Sudirman No.Jalur 11
+-1.90748	116.19126	4	Shop	Musical Store	Jl. Jenderal Sudirman No.47
+-1.90753	116.19507	10	Restaurant	Math'am Ummy Yafa	Jalan Sultan Ibrahim Jl. Sultan Ibrahim Chaliluddin
+-1.90757	116.19292	20	Hotel	Asrama Putri Ave Maria	Jl. R. A Kartini
+-1.90759	116.19038	8	Mosque	Masjid Nurul Huda	Tanah Grogot Paser
+-1.90777	116.19308	56	Beauty and barber	AR Salon Muslimah	Jl. R. A Kartini
+-1.90781	116.19203	34	Restaurant	Jbread Donuts and Coffee	Jalan Jenderal Sudirman Tanah Grogot
+-1.90790	116.19077	6	Bank	Bank Mandiri	Jalan Gajah Mada, Indonesia
+-1.90793	116.19200	58	Other places	BPS Sayang Ibu	Paser
+-1.90794	116.19051	36	Restaurant	Warung Bamega	Jl. Gajah Mada
+-1.90797	116.19282	37	Clinic	Praktek Dokter Gigi M. Nuruddin	Jl. R. A Kartini
+-1.90797	116.19598	16	Shop	RIZA Phone	Perempatan Lampu Merah Dekat Arizona, Jl. Sultan Ibrahim Cha
+-1.90800	116.19608	10	Restaurant	Arizona Fried Chicken	Paser
+-1.90801	116.19209	13	Pharmacy	Apotek Zayyan Farma	Jalan Jendral Sudirman
+-1.90806	116.19354	42	Car and motorbike	Wiwin Baru Motor UD	Jalan RA Kartini 39
+-1.90815	116.19659	18	Government office	DPPKBPPPA Kabupaten Paser	Jl. Kyai H. Ahmad Dahlan No.54
+-1.90816	116.19339	9	Church	Gereja Katolik Paroki Alleluia, Tanah Grogot	Jl. RA Kartini No.50
+-1.90824	116.19331	16	Bank	Bank BRI Unit Tanah Grogot	Jl. R. A Kartini No.19
+-1.90827	116.19370	18	Church	GPdI Filadelfia Tana Paser	Jl. R. A Kartini
+-1.90828	116.19009	40	Shop	Ciyah Baby and Kids	Zona Survey / Oregon, Jl. Gajah Mada No.138, RT.03/RW.03
+-1.90828	116.19009	59	Other places	ZonaSurvey	Jl. Gajah Mada No.138
+-1.90828	116.19010	26	Shop	Kanita Design Build Interior	Jl. Gajah Mada No.138
+-1.90829	116.19191	46	Cafe	Diari Kopi	Jl. Jenderal Sudirman No.35
+-1.90832	116.19469	60	Other places	Rumah Terapis Banyu Urip	Gg. 15 Juni
+-1.90836	116.19337	67	Other places	Terapi Pengobatan Vitalitas Haji Pudin Banten	Jalan R A Kartini 50
+-1.90838	116.19263	11	Church	Pastori GPIB Eben Haezer	Jl. Jenderal Sudirman
+-1.90838	116.19263	9	Church	GPIB Eben Ezer	Jl. Jenderal Sudirman
+-1.90845	116.19632	8	Restaurant	Warung Makan Winda Pondok Hijau	Jl. Jend. Ahmad Yani No.77, RT.03/RW.05
+-1.90849	116.19334	36	Bank	Bank Negara	Jalan RA Kartini 66
+-1.90850	116.19334	38	Hospital	Klinik Madani	Jalan RA Kartini
+-1.90855	116.19270	5	Bank	Bank BTN KCP Tanah Grogot	Jl. Jenderal Sudirman No.10
+-1.90866	116.19227	2	Car and motorbike	Suzuki Tanah Grogot Samekarindo Indah	Jalan Jendral Sudirman, Tanah Grogot
+-1.90868	116.19402	16	Restaurant	Bubur Ayam Harum Sari	Jl. R. A Kartini No.49, RT.002/RW.004
+-1.90871	116.19729	38	Other places	SD Muhammadiyah Tanah Grogot	Tanah Grogot Paser
+-1.90882	116.19421	31	Restaurant	Warung SS	Paser
+-1.90883	116.19584	20	Restaurant	Warung Sari Laut Restu Surabaya	Jl. Ahmad Yani
+-1.90891	116.19293	22	Hotel	Mamarina Hotel	Jalan Jenderal Sudirman 1
+-1.90901	116.19800	34	Shop	Toko Cempaka Jaya Textile	Jl. Kyai H. Ahmad Dahlan No.09
+-1.90902	116.19850	39	Car and motorbike	Mahkota Motor. UD	Jalan Kyai H. Ahmad Dahlan Tanah Grogot
+-1.90906	116.19785	33	Other places	Family Bakery	Jl. Kyai H. Ahmad Dahlan
+-1.90907	116.19040	35	Government office	Kantor DPRD Kab. Paser	Jl. Gajah Mada Tana No.36
+-1.90907	116.19050	15	Government office	Gedung DPRD Paser	Paser
+-1.90912	116.19303	64	Other places	Kantor Pelayanan PBB	Jalan Jenderal Sudirman
+-1.90913	116.19755	29	Cafe	Nyata Kopi	Paser
+-1.90916	116.19438	47	Shop	Arashi KOI	Paser
+-1.90919	116.19550	34	Restaurant	RM.Soto Lamongan	Jl. Jend. Ahmad Yani
+-1.90922	116.18990	40	Cafe	gaja mada	Jl. Gajah Mada
+-1.90927	116.19386	69	Other places	Perusda Daya Prima	Jl. Jenderal Sudirman
+-1.90937	116.19272	42	Other places	Gedung Perempuan Berjaya	Paser
+-1.90937	116.19742	18	Pharmacy	Apotek Aulia Farma	Jalan Pangeran Antasari No.01
+-1.90945	116.18982	29	Restaurant	Warung Soto Kikil Pak Sukarni	Jl. Gajah Mada
+-1.90961	116.20000	40	Restaurant	3P Pecel Pincuk Ponorogo	Jl. R. Suprapto
+-1.90964	116.19624	29	Shop	Dealer Honda	Jalan Sengkawit Tanjungselor Ilir Tanjungpalas Teras Baru Tj
+-1.90966	116.19672	43	Other places	Pangeran Antasari Paser	Jalan Pangeran Antasari 18
+-1.90970	116.19460	16	Restaurant	Wong Solo	Jl. Ahmad Yani
+-1.90973	116.19472	3	Restaurant	Ayam Bakar Wong Solo Cabang Grogot	Jl. Jend. Ahmad Yani No.72
+-1.90981	116.19386	28	School	Ruhui Rahayu Preschool	JL. Jend Sudirman, No. 2, Grogot Kota
+-1.90982	116.19553	24	Restaurant	Coto Daeng Makassar	Jl. R. A
+-1.90987	116.19395	40	Other places	Mushalla Al Falah	Paser
+-1.90988	116.19930	60	Other places	Dr Morita	Jl. Kyai H. Ahmad Dahlan
+-1.90990	116.19712	30	Cafe	KopiRia Tanah Grogot	Paser
+-1.90990	116.19932	41	Clinic	Praktek Dokter Gigi Tri Sulistiono	Jl. Kyai H. Ahmad Dahlan No.29
+-1.90991	116.19991	4	Cafe	Warkop Loyal Celebes	Jl. R. Suprapto
+-1.90997	116.19313	34	Other places	Gedung Awa Mangkuruku	Paser
+-1.91000	116.19968	8	Restaurant	Warung Sate Bu Maria	Jl. R. Suprapto
+-1.91001	116.19690	61	Other places	Joska Fm	Jl. Antasari
+-1.91003	116.19197	31	Government office	Dinas Pendapatan Daerah	Tanah Grogot Paser
+-1.91010	116.19196	13	Government office	Bpkad Kabupaten Paser	Jalan Jend. Sudirman
+-1.91010	116.19595	8	Shop	Pusat Perlengkapan Dekorasi Ultah Grogot	Dekat BRI Unit, Jl. R. A Kartini
+-1.91013	116.19427	30	Government office	Dinas Pemadam Kebakaran Kabupaten Paser	Jl. Jenderal Sudirman
+-1.91013	116.19717	48	Other places	Pondok Pesantren al-Ihsan, Tanah Grogot	Paser
+-1.91016	116.18964	6	Shop	Batik Khas Kutai Timur	Jalan Gajah Mada 23
+-1.91017	116.19828	43	Other places	Bantaran Sungai kandilo	Jalan Yos sudarso
+-1.91017	116.19972	29	Shop	Rabbani Tanah Grogot	Dpn Masjid Nurul Falah, Jl. R. Suprapto No.Rt.5
+-1.91018	116.19060	27	Government office	Bagian Umum Setda Kabupaten Paser	Jln Noto Sunardi
+-1.91022	116.19604	7	Shop	Toko Pintar	Depan BRI, Jl. RA Kartini
+-1.91031	116.19495	6	Park	Taman Hutan Kota	Tanah Grogot
+-1.91031	116.19596	30	Shop	Alat Tulis Fancy Pintar Bersinar	Jejer BRI Unit, Toko PINTAR BERSINAR, Jl. RA Kartini No.58
+-1.91036	116.19604	26	Restaurant	Pusat Alat Tulis Toko Pintar	Jl. R. A Kartini No.58 T
+-1.91047	116.19900	15	Mosque	Mesjid Agung Nurul Falah	Jalan R.Suprapto
+-1.91047	116.19900	21	Mosque	Great Mosque Nurul Falah Paser	Jl. Kyai H. Ahmad Dahlan
+-1.91055	116.19088	44	Government office	Bagian Organisasi Sekretariat Daerah Kabupaten Paser	Paser
+-1.91063	116.19138	62	Other places	Ruang Rapat Sadurangas	Jl. Rm. Noto Sunardi No.1
+-1.91066	116.18950	44	Government office	Kantor Badan Pusat Statistik	Jl. Gajah Mada No.76
+-1.91066	116.19694	29	Bank	Bank Bni Tanah Grogot	Jl. R. A Kartini No.29
+-1.91071	116.19410	24	Government office	Kantor Bulog Tanah Grogot	Jl Jenderal Sudirman
+-1.91072	116.19132	1	Government office	Kantor Bupati Paser	Jalan Rm Noto Sunardi Tanah Grogot
+-1.91074	116.19675	26	Park	Telaga Ungu	Tanah Paser Grogot
+-1.91075	116.18964	53	Other places	sdn020tgt	Jalan Gajah Mada 79
+-1.91078	116.19650	34	Restaurant	Warung Gado-gado Kartini	Jl. R. A Kartini No.55
+-1.91078	116.19693	74	ATM	ATM BNI KLN Tanah Grogot	Jalan R. A Kartini 29
+-1.91097	116.18947	37	Restaurant	Warung Kediri	Jl. Gajah Mada No.77
+-1.91103	116.19466	20	Government office	KP2KP Tanah Grogot	Paser
+-1.91104	116.19606	55	Other places	TK Kuncup Harapan	JL. Modang, Grogot Kota
+-1.91107	116.19604	30	Health	Poliklinik Korpri	Paser
+-1.91110	116.18919	28	School	SDN 020 Tanah Grogot	Jl. Gajah Mada gg angrek No.54
+-1.91115	116.19897	36	Shop	Supplier Kutus Kutus Grogot, Toko MODERN	Jl. R. Suprapto No.16
+-1.91115	116.19910	38	Other places	Percetakan Spanduk Grogot Modern Printing	Jl. R. Suprapto No.16
+-1.91118	116.19738	5	Shop	Toko Win Serbu	Jl. R. A Kartini
+-1.91129	116.18974	23	Car and motorbike	MobilastraDaihatsu	Jl. Noto Sunardi Pasir
+-1.91129	116.18974	31	Shop	Belajar Berkebun Di Lahan Sempit	jl noto sunardi
+-1.91129	116.19529	39	School	SDN 031 Tanah Grogot	Jl. Jenderal Sudirman
+-1.91129	116.19907	33	Shop	Karangan Bunga Tanah Grogot Modern Florist	Jl. R. Suprapto Dekat Masjid Agung No.16
+-1.91135	116.18944	15	Bank	Bank Mandiri	Jalan Gajah Mada 22
+-1.91136	116.19682	32	Hotel	Wijaya 81 Guest House	Jl. R. A Kartini No.53
+-1.91136	116.19894	62	Other places	Modern Photo	JL. Letjen Suprapto Gg. Keluarga No.16
+-1.91138	116.19552	36	Other places	Kantor Pos Tanah Grogot	Jl. Jenderal Sudirman
+-1.91138	116.19742	25	Hotel	Rindang Banua Hotel	Jalan RA Kartini
+-1.91138	116.19886	5	Bank	Bank Mega	Jl. R. Suprapto RT 08/04 No.9 Pasir
+-1.91142	116.19498	14	Bank	BRI KCP Tanah Grogot 0811342428	Jl.Jend.Sudirman
+-1.91146	116.19565	68	Other places	Terapi Pengobatan Vitalitas Haji Pudin Banten	Jalan Mayjen Sungkono 27A
+-1.91147	116.19794	20	Bank	Bank Danamon Tanah Grogot	Jl. R. A Kartini No.42
+-1.91153	116.19211	10	Car and motorbike	Dealer Daihatsu Penajam & Tanah Grogot	jalan noto sunardi
+-1.91153	116.19211	28	Car and motorbike	Susy Auto2000 Tanah Grogot	Jl. Noto sunardi
+-1.91153	116.19211	32	Car and motorbike	Herni Daihatsu Paser	Jl. Rm. Noto Sunardi (depan kantor Bupati Paser)
+-1.91155	116.19773	15	Restaurant	Warung Makan Papadaan	Jl. R. A Kartini
+-1.91164	116.19196	4	Government office	Pemkab Paser	Jalan Jenderal Sudirman 1
+-1.91165	116.19291	45	Other places	PLN ULP Tanah Grogot	Jalan RM Moto Sunardi
+-1.91176	116.19908	33	Restaurant	RM Bu Ida	Jl. R. Suprapto
+-1.91181	116.19231	39	Car and motorbike	hartiinnaaa	JLN R.M NOTO SUNARDI
+-1.91182	116.19585	14	Restaurant	Say Bread Indomaret Jensud Grogot	Jl.Jend Sudirman
+-1.91184	116.19032	24	Sport	Lapangan Tenis Singa Maulana	Jl. Singa Maulana
+-1.91186	116.19393	40	Other places	Kantor Kua Kec. Tanah Grogot	Jl. Jendral Sudirman
+-1.91187	116.19875	23	Minimarket	Toko ACC elektronik	8f6898a0939854c
+-1.91195	116.19736	13	Mosque	Langgar Darussalam	Paser
+-1.91198	116.18819	56	Other places	PT Paser Media Grogot TV	Jalan Singa Maulana
+-1.91199	116.19505	31	Mosque	Masjid Bina Taqwa (polres Paser - kaltim)	polres paser
+-1.91200	116.19505	32	Other places	Polres Paser	POLRES PASER
+-1.91209	116.19849	35	Shop	FCELL3	Jl. R. A Kartini
+-1.91210	116.19167	37	Shop	Galeri Sadurangas	Jl. Rm. Noto Sunardi, RT.006/RW.005
+-1.91215	116.19614	36	Restaurant	Banjar Yellow Rice Mama Rifqi	Jl. Jenderal Sudirman
+-1.91222	116.19125	25	Restaurant	Pitstoppizza	Kusuma bangsa komp.rsud panglima sebaya area kanti
+-1.91224	116.19603	9	Shop	Amaranta Garden	Jl. Jenderal Sudirman
+-1.91227	116.19611	11	Shop	Modern Toko ATK Tanah Grogot	Jl.R.Suprapto 16
+-1.91227	116.19611	2	Shop	Pusat Jual Minyak Kutus Kutus Grogot	Jalan R A Kartini 50
+-1.91233	116.19137	34	Car and motorbike	afiah daihatsu	Paser
+-1.91234	116.19931	28	Restaurant	Warung sari laut	Paser
+-1.91238	116.19931	45	Other places	BNI KCP Tanah Grogot	Jl.RA.Kartini
+-1.91239	116.19801	4	Pharmacy	Apotek Latifah	Jl. Niaga No.29
+-1.91240	116.19758	4	Beauty and barber	rani kosmetik	Jl. Niaga samping kandilo plaza No.29
+-1.91240	116.19920	18	Bank	Bankaltimtara Cabang Tana Paser	Jalan Yos Sudarso No 1 Tana Paser 76251
+-1.91250	116.19858	8	Shop	Toko Unisel	Jl. R. Suprapto
+-1.91251	116.19934	6	Bank	Bank Kaltim	Paser
+-1.91254	116.19927	26	Restaurant	Rumah Makan Pecel Madiun	Jalan R.A.Kartini
+-1.91262	116.18926	21	School	SALUT Merdeka Kabupaten Paser	Jalan Lambung Mangkurat 130
+-1.91264	116.18955	20	School	Pokjar Beasiswa Daya Taka	Jl. Lambung Mangkurat No.169
+-1.91269	116.19423	39	Restaurant	Ojo Lali Home	Paser
+-1.91276	116.19960	19	Park	Taman Siring Kandilo	Jl. Kandilo Bahari
+-1.91278	116.19202	14	Shop	Ayse Gallery	Jalan Rm. Noto Sunardi Gg. 45
+-1.91278	116.19811	11	Shop	Kandilo Plaza	Jalan Jenderal Sudirman Tanah Grogot
+-1.91280	116.19697	11	Hotel	Mariola Hotel	Jl. Jenderal Sudirman No.38
+-1.91284	116.19657	6	Restaurant	warung tenda wisata belanja	Jl. Diponegoro
+-1.91285	116.19662	49	Other places	Taman Layak Anak	Paser
+-1.91289	116.19622	34	Other places	Toko Mitra Mandiri	Jl. Modang
+-1.91289	116.19920	43	Other places	Bantaran Sungai kandilo	Jalan Yos sudarso
+-1.91290	116.19124	14	Shop	Toni Daihatsu Paser	Jalan Noto Sunardi depan kantor bupati paser
+-1.91290	116.19124	25	Car and motorbike	Pinjaman Dana Paser	Jalan modang tanah grogot
+-1.91296	116.19213	35	Restaurant	Dapoer Agiz	45, Jl. Rm. Noto Sunardi No.90
+-1.91298	116.19122	8	Restaurant	Big's Bakery	Jl. Rm. Noto Sunardi
+-1.91298	116.19921	31	Restaurant	Depot Surabaya	Jalan Noto Sunardi
+-1.91306	116.19681	40	Cafe	Swiss Bell Caffe	Jl. Jenderal Sudirman
+-1.91310	116.19681	6	Mosque	Musholla Nurul Fajar	Jl. Jenderal Sudirman
+-1.91311	116.19730	35	Restaurant	Bubur Ayam Roso Tresno	Jl. Jenderal Sudirman No.17
+-1.91313	116.19615	2	Alfamidi	Alfamidi Diponegoro	Jl. Diponegoro
+-1.91319	116.19804	39	Other places	Gedung Serba Guna Grand Mutiara Paser, Jalan Kandilo Bahari, gang. Hid	Jalan kandilo Bahari, gang.Hidayah,no.45, Tanah Grogot
+-1.91324	116.19855	33	Car and motorbike	Tritunggal Diesel	Jl. Mulawarman No.:7 8, RW.9
+-1.91333	116.19707	31	Hotel	Mama Rina Hotel	Jl. Jenderal Sudirman No.1
+-1.91338	116.19083	17	School	Smp Negeri 2 Tanah Grogot	Paser
+-1.91341	116.19772	35	Shop	Toko Emas H.Lukman	KANDILO PLAZA 1, Jl. Kandilo Bahari No.22 Blk B
+-1.91342	116.19714	35	Cafe	Bits and Bites Street Cafe	Jl. Wahana Sebaya
+-1.91348	116.19776	53	Other places	Kandilo Plaza	KANDILO PLAZA 1, Jl. Kandilo Bahari No.22 Blk B
+-1.91353	116.19141	32	Restaurant	Martarbak kare ibrahim	Jl. Basuki Rahmat
+-1.91355	116.19924	18	Park	Tepian Kandilo	Jalan Kandilo Bahari
+-1.91356	116.19444	67	Other places	Leha Efdian	Jalan Modang 58
+-1.91363	116.19645	22	Shop	Wisata Belanja	Paser
+-1.91364	116.18951	33	Car and motorbike	Al jahra motor	Jl. Lambung Mangkurat
+-1.91366	116.19077	34	Restaurant	Pondok Orenz	Jl. Lambung Mangkurat
+-1.91367	116.19279	1	Car and motorbike	Tunas Honda TDM Tanah Grogot	Jl. Modang
+-1.91368	116.19420	46	Car and motorbike	Aron Astra Daihatsu Grogot	Sebrang Agustina Furniture (eks Jnt, Jl. Modang No.60
+-1.91368	116.19517	4	School	SDN 004 Tanah Grogot	Jl. Modang
+-1.91369	116.19266	41	Restaurant	Nasi Judes Grogot	Gg. Delima
+-1.91369	116.19736	15	Park	Taman Putri Saleha	Jl. Jenderal Sudirman
+-1.91374	116.19291	10	Car and motorbike	PT. Tunas Dwipa Matra Cab. Tanah Grogot	Jln. Modang Seberang Indomaret, Tanah Grogot, Kalimantan Tim
+-1.91374	116.19291	58	Car and motorbike	Syarif Daihatsu Paser	jl Noto Sunardi samping Mandala finance Tanah Grogot
+-1.91374	116.19901	11	Government office	Kantor Bapenda Paser	Paser
+-1.91376	116.19326	16	Restaurant	Depot Modang	modang deket atm bri
+-1.91378	116.19025	23	Hotel	Hotel Nur Asri	Jalan Lambung Mangkurat 03
+-1.91379	116.19143	28	Cafe	Mix Coffee	Jalan Basuki Rahmat Tanah Grogot
+-1.91380	116.19684	7	Shop	Haifa Cell	Jl. Modang No.36
+-1.91382	116.19000	14	Shop	Lupanapas Music (Audio Video)	Jl. Lambung Mangkurat No.N 0.33
+-1.91382	116.19342	14	Restaurant	Kedai Zaqila	Modang
+-1.91382	116.19798	28	Hotel	Tepian batang rt06	Paser
+-1.91383	116.19234	8	Car and motorbike	David Jaya Motor	Jl. Modang Jl. Basuki Rahmat
+-1.91387	116.19587	7	Cafe	Berkah Jaya Grogot	Jl. Modang No.74
+-1.91397	116.19122	50	Beauty and barber	Nataris Skincare	Jalan R A Kartini 27
+-1.91399	116.19432	31	Other places	PT.Jeffrindo Ekaputra Grogot	Jl. Modang
+-1.91411	116.19756	26	Hotel	Wisma Grogot Indah	Jalan Panglima Sentik 2
+-1.91413	116.19565	24	Restaurant	Zoeya Bread Roti Manis Kentang	Jl. Modang Gg. Rahayu No.14
+-1.91417	116.19132	60	Other places	FIF Group Cabang Tanah Grogot	Jl. Rm. Noto Sunardi No.92
+-1.91418	116.19693	72	Beauty and barber	The Yan's Barbershop	Jl. Bayangkara
+-1.91421	116.19785	19	Hotel	Hotel Grogot Indah	Jl. Panglima Sentik
+-1.91424	116.19133	21	Shop	Toko Nirmala	Jalan H Odang 72A
+-1.91424	116.19133	25	Shop	Karya Bersama	Jalan Kusuma Bangsa 20
+-1.91425	116.19453	37	Other places	Smp 1 tanah grogot	jln.bhayangkara
+-1.91426	116.19691	53	Other places	Smpn 7 Amuntai	Paser
+-1.91426	116.19824	35	Park	MTQ Putri Petong	pangeran, Jl. Panglima Sentik
+-1.91428	116.19682	3	Restaurant	Toko Qiana	Jl. Bayangkara
+-1.91441	116.19939	23	Cafe	Tepian Kandilo	Jl. Yos Sudarso
+-1.91452	116.19380	31	Restaurant	Dapoer yasmin	Jl. Modang Gg. Pada Idi
+-1.91454	116.19782	4	Government office	Kantor Kelurahan Tanah Grogot	Jl. Panglima Sentik
+-1.91462	116.19677	6	Hospital	Rumah Sehat Paser Berkah	Tanah Periuk, Jl. Negara
+-1.91463	116.18893	50	Other places	HPJ Ayam Potong	Jl. Delima
+-1.91466	116.19674	39	Restaurant	Chiken Barokah	Paser
+-1.91468	116.19119	34	Restaurant	RM Pecel Madiun	S, Jl. Ahmad Yani
+-1.91486	116.19779	30	Hotel	Hotel Lorus	Jl. Panglima Sentik No.RT. 09
+-1.91509	116.19101	65	Other places	Vios Limo Kaltim	Jl. Rm. Noto Sunardi
+-1.91511	116.19781	16	Restaurant	Depot Garuda	Jl. Panglima Sentik No.RT. 09
+-1.91516	116.19683	40	Shop	Amnesia Merch Store	Jl. Bayangkara
+-1.91525	116.19180	47	Other places	SMK PGRI Tanah Grogot	Jalan RM Noto Sunardi 11
+-1.91530	116.19834	23	Restaurant	Soto Banjar Kuin	Jalan Anden Segendang TanaPaser Tanah Grogot
+-1.91535	116.19908	37	Other places	Puskesmas Tanah Grogot	Jl. Anden Gedang
+-1.91552	116.19980	71	Other places	Darma Anugerah Ilahi PT	Jalan Padat Karya 7
+-1.91556	116.19997	68	Other places	Fajar CV	JL. Padat Karya No.04, RT.005/RW.05
+-1.91559	116.19798	22	School	TK Aisyah Tanah	Jl. Panglima Sentik
+-1.91563	116.19125	10	Car and motorbike	PT. Tunas Dwipa Matra Cab. Tanah Grogot	Jln. Modang Seberang Indomaret, Tanah Grogot, Kalimantan Tim
+-1.91563	116.19905	56	Other places	Notaris Nurhaniah	Jl. Kandilo Bahari No.17 RT. 007/001
+-1.91581	116.19642	17	Hotel	Asrama Polisi Kab. Paser Kec. Tanah Grogot	Jln. Bhayangkara
+-1.91582	116.19917	23	Cafe	Ramedho Cafe	Jl. Kandilo Bahari
+-1.91583	116.19998	38	Car and motorbike	Ramona Toko	Jalan RA Kartini 42
+-1.91584	116.19309	36	Sport	Gedung Senam Seratai	Paser
+-1.91586	116.19791	8	Restaurant	Warung Makan Kaganangan Al Barokah	Jl. Panglima Sentik
+-1.91592	116.19122	47	Other places	Pegadaian CPP Tanah Grogot	Jl. Rm. Noto Sunardi No.72A
+-1.91599	116.19633	19	School	TK Kemala Bhayangkari	JL. Bhayangkara
+-1.91602	116.18607	52	Other places	Seratai Futsal	Jl.agus salim
+-1.91609	116.19418	3	School	Rumah Montessori Paser	Jalan Pangeran Mentri gg serayu no.360
+-1.91622	116.19262	19	School	SDN 001 Tanah Grogot	Jl. Cokroaminoto
+-1.91623	116.19099	43	Other places	Grapari Telkomsel Paser	Jln. Noto Sunardi Kec. Tanah Grogot Kab. Paser
+-1.91625	116.19985	58	Other places	Sims Jaya Kaltim PT	Jalan Batu Kajang
+-1.91630	116.18844	22	Government office	SDN 001 Tanah Grogot	Jl. H.O.S Cokroaminoto
+-1.91630	116.18951	32	Shop	Paser Express Tour & Travel	Jalan Jenderal Sudirman 2
+-1.91631	116.18991	50	Beauty and barber	Rian salon, Jasa rias pengantin	jln.hos cokro Aminoto
+-1.91636	116.19374	18	Restaurant	Cokro Aminotto	jalan hoscokroaminoto
+-1.91637	116.19583	7	Restaurant	Gorengan Cokro Restaurant	Jl. Cokroaminoto
+-1.91639	116.19421	14	Cafe	Initu Kopi	Jl. Cokroaminoto No.21
+-1.91639	116.19574	42	Beauty and barber	Ys Yulia Salon	Jl. Cokroaminoto
+-1.91640	116.18937	35	Car and motorbike	UD. Mandiri	Jl. Kh. Agus Salim
+-1.91644	116.19251	37	Restaurant	Warung Mama Lina	Jl. Cokroaminoto
+-1.91649	116.19113	30	Restaurant	Warung Pojok Suroboyo	Paser
+-1.91649	116.19500	32	Restaurant	Depot Bakso Rizki Arema	Paser
+-1.91652	116.19601	29	Restaurant	Warung Nasi UDUK ANNUR	Paser
+-1.91653	116.19653	26	Shop	Gallery Al Zahra	Paser
+-1.91659	116.19535	43	Other places	Praktek Umum Dr. Rini Savitri Wulandari	Jalan Hos Cokroaminoto
+-1.91664	116.19087	4	Mosque	Masjid Baiturrahim Bina Islam	Jl. Rm. Noto Sunardi
+-1.91667	116.19998	63	Other places	Kholis daihatsu	Jl RM NOTO SUNARDI
+-1.91667	116.20000	3	Restaurant	Pasar Senaken	Jl Yos Sudarso
+-1.91667	116.20000	36	Shop	Irwandy CELL	Jalan Yos Sudarso Jone Tanah Grogot
+-1.91667	116.20000	41	Shop	KandiloNiaga	Jalan Kandilo Bahari Tanah Grogot
+-1.91667	116.20000	45	Other places	MTs. Hubbul Wathan NW	Desa Padang Pengrapat
+-1.91668	116.19999	8	Restaurant	Resya Cake Batu Kajang	JL Negara rt 23 no 225 mariga
+-1.91671	116.19804	36	School	SD Negeri 012 Tanah Grogot	Jl. Sultan Hasanuddin
+-1.91674	116.19996	57	Other places	SMA Negeri 4 Babulu	Jalan Babulu Darat
+-1.91675	116.19996	64	Other places	Nariki Minex Sejati PT	Jalan Batu Kajang
+-1.91675	116.19997	66	Beauty and barber	Sella Kosmetik	Jalan Raden Suprapto Lt 11 A/41
+-1.91680	116.19382	18	School	aqila_course_paser	Jalan HOS Cokroaminoto 23
+-1.91680	116.19867	36	Car and motorbike	Tdm Tanah Grogot	Jalan Padat Karya 1
+-1.91686	116.19083	32	Other places	TK Bina Islam	JL. Kyai Haji Agus Salim, Grogot Kota, 76211
+-1.91707	116.19630	19	Travel	Risalah Haramain Perwakilan Paser	Jl. Kapt. Piere Tendean (Pabrik Piring) samping De’SANS 81 G
+-1.91707	116.19630	19	Travel	Travel Umroh Paser Kaltim	Jl. Kapt. Piere Tendean (Pabrik Piring) samping De’SANS 81 G
+-1.91738	116.19932	2	Mosque	Masjid At-Taqwa	Jalan Kandilo Bahari 1
+-1.91755	116.19285	38	Restaurant	Warung Saputri	Paser
+-1.91758	116.19102	55	Car and motorbike	Yamaha Serba Mulia Auto Grogot	Jl. Jendral Sudirman
+-1.91758	116.19102	6	School	STIE Widya Praja Tanah Grogot	Jalan H Odang 72A
+-1.91758	116.19198	25	Mosque	Masjid Bina Islam (Ponpes)	Paser
+-1.91773	116.19910	1	School	TK IT Anak Sholih	Komp. Masjid at Taqwa Jl Kandilo Bahari
+-1.91793	116.19307	4	Sport	Revza Gym	Jl. Ki Hajar Dewantara Gg. Pelita
+-1.91795	116.19081	30	School	SMPN 5 Tanah Grogot	Tanah Grogot
+-1.91799	116.19630	31	Mosque	Masjid Nurul Muhibbin	Jl. Sultan Hasanuddin Gang Muhibbin, RT.01/RW.RT 02
+-1.91808	116.19294	27	Beauty and barber	Green Hair Salon 2	Green Hair Salon 2
+-1.91811	116.19144	22	Restaurant	RM Depot Surabaya	Jalan Rm Noto Sunardi Tanah Grogot
+-1.91834	116.19090	43	Restaurant	Aneka cemilan dan minuman	Jl. Rm. Noto Sunardi
+-1.91842	116.19071	63	Car and motorbike	Kawasaki Grogot	Tanah Grogot
+-1.91843	116.19878	8	Sport	Lapangan Bulutangkis Gmp	Jl. Kandilo Bahari
+-1.91854	116.19453	33	Mosque	Langgar Ar-Raudhah	Paser
+-1.91880	116.19267	10	School	SMK 1 Tanah Grogot	Jl. Ki Hajar Dewantara No.9
+-1.91898	116.19091	7	Cafe	Rombong Alif	Jl. Rm. Noto Sunardi
+-1.91907	116.19984	9	Cafe	Kopinah.tgt	Jalan Kandilo Bahari 1
+-1.91957	116.19965	32	Hospital	Klinik Askah Medika	Jalan Jenderal A Yani 85
+-1.91959	116.19296	30	Shop	Ayibul BabyShop	Depan SMK N 1, Jl. Ki Hajar Dewantara gang 1 No.60
+-1.91960	116.19965	45	Shop	Aimona Optik	JL. Letjen Suprapto, No. 85-86, Wilayah Tanah Grogot Lainnya
+-1.91961	116.19109	23	Restaurant	Bakso Borneo	Jalan Hm Noto Sunardi
+-1.91961	116.19965	44	Hotel	Asrama Pelajar Putri	JL. Long Ikis, RT. 002, Long Ikis Tanah Grogot, 76282
+-1.91961	116.19965	48	Minimarket	Mama Pia & Siti	Kandilo Plaza, JL. Letjen Suprapto, Baru Ilir Balikpapan Bar
+-1.91964	116.19971	26	Sport	Gedung Serba Guna Grand Mutiara	Jl. Kandilo Bahari Gg. Hidayah No.45
+-1.91977	116.19112	21	Hospital	Rumah Herbal Paser	Jl.Padat Karya.Tana Paser
+-1.91977	116.19454	54	Other places	Depo Air Saras water	Jl. Sultan Iskandar Muda Gg. Keluarga
+-1.92006	116.18958	14	Mosque	Al-ijabah Persawahan	Persawahan Jl Noto Sunardi
+-1.92007	116.19319	12	School	PKBM Tudang Sipulung	Paser
+-1.92008	116.19308	60	Other places	PKBM Mawar	Jl. Sultan Iskandar Muda No.RT. 04
+-1.92013	116.19318	36	Car and motorbike	Tdm Tanah Grogot	Jalan Padat Karya 1
+-1.92018	116.19325	33	Other places	MTs Negeri Tanah Grogot	Paser
+-1.92028	116.19634	32	Cafe	Arai Kopi	Jl. Sultan Iskandar Muda No.09, RT.13/RW.02
+-1.92029	116.19845	15	Government office	Kantor Kec. Pasir Belengkong, Kab. Paser	Jalan Sultan Hasanuddin 13
+-1.92029	116.19845	2	Hotel	Nurul Muhibbin Paser	Jalan Sultan Hasanuddin 13
+-1.92029	116.19845	44	Restaurant	𝐆𝐀𝐁𝐈𝐍 𝐅𝐋𝐀 𝐛𝐲 𝐑𝐞𝐳𝐤𝐲 ❁𝓈𝒾𝓃𝒸ℯ ➋⓿➊➏	Jalan Sultan Hasanuddin 13
+-1.92030	116.19759	4	Shop	Toko Rizqi Fauzan	Toko Rizqi Fauzan, JL. SULTAN HASANUDDIN
+-1.92038	116.19001	51	Other places	Fadil Ahmad99	jln.R.M.Noto Sunardi gang setia
+-1.92046	116.19073	18	Car and motorbike	Astra Internasional Tbk- Honda Grogot Sales Office	Jalan Hm Noto Sunardi 25
+-1.92046	116.19095	24	Shop	Jati Indah Meubel	Paser
+-1.92047	116.19758	20	Mosque	Musholla Babul Khair	Paser
+-1.92047	116.19787	29	Sport	Lapangan Prajurit, Tanah Grogot	Paser
+-1.92048	116.19351	31	Other places	MTsN 1 Paser	Tanah Grogot
+-1.92057	116.19287	0	School	MIN 1 Paser	Jl. Sultan Iskandar Muda
+-1.92072	116.19054	20	Government office	Prokopim Paser	Jalan Kusuma Bangsa 20
+-1.92078	116.19787	9	Hotel	Aulia Hotel	Jalan Sultan Hasanuddin 22
+-1.92088	116.19452	33	Sport	FANPER clothing & sport	Gg. H. Herman
+-1.92095	116.18988	48	Other places	Mandala Finance	Jl. Rm. Noto Sunardi Gg. Notokusumo No.Samping, RT.006/RW.00
+-1.92102	116.19082	25	Shop	Karya Bersama	Jalan Kusuma Bangsa 20
+-1.92117	116.19791	0	Alfamidi	Alfamidi Sultan Hasanuddin	Paser
+-1.92120	116.19104	30	Shop	Belajar Berkebun Di Lahan Sempit	jl noto sunardi
+-1.92144	116.19102	44	Restaurant	Warung makan BANYUWANGI	Jl. Rm. Noto Sunardi
+-1.92164	116.19519	42	Beauty and barber	Jln.padat Karya Tanah Grogot	Gang Pada Elo
+-1.92165	116.19466	20	School	Majelis Taklim Dan Dzikir Sabilal Muhtadin	Paser
+-1.92185	116.19113	47	Other places	SDP RECORD	Smack Disease Production
+-1.92186	116.19213	19	Hospital	Rumah Herbal Paser	Jl.Padat Karya.Tana Paser
+-1.92190	116.19077	3	Bank	BRI Noto Sunardi	Jl. Rm. Noto Sunardi
+-1.92227	116.19099	40	Car and motorbike	Daihatsu Paser & Balikpapan	RM Noto Sunardi
+-1.92402	116.18922	37	Other places	Samarinda Pt Anfraien Tewe Raya Samarinda	Jl Loa Bakung Samarinda No 58
+-1.92524	116.18939	66	Other places	GG.Bersama 4	Gg. Bersama No.4
+-1.92541	116.19960	16	Mosque	Masjid Ar Raudah	Jalan Hm. Noto Sunardi
+-1.92542	116.19877	17	Mosque	Masjid Raudhah Tanah Periuk	Paser
+-1.92551	116.18895	61	Other places	Heni's Kitchen	Jalan Bersama
+-1.92602	116.19830	15	Shop	Budidaya Jangkrik Alam Labib JR	RT.01
+-1.92647	116.19793	11	School	Kampus STIT Ibnu Rusyd	Jl Negara Tanah Periuk Kecamatan Tanah Grogot Kabupaten Pase
+-1.92658	116.19987	36	Other places	Raisa Pet Center	Jl. Sultan Adam
+-1.92691	116.19515	14	Shop	Kios Burung Nurrohman Labib	Dibengkel barokah, dekat pusban
+-1.92824	116.19992	46	Other places	MAN PASER	Jalan Negara 64
+-1.92845	116.12782	10	School	MI Al-Ihsan Olong Pinang	Jalan Provinsi
+-1.92895	116.18951	26	School	SMP Negeri 4 Tanah Grogot	Paser
+-1.93018	116.18559	46	Car and motorbike	Salon Mobil Detailing Autocare Garagepaser	Jalan Sangkuriman
+-1.93060	116.17831	8	School	PAUD dan TK Paser Insan Mandiri	Perum Bukit Bambu Asri Blok B5 Rt. 003 Desa Sangkuriman Kec
+-1.93099	116.17012	14	School	SMKN 2 Tanah Grogot	Jalan Sangkuriman PO BOX 13, Desa Tepian Batang Kecamatan Ta
+-1.93140	116.17791	28	Restaurant	Roti Gembul Paser	Jl. Perumahan Bukit Bambu Asri, Desa Sangkuriman
+-1.93203	116.16512	17	Government office	Kantor Desa Damit	Damit Pasir Belengkong
+-1.93477	116.12377	33	School	SDN 010 Paser Belengkong	Jalan Olong Pinang
+-1.93583	116.17625	48	Other places	Humas OSIM - MAN IC PASER	Jl. Negara Km. 08, Desa Sempulang, Kec. Tanah Grogot, Kab. P
+-1.94050	116.18011	36	Car and motorbike	Salon Mobil Detailing Autocare Garagepaser	Desa Sangkuriman \njl. Garuda Rt 01 Arah PDAM \nSeberang tam
+-1.95790	116.19369	22	Government office	Kantor Desa Suatang Keteban	Paser
+-1.98585	116.18690	22	Mosque	masjid nurul amin	Paser
+-1.98995	116.18371	2	School	SMP Negeri 2 Pasir Belengkong	Jl. Raya UPT Payo klato 2 Km 17 Desa Kresik Bura, Kec Paser
+-1.99235	116.18388	25	Mosque	Masjid Miftahul Jannah	RW.04
+-1.99636	116.19344	48	Shop	Toko Supri	Jl. Negara Blok AM, RT. 17, Suatang Baru

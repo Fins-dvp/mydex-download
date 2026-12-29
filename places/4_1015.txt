@@ -1,0 +1,528 @@
+0.40287	101.52345	16	Restaurant	Buluh Cina Pasir Putih	
+0.41009	101.52221	53	Other places	GI Pasir Putih 150/20 kV	desa baru kab. kampar
+0.41486	101.50742	32	Hotel	PT Prima Wira Agung	Jl. Pasir Putih
+0.41534	101.50449	52	Other places	SNS Sumbagut	Jl. Pasir Putih
+0.41714	101.50230	45	Shop	Affiliator Jalanan	pangkalan baru kec. siak hulu kab. kampar
+0.41795	101.53682	30	Other places	Yamaha ALFA Scorpii Pasir Putih	Jl. Pasir Putih Siak Hulu Kab.kampar
+0.42472	101.58929	32	Other places	pks PT pangkalan baru indah	Siak Hulu KAMPAR
+0.42594	101.50098	36	Other places	Perumahan Palem Residence Pasir Putih	Jl. Pemuda Jl. Pasir Putih No.Km, RW.6
+0.42651	101.50125	18	Hotel	Perum Palem Raya Residency Pasir Putih Simpang Pulai Km 8 Siak Hulu	Kampar
+0.42662	101.54282	-23	Gas station	SPBU	Jl. Lintas Timur, RT.4/RW.2
+0.43014	101.54623	10	Restaurant	Berkah Fried Chicken	Jalan Raya Pasir Putih 22
+0.43014	101.54623	48	Other places	Raqa Interior Pekan Baru	Jalan Pasir Putih 18
+0.43070	101.54651	34	Other places	PT Agung Bumi Lestari	Siak Hulu
+0.43546	101.55289	39	Other places	PT Rubber Wood Industries Indo	Jl. Pasir Putih
+0.43857	101.55779	27	Other places	Pesantren Teknologi Riau	Jalan Raya Pasir Putih Pandau Jaya Kec. Siak Hulu
+0.43907	101.55820	18	Park	STP Riau - Riau Science Techno Park	Pekanbaru
+0.44070	101.51526	39	Other places	Sungai Pepantau	Pekanbaru
+0.44092	101.55630	18	Government office	Upt Riau Science Techno Park	Jl. Pasir Putih
+0.44323	101.52824	25	Shop	Maison de Fleur	perum griya teratai indah block L-04
+0.44361	101.56149	60	Other places	Supra Nagamas	Jl. Lintas Timur
+0.44411	101.52873	47	Other places	Griya Teratai Indah	Pekanbaru
+0.44519	101.52850	47	Other places	Griya Teratai Indah	Pekanbaru
+0.44820	101.52397	16	Shop	Nafffsi Gallery dan Makeup Pekanbaru	Jl. Pasir Putih Gg. Limbat Raya - Pekanbaru
+0.44820	101.52397	48	Other places	Jamur Riau Mitra Mushroom	jl.seroja kel.kulim kec.tenyan raya kota pekanbaru riau
+0.44820	101.52397	5	Restaurant	Eldi Frozen Food	jalan seroja pasar kodim
+0.44917	101.52013	50	Other places	Perumahan Pondok Dahlia Indah	Pekanbaru
+0.44971	101.51952	72	Other places	Humaira Property	Perumahan pondok Dahlia indah No.blok B
+0.45352	101.57921	3	School	SMA NURUL FALAH Pekanbaru	jl.masjid raya
+0.45415	101.51672	31	Other places	Perpustakaan Mutiara ilmu	jl.seroja kel. sialang rampai kec. tenayan raya
+0.45502	101.51918	69	Other places	Ceve Sinar Bintan Sentosa	Jalan Sentosa Ujung 70/34
+0.45540	101.52307	27	Government office	Perumahan Seroja Permai Abadi	Jl. Seroja
+0.45545	101.51714	21	Government office	BPJS Kesehatan Cabang Pekanbaru	Jalan Jenderal Sudirman 30 & 32
+0.45553	101.56716	7	Restaurant	Kedai D&D	Jalan Lingkar Pasir Putih
+0.45557	101.52266	48	Other places	Perumahan Mangga Raya Seroja	Jl. Seroja
+0.45609	101.57059	35	Other places	SMAN1 Bandar Sei Kijang	Jalan Lintas Timur 25
+0.45646	101.53743	49	Other places	Perumahan Mutiara - Kulim	Perumahan mutiara kulim Palembang, RT.1/RW.1
+0.45703	101.52269	63	Other places	Agency andalan riau property	Jl. Seroja No.1
+0.45790	101.58186	4	School	MTS Nurul Hidayah	Jl. Lintas Sumatera
+0.45799	101.50795	48	Other places	Galericupangdotcom	jalan kadiran
+0.45809	101.52248	50	Other places	Perumahan Seroja Asri Residence	Pekanbaru
+0.45850	101.51993	46	Other places	Griya Berkah Kulim	Jalan Pinang - Seroja, Kel. Pebatuan, Kec. Kulim, Pekanbaru
+0.45929	101.53423	11	Government office	Kelurahan Sialang Rampai	Pekanbaru
+0.45960	101.50658	39	Other places	Al Fatih	Pekanbaru
+0.45991	101.59963	39	Other places	PT. Charoen Pokphand Jaya Farm F1	Jl. Lintas Sumatera
+0.46002	101.51952	22	Mosque	Masjid Al-Mukminin	Jalan Seroja, Kulim, Tenayan Raya
+0.46025	101.59898	48	Car and motorbike	Helmi graha	Simpang benar
+0.46025	101.59898	73	Other places	Eva Graha Yamaha Simpang Benar	simpang benar
+0.46037	101.58770	39	Other places	Praktek Dokter Ermanto	Jl. Lintas Sumatera
+0.46056	101.52276	36	Hotel	Perum Bertuah Sejahtera	Jl. Palembang No.1
+0.46056	101.53324	49	Other places	Perumahan Alam Kulim Permai	Jl. Palembang - Kulim Kec. Tenayan Raya
+0.46063	101.51951	3	School	Picket Fence Preschool at Soekarno Hatta	Jalan Cinta Damai 27
+0.46076	101.52026	42	Shop	cerita ayah dan rumi	Jalan Cinta Damai 1
+0.46179	101.57396	58	Other places	Yayasan Tahfidz Entrepreneur Babada	Jalan Lintas Timur KM/13
+0.46200	101.57441	4	Gas station	Pertamina	Kulim
+0.46211	101.57421	37	Other places	SPPBE PT. Awal Bros Multi Karya	Jl. Lintas Sumatera
+0.46279	101.52654	54	Other places	Perumahan Tenayan Nusantara Residence	Pekanbaru
+0.46288	101.50514	1	School	Pondok Pesantren Darul Muhaqqiqin Al-Munawwarah 3	Jl. Kadiran
+0.46309	101.52705	53	Other places	Lintas malam cctv	Pekanbaru
+0.46382	101.51401	37	Other places	Anarumb Record	Perumahan Seroja Regency Blok D.12A Kelurahan Pebatuan
+0.46383	101.50517	44	Other places	Perumahan family residen 2	Pekanbaru
+0.46404	101.51004	25	Mosque	Masjid MAHABBAH	Pekanbaru
+0.46413	101.51473	32	Mosque	Musholla Al Fath	Pekanbaru
+0.46418	101.51479	46	Other places	Kolam Pancing Aini	Pekanbaru
+0.46437	101.52502	14	Government office	Kantor Lurah Sialang Rampai. Tenayan Raya Pekanbaru	Jalan Palembang
+0.46447	101.52595	5	Restaurant	Bakso Mie Ayam Sragen	Jl. Lintas Sumatera
+0.46454	101.52374	29	Restaurant	Keripik Ubi Mak Uwo	Jl. Lintas Sumatera No.Km 14, RT.03/RW.03
+0.46460	101.59576	17	Cafe	kebon enhalima	Jl. Lintas Timur Jambi - Riau
+0.46462	101.51994	32	Shop	PT Panca Pilar Tangguh	Jl. Lintas Sumatera No.KM 14
+0.46480	101.52663	39	Restaurant	UD.Family	jalan budi luhur/budi mulia\n
+0.46480	101.52663	43	Car and motorbike	Serly toyota riau	Jl sm amin
+0.46480	101.52663	52	Other places	PT. Mega Prima Pertamindo (Retester Pertamina)	Jl. Raya Lintas Timur KM 15 Kulim
+0.46486	101.50295	51	Other places	Safana Cluster	Pekanbaru
+0.46487	101.52666	-16	Gas station	Spbu 14.282.696	Jl. Lintas Sumatera
+0.46516	101.52662	17	Cafe	Kedai Kopi Gembara, Kulim, Pekanbaru	Pekanbaru
+0.46522	101.52668	21	Restaurant	Rumah Makan Saudarabaru	Pekanbaru
+0.46531	101.51838	69	Car and motorbike	Cucian Mobil Semoga Jaya	Pekanbaru
+0.46550	101.52719	62	Other places	Depot Air Minum Tirta Ar-Rahmah	Jl. Lintas Sumatera
+0.46552	101.51923	6	Mosque	Masjid Nurul Ikhlas	RW.VII
+0.46556	101.52781	56	Other places	Jordan Pekanbaru	Jl.Raya Lintas Timur Km 15 Di sebelah Pombensin Raya 28284
+0.46573	101.52777	50	Other places	Nato Property Pekanbaru	Jalan Saudara 22
+0.46576	101.51930	42	Shop	rekomendasi Outfit cakep kekinian	cinta
+0.46584	101.50636	8	School	RA Al-Zahra	Jl. Pesantren No.52
+0.46586	101.50170	37	Other places	SentralConblock pku	perumahan mutiara Karmila
+0.46586	101.50170	53	Other places	Laundry Karpet	Pekanbaru
+0.46586	101.58907	13	Government office	Pemerintah Desa Simpang Beringin	Pelalawan
+0.46598	101.52776	39	Restaurant	Kedai roti	Pekanbaru
+0.46598	101.52782	37	Other places	Bakul lele pekanbaru	Jalan Lintas Timur KM/13
+0.46601	101.50217	67	Travel	Samira Travel No 1 di Indonesia	Jl. Pesantren
+0.46610	101.50619	23	Hospital	Klinik Pratama Syarifah Fadhlaini	Jl. Pesantren No.52
+0.46611	101.51852	27	Other places	Pondok Pesantren Darul Khair	Jalan Lintas Timur 4
+0.46618	101.51842	48	Other places	Panti Sehat Abuya Abdul Manaf	Pekanbaru
+0.46624	101.50743	45	Other places	Abu Irsyad Farm	Jalan Pesantren 52
+0.46634	101.50552	37	Other places	Rumah Bekam As Syafiq	jln pesantren ikhwan kel, pebatuan
+0.46634	101.58918	50	Beauty and barber	Pangkas Rambut Dua Saudara	Bandar Sei Kijang
+0.46639	101.50686	10	Restaurant	Kampoeng Cookies	Jalan Lintas Timur KM/13
+0.46639	101.50686	11	Shop	Bilqis Ponsel	Jalan Lintas Timur KM/13
+0.46639	101.50686	16	Clinic	Dokter Gita	Jalan Lintas Timur KM/13
+0.46639	101.50686	19	School	Yayasan Amanah Kota Pekanbaru	Jalan Lintas Timur KM/13
+0.46639	101.50686	37	Mosque	Masjid Nurul Hafsah RW 10 Kel. Mentangor	Jalan Lintas Timur KM/13
+0.46639	101.50686	43	Church	GBI km 14 Danau Rambai	jalan lintas samudra km 14,jalan emboya
+0.46639	101.50686	49	Car and motorbike	Zhou Kuang Bun	Jalan Lintas Timur KM/13
+0.46639	101.50686	50	Other places	Yayasan Tahfidz Entrepreneur Babada	Jalan Lintas Timur KM/13
+0.46639	101.50686	52	Other places	SKM HKBP Pembatuan	Jalan Lintas Timur KM/13
+0.46639	101.50686	71	Other places	Berkah Mandiri Perkasa	Jalan Lintas Timur KM/13
+0.46639	101.50686	71	Other places	Kavling Nuansa EROPA Pekanbaru	Jalan Lintas Timur KM/13
+0.46640	101.50699	16	Hotel	Perum Griya Hangtuah-Lintas Timur, Kulim-Tenayan Raya, Pekanbaru, Riau	Jalan Lintas Timur KM 13.5
+0.46640	101.50699	48	Other places	Pusat Pelatihan Perikanan Riau EDUO FARM	Jalan Lintas Timur KM 13.5
+0.46642	101.50700	27	Other places	Pesantren Al - Ikhwan Pekanbaru	Jalan Pesantren 53
+0.46649	101.51140	71	Other places	DIORA HAUZ - Daru-Daru	Jl. Daru-daru
+0.46649	101.51140	71	Other places	Tentrem Property	Jl. Daru-daru
+0.46666	101.50474	73	Car and motorbike	Mulana Motor	Jl. Pesantren
+0.46698	101.50214	2	Church	GPdI Bethany	Jl.Soekarno Hatta, Tuanku Tambusai
+0.46702	101.58850	26	Restaurant	Roda Baru	Bandar Sei Kijang
+0.46721	101.50838	28	Other places	Pesantren Al - Ikhwan Pekanbaru	Jalan Pesantren 41
+0.46730	101.53429	11	School	SD I Tahfidz Imam Bukhori	Pekanbaru
+0.46732	101.50780	34	Shop	Taman Bunga 3 Putra	Jl. Pesantren No.45
+0.46738	101.52176	57	Other places	Perumahan Griya Hangtuah	Iza Umayra, Perumahan griya hangtuah Jl. Sosial blok e no.18
+0.46750	101.58866	26	Car and motorbike	Falih Car Wash	JL.Lintas timur km 25 desa simpang beringin kec. bandar sei
+0.46753	101.51972	51	Other places	ROBI Travel pekanbaru medan	Jalan Lintas Timur 21
+0.46761	101.59481	5	Restaurant	Warung Lotek Kak Tuti	jl lintas tim
+0.46763	101.52030	17	Hotel	Perumahan Mangga Raya Residence 2	Jl. Sosial
+0.46792	101.50977	27	Government office	Kantor Lurah Pebatuan	Jalan Pesantren 45
+0.46801	101.54127	4	School	SMK Pesantren Teknologi RIAU	Kulim, Tenayan Raya
+0.46801	101.54127	53	Other places	Aquarium dan ikan hias Pekanbaru	Pasar Tangor kulim
+0.46803	101.51974	33	Other places	Toko Obat Aza	Jl. Sosial Perumahan Mangga Raya Residence 2, RT.001/RW.014
+0.46808	101.52167	72	Other places	Kos Putri Panam	JL. Sosial Panam Pekanbaru
+0.46814	101.52333	50	Other places	Naung Sepakat	Jalan Lintas Timur, Dekat Jalan Sosial
+0.46824	101.51193	59	Other places	UD Imbalan Jasa Paving Block Kulim	Arifin ahmad, Jl. Pesantren
+0.46832	101.58939	14	Shop	Optikmandiri	Jl. Lintas Timur Ukui 1 ( Samping Bank Mandiri )
+0.46832	101.58939	16	Shop	Master Pkl.Kerinci	Jln.Lintas timur Pkl.Kerinci
+0.46835	101.51966	19	Mosque	Musholla Jabal Nur	Perum. Mangga Raya No.2
+0.46850	101.52779	27	School	SD Negeri 146 Pekanbaru	Pekanbaru
+0.46864	101.58927	44	Restaurant	R.M Surya Baru	Jalan Lintas Timur
+0.46869	101.51660	33	Other places	SD Negeri 146 Pekanbaru	Pekanbaru
+0.46871	101.52068	16	Hotel	Perum Griya Hangtuah-Lintas Timur, Kulim-Tenayan Raya, Pekanbaru, Riau	Jalan Lintas Timur KM 13.5
+0.46879	101.51231	31	Car and motorbike	FEDERICO AUTOMOTIVE (Bodykit Specialist)	Jalan Pesantren 15
+0.46885	101.59055	23	School	SDN 007 Simpang Beringin	Jalan Lintas Timur
+0.46891	101.51271	53	Other places	Villa Persada Seroja	Pekanbaru
+0.46891	101.51475	52	Other places	PT. Mega Prima Pertamindo (Retester Pertamina)	Jl. Raya Lintas Timur KM 15 Kulim
+0.46901	101.58594	28	Restaurant	Sup Tunjang Ampera Kita	Jalan Maredan No.50 Simpang Beringin
+0.46906	101.51334	39	Other places	Sharil AC mobil	Pekanbaru
+0.46919	101.51084	67	Other places	Pekanbaru JUAL BELI Online - PJBO	Jl. Delima, Panam
+0.46921	101.51469	51	Other places	Bolas TANI (Toko Pertanian)	JL. Lintas Timur KM.55, Pangkalan Kerinci
+0.46923	101.51275	1	School	MI Al-Ikhwan	Jalan Lintas Timur KM/13
+0.46931	101.50886	42	Other places	Perum. Permata Bukit Raya Blok K-17	Jl. Bhakti Husada No.10
+0.46940	101.59408	8	Shop	Inaracell	Jl. Lintas Sumatera
+0.46944	101.52207	53	Other places	Naung Elok Mentangor	Jalan Sosial
+0.46946	101.51400	6	Minimarket	Lintas Pancing	Jl. Pesantren
+0.46955	101.50995	40	Other places	Mesjid Nurul Jannah Kulim Pebatuan	Pekanbaru
+0.46956	101.51353	5	Mosque	Masjid Al-Ikhwan	Jl. Pesantren No.8
+0.46957	101.51949	25	Hotel	Perumahan HCR1	Jl. Obor No.Ujung, RT.03-04/RW.14
+0.46974	101.59370	5	Government office	Kantor Desa Simpang Beringin	Jl. Kas Desa No.2012
+0.46990	101.51202	48	Other places	Agro Permata Jamur Kulim	Jalan Bakti 9
+0.47009	101.55727	17	Mosque	Masjid Imam An Nawawi	Jl. Lintas Sumatera No.KM.19
+0.47024	101.51330	49	Other places	Depot Air Minum Ro	Jalan Pesantren 2
+0.47026	101.51376	30	Car and motorbike	Studio Motor	Jl. Lintas Sumatera No.84
+0.47029	101.51337	11	Restaurant	Bakso Mas Tompel	Jl. Lintas Sumatera No.km 13 5kulim, RW.pebatuan
+0.47034	101.51396	1	Shop	Golden Ponsel	Jl. Lintas Sumatera No.km.13 No.84B
+0.47050	101.51317	8	Hospital	Puskesmas Pembantu Kulim	Jl. Lintas Sumatera No.km
+0.47050	101.53305	11	Restaurant	Gembara Coffee	Jalan Lintas Timur KM/13
+0.47063	101.53292	18	Restaurant	Rumah Makan Mulia Baru	Jl. Lintas Sumatera
+0.47064	101.53584	6	Park	Agro Wisata SCW Pekanbaru	Jl. Kadiran, Kulim, Tenayan Raya
+0.47073	101.51405	38	Shop	CCC Plants	Jalan Lintas Timur KM/13
+0.47082	101.53262	9	Mosque	Nurul Amal Mosque	jl lintas timur
+0.47098	101.50542	41	Other places	Pontren Putri Khodijah	Pekanbaru
+0.47113	101.53352	40	Restaurant	Rumah Makan Uda Sayang	Jl. Lintas Sumatera
+0.47115	101.50797	27	Mosque	Masjid Taufil Walhidayah	Jalan Berdikari
+0.47132	101.55278	9	School	SMAN 3 Tanjung Raja	Pekanbaru
+0.47136	101.53519	29	Other places	Tempat PKL atau Magang Anak Smk Multimedia, RPL, TKJ Dan Pemasaran Onl	Jalan Bukit Pasir 20
+0.47149	101.51395	2	Shop	Sky Computer Belilas	Jalan Lintas Timur 4
+0.47156	101.51398	61	Other places	Baiti jannati	Pekanbaru
+0.47157	101.51372	5	Shop	Putera Jaya Perabot	Jalan Lintas Sumatra.Km 13.5 No. 12, kelurahan Mentangor, RT
+0.47158	101.59052	36	Other places	SMAN1 Bandar Sei Kijang	Jalan Lintas Timur 25
+0.47159	101.51369	3	Minimarket	Muara Alma	Jl. Lintas Sumatera No.KM.13
+0.47181	101.53477	12	Shop	PT. Putra Riau Pratama	Jalan Lintas Timur 8
+0.47193	101.51417	62	Other places	Lady Plafon dan Interior	Jalan Lintas Timur 4
+0.47198	101.51481	37	Other places	Yayasan Hafizh Hafizhah	Gg. Anggrek IV
+0.47206	101.51338	28	Restaurant	Toko Rosa Rosi	Pekanbaru
+0.47235	101.51422	42	Other places	Praktek Drg. Haiya Aini Zaili	Jl. Lintas Sumatera No.km 13.5
+0.47242	101.52027	26	Shop	Home store daster pekanbaru	Pekanbaru
+0.47248	101.50381	68	Other places	Baba Mohamed Barazi Home	Gg. Cemara I
+0.47251	101.52490	15	Mosque	Masjid Darul Jabbar	Jl Amal
+0.47251	101.54333	32	Mosque	Masjid Al bukhori	Jalan Omega
+0.47254	101.51402	45	Car and motorbike	Cucian Mobil SInar	Jalan Berdikari
+0.47266	101.51375	9	Shop	Toko Besi dan Bahan Bangunan Kembar Jaya	WA ADMIN : O&2I5OOO6I3, Jl. Lintas Sumatera No.Km 13
+0.47267	101.54601	29	School	SDN 019 Pantai	Jl.lintas air buluh
+0.47272	101.51122	17	Church	HKBP Pembatuan Church	Gg. Berdikari II
+0.47273	101.54444	14	Restaurant	Sate Kambing Pak Sugeng	Lintas Timur Km17
+0.47275	101.53557	50	Other places	CV. interindo	jl lintas timur dpn lap bola kaki
+0.47279	101.50748	40	Other places	Perumahan Berdikari Asri - Kulim Pekanbaru	Pekanbaru
+0.47283	101.50761	53	Other places	Halal Mart An-Nur	Jalan Perum Sianok A/2
+0.47290	101.51392	50	Beauty and barber	Bu Sri Rias Pengantin	Jalan Lintas Timur 1
+0.47298	101.54316	27	Other places	Bajadiva Manufaktur	Jl. Lintas Sumatera No.Kilometer 17
+0.47301	101.54466	33	Restaurant	RM. Lembah Rasa	Jl. Lintas Sumatera No.KM. 18
+0.47306	101.51054	9	Church	Gereja Khatolik St.Michael Pembatuan Pekanbaru	Jln Pembatuan
+0.47320	101.53843	21	Government office	Bhabinkamtibmas Desa Lubuk Kembang Bunga	Pekanbaru
+0.47320	101.53843	27	School	Alharamain academy group	jl.lintas timur dan lintas barat
+0.47320	101.53843	52	Other places	Bhabinkamtibmas Desa LKS dan Silikuan Hulu	Pekanbaru
+0.47335	101.50719	39	Other places	Sekolah Tahfidz Zaid bin Tsabit	Jl. Tapanuli Ujung Pebatuan-Kulim
+0.47338	101.52328	46	Other places	Cara Minum Utsukushhii-WA 0878 9381 1922	Perumahan Tunggal Perkasa Permai 1
+0.47346	101.50218	60	Other places	Modiste Gloria	Jl. Sianok No.A/1
+0.47356	101.50130	16	Hotel	Perumahan Sianok	Jalan Sianok
+0.47369	101.51187	10	Church	Gereja Katolik Santo Michael Stasi Pebatuan	Jl. Tapanuli
+0.47377	101.52448	37	Other places	Perumahan Tunggal Perkasa Permai	Perum Tunggal Perkasa Kulim Pekan Baru Riau
+0.47397	101.52169	46	Other places	Perumahan puri taman lestari blok B 11	Perumahan puri taman lestari
+0.47398	101.54021	28	School	Panti Sosial Marsudi Putra Tengku Yuk	Jl. Lintas Sumatera No.Km, RW.15
+0.47406	101.50024	6	Mosque	Masjid Nurul Hidayah	No.4 Gd. Lt 2, Gg. Amanah
+0.47416	101.54139	59	Car and motorbike	Cipta Raya Harapan CV	Jalan Lintas Timur Km 16
+0.47418	101.54069	52	Other places	Humas Polres Rohil	Pekanbaru
+0.47419	101.51495	8	Hospital	RS Nurlima	Jl. Lintas Raya Pekanbaru - Teluk Kuantan Km. 62
+0.47447	101.54041	27	Restaurant	Rotte Factory	Jalan Lintas Timur KM 14, Kelurahan Mentangor, Kecamatan Kul
+0.47449	101.51508	27	Hospital	Klinik Vita Medika	Jl. Sekolah No.II
+0.47452	101.51460	4	Indomaret	Indomaret Tenayan Raya	Pekanbaru
+0.47466	101.51189	26	Church	Sopo Mini Hkbp Pembatuan	Pekanbaru
+0.47471	101.52126	48	Other places	Perumahan PURI TAMAN LESTARI	Pekanbaru
+0.47475	101.51460	20	Cafe	Bandrek & Sekoteng 3R	Jl. Sepakat
+0.47478	101.51613	26	Other places	SD Negeri 98 Pekanbaru	Jl. Sekolah
+0.47483	101.51277	21	Mosque	Masjid Al Hidayah	Pekanbaru
+0.47486	101.51427	8	Shop	Bebiera Baby and Kidshop	Jl. Sepakat No.05
+0.47492	101.51484	9	Shop	Toko Buku Purnama	Mentangor, Jl. Lintas Sumatera
+0.47505	101.52273	36	Government office	Perumahan Tenayan Artha Residence	perumahan tenayan artha recide,blok k4n, Jl. Amal
+0.47510	101.51554	17	Government office	Mentangor Sub-District Office	Jl. Lintas Timur
+0.47511	101.51395	16	Restaurant	Bofet belubus Sony	Jl. Sepakat
+0.47519	101.51382	9	Shop	Nadin Ponsel	Jl. Sepakat Perum MKP
+0.47519	101.51577	29	Other places	Polsek Tenayan Raya	Jl. Lintas Sumatera
+0.47519	101.52370	64	Other places	Abdillah Cctv	Pekanbaru
+0.47520	101.50811	28	Other places	SD Negeri 171 Pekanbaru	Jl. Sepakat Perum MKP No.13
+0.47522	101.51328	47	Other places	At-Taufik Photocopy	Jalan Garuda Sakti 15
+0.47523	101.52308	37	Hotel	Tenayan Artha Residence Rt 3	Pekanbaru
+0.47525	101.51411	43	Other places	Kantor Hukum Parlindungan, SH MH & Rekan	Jalan Sepakat 7
+0.47543	101.51527	36	Minimarket	Million Jaya	Pekanbaru
+0.47547	101.50172	49	School	Kampus Al-Kifayah Riau	Jl. UKA Ujung Panam Pekanbaru
+0.47554	101.55095	30	Church	GKPA Gunung Baru	Unnamed Road
+0.47555	101.51341	30	Restaurant	Nasi Goreng Ajo Mantap	Jl. Sepakat Perum MKP No.7
+0.47558	101.51508	61	Other places	PT Sapta Karya	Jl. Kapas
+0.47558	101.51565	41	Restaurant	Pecel Lele Ayam Penyet Waskito	Pekanbaru
+0.47563	101.52779	25	Government office	Perum. Putri Indah Kulim	Pekanbaru
+0.47566	101.50822	37	Other places	Perumahan MKP	Pekanbaru
+0.47567	101.50114	32	Other places	sdislamatthoibariau	Jl. Kapau sari ujung belakang perumahan lancang kuning kec
+0.47578	101.51346	14	Restaurant	Nasi Goreng & Mienas Bang Mat	Jalan Sepakat 7
+0.47579	101.51315	10	Restaurant	Ampera Salero Kito	Jl. Sepakat Perum MKP
+0.47588	101.52134	31	Mosque	Masjid Al-Mukminin	Pekanbaru
+0.47593	101.51575	41	Bank	Bank Muamalat Kantor Kas Pelalawan	Jalan Raya Lintas Timur 334
+0.47599	101.51299	29	Restaurant	Nasi Goreng D'Andi	Jln Sepakat Kulim Pekan Baru
+0.47599	101.51366	27	Other places	Harzula Parfume	Jl. Sepakat No.7 A
+0.47617	101.51295	15	Shop	GK Ponsel	Jalan Sepakat 146
+0.47622	101.50368	45	Other places	Asmara Graha Residence 1	Jl kapau sari indah / jl embun pagi
+0.47629	101.52344	67	Other places	Yayasan Madinah	Perumahan Tenayan Artha Residence 013
+0.47630	101.51260	32	Other places	MD Parfume jl.sepakat kulim	Jl. Sepakat Perum MKP
+0.47631	101.51282	43	Restaurant	Ampera Pondok Mandiri	Kelurahan Jl. Sepakat
+0.47651	101.51021	51	Other places	Studio Creative ( Huruf Timbul )	Pekanbaru
+0.47657	101.51259	33	Other places	Fajar Jaya	Jl. Sepakat Perum MKP No.9
+0.47661	101.50306	4	School	Sekolah Menengah Pertama Plus At-Thoiba Pekanbaru	Jl. Kapau Sari Ujung
+0.47671	101.50040	30	Hotel	Perum Lancang kuning	Perum Lancang kuning Jl. Amaliah No.4 No.C2
+0.47673	101.51614	30	Other places	Cendana Mart	Jl. Lintas Sumatera
+0.47679	101.50378	25	Hotel	Perumahan Raudha Bintan Lestari 2	Jl. Embun Pagi
+0.47692	101.50350	32	Restaurant	Sop & Soto Sultan Khas Deli	Pekanbaru
+0.47705	101.51221	-17	Alfamart	Alfamart Jl. Sepakat	Jl. Sepakat Perum MKP
+0.47706	101.51800	14	Market	Pasar Tangor	Jl. Lintas Timur, Kel. Sail, Kec. Tenayan Raya
+0.47708	101.51189	7	Restaurant	Bakso Pada Suka 2	Jl. Sepakat
+0.47715	101.51208	28	Beauty and barber	Mawar Salon dan Kosmetik	Jl. Sepakat Perum MKP No.144
+0.47719	101.51223	7	Cafe	KOPI AREN bang hotman	Jl. Sepakat
+0.47719	101.51669	31	Shop	Tenayan Jaya Keramik	AH25
+0.47725	101.51199	3	Church	GPT Kristus Gembala Pekanbaru	Jl. Sepakat No.144
+0.47734	101.50885	16	Hotel	Perumahan Griya Sepakat	Jalan Sepakat, Tengkerang Timur
+0.47741	101.51118	32	Other places	Green Hill Resort City Pekanbaru	Jalan Sepakat 3
+0.47741	101.51118	68	Other places	Hukum untuk masyarakat	Jalan Sepakat 3
+0.47756	101.51180	59	Beauty and barber	Salon Waya	Jl. Sepakat
+0.47766	101.50935	43	Other places	Kompleks Mutiara Kulim Permai	Jalan Sepakat
+0.47769	101.52161	27	Park	Agro Wisata PELANGI	Jl. Lintas Sumatera
+0.47783	101.51982	39	Beauty and barber	Pangkas Rambut FWK	Gg. Mahoni
+0.47789	101.51086	6	Mosque	Masjid Al-Muttaqin	Jl. Sepakat Perum MKP
+0.47793	101.51128	50	Other places	Perumahan MUTIARA KULIM PERMAI	Jl. Sepakat
+0.47795	101.51781	37	Other places	Perumahan Tunggal Perkasa Permai	Perum Tunggal Perkasa Kulim Pekan Baru Riau
+0.47800	101.51145	67	Other places	Qashidah sholawat	jl sepakat
+0.47800	101.52785	43	Shop	Master Solution Pekanbaru	SPORT MTR, Mentangor, Jl. Yung Tiar blok b210
+0.47803	101.52862	48	Other places	Bengkel Las Malik	Jalan yung tiar perumahan Mutiara Tenaya Raya, Gg. Damai Blk
+0.47809	101.51102	7	Shop	AJ Perfumery	Depan TK An Namirih, Jl. Sepakat
+0.47811	101.51489	30	Restaurant	RM. Makan Sepakat	Jalan simpang sepakat
+0.47826	101.59929	42	Other places	Di Kantor Timbangan Pt. Sumber Budi Agung	Pt. Sumber Budi Agung
+0.47829	101.51784	5	Hospital	Klinik Permata Ibu	Jl. Lintas Sumatra No.55a
+0.47831	101.51126	46	Car and motorbike	melfa yamaha	jl sepakat kulim
+0.47831	101.51126	71	Other places	𝐏𝐫𝐨𝐩𝐞𝐫𝐭𝐲 𝐁𝐈𝐍𝐩𝐤𝐮	Jalan Sepakat Panam
+0.47874	101.51054	9	School	PKBM Tahfizh At Tamam	Depan Gerbang Perumahan BMP, Jl. Sepakat No.1., Kel
+0.47874	101.51841	2	Mosque	Masjid Tarbiyah Islamiyah	Jl. Tarikat Kelurahan Mentangor
+0.47880	101.51871	69	Other places	Green Harvest Villa	jl lintas pekanbaru jambi
+0.47889	101.51041	69	Other places	Sewa Laptop Pekanbaru Betabisnis - 0878 9381 1922	Jalan Sepakat 160
+0.47890	101.52784	52	Other places	Perumahan Mutiara Tenayan Raya	Pekanbaru
+0.47917	101.50499	35	Shop	Fadla Hijab	FADLA HIJAB
+0.47932	101.51023	34	Pharmacy	Apotek Uun Farma	Jl. Sepakat Perum MKP
+0.47956	101.51036	32	Car and motorbike	Hary naga motor	Jl. Sepakat Perum MKP
+0.47958	101.52229	67	Other places	Mulya Sutedja	Perumahan Griya Permata Kulim F/9
+0.47974	101.52833	3	Mosque	Masjid Al Bachtiar	Perumahan Mutiara
+0.47980	101.50024	5	School	Sekolah Dasar Muhammadiyah 07 Terpadu	Komplek Pendidikan Muhammadiyah, Jl. Kapau Sari IX Blok B1 N
+0.47983	101.50986	21	Mosque	Masjid Ar-Raudah	Jl.Sepakat
+0.47994	101.54490	26	School	SD Negeri 44 Pekanbaru	Pekanbaru
+0.48004	101.50996	8	Shop	Zee Gorden	Jl. Sepakat Perum MKP
+0.48005	101.54504	4	School	TK SD MI Miftahunnajah	Jalan Kulim 6
+0.48006	101.50990	5	Restaurant	Miso Mie Ayam Bude Sepakat	Jl. Sepakat
+0.48036	101.52267	28	School	Smart Kids Centre	Griya Permata Kulim No.E21
+0.48045	101.50928	43	Other places	Bengkel Las WIEKIENDRA	Jl. Sepakat Perum MKP
+0.48048	101.50959	33	Pharmacy	Apotek YEKANA dan praktek dr. erigo	Jl. Sepakat
+0.48065	101.50909	52	Other places	Praktek Dokter Erigo	Jl. Sepakat
+0.48073	101.50894	26	Restaurant	Bakso Urat Dan Mie Ayam Marvel Harapan	Pekanbaru
+0.48075	101.50747	42	School	Nalar Press Indonesia	Jalan Karet 100
+0.48081	101.52688	50	Other places	Perumahan mutiara tenayan raya blok c 13	Jl. Yung Tiar
+0.48102	101.50898	36	Shop	717 PONSEL	Jl. Sepakat, RT.4/RW.30
+0.48106	101.51032	50	Other places	RAJA BUAH	perum bukit mutiara permai no 31 blok i rt 01 rw 14 kel sial
+0.48108	101.50855	50	Other places	Sepakat Regency 2 Pekanbaru	Jalan Sepakat
+0.48127	101.51112	57	Other places	Harga Sewa Laptop untuk Pribadi di Pekanbaru - WA 0878 9381 1922	Jalan Bukit Pasir D/11
+0.48131	101.51106	34	Sport	SOP Subarashi dan Utsukushhii	Perumahan Bukit Mutiara Permai1 Blok D20, Kulim, Kecamatan T
+0.48132	101.51110	51	Other places	Sewa Laptop Terdekat di Pekanbaru, WA 0878 9381 1922	Jalan Bukit Mutiara III D/20
+0.48132	101.51794	8	School	TK Kastira Foundation	Jl. Ikhlas
+0.48145	101.51104	11	School	Kursus Internet Marketing Pekanbaru	Jl. Bukit Pasir Perum BMP 1 No.Blok D20
+0.48146	101.51104	9	School	Training Digital Marketing Pekanbaru	Jl. Bukit Pasir Perum BMP 1 Blok D20 Kulim, Tenayan Raya
+0.48151	101.51097	3	Shop	Sewa Proyektor & Sewa TV Pekanbaru	28286, Jalan Sepakat No.152, Tengkerang Timur, Tenayan Raya
+0.48159	101.51096	27	Cafe	Kopi Lelaki Terbaik	Kulim Pekanbaru
+0.48161	101.50942	57	Other places	Bengkel Las Nizzar	Jl. Sepakat Jl. Bukit Pasir
+0.48169	101.51938	13	Mosque	Masjid Nurul Hijrah	Jalan Lintas Timur 22
+0.48171	101.50482	32	Mosque	Musholla Al - Mujahidin	Pekanbaru
+0.48173	101.51305	34	Hotel	Perumahan Bukit Mutiara Permai 1	Pekanbaru
+0.48174	101.51621	31	Other places	Kampoeng Rabbit	Jalan Kenanga 34
+0.48185	101.51057	43	Other places	Manfaat Utsukushhii AFC - WA 0878 9381 1922	Jalan Bukit Pasir 2
+0.48190	101.50979	53	Other places	UD Istiqomah	jalan bukit jamin
+0.48197	101.50602	14	Restaurant	Donat De Asla	Jalan Gunung Bungsu Gg. Petak 8
+0.48211	101.51498	11	Mosque	Masjid Darul Jannah	Jalan Kenanga ujung Tenayan Raya Pekanbaru, Riau
+0.48212	101.51604	64	Other places	PT Devolsku Teknologi Digital	Perum BMP2, Jl. Kenanga Blk. B No.24
+0.48215	101.50459	33	Government office	Perumahan Cendana 3	Jl. Bukit Barisan
+0.48236	101.51684	35	Car and motorbike	Mekanik mobil on google	jalan kenanga tenayanraya
+0.48241	101.51170	25	Mosque	Mesjid Baitul Makmur	Perum Bukit Mutiara Permai 1, Jl. Bukit Pasir No.78 Blok C
+0.48243	101.50818	14	Mosque	Masjid Ar-Rahman	Jl. Bukit Rahayu
+0.48247	101.52040	17	Church	Paroki Santo Petrus Kota Batak	Jalan Lintas Timur 22
+0.48247	101.52040	37	Other places	Mesin MAR-C	Kampar
+0.48250	101.52039	18	Park	STP Riau - Riau Science Techno Park	Pekanbaru
+0.48250	101.52039	18	School	Pp Daarut Taukhid almaktub	Jalan Lintas Timur 22
+0.48250	101.52039	29	Shop	Es Krim Woouuw Pekanbaru	Jalan Lintas Timur 22
+0.48250	101.52039	32	Car and motorbike	Fortuna motor - Pekanbaru	Jalan Lintas Timur 22
+0.48253	101.52415	28	Mosque	Musholla Nur Aisyah	Jl.budi luhur GG musholla, Kel mentangor
+0.48257	101.51789	11	Government office	Perumahan Arima Garden	Unnamed Road
+0.48261	101.50409	34	Other places	BSC BTel Pekanbaru	Jalan Bukit Barisan
+0.48266	101.50728	39	Other places	Rimbun Djaya Toko	Jalan Sepakat 12
+0.48266	101.50728	52	Other places	Rumah pekanbaru rcp	Jalan Sepakat 12
+0.48284	101.50745	7	Shop	Aroma Jaya Perfumery	Jl sepakat, pematang kapau, tenayan raya
+0.48295	101.50815	17	Government office	Media Center Pemkab Pelalawan	Pekanbaru
+0.48295	101.50964	62	Other places	Defa Farm	Gg. Buntu
+0.48297	101.52770	72	Other places	Service AC pekanbaru	jl Budi luhur , Kel mentangor, kec. kulim
+0.48312	101.52019	66	Other places	Bidan Heny	Jl. Lintas Sumatera
+0.48316	101.52058	15	Shop	Toko Beras Azzam	Pekanbaru
+0.48318	101.50624	30	Hotel	Villa Green Gading Asri	Unnamed Road
+0.48320	101.50743	31	Car and motorbike	Showroom Bagus Motor Sepakat	Pekanbaru
+0.48320	101.50824	24	Hotel	Ratu Mutiara Cluster	Pekanbaru
+0.48323	101.51541	0	School	Junior High School 26 Pekanbaru	Jl. Kenanga
+0.48333	101.50218	52	Other places	Permata Bukit Residence	Jl. Bukit Barisan
+0.48339	101.50384	20	Mosque	Masjid Jami'atun Najah	Jl. Bukit Barisan No.169e
+0.48339	101.53564	9	School	SMAIT Al -Ittihad Pekanbaru	Komplek masjid Ittihad Rumbai Pekanbaru
+0.48341	101.50684	31	Travel	Mitra Raun Wisata	Jl. Sepakat No.7
+0.48343	101.50684	24	Restaurant	Bakso Jumbo Mawar Sakti	Komplek Ruko 17, Jl. Sepakat Pintu Kelurahan
+0.48352	101.52765	20	Government office	Kantor Camat Tenayan Raya	Jalan Budi Luhur No. 1, Kulim, Tenayan Raya
+0.48358	101.50699	51	Other places	Harzula Parfume Kulim	Jalan Sepakat 9
+0.48359	101.50179	27	Church	GPdI El-Jireh Pekanbaru	Jl. Bukit Barisan
+0.48363	101.50879	5	Clinic	Pondok Pesantren Rehabilitasi Abuya Abdul Manaf	Jalan Seroja 5
+0.48370	101.50255	34	Car and motorbike	Dragon carwash	Jl. Bukit Barisan
+0.48370	101.52710	27	Other places	Puskesmas Tenayan Raya	Jl. Budi Luhur
+0.48382	101.50546	7	Shop	Boss Ponsel	Jl. Bukit Barisan
+0.48382	101.52851	52	Other places	Perumahan Mutiara Tenayan Raya	Pekanbaru
+0.48388	101.50361	38	Other places	Perumahan Nagoya Block F Nomor 4	Perumahan Nagoya, Jl. Bukit Barisan No.4 Block F
+0.48389	101.51056	15	Hospital	RB Bukit Rahayu	Jalan Bukit Rahayu
+0.48398	101.50469	15	Gas station	Spbu 13282604 Jl.bukit Barisan Pku	Jl.Bukit Barisan, Tangkerang Timur
+0.48400	101.50610	53	Other places	Bengkel motor amanah	Pekanbaru
+0.48400	101.50661	1	Shop	Toko Bangunan Lisan Keramik	Jl. Sepakat No.125
+0.48402	101.50660	69	Other places	Melankonia House Property	Jalan Sepakat 99
+0.48404	101.52045	51	Other places	Bolas TANI (Toko Pertanian)	JL. Lintas Timur KM.55, Pangkalan Kerinci
+0.48406	101.50665	21	Restaurant	RM Ikan Bakar Musaza M	Jalan Sepakat
+0.48410	101.50028	21	School	TK Barokah	Jl. Bukit Barisan No.1E
+0.48412	101.50952	24	Mosque	Masjid Ar-Rahman	Jl. Bukit Rahayu
+0.48415	101.52030	8	Pharmacy	Apotek Cahaya Farma	Jl. Lintas Sumatera
+0.48416	101.50665	5	Shop	SEPAKAT	JL. SEPAKAT KEL. KULIM, KEC. TENAYAN RAYA KOTA PEKANBARU
+0.48416	101.52524	27	Shop	Batu bata kulim	Jln Budi luhur kulim, tenayan raya
+0.48416	101.52524	38	Restaurant	ud nabil	jln Budi luhur
+0.48416	101.52524	64	Other places	Jual Rumah Murah Pekanbaru Dan Sekitarnya	Jl.budi luhur
+0.48416	101.52524	70	Other places	ZZH AC Service	jl budi luhur
+0.48429	101.50005	33	Other places	Pelangi Advertising	Jl. Bukit Barisan
+0.48438	101.50674	19	Restaurant	JayaBarokah Aqiqah	Jalan Soekarno Hatta 1
+0.48441	101.52058	38	Restaurant	Santan Segar	Jl. Lintas Sumatera
+0.48449	101.52736	33	Other places	SDN 142 Pekanbaru	JL.Budi Bhakti Kecamatan Tenayan Raya
+0.48451	101.50615	35	Car and motorbike	Amanah Tiga Dara Motor	Jl. Bukit Barisan ujung No.99
+0.48453	101.51304	44	Other places	PT Moia Servindo Pratama Rapidkill Pestcontrol	Komplek BMP I Tahap II Blok i 14, RT.001/RW014
+0.48455	101.50909	24	Hotel	Ratu Mutiara Cluster	Pekanbaru
+0.48458	101.51167	29	Other places	Haaz Farm	Unnamed Road
+0.48461	101.51180	69	Other places	kuil kencana G 35	blok G Perumahan, Jl. Komp. BMP I No.35, RT.002/RW.014
+0.48461	101.52058	69	ATM	Rila BRIlink	Jl. Lintas Sumatera No.258, RT.4/RW.30
+0.48468	101.50679	19	Cafe	Ujik Cakwe Dan Bolang Baling	Jl. Singgalang
+0.48483	101.52017	10	Restaurant	Pasar Tangor	"Jalan Lintas Timur, Kel. Sail, Kec. Tenayan Raya"
+0.48483	101.52017	9	Restaurant	Pasar Tangor	Jalan Hangtuah Ujung
+0.48488	101.53029	43	Shop	Fery Betta farm	Jl. Ncik Hasnah No.8
+0.48492	101.50453	8	Hotel	White House of Muhammad Zaki	Bukit Barisan
+0.48494	101.52287	45	Other places	Luhur Cipta Residense	Jl. Budi Luhur
+0.48525	101.51219	26	Mosque	Musholla At Tawun	Perum Bukit Mutiara, Permai I
+0.48548	101.51643	42	Other places	Nabilla Berkah residence blok A no 15 (shakila)	Jl. Kenanga
+0.48568	101.50756	48	Other places	Stable Ikhwan Pekanbaru	Jl. Singgalang V No.313
+0.48573	101.52052	66	Other places	VILLA Akasia Asri-2	Jalan Budi Luhur 1
+0.48598	101.50602	32	Other places	Cuci Karpet	Jl. Singgalang No.8C
+0.48600	101.50600	48	Other places	Villa Zaitun	Jalan Singgalang 8
+0.48606	101.53660	32	Other places	Berkah Bata Kulim	Jalan Budi luhur, Kel. Tuah Negeri , Kecamatan Tenayan Raya
+0.48607	101.52048	41	Restaurant	Rumah Makan Dendeng Lambok	Jalan Hangtuah KM 11 Simpang Tangor Pasar Minggu
+0.48622	101.52596	54	Other places	Perumahan Bakti Cipta Residence Blok L No.13	Perumahan bakti cipta residence, Jl. Budi Luhur kel. Sialang
+0.48624	101.50915	24	Shop	AB Computer	Bukit Permai Residence, Jl. Singgalang V Jl. Kp. Baru No.A8
+0.48636	101.51100	72	Other places	Fadhyra Percetakan	Gg. Saudara
+0.48652	101.51969	30	Shop	Air Tawar	Jl. Lintas Sumatera
+0.48674	101.50593	6	Mosque	Masjid Al Jami'ah - Jalan Singgalang	Jl. Singgalang
+0.48685	101.51924	20	Mosque	Masjid Al-Mustaqim	Jl. Lintas Sumatera No.km12
+0.48720	101.50639	33	Other places	SD Negeri 116 Pekanbaru	Jalan Singgalang 7
+0.48723	101.50523	13	Sport	Pusat Latihan Berkuda Ikhwan	Jalan Singgalang V 313
+0.48723	101.51936	40	Restaurant	Nasi Uduk Goreng	Asian Highway No.25
+0.48735	101.53212	2	School	Paud Cahaya Bunda	Jalan Budi Luhur 45
+0.48738	101.51830	29	Shop	Baiduri's Market	Jl. Kenanga hangtuah ujung rumah pertama sebelah kiri
+0.48747	101.50472	23	Sport	Lapangan Sepak Bola Singgalang	Jl. Singgalang No.6
+0.48756	101.50541	35	Other places	installaptoppekanbaru	Jalan Singgalang 7
+0.48756	101.50541	59	Other places	Rizky - PJK3 Sepakat Safety	Jalan Singgalang 7
+0.48759	101.50513	49	Car and motorbike	Adrian Motor	Riau Cemerlang 1
+0.48763	101.50510	28	Car and motorbike	Klinik Motor pekanbaru	Jl. Singgalang Kelurahan No.33
+0.48780	101.51324	18	Shop	Alfiza_Store	Jalan Blok D 8
+0.48783	101.51642	40	Other places	Perumahan griya sakinah indah garden	Pekanbaru
+0.48821	101.50441	35	Government office	Villa Singgalang Permai	Jalan Singgalang 4
+0.48821	101.51368	13	School	Ra Al-Musthafawiyyah	Jalan Kampung Baru 8
+0.48842	101.51665	40	Other places	abduls6772	Jalan Lintas Timur 2D
+0.48845	101.51801	5	Restaurant	Ampera Berkah	Jl. Lintas Sumatera No.Km.11
+0.48850	101.50443	28	School	C9 International School	Jl. Singgalang (Alamayang) depan Lap. Bola Kaki-Pekanbaru
+0.48850	101.50912	21	Hotel	Perum Yesti Graha I	Jl. Singgalang VI
+0.48865	101.51265	45	Hotel	kertasbekas.pku (Jual Beli Kertas Bekas)	Perumahan Yesti Graha 3, Jl. Kp. Baru
+0.48866	101.50778	72	Other places	Mahmudah Aqiqah Pekanbaru	Jl. Singgalang 7
+0.48870	101.50128	59	Other places	HOM Estate	Jalan G. Kidul, Jl. Bukit Barisan Street No.30, RT./RW/RW.:
+0.48873	101.51808	59	Other places	Penjahit Rifandi	Jl. Hang Tuah
+0.48892	101.50285	52	Other places	Peumahan Citra Singgalang Permai	Jalan Singgalang
+0.48913	101.54300	38	Restaurant	Kedai harian WAHYU	Pekanbaru
+0.48929	101.50329	32	Shop	Attaro Art	Perum Citra Singgalang Blok B No. 2, Jl. Singgalang
+0.48937	101.50354	35	Other places	Citra Garden Pekanbaru	Jl. Purwodadi, Subrantas - Panam, Pekanbaru
+0.48953	101.51066	30	Other places	Bengkel Las Karya Jaya Abadi	Jl. H. Ismail
+0.48965	101.51672	18	Shop	Hawai Lintas Timur	DI DEPAN HAWAI KULIM LINTAS TIMUR
+0.48976	101.51701	2	Restaurant	Hawaii Swalayan & Busana	Jl. H. Ismail No.8 Blok D
+0.48984	101.51731	49	Other places	Halte Simpang Jengkol 2	Pekanbaru
+0.49011	101.50337	16	Shop	Bordir Komputer Pekanbaru	Jalan Singgalang 4
+0.49011	101.50337	3	Shop	Anggun Busana Shop	Jl. H. Imam Munandar (Depan Jl. G. Papandayan)
+0.49011	101.50337	45	Other places	SMK Broadcast Wanatama	Jalan Singgalang 8
+0.49016	101.53278	52	Other places	Batu bata super	Jl. Budi Luhur Gg. Budi Agung
+0.49023	101.51617	71	Other places	INDO Therapy	Jl. Kp. Baru No.4
+0.49025	101.51492	14	Mosque	Mesjid Jami' Imam Abu Daud	Jalan Kampung Baru
+0.49029	101.50333	46	Other places	Permata Gadai	Jl. Singgalang (Samping Alamayang)
+0.49033	101.50347	44	Travel	Kantor Mentari Express	Jl. Singgalang
+0.49039	101.50363	10	Restaurant	Pt Bertuah Garda Nusantara	Jl. Singgalang No.42
+0.49087	101.51732	22	Restaurant	Perumahan Kulim Buana Indah	buana indah, Jl. Lintas Sumatera perumahan No.1 blok A
+0.49101	101.51984	8	Shop	Grosir Parfum Aisyah	Jalan Simpang Jengkol 21
+0.49111	101.51403	59	Other places	Perumahan Green Village Berlian A09	Pekanbaru
+0.49123	101.51582	54	Other places	Pt. Parit Padang Global, Pekanbaru	Jl. Lintas Sumatera No.308, RT.4/RW.30
+0.49157	101.52402	31	Shop	Rumah Hijab Chans	Perumahan Nuansa Kulim Indah Blok C9 Blok C No. 9, Jl. Simpa
+0.49167	101.52260	25	Restaurant	Cikapunduang	Jalan Simpang Jengkol 4
+0.49167	101.52260	25	Shop	Gesti Ponsel	Jalan Muara Takus 2
+0.49180	101.52389	68	Beauty and barber	Nail Art Pekanbaru	Jl. Simpang Jengkol
+0.49209	101.50051	25	Park	Alam Mayang Park	Jl. Imam Munandar taman rekreasi alamayang No.depan
+0.49227	101.51530	15	Shop	Puyuh ireng	jalan lintas timur /jalan sari
+0.49228	101.51531	17	Shop	Jilbab Lima Saudara Sorek	jalan lintas timur , depan pasar modern sorek satu, pangkala
+0.49236	101.51472	21	School	Pendidikan Anak Usia Dini-PAUD Pancaran Kasih	Jl. Budi Makmur, Kel. Tuah Negri, Kec. Tenayan Raya
+0.49236	101.51472	28	School	Lembaga Kajian Indonesia (Lki)	Jl Kapausari - Amanah Gedung Lt 1 No. 2 Tenayan Raya
+0.49236	101.51472	45	Shop	Zevya Hantaran	Kec. Tenayan Raya
+0.49251	101.51491	39	Other places	Putra Riau Pratama PT	Jalan Lintas Timur 8
+0.49430	101.51391	42	Car and motorbike	Hamparanorion Hasiloptimal	Jalan Lintas Timur
+0.49436	101.50532	51	Other places	Karunia jaya reklame	Jalan Bukit Pasir 5
+0.49451	101.50270	10	Shop	UPR Mina Sepakat Jaya II	Jl. Singgalang
+0.49462	101.50564	29	Beauty and barber	Amoorea Sabun Herbal	Jalan Bukit Pasir 18
+0.49467	101.50577	46	Other places	Agen Gula Merah Pekanbaru, WA 0878 9381 1922	Jalan Bukit Pasir 3
+0.49507	101.50519	51	Other places	0878 9381 1922 - Rental Toa Megaphone Pekanbaru	Jalan Bukit Pasir 3
+0.49524	101.50203	54	Other places	Theo Farm Sk8	Jalan Singgalang 2
+0.49543	101.51262	15	Government office	Polsek Tenayan Raya	jl. lintas timur
+0.49543	101.51262	52	Other places	Natra Teknik	jl. lintas timur
+0.49547	101.51057	70	Other places	Sialang Sakti Residence	Jl. Singkong
+0.49583	101.50336	18	Mosque	Masjid Nurul Fitrah	Pekanbaru
+0.49585	101.51170	39	Sport	Laga Futsal Pekanbaru	Jalan Hang Tuah Ujung, Sail, Tenayan Raya
+0.49587	101.50224	50	Car and motorbike	Dirga Auto Service	Pekanbaru
+0.49588	101.50175	16	Restaurant	Bakaran Seafood Aini	Jalan Hang Tuah
+0.49590	101.50060	51	Other places	Konter Layanan Gadai BSM Harapan Raya	Jl. H. Imam Munandar No. 8
+0.49590	101.50198	27	Restaurant	Ayam Penyet Pemuda	Jalan Harapan Raya
+0.49594	101.50478	50	Other places	Elangnusa Cctv	Jalan Bukit Pasir 3
+0.49599	101.50128	54	Other places	Alamayang	Jl. Alam Mayang
+0.49608	101.50149	6	Sport	Fast Gym Pekanbaru	Jl. Imam Munandar / Harapan Raya (Sebelum Alam Mayang)
+0.49609	101.50086	17	Restaurant	Pancake Durian Pelangi Pekanbaru	TOMOT FROZEN FOOD
+0.49609	101.52636	49	Other places	infoPKU Office	Perumahan Satya
+0.49615	101.50031	33	Restaurant	Nasi Uduk Teleng Ria	Pekanbaru
+0.49616	101.50117	34	Other places	QuazoneWaterindo	jl. imam munandar dekat alamayang depan kampus prima
+0.49617	101.50060	26	Restaurant	Jurman fanjalaki ngolu	Pekanbaru
+0.49619	101.50163	3	Sport	Zahri Fitness Pekanbaru	Jl. Harapan Raya (Simp. lampu Merah Kelapa Sawit)
+0.49619	101.50175	23	Shop	Meubel Cipta Baru	Jalan H Imam Munandar 119
+0.49621	101.50093	10	Health	Klinik Pratama Meccadina	Jl. Harapan Raya No.Ujung
+0.49623	101.50178	6	Pharmacy	Apotek Makmur Jaya	Jl. Imam Munandar
+0.49629	101.50128	31	Restaurant	Sarapan Pagi Sego Yellow	Pekanbaru
+0.49632	101.53979	41	Other places	Kingtech Mesin Tepat Guna	Jl.sawit/pembangunan rt.02 rw.02 kel
+0.49633	101.50075	27	Other places	Bintang Property	Petrotec Air Power PT H Imam Munandar, Jalan Harapan Raya 41
+0.49635	101.50130	15	Restaurant	Barokah Seafood	Jalan Hang Tuah
+0.49637	101.50071	20	Restaurant	nasi uduk barokah	Jl. Lintas Sumatera
+0.49647	101.50143	7	Cafe	Alhawa Juice Cappucino Cincau	Jalan Imam munandar No 3 depan Alam Mayang
+0.49660	101.50893	29	Other places	Rumah Jamur Nando	H. Imam Munandar Ujung, Jl. Singkong No.3
+0.49662	101.50021	25	School	Smp Bukit Raya	Pekanbaru
+0.49667	101.50369	27	Shop	Alam Bibit	Jalan H Imam Munandar
+0.49671	101.50616	49	Car and motorbike	Bengkel Blue white	Jl. Semanggi Jl. Harapan Raya
+0.49686	101.51193	14	Mosque	mesjid Raya Kel Sail	Pekanbaru
+0.49696	101.50436	5	Shop	Rumah Hewan Pekanbaru	Jl. Imam Munandar Jl. Harapan Raya
+0.49705	101.50449	53	Other places	PT. Panca Duta Utama Riau	jalan harapan raya
+0.49709	101.50565	14	Shop	Ujang. Car audio	Pekanbaru
+0.49732	101.50781	50	Other places	Perumahan Griya Bukit Indah	Jl. Bukit Indah
+0.49762	101.50163	68	Car and motorbike	MAG Carwash	Jl. Sekuntum
+0.49780	101.52385	27	Other places	Pondok Pesantren Putri Khodijah	Jl. Simpang Jengkol Jl. Perjuangan Indah
+0.49797	101.54713	52	Mosque	Masjid al Barokah	Pekanbaru
+0.49803	101.50565	53	Other places	Ibadurrahman Pekanbaru Official	Jalan H Imam Munandar 304V
+0.49812	101.53712	45	Other places	Batu Bata Hijrah	Jalan damai
+0.49858	101.50362	53	Other places	The Winner Architect	Jl. Anak Bangsa No.5
+0.49869	101.51144	28	Car and motorbike	C7 Auto Service	Samping Halte Primadona, Jl. Hang Tuah Ujung
+0.49874	101.51189	13	Shop	Toko Bangunan Delly Bersaudara	Jl. Lintas Sumatera
+0.49876	101.51183	8	Travel	Halte Primadona 2	Jalan Lintas Timur
+0.49886	101.50353	17	School	RA/TK & MDTA Anak Bangsa	Jln Sekuntum
+0.49909	101.50244	7	Shop	Baru Jaya Jati	Jl. Sekuntum
+0.49941	101.51114	54	Other places	333 Records	Kuda Laut Street Number 99, Tenayan raya sub-district, Tangk
+0.49949	101.51108	40	Other places	SD Negeri 001 Kandis	Jalan Lintas Pekanbaru - Duri, KM. 73 Kandis
+0.49960	101.50268	14	Restaurant	Bakso Pop 5 Pekanbaru	Jl. Sekuntum
+0.49961	101.50290	28	Restaurant	Dapoer PUGI	Jalan Sekuntum 127
+0.49965	101.50348	17	Restaurant	Kuliner pekanbaru	Jalan Taskurun, Kec. Marpoyan Damai, Tangkerang Tengah, kota
+0.49966	101.50346	27	Shop	Ruqayyah Shop	RD Design Art\nFGX2+QC2, Sail, Kec. Tenayan Raya, Kota Pekan
+0.49971	101.50863	31	Car and motorbike	Dody Auto Service	Jl. Harapan Raya No.Ujung
+0.49983	101.50239	11	Shop	Aba Tanjak	Jl. Sekuntum, Perum, Jl. Melati Perum Pd. Mayang No.11 Blok
+0.50000	101.50764	20	Gas station	Spbu 14282630	Jl. Lintas Sumatera

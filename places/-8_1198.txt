@@ -1,0 +1,367 @@
+-0.70036	119.84795	36	Shop	Tb. Umi Paraikatte	Jl. Tolitoli - Palu
+-0.70186	119.85376	8	School	SMP Negeri 17 Palu	Jl. Adyaksa
+-0.70189	119.85183	29	Restaurant	Chen's Kitchen	Lorong Adhyaksa
+-0.70204	119.84902	31	Other places	Lambagu Pantoloan	Donggala
+-0.70236	119.85866	61	Other places	PT Eboni Bintang Rejeki	Palu
+-0.70280	119.84599	37	Other places	Binangga Lambagu	Donggala
+-0.70348	119.85281	14	Hotel	Compleks Perumahan Pt Pelindo Cab Pantoloan	Compleks Perumahan PT Pelindo Cab.Pantoloan
+-0.70428	119.85053	10	Government office	Kantor Kelurahan Pantoloan	Palu
+-0.70465	119.85122	6	Hospital	Puskesmas Pantoloan	Pantoloan Tawaeli
+-0.70528	119.85487	43	Other places	Pantoloan Lapangan	Pantoloan Tawaeli
+-0.70609	119.85165	5	School	SD Inpres 14 Pantoloan	Jln Latantu No.255
+-0.70652	119.85362	25	Other places	Citra Laundry Outlet Pantoloan	Jl. Tolitoli - Palu
+-0.70717	119.85565	17	Beach	Pantai Tpi Pantoloan	Pantoloan
+-0.70728	119.85481	34	Shop	Gio Cell Pantoloan	jl. trans, Pantoloan - Toli Toli
+-0.70767	119.85568	16	Restaurant	Warung gado gado mamake	Jalan Baiya
+-0.70770	119.85579	30	Restaurant	Warung Makan Mas Azam	Jalan Baiya
+-0.70795	119.85323	17	Beach	Pantai Tpi Pantoloan	Pantoloan
+-0.70799	119.85675	32	Cafe	Kedai Es Teler 73	Depan pelabuhan
+-0.70805	119.85765	16	Government office	Kantor Kesehatan Pelabuhan Palu	bahari
+-0.70819	119.85348	11	Mosque	Mesjid Jami' Pantoloan	Jl. Makagili
+-0.70836	119.85766	45	Other places	PT. Raja Madika Wisata	Jl. Bahari No. 354 (depan pintu gerbang pelabuhan pantoloan)
+-0.70840	119.85651	42	Other places	Terminal Petikemas Pantoloan	Kompleks Pelabuhan Pantoloan
+-0.70844	119.85699	52	Travel	Pelabuhan Peti Kemas Pantoloan	Jalan Samudera Pantoloan
+-0.70845	119.85793	2	Bank	Bank Bni Pantoloan	Jl. Tolitoli - Palu
+-0.70846	119.85637	42	Other places	Site Office Pt. Equiport	Jalan Samudra 2 23
+-0.70870	119.87859	37	Other places	Binangga Mangu	
+-0.70874	119.85770	13	Mosque	PT Pelindo IV Cab. Pantoloan (Persero)	JL. Samudra Pantoloan
+-0.70877	119.85751	33	Other places	Port Of Pantoloan-palu-sulteng	jln.trans sulawesi
+-0.70899	119.85771	42	Other places	PT Pelabuhan Indonesia IV Persero	Jl. Raya Pelabuhan
+-0.70906	119.85165	25	Beach	Pantai Wisata Pantoloan	Pantai Wisata, Jl. Makagili
+-0.70906	119.85165	25	Beach	Wisata Pantai Pantoloan	Pantai Wisata, Jl. Makagili
+-0.70914	119.86114	43	Other places	MIN 2 Kota Palu	Jl. Samudera No. 02 Pantoloan
+-0.70957	119.86015	24	Mosque	Masjid Al Ikhlas Pantoloan	Palu
+-0.70979	119.85931	28	School	SD Inpres 13 Ova Pantoloan	Palu
+-0.71012	119.86024	7	Restaurant	RM. Sari Rasa	Jl. Tolitoli - Palu
+-0.71018	119.86067	42	Other places	Kantor Pengawasan dan Pelayanan Bea dan Cukai Tipe Madya Pabean C Pant	Jl. Raya Pelabuhan
+-0.71049	119.87361	13	Restaurant	PT Hong Thai International	Baiya,tawaeli Sulawesi Tengah
+-0.71050	119.85792	41	Other places	Kantor Kesyahbandaran Dan Otoritas Pelabuhan Pantoloan	Palu
+-0.71051	119.86011	37	Other places	PT. Toloan	Jl. Bahari No.5, RT./RW/RW.001/001
+-0.71059	119.85966	61	Other places	PT Meratus Line	Palu
+-0.71069	119.85399	48	Other places	Port Of Pantoloan	pantoloan
+-0.71086	119.85855	39	Other places	𝘗𝘦𝘭𝘢𝘣𝘶𝘩𝘢𝘯 𝙋𝙖𝙣𝙩𝙤𝙡𝙤𝙖𝙣	𝑷𝒂𝒏𝒕𝒐𝒍𝒐𝒂𝒏
+-0.71097	119.86448	4	Church	Gpid Bahtera Pantoloan	Pantoloan North Palu
+-0.71104	119.85734	15	Government office	Komplek Bea Cukai Pantoloan - Palu Utara, Sulawesi Tengah	Palu
+-0.71121	119.85870	30	Other places	PT Bumi Sarana Utama	Pantoloan - Balikpapan
+-0.71160	119.86148	10	Government office	Karantina Pertanian Pantoloan	Jl. Trans Sulawesi Tolitoli - Palu
+-0.71172	119.86175	15	Government office	Kkp Palu Pantoloan	Palu
+-0.71176	119.86163	16	Government office	Kantor Kesehatan Pelabuhan Palu	bahari
+-0.71238	119.87112	4	Government office	PT. Bangun Palu Sulawesi Tengah	Jl. Trans Sulawesi Poros Palu-Pantoloan Km.23 (Kawasan Ekono
+-0.71279	119.86943	17	Government office	Poskesdes Mangu	Palu
+-0.71375	119.86247	47	Car and motorbike	Rido Honda MPM palu	Tawaeli
+-0.71484	119.86358	59	Other places	Direksi Keet Proyek Flyover Pantoloan	Jl. Tolitoli - Palu No.10
+-0.71518	119.85812	29	Other places	Port Of Pantoloan-palu-sulteng	jln.trans sulawesi
+-0.71602	119.86659	5	Shop	Pasar Vinase Tavaili	Palu Utara
+-0.71745	119.86512	4	School	Sd Inpres 12 Baiya	Jalan Baiya
+-0.71823	119.86564	71	Other places	Agus Property	jln.transsulawesi, lambara Tawaeli
+-0.71863	119.86572	53	Other places	Taman nasional kota palu	lolu Utara
+-0.71867	119.86568	48	Other places	AREZH CELL	6PFX6V5F+7J
+-0.71867	119.86568	53	Other places	Kpa Orz-Sat	Jln. Moma\nkel.Mamboro barat\nKec.Palu utara
+-0.71965	119.86552	50	Beauty and barber	Ria salon	Jalan Trans Sulawesi
+-0.71968	119.86082	5	Government office	Pangkalan Sarana Operasi Bea dan Cukai Tipe B Pantoloan	Jalan Tanahnolo 49
+-0.71985	119.86627	25	Mosque	Mas Karya Thayibbah Tawaeli	JL. PELABUHAN SAMUDERA PANTOLOAN NO.17 PALU UTARA
+-0.72058	119.86051	15	Government office	Komplek Bea Cukai Pantoloan - Palu Utara, Sulawesi Tengah	Palu
+-0.72082	119.86420	16	Mosque	Masjid An-Nur Kintabaru Baiya	Jl.Baiya Raya Kelurahan, RT.009/RW.005
+-0.72099	119.86445	10	Shop	Toko Prima	Jl. Tolitoli - Palu
+-0.72099	119.86617	24	Government office	Stasiun Radio Pantai Pantoloan	Palu
+-0.72124	119.86350	10	Church	GPdI Filadelfia Tawaeli	Jl. Baiya Raya No. 127
+-0.72141	119.86416	15	Bank	Bank Mandiri Tawaeli	Jl. Tolitoli - Palu
+-0.72204	119.86351	1	Bank	Bank Sulteng Tawaeli	Jl. Tolitoli - Palu
+-0.72234	119.86327	66	ATM	Bank BRI	Jl. Trans Sulawesi Jl. Tolitoli - Palu
+-0.72270	119.86312	37	Cafe	Depot Air Minum Dira	Jalan Baiya
+-0.72380	119.86245	33	Other places	Kantorpos Tawaeli	Jalan Trans Sulawesi, Tawaeli
+-0.72483	119.86230	52	Travel	Overland Sulawesi	Jalan vatamoeto Tawaeli \n
+-0.72487	119.86240	40	Other places	Melinjacamp	Jalan vatamoento\n
+-0.72487	119.86272	6	School	SD IT Qurrota Ayun Baiya	Jl. Baiya Raya No.74
+-0.72553	119.86299	15	Government office	Kantor Lurah Baiya	Jalan Baiya
+-0.72632	119.86980	65	Other places	Koperasi TKBM	Jalan Tengga Lemba
+-0.72636	119.87019	38	Shop	Brata Adjie Nugraha PT	Jalan Raya Pantoloan Km 16
+-0.72639	119.86388	11	School	Slb Negeri 1 Palu Tawaeli	Palu
+-0.72651	119.86926	50	Other places	Semen Tonasa PT Persero	Ds Labuan, Tawaeli
+-0.72730	119.86296	56	Other places	Uwentumbu Baiya	Palu
+-0.72733	119.86293	22	Mosque	Masjid Ilham Minallah	Palu
+-0.72754	119.85635	1	Restaurant	Tepi Laut	Jl. Yodo
+-0.72763	119.85638	6	Restaurant	North Abel Beach	Jl. Yodo
+-0.72952	119.86356	14	School	SMP Negeri 16 Palu	Jl. Yanggebodu No.7
+-0.72955	119.86308	17	School	SMA Negeri 7 Palu	Jl. Baiya Raya No.29
+-0.72956	119.89312	28	Mosque	Masjid Al-Istighfar Liku	Jl. Sampaga Biru, Liku, Lambara
+-0.72980	119.86356	8	Government office	Kelurahan Baiya	Palu
+-0.73056	119.86240	14	Shop	Toko Vira	jln . Ramba no 3 , Baiya, Tawaeli
+-0.73084	119.86342	9	Shop	Gio Cell Baiya	Jl. Tolitoli - Palu
+-0.73085	119.86344	33	Other places	Kantor Pegadaian Tawaeli	Jl. Tolitoli - Palu
+-0.73088	119.86523	6	School	SD Imanuel Palu	Jalan Masjid Raya I 5
+-0.73134	119.86596	38	Other places	Mesilo	Aruküla
+-0.73142	119.86550	16	Government office	Bagian Administrasi Pemerintahan Umum Setda Kab. Donggala	Palu
+-0.73203	119.86194	19	Government office	Tavaili	Tawaeli
+-0.73214	119.86122	34	Other places	Polsek Palu Utara	Palu
+-0.73217	119.86349	51	Car and motorbike	Mila Kencana Motor	Jalan Baiya
+-0.73239	119.86199	9	Health	Dokter Ketut Suarayasa	Apotek Tawaeli Farma, Jalan Yodo Panau Tawaeli
+-0.73245	119.86070	29	Sport	Lapangan Bola Lumbuna	Jl. Yodo
+-0.73254	119.86264	24	Restaurant	Pasar Tawaeli	Palu
+-0.73256	119.86344	8	Bank	Bima Finance	Jl. Parigi - Palu No.28
+-0.73263	119.85574	52	Other places	PLTU Palu	Palu
+-0.73274	119.86878	7	Government office	Kantor Camat Tawaeli	Jl. Parigi - Palu No.00
+-0.73276	119.86934	39	Other places	Koramil Tawaeli	Jl. Parigi - Palu
+-0.73278	119.86320	-11	Alfamidi	Alfamidi Tawaeli	7V87+W77, Jl. Trans Sulawesi
+-0.73278	119.86407	7	Cafe	Warkop 88	Jl. Parigi - Palu
+-0.73283	119.86499	6	Cafe	Gandaria Garden Cafe	Jl. Parigi - Palu
+-0.73290	119.86343	37	Other places	Perempatan Lampu Merah Tawaeli	Palu
+-0.73295	119.86832	14	School	SKB Pos Impotove Tawaeli	Jalan Parigi - Palu
+-0.73297	119.87185	33	Car and motorbike	Pt.Hadji KALLA Toyota Martadinata	Jl. RE Martadinata, Talise, Kec. Mantikulore, Kota Palu, Sul
+-0.73313	119.86487	27	Sport	FC.Mandala Utama Tasiburi	Jln.Trans Sulawesi Palu-Donggala, KM.20 Loli Tasiburi
+-0.73314	119.87302	4	Mosque	Masjid Al-Hidayah Lambara	Jl. Parigi - Palu
+-0.73333	119.86665	38	Other places	Sungai Reage	Palu
+-0.73343	119.86203	51	Car and motorbike	Al-Fath Carwash Tavaili	Palu
+-0.73347	119.86349	37	School	SDN 3 Lambara	Palu
+-0.73350	119.86417	7	School	SMP Negeri 16 Palu	Jl. Yangge Bodu
+-0.73358	119.86472	42	Other places	MTSS Nurul Islam Tawaeli	Jl. Yangge Bodu No.11
+-0.73360	119.86318	31	Restaurant	Warung Makan Ivon	Palu
+-0.73360	119.86611	20	Mosque	Mesjid Lambara	Jl. Marukaluli
+-0.73369	119.86410	7	Government office	UPT Pendidikan Wilayah 1	Jl. Yangge Bodu
+-0.73374	119.87868	44	Other places	Binangga Liku	Palu
+-0.73414	119.86339	7	Government office	Puskesmas Tawaeli	Jln bulangisi,kel.lambara,kec.tawaeli
+-0.73416	119.86298	9	Government office	Kantor Lurah panau	Jalan Raya Bulangisi
+-0.73431	119.86220	9	Cafe	Warkop BENTO	Jl. Gerima
+-0.73435	119.86198	40	Other places	@ Jl. Gerima, Kel. Panau, Kec. Palu Utara	Palu
+-0.73445	119.86550	25	School	PMR Smp Negeri 16 Tawaeli	Jl. yanggebodu kelurahan lambara tawaeli
+-0.73473	119.86308	22	Restaurant	Warung Sate Madura	Jl. Bulangisi
+-0.73515	119.86247	1	Mosque	Masjid Jami	Jl. Bulangisi
+-0.73527	119.86205	6	Cafe	Kedai Gerima 62	Jalan Gerima Tawaeli
+-0.73540	119.88024	25	Shop	Arya palu computer	jln.trans sulawesi.desa tolai
+-0.73550	119.85349	38	Other places	Binangga Tavaili	Palu
+-0.73581	119.86320	53	Other places	Esta Dana Ventura Tawaeli	Jl. Trans Sulawesi RT/RW 000/000, Kel. Panau , Kec. Tawaeli
+-0.73646	119.86583	46	Other places	Lapangan Bina Surya	Lapangan Bina Surya Lambara
+-0.73657	119.86320	47	Other places	Toko Ratu Plafon Pvc Tawaeli	Tawaeli
+-0.73658	119.86324	15	Restaurant	Rumah Makan Raja Pedas	Tawaeli
+-0.73700	119.86323	3	Restaurant	Warung mas aguez la	Jl. Trans Sulawesi
+-0.73702	119.86311	8	Cafe	Avicennia Coffee	Jl. Trans Sulawesi
+-0.73755	119.86304	13	Restaurant	RM Sekar indah	Jl. Trans Sulawesi
+-0.73796	119.85868	17	Shop	Huntara Tawaeli Bamba	Bamba
+-0.73982	119.86083	7	Restaurant	Dapoer Fatimah	Jl. DS. Lamangkona
+-0.74067	119.86338	14	Mosque	Masjid Al-Mustaqim	Jl. Bulangisi
+-0.74072	119.85498	8	School	SD Inpres 9 Bamba	Palu
+-0.74081	119.85581	17	Beach	Pantai Bamba Tawaeli	Pantai Bamba Tawaeli
+-0.74101	119.86338	37	Restaurant	Warung Pangkep	Jalan Trans Sulawesi
+-0.74136	119.86368	52	Travel	KPA Bapala	Jl. Trans Palu-Napu Desa Bakubakulu Kec. Palolo Kab. Sigi Su
+-0.74153	119.89918	17	Government office	Sdn 5 Tanantovea	Palu
+-0.74185	119.89820	25	Hospital	Pustu Nupabomba	Nupa Bomba Tanantovea
+-0.74207	119.85406	56	Other places	Villa Mocha	Jl. Sungai Lamangkona
+-0.74209	119.85405	16	Beach	Pantai Bamba Tawaeli	Pantai Bamba Tawaeli
+-0.74213	119.86346	7	Restaurant	Coto Makassar S.Dg Naba	Jl. Bulangisi
+-0.74230	119.86375	3	Shop	Raya Ponsel	Jalan Raya 80
+-0.74319	119.89683	46	Other places	SMP Negeri 1 Tanantovea	Donggala
+-0.74338	119.86394	10	Restaurant	Warung Makan Mas Farel	Jl. Trans Sulawesi
+-0.74349	119.86390	39	Shop	Yarsyila Cell	Depan Pertamina/BNS Kayumalue, Jl. Trans Sulawesi
+-0.74351	119.86363	5	Minimarket	Bns Mart Kayumalue	Jalan Trans Sulawesi
+-0.74358	119.86246	3	Cafe	Bunda Ntovea Cafe	belakang spbu kayumalue
+-0.74361	119.86165	1	Restaurant	Billa Frozen Food	Jl. Trans Sulawesi
+-0.74361	119.86369	66	ATM	Atm Pertamina Kayumalue	Kayumalue - Taweli
+-0.74383	119.86370	-7	Gas station	SPBU Kayumalue	Palu
+-0.74424	119.86402	34	Restaurant	Warung Makan Arema 47	Palu
+-0.74511	119.86392	7	Car and motorbike	UD. Dhino Motor	Jl. Trans Sulawesi
+-0.74533	119.86411	14	Shop	Yamaha Motor	Palu
+-0.74560	119.86327	68	Other places	NURUL Krisna Properti	JL Anggrek BTN Aisya Recidence Blok B.17
+-0.74922	119.86444	61	Other places	Gawalise Indah PT	Jalan Trans
+-0.74933	119.86481	12	Government office	Kantor Kelurahan Kayumalue Ngapa	Jl. Trans Sulawesi
+-0.75022	119.85956	46	Other places	Pt. Spo Agro Resources	Palu
+-0.75068	119.86501	24	Hospital	Klinik Dr. Ricky	Jl. Trans Sulawesi
+-0.75213	119.87046	37	Park	Kayumalue ngapa	Palu
+-0.75231	119.86962	17	Government office	Kelurahan Kayumalue Ngapa	Jl. Raya Kayumalue Kel. Kayumalue Ngapa Kec. Palu Utara Kota
+-0.75235	119.86531	4	Shop	Raya Ponsel	Jl. Trans Sulawesi No.80
+-0.75319	119.86292	41	Government office	Pantanua	Palu
+-0.75324	119.86561	67	Other places	Sulteng PD	Jalan Sulawesi 12
+-0.75324	119.87578	28	Restaurant	Warung Nasi Kuning Berkah Arrahman	Jl. Ndatengisi
+-0.75334	119.87071	29	Sport	Lapangan Sepakbola Djamoes Kayumalue Ngapa	Kayumalue ngapa
+-0.75336	119.86529	5	School	SD Negeri 5 Kayumalue Ngapa	Jl. Trans Sulawesi No.88
+-0.75381	119.87265	18	School	SDN 6 Kayumalue Ngapa	Palu
+-0.75421	119.86305	31	School	Kayumalue Lai	Unnamed Road
+-0.75538	119.86529	59	Other places	Cv Nisan Abadi Jaya	Jl. Trans Sulawesi
+-0.75619	119.86519	43	Other places	Aspol Brimob Mamboro	Jalan Trans Sulawesi 9
+-0.75631	119.86541	70	Other places	Kayumalie	jl tandu lembah
+-0.75703	119.86315	23	Restaurant	Pasar Virgo	Palu
+-0.75725	119.86605	37	Other places	SMP N 20 Pantoloan	Jalan Trans Desa Kayu Melue, Palu, Donggala Kodi, Palu
+-0.75751	119.86528	20	School	SD Inpres 1 Kayumalue Pajeko	Jl. Trans Sulawesi
+-0.75774	119.86514	16	School	TK Negeri Pembina	Kayumalue Pajeko
+-0.76027	119.86508	11	Shop	Pt.midi Utama Indonesia,tbk Branch Palu	Jl.Trans Palu Pantoloan Kelurahan Kayumalue Pajeko
+-0.76056	119.86554	40	Other places	MPA Pawana FMIPA UNTAD	sekretariat MPA PAWANA FMIPA UNTAD
+-0.76059	119.85904	28	Beach	Palu Bay	Palu
+-0.76232	119.86612	31	Shop	Kota palu	Jalan Trans Sulawesi
+-0.76232	119.86612	46	Other places	XTC Morowali	Trans Sulawesi
+-0.76232	119.86612	7	Shop	Shelter Outdoor And Style	jalan trans sulawesi, Kayumalue pajeko, palu utara
+-0.76436	119.86816	53	Other places	warung mas Sahrul brawitu	trans sulawesi
+-0.76455	119.86747	30	Other places	PT Primagelora Agunglestari	Jl. Trans Sulawesi No.131
+-0.76821	119.86604	40	Other places	Pt.putra Argam Mandiri	Jl.kekentina Kel.Taipa
+-0.76850	119.85975	26	Other places	Taipa Broiler Palu	Jalan Lasapandi 44
+-0.76868	119.88647	50	Other places	SMPN 4 Tanantovea	Donggala
+-0.76910	119.86784	33	Other places	PT Cargill Indonesia	Jl. Trans Sulawesi
+-0.77063	119.85748	20	Beach	Gee Beachfront Private Villa	Palu
+-0.77125	119.85970	17	Mosque	Masjid Baitul Jannah	Palu
+-0.77145	119.86421	4	School	SD INP. 4 Taipa Ginggiri	Jl. Malino
+-0.77158	119.89059	27	Restaurant	SAMAS Jaya Farm	Desa
+-0.77196	119.85789	43	Hotel	A's Private Villa	Palu
+-0.77485	119.86866	2	School	MTs Negeri 4 Kota Palu	Jl. Moh Amin No.4
+-0.77487	119.86867	18	Bank	KSP Dipo Melo Finance	Jalan Moh Amin 4
+-0.77487	119.86867	46	Car and motorbike	ChristyCitroen Palu	Jalan Moh Amin 32
+-0.77527	119.86037	31	Other places	PT. Haycarb Palu Mitra	JL H. Moh. Saleh
+-0.77538	119.85744	17	Car and motorbike	Dealer Daihatsu Luwuk Makassar Raya Motor	Jalan Juanda 11
+-0.77538	119.86748	35	Shop	Kacamata Sasha	Jalan Moh Amin 7
+-0.77627	119.87066	45	Car and motorbike	Rahmat Yamaha palu	palu
+-0.77627	119.87066	45	Shop	Tiara Meubel	Kota Palu, Jalan Pramuka 8
+-0.77627	119.87066	46	Car and motorbike	Fadia Honda Palu	Jalan Palola, Palu Barat
+-0.77627	119.87066	46	Car and motorbike	Rifky Honda KMG Palu	Kota Palu, Jalan Pramuka 8
+-0.77627	119.87066	46	Shop	Evan Jaya Meubel Kota Palu	Kota Palu, Jalan Pramuka 8
+-0.77627	119.87066	46	Shop	Laptop Plwmurah	Kompleks pelabuhan pantoloan, kecamatan palu utara, kota pal
+-0.77627	119.87066	46	Shop	Rizki ulil Servis Kursi sofa	Kota Palu, Jalan Pramuka 8
+-0.77627	119.87066	47	Shop	Fahmi Meubel	Kota Palu, Jalan Pramuka 8
+-0.77627	119.87066	66	Other places	Muslimtrader.id	Indonesia
+-0.77627	119.87066	66	Other places	Nirma amirulah honda palu	palu
+-0.77627	119.87066	70	Other places	Pinjaman Dana Jaminan BPKB Mobil Kota Palu, Sigi, Donggala & Pasangkay	Kota Palu
+-0.77627	119.87066	70	Other places	Wk Glow Super Whitening Palu	Kota Palu
+-0.77627	119.87066	71	Car and motorbike	89garage	perum BBI kota palu
+-0.77627	119.87066	72	Car and motorbike	Fitri Daihatsu Palu	Palu
+-0.77627	119.87066	73	Other places	Yuni X PT Graha prima	palu
+-0.77640	119.87041	46	Shop	Servis Kursi Sofa Kota Palu	Kota Palu, Jalan Pramuka 8
+-0.77643	119.87040	67	Other places	Ika Lubian	Palu
+-0.77643	119.87040	67	Other places	Irfan Mpm Palu	palu
+-0.77643	119.87040	72	Other places	RR Property	Kota Palu, Jalan Pramuka 8
+-0.77666	119.86420	17	Sport	Taipa	Jl moh amin
+-0.77666	119.86420	8	School	Mtsn 4 Kota Palu	Jalan Moh Amin 4
+-0.77677	119.86418	14	Shop	Informa elektronics palu	JLN.PROF MOH YAMIN PALU
+-0.77677	119.86418	46	Car and motorbike	Christy Nissan Palu	jl. Moh. yamin
+-0.77677	119.86418	70	Other places	Gadai Bpkb Kota Palu	jl.Moh yamin
+-0.77677	119.86418	71	Other places	rumah palu nagaya	jl.moh. Yamin lorong kasuari
+-0.77699	119.87013	41	Shop	plafon pvc murah palu	sulawesi tengah,kota palu
+-0.77703	119.87015	29	Restaurant	Kaledo Layana	Jalan Trans Sulawesi
+-0.77756	119.86172	15	Government office	Kantor Lurah Taipa	Jln.moh Amin Kel.taipa
+-0.77854	119.85875	63	Other places	Penginapan Kapal	Jl. Moh Amin No.77
+-0.77879	119.85854	21	Government office	Pelabuhan ASDP Taipa	Unnamed Rd
+-0.77885	119.85869	25	Cafe	Warung Makan & Kopi Nadya	Jl. Moh Amin No.87
+-0.77886	119.85847	51	Other places	Pelabuhan Ferry Taipa	pelabuhan ferry. from to balikpapan kaltim
+-0.77922	119.87968	27	School	SD Inpres 5 Taipa Laga	Palu
+-0.77951	119.87591	8	Government office	KUA Kec. Palu Utara	Jalan Sungai Malei 51
+-0.77967	119.87506	33	Other places	Antaluddin Tailor	Jl. Sungai Palayua, RT.03/RW.03
+-0.78001	119.87109	1	Sport	Doraewin Sport Palu	Jl. Trans Sulawesi
+-0.78004	119.87109	32	Car and motorbike	Bengkel Edho	Jl. Trans Sulawesi
+-0.78028	119.88391	42	Other places	Mamboro bakuganda	Jl. Lamalipu
+-0.78044	119.87111	14	Mosque	Mesjid Nurul Iman Taipa	Jalan Trans Sulawesi
+-0.78182	119.86024	46	Other places	Perumahan Btn Graha PRIMA Regency Taipa	Wisata Taipa beach
+-0.78224	119.88230	47	Other places	Perumahan My Land Mamboro	Palu
+-0.78225	119.86043	33	Beach	Taipa Beach	Jl. Taipa Beach
+-0.78405	119.87155	28	Government office	Panwaslu Kecamatan Palu Utara	Jalan Thalua Konci 8
+-0.78405	119.87155	54	Other places	BEM Politekknik Kesehatan PALU	Jalan Thalua Konci 8
+-0.78406	119.87849	41	Other places	BTN Gemilang Mamboro	BTN Gemilang, Blok D6
+-0.78448	119.87725	6	Government office	Kantor Camat Palu Utara	Palu
+-0.78509	119.86953	46	Other places	Perumahan Puri Permata Indah	LBM Mberu, Jalan, Lorong Launu
+-0.78559	119.87889	63	Other places	BTN Nusantara II	Unnamed Road
+-0.78567	119.87910	39	Other places	Perumahan BTN Nusantara	Lorong Merpati B Jl. Karana
+-0.78580	119.87251	37	Restaurant	Warung Makan Mas Joko	Jalan Trans Sulawesi
+-0.78585	119.87962	72	Other places	Palu Ngataku	Karana BTN Nusantara 3 Mamboro
+-0.78606	119.88132	55	Other places	FarahQueen Home Studio	Jl. Karana
+-0.78613	119.88172	40	Other places	BTN Teratai II Mamboro	btn 2 mamboro blok D 25, palu utara
+-0.78613	119.88172	42	Other places	BTN II Mamboro	btn 2 mamboro blok D 25, palu utara
+-0.78620	119.87488	14	Church	Gereja Protestan Jemaat Diaspora Mamboro	Jl. Vatukasoro
+-0.78664	119.87285	17	Hotel	Asrama Brimob	Palu
+-0.78681	119.87269	55	Other places	Satuan Brimob Polda Sulawesi Tengah	Jl. Trans Sulawesi Jl. Thalua Konci No.Km. 13
+-0.78685	119.87395	26	Other places	Korps Brimob Sulteng	Jalan Trans Sulawesi
+-0.78698	119.87254	25	Shop	Toko Ada	Jalan Trans Sulawesi
+-0.78704	119.87247	6	Pharmacy	Apotek Winfi Medika	Jl. Trans Sulawesi No.173
+-0.78710	119.86290	37	Other places	Binangga Taipa	Palu
+-0.78737	119.86981	13	Hotel	Perumahan Madani Mamboro	Jln.labuan Beru Mamboro Barat Palu Utara
+-0.78738	119.86836	13	School	Sd Inp 7 Labuan Baru	Palu
+-0.78739	119.87263	25	School	SDN Inpres 8 Mamboro	Jl. Trans Sulawesi No.8
+-0.78750	119.86913	36	Other places	Pondok Pesantren Raudatul Mutaalimin Toipa	Palu
+-0.78755	119.86913	33	Other places	Rumah Laundry Mamboro	Jl. LBN Beru
+-0.78764	119.87325	40	Other places	mako brimobda Sulteng	Palu
+-0.78818	119.86932	50	Other places	Perumahan Mandiri Madani Indah Blok G. 7	Jl. Thalua Konchi
+-0.78818	119.87273	27	Shop	Arif Cell	Jl. Trans Sulawesi
+-0.78818	119.87319	31	Shop	Kota palu	Jalan Trans Sulawesi
+-0.78823	119.86929	22	Mosque	Masjid Syuhada Mamboro	Jl. Thalua Konchi
+-0.78824	119.87881	40	Other places	Perumahan Nusantara Mamboro	Palu
+-0.78830	119.87919	53	Other places	Silae Convention Hall	Palu
+-0.78839	119.87179	1	School	SMA dan SMP KB	Jalan Thalua Konci 8
+-0.78846	119.87279	5	Pharmacy	Apotek Mega Buana	Jl. Trans Sulawesi No.167
+-0.78850	119.87170	54	Other places	BEM Politekknik Kesehatan PALU	Jalan Thalua Konci 8
+-0.78857	119.87026	26	Hotel	Perumahan mandiri madani indah	Jl. Thalua Konchi No.15
+-0.78861	119.87248	15	Mosque	Masjid Al Araf Mamboro Barat Palu Utara	Palu
+-0.78879	119.87982	41	Other places	Perumahan New Teratai 3 Mamboro	Jl. Karana
+-0.78908	119.86539	37	Other places	Lapangan Bola Labuan Baru	Labuan Baru Mamboro
+-0.78921	119.86870	32	Restaurant	Warung Makan Hijau Daun	Jl. Thalua Konchi No.5 Blok A
+-0.78923	119.86947	2	Hospital	RSD Madani	Jl. Thalua Konchi No.11
+-0.78938	119.87487	1	School	SMK Negeri 6 PALU	Jalan Trans Sulawesi 216
+-0.78943	119.86954	6	Hospital	Igd Rsud Madani	ICU RSUD Madani Palu
+-0.78945	119.86625	42	Other places	Palu Barat Mamboro	Palu
+-0.78961	119.87321	46	Other places	aliyah jaya	jln. Trans sulawesi Mamboro kec.mamboro barat palu Utara sul
+-0.78973	119.86974	10	Hospital	RS MADANI Mamboro	btn madani mamboro
+-0.78976	119.86961	43	Other places	Radiologi, Rs Madani	Palu
+-0.78980	119.87153	41	Other places	Mentari laundry	Jl. Lagumba barat No.15
+-0.79001	119.86446	16	Beach	Pantai Labuan Beru	Palu
+-0.79001	119.87344	2	School	SMP Negeri 18 Palu	Jl. Trans Sulawesi No.153
+-0.79006	119.86925	18	Government office	Poli Kandungan Rs. Madani Palu	Jl Thalua Konci
+-0.79012	119.87325	26	Pharmacy	Apotek Atifah	Jl. Trans Sulawesi No.149
+-0.79024	119.87332	25	Pharmacy	Apotek Mamboro Farma	Jl. Trans Sulawesi No.147
+-0.79032	119.86954	38	Other places	UGD Obstetri dan Ginekologi RSD. Madani	Jl. Thalua Konchi Km.13
+-0.79034	119.87401	38	Other places	Jln. Lentora Puskesmas Mamboro	Palu
+-0.79037	119.86497	24	School	TK Kembang Rogo	Palu
+-0.79077	119.87357	18	Government office	Desa Lripubogu Kecamatan Gadung	Trans Sulawesi
+-0.79081	119.87451	39	Other places	Kelurahan Mamboro Kodya Palu	jl. Raya Mamboro
+-0.79121	119.87120	4	School	Direktorat Poltekkes Kemenkes Palu	Jl. Lagumba Barat No.25
+-0.79125	119.87520	11	Shop	Pasar Mamboro	Jalan Trans Sulawesi
+-0.79133	119.87629	19	Government office	Kecamatan Palu Utara	jln Raya Mamboro Kel mamboro
+-0.79135	119.87398	12	Government office	Kantor Lurah Mamboro Induk	Jalan Trans Sulawesi
+-0.79136	119.87464	44	Other places	Panwascam Palu Utara	Jl. Sintuvu No.4
+-0.79137	119.87512	9	School	Kesehatan lingkungan palu prodi D3 Sanitasi	jl. thalua konchi, mamboro, palu utara, sulawesi tenga
+-0.79140	119.86745	10	School	Poltekkes Kemenkes Palu Prodi D3 Sanitasi	Jl. Thalua Konchi
+-0.79151	119.87071	41	Other places	Poltekes Akper Mamboro	Mamboro
+-0.79151	119.87643	55	Other places	F2jewerly	Palu
+-0.79154	119.87038	17	Health	Nursing Department Of Poltekkes	Palu
+-0.79159	119.87327	47	Other places	Mukti Agung,Sulawesi Tengah	JL.POBOLONGGEA MAMBORO\n
+-0.79174	119.87014	22	School	Jurusan Keperawatan Palu	Jl. Lagumba No.25
+-0.79175	119.87404	40	Other places	Agen Prudential Palu	Jln. Raya Mamboro No.129 Samping Arezh Cell
+-0.79218	119.87157	56	Other places	Marini Laundry	Jl. Lagumba
+-0.79230	119.87836	47	Shop	Indah meubel	jl.tandame mamboro
+-0.79246	119.87455	39	Car and motorbike	Bengkel Motor	Jalan Trans Sulawesi
+-0.79249	119.89626	61	Other places	Mitra Kharisma	Palu
+-0.79261	119.87464	16	Shop	Alfa Midi Mamboro	Palu
+-0.79285	119.87074	12	School	Kesehatan lingkungan palu prodi D3 Sanitasi	jl. thalua konchi, mamboro, palu utara, sulawesi tenga
+-0.79295	119.87347	57	Car and motorbike	Bengkel Lentora Tech KW2	Jl. Lentora No.8
+-0.79301	119.87089	8	Government office	Kecamatan Sigi Kota	Jl. Pue Ngiro, Desa Bora, Kecamatan Sigi Kota
+-0.79316	119.87138	38	Other places	Jln. Lentora Puskesmas Mamboro	Palu
+-0.79316	119.87170	41	Other places	Kampus Kesling Poltekkes Palu	Palu
+-0.79317	119.87455	40	Other places	Kantor Kelurahan Mamboro	Jl. Trans Sulawesi No.153
+-0.79318	119.87082	14	Government office	Puskesmas Mamboro Sumba-tengah	Jln. Lentora
+-0.79323	119.87026	50	Other places	gudang farmasi	Jl. Lentora No.09
+-0.79326	119.87473	48	Beauty and barber	Barbershop Iwan	mamboro palu utara depan kantor
+-0.79340	119.87493	25	School	Sd Alkhairaat Mamboro	Jl. Trans Sulawesi No.168
+-0.79344	119.87755	35	Shop	Al Dzaky Homeshop	Jalan haliborisa Mamboro Palu Utara
+-0.79367	119.80009	14	Restaurant	Warung Kaledo, Lolioge	Lolioge
+-0.79386	119.87431	34	Other places	Singgani Laundry	Jl. Singgani No.2
+-0.79395	119.87522	21	School	TK Alkhairaat Malino	Palu
+-0.79400	119.87313	9	Cafe	Rahmat N Risdi	Jl. Singgani mamboro (depan kampus, institut Graha Ananda)
+-0.79405	119.87241	1	School	Institut Teknologi Kesehatan dan Bisnis Graha Ananda	Jalan Singgani Mamboro
+-0.79408	119.87279	4	School	Akbid Graha Ananda	Jl. Singgani No.6
+-0.79416	119.88306	31	Shop	Ferdha cell	Jl. Mantilayo
+-0.79426	119.88214	4	School	SD Negeri 9 Mamboro	Jl. Mantilayo
+-0.79458	119.87435	22	Mosque	Masjid Al-Khairaat	Jalan Trans Sulawesi
+-0.79482	119.87694	29	Mosque	Panti Asuhan Putra Muhammadiyah Fatimah Az-Zahrah Mamboro	Palu
+-0.79512	119.87469	32	Shop	Toko Mutiara Berlian	Jl. Trans Sulawesi
+-0.79515	119.87489	8	Shop	Gina Cell	Jl. Trans Sulawesi
+-0.79524	119.87450	35	Other places	MamboroPetShop	Jl. Trans Sulawesi Barat No.77
+-0.79531	119.87480	33	Other places	Citraland Palu	Jalan RE Martadinata Transway Avenue
+-0.79561	119.89283	46	Car and motorbike	Syahrul Wuling palu	Jl. Soekarno Hatta, Tondo, Kec. Palu Tim., Kota Palu, Sulawe
+-0.79576	119.88768	1	School	MA Negeri Insan Cendekia	Jl. Bukit Tunggal, RT.03/RW.3
+-0.79695	119.88785	29	Other places	SB Foto Copy	Sb Foto Copy
+-0.79695	119.88785	44	Other places	Darwin Leader PayTren	Jl. KARANA BTN ASABRI BLOK B NO.02 KEL. MAMBORO KEC. PALU UT
+-0.79695	119.88853	10	Government office	Kelurahan Mamboro	JL. RAYA MAMBORO
+-0.79695	119.88853	28	Shop	Widya Furniture	jln karana,BTN 2 Block C NO 36 Mamboro
+-0.79695	119.88853	46	Other places	Mentari laundry	Palu
+-0.79695	119.88853	6	School	Poltekkes Kemenkes Palu	JL. Lagumba No.25, Mamboro Barat, Palu Utara
+-0.79727	119.87408	16	Shop	Alfa Midi Mamboro	Palu
+-0.79823	119.87476	16	Government office	Mamboro Perikanan	perikanan
+-0.79845	119.87489	72	Other places	Susi Rubysan	Jl. Trans Sulawesi, Mamboro
+-0.79845	119.87489	73	Other places	Richard PT Graha Prima	Jl Trans Sulawesi Mamboro
+-0.79911	119.87510	27	Shop	rumahkosmetik_airin	Mamboro Jln.Trans Sulawesi
+-0.79922	119.80251	30	Restaurant	Kedai Arsy & Barber Mini	Rumah, Jl. Trans Palu-Donggala
+-0.79941	119.87529	35	Car and motorbike	Mekanik	Jln.palu utara, Perikanan
+-0.79942	119.80197	20	Government office	PT. Muhsans Putra Arba Mandiri	Donggala
+-0.79953	119.80306	64	Other places	Kabupaten Donggala, Sulawesi Tengah	Jalan Poros Donggala-Palu
+-0.79988	119.87575	58	Beauty and barber	Can's Barbershop	perikanan, Jl. Trans Sulawesi

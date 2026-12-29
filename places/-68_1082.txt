@@ -1,0 +1,823 @@
+-6.70003	108.26235	3	Government office	Balai Desa Gandawesi	Jl. Gandawesi 1 No 1 Desa Gandawesi Kec. Ligung
+-6.70041	108.25907	47	Hotel	Saluyu Kost	Jl. Raya Gandawesi
+-6.70061	108.26518	-16	Alfamart	Alfamart Gandawesi	Jl. Raya Gandawesi
+-6.70131	108.25393	47	Other places	Muslim galery majalengka	RT. 001 RW. 001 Blok Saptu Gang Abimanyu 1 Desa Beusi Kecama
+-6.70238	108.27669	50	Other places	Genteng Jatiwangi	desa Jatiwangi kec jatiwangi
+-6.70253	108.27690	6	Mosque	Masjid Jami Al-Barokah	Desa Tegalaren
+-6.70264	108.25027	6	School	PP. Irsyadul 'Ibad	Blok Pilang RT 002/005 Desa Gandawesi Kecamatan Ligung\n
+-6.70293	108.27717	6	Government office	Balai Desa Tegalaren	Tegalaren,Ligung
+-6.70360	108.26451	39	Cafe	Uti Teh Poci Beusi	blok sabtu No.rt/rw 003
+-6.70553	108.22474	-11	Gas station	Spbu Pertamina	Rest Area 167
+-6.70559	108.28539	33	Minimarket	Toko Alvin Hana	8f8c169a02046cb
+-6.70566	108.25488	4	Mosque	Mushola An Nur	Kampoeng Wates
+-6.70576	108.25385	8	Attraction	Museum Wakare	Kampoeng Wates Desa Jatisura Kecamatan Jatiwangi, Majalengka
+-6.70609	108.25364	7	Shop	UD Rianza Putra	Jl. Lanud Sukani
+-6.70622	108.22536	3	Restaurant	CFC	Jl. Tol Cikopo - Palimanan No.164, Jatiwangi, Kec. Jatiwangi
+-6.70624	108.25365	32	Other places	Kampoeng Wates	Kampung Wates Desa Jatisura Kecamatan Jatiwangi Kab. Majalen
+-6.70628	108.22540	34	Restaurant	CFC Rest Area	Majalengka
+-6.70629	108.22520	14	Mosque	Masjid Raya Bang Haji	rest area km 164
+-6.70648	108.22572	10	Car and motorbike	Toyota Auto2000 Majalengka	komplek jatiwangi square Jl. ajtiwangi - Majalengka, Kec. Ja
+-6.70648	108.22572	15	Government office	Perum Asabri Ciborelang	jln perum asabri ciborelang jtw
+-6.70648	108.22572	19	Government office	Desa Andir	Kecamatan Jatiwangi
+-6.70648	108.22572	32	Other places	Kampoeng Wates	Kampung Wates Desa Jatisura Kecamatan Jatiwangi Kab. Majalen
+-6.70648	108.22572	34	Car and motorbike	Waroeng Toyota 2000	Sutawangi, Jatiwangi Square
+-6.70648	108.22572	7	Mosque	Masjid Baetus Safar	Rest Area KM 166A
+-6.70656	108.22577	5	Rest area	Rest Area km 164B	Jl. Tol Cikopo - Palimanan No.164
+-6.70667	108.22580	17	Car and motorbike	Solusi Toyota	Jatiwangi Square Blok C6 s.d 8
+-6.70667	108.22580	34	Other places	Gio Toyota Majalengka	Kawasan Jatiwangi Square Blok C6 - 8 Desa Sutawangi, Kec. Ja
+-6.70675	108.22531	17	Park	Tol Palimanan - Cikampek Rest Area Mbuh Piro	Majalengka
+-6.70696	108.22435	14	Hotel	Swis Belexpress	Rest Area 164B
+-6.70706	108.22576	26	Restaurant	California Fried Chicken	Rest area km 166
+-6.70706	108.22576	50	Other places	Genteng Jatiwangi	desa Jatiwangi kec jatiwangi
+-6.70706	108.22576	70	Other places	Visual Esa	Majalengka & sekitarnya
+-6.70707	108.26617	5	Hotel	Desa Beusi Kec. Ligung Majalengka	Blok Rebo Desa Beusi\n
+-6.70781	108.26644	32	Other places	Dangdut Koplo Dewi Prima entertainment audio sound system	Blok Rebo Desa Beusi Kec. Ligung
+-6.70782	108.22861	67	Travel	Tempat Istirahat Km 166	Majalengka
+-6.70815	108.26932	53	Other places	Jalabria TV	Blok Rabu Desa Beusi Kecamatan Ligung
+-6.70839	108.26373	42	Other places	Yayasan Al Amin Ligung Desa Beusi Kec.ligung	Majalengka
+-6.70875	108.25326	8	Shop	Toko Bangunan Sido Makmur	Blok Wates, Jl. Lanud S. Sukani
+-6.71036	108.21339	4	School	Piat2.majalengka	Blok Jombol RT. 002 RW. 006 No. 094, Dawuan, Kec. Dawuan, Ka
+-6.71036	108.21339	47	Restaurant	Lidia Cake	majalengka
+-6.71036	108.21339	47	Sport	Alphasport79	Majalengka
+-6.71036	108.21339	53	Other places	Kota impian cijati	Majalengka
+-6.71037	108.21339	31	Other places	PT. Leetex Garment Indonesia Official	Jalan Raya Timur 1
+-6.71167	108.28635	36	Other places	Ci Kondang	Majalengka
+-6.71313	108.24169	-2	Indomaret	Indomaret Point	8f8c169ac29b658
+-6.71315	108.24187	70	Other places	Toilet pria	Jl. Tol Cikopo - Palimanan No.166
+-6.71320	108.24179	68	Travel	Tempat Istirahat Km 166	Majalengka
+-6.71326	108.25355	14	Shop	Toko Plastik Gemilang Jatiwangi	Jalan Lanud S Sukani 190
+-6.71327	108.24149	4	Mosque	Masjid Bank Syariah Indonesia Cipali	Rest Area, Jl. Tol Cikopo - Palimanan No.Km 166A
+-6.71337	108.24191	-9	Rest area	Rest Area KM 166A Tol Cipali	Jl. Tol Cikopo - Palimanan No.166
+-6.71338	108.24194	6	Restaurant	California Fried Chicken	Rest area km 166
+-6.71340	108.24202	42	Other places	Kaki Gunung Tampomas Sumedang	Majalengka
+-6.71344	108.24232	2	Mosque	Masjid Baetus Safar	Rest Area KM 166A
+-6.71346	108.24226	74	ATM	Resr Area Km. 166 Cipali - Arah Cirebon	Majalengka
+-6.71348	108.24197	14	Cafe	Kopi Bang Haji	Rest Area KM 166A, Surawangi
+-6.71354	108.24187	14	Restaurant	Rumah Makan Ihc Rest Area 166	rest area km 166
+-6.71355	108.24181	17	Restaurant	Restoran Simpang Raya	Rest Area Km 166A, Jl. Tol Cikopo - Palimanan
+-6.71362	108.24198	39	Cafe	Mobicoffee	Rest Area 166, Jl. Tol Cikopo - Palimanan
+-6.71364	108.24197	33	Cafe	Rumah Makan Bu Haji Cijantung	Majalengka
+-6.71394	108.24133	14	Mosque	Masjid Bsi	Rest Area KM 166A
+-6.71395	108.24248	-7	Rest area	Rest area	Rest Area 166 Cipali (Cikopo - Palimanan), Desa Surawangi, K
+-6.71404	108.25316	28	Other places	PT Multi Inti Parahiyangan	Jl. Lanud Sukani No.37
+-6.71409	108.28717	27	Government office	Balai Desa Cisambeng	Jalan Desa Cisambeng, Palasah, Indonesia
+-6.71449	108.24918	5	Hotel	Swiss-Belexpress Rest Area KM 166, Cipali	Jalan Tol Cikopo - Palimanan, Rest Area Km 166, Surawangi, J
+-6.71451	108.28750	26	School	Pesantren Syafi'iyah Cisambeng	Majalengka
+-6.71589	108.25291	72	Other places	Genteng Cahaya Jaya	Jalan Sukani Desa Jatisura, Jatiwangi
+-6.71602	108.26176	25	Hotel	Swiss-Belexpress Rest Area KM 164, Cipali	Jl. Tol Cikopo - Palimanan No.KM 166, Surawangi, Kec. Jatiwa
+-6.71622	108.25284	46	Other places	Cipal Toll Road Project	Majalengka
+-6.71642	108.25329	33	Other places	Desa Mekarsari	Majalengka
+-6.71644	108.24888	8	Cafe	The Crumbs Coffee	jl pajagan blok jumat burujul wetan jatiwangi
+-6.71655	108.28065	4	Mosque	Tajug Hidayatulloh	Jl. Ra. Kartini No.16, Blok Peuntas No.06, RT.013/RW.06
+-6.71660	108.25662	25	School	SMP Negeri 4 Jatiwangi	jatisura
+-6.71705	108.28136	7	Shop	Opak Loji	Unnamed Road
+-6.71726	108.25324	40	Other places	Wish.Wash Laundry	Jl. Lanud Sukani Jatiwangi, Samping SDN 3
+-6.71753	108.28989	15	Mosque	Masjid Jami' Nurul Yaqiin Cisambeng	Jalan Masjid Desa Cisambeng, Palasah, Indonesia
+-6.71772	108.25311	30	Other places	Toko kue sinar	Jalan Lanud S Sukani 232
+-6.71776	108.25308	33	Shop	Indah Cipta Meubel Toko	Jalan Lanud Sukani Blok Manis/232
+-6.71806	108.25138	13	Shop	Irigasi Bedeng	Majalengka
+-6.71812	108.24136	43	Shop	Sinar Toko	Jalan Pajagalan I 8
+-6.71814	108.24129	64	Other places	Sadar Genteng	Ds Pinang Raja Blok Gempol
+-6.71826	108.24145	43	Shop	Toko Wawan	JL. Sumurtama No.521 Blok Wage, RT.001/RW.01
+-6.71827	108.24143	8	School	SMP Negeri 3 Sumberjaya	Jalan Bongas Wetan 61
+-6.71829	108.24138	45	Sport	Toko Sepeda Mulia	Jalan Jenderal Ahmad Yani, Blok Pahing 23
+-6.71832	108.24152	35	Bank	Koperasi Unit Desa Karya Sejati	Desa Jati Tengah, No. 77 RT. 002/02
+-6.71835	108.24135	38	Car and motorbike	Sumber Rejeki Lestari Morindo. PT	Jalan Raya Jatiwangi Jatiwangi Kec. Jatiwangi
+-6.71839	108.24139	51	Other places	SMP Negeri 2 Jatiwangi	Jalan Pengairan 13-15
+-6.71843	108.24142	7	School	SMA PGRI Jatiwangi	Jalan Olahraga, Jatiwangi, Majalengka Wetan, Kec. Majalengka
+-6.71848	108.27974	8	Restaurant	Bakso Cuanki Gala Rasa	Jl. R.A Kartini
+-6.71857	108.25076	11	Shop	Evano Faeza Alfarizky Kusen	RT.02 rw03/RW.pon
+-6.71871	108.28102	42	Other places	AS Decoration Majalengka	Majalengka
+-6.71920	108.29130	63	Other places	Mas Manba`Ul Huda	JL. KH. ABDURRAHMAN NO. 240
+-6.71946	108.28948	36	Other places	Pabrik Tahu Pak Endon	Majalengka
+-6.71950	108.28900	26	Restaurant	RM. Palasari	Palasari
+-6.71960	108.29963	6	Shop	Firabel distro	jln.raya Cirebon - Bandung\nDes.palasah kec.palasah kab.Maja
+-6.71962	108.29961	28	Restaurant	Helproland	Palasah, Majalengka, Indonesia
+-6.71984	108.25381	67	Other places	Sri Maler PD	Jalan Sukani Blok Wates 23
+-6.71989	108.29992	12	Restaurant	Saung Welit	Jl. Raya Cirebon - Bandung No.184
+-6.71993	108.27378	15	School	Universitas Bhakti Kencana	Majalengka
+-6.72006	108.25284	43	Other places	SDIT Al Kamil Jatiwangi	Jalan S Sukani 3
+-6.72010	108.25285	68	Other places	Rhomy Toko	Jalan S Sukani, Blok Kliwon 3
+-6.72016	108.29975	36	Cafe	Neko-Neko Cafe	Jl. Raya Cirebon - Bandung No.184
+-6.72020	108.25486	38	Cafe	Bens coffee and space	Jalan Makmur 19
+-6.72029	108.29034	62	Other places	Apih Anas	Jl. Raya Desa Cisambeng, Blok Sabtu, RT 03 / RW 02 Nomor 04
+-6.72038	108.29948	16	Cafe	Suki Cafe & Resto	Majalengka
+-6.72044	108.29121	6	Government office	Balai Desa Cisambeng	Jalan Desa Cisambeng, Palasah, Indonesia
+-6.72051	108.25333	35	Other places	Sophie Paris BC Dedi Majalengka	Jatitujuh
+-6.72051	108.25333	6	Shop	Hr Games Shop	Jalan Raya Ciborelang 61
+-6.72063	108.29942	10	Gas station	Pertamina SPBU 34-45403	No.184, Jl. Raya Cirebon - Bandung No.184
+-6.72074	108.29192	27	Other places	Pondok Pesantren Raudlatul Mubtadi'in	Jl. Pesantren, RT.002/RW.001
+-6.72077	108.29952	-15	Gas station	Pom Bensin Palasah	Rajagaluh
+-6.72081	108.21880	17	Hotel	Desa Gandu	blok senin desa gandu
+-6.72093	108.24920	27	Restaurant	Ayam Bakar Chicken Sunda	Jln Raya Andir - Jatiwangi No. 6 Dusun Wage,02/09 Ds. Andir
+-6.72093	108.24920	27	Shop	Cikal Mandiri Genteng Jatiwangi	Jl. Raya Cicadas Jatiwangi
+-6.72093	108.24920	28	Shop	Genteng jatiwangi	Majalengka
+-6.72093	108.24920	3	Shop	Calvin Computer - Jatiwangi	Jalan Raya Bandung-Cirebon 78
+-6.72093	108.25322	-4	Alfamart	Alfamart	Jl.Lanud S. Sukani Jl. Dusun Pahing, RT.002/RW.002
+-6.72093	108.25441	28	Other places	Jatiwangi art Factory	Jl. Makmur No.71
+-6.72099	108.24980	63	Other places	PT Inchoe Paiyes	Majalengka
+-6.72102	108.29741	4	Alfamart	Alfamart Palasah	Majalengka
+-6.72106	108.25441	68	Other places	Happy Morning Studio	Jl. Makmur No.72
+-6.72107	108.25212	6	Pharmacy	Apotek Jodha	Jl. Sumurtam No.15
+-6.72111	108.29189	50	Other places	MTs Syafi'iyah	Majalengka
+-6.72112	108.24775	30	Mosque	Masjid Jami Al-Ikhlas dan DTA Surawangi	Majalengka
+-6.72121	108.27873	32	Other places	Majlis Ta'lim Rohmatul Ummah	Unnamed Road
+-6.72124	108.25323	3	Government office	Balai Desa Jatiwangi	Jl. Lanud Sukani
+-6.72126	108.29738	25	School	SD Negeri Palasah 2	Palasah
+-6.72135	108.25619	34	Other places	GALERI KOI MAJALENGKA	77H4+FF8, Jatisura, Kecamatan Jatiwangi
+-6.72139	108.24708	14	Shop	Besel Indah Pernai (BIP)	Jl sumur tama barat
+-6.72139	108.29668	52	Other places	Albahjah Tour & Travel Cabang Majalengka	Jl. Nasional no. 5
+-6.72141	108.25339	8	Restaurant	Soto Lamongan Cak Pandi	Jl. Lanud Sukani No.1
+-6.72146	108.25283	44	Shop	Bogasari Toko	Jalan Lanud Sukani 37/19
+-6.72163	108.25243	10	Pharmacy	Apotik Ikhlas	Jalan Lanud S Sukani
+-6.72171	108.29762	56	Car and motorbike	Merlin Putra Motor Car Wash	Dusun kondangjaya Blok senin, RT.03/RW.01
+-6.72187	108.28506	10	Restaurant	Satong Mang Slamet	Jl. Syarif Arifin 1
+-6.72187	108.28716	34	School	LKP Faadhila Computer	Jalan Raya Timur, Blok Trisari, Desa Majasari
+-6.72188	108.25205	31	School	Jeju Language Education	Gg. Tectona Grendis Jl. Lanud Sukani, RT.001/RW.007
+-6.72197	108.29359	-4	Gas station	SPBU Majalengka	Jalan Raya Majalengka
+-6.72199	108.25320	17	Restaurant	Mie Ayam and Bakso Mas Joko	Jl. Lanud S. Sukani
+-6.72224	108.22572	23	Hotel	Mandapa	Majalengka
+-6.72229	108.25331	24	Restaurant	Pesawahan pasiripis	Jalan Nusantara Rt 02/ Rw 01 Desa Pasiripis kec Kertajati Ka
+-6.72270	108.25340	32	Shop	Jatisura Keramik	Jl. Lanud Sukani
+-6.72292	108.28975	-23	Alfamart	Alfamart Cisambeng	BLOK JUMAT RT.01 RW.01 DESA CISAMBENG KEC.PALASAH KABUPATEN
+-6.72297	108.25319	6	Restaurant	Markas	Jatisura Beh Dinya
+-6.72306	108.29538	31	Other places	SMKN 1 Palasah	JL. JATIWANGI-PALIMANAN KM 5
+-6.72315	108.25656	48	Government office	Tempat Pemakaman Umum	Majalengka
+-6.72317	108.23022	28	Other places	Inan Beauty Salon	jalan raidah desa baturuyuk kecamatan dawuan majalengka
+-6.72319	108.28821	8	Shop	Toko Besi Suhud Jaya PP	Jl. Raya Timur No.16
+-6.72329	108.25328	32	Shop	Al-Siman Comp	Jatiwangi
+-6.72334	108.28194	11	Government office	Pemerintahan Desa Sindangwasa	Pemerintahan Desa Sindangwasa
+-6.72341	108.28179	54	Other places	Pkbm Bina Taruna	Majalengka
+-6.72343	108.28778	49	Other places	PT Citra Dimensi Arthali	Jl. Raya Cirebon - Bandung No.Km, RW.35
+-6.72368	108.25223	8	Shop	Toko Sahabat Ara	Jl. Tampian
+-6.72382	108.28757	23	Shop	Toko Albahjah SaungBalong	Majalengka
+-6.72385	108.28313	-24	Indomaret	Indomaret Sindangwasa	Jl. R.A. Kartini No.27
+-6.72402	108.28290	46	Beauty and barber	Klinik Evara Palasah Majalengka	Pos Boboko, Depan Indomaret
+-6.72406	108.28384	25	Restaurant	Pecel Lele Pos Boboko	RT.03/RW.01
+-6.72410	108.27065	8	School	Ppdb Smk Pgri Jatiwangi	Jalan Olahraga 43
+-6.72414	108.28324	14	Car and motorbike	Pos Abadi Motor	Jalan Nasional 5
+-6.72416	108.28324	21	Car and motorbike	Fos motor	Jl. Nasional 5
+-6.72417	108.27983	59	Other places	Kantor PT. Asia Madani	Loji Jatiwangi
+-6.72418	108.27387	20	School	Pondok Pesantren al Mizan	Majalengka
+-6.72419	108.25339	13	Shop	Alfin Toys	Jalan Lanud S. Sukani
+-6.72424	108.25341	14	Shop	Pusat Gadai Indonesia - Lanud S. Sukani	Jl. Lanud S. Sukani, RT/RW 003/005
+-6.72427	108.27978	60	Car and motorbike	Bengkel Tambal Ban Inpeck	Jl. Nasional No.5
+-6.72432	108.25343	11	Restaurant	Wangkringan 19	Majalengka
+-6.72438	108.28640	6	Restaurant	Surya Accesories	Jl. Raya Cirebon - Bandung, RT.01/RW.07
+-6.72449	108.25347	9	Beauty and barber	DAN+DAN Sukani Majalengka	Jl. Lanud Sukani, Rt. 1/1, No 6
+-6.72449	108.27010	46	Other places	Giri Mekar Raharja	Majalengka, Indonesia
+-6.72455	108.27333	26	Other places	SMA Unggulan Al-Mizan	Jalan Raya Timur 456
+-6.72455	108.27333	34	School	SMA Islam Al-Mizan	JL. Cibolerang Raya No.456
+-6.72460	108.27174	4	School	SDIT Al Mizan Jatiwangi	JALAN RAYA TIMUR No.1/456
+-6.72494	108.25326	14	Restaurant	Rocket Chicken	Jatiwangi 2
+-6.72505	108.26614	15	Government office	Perum Asabri Ciborelang	jln perum asabri ciborelang jtw
+-6.72505	108.27058	27	Sport	Lapangan Bola Pgri	Majalengka
+-6.72506	108.27340	47	Other places	TK Al Mizan Jatiwangi	Jl. Raya Timur No.1
+-6.72517	108.20838	11	School	Madrasah Tsanawiyah Darurrahman	Jalan Ranji Kulon
+-6.72528	108.27256	63	Travel	Triptrap Liburan Murah	Jalan raya timur Ciborelang Dusun 03 RT/RW 01/10 Jatiwangi
+-6.72534	108.24475	71	Other places	Jaf FM	Ds Mekarsari
+-6.72534	108.27353	28	School	SMK Maarif Almizan	Majalengka
+-6.72535	108.27660	9	Hospital	Puskesmas Loji	Jalan Raya Cirebon - Bandung, Loji, Kecamatan Jatiwangi
+-6.72547	108.27235	28	Car and motorbike	Dilla Toyota Majalengka	Jalan Raya Jatiwangi - Majalengka \nKawasan Jatiwangi Square
+-6.72547	108.27235	53	Other places	Maintenance and service Komputer	Jalan Raya Timur 1
+-6.72555	108.24776	12	Shop	Ci Kepuh	Majalengka
+-6.72556	108.28638	36	Other places	Ci Lumpang	Majalengka
+-6.72557	108.26599	31	Other places	Aura Production	Jl. Somawijaya No.07, RT.02/RW.08
+-6.72562	108.27644	19	Restaurant	Amanah friedd chiken jatiwangi	jl cirebon bandung. depan akun alun jatiwangi.majalengka
+-6.72568	108.27810	42	Other places	Balai Pengembangan Perbibitan Ternak Unggas Jatiwangi	Jalan Raya Bandung-Cirebon 42
+-6.72571	108.27151	52	Other places	Alam asri Majalengka	Jalan raya Cigasong Jatiwangi Majalengka dekat pom bensin ke
+-6.72574	108.27170	13	Shop	Cindy Arista Jatiwangi	Majalengka
+-6.72574	108.27170	22	Cafe	Kopi Gunung Wangi Majalengka	Jalan Raya Timur 57
+-6.72577	108.29585	45	Other places	Kalong Hideung grup	jln raya Palasah dusun kondangjaya blok kamis
+-6.72578	108.27496	14	Restaurant	Es Boba 77	jl. cirebon-bandung dusun 1 rt2 rw1 desa loji
+-6.72589	108.27319	5	School	LPK Mustika Wangi	Jalan Raya Timur Cibolerang 10
+-6.72592	108.27296	28	Other places	Ponpes Al-Mizan	Jalan Raya Timur 1
+-6.72594	108.20815	53	Other places	Rohmah Herbal Nasa Kertajati	jln Pon Pes Sirojul Athfal
+-6.72597	108.21406	47	Car and motorbike	Subur Motor Bengkel dan Car Wash	Blok rabu desa balida
+-6.72604	108.27505	37	Bank	Bank Bri	Majalengka
+-6.72607	108.27513	21	Restaurant	Pecel Lele Cak Mamat	Dsn. Taneuh Bereum, Ds. Loji, Kec. Jatiwangi
+-6.72612	108.22193	22	Shop	Saluran Irigasi Ketos	Majalengka
+-6.72613	108.26981	70	Travel	AR_ZEE TRANS official	Dsn 03, RT.03/RW.09
+-6.72618	108.25359	28	Restaurant	Jl lanud sakuni	Jl. Lanud Sukani
+-6.72619	108.20591	59	Other places	SLTPN 2 Dawuan	Jalan Salawana Balida Kec. Dawuan
+-6.72619	108.27304	26	Other places	SMA Unggulan Al-Mizan	Jalan Raya Timur 456
+-6.72621	108.25376	14	Restaurant	Toko Sayur dan Sembako Dede Angga	Jalan Lanud Sukani 40
+-6.72623	108.27306	29	School	Yayasan Al Mizan	JL. Cibolerang Raya No.456
+-6.72624	108.27303	2	Restaurant	Rumah Makan Langensari	Jl. Raya Ciborelang No.01
+-6.72626	108.25371	6	Shop	Pasar Oncomdangoh	Jl. Lanud S. Sukani
+-6.72626	108.27284	14	Restaurant	RM Langen Sari	Jalan Raya Jatiwangi
+-6.72632	108.27437	18	School	SMAN 1 Jatiwangi	Jalan Raya Timur No.02
+-6.72640	108.25378	14	Pharmacy	Apotek Firli	Jalan Lanud Sukani
+-6.72642	108.27354	26	Other places	SMPN 1 Jatiwangi	Jatiwangi
+-6.72649	108.27192	46	Shop	Tokoh aini ACC dan mainan	PERTAMINA, Jalan Raya Bandung-Cirebon 16
+-6.72660	108.27519	14	Shop	Angkringan Kaum Rebahan	Jalan raya kadipaten - palimanan , Ruko sebelah timur/wetan
+-6.72665	108.25252	39	Shop	Rumah pemotongan ayam Bintang broiler	Jl. Lanud Sukani No.17, RT.2
+-6.72666	108.27164	25	Restaurant	Nay Tobacco	Jalan Cibolerang No.23
+-6.72669	108.26302	43	Restaurant	Baso Mas Edo	Majalengka
+-6.72673	108.27422	44	Bank	Bank Perkreditan Rakyat Mitra Harmoni Indramayu	Jalan Raya Barat Cibolerang, RT. 02 RW. 02, Cibolerang
+-6.72674	108.27192	30	Other places	Notaris Nono Subarno	Jl. Raya Timur No.400
+-6.72677	108.25347	-18	Alfamart	Alfamart	Jalan Lanud Sukani, Mekarsari
+-6.72683	108.27219	-14	Gas station	SPBU Pertamina	Jalan Raya Ciborelang
+-6.72684	108.27117	30	Restaurant	Pecel Lele Mas Azzam	Majalengka
+-6.72694	108.27182	31	Other places	PT.PLN Persero RAYON Jatiwangi	NASIONAL5
+-6.72697	108.27180	-9	Gas station	Rest Area SPBU Jatiwangi - Majalengka	Majalengka
+-6.72698	108.27356	40	Sport	J&T Cargo Majalengka Official	7798+Q3W, Jl. Raya, Ciborelang, Jatiwangi, Majalengka Regenc
+-6.72707	108.27197	43	Beauty and barber	MS Glow Majalengka	MS Glow Majalengka - Komplek Praktek dr. Ita, Jl. Raya Timur
+-6.72713	108.27246	-8	Gas station	Pom 34.454.03 Palasah	Palasah-Jatiwangi
+-6.72718	108.26993	18	Shop	CK Bandana	ENDRA POLET, Jl Raya Ciborelang (200 M Barat SPBU Jatiwangi
+-6.72718	108.29925	14	Restaurant	Indah Mart	Blok Kidul, RT.008/RW.002, Sindanghaji, Kec. Palasah, Kabupa
+-6.72718	108.29925	20	Restaurant	Kedai Tamatu "Rujak Kangkung Dadakan"	Blok Dalem V Desa Weragati Kec. Palasah
+-6.72718	108.29925	23	Shop	Distro kaos musik band luar	Kp pajambon rt 4 rw 1 desa buniwangi kec palasah Majalengka
+-6.72718	108.29925	24	Shop	Condombocorinc	Grandfather Company, Palasah, Majalengka Regency, West Java
+-6.72718	108.29925	31	School	Smpn 1 Palasah	Majalengka
+-6.72719	108.25408	27	Restaurant	Baso 234 Condong Raos	Jl. Lanud Sukani No.40
+-6.72720	108.26456	57	Beauty and barber	Cukur Rambut Domanini	Majalengka
+-6.72722	108.26613	27	School	SD Negeri Cibolerang 2	Majalengka
+-6.72725	108.27135	48	Other places	Money changer majalengka	7798+V3, Ciborelang, Kec. Jatiwangi
+-6.72729	108.25058	26	School	SD Negeri Jatiwangi	Majalengka
+-6.72735	108.26996	39	Bank	Bank Perkreditan Rakyat BKPD Ligung PD	Jalan Raya Ligung 12
+-6.72743	108.25417	20	Restaurant	Pizza Apa Ya	Samping alfamart, Jl. Komp. Lanud S Sukani
+-6.72745	108.20685	30	Other places	Puskesmas Balida	Jalan Margasopana No.01
+-6.72749	108.26929	-5	Alfamart	Alfamart Ciborelang 2	Jalan Raya Ciborelang 68
+-6.72752	108.25355	15	Government office	Pemdes Mekarsari	Dusun Kliwon Desa Mekarsari Kec. Jatiwangi
+-6.72753	108.27068	2	School	LP3I Majalengka	Jl. Raya Timur No.6
+-6.72754	108.27003	39	School	Kantor Cabang Dinas Pendidikan Wilayah Ix	Jalan Raya Cibolerang 6
+-6.72755	108.26916	1	School	Citra Telematika Kursus Komputer Desain Grafis Pemasaran Digital Majal	Jln. RA Kartini, Desa Loji
+-6.72766	108.26949	42	Health	Klinik Dokter Ita	Majalengka
+-6.72769	108.26807	5	Restaurant	Toko IB3	Jl. Raya Cirebon - Bandung No.16,Ciborelang, Majalengka
+-6.72775	108.23376	37	Other places	Ci Lengkrang	Majalengka
+-6.72779	108.26904	7	Cafe	Karopi	Jl. Raya Ciborelang No.58
+-6.72788	108.26824	71	Other places	KUD Lingga Setra	Jalan Ciborelang
+-6.72791	108.26898	28	Other places	LPK Mustika Wangi	JL. Raya Timur Cibolerang, No. 15, Jatiwangi, Loji, Majaleng
+-6.72805	108.21394	4	Cafe	Kedai Arthur	Jl. Simpang No.3
+-6.72807	108.21203	28	Mosque	Mushola Hidayatul Ikhwan	Majalengka
+-6.72811	108.27092	53	Other places	Rodja FM Majalengka	Majalengka
+-6.72818	108.26849	-18	Indomaret	Indomaret Ciborelang	8f8c16912558ae0
+-6.72829	108.25438	31	Bank	Kospin Sareng Abdi	Majalengka
+-6.72829	108.26855	29	Pharmacy	Apotek Karya Waluya	Jl. Warga Sentana No.17
+-6.72836	108.26820	4	Shop	Citra Busana Collection	No, Jl. Raya Cirebon - Bandung No.15
+-6.72840	108.26790	36	Restaurant	Baso Mas Bagio	Majalengka
+-6.72840	108.26794	28	Other places	Smartfren Majalengka	Jalan Raya Bandung-Cirebon 15
+-6.72840	108.26794	43	Other places	Tirtakencana Tatawarna PT - Majalengka	Jalan Raya Ciborelang 19
+-6.72841	108.26794	49	Other places	Platinum Computer | Majalengka	Jl.Raya Ciborelang No.7 Jatiwangi
+-6.72848	108.26807	20	Government office	Polsek Jatiwangi	Jl. Raya Jatiwangi No. 264 Desa Ciborelang Kec. Jatiwangi
+-6.72854	108.26773	16	Shop	Pasar Ciborelang	Majalengka
+-6.72859	108.26788	8	Restaurant	Cak Mad Sea Food	Jatiwangi
+-6.72860	108.26767	37	Shop	Unaya Collection	Majalengka
+-6.72867	108.25549	41	Restaurant	Sama Jaya PD	JL. S Sukani, Blok Wates
+-6.72876	108.21825	34	Other places	Distributor Online Kopi Aki Away Majalengka	Jl. raya Timur No. 63, Desa Ciborelang, Kecamatan Jatiwangi
+-6.72881	108.26759	69	Car and motorbike	Iis Berdikari motor dawuan	Jl. Cirebon - Bandung blok Pajagan Sinarjati
+-6.72883	108.26755	54	Health	Praktek dr. T. Budiono	Majalengka
+-6.72885	108.26727	6	Restaurant	Mie Ayam dan Bakso Pak Gun	Jl. Raya Cibolerang Pasar Cibolerang Kios A 13-14
+-6.72891	108.26745	6	Restaurant	Soto Mang Oyo	Jl. Raya Cirebon - Bandung No.16
+-6.72894	108.21388	-17	Alfamart	Alfamart Balida	Balida rt.3 rw 6 dawuan
+-6.72915	108.21507	17	Restaurant	Ayam Geprek Kremes Balida	Blok Kamis
+-6.72917	108.22554	14	Shop	Saluran Irigasi Cilutung Timur	Majalengka
+-6.72919	108.25476	32	Restaurant	Es Kelapa Muda Bogarasa	Jl. Lanud Sukani
+-6.72924	108.26700	47	Shop	Toko Yayat	Majalengka
+-6.72925	108.21508	27	Other places	Depot Air Minum Isi Ulang Moya Ajbal	Blok Kamis
+-6.72927	108.26694	5	Pharmacy	Panca Herbal Jatiwangi	Jl. Ahmad Yani Sebelah barat Pasar
+-6.72929	108.21268	40	Clinic	Praktek Dokter Gigi Rinaldi Klinik Balida Majalengka	Jl. Protokol
+-6.72929	108.26721	47	Shop	Kredit Elektronik & Hp Jatiwangi	Jln. Jendral Jl. Ahmad Yani, RT./RW/RW.001/007
+-6.72930	108.26656	14	Beauty and barber	DAN+DAN Ciborelang	Jl. Raya Ciborelang, No 5, Rt. 1/5, Kel. Ciborelang,Kab Maja
+-6.72930	108.26692	33	Restaurant	Bubur Ayam Priangan Bandung	Majalengka
+-6.72931	108.21319	9	Shop	Wildan Cell	Jl. Desa Balida
+-6.72931	108.26859	6	Sport	Sanggar Gosali	Jl. Warga Sentana No.25
+-6.72932	108.26694	39	Other places	Dr.dwinanta	Majalengka
+-6.72935	108.26723	60	Other places	Sekretariat Dkm Nur Hidayah	Majalengka
+-6.72938	108.26672	29	Restaurant	Warung Cobek Ciborelang Jatiwangi Majalengka	ciborelang jatiwangi
+-6.72938	108.26672	50	Other places	Hadroh Bahjatul Musthofa Majalengka	Ciborelang Musola As Salam
+-6.72941	108.26517	53	Other places	Laboratorium Kita	Jl. Nasional 5 No.6
+-6.72941	108.26668	14	Car and motorbike	Adhe Roni R - Berdikari Motor Jatiwangi	Majalengka
+-6.72941	108.26668	15	Car and motorbike	Yamaha Arista Majalengka	Jl. Ahmad yani No. 06 Ciborelang - Jatiwangi - Majalengka 45
+-6.72941	108.26668	17	Car and motorbike	Gallery Yamaha Majalengka - Dede Bahrudin	Jl. Ahmad yani No. 06 Ciborelang - Jatiwangi - Majalengka 45
+-6.72941	108.26668	23	Church	GPdI Sola Gratia Jatiwangi	Majalengka
+-6.72941	108.26668	26	Other places	Ahli kunci majalengka- Lame Jaya Kunci	\nJl.ahmad yani ruko sutawangi - jatiwangi majalengka \n
+-6.72943	108.26670	29	Restaurant	Soto Raja	Majalengka
+-6.72948	108.26729	54	Other places	Radio Fantasi 70	Jalan Raya Timur 65
+-6.72951	108.26730	3	Government office	Kantor Kepala Desa Cibolerang	Jl. Raya Cirebon - Bandung
+-6.72952	108.25495	7	Shop	Metro Ponsel	Jl. Lanud Sukani
+-6.72954	108.26630	18	Shop	Complete Selular Jatiwangi 2	Jl. Raya Ciborelang No.6, RT.2
+-6.72961	108.21886	36	Shop	Asian Phone	Gang
+-6.72967	108.26617	57	Other places	Berdikari Interior	Jl. Nasional 5
+-6.72972	108.26627	14	Restaurant	Ratu Bakery	Ciborelang
+-6.72973	108.25526	2	Restaurant	Surya Toserba	Jl. Komp. Lanud S Sukani
+-6.72982	108.26605	46	Other places	SD Negeri Ciborelang I	Jl. Raya Timur Desa Ciborelang
+-6.72989	108.26740	9	Government office	Desa Ciborelang Official	Jl. Raya Ahmad Yani, Ciborelang Kec. Jatiwangi
+-6.72994	108.26350	59	Beauty and barber	Salon Moed-moed	Majalengka
+-6.72997	108.26554	31	Health	Praktek Bidan Oneng Herawati	Raya cirebon Paliman No.87
+-6.73000	108.25590	31	Other places	MAN 3 Majalengka	Jalan Lanud S Sukani 110
+-6.73007	108.22071	15	Minimarket	Toko REREY Mandapa	Majalengka
+-6.73023	108.25548	14	Cafe	Niskala Coffee	Jl. Lanud Sukani
+-6.73026	108.26569	7	Restaurant	Tahu Sumedang Tubagus Sari Ciborelang	Jl. Raya Ciborelang No.98
+-6.73030	108.26502	45	Restaurant	Callicookie & Dimsum Cimoet	Apotek Farma Kusumah, Jl. Raya Ciborelang No.115b
+-6.73032	108.26524	33	Car and motorbike	Planet Ban A. Yani Cibolerang	Jl. Ahmad Yani No.Rt. 02/ 014
+-6.73034	108.26502	23	Pharmacy	Apotek Farma Kusumah	Jalan
+-6.73039	108.26492	48	Beauty and barber	Herdi Salon	Ciborelang Jatiwangi
+-6.73043	108.26480	46	Shop	Kredit Handphone Ciborelang	RBC Cafe, Sebrang Klinik Ciborelang Medika, Dekat, Jl. Raya
+-6.73045	108.25542	62	Other places	SDIT Al-Kamil	Majalengka
+-6.73050	108.26521	25	Bank	Bank Bni Jatiwangi	Jl. Raya Ciborelang
+-6.73055	108.25548	38	School	Raudhatul Athfal Al-Hurriyyah	Jl. Lanud Sukani
+-6.73062	108.26479	12	Hospital	Klinik Ciborelang Medika	Ciborelang Jatiwangi
+-6.73063	108.26480	15	Restaurant	Mie Ayam Mas Bayu	Jl. Nasional No.5
+-6.73064	108.26933	21	Restaurant	Warung Gerobak	Jl. Warga Sentana
+-6.73067	108.26476	8	Shop	Bay Cell	Jl. Raya Ciborelang No.89, RT.02/RW.14
+-6.73072	108.26929	10	Shop	Satria Cell	Jl. Warga Sentana
+-6.73073	108.26440	20	Pharmacy	Apotek Aquarius	Jl. Raya Cirebon - Bandung No.6
+-6.73074	108.26468	45	Car and motorbike	Khansa Oto Care	Jl. Raya Cirebon - Bandung
+-6.73090	108.26408	-9	Alfamart	Alfamart Raya Ciborelang	Jalan Raya Ciborelang 1
+-6.73092	108.25589	31	Church	Gereja Penyebaran Injil	Jalan Tanjungkerta 199
+-6.73104	108.26418	1	Shop	Calvin Computer - Jatiwangi	Jl. Raya Ciborelang No. 84 Jatiwangi (depan Apotek Aquarius)
+-6.73106	108.26383	4	Restaurant	Kedai PCB	Jl. Nasional 5
+-6.73111	108.26408	40	Other places	Reasa Tjandisaka Dr	Jl. Raya Ciborelang No.79
+-6.73136	108.26344	37	Restaurant	RM. Kapau Gadang	Raya cirebon Paliman
+-6.73142	108.26373	45	Car and motorbike	Handri arista yamaha	Jalan A Yani 3
+-6.73147	108.25606	10	School	Paud Tk Angkasa Lanud SKI	Jl.Lanud Sugiri Sukani
+-6.73147	108.25606	34	Other places	KSP Jaya Nusantara Persada	Jl. Lanud S. Sukani Ds. Mekarsari Jatiwamgi
+-6.73154	108.26351	29	Other places	Polsek Jatiwangi	Jl. Raya Jatiwangi
+-6.73156	108.26270	2	Bank	Bank BJB	Jalan Jenderal A Yani 15
+-6.73161	108.26326	63	Other places	Arista Jatiwangi	Jl. Ahmad Yani
+-6.73162	108.22195	23	Sport	Lapang Mandapa	Majalengka
+-6.73171	108.25717	3	Hospital	Puskesmas Jatiwangi	Jalan Lanud S.Sukani
+-6.73172	108.26273	26	Car and motorbike	Honda Berdikari Motor Jatiwangi	Jalan A Yani 1
+-6.73174	108.26318	31	Bank	BRI Unit Jatiwangi	Jl. Ahmad Yani No.5
+-6.73180	108.22090	37	Mosque	Masjid Jami Al-Imam Mandapa	Majalengka
+-6.73187	108.22109	17	Government office	Kantor Kepala Desa Mandapa	Majalengka
+-6.73189	108.25616	8	Restaurant	Swike Chandra	JL. Lanud Sukani, No. 85, Jatiwangi
+-6.73195	108.26258	39	Other places	Pusat Gadai Indonesia - Jatiwangi	Jl. Ahmad Yani No 2,Kel. Ciborelang
+-6.73202	108.22293	5	School	SDN Mandapa I	Blok Ahad Desa Mandapa
+-6.73203	108.26254	39	Restaurant	Kebab Crown Jatiwangi	Jl. Ahmad Yani
+-6.73206	108.26253	39	Shop	DediBerdikari2	Jalan A Yani 1
+-6.73206	108.26253	45	Car and motorbike	Rian Berdikari Motor Jatiwangi	Jalan A Yani 3
+-6.73206	108.26253	6	Car and motorbike	Yamaha Arista Jatiwangi	Jalan A Yani 1
+-6.73206	108.26253	70	Car and motorbike	Alfarez Berdikari Motor Jatiwangi	Jalan A Yani 3
+-6.73209	108.25623	56	Other places	Gereja Kristen Indonesia	Jl. Lanud Sukani No.79
+-6.73210	108.25623	15	Church	GKI Pengampon Bajem Jatiwangi	Jl. Lanud Sukani
+-6.73222	108.25635	3	Cafe	Running Coffee and Roastery	Jl. Lanud Sukani Depan puskesmas No.58 sukani no 56
+-6.73233	108.26192	14	Cafe	Warung Kopi Sinar Abadi	Jl. Raya Cirebon - Bandung
+-6.73237	108.25625	18	Restaurant	Lenkote Majalengka	Jl. Lanud Sukani No.77 Kab. Majalengka
+-6.73238	108.26171	21	Government office	Balai Desa Sutawangi	Sutawangi Jatiwangi Majalengka Jabar Indonesia
+-6.73239	108.26286	4	Restaurant	Kedai Ilfashop	Unnamed Road
+-6.73245	108.26209	23	Restaurant	Ayam Bakar & Goreng Berkah	Alun - alun Sutawangi Kec. Jatiwangi
+-6.73245	108.26209	34	Shop	Moza Interior	Desa Burujul Kulon (Depan SPBU AL-MASOEM) Kec. Jatiwangi
+-6.73245	108.26209	39	Beauty and barber	MS Glow Majalengka	MS Glow Majalengka - Komplek Praktek dr. Ita, Jl. Raya Timur
+-6.73245	108.26209	6	Shop	Alun2 Sutawangi Jatiwangi	alun alun jatiwangi
+-6.73245	108.26209	67	Other places	Ucu Supriatna Mjk	Perum Gn Sari
+-6.73248	108.26458	70	Other places	TV twonezat	Jalan Pengairan 1315
+-6.73251	108.25577	6	Church	Gpi Alpha Omega Jatiwangi	Jl. Tanjung Kerta No.201
+-6.73253	108.26155	36	Restaurant	Roti bakar w.o.w	Raya cirebon Paliman No.66
+-6.73253	108.26191	3	Shop	Fan's Aksesoris Handphone	Jl. Ahmad Yani depan balai
+-6.73262	108.26292	6	Cafe	Ninyuh Kopi	Ciborelang, Jatiwangi, Kabupaten Majalengka
+-6.73266	108.26153	27	Shop	Optik Salsa Fortuna	Raya cirebon Paliman No.66
+-6.73267	108.26119	12	Minimarket	Yomart Jatiwangi	Raya cirebon Paliman No.50
+-6.73270	108.21928	33	Restaurant	Cahaya Cita Rasa Kuliner	Blok Leuwipanas Bado RT03 RW 04 NO. 12
+-6.73270	108.26125	37	Restaurant	Roti Bakar Mang Udel	Raya cirebon Paliman No.40
+-6.73273	108.25594	7	Shop	Kios Burung BoS	Jl. Tanjungkerta / posong No.156
+-6.73277	108.26110	37	Beauty and barber	Kenzzi Salon	Jl. Raya Cirebon - Bandung No.10
+-6.73284	108.26125	8	Shop	Toko Koja Jatiwangi	Jl. Bandung - Palimanan No.10
+-6.73285	108.26125	10	Restaurant	Bakso Kliwon Jatiwangi	Jl. Ahmad Yani
+-6.73292	108.26086	3	Shop	Tele Ring Jatiwangi	Jalan Ahmad Yani No.48, Sutawangi, Kecamatan Jatiwangi
+-6.73293	108.26117	20	Restaurant	Amanah friedd chiken jatiwangi	jl cirebon bandung. depan akun alun jatiwangi.majalengka
+-6.73293	108.26186	7	Mosque	Masjid Besar Al-hurriyyah Majalengka	Kecamatan Jatiwangi Kabupaten Majalengka
+-6.73297	108.26082	28	Car and motorbike	CK Bandana	TASYA MOTOR, Jl Raya Bandung-Cirebon Jatiwangi (Jl Raya Jati
+-6.73300	108.26052	0	Shop	Mitra Gadget Complete	Jl. Raya Cirebon - Bandung No.52
+-6.73308	108.28509	26	Other places	Ahass Gulan Motor	jalan raya waringin kecamatan palasah
+-6.73310	108.26075	27	Restaurant	Sosis Bakar & Friends	Alun alun sutawangi
+-6.73315	108.23161	35	Mosque	Masjid Miftahul Huda	Baturuyuk, Dawuhan, Baturuyuk
+-6.73327	108.26234	24	School	TK Anggrek Sutawangi	sebelah Selatan alun alun sutawangi
+-6.73330	108.26062	52	Other places	Nur Maya Laundry	Jl. Jend A Yani 47 Dusun 3 Rt/Rw 04/07
+-6.73333	108.21610	34	Other places	Warung Nasi Bu Enok	Jln. Leuwipanas No 13 Blok Pos Rt. 001 Rw. 003 Desa Sinarjat
+-6.73333	108.29999	45	Other places	Depo Semut Jepang Majalengka	Jl.Harapan Baru, Blok Jum'at Rt002/Rw002 Karamat Palasah, ma
+-6.73336	108.26228	38	School	SDN Sutwangi 4	Jalan Raya Kadipaten- Raya Palimanan
+-6.73338	108.26051	14	Shop	Jatiwangi Gas	Jl. Raya Cirebon - Bandung
+-6.73340	108.26180	16	Government office	KUA Kec. Jatiwangi	Jl. Paseureuhan No.28
+-6.73344	108.26281	6	Government office	Kantor Kecamatan Jatiwangi	Jl. Ki Bagus Rangin
+-6.73349	108.21935	5	Shop	Super Tiles Jatiwangi	Blok Leuwipanas No, Majalengka Regency, RT.03/RW.06
+-6.73378	108.26000	-23	Alfamart	Alfamart	Jl Ahmad Yani No 126 Rt 01 Rw 09 Desa Sutawinangun, Desa
+-6.73379	108.26308	47	Other places	Alun	Jalan Raya Jatiwangi - Cirebon
+-6.73384	108.26201	31	Beauty and barber	Salon Gendhies	Jl. Paseureuhan
+-6.73388	108.25742	18	Bank	Panin Bank	JL. Kol.S.Sukani 27, Jatiwangi, Cirebon, 45454
+-6.73395	108.25944	40	Cafe	Kedai Tanggal Tua	Jl. Ahmad Yani No.327
+-6.73400	108.25967	13	Church	Gereja Katolik Stasi Kristus Raja, Jatiwangi	Majalengka
+-6.73418	108.26204	40	Other places	Gedung KGD Jatiwangi	Majalengka
+-6.73429	108.25918	32	School	Ganesha Operation Jatiwangi	Samping Bank BCA, Jl. Ahmad Yani No.11
+-6.73430	108.25902	59	Other places	Madrasah Tsanawiyah Almizan	Jalan Raya Bandung-Cirebon 4545
+-6.73434	108.25879	-5	Indomaret	Indomaret	Raya cirebon Paliman No.18
+-6.73438	108.26322	15	Government office	BMKG Kertajati - Majalengka	Jl. Letnan A. Arzain No.28
+-6.73442	108.20274	37	Other places	Ci Hangseur	Majalengka
+-6.73448	108.25893	1	Bank	BCA	Jl. Jend. A. Yani No.224
+-6.73457	108.22807	6	School	LPK Dongyang Hakwon	Jalan industri blok sabayu, RT.002/RW.002
+-6.73465	108.25880	29	Shop	Pandawa Mas Elektronik	Samping bank BCA, Jl. Raya Cirebon - Bandung jalan ahmad yan
+-6.73471	108.25859	17	Church	GPdI Solafide Jatiwangi	A Jl. Ahmad Yani
+-6.73472	108.20277	36	Other places	Ci Koronjo	
+-6.73473	108.25799	33	Shop	Toko Family	Jl. Lanud Sukani
+-6.73473	108.25854	8	Restaurant	Nasi Lengko Ceu Een	Jl. Ahmad Yani No.1
+-6.73477	108.26765	69	Other places	Romi Erlangga Daya Honda Majalengka	Jalan kiai Haji Abdul Halim 322
+-6.73481	108.25803	33	Shop	Duta Irama Elektronik	Jl. Lanud Sukani No.3
+-6.73490	108.25823	36	Restaurant	Lampu Merah Jatiwangi	Jl. Raya Timur
+-6.73498	108.22323	47	Minimarket	Aiman Bird Shop	Jl. Industri Blok Sabayu
+-6.73499	108.25811	5	Shop	Olivia Cell Merah	Olivia Cell Merah
+-6.73509	108.22412	14	School	SD Negeri Baturuyuk 1	Majalengka
+-6.73513	108.25801	11	Sport	Lius Pancing	Jalan Raya Barat No.25
+-6.73519	108.22403	29	Health	Apotek Almahyra Farma	Blok Sabayu, RT.003/RW.006
+-6.73521	108.25826	34	Car and motorbike	Waroeng Toyota 2000	Sutawangi, Jatiwangi Square
+-6.73521	108.25826	53	Car and motorbike	Dealer Toyota Majalengka	Komplek Jatiwangi Square Blok C 6 sd 8 Jatiwangi
+-6.73521	108.26031	1	School	SMP IT Ar-Ridlo	Jl. Mawar, RT.01 rw08
+-6.73526	108.25803	50	Other places	Ahli kunci immobilizer dan brangkas majalengka	Jalan Raya Ciborelang
+-6.73527	108.24007	10	School	Kemal Education Center	Blok Ciporang rt 002 rw 006
+-6.73529	108.26259	69	Beauty and barber	Pangkas Rambut Kita	Jl. Paseureuhan
+-6.73536	108.22723	53	Other places	Baturuyuk Majalengka Jawa Barat Indonesia	Jl. Industri, Baturuyuk, Dawuan 45453, Majalengka, Jawa Bara
+-6.73541	108.25856	90	ATM	ATM Mandiri MJL CB JATIWANGI	JL. JATIWANGI SQUARE
+-6.73557	108.25863	9	Bank	Bank Mandiri KCP Jatiwangi Majalengka	Jatiwangi Business District Kav. 5
+-6.73567	108.25919	5	Car and motorbike	Toyota Majalengka	komplek jatiwangi square, Jl. Jatiwangi - Majalengka No.6
+-6.73571	108.27907	30	Other places	Gudang Ki Jagad Sampurna	Gudang Ki Jagad Sampurna
+-6.73578	108.25914	36	Car and motorbike	Auto2000 Jatiwangi Majalengka	Jatiwangi square
+-6.73581	108.25880	39	Car and motorbike	Honda Mulya Putra Majalengka Official	Majalengka
+-6.73584	108.25900	35	Other places	Gio Toyota Majalengka	Kawasan Jatiwangi Square Blok C6 - 8 Desa Sutawangi, Kec. Ja
+-6.73585	108.25896	25	Car and motorbike	Dhanz999	majalengka
+-6.73604	108.25896	29	Other places	Blusky	Jatiwangi Square
+-6.73624	108.22361	43	Other places	Sabayu Baturuyuk	Majalengka
+-6.73634	108.25733	48	Other places	Telkom Jatiwangi	Jl. Ahmad Yani No.029
+-6.73636	108.25960	14	Hotel	Hotel Achiera Jatiwangi	Hotel Achiera
+-6.73639	108.26308	18	Government office	Mesjid Al-Hurriyah Jatiwangi Majalengka	Majalengka
+-6.73671	108.25954	38	Cafe	Kopi Loopsie	Ruko B5
+-6.73677	108.25725	14	Restaurant	Bakso Kliwon	Cicadas
+-6.73692	108.25661	48	Other places	Genteng Jatiwangi	Jatiwangi
+-6.73692	108.25882	31	Other places	Jatiwangi Square	Jl.A.Yani
+-6.73701	108.25772	32	Car and motorbike	Garuda Motor	Jl. Jatiwangi - Majalengka
+-6.73701	108.25972	5	Car and motorbike	Merdeka Motor	Komplek Ruko Square
+-6.73704	108.25978	29	Bank	Koperasi Rentha Jaya Anugerah	Jl.Boulevard JBD Jatiwangi Square, Bl. Bl No.15
+-6.73711	108.25777	24	Restaurant	Seblak Alvaro	Jalan
+-6.73712	108.27369	31	School	SDN Leuweunggede IV	Majalengka
+-6.73728	108.25648	27	Restaurant	Martabak Ramayana	Jl. Raya Cirebon - Bandung
+-6.73732	108.25637	42	Cafe	Nouka Coffee & Kitchen	Jl. Raya Cirebon - Bandung No.06
+-6.73746	108.25623	14	Restaurant	Sambal Bakar Ibu Nur	Jatiwangi
+-6.73748	108.22822	27	Travel	Kedai kelapa	Jalan Desa Dawuan 1
+-6.73753	108.25732	33	Shop	Zulfah Service	Jl. Desa Cicadas
+-6.73756	108.22497	16	Mosque	An Nur	AN NUR. (Abah EKA)\n0812-2112-684\nhttps://maps.app.goo.gl/e
+-6.73757	108.25644	31	Clinic	Ahli Gigi Nurjanto	Jl. Bandung - Palimanan No.45
+-6.73764	108.25601	3	Hotel	Jatiwangi Guest House Syariah 2 & Caffe	Jl. Raya Cirebon - Bandung
+-6.73765	108.25604	21	Cafe	Jatiwangi Kopi	Jl. Raya
+-6.73766	108.23212	41	Beauty and barber	Anisah Store Majalengka	Jl. Industri blok caringin, RT.04/RW.01
+-6.73779	108.22418	18	Mosque	Masjid At-Taqwa	Majalengka
+-6.73784	108.25548	36	Shop	Permata Optikal	Jalan Raya Cicadas 163
+-6.73786	108.26042	15	Shop	Jatiwangi Square	Jatiwangi Business District Kav.3
+-6.73787	108.26040	2	Hotel	Achiera Hotel and Convention	square, Jatiwangi, blok CL No.Kav. 8H
+-6.73789	108.22549	56	Car and motorbike	Bengkel Azriel Jaya Motor	Majalengka
+-6.73793	108.25890	61	Other places	SMP Negeri 3 Jatiwangi	Jalan Raya Andir
+-6.73811	108.26320	38	School	Lembaga Kursus dan Pelatihan Yayasan As-Sakinah	Dusun Kapur No.01, RT.003/RW.02
+-6.73813	108.25262	14	Bank	Bank Bri Unit Cicadas Cs_0811342428	Jalan Raya Cicadas No. 18
+-6.73823	108.25549	46	Other places	Kantor FIF Jatiwangi	Jalan Ahmad Yani Jatiwangi
+-6.73830	108.22883	19	School	TK Arrohmah Baturuyuk	jl. Pajajaran rt/rw:03/03 Desa Baturuyuk Kec. Dawuan Kab. Ma
+-6.73842	108.25647	14	Cafe	The Crumbs Coffee	Jatiwangi
+-6.73861	108.25471	3	Gas station	Spbu Cicadas Jatiwangi	NASIONAL5
+-6.73877	108.22307	38	Other places	Ci Garut	Majalengka
+-6.73894	108.23721	46	Car and motorbike	Devina Bengkel	Majalengka
+-6.73896	108.25446	56	Car and motorbike	Service Dinamo & Cabel Bodi Jalan Raya Cicadas	Jl. Raya Jatiwangi
+-6.73901	108.21848	64	Other places	1329 Repair	Blok Pos, RT.04/RW.03
+-6.73907	108.26150	42	Other places	PB. Sri Mukti	Jln. Raya Jatiwangi Majalengka No 26, Dusun No.02, RT.02/RW
+-6.73907	108.26150	43	Other places	Pabrik Beras Sri Mukti Jl. Raya Kapur Utara - Jatiwangi - Majalengka	Majalengka
+-6.73915	108.25438	25	Bank	Bank Bri	Jl. Raya Cirebon - Bandung No.18
+-6.73922	108.22808	70	Other places	Jual Domba Dan Bibit Rumput Odot, Rumput Pakchong Pandawa Opat Farm	Blok Caringin RT001 RW001 Desa Baturuyuk Kecamatan Dawuan
+-6.73930	108.26083	33	Other places	UDTour And Travel Universal	Jl. Raya Baribis Jatiwangi no 168 Cigasong Majalengka
+-6.73937	108.22816	7	Restaurant	Lele Mutiara Majalengka	Blok Caringin, RT.001/RW.001
+-6.73973	108.23999	11	Shop	Ci Nancang	Majalengka
+-6.73988	108.25133	54	Other places	Karang Taruna Cita Karya	Jl. Cigasong - Jatiwangi
+-6.74017	108.26021	23	Restaurant	Prapatan Jatiwangi	Jatiwangi
+-6.74018	108.22757	8	Bank	Bank BRI Balida	Jalan Raya Kasokandel No.292 Ranjikulon, Jalan Raya Kasokand
+-6.74031	108.22762	29	Other places	Santri Putra Asasul Huda	Pondok Pesantren Asasul Huda
+-6.74042	108.25511	32	Other places	MTA Perwakilan Majalengka	Jl. Desa Cicadas
+-6.74046	108.22805	1	Restaurant	Pasar Gunung Sari	Pasar Gunungsari
+-6.74057	108.25317	-6	Gas station	SPBU Pertamina Burujul Wetan	Jalan raya kasokandel
+-6.74091	108.22666	21	Cafe	Teras Kopi Aki	Majalengka
+-6.74099	108.24289	28	Hotel	Penginapan Tenang Jaya Motor Si Raja Baud	Dusun Cinancang RT. 005 RW. 005, RT.Cinancang Rt/RW.005/005
+-6.74118	108.22556	41	Hotel	Rian Kost	Jalan Raya Bandung-Cirebon 16
+-6.74121	108.22559	26	Other places	Puskesmas Kasokandel	Jl. Raya Cirebon - Bandung No.1
+-6.74133	108.22633	39	Other places	Lobby LYG Garment Indonesia	Majalengka
+-6.74133	108.25677	31	Other places	Service Elektronik Jatiwangi-Majalengka	Jalan Timbangan no 12 Desa Cicadas Blok Minggu
+-6.74135	108.24352	64	Other places	Angkasa Surya	Jalan Raya Ds. Brujul Kulon, Jatiwangi
+-6.74136	108.25269	45	Car and motorbike	AM Audio Mobil	Majalengka
+-6.74138	108.24295	12	Hotel	OYO 90333 Wisma Tenang Jaya Syariah	Burujul Kulon, Majalengka, Jawa Barat, Majalengka
+-6.74140	108.25108	36	Shop	Genteng Super Imang	JL. Raya Burujul Wetan, Jatiwangi
+-6.74146	108.24217	-19	Gas station	Pom Bensin Al-Masoem Burujul Kulon	Jl. Raya Cirebon - Bandung No.234
+-6.74152	108.25241	14	Mosque	Masjid Al-Ikhwan	Jl. Nasional 5 No.16
+-6.74153	108.24116	21	School	SMK Kesehatan Bhakti Kencana	Jl. Burujul - Ranji No.17
+-6.74164	108.24180	38	Car and motorbike	Radistia Jaya Motor	Jl. Raya Cirebon - Bandung No.234
+-6.74167	108.24249	14	Shop	Pusat Gadai Indonesia - Desa Burujul	Jl. Raya Burujul Kulon No 9 Desa Burujul Kulon
+-6.74176	108.24982	35	Other places	KEBON KOPI	BLOK AHAD
+-6.74176	108.24982	58	Other places	Zidan Genteng Jatiwangi	Jatiwangi
+-6.74181	108.24075	9	Cafe	Kapal Api Stock Point Majalengka	Majalengka
+-6.74182	108.23559	11	Restaurant	D' Empire	Jalan Raya Cirebon - Palimanan, Gunungsari, Kasokandel. Keca
+-6.74182	108.25038	44	Sport	Konsolidator Lion Parcel Majalengka	Jln. Raya Cirebon Bandung Desa Burujul Wetan Blok Jum'at, Ke
+-6.74183	108.23945	58	Other places	Lokasi Sabayu Regency	Majalengka
+-6.74187	108.25076	27	Beauty and barber	Salon Kita Jatiwangi	Jl. Bandung - Palimanan No.27
+-6.74187	108.25076	7	Restaurant	Warung sate pajagan	Blk. Jum'at pajagan
+-6.74188	108.25004	21	Shop	Toko Plastik Gemilang Jatiwangi	Majalengka
+-6.74188	108.25004	24	School	Raudlotul Muta'allimiin Jatiwangi	Majalengka
+-6.74188	108.25004	27	Hotel	Majalengka Raharja	Majalengka
+-6.74188	108.25004	3	Shop	Royal Petshop Jatiwangi	Jl. Paseureuhan RT 003 RW 007 Desa Sutawangi Kec. Jatiwangi
+-6.74188	108.25004	33	Other places	SMPN 2 Jatiwangi (Luhur Budi Tinggi Prestasi)	Jatiwangi Majalengka
+-6.74188	108.25004	52	Other places	Olivia Cell Jatiwangi	Majalengka
+-6.74191	108.24072	43	Shop	H Idris Perus	Raya cirebon Paliman No.234
+-6.74193	108.24860	27	Shop	Jembar Raya	Jalan Raya Burunjul Wetan No.78
+-6.74194	108.25174	1	Cafe	Kedai Kopi Jebor	Jl. Raya Cirebon - Bandung No.55
+-6.74195	108.25175	2	Cafe	Kedai Rumah Duren	Jl. Raya Cirebon - Bandung No.55
+-6.74199	108.21963	4	School	Sdn Sinarjati 2	Blok Pos RT. 01 RW. 05
+-6.74199	108.24049	5	Shop	Puncak Jaya Baja Majalengka	Desa Burujul Kulon Dsn Ciwalur
+-6.74203	108.25027	40	Restaurant	Baso ikan saos sambalado	Majalengka
+-6.74203	108.25070	9	Shop	Toko Gege	Jl. Bandung - Palimanan
+-6.74203	108.25175	54	Other places	Sd Negeri 2 Burujul Wetan - Jatiwangi - Majalengka	Jl. Burujul Wetan Blok Kemis
+-6.74204	108.25175	34	School	Albarokah tahfidz center	Blok rebo desa Burujul Wetan
+-6.74204	108.25175	43	Other places	PT Shinwoo Mulia	Majalengka
+-6.74205	108.23621	48	Other places	PT Pinus Merah Abadi	Jl. Raya Cirebon - Bandung No.97
+-6.74206	108.25061	43	Shop	Grosir Ummi Koleksi	Majalengka
+-6.74207	108.25146	17	Cafe	Cafe Kembel	Burujulwetan
+-6.74207	108.25146	30	Restaurant	Kandaga	Jl. Desa Burujulwetan Blok Rebo RT 02 RW 01
+-6.74208	108.25176	43	Other places	Perumahan Jatiwangi Regency	Blok sabtu (Gorowong) Desa Burujul Wetan Kec. Jatiwangi Kab
+-6.74228	108.24081	64	Other places	Ijen Perus	Ds Burujul Kulon Blok Ciwalur
+-6.74229	108.24075	27	School	Pondok Pesantren As Sakiinah	Jalan Ciwalur, Blok Ciwalur, Burujul Kulon
+-6.74232	108.24194	14	School	SMP Muhammadiyah Jatiwangi	Majalengka
+-6.74233	108.24557	6	Shop	Puncak Jaya Baja Majalengka	Desa Burujul Kulon Dsn Ciwalur
+-6.74249	108.26466	1	School	Ponpes Darussalam Sukaraja	Jalan Kapur Selatan 17
+-6.74294	108.26506	13	Shop	cvapor_jatiwangi	Jalan Raya Sukaraja 8
+-6.74295	108.22885	40	Shop	Alifa collection	Jl. Protokol Blok kamis, RT.01/RW.01
+-6.74341	108.25086	56	Other places	Candy Studio Jatiwangi	Jl. Desa Burujul Wetan blok jumat
+-6.74342	108.24713	21	Mosque	MT Almubarok Syatiby	Majalengka
+-6.74344	108.21849	28	Other places	Polsek Dawuan	Jl. Kaso Kandel-dawuan
+-6.74350	108.26513	59	Car and motorbike	Bengkel Mobil Maler Putera Darwan	Samping Sinar Jaya AC, Jl. Jatiwangi - Majalengka - Karayuna
+-6.74356	108.21815	71	Other places	Juragan Printing & Sticker	Jl.Rusti Blok Selasa Desa Genteng Kecamatan Dawuan Majalengk
+-6.74367	108.29316	16	Minimarket	Toko SRC Nono Trisno	Jl. Margamulya
+-6.74370	108.21824	2	Government office	Kantor Kecamatan Dawuan	Jl. Raya Cirebon - Bandung
+-6.74375	108.24037	4	School	Alumni BK Jtw	Jalan Raya Sukowati 11
+-6.74395	108.23621	50	Other places	Pondok Pesantren Assakiinah	Majalengka
+-6.74398	108.29282	33	Mosque	Masjid Al Mubabasyir	Majalengka
+-6.74403	108.21760	27	Government office	Makam Cikanjut	Majalengka
+-6.74404	108.21846	0	Gas station	Spbd 34 Kaso Kandel	Jalan Raya Bandung-Cirebon
+-6.74477	108.25276	72	Other places	Super Ikin Putra Abel	Majalengka
+-6.74498	108.25089	2	Shop	Tyboom Store	Blok Sabtu
+-6.74505	108.24453	30	Shop	Toko Rehan	burujulkulon
+-6.74531	108.23792	29	Restaurant	Toko Salwa	8f8c16913a1d196
+-6.74535	108.25208	21	School	MTS Negeri 10 Majalengka	Majalengka
+-6.74552	108.25086	28	Beauty and barber	Fabian Salon	Gg. Masjid Al-Jumhuriah
+-6.74569	108.25089	21	Shop	Pasar Kojengkang Burujul Wetan	Jtw
+-6.74577	108.21018	5	School	SD Negeri Sinarjati 3	pajagan Sinarjati Kec Dawuan Kab Majalengka
+-6.74583	108.23277	39	Other places	Ci Porang (vattendrag i Indonesien, lat -6,75, long 108,23)	Majalengka
+-6.74598	108.24702	23	Shop	Q-Wiar Cell	Burujulwetan
+-6.74601	108.21955	31	School	SD Gunungsari IV	Majalengka
+-6.74613	108.21590	31	Car and motorbike	22 Motor	Jl. Raya Cirebon - Bandung
+-6.74618	108.24342	14	Pharmacy	Apotek Burujul	Desa Burujul Kulon kecamatan Jatiwangi kabupaten majalengka
+-6.74619	108.24802	34	School	Albarokah tahfidz center	Blok rebo desa Burujul Wetan
+-6.74620	108.21539	39	Other places	BRI Unit Ranjikulon	Majalengka
+-6.74621	108.24379	13	Sport	Eltent Gym	Majalengka
+-6.74627	108.21920	37	Other places	Perum Gunung Sari Indah	PGSI
+-6.74634	108.22951	45	Other places	Raudhatul Athfal Baiturrohmat	Blok Rabu
+-6.74635	108.24570	34	Other places	OYO 90333 Wisma Tenang Jaya Syariah	1, Burujul Kulon
+-6.74638	108.21873	43	Other places	SMPN 1 Kasokandel	jalan desa kasokandel
+-6.74639	108.24462	7	School	SD Negeri 1 Burujul Wetan	Jl. Burujul Wetan Blok Kamis
+-6.74644	108.21775	26	Hotel	Wisma 22	Jalan Raya Bandung-Cirebon
+-6.74644	108.24731	25	Pharmacy	Apotek Fabio	Majalengka
+-6.74649	108.24803	8	Cafe	Kandind Food	Jl. Desa Gg. Masjid Al-Jumhuriah No.24
+-6.74657	108.24529	73	Other places	Genteng Super Imang	Jalan Raya Barat Burujul Wetan
+-6.74667	108.21810	4	Restaurant	The Yellow Rice House	Jl. Mawar Raya No.12 Blok A
+-6.74667	108.21840	36	Restaurant	Warungg Sunda	Jalan raya Kasokandel
+-6.74681	108.21456	39	Other places	CV. Raihan Jaya Paving Block	Raya cirebon Paliman 16
+-6.74705	108.26607	24	Shop	Blink Cell	Dusun manis no.09 rt/rw: 001/003 desa: andir kecamatan:
+-6.74708	108.21648	18	Health	Dipa Pharmalab	Kasokandel, Majalengka
+-6.74713	108.21490	66	Other places	Rental Motor Basobalap Kasokandel	Jl. Raya Cirebon - Bandung No.16
+-6.74725	108.24882	14	Restaurant	Warung Seblak Nugi	Gg. Masjid Al-Jumhuriah
+-6.74739	108.29121	29	School	SD Negeri Waringin 2	Majalengka
+-6.74743	108.21718	26	Restaurant	warung_sate_maranggi_bu_erum	Warung Sate Maranggi, Jl. Babakan Indah Blok Babakan Indah
+-6.74754	108.25600	33	Other places	Genteng Jembar Raya	Jalan Burujul Wetan 78, Jatiwangi
+-6.74755	108.22931	23	Mosque	Masjid Jami Baiturrohim	Majalengka
+-6.74765	108.22942	23	School	SD Negeri Gunung Sari 1	Majalengka
+-6.74769	108.22971	8	Government office	Balai Desa Gunungsari Kasokandel Majalengka	Majalengka
+-6.74770	108.24961	32	Restaurant	Dapur Wa' Ni	Blok Senin Jl. Desa Burujul Wetan No.006, RT.002
+-6.74774	108.22964	24	Government office	Kantor Kepala Desa Gunungsari	Majalengka
+-6.74781	108.21350	6	Gas station	SPBU Pertamina Kasokandel	Jl. Raya Kasokandel, Sinarjati, Kadipaten, Jl. Raya Cirebon
+-6.74784	108.21339	54	Other places	Berdikari Motor Dawuan	Dawuan Kasokandel
+-6.74811	108.24326	31	Park	Garasi PG Megah	Burujul Kulon Jatiwangi
+-6.74815	108.24343	38	Other places	Kolam Renang Tohaga Indah	Desa Burujul Kulon, RT. 02 / 02, Jatiwangi, Burujul Kulon
+-6.74826	108.21159	9	Cafe	Angkringan Hizar	Raya cirebon Paliman
+-6.74827	108.21174	41	Restaurant	Baso Korejat Kasokandel	Jl. Raya Cirebon - Bandung No.16
+-6.74835	108.23119	66	Other places	Bendot Racing Club	Majalengka
+-6.74836	108.21070	14	Shop	Pusat Gadai Indonesia - Dawuan	Jl. Raya Cirebon Bandung Km 44 Blok Pajagan Desa Sinarjati
+-6.74848	108.21012	21	Government office	Kantor Kepala Desa Sinarjati	Majalengka
+-6.74851	108.29058	8	Cafe	Kedai Nino Milk	Jl. Raya Waringin No.98
+-6.74884	108.25005	18	Mosque	Mushola Al Fatihah	Majalengka
+-6.74885	108.21007	51	Car and motorbike	Tambal Ban	Blok pajagan
+-6.74936	108.26733	5	Government office	Kantor Desa Andir	Jl. Bahagia No.01
+-6.74942	108.22947	34	Shop	Moza Interior	Desa Burujul Kulon (Depan SPBU AL-MASOEM) Kec. Jatiwangi
+-6.74942	108.22948	70	Other places	Axsyari	Majalengka
+-6.74944	108.24361	37	Other places	Ci Pinang (vattendrag i Indonesien, Jawa Barat, lat -6,75, long 108,24	Majalengka
+-6.74952	108.20960	34	Minimarket	Warung RDH	Jl. Raya Cirebon - Bandung
+-6.74955	108.21139	69	Other places	Toko Tras Jaya	Jl. Desa Kasokandel
+-6.74964	108.20930	44	Other places	Klinik Nayaka	Jl. Raya Cirebon - Bandung
+-6.74971	108.20905	14	Restaurant	Seblak Teh Euis	Jl. Nasional Bandung cirebon blok pajagan 01/01 Desa Sinarja
+-6.75005	108.26762	23	Government office	Desa Andir	Kecamatan Jatiwangi
+-6.75008	108.29201	27	Cafe	Papagesha	jalan pemuda
+-6.75008	108.29201	65	Other places	Buket_Kit	Jalan Raya Waringin 14
+-6.75028	108.23971	36	Other places	Ci Tampong	Majalengka
+-6.75031	108.21133	38	School	UPTD Pendidikan Kecamatan Kasokandel	Jl. Aria Salingsingan No.66
+-6.75076	108.21152	12	School	SMAN 1 Kasokandel	Jl. Desa Kasokandel No.65
+-6.75076	108.21152	14	School	SMA Negeri 1 Kasokandel Majalengka	Jalan Raya Timur 65
+-6.75094	108.20918	6	Restaurant	HSS Putra Kost	Desa Gandasari Kecamatan Kasokandel
+-6.75142	108.20839	2	Shop	Ayu Cell	Jl. Raya Cirebon - Bandung
+-6.75144	108.26757	31	Restaurant	Bakso Mas Karno	Jalan
+-6.75147	108.25029	28	Minimarket	PG. KOMPAS	blok ahad No.09
+-6.75158	108.29282	47	Other places	R and R Cuci Steam	Majalengka
+-6.75164	108.29252	18	Government office	Desa Waringin Kec Palasah Majalen	Majalengka
+-6.75173	108.21097	33	Mosque	Masjid Jami Persis Kasokandel	Jalan Raya Kasokandel
+-6.75178	108.29343	10	Restaurant	Waroeng Lotek Kucur	jl waringin palasah majalengka
+-6.75180	108.29213	6	Park	Taman Alun-Alun Waringin	Desa Waringin Kec. Palasah Kab. Majalengka
+-6.75187	108.29283	14	Cafe	SAPA_TEDUH COFFE	Jalan Raya Waringin Blok Tajurwangi, RT02, RW.06, Waringin
+-6.75208	108.21085	7	School	AKPER YPIB Majalengka	Jl. Desa Kasokandel
+-6.75209	108.21136	3	School	Universitas Sindang Kasih	Jl. Kasokandel Timur No.64
+-6.75220	108.21110	20	Car and motorbike	Solusi Toyota	Jatiwangi Square Blok C6 s.d 8
+-6.75222	108.20807	44	Other places	PT Leetex Garment Indonesia	Jalan Raya Bandung Cirebon Desa Sinar Jati Sinarjati Kadipat
+-6.75225	108.29235	37	School	TK PGRI Sejahtera 5	Komplek Alun-alun
+-6.75230	108.21184	13	School	Stkip Yasika	Jalan Raya Kasokandel 64
+-6.75249	108.26797	56	Other places	SMA Negeri 1 Sukahaji	Majalengka
+-6.75250	108.26796	33	Other places	Madrasah Ibtidaiyah Al Fath	Dusun Kliwon, Desa Andir, Kecamatan Jatiwangi
+-6.75250	108.26796	53	Other places	PanBou Center	jalan raya sukaraja - jatiwangi
+-6.75251	108.26796	6	Restaurant	Dapur Laverpool Jatiwangi	Andir, Jatiwangi
+-6.75264	108.21136	2	School	USK Majalengka	Jalan Raya Timur 65
+-6.75270	108.20823	51	Other places	Roti Bakar Rai Raka	JL.Cirebon Bandung Desa Kasokandel, Kecamatan Kasokandel Kab
+-6.75312	108.29713	26	Other places	MTs Al Hurriyah PUI Sadawangi	Jl. Raya Barat No.76, Des.Sadawangi, Kec. Lemahsugih
+-6.75315	108.20798	14	Beauty and barber	Anisah Jaya Kosmetik	jl cirebon bandung
+-6.75325	108.29116	70	Other places	Kantor hukum Cakra keadilan	Jalan desa waringin blok tajurwangi
+-6.75335	108.20737	28	Car and motorbike	Dealer Honda Berdikari Motor Jaya	Jl. Raya Cirebon - Bandung Blok Pajagan No.14
+-6.75335	108.29745	5	School	Asma Majalengka	Jalan Pemuda 59
+-6.75366	108.29794	47	Other places	Kedai Seblak Candu	Jalan Pemuda 53
+-6.75366	108.29794	51	Beauty and barber	cogan.barber	Jalan Pemuda 53
+-6.75401	108.21049	4	Cafe	Login Coffee	Jl. Desa Kasokandel
+-6.75414	108.20684	31	Other places	PT Semen Indonesia Distributor	Jalan Raya Bandung-Cirebon
+-6.75438	108.20639	8	Cafe	Kedai Sahabat Kelapa Obat Cengkir Dan Seblak	Jalan Cirebon Bandung Kab. Majalengka
+-6.75441	108.20667	-23	Alfamart	Alfamart	Jl. Desa Kasokandel Blok Mekarmulya, RT.004/RW.002
+-6.75447	108.20684	28	Travel	Dkuy Group	Kasokandel
+-6.75448	108.20509	40	Other places	PT Gistek Garment	Jl Kasodangkel
+-6.75450	108.24120	4	Shop	Pabrik Genteng Jatiwangi	Jl. Burujul - Ranji
+-6.75454	108.20609	5	Cafe	Kedai W.N.G	Jl. Raya Cirebon - Bandung Desa No.Blok
+-6.75460	108.20676	17	Restaurant	Mie Ayam Talagaindah Kaso Kandeul	Kasokandeul
+-6.75462	108.20524	53	Other places	PT Gistex Garmen Indonesia	Jl. Raya Cirebon - Bandung
+-6.75483	108.20682	17	Government office	Kantor Kecamatan Kasokandel	jl kasokandel
+-6.75484	108.24118	41	Other places	Posyandu Terakota	Jl. Burujul - Ranji
+-6.75517	108.29940	34	Restaurant	Bakso Pojok Mas Pon	Jl. Raya Waringin
+-6.75518	108.20243	58	Other places	Polsek Kasokandel	Jalan Raya
+-6.75518	108.20428	43	Other places	GunungTilu	Desa Girimukti Kec.Kasokandel
+-6.75518	108.20428	50	Other places	Jual pasta gigi NASA	Jalan Raya Kasokandel 2
+-6.75518	108.20428	51	Beauty and barber	Delilah Agen NASA	desa wanajaya kec.kasokandel.kab.majalengka
+-6.75524	108.27729	42	Car and motorbike	Melan Jaya Motor	Majalengka
+-6.75536	108.20383	25	School	SMP Negeri 1 Kasokandel	Jalan Raya Bandung-Cirebon
+-6.75546	108.22836	27	School	SDN Gunungsari II	Majalengka
+-6.75548	108.20657	11	School	SMP Negeri Kasokandel 1	Jl. Desa Kasokandel Timur No. 38
+-6.75549	108.21017	1	Park	Jembar Waterpark Majalengka	Desa Ranjiwetan,Kecamatan Kasokandel
+-6.75550	108.27070	8	Cafe	Grape Castle Kopi	Blok Wage, Desa
+-6.75556	108.20365	7	School	SMK Tri Daya Budi Majalengka	Jl. Raya Cirebon - Bandung
+-6.75556	108.22793	26	Sport	PSGS Gunungsari	Majalengka
+-6.75556	108.29555	39	Other places	Ci Buni (periodiskt vattendrag i Indonesien, lat -6,76, long 108,30)	Majalengka
+-6.75561	108.20643	20	Sport	Lapangan Bola Desa Kasokandel	Majalengka
+-6.75588	108.21272	19	Government office	Panwaslu Kecamatan Kasokandel	blok babakan indah Ds. Kasokandel Kec. Kasokandel
+-6.75601	108.21007	30	Other places	Madrasah Ibtidaiyah Al-Basith	Blok warna dari 1 Rt 01 rw 01 Desa Gandasari Kasokandel
+-6.75601	108.21007	52	Car and motorbike	Barhoya MOTOR	jln.buruju-ranji, desa Ranjikulon, kec.Kasokandel
+-6.75613	108.21444	14	Hotel	KOSANKU - Cangkore	Jalan Desa, Blk. Cangkore Blok Sawah Lega Kaler, RT.000/RW.0
+-6.75614	108.21113	56	Other places	Kantor Pengacara Muhamad Hangga, S.H, M.H	Blok Babakan Indah, RT.02/RW.10
+-6.75620	108.25512	37	Other places	Ci Porang	Majalengka
+-6.75650	108.22193	39	Shop	Toko Kajojo	Blok Blk. Cangkore
+-6.75709	108.20985	15	Car and motorbike	Restu Berdikari Motor Dawuan	Majalengka
+-6.75718	108.23426	64	Other places	Madrasah Aliyah Daarurrahman	JL. K.H. HASAN ARIFIN CIGAYAM 45453 TELP. (0233) 882285
+-6.75719	108.20082	12	Hotel	Hotel O Al Mahira Syariah	11, Dawuan, Majalengka, Jawa Barat, Jawa, Indonesia, Majalen
+-6.75772	108.27097	40	Shop	Genteng Uung	Jalan Jatiwangi - Majalengka
+-6.75777	108.24030	31	Other places	MTs Pesantren Asasul Huda	Jl. Pesantren Blok Arjuna Desa Ranjikulon Kec. Kasokandel
+-6.75819	108.20630	14	Hotel	KOSANKU - Kasokandel	66R4+PG
+-6.75836	108.20638	38	Restaurant	Bakso Remaja	Jalan, blok mekar mulya
+-6.75884	108.20953	34	Shop	Pajajaran. CV	Kasokandel, Dawuan
+-6.75887	108.22952	30	Other places	Kolam Renang Teti Jaya Adetia	batas desa gunung sari - ranji kulon
+-6.75943	108.26942	46	Other places	PT Diamond International Indonesia	Jalan Raya Timur 65
+-6.75943	108.26942	51	Other places	Andir-Jatiwangi-Majalengka	Jl.raya andir,jatiwangi-majalengka
+-6.76056	108.24000	37	Other places	Ci Gasong	
+-6.76067	108.26918	55	Other places	Genteng Jatiwangi Sinarmas	Cibentar, Jatiwangi, Majalengka, West Java
+-6.76073	108.23522	60	Beauty and barber	Kinanti Salon	Majalengka
+-6.76175	108.23549	69	School	TES STIFIn MAJALENGKA	Majalengka
+-6.76198	108.23408	21	School	SMP Negeri 2 Kasokandel	Majalengka
+-6.76223	108.23495	25	School	SDN Ranjikulon 2	Majalengka
+-6.76224	108.23708	25	Government office	Kantor Desa Ranji Kulon	Desa Ranji Kulon, Kec. Kasokandel
+-6.76226	108.23743	30	Other places	MI Tahfizhul Quran Asasul Huda	Jl. Pesantren Gg. KH. Subki Blok Sabtu Desa Ranji Wetan Kec
+-6.76240	108.20209	7	School	SDN Gandasari I	Jl. Raya Timur Cideres Desa Gandasari Kec. Kasokandel
+-6.76272	108.20877	11	Mosque	Masjid Anwarul Huda	Gg. H.O.S No.1
+-6.76277	108.20886	49	Other places	Kantor Desa Kasokandel	Majalengka
+-6.76278	108.28499	37	Other places	Ci Herang (vattendrag i Indonesien, Jawa Barat, lat -6,76, long 108,29	Majalengka
+-6.76309	108.20888	40	Other places	Kasokandel Blok Mekarsari Rumah Em	Kasokandel Blok Mekarsari Rumah eM
+-6.76310	108.26996	50	Other places	Genteng Keramik Jatiwangi	jalan Sukaraja wetan,Blok mayar Rt01 Rw03
+-6.76347	108.27418	53	Travel	ASIA Tours & Travel	Jl.Gembira Dusun Kliwon Pangambean RT.03 RW. 12\nDesa Andir
+-6.76367	108.20047	34	School	MI Al-Basith	Majalengka
+-6.76370	108.20022	6	School	Raudhatul Athfal Al Barokah Gandasari	Blok Warnasari I, Gandasari, Kasokandel
+-6.76497	108.21972	44	Other places	Akasha Residence Majalengka	kasokandel - jati mulya
+-6.76506	108.23754	17	Government office	Kantor Desa Ranjiwetan	Majalengka
+-6.76614	108.29557	41	Other places	Pondok Pesantren Modern Nurul Fajri	Jl. Raya Weragati
+-6.76663	108.29866	36	Other places	Bhakti Limar Farm	Blok Senen, Desa Weragati @desa.weragati
+-6.76680	108.27021	40	Other places	PT Harapan Global Apparel	Jl. Jatiwangi - Majalengka dusun desa No.04
+-6.76703	108.28546	38	Other places	Ci Jawa	Majalengka
+-6.76743	108.24251	38	Shop	Salon Queen	Unnamed Road
+-6.76783	108.23801	61	Other places	Sekretariat Suara Masyarakat Majalengka	Jl. Madrasah rt/w 3/2 blok sabtu
+-6.76826	108.23773	14	Place of worship	Asasul Huda Ranji	Jalan Pesantren Blok Sabtu Desa Ranjiwetan Kasokandel Majale
+-6.76929	108.23344	23	Shop	Plaza Indonesia	Jakarta pusat
+-6.77000	108.26111	37	Other places	Ci Putat (vattendrag i Indonesien, lat -6,77, long 108,26)	Majalengka
+-6.77001	108.22250	42	Other places	Pasir Jurig	Majalengka
+-6.77091	108.24492	33	Other places	P2AH RANJI	Blok Jum'at Desa Ranjiwetan
+-6.77092	108.24492	28	Other places	Asasul Huda Ranji	Jln. Pesantren Blok Sabtu Desa Ranjiwetan Kasokandel Majalen
+-6.77097	108.27120	68	Other places	Maher Genteng Jatiwangi	Jalan Sukaraja Wetan I
+-6.77109	108.22591	64	Other places	Raudhatul Athfal Nurul Hidayah	Kasokandel, Blok Rancakeong
+-6.77124	108.27011	18	Shop	Gentengsuper.com	jln raya sukaraja wetan desa sukaraja wetan kecamatan jatiwa
+-6.77222	108.24943	37	Other places	Ci Gadung (vattendrag i Indonesien, Jawa Barat, lat -6,77, long 108,25	Majalengka
+-6.77288	108.21622	44	Other places	putra jatimulya	blok leuwiorok, jatimulya, kasokandel
+-6.77306	108.28860	37	Other places	Ci Kadu (vattendrag i Indonesien, Jawa Barat, lat -6,77, long 108,29)	Jatiwangi
+-6.77362	108.28674	35	Other places	PG. Sinar Buana	Jalan Raya Ciawi, RT16, RW06, Blok Rabu
+-6.77378	108.27022	41	Other places	PT Nakayoshi Jaya Indonesia	Jalan Raya Jatiwangi - Majalengka No.37 Desa Sukaraja Kulon
+-6.77378	108.27022	45	Other places	Aksara Sukma	Jln. Adifati Ewanggasona - Sukarajakulon - Jatiwangi - Majal
+-6.77378	108.27022	51	Other places	Kiranaloka teknik	majasuka _ palasah
+-6.77466	108.24855	48	Other places	Graha Wanajaya Indah	Jl. Dusun Pasarean
+-6.77572	108.26956	43	Other places	Mts N 2 Majalengka	Majalengka
+-6.77798	108.24115	1	Park	Jembar Waterpark Majalengka	Desa Ranjiwetan,Kecamatan Kasokandel
+-6.77804	108.24107	15	Park	Jembar Water Park	Blok Kamis
+-6.77806	108.29111	37	Other places	Ci Pari	Majalengka
+-6.77892	108.25390	28	School	Majlis Ta'lim Baiturrahim	Blok Jum'at Babakan Desa Wanajaya Kec. Kasokandel
+-6.77915	108.27022	19	Cafe	Wi-Fi Aqila	Jalan Kapur Selatan
+-6.77945	108.24872	61	Other places	Tempe mang iing	Unnamed Road
+-6.77949	108.24948	59	Other places	Pasarean City	Jl. Dusun Pasarean
+-6.77998	108.20382	5	Attraction	Padepokan Kirik Nguyuh	Majalengka
+-6.78002	108.20558	35	Restaurant	Warung Pelangi	Jln protokol Cideres Leuwi Kidang
+-6.78012	108.27055	9	Restaurant	Toko Jihad's	8f8c169334d081a
+-6.78050	108.27042	2	School	LPK Nakayoshi Gakuin Center	Jalan Raya Jatiwangi - Majalengka RT.003/007, Dusun IV No.04
+-6.78066	108.27048	13	Hospital	Nakilla Lighting	Jl.jatiwangi majalengka desa sukaraja wetan samping kios bua
+-6.78097	108.20303	46	Car and motorbike	Redd-G Gandasari	Jalan raya Cirebon Bandung,, Gandasari Kecamatan Kasokandel
+-6.78197	108.27029	36	Mosque	Masjid Al-Djunaedi	Jl. Sukaraja No.13
+-6.78204	108.27637	14	Bank	Bank Rakyat Indonesia	Ds Sukaraja Wetan
+-6.78257	108.20683	21	Government office	Pemdes Girimukti	Jl.Protokol 01 Desa Girimukti
+-6.78294	108.27279	67	Other places	Fahri Fira Productions	Majalengka
+-6.78332	108.27060	31	Restaurant	A & Y Fried Chicken and Thai Tea	Majalengka
+-6.78342	108.27242	65	Other places	Mandiri Kios	Jalan Raya Sukaraja 454
+-6.78353	108.27070	27	Car and motorbike	Bengkel Cat Daf's Painting	Sukaraja wetan Depan PT.HGA Global Jln.Sukaraja-Andir Jatiwa
+-6.78384	108.26957	15	Restaurant	Kampung Kuliner Abah Jay Sukaraja Kulon	Jl. Sukaraja
+-6.78394	108.26995	48	Other places	PG EFA SUPER Jatiwangi	Jl. Sukaraja No.678, Sukaraja Kulon, Kec. Jatiwangi, Kabupat
+-6.78423	108.27066	34	Beauty and barber	Pangkas Rambut Rahayu	Jl. Majalengka Jatiwangi Rt 02 Rw 02 Prapatan sukaraja Ds
+-6.78427	108.26646	20	Government office	Pemakaman Depok Sukaraja Kulon	Majalengka
+-6.78427	108.27097	51	Other places	Balai Desa Sukarajawetan	Jl. Sukaraja Wetan
+-6.78428	108.27095	7	Government office	Alun-Alun Sukaraja Wetan	Majalengka
+-6.78463	108.27081	9	Shop	Angga Fashion	Karayunan, Jalan
+-6.78467	108.27382	66	Other places	KAVI	Jl Sukaraja-Cibentar No 76 Dusun 02 RT 02 RW 04
+-6.78469	108.29029	59	Beauty and barber	Montacu Creation	Majalengka
+-6.78471	108.27436	22	Shop	Autoev Jatiwangi	Jl.Ahmadyani no.127 Desa Sutawangi Kec.Jatiwangi Kab.Majalen
+-6.78471	108.27436	42	Other places	Mas Assyafi`Iyyah	JLN. PESANTREN DUSUN 05 SUKARAJA WETAN
+-6.78473	108.27287	4	Mosque	Masjid Al-Mabrur Desa Sukarajawetan	Mesjid Almabrur Sukarajawetan
+-6.78505	108.23341	29	Other places	Cv. Kreasi Gemilang	Jl. Desa Jatimulya
+-6.78507	108.26819	2	Beauty and barber	Jaya Makmur Sukaraja	Blok cikonde, RT.04/RW.02
+-6.78507	108.27766	49	Other places	Perum Sukaraja Berkah 517	Blok 05 Desa Sukaraja Wetan Kecamatan Jatiwangi
+-6.78507	108.27986	28	Other places	Genteng Jatiwangi Sinargemilang	JL sukaraja jatiwangi
+-6.78509	108.27785	53	Other places	Morando Genteng Jatiwangi	Majalengka
+-6.78510	108.27586	67	Other places	Wulan drink	Jl. Suralaya No.78, RT.01/RW.03
+-6.78510	108.27766	29	Shop	Haba Qiestha Khaira	Jalan Guru Mughni 20
+-6.78510	108.27766	34	Beauty and barber	Vania Salon & Wedding	Depan SD Sukaraja wetan 1 blok ciburuy desa sukaraja kulon k
+-6.78510	108.27766	45	Other places	Properti 23	Jalan Imam Bonjol 34
+-6.78510	108.27766	50	Other places	Perumahan Sukaraja Wetan	Desa Sukaraja Wetan Kec. Jatiwangi
+-6.78510	108.27766	51	Other places	Raja Genteng Jatiwangi	Sukaraja wetan dusun 2 kec jatiwangi kab Majalengka
+-6.78530	108.27251	33	Shop	Mitra Clothing	Jl. Mbah hanafi no 11 dusun 02, RT.002/RW.004
+-6.78543	108.27058	39	Bank	BRI Unit Sukaraja	Jl. Jatiwangi - Majalengka No.12, RT.02/RW.10
+-6.78612	108.26904	67	Other places	Giara Massage	Blok Ciburuy No.1, RT.01/RW.samping sdn
+-6.78616	108.26997	65	Car and motorbike	Kobeto-049 Bengkel jaya motor	RT.6779+FX8SukarajakulonRT./RW/RW.1
+-6.78624	108.28178	42	Other places	Pt Swiftilsin	Majalengka
+-6.78723	108.25305	38	Other places	Gunung Kunci	Majalengka
+-6.78749	108.29118	25	Hotel	Genteng Jatiwangi	Jl Cibentar-Palabuan Desa Cibentar Kec. Jatiwangi
+-6.78777	108.27010	16	Government office	Balai Desa Sukarajakulon	Jalan Raya Sukaraja
+-6.78777	108.27048	31	Restaurant	Bakso Urat Sari Rasa Mas Bagong	Jalan
+-6.78783	108.26963	31	Sport	Lapangan Sepak Bola Sukaraja Kulon	Majalengka
+-6.78944	108.27032	6	Minimarket	Pasar sukaraja kulon	Majalengka
+-6.78978	108.23453	7	Shop	Asbat Cell	Blok Jayaraksa, RT.11/RW.03
+-6.78981	108.23454	65	ATM	Agen Brilink Toko Ayub	Jl. Gn. Jaya
+-6.78992	108.27058	57	Car and motorbike	Bengkel Permana Jaya	Jl. Jatiwangi - Majalengka
+-6.79001	108.26193	36	Other places	Gunung Kabuyutan	Majalengka
+-6.79010	108.20910	66	Other places	Tambak Gurame	Jalan Raya Girimukti 2
+-6.79028	108.21611	43	Other places	Gunung Tempuh	Majalengka
+-6.79047	108.27087	1	Restaurant	Toko Weweng	Jln raya Desa
+-6.79054	108.29097	57	Car and motorbike	Sinar jaya Motor	Jl. Desa Cibentar
+-6.79072	108.27128	32	Restaurant	Pabrik Keripik Kaca	Jl. Majalengka - Jatiwangi No. 57, Sinduastra
+-6.79083	108.23389	38	Other places	Ci Kuya (vattendrag i Indonesien, Jawa Barat, lat -6,79, long 108,23)	Majalengka
+-6.79083	108.27417	37	Other places	Ci Butul	Majalengka
+-6.79112	108.27080	29	Other places	Desa Pinangraja Kecamatan Jatiwangi Kabupaten Majalengka	Jalan Raya Sukaraja. Kantor Balai Desa Pinangraja
+-6.79142	108.22342	36	Other places	Deasy salon02	jln raya cipedang margajaya pasirhanja Lemahsugih
+-6.79259	108.27000	14	Shop	Pusat Gadai Indonesia - Desa Pinangraja	Jl. Pinangraja,Desa Pinangraja
+-6.79266	108.27043	16	Hotel	Pinangraja Jtw Mj.lengka	Majalengka
+-6.79344	108.26923	27	Restaurant	Lebak Pankshor	Tonjong
+-6.79345	108.23521	14	Minimarket	Warung Kopi Bang Jack	Jalan Raya Batujaya, RT.07/RW.02
+-6.79382	108.26886	62	Mosque	Masjid Mujahidin	Jalan Cikalong, Sukahaji, Karayunan
+-6.79404	108.27125	7	Cafe	Kopi Kelana Pinangraja	Jl. Ngabei Narinah No.02
+-6.79471	108.26781	71	Other places	KPRI Purnawadanti	JL. Raya Tonjong - Pinangraja
+-6.79475	108.29295	18	Cafe	Blok Ahad. Palabuan	Kp. Ciceleng Rt.02 Rw. 04
+-6.79531	108.27073	38	Other places	Kebon Pranaja	Jl. Remaja, Dusun Yudawacana, rt 12/ rw 06
+-6.79562	108.26695	57	Other places	Karapyak	Majalengka
+-6.79580	108.21113	54	Car and motorbike	Hanjuang Motor	Desa Jatisawit Kecamatan Kasokandel
+-6.79620	108.22082	28	Car and motorbike	Berlian Abadi Motor Sport	Jalan Raya Leuwikidang 16
+-6.79656	108.27125	54	Other places	HNDPuteraSuper	Jatiwangi
+-6.79686	108.27122	1	School	SMK Nasional	Remaja Utara, Pinangraja, Jatiwangi
+-6.79796	108.21548	27	Mosque	Masjid Jatisawit	Jl. Desa Jatisawit No.6
+-6.79928	108.26411	-20	Gas station	SPBU PT Surya Marga Sarana	Jl. Jatiwangi - Majalengka - Karayunan
+-6.79944	108.29166	3	Shop	Kokodek Farm Majalengka	Palabuan Kel., Sukahaji, Majalengka, Indonesia

@@ -1,0 +1,388 @@
+5.20048	97.04025	15	Government office	Kantor Gampong Ujung Pacu	Jalan Kampung Ujong Pacu
+5.20068	97.08598	8	School	Madrasah Aliyah Swasta Misbahul Ulum	JL. Tgk Chik Di Paloh Dayah, Muara Dua
+5.20068	97.09130	25	School	Dayah Tgk Chik di Paloh Al Aziziyah	Meunasah dayah
+5.20078	97.09104	39	Mosque	Masjid Raya Assaadah	Lhokseumawe
+5.20178	97.06769	11	School	Universitas Malikussaleh	Bukit Indah Kab. Aceh Utara
+5.20212	97.02077	34	School	Pesantren Hidayatullah	Jalan Sungai Musi Km 5
+5.20238	97.06381	49	Other places	Laboratorium Teknik Kimia Universitas Malikussaleh	Bukit Indah
+5.20247	97.02133	29	Other places	Pesantren Tahfidzul Qur'an	Aceh Utara
+5.20267	97.07948	48	Other places	Simpang komplek TSP Padang sakti muara satu	Jl. Line Pipa
+5.20292	97.06266	20	School	Kampus Unimal	Jl. Kampus Unimal Bukit Indah
+5.20320	97.01189	37	Other places	Cot Dua	
+5.20384	97.06384	55	Other places	Kampus Bukit Indah Lhokseumawe	Lhokseumawe
+5.20391	97.08621	28	Mosque	Masjid At Taqwa Paloh	Paloh Meuria
+5.20402	97.08100	53	Other places	Komplek Taman Sakti Permai	Jalan Line Pipa
+5.20445	97.08624	31	Government office	Kantor Kepala Desa Meuria Paloh	Lhokseumawe
+5.20529	97.06866	38	School	lorong putro neng	Lhokseumawe
+5.20540	97.07738	17	Church	Meunasah Padang Sakti	Lorong Cot Suwe
+5.20560	97.06519	27	School	Rektorat Universitas Malikussaleh	Jalan Cot Tengku Nie, Reuleut, Kab. Aceh Utara
+5.20593	97.06387	34	School	Gedung Aula Cut Meutia	Jl. Kampus Bukit Indah
+5.20619	97.07883	37	Other places	Dayah Darul Mu'arif Al-Aziziyyah	Jalan Line Pipa, Blang Buloh, Blang Mangat
+5.20632	97.07787	6	Cafe	Fun's Cafe	Padang Sakti
+5.20644	97.07817	20	School	Sekolah Dasar Negeri 5 Muara Satu	Jl. Bustanil Arifin No.Desa
+5.20694	97.07226	39	Cafe	Cafe Akang	Lhokseumawe
+5.20707	97.07866	46	Cafe	Salak.in	Lorong Sumatera, Dusun Tgk. Seumatang Desa Padang Sakti, Mua
+5.20724	97.06718	38	Restaurant	Kantin Unimal	Lhokseumawe
+5.20770	97.06896	26	Cafe	MENSA Coffee	Waduk Lhokseumawe
+5.20773	97.07896	51	Other places	Mas Padang Sakti	JALAN LAMBIDENG LR. TGK. YAHYA PADANG SAKTI KECAMATAN MUARA
+5.20775	97.07818	36	Cafe	Warkop Sulaiman	Lhokseumawe
+5.20791	97.06800	23	School	SMP Negeri 8 Lhokseumawe	Unnamed Road
+5.20791	97.07807	44	Cafe	warkop cek joel	Lhokseumawe
+5.20804	97.05688	25	School	SD Negeri Arun	Jl. Balik Papan Komplek PT. PAG, Batuphat, Kec. Muara Satu
+5.20832	97.06982	39	School	Himatansi Unimal	Bukit Indah
+5.20860	97.05440	38	Other places	Sekolah Negeri Modal Bangsa Arun	Jalan Bontang, Perumahan PT. Arun
+5.20882	97.06514	25	Sport	Lapangan Blang Mata Ie	Gp. Kec
+5.20928	97.07858	13	Car and motorbike	Honda Arista Lhokseumawe	Lhokseumawe
+5.20928	97.07858	28	Other places	SMPN 3 Tanah Luas	Jln.Medan-Banda Aceh
+5.20949	97.07574	2	Cafe	Arongan Kupi	Jl. Medan - Banda Aceh
+5.20961	97.05977	35	Sport	Arun family club	Komplek perumahan pt.arun
+5.20964	97.07837	41	Other places	Puskesmas Muara Satu	Jl. Medan - Banda Aceh
+5.20967	97.02233	26	Shop	Toko Muslim cell	Jln Nisam km 4 dusun II Alue Puntong
+5.20969	97.07967	46	Shop	Boss Isaa Perdana	Lhokseumawe
+5.20974	97.07928	71	Other places	Dek Tah Net	Jl. Banda Aceh-Medan
+5.20982	97.07472	27	Cafe	Coffe shop RZ	Jalan Medan-B.aceh
+5.20982	97.07472	29	School	SMA Sukma Bangsa Lhokseumawe	Jl Medan-Banda Aceh, Panggoi
+5.20988	97.07379	33	Shop	Airin flower	Jalan Medan-Banda Aceh 2
+5.20992	97.05967	60	Other places	Executive	Komp. PT. Arun
+5.21007	97.07337	8	Cafe	Raja kupi	Jl. Medan - Banda Aceh
+5.21013	97.06831	14	School	Fakultas Ekonomi Dan Bisnis Unimal	Jalan Medan-Banda Aceh 4
+5.21022	97.08427	26	Mosque	Mesjid AT Taqwa Paloh	Paloh
+5.21023	97.05985	39	Sport	Lapangan Tenis	Lhokseumawe
+5.21024	97.07369	49	Other places	Elmaha Comp	Jl. Medan - Banda Aceh
+5.21030	97.07211	28	Restaurant	Geprek BLP	Jl. Medan - Banda Aceh
+5.21030	97.07228	1	Cafe	Hungrypedia	Jalan Medan Banda Aceh Blangpulo Lhokseumawe
+5.21033	97.07320	20	Restaurant	Mie Pakwa Din	Lhokseumawe
+5.21047	97.05639	15	School	SMA Negeri Modal Bangsa Arun	Komplek PT. Arun Batuphat, Jl. Bontang, Muara Satu
+5.21048	97.08287	0	School	IAIN Lhokseumawe	Jalan B Aceh-Medan 4A
+5.21048	97.08287	22	Shop	Gibran Computer	Jalan B Aceh-Medan 7A
+5.21051	97.07131	6	Cafe	Griya Kupi	Dusun Arongan, Jl. Medan - Banda Aceh
+5.21052	97.07241	44	Other places	Bengkel Komputer agam com	Jl. Medan-Banda Aceh Desa Blangpulo Kec. Muara satu
+5.21066	97.07214	3	Cafe	Grand Kupi Cafe	Jalan Medan-Banda Aceh 2
+5.21072	97.07049	45	Cafe	Sel Kupi	Jalan Lintas Medan-Jalan Banda Aceh Blang Pulo Muara Satu
+5.21073	97.07306	67	Other places	Forum Kontraktor Supplier	Simpang Pintu 2 Arun NGL, Jl. Medan - Banda Aceh
+5.21073	97.08420	51	Other places	Agroponic Bina Daun Hijau	Jalan Tgk Chiek Di Paloh, Meuria Paloh , Muara Satu, Kota Lh
+5.21074	97.07018	22	Shop	Arifa Mart	Lhokseumawe
+5.21075	97.02251	54	Other places	Thalabah Aceh	jln.nisam antara gampong paloh gadeng
+5.21079	97.06914	4	School	SMP Terpadu Al-Jamiatul Islamiyah	Jl. Medan B. Aceh
+5.21087	97.08423	26	Cafe	Paloh Kupi	Asian Highway No.25
+5.21101	97.04836	39	Other places	PT. Arun NGL Co	Jl. Banda Aceh - Medan
+5.21109	97.09734	27	School	Berakhlak Dmn-Tims Aceh	Medan - banda aceh Komplek Goa Jepang
+5.21109	97.09734	49	Other places	Berakhlak mhm-tims aceh	Jalan medan-banda aceh komplek makam pahlawan-goa jepang gp
+5.21114	97.09763	10	Park	Taman Wisata Bukit Goa Jepang	Wisata Goa Jepang Blang Panyang Lhokseumawe
+5.21116	97.06853	14	Restaurant	Wrapz by Firka	Jalan Medan - Banda Aceh 66
+5.21117	97.06775	18	Shop	Fajar Indah	Unnamed Road
+5.21118	97.06686	4	Mosque	Masjid Jamik At-Taqwa Paloh	Medan - Banda Aceh
+5.21118	97.06796	36	Shop	kos kosan cek mah	Jl. Kampus Unimal Bukit Indah
+5.21121	97.09798	15	Sport	Gua Jepang Lhoksemawe	Kuta Blang
+5.21127	97.06879	16	Restaurant	Ayam Geprek Cgs	Lhokseumawe
+5.21129	97.06814	31	Cafe	Abie Kupie	Jl. Medan - Banda Aceh
+5.21147	97.06789	14	Car and motorbike	Motor Second Lhokseumawe	Desa Blang pulo
+5.21153	97.06805	6	Car and motorbike	Mitsubishi Motor Aceh	Jalan Medan-b.Aceh Simpang BTN Panggoi-Meunasah MesjidKota L
+5.21183	97.08617	4	Car and motorbike	Auto2000 Afiz	Jalan Sisingamangaraja 12 9B
+5.21184	97.06824	66	Other places	Blang pulo	Mesjid al munawarah
+5.21187	97.06826	11	Mosque	Masjid Al-Munawwarah	Gp
+5.21192	97.06850	33	Park	Kantor Keuchik Blang Pulo	Jl. Medan - Banda Aceh
+5.21196	97.09293	39	Other places	Berakhlak Mhm-Tims ACEH	Jalan Medan - banda aceh komplek makam pahlawan blang panyan
+5.21205	97.08663	26	Restaurant	Rumah Makan Putri Bungsu	Jl. Medan-Banda Aceh, Sawang Cunda, Kecamatan Muara Dua (der
+5.21205	97.08663	32	Other places	Honda Tualang Baru	Jln. Medan - Banda Aceh No. 100 Ds. Tualang Baro Kec. Manyak
+5.21205	97.08663	33	Other places	Kota Matangglumpangdua	Jalan Medan-Banda Aceh
+5.21205	97.08663	52	Other places	Pln Upp Kitsum 1	Jalan Medan-Banda Aceh
+5.21205	97.08663	54	Other places	Villa Buket Rata	Jalan Medan - Banda Aceh
+5.21216	97.08676	31	Car and motorbike	Sulma Mitsubishi Arista	Jl. Medan - Banda Aceh, Sp. Selat Malaka, Cunda, Lhokseumawe
+5.21226	97.06586	33	Other places	Na Laundry	Jl. Medan - Banda Aceh
+5.21260	97.05584	37	Sport	Lapangan Futsal	Unnamed Road
+5.21276	97.01862	55	Other places	Tambak Vannamei Pingan Glong	Aceh Utara
+5.21288	97.08859	48	Other places	PT Atlantic Alam Industri	Jl. Medan - B. Aceh No. 102
+5.21298	97.09811	29	Shop	Jamboe Kreatif	Lhokseumawe
+5.21299	97.09431	26	Bank	Bank Negara Indonesia	Jalan Medan Banda Aceh
+5.21313	97.06995	18	Beach	Pantai Rancong lhokseumawe	Lhokseumawe
+5.21321	97.05563	31	Other places	Dayah Modern Yayasan Pendidikan Arun	Jl. Komp. Arun Jl. Cilacap III
+5.21327	97.05577	30	Other places	MTSS Yapena	Unnamed Road
+5.21333	97.08546	46	Car and motorbike	Suzuki Lhokseumawe Aceh	Jalan Medan Banda Aceh Depan Bank BPD Aceh Simpang Selawah L
+5.21333	97.08546	70	Car and motorbike	Promo Murah Mitsubishi Lhokseumawe	Jl. Medan - Banda Aceh, Simpang Selat Malaka, Cunda Kota Lho
+5.21342	97.06895	37	Sport	Tenggo Sport	Batuphat Timur
+5.21345	97.06536	56	Other places	Lhokseumawe, Nangroe Aceh Darussalam	Lhokseumawe
+5.21370	97.05751	56	Other places	SMP Negeri Arun	Jl. Komp. Arun
+5.21379	97.09277	22	Government office	Taman Makam Pahlawan	Lhokseumawe
+5.21397	97.09352	31	School	SMK Negeri 7 Lhokseumawe	Jl. Medan - Banda Aceh
+5.21419	97.06397	16	Restaurant	Keude Sembako Pak Jamal	Jalan Medan-Banda Aceh
+5.21425	97.05873	34	School	SD Negeri Arun	Jalan Balikpapan Komp. PT Arun
+5.21437	97.08581	38	Other places	Sumbagut 2 Peaker Power Plant 250mw	Lhokseumawe
+5.21474	97.06335	28	Shop	Club Cell Blang Pulo	Desa Blang pulo Kec.Muara Satu Pemkot Lhokseumawe
+5.21491	97.09520	31	Other places	Bukit goa jepang	Blang Panyang
+5.21508	97.09173	24	School	Fakultas Hukum	Komplek Bukit Indah
+5.21541	97.06241	42	Other places	TK Az-Zahra	Jl. Lintas Timur , Blang Pulo , Muara Satu, Kota Lhokseumawe
+5.21565	97.09036	39	Other places	Taman Wisata Bukit Goa Jepang	Blang Panyang
+5.21595	97.09004	50	Other places	Pt. Pjb Ubj O&m Pltmg Arun	Lhokseumawe
+5.21600	97.05637	34	School	SD Negeri Arun	Jalan Balikpapan Komp. PT Arun
+5.21622	97.04872	7	Hospital	Arun Hospital	Batuphat Barat Muara Satu
+5.21627	97.05991	-11	Gas station	SPBU 14.243.455 | Batuphat Timur	Jl. Medan-B. Aceh
+5.21629	97.05992	18	Cafe	Warkop Galon Batuphat	Lhokseumawe
+5.21631	97.04760	14	School	SMP Swasta YAPENA	Jln. Cilacap komp. Perumahan PT.Arun
+5.21635	97.05034	4	School	Mataqu 'Utsman Bin 'Affan Lhokseumawe	\nJln. Line Pipa, Desa alue Lim, kec. Blang Mangat, Lhokseum
+5.21645	97.05988	23	Cafe	MPM Arabica Coffee	Lhokseumawe
+5.21646	97.06094	29	School	Kampus Teknik Sipil Malikussaleh	Reulet. Jln Tgk Ni
+5.21647	97.02497	14	Shop	Gibran Computer	Jl. Medan - Banda Aceh No. 7, Krueng Geukuh
+5.21649	97.04871	43	Other places	Multi Purpose Building Arun	depan supermarket Arun
+5.21657	97.04903	2	Hospital	RS Arun Lhokseumawe	Jalan Plaju 2 28
+5.21662	97.04901	39	Other places	Rumah Sakit PT Arun NGL	Jl.plaju 1 .komplek perum PT.Arun NGL
+5.21671	97.05199	15	School	MTsn dewantara	Jalan Medan-Banda Aceh 189
+5.21684	97.05289	62	Other places	Prodi Komunikasi Unimal	Bukit Indah
+5.21685	97.02308	29	Cafe	Warkop Ircha	Aceh Utara
+5.21698	97.05967	34	Restaurant	Ayam Bakar Kalasan	Lhokseumawe
+5.21717	97.03098	46	Other places	PT.PIM	komplek Perumahan PIM
+5.21718	97.04055	32	Other places	Auditorium PT.Arun	Jln. Bontang komp. Perumahan PT.Arun
+5.21732	97.05199	3	Mosque	Masjid Istiqamah Arun	Komp. PT Arun
+5.21734	97.04078	24	Shop	supermarket PT Arun	depan MPB Arun
+5.21739	97.05685	22	Cafe	Tenggo Coffee and Billiard	Jl. Lintas Sumatera
+5.21740	97.05700	73	Other places	Irda Suzuki Aceh	Jl. Medan - Banda Aceh, Cunda
+5.21740	97.05700	73	Other places	Mitsubishi Arista Lhokseumawe Official	Jln Medan-Banda Aceh
+5.21743	97.05682	29	Other places	Cv. Honda Gemilang Motor	Jalan medan-banda aceh,bayu
+5.21763	97.05676	42	Shop	Lila Fashion Serba 35000	Jl. Medan - Banda Aceh No.10
+5.21764	97.05679	54	Other places	LPI Madinatuddiniyah Nur Hijrah	Banda Aceh - Medan
+5.21772	97.05528	55	Other places	Kantor Pos Batu Phat	Jalan Raya Lintas Sumatera Panggoi Muara Dua Panggoi Lhokseu
+5.21779	97.05566	14	Cafe	Es gak beres batuphat timur	Batuphat timur, kec. Muara satu
+5.21782	97.05447	48	Other places	Polsek Muara Satu	Medan B., Jl. Cot Suwe
+5.21783	97.05408	27	Shop	Pajak Pagi Batuphat	Jl. Medan - Banda Aceh
+5.21783	97.05611	33	Shop	Toko Tenang	Lhokseumawe
+5.21784	97.05397	1	Restaurant	Pasar Batuphat	Jalan Raya Medan-Banda Aceh
+5.21803	97.05394	32	Restaurant	Bakso Ojolali Batupat	Lhokseumawe
+5.21805	97.04733	52	Other places	Stadion Perta Arun Gas Lhokseumawe	Jalan Sungai Gerong
+5.21807	97.05595	12	Mosque	Masjid Al-Ikhlas Batuphat Timur	Jl. Medan - Banda Aceh
+5.21817	97.05120	3	Restaurant	Basecamp Arun	Komplek PT Arun, Jalan Cilacap
+5.21819	97.05534	32	Other places	Politeknik Negeri Lhokseumawe	Jalan Medan-Banda Aceh 3
+5.21820	97.05467	35	Sport	Arun family club	Komplek perumahan pt.arun
+5.21820	97.05468	16	Cafe	R2 Coffee	Jl. Medan - Banda Aceh
+5.21821	97.05464	21	School	SD Negeri Arun	Jl. Balik Papan Komplek PT. PAG, Batuphat, Kec. Muara Satu
+5.21821	97.05464	22	Health	Puskesmas Muara Satu : Perpustakaan Digital	Puskesmas Muara Satu
+5.21821	97.05464	26	Shop	Club Cell Blang Pulo	Desa Blang pulo Kec.Muara Satu Pemkot Lhokseumawe
+5.21821	97.05464	40	School	Himatansi Unimal	Bukit Indah
+5.21821	97.05464	41	Other places	Yayasan An Nahla	Jalan Simpang Empat Rancung Desa Batuphat Timur Kecamatan Mu
+5.21822	97.05461	36	Cafe	Dzaky Kupie	Batuphat Timur Muara Satu
+5.21823	97.01212	53	Other places	Dayah Madinatuddiniyah Babul Huda Glee Madat	Cendana Road
+5.21826	97.04979	14	Bank	Bank Mandiri WhatsApp:083151777799	Komp Perumahan PT. ARUN
+5.21838	97.05270	73	Other places	Istana	Jl. Medan - Banda Aceh
+5.21847	97.05072	30	Sport	Lapangan Tenis PT.Arun	Komplek PT.Arun
+5.21849	97.05325	40	Restaurant	Rumah Makan Sarimaya	Jl. Lintas Sumatera
+5.21851	97.05197	37	Cafe	warkop ULEE KARENG	Jalan Medan - Banda Aceh, Batuphat
+5.21854	97.05325	41	Shop	Toko Brima Dua	Jalan Medan-Banda Aceh 33
+5.21855	97.05300	42	Bank	Bank BRI Unit Batuphat	Batuphat timur
+5.21860	97.05274	7	Shop	AdyCell	Batuphat Timur Muara Satu
+5.21876	97.05360	35	Minimarket	Canden Aceh Bags	Jl. Medan - Banda Aceh
+5.21888	97.05399	66	Other places	Kost Bunda	Lr Melati RT3 Dusun B
+5.21896	97.05022	50	Other places	Kolam Renang Arun	Kompleks Perumahan Perta Arun Gas
+5.21896	97.05360	53	Other places	Auditorium PT.Arun	Jln. Bontang komp. Perumahan PT.Arun
+5.21904	97.04874	39	Other places	Komplek Perumahan PT. Arun	Jalan Medan - Banda Aceh
+5.21917	97.02334	20	School	Dayah darul Huda putri	Aceh Utara
+5.21921	97.05582	14	Beach	Pantai Rancong lhokseumawe	Lhokseumawe
+5.21928	97.02329	39	Church	Maqam abu Paloh gadeng	Aceh Utara
+5.21932	97.05095	38	Restaurant	Pempek Palembang Mang Boim	No.42 Jalan Pandan Batuphat Timur Banda Sakti
+5.21953	97.05062	40	Cafe	Bie Kupie	Lhokseumawe
+5.21965	97.04959	25	Mosque	Mesjid Al - Iklas	Jl. Medan - B. Aceh Blangtuphat
+5.21966	97.08034	42	Other places	PT Perta Arun Gas, Lhokseumawe	Blang Lancang
+5.21985	97.05038	31	Cafe	Aal Kupie	Lhokseumawe
+5.22005	97.02571	61	Other places	Kaila cell Paloh Gadeng	Aceh Utara
+5.22007	97.05028	35	Shop	Singgalang	Jalan Raya Medan-Banda Aceh
+5.22017	97.04967	14	Park	Penangkaran Rusa - Pt. Perta Arun Gas	Batuphat Barat
+5.22034	97.04819	28	Hotel	PAG Guest House	Lhokseumawe
+5.22050	97.04469	59	Other places	PT. Aini Sejahtera - Ainiqua	Jalan Pangkalan Brandan 1a
+5.22056	97.07999	42	Other places	BANK Syariah Rahmah Hijrah Agung Lhokseumawe	Jln Merdeka Lhokseumawe komplek Aceh Kongsi Deretan Station
+5.22077	97.05087	38	Restaurant	Rumah Makan Keluarga	Lhokseumawe
+5.22080	97.04369	26	Sport	Arun Golf Club	Lhokseumawe
+5.22084	97.04987	14	Bank	Bank BRI Unit Batuphat	Batuphat timur
+5.22091	97.04773	34	Mosque	Masjid Jamik	Jalan Banda Aceh - Medan, Muara Dua, Lhokseumawe, Nanggroe A
+5.22091	97.08302	42	Other places	PT Perta Arun Gas, Lhokseumawe	Blang Lancang
+5.22105	97.01497	55	Other places	Perumahan BTN PIM Glee Madat Ceudah	glee madat kruenggeukueh
+5.22113	97.08405	39	Other places	PT. Pertamina Arun Gas	Blang Lancang
+5.22125	97.02547	14	Cafe	Na Kupie Pineung Nyeen	Depan RS PIM
+5.22125	97.08208	60	Other places	Laboratory PAG	blang lancang
+5.22128	97.04772	61	Other places	TK Islam Fajar Mutia	Jalan Raya Banda Aceh-Medan
+5.22145	97.02547	36	Shop	Kaye Galeri	Aceh Utara
+5.22154	97.02616	2	Hospital	Rumah Sakit PT PIM	Jalan Singgalang
+5.22193	97.03439	50	Other places	Kolam Renang PIM	Jl. PIM Housing Komp
+5.22197	97.05172	18	Government office	KUA Muara Satu	Lhokseumawe
+5.22208	97.03197	20	Cafe	Pujasera PIM	Jl. Lkr. Komp. PIM
+5.22211	97.05135	43	Other places	Depot Air Masak	LR ABADI DS A BATUFHAT TIMUR
+5.22226	97.03220	7	Cafe	PJS Pim	Kompleks Perumahan PT PIM
+5.22227	97.05278	14	Government office	Kantor Camat Muara Satu	Jl. Rancong
+5.22228	97.02543	33	Other places	Romi Teknik	Jl. Nisam
+5.22232	97.05018	25	Restaurant	Crush Donuts	dusun A lr. abadi, no.37,Batruphat Timur
+5.22260	97.04288	67	Other places	LOTULA Flower Bouquet	Jalan Medan-Banda Aceh 19
+5.22268	97.05298	53	Other places	Lhokseumawe, Nangroe Aceh Darussalam	Lhokseumawe
+5.22280	97.03207	31	Other places	Klinik PIM	Unnamed Road
+5.22304	97.05338	20	School	SMA Negeri 7 Lhokseumawe	Jl. Rancong
+5.22307	97.03376	49	Other places	Stadion Bola PIM	Tambon Tunong Dewantara
+5.22314	97.05299	24	School	SMP Negeri 6 Lhokseumawe	Jl. Rancong
+5.22314	97.05299	44	Other places	SMPN 6 Lhokseumawe	Lhokseumawe
+5.22366	97.04807	12	Hotel	Asrama Polisi Batupat	Jalan Medan Banda aceh
+5.22367	97.03222	17	Mosque	Masjid Al Muntaha	Tambon Tunong Dewantara
+5.22381	97.03114	28	Restaurant	Warung Mie Bangladesh	Aceh Utara
+5.22424	97.03122	24	School	TK Tunas Harapan PIM	Jl. Singgalang Komp
+5.22554	97.03088	57	Other places	SMA Swasta PGRI Krueng Geukueh	Aceh Utara
+5.22596	97.03191	45	Beauty and barber	Spo 2262 Dewantara Noerma Syahputri	Jln Taruna no 24 Dusun III Desa Tambon Tunong, Kecamatan Dew
+5.22759	97.04207	6	School	Sdn 2 Muara Satu	Lhokseumawe
+5.22763	97.03977	29	School	Yayasan Pesantren Syamsudhuha	Jalan Medan - Banda Aceh, Muara Dua, Lhokseumawe, Nanggroe A
+5.22781	97.04018	43	Other places	PT Selat Malaka Group	Jl. Medan - Banda Aceh Lr. Perdana No.5B
+5.22809	97.03497	32	Bank	Bank Syariah Indonesia	Aceh Utara
+5.22822	97.03168	8	School	SD Negeri 10 Dewantara	Jln. Pendidikan Desa Tambon Tunong
+5.22836	97.01787	63	Other places	She Dimsum	BTN AAF Blok D No.3
+5.22890	97.05669	57	Other places	SMK Negeri 6 Lhokseumawe	Jalan Darussalam
+5.22901	97.08409	42	School	Yayasan Dayah Jeumala Amal	Jalan Medan - Banda Aceh
+5.22965	97.03294	47	Other places	PIM Agro Solutions	Jl Medan - Banda Aceh, Krueng Geukueh, Dewantara
+5.23013	97.02198	30	School	TK Al Alaq Komp. Asean	Aceh Utara
+5.23021	97.03959	53	Other places	PT IMA Montaz Sejahtera	Jl. Pelabuhan Krueng Geukueh
+5.23030	97.04245	61	Other places	Dayah Tahsinul Fata	Lhokseumawe
+5.23060	97.01354	47	Other places	SMAN 2 Dewantara	JL. BTN ARON PALOH LADA
+5.23060	97.03362	39	Other places	Kantor Direksi PT Pupuk Iskandar Muda	Jln. Medan - B. Aceh Po box 21
+5.23164	97.03024	34	Other places	Western Union	Jl Pemuda No 1 Kruenggeukeuh, Tambon Baroh Dewantara
+5.23188	97.01447	30	Other places	Mas Jabal Nur	JL. MESJID BTN ARUN PALOH LADA KRUENG GEUKUEH
+5.23299	97.06330	51	Other places	Pos marinir rancung	Unnamed Road
+5.23302	97.01521	32	Other places	SMA Negeri 1 Dewantara	BTN Arun
+5.23330	97.05672	52	Other places	PT Humpuss Aromatik	Jl. Rancong
+5.23387	97.03139	6	Sport	Extreme Fitness	Unnamed Road
+5.23435	97.05012	27	Beach	Pantai Rancong	Jalan Depan komplek PT.Arun, Rancong Batuphat
+5.23440	97.01608	5	School	SMP Negeri 1 Dewantara	Jl. Pendidikan
+5.23444	97.03249	41	Other places	LPI Darul Falah Al Aziziyah	Jl.meunasah Desa Bangka Jaya Kec.dewantara
+5.23449	97.01960	0	Cafe	kopidisini	Jl. Kiara Payung No.A1
+5.23454	97.03062	30	Other places	Global elektrik	jalan medan banda aceh tambon baroh sp4 krueng geukueh
+5.23493	97.02908	13	Restaurant	Bakso PIM	Jl. Medan - Banda Aceh
+5.23495	97.02968	37	Cafe	Take One Thaitea Kbr	Jl. Medan - Banda Aceh
+5.23501	97.02971	27	Government office	DKPP Kota Lhokseumawe	Aceh Utara
+5.23517	97.02861	43	Other places	PT Pupuk Iskandar Muda	Jalan Banda Aceh-Medan 65
+5.23526	97.02960	20	Cafe	Boh Manok Weng & Kupi Khop	Jl. Medan - Banda Aceh No.30
+5.23547	97.02821	14	Cafe	Atu Singkih Coffee Bergendal	Jalan Medan - Banda Aceh Tambon Baroh Dewantara
+5.23551	97.02738	35	Mosque	Meunasah Tambon Baroh	Jl. Medan - Banda Aceh No.66
+5.23563	97.02723	14	Cafe	Warkop robusta	Tambon baroh
+5.23567	97.02927	28	Minimarket	Sinar Arun 2	Aceh Utara
+5.23579	97.02657	29	Cafe	Wb Al Coffee	krueng geukueh
+5.23580	97.02677	72	Beauty and barber	Mr. Zapper Barbershop	didepan warung bambu, Jl. Medan - Banda Aceh
+5.23581	97.02740	5	Cafe	Arabica House Coffee Shop	Jl. Medan - Banda Aceh
+5.23589	97.02698	54	Other places	Bengkel SEHAT Spac-18 Jeunieb	Jl.Medan-B.Aceh Jeunieb
+5.23594	97.02650	32	Restaurant	VZell Cafe and Resto	Jln, Medan Banda aceh, Krunggeukuh, Jl. Medan - Banda Aceh
+5.23603	97.02680	2	Restaurant	Waroeng Bamboe	Jl. Medan - Banda Aceh
+5.23608	97.03257	45	Other places	SD Negeri 14 Dewantara	Tuha Selatan Tambon baroh
+5.23609	97.03258	43	Other places	Tambon Baroh, Krueng Geukuh	tambon baroh, krueng geukuh
+5.23624	97.02511	43	Other places	PT Pupuk Iskandar Muda	Jalan Banda Aceh-Medan 65
+5.23624	97.02589	36	Car and motorbike	Taruna Motor	Jln. Medan - B. Aceh km 259 krueng geukueh
+5.23625	97.02567	5	Car and motorbike	CV Prima Nusantara	Jl. Medan - Banda Aceh
+5.23627	97.02581	4	Shop	Cat Shop Dewantara	Jl. Medan - Banda Aceh No.160
+5.23629	97.02575	26	Other places	Klinik Pratama Asnawi	Jl. Medan - Banda Aceh KM. 259
+5.23643	97.02456	14	Shop	Toko Saudara Maju (SM)	Jl. Medan - Banda Aceh, Tambon Baroh, Kec. Dewantara
+5.23644	97.02641	52	Other places	Telkom Arun	Aceh Utara
+5.23648	97.02473	6	Restaurant	Waroeng Sate Pak Wa	Waroeng Sate Pak Wa, Sp, RW.4
+5.23650	97.02429	67	Other places	CJP Celcom Jaya Pulsa	Jl. Medan - B. Aceh No. 26, SP. IV Krueng Geukueh
+5.23651	97.02441	31	Restaurant	Nasi Goreng Bang Saini	Aceh Utara
+5.23652	97.02499	34	Cafe	Mkupie Espresso	Jl. Medan - Banda Aceh
+5.23653	97.02459	16	Government office	Dinas Pendidikan Aceh Utara	Dinas Pendidikan dan Kebudayaan Kab. Aceh Utara
+5.23655	97.02419	6	Cafe	Glah Kupie dan Nasi Goreng Kampoeng	Lr. Arifin
+5.23663	97.02447	22	Cafe	eMBe Food and Coffee	Jalan Medan-Banda Aceh 4
+5.23666	97.02389	19	Restaurant	Sate Apa En	Jalan Medan - Banda
+5.23672	97.02426	8	Car and motorbike	Toko setia maju	Jalan Medan - B. Aceh simpang 4
+5.23673	97.02412	24	Restaurant	Manyak Resto & Cafe	Jl. Medan - Banda Aceh, Dusun Tiga Perdamaian, Desa Tambon B
+5.23677	97.02275	65	Other places	Pos Polantas Dewantara	Aceh Utara
+5.23679	97.02315	28	Restaurant	Nasi goreng seafood	jalan medan banda aceh \n
+5.23690	97.02322	14	Restaurant	Nasgor Bang Pon	Simpang 4 Krueng Geukuh
+5.23703	97.02274	21	Cafe	SP 4 Kopi Ulee Kareng	Jl. Medan - Banda Aceh No.4
+5.23709	97.02264	38	Car and motorbike	Toko Suzuki	Jl. Medan - Banda Aceh
+5.23716	97.02190	40	Shop	Saudi Store Krueng Geukueh	Aceh Utara
+5.23718	97.02172	26	Cafe	Tram Coffee	Aceh Utara
+5.23722	97.02142	23	Restaurant	Mie Bombay	Depan Komplek PT. AAF
+5.23723	97.02321	66	Beauty and barber	Pangkas Nirwana	Jl. Ramai - Krueng Geukuh No.25
+5.23728	97.01994	35	Restaurant	Bakso Aurora	depan komplek perumahan asean
+5.23732	97.02032	39	Car and motorbike	Mobil Car Care - Sinar Sahabat	Jl Mdn Bna 7,Uteun Gelinggang
+5.23736	97.01949	20	Cafe	Mie Apayan	jalan banda aceh medan,depan komplek Asean
+5.23737	97.02021	19	Sport	aseanvc	Jln. Kenanga 2 komplek. AAF
+5.23744	97.02325	8	Shop	Toko Istimewa Baby Krueng Gekueh	Jl. Ramai - Krueng Geukuh
+5.23747	97.01896	56	Other places	Depan KOMPER PT AAF	Jalan B. Aceh - Medan
+5.23748	97.01962	39	Restaurant	Roti Disini	Dpn Komp. AAF, Jl. Medan - Banda Aceh
+5.23749	97.01971	37	Minimarket	Sukna Market	JL. B. Aceh. KM. 258
+5.23749	97.01996	11	Cafe	St. Coffee	Uteun Geulinggang Dewantara
+5.23750	97.02028	14	Restaurant	Mie Sani	Depan Perumahan ASEAN
+5.23752	97.01961	27	Travel	Loket Putra Pelangi Krueng Geukueh	depan komplek AAF, Jl. Lintas Sumatera
+5.23760	97.02334	39	Other places	Cikalon ponsel	Jalan Ramai 17
+5.23769	97.02358	5	Shop	spazio_cell kruengeukuh	Jalan Ramai 24
+5.23770	97.01962	52	Other places	Tugu nol kilometer indonesia	Sabang
+5.23770	97.02332	42	Pharmacy	Aura	Jl. Ramai - Krueng Geukuh No.24
+5.23776	97.02351	30	Restaurant	Mega Burger	Jl. Ramai - Krueng Geukuh No.104
+5.23779	97.01837	37	Shop	CV. Dunia Baja	JL Medan - Banda Aceh, Krueng Geukuh, Dewantara
+5.23781	97.01907	46	Other places	Loket Bus Kurnia	Jl. Raya Banda Aceh Medan Simpang 4 Krueng Geukueh
+5.23786	97.01881	20	Health	Klinik Vinca Rosea Au	Jl. Medan - Banda Aceh No.999
+5.23791	97.01804	37	Other places	P2tp2a Cut Meutia Aceh Utara	Jl. Medan - Banda Aceh Lr. Meunasah Gampong Uteun Geulinggan
+5.23791	97.01804	52	Other places	WA 085340297535 Agen Resmi K-Link Lhoksukon Amanah	Jl. Medan Banda Aceh, Pulo U, Tanah Luas, Kabupaten Aceh Uta
+5.23792	97.01789	3	Car and motorbike	Showroom Rizky Putra Mobil	Lhokseumawe, Jl. Medan - Banda Aceh
+5.23794	97.01714	29	Cafe	Warkop Palda Tgk Amir	Gampong
+5.23798	97.01680	-8	Alfamart	Alfamart Simpang Asean	Aceh Utara
+5.23805	97.01650	62	Other places	Maghfirah Laundry	sp.Asean, Jl. Medan - Banda Aceh
+5.23812	97.01540	47	Shop	Nr Accessories	JLN. B.Aceh - Medan, Simpang Paloh Lada
+5.23819	97.01662	14	Cafe	Sp Asean Kupie	Jl. Medan - Banda Aceh No.3
+5.23825	97.01662	29	Car and motorbike	Bengkel Shockbreaker - Genjot Suspension	GENJOT SUSPENSION, Jl. Samudera, Hagu Sel., Kec. Banda Sakti
+5.23830	97.01604	29	Cafe	Warkop robusta	Tambon baroh
+5.23831	97.01621	15	Cafe	Malaka Coffee	Jalan Medan-Banda Aceh
+5.23838	97.01614	35	Other places	Jual Beli Laptop / Fahmi Computer	JL. Medan Banda aceh depen gerbang komplek asean
+5.23840	97.01546	30	Restaurant	Cafetaria Cake and Resto	Jl. Medan - Banda Aceh
+5.23843	97.01482	14	Cafe	Hk Coffee	Hk cofee, Uteun Geulinggang, Kec. Dewantara, Kabupaten Aceh
+5.23846	97.02368	39	Shop	Zona Hape	Aceh Utara
+5.23860	97.01421	33	Shop	Angkasa Electro	Jl. Medan - Banda Aceh
+5.23867	97.01591	-23	Gas station	PertaCoffee - SPBU Ari Mandiri	SPBU Ari Mandiri | Jalan Medan Banda Aceh, Mns. Ceubrek, Lho
+5.23867	97.02370	6	Shop	Galeri Hape	Jl. Ramai - Krueng Geukuh
+5.23870	97.01487	53	Other places	MJ interior sheet	Krueng geukueh
+5.23873	97.02405	42	Car and motorbike	Putra Juang	Jl. Ramai - Krueng Geukuh No.104
+5.23877	97.02432	33	Shop	Levis	JL Ramai, Keude Krueng Geukeuh, Aceh Utara
+5.23901	97.01346	56	Other places	Depan KOMPER PT AAF	Jalan B. Aceh - Medan
+5.23909	97.01232	51	Car and motorbike	Showroom Artha Graha	Jl. Medan - Banda Aceh
+5.23916	97.02351	67	Other places	Krueng Geukueh	Krueng Geukueh
+5.23921	97.02399	34	Other places	Jual Beli Laptop / Fahmi Computer	JL. Medan Banda aceh depen gerbang komplek asean
+5.23936	97.02399	9	Shop	One's Computer	Jl. Ramai - Krueng Geukuh No.102
+5.23941	97.02391	27	Shop	Optik Nisa	Jl. Ramai - Krueng Geukuh No.41
+5.23948	97.04276	23	Travel	Dermaga Lhoksumawe	Lhokseumawe
+5.23961	97.01052	-9	Gas station	SPBU Paloh Lada	Asian Highway No.25
+5.23994	97.02480	51	Other places	UPTD PK Dewantara	Krg.Geukuh
+5.23997	97.02427	22	School	TK Srikandi	Aceh Utara
+5.24008	97.02367	47	Shop	Sayang Anak	Jl. Ramai - Krueng Geukuh No.28
+5.24012	97.02727	28	Shop	Athaya Gallery	jln Tgk Batee timoh. kede Krueng geukuh. kec dewantara
+5.24021	97.00960	14	Restaurant	warmindo.disini	Jalan Medan-Banda Aceh, Sebelum Dan Sesudah SPBU Paloh Lada
+5.24027	97.02373	5	Mosque	Masjid Bujang Salim	Aceh Utara
+5.24044	97.01733	6	Cafe	Zhahira Cafe Cipiyoh	PT ASEAN, Jl. Pabrik
+5.24057	97.00713	4	Cafe	Elmansyur Coffee and Resto	Jl. PT. KKA
+5.24071	97.03945	34	Other places	Port of Lhokseumawe	Aceh Utara
+5.24072	97.00710	69	Other places	Pelayanan Kesehatan & Perawatan Luka	Jl. PT. KKA
+5.24073	97.02287	52	Other places	Smkn 1 Nisam	COT MAMBONG KM 9
+5.24111	97.02466	35	Pharmacy	Apotik Rasa	Jl.Ramai, No.96, Kruna Geukueh, Dewantara
+5.24130	97.02467	95	ATM	ATM Bank Aceh Cabang Krueng Geukueh	Aceh Utara
+5.24142	97.02454	16	Pharmacy	CV Pedro Dewantara	Aceh Utara
+5.24142	97.02454	52	Other places	Cikalon Ponsel	Jalan Ramai 17
+5.24144	97.02449	3	Shop	Aziz Ponsel	Jl. Ramai - Krueng Geukuh No.28
+5.24164	97.02380	39	Other places	PT PLN ULP Krueng Geukueh	Aceh Utara
+5.24183	97.00475	32	Car and motorbike	Adi Sporing	Simpang Kka
+5.24195	97.00465	7	Hospital	Puskesmas Dewantara-ER	Jl.Medan-Banda Aceh,kruengguekueh,Aceh Utara
+5.24199	97.04185	9	Beach	Pelabuhan Kr.Geukueh	Aceh Utara
+5.24204	97.02482	3	Shop	Rizki Ponsel	Jl. Ramai - Krueng Geukuh No.03
+5.24210	97.00804	57	Other places	SDIT Nahwannur	Asian Highway No.25
+5.24214	97.02460	33	Shop	Icha Collection	Jl. Mawar Timur Jl. Medan Banda Aceh No.09
+5.24220	97.02487	36	Cafe	Warkop Subur	Jalan Kereta Api
+5.24220	97.02570	27	Pharmacy	Apotik Ceria	Jl. Mawar Timur Jl. Medan - Banda Aceh No.85
+5.24227	97.02399	7	Government office	Kantor Kecamatan Dewantara	Jln. Mawar No. Krueng Geukueh
+5.24237	97.02430	7	Restaurant	Ayam Geprek Cempala	Jl. Kuala Bangka
+5.24261	97.02557	1	Restaurant	UD. Aneka Bumbu	Unnamed Road
+5.24297	97.02393	6	Restaurant	Lapangan Pasar Terpadu	8f65564e17ab2ee
+5.24311	97.01798	19	Restaurant	Tri Yuli Bakso	Unnamed Road
+5.24329	97.02238	30	Other places	SD Negeri 5 Dewantara	Keude Krueng Geukueh
+5.24340	97.02096	14	Shop	Nacell Jaya	Jl. Rel Kereta Api
+5.24363	97.00281	27	Hotel	Ulee pulo,krung geukuh dewantar	Aceh Utara
+5.24370	97.02061	40	Other places	Stasiun Kereta Api Krueng Geukueh	Kota Krueng Geukueh
+5.24392	97.01868	14	Cafe	Kupi Kebon Jeruk	Jl Mawar ( Rel kereta Api ) Dsn Cot Trieng Desa Keude Krueng
+5.24428	97.01836	18	Restaurant	Bakso Simpang Asean	Kruenggeukueh
+5.24468	97.01682	8	Cafe	darisisi.kopi	Unnamed Road, Bangka Jaya, Dewantara, North Aceh Regency, Ac
+5.24476	97.01354	31	School	SD Negeri 12 Dewantara	Dewantara
+5.24488	97.01558	20	Restaurant	Src Awaluddin	Jl. Rel Kereta Api
+5.24524	97.00230	21	Shop	ALAM MEGAH	Jln medan-b.aceh
+5.24546	97.01556	14	Shop	Toko Brima Dua	Jl. medan - B aceh no33
+5.24587	97.01421	7	Cafe	darisisi.kopi	Unnamed Road, Bangka Jaya, Dewantara, North Aceh Regency, Ac
+5.24823	97.01329	39	Other places	LPI Darul Falah Al Aziziyah	Jl.meunasah Desa Bangka Jaya Kec.dewantara
+5.25000	97.01500	36	Other places	Bangka Jaya, Dewantara, Aceh Utara	Kruenggeukueh
+5.25000	97.03329	17	Shop	ALAM MEGAH	Jln medan-b.aceh
+5.25000	97.03329	29	Government office	Majelis Adat Aceh-MAA Kecamatan Dewantara	Jln. B. Aceh - Medan
+5.25000	97.03329	34	School	Teungku Banta	Jalan PT KKA KM 1.2
+5.25000	97.03329	38	Other places	Lancang barat dewantara aceh utara	lancang barat dewantara aceh utara
+5.25000	97.03332	39	Other places	Kuala Geukueh	
+5.25141	97.01429	39	School	SD Negeri 17 Dewantara	Dewantara

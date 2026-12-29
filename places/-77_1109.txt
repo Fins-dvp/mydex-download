@@ -1,0 +1,558 @@
+-7.60001	110.95457	20	Sport	AMS Futsal	Karanganyar
+-7.60004	110.96577	33	Other places	SMK Satya Karya	Bejen Karanganyar
+-7.60006	110.94329	5	Mosque	Masjid Mujahidin	Jl. Suharso
+-7.60007	110.94821	4	Restaurant	Pasar Jungke	Jl. Tim. Ps. Jongke No.L-30
+-7.60007	110.96222	33	Government office	Rumah Dinas Wakil Bupati	Jl. Lawu No.161
+-7.60008	110.96146	47	Shop	Finda Boutique	Jalan Lawu Titang Tegalgede Kec. Karanganyar
+-7.60008	110.96255	48	Other places	Panti Asuhan Yatim Putri Aisyiyah Karanganyar	Jl. Lawu No.190 08
+-7.60009	110.96198	8	Car and motorbike	LANGGENG Aki dan Dinamo	Jl. Lawu No.194
+-7.60014	110.94819	6	Shop	Toko Plastik Gajah Muda	Jl. Tim. Ps. Jongke Kios No.38
+-7.60016	110.94985	21	Restaurant	Rocket Chicken	Jl. Mayjen Yudomo SHD No.12
+-7.60019	110.94817	10	Restaurant	Wagiyo	Pasar Jangke Blok C-19, JL. Timur Pagar Jungke, Karanganyar
+-7.60019	110.94988	31	Other places	S15 Reka Media	Jl. Mayjen Yudomo SHD No.15
+-7.60019	110.96167	31	Cafe	Karanganyar Cafe	Jl. Lawu No.161
+-7.60026	110.94975	46	Beauty and barber	Virgo Salon	Jl. Mayjen Yudomo SHD No.24
+-7.60029	110.96275	34	Car and motorbike	Fasha Honda	jalan lawu karanganyar
+-7.60031	110.95362	16	Government office	Makam Nyi Ageng Karang	Karanganyar
+-7.60033	110.94956	27	Shop	ELiTE CELL KARANGANYAR PUSAT HANDPHONE	Jl. Mayjen Yudomo SHD No.26
+-7.60033	110.94978	42	Clinic	Dokter Gigi Bambang Mulyawan	Jl. Mayjen Yudomo SHD
+-7.60033	110.96296	68	Travel	Alfajr Umroh & Haji Karanganyar	Jl. Lawu Timur No. 188A Tegalasri, Kal, RT.05/RW.8
+-7.60036	110.96334	35	Government office	Rumah Dinas Wabup Karanganyar	Jalan Lawu Badran Asri Cangakan Kec. Karanganyar
+-7.60037	110.94816	35	Restaurant	Suhudo	Pasar Jungke Los F1-3, JL. Timur Pagar Jungke
+-7.60037	110.95576	19	Restaurant	Ayam Panggang Dian Rahma	Jl. Rm. Said, RT.1/RW.6
+-7.60038	110.96358	27	Restaurant	Pecel Madiun Laris Manis	Jalan Siwalan
+-7.60051	110.96329	-20	Indomaret	Indomaret Bejen	Jl. Lawu Dusun Tegal Asri No.RT 05/08
+-7.60051	110.96698	30	Church	GPdI Cendanawangi	Jl. Camar No.10A, RT.001/RW.009
+-7.60056	110.92477	42	Other places	Marto Art Workshop	Jalan Jaten 4
+-7.60060	110.95983	11	School	Madrasah Ibtidaiyah Muhammadiyah	Jalan Singa,Tegalgede,Karang Anyar, KARANGANYARSURAKARTA, In
+-7.60064	110.94968	2	Shop	Techno Computer	Jl. Mayjen Yudomo SHD
+-7.60065	110.94980	69	Other places	Alabasta Digital Printing	sebrang techno komputer, pas pertigaan, Jl. Onta II
+-7.60071	110.94297	0	Restaurant	RM Ayam Tulang Lunak Mbak Betri	Jl. Suharso No.46
+-7.60073	110.96319	35	Restaurant	Bakmi Naga	Jl. Lawu No.151
+-7.60077	110.94865	45	Beauty and barber	JM King Barbershop and Salon	tegalmulyo
+-7.60077	110.96317	34	Other places	DPD Golkar	Jl. Lawu No.151
+-7.60077	110.96404	2	Government office	Pengadilan Agama Kabupaten Karanganyar	Jl. Lawu No.329
+-7.60079	110.98322	39	Other places	Perum Korpri Popongan	Jl. Raya Karanganyar - Mojogedang
+-7.60080	110.97667	40	Other places	Waduk Delingan	Karanganyar
+-7.60082	110.94755	45	Restaurant	Snack Mbah Jeprik	Jl. Abdul Rahman Saleh
+-7.60082	110.94959	8	Restaurant	SUDUT Cafe & Resto	Jl Srandon, Segodo RT.01/ RW.02, Desa Karang, Karangpandan
+-7.60082	110.96127	20	Mosque	Masjid At Taqwa	Jl. Gajahmada Tegalwinangun
+-7.60083	110.94340	19	Restaurant	Bakso Malang Asli Pak Slamet	Karanganyar
+-7.60083	110.95182	72	Beauty and barber	Kencana Makeup Artis By Mita	Jl. Onta II
+-7.60084	110.94961	8	Restaurant	J Coffee Stories	Kantor Kecamatan Tawangsari, Jalan Yos Sudarso 17
+-7.60088	110.95338	3	School	PIB Training Center	Jl. Onta 1, RT.01/Rw05
+-7.60088	110.97814	2	School	SMA Negeri 2 Karanganyar	Jl. Ronggowarsito
+-7.60092	110.94975	20	Restaurant	Ayam Geprek Hara Chicken Karanganyar	Jl. Mayjen Yudomo SHD
+-7.60099	110.94817	32	Beauty and barber	Mahija Salon	Jalan Timur Pasar Jongke, Jungke
+-7.60100	110.96447	7	School	New Primagama Lawu Karanganyar	Jalan Lawu 143
+-7.60106	110.95315	35	Restaurant	BAKSO KRIKIL 5000 an	Jl. Onta 1
+-7.60109	110.97141	18	Mosque	Masjid Ahmad Faishol	Jalan Kapten Pattimura 6
+-7.60113	110.96435	25	Restaurant	Steak Moen Moen	Jl.Lawu Timur, Bejen, Karanganyar
+-7.60114	110.94917	33	Other places	Rubberia Sablon Karanganyar	Jl. Abdul Rahman Saleh No.2
+-7.60114	110.96489	7	Restaurant	Ayam Bakar Pelipurlara	Jl. Lawu
+-7.60115	110.96415	15	Hospital	Klinik Bersalin Devalisha	Jl. Lawu Jetu
+-7.60116	110.96489	52	Other places	Jati Asli	Karanganyar
+-7.60116	110.96492	5	Cafe	Ngunjuk Kopi	Jl. Lawu
+-7.60121	110.92463	48	Other places	Wik Wik Apparel	Jalan Jati 1
+-7.60122	110.96615	37	Beauty and barber	Armina Glow	Jl. Camar II
+-7.60136	110.95654	1	Government office	BPBD Kabupaten Karanganyar	jln Brigjen Slamet Riyadi No.0 Bibis, Jungke
+-7.60136	110.95654	3	Government office	Bpbd Karanganyar	Tegalgede Karanganyar
+-7.60138	110.95680	24	Government office	Kantor Cabang Dinas Wilayah VI Provinsi Jawa Tengah	Karanganyar
+-7.60138	110.96409	10	Car and motorbike	Cahaya Sakti Motor Karanganyar	Jalan Lawu 460
+-7.60138	110.96409	46	Car and motorbike	Dealer Honda CSM Plat AD Soloraya	Jalan Dr Rajiman 657
+-7.60143	110.94556	34	Other places	Lapangan Jungke	Desa Mandungan,Kalurahan
+-7.60145	110.96518	1	School	Kantor TKII-SDII-SMPII Al Abidin Karanganyar	Jl. Lawu
+-7.60146	110.96597	11	Shop	Tazakka Clothes	Jl. Lawu No.163
+-7.60150	110.95132	41	Other places	Klorofil Sablon Karanganyar	Jl. Panda 2
+-7.60152	110.96604	3	Restaurant	Bingsu'ku Korean Cafe	Jalan Lawu 160
+-7.60154	110.95135	69	Other places	Mr. TeaBee	Jl. Panda 2
+-7.60154	110.96503	11	Shop	Ghaziyah Butik karanganyar	Jl Lawu No 139 Tegal Winangun, RT.03/RW.13
+-7.60154	110.96697	34	Other places	Gedung Iphi Karanganyar	Jl Lawu
+-7.60161	110.96689	54	Car and motorbike	Enggal Jaya	Jalan Lawu, Popongan, Kec. Karanganyar
+-7.60164	110.97922	3	Restaurant	Soto Ayam Semarang	Jalan Ronggowarsito 2
+-7.60165	110.94966	4	Restaurant	Ayam Geprek Dr. R	Jl. Mayjen Yudomo SHD
+-7.60168	110.95267	12	Shop	Ata.id Fashion	Jl. Monginsidi No.8
+-7.60170	110.95756	2	Cafe	DeJampi	Jl. Rm. Said No.15
+-7.60171	110.96437	9	Sport	Tawangmangu Ngargoyoso	jenawi
+-7.60171	110.96642	14	Restaurant	Warungidjokra	Jalan Lawu 216
+-7.60171	110.97835	6	Restaurant	IFFA Frozen Food Karanganyar	Jalan Ronggowarsito 2
+-7.60173	110.96578	2	Restaurant	Fried Chicken and Duck Pak Bimo	Jl. Lawu, RT.04/RW.14
+-7.60174	110.95811	35	Restaurant	Angkringan Klangenan	Geneng RT 03 Rw 06, Jl. Rm. Said
+-7.60176	110.95313	30	Restaurant	Warung Soto Godres Cindelaras	Jl. Panda I
+-7.60179	110.96667	34	Other places	Sri Rejeki Kantor Pos Agen	Jl. Lawu No.158
+-7.60179	110.96683	31	Other places	Kantor BPJS Kabupaten Karanganyar	Jl. Lawu
+-7.60180	110.94958	62	Other places	Cikini Raya	Jl. Mayjen Yudomo SHD No.35
+-7.60188	110.96568	13	Hotel	Tegalwinangun, Karanganyar	Karanganyar
+-7.60191	110.94953	6	Restaurant	Aneka Jus Dan Sup Buah Hoki	Karanganyar
+-7.60194	110.95227	13	Restaurant	Soto Sop Kepala Sapi Karanganyar	Jalan Brigjen Slamet Riadi Dompon Tegal Mulyo, Kecamatan Kar
+-7.60198	110.96558	32	Other places	BPR Bank Karanganyar	Karanganyar
+-7.60202	110.97293	8	Cafe	Panana Coffee	Jl. Lkr. Luar Bejen
+-7.60210	110.96673	17	Restaurant	Kedai 58 Bejen Karanganyar	Karanganyar
+-7.60211	110.94315	70	Other places	Rumah Oscar	Karanganyar
+-7.60216	110.97387	37	Other places	Kampung Mekarasri	Mekarasri
+-7.60217	110.95396	14	Restaurant	Mas Ali Durian	Jl. Onta, Sidomulyo, Tegalgede, Karanganyar
+-7.60221	110.95202	9	Restaurant	Aqua Lagi	Jl. Monginsidi
+-7.60222	110.92480	58	Other places	ayam potong pak Slamet	Pundungrejo Jati Jaten Karanganyar Jawa Tengah
+-7.60223	110.95077	40	Shop	Faris Asesoris	Jalan Ngalian No.28
+-7.60226	110.94985	30	School	SMK Negeri 1 Karanganyar	Kel Jl. Monginsidi No.1
+-7.60226	110.96796	25	Restaurant	Pasar Ngepos Karanganyar	Jalan Raya Tawamangu
+-7.60227	110.96024	35	Shop	Eiji Gitar Servis	Jl.RM said 138, Jl. Bulurejo No.RT03/06
+-7.60227	110.96669	14	Restaurant	Kebon Lawuh	Jalan Lawu
+-7.60233	110.95045	32	School	MAN 1 Karanganyar	MAN Karangayar, Jl. Monginsidi No.4
+-7.60237	110.95080	14	School	SMP Muhammadiyah Darul Arqom	Jl. AW Monginsidi No.6
+-7.60238	110.96865	33	Restaurant	RM. Talijiwa	Jalan Lawu
+-7.60241	110.93987	26	Government office	Makam Pahlawan	Karanganyar
+-7.60241	110.94946	36	Other places	Hidayah Computer Karanganyar	Karanganyar Kota
+-7.60244	110.96908	14	Restaurant	Kampung Seafood	Jalan Lawu
+-7.60249	110.97867	18	School	Ponpes Roudlotul Kholili	Winong, Ngringo, Jaten, Karanganyar
+-7.60249	110.97867	40	Other places	Yayasan Darmosiswoyo Ath Thohiriyah	Getas, Jaten, Karanganyar, Jawa Tengah
+-7.60252	110.94707	25	Restaurant	Ayam Geprek Mb Emy	Bibis Rt 04 Rw12
+-7.60252	110.95940	5	Mosque	Masjid Al Hidayah	Jl. Bulurejo No.6
+-7.60252	110.96786	6	Bank	Swamitra Primkopti	Jl. Lawu
+-7.60254	110.97874	42	Other places	Dharma Aji Insan	Jalan Colomadu 6
+-7.60259	110.96455	59	Other places	Katering Dharma	Tegalwinangun
+-7.60259	110.96809	23	Shop	SPO 1509 Errika Ratna	Solo Tawangmangu, Jl. Lawu Tegalwinangun No.km.17
+-7.60260	110.94918	13	School	Smk Bhakti Karya Karanganyar	Jalan Raden Saleh 4
+-7.60265	110.96889	3	Restaurant	Bingsu'ku Korean Cafe	Jalan Lawu 160
+-7.60269	110.92310	39	Restaurant	Firla's Pizza	Jl. Jendral Basuki Rahmat
+-7.60269	110.95100	9	School	OSIS SMA Negeri 1 Karanganyar	Jalan Monginsidi 3
+-7.60270	110.97256	8	Bank	PD. BPR BKK Tasikmadu	Jl. Dr. Wahidin Sudirohusodo
+-7.60277	110.96924	7	Minimarket	Putra Rahayu Bejen	Jl. Lawu
+-7.60281	110.95201	39	Cafe	Teman Sejalan	Karanganyar
+-7.60285	110.95422	13	School	SMK Muhammadiyah 2 Karanganyar	Jl. Monginsidi
+-7.60289	110.96552	62	Other places	Bengkel Las Armando Teknik	tegal winangun rt 03/13, tegal gede
+-7.60298	110.97084	66	ATM	ATM BNI SPBU Bejen Karanganyar	Jalan Lawu, Gayamdompo
+-7.60307	110.94969	33	Government office	Aula SMKN 1 Karanganyar	Kel Jl. Monginsidi No.1
+-7.60309	110.97814	9	Sport	Gatoek Sport	Jalan Derpoyudo, Popongan Harjosari
+-7.60312	110.97075	29	Shop	Mall Ngemall	Jalan Pemuda Blora
+-7.60316	110.95470	2	School	MTs Negeri 2 Karanganyar	Jl. Monginsidi
+-7.60321	110.95052	8	School	Sma Muh 1 Kra	Jl. Mayjen Yudomo SHD
+-7.60321	110.98566	39	Other places	Perum Korpri Popongan	Jl. Raya Karanganyar - Mojogedang
+-7.60323	110.97205	26	Restaurant	Ndiet'z Snack and Cookies	Bejen RT 01 RW11
+-7.60324	110.95042	1	School	SMA Muhammadiyah 1 Karanganyar	Jl. Mayjen Yudomo SHD No.12
+-7.60330	110.97618	22	Restaurant	D'Osin Food	Perum Mekar Asri, Jalan Karanganyar, RT.02/RW.01 Ngarjosari
+-7.60332	110.94918	10	School	SMK Wikarya Karanganyar	Jalan
+-7.60333	110.95020	6	Bank	Koperasi Al Fath Mim Karanganyar	Jl. Citarum
+-7.60334	110.96908	29	Other places	BPR Bank Karanganyar	Karanganyar
+-7.60337	110.95023	34	Other places	MI Muhammadiyah Karanganyar	Jalan Citarum 9
+-7.60337	110.97003	14	Restaurant	Ayam Bakar SMS	Jalan Lawu Bejen Karanganyar Ancer2
+-7.60338	110.94964	31	Other places	Elpyco - Ahlinya Almamater & Spesialis Seragam	Jalan Mawar 33, Tegalmulyo RT 03 RW 10
+-7.60338	110.95105	25	Mosque	Masjid As Safir SMAN 1 Karanganyar	SMA Negeri 1
+-7.60338	110.97004	14	Restaurant	Sate Kambing Pak Pur	Jl. Lawu Timur
+-7.60338	110.97086	25	Restaurant	Steak Moen Moen	Jl.Lawu Timur, Bejen, Karanganyar
+-7.60341	110.95190	15	Restaurant	Gerdu Resto Steak	Jl. Monginsidi No.14
+-7.60344	110.95131	40	Restaurant	Kantin PJ	Jl. Citarum
+-7.60349	110.96386	14	Restaurant	Pawon Tanka 2	Jl. RM Said
+-7.60350	110.97038	34	Car and motorbike	putra padma motor	Tegalwinangun, RT.2/13
+-7.60351	110.96359	55	Car and motorbike	Bengkel Las & Kentheng Prita	Karanganyar
+-7.60352	110.97319	1	Restaurant	Ubigo Karanganyar	Jl. Solo Tawangmangu
+-7.60352	110.97643	35	Other places	GKJ Harjosari Karanganyar	Ngarjosari RT: 02 / RW: 01 Popongan Karanganyar
+-7.60353	110.97141	54	Beauty and barber	Lien beauty Salon	Kode POS 57716, Komplek ruko Utara, gerbang warna putih Jl
+-7.60353	110.97157	13	Shop	CMYK Sablon	Jalan Lawu 3 22
+-7.60353	110.98972	3	Restaurant	Lembah Pandan	Popongan, Gerdu, Kec. Karangpandan, Kabupaten Karanganyar, J
+-7.60358	110.94945	57	Other places	Pusat Laptop Second Berkualitas	Jl.Slamet Riyadi timur Smk Wikarya Karanganyar,kab.karangany
+-7.60358	110.95173	34	Other places	𝐒𝐃 𝐀𝐥 𝐌𝐮𝐤𝐡𝐥𝐢𝐬𝐡𝐢𝐧 𝐓𝐞𝐠𝐚𝐥𝐠𝐞𝐝𝐞 𝐊𝐚𝐫𝐚𝐧𝐠𝐚𝐧𝐲𝐚𝐫	Gerdu Resto Steak, Jalan Monginsidi 14
+-7.60359	110.97136	6	School	New Primagama Lawu Karanganyar	SPBU, Jl. Lawu Timur No.143, RT.001/RW.011
+-7.60365	110.97042	1	Car and motorbike	Taruna Jaya Motor Karanganyar	Jl. Lawu No.243
+-7.60369	110.97160	14	Shop	Pusat Gadai Indonesia	Jl. Lawu,Bejen
+-7.60371	110.97162	6	Restaurant	Kedai Chaca Bejen	Jl. Lawu Jl. Bejen No.114
+-7.60375	110.97096	14	Car and motorbike	Planet Ban Lawu Tegalgede Karanganyar	Jl. Lawu No 127,Kabupaten Karanganyar
+-7.60379	110.97118	30	School	DoReMi Music Studio	Jl. Lawu 11 No.125
+-7.60380	110.97227	39	Car and motorbike	Dwi Total	konter dwi total, samping pos polisi bejen, bejen, karangany
+-7.60390	110.97213	42	Travel	Terminal Bejen	Karanganyar
+-7.60399	110.97161	51	Travel	Agent Bus Agra Mas	Komp. Terminal Bejen, Jl. Lawu No.10
+-7.60403	110.97174	52	Travel	PO. Laju Prima	Komp. Terminal Bejen, Jl. Lawu No.7
+-7.60406	110.97195	28	Other places	Terminal Bus Tegalgede Karanganyar	Jalan Lawu
+-7.60413	110.97183	43	Other places	pasar tegalgede,bejen,karanganyar	Karanganyar
+-7.60414	110.97139	24	Beach	Pantai Drini	Karanganyar
+-7.60420	110.97404	29	School	Sekolah Tinggi Ilmu Al-Qur'an ISY Karima	Karanganyar
+-7.60426	110.94865	31	Shop	Maju Jaya	Jl. Mayjen Yudomo SHD No.33
+-7.60429	110.97274	32	Cafe	wedangan BOSY	Jl. Lawu No.142
+-7.60434	110.97411	6	Hospital	Klinik Pratama Griya Husada 1	Mekarasri, RT.003/RW.002
+-7.60435	110.97428	6	Hospital	Griya Husada	Jalan Raya Karanganyar Ngarjosari Popongan Kec. Karanganyar
+-7.60436	110.97623	2	Government office	Kelurahan Popongan	Jl. Derpoyudo
+-7.60438	110.96976	32	Other places	Hanil Korean Language Course	Jl Gajahmada Tegalwinangun, Tegalgede, Karanganyar, Jawa Ten
+-7.60442	110.97384	5	Pharmacy	Apotek Bening	Jl. Yos Sudarso
+-7.60446	110.97647	27	Restaurant	Sate Kambing Muda Barokah	Harjosari Depan Kalurahan, Jl. Derpoyudo
+-7.60449	110.97092	39	Beauty and barber	Mvds.kra Barbershop	temu ireng,tegal gede,kecamatan karanganyar,kabupaten karang
+-7.60449	110.97262	44	Other places	Mbah Bams PTS	lawu
+-7.60451	110.97274	50	Car and motorbike	TM Auto Wash	Jl. Lawu
+-7.60453	110.97357	2	School	SMK Penda 2 Karanganyar	Jalan Lawu Harjosari
+-7.60454	110.96502	29	Car and motorbike	Titang Agung Motor	Jl. Rm. Said
+-7.60460	110.97665	29	Shop	Galeri Lawasan Mbah Demang	Karanganyar
+-7.60464	110.92272	2	Minimarket	Srikoyo Mart	Jl. Jendral Basuki Rahmat
+-7.60475	110.97533	38	Other places	Polsek Karanganyar	Karanganyar
+-7.60479	110.97794	44	Restaurant	Delicioso Susu Almond Segar	Unnamed Road
+-7.60480	110.97420	44	Other places	Smk Kanisius Bharata	Karanganyar
+-7.60483	110.97334	38	Shop	Kios Hijab Chantique	Jl. Lawu
+-7.60486	110.96945	28	Car and motorbike	Juara Auto Garage	RT.02/RW.13
+-7.60488	110.97552	36	Restaurant	Bakso Inter Milan	Jalan Derpoyudo, Popongan Harjosari Bejen
+-7.60491	110.97379	10	Shop	Gavan Baby Shop	Jl. Lawu No.4
+-7.60505	110.97583	15	Restaurant	Kentucky Sor Pelem 1	Karanganyar
+-7.60506	110.96946	29	Mosque	Masjid Al Ikhlas	Jl. Citandui
+-7.60514	110.97585	4	Cafe	Jus Sop Buah Pitu Songo 79	ngarjosari karanganyar
+-7.60526	110.97421	36	Clinic	Doktor Gigi Mahendra Sp	Jl. Lawu
+-7.60530	110.97665	23	Restaurant	Warung Makan Mbak Endang	Jalan Alternatif Bejen, Kecamatan Karanganyar Ngarjosari Rt
+-7.60532	110.97587	12	Health	Yanmu Karanganyar	RT.1/RW.1
+-7.60540	110.97464	31	Beauty and barber	Yellow Beauty Salon and Barber Shop	Jl. Lawu Timur No.116, Rt001 / Rw001
+-7.60541	110.95125	39	Other places	Tkii, Sdii, Smpii Al Abidin Karanganyar	Jl Sadewa
+-7.60542	110.99896	34	Restaurant	THANARA Bakery	Pule, RT.03/RW.11
+-7.60543	110.96980	28	Clinic	drg. Tana Haryana	Jl. Citandui Tegalwinangun No.3, RT.02/RW.13
+-7.60562	110.99149	25	Shop	Rias Pengantin Dewi Mulyo	Begajah, Popongan
+-7.60565	110.91769	45	Other places	Sinar Taruna	Jetak Ngetal Suruhkalang Jaten Karanganyar Jawa Tengah 57771
+-7.60578	110.92269	8	Shop	Waviyolshop	Jl. Jendral Basuki Rahmat No.6
+-7.60587	110.92272	58	Beauty and barber	Erva Salon and Spa	Jl. Jendral basuki rahmat lalung, Karanganyar
+-7.60588	110.94843	24	Restaurant	Warung Makan Lalung Waterland	Karanganyar
+-7.60596	110.90936	40	Other places	Omah Mahar Solo 'Omalo'	Omah Mahar Solo
+-7.60614	110.97615	3	Restaurant	Warung Makan Bu Medi	Jalan Lawu 102
+-7.60624	110.97651	4	Bank	Bank BRI UNIT Popongan	Jl. Lawu
+-7.60630	110.97596	56	Other places	Perumahan Pelita Karanganyar	perum pelita
+-7.60637	110.96523	32	Shop	Kebun Anggrek Pinggir Sawah	Tegalgede, Kec. Karanganyar, Titang, RT 2, RT.2/RW.7
+-7.60648	110.97195	14	Restaurant	Mie Galde	Jl Urip Sumoharjo RT/RW 003/012, Temu Ireng, Tegalgede, Kec
+-7.60651	110.90282	4	Government office	Kantor Kepala Desa Kragilan	Jl. Hansip No.30
+-7.60652	110.90263	49	Other places	Balai Desa Kragilan	Kragilan Mojolaban
+-7.60667	110.97787	2	Restaurant	Hick Gaul Pak Mul	Jl. Lawu No.104
+-7.60668	110.94883	10	Restaurant	MAF resto n steak	Jl. Mayjen Yudomo SHD
+-7.60672	110.97720	3	Restaurant	Ayam Goreng Kampung Mbah Karto Tembel 3	Jl. Lawu
+-7.60675	110.94871	25	Shop	Titanium Celluler Karanganyar	Jalan Brigjend Slamet Riyadi
+-7.60680	110.98015	16	Church	Gereja Katedral Jakarta	Jalan Lawu 362
+-7.60680	110.98015	16	Church	Gereja Katolik Santo Pius X Karanganyar	Jalan Lawu 362
+-7.60683	110.97540	14	Mosque	Masjid Annur Pelita	Perum Pelita Jl. Letnan Satu Muljiono, Ngarjosari, Popongan
+-7.60692	110.97614	30	Mosque	Masjid Istiqomah Pelet	Pelet rt 03 rw 06 kalurahan gedong karanganyar kabupaten Kar
+-7.60695	110.91402	14	Restaurant	Warung Lesehan Omah Reyog	Jetis, rt 3 rw 4 kel. Suruhkalang
+-7.60703	110.97874	36	Hotel	Hotel Muncul Sari	Jalan Lawu 87
+-7.60704	110.94859	14	Restaurant	RAP Steak	Krakal Arum
+-7.60715	110.94891	33	Car and motorbike	Mamo Bengkel Motor	Jalan Brigjend Slamet Riyadi
+-7.60717	110.98047	11	Car and motorbike	Anugerah Solindo Abadi	Jalan Lawu 372
+-7.60718	110.95092	28	School	Griya Quran Al Kautsar	Karanganyar
+-7.60720	110.97279	30	Beauty and barber	Atika Salon	Ngrawoh, Tegalgede, Karanganyar
+-7.60723	110.97758	4	School	SMP Negeri 3 Karanganyar Jl. Lawu Harjosari Popongan Karanganyar	Jalan Lawu Harjosari Popongan Karanganyar
+-7.60732	110.97087	39	Shop	Tantin Store	Tegalwinangun
+-7.60747	110.94836	14	Restaurant	Sate Ponorogo Pak Ika	Jl Brigjen Slamet Riyadi
+-7.60748	110.96776	14	Shop	Toko PaS AJ	Jetak, RT.3/RW.9
+-7.60749	110.94067	30	Restaurant	Soto Kwali Mas Agung	Ring Rd
+-7.60749	110.98149	35	Hotel	Cokro Kembang Pondok Wisata	Jalan Karungkulon Rt. 02/09
+-7.60773	110.98264	14	Hotel	Tejomoyo Losmen	Ds Kalisono
+-7.60775	110.98265	26	Hotel	Wahyu Sari A Hotel	Jalan Beji
+-7.60775	110.98265	33	Hospital	Rumah Sakit PMD Indosehat	Jalan Raya Solo Sragen Km 11
+-7.60775	110.98265	36	Hotel	Hotel Tirta Asri	Jalan Raya Solo - Karanganyar KM. 6,7
+-7.60787	110.97952	14	Shop	Eiger karanganyar	Jalan Lawu 388
+-7.60788	110.98181	59	Other places	SMP Bharata	Jalan Lawu Popongan Kec. Karanganyar
+-7.60795	110.98135	13	Restaurant	Ayam Goreng Kampung Mbak Mul	Jl. Lawu No.75
+-7.60800	110.94852	9	Restaurant	Telaga Rindu Resto	Jalan Brigjen Slamet Riyadi, RT.02/RW.14
+-7.60819	110.98452	14	Restaurant	Gubuk Apung Suramadu	japan Solo-Tawangmangu
+-7.60825	110.93294	17	Mosque	Masjid Al Muqorrobiin	Karanganyar
+-7.60825	110.96925	7	Shop	JK Pro Audio - Jaya Karya Sound System	Jl. Alternatif Matesih
+-7.60833	110.96935	7	Shop	Jaya Karya Mebel	Jl. Rm. Said
+-7.60839	110.98064	9	Pharmacy	Intan Farma Apotik	Jalan Lawu
+-7.60839	110.98138	70	ATM	ATM Bank Central Asia	Jalan Lawu 230
+-7.60846	110.97562	44	Other places	Karanganom lossss	Karanganyar
+-7.60848	110.98387	65	Other places	SD Negeri 01 Jaten	Jalan Lawu 96
+-7.60848	110.98515	32	Other places	GKJ Harjosari Karanganyar	Ngarjosari RT: 02 / RW: 01 Popongan Karanganyar
+-7.60855	110.98257	10	Sport	Ardadedali Archery Club	Karanganyar
+-7.60855	110.98257	17	Restaurant	Martabak Top Bandung	papahan Karanganyar solo Jawa tengah
+-7.60855	110.98257	28	Shop	Rumah Creator	Jln.Adisumarmo
+-7.60855	110.98257	54	Other places	Ameera Hati Mulia	Karanganyar
+-7.60855	110.98257	54	Other places	Gudang mesin SOLO	dukuhan, sambirejo, jumantono, kab.karanganyar
+-7.60855	110.98257	66	Other places	Wakaf solusi	karanganyar
+-7.60855	110.98257	73	Other places	PT Syihaga Artha Harmoni	Jl. Pakel, Popongan, Gerdu, Kec. Karangpandan Kabupaten Kara
+-7.60855	110.98257	9	Restaurant	themongkrang	jl.Tawangmangu-plaosan,Tlogo dringo.gondosuli(sebelum cemoro
+-7.60856	110.98257	43	Restaurant	Rak minimarket Karanganyar	Karan, gayamdompo, karanganyar
+-7.60856	110.98257	46	Hotel	Griya Tentrem Karanganyar	Karanganyar, Jawa Tengah
+-7.60856	110.98257	46	School	Pinter Ngaji	karanganyar
+-7.60856	110.98257	48	Shop	ENHA STORE	tawang rejo pablengan matesih karanganyar jawa tengah
+-7.60856	110.98257	48	Shop	Mebel Jati Murah Barokah	karanganyar
+-7.60856	110.98257	48	Shop	Rizqi Berkah Mebel	Karanganyar
+-7.60856	110.98257	68	Other places	De Tasikmadoe Heritage Run	Karanganyar
+-7.60856	110.98257	71	Other places	Your Nails	Gaum-Karanganyar
+-7.60856	110.98257	72	Other places	Totok Punggung Karanganyar	Jati, Jaten, Karanganyar
+-7.60859	110.94842	50	Other places	Risalah Computer	Jl. Mayjen Yudomo SHD
+-7.60875	110.90844	33	Mosque	Masjid Al-Huda Ngetal	Karanganyar
+-7.60879	110.98186	6	School	SMP Negeri 5 Karanganyar	Jalan Lawu 368
+-7.60880	110.97498	19	Government office	Astana Temu Ireng	Karanganyar
+-7.60882	110.96947	22	Pharmacy	Apotek Asyifa dan Sora Baby Massage	Jalan RM. Said Gerdu Rejo RT 04/11
+-7.60896	110.94758	11	Shop	Auzifah Collection	Jl. Mayjen Yudomo SHD
+-7.60904	110.91504	15	Shop	Pinky Guard Karanganyar	Jalan Raya Solo Sragen KM/10
+-7.60904	110.91504	42	Health	Balai Pengobatan Kusmahati	Jalan Raya Solo Sragen KM 10.5
+-7.60904	110.91504	48	Other places	PT. BPR Restu Tawangmangu Jaya	Jalan Raya Solo Sragen KM/10
+-7.60905	110.98401	13	Government office	Kementerian Agama Kab. Karanganyar	Jl. Lawu Karanganyar
+-7.60930	110.96999	32	Other places	Hanil Korean Language Course	Jl Gajahmada Tegalwinangun, Tegalgede, Karanganyar, Jawa Ten
+-7.60955	110.98510	3	Restaurant	Rumah Makan PAWON JOGLO	Jl. Solo-Tawangmangu
+-7.60957	110.98605	43	Shop	Toko Perlengkapan Muslim Mubarok	Karanganyar
+-7.60964	110.97074	29	Pharmacy	Apotek Tegalgede	Jl. Urip Sumoharjo
+-7.60965	110.98537	8	Restaurant	Balepongan Heritage Resto and Coffee	Jl. Lawu No.119
+-7.60966	110.96666	32	Other places	MTs Baitun Najah - Sekolah Tahfidzul Qur'an	Demangan baru 04/14 Tegalgede Karanganyar
+-7.60972	110.98871	66	Other places	Potong Rambut FF	Karanganyar
+-7.60973	110.97026	4	Government office	Kelurahan Tegalgede	Jalan Rm. Said 23
+-7.60974	110.96397	14	Cafe	Hanspro	Karanganyar
+-7.60974	110.96656	54	Other places	Amrta Apparel Headquarter	Jl. Jetak III
+-7.60980	110.98548	-13	Gas station	Pom Bensin Popongan	Jalan raya Palur Karanganyar
+-7.60986	110.94839	41	Shop	Deyan Fashion	Badranmulyo
+-7.60997	110.97007	54	Other places	Budidaya Jamur Harjuna Karanganyar	Karanganyar
+-7.61007	110.94813	17	Restaurant	Ss Waduk Lalung	Karanganyar
+-7.61010	110.99630	14	Sport	Khasanah Pemancingan Lek Nenot Popongan	Desa Ngelo Wates Popongan, Karanganyar
+-7.61016	110.98450	39	Other places	Basecampe Persada Music Karanganyar	WAGAH RT02/03 POPONGAN KARANGANYAR
+-7.61021	110.92983	18	School	MIM U SUKA	suruh kalang
+-7.61026	110.97124	-7	Indomaret	Indomaret Karanganyar Matesih	Jalan Brigjen Slamet Riyadi 22
+-7.61031	110.98730	17	Restaurant	Gemblong Duren	Karanganyar
+-7.61036	110.94814	27	Restaurant	Waroeng Spesial Sambal SS	Karanganyar
+-7.61076	110.97292	17	Shop	Lemahbang Tegalgede Karanganyar	Temu Ireng Tegalgede Karanganyar
+-7.61100	110.96826	40	Other places	Griya Jati Indah,Tegalgede,Karanganyar	Karanganyar
+-7.61104	110.94823	30	Car and motorbike	Pos Ahass Lalung Piramida Motor	Badran Mulyo Manggis
+-7.61169	110.91086	24	Government office	Desa Suruh Kalang	Karanganyar
+-7.61169	110.91302	30	Attraction	Independence Monument Mojorejo	Karanganyar
+-7.61169	110.94275	5	Mosque	Islamic Center Karanganyar	Jl. Lkr. Sel. Karanganyar
+-7.61169	110.94748	13	Restaurant	Sate Kambing Barokah	Jl. Lkr. Sel. Karanganyar
+-7.61176	110.93464	32	Mosque	Masjid Nurhuda	Karanganyar
+-7.61181	110.94799	-23	Gas station	SPBU Lalung	Ngaliyan Lalung Karanganyar
+-7.61182	110.91431	40	Other places	Reswara Music Studio	Suruhkalang Rt.004 RW.006 Suruhkalang, Jaten, Karanganyar
+-7.61182	110.94053	72	Other places	sedot wc karanganyar	perumahan lalung
+-7.61185	110.94817	55	Car and motorbike	Sekawan Motor	Jl Mayjen Yudomo SHD Badran Mulyo
+-7.61210	110.97349	6	Mosque	Masjid Baitul Karim	Jl. Alternatif Matesih
+-7.61213	110.97270	7	Car and motorbike	Setia Motor	Jl. Karanganyar - Matesih
+-7.61220	110.94789	42	Other places	Perumahan S Premium Karanganyar	Karanganyar
+-7.61222	110.90777	38	Other places	Jaten , Karanganyar	Karanganyar
+-7.61231	110.90118	60	Other places	Asrama Putra Lpk Saga Prima	Sukoharjo
+-7.61237	110.94849	67	Other places	Kantor Kwarcab Karanganyar	Jl. Keleng - Karanganyar
+-7.61247	110.90496	44	Restaurant	Alpukatku	Jalan Mojolaban 3
+-7.61257	110.97255	7	Restaurant	Bebek Lele	Jl. Karanganyar - Matesih
+-7.61275	110.98289	59	Other places	Wagah	Wagah, RT.2/RW.03
+-7.61278	110.93665	42	Other places	Kali Cabak	Karanganyar
+-7.61286	110.91402	49	Other places	Roti Raos Eco	Karanganyar
+-7.61288	110.91399	71	Other places	Goodlight Visual Room	Karanganyar
+-7.61297	110.92236	38	Other places	Kantor Advokat & Konsultan Hukum Ari Santoso & Partners	Jl. Jend. Basuki Rahmat Semenharjo Suruhkalang Jaten Karanga
+-7.61299	110.94597	5	Shop	Aeromax Sound System	Kepuh, RT.1/RW.3
+-7.61300	110.91320	5	Mosque	Masjid Al Manan	Suruh Pabrik, RT.03 / RW.02, Jatisobo, Polokarto
+-7.61301	110.99494	37	Restaurant	Gemblong Duren 357	Gayamdompo, Jl. Raya Solo - Tawangmangu No.km 20, RW.no 357
+-7.61306	110.94775	7	Car and motorbike	Vascho Audio	Jl. Sugihan - Karanganyar
+-7.61346	110.91624	34	Mosque	Masjid Al-Amin Suruh Kayuapak	di No.dekat
+-7.61360	110.92226	6	Sport	Garasi Pancing	Jl. Jendral Basuki Rahmat
+-7.61362	110.94804	6	Government office	Dishub Kab Karanganyar	Karanganyar
+-7.61364	110.93190	6	Sport	GOR Badminton Manunggal	Tegalsari Manggis Lalung Kec. Karanganyar
+-7.61385	110.92154	62	Car and motorbike	Bengkel Cb Tatak	Jl. Keleng - Karanganyar
+-7.61394	110.92281	47	Other places	Pusat Ban Surakarta	Karanganyar
+-7.61406	110.92336	39	Car and motorbike	FOCUS kaca film KARANGANYAR	9WPF+FRR, Manggis, Lalung, Kec. Karanganyar, Kabupaten Karan
+-7.61408	110.92345	42	Shop	Tobbaa Apparel	RT.1/RW.10
+-7.61417	110.93777	41	Other places	Waduk Lalung	Karanganyar
+-7.61419	110.90720	44	Shop	Lilik-endah	pandak rt01 rw02
+-7.61423	110.90451	63	Car and motorbike	Clarissa Motor	Sukoharjo
+-7.61423	110.97196	5	Restaurant	Soto Lamongan Podo Moro Tolok Tegal Gede	Jalan Karanganyar-Matesih, TOLOK, Kabupaten Karanganyar
+-7.61431	110.92125	36	Restaurant	Tahu Dua Putri	Sukoharjo
+-7.61441	110.90393	9	Pharmacy	Apotek Dunia Sehat	Jl. Lalung-Bekonang
+-7.61460	110.90202	11	Restaurant	Bakso si unyil	Jl, lalung-bekonang, ngawen
+-7.61462	110.90093	60	Beauty and barber	Delana Salon	Kuntungan rt1 No.3
+-7.61467	110.90143	53	Travel	Toko Wisata	Jalan Mojolaban 7
+-7.61468	110.90141	38	Other places	Toko Percetakan	Ngawen Kragilan Mojolaban
+-7.61468	110.90141	45	Other places	Toko Reklame Cab. Solo	Jalan Mojolaban 7
+-7.61472	110.96399	49	Other places	Perumahan Sari Arum Cempaka Kebaya	Perumahan sari arum 04/08, blok B.26
+-7.61497	110.92276	59	Travel	Garasi TGS Trans	Sukoharjo
+-7.61498	110.97150	4	Mosque	Masjid Thoriqul Karim	Jl. Karanganyar - Matesih
+-7.61500	110.94759	2	Hospital	UGD Griya Husada Lalung	Ngaliyan RT 05 RW 01 Lalung Karanganyar
+-7.61534	110.92551	6	School	SD Negeri Kayuapak 01	Kayuapak, RT. 3 RW. 3, Polokarto
+-7.61536	110.92926	26	Restaurant	Pasar Kayuapak	kp. Kayuapak
+-7.61556	110.95500	8	Restaurant	Warung Soto Bu Sis	Jl. Lkr. Sel. Karanganyar
+-7.61557	110.96929	66	Other places	Piscok Klangenan	Tolok, RT.02/RW.10
+-7.61563	110.93158	22	Government office	Kantor Kelurahan Lalung	Lalung, Karanganyar
+-7.61566	110.92323	50	Other places	Gedung Serbaguna Balai Rakyat	Sukoharjo
+-7.61567	110.93062	14	Restaurant	Sate Kambing Dan Kuda Bu Endang	Jalan Lalung Bekonang
+-7.61567	110.97943	31	Beauty and barber	Atika salon	Jl. Alternatif Matesih
+-7.61572	110.92335	53	Other places	Balai Desa Kayuapak	Kayuapak, Polokarto
+-7.61580	110.96719	48	Other places	Sma Kanisius Bharata Karanganyar	JL. KAPTEN MULYADI KARANGANYAR
+-7.61604	110.94730	15	Travel	Garasi Bus Ailean Transport	Jl. Sugihan - Karanganyar No.17
+-7.61650	110.97956	49	Car and motorbike	695 Workshop	Jalan Ngrawoh-Matesih
+-7.61653	110.94884	39	Other places	Gapuro Etan Waduk Lalung	Perum Lalung Permai 2/17
+-7.61677	110.96196	7	School	TK Pertiwi	Jalan Mojo, RT.03/RW.02
+-7.61726	110.96794	14	Hotel	Grand Bintang Tawangmangu	Jalan Raya Lawu
+-7.61736	110.90145	30	Other places	G_family Steel	kersan rt.03/01, jatisobo, polokarto, Sukoharjo
+-7.61766	110.92592	50	Other places	Jembatan Pelangi Menjing	menjing, kelurahan, RT.03/RW.05
+-7.61824	110.94714	38	Car and motorbike	Songglong Motor	Jl. Karanganyar-Jatiyoso
+-7.61828	110.97065	39	Car and motorbike	Javera Auto Car Wash	Kerten, jantiharjo, Kec. Karanganyar, Kabupaten Karanganyar
+-7.61830	110.94041	11	School	SDN Genengsari 01	Klegungan, Genengsari, Polokarto
+-7.61834	110.93049	37	Other places	SD Negeri 02 Karanganyar	Jalan Abdul Rahman Saleh Tegalmulyo, Kelurahan Karanganyar
+-7.61839	110.94694	73	Other places	sedot wc kembar	perum lalung
+-7.61888	110.94244	43	Other places	Klegungan,Genengsari Polokarto	Sukoharjo
+-7.61889	110.92556	48	Other places	Tatok Key P2 Musik	Unnamed Road
+-7.61890	110.97083	36	Shop	Tanaman Hias Karanganyar	Karanganyar
+-7.61892	110.91358	39	Other places	Kali Poncol	Sukoharjo
+-7.61899	110.97268	30	Shop	Johnsoft Edutech	Jl. Perjanjian Giyanti
+-7.61934	110.98746	8	Minimarket	Stockist Nasa Karanganyar	supan, RT.03/RW.16
+-7.61973	110.99720	9	Restaurant	Mie Ayam Nongo 22	Jl. Alternatif Matesih
+-7.62031	110.90851	38	Other places	Pesantren Taruna Ummah	Gandon, Jatisobo, Polokarto, Sukoharjo, Jawa Tengah, Indones
+-7.62042	110.92491	28	School	SD Negeri Kayuapak 02	Karanganyar
+-7.62044	110.90462	11	Hotel	Jatisobo	Sukoharjo
+-7.62060	110.97482	53	Other places	lapangan jantiharjo	Karanganyar
+-7.62062	110.97723	37	Other places	Zona Printing DTF Karanganyar	Banyak RT 3/rw 1 jantiharjo
+-7.62072	110.92474	72	Other places	Amanah life cor Solo	Menjing RT 01 RW05 kayuapak, Polokarto sukoharjo
+-7.62079	110.94431	8	Restaurant	Bibit Lele Center	Trani, RT.3/RW.2
+-7.62103	110.90519	57	Other places	Balai Desa Jatisobo	Sukoharjo
+-7.62122	110.94323	17	Mosque	Masjid Al Hidayah	Sukoharjo
+-7.62151	110.94431	47	Car and motorbike	Bengkel Spesialis Ford Solo Raya	Sukoharjo
+-7.62166	110.94424	71	Other places	Pijat Refleksi Pak Anto Trani	Trani, RT.004/RW.002
+-7.62249	110.95031	58	Other places	Dadi lancar	Jl. Depok Sari
+-7.62262	110.91636	35	Cafe	Caffedangan Menco	Sukoharjo
+-7.62266	110.94719	24	Mosque	Masjid Darussalam	Sukoharjo
+-7.62269	110.95228	14	Restaurant	Muantep's Kremes	muantep's kremes
+-7.62326	110.99300	56	Other places	Dukuh rejo	Karanganyar
+-7.62401	110.90462	47	Other places	Listing Properti	jatisobo Polokarto Sukoharjo
+-7.62422	110.99760	7	School	SMP Negeri 2 Matesih	Jalan Amd 1
+-7.62446	110.94852	37	Other places	Kali Bayas	Karanganyar
+-7.62447	110.99976	34	Mosque	Masjid Al Hadi	Prayan, Kerjo, Hutan Karet
+-7.62470	110.99022	29	Car and motorbike	Tunggul Motor	Jalan Karanganyar - Matesih Tunggul
+-7.62486	110.94800	39	Other places	Ngelosari, Sambirejo, Jumantono, Karanganyar	Ngelosari Rt 01-04 Rw 01, Sambirejo, Jumantono, Karanganyar
+-7.62519	110.97121	27	Sport	Lapangan Utama Kelurahan Bolong	Bolong Kulon
+-7.62552	110.98841	62	Car and motorbike	NWNC Garage	Tunggul Kalang 1/5, Jantiharjo, Karanganyar
+-7.62553	110.98825	71	Other places	Tri Sukasno	Tunggul Kalang.RT.02/05
+-7.62599	110.90581	64	Other places	Qanita property	Gagan rt02/rw07
+-7.62602	110.98993	29	Other places	Ponpes Nur Mustofa Jetis	Jetis, Gantiwarno, Matesih, Karanganyar
+-7.62687	110.94771	14	Shop	Rukun Mulya Feed	Jl. Jumantono Karanganyar Km 2 ,Sukosari, Jumantono, Karanga
+-7.62689	110.90865	45	Other places	Kali Junlang	Sukoharjo
+-7.62773	110.98022	32	Other places	SMA Negeri 2 Karanganyar	Jalan Ronggowarsito Bejen Karanganyar Bejen Kec. Karanganyar
+-7.62780	110.90407	10	School	Institut Sawah Jengglong Hudi	jalan sendang jengglong, jatisobo, polokarto, sukoharjo
+-7.62811	110.93475	19	School	SDN Genengsari 03	Krandon RT 01/04, Genengsari
+-7.62847	110.97945	41	Other places	Jumog Waterfall	Ngargoyoso
+-7.62852	110.98885	23	Mosque	Masjid Chodijah	Karanganyar
+-7.62866	110.94758	64	Other places	Barokah Multimedia	Karanganyar
+-7.62879	110.99555	10	Shop	D&G Aksesoris	Unnamed Road No.57781
+-7.62895	110.94536	46	Other places	Prima Parquet Indonesia, PT	Ds sawur, polokarton sukoharjo, solo, jawa tengah
+-7.62939	110.99066	36	Restaurant	Src Tisha	Karanganyar
+-7.63025	110.94556	13	Restaurant	Pt.ppi Sawur	Ds sawur, polokarton sukoharjo, solo, jawa tengah
+-7.63059	110.99249	28	Shop	Optik Ngadiluwi	Jl. Karanganyar - Matesih km 6, Punukan Kidul, Ngadiluwih
+-7.63133	110.93904	24	Hotel	Genengsari	Polokarto
+-7.63138	110.99293	34	School	LKSA KH Ahmad Dahlan	Karanganyar
+-7.63198	110.94817	31	Shop	Persemaian Permanen BPDAS Solo	Karanganyar
+-7.63199	110.99295	2	Restaurant	Mini Market Roghib Putra	Jalan Matesih Punukan Kidul, RT.02/RW.16
+-7.63216	110.95900	40	Other places	Kali Kodok	Karanganyar
+-7.63220	110.99317	39	Bank	Bank BRI Ngadiluwih	Punukan kidul 02/16 Ngadiluwih
+-7.63263	110.99545	19	School	MIM Mergomulyo	RT.02/RW.02
+-7.63264	110.98346	22	Mosque	Masjid Jami' Pingit Bolong	masjid jami' pingit
+-7.63275	110.99563	37	Other places	Pae Kota Laundry	Jl. Karanganyar - Matesih No.KM 7
+-7.63287	110.91084	5	Hotel	Alaska Baru	Jalan Polokarto-Mojolaban Margosari Polokarto Kecamatan Polo
+-7.63299	110.99887	18	Shop	Sidoharjo,ngadiluwih	sidoharjo,ngandiluwih,matesih,karanganyar
+-7.63300	110.99815	8	Cafe	Nesia Bee Caffee	Jl. Karanganyar - Matesih
+-7.63306	110.90475	55	Other places	Kantor Koperasi	Sukoharjo
+-7.63312	110.99832	8	Minimarket	Bintang Laut 2 Cell	Jalan Karanganyar Matesih Sidodadi Kutukan Ngadiluwih
+-7.63333	110.99963	11	Shop	eMJee Cell	Jalan Karanganyar Matesih Km 7 Sidodadi Ngadiluwih Matesih
+-7.63337	110.95048	28	Government office	Perumahan Griya Sari Permai	Karanganyar
+-7.63354	110.90504	71	Other places	Toko Hijab Grosir Zain Collection	Sukoharjo
+-7.63403	110.99860	33	Shop	Kios Pakan Ternak Dav-Put	Jl. Jumantono
+-7.63472	110.91186	18	Shop	Betta Solo - Suplayer Bibit Ikan Solo Raya	Jalan Grogol Sukoharjo 3
+-7.63472	110.91186	24	Health	Rumah Spa Abimana	Jalan Polokarto 2
+-7.63472	110.91186	29	School	lazisdarulhijroh	Jalan Jati Sari 2
+-7.63472	110.91186	30	Shop	Saudagar Interior Gallery	polokarto
+-7.63472	110.91186	34	Other places	Toko Pertanian MuliaTani	Tengklik, godog, polokarto, sukoharjo
+-7.63472	110.91186	5	School	shirathunnajah	Miri RT 03 RW 02, Bulu, Polokarto
+-7.63472	110.91186	5	Shop	Toko Mebel Sido Dadi	Pranan, Polokarto, Sukoharjo Regency, Central Java, Indonesi
+-7.63472	110.91186	54	Other places	Klinik Jog Sukoharjo	Jaban,kemasan,polokarto,sukoharjo
+-7.63473	110.91186	51	Car and motorbike	Sunnyco Specialis Kaki" Mobil Dan Powerstering	Suruh rt 3/1 kayuapak polokarto
+-7.63495	110.95298	2	Mosque	Masjid Al Jawiriyah	Sukosari Karanganyar Jawa Tengah Indonesia
+-7.63509	110.91209	29	Park	Alaskaret Polokarto	Dua Polokarto
+-7.63537	110.91391	35	Park	Rubber Forrest	Jalan Raya Solo Karanganyar
+-7.63651	110.94494	5	Restaurant	Tunggal Roso Restaurant and Fishing Pond	Jl. Raya Jumapolo-Karanganyar
+-7.63663	110.99845	52	Other places	Mandiri Interior	Karanganyar
+-7.63778	110.90222	39	Other places	Kali Grenjeng	Sukoharjo
+-7.63779	110.96037	17	Shop	De Geofrey Store	Perumahan Langkung Asri 2 Blok B 20 Ngaglik RT. 02 RW. 17
+-7.63779	110.96037	32	Other places	Lalung Regency	Sambirejo, Jumantono
+-7.63810	110.92333	65	Other places	Shuliz Murai Bird Farm (SMBF)	Denokan Rt.03/Rw.10, Des
+-7.63820	110.92711	39	Other places	Pt Arah Environmental Indonesia	Polokarto, Sukoharjo
+-7.63821	110.90698	6	Restaurant	Al HIKMAH PUSAT MADU	Geneng, Rt 1/7
+-7.63829	110.98788	25	Mosque	Desa Daren Kulon	Karanganyar
+-7.63871	110.91951	28	Shop	Toko Akur2	Jl. Polokarto-Mojolaban
+-7.63874	110.95795	69	Other places	Monumen Tanah Kritis	Soko Sukosari Jumantono
+-7.63930	110.92135	21	Restaurant	Warunk Mbahprawiro	jl.h.muslich (skh-kra) utara smp n 1 polokarto (samping abu
+-7.63930	110.92135	23	Sport	Suruhan Ranjing River Tubing	Jalan Desa Kemasan 2
+-7.63930	110.92135	34	Other places	Sewa Bus Solo New Barokah Trans	Unnamed Road,Satu,Ngombakan,Kec.Polokarto
+-7.63932	110.92128	52	Other places	Mie Ayam Kenangan	Sukoharjo
+-7.63932	110.92128	53	Mosque	Masjid Ash Shiddiq Bakalan Polokarto	Sukoharjo
+-7.63949	110.91962	54	Other places	Pemancingan Alaska	Gang 3
+-7.63952	110.92014	39	Shop	HH Clean	Sukoharjo
+-7.64057	110.96317	1	Restaurant	Griya Dahar Ayam KPK	Jl. Raya Jumantono
+-7.64108	110.96306	11	Restaurant	Ayam Gisan	Ayam Gisan
+-7.64254	110.92479	26	Other places	MI Muhammadiyah Jatisobo	Jatisobo Polokarto Sukoharjo
+-7.64422	110.94675	41	Other places	Dolphin Waterpark	Karanganyar
+-7.64520	110.91671	34	Restaurant	Rumah Tanggung Jawab	sukoharjo
+-7.64534	110.99634	14	Shop	SAEPUTRI SESERAHAN	NGAGLIK RT 01 RW 17 BLORONG JUMANTONO KARANGANYAR JAWA TENGA
+-7.64550	110.95065	26	Restaurant	Toko Pertanian Elan Farmhouse	Bakdalem, RT.01/RW.03
+-7.64555	110.90134	29	School	Pondok Pesantren Darul Hijroh Polokarto	Sukoharjo
+-7.64730	110.99868	4	Shop	De Geofrey Store	Perumahan Langkung Asri 2 Blok B 20 Ngaglik RT. 02 RW. 17
+-7.64750	110.94217	32	Church	GBI Baitania Polokarto	RT.1/RW.13
+-7.64806	110.93610	37	Other places	Kali Ngasinan (vattendrag i Indonesien, Jawa Tengah, lat -7,65, long 1	
+-7.64866	110.90816	6	Restaurant	Alaskabaru	Alaska Baru\nJl. Polokarto-Mojolaban, Dua, Polokarto, Kec. P
+-7.64886	110.97836	39	Other places	wijaya Production	sanggringan 2/2 ngunut jumantono
+-7.64930	110.94585	21	Car and motorbike	Berlian Ban & Vulkanisir	Wonosari No.13, RT.02
+-7.64985	110.98548	21	Clinic	Azzahra Bunda Care (Pijat bayi karanganyar, Tindik, Gundul bayi, Terap	Sugat, RT.004/RW.002
+-7.65017	110.99675	61	Other places	Petak	RT.1/RW.2
+-7.65034	110.97289	9	Market	Kebun Buah Joglo Jumantono	
+-7.65051	110.94608	51	Other places	Smp Negeri 02 Jumantono	Tugu
+-7.65200	110.98871	34	Restaurant	Geprek Bang Jago	Jl. Raya Jumantono
+-7.65247	110.95345	15	Park	Dolpin Tugu	Karanganyar
+-7.65316	110.99921	35	Other places	Smkn Jumantono	JURUG
+-7.65334	110.99130	37	Shop	Mopo Infected	Dk.ngadirejo Kel.ngunut Kec.jumantono
+-7.65437	110.99410	35	Other places	RRB Jumantono	Karanganyar
+-7.65448	110.99333	24	Bank	Bank BRI UNIT Jumantono	Dk
+-7.65448	110.99361	47	Other places	Polsek Jumantono	Karanganyar
+-7.65456	110.99433	45	Other places	Koramil 13 Jumantono	Jl. Raya Jumapolo
+-7.65459	110.99507	17	Shop	De Geofrey Store	Perumahan Langkung Asri 2 Blok B 20 Ngaglik RT. 02 RW. 17
+-7.65466	110.99526	3	Government office	Kantor Kecamatan Jumantono	Jl. Kakum No. 19, Genengan, Jumantono
+-7.65483	110.99494	4	Restaurant	Pasar Kakum	8f8d8cd207a6b03
+-7.65504	110.98833	46	Shop	Nabila putri	Karanganyar
+-7.65514	110.98830	25	Sport	Lapangan Desa Ngunut	Karanganyar
+-7.65527	110.99660	3	Shop	Bintang Asesoris	Jalan Jumapolo Jumantono Kakum
+-7.65552	110.99755	30	Beauty and barber	Silver Barbershop	Jl. Jumantono - Genengan
+-7.65598	110.99455	8	Restaurant	Warung Kare Mb. Narti	Jl. Raya Jumapolo
+-7.65671	110.90186	40	Restaurant	Mie Tek Tek Mbak Dewik	Sukoharjo
+-7.65672	110.99991	15	Travel	Derek Towing Karanganyar	Kakum Rt 1 Rw 11
+-7.65697	110.99507	30	Other places	Puskesmas Jumantono	Jalan Raya
+-7.65722	110.97833	37	Other places	Kali Podang (vattendrag i Indonesien, Jawa Tengah, lat -7,66, long 110	
+-7.65816	110.96729	23	Sport	Lapangan Dukuh Ngasinan	Karanganyar
+-7.66047	110.97541	72	Other places	Vandem sf	Gg. Jahe
+-7.66110	110.93999	6	Mosque	Masjid Barokah Ngrobyong	Sukoharjo
+-7.66124	110.94814	48	Other places	PT. Sannaga Manggala Utama	Jl. Raya Jumapolo-Karanganyar No.RT02, RW.05
+-7.66134	110.94023	8	School	MI Muhammadiyah Ngrobyong	Ngrobyong RT.02/07
+-7.66135	110.91552	40	Other places	Bendung Dari	Unnamed Road
+-7.66194	110.91038	28	Restaurant	Omah Ndeso Maniz Legit	Tepisari rt02/01 tepisari Polokarto
+-7.66194	110.91038	48	Travel	Ronce Stable&Farm	Tepisari, Polokarto, Sukoharjo
+-7.66195	110.92638	37	Other places	Kali Pleret (vattendrag i Indonesien, Jawa Tengah)	Sukoharjo
+-7.66361	110.98583	40	Other places	Kali Kenteng (vattendrag i Indonesien, Jawa Tengah, lat -7,66, long 11	Karanganyar
+-7.66445	110.98965	45	Other places	Kali Gangsen	Karanganyar
+-7.66780	110.94775	14	Mosque	Masjid Khoirul Huda	Jatisari, Sedayu, Kecamatan Jumantono
+-7.66797	110.94225	39	Car and motorbike	Tridea Service Motor	kepuh rt2 rw1 bulu
+-7.66800	110.93279	27	Shop	Omah Batik Solo	Ngentak, RT.01/RW.03
+-7.66800	110.94382	8	School	SD Negeri Bulu 01, Kec. Polokarto	Kepuh Bulu Polokarto
+-7.66839	110.95147	31	Shop	Plomponk bibit buah	RT.001/RW.006
+-7.66851	110.98527	19	Restaurant	Kebun Durian	Tebuireng-Jumantono-Karanganyar-Jawa Tengah
+-7.66851	110.98527	42	Other places	Estika salon	ngadirejo, ngunut jumantono
+-7.66851	110.98527	73	Other places	Kartawijaya	new
+-7.66909	110.94271	7	Restaurant	warung bakso pak kolak	kepuh, RT.002/RW.001
+-7.66915	110.93919	31	Sport	Lapangan desa bulu	Sukoharjo
+-7.66918	110.94552	29	Restaurant	Bakso Pak Koko	Sukoharjo
+-7.66918	110.94651	2	School	SD Negeri Bulu 01, Kec. Polokarto	Kepuh Bulu Polokarto
+-7.67055	110.94978	57	Other places	MTS Negeri Jumantono	Jl Sedayu Jumantono Kabupaten Karanganyar Jawa Tengah KP
+-7.67153	110.91577	39	Sport	Ronce Stable	Jl. Tentara Pelajar
+-7.67174	110.94941	46	Beauty and barber	Bintang barbershop	Jatisari.sedayu.jumantono
+-7.67278	110.93583	41	Other places	Kali Klewer	
+-7.67557	110.96677	3	Hospital	Klinik Sugeh Waras	Gajah, RT.02/RW.03
+-7.67583	110.95082	41	Other places	Kali Gemblak	Karanganyar
+-7.68074	110.91904	20	Restaurant	Waroeng Steak&Juice Sijack	Sukoharjo Regency
+-7.68122	110.98968	61	Other places	Mahkota Gordyn dan Blinds	Duyung, RT.01 rw03
+-7.68380	110.94106	36	Other places	Kali Losari	Paluhombo
+-7.68417	110.99221	43	Other places	Kali Guduk	
+-7.68569	110.96381	42	Other places	Kali Separi	Karanganyar
+-7.68706	110.92066	26	School	SD Bendosari 02	Sukoharjo
+-7.68865	110.94209	22	Government office	Kantor Kepala Desa Paluhombo	Tegal rejo
+-7.68957	110.93259	8	Cafe	Cafe Om Bendot	Tugurejo, RT.05/RW.04
+-7.68959	110.94197	10	Restaurant	Pondok Pesantren Iman Roji	Jalan Baki Sukoharjo 2
+-7.68959	110.94197	14	Restaurant	Rak Minimarket	Sukoharjo
+-7.68999	110.99586	39	Other places	Omah Jampi	Pijenan bakalan jumapolo karanganyar
+-7.69017	110.99805	33	Other places	Jagad Printing & Fotocopy	Jl. Jumapolo-Jumantono
+-7.69036	110.99345	39	Government office	Sekretariat Desa Bakalan	Karanganyar
+-7.69041	110.99202	40	Clinic	Cendana Baby Spa	Karanganyar
+-7.69053	110.90044	11	Mosque	Masjid Fastabiqul Khoirot	TANGKLUK RT 002 RW 006 DESA MERTAN KECAMATAN BENDOSARI KABUP
+-7.69061	110.90036	1	Minimarket	Warung Mbah Modin Tangkluk	Tangkluk, RT.02/RW.06 Tangkluk
+-7.69207	110.98638	34	Restaurant	Banjarsari bakalan Jumapolo Karanganyar	Karanganyar
+-7.69326	110.99577	30	Other places	Oemah Jampi	Dusun pijenan rt 01, RW.06
+-7.69763	110.96350	7	Restaurant	Soto Kwali Balungan Mas Tamboer	Jalan Raya Jumapolo-Karanganyar
+-7.69774	110.96394	32	Restaurant	Kedai Esman	Pencil, Seplang, Jatirejo, Jumapolo
+-7.69781	110.96398	32	Shop	Samudera Cell	Jalan Raya
+-7.69821	110.96436	40	Shop	ApotekSEPLANG	Jumapolo-Karanganyar, km 04 jatierjo barat pasar seplang, Jl
+-7.69861	110.97166	40	Other places	Kali Cebong (vattendrag i Indonesien, lat -7,70, long 110,97)	Karanganyar
+-7.69913	110.91183	31	School	SMP Plus Bustanul Ulum	JL. KH. Abdullah Yaqin No.01 - 05

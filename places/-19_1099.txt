@@ -1,0 +1,952 @@
+-1.80019	109.95757	41	Shop	Kiospon Suka Bangun	Jl. Gajah Mada
+-1.80054	109.97952	29	Restaurant	Tambak Udang	Jl. Brigjend. Katamso
+-1.80120	109.95789	-20	Gas station	SPBU Sukabangun	Jl. Gajah Mada
+-1.80190	109.95818	38	Other places	Puskesmas Suka Bangun	Jl. Gajah Mada
+-1.80223	109.95571	7	Mosque	Masjid Baiturrahim	Jl. Gajah Mada
+-1.80226	109.97699	17	Park	Pltd Sukaharja Ketapang Kalimantn Barat	sukaharja
+-1.80256	109.95828	31	Other places	SMP Negeri 6 Ketapang	Jl. Gajah Mada
+-1.80346	109.95834	20	Shop	Pasar Ikan Sukabangun	Jl. Gajah Mada
+-1.80462	109.97755	12	Restaurant	Pasar Lalang	Jalan Brigjend Katamso
+-1.80468	109.95901	52	Beauty and barber	SALON Kecantikan Putri	Sp4 Mekar jaya, kec. Sungai Melayu rayak
+-1.80506	109.95743	18	Restaurant	Kedai Bakso Suci Tian	Jl. Mat Yasin Gg. Ar-Rahman 4 No.5
+-1.80506	109.95869	37	Shop	Lyto Ponsel	Jl. Gajah Mada
+-1.80535	109.97385	56	Other places	Losmen Bintang	Jl. Mayjend Sutoyo
+-1.80550	109.97712	13	Restaurant	pasar ikan	Jalan Brigjend Katamso
+-1.80551	109.96967	38	Mosque	Babussa'adah	Jl. Kawedar RT 017 Dusun Karya Jaya, Gg. Babussa'adah
+-1.80557	109.97379	15	Car and motorbike	Hino Ketapang	Jl. Mayjend Sutoyo
+-1.80597	109.97025	21	Cafe	Kopi R.Zamyn	Jl. Mayjend Sutoyo
+-1.80597	109.98467	6	Hotel	Perumahan Permata Agung	Jl. Lkr. Kota
+-1.80598	109.95863	33	Other places	Pondok Pesantren Hidayaturrahman	Jl. Gajah Mada
+-1.80601	109.96944	19	Restaurant	RM Wulandari	Jl. Mayjend Sutoyo
+-1.80605	109.97034	42	Other places	Terminal Induk Payak Kumang	Paya kumang
+-1.80611	109.97065	6	Shop	Toko Happy Baby	Jalan Gatot Subroto Sampit Delta Pawan
+-1.80616	109.96902	1	Minimarket	Women Mini Market	Jl. Mayjend Sutoyo
+-1.80667	109.97601	4	Shop	Kedai Tanjak Kreasi Ketapang	Jalan Brigjend. Katamso, Gg. Sawit II sebelah kiri No.3
+-1.80687	109.97089	27	Car and motorbike	Geza Mitsubishi Kalbar	jl. gatot subroto no. 188
+-1.80687	109.97119	0	Car and motorbike	PT Gemilang Berlian Indah	Jl. Gatot Subroto No.188
+-1.80694	109.97108	7	Car and motorbike	SRIKANDI Authorized Mitsubishi Dealer	Jl. Gatot Subroto No. 188
+-1.80716	109.96534	53	Other places	Zoomlion Ketapang	Jalan Gajahmada samping Indomaret BTN Palem Vista
+-1.80740	109.98104	32	Restaurant	Pempek Lemak Nian	BTN. Bumi Pawan Residence, Jl. Brigjend. Katamso No.mor 18 b
+-1.80777	109.97184	62	Other places	sorotan	jalan.gatot Subroto
+-1.80792	109.96213	36	Other places	Percetakan Delta Printas	Jl. Mayjend Sutoyo No.20 M, RT.Dari Simpang/RW.3
+-1.80828	109.96001	36	Travel	Kainaya Trans	Jl. Mayjend Sutoyo
+-1.80872	109.99152	71	Other places	Sido Mandiri. CV	JL. Ajun Inspektur Polisi Karel Satsuit Tubun Gg. Tomat I, N
+-1.80888	109.95940	7	Restaurant	Waroeng Makan Simpatig	Jl. Gajah Mada
+-1.80904	109.97128	70	Other places	PT First Resource Cabang Ketapang	Ketapang
+-1.80939	109.97758	16	Mosque	Masjid Sirajul Munir Ketapang	Ketapang
+-1.80939	109.97758	41	Other places	Plasa Telkom Ketapang Kalimantan Barat	Jl. Bridjen Katamso
+-1.80939	109.97758	9	Shop	Optik Djerman Kacamata	Optik Djerman Kacamata
+-1.80947	109.97173	25	Mosque	Masjid Miftahul Khoir	Ketapang
+-1.81047	109.97231	39	Other places	Yayasan Nurul Iman	Ketapang
+-1.81058	109.96989	41	Other places	Stadion Tentemak	Payah Kumang Delta Pawan
+-1.81064	109.96116	29	Other places	Studio Foto Kawan Kite	Jl. Gajah Mada Gg. Bersama No.10
+-1.81064	109.97164	35	Shop	Sarif Toyota Anzon	Jl R Suprapto
+-1.81064	109.99684	43	Other places	KGBI Pengharapan Ketapang	Jalan Imam Bonjol
+-1.81120	109.96598	43	Other places	Bpp Muara Pawan	Jl. Sungai Awan Kanan
+-1.81127	109.96917	1	Shop	Rumah Kreatif Rtiga	Jl. Payak Kumang
+-1.81139	109.96934	26	School	SD Negeri 20 Delta Pawan	Ketapang
+-1.81211	109.97881	22	Shop	Toko Serba Utama	Jalan Letjen S Parman 109
+-1.81243	109.97453	33	Other places	Multi Sport & Music Ketapang	Jalan Panjaitan 51
+-1.81312	109.96956	15	Cafe	Warkop Kanaya	Jalan Jend. Gatot Subroto Desa Paya Kumang
+-1.81315	109.97096	9	Cafe	Molimocafe	Jl. Gatot Subroto
+-1.81336	109.95428	29	Hotel	Btn Palm Vista D16	Jl. Palm Vista Residence
+-1.81351	109.95983	4	Mosque	Surau Hidayatul Sholikin	Jl. Gajah Mada
+-1.81370	109.98507	44	Other places	S 45 Laundry	Jl. Urip Sumoharjo
+-1.81373	109.97166	50	Other places	Karang Gigi Ketapang	Jl. Gatot Subroto Gg. Harmonis No.1 RT 007/002
+-1.81376	109.97623	27	Car and motorbike	Bengkel Man	Ketapang
+-1.81377	109.95438	5	Travel	Rental dan Travel Ketapang	Jalan gajah Mada Komplek palm vista blok E 90
+-1.81424	109.97879	26	School	MAN Ketapang	Jl. Brigjend. Katamso
+-1.81493	109.97904	31	Car and motorbike	Kembar Jaya Motor	Samping Villa Kayong, Jl. Brigjend. Katamso
+-1.81508	109.96004	42	Beauty and barber	Dhifa Barbershop	Jl. Gajah Mada
+-1.81515	109.97909	8	Government office	Perumahan Villa Kayong Indah	Jl. Brigjend. Katamso
+-1.81543	109.96137	38	Shop	Righthands Corp	Ketapang
+-1.81565	109.98260	19	Mosque	Masjid BAITUSSALAM	Gg. Wakaf
+-1.81570	109.91151	38	Other places	Sungai Pawan (vattendrag i Indonesien)	
+-1.81585	109.97690	27	Government office	BTN Graha Semarang	Jl. Brigjend. Katamso
+-1.81618	109.97131	37	Shop	Toko Mayda	Ketapang
+-1.81626	109.97134	4	Sport	Fitnes Vera	Jl. gatot subroto depan pasar sore
+-1.81640	109.98065	35	Cafe	KEDAI_MOMO	Jl. Rangga Sentap
+-1.81650	109.97121	6	Restaurant	RM Putra Putri Kembar	Jl. Gatot Subroto
+-1.81666	109.91666	43	Other places	Berambang	Delta Pawan
+-1.81680	109.96201	35	Cafe	Waroeng Kopi Bandara	Jalan Pattimura 4
+-1.81682	109.96185	27	Other places	Rahadi Oesman Airport	Jl. Gajah Mada
+-1.81692	109.96988	14	Government office	Kantor Desa Payak Kumang	Jalan Payak Kumang, RT.09/RW.02
+-1.81726	109.95612	32	Other places	Perumahan Sepahale Residence	Jl. Gajah Mada, Desa Kalinilam (Depan Bandara Rahadi usman K
+-1.81751	109.95975	2	Shop	Zia Computer	Jl. Gajah Mada
+-1.81771	109.96208	1	Government office	Stasiun Meteorologi Ketapang	Jl. Pattimura
+-1.81787	109.95926	64	Other places	Sunat Sultan Ketapang	Jalan Gajah Mada 6
+-1.81788	109.97765	38	Car and motorbike	Mustika Baru	Jalan Merdeka 313
+-1.81798	109.93930	32	Car and motorbike	Sumber Baru Motor	Jalan P Diponegoro 29,Tengah,Matan Hilir Utara
+-1.81811	109.95889	56	Other places	Pijat Saraf Pak Slamet Ketapang	Jalan. Gajah Mada, Kalinilam Delta Pawan
+-1.81823	109.97152	31	Car and motorbike	Gelora Kayong Motor	Jalan. Gatot Subroto, ( Depan Kompi Senapan - C ) Kel. Paya
+-1.81839	109.98639	39	Other places	D3 Agroindustri Politeknik Negeri Ketapang	Jalan Rangga Sentap, Dalong. Kel. Sukaharja-Kec. Delta Pawan
+-1.81844	109.97137	9	Shop	Goleng Distro	Jl. Gatot Subroto
+-1.81850	109.97960	2	Mosque	Masjid Agung Al-Ikhlas Ketapang	Jl. H. Agus Salim, Tegah, Delta Pawan
+-1.81850	109.97960	41	Other places	Aba Jimmy Rental Mobil Ketapang	Jl. Di Panjaitan, Komp Taman Sari C.2 Kelurahan Sampit Kecam
+-1.81850	109.97960	52	Car and motorbike	Rinjani Motor55	Bengkel : Limalima Jl.Rangga sentap / dalong Gg. Otomotif55
+-1.81857	109.97820	39	Other places	Komplek Rumdin BC Sukaharja	5XJH+H76, Sukaharja, Kec. Delta Pawan, Kabupaten Ketapang
+-1.81861	109.97829	18	Government office	Bidang Ekraf Disparbud Ketapang Kal-Bar	Ketapang
+-1.81896	109.97289	14	School	Lab. Pengawasan Mutu SMKN 2 Ketapang	Jalan Gatot Subroto
+-1.81908	109.97236	55	Other places	SMK Negeri 2 Ketapang	JL. Jenderal Gatot Subroto, Matan Hilir Utara
+-1.81923	109.95978	39	Other places	Lion Parcel - Kalinilam	Jl.Gajah Mada. RT/RW 004/008,Kec.Delta Pawan Kab
+-1.81935	109.97156	43	Shop	Mustika Gorden 4 Ketapang	jl gatot subroto
+-1.81972	109.96196	26	Other places	SMP Negeri 6 Ketapang	Jl. Gajah mada, Sukabangun
+-1.81979	109.95931	18	Mosque	Masjid Besar Babussalam Kali Nilam	Jl. Gajah Mada
+-1.82024	109.98036	9	Mosque	Masjid Jami Miftahul Ulum, Desa Asam Besar	Jl. Datuk Tagari, RW/001 RT. 003, Desa Asam Besar
+-1.82032	109.97955	21	Shop	SS MART Ketapang	Jl.Beigjen Katamso Depan Komplek Praja Nirmala Sukaharja Ket
+-1.82039	109.97953	61	Car and motorbike	Yogi Daihatsu Ketapang	Jl. Brigjend. Katamso, Sukaharja, Kec. Delta Pawan, Kabupate
+-1.82051	109.94913	42	Shop	Grosir Khas Sumatra	Tanjungpura Residence Blok T 22
+-1.82058	109.97942	19	Shop	Dunia Fashion	Gg. Dalong
+-1.82061	109.94906	8	Beach	Pantai SEI Kinjil	DESA KINJIL PESISIR KABUPATEN KETAPANG
+-1.82106	109.95949	9	Restaurant	pentol kuah wueenakkk	Jl. Gajah Mada
+-1.82108	109.96628	33	Car and motorbike	Bengkel G&G	Jl. Gatot Subroto Gg. H. Mansyur
+-1.82117	109.98747	50	Other places	Flamingo Technology	BTN Permata Dalong 1, Jl. Rangga Sentap Jl. Dalong No.8 Blok
+-1.82160	109.95918	6	Restaurant	Eat n' Grill	Jl. Gajah Mada
+-1.82170	109.97798	41	Other places	Kelurahan Sukaharja	Jl.Kapten Piere Tendean
+-1.82174	109.97017	33	Car and motorbike	Otomotif - TKRO SMKN2 Ketapang	Jl. Gatot Subroto
+-1.82208	109.96922	6	School	Politeknik Ketapang	Jl. Rangga Sentap - Dalong. Sukaharja
+-1.82225	109.97855	8	Government office	Rumah Dinas Wakil Bupati Ketapang	Jl. Brigjend. Katamso No.270
+-1.82238	109.97843	5	Restaurant	Korean Resto Ketapang	Jl. Brigjend. Katamso
+-1.82239	109.97841	7	Shop	Ghadiza Shop	Jl. Jend Katamso No.270
+-1.82294	109.97856	48	Car and motorbike	Sumatera Autosport Ketapang	jln. brigjend katamso
+-1.82314	109.97829	25	Shop	Dunia Fashion Kosmetik/Acc	Jln.Brigjend Katamso Sukaharja
+-1.82314	109.97829	71	Car and motorbike	Daihatsu Suryadi Kal-Bar	Jl. Brigjend katamso sukaharja
+-1.82343	109.95912	24	Restaurant	Bakso Kak Fat	Jalan Gajah Mada Kali Nilam Delta Pawan
+-1.82347	109.95716	38	Hotel	Nilam garden residence	JL. GAJAH MADA
+-1.82355	109.99583	35	Other places	STI Vihāra Dhamma Mangala	Jln. Lingkar Kota Rt.30/ Rw 10, Kel. Mulia Baru, Kec. Delta
+-1.82393	109.97845	18	Cafe	Warkop Babe	Jalan Brigjend. Katamso Sukaharja Delta Pawan
+-1.82409	109.97839	27	Car and motorbike	Sumber Jaya Motor	Jl. Brigjend. Katamso
+-1.82410	109.96008	45	Hotel	Pelita Losmen	Jalan Merdeka Utr Ketapang
+-1.82434	109.96006	14	Shop	Bintang Optik	Jalan Merdeka 124
+-1.82441	109.98302	37	Other places	Mulia Kalbar	jalan karya permata
+-1.82447	109.96043	36	Bank	Bank Danamon Indonesia PT Tbk	Jalan Merdeka Utara 181
+-1.82465	109.96004	36	Other places	Nurus Karya Bersama	Jalan Merdeka Utara 272
+-1.82476	109.96973	32	Beauty and barber	Oscar Barber Shop	Jl. Gatot Subroto
+-1.82499	109.95917	41	Car and motorbike	Anselmotorketapang	Jalan Merdeka 65
+-1.82501	109.95891	27	Shop	Second import / Bal karung	JALAN GAJAH MADA KALINILAM BTN GRAHA MUTIARA INDAH A40
+-1.82501	109.95891	32	Other places	Perumahan Sepahale Residence	Jl. Gajah Mada, Desa Kalinilam (Depan Bandara Rahadi usman K
+-1.82501	109.95891	52	Other places	Tanjungpura Residence	Jl. Gajah Mada
+-1.82506	109.99565	61	Other places	Poliplant Sejahtera PT	Jalan Karya Tani 41-43
+-1.82508	109.97864	56	Other places	Panti Sosial Werdha Mustika Dharma	Unnamed Road
+-1.82518	109.97019	0	Hotel	favehotel Ketapang	Jl. Gatot Subroto
+-1.82521	109.97079	36	Other places	Cinemaxx Citimall Ketapang	Borneo CitiMall Ketapang, Ground Floor, Jl. Gatot Subroto No
+-1.82522	109.97038	14	Restaurant	Citimall Ketapang	ketapang
+-1.82540	109.97015	28	Restaurant	Widjen	Jl. Gatot Subroto
+-1.82547	109.97017	23	Cafe	Coffee.Inc	City Mall Lt. Dasar Unit G0350 Jalan Gatot Subroto Payah Kum
+-1.82552	109.97036	3	Shop	Borneo City Mall	Jalan Gatot Subroto
+-1.82565	109.97854	1	Bank	Bank Kalbar	Jl. Brigjend. Katamso
+-1.82569	109.97906	62	Car and motorbike	Yogi Daihatsu Ketapang	Jl. Brigjend. Katamso, Sukaharja, Kec. Delta Pawan, Kabupate
+-1.82570	109.96928	4	Car and motorbike	cv.evo	Jalan Gatot Subroto 18
+-1.82609	109.98727	35	Cafe	Tabo Kopi	BTN Gerbang Permata, Jl. Karya Tani No.25 Blok P
+-1.82617	109.98962	12	Restaurant	Rujak Birela	Jln Gatot Soebroto
+-1.82624	109.96928	25	Shop	Happy Time City Mall	Bar. Sampit Delta Pawan
+-1.82660	109.97843	8	Restaurant	RM Kasih Alam Vegetarian	Sukaharja Delta Pawan
+-1.82667	109.95532	33	Hotel	BTN Ketapang Regency	Ketapang
+-1.82676	109.95563	28	Other places	Komplek Villa Ketapang Regency	Villa Ketapang Regency
+-1.82679	109.96788	27	Church	Pos pengamanan Gereja Santo Agustinus	gereja santo Agustinus, Jl. Gatot Subroto
+-1.82682	109.96080	63	Other places	Kalinilam	BTN Permata Nilam Jl. Gajah Mada Blok B 06
+-1.82684	109.96792	19	Church	St. Agustine Catholic Church	Jl. Gatot Subroto
+-1.82701	109.97825	5	Shop	Toko Buku Ketapang	Jalan Brigjend Katamso 6
+-1.82703	109.97858	43	Shop	Fn Studio	brigjen katamso,mulia kalbar D1
+-1.82706	109.96814	33	Cafe	Stay Coffe & Drinks	Jl. Gatot Subroto
+-1.82709	109.96818	59	Other places	Daihatsu Paya Kumang	Jl. Gatot Subroto
+-1.82719	109.96811	26	Cafe	Selvi Cafe	Jl. Gatot Subroto
+-1.82723	109.99341	47	Shop	Nv boutique	Perumahan Graha Permata Bunda, JI, Jl. Karya Tani Gg. Putra
+-1.82740	109.96684	35	Church	Pastoran CC	Ketapang
+-1.82742	109.97846	32	Restaurant	Es Salju Jakarta	Jalan Brigjend Katamso
+-1.82761	109.97871	8	Hospital	RSIA Permata Bunda	Jl. Brigjend. Katamso No.7
+-1.82768	109.95860	23	Mosque	Masjid Nurul Akbar	Jl. Gajah Mada
+-1.82768	109.98463	39	Other places	HDI Depo Ketapang	Jalan A. Yani 49
+-1.82768	109.98463	43	Other places	SMPN 5 Ketapang	Jalan Karya Tani 99
+-1.82771	109.98138	11	Church	Gereja GPIB Ketapang	Ketapang
+-1.82778	109.97864	29	Restaurant	Fresh Mart	Depan Polres
+-1.82780	109.98089	37	Other places	Komp Perumahan Gerbang Permata	Ketapang
+-1.82781	109.98237	42	Restaurant	Masakan jadi Kak Anna	Simpang 3 Pratama arah Gerbang Permata (Arah Masjid Muhajiri
+-1.82782	109.97971	23	Restaurant	Rumah Makan Tambak Udang	Jalan Brigjend Katamso
+-1.82785	109.96780	5	School	SMA Negeri 3 Ketapang	Jl. Gatot Subroto No.18
+-1.82790	109.97837	16	Restaurant	Swalayan Resto Ketapang	Jalan Brigjend. Katamso Sukaharja Delta Pawan
+-1.82792	109.97950	25	Hotel	Gerbang Permata	Ketapang
+-1.82798	109.95979	9	Sport	Sprint Futsal	Jl. Gajah Mada
+-1.82809	109.97829	8	Government office	Polres Ketapang	Jalan DI Panjaitan Sukaharja Delta Pawan
+-1.82810	109.96447	45	Shop	Emree store	Gg. Elang
+-1.82827	109.98073	72	Other places	Hanyouzal	Jalan Karya Tani 239
+-1.82828	109.97818	11	Church	Gereja GPIB Ketapang	Ketapang
+-1.82830	109.97995	30	Shop	OK Fashion Ketapang	Jl. Karya Tani No.4
+-1.82833	109.98100	65	Car and motorbike	DJM motoshop	Jl. Karya Tani No.38
+-1.82835	109.98038	33	Shop	JN Collection	Jl. Karya Tani No.18
+-1.82838	109.96705	67	Other places	UPT Labkesda Kabupaten Ketapang	Jalan Gatot Subroto 7
+-1.82839	109.98009	36	Cafe	Cafe Hulala	Ketapang
+-1.82845	109.97827	42	Other places	Pt. Pnm / Ulamm Ketapang	Jalan Mayjen D I Panjaitan
+-1.82847	109.96581	47	Travel	Ojek Mobil (Gocar Ketapang)	Jl.Gatot Subroto, BTN Sampit Permai Gg.Kakak Tua No.1 Blok G
+-1.82863	109.97950	65	Other places	Alenia Photography	Jl. Karya Tani No.13
+-1.82871	109.97687	42	Cafe	Wifi Kafe	Ketapang
+-1.82876	109.97752	43	Other places	Tower Telkom Ketapang	Ketapang
+-1.82884	109.97876	2	Government office	KPU Kabupaten Ketapang	Jl. Let. Jend Gg. Belimbing
+-1.82892	109.97599	31	Restaurant	Warung Bakso Pesona Rasa	Jl. DI Panjaitan
+-1.82903	109.97541	36	Other places	JNE Panjaitan Ketapang	Jalan D.I. Panjaitan No.77A, Sampit, Delta Pawan
+-1.82904	109.98231	65	Other places	Alexander Wilyo - AW	Gang Kelapa Gading
+-1.82907	109.97527	29	Cafe	Timoty Kopi	Jl. DI Panjaitan
+-1.82909	109.97523	30	Cafe	Glade Coffe	Jalan D.i Panjaitan
+-1.82911	109.97551	4	Cafe	Melodi Cafe	Jl. DI Panjaitan
+-1.82913	109.97514	44	Cafe	OK. Shabu-Shabu Cafe n Resto	Jalan DI Panjaitan
+-1.82913	109.97940	58	Other places	Irann Daihatsu Ketapang	Jalan B.Katamso
+-1.82918	109.97494	29	Other places	Niko Billiard	Jalan D.I. Panjaitan, Delta Pawan
+-1.82919	109.97881	0	Restaurant	JM Swalayan	Jl. Letjend S. Parman
+-1.82944	109.96684	34	Restaurant	Bakso Barokah	Jl. Gatot Subroto
+-1.82945	109.96684	1	Shop	Super Murah Borneo	Jl. Gatot Subroto
+-1.82946	109.97879	20	Restaurant	APS Ayam Penyet Sukses	Jl. Letjend S. Parman Depan Telkom
+-1.82950	109.97753	18	Bank	BRI Kantor Kas Polres	Jalan Brigjend Katamso
+-1.82951	109.98779	25	Church	GSKI Rehobot Ketapang	jalan Sungai Karya
+-1.82954	109.97475	43	Other places	Queen Karaoke Family	Jalan Let Jendral Jl. DI Panjaitan
+-1.82955	109.95853	43	Beauty and barber	Dhifa Barbershop	Jl. Gajah Mada Ds. Kalinilam (Deretan gerbang masuk bandara)
+-1.82964	109.97462	33	Cafe	Distrik 51	Jalan DI Panjaitan Sampit Delta Pawan
+-1.82968	109.97387	48	Cafe	Es Teler 58	Jl. DI Panjaitan
+-1.82982	109.97868	5	Bank	Bank Bni S Parman	Jl. M.T. Haryono
+-1.82985	109.97128	14	Park	Komplek Taman Sari Ketapang	Jalan DI.Panjaitan Ketapang
+-1.82986	109.97356	3	Restaurant	Lamongan Nyusoul	Jl. DI Panjaitan
+-1.82987	109.96461	50	Other places	Rent car mobil ARMEL	jl r soupropto gg ansar
+-1.82987	109.97377	21	Restaurant	Pizza Una	Jalan DI Panjaitan Sampit Delta Pawan
+-1.82993	109.97346	33	Beauty and barber	VZ Skin Care Ketapang	Jl. DI Panjaitan No.78851
+-1.82995	109.95882	37	Other places	kharisma gorden	jln Gajah Mada kalinilam ketapang kalimantan Barat
+-1.82995	109.97877	27	Restaurant	Ayam Goreng Perawan	Jalan S Parman,Depan Telkom
+-1.82996	109.97375	20	Restaurant	Bakso Bang Min	Jl.D.I Panjaitan ketapang(west borneo)
+-1.83000	109.97325	31	Restaurant	Ayam Geprek Asli Jogja	Jl. DI Panjaitan
+-1.83002	109.97322	28	Restaurant	Victoria Pujasera	Ketapang
+-1.83006	109.97328	39	Cafe	Victoria Cafe	Jl. DI Panjaitan
+-1.83017	109.97288	18	Government office	Dinas Kesehatan Kabupaten Ketapang	Jalan Mayjen D I Panjaitan 45
+-1.83020	109.97852	37	Restaurant	Ayam Perawan 1 (Satu)	Jl. M.T. Haryono
+-1.83025	109.97329	23	Cafe	Kedai Kopi SOYA	D.I Panjaitan
+-1.83041	109.97308	11	Hotel	Olive Hotel	Jl. DI Panjaitan No.68
+-1.83044	109.96644	9	School	Kursus Komputer VARYA	Jl. Gatot Subroto No.15bb
+-1.83046	109.97266	37	Cafe	Tempo Coffee Shop	Jalan DI Panjaitan Sampit Delta Pawan
+-1.83047	109.97845	21	Government office	Titik mata air sumur bor lapas kelas 2B ketapang	Gg. Karya Bersama
+-1.83048	109.95834	2	Park	Kantor Balai Taman Nasional Gunung Palung	Jl. Gajah Mada, Kalinilam
+-1.83048	109.97308	23	Hospital	RS. Fatima	Jalan Jenderal Sudirman
+-1.83049	109.96653	33	Travel	Cv. Wahyu Jaya Travel and Rental	Jl. Gatot Subroto
+-1.83052	109.97214	32	Restaurant	Bakso AREMA	Jalan DI Panjaitan
+-1.83058	109.97254	40	Beauty and barber	Salon LV Beauty Care	Jl. DI Panjaitan
+-1.83059	109.97050	32	Beauty and barber	Ingrained ink tattoo	komplek taman sari, Jl. DI Panjaitan No.09 blok A
+-1.83060	109.96281	56	Other places	Gallery Pengantin OcHa	Jl. Mulia Gg. H. Alwi No.02 no. 7
+-1.83060	109.97240	8	Restaurant	Angkringan KPK	Jalan D.I. Panjaitan
+-1.83060	109.97240	9	Shop	Aulia Vapor Shop	jln. gatot subroto (depan Citimall samping Gg. H. Murni)
+-1.83063	109.97234	31	Restaurant	My Chicken	Jalan Mayjen D I Panjaitan 41
+-1.83066	109.97247	36	Cafe	Es Teler Jakarta 2	Jl. DI Panjaitan
+-1.83069	109.97192	19	Sport	MANNA Club	Jalan DI Panjaitan Sampit Delta Pawan
+-1.83074	109.97152	0	Hotel	Grand Zuri Ketapang	Jl. DI Panjaitan No.88
+-1.83081	109.97195	39	Other places	Bank Btn Kcp Ketapang Cs_083187065050	☎️083187065050.Jalan DI Panjaitan No 41
+-1.83085	109.96649	27	Car and motorbike	Yamaha Multi Motor Ketapang	Ketapang
+-1.83089	109.97204	5	Cafe	Kedai Lalu Limpat	Jl. DI Panjaitan
+-1.83107	109.96915	35	Other places	Damkar Ketapang	Jalan Letjen S Parman 25
+-1.83107	109.97174	7	Restaurant	SEPINGGAN resto	Jl. DI Panjaitan No.27
+-1.83111	109.96968	33	Other places	Dapur Uni Rini	Jl. DI Panjaitan No.20
+-1.83114	109.97216	6	Hotel	Hotel Patra	Jalan H. Agus Salim Sampit Delta Pawan
+-1.83114	109.97228	25	Clinic	Praktek Drg. Evan Effendy	samping praktek dr. Rusdy Effendy, Jl. H. Agus Salim
+-1.83119	109.97221	8	Cafe	Warkop AR	Jl. H. Agus Salim No.51
+-1.83121	109.98341	40	Hotel	Perumahan Azira Lestari	Perumahan Azira Lestari, Gg. Jagung No.A8
+-1.83123	109.97134	38	Clinic	Praktek Dokter Gigi Romy Fernando	Jl. DI Panjaitan
+-1.83124	109.97111	35	Cafe	Five Times Cafe	Jl. DI Panjaitan
+-1.83125	109.97094	31	Restaurant	Empek Empek Palembang	Jl. DI Panjaitan No.137
+-1.83126	109.97129	25	Cafe	Oxxy cafe	Jl. DI Panjaitan
+-1.83131	109.96615	33	Restaurant	WM. Lamongan Elga	Ketapang
+-1.83137	109.97079	5	Car and motorbike	PT Borneo Auto Cemerlang	Jl. DI Panjaitan
+-1.83141	109.97068	6	Car and motorbike	Suzuki	Jl. D.I. Panjaitan
+-1.83144	109.97042	35	Other places	Praktek drg. Tri Yatmi Putri	Jalan DI. Panjaitan 7
+-1.83154	109.97878	28	Government office	Kantor Camat Delta Pawan	Jl. Letjend S. Parman No.78811
+-1.83157	109.97032	45	Other places	Praktek Dokter Gigi drg. Yulia Hartanti	PS DENTAL CLINIC, Jl. DI Panjaitan No.07
+-1.83157	109.97070	6	Cafe	Bapake Cyber 'n Cafe	Jalan DI Panjaitan
+-1.83158	109.97880	37	Restaurant	"Lamongan "Bolot Lele""	Jalan S Parman
+-1.83161	109.97067	41	Restaurant	Bakso Pak Kumis	Jl. DI Panjaitan No.27
+-1.83161	109.97832	41	Restaurant	parktuah	WK. Pendjare, jalan S. Parman
+-1.83164	109.97024	5	Park	Kantor Balai Taman Nasional Gunung Palung	Jl. Gajah Mada, Kalinilam
+-1.83167	109.97049	30	Cafe	Cafe Mart	Jalan.DI.Panjaitan
+-1.83171	109.97052	36	Cafe	Cafe De Nova	Jl. DI Panjaitan
+-1.83177	109.98527	55	Other places	Green Regency	Ketapang
+-1.83186	109.96962	17	Mosque	Masjid Imam Bonjol	Jl. DI Panjaitan
+-1.83186	109.97026	4	Shop	Borneo ponsel	Jl. DI Panjaitan
+-1.83191	109.97020	34	Shop	Zonath Parfum	Ketapang
+-1.83194	109.97004	30	Other places	BFI Finance Delta Pawan	Jl. DI Panjaitan No.37, RT.002/RW.007
+-1.83195	109.97012	27	Other places	Multi Sport & Music Ketapang	Jalan Panjaitan 51
+-1.83198	109.97025	12	Shop	TOKO SINAR	Jalan R Suprapto 9
+-1.83206	109.97248	31	Other places	Laboratorium Klinik Prima	Jl. H. Agus Salim
+-1.83206	109.97881	17	Government office	BPS Kabupaten Ketapang	Jalan Letjen S Parman 109
+-1.83208	109.97253	28	Sport	King Billiard	Ketapang
+-1.83210	109.97247	40	Other places	Kantor BPJS Kesehatan Kab. Ketapang	Jalan DI Panjaitan Sampit Delta Pawan
+-1.83210	109.97883	4	Cafe	Cafemart	Jl.S.Parman No.87 Depan Dinas Perumahan Rakyat Samping, Gg
+-1.83210	109.98508	41	Other places	Perum. Green Regency, Ketapang, Kalimantan Barat	Ketapang
+-1.83216	109.97869	20	Shop	Toko Serba Utama	Jalan Letjen S Parman 109
+-1.83220	109.97701	49	Other places	Kolam Renang Pawan Ria	jl k.s tubun
+-1.83224	109.97620	16	Government office	Kantor Dinas Tenaga Kerja dan Transmigrasi	Jalan Hos.Cokroaminoto
+-1.83226	109.97069	30	Shop	Shaquila Butik	Jl. H. Agus Salim Gg. Cucakrowo No.21
+-1.83229	109.96773	9	Hospital	Rumah Sakit Agus Jam	Jln. D.I PANJAITAN
+-1.83229	109.97747	18	Government office	Dinas Sosial, Pemberdayaan Perempuan, Perlindungan Anak dan Keluarga B	Jl. HOS Cokroaminoto No.1
+-1.83230	109.95564	54	Other places	Jl suprapto ketapang kalbar	Kalbar
+-1.83234	109.96925	43	Restaurant	Warung Makan Betty Arema	Jl. DI Panjaitan No.20
+-1.83234	109.96979	18	Hospital	RSUD Dr. Agoes Djam Ketapang	Jalan Panjaitan 51
+-1.83238	109.96921	39	Other places	Lion Parcel - Horison Ketapang	Jl. R Suprapto No 135A Rt. 12 Rw. 6,Kec. Delta Pawan
+-1.83242	109.96990	20	Restaurant	lamongan cak ali merak	Jl. Merak No.89
+-1.83242	109.97913	49	Other places	MABM Ketapang 2021	Jalan S Parman
+-1.83247	109.96863	-2	Gas station	Lamongan Cak Ali (depan SPBU)	Jl. DI Panjaitan
+-1.83247	109.97846	20	Government office	Kantor Dinas Pendidikan Kabupaten Ketapang	Sampit Delta Pawan
+-1.83252	109.96870	35	Beauty and barber	Sekarart Barbershop	sekarART Barbershop, Jl.Gatot Subroto
+-1.83252	109.96870	38	Other places	MT Ketapang	Jln MT Haryono Ketapang Kalimantan barat
+-1.83258	109.96883	24	Pharmacy	Apotek Kita	Jl. DI Panjaitan No.20
+-1.83262	109.96738	5	Hospital	Hospital Dr Agoesdjam Ketapang	Jl. DI Panjaitan No.51
+-1.83264	109.97872	7	Government office	Dinas Pendidikan	Jl. Letjend S. Parman No.55
+-1.83268	109.96049	33	Church	Gereja KS Payeti	Jalan Letjen R Soeprapto
+-1.83269	109.96885	5	Restaurant	Bubur Bayi Sehat Mom and Me	Jl. DI Panjaitan No.20
+-1.83272	109.96875	0	Shop	Neo Baby	Jl. DI Panjaitan
+-1.83275	109.97404	15	Park	Tropical Waterpark Ketapang	Jl.agus Salim Ketapang Kalimantan Barat
+-1.83277	109.96896	22	Gas station	Spbu	Jalan DI. Pandjaitan
+-1.83279	109.96829	32	Cafe	Latansa Cafe	Jalan Mayjen D I Panjaitan 53
+-1.83279	109.96925	32	Mosque	"" Masjid Al-Ikhlas ""	Jalan H.Agus Salim
+-1.83281	109.96831	0	Restaurant	KFC	Jl. DI Panjaitan
+-1.83281	109.97890	13	Government office	Dinas Pendapatan Daerah	Jl. M.T. Haryono
+-1.83288	109.96800	9	Government office	Dinas Kesehatan Kabupaten Ketapang	JL. Mayjend Jl. DI Panjaitan No.40
+-1.83291	109.96834	28	Restaurant	KFC Indonesia	Ketapang
+-1.83298	109.96836	33	Cafe	Cafe Delon	West Borneo
+-1.83299	109.97865	42	Other places	Pengadilan Agama Ketapang	Jl. Letjend S. Parman No.67
+-1.83307	109.96741	8	Shop	Aulia Vapor Shop	jln. gatot subroto (depan Citimall samping Gg. H. Murni)
+-1.83309	109.96521	66	Other places	Papa Coco Indonesia	Jl. Sisingamangaraja
+-1.83309	109.96558	27	Other places	Mitra Tani Ketapang	Jl. Sisingamangaraja No.6E
+-1.83311	109.96783	14	Cafe	Genios Café	centro
+-1.83317	109.96568	53	Other places	Rental Mobil Ketapang	depan mitra tani, Jl. Sisingamangaraja
+-1.83320	109.96622	39	Beauty and barber	VZ Ketapang	Jalan DI Panjaitan
+-1.83327	109.96775	64	Other places	Tempat Praktek Dr. Agustinus Sugiarto	Jl. Kol. Sugiono
+-1.83332	109.96525	48	Other places	PT Dharma Lautan Utama	Ketapang
+-1.83333	109.93332	37	Other places	Sungai Ketapang (vattendrag i Indonesien, lat -1,83, long 109,93)	
+-1.83333	109.96699	18	Shop	ASRI Store Ketapang Jl.H.Agus Salim 33	Jl.MT.Haryono Ketapang
+-1.83333	109.96699	27	Clinic	Klinik Gigi UMMI	BTN Gerbang Mutiara G.12 Kauman Kec. Benua Kayong Kab.Ketapa
+-1.83333	109.96699	29	Restaurant	Jual Amplang Khas Kalimantan	Jalan Dr Wahidin Sudirohusodo 46
+-1.83333	109.96699	3	School	SD Negeri 02 Simpang Dua Kab.Ketapang	Jl.Pattimura, Kec.Simpang Dua, Desa Semandang Kanan
+-1.83333	109.96699	30	Other places	TOKO Pertanian & Peternakan Mitra Abadi	jalan ahmad yani, kecamatan Nanga Tayap
+-1.83333	109.96699	31	Beauty and barber	Lelucky Barbershop	Jalan Pangeran Diponegoro depan Losmen Patra, Kecamatan Delt
+-1.83333	109.96699	35	Sport	Sky Cafe Billiards	Jl. D.I. Panjaitan No. 12
+-1.83333	109.96699	38	Other places	D3 Agroindustri Politeknik Negeri Ketapang	Jalan Rangga Sentap, Dalong. Kel. Sukaharja-Kec. Delta Pawan
+-1.83333	109.96699	38	Other places	RIAM DANAU,KETAPANG,Kalimantan BARAT	Riam Danau
+-1.83333	109.96699	42	Other places	Kecubung Ketapang, Kalimantan BARAT	Jalan Letjen S Parman 19
+-1.83333	109.96699	51	Other places	Yayasan Global Pelangi Indonesia	Balai berkuak, Desa Balai Pinang. Ketapang
+-1.83333	109.96699	52	Beauty and barber	SALON Kecantikan Putri	Sp4 Mekar jaya, kec. Sungai Melayu rayak
+-1.83333	109.97900	35	Sport	Indo Motor 2	Jalan S. Parman
+-1.83335	109.96497	30	Shop	TK My Hobby	jl.sisingamangaraja. samping satya kencana
+-1.83335	109.96715	14	Hotel	Deta Kost	Jln. DI Panjaitan, Gg. H. Ismail
+-1.83338	109.97868	45	Car and motorbike	Mulia Motor Sport	Jl. Letjend S. Parman No.61
+-1.83346	109.98228	52	Other places	Perum Pal II Asri	Ketapang
+-1.83348	109.97884	25	Cafe	Enjoy Coffee Shop	Jalan S. Parman
+-1.83349	109.97868	32	Cafe	Warkop Ocean	Jl. M.T. Haryono
+-1.83350	109.96353	14	Government office	Mal Pelayanan Publik (MPP) Kabupaten Ketapang	Jl. Sisingamangaraja
+-1.83350	109.96623	15	Shop	CK Bandana	Jalan R Suprapto 175
+-1.83351	109.98157	62	Other places	Rental mobil	Ketapang
+-1.83352	109.96783	20	Clinic	Klinik Dr. Darmadi M.Kes Sp.A	Jl. Kol. Sugiono Gg. Unggas No.6
+-1.83355	109.96218	2	Sport	Olympus Fitness Center	Sampit Delta Pawan
+-1.83358	109.97884	9	Minimarket	Hari Jaya Mini Market	Jalan S. Parman
+-1.83362	109.98054	52	Car and motorbike	Indomotor	Jalan Juang Bl J/8
+-1.83365	109.96286	25	Cafe	WK KTCI	Jl. Sisingamangaraja
+-1.83367	109.95943	14	Hotel	Hotel Beststone	Jl. Sisingamangaraja
+-1.83367	109.96191	43	Other places	Fan's Karaoke	Jalan Sisingamangaraja Sampit Delta Pawan
+-1.83367	109.96213	34	Car and motorbike	Analisa Motor	Jl. Sisingamangaraja
+-1.83369	109.96168	8	Park	Lapangan Sepakat	Jalan Sisingamangaraja
+-1.83369	109.96899	28	Sport	Bless gym centre	Jalan R. Suprapto
+-1.83369	109.97882	20	Car and motorbike	Toyota Auto2000 Ketapang	Jl. S. Parman (depan Kodim)
+-1.83369	109.97882	24	Car and motorbike	Mobil Toyota kalbar	Jl. letjend S Parman (depan kodim) mulia baru, kec.Delta paw
+-1.83369	109.97882	41	Restaurant	parktuah	WK. Pendjare, jalan S. Parman
+-1.83378	109.98136	38	Hotel	Taman Indah Mentari	Gg. Belimbing
+-1.83380	109.96172	8	Cafe	Konco	Jl. Sisingamangaraja
+-1.83381	109.96184	55	Other places	Telkomsel Authorized Partner Ketapang - CGC	Jalan Sisingamangaraja 21
+-1.83384	109.95926	7	Hotel	Besttone hotel	Jl. Sisingamangaraja No.56A
+-1.83385	109.96874	44	Travel	Rental Mobil Ketapang	Gang Kipli, Kelurahan
+-1.83390	109.96072	30	Shop	Erafone Sisingamangaraja Ketapang	Jl. Sisingamangaraja No.88
+-1.83394	109.96126	31	Beauty and barber	Lelucky Barbershop	Jalan Pangeran Diponegoro depan Losmen Patra, Kecamatan Delt
+-1.83394	109.97871	15	Church	YHS Church Sampit	Jalan Jenderal Sudirman KM 1.5
+-1.83399	109.96879	24	Car and motorbike	Yudi.ToyotaPontianak	JL S PARMAN (Persis Depan KODIM KETAPANG)
+-1.83399	109.96879	27	Hotel	Besstone Hotel	Ketapang
+-1.83399	109.96879	47	Other places	Warung Noval	Ketapang
+-1.83402	109.97862	23	Restaurant	RM. Segar Rasa	Gg. Belimbing
+-1.83405	109.96098	43	Other places	Oto Salon Ketapang	Jln. Sisingamangaraja
+-1.83409	109.96278	14	School	SMA NEGERI 3	Jl. Gatot Subroto
+-1.83415	109.96669	25	Shop	Indo optik ketapang	Jl. R. Suprapto
+-1.83419	109.96353	3	Shop	Pasar Malam Ketapang	jalan sisingamangaraja
+-1.83419	109.97987	43	Hotel	Paviliun Kost	Jl. Letjend S. Parman Gg. Melon No.1 A
+-1.83421	109.96680	27	Clinic	Klinik Pratama	Jl. R. Suprapto No.173
+-1.83425	109.96454	41	Mosque	Masjid Hidayatullah	Delta Pawan, Kelurahan Sampit
+-1.83425	109.97720	53	Other places	Batako Taruno Joyo	Gg. Tomat I
+-1.83430	109.96653	11	Restaurant	Pizza Hut Indonesia (Official)	Jl. R. Suprapto, Sampit, Kec. Delta Pawan, Kabupaten Ketapan
+-1.83430	109.96655	46	Other places	Gedung NU Ketapang	GEDUNG NU KETAPANG-JL. R. SUPRAPTO, KEL. SAMPIT, KEC. DELTA
+-1.83444	109.96471	7	Mosque	Masjid Miftahul Hijab	Jalan DI Panjaitan, Delta Pawan, Kelurahan Sampit, Sampit
+-1.83484	109.96804	13	Cafe	The Royale Club	Jalan R Suprapto 68A
+-1.83486	109.96847	10	Hotel	Hotel Adam House Ketapang	JL. Kolonel SUGIONO, Ketapang, Kalimantan Barat
+-1.83486	109.97372	27	Restaurant	Waroeng Cobek	Jl. H. Agus Salim
+-1.83494	109.96667	45	Car and motorbike	Toyota Anzon Ketapang	Jalan R. Suprapto Kel. Sampit Kec. Delta Pawan Kab. Ketapang
+-1.83498	109.96665	30	Other places	Yamaha ANEKA MOTOR	R.SUPRAPTO
+-1.83503	109.97374	30	Other places	Grafika Digital Printing	Jl. H. Agus Salim No.34
+-1.83511	109.96754	32	Mosque	"" Masjid Al-Ikhlas ""	Jalan H.Agus Salim
+-1.83513	109.96701	0	Hotel	Aston Ketapang City Hotel	Jl. R. Suprapto No.68A
+-1.83519	109.96718	34	Other places	Herbal Ketapang	Jl.R.Suprapto gg.camar samping Hotel Aston rumah pertame yg
+-1.83521	109.97379	41	Car and motorbike	Auto King Interior	Jalan Haji Agus Salim 30
+-1.83530	109.96549	16	Hotel	Silver Hotel	Jalan R. Suprapto Sampit Delta Pawan
+-1.83530	109.96892	47	Shop	Rayana Florist	Jl. Kol. Sugiono Gg. Unggas No.1
+-1.83531	109.97114	32	Mosque	"" Masjid Al-Ikhlas ""	Jalan H.Agus Salim
+-1.83540	109.96677	0	Hotel	Homy Inn and Cafe	Depan Aston, samping Yamaha, Jl. R. Suprapto
+-1.83547	109.96712	39	Other places	Nakamura Holistic Therapy Ketapang	Jl. R. Suprapto
+-1.83549	109.96884	63	Car and motorbike	Bajaj Sales Service	Jl. DI Panjaitan No.5
+-1.83558	109.96709	69	ATM	Bank BRI ATM - Unit BRI Pawan Ketapang	Jl. DI Panjaitan No.16
+-1.83560	109.96880	33	Cafe	Cafe Delon	West Borneo
+-1.83569	109.97387	14	Pharmacy	Apotek Kimia Farma	Jalan H. Agus Salim 34
+-1.83573	109.96716	27	Other places	SAMUDERA JAYA MOBIL KETAPANG	Jl Let jen R suprapto
+-1.83582	109.97176	39	Beauty and barber	Nani Salon	Jalan Merak
+-1.83583	109.97846	3	Car and motorbike	Promo Toyota Ketapang	Jl letjen S Parman Muliabaru\n
+-1.83584	109.97164	4	Shop	Rumah Tanjak Melayu Ketapang	Gg. Merak
+-1.83589	109.97626	20	Sport	Chrisma Futsal	Jl. Aip. Ks. Tubun
+-1.83596	109.95712	45	Car and motorbike	lumena sales counter honda	Jalan H M Arsyad 160
+-1.83596	109.97833	44	Other places	Dealer Toyota Auto2000 Ketapang	Ketapang
+-1.83603	109.97869	33	Government office	Kodim 1203 Ketapang	Gg. Belimbing
+-1.83604	109.96482	5	Hotel	Hotel Syariah Narita Ketapang	Jl. Sepakat No.72
+-1.83605	109.96828	4	Cafe	Lokanoa	Jl. Kol. Sugiono
+-1.83608	109.97604	31	Cafe	Sekupi Coffee and Social Place	Ketapang
+-1.83612	109.96705	68	Travel	PT Setio Angkasa Tour and Travel	Jl. R. Suprapto
+-1.83623	109.96879	2	Hotel	Hotel Agusta	Jl. Kol. Sugiono No.22A
+-1.83625	109.97782	20	Sport	Lapangan Futsal Mandala	Ketapang
+-1.83629	109.97827	32	Restaurant	Rm Alas Daun Ketapang	Jl. KH.Mansyur
+-1.83636	109.97491	13	Government office	Pendopo Bupati Ketapang	Jalan Agus Salim
+-1.83645	109.96728	38	Restaurant	RM. Sahabat	Jl. R. Suprapto
+-1.83646	109.96728	38	Shop	Dunia Music	Jl. R. Suprapto
+-1.83651	109.98338	38	Bank	Bank Negara Indonesia	Jalan M Hambal 77-79
+-1.83652	109.96754	47	Health	Pengobatan alat vital	Jln r Suprapto belakang BRI unit pawan samping
+-1.83661	109.97834	25	Government office	Dinas Penanaman Modal Dan Pelayanan Terpadu Satu Pintu	Jalan Brigjend Katamso
+-1.83663	109.97160	33	Other places	Herbal Ketapang	Jl.R.Suprapto gg.camar samping Hotel Aston rumah pertame yg
+-1.83668	109.97454	27	Restaurant	RM. Cipta Rasa	Jalan MT. Haryono
+-1.83670	109.96710	0	Car and motorbike	Astra Motor Ketapang	Jl. R. Suprapto
+-1.83678	109.96725	35	Car and motorbike	Samuderajayagroup	Jalan KH Ahmad Dahlan 73
+-1.83681	109.96716	48	Car and motorbike	Riski Honda Ketapang	Jl R suprapto Kec delta pawan Kabupaten ketapang Kalbar
+-1.83681	109.96716	50	Other places	stasiun_ponsel_ketapang	R suprapto
+-1.83685	109.96747	49	Other places	Funstation Ketapang	Jalan R Suprapto 96
+-1.83689	109.96747	5	Bank	Bank Syariah Indonesia	Jl. R. Suprapto
+-1.83693	109.96715	29	Bank	Bank Mandiri KCP Ketapang	Jl. R. Suprapto
+-1.83694	109.96752	15	Bank	Bsi Kc Ketapang	Jl. R. Suprapto No.88
+-1.83698	109.96724	37	Restaurant	Roti Bakar Bandung	Jalan R.Suprapto
+-1.83703	109.97851	19	School	SMA Pangudi Luhur Santo Yohanes	Jalan Jenderal Sudirman 3
+-1.83704	109.97567	17	Government office	Dinas Perhubungan, Komunikasi dan Informatika	Jl. KH.Mansyur No.91
+-1.83713	109.96720	6	Shop	Bazar Keramik	Jl. R. Suprapto No.86
+-1.83720	109.97448	14	Cafe	Kongshi Kopitiam	5X7F+4QH, Jl. H. Agus Salim, Tengah, Kec. Delta Pawan, Kabup
+-1.83725	109.97858	23	School	SMA PL Santo Yohanes	Jl. Letjend S. Parman No.3
+-1.83735	109.96732	4	Restaurant	RM Seafood 26	Jl. R. Suprapto
+-1.83736	109.97879	60	Other places	Ullil Fahri	Jalan Jenderal Sudirman 3
+-1.83737	109.97837	46	Restaurant	Pentol candu	Jl. Letjend S. Parman
+-1.83741	109.97339	67	Other places	DLLAJ	Ketapang
+-1.83747	109.97819	44	Other places	Gedung Pancasila	Jl. Letjend S. Parman
+-1.83763	109.96761	35	Restaurant	Restoran Star	Ketapang
+-1.83765	109.96886	3	Cafe	Kedai Kopi Kotta Lama	Jl. Kol. Sugiono
+-1.83770	109.97820	23	Restaurant	Pondok Kentari	Jl. Letjend S. Parman No.102
+-1.83779	109.96775	14	Restaurant	RM. Semarang	Jl.R.Suprapto
+-1.83780	109.97964	39	Other places	Rumdin BC Gg. Sukajadi	Jl. S. Parman, Gang Sukajadi, Delta Pawan - Ketapang
+-1.83788	109.96765	11	Shop	Toko Dunia Perak	Jl. R. Suprapto
+-1.83797	109.97382	2	Mosque	Masjid Agung Al-Ikhlas Ketapang	Jl. H. Agus Salim, Tegah, Delta Pawan
+-1.83798	109.97814	25	Government office	Kantor BPS Ketapang	Ketapang
+-1.83806	109.96754	9	Restaurant	Seafood Den Bagoes	Jl. R. Suprapto
+-1.83807	109.97345	7	School	SD Muhammadiyah 1 Ketapang	Gg. Delima
+-1.83807	109.97994	37	Car and motorbike	Jerry Toyota Ketapang	Jl.Letjend S.Parman
+-1.83818	109.97759	42	Other places	Kaffahland - Tanah Kavling Ketapang	Jalan Urip Sumoharjo
+-1.83828	109.96756	54	Other places	Jl suprapto ketapang kalbar	Kalbar
+-1.83829	109.96909	44	Restaurant	Hoorain kitchen - Nasi kebuli	Jl. Kol. Sugiono
+-1.83831	109.96752	-19	Alfamart	Alfamart	Jl. R. Suprapto, RT.012/RW.006
+-1.83834	109.97266	52	Other places	SMA Muhammadiyah 1 Ketapang	Jl. KH.Mansyur No.119
+-1.83835	109.96792	0	Hotel	Nevada Ketapang Hotel	Jl. R. Suprapto No.116
+-1.83842	109.96542	43	Hotel	I - KOST Ketapang	Jl. Sepakat
+-1.83843	109.97225	44	Other places	LAZISMU Kab. Ketapang	JL. K.H Mansyur No 118 Kabupaten Ketapang,Kalimantan Barat
+-1.83862	109.97847	5	Government office	Dinas Dukcapil Kab. Ketapang	Jalan Jenderal Sudirman 11
+-1.83866	109.97742	64	Other places	CU Pancur Solidaritas	Jl. M.T. Haryono No.78812
+-1.83870	109.96760	27	Car and motorbike	Promo Honda Astra Motor KTG	Ketapang
+-1.83874	109.97887	32	Government office	Badan Penelitian Dan Pengembangan Daerah	Ketapang
+-1.83879	109.97153	8	School	PAUD Alhidayah	Jl. KH.Mansyur
+-1.83903	109.96799	14	Shop	Toko Sinar	Jalan R Suprapto 9
+-1.83903	109.96799	28	Other places	top coffee	Jalan R Suprapto 12A
+-1.83903	109.96799	5	Car and motorbike	Metro Motor	Jalan R Suprapto 193
+-1.83905	109.96767	5	Mosque	Masjid Jami Al-Murthada	Jl. R. Suprapto
+-1.83907	109.97832	3	Government office	Kantor BAPEDA Ketapang	Mulia Baru Delta Pawan Mulia Baru Ketapang
+-1.83910	109.98278	7	Restaurant	Bakso Pak Wartak	Unnamed Road
+-1.83911	109.91553	6	School	PKBM Sukabaru Terampil	Jl. Suka Baru
+-1.83938	109.97044	10	Beach	Pantai Tanjung Batu Ketapang	Sungai Awan Kiri
+-1.83939	109.97698	9	Restaurant	Bakso Goyang Lidah Pak Harun	Jl. M.T. Haryono
+-1.83940	109.97463	48	Other places	PT.Laman Mining	Jl. H. Agus Salim
+-1.83946	109.96423	43	Other places	KGBI Pengharapan Ketapang	Jalan Imam Bonjol
+-1.83950	109.96166	55	Other places	Warung Pempek Tepi Aik	Jl. Gajah Mada No.dalam
+-1.83952	109.97490	38	Other places	Bengkel Ac Mobil Ali Cool	Jl. H. Agus Salim depan Mesjid Agung Al Ikhlas No.20
+-1.83959	109.96790	53	Beauty and barber	Dhifa Barbershop	Jl. R. Suprapto
+-1.83960	109.97881	34	Church	Biara Pasionis Pastoran	Jalan Jenderal Sudirman 61
+-1.83963	109.96681	30	Other places	Percetakan Goal Grafika	Jl. R. Suprapto Gg. Samhudi No.16 A
+-1.83966	109.96922	-4	Gas station	SPBU Pawan Raya	Jalan DI Panjaitan
+-1.83966	109.97495	13	Restaurant	RM Bu Rakiman	Jl. H. Agus Salim
+-1.83970	109.97499	14	Restaurant	Warung Makan Bu Rakiman	Jalan Haji Agus Salim
+-1.83972	109.97332	22	Restaurant	Kaisar Bakery	Jalan Suprapto
+-1.83972	109.97963	7	School	AMKI Ketapang	Jl. Sutan Syahrir
+-1.83975	109.97838	2	Government office	Sekretariat DPRD Ketapang	Jalan Jenderal Sudirman 17
+-1.83975	109.98022	30	Sport	Bengkel Apin Motor	Jalan S. Parman
+-1.83976	109.96826	12	Restaurant	Bakso Larasati	Jl. R. Suprapto No.88A
+-1.83979	109.96789	41	Shop	V-Tron Cell	Jl. R. Suprapto No.105
+-1.83980	109.97694	36	Cafe	Warung Kopi Wak Doy	Tengah Delta Pawan
+-1.83981	109.97392	54	Other places	Gg. Kapas	Jl. Beringin
+-1.83988	109.96948	8	Restaurant	Kopi Jomblo	Jl. KH.Mansyur
+-1.83990	109.96798	32	Other places	Pilatus showroom	Ketapang
+-1.83994	109.96796	24	Shop	Arjuna Arloji Ketapang	Ketapang
+-1.83997	109.96824	1	Car and motorbike	Anzon Toyota Ketapang	Jl. R. Suprapto No.89
+-1.83997	109.96832	31	Other places	DINI ANZON	Ketapang
+-1.84012	109.97849	34	Other places	Pengadilan Negeri Ketapang	Jalan Jendral Sudirman No.19, Tengah, Delta Pawan
+-1.84013	109.97580	8	Government office	KUA Delta Pawan	Jalan Mt Haryono 48
+-1.84019	109.96891	39	Restaurant	Aloha	Jalan Basuki Rahmat
+-1.84020	109.96807	8	Shop	Zahwa Baby N Kids Shop	Jl. R. Suprapto
+-1.84023	109.97613	57	Other places	Lion Parcel - MT Haryono Ketapang	Jl. M.T. Haryono No.44, RT./RW/RW.011/004
+-1.84034	109.98454	34	Hotel	Penginapan Madeli Tagonang	sungai cina, Jl. Sutan Syahrir Gg. Ramin
+-1.84039	109.96497	64	Other places	Gudang PLN Ketapang	Bar
+-1.84041	109.97618	53	Beauty and barber	Pangkas Rambut Han	Jalan S. Parman
+-1.84054	109.96832	11	Restaurant	Rumah Makan Ampera	Jl. R. Suprapto
+-1.84064	109.97414	67	Other places	Rizki Jaya Tailor	Jl. Beringin Gg. Padi No.Depan
+-1.84068	109.96924	11	Market	Pasar Haji Sani	Jalan KH Mas Mansyur
+-1.84068	109.98244	23	Hotel	Patra Ista	JL Agus Salim
+-1.84074	109.97034	3	Restaurant	Kedai Embun Jaya	Jl. H. Murni
+-1.84085	109.97985	5	School	SMA YPK St. Petrus	Jl. Jend. Sudirman No.23
+-1.84092	109.98217	40	Shop	Alisha Shop	Jl. Sutan Syahrir No.36 B
+-1.84097	109.96842	38	Other places	Top Coffee	Jalan R Suprapto 12A
+-1.84102	109.96850	5	Cafe	Tanah Kayong Coffee	Jl. R. Suprapto No.68
+-1.84115	109.97791	27	Government office	Dinas Kebudayaan dan Pariwisata Pemuda dan Olahraga Kabupaten Ketapang	Jalan Jenderal Sudirman 61
+-1.84115	109.97839	14	School	Smk santo petrus ketapang	Jl. Jend. Sudirman No.23
+-1.84116	109.97505	4	Restaurant	Rocket Chicken Ketapang	Jl. H. Agus Salim No.13
+-1.84124	109.97507	21	Hotel	Murni Guest House	Jalan Letjen MT Haryono 116
+-1.84124	109.97507	47	Other places	Banjar Bearing Sentosa	Ketapang
+-1.84132	109.96855	14	Shop	Indah Gallery	Jalan R. Suprapto 68
+-1.84136	109.96925	23	Shop	M y N U M	Jalan KH Wachid Hasyim 42
+-1.84139	109.97816	42	Other places	Kongregasi Suster Ordo Santo Augustinus	Jl. Jend. Sudirman No.31
+-1.84142	109.97485	53	Other places	Bank BCA jl. MT. Haryono	Ketapang
+-1.84145	109.97795	28	Government office	BKPSDM.Kab.Ketapang	Jalan Jenderal Sudirman 31
+-1.84147	109.97474	85	ATM	ATM Bank BCA	Jl. M.T. Haryono
+-1.84152	109.97474	25	Bank	BCA KCP Ketapang	Jl. M.T. Haryono No.68
+-1.84157	109.97332	34	Beauty and barber	GoodLooking Barbershop	Jl. H. Murni
+-1.84172	109.97446	17	Restaurant	Warung Cipta Rasa	Jalan MT Haryono 78
+-1.84173	109.96866	12	Shop	Elegan Ketapang	Jl. R. Suprapto
+-1.84174	109.97440	8	Restaurant	Rumah Makan Cipta Rasa	Ketapang
+-1.84175	109.97797	15	Government office	KPPN Ketapang	Jl. Jend. Sudirman No.55
+-1.84182	109.96935	34	Beach	Pantai Pulau Datok	Jalan Tanjung Pura
+-1.84185	109.97390	5	Government office	Kejaksaan Negeri Ketapang	Jalan Mt Haryono 123A
+-1.84190	109.97855	1	Hospital	Rumah Sakit FATIMA	Jl. Jend. Sudirman No.27
+-1.84191	109.97832	28	Hospital	RSUD Dr.AGOESDJAM KETAPANG	Jalan D.I.Panjaitan
+-1.84196	109.96852	11	Restaurant	Rumah Makan Soto Semarang	Jl. R. Suprapto Gg. Langsat No.2
+-1.84196	109.96856	38	Restaurant	Warung Sambal Uleg	Jl. R. Suprapto Gg. Langsat No.2
+-1.84199	109.96870	8	Shop	Toko Tata busana muslim	Jl. R. Suprapto
+-1.84210	109.97448	31	Bank	Bank Pembangunan Daerah Kalimantan Barat	Jalan M Tohir Ketapang
+-1.84211	109.96873	6	Cafe	Karsa Headquarters	Jl. R. Suprapto
+-1.84212	109.97151	32	Other places	Gapensi Ketapang	Jl. H. Murni
+-1.84218	109.96837	6	Cafe	RM AYANG	Jln.R.suprapto
+-1.84221	109.97182	7	Cafe	Ruang Kopi	Jl. H. Murni No.19
+-1.84232	109.97424	30	Cafe	Nordu Coffee and Eatery	Jl. M.T. Haryono
+-1.84242	109.97035	17	Government office	SPTN Wil.ll Teluk Melano,taman Nasional Gunung Palung	Jln.Gloria,Teluk Melano,Simpang Hilir,Kabupaten Kayong Utara
+-1.84243	109.96863	33	Shop	Twenty One Cell	Jl. R. Suprapto No.53d
+-1.84244	109.97240	38	Mosque	Masjid Al Ikhlas	Tengah
+-1.84250	109.96886	4	Pharmacy	Apotik Medistra Farma	Jl. R. Suprapto No.48A
+-1.84252	109.97440	33	Government office	Karya Tani Pelang M Tohir	Jl. M. Tohir
+-1.84257	109.97871	17	Hotel	Asrama Bintang Kejora	Ketapang
+-1.84258	109.96850	29	Cafe	Industrial Coffe Shop	Tengah Delta Pawan
+-1.84262	109.97360	62	Other places	Sepeda Listrik Elegant	Jalan Mt Haryono 123A
+-1.84262	109.97371	62	Other places	Sepeda Listrik Elegant	Jl. M.T. Haryono No.129 Delta Pawan
+-1.84264	109.97826	11	Restaurant	NyotNyot Thai Tea Tg.Batu	Jalan Jend Sudirman Pasar Tengah
+-1.84265	109.97054	14	Government office	Dinas Kebudayaan Pariwisata Pemuda dan Olahraga Kabupaten Ketapang	Jalan Jenderal Sudirman No.61
+-1.84265	109.97355	27	Car and motorbike	Biang Onderdil Mobil	Ketapang
+-1.84266	109.97373	32	Restaurant	Rumah Makan Tiara	Ketapang
+-1.84266	109.97867	37	Church	Biara Pasionis Pastoran	Jalan Jenderal Sudirman 17
+-1.84267	109.98957	42	Other places	Jembatan Kuning	Desa Negeri Baru Kec. Benua Kayong
+-1.84271	109.98184	22	School	SLB Negeri Ketapang	Ketapang
+-1.84273	109.97076	10	Health	Puskesmas Kedondong	Jl. H. Murni No.27
+-1.84274	109.96917	57	Travel	Trigana Air	Bandara Sepinggan,Manggar,Balikpapan Timur
+-1.84279	109.97404	8	Government office	Dispora Ketapang	Ketapang
+-1.84280	109.99087	36	Other places	Jembatan Kuning	Desa Negeri Baru Kec. Benua Kayong
+-1.84281	109.98063	48	Other places	TK. Santa Theresia	Jl. Penembahan
+-1.84283	109.97356	15	Shop	DIGIE CELL	Jl. M.T. Haryono
+-1.84288	109.96905	27	Cafe	Minimum Cafe	Jalan R Suprapto 36
+-1.84288	109.98026	3	School	SMP Santo Augustinus	Jl. Jend. Sudirman
+-1.84290	109.97477	14	Government office	Dinas Kehutanan Kabupaten Ketapang	Jalan Letkol M. Thohir Nomor 11
+-1.84297	109.97028	14	Restaurant	Esatu Manunggal	Jalan H. Murni
+-1.84297	109.97028	32	Other places	Dealer Pupuk Pertanian & Perkebunan Esatu Manunggal	Ketapang
+-1.84298	109.97337	29	Shop	Zero seven cellular	Jl. M.T. Haryono No.49
+-1.84304	109.96880	23	Restaurant	Toko Roti Kaisar	Jalan R.Suprapto
+-1.84310	109.97272	12	Sport	PD. Unggul Motor	Jalan M.T Haryono
+-1.84312	109.97945	34	School	Agustinus Spirituality Center	Ketapang
+-1.84313	109.96935	4	Bank	Bank Sinarmas	Jl. R. Suprapto No.30
+-1.84313	109.97784	8	Church	Gereja Misi Injili Indonesia Gmii Antiokia	Jln Sudirman Ketapang
+-1.84315	109.98248	16	Restaurant	RM Sebas Khas Dayak	Ketapang
+-1.84315	109.98317	30	Restaurant	Warung Bakso Indo Rasa	Ketapang
+-1.84318	109.96895	15	Bank	BNI Ketapang Kalimantan Barat	Jl. R. Suprapto
+-1.84321	109.97271	15	Car and motorbike	Dealer Honda Unggul Motor	Jalan M.T. Haryono 134-126
+-1.84322	109.96979	5	Cafe	Sudut Cafe	Jl. R. Suprapto
+-1.84324	109.96982	7	Pharmacy	Pawan Farmasi	Jalan R Suprapto 89
+-1.84329	109.97473	16	Government office	KPH Wilayah Ketapang Selatan	Jl. M. Tohir
+-1.84333	109.96986	31	Shop	Multi Ponsel & Cctv	Ketapang
+-1.84334	109.98035	27	Cafe	Mahesa Roastery	Ketapang
+-1.84337	109.97478	13	Government office	KPH Ketapang Utara	Jln. Letkol M. Thohir
+-1.84339	109.96925	63	Other places	Pos Polisi SATLANTAS 930 POLRES KETAPANG	Ketapang
+-1.84343	109.97773	15	Government office	Office Dinas P.U Kabupaten Ketapang	Jalan Brigjend Katamso
+-1.84345	109.97289	19	Pharmacy	Apotek Cahaya Medika	Jl. M.T. Haryono, RT.6/RW.2
+-1.84349	109.97440	7	Restaurant	RM. Lombok Khatulistiwa	Jl. M. Tohir
+-1.84354	109.97282	3	Hotel	Hotel Tulip	Jl. M.T. Haryono
+-1.84355	109.97003	14	Restaurant	RM. Kedondong	Jl.R.Suprapto
+-1.84358	109.96983	62	Other places	Toko Lemon	Ketapang
+-1.84359	109.97247	7	Restaurant	Toko Simpati	Jl. M.T. Haryono
+-1.84361	109.97025	25	Hotel	Hotel ANDA	Jalan R. Suprapto
+-1.84367	109.97572	14	Restaurant	Hills Cafe	Jl. RM Sudiono No.34
+-1.84370	109.97238	41	Restaurant	Pempek Palembang	Jalan MT. Haryono
+-1.84371	109.96984	13	Cafe	Simpang ale ale ketapang	Ketapang
+-1.84384	109.97247	27	Car and motorbike	Yamaha Service Center Ketapang	Jalan MT HARYONO
+-1.84384	109.97793	22	Government office	Dinas Ketahanan Pangan dan Perikanan	Ketapang
+-1.84388	109.97217	51	Car and motorbike	Multi Fajar Mobilindo	Jl. M.T. Haryono No.116
+-1.84388	109.97227	17	Shop	ASRI Store Ketapang Jl.H.Agus Salim 33	Jl.MT.Haryono Ketapang
+-1.84389	109.96826	9	Cafe	Coffe MW	Jl. Arif Rahman Hakim
+-1.84394	109.97236	22	Restaurant	Lamongan Anugrah Saputra	Jl. M.T. Haryono No.116
+-1.84394	109.97459	1	Government office	Kantor Pelayanan Pajak Pratama Ketapang	Jl. M. Tohir No.10
+-1.84394	109.97494	17	Government office	PLN cab.ketapang	Ketapang
+-1.84394	109.97936	10	Government office	Bpkad Kab. Ketapang	Ketapang
+-1.84398	109.97105	14	Restaurant	Fokus Supermarket	Jalan R. Suprapto
+-1.84400	109.97935	12	Government office	Badan Pengelola Keuangan dan Aset Daerah Kabupaten Ketapang	Jl. Jend. Sudirman
+-1.84403	109.96885	6	Hotel	Swansea Hotel	Jl. Pawan 1 No.1
+-1.84403	109.97219	49	Other places	PT Andalan Karya Perkasa	Jl. M.T. Haryono No.75
+-1.84405	109.97199	57	Car and motorbike	Duta Oil	Jl. M.T. Haryono No.122-124
+-1.84406	109.96789	63	Other places	Toyota Ketapang	Jalan R Suprapto 85
+-1.84407	109.97270	30	Hotel	Losmen Mutiara	Jl. Diponegoro
+-1.84412	109.97096	12	Shop	TOKO SINAR	Jalan R Suprapto 9
+-1.84418	109.97610	25	Sport	Lapangan Tenis Pelti Ketapang	Ketapang
+-1.84418	109.98244	14	School	Rumah Bermain Bunayya	Jalan Panembahan Bandala
+-1.84418	109.98244	7	School	Tk Sima Ktg	Jalan Panembahan Bandala
+-1.84420	109.95380	57	Other places	Sman 2 Ketapang	H. Juanda Street
+-1.84423	109.97965	25	Government office	BKPSDM Ketapang	Mulia Baru Delta Pawan
+-1.84424	109.97095	26	Cafe	Warung Kopi 999 Ketapang	Ketapang
+-1.84427	109.97785	29	Government office	Dinas Kependudukan dan Catatan Sipil	Ketapang
+-1.84429	109.97472	69	Travel	Diamond Travel	Jl. M. Tohir
+-1.84432	109.97195	7	Shop	Sony Helm	Jl. M.T. Haryono
+-1.84433	109.97218	52	Other places	Bank Bri Kantor Cabang Ketapang	Jl. RA. Kartini
+-1.84435	109.96870	7	Shop	Toko Nurus Karya Bersama	Jl. Imam Bonjol
+-1.84435	109.97311	32	Hotel	Hotel Bersaudara	Bar
+-1.84436	109.98033	22	Church	Gereja Kasih Karunia Indonesia Gekari	Jalan A.A.Ngurah Rai belakang No.60
+-1.84437	109.97137	26	Church	Gereja Katolik Paroki Santa Gemma Galgani, Ketapang	Jalan A. Yani
+-1.84438	109.97952	21	Government office	Bagian Tata Pemerintahan Setda Ketapang	Jalan Jenderal Sudirman 61
+-1.84444	109.97134	41	Other places	Bank Mandiri Cabang Ketapang	Jl. R. Suprapto
+-1.84444	109.97892	10	Government office	Kantor Bupati Ketapang	Ketapang Kecil
+-1.84448	109.96822	20	Health	Klinik Asiyiah	JI.WR. Supratman
+-1.84448	109.98000	35	Other places	Damkar Ketapang	Jalan Letjen S Parman 25
+-1.84453	109.98112	26	Hotel	Penginapanadeli	Jl. Panembahan Bandala
+-1.84458	109.97581	14	Cafe	Bowl Inc	Jl. RM Sudiono
+-1.84463	109.97288	31	Shop	Remaja Elektronik	Jalan Merdeka Kantor Delta Pawan
+-1.84465	109.97132	24	Restaurant	Mini Market Mayora	Jalan M.T. Haryono Tengah Delta Pawan
+-1.84469	109.97794	10	Government office	Kantor Dinas Pertanian Peternakan dan Perkebunan Kabupaten Ketapang	Jl. Jend. Sudirman No.09
+-1.84476	109.97519	2	Hotel	Urbanview Hotel Onyx Ketapang	Jl. M. Tohir
+-1.84477	109.97941	38	Restaurant	Kantin Dharma Wanita Setda Ketapang	Jalan Jenderal Sudirman 31
+-1.84479	109.97623	16	School	SMP Negeri 1 Ketapang	Jl. RM Sudiono No.42
+-1.84483	109.96898	28	Restaurant	Es Kristal Ketapang	Jl. tengkawang no 18
+-1.84489	109.96768	18	Health	Klinik Pratama Aisyiyah	Jl. Pawan 1
+-1.84491	109.97118	39	Other places	Paud Sinar Bangsa	JL. Lingkar Kota
+-1.84494	109.96899	18	Hotel	Pawan Biru	Jalan Tengkawang
+-1.84495	109.97237	7	Hotel	Hotel Merpati	Jln. MT. Haryono Gg. Merpati
+-1.84496	109.97242	26	Sport	Royal Billiard Center	Jalan Diponegoro 19
+-1.84499	109.96987	72	Beauty and barber	Rumah Cantik Yuni	Jl. Masjid Babul Chair
+-1.84501	109.97126	32	Car and motorbike	Bengkel Berdikari Motor	Jl. M.T. Haryono No.117
+-1.84506	109.97015	9	Shop	Optik Djerman Kacamata	Optik Djerman Kacamata
+-1.84513	109.97112	3	Restaurant	Mie Aceh Kemala	Jalan MT. Haryono 13
+-1.84513	109.97336	39	Other places	Raya Motor | Rental Motor Ketapang kecil	jalan Diponegoro nomor 17
+-1.84514	109.97114	32	Shop	Nusa Ponsel & CCTV	Jl. M.T. Haryono No.128
+-1.84522	109.96603	36	Restaurant	At Country Resto and Cafe Ketapang	Jembatan Pawan I
+-1.84527	109.97206	41	Hotel	Hotel Seroja	Jl. M.T. Haryono Gg. Merpati No.22
+-1.84532	109.97470	14	Government office	Kantor Pengawasan dan Pelayanan Bea dan Cukai Tipe Madya Pabean C Keta	No.26-27 Jalan M. Tohir
+-1.84535	109.97327	2	Cafe	Rumah Kopi AK	Jl.Ponegoro
+-1.84537	109.97352	19	Restaurant	Rumah Makan Dunia Laut	Jalan Diponogoro, Tengah
+-1.84537	109.97357	21	Restaurant	Seblak Super Teh Nina	Jl. Diponegoro No.A
+-1.84537	109.97844	26	Beauty and barber	Steril 26 Barbershop	Jln. Penembahan Jl. Panembahan Bandala
+-1.84541	109.97931	21	Government office	Kantor Kementerian Agama Kabupaten Ketapang	JL. Penembahan Bandala, No. 09
+-1.84543	109.97785	7	School	TK Bhayangkari 10	jl.basuki rahmat
+-1.84545	109.96891	3	Cafe	Poskopi	Jl. Tengkawang
+-1.84554	109.97762	39	Other places	Kapolsek Delta Pawan	Ketapang
+-1.84565	109.97079	22	Hotel	Hotel Murni	Ketapang
+-1.84568	109.97395	28	Car and motorbike	TMS-Daihatsu Ketapang	JL S PARMAN
+-1.84572	109.96843	39	Car and motorbike	Mustika Baru	Jln. Merdeka No.313
+-1.84572	109.97788	17	Park	Taman Tanjungpura Kota Ketapang	Jl. Jend. Sudirman
+-1.84574	109.98107	33	Other places	Pagar Nusa Ketapang Kalbar	Jl Penembahan Bandala Gg Gambir Kelurahan Mulia Baru
+-1.84577	109.97295	61	Other places	Gemilang PT	Jalan Diponegoro 33
+-1.84580	109.97024	17	Mosque	Masjid Babul Chair	Masjid Babul Khair
+-1.84580	109.97046	41	Shop	"Toko "Yes""	Jalan MT. Haryono
+-1.84584	109.97976	9	Hospital	Puskesmas Mulia Baru	Mulia Baru Delta Pawan
+-1.84588	109.97052	3	Shop	Toko Alfindo Jaya	Jl. M.T. Haryono
+-1.84588	109.97375	4	Restaurant	Culinary	Jl. Diponegoro No.27-28
+-1.84590	109.97558	21	Shop	My Baby Shop Ketapang	Jl. Basuki Rahmat No.96
+-1.84592	109.97567	11	Shop	Toko Gloria	Jl. Basuki Rahmat
+-1.84593	109.97050	7	Shop	Lenka Ponsel	Jl. M.T. Haryono No.127
+-1.84595	109.97223	5	Hotel	Penginapan Cendrawasih	Gg. Merpati No.6
+-1.84596	109.97839	25	Restaurant	RM.Nasi Campur Akhun	Jalan Jenderal A. Yani
+-1.84597	109.99108	36	Other places	Jembatan Kuning	Desa Negeri Baru Kec. Benua Kayong
+-1.84600	109.98669	39	Other places	Lion Parcel - Mulia Baru	Jl. Tentemak Perumahan Graha Semarang 5, No 02,Blok D, Delta
+-1.84604	109.97379	9	Shop	Trendy Ponsel	Jl. Diponegoro No.29
+-1.84606	109.97022	10	Hotel	Penginapan Aldo Ponsel	Jl. M.T. Haryono
+-1.84619	109.97411	2	Hotel	Gwen Inn	Jalan Basuki Rahmat 63
+-1.84624	109.97382	8	Restaurant	Ping Ping	Jl. P. Diponegoro
+-1.84630	109.97408	19	Cafe	Warkop Pagi Sore	Kantor, Jl. Basuki Rahmat
+-1.84631	109.97340	7	Hotel	Penginapan Graha Basuki Rahmat	Jl. Basuki Rahmat
+-1.84634	109.97000	9	Shop	Anugrah Jaya Mebel	Jl. M.T. Haryono No.172
+-1.84635	109.97832	18	Government office	Info Bumdes Kab.Ketapang	Jalan Jenderal Sudirman 61
+-1.84640	109.97411	27	Cafe	Warkop Maknyah Pencat	Jalan Basuki Rahmat Kantor Delta Pawan
+-1.84648	109.96972	30	Other places	Badan Pemadam Kebakaran	Jl. Imam Bonjol No.1
+-1.84650	109.96527	14	Restaurant	Warkop Pak Saf	Jalan Pawan 1
+-1.84654	109.96993	5	Shop	X-Tra Ponsel Ketapang	Ketapang
+-1.84657	109.96996	13	Shop	CV Xtra Ordinary Selindo	Ketapang
+-1.84664	109.96520	23	Cafe	Warung Kopi Dewi	Ketapang
+-1.84669	109.96993	27	Shop	Kristal Baru Toko	Jl. Merdeka No.294c
+-1.84672	109.96533	11	Hotel	Hotel City Home Ketapang	Ketapang
+-1.84676	109.95489	6	School	SD Negeri 10 Benua Kayong	Jalan Pangeran Hidayat, Kauman, Matan Hilir Selatan, Kantor
+-1.84677	109.95531	14	Hotel	Rumah Produksi Wida Mantolo	Jl.P.Hidayat 1 Desa Baru Kec.Benua Kayong Kab.Ketapang Kal B
+-1.84686	109.99514	35	Mosque	Masjid Nurul Hidayah	Jalan Mulia Kerta, RT.04
+-1.84690	109.95556	35	Other places	Perpusda Ketapang	Jalan Jenderal Sudirman 1
+-1.84694	109.97774	3	Restaurant	Rumah Makan Podomoro	Jl. Urip Sumoharjo
+-1.84695	109.97508	9	Church	GPIB Ebenheizer Ketapang	Ketapang
+-1.84697	109.97176	43	Other places	Mei Hua Garden	Jl. Basuki Rahmat
+-1.84702	109.97345	46	Beauty and barber	Lelucky Barbershop	Depan Losmen Patra, Jl. Diponegoro No.32
+-1.84715	109.97506	29	Other places	Radio Kabupaten Ketapang (RKk) 95.02	Jl. M. Tohir
+-1.84730	109.97131	17	Restaurant	Rumah Makan Aloha	Jl. Basuki Rahmat
+-1.84731	109.97758	-20	Gas station	SPBU Pertamina	Jl. Jend. Sudirman
+-1.84733	109.97018	33	Place of worship	Kelenteng Tua Pek Kong	Jl. Merdeka No.266
+-1.84733	109.97533	33	Car and motorbike	Ajita motor	jl.urip sumoharjo no 38,kel.mulia baru kec.delta pawan pas d
+-1.84733	109.97533	34	Cafe	Distrik 51	Jalan DI Panjaitan Sampit Delta Pawan
+-1.84736	109.97678	29	Car and motorbike	ellyana Honda Tms ketapang	jln Brigjend Katamso ketapang
+-1.84745	109.97002	29	Cafe	WARUNG KOPI Family	Ketapang
+-1.84754	109.98742	20	Restaurant	Pondok Pawan Lima	Ketapang
+-1.84759	109.97450	19	Market	Pasar Baru Ketapang	Ketapang
+-1.84766	109.97619	3	School	SMAIT Safinatunnaja Ketapang	jln. rahadi usman, Sungai pelang Kec.Matan hilir Selatan
+-1.84768	109.97494	28	Restaurant	Rumah Makan Bakso Gepeng Asong	Kompleks B 14, Kantor, Jl. Ahmad Yani
+-1.84770	109.97028	4	Hotel	Royal Inn Hotel	Jl. Merdeka Utara No.269
+-1.84776	109.97814	13	Government office	Kantor Bpmdpkb Kabupaten Ketapang	Jl. Urip Sumaharjo No. 53
+-1.84777	109.97694	41	Other places	Keuskupan Ketapang	Jalan A. Yani 49
+-1.84778	109.96049	16	Shop	Hamid Putra Pasundan	Jalan Pangeran Hidayat, No. 96C, Rt. 007/002
+-1.84778	109.97807	17	Government office	Kantor Dinas Pemberdayaan Masyarakat dan Pemerintahan Desa Ketapang	Mulia Baru Delta Pawan
+-1.84782	109.97698	28	School	TK PL St. Maria	Jl. Ahmad Yani No.84
+-1.84786	109.97706	15	Government office	Inspektorat Kabupaten Ketapang	Jl. Ahmad Yani No.110
+-1.84796	109.97419	53	Other places	GOR Sejahtera	Jl. Ahmad Yani
+-1.84802	109.97508	41	Sport	Sejahtera Sport Toko	Jalan Jenderal A Yani Ketapang
+-1.84804	109.97086	54	Other places	METEOR Cellular	Jalan M.T. Haryono No. 139
+-1.84806	109.97368	11	Shop	Toko Maju Mapan	sebelah kiri sate kambing yogyakarta, Jl. Di Ponegoro No.16
+-1.84806	109.97631	34	Car and motorbike	Suzuki Indotama Ketapang	JL Jend A Yani
+-1.84806	109.97763	5	Government office	Kantor Samsat Ketapang	Jl. Urip Sumoharjo
+-1.84806	109.99501	39	Mosque	Masjid Baitur Rahmat	Jalan Mulia Kerta
+-1.84807	109.97469	37	Cafe	Warkop Aha	Jl. Diponegoro
+-1.84811	109.97041	27	Shop	Toko Mebel Karya Jaya	Jl. Imam Bonjol No.244
+-1.84814	109.96082	35	Other places	SMP Usaba 2	Jalan P. Air Mala
+-1.84814	109.97447	70	Other places	Badan SAR Nasional	Jalan Gajah Mada Pelabuhan Sukabangun
+-1.84816	109.97800	14	Bank	BRI Unit Ketapang Kota Cs 08174800330	Pasar Baru
+-1.84827	109.98627	31	Car and motorbike	Pawan Auto Service	Jl. Tentemak
+-1.84830	109.97753	3	Government office	Diskominfo Kab. Ketapang	Jalan Urip Sumoharjo
+-1.84833	109.96651	14	School	SMKN 1 Ketapang	Wolter Monginsidi 40 ketapang
+-1.84835	109.96461	38	Car and motorbike	Bengkel Ban Mobil Bolo Dewe Ketapang	Jl. Pawan 1
+-1.84837	109.97540	17	School	SD Pangudi Luhur Santo Yosef Ketapang	Jl. Ahmad Yani No.88
+-1.84840	109.97102	32	Other places	Pasar Melati Ketapang	Pasar Melati
+-1.84840	109.97604	48	Other places	Aro Aquarium	Jalan Ahmad Yani 23
+-1.84841	109.97456	35	Restaurant	Nasi Campur Akhun	Jl. Ahmad Yani
+-1.84849	109.97491	35	Other places	HDI Depo Ketapang	Jalan A. Yani 49
+-1.84850	109.97411	9	Government office	Desa Istana Ketapang Kalbar	Ketapang
+-1.84855	109.97044	8	Shop	Usaha Jaya Furniture	Jl. Merdeka Utara No.226
+-1.84862	109.98323	15	Hotel	Perumahan Graha Mulia	Jl. Muhrim Kel. Mulia Baru Ketapang
+-1.84863	109.97390	31	Cafe	Warkop Eka Simpang	Jl. Ahmad Yani
+-1.84879	109.97226	34	Restaurant	RM vegetarian Amicable Kitchen	Jl. Lr. H. Juanda
+-1.84885	109.99705	28	Hotel	Darul Khidmah Sidogiri Ketapang	Jl. Pangeran Kusuma Jaya
+-1.84890	109.99423	48	Other places	Perumahan Grand Kayong	Ketapang
+-1.84895	109.95829	42	Other places	SMK Negeri 1 Ketapang	Jl. Wolter Monginsidi No.40
+-1.84895	109.97280	32	School	TK Persit Kartika	Ketapang
+-1.84895	109.97297	56	Other places	Polisi Militer Ketapang	Jln. Ahmad Yani
+-1.84897	109.99688	26	Mosque	Masjid Al-A'la Keramat Tujuh	Jl. Pangeran Kusuma Jaya
+-1.84902	109.97249	19	Sport	PAWAN MOTOR Ketapang	Jln. A. Yani
+-1.84907	109.97368	14	Church	Cathedral Church of Saint Gemma Galgani	Jl. Ahmad Yani No.74
+-1.84912	109.97787	30	Sport	Lapangan Bola Voli Bhayangkara	Jl. Urip Sumoharjo
+-1.84914	109.97217	31	Other places	Pagar Nusa Ketapang Kalbar	Jl Penembahan Bandala Gg Gambir Kelurahan Mulia Baru
+-1.84916	109.97149	38	Restaurant	Gisell Cakes	Jalan Jenderal Jl. Ahmad Yani No.35
+-1.84918	109.97042	20	Shop	Toko Baby Ketapang	Deretan Bank Danamon, Jl. Merdeka Utara No.181
+-1.84921	109.97216	25	Restaurant	Kwetiau Sapi Anggrek	Jl. Ahmad Yani
+-1.84922	109.97225	34	Cafe	Warkop Usu	Jalan Penembahan Bendala
+-1.84923	109.97128	3	Restaurant	RM D&D	Jl. Ahmad Yani No.25
+-1.84924	109.97784	30	Restaurant	"Nasi Goreng "Berkah""	Mulia Baru
+-1.84925	109.97757	41	Other places	Kantor Unit Laka Polres Ketapang	Jalan M 10
+-1.84933	109.97368	25	Church	Gereja Katolik Paroki Santa Gemma Galgani, Ketapang	Jalan A. Yani
+-1.84933	109.97368	46	Other places	Keuskupan Ketapang	Jalan Jenderal Sudirman 61
+-1.84935	109.97763	48	Other places	TK Misha Jaya	jl.Brigjend katamso
+-1.84938	109.97141	18	Restaurant	Bubur Singkawang Ayani	Jl. Ahmad Yani No.41
+-1.84948	109.97050	16	Sport	Toko Sepeda Gowes (Agen Sepeda, Alat Sepeda & Sepeda Listrik) Ketapang	Ketapang
+-1.84955	109.98141	69	Beauty and barber	Rumah Cantik YK	Perum Graha Mulia, Jl. Muchrin
+-1.84956	109.97825	15	Shop	Tekerayak Distro	Jl. Urip Sumoharjo Gg. Belangiran No.3A
+-1.84957	109.97108	5	Bank	Bank BRI Cabang Ketapang	Jl. Ahmad Yani No.12
+-1.84966	109.95917	18	Hotel	Pondok Pesantren Darul Fadhilah	Jalan Pendidikan
+-1.84966	109.95917	31	Other places	Pondok Pesantren Mambaul Khairat	Jl. Pulau Seribu Kec. Benua Kayong Kab. Ketapang Kalbar
+-1.84978	109.97435	30	Other places	Pawan Fiber	Jl. Ra. Kartini No.12
+-1.84981	109.97030	30	Government office	Kantor Departemen Agama Kabupaten Ketapang	Jalan Penembahan Bendala 8
+-1.84985	109.96427	10	Shop	EKO AKI	Jl. Pawan 1, RT.10/RW.03
+-1.84992	109.97030	10	Park	Taman Merdeka Ketapang	Kantor Delta Pawan
+-1.84993	109.97433	33	Cafe	Bujang Grill & Chill	Jl. Ra. Kartini
+-1.84995	109.97797	34	Restaurant	Rumah Makan Berkah	Jl. Urip Sumoharjo
+-1.85000	109.96451	33	Other places	Tirkana	Jalan Ar. Hakim 12
+-1.85019	109.96444	5	Restaurant	Bakso Jhon	Jl. Pawan 1
+-1.85019	109.97773	14	Mosque	Masjid Al-Falah	Jl. Urip Sumoharjo
+-1.85023	109.99519	35	Restaurant	Adhit Cafe	Jl. Pangeran Kusuma Jaya
+-1.85026	109.97497	29	Government office	Dinas Kehutanan Kabupaten Ketapang	Jalan Letkol M. Thohir Nomor 11
+-1.85035	109.97140	11	Hotel	Hotel Tanjung	Jalan Pak Nibung I 12
+-1.85037	109.99322	27	Government office	Makam Keramat 7	Jl. Pangeran Kusuma Jaya
+-1.85039	109.97038	25	Hotel	Buana Inn	Ketapang
+-1.85039	109.97814	6	Hotel	Penginapan Lotus	Jl. Urip Sumoharjo
+-1.85041	109.97062	1	Hotel	Hotel Perdana Ketapang	Jl. Merdeka Utara No.112
+-1.85045	109.97038	36	Restaurant	Toast box sanjaya	depan Hotel Perdana, Jalan Merdeka, Deretan Taman Kota Jl. M
+-1.85049	109.96421	4	Shop	BERkat SINar lestARi	Jl. Pawan 1
+-1.85054	109.97752	27	Other places	Kantor Pos Ketapang	Jl. DR. Sutomo No.4
+-1.85059	109.97429	41	Shop	KIL company	Jl. Ra. Kartini
+-1.85061	109.97819	39	Car and motorbike	Ajita motor	Jalan Urip Sumoharjo 38
+-1.85067	109.97943	24	Restaurant	Toko DRC	Jl. Matan
+-1.85068	109.97050	42	Restaurant	Toko Remaja Jaya	Jl. Merdeka Selatan
+-1.85072	109.97455	39	Other places	Pondok Pesantren Nur Ilahi Sukaharja Ketapang	Jl. Piere Tendean
+-1.85078	109.98354	2	Restaurant	OJ Resto	Jl. Tentemak No.55
+-1.85087	109.97939	57	Beauty and barber	Salon Monita Indah	Mulia Baru Delta Pawan
+-1.85088	109.97670	68	Other places	Dr. Feria Kowira	Jl. DR. Sutomo No.10b
+-1.85088	109.97818	27	Shop	Andra Ponsel	citi mall ketapang lantai 1
+-1.85088	109.97818	69	Beauty and barber	Venus Rumah Cantik	Jl. Matan Kel. Mulia Baru
+-1.85094	109.97831	35	Car and motorbike	CSM Cipta Suasana Motor	Jl. Matan No.03
+-1.85097	109.97677	36	Sport	GOR KT PB Bimantara Tangkas	Jl. DR. Sutomo No.78813
+-1.85109	109.95357	4	School	Madrsah Darul Fadhilah	Jl. Perintis 2
+-1.85131	109.96435	22	School	SDN 01 BenuaKayong	Jalan WR. Supratman 52
+-1.85131	109.96435	49	Other places	Cv. Dua Putra Jaya	Jalan WR. Supratman 52
+-1.85161	109.97025	34	Restaurant	Rumah Makan Nasi Kari Deraya	Jl. Merdeka No.70
+-1.85172	109.97388	10	Hotel	Grand Borneo Hotel, Ketapang - West Borneo	Ketapang
+-1.85184	109.97400	15	Hotel	Hotel Glenys	Kantor Delta Pawan
+-1.85192	109.97451	2	Hotel	Borneo Emerald Hotel	Jl. DR. Sutomo No.68
+-1.85199	109.97026	51	Other places	Kwe Kia Theng PasaR Kayong	Jln. Dr. Suharso
+-1.85208	109.97790	28	School	Mas Ash-Shufiyah	JL. WR. SUPRATMAN NO. 67
+-1.85214	109.96502	32	Restaurant	Amplang Sari Belidak	Ketapang
+-1.85214	109.97321	33	Shop	Toko Peony	Jl. DR. Sutomo
+-1.85219	109.93564	52	Other places	Istighosah Desa Suka Baru	Desa Suka Baru
+-1.85220	109.95605	30	School	SMA Santo Yohanes	Jalan Letjen S Parman 3
+-1.85220	109.96430	58	Other places	Bundaran Kauman	Jl. Wolter Monginsidi
+-1.85223	109.97015	8	Car and motorbike	Ansel Motor	Jl. Merdeka Selatan No.58
+-1.85224	109.93566	20	Government office	Kantor Desa Suka Baru	Suka Baru Benua Kayong
+-1.85227	109.96439	14	Restaurant	Toko Warjok	Jalan Pawan 1
+-1.85234	109.97008	26	Shop	Kitafood Ketapang	Jalan Merdeka 89
+-1.85242	109.96385	32	Cafe	Babang Ice	Jl. W. R. Mongonsidi
+-1.85245	109.97242	53	Other places	Paguyuban Teratai	Ketapang
+-1.85247	109.96352	34	School	SMA N 2 Ketapang	Jalan Woltermongosidi
+-1.85261	109.97543	31	Restaurant	Pondok Papa House	Jln Dr Sutomo gg Nusa indah No 01
+-1.85266	109.96420	19	Restaurant	RM. Fajar	Jalan WR. Supratman
+-1.85266	109.97189	37	Shop	Moorlife Ketapang	Jl. DR. Sutomo
+-1.85269	109.97158	28	Restaurant	Nasi Campur Afung	Jl. DR. Suharso No.43a
+-1.85271	109.96445	34	Restaurant	Warung Makan Fajar	Ketapang
+-1.85280	109.96737	53	Other places	Sekolah Dasar Usaba	Jl. Ahmad Yani No.80
+-1.85282	109.96519	50	Other places	Ash Shufiyah	Jalan WR. Supratman 52
+-1.85284	109.97112	54	Other places	Yayasan Dharma Bakti	Toko Mahkota, Jl. DR. Suharso No.67
+-1.85302	109.97004	33	Restaurant	Pasar Kayong	Jl. DR. Sutomo
+-1.85307	109.97133	21	Restaurant	Toko BuaH KuN	Jl. DR. Sutomo
+-1.85308	109.97028	8	Cafe	Besi Panas	Jl. DR. Sutomo rt 14
+-1.85317	109.97008	15	Government office	Lapangan Kantor Bupati Ketapang	Ketapang
+-1.85321	109.96158	2	School	SMA Negeri 2 Ketapang - Kalbar	Jalan Wolter Monginsidi 9
+-1.85322	109.97421	6	School	SMK Al Haudl Ketapang	JL. GUSTI MUHAMMAD SAUNAN KETAPANG
+-1.85326	109.96181	47	Other places	OBIC Amplang	Jalan Dr. Wahidin Sudirohusodo 46
+-1.85342	109.98038	26	Restaurant	Pasar Tradisional Rangga Sentap	Jalan Imam Bonjol Rangga Sentap
+-1.85345	109.96423	14	Shop	Boezang Apple	Jl. Pawan 1 No.54
+-1.85359	109.97079	53	Other places	SMP Negeri 3	Jalan Jenderal Gatot Subroto
+-1.85362	109.97137	6	School	SD Negeri 10 Sukaharja	JL. Brigjen Katamso, Matan Hilir Utara
+-1.85366	109.97485	45	Restaurant	Pesona Kaca	Jalan Letjen Suprapto Ketapang
+-1.85368	109.96405	10	Government office	Kelurahan Kauman	jln wr supratman
+-1.85372	109.96155	42	Other places	SMK Negeri 1 Ketapang	JL. mongosidi
+-1.85372	109.96428	12	Shop	Sinyal Ponsel	Ketapang
+-1.85378	109.96978	12	School	SD Negeri 30	Jl. Imam Bonjol No.21
+-1.85403	109.93180	67	Other places	Colourfull photography	Jl. Nusantara Ds. Sukabaru, RT.08/RW.01
+-1.85424	109.97729	5	Restaurant	Chai Kue Panas 88	Ketapang
+-1.85448	109.96988	41	Car and motorbike	Anselmotorketapang	Jalan Merdeka 65
+-1.85455	109.96955	4	Restaurant	Pd Kita	Jl. Imam Bonjol No.40
+-1.85460	109.97428	26	Shop	Optik Internasional	Ketapang
+-1.85466	109.96482	11	Cafe	Mr. Boom Shop	Jl. Pawan 1
+-1.85469	109.96952	27	Pharmacy	Sehat Abadi Apotik	Jalan Jenderal Basuki Rahmad Kantor Delta Pawan
+-1.85474	109.96485	30	Restaurant	Pisang Pasir Pelangi	Jln Wr Supratman Kauman
+-1.85475	109.96181	31	Other places	Loket PayTren Mujiyah	Jalan Muara Mutiara No.29 Blok G
+-1.85497	109.97298	7	Shop	Sentosa Baru Toko	Jalan Merdeka Selatan Ketapang, Kantor, Matan Hilir Utara, K
+-1.85499	109.97726	54	Other places	digiworld.co	Jalan KH Wachid Hasyim 42
+-1.85499	109.97726	9	Cafe	Cekidot Cafe	Jalan KH Wachid Hasyim 42
+-1.85502	109.97726	6	School	SMP Muhammadiyah 2	JL. KH Wachid Hasyim No.42
+-1.85554	109.96323	30	Sport	Futsal Millenium	Jl. Arif Rahman Hakim
+-1.85568	109.97549	14	Shop	V-TRON CELL	Jln. R. Suprapto No.105A
+-1.85570	109.97923	34	Restaurant	Cen Cen Ceria Rumah Makan	JL. Situbondo No.42
+-1.85592	109.97118	57	Other places	United Tractors. PT Tbk	Jalan Letjen Suprapto
+-1.85602	109.97138	41	Travel	Fc Jaya Transport	Jalan Flamboyan IV 45
+-1.85625	109.97958	1	Sport	Olympus Fitness Center	Jl. Sisinga Mangaraja, Sampit, Delta Pawan
+-1.85628	109.96561	61	Other places	Rental Mobil Ketapang	Jl. Pejuang 1
+-1.85632	109.96548	52	Other places	Astra Motor Benua Kayong	Jln Jembatan Pawan 1
+-1.85635	109.97047	71	Other places	Central Bangunan	Jalan Merdeka 143
+-1.85640	109.96990	16	Shop	Tahu Sawan	Jalan Letjend S Parman Sebrang Hari Jaya Samping Kedai Nom N
+-1.85669	109.97262	25	School	Pondok Pesantren Hidayaturrahman	Jalan Gajah Mada, Kantor
+-1.85670	109.96928	39	School	Yayasan Al Khoirot	Jl. Imam Bonjol No.95
+-1.85672	109.96949	19	Place of worship	Vihara Sila Matreya	Jl. Iman Bonjol
+-1.85674	109.97264	51	Other places	Pondok Pesantren Al Ghufran	Jl. Plamboyan Jl. Imam Bonjol No.7
+-1.85674	109.97266	51	Other places	Pondok Pesantren Al Ittihad	Jl. Plamboyan Jl. Imam Bonjol No.7
+-1.85679	109.96172	6	School	Pondok Pesantren Mambaul Khairat	Jl. Pulau Seribu
+-1.85686	109.96497	30	Mosque	Masjid Miftahul Jahah	Jalan Kauman, RT.12
+-1.85689	109.97082	8	School	SDN 01 Delta Pawan	Kantor Delta Pawan
+-1.85692	109.96695	32	Restaurant	Killa cake	Kauman Benua Kayong
+-1.85706	109.97618	47	Other places	TK Pembina	Jalan Sepakat Ketapang
+-1.85739	109.97207	71	Other places	Warkom Muin Sani	Jl. Plamboyan Jl. Imam Bonjol No.7
+-1.85762	109.96487	31	Other places	SD Negeri 04 Benua Kayong	Jalan WR. Supratman 126
+-1.85774	109.96676	33	Mosque	Masjid At-Taqwa	Kauman Benua Kayong
+-1.85780	109.97160	42	Other places	Pondok Pesantren Nur Ilahi Al-Islami Ketapang	Jl.Tunas Harapan Desa Sui Kinjil Kecamatan Benua Kayong
+-1.85784	109.97182	19	Church	Gereja Bethel Indonesia Jemaat El Shaddai	Jl. Plamboyan
+-1.85786	109.96523	5	Restaurant	Bubur Pedas Mentari	Jl.Pulau Serutu
+-1.85794	109.96959	6	Mosque	Masjid Nurul Muslimin	Jl. Imam Bonjol
+-1.85868	109.97935	14	Restaurant	Alor Matan	Ketapang
+-1.85870	109.96322	50	Beauty and barber	Brother Barbershop	Jalan WR Supratman, Kel Kauman ( Pertigaan Mau Ke Pantai Pec
+-1.85878	109.95551	25	Government office	Kantor Desa Sungai Kinjil	Jl. RE. Martadinata
+-1.85880	109.96332	11	Restaurant	Sister's Oven	Di samping Toko Bangunan Indo Raya, Jl. Pawan 1 No.52
+-1.85888	109.97214	68	Other places	Hamiz farm	Jl madusari
+-1.85902	109.96317	24	Shop	Ris Fashion Butik	Jl. Pawan 1
+-1.85903	109.97191	35	Bank	Bank Syariah Mandiri	Jalan MT. Haryono 111-112
+-1.85910	109.96740	22	Church	Gereja Maria Ratu Pencinta Damai	Kauman Benua Kayong
+-1.85914	109.97192	11	School	Madrasah Ibtidaiyah Swasta At-Taqwa	Jalan Raya Kendawangan, Desa Sukun
+-1.85919	109.97196	35	Bank	Bank Rakyat Indonesia	Psr Baru Bl B
+-1.85919	109.97196	40	Restaurant	Padang Rumah Makan	Psr Baru Bl A Ketapang, KETAPANG, KALIMANTAN BARAT
+-1.85933	109.97484	0	Gas station	Pertamina Persero PT	Jalan Brigjen Katamso
+-1.85965	109.97896	14	Cafe	Icon Coffee	4XRH+4HX, Kantor, Kec. Delta Pawan, Kabupaten Ketapang
+-1.85974	109.96318	14	Restaurant	Bakso Sabar Solo	Ketapang
+-1.85992	109.96567	45	Other places	Chubink Complex 24	Jalan H. Samanhudi
+-1.86004	109.96332	31	Restaurant	Rumah Makan Yayu	Jl. Pawan 1
+-1.86067	109.98094	29	Mosque	Masjid Jami' Muammilun Mulia Kerta	Jl. Pangeran Kusuma Jaya
+-1.86099	109.98174	56	Car and motorbike	Otozamar	Jl. Sunan Gn. Jati
+-1.86134	109.98050	5	Park	Taman G.M.Saunan	Tuan Tuan Benua Kayong
+-1.86185	109.96558	36	Other places	Grand Panca	Jalan Gusti Situt Mahmud 168
+-1.86187	109.97338	7	Restaurant	Pasar Rangga Sentap	Jl. Imam Bonjol
+-1.86189	109.96641	42	Other places	Polsek Benua Kayong	Kelurahan Kauman
+-1.86203	109.96069	38	Cafe	Warkop Pak Wan	Ketapang
+-1.86244	109.96685	3	School	SMP Negeri 2 Ketapang	Jl.Arief Rahman Hakim kel.Banjar kec. Benua Kayong, Ketapang
+-1.86368	109.97095	52	Other places	Sungai pawan	Ketapang
+-1.86509	109.97556	21	Restaurant	Pasar Ikan Tuan Tuan	Jalan Arif Rahman Hakim
+-1.86510	109.97527	18	Shop	Pasar Simpang Tiga Tuan Tuan Ketapang	Ketapang
+-1.86543	109.95016	60	Other places	Hasri Design	Jl. HAJI SAHA
+-1.86556	109.98154	30	School	SD IT Qolbun Salim	Ketapang
+-1.86586	109.97558	9	Government office	Kantor Panwaslu Kecamatan Benua Kayong	Jl. Arif Rahman Hakim
+-1.86640	109.97249	68	Other places	Syu'aib Aqiqah	Ketapang
+-1.86667	109.98299	16	Government office	Kecamatan Singkup	Kecamatan Singkup
+-1.86667	109.98299	18	Government office	Kuala Tolak Mhu	JLN KETAPANG-SIDUK KM-46_47_48_49_50
+-1.86667	109.98299	3	School	SMA Negeri 1 Sungai Melayu Rayak	jalan raya pelang - tumbang titi
+-1.86667	109.98299	6	Park	Gunung Palung National Park	Ketapang
+-1.86667	109.98299	6	School	SDN 08 Kendawangan	JL.Sman2
+-1.86668	109.98298	5	Hotel	Pon Pes Hidayatul Muhajirin	Jl. Tanjungpura Sungai Melayu Baru Kec. Sungai Melayu Rayak
+-1.86711	109.97781	64	Other places	Rumah Assalam	Jl. Arif Rahman Hakim
+-1.86717	109.97751	30	Mosque	Masjid As-Salam	Ketapang
+-1.86717	109.97910	7	School	SMP Negeri 4 Ketapang	Tuan Tuan Benua Kayong
+-1.86804	109.97858	42	Car and motorbike	Promo Motor Honda	JL A.YANI NO 133 KETAPANG,KALIMANTAN BARAT
+-1.86839	109.99294	10	School	Sekolah Dasar Negeri 01 Kalisapu	Jalan Sunan Gunung Jati
+-1.86909	109.97964	30	Cafe	Cafe Gerobak Belian Tuan-Tuan	Jl. Pawan 1
+-1.87009	109.98936	4	School	Yayasan Islamiyyah Al Jihad Ketapang	Jalan Banu Kasi Kelurahan Mulia Kerta RT 07 RW 03 Pematang K
+-1.87219	109.97083	7	School	SMA Negeri 4 Ketapang	Ketapang
+-1.87250	109.95953	8	Beach	Pantai SEI Kinjil	DESA KINJIL PESISIR KABUPATEN KETAPANG
+-1.87282	109.98862	26	Other places	TOKO Simpati-Ketapang	Jl. M.T. Haryono no 126
+-1.87282	109.98862	29	Car and motorbike	Gelora Kayong Motor	Jalan. Gatot Subroto, ( Depan Kompi Senapan - C ) Kel. Paya
+-1.87294	109.95967	27	Clinic	Klinik Gigi UMMI	BTN Gerbang Mutiara G.12 Kauman Kec. Benua Kayong Kab.Ketapa
+-1.87324	109.98342	23	Hospital	Puskesmas Tuan-Tuan	Jalan Arif Rahman Hakim Tuan Tuan Benua Kayong
+-1.87327	109.96010	9	Beach	Pantai Pecal Ketapang	Kinjil
+-1.87374	109.99339	4	School	Yayasan Islamiyyah Al Jihad Ketapang	Jalan Banu Kasi Kelurahan Mulia Kerta RT 07 RW 03 Pematang K
+-1.87424	109.98423	13	Shop	Agro Tani	Jl. Rahadi Ismail
+-1.87500	109.98472	32	Other places	Surya Teknik Diesel	Jl. Rahadi Ismail
+-1.87615	109.96635	6	Park	Villa Kuning Pantai Pecal	Kinjil Pesisir Benua Kayong
+-1.87842	109.97942	8	School	SDN 15	Jl. Masjid Assa'adah Kel, RT.14/RW.05
+-1.88141	109.98963	30	Church	Majelis Ahbabunnabi	Jl. Rahadi Ismail Gg. Wakaf
+-1.88159	109.97983	23	Mosque	Masjid Babus Salam	JL No.RT.08
+-1.88377	109.99242	53	Other places	Balai semandang kabupaten ketapang kalimantan barat	Balai semandang kab.ketapang.kalbar
+-1.88695	109.99457	27	Other places	Pondok Pesantren Mambaul Khairat	Jl. Pulau Seribu Kec. Benua Kayong Kab. Ketapang Kalbar
+-1.88729	109.98111	23	Beach	Pantai Bintang Musir	Ketapang
+-1.89062	109.99808	58	Other places	Al Baitul Atiiq	Benua Kayong

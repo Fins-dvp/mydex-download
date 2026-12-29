@@ -1,0 +1,743 @@
+-7.72274	113.10414	13	Hotel	Pondok Pesantren Al Amin Tongas	Renek
+-7.72302	113.12736	44	Other places	Kali Bayeman	Jawa
+-7.72590	113.10239	32	Travel	Tasa tour and travel	Jl. Segara No.104
+-7.72668	113.11854	7	Beach	Pantai Bahak Indah - PBI	Pantai Bahak dungun sumberan
+-7.72727	113.10918	5	Bank	Bank Permata Probolinggo	Jalan Panglima Sudirman 24
+-7.72750	113.10191	40	School	TPQ Al Basyir	Probolinggo
+-7.72755	113.14175	37	Other places	Kali Sidowayah	Probolinggo
+-7.72830	113.10515	53	Other places	dewantara farm	Jl. Ababil No.8
+-7.72856	113.10107	29	Cafe	Waroeng Girass	Jl. Tongas No.11
+-7.72870	113.10146	12	Restaurant	Pasar Tongas	Jalan Tongas
+-7.72870	113.10146	12	Restaurant	Pasar Tongas Kulon	Jl. Raya Panglima Sudirman
+-7.72873	113.11742	14	School	Smk Bustanul Hasan	Dusun Tambak Bahak RT 14 RW 06 Desa Curah Dringu
+-7.72886	113.10144	64	Other places	CU. Amanah	Jl. Raya Panglima Sudirman Gg. Masjid Ar-Royyan
+-7.72939	113.10342	27	School	SDN Tongas Wetan 1	Probolinggo
+-7.72945	113.10283	6	Mosque	Masjid Ar-Royyaan	Tongas
+-7.72955	113.10335	29	Other places	Kedai Ketan Bromo dan STMJ	Jl. Raya Panglima Sudirman
+-7.72959	113.10352	6	Minimarket	Mitha Banner	Jl. Tongas, RT.12/RW.05
+-7.72977	113.10619	29	Cafe	Angkringan Mamochy	Komplek Rest Area Tongas, Jl. Tongas
+-7.72990	113.10565	25	Shop	Pusat Oleh-oleh Le Olena	Kompleks Rest Area Tongas Ruko.1, Jl. Tongas No.Desa
+-7.72991	113.10568	16	Restaurant	Ajem Bakar	Jl.Raya
+-7.72997	113.10602	14	Restaurant	Pusat Oleh Oleh Legenda	Rest Area Tongas Ruko. 1, Jl. Tongas No.1, Krajan, Tongaswet
+-7.72999	113.10554	6	Restaurant	Lesehan Ayam Goreng & Ikan Segar Pak H. Sholeh	Kompleks Rest Area Tongas Ruko No.1, Jl. Tongas No.Desa
+-7.72999	113.10569	13	Restaurant	Ayam Pak Sholeh	Jalan Raya
+-7.73006	113.10569	-23	Rest area	Rest Area Tongas Probolinggo	Jl. Raya Tongas
+-7.73012	113.10586	32	Restaurant	Warung Dhong Jati	Jalan Tongas 1
+-7.73012	113.10625	22	Government office	Samsat Tongas	Probolinggo
+-7.73032	113.10561	38	School	Tk Kemala Bhayangkari 20	Jl. Raya Panglima Sudirman
+-7.73035	113.10661	9	Restaurant	Bebek & Ayam Goreng Bu Lely	Raya Tongas
+-7.73037	113.10576	29	Other places	Polsek Tongas	Jl. Tongas No.49
+-7.73050	113.11787	5	School	MTs Negeri 3 Probolinggo	Jl. Tambak Bahak No.1
+-7.73086	113.10500	5	Shop	Simpang Tiga 2 Elektronik	Jl. Raya Lumbang No.159
+-7.73139	113.10387	39	Other places	Dam Sumbergayam	Probolinggo
+-7.73166	113.10826	-8	Gas station	Pom Bensin Tongas	Krajan Tongaswetan Tongas
+-7.73233	113.11158	5	Restaurant	Warung Lempoeng	RT./RW:02, Jl. Tongas No.02
+-7.73248	113.11068	61	Other places	Tambak Banjarsari Bayeman PT	Jalan Ki Damarjati 61
+-7.73250	113.11061	33	School	Yayasan Pondok Pesantren Nurul Hidayah	Jalan Krajan
+-7.73286	113.10446	8	Shop	TB. Barokah Tongas	Jl. Raya Lumbang
+-7.73312	113.11391	30	Government office	Kantor Pemerintah Desa Curah Dringu	Jalan Soekarno Hatta
+-7.73325	113.11427	14	Shop	Toko Annur Elektronik	curah dringu
+-7.73342	113.11473	20	Shop	Pusat Oleh-Oleh Dewi Rengganis	Pusat Oleh-Oleh Dewi Rengganis
+-7.73347	113.10426	30	Cafe	Warung Penantian Janji	Jl. Raya Purut Lumbang
+-7.73350	113.11511	-16	Indomaret	Indomaret Raya Tongas	Jl. Curah Dringu Tongas
+-7.73378	113.11413	8	School	SD Negeri 01 Bayeman	Jalan Raya Bayeman
+-7.73388	113.11390	14	Place of worship	Ponpes Putri Annur Tongas	dusun krajan tengah curah dringu
+-7.73391	113.11625	6	Hospital	Puskesmas Tongas	Jalan Raya Tongas
+-7.73426	113.10448	5	Restaurant	Nasi Goreng Sumbawa	Jalan Raya Lumbang Krajan No.RT.15/RW.06 KM.01
+-7.73434	113.10446	24	Cafe	Jeje Cafe	Jl jurusan lumbang No.KM 01
+-7.73460	113.11884	38	Other places	Stasiun Bayeman	Probolinggo
+-7.73475	113.11816	28	Shop	Almakbulah .furniture	dungun .tongas
+-7.73494	113.11857	28	Restaurant	Warung Bu Ita	Jl. Raya Panglima Sudirman No.27
+-7.73511	113.11830	7	Hospital	RSUD Tongas	Jalan Raya Tongas 229
+-7.73512	113.11721	41	Shop	Samudera Omega Jayamakmur	Jalan
+-7.73513	113.11964	53	Other places	Bayeman Tradisional Market	Probolinggo
+-7.73518	113.11882	18	Shop	Pasar Bayeman Probolinggo	Probolinggo
+-7.73544	113.11847	28	Shop	Pegadaian PT Persero	Jalan Raya Tongas 4
+-7.73638	113.12244	12	School	SMP Negeri 1 Tongas	Jl. Raya Bayeman No.12
+-7.73655	113.12196	19	Sport	Lapangan Bayeman	Probolinggo
+-7.73784	113.12670	5	Gas station	SPPBE Sumber Gas Inti Utama	Unnamed Rd
+-7.73835	113.10599	39	Other places	Sdn Bayeman Ii	Jalan Raya Lumbang 17
+-7.73870	113.12889	26	Hotel	Bromo Indah	Jalan Raya Bayeman KM 10
+-7.73958	113.12283	41	Other places	Kali Rongorong	Probolinggo
+-7.73999	113.13626	26	Shop	Kebun Percobaan Anggur Banjarsari	Jalan Soekarno Hatta
+-7.74053	113.13465	64	Other places	Gapura Selamat Datang	
+-7.74064	113.13423	3	Restaurant	Rumah Makan Bromo Asri	Jalan Raya Banjarsari No.KM.89, RW.2
+-7.74073	113.13429	9	Restaurant	Bromo Asri Bakery	
+-7.74093	113.13458	57	Other places	sekolah satu atap	Jalan Bayeman, Probolinggo
+-7.74097	113.13425	35	Mosque	Musholla Jatim Park 2	
+-7.74102	113.13593	5	Shop	Klaster Mebel Ukir Gemilang	Jl. Raya Panglima Sudirman
+-7.74108	113.11165	20	School	PP Tahfidzul Quran An Nur	Blk
+-7.74174	113.10805	6	Shop	Afis Cell	Jl. Raya Lumbang, RT.03/RW.01
+-7.74174	113.14121	27	School	Pondok Pesantren Asem Agung Salafiyyah	Banjarsari Selatan
+-7.74191	113.13822	18	Mosque	Masjid Jami' Asy-Syuhada	Jalan Raya Banjarsari Km.8
+-7.74241	113.13967	35	Shop	Duplicate Antique Furniture Repro	Jl. Dusun Banjar Selatan No.KM. 09, RT.17/RW.04
+-7.74245	113.13956	-15	Gas station	Cafe SPBU AKAS-Probolinggo	Pom Banjarsari
+-7.74247	113.13934	22	Restaurant	AAA Cafe Shop & Gallery Classic Motorcycle	Jalan Raya Banjarsari KM 95
+-7.74252	113.13951	-3	Gas station	SPBU Rest Area Lamongan	Probolinggo
+-7.74257	113.13969	21	Cafe	Cafe AAA	SPBU Pertamina 54.672.14
+-7.74270	113.14193	4	Hospital	Puskesmas Tongas	Jalan Raya Tengas 8
+-7.74333	113.14106	32	Other places	PT. Suryajaya Abadiperkasa	Jalan Raya Surabaya - Probolinggo Km 90
+-7.74342	113.14259	20	Hotel	Citihub hotel	Jalan panglima Jenderal sudirman
+-7.74385	113.19128	5	Beach	Pantai Permata Probolinggo	Pantai PERMATA Pilang
+-7.74403	113.14417	31	Other places	PT. Bromo Tirta Lestari	Jl. Raya Banjarsari No.KM.7
+-7.74459	113.14626	4	Restaurant	RM New Rahayu	Jl. Raya Banjarsari No.KM.8
+-7.74470	113.14737	10	Indomaret	Indomaret	Jalan Raya Banjarsari 2
+-7.74477	113.14570	2	Restaurant	Warung Kencur	Jalan Raya Probolinggo-Tongas
+-7.74524	113.13799	5	Shop	Grosir Abaya Ummah	Jl. Masjid Assyuhada, RT.31/RW.05
+-7.74527	113.14830	9	Shop	Bilfiq Cell	Jl. Raya Banjarsari No.139, RT.5/RW.1
+-7.74584	113.15042	22	Cafe	Warung kopi ketan IDOLA	Jl. RayaTongas
+-7.74599	113.15058	1	Mosque	Masjid Raudlatulmutaqin	Pantura, Jl. Raya Lemahkembar Gg. Masjid
+-7.74613	113.15108	71	Travel	Bromo Executive	probolinggo
+-7.74633	113.15112	28	Travel	CV Mitra Anda Transport & Rental Mobil	Jl. Baitussalam Desa Jangur Kec Sumberasih
+-7.74633	113.15112	34	Other places	Mitra Sunatan	Dusun Timur II Desa Muneng Kidul Kecamatan Sumberasih
+-7.74633	113.15112	35	Travel	Gili Ketapang Jatim Snorkeling	Trip gili probolinggo RT 01 / RW 01 kec, sumberasih
+-7.74633	113.15112	47	Other places	SMP Darul Akhlaq	Kramat, RT.1/RW.8, Tengah, Ambulu, Kec. Sumberasih
+-7.74633	113.15112	51	Other places	SMP Negeri 1	Jalan Suroyo
+-7.74665	113.14983	17	School	MTs Nahdlatul Ulama	Probolinggo
+-7.74695	113.15444	40	Other places	Kali Bibis (vattendrag i Indonesien, Jawa Timur, lat -7,75, long 113,1	Probolinggo
+-7.74736	113.10941	30	Other places	PT Manunggal Indowood Investindo	Jl. Raya Lumbang
+-7.74736	113.15488	2	Shop	Pegon Antik	Jl. Raya Lemahkembar
+-7.74736	113.15494	54	Other places	SMK Negeri 1 Sumberasih Bisa	Probolinggo
+-7.74742	113.15473	5	Hotel	goya.hotel	Jl Raya lemahkembar sumberasih probolinggo
+-7.74742	113.15473	71	Travel	Bromo Executive	probolinggo
+-7.74757	113.15578	26	Hotel	Bromo Indah	Jalan Raya Bayeman KM 10
+-7.74765	113.13968	38	Other places	Ponpes Sirojul Ulum Banjar Sari Probolinggo	Blobo Banjar Sari sumberasih Probolinggo
+-7.74769	113.15632	1	Hotel	Goya Hotel Probolinggo	Jl. Raya Panglima Sudirman
+-7.74777	113.15585	7	Hotel	Hotel Panorama Probolinggo	Jalan Pessanggrahan 50
+-7.74789	113.17112	26	Restaurant	Waroeng Kencur Probolinggo	Jalan raya banjarsari probolinggo
+-7.74795	113.17931	12	Beach	Pesisir Ketapang Kota Probolinggo	Probolinggo
+-7.74822	113.15776	35	Mosque	Masjid Al Qodiri	Parus, Lemahkembar
+-7.74874	113.16117	31	Other places	SD Pesisir 1	Jalan Soekarno-Hatta
+-7.74879	113.16198	3	Hotel	Ayeng Mandiri Hotel	Jl. Raya Pesisir No. 999, Ketapang, Sumberasih, Kademangan
+-7.74880	113.17249	31	Other places	Smks Zaman Hudi	LEMAH KEMBAR, SUMBERASIH PROBOLINGGO
+-7.74906	113.19887	38	Sport	PT. Bahari Trans Logistik	Jl. Anggrek No.99
+-7.74929	113.16087	28	Church	GKJW Probolinggo	Jalan Cipto Mangun Kusumo
+-7.74930	113.16064	22	Hotel	goya.hotel	Jl Raya lemahkembar sumberasih probolinggo
+-7.74935	113.19617	27	Travel	Komplek Pergudangan dan Garasi Truk PGM	Jl. Anggrek No.11
+-7.74937	113.16462	13	Restaurant	Warung Elok	Jl. Raya Pesisir Km.5, RT.18/RW.3
+-7.74952	113.14360	39	Park	Warnet Villa	Probolinggo
+-7.74954	113.19665	15	Travel	Prolink Trans	Jl. Anggrek, RT.02/RW.03
+-7.74962	113.15617	18	Hospital	Puskesmas Sumberasih	Jalan Raya Sumberasih
+-7.74975	113.16376	31	Church	Musala Safinatun Najah	Probolinggo
+-7.74987	113.15650	9	Restaurant	Rumah Makan Elok	Jl. Brawijaya, RT.4/RW.4
+-7.75002	113.19452	45	Other places	PT Tjiwulan Putra Mandiri - Cab. Probolinggo	Jalan Anggrek 8
+-7.75005	113.19460	34	Cafe	Rujak Erok-erok	Jalan Anggrek 8
+-7.75010	113.15120	5	School	Sma Negeri 1 Sumberasih	JL.RAYA SUMBERASIH-SURABAYA KM 8
+-7.75022	113.19390	40	Other places	PT. Unirama Duta Niaga - Depo Probolinggo	Probolinggo
+-7.75033	113.17398	49	Other places	Bentala Windu. PT	Jalan Raya Banjar Sari,Karangrejo,Banyuwangi
+-7.75035	113.16965	7	Shop	Sumber Jaya Furniture	Jalan Raya Bromo 88
+-7.75042	113.19437	6	Hotel	Rumah Singgah	Jl. Anggrek No.2A
+-7.75047	113.16964	33	Car and motorbike	Bengkel mobil probolinggo	Jalan Mentor 13
+-7.75049	113.17164	29	Restaurant	Pizza Hut Jember	Probolinggo
+-7.75073	113.17154	5	Alfamart	Alfamart Raya Pesisir	Jl. Raya Pesisir, RT.005/RW.00
+-7.75094	113.15662	15	School	Smkn 1 Sumberasih	JL. BRAWIJAYA 78 SUMBERASIH
+-7.75094	113.15662	16	School	SMP Negeri 1 Sumberasih	Jl. Brawijaya No.78
+-7.75107	113.19464	12	Hotel	OYO 1639 Penginapan Anggrek Syariah 1	Jl. Anggrek, Probolinggo
+-7.75112	113.17232	11	Restaurant	Sari Rawon Probolinggo	Jalan Soekarno Hatta, Probolinggo
+-7.75127	113.19724	31	Beauty and barber	Griya Rias & Salon Sekar Flamboyan	Jl. Flamboyan No.38
+-7.75138	113.16985	21	Mosque	Masjid Assyiddiq	Probolinggo
+-7.75157	113.17522	9	Shop	Iyondak Store	Jl. Raya Pesisir
+-7.75176	113.17042	23	Hotel	Hadi's Homestay	Jalan Raya Bromo-Ketapang
+-7.75180	113.19523	31	Other places	DNZ Undangan Souvenir	Jl. Flamboyan 1 No.39
+-7.75183	113.15687	16	School	Smkn 1 Sumberasih	Jalan Brawijaya 23
+-7.75185	113.17499	21	Restaurant	Waroeng Kaja Pedas	Probolinggo
+-7.75194	113.17652	33	Other places	Sriwijaya Toko	Jalan Panglima Sudirman, Pasar Gotong Royong 6
+-7.75204	113.17749	24	Shop	Pusat oleh2 khas Probolinggo, Pelangi sari	Jalan Raya Tongas, Probolinggo, Jatim
+-7.75208	113.17767	5	Restaurant	Pusat Oleh-Oleh Ketapang Probolinggo	Probolinggo
+-7.75208	113.17885	37	Travel	Halte Bis Ketapang	Jl Ketapang
+-7.75209	113.17308	8	Beach	Pesisir Ketapang Kota Probolinggo	Probolinggo
+-7.75217	113.17761	4	Cafe	"Warung Kopi Bang Jack "Sehat Tentrem" Ketapang"	Jalan Soekarno Hatta 51
+-7.75217	113.17869	29	Other places	Pos Polisi Ketapang Kota Probolinggo	Jalan Soekarno Hatta
+-7.75222	113.17812	8	Shop	Daiken Indonesia PT	Jalan Rembang Industri II/5
+-7.75231	113.19751	29	Cafe	Rumah Milan	Jalan Flamboyan 55
+-7.75231	113.19751	64	Other places	Kos-kosan di Probolinggo	Jalan Flamboyan 33
+-7.75236	113.15211	37	School	RA Tarbiyatul Ihsan	LEMAH KEMBAR KEC. SUMBERASIH KAB. PROBOLINGGO
+-7.75238	113.15186	42	Other places	Ponpes Bani Rancang	Probolinggo
+-7.75244	113.17950	36	Travel	Mahrus Tour and Travel	Jl. Soekarno - Hatta No.51
+-7.75244	113.18091	14	Market	Pembibitan "Bibit Probolinggo"	Jalan Soekarno Hatta GG Nelayan Rt07 Rw01
+-7.75246	113.19667	9	School	TK Al Ikhlas	Jl. Flamboyan 1 No.11, 67221
+-7.75247	113.17918	13	Car and motorbike	Honda Probolinggo	Probolinggo
+-7.75247	113.17918	16	Car and motorbike	Dealer Mitsubishi Probolinggo	Probolinggo
+-7.75249	113.17604	38	Health	BPM Sri Wahyuningsih	Jl. Krakatau Gg. I No.15
+-7.75252	113.13270	14	Restaurant	Bakul Nufus	sumendi polay
+-7.75256	113.16639	7	Shop	Kios Blue Dragon's	Perum Pesisir Permai
+-7.75264	113.13255	2	School	Ponpes. Al-Hady Wal-Mushfiyah	Bayeman Pojok Tongas
+-7.75264	113.13567	62	Other places	Bengkel Las Andika Jaya	Probolinggo
+-7.75266	113.13313	24	Mosque	Masjid Roudhotul Hikmah Sumendi Polay	Probolinggo
+-7.75284	113.19134	69	Other places	Arieniss Modiste	Gang Sumber Penang
+-7.75293	113.17857	20	Restaurant	Pasar Ketapang	Jl. Raya Bromo No.6
+-7.75297	113.19337	50	Other places	JNE Probolinggo	Jl. Anggrek No.4
+-7.75302	113.17648	26	Health	Bekam Sinergi Probolinggo	Jalan Krakatau 4
+-7.75319	113.18568	13	Mosque	Masjid Tiban Babus Salam	Jl. Soekarno - Hatta
+-7.75325	113.18764	35	Other places	SD Negeri 04 Sukabumi	Jalan Soekarno-Hatta 72
+-7.75330	113.18240	12	Car and motorbike	SUN STAR MOTOR, PT	JL. SOEKARNO - HATTA NO. 83
+-7.75331	113.18748	34	Other places	ESL Express CAB Probolinggo	Jalan Soekarno Hatta 39
+-7.75332	113.18864	70	Other places	Kedai Soto Kwali	Jalan Soekarno Hatta 40
+-7.75336	113.18234	29	Other places	Mitsubishi Probolinggo PC	Probolinggo
+-7.75337	113.18761	45	Car and motorbike	Beny Hartanto	jalan Soekarno-Hatta no 83
+-7.75337	113.18761	48	Other places	Info Mitsubishi Jatim	Jalan Soekarno Hatta 83
+-7.75338	113.19140	27	Shop	Toko bunga/karangan bunga probolinggo 24 jam	Probolinggo
+-7.75338	113.19140	52	Travel	Gili of ketapang	Probolinggo
+-7.75342	113.18312	35	School	SDN Ketapang 1	Jl. Soekarno - Hatta No.83
+-7.75343	113.19868	6	Mosque	Masjid LDII	Jalan Soekarno Hatta
+-7.75352	113.18499	73	Other places	Historya	kademangan
+-7.75353	113.19225	30	Other places	Radar Bromo	Jalan Soekarno Hatta 98
+-7.75357	113.19108	13	School	SDN Pilang 2	Jalan Soekarno Hatta 91
+-7.75362	113.18548	27	Restaurant	Aneka Food Tatarasa Industri	Jalan Raya Soekarno - Hatta 38
+-7.75364	113.18555	34	Restaurant	Cahaya Minang Masakan Padang	Jl. Soekarno - Hatta No.50
+-7.75364	113.19813	38	Other places	Bromo Fishing	Jalan Soekarno Hatta 98
+-7.75365	113.18548	71	Other places	yamaha proling	jl pahlawan _ pojokan cokro
+-7.75365	113.19801	72	Other places	Wijaya 77 Aluminium	Jalan Soekarno-Hatta 02
+-7.75371	113.19707	66	Other places	Uniq rose custom	Jalan Soekarno Hatta 148
+-7.75373	113.19804	0	Car and motorbike	Honda Lestari Probolinggo	Jalan Soekarno Hatta 41
+-7.75373	113.19804	42	Other places	Nuzul Honda Probolinggo	Jalan Soekarno Hatta 41
+-7.75373	113.19804	50	Other places	Icha Ayu	Probolinggo
+-7.75374	113.16582	16	Government office	Kantor Desa Pesisir	Probolinggo
+-7.75374	113.17883	38	Other places	MI NU Hidayatul Ula	Jl. Tidar
+-7.75374	113.18851	41	Car and motorbike	Daihatsu	Jalan Soekarno Hatta 49
+-7.75375	113.19887	20	Car and motorbike	Joko Indomobil Nissan Probolinggo	Jalan Soekarno Hatta 170
+-7.75377	113.18797	44	Travel	Java Bromo Adventure	jln.Ikan tongkol III / 25
+-7.75378	113.17786	14	Restaurant	Bawangan Bromo Resto	Jalan Raya Bromo 119
+-7.75379	113.18707	9	School	SD Negeri 01 Pilang	Jalan Soekarno Hatta 56
+-7.75380	113.18861	52	Other places	Bali Prima Travel	Jl. Soekarno - Hatta No.66
+-7.75380	113.19801	29	Restaurant	Sumber Hidup Rumah Makan	Jalan Soekarno Hatta 20
+-7.75380	113.19928	53	Other places	Kelurahan Pilang	Jalan Soekarno Hatta
+-7.75382	113.19495	14	Bank	BTN Cab Probolinggo Cs_O83830504479	Jl.Soekarno Hatta
+-7.75383	113.18141	57	Travel	Syailendra Vakansi	Jalan Raung No.64, RT.5/RW.2
+-7.75383	113.19920	44	Car and motorbike	Jolo Abadi PT	Jalan Soekarno Hatta 44-46
+-7.75384	113.19363	25	Shop	Grosir Jilbab	Jalan Soekarno Hatta 126
+-7.75385	113.19867	27	Restaurant	Rumah Makan Favorit Rakyat	👨‍🍳 Jln Soekarno Hatta No 265 Kota Probolinggo Depan Taman M
+-7.75386	113.19652	36	Bank	BRI Unit Ketapang	Jl. Soekarno - Hatta
+-7.75386	113.19662	41	Restaurant	Rumah Makan Madina	Jalan Soekarno-Hatta 45
+-7.75388	113.19496	3	Cafe	Homeland Cafe and Eatery	Probolinggo
+-7.75388	113.19756	1	Car and motorbike	Sun Star Motor Pt	Jalan Sukarno Hatta 70
+-7.75391	113.19357	29	Other places	Pos Polisi Pilang	No Jl. Soekarno - Hatta No.137
+-7.75391	113.19790	3	Restaurant	Bakso Eddy Probolinggo	Jl. Soekarno - Hatta No.158A
+-7.75391	113.19953	23	Cafe	Cafe La_Tangkring	Kantor, Jalan Soekarno Hatta 55
+-7.75392	113.17949	50	Other places	Pondok Pesantren Assanusiyah	Jl. Tidar No.38
+-7.75392	113.19720	-21	Indomaret	Indomaret	Jalan Soekarno Hatta
+-7.75393	113.19705	2	Restaurant	Bakso Probolinggo	Jalan Soekarno Hatta 144
+-7.75394	113.19011	30	Other places	Sun Star Motor Probolinggo CV	Jalan Soekarno Hatta 81
+-7.75394	113.19011	69	Car and motorbike	Wawan Mutsubishi	Jalan Soekarno Hatta 81
+-7.75394	113.19011	71	Car and motorbike	Desinta Mitsubishi Probolinggo	Jalan Soekarno Hatta 81
+-7.75394	113.19278	53	Other places	Taman makam pahlawan	Probolinggo
+-7.75394	113.19793	6	Government office	Kelurahan Ketapang	Jalan Soekarno Hatta 59
+-7.75395	113.19655	7	Shop	Pasar Umbul Probolinggo	Jl. Soekarno - Hatta
+-7.75395	113.19680	42	Restaurant	Lalapan E-Coh	Jalan Soekarno Hatta
+-7.75398	113.18239	10	Shop	Mitsubishi Probolinggo	Probolinggo
+-7.75398	113.19688	4	Restaurant	Lapis Kukus Tugu Malang	Jl. Soekarno - Hatta No.152
+-7.75399	113.17938	13	Mosque	Masjid Karimul Ihsan	Jl. Tidar
+-7.75399	113.19366	20	Restaurant	Rumah Makan Masakan Padang	Jalan Soekarno Hatta
+-7.75400	113.19226	31	Cafe	Kopi cak wi	Jl. Soekarno - Hatta No.96
+-7.75400	113.19443	10	Restaurant	Sopduren Bromo_Probolinggo	Jl. Soekarno Hatta Pilang
+-7.75401	113.19623	33	Other places	UPT Dinas Pendidikan Kecamatan Ponorogo	Jalan Soekarno - Hatta 80
+-7.75402	113.17817	38	Other places	Polsek Kademangan	Jalan Raya Bromo No. 14, Ds. Ketapang, Kec. Kademangan
+-7.75403	113.19695	44	Restaurant	Tahu Iga Probolinggo	Jalan Soekarno Hatta, Sukabumi
+-7.75403	113.19949	13	Park	Taman Manula Probolinggo	Pijat Refleksi Taman Manula Probolinggo
+-7.75404	113.19415	32	Other places	Kantor Pos Pilang	Jl. Soekarno - Hatta No.110
+-7.75405	113.19425	14	Car and motorbike	Planet Ban Soekarno Hatta Pilang	Jl. Soekarno Hatta Rt 3 Rw 2,Kec.Kademangan
+-7.75405	113.19463	45	Other places	TK Masyithoh Probolinggo	Probolinggo
+-7.75405	113.19759	47	Other places	Kantor Kepala Pertanahan Kabupaten Probolinggo	Jalan Soekarno Hatta 28
+-7.75408	113.19527	14	Car and motorbike	NICO Yamaha probolinggo	Jalan Soekarno Hatta 249
+-7.75410	113.19493	7	Restaurant	Mie Kober Probolinggo	Jl. Soekarno - Hatta No.247
+-7.75410	113.19518	27	Bank	BTN KCP Probolinggo	Jl. Soekarno - Hatta Ruko No.249 Blk D-E
+-7.75410	113.19938	28	Car and motorbike	Dealer Nissan	Jalan Sukarno Hatta 165
+-7.75412	113.19414	28	Shop	RAJA ES	Jalan Soekarno Hatta 110
+-7.75412	113.19687	4	School	MAN 2 Kota Probolinggo	Jl. Soekarno - Hatta No.255
+-7.75413	113.19769	40	Government office	TK Hudaya	Jalan Soekarno Hatta 255
+-7.75414	113.19775	15	Government office	UPTD Dipenda Jatim Probolinggo	Jalan Soekarno Hatta 135
+-7.75415	113.19484	23	Restaurant	HQQ Pizza	Jl. Soekarno - Hatta No.159
+-7.75416	113.19772	52	Car and motorbike	Metha Honda Probolinggo	Jalan Soekarno Hatta 41
+-7.75417	113.18016	65	Other places	Puspita Catering	Jl. Kelud Gg. IV No.94
+-7.75417	113.18829	46	Other places	Servis Elektronik Probolinggo	Jalan KH Abdurrahman Wahid 15
+-7.75417	113.18856	49	Travel	Bromo lava travel	Jl. Ijen Jl. Citarum Gg. I, RT.2/RW1
+-7.75417	113.19521	3	Car and motorbike	Yamaha SIP Soetta	Jalan Soekarno - Hatta ruko No.249, sebelah BTN
+-7.75418	113.19801	41	Other places	PT. Eratex Djaja	Jl. Soekarno - Hatta No.23
+-7.75427	113.19631	3	School	SMA Negeri 1 Probolinggo	Jl. Soekarno - Hatta No.137
+-7.75428	113.19988	27	Health	Labkesling Probolinggo	Jalan Soekarno Hatta 271
+-7.75430	113.19769	29	Restaurant	Pusat Kuliner Ikan Asap Kota Probolinggo	Jalan Soekarno Hatta.137, Pilang, Kademangan
+-7.75431	113.19839	69	Other places	Berbagi Info	Jalan Soekarno Hatta 23
+-7.75432	113.10622	36	Mosque	Masjid Al Abror	Blk. Danungan Selatan, Wringinanom
+-7.75444	113.19671	67	Other places	lkspahlawan probolinggo	Jalan Soekarno Hatta 162
+-7.75444	113.19675	16	Car and motorbike	Wodhy Sip	Jalan Soekarno Hatta 165
+-7.75445	113.19557	18	Government office	BPBD Kab. Probolinggo	Probolinggo
+-7.75452	113.19616	1	School	SPACE 9 SMAN 1 Probolinggo	Jalan Sukarno Hatta 99
+-7.75453	113.17742	47	Other places	Ferdi repair phone center	Jalan Raya Bromo 28
+-7.75453	113.17742	52	Other places	Ruang Raya	Jalan Perumahan Bromo 25
+-7.75454	113.17782	36	Other places	Yaruthab	Jl. Raya Bromo No. 23 (sebelah Kedai HW) Kel. Ketapang Kec
+-7.75456	113.19331	14	Restaurant	Warkop Guyub ATS	Jalan Brantas 04
+-7.75457	113.19473	53	Other places	Percetakan ahmadewi	Jl. Citarum Gg. I
+-7.75461	113.17942	30	Other places	SDN Ketapang 2 Probolinggo	Jalan Krakatau 3
+-7.75462	113.19626	6	School	SPACE 9 SMAN 1 Probolinggo	Jalan Sukarno Hatta 99
+-7.75468	113.18127	9	Restaurant	Dapur BB	Jl. Wilis No.19
+-7.75471	113.19112	43	Restaurant	Kreator Penjual arang	Jalan Tangkuban Perahu 14
+-7.75476	113.17783	6	Minimarket	Toko Bagus	Jl. Raya Bromo No.24
+-7.75486	113.19319	60	Beauty and barber	Potong Rambut Purnama	Jl. Brantas, RT.02/RW.04
+-7.75494	113.17453	50	Other places	PLTU Paiton 9	Jalan Raya Surabaya - Situbondo
+-7.75498	113.19469	5	Mosque	Masjid Al Istiqomah	Jl. Citarum Gg. III No.12c
+-7.75512	113.19423	38	Restaurant	Lion Parcel Citarum Probolinggo	Ruang 2, Jl. Citarum Gg. II No.3, RT.4/RW.3
+-7.75514	113.19424	47	Shop	WiloShop018	Jl. Citarum Kav. II no. 3, RT.4/RW.3
+-7.75518	113.19074	32	Hotel	Rumah Anggrek Syariah	RedDoorz Syariah @, Jl. Tangkuban Prahu Jl. Raya Panglima Su
+-7.75523	113.19962	3	School	SMP Negeri 10 Probolinggo	Jalan Soekarno Hatta 263
+-7.75531	113.18237	3	Hotel	Ponpes Riyadlus Sholihin	Jalan Lawu 19
+-7.75550	113.17764	5	Government office	Badan Pusat Statistik Kota Probolinggo	Jalan Raya Bromo 32
+-7.75556	113.17737	4	Restaurant	Rocket Chicken Probolinggo	Jl. Raya Bromo No.33
+-7.75564	113.19103	9	Mosque	Masjid Nurul Huda	Jl. Tangkuban Perahu
+-7.75567	113.17731	1	Shop	Toko Besi Bangun Karya	Wa: O&2I5OOO2&I, Jl. Raya Bromo No.33
+-7.75569	113.18222	43	Other places	Kantor Pusat PP Riyadlus Sholihin	Probolinggo
+-7.75570	113.19127	47	Other places	TK Masyithoh Probolinggo	Probolinggo
+-7.75575	113.17748	21	Hotel	Hadi's Homestay	Jl. Raya Bromo, RT.02/RW.02
+-7.75577	113.17751	30	Other places	Graoano Jersey Probolinggo	Jl. Raya Bromo No.33
+-7.75584	113.17719	6	Indomaret	Indomaret	Jalan Raya Bromo 1
+-7.75588	113.17622	29	Shop	Swalayan89.kebutuhanpokok	Jalan Argopuro II 23
+-7.75596	113.17356	49	Other places	Cv. Aira Trans	Perumahan Kopian Barat A7
+-7.75598	113.17570	7	Cafe	Perumahan Kopian Indah RT01	RT 01 - RW 04. Kel.Ketapang, Kec. Kademangan
+-7.75598	113.18163	19	School	SMK Raudlatul Malikiyah	Jl. Lawu No.39
+-7.75600	113.19543	8	School	Madrasah Tsanawiyah Negeri Probolinggo	Jalan Perumahan Kentangan Citarum IV 28
+-7.75602	113.18183	25	Other places	MA Riyadlus Sholihin	Jl. Soekarno - Hatta
+-7.75605	113.17626	64	Other places	Professor Thai Tea	Jl. Argopuro
+-7.75606	113.17673	38	Travel	Senorkling gili ketapang	Desa Gili Ketapang
+-7.75608	113.17672	30	Travel	Gili Ketapang snorkling adventure	Gili Ketapang, Kec. Sumberasih, Kabupaten Probolinggo
+-7.75608	113.17672	34	Other places	wisata gili ketapang	Pulau Gili Ketapang, Probolinggo, Jawa Timur
+-7.75608	113.17672	35	Travel	Wisata pulau giliketapang	Pulau gili ketapang
+-7.75609	113.17662	71	Car and motorbike	Sinar KM	Jl. Krajan Baru No.54
+-7.75610	113.19594	34	Restaurant	Zahrony	Jalan Citarum
+-7.75614	113.19058	9	Shop	Rumah Ketjil Ara	Jl. Kerinci
+-7.75620	113.17718	28	Shop	Tadatodays	Jalan Raya Bromo-Depan Pasar Ketapang Kota Probolinggo
+-7.75622	113.17782	52	Other places	Pondok Pesantren Darus Sholihin, JL. Raya Bromo	Probolinggo, Jalan Raya Bromo, Lumbang, Indonesia
+-7.75627	113.17712	24	Cafe	Cafe Kopas	Jl. Raya Bromo No.1a
+-7.75627	113.17841	10	School	SD Negeri 02 Ketapang	Jalan Krakatau 3
+-7.75627	113.17959	70	Other places	Satchiku terapi	Jalan Kelud 21
+-7.75627	113.17959	71	Other places	50:50	Jalan Kelud 21
+-7.75628	113.17580	67	Other places	Karang Kitri Kopian	Jalan Argopuro I 4
+-7.75642	113.17731	31	Other places	Puskesmas Ketapang	Jl. Raya Bromo No.1b
+-7.75642	113.17820	44	Car and motorbike	Uwinfly Kraksaan Probolinggo	Jalan KH Abdurrahman Wahid 4
+-7.75643	113.19252	42	Other places	Perumahan Pilang Permai	Jl. Brantas
+-7.75646	113.17905	32	Restaurant	RM Saragi Ikan Bakar Goreng	Jalan Raya Sumber 3
+-7.75651	113.17567	72	Other places	CV. Briefcom	Jl. Argopuro I No.10
+-7.75651	113.19550	25	Restaurant	Bakso Tenes Kikil Pak Noto	Jl. Citarum
+-7.75657	113.17464	53	Other places	Servis gitar bang harry Probolinggo	Jalan Argopuro VIII 1
+-7.75657	113.19296	30	Other places	Kantor DPC PDIP Kota Probolinggo	Jl. Brantas
+-7.75658	113.17389	61	Travel	samsbromo	Jalan Argopuro V 10b
+-7.75661	113.19488	46	Other places	GESIT Express Probolinggo	Jalan Citarum II 3
+-7.75663	113.19430	19	Hotel	Happy Volcano Backpacker Dorm	Jalan Citarum Gang 3 74
+-7.75665	113.17565	7	Park	Cikasur, Argopuro	Argopuro
+-7.75670	113.17695	45	Car and motorbike	Metro Motor	Jl. Raya Bromo No.20
+-7.75674	113.19543	1	Pharmacy	Apotek Citarum	Jalan Citarum 15
+-7.75678	113.19487	46	Shop	Aneka Plastik Putro Digo	3 No, Jl. Citarum 44-45
+-7.75686	113.18078	34	Hotel	Griya Kost Bougenville	Jl. Kh. Abdurrahman Wahid, RT.3/RW.2
+-7.75690	113.19495	67	Other places	Chandra Ageng Prihatmaja	Jalan Citarum Gang 3 5
+-7.75693	113.17313	35	Shop	Anggrek Syakira Orchid Galery	Blok B24
+-7.75695	113.17426	26	Health	Bekam Sinergi Probolinggo	Jalan Krakatau 4
+-7.75696	113.13934	57	Car and motorbike	Bengkel Motor Bang Kodir	RT.02/RW.03
+-7.75698	113.17703	59	Travel	Bromo Green Tourism	Jl. Raya Bromo No.Kav.No.14-15
+-7.75703	113.19248	45	Other places	de Amarylis Garden	Jl. Brantas
+-7.75704	113.17560	51	Other places	Laundry Karpet, Sofa, Springbed Probolinggo	Jalan Argopuro I 18
+-7.75705	113.17650	14	Hotel	Hotel Nadia	Jalan Raya Bromo 100
+-7.75708	113.17455	66	Other places	Servis Gitar Probolinggo	Jl. Argopuro VIII No.1
+-7.75713	113.17537	37	Other places	Azza Property	Jl.Barito kelurahan Kareng Lor Kota Probolinggo
+-7.75729	113.17694	31	Cafe	IND Coffee and Tea	Jl. Raya Bromo No.3
+-7.75740	113.17371	7	Hotel	Homestay Kopian Syariah	Jl. Argopuro XI No.41
+-7.75741	113.17765	4	Pharmacy	Bromo Apotik	Jalan Raya Bromo 21
+-7.75744	113.17281	9	Shop	Butik Aura	Perum Kopian Barat, Jl. Argopuro No.1
+-7.75744	113.17720	33	Other places	SMP Negeri 1 Sukapura	Jalan Raya Bromo 168
+-7.75755	113.17702	35	School	SDN Ketapang 3	Jl. Raya Bromo No.4
+-7.75765	113.18455	63	Other places	Pro Futsal	Probolinggo
+-7.75766	113.12455	36	Mosque	Masjid At Taubah Sumendi	Barat
+-7.75766	113.14153	28	Beauty and barber	Nila Probolinggo	Jl. Ambulu Krajan, RT.01/RW.05
+-7.75770	113.17613	56	Other places	Sekolah Menengah Pertama Negeri 2 Sukapura	Jalan Raya Bromo 23
+-7.75774	113.17876	43	Other places	Perumahan Bromo Permai, Probolinggo	Probolinggo
+-7.75777	113.19957	11	School	Pondok Pesantren Al-Manshuri	Jalan Supriadi 4
+-7.75790	113.10586	49	Other places	MI Hidayatul Falah	Dusun Prisen RT 019 RW 003 Desa Wringinanom Kecamatan Tongas
+-7.75791	113.17374	26	Other places	Harum Laundry and Dry Cleaning	Perumahan Kopian Indah, Jl. Argopuro Gang 18 No.Kav 5
+-7.75798	113.18923	36	Cafe	Warung Biyan	Jl. Kh. Abdurrahman Wahid No.Kav. 4
+-7.75800	113.17416	44	Other places	Perum Kopian GG XVI	Jl. Argopuro XVI No.3
+-7.75807	113.18983	22	Cafe	Rujak Es Krim Dan Bakso Bakar H2MA	Probolinggo
+-7.75809	113.19005	65	Other places	Ksb Group	Jl. Kh. Abdurrahman Wahid
+-7.75811	113.19016	5	Restaurant	Toko Mosafir	Jl. Kh. Abdurrahman Wahid No.8 & 9
+-7.75812	113.17657	9	Restaurant	Es Dalgona Boba	depan kantor bina marga, Jl. Raya Bromo No.23
+-7.75819	113.17540	9	Cafe	Dapoer Mamin	Jl. Argopuro XIV No.6A
+-7.75824	113.18967	42	Car and motorbike	LENT Automodified	Jl. Kerinci No.8
+-7.75825	113.14032	23	Shop	IMA HEEJAB	Jl. Ambulu Krajan, RT.01/RW.04
+-7.75828	113.17680	54	Travel	Rama Travel Agent	Jalan Raya Bromo 234
+-7.75829	113.19113	35	School	Sekolah Dasar Negeri Wiroborang	Jalan Abd Rahman 37
+-7.75839	113.18732	35	Other places	Wira Karya	JL. Kelud No.Iv/ 94, RT.005/RW.002
+-7.75841	113.19518	9	Restaurant	Mie Nggobyoossss	Jl. Citarum, RT.4/RW.4
+-7.75846	113.19290	16	Restaurant	Warung Mbak Erlin	Jl. Supriadi, RT.03/RW.05
+-7.75856	113.19701	10	Shop	Inet Cell	Jl. Supriadi, RT.02/RW.09
+-7.75877	113.17631	56	Beauty and barber	Hasan Sofyan Salon	Jl. Raya Bromo, RT.11/RW.03
+-7.75877	113.18689	51	Other places	Perumahan Kerinci Asri Permai	Probolinggo
+-7.75877	113.19420	22	Car and motorbike	Samurai paint Probolinggo - Ade motor	Jalan Supriyadi 4
+-7.75880	113.19495	32	Other places	Mawar Premium Laundry	Jl. Supriadi No.3
+-7.75881	113.19579	30	Restaurant	Cak Doel Soto Ayam Kampung Khas Lamongan	Jl. Supriadi, RT.01/RW.02
+-7.75882	113.17616	52	Other places	Dewasnorkeling	jalan pelabuhan Tanjung tembaga Probolinggo\n
+-7.75895	113.19500	27	Pharmacy	Klinik Dokter Dian Damayanti	Jl. Citarum Gg. 5
+-7.75895	113.19514	29	Pharmacy	Klinik Pratama Dhamma	Jl. Citarum
+-7.75900	113.19520	16	Restaurant	Waroeng Ndeso Citarum	Jalan Citarum 2
+-7.75901	113.17261	36	Other places	Kampung Daur Ulang ReReRe	Perumahan kopian barat blok H-5
+-7.75902	113.17191	7	Cafe	Perumahan Kopian Indah RT01	RT 01 - RW 04. Kel.Ketapang, Kec. Kademangan
+-7.75910	113.19479	28	Government office	Lembaga Bimbingan Belajar Savira	Jalan Citarum 57
+-7.75912	113.19467	14	School	Madrasah Tsanawiyah Unggulan Tunas Bangsa	Jalan Citarum 57
+-7.75915	113.19502	54	Other places	MTS Unggulan Tunas Bangsa	Jl. Citarum No.17
+-7.75937	113.19221	35	Government office	Kantor Unit Pelaksana Teknis Pelatihan Kerja Dinas Tenaga Kerja Kota P	Jl. Brantas No.Km.01
+-7.75958	113.17339	3	Hotel	Misran Homestay	Jl. Argopuro XVII No.15
+-7.75965	113.19206	53	Other places	Balai Latihan Kerja Kota Probolinggo	Jalan Brantas
+-7.75967	113.19481	22	School	Imtiyaz Insan Mulia	Gg. Menang No.Kav.03
+-7.75977	113.19423	37	Government office	Perum Citarum Indah 2	Jl. Citarum
+-7.75978	113.19653	70	Travel	Bromo Ijen Travel ID	Gg. Gerilya No.12
+-7.75983	113.17599	59	Car and motorbike	Andi Motor	Jl. Raya Bromo No.25 A
+-7.75985	113.19264	13	Government office	Upt Blk Probolinggo	Probolinggo
+-7.75996	113.19495	34	School	Bromo Intermediate English & Toefl Training	Jalan Citarum 2
+-7.75999	113.19231	34	Government office	Satlantas Polres Probolinggo KOTA	Jalan Brantas 177
+-7.76007	113.17676	59	Other places	Arrokopi	Jl. Raya Bromo No.88
+-7.76016	113.17545	9	Sport	Indi Sports Club	Jl. Raya Bromo, RT.3/RW.1
+-7.76019	113.17524	48	Other places	Indi Futsal	Jalan Raya Bromo km 05
+-7.76019	113.19498	12	Government office	Perum. Griya Grand Citarum	Probolinggo
+-7.76024	113.17550	37	Cafe	Angkringan pak wali	Probolinggo
+-7.76037	113.17570	23	Restaurant	Warung Sate Gulai Barokah 2 Cak Sugali	Jalan Raya Bromo KM5
+-7.76040	113.17525	38	School	TK Mega Ceria	Jl. Raya Bromo
+-7.76043	113.17550	11	Mosque	Masjid Al Bukhori	Jalan Raya Bromo, Triwung Lor, Kademangan
+-7.76056	113.19229	38	Other places	Rimba Sempana, PT. -PROBOLINGGO	Jalan Brantas Km 1
+-7.76071	113.19148	28	Other places	PT Bromo Falcata Indonesia	Jl. Brantas No.KM.1
+-7.76081	113.17506	44	Travel	BROMO Caldera Adventure	Jalan Raya Bromo 102
+-7.76094	113.17523	1	Hotel	Bromo View Hotel	Jl. Raya Bromo No.Km, RW.05
+-7.76100	113.19156	14	Government office	Pemerintah Kota Probolinggo Kecamatan Kademangan	Jalan Brantas 247
+-7.76102	113.19155	28	Mosque	Masjid Al-Farisi	Jl. Brantas Kademangan
+-7.76105	113.17457	15	Hotel	Perum Pondok Indah Triwung Lor Probolinggo	Probolinggo
+-7.76114	113.19130	11	School	SD Negeri 02 Pohsangit Kidul	Jalan Brantas 175
+-7.76129	113.15459	30	Car and motorbike	Bengkel Berkah Motor	Jalan Mentor 13
+-7.76129	113.19191	48	Other places	Riva Garment. CV	Jalan Brantas, Km 3 No. 99
+-7.76134	113.11555	8	School	SD Negeri Banjaran	Banjaran, Wringinanom
+-7.76138	113.17696	8	School	SD Negeri 02 Triwung Lor	Jalan Merbabu 20
+-7.76139	113.19199	48	Other places	PT. Rajawali Inti	Jalan Brantas Km 1
+-7.76147	113.19202	48	Other places	Kantor Urusan Agama Kademangan	Jalan Brantas 49
+-7.76155	113.17523	50	Other places	HINO - Jawa Timur	Jalan Raya Bromo 58
+-7.76163	113.17486	19	Travel	Bromo Taxi Service Indonesia	Jalan Raya Bromo KM5
+-7.76163	113.17486	38	Other places	Rumah Undangan Mia	Jalan Raya Bromo KM5
+-7.76167	113.11749	42	Other places	Kali Sumbersoko	
+-7.76169	113.17518	47	Travel	Mahameru Transport Tour and Travel	Jl. Raya Bromo No.512
+-7.76170	113.17493	9	Hotel	Lava Lava Hotel & Resto	Jl. Raya Bromo No.km 5
+-7.76172	113.17496	17	Park	Mt. Bromo	Probolinggo
+-7.76176	113.17697	57	Other places	KampoengNetPS PROLINK	Jl. Merbabu, RT.5/RW.7
+-7.76184	113.17490	14	Hotel	Ucik Tengger	Jalan. Bromo 1
+-7.76192	113.17484	5	Restaurant	Warung Sate Gulai Barokah 2 Cak Sugali	Jalan Raya Bromo KM5
+-7.76192	113.17513	25	Restaurant	AyamBromo	Jalan Raya Bromo 77
+-7.76195	113.17435	1	Shop	Nurani Fashion Display	Jalan Arjuna II No. 6 Triwung Lor, Perum
+-7.76196	113.17470	1	Hotel	Hary's Homestay	Jalan Raya Bromo KM5
+-7.76201	113.17488	7	Hotel	Today's Homestay	Jl. Raya Bromo No.KM. 5
+-7.76208	113.19558	53	Other places	Lembaga Amil Zakat Imtiyaz	Gg. Menang No.Kav.03, Curahgrinting
+-7.76249	113.17469	15	Hotel	Hotel Nadia	Jalan Raya Bromo 100
+-7.76258	113.17462	4	Hotel	Hotel Moronyoto	Jl. Raya Bromo No.100 A
+-7.76261	113.19147	47	Other places	New Savina Music Studio	Jalan Brantas 76
+-7.76262	113.19145	42	Other places	PT. Pamolite Adhesive Industry	Jl. Brantas No.KM 01
+-7.76302	113.19059	36	Travel	Aa Ambar Computer Probolinggo	jl,ir soekarno Kel.pilang kec.kademangan kota.probolinggo
+-7.76306	113.19131	6	Restaurant	Pai Mart KKKP	Jl. Brantas No.Km. 1
+-7.76324	113.19121	71	Other places	HerbaNusa	Jl. Brantas, Pilang, Kec. Kademangan
+-7.76330	113.17444	50	Other places	Ksp Semarak Dana	Jalan Raya Bromo 25
+-7.76330	113.17444	70	Other places	Klinik Tong Fang	Jalan Raya Bromo 5
+-7.76330	113.17444	71	Other places	Herbaliasi	Jalan Raya Bromo 5
+-7.76330	113.17444	71	Other places	Wistoriya	Jalan Raya Bromo 5
+-7.76337	113.19378	58	Other places	Ud Maju Mandiri Succesindo	Jalan Citarum Perum Diva Dava 09
+-7.76337	113.19386	32	Other places	Apar Probolinggo	Perum, Jl. Diva Dava Residence Jl. Citarum No.09
+-7.76339	113.19381	39	Other places	Ud Maju Mandiri Succesindo	Jl. Citarum Perum Diva Dava No 09
+-7.76347	113.18930	65	Other places	Perusahaan Daerah Pertambangan	Jalan Kerinci 2
+-7.76350	113.19467	22	Mosque	Masjid Zulfikar	D'Sultan Regency, Jl. Citarum
+-7.76367	113.17081	62	Other places	Perumahan Bendi Asri	Probolinggo
+-7.76369	113.19508	54	Travel	Agen Sewa Jeep Wisata Bromo	D'Sultan Regency No.12, Curahgrinting, Kec. Kanigaran
+-7.76370	113.19560	45	Travel	Bromo Java Travel	D'Sultan Regency No.11
+-7.76392	113.19115	8	Shop	Sukses Makmur Abadi Jaya	Jl. Brantas No.62C
+-7.76393	113.17732	28	Beauty and barber	Master Stockist MSI Probolinggo	Jalan Merapi 102
+-7.76400	113.17448	39	Travel	Nakula tour & travel	Jalan Raya Bromo 86
+-7.76400	113.17448	68	Other places	Infly Networks	Jalan Raya Bromo 86
+-7.76403	113.19152	60	Other places	Coca-Cola Distribution Indonesia	Jalan Brantas 172
+-7.76405	113.17341	69	Car and motorbike	Setia Kawan	Probolinggo, Jalan Bromo -Ngadisari, Indonesia
+-7.76406	113.18737	47	Shop	Tas Make Up Pilang	Probolinggo
+-7.76409	113.17432	22	School	SDN Triwung Lor III	Jl. Raya Bromo No.86
+-7.76409	113.17722	39	Other places	Wisata Bromo Ceria	Jl. Merapi No.120, RT.09/RW.02
+-7.76417	113.17062	18	Restaurant	BenJay cafe	Jl. Bendi gg paradise
+-7.76417	113.19436	61	Other places	Puri Permata Residence	Jl. Citarum
+-7.76419	113.15007	8	School	SD Negeri 01 Ambulu	Jalan Ambulu
+-7.76437	113.17385	10	Bank	Koperasi Semarak Dana	no Jl. Raya Bromo No.28
+-7.76447	113.17730	46	Other places	MA Nurul Islam	Jl. Merapi No.103, RT.08/RW.02
+-7.76459	113.17399	29	Car and motorbike	Bintang Shop. Alat Otomotif dan Pertukangan. 085648382321 & 0856499383	Jalan Merapi 36
+-7.76463	113.15022	42	School	MTs Swasta Nurul Ulum	Jalan Masjid Al Barokah 9
+-7.76483	113.17033	54	Travel	NKRI Tour	Gg. Paradise Sejahtera
+-7.76497	113.19422	45	Restaurant	Dapur ABC	Probolinggo
+-7.76504	113.19090	49	Other places	Rusunawa Bayuangga	Probolinggo
+-7.76508	113.19086	68	Other places	Toko Grosiran	Jalan Brantas 9
+-7.76520	113.17393	14	Restaurant	Garden City Resto	Jl Raya Bromo
+-7.76536	113.19991	18	School	Kader Adiwiyata SMAN 2 Probolinggo	Jalan Ki Hajar Dewantara 1
+-7.76545	113.18992	55	Other places	CV Sinar Terang Putra Mandiri	Probolinggo
+-7.76572	113.17451	54	Other places	Kawah Bromo	Probolinggo
+-7.76582	113.15382	5	Minimarket	Fiqi Cell	Jl. Brawijaya, RT.09/RW.02
+-7.76584	113.19413	38	Government office	Maharani Ageng Residence	Probolinggo
+-7.76585	113.19073	52	Other places	PT Southern Marine Products	Jl. Brantas No.2
+-7.76588	113.19629	34	Other places	Griya Sehat Probolinggo	Blok E, New kartika Regency, Perum No.6, Triwung Lor, Kecama
+-7.76591	113.17442	36	Other places	Probolinggo Terminal Bus	Probolinggo
+-7.76595	113.19738	66	Other places	Pijat Bayi Zibaby	Griya Savira & DQ Regency, Jl. Citarum No.109
+-7.76597	113.17426	15	Restaurant	Depot 55 Terminal Bayuangga	Jl. Bromo Probolinggo
+-7.76600	113.17555	20	Beauty and barber	VO2Water	JL. MERAPI NO.3 DUSUN SUKUN, RT.10/RW.01
+-7.76604	113.17331	23	Shop	Pinggiran Terminal	Terminal banyuangga
+-7.76604	113.17446	68	Travel	Trans Bayuangga Rent Car & Motor Bike	Jl. Raya Bromo
+-7.76611	113.17445	34	Other places	Terminal Bayuangga , Probolinggo	Lorena Probolinggo, Jalan Raya Bromo 100A
+-7.76618	113.19022	40	Other places	Karoseri Dafi Putra	Probolinggo
+-7.76622	113.17449	26	Travel	Agen Toto Travel	Dalam Terminal Bayuangga Jl. Raya Bromo No.16 Kelurahan Stan
+-7.76647	113.17329	37	Travel	CV Mitra Probolinggo	Depan Terminal Bis Bayuangga, Jl. Raya Bromo No.11
+-7.76676	113.17352	48	Beauty and barber	Adhi Mellindo Salon	Jl. Merapi No.3
+-7.76679	113.17363	41	Restaurant	Chosyle	Jalan Merapi 10
+-7.76682	113.17433	16	Hotel	rayshaguesthouse.812	jln.merapi raya bromo triwung lor kec kademangan
+-7.76682	113.17433	17	Hotel	Happy House Probolinggo	Probolinggo
+-7.76684	113.17422	8	Shop	Day Art Batik	Jalan Merapi Triwung Lor Kec. Kademangan
+-7.76690	113.17444	34	Other places	Terapi Pijat Tradisional, Massage dan Bekam Probolinggo	Jl. Merapi No 27 Triwung Lor
+-7.76704	113.17643	6	School	Smp Nurul Islam Kota Probolinggo	Jalan Merapi 102
+-7.76708	113.17607	46	Restaurant	Distributor Madu Hutan dan Klanceng - Naturegift	Jl. Merapi No.24, Triwung Lor, Timur 67223
+-7.76725	113.17683	33	Other places	Henna Probolinggo	Jl. Merapi No.18
+-7.76734	113.17554	17	Hotel	Balqis GROUP BROMO - Sewa Villa , Jeep , Trail & Jaket	Jalan Raya Bromo 22
+-7.76737	113.17309	23	Sport	View Point Outdoor Equipment	Jl. Raya Bromo No.10
+-7.76740	113.17306	9	Restaurant	Depot Marinda	Jl. Raya Bromo No.1
+-7.76742	113.17502	20	Shop	Vo2 water	Jalan Merapi 3
+-7.76757	113.17578	43	Travel	CV Master Holiday Tour and Travel	Perum New Kartika Regency Jalan Merapi Blok B No. 11
+-7.76762	113.16209	14	School	Yayasan Al Ahsin	Jalan Kiai Ahsin Dusun Lori 11/03 Desa Sumurmati
+-7.76768	113.17780	54	Travel	Bromonesia Group	Jl. Merapi
+-7.76773	113.17399	20	Hotel	Raysha Guest House	Jl. Merapi
+-7.76775	113.17265	2	Government office	Pengadilan Agama Probolinggo	Jl. Raya Bromo No.KM. 7
+-7.76785	113.17477	12	Hotel	SPOT ON 91824 Rumah Kaloka Syariah	Jalan Merapi, Probolinggo, Jawa Timur, Indonesia, Probolingg
+-7.76786	113.17603	46	Other places	Perumahan New Kartika Regency	Perumahan New Kartika Regency, Jl. Merapi No.9
+-7.76788	113.19783	31	School	Pondok Pesantren Al-Badriyah	Jl. KH Hasim Mas No.80
+-7.76795	113.17562	33	Hotel	YS Guest House	Perum New Kartika Regency B-12
+-7.76800	113.19626	44	Travel	Mount Bromo Tour Agent	Curahgrinting Kanigaran
+-7.76815	113.17609	29	Travel	Pesona Bromo Tour Agency	Jl. Merapi
+-7.76822	113.17563	29	Other places	Griya Sehat Probolinggo	Perum New Kartika Regency Blok - C No - 17 Tri Wung Lor - Ka
+-7.76826	113.17570	34	Other places	Perum New Kartika Regency Probolinggo	Triwung Lor, Kecamatan Kademangan
+-7.76827	113.17570	25	Travel	Balqis Group Bromo - Paket Wisata Bromo	Perum New Kartika Regency Blok C No 17
+-7.76832	113.17387	34	Mosque	Masjid at taqwa triwung lor	Probolinggo
+-7.76833	113.17550	70	Other places	Bromo fotografer	Perumahan Kartika regency, Jl. Semeru
+-7.76837	113.17559	54	Other places	Sewa Kamera Probolinggo	Kurnia Kamera Probolinggo, Ketapang, Kademangan, Probolinggo
+-7.76837	113.17559	6	Cafe	Perumahan Kopian Indah RT01	RT 01 - RW 04. Kel.Ketapang, Kec. Kademangan
+-7.76850	113.15343	18	Hotel	Gibran's gili ketapang	pulau gili ketapang
+-7.76850	113.15343	30	Travel	Pulau gili ketapang	wisata gili ketapang jawa timur( sm)
+-7.76850	113.15343	47	Travel	Hayra Travel Agency	jl. singowongso no.81
+-7.76851	113.17445	68	Other places	Sarwa Property & Business	Jl. Merapi No.36, RT.12/RW.01
+-7.76853	113.17480	15	Hotel	New Kartika Regency Probolinggo	Probolinggo
+-7.76862	113.15523	31	Travel	Gili ketapang wisata	Gili ketapang
+-7.76862	113.15523	42	Travel	Wisatagiliketapang	Wisata Gili Ketapang | Rest Area KA_Snorkling
+-7.76867	113.17453	9	School	RADIOR Dirgantara Probolinggo	Perum Graha Harapan Indah, Jl. Merapi No.36, RT.12/RW.01
+-7.76873	113.19704	50	Other places	Pondok Gabriella	Perumahan Curah Ginting
+-7.76891	113.17457	27	Car and motorbike	Bintang Shop. Alat Otomotif dan Pertukangan. 085648382321 & 0856499383	Jalan Merapi 36
+-7.76892	113.17161	51	Other places	PT. WorldBridge Indo Jaya	Jl. Himalaya No.1B NO. 1, RT.001/RW.004
+-7.76893	113.16953	39	Other places	Lava Lava Hotel & Resto	Jln. Raya Bromo Km 5
+-7.76895	113.16749	14	School	SMK Negeri 3 Probolinggo	Probolinggo
+-7.76897	113.17429	31	Restaurant	Pecel Punten khas Blitar & Ricebowl hot	Jl. Merapi Perum Griya Harapan Indah No.46
+-7.76902	113.17080	7	Government office	RSUD Ar Rozy Kota Probolinggo	Jl. Prof. Dr. Hamka, Kel. Sumber Wetan, Kec. Kedopok
+-7.76906	113.17428	56	Other places	Perum Griya Harapan Indah I	Probolinggo
+-7.76907	113.17387	41	Other places	Aqiqah Probolinggo	Probolinggo
+-7.76908	113.19019	59	Other places	Perumahan Kademangan Asri	Jl. Brantas
+-7.76922	113.16938	6	Mosque	Musholla Al Ikhlas	Jl. Himalaya VII No.13
+-7.76939	113.19884	30	Cafe	Cafe Barito	Jl. Ki Hajar Dewantara, RT.02/RW.01
+-7.76947	113.17281	35	Other places	Smp Az - Zahir	Jalan Krajan 26
+-7.76970	113.19892	32	Other places	PKBM Hidayah	Jl. Ki Hajar Dewantara
+-7.76980	113.19028	32	Other places	HM Sampoerna Probolinggo	Jalan Brantas
+-7.76990	113.18879	43	Shop	Grosir Jilbab Paris	Jalan Arjuna II 6
+-7.77005	113.19027	55	Other places	Kantor HMS Probolinggo	Probolinggo
+-7.77020	113.17377	29	Other places	Pondok Triwung Community	Jl Sukun 143 Triwung Lor
+-7.77027	113.18954	40	Government office	Kecamatan Kademangan KOTA Probolinggo	Jalan Brantas 247
+-7.77030	113.17310	41	Travel	Probolinggo	Jalan Himalaya 8
+-7.77045	113.17371	18	Mosque	Masjid Raudlatul Muttaqin	Jalan Raya probolinggo
+-7.77056	113.17620	31	Mosque	Masjid Miftahul Khoirot Assulthon	Jl. KH. Sulthon Kel. Triwung Kidul Kec. Kademangan Kota Prob
+-7.77057	113.17651	5	Shop	Batik Manggur	Jl. KH. Sulthon, RT.03/RW.06
+-7.77075	113.18352	41	Other places	Balqis Group Gunung Bromo	Perum New Kartika regency Blok C No 17 Kademangan
+-7.77091	113.19731	58	Other places	Amin Bordir Manual	Probolinggo
+-7.77093	113.18927	46	Travel	Bromo Tour	Brantas Regency Kav. F5
+-7.77111	113.17648	48	Travel	Bromo Java Land	Jl. KH. Sulthon
+-7.77136	113.17635	32	School	SMK Negeri 4	Jalan Brantas, Indonesia
+-7.77138	113.17122	53	Other places	PT. Sinar Niaga Sejahtera	Probolinggo
+-7.77168	113.17522	40	Car and motorbike	Ian Brembo Spesialis Opel Blazer	Probolinggo
+-7.77187	113.17653	37	Other places	MA Assulthoniyah	Jalan K H Sulton 1
+-7.77203	113.19903	14	Restaurant	Yoshimaru Takoyaki	Perumahan Kurnia Land, Jl. Asahan Blok B2
+-7.77209	113.17624	50	Other places	Perum Puri Bersari Agung	Jl. KH. Sulthon
+-7.77221	113.17097	27	Shop	Kawanua Cell	Jl. Sukapura
+-7.77223	113.17519	59	Other places	Perdana Photo	Jl. Semeru Gg. 3
+-7.77225	113.17180	8	School	MAS Sunan Giri	JL.SUKAPURA
+-7.77234	113.18582	8	School	SD Negeri 02 Kareng Lor	JL. Kedondong, No. 48, Karang Lor, Kademangan
+-7.77235	113.18583	39	School	TK As Shulthoniyah	Jalan Kyai Haji Sulthon 1
+-7.77236	113.18581	31	Other places	SD Negeri 01 Triwung Kidul	Jalan Rinjani 1
+-7.77243	113.18540	35	School	Pondok Pesantren Miftahul Ulum	Ketapang Batas Selatan
+-7.77249	113.17202	32	Car and motorbike	Cahaya Dinamo	Jl. Semeru, RT.7/RW.6
+-7.77268	113.18861	27	Government office	Kantor Kecamatan Kademangan Probolinggo	Kademangan
+-7.77299	113.17338	62	Other places	Sembur Bengkel Sepeda	Jl. Semeru No.102
+-7.77312	113.17084	28	Travel	AKAS NR Probolinggo	Jalan Raya Bromo Triwung Kidul
+-7.77317	113.17059	39	Other places	Cahya Club Probolinggo	Jalan Sukapura 45
+-7.77334	113.17513	19	Government office	Perum Triwung Kidul Permai	Jl. Semeru
+-7.77346	113.17548	29	Hotel	Perum Semeru Indah	Jl. Semeru
+-7.77359	113.17040	19	Shop	Bromo Pharmacy	Jalan Raya Bromo 102
+-7.77359	113.17040	28	Cafe	Kedai Kopi Tegar	Jalan Raya Bromo KM/2
+-7.77359	113.17040	39	Other places	Rumah Undangan Mia	Jalan Raya Bromo KM5
+-7.77360	113.16094	34	School	SDN 1 Sumurmati	Probolinggo
+-7.77360	113.17041	30	Hotel	Mas Dylan Homestay	Jalan Raya Bromo NO 63
+-7.77365	113.18925	53	Travel	Bromo Guide	Jl. Brantas Gang Cahaya Arum No.1
+-7.77372	113.17698	50	Travel	Paradise Tour&Travel	Jalan Semeru 2
+-7.77387	113.17801	52	Other places	SD Negeri 01 Triwung Kidul	Jalan Rinjani 1
+-7.77388	113.17455	45	Other places	TK Masyithoh Probolinggo	Probolinggo
+-7.77417	113.12861	41	Other places	Kali Telor	
+-7.77418	113.17933	27	Restaurant	Nasi Jagung 33	Jalan Semeru 26
+-7.77420	113.18849	9	Shop	PT. Panca Pilar Tangguh	Jl. Brantas No.101
+-7.77425	113.17811	61	Beauty and barber	Musafir Makeup	Jalan Semeru 2
+-7.77445	113.17680	43	Hotel	Kos Murah Probolinggo 3 Saudara	Jl. Galunggung No.76
+-7.77455	113.17976	1	School	SLB Sinar Harapan	Jl. Semeru No.175
+-7.77469	113.17014	36	School	RA Masyithoh 2	Probolinggo
+-7.77471	113.17702	14	Beauty and barber	Eftu Store	Jl. Galunggung, Triwung Kidul
+-7.77495	113.17000	21	Government office	Kantor Lurah Triwung Kidul	Jl. Raya Bromo No.45
+-7.77496	113.18160	25	Other places	SMKN 4 Probolinggo	Jalan Semeru 1 143
+-7.77497	113.17049	8	School	Madrasah Ibtidaiyah Swasta Tarbiyatul Islamiyah	Jl. Sukapura No.45
+-7.77500	113.17052	28	School	Pondok Pesantren Darul Muhajirin	Jl. Sukapura No.45
+-7.77516	113.18987	48	Shop	AGS Store	jl cisadane
+-7.77564	113.19948	19	Hotel	Grand Hilton Residence	Jl. Porong, RT.03/RW.01
+-7.77567	113.16978	20	Cafe	Si komo - kopi motor probolinggo	Jalan Sukapura 171
+-7.77574	113.18562	33	Car and motorbike	S.I.B Motor	Jl. Semeru No.73
+-7.77578	113.18586	51	Beauty and barber	H. Yayan Salon	Jl. Semeru No.88
+-7.77596	113.16945	37	Other places	Tyas Laundry	Tyas Laundry ke barat lampu merah Laweyan 20 meter Proboling
+-7.77604	113.16949	28	Car and motorbike	Hendra Radiator	Jl. Raya Bromo, RT.5/RW.4
+-7.77614	113.17063	31	Other places	Padepokan 22	Jl. Krakatau, RT.06/RW.02
+-7.77620	113.16962	49	Travel	Bromo Travelancya	Jl. Raya Bromo No.181
+-7.77630	113.19966	29	Restaurant	Kumie's Sagita	Probolinggo
+-7.77683	113.19936	19	Hotel	Perum Grand Hilton Recident	Probolinggo
+-7.77693	113.18803	32	Shop	Seventeen	Jl. Brantas (50m Selatan Lampu Merah), Kademangan
+-7.77694	113.18953	69	Other places	Bintang Quran	Jalan Bengawan Solo 1
+-7.77699	113.19920	7	School	Tpa-Kb Yaa Bunayya & TK Al Ihsan Probolinggo	Jalan Porong 20
+-7.77700	113.16931	5	Shop	Kita Cell Triwung Kidul	Probolinggo
+-7.77703	113.19122	9	Restaurant	CV. Tiga Cahaya Terang	Jl. Bengawan Solo, RT.1/RW.1
+-7.77707	113.19328	69	Other places	Indonesia Bintang	Begawan Solo Residence Blok C-9, Desa/Keluruhan Pohsangit Ki
+-7.77707	113.19915	5	School	Pesantren Tahfidz Darul Hijrah Hidayatullah	Probolinggo
+-7.77713	113.19921	1	School	Tk Al Ihsan & Tpa-Kb Yaa Bunayya	Jl. Porong No.20
+-7.77725	113.19922	72	Other places	Anthoukz Bee	Perum Bestari Jl. Porong No.7
+-7.77726	113.18765	33	Other places	Pondok Pesantren Azidan Barokatu Zainil hasan	Probolinggo
+-7.77727	113.16922	11	Cafe	Es buah	Jl. Sukapura
+-7.77779	113.18799	35	Hotel	Brantas Regency	Jl. Brantas No.3
+-7.77788	113.16943	26	Shop	Rumah Kenari Probolinggo	Jl. Sukapura Dusun Krajan Rt/004 Rw/002 Kelurahan Triwungkid
+-7.77803	113.18700	6	School	SMAS Nurul Hidayah	Jl. KH. Fadhol No.524
+-7.77811	113.19548	2	Restaurant	Baso cocote tonggo	Jl. Bengawan Solo No.53
+-7.77814	113.18678	42	Other places	Pondok Pesantren Nurul Hidayah Kota Probolinggo Jawa Timur	Jl. Kh Fadlol
+-7.77834	113.16069	38	Car and motorbike	Fitri Motor Spesialis Injeksi	jln raya jangur sumberasih probolinggo
+-7.77841	113.16845	13	Mosque	Masjid Al-Mukarromah	Jalan Raya Bromo 26
+-7.77844	113.18784	61	Other places	Mount Bromo Tour	Jalan Brantas 5
+-7.77846	113.18642	29	Other places	Pondok Pesantren Nurul Hidayah Kota Probolinggo Jawa Timur	Jl. Kh Fadlol
+-7.77863	113.19696	37	Other places	Azza Property	Jl.Barito kelurahan Kareng Lor Kota Probolinggo
+-7.77866	113.16856	12	Mosque	Pasar Laweyan	Jl.sukapura
+-7.77870	113.16878	14	Restaurant	Sate Tahunan "Bek Ya"	jl. sukapura
+-7.77870	113.17157	31	Other places	Polsek Sumber Asih	Jalan Raya Sukapura Probolinggo
+-7.77870	113.18845	26	Hospital	Klinik Garuda	Probolinggo
+-7.77896	113.18964	14	Government office	Kantor Urusan Agama Kademangan	Jl.Brantas no.49
+-7.77899	113.15600	28	Sport	Ar Romyu Archery	Desa Jangur Kab. Probolinggo
+-7.77906	113.16972	32	School	MI Tarbiyatul Islamiyah	Jl. Sukapura No.39
+-7.77916	113.16834	3	Hotel	Bromo Sunrise Homestay	Jalan Raya Sukapura Triwung Kidul
+-7.77921	113.16832	-14	Alfamart	Alfamart	Jl. Sukapura Ds, RT.05/RW.01
+-7.77926	113.14154	49	Other places	Kali Benga	Probolinggo
+-7.77926	113.19891	5	Shop	Toko Al Kautsar	Jl. Bengawan Solo, RT.02/RW.01
+-7.77929	113.19968	43	Beauty and barber	Bella Eyebrow Treatment	Perumahan Bengawan Solo Indah Kelurahan No.B.06
+-7.77932	113.18726	7	School	SDN Kademangan 4	Jl. Brantas No.50
+-7.77975	113.16829	34	School	RA Islamiyah	Jl. Sukapura No.17
+-7.78008	113.16734	34	Restaurant	Yanti Mart	Jalan Sukapura
+-7.78032	113.18813	19	Pharmacy	Apotik Sarinah Probolinggo	PB. Sudirman
+-7.78044	113.16835	45	Shop	Java Comp	Probolinggo
+-7.78045	113.16805	5	Shop	Wijaya Electronics	Jl. Raya Sukapra No.1 Pojok.Perempatan
+-7.78065	113.16920	28	Other places	Cluster Bromo, Grand Bromo Residence, Kota Probolinggo	Jalan Prof Dr Hamka 34
+-7.78071	113.17043	35	Shop	Sinta Meubel	Jl. Prof. Dr. Hamka No.7
+-7.78073	113.18382	4	School	Ponpes roudlotut tholibin banat 2	Jalan KH Fadhol 970
+-7.78081	113.16915	9	Hotel	Grand Bromo Residence	Jl. Prof. Dr. Hamka
+-7.78085	113.17023	21	Restaurant	Lesehan Tersanjung	Jl. Prof. Dr. Hamka, RT.1/RW.2
+-7.78090	113.19870	54	Other places	Griya Barito Permai	Jl. Barito
+-7.78094	113.18360	56	Travel	Bromo Travel Guide	Blok Triwung 370
+-7.78099	113.16967	14	Restaurant	Pusat Oleh-Oleh Dewi Rengganis	Jl. Prof. Dr. Hamka Lawean
+-7.78130	113.18881	62	Travel	Mt Bromo Travel Guide	Jalan Brantas 370
+-7.78132	113.18802	9	Cafe	Warung Bue	Jl. Kalimas
+-7.78138	113.18848	9	Shop	Happy Haniyya	Jl. Kalimas No.159
+-7.78141	113.18349	44	Hotel	Ustad Maulana	Jl. KH. Fadhol No.970
+-7.78144	113.17251	48	Beauty and barber	Uswah Salon	Jl. Prof. Dr. Hamka, RT.01/RW.3
+-7.78146	113.17235	9	Restaurant	Warung Ika	Jl. Prof. Dr. Hamka
+-7.78159	113.17305	29	School	SDN Triwung Kidul II	Jalan Krakatau 12
+-7.78159	113.18427	7	School	MI Ihyaul Islam	Jl. KH. Fadhol
+-7.78161	113.18966	43	Mosque	Masjid Nuril Anwar Poh Sangit Kidul Kademangan	Probolinggo
+-7.78176	113.17261	17	Government office	Mts.wali Songo. Laweyan Sumberasih Probolinggo	Probolinggo
+-7.78177	113.17282	29	Car and motorbike	Adas Motor Laweyan	Jalan Professor Dokter Hamka RT. 01 RW. 03 Karang Tengah Kar
+-7.78181	113.17318	15	Restaurant	Depo Bogasari Probolinggo	Probolinggo
+-7.78181	113.18578	34	Other places	Andi Comp	5, Jalan Tambora Raya No.20, RW.2
+-7.78185	113.18405	54	Travel	Tour Travel Bromo	Jl. KH. Fadhol No.970
+-7.78200	113.17222	58	Other places	Djarum DSO Probolinggo PT	Jalan Buya Hamka 16
+-7.78204	113.17883	7	School	SD Negeri 01 Kareng Lor	JL. Profesor Dr. Hamka, No. 97, Karang Lor, Kademangan
+-7.78208	113.18551	34	Other places	Madrasah Aliyah Wahid Hasyim	Jalan KH Fadhol 970
+-7.78226	113.18443	47	Travel	Bromo Semeru Ijen	Jl. Tambora No.31
+-7.78230	113.18576	30	Restaurant	Madu Khasa	Jl. Tambora No.3
+-7.78239	113.16698	32	Other places	Wings Surya PT	Dsn Karang Tgh Lawean
+-7.78246	113.17606	50	Travel	Royal Tour Bromo	Jl. Prof. Dr. Hamka No.307
+-7.78249	113.16702	5	Government office	Kantor Kecamatan Sumberasih	Jl. Sukapura No.47
+-7.78249	113.18579	48	Other places	Lapangan Kademangan	Kademangan
+-7.78278	113.18211	8	School	SD Negeri 03 Triwung Kidul	Jl. Krakatau
+-7.78299	113.18968	8	Shop	Toko Irah Seragam	Jl Kali Melati, RT.004/RW.W 001
+-7.78320	113.18442	48	Travel	Bromo Malang Travel	Jalan Brantas 370
+-7.78321	113.18439	36	Other places	Trans Probolinggo	Jl. Arjuna
+-7.78326	113.18803	38	Other places	Kantor SATPAS POLRES Probolinggo Kota	Jl. Brantas No.177
+-7.78368	113.18772	4	School	SDN Kademangan 1	Jalan Brantas 495
+-7.78375	113.18897	42	Travel	Bromo Victory	Jalan Kalimas No No, 15, RT.04/RW.01
+-7.78378	113.18067	57	Other places	Farah Mebeller	Jl. Prof. Dr. Hamka No.59, RT.003/RW.007
+-7.78390	113.16673	31	Other places	Rumah Laundry Probolinggo	Jl. Raya Sukapura Dusun Krajan, RT.26/RW.10
+-7.78395	113.18800	26	Shop	Bagus Aluminium Probolinggo	Probolinggo
+-7.78397	113.18084	29	Other places	Smas Sunan Giri Probolinggo	Jl. Prof. Dr. Hamka No.54A
+-7.78412	113.18518	6	Restaurant	Ayam Geprek Khanza	jalan tambora rt 3 rw 3 selatan lapangan
+-7.78425	113.18297	56	Travel	Taxi Bromo Tour Java Tiga	Jalan Prof Dr Hamka 30
+-7.78445	113.18302	14	Restaurant	Dapur Issed	Jl. Prof. Hamka (Dam Kellep), Kademangan
+-7.78450	113.18931	48	Restaurant	Grosir Sembako murah, mudah, free ongkir Kota Probolinggo	Jalan Kalimas 94
+-7.78460	113.18794	9	Cafe	Angkringan66 Telur Gulung & Kebab Mini	Jl. Brantas No.N 0, RW.66
+-7.78482	113.18384	34	Government office	Makam Timah	Jl. Prof. Dr. Hamka
+-7.78487	113.16640	53	Other places	Rohman Plastik Probolinggo	Jl. Sukapura Utara Pasar Laweyan Triwungkidul Kota Proboling
+-7.78497	113.18778	30	Shop	Pinkhouse Vape	Jl. Brantas No.69
+-7.78530	113.16776	31	Other places	Wijaya Elektronik Probolinggo	Jl. raya sukapura
+-7.78530	113.16776	9	School	SMP Negeri 1 Wonomerto	Probolinggo
+-7.78545	113.16596	32	Restaurant	J-Star Sambal Cobek Bakar	JL. Sukapura, Pelan Kerep
+-7.78551	113.16888	6	School	TPQ Junior High School Wali Songo	JL. SUKAPURA
+-7.78562	113.17952	69	Other places	Vintage Decor	Jl. Cermai
+-7.78563	113.16588	25	Government office	Panwaslu Kecamatan Sumberasih	Jalan Krajan 26
+-7.78585	113.19918	53	Other places	Kantor Lentera Nirwana Barito	Probolinggo
+-7.78596	113.19826	28	Cafe	Warkop TERAS	55XX+WRP, Jl. Tomat, Kareng Lor, Kec. Kedopok
+-7.78634	113.18661	30	Travel	AWAN TOUR	Jalan Brantas
+-7.78666	113.18736	50	Other places	Zarmila Aluminium	Jl. Prof. Dr. Hamka, Kareng Lor, Kec. Kedopok, Kota Probolin
+-7.78691	113.16627	14	Restaurant	Rumah Makan Aulia 99	Jl. Raya Laweyan Asem Lurus Muneng Kec. Sumberasih (eks. kan
+-7.78804	113.16623	9	School	SD Negeri 01 Muneng Leres	Jalan Muneng Leres,Sumberasih
+-7.78849	113.18879	42	Other places	Sumber Mutiara	Jl. Mangga No.05
+-7.78889	113.16457	27	Other places	Klinik Mitra Sunatan Probolinggo	JL Raya Muneng, Dsn Asem Lurus, Ds. Muneng, Kec. Sumberasih
+-7.78907	113.16372	52	Travel	Bromo Ijen Trip	Probolinggo
+-7.78912	113.18430	45	Restaurant	Onokabe Probolinggo	Jl. Nangka
+-7.78934	113.16444	34	Shop	Muneng Raya Beton	Jl. Raya Muneng, RT.20/RW.05
+-7.78935	113.16447	55	Other places	Badan Penelitian dan Pengembangan Pertanian	Jl. Sukapura No.Km. 10
+-7.78989	113.16389	14	School	Yayasan An Najah Bintang Songo Pp Miftahul Ulum Al Kholili	jalan raya sukapura dusun asem lurus rt 20 rw 05
+-7.79018	113.17914	8	School	Pesantren Nurul Qur'an Al Istiqamah	Dusun Kerajan 1, Sumberbendo, Sumberasih
+-7.79074	113.17406	55	Other places	Wisma Tani Barokah	Masjid Al-Barokah, Jalan
+-7.79080	113.16394	33	Other places	Kantor Pos Sumberasih	Jl. Raya Muneng No.126
+-7.79082	113.16389	8	Bank	BMT NU Cabang Sumberasih	Jalan Raya
+-7.79088	113.19722	14	School	Yayasan Nurul Huda Al Hasanah	Jalan Ciwulan 6
+-7.79089	113.17417	13	Mosque	Musholla Bin Muhdlor	Wisma Barokah Laweyan Sumberasih Probolinggo
+-7.79109	113.18525	32	Other places	MTs. Al Falah	Jl. Durian No.13B
+-7.79128	113.19520	10	School	SD Negeri 01 Pohsangit Kidul	Jalan Prof Dr Hamka 317
+-7.79136	113.18726	4	Cafe	Warnet Rainet	Jl. Melon No.6c
+-7.79141	113.18724	29	Car and motorbike	Cuci Motor Rahayu Bamis	No.6 c, Jl. Melon
+-7.79154	113.17702	21	School	SMK Sirojut Tholibin	Jl. Singo Wongso
+-7.79191	113.16344	22	Restaurant	Bakso wong solo pasar muneng	Jl. Raya Muneng
+-7.79204	113.18815	32	Shop	Toko Mainan Alvin Toys	Jl. Mangga, RT.02/RW.02
+-7.79206	113.19627	54	Other places	Panti Asuhan Al Umah	Probolinggo
+-7.79255	113.18651	35	Health	Rehab Hati Probolinggo	Jalan Ponpes Nahdlatul Hasan
+-7.79273	113.18430	41	Shop	sablon kaos sanitex	Jl. Nangka
+-7.79322	113.18790	33	Shop	Toko Ainun	Jl. Mangga No.21
+-7.79356	113.16281	14	Mosque	Masjid Raudlatul Jannah Muneng	Jl. Raya Muneng No.42, RT.01/RW.01
+-7.79398	113.19939	29	Car and motorbike	Kareng lor car wash	Jl. Prof. Dr. Hamka, RT.001/RW.2
+-7.79403	113.16261	24	Bank	Bank Rakyat Indonesia	Dsn Muneng Leres
+-7.79407	113.16241	35	School	Sd Negeri Muneng Leres I	Jl. Raya Muneng
+-7.79452	113.16248	50	Travel	Qothobaya tour & travel	Jalan Raya Bromo 18
+-7.79455	113.16244	58	Travel	Bromo Express	Jl. Raya Muneng
+-7.79528	113.17583	48	Travel	Wisata Bromo Malang Surabaya	jl.singo wongso Rt.05/Rw.12
+-7.79528	113.17590	29	Travel	Bromo East Java Travel	Jalan Kiai Haji Zaenal Alim 6
+-7.79529	113.17593	53	Travel	Jhony Trans Bromo	Probolinggo
+-7.79553	113.16141	39	Other places	Puskesmas Sumberasih	Jl. Raya Sukapura No.1
+-7.79553	113.18201	53	Other places	AURA Creative	Jalan Mangga 12
+-7.79559	113.16156	35	Other places	Lapangan Muneng	Jalan Muneng
+-7.79652	113.19944	46	Other places	SMP Negeri 6 Probolinggo	Jl. Kedondong No.4
+-7.79871	113.19919	44	Other places	Hana Garden Regency	653X+WXP, Dekat, Jl. Kedondong, Kedopok, Kec. Kedopok, Kota
+-7.79921	113.18573	40	Other places	Perumahan Kademangan Pertama Regency	Kademangan Permata Regency

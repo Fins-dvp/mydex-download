@@ -1,0 +1,524 @@
+-7.40013	112.39840	4	Car and motorbike	Wisma FIZR	Jl. Raya Mojokumpul No.77
+-7.40021	112.36134	43	Shop	Toko Vigash	Pandankrajan Kemlagi
+-7.40122	112.36105	6	Shop	Sentral Sembako Mojogebang	Jl. Sontoboyo
+-7.40139	112.35406	39	Church	GKJW Randurejo	Mojowatesrejo
+-7.40202	112.36586	41	Other places	Desa Mojowono Kecamatan Kemlagi Kabupaten Mojokerto	Dusun Segawe Desa Mojowono Kecamatan Kemlagi Kabupaten Mojok
+-7.40248	112.37679	8	Restaurant	Mie Ayam CEPU Mojopilang	Pilang growok, RT.03/RW.01
+-7.40270	112.37680	53	Other places	POLSEK Kemlagi	Jalan KH Arif Hassan
+-7.40305	112.31246	57	Other places	Sendang Made	Jalan Buyut Nodi No.99
+-7.40305	112.31246	58	Other places	Sendang Made	Jalan Buyut Nodi No.99
+-7.40350	112.36341	37	Other places	Smk Negeri 1 Kemlagi	Jalan Pakutomo 01, Mojogebang
+-7.40353	112.38952	47	Shop	Jelita Camilan	Mojokerto Kabupaten
+-7.40385	112.36256	26	School	Arsitek Muda SMKN 1 Kemlagi	Jl. Pakutomo
+-7.40431	112.36256	36	Other places	Pembuatan rumah bambu jawa timur tukubagus	Jln.sontoboyo.mojogebang.kemlagi.mojokerto
+-7.40568	112.33624	35	Shop	Mimi Florist	Jombang
+-7.40617	112.37602	59	Other places	Pondok Bani Anwar	Mojokerto Kabupaten
+-7.40635	112.37667	25	Restaurant	Warung Lodeh Legend Mojopilang	Mojopilang Kemlagi
+-7.40687	112.39970	32	Cafe	Cafe Ijo	Jl. Dsn, Semampir Lor-Ds, Mojokumpul
+-7.40734	112.37642	18	Shop	Counter Hp Mjp Cellular	dk. kanigoro kidul ds. mojopilang rt002 rw001 kec. kemlagi
+-7.40749	112.31118	30	Restaurant	Bakso Ching Ching	Jln Raya
+-7.40756	112.35198	45	Other places	SDN Mojowatesrejo	Desa Mojowatesrejo Kecamatan Kemlagi Kabupaten Mojokerto
+-7.40786	112.31230	13	Restaurant	Mie Listrik Made	Jalan Raya Beantas 2
+-7.40795	112.31142	6	Government office	Kantor Balai Desa Made	Jl. Buyut Nodi No.99
+-7.40799	112.37540	18	Shop	Toko Al Fahmi Mojopilang	Mojopilang
+-7.40801	112.33791	14	Cafe	Rojexs Rental Ps 3 Dan Wifi	Manunggal
+-7.40924	112.39001	54	Beauty and barber	Acas Barbershop	Jl. Rembu Lor
+-7.40946	112.39935	4	Gas station	Pertamini Amanah	Mojokerto Kabupaten
+-7.40951	112.39925	40	Other places	SMP Islam Ibnusina Kedungsari	Sidowangun, Kedungsari, Kemlagi, Mojokerto, East Java
+-7.40995	112.37463	32	Church	Majelis Taklim Darul Falah	Mojokerto Kabupaten
+-7.41024	112.39827	44	Other places	Cahaya Mas Makmur PT	Jalan Raya Jetis
+-7.41030	112.39935	8	Shop	Ganjar Bengkel Las	Dusun Bulu Desa Sawo Rt 20 Rw 05 Kec. Jetis
+-7.41044	112.35422	39	Other places	Bengkel Karya Mandiri Lestari	Dsn. Jati Babah, RT.01/RW.07, Ds. Mojowatesrejo
+-7.41109	112.31971	15	Government office	Kantor Kecamatan Ngusikan	Jombang
+-7.41127	112.31963	42	Other places	SDN Kromong	Ds. Kromong, Kec. Ngusikan, Kab. Jombang
+-7.41140	112.35985	8	Minimarket	Istana Madu	Jl. Dempul Kidul, RT.4/RW.3
+-7.41173	112.36292	51	Other places	Pengrajin gazebo bambu mojokerto	Mojokerto
+-7.41198	112.39904	11	Clinic	Moon dental care Mojokerto - kemlagi (Praktek Dokter Gigi Mojokerto	Mojokerto Kabupaten
+-7.41201	112.33676	2	Shop	Lancar P.S Ngusikan	Jl. Secodharmo No.5, Kambingan, Ngusikan, Kabupaten Jombang
+-7.41250	112.30138	8	Cafe	Cafe Kendang Coffe	Jalan Dusun Rayung, RT.002/RW.001
+-7.41262	112.36411	40	Cafe	Ab coffee	Mojokerto Kabupaten
+-7.41265	112.36111	50	Car and motorbike	Fardhan Motor	graha family, Jl. Kav
+-7.41290	112.37549	59	Beauty and barber	Galeri Rias Pengantin Shanty Wedding	Unnamed Road
+-7.41335	112.36254	49	Other places	Bee Wijaya Mojokerto	Perum Mojogebang Indah D12
+-7.41336	112.30939	36	Cafe	Warkop Betah Melek	Jl. Dusun Waru, RT.02/RW.3
+-7.41346	112.36254	50	Other places	Wahyu Properti	Jalan Apel Perum Margosari Indah 12
+-7.41363	112.33579	36	Cafe	Warung Zaskia	Jl. Dusun Kambingan, RT.17/RW.6
+-7.41428	112.37810	17	Cafe	Mojokusumo City	Mojokusumo,Kemlagi
+-7.41518	112.39835	41	Other places	mts.manbaul.ulum	Jalan Raya Japanan
+-7.41518	112.39835	51	Other places	Toko Anniesah99 Japanan Kemlagi	Japanan kemlagi mojokerto
+-7.41703	112.33414	23	Shop	Toko Sumber Karya	Jl. Ps. Ngusikan Desa, RT.20/RW.09
+-7.41703	112.37485	26	Cafe	Kursi bambu warung mojokerto	Mojokerto
+-7.41758	112.33847	6	Restaurant	Gudang Hajatan	Jl. Dusun Kambingan No.22.A
+-7.41761	112.35907	35	Other places	Toko Arindra	Dusun Sidowiryo RT. 02, RW.04
+-7.41802	112.39475	39	Other places	Kali Kedungsoko	Mojokerto Kabupaten
+-7.41833	112.39804	39	Other places	Kali Tanjungan	Mojokerto Kabupaten
+-7.41884	112.34046	15	Gas station	POM MINI Tanjung 150.220.21	Mojokerto
+-7.41967	112.33912	19	Travel	Sedot WC Ngusikan Jombang	Jl. raya ngusikan
+-7.42205	112.37336	8	School	SMK Ronas	
+-7.42250	112.37389	41	Other places	Kali Gumbrek	
+-7.42262	112.33228	15	Hotel	Ketapang Kuning, Ngusikan, Jombang	Kudu
+-7.42316	112.34855	20	Restaurant	Mochammad nasa	dsn.putat desa mojosarirejo
+-7.42317	112.39709	66	Other places	Manba'ul Ulum	Jl. KH. Mansyur No. 06, Japanan Kidul, Ds
+-7.42324	112.39272	6	Cafe	Bara Cafe	Dsn Rembu Kidul RT5/3 Ds Japanan Kec Kemlagi
+-7.42384	112.39803	37	Restaurant	Netizen +62 Food and Drink	Mojokerto Kabupaten
+-7.42453	112.39791	31	Beauty and barber	Lenny Salon	Jl. Mojokerto-Lamongan No.113
+-7.42476	112.39793	-14	Indomaret	Indomaret Japanan Kidul	Jl. Mojokerto-Lamongan
+-7.42483	112.39787	12	Shop	Fixy Store	Jl. Mojokerto-Lamongan
+-7.42509	112.37448	47	Beauty and barber	Alifiyah MSI Kemlagi	jl arief hasan
+-7.42515	112.37438	28	Shop	Safira FASHION	Beratkulon
+-7.42538	112.39542	27	School	Yayasan Islam Manba'ul Ulum Japanan	Jalan KH Mansyur 19
+-7.42541	112.39796	49	Other places	Jembatan Penjalinwakul	Jl. Mojokerto-Lamongan No.13
+-7.42611	112.39972	40	Other places	Kali Gedeg	Mojokerto Kabupaten
+-7.42614	112.39774	5	Cafe	Warkop Putra Madura	Jl. Mojokerto-Lamongan No.152
+-7.42621	112.39792	60	Other places	Ft cell	Mojokerto Kabupaten
+-7.42661	112.37396	32	Other places	Depot Air Minum Sumber Barokah	Jl. Berat Tengah, Jl. Nasional 1, RW.2
+-7.42672	112.34803	26	School	SD Negeri Mojosarirejo	Kemlagi
+-7.42724	112.33144	34	Cafe	Warkop bondet	Jl. Secodharmo
+-7.42726	112.31089	8	School	SMP Negeri Kudu	Jombang
+-7.42749	112.37400	9	Shop	Mebel Anugerah Jaya	Jl Kedundung Randu Gede selatan Graha Poppy
+-7.42774	112.37389	55	Other places	Es Teh Majapahit dan Es Teler NDK Berat Kulon Kemlagi Mojokerto	Beratkulon
+-7.42777	112.32353	21	Shop	Rumah Herbalis Nasa	Ketapang lor, RT./rw/RW.18/07
+-7.42790	112.32011	72	Other places	H5 Grafika	Dsn. Ketapang Lor, RT.019/RW.008
+-7.42795	112.37516	3	School	BLKK Ponpes Roudlotun Nasyiin	Jalan KH. Arief Hasan, Ds. Beratkulon Kec. Kemlagi
+-7.42802	112.37338	7	Shop	Wakhdaniyah Tupperware	Dsn. Berat Tengah Desa, RT.002/RW.003
+-7.42804	112.32098	8	Restaurant	Toko Pak Ripan	Jl. Dusun Ketapang Lor, RT.19/RW.08
+-7.42809	112.33494	23	School	SMP Kosgoro Ngusikan	Jombang
+-7.42830	112.32019	12	Shop	Fahreza Fashion	Jl. Dusun Ketapang Lor, RT.19/RW.08
+-7.42836	112.33625	30	Restaurant	Kedai Mie Kedungbogo	Dsn. Kedungcaluk, RT. 4, RW.3
+-7.42841	112.33718	40	Other places	Toko Nusantara	Jl. Desa Kedungcaluk, RT.005/RW.003
+-7.42858	112.39799	24	Government office	Kantor Lurah Jeruk Seger	Jalan Raya Jeruk Seger
+-7.42865	112.30379	52	Other places	Benih Kangkung Unggul	Jombang
+-7.42867	112.33923	24	School	SDN Kedungbogo	Jombang
+-7.42873	112.38570	49	Other places	Toko Anniesah99 Japanan Kemlagi	Japanan kemlagi mojokerto
+-7.42879	112.39763	29	Mosque	Masjid Al Barokah	Jl. Mojokerto-Lamongan No.152
+-7.42882	112.31880	41	Other places	Bengkel las morodadi	Kudu banjar Jln tugu nasional
+-7.42896	112.33874	22	Restaurant	Mie Ayam Nyonyor	Jalan Dusun Kedungcaluk, RT.5/RW.3
+-7.42914	112.39742	35	Other places	CV Harapan Baru Feed	Desa Jerukseger 02/06
+-7.42916	112.37444	6	School	MTs Roudlotun Nasyiin	Jalan Kh. Arif Hassan
+-7.42918	112.37396	7	Restaurant	Bakso Revan	Jl. Berat Kulon, RT.1/RW.1
+-7.42938	112.31013	59	Beauty and barber	Anggun Wedding	RT.7/RW.3
+-7.42946	112.37296	28	School	Smks Roudlotun Nasyiin	Jl. Pendidikan No.05
+-7.42947	112.32022	62	Other places	SDN Kudubanjar 2	Ds. Kudubanjar, Kec. Kudu
+-7.42951	112.30987	41	Other places	Griya Taman Kedaton Japanan	Jl. Raya Sumberboto
+-7.42954	112.37278	14	School	Smas Islam Roudlotun Nasyiin	Jalan Pendidikan 1
+-7.42955	112.39863	44	Shop	Kerajinan Enceng Gondok Banyu Putih Art	RT.02/RW.09
+-7.42959	112.37259	27	Government office	Ponpes roudlotul athfal	Berat tengah
+-7.42967	112.39779	14	Restaurant	The Mie	Jl Raya Mojokerto Lamongan Jerukseger
+-7.42980	112.37273	2	School	MI Riyadlotul UQUL	Jalan Pembangunan 100
+-7.42981	112.39793	26	Restaurant	J'Gers Farm	jl. raya jeruk seger gedeg
+-7.42983	112.30842	4	Mosque	Masjid Baiturrahim	Jl. Kerto Rejo No.59
+-7.43000	112.37057	47	Other places	Balai Desa Berat Kulon	Mojokerto Kabupaten
+-7.43003	112.37350	17	Restaurant	Toko Riski beratkulon	8f8d854d1c7510b
+-7.43014	112.37239	45	Other places	SMP Islam Roudlotun Nasyiin	Jl. Pendidikan No.05
+-7.43024	112.37360	42	Shop	Sahabat Meubel	Mojokerto Kabupaten
+-7.43042	112.31067	66	Other places	Laundry Jaman Now	Jl. Merto Prawiro, RT.05/RW.02
+-7.43094	112.31404	35	Cafe	PS KUDU + WiFi	Jombang
+-7.43100	112.31318	35	Restaurant	Mulia Cake	Jl. Merto Prawiro
+-7.43127	112.35758	18	Travel	Kembangan Kidul, Mojojajar, Kemlagi - Mojokerto	Kembangan kidul
+-7.43159	112.33858	35	Shop	AA Store	RT.012/RW.006
+-7.43181	112.33995	30	Cafe	Cafe Arjom	Kedung Bogo .. Ngusikan
+-7.43209	112.30916	35	Other places	APM STUDIO	Jl. Tugu Nasional Kudu Jombang 61454
+-7.43242	112.30922	31	School	SMA Kosgoro 2	NGUSIKAN KUDU
+-7.43243	112.33846	8	Restaurant	Olive Cell	Jalan Margo Utomo, RT.15/RW.08
+-7.43260	112.37745	22	Restaurant	Wr. Ravio bu opi	Rt03 rw07 Berat Wetan Gedeg
+-7.43267	112.37727	1	Shop	UD Tirta Barokah	Jln.IR. Soekarno, RT.03/RW.07 Dsn
+-7.43284	112.30895	9	School	SD Negeri Kudubanjar 1	Unnamed Road
+-7.43295	112.35727	40	School	SMP Al Hanif	Dsn. Kembangan, Ds. Mojojajar, Kec. Kemlagi, Kab. Mojokerto
+-7.43366	112.39713	19	Restaurant	Nyambung ROSO	Belakang SMP 5
+-7.43366	112.39713	28	Beauty and barber	Shanum Salon	GEMPOLKEREP, GEDEG
+-7.43366	112.39713	49	Other places	losari_petcareandpetshop	📍Losari Petcare and Petshop
+-7.43366	112.39713	52	Other places	AYFarm_Yachya	Mojokerto
+-7.43366	112.39713	55	Travel	Ayam geprek mbajuu ngedabrussss	H94V+GRV, Gg. Eprek, Bandung Wetan, Bandung, Kec. Gedek, Kab
+-7.43406	112.37187	34	Shop	Mojo Audio Elektronik	Jl. KH. Manshur No.299
+-7.43426	112.39892	7	School	Bimbel FLC Pusat	Jerukseger Kec. Gedeg
+-7.43445	112.33941	31	Other places	Kolam Renang Adem	Jl. Diponegoro
+-7.43497	112.39774	28	Shop	CM audio pro	Jerukseger
+-7.43497	112.39820	26	Other places	MI Nailussyukri	Jalan Raya Jeruk Seger, Jerukseger, Gedek
+-7.43504	112.39870	32	Restaurant	Fathiea Food	Jerukseger
+-7.43512	112.39869	61	Other places	Mas Can's Warehouse	Jerukseger
+-7.43543	112.33902	49	Other places	MI Raden Fatah	Jombang
+-7.43567	112.33278	13	Hotel	Ketapang Kuning, Ngusikan, Jombang	Kudu
+-7.43567	112.37942	53	Other places	Miksyaful Ulum Community	Jalan Haji Abdul Fatah 17
+-7.43580	112.37845	35	Cafe	Garis Senja Coffee Shop	Jl. Kemerdekaan
+-7.43656	112.37774	53	Other places	Balai Desa Berat Wetan	Mojokerto Kabupaten
+-7.43764	112.30664	6	Shop	Prima Abadi	Jalan Raya Kabupaten Jl. Nasional 1, RW.01
+-7.43837	112.32960	40	Other places	SDN Ketapangkuning	Jalan Raya Keboan-Ngusikan, Desa Ketapangkuning Kec. Ngusika
+-7.43851	112.32935	19	Government office	Kantor Kepala Desa Ketapangkuning	Unnamed Road
+-7.43914	112.30624	3	Restaurant	Toko Alif Putra	Jalan Dusun, RT.01/RW.01
+-7.43953	112.32769	13	Hotel	Ketapang Kuning, Ngusikan, Jombang	Kudu
+-7.43980	112.39568	52	Other places	Perumahan Gading Permai Bandun	Mojokerto
+-7.43984	112.30572	1	Shop	Jala Tirta Cell	Jalan Raya Kabupaten No. 19, Sraten, Randuwatang, Kudu
+-7.44015	112.30042	27	School	MTSN 18 Jombang	Jombang
+-7.44027	112.30738	31	Other places	Om Nirwana	Jalan Professor Dokter Mustopo No.29
+-7.44040	112.30003	46	Other places	MIN 5 Jombang	Jl. Raya Brantas No.121
+-7.44044	112.39384	32	Shop	Rajawali Cell	Jl. Mojokerto-Lamongan, RT.2/RW.5
+-7.44065	112.30209	39	Other places	Ekspedisi novita express	H852+PQV, Jl. Raya Gedek - Ploso, Randuwatang Lor, Randuwata
+-7.44067	112.30118	39	Other places	Om Adella Office	Jln. Raya Brantas, Seraten, Randuwatang
+-7.44068	112.30456	13	Government office	Kantor Kecamatan Kudu	Kantor Kecamatan Kudu
+-7.44070	112.30566	58	Beauty and barber	Guenk Salon	Jalan Raya Kabupaten No.5
+-7.44075	112.30128	34	Other places	Western Union	Jl Raya Brantas No 3 Kudu, Randuwatang Kudu
+-7.44086	112.39291	39	Other places	Rumah Bu Riris	H95V+F4V, Bandung Kulon, Bandung, Kec. Gedeg, Kabupaten Mojo
+-7.44099	112.30520	53	Other places	Waroeng Segoro	Glugu RT 003 RW 001 Katemas
+-7.44100	112.30522	2	Restaurant	Bakso Ching Ching	Jl. Raya Made, Waru, Ds. Made, Kec. Kudu
+-7.44102	112.30671	2	Restaurant	Kedai Yudhastira	Jombang
+-7.44109	112.30553	41	Shop	Pojok Busana Aisyah	desa. menturus kec. kudu
+-7.44116	112.39870	4	Government office	Desa Beratwetan	Jalan Haji Abdul Fatah 17
+-7.44126	112.39934	65	Other places	Sumber Muncul	Jalan Bandung Wetan
+-7.44128	112.39928	61	Other places	Madrasah Ibtidaiyah Miksyaful Ulum	Jalan Berat Wetan 17
+-7.44134	112.39763	2	Shop	Afka ClodiShop	Perum gading permai
+-7.44138	112.39938	39	Bank	Koperasi Karya Jaya	JL. Stasiun Lespadangan, No. 20, Gedek, Mlirip
+-7.44142	112.39577	26	School	SDN Bandung 2	Mojokerto Kabupaten
+-7.44143	112.39937	62	Other places	Karya Langgeng	JL. Kramat Temenggung, RT. 02/01, Gedek, Mlirip
+-7.44146	112.30824	28	Cafe	Afika Kopi	Jl. Raya Brantas, RT.2/RW.1
+-7.44152	112.30820	32	Other places	Nirwana Music	ds. menturus - kudu - jombang
+-7.44158	112.31066	34	Sport	Gedung Futsal	Jl. Raya Gedek - Ploso
+-7.44159	112.39344	38	School	SDN Bandung I	Desa Bandung Kecamatan Gedeg
+-7.44183	112.32834	55	Beauty and barber	RD Salon_Wedding	Jombang
+-7.44195	112.30956	7	Restaurant	Warung Lesehan Barokah Lestari	Jl. Raya Gedek - Ploso, RT.01/RW.01
+-7.44254	112.35519	20	Hotel	Pondok Pesantren "IBNU SINA" Kedungsari	Sidowangun, Kedungsari, Kemlagi
+-7.44269	112.31078	8	Restaurant	Warung Bunda Sherly	Jl. Raya Brantas, RT.4/RW.1
+-7.44270	112.31091	10	School	Sekolah Menengah Kejuruan Trisakti Kudu	Jalan Mustopa 3
+-7.44275	112.31495	69	Beauty and barber	Aira Art And Gift	Jalan Professor Dokter Mustopo No.17
+-7.44335	112.35764	17	Sport	Gianto Ireng Elek	Mojokerto
+-7.44355	112.31154	64	Other places	Dam Karet Menturus	Jalan Sungai Brantas Jombatan Kecamatan Cilincing Kota Jakar
+-7.44364	112.31544	70	Other places	Sumber Teknik	Jalan Dusun Sidokarang, RT.03/RW.02
+-7.44387	112.39227	23	Restaurant	Donat Huruf Mojokerto	Bandungkulon RT 02 RW 06 Desa Bandung Kec Gedeg
+-7.44388	112.31423	6	Cafe	Warkop Mass Bee	dsn sidokarang
+-7.44415	112.31821	23	Cafe	Warkop Gaen Gaen	Jombang
+-7.44425	112.31565	30	Other places	POLSEK Kudu	Jalan Raya Menturus
+-7.44515	112.35612	31	School	SDN Kedungsari II	Mojokerto Kabupaten
+-7.44524	112.36089	31	Mosque	Masjid At-Taqwa	Mojokerto Kabupaten
+-7.44545	112.37508	44	Other places	MTS. RONAS	Jalan Pendidikan 26
+-7.44567	112.33990	51	Other places	Smks Darul Ulum Watesprojo	JL. RAYA MASJID BAITUL AMIN NO. 28
+-7.44572	112.36796	40	Other places	SMP Islam Ibnusina Kedungsari	Sidowangun, Kedungsari, Kemlagi, Mojokerto, East Java
+-7.44615	112.32717	24	School	MTs Negeri 5 Jombang	Jl. Pendidikan No.44
+-7.44682	112.35509	19	Hotel	Asrama Ibnusina Pondok Pesantren Nurul Huda 2	Sidowangun, Kedungsari, Kemlagi, Mojokerto, East Java
+-7.44741	112.35751	44	Restaurant	Mampi Kitchen	Jl. Soekarno Hatta
+-7.44768	112.32619	8	Government office	Puskesmas Keboan	Jalan Pendidikan 18
+-7.44825	112.32578	23	Government office	Kantor Desa Keboan	Jombang
+-7.44864	112.37622	60	Other places	Mitra	Jl. Tunas Karya No.9
+-7.44899	112.31628	33	Other places	Warunk bang joss yfc expres	Jalan Sedap Malam 1
+-7.44908	112.32428	3	Shop	Brother Audio	Jl. Raya Gedek - Ploso No.RT.01/RT.03
+-7.44908	112.38383	52	Other places	AYFarm_Yachya	Mojokerto
+-7.44924	112.31802	32	Cafe	MRT Audio coffee	I
+-7.44926	112.32606	13	School	Bimbel SigmaGama Keboan	Jalan Margo Utomo 62
+-7.44935	112.32447	26	Shop	Pasar Keboan Jombang	Jombang
+-7.44937	112.32496	27	Restaurant	Roti bakar keboan	Jl. Raya Gedek - Ploso No.409 Keboan
+-7.44963	112.34619	41	Other places	Honda Citra Cakra	Mojokerto Kabupaten
+-7.44988	112.39483	39	Other places	Mc Sport Konveksi	Jl. Kauman No. IV Desa Gedeg
+-7.45005	112.32642	90	ATM	Bank BRI CRM - BRI Unit Keboan	Jl. Raya Gedek - Ploso
+-7.45039	112.32773	34	Other places	SMK Negeri 1 Kudu	Jalan Raya Tapen Lor
+-7.45045	112.32738	6	Restaurant	Nasi Bebek Ikan Bakar Cak Gondrong	Jalan raya provinsi
+-7.45094	112.31890	44	Shop	DaDaLy	Jl. Sedap Malam No.Ds 2
+-7.45136	112.33195	3	School	MAN 7 Jombang	Jl. Raya Keboan No.25
+-7.45160	112.33130	45	Other places	Arsmankejoe	Jalan Raya Keboan 27
+-7.45187	112.33054	-18	Indomaret	Indomaret Keboan	Jl. Raya Gedek - Ploso
+-7.45191	112.33130	18	Mosque	Masjid Besar Nurul Hidayah	Jl. Raya Keboan
+-7.45194	112.39121	53	Health	Pengobatan Alternatif - Tombo Al-Khoir	Jl. Panti Asuhan Yatim, Ngudi Lor, Bandung, Kec. Gedek
+-7.45202	112.33118	49	Other places	Farmer	Ds Ngusikan Kec Ngusikan Kab Jombang
+-7.45203	112.33089	46	Other places	SDN CUPAK	Munggut Cupak Ngusikan
+-7.45210	112.32589	20	Mosque	Masjid Besar Nurul Hidayah Keboan	Jombang
+-7.45221	112.33121	37	Restaurant	Keboan	Keboan
+-7.45234	112.39191	5	Minimarket	Toko Pojok Al Ibad	Unnamed Road
+-7.45238	112.33194	9	Shop	Tj-Computer	Jalan Raya Keboan
+-7.45264	112.39356	7	Cafe	Angkringan Arjuna New Madyo Laras	Jl. Mojokerto-Lamongan No.31
+-7.45287	112.35375	61	Other places	Bengkel PT Pria	Jl. Raya Kedungsari No.184
+-7.45296	112.31233	9	Mosque	Masjid Jami' Daarussalaam Jombatan Kesamben Jombang	
+-7.45329	112.35847	55	Travel	Ayam geprek mbajuu ngedabrussss	H94V+GRV, Gg. Eprek, Bandung Wetan, Bandung, Kec. Gedek, Kab
+-7.45333	112.33704	39	Other places	PTG MULTIPROJECTS	Gano Tahu Betro Barat RT03 RW04 Betro Kemlagi
+-7.45345	112.34813	9	School	YPDS IBNU SINA Kedungsari	Jl. Raya Sidowangun Ds. Kedungsari Kec. Kemlagi
+-7.45359	112.33695	39	Other places	Gano Tahu Homebase	Gang Paving Jl.P.Diponegoro Betro Barat RT03 RW04 Ds. Betro
+-7.45364	112.35242	1	Shop	Bedug Langgeng	Jl. Raya Kedungsari (Simpang Tiga
+-7.45372	112.35647	32	Shop	Ita Collection	RT.07 rw03
+-7.45408	112.39397	33	Cafe	Warkop Kompak	Jl. Kauman
+-7.45409	112.37659	17	Government office	Balai Desa Gembongan ꦧꦭꦻꦢꦺꦱꦒꦼꦩ꧀ꦧꦺꦴꦔꦤ꧀	Mojokerto
+-7.45410	112.31933	32	Beauty and barber	Asri Official	Jalan Pojok Rejo 3
+-7.45410	112.31933	51	Other places	Jual Obat Keputihan Herbal Nasa	Jalan Desa Podoroto 4
+-7.45415	112.39496	28	School	SD Negeri Gedeg	Mojokerto
+-7.45416	112.39674	27	School	SD Negeri Gedeg	Mojokerto
+-7.45421	112.39856	10	School	SMA Negeri 1	Jl. Pendidikan No.55
+-7.45426	112.35677	69	Beauty and barber	Nayyara Beauty Care	Dsn.Ngares kulon Ds.Ngares kidul Rt.07 Rw.03 kec. gedeg kab
+-7.45429	112.36790	16	School	SMK Cendekia Muttaqin	Jl. Magersari - Ngareskidul No.147
+-7.45442	112.34157	27	Shop	YODIV collection	jl.P Diponegoro Barat No.41
+-7.45455	112.34039	58	Other places	Kolam Renang Pak Yono	Jombang
+-7.45457	112.31906	19	Mosque	Masjid Rahmat Nggaru Podoroto	Jombang
+-7.45458	112.39647	60	Other places	Balai Desa Gedeg	Mojokerto Kabupaten
+-7.45463	112.39542	33	Mosque	Masjid Baiturrahman Gedeg	Mojokerto Kabupaten
+-7.45467	112.36766	33	Other places	SMP Karya Gedeg	Jl. Magersari - Ngareskidul No.147
+-7.45476	112.39695	6	Restaurant	Garis Senja Coffee Shop	Jl.Kemerdekaan
+-7.45479	112.37218	5	School	SMP Negeri 1 Gedeg	Jl. Soekarno Hatta Jl. Raya Mulyosari No.134
+-7.45487	112.34264	42	Other places	Adillah Percetakan Bordir Printing	JL. Raya Betro, Betro Wetan, Kabupaten Mojokerto
+-7.45488	112.35449	12	Health	Puskesmas Kedungsari	Mojokerto Kabupaten
+-7.45488	112.37095	53	Other places	Mulyosari Sesuka Hati	Sekretariat Mulyosari
+-7.45494	112.37815	3	Shop	Gundamen Hobby Mojokerto	Jalan Garbo 26
+-7.45494	112.39281	30	Other places	MI Muhammadiyah Gedeg	Jl H Nur Hasyim No.6
+-7.45499	112.36646	62	Other places	Mburi Club and Pub	Jl. Raya Ngares Kidul
+-7.45500	112.36750	25	School	Pondok Pesantren Salafiyah Roudhotul Muttaqin	Jl. Raya Ngares Kidul No.129
+-7.45505	112.35473	4	Shop	Rengga Cell	Jl. Magersari - Ngareskidul No.56
+-7.45509	112.36816	7	Cafe	Warung Doyong	No Jl. Magersari - Ngareskidul No.147
+-7.45517	112.38431	45	Other places	PT Energi Agro Nusantara	Jl. Raya Gempolkrep
+-7.45520	112.35888	7	Government office	Desa Pojokrejo	Gudang, Pojok Rejo, Kec. Kesamben
+-7.45527	112.36865	2	School	Pondok Pesantren Hidayatul Quran Taman Sholaya	Dsn. Ngareswetan, RT./RW/RW.016/006
+-7.45534	112.36096	52	Other places	Proyek Bio Ethanol 100KL/Day, PTPNX, PG Gempol Krep Mojokerto	Jl. Raya Gedeg
+-7.45534	112.39391	36	Cafe	Warung Pojok Bu Sriah	Jl. Magersari No.16
+-7.45543	112.34526	33	School	Ponpes NU Mojopahit Islamiyah Betro	Jombang
+-7.45547	112.39123	31	Cafe	Republik Wisanggeni Coffee	Mojokerto Kabupaten
+-7.45548	112.38418	51	Other places	Proyek Bio Ethanol 100KL/Day, PTPNX, PG Gempol Krep Mojokerto	Jl. Raya Gedeg
+-7.45548	112.39489	24	Minimarket	Cv. Restu Abadi	Jalan Raya Gedek
+-7.45555	112.37379	72	Car and motorbike	Galil99 Auto Detailing	gembongan
+-7.45555	112.39663	33	Restaurant	Bakso Marjex	Jl. Pendidikan
+-7.45559	112.37203	41	Shop	Ali KidsWare	Jalan Zainal Nomor 121 RT. 04 RW.II
+-7.45574	112.37830	7	Minimarket	Kios Pertanian Sahabat Tani	Jl. Sarengah
+-7.45578	112.36023	18	Restaurant	PT. Reza Perkasa	Jl. Raya Kemantren
+-7.45583	112.36116	5	Mosque	Masjid Taqwallah	Jl. Raya Ngares Kidul
+-7.45583	112.36124	26	Mosque	Balai desa wuluh kecamatan kesamben jombang	Desa Wuluh Kesamben Jombang
+-7.45583	112.39238	9	Restaurant	Ferry Bakery	Jl. Raya Gempolkrep No.2
+-7.45586	112.33828	1	Sport	Griya Trophy Mojokerto	depan tambangan, Jl. Raya Betro Barat
+-7.45587	112.39411	39	Other places	SMA Negeri 1 gedeg	Jl. Pendidikan No. 55
+-7.45592	112.39601	31	Shop	Grosir Kurma Mojokerto	Jl. Pendidikan No.7
+-7.45594	112.38619	9	Restaurant	Warung Mbak Sri	jl. stasiun 2 ,rt 11/ rw 02,no 450
+-7.45597	112.36097	42	Other places	RG Sparepart hp	Jl. Magersari - Ngareskidul
+-7.45603	112.39206	8	Shop	Maju Jaya Meubel	Jalan Raya Gempol Kerep 4
+-7.45609	112.31908	41	School	MI Al Ihsani Podoroto	Jombang
+-7.45613	112.39195	26	Shop	Sinar Permata Cell	Jalan Raya Gedeg-Ploso RT. 1 RW. 2
+-7.45615	112.31867	27	School	SMP Harapan Kesamben	Jombang
+-7.45617	112.31982	25	School	SMK Al-Ihsani	JL. AGUS SALIM
+-7.45620	112.39556	14	Hospital	Puskesmas Gedeg	Jalan Raya Gempolkerep
+-7.45621	112.31975	20	School	Masterprimajombang	Jombang
+-7.45621	112.31975	21	School	Quantum Airlangga SC	Jalan Agus Salim 4
+-7.45622	112.39529	60	Other places	Klinik 33	Unnamed Road
+-7.45626	112.39179	-6	Alfamart	Alfamart Raya Gedek	Jl.Raya Gempolkerep (362801
+-7.45627	112.39394	0	Hospital	RSUD R.A. Basoeni	Jl. Raya Gedek - Ploso No.17
+-7.45628	112.39180	43	Restaurant	Tokokepo	Jl.Raya Gempolkerep (362801
+-7.45630	112.39822	12	School	Smp Gedeg Swasta [Mojokerto]	Mojokerto
+-7.45637	112.39092	39	Other places	Garasi Palet | Furniture & Interior	Jl. Pendidikan No.1, RT.22/RW.05
+-7.45637	112.39164	12	Cafe	Warung Kopi Mayang Seto	Jl. Raya Gempolkrep No.25
+-7.45641	112.39594	42	Other places	Klinik Ruqyah Mojokerto	Ds. Batan Krajan RT 02 RW 01, Kecamatan Gedeg, Kabupaten Moj
+-7.45645	112.39175	45	Other places	CV.Bumi Amanah Sejahtera	Jl. Raya Gedek - Ploso
+-7.45647	112.33917	31	Other places	Adillah Bordir & Printing	Betro, Kemlagi, Mojokerto, Jawatimur
+-7.45647	112.39413	102	ATM	ATM Bank Negara Indonesia	Rumah Sakit Umum Daerah Raden Achmad Basoeni, JL Raya Gedek
+-7.45652	112.39507	29	Cafe	Warkop Semar 337	Ds. Gedeg, 9 No.2, RT.9/RW.2
+-7.45654	112.34053	26	Other places	Libbas Sablon	Betro Barat
+-7.45658	112.38792	6	Shop	Rasya Cell	Dusun Ngudikidul RT. 19 RW. 04 Gang Kartini Gempolkerep
+-7.45666	112.39791	14	School	Smp Pgri Gedeg	Jalan Raya Gedeg 77
+-7.45675	112.39095	32	Other places	Puskesmas Gedeg	Jalan Raya
+-7.45677	112.38959	43	Other places	Energi Agro Nusantara	jalan raya gempolkerep
+-7.45678	112.33698	43	Travel	Hamis Group	Jombang
+-7.45684	112.31951	59	Other places	RA Al Ihsani Podoroto	Jombang
+-7.45686	112.39058	5	Cafe	Warung Babe Gedeg	Jl. Raya Gedek - Ploso No.192, RT.5/RW.23
+-7.45686	112.39993	52	Other places	Polsek Gedeg	Jalan Raya Gempolkerep
+-7.45692	112.38805	14	Government office	Balai Desa Gempolkerep	Jl. Stasiun RT. 18 RW. 04 Desa Gempolkerep Kecamatan Gedeg
+-7.45694	112.38792	13	Government office	Village Hall Gempolkerep	Jl. St. No.12
+-7.45720	112.34190	5	Mosque	Masjid Al Abror	Jl. Raya Betro
+-7.45723	112.33650	35	Restaurant	Salad Buah Sal Thul	Jl. Cut Nyak Dien
+-7.45729	112.38971	31	Pharmacy	Apotek Gedeg Farma	Jl. Raya Gempolkrep No.705
+-7.45739	112.38820	22	Restaurant	Pasar Gedeg	Jl. Magersari - Ngareskidul No.192
+-7.45740	112.38291	27	Other places	PG Gempolkrep	Gedeg
+-7.45741	112.34198	23	Shop	Jackz Cloth	Gang Moderasi
+-7.45741	112.34198	27	Other places	Hamis Sablon	Jl. Raya Betro, Desa Betro, Kecamatan Kemlagi
+-7.45742	112.38681	20	Shop	Toko Pak Gun	Dsn. Sukosewu Ds.Gempokerep Kec. Gedeg no.202
+-7.45751	112.38695	14	Cafe	Chalaroste Cafe	jl raya gedeg
+-7.45757	112.38239	13	Hospital	Klinik Pratama Nusa Medika	Jl. Raya Gempolkrep
+-7.45760	112.38739	4	Restaurant	Toko Fausta Mitra Abadi	Jl. Raya Gempolkrep No.185
+-7.45761	112.38657	23	Shop	Kanaya Barokah	Jln. Raya Gempolkerep, Dsn. Ngudi Kidul Ds. Gempolkerep Kec
+-7.45761	112.38657	52	Travel	PT. Arminareka Perdana Mojokerto "Travel Umroh & Haji Plus"	Mojokerto
+-7.45763	112.38641	34	Other places	Jual Beli Laptop Bekas Mojokerto	jln. raya gempolkerep, kec. gedeg, mojokerto
+-7.45834	112.32344	2	Shop	WS Putra Toserba	Jl. Kedungsambi
+-7.45863	112.34937	42	Other places	MWC NU Kesamben	Mojokerto Kabupaten
+-7.45883	112.30043	24	Mosque	Musholla Al-Ikhsan Sidodadi	Sapon Jombatan Kesamben
+-7.45900	112.36337	63	Other places	Nazr Tour and Travel	Jalan Raya
+-7.45905	112.35710	46	Restaurant	Queens Cake And Cookies	Mojokerto Kabupaten
+-7.45906	112.33701	50	Other places	TPQ Al-Azhar Kesamben	Jalan Imam Bonjol 12
+-7.45908	112.33709	31	School	TK Pertiwi	Jombang
+-7.45909	112.32516	30	Restaurant	Dapur MK	Jombang
+-7.45931	112.39300	45	Other places	Star Residence	Jalan Kesamben 5
+-7.45931	112.39300	70	Other places	star residence 5 kesamben jombang	Jalan Kesamben 5
+-7.45935	112.33787	30	Other places	SDI Tebuireng Ir. Soedigno Kesamben	Jombang
+-7.45944	112.30076	30	School	MI Miftahul Ulum	Jl. Kedung Betik
+-7.45950	112.36801	40	Shop	Freelax Clothing Industries	Jalan Raya Wuluh, Dsn.Babadan, Kec.Kesamben
+-7.45967	112.30090	61	Other places	Undangan Kekinian Jombang	Jombang
+-7.45970	112.30141	23	Mosque	Masjid SABILUL MUTTAQIN Sapon	Sapon Jombatan Kesamben
+-7.45980	112.36096	31	Restaurant	nasi pecel Mbak Toeti	Bayangkara Stasiun Mojokerto
+-7.45986	112.30186	38	Other places	Dsun,sapon Kab Jombang	Jombang
+-7.45990	112.36137	53	Other places	Infokom Ansor Kesamben	Dsn Sapon Ds Jombatan Kecamatan Kesamben
+-7.45997	112.36114	45	Beauty and barber	Zhizha Shop	Desa wuluh kesamben
+-7.46009	112.39152	42	Other places	Rhere Kids	Dsn.karangri, RT.03/RW.05
+-7.46018	112.39123	68	Other places	Dan market	jln raya sidomakmur
+-7.46027	112.30719	18	Shop	Tanti Collection Sumobito	SD Negeri Kendalsari 02 Sumobito\n0856-4589-2711\nhttps://ma
+-7.46027	112.30719	49	Beauty and barber	Nasa skincare Jombang 085607254441	Jombang
+-7.46027	112.30719	51	Other places	NU Jombatan Kesamben	Jombang
+-7.46028	112.32454	45	Shop	Mojo Muffler	Jombang
+-7.46031	112.30389	64	Other places	Dewi Dewi Trans	Jombang
+-7.46035	112.39044	13	Restaurant	Warung Kita 99 Karangri	Jombang
+-7.46044	112.38866	60	Beauty and barber	Salon Any Cosmetik	karangri, Blimbing
+-7.46046	112.39191	5	Shop	AZKA OPTIK	Dusun Ngembul Desa Kesamben Kecamatan Kesamben
+-7.46046	112.39317	59	Other places	Grand Zam Zam Regency	Grand zam zam regency
+-7.46047	112.39191	44	Other places	Rumah Qonita & Qamara	Jatiduwur Kesamben Jombang
+-7.46054	112.30433	21	Mosque	Mushola AL QORROBALLOH	Jombang Regency
+-7.46064	112.33752	30	Other places	MTs Sains Salahuddin Wahid Tebuireng	Jalan Sumobito-Kesamben, Ngembul, kecamatan Kesamben
+-7.46065	112.33723	26	Other places	SMK Swadaya Milenial	Jl. Raya Kesamben No.8
+-7.46070	112.34427	65	Beauty and barber	Sifaul Rahma Sulam	RT.01/RW.02
+-7.46077	112.38828	46	Shop	zhie collections	Jombang
+-7.46080	112.38293	31	Other places	Rayya Laundry	Jl. Sidomakmur No.70
+-7.46084	112.39017	54	Other places	Jombang Sablon dan Konveksi Crosswild Screenprinting	Jalan Kesamben 2
+-7.46089	112.33733	1	School	SMP Swadaya	Jl. Raya Kesamben No.8
+-7.46103	112.37697	36	Cafe	Warung Kopi Abilowo	Gedeg
+-7.46114	112.33710	18	Mosque	Masjid Syuhada	Jalan Raya Kesamben
+-7.46122	112.33758	21	Government office	Balai Desa Kesamben	Jombang
+-7.46132	112.33818	43	Restaurant	Es Ohyen Mbak Is	Jombang
+-7.46137	112.32359	58	Other places	Semesta Harmonika	RT.06/RW.05
+-7.46139	112.33818	14	Shop	Pasar Kesamben	Jombang
+-7.46146	112.38760	34	Other places	Puskesmas Blimbing Kesamben	Jl. Kimia Farma No.12
+-7.46151	112.39200	44	Other places	Rumah Daarut Taqwa Jatipandak Kesamben	Jalan Kesamben 22
+-7.46151	112.39200	52	Other places	UD MESIN TANI Berkah	Jalan Kesamben 5
+-7.46152	112.33945	35	Restaurant	Kesamben jozz	DSN.pg gunung kec kesamben kab blitar jawa timur indonesiaf
+-7.46169	112.33740	5	Bank	BRI Unit Kesamben	Jalan Raya Kesamben
+-7.46174	112.32298	35	Government office	Tpu Kedungboto	Jombang
+-7.46179	112.33739	24	Bank	Bank Jombang Kecamatan Kesamben	Jombang
+-7.46181	112.34487	3	Pharmacy	Apotek Amar Farma	Jl. Tugu Pahlawan No.107
+-7.46187	112.34158	36	Other places	Wilwatikta Live and Recording Studio	Jl. Raya Kesamben
+-7.46188	112.34495	52	Other places	MDS Art	jl.pojok rejo, kec.kesamben
+-7.46192	112.34257	49	Other places	RUMAH BASMALAH, Architech & Contractor	Dusun Ngerco Jalan Raya Indomaret No.65, RT.02/RW.02
+-7.46196	112.32494	34	Government office	Makam Umum Kedungboto	Jombang
+-7.46199	112.34521	28	Other places	MI Al Hidayah Pojokrejo	Jl. Tugu Pahlawan No.112
+-7.46200	112.34379	13	Hotel	Alfalah Kesamben	Jalan Raya Tugu Pahlawan 74
+-7.46204	112.34334	31	School	Ma Al-Falah	Jombang
+-7.46209	112.34229	3	Indomaret	Indomaret Pojok Rejo	8f8d854c380eb1b
+-7.46215	112.35174	42	Shop	Phone Sell	Jl. Dusun Delik RT.02 RW.01
+-7.46224	112.31699	7	Restaurant	Toko Oren & Henta Hantaran	Jl. Raya Ngemplak, RT.01/RW.08
+-7.46274	112.34914	8	Hospital	Klinik Pratama Ngoro	Jalan Raya Supriadi 68
+-7.46282	112.34725	8	Shop	Aqiilaa JS Collection	Jl. Supriadi, RT.03/RW.01
+-7.46282	112.35088	30	Bank	BJM Kesamben	Jombang
+-7.46292	112.34766	6	Shop	Agen Nasa Pojokrejo Kesamben	Jalan Pojok Rejo 3
+-7.46344	112.31519	16	Restaurant	Ngemplak Podoroto	Jombang
+-7.46345	112.35042	25	Government office	DotNet fiber home	pojokrejo kesamben jombang
+-7.46365	112.35069	3	Sport	Rayatama Fitness center	jl supriadi 64 ngoro
+-7.46374	112.33221	32	Cafe	Wedang Omahan	Jl. Krajan, RT.03/RW.12
+-7.46419	112.33339	21	Shop	Toko Bunga Surabaya	ngembul kesamben jombang
+-7.46434	112.34541	24	Sport	Lapangan Sepak Bola Pojokrejo	Jombang
+-7.46438	112.39910	33	Shop	Maju Jaya Furniture	Jalan Raya Gempol 15
+-7.46441	112.33693	31	Other places	Kantor Pos	Jalan Raya Kesamben
+-7.46479	112.33673	42	Other places	Puskesmas Kesamben	Jl. Sumobito - Kesamben Raya No.3A
+-7.46494	112.33140	28	Car and motorbike	UD. Ambe Wahyu Sentosa	Dsn. Candisari RT 02 RW 01, Ds. Jombatan, Kec. Kesamben
+-7.46494	112.33140	53	Other places	Remas Al-Istiqomah	Dsn. Ingaskerep Ds. KedungMlati Kec. Kesamben
+-7.46496	112.33111	34	School	SMP Islam Hasanudin	JL. Stasiun No.24, 66191
+-7.46496	112.33127	17	Cafe	Desa Jombatan Kesamben Jombang	Desa Jombatan Kecamatan Kesamben Kabupaten Jombang Provinsi
+-7.46496	112.33127	53	Other places	Stokist Nasa Kesamben Jombang 085730314842	Jalan Kesamben 8
+-7.46497	112.33109	10	School	SMA Wiyata Dharma	Dusun Brongkos No.66191
+-7.46500	112.33103	44	Shop	Pegadaian Persero. PT	Jalan Jugo 17
+-7.46504	112.33108	42	School	Sekolah Menengah Pertama Negeri 1 Selorejo	Dusun Siraman
+-7.46506	112.38448	67	Other places	Pertigaan Belimbing Fotocopy	Dusun Blimbing
+-7.46574	112.33582	19	School	Sd Negeri Kesamben	Jombang
+-7.46589	112.33655	25	Government office	Polsek Kesamben	Jl. Raya Gedek - Ploso
+-7.46592	112.33616	1	Restaurant	Swalayan Global Mart	Jl. Raya Kesamben, RT.3/RW.13
+-7.46667	112.30655	68	Other places	KUD Restu Agung	Jalan Raya Selorejo 6
+-7.46794	112.39627	13	Sport	Sumur Bekucuk	Dsn.Bekucuk Ds.Tempuran Kec.Sooko
+-7.46802	112.32465	44	School	SD Negeri 01 Wuluh	Ds Wuluh 89,Kesamben
+-7.46812	112.39609	20	Government office	Ikatan Pemuda Bekucuk	jl. tirta husada no.19, Ds. Tempuran, Kec. Sooko, Kab. Mojok
+-7.46824	112.39871	35	Minimarket	Gubug Raesha	Perum Griya Sooko Asri No.03 Blok G
+-7.46855	112.33651	48	Other places	UGD Cell Service Hp & Tablet	Jl. Raya Kesamben, Kesamben, Jombang (Depan Polsek Kesamben
+-7.46871	112.34525	40	Shop	KOLFI - Kolam Ikan Fiberglass - Minimalis, Praktis, Ekonomis	Dusun Cangkringmalang RT 02 RW 01 Desa Carangrejo Kecamatan
+-7.46871	112.34525	53	Other places	Distributor Nasa Jombang 081249892466	Jombang
+-7.46906	112.39838	44	Other places	Griya Sooko Asri	Jombang
+-7.46910	112.33694	28	Other places	MTs Sains Salahuddin Wahid Tebuireng Kesamben Jombang	Jalan Raya Ngembul-Watudakon, Kecamatan Kesamben, Kabupaten
+-7.46915	112.39632	50	Other places	SDN Tempuran Kec. Sooko Kab. Mojokerto	Jl. Tirta Husada No.10, Kec. Sooko, Kab. Mojokerto
+-7.46917	112.39641	57	Car and motorbike	Maestro Auto Detailing Carcare	Bekucuk, RT.02/RW.03
+-7.46966	112.33678	14	School	Ma Sains Tebuireng	Jl Kesamben - Sumobito, Desa Kesamben, Kecamatan Kesamben, K
+-7.47000	112.35611	42	Other places	Kali Buduksambi	Jombang
+-7.47446	112.36572	65	Other places	Sedana Farm	Jombang
+-7.47619	112.36891	53	Car and motorbike	Adhitya Garage	Dusun Segung Rt3, Rw1
+-7.47639	112.37958	7	School	SD Negeri Jombok 02 Kesamben	Jl. Raya Jombok No.- Desa
+-7.47680	112.37714	31	Other places	SMP Negeri 2 Kesamben	Jalan Raya Jombok 37
+-7.47688	112.37787	27	Other places	SMP Muhammadiyah 4 Kesamben	Jalan Raya Jombok 93
+-7.47743	112.39643	30	Other places	Service printer panggilan mojokerto	Dusun Mojoranu Desa Mojoranu Kecamatan Sooko
+-7.47780	112.37539	44	Other places	Maktabah Abi Harits Al-Jawi	Jombok Kesamben
+-7.47785	112.37525	2	Mosque	Masjid Al-Buruj	Dsn. Plosorejo Ds. Jombok
+-7.47831	112.30925	39	Other places	Puncak Gunung Jabalkat	Jombang
+-7.47904	112.33410	62	Other places	PT Dinamika Megatama Citra	Jl. Sumobito - Kesamben
+-7.48000	112.32915	41	Other places	Kali Gedongbajul	Jombang
+-7.48000	112.36999	36	Other places	Situs Trowulan	Jombang
+-7.48053	112.37106	39	Other places	SMP Alam Al Amin - Pesantren Al Amin	RT.9/RW.2
+-7.48316	112.36797	4	Minimarket	Hani Center	Jalan Raya
+-7.48321	112.38898	47	Beauty and barber	Rosi Store Mjk	Mojokerto
+-7.48337	112.30727	39	Other places	Puncak Gunung Jabalkat	Jombang
+-7.48448	112.36730	53	Other places	KIGA Creative	Desa Jl. Plosorejo, RT./rw/RW.02/01
+-7.48456	112.33282	52	Other places	Ud. Mesin Tani	Jombang
+-7.48456	112.33282	53	Other places	Kandang Pojok Mandiri farm	https://maps.app.goo.gl/hPLRooYVCKxXBPN87
+-7.48456	112.33282	53	Other places	Sedana Farm	Segunung, Jombok
+-7.48477	112.36827	35	Other places	Stasiun Curahmalang	Jombang
+-7.48574	112.38811	13	Shop	antariksa_lakshinta_astina	jln Kedawung Indah RT 4 RW 3 dsn Kedawung Utara ds Bicak kec
+-7.48595	112.33256	14	Shop	Bms Farm House	Kecamatan Kesamben
+-7.48601	112.34060	40	Other places	Fiber glass jombang grup	
+-7.48603	112.36809	35	Other places	Bengkel arwtower	Jombang
+-7.48614	112.36795	23	Shop	Hambrenk Wear House	Jombok RT/RW 01/01, Jl. Plosorejo
+-7.48617	112.38814	10	School	SDN Panggih	Panggih, Trowulan
+-7.48617	112.38814	48	Other places	Perumahan Satrio Graha Mojopahit	Temenggungan, Kejagan, Trowulan
+-7.48617	112.38814	70	Other places	CV Maju Perkasa	Lawang, Jatipasar, Trowulan, Mojokerto
+-7.48617	112.38814	70	Other places	GA bata ringan company	Bejijong Trowulan Mojokerto
+-7.48623	112.31129	-20	Rest area	Rest Area Teras Melati KM 695	Tol Trans Jawa KM 695
+-7.48627	112.31118	4	Restaurant	Soto Madura Wawan	Jombang - Mojokerto Toll Rd
+-7.48630	112.30907	-20	Rest area	Rest Area Km 695 Kedung MLati Jombang	Kedung Melati Kesamben
+-7.48663	112.38905	72	Other places	Arga home	Mojokerto
+-7.48715	112.38873	32	Other places	Service Inkjet Printer Mojokerto	Dsn Mojoranu RT 03 RW 01 Ds Mojoranu Sooko
+-7.48742	112.33129	33	School	SD Negeri Watudakon Kesamben	Jombang
+-7.48751	112.30356	14	Restaurant	Cimol Gendut Kiki	Jalan Melati RT.02 RW.07
+-7.48779	112.30901	40	Mosque	Masjid Nurul Hidayah Dsn Krandegsn Desa Kedungmlati	Dsn. Krandegan Desa Kedungmlati
+-7.48818	112.34832	41	Other places	Agen Nasa Jombang 0858-4309-7978	Dsn Kandangan Ds Carangrejo Kec Kesamben Kab Jombang
+-7.48884	112.30476	1	School	SDN Ngrandulor Peterongan	Jalan Pemuda 3
+-7.48993	112.33152	37	Cafe	JE Cafe	Jl. Sumobito - Kesamben, RT.02/RW.05
+-7.49011	112.33192	33	Beauty and barber	Menonk Salon	Jl. Jambu
+-7.49014	112.33212	29	Shop	Bilqish Hotspot	Jl. Jambu
+-7.49110	112.39860	33	Other places	APrint Service & Printing	Perumahan Grand Kencana Mojokerto 1
+-7.49169	112.36053	56	Other places	Bengkel Las Karya Usaha Bersama	Kendalsari Sumobito Jombang
+-7.49196	112.33186	46	Other places	Balai Desa Watudakon	Jalan Raya Kesamben
+-7.49201	112.30627	34	Other places	SDN Gedangan III	Ngumpak Etan
+-7.49232	112.38895	27	Mosque	Masjid Karangnongko	Mojokerto
+-7.49245	112.38916	49	Other places	Athaya sewa mobil Mojokerto	Tempuran 3 Sooko, Mojokerto
+-7.49299	112.31215	28	Government office	Balai Desa Kedungmlati	SDN Kedungmlati 02 Kesamben
+-7.49307	112.39005	25	Cafe	Warung hantu7	Sambiroto,sooko, gang masjid fattahuddin
+-7.49307	112.39005	42	Other places	Perumahan Karang Kedawang Asri	Karang Kedawang Sooko
+-7.49307	112.39005	42	Shop	Ailyn Shop	karangkedawang, sooko mojokerto
+-7.49307	112.39005	48	Other places	D'luce Studio	D'LUCE STUDIO
+-7.49307	112.39005	68	Other places	Cincin burung	Ds kedawung Sooko Mojokerto
+-7.49318	112.39052	16	Church	Mbah khusaini ilyas	karang nongko sooko
+-7.49320	112.36816	17	Cafe	Subkopi Indonesia	Jalan Niaga Gapura 2
+-7.49328	112.39011	27	Mosque	Musholla Al-Misbar	Unnamed Road
+-7.49347	112.31258	38	School	YPI Miftachul Ilmi	Jombang
+-7.49347	112.31682	50	Other places	Ahli kunci panggilan	jln halmahara,kaliwungu,jombang,jawatimur
+-7.49424	112.38108	62	Other places	Demand Desain	Ds, RT.02/RW.1
+-7.49439	112.36010	5	School	SMP Negeri 2 Sumobito	Kendalsari, Sumobito
+-7.49454	112.35449	23	School	Tpq Al-Hikmah	Jombang
+-7.49466	112.33204	36	Restaurant	Warung Cahaya	Jombang
+-7.49507	112.33254	17	Restaurant	Warung Sate Kambing	Jl. Sumobito - Kesamben
+-7.49509	112.33282	38	Restaurant	Zahra Fish Ikan Hias	Jombang
+-7.49541	112.33220	16	School	ATSWA	Natura Residence J.03, Peterongan
+-7.49569	112.38914	20	School	Ponpes Salafi Al-Misbar	Pondok Kyai Khusien Ilyas
+-7.49656	112.33039	4	Cafe	Ndobos Cafe	Jl. Jeruk Wangi, RT.02/RW.07
+-7.49662	112.35267	34	School	SD Negeri Kendalsari 02	Jombang
+-7.49699	112.39648	11	Shop	De Ranti Store	Dsn. Sasap Ds. Modongan RT/RW 01/01
+-7.49713	112.33945	54	Travel	Pusat Informasi & Pendaftaran Umroh & Haji Khusus ( PT. Cemerlang Haja	Jombang
+-7.49717	112.34218	53	Other places	EX88id joss	Carangrejo kesamben
+-7.49717	112.34222	53	Other places	Kimjon koi farm	carangrejo, kesamben, jombang
+-7.49721	112.32136	35	Restaurant	Warung Sate Ayam Karaya	Jombang
+-7.49729	112.39842	27	Government office	Balai Desa Modongan	Mojokerto Kabupaten
+-7.49740	112.34450	30	Other places	Sma Negeri Kesamben	Jalan Balai Desa 8
+-7.49746	112.33838	2	School	MI Mubtadiul Ulum Carangrejo Kesamben	Jalan Dusun Carangrejo 3
+-7.49759	112.34604	37	Cafe	Warkop & Es Degan Mantap Cak Pitono	Jombang
+-7.49760	112.34529	7	Shop	Masker Cell	Jl. Balai, RT.03/RW.01
+-7.49772	112.34096	21	Bank	Bank BRI Unit Gempolkerep	Jl. Sumobito - Kesamben
+-7.49790	112.34670	25	Other places	Filter air	Jalan Balai Desa 8
+-7.49805	112.34152	8	Mosque	Masjid Besar At Taqwa	Carangrejo, Jalan Raya
+-7.49835	112.39216	54	Other places	Yasmin Tailor Sasap	sasap Sooko Mojokerto\n
+-7.49840	112.34624	23	Mosque	Masjid AL AZIZ	Jombang
+-7.49886	112.33858	49	Other places	Madrasah Tsanawiyah Negeri Kesamben	Jalan Carangrejo
+-7.49890	112.33839	0	School	MTsN 8 Jombang	Jl. Raya Carangrejo No.47
+-7.49901	112.34593	34	Other places	Ada Pallet	Dusun Carangpranti, Desa Carangrejo, Kecamatan Kesamben
+-7.49906	112.39406	28	Beach	Pulau Bunaken	Mojokerto
+-7.49914	112.39117	44	Shop	Reska Galeri	Jl Hayam Wuruk No 4 RT 001 / RW 002, Dsn Pesanan Kedawung Bi
+-7.49922	112.39257	37	Other places	Garasi Elf Sumber Makmur Trans	Jl. Raya Madurejo No.62
+-7.49923	112.39016	47	Other places	Bale Arsitektur (Arsitek berSTRA)	Jl. Raya Bicak No.20
+-7.49958	112.34155	4	Pharmacy	Apotek Carangrejo	Jalan Dusun Carangrejo 3
+-7.49962	112.34155	15	Minimarket	Toko Arafah	8f8d854c5b43859
+-7.49964	112.34393	33	Minimarket	Toko Herbal Asy Syifa Jombang	Jombang
+-7.49995	112.30034	42	Other places	Ponpes Ar Rahmah Peterongan	Jombang
+-7.50000	112.33298	21	Restaurant	Mie Ayam	Jombang

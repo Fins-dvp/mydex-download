@@ -1,0 +1,754 @@
+-6.40003	107.93969	29	Shop	Toko Lucu	Indramayu
+-6.40023	107.96468	7	Restaurant	Waroeng Jhonfoll	Jl. Haurgeulis - Patrol
+-6.40038	107.96601	6	Cafe	Warung Pondok JFRC	Jl. Raya Wanguk Lor
+-6.40050	107.94007	48	Other places	Sablon Plastisol dan Konveksi kaos Distro	Jalan Irigasi bugis. pilangpayung. salamdarma
+-6.40107	107.91056	8	Shop	ARAYA MART	Jl. Irigasi Salamdarma Dsn, Jl. Karang Jaya No.Rt. 14/03
+-6.40150	107.95329	29	Government office	TPU Pilang Payung	Plang Puyung 2
+-6.40231	107.94122	18	Restaurant	Jesu seger	Halaman Toko Lucu, Kesan-Pilangpayung, Salamdarma
+-6.40231	107.94122	31	Other places	blueduzt screen printing	Pilang payung salamdarma anjatan
+-6.40231	107.94122	51	Other places	Bendungan Salamdarma	Salamdarma, Anjatan
+-6.40262	107.93003	64	Other places	Mitra Rian Cell	Bugistua
+-6.40277	107.94509	27	Mosque	Masjid DARUSSALAM pilang payung salamdarma	Indramayu
+-6.40291	107.96416	13	Mosque	Masjid Jami Baiturahmanirahim	Jalan Kedungwunguk
+-6.40304	107.96529	25	Minimarket	AL Reload Shop	8f8c1602561bc50
+-6.40305	107.90894	40	School	Madrasah Ibtidaiyah Swasta Bedeng Satu	Bedeng Satu, Anjatan
+-6.40340	107.94357	35	Shop	Bengkel Las Chevron Putra	Unnamed Road
+-6.40391	107.96436	4	Restaurant	Bakso Dan Mie Ayam Putra Lawu	Jl. Jenderal Sudirman
+-6.40398	107.90866	56	Other places	Agen Jamur Enoki Indramayu	Bedeng Satu
+-6.40428	107.94141	9	Mosque	Masjid Baitul Makmur Kandangsapi 2 Salamdarma	Kandangsapi 2
+-6.40433	107.96442	22	School	UPTD SDN 4 Kedungwungu	Jalan Kedungwunguk 4
+-6.40449	107.96436	17	Car and motorbike	Asd Motor Wanguk	Indramayu
+-6.40450	107.94883	33	Other places	Chevron Putra	jln masjin Darussalam pilangpayung salamdarma rt01rw03 kec.a
+-6.40507	107.90704	19	Mosque	Langgar Al-Karomah	Bedeng Satu
+-6.40556	107.96400	42	Other places	Auni Digital Printing	Jl. Haurgeulis - Patrol
+-6.40631	107.91908	26	Shop	TS Mart	Dusun Mangunsari desa mangun jaya Kec. Anjatan
+-6.40633	107.96396	40	School	LPK Japan Indonesia College	LPK Japan Indonesia College Jl. Kesambi RT016/017, (depan gu
+-6.40642	107.94415	35	Restaurant	RM. Ayam Bakar Tanu Gambreng	Indramayu
+-6.40662	107.97367	24	Mosque	Masjid Miftahul Khasanah	Desa Kedungwungu
+-6.40687	107.96321	31	Beauty and barber	Dj One Barbershop	Jl. Jenderal Sudirman No.29
+-6.40743	107.96328	6	Hospital	Klinik Bunda 2	Jalan Kedungwunguk
+-6.40768	107.96287	32	Restaurant	Sahabat Herbal	Jl. Raya Wanguk No.15
+-6.40771	107.96929	19	School	MTsN Negeri 5 Indramayu	Indramayu
+-6.40944	107.95795	22	Mosque	Masjid Jami al-Huda	Indramayu
+-6.40977	107.91170	38	Other places	Bugistua, Anjatan, Indramayu	Indramayu
+-6.40987	107.94650	28	Other places	SMP Negeri 2 Anjatan	Jalan Irigasi wanguk Desa Kedungwungu Kecamatan Anjatan
+-6.40997	107.96130	0	Cafe	omerta coffee	Jalan raya Haurgeulis - Patrol, Jl. Jenderal Sudirman Kangku
+-6.41029	107.96110	19	Mosque	Masjid Nurul Huda Kedungwungu	Dusun Kangkung Kedungwungu Anjatan Indramayu
+-6.41050	107.96111	9	Shop	Zahwa Cell	Jl. Haurgeulis - Patrol
+-6.41085	107.96089	60	Other places	Toko Makmur	Ds wanguk blok, Bunut Tengah Jl. Haurgeulis - Patrol, RT./RW
+-6.41130	107.95766	10	Shop	Toko Alshoop	dusun, Danayasa
+-6.41215	107.97040	32	Government office	Makam Balong Adem	Jl. Bolong Adem Wetan No.3
+-6.41230	107.95997	1	Shop	Ghina Cell	Jl. Haurgeulis - Patrol
+-6.41231	107.96268	39	Beauty and barber	Rory'z hair cut	Bunut Tengah
+-6.41249	107.95990	5	Restaurant	Warung Nasi Sumber Berkah	Gg. Nusa Indah I
+-6.41268	107.99745	64	Other places	Warung 2 Putra Madiun	Cipedang Aden 2
+-6.41306	107.95798	35	Beauty and barber	Bronis Salon	Bronis salon \nJl. Raya Pasar wanguk
+-6.41311	107.99884	40	Cafe	Waroeng Reskya	Kecamatan Bongas
+-6.41315	107.99659	43	Shop	Aulia Komsel Servis Handphone Laptop Lcd Tv dll	Kecamatan Bongas
+-6.41333	107.95914	4	Cafe	Angkringan Ma Tjas	Jl. Haurgeulis - Patrol
+-6.41333	107.96164	14	Restaurant	Wanguk Garden	Unnamed Road
+-6.41354	107.96090	53	Other places	Kaktus Naga	Dusun Bunut Kidul Ds. Wanguk Kec. Anjatan
+-6.41359	107.95941	5	Restaurant	Mie Ayam Baso Sabar Menanti	Jl. Haurgeulis - Patrol
+-6.41363	107.95913	91	ATM	Agizt Sport	Depan Bank BRI, Jl. Haurgeulis - Patrol blok Bunut Kidul No
+-6.41365	107.95912	27	School	TK Babussalam	Dusun salamdarma Rt.05 Rw.02 Desa bugistua Kec. Anjatan
+-6.41365	107.95912	33	Other places	Chevron Putra	jln masjin Darussalam pilangpayung salamdarma rt01rw03 kec.a
+-6.41371	107.95900	82	ATM	Bank BRI ATM	Indramayu
+-6.41435	107.95860	36	Restaurant	Soto Ayam Kampung Daging Khas Lamongan	Indramayu
+-6.41480	107.95784	44	Minimarket	Uti	Pasar Wanguk Blok H No. 41, JL Patrol Haurgelis, RT 01 RW 01
+-6.41526	107.95811	19	Restaurant	Pasar Wanguk	Jl. Jenderal Sudirman No.56
+-6.41527	107.95804	5	Shop	Khansa Busana	pasar Jl. Raya Wanguk Lor
+-6.41529	107.95711	26	Other places	SMK Al-Huda	Jl. Masjid Jami' Al Huda Ds. Kedungwungu Kec. Anjatan Kab.In
+-6.41579	107.95785	33	Car and motorbike	Pratama Aksesoris Motor	Jl. Jenderal Sudirman
+-6.41591	107.95757	7	Restaurant	Solo's Meatballs And Chicken Noodle Mas Gendon	Jl. Jenderal Sudirman
+-6.41598	107.95892	33	Mosque	Musholla Al-Munawwaroh	Unnamed Road
+-6.41621	107.96063	51	Other places	Pt Bhakti Persada Jaya Indramayu	Indramayu
+-6.41646	107.96907	52	Other places	Balong Adem Wetan creativ	Indramayu
+-6.41686	107.95712	39	Other places	Pusat Gadai Indonesia - Haurgeulis	Dusun Gembol RT/RW 019/009, Desa Sumber Mulya
+-6.41698	107.95822	39	Other places	Lapak Wanguk Garden	jalan irigasi wanguk, dusun bunut kidul, desa wanguk, anjata
+-6.41703	107.95686	38	Shop	Toko Jihan	Toko Jihan
+-6.41704	107.95679	4	Restaurant	Sate Nikmat	Gg. Dollar
+-6.41708	107.90096	30	Other places	Pondok Pesantren Hidayatul Mubtadiin Salamdarma	Dusun Salamdarma
+-6.41713	107.95824	35	Car and motorbike	Midas Motoshop	Jl. Irigasi Wanguk No.3 RT/RW 10/03
+-6.41738	107.95920	14	Shop	Agizt Sport	Jalan raya wanguk 26 dusun bunut kidul desa wanguk rt. 07 rw
+-6.41746	107.99432	25	Mosque	Masjid Jami Baitul Muqorrobin	Aden 3
+-6.41749	107.96186	14	Government office	Kantor Desa Wanguk	Jl. Irigasi Wanguk No.28
+-6.41757	107.95999	30	School	SMP IT Al Hikmah	Samping Toko Besi H. Rokmat) Prov, Jl. Irigasi Wanguk Bunut
+-6.41768	107.95895	31	Hospital	Rumah Sakit Dharma Ayu Medistra	Jalan irigasi Wanguk
+-6.41769	107.90076	1	Mosque	Masjid Jamie Al-Fudhola Salam Darm	Dusun Salamdarma Desa Bugistua Kecamatan Anjatan
+-6.41776	107.96027	52	Other places	Dunia Besi	Jalan Irigasi Wanguk
+-6.41777	107.96519	30	Other places	Ponpes IBS Al Hikmah Anjatan	Jl.Irigasi Wanguk Dusun Balongadem
+-6.41789	107.99431	30	Other places	Pandu Studio	blok kanem
+-6.41800	107.95637	42	Restaurant	Ayam Geprek Nobita	depan pabrik gabah perapatan, Jl. Jenderal Sudirman Jl. Haur
+-6.41807	107.90127	71	Other places	Luky Art	Indramayu
+-6.41873	107.95602	13	Shop	Jati Alami Furniture	Indramayu
+-6.41885	107.95603	25	Shop	Wins Cell	Jalan Raya
+-6.41887	107.95978	8	Restaurant	Mie Ayam Kemayoran	Desa Sumbermulya, Blok
+-6.41892	107.97861	47	Park	My Backyard	Indramayu
+-6.41895	107.97536	23	Mosque	Masjid Baitul Muttaqin	Leyod
+-6.41902	107.97332	28	Shop	Toko Tinton	Jl. Irigasi Wanguk
+-6.41904	107.97311	4	Restaurant	Seblak Bang Jarwo	Jl. Irigasi Wanguk Nlok Lonyod,wanguk,anjatan,kab Indramayu
+-6.41908	107.94801	50	Other places	UPTD Puskesmas Cipancuh	Jln Gatot Kaca No. 13 Cipancuh
+-6.41963	107.97764	36	Other places	Smk Al Hikmah Anjatan	Jl.Irigasi Wanguk Blok Balongadem Desa Wanguk
+-6.41967	107.97803	46	Shop	Amanda STORE	jl Raya Wanguk
+-6.41972	107.97847	12	Restaurant	Mi Ayam Rafadly	jalan pemuda blok 2 karang tumaritis (poncol)
+-6.41972	107.97847	20	Restaurant	Widjaya Broiler	Jalan Sebelah barat,Kios Blok. A II No.59 Pasar Haurgeulis I
+-6.41974	107.97847	25	Restaurant	Kimbab Cip Hgl	Indramayu
+-6.41974	107.97847	28	School	SDN Haurgeuliskolot	Haurgeulis
+-6.41974	107.97847	29	School	MI Unggulan Sumbermulya	Indramayu
+-6.41974	107.97847	53	Other places	TK PUI Haurgeulis	Jl. Kauman Dalam
+-6.41974	107.97847	59	Beauty and barber	Pangkas Rambut Bang Epul	Haurgeulis
+-6.41974	107.97847	71	Other places	Haurgeulis kotaku tercinta	Indramayu
+-6.41981	107.99352	56	Other places	SMK Al-Hijrah	Indramayu
+-6.42011	107.95518	33	Other places	Toko Andika Sumbermulya (A1 & A2)	Jl. Jenderal Sudirman
+-6.42033	107.98407	37	Other places	Kampoeng Peradaban Ummul Khoir	Jl. Irigasi Wanguk Dusun Bunut Kidul Ds.Wanguk Kec. Anjatan
+-6.42038	107.95459	4	Restaurant	Sambalado Populer Ayam Gepuk	Jalan Raya
+-6.42067	107.98743	6	School	MI Plus Laa Tahzan Anjatan	Jl. Raya Wanguk
+-6.42071	107.95372	7	Hotel	Penginapan Rumah Kita	Jalan Raya Haurgeulis
+-6.42084	107.98966	4	Shop	Yulia Jaya Tani Pupuk	blok lonyod, Jl. Irigasi Wanguk
+-6.42090	107.98997	21	Restaurant	Kedai Sinar Darma Ayu	Indramayu
+-6.42094	107.99292	16	Mosque	Masjid Jami' Baitul Muqorrobin Cipedang	Blok Kanem Bongas
+-6.42122	107.99300	-22	Alfamart	Alfamart	Jl. Irigasi Raya Desa Blok K6, RT.05/RW.02
+-6.42132	107.95338	60	Beauty and barber	Neza Putri	Indramayu
+-6.42145	107.96030	37	Other places	Ci Nini	Indramayu
+-6.42198	107.99390	42	Other places	Desa Jayamulya, Indramayu	Jl.PU Blok Cipedang Lasdam, Desa Jayamulya
+-6.42204	107.99390	52	Other places	Madrasah NU Al-Kautsar Purwosari	Blok Purwosari Desa Jayamulya Kecamatan Kroya
+-6.42208	107.99525	64	Other places	Danareja Agri Investama	Danareja Kulon
+-6.42224	107.95274	5	Car and motorbike	Permata Motor Haurgeulis	Sumbermulya, Kec. Haurgeulis
+-6.42238	107.95242	18	Hotel	Cinini Sumbermulya Haurgeulis	Indramayu
+-6.42250	107.95152	26	Hotel	Perumahan BTN Pring Ayu Cinini	Indramayu
+-6.42298	107.95201	34	School	SD Negeri Cinini	Indramayu
+-6.42329	107.99569	31	Shop	Mess DBL audio	RT.01/RW.02
+-6.42475	107.94898	19	Mosque	Masjid Baitul Mustaqim Cinini	Indramayu
+-6.42482	107.94913	7	School	Madrasah Ibtidaiyah Guppi Cinini	Blok masjid baitul mustaqim Cinini, RT.011/RW.wr. 006
+-6.42517	107.95209	29	Shop	Genthapuspa Niaga	Jl.Jendral Sudirman Sumurwedi Sumbermulya Haurgeulis
+-6.42573	107.95068	6	Government office	Kantor Kuwu Desa Sumbermulya	Unnamed Road
+-6.42643	107.95006	24	Mosque	Masjid Nurul Huda Sumbermulya	Indramayu
+-6.42643	107.95006	26	Shop	Family Berkah Frozen Food	jalan sumurwedi-haurgeulis
+-6.42643	107.95006	29	Beauty and barber	Al Fazza Barbershop	Jl. Jenderal Sudirman, Mekarjati, Haurgeulis
+-6.42643	107.95006	8	Shop	Berkah Mulya	Toko berkah Mulya 2, Sumbermulya, Kec. Haurgeulis, Kabupaten
+-6.42668	107.94702	31	Minimarket	Toko Ryu	8f8c1615286bd1d
+-6.42684	107.94982	35	Cafe	Warung Safari Ibu Aliyah	Jl. Haurgeulis - Patrol
+-6.42734	107.94960	72	Other places	Lapak Gemblong Legendaris Sumurwedi	Blok, Sumur Wedi Dua Depan Gang Jambu
+-6.42739	107.94846	15	Gas station	Spbu 3445216	jendral Sudirman
+-6.42742	107.94954	43	School	PKBM Sumber Mulya	Indramayu
+-6.42753	107.94933	38	Restaurant	Iif Aquarium	Indramayu
+-6.42871	107.94889	3	Car and motorbike	Tridjaya Motor	Sumurwedi ruko A3
+-6.42919	107.94945	61	Car and motorbike	Sumber Klasik	Indramayu
+-6.43108	107.94796	18	Car and motorbike	Yamaha permata motor haurgeulis	JL.JEND SUDIRMAN BLOK CININI DS SUMBERMULYA KEC HAURGEULIS
+-6.43139	107.95586	6	Government office	Desa Sidadadi	Desa Sidadadi Haurgeulis
+-6.43267	107.94730	32	School	SMP PGRI Haurgeulis	Jalan Patrol Haurgeulis 5
+-6.43297	107.94848	12	Mosque	Masjid Jami' Baitul Izzah Sidadadi	Indramayu
+-6.43320	107.94730	35	Hotel	HAYY HOTEL	Indramayu
+-6.43328	107.94763	-12	Gas station	SPBU Sumbermulya	JL Sudirman Haurgeulis, Blok Sumur Wedi
+-6.43333	107.98299	8	Health	Pushaka Sunat Indramayu	Jl. Irigasi Kapitu Ds. Cipedang Blok kapitu RT 004 RW 001 Ke
+-6.43338	107.94024	1	School	MIS Al Irsyad Al Islamiyah Haurgeulis	Unnamed Road
+-6.43340	107.94690	42	School	Sekolah Dasar Negeri 01 Cipancuh	Jalan Sudirman Haurgeulis, Haur Geulis
+-6.43343	107.94899	46	Other places	Kantor Samsat Haurgeulis Indramayu	Jalan Raya Haurgeulis
+-6.43362	107.94734	27	Sport	GOR MM Futsal Haurgeulis	Indramayu
+-6.43480	107.94689	17	Park	Wijaya Motor Haurgeulis	Jl Jend Sudirman Ds Mekarjati
+-6.43480	107.94691	30	Other places	DB Music studio & Recording	Jln. Jendral Sudirman
+-6.43506	107.94713	5	School	SDN Kebon Karet	Jl. Jenderal Sudirman
+-6.43535	107.94697	46	Other places	SMP/SMK PGRI 1 Haurgeulis	Jl. Jenderal Sudirman No.184
+-6.43614	107.94714	48	Other places	Kantor Samsat Haurgeulis Indramayu	Jalan Raya Haurgeulis
+-6.43616	107.94669	62	Other places	Koramil Haurgeulis	Jl. Jenderal Sudirman
+-6.43621	107.95684	14	School	Percetakan Nurul Huda	Jalan Mangga Besar 74
+-6.43621	107.95684	38	Other places	NHS Busana	Jalan Mangga Besar 74
+-6.43629	107.94702	19	Government office	SAMSAT Haurgeulis	Jl. Jenderal Sudirman No.1
+-6.43666	107.94687	61	Car and motorbike	Gaharu Auto Service	Jl. Jenderal Sudirman No.100
+-6.43764	107.94460	30	Restaurant	Princess_Resto	Jl. Jatimulya
+-6.43768	107.99139	46	School	AHe Jayamulya	Jalan PU Jayamulya 3
+-6.43817	107.94678	59	Other places	CV Kiat Anugerah	Jalan Jend Sudirman
+-6.43831	107.94657	42	Other places	Jabir Aerobic	Indramayu
+-6.43876	107.94697	12	Hotel	Hotel Myhomehaurgeulis	Cipancuh
+-6.43920	107.94644	9	Bank	PD BPR Karya Remaja Cabang Haurgeulis	Jl. Jenderal Sudirman No.Desa
+-6.43938	107.94611	14	Government office	Pln Ulp Haurgeulis	Jl. Jatimulya
+-6.43980	107.94624	39	Car and motorbike	Mobil™ Car Care	Jl Soedirman No 57,Cipancuh
+-6.43989	107.94654	17	Minimarket	Tridjaya Motor Cipancuh	Indramayu
+-6.43991	107.95702	23	Shop	Natural stone - batu alam	Jalan Mangga Besar 6
+-6.44023	107.94629	32	Car and motorbike	Aida Car Wash	Jl. Jenderal Sudirman
+-6.44078	107.94625	1	Shop	Alesha Fashion Haurgeulis	alesha fashion haurgeulis
+-6.44079	107.94692	43	Shop	Hilda Olshop	Blok cipancuh No.15 RT25 RW12
+-6.44081	107.94610	29	School	Taman Kanak-Kanak Aisyiyah	Jalan Jend Sudirman
+-6.44135	107.94601	28	School	SMK Mandiri	Jl. Raya Haurgelis No.16
+-6.44152	107.94586	53	Car and motorbike	Sae Motor Haurgeulis	haurgeulis,indramayu jawa barat
+-6.44165	107.94650	67	Other places	Ibu Ade arka Wijaya	Ibu Ade arka wijaya, Jl. Jenderal Sudirman
+-6.44191	107.94711	32	Health	Bidan Eka Sukmayanti Cipancuh	Indramayu
+-6.44198	107.94518	1	School	SMKS Al Irsyad Al Islamiyyah Haurgeulis	Jl. Jenderal Sudirman Desa No.239
+-6.44203	107.94553	30	Government office	KUA Kecamatan Haurgeulis	Indramayu
+-6.44209	107.94534	2	Mosque	Masjid Al Ishlah Cipancuh	Indramayu
+-6.44223	107.94516	31	Other places	MA Al Irshad Al Islamiyyah	Jl. Jenderal Sudirman No.239
+-6.44230	107.94530	40	Beauty and barber	Reso Haircut	Jalan Jenderal Sudirman 230
+-6.44238	107.94579	9	Hospital	Rumah Sakit Al Irsyad Haurgeulis	Haurgeulis
+-6.44278	107.92860	37	Other places	Ci Bodas (kanal)	Indramayu
+-6.44296	107.97939	45	Other places	MI dan MTs Al Musyahadah Haurgeulis	Indramayu
+-6.44330	107.94482	47	Shop	Daffa Tridjaya Elektronik	Haurgeulis Indramayu
+-6.44360	107.94473	42	Other places	Kantor Pos Cipancuh	Cipancuh Haurgeulis
+-6.44444	107.94116	41	Shop	Kios Yani	Komplek Pasar Bl A, JL Jend A Yani No.2, RW.3
+-6.44451	107.92181	29	Government office	TPU Blok 20 Kertanegara	Indramayu
+-6.44462	107.94368	10	Car and motorbike	Perumahan Green Anjatan Residence	Indramayu
+-6.44509	107.94334	14	Shop	Pd. H.Ali	Jalan Jenderal Sudirman 63
+-6.44517	107.94160	26	Bank	Bank BJB	Jalan Jenderal Sudirman 15
+-6.44545	107.93792	22	Restaurant	Saung Mewah	Blok Sumurbandung Cipancuh Haurgeulis
+-6.44549	107.94332	7	Bank	BPR Mitra Harmoni	Jalan Raya Anjatan, Cipancuh, Haurgeulis
+-6.44556	107.94778	35	Other places	Ci Pancuh	Indramayu
+-6.44609	107.94318	10	School	akamigas balongan	Jalan Jend Sudirman 26D
+-6.44627	107.94318	3	Park	Water Boom Tirta Djaya	Jl. Jenderal Sudirman No.09
+-6.44668	107.93932	32	Other places	Mas Had Al Zaytun	YPI Ma'had Al-Zaytun, Mekar Jaya, Haurgeulis
+-6.44692	107.94287	33	Other places	D'chicken sambal bakar & Gi'dimsum	jl. jendral Sudirman no 157 mekarjati Haurgeulis
+-6.44736	107.94266	27	Car and motorbike	Dealer suzuki MOBIL haurgelis	Cipancuh Kel., Haurgeulis, Indramayu, Indonesia
+-6.44736	107.94266	28	Shop	Azzam Fashion	Jln. Ahmad Yani No. 6B Karanganyar Kab. Subang 41211 (Sebela
+-6.44736	107.94266	5	Shop	Toko sumber keramik murah Haurgeulis, Indramayu	Jl. jendral sudirman depan kantor pos cipancuh haurgeulis
+-6.44736	107.96130	6	Government office	Desa Sidadadi	Desa Sidadadi Haurgeulis
+-6.44738	107.93432	48	Health	Canteng.in	Jalan Kibuyut Desa Kertajaya
+-6.44779	107.94248	28	Shop	Toko Tamiya Cipancuh	Jl. Jenderal Sudirman No.26
+-6.44795	107.94179	9	Cafe	Ruang Nongkrong	Jl. Haurgeulis - Patrol
+-6.44828	107.97531	38	Other places	Ci Pedang	Kecamatan Haurgeulis
+-6.44833	107.94314	72	Other places	Mustika Auto Gallery	Gang Wir, Jl Jendral Sudirman Mekarjati, Kec Haurgeulis
+-6.44838	107.92564	5	School	SMPN 2 Haurgeulis	Jl. Cenderawasih
+-6.44845	107.94221	24	Cafe	Kafe Meuli Mocktail Cafe Jaman Now	Indramayu
+-6.44899	107.94214	18	Hotel	Hotel 521 Geulis	Indramayu
+-6.44944	107.94185	37	Shop	Toko Grosir GIAN	Indramayu
+-6.44946	107.94106	9	Restaurant	SRC Arvenia	Gg. Kutilang Kubang Gading Jl. Jend. Sudirman No.52, RT.17/R
+-6.44970	107.94189	49	Car and motorbike	Divine Rebels Autodetailing	Jalan Raya Cibungsari 3
+-6.44973	107.94474	27	Car and motorbike	Budi Audio & Variasi Mobil	Gg BRI CIPANCUH Mekarjati Haurgeulis Indramayu
+-6.44987	107.94199	66	Other places	Agen Brilink Arvenia 2	Jl. Haurgeulis - Patrol
+-6.44990	107.94199	70	Other places	Donatsu Haurgeulis	Jalan Jenderal Sudirman 30
+-6.44996	107.94451	73	Other places	Imnida Store	Blok Bunder 019/007, Mekarjati
+-6.45006	107.94201	64	ATM	Bank BRI CRM Cipancuh	Jl. Jenderal Sudirman Blok
+-6.45009	107.94204	13	Bank	BRI Unit Cipancuh	Jl. Jenderal Sudirman No.RT.21/01
+-6.45012	107.92756	20	Sport	Lapangan Bola Kertajaya - Desa Kertanegara	Jl. Pangeran Diponegoro Jl. Kertayasa No.Blok 21
+-6.45021	107.94208	47	Shop	Guntur Support Tridjaya	Jl. Jendela Sudirman Mekarjati
+-6.45028	107.94691	47	Other places	BAKSO DWI	jln. Sawah desa
+-6.45031	107.92756	32	Restaurant	Mie Ayam Bang.aso	Jl. Kertanegara
+-6.45037	107.94179	52	Other places	Haurgeulis Property - HAPRO	Jalan Jenderal Sudirman 5
+-6.45038	107.94186	45	Car and motorbike	Djaya Motor	Indramayu
+-6.45039	107.93320	26	School	SD Negeri Sumurbandung	Indramayu
+-6.45044	107.94183	14	Car and motorbike	Planet Ban Jend Sudirman Cipancuh	Jl. Jend Sudirman RT 017 & RW 08,Cipancuh
+-6.45046	107.94205	1	Car and motorbike	Deassy Motor Haurgeulis	Jl. Jenderal Sudirman No.54
+-6.45048	107.93329	33	Shop	Zahira store	Jl. Sumur Bandung
+-6.45054	107.93970	61	Other places	Kontrakan	Sumur Bandung, Cipancuh, Haurgeulis
+-6.45065	107.94184	9	Car and motorbike	Ciptop Jaya Ban Haurgeulis	Jalan Jenderal Sudirman Haurgeulis
+-6.45070	107.94189	30	Car and motorbike	Abadi Motor service	Jalan Jenderal Sudirman 58
+-6.45073	107.92731	17	Restaurant	Waroeng Miyago Haurgeulis	Indramayu
+-6.45075	107.94208	1	Shop	Tridjaya Elektronik	Jl. Jenderal Sudirman
+-6.45077	107.94184	2	Pharmacy	Apotek K24 Haurgeulis	Jl. Jenderal Sudirman No.68
+-6.45079	107.94178	41	Sport	jntcargo.haurgeulis	Indramayu
+-6.45080	107.94186	1	Cafe	Kopi Janji Jiwa	Jl. Jenderal Sudirman No.68
+-6.45081	107.94183	7	Cafe	Red Box Cafe Haurgeulis	Jalan Jenderal Sudirman 68
+-6.45086	107.93182	3	Shop	Elsya niaga	jalan diponegoro \nkereta negara blok 19\n
+-6.45087	107.94461	40	Other places	SDN Mekarjati 1	Jalan Cimandiri Desa Mekarjati Kecamatan Haurgeulis
+-6.45096	107.94215	66	Other places	Pos Indonesia	Jalan Jenderal Sudirman 8
+-6.45097	107.94211	34	Bank	Ksp Djaya Haurgeulis	Jl. Jenderal Sudirman No.58
+-6.45102	107.94157	30	Other places	Djoy Land Haurgeulis Festival	Jalan Jenderal Sudirman 68
+-6.45115	107.95491	73	Other places	Doni Putra PH Pabrik	Mekar Jati, Haur Geulis
+-6.45158	107.92841	9	School	SD Kertanegara 1	Jl. Cenderawasih blok 9
+-6.45178	107.92790	6	Government office	Kantor Kuwu Kertanegara	Jl. Pangeran Diponegoro No.30
+-6.45178	107.94186	27	Restaurant	Bakso Wonogiri Mas Nono	Jl. Jenderal Sudirman
+-6.45183	107.94202	29	Cafe	Angkringan Sedulur	Alun2 Hgls, depan Pujageulis
+-6.45185	107.94212	39	Shop	Gallery Busana	Indramayu
+-6.45190	107.94193	9	Cafe	Cangkir Senja	Jl. Jenderal Sudirman
+-6.45196	107.94807	24	Restaurant	Ikan Bakar HARKO	Jl. Haurgeulis-Gantar km.3
+-6.45200	107.94193	3	Restaurant	Ayam Madu Bang Ali	Jl. Jenderal Sudirman
+-6.45205	107.94350	46	Car and motorbike	Mustika auto gallery	Jl. Jenderal Sudirman
+-6.45211	107.94195	14	Restaurant	Mr. Chef	Pertokoan Semarbucks, Jl. Jenderal Sudirman No.KM.1
+-6.45216	107.92475	49	Other places	Komunitas Tembus Pandang	Desa Kertanegara blok 17, Kecamatan Haurgeulis
+-6.45223	107.94180	55	Beauty and barber	Suci Salon & Spa	Jl. Jenderal Sudirman
+-6.45228	107.94218	13	Cafe	Pertokoan Semarbucks	Indramayu
+-6.45233	107.94189	7	Restaurant	NDBC	Jl. Jenderal Sudirman
+-6.45237	107.94208	12	Sport	Family gym haurgeulis	Indramayu
+-6.45240	107.92891	35	Other places	MQ Naswa	Jl. Cenderawasih No.Blok 8
+-6.45244	107.94194	8	Shop	Sofia Gordyn	Jl. Jenderal Sudirman
+-6.45245	107.94183	20	Car and motorbike	Motor Honda Baru	Jalan Jenderal Sudirman 54
+-6.45253	107.94177	42	Car and motorbike	Desi Motor PD	Jalan Jenderal Sudirman 54
+-6.45274	107.94185	23	Car and motorbike	Sampurna Motor	Jalan Jenderal Sudirman 43
+-6.45281	107.94160	3	Car and motorbike	Suzuki Mobil Indramayu	Jalan Jenderal Sudirman 87
+-6.45281	107.94160	32	Car and motorbike	Ridhwan Suzuki CDPB Haurgeulis	Jalan Jenderal Sudirman 87
+-6.45287	107.93988	46	Other places	Chilla bettafarm	Jl. Cenderawasih Kubang Gading Satu No.blok, RT.16/RW.07
+-6.45310	107.94180	17	Restaurant	Bakso Cadaz	Jalan Jenderal Sudirman 97
+-6.45316	107.94478	8	Shop	Ade Cell Mekarjati	Jl. Arjuna
+-6.45326	107.94226	36	Shop	Bullet Batik	Jl. Jenderal Sudirman
+-6.45349	107.93164	33	Mosque	Musholla Al Inayah	Blok 18, Jl. Cenderawasih
+-6.45349	107.94227	2	Restaurant	Griyamart	Jl. Jenderal Sudirman No.16
+-6.45353	107.94191	26	Car and motorbike	Gaharu Auto Service	Jalan Jenderal Sudirman 100
+-6.45354	107.93259	70	Other places	Sawah Wetan	Indramayu
+-6.45358	107.94163	71	Other places	Federal International Finance	Jalan Jenderal Sudirman Kec Haurgeulis 54
+-6.45373	107.94355	20	Church	Gereja Katolik Yohanes Pembaptis Haurgeulis	Haurgeulis
+-6.45374	107.95361	64	Other places	Pabrik	Jl. Sidodadi
+-6.45384	107.94233	22	Hotel	Penginapan Mili	Mekarjati dusun lll rw03/rt10
+-6.45388	107.94283	14	Restaurant	Terminal Kuliner Haurgeulis	jl Sudirman
+-6.45388	107.95485	40	Restaurant	Toko Enih	Indramayu
+-6.45392	107.94183	12	Hotel	HOTEL 512 Geulis	Jalan Jenderal Sudirman 96
+-6.45393	107.94251	-1	Alfamart	Alfamart	Jl.Jend Sudirman Blok Babakan Jati Ii, Desa
+-6.45395	107.94215	3	Restaurant	Bakso Urat H Kliwon	Jalan Jenderal Sudirman
+-6.45409	107.94249	34	Other places	Terminal Bis Haurgeulis	Indramayu
+-6.45412	107.94251	4	Cafe	Kopishop	Jl. Jenderal Sudirman
+-6.45414	107.94255	38	Other places	Suzuki promo Haurgeulis	Indramayu
+-6.45415	107.92080	13	Restaurant	Abadi Sukses Koi Farm	jl. blimbing no. 18 rt. 017 rw. 008 blok 12, desa kertanegar
+-6.45417	107.94697	62	Other places	Drh. Anita Tresnawati	Jl. Raya Haurgeulis
+-6.45422	107.94754	51	Other places	Waroeng JK Haurgeulis	Jalan Babakan Jati 1 75
+-6.45424	107.95995	30	Shop	toko Rasidin	Jl. Cipedang Bunder
+-6.45440	107.94233	16	Shop	Tridjaya Elektronik Haurgeulis	Jl. Jenderal Sudirman, Cipancuh, Kec. Haurgeulis, Kabupaten
+-6.45444	107.95158	57	Other places	Jembatan Kali Ceto	Indramayu
+-6.45445	107.94265	14	Car and motorbike	Tridjaya Motor Cipancuh Haurgeulis	Jl. Jenderal Sudirman Atau Jalan Haurgeulis Anjatan Patrol
+-6.45445	107.94265	23	Restaurant	NASI Timbel Cianjur JAGO	Jl.Jendral Sudirman,Haurgeulis tepat nya sebelah nya Showroo
+-6.45445	107.94265	28	Shop	Shopee Diskon Day	Jl.Jendral Sudirman Patrol_Haurgeulis
+-6.45445	107.94265	34	Government office	Indramayu Barat	Haurgeulis Indramayu
+-6.45445	107.94265	38	Car and motorbike	Ciptop Jaya Ban Haurgeulis	Jalan Jenderal Sudirman Haurgeulis
+-6.45445	107.94265	41	Beauty and barber	Al Fazza Barbershop	Jl. Jenderal Sudirman, Mekarjati, Haurgeulis
+-6.45445	107.94265	47	Shop	Guntur Support Tridjaya	Jl. Jendela Sudirman Mekarjati
+-6.45445	107.94265	53	Other places	SD PUI Haurgeulis	Jl. K.H. Abdul Halim No. 27 Haurgeulis Kec. Haurgeulis
+-6.45445	107.94265	59	Beauty and barber	Pangkas Rambut Bang Epul	Haurgeulis
+-6.45445	107.94265	61	Other places	Tani Djaya Toko	Jalan Jenderal Sudirman, Haurgeulis, Haur Geulis
+-6.45445	107.98992	18	School	SMP Negeri 2 Kroya	Kabupaten Indramayu
+-6.45446	107.94265	32	Other places	DB Music studio & Recording	Jln. Jendral Sudirman
+-6.45448	107.94244	70	Car and motorbike	Gudang Garam Bengkel	Jalan Jenderal Sudirman 12
+-6.45448	107.94273	14	Bank	BCA KCP Kas Haurgeulis	Jl. Jenderal Sudirman No 49
+-6.45452	107.94251	54	Other places	Aka 1 Cell	Jl. Jenderal Sudirman No.30
+-6.45452	107.94259	10	Pharmacy	Apotik Darma Asih	Jl. Jenderal Sudirman No.30
+-6.45453	107.94127	72	Other places	Surya Langgeng Valutama	Jalan Jenderal A Yani 3
+-6.45453	107.94250	36	Other places	Klinik Mitra Sehat	Jl. Jenderal Sudirman
+-6.45456	107.94215	16	Sport	Toko Sepeda Ijo	Jl. Jenderal Sudirman No.30
+-6.45457	107.95789	47	Other places	Roni Balasara83	Jalan Cipedang Bunder 61
+-6.45458	107.94263	10	Pharmacy	Apotik Mitra Sehat	Jl. Jenderal Sudirman No.46
+-6.45461	107.94726	21	Mosque	Masjid Al Istiqomah	Indramayu
+-6.45470	107.95283	43	Mosque	Langgar Langit Learning Center	Jalan Haurgeulis 11
+-6.45473	107.95441	33	Other places	Mayang Wedding	Jl. Cipedang Bunder, RT.23/RW.08
+-6.45478	107.95267	10	Shop	Berkah Mulya	Jalan Raya Sumbermulya 16
+-6.45478	107.95267	20	Government office	Desa Kertanegara - Haurgeulis	Jl. Pangeran Diponegoro No. 30 Kertanegara, Kec. Haurgeulis
+-6.45478	107.95267	30	Car and motorbike	Permata Motor Haurgeulis	Jl. Haurgeulis - Patrol, Sumbermulya, Kec. Haurgeulis\n
+-6.45478	107.95267	49	Other places	Duplikat Kunci Haurgeulis	Jl, ahmad yani, Blok sukahati Desa sukajati, Kec Haurgeulis
+-6.45479	107.94925	45	Beauty and barber	Gallery Salon Reni Rias Pengantin	Indramayu
+-6.45480	107.94809	70	Car and motorbike	Tommy steam	Jl. Babakan Jati 2
+-6.45481	107.94168	29	Mosque	Masjid Nurul Huda	Jl. Jenderal Sudirman No.30
+-6.45486	107.94272	10	Shop	Shanty D'Mode	Jalan Jenderal Sudirman 48
+-6.45487	107.94009	50	Health	Kangen Water Haurgeulis	Blok Kubang Gading No.1, RT.04/RW.01
+-6.45489	107.94299	34	Restaurant	Siomay Super Haurgeulis 1 Kang Arman	Indramayu
+-6.45490	107.90293	8	Restaurant	"Mie Ayam "HIKMAH""	Jalan Pemuda Blok 2
+-6.45493	107.94079	6	Cafe	Red Box Cafe Haurgeulis	Jalan Jenderal Sudirman 68
+-6.45493	107.94079	66	Other places	Chiclin	Jalan Jenderal Sudirman 68
+-6.45497	107.94486	1	Cafe	Olott Coffee	Jl. Galur Harapan
+-6.45499	107.94674	39	Other places	Abadi Sukses Printing	Jalan Galur Harapan
+-6.45499	107.98969	52	School	SMK NU Rehobot Kroya	Jl.PU Jayamulya blok Rehobot kecamatan Kroya kabupaten Indra
+-6.45501	107.94559	23	Restaurant	Mendem Duren Indramayu	Jl, Jendral Sudirman No.56, Pasar Wanguk - Anjatan
+-6.45503	107.94307	41	Other places	Kantor Pos Cipancuh	Cipancuh Haurgeulis
+-6.45504	107.96164	40	Shop	TB. H. Carsa	Jl. Cipedang Bunder
+-6.45510	107.94279	44	Other places	SMK PGRI 1 Haurgeulis	Jalan Jenderal Sudirman 6
+-6.45511	107.94318	20	Hotel	Hotel Asri	Jl. Jenderal Sudirman No.30
+-6.45512	107.93460	8	Restaurant	Shareloc Cafe	Indramayu
+-6.45516	107.94127	30	Mosque	Masjid Al Huda	Jl. Jenderal Sudirman No.30
+-6.45518	107.94127	18	School	TK Beringin	Indramayu
+-6.45519	107.93247	8	Minimarket	Toko Grosir Dini	Jl. Pangeran Diponegoro Jl. Cenderawasih
+-6.45527	107.94324	7	Restaurant	Mpek Mpek Palembang	Jalan Jenderal Sudirman, Singajaya, Kec. Indramayu
+-6.45529	107.93626	26	Sport	Hada Express Indramayu 1	Jl. Kubangsari No.7, RT.10/RW.05
+-6.45529	107.94315	25	Shop	Kaos polos distro	Indramayu
+-6.45534	107.93626	31	Sport	ERGE ASIA Haurgeulis Indramayu	Jalan Kubangsari 7
+-6.45542	107.92459	39	Other places	SDN Kertanegara 2	Jalan Mangga Blok 11 RT.16 RW.08 Desa Kertanegara Kecamatan
+-6.45542	107.92631	37	Other places	Agen Mandiri Agus Muslim	BLOK 05 RT 06/03
+-6.45545	107.94231	67	Other places	BSI berkah insan prima	Jalan Jendral Sudirman 43
+-6.45549	107.92627	5	Bank	Agen46 Kertanegara Haurgeulis	Jl mangga blok 5-6 samping mushollah at taqwa desa kertanega
+-6.45549	107.94322	14	Restaurant	Bubur Ayam Cirebon	Jl. Jend. Sudirman (depan GOR Merdeka)
+-6.45553	107.95578	58	Beauty and barber	Icha Salon Cipedang	Indramayu
+-6.45555	107.93236	28	Restaurant	Bunda Sugie	Jalan Desa Kertanegara 23
+-6.45559	107.96024	9	Car and motorbike	Garasi Emas Nganu	Jl. Cipedang Bunder, RT.026/RW.09
+-6.45562	107.93007	6	Restaurant	Win Fried Chicken	Indramayu
+-6.45567	107.94331	20	Restaurant	Angkringan Solo	Jl. Jenderal Sudirman No.1928
+-6.45574	107.94215	8	School	Humas SMK Migas Balongan Indramayu	Jalan Jenderal Sudirman 17
+-6.45574	107.94215	8	School	Humas SMK Migas Balongan Indramayu	Jalan Jenderal Sudirman 17
+-6.45577	107.94511	60	Car and motorbike	ahass_01887	Jalan Jenderal Sudirman 54
+-6.45583	107.94637	54	Other places	Nge'GACO yuk	Indramayu
+-6.45583	107.94678	10	Mosque	Masjid Baitul Hasanah	Jl. Semeru, RT.007/RW.001
+-6.45584	107.93554	17	Mosque	masjid baitul muttaqien	kubangsari cipancuh
+-6.45586	107.98044	38	Other places	Cipedang Dasir, Jayamulya, Kec. Kroya	Jl. PU Jayamulya - Mekarjati
+-6.45588	107.94364	19	Restaurant	Roti bakar W.O.W haurgeulis	Jl. Gang Halim Rt 011 Rw 004 No 88 Desa Mekarjati Kecamatan
+-6.45588	107.94364	49	Other places	Waroeng JK Haurgeulis	Jalan Babakan Jati 1 75
+-6.45589	107.94364	65	Other places	Soni Tridjaya Elektronik	Jl. Subang Pamanukan, Sukamulya, Kec. Pagaden Bar., Kabupate
+-6.45590	107.96567	46	Sport	Districtberkah billiard	sukajati
+-6.45590	107.96567	67	Other places	Medhatron Steel	Perum BDI Blok G No. 41
+-6.45590	107.96567	70	Other places	Pinjaman Berbasis Syariah	jawa Barat
+-6.45592	107.94257	24	Bank	BPR Mitra Harmoni Indramayu KPO -Haurgeulis	Jalan Jenderal Sudirman 10
+-6.45592	107.94257	33	Bank	BPR Nusamba Jabar Cabang Indramayu	Jalan Jenderal Sudirman 10
+-6.45593	107.94346	42	Restaurant	Baso Tulang Barokah	Jl. Jenderal Sudirman
+-6.45599	107.94358	14	Cafe	Vape & Cafe vapor Haurgelis & Dos Cafe	Jalan Haurgeulis 11
+-6.45600	107.94360	38	Shop	Villa Parfum Haurgeulis	Jl. Jenderal Sudirman
+-6.45612	107.94391	30	Shop	Erafone Ruko Haurgeulis Indramayu	Depan UPTD SDN 2, JL Jendral Sudirman No.55 Kel , Mekarjati
+-6.45616	107.94364	15	Bank	Bni Haurgeulis - Indramayu	Jalan Sudirman, Mekarjati Indramayu
+-6.45629	107.92397	2	Mosque	Masjid Darurrohman	Jl. Kiai Abdul Basyir
+-6.45630	107.92396	19	School	TK Darurrohman	Indramayu
+-6.45635	107.94540	25	Mosque	Masjid Baiturrohim	Jl. Semeru No.13
+-6.45644	107.90045	58	Other places	TK Perintis	Jl. Cipunagara - Haurgeulis
+-6.45647	107.93535	2	Cafe	ShareLoc	Kubang Sari, Cipancuh, Haurgeulis, Kabupaten Indramayu, Jawa
+-6.45654	107.94453	42	Restaurant	Ayam Bakar Karamel Camay Lee	Jalan Jenderal Sudirman 28
+-6.45656	107.94341	3	School	SD Negeri Cipancuh 2	Jl. Raya Haurgeulis No.57
+-6.45661	107.90419	30	Restaurant	Kedai Mie Kinta	Jalan Cipunagara
+-6.45672	107.94501	3	Restaurant	Martabucks Mahameru 38 Haurgeulis Indramayu	Jalan Raya Patrol Haurgeulis
+-6.45674	107.94387	14	Shop	Pusat Gadai Indonesia	Jl. Jenderal Sudirman RT 000 RW 000,Kelurahan Cipancuh
+-6.45681	107.93163	31	Other places	Yayasan Albadawi Qalbi Kertanegara	Jalan Desa Kertanegara 23
+-6.45681	107.94503	27	Other places	Kadewa photoproject	Jl. Semeru No.42, RT.02/RW.01
+-6.45685	107.94589	3	Cafe	Rental Studio Music Djati	Jl. Semeru No.60, RT.02/RW.01
+-6.45688	107.94072	47	Other places	Indramayu Lestari	Blok Kubanggading RT 05 RW 03 Desa Cipancuh Kecamatan Haurge
+-6.45691	107.93314	3	Cafe	Waroeng Mbak Nonik	Jl Kyai Abdul Basyir Blok Kubangsari
+-6.45693	107.94402	13	Restaurant	Toko Masian Plastik	Jalan Jenderal Sudirman 100
+-6.45693	107.94402	35	Other places	Lens Sight Photo Studio	Jalan Jenderal Sudirman 100
+-6.45696	107.94612	26	Restaurant	DoNaT BoHaY Q'becky	Jl. Semeru
+-6.45712	107.91308	36	Shop	J-Fashion and Collection	Indramayu
+-6.45712	107.93404	17	Hotel	Kubang Sari Haurgeulis	Indramayu
+-6.45712	107.94147	17	Hotel	Btn Cipancuh Jl Teratai No 13	Indramayu
+-6.45716	107.90858	30	Other places	SMKN 1 Gantar	Jalan Raya Wanakaya 6
+-6.45722	107.94202	15	Restaurant	Griya Cipancuh Asri	Indramayu
+-6.45724	107.94376	19	Church	Gereja Katolik Yohanes Pembaptis Haurgeulis	Haurgeulis
+-6.45735	107.94379	3	Restaurant	Rocket Chicken Haurgeulis	Indramayu
+-6.45741	107.91699	14	Restaurant	Baso Dan Mie Ayam 89	Jalan Raya Wanakaya
+-6.45741	107.91699	21	Restaurant	Pondok Bakso 89	Jalan Raya Wanakaya
+-6.45742	107.91631	1	Shop	Ilham putra meubel haurgeulis indramayu	Jln. Raya haurgeulis wanakaya Km 1
+-6.45742	107.91631	7	Government office	Pemdes Wanakaya	Jl. Jatimas II blok 10 RT/RW 003/004 Desa Wanakaya Kecamatan
+-6.45744	107.90362	58	Other places	12 Volt Build	Jalan Wanakaya 8
+-6.45744	107.91707	11	Cafe	Es Cendol Bandung	Jl. Cipunagara - Haurgeulis
+-6.45745	107.94364	2	Restaurant	Red Pizza Haurgeulis	Jl. Jenderal Sudirman
+-6.45745	107.94366	50	Other places	Pegadaian Haurgeulis	Indramayu
+-6.45748	107.91741	30	Other places	Puskesmas Wanakaya	Jl. Raya wanakaya KM No.03
+-6.45748	107.94392	41	Other places	Bank Mandiri Haurgeulis, Indramayu	Indramayu
+-6.45752	107.91951	3	Shop	mutiara.optikal	Jalan Jenderal Ahmad Yani 6
+-6.45752	107.94453	35	Other places	UPTD SDN 2 Cipancuh	Jalan Jenderal Sudirman 20
+-6.45754	107.94386	14	Beauty and barber	DAN+DAN Haurgeulis Indramayu	Jl. Jend Sudirman, Rt. 02/01, Desa. Mekarjati,Kab Indramayu
+-6.45755	107.91820	30	Restaurant	Warung Jajan Kaka Nadin	Indramayu
+-6.45759	107.91961	23	Restaurant	RM Pondok Sate Arohman	Indramayu
+-6.45765	107.91834	14	Bank	BRI Unit Kertanegara	Jl. Raya Haurgeulis Wanakaya
+-6.45766	107.90492	8	Mosque	Masjid Jami' Attawakkal	Jalan Pemuda
+-6.45767	107.92106	13	Restaurant	Bakso ELO	blok 22 rt/rw 006/014 Desa, Penyingkiran
+-6.45767	107.93537	51	Other places	Pasar Hewan Haurgeulis	Jl. Kubangsari
+-6.45777	107.94462	9	Hotel	Hayy Hotel Oemah Jati	Jati 1
+-6.45779	107.94382	47	Other places	Astana Pashisaq	Jalan Jenderal Sudirman 1
+-6.45784	107.94804	10	Cafe	Coffee Shout	Jl. Mekarjati Blok Babakan Jati III, RT.Kasun 04/RW.Nomor 10
+-6.45785	107.93848	39	Cafe	Ps Icu mamah angel	Indramayu
+-6.45790	107.90562	30	Government office	Karang Tumaritis	Karangtumaritis Haurgeulis
+-6.45790	107.90870	9	Restaurant	Mi Ayam Rafadly	Jl. Pemuda
+-6.45790	107.93511	33	Other places	SMP Dharma Kusuma Haurgeulis	Kubang Sari No.15
+-6.45791	107.92694	19	Sport	BUMDesa Niaga Kertanegara - NIK	Jl. Pangeran Diponegoro No. 30 Kertanegara, Haurgeulis
+-6.45791	107.92694	22	Restaurant	GO-Bek	Jl. Raya Haurgeulis-Pagaden, Blok Penyingkiran, Kertanegara
+-6.45791	107.92694	29	Other places	B370 Farm	Jl. Kiai abdul basyir, blok 10, desa kertanegara
+-6.45791	107.92694	54	Other places	Sanggar Rias Hendy & Wedding Decoration	Ds.Kertanegara blok 1 kec. Haurgeulis kab. Indramayu
+-6.45798	107.94103	31	Other places	Puskesmas Cipancuh	RT.005/RW.003
+-6.45802	107.94339	42	Other places	GOR Merdeka Haurgeulis	Jl. Jenderal Sudirman No.15, RT.02/RW.01
+-6.45803	107.93668	41	Shop	Nizard Parfum	Jl. Pangeran Diponegoro
+-6.45809	107.92969	22	Restaurant	Pondok Bonru Ikan Bakar A' Dade	Indramayu
+-6.45810	107.91604	39	Restaurant	Ayam Bakar Pojok Sawah	Blok 2
+-6.45813	107.94360	34	Other places	Tani Djaya Toko	Jalan Jenderal Sudirman, Haurgeulis, Haur Geulis
+-6.45814	107.92130	21	Shop	Sedulur99haurgeulis	Jalan Sukajati 49
+-6.45818	107.91972	25	Bank	Bank BRI Unit Kertanegara Indramayu	Jl. Raya Haurgeulis
+-6.45822	107.98083	10	School	UPTD SDN 1 Jayamulya	Jalan PU Jayamulya 3
+-6.45822	107.98083	39	Other places	SMP Negeri 2 Kroya Indramayu	Jalan PU Jayamulya 3
+-6.45824	107.93251	30	Restaurant	Waroeng Steak 99	Jl. Ahmad Yani No.184
+-6.45825	107.92134	6	Restaurant	Seblak Teteh Lia	Panyingkiran Blok 22
+-6.45826	107.93298	5	Restaurant	Angkringan Dapoer Ibu	Jl. Cipunagara - Haurgeulis
+-6.45828	107.94359	40	Shop	Toko Pakaian Mario	Indramayu
+-6.45829	107.93320	49	Other places	Dokter H. Wahyudi	Jl. Ahmad Yani No.184
+-6.45831	107.92168	16	Shop	Panyingkiran Haurgeulis	Indramayu
+-6.45834	107.93412	34	Other places	Western Union	Jl Sudirman No 15
+-6.45835	107.93501	7	Restaurant	Kedai bakso Metro 21	Jl. Cipunagara - Haurgeulis blok sukahati
+-6.45837	107.94382	42	Shop	TB Sinar Makmur	Jln. Jenderal Sudirman No. 07, Mekarjati
+-6.45838	107.93483	54	Car and motorbike	Bengkel Motor Puji Cuy	Indramayu
+-6.45841	107.92120	52	Other places	Seblak Teteh Lia	Jalan Desa Kertanegara 4
+-6.45842	107.93655	10	Shop	Lingdist Clothing	Jl. Ahmad Yani
+-6.45845	107.94351	21	Shop	Rejeki Toko	Jalan Wonokromo 30
+-6.45848	107.93561	36	Other places	TK It & Kober Smart Kids Haurgeulis	jl. Jenderal Ahmad Yani Desa Sukajati Kec, Haurgeulis
+-6.45849	107.93745	14	Shop	Art Elsh	jl Ahmad Yani no. 06 sukahati
+-6.45852	107.93761	7	Shop	Toko Lisna	Jl. Ahmad Yani No.04
+-6.45854	107.93741	40	Beauty and barber	4'Q Barbershop and Salon	Indramayu
+-6.45856	107.93772	21	Restaurant	Baso Citra Solo	Jl. Ahmad Yani Jl. Sukahati
+-6.45859	107.93496	3	Cafe	MoonLight Cafe Resto	Jl. Ahmad Yani Sukahati Haurgeulis
+-6.45860	107.93732	9	Cafe	Waubun NET	Jalan Ahmad Yani 26 Sukahati, Sukajati - Haurgeulis
+-6.45861	107.94099	35	Other places	Stasiun Haurgeulis	Jalan Jendral Ahmad Yani
+-6.45864	107.93712	53	Beauty and barber	Salon Jambu Susi	Indramayu
+-6.45866	107.93866	14	Shop	Toko Buket Dan Bunga Art Elsh	GWRP+JXQ
+-6.45868	107.93559	25	Mosque	Masjid Al-Hidayah	Indramayu
+-6.45871	107.93960	26	Restaurant	Rm padang "Duo Sakato " jenderal Ahmad Yani no 20 Indramayu	Jalan Jenderal Ahmad Yani 20
+-6.45873	107.93938	2	Restaurant	Global Sosis Haurgeulis	Jln. Jenderal Ahmad Yani, Depan Kantor Polsek Haurgeulis
+-6.45874	107.93762	14	Cafe	CAFE QUEEN	suka hati haurgelis
+-6.45874	107.94405	24	Beauty and barber	Salon Priska	Samping timur pintu rel kereta api (belakang RM. Padang
+-6.45875	107.94162	10	Minimarket	SemarPlast	Jl. Ahmad Yani No.8
+-6.45878	107.93867	24	Church	GBI 2 Haurgeulis	Jl. Ahmad Yani
+-6.45879	107.94356	12	Health	Rumah BekamRuqyah	Jl jend Sudirman Gg kenanga dekat PLN haurgeulis desa cipanc
+-6.45880	107.93855	-16	Alfamart	Alfamart	Jl. Raya A. Yani Blok Sukajati, Kel, RT.28/RW.11
+-6.45884	107.94361	29	Shop	Optik Isa	Jl. Jenderal Sudirman No.1
+-6.45885	107.94164	9	Restaurant	Kebab Ma'jay	Jl. Ahmad Yani No.22
+-6.45886	107.94176	39	Shop	Red Cell	Jl. Ahmad Yani No.8
+-6.45889	107.94194	39	Shop	Toko Perhiasan Prapatan & Mahakota Indah	Indramayu
+-6.45890	107.93921	32	Other places	Polsek Haurgeulis	Haurgelis, Haurgeulis
+-6.45891	107.94201	14	Shop	Pusat Gadai Indonesia - Haurgeulis	Jl. Jend. A. Yani No 24, RT/RW 008/002
+-6.45893	107.94205	42	Other places	District Pringayu Haurgeulis Indramayu	Jl. Pemuda No. 04 Haurgeulis
+-6.45894	107.93900	35	School	PAUD Smart Kids	Indramayu
+-6.45894	107.94090	48	Other places	Central Phone Cell	Jl.Ahmad yani ,kec.Haurgeulis kabupaten Indramayu,Jawa Barat
+-6.45895	107.94083	27	Shop	Radja Modis	Jl. Ahmad Yani
+-6.45895	107.94219	37	Restaurant	Human Makan Hj.Neneng	Indramayu
+-6.45897	107.94355	54	Other places	KSP DJAYA Haurgeulis	Alamat : Jalan Jendral Sudirman Haurgeulis Indramayu (Depan
+-6.45898	107.91605	28	School	SD Negeri Wanakaya 2	Indramayu
+-6.45898	107.94163	2	Shop	Pasar Haurgeulis	Jalan Ahmad Yani, Haurgeulis - Indramayu
+-6.45900	107.94123	41	Shop	Toko Net Com	Jl. Ahmad Yani
+-6.45900	107.94159	4	Hotel	Hayy Hotel	Jl. Ahmad Yani No.47
+-6.45900	107.94193	4	Shop	Toko Mas Delima	Jl. Ahmad Yani No.12
+-6.45901	107.94147	4	Shop	Toko Mas Haurgeulis	Jl. Ahmad Yani
+-6.45901	107.94377	9	Shop	Great's Vapor	Jl. Raya Haurgeulis No.3
+-6.45902	107.93886	33	School	LKP Execom	Suka Jadi
+-6.45904	107.95987	66	Beauty and barber	Tasiyah Beautystore	Unnamed Road
+-6.45906	107.94218	40	Cafe	Warung kopi bagas	Indramayu
+-6.45908	107.94335	59	Other places	Ketoprak Cirebon	Jl. Ahmad Yani
+-6.45909	107.94166	34	Other places	Toko Mesin Jahit Sukses	Jl. Ahmad Yani No.18
+-6.45910	107.91640	26	Minimarket	Auto Paling Laku	Jalan Kubangsari 11
+-6.45910	107.94278	-18	Indomaret	Indomaret Haurgeulis	Jl. Ahmad Yani
+-6.45910	107.94367	37	Restaurant	WR Ayam Presto Abak	Haur Geulis Bantar Waru
+-6.45911	107.94286	36	Other places	Bahagia Farm Indramayu	Desa Sukajati Kecamatan Haurgeulis
+-6.45923	107.94385	44	Restaurant	Sop Dengkil dan Sate Kambing Mas Rali-Mas Narto	Jl. Basuki Rahmat
+-6.45925	107.94289	1	Restaurant	Pujasera Haurgeulis	Alun Alun Haurgeulis
+-6.45928	107.94012	8	Shop	Nusa Parfum Haurgeulis	Jl. Ahmad Yani No.12
+-6.45928	107.94125	11	Shop	Toko Hemat Haurgeulis	Jl. Raya Haurgeulis No.73
+-6.45928	107.94188	23	Shop	Sherill Phonsel	Jl. Ahmad Yani No.13
+-6.45933	107.94364	22	Restaurant	Sosis Bakar NABIL Haurgeulis	alun alun, Sebelah timur, Jl. KH. Ahmad Dahlan No.01
+-6.45935	107.94109	39	Other places	Pegadaian UPC Haurgeulis	Pasar Haurgeulis
+-6.45937	107.93446	46	Other places	Sukahati, haurgeulis	Sukahati
+-6.45937	107.94393	37	Shop	TB Sinar Obor 1	Haur Geulis Gantar
+-6.45945	107.93482	21	Shop	DropBikes	Sukahati No.102
+-6.45948	107.94411	53	Other places	Lazismu Haurgeulis	Jalan Siliwangi 3
+-6.45949	107.95438	53	Other places	SMPN 1 Cipunagara	No. 96
+-6.45956	107.94286	28	Shop	Gorden Haurgeulis sukajati	Jl Ahmad Yani no 36 sukajati depan Polsek Haurgeulis
+-6.45956	107.94286	3	Shop	Putra mandiri gorden	jl Ahmad Yani no 36 depan Polsek haurgeulis sukajati
+-6.45960	107.94418	10	Restaurant	Kedai Always Mie	Jl. Siliwangi No.4
+-6.45960	107.94428	44	Other places	Jasa Rama Petshop	Jl. Siliwangi No.3
+-6.45961	107.93603	26	Cafe	tim.kopi	Kebon buah, Sukajati, Haurgeulis
+-6.45961	107.93603	27	Cafe	Pojok Kopi Haurgeulis	Jl Binaswadaya Kebon buah Sukajati
+-6.45967	107.94424	58	Other places	Idola photo haurgeulis ( cetak foto & foto copy )	Jl. Siliwangi No.4
+-6.45968	107.94092	20	Shop	CK Bandana	PANDEMONIUM DISTRO HAURGEULIS, Jl Siliwangi Negla Haurgeulis
+-6.45969	107.94388	17	School	SDN Haurgeulis 1	Jalan KH Ahmad Dahlan 2
+-6.45969	107.94421	17	Cafe	Jln Siliwangi Haurgeulis	Indramayu
+-6.45973	107.93710	22	Shop	KEAN CELL	Indramayu
+-6.45975	107.94334	10	Sport	Alun2 Haurgeulis Bu2r Kacang	Indramayu
+-6.45978	107.94377	20	School	TK Aisyiyah Haurgeulis	Indramayu
+-6.45981	107.93549	52	Beauty and barber	Tyas Wedding	Jl. Masjid Al-hidayah Sukahati
+-6.45984	107.94804	42	Other places	Adit Ps Sindangkasih City	Indramayu
+-6.45986	107.94459	51	Other places	Warnet, Komputer dan Aksesories	Jalan Siliwangi 6
+-6.45991	107.94375	14	School	SMA Muhammadiyah Haurgeulis	Jl. KH. Ahmad Dahlan No.03
+-6.45993	107.94407	17	Restaurant	Karalin Corner	Haurgeulis
+-6.45993	107.94407	9	Restaurant	Donat Bakar, Haurgeulis	Jalan KH Ahmad Dahlan 18
+-6.45993	107.94466	29	Restaurant	Ayam Bakar Azzahra	Jl. Siliwangi No.3
+-6.45994	107.94286	5	Mosque	Masjid Agung Al Furqon	Jl. Alun-Alun Selatan
+-6.45998	107.94408	14	Restaurant	RM Ayam Goreng Presto ABBAK	Jln. Siliwangi
+-6.46004	107.94344	26	Government office	TK Aisiyah	Jalan Al Qadar
+-6.46005	107.94463	-23	Alfamart	Alfamart haurgelis	Jl. Siliwangi No.3
+-6.46006	107.94617	3	Restaurant	Warunge Mas Dul	Jl. Haurgeulis Gantar Blok Babakan RT.11 RW.03
+-6.46007	107.94363	25	Restaurant	Cilok kuah devi depool	Jl. Alun-Alun Barat
+-6.46007	107.94455	5	Restaurant	Donat Negla	Jl. Siliwangi No.6
+-6.46008	107.94477	32	Bank	BRI Haurgeulis	Jl. Siliwangi Blok Negla No.40, Jl. Siliwangi Blok Negla No
+-6.46010	107.93411	7	Church	GPdI Maranatha Haurgeulis	Jl. Pemuda
+-6.46018	107.93831	24	Shop	Toko daging sedulur 99	Indramayu
+-6.46018	107.93831	44	Other places	Bengkel Las SHAKA IRON	Jalan Sukajati 3
+-6.46020	107.94099	32	Restaurant	Ayam Potong Hj. Murinah	Jl. Sebelah barat Pasar No.59
+-6.46020	107.94371	35	Restaurant	Kebab Crown haurgeulis	Jl. Ahmad Yani No.47
+-6.46024	107.93854	8	School	SMPN 1 Haurgeulis News	Jalan Ki Hajar Dewantara 3
+-6.46030	107.94306	6	Government office	TP. PKK Desa Haurgeulis	Jalan Alun Alun Selatan 27
+-6.46036	107.94334	10	Government office	Kantor Camat Haurgeulis	Jl. Alun-Alun Selatan
+-6.46037	107.93856	8	School	SMP Negeri 1 Haurgeulis	Jalan Ki Hajar Dewantara 3
+-6.46043	107.94292	3	Hospital	Nur Medika Haurgeulis	Jalan Kauman 6
+-6.46043	107.94477	2	Indomaret	Indomaret Haurgeulis	Haur Geulis Gantar
+-6.46045	107.94497	69	Other places	Marists Colection (Pusat Grosir Seragam Sekolah/Kantor)	Jl. Siliwangi No.32
+-6.46046	107.94289	23	Clinic	Klinik Nur Medika	JL. Alun-alun Haurgeulis No.01
+-6.46046	107.94494	9	Restaurant	Toko Neng Bolu	Jl. Siliwangi No.67
+-6.46048	107.93979	11	Restaurant	Kedai Penyet 88	Jl Basuki Rahmat blok Kebonbuah （ depan perumahan Belanova r
+-6.46049	107.94489	16	Mosque	Masjid At-Taubah	Haurgeulis
+-6.46054	107.94373	52	Other places	SD PUI Haurgeulis	Jl. K.H. Abdul Halim No. 27 Haurgeulis Kec. Haurgeulis
+-6.46054	107.94373	58	Other places	PCM Patrol	Jalan KH Ahmad Dahlan 10
+-6.46054	107.94487	43	Bank	PNM ULaMM Haurgeulis	Haur Geulis Gantar
+-6.46056	107.94086	35	Restaurant	Toko Nyonya Pandang	JL Raya Hargelis, No. 95
+-6.46063	107.94360	19	School	TK Beringin	Indramayu
+-6.46064	107.94718	12	Mosque	Majelis Ta'lim Nahjul Ridho	Unnamed Road
+-6.46065	107.93851	65	Other places	Halamanku	Jl. Kihajar Dewantara Sukahati Sukajati Haurgeulis
+-6.46069	107.94339	39	Other places	Kecamatan Haurgeulis	Jalan Ahmad Yani
+-6.46075	107.94415	6	Restaurant	Pempek Barokah Haurgeulis	Jl. KH. Ahmad Dahlan No.36
+-6.46078	107.94337	68	Other places	EksdeTiga Space	Indramayu
+-6.46094	107.94295	6	School	SD PUI Haurgeulis	Jl. Kh. Abdul Halim No.27
+-6.46094	107.94298	13	School	SD Muhammadiyah Haurgeulis	JL. KH Agus Salim No.99
+-6.46095	107.99237	26	Government office	Pemakaman Umum Cipedang Jubleg	Indramayu
+-6.46099	107.93851	16	School	SD Negeri Sukahati	Indramayu
+-6.46102	107.94517	55	Other places	Juragan Laundry	Jalan Siliwangi 15
+-6.46114	107.94079	13	Shop	Grage Mall Cirebon	Jalan Tentara Pelajar
+-6.46115	107.91592	49	Other places	Gacoan Wanakaya	Jl.Jatimas 1, Blok 4 Wetan Des.Wanakaya Kec.Haurgeulis Kab.I
+-6.46115	107.94530	33	Other places	Klinik dr. Adhita Rachman, Dipl.CIBTAC.IBSTAA	Depan GKP Pasundan, Jl. Siliwangi Blok Negla No.24
+-6.46122	107.93830	7	Government office	Kantor Desa Sukajati	Jl. Ki Hajar Dewantara No.08
+-6.46132	107.94463	3	Shop	Round Vector	Gg. Pasundan blok babakan negla No.24, RT./RW/RW.13
+-6.46136	107.90813	26	School	TK Baitul Hikmah	Indramayu
+-6.46147	107.94028	34	Mosque	Masjid Jamalullail	Jl. Basuki Rahmat
+-6.46151	107.93562	9	Restaurant	Ayka Kuliner	Indramayu
+-6.46164	107.93354	28	Mosque	Masjid At-Taubah	Masjid At-taubah Sukajati-Haurgeulis
+-6.46189	107.97290	15	Shop	Ringking Central Service	Blok. rehoboth No.05, RT.12
+-6.46194	107.94565	57	Beauty and barber	Bubun Alfin Salon	Jl. Siliwangi No.20
+-6.46195	107.94569	3	Shop	Haurgeulis Education Centre	Jl. Siliwangi No.19
+-6.46197	107.94575	58	Beauty and barber	Grandhis Wedding Organizer	Jl. Siliwangi No.20
+-6.46200	107.94476	33	Restaurant	Waroeng Nyai Ros	Indramayu
+-6.46230	107.93945	24	Cafe	Fresh Drink And Food	Indramayu
+-6.46235	107.93976	5	Church	Gereja Pantekosta maranatha	Jl. Pemuda No.4
+-6.46236	107.94237	21	School	Darurrohman Kertanegara	jl. k. abdul Basyir blok 10-11\ndesa. Kertanegara kec Haurge
+-6.46239	107.94151	13	Restaurant	Bubur Ayam Cirebon	Jl. Pemuda
+-6.46242	107.93978	5	Church	GPdI Maranatha Haurgeulis	Jl. Pemuda
+-6.46243	107.93977	14	School	SDN Haurgeulis 1	Jalan KH Ahmad Dahlan 2
+-6.46243	107.97918	35	Other places	SMK NU Rehobot Kroya	Indramayu
+-6.46247	107.94282	33	Other places	MQ Naswa	Jalan Desa Kertanegara 4
+-6.46254	107.94635	54	Car and motorbike	Subur Jaya Motor	Jalan Siliwangi, Haurgelis
+-6.46255	107.94275	32	Other places	MTs Nurul Hikmah Haurgeulis	Jl. H. Abdul Ghani No.4B
+-6.46258	107.94216	28	Restaurant	Nasi Lengko Pagongan Cirebon	Unnamed Road
+-6.46258	107.97955	3	Church	GKP Tamiyang Rehoboth	Blok Rehoboth, RT.015/RW.005
+-6.46260	107.99276	17	Shop	Jual Mesin Fotocopy Indramayu	Jalan Jaya Mulya Mandiran Blok Talunkembang
+-6.46263	107.94608	38	Cafe	Hugs With Cups	Indramayu
+-6.46268	107.94572	33	Other places	Siliwangi Futsal	Jl. Siliwangi
+-6.46269	107.90498	62	Other places	Wavroom.id	Jalan Wanakaya 74
+-6.46271	107.93932	1	Health	Medissina Clinic Haurgeulis	JL. Basuki Rahmat, Sukajati Haurgelis
+-6.46274	107.93951	46	Other places	Kantor Hukum Tarmudi S.H	Jalan Basuki Rahmat 7
+-6.46276	107.99300	52	Other places	Jual beli mesin fotocopy new & recondisi	blok Talunkembang rt/rw 14/05 ds.temiyangsari kec.kroya kab
+-6.46279	107.91267	60	Car and motorbike	Congkog Custom	blok 7
+-6.46281	107.93777	9	Bank	Koperasi Karya Bangun	Jl. Ki Hajar Dewantara No.2
+-6.46283	107.93098	25	Cafe	Yourspace.co	Jalan Budi Utomo 5
+-6.46286	107.94615	1	Shop	TB. Siliwangi	Jl. Siliwangi
+-6.46290	107.93690	26	Shop	Yogya Grand Subang	Jalan Otto iskandardinata
+-6.46337	107.94019	12	Cafe	Sukajati Haurgeulis	Sukahati - Sukajati - Haurgeulis
+-6.46341	107.94695	48	Mosque	Masjid Nurul Hidayah Mandirancan	Blok Gandamulya Pasarean (Belakang Puskesmas Haurgeulis)
+-6.46342	107.91042	34	Restaurant	Kedai Ketoprak 08 + Wifi	Indramayu
+-6.46347	107.94281	40	Other places	Negeri Lelucon	Indramayu
+-6.46350	107.93725	1	Shop	ER VAPOR	Samping tirtaloka dan warnet boltz , Jl KH Dewantara rt 24 R
+-6.46351	107.91115	41	Other places	Desa Wanakaya	Desa Wanakaya
+-6.46352	107.94286	18	Restaurant	Hamparan Salju Panas Haurgeulis	Indramayu
+-6.46353	107.94357	16	Health	Rumah Klinik Bio Energi Sejati	Jalan Desa Kertanegara 23
+-6.46353	107.94357	44	Restaurant	mixsuke.id	Jalan Desa Kertanegara 23
+-6.46353	107.94357	52	Other places	Seblak Teteh Lia	Jalan Desa Kertanegara 4
+-6.46354	107.90976	5	Sport	AW Futsal Wanakaya	Wanakaya Tiga
+-6.46358	107.94292	43	Other places	Teropong Semesta Haurgeulis	Indramayu
+-6.46359	107.93724	4	Cafe	Boltz ESport Arena	Jl. Ki Hajar Dewantara No.11
+-6.46364	107.94756	63	Other places	Blok 6 tumaritis jln abimanyu rt05/11	Gg. Abimanyu No.6
+-6.46375	107.94722	47	Restaurant	Pentol Gajah Haurgeulis	Jl. Siliwangi
+-6.46377	107.93893	5	Restaurant	Rujak Sweet	Jl. Basuki Rahmat, Blok Kota Kidul No.55
+-6.46384	107.94719	43	Restaurant	PROMO Toko SuryaAgung	jalan raya haurgeulis-cipunegara
+-6.46384	107.94719	71	Other places	ANEKA technology	Haurgeulis
+-6.46386	107.93898	40	Other places	Haurgeulis Rock City	Jalan KH Ahmad Dahlan 7
+-6.46394	107.93879	30	Other places	Abang Express Haurgeulis	Jl. Basuki Rahmat Sukajadi
+-6.46413	107.94733	12	Sport	Family gym haurgeulis	Indramayu
+-6.46413	107.94733	19	Restaurant	@Seblak_Telolet	Seblak Telolet
+-6.46413	107.94733	20	Government office	Desa Haurkolot	Haurgeulis
+-6.46413	107.94733	20	Restaurant	Waroeng KrisMond	terminal kuliner, samping mr. D. I. Y Haurgeulis - Indramayu
+-6.46413	107.94733	21	Cafe	Apsutan Haurgeulis	jln,siliwangi,haurgeulis ,kec haurgeulis ,kabupaten indramay
+-6.46413	107.94733	25	Health	Klinik Terapi Bio Energi Sejati	Indramayu
+-6.46413	107.94733	30	Other places	Jasa Pembuatan & Servise Depot Air minum	Indramayu
+-6.46413	107.94733	38	Other places	EksdeTiga Haurgeulis	Indramayu
+-6.46413	107.94733	42	Other places	District Pringayu Haurgeulis Indramayu	Jl. Pemuda No. 04 Haurgeulis
+-6.46413	107.94733	51	Other places	Yourpride	Jl. Ki Hajar Dewantara, Sukajati
+-6.46413	107.94733	9	Shop	Hj. Wenah Rias Pengantin Indramayu	Jalan Haurgeulis 11
+-6.46422	107.94746	33	Shop	Morgan Game Station	Indramayu
+-6.46423	107.94456	31	Other places	Madrasah TQN PPS Nurul Qolbi	Jl. Siliwangi Jl. Garuda I No.KM 01
+-6.46425	107.94569	16	Hotel	Manggungan Haurgeulis	Indramayu
+-6.46429	107.94575	39	Other places	Siliwangi futsal	Jl.siliwangi
+-6.46451	107.93977	71	Other places	InKo Music Studio	Blok Warung Jambu
+-6.46451	107.94738	34	Car and motorbike	GM & ADM Variasi Motor	Jl. Siliwangi Mandirancan
+-6.46455	107.93604	16	School	SMP NU Haurgeulis	Indramayu
+-6.46467	107.94740	20	Restaurant	RM Sambel Lada	Jl. Siliwangi No.88
+-6.46471	107.93121	42	Other places	Sman 1 Haurgeulis	Jalan Budi Utomo 7
+-6.46489	107.93832	43	Other places	Kantor Hukum SES Jl Basuki Rahmat No. 20 Haurgeulis Indramayu	Indramayu
+-6.46495	107.94086	18	Restaurant	Warung Jambu Haurgeulis Indramayu	Gang Warung Jambu
+-6.46502	107.94417	25	Restaurant	Dapur Mimi Nengsi	Gg. Arjuna No.26
+-6.46507	107.93845	10	Shop	Zaira Boutique	Jl. Basuki Rahmat Sukajadi No.28
+-6.46515	107.94057	35	Other places	Bahagia Farm Indramayu	Desa Sukajati Kecamatan Haurgeulis
+-6.46517	107.93587	1	School	SMK NU Haurgeulis	Jl. Ki Hajar Dewantara
+-6.46523	107.93837	10	Sport	Rumah Sehat Haurgeulis	Blok Sukajadi, Jl. Basuki Rahmat Gg. Damai No.25
+-6.46534	107.93722	30	Other places	Gallery Bahagia Haurgeulis	Jalan Basuki Rahmat 12
+-6.46534	107.93849	52	Other places	Dunia Bayar Indonesia	Jalan Basuki Rahmat 3
+-6.46535	107.93965	65	Other places	Dokter Santi	Indramayu
+-6.46552	107.93094	68	Other places	Zona Hitam	Jalan Budi Utomo 7
+-6.46567	107.93106	4	School	Sekolah SMA Negeri 1 Haurgeulis	Jl. Budi Utomo
+-6.46580	107.94790	9	Restaurant	Puskesmas DTP Haurgeulis	Indramayu
+-6.46583	107.94485	34	Other places	Western Union	Jl Jend Sudirman No 8 Cipancuh, Haurgeulis
+-6.46584	107.94048	6	Beauty and barber	Warung Melianha	jalan lengkeng blok, Kota Kidul No.RT.12/05
+-6.46608	107.94048	41	Other places	Lebak City	Indramayu
+-6.46609	107.94772	39	Other places	Puskesmas Haurgeulis	Jl. Siliwangi Samping Puskesmas No.45
+-6.46667	107.94342	30	Restaurant	Waroeng Pelangi	Blok Manggungan Haurkolot, Desa, RT.18/RW.06
+-6.46667	107.94780	28	Other places	Kantor Pos Indramayu	Jalan Siliwangi 6
+-6.46670	107.94728	50	Other places	Rumah Duka Pusakah	Jalan Haurgeulis - Gantar Km. 1, Haurkolot, Haurgeulis
+-6.46730	107.93759	43	Restaurant	Nasigoreng Prancis	Jl. Basuki Rahmat, RT.18/RW.08
+-6.46740	107.93769	2	Cafe	Prima Ega Cafe	Jl. Basuki Rahmat
+-6.46800	107.94769	5	Restaurant	Warung Nasi Bu Jannah	SMK PUI Haurgeulis, Jalan Siliwangi 4
+-6.46801	107.94771	3	School	SMK Pui Haurgeulis	Jl. Siliwangi
+-6.46809	107.93575	49	Other places	Bellanova Residence Haurgeulis	Jalan Basuki rakhmat Sukajati Haurgeulis
+-6.46809	107.93576	11	Restaurant	Kedai Penyet 88	Jl Basuki Rahmat blok Kebonbuah （ depan perumahan Belanova r
+-6.46812	107.94344	20	Restaurant	Warjok Bakso Tulang	Jalan Dusun Manggungan 22
+-6.46823	107.94427	44	Shop	Dukomsel	Jalan Abdul Rahman 161-163
+-6.46849	107.93269	51	Other places	Yourpride	Jl. Ki Hajar Dewantara, Sukajati
+-6.46859	107.93270	38	Cafe	Yourspace.co	Indramayu
+-6.46878	107.94769	60	Other places	Grandhis Wedding	Jalan Siliwangi 20
+-6.46884	107.93704	9	Bank	KSP Maler Group	Jl. Basuki Rahmat
+-6.46888	107.93688	31	Other places	Rujak Kangkung Warung Teh Wini	Jl. Basuki Rahmat
+-6.46901	107.96305	8	School	Sekolah Dasar Kedung Wungu 2	Dusun Kesambi, RT.011/RW.06
+-6.46903	107.93693	48	Other places	SMP Negeri 3 Gantar	Jalan Haurgeulis 11
+-6.46917	107.93689	32	Restaurant	Nasi Goreng Seafood Favorit	Jl. Basuki Rahmat
+-6.46927	107.94733	36	Cafe	Dinjun Cafe	Indramayu
+-6.46939	107.96315	70	Other places	Sekolah Menengah Pertama Negeri 2 Anjatan	Jalan Wanguk Irigasi, Haur Geulis
+-6.46940	107.94727	28	Car and motorbike	Dan's Variasi Skotlet & Cutting Sticker	Jln Siliwangi Km 02 Depan Pom Bensin Mobil, Haurgeulis, Indr
+-6.46940	107.94727	7	Restaurant	Sambel Lada Official	Jalan Siliwangi KM/2
+-6.46943	107.96313	7	School	Madrasah Ibtidaiyah Negeri Anjatan	Dusun Kedung Wungu
+-6.46950	107.94700	45	Other places	Mas Nurul Hikmah Haurgeulis	Indramayu
+-6.46952	107.93055	25	Cafe	Pilang Sari	Indramayu
+-6.46961	107.93501	21	Cafe	Pojok Kopi Haurgeulis	Indramayu
+-6.46974	107.94762	69	Other places	Kala Studio	Jalan Siliwangi 26
+-6.46979	107.93494	47	Other places	Dunia Bayar Indonesia	Jalan Basuki Rahmat 3
+-6.47038	107.93633	7	Shop	Indah Cell	Jl. Basuki Rahmat No.18
+-6.47084	107.94743	34	Other places	MI PUI Haurkolot	Jalan Siliwangi
+-6.47086	107.94740	20	Mosque	Masjid Al Hikmah Haurkolot	Indramayu
+-6.47129	107.93599	38	Other places	TEH KITA (Kebon Buah)	Indramayu
+-6.47147	107.94775	13	Church	GKP Haurgeulis	Jalan Siliwangi 37
+-6.47204	107.94780	58	Other places	Pelangiart Group	Jl. Siliwangi Blok Buyut No.08 KM.2, RT./RW:13/RW.05
+-6.47208	107.94771	53	Other places	Radio Prima FM	Jl. Siliwangi No.KM.02
+-6.47242	107.94657	11	Hotel	Ud Karya Maju	Haurgeulis. jl Siliwangi
+-6.47301	107.94775	52	Other places	Arvelia Cake	Haurkolot, Haurgeulis , Indonesia
+-6.47456	107.94902	72	Other places	Setia Pabrik	Jalan Tumaritis
+-6.47489	107.93401	68	Other places	Alexa Gypsum dan PVC	blok pilang bubusan, baleraja, gantar, indramayu
+-6.47494	107.93371	32	Mosque	Masjid Ahmad Al Barkah	Jalan Raya Haurgeulis - Bantarwaru, Blok Pilang Maja
+-6.47509	107.94362	34	Other places	Bavlas City	Indramayu
+-6.47513	107.94964	64	Other places	Ghofur Tailor	Gang Mushola Baitul Makmur, Haurkolot
+-6.47536	107.93364	37	Other places	Pilang Mas Center	Jalan Basuki Rahmat
+-6.47544	107.93372	2	Restaurant	SEBLAK TEH UWIE ( Prasmanan )	Jl. Basuki Rahmat, Baleraja - Gantar
+-6.47546	107.93373	29	Shop	Stock Pulsa	Jalan Basuki Rahmat
+-6.47591	107.94929	30	Other places	TK Kartika Xix-32	Jalan Siliwangi 65
+-6.47714	107.94933	28	Minimarket	Toko Hade Tani	Indramayu
+-6.47726	107.94987	19	Government office	Kantor Desa Haurkolot	Indramayu
+-6.47742	107.94936	27	School	SDN Haurgeulis Kolot	Indramayu
+-6.47752	107.94965	15	Mosque	Masjid Jami Al Ikhlas	Jalan Siliwangi
+-6.47759	107.94952	38	School	TK Al-Ikhlas Haurkolot	Indramayu
+-6.47777	107.95004	46	Car and motorbike	Bengkel Motor Arya Haurgeulis	Gang Masjid Al Ikhlas Desa Haurkolot
+-6.47821	107.94970	2	Restaurant	Kios Sadulur Tani	Jl. Siliwangi - Blok Tugu Haurkolot, Desa Haurkolot
+-6.47917	107.94700	23	Restaurant	NASI Timbel Cianjur JAGO	Jl.Jendral Sudirman,Haurgeulis tepat nya sebelah nya Showroo
+-6.47917	107.94700	45	Other places	Jam'iyyah Hubbul Wathon Sumurbandung	blok Sumurbandung Desa: Cipancuh Kec: Haurgeulis Kab: Indram
+-6.47918	107.95036	20	Restaurant	Bakso Bom Harko	Haur Geulis Gantar, Haurgeulis
+-6.47956	107.95040	14	Restaurant	Lesehan Ikan Bakar Harco	Indramayu
+-6.47956	107.95068	23	Government office	DesaHaurkolot	Desa Haurkolot\nKecamatan Haurgeulis
+-6.47958	107.95067	28	Sport	SBB Harko Raya	Haurkolot
+-6.48017	107.93117	43	Other places	Bellanova Residence Haurgeulis	Jalan Basuki rakhmat Sukajati Haurgeulis
+-6.48429	107.95367	34	Other places	Bavlas City	Indramayu
+-6.48577	107.92791	52	Other places	keluarga adalah segalanya	jalan Rahmat hidayat
+-6.48657	107.95483	48	Other places	Pb Sri Mulya Indah Kl	Jl. Siliwangi
+-6.48920	107.95702	34	School	Madrasah Nurul Hikmah	Ds Haurkolot, Haurgeulis, Haur Geulis
+-6.49121	107.99524	8	Travel	Blok.maja_awisan Gantar	Blok.maja DS.gantar kec.Gantar
+-6.49147	107.92493	25	Government office	Kantor Kuwu Desa Baleraja	Indramayu
+-6.49171	107.92409	22	Mosque	Masjid Jami Darussalam	Indramayu
+-6.49177	107.92424	31	School	TK Darusalam	JL. Haurgelis Bantarwatu No.Km. 04
+-6.49193	107.95724	16	Hotel	Penginapan Putri Raja	JL Haurgeulis Gantar - Indramayu
+-6.49214	107.92178	43	Sport	Shobah Stable	Labuhan
+-6.49233	107.99646	7	Travel	Blok.maja_awisan Gantar	Blok.maja DS.gantar kec.Gantar
+-6.49269	107.92210	26	Hospital	Labuhan Baleraja	Indramayu
+-6.49317	107.95805	47	Shop	Mulya Agung Meubele	Kiarak Kurung Lor
+-6.49449	107.99750	30	Government office	Makam maja	Maja
+-6.49472	107.99674	28	Government office	Tpu Maja	Haurgeulis
+-6.49489	107.95879	-21	Gas station	SPBU Gantar	Haur Geulis Gantar
+-6.49556	107.94083	36	Other places	Waduk Cipancuh	Haurgeulis
+-6.49556	107.94083	37	Other places	Bendung Cipancuh	Haurgeulis
+-6.49592	107.92173	14	Health	Klinik Darma Asih	Jalan Raya Baleraja No 174 Desa Baleraja
+-6.49659	107.92152	53	Other places	Cadasngampar,Baleraja,Gantar,Indramayu	blok cadasngampar,baleraja,gantar
+-6.49659	107.92152	53	Other places	Travel Bandara Soekarno Haurgeulis Indramayu	Dusun Cadas Ngampar RT 002 RW 009 Desa Baleraja Kecamatan Ga
+-6.49772	107.95713	30	Government office	tpu kiarakurung	Indramayu
+-6.49813	107.95903	55	Car and motorbike	Spider Motor	Blok, Kiarakurung
+-6.49852	107.92085	39	Restaurant	Bubur Ayam Si Bontot	Indramayu
+-6.49857	107.91979	27	Hotel	Panongan	Panongan
+-6.49866	107.95978	27	School	Kantor UPTD Gantar	Jalan Haurgeulis-Gantar
+-6.49885	107.95995	22	Mosque	Masjid Assaadah	Jalan Haurgeulis Gantar
+-6.49974	107.96163	14	Health	Puskesmas Gantar	Jalan Haurgeulis-Gantar

@@ -1,0 +1,804 @@
+-5.40051	122.66621	13	Hospital	Puskesma Bungi Kota Baubau	Bau-Bau
+-5.40105	122.66625	27	Government office	Kantor Kecamatan Bungi	Baubau
+-5.40138	122.66637	46	Other places	Posko damkar bungi	Bungi,Liabuku
+-5.40411	122.66311	4	Restaurant	Master Bakso	Jl Liabuku
+-5.40411	122.66311	51	Other places	Al-Amanah Liabuku	Liabuku
+-5.40458	122.62593	36	Shop	Aisyah Furniture and Interior	Jl. La Puli
+-5.40503	122.66232	44	Other places	Dwiera Aesthetic clinic	Jalan Anoa KM/12
+-5.40683	122.63087	31	Restaurant	Kios Hasan Cell	Unnamed Road
+-5.40692	122.62907	21	School	SMP Negeri 8 Baubau	Baubau
+-5.40727	122.66087	22	Church	GPdI Karmel	Kec. Liabuku
+-5.40739	122.62877	24	Sport	Lapangan Sepak Bola Lowu-Lowu	Baubau
+-5.40759	122.62958	22	School	SD Negeri 1 Lowu-Lowu	Baubau
+-5.40802	122.63146	66	Other places	Koreasa	LOWULOWU
+-5.41058	122.62706	34	Other places	Jembatan Biru Puma	Boeton
+-5.41083	122.64000	39	Other places	Umala Wonco	
+-5.41274	122.64345	39	Other places	Umala Malaoge	Baubau
+-5.41696	122.65443	-20	Gas station	Spbu Bungi	Lakologou Kokalukuna
+-5.41927	122.65197	56	Other places	Amanillah Jastip	Baubau
+-5.42002	122.65182	51	Other places	Puskesmas Lakologou	Jl. Anoa
+-5.42117	122.64969	22	Mosque	Masjid Nurul Falaq	Bau-Bau
+-5.42147	122.65121	6	Restaurant	Martabak Bungi 08	Jl. Anoa
+-5.42228	122.65048	5	Car and motorbike	Ud. Fadl Jaya Motor	Jl. Anoa
+-5.42434	122.62943	34	School	Asrama SMKN 4 Bau-Bau	JL. PENDIDIKAN PUMA BAU-BAU
+-5.42593	122.60046	59	Other places	Pelabuhan Speed Wamengkoli	Laut Banda
+-5.42649	122.60040	25	Travel	Pelabuhan Wara	Buton Tengah
+-5.42765	122.65287	61	Other places	Perumnas 371	Jl. Poros
+-5.42772	122.65170	53	Other places	Dapur_Ainiqa	perumnas waruruma, baubau - sulawesi tenggara, indonesia
+-5.42828	122.64959	39	Other places	Sdn Tomba Waruruma	Waruruma
+-5.42910	122.64951	39	Other places	Kantor Polsek Kokalukuna	Jl. Anoa
+-5.43075	122.65007	28	Government office	Kantor Kelurahan Waruruma	Bau-Bau
+-5.43088	122.65015	5	Mosque	Masjid Nurul Shabah	Jl. Anoa
+-5.43097	122.65298	26	Sport	Lapangan Futsal Waruruma	Warurumq
+-5.43183	122.65342	20	Government office	Kantor Kecamatan Kokalukina	Baubau
+-5.43422	122.65664	40	Other places	Praktek Mandiri Bidan Hafizah	Kel. Waruruma
+-5.43562	122.62730	28	Other places	Puskesmas Liwuto	Matanayo Puma
+-5.44575	122.64486	11	Car and motorbike	Honda Cahaya Gratia Baubau	Jalan Anoa 3
+-5.44575	122.64486	67	Other places	Marisa Farma Baubau	Jalan Anoa 3
+-5.44579	122.64488	6	Bank	Bank Rakyat Indonesia	Jalan Kom L Yos Sudarso
+-5.44943	122.64220	21	Cafe	Bukit Wantiro	Bau-Bau
+-5.45406	122.60480	39	Other places	Jembatan Batu Kota Bau-Bau, Sul-Tra	Bau-Bau
+-5.45477	122.60814	28	Restaurant	Nasi Goreng SELIMUT	Bau-Bau
+-5.45496	122.60599	54	Other places	Unsultra Universitas Sulawesi Tenggara Bau-Bau	Jalan Pantai Kamali
+-5.45500	122.60586	4	Restaurant	Warung Sari Laut Putra	Jl. Kapitalao
+-5.45503	122.60750	57	Other places	KM. Nggapulu	Perairan Bau-Bau
+-5.45505	122.60187	5	Government office	Mako Satpol Pp Baubau	Laelangi
+-5.45505	122.60748	33	Other places	Nav Karaoke Baubau	Jalan Yos Sudarso 31
+-5.45506	122.60590	32	Other places	Taruna Jaya Advertising	Jl. Kapitalao No.23
+-5.45508	122.60062	37	Cafe	Kedai Ngopi Pertiwi	Kotamara
+-5.45510	122.60724	14	Bank	Bank BSI	Jl. Yos Sudarso
+-5.45511	122.60722	0	Restaurant	KFC	Jalan Yos Sudarso,Kab. Buton
+-5.45512	122.61020	37	Other places	Pelabuhan Murhum Bau-Bau	Bau-Bau
+-5.45513	122.60644	18	Government office	Dekranasda Kabupaten Buton	Bau-Bau
+-5.45513	122.60710	3	Beach	Pantai Kamali	Jalan Yos Sudarso
+-5.45515	122.60669	7	Minimarket	Toko Satulapan Baubau	Jalan Kamali 39
+-5.45517	122.60752	37	Restaurant	Food Court Baubau	Pantai Kamali, Jl. Yos Sudarso No.Depan
+-5.45518	122.60581	34	School	Tk-Al-Barokah	Jl. Kapitalao No.16
+-5.45518	122.60642	37	Bank	Bank Muamalat Indonesia	Jalan Kom. L. Yos Sudarso, Umna Wolio Plaza Lantai 1
+-5.45518	122.60771	0	Hotel	Calista Beach Hotel	Jl. Yos Sudarso No.25
+-5.45523	122.60137	22	Beach	Bau-bau Island	Bau-Bau
+-5.45526	122.60803	33	Restaurant	Coffee Gerobak Icon Fresh Coffee	Jl. Yos Sudarso No.21
+-5.45527	122.60988	42	Other places	Terminal Penumpang Pelabuhan Bau Bau	Bau Bau
+-5.45529	122.60818	23	Hotel	Bravo Hotel	Jl. Yos Sudarso No.19 A
+-5.45529	122.60820	18	Restaurant	Rumah Makan Sri Solo	Bau-Bau
+-5.45530	122.60162	25	Restaurant	Warung Bakso Khas Malang	Bau-Bau
+-5.45530	122.60818	12	Hotel	RedDoorz at Hotel Bravo Pantai Kamali Bau Bau	Jl. Yos Sudarso No.19A
+-5.45532	122.60544	4	Bank	Bank BRI Pasar Sentral Bau-Bau	Jl. Kapitalao No.10
+-5.45532	122.60617	32	Shop	Toko Sentosa Baubau	Jl. Yos Sudarso No.14-18
+-5.45535	122.60855	24	Shop	Mega Ponsel Kamali	B, Jl. Yos Sudarso No.6
+-5.45541	122.60750	71	Other places	RIMM Institute Journals	Baubau, 93711, Sulawesi Tenggara, Indonesia
+-5.45542	122.60855	13	Restaurant	Rumah makan Family	Jl.Yos Sudarso
+-5.45543	122.63733	34	Other places	Karaoke Dinasty	Jl. Anoa
+-5.45544	122.60832	3	Restaurant	Rumah Makan Rabana	Jl. Moh. Husni Tamrin
+-5.45546	122.60452	6	Shop	Umna Wolio Plaza	umna wolio plaza
+-5.45550	122.60860	34	Cafe	Siradja Caffetainer	Jl. Yos Sudarso
+-5.45550	122.61192	17	Travel	Depo Bongkar Muat Container Bau-Bau	Areal Pelabuhan Murhum
+-5.45553	122.60590	9	Shop	Mega Cellular Computer	Jl. Yos Sudarso No.22
+-5.45554	122.60915	7	Mosque	Masjid Hasanah Al Bahari	Bau-Bau
+-5.45555	122.60841	39	Restaurant	Rm. Mbok Larti	Jl. Moh. Husni Tamrin
+-5.45559	122.60912	19	Restaurant	RM.Family	Jalan Yos Sudarso
+-5.45560	122.60893	30	Hotel	Wisma Bless	Jl. Yos Sudarso No.7
+-5.45561	122.60455	34	Cafe	Siradja Caffetainer	Jl. Yos Sudarso
+-5.45562	122.60483	41	Restaurant	Toko Mekar Tani	Jl. Kapitalao
+-5.45562	122.60576	14	Shop	Optik Internasional	Jl. Yos Sudarso No.30
+-5.45562	122.60581	8	Restaurant	Rumah Makan Kenangan	Jl. Yos Sudarso No.38
+-5.45562	122.60856	42	Car and motorbike	Promo Daihatsu Murah	Jln. Dayanu iksanudin \nKota. Baubau
+-5.45563	122.60631	58	Other places	Travel Sinar Wambulu	Jl. Mayjen S Parman No.17
+-5.45565	122.60742	5	Hotel	Wisma Mulia	Jl. Yos Sudarso No.27
+-5.45565	122.60896	31	Shop	GMT Baubau	Jalan Yos Sudarso Wale Wolio
+-5.45566	122.60847	22	Restaurant	RM.Dapur Nusantara	Bau-Bau
+-5.45570	122.61086	27	Mosque	Mesjid keraton wolio	Jalan La Buke
+-5.45571	122.60899	4	Cafe	WOW Café	Jalan Yos Sudarso 5
+-5.45573	122.60818	23	Hotel	Penginapan Rahma	Jl. Kamali No.14
+-5.45574	122.60432	32	Shop	Toko Muslimah	Jl. Kapitalao
+-5.45574	122.60557	57	Other places	Sanjabil Oleh Oleh Khas Baubau	Jl. Yos Sudarso No.38
+-5.45575	122.60577	25	Minimarket	Toko Sama Jaya	Jl. Yos Sudarso No.27
+-5.45580	122.60750	51	Other places	G-Water	Jl. Bhakti Abri, Bukit Wolio Indah (Lr. BTN Asri Wijaya), Pa
+-5.45580	122.60750	71	Car and motorbike	Dealer Resmi Toyota Terpercaya	Sulawesi Tenggara
+-5.45580	122.60771	33	Restaurant	Bon Appetit	Jl. Mayjend. Sutoyo
+-5.45581	122.60768	5	Hotel	Penginapan Nirwana	Jl. Mayjend. Sutoyo
+-5.45582	122.61005	29	Other places	Kantor Pelabuhan Baubau	Jl. Yos Sudarso No.5
+-5.45583	122.60705	37	Hotel	penginapan wolio	Bau-Bau
+-5.45583	122.60771	29	Hotel	Penginapan Sukma	Jl. Mayjend. Sutoyo
+-5.45583	122.60978	32	Park	Taman Nenas Kota Baubau	Wale Wolio
+-5.45584	122.60571	40	Restaurant	TOKO PARIS	Jl. Yos Sudarso No.63
+-5.45584	122.60770	52	Other places	Laundry Jago Bersih New	Jl. Mayjend. Sutoyo
+-5.45584	122.60988	50	Other places	Polsek Pelabuhan Murhum	Bau-Bau
+-5.45585	122.60081	41	Other places	Kotamara Fishing Spot	Bau-Bau
+-5.45587	122.60770	19	Hotel	Penginapan Favorit	Jl. Mayjend. Sutoyo
+-5.45590	122.60284	21	Sport	NNC Arena	Kotamara
+-5.45591	122.61190	26	Cafe	Moluccas Cafe Outdoor	Jl. Letter Buton
+-5.45593	122.60548	34	Restaurant	Toko Bahan Kue Baubau	Jl. Yos Sudarso
+-5.45595	122.60638	15	Hotel	Maranu Penginapan	Bau-Bau
+-5.45596	122.60770	7	Hotel	Penginapan Tekno	Jl. Mayjend. Sutoyo
+-5.45601	122.60703	33	Hotel	Penginapan Kamali	Jl. Kamali
+-5.45601	122.60738	41	School	Sekolah Tinggi Agama Islam Bau-Bau	Jalan RA Kartini 24
+-5.45602	122.60110	19	Sport	Lapangan Petanque kotamara	Lapangan Voli Kotamara
+-5.45605	122.60503	4	Restaurant	Golden Bakery	Jl. Yos Sudarso No.58
+-5.45605	122.61124	23	Park	Taman Revolusi Mental	Wale Wolio
+-5.45606	122.60863	27	Shop	Agen Minyak Kutus Kutus Baubau Sulawesi Tenggara	Jl. Kartini no.90 (Toko Maju)
+-5.45607	122.60522	3	Shop	Toko Sumber Teknik	Jl. Yos Sudarso No.81
+-5.45610	122.60513	28	Shop	UD Bumi Tani	Jl. Yos Sudarso No.54
+-5.45610	122.60513	7	Shop	PT Makassar Teknik Sentosa	Jl. Yos Sudarso No.62
+-5.45610	122.60516	36	Pharmacy	Apotik Aditya	Jl. Yos Sudarso
+-5.45616	122.60833	63	Other places	Pro Klin Laundry	Jl. R.a. Kartini No.10
+-5.45618	122.60415	27	Shop	Toko Madi	Wale Wolio
+-5.45618	122.60754	5	Beauty and barber	Beauty Baubau Kamali	Belakang Hotel Lilyana, Jl. Mayjend. Sutoyo
+-5.45619	122.60933	63	Other places	Praktek Dokter La Hau, Sp.Rad	Jl. R.a. Kartini No.3
+-5.45620	122.60462	8	Pharmacy	Apotek Roza	Jl. Yos Sudarso
+-5.45620	122.60538	1	Beauty and barber	Toko Lutfi Cosmetik	Jl. Mayjen D.I. Panjaitan No.3, RT.002/RW.003
+-5.45623	122.60706	6	Hotel	Penginapan Bintang Timur	Jl. Kamali
+-5.45631	122.61581	55	Other places	Pelabuhan Penyeberangan Ferry Baubau	Bau - Bau
+-5.45632	122.61108	26	Sport	Lapangan Merdeka	Jl. Balai Kota
+-5.45633	122.60883	1	Bank	Bank Sultra Baubau	Jl. R.a. Kartini No.9
+-5.45634	122.60756	5	Hotel	Hotel Liliyana	Jl. R.a. Kartini No.18
+-5.45636	122.60786	3	Hotel	The Galton Hotel	Jl. R.a. Kartini
+-5.45641	122.60587	23	Shop	Non Blok Furniture	Jalan W. Monginsidi 10
+-5.45642	122.60389	10	Restaurant	Kedai 88 Baubau	Jl. Yos Sudarso
+-5.45642	122.60974	6	Government office	Kantor PDAM kota Baubau	Jl. Brigjen Jl. Karel Satsuit Tubun
+-5.45643	122.60875	84	ATM	ATM Bank Sultra	Wale Wolio
+-5.45644	122.60426	33	Shop	Toko Itali	Jl. Yos Sudarso No.96
+-5.45644	122.60439	9	Bank	Bank BNI Bau-Bau	Bau-Bau
+-5.45645	122.60603	45	Beauty and barber	Bestbeautybaubau	Multimedia IT baubau
+-5.45650	122.60749	20	Restaurant	Rm Raja Rasa	Jalan Kartini 18
+-5.45651	122.60488	8	Shop	Toko Intan BauBau	Wa O&l2lllOO74O, Jl. Brigjen Katamso No.3A
+-5.45651	122.60767	28	Hotel	Deborah Hotel	Jalan R.A. Kartini
+-5.45652	122.60809	17	Government office	Dinas Perdagangan dan Perindustrian Kota Baubau	Wale Wolio
+-5.45653	122.60534	43	Restaurant	Iksan Vivo Baubau	Jalan Kartini 68
+-5.45653	122.61060	20	Government office	Rujab Walikota Baubau	Jl. Balai Kota
+-5.45654	122.60356	56	Other places	Umala Baubau	Bau-Bau
+-5.45654	122.60404	17	Restaurant	Coto La Guntu	Deket Plaza
+-5.45654	122.60487	47	Shop	Sinar Berlian	Jl. Brigjen Katamso
+-5.45656	122.60618	21	Clinic	Star Dental Care	Jl. R.a. Kartini No.34
+-5.45656	122.60635	14	Shop	New ANDA Elektronik | Terlengkap di Bau-Bau	Jl. R.a. Kartini No.30
+-5.45661	122.60519	24	Shop	Intan Building Center	Jl. R.a. Kartini No.68
+-5.45662	122.60650	28	Shop	Mega Ponsel	Jl. R.a. Kartini No.25
+-5.45662	122.60714	16	School	SDN 6 Baubau	Jl. R.a. Kartini No.23
+-5.45663	122.60380	31	Restaurant	Warung Parende Segitiga Muara	Jalan Kali Baubau II
+-5.45663	122.60647	36	Shop	MP Cell	Jl. R.a. Kartini No.25
+-5.45664	122.60766	11	Hotel	Hotel Debora	Jl. R.a. Kartini No.15
+-5.45665	122.60699	14	Bank	Bank BRI Cs_0811342428 KC Bau-Bau	☎️0811342428 Jl. R.A. Kartini No. 21
+-5.45667	122.60604	5	Shop	Rama Comm	Jalan Kartini 29
+-5.45667	122.60944	17	Government office	Dinas Perikanan Kota Baubau	Jl.Jend.Sudirman
+-5.45667	122.63567	12	Mosque	Masjid Al-Amin	JL. ANOA WARAMSIO
+-5.45669	122.60522	5	Shop	Wylton Baby Kids Shop	Jl. R.a. Kartini No.66
+-5.45669	122.60524	27	Shop	Fiqih Ponsel	Jl. R.a. Kartini No.60
+-5.45670	122.60508	31	Shop	Toko Istana	Jl. R.a. Kartini No.70
+-5.45670	122.60524	26	Shop	Toko Jaspin Balita	Jl. R.a. Kartini No.64
+-5.45673	122.60670	10	Bank	BRI Cabang Baubau	Jl. R.a. Kartini No.Kelurahan
+-5.45677	122.60387	9	Bank	BNI Kantor Cabang Baubau	Bau-Bau
+-5.45677	122.60675	35	Park	Kota Mara	Kota Mara
+-5.45679	122.60930	55	Other places	TK Aisyiah	Jalan Jenderal Sudirman, Batulo
+-5.45682	122.60445	27	Restaurant	Toko Bandung Baubau	Jl. R.a. Kartini No.92-94
+-5.45683	122.60918	19	Government office	Kantor Capil	Bau-Bau
+-5.45684	122.60437	39	Shop	Toko Panca Dharma	Jl. R.a. Kartini No.96
+-5.45684	122.60438	41	Shop	Stars	Jl. R.a. Kartini
+-5.45684	122.60835	3	School	SDN 3 Baubau	Jl. Jenderal Sudirman No.49
+-5.45684	122.61095	30	Hospital	Rumah Sakit Daerah Kab. Buton	Jalan Balaikota
+-5.45687	122.60607	30	Travel	Tolandona Jaya Tours & Travel	JL Wolter Monginsidi No.27
+-5.45689	122.61022	26	Hospital	Rumah Sakit Umum Bau-Bau	Jalan Jenderal Sudirman 20
+-5.45694	122.60566	1	Mosque	Masjid Agung Kota Baubau	Jl. Ra. Kartini
+-5.45695	122.60806	32	Cafe	Warkop Dottoro	Jalan Jenderal Sudirman Tomba Wolio
+-5.45698	122.60745	6	School	SMP Muhammadiyah Baubau	Jl. Jenderal Sudirman No.45
+-5.45699	122.60074	20	Shop	VAPE42_Kepton	Jalan Dr. HOS. Cokroaminoto No. 42, Lamangga, Murhum
+-5.45699	122.60340	18	Beach	Pantai Nirwana Baubau Sultra	Bau-Bau
+-5.45700	122.60725	7	School	TK Aisyiyah Bustanul Atfhal	Jl. Jenderal Sudirman No.45
+-5.45701	122.60856	3	Government office	Kantor Badan Kesbangpol	Jl. Moh. Husni Thamrin No.26
+-5.45702	122.60705	55	Other places	Praktek Dokter Gigi Gunawan	Jl. Jenderal Sudirman No.41
+-5.45702	122.60881	40	Other places	SD Negeri 2 Baubau	Jl. Hayam Wuruk
+-5.45705	122.60544	6	Shop	Pasar Laelangi	pasar laelangi
+-5.45705	122.60827	62	Travel	Rental Mobil Baubau Buton	Jl. Jenderal Sudirman
+-5.45705	122.60827	64	Other places	Rental Mobil bau bau TRAC CAR	Jl. Jenderal Sudirman
+-5.45706	122.60610	10	Shop	Muezza Pet Shop	Jl. Wolter Mongonsidi
+-5.45706	122.61240	21	Government office	Kantor Balitbangda	Jl. Martadinata No.1
+-5.45706	122.61240	23	Government office	Dinas Pemberdayaan Perempuan dan Perlindungan Anak	Jl. Martadinata No.1
+-5.45710	122.61250	22	Bank	KSP Sejahtera	Jl. Martadinata No.1 B
+-5.45712	122.60620	57	Travel	Roid Travel	Jl. Jenderal Sudirman No.19
+-5.45712	122.60722	58	Car and motorbike	Bali Motor	Jl. Jenderal Sudirman
+-5.45713	122.60122	45	Other places	UM Buton	jln. Betoambari No.230
+-5.45714	122.60910	6	School	SD 2 BauBau	Bau-Bau
+-5.45719	122.60783	33	Shop	toko RaihanaShop Bau-bau	Jl. Jenderal Sudirman No.47
+-5.45720	122.61201	52	Other places	Tugu	Jl. R.a. Kartini
+-5.45721	122.60857	40	Other places	TK Setia	Jl.muh.husni Thamrin
+-5.45727	122.60494	29	Pharmacy	Apotek kawi indah	Jl. Jenderal Sudirman No.5
+-5.45730	122.60944	5	Government office	Pln Up3 Baubau	Jalan Jenderal Sudirman 62a
+-5.45730	122.61040	8	Shop	Raihana Shop Bau-bau	Jalan Jenderal Sudirman 48
+-5.45732	122.60945	48	Other places	PLN PT Persero	Jalan Jenderal Sudirman
+-5.45733	122.60851	31	Pharmacy	Apotek Omega-3 Farma	Jalan Muhammad Husni Thamrin 38
+-5.45734	122.60276	16	Mosque	Masjid Ar Rahman Loji Nganganaumala	Jl. Raja Wakaakaa No.3
+-5.45735	122.60860	50	Other places	Kantor Notaris Lukman Hakim, S. H., M. Kn	Jl. Moh. Husni Thamrin No.17
+-5.45737	122.60412	25	Shop	Toko Segar	Jl. Jenderal Sudirman No.8
+-5.45744	122.61309	34	Shop	Tasya Boutique	Jl. Re. Martadinata No.8
+-5.45752	122.61506	32	Cafe	M23 Cafe	Jalan Martadinata 16
+-5.45752	122.61622	16	Travel	Pelabuhan Jarangka	Jl. Martadinata No.58
+-5.45754	122.61243	18	Government office	Dp3a Kota Baubau Jln. Cut Nyak Dien No.1 Baubau	Jalan Cut Nyak Dien 1
+-5.45756	122.60183	35	Government office	Kantor Lurah Nganganaumala	Bau-Bau
+-5.45758	122.63383	21	Travel	Terminal Warumusio	Warumusio, Jl. Anoa
+-5.45759	122.60940	57	Other places	PT PLN (Persero) UP3 Baubau	Bau-Bau
+-5.45760	122.60606	10	Shop	Toko Taufik Aluminium	Jl. Wolter Mongonsidi
+-5.45763	122.63412	62	Other places	dunia lucu	Jalan Anoa 43
+-5.45765	122.60210	14	Hotel	Loji Ngangana Umala	Bau-Bau
+-5.45766	122.61012	1	Government office	Lapas Kelas II A Baubau	Jl. Jenderal Sudirman No.66A
+-5.45768	122.60863	20	Restaurant	Tidas Legit Baubau	Jalan Muhammad Husni Tamrin 29
+-5.45769	122.60628	44	Other places	SD Negeri 2 Baubau	Jl. Jenderal Sudirman Kel. Tomba Kec.Wolio
+-5.45769	122.60928	30	Other places	Pln Area Baubau	Jalan Jenderal Sudirman 62
+-5.45776	122.63312	51	Other places	Smk Negeri 6 Baubau	Jalan Anoa 18
+-5.45777	122.60109	16	Pharmacy	Apotek Hayam Wuruk	Jl. Hayam Wuruk No.35
+-5.45777	122.60533	39	Restaurant	FR banana house	Jl. Emi Saelan
+-5.45783	122.63276	36	Other places	TK Negeri Pembina Bungi	Jalan Anoa 12
+-5.45784	122.60847	2	School	SMP Negeri 17 Baubau	Jalan Muhammad Husni Tamrin 28
+-5.45787	122.60626	8	Shop	Rezky Distro	Jl. Wolter Mongonsidi
+-5.45789	122.61247	22	Hospital	Klinik Polres Baubau	Bau-Bau
+-5.45789	122.63280	48	Sport	Lion Parcel Konsolidator Baubau	Jalan Anoa 12
+-5.45790	122.60599	9	Shop	CV Yanti Com	Jl. Emi Saelan
+-5.45792	122.61246	43	Other places	Polsek Wolio	Jl. Sultan Hasanuddin
+-5.45796	122.60578	45	Hotel	Selatan Penginapan	JL. Emi Saelan, No. 31, Wangkanapi, Wolio
+-5.45797	122.61403	4	Clinic	Ahli Gigi Anda	Jl. Dr.Sutomo
+-5.45808	122.62156	0	Hotel	Hotel Mira	Jl. Mawar No.7
+-5.45812	122.61588	17	Hotel	Hotel Hanura	Jalan Martadinata 16
+-5.45813	122.61101	44	Other places	Gedung Pancasila	Jl. Jenderal Sudirman
+-5.45815	122.60246	61	Other places	LBH HAMI Cabang Baubau	Jl. Hayam Wuruk No.7a
+-5.45818	122.60293	14	Shop	NupShop by Renov	Jl. Murhum No.01, Lanto, Kec. Batupoaro, Kota Bau-Bau
+-5.45821	122.61285	24	Hospital	Rumah Sakit Bayangkara Kota Baubau	Wale Murhum
+-5.45822	122.61189	36	Other places	Taman Segitiga	Bau-Bau
+-5.45823	122.60291	51	Other places	Pekalape Pemuda Kanakea Lentera Pembaharu	Jl.Murhum Kelurahan Nganganaumala Kecamatan Batupoaro
+-5.45824	122.60637	7	Shop	Toko Palem Mebel	Jl. Wolter Mongonsidi Jl. Seram
+-5.45830	122.60842	6	School	SD Negeri 4 Baubau	Jl. Moh. Husni Thamrin No.30
+-5.45832	122.61849	2	Car and motorbike	Rita Astra Honda Motor	Jalan Batara Guru 68
+-5.45839	122.60666	23	Pharmacy	Apotek Molagina dan Alkes	Jalan Wolter Monginsidi 65
+-5.45839	122.60903	8	School	SMA Negeri 1 Baubau	Jalan M. Husni Thamrin Bataraguru Wolio
+-5.45850	122.61145	39	Other places	Mako Kodim buton	Bau-Bau
+-5.45854	122.61289	35	Church	Gereja	Jalan Jenderal Sudirman
+-5.45855	122.61298	14	Church	GPIB Jemaat Immanuel di Bau Bau	Jl. Sultan Hasanuddin
+-5.45857	122.60669	8	Sport	Matahari Sport Toko	JL. Wolter Monginsidi, No. 67, Tomba, Wolio, 93712, Tomba
+-5.45858	122.61417	16	Government office	Kantor Kelurahan Batulo	Jl. Sultan Hasanuddin No.19C
+-5.45859	122.62093	54	Other places	Kantor Notaris Valdy Tunggeleng	Jalan Dahlia No.23
+-5.45869	122.62187	18	Mosque	Masjid Khairun Nisa	Bau-Bau
+-5.45872	122.63028	39	Shop	Jual-Beli dan bisnis Kota Baubau dan Sulawesi Tenggara	Jalan Anoa 92
+-5.45873	122.60876	32	Travel	Travel Butuni Sukses Mandiri	Jl. Dr. Chairil Anwar No.42
+-5.45873	122.61057	9	Restaurant	Kantin Amirah	Jl. Jenderal Sudirman No.72D
+-5.45875	122.60904	10	School	SMAN 1 Baubau	Jl. Moh. Husni Thamrin No.29
+-5.45875	122.61989	67	Other places	Berkah Grup	Jl. Sultan Hasanuddin No.55c
+-5.45876	122.60665	30	Other places	YDX Digital Printing & Bordir	Jl. Wr Monginsidi No.52
+-5.45878	122.61375	13	Pharmacy	Apotek Asyifa 2	Jl. Sultan Hasanuddin No.9D
+-5.45884	122.60865	35	Shop	Toko Hasni jaya	Jalan Monginsidi No.45
+-5.45885	122.61691	15	Cafe	Mangga Dua Cafe	Bau-Bau
+-5.45890	122.61384	31	Shop	Multi Media Baubau	Jl. Sultan Hasanuddin
+-5.45891	122.61849	35	Hotel	Kos Triple N	Bau-Bau
+-5.45894	122.61301	2	School	SDN 2 Batulo	Jl. Ahmad Yani
+-5.45895	122.61387	26	Shop	Pacific Cell	Dekat gereja protestan GPIB IMMANUEL, Jl. Sultan Hasanuddin
+-5.45897	122.60698	8	Shop	Zahira Parfum	Jl. Wolter Mongonsidi No.67-79
+-5.45898	122.60851	28	Beach	Pantai Nirwana	Jalan Hayam Wuruk
+-5.45899	122.61132	23	Park	Taman Revolusi Mental	Wale Wolio
+-5.45900	122.60782	3	Hospital	Klinik Azzahra	Jl. Seram No.21
+-5.45903	122.60764	37	Hotel	Wisma Griya Salsa	Jl. Seram
+-5.45906	122.61362	53	Other places	Plasa Telkom Baubau	Jl. Sultan Hasanuddin No.4
+-5.45910	122.60718	18	Government office	Kantor Kelurahan Tomba	Jalan W R Monginsidi 88
+-5.45911	122.60399	17	Mosque	Masjid Syech Abdul Wahid	Bau-Bau
+-5.45911	122.63254	6	School	SD Negeri 2 Kadolomoko	Jalan Anoa
+-5.45915	122.60737	8	Restaurant	Rumah Makan ArDI	Jl. Seram
+-5.45915	122.61428	3	Cafe	Kopi Janji Jiwa Baubau	Jl. Sultan Hasanuddin No.17
+-5.45917	122.60831	11	Shop	Yogi Computer	Jl. Seram
+-5.45918	122.61432	8	Cafe	Talk's Space Coffee and Eatery	Jl. Sultan Hasanuddin No.17
+-5.45920	122.61672	52	Other places	Upstairphoto Studio	Jl. Teuku Umar No.20
+-5.45925	122.60860	5	Shop	Lesyndo Phone Shop	Jl. Seram
+-5.45928	122.62372	17	Hotel	Hotel Adiguna	Jl. Mawar No.18
+-5.45930	122.61170	28	Sport	Lapangan tennis kodim	Kodim buton 1413
+-5.45935	122.62902	32	Restaurant	Penjualan Kopi Bubuk	Jl. Anoa
+-5.45936	122.61290	38	Church	TPA	Jl. Ahmad Yani
+-5.45936	122.61441	9	Restaurant	Warung Bang Jo	Jl. Sultan Hasanuddin
+-5.45940	122.60857	31	Cafe	Kings thai tea	Jl. Dr. Chairil Anwar No.42
+-5.45942	122.60712	20	Hospital	Klinik Medika	Tomba Wolio
+-5.45945	122.60753	46	Health	Dental gigi baubau	Jl. Dr. Chairil Anwar No.4-18
+-5.45946	122.61417	67	Other places	Dwiera Aesthetic	Bau-Bau
+-5.45955	122.60873	22	Sport	Wasage Divers	Nirwana Beach Villa, Villa Pantai Nirwana, Baubau, Buton Isl
+-5.45956	122.60717	9	Sport	Toko Nikmat Star Sport	Jl. Wolter Mongonsidi No.72
+-5.45959	122.60265	27	School	Unidayan Baubau	Bau-Bau
+-5.45966	122.60721	5	Shop	Dandi Stainless	Bau-Bau
+-5.45966	122.60878	6	Hospital	Maxima Laboratorium Klinik Baubau	Daerah Lembah Hijau, Jl. Moh. Husni Thamrin No.46
+-5.45970	122.60880	21	Shop	Boss Meubel	Jl. Moh. Husni Thamrin No.44c
+-5.45970	122.62196	41	Other places	Klinik bunda	Bau-Bau
+-5.45971	122.60895	20	Restaurant	Pasar Buah	Jl. Moh. Husni Tamrin
+-5.45974	122.60880	12	Bank	Bank Mandiri Taspen Baubau	Jl. Moh. Husni Thamrin No.44B-C
+-5.45975	122.60260	46	Pharmacy	Apotek Anisa Farma	Jl. Murhum No.37
+-5.45979	122.60256	42	Clinic	Tekniker Gigi Buka	Jl. Murhum No.37
+-5.45980	122.61404	16	Beach	Pantai Nirwana Beach	Bau-Bau
+-5.45981	122.61559	2	Sport	Rock 'n' Roll Divers	Jl. Sultan Hasanuddin
+-5.45981	122.62044	62	Other places	Rumah Dinas KPPN Bau-Bau	Jl. Anoa No.1
+-5.45982	122.61555	51	Mosque	Masjid Jami Nurul Falah Kel Lanto BauBau	Jalan Sultan Hasanuddin 28
+-5.45982	122.62727	35	Mosque	Masjid Babussalam	Bau-Bau
+-5.45983	122.61530	32	Other places	Box Ice Cream	Jl. Sultan Hasanuddin
+-5.45984	122.60731	17	Mosque	Mesjid Haq Tomba	Jl. Wr Mongiidi
+-5.45988	122.60886	4	Shop	Toko Star Elektronik	Jl. M.H. Thamrin No.44 F
+-5.45988	122.61595	25	Hospital	Puskesmas Lowu-Lowu	Jalan Sultan Hasanuddin
+-5.45993	122.61697	27	Government office	Bawaslu Kota Baubau	Bau-Bau
+-5.45995	122.60392	27	Hospital	RUMAH SAKIT Gratis	Baubau
+-5.45995	122.60392	5	School	Humas IKT Buton Raya	Jl. Lastarda No.17
+-5.45995	122.60742	6	Shop	Diamond Grosir	Jl. Wr Monginsidi No.93
+-5.45995	122.61585	60	Other places	Ozzon Radio 105.30 FM	Jl. Sultan Hasanuddin No.41
+-5.45995	122.61608	26	Restaurant	Hypermart	Bau-Bau
+-5.45996	122.60885	33	Health	Dokter Spesialis Kulit dan Kelamin Cahaya Baubau Farma	Jl. Husni Thamrin
+-5.45999	122.61552	8	Cafe	Double.R Cafe	Jalan Sultan Hasanuddin 28
+-5.46000	122.60884	34	Pharmacy	Apotek Alwina Farma	Jl. Moh. Husni Tamrin No.26
+-5.46000	122.61544	11	Restaurant	Coto Bontonompo	Jl. Sultan Hasanuddin
+-5.46001	122.60700	39	Shop	Toko Benteng Mas	Jalan Ra. Kartini, Wale
+-5.46001	122.61887	12	Restaurant	Coffee House Station	Jl. Sultan Hasanuddin No.55c
+-5.46002	122.60013	45	Mosque	Masjid Agung BauBau	Jalan Sultan Murhum Kel Lanto
+-5.46002	122.60013	47	Mosque	Masjid Al Alam Kendari	JALAN SULTAN MURHUM KEL LANTO
+-5.46002	122.61867	20	Cafe	Kopi Janji Jiwa Buw Hassanudin	Jalan Sultan Hasanuddin 5
+-5.46003	122.60162	14	Cafe	Zyaspace & Food Beverage	Jalan Erlangga Pos 1
+-5.46003	122.60182	54	Other places	PT Mandiri Utama Finance Bau Bau	Jl. Betoambari
+-5.46005	122.62151	4	School	SD Negeri 1 Kadolomoko	Jl. Anoa No.9
+-5.46006	122.61913	-3	Gas station	Pertamina	Jalan Sultan Hasanuddin 58
+-5.46006	122.62726	66	Other places	Lanto Cave	Jl. Anoa
+-5.46007	122.60359	5	Shop	COSMIC Guitar	Jl. Murhum, Lorong Yustisari D No.41
+-5.46007	122.62001	7	Hotel	Hotel Ratu Rajawali	Jl. Sultan Hasanuddin No.69
+-5.46010	122.60125	62	Other places	kertas studio	Jalan Erlangga 20
+-5.46010	122.60261	54	Other places	SMS Finance	Bau-Bau
+-5.46010	122.60473	18	Government office	Puskesmas Pembantu Kanakea	Jl. Syekh Abdul Wahid No.9
+-5.46012	122.60071	36	Shop	Nia Collection	Jl. Erlangga No.17
+-5.46013	122.60209	50	Other places	Pelabuhan Batu	Jl. Jembatan Batu
+-5.46013	122.62028	25	Government office	Ktr Walikota Palagimata	palagimata
+-5.46014	122.61671	8	Pharmacy	Apotek Anita	Jl. Teuku Umar No.1
+-5.46015	122.62270	34	Other places	Kimko	Jl. Rusa No.2
+-5.46016	122.60130	63	Other places	Lorong pepsi	Jl. Erlangga No.13
+-5.46018	122.60885	30	Other places	PT Pegadaian Cabang Baubau	Jl. Moh. Husni Tamrin No.48
+-5.46019	122.60136	27	Other places	Raja LAUNDRY	Jl. Erlangga No.13
+-5.46019	122.62437	27	Other places	Puskesmas Kadolomoko	Jl. Mawar
+-5.46020	122.62083	7	Pharmacy	Apotek Marisa Farma	Jl. Anoa No.4
+-5.46021	122.60109	25	Hospital	Praktek dr.Aty Sanga	Jalan Airlangga
+-5.46021	122.61834	67	Other places	Asyifa Skin Glow	Jalan Sultan Hasanuddin 5
+-5.46021	122.62093	31	Restaurant	Bakso Solo Sejati	Jl. Anoa No.5
+-5.46022	122.61210	9	Church	Gereja Katolik St. Paulus	Jl. A. Yani No.10
+-5.46022	122.62133	39	Other places	Lion Parcel - PT Wailala Trans	Jl. Anoa No 12,Kokalukuna
+-5.46026	122.60751	30	Clinic	Klinik Dokter Gigi Asniar	Jln. Wolter Monginsidi No.99
+-5.46026	122.60962	7	Government office	Dinas Sosial Tenaga Kerja & Transmigrasi Kota Baubau	Jalan Dayanu Ikhsanuddin No 55
+-5.46026	122.62273	28	Cafe	Kedai Jerami	Jl. Anoa
+-5.46027	122.60863	7	School	Limbo Wolio Institute	Jl. Moh. Husni Tamrin
+-5.46027	122.61613	22	Hotel	Yusrida Losmen	Jl. Sultan Hasanuddin No.36
+-5.46029	122.61681	10	Restaurant	Pizza Hut Indonesia (Official)	Jln. Sultan Hasanuddin, Kota Batulo Wolio, Sulawesi Tenggara
+-5.46034	122.61693	24	Shop	RA JEANS	Jalan Sultan Hasanuddin 08
+-5.46034	122.61693	45	Other places	Rumah Kreatif BUMN Telkom Baubau	Jl. Sultan Hasanuddin
+-5.46038	122.62023	44	Other places	Pelayaran Nasional Indonesia Pesero PT	Jl. Pahlawan No.1
+-5.46039	122.62032	66	Other places	Rental Mobil Baubau (JIBRAN RENTAL CAR)	Jl. Pahlawan
+-5.46040	122.60905	72	Other places	Pena Felicia	Jl.ahmad yani
+-5.46045	122.62366	48	Travel	Top Travel	Jl. Anoa No.46d
+-5.46049	122.60888	5	Bank	Bank BTPN KCP Bau-Bau	Jalan Batara Guru 33
+-5.46049	122.61246	18	Church	GBI Rumah Doa	Jl. Pattimura
+-5.46049	122.61768	68	Beauty and barber	A&A Beauty Studio	Jl. Sultan Hasanuddin
+-5.46050	122.60795	29	Church	Gereja Gpib Imanuel	Jalan A. Yani
+-5.46050	122.60889	27	Hotel	Fitria Hotel	Jalan MH Thamrin 20
+-5.46053	122.61655	50	Other places	PT.BAF Cabang BAUBAU	Jalan Sultan Hasanuddin 40
+-5.46054	122.60228	27	Other places	Lion Parcel Lanto	Jl. Murhum No.30
+-5.46054	122.61013	21	Hotel	Malibu Hotel	Jalan A. Yani
+-5.46057	122.60762	45	Car and motorbike	Ratu Motor	Jalan A. Yani
+-5.46057	122.61846	3	Hospital	Siloam Hospitals Buton	Jl. Sultan Hasanuddin No.58
+-5.46058	122.60752	42	Shop	Toko Elektronik	Jalan Seram Tomba Wolio
+-5.46058	122.61723	93	ATM	ATM BRI	Jl. Sultan Hasanuddin
+-5.46063	122.60742	10	Health	Mahkota Dental bau bau	Jl. Wolter Mongonsidi No.92
+-5.46063	122.60867	29	Beauty and barber	Salon Cempaka	Jalan Jend Ahmad Yani No.38
+-5.46064	122.61145	41	Car and motorbike	bengkel ridho motor	Jl. Ahmad Yani
+-5.46067	122.61634	70	Other places	SIMA Rentals	Bau-Bau
+-5.46067	122.61829	2	Hospital	Rumah Sakit Siloam	Jalan Sultan Hasanuddin Batulo Wolio
+-5.46071	122.60808	21	Car and motorbike	Ratu Motor Bau-Bau	Jl. A. Yani No.50
+-5.46071	122.60937	50	Other places	Praktek Dokter Agus Satyawan	Jl. Ahmad Yani
+-5.46073	122.61632	19	Shop	Trans Digital	Jalan Diponegoro 12
+-5.46074	122.60777	57	Other places	Praktek Dokter Luthfiah Bani	Jl. A. Yani No.71
+-5.46075	122.60679	30	Clinic	Mas Ipul dental Madura	depan toko liwanda, Jl. Wr Monginsidi
+-5.46076	122.61044	46	Other places	JNE Bau-Bau	Jl. Ahmad Yani No.21
+-5.46077	122.61982	24	Restaurant	popeyecoffeandfood	Jalan Sultan Hasanuddin 42
+-5.46079	122.62023	2	Hotel	Zenith Premiere Hotel	Jl. Pahlawan No.2
+-5.46080	122.61494	63	Other places	Rumah Jahit Raissa	Jalan Diponegoro 16
+-5.46080	122.61868	23	Shop	Matahari	Batulo Wolio
+-5.46080	122.61930	14	Restaurant	Quick Chicken & Coffee Lippo Plaza Baubau	Bau-Bau
+-5.46081	122.60199	70	Other places	La Faisal, ahli gigi bau bau	Jalan Erlangga 9
+-5.46081	122.60452	23	Hotel	Fani 2 Hotel	Jalan Batara Guru
+-5.46084	122.61979	5	Restaurant	De triple C	lippo plaza buton
+-5.46085	122.61982	7	Shop	Optik Melawai	Lippo Plaza Buton Lt. 1 Unit GF 15, Jl. Sultan Hasanuddin No
+-5.46088	122.61556	28	Other places	Smp 18 Bau Bau	Jln.gatot Subroto
+-5.46089	122.61052	32	Travel	Antopulo Dirgantara Utama Tour & Travel	Jl. Ahmad Yani. Kel. Bataraguru, Kec. Wolio, Kota Bau-Bau, S
+-5.46090	122.60749	10	Shop	Liwanda Outfit & Plastik	Jl. Wolter Monginsidi No.96
+-5.46093	122.62089	58	Other places	PT. SPIL Baubau	Unnamed Road
+-5.46094	122.62173	48	Other places	Bosowa Mitsubishi Bau Bau	Bau-Bau
+-5.46095	122.61961	2	Shop	Lippo Plaza Baubau	Jalan Sultan Hasanuddin 58
+-5.46099	122.60747	1	Pharmacy	Apotek Alfath Farma	Depan Liwanda Mart, Jl. Wr Monginsidi No.98
+-5.46102	122.60622	39	Shop	Galeri Khusus Muslim Mandiri	Jalan Tanggul, Utara Jembatan Tengah, RT.002/RW.005
+-5.46107	122.60749	1	Shop	Madinah Muslim Store Baubau	Jalan Wolter Monginsidi 94
+-5.46110	122.60757	3	Shop	Toko Liwanda	Jl. Wr Monginsidi No.113
+-5.46112	122.61772	36	Other places	Delima International Indonesia Baubau	Jl. Jambu Mente No.2
+-5.46113	122.61954	28	Other places	Cinemaxx	Lippo Plaza Buton
+-5.46114	122.61278	52	Beauty and barber	Dian Gallery Salon and Spa	Jl. Pattimura No.32
+-5.46115	122.60920	58	Other places	Dharma Lautan Utama PT	Jalan Trikora
+-5.46121	122.60342	41	Car and motorbike	Alya Honda	jl.bataraguru
+-5.46122	122.60753	70	Other places	Ahli Gigi Bau Bau	Jl. Wr Monginsidi No.113
+-5.46122	122.61810	2	School	SMP Negeri 1 Baubau	Jl. Jambu Mente No.1
+-5.46124	122.60216	21	Shop	Made Computer	Jalan
+-5.46125	122.61220	41	Other places	Rumah Jeje	Jalan Pattimura 36
+-5.46129	122.60815	7	Cafe	Lacafe Coffee	Jl. Moh. Yamin No.9
+-5.46129	122.61220	36	Other places	Jeje Production	Jl. Pattimura No.32B
+-5.46132	122.61570	41	Other places	Terminal Penumpang Pelabuhan Bau Bau	Bau Bau
+-5.46135	122.60888	7	Shop	Lapendhozt Rizky Distro	Jl. Moh. Husni Thamrin
+-5.46135	122.61537	14	School	TK Kemala Bhayangkari 28	Jl. Diponegoro
+-5.46136	122.60441	45	Shop	Distributor Detergen SPR45 Baubau	Jl. Syech Abdul Wahid Lorong Kanakea Dalam Depan Puskesmas P
+-5.46141	122.60822	58	Other places	Buton Printing	Jl. Moh. Yamin No.11
+-5.46141	122.61292	14	School	SDN 2 Batulo	Jalan Pattimura
+-5.46146	122.60220	5	Shop	Gramedia Expo	Jl. Murhum
+-5.46147	122.61841	52	Other places	BMH Gerai Baubau	Jalan Jambu Mente 1
+-5.46150	122.62189	6	Restaurant	Carol Artisan Bakery and Patisserie	Jl. Pahlawan No.16
+-5.46153	122.60856	27	Cafe	Warkop Sogi Bau Bau	Jl. Moh. Yamin No.14
+-5.46153	122.61388	7	Shop	CV Lanprima Abadi	Jl. Diponegoro No.34
+-5.46154	122.61687	63	Other places	Jln Nangka	Jl. Nangka
+-5.46156	122.62363	16	Restaurant	KEDAI IBU Nunung	Jalan Pahlawan 1
+-5.46157	122.61687	14	School	Interkultural Edukasi Partner	Jl. Nangka No.24
+-5.46160	122.61806	64	Other places	RS 42 Sticker	Jl. Jambu Mente
+-5.46161	122.61597	43	Other places	Satuan Lalu Lintas (Satlantas) Polres Baubau	Bau-Bau
+-5.46162	122.60878	1	Mosque	Masjid Asbabussalam	Jl. MH Thamrin
+-5.46162	122.62187	8	Restaurant	Arkana by Carol	Jl. Pahlawan No.16
+-5.46163	122.61809	5	School	SMA Negeri 7 Baubau	Jl. Jambu Mente No.10
+-5.46164	122.60575	31	Other places	Percetakan Media Print Baubau	Jalan Betoambari 6
+-5.46165	122.60689	59	Other places	Mancing Tradisional	Jalan W R Monginsidi 88
+-5.46166	122.60139	64	Other places	Kapabelo residence	Lrg. Macan
+-5.46166	122.60747	41	Restaurant	Cahaya Lestari Mart	Jl. Wr Monginsidi No.112
+-5.46166	122.61642	7	Cafe	N2N Coffee	Batulo Wolio
+-5.46168	122.62350	71	Beauty and barber	MW Salon Baubau	Jl. Pahlawan
+-5.46172	122.60764	27	Sport	Stadion Olahraga	Jln. Wa Ode Wau
+-5.46173	122.60686	33	Shop	Toko Eiger	Jl. Wr Monginsidi No.4b
+-5.46173	122.61471	0	Car and motorbike	Pos Penjualan Astra Motor	belakangan polres baubau, Jl. Diponegoro
+-5.46175	122.64221	47	Restaurant	Arohan Indah PT	Jalan Kom L Yos Sudarso 31-33
+-5.46176	122.60242	10	Shop	Raja murah	Jl. Batara Guru
+-5.46178	122.60694	63	Beauty and barber	Salon Iwink	Jl. Wr Monginsidi No.4b
+-5.46180	122.60257	5	Car and motorbike	Astra Motor Baubau	Jl. Batara Guru No.68
+-5.46181	122.61292	34	Restaurant	Resto Master seafood	Jl. Pattimura No.46
+-5.46185	122.60269	49	Other places	Original Store Baubau	Jl. Batara Guru No.72
+-5.46186	122.60313	78	ATM	BRI Unit Wolio	Jalan Batara Guru
+-5.46187	122.60741	27	Restaurant	Jombang Warung	Jalan Batara Guru
+-5.46189	122.60188	28	Restaurant	Jombang Warung	Jalan Batara Guru
+-5.46191	122.60899	18	Sport	Lapanga Lemba Hijau	Jalan M. Husni Tamrin Bataraguru Wolio
+-5.46192	122.60302	21	Bank	Bank BRI Unit Wolio	Jalan Batara Guru
+-5.46192	122.60310	43	Shop	Percetakan Hobby Sticker	Jl. Batara Guru
+-5.46192	122.60675	36	Car and motorbike	Faeyza Motor	Jl. Wr Monginsidi No.4c
+-5.46193	122.60297	31	Shop	Foto Copy Tamsam	Jl. Bataraguru Kel Wajo Kec Murhum
+-5.46199	122.61449	45	School	Creative English Society - CES Baubau	Jalan 8 Nopember 18B
+-5.46200	122.60604	25	Shop	Rj. Ummi kreatif	Jl. Tanggul
+-5.46201	122.60242	26	Restaurant	rumah Makan Rabana Duo	Jl. Bataraguru
+-5.46201	122.60346	54	Other places	CV. Bumi Bakti	Bau-Bau
+-5.46201	122.60763	19	Market	Karya Nugraha Traditional Market	Bau-Bau
+-5.46201	122.61752	22	Hotel	Losmen Wisata	Jl. Nangka No.9
+-5.46204	122.60268	28	Sport	Rumah Refleksi Baubau	Jalan Batara Guru Wajo Murhum
+-5.46206	122.60530	36	Other places	Kredit plus Office	Jalan Bataraguru
+-5.46206	122.60639	7	Shop	Distro Three R Store	Jl. Batara Guru No.20
+-5.46206	122.60873	25	Pharmacy	Apotik Asri	Jl. H. Agus Salim
+-5.46207	122.60278	50	Other places	Smart School	Bau-Bau
+-5.46208	122.60169	39	Other places	Lion Parcel - Betoambari Lanto	Jln Betoambari No 2,Lanto
+-5.46216	122.60297	8	Cafe	Dyas't Bakery and Cake	Jl. Betoambari No.17
+-5.46216	122.60904	6	Car and motorbike	Dealer Honda Astra Motor Pos Karyanugraha	Jl. H Agus Salim
+-5.46217	122.60927	43	Shop	Ogie Parfum	Jl. H. Agus Salim No.37
+-5.46218	122.60809	10	Minimarket	Pasar Karya Nugraha	Jl. H. Agus Salim
+-5.46219	122.60148	26	Pharmacy	Apotek Kimia Farma Betoambari	Jl. Betoambari No.04
+-5.46221	122.60183	42	Car and motorbike	DEA HONDA	Jalan Batara Guru 68
+-5.46221	122.60183	66	Other places	Fani Astra Honda	Jalan Batara Guru 68
+-5.46221	122.60183	72	Other places	Nurul Honda	baubau
+-5.46221	122.60913	47	Pharmacy	Apotek Liwanda Farma	Jl. K.H Jl. H. Agus Salim
+-5.46222	122.60448	14	Shop	MIVISION (CCTV Baubau)	Jl. Budi Utomo No.11a, Wangkanapi, Kec. Wolio, Kota Bau-Bau
+-5.46224	122.61420	51	Other places	Asrama Polres	Bau-Bau
+-5.46226	122.60184	1	Shop	Eiger Adventure Store Baubau	Jalan Batara Guru 73
+-5.46229	122.60183	14	Cafe	Renov Food	Jalan Betoambari
+-5.46229	122.61761	53	Other places	Kantor Pt. Surya Madistrindo (Pt. Gudang Garam)	Jl. Kelapa
+-5.46230	122.60526	63	Other places	Kainawa Group	Jl. Betoambari
+-5.46231	122.60201	14	Health	Klinik Utama Farus Medika	Jalan Murhum 81
+-5.46234	122.61407	5	Government office	Kantor KUA Wolio	Jl. Diponegoro No.34
+-5.46235	122.60487	4	Shop	Jatim Cellular	Jl. Batara Guru
+-5.46235	122.60490	2	Restaurant	Bubur Ayam Amsterdam	Jl. Betoambari
+-5.46240	122.60522	7	Restaurant	Toko Shanum	Jl. Batara Guru No.32
+-5.46241	122.61942	67	Other places	Laskaryabutuni	Lrg. SKB
+-5.46242	122.60101	6	Shop	Toko Pink	Jl. Betoambari
+-5.46242	122.60429	46	Bank	PD BPR Bahteramas	Jl. Batara Guru No.mor 39
+-5.46243	122.60756	7	Restaurant	Warung Makan Ikan Bakar Rafli	Jl. Wolter Mongonsidi No.137
+-5.46244	122.60108	46	Beauty and barber	Yeyen Salon	Batupuaro, Jl. Betoambari No.12
+-5.46244	122.61844	43	Hotel	Kos & Homestay Super Maju	Jl. Kelapa No.2
+-5.46245	122.60461	5	Shop	PT Simpatik	Jalan Batara Guru Wajo Murhum
+-5.46247	122.60078	43	Shop	RASNA	banda aceh
+-5.46248	122.60790	41	Other places	R.O Plus - Depot Air Minum Sehat Kaya Oksigen	Jl. MH. Thamrin, Pertigaan Pondok Pesantren SAW Bataraguru
+-5.46248	122.61318	2	Cafe	Jelajah Coffee	Jl. Pattimura
+-5.46249	122.60910	28	Restaurant	Ikan bakar kenangan	Bau Bau, Indonesia
+-5.46250	122.60177	21	Restaurant	Warung Mie Ayam Lumayan	Jalan
+-5.46253	122.60490	2	Bank	Bank Mandiri	Jalan Batara Guru 17
+-5.46253	122.60494	36	Other places	Kantor Kredit Plus Baubau	Jalan Bataraguru
+-5.46254	122.61386	14	Government office	Kantor Camat Wolio Kota Baubau	Jalan Kelapa
+-5.46255	122.60756	48	Shop	Toko serba seribu	Jl. Wolter Mongonsidi No.137
+-5.46256	122.60085	20	Sport	Metro Billiard	Perum Kebondalem Bl A-2, Purwokerto
+-5.46256	122.60448	39	Bank	Bfi Finance	Jl. Batara Guru No.61
+-5.46256	122.60881	27	Restaurant	Warung kenangan	Jl. Moh. Husni Thamrin No.70
+-5.46257	122.61834	19	Restaurant	Rooftop Fitros (Resto,Cafe,n Biliard)	Jalan Jambu Mente 1
+-5.46264	122.60059	31	Restaurant	Rumah Makan Dellfood	Depan SMK Neg. 1, Toko Nasional Frozenfood, Jl. Betoambari
+-5.46266	122.62433	27	Other places	Berkah NUSA JUA	Jl Jendral Sudirman No 26A. 40m dari mesjid Agung Baubau
+-5.46273	122.60069	31	Other places	Habitcoffee.baubau	jl. bataraguru jembatan tengah (depan bank mandiri bau-bau)
+-5.46275	122.60046	12	Restaurant	Bakso Lestari	Jl. Betoambari
+-5.46279	122.61318	3	Mosque	Masjid Al-Mujahiddin	Jl. Budi Utomo No.10
+-5.46280	122.60760	70	Travel	MEDINA WISATA ISLAMI Umroh & Haji Khusus	Jl. Wr Monginsidi No.145
+-5.46280	122.61617	18	Mosque	Masjid Al Iman	Masjid Al Iman Polres BauBau
+-5.46284	122.60172	29	School	RA Perwanida Baubau	Jalan
+-5.46284	122.61205	55	Other places	Raniacell Repairlcd	Bau-Bau
+-5.46286	122.60789	5	Pharmacy	Apotek Taufik Farma	Jl. Moh. Husni Thamrin No.31
+-5.46287	122.60003	4	Hotel	Hotel Mustia	Jl. Betoambari No.30
+-5.46291	122.61303	59	Other places	Baubau	Jl. Budi Utomo No.2 A
+-5.46292	122.60818	37	Shop	area distro	Jl. Moh. Husni Thamrin No.34a
+-5.46292	122.60847	28	Shop	Toko Adi Multi Mode	Jl. Moh. Husni Thamrin
+-5.46293	122.60640	56	Other places	STV Baubau	Bau-Bau
+-5.46294	122.60789	32	Other places	Osis Sma Negeri 1 Baubau	Jalan Muhammad Husni Tamrin 29
+-5.46294	122.61287	3	Hospital	Rumah Sakit Bersalin Zafira	Jalan Dr. Sutomo
+-5.46298	122.60338	32	Mosque	Masjid Babul Jannah	Jl. Burasatongka
+-5.46299	122.60754	29	Beauty and barber	Salon Muslimah Khazanah Syaren	Jl. Wr Monginsidi
+-5.46300	122.60069	28	Other places	Smkn 1 Baubau	Jalan Betoambari
+-5.46301	122.61546	28	Other places	Polres Baubau	Jl. Diponegoro
+-5.46303	122.64127	29	Pharmacy	Kimia Farma 65 Apotik	Jalan Jenderal Sudirman 20
+-5.46304	122.60014	28	Other places	Kainawa Molagina Photo Copy	Jl. Betoambari Kel No.11
+-5.46309	122.60816	35	Park	Kota Mara	Kota Mara
+-5.46312	122.60739	5	Shop	Agen Galon Lemineral Rikamart Bataraguru	Jalan W Mongonsidi 148
+-5.46318	122.61125	55	Other places	Klinik Nizam	Jl. H. Agus Salim No.11
+-5.46323	122.65036	5	Mosque	Masjid Jabal Rahmah	Lingkungan Jabal Rahmah
+-5.46323	122.65487	20	Mosque	Masjid Jami Al Muhajirin	Jl. Pahlawan
+-5.46332	122.61492	18	Government office	Kantor Lurah Wangkanapi	Jl. 10 Nopember No.18-12, RT.01/RW.04
+-5.46336	122.62017	28	Mosque	Masjid Nurul Hikmah	Jl. Sarikaya
+-5.46339	122.61153	4	Hospital	Klinik Sejahtera	Jl. H. Agus Salim
+-5.46340	122.61266	29	Other places	MIVISION (CCTV Baubau)	Jalan Budi Utomo No.11a, Wangkanapi, Kecamatan Wolio
+-5.46348	122.60269	35	Beauty and barber	Naya Salon Burasatongka	Jl. Burasatongka
+-5.46349	122.61248	35	Other places	J&T Express	Bau-Bau
+-5.46354	122.60902	39	Other places	Mega ponsel baubau	Jl. Budi utomo
+-5.46357	122.60114	38	Travel	Kururio	Jl. Murhum No.54
+-5.46357	122.61903	24	Government office	Buton Raya	Buton
+-5.46361	122.60428	26	Restaurant	Silvana Resto	jl Bolawambona
+-5.46363	122.61224	18	Hotel	Tanah Abang Bau_bau	Jalan Pattimura 36
+-5.46367	122.61225	34	Pharmacy	Apotek Pita 24	Jl. Diponegoro
+-5.46367	122.61319	29	Cafe	First Coffee Clinic	Jl. Kelapa No.9
+-5.46370	122.61911	1	Hotel	Villa Adios	Jalan Jambu Mente 1
+-5.46373	122.60138	26	Other places	Kantorpos Baubau	Jl. Murhum No.56
+-5.46380	122.60938	15	School	Pondok Pesantren Alsyaikh	Jalan Muhammad Husni Tamrin 60
+-5.46381	122.61184	60	Other places	Green Skin Care	Jl. Budi Utomo
+-5.46387	122.61194	33	Cafe	Flaminggo Car Wash	Jl. Budi Utomo
+-5.46389	122.60836	33	Government office	Kuburan Islam	Bau-Bau
+-5.46391	122.60713	30	School	MAS Syeikh Abdul Wahid	JL. Mohammad Husni Thamrin No.55
+-5.46399	122.60742	45	Other places	PT. STAR Baubau	Jl. Wolter Mongonsidi
+-5.46399	122.60742	49	Beauty and barber	Salon Kings Baubau	Jl. Wolter Mongonsidi
+-5.46400	122.62439	6	Hotel	Zenith Premiere Hotel Bau-Bau	Jl. Pahlawan, Batulo, Walio
+-5.46400	122.62439	60	Car and motorbike	Dealer Toyota Sultra	
+-5.46407	122.60068	2	Bank	PT.PNM Cab.Bau-bau	Jl. Bulawambona No.15
+-5.46414	122.60057	1	Restaurant	Ayam Goreng Silvana Bau-Bau	Jalan Bulawambona
+-5.46414	122.60869	12	Hospital	Puskesmas Bataraguru	Bataraguru Wolio
+-5.46415	122.61134	7	Shop	Filzha Shop	Jalan Budi Utomo 58
+-5.46421	122.60858	24	School	Tk Banca patola	Bau-Bau
+-5.46430	122.60130	54	Car and motorbike	Berkah Jaya Variasi Mobil	Jl. Murhum
+-5.46436	122.60084	38	Restaurant	Bakso Solo Mie Ayam Pangsit	Jalan Sultan Murhum
+-5.46440	122.60108	25	Cafe	Kedai ILC	Jl. Bulawambona No.14
+-5.46462	122.60824	14	Hotel	Galaxi In Hotel Bau-Bau	Jl. Budi Utomo
+-5.46470	122.61115	2	Church	GEPSULTRA Jemaat Lelemangura	Jl. Budi Utomo
+-5.46479	122.61358	39	Other places	SD Negeri Wangkanapi	Jl. Kelapa
+-5.46487	122.60110	37	Travel	Lambelu expres baubau wanci	Bau-Bau
+-5.46495	122.61695	66	Other places	Buton Utama Jual Beli	Jalan Jambu mente palatiga Lorong Durian Jl. Jambu mente pal
+-5.46500	122.60181	28	Beauty and barber	Siradja Barbershop	Jl. Bulawambona
+-5.46500	122.60421	21	Mosque	Masjid Nur Al Bari'i	Bau-Bau
+-5.46501	122.60221	31	Restaurant	Kedai Ayam Geprek Kotamara	Bau-Bau
+-5.46507	122.60194	3	Cafe	Cafe Aja	Jl. Bulawambona
+-5.46507	122.61050	11	Government office	BNN Kota Baubau	Jalan Budi Utomo 71
+-5.46516	122.60002	11	Government office	Kantor Walikota Baubau	Jalan Raya Palagimata Lipu Betoambari
+-5.46526	122.60704	14	Shop	Toko Yahya	Jalan Wr Monginsidi 144
+-5.46527	122.62154	15	Church	GKKA I Jemaat Baubau	Jl. Pahlawan
+-5.46528	122.61043	35	Car and motorbike	IMG Motor	Jl. Budi Utomo No.23a
+-5.46534	122.61036	1	Shop	Mega Ponsel Baubau	Jl. Budi Utomo No.23C
+-5.46536	122.61874	14	Mosque	Masjid Fastabiqul Khairat Palatiga	Bau-Bau
+-5.46538	122.61031	34	Shop	Metro Multimedia	Jl. Budi Utomo
+-5.46544	122.61873	4	Shop	RIKAMart Head Office	Jalan Jambu Mente
+-5.46553	122.62243	61	Other places	Gudang Jambu	Bau-Bau
+-5.46558	122.61452	9	Cafe	Axell coffee	Pala 3, jalan tembusan stasiun baubau tv, lorong depan eks k
+-5.46568	122.60284	8	Shop	Axel Rezky	Jl. Bulawambona No.35
+-5.46569	122.61213	34	Shop	Lorong Pecek	Bau-Bau
+-5.46573	122.60285	5	Government office	Kelurahan Wajo Bau Bau	Kantor Kelurahan Wajo
+-5.46573	122.60688	23	Shop	Multi Media Baubau	Jl. Wolter Mongonsidi
+-5.46577	122.64825	24	School	SD Negeri 1 Batulo	Bau-Bau
+-5.46584	122.60741	4	Shop	Intan Building Center	Jalan Budi Utomo 80
+-5.46586	122.60974	25	Restaurant	PT. Cinta Damai Insani	Jl. Budi Utomo No.23c
+-5.46589	122.62013	37	Cafe	Pempek Ridho & Soto Betawi	Jalan Pahlawan
+-5.46593	122.60970	60	Car and motorbike	Flaminggo Service	Jl. Budi Utomo No.23c
+-5.46597	122.62054	39	Car and motorbike	RS 42 Sticker (RB 42 Sticker) Bau-Bau	Jl. Jambu Mente
+-5.46597	122.64500	16	Attraction	Taman Makam Pahlawan	Kadolo Katapi Wolio
+-5.46598	122.60956	31	School	Yayasan PPALB Tat Twam Asi	Jl. Budi Utomo No.48
+-5.46599	122.63338	6	Shop	Buton Shell, CV	Jl Baru Bandara
+-5.46600	122.61021	35	School	RA Fathurrahman	Jl. Budi Utomo Lr. Marinir No.27 B
+-5.46603	122.61813	34	Shop	CV Family Computer	Jl. Gatot Subroto
+-5.46603	122.63235	35	Hotel	Nuhara Wisma	Jalan MH Thamrin 23
+-5.46606	122.60732	34	Government office	Kantor Notaris & PPAT Baharillah Mouna	Jl. Budi Utomo No.88
+-5.46606	122.63257	22	Sport	Ananda GYM	Jalan Erlangga 111
+-5.46614	122.60874	71	Other places	Keluarga Mami Zayn	jl budi utomo
+-5.46615	122.63402	49	Other places	PLN PT Persero	Jalan Jenderal Sudirman
+-5.46619	122.60766	15	Mosque	Masjid Baitul Makmur	Jl. Budi Utomo
+-5.46622	122.60696	27	Other places	Hillssalon Baubau	Jl.Budi Utomo - Tanah Abang
+-5.46622	122.64149	71	Car and motorbike	Marko Toyota	Jl Pahlawan Bukit Wolio Indah
+-5.46622	122.64149	72	Car and motorbike	eka nurvadilla daihatsu	jalan pahlawan bukit wolio indah
+-5.46627	122.64163	48	Other places	SMP Negeri 12 Baubau	Jln. Pahlawan KM. 493735
+-5.46627	122.64163	54	Car and motorbike	HADJI KALLA toyota baubau	jl.pahlawan,bukit wolio indah
+-5.46627	122.64163	57	Car and motorbike	Bambang Toyota	Jl. Pahlawan , Bukit wolio indah\n\n
+-5.46630	122.60718	7	Gas station	SPBU Pertamina 74-93709	Jl. Budi Utomo
+-5.46636	122.61627	19	School	SD Negeri Palatiga	Bau-Bau
+-5.46638	122.61658	31	Restaurant	Quetta	Jl. Gatot Subroto No.Kelurahan
+-5.46640	122.60800	10	Hotel	Lotus Garden Hotel	Jalan Budi Utomo 69
+-5.46641	122.60696	28	Cafe	ProjectCafe	Jl. Budi Utomo
+-5.46642	122.62041	28	Other places	Puskesmas Wolio	Jl. Pahlawan
+-5.46647	122.60555	64	Other places	Jembatan beli Jln. Bulawambona kel. Wajjo kec. Murhum	jembatan beli, Jl. Tanggul Jl. Bulawambona
+-5.46651	122.61655	32	Other places	Walemba parfum baubau	Jl. Gatot Subroto
+-5.46652	122.61656	4	Pharmacy	apotek the vavel	Jl. Gatot Subroto
+-5.46655	122.60770	44	Other places	Puncak Keraton Buton	Bau-Bau
+-5.46656	122.60788	1	Hotel	Hotel Galaxy Inn	Jl. Budi Utomo No.71
+-5.46657	122.60793	2	Hotel	Lixxio Hotel	Jl. Budi Utomo
+-5.46658	122.63302	43	Bank	Bank Pembangunan Daerah Sulawesi Tenggara	Jalan Abunawas
+-5.46664	122.60799	56	Other places	Pengadilan Negeri Klas IB BauBau	Jalan Betoambari 57
+-5.46665	122.62037	8	Car and motorbike	Dealer Toyota Baubau	jl.pahlawan, kel.bukit wolio indah, kec. wolio BAUBAU
+-5.46666	122.60215	23	Restaurant	Habibi Cake Dan Bakery	Bau-Bau
+-5.46666	122.63286	66	Other places	Bangun Askrida PT Asuransi	Jalan Jenderal Ahmad Yani 37
+-5.46670	122.62054	36	Car and motorbike	Chery Wijaya Baubau	Jl. Pahlawan
+-5.46673	122.60848	34	Cafe	Kopanggil	Jl. Budi Utomo No.80
+-5.46673	122.62032	14	Car and motorbike	Kalla Toyota Sultra	Jalan Pahlawan, Bukit Wolio Indah, Kec. Wolio, Kota Bau-Bau
+-5.46673	122.62032	47	Car and motorbike	Dermawan Toyota	jalan pahlawan
+-5.46673	122.62032	47	Car and motorbike	Pingki HONDA Baubau	JL Pahlawan
+-5.46677	122.60839	13	Hospital	Prodia Klinik Bhakti Medika	Jl. Budi Utomo
+-5.46684	122.62019	19	Car and motorbike	Kalla Toyota Baubau	Jl. Pahlawan
+-5.46696	122.63946	47	Car and motorbike	Yani Honda Wolio	Jl P Dinopegoro. wangkanapi. wolio. baubau
+-5.46706	122.62045	37	Travel	Bosowa Berlian Motor	Bosowa berlian Motor Cab
+-5.46715	122.62030	50	Other places	Hamzah Rental Mobil	Jl. Pahlawan KM4, Belakang Kantor ASDP BAUBAU
+-5.46715	122.62030	62	Other places	Arif Daihatsu Khasen	jln. pahlawan palatiga
+-5.46721	122.61954	56	Other places	SMA Muhammadiyah 1	Km 3 Kelurahan Kecamatan Wolio
+-5.46725	122.61620	54	Other places	Satellite Computer	Jl. Wolter Monginsidi Kompleks Ruko Depan SPBU H.Karim No. 1
+-5.46729	122.62584	42	Other places	Cendana	Jln. Cendana Kota Baubau
+-5.46739	122.60371	47	Other places	SD Negeri 1 Wajo	Jalan Gajah Mada 26
+-5.46740	122.61980	5	School	Smas 1 Muh Bau-Bau	JL. PAHLAWAN KM 3
+-5.46746	122.63766	17	Pharmacy	Apotek Anita Farma	Jalan Wolter Monginsidi 95
+-5.46746	122.63766	47	Travel	Rental Mobil di Baubau	JL. LIMBO WOLIO TANGANAPADA
+-5.46755	122.63811	40	Car and motorbike	Kalla Toyota BauBau	Jalan Pahlawan 5
+-5.46755	122.63811	42	Other places	SDN 2 Pulau Makasar	sukanayo
+-5.46755	122.63811	42	Other places	SMK AL-Safitri	Bau-Bau
+-5.46755	122.63811	45	Car and motorbike	𝗜𝗻𝗳𝗼 𝗗𝗲𝗮𝗹𝗲𝗿 𝗛𝗔𝗗𝗝𝗜 𝗞𝗔𝗟𝗟𝗔 𝗧𝗢𝗬𝗢𝗧𝗔 𝙎𝙐𝙇𝙏𝙍𝘼	Bau Bau
+-5.46755	122.63811	46	Shop	Diễm 2hand	Chợ Bà Bầu
+-5.46755	122.63811	62	Car and motorbike	Basri Bas - Daihatsu MRM	baubau
+-5.46763	122.60925	5	School	SDN 2 Bataraguru	Jl. Gatot Subroto
+-5.46763	122.63715	17	Government office	Kantor Kelurahan Kadolo Katapi	Jalan Pahlawan
+-5.46767	122.60595	58	Car and motorbike	Raja Jembel Carwash	Jl. Bulawambona
+-5.46767	122.61496	50	Other places	Jln Gatot Subroto	Bau-Bau
+-5.46771	122.63097	5	School	SD Integral Hidayatullah Baubau	Jl. Pahlawan No.Km, RW.5
+-5.46773	122.63807	4	Restaurant	Shalawat Bakery	Jl. Pahlawan No.Km 5 5
+-5.46774	122.60301	7	Shop	Student Computer	Jl. Labalawo
+-5.46784	122.60605	2	Cafe	Rumah Kopi Uncle Bus	Bau-Bau
+-5.46784	122.61500	27	School	Buton Institute	Jl. Labawea No. 1, Topa, Kelurahan Sulaa, Baubau, Buton, Sul
+-5.46788	122.61961	44	Car and motorbike	Buton Inti Motor	Jl. Pahlawan
+-5.46799	122.61387	5	Hotel	Hotel Munaja	Jl. Gatot Subroto
+-5.46826	122.62073	20	Restaurant	KEDAI IBU Nunung	Jalan Pahlawan 40
+-5.46828	122.63515	27	Car and motorbike	Honda Baubau	Jalan Pahlawan 1
+-5.46828	122.63515	28	Travel	PELNI Baubau	Jalan Pahlawan 1
+-5.46830	122.61958	57	Car and motorbike	Oto Klinik	Bau-Bau
+-5.46838	122.60089	35	Cafe	The Butonese Coffee Shop and Gallery	Jl. Murhum No.96
+-5.46846	122.63034	30	Other places	Pesantren Hidayatullah Baubau	Jl. Pahlawan No.KM, RW.5
+-5.46848	122.61880	71	Other places	Kegraph.graduation	Jalan Pahlawan 1
+-5.46848	122.63399	56	Travel	Tolandona Travel	Jl. Pahlawan No.1
+-5.46857	122.61990	31	Car and motorbike	Daihatsu Baubau	Jalan Pahlawan poros Baubau pasar Wajo palatiga
+-5.46858	122.62813	24	Restaurant	Dua Sekawan Supermarket BauBau	Jalan Pahlawan KM. 4 Kelurahan Bukit Wolio Indah Kecamatan W
+-5.46862	122.63642	53	Car and motorbike	Bengkel Toyotabaubau	Jalan Pahlawan 5
+-5.46895	122.60287	16	Mosque	Masjid Al-Muttaqin	Bau-Bau
+-5.46897	122.60382	28	School	PAUD Kuncup Bunga	Jl. Labalawo No. 46.A. Kel. Wajo. Kec. Murhum
+-5.46907	122.60097	18	School	SMP Negeri 2 Baubau	JL. Murhum, Kaobula, Betoambari, 93721
+-5.46909	122.60221	8	School	SDN 2 Wajo	Jl. Dr. HOS. Cokroaminoto No.5a
+-5.46916	122.60129	53	Other places	Pagoda Rooster Farm Buton	Jalan Murhum 147
+-5.46923	122.62583	4	School	STKIP Pelita Nusantara Buton	Jl. Pahlawan No.KM 4
+-5.46925	122.63189	72	Other places	SALAD SAYUR Baubau	Jalan Pahlawan 17
+-5.46927	122.62880	17	Restaurant	Carol Indonesia Artisan Bakery	Jalan Pahlawan 17
+-5.46931	122.62938	42	Hotel	Kuda Putih Residence	Bau-Bau
+-5.46933	122.62033	42	Other places	CV. Melai Molagina / CV. Melai Barokah	Bau-Bau
+-5.46935	122.63013	26	Mosque	Masjid Nurul Jihad Kadolokatapi	Bau-Bau
+-5.46946	122.63330	24	Mosque	Masjid Al Muslimin Sirkidi Butuuni	BTN Bukit Sari
+-5.46947	122.61467	42	Other places	Bone Kancitala	Bone Kancitala,, Sulawesi Tenggara, Indonesia
+-5.46947	122.61823	14	School	Sekolah Tahfidzul Qur'an Rahman Baubau	Perumahan Wanabakti Indah
+-5.46947	122.61823	67	Other places	Irfan	Jln Bakti Abri
+-5.46948	122.61903	16	Mosque	Masjid Asden Asmaul Husna	Bau-Bau
+-5.46960	122.62283	5	Restaurant	Dua Sekawan	Jl. Pahlawan
+-5.46965	122.62477	83	ATM	ATM BNI	Bukit Wolio Indah Murhum
+-5.46969	122.61747	63	Other places	Arif Daihatsu Khasen	jln. pahlawan palatiga
+-5.46971	122.62457	-22	Gas station	Pertamina	Jalan Pahlawan Bukit Wolio Indah Wolio
+-5.46971	122.62473	14	Shop	HONDA MOBIL Baubau	Jalan Pahlawan, Palatiga, Kel.Bukit Wolio Indah, Kec.Wolio
+-5.46977	122.61758	50	Other places	Hamzah Rental Mobil	Jl. Pahlawan KM4, Belakang Kantor ASDP BAUBAU
+-5.46983	122.60072	17	School	TK Al-Quran	Bau-Bau
+-5.46994	122.61725	18	Government office	Kelurahan Bukit Wolio Indah	Bau-Bau
+-5.46995	122.62510	16	Travel	Kantor Pt.asdp Indonesia Ferry Persero Cab.baubau	Bau-Bau
+-5.47005	122.62357	17	Cafe	Warkop Bpk	Jalan Pahlawan
+-5.47024	122.60965	58	Car and motorbike	Promo Mobil Daihatsu Sultra	Jl. Pahlawan Kel. Bukit Wolio Indah
+-5.47039	122.61497	14	Cafe	Delisha Kos	Jl. Gatot Subroto, Bukit Wolio Indah, Wolio, Rt 003 / Rw 004
+-5.47050	122.61715	16	Cafe	The Zalsa Villa and Cafe	Bau-Bau
+-5.47051	122.60216	48	Other places	Graha Puspa	Bau-Bau
+-5.47062	122.60021	4	Cafe	umbati coffee	Jl. Dr. Wahidin
+-5.47081	122.60100	10	Cafe	UKM WOLIOsnack	Jl. Gajah Mada (Lamangga Atas) Kel. Lamangga
+-5.47082	122.60437	12	Cafe	Tanongki	Jl. Sultan Labuke
+-5.47088	122.60423	53	Other places	Pelabuhan Murhum	wolio
+-5.47094	122.61176	14	Mosque	Markas Da'wah Nizamuddin	Bau-Bau
+-5.47118	122.60092	8	Shop	Kabusu Sablon Kaos	Jalan Murhum Lamangga Murhum
+-5.47123	122.61586	16	Restaurant	Sup Ubi Palatiga	Bau-Bau
+-5.47127	122.60056	18	Mosque	Mesjid Lamangga	jl. gajah mada, kel. lamangga
+-5.47149	122.60061	26	Pharmacy	Al-Wahidah Herba Shop	Jl.DR.Wahidin Kel.Lamangga Kec.Murhum
+-5.47154	122.60277	33	Other places	Keraton Bau Bau	Bau-Bau
+-5.47157	122.60040	24	Mosque	Masjid Al Ikhsan	Atas Jl. Gajah Mada
+-5.47162	122.62199	52	Other places	AmiN DaiHatsu Sultra	Jalan Pahlawan KM/13
+-5.47180	122.61541	14	Shop	Watiah's Boutique	Jl. Bhakti ABRI
+-5.47193	122.62206	27	Shop	Rumah Hijab Baubau	Jl.La Ode Boha No.30 (Lorong Mesjid Lanto)
+-5.47207	122.62234	11	School	SMP Negeri 12 Baubau	Jl. Pahlawan No.dalam km 4
+-5.47211	122.62714	57	Other places	Pondok Pesantren Salafiyah Madinatul Quran	lingkungan Gunung Sari
+-5.47222	122.62294	35	Other places	Konstruksi Bilqis Aluminium	Jl. Pahlawan No.km 4
+-5.47222	122.63356	40	Car and motorbike	Kalla Toyota BauBau	Jalan Pahlawan 5
+-5.47222	122.63356	62	Other places	RSP Law Office	Jalan Pahlawan 5
+-5.47222	122.63356	70	Other places	Akzzz	Jalan Pahlawan 5
+-5.47224	122.61163	2	Government office	Balai POM di Bau-Bau	Jl. Bakti ABRI, Kel. Bukit Wolio Indah, Kec. Wolio
+-5.47226	122.60342	21	Hospital	Puskesmas Melai	Melai Murhum
+-5.47238	122.60290	6	Government office	Dinas Kebudayaan dan Pariwisata Kota Baubau	Jalan Labuke
+-5.47272	122.61897	56	Other places	BTN Medy Brata	Jl. Elang No.7 Blok A1
+-5.47286	122.60410	28	Cafe	Coffe Minor	Jalan La Buke
+-5.47294	122.61123	11	Government office	Dinkes Kota Baubau	Jl Bakti Abri
+-5.47305	122.61077	6	Government office	Dinas Kesehatan Kota Baubau	Jl. Bakti Abri No.001
+-5.47317	122.60184	48	Other places	Lawana Lanto	Bau-Bau
+-5.47328	122.61049	52	Other places	Promosi Kesehatan Dinas Kesehatan Kota Baubau	JL.Bhakti Abri No 001
+-5.47339	122.60163	5	Cafe	Graha Kopi Baubau	Pelataran Belakang Masjid Keraton
+-5.47339	122.60264	41	Other places	Sup Ubi Sumsum Palatiga	Jalan Bakti Abri
+-5.47342	122.61488	14	Government office	Dinas Perhubungan Kota Baubau	Bukit Wolio Indah Wolio
+-5.47343	122.61414	23	Government office	BPBD Kota Baubau	Bau-Bau
+-5.47344	122.61192	9	Shop	Arofres Amdk	Jl. Bhakti ABRI
+-5.47346	122.60098	25	Shop	Purnama Sablon	Jln. Labuke Kel. Melai. Kec. Murhum. benteng keraton buto
+-5.47356	122.60249	48	Other places	Batu Popaua	Bau-Bau
+-5.47357	122.60271	49	Other places	Baaluwu Rental	Keraton
+-5.47367	122.61420	14	Government office	Kantor Bnpb Kota Baubau	Jalan Bakti ABRI
+-5.47387	122.61233	37	Shop	Zava Mart	Bau-Bau
+-5.47395	122.60143	3	School	SD Negeri 1 Baadia	Jl. Labuke
+-5.47397	122.60194	12	Mosque	Mesjid Agung Kraton Baubau	Bau-Bau
+-5.47408	122.61648	51	Other places	Citra Wood Industry	Jalan BTN Medy Brata 24
+-5.47413	122.68793	16	Shop	Kadolo	Jalan Pahlawan KM/13
+-5.47413	122.68793	32	Car and motorbike	Dealer Kalla Toyota Sultra	Jalan Pahlawan KM/13
+-5.47413	122.68793	52	Other places	SD Negeri 1 Batulo	Jalan Pahlawan KM/13
+-5.47413	122.68793	68	Car and motorbike	Viqa Toyota	Jalan Pahlawan KM/13
+-5.47437	122.61167	16	Mosque	Masjid Al'Jami Benteng Sora Wolio	Bau-Bau
+-5.47439	122.60283	72	Other places	Pusat Properti Baubau Sultra	Jalan Sultan Hasanuddin 7
+-5.47441	122.60142	7	Shop	melai.net hotspot	Jl. Labolawo
+-5.47442	122.60287	39	Hotel	Yusti Sari Losmen	Jalan Sultan Murhum 41
+-5.47443	122.60288	32	Hotel	Losmen Syafaat	Jalan Sultan Hasanuddin 38
+-5.47445	122.60264	27	Hotel	Hotel Yana	Bau-Bau
+-5.47447	122.68845	53	Other places	AmiN DaiHatsu Sultra	Jalan Pahlawan KM/13
+-5.47463	122.60251	33	Cafe	Kedai Kopi Yus Lele Mangura	Lelemangura, Keraton
+-5.47464	122.61414	26	Shop	Arumi Galeri	Jalan BTN Medy Brata 2
+-5.47467	122.61303	30	Other places	Btn Matahari	BTN MATAHARI
+-5.47478	122.63198	24	School	Sdn2palatiga	LJ. Pahlawan Km 4 Kel. Bwi Kec. Wolio
+-5.47495	122.68814	6	School	SMAN 6 Baubau	Jl. Poros Pasar Wajo No.KM. 13
+-5.47507	122.68687	20	Government office	Kantor Lurah Kaisabu Baru	Bau-Bau
+-5.47515	122.60302	30	Restaurant	Monkey Stick Banana	Bau-Bau
+-5.47544	122.68129	27	Car and motorbike	Honda Baubau	Jalan Pahlawan 1
+-5.47569	122.61646	45	Other places	Rano Farm Hidroponik Baubau	Lorong 45 Kel.BWI Kota
+-5.47577	122.68285	7	Government office	KUA Kecamatan Sorawolio	Jl. Baubau-Pasarwajo
+-5.47584	122.60215	27	School	AAS English Course	Keraton, Jl Sultan Labuke
+-5.47586	122.61416	32	Shop	Kios Alif	Bau-Bau
+-5.47589	122.61246	30	Hotel	Perumahan Asri wijaya	Bau-Bau
+-5.47597	122.61401	46	Other places	Kebun Kreatif Baubau	Unnamed Road
+-5.47693	122.60316	30	Attraction	Lawana Baariya	Melai Murhum
+-5.47713	122.62228	46	Other places	BTN Villa Mahkota	Jl. Bhakti ABRI
+-5.47716	122.62173	51	Other places	BTN Villa Mahkota D'Hill	Bau-Bau
+-5.47758	122.60112	50	Other places	Purnama Sablon	Alamat: Jln. Labuke, Benteng Keraton samping makam Haji Yi P
+-5.47762	122.60105	18	Government office	Kantor Kelurahan Baadia	Bau-Bau
+-5.47771	122.60003	44	Sport	Lapangan Sepak Bola Haji Yi Pada	Bau-Bau
+-5.47850	122.69089	15	Mosque	Masjid Al Yusran	Jalan Poros Baubau - Pasarwajo
+-5.47890	122.63315	22	Government office	Diskominfo Kota Baubau	Jalan Bakti Abri. Bukit Wolio Indah
+-5.47906	122.60036	47	Other places	Keraton Baadia (Pusat Kebudayaan Wolio)	Bau-Bau
+-5.47977	122.60119	67	Other places	Thyita Vlog	Labuke
+-5.48008	122.61991	51	Other places	Ekonomi & Bisnis Politeknik Baubau	Jl. Lakarambau
+-5.48022	122.60119	28	School	AAS English Course	Komplek Benteng Keraton Buton
+-5.48058	122.60224	4	Attraction	Museum Keraton Buton	Jl. Sultan Labuke
+-5.48075	122.60197	16	Attraction	Pusat Kebudayaan Wolio	Baadia Murhum
+-5.48174	122.60143	15	Mosque	Masjid Quba	JL. La Balawo
+-5.48238	122.69418	13	Government office	Kantor Camat Sorawolio	Jalan Poros Pasarwajo
+-5.48377	122.60019	66	Other places	Timur The Explorer	Lingkungan Batu Maali RT 001 RW 004 Kel.Baadia Kec. Murhum
+-5.48495	122.60160	27	Sport	Dony Gym	baadia bau bau Sulawesi tenggara
+-5.48499	122.60072	43	Other places	Benteng Baadia	Jl. Labuke
+-5.48513	122.60146	58	Other places	Prisma Studio	Jl. Labelawo
+-5.48600	122.69833	19	Mosque	Masjid Bomar Syamsu	Poros Baubau Pasar Wajo
+-5.48694	122.69659	4	School	SMPN 10 Baubau	Unnamed Road
+-5.48900	122.60258	52	Travel	Wonder Scuba Wakatobi	Jln.Poros Liya Setelah Jembatan Menuju Perikanan
+-5.48969	122.60638	18	School	Akbid Buton Raya	Lamangga Murhum
+-5.49103	122.68801	41	Other places	Hutan Pinus Samparona	Unnamed Rd

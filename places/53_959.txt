@@ -1,0 +1,631 @@
+5.30023	95.96529	34	Travel	Warung Bandrek Cek Na	Jalan Medan-Banda Aceh 101
+5.30145	95.96783	18	Mosque	Masjid Tuha, Dayah Bubue	Dayah Bubue, Lp. Saka, Pidie
+5.30172	95.91601	50	Other places	SMP Negeri 1 Mila	Jln. Jabal Ghafur - Garot, Lagang
+5.30184	95.91594	1	Hospital	Puskesmas Mila	Lagang Mila
+5.30191	95.91619	39	Cafe	Mie Apanu	Pidie
+5.30206	95.96991	14	Hospital	Puskesmas Peukan Baro	Jln Lampoih Saka - Bambi
+5.30228	95.91247	71	Other places	Usaha Baru Toko	Jalan Pasar Belakang 11
+5.30289	95.94424	22	Cafe	Central Dayah Bie	Jl. Ulee Gampong
+5.30300	95.92799	41	Other places	Baro Gapui	Pidie
+5.30300	95.99699	39	Other places	Bentayan (Kembang Tanjong)	
+5.30377	95.91341	54	Other places	Dayah Nurul Iman Lagang	Gampong Lagang - Mila
+5.30400	95.90199	40	Other places	Blang Cut (Mila)	
+5.30470	95.90649	40	Other places	Blang Cut (Mila)	
+5.30471	95.91637	32	School	SD Lagang	Jln. Jabal Ghafur - Garot, Lagang
+5.30486	95.96415	23	Cafe	Coffee Fans 86	Lp.Saka
+5.30495	95.96435	40	Other places	MOEL Creative	Jl. Medan - B. Aceh, Lampoih Saka Kec. Peukan Baro Kab. Pidi
+5.30498	95.91257	63	Other places	PKBM Maju Bersama	JL. Pulo Mesjid
+5.30539	95.96429	34	Other places	SMA Negeri Peukan Baro	Jalan Medan - Banda Aceh, Beureuneun
+5.30551	95.96428	14	Restaurant	Kanji and Mie Kocok Lampoh Saka	Pidie
+5.30633	95.95686	11	School	SMAN 1 Peukan Baro	Tanjong hagu,Peukan baro
+5.30649	95.96079	23	School	SMA Negeri 1 Peukan Baro	Jalan Banda Aceh Medan, Km 121
+5.30676	95.96408	6	School	SD Negeri 1 Lampoih Saka	Jl. Medan - Banda Aceh
+5.30728	95.96390	27	Cafe	Apam Aceh Lampoh Saka	Pidie
+5.30734	95.96315	5	School	SMP Negeri 2 Peukan Baro	Jln Medan-B. Aceh KM. 118 Tanjong Hagu Kec. Peukan Baro
+5.30744	95.96230	39	Shop	Md Mebel & Jok	Jalan Banda Aceh Medan KM121
+5.30776	95.96329	4	Mosque	Masjid Besar Taqwa Lampoih Saka	Lampoh Saka
+5.30783	95.96359	27	Mosque	Mesjid AR-ABRAAR	Jalan Banda Aceh-Medan
+5.30783	95.96378	8	Cafe	Warung Kopi Ayah	Jl. Medan - Banda Aceh
+5.30798	95.95512	7	School	Mushalla Sekolah Sukma Bangsa Pidie	Jl. Banda Aceh
+5.30824	95.96362	30	Cafe	Warung kopi Zubir	Jl. Lampoh Saka
+5.30858	95.94173	23	Church	Meunasah wakheuh	Bleuk,caleu,Aceh,indonesia
+5.30897	95.90374	41	Other places	Meunasah Raya Garot	Meunasah Raya Garot
+5.30906	95.95658	19	School	Sukma Bangsa School	Pidie
+5.31049	95.96380	54	Other places	Puskesmas Peukan Baro	Sigli
+5.31100	95.92699	41	Other places	Baroh Ilot	
+5.31191	95.98096	62	Other places	Kilang Padi HBR 555	Simpang Tiga
+5.31200	95.95000	39	Other places	Cot Seukee	Pidie
+5.31310	95.92133	37	Mosque	Masjid Jami'k Baitul Ma'Wa	Sigli
+5.31487	95.96105	15	Car and motorbike	NSC Cabang Indra Jaya	Pidie
+5.31488	95.96100	23	Cafe	KAMIL Coffee	Pidie
+5.31489	95.96013	18	Restaurant	Kandang ayam sigli	desa balee Baroh bluek
+5.31503	95.96096	21	Cafe	Warkop Senyum Ketawa caleue	Pidie
+5.31511	95.96029	8	Restaurant	Mie Bakso Ayam	Dayah Caleue Indrajaya
+5.31587	95.95982	6	Mosque	Masjid Al Abraar Caleue	Jln. Banda Aceh - Medan
+5.31590	95.96050	43	Other places	Gampong Meulayu Sigli	gampong meulayu, kecamatan Indra Jaya Kabupaten Pidie
+5.31607	95.96048	62	Other places	Warkop Mudah Rezeki	Dayah Caleue Indrajaya
+5.31659	95.96021	13	Hotel	Caleu Pidie Aceh	Caleue Pidie Aceh
+5.31670	95.96700	65	Car and motorbike	Kios TGK Din	Jl. Kp. Blang - Lampoih Saka
+5.31671	95.93568	52	Other places	ATG 5.0 Pansaka	jln. Sigli - Jabal Ghafur
+5.31683	95.95990	5	Hotel	Kota Caleue, Indra Jaya, Pidie, Aceh	Jalan Medan-Banda Aceh 1
+5.31692	95.95979	38	Cafe	Mie Cicicep	Pidie
+5.31716	95.95867	44	Cafe	Ayam Bakar Madu 2	Coffe House CORNER Caleue
+5.31739	95.95990	44	Shop	Syukur Ponsel	Pidie
+5.31752	95.95351	46	Other places	Pondok Pesantren Hj. Maryam & H.M. Saman	Pidie
+5.31760	95.94585	31	Cafe	Warkop Dekfat	Ulee Birah, Indrajaya
+5.31773	95.95982	4	School	SMPN 2 Indrajaya	Jln. Banda Aceh - Medan, Caleue
+5.31816	95.95926	7	Shop	El Sigli Ponsel	Dayah Caleue Indrajaya
+5.31819	95.95925	30	Restaurant	Mie Cheara	Caleue
+5.31893	95.95882	53	Other places	MIN 20 Pidie	Neuloep II, Indrajaya, Pidie, Aceh
+5.31893	95.95882	58	Other places	Caleue City	Pidie
+5.31893	95.95884	28	Restaurant	Bumg Bina Desa Mesjid Tungkop	Jln Caleue -- Garot \nGampong Mesjid Tungkop Kecamatan Indra
+5.31904	95.91229	33	Cafe	Simpang lhee Glee Jruet	Kec. Delima Kab. Pidie
+5.31961	95.96809	31	Church	Mushala Meunasah Pawang	Pidie
+5.32235	95.95876	17	Restaurant	Mie Kocok & Kanji Caleue	Jalan Banda Aceh - Medan, Caleue
+5.32404	95.90294	27	Mosque	Mesjid Jami' Al-Fuqara ( Beuah )	Mesjid Beuah
+5.32493	95.98348	30	Attraction	Rumoh Aceh Bentara Blang	Meunasah Juerong Simpang Tiga
+5.32530	95.96140	53	Other places	Barona Photo Studio	Jalan Banda Aceh - Medan KM 119
+5.32552	95.98399	28	Cafe	Keude Kp.Blang Mangki	Pidie
+5.32579	95.92389	13	Gas station	SPBU Pertashop Keubang	Pidie
+5.32584	95.98417	5	Restaurant	Keude tireh	Jl. Kp. Blang
+5.32626	95.98436	27	Minimarket	UD. Murah Hati	Pidie
+5.32636	95.92199	9	Restaurant	kedai gunteng himalaya	Jl. Jabal Ghafur-Sigli
+5.32649	95.92208	35	Shop	Toko Bangunan Bina Sabena	Pidie
+5.32650	95.92268	23	School	Sekolah Dasar Negeri 2 Garot	jalan caleue- garot No.desa
+5.32669	95.96042	35	Other places	Menara Steel seupeng	seupeng A
+5.32672	95.92220	33	Cafe	Warkop Cek Anas	Pidie
+5.32688	95.96047	14	School	SD Negeri Seupeng	Jalan Medan - Banda Aceh No.Km.115
+5.32748	95.96085	19	Cafe	Kupi Cinta Rasa	Seupeng Km 115.8
+5.32751	95.96262	27	Government office	Mukim Seupeng	Seupeng, Peukanbaro
+5.32820	95.96081	2	Mosque	Mesjid syuhada Seupeng	Jl. Lintas Sumatera Jl. Medan - Banda Aceh
+5.32894	95.96142	14	Shop	Md Mebel & Jok	Jln. Medan - Banda Aceh, KM. 118, Gp. Ulee Cot Seupeng
+5.32900	95.94398	40	Other places	Baro Jruek	
+5.33096	95.92583	26	Government office	Mesjid raya labuy pidie	Jalan Lingkar Keuniree 3
+5.33318	95.92265	27	Mosque	Mesjid At-Taqwa	Garot
+5.33461	95.91528	61	Other places	Dayah Al-Hidayah Al-Aziziyah	Pidie
+5.33513	95.92353	36	Other places	Jurong Kupula Garot Kec. Indra Jaya Pidie	Jalan Garot Indra Jaya
+5.33564	95.92310	31	School	TK Ummul Aiman	Jalan Kp. Aree - Mila, Gampong Ulee Tutue Raya, Kec. Delima
+5.33621	95.92074	26	Mosque	Mns. Raya Aree	Pidie
+5.33715	95.96770	61	Other places	Dayah Babul Mutaalimin Al Aziziyah	bambi dayah teungku
+5.33730	95.92324	19	Government office	Gampong Ulee Tutue Raya	Jl. Puskesmas Kp. Aree No. 01
+5.33732	95.92399	7	School	Yayasan Ummi Kp Aree	Jl. Masjid Aree No 5 Gp Aree Kec. Delima
+5.33733	95.92323	43	Cafe	Warung Kupi Abua	Jl. Garot Rubee
+5.33757	95.92314	19	Government office	Gampong Ulee Tutue Raya	Jalan Reube Kampung Aree 3
+5.33758	95.96311	24	Restaurant	Pikat ayam hutan aceh	Jln. Blang Raya - laweueng
+5.33786	95.92348	62	Other places	Balai Pengajian Ummi	Jalan Masjid, No. 5, Gampong
+5.33800	95.96200	39	Other places	Blang Raya (Peukan Baro)	Pidie
+5.34001	95.98856	40	Mosque	Masjid Baitul Akbar	Gempong nien
+5.34028	95.96781	22	Cafe	Keude Rabu Bambi	Unnamed Rd
+5.34035	95.91268	23	Hospital	Puskesmas Delima	Jl. Garot Rubee
+5.34072	95.91115	52	Other places	MAN Delima	Jalan Grong Grong-Reubee 4
+5.34077	95.96725	3	Mosque	Masjid Darul Huda Bambi	Jl. Medan - Banda Aceh Jl. Sukon Bambi
+5.34109	95.91770	34	Bank	Bank Negara Indonesia	Jalan Persada Kel. Pasar Blang, Pulo Tunong
+5.34121	95.91084	39	Restaurant	Aroma bakery	Pidie
+5.34134	95.92452	23	Church	Meunasah Keutapang Aree	keutapang aree kec. delima kab. pidie
+5.34171	95.96359	26	Restaurant	Bestcamp Coffee	Jalan Medan - Banda Aceh
+5.34172	95.90597	42	Restaurant	lia	jl ruseb bambong kecamatan delima kabupaten pidie
+5.34234	95.96622	48	Other places	Pedir Camp	Pidie
+5.34236	95.96355	39	Car and motorbike	Bengkel Sahabat Auto Repair	jalan medan -banda aceh
+5.34285	95.91226	31	School	SMAN 2 Delima	JL. KP. AREE-RUBEE
+5.34347	95.96277	35	Other places	CV. Sabena Rental Mobil Ach	Jalan Medan-Banda Aceh 23
+5.34399	95.99028	6	School	SD Negeri 2 Gigieng	Simpang Tiga
+5.34400	95.90800	40	Other places	Ceurih Keupula, Delima, Pidie	
+5.34404	95.99408	57	Car and motorbike	Bengkel Teknik Baru (bang Nas)	Pidie
+5.34440	95.96459	51	Other places	Kanadaya	Jln. Banda Aceh - Medan, Lueng Mesjid, Peukan Baro, Pidie
+5.34495	95.99342	21	Cafe	Bandret Sp Tiga	Simpang Tiga
+5.34521	95.92545	31	Cafe	Malvinas Coffee	Pante Garot Indrajaya
+5.34557	95.96498	18	Hotel	Mesjid Runtoh Tijue	Pidie
+5.34573	95.99173	21	Shop	Keude Simpati	Simpang Tiga
+5.34607	95.99194	5	Pharmacy	Toko Obat Berizin Zaidan	Jl. Kp. Blang
+5.34614	95.92471	31	Other places	Naraseuki Jaya Steel	Jl.Sigli-Jabal Ghafur,Pulo Pisang
+5.34648	95.96525	38	Cafe	Warkop Apa Tui	Jl. Lintas Sumatera
+5.34709	95.99069	22	Mosque	Masjid Jami' At-Taqwa	Jl. Sigli - Kembang Tanjong
+5.34723	95.96578	7	School	Mas Al Furqon Bambi	Jl. Prof. A. Majid Ibrahim No.Km. 116
+5.34811	95.99110	22	School	Sman 1 Simpang Tiga	Jl. Sigli - Kembang Tanjong
+5.34813	95.99219	29	Church	Meunasah Gampong Pante	Pidie
+5.34889	95.99087	17	Government office	Kantor Camat Simpang Tiga	Jl. Sigli - Kembang Tanjong
+5.34896	95.99090	43	Other places	Blang Paseh, Kota Sigli, Pidie, Aceh	Jalan Diniah
+5.34900	95.97700	38	Other places	Cot Paleue	
+5.34922	95.95483	23	Government office	Gampong Ulee Ceue Teubeng	Ulee Ceue Teubeng, Pidie, Pidie Regency, Aceh
+5.34936	95.96569	57	Other places	Raffi Cake dan Catering Aceh - Minang	Banda Atjeh
+5.34995	95.99099	7	School	TK Negeri Pembina Simpang Tiga	Jl. Sigli - Kembang Tanjong
+5.35120	95.99082	45	Church	Balee Tari	Gampong Mamplam, Kecamatan Simpang Tiga
+5.35132	95.99348	61	Other places	Mas Al-Falah Simpang Tiga	Jl. Tgk Langgo
+5.35149	95.99047	32	Other places	Puskesmas Simpang Tiga	Jl. Sigli - Kembang Tanjong
+5.35233	95.96344	2	Indomaret	IndoMaret Sigli	Jalan A. Majid Ibrahim
+5.35236	95.96350	68	Other places	PLN GI Sigli 150 KV	Pidie
+5.35255	95.96449	72	Other places	BRN KORWIL Pidie TOPAN TOUR RENT CAR PIDIE	Jl. Medan - Banda Aceh No.2
+5.35300	95.90999	37	Other places	Ceurih Alue, Delima, Pidie	
+5.35389	95.99051	56	Car and motorbike	Muna Servis	Simpang Tiga
+5.35390	95.99626	34	Church	Meunasah Mantak Raya	Simpang Tiga
+5.35397	95.93101	22	Mosque	Masjid Jami' Irsyadul Abidin	Jl. Sigli - Garot, Keulibeut Keude
+5.35500	95.93500	38	Other places	Cot Geunduek	
+5.35512	95.96201	4	Mosque	Mesjid Jamik Al-Qurban	Gp Lhang
+5.35545	95.96071	3	School	YPI Nurur Rasyad Al-Aziziyah	Pidie
+5.35570	95.92851	6	Mosque	Masjid Al-Istiqamah	Ulee tutue, Gandapura
+5.35630	95.90062	29	Church	Ketapang Bambong	Delima
+5.35682	95.96201	18	Hotel	Mesjid Runtoh Tijue	Pidie
+5.35688	95.96281	58	Other places	Demesro Futsal	Mesjid Runtoh Pidie
+5.35741	95.96088	27	Shop	BMC Smartphone	Jalan Banda Aceh Medan KM 115
+5.35757	95.96193	11	School	SMA Negeri 1 Sigli	Jalan Banda Aceh Medan Km. 114, Tijue, Pidie
+5.35781	95.96046	55	Other places	Basecamp Net	Pasar Tijue, Jalan Teubeng - Paya Tijue, Gampong Paya Tijue
+5.35833	95.93736	14	School	SDN Gampong Gajah Kab Pidie	Jalan habib Hasan tuha Gampong Gajah
+5.35833	95.93736	52	Other places	Keluarga Cemara	Pidie
+5.35869	95.96048	26	Shop	Pasar Tijue	Pidie
+5.35893	95.96052	50	Other places	Percetakan pulo print	jln. medan-banda aceh-meureudu-pidie jaya
+5.35893	95.96087	57	Other places	Dinas Perpustakaan dan Kearsipan Kabupaten Pidie	Kode Pos 24151, Jl. Medan - Banda Aceh No.Km.115
+5.35901	95.96252	24	School	SMAS Chik Ditiro Sigli	Pidie
+5.35903	95.90960	61	Other places	Dayah Al Muslimun Meunasah Kuta	Unnamed Rd
+5.35912	95.93986	26	Shop	Hamasya House of Moslem	Jl.Iskandar Muda Blok Sawah (Jalan Baru)
+5.35915	95.96141	6	School	MAN 1 Pidie	Komplek Pelajar, Jl. Medan - Banda Aceh
+5.35925	95.95934	42	Other places	NAYNA	Jln. Teubeng - Tijue No. 5
+5.35943	95.96303	18	School	SMKN 3 Sigli	Komplek Pelajar Tijue, Sigli, Kode Pos
+5.35968	95.96062	14	School	SMP Negeri 2 Sigli	Jalan Medan - Tijue
+5.35986	95.93776	8	School	Institut Seni Budaya Indonesia Aceh	jln.transmigrasi no 1 desa bukit meusara
+5.35996	95.95877	35	Cafe	Warkop Cut Li	Pidie
+5.36056	95.96204	25	School	SD Negeri 2 Tijue	Pidie
+5.36099	95.91055	58	Other places	MTsN 13 Pidie	Delima
+5.36102	95.96023	40	Cafe	Triple A Coffee	Pidie
+5.36114	95.90600	31	Government office	Pangoe Bambong	bambong
+5.36234	95.95961	18	Government office	Kantor Bpjs Kesehatan Sigli	Pidie
+5.36234	95.95986	34	Restaurant	Nasi Kuning Simpang Camat	Pidie
+5.36246	95.95960	31	Other places	BPJS Kesehatan	Jl. Profesor Abdul Majid Ibrahim
+5.36249	95.95981	24	Health	Arfara Wound Care	Jln. Banda Aceh - Medan
+5.36275	95.94135	39	Minimarket	Sepakat Baru	8f6552b9d5a546e
+5.36328	95.95943	35	Shop	BMC Smartphone	JL. B. ACEH -MEDAN SIMPANG SMA N1 SIGLI-TIJUE KM. 115
+5.36342	95.95490	1	School	MTsS Ulumul Quran	komplek muq pidie, jl.cot teungoh
+5.36387	95.96041	5	Hospital	RSUD Tgk Chik Ditiro Sigli	Jalan Professor A. Majid Ibrahim
+5.36416	95.95895	6	Mosque	Masjid Taqwa Muhammadiyah	Jln.Prof.A.Madjid Ibrahim, Depan RSUD Tgk Chik Ditiro Sigli
+5.36419	95.95947	50	Other places	IGD BLUD RSU Sigli	Pidie
+5.36424	95.95647	35	School	Madrasah Ulumul Quran	Jalan Langsa - Kuala,Wilayah Kec Langsa Lainnya,Langsa
+5.36431	95.95975	14	Hospital	Rumah Sakit Umum Sigli	Jalan Prof. A. Majid Ibrahim Lampeudeu Baroh Pidie
+5.36443	95.95939	34	Other places	Sma Negeri 1 Padang Tiji	Jalan Banda Aceh- Medan
+5.36450	95.95996	52	Other places	polres pidie	pidie
+5.36473	95.99223	42	Other places	Kuala Beurabo	Simpang Tiga
+5.36509	95.95841	5	Health	Kantor Dinas Kesehatan	Jl. Prof. A. Majid Ibrahim No.KM. 114
+5.36509	95.95926	16	Health	Gudang Farmasi Dinas Kesehatan Pidie	Pidie
+5.36511	95.95844	50	Other places	Dinkes Pidie	Cot Teungoh Pidie
+5.36544	95.95915	62	Other places	DPD II Partai Golkar Pidie	Pidie
+5.36588	95.95924	14	Government office	Dinas PUPR Pidie	Lampeudeu Baroh, Pidie, Kabupaten Pidie
+5.36592	95.95142	39	Other places	Cot Teungoh	Pidie
+5.36607	95.93140	50	Other places	I.A. SMK Negeri 1 Sigli	Kota Sigli
+5.36650	95.93700	30	Hotel	Kp.pukat	Kp Pukat
+5.36650	95.96132	38	Other places	Pidie Convention Center	Jl. Lingkar Blang Paseh
+5.36669	95.93022	27	Cafe	Keude sanggeue	Jl. Jabal Ghafur-Sigli
+5.36675	95.95721	36	Government office	Kpud Pidie	Pidie
+5.36679	95.95835	14	Government office	Kantor Bappeda Kabupaten Pidie	Kantor Bappeda Kab Pidie
+5.36681	95.92585	42	Other places	Lueng Dudur	Pidie
+5.36685	95.95728	7	Government office	Media Center KIP Kabupaten Pidie	Jln. Prof. A Majid Ibrahim, Sigli
+5.36689	95.95885	21	Government office	Kodim Pidie	Jl. Medan - Banda Aceh
+5.36700	95.95499	39	Other places	Cot Teungoh	Pidie
+5.36700	95.95828	27	Government office	Oproom Sekda Kab Pidie	Pidie
+5.36713	95.93242	40	Other places	Puskesmas Pidie	Pidie
+5.36732	95.95837	16	Cafe	Jadez Coffee	Pidie
+5.36733	95.95359	13	School	Biro Akademik STIKes Medika Nurul Islam	jalan cot tengoh
+5.36734	95.95873	1	Restaurant	Suman Mark Swalayan	Depan Kantor Bupati, Jl. Medan - Banda Aceh
+5.36741	95.95792	14	Government office	Kantor Bupati Pidie	Jalan Prof A Majid Ibrahim 3
+5.36750	95.92611	37	Other places	Krueng Reubee	Pidie
+5.36755	95.95694	40	Other places	Kantor Pertanahan Kabupaten Pidie	Jl. Prof. A. Majid Ibrahim
+5.36756	95.95873	13	Cafe	Saka Coffee	Jalan Prof. A. Madjid Ibrahim
+5.36771	95.95741	18	Government office	Bkpsdm Kab Pidie	Pidie
+5.36773	95.95934	24	Sport	Lapangan Futsal Suman Mark	Jalan Medan - Banda Aceh, Sigli
+5.36779	95.95790	38	Restaurant	Dua Kopi	Pidie
+5.36781	95.95710	12	Government office	DInas Pendidikan Dayah kab. Pidie	Pidie
+5.36792	95.95440	37	School	KSR - PMI Unit STIKES MNI	Unnamed Road
+5.36814	95.95647	40	Other places	Kantor BPM Sigli Pidie	Pidie
+5.36842	95.96148	35	Other places	Mahkamah Syar'iyah Sigli	Jl. Lingkar Blang Paseh Sigli, Lampeudeu Baroh
+5.36861	95.96087	47	Other places	BPBD Pidie	Jalan Lingkar Jl. Sigli - Blang Paseh
+5.36878	95.96019	9	School	Akbid Darul Husada Sigli	Jln. Lingkar No. 3 ( Samping Kantor Polisi Militer Sub Detas
+5.36894	95.96163	14	School	TK Ananda	Jl Lingkar Blang Paseh
+5.36896	95.96025	4	Restaurant	Deha cafe	Jl. Lingkar Blang Paseh No.3A
+5.36899	95.95852	1	Cafe	ZAKI Warkop	Jl. Prof. A. Majid Ibrahim
+5.36907	95.93555	54	Other places	Dayah Durratul Muta'allimin Al-aziziyah	kp.pukat kec.pidie kab.pidie
+5.36907	95.96023	8	Hospital	RSU Citra Husada Sigli	Prof. A.Majid Ibrahim, desa lampeudeu baroh
+5.36908	95.96187	36	Mosque	Masjid Jami'k Baitul Ma'Wa	Sigli
+5.36909	95.95798	41	Other places	Yayasan Ummi Kp. Aree Sigli	Pidie
+5.36940	95.95926	43	Sport	Indah Logistik Cargo	Jl. Lingkar Blang Paseh
+5.36942	95.95903	39	Other places	Kantor Notaris/Ppat Taufiqurrahman, S.h, M.kn	Jln. lingkar Blang Paseh, Lampeudeu Baroh
+5.36949	95.95861	4	Car and motorbike	PT. Dunia Barusa Sigli	Jln. Prof. A. Majid ibrahim No. 1 Simpang 4 Sigli
+5.36954	95.93050	34	School	SD Negeri 1 Sanggeue	Pidie
+5.36955	95.95786	30	Government office	Badan Baitul Mal	Jalan Lingkar Simpang 4, 1
+5.36961	95.95656	1	Hospital	Rumah Sakit Islam Ibnu Sina	Jl. Medan - Banda Aceh
+5.36966	95.95857	32	Restaurant	Mie Cek Baha Kepiting	Jl. Prof. A. Majid Ibrahim No. 790
+5.36969	95.95718	23	Hospital	Klinik Tht Keuniree	Pidie
+5.36970	95.95856	6	Restaurant	Cek Baha	Lampeudeu Baroh Pidie
+5.36979	95.95860	31	Cafe	HORAS Kopi Gayo Sigli	Jalan Professor A. Majid Ibrahim 789
+5.36980	95.95815	17	Car and motorbike	Indra Jaya Mobil Sigli	Jalan Prof A Majid Ibrahim 5
+5.36981	95.95605	5	Cafe	Abi Kupi	Cot Teungoh Pidie
+5.36982	95.95612	30	Other places	AA Digital Printing	Jl. Medan - Banda Aceh No.20
+5.36987	95.95605	39	Other places	Meuligoe Jamaluddin Idham Pidie	Jl. Lingkar Keuniree, Cot Teungoh
+5.36991	95.95659	48	Other places	Madrasah Ulumul Qur'an Pidie	Pidie
+5.36997	95.95586	2	Beauty and barber	Eltics Cosmetics	Jl. Lkr. Keuniree
+5.37003	95.90052	30	Mosque	Masjid Al Muttaqin	Masjid Al-Muttaqin
+5.37011	95.95625	63	Car and motorbike	PHR Motor	Jalan lingkar Keunire
+5.37013	95.95566	6	Cafe	Legend Coffee	Cot Teungoh
+5.37014	95.95824	28	Restaurant	Nasi Uduk Kelapa Muda	Pidie
+5.37014	95.95860	37	Cafe	555 Kupi	Sigli,simpang 4
+5.37022	95.95762	38	Other places	Terminal Terpadu Kota Sigli	Jalan Medan-Banda Aceh
+5.37029	95.96050	50	Other places	Perumahan Griya Citra Karsa	Pidie
+5.37033	95.95461	72	Other places	Sekretariat PD PII Pidie	Pidie
+5.37041	95.93566	45	Pharmacy	Cahaya Farma Apotik	Jalan Prof A Majid Ibrahim
+5.37042	95.95860	2	Sport	Lucky Fitness Center	samping 555 kupi, Jalan Prof A majid ibrahim
+5.37044	95.95825	46	Car and motorbike	Mutiara Motor	Jalan Medan-Banda Aceh
+5.37046	95.95586	34	Cafe	Pondok Ali	Jl. Lkr. Keuniree
+5.37054	95.95563	3	Restaurant	MOMOYO Sigli Aceh	Jl. Lkr. Keuniree
+5.37055	95.93571	36	Beauty and barber	Ratna Salon	Jalan Psr Ikan Beureuneun
+5.37056	95.95522	60	Car and motorbike	Bengkel Mobil Nippon ACC	Jl. Lkr. Keuniree
+5.37065	95.95556	41	Other places	adhie komputer	Jalan Lingkar No.19 Keunire
+5.37067	95.95538	7	Sport	Galaxy Fitness	Jl. Lkr. Keuniree
+5.37070	95.95854	24	Car and motorbike	Mandiri Mobil Sigli	Jl. Profesor Abdul Majid Ibrahim
+5.37080	95.95859	59	Other places	PT Putra Panama Jaya	Pidie
+5.37085	95.95188	8	Government office	Panwaslih Kabupaten Pidie	Jalan Lingkar Keuniree 12
+5.37085	95.95820	7	Cafe	Sagoe Kupi	Jalan Lintas Medan Jl. Medan - Banda Aceh
+5.37088	95.95851	13	Shop	Orion Computer	Lampedue, Jalan Professor Jl. A. Majid Ibrahim No.10b
+5.37107	95.95431	29	Restaurant	Baba Ice Cream	Di depan rumah Pon Walet
+5.37112	95.95866	17	Cafe	Helsinki Coffee Sigli	Jalan Profesor Ahmad Majid Ibrahim Pidie Blk. Sawah Kota Sig
+5.37117	95.95243	60	Other places	BSC Telkomsel Sigli	Jl. Lkr. Keuniree No.195
+5.37118	95.95502	29	Bank	Bank BRI Kanca Sigli	Pidie
+5.37130	95.95819	16	Cafe	Jadez Coffee	Pidie
+5.37132	95.95722	34	Other places	OYO 3184 Grand Blang AsanNearStadion Kuta Asan	Jln.Tengku Chik Ditiro No.6 Sigli, aceh, Indonesia, Blang As
+5.37139	95.95819	7	Cafe	Menara Kupi	Jl. Lintas Sumatera prof. A. Majid ibrahim No.7.8
+5.37140	95.95694	3	Government office	Satgas Sar Pidie	Komplek Terminal Terpadu No.50
+5.37143	95.95375	50	Other places	Cahaya Sablon	Jl. Lkr. Keuniree No.195
+5.37146	95.95815	55	Car and motorbike	911 Autoshop	Jl. Medan - Banda Aceh
+5.37148	95.95850	32	Cafe	Pos Hangout Cafe and Resto	Pidie
+5.37155	95.95818	34	Beauty and barber	Romeo Barbershop	Jl. Profesor Abdul Majid Ibrahim
+5.37166	95.95062	20	Government office	Diklat Pidie	Sigli
+5.37196	95.95241	14	Cafe	Om Kupi Khop	Jln Lingkar Keuniree
+5.37200	95.95181	26	Cafe	Horasa Cafe	Keuniree Pidie
+5.37203	95.95181	16	Mosque	Mesjid Keunire	Pidie
+5.37206	95.95231	36	Shop	Ria Make Up NGalery	Keuniree Pidie
+5.37223	95.95847	8	Cafe	Fresin	Jl. Prof. A. Majid Ibrahim, Samping RS Citra Husada
+5.37257	95.95109	59	Other places	Photocopy Alwahida	Jl. Lkr. Keuniree
+5.37258	95.95862	1	Hospital	RS Citra Husada	Lampeudeu Baroh Pidie
+5.37261	95.96524	6	School	SD Iqra Sigli	Jl Lingkar Blang Paseh
+5.37262	95.95036	15	School	SMK Lilawangsa Sigli	LINGKAR KEUNIREE
+5.37264	95.95098	5	Cafe	Amuk	Jl. Lkr. Keuniree
+5.37267	95.95106	20	Cafe	Keude Kopi Aneuk Muda	Jalan keuneree Banda Medan Keuniree
+5.37271	95.94993	47	Other places	Kampus PTI Al-Hilal	Jalan Keuniree
+5.37272	95.95071	29	Other places	Kantor Dpw Partai Aceh Kab.pidie	Gampong Keuniree Kec.Pidie
+5.37285	95.94980	6	School	PTI Al-Hilal Sigli	Keuniree Pidie
+5.37300	95.95867	28	Restaurant	Ayam penyet JURAGAN	Jl. Prof. A. Madjid Ibrahim
+5.37305	95.95866	14	Restaurant	Checkin Coffee and Culinary	Kabupaten Pidie
+5.37319	95.94958	35	Other places	Jenewa_sigli	Jalan Lingkar Keuniree
+5.37330	95.96550	32	Restaurant	RM. Kelapa Satu	Asrama Polisi Kelapa Satu
+5.37335	95.95862	68	Other places	Toko.KOREA mebel	Jl. A. Majid Ibrahim No.9-10
+5.37335	95.96340	53	Other places	SD Unggulan Iqro Sigli	Jl. Lingkar Blang Paseh
+5.37363	95.95842	37	Cafe	HS Kupi	Jl. Medan - Banda Aceh
+5.37369	95.97166	37	Sport	Lapangan Futsal Afiss	Blang Paseh
+5.37374	95.95000	25	Sport	Lapangan Keuniree	Jl. Lkr. Keuniree
+5.37376	95.97157	46	Cafe	Mie Kocok Awak Awai Blang Paseh Cab. Kramat Dalam	Pidie
+5.37383	95.95853	28	Cafe	Habit Coffee	Pidie
+5.37390	95.94880	39	Other places	Smkn 2 Sigli	LINGKAR KEUNIREE
+5.37417	95.94678	53	Car and motorbike	Keuniree Doorsmeer	depan mesjid, Jl. Lkr. Keuniree
+5.37424	95.94628	63	Travel	Simpang 4 Keunire	Unnamed Rd
+5.37446	95.94081	68	Other places	Mega Auto Finance PT	Jalan Prof. A. Madjid Ibrahim
+5.37455	95.95858	17	Cafe	Black Star Coffee Sigli	Jl. Prof. A Madjid Ibrahim Sigli
+5.37461	95.96632	57	Other places	Kantor Camat Kota Sigli	Jalan Lingkar
+5.37463	95.94635	0	Restaurant	Warung CyberCafe	Simpang Keuniree Samping Alfamart
+5.37464	95.94851	53	Other places	Lembaga Aneuk Bangsa Aceh	Keuniree Kecamatan Pidie Kabupaten Pidie
+5.37469	95.94541	15	Cafe	Bang Tami Coffee	Jln Keuniree Sigli
+5.37475	95.96676	16	Government office	Panwaslu Kecamatan Kota Sigli	Jl. Lingkar Blang Paseh, Gampong Blang Paseh
+5.37483	95.95815	34	Beauty and barber	Mr. Pion Barbershop	Jl. Medan - Banda Aceh
+5.37499	95.94209	61	Other places	Yusima Kilang	Jalan Lhok Igeuh
+5.37499	95.95000	6	School	SMAN 2 Sigli	JL. LINGKAR KEUNIREE
+5.37500	95.90500	38	Other places	Baroh Beureuleung	Pidie
+5.37502	95.95813	11	Cafe	Fresh Rock Coffee Part	Jl. Profesor Abdul Majid Ibrahim
+5.37509	95.96683	7	Restaurant	Lilis Cake	Jl. Lingkar Blang Paseh
+5.37510	95.94485	11	Cafe	Cek Min Coffee	Pidie
+5.37511	95.96977	2	Hotel	Safira Hotel	Jalan Diniah Lorong Walet No.4
+5.37521	95.95858	1	Gas station	SPBU Kota Sigli	Jl. Lintas Sumatera Jl. Medan - Banda Aceh
+5.37528	95.96278	40	Other places	Krueng Tukah	Pidie
+5.37528	95.96684	6	Restaurant	Rezeki Ananda Swalayan	Jalan Lingkar
+5.37539	95.94476	39	Cafe	Kopijan Coffee Bus	Jalan Baru
+5.37554	95.94446	27	Cafe	KY	Pidie
+5.37555	95.94302	41	Restaurant	Famili Rumah Makan	Jalan Perdagangan
+5.37559	95.94271	46	School	Yayasan Pendidikan Tgk Chik	Jalan Teubeng, Sigli
+5.37560	95.95847	9	Cafe	Kupi Aneuk Ulee Kareng	Jl. Profesor Abdul Majid Ibrahim
+5.37569	95.94453	8	Cafe	Kopi Noeny	Jalan Baru
+5.37571	95.94841	60	Other places	Dayah Tgk Chik Dianjong	Pidie
+5.37571	95.95853	36	Restaurant	Rumah Makan Kembang Tanjung	Blok Sawah Sigli City
+5.37573	95.94275	40	School	Yayasan Pembangunan Kampus Jabal Ghafur	Jalan Lingkar Kampus Jabal Ghafur, Mila, Sigli, Nanggroe Ace
+5.37573	95.94275	9	School	Sekolah Dasar Negeri 01 Sigli	Jalan Pangeran Diponegoro, Sigli, Nanggroe Aceh Darussalam
+5.37578	95.96753	51	Other places	MRI Pidie	Jalan Prof A Majid Ibrahim 4
+5.37585	95.94253	69	Other places	Mandala Multifinance	Jalan Prof A Majid Ibrahim 1-2
+5.37590	95.95820	2	Shop	Odyssey Computer Sigli	Jl. Prof. A. Majid Ibrahim No.14
+5.37591	95.95837	28	Car and motorbike	Relasi Oil Sigli	Jl. Prof. A. Majid Ibrahim
+5.37595	95.95802	31	Hotel	Odyssey House Sigli	Jl. Prof. A. Majid Ibrahim No.14
+5.37596	95.93540	35	School	Sekolah Tinggi Ilmu Syariah Al-Hilal Sigli	Pidie
+5.37596	95.94300	67	Other places	Yayasan Al Hilal	JL. Teuku Umar No.3
+5.37597	95.96994	26	Hotel	Wisma Dian	Jl. Sigli - Kembang Tanjong
+5.37601	95.94279	30	School	SMP Unggul Sigli	JL. Lintas Medan-Banda Aceh, Titeue/Keumala, Komplek Pelajar
+5.37602	95.94313	69	Other places	SMA Negeri SP 3	Jalan Sigli - Kb Tanjung
+5.37602	95.94579	11	Cafe	Galon Kupi	Ring Road Pulo Pisang
+5.37610	95.95819	39	Restaurant	RM. Sempurna Sigli	Jl. Prof. A. Majid Ibrahim
+5.37614	95.94292	41	Shop	Aceh Suci CV	Jalan Rawa,Keramat Luar,Kota Sigli, Sigli
+5.37614	95.95824	50	Other places	Bentoo Farm	Warkop Cek Polah Gampong Asan
+5.37626	95.94279	31	School	Pesantren Dayah Nurul Islam Paloh	Jl. Medan Banda Aceh No.22
+5.37643	95.95855	17	Restaurant	Oriental Eastmade Bakso	Blok Sawah Sigli City
+5.37660	95.95859	5	Shop	Sumatra Elektronik	Blok Sawah Sigli City
+5.37666	95.90137	43	Other places	Gle Karieng	Gle Karieng
+5.37671	95.91248	56	Other places	Dayah Bustanut Taubah Memeuaneuk	Jl. Sanggeue - Grong Grong
+5.37674	95.95818	8	Shop	Asyifa Ponsel	Jl. Profesor Abdul Majid Ibrahim No.17
+5.37676	95.94603	70	ATM	ATM BRI SPBU Pulo Pisang	Jalan Lintas Sumatra Mns Peukan Kota Sigli
+5.37694	95.96989	47	Other places	SDU dan SMPU Iqro Sigli	Jalan Lingkar Blang Paseh Sigli
+5.37701	95.95538	15	Government office	Bupati Pidie	jalan prof A Majid Ibrahim Sigli
+5.37701	95.95870	2	Hospital	Rumah Sakit Umum Mufid	Jl. Profesor Abdul Majid Ibrahim No.68
+5.37718	95.95804	14	Hospital	RS Mufid	Jln. Prof. A. Majid Ibrahim
+5.37720	95.96919	57	Other places	Polsek Kota Sigli	Pidie
+5.37736	95.95850	39	Other places	Terminal Terpadu Kota Sigli	Jalan Medan-Banda Aceh
+5.37739	95.90247	38	School	Dayah Ash-Habul Yamin	Pidie
+5.37745	95.95815	1	Cafe	Taufik Kopi Sigli	Jl. Lintas Sumatera Jl. Medan - Banda Aceh
+5.37750	95.95806	14	Shop	Orion Computer	Jl. Prof. A. Madjid Ibrahim No. 10A
+5.37761	95.95150	43	Other places	Stadion Kuta Asan	Gampong Asan Sigli City
+5.37763	95.95848	33	Beauty and barber	Koin barbershop	Samping RS mufid depan warkop taufik, Jl. Prof. A. Majid Ibr
+5.37771	95.95813	36	Shop	Toko Mulia Keramik	Jl. Lintas Sumatera
+5.37771	95.95824	13	School	Dayah Darul Mubtadi Gampong Daboih Riwat	Pidie
+5.37771	95.95824	42	Other places	Kopijan Coffee Bus	Pulo Pisang, Sigli, Aceh, Indonesia
+5.37772	95.94539	1	Cafe	Awesome Coffee King	Jalan Baru
+5.37772	95.95824	23	Government office	Fraksi Partai Aceh DPRK Pidie	Kota Sigli, Pidie, Indonesia
+5.37772	95.95824	47	Other places	Kopala Pidie-Aceh	Jalan Batas Pidie-Batas Kota Sigli 48
+5.37772	95.95824	51	Other places	Jaya Motor Sigli	Pidie
+5.37775	95.93034	19	Restaurant	Tibang Mart	Kecamatan.Pidie
+5.37775	95.95812	11	Hotel	Kota Sigli	Jalan Batas Pidie-Batas Kota Sigli
+5.37777	95.95856	11	Shop	Klinik Mata Difaya	Jl. Profesor Abdul Majid Ibrahim
+5.37781	95.95842	32	Health	Klinik Kusuma Sigli	Jl. Medan - Banda Aceh
+5.37786	95.95849	31	Car and motorbike	Capella Dinamik Nusantara Sigli PT	Jalan Prof Ahmad Majid Ibrahim 41-44
+5.37789	95.97004	47	Other places	Agen Pos Usaha Mandiri	Jalan Lingkar 7
+5.37789	95.97004	51	Other places	Klinik Spesialis DH	Jalan Lingkar 1
+5.37795	95.93500	16	Government office	Kabupaten Aceh Utara	Jln. Medan - Banda Aceh, Keutapang
+5.37810	95.95818	4	Restaurant	Nasi Goreng Seafood Jakarta 94	Jl. Meulaboh - Banda Aceh
+5.37814	95.93575	40	Government office	Koramil 04 Pidie	Jl. Medan - Banda Aceh
+5.37816	95.93427	35	Cafe	Warkop sagoe perumnas	Perumnas
+5.37825	95.93532	50	Beauty and barber	mr.pion_barbershop	Jl. Medan - Banda Aceh, Gampong Asan, Pidie, Kabupaten Pidie
+5.37829	95.90772	52	Other places	SD Neg Grong Grong	Pidie
+5.37830	95.94656	17	Government office	Dinas Perhubungan Pidie	Pidie
+5.37837	95.93732	39	Other places	Komplek Perumahan Pengadilan Negeri Sigli	Depan Abu Sticker
+5.37839	95.94643	23	Shop	Minyak Wangi Sigli	jalan teuku chik di tiro Samping hotel grand Blang Asan Peuk
+5.37846	95.94588	31	Cafe	Blang Lumpat Coffee	Pidie
+5.37848	95.93634	28	Government office	KUA Sigli	Jalan Batas Pidie-Batas Kota Sigli
+5.37851	95.95858	6	Restaurant	Ie Leubeue Fried Rice Shop	JL. Profesor Ahmad Majid Ibrahim
+5.37851	95.95864	67	Other places	Ckr Net	Jl. Profesor Abdul Majid Ibrahim No.20
+5.37851	95.96841	12	Mosque	Masjid Istiqamah Blang Paseh	Blang Paseh
+5.37852	95.93913	47	Other places	Kuta Siroeng	Pidie
+5.37855	95.96771	44	Restaurant	Ananda Cake	Pidie
+5.37856	95.93449	39	Other places	Pt.alamjaya Wirasentosa Cab.sigli	Jl. Banda Aceh - Medan Km.107, Lhok Keutapang, Sigli
+5.37858	95.95811	32	Car and motorbike	Nusantara Motor Service	Jl. Prof. A. Majid Ibrahim
+5.37859	95.93601	72	Other places	Perusahaan Umum Bulog	Jalan Medan - Tijeu
+5.37860	95.94690	29	Cafe	Warkop Dishub	Pidie
+5.37863	95.94562	-22	Gas station	SPBU Bambi	Jalan Medan-Banda Aceh 111
+5.37863	95.94562	14	Restaurant	Kanji Caleue	Jalan Medan-Banda Aceh 111
+5.37864	95.94581	22	Hospital	Rumah Sakit Bersalin Hj Nurjannah	Jl. Medan - Banda Aceh
+5.37865	95.91081	5	School	SMA N2 Delima	Jalan Banda Aceh Medan 134
+5.37865	95.95184	43	Hotel	Rumah ketua DPRK Pidie	Jl. Medan - Banda Aceh
+5.37872	95.94573	39	Other places	Klinik Ummy, Sigli	Pidie
+5.37878	95.93974	49	Other places	Jembatan Kampong Baro	Jl. Lintas Sumatera
+5.37878	95.94164	66	Other places	Fida Ponsel	Jln Baru Depan SPBU Pulo Pisang Sigli Aceh Pidie
+5.37878	95.94621	29	Government office	Kantor Pemadam Kebakaran Kabupaten Pidie	Jalan Medan - Banda Aceh Desa No.Km 111
+5.37878	95.94644	66	Other places	Mantap	Jl. Medan - Banda Aceh Grong-grong No.1
+5.37878	95.96767	26	School	Dayah Ullumud Diniyah	Sigli
+5.37879	95.94392	27	Mosque	Masjid Al Ikhlas	Jl. Banda Aceh-Medan, Perumnas Lhok Keutapang
+5.37880	95.95850	8	School	LKP Dunia Komputer Profesional	Pidie
+5.37881	95.96044	14	Cafe	Kedai Kopi Ie Leubeu Sigli	Jl Terminal Lama
+5.37883	95.95812	24	Restaurant	Mie Misbah	Jl. Prof. A. Majid Ibrahim
+5.37887	95.92970	36	Restaurant	Jurong Panjau Kilang	Jalan Medan-Banda Aceh
+5.37888	95.95815	54	Other places	Sigli Printing	Jl. Profesor Abdul Majid Ibrahim
+5.37899	95.92800	43	Pharmacy	Assyifa	JL. Banda Aceh-Medan, Grong-grong, Pidie
+5.37907	95.95182	51	Car and motorbike	Bengkel Setia Jaya	Jalan Teungku Chik Ditiro 27
+5.37910	95.96599	63	Other places	Dayah Najmul Fata	Pidie
+5.37912	95.95179	6	Hotel	Grand Blang Asan Hotel - Sigli	Jl. Tgk. Chik Di Tiro no.6 Blang Asan
+5.37917	95.94198	44	Shop	Usaha Tikar	Pasi Peukan Baro, Pidie, Banda Aceh, Nanggroe Aceh Darussala
+5.37918	95.95492	4	Hotel	Wisma Mutia	Jalan Baru No.4
+5.37918	95.95809	8	Car and motorbike	Yamaha Karya Keluarga	Blang Asan Sigli City
+5.37919	95.95053	8	Cafe	Donya Kupi	AH25, Mns Peukan, Kabupaten Pidie
+5.37919	95.95105	38	Restaurant	Bu Sie Itek Garot	Samping Hotel Grand Blang Asan
+5.37923	95.95123	5	Cafe	waroong	Jl. Teungku Cik Di Tiro Kelurahan Blang Asan Sigli
+5.37924	95.95835	62	Other places	FIFGroup H Sigli	Jl. Prof. A. Majid Ibrahim No.11, RW.12
+5.37933	95.97433	26	Park	Water Park Kelapa Satu	Pidie
+5.37936	95.92689	19	Government office	LPP Sigli	Pidie
+5.37936	95.94971	10	Hotel	Pidie Hotel	Jalan Medan Banda Aceh, Simpang Pidie
+5.37938	95.94930	8	Minimarket	Santai Biscuit	Jalan Medan - Banda Aceh, peukan
+5.37946	95.95061	44	Restaurant	Dhapu Si Kembar Seafood	Jl. Medan - Banda Aceh
+5.37946	95.95853	23	Hospital	Klinik Mutiara Sigli	Jl. Prof. A. Majid Ibrahim
+5.37959	95.95293	22	Car and motorbike	Cv Andalan Batavia Mobil	jl medan banda aceh grong grong \n kab pidie aceh
+5.37964	95.95222	42	Other places	Andalas Rent Car Group Aceh	Jalan Medan-Banda Aceh 1
+5.37964	95.95815	50	Other places	Syamfat Kupi	Jalan Medan-Banda Aceh KM 114
+5.37966	95.95037	26	Shop	Baro Raya	Jalan Batas Pidie-Batas Kota Sigli
+5.37966	95.95486	3	Hotel	Cempaka Hotel	Jalan TGK. Chik Ditiro 27
+5.37972	95.95185	26	Other places	Pengadilan Negeri Sigli	Jl. Tgk Chik Ditiro NO. 48 KM. 1, Sigli
+5.37972	95.95489	23	Hotel	Grand Blang Asan Hotel	Jalan Teungku Chik Ditiro 27
+5.37972	95.95489	42	Other places	Bidang Kebudayaan Dinas Pendidikan dan Kebudayaan Kabupaten Pidie	Jalan Teungku Chik Ditiro 6
+5.37978	95.95234	46	Shop	Fajar	JL. Banda Aceh-Medan, Grong-Grong
+5.37989	95.95554	51	Car and motorbike	Bengkel Setia Jaya	Jalan Teungku Chik Ditiro 27
+5.37989	95.95846	17	Hotel	Losmen Riza	JL. Prof. A. Majid Ibrahim, Pidie
+5.37990	95.95247	9	Government office	Kejaksaan Negeri Pidie	Sigli, Kota Sigli
+5.37991	95.95794	36	Bank	Bank BSI KC Sigli	Pidie
+5.37993	95.95359	46	Cafe	Forty Coffee	Jalan tgk chik di tiro No.40
+5.37996	95.95791	3	Bank	BNI Cabang Sigli	Jalan Banda Aceh - Medan, Sigli, Indonesia
+5.37997	95.95548	43	Other places	PT. PLN (Persero) Cabang Sigli	Jalan Teungku Chik Ditiro 14
+5.38008	95.95653	45	Other places	Pasi Ie Leubeue	24112, Pidie, Indonesia
+5.38010	95.95312	1	School	Dayah Darussa'adah - YPI Darussa'adah Aceh Pusat	Jl. Banda Aceh - Medan, Teupin Raya Km 134
+5.38010	95.95312	3	School	Dayah Darussa'adah - YPI Darussa'adah Aceh Pusat	Jalan Medan-Banda Aceh KM 130
+5.38014	95.95953	25	Shop	Hamasya House of Moslem	Jl.Iskandar Muda Blok Sawah (Jalan Baru)
+5.38015	95.91839	22	Government office	Kominfo Aceh Pidie	kantor bupati pidie
+5.38015	95.91839	26	Government office	Dinas Kelautan dan Perikanan Kabupaten Pidie	Jl. Prof. A. Majid Ibrahim
+5.38016	95.95936	22	Restaurant	Ayam Geprek Mpok Judes	Blk
+5.38020	95.90777	25	Sport	herman_metro_sport	Jalan Medan-Banda Aceh 2
+5.38020	95.95931	30	Shop	Mudah Utama	Simpang Bundaran Jl Baru
+5.38021	95.92799	40	Other places	Lapas Perempuan Kelas Iii Sigli	Pidie
+5.38023	95.90718	9	Mosque	Mesjid Grong Grong	Grong Grong
+5.38039	95.95782	28	Government office	Majelis Permusyawaratan Ulama Pidie	Jln. Lingkar Keuniree Simpang Baitul Mal
+5.38044	95.90911	41	Shop	Energia Acc	Pidie
+5.38048	95.95641	26	Other places	Polres Pidie	Jl. Cik Ditiro No. 13 Sigli
+5.38048	95.96242	7	Shop	Odyssey Computer Sigli	Jalan Prof A Majid Ibrahim 14
+5.38050	95.91061	35	Shop	Gallery Foto Copy	Jl. Medan - Banda Aceh No.03
+5.38050	95.95193	2	School	TKIT and PAUD Bina Ukhawah	Jl. Jeumpa No.1a
+5.38050	95.95747	63	Other places	Syumell Shop	BLANG ASAN
+5.38051	95.91087	28	Shop	IF Cellular Shop	Jalan Banda Aceh-Medan 5
+5.38054	95.95474	16	Government office	Kantor DPRK Pidie	Pidie
+5.38059	95.90835	36	Shop	Grong grong	Pidie
+5.38059	95.91222	8	Shop	RISKI collection	Jl. Medan - Banda Aceh
+5.38063	95.95715	5	School	SMK Negeri 1 Sigli	Pidie
+5.38066	95.90956	40	Shop	The Reds Store	GRONG-GRONG
+5.38067	95.90932	6	Shop	Kejora Cellcom	Jl. Medan - Banda Aceh
+5.38068	95.90948	6	Restaurant	Bakso Pimpong	Jl. Reubee-Grong Grong
+5.38069	95.95759	32	Other places	Kota Sigli, Pidie, Aceh	Jalan Batas Pidie-Batas Kota Sigli
+5.38072	95.96490	16	Government office	Kabupaten Pidie	Jln. Prof. A. Madjid Ibrahim
+5.38072	95.96490	29	Government office	KP2KP Sigli	Jalan Prof A Majid Ibrahim
+5.38074	95.91313	29	Restaurant	Rumah Makan Cuco M. Hasan	Pidie
+5.38077	95.91154	13	Restaurant	RM Aree Jaya	Pidie
+5.38083	95.91150	27	Car and motorbike	PT Nusantara Sakti Grong Grong	Jl. Medan - Banda Aceh No.15-17
+5.38083	95.91150	3	Gas station	SPBU 14.241.403 Grong-Grong	Jl. Banda Aceh - Medan
+5.38087	95.91236	27	Restaurant	MiE AJIR	Pidie
+5.38087	95.95641	46	Other places	Bri Unit Kk POLRES	Pidie
+5.38089	95.91251	29	Cafe	Cafe Park	Jl. Lintas Sumatera
+5.38090	95.91315	59	Car and motorbike	Sabe Na Ban	Jl. Lintas Sumatera
+5.38092	95.91177	14	Shop	Dealer Honda Nusantara Sakti Grong Grong	Jalan Banda Aceh-Medan 15
+5.38094	95.91216	27	Cafe	Jeumala Coffee	grong-grong
+5.38094	95.95790	4	Mosque	Al-Falah Great Mosque	Jl. Profesor Abdul Majid Ibrahim
+5.38101	95.91460	29	Cafe	Al Kautsar Coffee	Grong Grong
+5.38110	95.95666	29	Government office	Dinas Pendidikan Kabupaten Pidie	Pidie
+5.38113	95.96436	27	Shop	Meuligoe Bajee	Jl. Perdagangan, kota Sigli
+5.38114	95.95928	24	Restaurant	Mie Doles Sigli	Terminal Lama
+5.38116	95.96436	35	Government office	Prokopim Setdakab Pidie	Jl. Prof. A. Majid Ibrahim
+5.38121	95.96409	7	Health	Apotek Kimia Farma Sigli	Jalan Perdagangan 1
+5.38124	95.95212	64	Car and motorbike	RG. Bengkel otomotif	Jl. Jeumpa
+5.38124	95.95703	14	School	SD Negeri 5 Kota Sigli	Jalan Batas Pidie-Batas Kota Sigli
+5.38131	95.91904	21	Restaurant	Bakso Bombay	Cot Geulumpang Pidie
+5.38133	95.96040	68	Other places	Luzi Farfume	Pidie
+5.38160	95.95789	46	Restaurant	Roti KKS	depan bank aceh, Jln.teuku chik ditiro
+5.38165	95.96817	60	Other places	Lancang Sira PT	Jalan Ling Mawar, Sigli, Nanggroe Aceh Darussalam
+5.38167	95.95772	17	Bank	Bank Aceh	Jl. Sultan Iskandar Muda
+5.38172	95.95771	15	Restaurant	Tahu Goreng Pagar Air	Jalan Medan
+5.38173	95.96203	43	Shop	NC Wedding Souvenir	Jalan Tepi kali
+5.38200	95.95970	10	Shop	Toko Fonna Fashion	Jl. Medan - Banda Aceh
+5.38210	95.96029	52	Beauty and barber	Raja Pangkas	Jalan Iskandar Muda 10
+5.38222	95.96309	12	Restaurant	Wak Enon Bada	Jl. Prof. A. Majid Ibrahim
+5.38226	95.95925	37	Restaurant	Mas Ono	Pidie
+5.38239	95.95859	36	Restaurant	Rumah Makan Minang Ampera Uda Kamal	Jl. Iskandar Muda No.6
+5.38242	95.90705	54	Other places	Puskesmas Grong-grong	Jalan Reubee-Grong Grong Daka Grong Grong
+5.38245	95.96520	27	Restaurant	Pasar ikan kota sigli	Pidie
+5.38248	95.95824	61	Other places	Telkom cabang Sigli	Pidie
+5.38251	95.95728	35	Other places	Puskesmas Kota Sigli	Jl. Puskesmas
+5.38264	95.96252	39	Restaurant	Warung Miso Bibik Setia Rasa	Pidie
+5.38276	95.96517	26	Pharmacy	Depot Obat Doa Ibunda	Jalan Pasar Ikan 3
+5.38285	95.95863	34	Other places	Western Union	Jl Iskandar Muda No 06, Kota Meureudu Kec Meureudu
+5.38293	95.95684	7	Hotel	Madani House	Lr Diniah, Jl. Kesehatan
+5.38298	95.95852	2	Restaurant	RM Dua Berlian	Jalan Iskandar Muda 8
+5.38305	95.95853	37	Shop	Seunaleen Putroe Bordir	Jl. Iskandar Muda No.07
+5.38305	95.96809	33	Park	Taman Kota Sigli	Kp. Cina Sigli
+5.38308	95.96292	42	Restaurant	Es Campur Awak Awai	Jl. Merdeka
+5.38333	95.95000	11	Cafe	BALE Lambak Tungkop	Jln Caleue-Keubang Kec.Indrajaya Kab.Pidie
+5.38333	95.95000	13	School	Ypi Babul Huda Al Ilyasiyah	Gampong Sagoe, Simpang Tiga
+5.38333	95.95000	16	Shop	Adgreen kebun bunga kota bakti	jl jabal ghafur km 0.3 pasar kota bakti
+5.38333	95.95000	18	Beach	Pantai Pasir Rawa	Pidie
+5.38333	95.95000	20	Shop	Suman Mark Swalayan	Depan Kantor Bupati Pidie
+5.38333	95.95000	22	Government office	LPSE Kabupaten Pidie	Jl. Prof. A. Majid Ibrahim (Lingkungan Kantor Bappeda) Gedun
+5.38333	95.95000	22	School	Universiti Jabal Ghafur Pidie	Jln. Glee Gapui Sigli
+5.38333	95.95000	22	Shop	Compass Cell	Jalan Medan-Banda Aceh KM 125
+5.38333	95.95000	22	Shop	Raja service	jalan kualatari ,kumbang tanjung
+5.38333	95.95000	26	Shop	Sentosa Fotocopy "Depan Kantor Camat Simpang Tiga"	Jl. Sigli - Kb. Tanjong (Depan Kantor Camat Simpang Tiga)
+5.38333	95.95000	27	Cafe	Lucky Kupi	Jl. Lkr. Keuniree, Cot Teungoh
+5.38333	95.95000	27	Restaurant	Mie bakso 99 ilot mila sigli. aceh. indonesia	kecamatan.mila.desa.ilot
+5.38333	95.95000	31	Other places	KreatifSteel.com	Jl. Medan - B Aceh, Desa mns Manyang Pagar Air, Kec Ingin Ja
+5.38333	95.95000	34	Other places	Jurong Kupula Garot Kec. Indra Jaya Pidie	Jalan Garot Indra Jaya
+5.38333	95.95000	35	Other places	Ma'had Bustanul Ma'arif "Lampoh Pande"	Pidie
+5.38333	95.95000	4	School	Smk N Batee	Jalan Tangse 4
+5.38333	95.95000	40	Other places	Lapas Perempuan Kelas Iii Sigli	Pidie
+5.38333	95.95000	41	Other places	NAYNA	Jln. Teubeng - Tijue No. 5
+5.38333	95.95000	43	Other places	Padang tiji	sigli
+5.38333	95.95000	46	Other places	Dayah Babul Mutaalim	Gampong Dayah Tanoh Kemukiman Keulibeut Kecamatan Pidie Kabu
+5.38333	95.95000	47	Other places	Iboih kuta baro	Kembang tanjong
+5.38333	95.95000	51	Other places	ArkanBatik Aceh	Jln.Banda Aceh-Medan Simp. Keumangan. Bereneun Pidie
+5.38333	95.95000	52	Other places	Pt. Aqsa Corp	Jl. Pracetak PLTD Lr. Family No. 02
+5.38333	95.95000	53	Other places	Kilang padi cilet-cilet	ulee tutue,crueng
+5.38333	95.95000	53	Other places	Rumoh Aceh gallery akrilik	jln. medan-banda aceh meunasah peukan
+5.38333	95.95000	54	Other places	Geumpang	Keudee Geumpang
+5.38333	95.95000	6	School	ELC SIGLI	Jln. Lingkar Keuniree
+5.38333	95.95000	66	Travel	Safia Channel	LALA KEC MILA
+5.38333	95.95000	8	Hotel	Kota Sigli	Jalan Batas Pidie-Batas Kota Sigli
+5.38333	95.95000	8	Mosque	Gampong Amud Mesjid	Gampong Amud mesjid, Kecamatan Glumpang Tiga, Kabupaten Pidi
+5.38339	95.96109	36	Hotel	Losmen Bakti	Pidie
+5.38342	95.96829	56	Other places	Rutan Kelas IIB Sigli	Jalan Malahayati, Kecamatan Kota Sigli
+5.38354	95.96069	15	Government office	Kramat Dalam	Pidie
+5.38358	95.96226	6	Minimarket	Toko Nasaba Sigli	Pusat Perniagaan
+5.38360	95.96157	44	Cafe	Warkop Puspa	Jalan Perdagangan 41
+5.38361	95.95905	8	Restaurant	Mie Rakan	Jl. Iskandar Muda
+5.38373	95.96153	30	Restaurant	Ie Leubeue Warkop	Kramat Dalam Sigli City
+5.38380	95.95917	29	Restaurant	Mie Kocok Awak Awai	Jl. Iskandar Muda, Keramat Dalam
+5.38389	95.96361	37	Other places	Krueng Baro	Pidie
+5.38396	95.95885	40	Other places	Kantor Dpd Partai Nasdem Pidie	Jalan Prof A Majid Ibrahim 22
+5.38397	95.96073	5	Shop	Bintang Mutiara Cell	Jalan Perniagaan, Lr.Mawar No.3, Kramat Dalam, Kota Sigli
+5.38407	95.96001	9	Shop	Toko Mas Cahaya Baru	Jl. Perniagaan No.5
+5.38407	95.96228	21	School	SDN 1 Sigli	Pidie
+5.38409	95.96046	33	Shop	Mutiara Baru	Jl. Perniagaan No.17
+5.38417	95.95952	25	Sport	Paris Sport	Jl. Iskandar Muda
+5.38419	95.95972	25	Pharmacy	Apotek Nilam	Jl. Iskandar Muda
+5.38420	95.96067	6	Shop	T Ponsel Service Sigli	Jalan Banda Aceh Medan Depan Polsek Padang Tiji
+5.38423	95.95970	68	Other places	Praktek Dokter Dwi Wijaya	Jl. Iskandar Muda No.26
+5.38426	95.95963	17	Shop	Toko Parfum Story Sigli	Jl. Iskandar Muda No.2
+5.38426	95.96090	42	Pharmacy	Apotik Pidie Perkasa	Jl. Prof. A. Majid Ibrahim
+5.38427	95.96097	14	Sport	Eiger Adventure Store Sigli Aceh	Jl. Profesor Abdul Majid Ibrahim, Blk. Sawah, Kec. Kota Sigl
+5.38427	95.96097	29	Shop	Vapor Pidie	Vapor Pidie. jln.prof.a.majid ibrahim, kab.pidie
+5.38427	95.96097	8	Government office	Bappeda Pidie	Jl. Prof. A. Madjid Ibrahim
+5.38457	95.96003	29	Shop	Arena Ponsel Sigli	Jl. Iskandar Muda
+5.38459	95.96032	6	School	SMAN Unggul Sigli	Jalan Tibang - Krueng Raya, Pidie, Sigli, Nanggroe Aceh Daru
+5.38465	95.96070	22	Pharmacy	Suplemen	Pidie
+5.38469	95.92370	18	School	SMP Negeri Unggul Sigli	Leubue Pidie
+5.38477	95.96022	56	Beauty and barber	Nasywa salon	Nasywa salon SAKTI
+5.38481	95.96082	27	School	STIT Al Hilal Sigli	Jl. Perniagaan No.10
+5.38482	95.96055	28	Car and motorbike	Capella Honda Sigli	Jalan Prof A Majid Ibrahim 48
+5.38483	95.96081	33	School	AMIK Jabal Ghafur	Jl. Perniagaan No.10
+5.38492	95.95885	8	Car and motorbike	Seulawah Jaya Auto Sevice	Jalan Iskandar Muda 13
+5.38498	95.96011	16	Shop	Plaza Ponsel Sigli	Jalan Iskandar Muda 10
+5.38499	95.96061	46	School	Training Centre International Personnel Services	Kampung Runtoh Tijeu, Sigli, Nanggroe Aceh Darussalam
+5.38500	95.96300	41	Other places	Blok Bengkel	Pidie
+5.38503	95.96458	60	Other places	Kantor DPW Partai Nanggroe Aceh Kabupaten Pidie	Sigli
+5.38527	95.96067	20	Cafe	House of Timbang Rasa	Depan POLANTAS, Jl. Iskandar Muda
+5.38531	95.96107	6	Government office	PMI Kabupaten Pidie	Jln. Iskandar Muda, Alun-Alun Kota Sigli - Kabupaten Pidie
+5.38538	95.96120	26	Bank	Bank BRI Unit Perdagangan	Jln. Iskandar Muda
+5.38542	95.96010	7	Bank	Bank Syariah Teungku Chiek Di Pante	Jalan Iskandar Muda, Sigli, Nanggroe Aceh Darussalam
+5.38545	95.96051	32	School	Akademi Kesehatan Lingkungan Jabal Ghafur	Jl. Prof. A. Majid Ibrahim No.48
+5.38549	95.96421	44	Other places	Jembatan Benteng	Benteng
+5.38551	95.96318	17	Government office	Kantor Satpol PP Pidie	Jl. Teuku Umar Kota Sigli
+5.38560	95.96149	29	Cafe	Sentral Kopi	Pidie
+5.38566	95.96111	27	Cafe	Familiar Kupi FM	Pidie
+5.38582	95.96635	17	School	SMK Negeri 2 Sigli	Jalan Lingkar Keuniree
+5.38583	95.95465	29	Church	Mesjid Istiqamah Lampoih Krueng	Pidie
+5.38585	95.96310	5	School	SMP Negeri 1 Sigli	Blok Bengkel Sigli City
+5.38585	95.96339	15	Government office	Kantor Kementerian Agama	Lorong V 13
+5.38586	95.95795	36	Shop	Delima Co	Jl. Perniagaan No.7
+5.38586	95.96419	54	Other places	Benteng	Pidie
+5.38614	95.96214	36	Cafe	Bale kupi	Jalan Iskandar Muda 13
+5.38614	95.96342	29	Government office	Pusat Layanan Haji dan Umrah Terpadu Kemenag Kabupaten Pidie	Pidie
+5.38615	95.96175	54	Beauty and barber	Egi T2 Salon	Jl. Iskandar Muda
+5.38615	95.96219	37	Shop	Mitra Computer	Jalan Kebon Agung 81
+5.38634	95.96049	7	School	Min Kota Sigli	Blok Ban
+5.38646	95.96243	3	Sport	BBC Fitness Alun-Alun Sigli	Jl. Malahayati
+5.38649	95.96206	26	School	Tk Kartika Jaya	Jl. Iskandar Muda No.7
+5.38652	95.96210	8	Restaurant	Ayam Bakar Solo	Jl. Banda Aceh-Medan
+5.38655	95.95871	67	Other places	Badan Rehabilitasi dan Rekonstruksi	Jalan Prof A Majid Ibrahim
+5.38655	95.96210	22	Restaurant	Bakso Bibi	Jalan Iskandar Muda Blang Asan Kota Sigli
+5.38657	95.96223	13	Cafe	Alun-Alun Coffee	Jl. Iskandar Muda
+5.38657	95.96224	6	Government office	PMI Kabupaten Pidie	Jln. Iskandar Muda, Alun-Alun Kota Sigli - Kabupaten Pidie
+5.38667	95.95892	59	Other places	Sinar Ponsel	Jalan Perdagangan
+5.38672	95.95823	32	Restaurant	Mie Pangsit Ayam Bakso	Jl. Pasti rawa , Spg
+5.38699	95.95970	72	Car and motorbike	Rimba	Jl. Perniagaan No.22
+5.38712	95.94522	39	Sport	Lapangan Sepak Bola Gajah Aye	Pidie
+5.38730	95.96275	32	Restaurant	Mie Caluek Sigli	Bineh laot sigli
+5.38756	95.96375	5	Attraction	Museum Tsunami Kota Sigli	Sigli
+5.38771	95.96436	20	Beach	Pantai Alun-Alun	Kota Sigli
+5.38811	95.96156	23	Sport	GOR Kota Sigli	Pidie
+5.38889	95.96433	28	Beach	Pantai Kota Sigli	Kota Sigli
+5.38900	95.91962	26	Mosque	Masjid baitulrahman utue	Ds Utue
+5.39044	95.95435	13	Hotel	Cempaka Hotel	Jalan Cik Ditiro 29
+5.39044	95.96141	15	Park	Pendopo Bupati Pidie	Kramat Luar Sigli City
+5.39044	95.96141	16	Government office	Pendopo Bupati Pidie	Jalan Pendopo Bupati Pidie
+5.39044	95.96141	19	Shop	Suman Mark Swalayan	Depan Kantor Bupati Pidie
+5.39257	95.90582	37	Other places	SMA Negeri 1 Peukan Pidie	Pidie Aceh
+5.39370	95.94978	34	Mosque	Masjid Pasi Rawa	Pidie
+5.39489	95.90705	40	Other places	Blangkula	
+5.39600	95.90300	40	Other places	Blangkula	

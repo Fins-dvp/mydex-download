@@ -1,0 +1,723 @@
+-6.90000	109.08298	42	Car and motorbike	Bayugio Scooter Shop	Jalan KH Mawardi 3
+-6.90005	109.09408	34	Restaurant	Rumah Makan Khas Lamongan Cak Ainun	Jalan Raya
+-6.90010	109.09753	5	Government office	Balai Desa Sidapurna	Jl. Sumber Bawang
+-6.90031	109.09798	11	Shop	Desta Led Variasi	Jl. Sumber Bawang No.Desa
+-6.90054	109.08704	35	Cafe	Warung Ketan Susu Darman Sidakaton	Tegal
+-6.90056	109.09682	36	Other places	Agen V6 Nano Herbal	Jalan Desa Sidakaton 29
+-6.90063	109.09731	22	Mosque	Masjid Besar Nurul Islam Sidapurna	Tegal
+-6.90065	109.03651	23	Restaurant	Rumah Makan Ibu Oga-Terlangu	Jalan Sultan Agung
+-6.90082	109.08662	70	Other places	Rintik Rindu	Jalan Sarapada 37
+-6.90097	109.08678	14	Health	Puskesmas Pembantu Sidakaton	Jalan Sarapada Raya
+-6.90117	109.06782	39	School	Lembaga Kursus dan Pelatihan Nahdia Komputer	JL. Perempatan
+-6.90117	109.07388	52	Other places	Jembatan Kaligangsa	Sidakaton
+-6.90132	109.08681	15	Restaurant	Toko Indah	Jl. Sarapada Raya No.1, RT.01/RW.05
+-6.90133	109.08687	60	Other places	Dapur Mamanda Sidakaton	Jl. Sarapada No.03, RT.04/RW.04
+-6.90193	109.05586	7	School	SD Negeri Krasak 3	Krasak, No. 25
+-6.90222	109.05389	39	Other places	Kali Krasak (vattendrag i Indonesien, Jawa Tengah, lat -6,90, long 109	Brebes
+-6.90291	109.01390	48	Other places	MWC NU Kecamatan Larangan	Jalan Raya Sitanggal - Jatibarang SMK Ma'arif NU Larangan
+-6.90302	109.04289	21	Restaurant	Warmindo Uncle Bong	Brebes
+-6.90307	109.04221	14	Restaurant	Wa Bodong Angkringan Seblak	Wangandalem
+-6.90312	109.09370	6	Shop	Jameela Shop	depan tpq nurulhuda, Jl. Sumber Bawang No.1
+-6.90371	109.03664	28	Restaurant	Warung Sate Ibu Kasturi	Jalan Raya
+-6.90379	109.06106	68	Other places	Griya Sakinah Estate Brebes	Jalan Yos Sudarso 29
+-6.90410	109.08897	14	Park	Taman Kharisma Bahari	Sidakaton, kecamatan dukuhturi
+-6.90419	109.06373	39	Other places	Sulthan Residence Brebes	Jl. Lembarawa Krasak Brebes
+-6.90471	109.06248	70	Other places	Bangun Perkasa Konsultan	PERUM. GRIYA BREBES ASRI BLOK CI/5, RT.000/RW.000
+-6.90476	109.01938	10	Restaurant	Toko Swasnita	Jl Mawar Desa Sidamulya RT.001 RW.006 Kecamatan Wanasari
+-6.90491	109.03793	70	Other places	Wulan Sapphire Brebes	jln. Taman Siswa
+-6.90504	109.06789	28	Hotel	graha buana asri	lembarawa Brebes
+-6.90505	109.06789	28	Other places	Sulthan Residence Brebes	Jalan Lembarawa - Krasak
+-6.90505	109.06789	51	Other places	Perumahan TITAN 2	Jln. Cemara Ds.Sengon-Tanjung Brebes (Depan pasar sengon Tan
+-6.90514	109.09669	48	Mosque	Mushola Al-Muksin	Jl. Singayuda - Sidakaton
+-6.90522	109.02308	52	Car and motorbike	Garasi Motor Klasik	Brebes
+-6.90565	109.02382	27	Mosque	Masjid Jami Ar-Rosyid	Brebes
+-6.90570	109.07256	24	Shop	JAMUR TIRAM - INJamur	Desa Lembarawa No. 1
+-6.90593	109.00644	35	School	PAUD Mekar Sari	Brebes
+-6.90599	109.00652	19	School	SDN 1 Tanjungsari	Brebes
+-6.90603	109.02570	30	Mosque	Musholla Al Mubarokah	Brebes
+-6.90609	109.00654	59	Travel	Agen Bus Dedy Jaya	Jl. Cipugur Banjaratma
+-6.90651	109.09611	32	Mosque	Mushola Miftakhul khoir	Tegal
+-6.90654	109.03806	66	Other places	Koperasi Unit Desa Setia Budi	Jalan Pemaron 3
+-6.90728	109.04325	28	Cafe	Warkop Pemaron	Jl. Puntodewo, RT.003/RW.007
+-6.90784	109.03102	32	Other places	PT Sinergi Brebes Inovatif	Jl. Raya Desa Sidamulya
+-6.90881	109.03774	9	School	SD Negeri 01 Terlangu	Ds Terlangu 2
+-6.90884	109.02022	10	School	SMA Negeri 1 Wanasari	Brebes
+-6.90890	109.09935	50	Other places	Dapur Mamanda	Tegal
+-6.90896	109.01844	47	Other places	Puskesmas Sidamulya	Jalan Raya Sidamulya Sidamulya Kec. Wanasari
+-6.90913	109.09967	7	Restaurant	Warung Cireng Mba Wiwi	Jl. Desa Kupu
+-6.90933	109.09783	20	Shop	DePlent Cell	Jl. Inspeksi
+-6.90953	109.09838	6	School	SMK Nasional Dukuhturi	Jl. Desa Kupu
+-6.90959	109.03703	29	Other places	SMK Madani Brebes	jalan raya Terlangu
+-6.90965	109.09578	49	Other places	Pondok Pesantren Tahfizul Quran Al-Amin	Jl. Kyai Harun, RT.002/RW.004
+-6.90984	109.09783	45	Shop	Cieko Collection	Tegal
+-6.90985	109.09592	28	Other places	Yayasan Pendidikan Pesantren Attafsiriyah	Jl. Harun Ds. Kupu Kec. Dukuhturi, tegal
+-6.91062	109.03680	15	Mosque	Masjid Wulung Agung	Brebes
+-6.91098	109.04325	5	Restaurant	Ayam Bakar Kalasan Kitasuka Brebes	Jl. Puntodewo
+-6.91099	109.09807	36	Car and motorbike	Bengkel Diaz Motor Evollution	Jalan Desa Bandasari 1
+-6.91111	109.05930	19	Hospital	Puskesmas Kalimati	Brebes
+-6.91114	109.04716	24	Mosque	Masjid Baitussalam Pemaron	Brebes
+-6.91137	109.07378	56	Other places	UD. Karya Mandiri	KELURAHAN, RT.01/RW.04
+-6.91165	109.03751	16	Hotel	Desa Pemaron-Brebes	Brebes
+-6.91253	109.00281	7	Mosque	Musholla Al Ikhlas Tanjungsari	Tanjung Sari
+-6.91269	109.00482	34	Mosque	Mushola Al Maghfiroh Tanjungsari	Gg. 16
+-6.91276	109.07261	7	School	SDN 01 Kalimati	Jl. Ps. Kali Pucang No.18
+-6.91313	109.04410	34	Other places	Perumahan Griya Perdana Assalam Brebes	Jl. Lengkong - Adiwerna Dk. Bogor desa Kalimati, Brebes
+-6.91321	109.01361	41	Other places	Kali Silandak	Brebes
+-6.91343	109.09926	9	Shop	Toko "Kenari"	Inspeksi, Malang, Ketanggungan, Dukuhturi
+-6.91354	109.09911	20	Mosque	Masjid Darussalam	Desa
+-6.91360	109.09264	64	Other places	Madrasah Aliyah Asy Syafi'iyyah	Jalan Raya Jatibarang 58
+-6.91360	109.09265	55	Other places	SMA Negeri 1 Ketanggungan	Jalan KH Muhtadi, Panggung, Tegal Tim
+-6.91365	109.09259	14	School	SMA Negeri 1 Kersana	Jalan Stasiun
+-6.91380	109.01765	14	Travel	Desa Lengkong Kecamatan Wanasari Kab. Brebes	Lengkong
+-6.91380	109.01765	51	Other places	Ayam Pelung Brebes	Jl. Lengkong 1, Lengkong, Kec. Wanasari, Kabupaten Brebes, J
+-6.91380	109.01765	53	Other places	Royal Emerald Brebes	Brebes
+-6.91385	109.09261	41	Pharmacy	Apotik Sumber Saras	JL. Brigadir jenderal Slamet Riyadi No.38
+-6.91388	109.09261	64	Other places	Sekolah Menengah Pertama Muhamadiyah Larangan	Jalan Raya Timur
+-6.91389	109.06026	37	Other places	Kali Siapit	
+-6.91402	109.07046	70	Other places	kuraps official	Jalan Raya Kalipucang 3
+-6.91422	109.03892	17	Shop	CK Bandana	SPECTRUM DISTRO, Jl Raya Jatibarang KM 5 Dusun Terlangu Keca
+-6.91429	109.07269	10	Travel	Nawasena Trans	Jalan Pasar
+-6.91433	109.03889	2	Shop	Spectrum Distro Brebes	Jalan Raya Terlangu Utara Pasar Terlangu Kec. Brebes
+-6.91441	109.03816	21	School	SMK Madani Brebes	Brebes
+-6.91443	109.04343	50	Other places	Perumahan Adiwerna Brebes	JL Raya Lengkong Adiwerna Kalipucang
+-6.91443	109.04350	34	Beauty and barber	Queen Perdana Professional Skincare	Jalan Raya Timur 5
+-6.91444	109.03930	33	Bank	Bank Danamon Indonesia	Jalan Pramuka 1
+-6.91445	109.04404	20	Shop	Tb. Perdana	Jl. Raya Pemaron
+-6.91445	109.07265	39	Government office	Balai Desa Kalimati	Brebes
+-6.91450	109.07275	40	Other places	Puskesmas Kalimati Brebes	Brebes
+-6.91452	109.07262	33	Mosque	Masjid Ar-Ruhama	Masjid Ar-Ruhama
+-6.91459	109.04160	31	School	SDN Pemaron 03	Jl. Raya Pemaron No.06
+-6.91480	109.04716	35	Other places	Perumahan Griya Perdana Assalam Brebes	Jl. Lengkong - Adiwerna Dk. Bogor desa Kalimati, Brebes
+-6.91482	109.04112	50	Other places	Puskesmas Pemaron	Brebes
+-6.91488	109.03883	14	Shop	Pusat Gadai Indonesia	Jl. Raya Jatibarang Brebes,Pemaron
+-6.91491	109.04157	30	School	SD Negeri Pemaron	Jl. Raya Pemaron
+-6.91512	109.03931	14	Market	Pasar Lengkong	Jalan Raya Pemaron 2
+-6.91512	109.03931	48	Other places	Pasar Lengkong	Jl. Raya Pemaron No.2
+-6.91514	109.03931	30	Bank	Bank BRI Unit Krasak Brebes	Jl. Raya Jatibarang - Brebes No.KM 5
+-6.91520	109.04691	5	School	SMPN 5 Brebes	Jalan Raya
+-6.91526	109.03857	5	School	TK Aisyiyah Taman Firdaus	Jl. Raya Jatibarang - Brebes No.23
+-6.91556	109.03888	13	Restaurant	Warung Sate Cempe Bu Ida	Jl. Jatibarang-Brebes
+-6.91606	109.03648	11	Shop	Omika Meubel PT	Jalan Lengkong 8
+-6.91646	109.03896	43	Restaurant	Nasi Goreng 009 Mas Gusti	Brebes
+-6.91663	109.05633	21	Beauty and barber	ANIS Kosmetik Kalipucang	Jl. Raya Lengkong, Kalipucang, Kec. Jatibarang, Kec. Brebes
+-6.91669	109.03551	31	Other places	Cv Mustika Bawang Merah	Unnamed Road
+-6.91693	109.05683	53	Other places	SMK Farmasi YPIB	Jalan Raya Brebes Jatibarang KM.03
+-6.91728	109.05231	38	Other places	Haris Griya Zafira	Kalipucang, Jatibarang, Brebes
+-6.91751	109.06606	39	Other places	Kali Tembongmansur	Brebes
+-6.91786	109.04110	57	Other places	Antiz 88 SF	Jl Kyai Wasroni, Pemaron Brebes Jawa Tengah (AKA GUDRIL CELL
+-6.91828	109.03870	28	Other places	MA NU 03 Brebes - Pemaron	Jl. Raya Jatibarang, Waru, Pemaron, Kecamatan Brebes
+-6.91828	109.03870	50	Other places	Khasanahflowers	desa kedungbanteng rt 11/rw 05, kecamatan : kedungbanteng, k
+-6.91899	109.01797	44	Other places	Stockist NASA Sisalam	RT.05/RW.02
+-6.91929	109.06547	44	Other places	IMAN CAR	Brebes
+-6.91931	109.06550	48	Other places	Griya Satria Pesona Gardenia	Jl. Raya Pemaron Kalipucang
+-6.91957	109.07519	23	School	SDN kalialang	Jl. Ps. Kali Pucang No.26
+-6.91979	109.08453	40	Other places	Bersoleberkahmandiri	Desa Bersole Kec.Adiwerna Kab.Tegal
+-6.91989	109.02055	34	Minimarket	Bibie Cell	Brebes
+-6.91997	109.09039	17	Hotel	Desa Bersole Adiwerna Tegal	bersole adiwerna tegal
+-6.92000	109.08219	58	Other places	bersole adiwerna tegal	Tegal
+-6.92027	109.03839	41	Beauty and barber	Klinik Dian Perdana Medika Brebes	jalan raya brebes - jatibarang km.5 Pemaron
+-6.92038	109.07121	44	Mosque	Musholla Kalialang	Brebes
+-6.92038	109.07522	65	Beauty and barber	Numara Griya Manten	Brebes
+-6.92049	109.08120	2	School	SMP NU Sunan Kalijaga Adiwerna	Jl. Raya Lengkong No.39
+-6.92050	109.07278	64	Other places	Dana Syariah Brebes	Jalan Raya Kalipucang 17
+-6.92053	109.09975	27	Car and motorbike	Azka steam motor	jalan gumalar rt01/01
+-6.92071	109.07117	35	Shop	Maya Fashion	Jl. Raya Lengkong
+-6.92100	109.00712	36	Other places	Ud.MITRA AIR	dukuh sigedeg gg22 tanjungsari kec.wanasari kab.brbes
+-6.92126	109.08060	47	Restaurant	Keisha Snack Box and Cake	dk bayalangu, RT.22/RW.05
+-6.92173	109.07912	25	Shop	Pasar Pegeg Kalipucang	Brebes
+-6.92181	109.07874	7	Mosque	Masjid Sepuh Baiturrohman	Pasar Pegeg Kalipucang
+-6.92213	109.07803	33	Restaurant	Hepi Meal Pasar Pegeg	Jl. Raya Pedeslohor Jatibarang
+-6.92230	109.08559	46	Car and motorbike	Nusantara Sakti Adiwerna gadai bpkb	lemahduwur rt05/03 adiwerna kab tegal
+-6.92243	109.02190	34	Mosque	Masjid Jami Istiqror	jln bulu raya glonggong dukuh
+-6.92308	109.08958	8	Shop	Toko Bintang Mlaten Elektronik	Jl. Lengkong -Adiwerna
+-6.92320	109.09341	33	Restaurant	Mie Ayam Tunggal rasa 88	Tegal
+-6.92346	109.09341	34	Sport	Lapangan Bola Lumingser	Tegal
+-6.92359	109.09713	53	Mosque	Masjid al Mujahidin	Tegal
+-6.92359	109.09713	54	Mosque	Masjid Karomatul Istiqomah	Tegal
+-6.92366	109.02119	30	Restaurant	Kedai seafood mas ulum	Brebes
+-6.92435	109.05202	4	Alfamart	Alfamart	Jalan Raya Buaran 63 RT. 10/ RW. 01
+-6.92524	109.07932	37	Mosque	Mushola Kramat Wetan	Unnamed Road
+-6.92539	109.09878	31	Restaurant	Rumah Makan Sambel Uleg	Jl. Raya Gumalar No.Kelurahan
+-6.92601	109.02451	46	Beauty and barber	Meli NASA	Desa glonggong
+-6.92613	109.09052	43	Other places	Sidakaton Dukuhturi Tegal	Tegal
+-6.92644	109.07764	52	Other places	Al yusro percetakan Tembong Kramat Jatibarang Brebes	Desa Kramat Jatibarang Brebes
+-6.92645	109.07766	50	Other places	Dederias Tembongkramat	Brebes
+-6.92708	109.09139	43	Shop	Tans Audio System	Tegal
+-6.92778	109.05221	42	Other places	Kali Lawa	
+-6.92790	109.07001	14	Shop	rumah dinas Jamaludin	33CC+R26, Jl. Mangga 2 No.120, RT.5/RW.2, Kramat, Kec. Jatib
+-6.92961	109.07803	54	Other places	Agro Cadas Luhur	Jatibarang
+-6.92973	109.04063	0	Mosque	Masjid Jami' Baiturrohman	Jl. Raya Rengasbandung No.3
+-6.93004	109.04057	43	School	SDN Kedungtukang 01	Jl. Dusun Gedung Dawa, RT.7 / RW.3, Gedungtukang, Jatibarang
+-6.93043	109.09608	28	Travel	Rengganis Travel	Jl. Kemiri Raya
+-6.93060	109.09715	9	Sport	Fitness 5758 Sport	Jl. Kemiri Raya No 1 RT 06/01 Lumingser Kec. Adiwerna
+-6.93101	109.01415	25	Shop	Geek-TechCom	Utara, RT.04/RW.04
+-6.93181	109.04806	29	Other places	SMP Negeri 4 Jatibarang	Rengasbandung, RT. 01, RW. 01, Jatibarang, Rengasbandung, Ke
+-6.93209	109.02457	29	Beauty and barber	Salon Mia	Jl. Bulu Raya
+-6.93242	109.07719	72	Other places	Juragan Store	jl Raya pedeslohor
+-6.93290	109.02759	45	Other places	GP ANSOR Glonggong	Gd. Serbaguna NU, Jl. Bulu Raya Desa Glonggong Kec. Wanasari
+-6.93307	109.04428	11	Government office	Desa Rengasbandung	Jalan Raya Timur 1
+-6.93344	109.04429	47	School	SDN Rengasbandung 01	Jalan Kasuari 41
+-6.93436	109.04388	44	Other places	Kevin Catfish Farm	Desa Rengas Bandung kec. Jatibarang Kab. Brebes
+-6.93488	109.01248	30	Other places	Desa Jagalempeni	Jl. Raya Mas Tobi'in, Jagalempeni Utara, Rt 04/Rw 04, Kec. W
+-6.93537	109.06609	43	Other places	Desa Tembelang Jati Barang Brebes	Jatibarang
+-6.93547	109.06470	29	Mosque	Musolah Baiturridlo	Desa Tembelang,jatibarang,brebes,jawa tengah,indonesia
+-6.93657	109.04150	14	School	TK Buaran Jatibarang	Jalan Raya Jatibarang
+-6.93664	109.01191	8	Bank	Bank BRI UNIT Dukuh Waringin	Jl. Raya Jagalempeni
+-6.93692	109.09647	27	School	SMP Negeri 2 Adiwerna	Jalan Sadewa
+-6.93701	109.06573	15	Mosque	Masjid Al Ittihad Tembelang	desa Tembelang
+-6.93712	109.09815	17	Shop	Sumber rejeki adw	Jalan Raya II Adiwerna 346
+-6.93718	109.09811	21	Shop	Pasar Kedung Sukun	Jalan Kresna
+-6.93733	109.04152	29	Other places	Laundry kiloan brebes mister laundy	Cemara permai blok b3 griya praja
+-6.93741	109.04149	5	Bank	Bank BRI Unit Buaran Brebes	Jl. Raya, RT.010/RW.001
+-6.93767	109.01123	24	Mosque	Masjid At' Taqwa Jagalempeni	Brebes
+-6.93781	109.01170	56	Other places	Pondok Pesantren As-Syamsuriyyah	JL. Raya Pesantren
+-6.93802	109.09749	5	Shop	SR Cell	Jl. Abimanyu
+-6.93806	109.09749	43	Restaurant	Sumber Rejeki Tani	Jl. Abimanyu
+-6.93811	109.01212	27	School	Madrasah Aliyah As Syamsuriyyah	Jagalempeni, Wanasari
+-6.93814	109.04079	25	Restaurant	Swike Ibu Sumiyah	Jalan Raya Jatibarang
+-6.93924	109.01250	52	Other places	SMK As-Syamsuriyyah	Brebes
+-6.93928	109.04253	28	Government office	Balai Desa Buaran	Jl. Raya Jatibarang - Brebes
+-6.93945	109.00812	30	Other places	Desa Jagalempeni	Jl. Raya Mas Tobi'in, Jagalempeni Utara, Rt 04/Rw 04, Kec. W
+-6.93951	109.05125	60	Other places	Kk Creative Id	Kendawa Lawa, Lelawa, Kendawa, Kec. Jatibarang, Kabupaten Br
+-6.94057	109.01056	30	Other places	Stockist NASA Brebes G.1776 Jagalempeni	Brebes
+-6.94075	109.04320	23	Car and motorbike	Dealer Yamaha BRM Jatibarang	Jatibarang
+-6.94075	109.04320	26	Other places	Perumahan Mega Nirwana Brebes	Jl. Lengkong Adiwerna Kalipucang Jatibarang
+-6.94075	109.04320	26	School	SD Islam Terpadu Yammba Jatibarang Brebes	Brebes
+-6.94075	109.04320	46	Other places	Mannaran Residence	Brebes
+-6.94075	109.04320	52	Car and motorbike	Nac16 auto care	Jatibarang
+-6.94075	109.04320	66	Other places	Elis	Brebes
+-6.94075	109.04320	67	Other places	ElieZz Honda NagaMas Motor Jatibarang	Brebes
+-6.94076	109.04321	41	Other places	Desa Karanglo	desa karanglo jatibarang brebes
+-6.94130	109.01042	5	School	SD Negeri 04 Jagalempeni	Jalan Raya
+-6.94148	109.08191	8	School	SD Negeri Pedeslohor 01	JL. raja wali , Rt. 11 Rw. 3, Dukuh
+-6.94174	109.01946	34	Other places	MIS Al Mu'awanah Kebogadung	Jalan
+-6.94199	109.00995	27	Other places	Puskesmas Jagalempeni	Jalan Raya
+-6.94199	109.08415	27	Mosque	Masjid Jami Baiturrohman	Tegal
+-6.94230	109.08369	36	School	KB Jelita Pedeslohor	Jl. Rajawali No.12, RT.09/RW.03
+-6.94239	109.01861	6	Mosque	Masjid hidayatullah Desa Kebogadung	Jl. Kebogadung No.26
+-6.94322	109.00810	26	Restaurant	Rumah Yayang	Brebes
+-6.94367	109.06673	28	School	SD Negeri Pamengger 01	Brebes
+-6.94369	109.02475	6	Mosque	Masjid Jami' Nurul Azhar Kebogadung	Jl. Kebogadung
+-6.94375	109.09422	8	School	SD Negeri Bulakpacing 01	Jl. Kuda No.14, RT.2/RW.3
+-6.94415	109.05297	40	Restaurant	De Strawberry Cafe	Jalan Raya Jatibarang 28
+-6.94466	109.06290	35	Car and motorbike	Fiyan Honda NM	JATIBARANG
+-6.94500	109.04578	33	Government office	TPU kendawa 01	Jl. Raya Jatibarang
+-6.94521	109.04513	24	Car and motorbike	Buana Motor	Jl.Raya Jatibarang-Sitanggal km07 Kedawon
+-6.94580	109.04561	27	Other places	SMK Bhakti Husada Brebes	Jalan Raya Jatibarang 8
+-6.94580	109.04561	64	Other places	SR 12 nya Sulistyo Ratri	Jalan Jati Barang 3
+-6.94612	109.04578	50	Other places	Paket Peternakan Dan Agen Pupuk Pertanian	Jalan Raya Jatibarang 6
+-6.94644	109.04807	32	Other places	Rumah Terapi saraf kejepit	Jalan Kendawa 2
+-6.94644	109.04807	53	Other places	m.i_motor	Jalan Kendawa 2
+-6.94727	109.05713	36	Other places	Sakinah Village Kertasinduyasa	Dukuh Tajuk, Desa Kertasinduyasa, Kec.Jatibarang, Kab.Jatiba
+-6.94982	109.04669	4	School	STIKes Brebes	Jl. Jatibarang Km 8 Janegara Jatibarang Brebes Jawa Tengah I
+-6.94987	109.04662	34	Other places	Mars Record Studio Brebes	Jalan Raya Kendawa, Tajug, Kendawa, Kec. Jatibarang, Bresbes
+-6.95066	109.04683	-19	Gas station	POM Bensin Janegara	Janegara Jatibarang
+-6.95115	109.03058	27	School	SD Bojong 02	Jatibarang
+-6.95160	109.04794	35	Travel	Agrowisata Taman Besaran Hijau jatibarang	Brebes
+-6.95164	109.08906	47	Other places	PSHT Cabang Tegal	Jl. Kebarah Desa Pagiyanten Kec. Adiwerna Kab. Tegal Jawa Te
+-6.95222	109.03972	40	Other places	Kali Gondang (vattendrag i Indonesien, Jawa Tengah, lat -6,95, long 10	Brebes
+-6.95248	109.04581	50	Other places	UD. Surya Mandiri	Brebes
+-6.95366	109.04905	6	Hospital	Rs. Harapan Sehat	Jalan Raya Jatibarang - Brebes Kendawa Janegara Kec. Jatibar
+-6.95371	109.04852	73	Health	Griya fisioterapi sehat	Perumahan
+-6.95387	109.04922	24	School	LPQ Fadhlul Huda Janegara	Jln. Jalak RT. 10/04 Desa Janegara Kecamatan Jatibarang
+-6.95482	109.01609	38	Other places	Kali Pagerwangi	Brebes
+-6.95497	109.07549	41	Other places	Kali Mataula	Brebes
+-6.95499	109.05861	36	Restaurant	Kertasinduyasa	Brebes
+-6.95581	109.01328	18	Mosque	Masjid Jami Baiturrohman Dukuh Cecek	Brebes
+-6.95584	109.00133	41	Shop	Fat Mart	Jalan Rengas Pendawa, Peweden, Rengaspendawa
+-6.95641	109.05041	50	Other places	Koramil 02 Jatibarang	Jalan Raya Jati Barang
+-6.95660	109.00044	32	Beauty and barber	Salon Fathir	Jl. Rengas Pendawa
+-6.95675	109.00093	14	Shop	Pusat Gadai Indonesia	Jl. Raya Jatibarang/Sitanggal RT 000 RW 000,Kelurahan Rengas
+-6.95701	109.00095	55	Beauty and barber	Salon Rezza	Jl. Ketanggungan - Slawi No.2015
+-6.95703	109.00090	10	Hotel	Leis City	Rengaspendawa
+-6.95703	109.00090	16	Restaurant	Starlight Cellular	gang Bagus
+-6.95703	109.00090	27	Shop	Koperasi Al-Hasaniyyah	Gg Kyai Syamsudin
+-6.95703	109.00090	52	Other places	Jam'iyah dzikir dan sholawat SABIL AL-HIDAYAH Anggamaya	Dusun Anggamaya - Kel.Kedungbokor
+-6.95703	109.00090	54	Other places	Lokananta hotspot	dusun mingkrik kel. Pamulihan kec. larangan
+-6.95703	109.00090	9	School	LP3B College Sitanggal	JL. P. Diponegoro No 54 Desa Sitanggal Kelurahan Sitanggal K
+-6.95725	109.05099	63	Beauty and barber	Pangkas Rambut J-Java	Brebes
+-6.95733	109.05100	18	Cafe	Aldan Coffee	Jl. Raya Jati Barang-Brebes
+-6.95737	109.01656	41	Restaurant	Warung Rujak Tengah Sawah	Brebes
+-6.95762	109.00243	5	School	SD Negeri Rengaspendawa 02	Jalan Jend. Sudirman
+-6.95788	109.00272	14	Shop	Jaya Makmur Store	Jln.Raya Rengas Pendawa Larangan Brebes
+-6.95792	109.05183	30	Restaurant	Oemah lepet mini klampis mba nur	Jalan Jati Barang-Brebes 6
+-6.95795	109.00285	6	Restaurant	Martabak Ijo Leis	Jl. Ketanggungan - Slawi No.2015
+-6.95795	109.05128	27	School	SD Negeri Janegara 01	Desa No.9, RT.9/RW.3
+-6.95796	109.00331	14	Cafe	Angkringan Mas Ocan	Jl. Rengas Pendawa No.2015, Peweden, Rengaspendawa, Kec. Lar
+-6.95803	109.05154	45	Other places	Griya Sakinah Estate	GRIYA SAKINAH ESTATE PASARBATANG BREBES
+-6.95803	109.05154	47	Other places	Sakinah village jatibarang	GRIYA SAKINAH ESTATE PASARBATANG BREBES
+-6.95815	109.05188	47	Travel	Biro Wisata Riskitranswisata Jatibarang	Janegara Jatibarang Brebes
+-6.95816	109.05186	66	Other places	Bawang Goreng Cipta Rasa	Desa Klampis Jatibarang Brebes
+-6.95816	109.05186	69	Other places	Kiojay farm Indonesia	Jatibarang brebes
+-6.95833	109.05173	17	Shop	RUMAH kreatif kertasinduyasa	DESA KERTASINDUYASA
+-6.95856	109.00553	10	School	SMK Ma'arif NU 03 Larangan Kab.Brebes	Brebes
+-6.95870	109.05190	32	Shop	Toko Rahmat Putra	Brebes
+-6.95883	109.00511	33	Restaurant	Warung Lengko Ibu Gaul	Jalan Raya Wanacala
+-6.95897	109.00706	63	Other places	Eksis Studio	Jl. Ketanggungan - Slawi
+-6.95906	109.05177	9	Shop	Zona 64 Shop	Jl. Jalak No.62
+-6.95910	109.00567	6	Restaurant	bubur ayam leis	Jl. Rengas Pendawa
+-6.95912	109.00705	37	Cafe	Warung Eksis Rengaspendawa	RT.1/RW.2
+-6.95917	109.05211	12	Restaurant	Es Kelapa Muda Mas Fai	Jalan Raya Jatibarang - Brebes
+-6.95929	109.05252	25	Mosque	Masjid Baituttuqo	Kertasinduyasa
+-6.95935	109.05489	19	School	TK Tahfidz dan Rumah Qur'an Insan Syaamil Jatibarang	Jl. Sindukerten
+-6.95945	109.04979	70	Other places	Salon Ayu	Jalan Janegara
+-6.95951	109.00648	51	Other places	Wanacoppy	Jalan Raya Wanacala
+-6.95958	109.06913	54	Other places	PT Daehan Global Cimohong Brebes Indonesia Official	cimohong-brebes
+-6.95971	109.05248	4	Pharmacy	Apotek Alma	Jalan Raya Jati Barang-Brebes Janegara Kec. Jatibarang
+-6.95975	109.05449	51	Other places	Venora skincare Jatibarang-brebes	Jalan Umar 2
+-6.95994	109.09980	65	Other places	Make up Meyti Farah Mutiarani	Jalan Hayam Wuruk 13
+-6.96005	109.00572	45	Restaurant	House Of Sudarso	Brebes
+-6.96030	109.05280	14	Cafe	Es Teh Soeltan Jatibarang	Jl.Raya Jatibarang - Brebes
+-6.96035	109.05292	5	Government office	Kantor Camat Jatibarang	Jalan Raya Jatibarang
+-6.96037	109.05270	35	Other places	Kantor Urusan Agama (KUA) Kec. Jatibarang	JL. Raya Utara
+-6.96045	109.00225	4	School	MI Ta'allamul Huda Rengaspendawa	Jalan Irigasi 3
+-6.96059	109.05482	31	Restaurant	Warung Kupat Sate Sinduyasa	Jl. Sindukerten No.13
+-6.96066	109.05199	14	Bank	BRI KCP Jatibarang Cs_0811342428	Jl. Siliwangi No.3
+-6.96066	109.05288	22	Restaurant	Sate Kambing Muda H. Toha	Jalan Raya
+-6.96070	109.05026	4	School	TPQ Nayla Basyiroh	Jl. Srigunting No.28
+-6.96071	109.07807	47	Other places	Kali Wawak	Tegal
+-6.96076	109.00938	32	Other places	Ansor Wanacala	Gang MBS, RT.05/RW.01
+-6.96087	109.00645	14	School	Tk. Andaru Cendikia	Jalan Raya Wanacala
+-6.96087	109.05260	70	Car and motorbike	Nio Elektronik Service : Tv Led,Kulkas,Mesin Cuci,Pompa Air Dll	Jl. Srigunting No.12
+-6.96105	109.05334	34	Restaurant	Warung Makan Ibu Marinah	Jalan Raya
+-6.96107	109.00363	36	Shop	Faiz Cellular	Jl. Rengas Pendawa No.Rt.06/02
+-6.96144	109.05357	26	Shop	Putra Perdana Aluminium	Jl. Raya Janegara
+-6.96152	109.06862	28	Other places	SMA 1 Jatibarang Brebes	SMA Negeri 1 Jatibarang, Jl. Raya Karanglo
+-6.96154	109.00597	29	School	TK Pertiwi Rengaspendawa	Brebes
+-6.96163	109.00589	8	Restaurant	Banyan Tobacco	Jl. Rengas Pendawa
+-6.96193	109.05485	14	School	Rumah Qur'an Insan Syaamil	Jalan Sindukerten Utara 11
+-6.96212	109.05528	9	Restaurant	RM.Sate Ayam Kampung & Lontong Sayur	Jalan KH Abdul Wahab Syaroni 2
+-6.96220	109.05566	63	Other places	Labib Sakinah Village Kertasinduyasa	Kertasinduyasa RT 02 RW 05
+-6.96236	109.05508	36	Restaurant	Warung Sate Ayam Bang Ijam	kertasinduyasa(sebelah timur jembatan sungai pintu gerbang
+-6.96268	109.00428	65	Other places	Sekar Cahya Risma	Unnamed Road, Peweden
+-6.96284	109.05479	9	Restaurant	Sate Kambing Sari Rasa	Jl. Raya Jati Barang-Brebes
+-6.96294	109.05616	70	Travel	Lazur Travel	Jalan Slamet 4
+-6.96311	109.05762	37	Restaurant	Warung rujak Yu Sun	RT.03/RW.01
+-6.96328	109.06777	10	School	SMK Andalusia Jatibarang	Jl. Raya Karanglo, RT.03/RW.01
+-6.96332	109.05702	53	Other places	JNE HUB Jatibarang	Jalan K H Ahmad Syaroni 1
+-6.96333	109.08305	39	Other places	Kali Pulai	Tegal
+-6.96336	109.02433	62	Car and motorbike	Gemati Bodyrepair & Repaint	Desa Kebonagung, no 161, RT.04/RW.03
+-6.96351	109.05868	69	Other places	PT.Maharani Tri Utama Mandiri	Jalan K H Ahmad Syaroni 43
+-6.96355	109.05492	33	Restaurant	Sate Pak Otong Khidir	Sate Kambing Otong Khidir
+-6.96358	109.05231	69	Other places	Konveksi Kaos Sablon Andrine Bagus	pekauman 1 rt 02 rw 05\n\n\n\n\n\n\n\n\n\n\n
+-6.96366	109.05502	46	Beauty and barber	Lela Salon	Jl. Raya Jati Barang-Brebes
+-6.96374	109.05502	33	Cafe	Roti Bakar Lancar Jaya @Om Rezza	Depan Warsate Lebe
+-6.96384	109.06073	8	Restaurant	Warung Makan Rajem	Jl. KH. Syahroni
+-6.96395	109.05495	22	Restaurant	Sate Seger	Jl. Raya Jati Barang-Brebes
+-6.96398	109.00732	51	Other places	Jasa Pasang Kanopi Alderon Rooftop Baja Ringan Kaca Solarflat Tegal	Jl Jembayat Danaraja no 86 RT 01 / RW 05, Kel Jembayat, Kec
+-6.96399	109.05521	53	Sport	JNE Kh Syahroni Jatibarang	Jl. KH. Syahroni Jalan Raya Pantura
+-6.96401	109.05524	40	Shop	Toko Tata Collection	Jl. KH. Syahroni
+-6.96402	109.00069	49	Other places	Afiza aluminium	Desa Rengas Pendawa No.rt.02, RT.03/RW.no .29
+-6.96402	109.00740	30	Car and motorbike	Mirza Motor	Wanacala songgom jl raya ketanggungan slawi
+-6.96403	109.05482	14	Restaurant	Sate Kambing Muda Putra Seger	Jatibarang
+-6.96404	109.05617	32	Mosque	Musholla Baitus Sa'adah	Jalan KH Abdul Wahab Syaroni 9
+-6.96407	109.05514	46	Restaurant	Warung Makan Lesehan Rindu Malam	Jl. KH. Syahroni No.3-7
+-6.96413	109.05662	21	School	lpkdutakoba_indonesia	Jalan KH Abdul Wahab Syaroni 27
+-6.96415	109.05502	44	Other places	Q gorden Jatibarang brebes	Jalan Raya Jatibarang 3
+-6.96427	109.05411	18	Restaurant	RM. Zada	Jalan Kauman II
+-6.96434	109.05876	36	Restaurant	KAF Fried Chicken	Jl. KH. Syahroni No.49
+-6.96435	109.05623	7	Restaurant	Toko Alip	Jl. KH. Malawi
+-6.96441	109.06306	40	Car and motorbike	Roy Jaya Motor	Jl. Otoiskandardinata Rt.01/Rw.07
+-6.96449	109.05486	2	Mosque	Al-Ittihad Mosque	Jl. Raya Jati Barang-Brebes No.36
+-6.96450	109.05877	33	Other places	Yunus Comp	JL. Kyai Haji Sya'roni
+-6.96452	109.05891	32	Park	Agro Wisata Mbesaran Park	Jalan Raya Jatibarang Slawi
+-6.96454	109.06002	40	Shop	Aya Cell	Jl. KH. Syahroni No.65
+-6.96455	109.05849	14	Restaurant	Soto Sedap Malam Pagongan	Jl. Raya Pagongan
+-6.96456	109.00788	72	Car and motorbike	Bradela Racing Team	Jl. Ketanggungan - Slawi No.2015
+-6.96458	109.05076	24	Mosque	Masjid Ambal Kemiriamba	Desa
+-6.96458	109.06759	18	Restaurant	Mie Ayam Bang Sultan 2	Brebes
+-6.96459	109.05157	12	Hotel	Hotel O Guest House Cemara 1 Syariah	Kemiriamba Rt. 002 Rw. 001 Kel/Desa. Kemiriamba Kec. Jatibar
+-6.96460	109.01059	20	School	SMK Ki Hajar Dewantara	Brebes
+-6.96461	109.06062	43	Travel	GUCI - wisata air panas	Jl.Raya Guci
+-6.96463	109.06110	24	School	Bks _日本語 学校	Desa Jatibarang lor (manaran ) kec.Jatibarang kab. Brebes jl
+-6.96467	109.00929	28	Other places	Balai Desa Wanacala	Jl. Raya Wanacala-Kampiran
+-6.96467	109.06210	8	Shop	UUS Collection	Jl. KH. Syahroni
+-6.96468	109.05360	69	Other places	Rekrut Miss Cimory	jatibarang
+-6.96469	109.05320	35	Other places	Sakinah Village	jalan raya janegara jatibarang, kecamatan jatibarang, kabupa
+-6.96469	109.05399	12	Shop	Makmur Meubel Jatibarang	Jalan Jati Barang 11
+-6.96470	109.01056	32	Other places	Satiroh Jaya	jalan raya wanacala - jatibarang
+-6.96471	109.01057	20	Restaurant	Rizqi Aqiqoh	Jl. Raya Kampiran Wanacala Songgom Brebes
+-6.96477	109.05640	28	Other places	Toko Mebel dan Busana Berkah Jaya Putri	Jalan KH Malawi 21
+-6.96478	109.06347	22	School	PKBM Mugi Sae	Jl. KH. Syahroni No.51, RT.003/RW.001
+-6.96483	109.01237	49	Other places	X-82 - Songgom	Wanacala
+-6.96486	109.05472	15	Government office	Apotek Farmapoint Brebes	Jalan Jati Barang 3
+-6.96489	109.05453	44	Other places	Pkbm Trimulya Pratama	Jalan Raya Timur 5
+-6.96494	109.05498	14	Bank	KSP ARTHA MAS Jatibarang	Jalan Raya Barat 10
+-6.96501	109.05434	26	Car and motorbike	Bang Roy Nagamas jatibarang	jl Raya Barat Jatibarang Brebes
+-6.96501	109.05434	39	Other places	SD Negeri Kemiriamba	Jl. Raya Barat Jatibarang-Kemiriamba-Sitanggal
+-6.96501	109.05434	6	Car and motorbike	Sanggi Nagamas Honda Jatibarang	Jalan Raya Barat, Jatibarang Brebes
+-6.96501	109.05983	35	Restaurant	Toko Yani	Jl. KH. Mustofa No.17
+-6.96503	109.05378	14	Car and motorbike	MSP Variasi	Jl. Raya Jatibarang
+-6.96508	109.05405	22	Shop	Toko Alifa Grosir Sembako	Jl. Kauman 1 RT/RW 06/04
+-6.96508	109.06071	71	Other places	Adnan Fotography and Videography	Jl Kh. Sya'roni No.26, RT.04/RW.02
+-6.96514	109.05463	65	Other places	Perumahan Agung Pratama Klampis	Jalan Raya Barat Jatibarang 22
+-6.96524	109.05609	72	Other places	Samira Travel Umroh Jatibarang Brebes	Jl. KH. Malawi No.21
+-6.96527	109.05526	-18	Alfamart	Alfamart	Jl. Raya Utara No.12, RT.04/RW.5
+-6.96533	109.01337	5	School	SDN Wanacala 02	Jalan Raya
+-6.96534	109.09947	4	Restaurant	Toko Huda Dukuhwaru	Jl. Hayamwuruk
+-6.96539	109.06010	44	Mosque	Masjid Al-Ittihad Jatibarang Brebes	Jatibarang Lor, Kecamatan Jatibarang
+-6.96546	109.05987	47	Shop	Oke Sablon Store	Jl. KH. Mustofa No.17
+-6.96547	109.03564	43	Other places	Outlet Songgom	Brebes
+-6.96548	109.05090	25	Cafe	Cafecoffeeindonesia	Jalan Raya Barat 72
+-6.96549	109.05609	26	Restaurant	Pondok Bakso Prima Sari	Brebes
+-6.96556	109.05519	33	Other places	Kospin Jasa Jatibarang	Jl. Raya Jati Barang-Brebes
+-6.96560	109.05827	57	Other places	Teampass	Jl. Satori
+-6.96561	109.06708	56	Other places	Bengkel Las Yong Jaya	Jalan Raya Karanglo 1
+-6.96574	109.05602	68	Car and motorbike	Bengkel L-EV	Depan Terminal Angkot, Jl. KH. Malawi
+-6.96577	109.05605	9	Shop	Toko Aneka	Jl. KH. Malawi No.Kel No. 3A
+-6.96581	109.05613	20	Restaurant	Pasar Jatibarang	Pasar jatibarang
+-6.96581	109.05840	47	Shop	Maryam Butik	Jl. Satori
+-6.96582	109.05602	27	Shop	Toko Mekar Sari	Jl. KH. Malawi No.1
+-6.96589	109.05091	-1	Gas station	SPBU Jatibarang	10 Kemiriamba Kec. Jatibarang
+-6.96589	109.05671	28	Restaurant	Soto Pasar Senggol Moro Tresno	Jalan KH.Mansyur
+-6.96599	109.05596	39	Other places	Pusat Gadai Indonesia - Jatibarang	Desa Jatibarang Lor,Jl. Raya Timur
+-6.96600	109.05045	35	Government office	Pemakaman Desa Kemiriamba	Jalan Raya Timur
+-6.96605	109.05518	45	Other places	Prapatan Jatibarang Brebes	Jatibarang-Brebes
+-6.96606	109.05330	25	Cafe	Kopi Legend 23	Jl. Raya Barat Jatibarang No.54, RT.05/RW.05
+-6.96610	109.05379	67	Other places	lntan nur raeni	Jalan Kauman 2 1
+-6.96617	109.04882	96	ATM	ATM BNI	SPBU Jatibarang, Jalan Raya Kemiri Amba, Jatibarang, Kemiria
+-6.96617	109.05427	26	Shop	Toko Mitra Gemilang	Jl. Raya Barat Jatibarang
+-6.96618	109.02785	15	Cafe	Resto Radja	jl. raya
+-6.96619	109.02390	60	Other places	DnD.Bf Mr.Pe	Ds. Kebonagung Rt. 003 Rw. 003 Kec
+-6.96619	109.05125	19	Pharmacy	Apotek Farmapoint Brebes	Jl. Raya Barat Jatibarang No.3
+-6.96622	109.05348	13	Shop	Ernando Foam Jatibarang	Timur Bank BNI, Jl. Raya Barat Jatibarang No.44
+-6.96622	109.05526	9	Restaurant	Toko Ovan	Jl. Raya Barat Jatibarang
+-6.96623	109.05079	28	Shop	Griya interior brebes tegal Slawi Bumiayu	Jalan Raya Timur 1
+-6.96623	109.05351	52	Other places	Idul Khotmi Attijani Ke - 232 Jatibarang	Desa Jatibarang Kidul, Kec. Jatibarang Kab. Brebes Prov. Jaw
+-6.96623	109.05351	54	Other places	Stockist Nasa G.1752 Jatibarang Brebes	Jalan Kidul 51
+-6.96624	109.05588	7	Restaurant	Toko Rejeki	Jl. Raya Tim. No.128
+-6.96626	109.03859	28	Restaurant	Mie Ayam Mb.idah Dukuhmaja	Jl.Renggong Jaya Rt.05 Rw.07 Dukuhmaja, Songgom
+-6.96628	109.02773	7	Restaurant	RM Raja Sate	Jl. Raya Jati Barang-Brebes
+-6.96629	109.04917	-11	Indomaret	Indomaret	Jalan Raya Pantura 12
+-6.96630	109.05206	5	Shop	Toko Putri Wiradesa	Jl. Raya Barat Jatibarang No.18
+-6.96630	109.05266	32	Car and motorbike	Bandung Jaya Motor	Jl. Raya Barat Jatibarang
+-6.96630	109.05382	5	Shop	TB. Mitra Bangunan	Jl. Raya Barat Jatibarang No.43
+-6.96631	109.05232	11	Pharmacy	Tk. Semar Mas Farma	Jl. Raya Barat Jatibarang
+-6.96632	109.05591	11	Restaurant	Angkringan Do'i	Jl. KH. Malawi
+-6.96635	109.04205	31	Other places	Kolam Renang Suti	Dukuhmaja, Songgom
+-6.96635	109.05450	17	Church	GBI Duta Kerajaan - Jatibarang Brebes	Jl. Raya Barat Jatibarang No.23
+-6.96635	109.05615	12	Shop	Toko Mas GAJAH Jatibarang	Jl Raya Ruko No. 4 Jatibarang
+-6.96635	109.05637	34	Restaurant	Lamongan indah pak karyo	Jl. Raya Tim
+-6.96638	109.06108	60	Other places	Waterboom Hijau	Brebes
+-6.96639	109.05628	40	Pharmacy	Apotik Cilik Jatibarang	Jl. Raya Tim
+-6.96642	109.05157	18	Restaurant	Sate H. Zaeni	Jl. Margasari - Jatibarang No.4277, RW.3
+-6.96642	109.05270	63	Other places	Toko Adi Mustika Meubel	Jl. Raya Barat Jatibarang No.67
+-6.96642	109.05613	3	Shop	Toko Emas Arjuna Putra	Jl. Raya Tim. No.33
+-6.96644	109.05228	25	Minimarket	Budhi Optik	Brebes
+-6.96645	109.05138	32	Bank	Bsi Kcp Brebes Jatibarang	Jl. Raya Barat Jatibarang No.80, RT.006/RW.005
+-6.96645	109.05294	3	Restaurant	Sumber Lestari	Jl. Raya Barat Jatibarang No.4277
+-6.96646	109.04311	31	School	MTs Miftahussalam	Jl. Raya Karang Sembung
+-6.96646	109.05222	14	Car and motorbike	Planet Ban Raya Barat Jatibarang Kidul	Jl. Raya Barat Jati Barang No 10,Kec. Jatibarang
+-6.96647	109.05195	58	Car and motorbike	Adi Mustika Motor	jl raya, RT.4/RW.2
+-6.96648	109.02880	67	Beauty and barber	Osa Salon	Jl. Margasari - Jatibarang
+-6.96648	109.05214	10	Minimarket	Aneka Swalayan	Brebes
+-6.96648	109.05244	11	Car and motorbike	Ghani Putra Motor	Jl. Raya Barat Jatibarang No.4277
+-6.96650	109.05643	32	Other places	Barokah gorden jatibarang	Jalan Pramuka 3
+-6.96650	109.05698	8	Government office	Polsek Jatibarang, Brebes	Jalan Raya Timur 39
+-6.96656	109.04204	28	Restaurant	Seafood Dukuhmaja	Jl. Margasari - Jatibarang
+-6.96660	109.05724	7	Shop	Toko IDOLA Electric	Jl. Raya Tim. No.55
+-6.96663	109.03769	47	Sport	Makan Makan	BLUBUK
+-6.96663	109.03769	70	Other places	graha buana asri	Brebes
+-6.96664	109.05728	1	Sport	BKC Polsek Jatibarang	Kantor Polsek Jatibarang
+-6.96666	109.04948	55	Other places	Irianto Songgom brebes	Jl. Dukuh Maja, RT.01/RW.01
+-6.96666	109.05714	35	Shop	Toko Berkah Murah Putra	Jl. Raya Tim. No.55
+-6.96667	109.04999	24	Shop	Pantes Jtb	Jalan Jenderal Ahmad Yani 57
+-6.96668	109.04250	28	Restaurant	Mie Ayam Mb.idah Dukuhmaja	Jl.Renggong Jaya Rt.05 Rw.07 Dukuhmaja, Songgom
+-6.96670	109.03075	34	Cafe	Abhi caffe	Brebes
+-6.96670	109.05700	34	Restaurant	Tahu Aci Panjang	Jl. Raya Tim. No.48
+-6.96674	109.03135	49	Car and motorbike	Bengkel Radiator Klampis	Jl. Raya Barat Jatibarang
+-6.96674	109.05682	61	Other places	SDN 1 Jatibarang Kidul	Jl. Raya Tim. No.55
+-6.96675	109.04465	65	Car and motorbike	Bengkel Cat Mobil Pak Imron	Brebes
+-6.96675	109.05759	6	Restaurant	Rocket Chicken Jatibarang	Jl. Raya Tim. No.55
+-6.96676	109.05704	11	Restaurant	Mie Ayam Sinar Barokah	Jalan Turi 7
+-6.96678	109.02818	38	Other places	SDN Karangsembung	Jalan Raya Karangsembung-Songgom
+-6.96678	109.05836	13	Hospital	Puskesmas Jatibarang	No Jl. Raya Tim. No.1
+-6.96678	109.05920	3	Shop	Toko Dina Jaya Ketanggungan	Jalan Ketanggungan, Brebes 52261, Indonesia
+-6.96678	109.05920	6	School	Ponpes Al-Huda Kamalayan Ciseureuh Ketanggungan Brebes	jl.pintu air kamalayan ciseureuh ketanggungan brebes 52663
+-6.96679	109.05922	4	Restaurant	Nasi Liwet Bunda Nara	Jalan Baru Lingkar Ketanggungan
+-6.96679	109.05922	42	Shop	jual daun pintu dan jndela kusen	ketanggungan
+-6.96679	109.05922	71	Other places	Mas elgar pembeli emas	jalan ketanggungan - Slawi \n
+-6.96680	109.05779	48	Other places	Klinik.dr.Laras	Jl. Raya II No.41, RT.05/RW.02
+-6.96680	109.05788	17	Restaurant	Bakso Sintal	Jl. Raya Tim
+-6.96682	109.04546	46	Other places	Pkbm Trimulya Pratama	Jalan Raya Timur 5
+-6.96683	109.05798	48	Sport	Sanjaya E-Bike	Brebes
+-6.96683	109.05807	13	Shop	Optik B. Riski Jatibarang brebes	Jl. Raya Tim
+-6.96684	109.05648	16	Hotel	Pertigaan Jl Pramuka Jatibarang Brebes	Brebes
+-6.96686	109.03715	29	Restaurant	Pasar Pagi Klampis	Brebes
+-6.96687	109.03883	46	Other places	E photo studio	Jl.raya Ds.klampis rt08 rw03 Kecamatan Jatibarang Kabupaten
+-6.96691	109.04198	27	School	SMK Salemba	Jalan Raya Timur
+-6.96693	109.03761	8	Shop	Jaya Alumunium	Jl Raya Desa Klampis (depan indomaret), Kecamatan Jatibarang
+-6.96694	109.05642	8	Restaurant	Toko Nelly Snack	Jl. Pramuka No.20
+-6.96694	109.05772	10	Shop	Sultan Accessories	Jl. Raya Tim
+-6.96694	109.05865	50	Other places	Madu Erpah	Jalan Raya Barat 54
+-6.96695	109.03322	12	Bank	Bank Jateng Cabang Jatibarang	Jatibarang Brebes
+-6.96695	109.05082	37	Other places	Kali Kemiri (vattendrag i Indonesien, Jawa Tengah, lat -6,97, long 109	Brebes
+-6.96698	109.04032	17	School	LPK Yolsimhee Education	Jl Raya Klampis, RT.01
+-6.96701	109.05881	33	Other places	FIFGROUP - Brebes	Jl. Jatibarang - Slawi
+-6.96702	109.03524	66	Other places	Perumahan Sedoyokonco Jatibarang Brebes	Jl. Raya
+-6.96703	109.05926	53	Mosque	Masjid Jamie Darussalam	Jalan Ketanggungan 3
+-6.96703	109.05952	51	Other places	GBKP sektor Jatibarang-Indramayu	Jl. Sojar
+-6.96704	109.03362	20	Restaurant	Warung Sate Cempe Karunia	Brebes
+-6.96704	109.03915	45	Other places	NET471	RT.04/RW.02
+-6.96704	109.05817	31	Restaurant	Warung Bakso Prima Sari	Jl. Raya Tim. No.55
+-6.96705	109.03772	52	Other places	SD Negeri Siasem 02	Jl.H.Dulloh No.01
+-6.96709	109.04543	2	School	Lembaga Kursus dan Pelatihan Trimulya	Jl. Raya Barat Jatibarang No.17 KM 1, RW.5
+-6.96710	109.03745	3	Pharmacy	Apotek Ajwa	Jl. Ketanggungan - Slawi, RT.05/RW.02
+-6.96711	109.05846	23	Shop	Toko Cinta Damai	Jl. Raya Tim. No.33
+-6.96712	109.03528	18	Hotel	Griya satria pesona alamanda	jl.raya Klampis Jatibarang
+-6.96713	109.05647	5	Shop	SRP Cell	Jl. Pramuka No.18
+-6.96715	109.05460	52	Other places	Pesona Tengguli Ofc	Jl. K.H. Abdul Karim No.7, Karangayu, Tengguli, Kec. Tj., Ka
+-6.96715	109.05643	31	Beauty and barber	Maia Salon Brebes	Jl. Pramuka No.16
+-6.96719	109.05830	-19	Indomaret	Indomaret	Jalan Raya Tim. Penumbukan Jatibarang Lor Brebes
+-6.96722	109.05939	7	Restaurant	D'Top	Jl. Raya Tim. No.58 , Kel
+-6.96725	109.05647	47	Shop	Technology Celuller	Jl. Pramuka Desa No.15
+-6.96728	109.05875	30	Other places	AZIZ CELL Jatibarang	Jalan Raya Timur 49
+-6.96730	109.05898	24	School	PAUD Roudlotul Ilmi	Jalan Raya Timur
+-6.96730	109.05902	4	Restaurant	Mie ayam ceker bang sultan	Jl. Raya Tim. No.159 B
+-6.96730	109.05903	31	Car and motorbike	Sumber Agung Tehnik	Jl. Raya Tim. No.159
+-6.96731	109.03496	61	Other places	Perumahan GRIYA SATRIA Pesona Alamanda	kulon pasar klmpis/ barat, pasar klmpis
+-6.96731	109.05109	26	Mosque	Masjid Al-Azhar	Brebes
+-6.96731	109.05634	8	Shop	Irma Phone	Jl. Pramuka
+-6.96731	109.05981	3	Bank	BCA KCP Jatibarang	Jl. Raya Barat Jatibarang No.Timur RT06, RW.02
+-6.96732	109.05643	5	Restaurant	Warung Makan Mba Nanah	Jl. Pramuka
+-6.96733	109.05611	25	School	Mi Asy Syafiiyyah	Jatibarang Kidul, Jatibarang DukuhTuri
+-6.96735	109.05951	7	Bank	Bank BRI Jatibarang 1	No Jl. Raya Tim. No.1
+-6.96745	109.06187	16	Sport	Agrowisata Besaran Hijau	Jl. KH. Syahroni No.37
+-6.96746	109.03741	32	Restaurant	Ayam kurcacil	Klampis Jatibarang Brebes
+-6.96751	109.06441	32	Government office	Kantor Urusan KTP and KK Kecamatan Jatibarang	Jl. Jatibarang - Slawi No.7
+-6.96754	109.06022	30	Cafe	Warnet Chelsea	Jl. Raya Tim. No.112
+-6.96759	109.06003	27	Shop	Vibby Fashion Jatibarang	Jalan Raya Timur 61
+-6.96763	109.06075	57	Beauty and barber	Pangkas Rambut Saballa	Brebes
+-6.96768	109.06187	24	Cafe	Kopi Sang.Kala	Brebes
+-6.96775	109.06123	49	Other places	PG jatibarang	Jatibarang Kidul -brebes
+-6.96777	109.06155	8	Restaurant	Seafood Nasi Uduk 5 Yuni Jaya	Jl. Raya Tim. No.1
+-6.96783	109.06198	30	Other places	Pabrik Gula Jatibarang	Jalan Raya Timur Jatibarang
+-6.96784	109.06558	32	Other places	MTs Asy-Syafi'iyyah	Jl. Raya Tim
+-6.96787	109.02780	61	Other places	Toko 99 Boni	Jl. Raya Karangsembung No.2
+-6.96791	109.06174	6	Cafe	Cerobong Cafe and Resto	Jl. Raya Tim. No.50
+-6.96797	109.05437	25	School	TK Muslimat NU Jakid	Jln KH Fatkhurozak Jatibarang kidul
+-6.96802	109.06384	56	Car and motorbike	Busi Motor	Jl. Jatibarang - Slawi
+-6.96804	109.06501	16	School	SMP Negeri 2 Jatibarang	Brebes
+-6.96807	109.06432	24	Government office	Kantor Kecamatan Jatibarang	Jalan Raya Timur 17
+-6.96807	109.06649	4	Hotel	Ana hotel	Brebes
+-6.96808	109.05434	52	Other places	Taman Baca Al Bajri	Jl. Al Bajri
+-6.96808	109.05645	34	Beauty and barber	Salon Yuli	Jl. Pramuka Kelurahan No.3
+-6.96809	109.05624	65	Health	Griya Terapi Elkayyis	Brebes
+-6.96810	109.09867	41	School	LPK Hangguk Nippon Cabang Slawi	post kode 52451, Gedung NU, Jln Raya Slawi-Jatibarang belaka
+-6.96813	109.06628	40	Other places	Kantor Pos Jatibarang	Jl. Raya Tim. No.145
+-6.96816	109.06253	25	Mosque	Masjid Baitul Muttaqin	Jl. Abimanyu No.34
+-6.96821	109.05432	50	Other places	Majlis Ta'lim Tarbiyatul Quran	Jl. Al Bajri
+-6.96823	109.06626	4	Restaurant	Rumah Makan Padang Selera Kita	Jl. Jatibarang - Slawi No.143
+-6.96823	109.06731	48	Other places	PT PLN Persero Rayon Jatibarang	Brebes
+-6.96827	109.02784	5	Pharmacy	Apotek Bregas Waras	Jl. Raya Karangsembung
+-6.96830	109.06940	21	Shop	Bengkel Sumber Agung	Bengkel Las Bubut Korter
+-6.96843	109.06680	36	Restaurant	Angkringan Mbah Amad	Jl. Ketanggungan - Slawi No.19-17
+-6.96844	109.05957	34	Other places	Western Union	Jl Raya Timur No 37, Jatibarang Lor
+-6.96847	109.06936	6	Hospital	RS Bhakti Asih	Jl. Raya Tim. No.98
+-6.96848	109.05728	72	Other places	Berkah abadi jaya Gold	Cikeusal kidul
+-6.96848	109.06722	58	Other places	Lapangan Sepak Bola Pabrit Gula Jatibarang	Jl. Ketanggungan - Slawi
+-6.96855	109.07034	20	Restaurant	Rumah Makan Intan	Jalan Jatibarang - Slawi, Jatibarang
+-6.96857	109.06858	22	Restaurant	Warung Sate Jembar	Jalan Raya Provinsi No.Kelurahan Jatibarang kidul Rt 04 Rw 1
+-6.96864	109.07056	8	Shop	Toko Aneka Electric	Jl. Raya Jatibarang
+-6.96864	109.07074	7	Bank	Primkoveri 19 Brebes	Jalan Raya Jatibarang 1
+-6.96865	109.07065	48	Other places	ROHIS SMA N 1 Jatibarang	Jalan raya Karanglo, Tegalwulung, Jatibarang
+-6.96870	109.05650	52	Other places	Howie Speed	Jalan Pramuka 36
+-6.96876	109.07126	11	School	SMK Andalusia Jatibarang Brebes	Jl. Karanglo, Tegalwulung, Kec. Jatibarang, Kab. Brebes
+-6.96878	109.07205	40	Restaurant	Warung Makan Sayur Asem Mbk Diut	Jl. Jatibarang - Slawi No.19
+-6.96885	109.07117	42	Beauty and barber	AH-Clinic Skin Care	Jalan Raya Timur
+-6.96885	109.07207	25	Restaurant	Rumah Makan Mba Diut	Jl. Jatibarang - Slawi
+-6.96891	109.07076	40	Bank	BPR Jatibarang Sediaguna. PT	Jalan Raya Timur 9
+-6.96892	109.02797	26	Car and motorbike	S&M Auto Service	Jl. Raya Karangsembung
+-6.96904	109.09856	51	Other places	bogelbogs galeri	Jl. Hayam Wuruk No.1 . Rt.01, RT.01/RW.03
+-6.96906	109.07158	64	Other places	Rekrutmen Miss Cimory	Jatibarang Kidul
+-6.96937	109.04266	5	Mosque	Masjid Uswatun Hasanah	Jalan Dukuh Maja, Songgom, Sawah, Dukuhmaja
+-6.96939	109.07989	63	Other places	Gudang jagung	Jl. Jatibarang - Slawi No.19
+-6.96939	109.09762	28	Car and motorbike	Wahyu Yamaha Sip Slawi	Tegal
+-6.96942	109.09751	9	Shop	Toko Citra Prima Niaga	Jl. Jatibarang - Slawi No.4
+-6.96943	109.09332	3	School	Politeknik Baja Tegal	Jl. Raya Dukuhwaru Jl. Jatibarang - Slawi No.KM, RW.7
+-6.96949	109.05484	36	Shop	QuinZa Cell	Brebes
+-6.96949	109.09601	28	Government office	Kantor Camat Dukuh Waru	Tegal
+-6.96953	109.09859	24	School	SD Negeri Dukuhwaru 01	Jl. Hayam Wuruk No.1, RT.1/RW.3
+-6.96955	109.09740	59	Beauty and barber	Safwa Beauty Care	Tegal
+-6.96958	109.05633	8	Restaurant	Kedai Bandung Neng AYRA	Jalan Pramuka 2
+-6.96961	109.08958	44	Beauty and barber	Lela Salon	Jalan Raya Jati Barang-Brebes Jatibarang Jatibarang Lor Kec
+-6.96962	109.09767	73	Beauty and barber	Mega Beauty Salon	Tegal
+-6.96965	109.05643	39	Car and motorbike	Rachma Motor	Brebes
+-6.96965	109.07996	21	Sport	AMEL Studio Creative	Jl. Raya Slawi Jatibarang Km.4
+-6.96969	109.08946	27	Restaurant	D'Licious	Tegal
+-6.96969	109.09579	1	School	SMK BP Dukuhwaru	Jl. Raya Barat Jatibarang
+-6.96971	109.09775	72	Other places	Ravantiq	24QF+69Q Pedagangan, Kabupaten Tegal, Jawa Tengah
+-6.96972	109.09722	38	Other places	Kali Bulu (vattendrag i Indonesien, Jawa Tengah, lat -6,97, long 109,1	Tegal
+-6.96973	109.09621	28	Other places	Puskesmas Dukuhwaru	Jalan Slawi Jati Barang
+-6.96974	109.08862	26	Car and motorbike	Bengkel Alwi motor	Jalan Raya Dukuhwaru 1
+-6.96974	109.08862	32	Car and motorbike	Bengkel TRS Motor	Desa , kalisoka kec.dukuwaru jl.raya kalisoka rt1 rw2 sampin
+-6.96977	109.08561	25	Car and motorbike	Racing PokoNyang Motor - RPM	Jalan Raya Slawi 61
+-6.96978	109.09853	38	Beauty and barber	Drw SkinCare Slawi-Tegal	Jl raya slawi
+-6.96978	109.09853	53	Other places	Ambalan Anggawana SMK BP Dukuhwau	Jl. Raya Barat, Dukuhwaru, Keplik, Dukuhwaru, Tegal, Jawa Te
+-6.96980	109.05640	19	Mosque	Masjid Al Mujahidin Jatibarang	Jl. Mujahidin - Jatibarang No.27
+-6.96984	109.08641	18	Minimarket	Toko Besi Arifin Putra Bas	8f8d89c8d9a356d
+-6.96990	109.05621	32	Beauty and barber	Central Barbershop	Jl. Pramuka
+-6.96993	109.08877	41	Other places	Balai Desa Blubuk	Desa Blubuk Kec. Dukuhwaru Kab. Tegal Provinsi Jawa Tengah
+-6.96998	109.05579	72	Other places	Al Latief Printing	Jl. Pramuka No.6, RT.03/RW.05
+-6.97000	109.04972	41	Other places	Kali Suro	Brebes
+-6.97013	109.02811	28	School	Pondok Pesantren Alfalah Salafiyah Jatirokeh Songgom	Jl. Raya Karangsembung Jatirokeh
+-6.97019	109.09673	43	Other places	Lapangan Dukuhwaru	Tegal
+-6.97022	109.06236	47	Restaurant	Nasi Goreng 99	Jalan Abimanyu 34
+-6.97022	109.09994	57	Car and motorbike	Planet Ban Raya Adiwerna Tembok Banjaran	Jalan Raya Slawi 1
+-6.97024	109.07945	40	Other places	Smk Saka Medika Dukuhwaru	DESA SELAPURA KEC. DUKUHWARU
+-6.97033	109.05804	35	Shop	Rere Kreatif	Jalan Masjid Al Mujahidin Rt03/Rw04
+-6.97034	109.09629	53	Other places	Polsek Dukuhwaru	JL Raya Dukuhwaru, Dukuhwaru
+-6.97036	109.09596	40	Other places	Rumah cantik penny mini drwskincare	Jl.Raya Jatibarang-Dukuhwaru Kec.Dukuhwaru Kab.tegal (belaka
+-6.97038	109.05620	35	Shop	Sohib Parfum	Jl. Pramuka No.Kelurahan
+-6.97039	109.05545	43	Other places	JAYADHI Multimedia	Jl. Pramuka Kavling Maryudin Indah No.38 RT 05, RT.05/RW.5
+-6.97054	109.05614	47	Shop	Toko H. M. Sultan	Jl. Pramuka No.85
+-6.97061	109.08875	41	School	SD Negeri Blubuk 01	Jl. Gunung Slamet
+-6.97065	109.09984	54	Other places	Stokis HCS	Jalan Abimanyu 20
+-6.97076	109.06231	23	School	TK Ananda Mandiri	Jl. Abimayu
+-6.97077	109.09669	22	Government office	Kantor Kecamatan Dukuhwaru	Jl. Raya Dukuhwaru No.1
+-6.97083	109.05582	41	Other places	Balai Desa Jatibarang Kidul	Brebes
+-6.97092	109.06136	19	Sport	PSHT cabang kabupaten Brebes	Jl. K.H Abu Hasan RT 003/001 ds. Kertasinduyasa\n kec. Jatib
+-6.97103	109.05876	17	Cafe	Kedai H Milk	Jalan Masjid al Mujahidin 15
+-6.97105	109.05919	27	School	TK Yammba	Brebes
+-6.97139	109.06277	38	Other places	Kali Krupak	Brebes
+-6.97146	109.05603	62	Other places	dr. Fahmi	Brebes
+-6.97168	109.05594	6	Minimarket	Toko Sumber Makmur	Jl. Pramuka
+-6.97180	109.08883	5	Mosque	Masjid Amanah	JL. Desa Jl. Gn. Kawi, RT.06/RW.01
+-6.97185	109.02714	28	Other places	Percetakan Risalah Awwal	jalan raya karangsembung
+-6.97187	109.05599	28	Shop	Langgeng jaya	jl pramuka selatan
+-6.97187	109.05599	53	Other places	Naturaworld Brebes	Jalan Pramuka H/8
+-6.97191	109.05868	59	Car and motorbike	Planet Ban Raya Barat Jatibarang Kidul	Jalan Raya Barat 10
+-6.97193	109.02740	2	Minimarket	Toko Zaemah	Jl. Raya Karangsembung
+-6.97195	109.02721	12	Shop	Foto Copy Unicom	Jl. Raya Karangsembung
+-6.97201	109.05547	16	Hotel	Jati Unggul Permai	Jl. Pramuka
+-6.97206	109.06161	23	School	MA Asy-Syafi'iyyah Jatibarang Brebes	Jalan Abimanyu 34
+-6.97220	109.02789	40	Other places	Jasa Listrik dan Elektronik	rt 01 rw 03,nomor 27
+-6.97228	109.06199	30	Mosque	Musholla Baitussalamah	Jl. Masjid Al Mujahidin No.26
+-6.97265	109.05608	17	School	SMP Negeri 1 Jatibarang	Jalan Raya Selatan, Jatibarang, RT. 04 RW. 05
+-6.97312	109.06981	42	Other places	Desa Karanglo	desa karanglo jatibarang brebes
+-6.97320	109.09702	8	School	SMA Negeri 1 Dukuhwaru	Jl. Pramuka No.48
+-6.97329	109.01115	29	Other places	SMP Negeri 1 Songgom	Jl. Raya Wanacala - Songgom
+-6.97330	109.09730	13	School	Paseban Agung Sadar Murni	Jalan Dukuhwaru 29
+-6.97335	109.06987	43	Other places	Desa Karanglo Jt Barang. Brebes	Brebes
+-6.97336	109.08926	35	Restaurant	Mie Ayam Darsono	Tegal
+-6.97367	109.02669	16	Mosque	Masjid Jami' Nurul Huda	Jl. Nurul Huda No.37
+-6.97372	109.05463	32	Other places	Ponpes Darussalam Jatibarang Brebes	Jalan Pramuka 110
+-6.97372	109.05552	71	Other places	Darussalam Group Jatibarang	Ponpes Darussalam Jatibarang Brebes
+-6.97372	109.05555	39	Other places	Pondok Pesantren Darussalam	Jl. Margasari - Jatibarang No.9
+-6.97376	109.05592	32	Other places	SMK Pusponegoro	Jl. Pramuka No.85
+-6.97378	109.02634	68	Other places	Undangan murah tegal brebes	Belakang Masjid Jl. Nurul Huda, RT.02/RW.04
+-6.97423	109.08925	39	Other places	Rental mobil whiwhie	Jalan Gunung Slamet 10
+-6.97432	109.08965	5	Mosque	Masjid Al Istiqomah	Jl. Gunung Slamet No.10
+-6.97445	109.02802	34	Mosque	Masjid Lama	Karangsembung
+-6.97463	109.02716	12	Government office	Balai Desa Karang Sembung	Jalan Tanggalok
+-6.97481	109.06224	27	School	TK Yammba	Brebes
+-6.97493	109.06196	5	School	SD Islam Terpadu Yamba Jatibarang	Jl. Abimanyu No.16
+-6.97504	109.02374	52	Car and motorbike	Bengkel Karsid Volkswagen	Brebes
+-6.97521	109.08953	40	Other places	Balai Desa Blubuk	Desa Blubuk Kec. Dukuhwaru Kab. Tegal Provinsi Jawa Tengah
+-6.97534	109.07310	33	School	SD N Selapura	Tegal
+-6.97544	109.08957	8	School	SD Negeri Blubuk 04	Jl. Gunung Slamet
+-6.97583	109.06635	37	Government office	Makam Syekh Abdurahman Alzamzami Al-Maghribi	Unnamed Road
+-6.97590	109.08480	63	Other places	Rayya Farm	Tegal
+-6.97601	109.05619	12	Hotel	Griya Satria Jatibarang Kidul	Brebes
+-6.97612	109.05534	1	Shop	Ud.Kharisma Meubel Dan Matrial	Jalan Pramuka
+-6.97642	109.06347	46	Other places	Perumahan Jatibarang Indah Kab Brebes	Brebes
+-6.97643	109.02676	6	School	SDN Karang Sembung 03	Jalan Raya
+-6.97651	109.06203	53	Other places	JTB PRO sound & tenda	Perumahan Arba'a residence Blok D no 18 Jatibarang kidul
+-6.97657	109.06351	47	Restaurant	Loker Miss Cimory	Jalan Jati Barang 2
+-6.97658	109.06332	70	Other places	Mamah Abrina	Jalan Jatibarang Kidul 3
+-6.97679	109.05686	10	Hotel	Perumahan Arba'a Jatibarang	Brebes
+-6.97715	109.07597	16	Mosque	Musholla At-Taqwa	Selapura Dukuhwaru Tegal
+-6.97814	109.04330	27	Government office	Balai Desa Dukuhmaja	Desa
+-6.97823	109.06459	20	Shop	Amshr Store	Jl. Raya Randusari No.50
+-6.97922	109.06853	39	Travel	Syafran Travel	pesarean
+-6.97944	109.05521	5	Restaurant	Warung Pemancingan Sinok Sithong	Jl. Margasari - Jatibarang No.KM.1
+-6.97975	109.02623	45	Other places	Mutiara Salbi	Karang Sembung, Songgom, Brebes
+-6.98043	109.05527	52	Other places	Tanilokal	Jalan Amangkurat 1
+-6.98058	109.08678	14	School	SD Negeri Blubuk 05	Jalan Gunung Ceremai 14
+-6.98283	109.00554	20	Cafe	Wanatawang	Wanatawang
+-6.98284	109.01874	21	Government office	Dukuh Limbangan Karangsembung Kecamatan Songgom	Brebes
+-6.98377	109.09047	33	Shop	UD Alam Jaya	Jl. Gunung Slamet No.59
+-6.98428	109.01501	45	Other places	Balai Desa Wanatawang	Brebes
+-6.98434	109.01495	20	School	SD Negeri Wanatawang 04	Brebes
+-6.98465	109.05483	50	Other places	Kebun Pembibitan CV Argopundi Lestari	Jl. Margasari - Jatibarang
+-6.98491	109.06590	34	Restaurant	Bebek Sungkem Surki	Tegal
+-6.98526	109.00233	40	Other places	Kali Kluwut	Brebes
+-6.98777	109.06633	-19	Indomaret	Indomaret Surokidul	Jl. Raya Randusari No.36
+-6.98805	109.06633	41	Other places	Nova Gorden	Tegal
+-6.98828	109.01743	14	Hotel	Karang Binangun	songgom
+-6.98829	109.06616	5	School	SDN Surokidul 02	Jl. Raya Randusari No.36
+-6.98881	109.06686	44	Other places	Desa surokidul	surokidul
+-6.98883	109.06733	41	Other places	Ela Percetakan	Ela Percetakan
+-6.98886	109.06615	45	Restaurant	Punokawan Chicken & Burger Surokidul	Tegal
+-6.98979	109.06718	69	Other places	Warek Brush	Tegal
+-6.99002	109.02654	41	Other places	Pondok Pesantren Salafiyah Al Falah Jatirokeh-Songgom-Brebes	Brebes
+-6.99005	109.06644	27	Mosque	Masjid Jami	Jl. Raya Randusari No.36
+-6.99016	109.06583	11	School	Yayasan Islam Miftahul Ulum	Randu Sari, Jalan P. Diponegoro 43
+-6.99027	109.06567	30	Shop	Meldut Boba	Jalan Randusari 12
+-6.99062	109.09265	62	Other places	Warteg AYU	Jl. Dukuhdamu
+-6.99064	109.09283	14	Restaurant	Warteg Ayu	Krasak
+-6.99076	109.02648	29	Other places	Ponpes Al Falah Modern	Jatirokeh kec Songgom
+-6.99078	109.01708	14	Hotel	Karang Binangun	songgom
+-6.99081	109.06524	2	Car and motorbike	NAGA MAS MOTOR Bumiharja	Jl. Garuda, Tambak, Kedokan Sayang, Kec. Tarub, Kabupaten Te
+-6.99086	109.02666	31	Other places	YPPM Al Falah	Jalan Taman Makam Pahlawan No. 01 Jatirokeh Songgom
+-6.99101	109.07006	38	Hotel	Karanglo	Brebes
+-6.99110	109.09332	2	Cafe	D'lila Milk & Coffee	Gumayun, Dukuhwaru, Gumayun, Kalisapu, Kec. Slawi, Tegal
+-6.99127	109.09852	36	Travel	CV TRANS Wisata	Griya Kabunan Asri 2 Blok D 80, Rt 05 Rw 07 Desa Kabunan Kec
+-6.99140	109.01771	36	Government office	Keluarga Cemera	songgom brebes
+-6.99152	109.06609	35	Shop	Toko Kenzo	Tegal
+-6.99174	109.06701	24	School	SMP Negeri 5 Satu Atap Bumijawa	Jl. Dukuh Sawangan KM.12 Sigedong Kec. Bumijawa Kab. Tegal
+-6.99182	109.02835	45	Other places	SMK Al Falah Songgom	Jalan Taman Makam Pahlawan 1
+-6.99223	109.01926	31	Mosque	Musholah Baitul Muslimin	Jl. Jatirokeh
+-6.99230	109.07471	22	School	LPI MIFTAHUL ULUM Randusari RW 06	Randusari,Pagerbarang
+-6.99244	109.02862	46	Other places	SMA Empat Lima	Jalan Taman Makam Pahlawan 1
+-6.99252	109.02126	38	Other places	Majlis Talim Al Ibrahim	Jatirokeh, Songgom
+-6.99261	109.06463	9	Shop	Jidin Muebel	Gang Merpati RT.02/RW.02, Gg. Merpati No.2, RT.02/RW.02
+-6.99267	109.02214	28	Sport	Abang Express	Blok Dukuh No.18, RT.01/RW.02
+-6.99278	109.00054	42	Other places	Kali Banteng (vattendrag i Indonesien, lat -6,99, long 109,00)	Brebes
+-6.99288	109.02464	22	School	SD Negeri Jatirokeh 1	Brebes
+-6.99311	109.04398	23	Shop	Griya Yanti	Jl. KH. Umar No.1, Kedungsugih, RT.04/RW.04
+-6.99319	109.00621	19	Shop	Toko Mebel Bang Ipul dan Elektronik	Brebes
+-6.99331	109.02781	2	School	SMK Al Falah Jatirokeh	Jalan Taman Makam Pahlawan 1
+-6.99345	109.02427	14	Shop	Wijaya RN Group Distributor Plafon PVC & Baja Ringan	Brebes
+-6.99346	109.02442	9	Government office	Balaidesa Jatirokeh	Jl. Kertaharja
+-6.99351	109.02425	38	Car and motorbike	Pos Nagamas Jatirokeh	nagamas motor
+-6.99361	109.02389	41	Other places	Kali Wayang	Brebes
+-6.99362	109.04381	55	Other places	Gani Farm	kedungsugih
+-6.99374	109.08487	52	Other places	Ahmad Honda Motor	jl slaranglor raya
+-6.99377	109.00871	72	Other places	Distributor Madu Magastrol Forte	Jati Rokeh Wetan, Jatirokeh
+-6.99387	109.06795	66	Other places	Fazatun Nikmah	Jalan Dukuh Dua 9
+-6.99389	109.02431	40	Other places	Smk Bhakti Utama NU	Jatirokeh - Songgom
+-6.99396	109.02485	5	School	Ponpes Al Falah Sofwaniyah	Jalan Jembatan Pager Ayu
+-6.99399	109.06899	43	Other places	Desa Karanglo Jt Barang. Brebes	Brebes
+-6.99405	109.00997	72	Car and motorbike	Masando Tech Motor	Jl. Jatirokeh Jl.Dukuhpayung, RT.01/RW.05
+-6.99428	109.01368	28	Other places	Les baca Ahe Jatirokeh	Jl. Jatirokeh
+-6.99456	109.01200	28	Restaurant	Warung Lesehan Mbak Tuti Mulyati	Jalan
+-6.99474	109.02174	25	Mosque	Masjid Besar Baitussajidin	Brebes
+-6.99475	109.02087	47	Restaurant	RM. Aizzy	Jatirokeh, RT 3 RW 3, Songgom
+-6.99477	109.02005	53	Other places	Rey Florist.id by Elhen	Jatirokeh Blok Pasar RT 2 RW 3
+-6.99485	109.06570	27	Government office	Balai Desa Randu Sari	Tegal
+-6.99492	109.02147	23	Shop	Pasar Jatirokeh	Brebes
+-6.99493	109.05602	52	Other places	POLSEK Pagerbarang	Pagerbarang
+-6.99502	109.02151	4	Bank	Bank BRI	Jl. Jatirokeh No.29, RT.4/RW.2
+-6.99505	109.02294	61	Other places	Bimbel Les MURIKA - Unit Jatirokeh	Jati Rokeh Wetan, Jatirokeh, Kec. Songgom, Kabupaten Brebes
+-6.99507	109.02248	28	Shop	Griya Fdua Sport	Jalan Faishol
+-6.99507	109.04539	46	Other places	Rokhim Computer Lenggor	Tegal
+-6.99510	109.04536	9	Mosque	Masjid Jami Al Ikhlas	Lenggor, Kertaharja
+-6.99518	109.03867	53	Beauty and barber	Vivi Poto Copy & Salon	Kertaharja Pagerbarang
+-6.99528	109.02282	24	Mosque	Musholla Baituttaqwa	Jl. Jatirokeh No.24
+-6.99556	109.03669	5	Minimarket	Toko Sembako MANDIRI	JL. Raya Kertaharja- Jatirokeh ( Dukuh Mingkrik ) Desa Kerta
+-6.99568	109.06545	39	Restaurant	UMart Cafe	Tegal
+-6.99632	109.06570	7	Restaurant	Ayam bakar Mba Diyan	Jalan Raya
+-6.99633	109.02071	1	Hospital	Puskesmas Jatirokeh	Jatirokeh, Songgom
+-6.99649	109.02038	46	Other places	Sagseg Design and Printing	Jln No.71, RT./RW:/RW.002/003
+-6.99673	109.06565	21	School	LPI MIFTAHUL ULUM Randusari RW 06	Randusari,Pagerbarang
+-6.99681	109.06592	39	Other places	Cahaya Makmur	Tegal
+-6.99685	109.02043	37	School	Uptd Pendidikan Kecamatan Songgom	Jln. Raya Jatirokeh - Songgom
+-6.99692	109.02015	12	School	SMPN 2 Songgom	Jalan
+-6.99700	109.06699	42	School	SDN Randusari 04	Tegal
+-6.99728	109.01969	15	Government office	Kantor Kecamatan Songgom	Jl. Raya Jatirokeh Songgom No.119
+-6.99761	109.01961	19	Government office	Panwaslu Kecamatan Songgom	Jalan Raya Jati Rokeh 70
+-6.99835	109.06568	8	Restaurant	Sate Blengong Pak Glowor	Jl. Raya Randusari No.184
+-6.99873	109.01874	27	Other places	Polsek Songgom	Brebes
+-6.99929	109.04239	25	Shop	Fitris Jaya	Jalan Kertaharja, RT 07 RW 01 Kertaharja
+-6.99964	109.01799	65	Beauty and barber	Pangkas Rambut Mas Bro 33	Jl. Raya Jatirokeh Jatirokeh selatan, polsek

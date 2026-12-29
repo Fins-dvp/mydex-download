@@ -1,0 +1,707 @@
+-7.60069	110.56299	29	Restaurant	Kedai Mbok Ni	Jatirejo, RT.02/RW.01
+-7.60124	110.59915	10	Sport	Jersey printing klaten	Beji, RT.06/RW.02
+-7.60177	110.50293	19	Church	Media Rohani Parakletos	HONGGOYUDO KM .1
+-7.60300	110.51919	9	Shop	Nugie Bonsai Garden	Jalan Gentan-Suden, Dukuh Jl. Gentan, RT.24/RW.10
+-7.60337	110.59490	16	Restaurant	Pasar Bono	Klaten
+-7.60382	110.58132	42	Other places	Kaki Merapi	
+-7.60389	110.59550	66	Other places	Pupuk Organik Klaten	Tlogowono, Bono
+-7.60449	110.57617	31	Shop	perabot pomah	RT.01/RW.01
+-7.60472	110.53165	41	Other places	Kali Manggal	
+-7.60515	110.56655	21	Restaurant	Istana Jamur Tiram	jl Shakinah ,Gg, Istiqomah , Sedayu
+-7.60541	110.57871	40	Restaurant	Arjo	Pasar Pomah Adegan No. 38, JL. Pomah-Jatinom, Pomah, Tulung
+-7.60543	110.55201	28	Mosque	Masjid Al Mubarok Desa Jogobayan	Klaten
+-7.60569	110.56654	60	Other places	Produksi Bata Merah Sedayu	RT.04/RW.03
+-7.60583	110.55888	39	Other places	Kali Sabrang (vattendrag)	Klaten
+-7.60608	110.50047	49	Other places	Yayasan Darul Ihsan Al-Qur'aniy	jln Remeng kidul
+-7.60611	110.57490	16	Mosque	Masjid Al-Huda	Jl. Raya Jatinom-Mundu
+-7.60631	110.59462	42	Other places	SA CCTV online klaten	GADING WETAN,BONO,TULUNG
+-7.60652	110.50628	37	School	SDN 3 Tlogowatu	Sumberejo
+-7.60726	110.54088	32	Other places	Puskesmas Tamansari Boyolali	Wonodadi,Karangayar,Tamansari
+-7.60790	110.50706	39	Beauty and barber	Victor Barbershop	tlogowatu,kec.kemalang,kab.klaten
+-7.60819	110.58096	55	Other places	Gapura Randusari	Klaten
+-7.60822	110.50723	46	Other places	Bambu Nusantara	kemalang kemalang klaten
+-7.60822	110.50729	10	Cafe	Lantana Coffee Sapuangin	Lantana Coffee Sapuangin, Canguk, Tegalmulyo, Kemalang, Klat
+-7.60842	110.50628	9	Minimarket	GP Mart	8f8d8c10d71b2ec
+-7.60880	110.50581	31	Restaurant	Lesehan Mbak Elin Surowono	Jl. Surowono - Kaliwuluh Jl. Surowono
+-7.60926	110.54227	9	Place of worship	Pura Bhuana Puja	Wonodadi, Karanganyar, Tamansari, Boyolali
+-7.60930	110.52782	68	Travel	Karysma Nusantara Tour Travel	Jl. Poros Lampar
+-7.60963	110.54522	32	Shop	Koplo Net	Jl. Tagunggede
+-7.60992	110.52200	8	Restaurant	Kedai Wahyu Barokah 313	Jalan Poros
+-7.61001	110.57561	18	Shop	Makro mebel&elektronik jatinom	ruko Tangkilan, jatinom ,Klaten ,Jawa tengah
+-7.61014	110.57906	10	Restaurant	Fery's Bakery	Jl. Mundu - Jatinom
+-7.61131	110.55540	22	Government office	Kantor Desa Kayumas	Jalan Pasar Desa Kayumas
+-7.61155	110.52159	18	Restaurant	Pusat Pupuk Nasa	mlambong, sruni, musuk
+-7.61158	110.55547	67	Other places	Aura Mekar	Jl. Raya Kayumas - Jiwan
+-7.61161	110.55526	15	Hospital	Puskesmas Kayumas	Klaten
+-7.61164	110.50735	29	Cafe	Bakpia 701	Kepurun Manisrenggo Klaten
+-7.61170	110.58001	9	Cafe	Warmil	Jl. Raya Jatinom-Mundu
+-7.61217	110.59676	4	Restaurant	Toko Afia	8f8d8c104d186b6
+-7.61229	110.50529	50	Car and motorbike	Ngerayap garage	lorBumiharjo, Jl. Surowono
+-7.61332	110.58148	46	Clinic	Praktek Dokter Gigi Ambar Winahyu	Jl. Raya Jatinom - Mundu, Gentan, RT.017/RW.008
+-7.61352	110.59537	15	Government office	Balai Desa Kiringan	Klaten
+-7.61516	110.50086	36	Restaurant	Soto Mbok Marmo	Bumiharjo
+-7.61529	110.56422	37	Other places	Pop88advertising&printing	RT.23/RW.08
+-7.61609	110.57233	39	Shop	Bu Wartini Soco Kulon Meubel	Jl. Socokulon
+-7.61632	110.55098	21	Hotel	Jurang Porong	Klaten
+-7.61719	110.51200	52	Other places	Sontani Farm	Rt12 RW 06 Dk.Tangkil,Ds.Tangkil
+-7.61823	110.59113	32	Other places	Jombor,krajan	Jombor,krajan
+-7.61845	110.50336	34	School	SDN 1 Bumiharjo	Bumiharjo
+-7.61851	110.52664	36	Mosque	MASJID AL FATTAH Miliran Lampar	Lampar
+-7.61970	110.57118	21	Sport	Lapangan Socokangsi	Jl. Kayumas - Jatinom
+-7.61970	110.58874	24	Travel	Regasta Trans	Tasgasding, Krajan, Jatinom
+-7.62030	110.57146	5	Shop	Azzam Cell Socokangsi BRILINK	Jl. Kayumas - Jatinom
+-7.62103	110.59081	27	Government office	Kantor Lurah Krajan	Klaten
+-7.62188	110.53237	14	Minimarket	Awan Bf Klaten	Tanjung sari lampar boyolali
+-7.62188	110.59167	39	Sport	Whizbaby Garage	Dorowati, Krajan, Jatinom, Klaten
+-7.62190	110.59599	4	School	SMK Muhammadiyah 2 Jatinom	Jl.Krajan NO.2 Jatinom
+-7.62222	110.58583	37	Other places	Kali Soka (vattendrag i Indonesien, Jawa Tengah, lat -7,62, long 110,5	Klaten
+-7.62277	110.52907	25	Minimarket	Awan Bf Klaten	Tanjung sari lampar boyolali
+-7.62360	110.59710	54	Other places	Smks Muhammadiyah 1 Jatinom	Klaten
+-7.62416	110.55321	25	Restaurant	Pasar Gedang Temuireng	Unnamed Road
+-7.62439	110.58031	34	Restaurant	Toko Kelontong Mbak Nunuk	8f8d8c1237a3004
+-7.62450	110.50034	53	Other places	Keindahan Alam Pedesaan - ASRI	Dusun Deles Desa Sidorejo
+-7.62450	110.50034	64	Other places	Hiburan Keluarga BNG	Deles Sidorejo Kemalang
+-7.62484	110.54663	2	School	SD Negeri 1 Bandungan	Bandungan, Bandungan, Jatinom`
+-7.62495	110.50089	27	Mosque	Masjid Kalimosodo	Bumiharjo
+-7.62537	110.55554	43	Other places	Lapangan Temuireng	Klaten
+-7.62577	110.57285	65	Other places	Ferdiska Musik	Karang Salam, Glagah, Jatinom, Klaten
+-7.62604	110.51849	34	School	TK Pertiwi Tangkil	Jl. Surowono
+-7.62641	110.59486	4	School	MTs Negeri 7 Klaten	Jalan Tasgading
+-7.62659	110.59147	30	Other places	SMK Muhammadiyah 2 Jatinom	Jalan Raya Jatinom 2
+-7.62682	110.59435	3	School	SMA Negeri 1 Jatinom	Jl. Krajan-Jatinom
+-7.62732	110.59093	39	Cafe	dhaniktunik	Dk. Banyusri, Dusun No.2, RT.11/RW.3
+-7.62755	110.59400	9	Shop	Red Hot Fotokopi	Jl. Raya Krajan, RT.04/RW.02
+-7.62785	110.59425	27	Mosque	Masjid Al-Hidayah	Jalan Raya
+-7.62792	110.58345	8	Shop	Omah Jahit	Jerukmanis Rt.03, RT.03/RW.03
+-7.62845	110.59378	37	Other places	Dukuh Banyusri	Jalan Mimbar-Krajan
+-7.62865	110.59484	35	Beauty and barber	Maels Hairstudio	Tugu harum bk 10
+-7.62865	110.59502	30	Other places	Puskesmas Jatinom	Jl. Raya Jatinom
+-7.62868	110.59377	24	Shop	Pasar Legi Lapangan Bonyokan	bonyokan
+-7.62879	110.59457	40	Clinic	drg.Harintoko	Klaten
+-7.62882	110.59331	17	Restaurant	Sop Ayam and Iga Sapi ABCD	banyusri
+-7.62889	110.59467	4	Government office	KUA Jatinom	Jl. Krajan-Jatinom
+-7.62897	110.59541	30	Restaurant	Rocket Chicken Jatinom	Jalan
+-7.62899	110.59531	27	Beauty and barber	Mael's Barbershop	Jl. Krajan-Jatinom
+-7.62908	110.55884	10	Sport	Agrowisata Agrimart Petik Buah Lengkeng	Klaten
+-7.62908	110.55884	46	Other places	Kelompok Tani Sarana Makmur Bengking Jatinom Klaten	Karang Kendal, Bengking, Jatinom
+-7.62910	110.59414	6	Shop	Dibbi Kids	Tanjunganom Krajan Jatinom Klaten
+-7.62911	110.59398	47	Other places	Ragil Cutting Sticker	Jl Raya Jatinom\n
+-7.62915	110.59444	38	Bank	Kspps BMT Tumang Cabang Jatinom	Klaten
+-7.62927	110.59482	52	Other places	Gerai Zaskia	jalan pasar gabus jatinom
+-7.62929	110.59489	15	Bank	Bank Jateng KCP Ps Jatinom	Jalan Pasar Gabus Jatinom KIOS 7-8
+-7.62934	110.58160	7	School	Sekolah Menengah Pertama N 1 Jatinom	Jalan Ngemplak
+-7.62950	110.59488	14	School	MTsN 7 Klaten	Jalan Tasgading Krajan Jatinom Klaten
+-7.62962	110.59285	4	School	SMK Muhammadiyah 2 Jatinom	Jalan Mimbar-Krajan 3
+-7.62974	110.59550	42	Other places	PTQ Baitush Sholihiin	Jalan Jatinom Klaten 5
+-7.62974	110.59550	6	Bank	PT BPR BKK Tulung	Jalan Raya Jatinom 99
+-7.62976	110.59578	10	Market	Pasar Gabus, Jatin0m	Pasar Gabus
+-7.62976	110.59578	10	Restaurant	Pasar Gabus	Jl. Raya Gabus
+-7.62977	110.59509	47	Restaurant	Toko Plastik dan Bahan Roti Mas Joko/Mbak. Ning	Ps. Gabus, Jl. Raya Jatinom PKL
+-7.62990	110.58253	29	Other places	Futsal Ashshomad	9H8W+PHV, Jetis, Jatinom, Kec. Jatinom, Kabupaten Klaten, Ja
+-7.62994	110.59771	44	Church	IAG	Klaten
+-7.63003	110.58246	14	Government office	Balai Desa Glagah	Klaten
+-7.63013	110.59624	6	Cafe	Kopimateh Keezie	Jl. Kayumas - Jatinom
+-7.63038	110.59632	5	Shop	Angsal Collection	Jalan Raya
+-7.63042	110.59668	33	Restaurant	Warung Sate Kambing Pak Agus	Jl. Raya Jatinom No.36
+-7.63045	110.59615	8	Shop	Toko Anyar	Jl. Penggung - Jatinom
+-7.63053	110.59286	4	Car and motorbike	D-one RacingDesign	Jalan Mayor Kusmanto 41
+-7.63054	110.59577	44	Other places	Gedung Dakwah Muhammadiyah Jatinom	Jl. Masjid Besar
+-7.63066	110.57332	28	Park	Alun-Alun Karanganyar	Klaten
+-7.63072	110.59716	3	Shop	Sepeda Listrik Klaten Boyolali	Jalan Raya Jatinom
+-7.63084	110.59599	11	School	Kbtkit Annajah	Klaten
+-7.63084	110.59599	27	School	TK An Najah	Jl. Masjid Besar
+-7.63084	110.59743	4	Mosque	Masjid Jami Nurul Firdaus	Klaten
+-7.63085	110.59706	7	Shop	Toko Gajah	Jalan Raya
+-7.63086	110.59393	26	Church	Tpa Al-Hifa Kajen	Kajen, RT.15/RW.06
+-7.63101	110.59739	14	Shop	Pusat Gadai Indonesia	Jl. Raya Jatinom, RT. 000 RW. 000,Kelurahan Bonyokan
+-7.63107	110.59753	42	Shop	Optik B Riski Jatinom	Jl. Raya Jatinom
+-7.63113	110.59763	21	Bank	BNI KK Jatinom	Jl. Lkr. Utara Jatinom
+-7.63116	110.59740	53	Other places	PAWON Jatinom catering	Sawahan bonyokan jatinom klaten jawa tengah
+-7.63118	110.54100	31	Park	Kedung Bunder	Klaten
+-7.63127	110.59785	5	Restaurant	Soto dan Kare Mas Nasrun	Sebelah Timur Masjid Nurul Firdaus
+-7.63128	110.59507	32	School	SDIT Muh An Najah	Jl. Masjid Besar No.23
+-7.63139	110.59801	-1	Alfamart	Alfamart Jatinom Klaten	Klaten
+-7.63142	110.59564	40	Restaurant	Inda Foodwell	Sawahan Rt 13/05
+-7.63145	110.56245	22	School	SDIT Budi Luhur	Sribit\n
+-7.63145	110.56245	53	Other places	JnK Company	Klaten
+-7.63145	110.56245	53	Other places	Klampeyan Jatinom	jatinom
+-7.63146	110.53268	43	Other places	MAMANpring	Waron, jiwan, karangnongko, klaten
+-7.63152	110.59823	39	Other places	Japa Tea	jalan jatinom
+-7.63153	110.59830	14	Restaurant	Angkringan Tentrem Jatinom	jalan raya jatinom
+-7.63183	110.56328	27	Restaurant	Pawon Merapi	Temuireng , Jatinom , Klaten , Indonesia , jawa Tengah , Ind
+-7.63197	110.59361	30	School	MBS Jatinom Putra	Jl. Raya Krajan
+-7.63199	110.59825	17	Restaurant	Pawon Jatinom Katering	Jl. Raya Jatinom
+-7.63200	110.59869	36	Other places	Polsek Jatinom	Jl. Raya Jatinom No.333
+-7.63202	110.59870	52	Other places	Hapsari Mom and Baby Spa	Jl. Raya Jatinom (Barat, Polsek
+-7.63209	110.59832	14	Restaurant	Omah Waroeng Pawon Jatinom	Kecamatan Jatinom
+-7.63217	110.59486	7	Restaurant	Dapur Mungil V'KAYRA	Utara Masjid Besar Jatinom, RT.01/RW.01
+-7.63223	110.59598	14	Mosque	Masjid Alit Sememen Jatinom	Jalan Sememem
+-7.63225	110.59510	33	Other places	Ambrosia Catering Klaten	Klaten
+-7.63237	110.59466	7	Mosque	Masjid Besar Jatinom	Jatinom, Klaten
+-7.63250	110.59798	62	Beauty and barber	Diva Salon	Klaten
+-7.63253	110.55876	19	School	SD Negeri 1 Bengking	Klaten
+-7.63256	110.59894	24	Shop	Mebel Agung	Jl. Raya Jatinom Pasar No.251
+-7.63259	110.59458	7	Mosque	Masjid Gedhe Jatinom	Jalan Masjid Besar Jatinom
+-7.63268	110.59927	9	Shop	Obor gifent	Jl. Raya Jatinom
+-7.63269	110.56142	31	Restaurant	Warung Makan Bu Boniem	Klaten
+-7.63269	110.59460	19	Church	Makam Kyai Ageng Gribig	Jl. Masjid Besar No.125
+-7.63279	110.56149	56	Other places	Embung Jetis	Klaten
+-7.63292	110.59881	66	Other places	Melejit	RT.03/RW.01
+-7.63301	110.59944	11	Shop	Toko Tas dan Sepatu Gemilang	Jl. Raya Jatinom
+-7.63307	110.59956	46	Restaurant	Gotcha! Jatinom	Jl. Raya Jatinom
+-7.63309	110.59975	11	Shop	Toko Narsih	Pasar Jatinom, Jl. Raya Jatinom PKL
+-7.63314	110.59969	10	Restaurant	Pasar Jatinom	Jalan Raya
+-7.63318	110.59958	22	Restaurant	Toko Tinuk	Jl. Raya Jatinom-Boyolali
+-7.63321	110.58905	3	Shop	Buana Jaya Colection	Jl. Ngemplak
+-7.63321	110.59751	56	Other places	Padepokan Ash-Shomad Internasional	Jl. Masjid Besar Jl. Jetis
+-7.63326	110.59916	49	Other places	Tembemburi Hospitality	jalan masjid besar jatinom klaten
+-7.63326	110.59916	53	Other places	Tiang Lampu taman	selatan masjid besar roudlotus sholihin
+-7.63327	110.59974	27	Cafe	Kedai Es Durian Medan & Roti Maryam Sh	Klaten
+-7.63330	110.58906	21	Shop	ArSam	Klaten
+-7.63333	110.55000	39	Other places	Gunung Candi	Klaten
+-7.63336	110.59976	28	Restaurant	warnet star	Jalan Raya Jatinom 1
+-7.63339	110.59978	13	Cafe	Cafe lembah jatinom	jatinom jatinom
+-7.63339	110.59978	26	Car and motorbike	Yamaha Mataram Sakti	jatinom
+-7.63348	110.59982	41	Shop	Sumiyatun	Jalan Raya
+-7.63354	110.59982	43	Shop	JeweledBeads	Jalan Raya Jatinom 2
+-7.63356	110.59997	8	Minimarket	Fayla Accesories	Kios Pasar Jatinom, Jl. Raya Jatinom
+-7.63359	110.58893	33	Other places	Hutama Jaya Steel	Jl. Ngemplak
+-7.63387	110.55086	51	Other places	Kampung Durian Beteng	Mojopuro RT 14 RW 07,, Beteng, Jatinom
+-7.63395	110.59921	66	Car and motorbike	Bengkel Mobil dan AC Mobil Anugerah	Klaten
+-7.63425	110.54997	17	Cafe	Mojopuro,beteng	Klaten
+-7.63512	110.59795	39	Other places	Kali Jetis Jatinom	Klaten
+-7.63551	110.59988	14	Restaurant	Sate Kambing Surobayan	Surobayan, Jatinom, Klaten
+-7.63586	110.50675	6	Restaurant	Bakso BWP tawangmanggu	Jl. Deles Indah No.7
+-7.63628	110.57597	37	Shop	Markas PNS production	Klaten
+-7.63639	110.59025	24	Mosque	Masjid Al Muttaqin	Cawan Timur, kel. Cawan
+-7.63684	110.53408	28	Attraction	tugu semar tlompak	Tlompak, Jalan Jiwan
+-7.63689	110.57518	32	Sport	Champion	Jalan Raya Jatinom, Krajan
+-7.63690	110.57519	55	Other places	KUD Jatinom	Jalan Banyusri
+-7.63713	110.55195	17	Cafe	Mojopuro,beteng	Klaten
+-7.63728	110.59910	68	Other places	syuja' asadullah	karang puluhan jatinom
+-7.63747	110.57442	14	Restaurant	Toko Fino	Jalan Raya Jatinom 1
+-7.63761	110.50760	65	Other places	Vreax Sticker	Jl. Deles Indah
+-7.63833	110.56982	70	Other places	Esha Project	Bogo 024/008
+-7.63933	110.53569	28	Sport	Lapangan Desa Jiwan	Klaten
+-7.63944	110.52368	16	Church	Gereja St Stephanus Bunder	Jatinom
+-7.63987	110.57192	28	School	SD Negeri 1 Tibayan	Klaten
+-7.64022	110.56399	31	Other places	Agrowisata Kebun Buah Agrimart	Karang Kendal, Bengking, Kecamatan Jatinom
+-7.64047	110.59854	40	Other places	MR Stiker	Klaten
+-7.64058	110.59999	7	Minimarket	Tik Tik Servis	Jl. Klaten - Jatinom No.01
+-7.64090	110.55144	2	Restaurant	Toko Kelontong Mbak Arsha	Unnamed Road Kragan, Kragan
+-7.64106	110.53536	14	Church	Gpt Eben Haezer	Jiwan, karangnongko, klaten
+-7.64167	110.59629	39	Other places	Al-Fatih Aqiqah	Unnamed Road
+-7.64180	110.59931	41	Restaurant	Seafood ANNISA	Surobayan, Gedaren, Kec. Jatinom, Kabupaten Klaten, Jawa Ten
+-7.64186	110.57249	40	Other places	Griyo Panglerepan & Kandang Kamulyan	Unnamed Road, Dusun I, Tibayan, Kec. Jatinom, Kabupaten Klat
+-7.64203	110.59941	26	Restaurant	Soto Gedhek Karto Ngali	Jalan Raya Jatinom
+-7.64204	110.57188	22	Hotel	Pasar Nglondo	Girimulyo
+-7.64210	110.59934	21	Shop	Mozart Plafon Jatinom	jln. jatinom - klaten . ketinggen gedaren , jatinom
+-7.64210	110.59934	44	Other places	AC Klaten	Jalan Yaqowiyu
+-7.64210	110.59934	53	Other places	PAWON Jatinom catering	Sawahan bonyokan jatinom klaten jawa tengah
+-7.64235	110.59939	7	Restaurant	Lesehan Karto Ngali	Jl. Raya Jatinom
+-7.64240	110.57232	22	Mosque	Masjid Al-Mujahidin Girimulyo Tibayan	Unnamed Road
+-7.64255	110.57225	42	Other places	Kebondomblong	Girimulyo - Pasar Nglondo, Tibayan
+-7.64257	110.55299	24	Government office	Kantor Kepala Desa Beteng	Klaten
+-7.64258	110.57314	24	Shop	Taman Bonsai Art Cafe	Dusun Girimulyo 18/10
+-7.64258	110.58560	34	School	TK Pertiwi Cawan	Klaten
+-7.64265	110.59830	62	Car and motorbike	Boe Sticker	Klaten
+-7.64280	110.59904	25	Restaurant	Soto Anyar Jolotundo	Jl. Klaten - Jatinom
+-7.64286	110.59926	38	Restaurant	Soto Ayam Karto Ngali	Jalan Klaten - Jatinom, Jolotundo, JatinomDusun
+-7.64287	110.57271	3	Restaurant	GM Swalayan	Girimulyo No.18/10
+-7.64294	110.59880	41	Restaurant	Kedai Younan	Jalan
+-7.64307	110.57265	35	Other places	Tibayan Desa Pengusaha	Desa Tibayan Kecamatan Jatinom
+-7.64317	110.59911	37	Other places	Jalatunda Swimming Pool	Jalan Klaten - Boyolali
+-7.64331	110.59930	9	Park	Jolotundo	Jl. Klaten - Jatinom No.7
+-7.64358	110.59859	12	Restaurant	Griya Belanja TIARA	jalan raya jatinom - drajidan km3 tanjung, pomah
+-7.64358	110.59859	44	Hotel	The House of Dhewagoes	Jalan Raya Jatinom 12
+-7.64358	110.59862	50	Other places	farhana tour & travel	Jl. Ngupit-Jatinom, Km.4, Jagalan, Kahuman, Ngawen, Klaten
+-7.64409	110.59808	2	Sport	Umbul Susuhan, Desa Manjungan, Kecamatan Ngawen	Jalan Klaten-Jatinom
+-7.64418	110.57905	38	Place of worship	Situs Cagar Budaya Karangkedempel	Klaten
+-7.64435	110.59863	40	Restaurant	Bakso Rudal	Jalan Raya Jatinom-Klaten
+-7.64451	110.59823	32	Restaurant	Star Steak Express Jatinom	Jl. Klaten - Jatinom No.7
+-7.64467	110.59814	50	Other places	Smart Private Course	Klaten
+-7.64472	110.59795	59	Other places	CV. Javaland Property	Jl. Klaten - Jatinom No.1
+-7.64476	110.59804	21	Government office	BUMDes Manjungan	Jl. Klaten - Jatinom
+-7.64486	110.53965	41	School	Jadin Craft Textile	Jalan Karangnongko
+-7.64500	110.58361	39	Other places	Kali Montelan	Klaten
+-7.64527	110.53982	15	Travel	Al fatih bengkel las variasi	Klaten
+-7.64527	110.53982	43	Other places	MAMANpring	Waron, jiwan, karangnongko, klaten
+-7.64527	110.53982	45	Other places	GPT Eben Haezer Jiwan	Jiwan, Karangnongko
+-7.64556	110.57597	14	Shop	Iqqi store klaten	Dekat Dusun 2
+-7.64568	110.57605	52	Other places	Evan Canary	Klaten
+-7.64580	110.59697	21	Park	Umbul Gedaren	Jl. Klaten - Jatinom No.7
+-7.64600	110.57642	36	Restaurant	Warung Makan Mbak Prima	Klaten
+-7.64649	110.59761	53	Other places	Bengkel Seni Nolbas	Jl. Klaten - Jatinom
+-7.64674	110.52486	29	School	SD Negeri Logede 2	Gemampir
+-7.64721	110.56402	33	Shop	Wijaya Indah Sofa	RT.03/RW.05
+-7.64771	110.59621	10	School	SD Negeri 1 Bandungan	Bandungan, Bandungan, Jatinom`
+-7.64772	110.59621	18	Shop	Makro mebel&elektronik jatinom	ruko Tangkilan, jatinom ,Klaten ,Jawa tengah
+-7.64772	110.59621	27	School	multimediamuh2jatinom	jl. krajan no 2 jatinom klaten
+-7.64772	110.59621	29	Other places	Agrowisata Kebun Buah Agrimart	Karang Kendal, Bengking, Kecamatan Jatinom
+-7.64772	110.59621	51	Other places	Kampung Durian Beteng	Mojopuro RT 14 RW 07,, Beteng, Jatinom
+-7.64784	110.57901	19	Shop	Temon Farm	Klaten
+-7.64818	110.57528	34	Other places	Ndalem klengkungan	Jalan Raya Jatinom 8
+-7.64826	110.59692	28	Shop	Sigit_ZGkamera	gedaren rt22/rw04, jatinom ,klaten
+-7.64853	110.52567	28	Hotel	Prambanan Bali Padang	Trimulya,Logede,Karangnongko
+-7.64881	110.57996	29	Mosque	Masjid Njaden	Klaten
+-7.64920	110.52134	53	Other places	Kali Druwak	Klaten
+-7.64921	110.57349	26	Mosque	Masjid Sidomulyo Tibayan	Unnamed Road
+-7.64959	110.59595	13	Restaurant	Swalayan Mandiri	Jalan
+-7.64982	110.59595	71	Car and motorbike	Anggata Astra Honda Motor Klaten	astra montor klaten
+-7.65034	110.54554	27	Other places	Agro Mandiri Tiga	Gereh, Kadilajo, Kec. Karangnongko, Kabupaten Klaten, Jawa T
+-7.65034	110.54554	35	Other places	NasyaLand Klero Perumahan Subsidi	Karangnongko Klero Tengaran
+-7.65072	110.57561	48	Other places	Las Aluminium Argon	Langkungharjo, RT.19/RW.09
+-7.65109	110.59512	50	Other places	Arishin Nara Indonesia Rubber & Polyurethane	Macanan, Jemawan, Jatinom, Klaten
+-7.65139	110.59469	37	Car and motorbike	Rahmad Motor	Jalan
+-7.65158	110.59239	30	Shop	Bunda Co-Produsen Mukena Traveling dan Konveksi	JL. Klaten-Boyolali, RT. 08 RW. 04, Kwaon
+-7.65181	110.55854	14	Shop	Madyorenggo Randulanang	Jatinom
+-7.65240	110.57719	37	Mosque	Masjid Mahmudin	Unnamed Road No.57481
+-7.65241	110.52973	15	Travel	Al fatih bengkel las variasi	Klaten
+-7.65276	110.59493	14	Restaurant	Soto Ayam dan Sapi Miciko	Jalan Klaten - Boyolali Km 5
+-7.65278	110.53074	32	Mosque	Masjid Al Taqwa	bonorejo
+-7.65283	110.57802	28	Mosque	Masjid al Irsyad	Klaten
+-7.65286	110.59512	34	Restaurant	Soto Bening Boyolali Mbok Roes	Klaten
+-7.65297	110.54307	44	Mosque	Musholah	Klaten
+-7.65338	110.59627	68	Other places	Sppg Jemawan Jatinom #003	Krajan, Jatinom, Klaten
+-7.65345	110.59595	27	School	Smk muhammadiyah 2 jatinom	Jl. Krajan Jatinom, klaten
+-7.65410	110.54620	53	Other places	Sanggar Pandawa	Gemampir Karangnongko
+-7.65412	110.57871	55	Other places	Ndalem Adem Ayem Mranggen Jatinom	Klaten
+-7.65417	110.59651	25	Restaurant	Warung Tengah Sawah	Jalan Klaten-Jatinom KM7
+-7.65434	110.57795	35	Government office	Data Desa	Gatak Ngawen
+-7.65439	110.59673	51	Car and motorbike	Mulya Teknik	Jl. Jatinom-Klaten km 01
+-7.65441	110.56185	68	Car and motorbike	AlyaToyota	Porodesan,Randulanang
+-7.65446	110.59657	39	School	Taman Pendidikan Al-Quran Riskamm	Klaten, Kragilan, Jemawan
+-7.65461	110.57924	17	School	SMP Negeri 2 Jatinom	Jalan Ngumpit-Beteng
+-7.65470	110.51574	29	Sport	Lapangan Kemalang	Klaten
+-7.65470	110.52853	53	Car and motorbike	Dyah Motor	Klaten
+-7.65475	110.57847	41	Other places	Lapangan Mranggen Jatinom	mranggen jatinom klaten
+-7.65481	110.57786	28	Shop	TB Mutiara Emas	Jalan Raya Jatinom 18
+-7.65500	110.56312	46	Other places	Eko Jaya Stell	jln.nyi Roro Asih no.25
+-7.65527	110.59707	41	Other places	Hijrah Series Klaten	jln. Klaten-jatinom km. 4 Barat Masjid Al Furqoon Macanan
+-7.65528	110.56302	60	Other places	Eko Jaya Steel	Randulanang
+-7.65532	110.59711	28	Shop	Hammii Store	Barat Masjid Al Furqoon Macanan
+-7.65537	110.58266	29	Minimarket	Suwito Famili	Banarjo No.012/07
+-7.65547	110.59718	10	Restaurant	Gethuk Nugget Po Hong	Jalan
+-7.65554	110.59731	2	Mosque	Masjid Al-Furqoon Macanan	jl raya Klaten-Boyolali km 7
+-7.65562	110.59737	-22	Rest area	Rest Area Soto Bening & Angkringan Patriot	Jl. Jatinom Dusun No.1
+-7.65597	110.57300	30	Cafe	Mas potet angkringan Kantor Sambat	Unnamed Road
+-7.65597	110.59794	24	Shop	Pasar Legi Lapangan Bonyokan	bonyokan
+-7.65612	110.59536	27	Minimarket	Ngupit Swalayan	Jalan Klaten Jatinom, Ngawen, Dusun 1
+-7.65623	110.51180	38	Other places	Penjahit Ketik	Klaten
+-7.65636	110.56430	27	Place of worship	Pura Randu Agung Klaten	pura randu agung
+-7.65640	110.51485	40	Other places	Depo Kayu GGS ( Gareng Glondong Sengon )	Jalan Deles Indah KM/2
+-7.65660	110.59798	46	Other places	Distributor Resmi Minigold	Macanan, RT.03/RW.02
+-7.65664	110.59787	21	Restaurant	Khusnulizzan	Jalan Jatinom Klaten 5
+-7.65664	110.59787	50	Other places	Mandiri Teknik	Jalan Jatinom Klaten 5
+-7.65664	110.59787	6	Shop	Mas Kebon	Jalan Jatinom Klaten 5
+-7.65714	110.58463	53	Other places	Lapangan Desa Jemawan Jatinom	Klaten
+-7.65738	110.59822	39	Car and motorbike	Bengkel Yunus Motor	jl klaten-jatinom KM7 dk macanan, jemawan, jatinom, klaten j
+-7.65768	110.51292	30	Other places	Pondok Pesantren Fatchul Huda	Jalan Deles Indah
+-7.65774	110.59763	28	Other places	PTQ Baitus Sholihin	Jalan Jatinom Klaten 1
+-7.65776	110.58310	49	Car and motorbike	Bengkel Mobil Bayem Speed	Unnamed Road
+-7.65789	110.59879	44	Beauty and barber	Bambang Barbershop	Klaten
+-7.65796	110.59155	39	Sport	Bibob Lure	Sorowaden
+-7.65798	110.58369	49	Other places	akifa Laundry	Klaten
+-7.65818	110.59180	25	Mosque	Masjid Agung Sorowaden	Jln Sorowadi 02 Sorowaden Kahuman Ngawen Klaten
+-7.65843	110.59849	20	Shop	Toko Baju Anak Lucu	Jalan Klaten-Jatinom Krandon RT 02 RW 01 Pepe, Ngawen
+-7.65922	110.59689	16	Government office	Kantor Kepala Desa Jemawan	Jalan
+-7.65959	110.52363	48	Other places	Sirkuit Grass Track Stadion Kemalang Klaten	Kemalang Kemalang
+-7.65959	110.52363	54	Other places	Kemalang Khitan Corner	Kemalang Kel., Kemalang, Klaten, Indonesia
+-7.65962	110.59158	18	Shop	Rajutan Bunda Eka	Pandeyan RT. 05/RW. 03, Kahuman, Ngawen
+-7.65971	110.59235	36	Shop	Gojayan Bird Farm	Dukuh. Gojayan
+-7.65989	110.59432	27	Restaurant	RM Sendang Pengilon	Jl. Klaten - Jatinom No.KM 05
+-7.65990	110.59580	45	Other places	Agen Nasa Resmi	Jl.Klaten-jatinom ,PANDEYAN ,desa KAHUMAN ,kec.NGAWEN
+-7.66015	110.59064	72	Other places	Mandra Property	Sandelan kahuman Ngawen Klaten, RT.4/RW.2
+-7.66041	110.59469	31	Attraction	Prasasti Ng - Upit	Jl. Klaten - Jatinom
+-7.66058	110.51633	32	Mosque	Musola Desa Banjar Sari	Klaten
+-7.66058	110.57820	67	Other places	ARV. bf	Klaten
+-7.66058	110.59576	38	Restaurant	Sate Kambing Pak Gumirin	Jalan Gojayan
+-7.66152	110.53352	42	Other places	Kaki Merapi	
+-7.66159	110.59399	30	Restaurant	Bakmi Jowo Mas Pandi	Perempatan Ngupit Arah Jatinom,Klaten
+-7.66191	110.59315	36	School	BA Aisyiyah Kahuman II	Gojayan, RT./rw/RW.07/03
+-7.66202	110.59309	38	Other places	Sor Tower Aviary	Klaten
+-7.66203	110.59360	29	Restaurant	Bakso Super Wonogiri	Jl. Klaten - Jatinom
+-7.66215	110.52100	47	Other places	Ade Betta Aquarium	Klaten
+-7.66217	110.59166	46	Mosque	Masjid Al - Huda	Jl. Klaten
+-7.66230	110.59066	14	Restaurant	D'Ayana 2	samping pom sandelan ngupit ngawen Klaten
+-7.66248	110.59343	23	Bank	Bank BRI UNIT Ketandan	Jl. Pasar Ngupit
+-7.66248	110.59344	37	Restaurant	Sate Kambing Pak Bejo	Jalan Gg Lojiwetan 208
+-7.66276	110.59271	19	Shop	Sekawan Putra	Sandelan Ngupit Ngawen Klaten
+-7.66279	110.59334	71	Other places	Agen Pemasangan Wifi Klaten, Solo , Jogja	Jatinom
+-7.66296	110.59316	3	Restaurant	Pasar Totogan	Jl. Klaten - Jatinom
+-7.66302	110.59169	59	Other places	Al Kaafie Trans	Kenatan Ngawen
+-7.66331	110.52117	34	Bank	KUD Kemalang	Klaten
+-7.66333	110.52114	6	Restaurant	penggilingan bakso aries	balemuda, randuawar
+-7.66336	110.59370	20	Restaurant	D'Ayana ngupit ngawen Klaten	samping pom sandelan ngupit ngawen Klaten
+-7.66338	110.59322	34	Beauty and barber	Intan Salon	Jl. Klaten - Jatinom
+-7.66344	110.56031	43	Other places	TienJi Integrated Farm	Blimbing Karangnongko
+-7.66354	110.59603	21	School	Otonk Bikerz Zubuhan Klaten	Jalan Klaten 42
+-7.66354	110.59608	12	Restaurant	Otonk Klaten Motor Lawas	"Dusun 2, Kahuman, Ngawen"
+-7.66357	110.59569	39	Car and motorbike	Guyang.ind	Jalan Klaten 42
+-7.66357	110.59569	53	Other places	Cetak Kalender 2020	Jalan Klaten 42
+-7.66363	110.59418	29	Other places	SMPIT Hidayah Klaten	Jalan Klaten-Jatinom 5
+-7.66364	110.59364	23	Shop	Toko Buah Centra klaten	Jl. Klaten - Jatinom
+-7.66368	110.59318	7	Restaurant	Big Fried Chicken and Steak	Jl. Klaten - Ngupit
+-7.66371	110.59415	14	School	State Elementary School Kahuman	Jalan Klaten - Jatinom 5
+-7.66384	110.54756	26	School	TK PERTIWI Kanoman	Unnamed Road
+-7.66387	110.59464	37	Shop	Klaten Jaya Truss	Unnamed Road
+-7.66402	110.59453	64	Other places	Laundry Grand	Jl. Klaten No.42
+-7.66404	110.54266	46	Shop	Itiss shop	Bendopuro, RT.05/RW.03
+-7.66408	110.52090	14	Minimarket	Toko Madinah Kemalang	Jalan Deles Indah, Balemudo
+-7.66423	110.52060	23	Bank	Bank BRI UNIT Kemalang	Klaten
+-7.66424	110.59559	11	School	Ma'had 'Aly Al Iltizam	Klaten
+-7.66428	110.52014	27	Shop	Pasar Durian Kembang	Dusun Tempel, RT.015/RW.004
+-7.66432	110.52012	16	Restaurant	Bakso & Mie Ayam Mas Gondrong	Pasar kembang balemudo
+-7.66437	110.55338	40	Other places	Kali Mancasan	Klaten
+-7.66440	110.58694	28	School	Pesantren Aitam 2	Klaten
+-7.66441	110.56616	59	Other places	SMP Negeri 1 Karangnongko	Jalan Karangnongko, Sendang, Jagalan
+-7.66443	110.59487	2	Restaurant	Toko Sido Seneng	Jl. Klaten - Jatinom
+-7.66450	110.56754	39	Car and motorbike	Bejo Klinik Motor	Pakel Blimbing Karangnongko
+-7.66465	110.54150	40	Beauty and barber	R an'S barbershop	Jalan Karangnongko 1
+-7.66467	110.59553	49	Other places	Kokacha.Farm	Argomoyo I
+-7.66470	110.52518	52	Other places	Soto Batok Pak Yar	Klaten
+-7.66472	110.52689	16	Sport	Kalitalang	Sambangrejo, Balerante, Kec. Kemalang, Kabupaten Klaten, Jaw
+-7.66472	110.52689	25	Government office	bawukan	Klaten
+-7.66472	110.59507	14	Shop	Pusat Cindermata Lurik Klaten	Jl. Santan Mandingan, Dusun 2, Mayungan, Kec. Ngawen, Kabupa
+-7.66472	110.59507	41	Hospital	Eny_Milagros	Jalan Veteran 9
+-7.66472	110.59507	5	Mosque	Masjid Jami' At Ta'awun Ngupit	Jalan Raya Jatinom 12
+-7.66483	110.52369	18	School	MTs Ma'arif NU Kemalang	tasikmadu
+-7.66490	110.59624	46	Other places	Ngupit, Kahuman, Ngawen, Klaten	Klaten
+-7.66506	110.57220	30	Other places	Pura Dharma Gita	Karangsanggung, blimbing
+-7.66510	110.59612	35	Sport	Jangkar futsal	Soprayan, Kahuman, Ngawen, klaten, RT 11,RW5
+-7.66518	110.59527	37	Restaurant	Warung Makan Bu Pur	Jalan Klaten-Jatinom 2
+-7.66521	110.52023	8	Minimarket	Surani	Pasar Kembang Los 19 No. 1, JL. Deles Indah, Keputran, Kemal
+-7.66528	110.52048	28	Other places	Devan Putra Group	Pasar kembang
+-7.66531	110.51915	33	Minimarket	Toko Bangkit	Jl. Deles Indah
+-7.66540	110.58387	64	Other places	Edies lyra	Jl. Jatinom, Hadisono, RT 46, RT.46/RW.16
+-7.66546	110.51812	32	Mosque	Masjid Al Huda	Klaten
+-7.66546	110.59450	65	Car and motorbike	2M3A	Jalan Raya Jatinom Km 4
+-7.66550	110.59614	68	Other places	M.LuthfiManar	Kahuman Baru, Kahuman, Ngawen
+-7.66583	110.52269	39	Other places	Polsek Kemalang	Jl. Raya Kemalang
+-7.66598	110.59199	48	Shop	Ghibran Toys	Jl. Klaten - Ngupit
+-7.66605	110.52129	34	Pharmacy	Apotek Keputran	Jl. Deles Indah
+-7.66611	110.52222	6	Minimarket	Lowredta Cellular	Jl. Deles Indah
+-7.66619	110.52276	7	Hospital	Puskesmas Kemalang	Klaten
+-7.66620	110.52121	7	Restaurant	Warung SOP IGA Bu Lastri	Jl. Deles Indah
+-7.66622	110.52206	23	Government office	Balai Desa Keputran	Klaten
+-7.66623	110.52196	28	School	TK Ngudi Rahayu	Klaten
+-7.66623	110.52390	4	School	SMP Negeri 1 Kemalang	Jl. Deles Indah
+-7.66627	110.52278	16	Government office	Kecamatan Kemalang Klaten Jateng	Klaten
+-7.66629	110.59483	10	School	Pondok Pesantren Aitam 2	Dukuh Sogaten, RT.001 RW007
+-7.66635	110.52303	17	Government office	Kantor Kecamatan Kemalang	Jl. Deles Indah
+-7.66635	110.52351	29	School	SD Negeri 1 Keputran	Tasikmadu
+-7.66651	110.55997	36	Mosque	Mushola At-Taqwa	Klaten
+-7.66659	110.58868	14	Bank	BRI Unit Ketandan	Sojayan
+-7.66689	110.52328	18	Sport	Lapangan Keputran kemalang klaten	Klaten
+-7.66692	110.53954	15	Government office	Kantor Desa Kanoman	Klaten
+-7.66699	110.59633	13	Government office	KUA Ngawen Klaten	Jalan Klaten-Jatinom KM/4
+-7.66700	110.52325	49	Other places	Posko Merapi Klaten	Jalan Deles Indah
+-7.66705	110.59647	12	Shop	Bengkel Las Tata. Rizky Group	tronanggan rt08/04, kahuman, ngawen
+-7.66705	110.59647	24	Cafe	Cahaya_Mart	Jl. Jatinom,Kahuman, Ngupit, Ngawen
+-7.66705	110.59647	43	Shop	Raqumi Hijab Indonesia	Kahuman Baru, Kahuman, Ngawen
+-7.66723	110.55656	28	Shop	pemborong & jasa bangunan rumah	Jalan Karangnongko 1
+-7.66727	110.52319	27	School	Ponpes Munawwir Ndlajo	Klaten
+-7.66730	110.51734	41	Shop	Toko klontong mbok indun	Ugik
+-7.66736	110.59654	34	Other places	UD Barokah Jati	Jl. Klaten - Jatinom Jl. Klaten - Ngupit
+-7.66739	110.55648	30	Other places	Nomor Cantik Klaten	Macanan 02/11 Blimbing Karangnongko
+-7.66746	110.59686	59	Other places	Chrisna Cellular	Jalan Ngawen-Klaten, Kahuman
+-7.66770	110.59702	28	Car and motorbike	AHASS Ngawen	Jl. Klaten - Jatinom
+-7.66772	110.52325	20	Hotel	Kadipolo, Keputran, Kemalang, Klaten	Klaten
+-7.66779	110.51283	32	Restaurant	Toko Kelontong Nanda	Jl. Brangkali-Pijenan
+-7.66790	110.59698	97	ATM	ATM Bank Jateng	Klaten
+-7.66792	110.59501	4	Hospital	Khitan Center Amanah	kwaren ngawen
+-7.66793	110.59691	24	Government office	Kantor Kecamatan Ngawen	Jl. Klaten - Solo No.Km. 4
+-7.66813	110.56416	25	Church	Gereja Baptis Indonesia Maranatha	Klaten
+-7.66825	110.59573	53	Other places	Cv Arya Duta Pratama	Gg. Kasih
+-7.66829	110.56403	19	Church	Gereja Katolik Santo Petrus	gereja santo petrus di dekat Pasar Puluhwatu
+-7.66833	110.59595	6	School	Pesantren Aitam Indonesia	Jalan Ngawen 1
+-7.66838	110.59730	26	Other places	IRWAN Grafika Klaten	Jl. Klaten - Jatinom No.5
+-7.66844	110.59783	39	School	Pondok Pesantren Singo Manjat	Ds Tempursari
+-7.66846	110.59749	14	Health	Apotek Berkah	Jalan Klaten-Jatinom KM/4
+-7.66851	110.59733	39	Car and motorbike	Guyang.ind	Jalan Klaten 42
+-7.66867	110.58897	13	Sport	Toko Alat Berburu Pro Sport	Klaten
+-7.66870	110.59657	65	Other places	Konv Bintang Kehidupan	Jalan Sewan, MayunganNgawen
+-7.66874	110.59064	8	Restaurant	Warung Pondok Extrem	Jl. Klaten - Ngupit
+-7.66885	110.56356	18	Church	GKJ Karangnongko Pepanthan Blimbing	Jalan Puluh Watu
+-7.66900	110.59759	30	Other places	Puskesmas Ngawen	Jl. Klaten - Jatinom No.KM. 4
+-7.66921	110.52339	26	Mosque	Masjid Al Ikhlas	Unnamed Road
+-7.66923	110.58769	33	Restaurant	Madam Hotz Klaten	Dusun 1,Senden RT09/04
+-7.66935	110.59811	32	Restaurant	Sop & Kare Ayam Rempah Pak Yadi	Klaten
+-7.66940	110.59602	64	Other places	Aneka Tehnik	Jalan Tempursari Ngawen
+-7.66942	110.59881	9	Restaurant	Rumah Snack	Jalan Raya Klaten-Jatinom, Mayungan
+-7.66943	110.59819	8	Restaurant	Angkringan Dapur Khayla	Jl. Klaten - Jatinom
+-7.66974	110.59817	38	Shop	Kios Fahmi	Klaten
+-7.66982	110.58797	29	Other places	Pondok Pesantren Menara Ilmu	Ds. Senden RT.1/RW.1 No
+-7.66999	110.52046	13	Mosque	Masjid Lailatul Qodar	RT03/RW01, 57483
+-7.67004	110.52396	39	Cafe	Angkringan Meja Rancak	Jl. Raya Kemalang-Karangnongko
+-7.67006	110.59837	68	Other places	Esmumangawen	Jalan Klaten-Jatinom KM/4
+-7.67008	110.57221	7	Shop	Mangesti Huning Klaten	Kios Mangesti Huning
+-7.67012	110.56956	42	Shop	Warung Pulsa Cuci Motor	Jolobrunan
+-7.67012	110.57221	57	Other places	Kandang Ternak Gigolo SF	Josuman RT/RW 002/001
+-7.67014	110.52917	44	Other places	Depo Pasir HARMONI SEJAHTERA	Jl. Santan
+-7.67026	110.59777	30	Mosque	Masjid Jami At Ta'aawun	Jl. Ki Ageng Gribig
+-7.67045	110.58925	37	Sport	Lapangan Senden	Klaten
+-7.67047	110.55365	39	Other places	Candi Comp	Jl. Candi Merak
+-7.67047	110.57848	21	Mosque	Masjid Baiturrahman Gatak	Klaten
+-7.67048	110.56301	7	School	MI Maarif NU Al-Falaah Karangnongko	Klaten
+-7.67067	110.57182	52	Other places	Dhani Cell	Klaten
+-7.67072	110.57986	2	School	Ikatan Alumni SMK N 2 Klaten	Senden Ngawen
+-7.67073	110.55785	6	Government office	Kecamatan Karangnongko	Jalan Karangnongko 1
+-7.67089	110.56450	44	Clinic	Klinik dr. Sigit Joko Nugroho	Klaten
+-7.67106	110.56290	46	Other places	Formulatorherbal berpengalaman lebih dari 17 tahun	sonayan RT2 RW 1 Jagalan Karangnongko
+-7.67112	110.58865	32	Other places	PT Konsep Serambi Palapa	RUKO DESA Jl. Senden - Bramen No.03
+-7.67125	110.53100	26	Government office	Balai Desa Somokaton	Klaten
+-7.67127	110.58923	10	Restaurant	Bibo 3130 Pentol Dan Dimsum	Jatiwoyo, Mayungan, Ngawen
+-7.67127	110.58923	28	Shop	whsfrozenklaten	WHS FROZEN
+-7.67127	110.58923	51	Other places	Aninnas Residence	Drono, Ngawen, Klaten
+-7.67127	110.58923	64	Other places	Begel Klaten	Jatiwoyo, Mayungan, Ngawen
+-7.67155	110.56973	30	Shop	Rosyida batik klaten	Dukuh Plandakan, RT.13/RW.6
+-7.67156	110.58893	4	School	Lobby SMKN 2 Klaten	Jl. Senden - Bramen, RT.013/RW.006
+-7.67211	110.59945	11	School	Ma'had 'Aly Al Iltizam	Klaten
+-7.67211	110.59945	25	School	Mores Hospitality School	Duwet RT14 RW06 Duwet Ngawen
+-7.67211	110.59945	26	School	Pondok Pesantren Mamba'ul Qur'an	Klaten
+-7.67211	110.59945	31	Other places	Pondok Pesantren Al Akhyar	Tempel Rt 01 Rw 12 Drono Ngawen
+-7.67211	110.59945	41	Car and motorbike	js_custom_klaten	Jalan Klaten 42
+-7.67214	110.58899	23	Mosque	Masjid Nurul Hidayah	Kunden Rejo, Senden, Ngawen, Dusun 1, Senden
+-7.67216	110.55300	8	Shop	Namira Cell	Jl. Jiwan
+-7.67217	110.56640	22	Restaurant	Tongseng and Gulai Kambing Mbah Sarmi	Klaten
+-7.67227	110.58725	73	Other places	Booth Center Official	Mayungan, Ngawen
+-7.67230	110.56526	26	Shop	Pasar Puluhwatu	pulowatu.karangnongko.klaten
+-7.67231	110.54364	48	Car and motorbike	Boss Ban Klaten	Klaten
+-7.67234	110.59734	6	School	SD Islam Terpadu Hidayah	Jl. Jatinom
+-7.67236	110.59734	32	Car and motorbike	adi jaya motor bekas	Jalan Klaten-Jatinom KM/4
+-7.67239	110.56571	32	Restaurant	Ayam Bakar Bu Bagiyo	Jalan Karangnongko, Pasar Puluhwatu, Demakijo, Karangnongko
+-7.67247	110.55409	47	Other places	Botax Stiker	Jl. Karangnongko
+-7.67267	110.56187	46	Other places	Outbound Klaten Adventure	Kembanggede RT 06A, RW.02
+-7.67269	110.59681	3	School	SMAIT Hidayah Klaten	Jl. Raya Klaten - Boyolali Km.3,5 Ngawen, Klaten
+-7.67275	110.54823	23	School	KB DAN RA Hudalloh	Klaten
+-7.67278	110.53747	38	Restaurant	Mie Ayam Ceker DAROJI	Klaten
+-7.67285	110.55388	3	Government office	Kantor Desa Karangnongko	Jalan Raya Karangnongko
+-7.67287	110.56771	7	Restaurant	Warung Sate Kambing Bu Mut	Pasar Puluh Watu
+-7.67290	110.55305	38	Bank	BRI Karangnongko	Jalan
+-7.67295	110.54301	28	Car and motorbike	WA 0812-3067-6200 Jual Knalpot RX King Sidoarjo	Jl Raya Karangnongko
+-7.67297	110.53346	37	Restaurant	Angkringan Mas Kentrik	Jl. Deles Indah No.Km 18
+-7.67307	110.53271	41	Shop	Toko sulis	Klaten
+-7.67308	110.57006	39	Shop	Londika Makmur	Unnamed Road
+-7.67310	110.56750	32	School	Ponpes Darul Quran Salafiyah	karangnongko
+-7.67317	110.56490	5	Government office	Kantor Kepala Desa Demakijo	Jalan Puluh Watu
+-7.67324	110.56439	29	Restaurant	Wm pramesti	Jalan
+-7.67328	110.54469	27	Restaurant	Warung Mie Ayam "anda" Pak Warno	Jalan Raya Karangnongko (Simpang Tugu), sebelum Polsek Karan
+-7.67330	110.55320	29	Government office	Kantor Kecamatan Karangnongko	Jl. Karangnongko No.1
+-7.67331	110.55324	40	Beauty and barber	R an'S barbershop	Jalan Karangnongko 1
+-7.67343	110.59644	30	Other places	Pondok Pesantren Hidayah Klaten	Jl. Klaten - Boyolali Km, 3,5
+-7.67361	110.54887	31	Other places	MI Roudlotul Quran	Kadis II Dk Bekelan
+-7.67361	110.55299	33	Other places	Fotocopy Family	Jl. Karangnongko
+-7.67363	110.58782	68	Car and motorbike	Bengkel Tarmuji	Klaten
+-7.67369	110.54066	26	Hotel	Omah Mbah Karyomartono	Jalan Dukuh 8
+-7.67369	110.54066	49	Sport	DMK Cargo Jetis Klaten	Jalan Raya Yogya-Solo 1
+-7.67370	110.51698	47	Other places	JASA REHAB Rumah DAN BIKIN RUMAH BARU	Sukorini,manisrenggo
+-7.67387	110.55308	45	Other places	Amara Village	Gumul, Karangnongko
+-7.67401	110.55442	59	Other places	Gedung KoGK Karangnongko	Gedung KoGk,Dukuh
+-7.67427	110.58295	27	Other places	Nggir sawah cafe	Jl. Klaten - Ngupit
+-7.67428	110.55298	31	Other places	Polsek Karangnongko	Jl. Karangnongko No.2
+-7.67431	110.59357	90	ATM	ATM BRI Ngupit	Jalan Raya Delangu, Gatak
+-7.67432	110.58913	26	Other places	Gereja Stasi Santo Yusuf Senden	Senden Klaten Utara Klaten
+-7.67440	110.58886	35	Church	Sekretariat Gereja St.Yusup Senden	Klaten
+-7.67442	110.58681	40	Shop	Ramicomp	Jl. Kokap
+-7.67486	110.57377	39	Other places	Marta Laundry	RT.6/RW.3,Duwet, Ngawen
+-7.67487	110.58354	-1	Rest area	Rest Area Ngembong	Klaten
+-7.67505	110.57885	28	Other places	Slametan, Gatak, Ngawen, Klaten	Slametan, Gatak, Ngawen
+-7.67507	110.53564	-13	Gas station	SPBU Klaten Deles Indah TAC	Jl Deles Indah Somokaton Karangnongko Klaten Jawa Tengah
+-7.67516	110.55856	11	School	Ananda Ceria Business Centre	Dk Poitan RT 12 RW 4, Ds
+-7.67522	110.56230	14	Restaurant	LK famous cafe	Gg. Tempel 2
+-7.67535	110.55848	47	Travel	Umbul Watu Jaran Kali Poitan	Klaten
+-7.67550	110.56211	15	Restaurant	Bakmi Jowo Pak Bendhot	Jl. Jagalan
+-7.67562	110.53592	56	Other places	Kantor MWC NU Karangnongko	Jl. Puluhwaton - Somokaton
+-7.67585	110.53604	9	Shop	Mango Outfit	Jl. Puluhwaton - Somokaton
+-7.67585	110.56186	34	Restaurant	Warung Makan Soto Sapi Nyipto Roso	Jl. Karangnongko
+-7.67588	110.56165	34	Car and motorbike	Castrol Auto Service - Ratih Putra Motor	Jl. Jagalan
+-7.67595	110.55585	28	Church	GKJ Karangnongko	Karangnongko
+-7.67601	110.50881	22	Minimarket	Sabo Dam Gedongan Kecemen	Dusun III
+-7.67602	110.55457	7	Cafe	Angkringan Mas Arie Item	Jalan Raya Jagalan
+-7.67604	110.55434	27	School	MI Roudlotul Qur'an Karangnongko, Klaten	Dk. Bekelan, Ds. Karangnongko, Kec. Karangnongko, Kab. Klate
+-7.67606	110.55543	43	Other places	Star.net/Ledok_centre	Jl. Raya Jagalan no.75
+-7.67610	110.55540	72	Other places	Herbal Alami Indonesia	sonayan jagalan karangnongko klaten jawa tengah
+-7.67613	110.55946	6	Restaurant	Toko Mama	samping SMP N1, Jl. Karangnongko - Jatinom
+-7.67614	110.54319	24	Hotel	Omah Mbah Karyomartono Beji	Klaten
+-7.67642	110.56189	28	Government office	Kantor Desa Jagalan	Klaten
+-7.67645	110.56135	25	Shop	Spesialis Knalpot Racing Kolong Standar RX King	Jalan Karangnongko 22
+-7.67645	110.56135	4	Bank	BMT Ahmad Dahlan	Jl. Jagalan No.10 , Kauman, Cawas
+-7.67722	110.55666	10	Place of worship	Candi Karangnongko	Klaten
+-7.67742	110.58008	34	Other places	Pabrik Soun Manjung	8HFJ+22P, Dusun 1, Gatak, Kecamatan Ngawen
+-7.67835	110.58333	40	Restaurant	Tahu Bu Ram	Klaten
+-7.67853	110.55408	67	Other places	Swasmita Florist & Decorator	Klaten
+-7.67863	110.54023	57	Other places	RA Muslimat Somokaton	Puluhwaton, Somokaton, Karangnongko, Klaten
+-7.67864	110.57504	27	Other places	Kbtkit Mutiara Hati Taman 2	Kerun Baru, Belangwetan, Kec. Klaten Utara, Kabupaten Klaten
+-7.67866	110.53481	36	School	SMA Negeri 1 Karang Nongko	Ds Somokaton
+-7.67921	110.58526	32	Restaurant	Angkringan Bambang	Klaten
+-7.67934	110.57738	52	Other places	Lapangan Sepak Bola Polos FC	Klaten
+-7.67936	110.51961	52	Other places	Sdn 1 Kadilajo	Kadilajo
+-7.67957	110.51923	18	Government office	Balai Desa Kadilajo	Dusun III, Plosorejo, Kadilajo, Karangnongko, Klaten 57483
+-7.67963	110.58247	34	Shop	Djacko King Shop	Klaten
+-7.68061	110.58239	42	Other places	Universal Mediatech Computer	Tuban Wetan RT03,RW08
+-7.68097	110.50542	23	Hotel	Sukorini	Klaten
+-7.68122	110.58708	32	Other places	Perc. Delta Media	Jl. Manjung, RT.01/RW.02
+-7.68131	110.57986	7	Restaurant	Toko Kelontong Danang & Diana	Klaten
+-7.68148	110.59838	43	Other places	Klemut, Jebugan, Klaten Utara	Klaten
+-7.68179	110.58348	35	Other places	Salep Dewa	Tuban wetan No.RT.2
+-7.68202	110.58268	45	Other places	Lapangan Desa Manjung	Klaten
+-7.68232	110.56345	26	Place of worship	Patirtan umbul geneng	Jl. Jagalan
+-7.68304	110.56880	39	Other places	Kali Gatak	Klaten
+-7.68367	110.50790	26	Cafe	Kluwih Bersatu	Kluwih
+-7.68374	110.50664	34	Restaurant	Waroeng Wong Cilik	Kluwih
+-7.68406	110.59756	42	Car and motorbike	Kwoso City	Klaten
+-7.68410	110.56522	26	Other places	Umbul Brondong	Jalan Umbul Brondong
+-7.68459	110.56586	18	Restaurant	Lesehan Lamongan	Somolinggang
+-7.68459	110.56586	21	School	Roudlotut Tholibin Assiroj	Gempolan RT 01/02 Karangduren Kebonarum
+-7.68459	110.56586	28	Other places	Karang Jati, Karangduren, Kebonarum, Klaten 57486	Jl. Raya Karang Jati-Pokoh
+-7.68459	110.56586	51	Other places	DOBEL ER	Klaten
+-7.68499	110.59775	15	Restaurant	Jadah Tempe Mbok Win Asli Kaliurang	Trono, Tempursari, Ngawen
+-7.68513	110.57463	62	Other places	Keindahan Alam Pedesaan 2019 - Safrie	Dusun Deles Desa Sidorejo Kecamatan Kemalang
+-7.68519	110.52506	11	Restaurant	Berkah Aqiqoh	Jl. Kaliworo No.Km. 07
+-7.68529	110.54296	26	Government office	Kantor Lurah Karang Duren	Klaten
+-7.68544	110.58904	34	Other places	Perc. Prima Media Klaten	RT. 02/ RW. 05 Dukuh Manjung Ngawen
+-7.68561	110.50150	63	Other places	Mm Farm Tijayan	Jomboran, Tijayan
+-7.68566	110.56988	30	Church	GKJ Kebonarum Pepanthan Ngrundul	Jalan Raya Ngrundul Blok V
+-7.68571	110.54424	43	Restaurant	YP KOI	Klaten
+-7.68624	110.58559	21	Mosque	Masjid Al Huda	Jamburejo, Manjung
+-7.68624	110.58560	35	Mosque	Masjid Al Waris	Tegalsari, Manjung, Ngawen, Dusun 2, Manjung
+-7.68657	110.51252	43	Other places	Junut Manisrengggo	Klaten
+-7.68675	110.59559	40	Sport	Griya Prima Tennis Court	Plastik Prima, Jalan Pemuda 19
+-7.68688	110.57172	32	Other places	Ambon Telur Bebek	Unnamed Road
+-7.68698	110.53753	14	Restaurant	Warung Terapi Iwak Malaikat	Jalan Gondangan
+-7.68735	110.58505	14	Mosque	Masjid Ash Sholhin Manjung,ngawen,klaten	Sidomulyo Rt1 Rw7,Manjung,Ngawen,Klaten
+-7.68763	110.57854	60	Other places	MakaroniQu	Klaten
+-7.68796	110.59882	59	Other places	Perumahan Taman Anggrek 3	Klaten
+-7.68802	110.54989	34	Mosque	Masjid Al-Islah	Bakal, Karangduren
+-7.68805	110.58036	61	Other places	Jatam Karanglo - Mandiri Farm	Jl. Utama Birin
+-7.68805	110.59731	52	Other places	Gsja Ixtus Jebugan	Klaten
+-7.68825	110.55172	38	Other places	Taman Jlengut	Barepan,karangduren,kebonarum,klaten,jawa tengah
+-7.68825	110.55524	31	Other places	Karang Jati, Karangduren, Kebonarum, Klaten 57486	Jl. Raya Karang Jati-Pokoh
+-7.68833	110.54545	18	Restaurant	Lesehan Lamongan	Somolinggang
+-7.68858	110.59904	68	Other places	Fashion Bangkok	Taman Anggrek 5
+-7.68875	110.58408	58	Other places	Los Mbako Ngriman	Jalan Rinjani
+-7.68885	110.59222	10	Shop	Universal Mediatech Wifi Klaten	Tuban Wetan RT03,RW08,Manjung,Ngawen
+-7.68885	110.59222	21	Restaurant	Mie Soun	Desa Manjung Kecamatan Ngawen
+-7.68885	110.59222	5	Shop	Talitha Souvenirs	Jl. Mayor Kusmanto II Sipacar, Klaten
+-7.68885	110.59222	53	Travel	Christo's Tour&Travel	Jalan Raya Klaten-Ngupit, Tuban Kulon Rt02 Rw10, Manjung, Ng
+-7.68886	110.51418	27	Mosque	Masjid Kedusan	Klaten
+-7.68899	110.59526	25	Church	GBI Keluarga Allah	Jalan Bali
+-7.68954	110.59954	44	Other places	Perumahan Taman Anggrek Jebugan 4 nomor. C.01	RT.01/RW.08
+-7.68972	110.53874	22	Pharmacy	Wijaya Kusuma Apotek	Jalan Tambakan 16
+-7.68998	110.59982	34	Other places	PALMA Villa Homestay Klaten	Jalan Sekarsuli Jebugan, Jebugan, Kecamatan Klaten Utara
+-7.69000	110.54687	44	Other places	PASS Training Center	Jalan Deles Indah 5
+-7.69004	110.58004	50	Other places	Birin Karanglo Klaten Selatan	Birin Karanglo Klaten Selatan
+-7.69014	110.55903	14	School	SMP N 1 Kebonarum	Pluneng
+-7.69014	110.55903	21	School	Roudlotut Tholibin Assiroj	Gempolan RT 01/02 Karangduren Kebonarum
+-7.69014	110.55903	26	Other places	Darma Pringga birama	Jalan Pilangsari, Samiran Wetan, RT 19/RW 08, Gondang, Kebon
+-7.69014	110.55903	32	Other places	Umbul Pluneng	Pluneng, Kebonarum
+-7.69015	110.55904	2	Park	New Taman Jlengut	jalan jlengut indah
+-7.69035	110.57615	68	Other places	ahli gigi	ngrundul
+-7.69040	110.58000	30	Shop	D'Khanza Shop Klaten	Jl. Utama Birin
+-7.69067	110.51493	39	Other places	LOKA RELAXATION	8G57+GWR, Jl. Dusun Pungkruk, Dusun I, Borangan, Kec. Manisr
+-7.69067	110.59981	29	Restaurant	Beras Mantili	Jalan
+-7.69104	110.59772	33	Other places	Alpha Teknik Servis Elektronika Rumah Tangga	Samping Balaidesa Gg. I
+-7.69108	110.53793	24	Sport	Lapangan Banyuaeng	Klaten
+-7.69138	110.57984	20	Sport	Lapangan Birin	Birin, Karanglo
+-7.69140	110.56909	55	Other places	Mulya Abadi Motor	Klaten
+-7.69144	110.59869	40	Other places	Balai Desa Sekarsuli Klaten	Klaten
+-7.69159	110.59827	32	School	TK Al Izzah	Klaten
+-7.69164	110.52708	46	Shop	PutraCustom.Furniture	Klaten
+-7.69171	110.53756	42	Shop	Ayas Collection	Klaten
+-7.69175	110.59970	13	School	GEC Pelatihan dan Pendampingan Kapal Pesiar	jl.bima Sekarmulyo Sekarsuli Gang II No.Rt01/07
+-7.69195	110.58030	4	Cafe	Angkringan Subur	Jl. Utama Birin
+-7.69198	110.52691	30	Other places	Biba mom & baby spa	Jalan Kaliworo 5
+-7.69201	110.51398	14	Government office	Desa Barukan	Karangasem, Barukan, Manisrenggo, Klaten
+-7.69247	110.58681	38	Mosque	Masjid Sekar Jagad	Suruh, Karanglo, Polanharjo, Karanglo, Klaten Sel
+-7.69248	110.54944	66	Other places	Winoto Herbal Pak Guru	Pokoh, RT.1/RW.2
+-7.69253	110.59990	39	Other places	Sekarmulyo, Sekarsuli, Klaten Utara	Sekarmulyo Gg VI, Rt01/Rw07, Sekarsuli, Klaten Utara, Klaten
+-7.69284	110.57774	24	Government office	Kantor Kepala Desa Ngrundul	Jala Merapi
+-7.69296	110.53606	41	Restaurant	Pak Bayan Siram Gumul	Klaten
+-7.69301	110.54794	36	Health	Bidan Risfajani	Jl. Deles Indah No.km 04
+-7.69303	110.54868	25	Restaurant	Pasar pokoh	Jl. Pokoh - Bedaran
+-7.69305	110.57885	28	Shop	Baju Koko IMTAQ	Jalan Srowot 6
+-7.69334	110.52986	26	Hotel	Pondok Ledok Klaten	Klaten
+-7.69341	110.54855	39	Other places	Octopus Computer	Jalan Banyuaeng
+-7.69347	110.51413	31	Shop	Planet Phone	Jl. Manis Renggo-Kemalang
+-7.69355	110.51405	30	Government office	Kantor Kecamatan Kemalang	Jalan Barukan 19
+-7.69376	110.58499	39	Mosque	Masjid Al Mamur	Karangasem, Karanglo, Klaten Selatan, Karanglo, Klaten Sel
+-7.69380	110.59093	29	Mosque	Masjid Nurul Huda Gatak Sekarsuli	Klaten
+-7.69390	110.58522	42	Mosque	Masjid Assalam	Karanglo, South Klaten
+-7.69391	110.58522	29	Mosque	Masjid Baitu Mukminin	Balang, Karanglo, Klaten Selatan, Karanglo, Klaten Sel
+-7.69397	110.58731	50	Other places	Mesin Las Klaten	Karanglo Rt.02 Rw.08. Karanglo. Klaten Selatan
+-7.69426	110.59966	2	School	Sekolah Putra Bangsa	JL. Sekarmulya IX
+-7.69427	110.58766	49	Other places	DPC PDI Perjuangan Kabupaten Klaten	jJl. Rinjani
+-7.69432	110.51466	31	Mosque	Masjid Borangan	Klaten
+-7.69444	110.56399	16	Restaurant	Kupat tahu bu endang	Miren
+-7.69476	110.51465	27	Cafe	Aneka Olahan Daun Kelor	Mranggen, Borangan, Manisrenggo
+-7.69481	110.58614	19	Restaurant	Lembayung by aroma rasa	Jl. Klaten - Ngupit, Karanglo, Kec. Klaten Sel., Kabupaten K
+-7.69481	110.58614	27	Restaurant	Kedai Kiwa Dimsum	Klaten
+-7.69481	110.58614	52	Other places	Martabak Plat AD -Klaten Selatan	Jl.Klaten Ngupit, Gayamprit, Klaten Selatan, Klaten, Jawa Te
+-7.69505	110.56468	33	Place of worship	Pura Thirta Bhuana	Klaten
+-7.69508	110.58813	4	Restaurant	Bakmi Jowo Cabang Kalikuning Ketinggen Karanglo Klaten	Ketinggen, Karanglo
+-7.69515	110.51369	21	Sport	Gedung Serbaguna Desa Borangan	Jalan Deles
+-7.69526	110.50795	19	School	Pondok Nurussalam	Klaten
+-7.69528	110.56541	37	Other places	Umbul Pluneng Tirtomulyani	Karanglor
+-7.69540	110.54682	39	Restaurant	Toko Lumintu	8f8d8c8d1531a30
+-7.69542	110.59908	40	Other places	Sekarmulyo, Sekarsuli, Klaten Utara	Sekarmulyo Gg VI, Rt01/Rw07, Sekarsuli, Klaten Utara, Klaten
+-7.69543	110.54752	43	Other places	Barepan Kidul, Karangduren, Kebonarum	Barelan Kidul, Karangduren, Kebonarum
+-7.69546	110.58755	43	Shop	MDA Studio & Daffa baby shop	Jl. Klaten - Jatinom
+-7.69560	110.51593	9	Shop	Ngomah Tronik Cell	Jl. Tugu Patung Borangan, Sidorejo, RT.29/RW.12
+-7.69575	110.56312	29	Other places	Kolam Pemandian / Umbul Pluneng	Tempel, Pluneng
+-7.69577	110.58833	12	Hotel	Hotel O D'harjo Guesthouse	Jalan Klaten - Ngupit, Dukuh Ketinggen, RT. 01 RW 10, Desa K
+-7.69581	110.58829	7	Restaurant	Ndalem Harjo Klaten	Jl. Klaten - Ngupit
+-7.69588	110.51439	60	Other places	Tugu Borangan	Jalan Raya
+-7.69599	110.50809	33	Mosque	Masjid Al- Kusuma	Jl. Temurejo
+-7.69602	110.56451	24	Health	Posyandu Tirta Husada I Miren Tempel	Klaten
+-7.69610	110.59375	71	Other places	Casa Herbal - Minyak Kemiri Bakar	Rumah Nadipali Rochim Plosorejo Rt 003rw 005 No 50 Sekarsuli
+-7.69615	110.59305	68	Other places	SunatLem.org	Alfaidzin
+-7.69619	110.50610	44	Travel	Anugerah Jaya Travelindo	Jalan Tiyasan 17
+-7.69620	110.56322	15	Park	Pluneng Water Park	Klaten
+-7.69629	110.55267	22	Government office	Kantor Desa Menden	Klaten
+-7.69641	110.50543	41	Other places	Jati woodart	JB furniture klaten\n
+-7.69644	110.50832	59	Other places	Ekobroiler	Jalan Deles 1
+-7.69647	110.50718	23	Restaurant	Mie Ayam Pak Manthuk	Klaten
+-7.69651	110.50438	27	Shop	megaelektronik.manisrenggo	Klaten
+-7.69651	110.50438	44	Other places	RA Hidayatul Qur'an Manisrenggo	Klaten
+-7.69651	110.50438	53	Other places	Gibraltar aviary	Gibraltar aviary
+-7.69651	110.50439	25	Shop	Sarjana Jersey Printing	Klaten
+-7.69651	110.50608	32	School	TK Pertiwi Barukan	Jalan Raya
+-7.69654	110.50468	35	Restaurant	Warung Mie Roso Padasangede	Klaten
+-7.69665	110.56668	35	Other places	Ironbird Creative Studio	Karang wetan
+-7.69671	110.50389	14	Restaurant	ESJHE waroeng daharan	jalan pasar butuh prambanan
+-7.69682	110.54629	24	School	SD Negeri 1 Banyuaeng Karangnongko	Klaten
+-7.69686	110.50647	47	Other places	smp n 2 manisrenggo	Barukan
+-7.69689	110.58850	28	Car and motorbike	Bengkel Pedro Mobil	Ketinggen, Karanglo, Klaten Selatan
+-7.69694	110.56374	35	School	SDN 1 Pluneng	Klaten
+-7.69700	110.50381	37	Mosque	Masjid Nur Hidayah Padasan	Klaten
+-7.69701	110.50427	63	Other places	Gudang Lemon California	Klaten
+-7.69701	110.59000	49	Other places	Taman Tetuko	Unnamed Road
+-7.69711	110.53767	29	Church	GBI Generasi Apostolik	Sangen
+-7.69740	110.59340	39	Other places	Irama Sound System	Semangkak Sekarsuli Rt.1 Rw.1 Klaten Utara Klaten
+-7.69746	110.51465	32	Hospital	Puskesmas rawat inap manisrenggo	Barukan manisrenggo
+-7.69748	110.58086	58	Other places	Ndalem Sudibja	Jalan Karanglo Jetis Jetis Jetis, RT01, RW.04
+-7.69756	110.56337	10	Church	Gereja Katolik Roh Kudus	Dawe, Pluneng
+-7.69756	110.56458	22	School	SMP Negeri 1 Kebonarum	Klaten
+-7.69784	110.51033	34	Other places	SDIT Harapan Bunda	Jalan Raya
+-7.69785	110.50751	27	Other places	SMK Tunggal Cipta	Jalan Manisrenggo, Sambirejo, Barukan
+-7.69787	110.57876	17	Shop	Tb rizky barokah kayu	Jl. Bendogantungan
+-7.69804	110.58545	32	Other places	GPdI Jemaat Haleluya	Klaten
+-7.69808	110.59991	5	School	SD Negeri 1 Semangkak	Jl. Parikesit No.03
+-7.69823	110.55477	36	Sport	Tactic Futsal	Jl. Klaten - Ngupit
+-7.69828	110.52832	45	Restaurant	Hasil Manggar	Klaten
+-7.69829	110.59903	21	Government office	Makam Katolik Semangkak	Jl. Parikesit
+-7.69834	110.50744	10	Shop	Ekaru Shop Fotocopy	Jl. Raya Manisrenggo
+-7.69848	110.59818	7	Restaurant	Mie Ayam Bakso Pak Mangun	Jl. Parikesit
+-7.69887	110.50438	7	Restaurant	Mieyago Bang Sarjum	Padasan Barukan
+-7.69887	110.56318	26	School	SD Negeri 1 Pluneng	Klaten
+-7.69904	110.53223	35	Other places	Ahlan jaya teknik	jl cikal rejo mandungan tambakan jogonalan
+-7.69904	110.53223	39	Other places	TPQ Al Fattah	Klaten
+-7.69913	110.52615	24	Place of worship	Pura Wisnu Sakti	Klaten
+-7.69935	110.59743	62	Other places	Lapangan Semangkak	Klaten
+-7.69936	110.59951	40	Other places	Kali Sorah	Klaten
+-7.69948	110.57045	60	Beauty and barber	Ndira Beauty Salon	Jati Rt001 Rw008 Pluneng Kebonarum
+-7.69972	110.58344	52	Other places	KSPS BMT Barepan	Perkiosan Barepan No.18 \t\tJl. Lingkar Timur Barepan, Kec
+-7.69987	110.57919	21	Restaurant	Zainal Herbal	Jalan Pucangan 14
+-7.69989	110.54197	50	Other places	Griya Adem Ayem Pak Sutar	Klaten
+-7.69998	110.58453	65	Other places	ud.arief bersaudara	Balang-Karanglo-Klaten selatan-jawa tengah

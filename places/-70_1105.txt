@@ -1,0 +1,472 @@
+-6.90095	110.56067	16	Mosque	Kuripan Sidoarjo Sayung Demak	Demak
+-6.90204	110.56946	34	Mosque	Masjid Daon Wonowoso	Demak
+-6.90237	110.57236	68	Other places	Blantik BC	Daon lor, RT.04/RW.05
+-6.90339	110.57358	54	Other places	Dk Dalasem	Demak
+-6.90437	110.53000	26	School	Pesantren At Tamriiyyah	Desa Pangkalan Tugu, Sayung
+-6.90521	110.57787	28	Mosque	Masjid Babul Jannah	Jalan Rejosari, Karang Tengah, Babadan, Rejosari, Kec. Demak
+-6.90541	110.52994	44	Shop	Danisha Collection	Demak
+-6.90561	110.50018	53	Other places	Wisata Pesona Mangrove Bedono (PMB)	Demak
+-6.90580	110.57880	8	School	SD Negeri Rejosari 2	jln dalasem, RT.1/RW.3
+-6.90705	110.56446	32	School	SDN Wonowoso 1	Wonowoso
+-6.90786	110.58693	33	Mosque	Musolla Hidayyatussalam	Demak
+-6.90915	110.58788	21	Mosque	Masjid Baitul Muttaqin	Demak
+-6.90978	110.52604	52	Other places	Xraxen Hanafi	Dk. Ganem Rt 04/ Rw 05 TUGU
+-6.90996	110.56595	16	Government office	Desa Wonowoso - Demak	Desa Wonowoso RT. 02/02, Tugu Wetan, Wonowoso, Kec. Karangte
+-6.91000	110.56602	27	Restaurant	Ayamgeprekdansostangaliman	Wonokerto
+-6.91000	110.56602	41	Other places	Wonowoso karang tengah demak	wonowoso
+-6.91131	110.59190	26	Shop	BeThul Ink	Dukuh Duduk, RT.05/RW.04
+-6.91247	110.53426	5	School	SMA Negeri 1 Sayung Demak	Jalan Raya Sayung Demak 1
+-6.91427	110.59737	52	Other places	Jago Kondang Kulon	Demak
+-6.91571	110.59467	34	Beauty and barber	Bil Haircut	Jl. manggis
+-6.91579	110.59601	41	Cafe	Sego Kucing Mbah Mat	Jl. manggis Tanggul
+-6.91650	110.59631	25	Shop	Aqila Cell Service Center Smartphone	Demak
+-6.91666	110.59702	32	Car and motorbike	Bengkel Kabol Motor	Jl. manggis No.148
+-6.91672	110.56979	32	Minimarket	ainun production	WONOWOSO 03/02 KECAMATAN KARANGTENGAH KABUPATEN DEMAK
+-6.91691	110.59809	33	Beauty and barber	LK Salon	Jl. Raya Karangsari Jl. manggis No.188 D/a, RT.03/RW.01
+-6.91750	110.59400	48	Shop	Mairma Shop	Demak
+-6.91778	110.59290	40	Other places	Abdullah al.unium	Demak
+-6.91801	110.59295	41	School	MITQ Al Maftuhah	Desa Karangsari Kec.Karangtengah
+-6.91810	110.59991	38	Restaurant	Dc Fried Chicken3 Pasar Buyaran	Jl. Depan Halte Buyaran
+-6.91834	110.59982	38	Restaurant	Bakmi Jowo Solo Pak Ragil	Jl. Semarang - Kudus
+-6.91840	110.59547	9	Shop	Bengkel Laptop	Unnamed Road
+-6.91863	110.59952	58	Other places	Koramil 09 Karangtengah	Jl. Raya Semarang - Demak
+-6.91874	110.59811	15	Hospital	Klinik Kawan Sejati	Kondangpasar Karangsari Central Karang
+-6.91891	110.59892	38	Other places	Varindo Inti Perkasa	Jalan Semarang-Demak 13
+-6.91898	110.59742	2	Government office	BKPP Kabupaten Demak	Jl. Raya Buyaran, Semarang-Demak
+-6.91899	110.59541	30	Other places	MA Al Ahrom	Jalan Nangka 45
+-6.91901	110.59859	39	Sport	Lion Parcel Buyaran Pos25021	Jl. Raya Buyaran No.8 Samping Polsek
+-6.91903	110.59861	39	Other places	Arofat Stationery & Copy Center	Jl. Raya Demak Buyaran No.8 RT.01/01
+-6.91904	110.59859	39	Travel	Agen Rosalia Indah Buyaran	Jl. Raya Buyaran - Demak No.8
+-6.91906	110.59828	14	Government office	Kantor Diklat Dan Puslitbang Demak	Demak
+-6.91910	110.59848	49	Other places	Polsek Karang Tengah	Jalan Raya Buaran, Karangtengah
+-6.91922	110.59823	54	Other places	Batrisyia Beauty inspiration	Jalan Raya Buyaran 04
+-6.91930	110.59647	45	Other places	Daihatsu Demak	Jalan Sultan Trenggono 1
+-6.91933	110.57159	14	Beauty and barber	LaLura Kosmetik	Jalan Raya Wonowoso, Kec. Karangtengah, Kabupaten Demak, Jaw
+-6.91933	110.59773	62	Travel	PO Haryanto Tiket Buyaran	Jalan Pengapon, Karangsari, Karangtengah
+-6.91957	110.59703	70	Other places	Kantor Hukum Ahmad Nafis & Rekan	Jl. Raya Demak Semarang
+-6.91962	110.59630	8	School	Tk Pertiwi 1 Kalikondang Demak	Jalan Sultan Trenggono 1
+-6.91962	110.59689	-20	Alfamart	Alfamart	Jl. Depan Halte Buyaran
+-6.91974	110.59657	54	Other places	Puskesmas Karang Tengah	Jalan Raya Buyaran
+-6.91981	110.59433	17	Government office	Kantor Desa Karangtowo	Jalan Raya Buyaran 38
+-6.92000	110.51221	39	Other places	Kali Anyar (vattendrag i Indonesien, Jawa Tengah, lat -6,92, long 110	
+-6.92009	110.59489	10	Mosque	Masjid buyaran	Demak
+-6.92025	110.59563	30	Car and motorbike	Yamaha Mataram Sakti Demak Karangtengah	Jl. Raya Semarang - Demak No.KM 29
+-6.92041	110.59455	18	Shop	Baja indoraya demak	Jl Raya Karang Tengah Demak
+-6.92047	110.59299	18	Pharmacy	Apotek Waras Demak	Jalan Raya Buyaran 1
+-6.92051	110.58830	54	Other places	Eyelash Extension Demak	Ds.Karangtowo Karangtengah
+-6.92070	110.59196	28	Shop	Gudang Gadget Demak	Demak
+-6.92093	110.59936	36	School	Pondok pesantren al-mubassyir	Jalan pesantren, karangawen
+-6.92099	110.59284	29	Other places	Pondok Pesantren Anak-anak Tahfidzul Qur'an Al Maftuhah Demak	Gebyok Rt 02 Rw 02 Karangsari Karangtengah
+-6.92099	110.59284	6	Shop	Toko KACA & ETALASENugroho	Jalan Raya Guntur, Karangsari, Karang Tengah
+-6.92107	110.59264	42	Other places	Nusaboard	Jalan Raya Buyaran 17
+-6.92109	110.56286	34	Other places	Borobudur Sari Kelapa	Jalan Raya Semarang Demak Km 5,6 Bl AA/61
+-6.92118	110.57266	60	Beauty and barber	Putra Barbertop	Demak
+-6.92128	110.59187	33	Other places	Puskesmas Karang Tengah	Karang Tengah
+-6.92130	110.55688	51	Other places	Smks Islam Nurul Hadi	JL. RAYA BATU
+-6.92138	110.58790	36	Shop	TOKOne HASIKA	Jalan Desa karangtowo RT.04 Rw.01 Kec. Karangtengah
+-6.92163	110.58941	4	School	SMP Negeri 1 Karangtengah	Jl. Raya Semarang - Demak
+-6.92164	110.59226	46	Other places	Demak Town Square	Demak
+-6.92171	110.58936	66	Other places	Barokah Makmur CV	Jalan Raya Buyaran 8
+-6.92178	110.58837	9	Restaurant	WM. Joglo Lumayan	Karangtowo 07/01 Karangtengah
+-6.92195	110.59772	22	Shop	gpscell_1_buyaran	jl raya halte buyaran arah guntur masuk 300 meter kiri jalan
+-6.92211	110.58588	39	Restaurant	Kedai Sepasang Pendekar	RT.6/RW.1
+-6.92215	110.58742	31	Cafe	Gracekopidemak	Jalan Raya Pantura Jalan Raya Demak - Semarang Km 20 RT.07 R
+-6.92218	110.59785	23	Restaurant	Warung Lesehan Kampung Tani Demak	Jalan Raya Guntur
+-6.92229	110.58490	30	Other places	LPK Bintang Novi	Jalan Raya Semarang-Demak KM 10/99
+-6.92247	110.57606	50	Other places	SMA Negeri 1 Karangtengah	Jalan Raya Buyaran
+-6.92250	110.58252	6	Gas station	SPBU Dukun Wonowoso Demak	Jalan Raya nasional 1
+-6.92266	110.58422	24	Shop	Hunian Rumah Plafon PVC	Jalan Semarang-Demak 21
+-6.92278	110.58199	42	Other places	PT Glory Industrial Semarang Demak	Demak
+-6.92285	110.58749	66	Other places	PT Indogas Hiswana Pratama	Jl. Raya Semarang-Demak KM.20
+-6.92287	110.59808	14	Hospital	Charlie Hospital Demak	Jl. Raya Guntur No.4, Pulosarikrajan, Pulosari, Kec. Karangt
+-6.92301	110.58054	9	Restaurant	WM. Joglo Lumayan	Karangtowo 07/01 Karangtengah
+-6.92307	110.57550	60	Other places	Banyu Bening Decoration	RT.03/RW.04
+-6.92314	110.58111	34	Other places	Java Tohoku Industries	Jalan Raya Semarang Demak Km 21
+-6.92343	110.57844	39	Other places	Bunglon Adventure	perbalan rt 05 rw 04 desa dukun
+-6.92345	110.59807	16	Pharmacy	Apotek Waras Demak	Jalan Raya Guntur KM/4
+-6.92345	110.59807	2	Shop	GPS CELL Buyaran	Jalan Raya Guntur KM/4
+-6.92372	110.56791	39	Other places	Alvi Karomatun Nisa	jln. gang bimo rt.01 rw.03
+-6.92413	110.56705	39	Shop	Toko Aditya	Jalan Wonokerto 1
+-6.92422	110.57014	31	Other places	LPK Bintang Novi	Jalan Raya Semarang-Demak KM 10/99
+-6.92439	110.57380	47	Other places	Toko Sigma	RT.02/RW.01
+-6.92440	110.57218	9	Restaurant	hebel Citicon	Jl Raya Smg-Dmk km17 Wonokerto karang tengah
+-6.92441	110.57381	18	Shop	Nibras House	kulon jembatan pos, RT.2/RW.1
+-6.92459	110.56654	53	Other places	NISA YMS Karangtengah	jl. buyaran
+-6.92459	110.56654	53	Other places	Umam Toyota Nasmoco	Demak
+-6.92462	110.56654	27	Cafe	Resto & Cafe Boemboe N'deso	Ds. Karangtengah
+-6.92462	110.58131	22	Hotel	3HGJ+5G6 Glory Industrial Semarang Demak Pt	Demak
+-6.92476	110.54546	36	Other places	Pt . Pp Urban Plant Semarang - Demak	Jl.Raya Semarang - Demak Kp.Batu Lor Ds.Batu Kec.Karang Teng
+-6.92479	110.56759	58	Other places	PT Purinusa Eka Persada	Jl. Jati Raya KM.17
+-6.92484	110.56628	52	Car and motorbike	Yamaha mataram sakti	Karangtengah
+-6.92495	110.56638	27	Other places	Indo Karya Beton	Jl. Semarang - Demak Km 16.5 Kel. Batu Kec. Karangtengah
+-6.92504	110.57785	3	Government office	Desa Dukun Karangtengah	Krajan, Dukun, Kec. Karangtengah, Kabupaten Demak, Jawa Teng
+-6.92512	110.56429	6	Mosque	Masjid Kaukab Baitus Sajidin	Jalan Raya Buyaran
+-6.92518	110.53612	30	Other places	PP. Al-Mukarromah	Demak
+-6.92530	110.56348	53	Other places	Wahyu Souvenir Demak	Batu Rt 01 Rw 04,karangtengah ,Demak, Indonesia
+-6.92540	110.55939	31	Other places	SMA Negeri 1 Karangtengah	Jalan Raya Buyaran
+-6.92573	110.53744	18	Shop	Abas Elektronik dan Perabot	Abas elektronik njogo gang 4
+-6.92576	110.57812	16	School	SMK Robbani Karangtengah	Desa
+-6.92601	110.53629	36	School	Jogo 3	Jl. Jogo III
+-6.92612	110.56335	41	Other places	Pt Karya Cipta Unggul Nusantara	Demak
+-6.92624	110.55874	3	Shop	PT Foresindo Sumber Alam Jaya	Raya Km 16 Desa, Jl. Raya Semarang - Demak
+-6.92638	110.57903	53	Other places	griya perbalan asri	desa dukun karang tengah
+-6.92638	110.59798	62	Other places	Telox Photo Studio	Jl. Depan Halte Buyaran
+-6.92641	110.55820	42	Other places	PT. Bahana Buana Box	Jl. Raya Semarang - Demak No.KM. 16
+-6.92643	110.57691	68	Other places	Sekretariat Karang Taruna Tunas Muda Berkarya Desa Dukun	Desa Dukun
+-6.92653	110.55934	41	Other places	Pt Karya Cipta Unggul Nusantara	Demak
+-6.92662	110.57681	19	Government office	Balai Desa Dukun	Demak
+-6.92662	110.59794	38	Other places	Somya Ortho Prosthetic	Pulosari RT03 RW02 Kecamatan Karangtengah
+-6.92669	110.55486	39	Other places	Artha kayu Indonesia	Jl.Raya Semarang Demak
+-6.92669	110.55725	42	Other places	Artha Kayu Indonesia	Jl. Raya Semarang - Demak No.Km 15
+-6.92673	110.50580	68	Car and motorbike	Qubil KIA Semarang	KIA MASATI
+-6.92691	110.55606	95	ATM	ATM BCA Tiga Roda	Jl. Raya Semarang - Demak
+-6.92695	110.55305	37	Other places	Kali Tulung (kanal)	Demak
+-6.92701	110.55900	34	Mosque	Masjid Kaukab	Karang Tengah
+-6.92721	110.55233	32	Shop	N-Tronik	RT.03/RW01
+-6.92738	110.55344	67	Other places	Semen Gresik	Jalan Raya Situbondo 47
+-6.92740	110.55569	56	Other places	PT Reckitt Benckiser Indonesia	Jl. Raya Semarang - Demak No.Km. 15
+-6.92778	110.59800	28	School	RA Roudlotul Hikmah	Ciro, Donorejo, Kec. Karangtengah, Kabupaten Demak, Jawa Ten
+-6.92778	110.59800	44	Shop	Pandawi plafon pvc murah	ploso karAng tengah
+-6.92778	110.59800	46	Shop	plafon pvc aestetic	ploso Karangtengah
+-6.92778	110.59800	71	Car and motorbike	Yamaha Mataram Sakti Karangtengah	Karangtengah
+-6.92782	110.55053	12	Hotel	SPOT ON 91935 Hellena Guesthouse	Jatengland Industrial Park Sayung, Batu, Demak, Jawa Tengah
+-6.92791	110.55272	17	Mosque	Masjid Jami' At-Taqwa	Jalan Raya Semarang-Demak
+-6.92792	110.55141	44	Shop	Bonn-Mobel Furniture	Jalan Raya Semarang - Demak KM.19
+-6.92802	110.55128	5	School	LPK Sugeng Elektronik	JL Raya Semarang-Demak, KM 15 RT. 01 RW.2, Batu Karangtengah
+-6.92817	110.55302	6	Shop	Rak Minimarket Murah	Jl. Raya Semarang - Demak No.Km. 15
+-6.92843	110.54865	35	Hotel	Alea D'Kost	Batu RT 01/01
+-6.92845	110.54459	50	Car and motorbike	Mapan jaya	kebon agung demak
+-6.92861	110.55302	7	Restaurant	Nasi Goreng N Gado Gado Neng Frisca	Unnamed Road
+-6.92874	110.54725	39	School	SD Negeri Batu 2	Demak
+-6.92875	110.54741	8	Cafe	Arjuna Koffie	pom bensin, Jl. Semarang-Demark, Batu, Karang Tengah Batu Lo
+-6.92879	110.54639	11	Gas station	SPBU Pertamina 44.595.21	Jl. Raya Semarang - Demak
+-6.92945	110.54556	41	Other places	Kali Patar	Demak
+-6.92958	110.54167	9	Travel	Garasi Truk USB PT	JL. Raya Semarang Demak, Km 5, 6, 50118
+-6.92976	110.54588	30	Restaurant	Mie Ayam Bakso Balungan Mas Teguh	Jalan semarang demak, Sayung, Demak
+-6.92983	110.58141	37	Restaurant	Waroeng Pecel Ngumpet	Dukun,rt4 rw2
+-6.92990	110.54961	56	Other places	SPBE PT Panelia Ekysatya	Demak
+-6.92995	110.58590	63	Beauty and barber	Tanggol Jengkar	Demak
+-6.93048	110.53741	38	Restaurant	Rm Kade Masakan Padang	Jl. PLN No.18
+-6.93056	110.53771	26	Mosque	Masjid Al Ikhlas Onggorawe	Demak
+-6.93058	110.53711	9	School	SMP Negeri 2 Sayung	Demak
+-6.93105	110.53693	44	Other places	SMK Negeri 1 Sayung	Jl Raya Semarang Demak Km 14 Onggorawe Sayung Demak, Daleman
+-6.93108	110.54738	42	Other places	PT Delta Dunia Sandang Tekstil	Jl. Raya Semarang-Demak Km. 14, Tambakroto, Sayung
+-6.93110	110.59827	42	Other places	Yamaha mataram sakti karangtengah	Karangtengah (depan masjid pulosari) Buyaran, Demak
+-6.93113	110.53985	14	Restaurant	Pemancingan Resto & Cafe "Tambak Sari" Onggorawe	Loireng onghorawe
+-6.93168	110.53851	18	Cafe	Gorawe KM 12	Demak
+-6.93196	110.53985	14	Car and motorbike	Tol Semarang Demak	sayung
+-6.93212	110.53690	25	Restaurant	Rumah Makan Lestari	Demak
+-6.93242	110.53409	69	Other places	royzikina	Jalan Raya Sayung Demak 3
+-6.93266	110.53741	39	Other places	Pt.Surya Renggo kertas,Sayung-Demak	Demak
+-6.93292	110.53481	20	School	SDN Daleman	Gemulak, Sayung
+-6.93304	110.53636	-22	Gas station	SPBU Pertamina Onggorawe Sayung	Jl. Raya Semarang - Demak No.2
+-6.93358	110.53445	36	Health	Puskesmas Guntur I	Jalan Raya Guntur 226
+-6.93387	110.53310	41	Other places	YayasanAlinhadl	Jalan Raya Semarang-Demak 5
+-6.93387	110.53310	44	Car and motorbike	Mitsubishi Pusat Demak	Jalan Raya Karangrejo 83
+-6.93407	110.53284	29	Restaurant	Garang Asem Sari Rasa Kudus	Jalan Raya Kudus
+-6.93444	110.59828	10	Car and motorbike	Mboyo Aki	Jl.Raya Guntur,AgungMboyo
+-6.93472	110.53470	40	Other places	Pt. Saniharto	Demak
+-6.93555	110.53158	37	Other places	Pt Sanfood Prima	Jalan Raya Semarang-Demak
+-6.93573	110.52722	38	Other places	Proyek PT. ARKOF, Sayung, Demak	Jalan Raya Semarang-Demak
+-6.93574	110.59672	35	Other places	Madin Darul Ulum Tingalsari	Dukuh RT 005/003, Desa Pidodo , Kec. Karangtengah, Kab. Dema
+-6.93591	110.52727	4	Cafe	PT Aroma KopiKrim Indonesia	Jl. Raya Semarang - Demak No.KM. 12
+-6.93645	110.51749	24	School	SD Negeri Sidogemah 2	Sidogemah
+-6.93657	110.53452	49	Other places	PT Kailo Sumber Kasih	Jl. Raya Semarang - Demak No.2
+-6.93665	110.51985	20	Government office	Balai Desa Sidogemah	Demak
+-6.93671	110.52286	57	Other places	SMK Muhammadiyah 1 Sayung	Jalan Raya Sayung 11, Semarang
+-6.93714	110.52249	31	Restaurant	Warung Bebek Lamongan Cacak Sugi	Jl. Nasional 1
+-6.93733	110.52579	69	Other places	Menara Samudera	JL. Raya Semarang Demak, Km. 5.6
+-6.93771	110.58134	31	School	Madrasah Tsanawiyah Al Ikhwan	JL. Pondoksari, No. 353, Karang Tengah
+-6.93808	110.50056	38	School	BLKK Yayasan Nahdlotusy Syubban Sayung	Jl. Morosari-Sayung
+-6.93809	110.51852	47	Other places	kantor advokat & Pengacara MUDA Integrity Partnership Law Office	https://maps.app.goo.gl/fDjv57qowwE9Zt3M8
+-6.93809	110.51852	51	Other places	PT Artha Kayu Indonesia	Demak
+-6.93880	110.54116	32	Minimarket	L.O Grosir Demak	Jl.griya prima Utara gang 2 No.9, RT.1/RW.4
+-6.93895	110.56803	24	Shop	RUKO Margono	desa kedunguter
+-6.93908	110.51351	48	Other places	Pt. Charoen Pokphand Indonesia	Demak
+-6.93959	110.56853	28	Mosque	Masjid Kedunguter	Demak
+-6.93966	110.51531	-12	Alfamart	Alfamart	Jalan Wolter Monginsidi, Genuksari
+-6.93984	110.56567	23	Sport	Pemancingan kedunguter	Demak Regency
+-6.93989	110.50726	42	Government office	Pemakaman Umum Purwosari Sayung	Demak
+-6.94008	110.51398	67	Other places	Pelajar NU Pantura	Jalan Semarang-Demak 7
+-6.94014	110.51119	29	Other places	Yayasan Nurul Qur'an Sayung	Purwosari sayung demak
+-6.94016	110.51104	34	Beauty and barber	Batraja Makmur Wiretama	Jalan Raya Semarang Demak Km 5,6
+-6.94038	110.51289	59	Other places	CV Buana Harum Kharisma	Jl. Raya Semarang - Demak No.Km 10
+-6.94040	110.50796	31	Other places	Bkk Bhakti Karya Mandiri SMK N 1 Sayung	Jalan Raya Semarang-Demak KM10
+-6.94040	110.50796	47	Other places	Hartono Istana Teknologi PT	Jalan Raya Semarang-Demak KM10
+-6.94040	110.50796	55	Other places	Charoen Pokphand Indonesia PT Tbk	Jalan Raya Semarang-Demak KM10
+-6.94040	110.50796	73	Other places	Distributor Pakan Ternak Reg Jateng PT Charoen Pokphand Indonesia	Jalan Raya Semarang-Demak KM10
+-6.94047	110.50767	63	Other places	Ma Nahdlatu Syubban	Karangayu, Jl. Raya Semarang - Demak No.KM.10
+-6.94060	110.51027	45	Shop	Surya Langgeng Sejahtera	JL. Raya Semarang Demak KM. 5, 6, Pangkalan Truk Genuk Blok
+-6.94066	110.51196	6	Restaurant	Burjo Batas Kota	Jalan Semarang - Demak
+-6.94067	110.50786	42	Other places	Pondok Pesantren Nahdlotusy Syubban	Karang ayu
+-6.94069	110.51012	36	Shop	Citra Indo Mebel. CV	Jl. Raya Semarang - Demak No.Km 87
+-6.94071	110.51140	41	Other places	Pt. Varia Usaha Beton. Bsp Sayung	Jalan Raya Semarang-Demak
+-6.94077	110.51121	24	Shop	Abas elektronik	Sayung Kel., Sayung, Demak, Indonesia
+-6.94077	110.51121	31	Other places	Rozikan Cell	PRAMPELAN 5/5 SAYUNG
+-6.94077	110.51121	48	Other places	Najiha Cell	Sayung RT 02 RW 01 Sebelum Masjid al Mujahidin Sayung
+-6.94077	110.51121	51	Other places	Tata rias deviana	Sayung
+-6.94077	110.51121	54	Car and motorbike	Bengkel Las shimadawelder DEMAK-Semarang	Demak
+-6.94081	110.51167	47	Shop	Populer Perusahaan	Jalan Raya Semarang-Demak, Km 7
+-6.94081	110.51228	20	Shop	PT.Tunas Agro Persada	Jl. Raya Semarang - Demak No.KM. 10
+-6.94085	110.51006	41	Other places	Studio Naufal Fish Center - NFC	Karanganyar RT07/02 Karanganyar Demak
+-6.94088	110.51128	29	Shop	Jasa Pembuatan Mebel interior dan exterior Semarang	2GP9+RF4, Krajan Utara, Kalisari, Kec. Sayung, Kabupaten Dem
+-6.94089	110.51128	35	Restaurant	Warung Mangan Ora Patek Enak	Jl. Raya Semarang - Demak No.km 19
+-6.94093	110.50791	41	Shop	Grosir Sarung Batik sayung	RT.02/RW.01
+-6.94097	110.51158	39	Other places	Pt. Varia Usaha Beton. Bsp Sayung	Jalan Raya Semarang-Demak
+-6.94122	110.51027	41	Other places	Gigi Kita Denture Solution	Jalan Raya Semarang-Demak KM10
+-6.94146	110.50943	32	Hospital	Klinik Sayung Husada	Jl. Raya Semarang - Demak
+-6.94153	110.50940	36	Shop	Nisa Cell	Jl. Raya Semarang - Demak
+-6.94153	110.50951	52	Other places	FKTP dr.H.Fuad Alhamidy,M.Kes	Jl. Raya Semarang - Demak No.KM.10
+-6.94158	110.50686	53	Other places	Koramil 11 / Sayung	Sayung
+-6.94158	110.50811	33	Restaurant	RM Padang Samuri	Demak
+-6.94167	110.56901	24	Shop	Ihsan Betta Demak Indonesia	Kedunguter Kel., Karang Tengah, Demak, Indonesia
+-6.94184	110.50623	21	Mosque	Masjid Jami'	Masjid Jami' (Purwosari)
+-6.94188	110.50910	16	Shop	Pasar sayung	Jl. Raya Semarang - Tuban
+-6.94208	110.50662	38	Other places	Kali Pelayaran (kanal)	Demak
+-6.94211	110.50822	16	Government office	Kantor Camat Sayung	Jalan Raya Semarang-Demak
+-6.94215	110.50865	33	Restaurant	Warung Makan KONCO DEWE	Demak
+-6.94220	110.50355	35	School	Pondok Pesantren Al Inhadl	Jalan Raya Sayung 56
+-6.94223	110.50821	16	Shop	Pasar Tradisional Sayung Demak	Demak
+-6.94236	110.50641	52	Other places	Jembatan Batas Kota	Jalan Raya Semarang Demak sayung
+-6.94236	110.50790	7	Restaurant	Nasi goreng babat pak min	Jl. Raya Semarang - Demak No.10
+-6.94242	110.50564	7	Shop	Gurita Baby Shop	Jl. Raya Semarang - Demak KM 9,5, RT.01/RW.03
+-6.94249	110.50567	33	Restaurant	Warung Makan Mbak Atik	Jl. Raya Semarang - Demak Setro Kidul KM 9,5, RT.1/RW.3
+-6.94250	110.52611	40	Other places	Kali Babadan (vattendrag i Indonesien, Jawa Tengah, lat -6,94, long 11	Demak
+-6.94260	110.50481	69	Other places	Sumber Kencana Jaya UD	Jl. Raya Semarang - Demak No.7
+-6.94261	110.50534	36	Other places	Tunas Agro	Jalan Raya Semarang-Demak 10
+-6.94267	110.50426	14	School	Sd Negeri Purwosari 1 Sayung Demak	Desa Purwosari Kec. Sayung Kab. Demak
+-6.94277	110.50510	33	Hospital	Klinik rawat inap 24 jam sayung husada	Jalan Raya Semarang-Demak KM10
+-6.94282	110.50784	5	Sport	Toko Wiky Pancing	Jl. Purworejo, RT.02/RW.04
+-6.94284	110.50542	-23	Alfamart	Alfamart	RT.02/RW.04
+-6.94285	110.50090	7	Hospital	Puskesmas Sayung	Jalan Raya Sayung
+-6.94288	110.50830	35	Other places	Cipta Busana Jaya PT	Jalan Raya Semarang-Demak KM10
+-6.94289	110.50532	31	Sport	Healthy Gym dan Sanggar Senam Jessica	Jl. Raya Semarang - Demak No.7
+-6.94317	110.50227	9	School	Madrasah Tsanawiyah Nahdlatusy Syubban Sayung	Jalan Raya Semarang-Demak, Km. 09
+-6.94325	110.50241	60	Other places	Pangkalindo PT	Jalan Raya Semarang Demak Km 5, 6 Kompl Pangkalan Truk Genuk
+-6.94333	110.53749	37	Other places	Dumbuk el ahmad	Unnamed Road
+-6.94339	110.50137	62	Other places	Mekar Jaya Abadi	Jalan Raya Semarang-Demak Kawasan Pangkalan Truk Genuk Bl AA
+-6.94350	110.50215	-25	Indomaret	Indomaret Sayung Demak	Jl. Raya Semarang - Demak No.2 KM 9
+-6.94364	110.50135	32	Other places	Fajar Mulia Transindo	JL. Raya Semarang - Demak, Km 5,6, Komplek Genuk Blok B.30
+-6.94367	110.50092	34	Other places	Central Proteinaprima	Jalan Raya Semarang-Demak Km 8
+-6.94369	110.50130	48	Other places	KUA Kecamatan Sayung	Jl. Raya Semarang - Demak No.3512
+-6.94373	110.50320	32	Other places	Nn Multimedia Percetakan	Jl.menangeng rt 5 rw 5 kel.kudu kec.Genuk semarang
+-6.94398	110.50127	16	Government office	Kantor Camat Sayung	Jalan Raya Semarang-Demak
+-6.94399	110.50003	71	Other places	Sukabumi Trading Company	Jalan Raya Semarang Demak Km. 5, 36
+-6.94401	110.50010	72	Sport	Wijaya Angkutan	JL. Raya Semarang Demak Km. 5, 6, Blok D No. 8, 50118
+-6.94405	110.50060	24	Shop	Ning Sri Ready Mix	jln raya semarang demak km 9.5 sayung Demak
+-6.94405	110.50060	52	Other places	D'Loops & Veritop by Sanfood	JL. Raya Semarang - Demak KM 12.5
+-6.94406	110.53925	72	Other places	Paseban Jawi	prampelan rt 06 rw 05 sayung demak jawa tengah 59563
+-6.94410	110.50024	67	Other places	Albeta Wijaya	Jalan Raya Semarang - Demak, Km.16
+-6.94411	110.50064	19	Restaurant	Warung Mbak Ira	Demak
+-6.94427	110.50123	14	Pharmacy	PT Etercon Pharma	Jl. Raya Semarang - Demak
+-6.94441	110.50048	41	Other places	PT. Sayung Adhimukti	Jl. Raya Semarang - Demak No.Km 9 No. 2
+-6.94441	110.50053	33	Other places	Sinar Terang PT	Jl. Raya Semarang - Demak No.7
+-6.94457	110.50285	42	Other places	PT.Demak Putra Mandiri	Demak
+-6.94472	110.50008	52	Other places	PT Wijaya Elnusa	JALAN KALIGAWE
+-6.94548	110.51222	25	Sport	Lapangan Gelora Sayung	Sayung Lor
+-6.94610	110.51302	40	Minimarket	Kun Anta	Demak
+-6.94619	110.54486	8	Hospital	Puskesmas Sayung II	Sayung
+-6.94644	110.51350	35	Mosque	Mushola Assalam	Sayung Lor, RT.04/RW.02
+-6.94647	110.51345	56	Other places	Servis Laptop	Demak
+-6.94647	110.51345	56	Other places	Surya Laptop (servis dan jual beli)	Demak
+-6.94696	110.51411	7	Shop	Pasar Baja Sayung	Jalan Jalan raya Kalisari, Sayung
+-6.94719	110.51327	30	Mosque	Masjid Darussalam Sayung	Demak
+-6.94852	110.51979	1	School	MI Sunan Kalijaga	Babadan, RT.01/RW.01
+-6.94875	110.51694	52	Other places	AGEN GAMIS Branded	jl hasanudin rt 04 rw 07 sayung demak
+-6.94888	110.51878	27	Mosque	Masjid Jami' Al Mujahidin Sayung	Demak
+-6.94900	110.54140	53	Other places	Mas Darul Ulum Bulusari	JL.RAYA GENUK-PAMONGAN KM 9 BULUSARI SAYUNG DEMAK
+-6.95000	110.51700	27	Shop	Falisa Cell	jln Manangeng
+-6.95000	110.51943	38	Other places	Kali Penceng	Demak
+-6.95010	110.54668	24	Shop	Ragiel Jaya	Pilangsari
+-6.95153	110.58751	13	School	Pondok Pesantren Putra Putri Bustanu Adail Quran (Baq)	Demak
+-6.95192	110.59601	41	Restaurant	Toko r2 terpecaya	Karangtengah ds pidodo
+-6.95294	110.50810	8	School	MTs SA PP Hidayatul Quran	Jl. Kalisari-Sayung
+-6.95304	110.50774	12	Hotel	MA Hidayatul Qur'an	Ngepreh Sayung Demak
+-6.95322	110.50745	37	Restaurant	Nasi Goreng Mas Bram	Semarang Kota
+-6.95347	110.50764	13	School	MI Swasta Darussalam Ngepreh	Semarang Kota
+-6.95362	110.50541	61	Car and motorbike	Bengkel Motor Gita	Jl. Kidalem Raya
+-6.95398	110.58856	27	Mosque	Masjid Jami Roudhotul Mustqim	RT.04/RW.02
+-6.95402	110.58974	42	Other places	MI Nahdlotut Tholibin	RT.001/RW.002
+-6.95403	110.54469	65	Other places	IFNU jaya	Jl.Raya Onggorawe, Area Sawah
+-6.95460	110.57568	53	Other places	Balai Desa Sampang	Unnamed Road
+-6.95552	110.57204	37	Shop	Modern Elektronik	Jalan Kyai Sampang, Sampang Bakalan
+-6.95635	110.50699	12	Mosque	Masjid Jami Sambiroto Kudu	Kudu
+-6.95779	110.50171	5	Shop	Kudu Terang Elektronik	Jalan Kidalem Raya
+-6.95794	110.50146	32	Other places	Perumahan mutiara hati	Jalan Kidalem Raya 1
+-6.95811	110.54430	29	Restaurant	Lesehan & Bakaran Mbak Wik	Demak
+-6.95881	110.54432	45	Other places	GP Ansor dan Banser Desa Tambakroto	Jl Onggorawe-Mranggen KM 3, Gedung NU Desa Tambakroto (Kompl
+-6.95942	110.50014	2	School	Ponpes Darul Mustofa Nangeng Semarang	Jl.Ki senari 1 RT07 RW 05 Nangeng Kudu Genuk
+-6.95959	110.50002	7	School	SD Islam Nurul Quran	Jl. Laskar Hisbullah 2, RT.5/RW.5
+-6.96006	110.54397	18	Hospital	Puskesmas Sayung II	Desa
+-6.96032	110.50083	50	Other places	PT Total Bangun Sentosa	Demak
+-6.96038	110.54379	5	School	SD Negeri Tambakroto	Jl. Raya Onggorawe
+-6.96119	110.54204	30	Other places	DjhOz Tripp	Jl. Karang Panas, RT.05 rw01
+-6.96133	110.50747	18	Shop	Rumah kayu	jl kalisari sayung
+-6.96149	110.54305	28	Other places	Desa Tambakroto Kec. Sayung Kab. Demak	Jalan Onggorawe-Mranggen KM 3 Desa Tambakroto 59563
+-6.96205	110.50771	31	Shop	TS Cell Dukuhan	Demak
+-6.96210	110.50854	40	Car and motorbike	Bengkel Dinamo Najma Teknik	rt4 rw2
+-6.96218	110.54661	25	Shop	Ragiel Jaya	Pilangsari
+-6.96222	110.54332	43	Other places	Kali Peniar	Demak
+-6.96259	110.51048	7	Minimarket	Toko Keramik Mashuri	Jalan Kalisari RT 5rw 2 Sayung Demak
+-6.96312	110.53710	29	Shop	Poniman Mebel	RT.03/RW.02
+-6.96339	110.51276	44	Shop	Shaiin Jaya Aluminium	Kalisari, Sayung
+-6.96359	110.50931	5	Mosque	Masjid Baitussalam Dukuhan	Jl. Dukuhan
+-6.96365	110.54236	72	Other places	Kanopibajaringan.demak	Prampelan, Sayung
+-6.96437	110.52601	61	Other places	Bagus Kanopi	RT.01/RW.03
+-6.96440	110.52843	26	School	Pondok Pesantren Darul Ulum	Jalan Genuk Pamongan, Km. 09
+-6.96443	110.51546	7	Restaurant	Dinni Roti	Jl. Kalisari samping pasar kalisari, RT.06/RW.04
+-6.96445	110.51546	32	Shop	Toko Sylvia House Baby Shop	Jl Genuk Pamongan Kalisari RT 06 RW 04, Sayung
+-6.96457	110.51600	69	Other places	RGA Interior Design	Jalan Kalisari 28
+-6.96467	110.51789	25	School	MA Annidham Kalisari	RT.02 rw05
+-6.96483	110.52596	37	Other places	Karangasem Sayung Demak	Semarang Kota
+-6.96489	110.51799	7	School	Madrasah Aliyah An Nidham	JL. Genuk Pamongan, Km. 05, Sayung, Kalisari
+-6.96498	110.51748	25	School	SD Negeri Kalisari 1 Kec. Sayung Kab. Demak Jateng	Demak
+-6.96500	110.54177	65	ATM	Atm Mini Rozikan Cell	Jalan Onggorawe - Mranggen Km 4
+-6.96501	110.51798	41	School	Raudhatul Athfal Annidham	JL. Genuk - Pamongan, Km. 5, Sayung
+-6.96513	110.51806	21	Mosque	Masjid Nurussalam	Jalan
+-6.96689	110.57029	7	Mosque	Masjid Baitut Taqwa Tangkis	Tangkis, Guntur
+-6.96790	110.56962	9	School	Al Muhariyyah	Jl. Parboh Indah Rt.12/Rw.03 Krandon Guntur Demak
+-6.96816	110.52585	66	Other places	faizin property	karangasem
+-6.96851	110.52675	5	School	SMP IT Daarut tahfidz	jl genuk pamongan km 5
+-6.96878	110.52515	3	Shop	Galery Istana Frame	Jalan Manageng 1
+-6.96936	110.52921	35	Restaurant	Bakso Urat Pak Kafit Karang Asem	Jl. Manageng
+-6.96958	110.53001	49	Other places	Apotek Farmaza	Jalan Manageng, Demak 59563, Indonesia
+-6.97265	110.53638	52	Beauty and barber	Mega Salon Demak	Demak
+-6.97295	110.53614	9	Restaurant	Prapatan Bulusari-Demak	Bulusari Sayung Demak Ja-Teng
+-6.97297	110.53706	33	Shop	Toko Sepatu D	Jl. Manageng
+-6.97366	110.53694	45	Shop	Dokter Sepatu Almubarak	Demak
+-6.97366	110.56867	65	Other places	MIN 3 Demak	Demak
+-6.97374	110.50149	26	Other places	Madrasah Diniyyah Miftahul Athfal Kudu	Jl. Kramat 1
+-6.97395	110.50191	52	Other places	Hadroh Amal sholeh kudu	Jl Kudu Kramat RT O4/01 Kel kudu kec Genuk
+-6.97406	110.50233	4	Shop	TOKO Gaputra	Jalan Kramat 7
+-6.97406	110.50353	16	Hotel	Ponpes Al Huda Genuk	Kudu Genuk
+-6.97415	110.53941	29	Mosque	Masjid Bulusari	Demak
+-6.97425	110.51736	35	School	Madrasah Ibtidaiyah Al-Ikhlas	Jetaksari, Sayung
+-6.97430	110.53947	44	Sport	Toko Goes Ev Adi Jaya	Jalan Bulusari 8
+-6.97459	110.53883	33	School	SMK Hidayatul Mubtadiin	Demak
+-6.97460	110.54008	25	Government office	Kantor Desa Bulusari	Jalan Raya Bulusari Pamongan
+-6.97470	110.50475	16	School	Majlis Pesantren Amal Sholeh	Semarang Kota
+-6.97483	110.53616	-20	Indomaret	Indomaret Bulusari	8f8d8eb71b6ec4a
+-6.97494	110.54035	73	Beauty and barber	Lyla Style Bar	RT.06/RW.02
+-6.97498	110.53867	33	School	SMK Hidayatul Mubtadi'in	Demak
+-6.97500	110.54006	33	Other places	MI Islamiyah Bulusari	Jl. Ki Godek No.KM.07
+-6.97500	110.54032	36	Restaurant	Lontong bu Saimah	Demak
+-6.97520	110.54134	34	Other places	Jaya Ritelindo	Jalan Bulusari 8
+-6.97529	110.50009	52	Other places	Perum Salsabila Regency 3	Jalan Kudu
+-6.97545	110.50059	19	Mosque	Masjid Jami Al Anwar	Semarang Kota
+-6.97552	110.50056	62	Other places	Al Khaqqi	kudu
+-6.97566	110.50052	30	Other places	Madrasah Aliyah dan Madrasah Tsanawiyah Futuhiyyah Kudu	Jl. Raya Kauman Kudu Kelurahan No.50, RT.3
+-6.97576	110.59232	67	Other places	Saifullah KALIGRAFI	Dk. KRASAK, Ds. TEMUROSO RT:09/RW:03, Kec.GUNTUR Kab.DEMAK P
+-6.97590	110.58173	5	School	SMK Adi Bangsa Temuroso	smk adi bangsa
+-6.97598	110.59203	24	Mosque	Masjid Jami Baitul Izzah	Demak
+-6.97608	110.53653	14	Shop	Zidan Shoes	Unnamed Road
+-6.97610	110.59196	48	Other places	Pp Al Hidayat Krasak	Gg. Pratin
+-6.97632	110.54382	7	School	Yayasan Darul ULUM	Jl. Ki Godek
+-6.97651	110.59063	28	School	Pondok Pesantren Tholabatul Istiqomah	Jalan Kauman RT03/RW05 Temuroso Guntur Demak Kode Pos : 5956
+-6.97651	110.59063	53	Other places	Hubbunnabi Krasak	jl. kauman, Gg. Mawar, Krasak, Temuroso, Guntur
+-6.97699	110.54472	10	Government office	PPS Desa Kalisari	Jalan Genuk Pamongan 14
+-6.97699	110.54472	25	School	Smpit Daarut Tahfidz	Jalan Genuk Pamongan 14
+-6.97699	110.54472	41	School	Raudhatul Athfal Annidham 1	Jalan Genuk Pamongan 14
+-6.97767	110.56791	28	Shop	Rifal Cell	Jalan Krandon 2
+-6.97831	110.50610	23	Government office	Makam Mbah Jago	Semarang Kota
+-6.97885	110.54848	38	Restaurant	Soto Ayam Pak Mono	Jl. Ki Godek
+-6.97895	110.50060	14	Mosque	Mushola Al-Ikhlas	Jalan Mawar 3 1
+-6.97895	110.50347	43	Other places	Forklift Jateng	Kawasan Industri Banjardowo Tengah, Blok C No.8, Banjardowo
+-6.97902	110.50380	30	Mosque	Mushola Baitunnajah	Perum penggaron city, pemggaron
+-6.97903	110.50353	22	Restaurant	Toko Sembako Meisy	Semarang Kota
+-6.97913	110.50305	16	Hotel	Perumahan Penggaron City	Semarang Kota
+-6.97915	110.50065	29	Shop	Sellerian	Jl. Mawar 3 No.77, RT.008/RW.0001
+-6.97923	110.50069	47	Other places	Pratayan Tani Ternak Rumahan	Jl. Mawar 6 No.789, RT.008/RW.001
+-6.97929	110.50356	46	Shop	FitrahOnShop	Perumahan penggaron city, Blk. B No.19
+-6.97943	110.50712	38	Car and motorbike	Santoso Teknik	Rt03 Rw03, Jl. Raya Wringinjajar
+-6.97949	110.53815	14	School	SDN Bintoro 8	Jalan Imam Bonjol No.5
+-6.97974	110.50496	26	Shop	Toko Plywood.com	Jl Kudu Batas Desa Wringinjajar, Kota Semarang Tengah Indone
+-6.97993	110.55263	32	Mosque	Masjid Al Hasan	Demak
+-6.98000	110.50840	22	School	Omah Racun	Semarang Kota
+-6.98008	110.58263	34	Minimarket	Jayeng Motor	Jalan
+-6.98045	110.50916	16	Hospital	Klinik Irma Solikin	Semarang Kota
+-6.98049	110.55244	46	Other places	Retno musik rental sound sistem	Blerong rt06/02 gang suwung kec. Guntur kab.demak
+-6.98056	110.55312	43	Other places	Basecampe Teknisi Zm Audio Sistem	Blerong,Guntur,Demak
+-6.98065	110.55312	16	Shop	Toko RUZIQNAA part &servize	Blerong. RT 04 RW 03
+-6.98093	110.51009	48	Restaurant	Spesial Tomyam & Mie JB	Jl. Dalam Wringinjajar No.05/03
+-6.98096	110.53202	52	Other places	Klinik Pratama Rama Husada	Rumah Bersalin Rama Husada, Jl. Raya Onggorawe
+-6.98099	110.51085	47	Other places	Mbah Kenteng	Jl Kudu Raya, Jago Kenteng, Wringinjajar
+-6.98135	110.55356	39	Other places	Desa Blerong Guntur	Jl.Ki godek Kelurahan Blerong RT 04 RW 03 Kecamatan Guntur K
+-6.98159	110.50571	21	Attraction	Sumur Mbah Jago	Demak
+-6.98170	110.50513	50	Other places	Gedung NU Ranting Wringinjajar	Jalan Wringinjajar 1
+-6.98179	110.54252	73	Beauty and barber	NW Beauty Studio	Jl.Ki Gotek Raya Genuk Pamongan Demak
+-6.98210	110.50953	39	School	SDN Wringinjajar 3	Demak
+-6.98213	110.54236	29	Restaurant	Agen Sosis Mbayune Fir	Jalan Raya Pamongan 1
+-6.98226	110.50426	65	Car and motorbike	Bengkel Las SONGGO BAWONO	Jln sumur Mbah jago, RT.02/RW.03
+-6.98294	110.59974	51	Other places	Mas Asy-Syarifiyah Sarirejo	JL. RAYA PAMONGAN-GENUK KM.2 EMAIL. MASARIREJO@YMAIL.COM TEL
+-6.98300	110.55707	7	Government office	Kantor Desa Blerong	Jalan Karanganyar 2
+-6.98305	110.55749	16	Shop	Kali Sill	Demak
+-6.98326	110.58813	11	Restaurant	Pasar Wage	8f8d8c4da74175c
+-6.98328	110.50819	21	School	SMK Ki Ageng Jago	Jalan Raya
+-6.98359	110.50931	1	School	MTs AL Hamidiyyah Wringinjajar	Jalan Raya
+-6.98477	110.51325	39	Cafe	Counter mini cell	Wringin Jajar, putat Rt/Rw 01/04 Putat
+-6.98517	110.56448	54	Other places	Pasar ikan	Jalan kedung karang wedung demak 08872550403
+-6.98539	110.56309	36	School	Pondok Pesantren Tanwirul Wafa	Jalan Ki Godek
+-6.98620	110.56452	46	Beauty and barber	Kimbarbershop	Jalan Ki godek 7
+-6.98632	110.50786	33	Other places	Paud TK Ceria Wringinjajar	Jalan Wringinjajar 4
+-6.98663	110.56542	5	Minimarket	Toko Global Gaji	8f8d8c4db6427b6
+-6.98705	110.56589	12	Hotel	Pondok Pesantren Badrud Duja	Jalan Raya Pamongan
+-6.98719	110.56638	59	Other places	Milani Produk Interior	Jalan Kanal 1
+-6.98776	110.50742	21	School	SD Negeri Wringinjajar 1	Demak
+-6.98789	110.50241	10	Hotel	Pondok Pesantren Manbaul Huda	Demak
+-6.98789	110.50241	19	Shop	Risky Jaya Tripleks Murah	Jl Kudu Batas Desa Wringinjajar Semarang Jawa Tengah Indones
+-6.98789	110.50241	36	Other places	CV.Artha Mblumbang Semesta	Wringinjajar RT05/02.Kec.Mranggen
+-6.98789	110.50241	37	Other places	SMK Ki Ageng Jago Mranggen	r
+-6.98803	110.56712	14	Shop	Ascomp Cell	Demak
+-6.98821	110.52811	28	Other places	Puskesmas Mranggen 2	Jl. Raya Waru No.Raya
+-6.98822	110.52854	4	Restaurant	Pasar Waru	jl sawah besar
+-6.98904	110.51527	10	Shop	Berkah Shopp Bouqet	Dukuh Semen Pojok, RT.05/RW.04
+-6.98918	110.56818	11	Shop	GM Cell	Jalan Ki Godek, Gaji, Guntur
+-6.98934	110.50008	24	Shop	Optik alyn	Semarang Kota
+-6.98956	110.50554	27	Shop	Interiorku.id	Jl. Dalam Wringinjajar, RT.01/RW.02
+-6.98963	110.55603	34	School	MI Nurul Huda Blerong	Demak
+-6.98986	110.52794	28	School	Ponpes Tahfidzul Qur'an Assalam Waru Mranggen Demak	Demak
+-6.99005	110.53228	3	Restaurant	Kuliner khas Kudus di Griyo dahar mbk dwi	Jln waru _ngaluran Mranggen Demak
+-6.99005	110.53228	70	Other places	pusat property Mranggen	Mranggen Demak
+-6.99025	110.52738	32	Government office	Balai Desa Waru	Jl. Raya Waru No.Raya
+-6.99052	110.53288	32	Other places	MTs Anwarul Qur'an Waru	Jalan Waru Mranggen Demak 2
+-6.99073	110.50024	42	Shop	juraganaki	Jalan Wringinjajar 1
+-6.99077	110.53350	32	Other places	Pondok Pesantren Anwarul Quran	Jalan
+-6.99083	110.56971	38	Other places	Kali Setu (kanal)	Demak
+-6.99103	110.57089	36	Shop	Toko Bu Anis	Jalan
+-6.99108	110.52742	7	Shop	Toko Pertanian Rokib Waru	Jl. Raya Waru
+-6.99114	110.57103	53	Other places	Angkringan89	Ds.sidokumpul Rt 08 Rw 01 Kec.guntur,Kab.demak,jawa tengah
+-6.99144	110.57271	27	Government office	Balai Desa Sidokumpul	Demak
+-6.99145	110.57192	26	Mosque	Masjid Baitur Rohim	Sidokumpul, Guntur
+-6.99147	110.53326	23	Cafe	Cafe Anak Muda	tempat nyantai/Cafe, Waru RT 04/05
+-6.99157	110.51246	6	School	Sds It Miftahul Hidayah	J̤̈l̤̈ J̤̈ë̤m̤̈ä̤r̤̈ä̤ N̤̈ö̤ 09 S̤̈ë̤m̤̈ë̤n̤̈ M̤̈ë̤n̤̈ṳ̈r̤̈
+-6.99190	110.53487	53	Car and motorbike	Denmas tomy frame	Demak
+-6.99233	110.51868	33	School	PAUD RA MI Al-Mubarok	Demak
+-6.99260	110.57769	43	Shop	FIE Project	RT.04/RW.01
+-6.99285	110.58605	31	Other places	Amin Mandor	Ds. Sarirejo, RT.08/RW.01, Guntur, Demak Regency, Central Ja
+-6.99294	110.57554	2	Minimarket	TB Dinar Wira Usaha Jaya	Jalan Raya Pamongan
+-6.99342	110.53054	29	School	Puskesmas Mranggen	Jalan pucang peni raya mranggen Demak
+-6.99365	110.53831	7	Shop	CV. Eswe Mandiri	Jalan Raya 1
+-6.99367	110.56950	28	Car and motorbike	Pjm Motor Brt Op	jln. kamandowo 02/03 sidokumpul, Guntur, Demak
+-6.99368	110.57712	36	Shop	TB Lina Jaya	Jalan
+-6.99383	110.50400	43	Restaurant	Lif cor	Wringginjajar, mranggen Demak
+-6.99384	110.50392	49	Other places	perang Iran Israel Amerika	Wringinjajar teguhan
+-6.99386	110.53815	28	Shop	BakoeL MatreaL	Demak
+-6.99403	110.52629	64	Other places	Dr. Ayumi Dini Gunawati	Jl. Raya Waru No.16
+-6.99480	110.52602	41	Shop	Tutik Fashion Shop	Jl. Raya Waru No.16
+-6.99515	110.54159	5	Mosque	Masjid Ngaluran	Jl. Raya Ngaluran No.16
+-6.99632	110.58378	56	Other places	SD Negeri Sarirejo 1	Sarirejo Guntur Demak
+-6.99636	110.58276	32	Other places	SD Negeri Sarirejo 1	Sarirejo Guntur Demak
+-6.99637	110.59647	58	Other places	Pengobatan Alternatif Sayuti	Kragan Lama
+-6.99639	110.50993	19	School	SMP Assirajiyyah	Semen
+-6.99649	110.56809	66	Other places	AbyCreativeandCo	Jl. Kamandowo 5 No.9, RT.08/RW.3
+-6.99679	110.58488	53	Other places	MTS Swasta Asy-Syarifiyah	Jalan Raya Pamongan
+-6.99719	110.50407	47	Car and motorbike	Bengkel las anugerah	perumahan puri bukit ngaliyan
+-6.99729	110.58547	6	Mosque	Masjid Baitul Muttaqien	Demak
+-6.99751	110.54681	9	Restaurant	WM Defan Tegalsari	Jl. Raya Ngaluran No.16
+-6.99854	110.51151	43	Shop	Ragel Home Collection	Jalan Banowo, Menur, Mranggen
+-6.99889	110.53955	54	Other places	Kangen water Demak bisnis budosen	Desa Tegalarum Rt01 Rw 03 mranggen
+-6.99949	110.58392	66	Other places	Yayasan Manba'ul Qur'an	Demak
+-6.99970	110.59112	27	Government office	Kantor Desa Sukorejo	Jalan Raya Pamongan 29
+-6.99985	110.54148	16	Government office	Balai Desa Tegalarum	Demak
+-6.99999	110.59180	39	Other places	Angkringan Biasa	Jalan Raya Pamongan

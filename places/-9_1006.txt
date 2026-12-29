@@ -1,0 +1,593 @@
+-0.80000	100.64999	10	Restaurant	Sarimanggis	Objek Wisata Sarimanggis
+-0.80000	100.64999	14	School	SDN 01 T.Garam	Jalan Tuanku Imam Bonjol
+-0.80000	100.64999	15	Car and motorbike	Sahabat Motor Solok	jl.simpang rumbio kota solok
+-0.80000	100.64999	17	Cafe	Lapau saleh	Jl.kotobaru muarapanas
+-0.80000	100.64999	20	Hotel	JTB Surian	pantai cermin - surian - Jl.Padang mUarolabuah KM 99 - Depan
+-0.80000	100.64999	20	Restaurant	Pondok Sate"PAK ETEK"	Jalan .Lintas Sumatra -Solok Sawalunto.Guguk sarai Solok
+-0.80000	100.64999	21	Cafe	Bintang Lima Net Solok	5MV9+M8V, Jl. Syekh Sialahan, Supayang, Simpang Rumbio, Kec
+-0.80000	100.64999	24	Restaurant	Mheyda Food & Drink	Jln. Lintas Solok - Bukittinggi
+-0.80000	100.64999	27	Shop	Bunda z	Ksp Bareh Solok, Jalan Nasir Sutan Pamuncak 49
+-0.80000	100.64999	27	Shop	Sertifikat Halal Gratis	Jl. Raya Solok-Padang KM 17 Pasar Baru Guguk Kec. Gunung Tal
+-0.80000	100.64999	27	Shop	WidyaGorden	Muaro paneh
+-0.80000	100.64999	28	Church	Tarantang	ancol
+-0.80000	100.64999	3	School	Sman 3 Kota Solok	JL. AK GANI GURUN BAGAN
+-0.80000	100.64999	32	Car and motorbike	Bengkel NANDA MOTOR	jln lintas sumatra,solok-padang km14 sawah hilir talang
+-0.80000	100.64999	33	Other places	Jembatan Batiak Solok	Solok
+-0.80000	100.64999	36	Other places	Pondok Pesantren DR M Natsir	Jl. Padang-muarolabuah batu bagiriak alahanpanjang
+-0.80000	100.64999	36	Other places	Prima Niaga	Jalan Proklamasi 155
+-0.80000	100.64999	38	Other places	Laing Park	Jln.Taluak Laing,Kota Solok-Sumatra Barat
+-0.80000	100.64999	41	Other places	Iwapi Cv Surya Citra Pelaminan	JLN SIHOROK NO 21 ARO IV KORONG
+-0.80000	100.64999	41	Other places	MTsMuhammadiyah Sumani	Jalan Kasik Koto Sani Sumani
+-0.80000	100.64999	41	Other places	Sancu Sumatera Barat	Jl. Ata Jorong Pincuran Baruah Nagari Saok Laweh
+-0.80000	100.64999	45	Other places	Kangen Water Solok	Griya Suka Indah Blok G no 51 Tanah Garam
+-0.80000	100.64999	45	Other places	Mami Event & Wedding Organizer	Jalan Batanggawan no 6 Perumnas Batu Kubung
+-0.80000	100.64999	47	Other places	Skybar	The Edelweiss Hideaway Villa
+-0.80000	100.64999	49	Other places	Mc resto & karaoke keluarga	Jalan Dokter Perpatih Nan Sabatang 127
+-0.80000	100.64999	5	Cafe	Cyber Net Sumani	Jl. Lintas Sumatra jalan lurus Sumani-Singkarak
+-0.80000	100.64999	51	Other places	D'Lavaya Balinese SPA	Jl.Muchtar Laing nan balimo kel.Tanjung Harapan
+-0.80000	100.64999	52	Other places	Nagari Koto Baru Kec Kubung	Solok
+-0.80000	100.64999	53	Other places	Ayam aduan upik saonang	Jln Halaban Panyakalan , Belakang Taman Asri Tahap 1 kab, So
+-0.80000	100.64999	57	Other places	Wisata alahan panjang	KH.DEWANTORO
+-0.80000	100.64999	61	Other places	MTsN Kota Solok	Kota Solok
+-0.80000	100.65000	9	Hotel	Simpang Rumbio Homestay Kota Solok	Jl. Natsir Sutan Pamuncak, Kel. Simpang Rumbio, Kec. Lubuk S
+-0.80001	100.64193	37	Mosque	BabulKhairat	Guguk Mansiro, Jr. Bali Sulit Air, Sulit Air, Selayo
+-0.80016	100.66562	38	Shop	Internet Labor Komputer	Jl. Dt. Perpatih Nan Sabatang No.99
+-0.80017	100.65331	14	Shop	Megumifurniture	Solok
+-0.80030	100.66582	32	Restaurant	R.M Sawah Ladang	Jalan By Pass Sutan Pamuncak, Simpang Rumbio
+-0.80036	100.66586	5	Bank	BPR Prima Mulia Anugrah	Jl. Nasir Sutan Pamuncak By Pass
+-0.80037	100.66691	34	Travel	Malala Ticket and Souvenir	Jl. Pulai No.2
+-0.80041	100.66696	30	Shop	Malala Store and Tour	Malala Store, Jl. Pulai
+-0.80041	100.66936	13	Hospital	Ruang Jantung Rsu Solok	RSU Solok, simpang rumbio
+-0.80042	100.66582	4	Car and motorbike	Sahabat Motor Solok	jl.simpang rumbio kota solok
+-0.80042	100.66934	14	Health	OK Central RSUD M. Natsir	Simpang Rumbio Lubuk Sikarah
+-0.80044	100.66701	6	Shop	Aneka Listrik	Jl. Pulai
+-0.80044	100.66703	7	Shop	Sarana Smartphone	Jl. Pulai
+-0.80045	100.66531	45	Car and motorbike	Yan Motor	Jl. Nasir Sutan Pamuncak
+-0.80047	100.63068	44	Other places	Restu Ibu Studio	Parak Karambia, Parak Gadang
+-0.80047	100.67241	28	Other places	TK Islam Modern Fahmil Qur'an	Jl. Manunggal Aro IV Korong
+-0.80050	100.66579	14	Restaurant	Bandrek House 46 solok	Jalan Natsir Jalan Nasir Sutan Pamuncak
+-0.80050	100.66837	56	Other places	HCU Interne	Jl. Pulai
+-0.80051	100.66903	16	Hospital	Rumah Sakit Umum Daerah Solok	Jalan Simpang Rumbia
+-0.80056	100.66558	1	Sport	Zacozi Pancing	Jl. Nasir Sutan Pamuncak
+-0.80057	100.66499	16	Gas station	Toyota Service Station	Solok
+-0.80057	100.67229	2	School	TK Negeri Pembina Kota Solok	Jl. Taruko No.36
+-0.80064	100.65646	4	School	TK Pertiwi Kota Solok	Korong Jl. Puti Indo Jati No.IX
+-0.80066	100.66866	24	Hospital	Poli Obgyn RSUD Solok	Simpang Rumbio
+-0.80067	100.66727	2	Minimarket	Toko Ken	Jl. Pulai
+-0.80068	100.66532	23	Restaurant	Soto Urang Awak Solok	Jl. Nasir Sutan Pamuncak
+-0.80071	100.66508	32	Car and motorbike	Sinar Motor	Jl. Tj. Paku
+-0.80074	100.64284	7	Hospital	Puskesmas Muara Panas	Jalan Muara Panas
+-0.80075	100.66507	40	Other places	Auto 2000 Solok	Jl. Nasir Sutan Pamuncak
+-0.80075	100.66866	5	Hospital	RSUD Mohammad Natsir	Jl. Nangka
+-0.80085	100.66691	45	Shop	Istana Hijab Aris'Co	Jalan
+-0.80085	100.66886	9	Hospital	Igd Rsud Solok	Solok
+-0.80088	100.66744	33	Shop	Nabila Shoes	Jl. Pulai
+-0.80088	100.66873	17	Mosque	Masjid Agung Kodya Solok	Jalan Simpang Rumbio,Simpang Rumbio,Lubuk Sikarah
+-0.80090	100.66872	5	Hospital	Gedung Pusako VIP Rsud M. Natsir	Simpang Rumbio Lubuk Sikarah
+-0.80092	100.66689	27	Restaurant	Martabak Mesir	Jalan Syech Supayang
+-0.80094	100.64578	10	Shop	Aneka Jamu Toko	Psr Raya Tahap IV 18-20,Koto Panjang,Tanjung Harapan
+-0.80094	100.64580	41	Shop	Aliran Detik Toko	Jalan Pandan
+-0.80096	100.64498	25	Mosque	Masjid Ikhwanul Muslimin	Jalan Kandang Aur
+-0.80101	100.66766	7	Shop	TokoMu MAZAYA	Jl. Pulai No.8
+-0.80104	100.64313	9	School	Sekolah Menengah Pertama Negeri 2 Danau Kembar	Jalan Kampung Batu
+-0.80107	100.64668	25	Mosque	Masjid Darulhikmah	Jalan Lakuak
+-0.80119	100.65294	19	Shop	Bussinis Ali Sentral Jepara	Jalan Dr Hamka 140
+-0.80120	100.66756	32	Cafe	NC Juice	Jl. Pulai
+-0.80120	100.66785	35	Restaurant	PECEL LELE Cak Wawan	Jl. Pulai No.4
+-0.80123	100.66768	28	Restaurant	CFC - Chaira Fried Chicken	5MX9+G37Jl. PulaiSimpang
+-0.80127	100.66861	34	Restaurant	Ampera Dua Saudara	Jl. Biruhun
+-0.80131	100.60982	26	Mosque	Masjid Babussalam	Jalan Aro Talang, Gunung Talang, Tanah Garam
+-0.80131	100.66487	4	Pharmacy	Apotek Zafira	Simpang Rumbio Lubuk Sikarah
+-0.80133	100.66187	26	Mosque	Masjid Al-Hikmah	Aro IV Korong, Tanah Garam
+-0.80135	100.65601	8	Bank	BPR Gunung Talang PT	Jalan Pasang Usang
+-0.80142	100.65388	19	School	SDN 04 lX Korong Kota Solok	Solok
+-0.80158	100.66708	3	Government office	Bawaslu Kota Solok	Jalan Syekh Supayang 1
+-0.80161	100.67649	27	Other places	MAN Kota Solok	Simpang Rumbio Lubuk Sikarah
+-0.80163	100.65267	65	Other places	Koperasi Sinar Usaha	Jalan Hamka 81
+-0.80168	100.64294	9	Restaurant	Cupak Pondok Nasi Goreng	Jalan Raya Cupak
+-0.80169	100.64293	36	Shop	Simpang Tiga Toko	Jalan Pemuda 1
+-0.80173	100.66373	47	Other places	HM Sampoerna Solok	Solok
+-0.80173	100.66816	11	Shop	Hanania mart	Jl. Pulai
+-0.80181	100.64664	68	Other places	PT Telekomunikasi Indonesia Tbk	Jalan Sultan Syahril 4
+-0.80195	100.67155	26	Mosque	Masjid Nurul Ilmi	Komplek PLN
+-0.80198	100.66397	53	Other places	Kota Baru Solok	Jalan Raya Solok - Padang
+-0.80204	100.66383	43	Other places	Rangkayo Mulia Haramain Solok	JL. Dr. Hamka No127 Kampai Tabu Karambia, Lukah Pandan, Kec
+-0.80213	100.64421	44	Mosque	Mushalla SMK-2	Komp. SMK-2, Tanjung Harapan, Ix Korong
+-0.80217	100.66374	43	Other places	Klinik Permata Bunda	Bypass solok
+-0.80218	100.66386	6	Hospital	RSIA Permata Bunda	Jl. By Pass Ktk
+-0.80219	100.64536	100	ATM	ATM Bank Nagari	Kantor Bank Nagari Cabang Solok, Jalan Sudirman I, Ix Korong
+-0.80225	100.65412	50	Beauty and barber	Wella Salon	Jalan Raya Solok-Padang km 1
+-0.80225	100.66300	31	Other places	Kola Beton	Jl. By Pass Ktk No.205
+-0.80230	100.66158	34	Other places	Toko Pelita Kaca	Jl. By Pass Ktk
+-0.80236	100.66731	7	School	TK Tunas Harapan	Dekat Surau Aua Kuning, Jl. Pulai No.17
+-0.80248	100.67300	41	Car and motorbike	Suzuki Dealer	Jalan By Pass Simpang Rumbio Simpang Rumbio Lubuk Sikarah
+-0.80249	100.66142	5	Car and motorbike	Mitra Mobilindo solok	Jl. Nasir Sutan Pamuncak Jl. By Pass Ktk
+-0.80252	100.64434	61	Other places	SDN 24 Saning Bakar	Psr Sumani
+-0.80252	100.64484	39	Government office	Yayasan Pesantren Darussal PD	Jalan Raya Sumani
+-0.80254	100.64427	43	Mosque	Mushalla Nurul Lawwah	Sungai Kunyit, Ix Korong, Sangir Jujuhan
+-0.80259	100.64483	6	Government office	Yayasan Masjid Raya Cupak	Jalan Raya Cupak
+-0.80260	100.66190	27	Car and motorbike	Danau Kembar Motor	Jl. Nasir Sutan Pamuncak Jl. By Pass Ktk
+-0.80261	100.66232	9	Restaurant	Sekoteng & Lontong Malam	Jl. Nasir Sutan Pamuncak Jl. By Pass Ktk
+-0.80264	100.65262	63	Other places	Perumahan jasa malindo	Jl. DR. Hamka No.43
+-0.80264	100.66924	43	Car and motorbike	Andryan Astra Daihatsu Sumbar	Jalan KH Sulaiman 87
+-0.80264	100.66924	54	Travel	Maqbul Tour & Travel Umroh	Jl. Bypass KTK, Simpang Rumbio, Kota Solok
+-0.80265	100.65276	57	Beauty and barber	Rumah Cantik L'Oase	Jl. DR. Hamka
+-0.80266	100.65399	60	Other places	PooL Jasa Malindo	Solok
+-0.80266	100.66929	29	Shop	Indra garden	Solok
+-0.80270	100.64418	51	Other places	MTsN Tembok Kacang	Jalan Tembok Kacang Ix Korong Tolok
+-0.80274	100.64071	25	Mosque	Masjid Nurul Akbar	Kayu Jao, Gunung Talang, Selayo
+-0.80280	100.64446	30	Mosque	Masjid Raya Selayo	Galanggang Tangah selayo
+-0.80282	100.64464	10	School	SD Negeri 22 Tanjung Alai	Jalan Raya Tj Alai
+-0.80287	100.66949	47	Car and motorbike	Deckra Motor	Jl by pass simpang rumbio
+-0.80290	100.65436	23	Shop	Bonsai Kelapa Solok	Jln Parak Indah, Kelurahan IX KorongI, Lubuk Sikarah, Kota S
+-0.80291	100.65275	25	Government office	Kantor Lurah IX Korong	Jl. DR. Hamka No.114
+-0.80292	100.66086	54	Other places	Koto Baru Solok	Jalan Raya Solok-Padang
+-0.80298	100.66092	27	Travel	Bunda Travel Solok	Jl.ByPass KTK Simpang ARO Kota Solok
+-0.80300	100.64433	46	Shop	WSLIC 2	JL Talago, No No.5
+-0.80300	100.64440	41	Sport	Matahari Fitness	Jalan KH Achmad Dahlan Solok West Sumatera Kampai Tabu Karam
+-0.80305	100.64437	41	School	SD N 1 Tanah Garam	Jalan Syekh Zakaria
+-0.80306	100.64437	38	Other places	SMA Negeri 3 Solok	Jalan AK. Gani Gurun Bagan Vi Suku Lubuk Sikarah
+-0.80306	100.64438	69	Other places	Mitra Dana Putra Utama Finance	Jalan Profesor Doktor Hamka 2
+-0.80307	100.66111	46	Other places	Rindang catering	jl adinegoro by pass ktk\n
+-0.80310	100.64445	52	Other places	Taman Pendidikan Alquran Masjid Raya Muara Panas	PERHENTIAN BENDI
+-0.80311	100.64165	42	Shop	Lubuk Agung Toko	Psr Raya III Bl VIII/28,Koto Panjang,Tanjung Harapan
+-0.80311	100.65206	8	Restaurant	D'Relazion	Jalan Dr.Hamka 9
+-0.80311	100.66064	25	Mosque	Masjid Al-Muhajirin Perumnas Koto Baru	Jalan Singkarak Raya
+-0.80314	100.65235	8	Shop	Tri Buwana Komputer	Jl. DR. Hamka
+-0.80330	100.64184	67	Other places	Tiga Putra Bangunan Toko	Jalan Jenderal Ahmad Yani
+-0.80330	100.64530	63	Other places	Sekolah Dasar Negeri 05 Koto Lawas	Jalan Balai Nan Tigo Koto Laweh
+-0.80330	100.66029	12	Shop	Pasar HP Jaya	Depan Masjid Nurul Taqwa Kel. KTK, Jl. Tj. Paku
+-0.80333	100.66064	23	Mosque	Masjid Nurut Taqwa	Jalan Solok - Padang
+-0.80338	100.67062	33	Other places	Cahaya Tani Makmur	Jl. Pulai No.38
+-0.80339	100.64612	44	Mosque	Mushalla Babelang	Garabak Data, Tigo Lurah Bajanjang, Kampai Tabu Karambia
+-0.80340	100.65186	63	Other places	Suara Citra Radio	Jalan Raya Koto Baru
+-0.80345	100.64217	31	Restaurant	Pondok Salero	Jalan Raya Sukarami
+-0.80346	100.66032	2	Shop	Bakerindo Solok	Jln. Raya Lintas Sumatera, KM 1, Kelurahan KTK, Kecamatan Lu
+-0.80361	100.65256	28	Government office	Dinas Perumahan Dan Kawasan Permukiman Kota Solok	Solok
+-0.80368	100.66010	57	Car and motorbike	AJP Vulkanisir Ban	Jl. Nasir Sutan Pamuncak
+-0.80375	100.64639	44	Mosque	Mushalla Banda Dalam	Balai Garabak, Hiliran Gumanti, Kampai Tabu Karambia
+-0.80379	100.65997	27	Shop	JAYA MP	jln bypass KTK
+-0.80382	100.65960	14	School	TK Islam Modern Fahmil Qur'an	Jalan Manunggal Aro IV Korong
+-0.80385	100.67091	45	Restaurant	Sandwich dan pop ice ossy	Jl simpang empat Jl. Pulai
+-0.80392	100.65913	55	Other places	Pandan Puti Ktk	Solok
+-0.80394	100.67065	20	Shop	PASA SOLOK	Pasar raya solok
+-0.80394	100.67065	4	Cafe	Bintang Lima Net	Jalan Solok - Muara Panas, Simpang Rumbio Kecamatan Lubuk Si
+-0.80398	100.65852	25	Car and motorbike	Anugrah Variasi Cuting Sticker	Jalan Nasir Sutan Pamuncak
+-0.80409	100.67059	21	School	SDIT Iqra Kota Solok	Jl. Pulai
+-0.80424	100.64330	29	Mosque	Mesjid Nurul Yaqin	Jr Ujung Ladang, Koto Singkarak
+-0.80424	100.65884	8	Restaurant	Rm. Tabu Sarumpun	Jl. By Pass Ktk
+-0.80428	100.65251	9	Shop	Yandi Gede Collection	JL By Pass Lukah Pandan
+-0.80429	100.65826	28	Car and motorbike	Bengkel mobil auto repair engine	Kampai Tabu Karambia, Kec. Lubuk Sikarah, Kota Solok, Sumate
+-0.80429	100.65826	42	Other places	Martabak Kering MARKING	Jl.Adityawarman, Kampung Jawa, Tanjung Harapan
+-0.80429	100.65826	52	Car and motorbike	Robi Toyota Padang	jalan pandan ujung, dekat lampu merah sebelah kiri dari pasa
+-0.80436	100.65296	14	School	Smp It Iqra' Kota Solok	Simpang Rumbio
+-0.80448	100.65348	22	Mosque	Masjid Al Firdaus	KTK
+-0.80449	100.65260	28	Other places	Central Digital Photo	Jl. DR. Hamka
+-0.80452	100.65249	34	Car and motorbike	CV Deras Mobilindo	Jalan Dr. Hamka Lukah Pandan KTK 45
+-0.80458	100.65237	47	Travel	Pt Saudi Islamic Tour | Kantor Pusat	Lukah Pandan, Jl. DR. Hamka
+-0.80463	100.66016	17	Government office	Kantor Lurah KTK	Jl. Pandan Puti No.5
+-0.80465	100.65838	25	Mosque	Surau Latiah Cagar Budaya	Jl. Tj. Paku No.133
+-0.80481	100.65237	39	Travel	Pool Fifafel Trans	Jln Prof Dr Hamka lukah pandan kota solok
+-0.80487	100.65245	7	Restaurant	Lapau Nasi Lapan Ampek	Jl. DR. Hamka
+-0.80488	100.65810	8	School	SDN 07 Ktk	Jl. Nasir Sutan Pamuncak No.101
+-0.80491	100.65264	39	Shop	Asyifa bangunan Toko	Jl. DR. Hamka No.Kel
+-0.80507	100.65864	55	Other places	Gaung	Gaung
+-0.80528	100.65274	21	School	Studio Senam Bilqis	Jl. DR. Hamka No.146
+-0.80530	100.65272	4	Cafe	Warung Lukah Pandan	Jl. Raya Padang - Solok
+-0.80532	100.66833	5	Shop	ISTANA HIJAB Aris'co - Kota Solok	simpang rumbio
+-0.80544	100.61670	29	Mosque	Masjid Al Falah	Jalan Kubang Nan Duo, Payung Sekaki, Selayo
+-0.80558	100.67439	24	Restaurant	Santuy cafe	Solok
+-0.80559	100.67146	47	Hotel	Komplek kesehatan	Jl. Pulai No.5
+-0.80561	100.67276	4	School	SDN 21 Simpang Rumbio	Jl. Pulai No.5
+-0.80570	100.65237	12	Government office	Gedung Kubung tiga belas,nganter yorel lomba kolase	Solok
+-0.80573	100.65473	62	Other places	DPD Partai NasDem Kota Solok	Jl. By Pass Ktk
+-0.80581	100.67551	24	School	Tk Lukmanul Hakim	Solok
+-0.80582	100.64123	6	Mosque	Masjid Al Kautsar Munggu Tanah	Jl. Munggu Tanah
+-0.80585	100.65520	28	Car and motorbike	Fajarindo Cuci Mobil & Motor	KTK, Jl. By Pass Ktk No.Km 100
+-0.80586	100.65243	27	Other places	Gedung Kubuang 13	Jalan
+-0.80593	100.65163	26	Government office	Dinas Pemberdayaan Masyarakat Perempuan dan Perlindungan Anak	Komplek Kubuang Tigobaleh Jl. DR. Hamka No.13
+-0.80600	100.65996	17	Government office	Puskesmas KTK Kota Solok	Solok
+-0.80605	100.61413	36	Mosque	Masjid Nurul Huda	Jalan Sungai Panasahan, Hiliran Gumanti, Selayo
+-0.80605	100.65267	23	Sport	M3 Gym	Solok
+-0.80606	100.67588	36	Minimarket	Kadai Zizi	Jl. Ketaping No.222
+-0.80607	100.65266	38	Sport	Shafir GYM	Jalan By Pass Lukah Pandan
+-0.80613	100.65396	8	School	PAUD Harapan Bangsa	Jl. By Pass Ktk
+-0.80617	100.65259	34	Shop	Allfenger Lite	Jl. DR. Hamka
+-0.80619	100.65466	-23	Gas station	SPBU KTK	Jl. Nasir Sutan Pamuncak
+-0.80647	100.65387	23	Shop	Jaya MP Cell	Jalan By Pass Samping SPBU, Kel. KTK, Kec. Lubuk Sikarah
+-0.80659	100.65276	62	Other places	Pos Lantas Simpang Koramil Selayo	Jl. Selayo - Padang
+-0.80660	100.65372	58	Other places	Bengkel Las Family1jaya	Jl. By Pass Ktk
+-0.80663	100.65302	54	Car and motorbike	baron motor servis	Jl. By Pass Ktk
+-0.80665	100.67353	17	Mosque	Masjid Al-Amin	Aie Tajun
+-0.80668	100.64998	40	Mosque	Masjid Bawah Tandikek	Gando, Kubung, Selayo
+-0.80670	100.65290	32	Shop	Annisa Florist Solok	Jalan Raya Solok - Padang 7
+-0.80670	100.65290	45	Other places	Perkebunan Wakaf Produktif Pesantren Qur'an	jl. simpang III kayu aro no 24 sebelah mussola firdaus nagar
+-0.80670	100.65290	54	Other places	Koto Baru Solok	Jalan Raya Solok-Padang
+-0.80679	100.65265	8	Shop	Yeni Batik dan Konveksi	Jalan Raya Solok-Padang, Salayo Galanggang Tangah, Kubung
+-0.80706	100.65292	32	Other places	Umkm solok bangkit	Jl. Raya Solok - Padang, By Pass, Selayo
+-0.80713	100.64113	60	Other places	Bumi Florindo Utama. CV	JL. Tabuah Puluik-Puluik
+-0.80731	100.65269	40	Travel	Baypass	Gedung Promosi Ukm Kabupaten Solok
+-0.80732	100.65279	36	Restaurant	Tiga Putra Mart	Solok
+-0.80734	100.67422	68	Other places	Rajawali Interindo	Jl. Pulai No.48
+-0.80740	100.67435	8	Restaurant	Pempek Z3	Simpang Pulai, Jl. Pulai
+-0.80748	100.65266	40	Car and motorbike	RS Motor	Jalan Solok - Padang KM 1 Kenagarian
+-0.80750	100.65165	26	Mosque	Masjid Nurul Yatim	Jr. Pasar Jum`at, Tanjung Bingkung, Koto Baru, Kubung
+-0.80762	100.65260	33	Shop	Pegadaian	Solok
+-0.80776	100.65692	31	School	TK IT Saadiah	Solok
+-0.80784	100.65259	14	Travel	Kota Solok	Solok
+-0.80793	100.65255	18	Restaurant	RM. Montir Solok	bepas salok
+-0.80794	100.67517	7	Cafe	Dama Cafe simpang pulai	Jl. Pulai No.72
+-0.80797	100.65289	28	Car and motorbike	Saudara Motor Selayo	Jalan Raya Solok
+-0.80806	100.66868	7	Hospital	Bangsal Bedah RSUD Solok	Simpang Rumbio
+-0.80819	100.67522	1	Minimarket	SRC Toko Puja	Jalan Simpang Pulai Simpang Rumbio Lubuk Sikarah, Solok Suma
+-0.80824	100.65683	8	School	SMK MTs SLB ABW Salayo	Saribulan, Jln
+-0.80827	100.67538	31	Other places	ALFA bangunan	Simpang Pulai
+-0.80829	100.68071	28	Mosque	Mejid Agung - Al Muhsinin	solok
+-0.80839	100.65254	8	Shop	Nadia Paratama Exclusive Furniture	Jl. Raya Padang - Solok
+-0.80839	100.67572	15	Hotel	Nusa Indah 7 Simpang Pulai	Solok
+-0.80840	100.67566	20	Restaurant	Sekotang BJ	Solok
+-0.80841	100.65409	39	Other places	Prioritas Solok	Jalan Datuk Perpatih Nan Sabatang 247
+-0.80841	100.67437	7	Cafe	Pondok Bang Jr	Jl. Basir Rustanyun
+-0.80847	100.67451	52	Other places	Salim Gorden	Jl.Raya Muara Panas Koto Anau Jembatan Besi Sesudah Simpang
+-0.80853	100.67563	9	Shop	Pesona PS	Jalan Raya Panyakalan Koto Baru Simpang Pulai Kubung
+-0.80854	100.67567	14	Pharmacy	Apotek Rini	Jalan Halaban
+-0.80856	100.66234	46	Other places	Komp Pandan Puti Indah Solok	Jaln Tuanku Syekh Sialahan
+-0.80861	100.67587	39	Car and motorbike	Arena Variasi	Jalan Simpang Pulai No 17 Halaban Subarang Koto Baru Kubung
+-0.80869	100.65252	29	Car and motorbike	Salayo Motor	Jl. Raya Padang - Solok No.KM 2
+-0.80877	100.65255	53	Other places	ECORacing Sumatera Barat	Jl. Raya Solok Padang Km 1 Selayo Kabupaten Solok Sumatera B
+-0.80884	100.65366	33	Other places	SMP N 1 Kubung	Jalan Tampuniak salayo
+-0.80889	100.67513	28	Other places	Wahana Permai - Simpang Pulai	PERUM WAHANA PERMAI, SIMPANG PULAI, JORONG SUBARANG, NAGARI
+-0.80892	100.67061	13	Mosque	Masjid Sabilul Haq	Solok
+-0.80894	100.67605	9	Shop	Jaya MP Toys Simpul	Jalan Simpang Pulai Komplek Perumahan Nusa Indah
+-0.80895	100.65233	72	Travel	Agen Bus Karina	Jalan By Pass
+-0.80901	100.65262	32	Other places	Timbangan Gantung	Jl. Raya Padang - Solok
+-0.80911	100.65241	37	Restaurant	Martabak Mesir Zunayra	Solok
+-0.80912	100.67612	2	Minimarket	Simpangpulai	Jl. Raya Panyakalan
+-0.80930	100.67679	34	Restaurant	Saung Batupang	Jl. Selayo - Padang No.95, Koto Baru, Kec. Kubung, Kabupaten
+-0.80937	100.65232	33	Beauty and barber	Pangkas Rambut Hafizh	Jl. Raya Padang - Solok
+-0.80964	100.67448	59	Other places	Effect Brother Metal Workshop	Jl. Wahana Permai
+-0.80967	100.67696	5	Shop	Zikra Fajar Perabot	Halaban Subarang, Koto Baru, Jalan Raya
+-0.80970	100.67132	41	Other places	Komplek Perumahan Garuda Permai	Jl. Basir Rustanyun No.1000
+-0.80970	100.67709	35	Pharmacy	Riska Farma Apotik	Jalan Air Mati 249
+-0.81006	100.67752	28	Mosque	Masjid Al Ikhwan	Jalan Simpang Rumbio
+-0.81010	100.66465	29	Other places	SMPN 5 Solok	Kampai Tabu Karambia Lubuk Sikarah
+-0.81013	100.66457	5	School	Junior High School State 5 of Solok City	Jl. Pandan Puti No.43
+-0.81020	100.62026	26	Mosque	Masjid Baitul Makmur	Jalan Sarik Bayang, Lembah Gumanti, Selayo
+-0.81058	100.65643	31	Other places	Sma Negeri 1 Kubung	kabupaten solok
+-0.81084	100.65690	50	Other places	Sman 1 Kubung	JL. RAWANG SARI - SELAYO
+-0.81091	100.68121	7	Shop	Mawar super Laundry Pelicin dan Pewangi Pakaian	Solok
+-0.81110	100.65222	14	Shop	Annisa Florist Solok	Jalan Raya Solok - Padang No. 7 B Selayo
+-0.81116	100.65170	54	Other places	Althaf Digital Printing	km 1salayo,, Jl. Raya Padang - Solok, Selayo, Kec. Kubung, K
+-0.81117	100.67085	2	Shop	Toko Bintang Bangunan	Jl. Solok - Muara Panas
+-0.81132	100.69097	51	Other places	Perumahan Gardena Maisa 4	Solok
+-0.81137	100.65163	33	Pharmacy	Apotek Salayo	Jl. Raya Padang - Solok
+-0.81143	100.65158	11	Hospital	Puskesmas Selayo	Jl. Raya Padang - Solok
+-0.81160	100.65250	52	Other places	Bengkel Las Rizky Jaya Tehknik	Jl Lintas Solok-Padang, Selayo, Kecamatan Kubung, Kabupaten
+-0.81161	100.65143	6	Mosque	Mesjid Raya Selayo, Selayo - Kab. Solok	Jorong Galanggang Tangah Salayo Solok - Sumbar
+-0.81177	100.65379	27	Sport	Hall Badminton Selayo	Solok
+-0.81181	100.65126	24	Government office	Kantor Wali Nagari Selayo	Solok
+-0.81186	100.65140	8	Restaurant	Rumah Makan Antana	Jl. Raya Padang - Solok
+-0.81186	100.67981	49	Other places	SDN 33 Kotobaru	Solok
+-0.81257	100.65100	20	Minimarket	Simpang Sentral KUD	Sawah Sudut
+-0.81258	100.65112	17	Shop	simpang selayo	TOKO SEPATU NABILA
+-0.81268	100.65128	37	Shop	Inara Hijab Boutique	Tepi Air No 3 A Selayo, Selayo, Kubung
+-0.81269	100.63870	67	Other places	Kurnia Putri Toko	Jalan Batas Kota Kayu Kalek 36
+-0.81273	100.65103	8	Shop	Ratu Fashion	Jalan Lintas Solok Padang No. 27 Simpang Selayo Kubung
+-0.81273	100.67154	42	Other places	Gumanta Residence 3	Jl. Solok Muara Panas
+-0.81277	100.65119	40	Shop	Bebizhi Baby and Kids Shop	Jl. Raya Padang - Solok No.Km. 3
+-0.81278	100.65125	33	Shop	Prima Listrik	Jl. Raya Padang - Solok Galangang Tangah No.Desa
+-0.81280	100.65107	39	Restaurant	Pical simpang salayo	Simpang salayo
+-0.81292	100.65102	9	Shop	Gerai Benang Linago	Jl. Raya Padang - Solok Jorong Galanggang Tangah No.25
+-0.81294	100.61879	37	Mosque	Masjid Jami' Baiturrahman	Jalan Koto Lubuk Pulai, Payung Sekaki, Selayo
+-0.81296	100.65112	35	Shop	Brata N Mom Shop	Jalan Solok-Padang KM. 3 No. 222, Koto Baru, Kubung
+-0.81333	100.65094	36	Car and motorbike	Laris Motor	Jl. Raya Padang - Solok
+-0.81336	100.67165	38	Other places	Rumah Liza Fathir Asam Jao, Solok	Komplek Perumahan Asam Jao Indah
+-0.81343	100.65096	24	Restaurant	Rika Kuliner	Jl. Raya Padang - Solok No.KM. 3
+-0.81348	100.67399	19	Cafe	RN Coffee Shop & Roastery	Jalan Solok - Simpang Tuanku Nan IV No.Kelurahan Ps. Pandan
+-0.81403	100.67088	40	Other places	Perumahan Asam Jao Indah	Perumahan Asam Jao Indah No.B 11
+-0.81468	100.66943	35	Other places	Fattah Umrah	Solok
+-0.81473	100.64431	21	Cafe	Bintang Lima Net Selayo	Jl. Salayo - Gantung Ciri
+-0.81534	100.68205	22	Shop	Servis Kulkas Ac Mandiri	Solok
+-0.81545	100.68228	41	Other places	Bidan Siska	Halaban Panyakalan Solok
+-0.81567	100.64494	16	School	SD Inpres 24 Selayo	Solok
+-0.81571	100.65947	28	Other places	Moosa Edufarm	Batang Barus, Kec. Gn. Talang, Kabupaten Solok, Sumatera Bar
+-0.81577	100.68236	6	Shop	Toko Cahya Avifah	Halaban, Jalan Raya Solok
+-0.81655	100.65147	26	Shop	Pasar Raya Solok Kota	Jalan Lubuk Selasih-Bts. Kota Solok
+-0.81667	100.65145	39	Restaurant	Nasi Sup Ibu	Solok
+-0.81689	100.65163	35	Other places	Polsek Kubung	Jl. Palo Koto Selayo
+-0.81705	100.68891	23	Cafe	Abe Coffee & Roastery	Jalan Letnan Jamhur 79
+-0.81718	100.68440	19	Mosque	Masjid Baitul Ikhsan	Jl. Raya Panyakalan
+-0.81733	100.68803	8	Government office	Perumahan Mutiara Halaban	Jl. Mutiara Halaban No.13
+-0.81765	100.65269	6	Restaurant	Warung Pecel Lele Barokah	Jalan Raya Solok - Padang Koto Baru\n
+-0.81806	100.65250	23	Government office	Kantor Camat Kubung	Jalan Raya Solok Padang 3
+-0.81816	100.63821	20	Mosque	Masjid Baitunnur	Sawah Sudut
+-0.81839	100.63985	7	Pharmacy	Apotek Yusuf Simpang Sentral	Jl. Andaleh No.284
+-0.81842	100.65343	36	Car and motorbike	Bengkel UK	jl.lintas Solok Padang km8 no 165 air panas bukit kili koto
+-0.81842	100.65343	48	Mosque	Masjid Jabal Nur Suliti	Jl. Raya Padang - M. Labuah
+-0.81842	100.65343	54	Other places	777tattoo	Jln Solok-Padang Km.40 Sukarami (Dekat tugu ayam Arosuka)
+-0.81842	100.65343	54	Other places	Argani jaya farm	jalan lintas Solok padang
+-0.81849	100.65384	8	Restaurant	Rumah Makan Kalio Baluik	Jl. Raya Padang - Solok
+-0.81857	100.65324	30	Other places	Menuju Baitullah	Jalan Parak Salai 2 46
+-0.81915	100.65456	49	Other places	ECORacing Sumatera Barat	Jl. Raya Solok Padang Km 1 Selayo Kabupaten Solok Sumatera B
+-0.81916	100.65674	31	Other places	sanggar_lubuak_limpapeh	jln lubuk agung, nagari koto baru, kec kubung, kab. solok\n
+-0.81948	100.64986	53	Other places	Perumnas Bukit Kili Barat	Koto Baru
+-0.81973	100.63955	34	Sport	Kantor jorong sawah sudut dan sekretariat poss	Jl. Sawah sudut -salayo
+-0.81980	100.69334	52	Mosque	Masjid Nagari Panyakalan	Solok
+-0.81987	100.63894	28	School	SDN 08 Selayo	Solok
+-0.82039	100.65703	21	Mosque	Masjid Raya Koto Baru	JL. Jr. Mesjid Koto Baru, Kubung
+-0.82049	100.65729	39	Car and motorbike	Coconut Scooter	Jl. Jorong Bawah Duku No. 277 Nagari Kotobaru
+-0.82051	100.65489	12	Mosque	Masjid Istiqamah	Nagari Salayo
+-0.82065	100.65545	39	Shop	Aiko Kids	Solok
+-0.82068	100.65693	31	Other places	GOR Solok	Jalan Koto Baru Muara Panas 20
+-0.82128	100.65601	52	Sport	J&T cargo kab solok arosuka	jl koto baru depan dishub
+-0.82167	100.65556	8	Car and motorbike	Wiko Variasi	Jl. Raya Muara Panas - Koto Baru
+-0.82174	100.68979	34	Other places	N.A Grc Precast Sumatera	Jl. Lintas panyakalan-solok, simp guguk kanidai, panyakalan
+-0.82175	100.65583	2	School	SMP Negeri 2 Kubung	Jl. Raya Muara Panas - Koto Baru
+-0.82241	100.65532	41	Shop	MP STORE colection	simpang koto baru kec Kubung kab solok
+-0.82406	100.65618	40	Other places	Kubur Meluk Koto Baru	Solok
+-0.82417	100.65543	5	School	Yuris English School	Jl. Raya Koto Baru No.190
+-0.82433	100.65505	29	Restaurant	Rumah Makan Serumpun Bambu	Jl. Raya Padang - Solok
+-0.82442	100.65473	27	Other places	SMKS Budi Mulia	Jl. Raya Padang - Solok No.km 4
+-0.82459	100.60838	14	Market	toko beras emong	pasar salayo
+-0.82464	100.66240	64	Other places	Huller sakinah	Jl. Raya Muara Panas - Koto Baru
+-0.82470	100.67464	52	Other places	KOPI SOLOK cap Bintang	Panyakalan
+-0.82499	100.69247	12	Government office	Kantor Wali Nagari Panyakalan	Jl. Raya Panyakalan
+-0.82527	100.64980	23	School	Dinas Pendidikan Kabupaten Solok	Jalan Raya Koto Baru
+-0.82557	100.65438	32	Other places	Kantor Arsip, Dokumentasi dan Perpustakaan	Jln Raya Koto Baru No.7
+-0.82597	100.66344	17	Cafe	Lapau saleh	Jl.kotobaru muarapanas
+-0.82604	100.66801	32	Other places	Arjuna Laundry	dekat MAN/MTsN, perumahan Gardena Maisa 2 blok i no 9Gang 6
+-0.82614	100.66782	15	Hotel	Gardena maisa	Gardena Maisa 2 No.9 Blok B
+-0.82618	100.65449	7	Shop	Istana Pengantin	JL.RAYA SOLOK - PADANG KOTO BARU DEPAN KAMPUS UMMY KAB.SOLOK
+-0.82647	100.69365	34	Church	Mushalla Taqwa	Solok
+-0.82684	100.69374	43	Shop	Rumah Batik Minang	Solok
+-0.82720	100.65503	18	School	SD N 15 Muara panas	Jl.tengah Muara panas - Solok
+-0.82722	100.65439	23	Shop	Zedo Petshop Koto Baru	Jl. Raya Koto Baru
+-0.82733	100.66991	40	Other places	Perumahan Gardena maisa 2 guak jariang	Komplek Gardena Maisa 2 Nomor I18 Guak Jariang Jor. Subarang
+-0.82750	100.65396	14	Government office	KPPN Solok	Solok
+-0.82773	100.66506	28	Restaurant	Bakso Beranak & Mie Ayam Andalas	Jl. Raya Muara Panas - Koto Baru
+-0.82823	100.65424	54	Beauty and barber	Rumah Cantik Yenda Cleo	Depan Kantor Pos, Jl. Raya Koto Baru
+-0.82869	100.65449	30	Other places	Kantor Pos Koto Baru	Jalan Raya Koto Baru Solok
+-0.82882	100.65443	-10	Gas station	Pertamina Koto Baru, Kab Solok	jalan raya koto baru km 5 solok-padang
+-0.82905	100.65454	23	School	Pondok Pesantren Darul Tauhid Salayo	Jalan Salayo-Sawah Sudut KM 01
+-0.82905	100.65469	-20	Gas station	SPBU Koto Baru	Jalan Solok - Padang
+-0.82909	100.65434	15	Restaurant	Sate Gadang	Solok
+-0.82971	100.65453	7	Restaurant	Toko Kue Rumah Beber	Jl. Lintas Sumatera No.Km 5
+-0.82989	100.65153	18	School	SLB N 1 Kubung	Solok
+-0.82991	100.60988	36	Other places	SDN 30 Selayo	Jl. Koto Hilalang Selayo
+-0.83009	100.65328	17	Government office	Kantor Urusan Agama (KUA) KUBUNG	Jl. Sawah Pasie
+-0.83012	100.65255	36	Shop	Randang Minang Hj Fatimah	Jalan sawah pasir simpang koto baru, Kecamatan kubung (sampi
+-0.83016	100.65231	57	Other places	Lura Futsal, KTK	Solok
+-0.83018	100.65199	47	Other places	Pos Damkar Koto Baru	Jl. Sawah Pasie
+-0.83020	100.60931	11	School	Madrasah Tsanawiyah Negeri Koto Baru	Jl. Koto Hilalang No.62
+-0.83022	100.65276	4	Government office	Dinas Perpustakaan dan Kearsipan	Jl. Sawah Pasie
+-0.83027	100.65308	8	Government office	KPU Kabupaten Solok	Jalan Singkarak Raya 12
+-0.83031	100.65405	30	Other places	Pengadilan Negeri Koto Baru	Jalan Raya Koto Baru, Kab. Solok
+-0.83032	100.65320	41	Other places	SDM 1 Koto Baru	Jl. Raya Solok - Padang, Koto Baru, Kubung, Kabupaten Solok
+-0.83032	100.65353	11	Government office	Kantor Pertanahan Kabupaten Solok	Jalan Raya Koto Baru
+-0.83035	100.65244	17	Government office	Kantor Pdam Kab Solok	koto baru kabupaten solok
+-0.83042	100.65418	37	Other places	Pengadilan Negeri Koto Baru Kelas II	Jl. Raya Koto Baru No.62
+-0.83051	100.60987	29	School	SD Negeri 25 Koto Hilalang	Solok
+-0.83051	100.65375	41	Government office	Badan Pertanahan Nasional	Solok
+-0.83052	100.65391	52	Car and motorbike	Kojoy Motor	Solok
+-0.83059	100.65391	39	Other places	Lap. Upacara Ummy Koto Baru	Kotobaru
+-0.83068	100.65463	38	Cafe	Palanta Pordeo Koto Baru	Jl. Raya Padang - Solok
+-0.83081	100.65466	37	Restaurant	Rumah Makan Nasi Sop	Solok
+-0.83088	100.65470	55	Other places	Korong Padang Kunik	Padang Kunik
+-0.83089	100.65298	14	Mosque	Masjid Islamic Center Koto Baru	Solok
+-0.83089	100.65464	27	Shop	Solok ponsel koto baru	Solok
+-0.83090	100.65234	23	Sport	Lapangan Tenis Pemda Kabupaten Solok	Unnamed Road
+-0.83117	100.65347	28	Bank	Koperindag Kab Solok	Koto Baru
+-0.83118	100.65344	36	Government office	KONI Kabupaten Solok	Solok
+-0.83126	100.65459	32	Restaurant	Kuliner Ita	Solok
+-0.83134	100.65456	42	Beauty and barber	Bandoeng Refill Perfume	Solok
+-0.83136	100.65459	17	Government office	KPU Kabupaten SOLOK	Jalan Raya Solok Padang 5
+-0.83136	100.65459	28	Restaurant	RM. Sawah Ujuang	Jalan Raya Solok Padang 5
+-0.83138	100.65321	21	Government office	BPBD Kabupaten Solok	Solok
+-0.83144	100.66874	31	Other places	Humas MTsN 2 Solok	Jalan Guguk Panjang 38
+-0.83147	100.65298	48	Other places	PMI Kabupaten Solok	Jl. Lintas Tengah Sumatera No.KM, RW.5
+-0.83154	100.65308	18	Bank	BRI Unit Koto Baru	Jalan Raya Koto Baru, Kubung
+-0.83184	100.66865	26	Other places	MAN Koto Baru	Jalan Guguk Panjang 35
+-0.83201	100.65392	23	Government office	Dinas Koprindag Kab.Solok	Koto Baru
+-0.83204	100.65270	1	Government office	Kantor Kemenag Kab.Solok, Koto Baru	koto baru solok
+-0.83209	100.65273	15	Government office	Kantor Kementrian Agama Kabupaten Solok	Unnamed Road
+-0.83215	100.65407	15	Government office	Dinas Perikanan Dan Pangan	Jl. Raya Koto Baru
+-0.83242	100.65392	8	Restaurant	Rumah Makan Sari Permai	Simpang Kementrian Agama Kota Solok Kenagarian
+-0.83245	100.65400	42	Restaurant	Katupek Gulai Cancang	Jalan Raya
+-0.83253	100.65401	58	Car and motorbike	Zalfa Motor	Solok
+-0.83266	100.66877	3	School	MTsN Koto Baru	Jalan Raya Koto Baru - Muara Panas
+-0.83271	100.65392	8	Restaurant	Rumah makan Sinai	Jl. Raya Padang - Solok No.KM 5
+-0.83278	100.65405	54	Other places	SDN 22 Koto Baru	Solok
+-0.83296	100.65381	65	Other places	Deasy Juice	Solok
+-0.83354	100.65365	30	Other places	Ampera Batu Kudo	jalan Subarang Guk Dama Koto Baru Kec. Kubung Kab.Solok
+-0.83354	100.65365	6	Shop	Al Fath Celluler	Jalan Raya Solok Padang 83A
+-0.83358	100.65350	16	Government office	Dinas Perhubungan Kabupaten Solok	Jln. Raya Solok - Padang Km 4 Koto Baru Kec. Kubung
+-0.83368	100.65379	4	Restaurant	Malika Mm	Jalan Raya
+-0.83374	100.65285	22	Government office	Instalasi Farmasi Kabupaten Solok	Jalan Raya Koto Baru ( Disamping Dinas Perhubungan Kab. Solo
+-0.83400	100.65588	14	Sport	Pebatungan, Koto Baru-Solok	Solok
+-0.83443	100.61615	28	School	SMP Negeri 8 Kubung	Solok
+-0.83528	100.67046	5	School	SD N 15 Muara panas	Jl.tengah Muara panas - Solok
+-0.83564	100.65274	56	Other places	Korong Padang Kunik	Padang Kunik
+-0.83620	100.61169	30	Other places	Sman 1 Kubung	JL. RAWANG SARI - SELAYO
+-0.83621	100.63426	39	Other places	Prioritas Solok	Jalan Datuk Perpatih Nan Sabatang 247
+-0.83749	100.65581	52	Other places	Kantor Jorong Kajai	Jl. Pakan Akek
+-0.83770	100.65083	7	Mosque	Masjid Ihsan Kajai	Solok
+-0.83832	100.62812	26	School	SD Negeri 15 Selayo	Solok
+-0.83890	100.64933	16	Travel	Perumahan Batu Batupang Koto Baru	Solok
+-0.83894	100.69192	34	Restaurant	Pasar Tradisonal Muara Panas	Muara panas
+-0.83894	100.69406	30	Government office	UPT Pertanian Kecamatan Bukit Sundi	Jambu Sirah
+-0.83906	100.66634	29	Restaurant	De gaga resto	Jl. Sawah Luka
+-0.83954	100.64953	50	Other places	Perumnas Batu Batupang Indah	Solok
+-0.83983	100.64973	51	Other places	Nagari Koto Baru Kec Kubung	Solok
+-0.84036	100.65030	68	Car and motorbike	Bengkel Mobil KSK Project	batu batupang jl lintas Solok - padang
+-0.84160	100.64726	52	Other places	Stadio Tuanku Tabiang	Koto Baru Kubung
+-0.84166	100.65030	33	Other places	PN Koto Baru	Jl. Raya Koto Baru No. 62
+-0.84166	100.65030	36	Other places	Toko Sr12 Koto Baru	Sawah pasia Koto Baru Kec. Kubung, kab. Solok, Indonesia
+-0.84166	100.65030	50	Car and motorbike	Yuned diesel	Kotobaru, kubung hp:082391255396
+-0.84197	100.64592	9	Government office	Bawaslu Kabupaten Solok	Jl. Basyir Rustanyun Dusun Asam Jao Jorong Subarang Koto Bar
+-0.84203	100.64838	24	Mosque	Mesjid Djamaludin	Komplek GOR Batu batupang,Koto baru
+-0.84232	100.65013	54	Other places	Bulog Komplek Pergudangan Bukit Kili	Jalan Lubuk Selasih-Bts. Kota Solok
+-0.84280	100.64962	14	Restaurant	Rumah Makan Batu Batupang	Jl. Lintas Sumatera
+-0.84303	100.64935	48	Other places	Komplek Bungo Padi Solok	Jl. Lintas Sumatera
+-0.84318	100.65361	35	Restaurant	Serumpun Bambu	Jalan Kayu Samuik Koto Baru
+-0.84354	100.69309	19	Mosque	Masjid Al Muttaqin Sawah Ampang	Kandih, Sawah Ampang, Bukit Sundi
+-0.84426	100.64899	26	Church	Mushala Aisiyah	Jalan Simpang Sawah Balik
+-0.84436	100.64983	31	Clinic	Praktek drg Ekatri	Solok
+-0.84499	100.68642	2	School	SMKN 1 Bukit Sundi	Muaro paneh, Jl. Solok - Muara Panas No.KM7
+-0.84510	100.64819	40	Other places	Simpang Sawah Baliak Koto baru	Simpang Sawah Baliak Gor Batu Batupang Solok
+-0.84511	100.64811	29	Other places	GOR Batu Batupang	Jalan Raya Solok Padang
+-0.84513	100.64822	14	Bank	BRI Unit Koto Baru Solok	Jorong Simpang Sawah Baliak
+-0.84515	100.64828	16	Bank	Bank BRI	Jorong Simpang Sawah Baliak
+-0.84519	100.64518	30	Other places	KUA Kubung	Jl. Sawah Pasie Jorong Simpang Koto Baru Kubung
+-0.84519	100.64518	7	School	Smpit Iqra' KotaSolok	Jalan padat karya simpang dama
+-0.84522	100.62473	5	Mosque	Masjid Nur Ilham Pakan Sinayan	Jl. Salayo - Gantung Ciri
+-0.84554	100.64816	4	School	SMAN 1 Gunung Talang	Jalan Lintas Sumatera (Solok-Padang) Pasa Usang Cupak, Kecam
+-0.84603	100.68056	26	Mosque	Balai pinang	Solok
+-0.84637	100.64563	14	Restaurant	Sarabi	Jalan Bandar Ubo 20, Koto Baru, Kec. Kubung, Kabupaten Solok
+-0.84672	100.64574	40	Shop	Kamila Shop	Jalan Danau Dibawah 21
+-0.84678	100.64785	23	Restaurant	Kud Nagari Koto Baru	Jalan Lubuk Selasih-Bts. Kota Solok
+-0.84687	100.68747	29	Shop	WidyaGorden	Muaro paneh
+-0.84697	100.62449	51	Other places	Bumi Cahaya Lestari	Jl. Lkr. Utara Jl. Tembok Raya No.Kelurahan, Nan Balimo, Tj
+-0.84711	100.64335	19	Clinic	Hasil Kerja	Jl. Singkarak VII no. 98 Perumahan Batu Kubuang, Koto Baru
+-0.84731	100.64806	33	Other places	Dwi Karya solok	Jl. Selayo - Padang No.KM.8
+-0.84736	100.64789	37	Car and motorbike	Tabek Raya Motor	Jl. Lintas Sumatera Simpang Perumnas
+-0.84766	100.64809	35	Restaurant	Usaha Rizky Alke	Jl. Raya Padang - Solok No.Km 6
+-0.84766	100.68573	39	Car and motorbike	Mabes Donkker	Gang Chaniago No 25 Koto Panjang Muaro Paneh
+-0.84781	100.64478	7	Clinic	Praktek Dokter Gigi Ameliza Estiana	Jalan Singkarak VII No.98
+-0.84872	100.68705	9	Cafe	Kadai Kopi Arbet	aie batuang
+-0.84911	100.64760	55	Other places	Komplek Puspa Indah	Komplek puspa indah koto baru
+-0.84918	100.64708	43	Other places	Klinik Fisioterap	Jl. Singkarak Raya
+-0.84923	100.64849	5	Restaurant	Pondok Bakso Mas Misnan	jorong bukik kili, Jl. Lintas Sumatera Jl. Raya Padang - Sol
+-0.84960	100.68833	7	Government office	Kantor Wali Nagari Muaro Paneh	Jl. Cupak - Muara Panas, Kec. Bukit Sundi
+-0.84963	100.68797	53	Other places	PT Falcon Teknologi Andalas	Jl. Cupak - Muara Panas
+-0.84963	100.68806	10	Shop	Rumah Topung&Bekam Pessel	Cupak Kel., Gunung Talang, Solok, Indonesia
+-0.84963	100.68806	31	Other places	Tangah padang cupak,Dusun gd batu	Cupak Kel., Gunung Talang, Solok, Indonesia
+-0.84963	100.68806	40	Other places	SMA N 1 Gunung Talang	Cupak
+-0.84972	100.68455	5	School	SDIT Darussalam Cupak	surau balerong,cupak.kabupaten solok
+-0.84981	100.68788	16	School	Simpang 3,muaro Paneh	Solok
+-0.84994	100.68733	14	Mosque	Masjid Raya Muara Panas	Jl. Cupak - Muara Panas
+-0.85001	100.68830	21	School	TK Nurul Usmani	Jl. Solok
+-0.85009	100.68228	6	School	MIN 2 Solok	Balai Pinang
+-0.85009	100.68832	11	Restaurant	Nafisa DN	Jl. Solok - Muara Panas
+-0.85011	100.69141	5	School	SDN 01 Muara Panas	Jl. Panyakalan - Muara Panas
+-0.85047	100.63770	43	School	SLTPN 2 Kubung	Koto Baru Kubung
+-0.85061	100.68875	29	Other places	Puskesmas Muara Panas	Jl. Solok - Muara Panas
+-0.85075	100.64891	18	Church	Mushalla Nurul Agung	Solok
+-0.85077	100.68866	27	School	MTS Muhammadiyah Muaro Paneh	Solok
+-0.85084	100.68879	7	Restaurant	Buffet Angku	Jl. Solok - Muara Panas
+-0.85093	100.69080	27	Bank	Bank Nagari KK Muara Panas	Solok
+-0.85094	100.69080	16	Shop	Pasar Muara Panas	Solok
+-0.85156	100.68903	37	Shop	Angel Collection	depan kantor camat
+-0.85168	100.68925	3	Government office	Camat Bukit Sundi	Jl. Raya Muara Panas - Koto Baru
+-0.85180	100.69182	5	Restaurant	Pasar Ternak Muaro Paneh	Jl. Ps. Baru
+-0.85197	100.64921	42	Other places	RANI Modiste	Jl. Solok - Muara Panas
+-0.85199	100.68922	34	Cafe	samsaka coffee shop	Jalan Sawah Katapiang Kanagarian
+-0.85211	100.68943	42	Other places	Mpi Emya Muara Panas,simp 4	Solok
+-0.85240	100.68964	6	Pharmacy	Apotek pelangi	Simpang, RW.4
+-0.85262	100.69026	7	Bank	BRI Unit Muaro Panas	Jl. Solok - Simpang Tj. Nan IV
+-0.85279	100.64863	12	Mosque	Mesjid Al Ikhwan	Solok
+-0.85369	100.65021	47	Restaurant	Sup Abang	Jl. Raya Padang - Solok No.Km. 7
+-0.85404	100.68932	26	Mosque	Surau Malereng	Simp.IV No.27381
+-0.85421	100.60786	36	Mosque	Masjid Baitul Kiramah	Jalan Gunung Sago
+-0.85553	100.65169	25	Sport	Air Angek Bukik Kili	Jalan Lubuk Selasih-Bts. Kota Solok
+-0.85563	100.65207	38	Other places	Pemandian Air Panas Bukit Kili Timur	Aia Angek
+-0.85724	100.67827	30	School	SMA Negeri 1 Bukit Sundi	Muaro Paneh, 27381, Jl. Cupak - Muara Panas
+-0.85783	100.64895	43	Clinic	Praktek Dokter Meri Anwar	Jl. Lintas Sumatera
+-0.85909	100.64812	11	Restaurant	Waroeng LASAK	Jln Lintas Sumatera Jorong Simpang Koto Baru - Solok
+-0.85909	100.64812	20	School	SMA Negeri 2 Gunung Talang	Jln. Lintas Sumatra,Arosuka
+-0.85909	100.64812	45	Other places	Dishub Kab Solok	Jalan lintas Koto baru
+-0.85909	100.64812	53	Other places	Pangeran Musik	Jalan Lintas Sumatera KM/14
+-0.85938	100.64847	39	Other places	Smp N 2 Gunung Talang Jalan Lintas Jua Gaek Cupak Kab.solok .sumbar	Jln.Lintas Jua gaek Cupak
+-0.85948	100.64644	43	Other places	Lansanak	Jalan Lansanak Bukit Kili Koto Baru Solok
+-0.86022	100.69706	4	Restaurant	Azolla SP Soto and Satay	Jl. Muara Panas - Kinari
+-0.86090	100.62134	42	Other places	Dapur A3N	Gantung Ciri - Salayo
+-0.86093	100.62136	50	Other places	A3N Rent Car	Jl. Salayo - Gantung Ciri No.185
+-0.86096	100.64788	26	Other places	Smp N 2 Guntal	Jalan Lintas Jua Gaek
+-0.86104	100.64761	31	Other places	Puskesmas Jua Gaek	JL. Jua Gaek, Koto Baru
+-0.86104	100.64821	15	School	Smp Negeri 2 Gunung Talang	Jua Gaek Cupak
+-0.86146	100.64747	32	Other places	Pop Ice Tejo	ps.usang Jl. Lintas Sumatera
+-0.86149	100.64760	7	Bank	PT BPR Gunung Talang	Jl. Lintas Sumatera Pasar Usang Cupak No. 47
+-0.86201	100.65524	39	Other places	BRI Unit Muara Panas Cs_0811342428	Jl pasar baru muara panas no 300
+-0.86216	100.69838	47	Restaurant	Randang Aina	Jalan raya kinari - muara panas jorong tspi aia
+-0.86245	100.64747	16	Restaurant	Simpang Tugu Cupak	Cupak
+-0.86332	100.66856	5	Shop	Sargon Teknik	Jl. Cupak-Muaro Paneh, Jorong Koto Kaciek, Nagari Muaro Pane
+-0.86350	100.64698	40	Other places	SMA N 1 Gunung Talang	Cupak
+-0.86367	100.64761	6	Restaurant	Ayam Batokok Qila	Jl. Selayo - Padang
+-0.86428	100.62118	20	Mosque	Masjid Raya Gantung Ciri	Solok
+-0.86539	100.64709	7	Mosque	Masjid Nurul Mukminin	Jalan Lintas Solok Padang Jorong Pasar Usang, cupak, Gn, Tal
+-0.86568	100.64681	6	School	SD Negeri 08 Cupak	Jl. Pakih Jafar, Pasar Usang Cupak, Desa Cupak, Talang
+-0.86591	100.64728	40	Car and motorbike	RAZQI Teknik	Pasar Usang Cupak
+-0.86641	100.65043	28	Other places	HalalMart HNI AC Cupak	Jalan Pahlawan Balai Pandan Cupak Kec. Gunung Talang, Kab. S
+-0.86651	100.64734	59	Car and motorbike	Bengkel Syam motor	Jln lintas solok_padang
+-0.86655	100.64808	45	Other places	Kubang Balang Bird Farm	Jl. Raya Cupak
+-0.86668	100.64826	7	Car and motorbike	Dian Motor SLK	Jl. Raya Kubang
+-0.86700	100.64693	6	Restaurant	Rumah Makan Huller Mama	Jl. Raya Cupak
+-0.86703	100.62089	18	Government office	Kantor Wali Nagari Gt Ciri	Solok
+-0.86708	100.69960	11	Government office	Nagari Kinari Kabupaten Solok	Solok
+-0.86709	100.64708	29	Other places	Gunung Talang - Solok	Solok
+-0.86719	100.69939	4	Government office	Kantor Wali Nagari Kinari	Jl.Pasar Ahad
+-0.86738	100.69927	27	Sport	Hall Bathminton Kinari	Jalan Raya Kinari Muaro Paneh Bukit Sundi
+-0.86743	100.69827	22	Restaurant	Talao resto	Talao Nagari Kinari Kabupaten Solok
+-0.86750	100.64709	6	Restaurant	RM. Huller Mama Cupak	huller mama
+-0.86751	100.69952	3	Mosque	Masjid Raya Al Istiqomah Kinari	Jl. Muara Panas - Kinari
+-0.86960	100.64936	36	Other places	Sanggar Rumah Gadang	Jln Lintas Solok-Padang km 10 Cupak solok
+-0.87060	100.64882	52	Other places	Dwi Karya Kaca	Jl. Lintas Sumatera No.Km 12
+-0.87086	100.64872	10	Shop	Rumah Topung&Bekam Pessel	Cupak Kel., Gunung Talang, Solok, Indonesia
+-0.87145	100.64410	29	Other places	Gunung Talang - Solok	Solok
+-0.87188	100.63651	30	Mosque	mesjid nurul imam	Solok
+-0.87199	100.64891	18	Health	Pondok Bersalin Bidan Yosti	Solok
+-0.87304	100.65857	8	School	SDN 21 Cupak	Jln Cupak-Muara Panas,Garubuek ,jorong panyalai
+-0.87361	100.64926	19	Minimarket	Azlan Cell	8f8cd386a3b3230
+-0.87494	100.64989	57	Other places	Kantor Pos Cupak	Solok
+-0.87497	100.64954	6	Government office	Kantor Wali Nagari Cupak	Solok
+-0.87546	100.65047	7	School	MTsM Cupak	Jl. Raya Cupak No.110
+-0.87551	100.65039	14	School	MA Nurul Amal Cupak	Jalan Raya Cupak
+-0.87556	100.64252	38	Beauty and barber	D-Shiko The Barber	Solok
+-0.87567	100.65162	5	Restaurant	Pasar Baru Cupak	Pakan Satu
+-0.87606	100.64220	52	Other places	Abel servis	Solok
+-0.87621	100.65286	18	Cafe	Warkop ABE	Pasar baru cupak
+-0.87627	100.65572	33	Restaurant	Kerupuk Kulit Shelyn	Jl. Cupak - Muara Panas
+-0.87630	100.65063	33	Restaurant	Pusat Kuliner Lapau Salero	pakan satu, Jl. Ps. Baru
+-0.87759	100.65047	58	Other places	Simpang tigo Ka Muaro Paneh	Jl. Cupak - Muara Panas
+-0.87770	100.64238	42	Other places	TB. Empat Putra	Jln. Baru Cupak Solok
+-0.87771	100.64230	9	Restaurant	Toko Caca	Jl. Raya Padang - Solok
+-0.87788	100.64206	40	Other places	Gunung Talang, Solok, West Sumatra	Solok
+-0.87828	100.64998	34	School	SDIT Darussalam Cupak	Solok
+-0.87853	100.64211	25	Government office	Heller tiga putra	Jl. Selayo - Padang
+-0.87972	100.64712	9	School	SMA Negeri Bukit Sundi	Jalan Raya Muara Panas
+-0.87989	100.63343	25	School	SMP Negeri 6 Gunung Talang	Solok
+-0.88080	100.65820	18	Cafe	Warkop ABE	Pasar baru cupak
+-0.88106	100.64927	8	Mosque	Masjid Raya Cupak	Jl. Raya Cupak
+-0.88154	100.64879	38	Other places	HalalMart HNI AC Cupak	Jalan Pahlawan Balai Pandan Cupak Kec. Gunung Talang, Kab. S
+-0.88157	100.64732	31	Cafe	Pondok Nasi Goriang Mak Isoh Gudan	Jl. Raya Cupak
+-0.88176	100.64336	29	Other places	Green Variasi	Jl. Lintas Sumatera
+-0.88200	100.65232	19	Mosque	Surau Balai Tangah Cupak	Solok
+-0.88222	100.64298	9	Shop	Kedai Beras Solok Empat Saudara	Jl. Lintas Sumatera
+-0.88224	100.64777	48	Restaurant	Shanique	Jalan Simpang Balai Rawang
+-0.88226	100.64325	39	Other places	DK Mandiri GRC dan Fiber Glass	Jalan Lintas Sumatera
+-0.88260	100.65772	32	Shop	Sikumbangjanti Cell	Dsn AA Songsang, Jl. Cupak - Koto Anau
+-0.88300	100.67323	25	School	SDN 14 Koto Anau	Jalan
+-0.88468	100.65506	24	Mosque	surau bungo	Jl pahlawan balai pandan nagari cupak, kecamatan gunung tala
+-0.88531	100.68871	28	Other places	Pondok Pesantren Modern Darussalam	Jl. Solok - Simpang Tj. Nan IV
+-0.88545	100.65324	9	Hotel	Balai Pandan Cupak	Solok
+-0.88616	100.65348	35	Other places	Batu Aceh Balai Pandan Cupak	Balai Pandan
+-0.88650	100.68932	2	School	SMA Negeri 1 Lembang Jaya	JL. RAYA KOTO ANAU BUKIT SILEH
+-0.88819	100.63617	17	Minimarket	Kincia Tembok Panarian Talang	8f8cd386b810d14
+-0.88835	100.64399	56	Other places	DPD PKS Kabupaten Solok	Jalan Solok Padang Gaduang Dama Jorong Sungai Rotan, Cupak
+-0.89018	100.68939	3	Shop	Koto Anau	Jln. Solok - Bukit Sileh Kotoanau Lembang Jaya
+-0.89047	100.64425	5	Restaurant	RM. Sop Abang	Jl. Lintas Sumatera No.Km.14
+-0.89171	100.69014	10	Mosque	Masjid Raya Darussalam	Jl. Solok - Danau Kembar
+-0.89179	100.64464	60	Other places	PT. Editor Multi Media	jalan raya solok-padang (sw ilia talang
+-0.89229	100.64480	34	Car and motorbike	Bengkel Nanda Motor	Jl. Lintas Sumatera
+-0.89481	100.69108	11	Shop	Pt.affabel	Pt.affabelnet\nJl. Solok - Danau Kembar, Muaro Paneh, Bukit
+-0.89522	100.64500	27	School	SD Negeri 01 Talang	Solok
+-0.89580	100.64933	50	Other places	KUA Gunung Talang	Jr Aro Nagari Talang
+-0.89668	100.63874	8	School	SD Negeri 13 Kecamatan Gunung Talang	Jl. Panarian
+-0.89837	100.64505	39	Other places	Kantor Camat Gunung Talang	Jalan Lubuk Selasih-Bts. Kota Solok
+-0.89876	100.64527	9	Government office	Kantor Wali Nagari Talang	Jalan Lubuk Selasih-Bts. Kota Solok
+-0.89896	100.64523	25	Mosque	Surau Bungo	balai pandan cupak
+-0.89896	100.64523	28	Other places	Moosa Edufarm	Batang Barus, Kec. Gn. Talang, Kabupaten Solok, Sumatera Bar
+-0.89896	100.64523	31	Other places	Tangah padang cupak,Dusun gd batu	Cupak Kel., Gunung Talang, Solok, Indonesia
+-0.89896	100.64523	47	Other places	KUA Gunung Talang	Jr Aro Nagari Talang
+-0.89902	100.64533	3	Hospital	Puskesmas Talang	Jalan Lambah Singkuang
+-0.89937	100.64562	40	Other places	Polsek Gunung Talang	Rumah anggun Enjelina putri, Jl. Raya Padang - Solok
+-0.89962	100.60438	50	Other places	Jawi-Jawi Guguak	Jawi-jawi guguk

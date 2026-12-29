@@ -1,0 +1,710 @@
+-2.00085	101.37595	41	Shop	Toko Megaria	Pasar Semurup Kios B No. 72, RT.02/RW.04
+-2.00178	101.37699	3	Cafe	Gao Coffee Kerinci	Jl. Lintas Sungai Penuh-Padang
+-2.00234	101.38097	59	Other places	Kasigi Farm Kerinci	Sawahan koto majidin
+-2.00293	101.37695	9	Restaurant	Bakso Mas Brow	Jl. Lintas Sungai Penuh-Padang
+-2.00332	101.37675	5	School	SPNF SKB Kabupaten Kerinci	Jl. Lintas Sungai Penuh-Padang
+-2.00336	101.37694	24	Government office	Samsat Kerinci	Lorong Serma Yusuf Ibrahim
+-2.00337	101.37721	45	Car and motorbike	Sakti Alam Kerinci	Kerinci
+-2.00370	101.38100	7	Restaurant	Dendeng Batokok Asli	Siulak Deras
+-2.00391	101.37663	10	Government office	Kantor Camat Air Hangat	Kerinci
+-2.00510	101.38091	23	Sport	Lapangan IPPKM	air jauh
+-2.00514	101.38291	32	Mosque	Masjid Al Jihad	Koto Majidin, Air Hangat
+-2.00533	101.37736	62	Beauty and barber	Mellya Oktaviana Lamour	Sawahan Jaya Semurup Air Hangat
+-2.00543	101.37672	34	Other places	Western Union	Jl Muradi Km 17 Air Hangat
+-2.00567	101.37666	17	Sport	Penginapan baru Berkah Atrama dekat objek wisata Air Panas Semurup Ker	Kerinci
+-2.00567	101.37666	23	Shop	Toko triliya jaya foto copy pasar semurup	Pasar Semurup Kel., Air Hangat, Kerinci, Indonesia
+-2.00567	101.37666	28	Other places	Gunung Telasih Tigo Luhah Semurup	Pasar Semurup Kel., Air Hangat, Kerinci, Indonesia
+-2.00567	101.37666	43	Other places	Juprintz Printing Kerinci	Pugu Semurup, Kecamatan Air Hangat Barat
+-2.00567	101.37666	7	Hotel	Hotel Berkah Atrama Air Panas Semurup Kerinci Jambi	Semurup
+-2.00610	101.38495	8	School	MTsN 2 Kerinci	Kode Pos
+-2.00613	101.37846	37	Restaurant	BRILink Pajrian	Kerinci
+-2.00619	101.37894	27	School	SDN 36/3 Belui	Belui
+-2.00638	101.38029	43	School	Intelligentsia Course	Kerinci
+-2.00645	101.37671	48	Other places	Kerinci Hypnotherapy Centre	Jalan Lintas Sungai Penuh - Padang, Manatahan Residence
+-2.00655	101.35838	39	Other places	Strawberry Kerinci	bukit selasih desa belui tinggi kec. depati VII kab. Kerinci
+-2.00683	101.38491	42	Other places	Bimbel Hidayah	Kerinci
+-2.00704	101.37708	52	Other places	Lapangan Bintang 3	Jalan Kantor Kepala Desa
+-2.00730	101.37646	22	Pharmacy	Bidan EENG	Jl. Lintas Sungai Penuh-Padang
+-2.00794	101.37572	28	Mosque	Masjid Baitul Ikhsan	Kerinci
+-2.00794	101.37573	38	School	SDN 194 Belui Tinggi	Kerinci
+-2.00862	101.37630	24	Restaurant	Pempek Abatasa	Kerinci
+-2.00884	101.38136	14	Mosque	Masjid Istiqomah	Belui
+-2.00923	101.37621	40	Other places	Depot Alqian Ro & Perlengkapan Depot Air Minum Isi Ulang	Desa Simpang Belui Kec.depati 7
+-2.00926	101.37649	39	Other places	Depot Alqian Ro & Perlengkapan Depot Air Minum Isi Ulang	Desa Simpang Belui Kec.depati 7
+-2.01058	101.38174	29	Shop	Arinda Music	Jl.Arah SMKN5 PAHLAWAN BELUI Depati Tujuh Kerinci Jambi
+-2.01073	101.38173	7	School	SMK Negeri 5 Kerinci	Belui Depati Tujuh
+-2.01307	101.36855	30	School	Ponpes Al Kahfi Kalam Madani	Kerinci
+-2.01430	101.38330	49	Other places	Zero Photography	Depati VII
+-2.01456	101.35316	35	Other places	Camping Kerinci	Kabupaten Kerinci
+-2.01459	101.33159	27	Other places	Strawberry Kerinci	bukit selasih desa belui tinggi kec. depati VII kab. Kerinci
+-2.01528	101.36802	56	Other places	Kampus 2 STIA-STIE Sungai Penuh	Kerinci
+-2.01609	101.36385	54	Other places	Taman Wisata Kolam Putri Tunggal	Taman Putri Tunggal
+-2.01702	101.37598	41	Car and motorbike	Sary Toyota Kerinci	Jln. Sekungkung Ds Tambak Tinggi Kab. Kerinci
+-2.01720	101.38378	39	Restaurant	Bakso KAKA	Depati VII
+-2.01727	101.38364	42	Other places	Kinci door	tebat ijuk dili kec. Depati Tujuh, Kab. Kerinci
+-2.01727	101.38364	45	Other places	Bss project panel & rolling	tebat ijuk dili kec. Depati Tujuh, Kab. Kerinci
+-2.01796	101.37610	28	Shop	Ozha Cell	RT.03
+-2.01805	101.38461	26	Other places	Mako Damkar dan Penyelamatan Depati VII	Jl. Raya Desa Koto Tuo
+-2.01836	101.37527	46	Other places	Sasana Jawara Kerinci	Jl. Sekungkung - Tambak Tinggi
+-2.01849	101.38456	55	Beauty and barber	Maryono Salon	jalan raya
+-2.01856	101.38463	19	Hospital	Puskesmas Depati VII	Tebat Ijuk Depati VII
+-2.02007	101.38573	49	Other places	Desa Koto Payang, Kecamatan Depati Tujuh	Depati VII
+-2.02028	101.39316	19	Mosque	Masjid Jamik Kubang	Depati VII
+-2.02033	101.39264	73	Other places	indihome kerinci jambi	
+-2.02092	101.39288	36	Sport	Gedung Serba Guna Kubang	Jl. Raya
+-2.02100	101.39397	41	Other places	Kubang Gedang	Kubang Gedang
+-2.02150	101.38490	32	Government office	Kua Depati Tujuh Kerinci	Jl. Koto Payang
+-2.02203	101.38592	9	Shop	SHAQIL Gallery	larik dumo Desa
+-2.02231	101.39977	23	Mosque	Masjid Al Ikhlas	masjid al ikhlas
+-2.02273	101.39380	25	School	SD Negeri 82 Kubang Gedang	Kerinci
+-2.02279	101.37765	21	Car and motorbike	Bengkel Axell Motor	Desa Semumu Kec. Depati Tujuh
+-2.02279	101.39942	40	Other places	Desa Lubuk Suli Kec. Depati Vii	desa Lubuk Suli Kec. Depati VII
+-2.02358	101.37800	43	Car and motorbike	Bengkel Yengki Nazira Motor	Jln. Raya Desa Semumu
+-2.02488	101.37846	10	Government office	Taman Makam Pahlawan Bhakti	Jl Ds Semumu Sungai Penuh .kab.Kerinci .Prop.Jambi
+-2.02689	101.37965	38	Other places	Patra Gorden Kerinci	
+-2.03188	101.39293	35	Other places	Locket AQYA Satu Tempat Semua Pembayaran Akses Brilink Aqya Pangkas	Jln. Hamparan Besar (Jl. Muradi) Permai Indah, Kec Koto Baru
+-2.03256	101.39789	41	Other places	Kubang Gedang	Kubang Gedang
+-2.03290	101.39774	51	Other places	Lingkaran	Jl. Hamparan Besar
+-2.03305	101.39787	45	Other places	Madrasah Ibtidaiyah Koto Baru Semurup	Koto Baru Semurup
+-2.03310	101.39843	42	School	SDN 040/XI Koto Limau Manis	Jl. Hamparan Rawang
+-2.03311	101.39380	34	Other places	Foto Copy Arsyila	Jl. Muradi
+-2.03312	101.39344	39	Other places	Kantor Camat Koto Baru	Sungai Penuh
+-2.03314	101.39320	41	Other places	Gedung Serba Guna Sembilan Luhah Koto Baru	Sungai Penuh
+-2.03317	101.39352	3	Health	Rumah sunat Ibnu Sina	Jl. Muradi
+-2.03326	101.39311	4	Hospital	Puskesmas Koto Baru	Jl. Hamparan Rawang
+-2.03328	101.37839	9	School	IAIN Kerinci	Jl. Kapten Muradi, Desa Sumur Jauh, Kec. Pesisir Bukit Kota
+-2.03335	101.39248	37	School	SD Negeri 047 / 11 Koto Baru	Sungai Penuh
+-2.03336	101.37858	7	School	Kampus 2 Stain Kerinci, Sungai Liuk	Sungai Liuk
+-2.03341	101.39969	37	Beauty and barber	Bintang Store	Sungai Penuh
+-2.03346	101.39939	47	Shop	Plafon PVC dziano	Desa baru srimenanti
+-2.03377	101.38219	67	Other places	Rumah Hilna Purmaini	Sungai Penuh
+-2.03386	101.39618	13	School	SMP 12 Sungai Penuh	JL Hamparan Besar, Koto Baru
+-2.03417	101.39944	14	School	Sma Negeri 3 Sungai Penuh	Sungai Penuh
+-2.03449	101.38119	44	Other places	Smkn 1 Sungai Penuh	JL. HAMPARAN BESAR SUNGAI LIUK, KECAMATAN PESISIR BUKIT, KOT
+-2.03450	101.38814	53	Other places	Suzuki mobil kerinci sungai penuh	sungai liuk
+-2.03453	101.33216	3	Cafe	Depati Coffee	Jl. Hamparan Besar No.KM 15
+-2.03535	101.38494	42	Other places	Cetak Undangan Sungai Liuk	Sungai Penuh
+-2.03594	101.38548	4	Pharmacy	Apotek Arsyad Farma	Jl. Muradi
+-2.03612	101.38546	10	Shop	Toko Wawan	Jalan Muradi, Sungai Liuk, Pesisir Bukit
+-2.03723	101.39631	34	Mosque	Masjid Jami'	Sungai Penuh
+-2.04121	101.35091	51	Other places	Bukit Impian	Sumur Gedang Pesisir Bukit
+-2.04283	101.38843	38	Shop	Optik B Riski Kota Sungai Penuh	Jl. MuradiKoto Renah, Kec. Pesisir Bukit, Kota Sungai Penuh
+-2.04351	101.33379	19	Government office	PPS Desa Srimenanti	Jambi, sungai penuh, koto baru
+-2.04351	101.33379	26	Government office	YAI Supenci	Sungai penuh, kerinci
+-2.04429	101.38869	15	Government office	Kantor Camat Pesisir Bukit	Koto Lolo
+-2.04557	101.38950	35	Car and motorbike	Remaja Service	JL Muradi, Koto Lolo, Pesisir Bukit
+-2.04705	101.39005	65	Other places	Cahaya spa	Sungai Penuh
+-2.04735	101.39420	43	School	Taman Pendidikan Al-Quran Koto Bento	Desa bento
+-2.04738	101.39025	2	Hotel	Penginapan Cantika	Jl. Muradi No.14
+-2.04752	101.39464	7	Pharmacy	Apotek Sehat Sungai Penuh	Desa Koto Bento, Kec. Pesisir Bukit
+-2.04769	101.38953	15	Government office	Pltd Koto Lolo Kota Sungai Penuh	Jalan Muradi Koto Lolo Pangkalan Ojek POKL
+-2.04813	101.39062	43	School	Madrasah Aliyah Negeri 1 Sungai Penuh	Jalan Pelita 4
+-2.04844	101.38680	4	School	IAIN Kerinci	Jl. Muradi
+-2.04875	101.38605	39	Shop	Kedai Adien	JL Pelita 4, Koto Lolo, Pesisir Bukit
+-2.04899	101.38557	30	Other places	Osim Man 1 Sungai Penuh	JL Pelita, No. 4, Kota Lolo, Pesisir Bukit
+-2.04911	101.39066	9	Car and motorbike	Aquini Variasi	Jl. Muradi
+-2.04917	101.39066	45	Shop	central shop	Jln.moradi pesisir bukit sungai penuh kerinci\n
+-2.04925	101.39065	5	School	LPK Depati Akademi • Lembaga Pelatihan Kerja & Kursus Komputer Sungai	Jl. Muradi, Koto Tengah, Pesisir Bukit
+-2.04941	101.39072	6	Shop	Menno Collection	Jl. Muradi
+-2.04985	101.39098	37	Car and motorbike	Chadas Variasi	JL Muradi, Koto Keras, Pesisir Bukit
+-2.05020	101.39106	44	Shop	Sarah	JL Muradi, Koto Lolo, Pesisir Bukit
+-2.05076	101.39108	30	Restaurant	Bismillah Cake	Jalan Muradi Koto Keras Pesisir Bukit
+-2.05172	101.39240	53	Other places	Catering Hadi Amani	Jl. Muradi
+-2.05252	101.39127	48	Other places	CV. Mahadewa Khayangan Transwisata	Jl. M.H Thamrin Simpang Tiga Rawang
+-2.05260	101.39124	5	Government office	Pemerintahan Desa Koto Keras	Jl. Muradi Desa Koto Keras Kecamatan Pesisir Bukit
+-2.05323	101.39097	30	Other places	Karaoke 24	Lorong Sepakat
+-2.05350	101.39074	40	Restaurant	Bakso Goyang Lidah	Sungai Penuh
+-2.05433	101.39069	45	Other places	Dr. Acil	Jl. Muradi
+-2.05435	101.39071	59	Other places	Kantor Notaris dan PPAT Selvina Aztira	Jl. Muradi
+-2.05444	101.39072	37	School	SD Negeri 037xi Koto Keras	Sungai Penuh
+-2.05523	101.39082	26	Cafe	Warung Kopi Bayker	Jl. Muradi
+-2.05569	101.39938	49	Other places	MTsN Model Sungai Penuh	Jl. M. H. Thamrin
+-2.05583	101.38804	10	Government office	Kantor Kementerian Agama Kab. Kerinci	Sungai Penuh
+-2.05594	101.39951	53	Other places	Bumdesa Progresif Sumur Anyir	Jl. M. H. Thamrin
+-2.05618	101.38797	5	Government office	Inspektorat Kabupaten Kerinci	Jalan KH Ahmad Dahlan
+-2.05627	101.38902	34	Travel	Wild Sumatra	Jl Kh Ahmad Dahlan, Koto Renah, Pesisir Bukit
+-2.05629	101.39127	38	Travel	Koto Renah	Jl. Muradi
+-2.05633	101.39117	35	Restaurant	29 Pempek	Sungai Penuh
+-2.05639	101.38855	15	Government office	KPU Kerinci	Sungai Penuh
+-2.05663	101.39574	28	Restaurant	Pecel Lele Crispy	Jl. Martadinata
+-2.05665	101.39143	33	Restaurant	Bakso bakar	Sungai Penuh
+-2.05668	101.38794	15	Sport	Lapangan Tenis Pemkab Kerinci	Lapangan Tenis Pemkab Kerinci
+-2.05670	101.39169	15	Mosque	Masjid Taqwa	Jl. Muradi No.53
+-2.05672	101.39147	60	Travel	Loket Oki Transport	Jl. Muradi
+-2.05682	101.38741	31	Restaurant	Kantin Anggun	Sungai Penuh
+-2.05699	101.30365	41	Beauty and barber	Obet Haircut	dusun baru berok depan bengkel aweng
+-2.05699	101.30365	53	Mosque	Musholla nurusshabah kotamadya sungai penuh	Jl.tanah mendapo,luhah adat Rio jayo,kel.sungaipenuh,kec.sun
+-2.05713	101.39167	35	Shop	Kaito Komputer & CCTV	Sungai Penuh
+-2.05724	101.39885	47	Other places	Media Indojatipos	Jl. M. H. Thamrin No.3
+-2.05729	101.39840	33	Car and motorbike	HBN Car Wash	Jl. M. H. Thamrin
+-2.05739	101.38853	6	Government office	Kantor Bupati Kerinci, Jambi	sungaipenuh
+-2.05740	101.38851	7	School	Madrasah Ibtidaiyah Talang Lindung	Jalan Jenderal Basuki Rahmat 7
+-2.05740	101.39883	7	Cafe	Atap Sore Official	Jl. M. H. Thamrin
+-2.05744	101.39178	32	Other places	Shindoro Photography	Jl. Muradi
+-2.05748	101.38772	13	Government office	Kantor Pertanahan Kota Sungai Penuh	Jl. Jenderal Basuki Rahmat No.7
+-2.05770	101.39874	58	Other places	Cv.mandiri Berkah	Jl. M. H. Thamrin
+-2.05775	101.39153	25	School	SDN 043/XI Koto Renah	Sungai Penuh
+-2.05775	101.39980	31	Other places	Teras Festival Food and Baverage	Jalan Arif Rahman Hakim 32
+-2.05780	101.38864	8	Government office	Pemda Kerinci	Sungai Penuh
+-2.05780	101.39270	28	Other places	Fafa Motor	Jl.h.bakri No 06 Rt 11 Kel Duaun Baru
+-2.05781	101.39230	12	Restaurant	RM. Simpang Lima	Koto Renah Pesisir Bukit
+-2.05781	101.39928	5	Sport	Raja Motor	Pasar Sungai Penuh
+-2.05785	101.39978	30	Beauty and barber	Barber Kayo	Jl. M. H. Thamrin
+-2.05792	101.39130	53	Other places	PT Air Tenang Divisi Teknik	Sungai Penuh
+-2.05792	101.39224	6	Restaurant	Ovi Donat	Jl. Muradi
+-2.05794	101.39203	7	Bank	BTPN KCP Sungai Penuh	Jl. Muradi No.22.23.24, Rt.001, Koto Renah, Pesisir Bukit
+-2.05796	101.39193	18	Government office	Kesbangpol Kota Sungai Penuh	Sungai Penuh
+-2.05800	101.38777	14	Government office	Bps Kota Sungai Penuh	Sungai Penuh
+-2.05801	101.39854	14	Mosque	Musholla nurusshabah riojayo kota sungai penuh	Tanah mendapo, lurah Rio JAYO,kota sungai penuh
+-2.05801	101.39854	14	Sport	Hall Dusun Baru	Dusun Baru
+-2.05801	101.39854	27	Restaurant	Al bacco shop _Tingwe.Sungaipenuh	Talang Lindung RT 03, Kec. Sungai Bungkal, Kota Sungai Penuh
+-2.05814	101.39207	23	Cafe	Koffia	Jl. Muradi Simpang 5 RSUD No.1A
+-2.05815	101.39767	32	School	STIT YPI Kerinci	Unnamed Road
+-2.05816	101.39291	4	Cafe	Morys Coffee	Jl. H. Bakri No.12
+-2.05821	101.39210	32	Shop	Consina Store	Simpang Lima RSUD Jl. Muradi No.32
+-2.05828	101.39833	39	Other places	Dusun Empih, Desa Sumur Anyir, Kec. Sungai Bungkal	Dusun empih, Desa Sumur Anyir, Kec Sungai Bungkal
+-2.05830	101.39127	10	Hospital	RSUD Mayjen H. A Thalib Sungai Penuh	Jl. Jenderal Basuki Rahmat
+-2.05830	101.39209	10	Sport	Kedai Pramuka and Outdoor Savior	Simpang 5 RSU Jl. Muradi
+-2.05832	101.38800	19	Government office	Kantor PDAM Tirta Sakti	Jalan Jenderal Basuki Rahmat Koto Renah Pesisir Bukit
+-2.05832	101.39808	37	Other places	Dusun Empih, Desa Sumur Anyir, Kec. Sungai Bungkal	Dusun empih, Desa Sumur Anyir, Kec Sungai Bungkal
+-2.05836	101.39234	31	Clinic	Praktek Dokter Gigi Drg. Linda Yunita	Jl. Muradi
+-2.05839	101.39342	10	Cafe	Noka Experience	Jl. H. Bakri
+-2.05840	101.39232	5	Hospital	Klinik Mega	Koto Tinggi Sungai Bungkal
+-2.05843	101.39303	6	Government office	KP2KP Full River	Jl. H. Bakri
+-2.05845	101.39027	34	Cafe	Kafe Rinai	Sungai Penuh
+-2.05846	101.39217	7	Hotel	Arafah Hotel	Sungai Penuh
+-2.05849	101.39339	27	Other places	Kantor Pelayanan Perbendaharaan Negara	Jl. H. Bakri No.16
+-2.05851	101.39218	83	ATM	Bank Jambi	Sungai Penuh
+-2.05852	101.39110	23	Clinic	dr. Hj. Lisnur. Sp PD	Sungai Penuh
+-2.05853	101.39980	6	Restaurant	Galeh Ambo	Jl. Arif Rahman Hakim
+-2.05854	101.39133	55	Other places	Praktek Dokter Bedah Ikhwan Damhuri Sp. B., M. Kes	Jl. R.E. Martadinata
+-2.05857	101.39246	7	Shop	Optik Istana	Jl. Muradi
+-2.05859	101.39715	28	School	Sekolah Dasar (SD) Negeri 07	Sungai Penuh
+-2.05860	101.39218	26	Cafe	Pondok Selera Sea Food	Jalan sisimangaraja
+-2.05862	101.39227	1	Restaurant	CFC	Jalan Muradi 8
+-2.05862	101.39468	62	Other places	Rawang Cell	Dusun Dilir, Hamparan Besar
+-2.05866	101.39245	27	Government office	Panwaslu Pesisir Bukit Kota Sungai Penuh	Jalan Muradi Koto Lolo Pesisir bukit
+-2.05866	101.39287	68	Other places	Taman Pendidikan Al Quran Nurul Haq	Permai Indah
+-2.05867	101.39210	15	Hotel	Aula Plaza Arafah	Sungai Penuh
+-2.05869	101.39207	6	School	SMP Negeri 1 Sungai Penuh	Jalan Muradi 145
+-2.05871	101.39213	11	Hotel	Sanggaran Agung,danau Kerinci	Sungai Penuh
+-2.05871	101.39215	35	School	Koerintji Education Center	Jalan Muradi 8
+-2.05872	101.38779	15	School	Dinas Pendidikan Kota Sungai Penuh	Jalan Jenderal Basuki Rahmat 1
+-2.05872	101.38779	20	Park	Taman Nasional Kerinci Seblat	Jalan Jenderal Basuki Rahmat 11
+-2.05872	101.38779	47	Other places	bbtn_kerinciseblat	Jalan Jenderal Basuki Rahmat 11
+-2.05872	101.39978	6	School	Fun English Academy (FE)	Jl. Arif Rahman Hakim
+-2.05874	101.39322	5	Government office	KPPN Sungai Penuh	Jalan Haji Bakri 41
+-2.05877	101.38994	40	Hospital	IGD RSU Daerah Mayjen H.A. Thalib	Koto Renah Pesisir Bukit
+-2.05878	101.39985	39	Restaurant	Kayla Fresh Drink	W9RX+FWJ, Samping dr.titin Jl. Arif Rahman Hakim, Sumur Anyi
+-2.05880	101.39970	58	Other places	Praktek Dokter Gigi Hengki Pratikno	Jl. Arif Rahman Hakim Desa No.29
+-2.05881	101.39196	22	Sport	Mexico Gym	Jl. Muradi No.53
+-2.05885	101.38878	14	Government office	Capil Kerinci	Sungai Penuh
+-2.05885	101.38878	16	Sport	Lapangan Pemda Kabupaten Kerinci	Sungai Penuh
+-2.05889	101.39139	38	Other places	Sungai Penuh	Sungai Penuh
+-2.05891	101.39402	37	Bank	Koperasi Muda Karya	Jl. H. Bakri Kecamatan
+-2.05892	101.39259	41	Shop	Teten Boutique	Jalan Muradi Koto Tinggi Sungai Penuh
+-2.05893	101.38904	49	Other places	Dinas Kependudukan Dan Catatan Sipil	Sungai Penuh
+-2.05896	101.39242	43	Travel	CECE AUTO rental	Jalan Muradi 19
+-2.05897	101.38866	19	Government office	Bappeda Kerinci	Jalan Basuki Rahmat Koto Renah
+-2.05897	101.39366	24	Cafe	Dapoer Qdoes	Sungai Penuh
+-2.05913	101.39417	26	Shop	Kampfalaa sungai penuh	Sungai Penuh
+-2.05914	101.38897	14	Government office	Dinas Pemberdayaan Masyarakat dan Desa	Koto Renah Pesisir Bukit
+-2.05916	101.39265	21	Pharmacy	Ananda Hasima Mandiri	Jalan Muradi 52
+-2.05916	101.39944	13	School	SMA Negeri 1 Sungai Penuh	Sumur Anyir Sungai Bungkal
+-2.05926	101.38908	13	Government office	DPPKB Kota Sungai Penuh	Sri Soedewi Masyhun syofwan
+-2.05939	101.38838	12	School	TK Negeri Pembina	Jl. Prof. Dr. Sri Sidewi
+-2.05939	101.39480	20	Sport	Cadas Kerinci Outdoor Adventure Equipment	Jalan Haji Bakri 41
+-2.05939	101.39480	29	Other places	Ot. Dinasty Musik	Jalan Haji Bakri 41
+-2.05940	101.39950	15	Government office	Dinas Penanaman Modal & PTSP Sungai Penuh	Sungai Penuh
+-2.05940	101.39950	16	Shop	Nuansa farzana gorden	Sungai Penuh
+-2.05940	101.39950	26	Other places	Perumda Tirta Khayangan	Jl. Siak Lengih No.1 Kota Sungai Penuh
+-2.05940	101.39950	51	Other places	Radio Swara Sungai Penuh	Jl. Gajah Mada No. 4 Pelayang Raya Kota Sungai Penuh
+-2.05942	101.39957	17	Restaurant	Lapau Buk Ita Bukit Khayangan	Sungai Penuh Kel., Sungai Penuh, Sungaipenuh, Indonesia
+-2.05942	101.39957	19	Sport	Wisata Kerinci	Sungai Penuh Kel., Sungai Penuh, Sungaipenuh, Indonesia
+-2.05942	101.39957	28	School	TPA Musholla Nurusshabah RioJayo	Jl.tanah mendapo , kelurahan sungaipenuh
+-2.05942	101.39957	37	Travel	Ajwa Tour Indonesia	Sungai Penuh, jambi
+-2.05942	101.39957	67	Other places	Desain Interior Rumah	Sungai Penuh Kel., Sungai Penuh, Sungaipenuh, Indonesia
+-2.05942	101.39957	8	Restaurant	Sabana Corner Sungai Penuh	Jl. Kamarudin No 24 Rt 2 Desa Koto Tinggi (eks GOR Purnama)
+-2.05945	101.39167	14	School	Junior High School State 1 of Sungai Penuh	Jalan Muradi 57
+-2.05948	101.39758	31	Restaurant	Herry Mart	8f8cd55562344a9
+-2.05949	101.38931	9	Government office	BKD Kerinci	Koto Renah Penuh River
+-2.05950	101.39483	13	Cafe	Farico	Cafe Farico jln. H.Bakri Dusun Baru
+-2.05952	101.39277	29	Shop	Luna Cell	Jl. Muradi No.52
+-2.05958	101.39751	30	Other places	Pratek dr. Yulia Isra Nurullah	Jl. M. H. Thamrin sebelah herimart 2 No.59
+-2.05973	101.39925	5	School	SMA Negeri 4 Sungai Penuh	Jl. Tanah Mendapo
+-2.05975	101.39954	26	Cafe	Kafe ketek	Depan SMA N 4 sungai Penuh
+-2.05977	101.39569	10	Cafe	Warung Jahe dan Jajanan Kakak Dedek	Jl. H. Bakri
+-2.05978	101.39273	14	Pharmacy	Apotek Sulthan	Jl. Muradi No.55
+-2.05979	101.38881	42	Other places	Bawaslu Kabupaten Kerinci	Sungai Penuh
+-2.05982	101.38981	33	School	PAUD Islam Terpadu Amanah	Sungai Penuh
+-2.05982	101.39586	4	Restaurant	Warung Makan KIRAN	Jalan Haji Bakri 1
+-2.05993	101.39790	18	Mosque	Musalla Darul Ulum Rio Mendiho	Sungai Penuh
+-2.05996	101.39127	17	Beach	Pantai Indah Danau Koto Petai	Koto Petai
+-2.05996	101.39278	12	Sport	SÄnggar Kårtini	Sungai Penuh
+-2.05997	101.39297	47	Cafe	Warunk Mamook	Jl. Muradi No.05
+-2.05997	101.39300	14	Restaurant	Lamanda Restaurant, cafe ,Hall n Pool	Jl. Muradi
+-2.06000	101.39799	47	Restaurant	Tati's Bakery	Jl. Tanah Mendapo
+-2.06001	101.39799	42	Other places	Larik iyun	Jl. Tanah Mendapo No.RT. 12
+-2.06003	101.39709	31	Restaurant	Martabak Mesir Laras Kitchen	martabak mesir Laras kitchen
+-2.06003	101.39755	14	Restaurant	Kahoy	Jalan Tanah Mendapo No
+-2.06012	101.39806	47	Other places	Yayasan Amanah	Sungai Penuh
+-2.06013	101.39694	69	Other places	Ocha Studio	Jl. M. H. Thamrin No.Desa
+-2.06014	101.39774	12	Mosque	Mushalla Nurus Shabah Rio Jayo	Jl. Tanah Mendapo
+-2.06017	101.39233	10	Mosque	Masjid Al Mukhlisin	Jl. Muradi No.53
+-2.06019	101.39751	1	Shop	Ex-cell	Jl. Tanah Mendapo, RT.12/RW.Lingkungan IV
+-2.06019	101.39752	72	Other places	Ex-Studio	Jl. Tanah Mendapo No.RT 12
+-2.06022	101.39442	39	Car and motorbike	Bengkel Mobil Remaja Servis	Jln. H. Bakri Kel. Dusun Baru ( Depan Kantor Pajak )
+-2.06022	101.39505	14	Sport	Hall Dusun Baru	Dusun Baru
+-2.06023	101.39088	4	Government office	Kantor Camat Sungai Bungkal	Koto Tinggi Sungai Bungkal
+-2.06026	101.39676	43	Restaurant	Panyaram Pa.ota Acibiwa	Jl. M. H. Thamrin
+-2.06026	101.39676	68	Other places	Panyaram Pa.ota Acibiwa	Jl. M. H. Thamrin
+-2.06033	101.39589	30	Other places	Ot. Dinasty Musik	Jalan Haji Bakri 41
+-2.06036	101.39766	46	Clinic	Biro Psikologi Mind and Personality	Jl. Tanah Mendapo RT 11 No.19 Lingkungan 4 Kel
+-2.06037	101.39933	48	Restaurant	Roti Kapiten Sungai Penuh	Jl. Arif Rahman Hakim
+-2.06041	101.39317	24	Shop	Zafa Makmur Keramik	Sungai Penuh
+-2.06045	101.39281	15	School	Stikes Bina Insani sakti	Sungai Penuh
+-2.06047	101.39689	48	Other places	Tunggon Pamareh	Jalan Tanah Mendapo Sungai Penuh
+-2.06065	101.39935	30	Shop	zamzibar baru	Jl. Prof. M. Yamin
+-2.06067	101.39624	38	Cafe	Kedai Kopi	Sungai Penuh
+-2.06068	101.39616	1	Cafe	Kerinci Volcano Coffee	Jl. Sungai Bungkal
+-2.06074	101.39989	30	School	Rumah Belajar Al Ilmi	Jl. Yos Sudarso No.37
+-2.06081	101.39912	16	Mosque	Mesjid Agung Pondok Tinggi	Jalan Soekarno Hatta
+-2.06081	101.39912	2	Hotel	Penginapan Dheadita	Jalan Arif Rahman Hakim 2
+-2.06081	101.39912	40	Other places	Pasar Beringin Sungai Penuh	Sungai Penuh
+-2.06081	101.39912	63	Other places	Repair Raket	sungai penuh
+-2.06093	101.39802	30	Church	Mushalla Nurul Ikhlas	Luhah Pemangku Rajo
+-2.06093	101.39911	26	School	Andikta Poultry Shop	Sungai Penuh
+-2.06093	101.39911	48	Shop	pusat khutbah jumat	jambi
+-2.06093	101.39911	53	Travel	Lubuk paku kerinci	Lubuk paku
+-2.06094	101.39911	45	Car and motorbike	REDO HONDA Wiltop	sungai penuh
+-2.06100	101.39267	33	Shop	Madina Furniture	Jalan Muradi 10
+-2.06101	101.39355	3	Hotel	Hotel Kerinci	Jl. Muradi No.28
+-2.06102	101.39655	7	Mosque	Masjid Raya Sungai Penuh	Jl. Kapten Muradi
+-2.06106	101.39933	73	Other places	Penjahit Metro	Jl. Prof. M. Yamin
+-2.06109	101.39487	33	Car and motorbike	Bengkel Wengs Auto Service	Jl. Perwira No.14
+-2.06111	101.39264	8	Restaurant	Sabana Corner Sungai Penuh	Jl. Kamarudin No 24 Rt 2 Desa Koto Tinggi (eks GOR Purnama)
+-2.06111	101.39930	7	Cafe	Skoffie Gallery	Jl. Prof. M. Yamin
+-2.06113	101.39445	16	Mosque	Masjid Nurul Iman	Sungai Penuh
+-2.06114	101.39330	22	Restaurant	Cafe Cece	jl.muradi pasar sebrang
+-2.06114	101.39330	43	Travel	CECE AUTO rental	Jalan Muradi 19
+-2.06115	101.39337	37	Restaurant	Warung Abang	Jl. Muradi No.27
+-2.06116	101.39331	5	Shop	Optik Raja	Jl. Muradi No.33
+-2.06116	101.39942	14	Restaurant	Pempek dea	Jalan Prof. M. Yamin
+-2.06120	101.39573	40	Cafe	"Cafe Obama "depan Hotel Yani""	Depan Hotel Yani
+-2.06121	101.39806	41	Other places	Sako Tapan	Sungai Penuh
+-2.06124	101.39328	14	Hotel	Hotel kayu manis	Jln.RE.Marta dinata
+-2.06128	101.39350	29	Restaurant	Pecel Lele Crispy	Jl. Martadinata
+-2.06129	101.39608	9	Shop	Juwita Clothes	Jl. Mayjen A. Thalib
+-2.06130	101.39348	9	Restaurant	Sate Madura Cak Suhardi	Jl. Muradi
+-2.06131	101.39806	12	Government office	Bawaslu Kota Sungai Penuh	Jln Ahmad Yani BNI Kota Sungai Penuh
+-2.06133	101.39337	43	Other places	Polsek Sungai Penuh	Jalan Re Martadinata
+-2.06136	101.39639	24	Restaurant	Kincai	Kincai
+-2.06138	101.39342	8	Restaurant	Star Chicken and Burger	Jl. Muradi No.29
+-2.06138	101.39603	4	Clinic	Optik Utama	Jl. Mayjen A. Thalib
+-2.06139	101.39605	27	Sport	Galaxy Fitness Centre	Jl. Mayjen A. Thalib
+-2.06139	101.39613	24	Shop	Harapan Toys Sepeda Listrik & Mobil Aki	Jl. Mayjen A. Thalib
+-2.06140	101.39600	5	Shop	Athaya Mini Market	Jalan H.A Thalib
+-2.06141	101.39624	8	Restaurant	Cafe Annisa	Jalan KH Wahid Hasyim Ps. Sungai Penuh Sungai Penuh
+-2.06149	101.39357	30	Shop	Sungai Tutung	Koto Tinggi Penuh River
+-2.06149	101.39639	18	Shop	Kicai Gorden	Sungai Penuh
+-2.06154	101.39907	21	Bank	Kantor Kas PT. Bank Perkreditan Rakyat Pembangunan Kerinci	Jalan Pancasila 10
+-2.06155	101.39678	12	Shop	Toko Cloudy	Jl. K.H. Wahid Hasyim
+-2.06158	101.39605	5	Shop	Toko Buku Citra	Dusun Baru Sungai Bungkal
+-2.06159	101.39926	38	Other places	Sekretariat Oppa	Jl. Prof. M. Yamin No. 139 Desa Gedang, Kecamatan Sungai Pen
+-2.06160	101.39909	26	Sport	Sanggar Senam Eka	Pasar Sungai Penuh Penuh River
+-2.06160	101.39909	52	Other places	Kantor Hukum Kurniadi Aris	Jl. Prof. M. Yamin
+-2.06164	101.39680	11	Shop	A2O Distro	Pasar Sungai Penuh Penuh River
+-2.06165	101.39156	5	Restaurant	Kincai Manja Cake / Dapur Manja	Jl. Kamarudin No. 23
+-2.06165	101.39698	9	Restaurant	Rumah Makan Ambo	Jl. K.H. Wahid Hasyim No.23
+-2.06165	101.39731	35	Other places	SURYA AURA Tailor dan Textile	Jalan KH Wahid Hasyim 19
+-2.06170	101.39302	37	School	SD Negeri 009 Sungai Penuh	Jl. Usman Khalid
+-2.06170	101.39581	33	Restaurant	RM. Keluarga	Pasar Sungai Penuh
+-2.06171	101.39690	5	Shop	Toko Sepatu Bahri Shoes	Jl. K.H. Wahid Hasyim
+-2.06172	101.39589	8	Restaurant	Rumah Makan Konco Lamo	Jl. Mayjen A. Thalib, RT.02/RW.01
+-2.06173	101.39725	23	Restaurant	Bakso Setia Kawan	Jl. K.H. Wahid Hasyim No.165
+-2.06173	101.39859	7	Cafe	Rendi Mini Cafe	Jl. Arif Rahman Hakim
+-2.06175	101.39577	21	Shop	Naraya Store Sungai Penuh	Jl. Mayjen A. Thalib
+-2.06176	101.39574	8	Shop	Nadiacell	Jl. Mayjen A. Thalib
+-2.06176	101.39692	37	Sport	EA Pancing	Jl. Patimura
+-2.06179	101.38866	51	Other places	CM Laundry Antar jemput	jalan muradi samping kantor KADES Koto renah
+-2.06184	101.39373	50	Travel	Gunung Kerinci Travel	Jl. Muradi No.17
+-2.06185	101.39587	9	Shop	Cactus Clothing Store	Jl. Dr. WS. Husodo
+-2.06196	101.39438	17	School	SDIT Al-Fikri Sungai Penuh	Sungai Penuh
+-2.06197	101.39408	27	Minimarket	Mini Market Zahara	8f8cd555634e686
+-2.06197	101.39788	8	Shop	Hijabku	Jl. K.H. Wahid Hasyim No.43
+-2.06198	101.39365	37	Shop	EVA MUSLIM	Jl. Muradi No.21
+-2.06199	101.39561	2	Bank	Bank BRI UNIT Muradi	Jln H. A. Thalib
+-2.06201	101.39485	27	Church	Gereja Katolik Stasi Santo Paulus Sungai Penuh	Jl. Teuku Umar
+-2.06201	101.39802	36	Shop	Gian Pelaminan	Jl. K.H. Wahid Hasyim No.165
+-2.06202	101.39597	23	Sport	Raja Motor	Pasar Sungai Penuh
+-2.06203	101.39893	48	Restaurant	Pempek dan Tekwan Fayla	Jl. Arif Rahman Hakim
+-2.06206	101.39493	11	Cafe	Kang Kopi Depati	Sungai Penuh
+-2.06207	101.39889	31	Car and motorbike	Bengkel motor HAZZEL	Jl. Prof. M. Yamin sh
+-2.06208	101.39810	32	Restaurant	Riska Cake	Jl. K.H. Wahid Hasyim No.165
+-2.06210	101.39616	37	Cafe	Ikhwan Computer	Jalan Sisingamangaraja
+-2.06211	101.39522	48	Other places	Dir Intel, Polda Jambi	Sudirman
+-2.06212	101.39393	42	Restaurant	Sate Ajo Edy	Jl. Muradi
+-2.06212	101.39495	1	Clinic	Ferry and Susan Dental Care	Jl. Teuku Umar No.88
+-2.06213	101.39374	16	Travel	Loket Gunung Kerinci	Sungai Penuh
+-2.06215	101.39418	14	Restaurant	RM. Minang Soto	Jl. Muradi No.3
+-2.06217	101.39673	26	Shop	Simpang Raya Komputer	Jl. Patimura No.16
+-2.06219	101.39886	33	Shop	Putra Minang Cell	Jl. Prof. M. Yamin Desa No.72
+-2.06220	101.39609	24	Hospital	Klinik Mata Kita	Sungai Penuh
+-2.06220	101.39618	35	Pharmacy	Apotek R&D	Sungai Penuh
+-2.06224	101.39504	27	Clinic	Praktek Drg. Ferry	Jl. Teuku Umar No.10
+-2.06225	101.39429	16	Hotel	Hotel Yani	Jl. Muradi No.l No.l
+-2.06225	101.39555	42	Shop	Kagaya Style	Jl. Mayjen A. Thalib
+-2.06225	101.39634	20	Sport	Pasar Sungai Penuh	Toko Sentral
+-2.06227	101.39333	5	Cafe	Tongkrongan Pemuda Mandiri -TPM	Jl. Usman Khalid, Koto Tinggi, Sungai Bungkal, \n\n\n
+-2.06231	101.39418	23	Restaurant	Rumah Makan Dendeng Batokok Istimewa	Sungai Penuh
+-2.06232	101.39404	22	Shop	CK Bandana	Jalan Muradi 8
+-2.06235	101.39668	38	Shop	Usaha Ibu 2	Sungai Penuh
+-2.06236	101.39473	14	Restaurant	Sate Amir	JL Muradi
+-2.06237	101.39535	39	Shop	Optik Rizki Eye plus Sungai penuh Jambi	Jalan Muradi 3
+-2.06237	101.39610	10	Shop	Anindyascarf	Jl. Sisingamangaraja
+-2.06238	101.39391	6	Cafe	Warung Kopi Abang	Jalan Muradi 27
+-2.06241	101.39423	5	Cafe	Dapur Bunda	Jl. Muradi No.9
+-2.06247	101.39874	24	Clinic	Dr. H. Meironi Waimir	Jl. Prof. M. Yamin
+-2.06249	101.39555	32	Clinic	Prakter Dokter Gigi Drg.Budi Laksamana	Jl. Teuku Umar
+-2.06249	101.39635	30	Shop	Toko Terang	Jl. Patimura
+-2.06253	101.39465	8	Shop	Kibar Cell	Dusun Baru Penuh River
+-2.06254	101.39397	23	Cafe	Cafe minie	Jalan muradi
+-2.06258	101.39474	33	Other places	Pos Lantas Sungai Penuh	Jalan Muradi
+-2.06258	101.39532	1	Restaurant	Minang Soto Junior	Jalan By Pass 15
+-2.06260	101.39587	1	Shop	Toko Mas Garuda Family	Jl. Sisingamangaraja No.20
+-2.06266	101.39487	19	Shop	Citra Buana Seluler	Jl. Muradi No.3
+-2.06270	101.39514	7	Minimarket	Toko Jambi	Jl. Mayjen A. Thalib
+-2.06270	101.39728	33	Cafe	Warung Sap Sudi Mampir	Sungai Penuh
+-2.06275	101.39704	29	Shop	Keisya Shop	Jl. Proklamasi
+-2.06276	101.39507	8	Shop	Denbossko Fashion	Jl. Mayjen A. Thalib
+-2.06279	101.39554	13	Restaurant	Pasar Mambo	Jalan Sisinga Mangaraja
+-2.06279	101.39803	35	Restaurant	Sate SBY	Pasar Baru
+-2.06282	101.39593	47	Restaurant	Sugeng	Pasar Tradisional Sungai Penuh, Lapak 4 No. 43, JL Teuku Uma
+-2.06284	101.39555	40	Other places	Pasar Beringin Sungai Penuh	Sungai Penuh
+-2.06285	101.39594	39	Restaurant	Opik	Pasar Tradisional Sungai Penuh Lapak 2 No. 53, JL Teuku Umar
+-2.06288	101.39449	24	Cafe	Kafe Bunda	JL Muradi
+-2.06295	101.39645	29	Government office	Komplek Perkantoran Walikota Sungai Penuh	Pondok Tinggi
+-2.06296	101.39426	14	Government office	Dinas Pemadam Kebakaran Dan Penyelamatan Kota Sungai Penuh	Jalan Ahmad Yani 35
+-2.06296	101.39426	54	Car and motorbike	Info balap liar kayu aro	Jalan Ahmad Yani 35
+-2.06296	101.39587	42	Other places	Asrama Tni Pelayang	Pelayang Raya
+-2.06297	101.39587	34	Other places	Bandara Depati Parbo	Kerinci
+-2.06297	101.39587	45	Other places	Oemoh Singgah Walmer	Dsn. Koto Pandan Desa Pelayang Raya
+-2.06297	101.39587	45	Other places	arafah.town	Sumur Anyir
+-2.06299	101.39630	7	Shop	Toko Mas Cemerlang	Jl. Teuku Umar No.5
+-2.06300	101.39478	15	Government office	Dinas Pariwisata Kebudayaan Pemuda dan Olahraga Kabupaten Kerinci	Pasar Sungai Penuh Sungai Bungkal
+-2.06301	101.39802	42	Sport	Lion Parcel Sungai Penuh	Sungai Penuh
+-2.06309	101.39466	42	Travel	Wisata Alam Kerinci	Sungai Penuh
+-2.06310	101.39512	34	Sport	Lapangan Merdeka	Jalan Jenderal Sudirman
+-2.06312	101.39767	40	Other places	Terminal Kota Sungai Penuh	Desa Pasar Baru Kec. Sungai Penuh
+-2.06317	101.39605	4	Restaurant	Sate Sibuyung Patimura	Jl. Patimura
+-2.06317	101.39837	38	Shop	Lilin	Pasar Tanjung Bajure Petak 1 No. 138, JL Prof. M. Yamin, RT
+-2.06317	101.39838	46	Restaurant	Tiara	Pasar Tanjung Bajure Petak 1 No. 163, JL Prof. M. Yamin, RT
+-2.06324	101.39650	27	Shop	Simpang Raya Cell	Jl.H.aguSsallim
+-2.06331	101.39594	22	Restaurant	Lapeh Salero Roni Kawo Square	Pasar
+-2.06333	101.39471	17	Mosque	Mesjid Jamik Kubang	Sungai Penuh
+-2.06335	101.39406	2	Market	Pasar kuliner Kota Sungai Penuh	Jl. Jenderal Ahmad Yani , Dusun Baru, Sungai Penuh, Kota Sun
+-2.06336	101.39455	37	Other places	Gedung Nasional	Jl. Jend. Sudirman
+-2.06338	101.39685	47	Shop	Toko gema	Jalan Teuku Umar Ps sungai penuh Sungai Penuh Kincai plaza 3
+-2.06341	101.39384	10	Government office	Kantor Kelurahan Pasar Sungai Penuh	Jalan Jendral a Yani 55
+-2.06342	101.39356	4	Mosque	Masjid Baiturrahman	Kota Sungai Penuh,kerinci
+-2.06343	101.39473	66	Other places	Rumah Makan	Sungai Penuh
+-2.06348	101.39655	1	Shop	Kincai Plaza	Jalan Imam Bonjol
+-2.06355	101.39592	21	Shop	Toko Mas Hj Syafiah Munir	Jl. Diponegoro
+-2.06357	101.39883	6	Shop	Pasar Tanjung Bajure	Unnamed Road, Desa
+-2.06359	101.39424	49	Other places	Kantor Polisi Militer	Jl. Jend. Sudirman
+-2.06361	101.39611	38	Other places	Sungai Penuh	Sungai Penuh
+-2.06362	101.39355	49	Other places	SMA Muhammadiyah	Sungai Penuh
+-2.06370	101.39602	18	Government office	Dinas Perhubungan Tulang Bawang Barat	Jalan Diponegoro 86
+-2.06376	101.39772	18	Mosque	Musholla Babussalam	Sungai Penuh
+-2.06379	101.39513	63	Other places	Repair Raket	sungai penuh
+-2.06381	101.39415	30	Government office	Rumah Dinas Wakil Bupati	Jalan Jenderal Sudirman 1
+-2.06383	101.39339	11	School	SD Negeri 008 Sungai Penuh	Jl. Jend. A. Yani
+-2.06383	101.39527	28	Other places	Lapangan Merdeka Kota Sungai Penuh	Pasar Sungai Penuh Penuh River
+-2.06388	101.39557	32	Restaurant	Noy Takoyaki	Sungai Penuh
+-2.06396	101.39682	8	Shop	Pusat Pertokoan ARTOS	Jl. H. Agus Salim No.11
+-2.06397	101.39220	5	Government office	Kantor DPRD Kab. Kerinci	Jalan Jenderal A. Yani
+-2.06397	101.39362	7	Hospital	Rumah Sakit DKT	Dusun Baru Sungai Bungkal
+-2.06397	101.39702	67	Other places	Lovidea	Simpang Raya
+-2.06402	101.39155	42	Other places	Capil Kota Sungai Penuh	Sungai Penuh
+-2.06404	101.39364	4	Hospital	Rs. Dkt Sungai Penuh	Sungai Penuh
+-2.06405	101.39304	14	School	SD Negeri 001	Sungai Penuh
+-2.06408	101.39697	10	Shop	Toko PHOENIX	Jl. H. Agus Salim No.11A
+-2.06409	101.39263	22	School	SMP Negeri 5	Jalan Jenderal Ahmad Yani 14
+-2.06412	101.39215	14	School	SD Negeri 08	Jalan Jenderal Ahmad Yani 91
+-2.06416	101.39336	53	Other places	TK Kartika II	Sungai Penuh
+-2.06420	101.39522	50	Other places	Komando Distrik Militer	Jalan Sungai Penuh
+-2.06421	101.39205	13	Government office	DPRD	Koto Tinggi Penuh River
+-2.06423	101.39137	6	Government office	Dukcapil Kota Sungai Penuh	Koto Tinggi Penuh River
+-2.06423	101.39464	38	Government office	Dinas Perindustrian Perdagangan dan Energi Sumber Daya Mineral Kabupat	Jalan Imam Bonjol II 6
+-2.06424	101.39185	26	Government office	Dinas Perhubungan Komunikasi Dan Informasi	Sungai Penuh
+-2.06425	101.39237	16	Bank	BNI Sungai Penuh	Jl. Jend. Ahmad Yani No.10
+-2.06426	101.39673	34	Shop	Toko Melati	Jl. H. Agus Salim No.17
+-2.06426	101.39673	80	ATM	ATM BRI Artos	Jl. H. Agus Salim No.17
+-2.06430	101.39307	3	Hospital	Melati Hospital	Jl. Jenderal Ahmad Yani No.1
+-2.06430	101.39573	14	Government office	Kantor Camat Sungai Penub	Sungai Penuh
+-2.06435	101.39465	26	Shop	Samsung Partner Plaza Diva Cell	Jalan Imam Bonjol Ps. Sungai Penuh Sungai Penuh
+-2.06436	101.39175	51	Other places	Perpustakaan	Jalan Jenderal A Yani Koto Tinggi Sungai Bungkal
+-2.06437	101.39255	35	Restaurant	Pempek Chiesa	Sungai Penuh
+-2.06440	101.39800	26	Cafe	Q2 Cafe Lombok Ijo & Steak	Jalan Arif Rahman Hakim 32
+-2.06442	101.39443	6	Government office	Kerinci Seblat NP (TNKS)	Sungai Penuh
+-2.06445	101.39395	43	Other places	Kodim 0417 Kerinci	Jl. Jend. Sudirman
+-2.06449	101.39540	32	Other places	Kantor Imigrasi Kelas Iii Kerinci	Kabupaten Kerinci
+-2.06449	101.39540	47	Other places	Mahira Tour	Jl. Muradi, Desa Koto Keras, Kecamatan Pesisir Bukit
+-2.06449	101.39540	49	Other places	Suzuki mobil kerinci sungai penuh	sungai liuk
+-2.06449	101.39540	9	School	Pondok Pesantren Modern Tahfidzul Quran Permata Nusantara Madani	Sumur Jauh
+-2.06450	101.39328	39	Other places	Rumah Bersalin Melati Sungai Penuh	Jalan Ahmad Yani 35
+-2.06452	101.39322	5	Hospital	Klinik Hesti Medika	Jl. Jend. Sudirman No.12
+-2.06453	101.39605	10	Cafe	Oemah kayo	Jalan R E Martadinata 7
+-2.06455	101.39783	12	Mosque	Masjid Agung Pondok Tinggi	Jl. Kol. M. Koekoeh, Pondok. Tinggi
+-2.06455	101.39783	21	Government office	Bulog Kancab Kerinci	Jalan Depati Parbo Nomor 38 A Desa Karya Bakti Kecamatan Pon
+-2.06455	101.39783	21	School	Interneed College	Jl. Gajah Mada, Gang Saudara, RT 9 Dusun Malwan, Desa Aur Du
+-2.06455	101.39783	47	Other places	Dpd Pkdp Kota Sungai Penuh	Jln. Depati Parbo Desa Lawang Agung Kecamatan Pondok Tinggi
+-2.06456	101.39415	54	Other places	Pos Indonesia	Jl. Jendral Sudirman, No.1, Pondok Tinggi
+-2.06457	101.39465	26	Bank	Telkom Indonesia Cabang Sungai Penuh - Unit	Sungai Penuh
+-2.06464	101.39469	22	Bank	Bank Jambi Cabang Sungai Penuh	Sungai Penuh
+-2.06464	101.39633	20	Bank	Bank BRI Unit RE Martadinata	Jl. R.E. Martadinata
+-2.06473	101.39629	13	Park	Martadinata Sungai Penuh	Sungai Penuh
+-2.06475	101.39565	28	Other places	sd Pertiwi	Jl. Sultan Hasanuddin, Kelurahan Pondok Tinggi
+-2.06475	101.39634	39	Other places	Tianlala Sungai Penuh	Jalan R.E. Martadinata
+-2.06475	101.39759	42	Shop	Toko Aneka Murah	Jl. Prof. M. Yamin No.48
+-2.06478	101.39303	14	Bank	BRI Cabang Sungai Penuh	Jalan Jenderal Sudirman 3
+-2.06479	101.39511	9	Hotel	Aroma Hotel	Jl. Imam Bonjol No. 14, Kerinci
+-2.06480	101.39130	17	Church	GPIB Bukit Kasih	Jl. Jenderal Ahmad Yani No.5
+-2.06480	101.39651	8	Minimarket	Toko Pantas	Jl. R.E. Martadinata
+-2.06480	101.39860	45	Other places	Rumah Betta	Lingkungan renah surian RT.06 NO.45, kelurahan pondok tinggi
+-2.06483	101.39521	42	Other places	AET Travel Umrah Sungai Penuh	Hotel Aroma, Jalan Imam Bonjol I 14
+-2.06486	101.38939	58	Other places	Fauzia Undangan	Jl. sri sudewi dusun sungai akar, desa pelayang raya kecamat
+-2.06492	101.39117	43	Other places	Polsek Sungai Penuh	Jalan Re Martadinata
+-2.06492	101.39524	15	Restaurant	Bakso Sudi Mamper	Sungai Penuh
+-2.06496	101.39421	43	Other places	Klinik Pratama Budi Setia	Jl. Jend. Sudirman
+-2.06496	101.39716	53	Other places	Agro Kayo International	Jl Soekarno Hatta Desa Sungai Ning Kec Sungai Bungkal,Kota S
+-2.06499	101.39648	42	Government office	Udin Bujon Laheak	Sungai Penuh
+-2.06502	101.39718	23	Bank	Bank Mandiri Taspen KK Sungai Penuh	Sungai Penuh
+-2.06503	101.39639	14	Hotel	Hotel Jaya Wisata	JL RE Martadinata
+-2.06513	101.39375	14	Government office	Dinas Penanaman Modal,ptsp & Tenaga Kerja Kota Sungai Penuh	Jalan Jenderal Sudirman 38
+-2.06513	101.39381	35	Government office	Kantor Pelayanan Perizinan Terpadu	Pelayang Raya Penuh River
+-2.06515	101.39706	2	Restaurant	Atari	JALAN RE MARTA DINATA,kota SUNGAI PENUH
+-2.06515	101.39881	7	Restaurant	Miaw Catshop	Jl. Depati Payung
+-2.06518	101.39340	32	Government office	Rutan Kelas IIB Sungai Penuh	Jl. Sudirman No.16
+-2.06521	101.39081	3	Cafe	wiyuka coffee	Jl. Jend. Ahmad Yani No.Desa
+-2.06524	101.39724	7	Car and motorbike	Berkat Motor	Jl. R.E. Martadinata No.48
+-2.06533	101.39738	41	Travel	Pangkalan ojek pspt	Jl. R.E. Martadinata No.21
+-2.06535	101.39152	14	Bank	BRI Cabang Sungai Penuh Cs_0811342428	Jl.Jendral Sudirman No.3
+-2.06535	101.39760	27	Shop	Susi Toys	Jl. R.E. Martadinata No.21
+-2.06539	101.39142	17	Bank	Bank Rakyat Indonesia	Jl. Jend. Sudirman No.3
+-2.06539	101.39691	24	Government office	Desa Permanti	Jl. Depati Payung No.40
+-2.06541	101.39713	63	Other places	Sonny Photography	Desa Lawang Agung
+-2.06544	101.39345	29	Shop	Anakku Baby and Kids Shop	Jl. Jend. Sudirman
+-2.06545	101.39705	35	Restaurant	Sam's Cafe	Sungai Penuh
+-2.06545	101.39783	48	Cafe	Cafe Warung Santi	Sungai Penuh
+-2.06547	101.39304	14	School	STIA Nusa	Jalan Jenderal Sudirman 89
+-2.06554	101.38968	32	Other places	Rn Gas	Jl. Prof. Dr. Sri Sidewi
+-2.06556	101.39214	18	Government office	Dinas Kebudayaan Dan Pariwisata Kota Sungai Penuh	Sungai Penuh
+-2.06556	101.39314	6	School	STIE Sakti Alam Kerinci	Jl. Jend. Sudirman No.89
+-2.06557	101.39194	11	Hospital	Puskesmas Sungai Penuh	Jalan Jenderal Sudirman 20
+-2.06558	101.39127	38	Other places	MERSI Digital Printing & Reklame	Sungai Penuh
+-2.06566	101.39775	14	Mosque	Masjid Baiturrahim	Jalan RE Martadinata
+-2.06572	101.39875	42	Car and motorbike	King Motor Toko	Jalan Laks L RE Martadinata
+-2.06573	101.39188	11	Government office	Dinas Sosial Kota Sungai Penuh	Jalan Jendral a Yani 55
+-2.06577	101.39825	6	Restaurant	Rumah Makan Ayah	Jl. R.E. Martadinata
+-2.06582	101.39794	20	School	Bimbingan Belajar Sony Sugema College RE Martadinata	Jalan MartadinataNo. 54
+-2.06584	101.39200	26	Restaurant	Sate Ayiuk	Jalan Depati Parbo
+-2.06585	101.39102	20	Restaurant	Rumah Makan Ilok Rupo	Sungai Penuh
+-2.06585	101.39788	23	Restaurant	Mie Ayam Tenda Biru	Jalan Depati Parbo Apridanzah
+-2.06588	101.39848	31	Shop	Nada Murni Elektronik Parts	Jl. R.E. Martadinata
+-2.06590	101.39268	40	Other places	Grapari telkomsel Spn	Sungai Penuh
+-2.06593	101.39821	8	Restaurant	Restoran Ikan Semah	Jl. R.E. Martadinata
+-2.06594	101.39304	31	School	TK Pertiwi	Sungai Penuh
+-2.06595	101.39857	47	Restaurant	Dendeng Batokok Panas MM	Jl. R.E. Martadinata
+-2.06599	101.39256	14	Car and motorbike	Yamaha CV Sinar Mas	Jl. Jend. Sudirman No.88
+-2.06599	101.39630	42	Other places	Phundhaok, Kota Sungai Penuh	Sungai Penuh
+-2.06600	101.39840	30	Minimarket	Patung Depati Parbo	Jl. R.E. Martadinata
+-2.06600	101.39859	23	Car and motorbike	benhur motor	Sungai Penuh
+-2.06604	101.39595	45	Shop	K'De Tupay	Jl. Depati Payung
+-2.06609	101.39919	70	Other places	SMK Negeri 4	Jalan Laksamana Laut RE. Martadinata, Sungai Manau
+-2.06611	101.39629	41	Beauty and barber	Payung Keramat Pangkas & Kopi	Payung Keramat Kopi
+-2.06612	101.39854	15	Restaurant	Mie Abang Adek Sungai Penuh	Sungai Penuh
+-2.06617	101.39857	16	Hotel	Pondok Agung Cyty	Jalan Danau Kerinci
+-2.06618	101.39848	19	Restaurant	Puji Sera	Sungai Penuh
+-2.06626	101.35748	58	Other places	Mas Koto Rendah	KOTO RENDAH
+-2.06632	101.39856	32	Restaurant	Sate Kamek	Jl. Depati Parbo
+-2.06633	101.39915	26	Clinic	Dr. H. Syafrial	Sungai Penuh
+-2.06637	101.39928	5	Restaurant	Toko Shabil	Jl. R.E. Martadinata No.Kel
+-2.06641	101.39501	20	Mosque	Mesjid Agung Pondok Tinggi	Jalan Soekarno Hatta
+-2.06645	101.39334	18	School	SMPN 2 Sungai Penuh	Lawang Agung Pondok Tinggi Lawang Agung Sungai Penuh
+-2.06651	101.38943	23	Cafe	Kopi Khayangan	Renah Kayu Embun
+-2.06651	101.38943	27	Restaurant	Kebab kairo fafa	Sungai Penuh
+-2.06651	101.38943	28	School	SMA Negeri 5 kerinci	Sungai Penuh
+-2.06651	101.38943	68	Other places	Seputar KAYU ARO	kayu aro
+-2.06657	101.38916	14	Restaurant	Dendeng Batokok Angah	Jalan Soekarno Hatta 88A
+-2.06660	101.38924	34	School	AKPER YBIS	Sungai Penuh
+-2.06660	101.38924	42	School	Akademi Keperawatan Bina Insani Sakti Sungai Penuh	Sungai Penuh
+-2.06660	101.38924	52	Other places	Kantor Camat Pondok Tinggi	Sungai Penuh
+-2.06660	101.38924	52	Other places	Simpang macan kayu aro	Keresik tuo
+-2.06660	101.38924	53	Other places	PMI Kota Sungai Penuh	Sungai Penuh
+-2.06660	101.38924	53	Other places	RSU Mayjen MHA Thalib Sungai Penuh	Sungai Penuh
+-2.06660	101.39078	63	Car and motorbike	Bunyamin Bengkel	Jalan Gajah Mada 69E
+-2.06661	101.39474	21	School	SD Negeri 010 Pondok Agung	Sungai Penuh
+-2.06661	101.39808	31	Other places	Antoni fotocopy center	Sungai Penuh
+-2.06662	101.39957	23	Restaurant	RM Buyung	Jalan Pancasila
+-2.06666	101.38924	9	School	Pondok Pesantren Modern Tahfidzul Quran Permata Nusantara Madani	Sumur Jauh
+-2.06670	101.39836	54	Other places	Floren Prosound	Jl. Depati Parbo
+-2.06672	101.38926	0	Hotel	Hotel Aira Kerinci	Jl. Pelita II No. 95 RT. 02 Desa Talang Lindung
+-2.06672	101.38926	10	Hospital	Puskesmas Tanjung SPN	Sungai Penuh
+-2.06672	101.38926	13	Restaurant	NODIT Cafe & Resto	Jalan Pancasila, Desa Lawang Agung
+-2.06672	101.38926	18	Shop	Metrosungaipenuhofficial	Sungai Penuh
+-2.06672	101.38926	2	Market	Pasar kuliner Kota Sungai Penuh	Jl. Jenderal Ahmad Yani , Dusun Baru, Sungai Penuh, Kota Sun
+-2.06672	101.38926	20	Sport	Cadas Kerinci Outdoor Adventure Equipment	JL. H. BAKRI NO 65 RT. 03 KEL. DUSUN BARU
+-2.06672	101.38926	22	Cafe	barracafe2020	Sungaipenuh, Indonesia
+-2.06672	101.38926	23	Shop	Firaz Florist	simpang belui atas, kab. kerinci prov. jambi
+-2.06672	101.38926	25	Shop	Kibar Cell	jln. simpang macan kersik tua, jln simpang PLN. pasar kersik
+-2.06672	101.38926	26	Cafe	Garden island cafe	Sungaipenuh, Indonesia
+-2.06672	101.38926	26	Shop	Wahyufe chanel	Jl muara semerah mudik
+-2.06672	101.38926	27	Cafe	Khayangan Coffee Lounge	Sungaipenuh, Indonesia
+-2.06672	101.38926	27	Other places	Strawberry Kerinci	bukit selasih desa belui tinggi kec. depati VII kab. Kerinci
+-2.06672	101.38926	29	Government office	Dinas Pendidikan Kota Sungai Penuh	Sungai Penuh
+-2.06672	101.38926	3	Government office	Desa Renah Kayu Embun	Renah Kayu Embun
+-2.06672	101.38926	38	Other places	SMPN 1 Kapuas Hulu	Jln.depati parbo
+-2.06672	101.38926	45	Other places	TK Negeri Pembina Kec. Sungai Penuh	Sungai Penuh
+-2.06672	101.38926	49	Other places	A travel kerinci padang	Sungaipenuh, Indonesia
+-2.06672	101.38926	52	Other places	Lubuk batuwah	Sungai Penuh
+-2.06672	101.38926	53	Other places	Kantor Hukum P3 & Associates	Jl. Depati Parbo No 55
+-2.06672	101.38926	53	Travel	ZYAN AUTO Rental	Sungaipenuh
+-2.06672	101.38926	54	Other places	PT. King Family Perkasa	Jalan M H Thamrin 35
+-2.06672	101.38926	59	Other places	Panorama rindu sekepal tanah surga	Sungaipenuh, Indonesia
+-2.06672	101.38926	6	Clinic	Neo Khitan Sungai Penuh	Jl. RE. Martadinata, Kelurahan Pondok Tinggi
+-2.06673	101.39266	13	Hotel	Padang Amar, Sungai Penuh	Sungai Penuh
+-2.06675	101.38965	6	Cafe	Teras Festival	Jl. Siak Lengih
+-2.06681	101.39888	5	Restaurant	Nusantara Cell	Jl. Depati Parbo No.21
+-2.06682	101.39461	10	School	SDN 10 III Pondok Tinggi	Jl. Prof. Dr. Yakub Isman
+-2.06682	101.39964	30	Cafe	Benzo Cafe	Jl. Pancasila
+-2.06684	101.39966	47	Other places	Kejaksaan Negeri Sungai Penuh	Jalan Pancasila
+-2.06687	101.39979	19	Government office	Kantor Camat Tanah Kampung	Jln. Pancasila, komplek perkantoran Kec. Tanah Kampung
+-2.06688	101.39560	60	Travel	Kerinci Valley Tourism	Jl. Gajah Mada No.Rt 10
+-2.06688	101.39994	10	Shop	Anugrah Cell	Jl. R.E. Martadinata
+-2.06688	101.39996	31	Car and motorbike	𝗚𝗔𝗡𝗗𝗔 𝗛𝗼𝗻𝗱𝗮 𝗪𝗶𝗹𝘁𝗼𝗽 𝗝𝗮𝗺𝗯𝗶, 𝗞𝗲𝗿𝗶𝗻𝗰𝗶 - 𝗦𝗣𝗡	Jl. Pancasila
+-2.06689	101.39075	52	Other places	Sempoa Sip	Jl. Gajah Mada
+-2.06692	101.39792	28	Restaurant	Al bacco shop _Tingwe.Sungaipenuh	Talang Lindung RT 03, Kec. Sungai Bungkal, Kota Sungai Penuh
+-2.06692	101.39792	53	Other places	Juwita baby & kids	pasar sungai penuh
+-2.06699	101.38980	54	Beauty and barber	Ayu Beauty Studio	Jl. Siak Lengih
+-2.06703	101.39922	4	Cafe	Warkop Sidoel	Jl. Depati Parbo
+-2.06705	101.39903	24	School	SD Negeri 145	JL. Laksamana Laut RE. Martadinata, Sungai Manau
+-2.06709	101.39992	8	Minimarket	Toko Tania	Jl. R.E. Martadinata
+-2.06720	101.39923	5	Shop	zam zam freshmart	37114, Jl. Depati Parbo No.60
+-2.06721	101.39684	5	Restaurant	Korintji Heritage	Jl. Prof. Dr. Yakub Isman No.1C
+-2.06725	101.39923	7	Pharmacy	Apotek Adzkia	37114, Jl. Depati Parbo No.22
+-2.06726	101.39935	40	Shop	Tquee Collection	Jl. Depati Parbo No.21
+-2.06727	101.39625	52	Travel	Kerinci Volcano	Jl.Siak Lengih Desa Sungai Jernih
+-2.06728	101.39594	50	Other places	Menukito Food & Drink	Jalan Pelita III
+-2.06732	101.38853	46	Other places	Oemoh Singgah Walmer	Dsn. Koto Pandan Desa Pelayang Raya
+-2.06740	101.39934	13	Restaurant	Mie Ayam Sido Waras	Jl. Depati Parbo No.21
+-2.06748	101.39947	8	Restaurant	Pecel Lele Krispy Wong Jowo Fadel	Jl. Depati Parbo
+-2.06752	101.38831	29	Cafe	Uniq Coffe And Dimsum	Pelayang Raya Penuh River
+-2.06757	101.39998	14	Mosque	Masjid Nurul Huda	Jalan Danau Kerinci
+-2.06761	101.39948	34	Restaurant	Lily's Kitchen	Jl. Depati Parbo
+-2.06762	101.39954	28	Sport	PT.Sinar Gunung Transport	jln.depati parbo No.48 Kota sungai penuh
+-2.06776	101.38681	1	Hotel	Penginapan Citra Alam	Jl. Soekarno Hatta
+-2.06780	101.38958	45	Other places	Oemoh Singgah Walmer	Dsn. Koto Pandan Desa Pelayang Raya
+-2.06783	101.39601	48	Beauty and barber	Anita Cosmetics	Jl. Kol. M. Koekoeh No.206
+-2.06785	101.38776	8	Shop	Kios telur pelayang raya (grosir dan enceran)	Jl. Soekarno Hatta
+-2.06786	101.39536	8	Mosque	Mesjid Nurul Istiqomah	Gg. Mawar
+-2.06786	101.39967	26	Government office	Instalasi Farmasi dan Perbekalan Kesehatan Kab. Kerinci	Jln. Transmigrasi Sungai Bermas, Kec. Siulak, Kerinci
+-2.06786	101.39967	49	Other places	Kerinci Rasa Kampung Inggris	Kerinci rasa Kampung Inggris, Simpang Raya, Dpn Shifa Donat
+-2.06787	101.39950	19	Restaurant	Restoran Sari Manggis	Jl. Depati Parbo No.41
+-2.06787	101.39962	28	Car and motorbike	Aulia Service	Jl. Depati Parbo
+-2.06792	101.38841	14	Government office	Dinas Sosial Kota Sungai Penuh	Jln.siak Lengih
+-2.06792	101.38841	24	Restaurant	Al bacco shop _Tingwe.Sungaipenuh	Talang Lindung RT 03, Kec. Sungai Bungkal, Kota Sungai Penuh
+-2.06792	101.39409	32	School	SD Negeri 023xi Aur Duri	Sungai Penuh
+-2.06794	101.38693	20	Mosque	Masjid Syuhada	Jl. Soekarno Hatta No.16
+-2.06795	101.38654	1	Hotel	Hotel Aira Kerinci	Jl. Pelita II No. 95 RT. 02 Desa Talang Lindung
+-2.06795	101.38718	-10	Gas station	SPBU jemb 1	Sungai Penuh
+-2.06796	101.38731	-22	Gas station	Pertamina	Jl. Soekarno Hatta
+-2.06797	101.38837	12	Sport	Hall Dusun Baru	Dusun Baru
+-2.06797	101.38837	46	Other places	Ariq Auto Rental	Veteran 152 dusun baru, Sungai Bungkal, Kota Sungai Penuh, J
+-2.06797	101.38837	9	Mosque	Musholla nurusshabah riojayo kota sungai penuh	Tanah mendapo, lurah Rio JAYO,kota sungai penuh
+-2.06800	101.38727	-11	Gas station	SPBU 24.371.20 Pelayang Raya	Jalan Soekarno Hatta Pelayang Raya Sungai Penuh
+-2.06801	101.39156	32	School	Universum	Desa Permanti
+-2.06808	101.38760	7	Cafe	Syahamma Cafe & Resto	Jl. Soekarno Hatta
+-2.06810	101.38828	44	Other places	Koii's Wallpaper	Jl. Siak Lengih
+-2.06820	101.38631	30	Other places	AMKA AGRO	Jalan Soekarno Hatta 88A
+-2.06821	101.38821	3	Cafe	Samidugi	Jalan Soekarno Hatta Sungai Penuh Indonesia
+-2.06821	101.39999	64	Car and motorbike	Aulia Motor	Jalan Depati Parbo
+-2.06827	101.39980	38	Restaurant	Sate Ayuik 1	Jl. Depati Parbo
+-2.06829	101.39617	35	Cafe	Kerinci Daraqthuni Coffee	Jl. Kol. M. Koekoeh No.41
+-2.06833	101.39634	24	Government office	Kantor WALIKOTA Sungai Penuh Baru	Jalan Sudirman
+-2.06834	101.39977	6	Shop	Benhur Computer	Jl. Depati Parbo No.41
+-2.06836	101.39999	14	Hotel	Hotel Masgo	Aur Duri Pd. Tinggi
+-2.06844	101.39950	63	Other places	Depot Air Minum Yazka	Sungai Penuh
+-2.06847	101.38669	-9	Gas station	Desa Pelayang Raya	Sungai Penuh
+-2.06853	101.39548	39	School	SD Negeri 003 Pondok Tinggi	Sungai Penuh
+-2.06873	101.39085	59	Other places	Komplek Kacinan House	Jl. Gajah Mada No.64 E
+-2.06893	101.39847	37	School	Rumah Pintar AyBi Incredible Kids	Jl. Depati Parbo No.RT. 06
+-2.06921	101.39940	23	School	Learning Season	Jl. Yos Sudarso Desa Gedang
+-2.06922	101.38495	24	School	SD Negeri 014xi Pelayang Raya	Sungai Penuh
+-2.06923	101.36823	28	Church	Gereja Kayu Aro	Jalan Bedeng Delapan Kayu Aro
+-2.06943	101.37566	6	Cafe	Radjea Coffee	Sungai Penuh
+-2.06944	101.38972	39	Other places	Inspektorat Kota Sungai Penuh	Jalan Gajah Mada 69E
+-2.06967	101.36790	25	Hospital	Komplek Puskesmas Pelompek	Kayu Aro
+-2.06968	101.38545	31	Other places	DOLFI auto car rent	Jl. Soekarno Hatta
+-2.06971	101.38533	25	School	Tk Dwimulya	Sungai Penuh
+-2.06972	101.38111	14	Hospital	Rumah Sakit Pratama Sungai Penuh	Sungaipenuh
+-2.06979	101.38620	18	Government office	Peternakan Perikanan Kota Sungai Penuh	Talang Lindung Sungai Bungkal
+-2.06988	101.38483	3	Sport	Juanda Sport Center	Jl. Pelita Jemb. No.1
+-2.06994	101.38090	0	Hospital	RSUD H. Bakri	Jl. Soekarno Hatta
+-2.06996	101.38730	42	Other places	Asrama Tni Pelayang	Pelayang Raya
+-2.06996	101.38730	44	Shop	Lusy MM Jewellery	INDONESIA
+-2.07007	101.39306	24	School	TK Bhayangkari	Sungai Penuh
+-2.07008	101.36707	60	Other places	SMP Negeri 10	Jalan Hamparan Besar Sei Liuk Sungai Ning Sungai Penuh
+-2.07009	101.36701	62	Other places	SMP Negeri 05 Kerinci Siulak	Jalan Siulak Mukai Sungai Manau Sungai Ning Sungai Penuh
+-2.07011	101.39754	11	Government office	Bawaslu Kota Sungai Penuh	Jln Ahmad Yani BNI Kota Sungai Penuh
+-2.07012	101.36701	39	School	SD Negeri 166	JL. Selebar Daun, Sungai Manau
+-2.07015	101.39191	48	Shop	Lisna Toko	Jalan Prof HM Yamin SH 30
+-2.07040	101.36877	43	School	SPG Negeri	JL. Profesor Muhammad Yamin SH, Sungai Manau
+-2.07044	101.36887	63	Other places	Sekolah Menengah Pertama Semurup	Air Hangat Semurup, Sungai Manau
+-2.07053	101.36810	31	Hotel	Anak Gunung Hotel	Jalan KH Agus Salim
+-2.07063	101.36814	40	School	Elen School	JL. Mayor Jenderal HA Thalib No.19
+-2.07067	101.38636	21	Restaurant	Sarapan Pagi PAK BAGUS	Jl. Pelita I
+-2.07082	101.39494	3	Government office	BKPSDM Kota Sungai Penuh	Jalan Gajah Mada No. 01, Komplek Kantor Walikota Sungai Penu
+-2.07086	101.39559	31	Other places	Aula Kantor Walikota Sungai Penuh	Jalan Gajah Mada 69E
+-2.07087	101.39530	3	Government office	Badan Keuangan Daerah Kota Sungai Penuh	Aur Duri Penuh River
+-2.07088	101.39610	12	Government office	Kantor Walikota Sungai Penuh Jalan Gajah Mada Desa Karya Bakti	Sungai Penuh
+-2.07090	101.39562	46	Government office	Bagian PBJ Setda Sungai Penuh	Jl. Gajah Mada No.3
+-2.07092	101.39641	28	Government office	Bagian Hukum Setda Kota Sungai Penuh	Jl. Gajah Mada
+-2.07096	101.39665	1	Government office	BAPPEDA Kota Sungai Penuh	Jl. Gajah Mada
+-2.07182	101.38462	26	Other places	Sekolah Alam Insan Rabbani	Talang Lindung Sungai Bungkal
+-2.07196	101.39964	7	Cafe	Foresthree Coffee	Sungai Penuh
+-2.07371	101.38271	41	Other places	PT Talang Lindung Sakti	Sungai Penuh
+-2.07450	101.38395	19	Restaurant	Toko Asha	Jl. Pelita I No.Rt 09
+-2.07457	101.37810	12	Cafe	Tebat Gedang	Tebat Gedang
+-2.07865	101.37859	10	Mosque	Musholla nurusshabah riojayo kota sungai penuh	Tanah mendapo, lurah Rio JAYO,kota sungai penuh
+-2.08084	101.38331	36	School	SD Negeri 019 XI	Sungai Penuh
+-2.08099	101.37170	5	Hospital	Puskesmas Sungai Bungkal	Talang Lindung Sungai Penuh
+-2.08115	101.38037	27	Mosque	Masjid Baitul Ikhlas	Sungai Penuh
+-2.08333	101.38299	10	Government office	Dinas Lingkungan Hidup Kota Sungai Penuh	Jalan Basuki Rahman
+-2.08333	101.38299	14	Government office	Kantor Camat Sungai Penub	Sungai Penuh
+-2.08333	101.38299	15	Sport	Lapangan Tenis Pemkab Kerinci	Lapangan Tenis Pemkab Kerinci
+-2.08333	101.38299	16	Sport	Lapangan Pemda Kabupaten Kerinci	Sungai Penuh
+-2.08333	101.38299	16	Sport	Sanggar senam oma yanti	Jalan Baru
+-2.08333	101.38299	18	Shop	Vand Florist "Sewa Karangan Bunga Wilayah Sungai Penuh - Kerinci"	Desa Tanjung Bunga Tanah Kampung
+-2.08333	101.38299	2	School	MA Raudlatul Ulum Kayu Aro	Jalan Raya Bedeng Delapan, Kayu Aro Barat, Kerinci, Jambi
+-2.08333	101.38299	21	School	Learning Season	Jl. Yos Sudarso Desa Gedang
+-2.08333	101.38299	23	Cafe	Faiha Cafe	Jl.Sumur Pinang Dibelakang Loket AYU
+-2.08333	101.38299	28	Sport	Toko reva	Jalan arif rahman hakim sungai penuh
+-2.08333	101.38299	29	Government office	Imigrasi Kerinci	Jl Imam Bonjol
+-2.08333	101.38299	29	Other places	SMP Negeri 14 Kerinci	Sako Dua, Kayu Aro Barat, Kerinci
+-2.08333	101.38299	40	Other places	Pasar Beringin Sungai Penuh	Sungai Penuh
+-2.08333	101.38299	43	Other places	Danau Lingkat	Kayu Aro Gunung Tujuh Kerinci
+-2.08333	101.38299	44	Other places	RoNz Music	Jln. Lintas Sungai Penuh - Padang, Dusun I Desa Telago Biru
+-2.08333	101.38299	47	Other places	PASAR Sungaipenuh	SUNGAI PENUH
+-2.08333	101.38299	47	Other places	Padoi	Jl. Patimura 11 , Depan Usaha Ibu 2 deretan loket Ayu Lama
+-2.08333	101.38299	48	Other places	Ariq Auto Rental	Veteran 152 dusun baru, Sungai Bungkal, Kota Sungai Penuh, J
+-2.08333	101.38299	48	Other places	Kota Sungai Penuh	Jalan Basuki Rahmat
+-2.08333	101.38299	5	Health	Apotek IKA Pharmacia	Jl. Depati Parbo (Kumun Mudik)
+-2.08333	101.38299	50	Beauty and barber	Ayesha Beautycare	Desa Air Tenang Semurup (Belakang Balai/samping jembatan mas
+-2.08333	101.38299	51	Other places	Agro Kayo International	Jl Soekarno Hatta Desa Sungai Ning Kec Sungai Bungkal,Kota S
+-2.08333	101.38299	51	Travel	Rumi Tour & Travel	Jalan Pelita III, Sungai Penuh, Jambi, Indonesia
+-2.08333	101.38299	54	Car and motorbike	Info balap liar kayu aro	Jalan Ahmad Yani 35
+-2.08334	101.38298	12	Sport	Bfc Gym	Sungai Penuh
+-2.08334	101.38298	19	Park	Taman Nasional Kerinci Seblat	Koto Renah Pesisir Bukit Koto Renah Pesisir Bukit
+-2.08450	101.38149	32	Other places	Bank Kerinci	Jalan Pancasila 10
+-2.08818	101.37485	11	Government office	Kantor Dinas Pekerjaan Umum Dan Penataan Ruang Kota Sungai Penuh	Sungai Ampuh

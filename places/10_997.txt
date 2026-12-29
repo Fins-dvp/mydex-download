@@ -1,0 +1,254 @@
+1.00001	99.75758	5	Hospital	Puskesmas Batang Bulu	Unnamed Road
+1.00280	99.76218	30	School	SMP Negeri 1 Barumun Selatan	Padang Lawas
+1.00444	99.75806	64	Other places	MIN Batang Bulu	Padang Lawas
+1.00500	99.76099	40	Other places	Bt Bulu Baru	
+1.00735	99.75474	7	School	LKP Bina Informatika Padang Lawas	Desa
+1.00740	99.75463	37	Restaurant	LOS Pasar Batang Bulu	Padang Lawas
+1.00742	99.79448	53	Other places	Harang jae	Harang jae
+1.01047	99.75141	3	Restaurant	Depot Air Masak Alhijrah	Unnamed Road
+1.01788	99.74345	37	School	SDN 1005 Sidomulio	Padang Lawas
+1.02006	99.75872	43	Other places	MAN Sibuhuan	Bangun Raya Barumun
+1.02401	99.74020	29	School	MDA. Desa Tanobato	Padang Lawas
+1.02582	99.73438	9	Cafe	Sari Tebu Manis	Padang Lawas
+1.04009	99.72980	22	Cafe	Lopo Kopi Sawit	Padang Lawas
+1.04169	99.71645	4	Gas station	SPBU Sibuhuan	Jalan Sosa - Riau Km 3
+1.04199	99.71716	37	School	SDN 0119 Janjilobi	Padang Lawas
+1.04411	99.72859	41	Other places	Warung Tamaro	Banjar Raja Ujung
+1.04438	99.72929	3	Hotel	Hotel Syamsiah	Jl. Suropati Sibuhuan Padang Lawas
+1.04614	99.74532	6	Government office	Kantor DPRD Kabupaten Padang Lawas	Jl. Pembangunan
+1.04689	99.74308	1	Hotel	Grandika Hotel and Convention Centre Padang Lawas	Jl.Karya Pembangunan Lingkungan No.6
+1.04696	99.77414	15	Government office	Dinas Ketahanan Pangan Kabupaten Padang Lawas	Padang Lawas
+1.04705	99.77415	20	Government office	Kantor Dinas Lingkungan Hidup Dan Kehutanan Padang Lawas	Komplek Perkantoran Terpadu Sigala-gala
+1.04708	99.75417	14	School	Staibr Barumun Raya	Sibuhuan
+1.04740	99.74438	31	Other places	Smkn 1 Barumun	Sibuhuan
+1.04745	99.74434	55	Other places	SMK Negeri 1 Barumun	Jln. Karya Pembanguan No.07
+1.04784	99.74321	14	School	TK Negeri Pembina Sibuhuan	Padang Lawas
+1.04789	99.73875	30	Government office	KPU Kabupaten Padang Lawas	Jl. Listrik
+1.04789	99.77456	12	Government office	Kantor Càpil Sibuhuan Padang Lawas	Sibuhuan
+1.04794	99.74323	16	Government office	Kantor Kementerian Agama Kabupaten Padang Lawas	RW.LINK VI
+1.04797	99.77416	59	Other places	UD Imam	Padang Lawas
+1.04821	99.77411	34	Government office	Dinas Komunikasi dan Informatika	SKPD Terpadu
+1.04829	99.74316	62	Other places	Telkom Sibuhuan	Jl. Karya Pembangunan
+1.04849	99.73981	4	School	SMA Negeri 1 Barumun	jln KH Dewantara No.43
+1.04878	99.73572	5	School	Smk Al-Fajar	Padang Lawas
+1.04880	99.77567	19	Restaurant	Warung Kebun Jaya Cafe and Resto	Balakka Tinggir Bulu Sonik
+1.04900	99.75200	14	Government office	Bangun Raya, Barumun, Padang Lawas	Padang Lawas
+1.04900	99.78000	39	Other places	Bulu Sonik, Barumun, Padang Lawas	Provinsi Sumatera Utara
+1.04907	99.74393	33	Other places	Ma Negeri 1 Padang Lawas	Padang Lawas
+1.04909	99.74605	69	Other places	SD Negeri 0115 sbhn	Jalan Ki Hajar Dewantara 74
+1.04910	99.77377	7	Restaurant	Waroeng Ma Nabila	Jl. Komp. Perkantoran
+1.04941	99.72346	50	Other places	Pt. PLN Rayon Sibuhuan	Padang Lawas
+1.04962	99.72943	9	Shop	Toko Serba Makmur	Jl. Surapati Banjar Raja
+1.04971	99.73976	24	Travel	Loket dolok Sordang, Padang luar, Sibuhuan	Padang Lawas
+1.04991	99.75733	5	Mosque	Mesjid Agung Sibuhuan	Masjid Agung Sibuhuan
+1.04998	99.76041	16	Mosque	Masjid Agung Al-Munawwaroh	Padang Lawas
+1.05004	99.74384	26	Other places	MAN 1 Padang Lawas	Jl. Kihajar Dewantara No.74
+1.05005	99.74322	40	Other places	Kejaksaan Negeri Padang Lawas	Jln Kihajar Dewantara No
+1.05006	99.75159	30	Other places	DS & Partners Law Firm	Jl. Kihajar Dewantara, Kecamatan Barumun, Kabupaten Padang L
+1.05009	99.74797	3	Bank	Bank Sumut	Padang Lawas
+1.05009	99.75298	2	Cafe	Doppio kopi	Jl. Kihajar Dewantara
+1.05009	99.75552	4	Hospital	Rumah Sakit Permata Madina	Jl. Kihajar Dewantara
+1.05010	99.75307	36	Other places	Kolam Renang Swim Park	Jln. Kh. Dewantara Depan Komplek Al Muhajirin Sibuhuan Padan
+1.05012	99.75349	27	Shop	Etti Collection	Jl. Kihajar Dewantara
+1.05014	99.74682	14	Restaurant	Pondok D'bay	Jl.KH. Dewantara LK.VI Pasar Sibuhuan
+1.05014	99.76192	18	Restaurant	Pondok DPR Sibuhuan	Padang Lawas
+1.05019	99.73621	20	Government office	Dinas Kesehatan Kabupaten Padang Lawas	Jl. Kihajar Dewantara No.30
+1.05019	99.73969	8	Restaurant	Pondok El-Ghani 2	Padang Lawas
+1.05019	99.74065	58	Other places	FIF Group	Jl. KH dewantara padang luar
+1.05019	99.74949	0	Hotel	Hotel Istana lV Syariah	Jl. Kihajar Dewantara
+1.05020	99.74213	57	Other places	Bom-bom Computer	Jl. Pejuang XLV
+1.05020	99.74341	16	Government office	Kantor KUA Barumun	Padang Lawas
+1.05023	99.73768	20	Mosque	Mesjid Annur	Padang Lawas
+1.05024	99.73840	55	Other places	Pt.Pln Rayon Sibuhuan	JL.LISTRIK
+1.05028	99.74029	26	Restaurant	UD Hasan	JL KH. Dewantara, Pasar Sibuhuan
+1.05030	99.73917	8	Cafe	El-Ghani Cafe and Resto	Jl. Kihajar Dewantara
+1.05030	99.75293	23	Car and motorbike	Toko Jamilah Motor	Jln. KH Dewantara No.205
+1.05030	99.75571	37	Other places	PT Indako Trading Coy Sibuhuan	Padang Lawas
+1.05031	99.73660	11	Shop	Store yahijab	jl. kihajar dewantara, padang luar (Seberang RSUD SIBUHUAN)
+1.05031	99.73710	50	Other places	Fotocopy	Jl. Kihajar Dewantara
+1.05031	99.73839	16	Bank	Bank Bni Sibuhuan	Padang Lawas
+1.05033	99.75388	34	Shop	Nugie Collection	Jalan Kihajar Dewantara Bangun Raya Barumun
+1.05034	99.74154	50	Other places	Bisa di tunggu, wa 0812 6545 5055, di Sibuhuan, klinik handphon	jln.kh Dewantara Padang luar
+1.05034	99.74421	7	Shop	Khansa Boutique	Jl. Kihajar Dewantara
+1.05034	99.75288	28	Restaurant	JNE Express Sibuhuan	lk6, Jl. Kihajar Dewantara
+1.05035	99.74517	3	Restaurant	Ayam Geprek 3 N	Jl. Kihajar Dewantara
+1.05035	99.74850	59	Car and motorbike	Tonggi Service	Jl. Kihajar Dewantara
+1.05036	99.73689	6	Restaurant	RM Arhan Jaya	Bangun Raya Barumun
+1.05036	99.74794	37	Shop	Optikal 99	Padang Lawas
+1.05036	99.74795	27	Pharmacy	Apotek Palas	jl. kaihajar dewantara
+1.05036	99.74858	35	Car and motorbike	PT. Dwitunggal Jaya Lestari	Padang Lawas
+1.05037	99.73853	5	Restaurant	Rumah Makan Resky Sederhana	Simpang PLN Jl. Kihajar Dewantara
+1.05037	99.74368	6	Shop	ks ponsel	jl.kh dewantara
+1.05037	99.74812	28	Restaurant	Lontong Kartini	Jl. Kihajar Dewantara
+1.05037	99.75143	5	Restaurant	Kenangan Cafe	Jl. Kihajar Dewantara
+1.05037	99.75494	20	Cafe	Next Cafe	Sibuhuan
+1.05038	99.73881	29	Hospital	Rumah Sakit Umum Daerah Sibuhuan	Jalan KH Dewantara 999
+1.05038	99.74468	35	School	Madrasah Tsanawiyah Negeri	JL Ki Hajar Dewantara, No. 74, Pasar Sibuhuan, Barumin, Pada
+1.05038	99.74809	8	Restaurant	D'siz Fried Chicken and Ice Cream	Jl. Kihajar Dewantara
+1.05040	99.73712	12	Sport	WFGYM Sibuhuan Palas	Padang Lawas
+1.05040	99.74684	34	Restaurant	Bakso Cak Ari	Jl. Kihajar Dewantara
+1.05041	99.74258	32	Restaurant	Warung Sarapan Pagi Minang Asli	Jl. Kihajar Dewantara
+1.05043	99.74056	45	Other places	SMP Negeri 1 Barumun	Jl Lintas riau - Desa ampolu
+1.05044	99.74136	5	Restaurant	Bintang Bakery	Jl. Kihajar Dewantara
+1.05044	99.74171	12	Bank	Bank Syariah Indonesia KCP Sibuhuan	Jl. Kihajar Dewantara
+1.05044	99.74171	13	Bank	Bank Bri Cabang Sibuhuan	KH. Dewantara Sibuhuan
+1.05044	99.74544	37	Restaurant	Rumah Makan Nikmat Jaya	JL KH. Dewantara, Pasar Sibuhuan, Barumun, Palas
+1.05045	99.74761	3	Hotel	Hotel Al Marwah Syariah	Sibuhuan, Jl. Kihajar Dewantara No.99
+1.05046	99.74779	27	Restaurant	PALAS Gaming	Jl. Prof HM Yamin SH Lingkungan II Pasar Sibuhan
+1.05047	99.74088	8	Restaurant	Ranah Minang	Jl. Kihajar Dewantara
+1.05047	99.74863	16	Cafe	Cafe Al El	Padang Luar
+1.05048	99.73792	31	Restaurant	Warung barokah lamongan	Jl. Kihajar Dewantara
+1.05049	99.73657	23	Restaurant	Nasi Goreng Batam	Jl. Kihajar Dewantara No.66 B
+1.05049	99.74008	27	School	SMAN 1 Barumun	Jl. Kihajar Dewantara No.45
+1.05049	99.74557	24	Cafe	H Plus Cafe & Resto	Jalan Ki Hajar Dewantara 1
+1.05050	99.75659	38	Other places	Palas Jaya Optik	Jl kihajar dewantara Sisupak Padang Luar
+1.05051	99.74503	29	Government office	Kantor Camat Barumun	Jl. Kihajar Dewantara
+1.05051	99.74599	9	Shop	IIIKembar Ponsel Sibuhuan	jl.Kihajar Dewantara
+1.05053	99.72941	35	Shop	Alya Baby Shop	Padang Lawas
+1.05053	99.73734	44	Other places	ANS Ponsel	Cv.srimalo, Bojo negoro, Jl. Kihajar Dewantara
+1.05053	99.74503	12	Government office	Dinas Pengendalian Penduduk, Kb Dan Pp , Pa Kab. Padang Lawas	Sibuhuan Kab. Padang Lawas
+1.05053	99.74503	42	Other places	Pondok Parsulukan Syekh H.Abdul Jalil Hasibuan Darul Falah Sibuhuan	Aek Salak Sibuhuan LK.IV Ps.Sibuhuan. kec.Barumun
+1.05055	99.73662	30	Cafe	Dii Sialaman Coffee	Jl. Kihajar Dewantara No.30
+1.05056	99.73931	58	Other places	Stadion Maduma	Jl. Kihajar Dewantara
+1.05056	99.74176	57	Other places	BRI Capem Sibuhuan	Jalan Kihajar Dewantara
+1.05058	99.73571	27	Restaurant	Bakso solo favorite	Jl. Kihajar Dewantara
+1.05058	99.73849	10	Restaurant	"Bakso & Sate "SURABAYA"-Padang Luar-Sibuhuan"	Jalan Pasir Pangarayan - Pandangsidampuan
+1.05059	99.74921	-17	Gas station	SPBU Sibuhuan	Bangun Raya Barumun
+1.05060	99.75092	19	Mosque	Masjid Raudhatul Jannah	Padang Lawas
+1.05061	99.73550	1	Shop	Toko jilbab Restu Ibu & Berkah Jaya Fashion Sibuhuan	Jln kh dewantara (tikungan banjarkubur-padangluar)
+1.05061	99.73684	34	Other places	Yapi Insan Rabbani	Jl. Kihajar Dewantara
+1.05069	99.73655	32	Government office	Kantor Bupati Padang Lawas	Jalan Pasir Pangarayan - Pandangsidampuan
+1.05069	99.74638	27	School	SMP Abdi Utama Sibuhuan	Padang Lawas
+1.05070	99.74053	33	Other places	Ma Negeri 1 Padang Lawas	Padang Lawas
+1.05072	99.73629	15	Bank	Pt.bank Mandiri	Padang Lawas
+1.05080	99.77098	63	Other places	Pimpinan Daerah Muhammadiyah Padang Lawas	Jl. Kihajar Dewantara
+1.05091	99.73246	42	Other places	Pondok Pesantren Aek Hayuara	Jl. Kihajar Dewantara No.66
+1.05096	99.72993	42	Restaurant	Sari Laut Khas Jawa Timur	Jalan KH Dewantara Sibuhuan
+1.05097	99.73249	14	School	Madrasah Aliyah Swasta NU Sibuhuan	Jalan KH Dewantara 75
+1.05107	99.73405	44	Government office	Tempat Pemakaman Umum Sibuhuan	Padang Lawas
+1.05110	99.75727	3	Restaurant	Gubuk Coffee D'Viza	Jl. Kihajar Dewantara Jalur II No.12
+1.05117	99.77289	25	Restaurant	Cafe 17	Bulu Sonik Barumun
+1.05155	99.73343	28	Shop	Artha Baby and Kids Shop	Psr Sibuhuan Barumun
+1.05155	99.73612	13	Government office	Dinkes Palas	Padang Lawas
+1.05156	99.73983	19	Restaurant	Lontong Medan Mbak Fitri	Jl. Baginda Suaduon
+1.05166	99.77517	38	Cafe	Muloni Kopi	Padang Lawas
+1.05168	99.77715	28	Restaurant	Geprek Hakiki	Padang Lawas
+1.05177	99.73302	24	Restaurant	Bakso Mie Ayam Cak Ari	Banjar Kubur-Sibuhuan
+1.05182	99.74250	47	Restaurant	Lesehan Nabila Garden	Padang Lawas
+1.05190	99.73309	37	Cafe	Cafe and Resto Steak and Hot Plate	Padang Lawas
+1.05192	99.72964	14	Sport	HLH Cafe & Playground	Jln. Surapati link.III Banjar raja
+1.05192	99.72964	8	Hotel	Hotel Syamsiah	Jl. Surapati Banjar Raja Ujung, Psr Sibuhuan, Barumun, Kab.P
+1.05192	99.77817	47	Other places	Sekretariat DPD KNPI Palas	Jl. Kihajar Dewantara
+1.05195	99.73592	11	Hospital	Rumah Sakit Umum Daerah Palas	Padang Lawas
+1.05198	99.73591	3	Hospital	RSUD Sibuhuan	Jl. Kihajar Dewantara
+1.05200	99.73099	18	Government office	Psr Sibuhuan	Padang Lawas
+1.05204	99.77717	5	Cafe	Warung Sejuk	Jl. Kihajar Dewantara
+1.05208	99.73270	34	Clinic	Praktek Dokter Gigi Rohani Siregar	Jl. Kihajar Dewantara
+1.05214	99.73981	20	Restaurant	Fams Cafe	Jl. Baginda Suaduon
+1.05222	99.72809	23	Hotel	LING II Pasar Sibuhuan, Sumatera Utara, Indonesia	JL. Prof HM Yamin
+1.05222	99.73096	38	Other places	Pondok parsulukan darul falah	jln. parsulukan
+1.05226	99.73238	24	Restaurant	Mimi Ice Cream Sibuhuan	Jl. Kihajar Dewantara
+1.05240	99.73685	50	Other places	Praktek Dr.Eva Skincare - Sibuhuan	Jl. KH Dewantara
+1.05250	99.73573	53	Other places	Ud.Martua Jaya	Jalan lintas sosopan
+1.05251	99.72691	28	Mosque	Masjid Nurul Iman	Jl. Prof. H.M Yamin SH lingk II
+1.05254	99.73196	38	Restaurant	Risoles Bunda Sibuhan	Jl. Sisingamangaraja
+1.05256	99.73139	28	Other places	Polsek Barumun	jln kihajar dewantara
+1.05261	99.73176	25	Restaurant	Bakso Moro seneng	Padang Lawas
+1.05261	99.73176	50	Other places	DPD KNPI Padang Lawas	JL KH. Dewantara, Km. 2, Pasar Sibuhuan, Bangun Raya, Kec. B
+1.05266	99.72780	45	Other places	Pondok Parsulukan Syekh H.Abdul Jalil Hasibuan Darul Falah Sibuhuan	Aek Salak Sibuhuan LK.IV Ps.Sibuhuan. kec.Barumun
+1.05266	99.72974	10	Shop	Pasar Sibuhuan Kab.palas	Sibuhuan
+1.05276	99.73161	12	Park	Lapangan Merdeka	Jl. Kihajar Dewantara
+1.05283	99.73018	28	Mosque	Mesjid Raya Miftahul Jannah	Ps
+1.05292	99.73225	16	Hospital	Puskesmas Sibuhuan	Padang Lawas
+1.05294	99.72977	7	Shop	Tari Ponsel	Jl. Sibuhuan - Gunung Tua
+1.05294	99.73171	31	Other places	Tanah Lapang Merdeka Sibuhuan	Jalan Kihajar Dewantara
+1.05301	99.72708	5	Shop	Master Sibuhuan	Jl. MHD Yamin LK II Pasar Sibubuan Galanggang
+1.05303	99.79721	29	Other places	Polres Padang Lawas	Jl. Lintas Riau
+1.05305	99.73176	2	Government office	Sibuhuan, Arambir Na 7	Jl. Sibuhuan-Sosopan
+1.05308	99.73215	32	Hotel	Mess Provinsi Sumatera Utara	Padang Lawas
+1.05324	99.73188	8	Government office	Kantor Lurah Pasar Sibuhuan	Padang Lawas
+1.05330	99.73116	14	Hotel	Hotel Martua Sibuhuan Padang Lawas	Padang Lawas
+1.05330	99.73116	20	Cafe	Wek I Pasar Sibuhuan	Wek I Sibuhuan
+1.05339	99.73233	36	School	SDN 0104 Sibuhuan	Padang Lawas
+1.05343	99.72509	40	Other places	Klinik Erni Barumun	Lingkungan 2 Pasar Sibuhuan PALAS
+1.05345	99.72490	6	Shop	Laser Elektronik	JL Prof. HM. Yamin, Pasar Sibuhuan, Barumun, Padang Lawas
+1.05358	99.73154	46	Other places	Cabang Rutan Sibuhuan	Jl. Sultan Hasanuddin No.15
+1.05363	99.73244	68	Other places	Studio By L.A	Jl. Sisingamangaraja
+1.05378	99.72978	39	Shop	Duta Clothing	Ps
+1.05382	99.73269	29	Other places	Kantor Pos Sibuhuan	Jl. Sultan Hasanuddin
+1.05387	99.73178	7	Shop	Regar Group Cell	Jl. Sultan Hasanuddin
+1.05388	99.72565	50	Other places	Pondok Pesantren Al Mukhlishin	Jl. Bhakti No.78 b Lingkungan II
+1.05399	99.73183	10	Cafe	Eight Coffee	Jl. Sultan Hasanuddin No.8
+1.05400	99.73184	9	Cafe	Pondok D'Bay	Jl.KH. Dewantara LK.VI Pasar Sibuhuan
+1.05402	99.79147	39	Other places	Bibitcabe MEDAN	Jl.Kihajar Dewantara km 7.Desa Arse Simatorkis
+1.05403	99.79261	31	Restaurant	Warung Pak Haji Bulusonik	Padang Lawas
+1.05419	99.79401	40	Other places	Mohammad Darwin Siregar	CV CABAI LOKAL MEDAN LOCAL SEED\nDesa Arse Simatorkis,Barumu
+1.05419	99.79401	43	Other places	Cabai Magenta 1750 ornamental	CV CABAI LOKAL MEDAN
+1.05437	99.74159	24	School	SMKS Al Hasanah	Jl. Baginda Soaduon
+1.05437	99.74159	27	Other places	SMK Al Hasanah Sibuhuan	Jl. Baginda Soaduon
+1.05441	99.73035	43	Shop	No Limit Distro	Lingkungan I
+1.05446	99.73000	42	Shop	Elprida rumah jahit	wek 1Ps. Sibuhuan Barumun
+1.05447	99.72909	23	Sport	HAM putsal sbh	Psr Sibuhuan Barumun
+1.05452	99.79131	34	Other places	Patenisme	CV CABAI LOKAL MEDAN LOCAL SEED\nJl.Kihar Dewantara KM 7 Sib
+1.05453	99.73050	10	Beauty and barber	Rizki Cosmetics	Jl. Jenderal Sudirman
+1.05480	99.79152	51	Other places	Bibit Cabai Medan	CV.CABAI LOKAL MEDAN LOCAL SEED�
+1.05484	99.73130	36	Mosque	Masjid Annur Aek Tong-tong	Padang Lawas
+1.05499	99.71857	42	Other places	Pondok Parsulukan Syekh H.Abdul Jalil Hasibuan Darul Falah Sibuhuan	Aek Salak Sibuhuan LK.IV Ps.Sibuhuan. kec.Barumun
+1.05500	99.74292	7	Government office	Lapangan MTs.N 1 Padang Lawas	Padang Lawas
+1.05512	99.79128	26	Other places	Medan Local Seed	CV CABAI LOKAL MEDAN \nArse Simatorkis,Barumun-22763\nSumate
+1.05515	99.72986	16	Hotel	Hotel Barumun	Jalan Lintas Sibuhuan
+1.05525	99.71644	24	Cafe	Lopo Tobat	Padang Lawas
+1.05531	99.79144	29	Other places	Cabe Lokal Medan	CV CABAI LOKAL MEDAN LOCAL SEED\nDesa Arse Simatorkis,Barumu
+1.05549	99.72741	19	Cafe	Lopo Oneng	Jl Bakti
+1.05552	99.73962	4	Restaurant	Resto Ori	Jl. Baginda Suaduon
+1.05565	99.73169	33	Shop	Sinar Ponsel Sibuhuan	Ps
+1.05579	99.77539	13	Government office	Kantor Bupati Palas	Komplek Perkantoran OPD Terpadu Sigala gala
+1.05605	99.73215	54	Other places	Klinik Daffa	Jl. Sudirman Lingk 1
+1.05634	99.73317	9	Cafe	Kedai Kopi LETO	Lingkungan I
+1.05641	99.73195	20	Cafe	Wek I Pasar Sibuhuan	Wek I Sibuhuan
+1.05661	99.73063	14	Government office	Asrama Haji	Jalan Bakti Lingkungan 1
+1.05670	99.75819	55	Other places	Sma Negeri 1 Barumun Selatan	SIDOMULIO
+1.05674	99.73245	38	Restaurant	Rumah Makan Rizki	Padang Lawas
+1.05694	99.73372	33	Shop	Toko sepatu	Sibuhuan Julu, Kabupaten Padang Lawas, SUMUT
+1.05695	99.77615	8	Government office	Bkpsdm Kab. Padang Lawas	Jl. Lintas Sibuhuan - Riau Komplek Perkantoran SKPD Terpadu
+1.05722	99.72892	40	Cafe	Warkop Pestak United	Jl. Merdeka
+1.05728	99.77580	14	Government office	Dispenda Palas	Sibuhuan
+1.05778	99.73355	81	ATM	Bank BRI ATM - UNIT BRI SIBUHUAN	Padang Lawas
+1.05786	99.73186	21	School	SD Al Ansor	Ling 1
+1.05849	99.73369	27	Mosque	Mesjid Al-Abror	Padang Lawas
+1.05862	99.73608	56	Other places	Kantor IPK Palas Ketua Syafran Oloan Nst	Jl. Baginda Suaduon
+1.05929	99.73414	24	School	TPA Hasire Sibuhuan Julu	Sibuhuan Julu
+1.05947	99.70964	4	Cafe	Lopo kopi simpang kabel	Jl. Prof. H.M Yamin SH
+1.06030	99.73484	4	Shop	Service hp Irli ponsel	Sibuhuan julu irli ponsel
+1.06051	99.70586	17	School	SMP Negeri 2 Barumun	Padang Lawas
+1.06111	99.70307	35	Cafe	warkop sude salana	Padang Lawas
+1.06150	99.73525	4	Hotel	Barumun Hotel and Resto	Jl. Sibuhuan - Gunung Tua
+1.06152	99.73496	41	Other places	Loket Bus PT Barumun	Jalan Merdeka 15
+1.06156	99.73515	4	Hotel	Barumun Hotel	Jl. Sibuhuan - Gunung Tua
+1.06176	99.70993	35	School	MTs Dahlaniyah Siolip	Siolip Barumun
+1.06238	99.73589	37	Government office	Bangun Raya	Jl. Sibuhuan - Gunung Tua
+1.06308	99.70122	47	Other places	As-sulaimaniyah	Ujung Batu V,RT 13/RW 4,Huta Raja Tinggi,Padang Lawas
+1.06444	99.73603	30	Other places	Madrasah Yayasan Ar-Rasyid Ruhul Islam	Km. 2 Desa Sialambue Kec. Sibuhuan. Prov, Jl. Sibuhuan - Gun
+1.06700	99.71400	39	Other places	Binabo Jae, Barumun, Padang Lawas	Padang Lawas
+1.06727	99.73405	9	School	Madrasah Tsanawiyah Al-Amin	Kp Mompang 999
+1.07200	99.71200	39	Other places	Binabo Julu, Barumun, Padang Lawas	Padang Lawas
+1.07801	99.71255	19	Cafe	Lopo Rambin Sabarimba	Sabarimba
+1.07911	99.74500	2	School	MTs S Ja'fariyah Hutaibus	Jl. Sibuhuan - Gunung Tua
+1.08091	99.74626	55	Car and motorbike	Tutamana Auto Service	Jl. Sibuhuan - Gunung Tua
+1.08306	99.74693	20	Hospital	RS Umum PERMATA MADINA SIBUHUAN	Sibuhuan
+1.08400	99.78200	38	Other places	Bonal, Lubuk Barumun, Padang Lawas	
+1.08447	99.74624	31	Restaurant	RM HOLAT	Jl. Sibuhuan - Gunung Tua
+1.08665	99.74751	16	Restaurant	Rumah Makan Sisunggul Lungun	Pasar Latong Lubuk Barumun
+1.08698	99.74797	33	School	SD Negeri 0507 LATONG	Sibuhuan
+1.08732	99.75372	43	Other places	SMK Negeri 1 Lubuk Barumun	Huta Nopan Lubuk Barumun
+1.08819	99.76047	34	School	SMK S Pelita Harapan	Jln
+1.09113	99.75124	37	Restaurant	Pocal Mak Batara Jaebatu	Unnamed Road
+1.09157	99.74804	16	Shop	Indah Electronic	Pasar Latong Lubuk Barumun
+1.09204	99.74690	27	Other places	Pondok Pesantren Robi'ul Islam Pasar Latong	Jl. Sibuhuan - Gn. Tua Km 5 Pasar Latong
+1.09299	99.75173	24	Cafe	Cafe Burnung Nauli	Unnamed Road
+1.09306	99.74778	22	Government office	KUA Lubuk Barumun	Padang Lawas
+1.09577	99.74754	57	Other places	Mda Al Azhar Aek Lancat	Jl. Sibuhuan - Gunung Tua No.15
+1.09749	99.74888	43	Other places	Desa Aek Lancat Kec. Lubuk Barumun	Padang Lawas
+1.09830	99.74956	37	Other places	Kantor Dinas Pertanian	Jl. Sibuhuan - Gunung Tua
+1.09920	99.74947	17	Government office	Lapangan Utama Lubuk Barumun	Pasar Latong
+1.10000	99.78599	37	Other places	Batang Tanggal Baru, Lubuk Barumun, Padang Lawas	

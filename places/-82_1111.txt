@@ -1,0 +1,571 @@
+-8.10084	111.19416	37	Other places	Gunung Sendang	Pacitan
+-8.10089	111.16042	38	Other places	Tony Bird Farm	Jl. Raya Arjosari - Nawangan
+-8.10109	111.15864	3	School	Madrasah Tsanawiyah Salafiyah Masa'i Putra PIP Tremas Pacitan	Jl. Patrem No. 21
+-8.10278	111.18333	37	Other places	Gunung Pawangan	Pacitan
+-8.10343	111.13914	62	Other places	Megan Glassindo	Jl. Gajah Gumilap
+-8.10444	111.10387	38	Other places	Sungai Grindulu	
+-8.10472	111.10387	37	Other places	Kali Alang (vattendrag i Indonesien, Jawa Timur)	
+-8.10511	111.15021	12	School	Ma'had Aly Al-Tarmasi	Jl. Patrem No.14 Desa. Tremas, Kec. Arjosari
+-8.10538	111.12836	46	Shop	UD. Bahagia	JL Dukun Anyar No.235, RT.04/RW.01
+-8.10645	111.14982	24	Sport	Lapangan Desa Jatimalang	Krajan Kulon Jatimalang Arjosari
+-8.10956	111.18188	9	School	MTsS Pondok Tremas	Jalan Patrem 21
+-8.10974	111.12154	41	Shop	NginmanFarm	Ketarjo RT.18, RW.07
+-8.11024	111.11504	6	Mosque	Masjid An Najah	JL. Desa. Mlati, Arjosari
+-8.11068	111.18883	37	Bank	Bank Rakyat Indonesia	Jalan Tegalombo
+-8.11097	111.14179	39	Other places	Kali Brungkah	
+-8.11097	111.14179	39	Other places	Kali Pacitan	Pacitan
+-8.11108	111.18826	11	School	SD Negeri 01	Jalan Ponorogo
+-8.11131	111.15014	33	Restaurant	I'Cell Swalayan	RT.003 Rw001
+-8.11141	111.15012	35	Other places	Hasta Kencana. CV	Jl. Nawangan No.06, RT.003/RW.01
+-8.11333	111.14721	38	Other places	Kali Bogoran (vattendrag)	
+-8.11417	111.18777	41	Other places	Kali Tengi	
+-8.11647	111.19321	41	Other places	Kali Tengi	
+-8.11656	111.18108	9	Shop	Desa Gegeran	Desa Gegeran
+-8.11671	111.13203	4	Government office	Balai Desa Sedayu	Sedayu Arjosari Pacitan
+-8.11709	111.14367	10	Shop	Kedai Santri Al Tarmasi	Jl. Patrem No.21
+-8.11725	111.14414	28	Other places	Perguruan Islam Pondok Tremas	Jalan Patrem no 21. Tremas. Arjosari
+-8.11735	111.12211	39	Restaurant	Angkringan 69 Mlati	Jl. Mlati
+-8.11740	111.14549	52	Other places	Gedung Vokasional	Jl. Patrem
+-8.11762	111.12434	39	Other places	Galeri Seni Melati	Dusun Dembo Rt 13 Rw 06
+-8.11767	111.14500	7	Minimarket	Surya Cell	Jl. Patrem, RT.1/RW.5
+-8.11772	111.14562	50	Other places	Lembaga Vokasional Pondok Tremas	Pacitan
+-8.11778	111.17166	37	Other places	Gunung Borang	Pacitan
+-8.11801	111.17837	43	Other places	Oleh Oleh Khas Pacitan	Jl. Laksamana Yos Sudarso No.17, Semo, Arjosari, Kabupaten P
+-8.11824	111.14294	10	Shop	Nevertity Fashion	Jalan Patrem RT. 1 RW. 4 Karang Asem
+-8.11827	111.14298	4	Cafe	Bendan Coffee	Jl. Patrem No.11
+-8.11909	111.11679	39	Other places	Smart Rental Dan Carter Mobil Pacitan	Dusun Soka Desa Mlati Kecamatan Arjosari Kabupaten Pacitan
+-8.11937	111.14954	3	School	SMK Pembangunan Pacitan	Jl.Arjosari No.km 01
+-8.11942	111.14972	5	Cafe	Warkop Aspirasi	Jl. Arjosari-Banyu Anget No.09
+-8.11949	111.15020	41	Other places	Stadion Citra Mandiri	Jl. Nawangan No.KM 01
+-8.11966	111.14925	37	Other places	Kampus Staifa Pacitan	Jl.Nawangan Km.01 Kikil Arjosari
+-8.11982	111.14913	3	Hotel	Pesantren Al Fattah Kikil Pacitan	Jl.Nawangan km 01 Kikil Arjosari
+-8.11982	111.14919	27	Other places	Pondok Pesantren Alfattah Kikil II	Jl. Arjosari-Banyu Anget
+-8.11989	111.14983	5	Sport	Boca Sport 3	Jl. Arjosari-Banyu Anget No.10
+-8.12000	111.11999	42	Other places	Gunung Limo	Pacitan
+-8.12010	111.14943	8	School	MTs Pembangunan Kikil	Jl. Arjosari-Banyu Anget No.602
+-8.12075	111.15828	41	Restaurant	RM. Prayogo Mulyo	Raya Ponorogo-Pacitan
+-8.12171	111.14668	48	Shop	Mafruha Milagros	Jl. Patrem No.20
+-8.12214	111.15025	1	School	SMPN 1 Arjosari Pacitan	Jl. Nawangan No.3 Pacitan
+-8.12250	111.19917	38	Other places	Kali Sempol (vattendrag)	
+-8.12278	111.19888	41	Other places	Kali Jurangpakel	
+-8.12323	111.15887	64	Other places	Garasi Tondiex Putera Jaya	Jl. Ponorogo - Pacitan
+-8.12343	111.14986	28	Other places	Kantor Pos Arjosari	Jl. Nawangan No.5
+-8.12349	111.16879	23	School	Madrasah Diniyah Pondok Tremas	Tremas, Arjosari
+-8.12362	111.18804	39	Other places	Gunung Jaran	Pacitan
+-8.12391	111.16256	41	Other places	Panel Beton Ponorogo	Mangunharjo
+-8.12415	111.14830	50	Other places	Puskesmas Kedung Bendo	Pacitan
+-8.12424	111.14940	20	Shop	Java Tronic	Pacitan
+-8.12430	111.14943	28	Cafe	Gunung Wijil Coffe	Jl. Arjosari-Banyu Anget
+-8.12442	111.15318	31	Other places	SMP Negeri 2 Arjosari	Jalan Raya Ponorogo 27
+-8.12444	111.14611	7	Cafe	Street Coffe	Jl. Patrem, RT.1/RW.4
+-8.12447	111.15588	57	Other places	UD.Sumber Makmur	Pacitan
+-8.12449	111.14610	31	Mosque	Masjid Arjosari	masjid at~taqwa arjosari
+-8.12450	111.15465	13	Beauty and barber	Wulan Nasa	RT.01/RW.07
+-8.12459	111.15146	33	Bank	Bank BRI UNIT Arjosari Pacitan	Jl. Ponorogo - Pacitan
+-8.12462	111.14717	46	Other places	Polsek Arjosari	Jl. Ponorogo - Pacitan
+-8.12463	111.14760	-9	Gas station	SPBU Arjosari	Pacitan
+-8.12465	111.15304	56	Beauty and barber	Griya Mega Rias	Jalan Raya Nasional III RT.02/RW.06
+-8.12466	111.14765	-22	Alfamart	Alfamart	Jl. Ponorogo-Pacitan, Dsn, Krajan, RT.02/RW.02
+-8.12466	111.14774	25	Cafe	Istana ES	Jl. Nasional III, Karajan, Gunungsari, Arjosari, Kabupaten P
+-8.12469	111.14795	8	Shop	eeF-Bee	Jl. Arjosari-Banyu Anget, RT.01/RW.02
+-8.12470	111.14787	7	Restaurant	Warung Lesehan BG 2	Jl. Raya Pacitan Ponorogo
+-8.12471	111.14869	16	Travel	Ngunung Jaran Desa Ngegeran Arjosari Pacitan Jawa Timur Indonesia	Ngegeran,Arjosari
+-8.12471	111.14877	41	Other places	Jembatan Arjosari	Jalan Profesor Doktor Mustopo
+-8.12473	111.14876	27	Other places	Waduk Tukul, Pacitan, Jawa Timur	Karanggede, Arjosari, Bangunrejo, Karanggede, Arjosari, Kabu
+-8.12482	111.14837	43	Shop	Butik Nasywa	Pacitan
+-8.12483	111.14986	33	Car and motorbike	Bengkel Sido Makmur	Jl. Raya Pacitan Ponorogo
+-8.12485	111.14819	30	Restaurant	Bakso Pangestu Putra Solo	Pacitan
+-8.12486	111.15035	39	Shop	Utama Wijaya Store	Jl. Raya Pacitan Ponorogo, RT.02/RW.06
+-8.12486	111.16078	12	School	Ma'had Aly Al-Tarmasi	Jl. Patrem No.14 Desa. Tremas, Kec. Arjosari
+-8.12495	111.15475	57	Other places	Pabrik Tahu Semo	Jl. Wongsokerti Dua
+-8.12550	111.11225	43	Other places	PonPes Tremas, Arjosari. Pacitan	Pacitan
+-8.12715	111.14791	39	Other places	Kali Asemgondok	Pacitan
+-8.12785	111.14942	54	Other places	Kota 1001 Goa	Pacitan
+-8.12806	111.15861	40	Other places	Kali Klampok (vattendrag i Indonesien, Jawa Timur, lat -8,13, long 111	Pacitan
+-8.13120	111.12341	19	Mosque	Masjid Darus Salam	JL. Desa. Sedayu, Arjosari
+-8.13248	111.15449	27	Mosque	Masjid Mujahiddin	Pacitan
+-8.13333	111.16666	10	Government office	Pacitan Regency	Pacitan
+-8.13433	111.14397	40	Restaurant	Bu Yadi Free Range Chicken Soto & Original Young Coconut Ice	Jl. Ponorogo - Pacitan, RT.01/RW.01
+-8.13445	111.14721	41	Other places	Kali Siru	Pacitan
+-8.13476	111.14211	31	Other places	Bengkellas SEIYA STEEL	Pacitan
+-8.13501	111.12776	38	Other places	Gunung Manukan	Gn. Manukan
+-8.13916	111.19083	39	Other places	Gunung Waturuyuk	Pacitan
+-8.14225	111.13964	43	Other places	Ganang Gunungsari	Pacitan
+-8.14651	111.13488	6	Government office	Desa Tambakrejo Kabupaten Pacitan Jawa Timur	JALAN KAPUAS TAMBAKREJO
+-8.14664	111.12777	53	Car and motorbike	Bengkel Speda Motor	National Rte 3
+-8.14682	111.12369	51	Other places	Bolosingo Pacitan	bolosingo
+-8.14722	111.18501	39	Other places	Gunung Batok	Pacitan
+-8.14833	111.14443	37	Other places	Gunung Palung	Gn. Palung
+-8.15011	111.12383	65	Other places	Bolosingo Movies - Home Cinema	Garuda
+-8.15667	111.13033	59	Other places	I.B Elektronik	rt02 rw03 dusun
+-8.16032	111.15979	39	Other places	Kali Sat	Pacitan
+-8.16084	111.17721	38	Other places	Gunung Langutan	Pacitan
+-8.16457	111.10647	28	Mosque	Masjid Desa Ponggok	Jalan Arif Rahman Hakim
+-8.16500	111.10360	39	Other places	Kali Kedung (vattendrag i Indonesien, Jawa Timur, lat -8,17, long 111	Pacitan
+-8.16596	111.10240	26	Mosque	Masjid Krajan Sambong	Jalan Arif Rahman Hakim
+-8.16981	111.12165	46	Government office	Partai Patriot Pancasila	Jalan Jenderal Ahmad Yani 16
+-8.17023	111.12149	24	School	SD Negeri Semanten	Pacitan
+-8.17112	111.12762	32	Cafe	Angkringan PUJASARI	Jl. Batanghari
+-8.17144	111.11276	24	Shop	Pasar Hewan Pon	Jalan sambong pacitan
+-8.17220	111.12141	60	Car and motorbike	Zona45 Variasi Audio Mobil	Gg. 03 km 3.3
+-8.17224	111.11002	48	Other places	PT Linggarjati Mahardika Mulia II	Pacitan
+-8.17331	111.12132	64	Beauty and barber	Potong Rambut Attar	Pacitan
+-8.17486	111.11046	8	Restaurant	Kios Rini	Turiayam, Jl. Sunan Maulana Malik Ibrahim
+-8.17487	111.11039	17	Restaurant	Halawa Pacitan	Jl. Sunan Maulana Malik Ibrahim
+-8.17547	111.11176	37	Other places	Mitra Properti Estetika	Jl. Sunan Maulana Malik Ibrahim No.183 Rt/Rw. 002/004
+-8.17553	111.19526	10	Shop	Watubolong Farm and Fishing	Jalan Raya Pacitan-Lorok KM/15
+-8.17567	111.19524	18	School	MTs Muhammadiyah 3	Jalan Pacitan Lorok KM 15, 63561
+-8.17593	111.12794	6	Shop	RCM Audio Pacitan	Jl. Batanghari
+-8.17675	111.19808	4	Restaurant	Pasar Ketro Wonojoyo	Jalan Raya Pacitan-Lorok
+-8.17679	111.19865	12	Minimarket	Toko Pantes	Jalan Raya Pacitan Lorok KM 15 RT. 02 RW. 01 Krajan
+-8.17720	111.12004	32	Cafe	Trisno Laras	Pacitan
+-8.17730	111.11917	46	Other places	SD Nurul Islam	Jl. Ponorogo - Pacitan
+-8.17783	111.11895	43	Other places	Astroprintpacitan	jl.Tentara pelajar,Desa Widoro, Kec.Pacitan, Kab. Pacitan
+-8.17788	111.19916	23	School	SMP Negeri 2 Kebonagung	Pacitan
+-8.17804	111.11808	35	Car and motorbike	Oka Putra Motor PT	Jalan Tentara Pelajar 35
+-8.17811	111.11935	25	Government office	Kantor Kepala Desa Widoro	Jalan Tentara Pelajar 75
+-8.17879	111.17900	46	Travel	Pantai Kaliuluh Pacitan	Desa Klesem, Kecamatan Kebonagung
+-8.17899	111.11839	39	Bank	BPR Jatim PT	Jalan Tentara Pelajar 165
+-8.17915	111.15776	38	Other places	Gunung Pangkur	Pacitan
+-8.17974	111.10577	8	Hotel	Purna Yudha Hotel	Dsn Krayan
+-8.18078	111.15738	19	Restaurant	Resto Gondo Kanthil	WONOGONDHO
+-8.18092	111.17026	34	Mosque	Masjid At Taqwa Dsn Pakis Ds.wonogondo Kec.kebonagung Kab.pacitan Jawa	Pacitan
+-8.18097	111.15933	36	Mosque	Masjid LDII	Jalan Wonogondo, Kebon Agung, Wonogondo, Kec. Pacitan
+-8.18100	111.11800	17	Bank	BANK BNI Tbk	Jalan Panglima Sudirman
+-8.18271	111.11294	45	Other places	PT PLN Persero Gi New Pacitan	Pacitan
+-8.18272	111.11694	41	Restaurant	Lontong Tahu Jo Lali	Pacitan
+-8.18274	111.11671	29	Mosque	Masjid Muttaqin	Pacitan
+-8.18293	111.11689	30	Restaurant	Afc Fried Chicken & Geprek	Pacitan
+-8.18320	111.11613	60	Other places	PO Aneka Jaya	Jalan Panglima Sudirman 60
+-8.18322	111.10083	51	Other places	Feri Ring Rambo LBF	Jl. Sultan Hasanudin
+-8.18328	111.10087	40	Other places	Waroeng Kita	Jalan Moh Yamin 27
+-8.18331	111.11593	31	Other places	Grindulu Indah	JL. Tentara Pelajar, No. 164 Rt. 004 Rw. 001, Tanjungsari
+-8.18362	111.12887	21	Restaurant	Warung Led Pacitan	Jl. Prof. Dr. Moestopo (Selatan Jembatan Purworejo)
+-8.18363	111.12500	47	Other places	SMA Negeri 1 Tulakan	Jalan Pacitan Lorok, Karang, Widoro, Kec. Pacitan
+-8.18363	111.12500	8	School	SMA Negeri 2	Jalan Buwono Keling,Wilayah Kec Pacitan Lainnya
+-8.18387	111.11422	57	Other places	PLN Gardu Induk Pacitan	Jalan Arjosari-Pacitan/ Jl Pacitan-Tegal Ombo, Nanggungan, K
+-8.18387	111.11639	27	Other places	Tsubasa Jaya Las	Jl.tentara pelajar desa selatan sdn nanggungan pacitan
+-8.18410	111.11629	33	Other places	SD Negeri Nanggungan	Jalan Tentara Pelajar 79
+-8.18465	111.11594	66	Beauty and barber	Tinara Beauty Salon	Pacitan
+-8.18542	111.10043	61	Health	K Link Pacitan	Jln. Rahman Hakim Rt.04 Rw.03 lingk. Pucangmulyo
+-8.18547	111.11594	23	Cafe	R.M. Nangungan	Pacitan
+-8.18575	111.11543	8	Restaurant	Warung Sedaap Tahu Pak Ran	Jl. Tentara Pelajar No.193
+-8.18575	111.11559	30	Restaurant	Warung Soto Ayam dan Ayam Penyet Budi Luhur	Pacitan
+-8.18579	111.11540	8	Restaurant	Rumah Makan Nanggungan	Jl. Tentara Pelajar No.193
+-8.18581	111.11533	26	Park	Pemandian Air Panas Pacitan	Pacitan
+-8.18586	111.11535	23	Restaurant	Warung Makan Sumber Mapan	Jl. Tentara Pelajar, RT.3/RW.1
+-8.18591	111.10197	34	Shop	Gallery Pet Shop	Jl. Brigjend Katamso No.88
+-8.18643	111.10019	17	Travel	Angkringan busthanul	tuban sidoarjo pacitan jawa timur
+-8.18688	111.11522	25	Car and motorbike	Bengkel ac achida pacitan	jln tentara pelajar nanggungan PACITAN
+-8.18712	111.10188	14	Hotel	RedDoorz Syariah near Alun Alun Pacitan 2	Jalan Brigjend Katamso 90 C, Gantung, Pacitan, Pacitan Regen
+-8.18759	111.10387	9	Shop	Bushido Musik	Jl. Brigjend Katamso
+-8.18798	111.11918	30	Other places	Ud Pratama Jaya	Jalan Tentara Pelajar 38A Rt. 01 Rw. 01
+-8.18805	111.11787	35	Cafe	Endo Kopi	Jalan Sunan Kalijaga Desa 4
+-8.18812	111.10085	2	Restaurant	Markas Gomuno	Jl. Moh. Yamin. Sh
+-8.18813	111.12572	33	Other places	SLTP Negeri 1 Kebon Agung	Jalan Raya Kebon Agung Krajan Kidul Nanggungan Kec. Pacitan
+-8.18836	111.10130	31	Other places	Wisma Galery	Jl. Brigjend Katamso
+-8.18859	111.10202	9	Cafe	Angkringan Maju Lancar	Jl. Brigjend Katamso
+-8.18882	111.10155	30	Restaurant	Abbil Frozen Food	Jl. P. Tendean Gg. I No.11B
+-8.18907	111.10403	52	Other places	Pacitan, Jawa Timur, Indonesia	Pacitan
+-8.18910	111.10410	51	Other places	Armita Make up pengantin Pacitan	jln. iskandardinata ( belakang SMA1 pacitan) ngampel - ploso
+-8.18910	111.10410	52	Other places	Nanang PT. PNM Persero ULAMM BUMN	Jl. KA. Buwono Keling NO. 68 Pacitan
+-8.18933	111.11993	42	Car and motorbike	Samsi	Jalan Maghribi 7
+-8.18941	111.10041	14	Cafe	Kopi Bang Benny Pacitan	Jalan Piere Tendean, Palihan, Pucangsewu, Pacitan, Pacitan R
+-8.18943	111.10216	15	Church	GKJW Jemaat Pacitan	Jl. Kolonel Sugiono
+-8.18965	111.11390	35	Pharmacy	Apotek Bengkal Sehat	Jl. Tegal Ombo-Arjosari-Pacitan
+-8.18977	111.10194	39	Other places	SDN Pacitan	Jl. Brigjend Katamso No.17
+-8.18984	111.10151	35	Restaurant	Toko Susilo	Pacitan
+-8.18988	111.10088	8	Church	Gereja Katolik St. Fransiskus Xaverius	Jl. Piere Tendean No.9
+-8.19031	111.12401	61	Other places	KPN KDPDK	Jalan Wiyoro
+-8.19040	111.10227	72	Other places	La Casa Gadget	Pacitan
+-8.19040	111.12370	14	Bank	Bank Rakyat Indonesia	Jalan Ngadirojo
+-8.19069	111.10591	61	Other places	Sekretariat DPC GMNI Pacitan	Jl. Batu Permata
+-8.19078	111.10160	8	Cafe	Kos Cowok, Warnet & Counter Sanjaya & Child's Group	Jalan Dr. Wahidin 11
+-8.19081	111.11341	5	Shop	OG Gallery	Bengkal Tanjungsari Pacitan Sub-District
+-8.19081	111.12563	43	School	Madrasah Diniyah Al-Islam	Saren Desa Bandar, Bandar, Ling Jati Rejo, Nanggungan, Kec
+-8.19089	111.12150	24	School	Pondok Pesantren Al-Islam	Jalan Sulawesi 4
+-8.19094	111.10429	0	Government office	SAMSAT Pacitan	Jln. Brigjen Katamso No.5
+-8.19097	111.10201	4	Government office	KPU Kabupaten Pacitan	Jalan Veteran 66
+-8.19101	111.10168	9	Cafe	Angkringan Gombloh 76	Jl. Veteran
+-8.19119	111.13902	65	Other places	DPC Piteda Pemusatan Pacitan	Jalan Raya Lorok-Pacitan Jati Purworejo Kec. Pacitan
+-8.19121	111.12147	8	School	SMK Negeri 1 Pacitan	Jalan Letjen Soeprapto 53
+-8.19122	111.11406	62	Beauty and barber	Potong Rambut Pak Bendol	Jalan Nasional III No.RT.02, RT.02/RW.07
+-8.19129	111.12341	36	School	Maarif Mlati	Jalan Puk Arjosari Km.04
+-8.19130	111.10202	26	Restaurant	Rm.Pangsit Malang	Jl. Veteran No.31
+-8.19130	111.12430	67	Other places	Koperasi Kanugoro PT	Jalan Kyai Ageng Posong 25
+-8.19134	111.10250	8	Shop	Veteran Store	Jl. Veteran No.62
+-8.19143	111.10206	73	Travel	Travel Pacitan Magelang Arah Trip	Jl. Veteran Gg. 8 No.2
+-8.19147	111.10333	23	Government office	Kantor Badan Pendapatan Daerah	Jalan Veteran
+-8.19149	111.10155	34	Pharmacy	Apotik Wisma Indah	Jalan Doktor Wahidin Sudirohusodo Krajan Pacitan Kec. Pacita
+-8.19150	111.10286	19	Government office	Kantor Kelurahan Pacitan	Jl. Veteran No.64-58
+-8.19151	111.13716	38	Other places	Gerakan Pramuka SMP Negeri 4 Pacitan	Jalan Desa Mentoro 21
+-8.19155	111.12311	31	School	SLB YKK Pacitan	Jalan Doktor Sam Ratulangi, Sumberharjo, Kedawung, Mentoro
+-8.19156	111.12388	36	Car and motorbike	Kawan Baru Motor	JL. KA Posong, Tanjungsari
+-8.19160	111.10624	5	Shop	Penjahit Bu Datik Slagi Pacitan	Jl. Batu Permata
+-8.19163	111.10274	14	Cafe	Kedai Kopi Ranjana & Roastery	Jalan Veteran 21, Gantung, Pacitan, Kec. Pacitan, Kabupaten
+-8.19164	111.10357	6	Hospital	Rumah Sakit Bersalin Gili Putri	Gantung Pacitan Pacitan Sub-District
+-8.19164	111.10460	50	Other places	kunirasempacitan	Jalan Brigjen Katamso 110
+-8.19173	111.10406	32	School	Paud Mutiara Bunda	Jl. Veteran No.50
+-8.19174	111.12395	62	Other places	Wings Surya PT	Jalan Menadi 1
+-8.19174	111.12395	8	School	SD Negeri Widoro	Jalan Widoro, Sumbang, Bojonegoro, Kedawung, Mentoro, Kec. P
+-8.19176	111.10361	15	Government office	Kantor Bpkad Kab. Pacitan	Pacitan
+-8.19180	111.12342	44	School	Rambum Madi	Dusun Barat
+-8.19184	111.12381	36	Shop	Yoga Utama. CV	Jalan Raya Nawangan, Joso, Mentoro
+-8.19186	111.10120	38	Hotel	Kost PT Sanjaya Abadi Sejahtera	Jl. Dr. Wahidin No.13
+-8.19189	111.10487	39	Beauty and barber	Ominan barber shop	Jl.Veteran
+-8.19190	111.10077	38	School	PAUD Perwari	Jl. Patimura No.9
+-8.19190	111.10381	21	Sport	Gedung Serba Guna Bhakti Ibu	Jl. Dr. Sutomo
+-8.19192	111.10361	31	Government office	Dinas Kependudukan dan Pencatatan Sipil Kabupaten Pacitan	Jl. Veteran No.15
+-8.19193	111.11697	9	Restaurant	Lontong Pecel bu Miati	Nglebengan Menadi
+-8.19195	111.17805	37	Other places	Gunung Jepen	Pacitan
+-8.19198	111.10352	4	Government office	Dispendukcapil Pacitan	Krajan Pacitan Pacitan Sub-District
+-8.19200	111.10276	34	Restaurant	Depot Makan Bu Metri	Jalan Imam Bonjol 1
+-8.19200	111.13263	16	Hospital	Medical Mandiri Mentoro	Pacitan
+-8.19203	111.10409	32	Other places	Radio Suara Pacitan	Jl. Veteran No.15 A
+-8.19204	111.12402	44	Shop	Sumber Rejeki 98	Jl. Manggribi
+-8.19211	111.12379	8	School	MI Muhammadiyah Padi 2	JL. Tulakan Sidomulyo No.Km. 2, RT.04/RW.06
+-8.19215	111.10495	34	School	Bimbingan Belajar Spectrum	Jl. Veteran No.5c
+-8.19215	111.11236	73	Other places	UMKM Beriklan	Plaza Semanggi, Jalan Jenderal Sudirman 1
+-8.19216	111.10494	1	Hotel	The Horizontal Hotel Boutique	Jl. Veteran No.7
+-8.19216	111.10495	26	Cafe	IkikanxSiluet	Jl. Veteran No.5C, RT.1/RW.3
+-8.19216	111.12381	59	Other places	Panti Asuhan Sumber Harapan Ibu	JL. Doktor Sam Ratulangi, Mojokampung
+-8.19225	111.10272	0	Hotel	Prasasti Hotel Pacitan	Jl. Imam Bonjol No.8
+-8.19226	111.12398	66	Other places	Majelis Tafsir Alquran	Desa Pengkok, Kecamatan Pacitan
+-8.19232	111.13325	59	Other places	Pabrik Batu Bata Mixmoko	Jl. Manggribi
+-8.19233	111.11424	32	Shop	UD Jaya Beton	Jl. Ponorogo - Pacitan
+-8.19237	111.10170	46	Restaurant	Rumah Makan Kompas	Jln. Wahidin, Jl. P. Tendean Gg. I Jl. Kompas No.21
+-8.19238	111.10283	20	Sport	Lapangan Tenis Pemda Pacitan	Jl. Jaksa Agung Suprapto No.8
+-8.19244	111.10555	55	Other places	Wahab Bakery and Catering	Jl. Veteran No.5
+-8.19244	111.10593	60	Other places	Kelompok Bermain Mutiara Bunda	Jalan Veteran 52
+-8.19266	111.12029	37	Other places	Zunas Garage	Dusun. Menadi RT02 RW03, Desa
+-8.19266	111.13113	38	Other places	Gerakan Pramuka SMP Negeri 4 Pacitan	Jalan Desa Mentoro 21
+-8.19269	111.10350	18	Government office	Halking	Krajan Pacitan Pacitan Sub-District
+-8.19269	111.13100	6	School	Junior High School State 4 of Pacitan	Jalan Desa Mentoro 21
+-8.19279	111.10046	2	Shop	Depo Bangunan Cokro Home	Jl. Hos Cokroaminoto No.20
+-8.19292	111.16714	7	Government office	Desa Punjung, Kota Pacitan	Desa Punjung, Kecamatan Kebonagung
+-8.19296	111.12830	57	Other places	Mili Cycle	Jl. Grindulu No.43
+-8.19301	111.10178	32	Other places	Samsat Drive Thru Pacitan	Jalan Ahmad Yani
+-8.19307	111.10358	63	Other places	Gunung Seribu CV	Jalan Diponegoro 43
+-8.19309	111.10090	42	Other places	Muhammadiyah Pacitan	Jl. Hos Cokroaminoto No.15
+-8.19313	111.10292	40	Other places	Badan Amil Zakat Nasional (BAZNAS) Kabupaten Pacitan	Jl. Jaksa Agung Suprapto
+-8.19314	111.10141	24	Government office	Info Haji Kementerian Agama Pacitan	Jalan HOS Cokroaminoto 7
+-8.19318	111.12758	35	Other places	Cahaya Laundry	Nduduhan, Jl. Manggribi
+-8.19325	111.10122	2	Restaurant	Abuteke Steak and Ice Cream	Jl. Hos Cokroaminoto No.10
+-8.19328	111.10363	7	Church	Gereja Nazareth	Jalan P Diponegoro
+-8.19333	111.10442	20	Cafe	Lokrap Cafe	Jl. Dr. Sutomo No.55
+-8.19334	111.10233	8	Restaurant	Bebek Reborn	Jl. Hos Cokroaminoto No.2
+-8.19335	111.10380	21	Government office	Dinas Komunikasi dan Informatika (DISKOMINFO) Kabupaten Pacitan	Pacitan
+-8.19336	111.10366	10	Government office	Pendopo Kab. Pacitan	Pacitan
+-8.19338	111.10186	4	Government office	Kemenag Pacitan	Pacitan
+-8.19338	111.10435	14	Shop	John Agency Bookstore and Magazine	Jalan Dr Sutomo 49
+-8.19343	111.10242	28	Restaurant	Depot Maju Lancar Idhut	Alun-Alun Pacitan
+-8.19344	111.10200	36	Restaurant	Serba Sambal SS	Jalan HOS Cokroaminoto
+-8.19344	111.10699	33	Travel	Satria Tour & Travel	Jalan Dr. soetomo 66
+-8.19346	111.10188	6	Hotel	EKO GUEST HOUSE Syariah	Jl. Hos Cokroaminoto No.05
+-8.19347	111.10269	31	Government office	UPT Pemadam Kebakaran Dinas Cipta Karya Tata Ruang & Kebersihan Kab. P	Jalan R A Kartini 5
+-8.19348	111.10193	36	Shop	Eko Sport	Pacitan
+-8.19355	111.10270	54	Other places	AGEN KUOTA dan PULSA	Jalan Imam Bonjol 8
+-8.19355	111.10713	25	Restaurant	Soto Ayam Ponadi	Jalan Dr. Sutomo No.66 RT.2/RW.3
+-8.19356	111.10623	8	Restaurant	OCA Drink	Jl. Dr. Sutomo No.72
+-8.19358	111.10564	62	Other places	Studio9 Daycare	Jl. Dr. Sutomo No.45b, RT.02/RW.2
+-8.19359	111.12669	54	Other places	Puskesmas Pacitan	Jalan Grindulu No.33
+-8.19362	111.11285	14	Bank	Bank bpr jatim	Jln. Tentara pelajar 165
+-8.19362	111.11344	54	Car and motorbike	Bengkel Dinamo Kings Pacitan	Jl. Raya Pacitan - Ponorogo, Tanjungsari, Kec. Pacitan, Kabu
+-8.19365	111.10607	26	Government office	Dinas Kelautan dan Perikanan	Jl. Dr. Sutomo
+-8.19365	111.12500	39	Travel	Cv. Putra Tunggal	Jl. Maghribi Mentoro Pacitan
+-8.19369	111.10326	50	Other places	Prokopim Pacitan	Jalan Jaksa Agung Suprapto 8
+-8.19369	111.10740	37	Shop	Tanjung Anom	Jalan Jenderal Sudirman 150
+-8.19376	111.10410	14	Cafe	SimbarA	R443+FM6, Jl. Jaksa Agung Suprapto, Krajan, Pacitan, Kec. Pa
+-8.19376	111.10941	58	Beauty and barber	Kinar Salon	Jl. Tj. Purwo
+-8.19376	111.11300	61	Other places	Toko Rejo Mulyo	Pacitan
+-8.19377	111.12574	25	Government office	Kantor Desa Mentoro	Jalan K A Maghrib 33
+-8.19378	111.10745	22	Hospital	Klinik Artha Medika	Kebonredi Tanjungsari Pacitan Sub-District
+-8.19379	111.10336	14	Beach	Pancer Beach Pacitan	Pancer Door
+-8.19381	111.10759	16	Car and motorbike	MA2 Garage	Jl. Dr. Sutomo No.:31
+-8.19386	111.10382	16	Government office	Kantor Bappeda Pacitan	Krajan Pacitan Pacitan Sub-District
+-8.19388	111.10246	1	Cafe	Spesialis Susu Segar Shi Krebo	Jl. Imam Bonjol No.30
+-8.19390	111.10261	34	Government office	BKD Kabupaten Pacitan	Jl. Jaksa Agung Suprapto No.12
+-8.19394	111.10424	25	Restaurant	Rumah Makan Sarwono Swadaya	Jl. Jaksa Agung Suprapto No.4
+-8.19395	111.10074	36	School	MTs Maarif 02 Pacitan	Jalan HOS Cokroaminoto 9
+-8.19396	111.11264	7	Shop	TB Computer	Jl. Tentara Pelajar No.178 B, RT.1/RW.4
+-8.19400	111.10455	52	Other places	Markas Pojok	Pacitan
+-8.19403	111.11761	34	Mosque	Masjid Nurul Huda	Gg. Masjid
+-8.19403	111.12624	29	Other places	SDN Mentoro	JL. Grindulu No.35
+-8.19407	111.11075	40	Shop	Mutiara Gypsum	Jalan Basuki Rachmat 17
+-8.19415	111.16309	35	Travel	Pantai Wawaran Pacitan	Desa Sidomulyo, Kecamatan Kebonagung
+-8.19415	111.16309	5	Government office	Desa Punjung, Kota Pacitan	Desa Punjung, Kecamatan Kebonagung
+-8.19416	111.10253	25	Sport	Lapangan Basket Alun-Alun Pacitan	pacitan
+-8.19417	111.11174	7	Restaurant	Warung Lamongan	Jl. Basuki Rahmat No.10
+-8.19419	111.11032	16	Restaurant	Trotoar Es Degan Original	Jl. Dr. Sutomo No.10
+-8.19420	111.10010	43	Cafe	Tentorium	jl.samanhudi, pucangsewu
+-8.19420	111.10239	13	Cafe	Tengah Kota Eatery	Krajan, Pacitan, Kec. Pacitan, Kabupaten Pacitan, Jawa Timur
+-8.19420	111.11240	63	Other places	IKAN ASAP	Jalan Basuki Rahmat 1b
+-8.19422	111.10156	24	Mosque	Masjid Baitussalam, Betulo, Bangunsari, Pacitan, East Java	Jl Yos Sudarso
+-8.19423	111.10501	39	Other places	UPT Pemadam Kebakaran Dinas Cipta Karya Tata Ruang & Kebersihan Kab. P	Jalan RA Kartini No. 5 Pacitan
+-8.19425	111.10400	44	Beauty and barber	Inusa Aesthetic Clinic - Pacitan	Jl. Diponegoro
+-8.19425	111.11040	36	Restaurant	Warung Makan Bu Srini	Pacitan
+-8.19427	111.11287	33	Bank	BPR Jawa Timur	Jalan Tentara Pelajar 01
+-8.19430	111.10009	2	Restaurant	Bakso Gibrass Pacitan	Jalan Haji Samanhudi 16
+-8.19432	111.10404	11	Restaurant	Teras Alun Alun	Jl. Diponegoro 23, Timur Alun Alun, Kec. Pacitan
+-8.19434	111.10183	32	Mosque	Masjid Agung Pacitan	Jalan Ahmad Yani 27
+-8.19434	111.11072	49	Other places	Sinma E-Pay	Jl. S.A Tirtoyoso Gg. 4 No. 10 Sirnoboyo
+-8.19435	111.10722	62	Other places	Jasmine Gallery	Jl. Kanjeng Jimat
+-8.19436	111.10463	33	Other places	Bimacom Pacitan	Jalan R A Kartini 4b
+-8.19436	111.12087	34	School	PAUD Asa Bunda	Pacitan
+-8.19437	111.10179	8	Mosque	Masjid Agung Darul Falah	Pacitan Kota
+-8.19438	111.12070	55	Other places	Balaidesa Menadi	Pacitan
+-8.19439	111.12094	30	School	TK Putra Harapan	Jalan K a Maghrib
+-8.19440	111.10048	44	Other places	Kantor PMI Pacitan	No. 8 B, 63512, Jl. H. Samanhudi
+-8.19440	111.10126	41	School	Panti Wreda Budiharjo	Jalan KH Samanhudi 19
+-8.19440	111.10399	38	Cafe	Lesehan Jathilan	Jl. P. Diponegoro
+-8.19440	111.10490	24	Restaurant	Abimat Pacitan	Jalan R A Kartini 24
+-8.19443	111.10992	58	Car and motorbike	Bintang Hamdani Motor	Jl. Jend. Sudirman
+-8.19444	111.10114	35	Hospital	Unit Transfusi Darah Cabang PMI	Jalan Haji Samanhudi 8B
+-8.19444	111.10461	56	Other places	Panwaslu Kab. Pacitan	Jl. R.A. Kartini
+-8.19445	111.10947	65	Other places	Tiki Jalur Nugraha Ekakurir	Jalan Basuki Rachmat 36
+-8.19447	111.11123	41	Shop	Kandidat Cell Shop	Jalan Basuki Rahmat 12
+-8.19448	111.10021	18	Government office	Kantor Diklat Kabupaten Pacitan	Jalan KH Dimyati Palihan Pucangsewu Kec. Pacitan
+-8.19448	111.11176	63	Beauty and barber	Cantiq'ue	Jl. Basuki Rahmat No.RT. 01, RT.01/RW.2
+-8.19450	111.11158	33	Shop	TB Enggal Babar	Jalan Jendral Jl. Basuki Rahmat No.10
+-8.19451	111.10485	2	Government office	Dinas Lingkungan Hidup	Jl. R.A. Kartini No.5
+-8.19451	111.11086	36	Other places	Dukuh Bangsri	Jalan Bengawan Solo 31
+-8.19451	111.11148	26	Pharmacy	Apotek Pink	Jl. Basuki Rahmat No.19
+-8.19456	111.10887	37	Other places	Puskesmas Tanjungsari Pacitan	Pacitan
+-8.19457	111.11259	42	Car and motorbike	Zamzam Abadi Motor	Jalan K. A. Posong 1
+-8.19466	111.10748	63	Other places	Dokter Keluarga Bambang Irawan	Jl. Kanjeng Jimat No.15-23
+-8.19468	111.10975	6	Restaurant	Depot Lesehan Dewi Kunthi	Jl. Basuki Rahmat
+-8.19470	111.10869	30	Other places	Optik Azio	jl.basuki rahmat penceng pacitan
+-8.19472	111.10128	9	Shop	Surya Abadi Computer	Jl. H. Samanhudi No.3
+-8.19473	111.10410	36	Cafe	Markas MWP	Wetan pendopo, Jl. Diponegoro
+-8.19474	111.10320	37	Other places	Alun-Alun Pacitan	Jl. Sugiyo Pranoto No.1, RT.1/RW.01
+-8.19475	111.11128	18	Restaurant	Halawa Pacitan	Jl. Sunan Maulana Malik Ibrahim
+-8.19476	111.10968	44	Car and motorbike	Karya Agung Megah Jaya II Motor	Jalan Jenderal Basuki Rachmad 21
+-8.19477	111.10482	29	School	Ganesha Operation Pacitan	Jl. R.A. Kartini No.09
+-8.19481	111.10098	34	Other places	Yayasan Aisyiyah Bustanul	Jalan Haji Samanhudi 5
+-8.19481	111.10383	17	Government office	Aloon aloon Pacitan	Pacitan
+-8.19481	111.10598	63	Other places	Aneka Harapan Toko	Jalan Jenderal A Yani 65
+-8.19484	111.11031	29	Other places	Camp Dzeera Laundry	Jln Dr.Sutomo
+-8.19485	111.12967	36	Minimarket	Air Minum Falida	Jalan Bengawan Solo no. 128, Dusun Duduhan RT05 RW02, Desa M
+-8.19488	111.10400	34	Beauty and barber	Wong Lanang Barbershop	JL. Pangeran Diponegoro No. 33 Timur Alun - Alun Kota Pacita
+-8.19494	111.10194	30	School	TK Bhayangkari	Pacitan
+-8.19495	111.10391	8	Restaurant	Warung Makan Pecel Madiun MAHKOTA Alun Alun Pacitan	Jl. P. Diponegoro
+-8.19496	111.10385	39	Restaurant	Warung Mbah Geger	Pacitan
+-8.19497	111.10833	14	Restaurant	Warung Legenda Pacitan	Jalan Basuki Rahmat 61
+-8.19499	111.10802	34	Other places	Radio Grindulu FM Pacitan	Jl. Basuki Rahmat No.67 Lt.4
+-8.19499	111.10802	39	Restaurant	Lontong Pecel bu Miati	Nglebengan Menadi
+-8.19501	111.11902	17	Restaurant	Soto Ayam Giyem Disco	Gg. Madoyo
+-8.19503	111.10581	2	Bank	BRI Kanca Pacitan	Jalan A Yani 18
+-8.19503	111.10612	42	Other places	Kolam Renang Grindulu	Pacitan
+-8.19505	111.10560	23	Government office	DPRD Pacitan	Jl. Jend. A. Yani No.22
+-8.19505	111.10665	23	Government office	Gedung Jendral Sudirman	Pacitan
+-8.19505	111.11959	56	Car and motorbike	Bengkel Samsi Motor	Jl. Manggribi, RT.02/RW.02
+-8.19506	111.11048	20	Beauty and barber	Toko Sehat MSI Indah	Jl. Basuki Rahmat
+-8.19509	111.10622	32	Other places	Grindulu Swimming Pool	Pacitan
+-8.19511	111.10741	57	Other places	PPAT Wahyuni Andarukmi	Jl. Basuki Rahmat No.36b
+-8.19515	111.10403	61	Other places	Toko Dik Dik Gorden	Jl. P. Diponegoro
+-8.19515	111.11938	33	Restaurant	Warung Makan BU SUGIATI	Jalan KH Maghribi Menadi Kec. Pacitan
+-8.19516	111.10403	25	Shop	Surya Abadi Cellular	Krajan
+-8.19520	111.10597	6	Bank	Bank BRI KC Pacitan	Jl. Jend. A. Yani No.18
+-8.19524	111.10736	34	Other places	Pos Lalu Lintas 90 Penceng	Jl. Gatot Subroto
+-8.19526	111.11005	13	Shop	Emperan Store	Jl. Tj. Batu
+-8.19527	111.10689	38	Hospital	Poskes 05.10.25	Pacitan
+-8.19528	111.10455	9	Bank	Bank Mandiri	Jalan Ahmad Yani 38
+-8.19528	111.10712	24	Government office	Kantor Denpom Pacitan	Pacitan
+-8.19530	111.10719	21	Government office	Bpjs Ketenagakerjaan Pacitan	Pacitan
+-8.19531	111.10179	53	Other places	Graha Bhayangkara	Jalan Ahmad Yani
+-8.19535	111.10437	14	Restaurant	Ikm Centre Pasar Sawo	Pacitan
+-8.19535	111.10989	36	Car and motorbike	Irama Motor	Jalan K. H. Agus Salim Tanjung Sari, Tanjungsari, Kec. Pacit
+-8.19537	111.11259	37	Other places	CMP Product & Service	Jalan KA Petung 4
+-8.19538	111.10815	9	Shop	Toko Buah	Jalan Pacitan - Trenggalek, Wiyoro
+-8.19543	111.10806	57	Other places	Grapari Telkomsel	Jalan Jenderal Ahmad Yani Krajan Pacitan Kec. Pacitan
+-8.19544	111.10016	27	Government office	Taman Makam Pahlawan Bunga Bangsa	Pacitan
+-8.19544	111.10690	9	Restaurant	Warung Makan Sego Gobyos	Krajan Pacitan Pacitan Sub-District
+-8.19545	111.10283	43	Restaurant	Felly kebab dan burger	km Jl. Jend. A. Yani No.0
+-8.19545	111.11946	1	Hotel	Amaryllis Guesthouse Syariah	Jalan Kh. Maghribi No.15 Ngaglik
+-8.19549	111.10814	60	Other places	GraPARI Telkomsel Pacitan	Jl. Jend. Sudirman No.180
+-8.19550	111.10300	28	Park	0 Km Pacitan	Jalan Panglima Sudirman
+-8.19551	111.10054	42	Restaurant	Sidomarem Restaurant	Jl. Jend. A. Yani No.78
+-8.19552	111.10760	39	Car and motorbike	Bintang Hamdani Motor	Jalan Jenderal Sudirman
+-8.19553	111.10876	23	Shop	Pegadaian Pacitan	Jl. Panglima Sudirman No.68
+-8.19554	111.10471	36	Other places	Pacitan Paradise Of Java	Pacitan
+-8.19555	111.10560	8	Car and motorbike	Dealer & Bengkel Resmi Honda AHASS Siswa Motor	Jl. Jend. A. Yani No.15
+-8.19555	111.10627	15	Government office	UPT Pengelolaan Jalan dan Jembatan Bina Marga Pacitan	Pacitan
+-8.19555	111.10960	10	Shop	OPEL Busana	Jalan Jenderal Sudirman 142
+-8.19555	111.10961	45	Shop	Toko Sehat Muda	Jalan Jenderal Sudirman 95
+-8.19556	111.10771	51	Travel	Al-Anshor Tours	Jalan Raya Panglima Sudirman 176
+-8.19556	111.10917	28	Restaurant	Rocket Chicken	Jalan Panglima Sudirman
+-8.19558	111.10499	63	Other places	Populer Photo	Jl. Jend. A. Yani No.23
+-8.19565	111.10085	62	Other places	KUD Tani Makmur W	Jalan Buncis Malawele Aimas
+-8.19566	111.10773	9	Restaurant	Toserba & Swalayan Enggal Dua Pacitan	Jalan Panglima Sudirman No.159
+-8.19568	111.10961	7	School	Smpnegeridua Sooko Ponorogo	Desa Ngadirojo Kecamatan Sooko Kabupaten Ponorogo
+-8.19571	111.10955	27	Car and motorbike	rudy_ardita_pacitan	Jalan Panglima Sudirman 158
+-8.19573	111.10120	30	Hospital	Pavilium Wijaya Kusuma	Pacitan
+-8.19573	111.10684	52	Other places	Sanggar Senam Kharisma	Jl. Gatot Subroto No.3, RT.03/RW.01
+-8.19575	111.10173	17	Health	rsud_drdarsono	Jalan Jenderal Gatot Subroto 52
+-8.19576	111.10943	22	Bank	BNI Bale Harjo	Pacitan
+-8.19578	111.10071	54	Other places	Unit Pelayanan Rayon Pacitan	Jl. Jend. A. Yani
+-8.19578	111.11228	30	Mosque	Masjid Mujahidin	Jl. KA. Posong
+-8.19580	111.10152	37	School	SDN Baleharjo 2	Pacitan
+-8.19580	111.10306	3	School	SMP Negeri 1 Pacitan	Jl. Jend. A. Yani No.41
+-8.19581	111.10958	1	Car and motorbike	Yamaha Pacitan Tanjung Pinang Motor	Jl. Jend. Sudirman No.158
+-8.19583	111.12518	34	Restaurant	Warung Soto Giyem Disco	Jl Magribi Menadi
+-8.19586	111.10686	31	Car and motorbike	JASA IBU Air Conditioner	Jl. Kusuma Admaja no.04 Sidoarjo Pacitan
+-8.19587	111.10911	7	Shop	Toko Perhiasan Ratu Kencana	Jl. Jend. Sudirman
+-8.19587	111.10918	34	Restaurant	Martabak and Terang Bulan Switzerland	Pacitan Kecamatan Pacitan Gemulung Tanjungsari Kec. Pacitan
+-8.19591	111.10908	31	Shop	Toko Mas Tanjung Pinang Pacitan	Jl. Panglima Sudirman No.143, RT.05/RW.01
+-8.19591	111.10988	60	Car and motorbike	Gemilang Jaya Motor	Jl. Tj. Karang No.14
+-8.19592	111.10998	1	Shop	Haura Corner Babyshop	Jl. Jend. Sudirman No.142c
+-8.19595	111.11005	66	Other places	Radio Gemilang Pacitan	JL. Jendral Sudirman 95 Wonakarto Ngadirojo, Pacitan-East Ja
+-8.19597	111.10036	3	Hospital	RSUD dr Darsono Pacitan	Jl. Jend. A. Yani No.51
+-8.19598	111.10826	50	Other places	dinas koperasi dan usaha mikro pacitan	Jalan Panglima Sudirman 149
+-8.19600	111.10976	9	Shop	Toko Stars	Jl. Jend. Sudirman No.121
+-8.19602	111.11928	35	Restaurant	Warung Nasgor 220	Jl. Manggribi No.19
+-8.19603	111.10403	31	Other places	Gedung Gasibu Swadaya Pacitan	Jl A Yani
+-8.19604	111.10184	27	Shop	Grindulu Swimming Pool	Jalan Ahmad Yani 27
+-8.19604	111.10479	18	Government office	Rutan Kelas IIB Pacitan	Jl. Ronggowarsito No.5
+-8.19604	111.10972	10	Car and motorbike	Sps Motor Honda Pacitan	Jalan Jenderal Sudirman 126
+-8.19605	111.10947	24	Shop	Arto Moro Tanemjoyo	Jl. Jend. Sudirman No.131
+-8.19606	111.10931	40	Shop	Wiyura Sock Sport	Jalan Jenderal Sudirman 10
+-8.19606	111.11079	-21	Indomaret	Indomaret Tanjungsari	JL. Panglima Sudirman No.13, RT.03/RW.03
+-8.19611	111.17694	37	Other places	Gunung Batok	Pacitan
+-8.19612	111.11140	36	Restaurant	Sate Pojok 1	Jl. KA. Posong No.2, RT.4/RW.RW
+-8.19616	111.10609	12	Hotel	Hotel O Homiko	Jl. Jend. Gatot Subroto, Pacitan
+-8.19617	111.11007	23	Shop	Jakarta Bandung Plus Busana Mode	Jalan Jenderal Sudirman 138
+-8.19618	111.11230	19	School	TK Negeri Pembina	Jl. Ka. Posong Gg. II
+-8.19619	111.11094	8	Sport	Rajawali Sport	Jalan Panglima Sudirman No.128
+-8.19619	111.11855	43	Shop	Backdoor - Shoes And Care	Gg. Rowo, RT.001/RW.001
+-8.19620	111.11120	44	Shop	Toko Mainan & Aksesoris Cewe "Kurnia" Tanjungsari	Jalan P Sudirman
+-8.19622	111.10759	31	Other places	Diet Sehat Rumah Kita	Jl. Bunga Sri Tj
+-8.19623	111.10399	27	Government office	Badan Pusat Statistik Pacitan	Pacitan
+-8.19627	111.10516	56	Travel	Pacitannesia Stunning Town	Purwoharjo Baleharjo Pacitan Sub-District
+-8.19627	111.11267	14	School	MTS Muhammadiyah 7 Nawangan	Jalan Panglima Sudirman 8
+-8.19631	111.10607	4	Restaurant	Bakso Super Pacitan Pak Mino	Jl. Gatot Subroto No.15, RT.03/RW.01
+-8.19631	111.11052	57	Other places	Pahala Agung Mandiri	Jalan Panglima Sudirman, Tanjungsari, Kec. Pacitan
+-8.19632	111.10752	32	Sport	Herbalife Pacitan	Jl. Bunga Sri Tj. No.02/01
+-8.19632	111.11082	6	Restaurant	Enggal Satu. Toko	JL Panglima Sudirman No.101
+-8.19633	111.10378	44	Other places	Kantor Pos Pacitan	Jalan Ronggowarsito 11
+-8.19635	111.10600	6	Restaurant	RM Oseye	Jl. Gatot Subroto No.17, RT.03/RW.01
+-8.19635	111.11905	32	Car and motorbike	Maju Ban Pacitan	Jl. Manggribi No.33
+-8.19636	111.10010	7	Pharmacy	Apotik KPN RSUD Pacitan	JL Mayor Jenderal Panjaitan No.26
+-8.19636	111.10442	36	Government office	Kantor Bakesbangpol Pacitan	Jl. Ronggowarsito
+-8.19636	111.11154	35	Restaurant	Penyetan Surabaya	Jl. Jend. Sudirman No.120
+-8.19639	111.10580	10	Shop	Toko Emas Perak Akik Lestari	Jl. Gatot Subroto No.12
+-8.19646	111.10125	32	Other places	Laboratorium Medis Amanah	Jl. Slamet Riyadi No.4
+-8.19646	111.11014	55	Other places	Toko Aisya Pacitan | Pacitan	Jl. P. Sudirman no 125
+-8.19648	111.10060	21	Hospital	IGD RSUD Pacitan	Jalan A. Yani 51
+-8.19648	111.11173	37	Car and motorbike	Sherin Motor	Pacitan
+-8.19651	111.11746	29	Restaurant	Toko Novi Jaya	Jalan Wulung Barat RT.03 RW.01 Pager
+-8.19653	111.11291	56	Other places	Aneka Jaya PO	Jalan Jenderal Sudirman 22
+-8.19654	111.10126	26	School	PAUD Muslimat NU Pacitan	Jl. Slamet Riyadi No.4
+-8.19656	111.10381	4	Minimarket	Pondok Ikan Hias	Jl. K. Umar No.14, RT.02/RW.02
+-8.19660	111.10041	38	Restaurant	Warung Makan Pak Gun	Jl. DI. Panjaitan No.24
+-8.19661	111.10189	29	Government office	Kantor Urusan Agama	Jalan Aes Nasution 08
+-8.19662	111.11260	17	Shop	Enggal Dua Pacitan	Jalan Panglima Sudirman 170
+-8.19663	111.11190	47	Travel	Biro Wisata dan Sewa Mobil Pacitan	Jl. Panglima Sudirman
+-8.19667	111.11095	22	Shop	Momkids Pacitan	Jalan Panglima Sudirman 119
+-8.19668	111.10812	33	School	TK Aisiyah Bustanul Atfal	Jalan Gajah Mada 3
+-8.19670	111.11266	21	Hotel	Sidomulyo Hotel	Jalan Jenderal Sudirman 45
+-8.19677	111.10281	37	Other places	MTs Negeri Punung	Dsn.Kebon,Ds.Punung,Kec.Punung
+-8.19683	111.10400	6	Government office	Kantor BKKBN	Jl. K. Umar
+-8.19688	111.10508	7	Government office	Pacitan, Jawa Timur, Indonesia	Jl. Sugiyo Pranoto No.1, RW.01, Krajan, Kec. Pacitan, Kabupa
+-8.19689	111.11151	8	Car and motorbike	Aza Motor	Tanjung Tanjungsari Pacitan Sub-District
+-8.19690	111.10271	34	Hotel	Kost Omah Leboeh	Jl. Urip Sumoharjo No.07
+-8.19696	111.10371	1	Hotel	Alloro Boutique Hotel	Belakang Kantor Pos, Jl. K. Umar No.12
+-8.19697	111.10264	14	Beach	Pancer Beach Pacitan	Pancer Door
+-8.19698	111.12846	39	Other places	Trendy Gemilang Transport	Jl. Sultan Agung
+-8.19702	111.11861	4	Restaurant	Es Teler Berlian	Es Teler Berlian, Jl. Wulung Barat
+-8.19716	111.10393	34	Government office	Bappeda	Jalan JA Suprapto
+-8.19724	111.11388	44	Other places	Jembatan Arjowinangun	Jl. Jend. Sudirman
+-8.19729	111.10791	29	Restaurant	Falky Bakery	Jalan Gajah Gumilap
+-8.19730	111.10242	2	School	Genza Pacitan Panjaitan	Jl. DI. Panjaitan No.23
+-8.19738	111.10503	15	Government office	Rutan Klas II B Pacitan	Jl. Ronggo Warsito No.05 Pacitan, Jawa Timur, Indonesia, Pac
+-8.19742	111.10256	26	Bank	Bina Artha Ventura	Jl. DI. Panjaitan No.24
+-8.19742	111.11636	36	Restaurant	Toko Langgeng	Pasar
+-8.19747	111.10341	32	Other places	UPT Laboratorium Kesehatan	Jl. DI. Panjaitan No.8
+-8.19750	111.11127	28	Shop	51 Motor	Jalan Panglima Sudirman
+-8.19750	111.11829	68	Other places	Dapur Fauziah	Jl. Martapura Utara No.8
+-8.19759	111.11479	32	Hotel	Hotel Wijaya	Jl. Jend. Sudirman No.41
+-8.19768	111.10915	28	Cafe	Angkringan Sukonedo	Pacitan
+-8.19768	111.11469	73	Other places	Jayo	Jl. KA.Petung No.58
+-8.19771	111.10621	35	Restaurant	Dapur Bamboo	Jl. KH Agus Salim No.78A
+-8.19773	111.10470	1	Car and motorbike	Karya Agung Motor Pacitan	Jl. Gatot Subroto No.33 A
+-8.19775	111.11875	11	Hospital	Klinik PKU Muhammadiyah Pacitan	Jl. Manggribi No.41B
+-8.19782	111.11846	9	Restaurant	Sate Lumayan	Jl. Manggribi No.40
+-8.19788	111.10589	54	Other places	CV Hatiga Engineering	Jl. KH Agus Salim No.85
+-8.19791	111.10392	63	Other places	Bintang Surya	Jalan Gatot Subroto 46
+-8.19791	111.10789	7	Cafe	Kedai Rifai	Jalan Manthous Playen
+-8.19791	111.11531	29	Shop	Rumah Batik Merah Putih	Jalan Panglima Sudirman 49
+-8.19791	111.11654	13	Restaurant	Pasar Arjowinangun Pacitan Jawa Timur	Jalan Panglima Sudirman 11
+-8.19794	111.11584	27	Beauty and barber	ANKITA Salon	Jalan Panglima Sudirman 6
+-8.19794	111.11588	7	Shop	Toko Tiga Dara	Jl. Jend. Sudirman No.45
+-8.19796	111.11108	14	Shop	Toko Ramai	Jalan KH Agus Salim 26
+-8.19800	111.10599	13	Beach	Pantai Watu Karung Pacitan Jawa Timur	Pacitan
+-8.19800	111.10599	18	Park	Beiji Park	Desa Dadapan, Kecamatan Pringkuku
+-8.19800	111.11674	59	Other places	PO Aneka Jaya	Jalan Panglima Sudirman 60
+-8.19808	111.10400	44	Travel	Enggal Travel	JALAN GATOT SUBROTO
+-8.19811	111.10409	0	Shop	Maju Hardware	Jl. Gatot Subroto No.34
+-8.19812	111.11620	5	Restaurant	Wm. Grindulu	Terminal Taxi
+-8.19812	111.11668	34	Restaurant	Sate maranggi bu yitno	Pasar
+-8.19820	111.10423	24	Hotel	Hotel Minang Permai	Jl. Gatot Subroto No.37B
+-8.19821	111.10764	2	School	Isimu Pacitan	Jl. Gajahmada No.20
+-8.19821	111.10768	11	School	STIT Muhammadiyah Pacitan	Jl. Gajahmada No.20
+-8.19822	111.11101	68	Travel	Sapta Dahana Reksa Mandiri	Jl. KH Agus Salim Gang 8 No.2, 63511
+-8.19822	111.11133	35	Travel	Pantai Watukarung Pacitan	Desa Watukarung, Kecamatan Pringkuku
+-8.19824	111.11719	35	Shop	Sang Surya Fashion	Pacitan
+-8.19825	111.10470	2	Hotel	Hotel Permata Kusuma Sari 2	𝙒𝘼 Jl. Gatot Subroto No.35b
+-8.19827	111.11494	25	Other places	Pondok Pesantren Nahdlatussubban	PP. Nahdlatussubban Jl. Brantas No. 20 Kauman Arjawinangun
+-8.19828	111.12794	13	Beach	Pantai pacitan	Pacitan
+-8.19831	111.11659	6	Pharmacy	Apotek Wangi Farma	Jl. KA.Petung
+-8.19831	111.11716	23	Restaurant	Bakso Rudal	Jl. Jend. Sudirman No.18
+-8.19832	111.11162	39	Beauty and barber	Tiara Dewi salon & spa	Jl Agus Salim
+-8.19833	111.11640	6	Restaurant	Sego Gobyos Kera Ngalam Pacitan	Terminal Taxi Arjowinangun Pacitan Jawa Timur
+-8.19835	111.10766	24	Restaurant	Pacitanfoodcourt	Jalan Gajah Mada 20
+-8.19836	111.11607	47	Travel	Terminal Angkutan Umum Arjowinangun	Pacitan
+-8.19840	111.11693	70	Other places	bus sinar muda	Jl. Inspeksi Kalimalang, Gandasari, Kec. Cikarang Bar., Kabu
+-8.19842	111.11790	23	Market	Pasar Sayur Kota Pacitan	Jalan Jenderal Sudirman
+-8.19847	111.11816	34	Beauty and barber	Ankita Salon	Jl. Jend. Sudirman, RT.2/RW.4
+-8.19851	111.11813	38	Shop	Mayacell Handphone and Accessories	Pacitan
+-8.19856	111.10311	14	Cafe	Coffee Vans 20	Gg. III 11, Kuwarasan, Baleharjo, Kec. Pacitan, Kabupaten Pa
+-8.19856	111.10851	58	Other places	KB Baleharjo Ceria	8°11'54. 111°06'30.6E Jalan Gajah Mada No.3 Baleharjo
+-8.19859	111.11596	14	Restaurant	Mie Ayam & Bakso Totok	Jalan Panglima Sudirman, RT. 1/RW. 4, Dusun Kauman Desa
+-8.19863	111.11876	22	Restaurant	Jenang Dodol Khas Pacitan "SARI RASA"	Jalan Marsda Adi Sucipto 1
+-8.19865	111.11662	53	Travel	The Hidden Paradise of Java	pacitan
+-8.19866	111.11799	40	Other places	Balai Desa Arjowinangun Pacitan	Arjowinangun Pacitan
+-8.19868	111.11808	60	Other places	Sarjo Net	Gedung Bumdesa Arjuna Mulya, Jl. Jend. Sudirman No.3
+-8.19874	111.12408	39	Other places	Jenang Dodol Sari Rasa	Jl.Marsda Adi Sucipto 1 Arjowinangun
+-8.19875	111.12223	28	Sport	ASC Futsal Pacitan	Pacitan
+-8.19879	111.10748	25	Shop	Toko Data and Servis HP GSM-Sentral	Samping selatan pas sma muhammadyah, Jl. Gajahmada No.22
+-8.19882	111.16036	29	Hospital	Ponkesdes punjung	Tudal Punjung Kebonagung
+-8.19896	111.11953	11	Restaurant	Kios Miroso Pacitan	Pasar arjowinangun
+-8.19897	111.10891	15	Restaurant	Centra Industry Pengolahan Ikan Tuna Sari Ulam	Jalan Gajah Mada 5
+-8.19898	111.11640	45	Shop	Pecinan Gemstone	Jalan KA.Petung Bowongan Arjowinangun Kec. Pacitan
+-8.19900	111.10429	8	Restaurant	Pacitan Kota 1001 Goa	Jl. Salam, Salam, Bomo, Punung, Kabupaten Pacitan, Jawa Timu
+-8.19906	111.10307	8	Car and motorbike	Viar Pacitan	Kuwarasan Baleharjo Kec. Pacitan
+-8.19906	111.11805	32	Church	Gereja GPdI Gunung Kemuliaan Pacitan	Jl. Dusun Bowongan
+-8.19919	111.11764	31	Other places	Industri Batu Bata Desa Wonogondo	jl. Pacitan Lorok Km 8 Desa Wonogondo Kecamatan Kebonagung K
+-8.19922	111.10706	33	Mosque	Masjid Jami Darussalaam	Pacitan
+-8.19927	111.11077	12	Shop	Njeroan	Jl. KH Agus Salim
+-8.19943	111.10226	46	Restaurant	Pacitan Jaya Putra	Jalan Jenderal Gatot Subroto 52
+-8.19950	111.10313	5	Shop	Pasar Minulyo	Jalan Jenderal Gatot Subroto 39
+-8.19952	111.10274	28	Cafe	Izzati Internet Cafe	Jalan Jenderal Gatot Subroto 43
+-8.19952	111.10274	48	Other places	Prima Penjahit	Jalan Jenderal Gatot Subroto 40A
+-8.19952	111.10274	53	Other places	Purnama guest house & karaoke	Jalan Jenderal Gatot Subroto 100
+-8.19954	111.10173	5	Restaurant	Seblak Pedes Mbak iis	Gg. 6 No.RT.04, RT.04/RW.2
+-8.19957	111.10435	27	School	Sekolah Dasar Negeri Kebon Agung	Jalan Kebon Agung, Pacitan, Indonesia
+-8.19960	111.11607	33	Restaurant	Mie Ayam Wonogiri Pak Bagong	Pacitan
+-8.19961	111.10384	6	Restaurant	Sego Berkat Khas Pacitan	Ruko B-4 Pasar Minulyo, Jl. Gatot Subroto
+-8.19966	111.10280	26	Cafe	Sekawan Coffee Minulyo	Jl. Gatot Subroto No.39
+-8.19966	111.11508	6	Shop	Rumah Kita Furniture	Jl. Rokan Kanan No.13
+-8.19967	111.10827	19	Shop	Sae Cell 1	Pacitan
+-8.19972	111.11596	25	Shop	Toko Baju Podo Moro	Kauman Arjowinangun Pacitan Sub-District
+-8.19972	111.17694	36	Other places	Gunung Lanang (berg i Indonesien, Jawa Timur, lat -8,20, long 111,18)	
+-8.19973	111.11742	27	Shop	tenshavapestorepacitan	https://maps.app.goo.gl/wJsAtbmdmpchcoGt5
+-8.19975	111.10294	28	Shop	Minulyo square	Jl. Gatot Subroto
+-8.19976	111.10258	47	Restaurant	Sate Ayam & Kambing Bu Parwati	Jl. Gatot Subroto
+-8.19981	111.10589	18	Cafe	Iyeng Cafe	Jl. IG Ngurah Rai Dusun Kwarasan (belakang Pasar Minulyo No
+-8.19983	111.11729	34	Other places	Sentana Teknologi	Jl Rokan Kiri No 14 Bowongan, Kecamatan Pacitan
+-8.19991	111.11696	34	Travel	Pacitan Indah	Pacitan, Jawa Timur
+-8.19993	111.10200	2	Restaurant	Ayam goreng Mekar Jaya	Jalan Gatot Subroto
+-8.19997	111.10625	39	Other places	Kandang Paud Baleharjo Pacitan	Jalan Dahlia Kwarasan baleharjo
+-8.19999	111.10310	3	Restaurant	Kupat Tahu Bu Timan	Jalan Jenderal Gatot Subroto 58
+-8.19999	111.12535	15	Restaurant	Toko Sembako MAJU MAPAN	8f8daa0080c5b45

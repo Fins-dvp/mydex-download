@@ -1,0 +1,475 @@
+0.80002	99.57922	6	Government office	Kantor KEMENAG MADINA	Komplek Perkantoran Payaloting
+0.80029	99.57854	18	Government office	Badan Pertanahan Nasional, Mandailing Natal	Mandailing Natal
+0.80038	99.57798	13	Government office	Dispora Madina	Jl.trans Sumatra Bukittinggi-padang Sidimpuan
+0.80064	99.57764	35	Cafe	kantin tiara	Desa
+0.80071	99.57742	10	Government office	Dinas Pendidikan Mandailing Natal	Panyabungan
+0.80072	99.57746	18	Restaurant	Kantin Kantor Bupati Mandailing Natal	Mandailing Natal
+0.80081	99.57264	16	Hospital	Puskesmas Parbangunan	Parbangunan Panyabungan
+0.80122	99.57681	38	Other places	KPH Wilayah IX Panyabungan	Kompleks Perkantoran Payaloting
+0.80159	99.57176	6	Mosque	Masjid Al-muhajirin	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.80212	99.57147	33	Other places	Kantor Hukum MIN & Rekan	Jl. Lintas Medan Padang, Parbangunan, Kecamatan Panyabungan
+0.80243	99.57134	11	Shop	RS Komputer	Desa Parbangunan
+0.80350	99.53953	38	Attraction	Danau Marambe	Aek Ngali South Panyabungan
+0.80366	99.57117	30	Other places	PC NU Kabupaten Mandailing Natal	Jl. Willem Iskandar
+0.80448	99.57627	6	Government office	Lembaga Pemasyarakatan Klas IIB Panyabungan	Mandailing Natal
+0.80464	99.57053	59	Other places	Rumah Dinas Bupati Mandailing Natal	Aek Godang
+0.80565	99.56874	21	Mosque	Masjid Parbangunan Aek Godang	Mandailing Natal
+0.80632	99.57175	13	Mosque	Masjid Agung Nur Ala Nur	Jalan Aek Godang
+0.80655	99.56916	60	Other places	PLTM Batang Gadis	Mandailing Natal
+0.80706	99.57256	35	Mosque	Mushola Abu Hurairah	Mandailing Natal
+0.80737	99.56745	35	Government office	UPT Pengujian Kendaraan Bermotor	Unnamed Road
+0.80771	99.57224	13	School	MAN Panyabungan	Jalan Medan 7
+0.80783	99.57771	27	Restaurant	Kueisha's Kitchen	Perumahan Cemara
+0.80814	99.57195	45	Other places	MTsN 2 Mandailing Natal	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.80828	99.57716	16	Government office	Komplek Perumahan Cemara Madina	Mandailing Natal
+0.80857	99.57701	9	Mosque	Masjid Madinatul Mukhlisin	Unnamed Road
+0.80868	99.57146	22	Restaurant	Madina Thursina	Jl. Willem Iskandar No.11
+0.80899	99.57133	19	Restaurant	Ayam penyet panyabungan	Jl. Willem Iskandar No.11
+0.80902	99.57144	29	Restaurant	Rm Resto Madina Dalanlidang	Mandailing Natal
+0.80933	99.57127	33	Car and motorbike	Keluarga Nasution Doorsmeer	Jl. Willem Iskandar No.11
+0.80972	99.57062	-9	Gas station	SPBU Pertamina Penyabungan	Parbangunan Panyabungan
+0.80977	99.57084	37	Car and motorbike	Sidojadi MOTOR	Dalan lidang depan SPBU Aek godang Parbangunan, Panyabungan
+0.80990	99.57085	44	Car and motorbike	Bengkel Fattah Auto Service	Mandailing Natal
+0.81009	99.57074	12	Restaurant	Bakso Metal Mas Bro	Mandailing Natal
+0.81139	99.56980	0	Hotel	D'San Hotel	Jl. Willem Iskandar No.301A
+0.81147	99.56966	23	Park	Halte depan Samsat Panyabungan	Jalan Antar Lintas Sumatera
+0.81157	99.57027	8	Government office	Kantor satuan polisi pamong praja dan pemadam kebakaran	jalan willem iskandar dalan lidang
+0.81181	99.57018	42	Other places	Kantor Kependudukan Penyabungan	Mandailing Natal
+0.81181	99.57095	36	Other places	Dinas Sosial Kab. Mandailing Natal	Dalan Lidang
+0.81193	99.57023	14	Government office	Kantor Dinas Kependudukan Dan Capil Panyabungan	Mandailing Natal
+0.81195	99.56985	3	Government office	Kantor Bupati Lama	Jalan Williem Iskandar
+0.81201	99.56952	3	Hotel	Hotel Rindang	Hotel Rindang, Jl. Willem Iskandar No.299
+0.81218	99.56966	3	Restaurant	Rumah Makan Mata Air	Jl. Willem Iskandar No.299
+0.81331	99.56798	18	Park	Lia Garden Water Park Panyabungan Madina	Mandailing Natal
+0.81338	99.56846	15	Restaurant	Waterboom Lia Garden	Mandailing Natal
+0.81349	99.56846	55	Other places	:: Pesantren Mustafawiyah ::	Purba Baru
+0.81361	99.56876	24	Restaurant	Lia Garden Restaurant	Dalan Lidang Panyabungan
+0.81413	99.56869	60	Car and motorbike	Hobbies Auto Care	Jl. Lintas Sumatera
+0.81425	99.56863	21	Government office	Dinas Pengendalian Penduduk & Keluarga Berencana Kab. Mandailing Natal	Bts. Tapanuli Sel. 1-JEMBATAN Merah
+0.81459	99.56863	19	Government office	Inspektorat Madina	Dalan Lidang Panyabungan
+0.81484	99.56961	22	Government office	Dinas Pengendalian Penduduk & Keluarga Berencana Kab. Mandailing Natal	Bts. Tapanuli Sel. 1-JEMBATAN Merah
+0.81503	99.56827	25	Restaurant	Nirwana Home Cake	Samping kantor inspektorat kab madina. Depan mulia Agung. Ke
+0.81644	99.56754	28	Government office	Kejaksaan Negeri Panyabungan	Willem Iskandar
+0.81660	99.56752	30	Shop	Eva Boutiq	Jl. Suka Maju No.8
+0.81669	99.56754	65	Other places	Rifki Taylor	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.81678	99.56773	31	Sport	Lion Parcel Pos Raya Gadut	Jl.Bukittinggi-Medan Km.3 Sebelah SPBU Gadut
+0.81694	99.56794	39	Sport	Pt.indah Logistik Cargo Panyabungan	JL.Willem Iskandar No.165 Kel.Dalan Lidang Panyabungan
+0.81789	99.56718	7	Mosque	Masjid Thoriqul Jinan	Jl. Medan - Padang (dalan Lidang)
+0.81875	99.56700	3	Hotel	Hotel Maryam Syariah	Jl. Willem Iskandar No.Kelurahan
+0.81901	99.56698	14	Restaurant	Mini Market Syariah	Jalan Trans Sumatera Bukittinggi - Padang Sidempuan
+0.82168	99.56389	15	Sport	Sekretariat Bela Diri Wushu Madina	Jl. Prof. Dr. Andi Hakim Nst No.8
+0.82182	99.56646	57	Other places	Kantor Notaris Idawati Harahap	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.82199	99.56642	6	Shop	Ud.Bin Zannun	Dalan Lidang Panyabungan
+0.82264	99.55769	14	School	Yayasan Naura Az-Zalfa	Jl. Prof. Dr. Andi Hakim Nst No.8
+0.82353	99.56536	43	Other places	Kantor Notaris Dalan Lidang	Dalan Lidang Panyabungan
+0.82390	99.56502	6	Hotel	Ma'had Darul Ikhlas (ﻤﻌﻬﺪ ﺪﺍﺮ ﺍﻻﺨﻼﺺ)	Dalan Lidang
+0.82398	99.56341	4	Government office	Bawaslu Kabupaten Mandailing Natal	Jl.Prof.Dr.Andi Hakim Nasution / Jl.STAIN Mandailing Natal
+0.82406	99.55766	3	Cafe	Hang Out Coffee & Eatery Panyabungan	Jl. Prof. Dr. Andi Hakim Nst
+0.82529	99.56573	59	Other places	Sekretariat HMI Cabang Mandailing Natal	Mandailing Natal
+0.82578	99.55952	6	School	SMK Negeri 1 Panyabungan	Jalan Sukaramai, Aek Galoga, Jl. Sukaramai
+0.82587	99.56044	37	School	Panyabungan	Jl. Sukaramai
+0.82592	99.51584	9	Restaurant	restokend	Jl. Sibaroar Panyabungan Julu, Kec. Panyabungan, Kabupaten M
+0.82607	99.56538	32	Other places	Notaris/PPAT Darji Safutra, SH, MKn	Jalan Willem Iskandar, Panyabungan, Mandailing Natal
+0.82653	99.55363	19	Sport	Taman Rekreasi Syari'ah	Pidoli Lombang
+0.82653	99.56544	62	Car and motorbike	Putra Damai Motor	JL Willem Iskandar, Aek Galoga
+0.82710	99.56738	41	School	Yayasan Pondok Pesantren Terpadu Al Hasanayahin	Jl. Willem Iskandar No.999
+0.82743	99.56505	5	Cafe	Lopo Mandheling Coffee Roastery	SPBU Aek Galoga, Desa
+0.82835	99.56507	21	Gas station	Shell Autocare - Imran Siregar Motor 2	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.82847	99.56687	71	Other places	Partai Barisan Nasional	Jalan W Iskandar
+0.82903	99.56572	67	Other places	Majelis Ulama Indonesia Tapsel	Jalan Willem Iskandar IV
+0.82959	99.55125	32	Other places	SMA Negeri 2 Plus Panyabungan	Jl. Prof. Dr. Andi Hakim Nst
+0.82998	99.54984	26	School	SMA Negeri 3 Panyabungan	Pidoli Lombang Panyabungan
+0.83079	99.56834	13	School	Yayasan Pendidikan Islam Riyadhoturrohman	Jl. Willem Iskandar-Aek Galoga-Desa Pidoli Lombang Kec. Pany
+0.83079	99.56834	19	Car and motorbike	Graha Yamaha Panyabungan	jl. willem iskander Pidoli dolok
+0.83101	99.56515	17	Park	Kantor TNBG	Mandailing Natal
+0.83237	99.56729	40	Bank	BPR Panyabungan NBP. PT	Jalan Willem Iskandar 175B
+0.83266	99.56669	7	Mosque	Masjid Al Istiqomah	Jalan Masjid Al Istiqomah Lk. C Panyabungan II
+0.83336	99.56404	71	Other places	Excelcomindo Pratama	Jalan W Iskandar, PENYABUNGAN, Indonesia
+0.83412	99.56427	68	ATM	ATM Mandiri	Jalan Willem Iskandar
+0.83461	99.56968	5	Restaurant	rumah makan dinda garden	Jl. Lintas Timur
+0.83473	99.54356	39	School	Program Studi Hukum Pidana Islam STAIN Madina	Jalan. Prof. Dr. Andi Hakim Nasution
+0.83513	99.56371	2	Car and motorbike	PT Putra Surya Jaya Raya III	Jl. Willem Iskandar
+0.83532	99.56300	14	Shop	Bata®	Jalan Willem Iskandar
+0.83605	99.59622	46	Restaurant	Rm Pintu Air	Mandailing Natal
+0.83752	99.56311	69	Other places	DPD PKS Madina	Mandailing Natal
+0.83803	99.56203	53	Other places	ITS Madina	Jl. Willem Iskander, Pidoli Lombang, Panyabungan, Mandailing
+0.83916	99.56252	33	Other places	Kantor DPD PSI Madina	Jl. Willem Iskandar Komplek MMTC Blok P No.7
+0.83971	99.56350	10	School	Yayasan Pendidikan Al-Husnayain	Mandailing Natal
+0.83985	99.56366	29	Other places	SD, SMP, SMA Islam Terpadu Al-Husnayain	Jl. Willem Iskandar
+0.84138	99.56996	55	Other places	Markas RJMP	Mandailing Natal
+0.84248	99.56387	22	Cafe	Warung Coffe	Jl. Nusantara I
+0.84261	99.55985	14	Cafe	Cafe Sada	Jl. Lintas Timur
+0.84268	99.56209	9	Shop	Toko Asrin Siregar	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.10
+0.84273	99.56017	40	Other places	Pidoli lombang	Mandailing Natal
+0.84388	99.56103	17	Mosque	Masjid Baiturrahman	Jl. Keluarga Willem Iskandar
+0.84431	99.56200	37	Restaurant	RM Torjam	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.10
+0.84445	99.56190	18	Restaurant	Jembatan Pidoli	Mandailing Natal
+0.84507	99.56219	54	Other places	Bengkel Las Sinar Steel	Mandailing Natal
+0.84515	99.57069	51	Other places	SMKN 3 Panyabungan	Jl. Bhayangkara No. 1 Gunung Tua Panyabungan
+0.84517	99.56213	5	Restaurant	Dapoer Nenek	Mandailing Natal
+0.84532	99.56187	16	Cafe	Resto Dapur Nenek Panyabungan	Panyabungan.Jalan Lidang
+0.84555	99.56216	2	Cafe	Lopo Mandheling Coffee	Aek Lapan Pidoli
+0.84556	99.56205	41	Other places	Klinik Halim Sehat Panyabungan	Mandailing Natal
+0.84600	99.56238	42	Other places	Klinik Drtri Ebta Mayniarspog	Mandailing Natal
+0.84671	99.56236	50	Other places	Warkop The Ranto's	Lopo Raja O.o.willem Iskandar
+0.84719	99.56223	28	Restaurant	Bancarella Western Food	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.10
+0.84757	99.56497	8	School	Yayasan Pendidikan Islamiyah Zahro Salim	Saba incat
+0.84773	99.56219	3	Mosque	Masjid Hj Zulyani Lubis	no 297 AB aek lapan, Jl. Willem Iskandar
+0.84796	99.57143	55	Travel	Agribisnis Milenial	Mandailing Natal
+0.84830	99.56203	15	Shop	Kampoeng KAOS Madina	Jln. Jambu Kel. Sipolu-polu
+0.84831	99.56252	5	Cafe	Kopi Simpang Tiga	Depan Mesjid Pink, Jl. Willem Iskandar
+0.84833	99.56226	49	Other places	Kantor DPD KNPI Madina	Sekretariat DPD KNPI Mandailing Natal, Panyabungan-Aek Lapan
+0.84853	99.56255	14	Restaurant	Ayam Jingkrak APR Bg REY	Jl. Willem Iskandar
+0.84907	99.56230	61	Other places	Fifgroup	𝐂𝐬_24𝐣𝐚𝐦_(𝐎856)_𝐎4232655, Jl. Willem Iskandar No.10
+0.84950	99.56239	72	Other places	Graparikios Panyabungan	JL. Willemiskandar, No. 117, Panyabungan Kota
+0.84960	99.56236	54	Other places	Perumahan Pondok Lapan	Jl. Willem Iskandar No.10
+0.84970	99.56259	37	Restaurant	Nasi Goreng Aek 8	Mandailing Natal
+0.84996	99.56241	47	Other places	Toko Prabot Ikbal Lubis	Jalan W Iskandar 220
+0.85000	99.54999	11	School	Mtsn Panyabungan	panyabungan
+0.85000	99.54999	13	Cafe	Cafe Sada	Jl. Lintas Timur
+0.85000	99.54999	16	Government office	Komplek Perkantoran Bupati Mandailing Natal	Mandailing Natal
+0.85000	99.54999	18	Shop	Andalas Barbershop	Ruko Seberang Pasar Baru. jln Wiliem Isakandar. Kelurahan si
+0.85000	99.54999	21	Hotel	Batu sondat, kec. Batahan, kab. Mandailing natal	batu sondat
+0.85000	99.54999	22	Government office	BP3K Model Bange Kecamatan Bukit Malintang	Bange, Kec. Bukit Malintang
+0.85000	99.54999	26	Restaurant	Mekar Jaya Cake and Bakery	Desa Aekmual Kecamatan Siabu Madina
+0.85000	99.54999	28	Shop	OPTIK JAYA Eyewear Center	Jalan W Iskandar 4
+0.85000	99.54999	29	School	Universitas Terbuka Panyabungan	Jl. Willem Iskandar
+0.85000	99.54999	29	Shop	Saung Permata	RSU Permata madina
+0.85000	99.54999	30	Other places	PN Mandailing Natal	Jalan Lintas Sumatera Km. 7, Kel. Mompang Jae, Kec. Panyabun
+0.85000	99.54999	31	Sport	Lion Parcel Pos Raya Gadut	Jl.Bukittinggi-Medan Km.3 Sebelah SPBU Gadut
+0.85000	99.54999	33	Other places	Hutapuli siabu	Jln Lintas Sumatra. Perbatasan Mandailing dan Angkola
+0.85000	99.54999	35	Hotel	TongkronganSopan	GrogolTwo
+0.85000	99.54999	4	Hotel	Hotel Abara	Jl. Lintas Timur
+0.85000	99.54999	43	Other places	SPM Musthafawiyah Tsanawiyah	Panyabungan
+0.85000	99.54999	46	Other places	SMPN 1 Ulupungkut - Hutagodang	Hutagodang
+0.85000	99.54999	49	Other places	Lapangan Nurin Futsal	Mandailing Natal
+0.85000	99.54999	50	Travel	Maharani Travel	Jln Willem Iskandar pasar jong-jong
+0.85000	99.54999	53	Other places	Redaksi StArtNews	JL. AMD. LAMA KEL. KOTA SIANTAR
+0.85000	99.54999	53	Other places	YPI Azzalfa Panyabungan	Jl.Prof.Andi Hakim
+0.85000	99.54999	57	Other places	Alumni	mandailing
+0.85008	99.56240	7	Cafe	Dapoer Kopi Mandailing	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.10
+0.85012	99.56858	22	School	SDN 401 Panyabungan	Jl. H. Adam Malik
+0.85044	99.56260	43	Restaurant	RM. Duo Family	Mandailing Natal
+0.85060	99.56258	9	Cafe	TST Maliki	Jl. Willem Iskandar
+0.85081	99.56245	8	Shop	Andalas Collection	Pintu Masuk Pasar Baru Panyabungan. Jln Wiliem Isakandar, Ko
+0.85096	99.56921	56	Other places	Mandailing Natal	Panyabungan
+0.85097	99.56186	20	Cafe	Tano Coffee And Donuts Panyabungan	Jalan PLN Kita, Sipolu-polu Lintas Timur Panyabungan
+0.85124	99.56641	29	Car and motorbike	Rahman Motor Panyabungan Madina	Jl. Lintas Timur Gg. Batang Gadis 5 - Sipolu Polu
+0.85127	99.56187	46	Shop	Cabang ZN Shop	Pasar Baru No.10
+0.85132	99.56750	52	Other places	Gordang Sambilan Birdshop	Jl. H. Adam Malik
+0.85133	99.56660	37	Other places	Klinik Medika Madina	Jl. H. Adam Malik
+0.85141	99.56619	6	Shop	Uniq Perabot	Jl. H. Adam Malik Jl. Lintas Timur
+0.85142	99.56246	58	Travel	Terminal Pasar Baru Panyabungan	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.187
+0.85145	99.56735	16	Cafe	Lukap Lakip Panyabungan	Jalan Lintas Timur Sipolu Polu, Belakang POM Bensin Pasar Ba
+0.85169	99.56247	38	Shop	UD. Sabda Indah	JL W Iskandar, Aek Galoga
+0.85189	99.56248	3	Restaurant	Pasar Baru Panyabungan	8f652d6e3865471
+0.85191	99.56174	5	Beauty and barber	hotma kosmetik	Jl. Sibaroar Lintas Barat Panyabungan Toko Hotma Kosmetik
+0.85192	99.56203	11	Shop	Toko Anggi Fashion	Jl. Sibaroar Jl. Lintas Barat Sumatera
+0.85192	99.56248	-10	Gas station	SPBU Pasar Baru	Jalan Willem Iskandar 227
+0.85200	99.56876	34	Shop	Ray's Collection	Mompang, Panyabungan Utara
+0.85224	99.56361	4	Mosque	Masjid Al-Falah Sipolu-polu	Sipolu-polu Panyabungan
+0.85243	99.56593	29	Restaurant	Rumah Donat Panyabungan	Jl. Mangga Godang
+0.85255	99.56885	40	Other places	Sorik Marapi Mountain	Mandailing Natal
+0.85274	99.56265	54	Beauty and barber	Pangkas Rambut Andalas	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.85303	99.56077	40	Other places	FollowUp Studio	Jl. Sibaroar Jl. Lintas Barat Sumatera
+0.85342	99.57033	17	Shop	Andalas Barbershop	Ruko Seberang Pasar Baru. jln Wiliem Isakandar. Kelurahan si
+0.85356	99.56918	14	Cafe	Tanocoffeeanddonuts	Jalan PLN Kita
+0.85362	99.57083	4	Hotel	Hotel Abara	Jl. Lintas Timur
+0.85364	99.57053	40	Car and motorbike	Dody Motor Classic Custom	jl.abdul Haris Nasution, Lintas Timur, Kelurahan Sipolupolu
+0.85378	99.56305	90	ATM	ATM bank Muamalat	Jl. Bermula No.2
+0.85386	99.56350	9	Shop	Bermula Audio	Jl. Bermula No.16
+0.85388	99.56278	29	Restaurant	Dapur Judes	Jl. Bermula No.3
+0.85414	99.56270	0	Cafe	Home Coffee	Jl. Willem Iskandar
+0.85424	99.57059	42	Other places	DPP dr Martiani Pujiatmika	Jl. Lintas Timur No.Lk 6
+0.85452	99.56258	39	Shop	Dare Move Clothing	Jl. Willem Iskandar
+0.85456	99.55891	8	Cafe	Pagur Coffee Mandheling & Roastery	Jl. Sibaroar Jl. Lintas Barat Sumatera
+0.85490	99.56158	30	School	Yayasan Hasan Al Banna Aronns	Mandailing Natal
+0.85495	99.56277	12	Shop	AHA Ponsel	Jl. Willem Iskandar
+0.85499	99.56282	32	Beauty and barber	Muliarta Barber Shop	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.187
+0.85509	99.56274	31	Restaurant	Jakarta Fried Chicken	Jl. Willem Iskandar Trans Padang SIdempuan Bukittinggi
+0.85517	99.56284	17	Restaurant	Jfc Panyabungan	Panyabungan
+0.85526	99.56287	4	Shop	Metro Panyabungan OfficiaI	Mandailing Natal
+0.85538	99.56927	31	Restaurant	Pondok Parsotoan Sidojadi 2	Mandailing Natal
+0.85548	99.56284	17	Restaurant	Bakso Metal Masbro	Mandailing Natal
+0.85557	99.56281	38	Restaurant	Tom Yam 59 Cafe and Resto	Jl. Willem Iskandar
+0.85559	99.56279	40	Restaurant	Aneka Bakery and Cake Shop	B, Jl. Willem Iskandar No.175
+0.85564	99.56234	17	Hospital	Puskesmas Singkuang	Kelurahan longat Panyabungan barat
+0.85564	99.56367	55	Other places	Pondok Pesantren Ma'had Darul Ikhlash	Desa Dalan Lidang Pidoli Lombang, Panyambungan Kota
+0.85573	99.56281	38	Restaurant	Resto Tom Yam PYB	Jl. Willem Iskandar No.175
+0.85580	99.56261	-13	Indomaret	Indomaret	Sipolu Polu Panyabungan
+0.85580	99.56290	20	Bank	Bank Bni Panyabungan	Jl. Willem Iskandar No.187
+0.85581	99.56283	88	ATM	ATM BNI KLN Panyabungan	Jl. Willem Iskandar No.173
+0.85587	99.56282	31	Other places	Wifi Iconnet panyambungan	Mandailing Natal
+0.85590	99.56265	8	Shop	Palembang Ponsel	Jl. Willem Iskandar
+0.85598	99.56896	35	Cafe	asyfa cafe	Jl. Lintas Timur
+0.85600	99.51900	39	Other places	Barbaran Jae, Panyabungan Barat, Mandailing Natal	Jln. Simpang Empat
+0.85601	99.55424	2	Hotel	Hotel El Sunan	Jl. Kramat Sakti
+0.85611	99.56170	27	Government office	Jl.Willem Iskandar	Mandailing Natal
+0.85617	99.56287	4	Cafe	Coffee El Panyabungan	Jalan Willem Iskandar 82
+0.85623	99.56287	13	Restaurant	Nasi Goreng Jawa Malam	Jl. Willem Iskandar
+0.85623	99.56288	38	Clinic	Praktek Dokter Gigi Bidasari	Jl. Willem Iskandar No.85
+0.85636	99.56136	35	Cafe	Lampu merah jalan abri	Jl. Harapan Jl. Bakti Abri No.1
+0.85636	99.56252	7	Bank	PT. Bank Sumut	Jl. Willem Iskandar No.114
+0.85643	99.55957	34	Cafe	Kedai Bg Ray	lk4, bakti Gg. Surya Bhakti
+0.85647	99.56864	32	Cafe	Jungle Cafe	Jl. Lintas Timur
+0.85656	99.55399	7	Cafe	Mantaab Coffee	Jl. Kramat Sakti
+0.85665	99.56286	14	Restaurant	Madina Market	Jalan Willem iskandar
+0.85669	99.56359	51	Other places	Pondok Pesantren Al Bi'tsatil Islamiyah	Desa Simpang Suga, Panyambungan Kota
+0.85669	99.56612	15	Cafe	Puncak Sitinjak Panyabungan	Mandailing Natal
+0.85674	99.56714	23	Shop	Rangkutyshoop	Jl. Bermula VII
+0.85690	99.56203	58	Other places	Alfa Futsal	Jalan Bakti Abri 6
+0.85690	99.56252	54	Other places	Happy Juice	Simpang Jalan abri
+0.85691	99.56065	47	Other places	Toko Prabot Ikbal Lubis	Jalan W Iskandar 220
+0.85692	99.56257	38	Cafe	Warung Kak Rose	Jl. Bakti Abri No.16-6
+0.85699	99.56184	54	Other places	Happy Juice	Simpang Jalan abri
+0.85699	99.56245	6	Restaurant	Toko Aufa	Jl. Bakti Abri No.28
+0.85700	99.56184	3	Shop	Lubis Computer	Jl. Bakti Abri
+0.85703	99.56104	46	Beauty and barber	BARBERSHOP	Jl. Bakti Abri No.20
+0.85719	99.56049	33	Restaurant	Ayam Penyet Depot Memeng	Jl. Bakti Abri No.28
+0.85724	99.56278	15	Bank	Bank BRI Unit Panyabungan	Jl. Willem Iskandar No.93
+0.85732	99.56297	12	Government office	KP2KP Panyabungan	Jalan Willem Iskandar 10
+0.85737	99.56517	19	Hotel	JJ Village Homestay	Jalan Besar Batang Serangan 22
+0.85738	99.56296	4	Cafe	Taj Mahal Cafe	Jalan Willem Iskandar Panyabungan
+0.85738	99.56302	32	Car and motorbike	PT. Yamaha Alfa scorpii Panyabungan	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.123
+0.85740	99.55807	48	Other places	SDS 117 Islam Terpadu Adnani	Jl. Bakti Abri No.81
+0.85748	99.56613	25	Hotel	Banjar sehat	Jl. Bermula gg manggis Banjar sehat
+0.85750	99.57199	49	Other places	Radio Start FM	Jl. AMD Lama
+0.85758	99.57200	32	Other places	Radio StArt 102.6 FM Panyabungan	Mandailing Natal
+0.85759	99.56066	46	Other places	Klinik dr. Pardamean Matondang	Jl. H. Mahmud Lubis No.4
+0.85780	99.56294	2	Cafe	Warkop Burger Aufa	Jl. Willem Iskandar
+0.85792	99.55742	8	Cafe	Bagas Godang Coffee Mandheling	Jl. Bakti Abri
+0.85797	99.56292	3	Cafe	Halak's Coffee	Jl. Willem Iskandar No.176
+0.85805	99.56277	9	Shop	CP. Citra Populer	JL W. Iskandar No.82 D
+0.85806	99.56303	4	Cafe	Coffee El Panyabungan	Jalan Willem Iskandar 82
+0.85817	99.56292	35	Sport	Al-Khalil Club	Mandailing Natal
+0.85818	99.55406	28	Cafe	Martabak Mini Buffet Anne	Jl. Kramat Sakti
+0.85838	99.56296	14	Cafe	Sriandi Cafe Pasar Jonjong, Panyabungan	Pasar Jonjong Panyabungan Dua
+0.85839	99.56519	21	Government office	CASN 2021 KAB Madina	Mandailing Natal
+0.85847	99.56277	80	ATM	Bank BRI ATM Unit Tabuyung Panyabungan	Jl. Willem Iskandar No.95
+0.85847	99.56295	37	School	MMI	Mandailing Natal
+0.85854	99.56306	41	Other places	Banjar Sibaguri (Panyabungan III)	Mandailing Natal
+0.85859	99.56295	47	Travel	CV Maharani Travel Panyabungan	Mandailing Natal
+0.85866	99.56569	24	Sport	As Badminton	Mandailing Natal
+0.85867	99.56603	15	Mosque	Mesjid Yunus	Banjar Sehat
+0.85875	99.56055	18	School	TK Al Furqon	Jalan Mahmud Gang Sinar Bakti No.1
+0.85875	99.56385	55	Travel	Agribisnis Milenial	Mandailing Natal
+0.85888	99.56248	14	Mosque	Masjid AL-FALAH @Sipolu-polu	Sipolu-polu Panyabungan
+0.85900	99.56200	12	Hotel	Panyabungan II	Mandailing Natal
+0.85902	99.56320	43	Other places	Markas Dpd Satma Ampi Madina	Jalan Willem Iskandar 82
+0.85908	99.56326	16	Government office	Komplek Perkantoran Bupati Mandailing Natal	Mandailing Natal
+0.85919	99.56278	14	Shop	Master Panyabungan	Pasar Jongjong
+0.85923	99.56298	1	Shop	Regar Optik	Jl. Willem Iskandar
+0.85935	99.56479	28	Shop	Putra Jaya Elektronik	Mandailing Natal
+0.85941	99.56299	42	Cafe	Obelix NET	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.123
+0.85942	99.56303	67	Other places	Rozy Boutique Panyabungan	Pasar Lama Panyabungan
+0.85947	99.56393	37	School	Program Studi Hukum Pidana Islam STAIN Madina	Jalan. Prof. Dr. Andi Hakim Nasution
+0.85947	99.56393	50	Other places	YPI Azzalfa Panyabungan	Jl.Prof.Andi Hakim
+0.85947	99.56393	57	Other places	Alumni	mandailing
+0.85947	99.56393	9	Restaurant	restokend	Jl. Sibaroar Panyabungan Julu, Kec. Panyabungan, Kabupaten M
+0.85947	99.56407	31	Shop	Adaham Cellular	Mandailing Natal
+0.85948	99.56412	2	Shop	ZN Olshop	simpang pasar jong-jon, Jl. Pemuda I
+0.85949	99.56287	26	Cafe	Tst Tison	Jl. Willem Iskandar No.16
+0.85958	99.56328	13	Shop	Baitun Herbal A3 Pasar jongjong,Panyabungan	Pasar Jongjong
+0.85995	99.56314	43	Shop	Eiger Panyabungan	Mandailing Natal
+0.86001	99.55778	5	Cafe	Genta Donuts & Ice Cream	Jl. Bakti Abri No.92
+0.86010	99.56300	22	Shop	Toko Nova Baru Elektronik	Jalan Trans Sumatera Bukittinggi - Padang Sidempuan 16
+0.86021	99.55508	8	Cafe	Adzana Cafe	Jl. Bakti Abri
+0.86028	99.56289	10	Hotel	Panyabungan, Mandailing Natal, Sumatera Utara, Indonesia	Panyabungan
+0.86028	99.56307	26	Cafe	Lopo Rajana Kopi	Jalan Trans Sumatera Bukittinggi - Padang Sidempuan 16
+0.86031	99.56306	6	Bank	Bank Syariah Indonesia KCP Panyabungan	Jl. Willem Iskandar
+0.86043	99.56115	7	Shop	Halal Mart Rade Dc Hni Hpai Madina	Jl. Madrasah No. 9 Link. III Banjar Sauh Kel. Panyabungan II
+0.86076	99.55193	4	School	SMP N 1 Panyabungan	Panyabungan Tonga Panyabungan
+0.86086	99.55937	38	Other places	Hana Glass Dan Alumanium	jln. abdullah
+0.86094	99.56987	5	Mosque	Masjid Jamik Darussalam	Jl. Syekh Abdul Kadir Mandili
+0.86100	99.56071	26	School	SDN 085 Panyabungan	Pasar hilir
+0.86102	99.57147	58	Other places	PigiPigis	Panyabungan
+0.86123	99.56291	10	Mosque	Masjid Raya Panyabungan	Bts. Tapanuli Sel. 1-JEMBATAN Merah
+0.86124	99.56314	23	Shop	ilham_erafone	jl.willem iskandar
+0.86141	99.56838	26	Other places	Harake Petshop & Clinic	Jl. Syekh Abdul Kadir Mandili No.10
+0.86142	99.56308	23	Hospital	Praktek Dr. Zulkarnaen Nasution	Bts. Tapanuli Sel. 1-JEMBATAN Merah
+0.86161	99.57255	27	Shop	Kota Siantar	Panyabungan
+0.86163	99.56251	19	Shop	Toko Sabian	pasar lama panyabungan Panyabungan I Panyabungan
+0.86169	99.56673	61	Other places	Aditya birdshop	Jl. Syekh Abdul Kadir Mandili No.84
+0.86173	99.56638	34	Other places	Madu Asli Pemburu Madu	Jl. Syekh Abdul Kadir Mandili
+0.86174	99.56609	10	Restaurant	Ayam geprek Al-Falah	Mandailing Natal
+0.86175	99.54417	16	Restaurant	Bakso Metal Masbro	Mandailing Natal
+0.86175	99.56295	52	Other places	Radio MASS FM	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.86188	99.56248	34	Restaurant	Latifah Hannum nst	Jalan Masjid Raya 4
+0.86191	99.56720	45	Other places	SD Negeri 080 Panyabungan	Mandailing Natal
+0.86201	99.56304	53	Travel	Dinasty Travel	Jalan Willem Iskandar 66
+0.86206	99.56309	19	Shop	Anwar Ponsel	Jl. Willem Iskandar No.57
+0.86208	99.56567	5	School	SMK Negeri 2 Panyabungan	Jl. Syekh Abdul Kadir Mandili
+0.86211	99.56486	41	Other places	Banjar Sibaguri (Panyabungan III)	Mandailing Natal
+0.86213	99.56416	34	Shop	zazirah ponsel	jl syeh abdul kadir mandili No.28
+0.86213	99.56429	27	Sport	Emir Tackle	Depan Jazirah Ponsel, Jl. Syech Abdul Kadir Mandili No.03, R
+0.86213	99.56612	13	Hotel	Panyabungan, Mandailing Natal, Sumatera Utara, Indonesia	Panyabungan
+0.86213	99.56612	29	Cafe	Radikal coffee	Panyabungan
+0.86213	99.56612	48	Other places	Distributor Nasa Mandailang Natal	panyabungan
+0.86214	99.56085	35	Car and motorbike	Busa Base Garage	Jl. HM. Nasir Nasution
+0.86217	99.56310	20	Shop	Pasar Lama	Jl. Willem Iskandar
+0.86217	99.56318	9	Mosque	Masjid Al Qurro wal huffaz	Jl. Willem Iskandar
+0.86218	99.56738	42	Mosque	Masjid Jami' Darussalam Kelurahan Kotasiantar	Mandailing Natal
+0.86219	99.56296	31	Cafe	TST Herman	Jalan Trans Sumatera Bukittinggi - Padang Sidempuan 16
+0.86220	99.56446	22	Mosque	Mesjid Al-Munawaroh	Jl. Syekh Abdul Kadir Mandili
+0.86221	99.56283	50	Other places	Waroeng Tom Yam '59'	Jl. Willem Iskandar, Sipolu Polu, Kec. Panyabungan, Kabupate
+0.86221	99.56283	68	Other places	Ahmad Zupardi	Mandailing Natal
+0.86222	99.56313	33	Other places	Kantor Hukum MIN & Rekan	Jl. Lintas Medan Padang, Parbangunan, Kecamatan Panyabungan
+0.86224	99.56413	28	Restaurant	Bakso Pentol Kang Hendra	Jl. Syech Abdul Kadir Mandili No.03B, RT.3/RW.1
+0.86229	99.56302	5	Shop	Putra Tanjung Ponsel	Jl. Willem Iskandar No.15
+0.86243	99.56283	4	Government office	BPBD Kabupaten Mandailing Natal	Jalan Willem Iskandar 10
+0.86243	99.56283	52	Other places	Mataniari Sian Madina	Jalan Willem Iskandar 10
+0.86249	99.56318	15	Government office	KP2KP Panyabungan	Jalan Willem Iskandar 10
+0.86264	99.56303	15	Shop	Aden Ponsel Technology	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.86266	99.56286	7	Restaurant	RM. Minang Raya	Jl. KH Ahmad Dahlan, Komplek Madina Square, Ps. Hilir
+0.86266	99.56305	41	Pharmacy	Apotek Kelan Anggina	Bts. Tapanuli Sel. 1-JEMBATAN Merah
+0.86270	99.56369	40	Other places	Sorik Marapi Mountain	Mandailing Natal
+0.86273	99.57211	33	Restaurant	Silangit Koi	Banjar Silangit Hutasiantar Panyabungan
+0.86275	99.56294	15	Government office	Taman Nasional Batang Gadis	Panyabungan
+0.86301	99.56206	41	Shop	Usaha Ramadhan	JL Kolonel HM. Nurdin, Pasar Hilir, Mandailing Natal
+0.86302	99.56268	2	Restaurant	Toko Sinar Fajar	Jl. Kol. H. M. Nurdin Nst
+0.86304	99.56194	31	Shop	Toko Plastik Cahaya Makmur	Pasar Lama, JL Kolonel HM. Nurdin, Pasar Hilir
+0.86306	99.55801	14	Restaurant	Ayam geprek Al-Falah	Mandailing Natal
+0.86306	99.55801	34	Shop	Ngựa Thái Yến Trang Chính Hãng	Mandailing Natal
+0.86306	99.55801	35	Beauty and barber	Al-fazza Barbershop	Jl. willem iskander No.09 Aek 8 kel. sipolu2, Panyabungan \n
+0.86307	99.56319	30	Restaurant	Anjana Hotel dan Restoran	Panyabungan, Sumatera Utara
+0.86311	99.56322	1	Shop	Khairy Ponsel	Jl. Williem Iskandar No.14
+0.86315	99.55069	41	Other places	Puskesmas Panyabungan Jae	Mandailing Natal
+0.86319	99.56320	8	Hotel	Rumah Makan dan Losmen Bahagia	Jl. Willem Iskander No.15
+0.86321	99.56052	11	Shop	Toko RAM	Jl.KOL.HM.NURDIN No.72
+0.86321	99.56388	47	Other places	SMKN 3 Panyabungan	Jl. Bhayangkara No. 1 Gunung Tua Panyabungan
+0.86339	99.56305	29	Cafe	Warkop Putra Lanang	samping optikal jaya
+0.86340	99.56320	34	Pharmacy	Apotik Arka	Mandailing Natal
+0.86342	99.56330	53	Other places	Andi Dentalcare	Jl. Merdeka No.20
+0.86351	99.56084	49	Other places	Sumatra Rainforest Institute	Jl.Bakti Abri No.34, Panyabungan
+0.86360	99.56313	33	Other places	LPTHQ Nuruts Tsamarot	Jl. Kol. H. M. Nurdin Nst, Panyabungan Jae, Panyabungan, Man
+0.86360	99.56313	53	Other places	HMI Komisariat Lafran Pane	Jl. Williem Iskandar, Titi Kuning, Dalan Lidang, Panyabungan
+0.86363	99.55444	47	Other places	Distributor Tiens Syariah Panyabungan	depan Mesjid Al-Abror, Jl. Sutan Diaru
+0.86364	99.54482	50	Other places	Perumahan Bariba Abror	Jl. Irigasi
+0.86367	99.55641	39	Mosque	Mesjid Nurul Iman	Jl. Kol. H. M. Nurdin Nst No.48,Panyabungan Julu, Panyabunga
+0.86376	99.56196	61	Other places	Mandailing Natal	Mandailing Natal
+0.86378	99.56255	24	Mosque	Masjid Taqwa	Mandailing Natal
+0.86378	99.56322	8	Restaurant	Mie Ayam Masse Solo	Jl. Willem Iskandar
+0.86384	99.56340	25	School	Aspol Polsek Panyabungan	Mandailing Natal
+0.86385	99.56329	6	School	Paud Terpadu	Mandailing Natal
+0.86387	99.56014	14	Hotel	Pasar Hilir	Pasar Hilir Panyabungan
+0.86391	99.56200	32	Other places	Kelurahan Kayujati	Mandailing Natal
+0.86394	99.59089	19	Hotel	Kelurahan Kota Siantar	kelurahan Kotasiantar
+0.86395	99.56292	11	Government office	Unit Turjawali Sat Lantas Polres Mandailing Natal	Jalan Masjid Raya 2
+0.86402	99.56213	18	Restaurant	Dapur Roti Panyabungan	Jl. Willem Iskandar Jl. Abadi
+0.86402	99.56295	38	Cafe	Mie Aceh Lela	Mandailing Natal
+0.86423	99.56475	18	School	SMP N 2 Panyabungan	Kayu Jati Panyabungan
+0.86425	99.56316	22	Park	Taman Kota Panyabungan	Kayu Jati Panyabungan
+0.86426	99.56277	64	Beauty and barber	Ray Pangkas Rambut	Mandailing Natal
+0.86436	99.56390	62	Other places	Danau Toba	Mandailing Natal
+0.86442	99.56391	12	Hospital	RSU Permata Madina	Mandailing Natal
+0.86443	99.56262	37	Clinic	Praktek Dokter Gigi Siti Aminah Hasibuan	Mandailing Natal
+0.86451	99.56390	18	School	Sman 1 Panyabungan	JL. SUTAN SORIPADA MULIA
+0.86457	99.56328	8	Hotel	Mess Pemprovsu Panyabungan	Jalan Merdeka 131
+0.86461	99.56363	7	Hospital	Rumah Sakit Umum Panyabungan	Jl. Merdeka No.40
+0.86464	99.56227	6	Hotel	Anugrah Hotel	Jl. H. Abdul Umar Nasution
+0.86476	99.56296	40	Other places	Kantor Perpustakaan dan Arsip Daerah	Kayu Jati Panyabungan
+0.86481	99.56463	29	School	SMA Negeri 1 Panyabungan	Mandailing Natal
+0.86485	99.56290	4	Government office	KPU Madina	Kayu Jati Panyabungan
+0.86486	99.56258	6	Hospital	Rumah Sakit Umum Armina Madina	Jl. Merdeka No.23
+0.86492	99.56813	6	Shop	Mandailing MasaKini	Jl. Lintas Timur
+0.86495	99.56416	30	Other places	Kantor Pos Pyb	Ade Irma Nasution No.7
+0.86497	99.56277	47	Other places	Koramil 13 Panyabungan	Jl. Merdeka No.1
+0.86504	99.56274	40	Other places	Polsek Panyabungan	Asrama Polsek Panyabungan
+0.86507	99.56255	23	Hotel	Hotel Istana VIII	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.86516	99.55515	29	Other places	MDTA Nurul Iman Panyabungan Tonga	Jln. Mesjid Nurul Yaqin\nKode Pos 22916\nDesa Panyabungan To
+0.86548	99.56253	30	Other places	Markas PMI Kabupaten Madina	Jl. Merdeka No.35
+0.86569	99.56266	9	Cafe	Three Biji Coffee	Jl. Merdeka
+0.86577	99.56251	33	Shop	DR. COM	Mandailing Natal
+0.86588	99.56268	25	Hospital	Praktek Dr. Zulkarnaen Nasution	Bts. Tapanuli Sel. 1-JEMBATAN Merah
+0.86604	99.56322	57	Other places	Gg. Sinagosi Kel. Kayujati Kec. Panyabungan	Gg. Sinagosi
+0.86620	99.55740	2	Sport	RAM Stationary	Pasar Hilir Kel., Panyabungan, Mandailing Natal, Indonesia
+0.86643	99.56260	8	Sport	Majestic Plus Fitness	Kayu Jati
+0.86667	99.56253	9	Restaurant	RM Porang	Jl. Merdeka
+0.86677	99.56274	62	Other places	Danau Toba	Mandailing Natal
+0.86680	99.56252	73	Other places	Penobatan Alternatif	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.44
+0.86695	99.56285	19	Mosque	Masjid Baburrohmah Madina	Jl. Mesjid Raya No.06
+0.86701	99.56711	67	Other places	Izzah Pet Care	Mandailing Natal
+0.86757	99.56232	32	Bank	Bsm Kcp Panyabungan	Jl. Willem Iskandar No.115
+0.86775	99.56230	25	Sport	Silva Gym	Mandailing Natal
+0.86800	99.53300	40	Other places	Adian Jior	
+0.86871	99.56214	5	Restaurant	Manindo Mart	W Trans - Sumatra Hwy No.92
+0.86906	99.56161	14	Church	HKBP Kayujati	Mandailing Natal
+0.86923	99.56471	29	Other places	SMP Negeri 5 Panyabungan	Jl.Bukit Barisan No. 34 Panyabungan
+0.86992	99.56190	9	Government office	Kantor Camat Panyabungan	Jl. Merdeka No.133
+0.87042	99.50372	37	School	SD Negeri 123 Hutabargot Dolok	Mandailing Natal
+0.87062	99.56214	36	Restaurant	Ayam Penyet Nusantara	Mandailing Natal
+0.87067	99.56206	58	Other places	Sebasa Polri Cipinang	polres mandailing natal
+0.87069	99.56216	12	Government office	Desa Sayur Maincat	desa sayur maincat kecamatan hutabargot
+0.87069	99.56216	17	Government office	Samsat Panyabungan	Mandailing Natal
+0.87069	99.56216	26	Restaurant	Nirwana Home Cake	Samping kantor inspektorat kab madina. Depan mulia Agung. Ke
+0.87069	99.56216	28	Shop	Dodol Madina-Alame Panyabungan	Panyabungan, Mandailing Natal, Indonesia
+0.87069	99.56216	34	Sport	Wushu madina Fighter Club	jln. perintis RT.08 Kel.Dalan lidang kan.mandailing natal\n
+0.87069	99.56216	36	Other places	Radio StArt 102.6 FM Panyabungan	Mandailing Natal
+0.87069	99.56216	4	Shop	Metro Panyabungan OfficiaI	Mandailing Natal
+0.87069	99.56216	42	Other places	Fotocopy CV Kreatifitas Cemerlang	Komplek perkantoran bupati mandailing natal
+0.87069	99.56216	50	Other places	Perserikatan Pemuda Akademisi Madina	Panyabungan
+0.87069	99.56216	52	Other places	Master Database Center	Jl. Willem Iskander Kel. Sipolu-polu
+0.87069	99.56216	53	Other places	GP Ansor kec Sinunukan	Sinunukan mandailing natal
+0.87069	99.56216	54	Other places	NCS Panyabungan	Jl. Syekh Abdul Kadir Mandili, Banjar Sibaguri, Kel. Panyabu
+0.87073	99.56190	1	Hotel	Payaloting Hotel	Kampung Padang Panyabungan
+0.87074	99.56208	13	Restaurant	Toko Qisti Siga 8	Jl. Merdeka No.108
+0.87076	99.56189	29	Restaurant	Parmato Farm	Lintas Sumatera
+0.87076	99.56189	35	Other places	Ponpes musthafawiyah purba baru	jalan lintas Sumatera \ndesa purba baru\n\n
+0.87076	99.56189	43	Other places	DPD PKS Madina	Pidoli Dolok Panyabungan
+0.87076	99.56189	44	Other places	RSUD panyabungan	Mandailing Natal
+0.87076	99.56189	44	Other places	Smpn 2 Panyabungan Timur Mandailing Natal	Mandailing Natal
+0.87076	99.56189	47	Other places	Penyambungan mandailing natal	Penyabungan Mandailing Natal
+0.87076	99.56189	50	Other places	Aek siayu sikedang	sikedang
+0.87076	99.56189	50	Other places	Dinas Perpustakaan dan Kearsipan Kab. Mandailing Natal	Mandailing Natal
+0.87076	99.56189	51	Car and motorbike	Cahaya MOTOR	JL sukaramai, Aek galoga , panyabungan, Kec panyabungan, Kab
+0.87076	99.56189	53	Other places	Hutatonga Angin-barat baru	jl.jabarat
+0.87076	99.56189	53	Other places	Mnc Trijaya Mandailing Natal	Mandailing Natal
+0.87076	99.56189	53	Other places	Pasonang Sonang Roha Nialak	Mandailing Natal
+0.87076	99.56189	53	Other places	dinas kesehatan kabupaten mandailing natal	Mandailing Natal
+0.87088	99.53696	40	Other places	Adian Jior	
+0.87109	99.56167	20	Government office	Uptd Pelayanan Sosial Anak Padangsidimpuan - Panyabungan Wilayah Panya	Jl. Merdeka No.143
+0.87205	99.56145	5	Hospital	Rumah Sakit Permata Madina	Jl. Merdeka No.155
+0.87207	99.56158	6	Cafe	Warkop Manchester United	Jl. Merdeka
+0.87227	99.55224	52	Other places	Jamur Tiram Mandailing	https://maps.app.goo.gl/oyehjgqSKiuehffK9
+0.87239	99.56162	28	Other places	Rsu Permata Madina Panyabungan	Jl. Williem iskandar
+0.87250	99.56166	54	Car and motorbike	Bengkel Dinamo Angkola Jaya	Mandailing Natal
+0.87366	99.56157	29	Mosque	Masjid Al Muttaqin	Mandailing Natal
+0.87369	99.52023	18	Restaurant	Rm Jembatan Tabargot	Gunung Manaon Huta Bargot
+0.87397	99.51373	53	Other places	SDN 120 Hutabargot	Unnamed Road
+0.87402	99.56174	44	Cafe	Sopo Ijuk	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.25
+0.87469	99.50083	32	Cafe	lopo soto bg lubis	Unnamed Road
+0.87476	99.56167	8	Shop	Madina Ponsel	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.87510	99.56169	57	Other places	Sinar Las	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.25
+0.87585	99.56168	19	Restaurant	Namiroh	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan
+0.87648	99.56222	8	Shop	Madina screen printing & clothing	Mandailing Natal
+0.87680	99.56378	26	Mosque	Mesjid Harun Zein	Mandailing Natal
+0.87707	99.56399	2	Hotel	Cahaya Hotel Panyabungan	Jalan Lintas Timur Gng.Tua
+0.87729	99.56155	26	Mosque	Masjid Anas Al-Muhajirin	Mandailing Natal
+0.87753	99.53582	34	School	SD Negeri 092 Pagaran Tonga	Jl. Willem Iskander
+0.87787	99.56145	6	Cafe	Lopo Kopi MIRNA	Jl. Merdeka
+0.87898	99.56145	16	Travel	Terminal ALS Ladang Sari Panyabungan Mandailing Natal	Mandailing Natal
+0.87900	99.56170	66	Other places	Baba Music Studio	Mandailing Natal
+0.87955	99.55853	42	Other places	Madrasah Tafhimul Quran Abroni	Jl. H. Abroni Nasution
+0.87977	99.56093	32	Restaurant	Rumah Makan Angin Berhembus	Jalan Lintas Medan-Padang, Panyabungan
+0.88081	99.56086	18	School	Pondok pesantren Musthafa wiyah	Purba baru
+0.88081	99.56086	38	School	Stainmadina	Jalan Prof. Dr. Andi Hakim Nasution
+0.88237	99.56140	5	School	SMP Muhammadiyah 31 Panyabungan	Jl. Trans Sumatera Bukittinggi - Padang Sidempuan No.25
+0.88312	99.55823	49	Other places	Simpang Tiga Desa Iparbondar	Jl. H.M Siddik Nasution
+0.88345	99.56059	24	Hotel	Simpang Iparbondar	W Trans - Sumatra Hwy
+0.88523	99.56194	22	Mosque	Masjid An-Nur Gunung Tua Julu	Mandailing Natal
+0.88685	99.56020	22	School	Fatimah Ummi Najiah	Kantor Pusat : Jl. Lintas Medan - Padang KM.62 Desa Jambur P
+0.88942	99.53933	57	Other places	Mandailing Tabagsel	Mandailing Natal
+0.88965	99.55756	10	School	STIKes Namira Madina	Jl. Bhayangkara Raya No.125
+0.88972	99.55759	47	Other places	Namira husada madina panyabungan	panyabungan
+0.89000	99.51099	39	Other places	Bangun Sejati, Huta Bargot, Mandailing Natal	Siabu
+0.89068	99.55624	29	Restaurant	RM Porang	Bts. Tapanuli Sel. 1-JEMBATAN Merah
+0.89144	99.51884	17	Government office	Kua Kecamatan Hutabargot	Jalan Syekh Tabangun, Bangun Sejati, Huta Bargot, Kabupaten
+0.89437	99.55291	53	Other places	Kolam Renang Madina	Mandailing Natal
+0.89626	99.54485	14	Travel	Manyabar, Panyabungan, Mandailing, Sumatera	Manyabar, Panyabungan, Mandailing, Sumatera
+0.89700	99.51800	38	Other places	Binanga, Huta Bargot, Mandailing Natal	Siabu
+0.89762	99.55049	25	Government office	Unit Laka Lantas Mandailing Natal	Bts. Tapanuli Sel. 1-JEMBATAN Merah
+0.89899	99.54868	13	Cafe	NITE CAFE	Mandailing Natal
+0.89954	99.54783	-3	Gas station	Pertamina	Sarak Matua Panyabungan
+0.89960	99.54739	-9	Gas station	SPBU mompang	Mandailing Natal
+0.89979	99.54663	14	School	Smk Kesehatan Armina Madina Panyabungan	Panyabungan
+0.89980	99.55054	29	School	Sma Negeri 1 Siabu	Mandailing Natal

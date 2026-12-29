@@ -1,0 +1,520 @@
+-7.60004	112.10658	7	Park	Kolam Renang Sono Tirto	Unnamed Road, Pelem
+-7.60004	112.11536	38	Restaurant	Bakso Kikil Pak Man	Jl. Brigjen Katamso No.11
+-7.60005	112.11400	41	Other places	Braan Bus Interchange	Nganjuk
+-7.60006	112.10426	11	Shop	Ratu Irfani Kertosono	Jl. Ahmad Yani No.132
+-7.60011	112.11340	8	Restaurant	Agen Tahu Takwa & Tahu Putih Pong Asli Poo	komplek pertokoan
+-7.60012	112.11259	4	Gas station	SPBU Pertamina	Jl. Purwosari-Kediri
+-7.60016	112.10735	63	Other places	KSP Tunas Artha Mandiri	Jl. Kusuma Bangsa No.9
+-7.60018	112.11371	26	Cafe	Pusat Oleh-oleh Kertosono	Nganjuk
+-7.60019	112.10065	36	Shop	Ex. Studio Musik April	Jl. Alpukat No.3 No.7
+-7.60020	112.11474	13	Cafe	Wande Jawi	Unnamed Road
+-7.60023	112.10409	28	Bank	PNM Ulamm	Jl. Ahmad Yani No.134
+-7.60026	112.10330	33	Government office	Gedung Pertemuan Kertosono	Jl. Gotong Royong
+-7.60028	112.15067	20	Clinic	Restu optik	Jombang
+-7.60031	112.10342	47	Other places	Green Kertosono Residence	Nganjuk
+-7.60037	112.10788	17	School	Smp 2 Kertosono	Nganjuk
+-7.60058	112.10437	9	Park	Taman Air Mancur Kertosono ꦏꦼꦂꦠꦺꦴꦱꦺꦴꦤꦺꦴ	Jalan Ahmad Yani Pelem Kec. Kertosono
+-7.60058	112.11304	25	Mosque	Masjid Agung	Jalan Panglima Sudirman
+-7.60058	112.11304	49	Other places	Allun-Alun Kota Kediri	Jalan Panglima Sudirman
+-7.60063	112.10469	10	Park	Kuto Kertosono	Jl A Yani
+-7.60067	112.11211	6	School	STAI Badrus Sholeh	Jalan Raya, No 86
+-7.60069	112.10389	25	School	Tk Panca Murni Al Usman	Jalan Panglima Sudirman 1
+-7.60072	112.10054	40	Other places	PLN Rayon Kertosono	Jl. Panglima Sudirman
+-7.60072	112.11343	14	Shop	Pusat Oleh Oleh Tahu POO	Jl. Yos Sudarso 36
+-7.60074	112.11276	35	Car and motorbike	Bengkel Mobil Kertosono "HD26 Garage"	gang 6, Tembarak, Kec. Kertosono, Kabupaten Nganjuk, Jawa Ti
+-7.60081	112.10275	49	Other places	PDAM Kertosono ꦏꦼꦂꦠꦺꦴꦱꦺꦴꦤꦺꦴ	Jl. Panglima Sudirman No.1A
+-7.60083	112.10081	23	Travel	Rosalia Indah PO	Jalan Panglima Sudirman 14A
+-7.60084	112.10158	3	Minimarket	Tsamaniya Minimarket	Jl. Panglima Sudirman No.142
+-7.60086	112.10161	34	Restaurant	Warung Tenda Bang Jack	Jl. Panglima Sudirman No.142
+-7.60086	112.10360	7	Cafe	Kedai Kopi Bangjo Mbah Marto	Jl. Ahmad Yani No.152
+-7.60090	112.11280	42	Minimarket	Agra Store	Jl. Panglima Sudirman
+-7.60094	112.10454	36	Restaurant	Nasi Pecel Tumpang Pak Djan	Jl. Kusuma Bangsa
+-7.60094	112.11300	43	Other places	Pos Polisi Mengkreng	Jalan Raya Nganjuk Surabaya
+-7.60095	112.10496	33	Other places	Ramayana Jaya Plafon Pvc	Jl. Kusuma Bangsa No.5
+-7.60109	112.14790	44	Restaurant	Alina Pizza	Dusun, Jayan
+-7.60109	112.18044	22	Hotel	PPTQ Hidata	PPTQ HIDATA, Kompleks Masjid AL-FALAH, Dsn. Gempolan, Ds. Ge
+-7.60112	112.10541	60	Other places	Ranting NU Pelem Kertosono	Jl. Kusuma Bangsa No.11
+-7.60113	112.10061	34	Other places	Stadion Kertosono	Tembarak Kertosono
+-7.60120	112.10800	47	Other places	SMK Negeri 1 Kertosono	Jl. Langsep No.24
+-7.60120	112.10800	5	School	SMK Negeri 1 Kertosono	Jl. Langsep No.24
+-7.60128	112.10983	48	Other places	Jembatan Brantas Baru Kertosono	Jl. Panglima Besar Sudirman
+-7.60131	112.10394	37	Travel	Lampu Lalu Lintas Kertosono	sumber
+-7.60134	112.10439	22	Travel	Sedot WC Kertosono Nganjuk Termurah No. 1	Sedot WC Nganjuk - 081361070048
+-7.60135	112.10706	34	School	Smeksaker	Jalan Langsep 24
+-7.60140	112.10696	38	Restaurant	Lapak 64	Jl. Kusuma Bangsa, RT.01/RW.06
+-7.60144	112.10386	3	Hospital	Klinik Mitra Husada	Jl. Imam Bonjol
+-7.60149	112.11281	33	Cafe	Warkop Timbangan	Nganjuk
+-7.60164	112.10555	15	Restaurant	Perempatan Kertosono	Nganjuk
+-7.60165	112.10479	3	Hotel	Hotel Shinta	Jl. Panglima Sudirman No.01
+-7.60174	112.10476	11	Hotel	Hotel Shinta 2	Jalan Panglima Sudirman 01
+-7.60193	112.17471	47	Shop	Shaqueella store	Dsn. Balongkebek RT:004/RW:002
+-7.60201	112.15082	58	Other places	Lapangan Sepak Bola Desa Barongsawahan	Jombang
+-7.60205	112.15044	1	School	SD Negeri Barongsawahan 1	Jl. Raya Sumberagung No. 06 Dsn. Jayan Ds. Barongsawahan Kec
+-7.60219	112.10742	-10	Indomaret	Indomaret	Jalan Wilis
+-7.60219	112.18031	57	Other places	Teman.scaleup Agency Sosial Media Manajemen	Ds. Mejoyolosari RT 4 RW 1
+-7.60221	112.11313	64	Other places	Balqis Beauty Salon & Spa	Jalan Panglima Sudirman 100
+-7.60278	112.11082	40	Other places	MauQuta cbg.Kediri	jl.kertosono - kediri Gg.sawo Rt 06 / Rw 04 .mekikis - Puwoa
+-7.60297	112.17999	5	Shop	istanakasurjombang	dusun Siwalan desa Mejoyolosari kec Gudo\n
+-7.60298	112.10326	35	Restaurant	Warung Pecel Tumpang Bu Dewi	Jl. Imam Bonjol
+-7.60300	112.11100	55	Other places	Omah Service Komputer	Jl. Sawo No.131 Ds
+-7.60306	112.14755	70	Other places	Bumi Berkah UD	Jalan Jayan Barong Sawahan
+-7.60311	112.17593	66	Other places	Kreasi AI	dsn. balongkebek, DS. Gempol Legundi
+-7.60336	112.10322	66	Other places	Kavin Anugrah percetakan	Jalan Imam Bonjol 32
+-7.60336	112.11551	29	Restaurant	Pusat Tahu Kediri	Jalan Yos Sudarso 194
+-7.60338	112.10309	2	Hospital	Klinik Nafira	Jl. Imam Bonjol
+-7.60377	112.10170	53	Other places	HDRI Indonesia	Jalan Imam Bonjol 84
+-7.60396	112.17958	52	Other places	Meubel Barokah Jombang	jl raya 99 gudo
+-7.60397	112.10283	3	School	SMK Taruna Bakti	Nganjuk
+-7.60400	112.10290	28	Shop	Alesia Konveksi	Jalan Imam Bonjol 36
+-7.60400	112.11828	37	Bank	BPR Tanjung Tani. PT	Jalan Raya Purwoasri 48
+-7.60403	112.10458	29	Cafe	B'like Ajuku	Jalan Tembarak Gang. 2 No
+-7.60404	112.10480	29	Other places	Unik Gimbal Art Merch	22, Jl. Imam Bonjol No.22
+-7.60449	112.10266	63	Other places	Jancok Story	Jalan Imam Bonjol 2
+-7.60449	112.10275	38	Shop	Sas Cell	Nganjuk
+-7.60456	112.16987	15	Shop	Bok ayam damar	Jombang
+-7.60466	112.10275	33	Other places	Tembarak kertosono	Jalan Imam Bonjol 55
+-7.60487	112.14799	28	Restaurant	Bakso Cak Kholil	Jl. Dsn. Sawahan, RT.2/RW.5
+-7.60504	112.10236	5	Restaurant	Mie Ndower Kertosono	Jl. Imam Bonjol No.50
+-7.60527	112.17538	23	School	SDN Gempollegundi Gudo	Jombang
+-7.60530	112.10033	31	Mosque	Musholla - Langgar Tombo Ati	Jalan Werkudoro 49
+-7.60559	112.10136	7	Shop	Devote Garment dan Konveksi	Jalan Imam Bonjol 21
+-7.60566	112.14879	35	Mosque	Musholla Al Muhajirin	Jombang
+-7.60572	112.12008	31	Car and motorbike	Nuno Bengkel	Dsn kemendung, RT.01/RW.01
+-7.60619	112.16276	38	Beauty and barber	Afindar Barbershop	
+-7.60634	112.11884	53	Beauty and barber	SR12 Herbal Skincare Kediri	Jalan Raya Porwoasri 15
+-7.60651	112.14857	64	Car and motorbike	urep motor	Jombang
+-7.60658	112.12192	43	Other places	Kampung Kemendung Momy Kitchen	Jl. Lurah Abu Bakar No.01, RT.01/RW.01
+-7.60677	112.18649	18	Hotel	Mejoyo City Gudo Jombang	Gudo
+-7.60711	112.10287	42	Health	Klinik Mitra Kertosono	Jalan Imam Bonjol 2
+-7.60723	112.10174	7	School	SD Negeri 1 Tembarak	Jalan Imam Bonjol
+-7.60723	112.18777	8	School	SD Negeri Mejoyolosari	Dusun Mejoyolosari, Gudo
+-7.60753	112.17827	42	Other places	Smpn 2 Gudo	Ds.gempol legundi
+-7.60811	112.10114	4	Restaurant	Rocket Chicken Kertosono 2	Jl. Imam Bonjol-Kertosono No.90
+-7.60820	112.12170	8	Restaurant	Warung pojok Sukarmi	Jalan Merjoyo RT. 003 RW. 009
+-7.60825	112.12161	28	Beauty and barber	Rohma Beautycare NASA	Jalan Merjoyo, RT.003/RW.009
+-7.60832	112.15686	44	Shop	Flow decoration jombang	Jombang
+-7.60856	112.15832	15	Government office	SDN Jantiganggong, Kec. Perak - Jombang	Dusun Janti, Desa Jantiganggong, kecamatan Perak
+-7.60856	112.15832	16	Restaurant	Warung Pak To	Barmanik, Jantiganggong, Kecamatan Perak
+-7.60882	112.11333	69	Other places	Sedot Wc Termurah Wa/Telep No. 085855098908	Kediri Kabupaten
+-7.60895	112.10052	21	Hotel	Perumahan Tembarak Permai	Perumahan Tembarak Permai No.7 blok A
+-7.60974	112.15845	29	Shop	ANDRA AC	Jatiganggong, Perak, Jombang
+-7.60986	112.18580	48	Beauty and barber	Sandal Kulit Jombang	Dsn Mejoyo RT/ RW: 04, RW.02
+-7.60988	112.15799	50	Other places	Bibit Lele Jombang	Jl.Sendiri,Ds.Jantiganggong,Kec.Perak,Kab.Jombang
+-7.60996	112.17825	64	Other places	Terapi Saraf Kejepit	Jombang
+-7.61000	112.11375	28	Restaurant	Ngoro - Jombang	Ngoro
+-7.61008	112.16946	57	Other places	Dsn. Pilang	Jombang Regency
+-7.61024	112.19245	9	School	SD Negeri 02 Krembangan	Dusun Krembangan 34, Gudo
+-7.61031	112.13671	26	Cafe	Warung Komedy	Jombang
+-7.61041	112.10033	5	Cafe	Angkringan Kunikmati	Jalan Tembarak 122
+-7.61046	112.10053	36	Restaurant	Bakso Pak No Solo	Jl. Ngronggot-Kertosono, RT.1/RW.8
+-7.61047	112.10139	27	School	Sekolah Tinggi Agama Islam Miftahul Ula (STAIM) Nganjuk	nglwak
+-7.61069	112.19303	33	Other places	Rush Audio Studio Rekaman	Jombang
+-7.61076	112.15947	11	Restaurant	Dapur Maiia	Janti 02 No.02
+-7.61078	112.19278	1	Shop	Istanakasurku	Dsn siwalan desa Mejoyolosari Perempatan balai desa krembang
+-7.61146	112.10043	12	Church	GPdI Tembarak	Tembarak XI
+-7.61156	112.15530	28	Mosque	Masjid Al Hikmah Ngasinan	Masjid AL Hikmah
+-7.61159	112.19729	2	School	MTSS Wahid Hasyim Krembangan	Jl. Raya Krembangan
+-7.61170	112.17798	26	Cafe	Pojok coffee story	lapangan ds plumbon gambang
+-7.61194	112.19712	9	Government office	Balai Desa Krembangan	Area Sawah/Kebun Krembangan Gudo
+-7.61223	112.17929	30	Mosque	Mushollah at taqwa dusun Gambang kec. Gudo kab. Jombang by ustadz yoko	dusun gambang desa plumbon gambang kecamatan gudo kabupaten
+-7.61242	112.19306	39	Shop	Pratama Blangkon	Jombang
+-7.61257	112.15820	43	Other places	cb lewo auto garage	Jl. Dusun Ngasinan
+-7.61285	112.19649	25	Shop	pusat kasur murah jombang	jl raya no 120-122 Gudo Jombang
+-7.61285	112.19649	34	Other places	Ma'ali KUBAH	Jalan Raya Gudo-Jombang 5
+-7.61285	112.19649	46	Other places	Wijaya Furniture Jombang 2	Jl raya No 122, gudo, jombang
+-7.61285	112.19649	65	Other places	Kebun Organik	Dsn pesantren. Ds Krembangan
+-7.61286	112.19305	30	Restaurant	Ayam Panggang Siwalan	Jalan
+-7.61306	112.17746	8	Shop	Pengrajin Manik-Manik Anggun	Jalan Raya, RT.06/RW.02
+-7.61346	112.19329	34	Cafe	warung kopi jowo	Jalan
+-7.61351	112.18740	7	Cafe	Warung Catur's	Jl. Keturus - Kepuh
+-7.61378	112.10766	35	Car and motorbike	Bengkel Mobil Kertosono "HD26 Garage"	gang 6, Tembarak, Kec. Kertosono, Kabupaten Nganjuk, Jawa Ti
+-7.61393	112.10710	29	School	Pramuka MAN 1 Nganjuk	Nglawak Kertosono
+-7.61395	112.19536	7	Shop	Tazman Cell	Jl. Raya Gudo-Jombang, RT.08/RW.04
+-7.61400	112.10740	45	Car and motorbike	Bengkel mobil matic & injeksi	gang 6, Tembarak, Kec. Kertosono, Kabupaten Nganjuk, Jawa Ti
+-7.61416	112.19628	27	Mosque	Masjid Baitul Huda	Jombang
+-7.61439	112.17716	16	School	SD Negeri Plumbongambang 1 Kec. Gudo Kab. Jombang	Jl. Raya Plumbongambang Kecamatan Gudo
+-7.61452	112.19443	70	Other places	Murah Furniture Jombang	Jl. Krembangan - Mejoyolosari No. 05, Area Sawah / Kebun, Kr
+-7.61456	112.13118	27	Shop	Merdeka Jok & Meubel	jalan raya mbangi kempleng desa karangpakis
+-7.61467	112.19463	27	Mosque	Masjd Al-Muttaqin	Dsn Surak, Ds Pesanggrahan, Kec. Gudo
+-7.61486	112.17667	39	Other places	Puskesmas Plumbon Gambang	Jombang
+-7.61495	112.17659	16	Government office	Balai Desa Plumbon Gambang	Ds Plumbon Gambang Gudo
+-7.61497	112.19991	30	Cafe	Griya Dewi Kumbi	Jl. Krembangan-Sepanyul No.228
+-7.61534	112.17675	24	School	SD Negeri Plumbon Gambang	Jl. Raya Plumbon Gambang
+-7.61534	112.17675	5	School	SD Negeri Plumbon Gambang	Jl. Raya Plumbon Gambang
+-7.61534	112.17691	52	Other places	Kampung Manik Kaca "KMC" Jombang	Desa Plumbon Gambang Kec. Gudo
+-7.61550	112.17687	-22	Indomaret	Indomaret Plumbon Gambang	Jalan Raya Gudo 292
+-7.61600	112.17693	10	Shop	Griyo Sandal (Azizah)	Jl. Totok Kerot No.73
+-7.61610	112.17557	44	Shop	Home Wifi	Rt:02/03 Dsn.Pojok, Ds
+-7.61613	112.17590	32	Cafe	Podhomoro Coffee	Jombang
+-7.61615	112.19357	14	Shop	MJ Property	jalan raya jogoroto-peterongan
+-7.61615	112.19357	27	Shop	Naura Store	DS. Janti RT/RW : 03/05 Jogoroto - Jombang
+-7.61615	112.19357	4	School	Smkn Wonosalam	pucang rejo,wonosalam, jombang, jatim
+-7.61615	112.19357	62	Other places	Wonosalam Wonderful Mountain	Jombang
+-7.61620	112.17560	43	Other places	Smkn Gudo Jombang	Gudo
+-7.61631	112.10644	15	Shop	Rumah Gorden	Jalan Raya Kediri-Kertosono 32
+-7.61640	112.14810	39	Other places	balai desa dawuhan	Dawuhan
+-7.61667	112.18300	52	Other places	Tratto dal Lupo FCI	Via Cantonale 28
+-7.61713	112.17542	7	Sport	Kolam Pancing Pojok Kampung	Jl. Totok Kerot No.73
+-7.61716	112.17704	9	School	SD Negeri Wangkal Kepuh	Dusun Wangkalkepuh, Gudo
+-7.61725	112.17632	7	Shop	Fotocopy Quantum	Jl. Raya Plumbon Gambang
+-7.61736	112.10843	17	Government office	Kantor Desa Muneng	Kediri
+-7.61745	112.14371	5	School	MTs Darul Muta'allimin	Jl. Raya
+-7.61791	112.19386	40	Sport	Mahesa Pancing	Unnamed Road
+-7.61880	112.10111	27	Restaurant	Warung Mewah	Jl. Abdul Karim, RT.001/RW.004
+-7.61891	112.10142	31	Mosque	Mushola Al Hikmah	Nganjuk
+-7.61952	112.14822	53	Other places	Yongki Bird Farm	Desa Dawuhan RT 003 RW 003
+-7.62019	112.14817	37	Restaurant	Sayur dawuhan	Dawuhan
+-7.62059	112.13779	44	Other places	Lanyard & Id Card Luniaz Kreatif	SABLON DTF PERCETAKAN BANNER LUNIAZ DIGITAL PRINTING WOROMAR
+-7.62080	112.12663	35	Mosque	Masjid At Taqwa Sumber	Jl. Raya Kempleng - Bangi
+-7.62102	112.14714	37	Restaurant	Warung Mi Dan Nasi Goreng P. Sakim	Dawuhan
+-7.62216	112.14675	23	Mosque	Masjid Al-Firdaus Bangi Kecamatan Purwoasri	Jl.Masjid Al-Firdaus
+-7.62242	112.10422	6	School	SD Negeri Muneng 1	Jl. Kediri-Kertosono
+-7.62247	112.14260	29	Shop	Jilbab Vista Bellyo	desa woromarto,Rt01 Rw02
+-7.62263	112.14342	50	Car and motorbike	Ribas Custom	Woromarto
+-7.62275	112.10433	29	Other places	Kolam Renang Tirta Kusuma	Jl. Kertosono-Kediri
+-7.62292	112.17378	20	Shop	SERVICE AC MOBIL & ac rumah Sojho Electrindo	Jombang
+-7.62306	112.19006	32	Other places	SAM Interiors Jombang	Jombang
+-7.62322	112.17620	6	School	Pagar Nusa Gudo Jombang	Dusun Kasemen, No.50 Desa Wangkalkepuh, Kecamatan Gudo, Kabu
+-7.62407	112.17577	35	Other places	Desa Wangkal Kepuh	
+-7.62422	112.19732	43	Shop	Glass Beads	JL. Raya Gambang, Gudo
+-7.62423	112.19639	33	Mosque	Masjid Al Barokah	Kepuh, Gudo
+-7.62447	112.19665	30	Shop	Muda Jaya Toko	JL. Raya Gudo, No. 116, Gudo
+-7.62458	112.19662	9	Shop	Kencana Baru Toko Mas	St Psr 15
+-7.62479	112.13797	39	Other places	Global Solusindo Bangi	Dsn. Bangi RT. 03 RW. 06 Ds. Woromarto Kec. Purwoasri Kab. K
+-7.62488	112.15604	8	School	SD Negeri Kempleng 1	Jl. Balai Desa Kempleng No.178
+-7.62530	112.14417	7	Shop	Kharisma Cell	Jalan Raya Bangi No. 212, Bangi, Woromarto, Pirwoasri
+-7.62553	112.14418	6	Restaurant	Ayam Panggang Bangi	Raya Perempatan Bangi, RT.02/RW.07
+-7.62555	112.19099	12	Church	Gereja Gspdi Pesanggrahan Gudo Jombang	Jalan Pesanggrahan 39
+-7.62578	112.17815	4	Gas station	Pom Mini Woro	Jombang
+-7.62602	112.16898	20	Pharmacy	Apotek Rejo Sehat Borolor Sumberjo Purwoasri Kediri	dusun Borolor desa Sumberjo kec purwoasri
+-7.62604	112.19140	7	Shop	CV Makmur Keramindo	Jl. Pesanggrahan Gudo, RT.01/RW.01
+-7.62629	112.17854	8	Restaurant	Ayam Panggang Bu Sih	Unnamed Road
+-7.62647	112.19138	40	Other places	Balai Desa Pesanggrahan Gudo	Jombang
+-7.62673	112.19132	12	Place of worship	Klenteng Gudo	Jalan Raya Gudo 35
+-7.62717	112.19019	6	School	SMA A Wahid Hasyim 4 Gudo	JL.RAYA 8 GUDO
+-7.62725	112.17348	7	Restaurant	Rujak cingur semen gudo	Jln raya semen - gudo
+-7.62734	112.19164	43	Other places	Klenteng Hong San Kiong	Jalan Raya Gudo - Blimbing 156
+-7.62737	112.19328	30	Restaurant	Bakso SAEMO	Jl. Raya Gudo, RT.01/RW.01
+-7.62737	112.19353	14	Restaurant	Bakso Kraton 2	Jalan Raya Gudo
+-7.62743	112.14497	37	Shop	Seger Pring Pasar Bangi	Pasar
+-7.62746	112.19221	7	School	UPTD Pendidikan Kecamatan Gudo	Jl. Raya Jatikalen
+-7.62751	112.19240	25	Church	GPDI GUDO	Jl. Raya Gudo
+-7.62755	112.19560	26	Shop	Sinar Utama Cell	Jl. Raya Gudo - Blimbing No.1688
+-7.62761	112.19058	33	Other places	Ma'ali KUBAH	Jalan Raya Gudo-Jombang 5
+-7.62761	112.19152	34	Cafe	Kedai Kopi Gudo	Jl. Raya Wangka- Gudo No.15
+-7.62774	112.19550	8	Mosque	Masjid At Taqwa	Jl. Raya Gudo - Blimbing
+-7.62785	112.18172	41	Other places	Desa Wangkal Kepuh	Jombang
+-7.62788	112.19360	8	School	SD Negeri Pesanggrahan Gudo	Jalan Pesanggrahan
+-7.62795	112.10385	70	Other places	PT. Japfa Comfeed Indonesia Tbk. Farm Unit 23 Hatchery Kediri	Nganjuk
+-7.62796	112.18671	14	School	Sanggar Genius Bunda Arofah Gudo Jombang	Bumiarjo, Gudo
+-7.62797	112.19730	30	Cafe	Supernet	Jl. Raya Gudo - Blimbing No.85
+-7.62805	112.18053	36	Hotel	Wangkao	Jombang
+-7.62819	112.18701	7	Restaurant	Ayam Geprek & Juice Buah Nona	Jl. Raya Gudo - Blimbing No.154
+-7.62821	112.19006	-3	Indomaret	Indomaret Gudo	Jl. Raya Wangka- Gudo
+-7.62832	112.18845	43	Other places	Smkn Gudo Jombang	Jombang
+-7.62832	112.18845	44	Other places	DEHA Laundry	Dsn.wangkal Ds.Wangkalkepuh Kec.Gudo
+-7.62832	112.18845	50	Other places	Pertanian Jamur Tiram	Dsn. Balongkebek Ds. Gempollegundi Kec. Gudo
+-7.62832	112.18985	24	Restaurant	Temali_Roso	Jombang
+-7.62838	112.18863	29	Other places	Wijaya Furniture Gudo Jombang	Jl. Raya Gudo - Blimbing No.120-122
+-7.62840	112.18886	24	Shop	Outlet Sprei Mebel Broto	JL raya No.112-114
+-7.62847	112.18908	35	Restaurant	Sate Suramadu	Jombang
+-7.62847	112.19001	14	Restaurant	Master Chicken	Jl Raya Gudo
+-7.62852	112.19004	3	Restaurant	Jalan Raya Pasar Gudo	Jalan Raya Pasar Gudo
+-7.62856	112.19037	8	Church	Gereja Bethany Gudo	Jl. Petukangan
+-7.62866	112.16025	35	Shop	Anugerah Garden	purwoasri ds kempleng
+-7.62872	112.14421	14	Shop	Toko Y451N	Jl.Balai Desa, Klampitan, Purwoasri, Kediri, Jawa Timur
+-7.62872	112.17224	47	Other places	Pesantren Gubuk Barokah Blereng	Sumberjo
+-7.62882	112.18710	31	Cafe	Pondok Kopi	Jl. Kademangan Utara No.10
+-7.62893	112.14424	8	Shop	Zulfa Cell	Jl. Balai Desa Kios No
+-7.62894	112.19072	60	Other places	Nesting Advertising	Depan Gereja Bethany, Jl. Petukangan
+-7.62900	112.18658	36	Government office	KUA Kecamatan Gudo	Jl. Raya Gudo - Blimbing No.156
+-7.62902	112.19172	41	Other places	Tukangan Gudo	Tukangan Gudo
+-7.62906	112.19184	17	School	SD Negeri Plumbongambang 1 Kec. Gudo Kab. Jombang	Jl. Raya Plumbongambang Kecamatan Gudo
+-7.62906	112.19184	32	Other places	Toko Bu Nunung	Stan Pasar Gudo - Jombang
+-7.62909	112.19128	5	Restaurant	Warung Lodeh Bapak Supani	Jl. Petukangan No.28
+-7.62941	112.17142	46	Other places	Pusat Terapi dan Ternak Lintah, Kering dan Minyak Lintah - LintahHirud	dusun blereng rt02 rw05 desa sumberjo kec.purwoasri kab.kedi
+-7.62945	112.12054	33	School	SDN Purwodadi 2	Kediri
+-7.62962	112.10301	16	Government office	Balai Desa Purwodadi	Jalan Raya Kediri-Kertosono
+-7.62969	112.18726	27	Other places	SMK Negeri Gudo	Jl. Pawiyatan No.06
+-7.62974	112.18707	37	Shop	Domart Store	Jl. Pawiyatan
+-7.62997	112.16110	54	Other places	Desa Kempleng Purwoasri Kediri	
+-7.62998	112.18645	3	Cafe	warung nilam jamur	Selatan Lapangan
+-7.63015	112.16781	28	Restaurant	Pasar kunjang	Jombang
+-7.63020	112.19205	51	Other places	Kecamatan Gudo	Jombang
+-7.63021	112.19044	66	Other places	Riana WO Jombang	Jl. Petukangan Tengah
+-7.63022	112.14417	4	Government office	Balai Desa Klampitan	Klampitan Jombang Jawa Barat, Jl. Beringin Desa No.184
+-7.63049	112.14429	28	Other places	Puskesmas Sumberjo	Raya Kunjang, Jl. Kertosono No.KM 3
+-7.63053	112.10249	34	Hotel	Ponpes Al Firdaus Tahfidzul Quran	jl mundu rt2 rw4
+-7.63057	112.18725	37	Shop	Pollrace Clothing	Jl. Pawiyatan, RT.06/RW.02
+-7.63138	112.14532	14	Restaurant	Jajanin.aja By Nguliners	JL. BALAI DESA DS. KLAMPITAN
+-7.63191	112.19733	28	Shop	Plaza Grafika Gudo	Jombang
+-7.63216	112.12691	6	Cafe	Mie Bledek Mas TM	Jl. Raya, RT.01/RW.05
+-7.63248	112.19667	61	Other places	Fhida Catering	Jl. Raya Sekaru - Kepuhrejo No.46
+-7.63282	112.13135	2	Hotel	PP Al-Badriyah Al-Hikmah	Jalan Raya 86
+-7.63282	112.13135	27	Other places	IAI Badrus Sholeh	Jalan Raya 86
+-7.63302	112.13122	16	Bank	PT BPR Artha Nugraha	Jalan Raya 124
+-7.63306	112.13101	30	Other places	Bengkel Las & Konstruksi Varia Teknik	Kediri Kabupaten
+-7.63311	112.12682	36	Cafe	En-We Net	Jl. Dipenonegoro
+-7.63311	112.19746	35	Government office	Kantor Kepala Desa Sukopinggir	Jl. Raya Sekaru - Kepuhrejo No.46
+-7.63484	112.13628	37	Mosque	Musholla Miftakhul Jannah	Tugu
+-7.63539	112.12636	24	School	TK Dharma Wanita Bulu	Jl. Diponegoro No.01
+-7.63750	112.12578	72	Other places	Ibrahim jaya abadi	Kediri
+-7.63750	112.12578	9	School	Pondok Pesantren Ahmada Al-Hikmah Purwoasri	Jl. Garuda No. 1
+-7.63751	112.12578	7	Restaurant	Master Chicken	Jalan Raya Ketawang Purwoasri
+-7.63963	112.16477	11	Cafe	Kantin Ceria	Jl. Raya Pakis, RT.01/RW.01
+-7.64091	112.17119	38	Car and motorbike	Anka Poles Kaca	Dusun Julek, Desa Pakis, Kec Kunjang, Kab Kediri
+-7.64100	112.16357	5	Restaurant	Warung Sate & Gule Julek	Jl. Kencono Wungu
+-7.64102	112.17204	8	Shop	Khadafi Cell	Jl. Raya Pakis, RT.10/RW.04
+-7.64122	112.10036	27	Other places	Pondok Pesantren Ahmada Al-Hikmah Mekikis	94R6+H2 Mekikis, Kediri, Jawa Timur
+-7.64122	112.10036	35	Mosque	Musholla Ihsanuddin	Pandansari, Purwoasri, Kediri
+-7.64132	112.17429	37	Restaurant	Warung Lodeh Tengah Malam	Kediri Kabupaten
+-7.64140	112.19504	42	Other places	Juanda International Airport	Jalan Juanda
+-7.64158	112.10052	17	Market	Pasar Purwoasri Kediri	Jl. Raya
+-7.64247	112.10009	38	Restaurant	Warung Mak Ndut	Jl. Purwoasri - Kertosono, RT.04/RW.04
+-7.64348	112.10030	14	School	IAI Badrus Sholeh	Jl. Raya Purwoasri no 86
+-7.64389	112.14333	15	Shop	Kali Towiyah	Kediri Kabupaten
+-7.64426	112.10004	1	School	PP Al Hikmah Induk	Jl. Purwoasri - Kertosono No.86
+-7.64656	112.19969	6	Government office	Balai Desa Bugasur Kedaleman Gudo Jombang Jatim	Desa bugasur kedaleman
+-7.64656	112.19969	8	Travel	Dsn Watesrejo Ds Bugasurkedaleman Gudo Jombang	dsn watesrejo ds bugasurkedaleman gudo
+-7.64666	112.11619	72	Other places	Sari Asri Bordir	Ds Pandansari
+-7.64735	112.15795	6	School	SD Negeri Sidomulyo Purwoasri	Unnamed Road
+-7.64741	112.10001	35	Other places	Stasiun Purwoasri	Kediri Kabupaten
+-7.64756	112.17580	61	Other places	Cengkir Grafika	Kediri Kabupaten
+-7.64801	112.17921	27	Minimarket	Toko Mbak Wit	Jalan Dusun, RT.02/RW.02
+-7.64811	112.11163	14	Cafe	Warung Mbak Anik (Hanny & Vina)	9426+QJ4, Dsn. Jetis, RT.02/RW.05, Pandan, Pandansari, Kec
+-7.64869	112.18077	14	Hotel	Nglerep,kunjang,kediri	Kediri Kabupaten
+-7.64878	112.16058	29	Restaurant	Waroeng SMA	Jl. Kunjang-Jombang
+-7.64892	112.17893	26	Sport	Babadan Tengger Lor	Jl. Wahid Hasyim
+-7.64894	112.12322	23	Shop	TB Artomoro	Pandansari
+-7.64898	112.17896	35	Other places	MWC NU kec kunjang	Jl.bigjen Katamso No.71 kunjang
+-7.64900	112.17895	36	Other places	Alun Alun Dusun Babadan Tenggerlor Kunjang	Dusun Babadan Desa Tengger Lor Kunjang
+-7.64906	112.19195	30	Mosque	Masjid Kanzul Huda	Kunjang
+-7.64907	112.17896	30	Restaurant	Lontong Tahu Mak Yah	Jl. Hasyim Asyari
+-7.64948	112.16678	14	Shop	Sophie Martin Ika Nazila	Sophie Martin Ika Nazila, Plosorejo, RT. 3/2, Kunjang
+-7.64985	112.18348	32	Other places	UD. Karya Nyata	Jalan Dusun Juwet, RT.01/RW.01
+-7.64988	112.10106	27	Bank	Bank BRI Syariah Kediri	Jalan Pahlawan Kusuma Bangsa 2
+-7.65045	112.14935	52	Other places	Jual gorden/selambu kediri	desa klepek kcmtn kunjang kediri
+-7.65060	112.19093	72	Other places	Robil finch	Unnamed Road
+-7.65064	112.10068	4	Cafe	Teman Coffe Wonotengah	Jalan Pahlawan 1
+-7.65086	112.13745	28	Mosque	Masjid Al-Barokah	Belor
+-7.65087	112.13166	6	Restaurant	Ayam Panggang Blawe	Kediri Kabupaten
+-7.65092	112.16727	5	Attraction	Pendopo dusun plosorejo	Jl. Buya Hamka
+-7.65093	112.14835	37	Mosque	Masjid Al-Iman	Kunjang
+-7.65118	112.10133	24	Bank	Bank BRI UNIT Purwoasri	Kediri Kabupaten
+-7.65120	112.11223	27	Mosque	Musholla Al-Ikhlas	Kediri Kabupaten
+-7.65138	112.10989	8	Shop	Yemen Store	Jalan Rambutan RT.02 RW.01
+-7.65149	112.10991	14	Hotel	Rumah Adiba Ulayya Zahra	Dsn. Pandansari Ds. Pandansari
+-7.65158	112.15173	8	Shop	Ita Jaya Gorden	Jl. Kartini, RT.07/RW.02
+-7.65164	112.10262	42	Other places	KUA Purwoasri Kediri	Pelem, Kertosono
+-7.65172	112.12213	2	Restaurant	Rujak Kedungdowo	Jl. Cendrawash
+-7.65195	112.13736	69	Other places	Jasa Pembuatan Website dan Iklan Google Ads	RT. 01 RW. 01 DS. Belor DSN. Belor Kec. Purwoasri
+-7.65199	112.16794	18	Mosque	Masjid Al-Furqon	Kediri Kabupaten
+-7.65223	112.15361	16	Shop	Kali Mbahbun	Kediri Kabupaten
+-7.65225	112.10251	64	Other places	Ma'had Asy-Syakur	Kediri Kabupaten
+-7.65225	112.10252	1	School	MAN 2 Kediri	Jalan Pahlawan 66
+-7.65246	112.10327	5	Mosque	Masjid Jami Purwoasri	Alun - Alun Jombang
+-7.65247	112.15941	26	Restaurant	Lesehan belut Sawah	Kec. Kunjang
+-7.65262	112.10262	9	Pharmacy	Persada II Apotik	Jalan Pahlawan 10
+-7.65276	112.18264	12	Government office	Balai Desa Juwet Kunjang Kediri	Juwet
+-7.65282	112.10301	14	School	MTSN 3 Kediri	Jalan Pahlawan 74
+-7.65289	112.10439	7	Cafe	Warkop Mbah No	Jl. Pahlawan No.28
+-7.65317	112.13928	10	Restaurant	Nasi Tumpang Mak Sumini Belor	Unnamed Road
+-7.65326	112.10374	7	Shop	Toko H Masrur	Jalan Pahlawan No. 9 RT 001/001
+-7.65369	112.14478	14	Sport	omah santri pinggir sawah pesantren kapas kunjang	pesantren, kapas, kunjang
+-7.65389	112.14949	58	Other places	Sasya Rabbit Farm	Unnamed Road
+-7.65403	112.15533	18	Restaurant	Sego Pecel Tumpang Ma'e Hanin	Jl. Yos Sudarso Dsn kunjang lor Rt 04 rw 01 Ds kunjang
+-7.65430	112.15778	-16	Gas station	SPBU 54.641.50 Kunjang	Kediri Kabupaten
+-7.65440	112.10486	57	Other places	SDN Purwoasri 2	Jalan Pahlawan 7
+-7.65441	112.10471	34	Other places	Delta Media Kids	Jalan Pahlawan 23
+-7.65453	112.12896	62	Other places	Pangestu_pro & Fiya Gorden	Kediri Kabupaten
+-7.65463	112.15788	6	School	SD Negeri Kunjang 1	Jl. Soekarno - Hatta No.5
+-7.65470	112.10541	69	Beauty and barber	MILA SALON	Warung Mboyolali, Jalan Pahlawan 19
+-7.65513	112.15282	23	Government office	Makam Desa Kunjang	Kediri Kabupaten
+-7.65548	112.15818	20	Bank	Bank Jatim KK Kunjang	Kediri Kabupaten
+-7.65574	112.16098	26	Restaurant	Kunjang	Jl.Tanjung No.55
+-7.65575	112.15885	52	Beauty and barber	Arjuna barbershop	Kediri Kabupaten
+-7.65606	112.15978	34	Shop	Galery Anyaman Bambu Kepang Bapak Suwanto Tanjung	Jl. Brigjen Katamso No.30
+-7.65609	112.10482	39	Other places	Bri unit ketawang	Ketawang
+-7.65611	112.15681	60	Beauty and barber	HR Salon	Jl. Totok Kerot, RT.01/RW.02
+-7.65615	112.16196	45	Other places	Moga Jaya Furniture & Bengkel Moga Jaya Auto Car	Jalan Raya Kunjang-Bungkul no 89.kecamatan kunjang
+-7.65619	112.15637	49	Other places	kandang kulon pasar	kunjang kidul kunjang
+-7.65622	112.15617	1	Restaurant	Pasar Desa Kunjang	Jalan Raya Plemahan-Kunjang
+-7.65629	112.16042	46	Restaurant	Warung Nasi	Jl. Brigjen Katamso No.57
+-7.65632	112.10727	52	Other places	Prakarya MTsN Purwoasri - Kediri	Jalan Pahlawan Purwoasri
+-7.65633	112.15652	35	Restaurant	Warung Ayam Panggang Ibu Tiwuk	Pasar, Jl. Soekarno - Hatta
+-7.65642	112.16041	48	Other places	Mars Digital Printing and Photo	Jl. Brigjen Katamso No.25
+-7.65652	112.11287	34	Other places	Barra Sablon	Jl. Flamboyan No.351, RT./01/RW.3
+-7.65654	112.16348	27	Cafe	Warung DINI	Kediri Kabupaten
+-7.65665	112.16286	24	Sport	West Gym KediriKab	Kediri Kabupaten
+-7.65669	112.16147	57	Other places	Fifi Loundry	Jl. Brigjen Katamso, RT.02/RW.02
+-7.65672	112.15804	2	School	SMK Tribakti Kunjang	Unnamed Road
+-7.65691	112.16250	34	Other places	MWC NU kec kunjang	Jalan Brigjen Katamso 71
+-7.65713	112.16235	52	Other places	Kecamatan Kunjang	Jalan Brigjen Katamso
+-7.65721	112.15595	4	Restaurant	Toserba Kencana	Jl. Soekarno - Hatta
+-7.65761	112.15121	30	School	SD Negeri Kapas	Kediri Kabupaten
+-7.65761	112.15525	28	Sport	Lapangan Desa Kunjang	Jalan Raya Plemahan-Kunjang
+-7.65772	112.16467	51	Beauty and barber	Rr Risma Rias	Kediri Kabupaten
+-7.65779	112.15556	6	Hospital	Puskesmas Kunjang	Jl. Soekarno - Hatta
+-7.65793	112.10990	2	Shop	TOKO H. Masrur	Jalan Pahlawan 09
+-7.65793	112.10990	49	Other places	Kediri.jawa timur	jl.pahlawan
+-7.65793	112.10990	50	Other places	KUA Kec. Purwoasri	Kediri Kabupaten
+-7.65825	112.16525	36	Shop	Trino Jaya Bonsai	RT.003/RW.009
+-7.65834	112.15485	14	Cafe	Angkringan Cakmo	Jl. Soekarno - Hatta, Kunjang Kidul, Kunjang, Kabupaten Kedi
+-7.65840	112.15483	26	Bank	BRI Unit Kunjang	Jl. Soekarno - Hatta
+-7.65841	112.15502	7	Shop	Pleo babyshop kediri	Kediri Kabupaten
+-7.65845	112.16620	26	Health	Griya Medika Kunjang	Jalan Brigjen Katamso 1
+-7.65852	112.11105	9	Car and motorbike	Yena Motor	Raya wonotengah no1 purwoasri
+-7.65858	112.11083	25	Shop	Kebun bibit rukun tani	Kediri Kabupaten
+-7.65859	112.15411	7	Hospital	Surya Prima Husada	Kediri Kabupaten
+-7.65864	112.15649	18	Cafe	Warkop Omah Wifi Eponsel	Kediri Kabupaten
+-7.65874	112.11112	56	Car and motorbike	V-Tec Car Service	Jl. Pahlawan
+-7.65926	112.11195	21	Government office	Balai Desa Wonotengah	Jl. Pahlawan
+-7.65972	112.10611	42	Other places	Kali Pesing (vattendrag i Indonesien, Jawa Timur)	Kediri Kabupaten
+-7.65985	112.11282	33	Other places	TPQ Daarul Quran	Jl. Pahlawan
+-7.66009	112.16968	40	Other places	Cuci Motor Pink Clean	Dusun Guyangan Desa Kapi Kecamatan Kunjang
+-7.66063	112.11406	13	Minimarket	Tawang Jaya Mbak Yani	Wonotengah
+-7.66063	112.17024	29	Sport	Lapangan Bola mangu	N. Mangu Ds Kapi Kunjang Guyangan Kapi
+-7.66084	112.11406	33	Shop	Wonotengah	Jl. Pahlawan No.82
+-7.66091	112.17176	6	School	UPTD Pendidikan TK Dan SD Kunjang	Jalan Brigjen Katamso
+-7.66098	112.17204	28	Restaurant	Warung Dapur Ndeso	Jl. Kunjang - Badas, RT.01/RW.01
+-7.66102	112.17211	63	Beauty and barber	Green Salon	Jl. Kunjang - Badas, RT.01/RW.01
+-7.66107	112.18583	33	Mosque	Masjid Baitur Rohim	Prayungan
+-7.66110	112.11453	49	Other places	Delta Media Computer	Jl. Pahlawan No, Jl. Pahlawan No.23 23, RT.01/RW.06
+-7.66117	112.12918	32	Shop	Galeri Umi Niswah	Ketawang
+-7.66132	112.12810	14	School	Griya Arrazaq Study	desa pujomarto Rt 002 Rw 003
+-7.66187	112.12960	22	Shop	Produsen Dekorasi Tenda Pesta	Dusun blawe wetan,rt.04 rw.02,desa blawe
+-7.66204	112.10812	22	Restaurant	Kedai Froz Indonesia	Jalan Raya 23
+-7.66204	112.10812	26	Shop	Dahananta	Jalan Raya 23
+-7.66204	112.10812	6	Restaurant	Ayam Panggang Kediri	Jalan Raya 23
+-7.66208	112.11816	36	Car and motorbike	NR Wash	Kediri
+-7.66227	112.11619	16	Bank	Bank BRI UNIT Ketawang	Desa Ketawang
+-7.66248	112.11674	14	Shop	BONAFIDMART Ketawang	Jl. Pahlawan 121 Ketawang
+-7.66254	112.11687	19	School	PP Tahfidhul Qur'an Al hikmah Purwoasri Kediri	Purwoasri Kediri Jatim
+-7.66254	112.11687	27	Other places	Institut Agama Islam Badrus Sholeh	Jl. Purwoasri No. 86 Purwoasri Kediri
+-7.66254	112.11687	43	Restaurant	Sate Gule Brawijaya Kediri	klutuk kempleng Purwoasri kediri
+-7.66268	112.15171	34	Restaurant	Warung Sate Mbok Jas	Jl. Totok Kerot, RT.01/RW.06
+-7.66282	112.11768	32	Other places	Pasar Legi Ketawang	Jl. Pahlawan No.121
+-7.66313	112.11662	27	Cafe	Warung Wifi ANSOR	Jl. Pahlawan
+-7.66313	112.11662	65	Other places	MWC NU Purwoasri	Jl. Pahlawan
+-7.66416	112.11691	20	Car and motorbike	Emte Accu	Jalan Kawi 43
+-7.66425	112.11774	27	School	SDN Ketawang 1	Jalan Pahlawan
+-7.66509	112.11899	26	Other places	SMAN 1 Purwoasri	Jln. Pahlawan Desa Ketawang Kecamatan Purwoasri
+-7.66530	112.11816	26	Sport	Lapangan desa ketawang	Kediri
+-7.66594	112.14979	19	Restaurant	Kedai Es Tengah Sawah Kunjang	Jl. Plemahan-Kunjang
+-7.66661	112.11050	39	Other places	Omah Santri Ngisor Pring Kudu Jantok Purwoasri Kediri 64154	Omah Ngisor Pring Kudu
+-7.66704	112.18382	22	School	PAUD Bhakti NUSA	Kediri Kabupaten
+-7.66704	112.18382	38	Other places	SMP GUPPI Kunjang	857W+3VF, Prayungan, Kuwik, Kec. Kunjang, Kabupaten Kediri
+-7.66707	112.18387	71	Other places	Mbak Likah	Desa Wonorejo Kec.Kunjang Kab.Kediri Jawa Timur
+-7.66715	112.18384	25	Shop	Ayam Panggang Mak Ti Balong Jeruk	Jln. Embong Lor, DS Balong Jeruk, Kec Kunjang, Kab Kediri
+-7.66715	112.18384	28	Church	Gereja Kristen Jawi Wetan	Ds Sindurejo Kunjang
+-7.66715	112.18384	29	Travel	Raden Pulsa - Balongjeruk	Kunjang, Kediri Kabupaten, Indonesia
+-7.66715	112.18384	52	Other places	Cars Elevator Lift Mobil	Tambakrejo, Wonorejo, Kunjang, Kediri
+-7.66716	112.18383	39	Restaurant	Therapy hidroponik	Kediri Kabupaten
+-7.66751	112.11905	29	Other places	PT. Surya Inti Beton	Jalan Raya 124
+-7.66801	112.11874	32	Other places	Yasin Meubel	Jl. Raya Mojokerep, RT.1/RW.1
+-7.66817	112.13124	32	Government office	Kuburan Gondang	Plemahan
+-7.66819	112.18518	46	Beauty and barber	Barbershop Andre	Kunjang
+-7.66825	112.14868	19	Restaurant	𝕬𝖓𝖌𝖐𝖗𝖎𝖓𝖌𝖆𝖓 𝖍𝖎𝖑𝖆𝖑𝖔𝖘𝖑𝖔_3405	jl raya Bogo Kunjang rt08 rw01 desa mojoayu\nkecamatan pelem
+-7.66870	112.11971	21	Cafe	Bakso SR2	Jalan Raya
+-7.66870	112.18634	21	Government office	Balai Desa Wonorejo Kunjang	Jalan Brigjen Katamso
+-7.66888	112.15154	49	Other places	Keong Nusantara Abadi PT	(WONG COCO) DS.MOJOAYU RT.08 RW.01 KC.PLEMAHAN
+-7.66889	112.10741	41	Church	Majelis Dzikir Panorama 12	Jantok
+-7.66929	112.16508	45	Other places	kandang kulon pasar	kunjang kidul kunjang
+-7.66945	112.15376	25	Shop	Mojoayu WCC	Jalan Raya Bogo Kunjang
+-7.66946	112.12143	18	Mosque	Masjid Desa Mojokerep	Kediri Kabupaten
+-7.66968	112.12172	8	Shop	Ayip Celluler	Jl. Raya Mojokerep
+-7.67055	112.19097	19	Shop	IFA Rias Pengantin	Kunjang
+-7.67064	112.16434	17	Restaurant	Sego Pecel Tumpang Ma'e Hanin	Jl. Yos Sudarso Dsn kunjang lor Rt 04 rw 01 Ds kunjang
+-7.67076	112.14737	35	Beauty and barber	Olivia Salon Mojoayu Plemahan	Olivia salon, desa
+-7.67118	112.11311	39	Other places	Omah Gubuk Sinau	Puhjajar
+-7.67201	112.12581	8	Cafe	Bakpao Hulk Ijo Kediri	Jalan Raya
+-7.67210	112.18166	34	Shop	Dewangka Sound System	Unnamed Rd
+-7.67222	112.11825	14	Shop	Aisfa Mart	Jalan Manggis RT.06 RW.01
+-7.67222	112.12695	42	Shop	Saquena Online Store	Plemahan
+-7.67241	112.12645	28	Mosque	Masjid Al-Anshori	Kediri Kabupaten
+-7.67377	112.12442	39	Other places	Kali Kedung	Kediri Kabupaten
+-7.67383	112.14641	64	Other places	WMproject	Jalan Raya Plemahan-Kunjang 2
+-7.67386	112.12030	7	Government office	Balai Desa Puhjajar	Jl. Sukun Desa No.Rt 07/01
+-7.67529	112.19395	25	Mosque	Masjidul Muslimin	Balongjeruk, Kunjang, Kediri, Jawa Timur
+-7.67555	112.18887	18	Shop	Kali Gresikan	Kunjang
+-7.67650	112.19423	19	Sport	Lapangan Bola Balongjeruk	Desa Balongjeruk
+-7.67659	112.14458	17	Restaurant	RM Sendang Asri	Jl. Plemahan-Kunjang, RT.01/RW.01
+-7.67670	112.19389	43	Other places	Lapangan Desa Balongjeruk	Desa Balongjeruk
+-7.67739	112.13394	60	Car and motorbike	Bengkel Mobil Injeksi and Matic Plemahan Mutiara Auto Service	Plemahan
+-7.67794	112.15864	55	Other places	Pondok Pesantren Roudlotur Rohman	Ringinsari Sukoharjo Plemahan
+-7.67852	112.15776	9	Minimarket	Toko ARKA Ringinsari	Ringinsari, RT.3/RW.1
+-7.67870	112.11568	37	Hospital	Griya Medika Kunjang	Ds Kunjang
+-7.67892	112.18993	44	Other places	Patung Macan Putih Official	Balongjeruk
+-7.67903	112.14364	7	Shop	Pleo babyshop kediri	Kediri Kabupaten
+-7.67924	112.13507	39	Other places	Murni Computer	Dusun Setoyo Desa Plemahan
+-7.67984	112.19582	14	School	SDN Kuwik	Jalan Kunjang - Badas 16
+-7.68008	112.13326	23	School	TK Kusuma Mulia	Kediri Kabupaten
+-7.68029	112.13615	14	Cafe	Kedai Qyara	Dsn. pojok Ds. plemahan Rt/02 Rw/04
+-7.68079	112.14234	19	Shop	Toko Ayu Kediri	Kediri
+-7.68099	112.16167	10	Shop	Dina Fashionable	Dsn.Ringinsari Wetan RT/RW 003/002 kel.sukoharjo kec.plemaha
+-7.68120	112.14268	42	Other places	Bengkel Mandiri Motor DS.POJOK-PLEMAHAN	Kediri Kabupaten
+-7.68130	112.16206	47	Other places	Sangkal Putung Praditia Fitra	Sangkal Putung Praditia Fitra, Ringinpitu, Plemahan
+-7.68130	112.16206	56	Other places	Mejono kota emping	mejono plemahan kediri
+-7.68147	112.16421	37	Cafe	Warung Ketan	Jalan Pancawarna
+-7.68150	112.16341	43	Travel	ZAIM tours&trans	ringinsari wetan sukoharjo plemahan
+-7.68152	112.12478	58	Other places	Perumahan Graha Kamayangan	Jl. Tribuana Tungga Dewi, Mojokerep, Menanggal, Kec. Mojosar
+-7.68232	112.19966	59	Other places	Taman Pendidikan Al Quran Fathul Falah	Kediri Kabupaten
+-7.68348	112.11327	73	Other places	BENIH MUDA	dusun sono desa kepuh kec papar kab kediri 64153
+-7.68372	112.14150	2	School	SDI Modern NU Plemahan	Jalan Raya Plemahan-Kunjang 52
+-7.68372	112.14150	22	Restaurant	Marwah Edukasi	Plemahan Kel., Plemahan, Kediri Kabupaten, Indonesia
+-7.68372	112.14150	25	Shop	Toko Kedah Jaya Grosir Plastik, Abrak dan Kainan Kediri Jawa Timur	Kediri Kabupaten
+-7.68372	112.14150	35	Beauty and barber	Salon Azzahra Kediri	Jalan Raya Plemahan-Kunjang 2
+-7.68372	112.14150	50	Other places	Petani_Muda	Kediri
+-7.68400	112.12110	9	Shop	Toko Soko Rejeki	Jl. Mojokerep Wonokerto, RT.01/RW.01
+-7.68428	112.14112	20	Restaurant	Eka Setiawan	Dsn ringinsari kulon rt 6 rw 1 ds sukoharjo kec Plemahan kab
+-7.68428	112.14112	53	Travel	Hilwa tours and travel	Ruko A7 Perum bogo regency, plemahan
+-7.68455	112.18063	42	Travel	Suryatrans R7	Plemahan
+-7.68472	112.19637	29	Restaurant	Rumah Pak Sadari	n. prayungan No.ds
+-7.68565	112.12114	33	Government office	Balai Desa Sukomoro	Kediri Kabupaten
+-7.68574	112.12115	63	Other places	Plastik MULSA Kediri	Kediri Kabupaten
+-7.68621	112.18264	36	Other places	Sangkal putung gangsar	857M+6H Ringinpitu, Kabupaten Kediri, Jawa Timur
+-7.68636	112.12374	32	Restaurant	Warung Nasi Tumpang Pecel Buksri	Jl. Melati
+-7.68648	112.13824	28	Mosque	Mushola Baiturohim	Kediri Kabupaten
+-7.68658	112.12029	41	Other places	Abra Dairy Goat Farm	kepuh papar
+-7.68680	112.13615	50	Other places	Kaliawen barat	Kediri Kabupaten
+-7.68704	112.18381	39	Other places	Sangkal Putung Fitra	Ringinpitu
+-7.68736	112.19728	30	School	SMP Guppi Kunjang	Kediri Kabupaten
+-7.68742	112.19711	1	School	SMK Islam Kunjang	Dsn. Prayungan
+-7.68743	112.19686	10	Government office	desa_kuwik_kec_kunjang	Kediri
+-7.68757	112.12244	28	Shop	distributor mulsa Kediri	desa sukomoro jln kenanga Kec papar Kab Kediri
+-7.68813	112.13606	4	Shop	JM Komputer Kediri	RT.01 rw/RW.07
+-7.68871	112.13848	21	Shop	Grosiran Kediri 2	Jl. Raya Bogo-Kunjang RT002/08, Dusun Kaliawen Barat, Desa N
+-7.68880	112.12087	52	Other places	Berkah Motor	Desa sukomoro kecamatan papar kabupaten kediri
+-7.68976	112.14720	47	Other places	Keong Nusantara Abadi PT	(WONG COCO) DS.MOJOAYU RT.08 RW.01 KC.PLEMAHAN
+-7.69007	112.14552	49	Other places	Rental Mobil Kediri - PT Lingga Transport Indonesia +62 8587 1234 354	Jl. KH. Hasyim Asy'ari
+-7.69060	112.13869	38	Restaurant	Bakso Cak Kus	Jl. Bogo Kunjang - Kaliawen
+-7.69151	112.10669	6	Car and motorbike	Sinar Wijaya Motor. CV	JL. RA Kartini, No. 43, Plemahan
+-7.69195	112.18413	28	Government office	Balai Desa Ringinpitu	Desa.ringin Pitu.kec.plemahan
+-7.69199	112.18450	31	Other places	SD Negeri Ringinpitu 1	jl. Mojoayu, Ds. Ringinpitu, Kec. Plemahan
+-7.69247	112.10686	43	Other places	Kediri Karya	Kediri
+-7.69302	112.10758	68	Other places	SMP Negeri 2	Jalan Koripan Dsn
+-7.69302	112.11655	16	Cafe	Warkop CEPER	Unnamed Road
+-7.69363	112.10715	62	Other places	SMP Negeri 1 Kunjang	Bungkul 1, Ngampel
+-7.69364	112.10715	69	Other places	SMP Pgri	Jalan S Supriyadi 369
+-7.69393	112.13742	39	Cafe	Warung Mak E	Jl. Bogo Kunjang - Kaliawen, RT.02/RW.08
+-7.69398	112.19962	21	School	MTs Al-Hidayah Tegalrejo Badas	Badas
+-7.69450	112.10715	35	Hospital	Klinik Dr. Tri Intan Doko Ketawang	Ketawang, RT 001/02
+-7.69468	112.10749	34	Other places	MTs Filial Kunjang	Jalan Masjid Kapi Kunjang 40
+-7.69619	112.11543	32	School	SDN Ngampel 1	Ngampel
+-7.69648	112.19496	10	Government office	desa_kuwik_kec_kunjang	Kediri
+-7.69666	112.12289	34	Other places	Distributor Mulsa Pertanian	Jl. Bolowono, RT.01/RW.02, Borokidul, Kepuh, Kec. Papar, Kab
+-7.69739	112.10716	50	Other places	Kec. Papar Kab. Kediri	Kediri Kabupaten
+-7.69748	112.18172	2	Shop	Bossobral - Bogo	Kediri Kabupaten
+-7.69748	112.18172	24	Restaurant	Jajanayu Snack & Catering	Dsn. Tempursari Rt:01 Rw:05 Ds. Puhjarak Kec. Plemahan
+-7.69748	112.18172	28	Shop	UD Gunung Arto	Plemahan
+-7.69748	112.18172	34	Restaurant	Farida Cookies	galenglo kesimantengah
+-7.69748	112.18172	49	Other places	Sablon Cup Murah Kediri	Kaliawen Timur RT. 01 RW. 06 Desa Ngino Kecamatan Plemahan
+-7.69748	112.18172	56	Other places	Mejono kota emping	mejono plemahan kediri
+-7.69748	112.18172	57	Other places	Jasa desain interior	
+-7.69768	112.10885	43	Other places	Plafon pvc kediri	dsn kranglo ds.ngampel kec.papar
+-7.69802	112.19846	11	Government office	desa_kuwik_kec_kunjang	Kediri
+-7.69874	112.16273	53	Travel	Ringinsari sewa bus&elf	Kediri
+-7.69926	112.10922	14	School	Man Purwoasri	Jalan Pahlawan 66
+-7.69960	112.13393	29	School	MTs Swasta Al-Fatah	Jl. Kunjang No. 148, Badas
+-7.69961	112.14055	7	School	Sdn Ngino Utara	SDN Ngino
+-7.69993	112.19839	26	Other places	Sablon Kaos & Konveksi War Screenprinting	dsn prayungan, ds kuwik, kec.kunjang

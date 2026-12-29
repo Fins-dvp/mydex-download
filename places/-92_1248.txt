@@ -1,0 +1,549 @@
+-9.10001	124.89538	43	Restaurant	Warung Amira	jl Adi Sucipto
+-9.10004	124.89088	22	Bank	Bank Danamon Indonesia	Jalan Jenderal Sudirman 26
+-9.10006	124.89082	26	School	Madrasah Al Islamiyah	Jalan Tjut Nya Dien
+-9.10010	124.89774	12	Church	Asrama Sta.theresia SSPS Atambua	Belu
+-9.10011	124.89444	24	Restaurant	Ayam Geprek Jontor	Jalan Ki Hajar Dewantoro
+-9.10011	124.89584	24	Restaurant	Bakso Solo	Jl. Ki Hajar Dewantara
+-9.10013	124.89445	18	Restaurant	Waroeng Mr.jontor	Jl. Ki Hajar Dewantara
+-9.10013	124.89527	32	Other places	RA Al Muhajirin Atambua	Jln.soekarno no.9
+-9.10018	124.89424	31	Shop	Morsa Laundry	Jl. Ki Hajar Dewantara No.08
+-9.10021	124.87956	41	Other places	Wekatimun	RT.,27/RW.09 wekatimun
+-9.10021	124.89076	20	School	SD Negeri 03 Gemet	Jl. Adam Malik No.85711
+-9.10022	124.89077	37	School	SMP Nela	Jl. Adam Malik No.85711
+-9.10023	124.89079	37	Bank	Koperasi Simpan Pinjam Swamitra Cinta Damai	Jl. Adam Malik No.85711
+-9.10023	124.89344	13	Church	Gereja Santo Paulus Wedomu	Wedomu
+-9.10028	124.88992	37	Other places	Gbi Filadelfia - Atambua	Belu
+-9.10033	124.89082	45	Travel	Nusa Permata Indah PT	Jl. Adam Malik No.85711
+-9.10034	124.89400	10	Restaurant	Golden Swalayan	8f942e9a6b2c054
+-9.10036	124.89070	58	Other places	Samara Jaya PT	Jalan Soekarno-Hatta
+-9.10041	124.89381	2	Hospital	Sito Husada Hospital	Jl. Ki Hajar Dewantara No.15
+-9.10046	124.89233	61	Car and motorbike	Dunia Ban UD	Jl. Ki Hajar Dewantara No.19
+-9.10050	124.89893	26	Government office	Kodim 1605 Belu	Jl. Ahmad Yani
+-9.10051	124.89372	54	Other places	Unit Produksi SMK Kusuma Atambua	Jalan Ki Hajar Dewantoro
+-9.10055	124.89254	50	Other places	Pkbm Nintabua	Belu
+-9.10073	124.88621	26	School	SDI Tulamalae	Belu
+-9.10074	124.89065	13	Government office	Badan Pengelola Keuangan dan Aset Daerah Kabupaten Belu	Jalan El Tari 1
+-9.10074	124.89071	37	Government office	Biara Fransiska Asisi	Jl. Adam Malik No.85711
+-9.10075	124.88130	10	Hotel	Nadira Homestay & Premium Village	Jl. Mercusuar
+-9.10084	124.89098	32	Restaurant	Rumah Makan Sasaku	Tulamalae West Atambua
+-9.10086	124.89635	3	Pharmacy	Kimia Farma Sentral	Jalan Yos Sudarso Berdao Atambua Bar
+-9.10094	124.88351	25	Restaurant	Warung Potlot	Belu
+-9.10094	124.89013	20	Park	Taman Kota	Simpang Lima
+-9.10099	124.89098	25	Hospital	RS Umum Daerah MGR Gabriel Manek	Belu
+-9.10104	124.89748	28	School	TK Kuntum Bahagia	Jl. Imaculata
+-9.10105	124.89097	36	Shop	Asia Toko	Berdao West Atambua
+-9.10105	124.89097	42	Shop	Sin Baru Toko	Jalan Jenderal Sudirman 12
+-9.10105	124.89097	69	Other places	Yayasan Bhakti Luhur	Jalan Ki Hajar Dewantara
+-9.10106	124.89094	20	School	MI Hidayatullah Atambua	Belu
+-9.10106	124.89097	27	School	SLB Negeri Nunumeu	Belu
+-9.10106	124.89097	61	Other places	Indomobil Finance Indonesia	Berdao West Atambua
+-9.10106	124.89098	25	Hospital	Rumah Sakit Penyangga Perbatasan Betun	Jl. Sukabihanawa Desa
+-9.10106	124.89098	35	Other places	Dinas Peternakan	Jalan El Tari 7
+-9.10110	124.89111	31	Church	Pastoran Lolowa	Jalan Meoabekunatun
+-9.10110	124.89111	39	Shop	Daya Baru Toko	Jalan Jenderal A Yani 3
+-9.10110	124.89770	45	Other places	Smks Katolik Kusuma Atambua	Jalan Imakutala 1
+-9.10112	124.89098	31	Hotel	Timor Hotel	Jalan Dr Siwabesi
+-9.10112	124.89405	24	Car and motorbike	UD. Gemilang Motor	Jalan Pramuka Psr Baru 62,Atambua,Atambua
+-9.10116	124.89108	17	Government office	Susteran Ursulin	Jalan Laksda Adi Sucipto, Perum Ursulin
+-9.10123	124.88452	22	Sport	GOR L. A. Bone Rai Belu	Tulamalae
+-9.10135	124.87917	8	Minimarket	UD Balili	8f94216596036dc
+-9.10135	124.88450	36	Sport	Gelanggang Olahraga LA Bone	Jl. A. A. Bere Talo
+-9.10150	124.88148	2	Church	GBI Kalvari Misi Atambua	Jl. Mercusuar No.3
+-9.10158	124.88706	42	Other places	SMK Negeri 3 Atambua	Jl.Putri Sion, Tulamalae, Kec.Atambua Barat, Belu
+-9.10160	124.87981	34	Hotel	Kos Ijo	Jl. Dr. G. A. Siwabessyy
+-9.10169	124.87948	2	Government office	KPP Pratama Atambua	Jl. Dr. G. A. Siwabessyy
+-9.10177	124.88331	67	Other places	Haliren	Atambua
+-9.10177	124.89301	22	School	SMA Bina Karya Atambua	Belu
+-9.10190	124.89520	38	Restaurant	Warung Kediri	Jalan APT Pranoto
+-9.10200	124.89828	14	School	SDK St Yosef Atambua 1	Jl. Imaculata No.6
+-9.10202	124.87428	28	Hotel	House of destiny atambua	Jl. Sultan Hamengkubuwono No.IX
+-9.10204	124.89053	61	Other places	dr. Lively	Belu
+-9.10210	124.89571	18	Church	Paroki St. Aloysius Gonzaga-Haekesak	Desa TOhe, KecmatanRaihat, Kabupaten Belu NTT
+-9.10210	124.89798	15	Government office	Desa Kabuna	Haliwen
+-9.10211	124.88874	35	Shop	Dekranasda Belu	Jl. Garuda
+-9.10213	124.88020	2	Hotel	Hotel Timor	Jalan Dr. G. A. Siwabessyy Umanen Atambua Bar
+-9.10215	124.88055	43	Travel	Timor Trevel Atambua	Jl. GA. Siwabesi (Kompleks Hotel Timor)
+-9.10215	124.88649	56	Other places	Tulamalae	Jl. Putri Sion
+-9.10221	124.89026	16	Pharmacy	Apotik Bunga Tanjung	Jl. Pemuda - Atambua
+-9.10224	124.88331	11	Government office	Kantor Kppn Atambua	Jl. Diponegoro - Tulamalae - Atambua Barat
+-9.10229	124.88516	26	Park	Fronteira Garden	Jl. A. A. Bere Talo No.4
+-9.10232	124.89536	12	Church	Gereja Katedral St. Maria Imaculatta A†âмьuª	Belu
+-9.10234	124.89867	20	Restaurant	Warung Kawi	Belu
+-9.10235	124.88255	9	Government office	BPS Kabupaten Belu	Belu
+-9.10241	124.88840	27	Government office	Betelalenok Atambua-Belu	Belu
+-9.10242	124.88094	8	Shop	Pasar Lama	Fatubenao
+-9.10242	124.88371	17	Government office	Kantor BPBD - Damkar	Jl. Hayam Wuruk No.02
+-9.10243	124.89893	27	Government office	Subdenpom IX/1-3 Atambua	Jl. Ahmad Yani No.01
+-9.10244	124.88966	5	Bank	Bank NTT Cabang Atambua	Belu
+-9.10249	124.89029	13	Church	Gereja Santo Paulus Wedomu	Wedomu
+-9.10251	124.88313	37	Other places	Multiguna Atambua	Jl. Diponegoro,Tulamalae,Kec Atambua Barat kabupaten Belu,Nu
+-9.10263	124.88789	7	Cafe	XPresso Cafe	Lantai II Jabal Mart Swalayan, Jl. Gajah Mada no. 02
+-9.10265	124.88792	10	Restaurant	Jabal Mart Swalayan	Jl. Dr. G. A. Siwabessyy
+-9.10270	124.89653	44	Other places	Smp Kristen	Jl. Soekarno - Hatta No.9
+-9.10271	124.88804	4	Cafe	Puang Amo Coffee & Eatery	Jl. Dr. G. A. Siwabessyy
+-9.10271	124.88881	32	Other places	Gedung Betelalenok Atambua	Belu
+-9.10272	124.88799	12	Shop	Agen galon Le Minerale JM atambua	Jl. Dr. G. A. Siwabessyy
+-9.10272	124.88854	18	Government office	Rumjab Bupati Belu	Belu
+-9.10275	124.89211	39	Other places	Aegis Coworking - ADGM	Addax tower -3812 - Al Reem Island - RT3
+-9.10278	124.89285	14	Restaurant	ROYAL AUTHENTIC RESTAURANT - Best Restaurant in Al Danah	Al Danah - Zone 1 - Abu Dhabi - United Arab Emirates
+-9.10278	124.89874	25	Hospital	Klinik POLRES Belu	Belu
+-9.10283	124.89652	51	Travel	Timor Travel. PT	Jalan Soekar 43
+-9.10286	124.89662	27	Restaurant	Restoran Beringin	Jalan Soekarno Hatta
+-9.10286	124.89662	60	Other places	Putra Timor Mandiri PT	Jalan Soekarno Hatta
+-9.10289	124.89673	15	Car and motorbike	Hasjrat Abadi. PT	Jenilu Kakuluk Mesak
+-9.10297	124.89931	32	Other places	Paroki Sta. Maria Bunda Penebus Umanen Fatuketi Keuskupan Atambua	Atamboea
+-9.10298	124.88921	57	Beauty and barber	Salon henny	Jl. Basuki Rahmat
+-9.10303	124.88435	46	Other places	Pemadam Kebakaran Kab. Belu	Jl. Dr. G. A. Siwabessyy No.2
+-9.10303	124.89150	46	Beauty and barber	Rasetio Salon and Bridal	Belu
+-9.10306	124.88931	27	Restaurant	Yuya Helm 2	Jl. Basuki Rahmat
+-9.10310	124.89220	51	Other places	PLTD Atambua	Belu
+-9.10311	124.89188	14	Government office	PT PLN ULP Atambua	Jalan Cut Nyak Dien No.mer 45
+-9.10315	124.89515	14	Hotel	Hotel Liurai, Atambua	Belu
+-9.10322	124.88929	39	Other places	Lion Parcel - Sktm Atambua	Jl. Adam Malik No 91/17,Berdao
+-9.10328	124.89860	25	Restaurant	Bakso Kombet	Jl. Ahmad Yani No.5
+-9.10331	124.88656	6	School	SMP Bina Karya Belu	Jl. Dr. G. A. Siwabessyy No.2
+-9.10337	124.89896	29	Other places	Polres Belu	Jl. Ahmad Yani
+-9.10339	124.89802	39	Cafe	Pojok Lokal MaOna	Jl. Maromak Oan
+-9.10346	124.89861	25	Restaurant	Bakso Rudal	Berdao West Atambua
+-9.10356	124.88638	23	School	SMA Bina Karya Atambua	Belu
+-9.10358	124.88609	60	Other places	Nam Sampoerna	Jl. Dr. G. A. Siwabessyy No.2
+-9.10358	124.89832	30	Cafe	Halte Kopi Atambua	Berdao West Atambua
+-9.10372	124.88516	28	Restaurant	Ikan Bakar Cipta Rasa	Beirafu West Atambua
+-9.10372	124.89664	41	Clinic	Praktek Dr. Sieeny	Jl. Soekarno - Hatta No.7
+-9.10374	124.88306	56	Beauty and barber	Nuansa Salon	JL. Tugu Gerbades
+-9.10374	124.88520	31	Restaurant	Warung Lamong Sari	Belu
+-9.10374	124.88922	34	Shop	Toko andayani textile	Jalan Adam Malik 5
+-9.10375	124.88466	36	Shop	Kreatif Mart	Jl. Loro Hatimuk
+-9.10377	124.89662	26	Shop	TK Dhea Mart	Jl. Soekarno - Hatta No.7
+-9.10379	124.88926	52	Beauty and barber	Yopie Salon Atambua Plaza	Jalan Adam Malik 22
+-9.10382	124.89737	41	Government office	Kotis Brimob	Jl. Gatot Subroto
+-9.10386	124.88943	34	Restaurant	Warung Bambu Kuning	Berdao West Atambua
+-9.10395	124.88948	18	Car and motorbike	Union Motor Toko	Jalan Adam Malik 91
+-9.10397	124.89725	26	Church	Gereja Pantekosta Shalom	Jalan Prof Dr Soepomo SH Atambua
+-9.10406	124.89752	16	Park	Simpang Lima Atambua	Belu
+-9.10415	124.89790	34	Other places	Lapangan Umum	Simpang 5
+-9.10418	124.88913	41	Other places	Kotafoun City	Belu
+-9.10434	124.88602	8	Church	Gereja GPPS Elshaddai Atambua	Belu
+-9.10438	124.89778	42	Other places	Alun alun kota atambua NTT	Belu
+-9.10440	124.89668	49	Other places	Toko Alam Subur	Belu
+-9.10440	124.89838	27	Bank	Bank BNI Atambua	Atambua
+-9.10446	124.88283	26	Restaurant	RM.sinar kasih	Jl. Kapten Tendean
+-9.10447	124.89818	58	Car and motorbike	Kuda Laut Timor PT	Jalan Sukarno Hatta 7
+-9.10449	124.87947	58	Other places	Data Center Pt Elnet Timor Telekomunikasi	Jl. El Tari No.87
+-9.10450	124.88360	43	Other places	Gerbades ( Atambua )	Belu
+-9.10450	124.89586	27	Pharmacy	Ap. Betesda	Jl. Sukarno
+-9.10452	124.88284	20	Park	Taman Kota	Simpang Lima
+-9.10454	124.89809	34	Hotel	Merdeka Losmen	Jalan Merdeka 37
+-9.10455	124.89875	67	Other places	PT. Asuransi Jiwasraya	Jl. Ahmad Yani No.19a
+-9.10456	124.89875	54	Travel	Gemilang PO	Jl. Ahmad Yani No.19a
+-9.10463	124.88475	12	Hotel	Hotel paradiso	Jl. Cendana
+-9.10472	124.89689	32	Park	Taman Simpang 5	Belu
+-9.10475	124.88934	32	Restaurant	Mie Ayam Favorit	Belu
+-9.10484	124.89637	23	Church	GSJA Nafiri Sion Atambua	Belu
+-9.10484	124.89637	27	Government office	Tourism Department Kakuluk Mesak	Berluli
+-9.10484	124.89637	33	Other places	SMP Negeri Turiskain	Derok
+-9.10484	124.89637	35	School	THS THM Indonesia	Belu
+-9.10484	124.89637	36	Shop	JABAL MART	jln.gajahmada
+-9.10484	124.89637	39	Other places	Kampung Adat Matabesi	
+-9.10484	124.89637	40	Sport	Nanaenoe	Nanaenoe
+-9.10484	124.89637	41	Other places	SMA Negeri Lasiolat	Desa Sadi
+-9.10484	124.89637	43	Other places	HUMAS SMP7 September Atambua 99	wekatimun
+-9.10484	124.89637	50	Other places	SMA St. Angela Atambua	Jln. HBD dacosta
+-9.10484	124.89637	51	Other places	SD Negeri Onoboi	Belu
+-9.10484	124.89637	52	Other places	Sman 2 Tasifeto Timur	Belu,Sadi
+-9.10484	124.89637	9	Government office	Dinas Peternakan dan Perikanan Kab.Belu	Jalan El Tari 1
+-9.10486	124.89550	28	Government office	Kantor Urusan Agama Atambua	Belu
+-9.10487	124.89761	50	Other places	POLSEK Lurasik	Belu
+-9.10488	124.89765	53	Other places	Yayasan Regina Angelorum	Belu
+-9.10490	124.89671	13	Hospital	Klinik Betesda	Belu
+-9.10491	124.89781	65	Other places	Les Privat	Jl. Merdeka No.15
+-9.10493	124.88935	60	Other places	RX Relaxology Atambua	Jl. Adam Malik No.24
+-9.10495	124.89756	26	Hospital	Puskesmas Haliwen	Jalan Laksda Adi Sucipto Atambua
+-9.10495	124.89757	26	Church	Gereja Katolik Fatu Benao	Jalan Kp Fatu Benao Fatubenao Atambua
+-9.10495	124.89758	41	Shop	Setia UD	Jalan Pramuka 9
+-9.10495	124.89787	66	Other places	Koperasi Unit Desa Cinta Damai	Jalan Pramuka Kompl Pasar Baru
+-9.10498	124.89764	35	School	PAUD Maulun	Lingkungan Beinoka, RT 15, RW 02, Kel. Rinbesi, Kec. Atambua
+-9.10499	124.89763	30	Church	Majelis Talim Al Jihad	JL. Bakatan, RT.01/RW.02
+-9.10499	124.89763	64	Other places	Misi Kalvari Radio	JL Dr GA Siwabessi
+-9.10499	124.89771	14	Government office	Plaza Pelayanan Publik	Jl. Basuki Rahmat No.1
+-9.10501	124.88937	28	Other places	Favorit Radio 98.2 FM	Jl. Adam Malik No.24
+-9.10501	124.88937	30	Other places	FavoritRadio Atambua	Jalan Adam Malik 24
+-9.10501	124.89725	15	Government office	Mal Pelayanan Publik Timor Atambua	Jl. Basuki Rahmat No.2
+-9.10503	124.89846	17	Park	Taman Kota Atambua	Jl. Basuki Rahmat
+-9.10504	124.88088	28	Church	GBI Ecclesia	Jl. El Tari
+-9.10504	124.89143	23	Pharmacy	Atambua	Belu
+-9.10505	124.89143	14	Government office	Pln Rayon Atambua	Belu
+-9.10505	124.89165	14	Shop	BR Pest Control	Musaffah - M-32/2 - Abu Dhabi - United Arab Emirates
+-9.10510	124.89628	44	Beauty and barber	Dewy Go Studio Photo Bridal and Salon	Jl. Soekarno - Hatta
+-9.10511	124.89088	66	Beauty and barber	Alfian Tebe Bridal	RT.010/RW.004
+-9.10511	124.89802	26	School	BEM Stisip Fajar Timur	kabupaten belu
+-9.10512	124.87470	33	Government office	Bappeda Kabupaten Belu	Belu
+-9.10513	124.89679	40	Other places	Bintang resto atambua	Jl. Merdeka
+-9.10515	124.89725	27	Government office	Bidang Pelayanan DPMPTSP Kabupaten Belu	Jl. Basuki Rahmat No.2
+-9.10515	124.89832	41	Other places	Plasa Telkom Group Atambua	Kantor Cabang Telkom, Jl. Basuki Rahmat No.5
+-9.10518	124.89506	47	Other places	Markas Besar NCC Atambua	Belu
+-9.10519	124.87901	6	Hotel	Permata Hotel	Jl. El Tari No.87
+-9.10519	124.89629	54	Other places	D-W Photography	Jalan Ir Soekarno 12
+-9.10520	124.88263	62	Beauty and barber	Salon Rumah Cantik Hokky	Belu
+-9.10521	124.88930	12	Restaurant	KFC	Jl. Adam Malik. Atambua - NTT Kab. Belu Nusa Tenggara Timur
+-9.10522	124.88705	12	Restaurant	Matahari Resto	Beirafu West Atambua
+-9.10523	124.88702	24	Hotel	Timor Hotel restaurant	jl. Timor Raya
+-9.10523	124.88938	7	Cafe	Hangout Cafe & Resto	Jalan Adam Malik 006, Beirafu Kel., Atambua Barat, Belu, 857
+-9.10524	124.87470	14	Government office	Bp4d Kab. Belu	Belu
+-9.10526	124.87463	29	Restaurant	Pondok Indah Restaurant	Tulamalae
+-9.10526	124.88058	18	Government office	Agencia Consular da RDTL	Belu
+-9.10528	124.89629	22	Pharmacy	Apotek Via Farma	Jl. Imam Bonjol Jl. Soekarno - Hatta No.4
+-9.10531	124.88703	3	Hotel	Hotel Matahari	Jl. Ade Irma Suryani
+-9.10532	124.88704	26	Bank	Bank BNI Atambua	Atambua
+-9.10532	124.88704	49	Other places	Sma Stella Maris Atambua	ATAMBUA
+-9.10532	124.88704	57	Other places	Atambua Kab. Belu	Atambua
+-9.10533	124.89221	9	School	SMA Swasta Kristen Atambua	Jl. Teuku Umar
+-9.10534	124.87482	17	Government office	Kantor Bapeda Atambua	Belu
+-9.10534	124.89232	14	School	CambriLearn Online School	Mohammed Bin Kasib Al Muhairi St Al Khalidiyah, W9 Abu Dhabi
+-9.10535	124.88918	3	Shop	Atambua Plaza	Jl. Adam Malik No.22
+-9.10536	124.87824	63	Other places	Perdana Sound System and Tents	Belu
+-9.10537	124.87469	14	Government office	Bnnk Belu	Belu
+-9.10537	124.89588	6	Mosque	Masjid Raya Al-Mujahidin	Jl. Soekarno - Hatta
+-9.10539	124.88959	27	Bank	Bank Bukopin Tbk PT	Jalan Adam Malik
+-9.10540	124.88598	51	Other places	CV Timor Permai	Jl. I. J. Kasimo
+-9.10541	124.88866	40	Other places	Alun-alun Lapangan Kota Atambua	Belu
+-9.10542	124.88935	63	Other places	Fantastic Toko	Jalan Haji Adam Malik
+-9.10542	124.89715	29	Shop	Belu Store Anak Timor Hitz	Jl. Basuki Rahmat
+-9.10543	124.89797	11	Government office	Dprd Kabupaten Belu	Belu
+-9.10546	124.89307	8	Pharmacy	Apotek K-24	Jalan Pramuka 8
+-9.10548	124.88770	14	Government office	Pos Perbatasan RI - TIMOR LESTE	Pamtas rahwan
+-9.10550	124.88934	18	Pharmacy	Apotek Reksa Medika	Jl. Adam Malik
+-9.10551	124.87524	13	Government office	Bnn Kab Belu	Jalan El Tari 1
+-9.10551	124.88673	38	Travel	Timor-Leste Tourism Centre (TLTC)	Belu
+-9.10553	124.89581	54	Beauty and barber	miumiu salon & skincare	Jl. Soekarno - Hatta
+-9.10555	124.87865	15	Government office	Bnn Kab Belu	Jalan El Tari 1
+-9.10555	124.87865	24	Government office	Protokol & Komunikasi Pimpinan Setda Belu	Jalan El Tari 1
+-9.10555	124.87865	44	Other places	Badan Pengelola Keuangan dan Aset Daerah Kabupaten Belu	Jalan El Tari 1
+-9.10555	124.88674	18	Government office	Bappeda Kab. Belu	Belu
+-9.10556	124.88620	40	Other places	BPJS Kesehatan Atambua	Pasar Baru, Jl. I. J. Kasimo
+-9.10565	124.88621	16	Bank	BTPN Atambua	Jl. I.J. Kasimo Beirafu No.12, Atambua Barat,Belu
+-9.10565	124.89857	11	Government office	Dinas PU dan PR Kabupaten Belu	Jalan Ahmad Yani 19A
+-9.10566	124.87558	30	Other places	RRI Atambua	Jl. El Tari
+-9.10566	124.89565	30	Restaurant	RM. Sari Rasa	Jalan Raya Paslon-Nagreg
+-9.10567	124.89700	53	Other places	Atambua Kab. Belu	Atambua
+-9.10568	124.88590	34	Bank	Ruang Kliring BRI Cabang Atambua	Jalan I J Kasimo 9
+-9.10569	124.89707	6	Hotel	Hotel Intan	Jl. Merdeka No.12-A
+-9.10571	124.87368	4	Government office	Kantor Bupati Belu	Belu
+-9.10571	124.88896	32	Other places	Kantor Pertanahan Kabupaten Belu	Jl. Adam Malik
+-9.10574	124.89566	12	Shop	De Mart, Pasar Lama, Atambua	Belu
+-9.10578	124.88606	6	Bank	Kantor BRI Cabang Atambua	Jalan I J Kasimo 9
+-9.10579	124.88605	10	Bank	Bank BRI KC Atambua	Jalan I. J. Kasimo, Pasar Baru, Atambua Barat
+-9.10579	124.88605	13	Bank	BRI Kanca Atambua	Jalan I. J. Kasimo, Pasar Baru, Atambua Barat
+-9.10579	124.88625	4	Restaurant	Circuit Resto	Jl. I. J. Kasimo
+-9.10581	124.88705	13	Church	Gereja Paroki Santa Sesilia Kotafoun	Belu
+-9.10583	124.87628	6	Government office	Dinas Kesehatan Kabupaten Belu	Jalan Eltari ATAMBUA
+-9.10584	124.88686	18	Beach	Pantai Berluli	Belu
+-9.10589	124.89056	49	Other places	Kantor Camat Atambua Selatan	Belu
+-9.10599	124.88640	13	Hotel	Hotel Nusantara Dua	Jl. I. J. Kasimo
+-9.10599	124.88943	28	Shop	Toko Indomas Baru	Pasar baru, Jl. Adam Malik
+-9.10599	124.89363	50	Other places	Koperasi Simpan Pinjam Harapan Bunda Atambua	Jalan Nufuak Samping Polindes Motabuik Fatukbot
+-9.10600	124.87523	5	School	Dinas Pendidikan, Kepemudaan dan Olahraga Kabupaten Belu	Jl. El Tari No.3
+-9.10601	124.89723	20	Pharmacy	Apotek Belu Farma	Jl. Merdeka No.17
+-9.10602	124.88956	63	Other places	Timor Agung	Belu
+-9.10606	124.89539	14	Restaurant	Rumah Makan Padang Raya	Jl. Soekarno - Hatta Jl. Raya Atambua
+-9.10606	124.89876	12	Bank	Bank BRI Unit Sudirman Atambua	Jl. Ahmad Yani
+-9.10610	124.87528	7	Government office	Aula Kantor Dinas Pendidikan Kabupaten Belu	Jalan El Tari 1
+-9.10611	124.89300	10	Government office	BPS Kabupaten Belu	Belu
+-9.10611	124.89300	16	Government office	Kantor Desa Sadi	Sadi
+-9.10611	124.89300	23	Government office	Desa Asumanu	Manumeta
+-9.10611	124.89300	30	Hotel	STM NENUK	Belu
+-9.10611	124.89300	34	Restaurant	RM 5 Bersaudara	Jl. El Tari Atambua Bar. Kabupaten Belu Nusa Tenggara Tim. I
+-9.10611	124.89300	38	Other places	SMP Negeri Halibete	Belu
+-9.10611	124.89300	39	Other places	Pondok Batas Negeri	Belu
+-9.10611	124.89300	46	Other places	JEAn Stainless Steel	Jl. KH. DEWANTARA KM.3 SESEKOE
+-9.10611	124.89300	50	Other places	Desa Fatukbot	Jalan Raya Atambua
+-9.10611	124.89300	51	Other places	Kupang NTT	Belu
+-9.10611	124.89300	54	Other places	KIOS PULSA Listrik kota atambua	lakafehan-atapupu
+-9.10618	124.89332	39	Other places	Shark Marketing Operations Management - Best Marketing Agency	Sheikh Zayed Bin Sultan St - Al Danah - Zone 1
+-9.10618	124.89550	26	Car and motorbike	Sumber Mas Motor	Jalan Raya
+-9.10620	124.87527	11	Government office	Kantor Dinas Peternakan Kab. Belu	Jl. El Tari No. 7
+-9.10620	124.87527	24	Government office	Protokol & Komunikasi Pimpinan Setda Belu	Jalan El Tari 1
+-9.10620	124.87527	7	Government office	Dinas Peternakan dan Perikanan Kab.Belu	Jalan El Tari 1
+-9.10624	124.89513	34	Sport	Organisasi pencak silat ths thm	Rakat 07
+-9.10624	124.89727	34	Shop	Bintang Mas	Jl. Merdeka
+-9.10625	124.89473	21	Hotel	Kampung Baru	Jl. Soekarno - Hatta No.19
+-9.10633	124.89751	27	Shop	CV Premium Furniture & Electronic	Jl. Merdeka No.14
+-9.10639	124.87331	30	Government office	Bagian Hukum Setda Belu	Belu
+-9.10640	124.88837	23	Hotel	Timor Hotel restaurant	jl. Timor Raya
+-9.10642	124.89039	4	Mosque	Masjid Agung Hidayatullah	Pasar Baru - Atambua Kab.Belu
+-9.10642	124.89524	17	Restaurant	RM Beringin	Jl. Soekarno - Hatta No.18
+-9.10643	124.89894	63	Other places	FIFGROUP - Atambua	Jl. Jenderal Sudirman
+-9.10645	124.89753	28	Shop	Toko Asia Pasar Lama	Jl. Merdeka
+-9.10646	124.89090	31	Shop	Pasar Baru Atambua	Jl. R.A. Kartini No.5
+-9.10650	124.89053	41	Other places	TPQ. Hidayatullah Atambua	Jln.RA Kartini - Pasar baru
+-9.10651	124.88629	26	Restaurant	Warung Jawa Jaya	Jl. I. J. Kasimo
+-9.10652	124.88953	56	Beauty and barber	Diana salon	Jl. Adam Malik
+-9.10655	124.89492	63	Other places	Monumen Selamat Datang Kota Atambua	Jl. Halilulik - Atambua
+-9.10658	124.89831	42	Shop	LHB /Tk. Lestari Hidup Baru	Jl. Sudirman
+-9.10660	124.89500	25	Shop	Sinar Jaya Computer	Jl. Jenderal Sudirman
+-9.10661	124.89034	70	Other places	TK RA Hidayatullah	Jl. R.A. Kartini
+-9.10662	124.89478	99	ATM	ATM Bank BRI	Jl. Sudirman No.52
+-9.10663	124.89483	39	Other places	The Best Dentists in Abu Dhabi	Villa No 2, 3 Street, SE 1
+-9.10663	124.89805	66	Other places	D’Bridal Fashion Laundry & Dry Cleaning Atambua	Jalan Sudirman 19
+-9.10664	124.89059	27	Sport	GOR Tulamalae	Tulamalae
+-9.10666	124.89112	22	Restaurant	Ayam Kentucky & Gado Gado Mbak Nur	Jl. R.A. Kartini
+-9.10667	124.89798	19	Restaurant	Toko Sinar Belu	8f942e9a6ace972
+-9.10669	124.89545	33	Shop	Jakarta Elektronik	Atambua Atambua City
+-9.10670	124.89491	69	Other places	PT Putra Timor Mandiri	Jl. Sudirman No.52
+-9.10670	124.89555	24	Clinic	Optik Internasional	Jl. Jenderal Sudirman
+-9.10672	124.88445	39	Other places	Quicknet Computers	Building No: 201, office-1, Mussafah, Shabia ME-11
+-9.10675	124.88960	9	Minimarket	Timor Angkasa	JL. Adam Malik, No. 1 Pasar Baru, Atambua
+-9.10682	124.89571	52	Other places	Indomobil Finance	Jl. Jend. Sudirman No.44, RT.: 002/RW.: 001
+-9.10683	124.89796	36	Shop	Idola fashion	Jl. Sudirman No.16
+-9.10684	124.89676	6	Restaurant	King's Bakery	Jl. Jenderal Sudirman No.8
+-9.10685	124.89648	17	Restaurant	Pondok Salero	Jl. Jenderal Sudirman
+-9.10686	124.89590	61	Car and motorbike	Media Motor Atambua	Jl. Jenderal Sudirman
+-9.10687	124.89531	20	Shop	Toko Merlin	Jl. Jenderal Sudirman
+-9.10687	124.89581	20	Bank	BPR Tanjung Pratama	Jl. Sudirman
+-9.10691	124.88253	14	Travel	Preimo	Office 212, The Binary Tower, Business Bay, Dubai
+-9.10693	124.88895	29	Minimarket	Toko Bintang Terang	Belu
+-9.10696	124.89658	61	Beauty and barber	Barber Box Atambua	Jl. Jenderal Sudirman
+-9.10698	124.89676	16	Pharmacy	Apotek Sumber Sehat	Jl. Sudirman No.28
+-9.10699	124.89705	25	Bank	Bank Danamon	Jl. Merdeka No.27
+-9.10701	124.89706	70	Other places	Simpatindo Multi Media PT	Jalan Jenderal Sudirman 46
+-9.10705	124.89368	4	Restaurant	Angkasa Swalayan	Jl. Soekarno - Hatta
+-9.10705	124.89397	14	Clinic	Cosmetic Dentistry	Villa No 2, 3 Street, SE 1
+-9.10707	124.88970	26	Minimarket	Toko Matahari	8f942e9a6176b60
+-9.10707	124.89430	12	Government office	Dinas Pariwisata Kabupaten Belu	Jl. Soekarno - Hatta No.28
+-9.10711	124.89305	31	Other places	Gereja St. Mikhael Webora	Webora
+-9.10719	124.89348	39	Other places	Smilerite Dental Care	Villa No 2, 3 Street, SE 1
+-9.10720	124.88840	72	Other places	Flavours Corner’s	Pasar Baru
+-9.10722	124.89677	37	Attraction	Barbershop	Jl. Imam Bonjol
+-9.10728	124.89335	33	Restaurant	Rumah Makan Bundo Kanduang	Jalan Soekarno - Hatta Berdao Atambua
+-9.10730	124.89315	14	Clinic	Orthodontics	Villa No 2, 3 Street, SE 1
+-9.10730	124.89359	2	Church	GMIT Jemaat Polycarpus Atambua	Jl. Soekarno - Hatta
+-9.10734	124.89264	19	Bank	Bank Bni Atambua	Jl. Soekarno - Hatta Jl. Raya Atambua
+-9.10736	124.89900	29	Other places	Polres Belu	Jl. Ahmad Yani No.3, RT.018/RW.006
+-9.10740	124.89911	5	Shop	Millenial printing	Jl. Ahmad Yani No.2
+-9.10742	124.89223	30	Restaurant	Warung Prasmanan Bu Endang	Jalan Jelas Berdao
+-9.10745	124.89413	48	Other places	Kantor Notaris Morgant Febrian Adoe Kadji	Belu
+-9.10757	124.89268	13	Bank	BNI Kanca Atambua	Jalan Sukarno Hatta - Amtabua
+-9.10761	124.89804	23	Government office	BPJS Ketenagakerjaan Cabang Belu Atambua	Jl. Timtim Pasar Lama No.27
+-9.10763	124.89293	48	Shop	Distro Double THREE	Jl. Soekarno - Hatta No.32
+-9.10767	124.89444	37	Other places	Kantor pos Atambua	Tanah Merah
+-9.10768	124.89288	39	Other places	Air terjun mauhalek	Jalan Raya Atambua
+-9.10768	124.89288	51	Other places	𝔸.𝕄.𝔼 𝔹𝕒𝕣𝕓𝕖𝕣𝕤𝕙𝕠𝕡	Rinbesi, Atambua Sel., Kabupaten Belu, Nusa Tenggara Tim. 85
+-9.10772	124.88958	39	Other places	BRI UNIT PASAR BARU Cs_085134080129	Jl. Vektor Lidak
+-9.10778	124.89157	40	Other places	Kampung Baru	Belu
+-9.10779	124.88284	16	Hospital	Laboratorium Rst Atambua	Jl. Piere Tendean
+-9.10781	124.89493	55	Other places	Atambua Kab. Belu	Atambua
+-9.10782	124.89595	54	Other places	NOTARIS/PPAT FENCE FERDELINA HURU, SH. M.kn	Belu
+-9.10783	124.88660	32	Shop	Centro Elektronik & Computer	Belu
+-9.10784	124.88271	24	Hospital	Rumah Sakit Atambua	Belu
+-9.10785	124.88271	17	Hospital	RS TNI Atambua	Jalan Piere Tendean, Gerbades
+-9.10786	124.89932	8	Restaurant	Pasar Lama	Fatubenao
+-9.10787	124.89885	25	Hotel	Hotel Klaben	Jl. Dubesi Nanaet No.4
+-9.10788	124.89262	36	Restaurant	Nasi Goreng Sapurata	Atambua Atambua City
+-9.10790	124.89001	34	Minimarket	Toko Gloria (Atambua)	Jl. Pramuka, Berdao, Kec. Atambua Bar
+-9.10791	124.89101	43	Travel	Kampung adat nualain	Belu
+-9.10800	124.89699	58	Other places	Romei Theater	Belu
+-9.10801	124.88946	17	Church	Gereja Anugerah Atambua	Anugerah
+-9.10811	124.88909	48	Bank	Bank BRI Teras Pasar Baru Atambua	Jl. Pramuka
+-9.10811	124.88955	28	Restaurant	Bakso Borju	Belakang Mahkota
+-9.10811	124.88955	57	Other places	Atambua Kab. Belu	Atambua
+-9.10811	124.88955	62	Other places	Haliren	Atambua
+-9.10811	124.88955	8	Shop	Belu Indah-Pasar baru Atambua	pasar baru
+-9.10811	124.88984	4	Restaurant	Toko Sarinah	jln.Pramuka
+-9.10812	124.88609	15	Restaurant	Warung Bangkalan 2	Jl D C Saudale
+-9.10812	124.88943	27	Restaurant	Anugerah Pratama	pramuka
+-9.10813	124.88958	17	Shop	S-Cell Soepomo Km. 2 Atambua	Jl. Soepomo Km. 2 Atambua dekat Pengadilan Negeri Atambua
+-9.10816	124.88836	35	Other places	Praktek Dr. Merry Taolin, Spog	Belu
+-9.10817	124.88557	24	Restaurant	Rumah Makan Pujasera 21	Jln. D.C Saudale / Cabang Biba, Pasar Baru
+-9.10818	124.88733	27	Other places	NSS HONDA Atambua	Jalan Adam Malik 34
+-9.10818	124.89695	14	Restaurant	Warung Makan Pak No Lamongan	JL Moruk Pasunan
+-9.10820	124.89201	64	Beauty and barber	Salon Renata	Belu
+-9.10822	124.88665	59	Beauty and barber	Lilis salon	Belu
+-9.10823	124.88826	12	Bank	Bank Mandiri Atambua	Jalan Pramuka 6
+-9.10825	124.88494	57	Other places	Kantor Pelayanan Jasa Raharja Atambua	Jln.D.C.Saudale
+-9.10825	124.89228	20	Government office	Dinas Pertanian dan Perkebunan	Jalan Raya Atambua
+-9.10827	124.89108	31	Other places	Roda Baru Atambu	Jalan Pramuka 8
+-9.10829	124.88843	10	Bank	BANK BPR Danamas Belu	JL. Pramuka Pasar Baru Atambua
+-9.10832	124.89089	27	Restaurant	Rm.wawan Jaya	Jalan Pramuka 48
+-9.10835	124.89137	22	Shop	Konter Hasta Smartphone	Jalan Pramuka 6
+-9.10835	124.89137	24	Shop	HASTA Cell Atambua	Jalan Pramuka 6
+-9.10840	124.89188	36	Other places	Klinik Belu Moris Diak	Depan Gereja Polycarpus
+-9.10842	124.89112	47	Shop	Toko New Restu Ibu	Jl. Pramuka
+-9.10846	124.89156	27	Shop	Jln Pramuka No.3	Jalan Pramuka 6
+-9.10860	124.89147	13	Shop	S Cell RPB	Jl. Pramuka No.3
+-9.10867	124.88689	22	Restaurant	RM Matahari Milenium	Tini, Jl. I. J. Kasimo
+-9.10879	124.88673	26	Restaurant	Warung Suramadu cabang biba	Jl. I. J. Kasimo
+-9.10889	124.85165	40	Other places	Taruik Tuntuni	Belu
+-9.10892	124.88342	6	School	SMP Negeri Umanen	JL. L. A. Bone Tuntuni Onoboi
+-9.10894	124.89327	19	School	SDI Tanah Merah I	Jl. Pupuk No.4 - Tanah Merah
+-9.10908	124.89178	16	Pharmacy	Kimia Farma Atambua	Jalan Mohammad Yamin
+-9.10908	124.89200	21	Minimarket	Paris Indah	Jalan Mohammad Yamin
+-9.10920	124.89494	36	Beauty and barber	Miranda Salon	Belu
+-9.10927	124.89179	12	Restaurant	Tk Golden Bakery	Beirafu West Atambua
+-9.10942	124.88766	8	Shop	Pegadaian Pasar Baru Unit	Jl. Pramuka, Atambua
+-9.10942	124.89545	49	Beauty and barber	D'Chatrine Salon	Jln Letjend Soeprapto Tanah Merah
+-9.10953	124.89185	38	Clinic	Good Dentist Atambua	Jl Mohamad Yamin No.8
+-9.10958	124.89198	16	Bank	Nasari KC Atambua	Jl. Moh. Yamin No.8
+-9.10978	124.89158	52	Other places	RSUD Atambua	Samping katedral
+-9.10988	124.89147	35	Other places	Toko Serafim	Jl. Moruk Pasunan No.1
+-9.10996	124.88953	18	School	SMA 1 kefamenanu	Belu
+-9.10996	124.89172	12	Shop	Toko Pelita	Jl. Sukarno
+-9.11000	124.89162	46	Other places	CV. Timor Raya	Jalan Mohammad Yamin 1
+-9.11010	124.88293	37	Cafe	Cafe Amor	Jl. Kapten Tendean
+-9.11016	124.88484	23	Government office	Dinas Nakertrans Kab. Belu	Belu
+-9.11017	124.89486	45	Other places	Mj salon	seo desa rinbesihat kecamatan tasifeto barat,\n Belu NTT
+-9.11018	124.89120	38	Restaurant	D'sy Donuts & Bakery	Jalan Moruk Posunan, Tini
+-9.11027	124.84526	41	Other places	Taruik Halibada	Belu
+-9.11035	124.89044	8	Government office	Kantor Dinas Kehutanan Kabupaten Belu	Jalan Moruk Pasunan, Kelurahan Rinbesi
+-9.11039	124.89202	26	Restaurant	Pelita Bakery	Belu
+-9.11042	124.89062	29	Government office	UPT KPH Wilayah Kabupaten Belu	Belu
+-9.11044	124.89188	13	Hotel	Penginapan Alam Subur	Alam Subur
+-9.11052	124.89219	14	Shop	toko Piala Mas	Km.1
+-9.11054	124.88920	14	School	Pondok Pesantren Al-Muhajirin Atambua	Jl. Dewi Sartika Tini, Manuaman
+-9.11056	124.85666	41	Other places	Taruik Wetahanco	Belu
+-9.11057	124.88850	21	Restaurant	Warung Dessy	Belu
+-9.11076	124.88890	48	Other places	Madrasah Aliyah Swasta Al-Muhajirin	Belu
+-9.11078	124.87209	36	School	Paud Weaituan	Weaituan, RT.21
+-9.11084	124.89197	5	Minimarket	Ud Wijaya Atb	8f942e9a6009684
+-9.11085	124.89042	45	Beauty and barber	Centro Beauty	Jl. Moruk Pasunan
+-9.11100	124.88846	36	Restaurant	Rumah Makan Rizquna	Belu
+-9.11102	124.88559	38	School	SD INPRES Tini	Jl. Loro Lamaknen
+-9.11103	124.88705	22	Restaurant	Bakso Ragil	Jl. I. J. Kasimo
+-9.11103	124.88992	57	Other places	Sing Station	Belu
+-9.11118	124.89244	14	Hotel	Km 1 Atambua	Belu
+-9.11128	124.88972	26	Restaurant	Warung Pak No	Jl. Moruk Pasunan
+-9.11139	124.86555	44	Other places	Tariuk Kakua	Belu
+-9.11139	124.88728	57	Beauty and barber	Vera Salon	Jalan I. J. Kasimo Manuaman Atambua Sel
+-9.11141	124.88947	14	Restaurant	Raja Rasa Restaurant	Rinbesi South Atambua
+-9.11142	124.89212	25	Shop	Toko New Randika	Rinbesi South Atambua
+-9.11156	124.88345	40	Other places	UD Matador	Belu
+-9.11166	124.88779	55	Car and motorbike	Bengkel Las Poetra Adonara	Belu
+-9.11167	124.88774	62	Other places	Penjahit Kasih Atambua	Belu
+-9.11168	124.88863	18	Restaurant	Rumah Makan Am Pm	Dulu Rumah Makan 99/kyu kyu, Jl. Moruk Pasunan
+-9.11172	124.88799	42	Shop	gilbert shop	Jl. Moruk Pasunan
+-9.11172	124.88864	29	Restaurant	Rumah Makan 99 Kyu Kyu	Belu
+-9.11180	124.89201	17	Shop	Thonbers Computer	Jl. Moh. Yamin No.KM.1
+-9.11197	124.88245	42	Other places	SENCO	Belu
+-9.11218	124.89175	15	Pharmacy	Apotik 7 Pulau Atambua	Jl. Raya Atambua
+-9.11221	124.89173	64	Other places	Laboratorium Klinik Prolife	Jl. Moh. Yamin No.Km 1
+-9.11248	124.89198	4	Car and motorbike	Dealer Mobil Suzuki Atambua	Belu
+-9.11260	124.89168	3	Shop	New Rahayu Group	Jl. Moh. Yamin Jl. Raya Atambua No.45
+-9.11266	124.89153	22	Restaurant	Takana Juo	Belu
+-9.11277	124.86001	44	Other places	Taruik Sunmeta	Belu
+-9.11284	124.88328	17	Mosque	Masjid Khusnul Khatimah Atambua	Belu
+-9.11288	124.89132	21	Cafe	MUSE cafe & bar	Jalan M yamin
+-9.11314	124.89143	2	Cafe	Solusi cafe	Jl. Raya Atambua
+-9.11329	124.89116	32	Shop	Agen Galon Le Minerale Sinar Gemilang	Jl. Moh. Yamin No.Km.2
+-9.11330	124.89127	51	Other places	Sinar Gemilang. Po	Jalan Mohammad Yamin
+-9.11331	124.89121	16	Shop	Cellular Service Atambua	Jl. Moh. Yamin Jl. Raya Atambua
+-9.11331	124.89211	15	Shop	SMK Cartintes Atambua	Tn.Bakel
+-9.11331	124.89211	60	Travel	Webot	Haekesak
+-9.11332	124.89211	10	Hotel	Homestay Atambua Inn	Belu
+-9.11332	124.89211	12	Government office	KPU Kabupaten Belu	Belu
+-9.11332	124.89211	15	Bank	KSP Kopdit Cendana Timor	Atambua Kel., Atambua Selatan, Belu, Indonesia
+-9.11332	124.89211	19	Government office	Polsek Raihat	jalan perintis no 1 Desa Tohe kecamatan Raihat Belu, Indones
+-9.11332	124.89211	23	Shop	Wa 081230841943 Grosir Bunga Mawar di Atambua Tasifeto Laen Manen	Atambua Kel., Atambua Selatan, Belu, Indonesia
+-9.11332	124.89211	24	School	Sdk Lafaekfera	Belu
+-9.11332	124.89211	27	Government office	Wedomu	Belu
+-9.11332	124.89211	28	Other places	Pt Surya Batara Mahkota Suzuki Mobil	Jl Muhamad Yamin,KM1 Atambua
+-9.11332	124.89211	7	Cafe	Hangout Cafe & Resto	Jalan Adam Malik 006, Beirafu Kel., Atambua Barat, Belu, 857
+-9.11333	124.89112	51	Other places	Kupang NTT	Belu
+-9.11334	124.89113	43	Other places	Apodeti	Belu
+-9.11340	124.89108	38	Restaurant	Warung Hello Kitty	Rinbesi South Atambua
+-9.11348	124.89127	26	Restaurant	Warung Bakso Gemilang	Belu
+-9.11350	124.88360	18	Restaurant	UD.Bhatara	simpang 3 Lakafehan
+-9.11351	124.88357	42	Other places	Pondok Pesantren Al-muhajirin Atambua	Jln Dewi Sartika, Tini, Manuaman, Kec. Atambua Selatan, Kab
+-9.11351	124.88360	37	Hotel	KOS Pelita	Belu
+-9.11351	124.88393	28	Other places	SMK Negeri 1 Atambua	Jalan Loro Lamaknen
+-9.11351	124.88393	39	Other places	SMKN 1 Atambua	Jl. Loro Lamaknen
+-9.11351	124.88685	64	Other places	Tini Atambua	Belu
+-9.11352	124.88354	43	Other places	𝐋𝔞𝚔𝔞𝔣𝔢𝔥𝔞𝔫	Jalur Manis Lakafehan
+-9.11376	124.88737	22	Restaurant	De Mart Resto	Belu
+-9.11384	124.88215	42	School	SD Inpres Tenubot	Jl. Flobamora Atambua
+-9.11402	124.88227	30	Other places	SMPN 2 Atambua	Tini, Jl. Loro Lamaknen No.Kelurahan
+-9.11429	124.88943	6	School	MTsS Al-Muthmainnah	Jl. No Amalo
+-9.11431	124.89065	40	Other places	Grand Bukit Lolowa	Jl. Santo Petrus, Kelurahan Fatukbot
+-9.11435	124.88743	11	Sport	MauHalek Waterfall	Weluli
+-9.11439	124.88769	26	Mosque	Masjid An-Nur	Belu
+-9.11466	124.89092	2	Hotel	Hotel King Star	Jalan Raya Atambua No.Km. 2
+-9.11528	124.85194	37	Other places	Taruik Besmuti	Belu
+-9.11588	124.87824	43	Other places	Kelurahan Manuaman	Tini
+-9.11600	124.89090	49	Other places	Sma Stella Maris Atambua	ATAMBUA
+-9.11621	124.88815	20	Church	GSJA Bukit Kemuliaan	Belu
+-9.11648	124.89023	38	Pharmacy	Apotik Sahabat	Jalan Imam Bonjol
+-9.11662	124.89043	48	Other places	Tugu Garuda	Simpang Lima
+-9.11694	124.88977	37	Shop	Hepi Bangunan	Jl. Moh. Yamin
+-9.11694	124.88978	35	Shop	Happymart	Belu
+-9.11718	124.88973	4	Hotel	Atambua Inn	Unnamed Road
+-9.11761	124.88943	3	Car and motorbike	Dealer Mobil Suzuki Atambua	Belu
+-9.11770	124.88245	54	Other places	MJH Anugerah Atambua	Jl.Meo Abekunatun - Kelurahan Lidak - Kecamatan Atambua Sela
+-9.11782	124.88322	16	Church	GMIT Jemaat Anugerah Atambua	Jl. Meo Abekunatun
+-9.11826	124.88902	19	Government office	Kelurahan Umanen	Jl. Obenani
+-9.11826	124.88902	41	Other places	SMK Negeri 3 Atambua	Jalan Raya Atambua 31
+-9.11826	124.88902	41	Shop	Gadai Mas Atambua	Jl. Vetor Lidak, Kelurahan Beirafu Kec. Atambua Barat
+-9.11826	124.88902	43	Other places	Sdk Webora	Dusun Webora
+-9.11826	124.88902	61	Travel	Fulan fehan	Maudemu
+-9.11829	124.88901	29	Cafe	Estribi home	Jln. Maroe rai rai RT.03 RW 01, Kec. Atambua Selatan, Kel. L
+-9.11856	124.87888	34	Other places	SKY Studio Photography	Belu
+-9.11861	124.84943	42	Other places	Taruik Manukiik	Belu
+-9.11943	124.88818	31	School	SDK Lafaekfera	Unnamed Road
+-9.11951	124.89398	36	Other places	Yayasan Gracia Hati Mulia	Belu
+-9.11992	124.88940	2	Church	GPdI Shalom Atambua	Belu
+-9.12008	124.87616	43	Other places	Smp Negeri Raimanuk	Webora
+-9.12027	124.80389	44	Other places	Taruik Tainiki	Timor Tengah Utara
+-9.12131	124.88873	35	Other places	Gank Guan Km2	Kilometer 2
+-9.12167	124.85111	43	Other places	Foho Lidak	Belu
+-9.12167	124.86000	41	Other places	Taruik Tukuneno	Belu
+-9.12230	124.88872	17	Clinic	GoodDentist Atambua	Jalan Mohammad Yamin 8
+-9.12294	124.88264	51	Other places	Sma Taruna Lidak Atambua	FATUBITI
+-9.12318	124.88944	27	Sport	Psht Belu Atambua	Belu
+-9.12385	124.88834	26	Other places	Pengadilan Negeri Atambua	Jl. Prof Soepomo Sh Jl. Raya Atambua
+-9.12395	124.88091	4	Church	Gereja Katolik St. Petrus	Belu
+-9.12416	124.81861	42	Other places	Foho Fomalas	Timor Tengah Utara
+-9.12469	124.89914	3	Church	GMIT Jemaat Ebenhaezer Asulun	Jl. Tn. Bakel
+-9.12474	124.88364	38	Other places	Stisip Fajar Timur Atambua	Belu
+-9.12497	124.89885	15	Government office	Desa Kabuna	Haliwen
+-9.12497	124.89885	16	Sport	MauHalek Waterfall	Weluli
+-9.12497	124.89885	17	Hotel	Panti Asuhan Pondok Mercy Atambua	Asuulun Atambua Selatan, Nusa Tenggara Timur, Indonesia
+-9.12497	124.89885	27	School	BEM Stisip Fajar Timur	kabupaten belu
+-9.12497	124.89885	52	Other places	Perpustakaan DESA Kabuna	Haliwen
+-9.12501	124.88891	43	Other places	Lapas Kelas IIB Atambua	Kilo Meter 3
+-9.12722	124.88802	11	Government office	Kejaksaan Negeri Belu	Jl. Ja Soeprapto Jl. Raya Atambua
+-9.12769	124.88736	49	Other places	ROL Photovideography	Jln.R.Soeprapto Km.3 Atambua
+-9.12791	124.89293	25	Church	Gereja Bukit Kasih	Belu
+-9.12791	124.89536	36	Other places	Uptd Puskesmas Atambua Selatan	Atambua
+-9.12862	124.88715	47	Restaurant	Manu Aman Silole	Belu
+-9.13056	124.87167	44	Other places	Foho Mahanu	Belu
+-9.13083	124.83166	41	Other places	Foho Fatubaun	Belu
+-9.13096	124.89823	17	Hotel	Panti Asuhan Pondok Mercy Atambua	Asuulun Atambua Selatan, Nusa Tenggara Timur, Indonesia
+-9.13099	124.89836	34	Other places	RDM Atambua	jln. mente,assulun RT : 012/RW:004, Kelurahan
+-9.13154	124.88937	27	Restaurant	Emmy Cake Atambua	Jl. Raya Atambua
+-9.13252	124.88950	14	Church	Gereja St Yohanes Baptista Besikama	St. Yohanes Baptista
+-9.13300	124.89857	9	School	SMK Kesehatan	JL. R. SOEPRAPTO
+-9.13480	124.89202	63	Other places	Santa Crus Atambua	Jl. Raya Atambua
+-9.13637	124.86597	36	Other places	SMA Negeri 2 Atambua	Jalan Adi Sucipto 39
+-9.13888	124.87672	18	School	SMP Negeri 3 Atambua	Belu
+-9.14069	124.89986	53	Other places	Kolam Renang Tirta	Belu
+-9.14086	124.85558	22	School	SDK Halituku	Halituku
+-9.14472	124.87888	38	Other places	Mota Hali (periodiskt vattendrag i Indonesien, Nusa Tenggara Timur, la	
+-9.14528	124.83193	41	Other places	Mota Tabean	
+-9.14888	124.81139	42	Other places	Nuuf Bileli	Timor Tengah Utara
+-9.15413	124.84528	39	Other places	Kampung Adat Matabesi	
+-9.15427	124.89656	30	Park	Hutan Jati Nenuk	
+-9.15695	124.80750	44	Other places	Nuuf Robus	Timor Tengah Utara
+-9.16430	124.89362	28	Government office	Kantor Desa Naekasa	Belu
+-9.16576	124.89521	17	Church	Gereja Paroki St.antonius Padua Nela	Nenuk
+-9.17146	124.89388	53	Other places	Aula SVD Nenuk	Nenuk
+-9.17318	124.89627	40	Other places	SMA Seminari Santa Maria Immaculata Lalian	Nenuk
+-9.17660	124.86559	12	School	Smas Stela Gratia Atambua	Belu
+-9.17861	124.89429	17	Church	Gereja Paroki St.antonius Padua Nela	Nenuk
+-9.17948	124.88972	28	School	SMK Santo Yosef Nenuk	Nenuk
+-9.17949	124.88997	47	Other places	SMK Katolik St Yosef Nenuk	JL. NELA RAYA
+-9.18010	124.89298	56	Other places	Biara Susteran Putri Maranata	Belu
+-9.18417	124.80916	37	Other places	Foho Maubesi	Timor Tengah Utara
+-9.18720	124.88546	43	Other places	Komsos Paroki Labur	Jl. Raya Halilulik-Betun
+-9.18805	124.89388	47	Other places	Foho Takabikan	Belu
+-9.19001	124.89639	41	Other places	Foho Laleboan	Belu
+-9.19138	124.82472	49	Other places	Foho Beko	Belu
+-9.19202	124.81806	54	Other places	Mota Boenana	Sifaniha
+-9.19306	124.88695	49	Other places	Foho Tasilor	Belu
+-9.19778	124.84444	44	Other places	Foho Loles	Belu

@@ -1,0 +1,740 @@
+-8.30033	114.28220	23	Cafe	Angkringan Gesah	Banyuwangi
+-8.30052	114.27240	58	Other places	Cangkring LBF	Banyuwangi
+-8.30057	114.27299	47	Sport	Arema Sport	JL Krajan No.21, RT.03/RW.02
+-8.30072	114.27610	27	Other places	TKM Khodijah 130 Pengatigan	Ds Pengatigan Kec. Rogojampi
+-8.30104	114.28881	7	Restaurant	Roti Badut	Jl. Perumahan Griya Gurit Permai
+-8.30106	114.29957	52	Other places	UD Jaya Subur	Banyuwangi
+-8.30107	114.24529	3	Restaurant	Warung Seblang	jl Krajan Timur Desa
+-8.30107	114.28921	8	Sport	Salim Fitnes Club	Jl. Perumahan Griya Gurit Permai No.13-14 BLOK S
+-8.30116	114.26321	23	Cafe	Kolam Pancing CLARISA	Banyuwangi
+-8.30116	114.29960	5	Restaurant	Basko Tangkar	National Rte 3
+-8.30117	114.27374	42	Other places	Songon Banyuwangi	Banyuwangi
+-8.30123	114.29904	9	Hospital	Puskesmas Gitik	Jalan Diponegoro No.24
+-8.30135	114.29957	19	School	SMP Negeri 2 Rogojampi	Jl. Raya Pakistaji
+-8.30142	114.29974	6	Bank	Nusamba Rogojampi	Jalan Raya Rogojampi
+-8.30181	114.28210	55	Beauty and barber	Liebe Salon	Perum Wpi 1 Blok D23 Pengatigan
+-8.30183	114.28243	6	Restaurant	Dapur Paraniku	Perumahan WPI 1 Blok E No.28
+-8.30186	114.27629	5	School	MTs Negeri Rogojampi	Banyuwangi
+-8.30202	114.29465	25	Shop	Purnomo Pambudi	Jalan Lurah Mui no 38 Dusun sidomulyo rt01 rw01, Desa Gitik
+-8.30223	114.26141	27	Restaurant	Warung Belumbang Asri	Belumbang
+-8.30227	114.29724	7	Shop	Toko Gunung Mas Rogojampi	Jalan Raya Rogojampi 37
+-8.30229	114.29794	34	Other places	Western Union	Jl Raya Rogojampi No 189 Rogojampi
+-8.30234	114.28279	6	Cafe	Warung Tenan	Jalan Kalimosodo
+-8.30238	114.29774	19	Bank	Bank Jatim	Jl. Raya Jember No.18
+-8.30247	114.29430	30	Cafe	Angkringan Basma	Unnamed Road
+-8.30250	114.29751	28	Restaurant	Rogojampi Food Court	Jalan Raya Rogojampi 37
+-8.30252	114.28548	22	Restaurant	Toko Elmira Grosir	Jalan Puntodewo 4
+-8.30255	114.27873	50	Beauty and barber	Eka Cantika Salon and Spa	Rogojampi lapangan lugjag
+-8.30258	114.27868	26	Cafe	Imagine Coffee	JL KH Hasyim asyari, Jagalan, Rogojampi (belakang gedung MWC
+-8.30258	114.29546	1	Cafe	Kopi Teko	Banyuwangi
+-8.30265	114.29497	1	School	SMK PGRI Rogojampi	Jl. Terminal Gitik Kec. Rogojampi Tlp./Fax (0333) 632693
+-8.30278	114.29731	-24	Gas station	SPBU Banyuwangi Rogojampi TAC	Jl. Raya Sawahan No.36, Dusun Sidomulyo, Gitik, Kec. Kabat
+-8.30283	114.27760	9	Sport	Lapangan Lugjag	Pengatigan Rogojampi Banyuwangi
+-8.30289	114.29647	50	Other places	Pasar Hewan GITIK	Banyuwangi
+-8.30301	114.29597	46	Shop	Gajah Plafon	Banyuwangi
+-8.30311	114.29734	19	Government office	KUA Kecamatan Rogojampi	Karang Bendo, Rogojampi
+-8.30315	114.28595	30	Other places	CV. Bandi's EXE	JL ANTOGAN NO 23 GURIT DESA PENGATIGAN
+-8.30321	114.29710	12	Travel	Terminal Rogojampi	Jl. Raya Jember No.18
+-8.30330	114.29020	31	Other places	Smanrog	Jalan Ali Sakti 2
+-8.30330	114.29020	69	School	Belajar.id	Jalan Ali Sakti 2
+-8.30330	114.29135	14	Shop	Petshop Papibroo	Dsn Gurit RT 01 RW 01 DS Pengatigan Kecamatan Rogojampi Kabu
+-8.30338	114.27774	36	Restaurant	Lapak Alvi Sayur	Banyuwangi
+-8.30341	114.29697	15	Shop	Sawerigading Rogojampi	Jl. Raya Rogojampi (selatan Terminal) Rogojampi
+-8.30343	114.29462	18	School	SD Negeri 2 Gitik	Banyuwangi
+-8.30346	114.20296	41	Restaurant	Bakso Gaul Gendoh Banyuwangi	Banyuwangi
+-8.30353	114.28226	-7	Gas station	PERTAMINA	Banyuwangi
+-8.30360	114.29702	14	Bank	Bank BNI KCP Rogojampi	Jl. Raya Rogojampi No.6A 6B
+-8.30366	114.29356	4	Shop	Banyuwangi Laptop and Camera	Jln Lurah Mui No.6, RT.2/RW.2
+-8.30367	114.29012	13	School	SMA Negeri 1 Rogojampi	Jl. Ali Sakti No. 2, Pengantigan, Rogojampi
+-8.30367	114.29668	24	Shop	Cinta Collection	Jalan Raya Rogojampi 114
+-8.30368	114.20895	18	Cafe	Omah Santai Cafe	Jl.Abdurrahman Fuhry
+-8.30371	114.29700	4	Hotel	Villa Griya Sandi	Jalan Raya Rogojampi 5
+-8.30376	114.28207	6	Cafe	Ngingu Kopaytiam	RUKAN SPBU ERDE JAYA
+-8.30377	114.25953	8	Travel	Dsn Krajan kidul - lemahbangkulon	Jalan Jember 179
+-8.30378	114.29669	32	Car and motorbike	Planet Ban Pasar Baru Rogojampi	Jl. Raya Pasar baru rogojampi No. 48 Rt. 001/ 001 Kel. Rogoj
+-8.30379	114.29506	38	Other places	SMPK BAKTI Rogojampi	Banyuwangi
+-8.30387	114.28143	39	Travel	Wisata Banyuwangi	Perum GPI, Blok Merak, No 6, Desa Pengatigan
+-8.30394	114.20611	32	Beauty and barber	Salon Triagung	Jl. Aruji Karta Winata
+-8.30403	114.29781	24	Restaurant	Kebun Bibit	Jalan Pancoran Mas 22
+-8.30408	114.28898	26	School	SD Negeri 2 Pengatigan	Banyuwangi
+-8.30408	114.29906	42	Sport	Jv cyclingpro	Pancoran mas No.25
+-8.30410	114.29658	10	Cafe	Warung Angsle & Kacang Ijo	Jl. Raya Rogojampi No.9-49
+-8.30414	114.29364	27	Other places	SMP Negeri 3 Rogojampi	Jl. Ki Hajar Dewantara
+-8.30417	114.29656	5	Restaurant	Conato Bakery and Cafe	Jalan Raya
+-8.30418	114.20821	31	Mosque	Masjid Jami Nurul Huda	Jl.Abdurrahman Fuhry No.5, Gendoh Krajan
+-8.30418	114.29652	81	ATM	ATM Bank BCA	Jl. Raya Rogojampi
+-8.30426	114.29665	40	Other places	JNE Alas Malang	Jl. Jrs Alas Malang 1 RT 001 RW 002 Ds. Singojuruh Kec. Sing
+-8.30436	114.29456	14	Church	Gereja Katolik Stasi Bintang Timur, Rogojampi	Jl. Ki Hajar Dewantara
+-8.30442	114.20570	14	Restaurant	AHIRA Mini Swalayan	Jl.Sultan Agung 28
+-8.30445	114.27721	53	Other places	Dusun Lugjag	Jln Bringin
+-8.30446	114.20584	4	Restaurant	Griya Kuliner Banyuwangi	Ds Gendoh, Sempu, Banyuangi
+-8.30446	114.20593	40	Restaurant	Griya Kuliner Pak Agus	Jl. Aruji Karta Winata No.:77
+-8.30455	114.20740	27	Hospital	Puskesmas Gendoh	Banyuwangi
+-8.30459	114.28514	31	Other places	MTs Negeri 10 Banyuwangi	Jl. Songgon KM. 2 Pengatigan Rogojampi
+-8.30459	114.28514	61	Other places	Treeyas.indonesia	The Sunrise of Java - Indonesia
+-8.30463	114.28501	45	Other places	Perumahan Wahana Pengatigan Indah 2	jln songgon pengantigan rogojampi
+-8.30465	114.29597	2	Hospital	RSU PKU Muhammadiyah Rogojampi	Jalan Diponegoro No.20
+-8.30469	114.26016	33	Mosque	Masjid Al-Bahri	Jl. Tawang Alun No.77
+-8.30474	114.28146	53	Other places	Foto Prawedding	Perum Pengantigan Indah, Blok Merak, No.6, Krajah, Pengatiga
+-8.30479	114.29264	71	Other places	Kib Cepat Rogojampi	Jl. St. Rogojampi No.51
+-8.30480	114.29253	26	Other places	Stasiun Rogojampi	Banyuwangi
+-8.30485	114.28147	30	Other places	Osing Studio	Jalan Songgon Perum Griya Pengantigan Indah, Blok Merak, Nom
+-8.30486	114.29239	42	Other places	St.Rogojampi Banyuwangi	Banyuwangi
+-8.30488	114.29601	30	Restaurant	Warung Sate Cak Obiy	Banyuwangi
+-8.30490	114.29619	15	Mosque	Masjid Baiturrohiem Rogojampi	Jalan Raya Rogojampi 35
+-8.30498	114.29245	62	Sport	Herona Express Kantor Perwakilan Rogojampi	Jalan Stasiun KA, Rogojampi
+-8.30499	114.29420	15	Cafe	Kampung Baru, Rogojampi	Rogojampi
+-8.30500	114.20837	4	Sport	Sinar Gym	Jalan Raya Gendoh
+-8.30502	114.29102	8	Shop	Toko Pakaian Sinar Jaya	Jl. Punto Dewo No.250
+-8.30517	114.29430	8	Shop	Toko Gunung Mas Rogojampi	Jalan Raya Rogojampi 37
+-8.30522	114.29237	32	Cafe	Kopi Tember	Jl. St. Rogojampi No.49-71
+-8.30528	114.25110	40	Other places	Kali Tuban (vattendrag i Indonesien, Jawa Timur, lat -8,31, long 114,2	
+-8.30538	114.29562	21	Restaurant	Rocket Chicken Rogojampi	Jalan Raya
+-8.30543	114.29510	52	Other places	Kantor Pemasaran Perumahan Pesona Rogojampi Raya	Banyuwangi
+-8.30548	114.29240	44	Beauty and barber	Salon Rara"	Jln Jajang surat Karang Bendo ROGOJAMPI BANYUWANGI .JAWA TIM
+-8.30549	114.24357	26	Other places	SMPN 1 Singojuruh	Jln. Padang no 52 Singojuruh
+-8.30556	114.29906	4	Restaurant	Bakso Urat Bang Kevin	Jl. KH Hasyim Asyari
+-8.30559	114.29221	35	Shop	Toko Vasco	Banyuwangi
+-8.30561	114.20935	20	Restaurant	Sego Pecel Mak Rus	Jalan Raya Gendoh
+-8.30564	114.29242	1	Cafe	Simpang Telu Cafe	Jl. Prejengan II
+-8.30564	114.29555	11	Shop	Toko Pojok Dupa	Jl. KH. Wahid Hasyim
+-8.30577	114.28242	17	Hotel	Perumahan GPI rogojampi	Banyuwangi
+-8.30589	114.29302	18	Restaurant	Nasi Segok Cawuk Bu Mantih	Jl. KH. Wahid Hasyim
+-8.30591	114.27668	31	Car and motorbike	ABS Auto Barokah Service	Jl. Bringin
+-8.30591	114.29494	40	Church	Tik Liong Tian Chinese Temple	Jalan Raya Jl. Raya Rogojampi No.69
+-8.30593	114.29300	5	Shop	Toko Springbed Banyuwangi ( Moeng Jaya Mebel )	Jl. Stasiun Prejengan
+-8.30605	114.28297	46	Restaurant	DAPUR WITA Home Cooking	Perum Griya Pengatigan Indah (GPI) Blok Merpati No 15 Depan
+-8.30608	114.23976	62	Other places	GP Banyuwangi	Banyuwangi
+-8.30608	114.29196	40	Other places	Internasional.com	Jl. Raya Stasiun 100m Selatan stasiun
+-8.30611	114.29485	7	Shop	Optik HGT Jaya	Jl. Raya Pasar Baru No.32
+-8.30621	114.20415	2	School	Ponpes al-achyar malar	Jl. Kh. Khoiruddin
+-8.30622	114.28302	27	Other places	Tkit Al-Uswah 5 Rogojampi	Perum, Jl. Griya Pengatigan Indah blok Nuri 1
+-8.30623	114.20416	5	Restaurant	UPTD pasar gendoh	Jalan Aruji Karta Srinata
+-8.30623	114.29321	56	Other places	Cubes 1727 Architectural Visualization	Ahsana Cluster Blok G12
+-8.30625	114.29373	7	Cafe	Warung Kopi Angin Malam Suga	Jl. Raya Pasar Baru No.60
+-8.30625	114.29475	3	Shop	Sinar Kencana	Jalan Raya Rogojampi 140
+-8.30629	114.29351	35	Shop	Pelangi Jaya Baru	Banyuwangi
+-8.30631	114.29330	62	Other places	Spesialis Masjid	Jalan Raya Rogojampi 12
+-8.30637	114.29635	6	Restaurant	Martabak AJS Jagalan-Rogojampi-Banyuwangi	Belakang Pasar Rogojampi
+-8.30643	114.29451	13	School	Smk Nu Darussalam Srono	jl.sohan 50
+-8.30643	114.29451	6	Restaurant	Bayu Cell dan Toko kelontong	Jalan Banyuwangi 25
+-8.30645	114.21565	14	Clinic	Hava Dental Care	jl. aruji karta winata no 44 dusun genitri desa gendoh
+-8.30653	114.24068	35	Other places	Stasiun Singojuruh	Banyuwangi
+-8.30660	114.28478	40	Other places	YONO Elektronik Servis Spesialis Tv Lcd, Led, Plasma	Banyuwangi
+-8.30665	114.20379	26	Bank	Bri Gendoh	Banyuwangi
+-8.30668	114.28131	42	Other places	Perumahan GPI Blok Manyar	Jl. Griya Pengatigan Indah
+-8.30672	114.29459	12	Shop	Toko Didik Pasar Rogojampi	Banyuwangi
+-8.30674	114.29536	12	Shop	Toko Jawoto	Pasar Rogojampi
+-8.30676	114.29430	28	Restaurant	Soto Legendaris... pak Hasyim	Jl. Raya Rogojampi No.56
+-8.30679	114.29461	37	Restaurant	Warung Riko Sabuk Mangir	Banyuwangi
+-8.30690	114.29838	44	Other places	Markas GKNI Banyuwangi	Jl. KH Hasyim Asyari No.77B
+-8.30694	114.29456	36	Restaurant	Warung Nasi Pecel & Rawon Bu Parni	Jl. Raya Rogojampi No.4
+-8.30698	114.29838	71	Other places	Pegi Banyuwangi	Jl. KH. Hasyim Ashari
+-8.30708	114.29432	32	Shop	Toko Stars	Banyuwangi
+-8.30712	114.29638	9	Restaurant	Selep Daging Sumasisrum	Unnamed Road
+-8.30720	114.29810	35	Mosque	Pusat Dakwah Muhammadiyah Rogojampi	Jl. KH. Hasyim Asy'hari No.40
+-8.30723	114.29399	41	Other places	CV. Helmi Komputer	Jl Prejengan
+-8.30723	114.29411	39	Shop	Ardiles	Banyuwangi
+-8.30726	114.28795	12	Shop	Ah Power Shop	Banyuwangi
+-8.30727	114.29816	3	Mosque	Masjid At Taqwa	Rogojampi
+-8.30729	114.20330	28	Other places	Polsek Sempu Banyuwangi	Jl. Aruji Karta Winata
+-8.30731	114.29430	37	Bank	Bank Perkreditan Rakyat Restudhana	Jalan Raya Rogojampi 4
+-8.30732	114.29425	4	Shop	Cahaya Aluminium Banyuwangi	Jalan Raya Rogojampi 1
+-8.30734	114.28811	11	Shop	AHPS Grosir	Perum Pengatigan kec.rogojampi Barat pangklang rel kereta ga
+-8.30740	114.29960	2	School	SMK Muhammadiyah 6 Rogojampi	Jl. KH. Hasyim Asy'ari No.38
+-8.30744	114.29302	14	Church	Gereja Kristus Tuhan Rogojampi	Jl. Raya 106
+-8.30744	114.29980	27	Mosque	Mushollah KH Ahmad Dahlan	Jl. K.H. Hasyim Asy'ari kp No.38
+-8.30748	114.29357	31	Mosque	Masjid Baiturrohiem	Jl. Raya Rogojampi No.73-97
+-8.30751	114.28649	39	Other places	Steam Design Studio	Pengatigan Krajan
+-8.30752	114.29399	35	Restaurant	Bakso Purwoharjo	National Rte 3
+-8.30753	114.26317	6	Mosque	Mushola Nurul Islam	Rth Sukorejo, Jalan Tawang Alun 77
+-8.30760	114.29373	7	Mosque	Masjid Besar Baiturrohman Kedaleman Rogojampi	Jl. Banyuwangi rogojampi
+-8.30764	114.24072	14	Mosque	Masjid Besar Baiturrohman Singojuruh	Jalan Aruji Karta Winata
+-8.30773	114.20291	22	Shop	Duta Cell Banyuwangi	Banyuwangi
+-8.30774	114.29153	3	Restaurant	Mie Nyonyor Rogojampi	Jl. Kepondan
+-8.30776	114.29382	2	Shop	Optik Hikari Rogojampi	Jalan Raya
+-8.30777	114.29989	34	School	Bengkel TBSM	Jln. KH Hasyim Asy'ari No.38
+-8.30780	114.29307	26	Restaurant	Martabak Darplok Mami Endri	Banyuwangi
+-8.30782	114.20289	3	Park	Alun-Alun Gendoh	Gendoh Sempu
+-8.30791	114.29304	32	Beauty and barber	Deby Salon	Jalan Raya 199
+-8.30796	114.29378	6	Shop	Toko Jamu Bang Ali	Jalan Raya Hasanudin 134 Genteng Wetan
+-8.30800	114.29362	42	Restaurant	Nasi Pecel Cak To	Jl. Jember Kalibaru-Banyuwangi
+-8.30800	114.29565	26	Cafe	Endah Bakery	Jl. Raya Banyuwangi
+-8.30800	114.29626	12	Hotel	Dancenter Kos Haji Jakfar SyariahNearPancoran mas	Dusun Rogojampi Utara No.4 RT/RW:01/04, Pancoran Kulon Rogoj
+-8.30803	114.29370	62	Other places	Garuda Patria Production	Jalan MH.Thamrin gang.Gentengan Baru A18
+-8.30807	114.20313	15	Park	Taman Gendoh	Jalan Aruji Kartawinata Dusun Klontang Gendoh Banyuwangi
+-8.30821	114.29805	1	Shop	Wong Osing Banyuwangi	Jalur Buangan Bis Umum, Jl. KH. Hasyim Asyari Dusun Rogojamp
+-8.30827	114.29308	43	Shop	Sarwo Joyo	Jalan Raya Rogo Jampi 10
+-8.30827	114.29821	22	School	LKP PRINT	Jalan KH Hasyim Asyari 38
+-8.30831	114.29226	55	Other places	Radio Sritanjung FM	Jl. Candian No.132
+-8.30834	114.29321	19	Shop	HACOM Rogojampi | Pusat Gadget & Sepeda-Motor Listrik Terlengkap Se-Ja	Jl. Raya Rogojampi No.102
+-8.30835	114.29784	26	Cafe	Goebuck Isun	Jalan KH Hasyim Asyari 38
+-8.30839	114.20243	29	Restaurant	Rujak Cingur Madurani	Gendoh
+-8.30840	114.29780	19	Restaurant	Mak Klenger Foodys	Jln. KH. Hasyim Asari - Rogojampi - Banyuwangi
+-8.30843	114.29337	37	Restaurant	Bata	National Rte 3 No.99
+-8.30844	114.27074	53	Other places	Mahakarya Record	Rogojampi - Banyuwangi - Jatim
+-8.30844	114.29314	7	Bank	PT Bank Bri Syariah	Komplek Ruko Sentra Niaga, Aa 3
+-8.30846	114.29339	46	Bank	KUD Tani Makmur	Jl. songgon
+-8.30848	114.29328	39	Shop	Sriwijaya Toko	Jalan Pasar Bl A-1/30-31
+-8.30851	114.29296	27	Bank	BRI KCP Rogojampi	Banyuwangi
+-8.30851	114.29520	10	Restaurant	Mitra swalayan Rogojampi	Jl. Jember-Banyuwangi No.127, Area Sawah, Kedaleman, Kec. Ro
+-8.30851	114.29520	19	Car and motorbike	Galih Honda Istana Banyuwangi	kedayunan Banyuwangi
+-8.30851	114.29520	50	Other places	PROMO MOBIL HONDA banyuwangi	Jalan Raya Banyuwangi 83
+-8.30851	114.29520	67	Other places	Eruna Gift House	Jalan Raya Banyuwangi 83
+-8.30859	114.24004	14	Restaurant	Mevi Frozen Food	klatakan Singojuruh
+-8.30861	114.29327	52	Other places	sportsnation.co.id	Jalan Raya Rogojampi 1
+-8.30861	114.29772	31	Sport	arista_gym	Banyuwangi
+-8.30864	114.29286	-19	Indomaret	Indomaret Diponegoro	Jl. Lincing
+-8.30864	114.29319	3	Bank	Bank Central Asia	Jl. Raya Rogojampi No.101-103
+-8.30869	114.29326	14	Bank	BCA KCP Rogojampi	Jl Raya Rogojampi 101-103
+-8.30870	114.29298	26	Restaurant	Momo Thai Tea	Kompleks Ruko Indomaret/ Cbezt Rogojampi
+-8.30880	114.21369	58	Other places	Taman Suruh	Banyuwangi
+-8.30882	114.23971	40	Other places	JNE Alas Malang	Jl. Jrs Alas Malang 1 RT 001 RW 002 Ds. Singojuruh Kec. Sing
+-8.30883	114.29722	1	Clinic	Azzahra Dental Care - Banyuwangi (by drg. Winardi & Rekan)	Jl. KH Hasyim Asyari No.27
+-8.30888	114.29229	35	Other places	PT Sumber Makmur Bhakti Mulya - PT SMBM	Jalan Raya No.108, Maras, Rogojampi
+-8.30891	114.29012	40	Shop	Karya Nyata	Jl. Gintangan No.36
+-8.30892	114.24152	3	Restaurant	Pasar Desa Singojuruh	Jalan Singonjuruh
+-8.30897	114.23991	36	Hospital	Clinic Djadoel Classic Garage	singojuruh dusun klatakan
+-8.30905	114.29310	22	Restaurant	Soto Ayam Pak Hasim	Jalan Raya Rogojampi
+-8.30905	114.29507	28	Other places	MIS Islamiyah Rogojampi	Jl. KH. Agus Salim No.03
+-8.30906	114.29292	14	Bank	Bank Danamon Indonesia Cab. Rogojampi	Jl. Raya Rogojampi No. 74
+-8.30910	114.29282	56	Beauty and barber	Salon	Jl. Raya Rogojampi No.73
+-8.30924	114.29249	1	Bank	KSU Sumber Baru	Jl. Pesantren Putri Wetan No.108
+-8.30933	114.29266	31	Restaurant	Warung 99	Jl. Raya Rogojampi No.75, RW.RT 01
+-8.30938	114.28638	18	Restaurant	Kebalen Lor	Banyuwangi
+-8.30947	114.20181	37	Other places	Stasiun Temuguruh	Jl. Aruji Kartawinata
+-8.30948	114.26611	18	Government office	Balai Desa Lemahbang Kulon	Jalan KH Abdullah Hasibullah
+-8.30950	114.29009	14	Shop	Cinta Collection	Jl.Raya. 114 Rogojampi
+-8.30951	114.29317	39	Other places	Amina Catering Banyuwangi	jl raya petung Rogojampi
+-8.30952	114.28896	41	Other places	Kampung Lebak Rogojampi	Banyuwangi
+-8.30955	114.29468	31	Restaurant	Martabak 369	Jl. KH. Agus Salim No.2
+-8.30963	114.29550	8	School	Sekolah Dasar Negeri 4 Rogojampi	Jl. Kh. Zaenuddin No.17
+-8.30965	114.27127	65	Other places	Haroen SH	Jalan Banyuwangi Lemahbang, Rogojampi Utara
+-8.30969	114.29706	12	Restaurant	Toko Madani Barokah	Banyuwangi
+-8.30977	114.26679	50	Other places	Umy laundry	Banyuwangi
+-8.30978	114.26517	15	Government office	Kantor Desa Lemahbangkulon	Jl. Tawang Alun No. 05, Desa Lemahbangkulon, Kecamatan Singo
+-8.30986	114.26612	56	Other places	Cahaya Abadi Trans	Jl. Genteng
+-8.30990	114.23912	5	Government office	Kantor Kecamatan Singojuruh	Jalan No.85
+-8.30990	114.27045	35	Cafe	Kedai Pertiwi	Banyuwangi
+-8.30992	114.24174	37	Other places	Amoy Beauty Studio Banyuwangi	Banyuwangi
+-8.30996	114.29157	67	Other places	Dokter Njoman Pudja	Jl. Panglima Sudirman
+-8.30997	114.26610	5	Restaurant	Warung Simpang	Depan Bulog
+-8.30997	114.26730	22	Restaurant	warung bothok tawon	Jalan Bolodewo
+-8.30998	114.24237	39	Other places	SD Negeri 2 Singojuruh	Banyuwangi
+-8.31016	114.29558	12	Hotel	Hotel O Gang Songo Syariah HomestayNearWisata Osing	Rumah kos Gang Songo, RT 2 RW 4, Dusun Krajan, Desa Rogojamp
+-8.31023	114.27022	44	Beauty and barber	Tonggengz Barbershop	Jl. Bolodewo Jl. Genteng No.km 2
+-8.31033	114.29194	15	Restaurant	Lalapan Tkw Kantor Pos Rogojampi	Rogojampi
+-8.31035	114.29195	-12	Indomaret	Indomaret Pos	Jalan Raya Rogojampi
+-8.31036	114.29678	30	Shop	Bengkel Las Baja Indah	KH.hasyim asari Utara lapangan bola concrong
+-8.31043	114.29181	34	Cafe	Warung Ketan Kopi Soleh	Jl. Jember Kalibaru-Banyuwangi
+-8.31047	114.29168	4	Shop	Toko Rogojampi	Jl. Raya Pasar Baru No.147
+-8.31055	114.29449	50	Other places	Taman Kapten CAW	Banyuwangi
+-8.31057	114.29206	34	Other places	Klinik	Jalan Raya
+-8.31059	114.29213	27	Shop	Pegadaian	Jl. Pekauman No.18-23
+-8.31061	114.29182	39	Other places	Kantor Pos Rogojampi	Jl. Raya Banyuwangi Rogojampi
+-8.31063	114.26626	38	Other places	Bandara Internasional Banyuwangi	Banyuwangi
+-8.31073	114.21354	61	Other places	genitriLor	RT.02 rw02/RW.dusun genitri
+-8.31073	114.23826	5	Hospital	Puskesmas Singojuruh	Jalan Gendoh No.91
+-8.31082	114.28332	38	Restaurant	Cake H	Perum Citra Garden Residence blok H no.7
+-8.31086	114.29273	25	Restaurant	Geger Ceker 298	Jalan raya blimbingsari (timur kantor pos), rogojampi
+-8.31089	114.29384	26	Mosque	Mushola Salafiyah	Jl. Kh. Zainuddin
+-8.31096	114.28659	39	Shop	debay_s (Pusat Cardigan Rajut)	Rogojampi
+-8.31106	114.28815	46	Other places	Perumahan Gintangan Indah	Jalan Raya Gintangan, Dusun Krajan, Desa Gintangan, Kecamata
+-8.31110	114.27476	20	Restaurant	Dhica Sentosa	Jalan Bolodewo
+-8.31110	114.29736	56	Other places	Lapangan Rogojampi	Banyuwangi
+-8.31115	114.26971	72	Other places	Dadang Laundry	Jalan Banyuwangi 51
+-8.31116	114.26952	69	Travel	Holiday.Banyuwangi	Lemahbang Kulon, Kabupaten Banyuwangi, Jawa Timur
+-8.31119	114.28323	47	Shop	Sangkar Firman Jaya	Perum. Citra Garden Reseden Gang Camelia Blok E17
+-8.31122	114.28869	33	Hotel	Pondok Pesantren Putri Tarbiyatul Islamiyah	Banyuwangi
+-8.31124	114.23796	5	School	TK Pertiwi 22 Singojuruh	Jl. Aruji Karta Winata
+-8.31125	114.28911	12	Bank	Bank Mandiri Rgojampi	Jalan Raya Rogojampi 12
+-8.31130	114.28796	38	Shop	Youtuku Souvenir Gallery	Jalan Makam Kramat Jati, Kebalen Kidul
+-8.31138	114.29431	67	Other places	Tukang Profesional Banyuwangi	Jl. Kh. Zainuddin No.50
+-8.31141	114.29395	27	Other places	MTs Rogojampi	Jl. Kh. Zainuddin No.46
+-8.31146	114.28629	30	Shop	Pelangi Jaya Baru	Jalan Stasiun 55
+-8.31148	114.28344	69	Travel	Anugrah Alam Tour and Travel	Perum Jl. Perum Citra Garden Residence No.blok C12
+-8.31149	114.28265	39	Other places	Perum Citra Garden	Banyuwangi
+-8.31161	114.29624	12	Hotel	Hotel O Guesthouse Prima SyariahNearGPdI Anugerah	Jalan Lingkar Selatan Rogojampi, Labanasem, Banyuwangi, Jawa
+-8.31166	114.29089	33	Shop	Citra Wijaya	Jl. Raya Rogojampi
+-8.31167	114.29604	35	Other places	SMA Sultan Agung	Banyuwangi
+-8.31169	114.29070	14	Car and motorbike	Yamaha Sip Rogojampi	Depan pom bensin Rogojampi
+-8.31171	114.29502	34	Other places	Tirta Arum Law Firm	Jl. Kh. Zainuddin No.85
+-8.31172	114.29059	32	Mosque	Masjid Jami Rohmat Lugonto	jalan raya rogojampi,dusun lugonto
+-8.31178	114.29513	32	Other places	Al Amin Fotocopy	Jl. Kh. Zainuddin No.89
+-8.31186	114.29522	27	Beauty and barber	Lynx barbershop	Jl. Kh. Zainuddin No.89
+-8.31190	114.27701	43	Hotel	Baru Indah Jajag Hotel	Jalan Genteng 241
+-8.31190	114.29073	36	Shop	Nirwana Phone Cellular	Banyuwangi
+-8.31191	114.29082	16	Government office	Kantor Notaris VINI HUKAMA Rogojampi	Banyuwangi
+-8.31207	114.29735	26	Shop	Perum Puri Rogojampi	Perum Puri Rogojampi A
+-8.31210	114.28026	24	Shop	Sewa Kamera Termurah Rogojampi - CV.StudioJalanan	Dusun Krajan Desa Benelaan Lor Keecmatan Kabat - Banyuwangi
+-8.31211	114.29526	15	Restaurant	family cell rogojampi	Jalan KH Zainuddin 62
+-8.31212	114.28046	29	School	Hibiki Cendekia	Jl. Bolodewo, Kebalen Lor, Lemahbang Dewo, Rogojampi, Banyuw
+-8.31213	114.28059	16	Health	AMC Rogojampi	Jl. Bolodewo, Lemahbangdewo, Kec. Rogojampi, Kabupaten Banyu
+-8.31225	114.29222	21	Restaurant	Queen Cakes	Jl. Anggrek
+-8.31228	114.29039	37	Bank	Ksp Milan Rogojampi	Jl. Pesantren Putri No.117
+-8.31231	114.29937	34	Other places	Cv. Web Media Solusi Digital	Jalan Blimbingsari Blok M 6
+-8.31232	114.28459	45	Other places	PT Surya Madistrindo	Jalan Kebalenan No.44
+-8.31239	114.28426	14	Restaurant	Sari Buah Rogojampi	Jl. Baladewa, Barat PT. Gudang Garam
+-8.31243	114.29743	37	Other places	Prisma Builder, Jasa Bangun & Renovasi Rumah	Perum Puri Rogojampi A
+-8.31248	114.28342	14	Restaurant	Sate Waras	Jl. Bolodewo 73A
+-8.31254	114.28426	44	Other places	Bank Sampah DARA AISAH	Jl. Bolodewo
+-8.31256	114.29078	10	Restaurant	Rujak Bu Yat	Jl. Tj. Jl. Pesantren Putri
+-8.31259	114.28522	62	Other places	Brader 1Stop Printing and Advertising	Jl. Bolodewo kebalen kidul No.37
+-8.31265	114.28981	14	Church	Gbi Filadelfia Rogojampi	Jl. Raya Rogojampi
+-8.31265	114.29018	30	Other places	Polsek Rogojampi	Jl. Raya Rogojampi
+-8.31266	114.28562	9	School	SMPLB Abc PGRI Rogojampi	JL. Bolodewo, No.116, Rogojampi, Lemah Bangdewo
+-8.31268	114.28989	31	Car and motorbike	Dealer Honda Garuda Motor Rogojampi	Jalan Maras Rogojampi Kec. Cilincing
+-8.31269	114.28513	62	Other places	Lharos Potret	Kebalen Kidul
+-8.31275	114.28545	7	Restaurant	Lesehan BS Ikan Bakar Khas Blimbingsari	Kebalen, Jl. Banyuwangi No.39
+-8.31275	114.29002	42	Other places	PT PLN Unit Layanan Pelanggan Rogojampi	Jl. Raya Lugonto
+-8.31277	114.23707	49	Other places	Polsek Singojuruh	Jl. Aruji Karta Winata No.85
+-8.31282	114.28694	63	Other places	Kursus Tari Jaranan Buto Sabdo Yakso	JL. Gladag Krajan No.3
+-8.31288	114.28683	4	Restaurant	Warung Prima Rasa	Jl. Bolodewo
+-8.31289	114.28635	19	Car and motorbike	LUKI HONDA Rogojampi	jl raya petung no 200 Rogojampi\n
+-8.31289	114.28635	42	Other places	Sidomulyo Resto	depan pasar rogojampi
+-8.31289	114.28635	51	Other places	Klinik Pratama dr. Didik Sulasmono	Banyuwangi
+-8.31289	114.28635	54	Other places	kantor desa rogojampi	Banyuwangi
+-8.31290	114.28635	22	Health	Rumah Bekam Ghaziyah banyuwangi	jln K rafii
+-8.31290	114.28635	27	Shop	Indolaga cell Rogojampi	jl.raya rogojampi no 24
+-8.31290	114.28635	30	Other places	Ud.Agung Wijaya	UD. AGUNG WIJAYA\n0852-1633-4502\nhttps://maps.app.goo.gl/Qb
+-8.31296	114.28769	9	Restaurant	Sari Buah - SB	Jl. Baladewa. Samping PT. Gudang Garam, Kebalen Kidul
+-8.31297	114.28619	47	Restaurant	cyndi bunga	banyuwangi
+-8.31299	114.28991	22	School	TK Kemala Bhayangkari	Jl. Diponogoro
+-8.31301	114.28741	58	Other places	PT Pelangi Migas Abadi	Jl. Jember Kalibaru-Banyuwangi
+-8.31301	114.28749	3	School	SD Negeri 1 Lemahbangdewo	Jl. Bolodewo No.10
+-8.31306	114.28709	31	Government office	UPTD Pendidikan Kecamatan Rogojampi	Jl. Bolodewo No.21
+-8.31309	114.22920	16	Mosque	Masjid Jami' baiturrahman Gumirih	Banyuwangi
+-8.31316	114.28728	37	Travel	Lincing Rogojampi Banyuwangi	Banyuwangi
+-8.31322	114.22700	49	Other places	Ponpes al mu'ayad gayam kidul	Gayam Kidul , Gumirih
+-8.31322	114.29253	12	Hotel	Hotel O Sobat Ijen HomestayNearSungai Prengsengan	Jl. Tanjung No. 82, Dusun Lugonto Kota Rogojampi, Banyuwangi
+-8.31328	114.29865	69	Other places	Bengkel Las 29 welding	Perumahan ADIMAS ROGOJAMPI REGENCY BLOK M17
+-8.31329	114.22770	39	Other places	Bidan Yeni Kumala Dewi, S.keb	Dsn. Gayam Kidul Rt. 02 Rw. 01, Ds. Gumirih
+-8.31335	114.22097	29	Sport	Lapangan Gumiri	Banyuwangi
+-8.31335	114.22669	13	Restaurant	Kumbo City	Banyuwangi
+-8.31341	114.29826	14	Health	RUMAH SUNAT Modern Banyuwangi	Jalan Dusun Krasak 38
+-8.31341	114.29826	16	Restaurant	Pondok bambu kopay	Banyuwangi
+-8.31341	114.29826	27	Restaurant	Momo Thai Tea	Kompleks Ruko Indomaret/ Cbezt Rogojampi
+-8.31341	114.29826	29	Car and motorbike	Suroso Variasi Jok Mobil	Jalan Bolodewo 24
+-8.31341	114.29826	29	Other places	Lugjag Permai	Perum Lugjag Permai, Pengatigan, Rogojampi
+-8.31341	114.29826	37	Other places	Percetakan Boom	Jl.Raya Petung No.80 Rogojampi
+-8.31341	114.29826	48	Other places	Ririn Numove	rogojampi
+-8.31341	114.29826	49	Other places	Pirus Pirus Banyuwangi	dsn petung kedaleman rogojampi
+-8.31347	114.23682	2	Government office	Kantor Desa Singojuruh	Jl. Letjen S. Parman No.23
+-8.31365	114.28936	7	Church	GPdI Anugerah Rogojampi	pertigaan lampu merah, 201
+-8.31380	114.26091	28	Other places	PT. Tirta Investama AQUA Banyuwangi	Jl. Banyuwangi, Krajan, Alasmalang, Kabupaten Banyuwangi
+-8.31383	114.29848	17	Shop	Mutiara Regency	Banyuwangi
+-8.31383	114.29942	6	Shop	ADN Kids	PERUM MUTIARA REGENCY BLOK D 10
+-8.31401	114.28891	6	Sport	CV. Berkat Sepeda	JL. Raya Lincing, No. 1
+-8.31411	114.28905	43	Other places	LilMons Baby&Kids	Jalan Raya Rogojampi 10
+-8.31421	114.26387	5	Restaurant	Lesehan Pondok Asem Pak Nahur	Jl. Banyuwangi
+-8.31423	114.28896	38	Other places	SMPK BAKTI Rogojampi	Banyuwangi
+-8.31430	114.25287	4	School	SDN 2 Alasmalang	Alas Malang, Singojuruh
+-8.31432	114.28889	46	Other places	Studio Musik Setjo Yes	Jl Raya Rogojampi, Selatan Lampu Merah Rogojampi Banyuwangi
+-8.31436	114.23649	16	Sport	Fitnes SINAR GYM	Banyuwangi
+-8.31436	114.23649	19	Mosque	Masjid Al-Hidayah	Banyuwangi
+-8.31436	114.23649	50	Other places	Ud fajar tani	Krajan barat rt 002 rw 002 desa singojuruh. Kecamatan singoj
+-8.31439	114.28883	1	Shop	Juragan TAS Rogojampi	Juragan Tas Rogojampi, Selatan Lampu Merah Lincing, Petung
+-8.31444	114.28881	18	Restaurant	Spesial Soto Ayam Kampung Pak Hasyim	Banyuwangi
+-8.31448	114.28849	46	Car and motorbike	Karunia Motor Yamaha	Jl.diponegoro Jl. Raya Petung No.230
+-8.31453	114.23654	8	Travel	Dsn Krajan kidul - lemahbangkulon	Jl. Jember Kalibaru-Banyuwangi No.169
+-8.31482	114.28850	52	Other places	MINI TRAIL	jl raya diponegoro 230 Rogojampi Banyuwangi
+-8.31482	114.28855	1	Car and motorbike	Daihatsu Karunia Banyuwangi	Jl. Raya Petung No.43
+-8.31497	114.28890	33	Car and motorbike	Dealer Yamaha Rogojampi	Sebelum Lampu Merah, Jl. Raya Petung
+-8.31503	114.23734	62	Other places	Sekretariat Jiwa Etnik Blambangan	Banyuwangi
+-8.31506	114.23183	28	Minimarket	Lopromedia	8f8da2c09b0050a
+-8.31507	114.28843	9	Shop	Wong gadget	Jalan Raya Srono 45
+-8.31519	114.22250	13	Restaurant	Kumbo City	Banyuwangi
+-8.31522	114.28824	21	Car and motorbike	Tumbuh Jaya Motor	Jl. Raya Petung No.53
+-8.31525	114.28699	4	Bank	Bank Nusamba Srono	Jl. Raya Jember Dusun Kebaman Srono
+-8.31533	114.23186	26	Other places	SMAN Darussholah	Jl. Aruji Karta Winata Krajan No.39
+-8.31537	114.26344	25	Other places	Boarding Tahfizh Daarul Quran	Dsn. Gombol
+-8.31560	114.23164	14	School	Pondok Pesantren Darusshollah	Jalan Krajan Gumirih, Singojuruh
+-8.31574	114.28758	11	Car and motorbike	SJMS Motor Banyuwangi	Banyuwangi
+-8.31586	114.28766	3	Shop	Warung Bu Suraji	Jl. Jember-Banyuwangi
+-8.31586	114.28769	20	Shop	Warunge Anggie	Jl. Abu Hasan No.7, Area Sawah, Kedaleman, Kec. Rogojampi, K
+-8.31590	114.24682	37	Other places	Amoy Beauty Studio Banyuwangi	Banyuwangi
+-8.31605	114.28938	14	Government office	Balai Desa Kedaleman	Kedaleman
+-8.31624	114.28722	6	Bank	Kantor BPR Rogojampi Arta Niaga	Jl. Raya Rogojampi No.200
+-8.31639	114.26500	41	Other places	Kali Ketawang	Banyuwangi
+-8.31666	114.28703	43	Other places	Nanda Laundry	dsn.karangsari 02/03 desa kedaleman
+-8.31667	114.28300	11	Car and motorbike	SJMS Motor Banyuwangi	Banyuwangi
+-8.31667	114.28300	20	Travel	Pancasona the profesional transportasion	Mangir
+-8.31667	114.28300	26	Shop	Sam art souvenir khas banyuwangi	dsn krajan ds bubuk rt 01/01
+-8.31667	114.28300	29	Cafe	ngopai duwe roso	dusun.sidorejo, desa.gitik
+-8.31709	114.28654	14	Restaurant	Sate Bang Ipul	Jalan Raya Srono
+-8.31713	114.28683	31	Restaurant	Sate Jamur Mas Riyan (rogojampi)	Jl. Jember-Banyuwangi
+-8.31723	114.24879	41	Shop	Pasar Wit-Witan Alasmalang	Banyuwangi
+-8.31738	114.28633	26	Restaurant	Warung Sate Bang Hibbul	Banyuwangi
+-8.31753	114.28639	41	Other places	Sumber Abadi Kertas	Jl. Jember-Banyuwangi
+-8.31754	114.28835	32	School	SDN 1 Kedaleman	Banyuwangi
+-8.31806	114.25318	37	School	SLB PGRI Singojuruh	Jalan Hasanuddin
+-8.31813	114.24201	59	Other places	Gambor	Banyuwangi
+-8.31857	114.24173	52	Mosque	Masjid Nurul Mu'min	Banyuwangi
+-8.31857	114.28569	34	Car and motorbike	Megah Jaya Motor	Jl. Jember-Banyuwangi
+-8.31858	114.28020	27	Other places	Klinik Al-Hikmah	Dusn Banje, Bubuk, Kec. Rogojampi, Kabupaten Banyuwangi, Jaw
+-8.31864	114.25240	50	Other places	Togamas Banyuwangi 2020	Jalan Ahmad Yani 37
+-8.31877	114.25328	4	Government office	Kantor Kepala Desa Alasmalang	Jl. Ahmad Yani
+-8.31881	114.27979	26	Mosque	Masjid Darussalam	Unnamed Road
+-8.31890	114.25336	23	School	TPQ Anahdliyah Alasmalang	Jl. Ahmad Yani
+-8.31890	114.27984	30	Other places	Pandagrapher	Cawang, RT.01/RW.02
+-8.31894	114.25333	29	Other places	PanggonMu	Alasmalang, Singojuruh
+-8.31906	114.25244	6	Shop	Toko Kudung Alasmalang	Jl. Banyuwangi
+-8.31908	114.27991	57	Other places	Alexa Computindo	AirNetworks Road
+-8.31913	114.25240	22	Minimarket	Dusun Karangasem Alasmalang	Banyuwangi
+-8.31914	114.27998	14	Hotel	Desa Cawang	Benelan Kidul - Singojuruh
+-8.31924	114.28491	42	Other places	Mitra RGJ	Banyuwangi
+-8.31925	114.28505	6	Shop	DCfood	Banyuwangi
+-8.31933	114.28490	17	Shop	Mitra Swalayan Rogojampi	Jl. Jember-Banyuwangi No.127
+-8.31934	114.28008	58	Other places	MAESTRO MUSIC STUDIO Rogojampi	Srono
+-8.31961	114.25221	9	Shop	Rosalia grosir	Jl. Jember Kalibaru-Banyuwangi
+-8.31967	114.25536	27	Mosque	Masjid Baitur Rohman	Banyuwangi
+-8.32137	114.26087	40	Other places	Di Dukuh Suko Ds Benelankidul	Singojuruh
+-8.32148	114.28702	28	Restaurant	nasi tempong mbok wah	Bakungan
+-8.32185	114.25063	30	Beauty and barber	Nino Barber Shop	Jl. Banyuwangi-Jember
+-8.32194	114.22975	39	Other places	Kali Kendal	Banyuwangi
+-8.32228	114.28368	18	Restaurant	Ikan Bakar Taman Sari	Jalan Raya Rogojampi
+-8.32241	114.28371	12	Restaurant	Lesehan Ikan Bakar Purwoharjo	Jalan Raya Rogojampi
+-8.32255	114.29836	33	Travel	CV KING Terminal Ticket	dusun krajan rt 30 rw 004 desa kedunggebang kec tegaldlimo
+-8.32277	114.28384	9	Cafe	Cloudynine.dayclub	Kedaleman Kel., Rogojampi, Banyuwangi, Indonesia
+-8.32306	114.26917	43	Other places	Kali Sumbertawin	Banyuwangi
+-8.32333	114.28000	39	Other places	Kali Gading (vattendrag i Indonesien, Jawa Timur, lat -8,32, long 114	Banyuwangi
+-8.32342	114.28409	34	Other places	Tani Makmur Toko	Jalan Prajurit Syakur
+-8.32363	114.28274	35	Restaurant	Seafood 58	Jl. Jember-Banyuwangi
+-8.32386	114.27335	39	Shop	Firdaus Store	Rogojampi Dsn.krajan rt04 rw03
+-8.32409	114.28280	23	Restaurant	Warung lesehan mbok war	Jl. Rogojampi
+-8.32507	114.24366	23	Mosque	Masjid Besar Baiturrohman Singojuruh	Jalan Aruji Karta Winata
+-8.32553	114.25017	27	Government office	Kecamatan Srono	Srono
+-8.32583	114.20211	37	Other places	Unggas Banyuwangi	Jl. Raya Parijatah No.16
+-8.32590	114.20103	55	Other places	Truko	Jl. Raya Parijatah
+-8.32630	114.20076	28	Restaurant	Toko Ikan Hias Truko Karangsari	Banyuwangi
+-8.32639	114.20389	39	Other places	Kali Gede (vattendrag i Indonesien, Jawa Timur, lat -8,33, long 114,20	
+-8.32645	114.20084	14	Mosque	Masjid Baitul Izzah	Truko karangsari
+-8.32662	114.20190	11	Shop	Anugrah kacamata	jalan parijatah Dusun truko RT.2 RW.1 NO.01 DESA KARANGSARI
+-8.32705	114.20184	62	Other places	Studio Musik Diduk	Banyuwangi
+-8.32721	114.28249	67	ATM	Bank BRI CRM - BRI Unit Gladag	Jl. Raya Srono, RT.1/RW.1
+-8.32771	114.28252	3	Car and motorbike	SJMS MOTOR	Jl. Raya Petung No. 200, Krajan Kedaleman, Rogojampi
+-8.32771	114.28252	44	Other places	SJMS MOTOR Rajanya Honda	Jalan Raya Petung No.200 Kedaleman Rogojampi
+-8.32822	114.28914	51	Beauty and barber	Thanksforcut	Jl.blimbingsari perum. Mutiara Regency, Rogojampi
+-8.32822	114.28914	52	Other places	Primatama music studio	PRIMATAMA music studio
+-8.32837	114.28245	26	Restaurant	Bakso gen	Jalan Raya Banyuwangi 83
+-8.32861	114.25526	41	Other places	Kali Bagu	Banyuwangi
+-8.32916	114.21278	39	Other places	Gumuk Alaskobong	Banyuwangi
+-8.32925	114.28316	27	Restaurant	Warung Pak Indri	Jalan Raya Srono 43
+-8.32925	114.28316	52	Other places	Dealer Daihatsu Banyuwangi	Jalan Patung Raya 47
+-8.32932	114.28319	8	Shop	Toko Gunung Mas Rogojampi	jln Raya pasar Rogojampi no 37
+-8.33053	114.28446	46	Hotel	Muktisari Hotel	Jalan Prenjengan Rogojampi
+-8.33053	114.29765	38	Other places	Kampung Domba Gladag	Banyuwangi
+-8.33053	114.29906	28	Mosque	Masjid Baiturohman	Banyuwangi
+-8.33053	114.29948	35	Bank	Bank Jatim PT	Jalan Raya Rogojampi
+-8.33056	114.29783	38	School	Attaubah Farm	dusun susukan lor
+-8.33131	114.28350	45	Car and motorbike	Sinar Jaya Motor UD	JL. Raya Rogojampi, No. 97, Rogojampi
+-8.33132	114.21573	14	Shop	Nurcahyani Nasa	Rt01/01
+-8.33311	114.21329	45	Sport	Jalan Flamming Forest	Jl. Raya Parijatah
+-8.33320	114.27977	28	Other places	Kantor Desa Bubuk	Unnamed Road
+-8.33358	114.28186	32	School	TK Tunas Bangsa 1	Jl. Kapten Sutaji No.5
+-8.33377	114.29897	18	Mosque	Mushola Dusun Susukan Kidul	Banyuwangi
+-8.33379	114.28383	34	Shop	Sinarjaya Grosir	Banyuwangi
+-8.33383	114.27959	47	Other places	Sudirman Gypsum	Dusun Banje RT.3/RW.3
+-8.33394	114.29967	37	Shop	Soerangganti Batik	Banyuwangi
+-8.33407	114.28483	21	Mosque	Mushola Balai Desa Gladag	Jalan Desa Gladag
+-8.33408	114.28500	5	School	TK Harapan 1	Jalan Desa Gladag
+-8.33412	114.28639	17	Mosque	Masjid Baiturrohim Gladag	Jalan Desa Gladag
+-8.33429	114.28509	5	Government office	Kantor Desa Gladag	Gladag, Rogojampi
+-8.33431	114.28366	29	Car and motorbike	Bengkel Prima Motor	20 Meter Selatan Perempatan Gladag, Banje
+-8.33432	114.28808	12	Park	Rth Desa Gladag	JALAN DESA GLADAG
+-8.33441	114.28940	35	Car and motorbike	garasitua_rogojampi	Banyuwangi
+-8.33445	114.28164	31	Other places	BANJE rogojampi	Banyuwangi
+-8.33461	114.29860	29	Other places	PKBM At-Taubah	Gang At-Taubah Dusun Susukan Kidul RT 3 RT.1
+-8.33462	114.29843	8	Cafe	Kedai Kopi Probiotik At Taubah	Dusun Susukan Kidul
+-8.33472	114.24917	43	Sport	Workout pemuda	singojuruh
+-8.33472	114.28384	2	Restaurant	bares.rogojampi	Jalan Raya Srono 14
+-8.33473	114.28387	12	Bank	Bank Mandiri Rgojampi	Jl. Raya Rogojampi 12-14
+-8.33479	114.29344	58	Other places	PT. Merdeka Kreasi	gladak 925, Jl. Rogojampi
+-8.33490	114.28374	38	Other places	Puskesmas Gladag	Jl. Rogojampi
+-8.33511	114.28347	-4	Indomaret	Indomaret Gladag	8f8da2c2a851d9c
+-8.33512	114.28561	7	Restaurant	WM Cafe	Jl. HOS. Cokroaminoto Gg. Swari
+-8.33513	114.28346	1	Pharmacy	Apotek indolia farma	Sebelah Indomart, Jl. Jember-Banyuwangi
+-8.33568	114.28770	42	Restaurant	Toko Dewi	Banyuwangi
+-8.33584	114.23499	42	Other places	Gumuk Bendoh	Banyuwangi
+-8.33630	114.29805	11	Mosque	Masjid At-Taubah	Banyuwangi
+-8.33659	114.28321	33	Other places	Permata Sukses Abadi.bwi	Jalan Raya Rogojampi 218
+-8.33665	114.28297	30	Other places	KSU Bimantara	Jalan Raya Srono 76
+-8.33732	114.28270	53	Car and motorbike	Mahadika Motors	Jalan
+-8.33748	114.24579	28	Sport	Lapangan Desa Gambor	Jalan Hasanuddin
+-8.33750	114.28229	39	Other places	Puskesmas Gladag	Jl. Raya Srono - Gladag
+-8.33777	114.28288	52	Other places	Mandana Monte	Pasar Mandana Jati, Jl. Jember-Banyuwangi Blok C2 C3
+-8.33973	114.25944	39	Other places	Gumuk Kedawung	Banyuwangi
+-8.33987	114.28292	56	Other places	Balai desa Mangir	Banyuwangi
+-8.33989	114.22016	47	Other places	Tahta Khatulistiwa	Dsn. Paiton
+-8.33995	114.21986	9	Mosque	Masjid Nurul Islam	Jalan Raya Sempu
+-8.34037	114.28271	30	Other places	Smk Nu Rogojampi	Jl. Raya Mangir Rogojampi
+-8.34056	114.26082	40	Other places	Kali Gempol (vattendrag i Indonesien, Jawa Timur, lat -8,34, long 114	
+-8.34071	114.26582	6	Government office	Balai Desa Aliyan	Jl. Tawang Alun No.2001
+-8.34182	114.27258	23	School	TK Muslimat NU Aliyan	Banyuwangi
+-8.34240	114.28120	22	Hotel	Losmen Sinar Ayu	Jalan KH Wahid Hasyim 66
+-8.34252	114.27266	29	Restaurant	Warung Mama Putri	Banyuwangi
+-8.34257	114.26999	43	Other places	Sanggar Sayu Wiwit Aliyan	Banyuwangi
+-8.34275	114.27361	25	Government office	Perum. Puri Aliyan	Banyuwangi
+-8.34333	114.26415	41	Other places	Gumuk Tugu	Banyuwangi
+-8.34383	114.28142	7	Church	Gereja Kristus Tuhan-Rogojampi	Jalan Raya Srono 106
+-8.34388	114.28142	20	Shop	HACOM Rogojampi	Jalan Raya Srono 102
+-8.34416	114.28145	39	Other places	Percetakan Boom	Jalan Raya Srono 80
+-8.34428	114.22426	50	Other places	Undangan isun	Dusun Krajan, parijatah kulon
+-8.34459	114.28141	1	Hotel	Hotel Mangir Asri	Jl. Raya Mangir
+-8.34467	114.22468	11	School	MAN 3 Banyuwangi SRONO	Jalan Raya Srono
+-8.34638	114.21833	40	Other places	Gumuk Paiton	Banyuwangi
+-8.34639	114.29083	38	Other places	Kali Wunut (vattendrag)	
+-8.34697	114.28125	2	Hospital	RS Nahdlatul Ulama	Jl. Raya Mangir No.09
+-8.34789	114.24255	42	Other places	Kali Mengarang	Banyuwangi
+-8.34828	114.22888	52	Other places	Lapangan Parijatah Kulon	Jl. Lapangan Desa Parijatah Kulon Kec. Srono
+-8.34834	114.22055	43	Other places	Gumuk Rayud	Banyuwangi
+-8.34869	114.24075	16	Mosque	Masjid Baitul Quddus	Banyuwangi
+-8.34871	114.24392	40	Other places	Kali Kumbo	Banyuwangi
+-8.34880	114.24043	23	Cafe	Mapan Cell	JLN. RAYA SUMBERSARI NO.102 SRONO
+-8.34890	114.28148	34	Other places	UD. Sabuk Mangir	Jl. Raya Srono No.desa
+-8.34906	114.24075	29	Other places	Toko Pertanian "UD Mustika SARI"	Jl Parijatah Kulon
+-8.34979	114.22163	57	Other places	Mahar uang &hantaran Elfirsa Banyuwangi	Jalan Sultan Agung 94
+-8.35028	114.28582	40	Other places	Kali Cengkokan	Banyuwangi
+-8.35114	114.24009	34	Shop	Manuk e Fadly	Jalan
+-8.35137	114.28495	53	Other places	POLSEK Glenmore	Banyuwangi
+-8.35232	114.28178	5	School	MTsN 3 Banyuwangi	Jl. Raya Srono
+-8.35232	114.28179	50	Travel	Villia Trans Wisata	Jalan Raya Srono
+-8.35275	114.23889	47	Other places	MTs dan SMA Tarbiyatul Muridin Srono	Jl. Parihatan Kulon
+-8.35307	114.28393	65	Other places	Sekolah Menengah Pertama Negeri 2 Kalibaru	Jalan Raya Jember 91
+-8.35364	114.28194	24	Restaurant	Warung Udang dan Wader Hj. Salbiah	Banyuwangi
+-8.35406	114.25945	47	Shop	Rekomendasi Untukmu ID	Toko Bu Yayak
+-8.35411	114.23827	4	Pharmacy	Apotek SAAFA	Ds. Melik 03/01 Parijatah Wetan
+-8.35484	114.21348	47	Other places	Majestic Audio Lighting	Pekiringan, sumbersari, srono
+-8.35556	114.27443	42	Other places	Kali Cengak	Banyuwangi
+-8.35633	114.24783	56	Other places	TPQ Riyadhotul Uqul	Banyuwangi
+-8.35640	114.23696	66	Other places	Koperasi Pegawai Negeri UKK	Jalan Raya Sukonatar Srono
+-8.35663	114.28442	10	Restaurant	Betutu Tepi Sawah	Jl. Raya Mangir
+-8.35668	114.28445	3	Restaurant	Resto Bebek Daipong	Jl. Raya Mangir Km 01 Rogojampi - Banyuwangi
+-8.35668	114.28448	25	Restaurant	kedai kampoeng mangir	jl raya mangir km 0
+-8.35670	114.24370	8	Government office	Desa Parijatah Wetan	Jalan Prajurit Syakur 1
+-8.35687	114.28476	20	Travel	Pancasona the profesional transportasion	Mangir
+-8.35708	114.23679	22	Cafe	Toko Kopi Restu Ibu	RT.1/RW.4
+-8.35766	114.24866	29	Shop	Tawang alun batik	Unnamed Road
+-8.35766	114.29092	39	Other places	Kali Cengkokan	Banyuwangi
+-8.35777	114.22882	52	Other places	Pandu Adventure	Rayud RT3 RW1 Parijatah Kulon Srono
+-8.35807	114.24825	19	Sport	lapangan payaman	Banyuwangi
+-8.35813	114.28999	36	School	SD Negeri 2 Mangir	Banyuwangi
+-8.35951	114.24712	53	Car and motorbike	Campred Consept	Banyuwangi
+-8.35959	114.24773	22	School	Ponpes al-Anwar	Banyuwangi
+-8.35978	114.24836	53	Other places	Syifa Happy Tour	Melik,Parijatah Wetan
+-8.35979	114.24836	29	Shop	Alkaafi Komputer	Banyuwangi
+-8.35987	114.23627	41	Other places	PT Pesona Indonesia Plywood Industri	RT.001/RW.004
+-8.36063	114.25163	50	Other places	Ma Sunan Kalijogo	RT.02/RW.01
+-8.36065	114.23601	18	Restaurant	Andros cafe srono	ANDROS CAFE\n0822-2321-6262\nhttps://maps.app.goo.gl/khd227j
+-8.36065	114.23601	20	Cafe	KoHay	Srono
+-8.36065	114.23601	32	Other places	Klinik Pratama Arisandi Clinic	Banyuwangi
+-8.36065	114.23601	37	Other places	MI Al Ma'arif Rejoagung	Jalan Dusun Pancer 1
+-8.36065	114.23601	40	School	Ngaji Kentu	Banyuwangi
+-8.36065	114.23601	52	Other places	Sukopuro srono banyuwangi	Banyuwangi
+-8.36065	114.23601	7	Government office	Kepundungan, Srono, Banyuwangi	Dsn. Kepundungan RT.001 RW.002, Ds. Kepundungan, Kec. Srono
+-8.36132	114.23553	45	Beauty and barber	Fara Salon Rias Pengantin	Jl. Raya Genteng
+-8.36135	114.23271	23	Shop	Shakila Florist	dusun Rayud kelurahan parijatah kulon SRONO
+-8.36143	114.28783	10	Shop	PUSAT bahan dekorasi interior	Banyuwangi
+-8.36179	114.23547	33	Bank	KUD. Budi Karya	Banyuwangi
+-8.36192	114.28249	7	School	Pondok Watugong An-nuur Al-Fadhol	Jalan Watugong, Desa Wonosobo, Kecamatan Srono
+-8.36201	114.23487	27	Other places	Puskesmas Parijatah Kulon	Jalan Parijatan Kulon No.71
+-8.36220	114.20534	66	Other places	sweetpoisonstudio	Jalan Desa Sumbersari 1
+-8.36229	114.20554	39	Other places	Maula Jahit & Cake	Dusun Rimpis RT 005 RW 002 Kelurahan / Desa Sumbersari Kecam
+-8.36234	114.20546	27	Other places	SD Negeri 1 Sumbersari	Jalan Raya Genteng - Rogojampi, Desa Sumbersari, Kec. Srono
+-8.36300	114.28740	39	Car and motorbike	Bengkel Per Mn 11	Jln Watu Gong RT5/11, Krajan Kulon, Srono, Banyuwangi
+-8.36318	114.28668	6	School	Pondok Pesantren An-Nur Al-Fadhol	Ponpes an-nuur al-fadhol, Jl. Watugong, RT.03/RW.14
+-8.36322	114.25728	47	Other places	Bengkel UOM	Jl. Parijatah Wetan, Parirejo, Parijatah Wetan, Kec. Srono
+-8.36350	114.23376	66	Travel	Banyuwangi Escape	Srono City
+-8.36354	114.28679	49	Travel	BWi58 Travel	jl watugong wonosobo srono
+-8.36390	114.20266	35	School	SMP Al Kautsar	JL. PANDAN NO. 360
+-8.36484	114.20112	26	Shop	Perkutut Banyuwangi	Banyuwangi
+-8.36499	114.20288	35	Car and motorbike	Fanny Cuci Motor	Jalan raya genteng- -rogojampi Srono
+-8.36499	114.25489	46	Travel	Aretha Travel Banyuwangi	Banyuwangi
+-8.36503	114.23215	34	Sport	Viana Club	Banyuwangi
+-8.36526	114.23015	33	Restaurant	Bakso Granat	Jalan Hasanuddin
+-8.36528	114.26972	43	Other places	Kali Surami	
+-8.36530	114.28821	59	Other places	NR Studio	wonosobo
+-8.36533	114.22945	19	Mosque	Masjid Al Hikmah	Banyuwangi
+-8.36537	114.28712	12	Pharmacy	Apotek Al-Savira	RT.04/RW.13
+-8.36565	114.22845	26	Cafe	Pondok Angkring Nurul Falah	Jln Nasional III, Dsn. Pekulo. Ds Kepundungan. Banyuwangi Ja
+-8.36575	114.28720	7	Cafe	Kedai Bang Holik	Unnamed Road
+-8.36580	114.22448	52	Other places	Lapangan Sumbersari	Jl. Jember Kalibaru-Banyuwangi
+-8.36582	114.23056	17	Hotel	Pekulo Kepundungan	pekulo kepundungan
+-8.36582	114.25487	45	Other places	Pondok Pesantren Al-Qodiriyah	Banyuwangi
+-8.36593	114.22694	33	Shop	Cavaro Cell Service Hp & Jual Hp	Banyuwangi
+-8.36597	114.22286	13	Government office	Kantor Desa Sumbersari	Jl. Raya Genteng No.7
+-8.36601	114.22076	1	Gas station	SPBU Pertamina Sumbersari	Banyuwangi
+-8.36601	114.25480	18	School	SMK Bina Mandiri Al Qodiriyah	Jalan KH. Abdus Shomad No. 01 Parirejo RT.002 RW. 002
+-8.36615	114.22167	21	Minimarket	Mapan Cell	RT.2/RW.1
+-8.36616	114.22107	6	Restaurant	Toko Sembako ARRAZAQ	Jl. Raya Sumbersari No.23
+-8.36618	114.28699	27	Government office	KUA Kecamatan Srono	Srono
+-8.36657	114.23151	17	Shop	Mebel Angkasa	Pekulo, srono
+-8.36664	114.25670	24	School	Mdt Wustha Sayyid Ahmad	Jl. Prajurit Syakur
+-8.36675	114.20490	22	Bank	KSU Artha Raharja	Jl. Jember Kalibaru-Banyuwangi
+-8.36708	114.25819	39	Car and motorbike	Uom Bengkel Mobil Fariz Jaya Motor	jl. parijatah wetan
+-8.36764	114.28664	35	Cafe	Ria coffe	Jl. Jember-Banyuwangi
+-8.36773	114.28698	41	Other places	Klinik Al Hikmah Banyuwangi	Banyuwangi
+-8.36777	114.21661	14	Mosque	Masjid Baitus Salam	Banyuwangi
+-8.36782	114.28682	13	Hotel	Villa Griya Sandi	Jalan Raya Rogojampi 5
+-8.36787	114.28676	58	Other places	Alsavira Aesthetic	RT.05/RW.01
+-8.36820	114.20094	40	Other places	Ppmp Alkautsar Sumbersari Srono	Banyuwangi
+-8.36861	114.24394	38	Other places	Kali Paiton	Banyuwangi
+-8.36876	114.28951	2	Restaurant	Sate Gedhe Waroeng & Aqiqoh	Banyuwangi
+-8.36884	114.22784	8	School	Yayasan Ponpes Nurul Falah	sumber jeding pekulo srono banyuwangi
+-8.36903	114.28626	5	Pharmacy	Apotek Shinta	Jl. Jember-Banyuwangi
+-8.36905	114.21307	6	Restaurant	Warung kayu manis	Jl. Raya Genteng
+-8.36917	114.21182	27	Other places	Madrasah Diniyah Al Kautsar	Sumbersari, Srono
+-8.36967	114.21190	3	School	SMP Al Kautsar	Jalan Pandan no. 340 dusun Krajan RT. 1 RW. 1 Sumbersari Sro
+-8.37033	114.29994	34	Other places	MI Miftahul Huda	JALAN SUMBERAGUNG
+-8.37034	114.28547	65	Beauty and barber	Salon Cinta	Jl. Jember-Banyuwangi
+-8.37043	114.25996	37	School	SD Negeri 3 Wonosobo	Banyuwangi
+-8.37062	114.28538	51	Mosque	Masjid BESAR Al Muttaqin	Jalan Raya Srono Banyuwangi
+-8.37073	114.28576	20	Government office	Perumahan Istana Blambangan	Jl. Raya Mangir
+-8.37075	114.25991	4	Cafe	Kedai Kamelia	Jl. Parijatah Wetan Dusun Sumberwangi, RT.03 Rw18
+-8.37079	114.26829	33	School	SD Negeri 6	Banyuwangi
+-8.37107	114.28310	28	Mosque	Masjid Miftahul Jannah	Banyuwangi
+-8.37109	114.20586	26	Shop	Perkutut Banyuwangi	Banyuwangi
+-8.37152	114.26418	68	Other places	Sanggar Seni Jinggo Sobo	RT.03/RW.19
+-8.37160	114.29150	47	Other places	Sman Srono	Jl. Raya Wonosobo
+-8.37178	114.29172	26	Other places	SMA Negeri 1 Srono - Banyuwangi	Jln. Raya Wonosobo
+-8.37189	114.28446	21	Restaurant	Pasar Wonosobo	Banyuwangi
+-8.37207	114.20214	20	Mosque	Masjid Baitus Salam	Banyuwangi
+-8.37213	114.28438	33	Beauty and barber	Alsavira salon spa sauna	Jalan Raya Srono 1
+-8.37213	114.28438	54	Other places	Takmir Masjid Ar-Royyan SMAN 1 Srono	Bertempat di SMAN 1 Srono
+-8.37219	114.28867	23	Church	Pondok Gondrong	Banyuwangi
+-8.37228	114.28461	12	Shop	Raja Mart - Rejeki Jaya Abadi Mart	Jalan Wonosobo 1
+-8.37231	114.28477	39	Other places	Kantor Desa Wonosobo,srono	Banyuwangi
+-8.37257	114.26503	31	Sport	JNT CARGO Kertek	Jalan Raya Kretek KM/3
+-8.37305	114.26118	37	Other places	TK Nahdlatuth Thullaab	Kaligoro - Sukomaju
+-8.37355	114.26594	46	Other places	Berkah_muliafarm	jl.tentara pelajar
+-8.37358	114.28345	14	Cafe	WARKOP KONCOKU	Jalan Raya Srono - Rogojampi, Wonosobo, Srono
+-8.37365	114.28248	50	Car and motorbike	Cam28 speedshop	Jalan Raya Wonosobo 108
+-8.37370	114.20277	32	Restaurant	Pandan	Banyuwangi
+-8.37423	114.23720	17	Hotel	Pekulo Kepundungan	pekulo kepundungan
+-8.37425	114.23723	72	Other places	karya teknik	jalan pekulo kepundungan
+-8.37461	114.23809	27	Restaurant	Dapur Srikandi	Jln raya
+-8.37523	114.23807	53	Other places	SMP Budi Utomo Banyuwangi	Jl. Kaligondo/Kepundungan-Srono
+-8.37524	114.23807	27	Bank	Pinjaman & Modal Usaha Banyuwangi	Dsn.Pekulo Rt.03 Rw.01 Desa.kepundungan kec.Srono Banyuwangi
+-8.37568	114.26156	21	Cafe	Arena gaming srono	jalan raya pekulo depan smk taruna mandiri
+-8.37634	114.23930	27	Shop	Kepundungan Books Store	Kepundungan Srono Banyuwangi
+-8.37635	114.23932	8	Government office	Kepundungan, Srono, Banyuwangi	Dsn. Kepundungan RT.001 RW.002, Ds. Kepundungan, Kec. Srono
+-8.37704	114.28570	24	School	SMAN 1 SRONO, Banyuwangi Sekolah Adiwiyata	Jalan Wonosobo 1
+-8.37704	114.28570	67	Other places	Ekpin salon	Jalan Wonosobo 1
+-8.37706	114.27890	13	Mosque	Komis Wonosobo	Banyuwangi
+-8.37712	114.28572	5	Shop	PT Nobel Bangun Perkasa Banyuwangi	Jl. Wonosobo Rejoagung
+-8.37716	114.28622	40	Car and motorbike	Banyuwangi Ban	jl Rejoagung,Wonosobo Srono Banyuwangi
+-8.37760	114.28081	4	School	MI Miftahul Ulum	Jalan Raya Srono
+-8.37765	114.24048	65	Other places	By.araafood	samping bengkel cb berkah paido
+-8.37794	114.21609	18	Mosque	Masjid Attaqwa Suwaluh	Banyuwangi
+-8.37798	114.28577	40	Beauty and barber	Desaif Beauty Studio	Jl. Wonosobo Rejoagung
+-8.37807	114.24191	39	Other places	Alashka Production	DESA KEPUNDUNGAN
+-8.37808	114.24189	14	Shop	Agung Project Official	DESA KEPUNDUNGAN
+-8.37853	114.28844	39	Other places	Kawasan Wisata Dataran Tinggi Dieng	Wonosobo
+-8.37853	114.28844	43	Other places	Puncak Gunung Bismo	Wonosobo
+-8.37855	114.28848	67	Other places	Ziva Alexa	jalan patimurah wonosobo
+-8.37855	114.28850	39	Other places	Alsavira Salon & Aesthetic	Jalan Raya Srono 26
+-8.37855	114.28850	40	Other places	Perumahan Istana Blambangan	Jl. Raya Jember- Banyuwangi ( Sebelah Bulog), Wonosobo, Sron
+-8.37942	114.27995	27	Other places	SMA Negeri 1 Srono - Banyuwangi	Jln. Raya Wonosobo
+-8.37953	114.24971	34	Travel	Yono Cell	Jl. Kh. Asadi Sufyan
+-8.37995	114.24264	6	School	SD Negeri 1 Kepundungan	Jl. Kepundungan RT 02 RW 01, Srono
+-8.38071	114.27895	3	Shop	UK Pro Audio	Jl. Raya Srono
+-8.38243	114.27821	28	Shop	Minakjinggo Cloting	Jl. Pendarungan - Rogojampi
+-8.38243	114.27821	44	Other places	Percetakan Bina Karya Grafika	Jl. Diponegoro Dsn. Puspan Rt 1 Rw 01 Ds. Kedaleman Kec. Rog
+-8.38243	114.27821	49	Other places	SMP N 3 Rogojampi	Rogojampi
+-8.38243	114.27821	53	Other places	SMPN 1 Rogojampi	Rogojampi
+-8.38243	114.27821	54	Other places	Kerajinan Bambu Banyuwangi	Gintangan, Blimbingsari
+-8.38245	114.26584	7	Government office	Kantor Desa Sukomaju	Jl. Prajurit Sakur
+-8.38274	114.22544	48	Travel	Rabbani Trans	tamanagung
+-8.38280	114.24447	2	School	SMP Budi Utomo PP Nahdlatuth Thullaab	Jl. Raya Pekulo-Srono
+-8.38330	114.20560	5	Mosque	Masjid Al-HIDAYAH Ringinsari	Kembiritan, Genteng
+-8.38348	114.20726	23	School	SD Negeri 4 Kembiritan	Banyuwangi
+-8.38349	114.29919	15	Restaurant	Waroongmie	RT.04/RW.3
+-8.38392	114.27976	11	Restaurant	Toko Cemilan KARUNIA	Banyuwangi
+-8.38400	114.27977	39	Other places	Desktop CCTV & Komputer	Jalan Karanglo Sukonatar, RT.003/RW.003
+-8.38415	114.23197	28	Mosque	Pondok Pesantren Al-Muhlisin	Banyuwangi
+-8.38425	114.27411	32	School	Pondok Pesantren Al Qodiriyah	JL. KH. Abdus Shomad, No.01, Srono
+-8.38508	114.27702	27	Other places	Smp Negri 1 Srono Banyuwangi	Jl.Raya Srono-Rogojampi
+-8.38622	114.27327	37	Restaurant	Kedai Sate Biawak	Jalan banyuwangi
+-8.38628	114.27670	34	School	Genius Education Srono	Jl. Raya Srono
+-8.38677	114.27425	29	Travel	Febri Putra Transport	Jl. Prajurit Sakur
+-8.38688	114.29974	2	Sport	RSC Rejoagung Sport Center	Jalan Suhan Suyono
+-8.38707	114.27655	3	Government office	Kantor Kepala Desa Sukonatar	Jl. Raya Srono-Rogojampi
+-8.38711	114.27677	64	Travel	Hadhramout.travel	TIMUR SEKOLAH MI ALHIKMAH SUKOPURO WETAN SUKONATAR SRONO
+-8.38718	114.27632	35	Other places	Win Arc	Jl. Jember-Banyuwangi
+-8.38770	114.27820	55	Other places	Pariku Jaya	Jalan Parijatah Melik
+-8.38778	114.29222	42	Other places	Kali Sumberkumis	Banyuwangi
+-8.38797	114.28757	5	Mosque	Musholla Al-Amin	Jl. Pattimura
+-8.38801	114.27632	14	Hospital	Puskesmas Kebaman	Depan Kantor Ma'arif Srono
+-8.38815	114.27676	30	Other places	Bank Delta	Jalan Raya Rogojampi 55
+-8.38950	114.27781	24	Government office	Perumahan Villa Ijen Raya	Banyuwangi
+-8.39054	114.21172	23	Mosque	Masjid BAITUS SALAM Sagad	Sagad, Tamanagung, Cluring, Banyuwangi
+-8.39066	114.27544	27	Park	Perumahan Taman Gumuk Mas Permai	Banyuwangi
+-8.39078	114.29044	36	Shop	Hari Berkah Jaya Aluminium	Banyuwangi
+-8.39117	114.27509	36	Car and motorbike	Garuda Jaya Motor Srono	Jl. Raya Banyuwangi No.156
+-8.39171	114.27496	28	Other places	Anton Motor	Jl. Raya Srono,Kebaman
+-8.39174	114.25292	30	Shop	Mini Jahit BERLIAN	Jl. Gambor - Srono
+-8.39175	114.27487	46	Car and motorbike	Platinum Carwash & Detailing	Jl. Raya Srono
+-8.39218	114.27522	34	Beach	Pantai Pancur	Banyuwangi
+-8.39219	114.29792	34	Other places	Lion Parcel - Srono Rejoagung	Jl. Pattimura No.21-22, RT.2/RW.1
+-8.39273	114.25925	27	Hotel	Haromedia.Official	jalan parijatah wetan kec Srono Banyuwangi
+-8.39302	114.27727	30	School	bimbel rbc	Banyuwangi kota, Rogojampi, Singojuruh, Muncar, Cluring
+-8.39330	114.21486	42	Other places	Taro Leaf Indonesia	Banyuwangi
+-8.39352	114.25275	63	Other places	Leony Laundry	Dusun Sukomukti. Kebaman. Srono. Banyuwangi
+-8.39384	114.21499	44	Car and motorbike	Samudra paint banyuwangi	ds krajan purwodadi gang salak kc gambiran kab Banyuwangi
+-8.39384	114.21499	7	Hospital	RS Graha Medika Banyuwangi	Jl. Raya Yosomulyo Gambiran Banyuwangi
+-8.39409	114.20031	49	Other places	Sewa Mobil and Tour di Banyuwangi	Dusun Toyamas RT 001 RW 004 Waringinrejo
+-8.39423	114.27406	31	Restaurant	Rujak Soto Mak Pur	Jl. Jember-Banyuwangi
+-8.39425	114.27412	27	Car and motorbike	Adeva Auto Service	Dsn. Sukopuro RT05/RW01
+-8.39488	114.25258	45	Travel	Indonesia Bagus Tour	Jl. Pekulo-Sukomukti No.9, RT.02/RW.01. Srono
+-8.39513	114.25323	49	Other places	Klinik Pratama Rahayu Medika Srono	Dsn.Sukomukti RT 02/01
+-8.39514	114.27291	11	Restaurant	Memeo Salad	depan Koramil, Jl. Raya
+-8.39516	114.25288	54	Travel	Turis Banyuwangi Tour Services	Banyuwangi
+-8.39524	114.20271	47	Other places	SDI Baitussalam	Banyuwangi
+-8.39537	114.25307	3	Hospital	Rsu Rahayu Medika	Banyuwangi
+-8.39542	114.27037	6	Shop	Safitri Batik	Jl. Kiyai Mudakhir
+-8.39565	114.27232	4	Government office	KUA SRONO	Jalan Raya Rogojampi 55
+-8.39596	114.27238	47	Other places	SMA PGRI 2 Srono	Jalan Raya Rogojampi 55
+-8.39625	114.27324	46	Other places	Lazisnu Ranting Bagorejo	Jl. Semangka RT.02 RW.03 Dusun Umbulrejo Desa Bagorejo (Timu
+-8.39634	114.27135	67	Other places	Man3Banyuwangi	Jln. Raya Srono' Banyuwangi
+-8.39662	114.27158	14	Bank	BRI Unit Sukonatar Cs_0811342428	Srono
+-8.39663	114.27116	47	Shop	Pesona Plafon Pvc	Jalan Raya Srono Ds.Sukopuro Kec. Srono Kab. Banyuwangi
+-8.39674	114.27145	16	Restaurant	Pentol Bakar Cak Febriian Cabang 4 Parijatah	Banyuwangi
+-8.39711	114.29610	25	Mosque	Masjid Ar Roudhoh Bagorejo	Banyuwangi
+-8.39721	114.27116	70	ATM	ATM PT Bank Mandiri Tbk	Jalan Raya Rogojampi 12-14
+-8.39732	114.29656	11	Shop	Toko Aina	Jl. Jati Mas
+-8.39739	114.27026	49	Other places	SMK Muhammadiyah 5 Srono	Jl. Raya Srono No.72
+-8.39739	114.27026	49	Other places	SMP Muhammadiyah 9 Srono	Jl. Raya Srono No.72
+-8.39740	114.27068	12	Shop	PUSAT bahan dekorasi interior	Banyuwangi
+-8.39743	114.27017	32	Beauty and barber	DFortune Barber	Jalan Raya Srono No.utara
+-8.39746	114.26957	1	Government office	Kantor Kecamatan Srono	Jalan Raya Srono Sukomaju Srono
+-8.39746	114.27012	29	Other places	H-Track Store Srono Banyuwangi	utara kecamatan srono banyuwangi
+-8.39755	114.22360	35	Other places	Pradana Service	Banyuwangi
+-8.39793	114.26941	33	Other places	Percetakan Promex	Jalan Raya Srono 55
+-8.39828	114.20783	9	Shop	LuLux Shop Nasa	Jl. Genteng
+-8.39830	114.26737	37	Other places	Muara Glondong	Banyuwangi
+-8.39844	114.25737	48	Other places	Posbankum Desa Kebaman	Jalan Raya Srono-Pekulo Nomor 089, RT.003/RW.004
+-8.39844	114.25806	27	Hospital	Klinik Rahayu Medika	Jalan Pekula 2
+-8.39844	114.25806	51	Travel	Banyuwangi Ecotours and Guide Services	Jalan Pekula 2
+-8.39847	114.26687	12	Park	Gumuk Rayud	Banyuwangi
+-8.39861	114.25734	3	Government office	Village Head Office Kebaman	Jl. Pekulo
+-8.39861	114.25784	37	School	SD Negeri 2 Kebaman	Jl. Pekulo-Srono
+-8.39866	114.26891	41	Restaurant	Lapis Kukus Tugu Malang	Alfamart, Jl. Raya Srono Utara No.40
+-8.39868	114.26672	22	School	LKP MEC Banyuwangi	Jl. Raya Srono - Pekulo No.9, Krajan, Kebaman, Kec. srono, K
+-8.39870	114.26633	1	School	MAN 3 Banyuwangi	Jl. Raya Srono
+-8.39890	114.26839	-5	Alfamart	Alfamart	Jl. Raya Srono, RT.03/RW.09
+-8.39892	114.29546	30	Mosque	Musholla Al Hidayah Gemawang	Banyuwangi
+-8.39897	114.26884	26	Car and motorbike	Galeri yamaha Banyuwangi	Banyuwangi
+-8.39898	114.27525	34	Mosque	Masjid At Taqwa	Banyuwangi
+-8.39916	114.27356	62	Car and motorbike	bengkel bumex team	Banyuwangi
+-8.39916	114.27445	34	Other places	Jay Sticker Art	Banyuwangi
+-8.39917	114.26769	7	Restaurant	Intan Bakery and Donuts	Jl. Jember-Banyuwangi
+-8.39928	114.27447	64	Other places	Eskape TV	Banyuwangi
+-8.39934	114.26736	31	Government office	Pemdes Kebaman	Jalan Raya Srono 89
+-8.39948	114.26122	7	School	SLTP Negeri 1 Srono	JL. Raya Srono, Srono, 68471
+-8.39964	114.26677	7	Church	Gereja Pantekosta Betlehem	srono
+-8.39964	114.26688	39	Church	GPdI Bethlehem Srono	Jl. Raya Srono
+-8.39966	114.26665	17	Hotel	Hotel Srono Indah	Banyuwangi
+-8.39976	114.26693	9	Restaurant	Warung Lesehan Beni Sum	Jl. Raya Srono No.108
+-8.39977	114.26125	29	Hospital	Puskesmas Srono	Ds Kebaman Srono
+-8.39977	114.26683	29	Other places	Langgeng Center Srono	Jalan Raya Srono 96
+-8.39981	114.26791	31	School	SMK Taruna Mandiri SRONO	Banyuwangi

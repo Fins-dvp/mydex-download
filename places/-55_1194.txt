@@ -1,0 +1,732 @@
+-5.40031	119.44495	19	Hotel	Perumnas Bajeng Takalar	jl.maleo
+-5.40068	119.45060	44	Beauty and barber	bianca	Jl. Diponegoro
+-5.40098	119.45904	40	Other places	sabintang city	Sabintang, takalar
+-5.40157	119.42916	38	Cafe	Mabes LKS Takalar	Jalan Pasar Sentral Takalar
+-5.40165	119.45045	39	Hospital	Bimbingan belajar	Takalar
+-5.40172	119.45003	59	Other places	Sate Khas Takalar Sari Nikmat	Takalar
+-5.40173	119.45033	15	Hospital	RS. Maryam Citra Medika	Jl. Poros Takalar - Makassar
+-5.40184	119.45042	12	Clinic	Rs St Maryam Takalar	Takalar
+-5.40330	119.44947	47	Travel	MHU Travel	Jl. Diponegoro No.141
+-5.40354	119.44898	27	Restaurant	Coto Kuda Biring Balang	Jl. Diponegoro
+-5.40359	119.44798	13	Hotel	BTN GRAHA AnugraH Ananda	Takalar
+-5.40386	119.44905	30	Other places	Pengadilan Agama Takalar	Jln. Pangeran Diponegoro
+-5.40389	119.44871	7	Shop	Balla Laptop Takalar	Manongkoki North Polombangkeng
+-5.40392	119.44833	45	Beauty and barber	ZAIDA glow cosmetic	Takalar
+-5.40394	119.44820	15	Mosque	Masjid Babul Jannah Graha Ananda	Ananda Kue, Jalan Jenderal Sudirman 158
+-5.40433	119.44919	34	Other places	Kolam Renang Biring Balang	Biring balang
+-5.40443	119.44845	55	Car and motorbike	HNDT Sticker Takalar	Jl. Diponegoro
+-5.40457	119.44831	5	Cafe	Inimo D'cafe	Jl. Diponegoro
+-5.40459	119.44865	22	Government office	Kantor Pusat PDAM Takalar	Jl. Sungguminahasa - Takalar
+-5.40527	119.44824	31	Other places	PDAM Takalar	Bontomate'ne
+-5.40549	119.49824	23	School	SMA Negeri 8 Takalar	Moncongkomba, Takalar, Sulawesi Selatan, Indonesia
+-5.40551	119.44820	-20	Indomaret	Indomaret Diponegoro	8f950011600bd42
+-5.40553	119.42719	51	Other places	SD Negeri Kaluarrang	Kaluarrang
+-5.40581	119.44766	58	Other places	Bengkel Mr Cars Project	Bajeng, Pattallassang, Kabupaten Takalar, Sulawesi Selatan
+-5.40586	119.43063	4	School	Madrasah Aliyah Muhammadiyah Salaka	Jl.H.Manakku Dg Maling, Salaka, 92211
+-5.40587	119.44821	24	Mosque	Masjid Nurul Jamaah	Takalar
+-5.40590	119.43106	22	School	RA Albadar Sakaka	Salaka
+-5.40603	119.44983	66	Other places	Btn Graha Ayu Lestari	Takalar
+-5.40640	119.44739	25	Cafe	Gerobak Street Mini	Poros Takalar Diponerogo (Bontomate'ne) Samping Kanan Polsek
+-5.40642	119.43058	24	Mosque	Masjid Nurul Badar Salaka	Salaka
+-5.40649	119.44758	2	Government office	Polsek Pattallassang	Jl. Diponegoro
+-5.40659	119.43150	59	Other places	Faizz Farm	Takalar
+-5.40663	119.43089	29	Shop	Azkha Colection	Jalan salaka kel salaka Manongkoki Polombangkeng Utara
+-5.40664	119.43250	14	Hotel	Salaka Store	Lompo, salaka
+-5.40690	119.44722	8	Car and motorbike	Honda	Jl. Diponegoro No.104
+-5.40698	119.44719	73	Other places	iin muliana Astra Motor	Astra motor takalar
+-5.40706	119.44701	2	Car and motorbike	Astra Motor Takalar	Jalan Diponegoro 108
+-5.40734	119.44704	27	Car and motorbike	Mr Montir Bontomatene	Jl. Diponegoro No.114
+-5.40772	119.46078	4	Shop	Trans Cellular Bontosanra	Bontosanra, Maradekaya
+-5.40776	119.44679	5	Cafe	Neoma.socialspace	Jl. Diponegoro No.110
+-5.40800	119.47595	24	Mosque	Masjid Nurul Yakin Campagaya	campagaya
+-5.40812	119.44767	16	Government office	Dinas Pekerjaan Umum Kabupaten Takalar	Jl. Diponegoro
+-5.40819	119.44761	43	Other places	Dinas Pekerjaan Umum, Penataan Ruang, Perumahan dan Kawasan Permukiman	Jalan Diponegoro 108
+-5.40822	119.44657	5	Shop	Nyonk Cellular and Fashion	RT. depan kampus stikes
+-5.40823	119.44753	39	Other places	Dinas Pekerjaan Umum, Penataan Ruang, Perumahan dan Kawasan Permukiman	Jalan Diponegoro 108
+-5.40827	119.44676	36	Restaurant	Warung Coto Paraikatte	Takalar
+-5.40831	119.44559	14	Mosque	Masjid Umar Bin Makka	KALAMPA
+-5.40914	119.44619	6	Shop	Toserba Berdikari	jl.poros
+-5.40914	119.44643	35	Restaurant	Warung Bakso Milan	Takalar
+-5.40956	119.44632	18	Government office	Kantor Kecamatan Pattalassang	Takalar
+-5.40970	119.44676	12	School	STIKES Tanawali Persada Takalar	Bajeng Pattallassang
+-5.40977	119.48536	24	Restaurant	Pasar Bontolebang	Takalar
+-5.40981	119.44611	47	Car and motorbike	Ramli Astra Honda Takalar	Takalar
+-5.40981	119.44611	66	Other places	Bumi Maliga Takalar	maliga
+-5.40981	119.44611	68	Other places	Tropical Garden Galesong	Jalan Poros Galesong Utara, Desa Aeng Batu, Kab. Takalar
+-5.40981	119.44611	71	Other places	Deppaolata Wedding	Smkn 2 Takalar, Jalan Songrong Dg Mangung 13
+-5.40981	119.44611	71	Other places	Ganti LCD Murah dan Bergaransi Takalar	Jl. Tikolla Dg Leo No 204
+-5.40981	119.44611	72	Other places	Teman Properti	Gowa, Maros, Takalar
+-5.40987	119.40199	29	School	SDN Inpres 108 Tonasa	Unnamed Road
+-5.40993	119.44616	19	Cafe	Break Zone Coffee	Jl. Diponegoro, Kalampa Kec. Pattallassang
+-5.41000	119.44581	2	Gas station	Spbu Takalar	Bajeng Pattallassang
+-5.41007	119.44581	-7	Gas station	Pertamina Kalampa Takalar	Takalar
+-5.41009	119.45974	55	Other places	Pt. Wahyu Utama Medika	Jl. Poros Mardekaya No.10, RT.01/RW.02
+-5.41031	119.44594	11	Restaurant	Tootallcafe_mannongkoki	Takalar, Indonesia
+-5.41031	119.44594	16	School	Dinas Pendidikan Kabupaten Takalar	Takalar
+-5.41031	119.44594	22	Shop	Muhammad Nawir Sita	Jalan poros Makassar Takalar Km 38, ruko Trans Garden A4 Pab
+-5.41031	119.44594	23	Shop	Serba 35 Takalar, Ajjo Store	Takalar, Indonesia
+-5.41031	119.44594	24	School	Ponpes Assalam Timbuseng	Takalar
+-5.41031	119.44594	25	Car and motorbike	Yamaha Takalar Official	Takalar
+-5.41031	119.44594	28	Beach	Pantai Tamasongo,dusun Bontosunggu,kec Galesong Utara, kab Takalar	Takalar
+-5.41031	119.44594	28	Government office	Pemkab Takalar	Takalar
+-5.41031	119.44594	29	Shop	Takalar Frozen Food	Takalar
+-5.41031	119.44594	41	Other places	Taman Wisata Rita	Taman Wisata Rita\nDusun Rita Desa, Bonto Kanang, Galesong S
+-5.41031	119.44594	43	Other places	Sd Negeri Bontorikong	Takalar
+-5.41031	119.44594	49	Other places	KSU Harapan Galesong	Jalan Ds. Balang Desa Bontomarannu Kecamatan Galesong Selata
+-5.41031	119.44594	50	Other places	Audy's Salon Kecantikan	Takalar, Indonesia
+-5.41031	119.44594	62	Other places	Ampun bang jago	Takalar, Indonesia
+-5.41036	119.44594	17	Pharmacy	Klinik & Apotik Purnama Kalampa	Takalar
+-5.41068	119.45975	56	Other places	Kantor Perpustakaan dan Arsip Daerah	JL. Haji Suaib Pasang No.3
+-5.41085	119.44578	10	Cafe	BurgerBaper Takalar	Jl. Diponegoro
+-5.41114	119.44575	38	Car and motorbike	Astra Internasional	JL. P. Diponegoro No.4
+-5.41116	119.44547	35	Clinic	drg. Ihyana Malik	Jl. Diponegoro No.277
+-5.41131	119.43602	32	School	Sanggar seni ataraxia	Takalar
+-5.41134	119.44549	5	Restaurant	Rumah Makan Nyigiru	Jl. Diponegoro No.277
+-5.41140	119.44559	22	Cafe	Warkop Djaya Takalar	Jl. Sungguminahasa - Takalar, Kalabbirang, Pattallassang
+-5.41143	119.40244	33	Other places	Balibina Tonasa	Desa Tonasa, kec Sanrobone
+-5.41143	119.44565	39	Sport	JNE express Takalar	Jalan Poros Takalar
+-5.41151	119.44545	22	School	SSECC Alumni English Camp	jl.Terong no.71, kec.pattallassang, kab.Takalar
+-5.41151	119.44545	52	Other places	Apotek Medina Takalar	Jl. Badaming Dg. Rani Lingkungan Kalampa Kelurahan Kalabbira
+-5.41159	119.43613	10	School	STAI YAPIS	Bajeng Pattallassang
+-5.41160	119.44550	17	Cafe	Kopi Logi	Jalan Diponegoro Kalampa Kab.Takalar
+-5.41164	119.44562	32	Health	Liputan4 Berita Indonesia	Jalan Diponegoro 18
+-5.41170	119.44550	29	Car and motorbike	Suraco Yamaha Cab. Takalar	Ruko Istana pattalasang Blok I-H
+-5.41177	119.44527	33	Car and motorbike	Cuci Mobil Kalampa	Jl. Jenderal Sudirman No.277
+-5.41212	119.44510	19	Cafe	Dinanti Coffee	Jl. Jenderal Sudirman No.277
+-5.41220	119.43803	52	Other places	percetakan balqis takalar	Perumahan Rachita Indah, Blok C5 No. 14 Kab. Takalar
+-5.41220	119.43803	53	Other places	Balqis Digital Printing	Perumahan Rachita Indah, Blok C5 No. 14 Kab. Takalar
+-5.41242	119.44522	8	Car and motorbike	Raflhy astra motor honda	Jalan Diponegoro 108
+-5.41245	119.44070	48	Other places	Bajeng Cell	Bajeng kel bajeng kec pattallassang
+-5.41248	119.43827	58	Car and motorbike	Bengkel Andika Tehnik	jl poros salaka kel.salaka kec.pattallssang kab.takalar
+-5.41250	119.46680	37	Other places	Binanga Tekolabua	
+-5.41259	119.44495	17	Shop	Adila Jaya Variasi	Jl. Jenderal Sudirman No.188
+-5.41267	119.44495	28	Sport	JNT CARGO Takalar	Jl terong no.7 tepat belakang kantor pos takalar
+-5.41282	119.44480	2	Hotel	Grand Kalampa Hotel	Jl.diponegoro Kab.Takalar
+-5.41296	119.44488	17	Travel	Kalampa Cell	Jalan Diponegoro 17
+-5.41305	119.44479	11	Shop	Kefa Cell	Jln. Diponegoro (samping Hotel Kalmpa)
+-5.41309	119.44474	43	Other places	Ma'had Tahfidzul Qur'an Wihdatul Ummah Takalar	Jl. Diponegoro Kalampa
+-5.41333	119.48763	72	Car and motorbike	Miftahul Jannah	Jalan Bontoramba
+-5.41336	119.48755	7	Shop	Eky Meubel	Jalan Kammi
+-5.41373	119.44260	2	Government office	Pajak Takalar	Jl. Badawing Dg Ngampa No.1 2
+-5.41382	119.44469	29	Cafe	Warkop Pattallassang	Takalar
+-5.41387	119.44241	58	Other places	Kolam Renang Andhy Kalampa	Takalar
+-5.41412	119.44360	30	School	SD Negeri 151 Inpres Kalampa	Takalar
+-5.41419	119.44322	27	Clinic	DPM dr Ruslan Ramli	Kalampa
+-5.41428	119.48962	46	Bank	KOPKAR Jaya Takalar	Pa'rapungata, Pol-Utara
+-5.41429	119.44436	21	Restaurant	Al Barokah Sea Food	Takalar
+-5.41429	119.44436	5	Restaurant	Rumah Makan Barokah Seafood	Jl. Jenderal Sudirman No.139
+-5.41437	119.44376	36	Other places	Stokis Kaffah Takalar	JL BADAMING DG RANI KALAMPA
+-5.41441	119.41200	31	Restaurant	Coto Tangkia	Jl. Sultan Hasanuddin
+-5.41444	119.48800	38	School	SD Negeri Batu	Galesong Utara, RT 001/01
+-5.41445	119.48798	12	Government office	Desa Tonasa	Jalan Poros Pa Dingin 2
+-5.41445	119.48798	26	School	Sekolah Tinggi Ilmu Kesehatan Tanawali Persada Takalar	Takalar
+-5.41454	119.44411	23	Restaurant	Warung Yenas	Takalar
+-5.41458	119.44410	32	Shop	Alya Boutique	Takalar
+-5.41486	119.43271	0	Shop	Fiqri kidz Babyshop	Jl. Mappajalling Dg. kawang
+-5.41487	119.44448	42	Other places	Adira Finance Takalar	Jl Jend Sudirman, Pattallassang (Samping Samsat Kota Takalar
+-5.41490	119.43267	14	Shop	Toko Mainan Anak	Jalan Mappajalling Dg. Kawang Ruko Griya citra Permai 10
+-5.41494	119.44428	52	Other places	Depot Air Minum Isi Ulang Mappalili Jaya Sukses	Perumnas Bajeng Permai Blok A/45 Kec. Pattallassang Kab. Tak
+-5.41497	119.44393	44	Other places	NOTARIS PPAT RIZKI PUTRI MEILINDA, S.H.,M.Kn	Jl. Jenderal Sudirman
+-5.41501	119.44096	28	School	JILC Takalar	Jl. Mappajalling Dg. Kawang
+-5.41503	119.44407	24	Cafe	Hoky Net	Jalan poros takalar - makassar
+-5.41507	119.41283	25	School	TK Srikandi	Bonto Panno
+-5.41507	119.44445	7	Government office	Kantor Samsat Takalar	Jalan Diponegoro
+-5.41514	119.44386	41	Shop	BAPER	Jalan Diiponegoro, Biring Balang Kel. Bajeng Kec. Pattallass
+-5.41524	119.44384	29	Other places	Bank Mandiri Cabang Takalar	Jalan Jenderal Sudirman, Kallabirang, Pattallassang
+-5.41525	119.44436	36	Restaurant	Toko Rahmat	Takalar
+-5.41526	119.44385	94	ATM	ATM Bank Mandiri	Jl. Jenderal Sudirman
+-5.41536	119.44417	2	Shop	Toko AA Elektronik	Jl. Jenderal Sudirman
+-5.41539	119.48833	10	School	MAS Pest Mizanul Ulum	Bontowa Sannobong, Mappa Kasunggu
+-5.41541	119.44492	2	Mosque	Masjid Ar-Rahmah	Jalan Poros Takalar Makassar
+-5.41543	119.48748	44	School	Madrasah Diniyah Bontosanra	Bontosanra, Perwakilan Pattallassang, Bulukunyi, Polombangke
+-5.41546	119.48779	21	School	Pondok Pesantren Salafiyah Patani	Pattekerang, Desa Patani, Mappa Kasunggu
+-5.41547	119.48778	36	School	Pondok Pesantren Mizanul Ulum	Poros Kunjung Sanrobone, Mappa Kasunggu
+-5.41554	119.44415	7	Shop	Toserba Berdikari	Jalan Jenderal Sudirman 142
+-5.41571	119.42302	15	Government office	Kantor Desa Jipang	Jl. Sultan Hasanuddin
+-5.41584	119.44353	21	Clinic	Klinik Medina Takalar	Kalampa Takalar
+-5.41604	119.44141	38	Other places	Kwarcab Takalar	Takalar
+-5.41617	119.44058	16	Government office	Dinas Perhubungan Takalar	JL.Mappajalling dg, kawang
+-5.41624	119.48762	47	Bank	Koperasi Serba Usaha Suka Mandiri	JL Poros, Bontomarannu, Galesong
+-5.41627	119.48772	48	Bank	Koperasi Usaha Bersama Balang Jaya	Bontomanai, Manggarabombang
+-5.41632	119.48754	39	School	SMP Negeri 2 Talakar	JL. Manjarungi
+-5.41643	119.44382	27	Cafe	ruko alief niaga	Jl. Jend Sudirman No.24
+-5.41664	119.48792	23	Hospital	Rumah Sakit Umum Takalar	Jalan Pajonga Dg. Ngalle
+-5.41686	119.44498	21	Government office	Btn Istana Permai Kab. Takalar	Takalar
+-5.41691	119.44376	26	Bank	Mandala Finance	Takalar
+-5.41708	119.44450	30	Government office	Kantor Camat Tamalate Makassar	Jalan Danau Tanjung Bunga 181
+-5.41716	119.44431	7	Restaurant	RM Raja Desa	Jalan Jenderal Sudirman 149
+-5.41721	119.42482	24	School	Sekolah Dasar Islam Terpadu Wihdatul Ummah Tala Sompu	Jl. Abdullah Dg Ngalle Lorong 2
+-5.41721	119.44315	3	Car and motorbike	Yamaha Takalar	Takalar
+-5.41722	119.44027	37	Restaurant	Warung Bakso Mas Gondrong	Takalar
+-5.41725	119.44491	14	Mosque	Masjid Istana Permai	Takalar
+-5.41728	119.42663	6	School	SD Negeri No. 7 Tala	Unnamed Road Sombabella Pattallassang Kabupaten jl.DG sianta
+-5.41733	119.44311	29	Shop	Sumber Anugrah Phone	Jl. Jenderal Sudirman
+-5.41736	119.43477	36	School	Pemerintah Kabupaten Takalar Sdn No 150 Inpres Tamalalang	Takalar
+-5.41736	119.44138	20	Cafe	Kompleks Pasar Sentral	Jalan Pasar Sentral
+-5.41741	119.48675	6	Mosque	Masjid Laelatul Qadar	Tabaringan, Bontolebang
+-5.41743	119.44527	13	School	PAUD Azzahrah	Perum Istana Permai Blok J. No. 17
+-5.41744	119.44321	25	Shop	Panrannuangku Mushroom	Lingkungan Biringbalang, Kelurahan Bajeng, Kecamatan Patalla
+-5.41744	119.44321	38	Other places	Dr. Haeriah	Pari'risi Kab Takalar
+-5.41744	119.44321	42	Other places	Kantor Ksp Sejahtra Jln Komples Pasar Sentral Takalar	Komples Pasar Sentral Takalar
+-5.41744	119.44321	50	Other places	SMP Negeri 01 Pol-Ut	Takalar, Sulawesi-Selatan, Indonesia
+-5.41744	119.44321	51	Other places	seafoodtepipantai.id	Rumah Seafood Tepi Pantai
+-5.41744	119.44321	72	Other places	Jual Beli Dinar - Emas	BTN SOMPURAYA PERMAI
+-5.41744	119.44321	73	Other places	iin muliana Astra Motor	Astra motor takalar
+-5.41745	119.42458	39	Other places	KOP MINASATA TAKALAR	HCMF+4XF, Sombabella, Kec. Pattallassang, Kabupaten Takalar
+-5.41749	119.44215	42	Shop	Rabbits Takalar	pasar sentral takalar
+-5.41751	119.44225	3	Shop	Toko Musfa Perlengkapan Rumah Tangga Dan Elektronik	Jalan Pasar Sentral
+-5.41753	119.42454	12	Mosque	Masjid Imam Muslim Tala Sompu	Jalan Abdul Daeng Sirua Lorong 2
+-5.41761	119.48317	25	Mosque	Masjid Nurul Khaerat	Borong Baji, Polobangkeng Utara
+-5.41761	119.48318	36	Mosque	Masjid Nurul Ilmu	Sauleang, Mappa Kasunggu
+-5.41762	119.48317	5	Mosque	Masjid Baitul Muqaddis	Sanrobone, Mappa Kasunggu
+-5.41762	119.48318	31	Mosque	Masjid Nurul Insan	Lempong, Mappa Kasunggu
+-5.41764	119.44350	38	Sport	Nazma Sport, Tailor & Textile	Takalar
+-5.41767	119.44012	34	Cafe	Beginicoffee	Jl. Mappajalling Dg. Kawang
+-5.41767	119.44205	34	Other places	Komplesk Ruko Pasar Sentral Takalar	Kalabiran.Kel
+-5.41768	119.44297	32	Shop	Mini Market Sentral Takalar	Jalan Jenderal Sudirman
+-5.41770	119.44240	42	Shop	MIA ASTRA MOTOR takalar	jl. jendral sudirman, depan pasar sentral takalar
+-5.41772	119.44239	15	Shop	Ayhu Mahira Hijab Store	Ayhu Mahira Hijab Store Pasar Sentral Takalar
+-5.41778	119.44250	7	Shop	Agen RJA Takalar	Jl. Ps. Sentral Takalar
+-5.41779	119.48387	40	School	Madrasah Diniyah Pari'risi	Sompu Raya, Perwakilan Pattallassang
+-5.41780	119.42464	30	School	Smas It Wihdatul Ummah Takalar	Takalar
+-5.41783	119.44331	31	Cafe	Es Teler Ngetop 66	Jl.poros Takalar
+-5.41792	119.44004	8	Shop	Jam Tangan Takalar	Jln. Mappajalling Dg. Kawang / Belakang Pasar Sentral Takala
+-5.41793	119.41132	37	School	SD Inpres Borong Untia Paddinging	Sanrobone
+-5.41797	119.42621	5	Mosque	Masjid Ainul Yaqin	Jl. Syech Jalaluddin Kr Tojeng
+-5.41811	119.43510	36	School	SD Negeri 5 Ballo	Ballo
+-5.41818	119.43999	7	Cafe	Coffeeyuds	Jl. Mappajalling Dg. Kawang
+-5.41820	119.44324	10	Restaurant	RM Lesehan Raja Cobek Takalar	depan Pasar Sentral Takalar, Jl. Jenderal Sudirman
+-5.41821	119.44289	47	Car and motorbike	Ramli Astra Honda Takalar	Takalar
+-5.41822	119.44272	5	Restaurant	FCC Takalar	Bajeng Pattallassang
+-5.41823	119.44138	21	Government office	Dinas Perindustrian dan Perdagangan Kabupaten Takalar	Takalar
+-5.41831	119.44279	14	Cafe	Tanawalicoffee	Jalan Jenderal Sudirman 3
+-5.41832	119.43269	34	Restaurant	ZAZ Bakery and Frozen Food	Jl. Sultan Hasanuddin
+-5.41832	119.44290	17	Shop	Pasar Sentral Takalar	Jl. Jenderal Sudirman
+-5.41832	119.48550	62	Other places	Berdikari Timur	Jalan Jenderal Sudirman 190
+-5.41833	119.44656	46	Other places	Btn Istana Permai Blok N 14	Takalar
+-5.41845	119.48980	28	Other places	MTs. Negeri 1 Takalar	Jalan Masjid Raya 47
+-5.41848	119.44099	2	Shop	Alexa Collection	Jl. Jenderal Sudirman No.77
+-5.41852	119.44275	7	Cafe	Cinnaq Cafe and Resto	Jl. Jenderal Sudirman
+-5.41854	119.44028	14	Mosque	Masjid Muhammad Yusuf	PASAR SENTRAL KAB. TAKALAR
+-5.41860	119.44264	35	Beauty and barber	Hurrem Beauty Care	Kompleks Ruko Pasar Sentral Takalar, Jl. Jenderal Sudirman N
+-5.41867	119.44261	30	Shop	CrEaTiVe Computer	ruko pasar sentral, Toko komputer
+-5.41871	119.44201	43	Other places	Kompleks Ruko Pasr Sentral	Takalar
+-5.41873	119.43857	19	Car and motorbike	Yusriani SuzukiMobil Makassar	Jalan Pettarani 3 106
+-5.41878	119.44170	14	Restaurant	Dapoeria	Kompleks Pasar Sentral
+-5.41904	119.44307	2	Shop	Toko Rahmat	Kalabbirang Pattallassang
+-5.41907	119.43575	61	Other places	Sekretariat Pemuda Muslim Takalar	Jl. Sultan Hasanuddin
+-5.41908	119.44271	27	Hotel	Kanang Penginapan	Jalan Jenderal Sudirman 77
+-5.41909	119.43571	43	Other places	Ballakku Ri Ballo Kab. Takalar	Takalar
+-5.41909	119.44258	13	Restaurant	Rumah Makan dan Penginapan Haji Kanang	Jl. Jenderal Sudirman No.77
+-5.41911	119.44263	52	Other places	Suraco Motor Takalar	Jalan Jenderal Sudirman 102
+-5.41915	119.43136	23	Cafe	Kopi Terminal Takalar	Takalar
+-5.41915	119.43136	27	Shop	Indoternak Takalar	jl. Sahabuddin Dg saung
+-5.41915	119.43136	28	Other places	Perumahan Griya Darussalam Resort	Dusun Biringbonto,, Pallantikang, Pattallassang, Kabupaten G
+-5.41915	119.43136	43	Other places	Rumah Subsidi Rachita Gowa-Takalar	Jl. Badamin Dg. Rani Kel. Sombala bella, Kec. Pattallassang
+-5.41917	119.43576	14	Government office	Kantor Lurah Sombalabella Kec. Pattallassang Kab. Takalar	Jalan Sultan Hasanuddin
+-5.41921	119.44296	9	Hotel	Wisma Mahkota	Jalan Jendral Sudirman
+-5.41921	119.44331	15	Car and motorbike	Astra Honda Takalar	Jl. Jenderal Sudirman No.25
+-5.41925	119.44234	35	Car and motorbike	Abdy Astra Motor	Jl Jendral sudirman depan pasar Sentral Takalar
+-5.41935	119.44284	17	Restaurant	Warung Pangkep	Jl. Jenderal Sudirman No.77
+-5.41937	119.40680	5	Beach	Pantai Galumbaya Desa.Ujung Baji Kec.Sanrobone	DUSUN;GALUMBAYA DESA;UJUNG BAJI KEC;SANROBONE KAB;TAKALAR. S
+-5.41937	119.43990	52	Other places	Lion Parcel Griya Citra Permai	Kompleks Griya Citra Permai, Jl. Mappajalling Dg. Kawang
+-5.41940	119.44248	27	Bank	Btpn Takalar	Jalan Jenderal Sudirman
+-5.41941	119.44039	32	Other places	Griya Citra Permai	Jalan Mappajalling Dg Kawang
+-5.41944	119.40692	65	Other places	SMA Negeri 3 Takalar	Jalan Takalar
+-5.41948	119.44276	34	Restaurant	Toko Harapan Jaya	Jl. Jenderal Sudirman
+-5.41956	119.43696	56	Other places	Prakter Dokter H. A. Munir	Jl. Sultan Hasanuddin
+-5.41958	119.43841	8	Shop	Bening.id	BTN Balindah No.15 Blok C2
+-5.41959	119.44246	45	Other places	DPD PDI Perjuangan Sulawesi Selatan	Kantor DPD PDI PERJUANGAN SULAWESI SELATAN
+-5.41970	119.44214	2	Bank	Bank Sulselbar Cabang Takalar	Takalar
+-5.41971	119.44270	52	Other places	UPTD Promosi Kerajinan & Klinik Bisnis	Jl Jend. Sudirman
+-5.41977	119.43780	41	Other places	Btn. Balindah	Perumahan Btn Balindah, Sombala Bella, Pattallassang
+-5.41978	119.44229	7	Minimarket	Toko Nazma	Jalan Jend. Sudirman
+-5.41979	119.44229	71	Other places	Al lail teknisi AC Makassar	pattalassang
+-5.41979	119.44229	72	Other places	Rinoia Mountain Village Derinos Group	Patttalassang
+-5.41979	119.44230	72	Other places	Pinisi Garden Patalassang	poros patalassang
+-5.41984	119.43748	29	Pharmacy	Apotek Chunda Akbar	Sombabella Pattallassang
+-5.41996	119.43805	11	Restaurant	Manisiq Frozen Food, Milk & Snack	92252, Takalar, Indonesia
+-5.42007	119.44259	44	Other places	PT Mandala Multifinance Tbk Cab Takalar	Jalan Jenderal Sudirman
+-5.42012	119.44205	61	Other places	Kantor Depag Kabupaten Takalar	Takalar
+-5.42014	119.44180	4	Government office	Kantor Kementerian Agama Kab. Takalar	Jalan Jenderal Sudirman 2
+-5.42019	119.44297	27	Cafe	Cafe Tua Muda	Kalabbirang Pattallassang Kalabbirang Pattallassang
+-5.42021	119.44180	42	Other places	Kantor Ksp Sejahtra Jln Komples Pasar Sentral Takalar	Komples Pasar Sentral Takalar
+-5.42033	119.44165	15	Government office	Baznas Kab. Takalar	Takalar
+-5.42035	119.43430	34	Shop	Istana Ikan Takalar	Jl. H. Abdul Malik Gassing (Samping SMK Labbiri Takalar
+-5.42042	119.43887	59	Other places	On Clinic	Jl. Sultan Hasanuddin
+-5.42042	119.44164	28	Government office	Pemkab Takalar	Takalar
+-5.42042	119.44164	30	Other places	Astra motor Takalar	Takalar
+-5.42042	119.44164	36	Other places	Upt SD Negeri 6 Bilacaddi	bilacaddi,kelurahan KALABBIRANG,Kec.Pattallassang, Kabupaten
+-5.42042	119.44164	48	Other places	Bajeng Cell	Bajeng kel bajeng kec pattallassang
+-5.42042	119.44164	49	Other places	SMP Negeri 01 Pol-Ut	Takalar, Sulawesi-Selatan, Indonesia
+-5.42045	119.43975	21	Restaurant	Rumah Makan Pa'Rappunganta	Jl. Sultan Hasanuddin
+-5.42049	119.44238	3	Shop	Sophie Paris	Jl. Jenderal Sudirman No.106
+-5.42051	119.43990	4	Cafe	The Real Coffee Shop	Kalabbirang Pattallassang
+-5.42056	119.44176	10	Mosque	Masjid Raya Takalar	Jalan Poros Takalar - Makassar
+-5.42066	119.44237	33	Other places	PUSDAM Muhammadiyah Takalar	Takalar
+-5.42067	119.44028	36	Other places	Lafayete laundry	Jl. Sultan Hasanuddin
+-5.42067	119.44225	32	Cafe	Kedai Kata	Takalar
+-5.42070	119.44169	5	Mosque	Masjid Agung Takalar	Halaman Masjid Agung
+-5.42071	119.43410	50	Other places	SMKS Labbiri	Unnamed Road
+-5.42071	119.43996	42	Other places	Pakarena Record	Jalan Sultan Hasanuddin 1
+-5.42075	119.44196	9	Government office	Pemerintah Kabupaten Takalar	Jalan Jenderal Sudirman 26
+-5.42075	119.44224	35	Cafe	Warkop Daeng	Jl. H. Ashar DG. Mangung
+-5.42093	119.49368	71	Other places	Raga Utama. CV	Jl. Salaka No.149
+-5.42095	119.44068	28	Restaurant	Coto Kalampa Daeng Sewang	Jl. Syech Yusuf No.5
+-5.42103	119.44048	36	Other places	Punggawa Digital Printing	Jl. Syech Yusuf No.5
+-5.42105	119.44183	42	Shop	Pet Shop Dan Vet Care	Jalan Jenderal Sudirman 07
+-5.42107	119.43831	31	Pharmacy	Apotik Amelia	Btn gmit jl.ince husain dg.parani
+-5.42109	119.44025	20	Government office	Dinas Lingkungan Hidup dan Pertanahan Kabupaten Takalar	Jl. Syech Yusuf No.2b
+-5.42120	119.44032	16	Beach	Punaga Beach, Takalar Regency	Takalar
+-5.42120	119.44203	29	Restaurant	Coto Paraikatte	Jl. Jenderal Sudirman Somballa Bella No.98
+-5.42125	119.44141	8	Church	Gedung Christianity Center Takkalasi	jl. Jenderal Sudirman Kanupaten
+-5.42134	119.44201	5	Hotel	Azman Wisma	JL Jenderal Sudirman, No. 01, Pattalassang
+-5.42136	119.43919	28	Pharmacy	Apotek Takalar Farma	Jl. H. Ince Husain Daeng Parani No.8
+-5.42137	119.43876	25	Clinic	Praktek Dokter Adrian R	Perumahan sompu raya blok F no 1
+-5.42137	119.44009	32	Other places	Bappelitbangda Takalar	Jalan Syech Yusuf 2
+-5.42137	119.44122	35	Other places	Islamic Center	Gedung Islamic Center Takalar
+-5.42146	119.43897	3	Government office	Gudang Farmasi Kabupaten Takalar	Jl. H.M Suaib Pasang No.184
+-5.42148	119.43903	17	Government office	Dinkes Takalar	Takalar
+-5.42150	119.43886	37	Restaurant	Roti Bakar Parahyangan 2	Kalabbirang Pattallassang
+-5.42151	119.44197	41	Other places	Bank Bni Kabupaten Takalar	Takalar
+-5.42159	119.44038	4	Government office	Bawaslu Kabupaten Takalar	Jalan Syech Yusuf 2
+-5.42165	119.44001	12	Government office	Dinas Sosial, PMD Takalar	Jl. Syech Yusuf No.03
+-5.42168	119.44013	56	Other places	Kantor DPD KNPI Takalar	Takalar
+-5.42169	119.43947	52	Other places	Kantor gapensi takalar	Jl. H. Ince Husain Daeng Parani No.8
+-5.42180	119.44156	12	Shop	Pegadaian Takalar	Takalar
+-5.42181	119.43847	34	Other places	Naufal Khitan Jaya Takalar	Jl Oropa Dg Nojeng No 207 Kel Pattallassang(belakang Pasar P
+-5.42182	119.44054	48	Other places	Salma Zainal	Jl.H. M SUAIB PASANG NO.173
+-5.42198	119.43846	2	Hospital	Rsud H. Padjong Dg. Ngalle Kab. Takalar	Jl. H. Ince Husain Daeng Parani No.1
+-5.42199	119.44042	58	Other places	Gedung Guru PGRI Takalar	Takalar
+-5.42204	119.44005	42	Hotel	Rumah DInas Sekda Lama	Takalar
+-5.42205	119.43886	44	Other places	Markas PMI Takalar	Jl. H. Ince Husain Daeng Parani
+-5.42205	119.44226	0	Gas station	Pertamina Futsal	Takalar, Sulawesi Selatan, Indonesia
+-5.42206	119.44038	15	Government office	Kantor Perpustakaan Daerah Kabupaten Takalar	Kalabbirang Pattallassang
+-5.42209	119.43827	24	Hospital	Rumah Sakit Umum Takalar	Jalan Pajonga Dg. Ngalle
+-5.42213	119.43670	26	School	Amazone Training Centre	Jl. Pramuka II, Ruko, Perum Pattallassang Permai No.4
+-5.42217	119.44177	-22	Gas station	SPBU Takalar	Jl. Sungguminahasa - Takalar No.444
+-5.42218	119.44181	-13	Gas station	Pertamina	Jalan Sungguminahasa - Takalar 444
+-5.42266	119.44043	14	Mosque	Masjid Kodim Takalar	Takalar
+-5.42270	119.44096	45	Other places	Kodim 1426 Takalar	Kalabbirang, Pattallassang
+-5.42323	119.44078	13	Government office	Dinas Kelautan dan Perikanan	Takalar
+-5.42326	119.44084	33	Restaurant	Warung Mas Fikri	Takalar
+-5.42331	119.44053	25	Sport	Lapangan Tenis Pelti Takalar	Jl. Fitrah No.14
+-5.42334	119.43742	23	School	Tk Kemala Bhayangkari Takalar	Takalar
+-5.42335	119.43758	60	Other places	Asrama polisi Polres Takalar	Jl. Pramuka I
+-5.42349	119.44125	57	Car and motorbike	Cuci Mobil dan Motor	Jl. Poros Takalar Makassar
+-5.42351	119.43652	29	Cafe	Warung Kopi Qu	Jalan HM Daeng Manjarungi
+-5.42359	119.44122	36	Restaurant	Coto Pattallassang	Takalar
+-5.42363	119.43622	21	School	Smp Pgri 2 Takalar	Takalar
+-5.42371	119.43700	12	Cafe	Famoust Cafe	Takalar
+-5.42385	119.44016	8	Government office	Kantor Dinas Pertanian Takalar	Jl. Fitrah No.14
+-5.42386	119.44068	33	Cafe	Pagi Positif	Jl. Fitrah
+-5.42394	119.43834	33	Mosque	Masjid NURUL ILMI	Takalar
+-5.42395	119.43017	49	Other places	PT Rachita	jl. badaming dg rani kelurahan sombala bella kecamatan Patta
+-5.42399	119.43025	51	Other places	Pt Nabila Athira Utama	Jalan Haji Syamsudin Pg Ngerang 8
+-5.42399	119.43710	29	Cafe	The Factory Cafe Coffee Shop	Unnamed Road
+-5.42404	119.44997	36	Beauty and barber	Sahabat Herbal Takalar	Jl. Khaeruddin dg Ngampa no 139 Bilaca'di
+-5.42406	119.43885	4	School	SMP Negeri 2 Takalar	Laikang
+-5.42413	119.44121	-21	Alfamidi	Alfamidi	Jalan Fitrah 12
+-5.42417	119.43798	40	Other places	Mesjid Perumahan Rahmat Residen	Takalar
+-5.42417	119.43799	16	Government office	Sabintang-Takalar	Takalar
+-5.42417	119.43799	2	Shop	Fiqri kidz Babyshop	Jl. Mappajalling Dg. kawang
+-5.42417	119.43799	23	Hotel	Polongbangkeng Utara kabupaten Takalar	Jl. H.M. Syamsuddin
+-5.42417	119.43799	23	Shop	Panrannuangku Mushroom	Lingkungan Biringbalang, Kelurahan Bajeng, Kecamatan Patalla
+-5.42417	119.43799	24	School	Tka/Tpa ALQadri No.Unit 324 Polsel, Takalar	Polongbangkeng Selatan
+-5.42417	119.43799	26	Cafe	Cahaya Tanakeke	Jalan Tikolla Dg Leo 5
+-5.42417	119.43799	36	Other places	Pasir Putih	Takalar
+-5.42417	119.43799	38	Other places	Dr. Haeriah	Pari'risi Kab Takalar
+-5.42417	119.43799	45	Other places	Takalar Interior	Desa pabbatangan kecamatan mappakasunggu kabupaten takalar
+-5.42417	119.43799	51	Other places	Agen Resmi Mabello Takalar	Jln. Pa'batangang No. 29. Dusun Pa'batangang. Kecamatan. Map
+-5.42417	119.43799	51	Travel	Dataran Tinggi Takalar	Polongbangkeng Selatan
+-5.42417	119.43799	52	Other places	Puskesmas galesong utara	Galesong utara
+-5.42417	119.43799	56	Other places	Bintang Laut Galesong Biltgas	Jl. Mallarangang Dusun Jempang Desa Kalukuang Kec Galesong
+-5.42417	119.43799	59	Car and motorbike	Syaiful Honda Takalar	Takalar
+-5.42417	119.43799	7	Government office	Kantor Camat Tamalate Makassar	Jalan Danau Tanjung Bunga 181
+-5.42417	119.43799	9	School	Smpn Satu Atap Tompotanah	Jl. Manjarungi
+-5.42423	119.45282	22	School	SD Negeri 6 Bilacaddi	Takalar
+-5.42427	119.44115	39	Other places	Plasa Telkom Takalar	Jalan Jenderal Sudirman 74
+-5.42439	119.43880	6	Government office	Atr/bpn Kantor Kabupaten Takalar	Jl.H.M.Dg.Mandjarungi
+-5.42442	119.44363	0	Restaurant	Otentik cafe	Jl. Bombong Indah Permai No.9
+-5.42447	119.43944	28	Other places	Studio Natha Photo	Jl.Pallantikang No. 333, Lingkungan Paririsi, Kelurahan,Patt
+-5.42449	119.44231	4	Government office	Kantor Dinas Pendidikan, Kebudayaan, Pemuda Dan Olahraga	Jln Khaeruddin Dg. Ngampa
+-5.42449	119.46033	39	Other places	RA AL- ISLAH	HFG6+644, Mardekaya, Kec. Pattallassang, Kabupaten Takalar
+-5.42454	119.44019	5	Bank	Bank BRI	Jl. Andi Mallombasang No.101
+-5.42460	119.43957	8	Mosque	Masjid Assalam Polres Takalar	Takalar
+-5.42460	119.44229	13	Government office	Dikpora, Kab. TakaLar	Takalar
+-5.42463	119.44363	30	School	SD Negeri 151 Inpres Kalampa	Takalar
+-5.42464	119.44109	9	Government office	Dpmptsp Takalar	Jl. Jenderal Sudirman
+-5.42465	119.44099	16	Government office	Kantor Inspektorat Takalar	Kecamatan Pattallassang
+-5.42475	119.43861	17	Government office	Dinas Koperasi UKM, Tenaga Kerja dan Transmigrasi	Takalar
+-5.42477	119.43991	29	Other places	Polres Takalar	Jalan Manj Rungi No.1
+-5.42477	119.44650	35	Other places	BUMI Design	Jl. Sultan Hasanuddin
+-5.42479	119.44446	54	Other places	Umar Laundry	Takalar
+-5.42483	119.43807	11	Government office	Kantor Bpjs Takalar	Takalar
+-5.42484	119.43816	14	Restaurant	Rocket Chicken	Jl. H. Ince Husain Dg. Parani
+-5.42487	119.44417	24	Restaurant	Aneka Gorengan Pojok A4	Jl. abd. majid pali Kalampa, Kel. kalabbirang, Paririsi, Dek
+-5.42500	119.43767	30	Beauty and barber	Yunan Yulan Wedding Gallery	Jl Pramuka 1, belakang Ruqayyah herbal
+-5.42508	119.43795	42	Restaurant	Hidangan Coto Paraikatte	Jl. H. Ince Husain Daeng Parani
+-5.42519	119.43996	25	Shop	Pusat Kaligrafi Kuningan Makasar	Jalan Sungguminasa Takalar
+-5.42519	119.43996	50	Car and motorbike	Panrita Auto88	Car Wash: Jalan poros Takalar, Kel, Biringbalang Kel.Pattall
+-5.42522	119.43686	35	Other places	Lindos Hidro Farm	Jl. Pramuka I
+-5.42526	119.44574	17	Government office	Kantor Kelurahan Kalabbirang	Takalar
+-5.42531	119.43964	11	Government office	Rujab Bupati Takalar	Takalar
+-5.42550	119.44017	26	Other places	Kejaksaan Negeri Takalar	Jl. Fitrah No.23
+-5.42552	119.43958	33	Government office	Dinas Pendapatan Daerah Kab. Takalar	Takalar
+-5.42553	119.44099	25	Government office	Bagian Umum Setda Kabupaten Takalar	Jalan Jenderal Sudirman 26
+-5.42556	119.43772	4	Shop	Putri Cell	Jl. H. Ince Husain Daeng Parani
+-5.42557	119.44100	9	Government office	Pemerintah Kabupaten Takalar	Jalan Jenderal Sudirman 26
+-5.42561	119.43302	13	School	ISBI Sulawesi Selatan	Jl. H. Abdul Malik Gassing Lingkungan Sompu, Sombabella, Kec
+-5.42577	119.43801	5	Cafe	Balla' kopi ta'	Jalan H. Ince husain dg.parani
+-5.42585	119.43764	19	Restaurant	Warung Podomoro Baru	Jl. H. Ince Husain Daeng Parani
+-5.42595	119.43771	46	Other places	Te’ne coffee & tea	JL. Ince husain dg parani
+-5.42610	119.43811	37	Other places	Alun2 Makkatang Takalar	Lapangan Makkatang Dg Sibali
+-5.42611	119.43992	6	Government office	Dinas Pariwisata Kabupaten Takalar	Kalabbirang Pattallassang
+-5.42614	119.43783	39	School	Ranu Prima College Cabang Takalar	Jalan Ince Husain
+-5.42618	119.44050	28	Cafe	Abiemcafe	Takalar
+-5.42620	119.44128	12	Government office	Kantor Badan Pengelolaan Keuangan Daerah Kabupaten Takalar	Jl. Jend. Sudirman
+-5.42623	119.43271	49	Other places	Inti Liputan	Jalan Sonrong Dg Mangung
+-5.42629	119.43842	40	Cafe	Setia	Takalar
+-5.42636	119.44051	26	Park	Taman Pojok Digital	Jl. Jenderal Sudirman
+-5.42638	119.44108	7	Government office	Kantor Bupati Takalar	Jalan Jenderal Sudirman 26
+-5.42653	119.43288	53	Beauty and barber	Dirah Salon	Jl. Syech Jalaluddin Kr Tojeng
+-5.42659	119.43815	7	Sport	Alun - Alun Kota Takalar	Lapangan Makkatang Dg Sibali
+-5.42659	119.43822	15	Sport	Lapangan Makkatang daeng sibali	lap. Makkkatang dg sibali
+-5.42661	119.43963	18	Park	Baruga Karaeng Baine, Kab.TakaLar	Takalar
+-5.42664	119.43736	48	Other places	Kantor Notaris & PPAT Dzaki Aulia, S.H., M.Kn	Jl. H. Ince Husain Daeng Parani
+-5.42665	119.43752	19	Restaurant	Panrannuangku Food	Jln. H. Ince Husain Daeng Parani No.58 (Sebelah Barat Alun2
+-5.42670	119.43437	43	Other places	SDIT Azzahrah takalar	Jl. Syech Jalaluddin Kr Tojeng
+-5.42671	119.41058	28	Health	Apotek Qayyun Farma	Takalar
+-5.42676	119.44049	8	Government office	Kantor BKKBN Takalar	Jalan Jend. Sudirman
+-5.42679	119.44076	17	Bank	Ksp Mitra Galesong Sejahtera	Jl. Mallontarang Dg. Rola
+-5.42680	119.43349	31	Other places	Smkn 2 Takalar	Jalan Songrong Dg Mangung 13
+-5.42681	119.43757	20	Restaurant	Enake Foood	Alun- alun lapangan makkatang dg.sibali , zona e no.69
+-5.42684	119.43860	21	Government office	Dinas Penanaman Modal & Pelayanan Terpadu Satu Pintu	Jalan Donggeng Dg Ngasa No. 1
+-5.42684	119.44138	26	Restaurant	Warung Mas Yono	Takalar
+-5.42691	119.43324	32	Other places	UPT SMP Negeri 1 Takalar	Jalan Tikolla Dg.Leo Kec.Pattallasang Kab.Takalar
+-5.42692	119.44202	12	Government office	KPU Kab. Takalar	Kalabbirang Pattallassang
+-5.42699	119.44054	16	Government office	Dinas Pengendalian Penduduk Dan Kb Kab Ta	Takalar
+-5.42704	119.43928	23	Government office	Dinas Pemberdayaan Masyarakat dan Desa Kabupaten Takalar	Jalan Fitrah Kalabbirang Pattallassang
+-5.42715	119.43725	72	Beauty and barber	Arsy Beauty	Jl. H. Ince Husain Dg. Parani No. 51
+-5.42717	119.43777	14	Sport	Lapangan H. Makkatang Dg. Sibali	Takalar
+-5.42721	119.43861	46	Shop	Ikram interior	Takalar
+-5.42724	119.43778	34	Cafe	Kopi Djelajah	Alun-alun makkatang dg. Sibali
+-5.42725	119.44026	30	Other places	Pengadilan Negeri Takalar Kelas II	Jl. Jenderal Sudirman No.11
+-5.42743	119.41093	22	Government office	Pemdes Banyuanyara	Jl. Poros Kunjung - Sanrobone
+-5.42751	119.43812	58	Other places	Studio Takalar TV	Lapangan Makkattang Daeng Sibali
+-5.42755	119.43827	4	Cafe	Warkop POKSA	Lapangan Makkatang Daeng Sibali
+-5.42756	119.43886	34	Other places	Dinas Sosial Kab. Takalar	Takalar
+-5.42766	119.43883	12	Government office	Bps Kabupaten Takalar	Takalar
+-5.42769	119.43874	36	Other places	Upt SD Negeri 6 Bilacaddi	bilacaddi,kelurahan KALABBIRANG,Kec.Pattallassang, Kabupaten
+-5.42774	119.43873	14	Government office	Kantor Pertanahan Kab. Takalar	Jl. H. M. Dg. Mandjarungi No. 5, Kalabbirang, Kec. Pattallas
+-5.42776	119.43978	13	Minimarket	MR Mart	Jl. Jenderal Sudirman No.15
+-5.42783	119.43703	7	Restaurant	Warung Makan Mbak Fie	Jl. H. Ince Husain Daeng Parani
+-5.42793	119.43811	32	Sport	Lapangan Voli Takalar	Takalar
+-5.42800	119.43480	6	School	TKIslam Wihdatul Ummah Takalar	Jalan Pajonga Dg Ngalle 7
+-5.42802	119.43780	54	Other places	SDN 133 Inpres Paririsi	Kalabbirang
+-5.42804	119.43481	20	Government office	PT PLN ULP Takalar	Jl. Syech Jalaluddin Kr Tojeng
+-5.42810	119.43855	41	Other places	Dpd Ii Golkar Kab. Takalar	Takalar
+-5.42818	119.43796	40	Cafe	Warung Es Mataram NTB	Takalar
+-5.42822	119.43970	0	Restaurant	Racikenayamgeprek	jln. Jendral sudirman
+-5.42828	119.43754	8	School	SMAN 3 Takalar	Kalabbirang Pattallassang
+-5.42841	119.43967	1	Restaurant	Publice Ice Takalar	Jl. Jenderal Sudirman
+-5.42849	119.43964	13	Cafe	Tjap Hauna	Takalar
+-5.42862	119.43587	40	Other places	Sompu ,jln Syech Jalaluddin Kr.tojeng	Takalar
+-5.42865	119.43958	34	Cafe	Hero Cafe	Jl. Jenderal Sudirman
+-5.42873	119.43825	40	Sport	Lapangan Tenis	Takalar
+-5.42873	119.44604	23	Cafe	Warkop Dottoro Takalar	Unnamed Road
+-5.42882	119.43885	9	Government office	DPRD Takalar	Jl. Jenderal Sudirman No.1
+-5.42887	119.43942	24	Pharmacy	Apotek Norma Farma	Takalar
+-5.42896	119.43716	28	Cafe	CS Cafe and Resto	Belakang SMA 3
+-5.42898	119.43638	18	Hotel	Sompu Raya	Takalar
+-5.42904	119.43575	5	Hotel	Penginapan Agung	Jl mangnyingari dg sarrang
+-5.42904	119.43835	39	Park	Parkiran Kantor DPRD Takalar	Takalar
+-5.42906	119.43718	7	Shop	Toko Family Seragam Sekolah	Jl. H Padjonga Dg Ngalle belakang SMA 3
+-5.42929	119.43791	15	Government office	KESBANG Kab Takalar	Takalar
+-5.42930	119.43745	6	Government office	Kantor capil Takalar	Takalar
+-5.42930	119.43922	5	Shop	Toko Winner	Jl. Jenderal Sudirman No.12
+-5.42932	119.43925	62	Beauty and barber	Pangkas Rambut Jos Madura	Takalar
+-5.42933	119.40747	43	Other places	Desa Banyuanyara	Takalar
+-5.42933	119.43106	28	Mosque	Masjid Nurul Sabil	Takalar
+-5.42940	119.43848	10	Government office	Kantor Dinas Kesehatan Takalar	Jalan Poros
+-5.42942	119.43755	11	Government office	Dinas Kependudukan Dan Pencatatan Sipil Kab. Takalar	Takalar
+-5.42945	119.43842	13	Government office	BKD Takalar	Jalan Pajonga Dg Ngalle 7
+-5.42953	119.45787	32	Mosque	Masjid Nurul Hilal	Pattallassang
+-5.42957	119.43701	53	Other places	Lambusi	Jalan Pallantikang 382
+-5.42961	119.43696	34	Other places	Yayasan Tunas Bangsa (YATBA)	Jalan Pallantikang 382
+-5.42981	119.43881	17	School	SD Negeri 234 Inp. Takalar Kota	Jl. Jend. Sudirman
+-5.43002	119.43852	6	Government office	Inspektorat Daerah Kabupaten Takalar	Jl. Jenderal Sudirman No.47
+-5.43019	119.43893	4	Hospital	Puskesmas Kecamatan Pattallassang	Sungai Maros
+-5.43024	119.43890	13	Hospital	PKM Pattallassang Tklr	Takalar
+-5.43026	119.43691	15	Restaurant	Bakso Puskesmas	Takalar
+-5.43034	119.43810	4	School	SD Negeri 01 Centre Pattallassang	Jl. Jenderal Sudirman No.30
+-5.43049	119.43668	48	Cafe	Aazpat Pool and Cafe	Takalar
+-5.43051	119.43880	33	Other places	Kantorpos Takalar	Jl. Kemakmuran No.1
+-5.43069	119.41138	16	Government office	Kantor Kepala Desa Banyuanyara Sanrobone Takalar	Takalar
+-5.43070	119.43823	6	School	Paud Kalabbirang Kartika Chandra Kirana	Jl. Jenderal Sudirman No.32
+-5.43080	119.43865	1	Shop	Jiran cell	Jl. Kemakmuran No.37
+-5.43088	119.43804	40	Other places	SMP S Ranggong Daeng Romo	Jl. Sungguminahasa - Takalar
+-5.43103	119.43678	27	Other places	Art Media Digital Printing	Jl Pallantikang
+-5.43103	119.43831	46	Car and motorbike	Ansari Astra Motor	jln jendral sudirman
+-5.43103	119.43831	70	Other places	Penjualan Motor Takalar	Jl Jendral Sudirman
+-5.43103	119.43831	72	Other places	Astra Honda Takalar	Jln Jendral Sudirman
+-5.43136	119.43854	32	Other places	Takalar Digital Printing	Jl. Jenderal Sudirman
+-5.43143	119.43812	3	Restaurant	Warung Mas Maya	Jl. Jenderal Sudirman
+-5.43155	119.45406	21	Sport	Stadion Tua Allink Daeng Lira	Bone-bone. Kec. Pattallassang
+-5.43179	119.43851	14	School	Ypk Ssecc	Jl. Sawi No.71
+-5.43185	119.43841	16	Government office	PSC 119 Takalar	Jl. Kemakmuran
+-5.43188	119.43788	14	Cafe	Riverside Burger and Coffee Shop	Jl. Jenderal Sudirman No.Kelurahan
+-5.43188	119.43807	16	Park	TAMAN PKK Kab. Takalar	Takalar
+-5.43208	119.40650	8	Hospital	Puskesmas Polombangkeng Utara	Jalan Palleko
+-5.43219	119.43657	17	Sport	Sekolah Tinju Lipang Bajeng Takalar	Takalar
+-5.43221	119.43654	60	Car and motorbike	Boston International English School	Bontorannu
+-5.43221	119.43658	36	Shop	Natha Store Takalar	Takalar
+-5.43229	119.45296	71	Other places	Tegar Amalia. CV	JL. Tikollang Dg, Leo, No. 6, Pattallassang
+-5.43237	119.43638	6	Restaurant	Warung Bakso Berkah	Jalan Pallantikang
+-5.43240	119.43828	15	Cafe	Warkop Aushaf	Jl. Poros Takalar - Jene'ponto
+-5.43247	119.43726	19	Mosque	Masjid Nurul Falah	Takalar
+-5.43250	119.41115	46	Other places	SMPN 1 Mappakasunggu	Takalar
+-5.43260	119.43725	14	School	SMA PGRI TAKALAR	Jalan Pendidikan
+-5.43273	119.43761	25	Park	Taman Kita	Taman kota Takalar
+-5.43276	119.43629	34	Restaurant	Warung Kue Dg.bau	Takalar
+-5.43291	119.45366	48	Travel	𝓐𝓲𝓻 𝓣𝓮𝓻𝓳𝓾𝓷 𝓓𝓮𝓹𝓪, 𝓢𝓾𝓵𝓪𝔀𝓮𝓼𝓲 𝓢𝓮𝓵𝓪𝓽𝓪𝓷	@Hbo_27 : Desa Bontomanai, Kec. Bungaya, Kab. Gowa, Sulawesi
+-5.43292	119.43612	24	Restaurant	Warung Gorengan Ibu Guru	Takalar
+-5.43294	119.43739	6	Restaurant	RM. Minang H. Datuk	Jl. Jenderal Sudirman No.190C
+-5.43305	119.43731	39	Other places	Samsat Takalar UPTD Wilayah XX Dinas Pendapatan Daerah Provinsi Sulsel	Jalan Jenderal Sudirman 197
+-5.43333	119.43659	2	Minimarket	Sumber Anugrah Cell	majadi dg sila
+-5.43336	119.43723	5	Shop	Almahyra Collection	Jl. Jenderal Sudirman No.207
+-5.43339	119.43783	41	Restaurant	Warung Mbak Yanti	Takalar
+-5.43368	119.43773	21	Shop	Toko Bangunan Kreatif Nusantara	Jl. Poros Takalar - Jeneponto
+-5.43373	119.43625	54	Other places	Lambusi	Jalan Pallantikang 382
+-5.43373	119.43771	32	Shop	Optik Mitra Rezki	Pas samping Taman Kota Sebelum lampu merah, Jl. Kemakmuran
+-5.43374	119.43610	3	Shop	Cyber Computer	Pallantikang no.299
+-5.43375	119.43740	24	Park	Tugu Takalar	Takalar
+-5.43378	119.43748	49	Other places	Taman Kota Takalar	Jalan Jendral Sudirman
+-5.43378	119.43813	14	School	Nurul Asafa Islamic Boarding School	Jalan Ranggong Daeng Romo 3
+-5.43379	119.43772	31	Shop	Udhin Cell	Jl. Kemakmuran No.68B
+-5.43404	119.43584	4	Government office	Cabang Dinas Pendidikan Wilayah VII	Jl. Poros Pattallassang No.241
+-5.43407	119.43788	31	Restaurant	Warung Bakso	Jalan Poros Takalar - Jeneponto Pattallassang
+-5.43413	119.43827	27	Other places	Pondok Modern Nurul Asafa	Jl. Ranggong dg.Romo No.3 Panaikang Kec.Pattallassang
+-5.43433	119.43675	6	Shop	Deppaolata Cell	Jl. Poros Pattallassang No.49
+-5.43438	119.43791	3	Shop	Toko Budi Jaya Takalar	Jl. Poros Takalar - Jeneponto
+-5.43445	119.43677	17	School	SMA Negeri 1 Takalar	Depan SMA 1 Jl. Poros Pattallassang
+-5.43463	119.43694	12	School	Sman 1 Takalar	Jalan Tikola Dg.Leo
+-5.43503	119.43554	46	Beauty and barber	Salon Ungu Takalar	Unnamed Road
+-5.43503	119.43661	37	Other places	PT.PLN - Persero Rayon Takalar	Jalan Pajonga Dg Ngalle 7
+-5.43503	119.43661	5	Government office	TVRI Sulawesi Selatan	Jl. Pajonga Dg. Nagalle No.14, Mario, Kec Mariso
+-5.43503	119.43661	68	Other places	Kredit Motor Syariah - Elang Motor Takalar	Jalan Pajonga Dg Ngalle 7
+-5.43526	119.43716	23	School	SMA PGRI Takalar	Jl. Poros Pattallassang No.49
+-5.43540	119.43002	55	Other places	Pesantren Al Azis Soreang	Unnamed Road
+-5.43542	119.43950	21	School	Tka/Tpa ALQadri No.Unit 324 Polsel, Takalar	Polongbangkeng Selatan
+-5.43556	119.43932	2	Gas station	SPBU Pattallassang	Jalan Ranggong Dg. Romo
+-5.43578	119.43607	28	Other places	SMK Yapta Takalar	Jl. Poros Pattallassang No.49
+-5.43608	119.43990	-21	Alfamart	Alfamart	Jl. Ranggong Dg. Romo
+-5.43613	119.44008	14	Restaurant	Coto Panaikang	Jl. Ranggong Dg. Romo
+-5.43623	119.43591	60	Other places	Ilham jaya Ternak	Takalar
+-5.43650	119.44061	27	Government office	TPU Panaikang	Jalan Ranggong Dg. Romo
+-5.43654	119.43874	40	Other places	Kebun Lengkeng Takalar	Takalar
+-5.43664	119.44044	21	Restaurant	Kios Jagung Rebus Itha 59	jln. takalar
+-5.43683	119.43554	6	School	SMP N 2 Talakar	Jalan Manjarungi Bulukunyi Polombangkeng Sel
+-5.43703	119.42684	19	Mosque	Mushollah Al-Qadirul Mukminin	Soreang Jipang Desa Jipang Kec. Bontonompo Selatan Kab. Gowa
+-5.43724	119.44092	14	Cafe	Kios Anis 79	Jl. Poros Takalar - Jeneponto
+-5.43727	119.43513	30	Bank	Bank Rakyat Indonesia	Jalan Tikolla Dg Leo
+-5.43731	119.44093	24	Restaurant	Jagung Rebus 07 Takalar	Momoyo
+-5.43756	119.42516	12	Shop	Cahaya Multi Komputer	jln Ranggong dg Romo pappa takalar
+-5.43756	119.44141	-9	Indomaret	Indomaret Ranggong Dg.Romo Takalar	Jl. Poros Takalar - Jeneponto No.17
+-5.43759	119.42509	11	Shop	Cv.Cahaya Multi Teknologi	jln poros soreang
+-5.43770	119.44159	8	Restaurant	Resto 369	Panaikang
+-5.43771	119.44161	53	Other places	seafoodtepipantai.id	Rumah Seafood Tepi Pantai
+-5.43787	119.41673	26	Restaurant	Coto Makassar Paddinging dan Sop Kongro 88	Takalar
+-5.43803	119.44157	2	Restaurant	Kios Anti	Jalan Poros Takalar Makassar
+-5.43811	119.44201	24	Restaurant	Jagung Rebus 51	Jl. Poros Takalar - Jeneponto No.49
+-5.43818	119.42036	37	Government office	Kantor Desa Pa'batangan	Takalar
+-5.43846	119.44205	18	Restaurant	Jagung Rebus Fika 42	Jl. Poros Takalar - Jeneponto
+-5.43862	119.44235	21	Restaurant	Warung Soto Banjar Panaikang	Takalar
+-5.43867	119.43271	36	Restaurant	Pabrik bakso Artomoro	Takalar
+-5.43877	119.44244	1	Shop	Panaikang Cell	Jl. Poros Takalar - Jeneponto
+-5.43880	119.44231	4	Cafe	Homies coffee shop	Jalan Ranggong Dg.Romo
+-5.43921	119.42975	47	Other places	Jembatan Pattalassang	Takalar
+-5.43939	119.43257	9	Shop	Yaya fashion	Jl. Poros Pattallassang No.85
+-5.43943	119.43262	33	Other places	Tk Rostiah	jln racci dg naja kel pallantikan kec pattallassang
+-5.43969	119.43036	27	Other places	Takalar, Pattallassang	Jalan Poros Pattallassang
+-5.43979	119.41739	6	Minimarket	Adhy Cell Pa'batangan	Pabatangang Mappakasunggu
+-5.43980	119.43232	3	Shop	MHP cell	Jalan Tikollah Dg Leo Pattallassang
+-5.43992	119.43108	26	Beauty and barber	Toko Nur Kosmetik	Takalar
+-5.44004	119.43218	3	Alfamart	Alfamart	Jl. Tikkola Daeng Ngalle
+-5.44013	119.44163	41	Other places	Pondok Tahfidz Ahlul Jannah Takalar	takalar
+-5.44043	119.43138	8	Mosque	Masjid Hayatil Iman	No., Jl. Poros Pattallassang No.49
+-5.44043	119.44339	7	Government office	Lapas Takalar	Jl. Poros Takalar - Jeneponto
+-5.44045	119.41751	52	Other places	Jembatan Patani	Takalar
+-5.44047	119.43085	42	Other places	Sekolah Ma/mts Pattallassang	Pattallassang
+-5.44047	119.43239	38	Other places	Yayasan Lipang Bajeng Media Sulawesi Selatan	Takalar
+-5.44047	119.43239	47	Travel	Angki Wisata	Jl. Pendidikan, Kel. Pattallassang. Kec. Pattallassang
+-5.44047	119.43239	54	Other places	Pastel.Ibu Salmah	Jln.Khaeruddin dg ngampa, sebelum kantor dikpora Takalar
+-5.44056	119.42546	8	School	SDN No 3 Pattallassang	Jalan H.Abdul Wahab Dg. Ngerang
+-5.44056	119.42663	27	Beauty and barber	Toko Nur Kosmetik	Takalar
+-5.44057	119.43112	17	Cafe	Ayudhia eat and Drink	Jl. H. Dewakang Dg.Tiro
+-5.44065	119.43081	33	Other places	Madrasah Aliyah Tsanawiyah Da'watul Islamiyah	Jl. H.Dewakang Dg Tiro
+-5.44083	119.43093	3	Bank	Bank BRI Unit Pattallassang	Jl. H.Dewakang Dg Tiro
+-5.44086	119.43080	6	Shop	Toko Sinar Jaya	Jl. H.Dewakang Dg Tiro No.30
+-5.44092	119.42004	37	School	SD Patani 1	Takalar
+-5.44093	119.43041	5	Restaurant	Wr. Bakso Mukti roso	Jl. Poros Pattallassang
+-5.44111	119.41869	31	Other places	UPT SMAS Islam Patani	Jl H. Abd. Wahab
+-5.44125	119.42960	8	Restaurant	Rumah Bakso Idola	Jl. Poros Pattallassang
+-5.44134	119.43400	30	Other places	Pondok Pesantren Daarul Hikmah Indonesia	Dusun Marannu, Desa Pattallassang, Kec. Pattallassang
+-5.44134	119.43400	34	Other places	Naufal Khitan Jaya Takalar	Jl Oropa Dg Nojeng No 207 Kel Pattallassang(belakang Pasar P
+-5.44137	119.42830	72	Other places	Rara Rewa Properti	JL. H DEWAKKANG DG TIRO
+-5.44156	119.42768	12	Government office	Kantor Lurah Pattallassang	Jl. Poros Pattallassang No.116
+-5.44161	119.42545	2	Shop	derindra store	Jl. I. Muchsin Dg. Tutu Kel. Pattallassang Kec. Pattallassan
+-5.44195	119.43188	22	Shop	Aneka Daster Takalar	Jalan Poros takalar-Jeneponto, Lingk.Bontongape, Kel.Pabundu
+-5.44195	119.43188	31	Mosque	Masjid Nurul Falah Pari'risi Takalar	Jl. Jend. S. Soekawati
+-5.44195	119.43188	39	Other places	Agribisnis Tanaman Pangan dan Hortikultura ATPH SMKN 3 Takalar	92212, Takalar, Indonesia
+-5.44205	119.43561	40	Car and motorbike	Bengkel Cahaya Abadi Motor Borongtala	Jln.baso lando dg tola kel. Pattallassang kec. Pattallassang
+-5.44224	119.42560	26	School	TK Mirda	Takalar
+-5.44292	119.43572	25	Government office	Kantor Lurah Pallantikang	Takalar
+-5.44302	119.42406	7	Shop	erwink rock shop	Jl. Poros Pattallassang No.112
+-5.44306	119.41499	42	Other places	Jene Gumanti (vattendrag i Indonesien, lat -5,44, long 119,42)	Takalar
+-5.44333	119.42872	29	Sport	Lapangan Sepak Bola Pattallassang	Takalar
+-5.44405	119.44645	17	Minimarket	SURYA ban	8f95001a1cf2c59
+-5.44427	119.44999	40	Bank	Koperasi Pengayoman Lapas Takalar	JL. Ranggong Daeng Romo No.121
+-5.44489	119.44694	10	Government office	BPBD Kab. Takalar	Jl. Ranggong Dg. Romo Kel. Pappa Kec. Pattallassang
+-5.44509	119.44530	23	Shop	Padjonga fashion kammi	Khanza Elshanum Aprisyam, Jl. H. I. M. Ali Dg. Rowa No. 80
+-5.44647	119.42379	2	Shop	Arjuna Laundry	Jl. Poros Pattallassang
+-5.44680	119.44801	19	Government office	Kantor kelurahan Pappa	Takalar
+-5.44723	119.48656	37	Other places	Pkm Bulukunyi	Bontonompo
+-5.44752	119.42040	12	Hotel	Hotel O Kost Takalar Near Polsek Mappakasunggu (Mapsu)	Jalan Hamzah Tuppu, Mappakasunggu, Takalar, Patani, Sulawesi
+-5.44789	119.44788	7	Restaurant	RM Andi Amelia	Jl. Poros Takalar - Jeneponto
+-5.44816	119.48843	28	Other places	Puskesmas Bulukunyi	Bulukunyi South Polombangkeng
+-5.44845	119.48354	23	School	Madrasah Aliyah Bulukunyi	JL
+-5.44915	119.49129	28	Other places	MTs. Negeri 1 Takalar	Jalan Masjid Raya 47
+-5.44935	119.42162	38	Other places	Polsek Mappakasunggu	Takalar
+-5.44937	119.49128	6	School	MTsN Bulukunyi	Jl. Masjid Raya No.47
+-5.44946	119.44756	27	Other places	Bengkel Resky Motor Pdk Racing	Jalan Ranggong Daeng Romo 2
+-5.44954	119.49069	19	Mosque	Masjid Nurul Jihad	Polombangkeng Selatan
+-5.44964	119.44874	4	School	SMA Negeri 2 Takalar	Jl. Poros Takalar - Jeneponto
+-5.44981	119.41601	30	School	SD Negeri Salajo	Takalar
+-5.44988	119.44765	29	Shop	Toko Syadza Jaya	Jl. Poros Takalar - Jeneponto
+-5.45012	119.44733	6	Mosque	Mesjid A. A. Rifai	Jl. Poros Takalar - Jeneponto
+-5.45020	119.42062	18	School	Upt. Sd Negeri 138 Inpres Mangulabbe	Mangulabbe Desa Patani
+-5.45031	119.48929	3	School	SMP Negeri 5 Takalar	Jl. Permandian
+-5.45068	119.41989	53	Other places	SMP Negeri 2 Mapsu	Jalan Patani
+-5.45068	119.42053	16	Government office	Mangulabbe Kabupaten Takalar	Takalar
+-5.45072	119.49055	12	Government office	Kantor Camat Polongbangkeng Selatan	Jalan Danau Tanjung Bunga 181
+-5.45096	119.44729	27	Cafe	California Cafe Takalar	Jl. Poros Takalar - Jeneponto
+-5.45286	119.44754	16	Government office	Bpbd kab. Takalar	Jl. Jend. Sudirman Kab. Takalar
+-5.45310	119.44711	31	Minimarket	Azzam Cell	Takalar
+-5.45336	119.42691	49	Other places	bontopoko	Takalar
+-5.45348	119.49335	61	Travel	Selvyana Travel	Unnamed Road
+-5.45376	119.44724	3	Cafe	D'One Coffee Shop	Jalan Ranggong daeng Romo Pappa, Pattallassang
+-5.45377	119.44748	15	Shop	Toko FIFA Ban & Car Wash	Jl Poros Takalar - Jeneponto ( Bontongape)
+-5.45430	119.40288	53	Other places	SMP Negeri 2 Mapsu	Jalan Patani
+-5.45451	119.44743	8	School	Binaloka Institute Makassar	Jl. Poros Galesong - Boddia Kec. Galesong
+-5.45541	119.43098	29	Mosque	Masjid Syekh Yusuf	Takalar
+-5.45556	119.46100	21	Cafe	D Latte Cafe & Bistro	Jalan poros Doja-Bontonompo
+-5.45556	119.46100	49	Other places	Agen Benih Padi	Jl. Pendidikan No. 7 Kelurahan Tamallayang
+-5.45588	119.44682	43	Beauty and barber	Tini Collection Takalar	Jl. Poros Takalar - Jeneponto
+-5.45606	119.44659	8	Restaurant	RM. Dapoer Cobek	Jl. Poros Takalar - Jeneponto
+-5.45610	119.44653	57	Other places	Asiajok Takalar	Jalan Bontongape
+-5.45629	119.41406	5	Government office	Kantor Desa Soreang	Soreang Mappakasunggu
+-5.45672	119.44636	33	Restaurant	Rumah Makan Imron Sadewo	Jl. Poros Takalar - Jeneponto
+-5.45684	119.40787	32	School	SD Negeri No 26 Soreang	Mappakasunggu
+-5.45694	119.44662	18	Shop	FiFa Ban&Car Wash Takalar	Takalar
+-5.45754	119.44592	24	Mosque	Masjid Nurul Jami'ah	Jl. Poros Takalar - Jeneponto
+-5.45777	119.44606	-20	Indomaret	Indomaret Polembangkeng Selatan	Jl. Poros Takalar - Jeneponto
+-5.45781	119.44601	11	Bank	Canrego Takalar	Canrego
+-5.45836	119.44073	30	School	SDN No 16 Sayowang	Pa'bundukang
+-5.45847	119.44637	38	Other places	Satuan Lalu Lintas Polres Takalar	Jalan Ranggong Daeng Romo
+-5.45848	119.44568	48	Other places	Kantor Lurah Pa'bundukang	canrego
+-5.45885	119.44615	29	Other places	Puskesmas Canrego	Pabundukang South Polombangkeng
+-5.45888	119.44548	18	Bank	Bank BRI UNIT Canrego	Jl. Poros Takalar - Jeneponto
+-5.45891	119.44382	19	School	SDN 151 Inpres Kalampa	Jln Badaming Dg Rani
+-5.45892	119.44616	2	Hospital	Puskesmas Polombangkeng Selatan	Jl. Poros Takalar - Jeneponto
+-5.45909	119.44554	16	Government office	Kantor Lurah Canrego	Takalar
+-5.46241	119.47359	62	Other places	PLN Gardu Induk Tallasa	Unnamed Rd
+-5.46299	119.40974	7	Government office	Balai Perikanan Budidaya Air Payau Takalar	Mappakalompo
+-5.46305	119.43764	1	Pharmacy	Apotek Almirah Farma	Jl. Poros Takalar - Jeneponto
+-5.46331	119.47773	6	School	SD Bantinoto Randjani Mando	JL. Bantinototakalar
+-5.46340	119.47652	53	Other places	Arial Creative	Jln. VETERAN Link. Bantinoto 1
+-5.46359	119.41756	36	Other places	SLBN 1 Takalar	Jl. Kesehatan No.40 Cilallang Kec. Mappakasunggu, Kab. Takal
+-5.46359	119.41756	48	Other places	Arisha HalalMart	Lingkungan Cilallang Kel. Takalar Kec. Mappakasunggu
+-5.46370	119.47659	4	School	SMP Negeri 3 Takalar	Bontokadatto
+-5.46433	119.47793	17	Government office	Panwaslu Kab. Takalar	Jalan Syech Yusuf 2
+-5.46474	119.43673	44	Other places	Praktek Dokter Romi Mauliza Fauzi	Jl.Poros Takalar - Jeneponto Sayowang Kalappo
+-5.46498	119.41178	58	Other places	Gotonga	Takalar
+-5.46571	119.46123	35	Mosque	Masjid Yamp	JL. Lingkungan Bontonompo
+-5.46576	119.43392	41	Other places	Pasuleang II	pasuleang ll
+-5.46593	119.47836	7	Restaurant	Toko 33	Bonto Parang
+-5.46640	119.41678	5	Mosque	Masjid Nurul Iman Cilallang	Jl. Poros Pattallassang
+-5.46644	119.41627	62	Other places	KUA Mappakasunggu	Takalar
+-5.46666	119.49555	42	Other places	Moncong Peda	Polombangkeng Selatan
+-5.46668	119.41619	24	Government office	BPP MAPSU	Cilallang
+-5.46780	119.41570	3	Hospital	Puskesmas Mappakasunggu	Takalar Mappakasunggu
+-5.47032	119.41243	39	School	APM Digital	takalar
+-5.47032	119.41243	48	Hotel	Pesona Hatika Takalar	Takalar
+-5.47032	119.41243	71	Other places	ASTRA MOTOR Takalar	Takalar
+-5.47042	119.41164	32	School	SD Takalar	Jl.Panggarek
+-5.47053	119.48356	17	School	SD Negeri 19 Baba	Takalar
+-5.47082	119.43839	62	Other places	Car Rental Akbar Jaya Kallappo	Takalar
+-5.47142	119.48822	16	Government office	Desa Baba Kab Takalar	Takalar
+-5.47148	119.48564	19	Beauty and barber	SR12 Takalar	Baba
+-5.47157	119.48393	26	Sport	Lapangan Baba	Takalar
+-5.47165	119.48570	23	Mosque	Masjid Baba	Takalar
+-5.47196	119.43524	22	Mosque	mesjid nurul amanah	Takalar
+-5.47214	119.45103	38	Other places	Binanga Sanrangang	Mangarabombang
+-5.47333	119.44142	7	School	PAUD Al-Fatih	Kalappo
+-5.47365	119.42491	5	School	MIN 2 Takalar	Banggae Mangara Bombang Banggae Takalar
+-5.47445	119.43332	41	Other places	Danau Kalappo	Takalar
+-5.47473	119.40700	30	Beach	Pantai Pokko'	
+-5.47512	119.41128	11	Car and motorbike	Beli Motor Baru Yamaha	Jalan Jenderal Sudirman 1A
+-5.47512	119.41128	47	Other places	Wallpaper Dinding Takalar, Call/Wa 0821-7302-9911	Takalar
+-5.47518	119.41080	11	Sport	Wisata Topejawa. Waterboom	Mangarabombang
+-5.47518	119.41080	42	Other places	Kompleks Pasar Pattallassang	Takalar
+-5.47581	119.43626	17	Mosque	Masjid Al Mukmin	Jl. Poros Takalar - Jeneponto
+-5.47624	119.43636	15	Gas station	SPBU Takalar	Takalar
+-5.47643	119.43652	34	Other places	Tepo	Tepo
+-5.47643	119.44352	41	Other places	Pondok Pesantren Tahfizhul Quran Al Imam Al Jazary	Takalar
+-5.47649	119.43658	-1	Gas station	Pertamina	Mangadu Mangara Bombang
+-5.47650	119.43651	-24	Alfamart	Alfamart	Jl. Poros Takalar - Jeneponto
+-5.47667	119.42799	4	Hotel	Wisma Rahmat	Jalan lagama (moloku), totoli, banggae
+-5.47750	119.44330	69	Other places	SDN 142 Inpres Lassang II	Jalan Pendidikan 1
+-5.47754	119.44338	9	School	SMP Negeri 1 Mangarabombang	Takalar
+-5.47764	119.43083	14	School	MIN 2 Takalar	Jalan Papekang Lambusu Desa Banggae Kec. Mangarabombang
+-5.47765	119.41227	14	Cafe	0 Km Checkpoint Cafe	Parialau
+-5.47798	119.44183	22	Sport	Lapangan Kecamatan Marbo	Takalar
+-5.47823	119.44296	58	Other places	SD Centre Mangadu	Takalar
+-5.47869	119.44217	6	Government office	KUA Kecamatan Mangngarabombang	Mangadu Kecamatan Mangarabombang
+-5.47880	119.43671	-11	Indomaret	Indomaret Tope Jawa	Takalar
+-5.47889	119.44266	3	Government office	Kantor Camat Mangngarabombang	Mangadu Mangara Bombang
+-5.47896	119.44176	4	Hospital	Puskesmas Mangarabombang	Mangadu Mangara Bombang
+-5.47907	119.44183	69	Other places	Mangadu cell	Takalar
+-5.47907	119.44368	-23	Indomaret	Indomaret Mangarabombang	Mangadu Mangara Bombang
+-5.47921	119.44237	67	Other places	Sanggar Seni Tukamaseta	Kel mangadu kec.mangarabombang kab.takalar
+-5.47931	119.44267	14	Mosque	Masjid Besar Nurul Hidayah	Jalan Poros Takalar - Jeneponto
+-5.47931	119.44267	14	Mosque	Masjid Nurul Hidayah Mangarabombang Takalar	Takalar
+-5.47957	119.44640	22	Restaurant	Warung Berkat Lengkese	Lengkese Mangarabombang
+-5.47964	119.43713	50	Other places	PT Pinus Merah Abadi	Jl. Poros Takalar - Jeneponto
+-5.47990	119.44837	4	Restaurant	Pasar Lengkese	Jl. Poros Takalar - Jeneponto
+-5.48019	119.45014	32	Car and motorbike	Variasi Mobil Online	Rowa Riben Variasi
+-5.48024	119.41556	14	Cafe	View Old Cafe	PARIA LAU
+-5.48025	119.45031	45	Other places	Variasi & Asesoris Mobil	Rowa Riben Variasi
+-5.48029	119.44268	30	School	SDN Lengkese 2	Takalar
+-5.48030	119.44937	26	Government office	Kantor Desa Lengkese	Takalar
+-5.48179	119.45119	38	Car and motorbike	Toib Motor	Takalar
+-5.48214	119.42504	31	Hotel	Bolo Desa Banggae	
+-5.48230	119.45016	37	School	SLB Autis Hasrianti	Takalar
+-5.48245	119.44417	32	Shop	Cahera Musik Takalar	Takalar
+-5.48283	119.45045	26	School	TK Nurmalayeka	Jl. Perindustrian
+-5.48333	119.45000	39	Other places	Danau Tanralili	Desa Lengkese, Kec. Tinggi Moncong, Kab. Gowa
+-5.48341	119.45113	24	Mosque	Masjid Baitul Karim Lengkese	Takalar
+-5.48412	119.45116	7	School	Lengkese Timporongan	Jl. Poros Takalar - Jeneponto
+-5.48501	119.43861	41	Other places	Danau Mangappo	Danau Mangappo
+-5.48604	119.45052	48	Other places	Kokoa Farm	Timporongan Desa Lengkese Kec. Mangarabombang Kab. Takalar P
+-5.49083	119.41554	36	Other places	Muara Parialau	Takalar
+-5.49179	119.43095	42	Other places	tk dhifa dan KB dhifa	Takalar
+-5.49204	119.42773	28	Restaurant	Ayam Potong Topejawa	Dekat kantor desa topejawa
+-5.49392	119.41923	37	School	SDN INPRES Lamangkia	Takalar
+-5.49640	119.42564	33	Other places	Topejawa /Desa Topejawa	topejawa lama
+-5.49667	119.49694	42	Other places	Bulu Linring	Jeneponto
+-5.49742	119.43249	44	Car and motorbike	Muhammad Yusuf	Topejawa
+-5.49747	119.42568	35	Restaurant	Anis Cake and Bakery	Jl. Poros Pantai Topejawa, Topejawa, Mangara Bombang
+-5.49758	119.46654	18	Restaurant	Polsek Marbo	Polsek Marbo
+-5.49783	119.42573	28	Mosque	Masjid Nurul Rahman Topejawa	Takalar
+-5.49900	119.46872	23	Mosque	Masjid Nurul falah	Mangarabombang

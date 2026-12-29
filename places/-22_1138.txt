@@ -1,0 +1,886 @@
+-2.10606	113.83009	48	Shop	Palangkaraya bajaringan &pelapon palangkaraya	muara Teweh
+-2.11670	113.87395	39	Shop	Andalan Jasa Kontruksi	Palangkaraya
+-2.11937	113.80182	42	Other places	Taman Hijrah Kavling & Kebun Buah	Jalan Cilik Riwut KM 0.5
+-2.12724	113.87991	44	Other places	Ransel buku	Petuk Katimpun Kec. Jekan Raya
+-2.13778	113.82355	72	Other places	Myrepublic Palangka Raya	QWQ9+MJQ, Jl. Let. Jend. Suprapto, Palangka, Kec. Jekan Raya
+-2.13778	113.82356	34	Other places	SMP Negeri 16 Palangka Raya	Jl. Petuk Ketimpun KM.10 Kecamatan Jekan Raya
+-2.13778	113.82356	63	Other places	Wifi Kalteng	QWQ9+MJQ, Jl. Let. Jend. Suprapto, Palangka, Kec. Jekan Raya
+-2.13784	113.82383	28	Hotel	Kosan Palangkaraya	Jl.jekan raya
+-2.14183	113.83484	12	Shop	Iam Fashion Store Kapuas	Jalan Jendral A. Yani No. 73, RT. 08, Kelurahan Selat Hilir
+-2.14359	113.83202	36	Restaurant	Tahu Sumedang Loktabat	Palangka Raya
+-2.14359	113.83433	12	Shop	Toko Sadinar Jaya	Palangka Raya
+-2.14359	113.83433	35	Car and motorbike	Dante Autolight	Palangka, Jekan Raya, Palangka Raya City, Central Kalimantan
+-2.14359	113.83433	45	Shop	Restu jaya plafon	Palangkaraya
+-2.14359	113.83433	45	Shop	sanjaya plafon fky	Kalimantan
+-2.14359	113.83433	46	Car and motorbike	Aying Toyota Palangka Raya	Adonis samad
+-2.14359	113.83433	46	Car and motorbike	Dealer Toyota Wilayah Kalteng	Dealer Toyota Palangkaraya
+-2.14359	113.83433	46	Health	pusat terapi pitalitas pria	indonesia
+-2.14361	113.83429	41	Shop	Kurnia Baja Kontruksi	kalimantan tengah
+-2.14361	113.83429	42	Car and motorbike	Rizky Showroom	Indonesia
+-2.14361	113.83429	44	Car and motorbike	Showroom CS Motor	Kalimantan Tengah
+-2.14361	113.83429	66	Car and motorbike	Navaa Auto2000	Pujon
+-2.14361	113.83429	67	Other places	Campaign Berkendara	Kapuas Maju Jaya PT, Jalan Rajawali VII 5
+-2.14361	113.83429	68	Other places	Tabir Cerita	Menteng
+-2.14361	113.83429	71	Other places	mamahit ministry	bat
+-2.14361	113.83429	72	Other places	Berbagi Kebaikan Bersama Bu Sri	Kalimantan
+-2.14361	113.83429	72	Other places	Nizar kontruksi	patmaraga
+-2.14361	113.83429	73	Other places	menuju ekonomi keuangan membaik	Kalimantan Tengah
+-2.14410	113.82904	35	Restaurant	Tahu Sumedang Loktabat	Kalimantan
+-2.14472	113.83408	6	Cafe	Cafe Arema PAL	Jl. Tjilik Riwut
+-2.14748	113.83227	52	Other places	ASTTI Kalimantan Tengah	Jl. Belida No. 59A Km.4 Cilik Riwut
+-2.14748	113.83227	54	Car and motorbike	MIRA Toyota Palangka RAYA	Jalan Cilik Riwut
+-2.14782	113.83947	73	Other places	Sen Tong Farm	Jl. Raflesia IIb
+-2.14806	113.83289	49	Other places	Asrama Putra Pondok Pesantren Al Wafa	Jl. Tjilik Riwut No.Km. 11, RW.5
+-2.15029	113.83604	12	Hotel	Hotel O Nyi Rindang Near Puskesmas Jekan Raya	Jalan Tjilik Riwut, Palangka Raya, Kalimantan Tengah, Indone
+-2.15037	113.83582	25	Hotel	Hotel Bravo	Palangka Raya
+-2.15159	113.82825	49	Other places	Perumahan Rimba Asri	JL. Yusuf Arimatea KM 12
+-2.15243	113.83807	44	Car and motorbike	Putra Borneo Nusantara Indah	Jalan Cilik Riwut, Km. 15
+-2.15245	113.83761	39	Other places	Puskesmas Jekan Raya	jl. cilik riwut km. 10,5
+-2.15294	113.83833	13	Restaurant	Warung Lalapan Tiga Dara	Jalan Cilik Riwut
+-2.15375	113.83935	57	Car and motorbike	Bengkel Hikmah Motor	Jalan Cilik Riwut KM 0.5
+-2.15460	113.84039	37	Other places	UPTD Puskesmas Jekan Raya	Jl. Tjilik Riwut Km 10,5, RT.10/RW.2
+-2.15614	113.84729	4	Church	Gereja Kristen Indonesia Kalawa	Jln. Petuk Katimpun
+-2.15616	113.84150	41	Hotel	Penginapan Banua Lima Raya	JL. Tjilik Riwut, Km 10, 5
+-2.16014	113.84547	31	Car and motorbike	Tri Mandiri Sejati Daihatsu	Palangka Raya
+-2.16173	113.84238	52	Other places	GKE Yerusalem	Palangka Raya
+-2.16299	113.85248	39	Other places	Kavling Grand Lestari Danau Ilung	Jalan Danau Ilung 9
+-2.16340	113.86131	5	School	SD Islam Imam Nawawi	Jl. Gajah Mada
+-2.16400	113.86093	9	Mosque	Mesjid Imam Nawawi	Jl. Gajah Mada
+-2.16424	113.86363	3	Restaurant	Pondok Ceria	Jl. Danau Sari
+-2.16486	113.83118	36	Other places	Taman Baca Laskar Pelangi	jalan Bondol XVIII No. 65 B
+-2.16521	113.86156	39	Other places	Perumahan Syariah di Palangkaraya-Royal Zarmina	Jl. Mufakat 1
+-2.16534	113.83742	16	Church	Gereja Hapakat	Palangka Raya
+-2.16535	113.86215	53	Other places	Markas POLDA Kalimantan Tengah	Palangka Raya
+-2.16556	113.85196	31	Restaurant	Warung Blora Lestari	kilometer 9, Jl. Tjilik Riwut
+-2.16589	113.85243	62	Car and motorbike	Indorama Motor	Jl. Tjilik Riwut No.224 KM.9
+-2.16591	113.85204	38	Restaurant	Warung Pecel	Palangka Raya
+-2.16653	113.85978	34	School	SD Aisyiyah Unggulan Bukit Tunggal	Jl. Bukit Bondang
+-2.16657	113.85288	29	Other places	Jual Bibit Ikan PalangkaRaya Dan Ikan Konsumsi KIHAJ	Jln.JARANGAU-MAHIR MAHAR-LINGKAR DALAM-CILIK RIWUT KM 8-\nRT
+-2.16666	113.85960	8	School	SDN 3 Bukit Tunggal	jl.cilik Riwut depan terminal C.Riwut No.km.08
+-2.16708	113.87182	1	School	SMP Integral Hidayatullah	Komp. Pesantren Hidayatullah, Jl. Danau Rangas
+-2.16710	113.87155	3	School	SD Integral Hidayatullah Palangka Raya	Pesantren Hidayatullah Palangka Raya, Jl. Danau Rangas
+-2.16712	113.87192	14	School	Pesantren Hidayatullah	Palangka Raya
+-2.16713	113.85912	1	Cafe	Yandro's Coffee & Eatery	Jalan Bukit Keminting 17
+-2.16720	113.86104	56	Other places	Yadi_Cell - REPARASI KOMPUTER	Unnamed Road
+-2.16724	113.86803	50	Other places	Majelis Agama Kaharingan Indonesia - MAKI	Jalan Penguin 7 557
+-2.16758	113.86806	53	Car and motorbike	TOO COOL DAYA Lestari	Jalan Pinguin 9 523
+-2.16761	113.86842	48	Other places	ABC TOKO MUSIK Palangkaraya	Jalan Pinguin 9 511
+-2.16765	113.87247	29	Shop	Agen SR12 Maya Purwo	Palangka Raya
+-2.16768	113.85028	22	Church	GSJA Anugrah	Jl. Tjilik Riwut No.9
+-2.16786	113.85882	49	Other places	Toko Unik InQilabi Palangkaraya	Jalan Bukit Keminting 10
+-2.16786	113.85882	51	Other places	Pupuk Jatiwangi Palangka Raya	Jalan Bukit Keminting 10
+-2.16788	113.85426	47	Shop	Kerajinan Rotan	Jl. Rajawali IV No.49
+-2.16793	113.85863	23	Travel	Pentol_Kobes	jalan bukit keminting
+-2.16793	113.85863	4	Hotel	Harmoni Garden Guest House	Jl. Menteng XXV Palangkaraya
+-2.16802	113.86726	23	School	SDN 7 Bukit Tunggal	Jl. Pinguin Raya
+-2.16807	113.85950	53	Other places	MI Noor Al Banjari	Jl. Bangaris Bukit Pinang No.230
+-2.16816	113.86654	18	Mosque	Masjid Al-Anwar	Perumnas Bumi Palangka II Jl. Manyar III No.1/A
+-2.16819	113.85866	38	Other places	Adit Teknik	Jalan Bukit Keminting 7
+-2.16880	113.86494	50	Other places	Haji Umroh Embun Nabawi Palangkaraya	Jalan Manyar 135
+-2.16898	113.87070	64	Beauty and barber	Resik Bag Spa	Jl. Danau Rangas Gg. Danau Burung 2 No.7
+-2.16919	113.86501	49	Other places	Komplek bumi Palangka 2	Jl. Manyar Raya No.143
+-2.16948	113.86410	4	Restaurant	Kios Disna	Jl. Manyar IV No.22
+-2.16949	113.85897	37	Car and motorbike	Terminal Ban Motor	Jl. Trans Kalimantan
+-2.16951	113.86870	23	Government office	Universitas Palangkaraya	Kampus Universitas Palangkara, PALANGKARAYA, Indonesia
+-2.16952	113.86227	14	Car and motorbike	PT.Tri Mandiri Sejati - Daihatsu Palangkaraya	Jl. Tjilik Riwut KM.8
+-2.16956	113.86182	48	Other places	Balmon Palangkaraya	Jl. Tjilik Riwut No.km. 7,8
+-2.16965	113.85918	64	Other places	ISUZU	Palangka Raya
+-2.16969	113.85960	32	Restaurant	Warung Makan Mama Irma Alabio	Jalan Cilik Riwut
+-2.16980	113.86200	41	Car and motorbike	PT Borneo Auto Cemerlang	Jl. Tjilik Riwut No.KM.8
+-2.16986	113.86159	14	Government office	BPBD Prov.Kalteng	Jl. Trans Kalimantan
+-2.16988	113.85760	58	Other places	MyRepublic Registrasi	Palangka Raya
+-2.16989	113.86374	-14	Alfamart	Alfamart	Jl.Cilik Riwut No.Km 7.5, RT.05/RW.Xii
+-2.16996	113.86354	54	Other places	Polda Kalimantan Tengah	Jalan Cilik Riwut, Km 1
+-2.17006	113.86073	60	Beauty and barber	charisa salon	Jalan Cilik Riwut
+-2.17007	113.86319	29	Car and motorbike	Promo Mobil Wuling Kalimantan Tengah	jl cilik riwut km 7.8
+-2.17011	113.86342	3	Indomaret	Indomaret Km.8 Tjilik Riwut	"Pengadilan TATA Usaha Negara Ptun Palangkaraya, Jalan Cilik
+-2.17013	113.86230	32	Restaurant	Soto Lamongan Bu Raka	Palangka Raya
+-2.17014	113.86434	30	Other places	Perumnas Bumi Pahandut III	Jalan Mahir Mahar 6
+-2.17021	113.86090	60	Other places	Raji AC Mobil	Palangka Raya
+-2.17029	113.86193	35	Car and motorbike	Setia Bakti Motor	Jalan Cilik Riwut Km 8
+-2.17034	113.86004	44	Restaurant	Anaya Store Pky	Jalan Mahir Mahar 6
+-2.17034	113.86004	46	Other places	Perumnas Bumi Pahandut III	Jalan Mahir Mahar 6
+-2.17034	113.86008	33	Other places	Sdit Alam Ikm Al-Muhajirin	Jalan Mahir Mahar 6
+-2.17037	113.86227	14	Car and motorbike	Wuling Motors	Jalan Tjilik Riwut KM/1
+-2.17038	113.86700	5	Shop	Ega Ponsel	Jalan Cilik Riwut km.7
+-2.17043	113.86118	34	Restaurant	Warung Makan BARABAI	Jl. Cilik Riwut No.km 8
+-2.17048	113.87053	6	Government office	Dinas Sosial Dan Tenaga Kerja Kota Palangka Raya	Jalan Cilik Riwut
+-2.17049	113.86031	51	Other places	Green Borneo Residence & Green Batu Ampar	Jalan Mahir Mahar 5
+-2.17049	113.86031	54	Other places	RSUD Kota Palangka Raya	Jalan Mahir Mahar 5
+-2.17051	113.86922	37	Other places	Universitas PGRI Palangka Raya	Jalan Hiu Putih, Km. 7 Tjilik Riwut
+-2.17051	113.87074	47	Shop	Bizar kontruksi	kota pangkaraya
+-2.17051	113.87074	48	Shop	Maysara Plafon	Kota Palangka Raya, Kalimantan Tengah
+-2.17053	113.86287	22	Restaurant	Depot Parawei	Palangka Raya
+-2.17055	113.86928	91	ATM	Bank BRI ATM	Jl. Tjilik Riwut No.KM 7
+-2.17057	113.87028	8	Government office	Disnaker Kota Palangkaraya	Palangka Raya
+-2.17061	113.86068	66	Other places	Rolly Mitsubishi Mobil Palangkaraya	jl. mahir mahar RT.04. RW.16 Palangkaraya
+-2.17068	113.86232	37	Car and motorbike	Jalan Cilik Riwut	Palangka Raya
+-2.17071	113.86498	55	Car and motorbike	Zam-Zam Cleaner Car	Palangka Raya
+-2.17072	113.86591	45	Travel	PT.Mahkota Borneo Transport	Samping lampu merah muara, Jl. Tjilik Riwut Jl. Hiu Putih Ra
+-2.17074	113.86639	32	Beauty and barber	Salon Disna	Jl. Hiu Putih Raya
+-2.17075	113.86939	35	Restaurant	Gerobak Merah Pal 7	Jl. Tjilik Riwut
+-2.17076	113.86974	40	Car and motorbike	Bengkel Setia Kawan	Palangka Raya
+-2.17081	113.86778	39	Car and motorbike	Bengkel Aulia motor	jl Tjilik riwut km 6,5 no 141
+-2.17083	113.87195	43	Other places	Dit Sabhara Polda Kalteng	Palangka Raya
+-2.17087	113.85980	47	Other places	SMP Negeri 11 Palangkaraya	Jalan Mahir Mahar 6
+-2.17098	113.87234	16	Mosque	Mesjid Kubah Emas Babul Ulum	Palangka Raya
+-2.17104	113.87022	55	Other places	BLK Palangkaraya	JL. Cilik Riwut No.Km. 7
+-2.17106	113.87006	49	Other places	Armalia Mitsubishi Srikandi	Jalan Cilik Riwut km.6
+-2.17107	113.87767	36	Other places	Yonif 631 Antang	Jl. Tjilik Riwut No.KM 6
+-2.17109	113.85973	38	Restaurant	Warung Ahmad	Palangka Raya
+-2.17118	113.86872	21	Mosque	Masjid al Muhajirin	Palangka Raya
+-2.17118	113.87100	29	Other places	J's Kitchen and Lounge	Jl. Tjilik Riwut No.Km. 6, RW.5
+-2.17136	113.86948	35	Other places	MTSN 2 Palangka Raya	Jalan Cilik Riwut km.7
+-2.17136	113.86949	49	Other places	Hyundai Palangkaraya	Jalan Cilik Riwut 7
+-2.17151	113.87156	-9	Gas station	SPBU pal 6	Palangka Raya
+-2.17157	113.84972	34	Church	Gereja YHS 8	Palangka Raya
+-2.17157	113.87202	6	Hospital	Rumah Sakit Katolik	Jalan Tjilik Riwut KM/1
+-2.17166	113.86009	28	Other places	Balai Taman Nasional Sebangau	Jalan Mahir Mahar KM 1,2, Palangkaraya
+-2.17168	113.87205	7	Hospital	RS Awal Bros Betang Pambelum	Jalan Tjilik Riwut No.KM 6.5 RT.02/RW.01
+-2.17176	113.85815	42	Restaurant	Air Minum Isi Ulang Budi	Jl. Mahir Mahar I No.6
+-2.17177	113.87012	22	Government office	Balai Perlindungan Perkebunan dan Pengawasan Benih	Palangka Raya
+-2.17188	113.86404	30	Other places	SDN 5 Bukit Tunggal	Palangka Raya
+-2.17189	113.82854	34	Other places	Gereja The Great Commission	Jl. Victoria I. No.05
+-2.17197	113.87090	41	Other places	Kalawa Convention Hall	Jl. Ahmad Yani
+-2.17201	113.85943	48	Other places	Mechanic Cell.Service HP Palangkaraya	Jalan Mahir Mahar 11a
+-2.17217	113.87180	35	Car and motorbike	Dealer Mobil Suzuki Kalteng	Jalan Cilik Riwut 6
+-2.17219	113.82925	51	Other places	Kantor Pengacara Ari Yunus Hendrawan	Jl. Victoria I No.5
+-2.17230	113.86559	24	Church	GKBI Palangkaraya	Jl. Hiu Putih Raya No.20
+-2.17237	113.85928	14	Shop	JN Talawang Indonesia	Jalan Mahir Mahar 21
+-2.17239	113.86574	48	Other places	TATA Security Services Borneo Kalteng	Jl. Hiu Putih Raya
+-2.17250	113.87530	46	Car and motorbike	Bengkel Orchid Motor	km 6 kec., Jl. Tjilik Riwut
+-2.17291	113.86282	11	Church	Gbi Rajawali	Jln. Rajawali Induk Gang Bethel
+-2.17296	113.85898	19	Park	Sebangau National Park Central Kalimantan	Palangka Raya
+-2.17304	113.87031	14	Park	Kalawa Water Park	Jl.cilik Riwut Km 6,5
+-2.17311	113.86863	58	Other places	Komplek Transito	Komplek Transito
+-2.17328	113.85522	73	Other places	Fiz My Republic Palangkaraya	JL. Bondol XII No.98
+-2.17331	113.85982	27	Other places	Klinik Bidan Winanti	Jalan Rajawali Raya 5
+-2.17333	113.87589	56	Other places	Aula Magna Keuskupaan Palangka Raya	Palangka Raya
+-2.17334	113.86020	53	Other places	Panti Asuhan Maria Ines	Jl. Rajawali
+-2.17334	113.88038	32	Government office	Dinas Koperasi Usaha Kecil Dan Menengah	Bukit Tunggal Jekan Raya
+-2.17343	113.85842	38	Restaurant	Mie ayam bakso KRIBO	Jl. Rajawali No.1
+-2.17348	113.87030	3	Park	Kalawa Waterpark	Palangka Raya
+-2.17351	113.86530	43	Other places	Nafisa Wedding	Jalan Hiu Putih Raya 14
+-2.17351	113.87974	6	Government office	Dinas Perindustrian dan Perdagangan	Palangka Raya
+-2.17362	113.88037	4	Government office	Badan Pengelola Keuangan Daerah Kota Palangka Raya	Jl. Tjilik Riwut No.98
+-2.17372	113.86562	27	Cafe	ARLONET	Jalan Hiu Putih Raya 19
+-2.17385	113.86278	6	Shop	Galery Musik Pahari	Jl. Rajawali No.1-3
+-2.17392	113.86388	29	Car and motorbike	Afour Auto Detailing	Jalan Rajawali Raya 23
+-2.17393	113.87949	28	Government office	Bpbd Kota Palangka Raya	Palangka Raya
+-2.17396	113.87666	20	Hotel	Wisma Unio Keuskupan Palangka Raya	Jl. Bandeng Raya No.4
+-2.17397	113.85535	14	Shop	Febri Daihatsu Palangkaraya Kalteng	Jalan Tjilik Riwut C3/20
+-2.17397	113.85535	20	Car and motorbike	Rezky Aulia Rahman pky	Jalan Tjilik Riwut KM 5.5
+-2.17397	113.85535	24	Car and motorbike	Mitsubishi Srikandi Kalteng	Palangka Raya
+-2.17398	113.86151	23	Restaurant	Rm. Silindung khas toba	Palangka Raya
+-2.17399	113.88148	21	Government office	Dinas Komunikasi Informatika Statistik dan Persandian Kota Palangka Ra	Jalan Tjilik Riwut 89
+-2.17400	113.85538	25	Car and motorbike	Dealer Isuzu PKY	Jl. RTA MILONO PALANGKA RAYA
+-2.17404	113.88029	44	Other places	Lapangan Golf Isen Mulang PLK	Palangka Raya
+-2.17408	113.86497	27	Car and motorbike	Berkah jaya motor BJM	Jalan Hiu Putih X H/28
+-2.17408	113.87649	34	Car and motorbike	Rian Toyota Palangkaraya	Jalan Cilik Riwut KM5
+-2.17409	113.87649	45	Other places	Keuskupan Palangka Raya	Jalan Tjilik Riwut No.KM. 6
+-2.17409	113.87649	52	Other places	UNPAR	Yos Sudarso
+-2.17409	113.87649	52	Other places	Vermax Jin's 38 Palangkaraya	Jl. Sultan Hasanuddin
+-2.17412	113.86847	6	Church	Gereja Bethesda	Jalan Rajawali KM.7
+-2.17414	113.87555	54	Other places	Deko Architect Palangka Raya	Jl. Bandeng II No.1 Kel Blok 4
+-2.17415	113.88036	4	Government office	Bappedakota	Jl. Tjilik Riwut
+-2.17416	113.86277	63	Other places	Tekno Holistik	Jl. Rajawali Gg.Nemo No.05
+-2.17418	113.87643	47	Other places	Bengkel motor RDN	Jln bandeng , palangkaraya
+-2.17419	113.87740	2	Car and motorbike	Mitsubishi Srikandi	Jl. Tjilik Riwut No.KM, RW.6
+-2.17427	113.87684	14	Car and motorbike	Chevrolet AK Putera Palangka Raya	Jl. Tjilik Riwut Km. 6
+-2.17427	113.87720	12	Car and motorbike	SRIKANDI DIAMOND INDAH MOTORS, PT	JL. TJILIK RIWUT, KM. 06, BUKIT TUNGGAL, JEKAN RAYA
+-2.17431	113.86777	23	School	SMAN 1 Kahayan Tengah	Desa Bahu Palawa
+-2.17433	113.87666	36	Other places	Yayasan Roti Hidup	Jalan Bandeng 19
+-2.17433	113.88017	20	Government office	Pemerintah Kota Palangka Raya	Jalan Tjilik Riwut Km.5 5 No.98
+-2.17436	113.87389	52	Other places	Gardu Induk Pt.Pln Palangkaraya Kalteng	Palangka Raya
+-2.17437	113.87718	42	Other places	Kolam Renang Pal 5	Jalan Tjilik Riwut 22
+-2.17440	113.88081	14	Government office	Bappedalitbang Kota Palangka Raya	Jl. Tjilik Riwut No.Km. 5, RW.5
+-2.17444	113.87724	28	Car and motorbike	Ford palangkaraya	Bukit Tunggal Jekan Raya
+-2.17445	113.86537	65	Car and motorbike	De Nugie's Care and Solution	Jl. Hiu Putih Raya, Bukit Tunggal - Jekan Raya
+-2.17446	113.86507	41	Other places	Sehat Refleksi Hiu Putih	Jl. Hiu Putih Raya
+-2.17450	113.86884	6	Pharmacy	Apotek Sentral Prima	Jl. Rajawali No.248, RW.Km 7
+-2.17451	113.87849	69	Car and motorbike	Novelia Mitsubishi Srikandi pky	Jl. Cilik riwut km. 06 KEL. Bukit Tunggal Kec. JEKAN raya ko
+-2.17459	113.85492	35	Other places	Taman Baca Laskar Pelangi	jalan Bondol XVIII No. 65 B
+-2.17463	113.88046	19	Government office	Bagian Humas Pemko Palangka Raya	Palangka Raya
+-2.17483	113.88058	44	Other places	Aula Palampang Tarung	Jl Cilik Riwut
+-2.17484	113.85503	62	Other places	Taman Bonse	Jl. Mahir Mahar Raya
+-2.17485	113.85480	64	Beauty and barber	Griya Kecantikan dan Kesehatan De Nugie's	Jl. Sempati XI No.55 Blok D
+-2.17485	113.85831	27	School	TK Lampayung Raya	Palangka Raya
+-2.17486	113.87141	19	Mosque	Langgar Nurul Muttaqien	Jl. Rajawali km. 6 No.5
+-2.17486	113.88014	5	Government office	Kantor Walikota Palangka Raya	Jalan Tjilik Riwut 22
+-2.17486	113.88581	68	Other places	Telkom KM5 Palangka Raya	STO KM.5-PALANGKARAYA
+-2.17488	113.88065	58	Other places	Palampang Tarung	Jalan Lambung Mangkurat 19 RT. 01/02
+-2.17492	113.87152	32	Restaurant	Warung Makan	Jl. Betutu I No.11
+-2.17495	113.87109	38	Shop	Nando Gypsum	Jalan Rajawali Raya
+-2.17498	113.85406	11	Cafe	Kopi Kepo 8	Jalan Mahir Mahar 1 65
+-2.17500	113.85555	19	Government office	Jasa kuras sepitenk/tinja palangkaraya	Gang Mangat 1
+-2.17500	113.85555	68	Other places	Jasa Layanan Instalasi Listrik Palangkaraya	JALAN ISAKAR UDANG, MAHIR MAHAR
+-2.17503	113.87917	19	Government office	Bagian Humas Pemko Palangka Raya	Palangka Raya
+-2.17506	113.86497	26	Restaurant	Mie Ayam & Bakso Antok Asolole	Jl. Hiu Putih Raya
+-2.17514	113.87943	22	Car and motorbike	Tri Mandiri Sejati. PT	Jalan Cilik Riwut Km 4 No. 68
+-2.17528	113.87226	4	Shop	Baja Guna Abadi Rajawali	Jl. Rajawali No.Km 6
+-2.17537	113.86983	70	Other places	Pijat berkah 77	Jl. Betutu induk No.1
+-2.17545	113.87252	10	Restaurant	Mie cipta rasa blitar	Jl. Rajawali No.km. 6
+-2.17546	113.87856	67	Other places	Ags Honda Trio Raya	Palangka Raya
+-2.17550	113.87852	27	Church	Soverdi Palangka Wacana	5, Jl. Tjilik Riwut No.Km. 5, RW.Langkai
+-2.17559	113.86341	54	Car and motorbike	HPMS	Jl. Hiu Putih III
+-2.17568	113.88130	39	Other places	Bp Paud Dan Dikmas Kalimantan Tengah	Jl. Cilik Riwut Km. 5,5
+-2.17572	113.86504	39	Car and motorbike	Borneo Jok Interior Car Leather Specialist	Palangka Raya
+-2.17573	113.87534	20	Hotel	Guesthouse Bandeng	Jl. Bandeng No.20
+-2.17578	113.87972	23	Restaurant	Depot Sate Solo Agung	Jalan Nila Putih No.3a
+-2.17584	113.87302	31	Shop	Toko Rajawali Jaya	Palangka Raya
+-2.17589	113.87917	45	Other places	SMP Santa Maria	Jl. Tjilik Riwut No.Km. 5,5
+-2.17595	113.86465	8	Hotel	Wisma Gardenia Syariah	Jl. Hiu Putih III No.89
+-2.17598	113.87910	52	Other places	Biara Asisi	Palangka Raya
+-2.17600	113.86452	46	Travel	Jasa antar jemput palangkaraya	Jl. Hiu Putih III No.82
+-2.17605	113.88065	5	Government office	Balai Guru dan Tenaga Kependidikan Kalimantan Tengah	Jalan Cilik Riwut KM5
+-2.17607	113.86517	59	Other places	ADN Kontruksi	Jalan Hiu Putih Raya 27
+-2.17610	113.87939	72	Car and motorbike	Isuzu Palangkaraya Guntur	Bappedalitbang Kota Palangka Raya, Jalan Tjilik Riwut KM 5.5
+-2.17610	113.87939	73	Other places	Aco Prasetia Wira Toyota Plk	Jalan Tjilik Riwut KM 5.5
+-2.17614	113.87379	25	Pharmacy	Apotek Lestari	Jl. Tingang Induk
+-2.17619	113.86960	52	Car and motorbike	Bengkel LAS Mutiara JAYA	Jalan Betutu 5
+-2.17620	113.87959	1	Mosque	Masjid Al Zaitun	Jalan Nila Putih
+-2.17621	113.86493	21	School	TK. Cahaya mentari	Jalan Hiu Putih 2
+-2.17638	113.88009	24	Car and motorbike	Dony WiraToyota Palangkaraya	Dealer Wira Toyota
+-2.17642	113.88007	27	Other places	DPM PTSP Provinsi Kalimantan Tengah	Jl. Tjilik Riwut No.Km. 5,5
+-2.17650	113.87485	4	Shop	Handayani Meubel	Jl. Rajawali No.200, 73112
+-2.17659	113.87994	6	Government office	Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Provinsi Kalima	Palangka Raya
+-2.17662	113.83397	31	Other places	Polsek Jekan Raya	Jl. Mahir Mahar
+-2.17669	113.87617	48	Sport	Ulfa Mitra Transport	Jl. Bandeng V No.11
+-2.17674	113.86379	7	Mosque	Masjid Al-Iqra	Jl. Hiu Putih IV No.81
+-2.17680	113.88178	54	Other places	Palangka Raya Fair	Jl. Tjilik Riwut
+-2.17684	113.87441	6	Pharmacy	Apotek Natha	Jl. Rajawali No.200
+-2.17692	113.87898	46	Cafe	Pojok Kopi Palangka Raya	Jl. Bakut Gang 7 No.8
+-2.17697	113.88137	11	Hotel	Hotel Duta Nansarunai	Jl. Tjilik Riwut No.Km 5, RW.5
+-2.17706	113.87840	4	School	SMPK Santa Maria Palangkaraya	Palangka Raya
+-2.17706	113.87840	42	Other places	SMPK Santa Maria Palangkaraya	Palangka Raya
+-2.17711	113.88425	39	Other places	Stadion Tuah Pahoe	Jl. Tjilik Riwut Km. 5
+-2.17713	113.87477	14	Gas station	Spbu 64.731.07	Jl. Rajawali
+-2.17720	113.87491	4	Gas station	Pertamina	Jalan Rajawali Bukit Tunggal Kec. Jekan Raya
+-2.17722	113.85661	9	Church	Gereja Grafirat	Jalan Mahir Mahar 6
+-2.17725	113.87537	49	Other places	HAPPY Petshop PKY	Jalan Rajawali I 19
+-2.17742	113.88187	9	Church	Gereja Misi Injili Indonesia	Jalan Cilik Riwut
+-2.17752	113.87576	1	School	Bimbel Aku Bisa	Jl. Rajawali No.Km. 6
+-2.17754	113.87992	36	Other places	Wahana Kalui	Jl. Kalui
+-2.17756	113.88235	20	Hotel	Palangkaraya.Hotel.Swissbell	Palangka Raya
+-2.17766	113.88586	43	Other places	Lapangan Golf Isen Mulang PLK	Palangka Raya
+-2.17773	113.87598	37	Restaurant	d'BestO Chicken & Burger	Jl. Rajawali Samping Apotik Sukajadi km 5,8
+-2.17776	113.87595	6	Pharmacy	Apotik Sukajadi	Jl. Rajawali No.3
+-2.17785	113.88251	10	Car and motorbike	Fery Wira Toyota Kalteng	Jalan Cilik Riwut 8
+-2.17785	113.88251	62	Other places	Promo Daihatsu Palangka Raya	Jalan Cilik Riwut 8
+-2.17785	113.88251	71	Car and motorbike	Kang Jual mobil	Jalan Cilik Riwut 8
+-2.17788	113.87572	31	Restaurant	Bakso & Mie Ayam Tunggal Rasa	Jl. Piranha
+-2.17788	113.87575	9	Restaurant	WM Ketupat Kandangan ACIL JUPE	Jl. Rajawali Jl. Piranha No.samping
+-2.17790	113.88033	5	Hotel	Wisma Teratai	Jl. Bakut No.17
+-2.17793	113.88280	8	Car and motorbike	Aminudin Honda Trio Raya Kalimantan Tengah	Palangka Raya
+-2.17795	113.88264	39	Other places	Ufy Wira Toyota Palangkaraya	Jalan Cilik Riwut 8
+-2.17795	113.88264	47	Car and motorbike	Intan TMS Daihatsu Kalteng	Pengadilan TATA Usaha Negara Ptun Palangkaraya, Jalan Cilik
+-2.17795	113.88264	69	Other places	Lola Toyota Palangka	Jalan Cilik Riwut 8
+-2.17795	113.88264	71	Other places	putri_daihatsuplk	Pengadilan TATA Usaha Negara Ptun Palangkaraya, Jalan Cilik
+-2.17797	113.88277	39	Car and motorbike	Haris Wira Toyota	Jalan Cilik Riwut 5
+-2.17799	113.86099	11	Restaurant	Keripik Pahari	Jl. Hiu Putih VII, RT.2/RW.10
+-2.17803	113.87174	24	Mosque	Masjid Darul Istiqomah	Jl. Bapuyu
+-2.17805	113.88198	10	Car and motorbike	Yunika Toyota Palangkaraya Kalteng	Erha Skin Palangkaraya, Jalan Tjilik Riwut 5
+-2.17806	113.87955	39	Hotel	Komp Kalui	Jl. Kalui
+-2.17807	113.87161	24	School	SDIT Darul Istiqomah	Palangka Raya
+-2.17808	113.88226	24	Car and motorbike	Kevin Toyota Kalteng	Jl. Tjilik Riwut No.KM.5, RW.5
+-2.17819	113.88664	7	School	Huma Berkah	Jalan Cilik Riwut KM5
+-2.17820	113.87846	13	Hotel	Perumahan Nila Putih Palangkaraya	Palangka Raya
+-2.17822	113.87928	28	Hotel	Nisha Guest House Pky	Kalui Residence 1, Jl. Kalui No.3
+-2.17825	113.88184	44	Other places	Lapangan Golf Isen Mulang PLK	Palangka Raya
+-2.17828	113.87686	39	Car and motorbike	GM Chevrolet	Jalan Tjilik Riwut km.6
+-2.17830	113.88185	34	Car and motorbike	Rian Toyota Palangkaraya	Jalan Cilik Riwut KM5
+-2.17830	113.88185	44	Other places	Panti Mutiara Bunda Palangkaraya	Jalan D.A. Tawa VI
+-2.17830	113.88185	52	Other places	UNPAR	Yos Sudarso
+-2.17830	113.88185	52	Other places	Vermax Jin's 38 Palangkaraya	Jl. Sultan Hasanuddin
+-2.17831	113.88666	35	School	Lembaga Bimbingan Belajar Sony Sugema	Jalan Tjilik Riwut 046, Km. 1,5
+-2.17834	113.88250	37	Other places	DODY WIRA Toyota Palangkaraya Kalteng	Palangka Raya
+-2.17835	113.88185	1	Hotel	Swiss-Belhotel Danum Palangkaraya	Jl. Tjilik Riwut KM.5 No.9
+-2.17836	113.88252	28	Car and motorbike	Dendi Toyota Kalteng	Jalan Tjilik Riwut KM 5.5
+-2.17838	113.88271	52	Other places	Ebit Toyota Palangkaraya	Jalan Tjilik Riwut KM 5.5
+-2.17841	113.85986	39	Other places	Jutryst Art Studio	Jl. Hiu Putih VII / Jl. Tabiring Raya No. 01
+-2.17841	113.86591	29	Other places	Borneo Rental Mobil	Jalan Hiu Putih VIII 8
+-2.17843	113.88324	6	Car and motorbike	Hary Garasi.pky	Wira Megah Palangkaraya, Jl. Tjilik Riwut 8
+-2.17850	113.87703	7	Restaurant	Bakmi Rajawali	Jalan Rajawali Induk
+-2.17850	113.88161	25	Restaurant	Rumah makan Family	Jl.bawean
+-2.17852	113.87701	-6	Indomaret	Indomaret Rajawali	Jl. Rajawali
+-2.17859	113.87840	15	Travel	Dahlia Rental Mobil Palangkaraya	DAHLIA RENTAL MOBIL
+-2.17861	113.88168	13	Hotel	ballroom kahayan swissbel danum hotel	Jl tjilik riwut
+-2.17862	113.87709	45	Other places	KPD Swalayan	Jalan Rajawali 5 9
+-2.17867	113.86642	28	Sport	Viseta Gym	Palangka Raya
+-2.17872	113.89142	44	Other places	Lapangan Golf Isen Mulang PLK	Palangka Raya
+-2.17878	113.87756	36	Restaurant	Warung Eyang Yoel	Azka, Jalan Rajawali km 5 (pertokoan Alfamart Sebrang
+-2.17884	113.86430	29	Beauty and barber	Empat Putra Evolution of Hairstyles	Jl. Hiu Putih Raya No.4
+-2.17885	113.86012	-18	Indomaret	Indomaret	Jalan Hiu Putih 7
+-2.17885	113.86012	8	School	Universitas PGRI Palangka Raya	Jalan Hiu Putih 7
+-2.17886	113.86018	68	Car and motorbike	RN Driving School	Jalan Hiu Putih 8
+-2.17887	113.86031	35	Other places	Yayasan ' Bukit Belawan Lingkar Lestari '	Jalan Hiu Putih 10
+-2.17894	113.88400	0	Car and motorbike	PT Murni Berlian Motors	Jl. Tjilik Riwut No.5 Km. 4
+-2.17895	113.88396	11	Car and motorbike	Mitsubishi Palangkaraya	Jl. Tjilik Riwut No.5 Km. 4
+-2.17902	113.88474	28	Government office	BPTPH Provinsi Kalimantan Tengah	Jalan Cilik Riwut 6
+-2.17902	113.88474	39	Other places	Srikandi Diamond Indah Motors PT	Jalan Cilik Riwut KM 0.5
+-2.17902	113.88474	49	Car and motorbike	Dialer resmi suzuki palangkaraya	Jalan Tjilik Riwut KM 1.5
+-2.17902	113.88474	54	Car and motorbike	PROMO Toyota Palangkaraya	Jalan Tjilik Riwut KM/1
+-2.17905	113.88290	27	Travel	Dinas Kebudayaan dan Pariwisata Provinsi Kalimantan Tengah	Jl. Tjilik Riwut Km. 5
+-2.17905	113.88573	14	School	SD Negeri 01 Marang	Jalan Cilik Riwut, Langkai
+-2.17907	113.87163	44	Shop	Mushayarshop	Jl. Bapuyu No.Blok F
+-2.17913	113.87740	30	Bank	BNI Rajawali	Jl. Rajawali
+-2.17914	113.88277	39	Other places	GOR Indoor Serbaguna	Jl. Tjilik Riwut Km. 5,5
+-2.17914	113.88297	38	Other places	Bengkel Ketoc Mejic Badak Jaya	Jalan Badak 02
+-2.17914	113.88315	42	Other places	Mahkota Lestari Palangkaraya PT	Jalan Badak 2
+-2.17914	113.88315	66	Other places	servis kulkas	Jalan Badak 2
+-2.17920	113.88279	16	Government office	Disbudpar Prov Kalteng	Jln. Tjilik Riwut
+-2.17922	113.87756	32	Restaurant	Soto Lamongan Cak Sodik	Jl. Lumba-Lumba
+-2.17931	113.88271	22	Car and motorbike	Dk Owen Motors Pky	Palangka Raya
+-2.17932	113.87809	9	Restaurant	Weird Burger	5, Jl. Rajawali No.km 5
+-2.17935	113.88377	52	Car and motorbike	Naila mobil suzuki Kalimantan tengah	Jalan Cilik Riwut KM5
+-2.17935	113.88377	73	Car and motorbike	Tony Toyota Kalteng	Jalan Cilik Riwut KM5
+-2.17936	113.87804	26	Restaurant	Mie Ayam Bakso Mas Trisno	Jalan Rajawali Raya
+-2.17937	113.87439	49	Other places	CCTV MURAH Palangka Raya	Jalan Piranha 28
+-2.17945	113.87805	17	Government office	Muara Joloi Seribu Riam	Desa Muara Joloi, Kecamatan Seribu Riam
+-2.17946	113.87790	35	Other places	Bengkel Honda Ahass 15049	Jalan Cumi-Cumi
+-2.17950	113.88777	29	Restaurant	Pasar Rajawali	JL.Rajawali
+-2.17954	113.87888	38	Other places	Pewangi Laundry Palangkaraya	Jalan Bakut 66
+-2.17956	113.88282	13	Government office	PPS Kelurahan Bukit Tunggal	Jalan Badak 2
+-2.17959	113.86368	8	School	SD Negeri 05 Bukit Tunggal	Jalan Hiu Putih, Km 7
+-2.17960	113.87881	49	Other places	Onewash Laundry	Jl. Bakut No.66
+-2.17965	113.88203	16	Government office	Bpbd Palangka Raya	Jalan Badak 3
+-2.17965	113.88650	42	Other places	Kolam Renang Pal 5	Jalan Tjilik Riwut 22
+-2.17967	113.87825	40	Beauty and barber	Anna Salon Palangkaraya	Jl. Rajawali
+-2.17973	113.86378	67	Other places	Putra Raflesia	Jalan Hiu Putih, Palangkaraya
+-2.17978	113.88020	68	Other places	PT Diparaja Mas Inovasi	Jl. Nila
+-2.17981	113.87996	10	Church	Gereja Mission Batak	Jl. Nila No.3
+-2.17982	113.87747	20	Mosque	Masjid Ar Raudah	Jl. Cumi-Cumi No.300
+-2.17985	113.87846	72	ATM	ATM BNI	Jl. Rajawali
+-2.17987	113.87880	33	Restaurant	Warung Azahra	Palangka Raya
+-2.17990	113.87714	23	Car and motorbike	Dony WiraToyota Palangkaraya	Dealer Wira Toyota
+-2.17991	113.88499	32	Car and motorbike	Mandiri Ac Palangka Raya	Jalan Cilik Riwut KM5
+-2.17995	113.88493	34	Other places	Pengadilan Tata Usaha Negara	Jl. Tjilik Riwut No.Km. 5
+-2.18001	113.87688	32	Hospital	Praktek Bidan Hawon	Jl. Lumba-Lumba
+-2.18008	113.85952	68	Other places	panci	Jalan Hiu Putih 12
+-2.18008	113.86372	7	School	SMP Negeri 9 Palangka Raya	Jl. Hiu Putih Raya No.27
+-2.18009	113.88480	42	Travel	PTUN Jl.Tjilik Riwut Palangkaraya	Palangka Raya
+-2.18012	113.85972	39	Other places	NAC Distrik Kalimantan Indonesia	Jalan Hiu Putih 14
+-2.18014	113.89104	19	Restaurant	Warung Mama Jihan Palangkaraya mutiara	Jl. Mutiara No.23
+-2.18016	113.87682	57	Other places	Osyen Recording Studio	Jl. Lumba-Lumba No.11b
+-2.18025	113.87952	40	Pharmacy	Apotek Kimia Farma Rajawali	Jalan Rajawali KM 4 5M/ Gg Patin 1
+-2.18031	113.87912	9	Restaurant	Cukup Tahu Bakso Rajawali	Jl. Rajawali No.Km.5
+-2.18037	113.87704	37	Other places	MSI & MUGY Creative	Jalan Rajawali 5 9
+-2.18038	113.86945	50	Car and motorbike	Bengkel LAS Mutiara JAYA	Jalan Betutu 5
+-2.18047	113.87793	51	Other places	Kalimantan selatan	Jalan Sapan 6
+-2.18059	113.89367	60	Other places	CV Maulana Bersama Rental Mobil	intan Asri, Jl .tjilik riwut km 4 ,Blakang UFO Elektronik, J
+-2.18060	113.87959	33	Restaurant	Warung Makan Aduhai	Palangka Raya
+-2.18060	113.88527	14	Government office	Rutan Palangkaraya	Jl. Tjilik Riwut No.km. 5
+-2.18079	113.88973	42	Other places	SDN 3 Langkai Palangkaraya	Jl. Temanggung Tandang
+-2.18081	113.87967	2	Church	Gereja Barigas	Rajawali KM 5,5
+-2.18083	113.87713	26	Car and motorbike	Berkat Rolin Motor	Jl. Kalibata (Seberang Alfamart)
+-2.18089	113.88638	41	Other places	MAN Model Palangkaraya	Jl. Tjilik Riwut No.Km. 4, 5
+-2.18102	113.88677	19	Government office	PLN Rayon Palangka Raya Barat	Jalan Cilik Riwut
+-2.18111	113.88030	26	Restaurant	Warung Naysila	Jalan Rajawali Raya
+-2.18114	113.87974	32	Cafe	Kedai Lima Warna	Jalan Paus Raya Ruko No.04
+-2.18120	113.88035	10	Shop	Lyn's Baby and Kids	Jl. Rajawali
+-2.18122	113.87745	19	Restaurant	Umai Mandomai	Jl Garuda X
+-2.18132	113.87706	31	Restaurant	Kerupuk kulit sapi Tiga Putra KK	Jalan Sapan 30
+-2.18133	113.88815	15	School	SD Katolik Santa Maria	Jalan Cilik Riwut, Km 5, 5
+-2.18139	113.87526	71	Other places	SIMETRI (Digitize Anything)	Jl. Lumba-Lumba No.77
+-2.18144	113.87693	32	Beauty and barber	Salon Ling-Ling	Jl. Sapan Raya No.34
+-2.18149	113.86213	47	Travel	Jasa Angkutan JakPass Transport & Property	Jl. Hiu Putih IX A No.03 Blok M
+-2.18149	113.88077	10	Shop	Toko Box G Shop	jl. rajawali km 5 No.5
+-2.18150	113.88082	32	Other places	Bidan Winanti.a.md	Jl.Rajawali Km 5
+-2.18157	113.86976	12	Church	GBI Galilea Palangka Raya	Jl. Bapuyu
+-2.18157	113.88306	39	Other places	Kahayan 1 Meeting Room, Swiss-Belhotel Danum Palangka Raya	Jl. Tjilik Riwut Km. 5 No. 9
+-2.18168	113.88560	27	Market	Pasar Citra Baru Palangkaraya	Palangka Raya
+-2.18169	113.88754	10	Government office	Pengadilan Tinggi Agama Palangka Raya	Jl. Tjilik Riwut KM 4,5
+-2.18171	113.88046	51	Other places	Kavling Grand Talawang	Jl Amarata Awat I
+-2.18176	113.88119	9	Cafe	AW's Kitchen and Drinks	Jl. Rajawali KM. 5, Jl. Badak No.simpang 2
+-2.18177	113.86167	31	Shop	Penjahit Anugrah	IX, Blk. A Jl. Hiu Putih IX A
+-2.18179	113.87904	39	Mosque	Masjid Darun Najah paus raya	Palangka Raya
+-2.18179	113.87952	57	Other places	House Blessing	Jalan Paus 2 3
+-2.18179	113.88316	23	School	Studio BBC-DJ	Jl. Kencana IV No.86
+-2.18182	113.88118	53	Car and motorbike	Bengkel Anugerah Gusti Motor	Jl. Rajawali
+-2.18185	113.88132	35	Shop	Toko Ryan Jaya	Palangka Raya
+-2.18190	113.88793	39	Government office	Bapas Kelas I Palangka Raya	Jl. Tjilik Riwut No.KM 4, RW.5
+-2.18192	113.88380	63	Other places	Ezora Marketing	Jl. Kencana II No.39
+-2.18192	113.88783	13	Government office	Balai Pelestarian Kebudayaan Kalimantan Tengah	Jl. Tjilik Riwut No.KM. 4
+-2.18196	113.87954	26	Restaurant	RM. Wongkamfung	Jalan Rajawali
+-2.18201	113.88143	29	Restaurant	Mie Ayam & Bakso Pajo Solo	Jl. Badak
+-2.18201	113.88151	21	Shop	Aquarius Carpets and Rugs	Jln Rajawali Lampu Merah Badak
+-2.18202	113.88156	39	Restaurant	Nasi Goreng 79	Jl. Rajawali
+-2.18203	113.88792	42	Other places	Kantor Bapas P.Raya	Palangka Raya
+-2.18207	113.88155	37	Restaurant	Warung Makan Duit	Jl. Rajawali
+-2.18210	113.88139	56	Other places	Prima Usaha Tani Farm	Jalan Badak 1
+-2.18214	113.87642	23	Mosque	Masjid Al Hakam	JL Sapan Jl. Sapan I A No.136
+-2.18215	113.88129	7	Shop	HAWI Batik	Jl. Badak No.23
+-2.18223	113.88143	47	Health	Pengobatan Alat Vita Pria Palangkaraya	Jl. Badak Mas No.1
+-2.18224	113.88272	4	Church	Gereja Victoria	Jalan Kencana Palangka Pahandut Banturung Palangkaraya
+-2.18230	113.88275	11	Church	GKE Victoria	Jl. Kencana IV No.3
+-2.18235	113.89095	34	Other places	Cv. Peralatan Jaya Perkasa	KM.4, Jl. Jambrut Jl. Tjilik Riwut No.1
+-2.18236	113.88767	13	Government office	Balai Pemasyarakatan Palangka	Jalan Tjilik Riwut KM 5.5
+-2.18248	113.88246	59	Travel	Patria Angkasa Tours & Travels Agent Palangkaraya Kalimantan Tengah	Jalan Rajawali Km 4 5
+-2.18258	113.87760	30	Other places	AL Rent Car	Jl. Paus Blk. B No.434
+-2.18259	113.87652	21	School	SD Negeri 6 Bukit Tunggal	Jalan Sapan
+-2.18262	113.86780	51	Other places	Aqila Learning Center (ALC)	Jalan Kalibata 6
+-2.18263	113.88673	1	Hotel	Hotel Hawaii	Jl. Bubut No.3
+-2.18263	113.88832	2	Government office	BPMP Provinsi Kalimantan Tengah	Jl. Tjilik Riwut KM.4,5 No.74
+-2.18279	113.87542	9	Shop	Rodeza Fashion	Jalan Sapan raya 60, Jl. Sapan Raya No.60
+-2.18279	113.88946	27	Restaurant	Rumah Makan Chinese Food	Palangka Raya
+-2.18282	113.88490	31	Beauty and barber	Zahrah Salon	Komplek Pondok Cahaya Mas, Jl. Tantina No.61
+-2.18283	113.89008	12	Mosque	Masjid Al-Hikmah	KM.4, Jl. Jambrut. 04, Jl. Tjilik Riwut No.2
+-2.18284	113.88568	46	Other places	Tahai Lounge Swiss-belhotel danum	Jalan Tjilik Riwut
+-2.18293	113.87361	26	School	TK Nusa Bhakti	Jl. Lumba-Lumba No.11b
+-2.18293	113.88807	16	Hotel	Palangka Raya Kalimantan Tengah	Palangka Raya
+-2.18294	113.88299	42	Shop	Optik Red Green ( Optik Berizin )	Jln Rajawali Km 4.5 No. 02Bukit
+-2.18300	113.88309	4	Bank	Bank BTN Kantor Kas Rajawali	Jl. Rajawali No.KM 4 5
+-2.18302	113.87740	54	Other places	Al Fashdu Palangkaraya	Jalan Paus Blok B 436
+-2.18303	113.89411	23	School	SMK-1 Pahandut Internasional School	Pahandut
+-2.18305	113.87179	46	Cafe	Kopi Nikmat	Jl. Piranha IV
+-2.18305	113.88318	7	Restaurant	Pondok Makan Sari Minang	Jl. Rajawali
+-2.18307	113.88678	2	Cafe	Kertas Putih Kopi	Jl. Bubut No.3
+-2.18309	113.87743	64	Other places	Ilma Rentcar	Jl. Paus Blk. B No.446
+-2.18314	113.88911	3	Hotel	Hotel Ratama Syariah	Jl. Tjilik Riwut KM. 4, Bukit Tunggal, Jekan Raya
+-2.18319	113.88281	6	Shop	Griya Rajawali Permai	Griya Rajawali Permai
+-2.18319	113.88312	34	Travel	Green Pelangi Tour and Travel	Jl. Rajawali
+-2.18319	113.88316	33	Other places	Mitra Agra Komunika	Jl. Rajawali Km 4,5 (Sebrang Pondok Makan Sari Minang)
+-2.18320	113.88015	7	Mosque	Masjid Darul Muttaqin	Jl. Badak
+-2.18321	113.86329	16	Pharmacy	Apotik Mahadaya Farma	Jalan Hiu Putih Raya 4
+-2.18324	113.88316	30	Other places	klinikA Physiotherapy	Jl. Rajawali Km.4,5 No.02
+-2.18328	113.87651	53	Beauty and barber	Pangkas Rambut KOKO	Jl. Mendawai Pasar Kahayan Block B
+-2.18331	113.88329	17	Shop	TB. Harapan Jaya	Jl. Rajawali No.Km. 4
+-2.18333	113.87656	66	Other places	Penjahit Annisa | Palangkaraya	Jl. Tjilik Riwut km 2,5 lembaga permasyarakatan komp. lapas
+-2.18334	113.87820	37	Shop	Jadi Bahagia	Jl. Paus VIII No.1H
+-2.18340	113.89005	8	Restaurant	Bakso Dan Mie Ayam Trisno	Jl. Cilik Riwut No.km. 4
+-2.18344	113.88998	32	Car and motorbike	Bandung Raya Service Dinamo Radiator	Jalan Tjilik Riwut Km.4
+-2.18348	113.88419	52	Beauty and barber	Aquarius Hair Studio	Jl.Rajawali Km.4,5 samping Ciip petshoop
+-2.18351	113.89109	14	Shop	UFO Electronics & Furniture	Jl. Tjilik Riwut Km.4
+-2.18366	113.88413	39	Other places	Peralatan Filter air dan pemasangan Depo air minum isi ulang	Jalan Rajawali
+-2.18366	113.89052	64	Other places	Dilla Daihatsu Kalteng	Tri Mandiri Sejati
+-2.18367	113.87527	13	Church	Gereja ASI GKE Rajawali	Jl. Sapan VII B No.01
+-2.18373	113.88385	34	Restaurant	Warung Makan Hekal	Jl. Rajawali
+-2.18375	113.89046	52	Car and motorbike	Bengkel Las Tangkiling Jaya	jln. Tjilik Riwut km.35 Kel.tangkiling kec.bukit batu
+-2.18375	113.89185	32	School	Sekolah Polisi Negara Cilik Riwut	Jalan Cilik Riwut Km 6,5
+-2.18376	113.86277	2	School	Universitas PGRI Palangka Raya	Jl. Hiu Putih Raya
+-2.18380	113.88405	22	Shop	CV Pratama Water Filter	Jalan Rajawali Raya
+-2.18380	113.89052	34	Car and motorbike	DSM Motor	Palangka Raya, Indonesia
+-2.18384	113.88837	6	Shop	Threeonehypo.pky	Jalan Belida perum 6 unit kav no 2 (Cilik Riwut Km 4 samping
+-2.18387	113.88438	10	Shop	Optik Red Green ( Optik Berizin )	Jln Rajawali Km 4.5 No. 02Bukit
+-2.18388	113.88840	27	Other places	Gallery Bertani Hidroponik	Jl. Belida Perumahan 6 Unit Kav. No. 2, No.Kel
+-2.18390	113.88849	25	Other places	Belida Hydrofarm	Perumahan 6, Jl. Belida Unit Kav. No.2
+-2.18395	113.86894	23	Mosque	Masjid Nurul Musthofa	Palangka Raya
+-2.18396	113.89088	61	Other places	fathur rohim taman hijrah	jalan talawang raya
+-2.18399	113.88013	64	Other places	Sibosur	Jalan Badak 4
+-2.18404	113.89165	24	Car and motorbike	Kamil Suzuki Palangka Raya	Jalan Cilik Riwut 3
+-2.18404	113.89165	49	Other places	Hyundai Palangkaraya	Jalan Cilik Riwut 7
+-2.18405	113.88431	50	Beauty and barber	Salon Yovie Rajawali	Jl. Rajawali
+-2.18405	113.89176	56	Car and motorbike	Bengkel Aulia motor	Jalan Tjilik riwut km 6,5 no 141
+-2.18410	113.89432	67	Other places	Armada Finance	Jl. Kecubung No.10
+-2.18414	113.88846	45	School	LSP ASTI Palangka Raya	Jl. Belida No. 59A
+-2.18421	113.88849	72	Beauty and barber	Nadia Tania Make Up Artist	Palangka Raya
+-2.18422	113.89153	26	School	Ibtidaiyah Miftahul Huda	Palangka Raya
+-2.18426	113.88253	61	Other places	RJM Interior Furniture & Exterior Dekorasi	Jl. Rajawali Griya Permai No.27
+-2.18428	113.88142	72	Other places	PT Yani Mega Power Pusat Palangka Raya	Jl. Badak IV No.28, Kel
+-2.18428	113.88828	54	Other places	JPIC Kalimantan	JL. Belida 62 Km 6 Cilik Riwut
+-2.18430	113.88462	3	Shop	Toko Bangunan Sumber Mufakat	Jalan Rajawali Km 4.5 No 8
+-2.18432	113.86436	33	School	Bona Calistung	Jl. Hiu Putih XII No.33
+-2.18437	113.88531	14	Hotel	Triana Hotel	Jalan Rajawali V 12
+-2.18443	113.87167	47	Other places	SMP Negeri 11 Palangkaraya	Jalan Mahir Mahar 6
+-2.18443	113.89138	17	Government office	Palampang Tarung	Jalan Cilik Riwut 5
+-2.18443	113.89138	27	Shop	Mandiri Plus Celluler	Jalan Tjilik Riwut KM/1
+-2.18443	113.89138	35	Other places	PPKS Outlet Palangka Raya	Jalan Tjilik Riwut 22
+-2.18445	113.89136	40	Car and motorbike	Adi Daihatsu Kalteng	Jalan Cilik Riwut km.7
+-2.18449	113.87859	29	Other places	Mahkota Lestari Palangkaraya PT	Jalan Badak 2
+-2.18450	113.88712	48	Hotel	Kost & Barak Orange Merry	rumah ujung, Jalan Mujair.54 ( masuk ke, Jl. Belida Gg. Bunt
+-2.18462	113.88531	23	Shop	Yuhuuu cell	Jl. Rajawali No.km 4,5
+-2.18464	113.87578	32	Other places	Maestro Borneo Hidroponik Farm	Jalan Piranha 21 11
+-2.18464	113.89198	4	Shop	Classic Smartphone Service & Sparepart HP	Jl. Tjilik Riwut No.34 KM.3,5 NO
+-2.18466	113.87121	32	Other places	Laboratorium Bio Medik	Jalan Piranha 17 km.6
+-2.18466	113.88541	21	Mosque	Masjid Baytul Jannah	Jl. Rajawali
+-2.18467	113.88511	28	Restaurant	Soto Lamongan Mbak Sava	Jl. Rajawali
+-2.18473	113.88198	48	Shop	Raudahtul Jannah	Jl. Badak IV
+-2.18473	113.89214	28	Restaurant	Depot Es Classic	Depan Kantor Bawaslu, DEPAN Ktr. Jl. Tjilik Riwut KM.3,5 No
+-2.18479	113.84093	39	Other places	Wisata Agro Larosa	Jl. Mahir Mahar
+-2.18481	113.87609	30	Other places	MTs Hidayatul Muhajirin Palangka Raya	Jalan Sakan VIII
+-2.18488	113.88028	42	Restaurant	Warungitah	Jalan Badak 2d
+-2.18488	113.88848	31	Shop	"Toko "HARAPAN JAYA""	Jalan Tingang
+-2.18493	113.89319	47	Other places	Yayasan Kasih Karunia Palangkaraya	Jalan Danau Parupuk 2 25
+-2.18495	113.89320	55	Car and motorbike	Banyuwangi Motor	Jalan Cilik Riwut 15
+-2.18497	113.87070	27	Shop	Itam CCTV	Jalan Piranha Induk 40
+-2.18497	113.88561	5	Minimarket	Bukit Raya Electric	Jalan Rajawali Km 4, Jl. Manjuhan No.Sebelah 5
+-2.18498	113.88604	65	Car and motorbike	AKMotor	Jl. Rajawali No.9A
+-2.18500	113.87889	57	Beauty and barber	Ike Salon	Jl. Badak No.30
+-2.18507	113.89501	14	Cafe	Joss Cafe	Jl Cilik Riwut km 3
+-2.18512	113.87466	60	Other places	hirai_foundation	Jalan Paus 20 34
+-2.18515	113.87862	43	Clinic	Naofal Albar	Jalan Badak 55
+-2.18517	113.87467	29	Travel	Central Borneo Guide	Jl. Paus XX Blk. B No.34
+-2.18521	113.89248	36	Other places	Kantor Bawaslu Kota Palangka Raya	Palangka Raya
+-2.18522	113.89225	14	Restaurant	Mie Gacoan Tjilik Riwut	Jl. Tjilik Riwut Km. 3,5
+-2.18524	113.87840	41	Hotel	Badak IX	Palangka Raya
+-2.18532	113.86135	27	School	TK Dharma Jaya	Jl. Hiu Putih XIV No.1c
+-2.18537	113.88655	42	Restaurant	Kebab Turki Baba Rafika	Palangka Raya
+-2.18539	113.87873	47	Car and motorbike	Everest Detailing Palangka Raya	Jl. Badak No.55
+-2.18540	113.88641	27	Restaurant	Ayam Geprek SULUNG_Pky	Jl. Rajawali
+-2.18540	113.89351	21	Government office	Distamben Prov. Kalteng	Palangka Raya
+-2.18541	113.89251	34	Other places	Bws Kalimantan II	Jalan Tjilik Riwut Km. 3,5
+-2.18544	113.89245	5	Government office	Balai Wilayah Sungai Kalimantan II	Jl. Tjilik Riwut No.Km. 3, RW.5
+-2.18548	113.88672	7	Shop	Galaxy Ponsel	Jl. Rajawali induk No.km 4, RW.5
+-2.18552	113.88641	19	Pharmacy	Apotek Kimia Farma 373	Jl. Rajawali No.Km. 4,5
+-2.18557	113.88439	64	Other places	Karya Griya Sejahtera	Jl. Manjuhan No.03
+-2.18561	113.88692	8	Restaurant	Depot Akui	Jl. Rajawali
+-2.18564	113.88035	10	Mosque	Mushola al misbah	jl. badak XVIII palangka Raya Blok. C
+-2.18564	113.89243	10	Government office	Pupr Sda BWS Kalimantan II	Jalan Tjilik Riwut Km. 3,5
+-2.18574	113.88718	31	Church	GBI Harmoni	Palangka Raya
+-2.18577	113.89355	7	Government office	Dinas Pertambangan dan Energi	Jl. Cilik Riwut No.Km. 5, RW.5
+-2.18584	113.88742	36	Restaurant	Warung wong Jombang	Jl. Rajawali No.71-74
+-2.18586	113.88507	36	Other places	GKKD Palangka Raya	Jalan Manjuhan IV
+-2.18586	113.88756	31	Beauty and barber	Pangkas Rambut Rul	Jl. Rajawali
+-2.18588	113.87820	45	Health	pusat klinik alternatif Abah H.asep Maulana	jl badak
+-2.18588	113.87820	72	Other places	Abah Yandi Ahli Terapi Pengobatan Alat Vital Terbaik	jln badak mas
+-2.18608	113.88731	2	Shop	Palka CCTV	Bukit Tunggal Jekan Raya
+-2.18622	113.89491	14	Government office	Aula Diskominfosantik Prov. Kalteng	Jl. Cilik Riwut Km. 3,5
+-2.18625	113.89420	28	Restaurant	Depot Sate Solo	Palangka Raya
+-2.18630	113.89448	14	Restaurant	Warung Makan Bu Sri	Jl. Tjilik Riwut Km. 3,5 Palangka Raya
+-2.18637	113.89478	3	Government office	Dinas Komunikasi Informatika Persandian dan Statistik (DISKOMINFOSANTI	Jl. Cilik Riwut No.88
+-2.18641	113.88454	71	Travel	IKN tour	Jalan Manjuhan 17
+-2.18645	113.88564	26	Shop	CV.BanuaJaya & Echahomebakery	Jalan Patin 10
+-2.18655	113.88435	36	Other places	LBH Musba Palangka Raya	Palangka Raya
+-2.18669	113.88833	41	Restaurant	Pempek Pak Radin	Jl. Rajawali No.Km. 4 Kav 5
+-2.18669	113.89406	45	Hotel	Bintang Hotel	Jalan Cilik Riwut Km 13,3, Palangka,Pahandut, Palangkaraya
+-2.18671	113.87113	4	Sport	Hikmah Pancing	Jalan Cilik Riwut 7
+-2.18673	113.89412	30	Government office	UPT Balai Pengembangan Produksi Benih TPH	Jl. Tjilik Riwut Km.3, Kel No.57 5
+-2.18675	113.89032	29	Restaurant	Rumah makan nasi padang siang	Jalan Rajawali 8 4
+-2.18680	113.89526	21	Government office	Rujab Wakil Wali Kota Palangka Raya	Jalan Tjilik Riwut KM/1
+-2.18684	113.88548	53	Other places	CCTV Palangkaraya	Jalan Patin 10
+-2.18685	113.86012	35	School	Rumah Calistung Bunda Amel	Jl. Hiu putih XVI Blk A
+-2.18686	113.89509	41	Shop	Nurwita	Jalan Cilik Riwut 18
+-2.18692	113.85894	27	Cafe	Two-E Caffe	RTA. Milono KM. 5,8
+-2.18697	113.87476	43	Hotel	White house	Jl. Badak XVII
+-2.18700	113.89580	19	Government office	Ruang Posko Polresta Palangka Raya	Jalan Tjilik Riwut KM/1
+-2.18701	113.89518	17	Government office	Palampang Tarung	Jalan Cilik Riwut 5
+-2.18701	113.89518	18	Government office	Pemakaman Kristen Km.2,5 Cilik Riwut Palangka Raya	Jalan Cilik Riwut 5
+-2.18701	113.89518	33	Other places	BP PAUD dan Dikmas Kalimantan Tengah	Jalan Cilik Riwut 5
+-2.18701	113.89518	34	Car and motorbike	Toyota Palangkaraya Toho	Jalan Cilik Riwut 5
+-2.18701	113.89518	4	Government office	Balai Pemasyarakatan Kelas I Palangka Raya	Jalan Cilik Riwut 5
+-2.18701	113.89518	49	Other places	indang.apang.galeri	Jalan Cilik Riwut 5
+-2.18701	113.89518	57	Car and motorbike	Inda Honda Trio Raya Kalteng	Jl. Adonis Samad
+-2.18701	113.89518	57	Car and motorbike	RIFKI Properti	Jalan Cilik Riwut 5
+-2.18701	113.89518	6	Hotel	Hawaii Hotel	Jalan Cilik Riwut 5
+-2.18701	113.89518	64	Other places	Yanto Daihatsu Kalteng	Jalan Cilik Riwut 5
+-2.18701	113.89518	68	Other places	Wifi Palangkaraya	Jalan Cilik Riwut 5
+-2.18701	113.89518	70	Car and motorbike	Anita WiraToyota Palangkaraya	Jalan Cilik Riwut KM5
+-2.18701	113.89518	70	Car and motorbike	Inda Wira Toyota Kalteng	Jalan Cilik Riwut 5
+-2.18701	113.89518	72	Car and motorbike	Teldi Mitsubishi Palangkaraya	Jalan Cilik Riwut 5
+-2.18701	113.89632	21	Shop	Toko BBS	Jalan Cilik Riwut 5
+-2.18701	113.89632	27	Car and motorbike	Suzuki Mobil Palangkaraya	Jalan Tjilik Riwut KM/1
+-2.18701	113.89632	47	Car and motorbike	Husai Wira Toyota Palangkaraya	Jalan Tjilik Riwut KM/1
+-2.18701	113.89632	58	Car and motorbike	Dealer resmi suzuki palangkaraya	Jalan Cilik Riwut 5
+-2.18701	113.89632	62	Other places	PROMO Toyota Palangkaraya	Jalan Tjilik Riwut KM/1
+-2.18701	113.89633	23	Car and motorbike	Dealer Toyota Mobil Kalteng-AriToyota	Jalan Tjilik Riwut KM/1
+-2.18701	113.89633	54	Other places	Rahman lewu panatau PKY	Pasar Kahayan Tradisional Modern, Jalan Tjilik Riwut KM/1
+-2.18703	113.87158	43	Car and motorbike	Duta AC Mobil	Palangka Raya
+-2.18706	113.88869	40	Other places	Pesona Tabat Kalsa	Jl.tabat kalsa
+-2.18707	113.89484	8	Government office	Dialer Suzuki Palangka Raya	Jln. Cilik Riwut
+-2.18712	113.89504	26	Restaurant	"Depot Bakso "Pondok Arema 2""	Jalan Rajawali
+-2.18713	113.88875	33	Shop	Multi Star Cellular	Jl. Rajawali
+-2.18714	113.88876	69	Beauty and barber	Barbershop Joe	Jalan Rajawali 2 A 1
+-2.18720	113.89419	54	Other places	Dinas Pertanian Kota Palangka Raya	Jl. Cilik Riwut No.Km. 7, RW.8
+-2.18721	113.87897	70	Other places	Jl. Badak XII No.7b	Jl. Badak XXII No.7 Blok B
+-2.18731	113.89469	10	Car and motorbike	Mitra Suzuki Palangkaraya	Wira Megah Palangkaraya, Jl. Tjilik Riwut 8
+-2.18735	113.88728	31	Sport	GOR Raka	Jln Lele
+-2.18737	113.89484	63	Other places	Badan Penanaman Modal Daerah dan Perizinan	Jalan Tjilik Riwut Km 5,5
+-2.18741	113.88914	54	Other places	Rajawali Mandiri AC	Jalan Rajawali 3
+-2.18742	113.89748	31	Mosque	Masjid Ittihad	Jl. Cilik Riwut No.KM. 3
+-2.18749	113.89689	30	Government office	PJN I Kalteng	Palangka Raya
+-2.18750	113.89545	4	Government office	Perwakilan BKKBN Kalteng	Jl. Tjilik Riwut No.Km. 3
+-2.18750	113.89646	59	Travel	PT Pradana Grasindo Travel Kota Palangka Raya	Jl. Tjilik Riwut
+-2.18760	113.89627	57	Car and motorbike	Ananda Motor	cilik riwut kilometer No.3
+-2.18768	113.88245	39	Other places	Kuntji Refleksi	Jl. Manjuhan IVB No.18, RT./RW:/RW.005/005
+-2.18772	113.89586	53	Other places	Pijat Saraf Pak Slamet Palangkaraya	Samping hotel nansarunai, Jl. Cilik Riwut No.km 5 5
+-2.18772	113.89587	60	Car and motorbike	bengkel Men	Jl. Cilik Riwut No.Km. 8
+-2.18778	113.89573	43	Restaurant	Ayam KUB	Jalan Tingang 2
+-2.18806	113.88955	16	Sport	Squad Gym 2 Rajawali	Bukit Tunggal Jekan Raya
+-2.18808	113.89719	16	Government office	Kantor Kementrian Pu Kalimantan Tengah	Jalan Cilik Riwut km.3
+-2.18814	113.86073	7	Mosque	Mushola Nurul Iman	Jl. Hiu Putih Raya No.10
+-2.18814	113.89735	19	Government office	P2JN Wilayah Tengah	Palangka Raya
+-2.18821	113.88956	23	Car and motorbike	Dony WiraToyota Palangkaraya	Dealer Wira Toyota
+-2.18824	113.88443	23	Shop	Perumahan Aditya II	Unnamed Road
+-2.18837	113.89021	23	Cafe	Kopihan	Bukit Tunggal Jekan Raya
+-2.18842	113.89015	13	Bank	KCP BCA Rajawali	Jalan Rajawali 3
+-2.18849	113.89521	57	Other places	SP Design Interior	Jl. Tingang No.4
+-2.18854	113.87045	43	Other places	Asrama Polda Kalteng	Palangka Raya
+-2.18854	113.89025	6	Restaurant	Toko Sunshine Beauty Store	Jl. Rajawali Indik km 3.5 no 42a
+-2.18855	113.89726	14	School	Paud TK. Putra	Jalan Cilik Riwut
+-2.18859	113.89033	3	Hotel	Hotel Triana	Jalan Rajawali V 12
+-2.18859	113.89773	46	Car and motorbike	Suzuki Surya Katingan	Jalan Cilik Riwut 11
+-2.18870	113.89017	14	Restaurant	Mixue	Rajawali street
+-2.18879	113.89060	31	Restaurant	Soto Semarang Mbah Menik	Jl. Rajawali / Seberang Rajawali VI
+-2.18882	113.89027	2	Shop	Istana Sprei & Perabotan	Jl. Rajawali
+-2.18893	113.88595	67	Beauty and barber	Stefhanailartpky & Cep Eyelash	Jl. Lele 2 No.03
+-2.18894	113.89060	43	Restaurant	Rm. Naya Khas Sunda	Jl. Rajawali
+-2.18895	113.88351	33	Shop	Jeta Studio	Jalan Lele 4 38
+-2.18895	113.89474	61	Other places	Rajaproperti Palangkaraya	Jalan Tingang 22
+-2.18906	113.88455	56	Other places	Ekomedia Creative	Jl. Lele No.9G
+-2.18906	113.89073	48	Other places	Praktek Dokter Umum, dr. FITRIYANTO	Jl. Rajawali No.Km. 3 5, RW.32
+-2.18907	113.87565	63	Car and motorbike	Bengkel Rembang Motor	Jl. Badak No.70
+-2.18909	113.87057	39	Other places	Kebun Depan	Jalan Sapan 28
+-2.18911	113.89496	59	Other places	TK Imam Syafi'i Palangkaraya	Jalan Tingang 5
+-2.18912	113.86142	42	Other places	Kantor Hukum Benny Pakpahan & Partners	Jl. Hiu Putih XIX Gg. II
+-2.18912	113.88799	45	Other places	SMP IT Alghazali	Jl. Rajawali VII No.006
+-2.18912	113.89494	12	Government office	Balai Bahasa Kalimantan Tengah	Palangka Raya
+-2.18913	113.89492	29	Health	BEKAM & Fashdu Palangkaraya	Palangka Raya
+-2.18920	113.89487	47	Other places	Komplek tingang 5	Jalan Tingang 5
+-2.18924	113.89091	48	Other places	Ranu Welum Foundation	Jalan Rajawali 3
+-2.18924	113.89319	51	Other places	Rajawali Jok Center	Jalan Rajawali 2 A 1
+-2.18926	113.89085	17	Shop	kedaipjf	Jalan Rajawali 3
+-2.18927	113.89015	26	Other places	Klinik Hanfris	Jl. Rajawali VI No.4
+-2.18927	113.89827	32	Other places	PT TASPEN	Jl. Cilik Riwut No.KM 3
+-2.18929	113.89818	52	Other places	PT Askes Cabang Palangka Raya	Jl. Merpati No.21
+-2.18940	113.89104	21	Restaurant	Bubur Ayam Triana	Jl. Rajawali
+-2.18952	113.89111	12	Hotel	OYO 2527 Hotel Triana	Jl. Rajawali V No.12
+-2.18952	113.89424	27	School	SDN 1 Bukit Tunggal	Jl. Tingang No.8
+-2.18952	113.89454	26	Other places	Kolam Renang & Kedai Kopi 99	Jalan Tingang 8
+-2.18954	113.87832	32	Mosque	Mushalla Al Misbah	Palangka Raya
+-2.18954	113.89433	53	Other places	Primagama Rajawali	Jl. Tingang No.8
+-2.18954	113.89810	27	Cafe	Warna Warni Cafe	Jl. Tjilik Riwut
+-2.18956	113.89808	71	Other places	dr.de palangkaraya	Jl. Cilik Riwut Kel No.Km. 3
+-2.18960	113.89812	32	Other places	Mister Bugar	Jl. Tjilik Riwut
+-2.18969	113.89374	14	Cafe	About Something Coffee Tingang	Jl. Tingang Induk
+-2.18970	113.88519	31	Other places	Smas Garuda Palangka Raya	JL.RAJAWALI III
+-2.18971	113.89140	37	Other places	Kantor Advokat SHP	Jalan Rajawali 3 56
+-2.18986	113.89050	23	Cafe	Mustep Indonesia Coffee House	Jl. Rajawali V
+-2.18988	113.89404	15	Restaurant	Bakso Spongbob Rajawali	Palangka Raya
+-2.18992	113.88774	28	Other places	Yayasan Tambuhak Sinta	Jl. Rajawali VII Srikandi III No.100
+-2.18992	113.89811	14	Restaurant	King Crab PKY	Jl. Camar No.51
+-2.19000	113.88074	0	Shop	Hoki Computer	Jl. Manjuhan VA
+-2.19001	113.89100	8	Restaurant	Rm.Abahdilah	Jalan rajawali
+-2.19010	113.89378	10	Mosque	Masjid Nurul Jannah	Jl. Tingang
+-2.19011	113.89859	4	Government office	PUSDALOPS PB Kalteng	Jl. Cilik Riwut
+-2.19021	113.89357	31	Restaurant	Warung Jusela Soto Lamongan	Jl. Tingang
+-2.19027	113.89864	42	Other places	Studio Karoeke Garuda	Jl. Cilik Riwut
+-2.19033	113.89178	36	Shop	Novie Ponsel	Jl. Rajawali No.km 3,5
+-2.19040	113.85841	61	Other places	88 Farm Hidroponik Palangkaraya	Jl Hiu Putih Raya sebelah Hiu Putih Raya setelah pengaringan
+-2.19047	113.88868	31	Other places	Lamya Studio Photography & Cinematic	Jl. Rajawali VI No.14
+-2.19048	113.88965	26	Restaurant	Pempek Pak Radin	Jl.Rajawali
+-2.19059	113.88768	8	Shop	Asih Jaya Group	Jl. Rajawali VII Gg. 4
+-2.19059	113.89314	49	Other places	Huma Kreatif	Jalan Tingang 15
+-2.19066	113.89284	38	Restaurant	Tahu Tek Tingang Lampu Merah	Palangka Raya
+-2.19066	113.89910	6	Park	Garuda BMX Park	Jalan Garuda 79
+-2.19070	113.89288	39	Other places	Dg Shoes Lab, Laundry Sepatu & Apparel	Jl. Tingang Arah Polres
+-2.19071	113.89842	43	Restaurant	Shiawase Cafe & Resto	Jl. Garuda Induk No.03
+-2.19109	113.88577	44	Other places	Mantri Sunat Modern PKY	Jl Rajawali Km 7
+-2.19110	113.89135	54	Other places	Rajawali Mandiri AC	Jalan Rajawali 3
+-2.19110	113.89135	62	Other places	Apotek Alkes Rajawali	Jalan Rajawali 3
+-2.19110	113.89135	68	Car and motorbike	AR Auto Care	Jalan Rajawali 3
+-2.19110	113.89926	6	Church	GKE Zerubabel Palangka Raya	Jalan Garuda
+-2.19111	113.89896	68	Other places	Redaksi Palangka Ekspres	Jalan Cilik Riwut 5
+-2.19112	113.88512	26	Church	Gereja Kalimantan Evangelis Palangkaraya I	Jalan Rajawali VII 50
+-2.19113	113.88515	18	Sport	Toko Yuli	Jalan Nila Putih 1
+-2.19113	113.88515	31	Sport	JNT Cargo Palangka Raya	Jalan Rajawali 4 2
+-2.19113	113.88515	49	Other places	HAPPY Petshop PKY	Jalan Rajawali I 19
+-2.19113	113.88515	68	Other places	Rjk travelindo	Jalan Rajawali VII 5
+-2.19114	113.89283	28	Minimarket	Abadi Indah Ponsel	Jalan Rajawali Raya
+-2.19119	113.89257	6	Shop	Asia Gorden	Jl. Rajawali
+-2.19126	113.89264	7	Restaurant	Rumah Makan Padang Si Kamba	Jl. Rajawali
+-2.19126	113.89273	27	Minimarket	Abadi Indah Ponsel	Jalan Rajawali Raya
+-2.19126	113.89751	35	Restaurant	Toko Kue Rosscake	Jl. Merpati II No.68
+-2.19132	113.89279	7	Restaurant	Pondok Rasa Rizkina	Jl. Rajawali No.I
+-2.19137	113.89796	16	Shop	Rumah Anggrek Yuni Milli	Jalan Garuda 2
+-2.19137	113.89796	26	Shop	Huma Uka Bakesah Broadcasting	Jalan Garuda 13
+-2.19137	113.89796	30	Other places	SAVEROCK TOKO MUSIK Palangkaraya	Jalan Garuda 2
+-2.19137	113.89796	31	Other places	Egwiden Fotocopy	Jl. Garuda Induk no. 006\n
+-2.19148	113.87397	12	Church	Gereja HKBP Letare	Jl. Badak Lurus
+-2.19156	113.89850	14	Hotel	Madagaskar Palangka Raya	Jalan Garuda 13
+-2.19157	113.89668	29	Restaurant	Merpati Mart	Jl. Merpati No.6
+-2.19158	113.89656	41	Restaurant	RM Citra Rasa	Jalan Yos Sudarso
+-2.19164	113.89658	11	Sport	Borneo Lovely Line Dance	Jalan Sudirman 1
+-2.19185	113.88804	27	Bank	Cv. Mugy Sarana Indojasa (Msi)	Jalan Rajawali 5 9
+-2.19187	113.89989	24	Government office	TMP Sanaman Lampang	Jalan Cilik riwut
+-2.19188	113.89133	4	Shop	Toko Syamila Syar'i	Jl. Tingang
+-2.19189	113.89317	4	Pharmacy	Apotek Generik Plus	Jalan Rajawali Palangka Kec. Jekan Raya
+-2.19190	113.89750	14	Cafe	Kopte Tarik Garuda	Jl Garuda
+-2.19191	113.89418	14	Restaurant	Ck Cake & Cookies	jl Cucak rawa 06
+-2.19194	113.89303	9	Restaurant	Nasi Goreng Nyata Rasa	Jl. Rajawali No.49
+-2.19195	113.88557	22	School	SMA Garuda	Jalan Rajawali VII 48
+-2.19195	113.88557	44	Other places	SMA Garuda	Jalan Rajawali VII 48
+-2.19200	113.89341	25	Bank	Bank BRI Rajawali	Pertokoan Simpang, Jl. Rajawali Jl. Cucak Rw. No.KM 3
+-2.19203	113.89105	59	Other places	Muji Bor	Jl. Tingang No.54
+-2.19207	113.88820	41	Shop	Xiaomi authorized store Rajawali, Palangkaraya	Jalan Rajawali 5 10
+-2.19212	113.89351	14	Bank	BRI KCP Rajawali Cs_0811342428	Jl. Rajawali
+-2.19215	113.89079	39	Other places	YukitaCuci Tingang	Jalan Tingang
+-2.19217	113.88851	28	Cafe	Bubur Manado - Rajawali Satu	Jalan Rajawali 4 2
+-2.19221	113.88803	7	Restaurant	nasi goreng bandung sari sunda	Jl. Rajawali V
+-2.19227	113.88465	41	Other places	PT. Bawan Permai Group	Jalan Rajawali VII, Bukit Tunggal, Jekan Raya, Kota Palangka
+-2.19227	113.89327	39	Other places	BRI Unit RajawaliCs_083133355955	Jl. Rajawali Km.3
+-2.19235	113.89658	41	Shop	Lemari Rubina (Preloved Baby Store)	Jl. Walet No.242
+-2.19241	113.89056	28	Other places	Bengkel laas	Jalan Tingang 70a
+-2.19241	113.89056	28	Other places	Bengkel las amira jaya stell	Jl. Tingang tingang induk No.71
+-2.19243	113.89809	4	Sport	Ady Raya Badminton Hall	Jl. Garuda
+-2.19248	113.89011	43	Other places	Rumah Palangkaraya	JL. SOEKARNO SAMPING JL PARAWEI
+-2.19255	113.89359	46	Car and motorbike	Andien Motor	jl.rajawali km 3Palangka
+-2.19259	113.89980	24	Government office	Taman Makam Pahlawan	Jalan Tjilik Riwut 22
+-2.19287	113.89772	8	Mosque	Masjid Al Furqan	Jl. Murai No. 1-A, Palangka, Pahandut
+-2.19292	113.89405	37	Other places	GRIYA SEHAT Reflexology & Shiatsu Modern Keluarga cabang Rajawali	rajawali
+-2.19297	113.89812	10	Shop	Meubel Hanna Di Jl Garuda Palangkaraya	Jalan Garuda 2
+-2.19305	113.89778	36	Car and motorbike	Bengkel mobil bmw	Jl. Murai No.1
+-2.19307	113.88292	35	Restaurant	Aiu Kitchen Donat and Bomboloni	Jl. Rajawali VII Gang Perum Rajawali Asri No.05
+-2.19308	113.89681	4	Shop	D'nada Boutique	Jl. Garuda No.277
+-2.19311	113.88332	47	Shop	Triple_S_Shop	Jl. Rajawali VII No.68
+-2.19322	113.88969	39	Other places	SDN 1 Bukit Tunggal	Jl. Tingang
+-2.19323	113.89169	3	Church	Alfa Omega Church	Jl. Jalak III No.07
+-2.19323	113.89704	15	Church	Gereja GKE Zerubabel	Jl. Garuda No.02, Palangka, Jekan Raya, Kota Palangka Raya
+-2.19324	113.89262	6	Sport	Sanggar Senam Lia dan Asyfa	Jl. Jalak II
+-2.19329	113.88320	50	Other places	Penegak Hukum Republik Indonesia	Jl. Rajawali VII
+-2.19329	113.89804	3	Restaurant	Snacks PKY	Jl. Murai No.25
+-2.19335	113.89438	54	Beauty and barber	Salon Melati	Palangka Jekan Raya
+-2.19336	113.88695	36	Other places	GRIYA SEHAT Reflexology & Shiatsu Modern Keluarga cabang Rajawali	rajawali
+-2.19339	113.88320	32	Other places	Kantor Hukum	Jalan Rajawali 88a
+-2.19348	113.89449	33	Restaurant	Mie ayam bakso mas bejo	Jl. Rajawali
+-2.19349	113.89023	15	Restaurant	Toko Adel Palangkaraya	jalan rajawali pal 6.5
+-2.19349	113.89023	43	Other places	Geprek Sambal Matah Dabu Dabu Palangkaraya	Jalan Rajawali I 19
+-2.19350	113.89448	8	Shop	Toko Dunia Warna	Jl. Rajawali
+-2.19356	113.89043	65	Other places	Menteng Asri Bahagia	Jl. Rajawali I Ujung No.15
+-2.19356	113.89632	5	Restaurant	Siomay and Batagor Ny Anggi	Jl. Garuda
+-2.19357	113.88336	64	Other places	LS Rentcar	Jl. Rajawali VII Komplek Perumahan Rajawali Residency No.mor
+-2.19365	113.89821	5	School	SDN 9 Palangka	Palangka Jekan Raya
+-2.19366	113.87392	34	Shop	Batik Paramita	Palangka Raya
+-2.19372	113.89468	26	Restaurant	Sate kambing Mas Ratin	Jl. Rajawali No.323
+-2.19373	113.89770	23	Cafe	Warung Ronde dan STMJ	Jalan Yos Sudarso
+-2.19376	113.89332	29	Other places	Kantor Advokat/Pengacara Tukas Y Buntang SH	Jalan Jalak 2
+-2.19376	113.89445	46	Other places	Skinas Aesthetic Clinic	Skinas Aesthetic Clinic
+-2.19395	113.89606	34	Car and motorbike	Garuda Car Wash	Jl. Garuda
+-2.19401	113.89631	35	Cafe	Angkringan DR	Jl. Garuda
+-2.19409	113.89466	11	Hotel	Puskesmas Kayon Palangka Raya	Palangka Raya
+-2.19410	113.89145	25	School	TK Kisten Rajawali Sakti	Palangka Raya
+-2.19411	113.89058	32	School	MIS Al-Jihad	Jl. Garuda IV
+-2.19417	113.88448	6	Shop	Kenceng Ketel Souvenir	Jl. Rajawali VII Gg. Permata Indah
+-2.19417	113.89510	14	Restaurant	Warung Nasi Kuning Medina	106 Jalan Seriti 1
+-2.19418	113.89503	26	Restaurant	Nasi Kuning Khas Banjar Medina	Jl. Rajawali No.313
+-2.19421	113.89276	37	Cafe	Desember.id PKY	Jalan Garuda II Palangka Kec. Jekan Raya
+-2.19423	113.89566	27	Shop	Toko Buku Kristen Rajawali	Jl. Seriti I No.277
+-2.19424	113.88810	1	Hotel	TINGANG84 Guesthouse	Jl. Tingang No.84
+-2.19428	113.89498	5	Sport	Toko Hartono	Jl. Rajawali No.26
+-2.19430	113.88843	8	Pharmacy	Apotek Tingang Raya	Jl. Tingang Induk Ruko No 6
+-2.19430	113.89493	10	Restaurant	Cilok 77 Yogiswara boot 4 cabang Rajawali	Jl. Rajawali
+-2.19439	113.89559	3	Park	Taman Garuda Traffic	Palangka Jekan Raya
+-2.19440	113.86325	5	Church	Gereja 5 Roti 2 Ikan	Jalan Bandeng 19
+-2.19440	113.89267	14	Church	AOC Palangkaraya	Jalan Jalak III 7
+-2.19443	113.89505	54	Car and motorbike	Gorillaz Palangkaraya	Jl. Rajawali
+-2.19445	113.89117	57	Other places	Kantor Majelis Resort GKE Palangka Raya Hulu	Jl. Garuda IV
+-2.19447	113.89615	56	Other places	Rumah Bersalin Dwi Sari	JL. Pipit, No. 36, Palangka, Pahandut
+-2.19447	113.89729	38	Other places	Pusat Dakwah Muhammadiyah Palangkaraya Pusdam	Jln. RTA. Milono Kampus Universitas Muhammadiyah Palangkaray
+-2.19451	113.88822	49	Other places	BIMBINGAN BELAJAR FuZieTA	Jalan Tingang 88
+-2.19453	113.89425	42	Hotel	Wisma Sumber Jaya	Jl. Garuda I No.13
+-2.19454	113.89516	7	Pharmacy	Apotek Aquarius	Jl. Rajawali Blok 7 No. 25, Palangkaraya, Jekan Raya
+-2.19458	113.89833	63	Other places	Komplek Perumahan Jalan Kakatua	Jl. Kakaktua No.38
+-2.19460	113.89149	25	Church	Gereja GKE Hosana	Jl. Garuda IV No.62
+-2.19463	113.89525	4	Restaurant	IV Cell	Jl. Rajawali
+-2.19467	113.89522	45	Shop	Tunam8 Parfum	Jl. Rajawali
+-2.19467	113.89725	37	Other places	Pesona Borneo Park	Jl Sabaru, kelurahan sabaru, Palangkaraya, Kalimantan Tengah
+-2.19467	113.89728	42	Other places	Kavling Tanah ;Pesona Borneo Park	jln Sabaru
+-2.19469	113.89524	20	Minimarket	Pisces Digital Printing	Jl. Rajawali
+-2.19471	113.89983	17	Church	Gereja Bethel Tabernakel	Jl. Tangkasiang No.12a
+-2.19475	113.85235	22	Restaurant	PT Ahsan Agrofarm Nature Fresh	jalan Hiu Putih, XXIV rumah No.1
+-2.19476	113.89522	52	Beauty and barber	Tubazone	Jalan Rajawali Raya
+-2.19483	113.89655	38	Other places	Adrian Rental Mobil	Jl. Pipit II Nomor 41, ujung, Perumnas Lama No.Kel
+-2.19486	113.89994	25	Sport	KONI Kota Pekanbaru	Jl. Tangkasiang
+-2.19492	113.89542	29	Shop	Toko Kue TMS Aneka Kue dan Jajanan	Jl. Rajawali induk
+-2.19493	113.89536	20	Restaurant	Warung Makan Idola Putra	Jl rajawali, simpang Jl. Garuda No.4
+-2.19495	113.89536	14	Restaurant	Idola Putra Tapin	Jalan rajawali, simpang Jalan Garuda 4
+-2.19496	113.89366	67	Other places	Miramy. PT	Jl. Garuda II No.14
+-2.19501	113.88730	49	Other places	Cv Betang Mas	Jl. Tingang
+-2.19503	113.88759	28	Other places	adhigana.healthcare	Jalan Tingang 33
+-2.19504	113.89539	20	Restaurant	Warung Bahagia	Jl. Garuda
+-2.19505	113.89864	17	Government office	BNN Kota Palangka Raya	Jalan Tangkasiang 14
+-2.19513	113.88538	67	Other places	servisacpalangkaraya	Jalan Rajawali 3 66
+-2.19515	113.89875	38	Other places	Uptd Laboratorium Kesehatan Dan Kalibrasi Palangkaraya	Jalan Tangkasiang 14
+-2.19516	113.89536	29	Other places	RM Dhoho Bebek Goreng	Jalan Rajawali
+-2.19516	113.89958	20	Government office	Info BNNP Kalteng	Jalan Tangkasiang 12
+-2.19521	113.89527	66	Beauty and barber	Pangkas Rambut Mas Slamet	Jl. Garuda No.2
+-2.19523	113.89548	26	Restaurant	"Depot Bakso "Pondok Arema 2""	Jalan Rajawali
+-2.19527	113.89546	13	Restaurant	Bakso Arema Jl Garuda	Jl.Garuda
+-2.19530	113.89570	33	Shop	Toko Kebaya Anida	Palangka Raya
+-2.19531	113.88694	35	Shop	Toko Besi Berkat Logam	Palangka Raya
+-2.19546	113.88656	51	Other places	Distributor HYFON Plafon PVC Kalteng	Jl trans kalimantan.ray 5 Pulang Pisau
+-2.19577	113.88504	30	Other places	Komplek tingang 5	Jalan Tingang 5
+-2.19577	113.89714	51	Other places	Mario English Course	Jalan Kakatua 38
+-2.19581	113.88638	26	Other places	Klinik Hewan Paws Health	Jl. Tingang No.106 A
+-2.19588	113.89766	67	Other places	Rimbat B Kusin	Jalan Tiung I 1
+-2.19592	113.89224	3	School	SDIT Al Ghazali	Jalan Garuda IV 51
+-2.19599	113.89648	60	Other places	Ombe Rajawali Palangkaraya	Jalan Rajawali 297
+-2.19602	113.89642	31	Beauty and barber	Salon Fatimah	Jl. Rajawali No.297
+-2.19605	113.89841	1	Government office	KPU City of Palangkaraya	Jl. Tangkasiang No.16A
+-2.19607	113.89648	45	Beauty and barber	Salon Pelangi	Jl. Rajawali
+-2.19613	113.89713	25	Church	Gereja Katolik Santo Yoseph	Jl. Kakaktua
+-2.19628	113.89593	58	Other places	RA Perwanida 2	Branjangan
+-2.19628	113.89691	63	Beauty and barber	Salon Wendy kakaktua	Jl. Kakaktua No.1b
+-2.19632	113.89272	2	Church	Gereja Hosana	Jalan Garuda IV 62
+-2.19638	113.89255	14	School	Lembaga Pendidikan Al Ghazali	Jalan Garuda IV 51
+-2.19641	113.89668	37	Shop	Ghania Ponsel	Jl. Rajawali No.Km 02, RW.No. 292
+-2.19645	113.89674	65	Other places	Depot es buah chandra	Jl. Rajawali No.292 km 2
+-2.19661	113.89673	3	Restaurant	KPD Swalayan	Palangka Jekan Raya
+-2.19662	113.88606	34	Other places	ICB English Course	Palangka Raya, Jl. Jati ujung ruko No.3
+-2.19663	113.89108	32	Restaurant	Mie Ayam Bakso Mas Bejo	Jl. Garuda 22
+-2.19668	113.88667	34	Beauty and barber	Setrika Wajah Pky Rajawali	Jl. Rajawali I Ujung No.51
+-2.19673	113.89689	2	Minimarket	Rumah Sosis SB Frozen Mart	Depan KPD, Jl. Rajawali No.Km 1
+-2.19683	113.88647	2	Restaurant	Toko Kue ILONA Palangkaraya	Jl. Rajawali I Ujung No.53
+-2.19684	113.89687	5	Shop	Lydia Furniture	Jl. Rajawali No.mor 288
+-2.19685	113.89996	28	Other places	Rent Car Aswien	Jl. Antang I No.23a
+-2.19693	113.89684	48	Beauty and barber	Salon & Boutique Sahara	Jalan Cendrawasih 2
+-2.19694	113.88474	29	Car and motorbike	AutoGlow	Jl. Tingang No.50
+-2.19697	113.89651	25	Beauty and barber	Distributor Drw Skincare Palangka Raya	Jl. Cendrawasih No.06
+-2.19698	113.89693	25	Restaurant	Rocket Chicken Garuda	Jl. Rajawali
+-2.19705	113.89218	37	Hospital	Klinik Bidan Asiwey	Jl. Garuda V No.56
+-2.19707	113.89680	9	Restaurant	Warung Makan Marhaban (Aneka Lalapan)	Jl. Rajawali
+-2.19716	113.89648	34	Other places	Cendrawasih Farm Aquaponik	Jl. Cendrawasih No.02
+-2.19718	113.89680	20	Restaurant	Warung Sri Rezeki	Palangka Raya
+-2.19719	113.89700	30	Other places	Blckboxx Music Studio	Jl. Rajawali No.42
+-2.19730	113.89375	53	Other places	Sd Negeri 11 Palangkaraya	Palangka Raya
+-2.19732	113.89374	28	Hotel	Orchid Guest House	Jalan Garuda Induk Samping jalan Garuda XA, Palangka Raya
+-2.19737	113.88475	0	Pharmacy	Apotek Generik Plus	Jl. Tingang Induk No.36
+-2.19737	113.89691	38	Pharmacy	Apotek Khansa	Palangka Raya
+-2.19739	113.89381	73	Other places	Pijat Tradisional	Jalan Rajawali
+-2.19744	113.89382	12	Cafe	Kedai Lamera	Bengkel Mobil Garuda Untung, Jl. Garuda No.samping
+-2.19746	113.88477	8	Restaurant	Chicken Time Tingang	Jl. Tingang Induk No.36
+-2.19754	113.89696	9	Pharmacy	Apotek New Life	Jalan Rajawali, Sebelah RANU WELUM, Induk Jl. Merak No.Sebel
+-2.19760	113.89698	48	Other places	Ranu Welum	Jl. Rajawali
+-2.19786	113.89726	39	Other places	Suriansyah Halim & Partner'S	Jalan Rajawali 88a
+-2.19787	113.89188	19	Shop	Dayak Saverocket & Saverock Music Store	Jl. Garuda VI No.9
+-2.19787	113.89651	6	Restaurant	Toko Aneka Olahan Ikan dan Oleh Oleh Khas Palangka Raya Galeri Mefstiz	Jl. Merak No.04
+-2.19788	113.89187	21	Restaurant	Huma Uka Bakesah	Jl. Garuda VI No.9
+-2.19794	113.89182	30	Other places	KAOS DAYAK Saverocket	Jalan Garuda VI No.09 Palangkaraya
+-2.19795	113.89684	13	Hotel	Hotel Avicenna	Jl. Merak No.1
+-2.19799	113.89835	14	Shop	Bintang Timur	Jl. Antang
+-2.19803	113.89854	32	Other places	Sanggar Seni Antang Batuah	Jl. Antang No.26
+-2.19804	113.89413	43	Hotel	Kos Putri 99 Cendrawasih	Jl. Cendrawasih No.99
+-2.19804	113.89661	21	Restaurant	23.am.co	Jalan Merak 1
+-2.19804	113.89959	6	Cafe	Resistance coffee	Jl. Antang
+-2.19805	113.89966	18	Sport	Power Gym	Jl. Antang
+-2.19807	113.89948	16	Restaurant	Bakso Warna Warni Jl. Antang Palangka Raya	Palangka Raya
+-2.19808	113.89938	30	Shop	Zemora Interior Furniture Kitchen Set	Jl. Antang No.37
+-2.19809	113.89731	18	Mosque	Masjid Al Muhajirin	Jl. Rajawali
+-2.19809	113.89865	46	Other places	Kedai Taheta	Jl. Antang No.26
+-2.19814	113.89817	73	Other places	Tunjung Nyahu Theatre	Jalan Antang 33
+-2.19828	113.89900	65	Beauty and barber	Bw The Barber	Jl. Antang No.39
+-2.19830	113.89729	31	Restaurant	Rumah Makan Padang Murah Meriah	Jl. Rajawali
+-2.19833	113.89751	4	Hotel	Obelix Hotel Syariah	Jalan Rajawali KM 2.5
+-2.19836	113.89805	31	Hotel	Hotel City Inn Palangkayara	Jalan Antang 9
+-2.19837	113.89725	52	Other places	CV.Sinar Tuntung Tulus	Jalan Rajawali
+-2.19840	113.89741	54	Beauty and barber	Ala Salon Palangkaraya	Jalan Rajawali 37
+-2.19840	113.89747	68	Other places	Gabus Terbang	Jalan Antang 11
+-2.19841	113.89728	71	Other places	Gnp palangkaraya	JL rajawali induk km 6 palangkaraya
+-2.19846	113.88750	39	Shop	Griya Cemilan Asih	Jl. Garuda XI No.43
+-2.19851	113.88449	44	Shop	Crescendo Music Studio	Jl. Bukit Kemuning No.B1
+-2.19855	113.89509	62	Other places	Blue Music Hall, M Floor Aquarius Boutique Hotel	Jalan Imam Bonjol 5
+-2.19864	113.89757	-7	Alfamart	Alfamart Rajawali	Jalan Rajawali 4 34
+-2.19874	113.89719	41	Restaurant	Bubur Ayam Khas Banjar	Palangka Raya
+-2.19882	113.89613	8	Restaurant	Warung Makan Kindai Limpuar	Jl. Antang
+-2.19910	113.89550	11	Shop	Amanda Borneo Florist	Jl. Antang No.221
+-2.19921	113.89759	5	Cafe	Desember Indonesia	Jl. Rajawali No.57
+-2.19922	113.89732	33	Travel	Pasapati. CV	Jl. Rajawali No.264b
+-2.19927	113.89076	63	Other places	BTS Garuda VIII	Jalan Garuda VIII 6
+-2.19932	113.88169	41	Car and motorbike	RGB Auto Palangkaraya	RGBAuto, Jl. Tingang, induk Jl. Tingang VIII No.samping
+-2.19935	113.88173	55	Other places	Kharisma dewa Rentcar	INFO WA ADMIN:O&2I2OO2O3I
+-2.19941	113.89391	18	Church	Gereja Talenta	Jl. Antang
+-2.19941	113.89719	39	Other places	Rajawali RentCar	samping SMPN 3, Jl. Perkutut
+-2.19949	113.88153	5	Shop	Istana Keramik Palangka Raya, Kalimantan Tengah	Palangka Raya
+-2.19955	113.89595	14	School	SD Negeri 07 Bpalangka	Jalan Perkutut 244
+-2.19956	113.89227	26	Park	Garuda	Jalan Garuda
+-2.19980	113.89723	22	Shop	asih_helm_palangka	Jalan Rajawali 12
+-2.19989	113.87292	14	Place of worship	GKE Kaisarea	Jalan Enggang Gading

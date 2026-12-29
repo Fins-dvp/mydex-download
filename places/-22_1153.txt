@@ -1,0 +1,325 @@
+-2.10854	115.37502	14	Mosque	Masjid Darur Rahman	Jl. Jend Basuki Rahmat, Desa Kambitin
+-2.10890	115.31250	27	Other places	Origin BeeChoo ALAYA Samarinda	jalan bukit alaya
+-2.11855	115.39840	43	Other places	Sdtq Annajah Cindai Alus	Banjarmasin
+-2.11865	115.39942	19	School	SMAN 3 Tanjung	Jalan Jendbasuki Rahmat 2
+-2.12715	115.37205	105	ATM	ATM Mandiri Pertokoan Citra Utama	Jalan Ma~Bun Raya
+-2.12829	115.39392	31	Car and motorbike	WAW Carwash	Jl. Basuki Rahmat, RT.06/RW.NO 07
+-2.12877	115.35640	67	Car and motorbike	CV Keluarga	Jalan Garuda Pangkalan, Agung, Tanjungtabalong
+-2.13223	115.35486	27	Mosque	Masjid Baitul Munir	Pangkalan, Tanjung, Jangkung
+-2.13360	115.35838	10	School	Sekolah Menengah Atas Negeri 1 Tanjung Tabalong	JL. Patmaraga
+-2.13432	115.39056	4	Hospital	Upt. Puskesman Hikun	Hikun Tanjung
+-2.13446	115.35479	36	Mosque	Masjid Islahul Ummah	Kambitin Tanjung
+-2.13449	115.35480	36	Mosque	Masjid Nurul Hidayah	Wayau
+-2.13622	115.39047	23	Shop	Meubel Anugerah	Jalan Basuki Rachmat
+-2.13639	115.39103	25	Shop	Meubel Anugerah	Jalan Basuki Rachmat
+-2.13643	115.35332	34	Car and motorbike	Dealer Suzuki	Jalan Jenderal Basuki Rachmat 16
+-2.13654	115.39182	31	Cafe	Angkringan Belly HIKUN	Tabalong
+-2.13656	115.39191	30	Beauty and barber	Lisda Salon	Hikun Tanjung
+-2.13678	115.39034	9	Restaurant	Frozen Food Al-Mubasyir	Tepat di seberang Agri Park, Jl. Basuki Rahmat
+-2.13832	115.39444	21	Restaurant	Bakso H. Sawer	Tabalong
+-2.13894	115.39687	6	Mosque	Masjid Al Qadr	Jalan Balongan
+-2.13939	115.39647	25	Restaurant	Pasar Kapar	Tabalong
+-2.13974	115.39635	24	Shop	Toko Gorden KALI BARU	Jalan Balongan
+-2.13979	115.34972	72	Other places	Nanda. CV	Jalan Pembangunan 1, RT. 03 No. 25, Tanta Tanjung
+-2.14029	115.39796	7	Church	GPdI Murung Pudak	Jl Musyawarah No 25, Murung Pudak
+-2.14034	115.39695	30	Sport	Msk Fishing	Toko Msk Fishing, Jl. Pasar Lama
+-2.14040	115.39780	22	Restaurant	Toko Aufiacake's	Jl. Balongan
+-2.14040	115.39784	30	Restaurant	Gado Gado pak Umis	Jl. Balongan
+-2.14047	115.38973	37	Restaurant	Warung Makan Banyuwangi Hikun	Jalan Basuki Rachmat Rt:4
+-2.14123	115.38944	-23	Gas station	Spbu Hikun	Hikun Tanjung
+-2.14195	115.39606	18	School	TK Kemala Bhayangkari	Tabalong
+-2.14225	115.38902	-3	Gas station	Pom Bensin Hikun	Hukun
+-2.14225	115.39672	50	Other places	Panti Asuhan Amal Shaleh	Jl. Pasar Lama
+-2.14263	115.39806	7	School	SMAN 1 Tanjung	Komplek, Jl. Pertamina Jl. Gelatik
+-2.14263	115.39994	24	Sport	Gor Pertamina Tanjung	Jalan Pepaya
+-2.14264	115.39536	14	School	Sd Negeri 1 Kapar	Tabalong
+-2.14318	115.39928	7	Government office	Balai Gembira Mutiara Patra	Komplek, Jl. Pertamina
+-2.14350	115.39848	6	Mosque	Mesjid At-Taqwa, Pertamina	Jl. Pertamina
+-2.14355	115.39548	7	Church	Majelis Zikir Sayyidina Yahya bin Said al Anshari Attijani	Jl. Fatmaraga
+-2.14424	115.39909	31	Sport	Lapangan Bapor Porkam	Murung Pudak
+-2.14489	115.39304	18	Hospital	Puskesmas Murung Pudak	Jl. Sutomo Jl. Garuda Pangkalan
+-2.14528	115.39834	39	Other places	Taman Murung Pudak	Jalan komperta pertamina
+-2.14529	115.39896	23	Park	Taman Gajah Komperta Murung Pudak	Komplek Pertamina
+-2.14566	115.39797	28	Other places	Komplek Pertamina	Murung Pudak
+-2.14712	115.39670	31	Other places	Pradata School Of Computer	Jl. Ketimun No.3A S.21
+-2.14857	115.38799	5	Government office	Kantor Kelurahan Agung	Jl. Pelita
+-2.14888	115.38853	29	Shop	Yusa Service Elektronic	Jalan Basuki Rahmat Agung Tanjung
+-2.14982	115.39909	16	Mosque	Mesjid as'syuhada	Tabalong
+-2.15091	115.38840	25	Cafe	Gemini Cafe n Resto	Tabalong
+-2.15128	115.39902	38	Other places	Taman Murung Pudak	Jalan komperta pertamina
+-2.15207	115.39626	48	Other places	Lapangan Bola Tangki Hijau	Jl. Tangki Hijau
+-2.15293	115.38773	22	Mosque	Mesjid Jami Nurul Anwar Agung	Tabalong
+-2.15330	115.39934	23	Park	Taman Bersinar Bangun Sari	Jl. Blimbing Raya
+-2.15465	115.38805	37	Health	Bidan Dwi Yuliati	Jl. Basuki Rahmat No.RT. 01
+-2.15519	115.38787	14	Restaurant	Depot Arum	Jl. Basuki Rahmat RT.01 Agung
+-2.15520	115.38786	53	Other places	Inul Vizta KTV	Jl.Raya Mabu'un
+-2.15559	115.39936	2	Minimarket	Mini Market Karmina	Komplek Pertamina, Komplek pertamina, South Borneo
+-2.15572	115.39877	31	Restaurant	Bakso Ceker Pak Mus	bangun sari rt 11 kel
+-2.15583	115.39983	17	Cafe	3B Kitchen Bangun Sari	Bangun Sari, Murung Pudak
+-2.15587	115.38799	38	Other places	Klinik Bunga Tanjung	Tanjung Tengah
+-2.15596	115.38742	31	Cafe	Kopi Titik Koma	Jl. Basuki Rahmat
+-2.15603	115.36780	7	School	SDN 2 Jangkung	Jl. Ahmad Yani
+-2.15609	115.39903	15	School	Pondok Pesantren Bahaul Iman	Jl. Bangun Sari
+-2.15642	115.39942	23	School	LPK LKP Birumuda Academy	Jl. Garuda Bangunsari No.rt 11
+-2.15739	115.38663	8	Hospital	Rsud H Badaruddin	Jalan Jaksa Agung Suprapto Agung Tanjung
+-2.15744	115.38735	27	Pharmacy	HNI Tanjung Kalsel	Tabalong
+-2.15762	115.38543	73	Other places	Veina skincare	Jalan Basuki Rahmat 10
+-2.15777	115.38719	34	Other places	Sekretariat Pamsimas III Kabupaten Tabalong	Jl. Jaksa Agung Suprapto No.81
+-2.15852	115.38597	71	Other places	Surya Agung Sakti. PT	JL. Jend. Basuki Rahmat No.RT. 004
+-2.15925	115.38745	61	Beauty and barber	Pangkas Rambut Cahaya	Jl. Basuki Rahmat
+-2.15940	115.38741	36	Restaurant	RM Nasi Kuning Haji Ratna	Jl. Basuki Rahmat
+-2.15963	115.37800	4	Shop	Hafizh Hidroponik Tanjung	Jl. Jaksa Agung Suprapto Komp.Kupang Permai No.RT 11
+-2.15981	115.38711	33	Restaurant	Rocket Chiken Tanjung	Tabalong
+-2.15990	115.38163	13	Government office	Desa Wayau Kec Tanjung	Jl. Tanjung-Kitang Rt. 6 Desa Wayau Kec. Tanjung Kab. Tabalo
+-2.16015	115.38052	14	Government office	BPS Kabupaten Tabalong	Jalan Jaksa Agung Suprapto 74
+-2.16018	115.38053	27	Hospital	Rumah Sakit Umum Tanjung	Jalan Jaksa Agung R Suprapto
+-2.16021	115.37560	2	Government office	Imigrasi Siak	Jalan Jaksa Agung R. Soeprapto Komplek Perkantoran Tanjung A
+-2.16025	115.38400	18	Government office	Bappeda Kabupaten Tabalong	Tabalong
+-2.16025	115.38400	26	Health	Rescue 88 Pasar Lama,Murung Pudak Tabalong Kalsel	tabalong kalimantan selatan indonesia
+-2.16025	115.38400	28	Other places	Berkah Kreasi Tanjung	jalan P.H.M Noor Mabuun arah guru danau depan komplek hunian
+-2.16025	115.38400	48	Other places	Pangeran Studio	Mabuun, Tanjung Tabalong
+-2.16025	115.38400	50	Beauty and barber	Intro barbershop	Tabalong
+-2.16026	115.39907	50	Other places	Komplek Bougenville Permai	Tabalong
+-2.16042	115.39922	15	Hotel	Perumahan Bougenvile Permai Jl Asoka 1 No K17 Tanjung Tabalong - Kalse	Tabalong
+-2.16078	115.39996	40	Hotel	Ridha Ansyari Hotel	Jalan Jenderal Basuki Rachmat
+-2.16113	115.38674	37	Pharmacy	Apotik UI-2	Jl. Basuki Rahmat No.19 Rt.13
+-2.16123	115.38602	43	Shop	Tanjung Thrift Shop	Jalan Basuki Rahmat (samping Apotek Iloenk) Tanjung Tengah
+-2.16133	115.38310	12	Government office	Dinas Perikanan Kabupaten Tabalong	Tanjung
+-2.16221	115.38341	27	School	SDN 5.8 Tanjung	Jl. Jaksa Agung Suprapto No.81
+-2.16221	115.38578	35	Restaurant	RM HJ Wari	Jalan Kenanga
+-2.16221	115.39835	11	Sport	Hercules Fitness	Belimbing Raya Murung Pudak
+-2.16249	115.38677	28	Government office	Rutan Klas IIB Tanjung	Jl. Jaksa Agung Tanjung
+-2.16268	115.38558	35	School	Paud Aisyiyah Tanjung	Jl. Basuki Rahmat
+-2.16282	115.38071	20	School	SD Negeri Jangkung 1	Tabalong
+-2.16290	115.38522	33	Other places	hellomoto studio	Jl. Basuki Rahmat
+-2.16291	115.39941	66	Other places	gantangan hutan kota	Tabalong
+-2.16293	115.38508	20	Restaurant	Soto Ayam Pak Doel Suroboyo	Jalan Basuki Rahmat
+-2.16306	115.38520	54	Other places	Puskesmas Hikun	Jalan Penghulu Rasyid
+-2.16311	115.38500	12	Hotel	Sinar Arifin Hotel	Jl. Basuki Rahmat No.RT.010
+-2.16320	115.38349	2	School	MTsN 4 Tabalong	Jl. Penghulu Rasyid No.2
+-2.16327	115.38403	35	Restaurant	Bubur Bayi Organic Ummi	Tabalong
+-2.16330	115.37074	7	Cafe	Capcin Yasmine	Jl. Ahmad Yani No.RT.03
+-2.16349	115.38621	64	Other places	Jembatan Cendrawasih	Jl. Cendrawasih
+-2.16362	115.38287	24	Sport	Lapangan Tenis Barunak	Jln. Penghulu Rasyid
+-2.16364	115.39815	38	Other places	Lapangan Gelatik	Tabalong
+-2.16365	115.38294	35	Other places	Kantor Sekda Kabupaten Tabalong	Tabalong
+-2.16365	115.39732	35	Shop	Toko Dina	Jl. Bataman
+-2.16377	115.38233	27	Hotel	Dianie Hotel	Jalan Penghulu Rasyid 52
+-2.16379	115.38251	36	Other places	Gedung Pusat Informasi Pembangunan Tabalong	Jl. Penghulu Rasyid
+-2.16381	115.38522	2	School	SD Ibnu Katsir BERAU	Jl. Padat Karya, Gunung Panjang
+-2.16388	115.38445	22	Hotel	Hotel Ridha	Jl. Padat Karya
+-2.16392	115.38255	50	Other places	Kantor Bappeda	Tabalong
+-2.16394	115.38203	29	Hotel	Dianie Hotel	Jalan Penghulu Rasyid 52
+-2.16395	115.38558	23	School	SD Negeri 8	Jalan Dr Murjani
+-2.16398	115.37604	30	Other places	PMI Kab Tabalong	jln. ir. P.H.M Noor Km.02, Pembataan, Kec. Murung Pudak
+-2.16406	115.38265	25	Government office	Dinas Komunikasi Informatika Dan Statistik Kabupaten Tabalong	Tabalong
+-2.16411	115.39739	26	Hotel	Komplek graha bataman indah	Jl. Biduri II No.56
+-2.16420	115.38728	3	School	SDN 3 Belimbing Raya	Jl. Kupang
+-2.16421	115.38155	22	Government office	Plasa Telkom Tanjung	Jl. Penghulu Rasyid
+-2.16422	115.38199	14	Restaurant	Coto Makassar RM. Fadhella	Jalan Penghulu Rasyid
+-2.16423	115.38397	37	Bank	BCA finance	Jl. Pangeran Antasari No.11
+-2.16424	115.38206	8	Government office	BPPRD Kabupaten Tabalong	Jalan Penghulu Rasyid 52
+-2.16426	115.37632	27	Restaurant	Kandangan Kalimantan Selatan	Jalan Penghulu Rasyid
+-2.16426	115.37775	3	Shop	Jasa Isi Film Tanjung	Jl. Jend A. Yani, RT.16/RW.No 15
+-2.16428	115.38406	20	Bank	Bank Mandiri Taspen	Jl. Pangeran Antasari No.11
+-2.16452	115.38456	7	Hotel	HOTEL Arofah	Jalan Mujahidin No. 1 RT. 07, Tanjung
+-2.16453	115.38493	17	Mosque	Masjid Agung Tanjung Tabalong	Tabalong
+-2.16460	115.38715	67	Other places	Office RMJ BKM	Jl. Kupang
+-2.16464	115.38113	30	Other places	Kantorpos Tanjung Tabalong	Jl. Penghulu Rasyid No.51
+-2.16466	115.38413	2	Mosque	Ash-Shirathal Mustaqim Great Mosque	Jalan Pangeran Antasari
+-2.16468	115.38258	10	Government office	Sekretariat Pemda tabalong	Jalan Pangeran Antasari 5
+-2.16470	115.38225	9	Government office	Kantor Bupati Tabalong	Tabalong
+-2.16471	115.38132	34	Other places	Western Union	Jl Penghulu Rasyid No 10, Tanjung Tabalong
+-2.16479	115.36961	39	Other places	Huruf timbul stainles leter box	Jln poros Amuntai tanjung,Jangkung RT 07,Kec.tanjung, kabupa
+-2.16485	115.36961	58	Other places	Percetakan dan Foto Copy Sekawan	Tabalong
+-2.16496	115.39764	16	Hotel	Jln. Biduri 1 Komp. Bataman	Tabalong
+-2.16499	115.38375	15	Park	Taman Kota Tanjung Bersinar	Jl. Tj
+-2.16502	115.38045	8	Restaurant	Dinkes kab Tabalong	Tabalong
+-2.16506	115.38205	38	Other places	BPKAD Kabupaten Tabalong	Jl. Pangeran Antasari No.1
+-2.16513	115.38177	15	Bank	Bank Mega	Jl. Pangeran Antasari
+-2.16518	115.38317	12	Park	Taman Kota GIAT Tanjung	Jl. Pangeran Antasari
+-2.16527	115.36882	22	School	SD Negeri Jangkung 1	Tabalong
+-2.16528	115.38399	40	Other places	Taman Pasar Tanjung/tabalong	pasar tanjung/tabalong
+-2.16536	115.38467	7	Bank	BRI Cabang Tanjung-Tabalong	Tabalong
+-2.16538	115.38423	13	Hotel	Hotel Tabalong	Tabalong
+-2.16541	115.38189	26	Government office	Kantor Pemadam Kebakaran Tabalong	Tabalong
+-2.16549	115.38555	13	Shop	Mall Bauntung	Tabalong
+-2.16553	115.38719	8	Restaurant	Bananoy Crispy Store	Jl. Kupang
+-2.16554	115.38000	27	Other places	Kantor Dinas Kesehatan Tabalong	Jln. Penghulu Rasyid
+-2.16554	115.38232	31	Other places	Gedung Saraba Kawa Tanjung	Jalan Jenderal Sudirman
+-2.16556	115.38476	74	ATM	Bank BRI CRM	Jalan Putri Zaleha 2 RT. 03 KOTA ADM, Jalan Putri Zaleha 2
+-2.16558	115.38396	27	Government office	Inspektorat Kab.Tabalong	Jalan Jenderal Sudirman Tanjung
+-2.16559	115.38275	37	Park	Taman Sukmaraga Padmaraga	Tabalong
+-2.16560	115.36929	33	Pharmacy	Toko Obat Bersama	Jangkung Tanjung
+-2.16561	115.38383	40	Other places	Taman Pasar Tanjung/tabalong	pasar tanjung/tabalong
+-2.16563	115.38215	54	Other places	Jembatan Gantung Pasar Tanjung	Jl.Pelajar
+-2.16568	115.38224	39	Other places	Gedung Sarabakawa	Jln. Jend Sudirman
+-2.16569	115.38078	36	Restaurant	Rumah Makan Sinar Pagi	Jl. Pangeran Antasari
+-2.16572	115.38099	13	Restaurant	Sate Kijang - Kota Tanjung Kab. Tabalong	Tabalong
+-2.16574	115.38175	35	Government office	Dinas Satpol PP Kabupaten Tabalong	Jl. Gerilya No.17a
+-2.16577	115.38547	1	Restaurant	Pasar Tanjung	Jalan Putri Zaleha
+-2.16577	115.38547	2	Restaurant	Pasar Raya Bauntung Tanjung	perhiasan as, Jl. Tj. - Kitang
+-2.16590	115.38013	17	Restaurant	Saolara Express	Tabalong
+-2.16590	115.38013	46	Health	Family Homecare Tabalong	tabalong
+-2.16590	115.38013	46	Shop	Rizla Plafon Pvc Mabuun Tanjung Tabalong	mabuun
+-2.16590	115.38013	70	Other places	Jalan perintis	tanjung
+-2.16590	115.38013	71	Other places	Indihome tanjung	tanjung
+-2.16591	115.38305	27	Other places	Pengadilan Negeri Tanjung	Jl. Jend Sudirman No.18
+-2.16600	115.38357	26	Government office	Inspektorat Kab.Tabalong	Jalan Jenderal Sudirman Tanjung
+-2.16604	115.38273	5	Bank	Bank Kalsel Tanjung	Jalan Jenderal Sudirman 18
+-2.16608	115.38232	14	Health	Plaza Umaiyah	Jalan Jenderal Sudirman 18
+-2.16613	115.39982	2	Shop	Rumah Fataya	Samping RED Salon, Jl. Pandan Arum Raya, sebelum Gerbang hut
+-2.16614	115.38245	9	Minimarket	Bersinar Mart	Jl. Pangeran Antasari No.2
+-2.16614	115.39979	41	Beauty and barber	RED Salon	Belimbing Raya Murung Pudak
+-2.16642	115.38069	1	Shop	Irwan Computer	Jl. Amuntai - Kelua
+-2.16643	115.38280	27	Park	Taman Siring Bersinar	Tabalong
+-2.16676	115.38096	24	Restaurant	RM Sipalui	Tabalong
+-2.16697	115.38836	10	Government office	Pendopo Bersinar	Komplek Stadion Pembataan
+-2.16708	115.38097	37	Bank	Pt. Mega Central Finance	Jl. Pahlawan
+-2.16762	115.39938	7	Restaurant	Waroeng NuAinX	Jl. Anggrek 7 No.1
+-2.16772	115.38078	14	Bank	Brisyariah KCP Tanjung	Jl. Ir. PHM Noor
+-2.16813	115.39881	9	Cafe	Houi Tanjung	Jalan Raya Pandan Arum, Belimbing Raya, Murung Pudak
+-2.16825	115.38799	14	Bank	BRI	KCP Tanjung
+-2.16838	115.39880	3	Cafe	Dimmu.Kopi	Jl. Anggrek Raya
+-2.16857	115.39856	60	Other places	Anggrek Vision	Tabalong
+-2.16860	115.39909	30	Shop	Waroeng Vapor Tanjung	Pembataan Murung Pudak
+-2.16864	115.39533	21	Government office	Makam Datu Harung	Magat, Belimbing Raya, Tanjung, Tabalong, Kalimantan Selatan
+-2.16871	115.39899	57	Other places	Tugu Obor Mabu'un	Jalan P.H. Ir Moch Noor
+-2.16877	115.38248	5	Church	Gereja Katolik Ave Maria	09:00 wita, Misa Sabtu, 19.00 wita, Misa Minggu
+-2.16877	115.39105	22	Restaurant	Captain Burger	Jalan Belimbing Raya 17
+-2.16897	115.39814	28	Other places	Anggrek Raya	Jalan anggrek raya kel.pembataan Kec.murung pudak kab.tabalo
+-2.16904	115.39194	6	Cafe	Hypeco.id	Komplek Belimbing Raya Permai, Jl. Belimbing Raya Jalur 1 No
+-2.16911	115.38173	34	Shop	Meubel Rahman	Tabalong
+-2.16911	115.39808	29	Shop	Paruna	Anggrek Raya
+-2.16913	115.39172	50	Other places	Kompleks Belimbing Raya Permai	Tabalong
+-2.16932	115.39171	5	School	Ponpes Bahaul Iman	Jalan Belimbing 8
+-2.16933	115.38187	2	Hotel	Hotel Indiana Syariah	Jalan Ir. P.H. Moch Noor No. 26, Sulingan, Murung Pudak
+-2.16951	115.38801	13	Minimarket	Mini Market Cendrawasih	"Jalan Cendrawasih, Kabupaten Tabalong"
+-2.16976	115.39229	29	Restaurant	ketupat kandangan hj.masni	Jl. Kupang
+-2.16981	115.39229	40	Other places	Laundry Berkat Nafiz	Jalan Belimbing 8
+-2.16989	115.38275	19	Pharmacy	apotek mulia farma	Sulingan Tanjung
+-2.16994	115.38340	45	Health	Pengobatan Vitalitas Pria Haji Pudin Banten	Jl. Sultan Sepuh, Pasir Belengkong, Kec. Pasir Belengkong, K
+-2.17008	115.38301	30	Shop	Prima Safety	Jl. Pahlawan
+-2.17020	115.38313	12	Hotel	Tanjung Tabalong	Tabalong
+-2.17028	115.38361	2	Hotel	Safira Guest House	Tabalong
+-2.17050	115.38679	38	Other places	Sungai Jangkung	Tabalong
+-2.17056	115.38322	35	Restaurant	Warung Nasi Kuning Hj. Ati	Tabalong
+-2.17058	115.39901	54	Other places	GOR Pembataan	Kel Pbtn
+-2.17072	115.38378	25	Restaurant	Depot Ayu	Jl. Ir. P. H. Moch Noor
+-2.17084	115.38444	17	Mosque	Masjid Al-Abrar	Jl. Ir. P. H. Moch Noor
+-2.17098	115.38526	3	Shop	Azka Gallery	Jl.Ir.P.H.M.Noor RT.08 Gang Kasturi 1 No.89 Sulingan Kecamat
+-2.17104	115.39953	11	Car and motorbike	Trio Motor Tanjung	Jl. Ir. PH. Moch. Noor No.51, RT./RW/RW.004/000
+-2.17106	115.39790	60	Other places	Aula praja utama	Jalan Ir P H Muhammad Noor 34
+-2.17111	115.39965	31	Sport	Toko Sogol Sport	Unnamed Road
+-2.17116	115.39809	12	Hotel	Tanjung Tabalong	Tabalong
+-2.17119	115.39977	29	Sport	BB bilyard	Mall At tayibah lt.1
+-2.17121	115.38440	7	Shop	My cellular	Jl.ir.phm noor al-abrar No.dekat
+-2.17122	115.38455	57	Other places	CV. D&A Taylor Dan Bordir	PT PLN (Persero) ULP Tanjung
+-2.17125	115.39877	15	Restaurant	RM Putra Minang	Jalan Ir. PH. M. Noor
+-2.17132	115.39834	39	Restaurant	Warung Makan Surabaya	Tabalong
+-2.17138	115.39969	10	Cafe	Angkringan Tenda Biru	Depan Dinas PU
+-2.17139	115.39762	28	Other places	Polres Tabalong	Jl. Ir. P Hj. Moch Noor No.26
+-2.17143	115.39901	72	Car and motorbike	Jual Velg Dan Ban Murah	Jl. Ir. PHM. Noor No.4A, RT.01, Pembataan, Kec. Murung Pudak
+-2.17149	115.39546	2	Shop	Al-Zahra Tanjung	Pembataan Murung Pudak
+-2.17155	115.39885	35	Restaurant	Naomy Bakery	Pembataan Murung Pudak
+-2.17161	115.39873	27	Cafe	Angkringan jangkrik bosss	Mabuun
+-2.17165	115.39670	72	Other places	VesmetTabalong	Jl.Ir.PHM.Noor Pembataan, Kec Murung Pudak Tanjung Tabalong
+-2.17166	115.39922	15	Government office	Dinas Perumahan Rakyat	Jalan Ir P H Muhammad Noor 1
+-2.17167	115.39730	3	Bank	Bank BRI KK Polres Tanjung	Jl. PHM. Noor
+-2.17178	115.39970	2	Government office	Dinas Pekerjaan Umum Kabupaten Tabalong	P.H.M. 13 RT. 04, Jalan Ir Juanda Mamuju, Pembataan
+-2.17185	115.39684	38	Other places	Junjung Buih Family Reflexiologi Tanjung	Jalan Ir Ph Muhammad Noor 7A
+-2.17190	115.39438	29	Restaurant	Toko Sumber Rahmat(Aneka macam kue)	Jl. Ir. P. H. Moch. Noor
+-2.17190	115.39788	2	Mosque	Masjid Wardatush Shalihin	Jalan Ir.Phm.Nor
+-2.17191	115.39641	0	Hotel	Jelita Tanjung Hotel	Jalan P. M. Noor No.1A
+-2.17192	115.39510	25	Restaurant	Warung Kremes	Ir. PHM Noor
+-2.17194	115.39772	30	Other places	Stadion Pembataan	Komplek Stadion Pembataan
+-2.17196	115.39544	33	Restaurant	Math'am Aba Nawas	Tabalong
+-2.17200	115.38476	36	Other places	Bimbel LB3R Tabalong	Jalan Ir P H Muhammad Noor 34
+-2.17202	115.37031	29	Other places	Polsek Tanjung	Jl. Ahmad Yani
+-2.17205	115.38481	41	Sport	Geesport	Jalan phm. noor sulingan
+-2.17209	115.39390	60	Car and motorbike	Surya Motor	P.H.M, RT.01/RW.No 09
+-2.17212	115.39378	36	Other places	Baitulmaal Wakaf Indonesia	Ir. P.H.M. Noor
+-2.17215	115.39370	33	Other places	Ubikazu Snack	Jalan Ir P H Muhammad Noor 1
+-2.17216	115.39993	16	Government office	Kantor Pertanahan/BPN Kabupaten Tabalong	Jl. Stadion No.12B
+-2.17217	115.38458	4	School	SDN Sulingan	Jl. Ir. PH. Moch. Noor
+-2.17217	115.39637	41	Car and motorbike	Whistle Motorsport Tanjung	Jalan Ir P H Muhammad Noor 1
+-2.17225	115.39421	17	Bank	Bank Syariah Mandiri	Jl. Ir. P. H. Moch Noor
+-2.17245	115.39359	46	Beauty and barber	dr.NaZ Skin Care	Jalan Ir P M Noor 3
+-2.17246	115.39367	43	Other places	WOM Finance Cabang Tanjung	Jl. Ir. P. H. Moch Noor
+-2.17251	115.39277	22	Restaurant	Warung Julak Anang	Jl. Ir. PH. Moch. Noor
+-2.17259	115.39877	18	Government office	Kediaman Bupati Tabalong	Tabalong
+-2.17262	115.39309	58	Other places	Ahmed Apple Solution	Samping Eks Roti Su Fa, Jl. Ir. P. H. Moch Noor
+-2.17271	115.38528	30	Other places	Lutfi Variasi Mobil	Jalan Ir phm Noor No.rt 9
+-2.17280	115.38029	47	Car and motorbike	oca mitsubishi	jalan salehuddin II RT 03 teluk dalam
+-2.17293	115.38605	37	Pharmacy	Apotik Zippo Farma	Jalan Ir.P.H.M.Noor, RT. 08
+-2.17295	115.39115	21	Shop	Pusat Oleh-oleh Khas Tabalong	Jl. Stadion
+-2.17295	115.39223	7	Restaurant	Angkringan Kunanti	Jl. Ir. PH. Moch. Noor
+-2.17307	115.39104	27	Shop	Boutique 99	Pembataan Murung Pudak
+-2.17312	115.37824	35	Restaurant	Wilca Cake	Tabalong
+-2.17314	115.39131	25	Shop	Pokta	Jalan Ir P Moch Noor 2
+-2.17317	115.39169	10	Restaurant	Warung Lamongan Assalam	Jl. Stadion
+-2.17320	115.39136	26	School	TuguObor Entrepreneur School	Jl. Ir. P.H.M. Noor Rt 1 No 5 Pembataan Kec. Murung Pudak
+-2.17320	115.39136	39	Car and motorbike	Whistle Motorsport Tanjung	Jalan Ir P H Muhammad Noor 1
+-2.17333	115.39828	45	Other places	Pendopo Bersinar Kab.Tabalong	Jl. Ir.P.H.M Noor Pembataan Tanjung
+-2.17339	115.39120	30	Other places	PMI Kab Tabalong	jln. ir. P.H.M Noor Km.02, Pembataan, Kec. Murung Pudak
+-2.17345	115.38976	24	Restaurant	Rumah Makan Tunggal Rasa	Pembataan
+-2.17345	115.39077	17	Restaurant	Bakso Arema Malang	Jl. Ir. PH. Moch. Noor
+-2.17355	115.38917	11	Hotel	Indah Guest House	Jl. Ir. PH. Moch. Noor
+-2.17355	115.39624	22	Sport	Komplek Pendopo Bersinar	Jalan Stadion Pembataan Murung Pudak
+-2.17357	115.39030	18	Hotel	Hotel Surya	Tabalong
+-2.17371	115.38972	19	Hotel	Anugerah Guest House	Jl. Stadion
+-2.17379	115.38696	12	Shop	Normal Clothes	Jl. Ir. PH. Moch. Noor
+-2.17381	115.38924	59	Car and motorbike	Bengkel Mobil A.B	Tabalong
+-2.17385	115.38770	14	Shop	Toko Yahdi	Jalan Ir. P. H. Moch Noor
+-2.17403	115.38802	17	School	MAN Tanjung Tabalong	Tabalong
+-2.17403	115.39681	29	Shop	Pegadaian Upc Tanjung	Tabalong
+-2.17404	115.38828	39	Other places	Gedung Al-Ma'arif NU Tabalong	Tabalong
+-2.17408	115.39613	24	Government office	BAZNAS Tabalong MUI Tabalong	Tabalong
+-2.17413	115.39674	29	School	SMA N 1 Muara Uya	Tabalong
+-2.17422	115.38744	19	Government office	Dinas Tenaga Kerja Tabalong	Jl P.H.M. Noor No.008, RT.10
+-2.17431	115.39688	27	Sport	Gedung Olahraga	Tabalong
+-2.17491	115.39624	2	Government office	Bawaslu Kabupaten Tabalong	Jalan H. Usman Dundrung, Kelurahan Mabuun, Murung Pudak
+-2.17496	115.38135	2	Restaurant	Toko Fadhilah Cell	Jl. Teluk Dalam
+-2.17553	115.37016	44	School	Lembaga Pendidikan Primagama	Jalan Jenderal A Yani 103
+-2.17565	115.36726	41	Other places	Huruf timbul stainles leter box	Jln poros Amuntai tanjung,Jangkung RT 07,Kec.tanjung, kabupa
+-2.17596	115.39655	43	Other places	Stadion Pembataan	Pembataan Murung Pudak
+-2.17609	115.38104	27	Car and motorbike	ilham car wash	Jl. H. Badarudin
+-2.17611	115.39611	18	School	STIA Tabalong	komplek stadion pembataan
+-2.17620	115.39755	43	Other places	Kantor Disporapar Tabalong	Tabalong
+-2.17657	115.39640	64	Other places	Rumah Belajar Saraba Kawa	Jl. Stadion
+-2.17658	115.39607	39	Other places	Dinas Perpustakaan dan Kearsipan Kabupaten Tabalong	Jl. Ir Juanda Mamuju
+-2.17693	115.39546	17	School	SMK Tabalong	Komplek Stadion Pembataan Tanjung
+-2.17731	115.39608	28	School	TK Pembina	Tabalong
+-2.17733	115.39660	31	Sport	Wall Climbing FPTI Tabalong	Kel. Pembataan, Kec. Murung Pudak
+-2.17740	115.39713	30	Other places	Gelanggang Renang Sarabakawa	Komplek Stadion Pembataan
+-2.17742	115.39689	5	Government office	Depo Arsip Kabupaten Tabalong	Jl.Dandung Suchrowardi, Kelurahan Pembataan, Kecamatan Murun
+-2.17744	115.39957	46	Hotel	Mess Smea PT.SIS	Tabalong
+-2.17748	115.39580	51	Other places	Gedung Mutiara Patra Pertamina UBEP Tanjung	Komplek Pertamina
+-2.17750	115.39922	44	Other places	SMK Tabalong	Komplek Stadion
+-2.17782	115.39722	17	Restaurant	Wahyu 99	Tabalong
+-2.17787	115.39624	67	Other places	Office YABN Stadion	Jl. Permata
+-2.17800	115.38120	61	Other places	Aida Car	Jl. Ali Said
+-2.17825	115.37461	9	Government office	Sulingan	Tanjung
+-2.17938	115.38058	8	Government office	Sulingan	Tanjung
+-2.17979	115.39413	35	Other places	Komplek Permata Hijau	Komp. Permata Asri No, Kota Tanjung
+-2.18018	115.39071	14	School	SMK Tabalong	Komplek Stadion Pembataan
+-2.18024	115.39590	13	Hotel	Komplek Permata	Pembataan
+-2.18052	115.39338	26	School	TuguObor Entrepreneur School	Jalan Ir PHM 12
+-2.18073	115.39635	21	Government office	Komplek Permata Baru	Jl. Padat Karya
+-2.18116	115.39402	33	Car and motorbike	AWK Autodetailing	Komplek Permata Baru 2, Jl. Markisa No.19
+-2.18121	115.39381	12	Hotel	Komplek Permata Baru 2	Tabalong
+-2.18267	115.39527	29	Hotel	Hotel Bali Garden	Tabalong
+-2.18507	115.39784	55	Other places	Puri Gardena 2	Komplek Puri Gardena 2, RT.07
+-2.18602	115.39953	42	Shop	Demamens	Perumahan Puri Gardena 1 Blok-H 3a
+-2.18623	115.39956	11	Minimarket	Mini Market Dedy Anthit	Depan Pondok Karet, Kabupaten Tabalong
+-2.18720	115.39863	47	Other places	Green Tiara Indah	Jl. Limau Manis, Tanjung Selatan, Kec. Tanta
+-2.18746	115.39959	42	Other places	tokoaisyah_tabalong	Tabalong
+-2.18752	115.39656	15	School	Sdit An Nahl Tabalong Kalsel	Tabalong
+-2.18868	115.39822	28	Mosque	Masjid Jannatul Huda	Tabalong
+-2.18882	115.39771	37	Car and motorbike	Machfud HTM BJB	Jalan Cokroaminoto 51
+-2.18887	115.39752	65	Other places	Mt Koi dieler	komplek pondok karet, Jl. Berlian No.9 No.97
+-2.18897	115.39671	8	Shop	Omah Kam's Grape	Perumahan Pondok Karet Berlian 7 Blok BB No 17
+-2.18902	115.39835	36	Restaurant	Bakpia Jitu Tabalong	Perumahan Pondok Karet Tanta Blok L-146, Ds
+-2.18954	115.39784	14	Government office	KPU Tabalong	Jalan Tanjung Selatan 1
+-2.19558	115.34673	27	Restaurant	Salsabila Cell	Tabalong
+-2.19975	115.33952	45	Other places	Upt Puskesmas Tanjung	Pamarangan Kiwa Tanjung

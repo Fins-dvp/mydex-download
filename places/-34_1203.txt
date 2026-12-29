@@ -1,0 +1,511 @@
+-3.30450	120.34795	26	Mosque	Masjid Al-Ikhwan	Luwu
+-3.30641	120.36887	29	School	SD Negeri 473 Toangkajang	Luwu
+-3.30673	120.34798	18	School	SMP Negeri 2 Belopa	Salu Paremang Kamanre
+-3.30673	120.34798	43	Other places	SMP Neg. 2 BELOPA	Salu Paremang Kamanre
+-3.31064	120.34933	33	School	SD Turunan Datu Cilallang	Luwu
+-3.31244	120.34794	41	Other places	Salu Noling	Luwu
+-3.31979	120.34488	8	Government office	Pasar Cilallang	Belopa
+-3.32110	120.34405	39	Restaurant	Dapur Fillah	Jl. Poros Palopo No.9
+-3.32112	120.33973	37	Other places	Buntu Kamanre	Luwu
+-3.32171	120.34356	12	Government office	Bawaslu Kabupaten Luwu	Luwu
+-3.32172	120.34062	49	Other places	Pesantren Darul Istiqamah Cilallang	Wara, Cilallang
+-3.32202	120.34341	12	Mosque	Masjid Besar Nurul Haq Cilallang	Luwu
+-3.32257	120.34430	44	Other places	Perumahan Griya Fayama Permai	Jalan poros Masamba - Malili Sukamaju
+-3.32270	120.34411	68	Other places	Suci Cokro Elektronik	luwuk. perempatan Pasartua
+-3.32270	120.34411	72	Other places	Dealer Cendana Masama	Masama
+-3.32319	120.37791	52	Other places	PT Kemilau Bintang Timur Usaha Budidaya Perikanan	Belopa
+-3.32345	120.34438	33	School	SDN 40	Luwu
+-3.32378	120.37386	51	Other places	PT Kemilau Bintang Timur Usaha Budidaya Perikanan	Belopa
+-3.32450	120.34483	2	Hospital	Puskesmas kamandre	Cilallang Kamanre
+-3.32586	120.35126	45	Other places	Pesantren Darul Istiqamah Cilallang	Wara, Cilallang
+-3.32942	120.34764	13	Mosque	Mesjid Agung Belopa	Jl.Andi Djemma,Belooa
+-3.33045	120.34823	22	Restaurant	An-Nur Frozen Food	Jln. poros Bajo, Lingkungan Cilallang II, Kecamatan Kamanre
+-3.33065	120.34825	22	Government office	Kantor Camat Kamanre	Jl. Poros
+-3.33217	120.30366	54	Other places	SMP Negeri 1 Bajo	Jalan Pendidikan Surutanga Palopo Sulawesi Selatan
+-3.33517	120.30475	12	Government office	Desa Pangi kecamatan Bajo	Desa Pangi kec.bajo
+-3.33765	120.35414	29	School	SMA Negeri 12 Kabupaten Luwu	Belopa
+-3.33776	120.35469	30	Other places	SMA Negeri Unggulan Kamanre	Luwu
+-3.33942	120.30407	53	Other places	SMP Negeri 3 Bajo	Luwu
+-3.34015	120.35473	30	Restaurant	Planet Marasa	Kamanre
+-3.34544	120.35820	14	Hotel	Seppong Belopa Utara Sulawesi Selatan	
+-3.34559	120.35793	31	Mosque	Mesjid Nurul Iman	Luwu
+-3.34875	120.35930	35	Car and motorbike	Sinar seppong wheels	Belopa, Luwu, Indonesia
+-3.35095	120.35983	28	Other places	Puskesmas barana	Jl. Poros Saloki - Palopo
+-3.35096	120.35984	-7	Gas station	PERTAMINA	Luwu
+-3.35104	120.36008	-7	Gas station	SPBU 7491902 Seppong	Seppong North Belopa
+-3.35377	120.37047	52	Other places	Catering Teras 7n7 Belopa	Luwu
+-3.35480	120.36105	53	Car and motorbike	Sales resmi yamaha belopa	Belopa
+-3.35611	120.34416	40	Other places	Buntu Lebani	Luwu
+-3.35736	120.37401	2	Hospital	RSUD Batara Guru	Luwu
+-3.35736	120.37401	51	Other places	Inkubator Smart Village Opensid Luwu	Kota Belopa
+-3.35852	120.36626	29	Hotel	Cappa padang	Luwu
+-3.35872	120.37067	52	Car and motorbike	Ashila Motor	Luwu
+-3.35905	120.37016	48	Other places	PCM Muhammadiyah Belopa Utara	Kompleks SD SMP Muhammadiyah Belopa Lingkungan Ceppa Padang
+-3.35918	120.37035	35	Other places	Lazismu Luwu	Lingkungan Ceppa Padang
+-3.35934	120.36217	50	Other places	Belopa Residence	Jl pammanu
+-3.36036	120.36211	19	Hotel	Rujab Bupati Luwu	Luwu
+-3.36052	120.36147	17	Government office	Bkpsdm Kab. Luwu	Luwu
+-3.36052	120.36147	7	Government office	Kantor Bkd Kabupaten Luwu	Belopa
+-3.36079	120.36371	28	Other places	Perumahan Belopa Permai	Lorong pabburinti, Lingk Barana Pance, Kel. Pammanu, Kec. Be
+-3.36135	120.31779	41	Other places	Polsek Bajo	Pangi
+-3.36173	120.36265	16	School	SDN 35 Pammanu	Luwu
+-3.36217	120.36366	27	Hotel	Kompleks Perumahan BTN Belopa Indah Permai	Pammanu North Belopa
+-3.36230	120.36285	42	Other places	Gunung Sesean Toraja	Luwu
+-3.36232	120.36505	17	Hotel	Perum. Belopa Indah Permai	Luwu
+-3.36243	120.36556	37	Shop	Quinn and Youra Store	Unnamed Road
+-3.36255	120.36292	4	Car and motorbike	Suraco Yamaha Cab. Belopa	Jl. S. Pareman No. 33-35, Kel. Pammanu, Belopa Utara
+-3.36284	120.31618	9	Pharmacy	Apotek Tiaz Farma	Jl. Tugu pahlawan
+-3.36300	120.36410	59	Other places	PT Borwita Cipta Prima Belopa	Luwu
+-3.36307	120.31670	12	Shop	Bikaru Farm	JL . H.O.S Cokroaminoto Kel. Bajo, Luwu
+-3.36307	120.31670	28	Shop	Zatura	Btn Rompe
+-3.36313	120.37930	27	Mosque	Masjid Nurul Yaqin	Jalan Trans Sulawesi, Senga Sel
+-3.36332	120.36328	9	Clinic	Klinik Al-Ghazali	Pammanu
+-3.36334	120.36289	5	Cafe	Warkop 28	Jl. Sungai Pareman
+-3.36338	120.33054	26	School	Tk Melati Mekar Balabatu	Jl Tolapi Desa Sampa
+-3.36379	120.36323	15	Hotel	Kampus Graha Prima Computer☺	Belopa
+-3.36448	120.31945	1	School	SMA Negeri 5 Luwu	Jambu, Kecamatan Bajo
+-3.36565	120.36244	60	Other places	Kantor Kelurahan Pammanu	Luwu
+-3.36588	120.35168	40	Other places	Lebani Belopa	Belopa
+-3.36676	120.35741	19	Restaurant	Warung Sagena	Luwu
+-3.36704	120.35699	5	Government office	KPU Kabupaten Luwu	JL. Batara Guru, Desa Lebani, Kecamatan Belopa Utara
+-3.36712	120.35007	12	Government office	Kantor Desa Lebani	Jl. Tomakaka
+-3.36723	120.35698	13	Hospital	ICU RS Batara Guru	Kota Belopa
+-3.36723	120.36400	-18	Indomaret	Indomaret Sungai Pareman	Jl. Andi Sonde No.12
+-3.36726	120.35001	39	Other places	IBAS PPOB EPayment	Jl. RSUD Batara Guru Belopa
+-3.36727	120.35754	5	Pharmacy	Apotek Nabil Farma	RSUD Batara Guru, Jl. Tomakaka
+-3.36766	120.36430	70	Other places	FC Rental Mobil Belopa	Luwu
+-3.36787	120.35705	28	Restaurant	Bema Sablon	jalan Andi Benni
+-3.36787	120.35705	39	Other places	Sma Negeri 1 Belopa	Jl. Topoka
+-3.36787	120.35705	46	Restaurant	tenryfebri	belopa
+-3.36788	120.35696	17	Hospital	Poli Mata Rsud Batara	Luwu
+-3.36790	120.36476	12	Restaurant	Astigaplaponluwu As3	Pammanu,belopa Utara
+-3.36805	120.36593	28	Government office	Pemakaman Umum Pammanu	Luwu
+-3.36838	120.35703	10	Car and motorbike	Riska Honda	Jl topoka
+-3.36838	120.35703	12	Hospital	Ruang UGD Rumah sakit batara guru belopa kab Luwu	Jalan Tomakaka - Lebani
+-3.36838	120.35703	14	Mosque	Mesjid Agung Belopa	Jl.Andi Djemma,Belooa
+-3.36838	120.35703	19	Shop	Dapurta Store	Jl. Topoka No. 91
+-3.36838	120.35703	19	Shop	Kedai Shezan DumDum - Jual Roti Jhon Enak Di Belopa, Order 08229121767	Jalan Topoka (samping Puskesmas Belopa)
+-3.36838	120.35703	22	Car and motorbike	Jovan Motor Belopa	Jalan Poros Palopo - Makassar Tanamanai Belopa
+-3.36838	120.35703	28	School	I-Lontara Foundation	Belopa South Sulawesi
+-3.36838	120.35703	41	Other places	IBAS PPOB EPayment	Jalan RSUD Batara Guru Belopa
+-3.36838	120.35703	47	Other places	Lapangan Andi Djemma Belopa	Komp. Perkantoran PemKab Luwu
+-3.36838	120.35703	53	Other places	UD. Kaliurang	Belopa
+-3.36838	120.35703	71	Other places	April Toyota Palopo	Jl.Topoka,senga kabupaten belopa
+-3.36838	120.35705	10	Restaurant	Rumah makan sari laut "kembar emas"	Jl. Topoka
+-3.36838	120.35705	42	Hotel	Belia Hotel	Jl.S.Paremang No.28,Kec,Belopa,Kab.Luwu
+-3.36846	120.36929	52	Mosque	Masjid Nurul Iman	Belopa
+-3.36859	120.35694	23	Hospital	IGD RS Batara Guru	Jalan Tomakaka-Lebani
+-3.36868	120.35603	26	Beach	Cimpu selatan	Cimpu muara selatan
+-3.36879	120.35708	37	Other places	Balibola ID	Jl. Sawerigading, Desa Lebani, Kecamatan Belopa Utara
+-3.36897	120.35752	66	Other places	Toko Malikha Ratu Barokah Campuran	Luwu
+-3.36906	120.36468	37	Restaurant	Catering Teras 7n7	Jl. Poros Palopo - Makassar
+-3.36922	120.35749	36	Minimarket	Puji Mart	Jl. Tomakaka
+-3.36924	120.35727	7	Cafe	Warkop AYWA	Jl. Tomakaka
+-3.36944	120.35728	10	Shop	Agen NAURA CELL	Luwu
+-3.36944	120.36504	22	Hotel	Penginapan Anugrah	Luwu
+-3.36970	120.36507	7	Shop	Toko Surya Bangunan Pammanu	Jl. Poros
+-3.36980	120.36429	45	Other places	Sman 2 Belopa	JL. SUNGAI PAREMANG BELOPA
+-3.36986	120.36510	26	Other places	Bpjs Kesehatan Belopa	Jl Poros Belopa Palopo
+-3.36997	120.36401	27	School	SMA Negeri 7 Luwu	Luwu
+-3.37026	120.34684	29	School	SD Negeri 270 LEBANI	Belopa
+-3.37037	120.36512	7	Cafe	Pizza Dapur Raya	Jl. Poros
+-3.37093	120.36565	2	Hotel	Hotel Subur Belopa	Luwu
+-3.37114	120.36550	62	Beauty and barber	Dhairiminuz Cuts N Coffe Barber Shop	Luwu
+-3.37117	120.34639	30	Other places	Smkn 2 Belopa	ANDI BALOBO
+-3.37122	120.36563	9	Car and motorbike	Yamaha Suracojaya	Jl. S pareman
+-3.37122	120.36568	1	Car and motorbike	Suracojaya AbadiMotor Belopa	Jl. S. PAREMAN NO. 33-35 POROS BELOPA-PALOPO
+-3.37192	120.31340	41	Shop	Toko Sinar Pagi	Jl. Pendidikan
+-3.37223	120.36672	52	Other places	Hizbul Wathan Kwarda Luwu	Jl. S. Pareman Belopa - Palopo
+-3.37238	120.36599	1	Shop	Mario Cell	Jl. Sungai Pareman
+-3.37247	120.36670	52	Other places	Jasa Pasang CCTV Di Belopa, WA 087861175000	Perumahan Barana Pance Residence Blok B No. 2
+-3.37270	120.36674	30	Restaurant	Toko Kue Dg. Marhani	Jalan S. Paremang Perumahan Barana Pance 1
+-3.37270	120.36691	23	Shop	Agen Umi Green Coffe Di Belopa - Order 0852 4241 4415	Ruko Luwu Trans Business Park, Jl. Tomakaka Lebani, Kec. Bel
+-3.37271	120.36584	2	Shop	Homs Play	Jalan Poros Belopa - Palopo, Barana Pance (Depan JNE Pammanu
+-3.37277	120.36671	46	Other places	A24 Business Center	Perumahan Barana Pance Residence Blok B No. 2
+-3.37298	120.36611	45	Car and motorbike	Bengkel Roda Baru	Luwu
+-3.37309	120.36594	52	Other places	ADIRA Cabang Belopa	𝐂𝐬_24𝐣𝐚𝐦 (𝐎856)_𝐎4232655
+-3.37323	120.35880	52	Other places	SKB Belopa	Jl. Tomakaka
+-3.37355	120.36790	50	Other places	Perumahan Beringin Permai	Luwu
+-3.37420	120.36703	44	Other places	Mova Digital Affiliate	Perumahan Barana Pance Kel. Pammanu Kec. Belopa Utara - Kab
+-3.37428	120.31372	40	Other places	Kantor Camat Bajo	Bajo
+-3.37430	120.31373	44	Other places	Kantor Kecamatan Bajo	Bajo
+-3.37433	120.31315	38	Restaurant	BMJ	Jl. Pendidikan, RT.07/RW.03
+-3.37434	120.36667	34	Restaurant	Sari Laut Sabar Menunggu	Jl. Bakti No.137
+-3.37471	120.36685	4	Mosque	Masjid Almuhajirin Belopa Utara	Paburinti, Belopa Utara, Luwu, Sulawesi Selatan
+-3.37472	120.31335	58	Other places	SMK Amaliyah Bajo	Jalan Pendidikan 20
+-3.37476	120.31484	15	Government office	UPTD KPH Latimojong	Jalan HOS Cokroaminoto
+-3.37546	120.36768	44	Other places	IBAS PPOB EPayment	Jalan RSUD Batara Guru Belopa
+-3.37554	120.31368	21	School	SMP Negeri1 BAJO	BAJO
+-3.37591	120.38062	35	School	SD Negeri 655 Tirowali	Lamunre
+-3.37625	120.36694	16	Beach	Pannori Beach	Luwu
+-3.37646	120.35912	5	Restaurant	Pasar Sentral Belopa	8f952e15a89bb58
+-3.37656	120.31702	19	Restaurant	Pasar Bajo	Luwu
+-3.37664	120.37163	33	Other places	Btn Indah Lestari Belopa	BTN INDAH LESTARi BELOPA
+-3.37667	120.36701	26	Other places	Violet Family Karaoke	Jl. Sungai Pareman
+-3.37690	120.31329	36	School	SDN 29 Bajo	Luwu
+-3.37705	120.36772	9	School	SMP Negeri 1 Belopa	j
+-3.37711	120.35790	35	Car and motorbike	Belopa Variasi	Jl. Tomakaka
+-3.37713	120.31274	16	Mosque	Masjid Raya Bajo	Luwu
+-3.37715	120.36715	3	Cafe	Warkop WTL	Jl. Sabe II Kel. Sabe No.7
+-3.37736	120.36583	40	Other places	Perumahan Subsidi Kola Indah Residence	Lingkungan Barana Pance
+-3.37742	120.36053	34	Other places	Kantor PMI Kabupaten Luwu Raya	Jl. Tomakaka
+-3.37757	120.36723	-19	Alfamidi	Alfamidi Sungai Pareman	Jl. Poros
+-3.37761	120.36031	13	Government office	Dinas Kesehatan Kabupaten Luwu	Luwu
+-3.37761	120.36662	23	Shop	Pasar Belopa	Luwu
+-3.37765	120.36752	38	Other places	Kantor Pos Belopa	Jl. Jend. Sudirman Belopa
+-3.37770	120.31375	36	Bank	Bank BRI UNIT Bajo	Jl. Opu Daeng Risaju
+-3.37796	120.36768	14	Cafe	Air Hangus Coffee & Tea	Luwu
+-3.37804	120.36037	9	Government office	Kantor Dinas Perdagangan	Sabe North Belopa
+-3.37804	120.36060	4	Government office	Pengadilan Agama Belopa	Jl. Perintis Kemerdekaan No.1
+-3.37812	120.31312	42	Other places	Lapangan Andi Attas Bajo	Luwu
+-3.37813	120.36795	18	Government office	Dinas PU & PR	jln, jalan poros palopo - belopa no.81, Salu paremang, belop
+-3.37813	120.36800	5	Government office	PUPR LUWU	Jalan Sungai Pareaman No. 81 Belopa Utara
+-3.37822	120.36781	16	Government office	Dinas Pekerjaan Umum dan Penataan Ruang	Luwu
+-3.37823	120.31302	40	Other places	Tugu Bajo	Bajo
+-3.37828	120.31302	39	Other places	Pasar Lama Bajo Sulawesi Selatan	Bajo Sulawesi Selatan
+-3.37835	120.37051	17	Restaurant	Lamunre City Belopa	Luwu
+-3.37842	120.31258	27	Restaurant	Pasar Lama Bajo	Jl. Gn. Latimojong
+-3.37844	120.31299	17	Shop	Sentral Bangunan	Jl. Tugu Pahlawan
+-3.37855	120.35964	9	Government office	Dinas Perhubungan Kabupaten Luwu	Jl. Perintis Kemerdekaan
+-3.37856	120.37129	67	Other places	MaiKi'Laundry Belopa	BTN Lamunre Blok A No. 01, Lamunre Tengah, Kec. Belopa Utara
+-3.37873	120.31209	7	Shop	Nabila cell bajo	Jl. Gn. Latimojong
+-3.37874	120.37145	2	School	TK Negeri Pembina Belopa	BTN Lestari No.1
+-3.37884	120.30476	25	Mosque	Mesjid Raya Babul Jannah	Luwu
+-3.37891	120.35989	11	Government office	Bawaslu Kabupaten Luwu	Luwu
+-3.37895	120.36761	30	Other places	Khanzaa Celluler	Jl. Pahlawan no 14 Tanamanai Belopa
+-3.37898	120.36761	1	Restaurant	Sidrah Tart and Bakery	Jl. S. Paremang No.98
+-3.37899	120.36789	33	Other places	Polsek Belopa Utara	Luwu
+-3.37912	120.31372	37	Restaurant	Warung Mas Gedhe	Luwu
+-3.37914	120.36842	40	Other places	Asrama polsek Belopa	Jl. A. Kakke
+-3.37916	120.36863	15	Mosque	Masjid Nur Aminin Polsek Belopa	Luwu
+-3.37916	120.36926	4	Church	Gereja Toraja Jemaat Belopa	Jl. A. Kakke
+-3.37917	120.37055	18	School	SD. Inpres Kampung Tangnga	Luwu
+-3.37939	120.37102	30	Government office	Kantor BUMDES Lamunre Tengah	Luwu
+-3.37946	120.31696	66	Car and motorbike	Fheby motor	Unnamed Road
+-3.37946	120.37115	16	School	SDN 24 Kampung Tangga	Luwu
+-3.37949	120.36780	16	Beach	Pannori Beach	Luwu
+-3.37953	120.31522	31	Other places	Uptd Puskesmas Bajo	Bajo, Sulawesi Selatan, Indonesia
+-3.37953	120.36802	16	Shop	Belopa Cell	Jl. Sungai Pareman
+-3.37958	120.30669	54	Travel	Qanita Tour and Travels	Jl. Gn. Latimojong
+-3.37963	120.36801	6	Restaurant	Warung Pangkep	Unnamed Road
+-3.37968	120.37197	4	Cafe	Cafe Mewah	Jl. A. Kakke
+-3.37973	120.36799	39	Shop	Toko Rock United and Dapur Palekko BGS	Luwu
+-3.37984	120.36802	4	Shop	Vista Phone Belopa	Jl. Sungai Pareman No.69
+-3.37985	120.36791	2	Restaurant	Akmila frozen food	Jl. Sungai Pareman No.78
+-3.38001	120.36788	36	Shop	Clinic Studio Phone	Jl. Poros Palopo - Makassar
+-3.38005	120.36795	4	Restaurant	C'bezt Friedchicken Belopa	Poros Belopa (Samping Mitra Mart)
+-3.38007	120.36948	18	Hotel	Wisma Karmila	Jl. Dg. Pawellang Jl. Poros Palopo - Belopa
+-3.38010	120.36937	1	Hospital	Klinik Berka H Rawat Inap	Jl. Dg. Pawellang No.kel
+-3.38014	120.36799	28	Shop	Mitra Mart	Jl. Sungai Pareman Jl. Sabe 1 No.72
+-3.38028	120.36800	30	Shop	Toko Dhelisa Mode	Luwu
+-3.38028	120.37018	10	Shop	4minet and Rental Playstation	Jl. Dg. Pawellang Jl. Poros Palopo - Belopa No.21
+-3.38045	120.36803	8	Minimarket	Toko Chaedar	Jl. Sungai Pareman
+-3.38050	120.30537	14	School	SMK Pusat Keunggulan SMKN 10 Luwu	Luwu
+-3.38056	120.36817	33	Restaurant	Toko Galapuang	Luwu
+-3.38056	120.37078	8	Shop	Toko Adi Makmur	Jl. Pramuka
+-3.38067	120.36809	36	Shop	Nomor Cantik Belopa	Luwu
+-3.38067	120.36878	6	Restaurant	Belopa Fried Chicken	Jl. Terang Belopa kel sabe kec, Sabe, Belopa Utara
+-3.38084	120.37939	17	Restaurant	Lamunre City Belopa	Luwu
+-3.38085	120.36895	64	Other places	Mabello	Jl. Hati Mulia
+-3.38087	120.36810	4	Restaurant	Cems Kuliner Belopa	Jl. Sungai Pareman Jl. Poros Palopo - Belopa No.54
+-3.38102	120.36895	26	Shop	Toko Aneka Rempah Belopa	Luwu
+-3.38103	120.38008	58	Other places	Sudiana Taylor	Jl. Andi
+-3.38119	120.36810	13	Bank	Bank BRI UNIT Belopa	Luwu
+-3.38119	120.36843	13	Travel	Terminal Belopa	Luwu
+-3.38122	120.36954	37	Beauty and barber	IcaVeronica	Jalan Terang
+-3.38125	120.37074	5	Minimarket	Pasar Sentral Belopa	Belopa
+-3.38129	120.36819	22	Cafe	Warkop La Topan Cafe	Jl. Poros
+-3.38138	120.36819	48	Other places	Rafiah NSC finance BLP	Jalan Sungai Pareman 5
+-3.38150	120.36906	37	Beauty and barber	Grasera Reborn	Luwu
+-3.38151	120.36729	40	Beauty and barber	Rumah Cantik By Onna	Jl. Komesra 2 No.1
+-3.38156	120.36907	31	Beauty and barber	3F Barber	kompleks Pasar Lama, Jl. Hati Mulia Jl. Poros Palopo - Belop
+-3.38158	120.36968	18	Restaurant	Pasar Buah Belopa	Jl. Makmur
+-3.38159	120.36829	64	Other places	Foto Raodah	Jl. Bakti
+-3.38160	120.36774	4	Shop	Galery Unaysah Belopa	belopa, Jln komesra samping masjid raya al ishlah No.2
+-3.38165	120.36755	45	Shop	Toko Madinah Muslim Belopa	Luwu
+-3.38165	120.37142	30	Other places	Wahdah Islamiyah Luwu	Jl. Pramuka No. 7 Kelurahan Sabe Kec. Belopa Utara
+-3.38181	120.36749	15	Hotel	Belopa Kabupaten Luwu Sulawesi Selatan	Sebelah Barat Masjid AL Hilal Belopa
+-3.38184	120.36677	4	Cafe	Kedai Awwab	Rumah Syar'i No.Awwabin
+-3.38187	120.36752	2	Mosque	Masjid Raya Al-Ishlah Belopa	Jl. Sungai Pareman No.46
+-3.38190	120.36894	25	Minimarket	Toko Asri Miyura	Luwu
+-3.38196	120.36997	28	Beauty and barber	Monicha Hair Studio	Jl. Makmur
+-3.38197	120.36952	27	Shop	Surya Belopa	Luwu
+-3.38219	120.36847	5	Shop	UD Sinar Bangunan Belopa	Jl. S.Pareman
+-3.38221	120.35165	24	Hotel	Perumahan Soreang Residence	Luwu
+-3.38224	120.35402	30	Minimarket	Toko Jufriyadi	8f952e15ac8a460
+-3.38227	120.36838	6	Hospital	Klinik As'syifa Belopa	Jalan Sungai Pareman 25
+-3.38235	120.36841	11	Car and motorbike	DEWA Yamaha Belopa	Jalan Sungai Pareman 25
+-3.38235	120.36841	50	Other places	Jee Medica	Jalan Sungai Pareman 25
+-3.38239	120.36507	68	Other places	Rumah Dinas BPP Belopa	Luwu
+-3.38241	120.35360	16	Shop	Toko Furnitur & Springbed Nafisah Hamza	Jl. Terang No. 69, Sabe, Kec. Belopa Utara, Kab. Luwu, Sulaw
+-3.38241	120.35360	17	Government office	Pemerintah Desa Langkidi	Luwu
+-3.38241	120.35360	23	Cafe	sugestikopi.id	Luwu
+-3.38241	120.35360	24	Park	Taman Belopa	Senga
+-3.38241	120.35360	25	Government office	Satpol PP Luwu	Luwu
+-3.38241	120.35360	45	Other places	Perumahan Grand Oase	Pabburinti, Sabe, Belopa Utara, Kabupaten Luwu, Sulawesi Sel
+-3.38241	120.35361	20	School	LDC	JLN TOPOKA NO 151 A BELOPA SAMPING PUSKESMAS BELOPA
+-3.38241	120.35361	24	Hotel	Desa Saragi, Luwu, Sulawesi Selatan	Jln.Buntu Saragi
+-3.38241	120.35361	37	Beauty and barber	IcaVeronica	Jalan Terang
+-3.38241	120.35361	37	Car and motorbike	Sinar seppong wheels	Belopa, Luwu, Indonesia
+-3.38241	120.35361	4	Car and motorbike	Kalla Toyota Belopa	Jl. Topoka, No. 40, Belopa, Luwu
+-3.38241	120.35361	49	Other places	Jurais Business Center	Jl.Pelita, Lingkungan Kombong , Kel.Suli, Kec.Suli, Kab.Luwu
+-3.38241	120.35361	52	Other places	PD Pemuda Muhammadiyah Luwu	Jl. S.Pareman Kota Belopa
+-3.38253	120.36720	51	Other places	Wisma Mulia	Jl. Komesra No.2 Belopa
+-3.38262	120.36833	1	Hotel	Hotel Belia	Jl. S Paremang No.28
+-3.38263	120.36624	1	School	MTs.N Belopa	Jalan Pendidikan 1
+-3.38272	120.35470	1	Government office	Dinas Pariwisata Kab. Luwu	Jalan. Jend Sudirman No. 1 ( Kompleks Perkantoran Pemkab Luw
+-3.38272	120.35470	21	Hotel	Penginapan DAN KOST Anugerah	Luwu
+-3.38272	120.35470	27	Shop	Barkerseven Belopa	sungai paremang samping FIF depan rumah makan pangkep 999
+-3.38272	120.35470	3	School	Osis Sman 7 Luwu	Jln. Sungai Paremang
+-3.38272	120.35470	4	Pharmacy	Apotek A24	JL. TOPOKA DEPAN SMAN 1 LUWU
+-3.38272	120.35470	48	Other places	ARBAZMUSIC_chanel	Perumahan PNS Taddette, dd.6 Kab. Luwu, Belopa, Sul-Sel
+-3.38272	120.35470	50	Other places	Sekolah Tinggi Ilmu Kesehatan Datu Kamanre	Jl. Trans Sulawesi Desa Senga Selatan, Kecamatan Belopa
+-3.38272	120.35470	53	Other places	Gespala	Jln. Gunung lantimojong, desa balla, kecamatan bajo. Depan l
+-3.38272	120.35470	53	Other places	Rumah Syar'i Awwabin	Jl. Komesra no. 19, Belakang Mesjid Raya, samping KUA
+-3.38272	120.35471	30	Other places	Gedung BRC Belopa	Jl. Pahlawan Samping kantor BAPPEDA Kab. Luwu
+-3.38273	120.37116	41	Beauty and barber	Ical Veronica Salon	Jl. Pramuka No.13
+-3.38279	120.36099	64	Other places	CV. Tomalolo Cyber	Luwu
+-3.38279	120.36861	36	Restaurant	Toko Belopa Bakery	Jl. Sungai Pareman No.21
+-3.38287	120.36858	9	Restaurant	Super Jumbo	Jl. Poros Palopo - Makassar
+-3.38288	120.36338	3	Mosque	Masjid Al-Hilal Paowe	Kel.Tampumia Radda
+-3.38291	120.36850	32	Car and motorbike	Rakha Motor	depan belia komputer Jalan Sungai Pareman Blok A No.mor 18
+-3.38293	120.36859	6	Shop	Toko Belia Computer	Jl. Sungai Pareman No.17
+-3.38294	120.36859	3	Cafe	Emiko Cafe Resto	Jl. Sungai Pareman No.17
+-3.38320	120.36851	-21	Indomaret	Indomaret Belopa 1	Jl. Bakti
+-3.38351	120.34904	17	Government office	Kantor PDAM BELOPA	Luwu
+-3.38352	120.36855	39	Cafe	Pohon Kopi	Kota Belopa poros trans sulawesi
+-3.38358	120.36646	56	Other places	Madrasah Aliyah Wathaniyah Belopa	Luwu
+-3.38358	120.36870	55	Other places	J&T Express	Jl. Poros
+-3.38369	120.36908	14	Hotel	Wisma Atimario Inn	Luwu
+-3.38377	120.34904	49	Other places	Toko Putra Nirwana Mebel Belopa	Belopa kabupaten luwu
+-3.38377	120.36076	32	Other places	Pelabuhan Belopa	Luwu
+-3.38378	120.36819	35	Other places	Pelabuhan Belopa	Luwu
+-3.38379	120.36794	5	Government office	Kantor DPMPTSP Kabupaten Luwu	Jl. Gn. Latimojong No.I
+-3.38381	120.36825	32	Sport	Lap Tenis Belopa	Luwu
+-3.38383	120.36838	68	Other places	Ashraf Wisata Haramain Belopa	Pammanu
+-3.38384	120.36854	50	Other places	Tugu Keris Belopa	Jl. Poros
+-3.38384	120.37005	38	Restaurant	Warung Bakso Mama Titi	Luwu
+-3.38389	120.37031	70	Sport	Indah Logistik Cargo Belopa	Jl. Andi Djemma
+-3.38391	120.36799	14	Government office	Kantor Perizinan Belopa	Luwu
+-3.38395	120.37070	5	Car and motorbike	Honda Bintang Motor Belopa	Jln.Topoka,Belopa
+-3.38400	120.37788	26	Cafe	Cleopatra	Jl.Pelabuhan ulo - ulo
+-3.38404	120.32943	59	Other places	Sahabat Bintang Nusantara Office	Luwu
+-3.38404	120.37222	28	Other places	Kampoeng Tahfidz Al-Qur'an Al-Firdaus Mamonta	Pantai Mamonta Dusun Lonnyi Desa Seppong Kecamatan Belopa Ut
+-3.38408	120.37076	42	Other places	Jln. Pelabuhan Belopa	Luwu
+-3.38408	120.37093	48	Other places	Lapangan Andi Djemma Belopa	Komp. Perkantoran PemKab Luwu
+-3.38421	120.36932	26	Government office	Kantor Kelurahan Tanamanai	Jl. Pelabuhan
+-3.38431	120.36971	27	Other places	PLN ULP Belopa	Tanamanai, Belopa, Kabupaten Luwu, Sulawesi Selatan 91994\n\
+-3.38436	120.32986	11	Clinic	Drg.abdul Gafur Asiz	Jalan Opu Daeng Risaju 1
+-3.38439	120.36800	2	Restaurant	Jalangkote Legend Belopa	Jl. opu dg risaju no 35 belopa
+-3.38444	120.36890	19	Hotel	Wisma Anda	Jalan Tapoka Poros Palopo - Makassar
+-3.38447	120.36804	11	School	Tk.pertiwi belopa	Unnamed Road
+-3.38448	120.36829	23	Sport	Lapangan Opu Dg Risaju	Luwu
+-3.38461	120.35998	31	Other places	Pondok Pesantren As'adiyah Bahrul Ulum	Jalan Sambeko\nDusun Salu Paku \nDesa Rante Alang\nkec Larom
+-3.38463	120.36830	11	Clinic	Drg.abdul Gafur Asiz	Jalan Opu Daeng Risaju 1
+-3.38463	120.36889	25	Restaurant	Coto Makassar	Luwu
+-3.38480	120.37126	7	Mosque	Masjid Al-Ikhlas	Jl. Pahlawan
+-3.38504	120.37218	31	School	Kantor SDN No. 23 Labucae	Jl. Pahlawan
+-3.38507	120.36365	49	Car and motorbike	Bintang motor belopa	jl. topoka kel. tampumia radda
+-3.38507	120.36365	54	Car and motorbike	Pusat Servis Honda Belopa	Jl.topoka Kel. Tampumia Radda
+-3.38507	120.37054	4	School	Rumah Qur'an Telaga Surga	Jl. St. Hasanuddin Kel. Tanamanai
+-3.38519	120.36903	2	Pharmacy	Apotek alfajri	Jl. Ahmad yani No.03
+-3.38531	120.36409	53	Mosque	Masjid al Ikhwan	Luwu
+-3.38535	120.36376	3	Sport	Grand Futsal Belopa	Kel. Tampumea Radda RT002/RW001 No. 68
+-3.38535	120.36906	31	Car and motorbike	Kanza motor	Jl. Poros
+-3.38555	120.37117	47	Shop	butik zahra	Jl. Sultan Hasanuddin
+-3.38573	120.36890	10	Car and motorbike	Bintang Motor Belopa	Jl. Topoka
+-3.38587	120.36885	37	Restaurant	Cafe Little Itali	Jalan Poros Saloki - Palopo, Tampumia Radda
+-3.38601	120.36086	33	Cafe	De Lapo Coffee Shop	Jl. Raya Jend. Sudirman
+-3.38601	120.36888	42	Other places	PT.PEGADAIAN ( persero ) Cab. Belopa	Luwu
+-3.38611	120.35799	20	School	SMP Negeri1 BAJO	BAJO
+-3.38611	120.35799	39	Other places	Mekar Cell	Jln. Jend Sudirman No.123 Depan Lapangan Adndi Maradang Bua
+-3.38611	120.35799	42	Other places	Yayasan Darul Muttaqien Belopa	Jln. Pramuka \n\n
+-3.38611	120.35799	44	Other places	IBAS PPOB EPayment	Jalan RSUD Batara Guru Belopa
+-3.38611	120.35799	50	Other places	Kopimalikhagulala	Jl.Lingkar beton jalur II Ruko No.1 Depan rsud batara guru
+-3.38611	120.35799	52	Other places	Lawang Serama	Lingk. Pelita RT/RW. 001/001 Kel. Padang Sappa Kec. Ponrang
+-3.38611	120.35799	53	Other places	UD. Kaliurang	Belopa
+-3.38611	120.35799	7	Park	Taman Wisata Radda Belopa	Jalur Dua Radda
+-3.38611	120.36892	9	Bank	Bank BRI KCP Luwu	Jl. Topoka
+-3.38612	120.36898	2	Shop	Handphone dan Accessories	Depan Pertamina Belopa, Jl. Topoka
+-3.38614	120.36909	27	Other places	Mario Cellular	Luwu
+-3.38616	120.33463	24	Mosque	Masjid Besar Baitul Jihad	Luwu
+-3.38629	120.36890	15	Bank	Bank Mandiri KCP Belopa	Luwu
+-3.38640	120.36896	4	Restaurant	Walank Cafe And Resto	Kel. Tampumia Radda Kec. Belopa Kab. Luwu
+-3.38645	120.36073	25	Government office	Taman Makam Pahlawan Belopa	Luwu
+-3.38646	120.35795	27	Mosque	Mesjid Babul Khair	Jalan Pemuda radda
+-3.38647	120.36942	5	School	SDN 22 Belopa	Jalan Topoka Kecamatan Belopa
+-3.38655	120.36899	22	Car and motorbike	Jovan Motor Belopa	Jalan Poros Palopo - Makassar Tanamanai Belopa
+-3.38655	120.37132	8	School	Pondok Putri Pesantren Dalil Al Hajiri Wahdah Islamiyah Luwu	Jl. Gunung Latimojong Dusun Padang-padang Desa Kurrusumanga
+-3.38656	120.36096	56	Other places	Fadly Tailor	Jl. Pahlawan
+-3.38662	120.33709	33	School	SD Negeri 27 Padang	Luwu
+-3.38684	120.36913	37	Cafe	WARKOP 888	Luwu
+-3.38684	120.36913	6	Cafe	Warung Kopi Oasis	Jl. Poros
+-3.38688	120.38772	46	Restaurant	tenryfebri	belopa
+-3.38688	120.38772	70	Other places	April Toyota Palopo	Jl.Topoka,senga kabupaten belopa
+-3.38689	120.38772	13	Restaurant	Bahas apa aja	Indonesia
+-3.38689	120.38772	14	Restaurant	Garasi Ban Belopa	Desa Seppong (Dekat Pertamina Seppong) Belopa Utara
+-3.38689	120.38772	17	Shop	Noe Cell Belopa	Luwu
+-3.38689	120.38772	2	Hotel	Pratama Cita Nusantara	Jl. Komesra No 1 Belopa kabupaten Luwu, Sulawesi Selatan (Sa
+-3.38689	120.38772	20	Cafe	Abe Setia Perkasa	Jl. Poros Makassar Palopo Sentra IKM Barambing
+-3.38689	120.38772	3	Sport	Bekaos Belopa Kaos	Jalan Topoka Kel Senga Poros Palopo Makassar
+-3.38689	120.38772	31	Other places	Gexpress Belopa	Belopa Kel., Belopa, Luwu, Indonesia
+-3.38689	120.38772	54	Other places	Perumahan Mario Cahaya Belopa	Belopa Kel., Belopa, Luwu, Indonesia
+-3.38689	120.38772	9	Shop	Agen NAURA CELL	Luwu
+-3.38690	120.38772	46	Other places	Cahaya kosmetik Belopa Dinda Skincare, SP Lulur , Bleching, WA 0821888	Luwu
+-3.38692	120.38905	26	Mosque	Masjid Nurul Hidayah	Luwu
+-3.38700	120.35667	19	Shop	Palopo mall	Luwu
+-3.38701	120.36895	6	Hospital	RS Hikmah Sejahtera Belopa	Tampumia Radda Belopa
+-3.38704	120.38765	26	School	ISEH Belopa	Jl. Gunung Latimojong,Ling. Paowe, Kel. Tampumia Radda, Kec
+-3.38704	120.38765	43	Other places	Servis Motor	Jln.Poros Cimpu Belopa kecamatan Suli
+-3.38704	120.38765	49	Other places	Caber Advertising	Jl. H.A. Pangerang, Lingkungan Padang, Kelurahan Senga, Keca
+-3.38742	120.36899	21	Cafe	Freshcafe belopa	Jalan Pramuka 47
+-3.38742	120.36909	7	Restaurant	BFC Exprezz Belopa	Jalan Sungai Pareman 25
+-3.38744	120.36897	8	Restaurant	Q Cafe	jl.topoka belopa luwu
+-3.38745	120.35780	25	Car and motorbike	𝐔𝐍𝐈 𝐃𝐀𝐘𝐀 𝐌𝐎𝐓𝐎𝐑 𝐏𝐀𝐋𝐎𝐏𝐎	senga selatan
+-3.38754	120.36900	8	Restaurant	Rumah Makan Citra Minang	Jl. Topoka
+-3.38759	120.36924	44	Other places	StarClean Laundry	Jl. Poros No.53
+-3.38760	120.36916	25	Restaurant	Warung Ceria	Jl. Poros No.51
+-3.38765	120.36826	32	Government office	DPKD Kab. Luwu	Jalan Jenderal Sudirman
+-3.38771	120.36904	6	Pharmacy	Apotek Atlantik Belopa	Jl. Topoka No.19
+-3.38778	120.36931	18	Hotel	Wisma Anda	Luwu
+-3.38781	120.36916	5	Government office	KPU Kabupaten Luwu	JL. Batara Guru, Desa Lebani, Kecamatan Belopa Utara
+-3.38781	120.36916	52	Other places	Jasa Pasang CCTV Di Belopa, WA 087861175000	Perumahan Barana Pance Residence Blok B No. 2
+-3.38782	120.36915	49	Other places	Toko Putra Nirwana Mebel Belopa	Belopa kabupaten luwu
+-3.38782	120.36915	51	Other places	Wisma Mulia	Jl. Komesra No.2 Belopa
+-3.38785	120.36898	24	Restaurant	Coto Makassar Belopa Asuhan H. Usman Dg. Nassa	Jl. Jend. Sudirman
+-3.38790	120.36893	30	Other places	PT Atlantic Money Changer	Jl. Topoka No.19
+-3.38799	120.36937	54	Other places	Lapangan Futsal Jaya	Luwu
+-3.38814	120.36918	52	Other places	Notaris Najemiah Muhammad Said	Luwu
+-3.38815	120.36919	3	Cafe	Cafe Bro	Tanamanai Belopa
+-3.38823	120.36089	25	School	SMKN 2 Luwu	Jl. Pahlawan
+-3.38823	120.36089	46	Other places	Smkn 1 Belopa	JENDERAL SUDIRMAN
+-3.38829	120.36234	30	Sport	The Brothers GYM	Tampumia Radda Belopa
+-3.38829	120.36923	35	Restaurant	Warung Sop Saudara	Jl. Topoka
+-3.38837	120.36103	9	School	Smk Negeri 2 Luwu	Luwu
+-3.38838	120.36232	38	Restaurant	WR.C Jalur Dua	Jl. Raya Jend. Sudirman
+-3.38838	120.36246	33	Cafe	Warkop Topoka	Jl. Pahlawan
+-3.38838	120.36917	11	Restaurant	Kebab turki topoka	jalan topoka
+-3.38841	120.36919	11	Cafe	Dapoer pa'puangan wa 082117375817	Jl. Topoka Belopa
+-3.38863	120.36897	2	Cafe	Cafe Essence	Poros Belopa Palopo
+-3.38877	120.36909	49	Other places	Glow Petshop and Petcare	Jl. Poros Palopo - Makassar Jl. Topoka No.22
+-3.38881	120.36900	10	Shop	Chally Bridal	Chally Bridal & Florist\nJl Topoka 38 Belopa
+-3.38913	120.36909	10	Shop	Dunia Cellular	Luwu
+-3.38922	120.36898	40	Other places	Kantor Ksp Belopa Abadi	Luwu
+-3.38941	120.36914	33	Restaurant	Kedai Topoka 99	Luwu
+-3.38960	120.36898	14	Bank	Bni Kcu Belopa	Jl. Poros Palopo - Makassar
+-3.38966	120.36906	5	Hotel	Hotel Batari	Jl. Topoka No.45
+-3.38978	120.36929	12	Cafe	Ninetyone Coffee	Jl. Topoka No.91
+-3.38981	120.36900	34	Cafe	Kopi Kenangan - Belopa Luwu	Jl. Poros Palopo Belopa
+-3.38984	120.36358	6	Cafe	Kiwai	Jl. Raya Jend. Sudirman
+-3.39018	120.36926	59	Other places	Polygon Damai Sentosa	Luwu
+-3.39035	120.36903	8	Cafe	Warung Makan Jaya	Tepoka
+-3.39041	120.36910	36	Restaurant	Warung Jaya Nasi Campur	Jl. Poros
+-3.39048	120.36882	46	Other places	Belopa TV	Luwu
+-3.39051	120.36931	32	Restaurant	Sultan Bubur Makassar Viral	Luwu
+-3.39081	120.36930	29	Other places	Belopa Tour dan Rental Mobil Murah	Jl. Poros Palopo - Makassar No.151 A
+-3.39082	120.36394	56	Other places	Notaris dan PPAT Alimuddin Mandas	Luwu
+-3.39090	120.37011	27	Other places	Pesantren Hidayatullah Belopa	Jl. Ali Semmang No.9
+-3.39096	120.36930	20	Shop	Kedai Shezan DumDum - Jual Roti Jhon Enak Di Belopa, Order 08229121767	Jalan Topoka (samping Puskesmas Belopa)
+-3.39112	120.36913	22	Pharmacy	Apotek dan Laboratorium Anin Arin	Luwu
+-3.39112	120.37022	46	Other places	Rental Mobil Palopo	Jl. Ali Semmang
+-3.39138	120.36939	27	Health	Puskesmas Belopa	Jalan Poros Saloki - Palopo Pammanu
+-3.39143	120.36909	40	Restaurant	Rumah Makan Citra Minang	Luwu
+-3.39149	120.36916	21	Restaurant	Bopet Citra Minang Belopa	Luwu
+-3.39175	120.36901	57	Other places	Adira Finance (dahulu Mandala Finance) Cabang Belopa	Depan Puskesmas Belopa, Jl. Topoka, RT.000/RW.000
+-3.39178	120.36516	10	Hotel	Khanza Kost	Jalan Raya Jendral Sudirman
+-3.39194	120.36546	68	Other places	Notaris & PPAT Andi Riza Alief waldany,S.H,.M.Kn	Jl. Pahlawan
+-3.39213	120.36580	13	Government office	Dinas Sosial Kabupaten Luwu	Luwu
+-3.39217	120.36903	17	Restaurant	OK Bento	Luwu
+-3.39228	120.36634	0	Government office	BPS Kabupaten Luwu	Jln. Jendral Sudirman
+-3.39244	120.36938	11	Shop	RocketSains	Jl. Poros Palopo - Makassar Jl. Topoka No.1a
+-3.39251	120.36914	18	Travel	Luwu, Sulawesi Selatan	Jln. poros Belopa - Masamba
+-3.39251	120.36914	35	Car and motorbike	Daihatsu Luwuk	Jln Trans Sulawesi Kilongan Permai
+-3.39251	120.36914	46	Car and motorbike	Astra motor Masamba	Jl. Poros Palopo, Pammanu, Kec. Belopa Utara, Kabupaten Luwu
+-3.39251	120.36914	70	Other places	Pupuk PATEN PUPUK Sejuta Manfaat	luwu
+-3.39254	120.36935	19	Shop	Permata Cellular	Luwu
+-3.39257	120.36723	9	Mosque	Masjid Agung Belopa	Taman Mesjid Agung Belooa
+-3.39263	120.36932	42	Shop	Java Gorden	Luwu
+-3.39277	120.36923	54	Other places	Praktek dr Hj Ernawati Abdullah,M.Kes	Jalan Trans Sulawesi, Senga, Belopa
+-3.39282	120.36543	7	Bank	Bank Sulselbar Luwu	Komp. Perkantoran Pemda Luwu
+-3.39306	120.36916	54	Beauty and barber	RUSWAN BarberShop	Luwu
+-3.39310	120.36388	21	Government office	Dinas Pemberdayaan Perempuan dan Perlindungan Anak	Luwu
+-3.39310	120.36906	2	Shop	Bari Cell Belopa	Jl. Topoka
+-3.39310	120.36908	26	Restaurant	D-Baset	Jl. Poros Palopo - Makassar Jl. Topoka No.1a
+-3.39315	120.36868	30	Restaurant	Rumah Makan Aroma Sedap	Luwu
+-3.39336	120.36217	2	Government office	Dinas Pariwisata Kab. Luwu	Jalan. Jend Sudirman No. 1 ( Kompleks Perkantoran Pemkab Luw
+-3.39340	120.36392	33	Government office	Kantor Dinas Pemadam Kebakaran Kabupaten Luwu	Luwu
+-3.39347	120.36330	14	Government office	Kantor Inspektorat Kabupaten Luwu	Komp. Perkantoran Pemkab, Jl. Jend. Sudirman
+-3.39352	120.36899	16	Restaurant	Pelataran Gedung Simpur Siang, Belopa	Jalan Jenderal Sudirman
+-3.39355	120.36281	16	Government office	Kantor Samsat Belopa	Luwu
+-3.39360	120.36926	14	Cafe	Warkop Topoka	Senga Belopa
+-3.39379	120.36266	8	Government office	Dinas Pendidikan	Luwu
+-3.39388	120.36325	25	Government office	Aula Kantor Kementerian Agama Luwu	Kompleks Perkantoran
+-3.39390	120.37041	15	Hotel	Perum Graha Senga Mas	Kelurahan Senga
+-3.39414	120.36948	33	Other places	Percetakan Yus Art	Jl. Topoka
+-3.39419	120.36272	15	Government office	Kantor Depag Belopa	Luwu
+-3.39421	120.36498	19	Government office	Dinas Koperasi UKM dan Perindustrian Kab. Luwu	jl. jendral sudirman no 1 kompleks perkantoran pemkab luwu b
+-3.39426	120.36389	25	Government office	Dinas Lingkungan Hidup	Kompleks Perkantoran Pemkab, Jl. Raya Jend. Sudirman No.1
+-3.39437	120.36939	7	Shop	F1 Cellular Belopa	Senga Belopa
+-3.39444	120.36865	17	Government office	Gedung Simpursiang	Senga Belopa
+-3.39446	120.36536	31	Government office	Badan KesBangPol	Luwu
+-3.39450	120.36498	17	Government office	DPMD Kabupaten Luwu	Luwu
+-3.39455	120.36490	18	Government office	Badan Pengelolaan Keuangan Daerah Kabupaten Luwu	Luwu
+-3.39457	120.36496	46	Government office	Kantor Bagian Organisasi Setda Luwu	Luwu
+-3.39460	120.36330	29	Other places	Kemenag Kabupaten Luwu	Jalan Andi Djemma 3
+-3.39463	120.36963	40	Restaurant	Rumah Makan Bunda	Jl. Poros Palopo - Belopa No.13
+-3.39470	120.37627	48	Other places	Waterpark Atturasa	Unnamed Rd
+-3.39473	120.36584	9	Government office	Kantor Bupati Luwu	Jl. Pahlawan
+-3.39476	120.36546	46	Other places	Rumah Undangan Belopa	Jln. Gunung Lantimojong, Samping Madrasah Belopa
+-3.39479	120.36958	20	Clinic	Drg. Hastuti R	Luwu
+-3.39483	120.36406	21	Government office	Dinas Ketenagakerjaan dan Transmigrasi Kabupaten Luwu	Luwu
+-3.39487	120.36406	17	Government office	Disnaker Trans Kabupaten Luwu	Senga Belopa
+-3.39488	120.36936	6	Cafe	Triple Q cafe	Jl. Topoka
+-3.39492	120.36919	33	Hotel	Wisma anggrek	Jalan topoka 17
+-3.39497	120.36532	10	Government office	BPMD Kab. Luwu	Luwu
+-3.39506	120.36400	13	Government office	Dinas Kependudukan dan Capil Kabupaten Luwu	Jl. Pahlawan
+-3.39506	120.36407	33	Bank	Dinas Pertanian Kabupaten Luwu	Luwu
+-3.39513	120.36525	15	Government office	Kantor DPMD Belopa	Luwu
+-3.39514	120.36972	72	Other places	Bengkel Smartphone Belopa	Dekat spbu belopa,samping kanan roketchiken, konter BS (beng
+-3.39522	120.36945	19	Restaurant	Es Teler 77	Luwu
+-3.39531	120.36406	14	Government office	Dinas Perikanan Kabupaten Luwu	Jl. Pahlawan
+-3.39535	120.36421	14	Government office	Kantor Pertanian	Luwu
+-3.39535	120.36537	12	Government office	Dinas Pengendalian Penduduk & Kb Kab. Luwu	Jalan Sultan Hasanuddin 1
+-3.39537	120.36942	16	Cafe	Warkop T	Senga Belopa
+-3.39547	120.36939	-18	Gas station	Pertamina	Jl. Poros Palopo - Belopa No.13
+-3.39547	120.36943	-11	Gas station	SPBU Belopa	Jl. Poros Palopo
+-3.39549	120.36510	40	Government office	Dinas Komunikasi Informatika Statistik dan Persandian, Kab. Luwu	Kompleks Perkantoran Pemkab, Jl. Andi Djemma No.1
+-3.39551	120.36893	29	Other places	Kantor KPU Kab. Luwu	Luwu
+-3.39568	120.36875	12	Government office	Dinas Dispora Luwu	Belopa Kab. Luwu
+-3.39580	120.36987	-18	Indomaret	Indomaret	Senga Belopa
+-3.39588	120.36719	21	Park	Taman Baca Gamacca	Komp. Perkantoran Pemkab Luwu
+-3.39597	120.36976	5	Car and motorbike	Kalla Toyota Belopa	Jl. Topoka, No. 40, Belopa, Luwu
+-3.39599	120.36684	37	Other places	Perpustakaan Umum Kabupaten Luwu	Senga Belopa
+-3.39599	120.36869	10	Government office	Kantor Pertanahan Kabupaten Luwu	Kompleks. PEMKAB LUWU
+-3.39607	120.36777	28	Restaurant	Bema Sablon	jalan Andi Benni
+-3.39608	120.36954	4	Cafe	T-Nine Coffee and Fundining	Jl. Topoka
+-3.39625	120.36502	28	Restaurant	Bakso sultan belopa	Jl. Raya Jend. Sudirman Kompleks Perkantoran Pemkab. Luwu No
+-3.39625	120.36930	62	Other places	KBS Art Printing	Jl. Andi Djemma 1 Lingk
+-3.39627	120.36523	14	Cafe	MELO CAFE	Ruko Perumahan Griya Limpujang Permai, Jl. Andi Djemma 2
+-3.39629	120.36789	33	Cafe	Studio Podcast Outdoor Dange Rasta	Samping Kantor DPRD
+-3.39634	120.36775	26	Park	Taman Andi Benni	Senga Belopa
+-3.39641	120.36805	7	Cafe	Jejak rindu	Jl. Poros No.13
+-3.39641	120.36987	4	Shop	Gitar Store Belopa	Jalan Poros senga 13
+-3.39647	120.36882	22	Hotel	Baruga Arung Senga	Luwu
+-3.39651	120.36629	6	Government office	Bappeda kab. luwu	Jl. Pahlawan
+-3.39654	120.36935	15	Cafe	Cafetaria BAS dan	Jl.Andi JEMMA
+-3.39664	120.36743	6	Government office	Kantor DPRD Kabupaten Luwu	Luwu
+-3.39668	120.36965	21	Restaurant	Sari laut Sido moro	Luwu
+-3.39697	120.36988	48	Restaurant	Tadette	Luwu
+-3.39698	120.36988	56	Other places	Perumahan sarina indah	Luwu
+-3.39705	120.37152	6	School	TK Permata Bunda	JalaJalan H. A. Pangerang
+-3.39710	120.37185	47	Other places	Perumahan Graha Asri	Luwu
+-3.39746	120.36951	28	Mosque	Masjid Nurul Ikhwan	Luwu
+-3.39785	120.36978	37	Cafe	Campione Coffee	Luwu
+-3.39788	120.37157	62	Other places	Arddy Laundry	Jl.H.A.pangeran
+-3.39788	120.37158	14	Restaurant	Warkop Haniki	Jalan Pramuka
+-3.39795	120.37002	27	Other places	SMAN 1 Luwu	Jl. Poros
+-3.39798	120.36491	27	Other places	Perumahan Puri Permata Senga	Jalan Batu Murrung belakang kantor bappeda kab.luwu
+-3.39860	120.36448	33	Other places	Yayasan Habiburrahman Jamalu Bina Ummat	Desa Saga /Desa Samulang, Kec. Bajo
+-3.39860	120.36448	50	Other places	Puskesmas Walenrang Barat	Desa Ilan Batu
+-3.39973	120.36404	15	Hotel	Perumahan limpujang	Perum Limpujang Blok D7, No. 1
+-3.39989	120.36868	52	Other places	Showroom Patimasang Gas	Jl. Banawa lingkungan

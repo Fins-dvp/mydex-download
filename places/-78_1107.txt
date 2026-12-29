@@ -1,0 +1,695 @@
+-7.70008	110.70226	27	Shop	Adi Kartono Meubel	Krangkeng
+-7.70014	110.72359	63	Other places	Famili Rental and Care	RT.02/RW.04
+-7.70019	110.70452	14	Shop	Pusat Gadai Indonesia - Pedan	Desa Keden, Jl. Pedan Cawas,Keden
+-7.70021	110.70162	21	Sport	Lapangan Voli Krangkeng	Krangkeng,Keden,Pedan
+-7.70026	110.70454	50	Sport	Jne	Jalan Ronggowarsito 27
+-7.70030	110.78807	54	Other places	Rahman Ahli Tulang	Dk. Sarimulyo, RT.003/RW.004
+-7.70034	110.79927	10	Restaurant	Soto Bengawan	Jl. Anggrek Mas
+-7.70038	110.70453	72	Car and motorbike	Bengkel Dinamo Sumardi	Jl. Pedan-Cawas No.km.1
+-7.70038	110.70460	36	Shop	Zikry Cell	Jl. Pedan-Cawas No.KM. 1
+-7.70044	110.70670	14	Restaurant	Soto Pak Hadi	Jl. Raya Pedan - Cawas
+-7.70047	110.70292	49	Other places	lapangan keden pedan	Keden
+-7.70048	110.70459	7	Shop	Joko Laras Electric and Electone Music	Jl. Pedan-Cawas
+-7.70058	110.70222	23	Restaurant	Warung Soto Bu Tri	Pasar
+-7.70062	110.79928	7	Restaurant	Toko Bengawan	Jl. Anggrek Mas, Satu, Tangkisan, Kec.Tawangsari, Kabupaten
+-7.70069	110.70530	27	Other places	Mutiara Salon and Spa	Jembangan 008/004
+-7.70076	110.70469	27	Shop	Peace Cell	Klaten
+-7.70084	110.70464	14	Restaurant	Ayam Bakar Putra Priangan	Jalan Pedan-Cawas 1
+-7.70103	110.70465	26	Restaurant	Dawet Prambanan Kalasan	Kalasan
+-7.70108	110.70224	4	Restaurant	Pasar Keden Pedan	"Keden,pedan,klaten,jawa Tengah,indonesia"
+-7.70119	110.76094	55	Other places	Klengkingan, Demangan, Karangdowo, Klaten, Jawa Tengah, Indonesia	Karangdowo
+-7.70120	110.70575	60	Other places	Pemancingan KEDUNG LELE	Jl. Pedan-Cawas No.Km. 1
+-7.70123	110.72141	25	Restaurant	Takoyaki Qu	Klaten
+-7.70126	110.72098	7	Shop	Langgeng Cellular	Jl. Pedan-Karangdowo Km 01 No. 49 RW 01, Jetis Wetan, Pedan
+-7.70131	110.70457	1	Restaurant	Toko Citra Pedan	Jalan Pedan-Cawas 1
+-7.70135	110.70453	18	Shop	CV.Dadi Sempulur educatif toys	Jalan Pedan-Cawas 1
+-7.70135	110.70470	28	Beauty and barber	MEGA Hair Beauty & Nails	Jl. Pedan-Cawas
+-7.70141	110.70458	0	Minimarket	Toko Citra Pedan	Jalan Pedan-Cawas 1
+-7.70145	110.75452	25	School	Rumah Belajar Ananta	Buluran, RT.01/RW.05
+-7.70166	110.72259	33	Restaurant	Sate Kambing Pak Kuseng	Jl. Pedan - Karangdowo
+-7.70172	110.70465	22	Shop	eBaY Computer Pedan Klaten	Klaten
+-7.70176	110.79884	43	Shop	Batik Abii	Sukoharjo
+-7.70183	110.72239	30	Mosque	Masjid Al-Jariyah	Klaten
+-7.70194	110.70142	48	Car and motorbike	Zkt Muffler	Ciro RT. 34 / RW. 35, Keden, Pedan
+-7.70198	110.70452	8	Shop	Baja Toys	Jl. Pedan-Cawas No.KM.1
+-7.70202	110.79871	6	Shop	Batik Kenanga Collection	tegalsari, RT.03/RW.03
+-7.70207	110.72562	25	School	LPK Mars	Tanggalan, Jatimulyo, Pedan
+-7.70217	110.70351	34	Car and motorbike	Marimotor Body Repair Car Paint	RT.21/RW.09
+-7.70217	110.70447	37	Car and motorbike	RENDY Berkah MOTOR	Sidokerso wetan, Lemah ireng , kec. Pedan Kabupaten Klaten
+-7.70225	110.72812	12	School	SMA Negeri 1 Karangdowo	Klaten
+-7.70225	110.76418	28	Restaurant	Bakmi Jowo Pak Demang	Demangan Sidomulyo
+-7.70233	110.70444	47	Other places	Mesin penggiling daging dan pengaduk adonan bakso	jalan pedan cawas km 1 kunden pedan
+-7.70234	110.70444	6	Restaurant	Oleh-oleh Klaten	Jalan Pedan-Cawas 1
+-7.70259	110.72378	16	Restaurant	RM Lesehan Jatiayu	Klaten
+-7.70283	110.70501	3	Shop	Kampoeng Creative Toys	Kunden Jetiswetan Pedan
+-7.70284	110.70480	4	Shop	HS Kios & Layanan	Jln. Pedan - Karangdowo Km.0,85 Ds. Taraman, Jetiswetan Kc
+-7.70284	110.70480	40	Travel	Grasindo Klaten	Jln Pedan - Karangdowo Km1Jetiswetan Pedan
+-7.70284	110.70480	51	Other places	Stockis Milagros Klaten	Stockist Milagros Klaten. Duri, Jetis Wetan, Pedan, Klaten H
+-7.70288	110.70493	9	Shop	Langgam Group	Jl. Pedan-Cawas Km.1 Banaran, Jetis Wetan, Pedan (Komplek Ma
+-7.70291	110.70634	33	Other places	Putra Dewa Klaten	Kunden, Jetis Wetan, Pedan
+-7.70305	110.70503	1	Mosque	Yayasan Pejuang Subuh Masjid Albarru	Jl pedan cawas km 1 kunden Jetiswetan pedan klaten
+-7.70309	110.76991	50	Other places	Bengkel Las Poetrasenna	Unnamed Road
+-7.70311	110.70087	29	Restaurant	Kepel	Keden
+-7.70311	110.70506	34	Other places	Mesin Giling Bakso	Klaten
+-7.70315	110.70495	66	Other places	Wajan Crepes	kompleks masjid raya Al barru kunden
+-7.70322	110.70490	34	Shop	Azzahro	kunden
+-7.70323	110.70377	33	Clinic	Praktek Dokter Gigi Nanik Dwi	Jalan Keden Petengan
+-7.70326	110.70490	72	Other places	Dana Motor Kita	Jl. Pedan-Cawas, Polaharjo, Sobayan, Kec. Pedan, Kabupaten K
+-7.70339	110.70196	14	Shop	Arvi Audio Production	keden rt28 rw12 Pedan Klaten
+-7.70357	110.70741	64	Other places	Dava Toys	Klaten
+-7.70370	110.73444	30	Shop	Grosir Ampas Klaten	Klaten
+-7.70401	110.72761	41	Other places	Gpdi delanggu	Jalan Garuda 204
+-7.70406	110.72919	29	Other places	Dirham Putra Soundsystem	JL Karangdowo - Pedan
+-7.70406	110.72919	9	Restaurant	Warung Tengkleng Ndas Sor Duren	Jl. Pedan - Karangdowo
+-7.70421	110.70466	33	Other places	Pawon Wetan	Jl. Pedan-Cawas
+-7.70423	110.73671	27	School	SMP Negeri 1 Karangdowo	Klaten
+-7.70429	110.73000	31	Other places	Polsek Karangdowo	Jalan Karangdowo-Cawas
+-7.70431	110.73635	43	Other places	Kantor Koramil Karangdowo	Jl. Raya Karangdowo-Solo
+-7.70433	110.73008	58	Car and motorbike	Kempling Body Repair and Salon	Klaten
+-7.70444	110.70895	60	Other places	Rizka AR'Thamara	Duri 17/07
+-7.70445	110.73009	36	School	Rumah Qur'an Yatini	Jalan Karangdowo-Pedan 2
+-7.70459	110.70458	6	Shop	CV. Dadi Sempulur Peraga TK	Jl. Pedan-Cawas No.km.1
+-7.70472	110.70547	67	Other places	Toko dan rumah Produksi Anugerah Edutoys	Klaten
+-7.70497	110.76769	40	Other places	Kali Bantung	Klaten
+-7.70500	110.70831	25	Shop	Perkutut Katuranggan Astana Langen	Unnamed Road
+-7.70512	110.78413	28	Bank	Bank BRI Tawangsari	Tawangsari
+-7.70519	110.73990	4	Government office	Kantor Kepala Desa Pugeran	Karangdowo Ngolodono Karangdowo
+-7.70552	110.70554	6	Shop	Udbarokah Peraga TK	Kuden, RT.,15/RW.,06
+-7.70564	110.73246	6	Shop	Optik easy	Klaten
+-7.70574	110.70720	32	Cafe	The ASEEK Cafe	Unnamed Road
+-7.70585	110.73168	47	Other places	Parjo Las Karbit Dan Listrik	Rt27.rw10, Jl. Pedan - Karangdowo
+-7.70594	110.74518	10	Shop	Seasae Fotocopy dan ATK	dk. Kwaron
+-7.70594	110.74518	49	Other places	Futago Karya	Klaten
+-7.70607	110.77243	52	Other places	Makam Ki Ageng Sutawijaya	Majasto Tawangsari, Gg. 2
+-7.70611	110.77222	36	Other places	Mount Majasto	Sukoharjo
+-7.70651	110.79419	60	Other places	Kumala Spot	Dimoro, RT 02 RW 02, Tangkisan, Tawangsari
+-7.70660	110.73450	6	Mosque	Langgar Rahmat	Jalan Karangdowo-Pedan
+-7.70688	110.73612	15	Shop	Depot Bambu Budi Jaya	Minggiran RT01/02
+-7.70688	110.79657	49	Other places	Gemar Sedekah Indonesia	Jl. Soekirman 8 Rt.2/2 Dimoro Tangkisan
+-7.70708	110.73572	29	Restaurant	Warung Bakso & Mie Ayam Dandung	Klaten
+-7.70714	110.70423	34	Restaurant	Warung klaten mas andi	Unnamed Road
+-7.70737	110.73573	9	School	SD Pinilih Estu Karangdawa	Jl. Raya Karangdowo-Juwiring
+-7.70737	110.77694	8	Shop	Toko Ratih	Jalan Sutawijaya
+-7.70742	110.77680	39	Shop	Salf Store	Majasto rt02/02
+-7.70746	110.77686	43	Cafe	PT Epayu Digital Kreatif	Jl. Sutowijoyo, RT.02/RW.02
+-7.70750	110.70849	7	School	SD Negeri Ngaren 1	Krandon, RT. 17 RW. 8, Ngaren, Pedan
+-7.70769	110.77769	9	Shop	PulsaSeluler.com	Jl. Sutowijoyo, Dua, Majasto, Tawangsari
+-7.70770	110.73505	6	School	SD Muhammadiyah Nurul 'Ilmi	Jalan Karangdowo-Pedan
+-7.70780	110.73661	23	Restaurant	Pasar Minggiran Karangdowo	Klaten
+-7.70791	110.73715	13	Government office	Panwascam Karangdowo	Alamat : Jalan Raya Karangdowo, Kalitengah, Karangdowo, Kara
+-7.70798	110.73674	21	Shop	Sarmini	Pasar Minggiran, Los No. 35, JL. Raya Pasar Minggiran, Puger
+-7.70798	110.73766	37	Bank	Bank BRI	Jalan
+-7.70815	110.73734	18	Government office	Kantor Panitia Pemilihan Kecamatan	Minggiran Karangdowo
+-7.70825	110.73839	19	Shop	Sri Ayu Group	Jalan Karangdowo 7
+-7.70830	110.73848	67	Other places	Nawa Wastu Farm	Karangdowo
+-7.70833	110.76610	36	Other places	Kali Bonggol (vattendrag i Indonesien, Jawa Tengah, lat -7,71, long 11	Klaten
+-7.70841	110.73750	37	Other places	SIT Negeri 1 Ngolodono	Ngolodono , karangdowo , Klaten
+-7.70848	110.78141	10	Shop	Kaisan Saung Niaga	Jl. Sutowijoyo
+-7.70851	110.73876	20	Restaurant	Warung Bakso dan Soto Ayam Jawa Mas Abid	Jl. Raya Karangdowo Posis
+-7.70856	110.78163	24	Minimarket	Toko Bowo	RT.1/RW.4
+-7.70869	110.73862	23	Shop	grosirhandphoneklaten	Jalan Karangdowo 7
+-7.70869	110.73862	66	Other places	Ani Maharani	Jalan Karangdowo 7
+-7.70871	110.73880	38	Restaurant	Mbah Darman Farm	Jl. Raya Karangdowo Posis
+-7.70890	110.73846	2	Mosque	Masjid Al Jami' Karangdowo I MJK	Jalan Tawangsari - Pedan
+-7.70912	110.73512	55	Other places	Kantor PCPM Karangdowo	Jl. Dukuh Kalitengah
+-7.70923	110.73753	56	Other places	SMP Negeri 1 Karangdowo	Jalan raya solo-karangdowo
+-7.70924	110.73309	58	Other places	Joglo Cokro Dimejo Family	Klaten
+-7.70935	110.74449	7	Cafe	Boba UY	Unnamed Road
+-7.70944	110.79806	39	Other places	Al-Fityah	Dk. Selo
+-7.70947	110.78448	41	Restaurant	Reynand Bakery & Catering Majasto	Sukoharjo
+-7.71008	110.74335	33	Restaurant	Bakmi Jowo Mbah Gimo	Unnamed Road
+-7.71023	110.70539	27	Other places	Victory Motor	Beji Pedan Klaten
+-7.71044	110.78463	6	Restaurant	Chayra Bakery & Resto	Badran, RT.01/RW.01
+-7.71057	110.79485	33	Other places	BA Aisyiyah Pojok	Gendengan, RT.02/RW.04
+-7.71071	110.70556	22	Restaurant	Soto Pak Hadi Pedan	Jl. Pedan-Cawas
+-7.71075	110.70525	31	Other places	Ridwan gorden	jalan pedan cawas temuwangi pedan klaten (DEPAN ALFAMART,ROC
+-7.71089	110.70596	41	Other places	Jroh Knalpot Beji	Jalan Pedan-cawas Km 2
+-7.71113	110.73378	6	Attraction	Omah Cekli Omah Separo	Pundungsari Karangdowo
+-7.71138	110.70515	23	Sport	Lapangan Desa Beji	Jalan Pedan-Cawas
+-7.71153	110.71066	36	Mosque	Masjid Jamiatul Muslimin	Klaten
+-7.71157	110.73779	47	Clinic	Tukang Gigi Cak Man Dental	Klaten
+-7.71202	110.79368	54	Other places	Tukang Baja Ringan Sukoharjo Solo Klaten Wonogiri	Jalan Sutawijaya 10
+-7.71218	110.71137	11	Shop	Alvin Game	Polaman, RT. 20 RW. 07, Klaten
+-7.71221	110.70628	25	Government office	Kantor Kepala Desa Beji	Jl. Pedan-Cawas
+-7.71232	110.73761	31	Beauty and barber	Nodless Barbershop	Jl. Tawangsari-Pedan
+-7.71274	110.78528	44	Other places	Arya farm ponowaren	Ponowaren Tawangsari Sukoharjo
+-7.71279	110.70660	54	Other places	Djaja Sakti Print	Karasan Beji Pedan
+-7.71279	110.77891	41	Other places	MUMU MOM KIDS and BABY SPA	Jalan Raya Tawangsari 1
+-7.71283	110.70650	3	Shop	Lurik Rachmad Pedan	Jl.pedan-cawas km 1 ,beji,pedan,klaten
+-7.71286	110.71174	36	Other places	TK Pertiwi Bulusan	Jalan Karangdowo 7
+-7.71336	110.73587	31	School	KB/RA IT Mutiara Hati	Klaten
+-7.71351	110.71613	58	Beauty and barber	Sonayan Ngaren Pedan	Klaten
+-7.71356	110.79994	31	Restaurant	Sate Ayam and Sate Kere Mas Wahyu Pojok	Jl. Sutowijoyo
+-7.71396	110.70762	57	Beauty and barber	Rumah Rias Erlinda	Beji Kidul Belakang Pasar Asem Kembar, RT.13/RW.05
+-7.71408	110.73711	12	Shop	Kayra Bonsai_	wonolelo Karangwungu Karangdowo
+-7.71408	110.73711	28	Other places	Laundry Karpet Klaten	Jalan Karangdowo 7
+-7.71408	110.73711	39	Other places	BUMI Ternak Klaten	Jalan Raya Karangdowo Pedan km1 banaran RT1/1 pugeran karang
+-7.71421	110.73714	7	Cafe	Milkshake & Kopi Pemuda Klaten	Jalan Karangdowo-Cawas
+-7.71444	110.74612	49	Other places	Nur Handayani Entertainment	Turen Rt3 Rw1, Tambak, Karangdowo
+-7.71474	110.70677	7	Car and motorbike	Zikry Garage	Jl. Pedan-Cawas
+-7.71476	110.70659	35	Cafe	angkringan pak eko	Jl. Pedan-Cawas
+-7.71488	110.70699	69	Other places	Nicigo	Jalan Pedan 6
+-7.71496	110.70654	56	Other places	Ahza Karya Mandiri Furniture	RT12/RW04 Beji, Pedan
+-7.71533	110.77304	36	Other places	Badran Ponowaren	Badran Ponowaren, Jl. Badran, Satu, Ponowaren, Tawangsari, S
+-7.71538	110.73759	0	Shop	Klaten Mesin Laundry	RT.12/RW.05
+-7.71547	110.73740	20	Shop	grosirhandphoneklaten	Jalan Karangdowo 7
+-7.71547	110.73740	39	Other places	Dema advertising	Jalan Karangdowo 7
+-7.71547	110.73740	66	Other places	Ani Maharani	Jalan Karangdowo 7
+-7.71575	110.73026	27	Cafe	Angkringan Dedy	Jl. Dukuh Mluron
+-7.71589	110.74586	31	Church	GKJ Karangdowo pepanthan Tambak	Unnamed Road
+-7.71644	110.73425	57	Other places	Fotocopy Sea Sae Digital Copier	Kwaron RT 10/04
+-7.71715	110.70670	69	ATM	ATM BRI	Jl. Pedan-Cawas
+-7.71727	110.70557	41	Restaurant	Rumah Makan Mitra Minang	Klaten
+-7.71731	110.74805	8	Restaurant	Lesehan Mina Kurnia	Unnamed Road
+-7.71734	110.73288	64	Other places	Ojeso Ojek Syariah Online	Klaten
+-7.71738	110.73283	64	Other places	PAPERCUT Advertising	Kwaron RT 09/04
+-7.71767	110.77121	41	Other places	MUMU MOM KIDS and BABY SPA	Jalan Raya Tawangsari 1
+-7.71767	110.77121	9	Travel	Turen, Jonggolan, Ponowaren, Tawangsari - Sukoharjo Makmur	Desa Turen, Jonggolan, Ponowaren, Tawangsari, Kabupaten Suko
+-7.71778	110.73546	34	Government office	Sasonoloyo Dk. Kwaron	Klaten
+-7.71801	110.70207	56	Other places	Bengkel Las Maheswari Steel	Jl. Mandong Temuwangi No.66
+-7.71838	110.70786	71	Other places	Oso Digital Photo & Videography	gayam
+-7.71844	110.70663	45	Restaurant	Sosis bakar mas kenzie	Ketekan, RT.07/RW.02
+-7.71853	110.76880	5	Sport	Gedung Serbaguna Jonggolan	Jonggolan Tiga Ponowaren Kec. Tawangsari
+-7.71873	110.70630	-24	Indomaret	Indomaret Temuwangi	Jl. Pedan-Cawas
+-7.71882	110.70629	22	Shop	AXOM Computer	Jalan Pedan-Cawas 2
+-7.71892	110.71609	56	Car and motorbike	HRC Garage	Klaten
+-7.71901	110.70627	17	Restaurant	Soto Pak Kliwir, Pojok Pasar Mangi	Pedan
+-7.71905	110.70619	40	Other places	Pasar Mangi Cawas	Klaten
+-7.71916	110.70602	32	Shop	Manto	Pasar Temuwangi Adegan No. 33, JL. Raya Pedan - Cawas, RT. 0
+-7.71969	110.70617	15	Government office	Kantor Desa Temuwangi	Jalan Pedan-Cawas
+-7.71971	110.76814	23	Sport	Embung Tangkissan Kali Mati Tawang sari Sukoharjo	Jl.Anggrek mas, Satu Tangkisan kabupaten Sukoharjo Jawa Teng
+-7.71988	110.76730	8	Travel	Turen, Jonggolan, Ponowaren, Tawangsari - Sukoharjo Makmur	Desa Turen, Jonggolan, Ponowaren, Tawangsari, Kabupaten Suko
+-7.72004	110.70580	7	Pharmacy	Apotek Aulia	Jl. Pedan-Cawas
+-7.72025	110.70545	34	Minimarket	Bangun Jati	8f8d8c8a24581ac
+-7.72025	110.76625	11	Restaurant	Bakmie Jowo Pak Sular	Turen, Jonggolan, Ponowaren, Tawangsari, Sukoharjo Makmur
+-7.72029	110.70561	7	Minimarket	Bento Cell	Jalan Pedan Cawas, Jombangrejo, Mandong, Trucuk, Klaten
+-7.72032	110.71143	68	Other places	Widodo Teknik AC	pedan
+-7.72053	110.70562	59	Beauty and barber	Orient Salon	Jl. Pedan-Cawas
+-7.72092	110.70544	26	Restaurant	Soto Rempah Yan	Pedan
+-7.72095	110.76305	51	Other places	Balai Desa Karangjoho	Karang Joho
+-7.72105	110.70549	3	Restaurant	Warung Lamongan Mangi	Jalan Pedan-Cawas KM 2 Kios Mandong
+-7.72193	110.70520	17	Restaurant	Soto Pak Kliwir, Pojok Pasar Mangi	Pedan
+-7.72197	110.70534	4	Shop	CV.Dadi Sempulur educatif toys	Jalan Pedan-Cawas 1
+-7.72212	110.76498	31	Restaurant	Kampoeng Tiwul Ndeso	Tanjungan, RT.1/RW.1
+-7.72244	110.70525	7	School	SD Negeri 2 Temuwangi	Jl. Pedan-Cawas No.km 3
+-7.72267	110.70610	39	Hotel	Sri Mulyono Family	Klaten
+-7.72294	110.78986	67	Other places	Griya Maheswara	Jetis, Keteguhan, Tawangsari
+-7.72297	110.71244	32	Mosque	Masjid At Taqwa Tempel	Tempel,Temuwangi, Pedan, JawaTengah
+-7.72299	110.71267	56	Car and motorbike	fioztech racing	tempel di dekat
+-7.72308	110.70477	1	Shop	Pusat Penjualan Plafon Pvc Temuwangi Klaten	Jl. Pedan-Cawas
+-7.72311	110.73541	24	Restaurant	Mie Jowo Lesehan Ringinputih Mas Suryo	Jl. Tawangsari-Pedan
+-7.72311	110.78854	72	Other places	Jalu Gracia All Services	Didiet No.1A, RT 003/010
+-7.72312	110.70483	14	Shop	Grosir Mainan Eti Jaya	Jl. Raya Pedan Cawas, dk. Jombangrejo, RT.01/RW.01, ds. Mand
+-7.72315	110.72531	45	Other places	UD Anugerah Sukma Abadi	Unnamed Road
+-7.72331	110.70492	52	Other places	GKJ Pedan	Pencil RT.10 RW.04 Bendo, Pedan
+-7.72353	110.71401	25	Shop	Niti Store	Klaten
+-7.72362	110.74194	37	Other places	Gunung Mojo	Klaten
+-7.72382	110.78692	20	Mosque	Masjid Nurul Huda	Dk. Jetis RT 02 RW 11 Ponowaren Tawangsari , Jalan Sukoharjo
+-7.72398	110.72940	39	Other places	Kali Beji	Klaten
+-7.72419	110.70453	37	Other places	msglowbeauty_klaten	AGEN MS GLOW KLATEN ORI, Wonorejo Temuwangi Pedan
+-7.72420	110.70452	11	Restaurant	Bebek Mbak Ning	Jl. Pedan-Cawas km.01, Pedan
+-7.72420	110.70452	53	Other places	Jazy Ben	Tempel, Temuwangi, Pedan
+-7.72436	110.79540	58	Other places	Bidan Ponirah	Jetis, RT.2/RW.6
+-7.72447	110.70057	22	Government office	Sasonoloyo Brojohanilo	Klaten
+-7.72464	110.70004	37	Other places	Evano Mebel Barat Makam Jonilo	Klaten
+-7.72488	110.76489	72	Other places	Masilo Farm	Dk. Kadipaten
+-7.72524	110.74016	66	Other places	Rizki Widya MakeUp	Pulorejo, Tambak, Karangdowo
+-7.72527	110.76479	44	Restaurant	Beternak Ayam	Sukoharjo Regency
+-7.72529	110.70428	35	Restaurant	Soto Ayam Kampung Mbah Parto ES	Jalan Pedan-Cawas
+-7.72547	110.71828	64	Other places	Muh Kacang	22/08, Glagah
+-7.72547	110.78599	28	Restaurant	Kukunuts	Jalan Dr Sutomo 21
+-7.72617	110.70403	2	Minimarket	Laba Laba Mart	Jl. Pedan-Cawas Baru
+-7.72628	110.70284	65	Car and motorbike	Mekanik Otodidak	Klaten
+-7.72652	110.70440	4	Shop	Kulo Klaten Store	Jalan Pedan-Cawas KM. 3 5. baru RT. 003 RW.004 Dusun 1
+-7.72671	110.79549	4	School	SMP Negeri 2 Tawangsari	SMP Negeri 2
+-7.72818	110.70462	5	Shop	Bengkel Kayu	Jl. Gombang Alas, RT.4 rw4/RW.Dusun 1
+-7.72826	110.75749	36	Shop	Toko Lima Belas	Sarimulyo
+-7.72851	110.78954	35	Mosque	Masjid Nurul Iman	Kateguhan, Tawangsari
+-7.72851	110.78954	35	Mosque	Masjid Nurul Umah	Jatimalang Kateguhan, Tawangsari
+-7.72852	110.78954	35	Mosque	Masjid Al Mutaqin	Tegal Sari Tangkisan, Tawangsari
+-7.72852	110.78954	37	Mosque	Masjid At Taqwa	Sirahan Pundung Rejo, Tawangsari
+-7.72852	110.78955	26	Mosque	Masjid Al Anhar	Tambakboyo, Tawangsari
+-7.72863	110.70543	31	Restaurant	Angkringan Kawit	Depan SMKK
+-7.72877	110.70380	23	Restaurant	Pasar Gombang	Klaten
+-7.72886	110.76259	37	School	SD Kedungjambal 04	Sukoharjo
+-7.72898	110.79932	10	School	SMK Tunas Bangsa Tawangsari	smk tunas bangsa, Jl. Dalangan-Tawangsari
+-7.72928	110.70818	20	Beauty and barber	Dermaloviabeauty	Gombang Alas RT 4/5, Gombang, Cawas
+-7.72933	110.75890	34	Shop	Servis HP dan Penjahit Bed Cover	Sukoharjo
+-7.72944	110.74887	41	Other places	Gunung Beluk	Klaten
+-7.72952	110.70632	18	Restaurant	Pasar Temuwangi	Temuwangi
+-7.72952	110.76192	32	Restaurant	Mie Ayam Echo	klaseman
+-7.72957	110.70667	4	Restaurant	Sanjaya Bakery	Jalan Raya Timur Pasar Pedan
+-7.72957	110.70668	14	Restaurant	Soto Kwali Mas Kliwir	Mandong, Temuwangi
+-7.72958	110.70396	24	Cafe	Basecamp Kopi Hitam	Klaten
+-7.72963	110.70301	9	Shop	TB. Sekawan	Sentul, Cawas
+-7.72964	110.79815	25	School	LPK Raffu Gakkou	Jl. Gelora 2 Mei, Tegalrejo, Kateguhan
+-7.72977	110.70657	7	Mosque	Masjid Al Firdaus	Gombang Cawas
+-7.72988	110.70316	4	Shop	CV. Firas Jaya	Jalan Pedan
+-7.73039	110.70760	31	Shop	Fadilla Mebel	Klaten
+-7.73055	110.70287	45	Other places	Jembatan 1	Jl. Pedan-Cawas
+-7.73064	110.78695	10	Government office	Majasto BUMI Sutawijaya	sutowijoyo
+-7.73095	110.79747	61	Travel	Praktis Jaya Tour & Travel	Utara MTs Muhammadiyah, Jl. Yoso Diningrat No. 71, Bangun As
+-7.73101	110.79778	32	Restaurant	Ayam Goreng Mbak Mul	Jl. Dalangan-Tawangsari
+-7.73110	110.79775	35	Restaurant	Sate Kambing Muda Mas Dwik	Sukoharjo
+-7.73116	110.70251	14	Government office	Gombang City	Gombang, Gombang, Cawas, Klaten
+-7.73116	110.70251	22	Travel	Jasa Angkut Dan Carteran "anton Klaten"	gombang rt2 rw 1 gombang cawas klaten
+-7.73116	110.70251	48	Other places	Balai Desa Gombang	Gombang RT01 RW01 Gombang, Cawas, Klaten
+-7.73118	110.71367	36	Other places	Niten Pogung Cawas Klaten	Jalan Raya Gombang Ngetan Trus
+-7.73120	110.79767	47	Other places	Nagamas Motor Tawangsari	Jalan Raya Tawangsari 1
+-7.73120	110.79767	7	Restaurant	IWAK KALI	Jalan Raya Tawangsari 1
+-7.73124	110.79721	45	Other places	MTs Muhammadiyah Tawangsari	Jl. Dalangan-Tawangsari
+-7.73131	110.71382	30	Car and motorbike	Konsep Mawoet Garage	Niten, RT.03/RW.01
+-7.73150	110.70635	34	Shop	Irwan Anekarya Cell	Dk. Gombang RT02 RW01, Ds. Gombang, Kecamatan Cawas
+-7.73163	110.70251	20	Shop	Atmajaya.mbl	Gombang RT 3 RW 1 Gombang Cawas Klaten
+-7.73169	110.79740	11	Restaurant	Keenan Cakery	Jl. Bangun Asri
+-7.73174	110.74278	53	Other places	Supplier Material Bangunan Pak Wanto	Klaten
+-7.73206	110.73761	21	School	TK Pertiwi Soka	Unnamed Road No.57464
+-7.73209	110.79803	48	Shop	Bumifa	Sukoharjo
+-7.73226	110.73321	43	Other places	Ajs audio Sound system	Jalan daleman karangdowo
+-7.73227	110.79725	11	Hospital	Klinik Destaradi	Jl. Dalangan-Tawangsari, RT.02/RW.02
+-7.73234	110.78961	46	Other places	Bubur Bayi Mas Pandu	Jetis Rt 2 Rw 11 Ponowaren , Tawangsari
+-7.73263	110.79736	6	Restaurant	Kifa Bakery Tawangsari	Jl. Dalangan-Tawangsari
+-7.73273	110.72048	8	School	SDN 1 Pogung	Jl. Apur
+-7.73275	110.79659	28	Beauty and barber	Melani Salon & Rias Pengantin	Jl. Dalangan-Tawangsari
+-7.73277	110.72289	20	Shop	Edy meubel	Klaten
+-7.73281	110.70196	32	Car and motorbike	She Qas AC	Jl. Pedan-Cawas
+-7.73292	110.75970	11	Restaurant	Sate Kambing Ponijo	Jl. Raya Pantura
+-7.73300	110.75727	59	Other places	Hartono Farm	Brebes
+-7.73308	110.76047	39	School	SD Negeri Kedungjambal	Sukoharjo
+-7.73310	110.79725	27	Restaurant	Mj Steak	Jalan Raya Tawangsari
+-7.73320	110.70811	21	School	SMP Negeri 2 Cawas	Klaten
+-7.73329	110.79558	20	Restaurant	Nana HR Tawangsari	Jalan Raya Tawangsari 1
+-7.73344	110.79658	31	Restaurant	Khanzamart	Sukoharjo
+-7.73361	110.79721	7	Shop	Istana Kado Ulya Tawangsari	Jl. Dalangan-Tawangsari
+-7.73362	110.79572	35	Restaurant	OKEKITA Frozen Food	Jl. Kateguhan
+-7.73362	110.79742	69	Other places	Arsyan Fuadi, S.Psi, CDMP	Jetis RT.02/06 Kateguhan Tawangsari
+-7.73366	110.71944	60	Other places	Nusa Tehnik	jalan Tembus Pogung Gede No.27
+-7.73372	110.70159	18	Minimarket	Industri Benang Dan Serbet Warno Lawe	Jalan Pedan-Cawas
+-7.73373	110.79580	28	Restaurant	Bakmi sby	Jl. Kateguhan
+-7.73381	110.79793	69	Other places	Duta bibit lele	Karangasem Rt 02/03
+-7.73383	110.70035	35	Other places	Evano Mebel Barat Makam Jonilo	Klaten
+-7.73392	110.70072	3	Shop	Yusyada mebel	Sajen,Rt:01/02, Trucuk, Klaten
+-7.73395	110.71797	53	Other places	Ragil Jaya Molen	Dawung
+-7.73396	110.79729	55	Car and motorbike	Bengkel Anto Motor	Jl. Dalangan-Tawangsari
+-7.73405	110.74035	53	Other places	Paguyuban Muda Wiyata	Kemuning Tumpukan Karangdowo klaten jawa tengah
+-7.73420	110.72404	25	Government office	Kantor Kepala Desa Pogung	Jalan Desa Pogung
+-7.73428	110.79543	28	Bank	BRI Unit Tawangsari	Jl. Patimura No.76
+-7.73432	110.76073	51	Other places	Lapangan Gelora muda	Jalan Kendeo Owner
+-7.73439	110.79716	69	Beauty and barber	Sarwopeni Barbershop	Sukoharjo
+-7.73459	110.79720	6	Pharmacy	Apotek Vinda	Jl. Dalangan-Tawangsari
+-7.73462	110.78503	54	Other places	Kolam Renang SEGER WARAS	Sukoharjo
+-7.73463	110.79368	28	Other places	Syamila Indonesia	Rejosari Rt.01/07 Kateguhan Tawangsari Sukoharjo
+-7.73464	110.70130	7	Shop	Izza Mebel Klaten	Jl. Pedan-Cawas pertigaan No.30 m
+-7.73470	110.79517	4	Shop	Grosir Daster Arifah	Jl. Kateguhan Ds, RT.01/RW.01
+-7.73474	110.70124	61	Other places	Contemporer interior	sajen trucuk, jln pedan cawas, klaten
+-7.73477	110.79492	49	Other places	PT Botryo Herba Bioteknologi	Jl. Kateguhan No.7
+-7.73479	110.79700	5	Restaurant	Soto Ibu Tawangsari	Jl. Dalangan-Tawangsari
+-7.73480	110.79711	3	Restaurant	Sate Kambing Muda Mbah Legi	Jalan Raya Tawangsari - Dalangan. Kateguhan Tawangsari
+-7.73484	110.79649	53	Other places	Pasar Burung	Sukoharjo
+-7.73491	110.70111	33	Shop	Putra Ragil Mebel	Klaten
+-7.73491	110.79695	39	Restaurant	AYAM BAKAR DAN GORENG Mas Didik	Jl Yos Sudarso Jl. Dalangan-Tawangsari
+-7.73499	110.79706	1	Car and motorbike	Putra Utama Motor	Jl. Dalangan-Tawangsari No.24
+-7.73511	110.79702	5	Bank	Bank Jateng Cabang Pembantu Tawangsari	Jl. Patimura No.20
+-7.73512	110.79695	14	Shop	Pusat Gadai Indonesia - Tawangsari	Jl. Patimura,Kelurahan Kateguhan
+-7.73516	110.79269	30	Clinic	Pasang Gigi Bp Sutikno	Jl. Patimura
+-7.73521	110.79340	54	Other places	Griya Quran Syamila	Rejosari, RT.1/RW.7
+-7.73522	110.70926	45	Shop	Agung Jati. UD	Gombangalas, Gombang
+-7.73524	110.79697	14	Sport	Toko Ria Sari Sport	Jalan Raya Tawangsari 1
+-7.73526	110.72243	28	Other places	MI Al Maarif Karangpakel	Tegalrejo, Karangpakel, Trucuk
+-7.73530	110.70821	39	Other places	Selepan Mbah Nomo Gombang	Jl. Parikesit, Gombang, Cawas
+-7.73533	110.79691	50	Other places	Brigit Biofarmaka Teknologi	Jalan Raya Tawangsari 1
+-7.73533	110.79691	70	Other places	Pusat Daster Premium - Tawangsari	Jalan Raya Tawangsari 1
+-7.73538	110.79693	45	Shop	Yuni olshop	Dan kedungombo dan tawangsari
+-7.73542	110.70090	37	Other places	Namco Games	Namco games, Jl. Pedan-Cawas No.km 100
+-7.73542	110.79610	5	Restaurant	Galeri Tembakau	Terminal Tawangsari, Kios 9
+-7.73552	110.79659	4	Restaurant	Tahu Kupat BIASANE(Pak MAN)	Jalan Patimura No.76, Tawangsari, Sukoharjo
+-7.73554	110.70094	3	Shop	Am Arta Mebel	Jl. Pedan-Cawas
+-7.73554	110.79633	44	Other places	Terminal Tawangsari	Tawangsari
+-7.73556	110.79539	7	Restaurant	Sahabat Kebab Tawangsari	Jl. Dalangan-Tawangsari
+-7.73556	110.79606	14	Shop	Psr Tawangsari	Sukoharjo
+-7.73559	110.74819	47	Other places	CV CAMAR Jual Sewa Scaffolding	Klaten
+-7.73564	110.79745	28	School	SD Negeri Kateguhan 1	Sukoharjo
+-7.73566	110.79527	7	Bank	Bank Mandiri Tawangsari	Jl. Pattimura Dukuh Kateguhan, RT 02 RW 01, Desa Ketaguhan
+-7.73570	110.79682	8	Restaurant	Angkringan Kopi Mbah Gareng	Jl. Dalangan-Tawangsari No.6
+-7.73571	110.79401	51	Other places	Tawangsari CCTV	Jln.Patimura,dua,Kateguhan,Kec.Tawangsari
+-7.73571	110.79568	9	Shop	Pasar Tawangsari	Jalan Raya Tawangsari
+-7.73574	110.79509	14	Restaurant	Family Cake and Bakery	Pasar Tawangsari
+-7.73575	110.79520	21	Restaurant	Jenang Dodol Mbh Wito	Jl. Raya Weru - Tawangsari
+-7.73585	110.79417	5	Restaurant	Toko Agung Putra	Jl. Patimura No.80
+-7.73589	110.79912	55	Other places	Jembatan Kedawung Jatimalang	Jl. Jatimalang Raya
+-7.73590	110.79030	43	Other places	XI Ips 3 Sman 1 Tawangsari	Kapten Patimura St
+-7.73591	110.79462	11	Hospital	Puskesmas Tawangsari	Jl. Patimura No.76
+-7.73600	110.79800	37	Restaurant	Jooker Deg Deg Degan Seblak	Tegalan, RT.1/RW.4
+-7.73602	110.79359	8	Restaurant	Mie Cobek Garasi	Rejosari, RT.01/RW.03
+-7.73603	110.79243	9	Bank	Kospin Syariah Sarana Aneka Jasa	Jl. Raya Weru - Tawangsari
+-7.73617	110.79285	43	Other places	Yamaha soloraya/plat AD	Jalan Jenderal Sudirman 74
+-7.73623	110.70058	26	Restaurant	mystory_trucuk.kltn1	Jalan Pedan-Cawas 5
+-7.73627	110.79668	11	Restaurant	Sate Kambing Mbah Min	depan Kantor, Jl. Yos Sudarso No.16
+-7.73636	110.79640	58	Car and motorbike	Planet Ban Yos Sudarso Kepatihan	Jalan Yos Sudarso 5
+-7.73637	110.74258	41	Other places	SD Negeri 1 Bogor, Cawas	Desa Bogor, Kecamatan Cawas
+-7.73643	110.79626	43	Other places	Puri Amanda	Lorog, Tawangsari, Sukoharjo
+-7.73670	110.78864	26	School	SD Negeri Kateguhan 02	Sukoharjo
+-7.73675	110.79690	33	Other places	KHITAN MODERN (Haryo Omah Sunat Tawangsari)	TEGALAN, RT.01/RW.04
+-7.73682	110.79452	2	School	SMP Negeri 1 Tawangsari	Jalan Pattimura 16
+-7.73684	110.79602	50	Other places	Ppkh Kecamatan Tawangsari	Sukoharjo
+-7.73692	110.78485	34	Other places	Sabar Baru Motor	Jalan Pattimura 105
+-7.73697	110.79629	11	Government office	Kantor Kecamatan Tawangsari	Jalan Yos Sudarso 17
+-7.73703	110.78744	9	Sport	Kolam PSM	Jalan Patimura 105
+-7.73707	110.78619	22	Restaurant	Soto Kedung Bejo	Jalan Pattimura
+-7.73718	110.78907	14	Shop	CV. Rimba Sentosa	Jalan Pattimura 144
+-7.73732	110.78555	47	Restaurant	Roti Bakar Khas Bandung Patimura	Jalan Pattimura 24
+-7.73737	110.78499	31	Other places	BPR Artha Sari Sentosa	Jalan Pattimura 24
+-7.73737	110.78499	36	Other places	Mentari Photo & Digital Printing	Jalan Pattimura 66
+-7.73744	110.78351	70	Other places	D'tamto Agency	Tawangsari
+-7.73744	110.78351	71	Car and motorbike	Linda putra utama motor	tawangsari
+-7.73744	110.79537	40	Shop	HOKI CELL	Sukoharjo
+-7.73746	110.78165	47	Other places	Smanta	Jalan Pattimura 105
+-7.73753	110.70053	68	Other places	Ota Indonesia PT	Jalan Makam Ki Ronggowarsito Km 0,5
+-7.73760	110.70057	28	Hospital	Klinik Kecantikan Alida	Klaten
+-7.73774	110.72442	33	Mosque	Masjid Al Ihsan	Klaten
+-7.73774	110.76891	25	Mosque	Masjid Al Furqon NuriCik	JALAN.KENDEO OWNER
+-7.73777	110.75638	37	Other places	Gunung Pencit	Sukoharjo
+-7.73784	110.79310	47	Cafe	Angkringan Maharesi	Sukoharjo
+-7.73793	110.79627	9	Shop	Danar Fashion	Jl. Yos Sudarso No.51
+-7.73803	110.79599	38	Other places	Polsek Tawangsari	Jl. Yos Sudarso No.33
+-7.73804	110.79419	49	Other places	MIT Al Mabrur	Sukoharjo
+-7.73805	110.70043	58	Car and motorbike	Bengkel Patra Motor	Jl. Pedan-Cawas
+-7.73828	110.75772	28	Restaurant	Jarum Kedungjambal	Sukoharjo
+-7.73830	110.77374	31	Other places	Grogol Grajegan Tawangsari Sukoharjo	Jalan Kendeo 03, Satu, Grajegan, Tawangsari, Kabupaten Sukoh
+-7.73830	110.77374	63	Other places	Terbaik	Jalan kendeo 01 Grajegan tawangsari sukoharjo
+-7.73830	110.77374	7	Restaurant	D'SayurSegar	Jl.kendeo 01, Satu, Grajegan, Kec. Tawangsari, Kabupaten Suk
+-7.73831	110.79617	39	Shop	Deja Vu Computer Solution	Jl. Yos Sudarso No.54
+-7.73833	110.77508	17	Government office	Kantor Kelurahan Desa Grajegan	Jalan Pattimura 95
+-7.73836	110.74153	33	Restaurant	Soto Pak Ripto Posis	Jl. Raya Karangdowo Posis
+-7.73836	110.77432	30	Shop	Speaker Quran Al-Hafidz	Pomahan Rt 02 Rw 03 Grajegan Tawangsari
+-7.73837	110.77429	40	Shop	Jemuran Dinding Lipat	Jl. Raya Weru - Tawangsari Dk. Pomahan, RT.02/RW.03
+-7.73838	110.77433	27	Shop	Agen Grosir Kaos 4D Elveta	Jalan Pattimura
+-7.73838	110.77804	3	School	SD Negeri LOROG 02	Jl. Bulu - Tawangsari
+-7.73838	110.77804	40	Shop	Bricia Label	Purworejo rt 4 rw 3 lorog tawangsari
+-7.73840	110.70033	8	Cafe	Angkringan Pak Lombo	Jl. Pedan-Cawas No.km, RT.3.5/RW.01
+-7.73846	110.77523	33	Government office	Pendopo Deso Grajegan	Jl. Patimura
+-7.73847	110.74181	8	Restaurant	Soto Bu Lis Posis	Jl. Tawangsari-Pedan
+-7.73848	110.77680	26	Restaurant	Angkringan Toyib Grajegan	Grajegan, Tawangsari
+-7.73865	110.77794	29	Shop	Toko kevin tawangsari	Sukoharjo
+-7.73865	110.77794	41	Car and motorbike	Sido Jaya Motor	tengklik-tawangsari
+-7.73865	110.77794	44	Other places	Sregang Ponowaren Rt001 Rw006	Sukoharjo
+-7.73865	110.77794	6	Restaurant	IwakKali	Jl. Banmati - Tawangsari, Kwaron, Kateguhan, Tawangsari
+-7.73865	110.77794	6	Travel	Gubuk watugede	Jln tawangsari-bulu
+-7.73867	110.77342	54	Other places	Ragil jaya steel	Ngadipiro rt 03/03
+-7.73878	110.71497	9	School	SDN 3 Gombang	Jalan Cawas
+-7.73902	110.79563	35	Government office	Kantor Kepala Desa Lorog	Sukoharjo
+-7.73904	110.79597	55	Other places	Prapatan Tawangsari	Katehuan
+-7.73918	110.77396	39	School	Mitq Al Fithrah Tawangsari	Sukoharjo
+-7.73952	110.70048	28	Restaurant	Seafood Kurnia Rasa	Jalan Pedan - Cawas, Mlese
+-7.73953	110.76762	35	Other places	RA T Al Fithrah Grajegan	Jalan Raya Tawangsari 5
+-7.73955	110.75849	43	School	SD Kedungjambal 03	Pendem, RT.03/RW.07
+-7.73962	110.72343	14	Mosque	Masjid Muh. Kabli	tegal pogung
+-7.73967	110.76713	42	Other places	Kantor Pejuang Baik Indonesia	Kantor Pejuang Baik Indonesia
+-7.73979	110.76708	2	School	Ponpes Tahfidz and IT Darul Fithrah	Jalan Raya Tawangsari 5
+-7.73987	110.72395	39	Car and motorbike	Serdadu Garage	tlingsing
+-7.73995	110.79566	19	Restaurant	Bakso Pak Kumis	Tawangsari
+-7.73998	110.76991	14	Shop	Sekolah smp 4 tawangsari	grajegan
+-7.74016	110.79565	18	Mosque	Masjid. Almukmin Gupakan Ĺorog Tawangsari	Gupakan Lorog Tawngsari
+-7.74018	110.76733	37	Restaurant	Donat Cinta	Sukoharjo
+-7.74030	110.79586	31	Restaurant	Warung Bakmi Jowo P. Naryo Basuki	Sukoharjo
+-7.74033	110.79577	38	Other places	Laundry karpet soloraya	7Q5W+W8V, Jl. Dalangan-Tawangsari, Tiga, Lorog, Kec. Tawangs
+-7.74057	110.72027	38	Mosque	Masjid Assalam	Unnamed Road
+-7.74067	110.75861	8	Restaurant	Tahu kupat Kino	Pendem, RT. 18, Kedungjambal, Tawangsari
+-7.74070	110.79807	25	Shop	Herbal Nasa Tawangsari	Tompe rt 04
+-7.74097	110.72911	26	Mosque	Masjid Al Ikhlas	Masjid Al Ikhlas Sidomulyo Wetan
+-7.74113	110.79567	27	Bank	BMT Annur	Sukoharjo
+-7.74122	110.79542	49	Beauty and barber	Ode Salon	Jl. Dalangan-Tawangsari No.87
+-7.74167	110.76860	36	Other places	Bukit Pegat	Sukoharjo
+-7.74179	110.77163	29	School	SD Negeri Grajegan 2	Sukoharjo
+-7.74201	110.75996	8	Restaurant	Bakso Pawes	Pendem, Kedungjambal, Tawangsari
+-7.74248	110.76432	14	Shop	PulsaSeluler.com	Jl. Sutowijoyo, Dua, Majasto
+-7.74305	110.77637	35	Other places	Bukit Watujaran	Sukoharjo
+-7.74325	110.75652	9	Restaurant	Arrazi Store	Jarum, RT.01/RW.10
+-7.74328	110.75648	14	Restaurant	Dapur Arrazi	Jarum 01/10
+-7.74362	110.79578	13	Restaurant	Gubuk Watugede	Sukoharjo
+-7.74369	110.77626	60	Other places	Tawangsari Hunter Area	Sukoharjo
+-7.74376	110.70132	53	Other places	Desa wisata kreatif	Jalan Parikesit 1
+-7.74384	110.72113	6	Mosque	Masjid Al Magfiroh	Unnamed Road
+-7.74420	110.72324	7	Mosque	Masjid Arrohman Nurul Huda	Dk. Tegalrejo Desa
+-7.74422	110.75967	12	Restaurant	Pasar Prengkel	Prengkel, Kedungjambal, Tawangsari
+-7.74446	110.76984	42	Restaurant	Tahu Kupat Pak Ratno	Sukoharjo
+-7.74448	110.73718	2	School	Sekolah sunnah Al falah Cawas klaten	Sekolah Sunnah Al Falah Cawas Klaten
+-7.74471	110.75832	69	Other places	Putra Sentono	Unnamed Road
+-7.74480	110.73876	29	Health	Abdusyafi Klaten	Girimarto, Jl. Karangdowo - Cawas, RT.22/RW.05
+-7.74498	110.76015	71	Other places	Sahabat Pak Sri	Kedung Jambal
+-7.74499	110.70947	28	Mosque	Masjid Al Ikhlas Gabahan Gede	Klaten
+-7.74500	110.75887	37	Other places	Bukit Prengkel	Sukoharjo
+-7.74558	110.71246	10	Shop	Indra Jati Furniture	Jl. Mlese-Cawas
+-7.74559	110.76831	28	School	Sdn Kateguhan 02	Sukoharjo
+-7.74567	110.71226	54	Other places	Robi Mebel	Jalan Pedan-Cawas 2
+-7.74600	110.76810	58	Other places	MIM Ngadirejo	Sukoharjo
+-7.74622	110.71736	33	Government office	Kuburan Tegal Dalem	Klaten
+-7.74629	110.73818	49	Mosque	Masjid Muhammad Kabli	Dk Tegal pogong, Desa tlingsing, Kecamatan cawas
+-7.74641	110.72532	68	Other places	Madrasah Tsanawiyah Negeri Cawas	Jalan Bawak
+-7.74645	110.76966	14	Restaurant	Perempatan Mie Ayam Jamur Mas Ganang	sumberan watubonang
+-7.74651	110.79242	7	Mosque	Masjid Amaliyah	Lorog, Tawangsari, Dua, Lorog
+-7.74688	110.77802	35	Other places	Antok Motor	Unnamed Road
+-7.74705	110.73806	27	Government office	Dk.Sidomulyo Wetan Tlingsing Cawas Klaten	tlingsing
+-7.74736	110.79657	13	Minimarket	R2 Catshop	Jalan Raya Lorog
+-7.74763	110.76472	2	Gas station	SPBU	Sukoharjo
+-7.74774	110.76469	0	Gas station	pom bensin tengklik	Sukoharjo
+-7.74778	110.78813	28	Restaurant	Karangpung Lorog	Sukoharjo
+-7.74808	110.76485	14	Restaurant	Angkringan Prapatan Tengklik	Jalan Raya Weru - Tawangsari
+-7.74827	110.75884	7	Mosque	Masjid Usman Bin Affan	Unnamed Rd
+-7.74837	110.79683	50	Other places	Tiga Putra suplier material	Langkap, Jl. Tawangsari-Bulu No.Km. 02, Lorog, Kec. Tawangsa
+-7.74889	110.71626	31	Other places	SMPPK Tahfizhul Qur'an Muhammadiyah Cawas	Klaten
+-7.74889	110.76463	26	Shop	New Murah Berkah	Sukoharjo
+-7.74907	110.76011	69	Travel	SUTA TRANS	RT.01/RW.03
+-7.74914	110.76440	27	Restaurant	Soto Seger Pak Arjo	Jalan Pattimura
+-7.74930	110.75966	46	Hotel	Rumah masron	RT.01/RW.03
+-7.74934	110.76423	19	Restaurant	Ayam Goreng Mbah Karto Tembel	Jl. Raya Weru - Tawangsari
+-7.74937	110.72754	34	Shop	ARV Clothing House	turunan
+-7.74961	110.74390	38	Shop	Icha Lurik Atbm	titang
+-7.74979	110.76751	40	Mosque	Masjid Nur Hikmah	Sukoharjo
+-7.75040	110.74383	29	Mosque	Masjid al-Ikhlas	Klaten
+-7.75079	110.79892	34	Minimarket	Haka Net	Langkap Rt 02/I, Tawangsari, Sukoharjo
+-7.75081	110.79685	43	Restaurant	Baso Anda	Langkap, RT.03/RW.01
+-7.75092	110.72101	67	Other places	Jaya Store	Klaten
+-7.75101	110.71309	56	Other places	Joglo Bagus Amartha	Klaten
+-7.75109	110.71334	45	Mosque	Musholla Al-Amiin Bororejo, Baran, Cawas, Klaten	Klaten
+-7.75120	110.79961	45	Other places	Sirahan	Sukoharjo
+-7.75135	110.70772	36	Other places	Rumah Quran Insan Karima 7 Masjid At Taqwa Bororejo-Baran	Dukuh Bororejo, Desa Baran, Kecamatan Cawas, Kabupaten Klate
+-7.75143	110.76224	53	Travel	Taruwongso	Jalan Raya Tawangsari 5
+-7.75143	110.76224	71	Other places	Yuji Decoration	Jalan Raya Tawangsari 5
+-7.75146	110.72635	4	Park	PARK Boto Japanan	Unnamed Road
+-7.75150	110.73448	1	Gas station	SPBU Cawas	Jalan Pedan-Cawas 1
+-7.75178	110.73914	53	Other places	Distributor Nasa Cawas	Japanan, Cawas
+-7.75189	110.75938	14	Restaurant	Warung Wito Joyo	Watubonang Rt 03/03,Tawangsari,Sukoharjo
+-7.75253	110.77287	29	Restaurant	Bakmi Dul Dalan	Sukoharjo
+-7.75261	110.70509	58	Other places	UD.Taruno Group	Unnamed Road
+-7.75278	110.76114	30	Other places	Nurtri CELL	Jalan Raya Tawangsari 5
+-7.75283	110.79742	36	Government office	Tpu Semutan	Sukoharjo
+-7.75304	110.71277	36	Mosque	Masjid At-Taqwa Bororejo	Unnamed Road
+-7.75318	110.71304	39	Other places	Stokist Milagros Cawas Wijiyati	Nor RT001/RW001, Baran, Cawas, Klaten, Jawa Tengah
+-7.75319	110.76144	38	Shop	Vefaloka	Jl. Pattimura, Tawang, Kec. Weru, Kabupaten Sukoharjo, Jawa
+-7.75320	110.76112	9	School	Madrasah Tsanawiyah Muhammadiyah	Jalan Tawangsari, Jembangan, Jetis Wetan, Pedan
+-7.75343	110.77440	43	Mosque	Masjid At Taubah	Tengklik
+-7.75348	110.74460	71	Other places	Haznu Art Contruction	Unnamed Road
+-7.75386	110.71883	33	Restaurant	Soto Ayam Kampung Pasar Pedan	Pasar Pedan
+-7.75463	110.76015	25	Restaurant	Ghowa Snack and Cookies	Jalan Tawangsari - Weru
+-7.75472	110.76637	36	Other places	Gunung Torowongso	Sukoharjo
+-7.75474	110.78712	4	Restaurant	Bale Steak and Resto Banaran	Pundungrejo Kel., Tawangsari, Sukoharjo, Indonesia
+-7.75478	110.72840	25	School	SMP Negeri 3 Cawas	Jl. Karangdowo - Cawas
+-7.75488	110.75992	28	Restaurant	Ayam Kampung Goreng Mbah Karto Tembel	jl. raya weru - tawangsari, tengklik, watubonang, tawangsarj
+-7.75537	110.72819	17	Hospital	Puskesmas Cawas 2	Walikukun
+-7.75568	110.73049	40	Other places	cahaya sangkar klaten	walikukun No.08/04
+-7.75577	110.70862	32	Mosque	Mushola Al Ikhlas Tlukan	Klaten
+-7.75583	110.74055	37	Other places	Kali Dengkeng (vattendrag i Indonesien, lat -7,76, long 110,74)	Sukoharjo
+-7.75590	110.75255	33	Travel	Jogyakarta (Jawa Tengah)	Sukoharjo Regency
+-7.75593	110.79671	14	Mosque	Masjid Al-Fatah	Pundungrejo
+-7.75610	110.75919	11	Shop	Jilbabku	Jl. Raya Weru - Tawangsari
+-7.75664	110.79839	39	Other places	Kantor Kelurahan Pundungrejo	Pundungrejo
+-7.75674	110.75468	39	Other places	BRI Unit WERU ManTaB	Jl. Beringin Tawang RT. 001 / RW. 001 Tawang Weru
+-7.75711	110.72232	51	Other places	Jembatan Pelangi	gunden
+-7.75750	110.77699	34	Other places	KRC - Jasa Foto dan Video Shooting Pernikahan	Candi, RT.05/RW.10, Ngreco, Weru
+-7.75752	110.75928	34	Shop	Pasifik Satelit Nusantara	JL. Kapten Patimura, No. 9, RT 20/01
+-7.75756	110.79825	52	Other places	Tugu Jomblo	Sukoharjo
+-7.75774	110.75962	8	Bank	BMT Khasanah Tawang	Jl. Patimura No.50
+-7.75801	110.78704	30	Shop	Yaho Celluler	Wonogiri - Klaten Rd
+-7.75804	110.75941	15	Cafe	D'past Cafe	Jalan Kapten Pattimura
+-7.75817	110.78297	29	Restaurant	Warung Hik Kalimangir	kalimangir
+-7.75828	110.76642	46	Other places	Bengkel Las Nauf Jaya Stell 081215960545	krebet, tawang, weru, sukoharjo
+-7.75873	110.76188	6	Restaurant	Rumah Makan Thiwul Ala Kampung Bu Jeki	Dk. Tawangrejo RT 03 RW 05 Ngreco Weru Sukoharjo
+-7.75886	110.75700	35	Other places	Smks Iptek Weru Sukoharjo	Sukoharjo
+-7.75899	110.75980	33	Other places	JNE Weru Agen Lubna	Jl. Patimura
+-7.75902	110.75833	14	Bank	Agen Brilink Widodo Weru	Jl. Beringin Tawang RT 001 RW 001,Tawang,Weru,Sukoharjo
+-7.75913	110.77535	24	Attraction	Tugu Candi	Sukoharjo
+-7.75932	110.75884	27	Other places	Puskesmas Weru	Jl. Beringin No.9
+-7.75939	110.76006	27	Government office	Kantor Kecamatan Weru	Ngreco, Weru
+-7.75965	110.75991	38	Shop	Tb Moro Seneng Weru	Jl. Raya Weru - Tawangsari
+-7.75974	110.77575	38	Other places	SDN Ngreco 02 Kecamatan Weru	Sukoharjo
+-7.75978	110.72715	26	Government office	Kantor Desa Balak Cawas Klaten	Jalan Karangdowo-Cawas
+-7.75994	110.72728	41	Mosque	Mushola Balai Desa Balak	Klaten
+-7.76040	110.71394	26	Shop	Hapsari Klaten	57463, Klaten, Indonesia
+-7.76069	110.70041	31	Shop	TANI KREASI / Tak Di Sangka Bonsai	Jl. Toprayan No.03/07
+-7.76195	110.76722	40	Other places	Kali Sidowayah (vattendrag i Indonesien, Jawa Tengah)	Sukoharjo
+-7.76205	110.75957	43	Other places	Lapangan Ngreco	Sukoharjo
+-7.76215	110.78716	14	Church	Gpdi Tawangsari	Pundungrejo
+-7.76241	110.78542	27	Other places	Ponpes Tahfidz Al Himmah	Ngreco, Weru, Sukoharjo
+-7.76243	110.76881	5	Mosque	Masjid Annur	Sidowayan, Ngreco, Weru, Sidowayah, Ngreco
+-7.76244	110.76843	29	School	Lembaga Kursus Dan Pelatihan Kusuma	Sukoharjo
+-7.76289	110.75980	5	Government office	Balai Desa Ngreco	Ngreco Weru
+-7.76296	110.76886	29	Mosque	Masjid Al Ishlah	Gemawangi, Ngreco, Weru, Sidowayah, Ngreco
+-7.76306	110.70044	63	Beauty and barber	Damar Salon	Jl. Cawas-Weru No.Km 1
+-7.76316	110.70198	47	Other places	Koperasi Tani Pangan Lestari - KTPL	Joglo Sunyoto Jl. Cawas-Karangdowo KM1, Desa Cawas, Kec. Caw
+-7.76352	110.75961	32	Sport	Agen Pengiriman Barang dan Dokumen TIKI WERU	jl Pattimura dk jlumbang, selatan balai desa Ngreco, Weru, S
+-7.76400	110.70562	7	Shop	Ayu Perkakas	Jl. Cawas-Weru No.km 1
+-7.76402	110.76070	23	Shop	Akw.panda	Sukoharjo
+-7.76413	110.70638	57	Other places	SMK Muhammadiyah Cawas	Barepan
+-7.76421	110.70152	31	School	SMK Karya Teladan	JL. CAWAS - PAKISAN
+-7.76461	110.73300	8	Mosque	Masjid AT TAQWA Dukuhan	Dukuhan, RT.01/RW.03
+-7.76469	110.70701	24	Restaurant	Steak Plengeh Cawas	Jl. Cawas-Weru
+-7.76475	110.72258	10	Restaurant	SSS Resto & Bakery	Jalan Sawah 6
+-7.76478	110.76087	55	Other places	SMP Negeri 2 Tawangsari	Jalan Tawangsari Kateguhan
+-7.76496	110.70786	32	Shop	Berlian Fashion	Sepi
+-7.76530	110.71595	15	Mosque	Masjid Baiturrohman	Dayan Mireng
+-7.76538	110.70619	16	Shop	Gubuk Kembang Klaten	Jl. Cawas-Weru
+-7.76565	110.76635	39	Mosque	Masjid Nurul Jannah Ngreco	Sukoharjo
+-7.76582	110.75916	22	Restaurant	Mie Ayam dan Bakso Pak Sabar	Jl. Raya Weru - Tawangsari
+-7.76585	110.70632	21	Mosque	Masjid Sunan Kalijaga	Klaten
+-7.76602	110.75838	26	Hospital	Klinik Utama Raharja	Sukoharjo
+-7.76606	110.74632	70	Other places	SMP Negeri 1 Weru	Jalan Weru
+-7.76607	110.71260	19	Restaurant	Rumah Makan Mbah Sunar	Jl. Karangdowo - Cawas No.Km.2
+-7.76612	110.71203	2	Restaurant	Warung Makan & Pemancingan Mas Ghani	Jl. Cawas-Weru
+-7.76612	110.71203	6	Restaurant	Pemancingan Mas Ghani	Jl. Cawas-Weru
+-7.76625	110.71812	35	Shop	Respect Auto Car	Klaten
+-7.76625	110.76254	10	School	Ma'had Aly Qoryatul Qur'an Putri	babadan karangmojo
+-7.76639	110.75938	41	Other places	SMP Negeri 1 WERU	Weru
+-7.76653	110.75922	6	Minimarket	Takimart	Jl. Raya Weru - Tawangsari
+-7.76678	110.71383	56	Other places	Joglo Marcell	Jl. Cawas-Weru No.Km 2
+-7.76705	110.71427	27	Other places	MTs Negeri 5 Klaten	Jl. Temas, Bawak
+-7.76705	110.71427	53	Other places	BPP Kecamatan Cawas	Cawas
+-7.76705	110.71427	7	Shop	Ava Cell dan Komputer	Gowangsan, Bawak, Cawas, Klaten
+-7.76719	110.71464	52	Other places	Tabulampot Klaten & Sukoharjo	Utara Toko Jodo Jaya (Posis) \nJl. Karangdowo - Tawangsari
+-7.76749	110.74401	15	Hotel	Dayu Tawang Weru Sukoharjo	Dayu Tawang Weru
+-7.76777	110.73009	44	Shop	Lurik Pangestu	Panggang, RT.02/RW.02
+-7.76802	110.76024	30	Cafe	Anteiku Kopi	Sigrojog
+-7.76879	110.76250	23	Mosque	Masjid Ar-Rohmah	Gabeng, Ngreco, Weru
+-7.76888	110.77403	30	Restaurant	Omah Tiwul Bunga Ayu	Ngrawan RT : 4 RW : 8
+-7.76915	110.74030	23	Restaurant	RM Lohjinawi	Sukoharjo
+-7.76955	110.76724	4	Restaurant	Rumah Makan Thiwul Ala Kampung Bu Jeki	Dk. Tawangrejo RT 03 RW 05 Ngreco Weru Sukoharjo
+-7.77007	110.70006	32	Car and motorbike	Samudra Auto Clinic 86	Klaten
+-7.77022	110.73494	23	Health	Griya Bekam Weru	Jalan Tegal Sari 7
+-7.77022	110.73494	30	Travel	Zulfa Tour & Travel Mmbc	Jalan Raya Cawas-Tawang Dk. Dukuh Rt. 02 Rw 04 Tegalsari kec
+-7.77034	110.72510	-22	Gas station	Pertamini Etan Tapan	Gg. Kagokan
+-7.77064	110.71316	21	Park	Taman Budirejo Pakisan	Budirejo Pakisan Cawas
+-7.77079	110.73258	53	Other places	Studio Musik Windfall	Sukoharjo
+-7.77116	110.76337	16	School	SMP Negeri 1 Weru	Jl. Kapten Pattimura No.3, Ds
+-7.77138	110.72679	23	Minimarket	PG Rizki Fajar	Dk. Sorobojan, RT.03/RW.08
+-7.77160	110.78266	40	Other places	Lentera Guppy	Dukuh Semak RT 02 RW 06, Karangmojo, Weru
+-7.77187	110.70277	30	Mosque	Masjid Jami' Taqwa	Jalan Rawa Lele 4
+-7.77210	110.70036	36	Shop	Putra Idial Electronics	Jalan Tembus, Jagalan, Barepan
+-7.77215	110.70013	18	Restaurant	Pojok Santai Enak	jalan tembus barepan, kalimangu, tugu
+-7.77252	110.78621	16	Hotel	Evergreen Bonsai	semak rt:03/07
+-7.77284	110.75876	27	Mosque	Masjid Ar Rahmah	Kersan Rt 002 Rw 005
+-7.77284	110.76343	7	Sport	Putra Fitness and Aerobic Centre Weru	Sukoharjo
+-7.77285	110.75094	42	Shop	Hijab Shop Solo	kandren, RT./rw/RW.01/01
+-7.77321	110.77862	27	Sport	Karang Mojo Weru	Sukoharjo
+-7.77378	110.76451	10	School	Ma'had Aly Qoryatul Qur'an Putri	babadan karangmojo
+-7.77419	110.76180	12	Car and motorbike	Jetis Karakan Weru Sukoharjo	Dk.jetis desa.karakan kec.Weru
+-7.77419	110.76180	16	Shop	Klitikan Oenthel Antique Shop Iwan Kitaroew Noemany	Sukoharjo
+-7.77419	110.76180	48	Other places	Yayasan Waladun Sholihun	Sukoharjo
+-7.77471	110.70681	34	Other places	Pondok Kelinci Cawas	Jl. Jambakan
+-7.77514	110.72000	23	Government office	Makam Eyang Bayontani	Klaten
+-7.77559	110.78626	17	Hotel	Semak,, Karangmojo	Semak Karangmojo
+-7.77586	110.72601	33	Mosque	Mushola Almukmin Kresan	Kresan 02/07
+-7.77640	110.71546	24	Mosque	Masjid Baitus Syukur Klegen	dukuh Klegen No.57463
+-7.77640	110.72334	41	Other places	Mobil Wisata Yogyakarta	Sribit Rt02 Rw11 Sendangtirto
+-7.77649	110.72352	45	Travel	Garage Konco Dolan Tourist	Jl Sidorejo No.57463
+-7.77664	110.77203	42	Car and motorbike	Honda ne karangmojo	karangmojo
+-7.77698	110.76611	5	School	PPTQ Qoryatul Qur'an Putri	Weru
+-7.77715	110.72470	31	Mosque	Masjid Nurul Iman Nambangan	Nambangan, RT.02/RW.05
+-7.77721	110.72334	10	Shop	Pengrajin Genteng	sidorejo, RT.001/RW.005
+-7.77729	110.77349	5	Shop	Kulaku	Jl. Patimura
+-7.77741	110.76275	25	Restaurant	Angkringan Pak Man	Babadan
+-7.77746	110.73546	34	School	SD Tegalsari 3	bugel
+-7.77753	110.77422	13	Government office	Kantor Desa Karangmojo	Jl. Raya No.Km.03 Ds
+-7.77767	110.77495	56	Beauty and barber	ND Barbershop	Jl. Patimura
+-7.77846	110.70398	18	Restaurant	Ayam Geprek Mande Cawas	Jalan Belakang SMP 5
+-7.77865	110.70145	28	Cafe	Kromo coffee	Tembus Barepan, Tugu Kidul, Tugu, Kec. Cawas, Kabupaten Klat
+-7.77865	110.72426	37	Shop	Genteng Sokka Djaya	Unnamed Road
+-7.77878	110.72653	10	Mosque	Mushola Nur Rochim Nambangan	Unnamed Road
+-7.78287	110.77916	9	Government office	SMA Negeri 1 Wonogiri	
+-7.78333	110.76700	31	Other places	SDN Banyubening III	gunungsari, bejiharjo
+-7.78333	110.76700	48	Other places	Mentari salon	sumberkidul ,ponjong,ponjong gunungkidul
+-7.78335	110.73837	22	School	TK Al Islam 15 Turen	Sukoharjo
+-7.78342	110.70562	68	Other places	Saestu Teknik	Nglengkong Nanggulan Cawas
+-7.78365	110.70559	23	School	SD Negeri 2 Nanggulan	Klaten
+-7.78418	110.77520	5	Restaurant	Angkringan Ben Ayem	Jl. Gn. Butak
+-7.78424	110.70290	9	Mosque	Masjid Al-Muhtadin	Jl. Tembus Barepan
+-7.78445	110.70389	33	Other places	Joglo Sholawat	Jl. Tembus Barepan
+-7.78454	110.70496	3	Health	Klinik Pratama Harapan Sehat	Klaten
+-7.78495	110.75831	48	Car and motorbike	Taviprint	Krajan RT.03/RW.12, Krajan, Weru
+-7.78585	110.74368	56	Other places	Balai Desa Karakan	Sukoharjo
+-7.78596	110.76794	44	Restaurant	Kurnia Aqiqoh	Jl. Dukuhan
+-7.78641	110.76608	45	Other places	SDIT Waladun Sholihun	Sukoharjo
+-7.78680	110.71309	42	Restaurant	Rumah Makan Bu Tin Aneka Masakan Kesukaanku	Jalan Raya Tegal
+-7.78706	110.70921	16	Government office	Balai Desa Nanggulan	Dusun II Nanggulan Cawas
+-7.78718	110.77470	34	Hospital	Klinik Bersalin Permata Hati	Sukoharjo
+-7.78738	110.74543	28	School	SD Negeri 1 Karakan	Sukoharjo
+-7.78888	110.71581	22	Shop	Koepoe Djaya Genteng& Material	jln. Nambangan
+-7.78888	110.71581	24	Shop	Idris Islamic Store - IIS	Jalan Gang Merpati Ngruki 3
+-7.78888	110.71581	26	Other places	MI Negeri 5 Sukoharjo	Jl. Watukelir Cawas Grogol Weru
+-7.78888	110.71581	43	Other places	Galeri Blangkon	Talang RT01/RW01, Sudimoro, Teras
+-7.78895	110.71577	10	Shop	Momlist Soul Studio	Pabrik, Pondok, Grogol, Sukoharjo, Jawa Tengah
+-7.78920	110.77469	33	Other places	Gudang goib sukoharjo	Jalan Raya Watu Kelir 3
+-7.78963	110.71251	7	Restaurant	RM Prasmanan dan Soto Bu Edi	Jl. Semin-Cawas
+-7.78974	110.77453	32	Restaurant	Sri Rejeki	ngepung 04/03
+-7.78994	110.77449	9	Restaurant	Sate Kambing "MBOK SRI "	watu kelir solo km1
+-7.79034	110.71252	24	Mosque	Masjid Sunan Kalijaga	Bulu, RW.001
+-7.79068	110.72987	16	Indomaret	Indomarco Prismatama	Jalan Raya Watukelir, RT. 03, RW. 06, Jatingarang, Weru
+-7.79077	110.72318	24	Government office	Balai Desa Grogol Weru Sukoharjo	Sukoharjo
+-7.79088	110.70434	28	Mosque	Masjid di Klaten	Jl Sunan Bonang
+-7.79106	110.71241	42	Other places	Gedhong Panimbal Art	Jembangan Rt 01 Rw 06 Plosowangi Cawas
+-7.79115	110.75169	48	Other places	Gedung Dakwah Muhammadiyah Weru	Ds. Kalisige, Ds. Karakan, Kec. Weru
+-7.79128	110.71210	39	Other places	Nay's Home Spa	Jentir
+-7.79161	110.77300	8	Shop	Yon Klasik	Bunder, RT.03/RW.03
+-7.79177	110.75413	7	Minimarket	Toserba Phin-Phin	Turen Brumbung Karakan Weru Rt 2/8
+-7.79184	110.72340	51	Other places	Bengkel Dekorasi dan Studio Foto	Jl.Watukelir-Cawas
+-7.79194	110.71000	39	Other places	Kali Banyuaanyep	Klaten
+-7.79269	110.72612	52	Other places	Desa Gedongan, Baki, Sukoharjo	Sukoharjo
+-7.79275	110.75782	39	Beauty and barber	Potong Rambut Den Bagus	Kedungaron RT 02/05, Karanganyar, Weru, Sukoharjo
+-7.79282	110.71289	9	Cafe	Omeed Coffee	Klaten
+-7.79286	110.72857	25	Shop	Wuwung Seng Logam Jaya	karang tengah rt03 rw01
+-7.79305	110.72892	27	Shop	085 868 008 686, Jual Wuwung Seng Solo	desa karangtengah rt06/07 kec.weru kab. sukoharjo
+-7.79305	110.72892	53	Other places	Samudra AUDIO SOUND System	JALAN TEMBUS KARANGTENGAH-TEGALSARI KM 1, WERU
+-7.79326	110.71174	5	Mosque	Masjid Krangkungan	Jl. Cawas - Bayat
+-7.79348	110.73238	39	Other places	Karangtengah Rt 02 / Rw 01	Dk.Karangtengah RT 02/RW01, Ds Karangtengah
+-7.79363	110.74777	18	Shop	Chaterina Stokist NASA AD 2111	0857 0230 3360 Karakan RT 01 RW 06,Karakan ,Weru
+-7.79380	110.75703	37	Shop	Dhani Parabola	Sukoharjo
+-7.79410	110.73643	54	Other places	Sman 1 Weru	KARANGTENGAH, WERU, SUKOHARJO
+-7.79414	110.74068	34	Cafe	Kafe Mbah Dukun	gangin tengah
+-7.79422	110.73817	61	Other places	My sweet home kubukan city	Jl. Dukuh Kubukan
+-7.79464	110.73227	39	Other places	Dras Stiker	Karangtengah Dusun 1
+-7.79466	110.73259	23	Restaurant	Pasar Rakyat Purwo	Sukoharjo
+-7.79500	110.73299	29	Travel	Desa Karangtengah, Weru, Sukoharjo	Jl. Watukelir - Cawas KM.7 Sukoharjo Jateng
+-7.79502	110.75626	32	Other places	Ahlul Quran Thoyibah	Dusun Nandan
+-7.79512	110.73309	39	Other places	Balai Desa Karangtengah	Karangtengah Weru
+-7.79571	110.73370	14	Sport	Gelora Pemuda Karangtengah	Karangtengah
+-7.79608	110.74052	14	School	Ra Ba Aisyiyah Gangin	Gangin RT 02 RW 05, Karakan
+-7.79614	110.74060	32	School	MI Muhammadiyah Gangin	Sukoharjo
+-7.79670	110.73254	7	Shop	Semar Jaya Pusaka	Sukoharjo
+-7.79672	110.77851	16	School	SMP Negeri 3 Weru	Karanganyar
+-7.79686	110.73754	36	Government office	Dk. Kubukan	Jl. Weru-Cawas
+-7.79718	110.71659	48	Travel	Perbatasan Klaten-Gunungkidul	Klaten
+-7.79772	110.73073	24	Shop	Wuwung seng pawang trocoh pushaka budaya 08127777145	Sukoharjo
+-7.79795	110.77453	15	Government office	Balai Desa Karanganyar Weru Skh	Sukoharjo
+-7.79802	110.77452	22	Restaurant	DiEr Center	8f8d8c9800c5242
+-7.79804	110.77451	44	Minimarket	Toko Murah Mart	DK. TLEMEK, KELURAHAN KARANGANYAR, KEC.WERU Depan Masjid AL
+-7.79809	110.77421	7	Mosque	Masjid Al Furqon	Karanganyar Weru
+-7.79829	110.77451	2	Restaurant	Gabahe Chicken Express	Jl. Raya Watukelir
+-7.79864	110.77380	34	School	SD Negeri 3 Karanganyar	Jalan Raya Watu Kelir
+-7.79870	110.73044	16	Shop	Wuwung seng dan talang air seng	mas bima wuwung kerpus galvalum,Unnamed Road, Dusun I,karang
+-7.79889	110.73325	35	Other places	Podjokberkah Farm	Karangtengah, Kec. Weru
+-7.79889	110.77449	8	Pharmacy	Apotek Shiddiqa Farma	Jl. Raya Watukelir
+-7.79895	110.77454	5	Restaurant	Steaky Steak Weru	Jl. Watukelir-Tawangsari km.1
+-7.79920	110.71091	28	Cafe	Alkid Betro	Jalan Desa Burikan
+-7.79935	110.77448	34	Other places	PB Phone	Jalan Raya Watukelir Tegalrejo
+-7.79958	110.71080	25	Sport	Lapangan Desa Burikan	Jalan Desa Burikan
+-7.79975	110.74648	66	Car and motorbike	Mas Shidiq	Ngampas Gang Tengah Kulon Dewe Pinggir, Kali Cedak Sumur, RT
+-7.79996	110.77415	28	Minimarket	Tb. Agung Sentosa	Sukoharjo

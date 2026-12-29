@@ -1,0 +1,677 @@
+-0.82430	131.38831	37	Other places	Sungai Warsamson	
+-0.84116	131.34082	14	Church	GTTK Kristus Gembala Sorong	jl.perkutut no 15
+-0.84116	131.34082	20	Government office	Humas Sorong Kota	Jl. Burung Kurana No.1
+-0.84116	131.34082	43	Other places	Kilo 7 Gunung	Sorong
+-0.84319	131.30240	39	Other places	Pengadilan Negeri Sorong	Jl. Jend. Sudirman No. 5
+-0.84858	131.34846	23	School	SMA Negeri 3	Jalan Jenderal Sudirman
+-0.85407	131.39844	38	Other places	Sungai Klasaman	Sorong
+-0.86519	131.30257	25	Shop	Perkakas Krisbow Toko	Jalan Jenderal Basuki Rachmad Km 7,5 Ruko Depan Bandara Deo
+-0.87019	131.33530	10	Shop	Toki Toki Sorong	\nJl. Maleo kampung pisang ruko dekat jembatan HBM, samping
+-0.87185	131.31207	13	Church	Gpdi Pondok Daud Sorong	Km. 10 Masuk
+-0.87263	131.30966	53	Other places	Yayasan KAsih Agape Malainsimsa	Sorong
+-0.87274	131.31148	7	Church	Gereja GKI Elim Malanu	Sorong
+-0.87278	131.31320	13	School	Smkn 5 Kota Sorong	JL. F. KALASUAT
+-0.87288	131.30655	72	Other places	Malanu	Sorong
+-0.87292	131.30920	42	Other places	Lapangan Malasimsa	Sorong
+-0.87301	131.31004	45	Other places	GekariI Lembah Pujian Sorong	Jalan F Kalasuat 5
+-0.87311	131.31631	31	Church	GSJA Kairos Kota Sorong	Sorong
+-0.87319	131.30920	42	Other places	Lapangan Bola Malaisimsa	Unnamed Road
+-0.87320	131.31253	1	School	SMP Negeri 6 Kota Sorong	Jalan Frans Kalasuat, Remu Utara, Sorong Timur
+-0.87357	131.30949	23	Church	GPdI El Gibbor	Unnamed Road
+-0.87376	131.30022	35	Other places	Gunung Doser_ Malanu	Sorong
+-0.87388	131.30847	5	Hospital	Puskesmas Malanu	Bar
+-0.87404	131.30829	15	Government office	Kantor Lurah Malanu	Bar
+-0.87415	131.30504	1	Cafe	Brown Hill Cafe	Jl. F Kalasuat
+-0.87423	131.30811	18	Government office	Kantor Distrik Sorong Utara	Jl. Sungai Mamberamo
+-0.87447	131.31693	17	Hotel	Perumahan Missi (Malanu)	Sorong
+-0.87448	131.31580	28	Church	Gereja Katolik St. Arnoldus Yansen	Sorong
+-0.87460	131.32535	46	School	SD YPPK Mater Dei	Sorong
+-0.87490	131.31644	6	Church	Gereja Katolik Paroki St. Arnoldus Janssen, Malanu, Sorong-Papua Barat	Sorong
+-0.87523	131.30539	26	Church	Gereja Gbi Bukit Sabda Bahagia	Sorong
+-0.87561	131.30534	23	Hotel	Asrama Himpunan Mahasiswa-Mepago-Kota Studi Sorong, Papua Barat	Jl. F Kalasuat Sorong Km.9 Kota Sorong, Papua Barat
+-0.87561	131.30534	46	Other places	Yayasan At Taubah Peduli Sorong	jln f kalasuat malanu
+-0.87561	131.30534	53	Other places	TK At-Taubah	Jl. F. Kalasuat, Malanu
+-0.87564	131.30553	7	School	Kampus UKiP, Sorong	Sorong
+-0.87567	131.30524	2	School	Universitas Kristen Papua	Jl. F Kalasuat
+-0.87569	131.30565	2	Cafe	Brownhill Cafe Sorong	Jl. F Kalasuat, Malanu, North Sorong, Sorong City, West Papu
+-0.87608	131.30742	14	Hotel	Malkam City	Sorong
+-0.87608	131.32147	6	Shop	KBF	bamako bozala grand marché de bamako immeuble madiou sempara
+-0.87618	131.31911	58	Beauty and barber	Silvy Salon Bridal	Jl. Sungai Mamberamo Km.10 Depan Pabrik Air Tirmas Km.10
+-0.87635	131.31117	45	Health	Terapi kejantanan	Papua Sorong
+-0.87655	131.30699	8	Church	GMII RAA Manarefo	Unnamed Road
+-0.87657	131.31857	12	School	SD Istianah Terpadu Kota Sorong	Jalan Tg Rimoni 10
+-0.87680	131.31738	10	Church	GGK Sorong City Blessing	Jl. Sungai Mamberamo No.77
+-0.87691	131.30579	3	School	SMP YPK 3 Malanu	Jl. Sungai Mamberamo
+-0.87697	131.33269	26	School	Pesantren Darul Atsar	Sorong
+-0.87705	131.31754	39	Other places	Perumahan Shabrina Regency	Jl. Sapta Taruna KM. 10 Klawuyuk
+-0.87723	131.30530	5	School	SD YPK Elim Malanu	Sanggar Kummeser papua
+-0.87725	131.31714	58	Other places	TPK Irian Sejahtera	Bar
+-0.87727	131.33014	21	Church	GKI Pengharapan Kabanolo	Jl. Kalagison
+-0.87730	131.30005	46	Other places	Yayasan At Taubah Peduli Sorong	jln f kalasuat malanu
+-0.87732	131.31635	54	Other places	Tira Satria Niaga_Sorong	Sorong
+-0.87734	131.30016	51	Other places	Malanu X	JL.F.Kalasuat
+-0.87737	131.30782	21	School	Smk Kesehatan Tambrauw	Sorong
+-0.87738	131.31932	57	Beauty and barber	Livia Beauty Studio	Jl. Sapta Taruna Jl. Malageda 1
+-0.87744	131.30983	3	Church	GPI Galilea Sorong	Jl. Arteri
+-0.87747	131.30783	50	Other places	SMP Advent	Sorong
+-0.87753	131.30273	14	Church	Jemaat Smirna Gpi Jalan Suci	Sorong
+-0.87760	131.31863	20	Shop	CK Bandana	JITRO PAEBANG SHOP, Jl Sapta Taruna Lorong Malageada 1 No 10
+-0.87763	131.31909	42	Other places	Rino Rental Mobil	Jl. Malageda 1
+-0.87764	131.30504	19	Church	GKO Rehobot Malanu	Jl. Sungai Mamberamo
+-0.87776	131.31764	47	Car and motorbike	Bengkel Mobil Jamal	Jl. Sapta Taruna
+-0.87780	131.30463	31	Hotel	Bali Home Stay	Jl. Sungai Mamberamo
+-0.87799	131.30414	33	Restaurant	Mie Ayam Bakso Solo Berkah	Sorong
+-0.87806	131.30208	41	Shop	PapuaBall.id	jl.raya sorong-aimas km16 kota sorong
+-0.87819	131.32117	21	Mosque	Masjid Lailatul Qadr	Bar
+-0.87825	131.30188	45	Beauty and barber	Yestoya Hair Salon	Jl. F Kalasuat
+-0.87850	131.33049	43	Restaurant	SAMAWA	Kompleks TK Khalifah Jl Ani Wehu Masuk No.KM, RW.10
+-0.87862	131.33047	21	School	TK Islam Khalifah Sorong	Sorong
+-0.87883	131.33046	15	Park	Taman Wisata Alam Km 14 Sorong, Kabupaten Sorong. Papua Barat	Sorong
+-0.87904	131.32243	33	Government office	Kementerian Komunikasi dan Informatika Direktorat Jenderal Sumber Daya	Bar
+-0.87906	131.31525	22	Church	Gbi Sukacita Malamoi	Jalan Tg Rimoni
+-0.87907	131.33049	28	School	desri_olshop23	km. 10 masuk kampung bugis
+-0.87917	131.32623	51	Other places	Eka Furniture	Jl. Kalagison
+-0.87919	131.30223	41	Other places	KSP. Rajawali Mandiri Sejahtera	Jln. F Kalasuat Malanu
+-0.87923	131.30951	17	Mosque	Masjid Al-Manar	Bar
+-0.87925	131.30363	15	Church	GKKI Sion Church	Sorong
+-0.87944	131.30225	3	Church	Gereja "Shekinah Glory" Sorong	Jl. Handayani Km. 10 Masuk Samping Supermarket Papua
+-0.87949	131.30025	15	Hotel	Kpr Pepabri	Malanu
+-0.87957	131.30038	14	Church	Jemaat Smirna Gpi Jalan Suci	Sorong
+-0.87960	131.32240	17	Church	Gereja GKI Efata Matalamagi	Jl. Sungai Mamberamo
+-0.87964	131.31931	46	Other places	Astera Lestari Distribution	Sapta Taruna km 10
+-0.87983	131.30310	28	School	Malanu kampung	Jl. F Kalasuat
+-0.87986	131.32881	23	Mosque	Rahmatullah Mosque	Sorong
+-0.87988	131.32899	18	School	Mi Arraoda	Kilo 10
+-0.87994	131.30385	23	Church	Gbi Sukacita Malamoi	Jalan Tg Rimoni
+-0.87996	131.31436	27	Church	Gereja Baptis Anugerah Indonesia	Gg. 6
+-0.87998	131.30150	39	Shop	Nazwa Cell	perum kpr papabri
+-0.88000	131.32066	12	Restaurant	As Karaoke & Restaurant	KM. 12
+-0.88001	131.32625	11	Church	GMII Agape Sorong	Bar
+-0.88006	131.30165	26	Mosque	Masjid Baitussalam	Sorong
+-0.88006	131.31635	48	Other places	sakura garden	Jl.Tanjung Rimoni Lorong SMP Usdatara
+-0.88016	131.31502	5	School	SMP Usdatara	Jalan Usdatara
+-0.88023	131.31999	24	Mosque	Masjid Fastabiqul Khoirot	Jalan Sapta Taruna
+-0.88025	131.31602	58	Other places	KPR BSP	Sorong
+-0.88028	131.30016	31	Other places	Al Izzah Boarding School Sorong	Jl. Sungai Remu, Malanu,Kelurahan Klabulu, Kecamatan Malaims
+-0.88029	131.30133	37	Government office	Pos Aju BNNP Papua Barat Kota Sorong	Sorong
+-0.88037	131.30975	30	Government office	Panwas Sorong Utara	Jl. Tj. Rimoni
+-0.88041	131.32260	32	Restaurant	Dapoer Sulawesi	Jl. Sungai Mamberamo
+-0.88048	131.32008	58	Other places	Azkarana Studio	Jl. Sapta Taruna No.km. 10
+-0.88054	131.31848	40	Other places	Perumahan Shabrina Regency	Jl. Sapta Taruna KM. 10 Klawuyuk
+-0.88057	131.30629	3	Church	GKI Tiberias	Jalan G. Rimoni
+-0.88065	131.31706	24	Government office	Kelurahan Sawagumu	Jalan Ustarada Kompleks Sakura Garden Kelurahan Sawagumu Dis
+-0.88066	131.30350	50	Other places	Praktik Drh. Kristi	Jl. Tj. Rimoni
+-0.88072	131.31361	7	Restaurant	Rumah Makan Berkat Rasa Sejahtera	Jl. Handayani No.RT 06
+-0.88078	131.32280	53	Car and motorbike	Fendy motor	Jl. Sungai Mamberamo
+-0.88079	131.30173	27	Beauty and barber	Miyoshi Salon & Bridal Sorong	Jl. Kaisiepo Pebri
+-0.88083	131.30359	10	Shop	Olimpyc Furniture Sorong	JL.TANJUNG RIMONI-ARTERI, KOMPLEX.PERGUDANGAN MAKMUR ABADI (
+-0.88084	131.31842	42	Other places	KPR Sabrina Regency KM 10 Sorong	Jln. Sapta Taruna KPR BTN Sabrina 2 Km. 10 Kota Sorong
+-0.88090	131.31720	17	Church	Gkpii Jemaat Imanuel - Petra	Jl. Tanjung Rimoni
+-0.88090	131.31720	28	Car and motorbike	CEAT & ExxonMobil - Sorong, Papua Barat	Jl. Tanjung Rimoni, Sorong, Papua Barat
+-0.88092	131.30684	33	School	Paud Tiberias	Jl. Tj. Rimoni
+-0.88092	131.31778	48	Other places	Kprsakura Garden	KPR SAKURA GARDEN, Jl. Kilang Blk. D No.12
+-0.88104	131.31876	36	Hotel	Perumahan Sapta Taruna	Jl. Sapta Taruna No.Km.10
+-0.88113	131.30199	16	Restaurant	Bubur Manado Arteri	Jalan F. Kalasuat Belakang
+-0.88116	131.32271	8	Restaurant	RM Abdillah	Jl. Sungai Mamberamo
+-0.88117	131.31500	25	Mosque	Masjid Baiturrobbani	Jl. Handayani
+-0.88125	131.30276	57	Other places	PT Graha Multi Bintang	Jl. Tj. Rimoni
+-0.88125	131.32512	18	Hotel	Kpr Pemda Km.10 Kota Sorong Papua Barat	Kpr.Pemda Km.10
+-0.88133	131.30165	29	Restaurant	Kios Sembako GANDARIA	Unnamed Road
+-0.88135	131.30389	31	Other places	GPdI Ekklesia Ministry	Jl. Tj. Rimoni
+-0.88147	131.32112	26	Mosque	Masjid Minhajjurosyidin	Sorong
+-0.88150	131.31128	27	Hotel	Rawa Indah Terrace	Jl. Rawa Indah
+-0.88150	131.32474	31	Government office	Perumahan Pemda	Unnamed Road
+-0.88153	131.30569	19	School	SMK Jimero	Jl. Tj. Rimoni
+-0.88173	131.31151	8	Hotel	Rumah Marianne	Perumahan Arfindo, Jl. Rawa Indah
+-0.88182	131.30875	22	Church	Gereja Kingmi Smirna	Jl. Tj. Rimoni
+-0.88188	131.31534	2	Shop	Toko Andit Water	Arteri, usdatara Gg. 6 Kanan
+-0.88192	131.31546	46	Other places	Filter air sorong	Sorong
+-0.88194	131.31627	11	Church	GBI Mawar Saron	Jl.Arteri Lorong SMP Usdatara
+-0.88199	131.32907	3	Government office	Kantor Lurah Malasilen	Jl. Kpr Polisi
+-0.88210	131.31105	28	Church	GMAHK	Jalan Rawa Indah
+-0.88210	131.31973	44	Other places	MyAurora	Jl. F Kaisepo Km. 8 (Ruko Warna Pink, Perempatan SMKN 1 Soro
+-0.88210	131.31973	46	Other places	TAUD Cahaya Islam Papua Sorong	Jl. Frans Kaisepo KM 8
+-0.88211	131.31544	11	Shop	Shanty	belakang smp usdatara lorong 7 kanan. kelurahaan sawagumu di
+-0.88211	131.31821	40	Other places	KPR WIF	Jl. Tj. Malinda
+-0.88218	131.30180	22	Sport	Wild Sport	Belakang Yuti, jalan kasiolo Gang Elang
+-0.88221	131.32027	6	Church	Gereja Tabernakel Sorong	KM 10
+-0.88222	131.32056	28	Other places	Lapas Sorong	Lapas kelas 2b sorong, Jl. Sapta Taruna masuk No.km.10
+-0.88236	131.33330	7	Church	Gereja Gidi Jemaat Pniel Sorong	Jln Sorong_Makbon Km 12
+-0.88244	131.33211	19	School	SD Inpres 141 Matalamagi	Jl. Kpr Polisi
+-0.88250	131.31010	26	School	Smks Pelayaran Putra Samudra Sorong	JL. RAWA INDAH KM. 8 KLAWUYUK
+-0.88250	131.31010	50	Other places	SMK Pelayaran Putra Samudera	JL. RAWA INDAH KM. 8 KLAWUYUK
+-0.88264	131.32294	2	Shop	Syifa Babyshop	Jl. Sungai Mamberamo
+-0.88280	131.31604	44	Other places	Rs Jastip Soq	Perumahan BSPR BLOK I NO 5 ( PERUMAHAN JUPITER )
+-0.88281	131.31941	45	Other places	Perumahan LAPAS Sorong	Sorong
+-0.88283	131.32304	26	Shop	Pegadaian Upc Jupiter	Sorong
+-0.88300	131.31657	57	Beauty and barber	Roemah Cantik Nuskin Sorong	Jl. Tj. Malinda No.10
+-0.88303	131.31674	36	Other places	Home Alief Atribut	Kpr raihana 03 No.10
+-0.88313	131.31783	4	Church	Filadelfia Blessing Ministry	Jl. Malinda X Lrg.2 No.KM. 10
+-0.88334	131.32079	24	Church	GSJA Victory	Jl. Sungai Maruni No.Km. 10
+-0.88338	131.31709	69	Other places	PT Tiga Pelita Mandiri	jl.sungai maruni km.10
+-0.88358	131.31552	59	Other places	PT Bintang Toedjoe	Jl. Handayani
+-0.88368	131.31990	15	Church	Gereja Santo Yosef Mariat Gunung Km.32	Mariat Gunung Km.32
+-0.88388	131.32251	24	Hotel	Cartenz Hotel Swimming Pool	Jl Tampa Garam
+-0.88393	131.31412	40	Beauty and barber	Nita Salon	Sorong
+-0.88402	131.32109	34	Other places	KPR Sabrina	Bar
+-0.88403	131.32213	26	Government office	Direktorat Jenderal Bina Marga Balai Besar Pelaksanaan Jalan Nasional	Jalan Sapta Taruna
+-0.88421	131.30048	52	Other places	Smk jimero kota sorong	Jalan arteri
+-0.88431	131.30019	61	Other places	Rental mobil sorong murah	Tj rohmoni
+-0.88436	131.32181	14	Government office	Satker PJN II Sorong	Sawagumu North Sorong
+-0.88445	131.32199	30	Government office	Kantor PU Bina Marga Kota Sorong	Jl. Sapta Taruna
+-0.88447	131.31265	14	Church	Gpdi Pondok Daud Sorong	Km. 10 Masuk
+-0.88477	131.30890	2	School	SMK Kesehatan Nusantara	Distrik, Jl. Rawa Indah
+-0.88483	131.30878	41	Other places	MCT Jastip Sorong	Jalan Rawa Indah KM 9.5
+-0.88500	131.32227	14	Government office	Kantor Kelurahan Sawagumu	Jl. Sungai Maruni Km 10 Masuk Kota Sorong
+-0.88513	131.31010	11	Church	Gki Betania Km 9,5	Jl. Rawa Indah
+-0.88514	131.32193	6	Minimarket	Stokis Resmi MCI Sorong Papua	Jl. S. Maruni, Perum. Kilang no. 8, Kilo 10 masuk
+-0.88520	131.31984	12	Mosque	Masjid An Nur Kota Sorong	Jl. Tj. Malinda
+-0.88523	131.32092	37	Government office	Kantor BWS Papua Barat	hotel mustika, Jl. Tj. Malinda kpr polisi) belakang No.2
+-0.88527	131.30991	42	Other places	LoBa Rawa Indah	Jln Rawa Indah Samp GKI Bethania
+-0.88530	131.32318	30	Restaurant	Bakso Mie Ayam Semar Mas Tri	Sorong
+-0.88535	131.32310	17	Hotel	Perumahan Missi (Malanu)	Sorong
+-0.88562	131.30133	46	Other places	PT Fastana Multi Mandiri	Jl. Frans Kaisiepo
+-0.88564	131.30092	44	Other places	PT. Enseval Putera Megatrading, Tbk Sorong	kilo 8
+-0.88574	131.33902	25	Government office	Kota Sorong	Kota Sorong
+-0.88581	131.31577	52	Beauty and barber	Salon Sanny	Ruko Papua
+-0.88584	131.32275	1	Hotel	M Hotel Sorong	Jl. Sungai Maruni
+-0.88585	131.32289	5	Hotel	Kyriad	"Jl. Sungai Maruni KM. 10, Sorong Utara Klawuyuk, Sorong, Pa
+-0.88585	131.32388	43	Other places	Gunung Jupri, KM 10 Masuk, Sorong Kota Bajingan	Sorong
+-0.88590	131.32022	11	Hotel	Hotel Nusa Indah	Bar
+-0.88590	131.32022	11	Hotel	Mustika Hotel	Bar
+-0.88592	131.32248	14	Restaurant	Ayam Kriuk Yummy	Jalan Sungai Maruni No.Km 10
+-0.88594	131.32433	46	Other places	Perumahan Bima Indah Permai	Sorong
+-0.88601	131.32037	53	Car and motorbike	Bengkel Langgeng	Sorong
+-0.88602	131.31688	29	Government office	West Papua Army	Handayani
+-0.88614	131.32178	10	Shop	Lestari Sellular	Sawagumu North Sorong
+-0.88616	131.32257	26	Government office	Klamono	Jl. Klamono
+-0.88618	131.32181	3	Restaurant	RM Salero Bagindo	jln. sungai maruni km 10 masuk
+-0.88618	131.32207	8	Shop	Konter Bee Cell Maruni	Jl. S. Maruni No.KM. 10
+-0.88627	131.30934	7	Shop	Keiko Collection	Sawagumu North Sorong
+-0.88627	131.30936	39	Cafe	Kopi Rindu Sorong	Sorong
+-0.88629	131.32159	23	Government office	Komplek Perumahan Duta Permai	Jl. Sungai Maruni masuk No.KM.10
+-0.88637	131.30098	46	Health	Pusat pengobatan alat vital	Jl Tj pandan belkang Mega mall Deket kampus bukit zaitun
+-0.88640	131.31725	43	Other places	House of Mercy - Sorong	Jl. Handayani, Km. 10 Masuk
+-0.88643	131.30159	41	Beauty and barber	Lucky Barber	Jalan Tanjung Kasuari 6
+-0.88644	131.31595	17	Beach	Pantai Makbon	Makbon
+-0.88650	131.31270	52	Other places	Andalas Rental Mobil	Sorong
+-0.88651	131.30150	18	Sport	Mega Futsal	Malaingkedi North Sorong
+-0.88652	131.30075	3	School	STIE Bukit Zaitun	Jalan Nusa Indah Klademak III, Sorong Utara
+-0.88652	131.31433	33	Church	Jemaat Diaspora	Jl. Kilang Blk. F
+-0.88653	131.32184	14	Restaurant	HANGOUT Avenue	Jl Sungai Maruni KM 10, Masuk No.23, Kota Sorong, Papua Bar
+-0.88656	131.31818	57	Other places	Puskesmas pembantu Sawagumu	Bar
+-0.88658	131.30925	48	Other places	Kompleks Permata Rawa Indah	Jl. Rawa Indah (Samping Masjid Riyadhul Muttaqin. Kel. Sawag
+-0.88661	131.30098	50	Other places	Fakultas Bukit Zaitun	Bar
+-0.88668	131.32199	18	School	TK Istianah Kota Sorong	Jalan Tg Rimoni 1
+-0.88668	131.32199	24	Hotel	Aspan-Sopan-Yamewapa Paniai Kota Studi Sorong, Papua Barat	Jl. Malibela Kota Sorong, Papua Barat Km.11 Sorong
+-0.88668	131.32199	41	Travel	Goa Jepang Pulau Doom	Jl.Numberi Dum Timur Distrik Sorong Kepulauan Kota Sorong Pa
+-0.88668	131.32199	50	Other places	suvianiphone	Jl Sangaji Gonof Km 12 Masuk Kota Sorong
+-0.88677	131.30917	11	Mosque	Masjid Riyadhul Muttaqin	Bar
+-0.88683	131.31062	17	Hotel	Kpr Bpd Km, 9,5 Sorong	Sorong
+-0.88687	131.30919	65	Other places	LontarnyaGighe	Jl. Rawa Indah No.km. 9, RW.5
+-0.88688	131.31311	51	Other places	Jastip azqila	Jl. Kilang Blk. A No.47
+-0.88688	131.31436	32	Other places	Yayasan Istianah Terpadu	Jl. Arteri No 10 Sawagumu, Sorong Utara
+-0.88692	131.32111	13	Shop	Tobaku Tiara	Jl.S Maruni Km 10 Masuk
+-0.88705	131.30151	5	Cafe	Dante Coffee Shop	Mega Mall
+-0.88707	131.31866	9	Restaurant	Bakso Ikan Fibula	Jalan Nusantara 1
+-0.88714	131.32104	25	Cafe	Kopi Lain Hati Klawuyuk	Jl. Perwakilan No.3, Jl. Sungai Maruni Masuk No.Km. 10
+-0.88715	131.32056	66	Beauty and barber	Sora Beauty Studio Sorong	Jl. Sungai Maruni KM. 10, Masuk No.23
+-0.88718	131.30138	36	Beauty and barber	Yopie Salon Mega Mall Sorong	Jalan Basuki Rahmat KM8
+-0.88720	131.30241	53	Other places	PLTD Sorong	Sorong
+-0.88720	131.30885	44	Other places	Mex Cargo	Jl. Rawa Indah No.Km 9 5
+-0.88722	131.30603	16	Cafe	Yellowbike Coffee co. Sorong	Jalan Basuki Rahmat KM/10
+-0.88722	131.32085	17	Restaurant	Warung bakso mas min solo	Jl. Sungai Maruni
+-0.88723	131.30884	65	Other places	FSA Arsitek dan Interior - Desain dan Bangun	Jl. Rawa Indah No.KM.9.5, RT.002/RW.001
+-0.88728	131.31137	34	Mosque	Masjid Al-Ma'arif	Sorong
+-0.88734	131.30171	21	Restaurant	Kedai Awi	Mega Mall
+-0.88738	131.30562	13	Shop	MULTI VELG Sorong km9	jl basuki rahmat
+-0.88739	131.33472	37	Other places	Kpr Cendrawasih Hils Puncak Suteja	jln Suteja Km 12 Masuk
+-0.88740	131.30573	4	Shop	Toko Jaya Tunggal	Jl. Basuki Rahmat No.km.9
+-0.88741	131.30132	20	Shop	Mega Mall Sorong	Jalan Basuki Rahmat Klabulu, Malaimsimsa
+-0.88742	131.30130	34	Restaurant	MEGA Bakery and Cake	Jalan Basuki Rahmat
+-0.88748	131.30135	26	Sport	Sport Station	Mega Mall
+-0.88750	131.30148	4	Cafe	KFC	Jl. Basuki Rahmat No.1 KM 8, RW.5
+-0.88751	131.30209	14	Restaurant	Bakso Milenial Sorong	Jalan Basuki Rahmat No.Km 8 5
+-0.88753	131.30171	92	ATM	ATM BNI	Jl. Basuki Rahmat
+-0.88755	131.30141	1	Restaurant	Pizza Hut	Mega Mall Sorong, Jl. Basuki Rahmat Lantai Dasar
+-0.88762	131.30527	38	Other places	Gajah Mada Percetakan	Jalan Melati Raya 5
+-0.88764	131.31746	51	Other places	Kantor DPRD Kota Sorong	Jalan S. Maruni Km.10
+-0.88768	131.30510	27	Cafe	Kopisoe Basuki Rahmat	Jl. Basuki Rahmat Jl. Melati Raya KM9,5
+-0.88769	131.30844	36	Restaurant	Dapur Mama'ta	Sorong
+-0.88772	131.30861	4	Restaurant	Rumah Makan Rasa Dulu	Jl. Basuki Rahmat
+-0.88774	131.33365	36	Other places	Jalan Suteja	Jalan Perumahan Raihana 4
+-0.88775	131.31386	24	Church	GBI Cornerstone Sorong	KPR MATSUIN BLOK "A" NO. 19 Jalan H. Watem Km. 17
+-0.88777	131.30492	2	Car and motorbike	Astra Motor	Jl. Melati Raya
+-0.88777	131.33434	51	Other places	Pesona Drink Sorong	Jl. Suteja Perum Gps04 Blok E5
+-0.88778	131.30283	7	Restaurant	Pasar Buah Depan Mega	Jl. Basuki Rahmat
+-0.88778	131.30287	40	Restaurant	Kios Buah Segar Pak Leo - Depan PLTD	Jl. Basuki Rahmat
+-0.88779	131.30124	61	Car and motorbike	Honda Mobil Sorong	Jl. Basuki Rahmat No.km-8
+-0.88780	131.30740	7	Restaurant	RM. Nyiur Melambai	Jalan Basuki Rahmat KM8
+-0.88782	131.30867	47	Other places	Jamkrindo Cabang Sorong	Jl. Basuki Rahmat No.Km 9
+-0.88782	131.31667	42	Other places	Perumahan Primavera	Sorong
+-0.88783	131.30472	28	Other places	Chreasie Percetakan Digital Printing	Jl. Basuki Rahmat Jl. Melati Raya No.KM 9
+-0.88785	131.30460	36	Minimarket	Foto Copy Art Station	Jl. Basuki Rahmat
+-0.88785	131.32326	23	Mosque	Masjid miftahul jannah,jln ponconoko,klawuyuk,kota sorong,papua barat	Gg. Ponconoko
+-0.88791	131.31009	14	Restaurant	Mie Tiktok Jembatan Dua	Jalan Basuki Rahmat
+-0.88792	131.30869	8	Cafe	kedai kopi papua	Jl. Basuki Rahmat
+-0.88794	131.30104	2	Shop	Bintang Elektronik and Furniture	Jl. Basuki Rahmat No.20 KM 8, RW.6
+-0.88795	131.30368	63	Other places	Bengkel Las Sinar Jaya	Jl. Basuki Rahmat No.km.8, RW.5
+-0.88796	131.30174	25	Cafe	Roda Kafe	Jalan Basuki Rahmat KM 8 5
+-0.88796	131.31985	25	Cafe	Drei Kinder	Sorong
+-0.88797	131.30432	37	Shop	Andalan Milenial	Jl. Basuki Rahmat No.KM 13
+-0.88802	131.30150	2	Minimarket	Toko Bone Indah TDM	Jl. Basuki Rahmat
+-0.88802	131.31989	47	Beauty and barber	Do.pyo barbershop	Jl. Sungai Maruni
+-0.88803	131.30135	38	Other places	Fif Sorong	Jalan Basuki Rahmat KM8
+-0.88803	131.30383	37	Restaurant	Coto Makassar Panaikang	Jl. Basuki Rahmat
+-0.88803	131.31990	8	Cafe	Do pyocoffee	Jl. Sungai Maruni masuk No.km 10
+-0.88805	131.31430	54	Other places	Byma Auto Rental	Jl. kilang Blok B, Km.10, sawagumu, Sorong Utara
+-0.88806	131.30119	33	Car and motorbike	Papua Car Wash	Jl. Basuki Rahmat
+-0.88808	131.30431	25	Shop	Optik Optional Sorong	Sorong
+-0.88808	131.30952	-12	Gas station	Pompa Bensin Kilo 9,5	Kilo 9,5
+-0.88809	131.30406	6	Bank	Bank BRI UNIT Klasaman	Jl. Basuki Rahmat No.Km 8, RW.5
+-0.88810	131.30110	26	Hotel	The Luxio Hotel	Jalan Basuki Rahmat 12
+-0.88810	131.30397	14	Car and motorbike	Serba Mulia Auto Daihatsu Sorong	Sorong
+-0.88811	131.30760	38	Travel	Jacob Raja Ampat	Jl. Basuki Rahmat KM.9 Navigasi No.3
+-0.88812	131.30104	49	Other places	Mix Bioskop dan Karaoke Keluarga	Jalan Jenderal Basuki Rachmad Km 7,5 Depan Bandara Deo Ruko
+-0.88812	131.32114	17	Government office	Kantor Lurah Klawuyuk	Sorong
+-0.88814	131.31070	0	Car and motorbike	PT Bosowa Berlian Motor Dealer Mitsubishi	Jl. Basuki Rahmat No.3
+-0.88816	131.31918	28	Other places	BPJS Kesehatan Cabang Sorong	Jl. Sungai Maruni No.16
+-0.88817	131.31937	39	Other places	BPJS Security Post	Jl. Sungai Maruni
+-0.88817	131.33347	38	Other places	Perum Griya Pekerja Sejahtra, Jl Suteja Km 10 Masuk	Jl. Suteja Km 10 Masuk Kota Sorong
+-0.88818	131.30049	44	Other places	PT Trakindo Utama	JL. Basuki Rachmat Km. 8, Kelurahan Klabulu, Kecamatan Malai
+-0.88818	131.31831	49	Other places	PT.Karya Utama Persada	Jl. Handayani
+-0.88819	131.32114	7	Government office	Balai Penyuluhan KB Kelurahan Klawuyuk	Klawuyuk East Sorong
+-0.88820	131.30780	38	Cafe	MOCCA Moi Cafe	Sorong
+-0.88821	131.31406	16	Shop	Cctv Papua Indonesia	Sawagumu North Sorong
+-0.88823	131.30122	26	Restaurant	Krebby Burger 	Jalan Basuki Rahmat
+-0.88827	131.30888	46	Other places	SMP Yppkk Moria Sorong	JL. Basuki Rahmat Km 11.5
+-0.88828	131.33345	30	Other places	Pembangunan Masjid As Salam	jl. suteja
+-0.88830	131.30917	14	Car and motorbike	Hasrat Abadi Yamaha Motor	Bar
+-0.88830	131.31012	32	Other places	MI Al-Ma'arif	Jl. Basuki Rahmat
+-0.88831	131.31960	15	Pharmacy	Makmur Husada Farma	Jl. Sungai Maruni
+-0.88831	131.31966	15	Clinic	Apotik Makmur Husada	Jl Sungai Maruni Ruko Jupiter Km 10
+-0.88832	131.30525	65	Car and motorbike	Hana Daihatsu Sorong	Klasabi, Kecamatan Sorong Manoi, Kota Sorong, Papua Bar. 984
+-0.88832	131.32556	52	Other places	CV Karya Mandiri Papua	Sorong
+-0.88833	131.31549	34	Restaurant	fibula es cream	Perumahan Handayani, jl. Sungai Maruni km.10, Jl. Kilang Blk
+-0.88833	131.32582	59	Other places	Jlan bima	Sorong
+-0.88834	131.31931	21	Shop	Pegadaian Upc Jupiter	Sorong
+-0.88835	131.31931	12	Government office	Kantor Bpjs Kesehatan Sorong	Jl.Sungai Maruni KM.10
+-0.88835	131.31931	13	Government office	Kantor Bpjs Aimas	Jalan Sungai Maruni 9
+-0.88835	131.31931	19	Restaurant	bubur ayam km 10 sorong	Jl. sungai maruni km 10
+-0.88835	131.32481	50	Other places	GKK Zion Impact Church Community	Jl. Sungai Warmun Trend Petrocina Km. 12 RT 04 / RW 04, Soro
+-0.88835	131.32481	70	Other places	ma.skincare_	Jalan Sungai Kamundan 3
+-0.88836	131.31560	4	Mosque	Masjid Al Aqsho	Jl. Kilang
+-0.88837	131.30115	29	Shop	Ilomata Meubel	JL Jenderal Jl. Basuki Rahmat No.Km 9, RW.5
+-0.88838	131.30228	23	Car and motorbike	Selvi Toyota Sorong	Toyota Hasjra Abadi Sorong Jl. Ahmad Yani A16
+-0.88840	131.32112	50	Other places	Armada Rental Sorong	Jl. Madukoro Km 12
+-0.88841	131.31093	18	Restaurant	Republic Seafood	Sorong
+-0.88847	131.30095	29	Government office	Kantor Bupati Raja Ampat	Sorong
+-0.88848	131.30475	32	Other places	Sinar teknik service sorong	kilo 9 melatiraya belakang Diler Honda samping kios Bali BRI
+-0.88849	131.31926	15	Church	gmssorong	GMS SORONG\n
+-0.88849	131.32564	54	Other places	Dermaga Dom, Sorong	Jl. Kaerembo
+-0.88853	131.31041	7	Shop	Master Computer Sorong	Jl. Basuki Rahmat Km.9,5 No.45
+-0.88854	131.31061	26	Shop	Kiddies Baby shop	Jl. Basuki Rahmat No.km 9 5
+-0.88854	131.31871	14	Shop	Jupiter Dept. Store	Jl. Sngai Maruni Km 10
+-0.88858	131.30571	67	Other places	Astra Honda Soq 1	Jl Melati Raya KM 9 Kota sorong
+-0.88858	131.30571	72	Other places	GUSTI Daihatsu Sorong	JL BASUKI RAHMAT KM 9 (MELATI RAYA SEBELAH BANK BRI)
+-0.88859	131.31778	30	Church	GSJA Pondok Pemulihan	Jl. Handayani
+-0.88865	131.30780	108	ATM	ATM BNI Krisbow	Jl. Basuki Rahmat
+-0.88870	131.30673	19	Church	GPdI Sola Gratia Sorong	Km 9
+-0.88870	131.31842	14	Hotel	Hotel & Restaurant Meridean Sorong	KM 8
+-0.88871	131.32236	18	Government office	Kantor Dewan Perwakilan Rakyat (DPR)	Sorong
+-0.88874	131.32060	7	Church	GKI Paulus Klawuyuk	Gereja
+-0.88880	131.30907	18	Car and motorbike	PT. Hasjrat ABADI Yamaha	Jalan Basuki Rahmat 4
+-0.88880	131.31821	26	Shop	Papua Departemen Store	Jalan Sungai Maruni
+-0.88881	131.32866	67	Other places	Perumahan Peak Residence	Jl. Srikandi
+-0.88885	131.31836	27	Shop	Toko Planet	Jl. Sungai Maruni
+-0.88886	131.31822	0	Restaurant	Papua Supermarket	Bar
+-0.88887	131.31845	25	Cafe	Planet Cafe Jupiter	Sorong
+-0.88891	131.31070	2	Pharmacy	Apotek K24	Jl. Basuki Rahmat No.KM. 9
+-0.88894	131.31808	29	Other places	Ekles Green Clinic	Ruko Mall Yupiter, Jl. Sungai Maruni No.KM.10
+-0.88896	131.31483	41	Other places	Kantor Pamsimas Kab Sorong	Sorong
+-0.88897	131.31812	46	Shop	King Petshop Sorong	Jl. Sungai Maruni No.KM.10 BLOK A 5
+-0.88897	131.32547	1	Hotel	Ramayana Inn	Jl. Sungai Kamundan
+-0.88898	131.32547	35	Other places	CV Shiau	Jl. Sungai Kamundan
+-0.88900	131.31810	69	Other places	mama Najwa disorong	Jalan Sungai Maruni 9
+-0.88921	131.31888	54	Other places	Maganda Papua & Papua Barat	Jl. Sungai Maruni KM 10
+-0.88922	131.31792	43	Beauty and barber	Salon Rudi Hadisuwarno	Jl. Sungai Maruni
+-0.88924	131.31435	50	Other places	HARCO TOUR Travel&Organizer	Jalan Kilang 4
+-0.88925	131.31401	30	Other places	Perumahan Pertamina RU VII Kilang	Jalan Basuki Rahmat
+-0.88928	131.30464	44	Other places	Pintu Baja Fortress Sorong Papua Barat	l. Basuki Rahmat No.km 9, Klasabi, Kecamatan Sorong Manoi
+-0.88928	131.31007	49	Other places	PT Irian Jaya Sehat	Sorong
+-0.88929	131.33965	4	Church	GBI Basilea	Jl. Sorong - Makbon
+-0.88934	131.31670	47	Other places	Sman 2 Sorong	JL. SUNGAI MARUNI KOTA SORONG
+-0.88935	131.31142	39	Other places	Lion Parcel - Basuki Klasabi	Jl. Basuki Rahmat Kilo 9, 5, Kel. Klasabi
+-0.88938	131.31195	25	Shop	MEGA Mall Sorong	Sorong_west papua
+-0.88939	131.31143	41	Car and motorbike	Fdr Tire Papua Barat	basuki rachmat
+-0.88946	131.34511	25	Church	Gereja Katolik St. Maria Magdalena	Jl. Sorong - Makbon
+-0.88947	131.31131	31	Other places	PT. Aneka Jaya Teknindo	Jalan Basuki Rahmat
+-0.88956	131.31175	11	School	Briton International English School	Jl. Basuki Rahmat Km. 9.5, Sorong
+-0.88958	131.31697	11	School	SMA Negeri 2 Kota Sorong	Jl. Sungai Maruni No.Km. 10
+-0.88960	131.31149	14	Shop	Inbox Cellular	Jalan Basuki Rahmat Remu Sel. Sorong Manoi
+-0.88960	131.31937	1	Sport	Papua Pancing	Jl. Kpr Pam No.KM, RW.10
+-0.88961	131.34317	5	School	SMP Bukit Zaitun	Jalan Sorong-Makbon
+-0.88966	131.31941	30	Restaurant	Warung Ikan Bakar Colo-colo	Jl. Kpr Pam
+-0.88968	131.31157	14	Bank	Bank Papua KCP Klabra	Jalan Basuki Rahmat
+-0.88969	131.31944	7	Cafe	Mie Ayam Juragan	Jl. Kpr Pam
+-0.88970	131.32675	49	Other places	Srikandi Farm Sorong	jl Srikandi, malasilen
+-0.88973	131.31226	45	Shop	Arafah Ponsel	Jl. Basuki Rahmat, Klasabi, Kecamatan Sorong Manoi, Kota Sor
+-0.88973	131.31325	14	Cafe	Gubug Gembok Tjinta (GGT)	Jl. Basuki Rahmat
+-0.88978	131.30779	26	Pharmacy	Apotek Makassar	Sorong
+-0.88978	131.31299	23	Restaurant	Ikan Bakar km 10, Sorong kota	Km 10
+-0.88980	131.31180	21	Shop	Mahadewa Computer Sorong	Sorong
+-0.88984	131.31177	11	Hotel	Hotel Klabra	Klasabi Sorong Manoi
+-0.88985	131.31396	45	Shop	Daily Mart	Sorong
+-0.88996	131.32315	9	Government office	Kantor SAR Sorong	Jl. Avignam No 115
+-0.88997	131.31978	50	Other places	PT. Permata Putera Mandiri	Jl. Kpr Pam
+-0.89004	131.31387	43	Cafe	Angkringan 303	Jl. Kilang
+-0.89006	131.31413	31	Other places	Harco Square Sorong	Jalan Basuki Rahmat 4
+-0.89009	131.31415	35	Cafe	Kedai Bang Kiel	Sorong
+-0.89014	131.31366	11	Car and motorbike	Hino Papua	Jln. Basuki Rahmat Km. 9,5 Kel. Sawagumu
+-0.89021	131.30502	29	Restaurant	Kedai Abi Ummi	Sorong
+-0.89022	131.31351	20	Car and motorbike	PT.Kreasi Auto Kencana	Jl. Basuki Rahmat No.Km 9, RW.5
+-0.89025	131.32500	67	Other places	Ghanda Variasi Sorong	Jl. Cendrawasih 3
+-0.89025	131.34387	26	Church	GKI Viadolorosa	Bambu Kuning KM.12 Masuk
+-0.89036	131.31422	35	Restaurant	Warung Jaya Agung	Sorong
+-0.89036	131.31424	35	Restaurant	Warung Jawa Tengah	Sorong
+-0.89037	131.31667	10	Hotel	Yenros homestay	Sorong
+-0.89044	131.31453	29	Sport	Griya Gym	Jalan Kiskinda Busungbiu
+-0.89044	131.32057	52	Other places	Kantor DPRD Kota Sorong	Jalan S. Maruni Km.10
+-0.89049	131.31671	16	Restaurant	Rm. Pangkep Datun	Jl Sungai Maruni KM 10
+-0.89050	131.31676	64	Other places	Praktek Dokter Paru Sorong	Jl. Sungai Maruni No.Km.10
+-0.89052	131.31416	6	Restaurant	Bakso & Mie Ayam Menak Sopal	Jl. Basuki Rahmat
+-0.89054	131.31445	26	Other places	AsGrafika	Ruko Harco Residence, Jl. Basuki Rahmat No.Km. 10 Kav. 5
+-0.89055	131.31674	26	Other places	Klinik Kencana Sorong	Jl. Sungai Maruni
+-0.89059	131.30780	36	Beauty and barber	Salon Gaul	Jalan kanal viktori kelurahan klasabi kilo 9'5 sorong manoi
+-0.89064	131.31458	21	Restaurant	Bread Take	Sawagumu North Sorong
+-0.89066	131.31483	1	School	SMP Muhammadiyah Al Amin	Bar
+-0.89067	131.31471	22	Shop	Lion Parcel Sawagumu Sorong km.10	Jl. Basuki Rahmat Km.10 (Depan SD/SMP Muhammadiyah Al-Amin)
+-0.89077	131.31503	7	Shop	Online cellular	Jalan Basuki Rahmat KM.10
+-0.89078	131.31322	34	Car and motorbike	PT Trisakti Megah Indah - Suzuki Mobil Sorong	Sorong, Jl. Basuki Rahmat No.KM 9 5
+-0.89080	131.31651	31	Shop	ATK Cendrawasih	Jl. Sungai Maruni masuk No.km. 10
+-0.89085	131.32098	12	Government office	Kantor Loka PSPL Sorong	Jalan Perumahan KPR PDAM 20
+-0.89086	131.31508	59	Car and motorbike	Sonic 88 Motor	Bar
+-0.89088	131.31990	34	Shop	Adakah	Jalan Melati 1
+-0.89091	131.30321	64	Other places	GBAI Jemaat Teofani	Jl. Basuki Rahmat No.km 9
+-0.89095	131.30423	16	School	Sd Negeri 27 Klasabi	Sorong
+-0.89095	131.31520	31	Shop	Jotun	Bar
+-0.89095	131.32098	6	Government office	LPRL Sorong	Jl. KPR PDAM No.Km 10
+-0.89098	131.30750	31	Restaurant	Warung Putra Sukowati	Jl. Selat Obi
+-0.89100	131.32707	1	Mosque	Baitussalam Mosque	Jl. Sungai Kamundan
+-0.89101	131.31464	2	Car and motorbike	Dealer Honda Sorong papua	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	21	Hospital	Rumah Sakit Sele be Solu Kota Sorong	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	25	Cafe	ter_serah.ko	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	27	Car and motorbike	CITRA MOTOR Sorong	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	28	Car and motorbike	Daihatsu Sorong	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	37	Other places	Kolam Renang Yonif 752/rk	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	37	Other places	Yonif 762 / Vira Yudha Sakti	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	37	Restaurant	Pejuang fb pro	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	52	Other places	Poplens Studio	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	60	Car and motorbike	Thina Suzuki TMI Sorong	Jalan Basuki Rahmat KM/10
+-0.89101	131.31464	63	Other places	Adira Sorong Manokwari Gadai BPKB Mobil Motor	Jalan Basuki Rahmat KM/10
+-0.89106	131.34094	29	Church	GBAI Damai Klasaman	Jl. Sorong - Makbon
+-0.89108	131.31549	27	Hotel	Aspan-Sopan-Yamewapa Paniai Kota Studi Sorong, Papua Barat	Jl. Malibela Kota Sorong, Papua Barat Km.11 Sorong
+-0.89108	131.31549	40	Other places	Ayam Kriuk Yummy	Ayam Kriuk Yummy, Jl. Sungai Maruni No.Km 10, Klawuyuk, Dist
+-0.89108	131.31549	8	Shop	Rivai 3ID	38V5+6G6, Klawalu, Distrik Sorong Timur, Kota Sorong, Papua
+-0.89115	131.32666	59	Other places	Bengkel Las Sumber Rejeki	Jl. Malibela
+-0.89117	131.31560	26	Cafe	Warkop Anda	Jl. Basuki Rahmat No.KM 10
+-0.89118	131.31517	10	Health	APUSE Apotek Papua Sehat	Jl. Basuki Rahmat, Kilo 12, Samping Depo Makmur, Seberang Po
+-0.89118	131.31517	71	Car and motorbike	Sanny Suzuki Sorong	Jl. Basuki Rahmat Km. 10, Kota Sorong, Papua Barat Daya
+-0.89120	131.31473	51	Car and motorbike	Jawa Motor Bengkel	Sorong
+-0.89121	131.33282	17	Hotel	KPR Bogowonto	Unnamed Road
+-0.89122	131.30147	17	Mosque	Masjid Babul Jannah Komplek Kokoda	Jl. Melati Raya No.3
+-0.89122	131.33145	8	Church	Gereja HKBP Nazaret	Jl. Sambo 7
+-0.89123	131.31595	26	Pharmacy	Mustika Farma	Sorong
+-0.89124	131.30942	23	Church	GPHI Kecapi Sion	Lorong Sakura 1
+-0.89138	131.32401	19	Restaurant	Toko Kirana	Jl. Cendrawasih Harapan Indah No.10
+-0.89139	131.31525	11	Shop	Depo Apa	Jl. Basuki Rahmat No.Km 10
+-0.89139	131.31616	56	Other places	Kantor Perum DAMRI Sorong	Sorong
+-0.89145	131.31548	18	Pharmacy	Apotek Basura	Jl. Basuki Rahmat lampu merah No.KM 10 ruko no 2
+-0.89147	131.31766	20	School	TK Al Irsyad Perumnas	Sorong
+-0.89150	131.31009	46	Hotel	Rumah NN	Jl. Komp. NN
+-0.89152	131.31963	71	Other places	Andika Yamaha Outlet Manoi	km9
+-0.89152	131.31963	71	Other places	Pinjaman Dana Cepat	Papua Barat Daya
+-0.89153	131.31436	32	Other places	GSJA Rhema Family	Jalan Kanal Victory
+-0.89158	131.31541	9	Shop	Dian Fashion Store	Bar
+-0.89159	131.34033	10	Church	Gereja Gidi Jemaat Pniel Sorong	Jln Sorong_Makbon Km 12
+-0.89165	131.32375	23	Restaurant	Mama Kitchen Resto Sorong	Jl. Cendrawasih no.25,Remu, Sorong
+-0.89165	131.32375	43	Other places	BBEY HARIMU Teknik	Jalan Puncak Rafidin 36
+-0.89170	131.32245	41	Other places	Cendrawasih KM 10	Jl.cendrawasi Km.10 (kompleks Harapan Indah), Sorong Papua B
+-0.89173	131.32059	60	Travel	Raja Ampat Liburan	Jalan Melati 5
+-0.89174	131.32320	12	Shop	Pesona Koi and Petshop	Jl. Cendrawasih No.14
+-0.89176	131.30919	65	Other places	Baitul Maal Wattamwil	JL Selat Makassar
+-0.89177	131.30714	12	Cafe	Ingatkopisoq.id	Sorong
+-0.89177	131.31551	18	Cafe	Banenos	Jalan Basuki Rahmat KM/10
+-0.89179	131.32353	53	Other places	Joe Cell Pusat Grosir Pulsa Semua Operator	Jl. Cendrawasih No.13
+-0.89185	131.30350	46	School	English Conversation School	JL RSU
+-0.89187	131.32053	70	Other places	zcalas	Jalan Melati km.24
+-0.89193	131.30591	29	Other places	Servis AC dan Peralatan Panel Sorong	Bondan Nugroho Jalan Melati Raya No.Km.09 No 03
+-0.89199	131.32710	67	Other places	PT Varia Mitra Andalan	Jln S Kamundan
+-0.89213	131.31380	17	Hotel	Sorong Raya	Sorong
+-0.89217	131.30879	18	Car and motorbike	Heder Astra	jl basuki rahmat km 9 Melati Raya
+-0.89220	131.31311	30	Hotel	Homestay humairah	Jl. Kanal Victory
+-0.89223	131.33655	47	School	Rumah Anak Cerdas Sorong	Jl. Sorong Makbon km.12 masuk
+-0.89223	131.33655	68	School	Bimbingan Belajar Anak	Jl. Sorong Makbon km.12 masuk
+-0.89226	131.32094	24	Beach	Atlana Papuani	Jl.Melati
+-0.89226	131.32750	44	Cafe	Civil Drink And Coffe	Sorong
+-0.89227	131.30843	23	Mosque	Masjid Nurul Huda BTN	Sorong
+-0.89227	131.31668	11	Clinic	Klinik Pratama Maju Bersama	Jl. Basuki Rahmat
+-0.89228	131.32251	68	Beauty and barber	Gelata BarberShop	Jl. Harapan Indah
+-0.89231	131.31670	28	Sport	toko gista	Jl. Basuki Rahmat
+-0.89231	131.31958	30	Government office	Pastori, GKI Kasih Perumnas	Sorong
+-0.89246	131.31934	7	Church	Gereja GKI Kasih Perumnas	Comp.Gereja Kasih PERUMNAS
+-0.89254	131.33295	1	School	Smp Alam Inspirasi - Pesantren Tahfidz	Jl. A.M. Sangaji Gonof, KM 12 Masuk, Klasaman, Distrik Soron
+-0.89255	131.31686	19	Restaurant	Pondok Makan Sumber Waras	Jl. Basuki Rahmat No.km 10
+-0.89258	131.31685	31	Restaurant	Rumah Makan Sumber Waras	Jl. Batalyon
+-0.89265	131.33261	38	Other places	GPdI Jehovah Jireh Kota Sorong	Jl. Sorong Makbon Belakang Kantor KPU kota Sorong Km. 12 mas
+-0.89271	131.32112	48	Other places	Base Digitall	Jalan Perumahan KPR PDAM 6
+-0.89272	131.31335	11	Hotel	Richelle Homestay	Jl. Kanal Victory
+-0.89274	131.33162	16	Hotel	KPR Kehutanan Jl. Makbon - Sorong	Sorong
+-0.89278	131.31696	1	Restaurant	RM Sritanjung	Perumnas Jl. Basuki Rahmat
+-0.89282	131.30423	14	Church	GKI Jemaat Galilea	Jl. Melati Raya
+-0.89286	131.31419	32	Other places	Universitas Bukit Zaitun Sorong	Kilo Meter 9
+-0.89286	131.31940	41	Other places	Perumnas Jl Tergiring Raya Blok D 60 Sorong	Jalan Tenggiri Raya 98
+-0.89291	131.32465	42	Clinic	Ruang Asa Psikocenter Psikologi & Kesehatan Mental	Jalan Flamboyan 1
+-0.89292	131.32169	42	Clinic	Ahli Pasang Gigi	Jl. Cendrawasih No.KM.10
+-0.89295	131.32152	36	Other places	Jalan Suteja	Jalan Perumahan Raihana 4
+-0.89297	131.32597	14	Travel	Toko S&j Titanium dan Rental Mobil Kota Sorong	Jl MAWAR LORONG 6 / ANGGREK 7 , LORONG SAMPING MESJID ALHIKM
+-0.89299	131.32599	9	Cafe	V-sport cafe	Sungai kamundan
+-0.89306	131.32172	67	Other places	Mustika_mombabycare	jl. malibela (ladar malibela residence)
+-0.89307	131.31624	35	School	TK Kartika XXII	Sorong
+-0.89307	131.31680	39	Other places	Pegadaian Upc Klasaman	Sorong
+-0.89307	131.32942	15	Church	Gereja Bethel Malasilen Sorong Papua	Sorong
+-0.89308	131.31331	39	Other places	Griya Victory Residence	Jalan Victory Km 10
+-0.89315	131.31633	32	School	TK Kartika VI	Bar
+-0.89316	131.31731	17	Restaurant	WR Makan Sabar Subur	Jalan Basuki Rahmat KM/10
+-0.89317	131.32477	54	Other places	Mila Oriflame Sorong	Jalan Mawar 2
+-0.89320	131.31749	39	Restaurant	Waroeng Jawa Timur	Jl. Basuki Rahmat
+-0.89321	131.31912	16	Hotel	PERUMNAS KM.10 Sorong-Papua Barat	Jalan Baronang Raya 2
+-0.89325	131.32835	13	Church	GKI Betel Malasilen	Bar
+-0.89325	131.32962	5	Church	GPdI Victory	Jl. Arjuna
+-0.89326	131.32257	10	Sport	Futsal Harapan Indah Sport Zone	Jalan Melati 2 komplex Harapan Indah KM.10
+-0.89327	131.32176	39	Beauty and barber	Wcare	Jl. Raya Melati No.6
+-0.89331	131.31667	24	Church	GKI Oikumene	Jl. Basuki Rahmat
+-0.89331	131.31842	42	Other places	Pasar Perumnas,sorong	Sorong
+-0.89333	131.32179	21	Restaurant	Warung Makan Pojok Madiun	Harapan indah
+-0.89334	131.31734	38	Restaurant	Martabak Telur and Terang Bulan Ammar	Jl. Basuki Rahmat
+-0.89339	131.32230	5	Sport	Harapan Indah Sport Zone	No Jl. Cendrawasih No.1
+-0.89347	131.31804	52	Beauty and barber	Barber	Jalan Basuki Rahmat 3
+-0.89354	131.30734	28	Church	Pos Pelayanan Kalvari	Kpr Btn
+-0.89357	131.32788	51	Beauty and barber	Sparkle Beauty House (Premium Nail Art, Eyelash dan Japanese Head Spa)	Jl. Anggrek Raya
+-0.89359	131.31787	63	Other places	Agen Sembako Sinar Muda	Sorong
+-0.89359	131.32185	72	Beauty and barber	Lily Studio Sorong	Jl. Raya Melati HARAPAN INDAH No.KM 10
+-0.89360	131.31682	28	Shop	Venus Parabola Toko	Jalan Jenderal Basuki Rachmad Pert Batalyon
+-0.89360	131.32228	27	Sport	Harapan Indah Fitness	Jalan Kamboja Raya 4
+-0.89364	131.31708	33	Hospital	Rsad Dr Aryoko	Sorong
+-0.89366	131.31792	26	Pharmacy	apotik perumnas	Jl. Baronang Raya
+-0.89368	131.31712	46	Shop	Al Fatih Accessories	Jl. Basuki Rahmat Kompleks Pertokoan Batalyon 752 No.10
+-0.89372	131.31732	10	Cafe	Bangi Kopi Sorong	Jalan Basuki Rahmat 7
+-0.89372	131.31732	37	Shop	A3 cell sorong	Jalan Basuki Rahmat 7
+-0.89372	131.31732	43	Car and motorbike	ISUZU Sorong 2022	Jalan Basuki Rahmat 7
+-0.89372	131.31732	43	Other places	Kompleks Perumahan Keuangan Sorong	Jalan Basuki Rahmat 7
+-0.89372	131.31732	6	Cafe	Cafe Teras Kayu	Jalan Basuki Rahmat 7
+-0.89372	131.31732	60	Other places	Kara Beauty	Jalan Basuki Rahmat 7
+-0.89372	131.31732	7	Shop	Krisbow Sorong	Jl.Basuki Rahmat km.9
+-0.89372	131.31772	39	Other places	Dr Agus Senolinggi, S.pa	Perumnas
+-0.89373	131.31770	13	Pharmacy	Apotek Manyar	Jl. Basuki Rahmat
+-0.89373	131.32358	39	School	Ruang Teduh	Jalan Flamboyan 1
+-0.89373	131.33444	18	Government office	Dinas Perumahan dan Permukiman Kota Sorong	Sorong
+-0.89377	131.32018	14	Hotel	Perumnas Sorong, papua barat	Jalan Cakalang 10
+-0.89382	131.33005	26	Shop	Kitanini Cctv Sorong	Jl. Makbon No.12
+-0.89389	131.31808	29	Hotel	PerumKost Eksklusif Sorong	Jl. Kakap No.8B, RT.001/RW004/RW.Perumnas, Kel
+-0.89391	131.31754	65	Other places	Dapur Erlita	Jalan Basuki Rahmat 3
+-0.89392	131.31735	31	Other places	Kantor Pos LE Klasaman	Jalan Batalyon 734
+-0.89394	131.32399	9	Mosque	Masjid Al Islah	Jl. Flamboyan 3
+-0.89396	131.32254	36	Other places	Bem Fk Unipa	Jalan Kamboja Raya 21
+-0.89400	131.31686	22	Car and motorbike	Mandiri Tunas Finance - Sorong	Jl. Basuki Rachmat km. 12 elurahan Klawuyuk, Depan Batalyon
+-0.89401	131.32391	32	Other places	MI Al Ishlah Harapan Indah	Jl. Anggrek Raya 4
+-0.89405	131.32214	33	Cafe	Pondok Kopi Wifi	Jalan Kamboja Raya Klawuyuk Sorong Tim
+-0.89407	131.32233	37	Restaurant	Rumah makan Magetan	Jl. Raya Melati
+-0.89411	131.31346	37	Other places	Cahaya Islam Papua	Jl. Frans Kaisiepo, Km. 8 kel. Malaingkedi
+-0.89411	131.32416	36	Shop	Haidrink	Jl. Flamboyan No.3
+-0.89412	131.33208	34	Other places	Gereja Advent Yordan	Jl. Sorong - Makbon
+-0.89413	131.32394	72	Other places	Atap Onduline Papua Maluku-Jasa Pasang & Penjualan Atap Bitumen Gelomb	Jl. Flamboyan No.3, RT.02/RW.07, Klawuyuk, Distrik Sorong Ti
+-0.89416	131.32124	43	School	TK Solafide V Kasih	Bar
+-0.89416	131.32269	54	Beauty and barber	The Tampan Barbershop	Jl. Flamboyan No.2
+-0.89416	131.32326	44	Other places	Variasi Mobil OTTOKINI	Jl Flamboyan Raya, Gg Buntu Harapan Indah Kota Sorong
+-0.89418	131.32985	15	Church	Gereja Katolik St.yohanes Pemandi Kl.13 Sorong	Kl.13
+-0.89425	131.31866	24	Mosque	Masjid Al Ikhlas	Sorong
+-0.89425	131.32860	8	Clinic	Prima Raga Refleksi 354	Jalan Sungai Kamundan 3
+-0.89426	131.31830	14	Shop	Toko Pakan Ikan Hias	Perumnas Km. 10
+-0.89426	131.32906	29	Restaurant	Easy Shop	Jl. Sungai Kamundan
+-0.89433	131.31282	14	Hotel	Victory Indah Permai - VIP Sorong	Sorong
+-0.89437	131.31799	14	Cafe	The Camp Coffee	Jln.Basuki Rahmat Km.11
+-0.89438	131.32373	59	Other places	Jalan Flamboyan Gang 1	Jl. Anggrek Raya 1
+-0.89441	131.32236	1	Cafe	MALLAWAmart	Jalan Kamboja Raya 7
+-0.89443	131.30745	36	Other places	Gereja GPI Bethlehem Perumahan BTN Sorong - Papua Barat	BTN KILO 9,5 KOTA SORONG
+-0.89447	131.30719	19	Church	GPI Papua Jemaat Bethlehem	BTN Kilo 9
+-0.89450	131.31274	59	Other places	Toko Resty Air Ro Dan Mineral Garuda Fresh Water	jalan aries victory km 10, pos 98412 sorong Manoi kota soron
+-0.89459	131.32886	29	Other places	Bimbel Kursus Rumah Sukses	JL. S. KAMUNDAN MASUK No.KM.12
+-0.89459	131.33546	14	Cafe	Nirvana Food	Check via google map NIRVANAFOOD
+-0.89460	131.31892	54	Other places	SD Inpres 36 Perumnas	Sorong
+-0.89464	131.31021	68	Other places	Complex Dokarim	Jl. Selat Obi
+-0.89471	131.31906	15	School	Sdn Inpres 109 Perumnas Sorong	Perumnas
+-0.89474	131.31837	47	Other places	Base Digitall	Jalan Perumahan KPR PDAM 6
+-0.89480	131.32623	16	Mosque	Masjid Al-Hikmah	Jalan Anggrek Raya
+-0.89496	131.31848	5	Restaurant	RM Padang Jakarta	Jl. Basuki Rahmat, RT.01/RW.05
+-0.89499	131.33092	27	Shop	Toko Nabasa	Jl. Sorong - Makbon
+-0.89506	131.32112	43	Other places	Gpdi Eferata Kota Sorong	Jl.Gang Melati III Harapan Indah
+-0.89507	131.31197	1	Mosque	Masjid Nur-Ilham	Jl. Kanal Victory
+-0.89507	131.31868	32	Hospital	Maifan Center Sorong	Klawuyuk East Sorong
+-0.89513	131.33133	14	Church	Gereja Katolik St.yohanes Pemandi Kl.13 Sorong	Kl.13
+-0.89515	131.32961	31	Shop	JUJU Collection	Sorong
+-0.89517	131.31866	39	Other places	Lion Parcel - Klawuyuk	Jl. Basuki Rahmat,Kec. Sorong Utara
+-0.89518	131.33530	34	Restaurant	Betta Fish Store	Jl. Sorong - Makbon
+-0.89520	131.32109	10	Church	GPdI jemaat Eferata	jl.gang melati 3 perumahan harapan indah(blkg sekolah moria)
+-0.89523	131.32953	32	Other places	bengkel las kawanua sorong	Jl. Sungai Kamundan
+-0.89523	131.33151	2	Restaurant	SRC Sumber Agung	Jl. Sorong - Makbon
+-0.89524	131.32640	31	Other places	Nasi Goreng Barasa Sorong	Jl. Selebesolu, Km.12, (Depan RSUD Selebesolu), Klawalu, , S
+-0.89524	131.32640	47	Other places	CV. Arka Multi Synergi - Sorong	Jl. Sejahtera V (KPR Kadar Sejahtera)
+-0.89524	131.32640	50	Other places	Pesona Drink Sorong	Jl. Suteja Perum Gps04 Blok E5
+-0.89524	131.32640	66	Other places	Mustika_mombabycare	jl. malibela (ladar malibela residence)
+-0.89526	131.32166	21	Sport	Alam Futsal	Klawuyuk Sorong
+-0.89527	131.31863	4	Bank	Bank Menara Cendrawasih Papua	Jl. Basuki Rahmat No.41, KM No.10,5
+-0.89528	131.32722	43	Other places	Rascool 12	Sorong
+-0.89532	131.31897	42	Other places	PT. Mandiri Tunas Finance Cabang Sorong	Jl. Basuki Rachman
+-0.89536	131.31815	55	Other places	Cinema 21 mall Panakukang	Panakukang kompleks
+-0.89539	131.31889	12	Bank	Bank Papua KCP Klasaman	Sorong
+-0.89544	131.31905	54	Other places	Man Model Sorong	Sorong
+-0.89545	131.31943	40	Other places	Ayam Kriuk Yummy	Ayam Kriuk Yummy, Jl. Sungai Maruni No.Km 10, Klawuyuk, Dist
+-0.89554	131.31895	19	Shop	Toko Central	Bar., depan batalyon Jl. Basuki Rahmat No.762
+-0.89564	131.32327	19	Cafe	Niar Cafe	Jl. Kamboja Raya
+-0.89567	131.31952	1	Cafe	Charac.ter coffee house	Jl. Basuki Rahmat
+-0.89571	131.32532	42	Shop	@hadiahin_	Jl. Anggrek Raya 3 No.45
+-0.89571	131.33582	7	School	SMA Averos	Jl.D.E.Osok
+-0.89573	131.31906	69	Beauty and barber	Salon Cantik	Jl. Basuki Rahmat
+-0.89575	131.31911	4	Cafe	Warkop rakjat	depan batalion 752, Jl. Basuki Rahmat
+-0.89576	131.31946	39	Cafe	Alur Cerita Cafe	Sorong
+-0.89576	131.32457	21	Restaurant	Warung Makan Bakso Cemawis	Klawuyuk East Sorong
+-0.89578	131.32463	53	Other places	PT. Berkat Secilia Mandiri	Jalan Anggrek Raya 8
+-0.89593	131.31114	6	Church	Gereja Gspdi Beth Eden	Unnamed Road
+-0.89598	131.33374	40	School	SSC Sanggar senam Cantik	Sorong
+-0.89602	131.32469	33	School	Hafizh Qur'an Indonesia Sorong	Jalan Anggrek Raya 2 9
+-0.89608	131.33003	59	Car and motorbike	Bengkel pmj	Sorong
+-0.89616	131.32750	64	Other places	Rumah Dinas BMKG DEO Sorong	Sorong
+-0.89629	131.33014	8	Shop	Toko Mira	Jl. Sungai Kamundan
+-0.89637	131.33058	59	Other places	Cv.Yoel Perkasa	Unnamed Road
+-0.89642	131.33031	12	Pharmacy	Apotek Family Farma	Jl. Sungai Kamundan Masuk No.KM. 12
+-0.89645	131.33292	46	Other places	MI Sains Al-Hidayah	Sorong
+-0.89648	131.33401	29	Other places	Rumah Kata Sorong	Jl. Dorowati
+-0.89650	131.32500	65	Other places	Khadijah & Mubeen	Jalan Anggrek Raya 1 5
+-0.89650	131.33055	48	Other places	Lapak Mazla Lee	Jl. Sorong Aimas Km. 15, Samping Kantor Pertanian, Kota Soro
+-0.89650	131.33055	49	Other places	Humas Ikaswara Official	Jl Patriot km12, Klawuyuk
+-0.89655	131.33066	5	Hospital	Puskesmas Klasaman	Jalan Sungai Kamundan Giwu
+-0.89656	131.31940	30	Other places	Panca Tunas Harapan	Jalan Basuki Rahmat
+-0.89675	131.33133	18	Hospital	RSUD. Umum Kampung Baru Sorong	Sorong
+-0.89685	131.30109	54	Other places	Spm Ampari Jayapura	Sorong
+-0.89686	131.32042	13	School	SMA YPPKK Moria	Jalan Basuki Rahmat KM/10
+-0.89686	131.33067	20	School	TK Bustanul Athfal Aisyiyah 3	Jl.S Kamundan
+-0.89705	131.32832	42	Restaurant	Dapur mama wulan	Jl. Anggrek Raya 2
+-0.89708	131.33057	4	School	SD Negeri Inpres 68	Jl. Sungai Kamundan
+-0.89746	131.33295	36	Other places	Tk Ra Avicenna	Km. 12 Masuk
+-0.89756	131.32001	7	Shop	Toko Bingah	Wa O&l2lllOO74O, Jl. Basuki Rahmat
+-0.89762	131.30203	10	Restaurant	Dapur Mama Ta	Jl. Sejahtera No.13-14
+-0.89765	131.33321	64	Other places	Paddleboard Sorong	ataa street, Mentari 11A
+-0.89770	131.31967	35	Restaurant	Anugrah Cafe & Resto	Jl. Basuki Rahmat
+-0.89775	131.31978	40	Other places	Kampus AKPER Sorong	Jalan Basuki Rahmat
+-0.89800	131.33441	33	Other places	Bengkel Las Blitar Jaya	Jl. Sadewa I
+-0.89801	131.30046	47	Other places	CV. Arka Multi Synergi - Sorong	Jl. Sejahtera V (KPR Kadar Sejahtera)
+-0.89802	131.33054	31	Minimarket	Mega Fef	8f739b51880db2e
+-0.89806	131.33176	21	Mosque	Masjid Al Hidayah	Jl. Dorowati
+-0.89825	131.33025	19	Pharmacy	Apotek Kasih Farma	Klawuyuk East Sorong
+-0.89838	131.31947	10	Hospital	Politeknik Kesehatan Kemenkes Sorong	Jalan Basuki Rahmat
+-0.89854	131.32729	32	Other places	Bimbel Taman Berkah	Jalan Sangaji Gonop KM 12 Masuk (Gang Bhineka)
+-0.89855	131.33063	27	Other places	Nasi Goreng Barasa Sorong	Jl. Selebesolu, Km.12, (Depan RSUD Selebesolu), Klawalu, , S
+-0.89856	131.31952	17	School	Kampus Poltekes Sorong	Jalan Malibela
+-0.89857	131.31960	35	School	Perpustakaan dan Labkom Poltekkes Kemenkes Sorong	Sorong
+-0.89858	131.30696	3	Hotel	Kos-Kosan Biru	Jl. Kanal Victory
+-0.89860	131.33479	29	Other places	Semeru Rental Sorong	JL.Sadewa II, Km.12, Rt.004, Rw.003
+-0.89862	131.30058	24	Church	GMAHK 7 Jemaat Victory	Sorong
+-0.89863	131.32724	5	School	Smp Alam Inspirasi - Pesantren Tahfidz	Jl. A.M. Sangaji Gonof, KM 12 Masuk, Klasaman, Distrik Soron
+-0.89864	131.32205	7	School	UNVIC Sorong	Jl.Basuki Rahmat Km 11.5
+-0.89874	131.32936	42	Shop	Kembar Baby Kids Shop	Jl. A.M. Sangaji Gonof
+-0.89878	131.32974	14	Cafe	ROEMAH KOPI Coffee & Roastery	Jl. A.M.Sangaji Km. 12 Masuk samping Bank Mandiri Klasaman S
+-0.89880	131.32962	55	Other places	Diajeng Studio	Jl. A.M. Sangaji Gonof
+-0.89881	131.32977	23	Restaurant	Steak House	Jl. A.M. Sangaji Gonof
+-0.89883	131.33145	24	School	MTs Sains Algebra	Sorong
+-0.89884	131.30843	29	Other places	Stikes Papua	Jl. Kanal Viktory, Km.10 Pantai, Klawalu, Sorong Timur, Kota
+-0.89884	131.32112	15	Shop	Papua Bangunan	Jl. Basuki Rahmat No.780
+-0.89885	131.32925	17	Pharmacy	Apotek Salfin	Bar
+-0.89885	131.32971	30	Car and motorbike	Giant motor	Jl. A.M. Sangaji Gonof
+-0.89888	131.32970	19	Cafe	D'Teras Caffe	Jl. A.M. Sangaji Gonof
+-0.89891	131.32021	12	School	UPBJJ UT Sorong	Jln Malibela
+-0.89894	131.30888	10	School	Sekolah Tinggi Ilmu Kesehatan Papua	Jl. Kanal Viktori Km. 10
+-0.89896	131.33363	14	Church	GKP Jemaat Ekklesia	Sorong
+-0.89899	131.32100	12	Shop	Skechers Paragon Square Sorong	Jl. Basuki Rahmad KM.9, Sorong - West Papua
+-0.89902	131.32121	63	Car and motorbike	Jack Racing	Bar
+-0.89906	131.32935	30	Restaurant	WR Makan Nasi Gandul Khas Pati	Jl. A.M. Sangaji Gonof
+-0.89908	131.31783	38	Other places	Malibela Luv Garden	Denny Sia Jl. Malibela, KPR Permata Timur lrg.Matoa, Blk. B
+-0.89912	131.32715	31	Travel	Kurkapa Trip Raja Ampat Tour & Travel	Jalan Dorowati 17
+-0.89919	131.32872	50	Other places	PT. AKAM	JL Sangaji Gonof
+-0.89921	131.31876	22	Cafe	Akper Mabes Rekomper B	Jalan Malibela 4
+-0.89930	131.31430	12	Church	GKPMI Jemaat Kasih Abadi	KPR KASRETA
+-0.89942	131.31862	28	Sport	Penyu Nusantara	Jl. Warmasen, Km. 13
+-0.89947	131.32883	32	Restaurant	Bakso Arema Lembu Agung	Jl. A.M. Sangaji Gonof
+-0.89950	131.32057	30	Pharmacy	UPTD Instalasi Farmasi Kota Sorong	Klawalu East Sorong
+-0.89955	131.32802	4	Hotel	Mulia Indah Group	Jl. A.M. Sangaji Gonof No.Km. 12
+-0.89959	131.31993	32	Other places	Sanggar Seni Nani Bili Art School	Jalan Basuki Rahmat Km 12.5 Moyo Permai
+-0.89964	131.31786	6	Cafe	Tuantana Coffee	Jl. Malibela No.39
+-0.89965	131.32547	57	Other places	Sekretariat Ikaswara	Sorong
+-0.89968	131.32138	68	Other places	Toko Osan	Jl. Basuki Rahmat
+-0.89968	131.32803	15	Hotel	Hotel MIG 1	Jl. Kresna
+-0.89981	131.31377	46	Other places	Perumahan Kasrem	Sorong
+-0.89982	131.32771	40	Restaurant	Jakarta Pastry Sorong	Jalan A M Sangaji 12
+-0.89984	131.32195	28	Other places	SMK Negeri 3 Sorong	Jalan Basuki Rahmat KM/12
+-0.89986	131.32762	6	Bank	Bank Arfindo Kas	Jl. A.M. Sangaji Gonof
+-0.89991	131.31410	41	Other places	Perumahan Kasrem	Sorong
+-0.89991	131.32843	60	Car and motorbike	Arta Jaya Motor	Jl. Sorong - Makbon masuk No.km 12
+-0.89992	131.31351	38	Other places	Kpr Btn Kasrem Jln Malibela	Jln Malibela
+-0.89996	131.32831	35	Other places	Gevrain Custom	KM. 12 Masuk, Jl. Kresna Jl. A.M. Sangaji Gonof
+-0.89999	131.32175	10	Government office	Bpjs Ketegakerjaan Cabang Papua Barat	Jalan Basuki Rahmat KM/12
+-0.89999	131.32175	18	Shop	Dellimart Official Account	Dellimart, Paragon Square Mall Sorong, Papua Darat Daya, Jl
+-0.89999	131.32175	29	Park	Perumahan Nurlela Green Park KM 13	Jalan Basuki Rahmat KM/12
+-0.89999	131.32175	4	Church	Gereja Katolik Paroki St. Yohanes Pembaptis Klasaman	Jalan Basuki Rahmat KM/12
+-0.89999	131.32175	41	Other places	Fifgroup Cabang Sorong	Jalan Basuki Rahmat KM/12
+-0.89999	131.32175	52	Other places	SMP Nusantara Kota Sorong	Jalan Basuki Rahmat KM/12
+-0.89999	131.32175	63	Other places	ALUMNI SMK N 3 SORONG (STM) Papua Barat	Jalan Basuki Rahmat KM/12
+-0.89999	131.32175	68	Other places	Erlita Fashion	Jalan Basuki Rahmat KM/12

@@ -1,0 +1,751 @@
+-6.80628	108.73081	21	Beach	Pantai Baro Gebang	Unnamed Rd
+-6.80637	108.73131	38	Travel	Baro Gebang	Desa Gebang Mekar, Kec. Gebang, Kabupaten Cirebon
+-6.80750	108.77249	37	Other places	Ci Beru	Jawa
+-6.80783	108.72934	37	Other places	Ci Beres	Cirebon Kabupaten
+-6.80963	108.76641	37	Other places	Kali Gandu	Jawa
+-6.80977	108.79042	56	Other places	Miftah Surur Dr	Jalan Raya Losari Timur 42
+-6.81028	108.71889	39	Other places	Kali Maskumambang	Cirebon Kabupaten
+-6.81333	108.75916	37	Other places	Kali Tersana (vattendrag i Indonesien, Jawa Barat)	
+-6.81351	108.72716	26	Sport	Lapang Bola Gigir Lintang	Cirebon Kabupaten
+-6.81403	108.72675	25	Restaurant	warung kupluk	Unnamed Road
+-6.81490	108.72775	13	Government office	Kantor Desa Gebangmekar	Gebang Mekar
+-6.81515	108.73338	39	School	Yayasan Pesantren Darul Ulum	Jalan Gebang Mekar
+-6.81590	108.70392	6	School	BPKel Oi Pondokku Babakan Ciwaringin Cirebon	Jalan Gondang Manis 52
+-6.81611	108.77971	39	Other places	Kali Pajodangan (vattendrag i Indonesien, lat -6,82, long 108,78)	
+-6.81650	108.72014	46	Health	Terapi Kejantanan Pria Cirebon	Jalan Gebang Kulon 9
+-6.81660	108.72346	5	Sport	Sanggar Aurora Aerobic Fam	Jln. Raya cirebon-losari No.KM. 21
+-6.81676	108.72160	26	Restaurant	Swikee Waled	Gebang Kulon
+-6.81681	108.73516	41	Restaurant	Swikee Gebang	Jalan Raya Gebang
+-6.81691	108.72601	16	Restaurant	Kedai Macan	Cirebon Kabupaten
+-6.81697	108.72056	7	Restaurant	Lamongan Jaya H. Amir	Jl. Nasional 1
+-6.81704	108.72331	13	Travel	Agen Resmi PO.Dedi Jaya (Gebang - Cirebon)	gebang-cirebon
+-6.81705	108.72452	16	Shop	Toko Akur Elektronik	Cirebon Kabupaten
+-6.81708	108.72313	22	Hotel	Gebang Kulon	Desa Gebang Kulon
+-6.81713	108.72787	66	Other places	Petoran Gebang Mekar	Cirebon Kabupaten
+-6.81716	108.72166	-17	Indomaret	Indomaret	8f8d89736c12506
+-6.81722	108.72382	24	Government office	Kantor Kuwu Gebang Kulon	Cirebon Kabupaten
+-6.81723	108.71598	2	Gas station	Spbu Gebang	Jalan Cirebon - Brebes
+-6.81723	108.72343	8	Mosque	Baiturrahmah Great Mosque	JL. Cirebon - Brebes
+-6.81736	108.72437	2	Bank	Bank BRI Unit Gebang	Jl. Raya Cirebon Losari
+-6.81738	108.71947	34	Other places	Polsek Gebang	Jalan Raya Soekarno Hatta No.Km 21, RT.003/RW.007
+-6.81741	108.71664	34	Other places	PT Azizan Wesi Utama Cbg Cirebon	Jl Raya Gebang Ciledug, Gebang Kulon Kec Gebang
+-6.81742	108.71967	31	Other places	Puskesmas Gebang ceria	Jalan Raya Cirebon Losari No.KM, RW.21
+-6.81746	108.71603	2	Gas station	Spbu Gebang	Jalan Cirebon - Brebes
+-6.81752	108.71423	42	Other places	Seaman Jaya Maritime Training Center	Jl. Cirebon - Losari KM. 25 Desa Gebang Kulon, Kec. Gebang
+-6.81763	108.72171	49	Other places	Top Multimedia Rental Proyektor Cirebon	Jl. P. Sutajaya
+-6.81765	108.72369	31	School	SDN 1 Gebangkulon	Jl.Soekarno - Hatta No.02 Desa Gebangkulon, Kecamatan Gebang
+-6.81773	108.71187	14	Restaurant	Rumah Makan Bus Haryanto	Jalan Raya Kalipasung 1
+-6.81785	108.72218	45	Shop	Latiqa Collection	Jl. Pangeran Sutajaya No.81
+-6.81788	108.70463	8	Minimarket	Alesha Reload	Jalan sebelah utara, RT.002/RW.001
+-6.81794	108.72407	36	Car and motorbike	Agg MOTOR	jln.pangeran sutajaya hulubanteng pabuaran
+-6.81794	108.72799	4	Restaurant	Pasar Gebang	Jalan Raya Gebang Mekar
+-6.81797	108.72691	32	Shop	Bg - Barokah Gordeng	Fly over pasar ikan gebang
+-6.81799	108.73051	14	Beach	Pantai Baro Gebang	Jalan Pantai Gebang
+-6.81803	108.72105	0	School	SMP Negeri 1 Gebang	Jl. Pangeran Sutajaya No.81
+-6.81804	108.72823	22	Place of worship	Wihara Bodhi Dharma	Gebang Mekar, Gebang, Cirebon 45191
+-6.81805	108.72739	53	Other places	Madrasah Ibtidaiyah Hulubanteng	Ds Hulu Banteng,Babakan, PABUARAN, Indonesia
+-6.81805	108.72741	9	Cafe	Club Baro Ceria	Pasar Gebang Blok. Kaligelang No. 42
+-6.81808	108.72814	42	Other places	D'lovely Beauty Gebang	Jl.Pangeran Sutajaya Gebang Kulon
+-6.81811	108.72837	41	Shop	Toko Emas Srikaya	Jl. Pantura No.431
+-6.81819	108.72854	8	Restaurant	Warung Makan Mba Eny	Jl. Nasional 1
+-6.81823	108.72168	15	Shop	Waroong Kacamata Gebang	Jalan Pangeran Sutajaya 150m
+-6.81827	108.70513	27	Shop	HEBEL HOME	Jl. Nasional 1, Kalipasung, Kec. Gebang, Kabupaten Cirebon
+-6.81831	108.72897	7	Hotel	Pondok Pesantren Darul Ulum	Jalan Raya Soekarno - Hatta No.01
+-6.81833	108.70437	61	Other places	BG Sejahtera	Jl. Raya Kalipasung No.08
+-6.81840	108.70486	35	Other places	Gantari distributor bata ringan	Jl. Nasional 1 Kalipasung Kec. Gebang
+-6.81843	108.70321	69	Other places	Pusat Herbel Terpercaya Dan Amanah	Jalan Raya Cirebon-Tegal 17
+-6.81844	108.70322	43	Other places	Pt. Indotak Jaya Abadi - Fisherman	DUSUN 02 RT.001 RW.003 DESA KALIPASUNG KEC. GEBANG KAB. CIRE
+-6.81850	108.70398	7	Mosque	Masjid kalipasung	Pantura
+-6.81851	108.72252	5	School	MTs Global Al-Rahmah	Jalan Gebang Ilir 1
+-6.81853	108.70438	-22	Indomaret	Indomaret Kalipasung (TL6D)	Jl. Raya Kalipasung Ds.Kalipasung Kec Gebang
+-6.81854	108.70343	41	Other places	Toko Galon	Jl. Pantura No.34
+-6.81854	108.72269	9	School	SD Islam Terpadu Al Rahmah	Cirebon Kabupaten
+-6.81855	108.72818	21	Shop	CK Bandana	CHIP MERCH, Jl Pangeran Sutajaya Gebang Ilir (Jl Prapatan Pa
+-6.81861	108.72480	24	Government office	TPU Astana Karang Dogolan	Cirebon Kabupaten
+-6.81862	108.72924	34	Other places	Western Union	Jl Gebang Ilir No 78
+-6.81864	108.73054	28	Sport	AREPEL FC Gembongan Mekar	Cirebon-Losari 3
+-6.81868	108.70403	32	Other places	Kantor Kuwu Kalipasung	Jl. Pantura
+-6.81870	108.72803	40	Restaurant	Warteg Candra	Cirebon Kabupaten
+-6.81880	108.73064	21	School	MGMP Fisika SMK Kabupaten Cirebon	Cirebon-Losari 1
+-6.81886	108.70935	-10	Gas station	Pom Bensin Kalipasung Cirebon	Cirebon Kabupaten
+-6.81903	108.70397	39	Other places	Kantor Pt.rnb	Jl.Lapang Bola Rt.03/06 Desa Kalipasung Kec.Gebang Kab.Cireb
+-6.81904	108.72897	8	Shop	Kroya.co Home Store	Jl. Pantura
+-6.81905	108.70492	27	Restaurant	Kalipasung	Cirebon Kabupaten
+-6.81906	108.72728	27	School	Bima Mandiri	Jalan Pangeran Sutajaya
+-6.81913	108.72308	48	Other places	Gebang Permai Residence	Desa Gebang Ilir, Kec. Gebang
+-6.81924	108.73067	14	Shop	Elfagy Computer / Arsya Wifi Solusi Data Prima	sebelum tanjakan fly over, jl pantura desa gebang ilir
+-6.81925	108.72774	35	Other places	Organ Dian Anik	Jl. Pangeran Sutajaya - Gebang Ilir Kabupaten Cirebon - Jawa
+-6.81927	108.72779	5	Restaurant	Ayam 09 Pecel Lele Gebang Jaya Sabil	Jl. Gebang - Ciledug
+-6.81938	108.72781	34	Other places	Gestun GCM	Jl. Pangeran Sutajaya No.3
+-6.81939	108.73175	2	School	MI Smart Darul Ulum	Jl. Pantura No.431
+-6.81941	108.72965	51	Other places	SDN 1 Gebangilir	Cirebon Kabupaten
+-6.81945	108.72769	-8	Alfamart	Alfamart Gebang Hilir	Gebang
+-6.81946	108.72127	43	Restaurant	Dapoer Oemah Aar	Perum Gebang Lestari, Gebang Kulon. Kab Cirebon
+-6.81952	108.72115	10	Shop	Ufidz Shop	Perum Gebang Lestari No.Blok A
+-6.81952	108.72762	36	Other places	SD Negeri 2 Gebang	Jl. Pangeran Sutajaya Desa Gebang
+-6.81971	108.73156	4	Government office	Kantor Kuwu Gebangilir	Jl. Pantura No.431
+-6.81981	108.72740	7	Restaurant	Baso Moro Tresno	Jl. Gebang - Ciledug No.Desa
+-6.82022	108.72719	8	Shop	Sumber Telor Murah (S.T.M)	Jl. Pangeran Sutajaya blok Lebak
+-6.82038	108.72787	37	Other places	Aswaja Sharing Centre Gebang	Jl Raya Gebang Udik No 638 Rt 01/07 Gebang Cirebon
+-6.82042	108.72378	49	Other places	DubaiOffice	Jalan Gebang Ilir 2
+-6.82054	108.72040	39	Other places	Perumahan Mutiara Gebang	Jl. Pangeran Sutajaya Gebang Kulon
+-6.82097	108.72696	12	Restaurant	Bakso Solo Fortuna	Jl. Gebang - Ciledug
+-6.82100	108.70388	29	Other places	RR Print Percetakan	Dusun 03 Rt.005 Rw.006 Desa Kalipasung Kec. Gebang Kab. Cire
+-6.82118	108.72669	58	Other places	Kebuyutan	Dusun 1, RT./rw/RW.03 01
+-6.82128	108.73571	8	Government office	Kecamatan Gebang	Jl. Raya Gebang
+-6.82153	108.73658	31	Other places	SPBE Dana Usaha Makmur	Jl. Nasional 1 No.1
+-6.82155	108.73354	46	Other places	Perumahan Gebang Permai residence	Desa gebang ilir, gebang
+-6.82158	108.72679	15	Mosque	Abu Alamah Mosque	Cirebon Kabupaten
+-6.82159	108.72690	72	Other places	Segara Medica Gebang	jl. Pangeran sutajaya, samping masjid Abu Alamah Gebang Udik
+-6.82182	108.72160	2	Hotel	Perumahan Mutiara Gebang	Jl. Pangeran Sutajaya
+-6.82211	108.72672	-15	Indomaret	Indomaret	Jalan Pangeran Sutajaya Babakan Gebang 18
+-6.82215	108.73446	55	Other places	Perum Gebang Permai blok i no. 13	Jl. Raya Gebang Ilir No.20
+-6.82228	108.72649	33	Mosque	Masjid Al Amriyah	Jl. Gebang - Ciledug
+-6.82253	108.72481	26	School	SMP NU Gebang	Cirebon Kabupaten
+-6.82262	108.72373	4	School	SD Kauman Gebangudik	Jalan Karang Kaum
+-6.82262	108.72610	24	Shop	As Distro Sablon N Merchandise	jl. pangeran sutajaya desa gebangudik blok kaum kec. gebang
+-6.82267	108.72437	44	Restaurant	Abnah	Jalan Karang Kaum 3
+-6.82267	108.73402	18	Mosque	Masjid Al Ikhlas	Cirebon Kabupaten
+-6.82268	108.74106	16	Minimarket	Warung fatin	jln kud Mina bumi bahari blok petoran
+-6.82268	108.74106	36	Other places	Rumah Herbal Nasa	Jalan Gebang Udik 3
+-6.82268	108.74106	40	Other places	Seaman Jaya Maritime Training Center	Jl. Cirebon - Losari KM. 25 Desa Gebang Kulon, Kec. Gebang
+-6.82274	108.73491	62	Other places	The Colorfreak Gems And Antique Gallery	Jalan Gebang 16
+-6.82278	108.75916	11	Beach	Desa Playangan	Cirebon Kabupaten
+-6.82279	108.72386	18	Mosque	Masjid BAITUL GHOFUR	Cirebon Kabupaten
+-6.82280	108.72393	27	Mosque	Masjid Agung Gebang Pinatar	Jalan Karang Kaum
+-6.82293	108.72717	16	Bank	Gebang Udik Semboja	Semboja
+-6.82303	108.72633	62	Other places	SDN 1 Gebang Udik	Cirebon Kabupaten
+-6.82386	108.73804	30	Other places	PT New Hope Indonesia Cirebon	Gebang Ilir
+-6.82402	108.72632	2	School	Sekolah Dasar Al-Quran Imam Baihaqi	Jalan Pangeran Sutajaya Blok Singkil, Desa
+-6.82402	108.73402	29	Other places	SMKN 1 Gebang	Cirebon-Losari 1
+-6.82456	108.74301	38	Other places	Pondok Pesantren Al Muflihin	Jl. Pantura, RT.003/RW.005
+-6.82487	108.74283	0	School	SMK Muhammadiyah Gebang	Smp Muhammadiyah
+-6.82505	108.72153	7	Restaurant	Kedai Bambu Kita	Jl. Pangeran Sutajaya, blok Srigati
+-6.82516	108.72510	20	School	Pkbm Mentari Gebang	Jl. Pangeran Sutajaya No.372
+-6.82530	108.72618	25	Hospital	Stockist Center Gebaang Klinik	Jl. Gebang - Ciledug
+-6.82536	108.72623	27	School	Bima Mandiri	Jalan Pangeran Sutajaya
+-6.82564	108.74754	22	School	RA An Nur Gebang ilir	Dusun Balong Desa Gebang Ilir Kecamatan Gebang Kabupaten Cir
+-6.82569	108.74752	9	Mosque	Masjid Baitul Amin	Dusun Balong Desa Gebang Ilir Kecamatan Gebang Kabupaten Cir
+-6.82591	108.70428	45	Restaurant	Azizah Cake & Food	Desa Gagasari, RT.008/rw009/RW.Dusun 03
+-6.82593	108.74816	31	Restaurant	Warung D'Mira	Cirebon Kabupaten
+-6.82602	108.74938	33	Other places	Pool PT SIL Cirebon	Jl. Nasional 1 No.1
+-6.82615	108.74754	-5	Gas station	Kasandra Shiba Surya	Cirebon Kabupaten
+-6.82616	108.74734	6	Beach	Laut bendungan cirebon	Cirebon Kabupaten
+-6.82620	108.74768	17	Gas station	SPBU Pertamina 2445148	Jl. Nasional 1
+-6.82620	108.76012	2	Minimarket	Warung Sembako Dadan	Jl. Raya Playangan Gg. Ampera I No.152, RT.03/RW.01
+-6.82643	108.72626	39	Other places	Widya Store	Jl raya gebang - ciledug kecamatan gebang desa gebAng udik t
+-6.82651	108.73015	43	Other places	Q property Subsidi	pabedilan kidul, kec.pabedilan kab. cirebon
+-6.82653	108.72365	70	Other places	Ami Food Nusantara	Jl. Pangeran Sutajaya
+-6.82689	108.75204	17	Restaurant	Basecamp PSTI Resti Maharani Gebang	Cirebon Kabupaten
+-6.82696	108.71927	40	Other places	Toko Anak Sholeh	Jalan Gebang Kulon 2
+-6.82706	108.75526	10	Gas station	PERTAMINA	Cirebon Kabupaten
+-6.82707	108.75150	32	Other places	Jalurummum sablon	Masjid Baiturrahim, jl. H. Toyib desa Astana langgar blok Me
+-6.82719	108.70770	57	Other places	Kdm Farm	Cirebon Kabupaten
+-6.82728	108.75471	7	Restaurant	RM. Warteg Dani	Jl. Raya Playangan No.16
+-6.82738	108.76067	15	Mosque	Masjid Playangan	Cirebon
+-6.82742	108.76216	16	Restaurant	Warung Yana	Cirebon-Losari 1
+-6.82743	108.76180	25	Restaurant	Rumah produksi lumpia&pastel koko roy	Jalan Syekh Datul Kahfi 25
+-6.82743	108.76180	26	Car and motorbike	Toyota Cirebon	jalan brigend darsono no 14 Auto2000 Cirebon
+-6.82743	108.76180	44	Other places	Green Land Palimanan	Jl. Raya Cirebon - Bandung Km 20 Palimanan Barat, Cirebon
+-6.82743	108.76180	51	Other places	Adrian Rental Mobil	Perumahan Lohbunta Gg Pelangi V D21 No 11 Cirebon
+-6.82746	108.75941	3	Restaurant	warkop memes	Jl. Raya Playangan No.152
+-6.82747	108.76546	24	School	Pramuka Smansalos	Jalan Soekarno Hatta 101
+-6.82747	108.76546	43	Health	RS Harapan Sehat Losari	Jalan Soekarno Hatta 101
+-6.82766	108.76694	52	Other places	Terasi Udang Bonanza	Losari
+-6.82769	108.70338	22	Shop	Toko Cpr Prima	Jalan Desa Gagasari 48
+-6.82784	108.76056	27	Mosque	Masjid Baiturrokhim	Cirebon Kabupaten
+-6.82788	108.72173	31	Mosque	Mushollah Baitul Muslimin	Jl. Pangeran Sutajaya
+-6.82788	108.76894	2	School	SMK Yasmi Gebang	Jalan Raya Gebang
+-6.82807	108.72588	63	Other places	Galery Salma Undangan	Jalan Pangeran Sutajaya Desa Gebang, Blok
+-6.82815	108.75816	28	Shop	Alesha Cell	Unnamed Road
+-6.82820	108.75884	36	Cafe	Komunitas Zegen Motor Club	Cirebon Kabupaten
+-6.82836	108.75892	43	Other places	Stokis Playangan	Jalan Gebang Udik 1
+-6.82838	108.72574	7	Restaurant	Seblak Perawan	jalan pangeran Sutawijaya blok Demang desa gebang
+-6.82851	108.70394	16	Sport	G-Stadium Futsal	Jalan Desa, RT.2/RW.1
+-6.82851	108.72595	5	Restaurant	CV. Sumber Tani	Jl. Pangeran Sutajaya, RT.04/RW.04
+-6.82854	108.75726	28	Beach	Tpu Desa Playangan	Cirebon Kabupaten
+-6.82858	108.72595	28	Clinic	Milagros Cirebon Timur	jalan.pangeran sutajaya gebangudik
+-6.82867	108.72094	13	Mosque	Masjid Babussalam	05, Jl. Alternatif Desa
+-6.82875	108.72142	36	Car and motorbike	Yaman Motor	Cirebon Kabupaten
+-6.82882	108.72155	39	Other places	Bengkel Yaman Motor	Jl. Pangeran Sutajaya, Desa Gebang Kulon, Kec. Gebang, Kab
+-6.82887	108.76035	10	Shop	Dewi Cell Playangan	Jl. Pelayangan, Desa Pelayangan, Kec. Gebang, Kab. Cirebon
+-6.82905	108.77164	22	Mosque	Masjid Jamie Ghofurorrohim	Masjid Jami Ghofururrohim
+-6.82915	108.77441	27	Restaurant	Ayam bangkok super gebang babakan losari pabedilan cirebon	Cirebon Kabupaten
+-6.82918	108.77347	39	Other places	Polsek Losari	Jl. SoekarnoHatta 1
+-6.82928	108.77590	22	Restaurant	RM Setiawan	Jl. Raya Soekarno - Hatta No.Km.28
+-6.82937	108.70624	42	Other places	G Stadium Futsal Gagasari	Desa gagasari
+-6.82937	108.70624	53	Other places	Remaja Islam Musholla As-Sholihin	Jl. Kramat Blok Soga Ds. Gagasari-Gebang-Cirebon
+-6.82941	108.77232	49	Other places	Original Viking Persib N.A.313 Shop House Cirebon	Ds. Sidaresmi 01/03 Kec. Pabedilan
+-6.82941	108.77232	50	Other places	ROBBY CELL	DSN.MANIS RT.05/01 TERSANA - PABEDILAN
+-6.82941	108.77232	54	Other places	Jual Beli Kambing	GANG PAING SIDARESMI RT 006/RW 002, PABEDILAN
+-6.82974	108.72495	49	Other places	RudySalon Hair&Beauty	gebang
+-6.83000	108.72700	34	Other places	Rumah Herbal Nasa	Jalan Gebang Udik 3
+-6.83013	108.70815	17	Mosque	Masjid Baitul 'Atiq Desa Gagasari	Jalan Kalimaro
+-6.83013	108.72574	35	Shop	Hawa Grup	Jl. Gebang - Ciledug No.17
+-6.83022	108.78246	36	Bank	Bank Panin PT Tbk	Jalan Raya Losari 138
+-6.83023	108.72182	22	Attraction	Keraton Gebang	Cirebon Kabupaten
+-6.83028	108.70582	5	Hotel	Desa Gagasari,Gebang-Kota Cirebon	Gagasari Gebang Cirebon
+-6.83051	108.72572	14	Shop	Pusat Gadai Indonesia - Gebang	Jl. Pangeran Sutajaya, RT/RW 001/004,Desa Gebang
+-6.83062	108.72525	8	Government office	Kecamatan Gebang	Jl. Raya Gebang
+-6.83070	108.75570	55	Other places	PT. New Hope Farm Indonesia	Rt/Rw 002/001
+-6.83082	108.75397	33	Other places	Perumahan taman salsabila	Perumahan taman salsabilah
+-6.83127	108.75378	34	Restaurant	Warung Ibu Sum	jl terusan ciledug Jl. Raya Playangan
+-6.83135	108.72562	20	Government office	Kantor Kecamatan Gebang	Jl. Pangeran Sutajaya No.76
+-6.83138	108.75510	8	Park	Perum Playangan Taman Salsabila	Playangan
+-6.83143	108.72578	48	Shop	Bata Hebel Sbi	Desa Kalipasung kecamatan Gebang Kabupaten Cirebon
+-6.83144	108.71416	60	Other places	The Panorama Desa Gebang Kulon	Cirebon Kabupaten
+-6.83145	108.72098	14	Shop	Carel Jaya Las	Jalan Pangeran Sutajaya
+-6.83154	108.72558	14	Restaurant	Bakso BMW	Jalan Pangeran Sutajaya Blok Pande, RT.03/RW.05
+-6.83170	108.71626	2	Restaurant	Saung Arsyi Cafe and Resto	Jl.pangeran sutajaya, Dusun 06, RT.002/RW.014
+-6.83188	108.71841	54	Other places	Karang Taruna Gebang Official	Cirebon
+-6.83190	108.72546	41	Car and motorbike	Mandiri Motor	Jl.Raya Dompyong Wetan Taman Tugu Macan CFD
+-6.83197	108.72540	68	Car and motorbike	Carwash Tiga 160	JL. P. Sutajaya KM 2 Dusun 04, Desa, RT.01/RW.04
+-6.83205	108.72546	2	Restaurant	Gocay Street Bbq	Jl. Gebang - Ciledug
+-6.83210	108.71965	61	Other places	SDN 2 Gebang Kulon	Cirebon Kabupaten
+-6.83256	108.78507	35	Restaurant	RM Tower Lesehan	Cirebon-Losari
+-6.83364	108.78680	35	Restaurant	Rumah Makan Famili Baru 2	Jl. Nasional 1
+-6.83373	108.78361	28	Other places	Ponpes al-asy’ariyah putra 02	Kalisari losari
+-6.83376	108.72506	26	Shop	Afada store pusat grosir hijab gebang cirebon	Jl. Pangeran Sutajaya blok karang anyar, RT.002/RW.004
+-6.83376	108.74191	45	Other places	Burok Putra Nada Jaya	blok.jidur desa gebang udik kec.gebang kab.cirebon
+-6.83393	108.72503	43	Other places	SMPN 1 Gebang	Jalan Pangeran Sutajaya 347
+-6.83425	108.78674	27	Shop	Perum Pegadaian	Jalan Soekarno Hatta 329
+-6.83439	108.78870	15	Health	Klinik Mata Losari	JL. Soekarno Hatta, Dusun Kemasan, Desa Losari Lor
+-6.83439	108.78870	47	Car and motorbike	Anang Daya Honda	Jl Raya Soekarno-Hatta Dusun Panggang Losari lor kecamatan L
+-6.83446	108.72481	61	Other places	MJT 2 (Mekar Jaya Tani)	Jl. Gebang - Ciledug
+-6.83454	108.78805	39	Other places	Gnm Shipping Marindo Cirebon PT	Jalan Soekarno Hatta,Tuksari,Panggangsari
+-6.83464	108.78841	21	School	Lpk Banghyang Songgong	dusun 3 tuksari
+-6.83468	108.70377	46	Other places	Jaya Tour and Travel Gagasari	Jalan Desa Gagasari 48
+-6.83491	108.78873	31	Bank	BPRKS Cab Losari	Cirebon-Losari 15
+-6.83493	108.78624	31	Mosque	Masjid Jami Ar Rohman	Cirebon Kabupaten
+-6.83507	108.79283	57	Other places	Desa Kalisari	Kec. Losari - Kab. Cirebon
+-6.83526	108.77506	64	Other places	SMP Islam Assunyah Losari	Jalan Irigasi, Losari
+-6.83534	108.71676	29	Church	Musala AL-HIDAYAH	Gang langgar Dusun 02, RT.001/RW.004
+-6.83575	108.72036	67	Other places	Bam Refleksi	Griya Samara blok ff no.6
+-6.83583	108.79148	35	Government office	Satuan Pelayanan PSDKP Wilayah Utara	Unnamed Road
+-6.83598	108.79237	18	School	Pondok Pesantren Kanak Kanak Tarbiyatul Wildan Nihayatul Amal LosariCi	Jalan KH. abu yazid desa Kalirahayu kecamatan losari kabupat
+-6.83598	108.79237	5	School	SMK Al-Asy'ariyah Losari Cirebon	Dusun II Desa Kalisari Losari Cirebon
+-6.83607	108.78855	13	Car and motorbike	DAYA MOTOR Losari	Jl. Raya Panggangsari No.1 ( Pasar Bawang ) Losari
+-6.83608	108.72482	37	Beauty and barber	Zahra Salon	Depan Perum Griya Samara, Jl. Gebang - Ciledug
+-6.83627	108.79241	29	School	KIOS BUAH MAS Al	DESA BARISAN,sblh selatan rel kereta api
+-6.83627	108.79241	54	Other places	OMAH ALAS	Jl. Irigasi Blok.Kemasan - Desa Losari Lor Cirebon
+-6.83627	108.79241	67	Beauty and barber	Saputri	losari
+-6.83627	108.79241	8	Sport	Sanggar Seni Tari Topeng Losari "Purwa Bhakti"	Jl. Losari - Ciledug, Ds. Barisan, Kec. Losari, Kab. Cirebon
+-6.83651	108.78751	32	School	Yayasan Al Husna Losari	Cirebon Kabupaten
+-6.83670	108.79391	50	Other places	PT. Karya Tani Semesta	Jl. Raya Soekarno - Hatta No.KM.30 No.78
+-6.83672	108.79325	26	Restaurant	Rumah Makan Sumber Rejeki	Cirebon-Losari
+-6.83687	108.79722	17	School	Smpn 1 Losari-Cicebon	Jalan Soekarno Hatta 110
+-6.83701	108.71300	32	Other places	Puskesmas Kalimaro	Desa Kalimaro Kecamatan Gebang Kabupaten Cirevon
+-6.83706	108.71315	42	Shop	Agen Pupuk Nasa Jawa Barat	kalimaro
+-6.83737	108.79507	33	Restaurant	Warung Makan EKO	Cirebon Kabupaten
+-6.83744	108.71402	34	Shop	Adem Herbal	Gebang, Cirebon
+-6.83750	108.79762	21	Mosque	Masjid Darussalam	Losari Lor
+-6.83755	108.71342	60	Beauty and barber	Ella Salon	Jl. Raya Kalimaro Dusun 1, RT.02/RW.02
+-6.83760	108.71437	27	Shop	UD Cahaya Elektrik	Jl. Merdeka Barat Dusun 1, RT.01/RW.01
+-6.83766	108.79597	36	Government office	Satuan Pelayanan Pos Pemeriksaan Hewan Losari	Cirebon Kabupaten
+-6.83767	108.79697	55	Other places	KPP Losari	Cirebon Kabupaten
+-6.83775	108.71389	6	Mosque	Masjid Nurul Munawwaroh	Desa Kalimaro, Kec. Gebang, Kab. Cirebon
+-6.83797	108.71590	69	Other places	Penjahit gamis modern	Jalan Kalimaro 2
+-6.83801	108.71612	67	Other places	pasiraman jaya farm	Jalan Kalimaro 7
+-6.83802	108.71622	67	Other places	TDA makeup channel	Jalan Kalimaro 8
+-6.83807	108.71397	15	Government office	Pemdes Kalimaro	Jalan Kalimaro 1
+-6.83826	108.71773	34	Restaurant	Jarwo Bakso Balungan & Mie Ayam	Pabrik, Jalan
+-6.83870	108.75165	36	Other places	Griya Qur'an 5 Pabedilankulon	Jalan Mayjen Sutoyo 1
+-6.83870	108.75165	37	Other places	SDIT Nurul Hayah Pabedilan - Cirebon Timur	Perumahan D'Nirwana Harmony Blok D4 - Desa Silihasih, Pabedi
+-6.83870	108.75165	49	Other places	Jarvis 2.0	Jalan Mayjen Sutoyo 1
+-6.83877	108.79941	39	Other places	Lion Parcel - Defa Losari Lor	Jl. Raya Soekarno Hatta Rt01/Rw 05,Losari Lor
+-6.83880	108.71296	63	Other places	Resha Music Entertainment	Jl. Kubang Ratih Dusun 1, RT.01/RW.02
+-6.83882	108.79909	9	Hotel	Ciledug, Cirebon, Jawa Barat, Indonesia	Cirebon Kabupaten
+-6.83883	108.71412	38	Sport	Atribut Pramuka dan Paskibraka	Jalan Sutajaya 10
+-6.83889	108.71353	58	Other places	PMB Lia Nurliati	RT.:01 RW:02
+-6.83894	108.71756	28	Cafe	Warung Kopi Santuy	Gang Blangko Kali Maro
+-6.83913	108.72227	5	School	Yayasan Al Amien Kalimaro	Jalan Dusun 2
+-6.83947	108.72430	14	Shop	Gudang Souvenirunik Pernikahan Cirebon	Desa Melakasari Kec.gebang
+-6.83947	108.72430	45	Other places	IRMAS Jami Ghofurorrohim desa Melakasari	Jl. Raya Soekarno Hatta Km 27.Desa Melakasari Kec.Gebang Kab
+-6.83947	108.72430	47	Other places	RudySalon Hair&Beauty	gebang
+-6.83950	108.79931	30	Other places	Pt Gnm Shipping Marindo Cirebon	Jl Soekarno Hatta,Tuksari,Panggangsari
+-6.84053	108.76491	18	Mosque	Masjid Alfalah Pabedilankaler	Losari
+-6.84062	108.71209	27	Sport	Lapang Bola Kubang Ratih Kalimekar	Cirebon Kabupaten
+-6.84115	108.72286	3	Hotel	Gebang Regency	Jl.Pangeran Sutajaya,Kalimekar,Gebang,Cirebon
+-6.84126	108.78935	14	School	SMP Negeri 1	Jalan Soekarno-Hatta 63
+-6.84210	108.76549	55	Other places	Adam Net	Unnamed Road
+-6.84231	108.75198	41	Other places	QillSpeed Computer	Jl. Raya Mayjend Sutoyo Tersana No.30 RT 01/01
+-6.84235	108.75195	6	Restaurant	Seblak Mamah Fariz	Jl. Raya Mayjend Sutoyo Tersana No.30, RT.01/RW.01
+-6.84254	108.76355	58	Beauty and barber	Ulfah Salon and Day Spa	Unnamed Road
+-6.84277	108.71346	1	Government office	Desa Kalimekar	jl. desa Kalimekar
+-6.84336	108.71342	34	Shop	Video bjs	sutajaya
+-6.84366	108.79893	9	Shop	Santri MT Tunggak Jati	PP DARUL FALAH Gg. Tunggak Jati RT17/04 Desa Panggangsari ke
+-6.84369	108.71262	11	Government office	Kantor Desa Kalimekar	Cirebon-Losari 1
+-6.84370	108.71241	25	Mosque	Masjid Nurul Hikmah	Cirebon Kabupaten
+-6.84423	108.71030	31	Mosque	Mesjid Al Muawanah	Dompyong Wetan
+-6.84432	108.75175	65	Other places	Bintang Studio Record 9	Cirebon Kabupaten
+-6.84466	108.71313	67	Other places	Pilot Drone Gebang	blok Gg. Madri No.1, RT.02/RW.03
+-6.84494	108.71334	37	Restaurant	Warung Sayur Ibu Koni	Jl. Raya, RT.01/RW.01
+-6.84517	108.71345	29	Other places	Galdina Juice	Jl. Dompyong
+-6.84547	108.72395	53	Other places	Kebun Bawang, Gebang, Cirebon	Cirebon Kabupaten
+-6.84563	108.75323	55	Other places	Smp N 1 Gebang	Gebangkulon
+-6.84626	108.78498	41	Other places	Kali Watgalih	Jawa
+-6.84635	108.75024	45	Other places	D'Nirwana Harmoni	Silihasih, Kec. Pabedilan
+-6.84635	108.75024	66	Other places	Putra Property	Pusat kota
+-6.84682	108.71328	24	Restaurant	Seblak Mamah Moza	desa kalimekar
+-6.84744	108.75024	46	Other places	Syifa Print Balagedog	Jl.Mayjend.Sutoyo Desa Tersana (Balagedog)
+-6.84746	108.75417	17	Hotel	Kost Senja Pabedilan	Gg. Agung
+-6.84747	108.75033	50	Other places	seblak teh dian	tersana
+-6.84751	108.74952	38	Restaurant	Diva Cake Pabedilan	Silihasih Rt07/Rw03 blok kliwon kecamatan pabedilan kabupate
+-6.84753	108.75053	17	Car and motorbike	Jg Point Pabedilan	jln desa silihasih pabedelan , kecamatan pabedilan , kabupat
+-6.84755	108.75056	47	Other places	PT GOLD emperor II	Kubanggunung kec. Pabedilan kidul
+-6.84775	108.75080	20	Government office	Balai Desa Silih Asih	Cirebon Kabupaten
+-6.84783	108.74966	61	Other places	TahuGejrot Mang Silo	RT.007/RW.003
+-6.84838	108.75240	5	School	SMA Negeri 1 Pabedilan	Sman 1 Pabedilan, Jl. Raya Mayjend Sutoyo Tersana
+-6.84857	108.75378	32	Beauty and barber	Fidientz Barbershop	Jl. Raya Mayjend Sutoyo Tersana
+-6.84877	108.75449	37	Other places	SDIT Nurul Hayah Pabedilan - Cirebon Timur	Perumahan D'Nirwana Harmony Blok D4 - Desa Silihasih, Pabedi
+-6.84905	108.75506	18	School	NeW SDN 1 Pabedilanwetan - WéJi	Jl. Mayjend Sutoyo Km. 03 Pabedilan Wetan Kec. Pabedilan Kab
+-6.84918	108.75514	6	School	SMPN 1 Pabedilan	Jl. Raya Mayjend Sutoyo Tersana
+-6.84925	108.75468	57	Other places	MTs Al-Munawaroh	Cirebon Kabupaten
+-6.84928	108.71264	29	Government office	UPT Pendidikan Kecamatan Gebang	Jalan Sutajaya
+-6.84965	108.72289	46	Other places	CAKRA BUANA samudra Indonesia	Desa KarangWangun
+-6.84981	108.75328	34	Other places	Nurul Hayah Ii	Jl. Raya Mayjend Sutoyo Tersana No.01
+-6.84982	108.72288	23	Cafe	Kopi Selamat Sore	Jalan Pangeran Sutajaya
+-6.84983	108.72288	43	Other places	Neotriko MUSIC Studio	jalan pangeran sutajaya desa sasak karang wangun, masuk dari
+-6.85024	108.71014	23	School	SMPN 2 Gebang	Cirebon Kabupaten
+-6.85030	108.75891	3	Sport	TJ Futsal Pabedilan	Jl. Mayor Jendral Sutoyo
+-6.85039	108.71263	43	Pharmacy	Apotek Lidia Farma	Cirebon Kabupaten
+-6.85043	108.70998	14	Shop	Yesa Gall	Jl. Dompyong Raya No.009
+-6.85078	108.71253	31	School	PAUD Almira Najla	Jalan Sutajaya
+-6.85100	108.72310	64	Other places	12 IPA 3	Jalan Pangeran Sutajaya 4
+-6.85106	108.71583	60	Other places	Habibi Pigeon Farm	Jl Makam
+-6.85106	108.76141	54	Other places	Pabedilan Wetan	Pabedilan Wetan, Blok
+-6.85114	108.77183	50	Other places	klinik pijat refleksi dan relaksasi	jl. d.i pandjaitan
+-6.85152	108.71632	33	Shop	Ain Distro	Jl. Taman Sari
+-6.85161	108.71175	42	Other places	Balai Desa Dompyong Wetan	Jalan Sutajaya
+-6.85170	108.71402	44	Restaurant	Warung Lotek Bi Asroh	Cirebon Kabupaten
+-6.85201	108.75922	52	Other places	SDN 2 Pabedilankaler	Blok Batisari, Pabedilan Kaler, Pabedilan
+-6.85207	108.76230	42	Other places	Cirtim	Cirebon Kabupaten
+-6.85216	108.71295	56	Other places	THESYAHRIR - Sablon Satuan & Kaos Polos	Dompyong Kulon No.33, RT.2/RW.3
+-6.85228	108.71352	22	Shop	Toko 3 Puteri	Jl. Raya Jl. Dompyong Kulon Dusun 3 No.19, RT.03/RW.03
+-6.85243	108.71107	26	Restaurant	Dompyong Kulon	Jawa Barat,Cirebon, Gebang, Dompyong Kulon
+-6.85243	108.71107	8	School	Ponpes Al-shohwah	Jl.Kh Asy'ary desa dompyong kulon
+-6.85252	108.76415	60	Other places	Sekertariat PANWASCAM Pabedilan	Pabedilan Wetan
+-6.85302	108.79192	45	Other places	MTs NU Syekh Mengger jati	Jl.Syekh Mengger Jati
+-6.85326	108.76793	60	Other places	BP3K Pabedilan	Unnamed Road
+-6.85338	108.75935	23	School	NeW SDN 1 Pabedilanwetan - WéJi	Jalan Mayjen Sutoyo 3
+-6.85341	108.72283	7	School	SMP NU Babakan	Jl. Gebang - Ciledug
+-6.85356	108.71146	10	Sport	Lapang Bola Si Manuk Dadali	dompyong wetan
+-6.85357	108.71215	9	Restaurant	Warung Fizi	MASJID AL FALAH, Depan
+-6.85358	108.72516	34	Shop	Wn Cell	Cirebon Kabupaten
+-6.85360	108.71702	30	School	PAUD Almira Najla	Jalan Sutajaya
+-6.85370	108.75903	18	Hospital	Poned Puskesmas Tersana	Jalan Mayjend Sutoyo
+-6.85396	108.71603	34	Shop	Rumah Jahit Ibu Wasni	Unnamed Road
+-6.85401	108.71204	37	Cafe	Warung Pak Rt	Cirebon Kabupaten
+-6.85401	108.75961	44	Other places	Balagedog, Pabedilan, Cirebon	Balagedog pabedilan cirebon
+-6.85403	108.71100	26	Sport	Lapangan Bola Dompyong Kulon	Jalan Raya Dompyong Wetan
+-6.85427	108.72211	2	Hotel	Gebang Regency	Jl.Pangeran Sutajaya,Kalimekar,Gebang,Cirebon
+-6.85448	108.71250	44	Other places	DProject home studio photo	Jalan Wanasari Dusun 04 Desa Dompyong Kulon
+-6.85462	108.72242	10	School	SMA Negeri 1 Babakan	Jl. Pangeran Sutajaya No.04
+-6.85472	108.75961	58	Beauty and barber	Trend Salon	Jl Jl. Pelayanga-Bojong Negara
+-6.85482	108.72277	-17	Alfamart	Alfamart	Jl. Raya Babakan No.53 Dusun 04, RT.004/RW.004
+-6.85533	108.72278	43	Other places	CAKRA BUANA samudra Indonesia	Desa KarangWangun
+-6.85569	108.75982	21	Hospital	Klinik Keluarga Sehat	Jalan Mayjend Sutoyo
+-6.85665	108.72569	29	Restaurant	Warung Makan Ibu Sum Tuty	Cirebon Kabupaten
+-6.85673	108.72232	9	Sport	Sekretariat PS New Asabab	Dusun 03, RT./RW/RW.002/003
+-6.85675	108.75990	45	Mosque	Masjid Pabedilan Wetan	Cirebon Kabupaten
+-6.85682	108.72258	19	Government office	Kantor Kuwu Desa Karangwangun	Cirebon Kabupaten
+-6.85688	108.79668	49	Other places	Pondok Pesantren Tahfidzul Quran Miftahul Huda	Jawa
+-6.85691	108.72440	4	Shop	Souvenir Oplies	Ds. Karangwangun Dusun 02
+-6.85707	108.74071	1	Alfamart	Alfamart	Jalan Raya Babakan 02
+-6.85734	108.72462	31	School	Baitunnur	Jl. Gebang - Ciledug No.963
+-6.85791	108.76017	9	Restaurant	Kedai Raditya	Jl. Pelayanga-Bojong Negara
+-6.85801	108.72208	26	Mosque	Masjid Nurul Falah	Jalan Pangeran Sutajaya
+-6.85817	108.76023	28	Restaurant	Toko Sinar Yuli	Jl. Pelayanga-Bojong Negara
+-6.85841	108.72635	41	Mosque	Masjid Baitussholihin Desa Pakusamben Kec. Babakan Kab.cirebon	Desa Pakusamben
+-6.85842	108.72221	23	School	SDN 1 Karangwangun	Sdn 1 Karang Wangun
+-6.85843	108.78230	46	Shop	Java Stella	dukuhwidara
+-6.85845	108.72480	26	Restaurant	Prasetya Gaming	Jalan H. Ghozali
+-6.85875	108.72224	46	Shop	Neotriko Box Speaker	Jl. Pangeran Sutajaya No.desa
+-6.85880	108.72459	28	School	Smks Al Jilani Babakan	Cirebon Kabupaten
+-6.85914	108.79626	16	Restaurant	Mie Ayam Darto Pesuruan	Jalan Losari- Dukuh Widara
+-6.85918	108.72598	4	School	Darussalam Buntet Pesantren	Jln. KH. Chowas Nuruddin Buntet Pesantren Cirebon 45181
+-6.85923	108.72179	42	Cafe	Basecamp Acell	Jl. Lapang Bola
+-6.85927	108.76041	25	Mosque	Masjid Raudlatus Sholihin	Desa
+-6.85930	108.72250	0	Shop	Adia Puspa Store	Jl. Pangeran Sutajaya No.109
+-6.85939	108.72216	15	Government office	Kua Babakan	Jl. Gebang - Ciledug
+-6.85942	108.72219	41	Other places	Setation Babakan Cherbon	Cirebon Kabupaten
+-6.85971	108.72226	9	Hospital	Puskesmas Babakan	Jl. Gebang - Ciledug
+-6.86009	108.79974	22	Sport	Stadion Sepak Bola Pasuruan	Unnamed Road
+-6.86039	108.72257	3	School	Smp Negeri 1 Babakan	Jl. Tubagus Pasaeh No.40
+-6.86040	108.72186	13	School	SMA PGRI Babakan	Jl. Pangeran Sutajaya No.24b
+-6.86042	108.71883	41	Other places	Setation Babakan Cherbon	Cirebon Kabupaten
+-6.86050	108.72240	46	Shop	YG. jaya plafon	Jln. pangeran sutajaya babakan, kec babakan, kab. cirebon
+-6.86059	108.79567	33	Restaurant	Warung Mimi Turah	Jawa
+-6.86061	108.71600	11	Shop	Ciblekstore (Topup Game, Mini ATM, Konter)	Perumahan Bumi Langgeng Blok F1 No 31
+-6.86070	108.71986	35	Other places	Stasiun Babakan	Cirebon Kabupaten
+-6.86080	108.71693	15	Restaurant	Perum Puri Langgeng	Jalan Puri Langgeng 6
+-6.86080	108.72234	34	Other places	Western Union	Jl Pangeran Sutajaya N0 19 Pakusamben, Babakan
+-6.86080	108.73344	58	Car and motorbike	NR Motor Pakusamben	Babakan-Tersana
+-6.86086	108.72234	34	Beauty and barber	Pangkas Rambut ASTA	Jalan Gebang Babakan
+-6.86088	108.70812	44	Restaurant	Kizha Bakery	Desa Gembongan
+-6.86124	108.71678	71	Other places	Jasa Pemasangan Listrik Baru	Jl. Puri Langgeng No.9
+-6.86125	108.71680	8	Shop	Fathir Shop	Puri Langgeng IX No.13
+-6.86132	108.72244	47	Shop	Distributor Milagros Cirebon	Jl. Gebang - Ciledug No.963
+-6.86148	108.72233	11	Hotel	Cirebon Timur	Cirebon Timur
+-6.86148	108.72233	19	School	SDN 1 Pakusamben	desa pakusamben
+-6.86148	108.72233	47	Other places	AluMnuS MTsN babakan CileduG	babakan ciledug
+-6.86148	108.72233	53	Other places	Elia Rias Make up and Wedding Galerry	Ds. Gembongan kec. Babakan
+-6.86148	108.72233	69	Other places	Riyana Vector Design	Babakan
+-6.86151	108.71917	59	Beauty and barber	GRIYA Cantik VALYA	jl. Teratai no 62 Perumahan BTN Pesona Sindanglaut indah cip
+-6.86152	108.71316	9	Travel	Blentuk Babakan	Babakan
+-6.86162	108.72688	3	Government office	Balai Desa Pakusamben	Jl. Tubagus Pasaeh
+-6.86167	108.75266	44	School	SDIT Al-Islah	Jalan Mayjen Sutoyo 158
+-6.86168	108.71712	55	Other places	TPQ Al-Mukhlisin	Puri langgeng, Puri 8 No.1
+-6.86173	108.71713	7	Mosque	Masjid Baithul Mukhlisin	Jl. Puri Langgeng VII
+-6.86175	108.70859	41	Other places	Al-Hikmah College	Jl. KH. Cholil Harun, Desa Gembongan Kec. Babakan Kab. Cireb
+-6.86187	108.70155	33	Sport	Lapang Bola Gembonganmekar	Cirebon Kabupaten
+-6.86192	108.70251	25	Government office	Balai Desa Gembongan Mekar	Cirebon Kabupaten
+-6.86192	108.72240	16	Shop	WTB Anugerah Keramik	Jalan Pangeran Sutajaya Desa Gebang Udik No. 76
+-6.86198	108.72232	33	Restaurant	Ayam Bakar Malaysia	Jl. Pangeran Sutajaya
+-6.86224	108.71925	42	Shop	M.I.Q Glasses	Perumahan Bumi Langgeng 6
+-6.86229	108.70842	15	Minimarket	TB. Hj. ROHANAH & KIOS HIKMAH TANI	Jalan Raya Dompyong Wetan
+-6.86233	108.71552	26	Other places	Perumahan Bumi Langgeng	Jl. Dukuh Sinjang, Babakan Gebang, Babakan, Cirebon
+-6.86236	108.76112	40	Shop	Shaffa Olshop	Jawa
+-6.86260	108.72227	24	Restaurant	sambalgamicobekbakar	Jl.pangeran Sutaya Jl. Gebang - Ciledug, Babakan, Kec. Babak
+-6.86260	108.72227	34	Other places	Aska Bali Cirebon	jln. pangeran sutajaya
+-6.86262	108.72205	26	School	SMK Sunan Gunung Jati	Jl. Pangeran Sutajaya
+-6.86267	108.70730	34	Sport	Lapangan Sepakbola Brajamusti Gembongan	Jl. belakang baledesa
+-6.86271	108.76094	3	School	SD Negeri 1 Pabedilankidul	Jl. Pelayanga-Bojong Negara
+-6.86288	108.71960	35	School	TK Aisyiyah BA	Cirebon Kabupaten
+-6.86301	108.71815	27	Restaurant	Umami Resto Cafe	Gg. Pabokoran Dusun 2, RT.09/RW.03
+-6.86310	108.71569	10	School	Sd Negeri Tersana Baru	Jalan Pengeran Sutajaya ( Kompelek PG. Tersana Baru )
+-6.86310	108.71569	23	School	Global insan mandiri	jl P Sutajaya Babakan gebang Cirebon 45191
+-6.86321	108.76118	50	Other places	perumahan Pabedilan Amanah	Jalan Raya babakan Losari
+-6.86323	108.76112	27	Government office	KUA Kecamatan Pabedilan	Jalan Mayjend Sutoyo
+-6.86327	108.71549	40	Other places	Perumahan Bumi Langgeng	Cirebon Kabupaten
+-6.86330	108.71154	27	Other places	Overflow Sablon	Dusun 01 Gembongan induk, RT.002/RW.001
+-6.86332	108.71431	21	School	SD Negeri 2 Babakangebang	Cirebon Kabupaten
+-6.86340	108.70681	16	Government office	Balai Desa Gembongan Induk	Cirebon Kabupaten
+-6.86343	108.70599	2	Hospital	Puskesmas Gembongan	Masjid Baiturrohim, Masjid Baiturrohim (Gembongan)
+-6.86353	108.72189	60	Other places	SMP dan SMA Sunan Gunung Djati	Mts N 1 Cirebon
+-6.86354	108.79789	38	Shop	Butik Acakadut	Blok Wage Mengger, RT.16/RW.04
+-6.86357	108.70675	20	School	SDN 2 Gembongan	SDN 2
+-6.86361	108.71651	51	Other places	Perumahan Puri Langgeng	Perum Puri Langgeng Puri IV No.5
+-6.86379	108.70734	13	School	SMK ISDA Babakan	Jl. Karangsembung - Gebang
+-6.86383	108.71857	4	Shop	Tebu Anugrah Keramik Babakan	WA O&5ll3lll68O, Jl. Raya Dukuh Sinjang No.31
+-6.86398	108.70747	53	Other places	Elia Rias Make up and Wedding Galerry	Ds. Gembongan kec. Babakan
+-6.86401	108.71973	44	Restaurant	Warminso Abah Geot	Dekat OZIE CELL, Jl Dukuh sinjang, Dusun Lima PERUMAHAN BUMI
+-6.86402	108.70880	46	Travel	Travel Rebecca trans	Cirebon Kabupaten
+-6.86403	108.71889	27	Other places	Lion Parcel Babakan Gebang	Jl. Raya Dukuh Sinjang No.6 no.a
+-6.86412	108.72328	33	Mosque	Masjid Al-Munawaroh Babakan	Cirebon Kabupaten
+-6.86413	108.71928	7	School	BEB Salon and Wedding Gallery	Jl. Raya Dukuh Sinjang
+-6.86413	108.72109	36	Other places	MTsN 1 Cirebon	Jalan Pangeran Sutajaya 23
+-6.86432	108.72081	7	School	TK PLUS Ar-Royyan Babakan	Jalan Kyai Ijoh No. 32 Desa Babakan Kec Bsbakan Kab. Cirebon
+-6.86436	108.70756	33	Other places	MI Raudlatul Mubtadiin	Dusun 03 Desa Gembongan
+-6.86441	108.72221	41	Restaurant	Bubur Ayam Cirebon Putra Wahid	Jl. Gebang - Ciledug
+-6.86458	108.72911	39	School	SD Negeri 4 Kenanga	Jalan Tukmudal
+-6.86467	108.70819	45	Other places	Gembongan	Dusun 02, RT.01/RW.03
+-6.86527	108.79258	39	Other places	MTM Al Muhaimin Dukuhwidara	jl. Dukuhwidara Pasuruan
+-6.86553	108.70499	43	Travel	Gembongan Travel Express	Jl. Mawar 1
+-6.86566	108.71703	39	Restaurant	Ryu CheeseKen	Babakan Gebang
+-6.86615	108.72390	33	Restaurant	PT PG Rajawali II Tersana Baru	Jalan Raya Babakan Gebang-Cirebon
+-6.86681	108.72373	54	Other places	Pabrik gula	Pg Rajawali II Tersana Baru Pt
+-6.86701	108.70764	1	Minimarket	Arkana Water	Jl. Gembongan Raya Dusun Tiga No.817, RT.02/RW.05
+-6.86735	108.72357	8	Hotel	Babakan Cirebon Jawa Barat	Cirebon Kabupaten
+-6.86765	108.79201	9	Shop	Cipta Karya Print	Jalan Pasuruan 13
+-6.86792	108.79182	69	Other places	owner warung bontot	Jalan Pasuruan 8
+-6.86848	108.76212	28	Shop	Agen Herbal Nasa Dewi Rahma Cirebon	Cirebon
+-6.86855	108.70406	44	Restaurant	Warning	Cirebon Kabupaten
+-6.86868	108.77299	27	Restaurant	Peternakan Ayam Broiler Siti Juriah	Cirebon
+-6.86876	108.79310	28	School	MTS Swasta An Nashuha	Cirebon Kabupaten
+-6.86880	108.71970	21	Sport	Lapangan Bangong	Cirebon Kabupaten
+-6.86883	108.72182	19	School	TK Kepudang PG Tersana Baru	Jalan Pangeran Sutajaya
+-6.86890	108.79300	35	Other places	Wamimma Tour	Jalan DI Panjaitan 30
+-6.86900	108.79275	23	Shop	Warung ibu kodisah	Jalan DI Panjaitan 30
+-6.86901	108.70769	17	School	Lpk Mirai Nusantara Ds. Serang Wetan Kec. Babakan	Ds. Serang Wetan Kec. Babakan Kab.cirebon
+-6.86913	108.79587	53	Other places	SNY Production	Blok Wage, RT.001/RW.007
+-6.86914	108.72206	45	Other places	Polsek Babakan	Jl. Raya P. Sutajaya No.77, Babakan
+-6.86926	108.72330	26	School	SDN Tersana Baru	Cirebon Kabupaten
+-6.86941	108.71676	52	Other places	Paud Rajawali Posy	Blok Karang Anyar RT 01 RW 03 Desa Sumberlor Kec Babakan kab
+-6.86946	108.72186	11	Bank	Bank BRI Branch Unit Babakan	Jl. Pangeran Sutajaya
+-6.86953	108.79510	32	Other places	Pondok Pesantren An Najah Kalimukti	Ds Kalimukti 3
+-6.86985	108.72192	6	Restaurant	Saung Seblak Bandung	Jl.buyut cieurih ds.babakan gebang
+-6.86986	108.72166	25	Shop	Dolphin Babakan	Jalan Pangeran Sutajaya
+-6.86987	108.72192	34	Other places	praktek.dr.risman	Jl Raya Babakan Gebang
+-6.86990	108.72192	26	Other places	Perumahan Bumi Langgeng	Jl. Dukuh Sinjang, Babakan Gebang, Babakan, Cirebon
+-6.87029	108.72194	5	Restaurant	Bakso Gendut Babakan	Jl. Gebang - Ciledug No.16
+-6.87040	108.72197	3	Pharmacy	Apotek Babakan	Jl. Gebang - Ciledug
+-6.87047	108.72187	32	Beauty and barber	Jelita Salon	Jl. Pangeran Sutajaya No.9, RT.02/RW.07
+-6.87065	108.72182	8	Restaurant	Warung Makan Ala Chef M.H	Jl. Pangeran Sutajaya No.7
+-6.87076	108.70808	28	School	Kantor Kuwu Desa Karangwetan	Cirebon Kabupaten
+-6.87078	108.70753	8	Travel	Serang Wetan Desaku	Serang Wetan, Babakan, Cirebon, Jawa Barat, Indonesia
+-6.87081	108.70808	34	Cafe	Mabruk Thai Tea and Food	Cirebon Kabupaten
+-6.87090	108.70797	18	Government office	Balai Desa Serang Wetan	Cirebon Kabupaten
+-6.87092	108.70528	33	Restaurant	Toko H. Udin	Serang Kulon
+-6.87101	108.72170	13	Government office	Kantor Kecamatan Babakan	Cirebon
+-6.87115	108.72177	5	Bank	Bank Bkc	Cirebon Kabupaten
+-6.87128	108.75873	7	Mosque	Masjid Kubang Gunung	Masjid Rhoudotul Tholibin, masjid, Pabedilan Kidul, Pabedila
+-6.87136	108.71039	10	Hotel	Desa Serang Wetan	Serang Wetan, Babakan
+-6.87152	108.71973	31	Church	Musala Al Mujahidin	Cirebon Kabupaten
+-6.87157	108.72189	33	Restaurant	Pecel Lele SEDAP MALAM	Cirebon Kabupaten
+-6.87164	108.72166	58	Other places	Praktek Dokter dr. Panji Baskoro & dr. Nefrida Maaruf	Jl. Pangeran Sutajaya No.27
+-6.87171	108.72183	12	Restaurant	AMS CELL Babakan	Jl. Pangeran Sutajaya, Babakan
+-6.87188	108.72166	41	Sport	Jne Babakan Gebang	Jalan Pangeran Sutajaya
+-6.87190	108.72179	43	Sport	Jne Babakan Gebang	Jalan Pangeran Sutajaya
+-6.87208	108.72168	14	Shop	Pusat Gadai Indonesia	Jl. Pangeran Sutajaya, RT. 000 RW. 000,Kelurahan Babakan
+-6.87210	108.71461	47	Other places	Perumahan Artha Pesona Raya	Cirebon Kabupaten
+-6.87237	108.71579	47	Other places	Iremas Miftahul Jannah	Desa Bojonggebang
+-6.87257	108.71655	11	Shop	3AL	Jl. Raya Babakan-Serang
+-6.87265	108.70752	28	Mosque	Masjid Darussalaam Cangkuang	Jalan Raya Desa Cangkuang
+-6.87269	108.70779	22	Government office	Balai Desa Cangkuang	Cirebon
+-6.87279	108.70483	27	Sport	Lapang Bola Pilang Sari Desa Serangkulon	Cirebon Kabupaten
+-6.87300	108.72158	39	Other places	TOKO MIMI Babakan	Toko Mimi Babakan Samping Masjid Nurul Huda Dekat Baledesa
+-6.87308	108.72210	26	Restaurant	Pasar Tradisional Babakan	Cirebon Kabupaten
+-6.87314	108.72158	35	Restaurant	Nasi Kuning La Tahzan	Jl. Gebang - Ciledug No.16
+-6.87326	108.78928	1	School	MAN 5 Cirebon	Komplek Pondok Pesantren An-Nashuha Kalimukti Kec. Pabedilan
+-6.87330	108.79085	24	Shop	Karpet Karakter Cirebon	Blok Pon Desa Kalibuntu Pabedilan Cirebon
+-6.87332	108.71893	6	Cafe	Cirebon Coffee BeSI	Jalan, Cibogo Babakan No.10
+-6.87332	108.75757	47	Other places	PT GOLD emperor II	Kubanggunung kec. Pabedilan kidul
+-6.87344	108.78856	45	Other places	Majelis Pusat Al-Husaini Cirebon	Majelis Pusat Al-Husaini, Pabedilan
+-6.87344	108.78856	45	Other places	Perumahan Area Cirebon Timur	Pabedilan
+-6.87344	108.78856	45	Other places	tanah kavling murah deket pt Longrich cirebon	Jl. D.I. Pan­jaitan, Dusun Paing No. 08, RT 004/RW 002 Kelur
+-6.87344	108.78856	58	Other places	Pt long rich cirebon timur	pabedilan
+-6.87346	108.75790	27	Sport	Lapangan Bola Tunas Mekar	Cirebon Kabupaten
+-6.87347	108.78857	34	Other places	Stadion Gelora Kubang Gunung	Jalan Raya Ciledug 1
+-6.87349	108.78889	30	Other places	MI Islamiyah Kalimukti	Jl. DI Panjaitan No.4000
+-6.87359	108.74496	49	Other places	Nurul Hayah Islamic Boarding School 3 Babakan Cirebon Timur	Jalan Pesantren 21
+-6.87364	108.78326	2	School	SD Negeri 1 Kalimukti	Jalan puskesmas
+-6.87381	108.72150	10	Restaurant	Kedai Katsu	Depan Alfamart, RW.1
+-6.87388	108.72085	13	Mosque	Masjid Nurul Huda	Cirebon Kabupaten
+-6.87400	108.72114	18	School	Sdn 1 Babakangebang	Cirebon Kabupaten
+-6.87404	108.72118	5	Shop	Toko Dinda Elektronik	Jalan pangeran sutajaya babakan gebang kecamatan babakan kab
+-6.87404	108.72118	52	Other places	Gerbang Musik Studio	Gerbang Musik Studio, Jl. Gebang - Ciledug No.963, Karangwan
+-6.87408	108.78577	10	Restaurant	Kaprek kalimukti geprek	Jl. DI Panjaitan No.11
+-6.87411	108.72143	35	Other places	Stasiun Babakan BBK Cirebon	Jl. Stasiun Babakan (Pangeran Sutajaya), Babakan, Cirebon
+-6.87412	108.78580	13	Hotel	pondokannashuha	Desa Kalimukti,Kec Pabedilan, Kab Cirebon
+-6.87413	108.72118	3	Government office	Balai Desa Babakangebang	Jl. Raya Babakan-Serang No.10
+-6.87414	108.72114	53	Other places	Desa Gembongan	kantor Pemerintah Desa Gembongan
+-6.87420	108.78489	54	Other places	PD.tiga PUTRI JAYA	Jl di panjaitan ds kalimukti ciledug-cirebon ( samping pondo
+-6.87421	108.77884	40	Other places	NU Center MWCNU Pabedilan	Perumahan Griya Darma Blok B1-B6 Desa Sidaresmi Kecamatan Pa
+-6.87421	108.78368	36	Other places	Puskesmas Kalibuntu	desa kalibuntu kecamatan pabedilan kabupaten cirebon
+-6.87430	108.78476	63	Beauty and barber	Pangkas Rambut Rizki II	Jl. DI Panjaitan
+-6.87432	108.72147	34	Restaurant	Sate Kambing Ja'i	Jl. Pangeran Sutajaya No.16
+-6.87444	108.78032	24	Restaurant	Ketoprak Jojon	Jalan Let Jend D. I Panjaitan
+-6.87446	108.72243	60	Other places	Sub Stokis Tiens Babakan	Cirebon Kabupaten
+-6.87450	108.71737	37	Shop	Metafora Foreverybody	Jalan Dusun Lima 1
+-6.87456	108.78286	57	Other places	Madrasah Salafiyah I'Anatut Tholibien	Cirebon
+-6.87459	108.71899	40	Other places	Taype,taiwan	Cirebon Kabupaten
+-6.87463	108.71738	28	Restaurant	Toko Chaca	Jalan Raya Kanci 2
+-6.87463	108.71738	28	School	RBA kawadezi cirebon	Jalan Dusun 2
+-6.87465	108.79869	32	Other places	PT Aris Media Globalindo	Jl. Pusponegoro No.27
+-6.87471	108.78484	55	Other places	Pondok Pesantren An Najah Kalimukti	Ds Kalimukti 3
+-6.87483	108.72140	8	Restaurant	Ayam Bakar Madu 86	Jl. Pangeran Sutajaya
+-6.87488	108.77801	25	School	Pondok Pesantren Raudlatut Tholibien	Cirebon
+-6.87489	108.79858	7	School	MI Jamiyatul Falah Kedungneng	Jalan Agus Miftah
+-6.87498	108.72151	14	Restaurant	Rocket Chicken Babakan	Cirebon Kabupaten
+-6.87505	108.72109	10	Hotel	Babakan Cirebon Jawa Barat	Cirebon Kabupaten
+-6.87508	108.72107	17	Sport	GIM Language Centre Babakan Gebang	Cirebon Kabupaten
+-6.87508	108.72208	40	Other places	Pondok Pesantren Al Fathonah Kudukeras	Jl pangeran
+-6.87509	108.75755	16	Shop	Juju Cell	Jalan Mayjen Sutoyo Blok Kubang Gunung
+-6.87511	108.72141	48	Other places	AluMnuS MTsN babakan CileduG	babakan ciledug
+-6.87511	108.78208	15	School	SDN 1 Kalibuntu	Cirebon
+-6.87514	108.72134	14	Beauty and barber	DAN+DAN Babakan Gebang	Jl. Pangeran Sutajaya, Rt. 02/01,Kab Cirebon
+-6.87514	108.78194	4	Government office	Balai Desa Kalibuntu	Jl. DI Panjaitan No.5
+-6.87515	108.78157	15	Mosque	Masjid Jami Baiturrahmah	Jalan Letjen D I Panjaitan
+-6.87548	108.78300	15	Government office	Ponpes Madinatunnajah Kalimukti	kalimukti-pabedilan-cirebon
+-6.87548	108.79156	16	School	MAN Kalimukti	Pondok Pesantren An-Nashuha, Dusun No.03
+-6.87564	108.73334	53	Car and motorbike	Water Transfer Printing Cirebon	Jalan Karanganyar 16
+-6.87590	108.79140	55	Other places	Pondok Pesantren Arridwan	Cirebon Kabupaten
+-6.87592	108.79129	40	Other places	Kalimukti citti ponpes an-nashuha	pondok pesantren annashuha kalimukti pabedilan cirebon
+-6.87597	108.73326	47	Other places	Papih chef	Jln.Kopek/Abu Chaer Sumber babakan Cirebon arah pabrik PT.ch
+-6.87605	108.79025	32	Restaurant	Baso Princes. Nok Atoh	Cirebon Kabupaten
+-6.87609	108.72139	11	Restaurant	AB Chicken Babakan	Jl. Pangeran Sutajaya No.08
+-6.87617	108.78722	17	School	Campus 2 Madinatunnajah	Jalan Letjen D I Panjaitan 30
+-6.87633	108.71796	23	Mosque	Mesjid Nurul Huda	Jl.Babakan Gebang, Cirebon
+-6.87636	108.72137	32	Clinic	Dokter Defa R Nissa Spesialis Anak	Jl. Desa Babakangebang No.500
+-6.87636	108.79807	15	Shop	TB. Pelita Mas	Jl. Raya Ciledug - Ketanggungan
+-6.87638	108.72204	68	Other places	KOBBART01	Cirebon Kabupaten
+-6.87665	108.71930	18	Hotel	Babakan Post Adem Ayem Cirebon Timur	Cirebon Kabupaten
+-6.87667	108.73360	27	Other places	slb.akirra2	Jalan Pangeran Kejaksaan 3
+-6.87670	108.73386	41	Restaurant	Jajan Terus	Jalan Sumber Lor 3
+-6.87693	108.72707	43	Other places	Fp Ranting Ansor Dan Satkorkel Banser Ds.Kudumulya Kec.Babakan-Cirebon	Jln.Panggung samping perempatan makam (Arah Sumber Ciledug)
+-6.87701	108.79630	64	Other places	Gagian Printing	Jl. Drajat, RT.03/RW.04
+-6.87725	108.72125	30	Shop	Berkah Jaya	Jl. Pangeran Sutajaya No.168
+-6.87725	108.72128	25	Shop	ID Distro Babakan	Blok Kacang su'uk, Jl.Kyai ijoh, Dusun Jl. Pangeran Sutajaya
+-6.87733	108.75664	1	Minimarket	Dilla Watter	Jl. Raya Ciledug No.16
+-6.87741	108.75669	9	Gas station	Pom Bensin Mini	Cirebon Kabupaten
+-6.87767	108.72735	37	Shop	Grosir Sandal Sancu	Cirebon Kabupaten
+-6.87769	108.70122	41	Other places	Yayasan Bimbel Basmalah YB3	Jln. Raya Gembongan 23 Babakan-Cirebon
+-6.87776	108.70161	20	School	Smpn 2 Babakan	Jalan Raya Desa Cangkuang
+-6.87790	108.72285	43	Other places	SDIT Hidayatullah	Jl. Percatasan
+-6.87795	108.73167	65	Other places	Penggilingan Padi Ofan Jaya	Dusun 02, RT.01/RW.02
+-6.87802	108.72010	14	Restaurant	Ryu Cheese Fire Chicken	4PCC+Q3X, Jl. Adem Ayem, Babakan Gebang, Kec. Babakan, Kabup
+-6.87815	108.72018	14	Restaurant	Badai Chicken House Mamaryu	Jl. Adem Ayem Belakang Pos Babakan
+-6.87819	108.71941	38	Government office	Yayasan Albadar	Ds Babakan Dsn Gondang Manis
+-6.87819	108.72355	26	School	Yayasan Cahaya Qian Santang	Desa Kudukeras Kecamatan babakan
+-6.87820	108.79590	20	Shop	ROSA Collection	Jalan Agus Miftah 20
+-6.87833	108.72095	50	Other places	YG Jaya Plafon	Jalan Pangeran Sutajaya 102
+-6.87844	108.72426	42	Other places	Happy Laundry	Desa Kudukeras Sebelah Utara TK Assafa Kudukeras, Atau Sebel
+-6.87854	108.76532	36	Other places	P Property	Jl. Babakanlosari, Kecamatan Pabedilan, Kabupaten Cirebon
+-6.87860	108.72227	31	Restaurant	INDI CAKE	Bojong Negara-Kudu Keras
+-6.87879	108.72062	48	Beauty and barber	Rumah Kosmetik Lolytha	Desa Bojonggebang Depan Indomart pom bensin kudukeras Kec ba
+-6.87893	108.77680	5	Shop	Ribas Merch Sablon & Konveksi	Jalan Letjen D I Panjaitan 2
+-6.87894	108.72240	6	Mosque	Masjid Jami Darussalam	Jl. Kudukeras
+-6.87917	108.72144	53	Other places	Qinapedia Aksesoris	Jl. Pangeran Sutajaya Desa Kudukeras Kec.Babakan Cirebon Jab
+-6.87917	108.72356	13	Cafe	UNGOPS Coffee & Roastery	Jl. Abu Khaer
+-6.87924	108.72143	4	Cafe	Alla Soetajaya Cafe	Jl. Pangeran Sutajaya No.28
+-6.87926	108.72796	40	Other places	Grand Tersana Permai Babakan	Babakan-Tersana, Desa Kudu Keras Kec. Babakan Kab. Cirebon
+-6.87939	108.72487	23	Restaurant	Warung Bakso Muksin Geger Geris	Jl. Abu Chaer
+-6.87941	108.73170	15	Clinic	Yamet Cirebon Kabupaten	Jalan Pangeran Kejaksaan 51
+-6.87952	108.72535	24	Restaurant	Kedai Bontot	Jl, Bojong Negara-Kudu Keras
+-6.87954	108.72116	7	Car and motorbike	Showroom Langgeng Jaya Motor	Jl. Pangeran Sutajaya
+-6.87962	108.77398	36	Other places	Polsek Pabedilan	Cirebon
+-6.87964	108.72614	14	Hotel	Cirebon Babakan Kudumulya	Kudumulya
+-6.87968	108.72007	38	Bank	Bank BTN Babakan	45191JL. Raya Babakan No.4
+-6.87972	108.77567	4	Car and motorbike	Pos Honda Longrich	Jl. DI Panjaitan
+-6.87973	108.77502	46	Shop	Pusat Celana	Desa SIdaresmi Kec pabedilan
+-6.87980	108.72154	42	Shop	Royal Gebang Elektronik	Jalan Gebang Ilir 9
+-6.88003	108.77540	10	Mosque	Desa Sidaresmi - Cirebon	Cirebon
+-6.88005	108.72116	13	School	Yayasan Hasanah Natadipura	Cirebon Kabupaten
+-6.88040	108.72375	13	Government office	Desa Kudukeras	desa kudukeras
+-6.88054	108.73074	19	Sport	Lapangan Bola Sumber Kidul	Cirebon Kabupaten
+-6.88058	108.72161	-20	Indomaret	Indomaret Kudukeras	Jl. Pangeran Sutajaya
+-6.88058	108.72940	32	Mosque	Masjid Baitul Huda	Cirebon Kabupaten
+-6.88074	108.72060	23	School	TK Mohd Shariff Bojonggebang	mura, Jl. Ki Jaya
+-6.88084	108.70382	16	Cafe	Yuin@46 pusat oleh-oleh Rest Area KM 228A	Cirebon Kabupaten
+-6.88088	108.77389	33	School	SDN 3 Babakan Losari	Letjen D.I Panjaitan Kec.Pabedilan Kab.Cirebon
+-6.88109	108.72176	5	School	SDN 1 Kudukeras	Jl. Kudukeras
+-6.88110	108.70339	12	Restaurant	CFC	Unnamed Road, Jatirenggang, Kec. Pabuaran, Cirebon, Jawa Bar
+-6.88112	108.72172	2	Government office	Balai Desa Kudukeras	Jl. Pangeran Sutajaya No.146
+-6.88115	108.70389	-19	Rest area	Rest Area 228A Kanci - Pejagan	Cirebon Kabupaten
+-6.88121	108.70312	14	Cafe	Kopi Kenangan	Rest Area KM 228A
+-6.88166	108.72169	34	Restaurant	BFC Fried Chicken	Cirebon Kabupaten
+-6.88167	108.79179	52	Other places	Kalibuntu Kampoeng Orens	Jalan Agus Miftah 27
+-6.88168	108.73315	40	Car and motorbike	Bumdes Mahesha	jl.abu chaer desa hulubantenglor
+-6.88172	108.73317	17	Cafe	Bumdes Maheshajaya	Desa Hulubantenglor Kecamatan Pabuaran
+-6.88205	108.77750	10	Mosque	Desa Sidaresmi - Cirebon	Cirebon
+-6.88226	108.72166	28	School	SD Negeri 2 Bojonggebang	Cirebon Kabupaten
+-6.88264	108.72186	43	Other places	Anugerah Laboratorium Klinik	Jl. Pangeran Sutajaya No.13
+-6.88304	108.72541	45	Shop	Toko H Rais Hulubantenglor	Blok Pon
+-6.88311	108.78713	4	Shop	Toko Azizah	Karang Wetan
+-6.88326	108.72192	43	Other places	HONDA SMM	sejahtera mulia motor hulubanteng paburan
+-6.88327	108.72717	41	Mosque	Masjid Al Ikhsan,hulubanteng Lor	Cirebon Kabupaten
+-6.88340	108.72162	57	Other places	Dokter Yandri	Cirebon
+-6.88357	108.72156	20	Sport	G11 United Cirebon	desa sumber kidul Kec Babakan kab Cirebon
+-6.88360	108.71139	36	Other places	Bendung Keplang	Cirebon Kabupaten
+-6.88396	108.72499	13	Shop	JF Amanah Selular	Jl. Raflesia Blok Wage Hulubanteng Lor
+-6.88399	108.72186	17	Cafe	Bumdes Maheshajaya	Desa Hulubantenglor Kecamatan Pabuaran
+-6.88399	108.72186	17	Sport	PSM Hulubanteng	lapang bola bintaro hulubanteng lor
+-6.88408	108.70667	-9	Rest area	Rest area ok	ciledug
+-6.88416	108.70677	12	Restaurant	CFC	Kanci - Pejagan Toll Rd, Jatirenggang, Pabuaran, Cirebon, We
+-6.88434	108.70706	20	Restaurant	Food Court 229	Rest Area tol, Kanci - Pejagan Toll Rd No.KM 229B
+-6.88438	108.70641	31	Other places	Cirebon Prujakan	Cirebon Kabupaten
+-6.88458	108.70737	-11	Indomaret	Indomaret Point Rest Area Km 229B	Rest Area KM 229B, Trans Java Toll Road
+-6.88464	108.72417	51	Car and motorbike	Arra Motoshop	perbatasan hulubanteng lor dan kidul
+-6.88470	108.70753	11	Restaurant	Rm.Empal gentong 23 cirebon	Rest Area, KM 229 B, Jl. Tol Kanci - Pejagan No.KM 229B
+-6.88472	108.70708	24	Rest area	Rest Area KM 229B Tol Kanci Pejagan	Cirebon Kabupaten
+-6.88473	108.78751	35	Restaurant	Warung Sate Fadel	Brebes
+-6.88480	108.71032	39	Other places	PT SINAR METRINDO PERKASA	Aries niaga blok A1-3A & 3B
+-6.88481	108.70654	40	Other places	Tol Brebes Cirebon	Cirebon Kabupaten
+-6.88522	108.70711	1	Restaurant	Rm Trijaya Rest Area KM 229B	Rest Area Tol Km 229B, Jl. Tol Kanci - Pejagan
+-6.88524	108.72768	21	Government office	Balai Desa Hulubanteng Lor	Jl. Matahari No.324
+-6.88532	108.72787	17	Sport	PSM Hulubanteng	lapang bola bintaro hulubanteng lor
+-6.88541	108.72152	68	Other places	Toko Mas Dian Babakan	Jalan Pangeran Sutajaya 137
+-6.88554	108.72288	42	Travel	Azis Travel	Dusun Manis, RT.03/RW.01
+-6.88556	108.72779	38	School	SD Negeri 1 Hulubanteng Lor	Cirebon Kabupaten
+-6.88601	108.73361	16	Shop	Depan Pasar Ciledug Cirebon	Jl. Merdeka Utara
+-6.88606	108.72171	30	Cafe	Outlet Takotak Abfana	Desa Bojonggebang
+-6.88621	108.72366	15	Mosque	Masjid Jami Alkaromah Hulubanteng	Desa hulubanteng Pabuaran Cirebon
+-6.88626	108.72208	29	Shop	Kantor Desa Hulubanteng	Cirebon Kabupaten
+-6.88631	108.72768	20	Sport	Lapang Bola Bintaro Desa Hulubanteng	Cirebon Kabupaten
+-6.88681	108.76922	43	Other places	Perumahan rumh Baginda pabedilan	Babakan Losari lor pabedilan
+-6.88696	108.72451	22	Restaurant	Oemah ModJok Hulubanteng Kidul	Jl. Pahing
+-6.88711	108.72270	43	Restaurant	Dapur Sedulur	Gang Kedungoleng
+-6.88747	108.75264	39	Cafe	Es Dawet Indosegar	Bojong Negara-Kudu Keras
+-6.88786	108.72120	61	Other places	Gardu Induk Babakan	Cirebon Kabupaten
+-6.88827	108.77842	25	Mosque	Masjid Jami Baitul Amilin	Brebes
+-6.88828	108.77906	34	Restaurant	Mie Ayam dan Bakso Mang Andi	Jl. Raya Bojongsari
+-6.88865	108.76009	4	Hotel	VIP Kost Pavilion 38	Perum Griya Ciledug Indah Blok: B No: 12 Kecamatan:Ciledug K
+-6.88885	108.75983	48	Other places	Fakhirah Store	Perum griya ciledug indah No.desa blok b 14
+-6.88895	108.75656	28	Other places	PT Kreasi Garment Cirebon	JL D.I PANJAITIAN BLOK UJUNG BERU RT003/RW005 DS BOJONGNEGAR
+-6.88941	108.75881	5	Restaurant	Saung Ma Iyah	Jl. DI Panjaitan
+-6.88942	108.76083	32	Sport	Gunner Futsal	Jl. DI Panjaitan No.1
+-6.88995	108.75287	43	Other places	Raya Shoes And Care	Jl. Merdeka Utara Ciledug Cirebon
+-6.89024	108.76355	40	Other places	Graha Alam Jaya Official	Jl. DI Panjaitan, RT.04/RW.02, Dusun Pon, Babakan Losari, Ke
+-6.89024	108.76355	48	Other places	TKIT Al-Azkia	Desa Babakanlosari
+-6.89026	108.72139	61	Other places	Bunga Mawar Toko	Jalan P Sutajaya 4
+-6.89026	108.75264	12	Shop	STAR TOYS	Jl. Merdeka Utara (Depan Pasar Ciledug)
+-6.89032	108.76411	4	Indomaret	Indomaret Babakan Losari	Jl. DI Panjaitan No.66
+-6.89038	108.72726	20	Rest area	Rest Area 228a	Jl. Ruas tol kanci- pejagan
+-6.89055	108.75271	14	Restaurant	Cafe Dusun Mahkota	jalan Merdeka Utara Bojongnegara kecamatan Ciledug Kabupaten
+-6.89120	108.76297	39	Other places	Kantor Sekretariat Fsb.garteks.ksbsi. Kab.cirebon	Jl. DI Panjaitan No.66, Babakan Losari, Kec.Pabedilan, Kabul
+-6.89134	108.75201	41	Shop	Saerah Toko	Jalan Merdeka Utr 136
+-6.89138	108.76662	19	Government office	Kantor Desa Babakan Losari	Jl. DI Panjaitan
+-6.89164	108.75248	37	Other places	PT.columbus megah citra bumimas	Jln. Merdeka Utara depan pasar ciledug
+-6.89179	108.75207	12	Restaurant	Kampar Jaya Ciledug	jalan merdeka Utara dpn samsat ciledug
+-6.89188	108.75203	62	Car and motorbike	Altas 111 Dinamo dan Radiator	depan TB.MEGA KONSTRUKSI& SAMSAT, Jl. Merdeka Utara
+-6.89189	108.75306	1	Government office	Samsat Ciledug	Jl. Raya Kuningan - Losari KM. 39,5
+-6.89203	108.72122	66	Other places	Gang Dahlia	Cirebon Kabupaten
+-6.89229	108.72202	29	School	Lpk Global Insan Mandiri	Jalan Pangeran Sutajaya
+-6.89231	108.72145	64	Other places	KUD Ekamulya	Jalan Raya Pabuaran Cileduk 46
+-6.89286	108.72166	28	Restaurant	Yufam Food	Jalan Prabu Kian Santang 50
+-6.89314	108.75179	32	Shop	TB. Restu Ibu	Cirebon Kabupaten
+-6.89345	108.72224	2	School	LKP MG	Jl. Pangeran Sutajaya No.Ds
+-6.89368	108.72210	28	Shop	Pusat Water Heater Cirebon	Jalan Pabuaran 99
+-6.89368	108.72210	53	Car and motorbike	Jalil Perdana Motor	Pabuaran kidul
+-6.89387	108.71996	25	School	SMP Negeri 1 Pabuaran	Cirebon Kabupaten
+-6.89403	108.75130	38	Other places	Kambing Kiloan	Jl. Merdeka Utara
+-6.89407	108.75132	65	Other places	Cirebon Aqiqah	Samping Jempol Water Boom, Jl. Merdeka Utara
+-6.89408	108.77277	15	Travel	TerminaL CiLedug Cirebon	Ciledug
+-6.89409	108.75158	21	Restaurant	Pusat Ayam Geprek Thor Cirebon	Jalan Kandang Perahu 24
+-6.89414	108.72048	18	School	LPK ANSAN	Desa Pabuaran Lor Dusun II Gang Anggrek 1 Rt 03 Rw 03 (Depan
+-6.89441	108.74989	47	Other places	Jempol Waterboom	Kanci - Pejagan Toll Rd No.Km.233
+-6.89444	108.72202	13	Shop	CK Bandana	Jalan Pangeran Sutajaya 206
+-6.89445	108.74959	37	Other places	Wisata Air Jempol Ciledug	ciledug
+-6.89465	108.75140	37	Restaurant	Intan Sejati CV	Jl. Raya Ciledug No.7, RT.01/RW.01
+-6.89473	108.77351	44	Other places	Smks Nurul Huda Losari	Jalan Agus Miftah 20
+-6.89478	108.75131	-24	Alfamart	Alfamart	Jl.Merdeka Utara Blok Genggong, Ds, RT.003/RW.004
+-6.89490	108.75045	14	Restaurant	Riza Baso Putra Wonogiri	Kolam Renang Jempol Waterboom, Belakang Indomart Samping
+-6.89512	108.72217	9	Shop	Raden Madura Distro	Jl. Pangeran Sutajaya Pabuaran Lor. Pabuaran-Cirebon
+-6.89516	108.75089	11	Indomaret	Indomaret ciledug cirebon timur	Cirebon
+-6.89560	108.75842	38	Other places	Dadang Servis AC	Cirebon
+-6.89572	108.72212	32	Car and motorbike	Honda AHASS 7267	Cirebon Kabupaten
+-6.89608	108.72209	49	Other places	Man 4 Cirebon	Jl. Pangeran Sutajaya
+-6.89610	108.72210	27	Cafe	Warunk kopi Q-TA	Jalan Pangeran Sutajaya 98
+-6.89627	108.74931	34	Bank	Bank Danamon Ciledug Merdeka	Jalan Merdeka Barat 60
+-6.89632	108.75015	35	Bank	Bank Mega Syariah	No. 11, Jalan Merdeka Timur
+-6.89647	108.74913	28	Restaurant	RM Nabila Jaya	Jln. Letjend S. Parman No.05
+-6.89649	108.72305	6	School	SMPN 1 Pabuaran	Jl. Pangeran Sutajaya No.142
+-6.89653	108.75777	28	Government office	Kantor Kuwu Desa Bojongnegara	Cirebon
+-6.89682	108.72253	13	Sport	Lapang Sepak Bola Pabuaran	Jalan Pangeran Sutajaya
+-6.89688	108.72279	8	Restaurant	Jungle Cafe	Jl. Pangeran Sutajaya
+-6.89694	108.72209	26	Beauty and barber	Barberboy and Coffeeboy	Jl. Gebang - Ciledug No.131
+-6.89712	108.75050	46	Other places	Kersem Indah	Jalan Merdeka Utara 33
+-6.89720	108.75040	3	Restaurant	Bistro King	Jalan Merdeka
+-6.89730	108.75107	27	Sport	kersempool futsal	Cilidug
+-6.89732	108.73632	51	Other places	Kersem Pool	Ciledug
+-6.89738	108.75037	6	Government office	Alun-alun Ciledug	Jl. Merdeka Utara, Ciledug, Kab.Cirebon
+-6.89756	108.75037	33	Other places	DBJ Beton	Jl. Merdeka Utara - Ciledug Kab. Cirebon
+-6.89772	108.75294	6	Hotel	Ciledug, Cirebon Timur, Jawa Barat	Cirebon Kabupaten
+-6.89778	108.75589	27	Mosque	Masjid LDII Bojong Negara	Unnamed Road
+-6.89794	108.75925	32	Government office	Makam kijewo	Cirebon
+-6.89804	108.75286	27	Mosque	Masjid Baiturrochman	Cirebon Kabupaten
+-6.89823	108.74255	34	Other places	Western Union	Jl Merdeka Utara No 01 Ciledug Lor, Ciledug
+-6.89826	108.75058	47	Car and motorbike	Bengkel Mobil SJV Motor	Jl. Kapten Piere Tendean No.9
+-6.89833	108.70885	42	Other places	Ebitour - Cirebon	Graha Cendana Pabuaran 17
+-6.89842	108.72189	67	Other places	Sd Negeri 1 Hulubanteng - Nesahu	Jalan Pangeran Sutajaya 1
+-6.89844	108.75076	2	Shop	SATU BUMI Distro	cileduglor
+-6.89850	108.75208	24	Sport	Centro Futsal	Jl. Raya Ciledug - Ketanggungan No.443
+-6.89864	108.75166	4	Shop	TB Wahyu Santoso	Jl. Raya Ciledug - Ketanggungan No.443
+-6.89867	108.75089	53	Other places	Kampung baru, Ciledug Lor, Ciledug Cirebon	Kampung baru Ciledug lor Ciledug Cirebon
+-6.89870	108.72703	14	Shop	Eka_Gemstone_Cirebon	Cirebon Kabupaten
+-6.89872	108.75187	-20	Gas station	Spbu Ciledug Cirebon	Cirebon Kabupaten
+-6.89884	108.70962	44	Restaurant	Toko Adelia	Jl. K.H. Zaenal Arifin
+-6.89897	108.75219	10	Shop	Anisa Parfum	Jl. Piere Tendean Ciledug Lor, Kec. Ciledug Kab. Cirebon (De
+-6.89899	108.75297	52	Other places	RRC Rental Cirebon Sewa Kipas Embun/ Misty Cool	jl kapt piere tandean ciledug lor cirebon
+-6.89918	108.71059	39	Shop	Pos Anggrek	Cirebon Kabupaten
+-6.89918	108.71064	45	Other places	Boncel Garden	Cikulak
+-6.89919	108.74995	10	Shop	Pegadaian Ciledug	Jl. Merdeka Utara No.1
+-6.89926	108.75000	15	Travel	TerminaL CiLedug Cirebon	Ciledug
+-6.89965	108.74229	47	Bank	BPR Arthia Sere. PT	Jalan Merdeka
+-6.89968	108.74985	70	Other places	Nihyee.Id	Jalan Raya Ciledug 1
+-6.89974	108.71117	30	Restaurant	Roti Gembul	Jalan KH Zainal Arifin 4
+-6.89981	108.72203	17	Mosque	Masjid AttaQwa Kota Cirbon Jabar	Cirebon Kabupaten
+-6.89982	108.75034	7	Shop	Dea Computer	Jalan Gang Selatan Pegadaian Ciledug Lor Blok, Jl. Karang An
+-6.89992	108.74982	27	Government office	PPS DESA Ciledugkulon	Jln. KI BLEDUGJAYA No.77, Ciledug Kulon, Kec. Ciledug, Kabup
+-6.89994	108.72162	50	Other places	Pabuaran lor	Desa pabuaran lor

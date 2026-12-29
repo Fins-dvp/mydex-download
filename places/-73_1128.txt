@@ -1,0 +1,925 @@
+-7.24446	112.80101	14	Shop	Pantai Ria Kenjeran Surabaya, Toko Souvenir Ibu Alfia	Jl. Pantai Ria Kenjeran Surabaya, Samping Ujung Kolam Pancin
+-7.24718	112.80219	14	Place of worship	Klenteng Sanggar Agung	Kenjeran Park - Pantai Ria Kenjeran
+-7.24720	112.80107	57	Other places	Patung Brahma Arts 4	Jl. Pantai Ria Kenjeran No.8
+-7.24726	112.80142	9	Park	Kenjeran Park	Jalan Pantai Ria Kenjeran Kenjeran Bulak Kenjeran Kec. Bulak
+-7.24728	112.80105	49	Other places	Patung budha	Kenjeran
+-7.25019	112.80405	29	Hospital	Rumah Sakit Panti Nirmala	Jalan Kebalen Wetan II 8
+-7.25136	112.80003	49	Other places	Banjarsugihan	Surabaya
+-7.25325	112.80430	53	Other places	Thailand Of Surabaya	Kenjeran Park
+-7.25361	112.80338	9	Restaurant	Kya Kya Kenjeran	Jalan Sukolilo No.100
+-7.25738	112.80678	13	Cafe	DCaffeine Cafe n Resto	San Antonio Shopping Street N1-169, Pakuwon City, Surabaya T
+-7.25869	112.80988	42	Other places	Apartman East Coast	Surabaya
+-7.25870	112.80870	14	Restaurant	Bakso Pak Nasir	Ruko Bizhome Pakuwon City
+-7.25880	112.80865	27	Other places	Velvet Studio Surabaya	Ruko BIZHOME RL 6 No. 65-67
+-7.25881	112.80887	63	Other places	Propertypedia.sby	Bizhome 50
+-7.25883	112.80975	63	Other places	East Coast Residence	Jl. Kalisari Timur XVI No.1
+-7.25885	112.80862	51	Travel	Victory Vacation Travel	Ruko Biz Home RL-6 No.69
+-7.25886	112.80873	47	Restaurant	Kim-Kim Kitchen Masakan Khas Singkawang	Ruko BIZhome RL6 65-67
+-7.25913	112.80802	6	Cafe	Cossa Coffee	Jl. Kalisari Timur XVI
+-7.25915	112.80799	34	Other places	I.Study Learning Center	JL. Kalisari I/95 (Ruko San Diego MR 2-16, Pakuwon City
+-7.25916	112.80817	14	Restaurant	Teras Satay	Rulo San Antonio, Jl. Kalisari Utara I No.36 N 1
+-7.25917	112.80798	50	Other places	Dexter Cafe	Ruko Biz Home Blok RL-6 No.36, Jl. Kalisari Timur XVI
+-7.25925	112.80932	14	Restaurant	Star Seafood	Ruko Beverly RL5-52, Pakuwon City
+-7.25948	112.80730	1	Restaurant	Bakmi Husin	Ruko Bizhome Blok RL 6 No.18
+-7.25963	112.80702	66	Other places	Noi Studio Potosendiri	Ruko Bizhome RL 6-7
+-7.25964	112.80946	14	Sport	D'YOGA Premium Studio Pakuwon City	R6-12 Jalan East Coast Park
+-7.25975	112.80688	72	Other places	Bash Thebagwash	PTC Mall Lt.G D02-03
+-7.25975	112.80741	72	Other places	ECP R2-15	ECP R2-15
+-7.25985	112.80740	21	School	Music Forte Education Center	Pakuwon City - East Coast Park (R2/10, Jl. East Coast Park N
+-7.25997	112.80944	14	Restaurant	Hinoya Japanese Curry	Pakuwon City - Beverly Shopping Arcade, RL5-28
+-7.26003	112.81022	14	Restaurant	Zangrandi Palazzo	Pakuwon City
+-7.26008	112.80981	39	Other places	Kamogawa Matcha	Pakuwon City - Beverly Shopping Arcade RL5-28, lantai 2
+-7.26009	112.81023	14	Restaurant	Aroma Melayu	Hokky Pakuwon City Lt 2 Outlet C
+-7.26012	112.80770	30	Other places	The Clean Bar Pakuwon City Mall	Kejawen Putih Mutiara
+-7.26012	112.80920	13	Shop	PT Anugerah Airtech Filtro	East Coast Park No.52 Blok R8
+-7.26020	112.80056	39	Restaurant	Bli Jo Nasi Campur Halal Khas Bali	Jalan Sutorejo Prima Utara I 3
+-7.26026	112.81045	14	Cafe	Kohido	Hokky Pakuwon City
+-7.26035	112.80825	38	Other places	ECP Pakuwon City	Surabaya
+-7.26043	112.80961	13	Cafe	14g Coffee - Beverly, Pakuwon City	Pakuwon City, Ruko Beverly RL5 No.15
+-7.26046	112.80471	43	Other places	San Antonio Laguna, Pakuwon City	Surabaya
+-7.26058	112.80823	33	Other places	Paw Petshop and Care	Jl. East Coast Park No.R7-30
+-7.26060	112.80963	14	Shop	Beverly Shopping Arcade	East Coast Park
+-7.26061	112.80968	14	Cafe	At Koffie Lab	Beverly Shopping Arcade
+-7.26086	112.80835	41	Restaurant	Ayam Goreng Tjap Aroma	PTC Lantai 1 - Unit no. 36
+-7.26091	112.80162	60	Other places	Komplek rungkut mapan timur	Rungkut mapan timur
+-7.26109	112.80430	39	Beauty and barber	Tjoekoer Bawah Pohon Barbershop Pakuwon City	Jalan Kalisari Dharma 1
+-7.26109	112.80430	47	Other places	Dr. Novi Chan Clinic	San antonio N1-167
+-7.26109	112.80430	69	Other places	Gin Daily Purpose	San Antonio N1-181
+-7.26109	112.80430	69	Other places	Latar Kayu Design	San Antonio Cluster 26
+-7.26109	112.80430	69	Other places	Uung Victoria Finky	San Antonio Cluster 26
+-7.26123	112.80011	47	Other places	Permata Bank	Jalan Tunjungan 52
+-7.26123	112.80200	43	Other places	Siong	Surabaya
+-7.26127	112.80210	39	Car and motorbike	Absolute	Jalan Mulyosari Prima Utara VIII 5
+-7.26155	112.80067	14	Shop	TEE41 Office & Stockroom	Jl. Mulyosari Prima I / 103 blok MD-25
+-7.26202	112.80817	42	Other places	Long beach S8-7, pakuwon city	S8, Long Beach No.7
+-7.26205	112.80076	70	Other places	Ambulance Gratis Surabaya	Jl. Mulyosari Timur
+-7.26229	112.80904	59	Other places	Premium Nanny	Long Beach 33
+-7.26230	112.80152	15	Restaurant	Depot Nasi Campur Pak Salim	Jalan Raya Mulyosari 115
+-7.26241	112.80108	28	Restaurant	Sambal Bejo	Jalan Raya Mulyosari 171
+-7.26241	112.80108	41	Other places	Tosita	Surabaya
+-7.26260	112.80218	69	Other places	Solusi Digital Hub AI Tools & Web App	Jalan Mulyosari 118
+-7.26271	112.80443	60	Other places	Coach H Doddy Eka Putra	Pakuwon Tower Lt18-07 TP6
+-7.26280	112.81079	14	Restaurant	Pempek Kent	Long Beach 26
+-7.26301	112.80096	62	Other places	Xplore Education	Jalan Mulyosari Prima 1 115
+-7.26302	112.80049	44	Shop	Tee41	Jalan Mulyosari Prima I / 103 MD-25
+-7.26309	112.80080	39	Beauty and barber	Focus Salon	Jl. Mulyosari Prima I No.109 Blok MD28
+-7.26315	112.80186	14	Shop	Every Minute Securindo	JL. Dharmahusada Permai VIII no. 18
+-7.26317	112.80056	71	Other places	Racer Robotic Indonesia - Kursus Robotik & Jual Robot	Jalan Mulyosari Prima 1 104
+-7.26323	112.80930	50	Other places	East Cost Apartement	Pakuwon City Residence
+-7.26363	112.80130	28	Park	Double Dipps Central Park	Surabaya
+-7.26389	112.80239	52	Other places	Gedung Graha Puspita Bojonegoro	Jl. Dr. Cipto no: 51
+-7.26392	112.80095	67	Other places	Aikon ID	Jl. Mulyosari Tengah VI No.69
+-7.26403	112.80963	49	Other places	Mom Uung	san antonio shopping street
+-7.26411	112.80008	68	Beauty and barber	Toptoe.studio	Jalan Mulyosari Tengah VII 97b
+-7.26452	112.80827	66	Other places	Long Beach Club House	Jl. Kalisari Utara I No.1200
+-7.26463	112.80135	45	Other places	RicherLink Teknologi Indonesia	NWL Blok NK 05-28
+-7.26481	112.80080	28	Other places	Basecamp Milagros Surabaya	Jalan Mulyosari Bpd 16
+-7.26481	112.80080	28	Shop	Konsultasi Kesehatan Milagros Indonesia	Jalan Mulyosari Bpd 16
+-7.26485	112.80695	14	Restaurant	BPK Saksang Goyang Lidah	Ruko San Antonio N1/180
+-7.26490	112.80699	5	Restaurant	Bakoel Bledhek Ny. Gie	Ruko San Antonio N1 No. 186 Pakuwon City
+-7.26494	112.80685	14	Restaurant	Mak Engkong	San antonio N1-186
+-7.26495	112.80662	14	Restaurant	Nasi Sayur Pak Djo	Ruko San Antonio
+-7.26495	112.80726	47	Shop	Mega Jaya Steel	menganti gersik
+-7.26496	112.80662	14	Restaurant	Byeols Kitchen	Ruko San Antonio N1
+-7.26497	112.80675	16	Clinic	The Dentist	Ruko San Antonio Blok N, Jl. Kalisari Utara I No.1 1. 172
+-7.26500	112.80666	6	Restaurant	Camaraderie Salad	San Antonio Shopping Street N1 no 162
+-7.26500	112.80696	14	Cafe	Kopi Anak Monopole	Ruko San Antonio N1-178
+-7.26501	112.80727	14	Cafe	Little Lane	Ruko San Antonio N1 - 181
+-7.26502	112.80637	14	Restaurant	Warung Enak Larris	San Antonio
+-7.26506	112.80692	28	School	Noan Music Pakuwon City	Ruko San Antonio N1
+-7.26507	112.80676	39	Restaurant	Xin Lai Rou Gu Cha	Pakuwon City, Jalan Kejawan Putih Barat 17
+-7.26510	112.80652	42	Restaurant	Crunchaus	Pakuwon City San Antonio Street
+-7.26511	112.80708	9	Restaurant	Depot Serry	San antonio shopping street, Jl. Kalisari Utara I Blok N1 No
+-7.26512	112.80689	19	Sport	Combat Club Surabaya	Ruko San Antonio Kenjeran Kec. Bulak
+-7.26514	112.80694	26	Restaurant	De Boliva San Antonio	San Antonio Shopping Street N1-176 Pakuwon City
+-7.26515	112.80603	12	Cafe	Dasoe Cafe	Pakuwon City, Jalan Raya Laguna Kejawan Putih Tambak 2
+-7.26515	112.80679	14	Restaurant	Sate Babi Bu Lily	Ruko San Antonio Blok N1 No. 126
+-7.26518	112.80601	31	Restaurant	Sachi Sushi Inc	East Coast Park 1
+-7.26518	112.80607	14	Restaurant	Bakmi Karet Swan	San Antonio Shopping Street
+-7.26518	112.80643	29	Other places	Scudetto Sport Cafe	Ruko San Antonio
+-7.26519	112.80589	4	School	KodeKiddo Surabaya Timur, Kids Coding School	Pakuwon City, Ruko San Antonio N1 102, Jl. Kalisari Utara I
+-7.26521	112.80658	6	Restaurant	Marlegend Terang Bulan	Blk. N1 139, N1/153, Jl. Kalisari Utara I Blok N1 No.139
+-7.26523	112.80602	20	Cafe	Kedai Ori San Antonio	Pakuwon City, Ruko San Antonio Blok N 1 No.136-138
+-7.26529	112.80619	30	Beauty and barber	Elegance Barbershop	Jl. Kalisari Utara I No.121 N1
+-7.26530	112.80135	65	Other places	Mulyosari BPD Blok i no 9	blok i no 4, Jl. Mulyosari BPD No.I, RT.003/RW.04
+-7.26531	112.80302	26	Mosque	Masjid Al-Madani Surabaya	Pakuwon City, Jalan Raya Laguna Kejawan Putih Tambak 2
+-7.26535	112.80601	15	Restaurant	Alfred Wuling Car Dealer	Pakuwon City, San Antonio Shopping Street, N1-115
+-7.26535	112.80601	15	Restaurant	Depot Koin	Pakuwon City, San Antonio Shopping Street, N1-115
+-7.26535	112.80622	14	Sport	Ohana Pilates	Jl. Kalisari Utara I No.121, Kalisari, Kec. Mulyorejo, Surab
+-7.26537	112.80539	48	Other places	Tags Properti	San Antonio, Shooping Street No.N1-92
+-7.26539	112.80589	33	Other places	AIA	San Antonio Shopping Street, Jl. Kalisari Utara I N 1 - 22
+-7.26540	112.80581	0	Restaurant	Bebek Goreng 36	San Antonio Cluster 26
+-7.26540	112.80621	14	Restaurant	Hanaichi Teppan House	San Antonio N1-117
+-7.26542	112.80478	14	Restaurant	Depot Singaraja Pak Gede	Ruko San Antonio N1 No. 182, Kalisari, Kec. Mulyorejo, Surab
+-7.26543	112.80563	27	Shop	Lighthouse Sby	Jalan Margomulyo Indah I 46
+-7.26543	112.80607	14	Restaurant	Babi Baliku	Blk. N1 111, Kalisari, Kec. Mulyorejo, Surabaya
+-7.26546	112.80612	14	Restaurant	Hermon Bakery	115 Jalan Kalisari Utara I
+-7.26548	112.80495	28	Other places	Bezkem Beer and Whatever	Ruko San Antonio, Jl. Kalisari Utara I No.72 N1-70
+-7.26549	112.80489	1	Restaurant	Wasana Thai Gourmet	San Antonio N1/72-76
+-7.26549	112.80505	3	Restaurant	Depot Geng Gemes	San Antonio Cluster 26
+-7.26549	112.80505	6	Restaurant	Mie Mantap Cabang Mie Tjwan Fey	San Antonio Cluster 26
+-7.26549	112.80505	63	Other places	Halaman Baru	San Antonio Cluster 26
+-7.26549	112.80505	68	Other places	Uung Victoria Finky	San Antonio Cluster 26
+-7.26549	112.80505	9	Restaurant	SBS Hj. Poer Pakuwon City Surabaya	San Antonio Cluster 26
+-7.26549	112.80535	14	Cafe	Titik Koma	Ruko San Antonio N1/92
+-7.26551	112.80495	14	Restaurant	Yat Yee Sam	Ruko San Antonio N1 - 57
+-7.26551	112.80575	14	Restaurant	Bakwan Ama Ho	Ruko San Antonio
+-7.26552	112.80450	14	Cafe	Ryuu Coffee Shop	San Antonio N1-32
+-7.26552	112.80485	32	Sport	Senikersku	Jl. Kalisari Utara I No.60
+-7.26552	112.80494	14	Restaurant	Nasi Tempong Dewi Sri	Ruko San Antonio Shopping Street
+-7.26553	112.80553	14	Cafe	Typica Kopi	Ruko San Antonio N1 no 83
+-7.26554	112.80553	14	Restaurant	Family Mart	Blk. N1 85, Jl. Kalisari Utara I Blok N1 No.85, Kalisari, Ke
+-7.26557	112.80457	8	Restaurant	Ruko San Anntonio	Ruko San Antonio
+-7.26558	112.80491	43	Other places	Sarangan - Magetan	Sarangan
+-7.26559	112.80462	14	Cafe	Kopi Kenangan	Ruko San Antonio N1 no 50
+-7.26560	112.80499	14	Cafe	Chance Cafe	Ruko San Antonio N1 no 68
+-7.26560	112.80515	2	Restaurant	Serry Kwetiau Medan	Ruko San Antonio N 1 no 50
+-7.26562	112.80443	14	Restaurant	Mixue Ice Cream & Tea	Ruko San Antonio N1-28
+-7.26562	112.80476	15	Restaurant	United Steak San Antonio Street Pakuwon City	San Antonio Street Pakuwon City
+-7.26563	112.80499	52	Other places	Geng Gemes Indonesia	Ruko San Antonio Blok N1 No. 56
+-7.26563	112.80503	11	Restaurant	Bakwan Subur Malang	Blok N 1, No.61, Ruko San Antonio
+-7.26564	112.80473	69	Other places	Gin Daily Purpose	San Antonio N1-181
+-7.26565	112.80534	14	Restaurant	Medan Wei	San Antonio Shopping Street
+-7.26566	112.80443	68	Other places	Wiseland Propertindo	Ruko San Antonio N 1/36
+-7.26567	112.80528	14	Restaurant	Tacoritto	San Antonio
+-7.26568	112.80502	39	Other places	Tian La La	57 Jalan Kalisari Utara I
+-7.26570	112.80494	27	Other places	IQOS Partner Bottles Up	San Antonio Shopping Street N1-53, Kalisari, Kec. Mulyorejo
+-7.26571	112.80446	14	Restaurant	Soto Ayam Ambengan Pak Sadi	San Antonio N1-5
+-7.26572	112.80465	14	Restaurant	Nasi Jinggo MM	Ruko San Antonio N1-29
+-7.26574	112.80443	18	Clinic	Premier Dental Gallery	San Antonio Shopping Street, N1/15 Pakuwon City Surabaya Tim
+-7.26576	112.80420	14	Restaurant	Ming Niang	Ruko San Antonio N1/10
+-7.26577	112.80417	14	Restaurant	Soto Banjar Acil Isum	Ruko San Antonio N1 - 8
+-7.26578	112.80211	46	Other places	Central Park Regency Mulyosari HB No 8	Jl. Mulyosari Mapan Blok HB No.8, RT.004/RW.04
+-7.26579	112.80447	2	Restaurant	Bakwan Glenmoree	Ruko San Antonio Shopping Street, Jl. Kalisari Utara I No.23
+-7.26584	112.80444	39	Other places	Es Teh Indonesia	San Antonio N1-19
+-7.26584	112.80502	34	Other places	WinMax Pakuwon City	San Diego Cluster 2
+-7.26584	112.80506	14	Restaurant	San Francisco	Ruko San Antonio
+-7.26589	112.80418	21	Restaurant	Pinarak	San Antonio N1-03
+-7.26591	112.80424	29	Beauty and barber	Anasun Beauty House	Ruko San Antonio. N1-7
+-7.26593	112.80418	0	School	Orenji Music School	Ruko San Antonio No.N1 - 1
+-7.26597	112.80109	27	Beach	Palm Beach Boulevard	Palm Beach Boulevard
+-7.26601	112.80136	27	Other places	Xin Zhong School	Jalan Mulyosari Mapan Bl FG/62,Mulyorejo,Mulyorejo
+-7.26603	112.80417	14	Cafe	Kedai Hoki 888	San Antonio shopping street
+-7.26605	112.80646	34	Other places	Cobacabe	San Diego M9 - 35, Jl. Komp. Pakuwon City
+-7.26622	112.80517	60	Other places	ICareApples	Co.Choc Pakuwon City, Jalan Kalisari Permai I 101
+-7.26640	112.80756	41	Car and motorbike	Amazon Protection	Jl. Kalisari Permai XII No.72
+-7.26666	112.80080	28	Park	Taman Kenjeran	Jalan Bhaskara Sari 81
+-7.26670	112.80326	49	Other places	Seribu Senyum Indonesia	Jalan Florence Cluster 6
+-7.26687	112.80668	50	Other places	Grand City Ballroom 4th floor	Surabaya
+-7.26726	112.80556	60	Other places	Yohan	San Diego Cluster 02
+-7.26729	112.80018	21	School	Salma Living	Jalan Bhaskara I 21
+-7.26735	112.80642	49	Other places	KPP Pratama Surabaya Tegalsari	Surabaya
+-7.26739	112.80510	24	Restaurant	Bakso Cita Hati Pak Nasir	Surabaya
+-7.26742	112.80273	55	Other places	Florence	Indah V, Jl. Kalisari Utara XV No.27 No.J/5
+-7.26755	112.80300	58	Beauty and barber	Salon Lenny Halim	FLORENCE J4 no 18
+-7.26759	112.80354	9	School	TrikCuan Academy	Jl. Florence No.J4/1
+-7.26760	112.80440	7	Restaurant	Kedai mbah gendut	Ruko Parkway Mp2-22
+-7.26761	112.80302	54	Other places	NAWA Experience	Pakuwon City, Jalan Kejawan Putih Barat 17
+-7.26762	112.80360	28	Car and motorbike	ramadan_hyundaisby	Galaxy Mall 3 Lantai G-342
+-7.26762	112.80360	30	Restaurant	FRUIT SALAD Surabaya FSS	Galaxy mall 1, Jalan Dharmahusada Indah Timur 35
+-7.26762	112.80360	31	Restaurant	XI MEN DING Indonesia	Galaxy mall 1, Jalan Dharmahusada Indah Timur 35
+-7.26762	112.80360	40	School	Jurnal Berkala Epidemiologi - JBE	Fakultas Kesehatan Masyarakat Kampus C Unair, Mulyorejo, Kec
+-7.26762	112.80360	5	School	FTMM UNAIR	Kampus MERR C Mulyorejo – Surabaya
+-7.26762	112.80360	57	Other places	Surabaya Properti	Ruko Pakuwon Town Square AA2-33, Pakuwon City
+-7.26762	112.80360	57	Other places	Xmarks Tjandra Patos Pusat Property Surabaya	Ruko Pakuwon Town square AA2-33 Surabaya
+-7.26762	112.80360	61	Other places	Rudy Sugianto	Ruko Pakuwon Town Square AA2-33
+-7.26762	112.80360	66	Other places	Porta Branding	San Antonio N1-181
+-7.26762	112.80360	70	Other places	Patos.insight	Ruko Pakuwon Town Square AA2-33, Pakuwon City
+-7.26762	112.80360	71	Other places	elevasia.id	Pakuwon City
+-7.26763	112.80360	3	Restaurant	The Gourmet Supermarket	galaxy mall 3
+-7.26766	112.80064	40	Hotel	Kos Putra Bhaskara II	Jl. Bhaskara II No.22
+-7.26769	112.80357	14	Hotel	Florence-Pakuwon City	Surabaya
+-7.26772	112.80443	59	Other places	Link Property	Ruko Park Way 100
+-7.26781	112.80323	47	Shop	Gudang Grosir 7	j4 no 11 eastcoast, Jl. Florence
+-7.26785	112.80473	45	Hotel	rumah.milenial	ruko san diego. pakuwon city
+-7.26785	112.80473	68	Other places	Hnc Beauty Studio	San Diego Cluster 37
+-7.26787	112.80041	16	Mosque	Masjid Syamsul Falah	Jalan Bhaskara III 19
+-7.26794	112.80009	24	Hotel	Kos Putri Bhaskara II/16	Jl. Bhaskara II No.16
+-7.26799	112.80350	32	Other places	Al Azhar 35 Surabaya	Komp. Pakuwon City Jl. Florence J4 No. 31, Kalisari, Kec. Mu
+-7.26799	112.80350	36	Other places	Dongeng Bonsai	Jalan Florence Cluster J2/20
+-7.26804	112.80266	32	Other places	Sayang School and Daycare	pakuwon city laguna L4 no 1 surabaya
+-7.26804	112.80266	7	School	Al Azhar 35 SDI Berstandar Internasional	Pakuwon City - Laguna
+-7.26806	112.80287	21	School	KB-TK Al-Azhar Laguna Pakuwon City	Jalan Florence Cluster 46
+-7.26810	112.80666	34	Other places	Superjib | Jual Rental Jimmy Jib Surabaya	San Diego M4/35 Pakuwon City
+-7.26820	112.80232	3	School	TK Alazka Surabaya	Jl. Taman Bhaskara Utara
+-7.26821	112.80157	44	Restaurant	Pepes Bandeng Presto Ning Tin	Jl. Bhaskara IV No.52, RT.04/RW.02
+-7.26832	112.80458	41	Other places	Kobe Clean Group	Central Motor, Jalan Tidar 222
+-7.26838	112.80453	37	Restaurant	Healthy Corner	Ruko Parkway 68, Jl. Kalisari Permai I No.68, RT.MP02-007
+-7.26851	112.80122	9	Cafe	Moja Cafein	Jl. Bhaskara V No.39, RT.005/RW.02
+-7.26853	112.80371	14	Restaurant	Custom Cake Surabaya	Jalan Kalisari Dharma I 21
+-7.26857	112.80152	45	Restaurant	Dapoer Mak Ay	Jl. Bhaskara V No.48
+-7.26864	112.80460	45	Other places	PT Tata Matra Indonesia	Sandiego Parkway MP2/1 No.58, Pakuwon City
+-7.26884	112.80495	52	Other places	PT. Afandi Putra Tritunggal	Jalan Wisma Permai VI 1
+-7.26885	112.80328	12	Hotel	Griya Asri - Pakuwon City	Surabaya
+-7.26900	112.80835	-11	Alfamart	Alfamart	Pakuwon City
+-7.26902	112.80843	14	Restaurant	SG Nguyen Pho	Ruko San Diego MR 2 No. 38
+-7.26905	112.80276	24	Restaurant	Sachi and Kei Ramen	Jalan Kalisari Utara I 121
+-7.26907	112.80827	34	Other places	Everyday Clean	San diego Mainstreet, MR 2 Jl. Kalisari Permai I No.129
+-7.26908	112.80382	72	School	Yayasan Fasatalya Cendikia	Jalan Kalisari Dharma III 2
+-7.26909	112.80804	14	Restaurant	Chun Li Noodle Bar	Ruko San Diego
+-7.26909	112.80804	14	Restaurant	Nasi Kuning Ambon Rasa	Ruko San Diego
+-7.26909	112.80807	14	Restaurant	Pawon Kendi	Ruko San Diego MR2 no 29
+-7.26909	112.80819	10	Restaurant	Palem Cinde	San Diego Main Street Blok MR2 No 30 Pakuwon City Sukolilo
+-7.26913	112.80770	14	Restaurant	La Kwok	Ruko San Diego
+-7.26913	112.80770	39	Other places	Spectrum Digital Printing	Ruko San Diego
+-7.26913	112.80803	31	Pharmacy	Apotek Keissa	Jl. Kalisari Permai I No.117
+-7.26914	112.80833	14	Cafe	Hao Peng You	Pakuwon City
+-7.26915	112.80764	14	Cafe	Co.choc	Ruko San Diego Mainstreet MR 2 No.18 Kav.99
+-7.26918	112.80781	14	Restaurant	Seng Kee	Ruko San Diego, Jl Kalisari Permai I no 107
+-7.26918	112.80788	14	Restaurant	Dapoer Manyar	Jalan Kalisari Permai I 109
+-7.26918	112.80797	14	Clinic	e! dental	113 Jalan Kalisari Permai I
+-7.26919	112.80777	15	Restaurant	Cakue Jember	Food Festival SF -12
+-7.26922	112.80767	36	Restaurant	Warung Endeezzz	Jl. Kalisari Permai I
+-7.26923	112.80777	62	Other places	Xavier Marks	Jl. Kalisari Permai I No.107
+-7.26925	112.80737	17	Restaurant	Bakso Solmed 168	Pakuwon City, Ruko San Diego MR2-10, Jl. Kalisari Permai I N
+-7.26926	112.80773	5	School	Global Art Pakuwon City	Kompleks ruko San Diego , Pakuwon City Surabaya MR2-20 (103
+-7.26927	112.80337	33	Other places	Puri Barcode	Jalan Kalisari Dharma III P2/40
+-7.26929	112.80379	46	Other places	Komplek Puri Asri	Pakuwon City
+-7.26932	112.80717	14	Restaurant	Depot Hongkong	Ruko San Diego, Jl. Kalisari Permai I no 77
+-7.26934	112.80711	14	Cafe	Nanwang Kopitiam	Ruko San Diego MR2 no 3, Pakuwon City
+-7.26937	112.80730	22	Restaurant	Da Dong Bei Bbq	Surabaya
+-7.26938	112.80704	12	Shop	Jakarta notebook Area Surabaya	Kedai Kopi Kulo, Jalan Kalisari Permai I 1
+-7.26938	112.80704	2	School	Clarin Piano Studio	San Diego Cluster 2
+-7.26942	112.80711	13	Cafe	DCaffeine Cafe n Resto	San Antonio Shopping Street N1-169, Pakuwon City, Surabaya T
+-7.26942	112.80711	26	Restaurant	33 Terang Bulan Martabak	San Antonio Shopping Street N1-169 , Pakuwon City
+-7.26942	112.80711	47	Other places	Dr. Novi Chan Clinic	San antonio N1-167
+-7.26944	112.80707	14	Restaurant	You Fu Hongkong Cafe	Ruko San Diego MR2-2
+-7.26947	112.80709	7	Restaurant	San Diego Pakuwon City	SanDiego M5/23 Pakuwon City
+-7.26951	112.80500	46	Restaurant	Poku Poku	Surabaya
+-7.26951	112.80502	38	Other places	PropNex Vision	Jalan Kalisari Permai I 99
+-7.26953	112.80649	58	Other places	Glory Property	Outlet Kopi Kelana San Diego, Jalan Kalisari Permai I 101
+-7.26955	112.80626	21	Restaurant	Panda Kitchen	San Diego Cluster 31
+-7.26955	112.80643	8	Restaurant	De ladas Ayam & bebek Goreng	Jalan Kalisari Permai Ruko Sandiego MR 1 No, Jl. Kalisari Pe
+-7.26957	112.80636	14	Restaurant	Soto Tangkar Dan Sate Kuah Bang Jojo	Ruko San Diego MR1 No. 59
+-7.26959	112.80627	14	Restaurant	Samsam Guling Ncan Singaraja	Ruko San Diego MR1/31
+-7.26960	112.80611	24	Restaurant	BaBaChef	ruko san diego
+-7.26969	112.80580	39	Beauty and barber	Shoes And Care Surabaya	Pakuwon City, Ruko San Diego Blok MR1-19 No. 33
+-7.26972	112.80573	-10	Alfamart	Alfamart Sandiegomnstreet Sby	Jalan Kalisari Permai I 29
+-7.26974	112.80574	53	Beauty and barber	Mr. Barber	ruko Sandiego, Jl. Kalisari Permai I No.25 mr1/15
+-7.26974	112.80585	6	Sport	Vanguard Clinic Store	Ruko Parkway MP 2 no. 22
+-7.26976	112.80523	35	Other places	MyDevTeam	San Diego MR1-1
+-7.26979	112.80580	30	Restaurant	Restaurant Padang Sederhana	Ruko San Diego MR 1-18 Jl Kalisari MR 1-18
+-7.26982	112.80401	14	Restaurant	Mracang Market	Jalan Kalisari Dharma V 3
+-7.26984	112.80588	39	Beauty and barber	Big Brother Barber Shop	Ruko San Diego Pakuwon City
+-7.26985	112.80544	3	Restaurant	Frut-O Gelato	Ruko San Diego MR1-9
+-7.26988	112.80538	30	Restaurant	Hangout Eatery	Jalan kalisari permai No. 5 Ruko San Diego MR 1 No
+-7.26988	112.80548	47	School	At Course	Jl. Kalisari Permai I No.13
+-7.26992	112.80521	14	Restaurant	Gyopo Korean Pizza	Ruko San Diego
+-7.26992	112.80531	1	Restaurant	Depot Kwan Mie Keriting and Kwetiau Medan	Ruko San Diego MR1 No.3 - Pakuwon City, Jl. Kalisari Permai
+-7.26993	112.80540	7	School	Thomas More Homeschooling	Ruko San Diego Main Street, Pakuwon City 11 MR I/7
+-7.26997	112.80420	28	Hotel	Disewakan Apartemen Educity - Pakuwon City sby timur	Apartemen Educity - Pakuwon City
+-7.27000	112.81243	29	Other places	Seminari Tinggi Providentia Dei	Jl. Kalisari Selatan No.9
+-7.27012	112.80424	9	Cafe	Riwayat Kopi	Jl. Raya Kalisari Dharma No.P7-21
+-7.27012	112.81175	4	School	Fakultas Kedokteran	Jl. Kalisari I
+-7.27018	112.81185	25	School	fkepukwms	Jalan Kalisari Selatan 1
+-7.27018	112.81185	8	School	SD Kristen Gloria 3 Pakuwon City	Jalan Kalisari Selatan 1
+-7.27019	112.80559	14	Restaurant	Waroeng Dua Nyonya	Ruko San Diego MR 1 10
+-7.27021	112.81174	39	Other places	Widya Mandala Hall	Jl. Kalisari Selatan No.1 Kalisari, Pakuwon City, Surabaya
+-7.27025	112.80518	47	Beauty and barber	Smith Barbershop Surabaya	Surabaya
+-7.27025	112.81174	13	School	Widya Mandala Catholic University	Jl. Kalisari Selatan Jl. Raya Kalisari Dharma No.1
+-7.27081	112.80364	35	Other places	Klinik Yamet Pakuwon City	Blok G2 No 23, Jl. Kalisari Dharma VIII No.23
+-7.27100	112.80218	28	Shop	Kenjeran™	Kenjeran
+-7.27120	112.81400	19	Cafe	Kopi Titik Koma	San Antonio Cluster 26
+-7.27120	112.81400	3	Sport	Bar & Bell	Ruko San Antonio N1 196-200, Pakuwon City
+-7.27120	112.81400	48	Beauty and barber	Dasom Beauty Studio	Ruko San Antonio
+-7.27120	112.81400	48	Other places	Suntejo Lekry OneVision	San Antonio Cluster 26
+-7.27120	112.81400	50	Travel	Cari Travel Surabaya	Jalan Kejawan Putih Indah IV 1
+-7.27198	112.80794	46	Restaurant	Terasmakesa	Educity
+-7.27215	112.80988	2	School	Xin Zhong School	Jalan Kalisari Selatan No.5
+-7.27219	112.80725	39	Other places	Educity Apartment - Stanford Tower	Jl. Kalisari Darma Sel. III Blok H-3 No. 2
+-7.27220	112.80431	-7	Gas station	SPBU Pakuwon City	Pakuwon City
+-7.27226	112.80777	9	School	Xin Zhong School Pakuwon City	Pakuwon City, Jalan Kejawan Putih Barat 17
+-7.27248	112.80383	68	Other places	Shen Mai Acupuncture	Jl. Kalisari Dharma XIII, Cluster Sorrento H1-36
+-7.27248	112.80672	47	Other places	air terjun watu ondo,cangar	Surabaya
+-7.27252	112.80461	66	Other places	Srijaya Bordir	Sorrento H2 no 5, Jl. Kalisari darma selatan ll/ H2-5
+-7.27256	112.80695	50	Other places	Twin Lagoon	Pakuwon City
+-7.27256	112.80768	37	Other places	Pakuwon City	Surabaya
+-7.27256	112.80769	3	Hotel	Apartment Educity By Rava Home	Jalan Kalisari Dharma III 3
+-7.27267	112.80402	49	Car and motorbike	Berkat Jaya Motor	pakuwon city
+-7.27268	112.80888	26	Other places	Gloria School Pakuwon City	Jalan Kalisari Selatan 1 5
+-7.27270	112.80775	27	Restaurant	Custom Cake Surabaya	Pakuwon City, Jalan Raya Laguna Kejawan Putih Tambak 2
+-7.27279	112.80737	11	Restaurant	Sorrento Kitchen	Pakuwon City, Jalan Kejawan Putih Barat 17
+-7.27279	112.80737	53	Other places	NAWA Experience	Pakuwon City, Jalan Kejawan Putih Barat 17
+-7.27287	112.80960	10	School	SMP Kristen Gloria 2 Pakuwon City	Jln. Kalisari Selatan I Kav. K1 / 5, Florida - Pakuwon City
+-7.27288	112.80827	45	Other places	Educity Apartment by Prosper	apartemen educity, Jl. Kalisari Damen timur No.1 tokan P12
+-7.27289	112.80389	44	Other places	Sorrento h2/32	Sel. II, Jl. Raya Kalisari Dharma Blok H-2 No.32, RT.000/RW
+-7.27289	112.80669	20	Park	Danau Angsa Pakuwon City	Jl. Kalisari Darma Sel. III Blok H 3 Blok H-3 No.1, Jl. Kali
+-7.27293	112.81574	11	School	Kelt Pakuwon City	Palm Beach FL 2 35
+-7.27302	112.80898	54	Other places	Abdi Mulia	Jalan Wisma Permai Barat III 12
+-7.27311	112.80772	31	School	Sekolah Cita Hati	Pakuwon City, Jalan Kejawan Putih Barat 17
+-7.27311	112.80772	70	Other places	bintangjaya_sby	Pakuwon City, Jalan Raya Laguna Kejawan Putih Tambak 2
+-7.27316	112.80797	46	Other places	Panda Laundry Apartemen Educity	Jalan Apartement Educity Yale 10
+-7.27316	112.80797	67	Other places	Laundry Express Pakuwon City Surabaya	Ruko Apartment Educity Standford S-05
+-7.27319	112.80748	47	Hotel	Sewa Apartemen Silvi	Apartemen educity
+-7.27331	112.80261	61	Other places	Kos Putra Kalisari Damen	Jl. Kalisari Damen No.70 KAV B16
+-7.27341	112.80270	37	Restaurant	Cao Rempah Surabaya	Jl. Kalisari Damen No.74 B
+-7.27342	112.81431	70	Other places	belajarbisnisproperti.id	Ruko Beverly RL5 No.6
+-7.27353	112.80142	14	School	SD Al Huda	Jalan Kalisari Damen 32
+-7.27360	112.80326	72	Car and motorbike	Terima Jual Beli Motor Bekas	Jalan Kalisari Damen 102
+-7.27372	112.80052	24	School	TK Al-Huda	Jl. Kalisari Damen No.32 001, RW.03
+-7.27376	112.80068	10	Shop	Griya Collection	Jl. Kalisari Damen No.33
+-7.27378	112.80061	1	Mosque	Masjid Nurul Muminin	Jl. Kalisari Damen No.34, RT.002/RW.03
+-7.27378	112.80190	28	Shop	Larizoo	Jalan Kalisari Damen 57B
+-7.27378	112.80190	69	Other places	Duwedu Indonesia	Jalan Kalisari Damen 57B
+-7.27378	112.80190	7	Shop	Identic Store	Jalan Kalisari Damen 57B
+-7.27381	112.80228	32	Other places	OOFY GROUP	Jl. Kalisari Damen No.57B
+-7.27385	112.80404	43	Shop	Terima jual HP bekas surabaya	Jalan Kalisari Damen 102
+-7.27385	112.80405	47	Car and motorbike	Jual Beli Mobil Bekas Surabaya	Jalan Kalisari Damen 102
+-7.27388	112.80095	6	School	Pondok Pesantren Al Wasir Huda	jalan Al Huda
+-7.27388	112.80098	33	Beauty and barber	Ria Salon	No, Jl. Kalisari Damen No.37
+-7.27388	112.80293	8	Restaurant	Toko Srikandi	Jl. Kalisari Damen No.73
+-7.27390	112.80241	32	Sport	Samman Cargo	Jl. Kalisari Damen No.N0. 57B
+-7.27395	112.81407	14	Cafe	At Koffie Lab	Palm Beach FL2 No.20
+-7.27416	112.81468	16	Beach	Palm Beach Pakuwon City Surabaya	Jalan Laguna Kejawan Putih Utara
+-7.27427	112.80074	26	Restaurant	Pakuwon City	Surabaya
+-7.27450	112.81360	45	Shop	The Cottonwoof	Palm beach
+-7.27459	112.80074	35	Restaurant	Warung Emmak	Jl. Kejawan Putih Tambak No.17B
+-7.27465	112.80190	7	Cafe	Warkop Yaqin	Jl. Kejawan Putih Tambak II No.14, RT.01/RW.01
+-7.27470	112.80038	64	Other places	PadelX Arena	Pakuwon City, Blok MU 1 No. 3 (in front of Sayang School), K
+-7.27475	112.80569	14	Cafe	Starbucks	Pakuwon City Mall 2
+-7.27475	112.81702	18	Hotel	Santiago Rosa	Jl. Santiago Rosa No.T2-67
+-7.27480	112.80276	44	Shop	Zelfayya Gamis dan Hijab	Jl. Kejawan Putih Tambak II No.26
+-7.27486	112.80588	14	Restaurant	Pasarame	Pakuwon City Mall
+-7.27495	112.80523	39	Other places	Pakuwon City Mansion - Amor Tower	Kecamatan Mulyorejo
+-7.27498	112.80109	7	Cafe	Warkop Bara-bere	Jl. Kejawan Putih Tambak IIA
+-7.27500	112.80556	37	Hotel	Apartemen Amor Pakuwon City	Surabaya
+-7.27500	112.80556	9	Restaurant	Jong Java	Pakuwon City Mall, Jalan Kejawan Putih Mutiara XI 17
+-7.27509	112.80552	14	Restaurant	Nam Heong	Pakuwon City Mall
+-7.27516	112.80556	14	Restaurant	Ramen Ya!	Pakuwon City Mall
+-7.27523	112.80080	45	Restaurant	Nasi Goreng Pak Dol	Jl. Kejawan Putih Tambak IV No.39
+-7.27523	112.80575	9	Restaurant	Yamagoya Ramen	Jl. Raya Laguna KJW Putih Tambak No.45
+-7.27523	112.80942	7	Sport	Padel Nexus	Jalan Laguna Kejawan Putih V 5
+-7.27529	112.80565	14	Restaurant	Sour Sally	Pakuwon City Mall
+-7.27534	112.80537	14	Restaurant	Bashu Malatang	Jl. Raya Laguna KJW Putih Tambak No.17 Lt GF, Kejawaan Putih
+-7.27535	112.80538	30	Restaurant	Fore Donut - Pakuwon City Mall 2	Jl. Raya Laguna KJW Putih Tambak No.17 Lt GF
+-7.27535	112.80569	5	Restaurant	Sushi Tei	Jl. Kejawan Putih Mutiara X No.17
+-7.27536	112.81890	61	Other places	Casa Tobago T10/5, Pakuwon City	Pakuwon City, T10/5 Jl. Casa Tobago
+-7.27537	112.80531	39	Other places	Boost	Pakuwon City Mall
+-7.27539	112.80466	40	Other places	Bella Exclusive Tower	Jl. Raya Laguna KJW Putih Tambak No.2
+-7.27539	112.80578	14	Restaurant	Pepper Lunch	Pakuwon City Mall
+-7.27540	112.80465	14	Shop	Gs Shop	Pakuwon City Mall
+-7.27541	112.80565	39	Other places	Molly Tea	Pakuwon City Mall 3 Level G
+-7.27542	112.80555	46	Cafe	J.CO Donuts and Coffee	Jl. Raya Laguna KJW Putih Tambak No.2
+-7.27543	112.80571	14	Restaurant	Ta Wan	Pakuwon City Mall Lt 1 no 21
+-7.27546	112.80468	14	Restaurant	Endorphins	Pakuwon City Mall 3 Level 1
+-7.27546	112.80576	8	Restaurant	Gyu-Kaku	Pakuwon City Mall, Jl. Raya Laguna KJW Putih Tambak No.2 1st
+-7.27552	112.80556	39	Other places	Chagee	Pakuwon City Mall
+-7.27553	112.80106	26	Shop	Damai Cell Sby	Jl. Kejawan Putih Tambak No.44
+-7.27553	112.80489	14	Cafe	Tous Les Jours Cafe	Pakuwon City Mall 3 Lt G
+-7.27556	112.80578	25	Cafe	Kopi Kenangan	East Coast Centre, Jl. Raya Laguna KJW Putih Tambak No.2 Mal
+-7.27557	112.80482	54	Other places	Marketing Apartment Bella Tower Pakuwon City Mall	Surabaya
+-7.27558	112.80110	10	Restaurant	Warung Bumbu Jowo Mak Ju	Jl. Kejawan Putih Tambak No.46
+-7.27559	112.80441	24	Restaurant	Sate Babi D'Luk	City Mall, Pakuwon Jl. Laguna Raya KJW Putih Barat
+-7.27562	112.80416	12	Hotel	Aloft by Marriott Surabaya Pakuwon City	Jalan Laguna Kejawan Putih Mutiara No 17B
+-7.27562	112.80510	47	Restaurant	Mie Tidar	Jl. Raya Laguna KJW Putih Tambak No.2
+-7.27562	112.80888	40	Other places	Villa royal c3 no5	Jl. Royal Villa No.5 Blok C3, RT.000/RW.00
+-7.27566	112.80594	4	Restaurant	Excelso	Level G, East Coast Center, Jl. Raya Laguna KJW Putih Tambak
+-7.27567	112.80173	24	Park	Pakuwon city -Laguna Indah	Pakuwon City - Laguna indah Palm Beach Surabaya, Indonesia
+-7.27569	112.80569	1	Shop	Pakuwon City Mall	Jl. Raya Laguna KJW Putih Tambak No.2
+-7.27571	112.80178	14	Restaurant	Mie GL8	Kejawen Putih Tambak
+-7.27572	112.80137	12	Shop	Graha djati furniture	Jalan Kejawan Putih Tambak 100
+-7.27572	112.80299	14	Restaurant	Baskin-Robbins	East Coast
+-7.27579	112.80273	11	Restaurant	Sorrento Kitchen	Pakuwon City, Jalan Kejawan Putih Barat 17
+-7.27579	112.80859	69	Car and motorbike	Renco Indonesia	Jl. Villa Royal No.C3/1
+-7.27580	112.81038	28	Shop	Sunny Side Baby	Pakuwon City, Jalan Raya Laguna Kejawan Putih Tambak 2
+-7.27581	112.80141	32	Cafe	Warkop Rasa Beda	Jl. Kejawan Putih Tambak No.101
+-7.27581	112.80454	28	Restaurant	Duren Durian	Kejawan Putih Mutiara
+-7.27583	112.80389	8	Restaurant	Bebek Kacong	Food Festival, Pakuwon City
+-7.27585	112.80267	34	Restaurant	Sate Brewok	Food Festival, Jalan Kejawan Putih Tambak 22
+-7.27585	112.80550	11	Cafe	Fluffy Fluffy Cafe	Pakuwon City Mall, Jalan Kejawan Putih Mutiara XI 17
+-7.27585	112.80556	39	Other places	Dr Nugroho Suharsono Sptht	Pakuwon City
+-7.27586	112.80267	36	Restaurant	Bebek 5 Benua	Food Festival, Jalan Kejawan Putih Tambak 22
+-7.27588	112.80386	19	Restaurant	Nasi Bakar Ibu Jeane	Food Festival, East Coast Center
+-7.27589	112.80569	14	Cafe	Djournal Coffee	Pakuwon City Mall 2
+-7.27590	112.80575	14	Restaurant	Yao Yao Sauerkraut Fish	Pakuwon City Mall
+-7.27591	112.80309	10	Restaurant	Pakuwon Food Festival	Kejawan Putih
+-7.27591	112.80354	3	Restaurant	Nasi BeBek Pak Janggut	Food Festival SF5 No. 2
+-7.27593	112.80560	22	Restaurant	Kimukatsu	Jl. KJW Putih Mutiara X No.17
+-7.27594	112.80464	27	Other places	EfeX Center	Pakuwon Town Square AA2 no 27-28
+-7.27594	112.80550	22	Cafe	Toby's Estate	Jl. Kejawan Putih Mutiara X No.17
+-7.27595	112.80544	26	Clinic	A.M. Dental Care	Komplek East Coast Center, Ruko Pakuwon Town Square Blok AA1
+-7.27596	112.80415	24	Restaurant	Warung Larris Iga Babi Bakar Kecap	Food Festival
+-7.27598	112.80362	14	Restaurant	Sushi Hana	Food Festival
+-7.27598	112.80481	12	Church	Gereja Elyon Laguna	Jalan Pakuwon Indah 32
+-7.27599	112.80377	30	Restaurant	Ayam Penyet Ria Food Festival	Jalan Kejawan Putih Tambak 2
+-7.27599	112.80398	32	Restaurant	Red Dragon Thai	Pakuwon City, Jalan Kejawan Putih Barat 17
+-7.27600	112.80575	14	Restaurant	Kebab Turki	Jalan Kejawan Putih Tambak 2A
+-7.27601	112.80469	70	Other places	bintangjaya_sby	Pakuwon City, Jalan Raya Laguna Kejawan Putih Tambak 2
+-7.27602	112.80311	14	Restaurant	Knacker Food Festival	Food Festival Pakuwon City
+-7.27602	112.80535	14	Church	Gms 2 Surabaya Timur	Pakuwon City Mall
+-7.27603	112.80539	39	Other places	Eastcoast Center & Food Festival Management Office	Jl. Kejawen Putih Mutiara No. 17
+-7.27608	112.80387	36	Restaurant	Dunia Steak Cafe & Bistro Laguna Pakuwon City	Jalan Kejawan Putih Tambak 2
+-7.27611	112.80273	24	Hotel	Kuta Paradiso Bali Hotel	Jl Kartika Plaza Kuta Bali
+-7.27611	112.80284	13	Beach	Pakwon City Kenjeran	Surabaya
+-7.27611	112.80459	63	Other places	Ferrano Tax Advisor	Ruko Pakuwon City, Jl. Kejawan Putih Tambak
+-7.27612	112.80515	28	Shop	Lynette Curtain & Sofa	Jl. Pakuwon City Town Square AA1 - 25
+-7.27614	112.80511	24	Cafe	Sand Box Cafe - Pakuwon City Mall	Pakuwon Town Square AA1-25
+-7.27615	112.80585	14	Restaurant	Kabobs	Pakuwon City Mall
+-7.27616	112.80499	39	Other places	Xavier Marks Tjandra Patos	Ruko Pakuwon Town Square, AA2 no.33
+-7.27620	112.80137	26	Other places	Roumah Wakaf	Jl. Kejawan Putih Tambak VI No.I
+-7.27621	112.80146	26	Other places	Yaa Bunayya Kindergarten	Jl. Kejawan Putih Tambak VI No.1
+-7.27621	112.80456	11	Clinic	9C Orthodontics	Jalan Ruko Pakuwon Town Square Blok AA2/25 Surabaya
+-7.27624	112.80453	46	Beauty and barber	Chaty Salon	Pakuwon City, Jalan Raya Laguna Kejawan Putih Tambak 2
+-7.27632	112.80157	14	School	IBS Luqman al Hakim Hidayatullah Surabaya	Jalan Kejawan Putih Tambak VI 1
+-7.27632	112.80157	33	Other places	SMP Putri Luqman al Hakim Hidayatullah - Full Day	Jalan Kejawan Putih Tambak VI 1
+-7.27632	112.80595	24	Beauty and barber	Rich Perfumery Express	East Coast Center, Park Shanghai - Pakuwon City Mall, K 11B
+-7.27633	112.80517	6	School	CMA Mental Arithmetic Pakuwon Town Square	Blok AA1/22, Ruko Pakuwon Town Square
+-7.27633	112.80687	14	Restaurant	Lead General Hotpot	Park Shanghai
+-7.27634	112.80588	14	Mosque	Mushalla Bayt Al-Haq	Pakuwon City Mall
+-7.27634	112.80711	14	Cafe	Eir Coffee	Park Shanghai
+-7.27637	112.80487	39	Other places	PT. Armada Mix Group	ruko pakuwon city AA2 No. 39 Keluarahan Kejawan Putih Tambak
+-7.27637	112.80549	14	Restaurant	Restoran Ikan Chi Yu Ba	Ruko Pakuwon Town Square FR1-12
+-7.27637	112.80585	22	Restaurant	Yogurt Republic Pakuwon City Mall 3	Jl. Raya Laguna KJW Putih Tambak No.2
+-7.27638	112.80515	4	School	Kumon Pakuwon City	Jl. Komp. Pakuwon City No.38
+-7.27638	112.80598	10	Pharmacy	Boston East Coast	Jl. Kejawan Putih Mutiara No.2
+-7.27639	112.80498	37	Sport	D Studio	Pakuwon City Ruko Patos Blok AA2 No. 37
+-7.27640	112.80492	36	Sport	Capulet Dance Course	Pakuwon City Mall
+-7.27640	112.80592	14	Restaurant	CFC	Jalan Raya Laguna KJW Putih Tambak
+-7.27641	112.80530	65	Other places	Cinema 4D	East Coast Center
+-7.27641	112.80562	14	Restaurant	Oseng Sambal Leren Timur	Pakuwon City Mall
+-7.27644	112.80193	10	Restaurant	Terang Bulan Ngangeni	dpn makam Jl. Kejawan Putih Tambak
+-7.27645	112.80076	54	School	SMA Integral Luqman Al Hakim	Jalan Kejawan Putih Tambak VI 1
+-7.27646	112.80142	35	Beauty and barber	Shop In Galaxy Mall	Galaxy Mall Ground Floor
+-7.27647	112.80458	56	Beauty and barber	Martin Salon Patos (Cabang)	Jl. Bukit Darmo Boulevard Nomer Blok AA 2
+-7.27647	112.80546	14	Restaurant	Kedai Kumpul	Ruko Pakuwon Town Square FR
+-7.27648	112.80463	4	Restaurant	Rich'S Taste	Ruko Pakuwon City blok AA2/18
+-7.27649	112.80610	3	Restaurant	Jack and John Kitchen Roast Pork	Pakuwon City Mall, Jl. Raya Laguna KJW Putih Tambak No.2 Lev
+-7.27649	112.80615	14	Restaurant	Jack & John	East Coast Centre Lantai G
+-7.27650	112.80574	14	Restaurant	Lanzhou Beef Noodle	Pakuwon City Mall
+-7.27653	112.80074	15	Government office	Kelurahan Kejawen Tambak	Surabaya
+-7.27653	112.80549	14	Restaurant	Mixue Ice Cream & Tea	Ruko Pakuwon Town Square
+-7.27653	112.80598	9	School	ROBOKidz	Ruko Pakuwon Town Square (Patoz) Blok AA2-51, Pakuwon City
+-7.27656	112.80614	33	Other places	PT Pakuwon Jati Tbk	Jl. KJW Putih Mutiara X Pakuwon No.17
+-7.27657	112.80599	31	Restaurant	Pok Pok Chicken	East Coast Center Level Ground, Jl. Raya Laguna KJW Putih Ta
+-7.27658	112.80499	28	Beauty and barber	Annie Zhu Salon	Jl. Kejawan Putih Tambak,, Pakuwon Town Square Block AA2 no
+-7.27658	112.80595	9	Restaurant	llaollao - Pakuwon City Mall	Jl. Mutiara V Blok CT 3 No.512A
+-7.27659	112.80579	5	Restaurant	Daun Lada	Pakuwon City Mall G RG 07-08, Jl. Raya Laguna KJW Putih Tamb
+-7.27659	112.80595	1	Shop	East Coast Center Mall	Jalan Kejawan Putih Mutiara XI 17
+-7.27660	112.80138	11	Mosque	Masjid aqshal madinah	Jl. Kejawan Putih Tambak VI No.1
+-7.27662	112.80735	14	Restaurant	Mao Jia Cai	Park Shanghai
+-7.27663	112.80308	14	Restaurant	Nasi Goreng 69	Food Festival
+-7.27666	112.80588	23	Restaurant	Mokko Factory	Jalan Kejawan Putih Mutiara 17
+-7.27668	112.80592	27	Restaurant	Peco Peco Sushi	Mall 1, Depan XXI Jl. Raya Laguna KJW Putih Tambak 3rd Floor
+-7.27669	112.80528	33	Other places	21 Cineplex	Pakuwon City Mall, Jalan Kejawan Putih Mutiara XI 17
+-7.27670	112.80313	14	Restaurant	Porong Wei	Food Festival Kav. SF 5 No. 9
+-7.27670	112.80447	56	Other places	PT. Nagamas BAN	Pakuwon Town Square Blok AA2 -16
+-7.27671	112.80616	27	Beauty and barber	Shinjuku Salon	mutiara Jl. Raya Laguna KJW Putih Tambak No.17
+-7.27671	112.80616	28	Shop	Hardware Jeans	East Coast Center, Jalan Kejawan Putih Mutiara
+-7.27671	112.80663	52	Other places	Festival Bakar-bakaran	Pakuwon City
+-7.27672	112.80461	48	Other places	Pakuwon City	Kejawan Putih Mutiara Gedung Laguna Square Lantai Dasar
+-7.27672	112.80576	14	Restaurant	Yamagoya Ramen	East Coast Center, Lt. G Unit 7-8
+-7.27673	112.80159	6	School	Integral Elementary School Luqman	Jl. Kejawan Putih Tambak VI No.1
+-7.27673	112.80571	8	Restaurant	X.O Suki	East Coast Center, Level GF #RG05, Jl. Raya Laguna KJW Putih
+-7.27675	112.80523	14	Shop	eXtreme iCare™ | Apple Service Solution Surabaya	Ruko Pakuwon Town Square AA-02 No.59
+-7.27675	112.80582	14	Restaurant	A&W	East Coast Center, Lt. 1
+-7.27677	112.80515	40	Other places	Amega Development	Pakuwon Town Square
+-7.27677	112.80596	19	Shop	Toys Kingdom	East Coast Centre, Pakuwon City, Unit 3.01, Jl. KJW Putih Mu
+-7.27678	112.80498	27	School	Lengua Indonesia	Ruko Pakuwon Town Square, Jl. Komp. Pakuwon City AA2-59
+-7.27678	112.80601	14	Shop	ACE Home Center	East Coast Center, Lt. 3
+-7.27679	112.80589	39	Other places	Chatime	East Coast Center
+-7.27680	112.80303	39	Other places	Pakuwon City	Jl. Kejawan Putih Mutiara
+-7.27680	112.80598	27	School	Sekolah Cita Hati	Courtyard Pakuwon City Mall, Jalan Kejawan Putih Barat 17
+-7.27682	112.80178	20	Government office	Makam Islam Kejawan Putih Tambak	Jalan
+-7.27684	112.80594	14	Restaurant	Dairy Queen	East Coast Center
+-7.27685	112.80599	17	Restaurant	Noodle House N Kitchen East Cost	East Coast Centre
+-7.27687	112.80519	14	Restaurant	Bon Ami	Ruko Patos AA1 No.7
+-7.27687	112.80537	28	Pharmacy	Century	East Coast, Jalan Kejawan Putih Tambak 17
+-7.27688	112.80550	14	Restaurant	Kedai Madam Chingdy	Pakuwon City Mall
+-7.27688	112.80618	39	Other places	Playtopia Adventure Pakuwon City Mall	Jl. Raya Laguna Kjw Putih Tambak No 2,Lantai 1, Kejawaan Put
+-7.27689	112.80566	36	Restaurant	Lezato	East Coast Center, Jl. Bukit Darmo Boulevard Lt 4
+-7.27689	112.80619	66	Beauty and barber	Menail Pakuwon City Mall 3	Pakuwon City Mall 3, Lt. 2, Unit 36
+-7.27690	112.80112	3	School	Sekolah Tinggi Agama Islam Luqman Al Hakim	Jl. Kejawan Putih Tambak VI No.1
+-7.27690	112.80215	35	Other places	SMA Luqman Al Hakim	Jalan Kejawan Putih Tambak, VI/1
+-7.27690	112.80592	19	Restaurant	Solaria	Solaria East Cost Center, Jl. KJW Putih Mutiara X Lt GF
+-7.27690	112.80601	39	Other places	XXI Games	Pakuwon City XXI, Lt. 3
+-7.27691	112.80575	2	Restaurant	House Of Wok	Level G, East Coast Center, Jl. Raya Laguna KJW Putih Tambak
+-7.27692	112.80579	5	Restaurant	Warung Ipang	Level G, East Coast Center, Jl. Raya Laguna KJW Putih Tambak
+-7.27695	112.80132	1	School	Hidayatullah Islamic Boarding and Full Day School	Jl. Kejawan Putih Tambak VI No.01
+-7.27695	112.80598	14	Restaurant	Maison Féerie	East Coast Center, GF
+-7.27696	112.80503	22	Restaurant	Barang Bekas Pribadi	Surabaya
+-7.27696	112.80585	30	Other places	Pakuwon City XXI	Pakuwon City, Jl. Raya Laguna KJW Putih Tambak No.17
+-7.27699	112.80478	14	Bank	BCA Pakuwon Trade Center WhatsApp:087878229292	Pakuwon Town Square AA2
+-7.27699	112.80478	14	Bank	Bank Mandiri KK Pakuwon City WhatsApp:083161811440	Pakuwon Town Square Blok A2-1
+-7.27699	112.80602	24	Cafe	Kenangan Signature - Pakuwon City Mall	Jl. Raya Laguna KJW Putih Tambak No.17
+-7.27699	112.80624	31	Other places	Avocado Lovers	East Coast Center Lt 3
+-7.27701	112.80203	23	Government office	Kantor Kelurahan Kejawan Putih Tambak	Jl. Kejawan Putih Tambak No.48, RT.004/RW.01
+-7.27701	112.80531	37	Sport	Star Pilates Studio 2.0 - East Coast	Ruko Pakuwon Town Square, Medika Utama 2 Jl Blok AA1 No. 3-5
+-7.27701	112.80534	4	Cafe	Goede Coffee & Eatery Pakuwon City Mall	Pakuwon City, ATM, Jl. KJW Putih Mutiara XI No.02 AA1 , No :
+-7.27701	112.80537	27	Pharmacy	Apotek Medika Utama	Surabaya
+-7.27702	112.80488	49	Other places	Edu House	Jalan Kejawan Putih Mutiara 16 AA1
+-7.27702	112.80592	3	Shop	Informa Furnishings	East Coast Center
+-7.27702	112.80721	3	Restaurant	Misua Brothers	Jl. Raya Laguna KJW Putih Utara No.1, RT.000/RW.00
+-7.27703	112.80541	22	Bank	Bank Bni Pakuwon Town Square	Pakuwon Town Square, JL. Ciliwung No.48, RW.49
+-7.27703	112.80572	0	Restaurant	Hypermart Surabaya Pakuwon City	Jl. Raya Laguna KJW Putih Tambak No.17
+-7.27704	112.80619	48	Beauty and barber	Bordacella	East Coast Center
+-7.27706	112.80473	38	Other places	Galaxy East	Jl. Komp. Pakuwon City
+-7.27707	112.80531	53	Other places	Candle Reflexology & Back Pressure	Pakuwon Town Square No. 53, Jl. Ciliwung, Mulyorejo
+-7.27707	112.80604	0	Cafe	Starbucks	Jl. Laguna Kejawan Putih Utara Kedungdoro Genteng
+-7.27707	112.80607	14	Restaurant	Ban Tian Yao	Pakuwon City Mall 1 Ground Floor SG.02
+-7.27708	112.80545	14	School	SBH-Sempoa Buah Hati	Jalan Kejawan Putih Barat 17
+-7.27708	112.80743	14	Restaurant	Mee Zhu	Park Shanghai
+-7.27710	112.80604	2	Cafe	Starbucks	East Coast Center, Jl. Raya Laguna KJW Putih Tambak No.2 Lev
+-7.27711	112.80476	4	Bank	BCA KCP Pakuwon City	Pakuwon Town Square Blok AA2/3, Jl. Kejawan Putih Tambak
+-7.27711	112.80476	74	ATM	Bank Central Asia	Pakuwon Town Square Blok AA2/3, Jalan Kejawan Putih Tambak
+-7.27713	112.80551	42	Beauty and barber	Big Brother Barbershop	Jl. Komp. Pakuwon City
+-7.27724	112.80656	58	Other places	Surabaya Properti	Ruko Pakuwon Town Square AA2-33, Pakuwon City
+-7.27724	112.80656	67	Car and motorbike	Nagamasbanofficial	pakuwon town square, east coast center
+-7.27727	112.80148	23	School	SMP Luqman Al Hakim	Jl. Kejawan Putih Tambak VI No.1
+-7.27732	112.80595	35	Restaurant	Kano-kabeh Ono	East Coast Center GF
+-7.27738	112.81179	16	Hotel	Villa Riviera	Jl. Laguna Kjw Putih Tim. I
+-7.27759	112.80146	35	Cafe	Warkop 99	Kejawan Putih Tambak 7 No.9, RW.02
+-7.27778	112.80231	31	Other places	Zuper Badminton Hall	Jalan Kejawan Putih Tambak 89
+-7.27779	112.80463	72	Other places	VGH Property	EL 1, Raya Virginia Regency
+-7.27785	112.80894	13	Park	Villa Westwood, surabaya timur	Surabaya
+-7.27798	112.80391	42	Restaurant	Sayurleli swalayan online	Jalan Kejawan Putih Tambak II 4
+-7.27802	112.81148	41	Other places	Villa Riviera B4-12	Jl. Laguna Kjw Putih Tmr IV No.12
+-7.27804	112.80235	18	Minimarket	Zmart - Kejawan Putih Tambak	Jl. Kejawan Putih Tambak No.91 B-C
+-7.27814	112.80232	52	Other places	PT. Mitra Data Teknik	Jalan Kejawan Putih Tambak 68
+-7.27817	112.80241	33	Travel	Surya mandiri tour&travel	Jalan Kejawan Putih Tambak 1A
+-7.27820	112.80437	39	Other places	Pakuwon city Virginia regency	Kejawan putih indah
+-7.27823	112.80445	38	Other places	Laguna Regensi	Jalan Kejawan Putih Mutiara 14 9
+-7.27838	112.80775	-13	Gas station	SPBU COCO Surabaya Pakuwon City	Komplek Pakuwon City KAV MU 1 No 17
+-7.27838	112.80787	-11	Gas station	Spbu Pertamina 51.601.118	Komp. Pakuwon City (Laguna)
+-7.27838	112.80850	39	Other places	DR. Dr. Tony Chandra Msi. Med, SpA	Pakuwon City Villa Westwood L4/41
+-7.27840	112.80838	67	Other places	Praktek Dokter Spesialis Anak	Jl. Raya Laguna Blok No., Jl. Raya Laguna Blok L6 No.1
+-7.27852	112.80801	1	Restaurant	Papaya Pakuwon City	Pakuwon City, Jl. Laguna Raya KJW Putih Barat No.4
+-7.27853	112.80806	14	Cafe	Kannely	Papaya Pakuwon City 2nd Floor
+-7.27855	112.80276	1	Shop	Siro Wallpaper Surabaya Timur	Jalan Kejawan Putih Tambak 45
+-7.27855	112.80827	15	Restaurant	Tom Sushi Pakuwon City Mall	Jl. Raya Laguna KJW Putih Tambak No.2, Kejawaan Putih Tamba
+-7.27855	112.80827	53	Other places	Sancha Pakuwon City Mall	Jl. Raya Laguna KJW Putih Tambak No.2, Kejawaan Putih Tamba
+-7.27876	112.80246	18	Shop	Plakat Akrilik Surabaya	Jl. Kejawan Putih Tambak XX Gg. Kejawan Putih BMA 42
+-7.27898	112.80502	13	Hotel	Laguna Regency D6-7	Jl. KJW Putih Mutiara XX No.7 Blok D 06, RT.000/RW.00
+-7.27905	112.80241	1	School	Pondok Pesantren Hidayatullah	Jalan kejawan putih tambak
+-7.27905	112.80344	41	Other places	Filadelfia School	Jalan Babatan Pantai Utara 11A
+-7.27906	112.80686	14	Restaurant	VIBE Restaurant	Jalan Kejawanputih Mutiara I
+-7.27906	112.80686	14	Restaurant	W XYZ	Jalan Kejawanputih Mutiara I
+-7.27906	112.80686	39	Other places	ECHO Lounge & Bar	Jalan Kejawanputih Mutiara I
+-7.27907	112.80233	54	Other places	Jamsi	Jalan Kejawan Putih Tambak 6/1
+-7.27929	112.80675	0	Hotel	Aloft by Marriott Surabaya Pakuwon City	Jalan Kejawan Putih Mutiara 14 8
+-7.27943	112.80263	44	School	Play Group Kristen Kasih Buah Hati	Jalan Kejawan Putih 28-30
+-7.27953	112.80840	36	Other places	Cita Hati High School	Jl. Raya Laguna KJW Putih Tambak No.26-30
+-7.27970	112.80328	42	Other places	Pakuwon City Surabaya	Surabaya
+-7.27970	112.80835	4	School	Cita Hati Christian School	Jalan Raya Laguna KJW Putih Tambak 26-30
+-7.27972	112.80231	4	Shop	Djoeragan Kayu	Jl. Kejawan Putih Tambak No.176
+-7.27999	112.80598	48	Restaurant	FluffyFluffy Indonesia	Pakuwon Mall Surabaya
+-7.28026	112.80614	42	Pharmacy	Boston East Coast	East Coast Center, Jl. KJW Putih Mutiara XI No.17 Lt. 1
+-7.28042	112.80242	4	Restaurant	Jannah Resto & Catering	Jl. Kejawan Putih Tambak No.70
+-7.28046	112.80239	14	Restaurant	Jannah Ayam Crispy	Jl. Kejawan Putih Tambak No. 70
+-7.28060	112.80251	49	Other places	Kasurbantalguling_surabaya	Surabaya
+-7.28107	112.80894	14	Cafe	Houz Coffee & Eatery	Jl. Laguna Kejawan Putih Selatan Blok MUI no 2
+-7.28125	112.81113	46	Other places	Perumahan Pakuwon City	Jalan Kejawan Putih Tambak
+-7.28128	112.80552	9	Shop	Blesindo Indonesia. PT	Mutiara II, JL. Kejawen Putih No.22 Blok D5
+-7.28135	112.80209	3	School	KB-TK Yaa Bunayya Surabaya	Jalan Kejawan Putih Tambak 5
+-7.28142	112.80974	4	School	Sayang School	Jl. Kejawanputih Mutiara IV Blok L4 No.1
+-7.28143	112.80209	12	Sport	Adidas	Jl. Raya Laguna KJW Putih No. 17
+-7.28151	112.80748	39	Other places	Informa Pakuwon City Mall	Jl kejawan putih mutiara XVII mulyorejo
+-7.28161	112.80258	41	Car and motorbike	Khrisna Auto Care	Jl. Kejawan Putih Tambak No.47
+-7.28161	112.80259	9	Cafe	Warkop TKP	Jl. Kejawan Putih Tambak No.47
+-7.28179	112.80262	44	Restaurant	Toko murah jaya ceramic	Jl. Kejawan Putih Tambak No.43
+-7.28179	112.80370	27	Shop	Louis Vuitton	Surabaya
+-7.28184	112.80617	45	Restaurant	Swankaa	Pakuwon City, East Surabaya
+-7.28185	112.80729	29	School	Medical School Widya Mandala Catholic University	Pakuwon City
+-7.28185	112.80729	29	School	Medical School Widya Mandala Catholic University	Pakuwon City, Jalan Kejawan Putih Barat 17
+-7.28194	112.80307	58	Other places	Kepala Kelurahan Kejawan Putih Tambak	Jalan Kejawan Putih Tambak 48
+-7.28200	112.80656	29	Other places	Pakuwon Surabaya	Jalan Kejawan Putih Mutiara 17
+-7.28207	112.80560	13	Restaurant	Pok-Pok (Tunjungan Plaza)	Surabaya
+-7.28226	112.80270	31	Restaurant	Soto Daging Pak Asik	Pakuwon City, Jl. Kejawan Putih Tambak No.68
+-7.28245	112.80208	3	Shop	Skechers Pakuwon City Mall Surabaya	Jl. Raya Laguna KJW Putih Tambak No.2, Kejawaan Putih Tamba
+-7.28245	112.80209	14	Shop	Wahyu Redjo - PCM	Pakuwon City Mall, Jl. Raya Laguna KJW Putih Tambak No.2 2
+-7.28247	112.80484	33	Other places	Badan Amil Zakat Nasional Kota Surabaya	Jalan Kejawan Putih Mutiara 6 348
+-7.28248	112.80491	33	Other places	BAZNAS Kota Surabaya	Jl. Kejawanputih Mutiara VI
+-7.28252	112.80039	41	Other places	Perumahan Dosen	Blok U - ITS
+-7.28253	112.80167	40	Other places	Bumi Madina Asri No. 40	Perumahan Bumi Madina Asri (BMA, Jl. Kejawan Putih Tambak No
+-7.28267	112.80143	46	Other places	Sekolah Rakyat Kejawan	Jl. Kejawan Putih Bma No.33
+-7.28282	112.80273	67	Beauty and barber	Potong Rambut Zhabrie	Jl. Kejawan Putih Tambak No.91
+-7.28283	112.80276	32	Car and motorbike	Annisa Motor	Jl. Kejawan Putih Tambak No.86
+-7.28322	112.80071	18	Shop	Plakat Akrilik Surabaya	Jl. Kejawan Putih Tambak XX Gg. Kejawan Putih BMA 42
+-7.28330	112.80242	12	Shop	Toko Ria	Kejawan Putih Tambak 18 No.5
+-7.28358	112.80264	30	Other places	Regency One Eastpoint	Jl. Kejawan Putih Tambak No.104
+-7.28370	112.80189	18	School	Pondok Pesantren Luqman Al Hakim Surabaya	Jalan Kejawan Putih Tambak 5
+-7.28370	112.80189	2	School	SD Luqman Al Hakim Surabaya	Jalan Kejawan Putih Tambak 5
+-7.28370	112.80189	43	Other places	Markazul Qur'an Wal Lughah	Jalan Kejawan Putih Tambak 5
+-7.28370	112.80189	46	Other places	Mitra Dai Nusantara	Jalan Kejawan Putih Tambak 5
+-7.28370	112.80189	60	Other places	Luqman al Hakim Islamic Boarding School	Jalan Kejawan Putih Tambak 5
+-7.28371	112.80212	10	Shop	Bazar Sahid	Jl. Kejawan Putih Tambak No.110A
+-7.28374	112.80338	41	Other places	Regency One East Point Blok A/59	Perumahan Regency One East Point, Blok A, Nomor 59
+-7.28375	112.80186	5	Pharmacy	Apotik Herbal.id	Jalan Kejawan Putih Bma 5
+-7.28377	112.80223	26	Other places	Ma'had Tahfizh Darul Hijrah 1	Jl. Kejawan Putih Tambak No.110
+-7.28381	112.80199	29	Other places	Bth Assakinah	Jalan Kejawan Putih Tambak 1A
+-7.28382	112.80281	52	Other places	MGL Express Laundry	Jalan Kejawan Putih Tambak 93
+-7.28382	112.80281	6	Shop	Sakinah Mart	Jalan Kejawan Putih Tambak 110
+-7.28382	112.80281	63	Other places	IKLAN Majalah Hidayatullah	Jalan Kejawan Putih Tambak 110
+-7.28383	112.80187	44	Clinic	Diandita Medika	Jl. Kejawan Putih Bma No.2, RT.3/RW.2
+-7.28383	112.80191	31	Other places	Dirosah Islamiyah Hidayatullah	Jalan Kejawan Putih Tambak 5
+-7.28383	112.80191	4	School	STAI Luqman Al Hakim	Jl. Kejawan Putih Tambak VI/1, Kec. Mulyorejo
+-7.28384	112.80188	10	Clinic	Sunat Sunahero Surabaya	Jl. Kejawan Putih Bma No.2, RT.3/RW.2
+-7.28387	112.80196	33	Travel	Surya mandiri tour&travel	surabaya
+-7.28390	112.80257	7	Cafe	Kopi Giras 71	Jl. Kejawan Putih Tambak No.14
+-7.28397	112.80237	3	Restaurant	Aqiqah 40 Barokah Haji Suyanto	Jalan Kejawan Putih Tambak 6
+-7.28397	112.80238	10	Restaurant	Lazizaa keputih	Jalan Kejawan Putih Tambak 110
+-7.28397	112.80238	45	Beauty and barber	Glutaskin dr.ummiamizah	Jalan Kejawan Putih Tambak 110
+-7.28398	112.80230	5	Shop	UD Fahmi Jaya	Jl. Kejawan Putih Tambak No.8
+-7.28404	112.80211	31	Other places	Majalah Hidayatullah	Jl. Kejawan Putih Tambak No.110 A
+-7.28404	112.80235	31	Other places	Grc Panel I Graha Djati	Jalan Kejawan Gebang 48
+-7.28404	112.81406	39	Other places	W308 Pakuwon City	W308 Pakuwon City
+-7.28421	112.80604	7	Shop	Bost Kecil Agen Fashion	Jl. Kejawan Putih Tambak Gg. Pompa Air
+-7.28422	112.80093	56	Other places	Percetakan Murah	Perumahan CTS, Jl. Kejawan Putih Tambak No.12
+-7.28423	112.81445	32	Other places	Sayang School and Daycare	pakuwon city laguna L4 no 1 surabaya
+-7.28442	112.80162	53	Other places	Perumahan CTS	Perumahan CTS (Cluster Taman Sejahtera, Jl. Kejawan Putih Ta
+-7.28443	112.80164	14	Restaurant	Bakso Cak Sol	Jalan Kejawan Gebang V 100
+-7.28449	112.80179	38	Mosque	Masjid Sabilillah	Jl. Kejawan Putih Tambak XXIII
+-7.28472	112.80398	51	Other places	Darul Arqam Hidayatullah	Jalan Keputih Timur Pompa Air 27
+-7.28478	112.80558	32	Restaurant	Bakoel iwak surabaya	Jl. Keputih Timur Pompa Air No.28 b
+-7.28507	112.80159	9	Cafe	Warkop K P K	Jl. Kejawan Gebang No.43 003, RW.04
+-7.28544	112.81534	12	School	erobokidz_id	Ruko Pakuwon Town Square (Patoz) Blok AA2-51, Pakuwon City
+-7.28554	112.80016	66	Other places	Bengkel Las Nafis	Jl. Kejawan Gebang IV No.28
+-7.28568	112.80154	2	School	Al Uswah Center Surabaya	Jl. Kejawan Gebang No.30
+-7.28568	112.80154	34	School	Al Uswah Center Surabaya	Jl. Kejawan Gebang No.30
+-7.28574	112.80148	33	Other places	Top laundry	Jl. Kejawan Gebang No.26b
+-7.28575	112.80146	41	Sport	Oasis pancing	Jl. Kejawan Gebang No.28
+-7.28587	112.80012	34	Restaurant	Warung Bebek Cemplon	Jalan Kejawan Gebang 22
+-7.28589	112.80021	66	Other places	kos	Kejawan Gebang III No.22, RT.002/RW.04
+-7.28592	112.80293	38	Mosque	Musholla Al Amin	Jl. Keputih Timur Gg. Baru Blk. B
+-7.28598	112.80043	32	Restaurant	Warung Caknari Munos	Kejawan Gebang III No.15
+-7.28605	112.80051	40	Hotel	kos putra	Kejawan Gebang II No.3-B, RT.001/RW.04
+-7.28605	112.80148	29	Restaurant	Fresh Corner	Jalan Kejawan Gebang 5
+-7.28606	112.80102	27	School	Saka Widya Budaya Bakti Surabaya	Jalan Kejawan Gebang 10
+-7.28606	112.80102	51	Other places	Pijat Tuna Netra Insan Cipta	Jalan Gebang Putih 10
+-7.28610	112.80005	20	School	Final Project Room	Jalan ITS Raya
+-7.28613	112.80212	40	Other places	MACSUS Company	Jl. Kejawan Gebang Jl. Keputih Makam Blk. E No.26
+-7.28615	112.81270	67	Other places	PopalinaStore	Jalan Park Regency 17
+-7.28623	112.80135	8	Shop	R&D Gitar	Jl. Kejawan Gebang No.16
+-7.28626	112.81276	70	Other places	Kontraktor Rumah Surabaya	Jalan Park Regency 38F
+-7.28631	112.80103	15	Mosque	Masjid Baitun Nur Kejawan Gebang	Jl. Kejawan Gebang No.15
+-7.28661	112.81003	39	Other places	De Omah Spa of Nabila Az Zahra	Sukolilo Bahagia 02, Sukolilo Dian Regency
+-7.28667	112.80095	41	Restaurant	Bubur Kepagian	Jalan KH Ahmad Dahlan 16
+-7.28678	112.80956	56	Other places	Aldi Car Care	Jl. Park Regency Blok A-16
+-7.28684	112.80039	8	Shop	Mitra Kreatif	Jl. Kejawan Gebang I No.14
+-7.28684	112.80102	40	Other places	Jln Kejawan Gebang	Jl. Kejawan Gebang
+-7.28691	112.80083	70	Other places	Kejawan gebang 1 no 12	Jl. Kejawan Gebang I No.12 a, RT.001/RW.04
+-7.28696	112.80115	14	School	Al Uswah Integrated Islamic Elementary School	Jalan Kejawan Gebang 5
+-7.28700	112.80366	5	Restaurant	China Town ไชน าทาวน เยาวราช (เม องจ นย อส วน) ส าเพ ง	"China Town ไชน่าทาวน์ เยาวราช (เมืองจีนย่อส่วน) สําเพ็ง (Sa
+-7.28701	112.80097	32	Restaurant	Dapur F2	Jl. Kejawan Gebang No.7
+-7.28702	112.80096	10	Restaurant	Selera Pedas Cafe & Eatery	7, Jl. Kejawan Gebang No.5, RW.7
+-7.28702	112.80098	28	Shop	Distributor Nibras Ethica Surabaya	Jl. Kejawan Gebang No.7
+-7.28705	112.80091	25	Shop	Family Fashion Muslim Store	7, Jl. Kejawan Gebang No.5 lantai 2, RW.7
+-7.28711	112.80083	42	Restaurant	Pecel Madiun Cak Dull	Jl. Kejawan Gebang No.05
+-7.28714	112.81226	38	Shop	Indobayi	Sukolilo Park Regency, Jl. Park Regency No.14 Blok i
+-7.28719	112.80941	61	Other places	Sukolilo Park Regency D-15	Jl. Raya Keputih Permai No.D-15
+-7.28725	112.81152	4	Mosque	Masjid Nurul Ilmi	Sukolilo Park Regency
+-7.28730	112.80084	33	Restaurant	Mie Ayam Sederhana	Jembatan Keputih Kejawan
+-7.28746	112.80074	59	Other places	Peseno	Jl. Keputih Utara No.81A
+-7.28747	112.80263	33	Restaurant	Dichali Ice Cream	Jl. Bumi Marina Emas Utara Blk. F No.16
+-7.28750	112.80267	54	Other places	Naga Sakti Golden Collection	Jl. Bumi Marina Emas Utara Blk. F No.16, RT.006/RW.006
+-7.28751	112.80082	41	Shop	mokosnacksby	Jalan Keputih Utara 91C
+-7.28751	112.80209	1	Restaurant	Nasi Uduk Bu Zaenab	Jl. Keputih Timur No.73
+-7.28753	112.80069	37	Other places	Jhesdesign Percetakan Surabaya	Jl. Keputih Utara No.81C
+-7.28755	112.80077	39	Other places	Happy Puppy	Grand City Mall
+-7.28755	112.80402	1	Cafe	Kopiganes	Jl. Keputih Tegal Tim. II No.116
+-7.28769	112.80405	27	Hotel	Kost Surabaya Timur ITS	Jalan Keputih Tegal Timur II 112
+-7.28776	112.80006	27	Cafe	Cak Su Klelet	Jalan Keputih Langgar
+-7.28780	112.81197	63	Other places	Setup interior	Jl. Park Regency No.6 Blk G
+-7.28783	112.80062	9	Restaurant	Warung Wak Sokran	Jl. Keputih Utara No.75, RT.004/RW.03
+-7.28786	112.80382	60	School	PT Katalis Talenta Indonesia	Jalan Keputih Tegal Timur 2 62
+-7.28791	112.81133	68	Other places	Zamzam Renovasi	Jalan Park Regency 38F
+-7.28791	112.81160	32	Other places	Sukolilo Park Regency	Jl. Park Regency
+-7.28796	112.81193	16	Government office	Heroes City	Surabaya
+-7.28806	112.80065	30	Restaurant	Warung Sederhana	Jl. Keputih Utara No.100
+-7.28813	112.80050	2	Sport	SpeedRocky Gym	Jl. Keputih Utara No.83
+-7.28815	112.80061	64	Other places	RAQIN	Jalan Keputih Utara 91C
+-7.28817	112.81279	52	Other places	Ofta Agro Indonesia	Jalan Sukolilo Makmur 2 21
+-7.28819	112.80145	19	Restaurant	KFC	Jalan Ahmad Yani 16-18
+-7.28819	112.81456	26	Restaurant	IBC Kertajaya	Bonet
+-7.28820	112.81640	65	Other places	Tangkau Enterprise	Perum Galaxy Bumi Permai Bl M3/2,Keputih,Sukolilo, SURABAYA
+-7.28826	112.80363	23	Restaurant	Dapur Mbak Uut	Jl. Keputih Tegal Tim. I No.58
+-7.28830	112.81586	17	Mosque	MASJID Al-IKHLAS	Jl. Sukolilo Rejeki II No.49
+-7.28837	112.80054	43	Car and motorbike	Honda Putra Merdeka	Jl. Keputih Utara No.100
+-7.28839	112.81175	24	Health	Hapus tattoo surabaya	swan park regency ,jalan pelem watu menganti ,hendrosalam ,g
+-7.28841	112.80083	45	Other places	SatriaIsmi Computer	Keputih Perintis IV no 6, Kedinding Tengah Baru X no 17, Kep
+-7.28845	112.81464	67	Other places	Nusaraya	Dian Regency
+-7.28853	112.80056	18	Car and motorbike	Bengkel Ahass Honda Keputih	Kejwan Keputih
+-7.28853	112.80199	67	Other places	Move To Change	Jalan Keputih Utara 51
+-7.28853	112.81339	61	Other places	Glory Souvenir & Kaos Custom Online Shop	Jl. Sukolilo Makmur IV No.17
+-7.28859	112.80322	32	Other places	Timah Hitam & Kaca Pb	Jalan Bumi Marina Emas Selatan 6 124
+-7.28865	112.81248	31	Hotel	Perumahan The Hamlet Sukolilo	Jl. Park Regency
+-7.28866	112.80047	72	Car and motorbike	Bengkel Federal Oil	Jl. Keputih Utara No.100-A, RT.002/RW.03
+-7.28866	112.81339	11	Restaurant	misami kitchen	Jl. Sukolilo Makmur III No.14
+-7.28867	112.80164	47	Hotel	Kost Karima	Keputih Perintis IV
+-7.28873	112.81329	23	Mosque	masjid AL IKHLAS Perum sukolilo dian regency	Sukolilo Dian Regency
+-7.28885	112.80943	1	Mosque	Masjid Thaybah	Jl. Raya Keputih Permai
+-7.28886	112.80102	38	Other places	Pola Cipta Prakarsa	Jalan Perintis 2 A 9
+-7.28888	112.80025	27	Shop	Lantai vinyl surabaya wpc decking 085232040013	Jalan KH Ahmad Dahlan 45
+-7.28889	112.80024	36	Shop	Sakinah Cell 2	Jl. KH. Ahmad Dahlan No.50
+-7.28891	112.80038	68	Beauty and barber	Lipstick matte kissproof the best seller.#chachaallshop89	Jalan Keputih Utara 14
+-7.28894	112.80025	39	Other places	Ok Print	Jalan KH. Ahmad Dahlan No. 50, Keputih
+-7.28895	112.80951	26	School	Pesantren Mahasiswa Thayyibah	Jalan Keputih Permai Asri
+-7.28898	112.80968	34	Hotel	Keputih Permai V D9	Surabaya
+-7.28899	112.80026	32	Restaurant	Gado Gado Mbak Wien	Jl. Keputih Utara No.48
+-7.28900	112.80025	7	Restaurant	Warung Emak Keputih	Jl. KH. Ahmad Dahlan No.48
+-7.28904	112.81152	36	Other places	Perumahan Diamond Regency	Jl. Diamond Regency No.H-15
+-7.28907	112.81171	9	Hotel	E17 Diamond Regency	Jl. Diamond Regency
+-7.28908	112.80245	6	Mosque	Pemuda Masjid At-Taqwa	Jalan Marina Emas Barat V 17
+-7.28911	112.81513	26	Mosque	masjid kejawan keputih	Keputih
+-7.28912	112.80016	53	Other places	Suweger - Keputih	Jl. KH. Ahmad Dahlan No.25
+-7.28912	112.80040	41	Restaurant	Nasgor LA	Jl. Keputih Utara
+-7.28913	112.80021	4	Restaurant	Ikan Bakar Beda Rasa	Jl. Keputih Utara No.25
+-7.28925	112.80009	35	Restaurant	Warung Sego Sambel Loro Ati	Jalan Kyai Haji Ahmad Dahlan
+-7.28926	112.81481	50	Other places	Infokom Ansor Sukolilo Surabaya	Kecamatan Sukolilo
+-7.28931	112.80027	49	Other places	Dr. Nunuk Arsiyanti	Keputih
+-7.28935	112.80097	48	Other places	Livina Trans Surabaya	Keputih Perintis II GG 2 No.12
+-7.28939	112.80024	35	Restaurant	Bubur Kepagian Keputih	Jl. KH. Ahmad Dahlan No.16
+-7.28940	112.80176	72	Other places	Sahabat Ruqyah	Jl. Keputih Timur No.29c, RT.001/RW.02
+-7.28949	112.81357	59	Other places	Soraide	Sukolilo Dian Regency 2
+-7.28949	112.81357	66	Other places	Pakistan Tea House	Sukolilo Dian Regency 1
+-7.28951	112.81300	58	Other places	ICU RSU Haji Surabaya	Jalan Manyar Kertoadi
+-7.28952	112.81370	61	Other places	Forum Jual Sewa Beli Rumah Tanah Surabaya Sekitar	Sukolilo Dian Regency 56
+-7.28957	112.81360	67	Travel	Sagara Trip	Jalan Sukolilo Sejahtera 2 1
+-7.28957	112.81366	70	Other places	Ino Herbal	Perum Sukolilo Dian Regency 1. Jalan Sejahtera 2 No. 3
+-7.28958	112.81355	27	Clinic	Erly Mariana	Dian Regency, Jl. Sukolilo Sejahtera II No.1
+-7.28960	112.81335	55	Other places	Sukolilo Dian Regency	Jalan Sukolilo
+-7.28962	112.80020	28	School	SD Muhammadiyah	Jalan KH Ahmad Dahlan
+-7.28962	112.81451	36	Shop	Zamzam Renovasi - Kontraktor Rumah	Sukolilo Dian Regency 38
+-7.28965	112.80757	61	Other places	Laboratorium Farmakognosi dan Fitokimia Fakultas Farmasi UA	Jalan Dharmawangsa Dalam
+-7.28966	112.80029	1	Restaurant	Ikan Bakar Keputih	Jalan KH Ahmad Dahlan 7
+-7.28968	112.81344	37	Other places	The Sukolilo Residences	Sukolilo Dian Regency 2
+-7.28969	112.80017	8	Restaurant	Sari Rasa	No Jl. Keputih No.2, RW.18
+-7.28969	112.80190	14	Shop	Arsyasyila Shop	Jalan Keputih Timur Pompa Air 29
+-7.28971	112.80012	24	Restaurant	Mie Pitik Bang Azat	Jl. KH. Ahmad Dahlan No.8
+-7.28976	112.80315	62	Other places	Folk Studio	Jalan Marina Emas Barat IV 40
+-7.28977	112.81458	25	Restaurant	0896-6848-2799 / Distributor Kerupuk Kulit Rambak	keputih
+-7.28982	112.81252	39	Other places	Distributor Mini Gold Surabaya Timur	Sukolilo Dian Regency Jl. Sukolilo Kasih II No.9
+-7.28984	112.81229	55	Other places	Sukolilo Dian Regency	Jalan Sukolilo
+-7.28988	112.81227	33	Other places	DR Apartemen	Keputih
+-7.28989	112.80098	22	School	KB TK Bintang Kecil	Keputih Perintis I No.10
+-7.28992	112.81112	67	Other places	Dekor Sendiri	Ruko Diamond Regency blok A no 19 Keputih Sukolilo 60111
+-7.28992	112.81119	34	Other places	PT Geosolution Pratama Nusantara	Komplek Pertokoan, Jl. Diamond Regency No.A009
+-7.28994	112.81313	39	Other places	Apartemen Dian regency	Jalan Sukolilo Kasih 1 17
+-7.28994	112.81496	43	Other places	Anugerah Keuangan Sejahtera	Sukolilo Dian Regency Jl. Sejahtera II No.60
+-7.29004	112.81435	14	Restaurant	Mie Ayam Bangka SDR	Jalan Keputih Tegal 63
+-7.29009	112.80855	2	Car and motorbike	Fokus Abadi Mobil	Jln, Gunung Anyar Sejahtera Blok D-18. Surabaya. Jawa Timur
+-7.29009	112.80855	43	Restaurant	Almatjar Indonesia	Surabaya
+-7.29012	112.81139	48	Other places	Bumi Survey Nusantara	Komplek Pertokoan Diamond Blok A009 Sukolilo Keputih
+-7.29017	112.80002	28	Travel	TeBe 77 transport	Jalan KH Ahmad Dahlan 2
+-7.29044	112.81164	20	Restaurant	Bromo Swalayan	Jl. Raya Sukolilo Kasih No.1 - 7
+-7.29053	112.81342	43	Restaurant	Bubur Ayam Bahagia	Jalan Sukolilo Bahagia 1
+-7.29054	112.80042	50	Other places	Kanopi Surabaya	Surabaya
+-7.29056	112.80040	42	Beauty and barber	The Magic Barber Shop	Jl. Keputih Tegal No.20d
+-7.29060	112.80059	33	Restaurant	Mak Ning	Jl. Keputih Tegal No.20B
+-7.29063	112.80045	42	Restaurant	Warteg Mak Alim	Jl. Keputih Tegal No.18
+-7.29065	112.80012	67	Other places	Seblak Hawa Prasmanan srbsrbi seblak	Jalan Keputih Tegal 11d
+-7.29074	112.81528	67	Other places	UD. Makmur JAYA	Jalan Sukolilo Bahagia 2 76
+-7.29075	112.80102	19	Shop	Pasar Surabaya	JL. Keputih Tegal no. 70B
+-7.29075	112.80102	44	Other places	Pt Arva Neira Noura Arsa	Jl. Keputih Tegal No.32
+-7.29077	112.80018	10	Restaurant	Bebek Ayam Goreng Rejeki	Jalan Keputih Tegal 11
+-7.29078	112.80031	34	Car and motorbike	Planet Ban	Jl. Keputih Tegal No.11A
+-7.29080	112.80099	30	School	Pesantren Mahasiswa Putri Mutiara	Jalan Keputih Tegal 44
+-7.29082	112.80552	71	Other places	Kos Aira	Jl. Keputih Tegal Tim. III B No.118
+-7.29084	112.81042	57	Other places	Paramasatya Indonesia	Jl. Keputih Timur Jaya No.L8
+-7.29092	112.80127	42	Restaurant	Soto Daging Khas Lamongan	Jl. Keputih Tegal No.48
+-7.29092	112.80421	21	Shop	Jastip Travelling	Keputih Tegal Tim. III A No.2
+-7.29098	112.80202	14	Restaurant	Roti Bunda	Jl. Keputih Tegal No. 53
+-7.29100	112.80415	31	Shop	Produsen LADONA	Keputih Tegal Tim. III A No.2 Lantai 1
+-7.29102	112.80152	8	Shop	Anugerah House Ware	Jl. Keputih Tegal Jl. Keputih Tegal Timur No.50
+-7.29102	112.80980	32	Other places	PT Net Marine Indonesia	Jl. Keputih Timur Jaya No.6-7 Blk P
+-7.29105	112.80141	23	Cafe	Kopi Antara Kita	Jalan Keputih Tegal Timur 17, Keputih, Kec. Sukolilo, Kota S
+-7.29105	112.80141	38	Restaurant	Dawet Sejedewe	Jalan Keputih Tegal 23
+-7.29105	112.80174	38	Restaurant	Nasi Goreng East Java & Dapur Putri 18	depan MM & gepruk geprek, Jl. Keputih Tegal Timur No.29
+-7.29117	112.80181	34	Other places	OYO 1354 Ace Homestay	No. 30, Jl. Keputih Tegal Tim. II, Surabaya
+-7.29120	112.80153	47	Restaurant	Jual Ikan & Udang Segar	Jl. Keputih Tegal No.27
+-7.29123	112.80170	37	Other places	Fortitude Bound by Loyalty	Jalan Keputih Tegal Timur II 33
+-7.29123	112.80199	33	Cafe	Warkop IDOLA	Jl. Keputih Tegal No.29
+-7.29124	112.80506	30	Travel	Avio Tour Travel	Jl. Kep Tegal Tim. No.51
+-7.29125	112.80427	14	Restaurant	Fortitude Cafe	Jalan Keputih Timur 33
+-7.29128	112.81695	34	Other places	cilubaa baby & kids shop	Jalan Rungkut Madya 1
+-7.29133	112.80177	27	Restaurant	Warung LA	Jl. Keputih Tegal
+-7.29146	112.80383	12	School	Yayasan Pengembangan SDM Iptek	Jl. Keputih Tegal Timur No.42
+-7.29168	112.80172	19	Restaurant	Mr Suprek Ayam Geprek	Keputih Tegal Timur 84b, Tenggilis mejoyo AA 12, Medokan Asr
+-7.29168	112.80710	48	Other places	Lima Jaya Trans	Jl. Keputih Tegal Timur No.93
+-7.29169	112.80591	31	Other places	Cv Eka Alam Surabaya	Jl. Keputih Tegal Timur No.80
+-7.29175	112.80697	27	Other places	Agian Medical Center	Jalan Keputih Tegal 131
+-7.29179	112.80683	32	Cafe	Kopi Lain Hati	Jalan
+-7.29180	112.80055	67	Other places	Koperasi Angkutan Serba Guna	Jalan Keputih II-C 31-33-35
+-7.29182	112.80024	46	Shop	Bella Boutique	Jl. Keputih Gg. IIIC No.41
+-7.29183	112.80064	2	School	Stai Luqman Al Hakim Kampus 2 Darul Arqam	Jl. Keputih Gg. IIIC No.45
+-7.29183	112.80505	45	Other places	Graha Sukolilo Regency	Graha Sukolilo Regency
+-7.29184	112.80043	33	Restaurant	Warung Mayar Bu Sri	Jl. Keputih Gg. IIIC No.47
+-7.29184	112.80183	0	School	Sekolah Dasar Yapita	Jalan Keputih Tegal 8
+-7.29184	112.80183	67	Other places	Willy Setiawan	Jalan Keputih Tegal 8
+-7.29184	112.81229	14	Cafe	Spill Cafe	Jl. Taman Timur Sukolilo 30 No. C-17, Grand Eastern
+-7.29185	112.80082	54	School	Bimbel Surabaya	Jl. Keputih Gg. IIIC
+-7.29188	112.80083	52	Other places	Kantor Dpw Hidayatullah Jatim	Jl. Keputih Gg. IIIC No.51 - 53
+-7.29188	112.80717	8	Restaurant	RoyalLobster Resto	jalan keputih tegal timur IIIA
+-7.29193	112.80776	29	Other places	Cinta Laundry Keputih	Jl. Ry Keputih Tegal Timur Kavling No 64
+-7.29193	112.80925	0	Mosque	Masjid Al Mabruk	Jl. Keputih Tim. Jaya II No.1
+-7.29196	112.80780	42	Cafe	Warkop DD	Jl. Keputih Tegal Timur No.62
+-7.29204	112.80311	55	Other places	Fiva Futsal	JL BUMI Jl. Marina Emas Barat I No.15
+-7.29204	112.80311	6	Sport	Fiva Futsal	JL BUMI Jl. Marina Emas Barat I No.15
+-7.29207	112.80192	22	Hotel	Perumahan Marina Emas Keputih	Surabaya
+-7.29224	112.80520	1	School	Bunga Bangsa Elementary School	Jl. Marina Emas Barat I No.69
+-7.29225	112.80270	52	Other places	Nadia Laundry	Jalan Marina Emas Barat III 1
+-7.29225	112.81049	14	Restaurant	Bakso Unyil	Jalan Keputih Timur Jaya 6, Keputih, Kec. Sukolilo
+-7.29231	112.80174	11	School	Arsitektur ITS	Campus ITS 60111, Jl. ITS Raya, Keputih, Sukolilo, Kota SBY
+-7.29233	112.80177	20	School	Kursus Bahasa Tionghoa SHHS Telasih 校区	Jalan Telasih 20
+-7.29233	112.80177	51	Other places	Kalam Teknik Elektro ITS	Elektro ITS | Sukolilo Surabaya | Jawa Timur | Indonesia
+-7.29233	112.80179	16	School	Program Studi Pascasarjana - Departemen Teknik Sistem Dan Industri	Kampus ITS Sukolilo
+-7.29233	112.80179	26	School	Microwave, Antenna & Propagation Lab at ITS	Kampus ITS Sukolilo
+-7.29233	112.80179	27	Shop	Laras Fashion Ori	Jalan Bumi Marina Emas Utara 74
+-7.29233	112.80179	4	School	Teknik Biomedik - ITS	Kampus ITS Keputih Sukolilo
+-7.29237	112.81119	14	Restaurant	Kedai Tjendana	Jl. Keputih Tegal Timur No. 21, Keputih, Kec. Sukolilo, Sura
+-7.29237	112.81132	67	ATM	ATM BCA - Alfamidi Keputih	Jl. Sukolilo Mulia IX
+-7.29252	112.81078	14	Cafe	Tropikal Coffee	Keputih Timur Jaya No.20A
+-7.29260	112.80694	42	Hotel	Kos Marina Emas	Jl. Marina Emas Timur V No.I No.41
+-7.29262	112.80328	38	Other places	Bumi Marina Emas	Jalan Marina Emas Barat IV 33
+-7.29263	112.80692	67	Other places	PT. Sea Tech Indonesia	Blok C No. 58, Jl. Bumi Jl. Marina Emas Tim. I
+-7.29265	112.80161	58	Other places	Properindo Enviro Tech	Surabaya
+-7.29266	112.80284	8	Restaurant	Dapoer Mantab	Jl. Marina Emas Barat III No.blok A67
+-7.29266	112.80286	30	Restaurant	Depot Mantab	Jalan Marina Emas Barat V 9
+-7.29266	112.80820	23	Hotel	Kos Putri Rina	Jl. Marina Emas Tim. I No.31
+-7.29268	112.80161	12	Government office	UPTD LIPONSOS Keputih	Jalan Keputih Tegal 32
+-7.29268	112.80189	36	Other places	PrintKain.com Print Jersey Hijab Kaos Surabaya	Jl. Raya Keputih Tegal No.15B, Keputih, Timur 60111
+-7.29273	112.80163	11	School	Yayasan Insan Mulia	Jl. Keputih Tegal No.54
+-7.29273	112.80164	10	School	Ruang 2 SMKN 10 SBY	Jalan Keputih
+-7.29273	112.80164	35	Other places	LumeMango Sago - SMKN 10 Surabaya	Jl. Keputih Tegal No.54
+-7.29280	112.80649	61	Travel	NELLY TOUR	Jl. Marina Emas Timur III / 7
+-7.29284	112.81130	31	Restaurant	biro jasa STNK " sahabat "	City Home Regency 25
+-7.29285	112.80139	19	Travel	Keputih Permai Sukolilo Surabaya	Kelurahan Keputih Kecamatan Sukolilo Kota Surabaya Provinsi
+-7.29285	112.80139	37	School	DSB	Gedung TC Lantai 2 Kampus ITS Keputih Sukolilo Surabaya
+-7.29285	112.80139	50	Other places	Grand Eastern	Keputih, Kec. Sukolilo, Surabaya, Jawa Timur 60111
+-7.29291	112.81035	55	Other places	City Home Regency F 7	City Home Regency
+-7.29294	112.80161	70	Other places	Isi ulang rama bintang	Jl. Keputih Tegal No.70
+-7.29295	112.80225	23	Hotel	Perumahan Marina Emas Keputih	Surabaya
+-7.29306	112.80258	63	Other places	Taqindo Karya	Jalan Bumi Jl. Marina Emas Barat IV No.8
+-7.29307	112.80029	7	School	SD Muhammadiyah 26	Jalan KH Ahmad Dahlan, Sukolilo, Surabaya, East Java
+-7.29308	112.80303	34	Other places	Istana Hosting	Jalan Marina Emas Barat IV 18
+-7.29312	112.81006	54	Other places	City Home Regency	Jl. Keputih Tegal Timur
+-7.29315	112.80032	5	School	SMK Negeri 10 Surabaya	Jl. Keputih Tegal No.54
+-7.29326	112.81138	58	Other places	City Home Regency G-16	Jl. Keputih Timur Jaya City Home Regency No.16 Blok G
+-7.29328	112.80166	68	Other places	Azzamgrafika	Jalan Keputih Tegal 2
+-7.29334	112.80696	43	Other places	XclusivMedia Rental TV - LCD Proyektor & LED Videotron Surabaya	Jalan Marina Emas Barat V 32
+-7.29344	112.80419	24	School	Basecamp Lorong eduCation (LC)	Jl. Marina Emas Barat V No.49, RT.002/RW.06
+-7.29354	112.81134	34	Other places	TAUD Saqu Ashabul Qur'an Surabaya	City Home Regency 15
+-7.29354	112.81134	41	Shop	Seralook	Surabaya
+-7.29356	112.81164	39	Other places	Show Unit Sukolilo Dian Regency 2	Sukolilo Dian Regency
+-7.29367	112.80083	39	Other places	Panti Asuhan Yatim Piatu B.J. Habibie	Jl. Keputih tegal I /25
+-7.29370	112.80157	6	Restaurant	Cafe and Pujasera Harmoni	Jl. Keputih Tegal
+-7.29371	112.80781	17	School	Sekolah Robot Indonesia	Jl. Marina Emas Timur V No.45
+-7.29371	112.81508	70	Beauty and barber	Yolash Beauty	Eastern park resident, Blok BB22
+-7.29383	112.80173	31	Other places	citra baja mandiri surabaya	Jalan Keputih Tegal Timur III 21
+-7.29383	112.80173	52	Other places	Jual Keramik Cair dan Jasa Floor Coating	Jalan Keputih Tegal
+-7.29405	112.80177	27	Other places	Puskesmas Keputih	Jl. Keputih Tegal No.19
+-7.29409	112.81317	30	Other places	PetFuria - Pet Hotel, Grooming, Training, Pet Shop, Playland, Pool & G	Jl. Raya Sukolilo Mulia No.64 - 66
+-7.29416	112.81458	39	Other places	Lion Parcel - Eastern Park	Eastern Park Ruko B 11,Jl. Raya Sukolilo Mulia, Keputih
+-7.29418	112.81481	40	Shop	iValora Gadget - Pusat Jual Beli iPhone Resmi Surabaya	Ruko Eastern Park No.B16
+-7.29420	112.80515	3	Mosque	Masjid Al Ikhlas	Jl. Marina Emas Tengah
+-7.29422	112.80096	53	Other places	Denny NASAmart	Jalan Keputih 3 24
+-7.29424	112.80198	48	Other places	Terminal Keputih	Jalan Keputih
+-7.29425	112.80128	20	Government office	Makam Keputih	Jalan Keputih Tegal Gang 3
+-7.29433	112.81483	40	Restaurant	Honey Cafe	Eastern Park AB, Jl. Raya Sukolilo Mulia No.27 Ruko B
+-7.29439	112.80146	9	Restaurant	Omben Sueger	Omben Sueger\nkeputih Tegal 2 no 2 \ndepan terminal Keputih
+-7.29445	112.81293	31	Other places	Sukolilo Dian Regency 2	Jl. Raya Sukolilo Mulia
+-7.29449	112.80130	26	Other places	Sekolah Alam Insan Mulia Surabaya - Kampus B	Jl. Keputih Tegal No.2, RT.004/RW.02
+-7.29500	112.80095	8	Restaurant	UD. Makmur Jaya	Jl. Keputih Tegal No.1 A
+-7.29509	112.80166	21	Restaurant	Wisata Kuliner Keputih	Surabaya, Jl. Keputih Tegal No.21
+-7.29511	112.80108	40	Shop	Marina Jaya Toko	Jalan Keputih Tegal 8
+-7.29517	112.80033	22	School	TKIT Harum	Jalan Keputih Tegal 3 2A
+-7.29521	112.80124	7	Cafe	Warkop Teluse	Jl. Keputih Tegal Gg. III No.1
+-7.29521	112.80141	17	Cafe	Kedai Kopi 'Cengengesan'	Surabaya
+-7.29526	112.81350	32	Other places	Juanda Land Residence	Jl. Raya Mojosarirejo, Perum Sumput Asri, Sumput, Kec. Driyo
+-7.29528	112.80140	67	Other places	Barang Uniq	Surabaya
+-7.29534	112.80162	9	Sport	Ptm Kiss	Jl. Keputih Tegal
+-7.29561	112.81445	38	Other places	Yayasan Anugrah Sentosa	Jl. Sukolilo Mulia V No.57
+-7.29563	112.81471	48	Other places	ER Distribution	Surabaya
+-7.29577	112.80151	26	Other places	Lentera Jaya Madina	Jalan Keputih Tegal 25
+-7.29598	112.80233	53	Other places	Terminal Kedatangan International	Juanda International Airport(SUB)
+-7.29601	112.80145	52	Other places	Atma education	Jl. Medokan Keputih No.27 a
+-7.29605	112.80238	68	Other places	IGH tour	Jalan Keputih Tegal 123
+-7.29611	112.80087	4	School	TK Mutiara Hati	Jl. Keputih Tegal IV No.28
+-7.29614	112.80087	28	Other places	PKBM Al Kamil	Jl. Keputih Tegal Gg. IV No.28
+-7.29633	112.81069	51	Other places	SMA Kr Petra 1	Surabaya
+-7.29641	112.81419	66	Other places	Dongabu 3D Project	Dian Regency 2, Jl. Sukolilo Mulia IX No.48
+-7.29645	112.80045	19	Mosque	Masjid Nur Hasan	Jl. Keputih Tegal Gg. 5 No.9
+-7.29647	112.80177	35	Other places	Perahu Suka Mancing	Jalan Keputih Tegal Bhakti II 2
+-7.29656	112.80081	22	School	Sepuluh Nopember Institute of Technology	Kampus ITS Keputih Sukolilo
+-7.29663	112.80129	42	School	Admisi ITS	Subdirektorat Admisi, Gedung KPA lt. 1, Kampus ITS Sukolilo
+-7.29663	112.80129	42	Shop	UV STORE	Surabaya
+-7.29663	112.80129	46	Other places	Bay Arena Sport Center	Jl. Pantai Ria Kenjeran No.100, Kel. Sukolilo Baru, Kec. Bul
+-7.29663	112.80129	69	Other places	Prima Konsultan Keuangan	Sukolilo Dian Regency 2
+-7.29663	112.80129	72	Other places	Sedot Wc Gita jaya grup	surabaya
+-7.29664	112.80118	30	School	Teknik Informatika ITATS	Surabaya
+-7.29664	112.80118	50	Other places	ADIRA Finance Surabaya 3 Car-Kayon	Jl. Kayon No. 2C- D Surabaya, Jawa Timur
+-7.29664	112.80118	53	Other places	Universitas Narotama	Surabaya
+-7.29664	112.80118	65	Other places	Mr. Alex Triawan	https://kontakk.com/wa/e678df
+-7.29664	112.80118	73	Other places	ECONIC	Surabaya
+-7.29667	112.80107	53	Other places	Sukses Bisnis Laundry	Jalan Nanas 4 387
+-7.29669	112.80379	45	Restaurant	Bakwan malang sukolilo	Jl. Keputih Tegal Bhakti II No.26
+-7.29672	112.80115	21	Shop	Toko Mitra Agung Utama	sukolilo
+-7.29672	112.80115	26	School	DTMI FV ITS Surabaya	Surabaya
+-7.29709	112.80060	65	Other places	Pengobatan Alternatif Sirrul Munajat	Jl. Keputih Tegal VI No.4
+-7.29767	112.80070	42	Restaurant	Frozen food surabaya	Jalan Keputih Tegal 79
+-7.29789	112.80043	16	Cafe	Warkop & Kost Tikungan	Jl. Medokan Keputih No.83
+-7.29794	112.80609	39	Other places	Apartment GRK (Grand Rusun Keputih)	Keputih Tegal
+-7.29799	112.80033	5	Restaurant	Deeyan Frozen Food	Jl. Medokan Keputih No.84
+-7.29822	112.80698	40	Beauty and barber	Baba Parfum Store	Keputir Tegal Tim. Baru Gg. IA Jl. Keputih Tegal Timur Baru
+-7.29835	112.80042	33	Car and motorbike	Top Seven Garage	Jalan Keputih Tegal 66
+-7.29835	112.80042	46	Car and motorbike	Dunia Modifikasi dan Otomotif Mobil	Jalan Keputih Tegal 67b
+-7.29836	112.80125	21	Cafe	Kopi Antara Kita	Jalan Keputih Tegal 21

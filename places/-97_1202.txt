@@ -1,0 +1,660 @@
+-9.60997	120.23379	23	School	SMP Negeri 2 Kanatang	Kecamatan Kanatang
+-9.61019	120.23337	17	School	SMA Negeri 1 Haharu	Jalan Pantura
+-9.61267	120.23478	17	School	SMA Negeri 1 Haharu	Jalan Pantura
+-9.61270	120.23486	2	School	SLB Negeri Kanatang	Jl.Londalima, Desa Kuta - Kec. Kanatang
+-9.62241	120.23438	14	Restaurant	Ricebowl Nyuusss	Gang Delima 1 20
+-9.62598	120.23783	43	Other places	SMP PGRI Waingapu	Jln. Laitandu-mbokah, Kecamatan Kanatang, Kelurahan. Temu
+-9.63634	120.24594	27	Travel	PeLabuhan FERRY ASDP	Sumba Timur
+-9.63794	120.25053	36	Other places	Pelabuhan Waingapu	Pulau Sumba, Nusa Tenggara Tim
+-9.63847	120.25056	42	Other places	Dermaga Baru,Kampung Baru_Wgp	Sumba Timur
+-9.63912	120.24261	29	Government office	Kantor Kecamatan Kanatang	Sumba Timur
+-9.64003	120.25701	43	Other places	Yayasan Bina Sumba Robbani	Jl. Hasanudin No. 8 Kampung Bugis Kelurahan Kamalaputi
+-9.64006	120.25444	43	Other places	Pelabuhan Lama Waingapu	Sumba Timur
+-9.64043	120.25594	18	Restaurant	Rumah Makan 77 Kampung Bugis	Kampung Bugis
+-9.64059	120.25438	44	Other places	Kampung Bugis	Sumba Timur
+-9.64060	120.25415	23	Government office	Dermaga Lama Waingapu	pelabuhan ikan
+-9.64060	120.25427	19	Restaurant	Warung Ikan Bakar Enjoy Aja	pelabuhan ikan
+-9.64079	120.25439	24	Restaurant	Warung Ikan Bakar Sri Rejeki	Dermaga Lama
+-9.64096	120.25486	43	Other places	Pelabuhan Nusantara Ii Waingapu	Sumba Timur
+-9.64098	120.27119	4	Hotel	Hotel Padadita	Prailiu Kambera
+-9.64115	120.25478	48	Other places	Pelabuhan Rakyat Waingapu	Jl. Pulau Sumba
+-9.64132	120.27930	48	Travel	Pantai Batu Payung	Prailiu Kambera
+-9.64139	120.25361	42	Travel	Pelabuhan Waingapu, NTT	Sumba Timur
+-9.64145	120.25490	27	Restaurant	Warung Ikan Bakar YKS	Pelabuhan Lama Waingapu City
+-9.64145	120.25874	38	Other places	Lapas Klas 2A Waingapu	Sumba Timur
+-9.64155	120.25567	10	Beach	Pantai Walakiri	Sumba Timur
+-9.64159	120.25537	34	Shop	Pasar Ikan Segar WGP	Sumba Timur
+-9.64172	120.25865	56	Other places	Lembaga Pemasyarakatan Waingapu	Kampung Bygis
+-9.64190	120.24938	13	Government office	Kantor Kesyahbandaran Dan Otoritas Pelabuhan Waingapu	Sumba Timur
+-9.64199	120.25712	11	Beach	Londa Lima, Waingapu	Sumba Timur
+-9.64206	120.25633	2	Restaurant	Lyon Nusantara Supermarket	Jalan Yos Sudarso 25
+-9.64212	120.25631	29	Shop	Toko Nusantara	Kamalaputi Waingapu City
+-9.64216	120.25845	13	School	SDN Waingapu 1	Sumba Timur
+-9.64235	120.27070	50	Beauty and barber	Mentari Salon & Dekorasi	Kecamatan Kambera
+-9.64254	120.25700	35	Cafe	SAMBA Coffe & Café Waingapu	SAMBA Cafe & Coffee, Jl. Yos Sudarso No.28
+-9.64255	120.25708	30	Other places	JACCS MPM Finance Indonesia	Jl. Yos Sudarso No.40, RT.001/RW.001
+-9.64257	120.25668	59	Other places	Rumah Kreatif BUMN	Sumba Timur
+-9.64263	120.25835	31	Other places	Kantor Pos Waingapu	Jl. Jenderal Sudirman
+-9.64283	120.25919	14	Beach	Batu Payung Beach	Waingapu
+-9.64300	120.25523	3	Restaurant	Permata Restaurant & Cafe	Jl. Kartini No.10
+-9.64301	120.25703	34	Park	Taman Kota 3	Hambala Waingapu City
+-9.64305	120.25506	16	Restaurant	Restoran Permata Waingapu Sumba Timur	Jl. Lapangan Pahlawan
+-9.64321	120.25862	17	Church	Gereja GKS waingapu	Sumba Timur
+-9.64336	120.25877	10	Church	GKS Wainileku	GKS, Jl. Jenderal Sudirman No.31
+-9.64348	120.25697	31	Other places	Gedung Nasional Umbu Tipuk Marisi	Waingapu
+-9.64348	120.25796	15	Shop	Toko Cahaya Timur	Jalan Soekarno Hatta 6
+-9.64353	120.25738	21	Shop	Emanuel Cell	Hambala Waingapu City
+-9.64360	120.25770	12	Restaurant	Bakso Arema	Kamalaputi Waingapu City
+-9.64361	120.25926	9	Church	Gereja Bebas Waingapu	Jalan Mawar 1,Kamalputi,Kota Waingapu, Waingapu
+-9.64365	120.27497	34	Other places	PAUD Panamung Mapareta - Hoshi Anagata	Jl. Ilemandiri, Padadita
+-9.64366	120.25487	7	Place of worship	Pura Cendana Waingapu	Waingapu, Sumba Timur
+-9.64375	120.25944	7	Shop	Butik yudit	Unnamed Road
+-9.64389	120.25542	47	Other places	Lapangan Pahlawan Waingapu	Sumba Timur
+-9.64394	120.25735	37	Other places	Waingapu Blessing	Yos sudarso Depan tempat foto borju / bakso arema wgp, sebel
+-9.64399	120.25743	58	Beauty and barber	Nelly Salon	Hambala Waingapu City
+-9.64400	120.25774	25	Shop	Fajar Optik	Sumba Timur
+-9.64401	120.24785	30	Government office	Karantina Wilker Waingapu	Sumba Timur
+-9.64412	120.25642	24	Government office	Rumah Jabatan Bupati Sumba Timur	Waingapu
+-9.64414	120.24776	41	Other places	Port of waingapu,SUMBA	Sumba Timur
+-9.64414	120.26365	10	Restaurant	Lyon Nusantara Supermarket	Jalan Yos Sudarso 25
+-9.64416	120.24775	42	Other places	Pelabuhan Nusantara Ii Waingapu	Sumba Timur
+-9.64423	120.25707	39	Other places	KGP Jasa Titipan Kilat	WaingApu
+-9.64435	120.25450	36	Sport	Lapangan Bola Volley	Sumba Timur
+-9.64436	120.25945	56	Other places	Sumba Ku	waingapu
+-9.64452	120.29144	27	Other places	Kambaniru Beach Hotel and Resort	RT.010/RW.003
+-9.64452	120.29144	37	Restaurant	Tanarara Resto	Kambaniru Beach Hotel and Resort
+-9.64453	120.25846	14	Cafe	Kampung Sabu, Waingapu Sumba Timur, Ntt	Sumba Timur
+-9.64457	120.29159	33	Park	Taman Kota 3	Hambala Waingapu City
+-9.64461	120.25786	35	Other places	Dermaga Baru,Kampung Baru_Wgp	Sumba Timur
+-9.64469	120.26183	21	Mosque	Masjid Al-Muhajirin	Unnamed Rd, Nusa Tenggara Tim
+-9.64471	120.26831	16	School	MAS Waingapu	Jl. Tritura
+-9.64475	120.26401	16	Hotel	Manubara	Sumba Timur
+-9.64486	120.25785	39	Other places	BRI Yos Sudarso	Yos sudarso
+-9.64488	120.25488	44	Other places	Kodim 1601 Sumba Timur	Jl. Soekarno
+-9.64490	120.26413	28	Sport	Lapangan Manubara	Sumba Timur
+-9.64513	120.25764	14	Mosque	Masjid Agung Al Jihad	Sumba Timur
+-9.64529	120.25821	3	Cafe	Kopi Tebing	Jl. Jenderal Soeharto
+-9.64529	120.25821	45	Other places	SMK Negeri 1 Waingapu	Jl. Jend. Soeharto, Waingapu
+-9.64531	120.26260	31	Restaurant	Pabrik Tahu Tempe Asri Manubara	Jl. Nusa Cendana, No. - Kawangu
+-9.64546	120.25493	1	Restaurant	Depot Karunia	Jalan Hatta 10
+-9.64548	120.25827	61	Other places	Scorpio studio & Digital poin	Jl. Yos Sudarso
+-9.64548	120.25840	22	Shop	Cinta Karya Mart Wgp	Jalan Jenderal Sudirman
+-9.64555	120.26799	43	Restaurant	arjuna bakery	Jl. Muara karya panapa-manubara. Kel. Kamalaputi
+-9.64557	120.25741	30	Other places	Kantor Yayasan Koppesda	Jalan Piere Tandean No.1
+-9.64577	120.25954	53	Other places	Terang Bulan Greget Pahapa Sumba	Jln.Ahmayani
+-9.64577	120.26092	7	Shop	Gerai salma musthofa	Jln, muara pantai
+-9.64610	120.25897	8	Cafe	D Santafe Caffe	Jl. IR Juanda No.1
+-9.64613	120.26015	16	Government office	Kantor Dinas PU Kabupaten Sumba Timur	Matawai Waingapu City
+-9.64635	120.26967	59	Other places	Rambu Chiko Artshop	Sumba Timur
+-9.64636	120.26077	3	Cafe	Coffee Rokhis	No.27 Pakamburung, Jl. Ahmad Yani
+-9.64639	120.26430	8	Church	GKS Manubara	Kamalaputi Waingapu City
+-9.64648	120.26448	18	Government office	Rsud Umbu Rara Meha	Sumba Timur
+-9.64651	120.23885	12	Church	GKS Jemaat Kanatang	GKS Kanatang
+-9.64661	120.26329	26	Mosque	Masjid Al Anwar	Sumba Timur
+-9.64661	120.26456	59	Other places	SMP Andaluri	Jalan Letjen MT Haryono, Kamalputi, Waingapu
+-9.64674	120.25777	7	Pharmacy	Apotek Winner waingapu	Jl. Diponegoro No.21
+-9.64677	120.25821	14	Restaurant	Woka City	Jalan Diponegoro 10
+-9.64678	120.25774	30	Minimarket	Toko Kijang Mas	8f951a793552065
+-9.64692	120.25772	31	Car and motorbike	Bengkel Las Garasi	Jl. Diponegoro No.23
+-9.64713	120.26520	10	Church	GBT Rehoboth Padadita	Jl. Airlangga Padadita
+-9.64713	120.26520	32	Other places	SMP Katolik ANDA LURI	Jl. M. T. Haryono No. 21 | Kamalaputi, Kecamatan Kota Wainga
+-9.64713	120.26520	52	Other places	Lpa Sumba Timur	Sumba Timur
+-9.64713	120.26520	52	Other places	SD Masehi Mburukulu	Mburukulu
+-9.64713	120.26520	52	Travel	Go Explore Sumba Island	Jalan Lintas Pantai Utara, Kanatang Sumba Timur
+-9.64714	120.26117	14	Shop	Global Teknik Waingapu	Jl. Ahmad Yani No.88
+-9.64724	120.26118	45	Clinic	dr. Rin Tipa	Sumba Timur
+-9.64735	120.26125	1	Hospital	Klinik Kesehatan Pratama Larisa	Jl. Ahmad Yani No.10
+-9.64757	120.26083	43	Other places	Bukit Lailara	Sumba Timur
+-9.64759	120.25725	51	Other places	Moment Salma Tanof	Jalan Diponegoro 30
+-9.64765	120.25864	14	Shop	Lyon Nusantara Supermaret	Waingapu
+-9.64775	120.26479	13	Cafe	M3 Manubara	Jl. Sinar Sejahtera
+-9.64778	120.26630	11	Restaurant	Toko Aulia	Kamalaputi Waingapu City
+-9.64791	120.26141	39	Other places	Kantor DPC Partai Golkar	Jalan. A. Yani
+-9.64816	120.26200	8	Bank	Bank BNI Waingapu	Jl. Ahmad Yani
+-9.64819	120.26160	49	Other places	Kantor PLN Waingapu	Jl. Ahmad Yani No.16
+-9.64823	120.25764	3	School	SMP Muhammadiyah	Jl. Diponegoro No.33
+-9.64823	120.26163	49	Other places	PT PLN UP3 Sumba	Jl. Ahmad Yani No.16
+-9.64829	120.26250	46	Other places	Nusantara sakti waingapu	Jalan Ahmad Yani 19
+-9.64832	120.26196	16	Restaurant	Rm. Mutiara Minang	Jalan Ahmad Yani Kamalaputi Kota Waingapu
+-9.64849	120.26227	23	Bank	Bank Mandiri KCP Waingapu	Jl. Ahmad Yani No.65
+-9.64858	120.26205	17	Bank	BPD NTT Cabang Waingapu	Sumba Timur
+-9.64869	120.26725	50	Travel	CV.Pesona Alam Timur	Jl. Muara Karya
+-9.64876	120.26622	8	School	MTs Negeri Kemala Putih	Jl. Sultan Agung No.36
+-9.64877	120.26524	14	Cafe	Ahbaf Kedai	Jalan Pemuda 8
+-9.64884	120.28210	50	Other places	Elias Dali	Jl. Airlangga - Padadita
+-9.64887	120.26116	29	Minimarket	Toko Gemini Kamalaputih	Jalan Sultan Agung 6
+-9.64890	120.28210	10	Sport	Padadita Allshop	Jl. Erlangga Padadita No.RT 11, RT.11/RW.04
+-9.64890	120.28215	28	Other places	PT Adjarmanu	Jl. Erlangga Padadita
+-9.64890	120.28217	1	School	Adjarmanu Foundation	Jl. Erlangga - Padadita, Kabupaten Sumba Timur
+-9.64892	120.25765	32	Other places	CU Citra Hidup Tribuana	Jl. Diponegoro No.48
+-9.64906	120.26280	14	School	SD Masehi Waingapu	Sumba Timur
+-9.64908	120.26233	9	Shop	Vision Mart	Jl. Ahmad yani (Depan BANK BRI Pusat)- Waingapu
+-9.64909	120.26511	62	Other places	Wahana Visi Indonesia	Jalan Umbu Remu SH 21,Prai Liu,Kota Waingapu, Waingapu
+-9.64921	120.26432	2	School	SMA Muhammadiyah	JL. Tritura, No. 26, Hambala, 87112
+-9.64921	120.26455	53	Other places	Smkn 5 waingapu	Jalan Ahmad Yani 26
+-9.64922	120.26287	7	Hospital	Puskesmas Kota Waingapu	Jl. Ahmad Yani
+-9.64924	120.26333	48	Other places	Praiyawang	Desa Rindi
+-9.64925	120.26358	29	Hotel	Elim Homestay	Sumba Timur
+-9.64926	120.28220	16	Church	GKS Padadita Barat	Sumba Timur
+-9.64936	120.25775	8	Shop	Gaya Optik WGP	Jl. Diponegoro No.54
+-9.64937	120.24632	31	School	SD Negeri Taimanu	Jl. Matawai Amahu
+-9.64940	120.26273	2	Car and motorbike	NSS Waingapu	Jl. Ahmad Yani No.19A
+-9.64942	120.26311	1	Hotel	Elvin Hotel	Jl. Ahmad Yani No.73
+-9.64945	120.26277	24	Cafe	Yenny's Bakery & Cafe	Sumba Timur
+-9.64952	120.26418	38	Hotel	Sinar Tambolaka	Waingapu, Jalan Keretana, Kel. Waitabula
+-9.64954	120.26464	9	Restaurant	Pusat Kuliner Nasi Kuning Kamalaputi	Samping SMA Muhammadiyah Waingapu
+-9.64960	120.26285	15	Shop	Eigerwaingapu	Jalan Ahmad Yani 16
+-9.64962	120.26083	44	Other places	Gnade Photocopy II	Sumba Timur
+-9.64965	120.26480	26	Restaurant	Warung nasi kuning mbak sri	Kamalaputi
+-9.64974	120.26329	27	Restaurant	Mie Ayam & Bakso Pak Debrur	Depan Ruko Matawai
+-9.64978	120.26237	7	Bank	Lapangan Futsal Bank Ntt Waingapu	Jalan Ahmad Yani 18
+-9.64978	120.26298	12	Minimarket	optik internasional	Jl ahmad yani Komplek ruko permatasari blok A.1
+-9.64978	120.27218	38	Other places	Alfa Barbershop	Jl. Hayam Wuruk
+-9.64987	120.26303	27	Beauty and barber	Beauty Bar	Kompleks ruko permatasari, Jl. Ahmad Yani
+-9.64997	120.24238	22	Government office	Kantor Kelurahan Temu	Sumba Timur
+-9.64997	120.26006	39	Beauty and barber	Rasty Salon	Jalan Umbu Remu SH
+-9.64997	120.26316	17	Restaurant	Ruko Permatasari	Jl. Ahmad Yani
+-9.65000	120.26698	28	School	SD Inpres Mahambala	Sumba Timur
+-9.65000	120.26700	13	Beach	Tarimbang View	Sumba Timur
+-9.65000	120.26700	14	Beach	Hanggaroru, Mangili	Tanamanang
+-9.65000	120.26700	14	Beach	Watu Parunnu Beach	Kecamatan Wula-Waijilu
+-9.65000	120.26700	14	School	SMP Negeri Satap Padadita	Jalan Airlangga -Padadita
+-9.65000	120.26700	15	Shop	Eiger Waingapu	Jalan Ahmad Yani 16
+-9.65000	120.26700	16	Government office	Kominfo Sumba Timur	Jln jend soeharto
+-9.65000	120.26700	18	Minimarket	KJ d'sign	Jl. Muara karya RT20/RW10 palahau kamalaputi
+-9.65000	120.26700	23	Cafe	La Paranda Cafe	Jln. Kakatua Waingapu Sumba Timur
+-9.65000	120.26700	24	Clinic	Waingapu Dental Care	Jalan R Soeprapto 20
+-9.65000	120.26700	26	Minimarket	TOKO J3 Waingapu	Jalan Ikan Hiu
+-9.65000	120.26700	26	Shop	Bunga Papan Waingapu, WA 085786122788	Toko Matahari, Jl. R. Suprapto No.59, Prailiu, Kec. Kota Wai
+-9.65000	120.26700	28	Shop	Toko.murimada	payeti.93
+-9.65000	120.26700	33	Other places	SMP Katolik ANDA LURI	Jl. M. T. Haryono No. 21 | Kamalaputi, Kecamatan Kota Wainga
+-9.65000	120.26700	33	Travel	Sumba islands tour	east sumba
+-9.65000	120.26700	34	Other places	Sanggar ORI ANGU - Lambanapu	Lambanapu
+-9.65000	120.26700	38	Other places	GKS Payeti Cabang Praihowar	Praihowar
+-9.65000	120.26700	45	Other places	Praiyawang	Desa Rindi
+-9.65000	120.26700	47	Other places	Dewarna Cetak Digital	Jl. R. Suprapro
+-9.65000	120.26700	48	Other places	Lailunggi	Sumba Timur
+-9.65000	120.26700	50	Car and motorbike	GMM carwash	Pemuda 10
+-9.65000	120.26700	53	Other places	Pusat Informasi & Konseling Remaja Smansa Ende	Jln Pasar Lama Ende
+-9.65000	120.26700	53	Other places	SOP Subarashi Kisaran Asahan 0852 7755 3117	Bundubela Kecamatan \t: \tKAMBERA
+-9.65000	120.26700	53	Other places	Toko Raven	Jalan Adam Malik 54
+-9.65000	120.26700	6	Park	Taman Nasional Matalawa	Jl. Adam Malik Km 5 Kelurahan Kambajawa Telphone 038761914
+-9.65000	120.26700	6	School	SMP Negeri Satu Atap Ngarukahiri	Jl. Gatot Subroto
+-9.65000	120.26700	61	Other places	Yesus adalah Terang, Kebenaran dan Hidup	Sumba Timur
+-9.65008	120.26263	3	Sport	Young Fitness Club	Komplek ruko
+-9.65009	120.26374	39	Other places	Kantor Telkomsel Waingapu	Sumba Timur
+-9.65011	120.26314	2	Restaurant	7 Mart	Komplek Ruko, Jl. Ahmad Yani No.15
+-9.65014	120.26531	6	Restaurant	Warung Makan Habibi	Jl. Sultan Agung
+-9.65018	120.25947	45	Other places	Kampung got	Jl. Umbu Remu SH
+-9.65035	120.26033	28	Bank	BTPN Waingapu	Jl.Umbu Remu No.28
+-9.65041	120.28815	28	Sport	San Siro Padadita	Kambaniru Kambera
+-9.65042	120.26129	1	School	SD Inpres Waingapu 2	Jl. Ampera No.16A
+-9.65046	120.26873	54	Other places	Kurnia Jaya Design	Sumba Timur
+-9.65047	120.27521	33	School	Asrama Pewarta Injil Redemptoris Padadita	Jl. Erlangga
+-9.65053	120.25787	29	Other places	Kios Sablon Waingapu	Jl. Diponegoro
+-9.65063	120.26405	2	Pharmacy	Apotek Vision	Jl. Ahmad Yani No.83
+-9.65071	120.26265	9	Shop	Vision Mart	Jl. Ahmad yani (Depan BANK BRI Pusat)- Waingapu
+-9.65076	120.26380	6	Bank	BRI Cabang Waingapu	Jl. Jend. A Yani No.36
+-9.65079	120.26933	25	Mosque	Masjid At Tawwabiin Palahau	Jalan Sultan Agung 36
+-9.65081	120.26163	14	Government office	Kantor Samsat Waingapu	Matawai Kota Waingapu Matawai Sumba Timur
+-9.65081	120.27316	28	Market	SUMBA HarvestMoon	Jalan Hayam Wuruk, kalu
+-9.65082	120.26742	18	Minimarket	KJ d'sign	Jl. Muara karya RT20/RW10 palahau kamalaputi
+-9.65090	120.26279	0	Government office	Badan Pusat Statistik Kabupaten Sumba Timur	Jl. LD Dapawole No.1
+-9.65094	120.25784	9	Restaurant	Toko Kuda Mas Hambala Waingapu	Jln Diponegoro Hambala Waingapu
+-9.65094	120.27807	26	Hotel	Newa Sumba Resort	Weetabula | Nusa Tenggara timur, Sumba
+-9.65098	120.24479	28	Other places	CV Lotus Mandiri	Unnamed Road
+-9.65098	120.26393	52	Other places	PT Sumba Indraloka Properti	Gedung Tingkat disamping BRI Cab, Jl. Ahmad Yani
+-9.65109	120.26404	21	Shop	Toko Teratai	Gedung Toko Teratai, Jl. Ahmad Yani No.35
+-9.65114	120.26143	15	Government office	Pdam Matawai Amahu - Sumba Timur	Jalan Pemuda 1
+-9.65117	120.27271	51	Other places	Max 96.9FM SUMBA	Jalan Hayam Wuruk 28
+-9.65117	120.27271	52	Other places	Radio Max FM Waingapu	Jl. Hayam Wuruk No. 28, Kambera
+-9.65119	120.26455	27	Restaurant	Warung Bakso	Jl. Ahmad Yani No.91
+-9.65130	120.25999	55	Beauty and barber	Salon Osvaldo	Sumba Timur
+-9.65131	120.26013	27	Restaurant	Osvaldo Cafe	Sumba Timur
+-9.65131	120.26419	12	Government office	Kpp Pratama Waingapu	Jalan Ahmad Yani 34
+-9.65133	120.26430	16	Government office	Kantor Pelayanan Pajak Pratama Waingapu	Jl. Ahmad Yani No.34
+-9.65141	120.26186	2	Government office	Kantor Kementerian Agama Kabupaten Sumba Timur	Jl. LD Dapawole No.14b
+-9.65141	120.27727	41	Other places	Due Residence Padadita	Padadita
+-9.65141	120.27727	53	Other places	Tantangan mingguan fb pro	Padadita
+-9.65143	120.26854	60	Beauty and barber	Weekend Barber and Coffee Shop	Jl. Sultan Agung
+-9.65149	120.26613	18	Hotel	Payety City	Sumba Timur
+-9.65154	120.26466	9	Car and motorbike	Pelangi Motor	Jl. Ahmad Yani No.42
+-9.65164	120.27309	23	Church	Gereja Gks Kalu	Sumba Timur
+-9.65169	120.27733	48	Other places	SD Katolik Kahaungu Eti Padadita	Sd Kahangu Eti, padadita
+-9.65172	120.29140	51	Other places	Elias Dali	Jl. Airlangga - Padadita
+-9.65177	120.29187	0	School	SD Inpres Padadita	Jl. Erlangga
+-9.65178	120.26528	10	Mosque	Masjid At Taqwa	Kamalaputi Waingapu City
+-9.65182	120.28753	42	Beauty and barber	Dany TAttoo	padadita waingapu sumba timur NTT
+-9.65185	120.27867	22	Bank	Ksp Unu Hari	Padadita
+-9.65190	120.26307	30	Shop	Sinar Lombok Teknik	Jl. Jeruk No. 8, Kamalaputi, Kota Waingapu
+-9.65191	120.29235	32	School	TK Negeri Titu Hari	Sumba Timur
+-9.65193	120.26549	39	Other places	Toko Galaxy Mega	Taman Kota Patung Kuda WGC disamping Masjid At-taqwa Matawai
+-9.65200	120.23299	39	Other places	Luku Kawukuliku	
+-9.65203	120.26547	3	Shop	Dinasty Cell Waingapu	Jalan Pulau Sumba Kamalaputi Kota Waingapu
+-9.65207	120.26058	50	Travel	AutoMax Travel Waingapu	Jalan Manggis 1
+-9.65210	120.26277	9	Shop	Toko Sumber Rejeki	Jl. Ampera
+-9.65212	120.25871	20	Restaurant	Warung Solo Anda	Jl. Diponegoro No.094
+-9.65212	120.26540	17	Shop	Galaxy Mega Cell	Jalan Mt Haryono Matawai. Depan Tamkot. Dekat Pos Lantas Mat
+-9.65214	120.26215	47	Other places	Dinas Perpustakaan dan Kearsipan	Sumba Timur
+-9.65215	120.26318	28	Shop	Toko Kencana Sakti	WA O&l2lllOO74O
+-9.65222	120.28073	57	Other places	Agik Love Computer	Jln. Erlangga-Padadita
+-9.65224	120.25885	25	Shop	Sumba Phone Celluler	Jalan Diponegoro 53
+-9.65224	120.25890	20	Shop	Baby Shop Waingapu	Jalan Diponegoro 64
+-9.65224	120.26601	35	Other places	Pengadilan Negeri Waingapu	Jl. Ahmad Yani No.20
+-9.65234	120.24591	28	Minimarket	Toko S.M.S	Jl El Tari no 3 , Matawai , Kota Waingapu
+-9.65245	120.26214	21	Shop	Four Cell	Jl Umbu remu SH Matawai
+-9.65245	120.26215	15	Shop	Rumah Tenun Ikat Sumba	Matawai
+-9.65252	120.26060	30	Church	Kantor BPD Sumba GBI	Jl. LD Dapawole
+-9.65254	120.24380	20	Shop	Umma Kalembi	Belakang Dolog Waingapu
+-9.65255	120.26488	55	Other places	Sumba Timur	Sumba Timur
+-9.65257	120.26328	39	Other places	BNI Waingapu	Sumba Timur
+-9.65258	120.26629	60	Car and motorbike	Akbar Motor	Jalan D I Panjaitan
+-9.65263	120.24378	66	Other places	Belakang Kantor Dolog	Kampung Baru Kelurahan, Jl. Matawai Amahu
+-9.65265	120.26569	24	Shop	Toko Gunung Mas	Wa O&l2lllOO74O
+-9.65269	120.26656	10	Government office	Perum BULOG Kancab Waingapu	Jl. M. T. Haryono
+-9.65271	120.26753	52	Other places	Jembatan Payeti	Payeti
+-9.65273	120.26570	7	Minimarket	Toko Istana Karang	Jl. D.I.Panjaitan No.19
+-9.65274	120.26755	1	School	SMA Katholik Andaluri Waingapu	Jl. M. T. Haryono No.19
+-9.65278	120.26125	25	Sport	Lapangan Bola Matawai	Matawai Waingapu City
+-9.65278	120.26625	-1	Gas station	SPBU 54.871.01 Matawai	Jl. M. T. Haryono
+-9.65280	120.26583	2	Pharmacy	K24 Waingapu	DI panjaitan
+-9.65282	120.25731	30	Car and motorbike	Bengkel M-Punk Motor Sport	Jl. Gajah Mada
+-9.65288	120.25820	38	Minimarket	Kios Ole Ate	Jl. Eltari No.63
+-9.65293	120.24548	17	Shop	Toko sukse makmur	jln matawai amahu
+-9.65293	120.24548	28	Shop	Toko makmur raya	jln matawai amahu
+-9.65293	120.25870	45	Restaurant	Ayam Geprek Berkat Waikabubak	Jln. Gajah Mada No.12, Kota Waikabubak
+-9.65308	120.26600	12	Hotel	Hotel Merlyn	Jl. D.I.Panjaitan No.25
+-9.65309	120.26048	23	Restaurant	RM.AJO Minang 2	JLN.MT.HARYONO MATAWAI WAINGAPU SUMBA TIMUR NTT
+-9.65313	120.26767	9	Church	Gereja Katolik Sang Penebus	Jl. M. T. Haryono No.21
+-9.65314	120.26662	2	Park	Taman Kota Waingapu	Jl. Palapa
+-9.65322	120.26601	1	Hotel	Merlin Hotel	Jalan D I Panjaitan 25
+-9.65322	120.26601	5	Restaurant	Kings Bakery Waingapu	Jalan D I Panjaitan 23
+-9.65325	120.26402	2	Restaurant	Kencana Abadi	Jl. Ampera
+-9.65325	120.26726	32	Restaurant	Istana Resto Waingapu	Waingapu
+-9.65325	120.26726	66	Other places	Gunung Mas Toko	Jalan D I Panjaitan 16
+-9.65326	120.26662	15	Sport	Tamkot Waingapu	Sumba Timur
+-9.65327	120.26071	15	Park	GBI Matawai	Sumba Timur
+-9.65330	120.26316	36	Restaurant	Toko Alfa	Sumba Timur
+-9.65333	120.26039	5	School	STT Terpadu Waingapu	Jl. Kedelai No.11
+-9.65337	120.26046	62	Other places	Suara Pengharapan Radio	Jl. Kedelai No.11
+-9.65337	120.26185	26	Sport	Lapangan Matawai	Sumba Timur
+-9.65340	120.26555	8	Hotel	Sandlewood Hotel	JL. DI. Panjaitan, No. 23, Waingapu
+-9.65341	120.26668	53	Other places	Terang Bulan Greget Pahapa Sumba	Jln.Ahmayani
+-9.65342	120.26038	26	Other places	SMTK Bethel Waingapu	Jl. Kedelai No.11
+-9.65345	120.26656	49	Car and motorbike	Padolo Motor	Jl. D.I.Panjaitan
+-9.65350	120.26213	10	Hospital	Rumah Sakit Umum Imanuel Sumba	Jalan Nangka 4
+-9.65350	120.26657	68	Car and motorbike	Mpm Motor Wgp	Jl. D I Panjaitan
+-9.65353	120.27196	27	Beach	Pantai Batu Payung	Sumba Timur
+-9.65355	120.26376	15	Shop	Pasar Impres Matawai_Wgp	Jln. Matawai
+-9.65359	120.25945	40	Shop	Terminal Toko	Jalan El Tari, Waingapu
+-9.65364	120.26355	8	Restaurant	Pasar Inpres Matawai	Jl. El Tari
+-9.65367	120.27905	17	Church	GBI Prailiu	Sumba Timur
+-9.65371	120.26181	3	Restaurant	Timoer Cafe	Jl. Kedelai
+-9.65373	120.26748	8	Pharmacy	Apotek Mahyra Farma	Jl. M. T. Haryono No.22
+-9.65376	120.26763	48	Shop	Meubel Mujirahayu Wara	JL. DI PANJAITAN-MATAWAI
+-9.65379	120.26273	28	Shop	Meteor Cell	Jl. Eltari
+-9.65385	120.26268	5	Shop	Sumba Mitra Sejahtera	Jl. El Tari No.3
+-9.65386	120.26791	53	Other places	Cahaya Karunia Fotocopy	Jalan D I Panjaitan
+-9.65389	120.26794	42	Other places	Perumahan Kanatang Permai	Jalan Matawai Amahu 3
+-9.65396	120.26337	30	Shop	Toko Rafika	Sumba Timur
+-9.65398	120.25683	52	Other places	SD Negeri Inpres Kamala Putih	Jalan Gajah Mada, Hambala, Waingapu
+-9.65398	120.26828	3	Hotel	Baim HomeStay	Jl. M. T. Haryono
+-9.65402	120.26343	27	Restaurant	Cemilan Waingapu	Jl. El Tari
+-9.65404	120.24538	6	Shop	Makmur Sejahtera	Jl Matawai Amahu, Mauliru Waingapu
+-9.65412	120.26209	23	Shop	Global Media Teknik	Global Media Teknik, Jl. Eltari, RT.013/RW005
+-9.65415	120.26534	41	Other places	Klinik Pratama Grahosadha	Jl. Palapa No.3B
+-9.65417	120.26523	61	Other places	KSP TLM GMIT Waingapu	Jl. Palapa No.05
+-9.65422	120.26481	45	Shop	Kios Faiz	Jl. Ampera
+-9.65425	120.26672	1	Restaurant	Mr. Cafe	Jl. Umbu Tipuk Marisi No.1
+-9.65427	120.26389	3	Restaurant	Elcafe Sumba	Matawai Waingapu City
+-9.65429	120.26649	53	Beauty and barber	Sensei Barbershop	Jl. Umbu Tipuk Marisi
+-9.65434	120.26601	12	Restaurant	Leslie Cafe and Laundry	Sumba Timur
+-9.65438	120.25693	37	Shop	Aiys Celluler	Jalan Gajah Mada Hambala Kota Waingapu
+-9.65438	120.26767	33	Restaurant	Rumah Makan Jawa	Jl. DI. Panjaitan No.57
+-9.65442	120.26770	30	Other places	Sumba Sustainable Solutions	Jl. D.I.Panjaitan No.59
+-9.65443	120.25034	16	Government office	Kantor Yasalti - Bethel	Sumba Timur
+-9.65443	120.26468	89	ATM	Bank BRI ATM	Jl. Palapa No.8
+-9.65443	120.26752	25	Shop	Toko Sumba Indah	Wa: O&2I5OOO2&I
+-9.65450	120.26385	7	Shop	Toko Metro Mode	Matawai Waingapu City
+-9.65452	120.26384	30	Minimarket	Toko Safita	8f95a9b6ca61ae3
+-9.65452	120.26394	49	Other places	ORZOAN Collection	Jl.Pemuda, Belakang Pasar Inpres Matawai
+-9.65452	120.26453	67	Other places	Ubay Service Ponsel	jalan Ir Juanda matawai
+-9.65453	120.26860	30	Restaurant	Toko Adam	Jl. M. T. Haryono No.39
+-9.65455	120.25753	61	Other places	Sekolah Minggu Kampung Barat	Sumba Timur
+-9.65455	120.26454	7	Bank	Bank BRI UNIT Pandawai	Jl. Palapa No.10
+-9.65456	120.26900	42	Travel	Eliana Tour and Travel Waingapu	Sumba Timur
+-9.65458	120.26640	29	Restaurant	Warung Bangkalan	Jl. Umbu Tipuk Marisi No.9
+-9.65458	120.26761	44	Shop	Toko Rajawali	WA O&l2lllOO74O, Jl. Ahmad Yani
+-9.65461	120.26202	33	Shop	Mitra Kencana	Jl. Palapa No.26
+-9.65468	120.26094	5	Hotel	Hotel Jemmy	Jl. Umbu Marahongu
+-9.65470	120.27701	17	Restaurant	Chaizar	Sumba Timur
+-9.65471	120.26804	6	Restaurant	Warung Bamboo	Jl. D.I.Panjaitan
+-9.65476	120.27238	36	School	SD Inpres Kalu	Sumba Timur
+-9.65482	120.26738	33	Minimarket	TB Sumber Ilmu	8f95a9b6dd28694
+-9.65490	120.26386	9	Shop	toko sekar	Jl. Palapa No.18
+-9.65492	120.26874	30	Restaurant	Warung Nasi Pecel Pak Pri Payeti	Kamalaputi Waingapu City
+-9.65502	120.26009	2	Cafe	Kopi Dari Hati Sumba	Jl. Eltari
+-9.65502	120.26620	3	School	SMA PGRI Waingapu	Jl. Umbu Tipuk Marisi
+-9.65504	120.26596	18	Government office	Kantor Kelurahan Matawai	Matawai Waingapu City
+-9.65508	120.26212	8	Government office	Bawaslu Kabupaten Sumba Timur	Jl. Palapa, Matawai - Kec. Kota Waingapu
+-9.65516	120.26527	32	Beauty and barber	Pangkas Rambut Bangkalan	Matawai Kota Waingapu
+-9.65521	120.26557	38	School	Kursus Komputer AlfaPro	Jl. Umbu Tipuk Marisi
+-9.65524	120.26982	26	Sport	Lapangan Matawai	Sumba Timur
+-9.65525	120.26517	45	Other places	ALDA Dekorasi	Jl. Umbu Tipuk Marisi No.22
+-9.65528	120.26546	37	Beauty and barber	AYYA BarberShop	Jl. Umbu Tipuk Marisi
+-9.65529	120.26887	31	Other places	Jembatan Payeti	Payeti
+-9.65530	120.25586	18	Church	GKS-Jemaat Waingapu	Payeti
+-9.65534	120.25594	16	Government office	Kantor Yasalti - Bethel	Sumba Timur
+-9.65536	120.26072	17	Beach	Pantai Minggitimbi	Sumba Timur
+-9.65537	120.26440	51	Other places	Hardstikom Studio Digital	Jalan Salak 3
+-9.65542	120.26437	33	Beauty and barber	Elsye Salon	Jl. Salak No.3
+-9.65545	120.26470	28	Shop	Central Parfume Aromatic	Depan SD Katolik Andaluri, Jl. Umbu Tipuk Marisi No.26
+-9.65558	120.26384	25	Hotel	Wisma Melati	Jl. Umbu Tipuk Marisi No.36
+-9.65562	120.26474	21	School	SD Katolik Andaluri	JL. Umbu Tipuk Marisi, Kamalputi, 87111
+-9.65563	120.26672	41	Other places	Kana'an	Keluarahan Matawai - Kana'an
+-9.65577	120.26881	23	Restaurant	RM.AJO Minang 2	JLN.MT.HARYONO MATAWAI WAINGAPU SUMBA TIMUR NTT
+-9.65579	120.27251	6	School	Akademik Universitas Kristen Wira Wacana	Jalan R Soeprapto 18
+-9.65580	120.27005	51	Other places	Kantor Sinode GKS	Jl. R. Suprapto No.23
+-9.65582	120.26878	26	Shop	Toko Cinta Karya	Jl. R. Suprapto
+-9.65584	120.26918	42	Other places	Bukit Cinta Waingapu	Bukit Cinta
+-9.65584	120.26918	44	Other places	Prailiu Weavers' Collective	Jln Umbu Rara Meha No 22
+-9.65592	120.25892	9	Government office	UPT KPH Sumba Timur	Jalan Jend Soeharto No 42
+-9.65595	120.26084	39	Other places	Lion Parcel - Oxcy	Jl. Umbu Tipuk Marisi No 34, RT007/RW003,Kota Waingapu
+-9.65602	120.26939	18	Hotel	Payety City	Sumba Timur
+-9.65603	120.26309	21	Clinic	D Smile Dental Care	Jl. Umbu Tipuk Marisi No.60
+-9.65604	120.26971	41	Car and motorbike	CV. ANA Waingapu	Jl. R. Suprapto No.52
+-9.65608	120.25520	28	Government office	Kantor Kecamatan Kota Waingapu	Sumba Timur
+-9.65609	120.24017	25	School	Smp Pgri Waingapu	Waingapu
+-9.65618	120.26535	16	Church	Gereja Advent Hari Ketujuh	Sumba Timur
+-9.65618	120.26942	35	Other places	Klinik Pratama Caesar Medika	Jl. R. Suprapto No.18
+-9.65619	120.27158	49	Health	Poliklinik Polres Sumba Timur	Jl. Sutomo
+-9.65619	120.27182	13	Government office	Satresnarkoba Polres Sumba Timur	Sumba Timur
+-9.65621	120.25545	-13	Gas station	Spbu 54 871 02	Kilometer 2
+-9.65622	120.24096	40	Other places	Galeri putra matolang	Pasar inpres waingapu blok A1 nmor 39dan30
+-9.65623	120.27000	32	Other places	Dinas Kesehatan Kabupaten Sumba Timur	Jl. R. Suprapto No.22
+-9.65624	120.25962	46	Other places	Swembak Matawai	renang Dulu
+-9.65626	120.26154	66	Other places	Praktek Dokter Bedah dr. Andry Umbu	Jl. Umbu Tipuk Marisi No.60
+-9.65627	120.26907	55	Other places	Dr Phera	Sumba Timur
+-9.65627	120.27229	16	School	Rektorat Unkriswina	Jl. R. Suprapto No.35
+-9.65628	120.27233	27	School	Unkriswina Debating Club	Jln. R. Suprapto No. 50 Prailiu, Waingapu, Sumba Timur
+-9.65631	120.27277	31	Beauty and barber	ria salon	Prailiu Kambera
+-9.65637	120.26906	20	Clinic	Waingapu Dental Care	Jalan R Soeprapto 20
+-9.65637	120.27094	47	Other places	Polres Sumba Timur	Jalan Letjen R Suprapto
+-9.65638	120.27614	14	Bank	BRI Unit Payeti	Prailiu
+-9.65639	120.26905	35	Shop	Meteor Cell	Jl. Prof. Yohanes
+-9.65639	120.26915	36	Other places	PT. Smart Multi Finance Cab. Waingapu	Jl. Prof. Dr. Y.Z Yohanis - Prailiu Kec. Kambera
+-9.65644	120.25636	36	Bank	Bank Tabungan Pensiunan Nasional	Jalan Umbu Remu 28
+-9.65653	120.27682	54	Beauty and barber	Mahkota Barbershop	Sumba Timur
+-9.65657	120.26891	3	Hospital	UGD RS Kristen Lindimara	Jl. Profesor Dokter WZ. Johanes No.6
+-9.65658	120.27373	4	Cafe	dohau	Jl. R. Suprapto No.49
+-9.65659	120.27374	29	Bank	Bank BRI UNIT Payeti	Jl. R. Suprapto No.49
+-9.65661	120.26881	14	Health	Lindimara Christian Hospital	Jalan Profesor Dokter WZ. Johanes 6
+-9.65662	120.26565	40	Shop	Melolo Toko	Jalan Jenderal Sudirman 51
+-9.65663	120.25596	8	Bank	Bank Talenta Raya	Jalan Gajah Mada
+-9.65663	120.27319	34	Shop	Toko Serba Ada Prailiu	Jl. Prof. Yohanes No.31
+-9.65664	120.27512	18	Hotel	Kambaniru Beach Hotel and Resort	RT.010/RW.003, Kambaniru, Kec. Kambera, Kabupaten Sumba Timu
+-9.65664	120.27512	48	Other places	SMP Negeri 1 Waingapu	Jl.I.H.Doko, No.6 Prailiu, Kambera, Sumba Timur, Nusa Tengga
+-9.65668	120.26868	17	Hospital	Rumah Sakit Lindimara	Jalan Prof. Yohanes Prailiu Kambera
+-9.65672	120.28876	55	Other places	Karaha	Heribertus Mboi, samping GSJA, RT.09
+-9.65673	120.28973	19	Shop	Shamry Audio Tune	Kecamatan Kambera
+-9.65678	120.25433	12	Government office	Rsud Umbu Rara Meha Waingapu	Jalan Adam Malik 54
+-9.65678	120.25433	3	Church	Gereja Kristen Sumba Jemaat Umamapu	Jalan Adam Malik 54
+-9.65678	120.25433	39	Other places	Prodikep Waingapu	Jalan Adam Malik 54
+-9.65678	120.25433	53	Car and motorbike	Anna Suzuki Waingapu	Jalan Adam Malik 54
+-9.65678	120.25433	53	Other places	Toko Raven	Jalan Adam Malik 54
+-9.65702	120.26261	41	Cafe	Gubuk Primitif	Jl. Majapahit
+-9.65707	120.26910	5	School	SD Masehi Payeti 1	Jl. Prof. Yohanes
+-9.65711	120.27312	26	Shop	Kampung Adat Prailiu	Prailiu
+-9.65730	120.27916	15	Government office	Dinas Pertanian	Jl. Gatot Subroto No.8
+-9.65734	120.24912	15	Church	GBI Jati Kampung Baru	Jl. Matawai Amahu
+-9.65738	120.27993	12	Shop	Toko Sinar Makmur Kambaniru-Waingapu, Kambera, jln Gatot Subroto No 21	Kambaniru-Waingapu, kambera, jl Gatot Subroto No 21
+-9.65752	120.24888	2	School	TK Kristen Nasional Plus Kasih Agape	JL. Matawai Amahu, Mauliru, 87116
+-9.65752	120.26946	4	School	SMA Kristen Payeti	JL. Prof Dr WZ Yohannes No.3
+-9.65756	120.27235	39	Beauty and barber	Syalom Salon	Prailiu
+-9.65767	120.27210	38	Other places	Besi Tua	Jalan Profesor Yohanes No.23, RT.020/RW.007 Prailiu kambera
+-9.65794	120.24025	21	Hotel	Perumnas	Unnamed Road
+-9.65806	120.26890	15	Church	GKS Payeti	Jl. Prof. Yohanes, Payeti
+-9.65814	120.26932	59	Other places	Gedung MPL	Jl. Prof. Yohanes
+-9.65819	120.27018	0	Hotel	Tanto Hotel	Jl. Prof. Dr. W. Z. Yohanes No. 14, Waingapu
+-9.65824	120.26491	15	Restaurant	PC Corner Cafe & Restaurant	Sumba Timur
+-9.65824	120.29105	17	Church	GKS Kambaniru	Jl. Adi Sucipto No.1
+-9.65833	120.24902	55	Other places	Sumba Integrated Development	Jl. Jati No.3
+-9.65833	120.26670	15	Restaurant	Kios Lamenggit	8f95a9b6dd8c6ea
+-9.65845	120.25631	61	Other places	Radio Siaran Pemerintah Daerah Sumba Timur Waingapu	Jalan Jenderal Soeharto 42
+-9.65846	120.24863	64	Other places	Indra ngunju maramba	Jalan Matawai Amahu 10
+-9.65851	120.26256	35	Other places	SMPN 2 Waingapu - Sumba Timur	Sumba Timur
+-9.65852	120.27010	58	Other places	Kampung Tradisional Prainatang	Sumba Timur
+-9.65854	120.26323	10	School	SMA Negeri 1 Waingapu	Jl. Majapahit No. 1, Waingapu
+-9.65867	120.24223	42	Other places	Gereja Betel Tabernakel Waingapu	Sumba Timur
+-9.65867	120.29095	24	Church	Gereja Kristen Sumba	Jalan Letjen R Suprapto
+-9.65871	120.25828	11	Shop	Vision Mart	Jl. Ahmad yani (Depan BANK BRI Pusat)- Waingapu
+-9.65874	120.29117	35	Other places	Vannesa Laundry	Jl. Gatot Soebroto No.54
+-9.65894	120.25700	18	Beach	Pantai Indah Menggit Timbi	Menggit Timbi
+-9.65897	120.26825	26	Hotel	Newa Sumba Resort	Weetabula | Nusa Tenggara timur, Sumba
+-9.65898	120.27648	36	Other places	Kampung Raja Prailiu	Jln Umbu Rara Meha No22
+-9.65905	120.28638	15	Restaurant	Gatot Subroto - Kambaniru	Sumba Timur
+-9.65906	120.28896	16	Restaurant	Megah Perkasa	Kambaniru
+-9.65916	120.26105	20	Beach	Puru Kambera Beach	Sumba Timur
+-9.65917	120.28593	1	Church	GBI Kambaniru	Sumba Timur
+-9.65924	120.26951	5	Hotel	Amuya Home Stay	Jl. Beringin No.No.12
+-9.65935	120.26952	39	Other places	Lion Parcel - WGP (PCU)	Jl. Beringin 12,Kambera, Waingapu, Wangga
+-9.65936	120.25982	20	School	SMK Negeri 1 Waingapu	Radamata
+-9.65936	120.26523	48	Other places	IQCod Sol	Jl. Jend Soeharto No.5
+-9.65936	120.28458	15	Church	GKII Maranatha	Jl. Gatot Subroto
+-9.65938	120.24834	25	Church	GSJA Hagios	Sumba Timur
+-9.65942	120.25597	47	Other places	Pengadilan Agama Waingapu	Sumba Timur
+-9.65950	120.25403	16	Church	Bethel Tabernacle Church	Jalan Adam Malik 19
+-9.65953	120.25596	19	Government office	JDIH KPU Kab. Sumba Timur	Jalan Jenderal Soeharto 42
+-9.65953	120.25888	32	Other places	SMA N 2 Wgp	Radamata
+-9.65960	120.27145	14	Government office	Kantor Badan Pendapatan Daerah Kab. Sumba Timur	Hambala Waingapu City
+-9.65968	120.24531	26	Other places	SMA Negeri 3 Waingapu	Jl. Pulau Komodo
+-9.65972	120.25390	62	Other places	PLN PT Persero	Jalan Adam Malik 1
+-9.65972	120.25390	67	Other places	Prodi DIII Keperawatan Waingapu	Jalan Adam Malik 7
+-9.65972	120.27991	39	Government office	PDD AKN Sumba Timur	Jl. Rihietii
+-9.65973	120.25397	12	Church	Gereja GBT Kao Kilo Meter 2	Jln Adam Malik
+-9.65983	120.29171	48	Shop	Detergent Cair Sumba	Kecamatan Kambera
+-9.65987	120.27126	14	Hotel	Uma Wudi Homestay	Jl Rambu Duka No.1
+-9.65989	120.25655	4	Government office	Dinas Perumahan Kawasan Permukiman dan Pertanahan	Jalan Soeharto 11
+-9.66000	120.26690	18	Government office	KPPN Waingapu	Jalan Ampera 1
+-9.66003	120.24303	32	Market	KUMIS LELE	Sumba Timur
+-9.66005	120.24966	63	Other places	CV Cipta Makmur Pratama	Sumba Timur
+-9.66008	120.29130	27	Pharmacy	Apotek Moeara	Kambaniru (persis di jembatan kuning GKS Kambaniru)
+-9.66011	120.24319	62	Other places	Prumnas	Prumnas
+-9.66018	120.26266	14	Government office	Kantor DPRD Sumba Timur	Hambala Waingapu City
+-9.66023	120.25473	22	Restaurant	La Paranda	Jl. H. Adam Malik No.23
+-9.66024	120.24881	44	Shop	waingaputitipbelanja	Jalan Raya Matawai Amahu (KAMPUNG BARU)
+-9.66024	120.24881	46	Other places	Perumahan ADAM Waingapu Sumba Timur	Jln. Matawai Amahu
+-9.66025	120.24879	54	Beauty and barber	Takasimura waingapu	Jalan Matawai Amahu
+-9.66027	120.26080	42	Pharmacy	Kalu Apotek	Jalan Hayam Wuruk 28
+-9.66030	120.25629	28	Cafe	Bakoel Cafe and Coffee	Jl. Jend Soeharto
+-9.66039	120.27655	26	Church	GKS Payeti Cab.Prailiu	Sumba Timur
+-9.66044	120.24638	32	Shop	Toko Mustika	Jl. Ikan Teri
+-9.66044	120.25706	9	Government office	Kantor Pertanahan Kab. Sumba Timur	Sumba Timur
+-9.66045	120.27208	28	School	Unkriswina Debating Club	Jln. R. Suprapto No. 50 Prailiu, Waingapu, Sumba Timur
+-9.66047	120.24403	68	Other places	Perumnas	Jl. Pulau Komodo
+-9.66049	120.26078	30	Shop	Aguamor PT	Ds Mbatakapidu,Kamalputi,Kota Waingapu, Waingapu
+-9.66050	120.26991	38	Hotel	Rumah Dinas KPPN Waingapu	Jl. Beringin No.3
+-9.66050	120.29150	27	Pharmacy	Apotek Moeara	Kambaniru (persis di jembatan kuning GKS Kambaniru)
+-9.66053	120.26217	19	Government office	JDIH KPU Kab. Sumba Timur	Jln. Jend. Soeharto No. 42 Waingapu
+-9.66054	120.24407	41	Other places	Bukit Lailara	Sumba Timur
+-9.66055	120.25692	39	Other places	Atr/bpn Sumba Timur	Jalan Jenderal Soeharto-Waingapu
+-9.66061	120.25912	13	Government office	Dinas Peternakan Kab. Sumba Timur	Jl. Jend Soeharto
+-9.66066	120.27042	5	School	Sdm Payeti 2	Jl. S. Parman No.12
+-9.66067	120.25961	13	Government office	Kantor Cabang Waingapu BPJS Kesehatan	Jl. Jend Soeharto No.10
+-9.66081	120.25843	5	Government office	Dinas Kominfo	Unnamed Road
+-9.66087	120.24755	17	Hotel	Tarimbang Beach Resort, Tabundung - Sumba Timur	Desa Tarimbang
+-9.66102	120.26079	77	ATM	ATM BRI Kantor Bupati Sumba Timur	Sumba Timur
+-9.66103	120.26299	7	Government office	Kantor KPU Kabupaten Sumba Timur	87Q7+H6X, Hambala, Waingapu City, East Sumba Regency, East N
+-9.66109	120.25822	30	Government office	Pos Penyuluhan KP	Jalan Jenderal Soeharto 50
+-9.66109	120.25985	10	School	SD Masehi Payeti	Jalan Letnan Jeneral S. Parman, Lambanapu, Waingapu
+-9.66109	120.26256	13	Government office	Setda Sumba Timur	Jl. Jend Soeharto
+-9.66112	120.26746	32	Hotel	Pelita Hotel	JL. Ahmad Yani, Waingapu
+-9.66113	120.26745	38	Other places	matahari_agro	Jalan Letjen R Soeprapto 57
+-9.66117	120.25883	2	Government office	Unit Metrologi Legal Sumba Timur	Jl. Damri No.Km 8, Kambajawa, Kabupaten Sumba Timur, Nusa Te
+-9.66117	120.25883	21	Government office	Dinas Perdagangan Kabupaten Sumba Timur	Dinas Perdagangan Kabupaten Sumba Timur
+-9.66117	120.25993	9	Government office	UPT KPH Sumba Timur	Jalan Jend Soeharto No 42
+-9.66126	120.24738	32	Other places	Perumnas blok C	Perumnas Waingapu
+-9.66127	120.25909	33	Government office	Dinas Lingkungan Hidup Pertamanan	Unnamed Road
+-9.66133	120.24746	46	Other places	Salon Shera Azhera	Perumnas km 4
+-9.66134	120.26713	44	Other places	SDI Waingapu 3	Jl. Ikan Mas
+-9.66150	120.26141	2	Government office	Loka POM di Kab. Sumba Timur	Jl. Jend Soeharto No.42
+-9.66158	120.26244	36	Other places	SATPOL PP Sumba Timur	Sumba Timur
+-9.66159	120.25847	13	Government office	Kantor Dispenduk Kota Waingapu	Sumba Timur
+-9.66159	120.26765	8	Shop	Timor Indah Toko	JL. Letjen R Soeprapto, No. 43, Prai Liu, 87113
+-9.66160	120.24557	67	Other places	Ghank'Guan Crew	Jl. Pulau Sumba
+-9.66163	120.25778	5	Government office	Dinas Pendidikan Pemuda dan Olahraga	Rada mata
+-9.66163	120.26715	60	Other places	Pastoran Katolik Kambajawa	Jalan Taralandu 26
+-9.66164	120.26829	30	School	SD Katolik Praipaha	Sumba Timur
+-9.66167	120.26152	15	Government office	Bidang Aset BKAD Sumba Timur	Jalan Soeharto 41
+-9.66168	120.26768	5	Government office	Lembaga Kemahasiswaan Unkriswina Sumba	Jalan R Suprapto 35
+-9.66173	120.26147	24	Government office	Kantor BKD Sumba Timur	Sumba Timur
+-9.66180	120.25827	29	Government office	Dinas Kependudukan dan Pencatatan Sipil	Sumba Timur
+-9.66181	120.26723	71	Other places	Pantairia Photo	Jalan Letjen MT Haryono 37
+-9.66182	120.26721	22	School	Panti Asuhan Kristen Trailiu	Jalan Jenderal Gatot Subroto 17
+-9.66182	120.26723	46	Shop	Matawai FA	Jalan Mayjen DI Panjaitan 2
+-9.66184	120.26698	67	Other places	Umbu Ngiku Drh	Jalan H Adam Ma,Hambala,Kota Waingapu, WAINGAPU, Indonesia
+-9.66185	120.26715	42	School	Panti Persinggahan	Jalan U T Marisi 42
+-9.66185	120.26715	57	Other places	Pelabuhan Indonesia III	Jl. Kom L Yos Sudarso No.2
+-9.66185	120.26716	66	Other places	Gunung Mas Toko	Jalan Mayjen DI Panjaitan 15
+-9.66189	120.26695	40	Shop	Makmur Jaya Toko	Jalan Letjen R Soeprapto
+-9.66192	120.25090	69	Other places	Ika Bella Studio	Kompleks Belakang Kantor Lurah Jl. H. Adam Malik
+-9.66201	120.24795	33	Other places	Galeri Rihi Eti	Jalan Matawai Amahu 24
+-9.66201	120.25092	37	Other places	Ika Bella Modiste	Belakang Kantor Lurah, Jl. H. Adam Malik No.Km, RW.3
+-9.66212	120.27425	21	School	SMP Kristen Payeti	Rara Meha, Jl. Umbu Rarameha No.31
+-9.66234	120.25163	51	Other places	Patung Sapi Kampung Baru	Sumba Timur
+-9.66236	120.24791	43	Shop	Toko Intikarya	Jalan Matawai Amahu 23
+-9.66237	120.24792	31	Hotel	Wisma Eldorado	Jl. Matawai Amahu No.23
+-9.66247	120.26681	45	Shop	Inti Karya Toko	Jalan El Tari 18
+-9.66247	120.26682	40	Shop	Kembang Sari Toko	Jalan Letjen R Soeprapto 14
+-9.66280	120.26765	34	Shop	Bandung Optical	Sumba Timur
+-9.66283	120.27097	52	Travel	Go Explore Sumba Island	Jalan Lintas Pantai Utara, Kanatang Sumba Timur
+-9.66283	120.29172	50	Travel	Agen sewa/rental mobil sumba	jalan patimura dekat kelurahan
+-9.66291	120.27300	49	Other places	Tandairotu	Jl. S. Parman No.59
+-9.66293	120.26743	28	School	Mtsn Kamalaputi	Sumba Timur
+-9.66307	120.24577	23	Shop	EKS Elektronik	Jalan Ikan Hiu 3
+-9.66308	120.24413	48	Shop	CV. Karya Agung	Jalan Ikan Hiu, Waingapu
+-9.66326	120.28420	58	Other places	Dieterle Salon & Beauty	Jl. Umbu Taranggaha
+-9.66338	120.25217	39	Other places	OFICE CALISTO	KAMBAJAWA KM3
+-9.66342	120.26881	68	Other places	CV. Rinjani Perkasa	Jl. Panglima Sudirman No.31
+-9.66347	120.26711	49	Other places	Wangga Nachunk	Jl. Perdamaian
+-9.66352	120.27129	18	Restaurant	Sacca Resto	Jalan S. Parman 54-50
+-9.66367	120.24468	63	Other places	VapeZone Waingapu	vapezone waingapu
+-9.66369	120.27151	8	Hotel	Sacca Residence and Resto	Jl. S. Parman No.88
+-9.66373	120.26646	6	Restaurant	Depot Karunia	Jalan Hatta 10
+-9.66377	120.29648	17	Hotel	Muhukaba	Sumba Timur
+-9.66380	120.24365	9	Hotel	Maramba Homestay	Jl. Pulau Komodo No.15
+-9.66384	120.24584	3	Hotel	Maramba Homestay	Jalan Ikan Hiu 3
+-9.66384	120.24584	7	Hotel	Maratu Kost	Jl. Ikan Nener No.11
+-9.66387	120.25155	12	Government office	Dinas Kesejahteraan Sosial	Jalan Adam Malik
+-9.66400	120.25143	7	Government office	Dinas Sosial Kabupaten Sumba Timur	Jl. H. Adam Malik No.26
+-9.66404	120.24326	36	Travel	Sumba Trans Apps	Jl. Pulau Sumba No.Km 4
+-9.66406	120.27161	14	Shop	Toko Jaya Tandairotu	Jl. S Parman No. 56
+-9.66410	120.29171	11	Hospital	Puskesmas Kambaniru	Kambaniru Kambera
+-9.66411	120.26762	44	Other places	Wangga Permai	Jl. Perdamaian - Kel. Wangga
+-9.66419	120.27314	41	Other places	Sekretariat GMNI	Sumba Timur
+-9.66426	120.24738	48	Restaurant	Narivi Bakery	Sumba Timur
+-9.66428	120.24959	32	Car and motorbike	Toko Orens	Jl. Matawai Amahu
+-9.66428	120.25548	3	Church	GKSI Bukit Sion Waingapu	Praiwora
+-9.66433	120.24966	1	Cafe	LocalThree.id	Jl. Eltari, Waingapu, Sumba Timur, Nusa Tenggara Timur
+-9.66433	120.24966	15	Government office	Dinas Perpustakaan dan Kearsipan Kabupaten Sumba Timur	https://maps.app.goo.gl/6Us4GGuwBf5iUbMk6
+-9.66433	120.24966	20	Hotel	Tanoma Sumba	Sumba Timur
+-9.66433	120.24966	41	Other places	SMA N 1 Pandawai	Sumba Timur
+-9.66433	120.24966	72	Other places	Ars Sumba	Sumba Timur
+-9.66434	120.24965	20	Restaurant	Depot Adam	Sumba Timur
+-9.66434	120.24965	23	Mosque	Remas An-Nur	Sumba Timur
+-9.66434	120.24965	25	Shop	Batu Putih	Sumba Timur
+-9.66434	120.24965	29	Church	Gereja Bebas Maujawa	Sumba Timur
+-9.66434	120.24965	42	Shop	Dshop murah meriah	Sumba Timur
+-9.66434	120.24965	50	Other places	Hidup Dalam Kebenaran Firman Tuhan	Kota Waingapu, Sumba Timur, Indonesia
+-9.66434	120.24965	53	Other places	Sumba tana marapu ku	Sumba Timur
+-9.66434	120.24965	7	Government office	Stasiun Meteorologi Umbu Mehang Kunda	Kantor Stasiun Meteorologi, Jl. Adi Sucipto No.3
+-9.66435	120.25127	23	Park	Taman Makam Pahlawan Sumba Timur	Jalan Adam Malik
+-9.66439	120.25021	53	Other places	Agape Store	Jalan Adam Malik 1
+-9.66445	120.26734	26	Shop	Pegadaian. PT Persero	Jalan Manggis 1
+-9.66457	120.25026	33	Car and motorbike	Suzuki SBM	Jl. H. Adam Malik No.50
+-9.66459	120.25053	1	Government office	Kantor Dinas Perhubungan Sumba Timur	Jalan Adam Malik 31
+-9.66460	120.24974	50	Other places	Patung Sapi KM4	Jl. Matawai Amahu
+-9.66475	120.25057	3	Government office	Dishub Sumba Timur	Jalan Adam Malik 37
+-9.66484	120.28671	17	Hotel	Muhukaba	Sumba Timur
+-9.66488	120.26028	19	Shop	Marada Indah Art Shop	Jalan Perdamaian
+-9.66489	120.26109	57	Other places	Teratai CV	Jalan Kom L Yos Sudarso 55,Kamalputi,Kota Waingapu, Waingapu
+-9.66492	120.26025	14	Shop	Marada Indah	Jalan Perdamaian
+-9.66505	120.26942	42	Shop	Lotus Toko	Jalan Kom L Yos Sudarso 55,Kamalputi,Kota Waingapu, Waingapu
+-9.66506	120.26936	40	Car and motorbike	Nusa Jaya Motor Toko	Kantor Bersama Samsat Waingapu, Jalan Ahmad Yani 34
+-9.66506	120.26944	44	Car and motorbike	Nirwana Toko	Jalan Mayjen DI Panjaitan 12
+-9.66514	120.26616	47	Other places	Pangkalan Wangga nachunk	Jl. Perdamaian
+-9.66524	120.24320	7	School	SMP Negeri 3 Waingapu	Jl. Pulau Komodo No.Km. 5
+-9.66530	120.24900	3	Car and motorbike	Fryd Suzuki Sumba	Jl. H. Adam Malik
+-9.66559	120.24655	6	Hospital	RSUD Umbu Rara Meha Waingapu	Jl. H. Adam Malik No.54
+-9.66602	120.24073	7	Hotel	Hotel Cendana	Jalan Ikan Paus KM/5
+-9.66607	120.25938	38	Restaurant	Sumba Timur Betta	Sumba Timur
+-9.66615	120.24779	29	Church	GKS Jemaat Umamapu	Jl. H. Adam Malik
+-9.66625	120.24249	14	Hotel	Sumba Permai Homestay	Jalan Ikan Paus KM/5
+-9.66637	120.24220	4	School	SMK Negeri 2 Waingapu	Jalan Ikan Paus KM/5
+-9.66645	120.26887	14	School	SMK Negeri 5 Waingapu	Sumba Timur
+-9.66648	120.28523	27	Church	Gereja Katolik St. Fransiskus Xaverius	Kecamatan Kambera
+-9.66657	120.27768	29	School	SD Inpres Palindi Mburung	Sumba Timur
+-9.66695	120.25995	13	Church	Gereja Bethel Indonesia Wangga	Sumba Timur
+-9.66732	120.24401	35	Shop	Airin 88 Shop	jalan pulau flores
+-9.66732	120.24673	19	Hospital	Poli RSUD	Jl. H. Adam Malik No.46
+-9.66733	120.24545	26	Church	GPdI Mahanaim	Sumba Timur
+-9.66734	120.24402	62	Other places	UD. Garuda	Sumba Timur
+-9.66737	120.24682	18	Pharmacy	Apotek Berlian	Jl. H. Adam Malik No.46
+-9.66740	120.24393	5	Hotel	LOPE Homestay	JL PULAU FLORES
+-9.66748	120.25753	22	Church	GKS Jemaat Praiwora	Jl. Perdamaian
+-9.66754	120.24742	19	Pharmacy	Apotek Raffah	Kambajawa Waingapu City
+-9.66760	120.28278	62	Beauty and barber	Aa Salon	Jalan KH Zainal Mustofa 172
+-9.66762	120.24599	18	Hotel	Kantatha Homestay	Unnamed Road
+-9.66763	120.24709	27	Restaurant	Warung Makan Deck Daniels	Kambajawa Waingapu City
+-9.66780	120.26939	41	Shop	Home Store Waingapu	Sumba Timur
+-9.66797	120.26878	41	Hotel	Koskosan Salomon Atok	Unnamed Road
+-9.66805	120.25025	10	Church	Gereja Katolik Kambajawa	Jl. Taralandu
+-9.66808	120.25022	21	Church	Gereja Katolik Maria Bunda Selalu Menolong	Jl. Taralandu
+-9.66844	120.24936	25	School	Tk Lataluri	Sumba Timur
+-9.66853	120.24168	37	Shop	Toko Tiara	Sumba Timur
+-9.66887	120.25082	37	Other places	Waimarang Melolo Sumba Timur	Sumba Timur
+-9.66895	120.24477	46	Other places	Gudang Garam Waingapu	Sumba Timur
+-9.66899	120.29768	53	Car and motorbike	Ud. Kaluk Motor	Tarapanjang, 974C+38F, Prailiu, Kec. Kambera, Kabupaten Sumb
+-9.66901	120.29936	39	Other places	Bandara Umbu Mehang Kunda (WGP)	Jl. Nusa Cendana No. 1
+-9.66904	120.29800	41	Other places	Kaiku- Ujung Bandara Mau-hau	Sumba Timur
+-9.66909	120.24487	45	Other places	PT Surya Madistrindo Waingapu	Jl. H. Adam Malik No.Km.5
+-9.66917	120.24187	51	Travel	Savana Sumba Tour and Travel	Jl Trikora no 10 Waingapu
+-9.66918	120.23888	35	School	SD Negeri 4 Waingapu	Sumba Timur
+-9.66918	120.29768	1	Government office	Stasiun Geofisika Waingapu	Jl. adi sucipto no. 1/8 waingapu, sumba timur, nusa tenggara
+-9.66922	120.24870	21	School	SD Inpres Uma Mapu	Sumba Timur
+-9.66928	120.29703	7	Hotel	Pondok Wisata Elim	Jl. Adi Sucipto No.1
+-9.66944	120.24225	68	Other places	Glevanzo	Sumba Timur
+-9.66960	120.29739	16	School	PAUD BOC Kids School Berlian	Mau Hau Kambera
+-9.66966	120.24420	22	Cafe	Kakabro Coffee	Kambajawa Waingapu City
+-9.67012	120.24017	14	School	Akper Waingapu	Sumba Timur
+-9.67014	120.23999	40	School	Akademi Keperawatan Waingapu	Jl. H. Adam Malik
+-9.67015	120.24024	14	School	Prodi Keperawatan Waingapu	Jalan Adam Malik 54
+-9.67017	120.27316	17	Hotel	Casa Kandara	kp. tandairotu jl. s. parman Waingapu
+-9.67029	120.27340	41	Other places	Kadumbul River	Sumba Timur
+-9.67065	120.24104	6	Park	Taman Nasional Matalawa	Jl. Adam Malik Km 5 Kelurahan Kambajawa Telphone 038761914
+-9.67077	120.24158	54	Travel	Geotour Indonesia	Waingapu, Sumba Timur
+-9.67081	120.24131	53	Other places	owner D-Cellular, East Sumba	Jalan D I Panjaitan 8
+-9.67088	120.24170	72	Other places	Rental Mobil SUMBA	Jl. H. Adam Malik No.180
+-9.67088	120.24222	23	Restaurant	MMX CAFE	Jalan Lewa Waingapu 5
+-9.67184	120.25348	43	School	SD Negeri 02	Jalan Ikan Hiu, Mauliru, Waingapu
+-9.67233	120.23667	25	Church	GKS Jemaat Kambajawa	Sumba Timur
+-9.67233	120.29398	51	Other places	GKS Mauliru	mauliru
+-9.67361	120.27721	39	Other places	Palindi Kandara	Sumba Timur
+-9.67396	120.29095	8	School	SD Masehi Lumbu Menggit	Jl. Angkasa
+-9.67503	120.26968	15	Government office	Kecamatan Kambera	Sumba Timur
+-9.67525	120.23512	17	Hotel	Km 6 Bukit Karang, Waingapu, Sumba Timur	Sumba Timur
+-9.67555	120.29527	42	Other places	Palindi Pinulaileo	Sumba Timur
+-9.67751	120.29581	29	Church	GKII Daerah Sumba	Jln.angkasa no.3 kelurahan mau hau kecamatan kambera
+-9.67877	120.20918	24	Restaurant	Toko D Kanatang	Kanatang
+-9.67948	120.29357	17	Church	Gereja Santa Monika Mauliru	Mauliru
+-9.68511	120.27203	38	Other places	SMP Katolik Padadita	Jl. S. Parman - Lambanapu
+-9.68596	120.25993	7	Church	GKS Praihowar	Wangga
+-9.68770	120.26749	48	Other places	Perumahan Purimas Waingapu	jalan puri mas raya
+-9.68771	120.27180	64	Other places	Aybara	Kecamatan Kambera
+-9.68894	120.26971	14	School	SMA Negeri 1 Kambera	Kecamatan Kambera
+-9.68917	120.29991	25	Church	Gks Jemaat Papindung	Kecamatan Kambera
+-9.69076	120.29154	61	Car and motorbike	mauliru tanabara	Kecamatan Kambera
+-9.69077	120.29153	35	School	SD Inpres Papindung	Kecamatan Kambera
+-9.69356	120.28314	26	Shop	Sanggar Paluanda Lama Hamu	Lambanapu Kambera
+-9.69385	120.28202	29	Other places	Rumah Kambera	Depan SDK Praikundu, Jl. S. Parman
+-9.69762	120.27386	33	Other places	Bendungan Lambanapu Sumba Timur Nusa Tenggara Timur Indonesia	Bendungan Lambanapu Sumba Timur Nusa Tenggara Timur Indonesi

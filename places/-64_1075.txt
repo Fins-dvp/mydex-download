@@ -1,0 +1,524 @@
+-6.30025	107.56712	39	Travel	Pasar Gempol	Karawang
+-6.30028	107.56744	14	Shop	Pusat Gadai Indonesia - Kp. Gempol Utara	Kp. Gempol Utara, RT/RW 001/001, Desa Gempol,Gempol
+-6.30033	107.56702	73	ATM	Bri Unit Gempol Banyusari	Gempol Banyusari
+-6.30039	107.58858	29	Other places	PT Arta Mulya Gemilang	Unnamed Road
+-6.30047	107.56699	25	Mosque	Masjid Al-Falah	Karawang
+-6.30065	107.56640	18	Health	klinik islam medina	kp. gempol. pasar
+-6.30074	107.56725	42	Other places	Kantor Kepala Desa Gempol	RT.003/RW.002
+-6.30092	107.56749	30	Restaurant	JEX Juice & Steak	Jex Juice & Steak, Gempol, Jln Raya Cikalong-Cilamaya, Ban c
+-6.30104	107.56743	5	Pharmacy	Apotek Deudeuh	Cilamaya Cikampek
+-6.30112	107.56743	14	Cafe	Lapak Pisang Mozarella Sehati	Cilamaya Cikampek, Gempol, Kec. Banyusari, Karawang, Jawa Ba
+-6.30117	107.56853	1	Restaurant	RM Saung84	Cilamaya Cikampek Jl. Karang Anyar
+-6.30129	107.58501	26	School	RA Nurul Hikmah Sukahaji	kp krajan rt 04
+-6.30132	107.51622	42	Restaurant	Bubur Ayam Alami	DSN TALUN ASMAN, RT.02/RW.01
+-6.30154	107.56660	29	Restaurant	Warjok ma entang	Karawang
+-6.30268	107.57384	18	Restaurant	Toko Kk Nafis	desa
+-6.30274	107.57337	36	Mosque	Masjid AT TAQWA	Karawang
+-6.30342	107.57482	39	Other places	Majelis Bmw Albalakatiplak	Krajan Gempol kolot
+-6.30351	107.57329	59	Other places	SDN Gempol Kolot I	dekat masjid At-Taqwa
+-6.30368	107.56639	7	Cafe	Warung Musa	Jl. Pengairan
+-6.30382	107.56709	28	Restaurant	Kebab Blasan	Cilamaya Cikampek
+-6.30400	107.56757	37	Shop	Mandiri Jaya Photo Copy	Karawang
+-6.30400	107.57846	27	Mosque	Masjid Jami Al Mujahidin	Unnamed Road
+-6.30402	107.56891	3	School	Mts Libasuttaqwa	Karawang
+-6.30409	107.56935	32	Minimarket	Agen Bibit Jamur Merang	Karawang
+-6.30410	107.56746	70	Other places	Rent car XPOSE	Karawang
+-6.30410	107.57724	44	School	SDN Gempol Kolot II	Kampung Bojong 13
+-6.30414	107.57290	42	Other places	Fahmy mandiri	Karawang
+-6.30434	107.56931	1	Cafe	NG Cafe	Mekarsari, RT.01/RW.05
+-6.30454	107.57296	33	Mosque	Masjid Nurul Ihsan	Jawa
+-6.30466	107.58144	13	Government office	Kantor Desa Sukahaji Kecamatan Ciasem Kabupaten Subang	Dsn. Krajan rt. 01/01 Desa Sukahaji Kecamatan Ciasem
+-6.30516	107.58056	14	Cafe	Kedai Noeyafarming	jalan sukahaji - bungur
+-6.30516	107.58192	4	School	SMP Negeri 4 Ciasem	Jl. Sukahaji - Pinangsari No.05
+-6.30531	107.53802	28	Mosque	Masjid Al Fadilah	Karawang
+-6.30532	107.53802	27	Mosque	Masjid Babussalam	Karawang
+-6.30584	107.56651	30	Other places	Lancar Motor	Jl. Raya Cilamaya
+-6.30613	107.55455	58	Beauty and barber	Pangkas Rambut Udin Cukur	Jl. Pengairan Jurusan Jungklang
+-6.30636	107.56720	53	Travel	Pemancingan PAK ATO	Jl. Cilamaya Kp. Jungklang Kepuh Ds. Gempol - Banyusari
+-6.30665	107.55170	51	Other places	PT Bukit Bintang Mandiri	Unnamed Road
+-6.30673	107.55144	29	Other places	Noeya Farming	Jurusan Jungklang
+-6.30676	107.53838	30	School	SDN Gembongan 1	Karawang
+-6.30696	107.56621	14	Mosque	Masjid Al Ishlah	Jalan Raya Cimalaya-Pasar Gempol
+-6.30704	107.54774	11	Car and motorbike	Alfarizqi Jaya Motor	Kp. Karajan Rt 02/02 Desa. Jaya Mukti, kecamatan Banyu sari
+-6.30704	107.54774	23	Travel	podomoro trans jaya	Kalen raman banyusari
+-6.30704	107.54774	26	Shop	Haji Denggol	dusun bangsasuta 03/05 desa.cicinde selatan kec.banyusari ka
+-6.30704	107.54774	41	Mosque	Masjid Nurul Huda	Kp. Kecemek Ds. Tanjung Kec. Banyusari Kab. Karawang
+-6.30704	107.54774	52	Travel	Pemancingan PAK ATO	Jl. Cilamaya Kp. Jungklang Kepuh Ds. Gempol - Banyusari
+-6.30704	107.54774	59	Other places	Agen2000	Karawang
+-6.30704	107.54774	7	Shop	ADZRA babyshop	jl raya cikalong-cilamaya Pasar gempol banyusari
+-6.30709	107.54774	25	Government office	Pemdes Jayamukti	Kp. Jayamekar, Rt. 02 Rw. 04, Ds. Jayamukti, Kec. Banyusari
+-6.30709	107.54774	43	Other places	POS PAUD Assalafiyah	Banyusari
+-6.30715	107.55446	18	School	PAUD Darul ulum	Karawang
+-6.30719	107.55424	20	Mosque	Mushola Baitul Muminin	Karawang
+-6.30788	107.56844	36	Restaurant	Maira Cake	Jawa
+-6.30885	107.56655	57	Other places	MI Ash-Sholahiyyah	Jayamukti
+-6.30929	107.52116	13	Mosque	Masjid BK Kiara, Banyusar	Karawang
+-6.30929	107.55266	14	School	PAUD Assalafiyah	Jurusan Jungklang
+-6.30950	107.56828	14	School	Raudhatul Athfal Al Istiqomah	Kampung Sukamulya
+-6.30958	107.53490	10	Government office	Kantor Kecamatan Banyusari	Ktr. Camat Banyusari
+-6.30984	107.52159	21	Park	Kampung Bakan Kiara	Dusun Bakankiara Gembongan Banyusari
+-6.30991	107.56660	31	Park	Lapangan Balai Desa, Jayamukti	Karawang
+-6.31024	107.56624	46	Other places	Yayasan Al - Istiqomah Jayamukti	Kp. Mekarsari RT 001 RW 005 Desa Jayamukti Kecamaatan Banyus
+-6.31062	107.58382	27	Hospital	Balai Pengobatan Klinik Umum Citra Haikal Husada	Subang
+-6.31080	107.56960	49	Other places	Lapang Bola Srimukti Jayamukti	Jawa
+-6.31106	107.56772	45	Car and motorbike	Prio Ocho Bengkel Vespa dan Cat	Kp. Karajan 1 RT. 002/001. Kel. Jayamukti, Kec. Banyusari
+-6.31106	107.56772	45	Other places	RA Al Istiqomah Banyusari	Kp. Sukamulya Ds. Jayamukti
+-6.31131	107.56574	10	Minimarket	Jihan Gypsum	8f8c162061804a0
+-6.31139	107.53638	36	Other places	Ci Kalong (vattendrag i Indonesien, Jawa Barat, lat -6,31, long 107,54	Karawang
+-6.31140	107.55306	21	Mosque	Masjid Raudlatul Hidayah	Karawang
+-6.31185	107.56724	39	Shop	Amani butik	jln.cilamaya gempolhaji
+-6.31190	107.56741	6	Mosque	Masjid Jamie Al Husna	Jln Cilamaya Kp Gempol Haji. Ds Jayamukti. Kc Banyusari
+-6.31222	107.51610	42	Other places	Kali Pacing (vattendrag i Indonesien, Jawa Barat)	Karawang
+-6.31232	107.51603	51	Other places	SMK PGRI Jatisari	Jalan Raya Sukamaju - Jatisari Karawang
+-6.31290	107.58417	42	Restaurant	Mukbang	Dusun karang jaya RT02/11 Desa sukahaji
+-6.31313	107.50100	17	Restaurant	seblak Mamah Aphow	kalen jeruk
+-6.31414	107.53757	32	Other places	PAUD Assalafiyah	Ds. Pamekaran Kec. Banyusari
+-6.31428	107.56377	69	Other places	CV Putra Remaja Kimia	Jl. Raya Cilamaya
+-6.31481	107.58170	26	School	Miftahul Huda Bungur Gede	Subang
+-6.31501	107.59082	11	Shop	Ci Kuris	Subang
+-6.31530	107.57812	32	Other places	Perumahan Citra Maja Raya	jl.citra maja raya boulevard
+-6.31530	107.57812	38	Other places	BBS Pet Station	Jalan Taman Pahlawan 68
+-6.31554	107.56336	50	Beauty and barber	Ayank Salon	Jl. Raya Cilamaya
+-6.31595	107.56342	7	School	SDN Jayamukti	Jalan Raya Cimalaya-Pasar Gempol
+-6.31597	107.56307	-13	Gas station	Spbu 34-41330	Spbu Pertamina 34-41330, Jalan Raya Cilamaya, Cicinde Utara
+-6.31607	107.56291	43	Other places	Kantor kepala desa kendal jaya	Kendal jaya pedes karawang
+-6.31610	107.56540	41	Other places	Mesjid Jamie Al-Barkah Jayamukti	Jalan Kamp Krajan 1
+-6.31684	107.56259	35	Shop	PD Sinar Jaya Mukti	Jl. Raya Cilamaya
+-6.31686	107.56218	67	Other places	Percetakan CV. Chisella Offset	Jalan Raya Cimalaya-Pasar Gempol 1
+-6.31882	107.56166	36	Hotel	Sastra Vespa	Jl. Raya Cilamaya
+-6.31918	107.55943	29	Mosque	Masjid Nurul Iman	Jalan Pacilong Ujung 14, RT.5/RW.4
+-6.31934	107.55975	21	Shop	Ibonk Service Elektronik	Gg. Isah
+-6.32036	107.55689	36	School	Pos Paud Raudhatul Irfaan	Dusun Peundeuy, RT.02/RW.08
+-6.32064	107.56106	15	Car and motorbike	Sorum mobil Ajum AF motor	Cicinde Utara
+-6.32096	107.56155	52	Other places	ray clasic speed	jln cicinde utara
+-6.32125	107.56077	54	Other places	Percetakan Chisela	Jln. Raya Cilamaya, Cicinde Utara, Banyusari
+-6.32143	107.58079	27	Government office	TPU Bungurjaya	Kampung bungur jaya, RT.1 rw2
+-6.32153	107.56171	19	School	Yayasan Assa'diyah	Gg. Saren III No.Rt. 02/04
+-6.32156	107.56068	4	School	SMK jayabeka 03	Jl. Cilamaya, Kp. Krajan, Ds. Jatibaru - Jatiragas, Kec. Jat
+-6.32205	107.56069	24	Restaurant	Transit kuy	Sebrang SD
+-6.32217	107.55985	8	School	SDN Cicinde UTARA 03 Jl.DADUT -Cicinde	Jl.Dadut-Cicinde Utara kec.Banyusari kab.karawang
+-6.32274	107.55939	24	School	Sdn Cicinde Utara II	Karawang
+-6.32281	107.59194	42	Other places	Awim Hammock	Jl. Masjid Al-Fallah
+-6.32284	107.50032	33	Government office	Kantor Desa Sukamekar	Pacing Sukamekar
+-6.32286	107.55972	17	Health	Puskesmas Cicinde Banyusari	Karawang
+-6.32294	107.56012	14	Restaurant	Gurame Japan (Jalur Pantura)	Desa cicinde utara kecamatan banyusari kabupaten Karawang
+-6.32307	107.56015	12	Mosque	Masjid Jami Al-Ma'Waa	Desa
+-6.32314	107.56034	14	Shop	Pusat Gadai Indonesia - Banyusari	Kp. Cicinde III,Kel Cicinde Utara
+-6.32332	107.56019	20	Sport	Cicinde Futsal	Cicinde Utara
+-6.32343	107.56009	25	School	smansabanyusari	Jalan Raya Cikalong - Cilamaya Desa Cicinde Utara Kecamatan
+-6.32374	107.59147	18	Hospital	Klinik Haji Masitoh	Subang
+-6.32421	107.57568	56	Other places	Hidayat Farm	kp, Jl. Dadut, utara, Banyusari, Kabupaten Karawang, Jawa Ba
+-6.32442	107.55962	14	Restaurant	Ji COFFEE	Jalan Raya Cilamaya
+-6.32522	107.50575	10	Shop	Jasbicom	RT.01/RW.04
+-6.32540	107.57549	50	Other places	Israfood	Jawa
+-6.32554	107.55932	37	Shop	Matrial Putra Guna	Karawang
+-6.32566	107.55920	7	Shop	Toko Hasanah Cosmetik	Jl. Raya Cilamaya
+-6.32607	107.55891	18	Car and motorbike	Bengkel Loak Doyok Gempol Jayamukti	Jl. raya cilamaya, Jayamukti, Kec. Banyusari, Karawang, Jawa
+-6.32615	107.55882	26	Minimarket	Dapur Durian Rubi	Jalan Raya Cimalaya
+-6.32619	107.56118	6	Minimarket	Toko Ratna Jaya	Jl. Dadut, RT.02/RW.02
+-6.32670	107.56246	60	Other places	Ricky Shoot Cell	Jl. Dadut
+-6.32703	107.56001	37	Restaurant	Toko Maslahat	Cicinde Utara
+-6.32789	107.55722	16	Mosque	Masjid Jamie Assyuhada Cicinde Selatan	Karawang
+-6.32818	107.57184	19	Mosque	Masjid Jamie Al-Hikmah	Dusun Jl. Dadut, RT.02/RW.07
+-6.32876	107.55656	36	Other places	Klinik Nava Medika	Jalan Raya Cilamaya, Dusun Cicinde I A, RT.004/RW.01
+-6.32891	107.55657	48	Other places	Klinik Nava Cicinde	Hawara I No.17
+-6.32916	107.52486	39	Park	Kampung Sawah Baru	Dsn. Sawah Baru, RT.002/RW.008
+-6.32951	107.55762	31	Other places	Haikal Bordir karawang jabar	gang dusun bangsasuta
+-6.32980	107.52718	63	Other places	Pangkas rambut bewok	Unnamed Road
+-6.33056	107.50916	40	Other places	Kali Waru (vattendrag i Indonesien, Jawa Barat, lat -6,33, long 107,51	Karawang
+-6.33062	107.52546	27	Mosque	Mushola Burhanul Falah	Karawang
+-6.33088	107.52718	26	Mosque	Masjid Jami Al Qosim	Unnamed Road
+-6.33108	107.51517	31	Other places	Ilham Putra BirdFarm	Jln Telar Pacing Gg Mesjid Baeturohman
+-6.33135	107.55569	65	Other places	Anugrah Water	desa
+-6.33221	107.58595	22	Shop	Stokis Nasa T.2531 Subang	Desa.Tambakjati Kecamatan.Patokbeusi
+-6.33221	107.58595	25	Cafe	Bandar KOPI & Tembakau	Sukamantri Utara, Tambakjati, Kecamatan Patokbeusi
+-6.33256	107.51140	34	Shop	Mutiara Mobile	Jatiragas
+-6.33273	107.55509	28	Government office	Kantor Desa Cicinde Selatan	Jalan Raya Cimalaya
+-6.33317	107.50967	52	Other places	Puskesmas Pacing	Karawang
+-6.33321	107.50953	17	Government office	Balai Desa Pacing Kecamatan Jatisari Kabupaten Karawang Jabar	Karawang
+-6.33360	107.58389	21	Government office	Kantor Desa Tambakjati	Jalan Sukahaji
+-6.33368	107.53818	42	School	SMPIT Miftahul Jannah	Jatisari 1
+-6.33390	107.51058	34	Shop	Nabila aquatic	Karawang
+-6.33396	107.58511	8	School	SDN Jatiragas 1	Jl. Tegalkoneng 1
+-6.33490	107.55666	18	Government office	Cicinde Selatan Karawang Jawa Barat	Cicinde selatan
+-6.33533	107.55387	48	Other places	Pabrik Beras Suling Mas	Jalan Raya Jatiwangsi
+-6.33622	107.52794	28	Mosque	Masjid Jamie Darussalam	Karawang
+-6.33713	107.56793	37	Other places	Ci Tapen	Jawa
+-6.33736	107.51053	25	Mosque	Masjid Al Azhar Pacing Sukamekar Jatisari Karawang Jabar	Sukamekar
+-6.33806	107.55499	2	School	SDN Cicinde UTARA 03 Jl.DADUT -Cicinde	Jl.Dadut-Cicinde Utara kec.Banyusari kab.karawang
+-6.33889	107.55833	37	Other places	Ci Cinde	Jatisari
+-6.33902	107.54023	45	School	SDN Jatibaru 2	Dsn. Sawah Baru Ds. Jatibaru Kec. Jatisari
+-6.33903	107.55211	32	Church	Mathla'ul Huda	Jalan Raya Cikalong Cilamaya RT. 01 / RW. 05, Cicinde Selata
+-6.33970	107.55109	27	Shop	Anugrah Jaya Furniture	Jalan Raya Jatiwangsi
+-6.33980	107.52200	37	Other places	Ci Bango	Karawang
+-6.33996	107.51014	15	School	Smk Tri Mitra	Karawang
+-6.33996	107.51014	25	School	Sekolah Alam Sanggar Juang Indonesia	Karawang
+-6.33996	107.51014	51	Other places	Saung Ayam Hias Zhafran	Karawang
+-6.33996	107.51014	8	School	Penerimaan Murid Baru Nurhasanat	Cikalongsari, Kec. Jatisari, Kabupaten Karawang, Jawa Barat
+-6.34281	107.54106	25	Mosque	Musholla Al. Iklas (abah Ocid)	Karawang
+-6.34290	107.54201	7	Restaurant	Sate Maranggi Khas Plered Sari Rasa	Kp.Kepuh 2, RT.002/RW.003
+-6.34350	107.54153	14	Shop	Ruang Foto Studio	RUANG FOTO STUDIO,Gg langbong Jatibaru, Kec. Jatisari, Karaw
+-6.34434	107.54556	47	Other places	Pondok Pesantren Miftahul Jannah	Dsn.Karajan 2 Rt.01/Rw.02 Ds
+-6.34455	107.54706	45	Shop	A'f Laundry	Karawang
+-6.34467	107.54585	28	School	MTS Hidayatul Islamiyah Jatiragas	Karawang
+-6.34469	107.54504	29	Other places	SMK Jayabeka 03	Jalan Kepuh, Krajan Kaum, Jatibaru, Jatisari
+-6.34473	107.54731	3	Mosque	Masjid Besar Assalam Jatisari Karawang	Jalan Raya Jatisari Desa Mekarsari Kecamatan jatisari Kabupa
+-6.34494	107.54712	53	Other places	Aurum Garage Store	Jl. Raya Cilamaya Desa Jatiwangi
+-6.34560	107.54677	23	Restaurant	Baso Barokah	Jalan Raya Jatiwangsi
+-6.34636	107.51147	59	Other places	Kedai hariwang	Pacing Sukamekar
+-6.34646	107.54665	37	Other places	Kencana Ungu, Jatibaru Jatisari Karawang	Jln. Cilamaya, Jatibaru, Jawa Barat
+-6.34660	107.54663	44	Cafe	Es kelapa Barokah Sabar Menanti	Karawang
+-6.34674	107.54997	30	Other places	Darov area	Bambu Raki
+-6.34712	107.54642	14	Shop	Pusat Gadai Indonesia - Desa Jatibaru	Jl. Raya Cilamaya Desa Jatibaru
+-6.34733	107.54642	4	Shop	MW Cell Jatiragas	Jl. Cilamaya Cikampek No.7
+-6.34772	107.51192	20	School	SD Negeri Telarsari	Karawang
+-6.34847	107.54630	15	Restaurant	Pasar jati ragas	Jalan Raya Cikalong
+-6.34864	107.55197	13	Government office	Kantor Desa Jatiwangi	Jatisari
+-6.34889	107.54573	13	Hospital	Klinik Umum Dr. Hodijatussolihah	Jl. Cilamaya Cikampek No.9
+-6.34890	107.51249	73	Car and motorbike	Body repaint car	dukuh salam
+-6.34920	107.54882	27	Shop	Agency Center Cikampek	KRAJAN I DESA JATIWANGI RT002/RW001
+-6.34958	107.54425	14	School	SD Negeri Jati Ragas	Jalan Raya Cilamaya
+-6.34988	107.54552	29	School	Sdn Jatiragas II	Jatisari
+-6.35168	107.54475	15	Mosque	Mushola Al Istiqomah Jatiragas	Jatiragas,jatisari,karawang
+-6.35175	107.55549	40	Travel	Al Fatih Tour & Travel	Kp.bambu h amin.ds.jatiwangi.kec.jatisari.kab.karawang
+-6.35190	107.54037	1	School	Ponpes Al Qur'an Nurhasanat	Kp. Qatar RT 004/004 Desa Jatiragas - Jatisari
+-6.35190	107.54037	30	Other places	Mutiara Mobile	JL. Pacing Jatiragas
+-6.35249	107.57211	26	Shop	Distributor Gamis Branded Ciampel Karawang	Kel. Plawad Rt. 06 / Rw. 02 No. 15
+-6.35258	107.54472	59	Other places	Al Zaidani	Jl. Cilamaya Cikampek No.73
+-6.35297	107.54455	34	Shop	Galeri Fatimah	Jalan Raya Cimalaya-Jatiragas
+-6.35306	107.59091	18	Church	Yayasan Putera Galunggung	Unnamed Road
+-6.35604	107.57184	27	Restaurant	WARJO 24	Jl. SMP Negeri Kp. Sukagenah No.2, Jatiragas Hilir, Kec. Pat
+-6.35660	107.54331	27	School	SD Negeri Jati Ragas	Jalan Raya Cilamaya
+-6.35676	107.57137	54	Other places	Jatipusaka Creative	Dsn.Sukagenah, Ds.Jatiragas Hilir, Kec.Patokbeusi, Kab.Suban
+-6.35683	107.54323	7	Shop	Toko Kulit Garut Akbar	Jl. Cilamaya Cikampek No.17
+-6.35683	107.54339	10	School	Pondok Pesantren Miftahul Huda Jatiragas	Jalan Raya Cilamaya 20
+-6.35687	107.57282	28	Cafe	Jejak Patuangan	Unnamed Road
+-6.35695	107.57145	41	Other places	AULIA SOUND System	Dusun Sukagenah RT.02 RW.01 Desa Jatiragashilir Kec Patokbeu
+-6.35703	107.57239	35	Sport	Lapang Bola FC. Walet	kp.sukagenah-desa.jatiragas hilir-kec.patokbeusi
+-6.35745	107.54299	52	Other places	Aliya Asri Residence	Jl.Raya Pantura Desa Balonggandu, Kec. Jatisari, Kab. karawa
+-6.35911	107.53908	5	Restaurant	Bubur Ayam Perwira	01
+-6.35928	107.56316	3	School	SDN Jatimulya	Jalan Krajan 31
+-6.35985	107.54035	8	Shop	Khimar Haseena	perum An Nur Blok 10. No 3
+-6.35998	107.58572	10	Shop	Afaey Screen Printing	Subang
+-6.36005	107.52282	32	Other places	Griya Mekar Indah Karawang	Pangulah Utara, Kec. Kotabaru, Kabupaten Karawang, Jawa Bara
+-6.36005	107.52282	40	Other places	Villa Kencana Karawang	Karawang
+-6.36013	107.54012	36	Other places	SMP SMA Alquran Nurhasanat	JL. Cikalongsari Cilamaya
+-6.36013	107.54125	61	Other places	Gudang BULOG Jatiragas	Jl. Raya Cilamaya Raya Cikalong Sari
+-6.36101	107.54061	14	Hospital	Klinik Dira Husada	Jl. Cilamaya Cikampek No.40
+-6.36141	107.58483	8	School	PAUD Al Izzah	Jl. Kp. Cibanteng
+-6.36153	107.58447	38	Shop	Mizu tirta	Jl. Kp. Cibanteng No.07, RT._12/RW._05
+-6.36192	107.54001	14	Shop	Pusat Gadai Indonesia - Desa Cikalongsari	Jl. Cilamaya RT/RW 004/001,Desa Cikalongsari
+-6.36193	107.53831	62	Other places	Saung Mabes BRC 96 FC	Dusun Raya Cikalong Sari No.01, RT.02/RW.02
+-6.36208	107.53966	2	Mosque	Masjid Jamie Al-Barkah	Jl. Cilamaya Cikampek No.30
+-6.36214	107.58493	22	School	Pondok pesantren Al Huda Bani Syamsuddin Pungangan	Subang
+-6.36214	107.58493	53	Other places	WARJO 24	Jl. SMP Negeri Kp. Sukagenah No.2, Jatiragas Hilir, Kec. Pat
+-6.36215	107.58492	32	Other places	Dusun Bakankiara	Dusun Bakankiara, desa Rancabango, kec. Patokbeusi
+-6.36215	107.58492	38	Other places	Sharingan fan	Subang
+-6.36215	107.58492	41	Other places	AULIA SOUND System	Dusun Sukagenah RT.02 RW.01 Desa Jatiragashilir Kec Patokbeu
+-6.36215	107.58492	49	Other places	RM.KATINEUNG ibu haji	Ds tanjung rasa kec patok beusi kab subang prop jawa barat
+-6.36215	107.58492	50	Other places	Rizal Clean Laundry	Jalan Raya Ciberes 12
+-6.36227	107.54424	22	Government office	Cikalong Sari, Jatisari, Karawang Jawa Barat	jln raya cikalong sari jatisari
+-6.36227	107.54424	27	Health	Klinik shofiya medika	DSN CIKALONG 02 DESA CIKALONGSARI KECAMATAN JATISARI KABUPAT
+-6.36227	107.54424	34	Other places	مدرسة الهداية الاسلامية الشافعية	Jl. Cikalongsari - Cilamaya, Desa Jatibaru, Kecamatan Jatisa
+-6.36227	107.54424	35	Car and motorbike	Nina Yamaha Motor karawang,Bekasi,Subang	Cikalongsari
+-6.36227	107.54424	40	School	Pon-Pes Al Qur'an Nurhasanat	Karawang
+-6.36229	107.53962	47	Car and motorbike	Rayip Marketing Yamaha	CIKALONGSARI
+-6.36229	107.53962	6	Car and motorbike	Dealer Honda markoni motor-cikalong	Raya Cikalong Sari, Cikalongsari, Kec. Jatisari, Karawang, J
+-6.36229	107.53962	70	Other places	Beomotor	Cikalongsari
+-6.36229	107.53962	71	Car and motorbike	Puteri Yamaha	cikalonggsari
+-6.36244	107.53950	58	Other places	BC HNI Cikampek	Desa cikalongsari dusun 1 RT 04 RW 02 Kec Jatisari kab Karaw
+-6.36298	107.53889	-11	Indomaret	Indomart Cikalong Sari	Jalan Raya Cilamaya
+-6.36324	107.53915	83	ATM	Bri Unit Cikalongsari	Jalan Raya Cilamaya
+-6.36332	107.53870	14	Restaurant	Rumah Makan Nur Umi	Jalan Cilamaya
+-6.36349	107.53751	47	Beauty and barber	Amir Salon	Jl. Raya Cikalong Cilamaya No.2
+-6.36352	107.53870	19	Restaurant	Toko Hade	Karawang
+-6.36357	107.53725	7	Hospital	RS Sentral Medika	Jl. Nasional 1 No.42
+-6.36359	107.53856	34	Other places	Martabak BLACK MOON Cikalongsari	Karawang
+-6.36363	107.53906	-23	Alfamart	Alfamart Cikalongsari	Jl. Pantura, RT.01/RW.01
+-6.36373	107.53866	41	Other places	Simpang tiga Pantura - Cilamaya	Karawang
+-6.36375	107.52966	29	Restaurant	Warung Sosis Si Besar Al Hikmah	Sukamaju I, RT.001/RW.002
+-6.36384	107.53741	11	Hospital	Centra Medica Hospital	Karawang
+-6.36410	107.53951	2	Shop	Toko Star Led	Jl. Nasional 1, RT.:03 RW:05
+-6.36414	107.53919	37	Cafe	Simple Coffee and Donuts	Karawang
+-6.36441	107.53465	32	Other places	Plumpang Raya Anugrah	Jl. Raya Pangulah No.106
+-6.36450	107.53423	35	Restaurant	Warung Nasi Ibu Neneng	Karawang
+-6.36451	107.53957	28	Car and motorbike	PT Markoni Mandiri Perkasa	Cikalongsari
+-6.36476	107.53899	16	Restaurant	Cirejag Cikalong sari KARAWANG	cirejag
+-6.36478	107.52926	6	School	SDN 2 Jatisari	Jl. Raya Pangulah No.2
+-6.36490	107.53928	5	Car and motorbike	Dealer Honda markoni motor-cikalong	Raya Cikalong Sari, Cikalongsari, Kec. Jatisari, Karawang, J
+-6.36491	107.52967	-20	Alfamart	Alfamart	Jl. Pantura Jl. Dusun Sukamaju, RT.002/RW.001
+-6.36522	107.53027	13	School	SMP Negeri 1 Jatisari	Jl. Raya Jatisari No.RT. 02 1
+-6.36522	107.53197	-5	Rest area	Rest Area KM 19 Tol Cikampek	Cikampek
+-6.36528	107.52838	47	Other places	Pesantren Nurul Huda	Jl. Raya Pangulah No.2
+-6.36534	107.53107	48	Other places	SMKN 1 Jatisari	Jl. Raya Jatisari No.120
+-6.36539	107.53400	21	Beach	PirGas @ Pipir Ragasi City	Cikalong
+-6.36549	107.52817	42	Sport	CV. JCM	Kaliasin Pangulah Utara
+-6.36549	107.52817	54	Other places	Entog Jebug Sejahtera	Kp jebug 1
+-6.36549	107.53011	-2	Gas station	SPBU Jatisari	Kab. Karawang
+-6.36553	107.53201	-22	Gas station	Rosalia Gas Station	Jl. Pantura No.106
+-6.36565	107.53172	60	Other places	Agen ROSALIA Jatisari	Karawang
+-6.36567	107.55076	46	Other places	PT Associated British Budi	Jalan Raya Jatisari 3
+-6.36571	107.52937	27	School	SMK PGRI Jatisari	Jl. Nasional 1
+-6.36574	107.52664	-8	Gas station	@SPBU Cassandra Cirebon	Jalan Ir Sutami
+-6.36578	107.53167	-11	Gas station	SPBU 'kasandra - luragung jaya' - cikalong	Barubuggg
+-6.36595	107.54105	4	Minimarket	Kios Tape Sonia Jaya	Jl. Nasional 1
+-6.36607	107.54155	14	Mosque	Masjid Jamie Alfurqon	Raya Cikalong Sari 1 desa cikalong03, Rt02, RW.05
+-6.36611	107.54027	16	Restaurant	Cirejag Cikalong sari KARAWANG	cirejag
+-6.36680	107.52982	28	Other places	Sman 1 Jatisari	JL. RAYA JATISARI
+-6.36685	107.52673	5	School	SDIT Mentari Ilmu Jatisari	Jl. Mentari Ilmu
+-6.36699	107.53785	44	Shop	Wulan Store Cirejag	Karawang
+-6.36702	107.50677	30	Government office	Kantor Desa Kalijati	Jalan Krajan 1, RT. 01 RW. 02, Desa Kalijati, Jatisari
+-6.36759	107.53337	29	Hospital	Klinik Medika Alkausar	Jalan Raya Cikalong Sari 2
+-6.36806	107.52406	18	Park	Pantura Jatisari Subang	Karawang
+-6.36806	107.54361	36	Other places	Ci Pasanggrahan (vattendrag)	Karawang
+-6.36827	107.54013	18	Government office	Kantor Desa Cirejag	Karawang
+-6.36827	107.54535	17	Restaurant	RM Mitra Sari	Jl.raya cikalongsari
+-6.36838	107.53992	27	School	SDN Cirejag I	cirejag
+-6.36839	107.54559	19	Mosque	Masjid Jamie Darussalam	Raya Cikalong Sari No.3
+-6.36849	107.54581	45	Car and motorbike	Showroom Gaul Motor	Raya Cikalong Sari
+-6.36861	107.51972	37	Other places	Kali Waru (vattendrag i Indonesien, Jawa Barat, lat -6,37, long 107,52	Karawang
+-6.36948	107.52393	37	Shop	Mariana Goldfish	Jl. Raya Cikalong Cilamaya
+-6.36972	107.52824	11	School	Pondok Pesantren Nurul Huda	Jln. Raya Pantura, Desa. Jatisari Kec. Jatisari
+-6.36973	107.52824	28	School	Sanggar Juang Indonesia	Kp. Pulogebang - Barugbug, Kecamatan Jatisari
+-6.36973	107.52824	39	Health	Puskesmas Jati Sari	Puskesmas Jatisari
+-6.36973	107.52824	47	Car and motorbike	Elfayyad cars prosyariah	jatisari
+-6.36973	107.52824	49	Travel	Jembatan Pelangi Engkong Siroj	Karawang
+-6.36977	107.52290	33	Restaurant	Warung Pecel Lele Uje	Karawang
+-6.36984	107.50862	32	Other places	Dewi Music Studio	Karawang
+-6.36987	107.52327	47	Other places	SMPIT Mentari Ilmu Jatisari	Karawang
+-6.37005	107.52261	26	Shop	Karuhun Cell	Gg. Mustofa No.8
+-6.37008	107.56028	22	Shop	Dinasti Rambon Patokbeusi	Dinasti Rambon Patokbeusi
+-6.37015	107.52314	4	Hospital	Rumah Sakit Umum Daerah Jatisari	Jl. Raya Jatisari No.3
+-6.37028	107.52131	21	Cafe	Kafa Net	Gg. M Rosid
+-6.37038	107.50800	15	Hotel	Kp.krajan 11 Kalijati Kec.jatisari	Kp.krajan 11 Ds.kalijati Kec.jatisari
+-6.37044	107.52244	39	Other places	RSU Puri Asih Jatisari	Jalan Raya Jatisari 3
+-6.37044	107.52244	52	Other places	Mandiri Utama Finance	Jl. Raya Jatisari Kp. Kertamulya, Desa, RT.001/RW.002, Balon
+-6.37059	107.52336	0	Hospital	RSUD Jatisari	Jalan Raya Jatisari 3
+-6.37066	107.55152	37	Restaurant	Pecel Lele Soto Ayam	AH2
+-6.37075	107.54143	71	Other places	Taman Sarasa Jadi Baraya	Unnamed Road
+-6.37089	107.55367	18	Restaurant	PT Budi Makmur Perkasa	Subang
+-6.37090	107.52187	44	Other places	Mtsn 2 Karawang	Cikampek-Bts. Subang/Karawang
+-6.37112	107.52192	19	Bank	Bank BRI UNIT Jatisari	Jl. Raya Jatisari
+-6.37132	107.52230	32	Other places	Yayasan Pondok Pesantren Al-Ihsan Nur Zaman	Kp.Cikalong 3 Rt.01 Rw.05 Ds.Cikalong Sari Kec. Jatisari Kab
+-6.37135	107.52209	2	Health	Puskesmas Jatisari	Jalan Raya Jati Sari 3
+-6.37163	107.52173	18	Hospital	Klinik Dr. Irma N Ichsan	Cikampek-Bts. Subang/Karawang
+-6.37166	107.52155	55	Other places	Pegadaian UPC Jatisari	l. Raya Jatisari, Kp. Krajan, RT. 3/1, Mekarsari Jatisari, C
+-6.37168	107.52145	22	School	Yayasan Al-Arief	Jl. Raya Jatisari No.181 Ds, RT.01/RW.03
+-6.37181	107.52089	15	Mosque	Masjid As Salam Jatisari	Jl Raya Jatisari Mekarsari Kec. Jatisari Karawang
+-6.37183	107.52176	31	School	TK Sejahtera	Jl. Raya Jatisari
+-6.37185	107.52157	2	Restaurant	Pizza Raos Jatisari	No.01, Jl. Raya Jatisari
+-6.37188	107.52206	12	Government office	Kantor Kecamatan Jatisari	Jl. Raya Pangulah No.54
+-6.37189	107.52102	5	Hospital	Puri Asih Hospital	Jl. Raya Jatisari No.03
+-6.37189	107.55985	70	Other places	Budidaya Rambon Rumahan	Unnamed Road
+-6.37192	107.55469	53	Other places	PT Rose Brand	Jalan Raya Cibanggala
+-6.37197	107.57635	96	ATM	Agen Mandiri Rafa Cell	Dsn. Cimahi RT 30/10
+-6.37199	107.52118	16	Government office	Jembatan Timbang Balong Gandu Cikampek	Karawang
+-6.37203	107.52124	-18	Indomaret	Indomaret Jatisari	Jl. Pantura No.2009
+-6.37208	107.52129	9	Pharmacy	Klinik Jatisari	Jl. Raya Jatisari No.6
+-6.37211	107.52129	25	Restaurant	Mie Ayam Bandung Jatisari	Cikampek-Bts. Subang/Karawang
+-6.37212	107.52125	24	Hospital	Rumah Bersalin Sayang Bunda	Jalan Raya
+-6.37215	107.52031	14	Shop	Pusat Gadai Indonesia - Jatisari	Jl. Raya Jatisari Desa Mekarsari
+-6.37216	107.51900	28	Restaurant	Bubur Aiko Jatisari Bakan ngantay	JGH9+4HXJalan, Jl. Bakan Ngantay
+-6.37221	107.52048	20	Shop	Fania Gumilar Cell	Pasar Jatisari No.153
+-6.37221	107.52048	22	Shop	Dian Gumilar Cell	Depan Pasar Jatisari No. 153
+-6.37222	107.52046	10	Shop	Pasar Jatisari	Cikampek-Bts. Subang/Karawang
+-6.37226	107.52042	-17	Alfamart	Alfamart	Jl. Raya Jatisari, RT.002/RW.01
+-6.37234	107.51890	48	Beauty and barber	Zalfa parfum	Jl. Bakan Ngantay No.36
+-6.37256	107.52042	46	Shop	Nicehole	Krajan Pasar No.54 RT/RW 001/001
+-6.37269	107.55732	51	Other places	Cafe Maharani	Jl. Nasional 1
+-6.37287	107.55806	-4	Alfamart	Alfamart	Jalan Lanbow Sentul Simpang 21
+-6.37292	107.52181	24	School	Ponpes Al Wafaa Bi'ahdih - Jatisari	Bakansewi - Jatisari
+-6.37314	107.51766	30	Shop	Warung irsad	Jl. Raya Jatisari No.4
+-6.37323	107.51834	15	Bank	Bank Mandiri Kcp Jatisari	Jl. Raya Jatisari
+-6.37329	107.55902	26	Shop	Tanjung karang Celluler	Unnamed Road
+-6.37331	107.51776	38	Other places	MBun Haikal Nasaku	kua Jatisari
+-6.37347	107.51836	10	Government office	Kantor Urusan Agama Jatisari	Jl. Raya Jatisari No.111
+-6.37388	107.51831	48	Other places	Kampung Kaumtua	Cikampek-Bts. Subang/Karawang
+-6.37435	107.56221	44	Restaurant	Rumah Makan Ayam Goreng Saung Pedesaan 2	Subang
+-6.37442	107.56242	14	Mosque	Masjid Al Fallah, Prapatan, Patok Beusi, Subang	Subang
+-6.37445	107.56161	-12	Alfamart	Alfamart Parapatan	Subang
+-6.37447	107.56159	-13	Alfamart	Alfamart Patok Beusi 3	Jl. Prapatan Kondang
+-6.37453	107.56183	31	Restaurant	Mie Ayam Baso Mas Panjul	Subang
+-6.37455	107.55813	31	Shop	Mega Bekasi Hypermall	Jl. Ahmad Yani
+-6.37457	107.56796	25	Restaurant	RM Luwes	Subang
+-6.37459	107.56403	58	Other places	Cafe Tiara Nada	Jl. Prapatan Kondang
+-6.37470	107.51713	37	Other places	STO Telkom Jatisari	Jl. Raya Jatisari
+-6.37470	107.56367	39	Cafe	Cafe Intan	Jl. Prapatan Kondang
+-6.37471	107.56217	0	Indomaret	Indomaret Tanjungrasa	8f8c16220b98091
+-6.37476	107.56275	28	Restaurant	Rumah Makan Sederhana	Subang
+-6.37477	107.56251	30	Restaurant	Rm. Bu Haji Ida (Raja Sop Dan Soto)	Subang
+-6.37479	107.51505	32	Cafe	Pemancingan Star One H. Santo	Karawang
+-6.37479	107.56567	10	Cafe	Cafe Bulan	Jl. Prapatan Kondang
+-6.37483	107.56914	1	Gas station	Spbu bapak anis	Jl. Sarengsen, Kalisumber
+-6.37490	107.58628	0	School	SMK Negeri 1 Patokbeusi	Jl. Rawagebang No.2, RT.11/RW.03
+-6.37492	107.56210	2	Gas station	Pom bensin mini	Jl. Cilamya, kp jaya mukti
+-6.37494	107.58238	33	Government office	Kelurahan Desa Ciberes	Ciberes, Patokbeusi
+-6.37499	107.57030	24	Restaurant	Ikan cumi	Jl. Prapatan Kondang No.6500
+-6.37500	107.57210	19	Restaurant	Warung Jawa Timur	Subang
+-6.37502	107.57030	24	Restaurant	Etong Bakar Pak Kumis	Jl. Prapatan Kondang No.6500
+-6.37513	107.56705	27	Restaurant	Rumah Makan Dora 99	Subang
+-6.37515	107.57610	5	Travel	Rm.Wijaya Saputra	Ciberes,Patokbeusi
+-6.37516	107.57263	30	Restaurant	Rm. Jawa Timur	Dhevira net, Jl. Raya,Patok Besi,Subang
+-6.37525	107.57440	50	Other places	Azzam safety	Jalan Raya Cibanggala 32
+-6.37539	107.57494	22	Bank	Bank BRI UNIT Ciberes	Jl. Raya Cibanggala No.17, RT.29/RW.10
+-6.37540	107.51657	33	Restaurant	RM Sinar Minang	Karawang
+-6.37545	107.57234	20	Restaurant	Tutut Soding	Subang
+-6.37548	107.57502	14	Alfamart	Alfamart	Kp.Cibanggala, RT.029/RW.010
+-6.37548	107.57679	38	Restaurant	RM Niki Prasmanan	Jl. Raya,Patok Besi,Subang
+-6.37555	107.57597	6	Travel	Rm.Wijaya Saputra	Ciberes,Patokbeusi
+-6.37564	107.50906	26	Government office	BBPOPT (Balai Besar Peramalan Organisme Pengganggu Tanaman) Karawang	Jl. Raya Jati Sari
+-6.37565	107.50915	34	Mosque	Masjid At Taubah	Karawang
+-6.37566	107.56848	62	Other places	Rumah Bah Sobleng	Subang
+-6.37568	107.57555	15	Restaurant	Rumah Makan Jawa Timur	Jalan Raya Pantura 24
+-6.37584	107.58305	16	Shop	Kali Sumer	Subang
+-6.37595	107.57925	25	Restaurant	RM Mustika	Subang
+-6.37603	107.50886	15	Hotel	Kp.krajan 11 Kalijati Kec.jatisari	Kp.krajan 11 Ds.kalijati Kec.jatisari
+-6.37611	107.56271	33	Shop	Toko Sanjaya Albasiyah	Subang
+-6.37621	107.52707	39	Other places	Bakan Sewi, Jatisari , Karawang	Karawang
+-6.37627	107.58189	57	Other places	mastaka barbershop ciberes	Subang
+-6.37629	107.57818	21	Sport	Gor Sd Ampera	Jl. Pantura
+-6.37636	107.58598	5	School	SMAN 1 Patokbeusi	Rawa gebang No.km 01
+-6.37639	107.57893	25	Restaurant	Rumah Makan Tampomas Baru	Jalan Raya Cibanggala
+-6.37662	107.57977	23	Restaurant	Rumah Makan NIKI	Jl Raya No.23-24
+-6.37675	107.58074	3	Mosque	At-Taufiq Mosque	Jl. Raya,Patok Besi,Subang
+-6.37699	107.58493	13	Government office	Kantor Kecamatan Patokbeusi	Subang
+-6.37709	107.58581	17	Government office	KUA Kecamatan Patokbeusi	Subang
+-6.37711	107.56215	28	Other places	SMPN 4 Patokbeusi	Subang
+-6.37717	107.58220	33	Shop	Toko Sepeda Bekas dan Suku Cadang	Unnamed Road
+-6.37722	107.56306	37	Other places	Ci Awi (vattendrag i Indonesien, Jawa Barat, lat -6,38, long 107,56)	Subang
+-6.37726	107.58517	30	Other places	Polsek Patokbeusi	Jalan Raya Cibeureum No.12
+-6.37729	107.58588	6	School	SMK Annahla Ciasem	Subang
+-6.37732	107.58582	1	Hospital	Klinik Pratama Rawat Inap Puri Kasih	Jl. Rawagebang No.7
+-6.37751	107.51323	3	Car and motorbike	JGMotor	Jalan Raya Pantura Gang Pirgas 6
+-6.37761	107.51491	50	Car and motorbike	DLAAJ Balonggandu Timbangan Mobil	Cikampek-Bts. Subang/Karawang
+-6.37772	107.51449	16	Government office	Jembatan Timbang Balong Gandu Cikampek	Karawang
+-6.37777	107.56126	7	Hotel	Penginapan Meri	Jl. Tj. Sari
+-6.37804	107.51182	63	Other places	Sarasona Electone	Jln. jatisari, kertasari desa No.02/05
+-6.37818	107.51361	25	Minimarket	Warung CSP	Jl. Raya Jatisari No.4
+-6.37842	107.51884	11	Sport	Gor Tirta Kencana	JL. Cikampek kalen sinem desa situdam kec. jatisari
+-6.37842	107.58868	29	School	SD Negeri Karya Mekar	Raya Cibanggala - Patokbeusi
+-6.37873	107.58915	53	Other places	Zebe Beton	Jln. Raya Sukamandi Kp. Kali Sumber RT 14 RW 05 Desa Ciberes
+-6.37921	107.59189	45	Other places	Azzam safety	Jalan Raya Cibanggala 32
+-6.37925	107.59041	38	School	Yayasan Alamul Huda Ar Rohim (ALHUR)	Jl. Raya No.2
+-6.37925	107.59190	15	School	SMK Al-Intisab	Jl. Raya,Patok Besi,Subang No.20
+-6.37928	107.57250	39	Other places	BRI Ciberes	Jalan Raya Cibanggala
+-6.37932	107.59245	30	Other places	Puskesmas Patokbeusi	puskesmas patokbeusi
+-6.37947	107.59750	19	Mosque	Masjid Nurul Yaqin	Patokbeusi, Subang
+-6.37966	107.51273	5	Restaurant	Warung Semeru Masakan Khas Jawa	Jl. Raya Jatisari No.4
+-6.37972	107.59398	25	Restaurant	Rumah Makan Sambel Ijo 2	Jalan Raya Cibanggala
+-6.37982	107.59262	8	Gas station	Pertamina Gas Station	Jl. Raya,Patok Besi,Subang
+-6.38003	107.59513	14	Restaurant	Baso Soto Amanda	Subang
+-6.38011	107.59264	-11	Gas station	SPBU 34-41214 Subang	Subang
+-6.38013	107.59254	13	Mosque	Masjid jami' Al Barokah Ciberes Patobeusi Subang	Sarengseng
+-6.38031	107.50874	25	School	SDN Balonggandu I	Karawang
+-6.38044	107.51169	-16	Alfamart	Alfamart Balonggandu	Jl. Raya Jatisari, RT.02/RW.03
+-6.38047	107.51109	40	Other places	Polsek Jatisari	Jl. Raya Jatisari
+-6.38047	107.58871	65	Car and motorbike	Mega Jaya Motor. CV	Jalan Raya Pantura
+-6.38052	107.59745	20	Mosque	Masjid Jami Baitul Mutawadhi'in	Kp. Bugel Ds Pringkasap Kec. Pabuaran
+-6.38060	107.51067	50	Other places	Denis P Yasahardja	Balonggandu
+-6.38067	107.59602	14	Restaurant	Gurame Cobek	Subang
+-6.38069	107.53062	64	Health	Rumah Sehat Naura Health	Jalan pintu air situdam 35 Bakanpanjang rt 004/006
+-6.38082	107.59595	5	Restaurant	RM. Hilda	Kp. Kalisumber
+-6.38097	107.50920	26	Government office	Sedot wc/mampet 085781506110	jl fly over cikampek
+-6.38129	107.56876	46	Other places	Gudang yohana sofa	Jl. Tj. Sari
+-6.38149	107.59545	28	Other places	Pt.matsuoka Industries Indonesia	Jl Kali Sumber KM 117,7 Ciberes. Subang. Jawa Barat
+-6.38151	107.50508	41	Other places	R&d Syngenta Cikampek Field Station	Desa Balonggandu Jatisari
+-6.38168	107.51154	34	Other places	Western Union	Jl Raya Jatisari No 15 Jatisari
+-6.38177	107.50925	7	Restaurant	RM Sambel Ijo	Jl. Pantura No.1933
+-6.38195	107.50922	18	Restaurant	Rumah Makan Pedas 3	Jl. Raya Pantura balonggandu, Rt02/Rw02, no.16 Ds
+-6.38228	107.50925	17	Government office	Desa Telarsari	Karawang
+-6.38232	107.51337	51	Other places	Perumahan Grand Arwiga Permai	Pangulah selatan,kotabaru 41374
+-6.38314	107.50842	52	Other places	Mandiri Utama Finance	Jl. Raya Jatisari Kp. Kertamulya, Desa, RT.001/RW.002, Balon
+-6.38402	107.51073	51	Other places	Jasa Pengaspalan/ Cor Beton Dll	Balong gandu
+-6.38405	107.50825	7	Restaurant	Warung Pedas 1 Rawit Hijau	Jalan Pantura No.1933 Pangulah Utara Kotabaru
+-6.38407	107.51189	51	Beauty and barber	DRW Skincare Karawang-Jawa Barat	Perum cikampek baru Jatisari balonggandu
+-6.38409	107.51385	29	School	SDN Balonggandu III	Karawang
+-6.38431	107.50847	2	Indomaret	Indomaret Balong Gandu	Cikampek-Bts. Subang/Karawang
+-6.38432	107.51207	8	Restaurant	Warung Maranggi Ma Acih	Kampung Babakan icom Rt 04/01 Dusun Kertamulya, Desa
+-6.38436	107.50834	-4	Gas station	Agen ROSIN Jatisari	Jalan Raya Kali Asin 81
+-6.38444	107.53200	27	Other places	SMP Negeri 2 Jatisari	Jalan Pacing Desa Sukamekar
+-6.38444	107.53200	6	Government office	Pemerintah Desa Situdam	Situdam
+-6.38473	107.50808	6	Restaurant	toko salik	Balonggandu
+-6.38480	107.53234	54	Other places	Pos Kp Kaliwaru	Karawang
+-6.38486	107.51102	56	Other places	Service AC Cool Jaya Teknik	perum bumi cikampek baru, Jl. Damar VIII bb5 No.18, RT.014/R
+-6.38493	107.59968	17	Hospital	Klinik Mitra Sehat	Jln Raya Pabuaran -cipeundeuy
+-6.38493	107.59968	40	Other places	PT Wijaya Karya Beton Subang	Jln Raya Pabuaran
+-6.38494	107.50928	38	Other places	Soemitro Finansial Services	Perumahan Grand Arwiga Permai 7
+-6.38512	107.50712	17	Government office	Balai Besar Peramalan Organisme Pengganggu Tumbuhan Jatisari Karawang	Karawang
+-6.38532	107.51655	53	Other places	Kios Binangkit Balonggandu	Jalan Balonggandu 3
+-6.38553	107.50691	46	Other places	Pusat Oleh2 Cikampek	Karawang
+-6.38559	107.50990	27	Cafe	TKJ25 Cybernet	Jl. Perum Cikampek Baru No.34 BLok AA2, RT.014/RW.007
+-6.38565	107.51212	53	Other places	Pkbm Harapan Bangsa	Karawang
+-6.38570	107.51154	10	Shop	Nafaa Shop	Blok 1 21, Jl. Perum Cikampek Baru No.2
+-6.38570	107.59904	42	Other places	Kantor Hukum Satya Eva Merdeka	DUSUN Jl. Raya Sarengseng - Patokbeusi,Subang No.MOR 106, RT
+-6.38574	107.51208	12	School	Gama Salemba Cikampek Baru	Jalan Perum Cikampek Baru 4
+-6.38574	107.51208	35	Other places	Rumahilmu.aisyah	Karawang
+-6.38588	107.50978	22	Cafe	Tukang Gass	Karawang
+-6.38588	107.51223	36	Restaurant	Kedai Difa	Perum, Jl. Buana Kotabaru Raya no7
+-6.38589	107.51237	44	Other places	Rumah Subsidi Aliya Asri Residence	Jalan Perumahan Cikampek Baru 1
+-6.38590	107.59876	43	Other places	Perumahan Griya Sarengseng Permai	perum griya permai sarengseng, Jl. Raya Sarengseng - Patokbe
+-6.38591	107.50648	21	Restaurant	Pusat Oleh2 Cikampek	Karawang
+-6.38619	107.51154	13	School	Tk Al Hanif	Perum Jl. Perum Cikampek Baru No.16-17 Blok A3, RT./RW/RW.01
+-6.38621	107.51710	25	Restaurant	Ayam Gerpek Balonggandu	Jl.Anang Sunarya Balonggandu Jatisari Karawang
+-6.38642	107.51002	19	Restaurant	Nagari's Pizza	Jl. Perum Cikampek Baru Jl. Mawar 2 No.k4 no 17
+-6.38645	107.50927	42	Shop	Adzkia Jaya	Jalan damar 7 Jl. Perum Cikampek Baru No.19 Blk bb3
+-6.38645	107.50931	18	Beauty and barber	Lyn Drw Skincare	Jl. Perum Cikampek Baru No.13 Blok B8
+-6.38651	107.51170	64	Other places	Bicik Sari	Perumahan Bumi Cikampek Baru 6
+-6.38670	107.50935	9	Shop	Konter Kios HA2	Perum Bumi Cikampek Baru No.16 Blok B.8 No
+-6.38679	107.51295	63	Other places	Agritand Farm	Karawang
+-6.38682	107.50580	17	School	SMK Global Marine Jatisari	Karawang
+-6.38739	107.50390	41	Other places	Komplek Pergudangan Bulog Pangulah Utara	Jl. Cikampek-Sukamandi
+-6.38759	107.51309	55	Other places	Capolaga Adventure Camp	Karawang
+-6.38777	107.51028	32	Beauty and barber	Duta Salon	Perum Bumi Cikampek Baru Blok B4 No
+-6.38779	107.50407	40	Minimarket	Kios Tape Indramayu	Jl. Nasional 1
+-6.38786	107.51007	6	School	PAUD Al-Hidayah	Jl. Pelangi
+-6.38800	107.59636	45	Other places	PT. Pungkook Indonesia One	Jalan Pabuaran
+-6.38802	107.51237	49	Other places	SD Negeri Balonggandu 2	BALONGGANDU,JATISARI
+-6.38821	107.51365	41	Shop	Fcn Go Drive	Jalan Perum Cikampek Baru 43
+-6.38825	107.51158	43	Shop	Tb. Cahaya Mutiara	Jl. Perum Cikampek Baru Blok 3, No. 17
+-6.38839	107.59078	31	Other places	Smk Minhajut Thalibin	Kp. Pungangan
+-6.38848	107.51192	28	Cafe	Sariwangi cafe resto and bakery	Stasiun Cikampek, Jalan Stasiun 155
+-6.38861	107.54469	27	Restaurant	Mie Bossman Purwakarta	Munjul
+-6.38884	107.50321	30	Restaurant	Kios Tape Sri Rahayu	jalan Raya pangulah
+-6.38912	107.51194	31	Other places	Agen Minyak Telon Bidara Jatisari - Karawang	Perumahan Bumi Cikampek Baru 31
+-6.38923	107.59669	28	Shop	Lukman Computer	Jl. Sukaresmi Pabuaran
+-6.38929	107.54095	59	Beauty and barber	Eghyta Beauty Studio	Bakan Asem 2 No.1
+-6.38935	107.51353	26	Government office	Sedot wc/mampet 085781506110	jl fly over cikampek
+-6.38968	107.50274	13	Shop	Kios Tape Jogja Wnsari Semin	Karawang
+-6.38968	107.50280	36	Other places	Dhuta Raya Residence	Jl. Raya Pangulah Utara, Kec. Kota Baru-Cikampek, Karawang
+-6.38981	107.50263	51	Other places	Perumahan Buana Kotabaru Raya	Jl. Raya Arteri, Pangulah kec. Kotabaru-Karawang
+-6.39026	107.50190	34	Restaurant	Samba Lado Ijau Masakan Padang	Karawang
+-6.39042	107.55978	37	Other places	Ci Banggala	Jawa
+-6.39073	107.51105	53	Other places	PSI DPC Jatisari	Perumahan Bumi Cikampek Baru B1/14
+-6.39087	107.56062	46	Restaurant	Mutasi koi	kaler, RT.006/RW.002
+-6.39094	107.50136	25	Travel	Pool Warga Baru	Stasiun Cikampek, Jalan Stasiun 155
+-6.39115	107.56162	19	Mosque	Masjid Jami Nurul Falah	Jalan Tanjung, Dusun Tanjung, Desa
+-6.39127	107.50751	46	Shop	AR Collection	Perumahan Pesona 2 Cikampek 12A
+-6.39132	107.50086	41	Clinic	Praktik Dokter Gigi Hj. Elah Nurlaela	Jl. Raya Pangulah
+-6.39133	107.50091	33	Other places	Sadjati Garden City 3	Desa Pangulah Utara Kotabaru Cikampek
+-6.39134	107.51158	38	Restaurant	Tamado Frozen Food	Bumi Cikampek Baru 3.4 No.19, RT./RW/RW.003/008
+-6.39136	107.50097	45	Other places	Griya Mutiara Indah	Pangulah Utara, Kotabaru
+-6.39139	107.50078	15	Restaurant	Nasi Uduk kuntilanak	Gang kaliasin
+-6.39155	107.50090	7	Car and motorbike	Bengkel Wira Prima Motor	Jl. Raya Pantura Kali Asin
+-6.39164	107.50076	33	Other places	PT Jaya Jasa Sarana	Jl. Pantura No.250
+-6.39170	107.54118	39	Cafe	Apur Camp	Unnamed Road
+-6.39188	107.50068	26	Restaurant	Rumah Makan Jatnika Maluyasari Masakan Padang	Karawang
+-6.39232	107.58543	57	Other places	Kirasun Farm	Blok Kirasun, Kp. Baru, Desa Pabuaran
+-6.39245	107.50018	38	Other places	Pt. Inprase Cikampek	Karawang
+-6.39362	107.53222	11	Shop	Ci Kalenkembang	Karawang
+-6.39411	107.59293	34	Sport	Yudan Futsal	Subang
+-6.39441	107.53085	9	Government office	Pemerintah Desa Situdam	Situdam
+-6.39606	107.59217	43	Other places	Pemancingan Bapak	Subang
+-6.39635	107.50584	18	Restaurant	Warung Teh Nuy pury	��
+-6.39654	107.50571	36	Other places	Perum Puri Regency	Jalan Raya Pangulah-Balonggandu
+-6.39667	107.59112	12	Shop	Ci Serengseng	Subang
+-6.39683	107.50435	31	Hotel	Perumahan Puri Regency	Karawang
+-6.39731	107.59222	24	Restaurant	Pemancingan H. Romli	Subang
+-6.39733	107.50203	9	Shop	Selvia Collection Boutique	Perum Mutiara Village Blok K3 no 10-11
+-6.39767	107.50174	62	Other places	Perum Mutiara Village Blok K2 No. 3	Perum Mutiara Village
+-6.39871	107.52881	56	Other places	Barugbug DAM	Unnamed Road
+-6.39890	107.52842	35	Other places	Bendungan Situdam	Unnamed Rd
+-6.39907	107.52972	21	Restaurant	Bubur Ayam Situdam	Karawang
+-6.39941	107.58932	27	Government office	Ds. Siluman - Kec. Pabuaran - Kab.Subang	Ds. Siluman Kec. Pabuaran
+-6.39941	107.58932	47	Other places	Desa.Siluman Kec.pabuaran Subang	Desa siluman kec.pabuaran
+-6.39948	107.52793	37	Cafe	Warmin	Karawang

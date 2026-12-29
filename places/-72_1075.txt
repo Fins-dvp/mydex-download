@@ -1,0 +1,647 @@
+-7.10011	107.55904	14	Shop	Ar razzaq Alumunium	Jl. Raya Pangalengan No.8
+-7.10043	107.58893	8	Bank	Bank Jabar Banten Kantor Cabang Pembantu Ciwidey	Jalan Raya Soreang-Ciwidey, Pasir Jambu
+-7.10046	107.55832	27	School	SDN Panghegar	Mande 01/04
+-7.10046	107.55919	14	School	Sekolah Menengah Pertama 1 Cimaung	Jalan Raya Pangalengan
+-7.10049	107.56012	39	Other places	Klinik Miracle Bidan Mega	Bandung
+-7.10053	107.55904	0	Indomaret	Indomaret Lamping	Jl. Raya Pangalengan
+-7.10054	107.55885	47	Other places	Klinik Dr. Isye Hendriyani Apotek Maruyung	Mande Jl. Maruyung No.01/04
+-7.10060	107.55884	22	Pharmacy	MARUYUNG Apotek & Praktek Dokter	Jalan Kampung Batureok 1
+-7.10061	107.54556	5	Cafe	Elco Factory	Kampung Madur, Blok Pilar, RT.01/RW.04
+-7.10092	107.54542	29	Car and motorbike	Cuci Motor Mobil Auto Genclang	Kp. Madur, RT.01/RW.04
+-7.10124	107.55885	40	Other places	sma_fibbis	cimaung
+-7.10131	107.59702	31	Other places	Sma Al-Falah Banjaran	JL. KACA-KACA DUA RT 03 RW 03 PASIRMULYA BANJARAN
+-7.10155	107.59188	31	Other places	MS-FORCE Machine	Jalan Gunung Puntang KM 29, Kebontunggul Rw 12
+-7.10160	107.58986	45	Other places	Kopi Sinar Puntang	Campakamulya kec.Cimaung
+-7.10160	107.58986	47	Other places	Cimaung farm	campakamulya, cimaung
+-7.10173	107.55894	31	Travel	Pool Arkan Abror Cs Trans	Jl Raya Pangalengan, Cipinang - cimaung
+-7.10175	107.58229	39	Other places	Gunung Puntang	Jalan Raya Pangalengan
+-7.10193	107.54264	7	School	MTs Al Madani Madur	Kp.Madur Tengah Desa No.001/005
+-7.10220	107.56113	28	Sport	Lapangan Sepak Bola Cipinang	Jl. Cipinang
+-7.10258	107.58370	72	Other places	Zalzian Sablon & Konfeksi	Jl. Campaka
+-7.10276	107.55899	44	Travel	Agen Bus Tea	Jl. Raya Pangalengan
+-7.10277	107.55896	40	Other places	Garasi Bus Harapan Putra	Desa Cipinang
+-7.10279	107.59264	8	Mosque	Masjid Al-Furqan Palalangon	Jl. Gn. Puntang Jl. Palalangon
+-7.10305	107.52111	44	Other places	Gunung Tanjaknangsi	Bandung
+-7.10315	107.59406	6	Cafe	Rumah Kopi Palalangon	Jl. Gn. Puntang Jl. Palalangon No.Kp, RT.02/RW.05
+-7.10345	107.59198	3	Cafe	Kopi Puntang Ecowisata	Jalan Gunung Puntang 66
+-7.10360	107.55853	27	Other places	Lion Parcel Pangalengan Cipinang	Jl. Raya Pangalengan
+-7.10411	107.55865	61	Other places	Bioskop Indonesia	Jalan Raya Pangalengan KM/26
+-7.10411	107.55866	15	School	MTs Al Fithri	Jl. Raya Pangalengan No.KM 26
+-7.10429	107.55850	45	Other places	Remdes Cipinang	Jalan Raya Pangalengan KM/26
+-7.10447	107.55872	31	Other places	Batureok Cipinang Indah	Jln. Kp. Batureok, Cimaung, Kec. Cimaung
+-7.10450	107.55819	28	Pharmacy	Apotek Prima Mandiri	Jl. Raya Pangalengan Kp. Babakan Desa No.KM.26, RT./RW/RW.00
+-7.10485	107.59869	16	Hotel	Sari Puntang	Jl.Raya puntang
+-7.10493	107.56087	-21	Gas station	Pertamini Ma Oom	Jalan Jl. Pieret
+-7.10517	107.56027	2	Hotel	Villa Callysta	Bandung
+-7.10520	107.55823	40	Other places	Kolam Renang Cimenteng	Bandung
+-7.10524	107.59275	8	Cafe	Sinar puntang coffee	Jl. Gn. Puntang No.RT.01, RW.10
+-7.10540	107.55695	49	Other places	Cinema 21 Bandung Indah Plaza	Jalan Merdeka
+-7.10548	107.55835	29	Shop	Terima Rongsok Segala Jenis	Jalan Raya Pangalengan 104
+-7.10555	107.59425	35	Shop	Piartozen Footwear	Jl. Gn. Puntang Jl. Palalangon No.kp, RT.04/RW.10
+-7.10651	107.59493	32	Other places	Puntang Coffee	Jl. Raya Gunung Puntang Kp. Nyempet Kadu, RT.06/RW.10, Campa
+-7.10667	107.59995	20	Hotel	Vila vocado house gunung puntang	Bandung
+-7.10696	107.56075	39	Hotel	Villa Divatara	Bandung
+-7.10792	107.55777	24	Restaurant	Angkringan Buhun	Jln. Raya Pangalengan
+-7.10826	107.54856	19	Hotel	Kampung Cisangkuy	Jalan Pangalengan Km 27
+-7.10841	107.55503	46	Other places	Cimaung kab bandung	Bandung
+-7.10859	107.55477	50	Other places	Rafting Cisangkuy	Cisangkuy - Pengalengan
+-7.10865	107.55533	50	Travel	Villa Tjawene	Cikalong Hilir
+-7.10889	107.55108	12	Shop	Dairy Vapor Pangalengan	Jalan Raya Pangalengan 51
+-7.10889	107.55727	41	Shop	aethercloud vape store	Jl. Raya Pangalengan Ruko No.03
+-7.10892	107.55733	32	Car and motorbike	Sumber Rejeki Motor	Jl. Raya Pangalengan No.146
+-7.10896	107.55458	40	Sport	Tjawene Adventure	Bandung
+-7.10901	107.55737	25	Shop	Terima Rongsok Segala Jenis	Jalan Raya Pangalengan 104
+-7.10967	107.55710	-8	Gas station	Spbu 3440327	Jl. Raya Pangalengan No.Km 27
+-7.10988	107.54765	39	Other places	tepisungai_bandung	Bandung
+-7.10994	107.55745	31	Car and motorbike	GM putra auto car	Jalan Raya Pangalengan KM/27
+-7.10994	107.55745	34	Travel	Gmtrans Bus Pariwisata	Jalan Raya Pangalengan KM/27
+-7.11026	107.55130	42	Cafe	Saung Abah Ego	Bandung
+-7.11053	107.55681	27	Hotel	Villa Pondok Rosa	Jl. Raya Pangalengan
+-7.11081	107.56199	43	Other places	Kantor Desa Mekarsari Kec Cimaung	Bandung
+-7.11150	107.55538	8	School	MTs Al-Bayan	JL.RAYA PANGALENGAN KM.26.9 KP. CIKALONG RT.01 RW.01
+-7.11170	107.55619	23	Shop	Berkah Serpis Electronik	RT.01/RW.01
+-7.11174	107.58009	18	Park	Taman D'cakra, Mekarsari, Bandung, Jawa Barat	taman d'cakra, mekarsari, bandung, jawa barat
+-7.11181	107.55621	30	Other places	Garasi Elf Imut Trans	Cangkuang Cikalong
+-7.11198	107.55555	32	Other places	Ranca Bening	Jl. Raya Cikalong – Pangalengan No.KM. 27
+-7.11228	107.55632	61	Other places	Desa Cikalong	Jl. Raya Pangalengan
+-7.11248	107.55652	49	Travel	Villa Tjawene	Cikalong Hilir
+-7.11297	107.55994	61	Other places	SMA Bupi	Jalan Talun 9
+-7.11310	107.56138	6	Cafe	intinacoffee	Jalan Palalangon 17
+-7.11324	107.51697	36	Other places	Gunung Tikukur	Bandung
+-7.11325	107.55691	28	Other places	Diyenes Art Store	Jalan Raya Pangalengan 6
+-7.11368	107.55826	44	Other places	DetPrint	Bandung
+-7.11386	107.55704	43	Other places	Kantor Desa Cikalong Kecamatan Cimaung Kabupaten Bandung	Jl. Raya Pangalengan No.KM 27, RT.01/RW.01
+-7.11442	107.56190	54	Other places	Bupri Coffee Product	Jalan Desa Cimaung 2
+-7.11451	107.55696	0	Restaurant	Ketan Jebred Ma Oon	Jl. Raya Pangalengan, Cikalong pasar, Kec. Cimaung
+-7.11649	107.55473	13	Travel	Gelar Pratama Trans	Jl. Raya Pangalengan No.KM.28
+-7.11656	107.55287	36	Other places	MA Al-Hijrah	Jl. Raya Pangalengan No.Km. 28
+-7.11658	107.55280	39	School	SMKS Gema Nusantara 5 Cikalong Wetan	Jalan Lapang Tridaya 2
+-7.11685	107.55412	20	Church	mesjid al-mushlihin	kp
+-7.11712	107.56596	31	School	SD Negeri Mulyabakti	Bandung
+-7.11748	107.54784	49	Travel	Pendakian cikuray via olan cigedug	Bandung
+-7.11748	107.54784	8	Cafe	Badega Coffee Shop n Stone Souvenir	Badega, cipangramatan
+-7.11792	107.57133	45	Other places	MTS Madarikul Huda	CIGOONG
+-7.11794	107.50213	7	School	SDN Cibodas 03	Jl. Gambung No.18
+-7.11801	107.55349	32	Car and motorbike	Bengkel dan Cuci Mobil & motor AMANAH	Jl. Raya Pangalengan No.km 28
+-7.11851	107.50370	9	Hotel	Villa Abah Wu	Jl. Gambung
+-7.11858	107.55400	45	Shop	Khoerunnisa Collection	Jl. Raya Pangalengan
+-7.11883	107.55396	56	Other places	CV.Teratai Wisata	Jl. Raya Pangalengan
+-7.11905	107.55369	32	Other places	Saung Hidroponik	Jalan Raya Pangalengan 27
+-7.11914	107.50343	34	Hotel	Villa Dd Gambung	Bandung
+-7.11952	107.55504	6	Hospital	Puskesmas Cikalong	Jalan Raya Pangalengan 91
+-7.12099	107.50421	37	Cafe	Warung DEKA	Bandung
+-7.12188	107.55652	52	Other places	Desa Cikalong	Bandung
+-7.12228	107.55731	67	Other places	Pereira green house	Bandung
+-7.12237	107.50607	6	Cafe	Saung Kopi Bah Dusyie	Jl. Gambung No.46
+-7.12254	107.56239	36	Other places	Ci Seureuh	Bandung
+-7.12297	107.54489	34	School	PAUD Al-Latifah	Cibolang
+-7.12326	107.55595	28	Park	Pangalengan	Bandung
+-7.12356	107.51254	9	Hotel	Villa Teras Ki Damar	Pasir Khiyang No.003
+-7.12373	107.54153	52	Other places	Villa De'Pavora-Toriko	Kp.Badra, Des. Lamajang, Kec. Pangalengan
+-7.12384	107.55611	29	Other places	Gentong padi rice mill	Jl. Raya Pangalengan
+-7.12413	107.50789	1	Hotel	Villa Kampung Karuhun Sutan Raja	Jl. Gambung
+-7.12419	107.58527	34	Mosque	Masjid Al IKhwan	Pasir Biru, Cimaung
+-7.12419	107.58529	43	Mosque	Masjid At Tamam	Pasir Biru, Cimaung
+-7.12564	107.54262	46	Other places	Bukit Eon	Bandung
+-7.12678	107.54836	31	Other places	Puncak Gunung Tilu	Kp Baru
+-7.12730	107.51142	41	Other places	Bukit Indah Gambung City	Bandung
+-7.12755	107.56107	34	Other places	Yayasan Bina Insan Miftahul Falah	Jl.pangalengan kp.sukawening rt.03/rw.03 , desa warjabakti
+-7.12790	107.54727	26	School	Pondok Pesantren Ar Rahman	Kmp, Cibolang, RT.02/RW.19
+-7.12794	107.55125	61	Other places	Rumah Adat Cikondang	Bandung
+-7.12799	107.55542	35	School	SMK dan MTs Al-Jihad Pangalengan	Bandung
+-7.12819	107.55452	41	Shop	Ratu Mulya	Cikajang Rt 03 Rw 16 Desa Lamajang Kecamatan Pangalengan
+-7.12833	107.51440	3	Hotel	Vila Aubrey Ciwidey	Bandung
+-7.12883	107.56079	21	School	SDN Sukawening	Bandung
+-7.12953	107.55902	55	Other places	Desa Warjabakti, Kec.Cimaung, Kab.Bandung	Bandung
+-7.13020	107.55984	69	Other places	Kampung rafting Pangalengan	Jalan Raya Situ Cileunca
+-7.13024	107.55994	22	School	Madrasah Nurul Qoyyim	Pangalengan
+-7.13024	107.55994	29	Shop	Keanu Jenggala Pangalengan	Pangalengan
+-7.13024	107.55994	33	Other places	SITU Cileunca	PANGALENGAN
+-7.13024	107.55994	34	Travel	Pesona alam singkur	Jalan Raya Pangalengan
+-7.13024	107.55994	38	Other places	Produsen Bibit Kentang Bersertifikat Bm Farm	Depan, Uptd Balai Benih Kentang, Sukamanah, Kec. Pangalengan
+-7.13024	107.55994	43	Other places	Rumah Pengabdi Setan	Bandung
+-7.13024	107.55994	50	Travel	Wisata Situ Cileunca	bandung
+-7.13024	107.55994	54	Other places	IRA Wedding Service	Bandung
+-7.13072	107.51310	4	Hotel	Argapuri Resort & Campsite	Jalan Gambung
+-7.13100	107.51325	17	Hotel	Argapuri Jungle Resort - Standard Room, 1 Bedroom, Terrace, Mountain V	Bandung Regency
+-7.13118	107.51307	27	Other places	Ciwidey Jungle Camp	Kec. Pasirjambu, Mekarsari, Argapuri Jungle Resort Ciwidey
+-7.13139	107.55505	10	Restaurant	RM Tangek	Jl. Raya Pangalengan No.Km 30,3
+-7.13140	107.55502	6	Cafe	Kedai Tradition	Jl. Raya Pangalengan No.Km 30 3
+-7.13232	107.51588	39	Other places	Pusat Penelitian Teh dan Kina Gambung	Gambung - Ciwidey
+-7.13247	107.55591	18	Hotel	Seribu Pulau Pangalengan	Situ Cileunca, Jln. Pulosari, Desa Cibuluh, Kec. Pangalengan
+-7.13277	107.50513	47	Other places	Bumi Perkemahan Ranca Cangkuang	Bandung
+-7.13290	107.51547	54	Other places	gambung ciwidey	Gambung
+-7.13320	107.51308	4	Government office	Kantor Desa Mekarsari Gambung	Jl. Gambung No.02
+-7.13349	107.57595	29	Cafe	Phalawan Jati Coffee	kp. tugu desa No.rt 01/11
+-7.13506	107.55801	22	Mosque	Masjid Assalam	Jl. Raya Pangalengan No.35
+-7.13534	107.56032	13	Hospital	RSU KPBS	Jalan Raya Pangalengan 340
+-7.13596	107.55576	24	Sport	Kp. Cihideung	Bandung Kabupaten
+-7.13621	107.55762	36	Beauty and barber	ratu salon	Jl. Raya Pangalengan No.35
+-7.13644	107.55954	71	Car and motorbike	Amarta Motor	Jalan Raya Pangalengan 336
+-7.13797	107.56446	32	Other places	Kertamanah - Pangalengan	Bandung
+-7.13822	107.51611	54	Other places	gambung ciwidey	Gambung
+-7.13861	107.51592	21	Park	Lapangan Sepakbola PPTK Gambung	Bandung
+-7.13937	107.55857	5	Restaurant	RM Ibu Eka Pengalengan	Jl. Raya Pangalengan No.19
+-7.13997	107.51314	28	Cafe	Gamboeng Heritage Coffee	Jalan Gambung 9
+-7.14148	107.56541	39	Other places	Spensakti SMPN 1 Mekarmukti	Jl. Mekarmukti No1100
+-7.14155	107.51449	14	Cafe	Pepeteka Cafe	Komplek PPTK, Jl. Gambung
+-7.14237	107.55661	53	Other places	PLTA Lamajan	Bandung
+-7.14299	107.55768	51	Other places	Lamajan	Lamajan, Jl. Raya Pangalengan
+-7.14373	107.51562	58	Other places	Teh Putih Gamboeng	Jl. Gambung
+-7.14379	107.51549	39	Other places	Pusat Penelitian Teh dan Kina Gambung	Gambung - Ciwidey
+-7.14444	107.53167	38	Other places	Gunung Lamajang	Bandung
+-7.14444	107.55137	36	Other places	Kolam Lamajand	Bandung
+-7.14501	107.55717	48	Travel	Outbound Bandung	Situ Cileunca, Pangalengan, Bandung
+-7.15542	107.56387	22	Restaurant	Rumah Makan Panyindangan – Rasa Baru sejak 2023	Jl. Raya Pangalengan
+-7.15729	107.56448	16	Cafe	Coffee House Gunung Tilu	Jl. Bandung Pangalengan Km 36.5
+-7.15778	107.55694	38	Other places	Ci Nyiruan	Bandung
+-7.15847	107.56527	36	Other places	SDN Bank BJB Mekarmulya II	Bandung
+-7.15893	107.56553	37	Other places	Bibit / Benih Kentang Pangalengan	Jalan Raya Pangalengan 29
+-7.15904	107.56322	50	Other places	Panwaslu Kecamatan Pangalengan	Jalan Raya Pangalengan 29
+-7.15926	107.56347	41	School	Ardiya English Course	Jalan Raya Pangalengan 21
+-7.15962	107.56416	27	Other places	Sekolah Dasar Negeri Pelita Bakti	kp. Babakankiara Rt 01 RW 03 Desa. Margamekar Kec. Pangaleng
+-7.16127	107.59853	26	Cafe	Educational Tours Coffee Plantation	Bandung
+-7.16298	107.56933	21	Cafe	Trust Coffee Bandung	Bandung Kabupaten
+-7.16298	107.56933	32	Other places	TARYA Square Pangalengan	Jalan Raya Pangalengan, Kabupaten Bandung
+-7.16301	107.57114	37	Other places	Kampung Kopi Margamulya	jln. smpn 1 pangalengan
+-7.16313	107.57086	1	Mosque	Masjid An-Nuur Malabar	Jalan Raya Pangalengan
+-7.16317	107.57034	1	Cafe	Nagoya Coffee	jl.Raya pangalengan Belakang Rumah Makan Asti
+-7.16317	107.57034	46	Travel	Panineungan Panorama Pangalengan	pangalengan
+-7.16400	107.53790	37	Other places	Wisata Alam Pangalengan	hutan pinus bukit rahong pangalengan
+-7.16603	107.51955	55	Other places	Java Frinsa Estate Riunggunung Coffee Field	Bandung
+-7.16605	107.57249	33	Other places	MUI Kecamatan Pangalengan Bandung Jawa Barat	Pangalengan
+-7.16605	107.57249	53	Other places	Asy-Syifaa walmahmuudiyyah pangalengan	Jalan Pangalengan 4
+-7.16630	107.56825	2	Cafe	Java Frinsa Estate	Kp Mulyana RT 02/05. Desa Margamulya
+-7.16715	107.57279	17	Cafe	Kawitan Coffee & Eatery	Rest Area Pia, Jalan Raya Pangalengan No. 7 Margamulya, LT
+-7.16715	107.59150	29	Shop	Ar-Raihan Ghazlan Store	Jalan Gading Tutuka 2
+-7.16718	107.57287	11	Cafe	kue pia kawitan	Jl. Raya Pangalengan No.KM. 39, RW.No.7
+-7.16850	107.57339	68	Other places	Restu Illahi	Jalan Raya Pangalengan 438
+-7.16857	107.58923	38	Other places	Ci Nyiruan	Bandung
+-7.16887	107.52486	41	Hotel	Penginapan nuansa Riung gunung	Bandung Regency
+-7.16940	107.57162	67	Other places	WeeGoo Pangalengan	Jalan Pasir Mulus 5
+-7.16955	107.57236	6	Sport	GOR ABTHA	Kp. Pasir Mulus
+-7.16960	107.57225	23	Government office	pasir mulus	Kp pasir mulus No.des
+-7.16972	107.57327	7	School	SMP Pasundan Pangalengan	Jl. Raya Pangalengan No.25
+-7.16989	107.57358	62	Other places	Ondern Malabar Tanara	Jalan Raya Pangalengan,Pangalengan, PANGALENGAN, Indonesia
+-7.17014	107.58032	45	Other places	Rumah Singgah Para Petualang	Kampung Berman No 19 Jln Raya PTPN 8 Kertamanah
+-7.17024	107.57366	21	School	SD Negeri Pangalengan 01	Bandung
+-7.17028	107.55305	36	Other places	Ci Beulendok	Pangalengan
+-7.17061	107.57047	50	Travel	Pelesir Indonesia	Komplek Kebon Kopi Blok C No. 37, RT.03/RW.15
+-7.17064	107.57283	23	Restaurant	BAROKAH Pusat Oleh-oleh Pangalengan	Jalan Raya Pangalengan
+-7.17064	107.57291	34	Restaurant	Warung Nasi Mirasa	Jalan Raya
+-7.17091	107.57842	14	Shop	Gudang RIZQUNA PS	Kp. Kebon kai RT 03/19
+-7.17094	107.57091	32	Restaurant	Dapur Puding @nQ	Jl. Kb. Kopi Blok C-10, RT.02/RW.15
+-7.17103	107.57268	54	Other places	Kornikabbandung	Jalan Raya Pangalengan 247
+-7.17106	107.57281	10	Bank	Bank Perkreditan Rakyat Kecamatan Pangalengan	Jalan Raya Pangalengan 247
+-7.17115	107.57274	39	Other places	One Custom Modify	Jalan Raya Pangalengan 247
+-7.17142	107.56818	21	School	SMAN 1 Pangalengan	Jl. Kb. Kopi No.145
+-7.17151	107.57441	14	Bank	Bank Mandiri KCP Bandung Pangalengan WhatsApp:083151777799	Jl. Raya Pangalengan
+-7.17154	107.57052	6	School	SMK Tribakti Pangalengan	Jl. Kb. Kopi No.119
+-7.17162	107.58482	28	Mosque	Masjid Jami' Al-Muttaqin	Bandung
+-7.17168	107.57255	7	Restaurant	Martabak Black sweet Swiss Norogtog2	jalan raya norogtog
+-7.17178	107.57162	35	Travel	Pangalengan Holiday Group	Komplek Kebon Kopi Blok A-13, Desa, RT.01/RW.15
+-7.17185	107.58244	32	Mosque	Masjid Jami' Al-Amanah	Jalan Raya
+-7.17187	107.58401	38	Health	Bidan Bd. Mentari Julia P.S S.Keb	Jl. Pasir Mulya
+-7.17188	107.58799	18	Cafe	Golden Malabar Indonesia	Pangalengan
+-7.17192	107.58778	2	Cafe	Kopi Malabar Indonesia	Rest Area Malabar KM 38,7
+-7.17193	107.58501	6	School	SD Negeri Pasirmulya 1	Jl. Pasir Mulya
+-7.17207	107.58375	14	School	SMP Negeri 1 Pangalengan	Jl. Pasir Mulya
+-7.17208	107.57008	43	Restaurant	Jasa Makloon Printing Sublime	Jalan Kebon Kopi 3
+-7.17222	107.58357	52	Other places	Smpn 1 Pangalengan	Pasir Mulya
+-7.17223	107.51054	39	Other places	Gunung Lima	Bandung
+-7.17230	107.57100	14	Sport	Ascar Outdoor ID	Jalan Cibisoro 14
+-7.17232	107.52742	0	Hotel	Bobocabin Pangalengan	Kp. Riung Gunung, RT.03/RW.07, Pulosari, Kec. Pangalengan, K
+-7.17234	107.59933	13	Sport	Arung jeram bandung	Jl. Datar Orok Situ Cileunca, Pangalengan
+-7.17234	107.59933	29	Shop	Benih/Bibit/Umbi Kentang Granola L/K G0,G2	Perumahan Cita Garden, Jalan Raya Pangalengan 30
+-7.17234	107.59933	33	Other places	KPBSPangalenganOfficial	Jl. Raya Koperasi No. 1, Pangalengan 40378, Jawa Barat
+-7.17234	107.59933	52	Other places	Lensa Pangalengan	Sekretariat Lensa Pangalengan
+-7.17234	107.59933	53	Other places	360°Farm	Jalan Raya Pangalengan 11
+-7.17240	107.57944	30	Restaurant	PT.Pangalengan Agro Lestari(PAL)	Kampung Padaawas, Desa Margamulya
+-7.17241	107.59943	14	Park	Wayang Windu Mountain Bike Park	Wisata Rafting Pamor Adventure, Jalan Situ Cileunca 19
+-7.17241	107.59943	31	Other places	Pemandian Air Panas Cibolang, Jawa Barat	Desa Wanasuka, Pangalengan, Wanasuka, Kec. Pangalengan, Band
+-7.17241	107.59943	33	Other places	Ekowisata Gunung Padaringan	Kp. Cipangisikan Ds. Wanasari Kec. Pangalengan
+-7.17241	107.59943	34	Travel	Camboja	Bandung Satu
+-7.17241	107.59943	40	Travel	Wisata rahong pangalengan	pangalengan
+-7.17241	107.59943	48	Other places	Cibolang hot springwater	Pangalengan
+-7.17241	107.59943	52	Other places	Sdn kertamanah Bintang bangsa	Pangalengan Kertamanah
+-7.17241	107.59943	53	Other places	Toko Beras Mandiri	Jl. Paledrom, pangalengan
+-7.17241	107.59943	6	Sport	Wayang Windu Panenjoan	Kebun Kertamanah PTPN VIII Desa Margamukti Kecamatan Pangale
+-7.17241	107.59943	9	Hotel	Kampung singkur adventure	Jl rahong km 4 pangalengan
+-7.17242	107.57254	12	Hotel	Sentralcamp Pangalengan	jl. sentral plta plengan
+-7.17291	107.57259	24	Restaurant	Toko Trifar	Jl. Raya Pangalengan, RT.01
+-7.17299	107.52805	37	Other places	Gunung Tilu Pangalengan	Bandung
+-7.17301	107.57634	35	Other places	Sagara Agri Bandung	Kp. Padaawas, RT.03/RW.19
+-7.17324	107.57590	14	Hotel	Villa Barmen	Jalan Pada Awas, RT.4/RW.16, Marga Mulya, Pangalengan, Barme
+-7.17327	107.57269	9	Bank	Western Union	Jl Raya Pangalengan 440, Pangalengan
+-7.17328	107.57253	43	Other places	Curug Dewa	Bandung
+-7.17328	107.58053	4	Hotel	Tilu Bumi Villa	Jl. Ciawi
+-7.17335	107.57276	31	Minimarket	Viral Creative Industries	Ruko Cita Garden No.6 Jl. Raya Pangalengan Banjaran - Norogt
+-7.17338	107.57458	33	Hospital	Drg. Cahya	Bandung
+-7.17342	107.57274	14	Sport	Diyenes Adventure	Viral Creative Industries Jl. Raya Pangalengan Komplek Ruko
+-7.17346	107.58026	2	Cafe	Malabar Mountain Coffee	Kampung Cigendel
+-7.17399	107.56734	42	Other places	SMK Tribakti Pangalengan	smk tribakti
+-7.17400	107.56802	14	Sport	Telaga Wangi Riverside	Kp.Cisarua Rahong Pulosari Kec.Pangalengan
+-7.17400	107.56802	22	Sport	Namu Hejo	Desa Pulosari
+-7.17400	107.56802	28	Other places	One Way Management	Kp. Galian Desa Pulosari Kecamatan Pangalengan
+-7.17400	107.56802	36	Other places	Glamping Umi Riung Gunung	Jl. Riung Gunung RT 01/07 Desa Pulosari Kec Pangalengan
+-7.17437	107.53142	55	Other places	Kebun Teh PTPN VIII Ranca Bali	Bandung
+-7.17474	107.57140	10	Shop	Sage Outdoor Pangalengan	Jl. Raya Pangalengan No.KM 40, RT.02/RW.03
+-7.17492	107.57206	23	Restaurant	RM Kang Dicky	Jl. Raya Pangalengan
+-7.17496	107.57093	12	Restaurant	Rumah Makan Asti	Jl. Raya Pangalengan No.322
+-7.17496	107.57165	65	Other places	Camian Parki	Jl. Raya Pangalengan No.43-44
+-7.17500	107.57300	17	Hotel	Villa De'Pavora	kp. badra lamajang kec. pangalengan kabupaten bandung
+-7.17500	107.57300	29	Sport	Baraja body rafting green canyon	jln.batukaras
+-7.17500	107.57300	47	Other places	Rumah Singgah Para Petualang	Kampung Berman No 19 Jln Raya PTPN 8 Kertamanah
+-7.17500	107.57300	49	Other places	Fast Rafting	Jl Datar orok Situ Cileunca Pangalengan
+-7.17508	107.57081	10	Restaurant	Rumah Makan Ibu Pipih Yanti	Jalan babakan alun alun No.23
+-7.17509	107.57053	20	Cafe	Nagoya Coffee	alun - alun Belakang Rm asti, Jl. Raya Pangalengan alun - al
+-7.17512	107.57194	30	Other places	Sdit Danul Falah	Jalan Raya Pangalengan 45
+-7.17529	107.57088	44	Other places	Jne Kp Alun Alun Pangalengan	Jl. Raya Pangalengan No.28
+-7.17553	107.57137	50	Other places	Ronin Rafting Palayangan River	Situ cilenca
+-7.17560	107.57156	19	Sport	Gor Pamor	Bandung
+-7.17562	107.57088	61	Other places	Sedot wc pangalengan 085103134744-08122143026	Jalan Raya Pangalengan 332
+-7.17569	107.55312	2	Hotel	Cabinite Pangalengan	Cinangsi
+-7.17588	107.57421	33	Sport	GOR Gelora Muda Pangalengan	Jl. Raya Pangalengan Desa No.330, Jl. Raya Pangalengan Desa
+-7.17590	107.57090	21	Restaurant	Burger Bunderan Pangalengan	Jalan Raya Pangalengan
+-7.17590	107.57139	46	Hotel	Second Summit Luxury Lodge	Margaluyu
+-7.17598	107.57138	26	School	Rumah Pintar	Bandung
+-7.17599	107.57088	5	School	SMA PGRI 31 Pangalengan	Jl. Raya Pangalengan No.332
+-7.17604	107.57104	33	Restaurant	Rumah Makan Gunung Tilu	Jl raya
+-7.17605	107.57234	8	Hotel	Hotel Puri Pangalengan	Jl. Raya Pangalengan No.341
+-7.17609	107.57239	14	Restaurant	Ramen Cemen Pangalengan	Hotel Puri Pangalengan, Jl. Raya Pangalengan No.341
+-7.17609	107.57364	57	Beauty and barber	Istana Salon Pangalengan	Jl. Raya Pangalengan
+-7.17611	107.57176	20	Bank	Bank Bukopin KCP Pangalengan	Jl. Raya Pangalengan No.331
+-7.17612	107.57270	8	Restaurant	Martabak Manis Mang Dani	Jl. Raya Pangalengan No.345
+-7.17613	107.57642	20	Cafe	Kedai Koffie Nyalse	Bandung
+-7.17614	107.57459	35	Other places	Kebun Kohan	Jl. Raya Pangalengan No.367
+-7.17615	107.57241	52	Other places	Smpn 1 Pangalengan	Pasir Mulya
+-7.17617	107.57168	-10	Alfamart	Alfamart Pangalengan	Jalan Raya Pangalengan 329
+-7.17617	107.57227	6	Government office	PLN	Jalan Raya Pangalengan
+-7.17619	107.57190	-13	Indomaret	Indomaret	Jl. Raya Pangalengan No.327
+-7.17619	107.57601	1	Restaurant	Rumah Makan Padang Ampera 05	Jl. Raya Pangalengan
+-7.17623	107.57359	10	Shop	Nalika Baby Shop	Jalan Raya Pangalengan 23
+-7.17624	107.57598	14	Shop	Janari Digishop	Jalan Raya Pangalengan
+-7.17625	107.57364	60	Beauty and barber	Nadhira Salon Muslimah	Jl. Raya Pangalengan No.360
+-7.17626	107.57301	34	Restaurant	Nasi Goreng Barokah (Mang Ikin)	Jalan Raya Pengalengan
+-7.17627	107.57365	10	Shop	EMBRIO Movement Store	Jl. Raya Pangalengan No.358
+-7.17627	107.57458	39	Shop	Toko Mutiara Busana	Bandung
+-7.17628	107.57380	19	Restaurant	Rumah Makan Uni Jelita	Jl. Raya Pangalengan No.362
+-7.17629	107.57156	15	Hotel	Montana Escape Indonesia	Kp. Wanasari Desa, RT.001/RW.009, Wanasari, Kec. Pangalengan
+-7.17629	107.57156	32	Other places	Ruang Riung Gunung	Riung Gunung, RT.01/RW.07, Pulosari, Kec. Pangalengan, Kabup
+-7.17629	107.57156	47	Other places	villa the Kabayan	Jalan Kampung Cinangsi 23
+-7.17629	107.57156	48	Other places	Ecoethno Leadcampsite	CIbuluh Pulosari Situ Cileunca
+-7.17629	107.57156	50	Other places	MDTA Al-Falah	Kp Pasirmalang RT 03 / RW 04, Desa Margaluyu
+-7.17629	107.57156	51	Travel	Rahong Adventure	Jl. Rahong, Pulosari Kec Pangalengan Kab. Bandung
+-7.17629	107.57278	27	Bank	BPR Bandung Kidul	Jl. Raya Pangalengan No.340
+-7.17629	107.57405	45	Shop	Raja Gadai Pangalengan	Jl. Raya Pangalengan, RT.001/RW.007
+-7.17630	107.57162	37	Other places	Terminal Pangalengan	Bandung
+-7.17630	107.57372	45	Pharmacy	Apotik Pangalengan	Jl. Raya Pangalengan No.358
+-7.17631	107.57240	31	Bank	Bank Mandiri	Jl. Raya Pangalengan No.340
+-7.17633	107.57187	8	Restaurant	Berkah Buah Pangalengan	sebrang Alfamat
+-7.17633	107.57706	27	Other places	Pondok Pesantren Nurul Huda Ciawi Pangalengan Bandung Jawa Barat	Jalan Ciawi 4
+-7.17634	107.57482	14	Shop	Toko Berkah Umat 3	Jalan Kartini
+-7.17635	107.57116	14	Government office	Kantor Kecamatan Pangalengan	Jl. Raya Pangalengan No.1
+-7.17635	107.57301	32	Other places	Telkom Pangalengan	Jl. Raya Pangalengan No.344
+-7.17638	107.57557	50	Other places	Pasar Pangalengan	Pasar Kec. Kab, Jl. Raya Pangalengan
+-7.17642	107.57255	16	Bank	KPBS Pangalengan	Jl. Raya Pangalengan No.340
+-7.17643	107.57185	5	Government office	Kecamatan Pangalengan	Jalan Raya Pangalengan 323
+-7.17646	107.57320	13	Park	Kidzuka Pangalengan	Bandung
+-7.17648	107.57095	7	Restaurant	Mie Baso & Mie Ayam Octavian Putra	Jl. Situ Cileunca No.1
+-7.17650	107.57499	43	Other places	Curug Dewa	Bandung
+-7.17650	107.57664	63	Beauty and barber	Yunita Salon	Jl. Raya Pangalengan
+-7.17650	107.57713	19	Shop	dionation trail shop	Jalan Raya
+-7.17651	107.57536	33	Shop	Toko Berkah Sayur	Jl. Raya Pasar Pangalengan No.266
+-7.17652	107.57623	33	Other places	Polsek Pangalengan	Jalan Raya Pengalengan No. 1 Pangalengan
+-7.17653	107.57774	36	Cafe	Surabi Unch	kp, Jl. Cisurili Jl. Ciawi No.rt02, RW.12
+-7.17654	107.57294	9	Bank	Western Union	Jl Pribumi No 2 Pangalengan
+-7.17654	107.58010	57	Other places	Warnasari camp pangalengan	Jl. Raya Pangalengan
+-7.17655	107.55675	65	Other places	Peternakan kopi Luwak	
+-7.17655	107.57160	17	Government office	Desa Pangalengan	Bandung
+-7.17657	107.57299	47	Other places	Kantorpos Pangalengan	Jl. Pribumi No.2
+-7.17658	107.57073	8	Shop	Aster Cell	Jalan Situ Cileunca, Kampung Alunalun, Pangalengan
+-7.17660	107.57098	8	Hospital	Puskesmas Pangalengan	No Jl. Raya Pangalengan No.1
+-7.17663	107.57090	6	Shop	Mercury Optikal Pangalengan	Jalan Situ Cileunca, Kampung Jl. Pasanggrahan No.5 A
+-7.17664	107.57703	33	Other places	Waroeng Wifi Kirana	Tarya Square Pangalengan No. 11A
+-7.17664	107.57758	42	Restaurant	Jius Frozen Food	Depan Tk. Pertiwi, Jl. Raya Pangalengan No.430/06
+-7.17664	107.57990	11	Sport	IBC Gym Cisurili Pangalengan	Bandung
+-7.17667	107.57750	42	Shop	Ayulia Hijab	Kp Jl. Ciawi No.06
+-7.17675	107.57867	31	Other places	SMPN 2 Pangalengan	Bandung
+-7.17682	107.57814	33	Restaurant	Warung Bakso Abilowo	Jl. Raya No.15
+-7.17684	107.57101	36	Government office	UPTD P5A Kecamatan Pangalengan	Jl. Raya Pangalengan Desa No.004, RT.01/RW.06
+-7.17687	107.57840	27	Car and motorbike	Bengkel motor Maju Mapan Speeds (MMS) grosir dan eceran	depan bank saudara, Jl. Raya Pangalengan Jl. Ciawi pintu no
+-7.17688	107.56661	21	Government office	Taman Makam Kebon Kacang	Bandung
+-7.17691	107.57782	26	Restaurant	Citra Minang Masakan Padang	Jl. Raya Pangalengan No.410
+-7.17693	107.57845	31	Restaurant	Rumah Makan Padang Surya Baru	Jalan Pangalengan
+-7.17697	107.57793	11	Pharmacy	Klinik Al-Hikmah	No Jl. Raya Pangalengan No.378
+-7.17703	107.56977	38	Travel	Lintas Rafting	JL.situ cileunca dam pulo pangalengan
+-7.17703	107.57945	6	School	MTs Nurul Huda	Jl. Ciawi
+-7.17704	107.57856	47	Restaurant	AlamiLuv	Jl. Raya Pangalengan No.49
+-7.17705	107.56953	-19	Rest area	Rest Area KPBS Pangalengan	Jl. Raya Pangalengan No.31
+-7.17705	107.57850	36	Shop	San Boutique	Jl. Raya Pangalengan No.39
+-7.17708	107.57485	63	Beauty and barber	Pangkas Rambut Andhika	Jl. Kartini
+-7.17713	107.57610	37	Restaurant	Mie Ayam Mie Bakso Lumayan	Jl. Raya Pangalengan No.13
+-7.17713	107.57861	5	Cafe	Toko Kue Kinanti	Jl. Raya Pangalengan No.49
+-7.17719	107.57450	20	Mosque	Masjid Agung Pangalengan	No, Jl. Raya Pangalengan No.378
+-7.17721	107.56908	9	Cafe	Nongki Cafe Pangalengan	Jl. Raya Pangalengan Jl. Situ Cileunca No.Desa
+-7.17723	107.57885	57	Car and motorbike	Cikal Mobil	Jl. Raya Pangalengan No.11
+-7.17724	107.56876	34	Restaurant	Betta Bagus Pangalengan	Jl. Situ Cileunca No.42
+-7.17725	107.57858	39	Shop	J.Fai Four Sevent	Jalan Raya
+-7.17728	107.57214	16	School	SDN Pangalengan 08	Jl. Raya Pangalengan No.340
+-7.17729	107.57018	27	Other places	Pangalengan Camping Site	Jl. Situ Cileunca, Pangalengan, Bandung, Jawa Barat
+-7.17729	107.57018	30	Sport	Rafting situ cileunca	Jln situ cileunca
+-7.17729	107.57018	40	Travel	Lintas Rafting	JL.situ cileunca dam pulo pangalengan
+-7.17730	107.56693	7	School	SDN Sidamukti	Jl. Raya Pangalengan No.42
+-7.17731	107.57070	48	Hotel	Villa didit	jl situcileunca kp kapas desa warnasari kc Pangalengan
+-7.17731	107.57231	8	School	SDN Pangalengan 04	Sdn Pangalengan 04, Jl. Pasanggrahan No.15
+-7.17733	107.57069	36	Car and motorbike	DY Motor	Jalan Cileunca No.9, Kampung Pasanggahan, Pangalengan
+-7.17733	107.57071	68	Other places	Southside Trip	Jl. Situ cileunca, Warnasari, Pangalengan, Bandung
+-7.17737	107.56900	11	Hospital	Klinik Sehat Medika Utama	Jl. Raya Pangalengan - Situ Cileunca Desa SIdamukti Kecamata
+-7.17738	107.56963	14	Restaurant	Bakso Viral Kriwil & Es Teller	Jalan Raya
+-7.17738	107.56969	22	Church	GPdI Baithani	Jl Raya Situ Cileunca No.34, Sidamukti Kidul, RT.07/RW.05
+-7.17740	107.57894	33	Shop	ASLI motor spareparts	jl.raya pangalengan, kp.ciawi No.10, RT.04/RW.12
+-7.17741	107.56876	22	Cafe	Seblak Teh Erna	Jalan Raya
+-7.17745	107.57335	32	Other places	Ethereal Photo Studio	Jl. Pasanggrahan
+-7.17746	107.57321	37	Travel	GPM Rafting Indonesia	Jl. Raya Situ Cileunca, Desa Pangalengan, Kabupaten Bandung
+-7.17753	107.57400	58	Other places	Desa Sirnajaya	Jalan Pasanggrahan Raya 5
+-7.17753	107.57890	28	Cafe	kafe lentera	Pangalengan
+-7.17762	107.57919	6	Bank	PEGADAIAN Pangalengan	Jl. Ciawi No.Ruko
+-7.17764	107.57398	31	Car and motorbike	Bengkel Mobil Sugih Mukti	Jl. Raya Pangalengan No.378
+-7.17769	107.57903	44	Shop	Eenmaal Club Storage	Jl. Ciawi
+-7.17773	107.56776	36	Cafe	warung teh inne	Jl. Situ Cileunca Kp. Sidamukti No, 109, RT.03/RW.04
+-7.17776	107.57800	41	Other places	Kecamatan Lama . Puri Pangalengan	Bandung
+-7.17785	107.54830	4	Hotel	bantaran riverside	desa pulosari RT. 05 RW. 15
+-7.17792	107.57483	14	Hotel	Pineus Tilu	Hutan Rahong Pulosari, Kec. Pangalengan, Kabupaten Bandung
+-7.17792	107.57483	28	Hotel	EQIN CAMP	Pulosari, Kec. Pangalengan, Kabupaten Bandung, Jawa Barat\n\
+-7.17792	107.57483	28	Other places	Nimo Eye Bianglala	Banjarsari, Kec. Pangalengan, Kabupaten Bandung, Jawa Barat
+-7.17792	107.57483	33	Other places	Saung singkur	Jalan Wanasari Pangalengan
+-7.17792	107.57483	35	Other places	Inc Outdoor Activity	https://maps.app.goo.gl/Y1kVuJzKHexDQqbY7
+-7.17792	107.57483	36	Travel	Tepian Pinus Pangalengan	Jl Cirahong Pangalengan
+-7.17792	107.57483	38	Sport	reftingbandungadventure	pangalengan
+-7.17792	107.57483	61	Other places	Kebun Ardiwilaga	Pangalengan BDG Selatan
+-7.17792	107.57483	73	Other places	Outbound Tour pangalengan	Jl.Rahong Pulosari Pangalengan Bandung Jawa Barat 40378
+-7.17792	107.57486	45	Shop	Nisa ikrimah jamaliah	PANGALENGAN
+-7.17801	107.56831	34	Restaurant	Toko Jaya Rahayu	Jl. Situ Cileunca Kampung Sidamukti No.004, RT.003
+-7.17811	107.56829	46	Travel	Alnawawi adventure	jln,situcileunca kec,Pangalengan kab,bandung
+-7.17812	107.57948	13	Bank	Bank BRI	Jl. Raya Pangalenga
+-7.17813	107.54755	8	Hotel	Eqin Camp	kp.cisarua desa Pulosari kec.pangalengan
+-7.17820	107.57816	27	Restaurant	Bakso Malang Asoy	Jln. Norogtog Depan SD Cinta Kasih
+-7.17820	107.57816	27	Travel	Zona Outbound Pangalengan	Outbound Pangalengan, Jalan Situ Cileunca 16
+-7.17820	107.57816	68	Travel	raftingvibespangalengan	pangalengan
+-7.17821	107.57013	67	Travel	Explorepangalengan	Jl situcileunca
+-7.17822	107.57959	19	Restaurant	Kedai Basel	Jalan Raya Pangalengan 9
+-7.17823	107.56988	39	Travel	Body Rafting Pangalengan	jln.Raya Situ Cileunca ,Desa Warnasari,Kec.Pangalengan,Kab.B
+-7.17823	107.56988	49	Travel	Wisata Situ Cileunca	Jl.Situ Cileunca
+-7.17829	107.57791	28	Cafe	Kedai Popuri	Jl. Puri No.54, RT.5/RW.11
+-7.17829	107.57959	46	Shop	Dairy vapor pangalengan	Jl. Raya Pangalengan No.35
+-7.17831	107.57848	12	Restaurant	Mie ayam bakso Paledrom	Pangalengan, Bandung, Indonesia
+-7.17831	107.57848	14	Park	Sabdadesaedupark	Bandung
+-7.17831	107.57848	19	Sport	GPM Rafting Indonesia - Wisata Pangalengan	Jl.Raya Situ Cileunca DAM Pulo Pangalengan Bandung Selatan
+-7.17831	107.57848	27	Restaurant	Es teller vriliagalery	Bandung
+-7.17831	107.57848	49	Travel	Wisata Alam Padaringan	Bandung
+-7.17831	107.57848	51	Other places	Pemdes Sukamanah Pangalengan	Bandung
+-7.17831	107.57848	53	Other places	Cigadog Camp	Pangalengan, Bandung, Indonesia
+-7.17831	107.57848	53	Other places	Kopkar PLTA Plengan	KOMPLEK PLTA Plengan
+-7.17831	107.57848	63	Other places	Alaric Plugins	Kp. Galian , Situ Cileunca , Desa Pulosari , Kec. Pangalenga
+-7.17831	107.57848	67	Other places	Fans bang uki gaming	BANDUNG\n
+-7.17833	107.57844	58	Other places	Panorama puncak besar pangalengan	Puncak besar pangalengan
+-7.17833	107.57845	29	Other places	Rafting Pangalengan Bandung Selatan	Pangalengan Bandung Selatan Jawa Barat
+-7.17847	107.57873	6	Market	Duta Farm	Jalan Raya Pangalengan 11
+-7.17847	107.57959	14	Shop	Pusat Gadai Indonesia - Pangalengan	Jl. Raya Pangalengan RT/RW 001/017 Desa Pangalengan
+-7.17853	107.57963	43	Other places	villa the Kabayan	Jalan Kampung Cinangsi 23
+-7.17873	107.56789	57	Other places	Bengkel Las Barokah	Bandung
+-7.17875	107.57410	3	Cafe	Kopi Pangalengan	Jl Encang Belakang Pasar Wisata Pangalengan
+-7.17879	107.57578	11	Restaurant	Pabrik Gula Mas Pak Ali	Jl. Puri Jl. Legok Kondang No.15
+-7.17904	107.57990	48	Market	Kios pertanian mitra subur sejahtera	Jl. Raya Pangalengan No.57
+-7.17905	107.58044	12	Restaurant	Rumah Makan Erna	Jalan Raya
+-7.17911	107.58039	4	Government office	Kecamatan Pangalengan	Jalan Raya Pangalengan 323
+-7.17917	107.58092	27	Hotel	Lembah Ciburuy	Bandung
+-7.17923	107.57558	23	Mosque	Mesjid Nurul Huda Legok Kondang	Bandung
+-7.17931	107.54723	5	Sport	Namu Hejo	Desa Pulosari
+-7.17939	107.54561	3	Hotel	Batu Pineus	Hutan Pinus Rahong
+-7.17943	107.58102	63	Other places	Posein Studio Photo	Jl. Raya Pangalengan
+-7.17947	107.58106	69	Beauty and barber	Fenyta dKey	Toko BJN retail, Jln.Raya Pangalengan, kp.Jublegan) sebrang
+-7.17953	107.58168	38	Cafe	CASA Local Coffee & Vape Store	Jublegan
+-7.17965	107.58220	72	Other places	Dede Mulyana	Jalan Raya Pangalengan 31
+-7.17971	107.54565	29	Other places	𝐏alayangan 𝐀sri 𝐑𝐈ver𝐒ide - 𝐏𝐀𝐑𝐈𝐒	Palayangan Asri Riverside
+-7.17981	107.54689	2	Hotel	Luxcamp Riverside Pangalengan by Horison	Pangalengan - West Java
+-7.17988	107.58176	18	School	Hawasul Amanah	Jl. Raya Pangalengan No.31
+-7.18015	107.57236	40	Cafe	Mrnhstore	Jalan Pangalengan 2
+-7.18029	107.54550	29	Other places	SoraCai Riverside Campsite	Bandung
+-7.18063	107.54577	52	Travel	Rahong Adventure	Jl. Rahong, Pulosari Kec Pangalengan Kab. Bandung
+-7.18063	107.57226	53	Travel	Rahong Rafting	Jalan Pangalengan 4
+-7.18071	107.54700	40	Other places	Rahong UR 17 Glamping Ground	Hutan Wisata Rahong
+-7.18087	107.57306	53	Other places	Kopkar PLTA Plengan	KOMPLEK PLTA Plengan
+-7.18089	107.54572	34	Other places	Legok Reret Glamour Camping	Kec. Pangalengan
+-7.18116	107.56622	57	Other places	BLKK 259 Firdaus	Kp Coblong, RT.01/RW.12
+-7.18149	107.55891	57	Other places	SDN Mekarsari	Bandung
+-7.18180	107.56392	49	Travel	Rafting Bandung pangalengan	Wisata Rafting Bandung Pangalengan, Jalan Situ Cileunca 24
+-7.18206	107.54516	39	Other places	Pineus Tilu Camp Ground	Rahong
+-7.18215	107.58379	8	Restaurant	Bubur ayam paledrom	Sukasindang, s, RT.02/RW.01
+-7.18235	107.56996	64	Other places	Pos Indonesia	Jalan Pribumi 2
+-7.18264	107.54742	63	Other places	Alaric Plugins	Kp. Galian , Situ Cileunca , Desa Pulosari , Kec. Pangalenga
+-7.18282	107.54553	37	Other places	Bukit Rahong	Bukit Rahong, Pangalengan, Jawa Barat, Indonesia
+-7.18353	107.56103	51	Travel	Arung jeram rafting jawabarat	Jalan Situ Cileunca 9
+-7.18353	107.56103	57	Travel	Ronin Rafting Adventure	Jalan Situ Cileunca 9
+-7.18353	107.56103	63	Other places	Travel Rafting	Jl. Situ Cileunca ,Kp. Cibeunying RT04/RW09 Desa. Warnasari
+-7.18353	107.58195	36	Beauty and barber	Blvck Hair Studio	Gedung Studio Enigma, Jl. Raya Pangalengan Jl. Sukamenak
+-7.18364	107.56109	65	Other places	wisata pangalengan	Jalan Situ Cileunca 9
+-7.18372	107.56285	47	Other places	villa buah sebelas pangalengan	jln raya dangdang situ cileunca
+-7.18381	107.56045	14	Shop	Pusat Gadai Indonesia	Jl. Situ Cileunca, RT. 000 RW. 000,Kelurahan Pulosari
+-7.18402	107.57092	26	School	SDN Cijembar	Bandung
+-7.18411	107.56004	16	Shop	JAYA AGUNG	Jalan Situ Cileunca 9
+-7.18411	107.56004	27	Travel	Camping Situ Cileunca Pangalengan	Jl. Situ Cileunca, Pangalengan
+-7.18412	107.56001	1	Sport	Wisata Rafting Pamor Adventure	Jalan Situ Cileunca 18
+-7.18412	107.56001	33	Travel	Sejuta wisata pangalengan	Situ cileunca
+-7.18412	107.56001	60	Other places	Oppo Indonesia	Bandung
+-7.18419	107.55016	40	Other places	Kemping pinggir sungai rungkun pineus rahong	kp palayangan rahong desa pulosari pangalengan
+-7.18428	107.58224	53	Other places	SDIT Fithrah Insani 4 Pangalengan	Pintu Km 1, Jl. Raya Pangalengan
+-7.18438	107.55880	17	Hotel	Homestay Shavira (homestay pangalengan)	Kp dangdang, RT.05/RW.01
+-7.18438	107.58523	60	Other places	Hikmah farm Pangalengan	Bandung
+-7.18450	107.56565	11	Hotel	Villa Imah Hils	Bandung
+-7.18452	107.56183	44	Travel	Arung Jeram Pangalengan Baraya	Jln Kebon Jambu, RT.04/RW.05
+-7.18463	107.55527	29	Other places	Villa Mushroom Agrifarm	Jl. Situ Cileunca Kp. Dangdang, RT.01/RW.01
+-7.18465	107.58721	23	Hotel	Villa Karuhun Pangalengan	Bandung
+-7.18469	107.57309	33	Mosque	Masjid Al Kautsar	Warna Sari
+-7.18472	107.57467	24	Hotel	Villa Mandalawangi	Jl. Raya Pangalengan Jl. Sukamenak, Pangalengan\n\n
+-7.18473	107.56577	21	School	KB Zahra Auliya	Kampung Coblong Pamoyanan No.Desa
+-7.18474	107.58775	7	Government office	Desa Margamukti	Bandung
+-7.18478	107.58549	42	Other places	Sukamenak Margamukti Pangalengan	Bandung
+-7.18479	107.56097	46	Other places	Sewa Villa Dan arung Jeram Pangalengan	Jalan Kebon Jambu RT 04 05 Desa Pulosari
+-7.18484	107.54734	7	Sport	Kampung_Singkur	Jalan Raya Pangalengan 9
+-7.18494	107.58244	25	Other places	Aladin Laundry	Jl. Raya Pangalengan Pintu No.541
+-7.18525	107.57994	28	Mosque	Masjid Al Hikmah Mandalawangi	Kp. Sukamenak Kidul, RT.03/RW.19
+-7.18530	107.55682	13	Hotel	Villa Hira Pangalengan	Jl. Situ Cileunca
+-7.18543	107.54986	35	Other places	Datar Pinus Camp	Bandung
+-7.18544	107.58060	1	School	SMK Negeri 5 Pangalengan	Jl. Cinchona Jl. Sukamenak No.8
+-7.18546	107.58900	41	Other places	MTs Ishlahul Amanah	Kampung Sukamenak, RT 006 / 03
+-7.18549	107.58056	49	Other places	Mandalawangi_Camelia	Jalan Chinchona 8
+-7.18560	107.55736	14	Restaurant	Baso Enjel Pangalengan	Jl.Raya Dangdang
+-7.18561	107.54802	50	Other places	Rafting Sungai Palayangan	Bandung
+-7.18561	107.58722	21	Park	Lapangan Desa Margamukti	Bandung
+-7.18565	107.58279	37	Travel	Carita Alam Hot Spring & Resort	Desa Margamukti, Kertamanah, Pangalengan
+-7.18567	107.58247	1	Cafe	Warung Bandrek Sukamenak	Jl. Raya Pangalengan No.29
+-7.18581	107.58339	19	Restaurant	Ayam Bakar Sukamenak - Pangalengan	Jalan Raya Pintu - Pangalengan, Kp Sukamenak, Pangalengan
+-7.18591	107.58500	27	School	Majelis Halimun Pangalengan	Sukamenak Pangalengan
+-7.18594	107.58218	14	Restaurant	Rumah Makan Ayam Bakar Sukamenak	Jalan Sukamenak
+-7.18607	107.55710	28	Other places	SDIK Muhammadiyah	Jl. Situ Cileunca No.14
+-7.18609	107.54741	40	Other places	Situ Cileunca	Bandung
+-7.18614	107.55708	22	Mosque	Masjid Jami Al Amanah	Bandung
+-7.18618	107.58169	25	Hotel	Villa Mandala Wangi	Jalan Pintu Pangalengan, Sukamenak, Kec. Pangalengan, Desa M
+-7.18626	107.58027	33	Other places	Tilu Bumi Nature Camp	Jl. Raya Pangalengan
+-7.18639	107.54139	36	Other places	Ci Sarua (vattendrag i Indonesien, Jawa Barat, lat -7,19, long 107,54)	Bandung
+-7.18653	107.55520	0	Sport	Wisata Rafting Pamor Adventure	Jalan Situ Cileunca 18
+-7.18656	107.58215	14	Restaurant	Sate Paris "Pangalengan Tiris"	Jln. Raya Pangalengan
+-7.18668	107.53632	40	Other places	Media At-Taslim II	Bandung
+-7.18675	107.53433	36	Other places	Ci Tiis	Bandung
+-7.18683	107.58245	10	Hotel	Hotel Citere 2 Pangalengan	Jl. Raya Pangalengan No.24
+-7.18694	107.54818	39	Other places	Inspira Cabin	Kp. Sirnasari, Pulosari, Kec. Pangalengan, Kabupaten Bandung
+-7.18715	107.58268	7	Health	Puskemas Ma Ageung	JL. Raya Pangalengan Pintu, No. 263, Pangalengan, 40191
+-7.18719	107.59634	56	Other places	Tirta Bidadari Hot Spring Resort	Bandung
+-7.18721	107.58144	1	Hotel	Shinta Corner Ranch and Resort	Raya Sukamenak No.21
+-7.18727	107.55376	32	Travel	ATV Pangalengan	Arture Indonesia Office, Jl. Situ Cileunca No.KM. 4, Warnasa
+-7.18727	107.55376	9	Sport	Wisata rafting	Jalan Situ Cileunca 4
+-7.18729	107.55859	38	Travel	Wisata Pangalengan	Bandung
+-7.18733	107.55388	35	Other places	Nirwana Adventure Indonesia	Jalan Situ Cileunca 11
+-7.18733	107.55388	50	Other places	Syahdzan 7 Adventure	Jalan Situ Cileunca 11
+-7.18750	107.55341	62	Travel	Parex Adventure	Jl. Situ Cileunca KM 4 kp. Cibeunying Pangalengan
+-7.18756	107.59299	30	School	Kober Darul Huda	Bandung
+-7.18768	107.58172	6	Church	Gereja Kristen Pasundan 'SILO' Jemaat Pangalengan	komp. Asrama SECATA Pangalengan
+-7.18772	107.55446	39	Restaurant	Warung Nasi Ibu Mimin	Jalan Raya
+-7.18781	107.59357	30	Mosque	Masjid Rohmatul Ummah	Jalan Kertamanah 97
+-7.18782	107.59322	20	School	SDN Pelita Jaya	Bandung
+-7.18809	107.55448	6	Restaurant	Warung Ayam Bakar Mamah Dedeh	Bandung
+-7.18842	107.59680	9	Hotel	Wisma Aceu	Kampung, Cipanas, Jl. Raya Kertamanah No.100
+-7.18851	107.57990	30	School	Sd It Danul Falah	Komplek Yayasan Pondok Pesantren Danul Falah, Jl Raya Pintu
+-7.18860	107.54892	70	Other places	NATURECAMP	Bandung
+-7.18864	107.55366	48	Car and motorbike	Kredit motor Honda Bandung	Jalan Raya Banjaran 677
+-7.18864	107.59744	31	Sport	Gor Central Cipanas	Bandung
+-7.18888	107.55338	66	Other places	BURUANadventure	Jl. Situ Cileunca
+-7.18891	107.58148	28	Beauty and barber	HoB Barbershop	Jl. Raya Pangalengan Cisangkuy No.54
+-7.18898	107.55296	5	Sport	PULO Adventure	Jl.raya situ cileunca DAM Pulo Pangalengan
+-7.18900	107.55274	45	Other places	Ayo adventure	Jl. Situ Cileunca
+-7.18906	107.55277	54	Other places	Hallo Adventure	datar orok, Jl. Situ Cileunca No.21
+-7.18916	107.55443	43	Travel	Rafting Pangalengan	Jl.Situ Cileunca (Dam Pulo)
+-7.18918	107.54961	17	Hotel	Villa Mutiara Hitam	Kp, Sirnasari, RT.04/RW.10
+-7.18921	107.58028	1	School	Pondok Pesantren Danul Falah Pangalengan Bandung	Jl. Cisangkuy dodik wetan km 43
+-7.18929	107.55182	44	Other places	Media wisata	Jl. Situ Cileunca
+-7.18933	107.57898	6	Hotel	Hotel Shinta Corner II dan Bobs Container	Peternakan Kuda Joy Star Farm, Jalan Cisangkuy Dodik
+-7.18936	107.55302	28	Travel	Situ Cileunca	Jl. Situ Cileunca No.19
+-7.18946	107.59611	29	Restaurant	Sale Cau Kencana Ibu Sinta	JL raya PTPN VIII kertamanah Kp. Cipanas, RT.04 Rw05
+-7.18968	107.55177	14	Sport	Aligator Rafting ARUNG JERAM	Bandung
+-7.18972	107.55070	24	Hotel	Hayati Farm	Jl. Situ Cileunca No.19
+-7.18976	107.54865	1	Hotel	Bumi Saddam Palayangan	Jl. Situ Cileunca
+-7.18976	107.55109	14	Sport	Arung Jeram Pangalengan	Ayo Adventure Basecamp, Jl Situ Cileunca Dam Pulo Pangalenga
+-7.18976	107.55109	53	Travel	Outbound Bandung/Pangalengan	Ayo Adventure Basecamp, Jl Situ Cileunca Dam Pulo Pangalenga
+-7.18980	107.55105	29	Other places	Elhaqi Adventure	Pinggir Danau, Jalan Situ Cileunca datar orok
+-7.18992	107.55117	2	Hotel	Bobocabin Pangalengan	Kp. Riung Gunung, RT.03/RW.07, Pulosari, Kec. Pangalengan, K
+-7.18992	107.55117	36	Other places	Venturra Pangalengan	Situ, Cileunca, Kec. Pangalengan, Kabupaten Bandung, Jawa Ba
+-7.18992	107.55117	52	Other places	Pangalengan Pariwisata	Kp. Cinangsi, desa. Pulosari, kec. Pangalengan
+-7.19019	107.58568	34	Travel	Carita Alam Hot Spring & Resort	Desa Margamukti, Kertamanah, Pangalengan
+-7.19020	107.55061	4	Hotel	Dwikora Sakti Home Stay and Cafe	Jl. Situ Cileunca No.16
+-7.19032	107.58086	29	Other places	Bumi Cisangkuy Pangalengan	Jl. Kp Cisangkuy, Ds Margamekar, Pangalengan
+-7.19038	107.55032	68	Travel	avatar adventure mandiri	jl situ cileunca, pangalengan, kec. pangalengan
+-7.19038	107.58698	53	Other places	Sekolah Calon Tamtama KOMPI SISWA - II	Pangalengan
+-7.19043	107.55035	35	Sport	Leo Adventure Official	Jln. Situ cileunca dam pulo pangalengan, Bandung
+-7.19043	107.55035	41	Other places	Rafting arum jeram palayangan	situ cilenca pangalengan
+-7.19043	107.55035	50	Travel	Rafting Bandung pangalengan	Wisata Rafting Bandung Pangalengan, Jalan Situ Cileunca 24
+-7.19047	107.54899	11	Hotel	Inspira Cabin	Kp. Sirnasari
+-7.19087	107.58219	48	Other places	Kebun teh malabar pangalengan	Bandung
+-7.19090	107.58398	26	Restaurant	Ayam kampung asli Pangalengan	Citere Resort Hotel, Jalan Raya Pangalengan 589
+-7.19125	107.58032	55	Other places	PT. UPBS Pangalengan	Margamekar, Pangalengan
+-7.19145	107.54784	67	Other places	Travel Rafting Pangalengan	Jl. Situ Cileunca, Warnasari, Kec. Pangalengan, Kabupaten Ba
+-7.19161	107.55475	39	Other places	Jembatan Cinta - Situ Cileunca	Situ Cileunca
+-7.19161	107.58240	40	Other places	Pusdik Secata Pangalengan Bandung Jawa Barat	Bandung
+-7.19162	107.58149	51	Other places	Pengalengan - Bandung	Bandung
+-7.19169	107.57415	41	Other places	Kp Karamat Desa Marga Mekar Pangalengan	Kp. Karamat, Desa Karamat
+-7.19171	107.58286	33	Church	Gereja Kristen Pasundan	Jalan Raya
+-7.19185	107.59081	35	Other places	Malabar Gunung Nini	Pangalengan
+-7.19187	107.58355	23	Car and motorbike	One Custom Modify	Jalan Raya Pangalengan 246
+-7.19194	107.58356	1	Hotel	Citere Resort Hotel	Jalan Raya Pangalengan 589
+-7.19205	107.57331	8	Cafe	Presto Coffee	Karamat Mulya No.20
+-7.19215	107.54683	57	Other places	Arung Jeram Cileunca	Kp. Cisuren, RT.03/RW.09
+-7.19215	107.58353	31	Restaurant	Ayam Goreng Rina Citere	Bandung
+-7.19241	107.56299	29	School	SDN Margabakti	Bandung
+-7.19253	107.52041	42	Shop	Adep Pain Sneakers	kp.wanasari desa warnasari rt03/02 kec.pangalengan kab.bandu
+-7.19266	107.58592	44	Other places	Secata Dodik II Pangalengan	Bandung
+-7.19267	107.54504	37	Other places	Venturra Pangalengan	Situ, Cileunca, Kec. Pangalengan, Kabupaten Bandung, Jawa Ba
+-7.19267	107.54504	49	Other places	Fast Rafting	Jl Datar orok Situ Cileunca Pangalengan
+-7.19267	107.54504	53	Other places	Pangalengan Pariwisata	Kp. Cinangsi, desa. Pulosari, kec. Pangalengan
+-7.19267	107.54505	32	Other places	Shifa Camp Pangalengan	jln situcileunca km 4 , kp cibeunying desa warnasari kecamat
+-7.19296	107.54554	71	Other places	Otter Adventure	Jl. Situ Cileunca No.KM. 04, RT.04/RW.09
+-7.19299	107.57626	65	Other places	Mako Yonzipur 3/YW Pangalengan	Bandung
+-7.19300	107.54491	49	Other places	Group House Cileunca	Kp. Cibeunying Jl. Situ Cileunca, RT.04/RW.09Cibeunying
+-7.19310	107.54614	65	Other places	Bamboosa Adventure	Kp.cibeunying situ
+-7.19313	107.54548	63	Travel	Southside Trip	Jl. Situ Cileunca
+-7.19314	107.54542	72	Other places	Raftrip Adventure	Jalan Situ Cileunca, Warnasari, Pangalengan
+-7.19315	107.54498	8	Hotel	Artana Guest House By ARBA	Jl. Situ Cileunca, RT.04/RW.09
+-7.19321	107.52743	36	Other places	Explore pangalengan	Jl.situcileunca,desa.warnasari kec.pangalengan kab.bandung 4
+-7.19321	107.52743	36	Travel	Alam asri adventure	Kp.parabon RT.01 RW.06 desa warnasari kec.pangalengan kab.ba
+-7.19327	107.54505	14	Cafe	Ngopdur	Jl. Raya Situ Cileunca RT.04 / RW.09 Kampung Cibeunying, War
+-7.19333	107.55054	44	Other places	Situ Cileunca	Bandung
+-7.19346	107.54529	41	Other places	UD Berkah Granola	Jl. Raya Pintu Kp.Citere Ds. Sukamanah Kec. Pangalengan , Ba
+-7.19371	107.54512	29	Restaurant	Dapur Titih	kode pos, Kp.Cibeunying No.Rt04/09
+-7.19381	107.54553	58	Other places	C-Rafting Pangalengan	Jl. Situ Cileunca No.KM. 4
+-7.19390	107.54543	33	Other places	Arture Indonesia	Jl. Situ Cileunca No.KM. 4
+-7.19392	107.54541	33	Sport	Villa Family Pangalengan Office	Jalan Situ Cileunca No.KM. 4
+-7.19394	107.54315	22	Hotel	Villa Land Salapan	Jalan Warna Sari No.09
+-7.19394	107.54646	46	Other places	Rafting Situ Cileunca	Objek Wisata Situ Cileunca, Jl. Situ Cileunca
+-7.19402	107.54570	45	Other places	wisataoutbound.id	Jln. Situ Cileunca
+-7.19404	107.54596	64	Other places	Traventureland - Raftingpangalengan.id	Obyek Wisata Situ Cileunca
+-7.19410	107.54609	35	Travel	Titiktemu.Group	Pangalengan, situ cileunca
+-7.19410	107.54609	44	Other places	Rafting Ngaprak Pangalengan	Situ Cileunca Wanasari Pangalengan
+-7.19410	107.54609	49	Other places	Happyadventurpangalengan	Pangalengan wisata situ cileunca
+-7.19410	107.54609	50	Other places	Camping Situ Cileunca	Situ cileunca pangalengan
+-7.19410	107.54609	53	Other places	villa 56	situ cilenca pangalengan
+-7.19410	107.54609	66	Other places	Bumi rafting pangalengan	situ cileunca pangalengan
+-7.19410	107.54609	68	Travel	Tour Guide Pangalengan	Situcileunca, Pangalengan, Bandung
+-7.19414	107.59108	53	Other places	Puncak Kebun Teh	Bandung
+-7.19423	107.54601	31	Other places	Outbound Cileunca Adventure Pangalengan Bandung	Jln Raya Terusan Situ Cileunca Km. 4 Desa Warnasari Kecamata
+-7.19427	107.54411	42	Other places	situ cilenca rafting	Jl.situ Cileunca.Desa warnasari.Kec.pangalengan
+-7.19427	107.54411	54	Travel	Rafting Wisata Pangalengan	Jln. Raya Situ Cilenca ,Desa Warnasari,Kec Pangalengan ,Kab
+-7.19427	107.54411	72	Travel	meclar experience	jl.situ cilenca warnasari pangalengan
+-7.19431	107.54105	21	Hotel	Villa Mutiara Pangalengan Bandung	Jl. Situ Cileunca
+-7.19431	107.54533	34	School	SMP Bhakti Pemuda	Bandung
+-7.19432	107.54509	10	Sport	ngaprakwahanganadventure	Situ Cileunca Wanasari Pangalengan
+-7.19440	107.54588	34	Other places	Palayangan River	Objek Wisata Situ Cileunca
+-7.19443	107.58032	21	School	SD Negeri Sukabungah	Bandung
+-7.19447	107.54513	7	Mosque	Mesjid Al Intishor	Jalan Situ Cileunca
+-7.19447	107.54619	30	Other places	Cileunca Park	Jl. Situ Cileunca Desa Warnasari Kecamatan Pangalengan
+-7.19452	107.54250	42	Other places	Puskesmas Warnasari	Unnamed Rd
+-7.19454	107.54494	64	Other places	Bayonet Adventure	kp cibenying situ Cileunca Pangalengan
+-7.19455	107.54490	67	Other places	cileuncaku	Bandung
+-7.19466	107.54478	27	Travel	Rafting Situcileunca Pangalengan	Jl. Situ Cileunca No.26
+-7.19469	107.54087	23	Hotel	Villa Azzahra Pangalengan	Unnamed Road
+-7.19471	107.54475	50	Other places	Citere Camping Ground	Jl. Situ Cileunca
+-7.19475	107.54336	35	Other places	Gathering Pangalengan Bandung	Pangalengan - Cukul
+-7.19479	107.54456	33	Restaurant	Rosemary Resto	Jl. Situ Cileunca No.37
+-7.19484	107.54332	54	Other places	Mainstream rafting	Wisata situ, Jl.situ cileunca, Warnasari
+-7.19491	107.58479	58	Other places	Citere, Pangalengan	Bandung
+-7.19498	107.54398	1	Hotel	De Bloem Lakeview Villa	Jl. Situ Cileunca
+-7.19503	107.54531	27	Travel	Camping Situ Cileunca Pangalengan	Jl. Situ Cileunca, Pangalengan
+-7.19505	107.54385	68	Travel	HDC Adventure	HDC ADVENTURE BANDUNG
+-7.19508	107.54189	33	Travel	Situ Cileunca Pangalengan Bandung	Jln. Situ Cileunca, Desa Warnasari, Kecamatan Pangalengan
+-7.19558	107.53965	54	Other places	MTs Jama'aturrohmah	Kp Warnasari RT 04 RW 01 Ds Warnasari Kec Pangalengan 40378
+-7.19563	107.54159	34	Other places	Main Di Pangalengan	https://maps.app.goo.gl/J5jZVdBPniBWumrw5
+-7.19567	107.56724	45	Cafe	Mi Baso & Seblak	Bandung
+-7.19633	107.58736	2	Hotel	Harry's Farm Villa	Jl. Raya Pangalengan
+-7.19644	107.58745	40	Beauty and barber	Chep Haircut	jalan raya parki rt.4 rw 1 pangalengan
+-7.19647	107.54314	41	Hotel	Montana Glamping 2	Kp. Wanasari Desa, RT.001/RW.009, Wanasari, Kec. Pangalengan
+-7.19664	107.54575	33	Other places	Ruang Riung Gunung	Riung Gunung, RT.01/RW.07, Pulosari, Kec. Pangalengan, Kabup
+-7.19664	107.54575	48	Other places	Ecoethno Leadcampsite	CIbuluh Pulosari Situ Cileunca
+-7.19664	107.54575	50	Other places	MDTA Al-Falah	Kp Pasirmalang RT 03 / RW 04, Desa Margaluyu
+-7.19664	107.54575	51	Travel	Rahong Adventure	Jl. Rahong, Pulosari Kec Pangalengan Kab. Bandung
+-7.19679	107.54596	27	Other places	Cileunca Lakeside	Kp. Parabon Desa
+-7.19689	107.59564	11	Cafe	ARF.NET	Jalan Raya Pangalengan 1
+-7.19696	107.56678	44	Travel	Parac Adventure	Jl situ cileunca, Pulosari
+-7.19772	107.54967	44	Other places	Cibuluh Park and Camping Ground	Bandung
+-7.19823	107.55061	59	Other places	Lembaga Masyarakat Desa Hutan Sukamanah	Kampung Baruibun, RT.05/RW.14
+-7.19851	107.55292	30	Hotel	Pondok Cibuluh	Bandung
+-7.19853	107.55140	62	Other places	Mulyawangi	Kp. Puncak Mulya Rt. 02/06 Ds. Sukaluyu
+-7.19900	107.56820	65	Other places	Sejara id	Jalan Kampung Cinangsi 5
+-7.19921	107.59477	41	Other places	Sabani FARM	Jalan Raya Pangalengan 11
+-7.19962	107.59120	24	School	SD Negeri Citere	Bandung
+-7.19973	107.58990	4	Restaurant	Kios Pupuk Rimba Jaya	Jl. Raya Pangalengan No.15
+-7.19982	107.54830	53	Other places	Desa puncul kec margamulya pangalengan	Bandung
+-7.19998	107.58858	24	Cafe	Sunny Cafe	Jalan Raya Pangalengan 11
+-7.19998	107.58858	50	Other places	BIROE Computer	Jalan Raya Pangalengan 11
+-7.19999	107.54284	0	Hotel	The Parabon Land	Kp. Parabon, RT.01/RW.06

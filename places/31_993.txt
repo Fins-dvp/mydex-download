@@ -1,0 +1,417 @@
+3.10207	99.30764	40	Shop	Dot Cell	Jl. Sangnawaluh Kerasaan
+3.10387	99.30622	47	Other places	SMP IT Handayani	Marihat Bandar
+3.10538	99.30964	19	Hotel	Simpang Kalvin	Simpang Kalvin
+3.10577	99.31036	29	Shop	Panglong Bandar Jaya	Bandar
+3.10645	99.30829	25	Church	Mesjid Al Barokah	Huta VI
+3.10663	99.31135	1	School	SMA Negeri 2 Bandar	Jalan Siantar-perdagangan No.103 Kerasan Pematang Bandar Dol
+3.10885	99.31249	30	Other places	MIS Amal Bakti Muslimin	Jl. Pm
+3.10955	99.31267	65	Other places	Fafo Studio Poto	Batu VI Huta II Marihat Bandar
+3.10984	99.31287	31	Restaurant	Ayam Bakar Belecan	Jl. Sangnawaluh Kerasaan
+3.11000	99.34099	38	Other places	Boluk, Bosar Maligas, Simalungun	
+3.11056	99.32507	40	Shop	toko Rolen	Unnamed Road
+3.11105	99.31348	36	Cafe	Warung 51	Simalungun
+3.11155	99.31338	28	Church	HKI Nagori Marihat Bandar	Simpang
+3.11314	99.31406	22	School	SD Negeri 095245 MARIHAT BANDAR	Simalungun
+3.11368	99.31474	50	Other places	Balai Desa Marihat Bandar	Simalungun
+3.11379	99.31525	22	Church	HKBP Simpang Dolok Sinumbah	Simalungun
+3.11481	99.31439	61	Other places	Faisal Photo	JL Siantar - Perdagangan
+3.11570	99.31281	20	Church	GMAHK Simp. Dosin	Simalungun
+3.11604	99.31479	7	Cafe	Nabilah Cafe & Resto	Jl. Sangnawaluh Kerasaan
+3.11606	99.31608	28	Church	GMI Hesung Simpang Dosin	Simalungun
+3.11610	99.31647	7	Restaurant	Warung Trafu	Unnamed Road
+3.11611	99.31484	16	Mosque	Masjid Raya Simpang Dosin	simpang dosin marihat bandar
+3.11615	99.31673	18	Shop	Tao Cell	Simalungun
+3.11702	99.31711	26	School	Sd it marihat bandar	Simalungun
+3.11775	99.31406	36	Hotel	Simpang dosin	Simalungun
+3.11960	99.31576	9	Restaurant	Wira Flora	Huta V
+3.11988	99.31588	6	Cafe	Warung Tanjaan	Jl. Kolam
+3.12047	99.31577	34	Cafe	Rara TST	Simalungun
+3.12081	99.31609	22	Mosque	Masjid Taqwa Muhammadiyah	Jl. P. Siantar KM 4,7 M. Bandar
+3.12083	99.31573	36	Restaurant	Warung bakso mas putra	Jl. Pematang Siantar
+3.12083	99.31857	35	Other places	Yayasan BAYT Al Hikmah Marihat Bandar	Simalungun
+3.12109	99.31620	33	Shop	Venny shop	Simalungun
+3.12284	99.31655	18	Restaurant	Bakso Malang	Simalungun
+3.12332	99.31691	50	Other places	Taman Hewan Pematangsiantar	Jl. Gunung Simanuk Manuk No. 2
+3.12512	99.31723	1	Cafe	Rumah Kopi DINDA	Jln. Perdagangan km 4,8 Landbow
+3.12535	99.31723	32	Restaurant	Eva Bakery	Jln besar siantar perdagangan. Km 4,2
+3.12555	99.31725	19	Restaurant	Al-Barokah Caffe Resto & Mart	Jl. Perdagangan Pematangansiantar No.km 4
+3.12635	99.31770	18	Restaurant	Warung Bakso Mbak Neng	Simalungun
+3.12676	99.34358	49	Other places	PKS Sei Mangkei PTPN III	Simalungun
+3.12719	99.31812	5	Mosque	Masjid Al-Ikhlas	Nagori, Jl. Pematang Siantar No.Km. 4
+3.12738	99.34488	40	Other places	Palm Kernel Oil Mill	KEK
+3.13110	99.33973	33	Mosque	Masjid Al Ikhlas m	Simalungun
+3.13189	99.34255	34	Other places	PT Industri Nabati Lestari	Unnamed Road
+3.13206	99.32907	38	School	SD 097811	Huta III Timbaan, Timbaan, Bandar
+3.13213	99.31944	6	Shop	Deco 100 Supermarket	Jl. Pematang Siantar
+3.13260	99.31920	26	Other places	Mutiara Landbouw Village	Jl. Pematang Siantar
+3.13432	99.30648	14	Church	Gereja HKBP Bandar Buttu	Perdagangan-tomuon
+3.13436	99.33489	71	Other places	Water Intake	KEK
+3.13504	99.33733	39	Beauty and barber	Imel Beauty Salon	Jalan Mayang
+3.13512	99.31991	57	Other places	Bengkel Bintang Jaya	JL Siantar - Perdagangan
+3.13528	99.30830	28	Restaurant	Ikan Mas Bombongan	Bombongan
+3.13550	99.30610	14	Church	Gereja HKBP Bandar Buttu	Perdagangan-tomuon
+3.13573	99.31227	23	Restaurant	RM. Balian Jaya	Jl. Gereja Bandar Buntu
+3.13578	99.34943	43	Other places	Sei Mangkei Dry Port	Perdgangan
+3.13674	99.33778	62	Other places	Gedung Mitra Graha PTPN 3	Bosar Maligas
+3.13682	99.33901	31	School	SD Negeri 091690 Sei Mangkei	Simalungun
+3.13700	99.33983	26	Church	Gereja Oikumene	Simalungun
+3.13772	99.35178	14	Bank	Bank BNI Kantor Kas Sei Mangkei	Bosar Maligas
+3.13871	99.32916	17	Hotel	Timbaan Citty	
+3.13907	99.33766	42	Other places	Poliklinik Kebun	Jalan Sei Mangka
+3.13909	99.33761	15	Hospital	Faskes Sei Mangkei	Sei Mangkei
+3.13930	99.32066	24	School	SD Negeri 091626 Bandar Maratur	Jalan Jend Sudirman
+3.14038	99.32103	50	Other places	PT. Gunpur Persada Membangun	Jl. Siantar Perdagangan km 33 Simpang Parsaoran, Pematang Ke
+3.14084	99.37675	28	School	Yayasan Smp Mardi Wiyata Utama Gunung Bayu	Gunung Bayu
+3.14258	99.32133	27	Other places	Maju Berkat Fashion And Brilink	Jalan Jenderal Sudirman 123
+3.14258	99.32133	29	Other places	SMK Negeri 1 Bandar	Jln.Sudirman
+3.14261	99.32146	54	Car and motorbike	Evan Doorsmer	Jalan Jend Sudirman
+3.14332	99.32155	9	Church	HKBP Bandar Maratur	Simalungun
+3.14589	99.33053	25	Mosque	Masjid Nurul Ikhlas	Bosar Maligas
+3.14626	99.30238	39	Sport	Cv Afdillah Trans	perdagangan
+3.14626	99.35020	38	Other places	PT.Aice Sumatera Industry	Jalan Kelapa Sawit I
+3.14863	99.32929	66	Other places	Pinggersungeh Miniroom	Huta V Kucingan, Nagori Sei Mangkei, Kec. Bosar Maligas
+3.14900	99.32729	37	Other places	Sungai Bolon	Simalungun
+3.15000	99.33328	47	Other places	Sdn 091711 Pasar Baru	Perdagangan-tomuon
+3.15000	99.33330	12	Shop	Chen Gaming	Jln S.M Raja no 606
+3.15000	99.33330	29	Restaurant	Eva Bakery	Jln besar siantar perdagangan. Km 4,2
+3.15045	99.32298	7	Shop	Dakori Ponsel	Jl. Pematang Siantar No.207
+3.15055	99.30269	28	Mosque	Masjid Nurul Falah	Perdagangan
+3.15100	99.35054	39	Other places	P T. Evyap Sabun Indonesia	Jl. Kelapa Sawit No 1, Kawasan Ekonomi Khusus Sei Mangkei
+3.15101	99.32333	57	Other places	Ganie Radio Simalungun	Jl. Pematang Siantar No.207
+3.15221	99.32392	26	Cafe	Cafe RATU NAZWA JAYA	Jl. Pematang Siantar
+3.15347	99.32524	29	Other places	MTsN 1 Simalungun	Jl. Asahan No.Km. 01
+3.15356	99.31242	3	Cafe	One Coffee	Jl. Bandar Jawa
+3.15403	99.38735	65	Other places	Swimming Pool MHB	Lima Puluh
+3.15443	99.32452	57	Beauty and barber	Luxy Salon	Jl. Pematang Siantar
+3.15459	99.33595	6	Cafe	cNZ Coffee	Jl. Mayang
+3.15464	99.33101	42	Other places	Nangin_mengemudi	jl.merdeka perdagangan depan gedung dwi tunggal samping lion
+3.15489	99.33566	35	Shop	rahmat service	Simalungun
+3.15518	99.33589	5	Restaurant	DK Square Perdagangan	Jl. Mayang
+3.15525	99.31386	7	Cafe	Kenak Kopi	Jl. Bandar Jawa
+3.15528	99.33590	53	Other places	Klinik Pandawa	Jalan Sisingamangaraja 2
+3.15548	99.37753	41	Other places	Mangkai Baru	Batu Bara
+3.15569	99.32032	33	Hotel	Perumahan Java Residence	Jl. Bandar Jawa
+3.15591	99.31676	1	Cafe	Soedirman Coffee and Space	Jl. Kampung Jawa, Jl. Bandar Jawa Sebelah Masjid Al-Akbar
+3.15613	99.32490	28	Other places	MTs Negeri 1 Simalungun	jalan Asahan km. 01 Dolok Sinumbah, Perdagangan, Simalungun
+3.15615	99.33485	28	Other places	Smp S Satrya Budi	Jalan Amal
+3.15642	99.33646	17	Mosque	Masjid AL MUNAWWARAH Perdagangan Kec.Bandar	Perdagangan
+3.15653	99.33609	24	Mosque	Masjid Agung Al Munawwaroh	Simalungun
+3.15680	99.33683	49	Other places	Piscok Jago Perdagangan	jalan siantar perdagangan
+3.15682	99.31385	40	Church	GPI Sion Parluasan Kota	Simalungun
+3.15705	99.32437	32	Shop	Ester Florist	Jl. Sudirman simpang kp.jawa, Perdagangan lll
+3.15712	99.32452	49	Travel	Loket Bus Perdagangan Trans	Jalan Sisingamangaraja
+3.15722	99.32453	31	Restaurant	RM BPK Tambar Malem	Jl, Sisingamangaraja ,perdagangan
+3.15725	99.32458	52	Other places	Nangin Travel	#perdagangan (jl.merdeka depan BANK BRI )\n#lima puluh (depa
+3.15725	99.33457	27	Cafe	Warung Kombur Pedas	Simpang Mayang Gg Rahayu
+3.15727	99.33566	11	Cafe	Bakso Artomoro Simpang Mayang	Unnamed Road Jl. Mayang
+3.15727	99.34013	34	Restaurant	Sate Padang Citra	Simalungun
+3.15729	99.33715	36	Other places	Kampung padang	gang air bersih
+3.15730	99.32458	14	Health	Klinik Pratama ATHA	Jalan Sisingamangaraja 2
+3.15743	99.33568	36	Other places	Klinik dr. Helmi Sinaga	Jl. Mayang
+3.15745	99.31477	43	Shop	Febrian Accessories	Jln.Terminal baru No.252
+3.15747	99.32478	23	Church	Gereja HKBP Perdagangan Kota	Simalungun
+3.15751	99.32911	22	Place of worship	Vihara Avalokitesvara	Jl. Sandang Pangan No.932
+3.15770	99.32677	11	Shop	Labelle aurora	Jl. Sisingamangaraja No.470
+3.15778	99.32611	12	Bank	Bank Mandiri Pematangsiantar Perdagangan	Jl. SM. Raja Tanah Jawa No.488
+3.15788	99.32475	5	Restaurant	RM Padang Panjang	Jl. Jenderal Sudirman No.234B
+3.15790	99.32445	27	Pharmacy	Toko Obat Restar	JL Sudirman, No. 231, Perdagangan
+3.15791	99.33544	-9	Indomaret	Indomaret Simpang Mayang Perdagangan	Simalungun
+3.15796	99.32741	24	Government office	Mamitta Siallagan	Jalan Sisingamangaraja 449
+3.15797	99.32524	23	Minimarket	Cv. Sanggup Yamaha Motor	Jalan Sisingamangaraja Perdagangan I Bandar
+3.15800	99.32549	5	Hotel	Prima Graha Hotel	Jl. Sisingamangaraja No.62
+3.15801	99.34097	19	School	SMK Swasta Satrya Budi	Jl. Sangnawaluh No.100
+3.15801	99.34160	27	Mosque	Masjid Al Haqqul Muminin	Jl. Asahan
+3.15803	99.32639	7	Shop	RAYA Ponsel	Jl. Sisingamangaraja
+3.15804	99.31810	39	Other places	Rumah Singgah Lintang	Huta V Bandar jawa Perdagangan 21184
+3.15804	99.31810	40	Other places	Star Skin Clinic Perdagangan	Jl. Pajak Baru No. 100 (Ruko Biru) Perdagangan
+3.15804	99.32564	10	Shop	Toko Anda Electronics	Jl. Sisingamangaraja No.435
+3.15805	99.32652	42	Restaurant	SS Fried Chicken Perdagangan	Jl. Sisingamangaraja No.459
+3.15809	99.32684	28	Other places	Kantor Pos Perdagangan	Jl. Sisingamangaraja No.Kel No. 463
+3.15814	99.32741	57	Car and motorbike	Auto Motor	Jl. Sisingamangaraja
+3.15816	99.32439	8	School	Ganesha Operation	Jl. Jenderal Sudirman samping RM Padang panjang No.239 A & B
+3.15823	99.32757	32	Shop	Star Cell	Sei Mangkei Bosar Maligas
+3.15825	99.32764	47	Pharmacy	Apotik Nathasya	Sei Mangkei Bosar Maligas
+3.15838	99.32776	13	Hotel	Hotel M.c.a Perdagangan	Simalungun
+3.15841	99.33508	25	Restaurant	RM Nusantara	Jl. Asahan
+3.15842	99.32777	53	Other places	GA CAFE	jln sisingamangaraja
+3.15843	99.33519	8	Shop	Toko Padang	sebrang simp, Jl. Asahan Jl. Mayang
+3.15847	99.32801	3	Restaurant	Quality Fried Chicken	Jl. Sisingamangaraja
+3.15855	99.32832	4	Cafe	Sarinande	Jl. Sisingamangaraja No.510
+3.15857	99.32847	6	Restaurant	Kolding Wak Etek	Jalan SM Raja
+3.15858	99.32836	35	Pharmacy	Apotek perdagangan	Jl. Sisingamangaraja No.66
+3.15862	99.32932	1	Cafe	Dapoer mamak cafe perdagangan	Jln.mesjid No.898
+3.15863	99.32828	11	Sport	Toko Sepeda Deli	Jl. Sisingamangaraja No.525, RW.PERDAGANGAN
+3.15865	99.32730	40	Restaurant	Toko jakarta	Jalan MH Muhidin, PANGKALPINANG, SUMATERA SELATAN
+3.15866	99.33490	29	Restaurant	Rm Virana	Jl. Asahan
+3.15871	99.32825	24	School	Perguruan Kristen Methodist Immanuel	Jl. Gereja
+3.15872	99.32841	4	Shop	Orio 22 Jitu Cell	Jl. Sisingamangaraja No.527
+3.15873	99.32954	5	Restaurant	Lormes	Jalan imam bonjol
+3.15877	99.32848	3	Sport	Toko Sepeda Ali50	Jalan Sisingamangaraja 527
+3.15877	99.32874	42	Beauty and barber	Salon Bali	Jl. Sisingamangaraja No.542
+3.15878	99.32323	40	Other places	SMA RK Abdi Sejati Perdagangan	Jalan Jenderal Sudirman 273
+3.15882	99.32845	14	Car and motorbike	Yamaha Expo Perdagangan	Jl. Sisingamangaraja No.529-531
+3.15886	99.32871	19	Bank	Bank Mestika	Jl. Sisingamangaraja No.540 RW, RW.Perdagangan
+3.15889	99.32877	37	Restaurant	RM. Keluarga	Jl. Sisingamangaraja No.540
+3.15890	99.32993	39	Hotel	Wisma Idola	Simalungun
+3.15890	99.34306	4	Hotel	Green Star Park	Jl. Asahan, Simp. kubah Huta III Nagori
+3.15892	99.32350	41	Government office	Pastoran Katolik	JL. Jend Sudirman, No. 263, Bandar, 21184
+3.15892	99.32896	13	Shop	Millenium Baru Ponsel	Jl. Sisingamangaraja No.555
+3.15893	99.32835	2	Shop	Hengky Cellular	Jl. Sandang Pangan
+3.15893	99.32886	16	Bank	Bank Sumut	Jl. Sisingamangaraja
+3.15896	99.32298	5	School	SMP Swasta Abdi Sejati	Jl. Jenderal Sudirman No.293
+3.15902	99.33055	42	Other places	Yayasan Sosial Bakti	Simalungun
+3.15905	99.32431	13	Church	Gereja Katolik Kristus Raja	Jl. Jenderal Sudirman No.3
+3.15908	99.33473	5	Alfamidi	Alfamidi Perdagangan 1	8f650cae2a24b92
+3.15911	99.31876	4	Cafe	Waroeng Mieso Garuda	Jl. Garuda
+3.15911	99.34307	2	Hotel	Greenstarpark Simalungun Hotel & Waterpark Managed By Ecotels Indonesi	Jl.Simpang Kubah Huta III Nagori Bandar Perdagangan
+3.15911	99.34310	17	Park	Starpark Simalungun	Simalungun
+3.15914	99.32956	46	Shop	Toko Sahabat Elektronik	Kota perdagangan
+3.15916	99.32329	32	School	SMP Swasta ABDI SEJATI PERDAGANGAN	Perdagangan-tomuon
+3.15920	99.32917	37	Travel	Loket Marisi Jaya	Simalungun
+3.15920	99.33458	7	Shop	Warung Burung Sebrang	Jl. Asahan
+3.15923	99.33459	27	Shop	Sumber Jaya Toko	Jalan Sisingamangaraja 449
+3.15929	99.34405	59	Other places	SPPBE PT Sumber Wijaya	Simalungun
+3.15935	99.32983	47	Other places	VIVO STORE perdagangan	JL.SISINGAMANGARAJA PAS DISAMPING SORUM HONDA
+3.15937	99.33456	39	Car and motorbike	Karya Baru	JL. Sisingamangaraja, No. 99, Bandar, 21184
+3.15944	99.33439	4	Cafe	Coffee Solve	Jl. Asahan
+3.15946	99.32978	7	Shop	Pedoman Jaya	Jl. Sisingamangaraja
+3.15951	99.34167	25	School	Mts Madani Perdagangan 2	Gg. Reformasi
+3.15963	99.33011	15	Shop	Chen Gaming	Jln S.M Raja no 606
+3.15967	99.32790	37	Restaurant	Donken sk	LOK.gerai di Kota Perdagangan depan toko Bandung Jaya
+3.15974	99.32787	2	Shop	Global Fashion	Perdagangan, Jl. Veteran
+3.15979	99.32944	72	Other places	Sampantao News	Jl. Karya Bakti
+3.15980	99.32942	6	Government office	SMK Swasta Dr. Cipto Mangun Kusumo	Jl. Karya Bakti
+3.15982	99.33035	7	Pharmacy	Apotik Perdagangan	Jalan Sisingamangaraja Sei Mangkei Bosar Maligas
+3.15983	99.33357	33	Shop	An Nazli Parfum	Jl. Sisingamangaraja No.580
+3.15985	99.32445	56	Other places	CU Maju Bersama Perdagangan	Jalan Sudirman
+3.15987	99.33035	8	School	Yayasan Asrama Putera ST Fransiskus Assisi	Jalan Dr Sutomo
+3.15990	99.33359	6	Restaurant	Bakso Mas Sugeng	Jl. Asahan
+3.15991	99.32442	1	Government office	KP2KP Perdagangan	Jalan Jenderal Sudirman 293
+3.15992	99.33054	36	Other places	Klinik Pandu Perdagangan	Perdagangan - Tomuon, Jl. Sisingamangaraja No.627
+3.15995	99.33358	11	Restaurant	Waroeng Durian Ki'tha	jln.asahan
+3.15998	99.31423	27	Restaurant	Pasar Modern Perdagangan	Simalungun
+3.15999	99.32510	3	Bank	Bank BRI Unit Perdagangan	Jl. Merdeka No.16
+3.15999	99.32740	41	Restaurant	Mie pangsit Veteran	Jl. Veteran No.35
+3.16000	99.31432	37	Shop	Desni SBK	Simalungun
+3.16004	99.32781	12	Cafe	Kedai Kopi Sapporo I	Jl. Sandang Pangan
+3.16004	99.32782	3	Shop	Extra Ponsel	Jl. Sandang Pangan No.26
+3.16006	99.33024	72	Other places	Chenryu Homecafe	Jalan Sisingamangaraja 527
+3.16011	99.31372	12	Shop	Pasar tradisional perdagangan	Pasar baru perdagangan 12-17A
+3.16012	99.33060	-1	Indomaret	Indomaret	Jalan Sisingamangaraja Bandar Simalungun Sei Mangkei Bosar M
+3.16022	99.32522	68	Other places	BEKEN PetShop	Jalan Merdeka 125
+3.16027	99.33783	46	Restaurant	Warung Lontong Malam	Unnamed Rd
+3.16029	99.32441	10	Hotel	Kost Sudirman	Jl. Jenderal Sudirman No.231
+3.16030	99.33336	38	Other places	Jembatan Sungai Bah Bolon Perdagangan	Jl. Asahan
+3.16032	99.37469	23	Mosque	Mesjid Al-Hidayah	Batu Bara
+3.16033	99.32681	34	Other places	Western Union	Jl Gereja No 520 Pematang Bandar, Bandar Pematang Bandar
+3.16036	99.37867	40	Other places	Mangkai Baru	Batu Bara
+3.16042	99.32583	35	Church	GPDI IMMANUEL Perdagangan	Jl. Merdeka
+3.16042	99.32761	34	Car and motorbike	Jupiter Motor	Jl. Sandang Pangan
+3.16043	99.32538	4	Hospital	RSU Karya Husada	Jl. Merdeka No.12-18
+3.16043	99.32717	14	Church	Gereja Penyebaran Injil Filadelfia	Jl. Gereja No.44
+3.16043	99.33107	16	Travel	Loket PMH	Jln.kartini,samping PB.perdagangan 1,kec:bandar,kab:Simalung
+3.16045	99.33213	17	Cafe	Lgian Cafe	Jl. Sisingamangaraja No.62
+3.16046	99.33216	35	Restaurant	Waroeng Cahaya Papadu	Jl. Sisingamangaraja
+3.16047	99.33230	38	Cafe	Caffe Zhai Siregar	Jl. Sisingamangaraja No.580
+3.16048	99.33099	3	Cafe	Dot Cafe	Jl. Kartini
+3.16055	99.33137	5	Cafe	Double J Coffee	Jl. Kartini
+3.16060	99.32751	59	Car and motorbike	Bengkel Alaska	Jl. Sandang Pangan No.50
+3.16062	99.32446	28	Shop	Star Cell	Jl. Jenderal Sudirman No.293
+3.16066	99.33103	5	Restaurant	Sehati BAKERY & CAKE SHOP	Jl. Kartini No.67KEL
+3.16066	99.33116	45	Beauty and barber	Fiza Salon	Jalan Kartini
+3.16072	99.32634	54	Other places	Kantor Notaris Gunawan Tarigan	Jl. Merdeka No.42 B
+3.16075	99.32867	33	Church	Gereja Kristen Protestan Simalungun Perdagangan	Simalungun
+3.16079	99.32972	25	Mosque	Masjid Baiturrahman	Jl. Sutomo
+3.16080	99.31099	43	Other places	Rumah Qur'an & Anak Yatim Asma'ul Husna Yayasan Pemakmur Masjid	Komplek Tanah Pemda Kel. Perdagangan III, Kec. bandar
+3.16080	99.31463	10	Cafe	El Coffee	Simalungun
+3.16082	99.31092	34	Other places	Rumah Quran dan Anak Yatim Yayasan Pemakmur Masjid	Simalungun
+3.16087	99.33102	59	Other places	Ahmadsyah chanel	Jalan Kartini 680
+3.16090	99.30209	52	Other places	Smk Swasta Al Washliyah 2 Perdagangan	Jalan Stadion 3
+3.16095	99.31451	29	Shop	Simarmataa Collectiion	Jl. Rajamin Purba
+3.16097	99.32784	13	Church	GKPI Perdagangan	Jl. Gereja
+3.16098	99.32448	8	Restaurant	Dapoer Kita	Jl. Jenderal Sudirman
+3.16099	99.33114	23	Sport	Global Photo and Fishing	Jl. Kartini No.685
+3.16104	99.33119	19	Sport	Good Gym	Jl. Kartini
+3.16105	99.38862	25	Shop	Bengkel Las Encut	Lima Puluh
+3.16110	99.33238	21	School	MTS Al-Washliyah Perdagangan	Jalan Kartini 5
+3.16111	99.32505	46	Other places	PP London Sumatra Indonesia	Kompl Bahlias Estate,Sigulanggulang,Siantar Utara, PERDAGANG
+3.16120	99.32719	27	Church	Gereja Gpdi	Jl. Merdeka
+3.16123	99.33097	37	Cafe	jl sutomo perdagangan	Jl. Sutomo
+3.16127	99.32749	43	Other places	BPR Bandar Jaya	Jl Merdeka No. 70
+3.16131	99.32738	14	Pharmacy	Apotek Morganda Farma	Jalan Merdeka Jalan Pematang Siantar 74
+3.16132	99.33113	27	Car and motorbike	Toko Ban Metro	Jalan Sutomo Kel. Perdagangan I Kec. Bandar Kab. SimalungunS
+3.16134	99.32870	52	Other places	SD Swasta Methodist Perdagangan	Jl. Gereja No.62
+3.16139	99.32868	23	Church	Gereja Methodist Indonesia	Jl. Gereja No.62
+3.16141	99.32752	38	Bank	PT. BPR Perdagangan NBP	Jl. Veteran No.107
+3.16141	99.32828	10	Church	Gkps Mayang	Perdagangan
+3.16142	99.31452	7	Shop	Toko Kembar	Depan Terminal Baru Kota Perdagangan
+3.16143	99.32611	24	Church	Gereja HKI Resort Khusus Perdagangan	perdagangan
+3.16147	99.33145	42	Shop	Toko Hai Fashion	Jl. Kartini
+3.16149	99.32970	26	Other places	Polsek Perdagangan	Jln. Gereja
+3.16149	99.33289	1	School	SMK Swasta AL Washliyah 2	Jl. Stadion No.2
+3.16153	99.32738	45	Travel	Terminal Lama Perdagangan	Simalungun
+3.16155	99.32790	32	Restaurant	Mie Pangsit Merdeka	Jl. Merdeka
+3.16159	99.32869	13	Church	GMI Immanuel Perdagangan (印尼衛理公會三板頭華語以馬內利堂)	Simalungun
+3.16159	99.38541	15	Government office	Dinas Peternakan Dan Perkebunan Batu Bara	Jl. Mangkai Lama Desa Mangkai Baru
+3.16160	99.33230	8	School	SMK Negeri 1 Martapura	Jalan Pendidikan 79
+3.16161	99.33132	6	Shop	Serba Jadi Ponsel	PERDAGANGAN, Jl. Kartini No.38
+3.16170	99.32680	66	Other places	Genqy Vita indriani	Huta V Bandar jawa
+3.16171	99.33350	53	Other places	Smk Swasta Al Washliyah 2 Perdagangan	Jalan Stadion 3
+3.16178	99.33315	47	Other places	STAI Panca Budi	Simalungun
+3.16180	99.33324	2	School	Smk Swasta Panca Budi Perdagangan	Jl,Stadion No.4
+3.16181	99.33131	31	Restaurant	Bakso Mas Kurdi	Jl. Kartini
+3.16181	99.33321	47	Other places	SDN 091688 Gunung Bayu	Afdeling VI Gunung Bayu
+3.16182	99.33134	63	Other places	Percetakan Viartha	PERDAGANGAN, Jl. Kartini No.46
+3.16188	99.32821	39	Shop	Sarah Florist	Jl. Merdeka No.1214
+3.16189	99.32987	25	Government office	Kantor Lurah Perdagangan	Simalungun
+3.16189	99.33105	25	Restaurant	RM.Sari Laut Segitiga Perdagangan	jl veteran
+3.16192	99.32851	56	Beauty and barber	Sese Saloon	JL Merdeka, Perdagangan
+3.16193	99.32804	39	Other places	Adagio Music Centre Perdagangan	Simalungun
+3.16194	99.32910	46	Other places	Kantor Koramil 06 Bandar	Simalungun
+3.16194	99.33144	39	Cafe	Warkop Keluarga	Jl. Kartini
+3.16197	99.32892	40	Shop	Ud Prima Beken Petshop	Jl. Merdeka No.118
+3.16201	99.32829	23	Restaurant	Bakso Semarang Perdagangan	Simalungun
+3.16203	99.32115	46	Other places	Pt. Bahlias Research Station	Perdagangan-tomuon
+3.16208	99.32880	3	Shop	Beken ponsel	Jl. Merdeka No.118
+3.16210	99.32971	59	Other places	perumahan indah permai	Simalungun
+3.16215	99.37563	69	Other places	Yusfiyanti group	Desa MANGKAI BARU dusun 1
+3.16216	99.32875	52	Beauty and barber	Senly Saloon	Jl. Merdeka
+3.16216	99.33168	35	Other places	Puskesmas Perdagangan	Perdagangan
+3.16217	99.32718	39	Other places	Perpustakaan Perdagangan	586G+VV7
+3.16217	99.33047	21	Government office	Kantor Camat Bandar	Jl. Rajamin Purba
+3.16222	99.33134	19	Sport	Segitiga Perdagangan	Jl. Merdeka
+3.16228	99.31469	8	Cafe	Viar Food Court	Jl. Rajamin Purba
+3.16229	99.34021	39	Other places	Tangkahan Pasir Sederhana	Jln Sederhana 2
+3.16235	99.31187	9	Cafe	King Kopi J&F	Simalungun
+3.16238	99.30148	23	Restaurant	Cafe Nusantara	Bandar
+3.16239	99.32970	16	Government office	Pt.pln Rayon Perdagangan	Simalungun
+3.16240	99.32070	61	Other places	Pelaminan Buk Broto	Jalan Rajamin Purba 1
+3.16240	99.33304	38	Other places	SD Negeri 091621 Perdagangan	Jl. Stadion, Perdagangan
+3.16248	99.31435	37	Health	Klinik Mitra Sehati	Simalungun
+3.16248	99.32068	27	Shop	MariJaya Laundry	Jalan Rajamin Purba 1
+3.16251	99.31703	15	Bank	Bri Kanca Perdagangan	Jalan Rajamin Purba 7
+3.16252	99.31680	20	Cafe	Sapporo Cafe	Jl. Rajamin Purba
+3.16253	99.32085	9	Restaurant	Noboels fresh chicken	Jln rajamin purba pasar 1a Perdagangan lll
+3.16253	99.32413	27	Restaurant	Toko Sembako Seramah	Jl. Rajamin Purba SH
+3.16255	99.33297	29	Mosque	Masjid Taqwa Muhammadiyah	Simalungun
+3.16256	99.31691	7	Shop	Ghona Boutique	Jl. Rajamin Purba
+3.16257	99.31583	6	Shop	Toko Lam Uli Jaya Shoes	depan RSUD, Jl. Rajamin Purba
+3.16257	99.31784	24	Restaurant	Bakso Sidodadi	Simalungun
+3.16257	99.32226	43	Other places	Praktek Dr. Andreas Purba & Drg. Evi Imelda	Jl. Rajamin Purba
+3.16257	99.33279	31	Other places	SD Swasta Muhammadiyah 02 Perdagangan	JALAN STADION No.03, RW.PERDAGANGAN
+3.16259	99.32175	66	Other places	Fiks coffee	Jalan Rajamin Purba 1
+3.16261	99.32064	0	Restaurant	Bakso Eyang Putri	Jl. Rajamin Purba
+3.16264	99.31403	43	Other places	Perumahan Grand Borista	Jl. Rajamin Purba
+3.16264	99.32223	67	Other places	bismillah berkah	jln rajamin purba sh
+3.16267	99.31310	23	Restaurant	Pondok Kelapa Ijo	Simalungun
+3.16267	99.31715	-23	Alfamart	Alfamart	Jl. Rajamin Purba
+3.16267	99.32227	26	Cafe	Warkop Mas Tres	Simalungun
+3.16267	99.32637	22	Restaurant	Rumah Makan Tondongta	Pasar 1 B Perdagangan, Jl. Rajamin Purba No.383
+3.16270	99.31458	4	Pharmacy	Apotik Budi Farma	JL Rajamin Purba, SH, Bandar, Simalungun
+3.16270	99.32221	27	Clinic	Evi Pelawi, drg	Jl Rajamin Purba
+3.16270	99.32233	30	School	YAPIM Perdagangan	Jln. Rajamin Purba, SH Desa Pasar I - Kec. Bandar
+3.16270	99.32628	31	Pharmacy	Apotik Lamhot Farma	Jl. Rajamin Purba No.539
+3.16270	99.33036	11	Government office	Kantor Bersama SAMSAT Perdagangan	Jln. Rajamin Purba
+3.16270	99.33498	70	Other places	STAI Panca Budi	Jalan Stadion 3A
+3.16271	99.31912	6	Cafe	Cobek Uwek	Jl. Rajamin Purba
+3.16271	99.32088	29	Church	GPI Alfa Omega Perdagangan	Jl. Rajamin Purba
+3.16271	99.32209	14	Restaurant	Ayam geprek ayu	Jl. Rajamin Purba No.1
+3.16271	99.32915	32	Other places	Rian Ponsel	Jl. Rajamin Purba
+3.16272	99.31429	22	Restaurant	Bakso Gaul	Simalungun
+3.16275	99.31683	8	Restaurant	Rm Wong Jowo	Jl. Rajamin Purba
+3.16275	99.33179	9	Shop	Utty ALS Shop	Ruko DL Sitorus, Jl. Kartini No.5
+3.16276	99.32352	10	Restaurant	Bakso Cirebon-Perdagangan	Jalan Rajamin Purba 1
+3.16280	99.33177	6	Restaurant	Mie Ayam Roemah Roti	Roku DL sitorus, Jl. Kartini No.5
+3.16281	99.32332	14	Shop	Pondok Petshop Perdagangan	Jl. Rajamin Purba Pasar 1A Perdagangan (Depan SD Negeri 01)
+3.16281	99.33041	34	Government office	Uptd.Pependa Simalungun Badan Pendapatan Daerah Provinsi Sumatera Utar	Simalungun
+3.16282	99.31969	35	Mosque	Masjid An-Nur	perdagangan, Jl. Rajamin Purba No.27 Pasar 1a
+3.16282	99.33130	41	Other places	Gedung Karya Murni	Jalan Rajamin Purba
+3.16288	99.32097	28	School	Pondok sri rahayu	Simalungun
+3.16288	99.33028	18	Government office	Kecamatan Bandar Kab. Simalungun	Jl. Rajamin Purba, Perdagangan I, Kec. Bandar, Kabupaten Sim
+3.16288	99.33028	28	Shop	DECO 100 Supermarket Perdagangan	perdagangan
+3.16288	99.33028	43	Shop	Rizna_store	perdagangan
+3.16288	99.33028	73	Other places	Quantum Magnet Rezeki	Persil perdagangan
+3.16289	99.33181	10	Beauty and barber	Evi Kosmetik	Jl. Kartini No.8
+3.16299	99.33188	48	Shop	Rumah Hijab An Nazli	Jl. Kartini
+3.16300	99.32250	39	Other places	Lion Parcel - Pos Bilnaz Sdb	Jl. Bahagia Pasa1 A,Kabupaten , Bandar
+3.16306	99.31863	28	School	SD Negeri 1	Simalungun
+3.16306	99.33308	34	Mosque	Masjid Bakti	Simalungun
+3.16310	99.31693	56	Other places	Sekolah Yayasan TAPEN	Simalungun
+3.16310	99.31850	16	School	Smk Swasta Taman Pendidikan	RAJAMIN PURBA,SH PASAR I-A
+3.16316	99.31551	11	Hospital	RSUD Perdagangan	Jalan Rajamin Purba
+3.16321	99.33173	25	Bank	PT Btpn Syariah Kfo Lima Puluh	Simalungun
+3.16325	99.32380	24	Church	Gereja GBKP Runggun Perdagangan	Simalungun
+3.16326	99.33192	41	Other places	Perguruan Muhammadiyah	JL Pegadaian, No. 03, Simalungun
+3.16329	99.34446	26	Other places	Fillah Rabbitry	Jalan Keramat Kuba Huta III
+3.16331	99.32722	28	Church	Gereja GMI	Simalungun
+3.16332	99.31760	1	Hotel	Hotel Prima Jaya	Jalan Rajamin Purba
+3.16342	99.32298	1	Mosque	Masjid Utsman Bin Affan	Jalan Bahagia Perdagangan
+3.16343	99.38560	49	Other places	Batu Bara Livestock Services, North Sumatera	Jl Mangkai Lama, Desa Mangkai Baru
+3.16371	99.31429	10	Shop	Boy Fashion	Jalan perumnas manahul perdagangan
+3.16372	99.33160	41	Other places	Perdangangan Telkom	Simalungun
+3.16379	99.31919	5	Church	Gereja Methodist Indonesia Hesung Pasar 1	Pasar 1B
+3.16385	99.32661	19	Church	GGP Jemaat Anugrah Perdagangan	Jl. Karet No.28 Psr, RW.1
+3.16405	99.31467	15	Cafe	Zf Cafe	Jln Perumahan Manahol
+3.16405	99.31736	47	Other places	Smks Yapim Taruna	Dolok Masihul
+3.16412	99.32027	30	Restaurant	Bakso Citarasa	Pasar Satu
+3.16414	99.35103	11	Beach	PT. Pantja Surya	Jl. Kuala Tanjung
+3.16458	99.31866	49	Other places	SMP Swasta Taman Pendidikan Perdagangan	Jl.Radjamin Purba SH
+3.16464	99.33218	29	Hotel	Asrama Polsek Perdagangan	Simalungun
+3.16474	99.33398	42	Other places	Smp Negeri 2 Bandar	Perdagangan
+3.16481	99.33415	15	Government office	Kantor Kua Kec. Bandar	Simalungun
+3.16503	99.33225	14	Place of worship	Gereja HKBP Perdagangan	Jalan Kartini
+3.16507	99.33414	6	School	SMA Negeri 1 Bandar	Jl. Kuala Tj
+3.16512	99.31686	14	Cafe	Garis candu	Simalungun
+3.16531	99.33270	14	Church	HKBP Perdagangan Jl.Kartini Ujung	Simalungun
+3.16546	99.33429	16	Church	Gereja Adven	Jalan Kuala Tanjung Perdagangan
+3.16549	99.33514	18	School	SMA N 1 Bandar-Perdagangan	Simalungun
+3.16562	99.33450	19	Cafe	Bayon Cafe and Resto	Jl. Kuala Tj
+3.16595	99.32681	15	Church	GPdI Elshaddai	Simalungun
+3.16606	99.33608	11	Beach	PT. Pantja Surya	Jl. Kuala Tanjung
+3.16609	99.33184	5	Church	GKI Sumut Perdagangan	Jl. Kartini No.Ujung
+3.16611	99.33437	19	School	Sekolah Berdikari	JL. KUALA TANJUNG PERDAGANGAN
+3.16729	99.31268	32	Car and motorbike	Rasyid Motor	Jl. Apel
+3.16748	99.33723	14	Church	GPdI Kristus Raja	Simalungun
+3.16806	99.31660	4	Cafe	Warkop bg maell	Jl. Pembangunan
+3.16826	99.31641	19	Cafe	Tata Cafe	Simalungun
+3.16836	99.34520	51	Travel	Keramat kubah ( lau kau sua )	Perdagangan
+3.16871	99.39638	48	Other places	Pondok Modern Darussalam Guntur Batubara	Jalan Pondok Modern Guntur No 18 Kedai Sianam Desa Guntung K
+3.16881	99.36701	48	Other places	Pos Polisi Perlanaan	Jalan Sangnawaluh
+3.16945	99.36865	33	Hotel	Wisma Pelangi perlanaan	JL Asahan - Perdagangan, Perlanaan
+3.16954	99.31419	49	Other places	Perumnas menahu	Simalungun
+3.16958	99.32782	10	Church	Gereja Bethany Indonesia Perdagangan	Jl. Sandang Pangan
+3.16965	99.37128	20	Hotel	Penginapan Sundari	Huta 1, KP. Pompa
+3.16973	99.31473	26	Church	Gereja GPI Maranatha Perdagangan	Simalungun
+3.16981	99.37812	18	Restaurant	Sumber Makmur, Rm. Podomoro	Sumber Makmur Dusun 1, Kab. Batubara, Kec, Limapuluh
+3.16990	99.35635	29	Shop	Siantar Plaza	Jalan Merdeka P.Siantar
+3.17003	99.37116	4	Travel	Kp.pompa Perlanaan	perlanaan
+3.17005	99.37344	42	Beauty and barber	Perbatasan Batubara, Simalungun	Simpang Perbatasan Batubara, Simalungun
+3.17026	99.31410	18	Mosque	Masjid Al Kautsar	Simalungun
+3.17071	99.32846	52	Other places	SMP Swasta Panca Budi Perdagangan	Jln Stadion No.4 Kota
+3.17115	99.38140	50	Other places	Lpk eru putra indonesia	jl. putrimalu desa sumbeber makmur
+3.17179	99.38467	17	Restaurant	Oke-Oke Bakery & Cake Shop Kerasaan 1	Jalan Sangnawaluh 5
+3.17202	99.37896	32	Shop	Gerai Mami Albian	Lima Puluh
+3.17240	99.32851	52	Other places	Pks Gunung Bayu Ptpn Iv	Simalungun
+3.17302	99.32855	60	Other places	Perkebunan Nusantara III	Jalan Sei Mangkei
+3.17375	99.37962	51	Mosque	Masjid Perk Lima Puluh	Limapuluh
+3.17401	99.36597	31	School	Taman Kanak-Kanak Al-Ikhwan	Jl. Zulham
+3.17514	99.35014	42	Other places	Stasiun Kereta Api Perlanaan	Simalungun
+3.17553	99.38001	27	Mosque	Masjid Taqwa	Unnamed Road
+3.17569	99.36487	31	Travel	Stasiun Kereta Api Perlanaan	perlanaan city
+3.17572	99.32301	26	Church	Gereja Methodist Indonesia	Jalan Gereja 5
+3.17594	99.31391	36	Hotel	Perumahan Karyawan Divisi Manahul Bah Lias Estate	Unnamed Road
+3.17605	99.36486	55	Other places	Kota LimaPuluh	Simalungun
+3.17639	99.36288	21	Cafe	Zewe cafe	Perlanaan ,huta V. Karang Asem
+3.17929	99.38073	42	Beauty and barber	Perbatasan Batubara, Simalungun	Simpang Perbatasan Batubara, Simalungun
+3.17949	99.34093	46	Other places	Pt. Bahlias Research Station	Perdagangan-tomuon
+3.18006	99.33808	30	School	SMP Swasta ABDI SEJATI PERDAGANGAN	Perdagangan-tomuon
+3.18012	99.32743	12	Hotel	Pondok Tengah Nagori Bah Lias	Perdagangan-tomuon
+3.18014	99.35957	50	Other places	SMK Taman Ilmu Perlanan	HUTA V Jl. Karang Asem Prrlanaan
+3.18389	99.36000	11	Shop	Toko Dume	pasar pagi perlanaan
+3.18413	99.35119	50	Other places	Mas Surya Agung	PERDAGANGAN II
+3.18550	99.36045	25	Restaurant	Bakso Smash	8f650caf56b076a
+3.18565	99.31056	26	Mosque	Masjid al-Ihklas	Simalungun
+3.19039	99.34796	17	Hotel	Bahlias Estate	Bahlias Estate
+3.19243	99.33984	29	Shop	Dimas Nursery	Doulu Pasar
+3.19243	99.33984	44	Travel	Kota Kerasaan	Jln. Besar Pekan Kerasaan I Kel. Kerasaan Kec. Pem. Bandar K
+3.19468	99.33617	12	Hotel	Pondok Sugaran Bahlias	Pondok Sugaran Nagori Bahlias

@@ -1,0 +1,522 @@
+2.30293	99.05799	28	School	SD Negeri Aekbolon 173537	Toba Samosir
+2.30723	99.01367	4	Government office	Kantor Camat Tampahan	Jl. Balige - Tarutung
+2.30902	99.06402	16	Government office	Disdukcapil Toba	Jalan Mulia Raja 28
+2.30902	99.06402	25	Restaurant	Ss Fried Chicken X Teduh minuman Balige	Jl. SM RAJA No.70\nBALIGE, BALIGE II, KABUPATEN TOBA, SUMATE
+2.30902	99.06402	33	Other places	Hotel Bahagia	Jalan Mulia Raja 28
+2.30925	99.06339	27	Restaurant	Bakso Babi Base CAMP Balige	Jalan S M Raja 83
+2.31160	99.05330	51	Other places	Smks Soposurung Balige	LIBERTI MANIK NO. 7, SOPOSURUNG
+2.31495	99.00099	27	Park	Huta Ginjang	Lintong
+2.31609	99.04243	6	Government office	Badan Kesatuan Bangsa dan Politik Kabupaten Toba	Jl. Pelajar No.Desa, Hinalang Bagasan, Kec. Balige, Toba, Su
+2.31823	99.01438	44	Other places	Puskesmas Tampahan	Gurgur Aek Raja Tampahan
+2.31911	99.05222	17	Government office	BPKAD Kab. Tobasa	Soposurung
+2.31912	99.05220	22	Government office	Kantor BPKAD Kabupaten Toba	Kompleks Perkantoran Soposurung
+2.31912	99.05282	6	Government office	BKD Kabupaten Toba Samosir	Jl. A.B. Silalahi
+2.31914	99.05281	20	Government office	Badan Kepegawaian Daerah Kabupaten Toba	Toba Samosir
+2.31937	99.05290	6	Government office	Kantor Bappeda Kab. Tobasa	Simanjalo, Kec. Balige
+2.31957	99.05276	10	Government office	Dinas Perkim Tobasa	Toba Samosir
+2.31970	99.05213	17	Government office	Kantor PU	Hinalang Bagasan Balige
+2.31973	99.05212	24	Government office	Dinas Pekerjaan Umum dan Tata Ruang (PUTR) Kabupaten Toba	Toba Samosir
+2.32003	99.09680	46	Other places	Simarmar Jaya	Hutagaol Peatalun Balige
+2.32006	99.06518	10	Government office	BPS Kabupaten Toba	Jalan Somba Debata 15
+2.32028	99.06197	14	Hotel	Vany Villa Balige	Jl. By Pass Balige
+2.32033	99.05228	13	Government office	Dinas Perdagangan, Perindustrian dan Koperasi UKM	Jl. AB. Silalahi Komplek Perkantoran Simanjalo
+2.32279	99.06751	4	Government office	Kantor BPN Kabupaten Toba	Jl. Somba Debata No.3
+2.32289	99.04211	49	Other places	Tugu Raja Parmahan Silalahi	Jl. Raja Parmahan Silalahi No.Desa
+2.32300	99.06761	45	Other places	Tugu Somba Debata Siahaan	Jalan Somba Debata 2
+2.32303	99.06783	12	Government office	Dinas Kesehatan	Jalan Somba Debata 2
+2.32308	99.06736	39	Other places	BPS Kabupaten Toba Samosir	Jl. Somba Debata No.5
+2.32333	99.02583	20	Hotel	Dolok Tolong	Dolok tolong
+2.32340	99.06551	26	Attraction	Tugu Raja Panjaitan	ONAN RAJA, Balige, Kabupaten Toba Samosir, Sumatera Utara. s
+2.32394	99.05090	0	School	Asrama Yasop Balige	Jalan Adrianus Sinaga No 1. Kelurahan Sangkar ni Huta Kecama
+2.32419	99.01351	52	Other places	Tampahan	Tampaha, TOBASA, SUMUT
+2.32475	99.05257	59	Other places	Smks Pgri 10 Balige	Toba Samosir
+2.32483	99.04724	18	Government office	Education Department of Toba Regency	Toba Samosir
+2.32490	99.04729	5	Government office	Dinas Pendidikan Kab. Toba Samosir	Toba Samosir
+2.32498	99.06931	25	Restaurant	Bintang Balige Jaya	Toba Samosir
+2.32504	99.06753	43	Travel	Tara Bunga, Balige	Balige
+2.32512	99.04787	32	Other places	Cabang Dinas Pendidikan Wilayah VIII Provinsi Sumatera Utara	Jln. Kartini - Soposurung, Balige Kec. Balige Kab. Toba Telp
+2.32526	99.08874	17	Church	HKBP Paindoan	Toba Samosir
+2.32532	99.05305	17	School	SMK Yayasan Soposurung	Jalan Liberty Manik 7
+2.32542	99.04727	19	Government office	Dinas Perpustakaan dan Kearsipan Kabupaten Toba Sumatera Utara	Jl. Kartini
+2.32543	99.03783	19	Church	GKPS Persiapan Balige	Jl. Sitombuk Soposurung
+2.32545	99.04634	9	Church	Gereja HKBP Soposurung	Soposurung
+2.32546	99.04723	10	Church	Gereja HKBP	Soposurung
+2.32557	99.04636	17	Church	Hkbp Soposurung	Toba Samosir
+2.32585	99.04946	42	Other places	SMAN 1 Balige	JL. KARTINI SOPOSURUNG BALIGE
+2.32596	99.04878	32	Other places	Puskesman Soposurung	Toba Samosir
+2.32601	99.05016	53	Other places	Smkn 2 Balige	KARTINI NO. 1 SOPOSURUNG
+2.32604	99.05029	8	School	SMP Negeri 4 Balige	Jl. Kartini No.1
+2.32606	99.05299	9	School	Rumah Dinas SMKN 1 Balige	smk n 1 balige
+2.32612	99.08134	9	Church	Gereja Bethel Paindoan	Balige
+2.32620	99.04779	3	School	SMP Negeri 1 Balige	Hinalang Bagasan Balige
+2.32645	99.06737	9	Government office	Kantor Pelayanan Pajak Balige	Jln.SOMBA DEBATA KABUPATEN TOBA SAMOSIR
+2.32650	99.00359	39	Other places	Aek Sitobu	
+2.32651	99.06781	47	Other places	Panatapan Sibodiala	sibodiala
+2.32653	99.05136	-17	Alfamidi	Alfamidi Hinalang Bagasan	Jl. Lintas Sumatera No.16
+2.32654	99.06046	8	School	SD Swasta HKBP No. 1 Balige	Jalan Sianipar Sianipar Sihailhail Balige
+2.32656	99.05084	14	Minimarket	Toko Immanuel Istana Boneka	Jl. Lintas Sumatera No.Desa
+2.32659	99.05093	20	Shop	Cv nunut balige	JL. KARTINI SOPOSURUNG BALIGE
+2.32668	99.05019	18	School	Soposurung, Balige	Toba Samosir
+2.32679	99.05123	43	Other places	Balai Penyuluhan Kb Kecamatan Balige	Toba Samosir
+2.32682	99.05028	32	Other places	MORA perfumery	Jl. Tarutung
+2.32694	99.06911	31	Government office	Perumahan Ganda Uli II	Jl. Gereja
+2.32695	99.07452	39	School	SD Negeri NO 173543 SOSORDOLOK	Toba Samosir
+2.32697	99.05396	33	Other places	GSJA Balige	Jln. Sosor Bakkudu, Soposurung, Balige
+2.32703	99.04994	29	Other places	Cafe Hollywood Soposurung Balige	Balige, Toba Samosir, Indonesia
+2.32707	99.05394	12	Church	Gereja Sidang Jemaat Allah Balige	Jl. Siborongborong - Parapat No.8
+2.32708	99.04395	37	Travel	Givmartua Travel	Jl. Pardomuan Desa No.8
+2.32711	99.05126	3	Government office	KPU Kabupaten Toba	Jl. Tarutung Km. 2 Soposurung Balige
+2.32712	99.05003	10	Hotel	Ita Soposurung Hotel	Jl. Lintas Sumatera No.252
+2.32721	99.01376	12	Church	Gereja HKBP Resort Tampahan	Toba Samosir
+2.32732	99.05080	11	Government office	Kantor Kpu Tobasa	Toba Samosir
+2.32739	99.05167	11	School	SMP Swasta Budhi Dharma Balige	Jl. Pastor Sybrandus Van Rossum
+2.32743	99.05075	25	Government office	Dinas Komunikasi dan Informatika	Toba Samosir
+2.32760	99.06837	38	Other places	Posbankum Balige III	Jl. Gereja No.17
+2.32775	99.04220	41	Other places	Gereja HKI Hinalang Silalahi Balige	Toba Samosir
+2.32786	99.06345	33	Hotel	Penginapan Jaya Sukses	Jl. Raja Bonanionan
+2.32808	99.05173	37	Other places	SMA Katolik BTB Balige, TOBASA	Toba Samosir
+2.32818	99.06451	29	Other places	HKI Balige Kota	Jln. Raja Bona Ni Onan Kel. Pardede Onan
+2.32818	99.06451	60	Other places	Tugu Raja Sibagot Ni Pohan	Onan Raja
+2.32825	99.06314	5	Hotel	JS HOTEL Balige	Jl. Bona ni Onan Balige
+2.32826	99.06873	25	Other places	Sd Sw Mutiara Balige	Jl. Ompu Batu Tahan Siahaan
+2.32840	99.05199	32	Other places	SMA Swasta Bintang Timur 1 Balige	Jl. Pastor Sybrandus van Rossum Soposurung
+2.32841	99.04124	30	Cafe	JJ Warkop	Jl. Lintas Sumatera
+2.32850	99.04375	8	Restaurant	Warung Kembar	Jl. Siborongborong - Parapat No.4
+2.32860	99.04788	25	Church	GMI Manna Balige	Toba Samosir
+2.32860	99.05318	25	Shop	Berti Sibuea Store	Jalan LIntas Tarutung Jl. Sisingamangaraja No.8
+2.32871	99.06671	10	Hospital	Rumah Sakit HKBP Balige	Jalan Gereja 17
+2.32880	99.06705	14	Cafe	Green's Cafe & Resto	Jalan Gereja
+2.32882	99.05331	22	Cafe	Kedai Kopi Taotio - Balige	Jalan Dr. Sutomo no.21
+2.32882	99.05331	40	Other places	Kantor Hukum Boy Raja P Marpaung, SH, MH & Rekan	JL. Pematang Siantar KM 2, Tampubolon Kec. Balige Toba Samos
+2.32884	99.05330	39	Travel	Desa Wisata Silalahi Pagar Batu	Jalan Sm Simanjuntak 101
+2.32890	99.06274	30	Hotel	Laguboti	Toba Samosir
+2.32898	99.06670	24	Cafe	Yoyo Coffee	Jl. Gereja
+2.32905	99.05432	6	Restaurant	Pizza Andaliman	Jl. Tarutung No.100
+2.32909	99.05172	6	Cafe	Toba Futsal 'N Cafe	Pagar Batu
+2.32909	99.05472	10	Shop	Toko Immanuel Balige	J Dr TB Silalahi
+2.32910	99.06688	11	Restaurant	Greens Cafe Balige	Jalan Gereja 32
+2.32911	99.05366	29	Beach	Pantai Lumban Bulbul 3	Toba Samosir
+2.32912	99.05467	12	Restaurant	Rumah Makan Lamhot	Jl. Patuan Nagari
+2.32915	99.05431	65	Other places	Toba Art	Jalan Patuan Nagari No 100 Kelurahan
+2.32932	99.05602	39	Other places	Kantor Pelayanan Pajak Pratama	Jl somba Debata onanraja balige
+2.32944	99.00776	38	Other places	Dolok Sipalihutu	Tampahan
+2.32955	99.06233	16	School	SD K. San Francesco Balige	Jln.Piere Tandean , Balige
+2.32970	99.06100	38	Other places	Sihupi	Toba Samosir
+2.32970	99.06100	46	Other places	TK Alternatif Negeri Balige	Jl. Dr. TD Pardede
+2.32975	99.05209	17	Church	Gereja Tiberias Balige	Jl. Dr. Sutomo No.Kel
+2.32979	99.05251	6	Shop	Istana Bangunan Suksess	Jl. Dr. Sutomo
+2.32979	99.06691	36	Beauty and barber	Riama Beauty Salon	Jl. Gereja
+2.32992	99.06690	3	Cafe	D'Barans Cafe	Jl. Gereja
+2.32994	99.06290	11	Church	Gereja Gkpi Tanding Pintubosi	Pintubosi
+2.32995	99.05283	32	Hotel	Homestay Jos N Mo	Jl. Dr. Sutomo No.15
+2.32995	99.06688	23	Shop	Metrobaligeofficial	Jl.Gereja Komp Ruko Op Bisop Siahaan Balige
+2.33002	99.08282	3	Government office	Dinas Pertanian dan Perikanan Tobasa	Jl. Pertanian No.1
+2.33003	99.06216	27	School	SD Katolik San Francesco Balige	Balige
+2.33012	99.06213	28	Health	Bidan Ayu	Pardede Onan
+2.33016	99.05042	42	Other places	Makam Sisingamaraja,soposurung Balige	Toba Samosir
+2.33019	99.06225	22	Government office	Kantor Bupati	Jl. Sutomo No.1 Balige
+2.33021	99.06268	13	Government office	KPPN Balige	Jalan Balige km.3
+2.33027	99.05573	20	Shop	Manru Service AC Mobil Balige (Servis Elektronik & Audio Mobil)	Jl. Patuan Nagari
+2.33027	99.06682	6	Hospital	Asrama Moria RS HKBP Balige	Jalan Gereja Lumban Dolok Haume Bange Balige
+2.33035	99.06727	29	Other places	Sekolah Tinggi Diakones HKBP	Toba Samosir
+2.33040	99.01697	14	Restaurant	Rumah Makan Sigiring Giring	Jl. Lintas Sumatera No.Desa
+2.33044	99.05612	34	Other places	Gbi Silimbat Kota	Silimbat Kota
+2.33044	99.05675	15	Government office	Kantor Kelurahan Sangkarnihuta	Sangkarnihuta
+2.33060	99.06775	30	Other places	Gedung Serbaguna HKBP Balige	Jl Gereja, Balige
+2.33075	99.04937	26	Government office	Makam Si Singamangaraja XII	Raja Sisingamaraja XII
+2.33076	99.05220	37	Other places	Hotel Sapadia Balige	Lumban Silintong, Sangkar Nihuta
+2.33076	99.06679	12	Hospital	RSU HKBP balige	Jl. Gereja No.17
+2.33076	99.08150	17	Sport	Kementerian Agama Kabupaten Tobasa	Toba Samosir
+2.33080	99.06684	48	Other places	HKBP AIDS Ministry	Jl. Gereja No.17
+2.33082	99.05697	25	Shop	Simbolon Ponsel	Toba Samosir
+2.33084	99.06663	30	Other places	BINSARGASportsNews	US
+2.33085	99.08125	21	Government office	Dinas Lingkungan Hidup Tobasa	Hutabulu Mejan
+2.33085	99.08138	16	Government office	Kantor Kementerian Agama Kab. Toba Samosir	Toba Samosir
+2.33088	99.06718	9	Church	Gereja HKBP Balige	Jalan Gereja 34
+2.33094	99.06159	42	Church	Gua Maria Paroki St Yoseph Balige	Jl. Tandang Buhit
+2.33095	99.05437	15	Government office	Humas Toba	Jl. Sutomo No. 1
+2.33110	99.05701	15	Restaurant	Caldera Resto and Coffee	Jl. Patuan Nagari
+2.33113	99.05131	26	Government office	Kantor DPRD Kabupaten Toba	Toba Samosir
+2.33114	99.07728	37	Government office	Batalyon 125	Toba Samosir
+2.33116	99.06729	17	Church	Gereja HKBP Kota Balige, Sumatera Utara, Indonesia	Toba Samosir
+2.33125	99.06636	18	Church	Capel RS HKBP	22314
+2.33126	99.06159	9	Restaurant	Warung Mak Celine	Jl. Tandang Buhit No.18
+2.33127	99.07949	7	School	SDN Onan Sampang	Jl. Serma Muda
+2.33128	99.04860	6	Restaurant	Foodpedia Balige	Jl. Dr. TB. Silalahi
+2.33128	99.04882	39	Other places	Toba Futsal Club	Jalan TB Silalahi
+2.33139	99.05047	45	Other places	Donalindo Tenun	Desa Meat
+2.33140	99.07964	25	School	SMK Negeri 1 Balige	Jalan Tarutung, Km. 1
+2.33149	99.05150	23	Government office	DPRD Kab. Toba Samosir	Silalahi Pagar Batu Balige
+2.33152	99.06020	7	Church	GKII Balige	Jl. Baba Lubis
+2.33157	99.07150	12	Hotel	Hotel O Balige City Near Tugu Juara Monang	Balige, Toba Samosir, Sumatera Utara, Indonesia, Toba Samosi
+2.33157	99.07949	42	Shop	Gerrard Florist	Jalan Serma Muda 121
+2.33159	99.06933	35	Other places	Telkom Balige	Jl. GHM. Siahaan
+2.33163	99.05094	4	Government office	Kantor Bupati	Jl. Sutomo Pagar Batu No.1
+2.33165	99.08006	43	Beauty and barber	Queen Salon	Onan Sampang
+2.33173	99.07148	12	Hotel	Hotel O Balige City Tugu Juara Monang - 6 Hour Stay	Balige, Toba, Sumatera Utara, Sumatera, 22312, Indonesia, Ka
+2.33177	99.06740	25	School	SD Negeri 173522 Balige	Jl. GHM. Siahaan
+2.33197	99.07065	10	Church	GKPI Resort Balige	Jl. GHM. Siahaan
+2.33201	99.02132	34	Hotel	Villa Sahala Simanjuntak	Jl. S.M.Simanjuntak No.60
+2.33210	99.05252	4	Government office	Halaman Kantor Bupati Toba Samosir	Jln Sutomo Balige
+2.33211	99.08029	43	Church	Huria Kristen Batak Protestan Tambunan	Jalan Pasar Tambunan
+2.33225	99.06699	51	Beauty and barber	Sri Salon	Jl. Gereja No.Kelurahan
+2.33232	99.06707	66	Beauty and barber	Pangkas Man	Jl. Gereja No.Kelurahan
+2.33233	99.06157	30	Other places	Kinik Santa Katarina	Jl. Tandang Buhit No.6
+2.33248	99.05722	6	School	SD Negeri No. 173525	Jl. Patuan Nagari No.10
+2.33257	99.05595	62	Other places	Tambak ni Raja Marpaung	Jl. Dr. Sutomo
+2.33259	99.06191	7	School	TK Assisi Balige	Toba Samosir
+2.33285	99.05757	35	Beauty and barber	Jeges Salon	Jl. Patuan Nagari No.Kelurahan
+2.33289	99.06708	21	Church	Gereja Pantekosta Tabernakel Balige	Toba Samosir
+2.33290	99.05749	17	Church	G K St Ambrosiu$ Aekraj4 ᯀᯔ᯲ᯅ᯲ᯒᯬᯘᯪᯥᯘ᯲ ᯀᯀᯩᯂ᯲ᯒᯐ ᯇᯒ᯲ᯔᯬᯉᯝᯉ᯲ T4put᯽	Aek Raja Parmonangan Tapanuli Utara
+2.33292	99.05750	15	Restaurant	ᯅᯖᯮᯇᯮᯖᯪᯅᯑᯪᯀ Batuputibadi4 Partonggoa1ᯰ1᯽	Huta Toba Tapanuli
+2.33298	99.05685	13	Church	GBI Balige Kota jln. Sutomo	Jl. Dr. Sutomo
+2.33298	99.05740	5	Restaurant	Bakso Mas Pandu Wong Solo	Jl. Pemandian
+2.33298	99.06424	5	Church	Zaitun Ministry	Jl. Lumban Dolok, belakang kantor PM Balige
+2.33298	99.06688	37	Travel	Air Terjun Sampuran	Desa Huta Dame
+2.33299	99.06425	67	Other places	Radio Zaitun	Toba Samosir
+2.33301	99.04826	9	Attraction	Museum Batak TB Silalahi Center	Jl. Dr. TB. Silalahi No.88
+2.33304	99.05843	1	Restaurant	Raru Wine & Spirits BALIGE	Jl. Patuan Nagari No.148
+2.33304	99.06127	25	Church	OMK Paroki Balige	Toba Samosir
+2.33305	99.05709	14	Cafe	Aquino Cafe	Lumbansilintong
+2.33305	99.05709	27	Cafe	Vivi Cafe	Jln. Permandian Lumban silintong
+2.33305	99.05824	14	Cafe	Smile Coffee - Cafe & Resto	Jl. Patuan Nagari No.13
+2.33305	99.06715	26	Shop	Metro Balige	Jln Gereja, komplek Ruko Op Bisuk Siahaan, Balige
+2.33306	99.05823	31	Sport	Banditz Gym	Jl. Patuan Nagari Kelurahan No.46
+2.33306	99.05824	35	Cafe	Smile Coffee and Cafe	Jl. Patuan Nagari No.46
+2.33307	99.06581	4	Restaurant	Rumah Makan Panca	Jl. Raja Paindoan No.14
+2.33308	99.05756	22	Shop	Vania Ponsel Balige	Jl. Dr. Sutomo No.1
+2.33309	99.07786	40	Other places	HKBP Soposurung	Jl. Kartini Soposurung
+2.33310	99.05849	28	Other places	JNE Balige	22313, Jl. Patuan Nagari No.148
+2.33311	99.06591	1	Clinic	Nauli Dental Care	2°19'58.7N 99°03'57, Jl. Raja Paindoan No.20A
+2.33311	99.06591	10	Hotel	Nauli Homestay	Jl. Raja Paindoan No.20A
+2.33315	99.05962	35	Church	HKBP Soposurung	Toba Samosir
+2.33316	99.06600	16	School	SD Negeri 5/6 Balige	JLN PELABUHAN, BALIGE, TOBA SAMOSIR, SUMATERA UTARA, INDONES
+2.33316	99.06716	43	Shop	Dapot Baby Shop	Jalan Gereja 6
+2.33318	99.05171	27	Government office	Rumah Dinas Bupati Toba	Kompleks, Jl. Ktr. Bupati Jl. Dr. Sutomo
+2.33318	99.05869	29	Attraction	Museum TB Silalahi Center	Toba Samosir
+2.33320	99.02557	42	Travel	Tara Bunga, Balige	Balige
+2.33321	99.05907	13	Car and motorbike	CV Teknik II	Jl. Patuan Nagari No.KEL NO. 177
+2.33321	99.05991	7	Bank	Bank Bni Balige	Toba Samosir
+2.33323	99.06590	30	Beauty and barber	Novi Salon Balige	Jl. Raja Paindoan
+2.33324	99.06031	23	Restaurant	Toba Corner Restaurant	Pardede Onan Balige
+2.33324	99.06654	38	Other places	Kantor HKBP Distrik XI Toba Hasundutan	Jl. Raja Paindoan No.23
+2.33326	99.05984	40	Other places	BintangMas.Balige	Jalan Patuan Nagari 68
+2.33327	99.04928	5	Attraction	Tb Silalahi Center Bataknese Center	Jalan DR. Term. Silalahi 88
+2.33328	99.05997	18	Clinic	Praktek Dokter Gigi Rita Megasari Pardosi	Jl. Patuan Nagari No. 7, Depan Hotel Mutiara Balige
+2.33331	99.06044	-13	Gas station	SPBU Toba Patuan Nagari TAC	JL.PATUAN NAGARI NO 99 KECBALIGE .TOBA SAMOSIR
+2.33333	99.06669	2	School	Smp N 4 Satap Matio	MATIO PARSOBURAN
+2.33333	99.06669	27	Cafe	Piku-Piku Resto and Cafe	Lumban Silintong ,Balige ,Tobasa,Sumatera Utara
+2.33333	99.06669	39	Travel	Desa Wisata Silalahi Pagar Batu	Jalan Sm Simanjuntak 101
+2.33333	99.06669	4	Restaurant	Sibulele simpang 3	jakarta
+2.33333	99.06669	41	Other places	Pantai Pangkodian Meat Balige	Jl.Tarabunga
+2.33333	99.06669	54	Other places	Dolok Tolong_Toba Samosir	Toba Samosir
+2.33333	99.06669	8	Cafe	Leon Cafe	Lumban Bulbul
+2.33333	99.06669	8	Church	PRII Balige	Jalan Mulia Raja 5
+2.33335	99.06708	32	Other places	dr. Sahat Siburian	Jl. Gereja
+2.33336	99.06724	5	Restaurant	Kedai Mie Lyly	Jl. Gereja
+2.33339	99.05932	50	Beauty and barber	LinaLoey Salon	Jl. Patuan Nagari
+2.33343	99.06025	49	Other places	Kantor Notaris	Jl. Siborongborong - Parapat No.57
+2.33343	99.06706	31	Restaurant	Bakso Dorela	Jl. Gereja No.Kelurahan
+2.33347	99.06707	1	Shop	Harmoni Babyshop	Jl. Gereja
+2.33348	99.06155	10	Beach	Pantai Pasir Putih Meat.tobasa	Tarabunga Balige,TOBA SAMOSIR
+2.33350	99.05890	1	Hotel	Mutiara Balige Hotel	Sibola Hotangsas Balige
+2.33352	99.05994	22	Restaurant	Rumah Makan Pondok Salero	Jl. Patuan Nagari No.Kelurahan
+2.33353	99.05953	51	Other places	Maf Mcf	J Dr TB Silalahi
+2.33357	99.06052	24	Hospital	Puskesmas Tandang Buhit	Pardede Onan Balige
+2.33358	99.06593	23	Restaurant	Mie Gomak Mak Renny	Toba Samosir
+2.33359	99.06126	11	Church	Gereja Katolik Santo Yosef Balige	Jl. Tandang Buhit No.1
+2.33360	99.08328	70	Other places	Fransiskan Susteran	JL. Sisingamangaraja Pardede Baru VII
+2.33361	99.05133	14	Government office	Pendopo Kantor Bupati Toba	Lumban Silintong Balige
+2.33363	99.06101	58	Beauty and barber	Hutabarat Salon	Jl. Patuan Nagari No.63
+2.33366	99.05969	4	Hotel	Sovonta Hotel	depan Bank BNI Cab. Balige, Jl. Patuan Nagari No.99
+2.33369	99.06052	43	Other places	PT.macf Cab.Balige	Jln.Patuan Nagari no.179
+2.33370	99.06158	6	Shop	Toko Pakaian Delarosa	Jl. Siborongborong - Parapat No.36-28
+2.33370	99.06172	3	Pharmacy	Apotek Serasi	Jl. Balige
+2.33372	99.06797	27	Car and motorbike	Toyota Balige.official	Jl.Janji Maria
+2.33373	99.06146	27	Cafe	Ancipo Coffee	Jalan Patuan Nagari 68
+2.33373	99.06146	6	Cafe	Onand Coffee	onandcoffee
+2.33374	99.06203	47	Beauty and barber	Arolin Salon	Jalan Patuan Nagari 42
+2.33375	99.06184	25	Other places	Percetakan Abdi Grafika	Jl. Patuan Nagari No.75
+2.33376	99.06911	30	Car and motorbike	Sales Toyota TOBA	Jl. Medan km 2.8 Pematang Siantar
+2.33377	99.06107	36	Cafe	Warkop Muslim Sadil	Toba Samosir
+2.33377	99.06620	36	Restaurant	Rumah Makan Sabas Balige	Toba Samosir
+2.33379	99.06435	35	Bank	Bank BRI Unit Patuan Nagari	Jl. Patuan Anggi No.28
+2.33380	99.06293	27	Restaurant	Kedai Bakmi Sadela	Jl. Siborongborong - Parapat
+2.33381	99.06850	8	Park	Inna Parapat Hotel, Resort & Meeting. Danau Toba	Danau Toba
+2.33382	99.07010	46	Other places	Tugu Siahaan Juaramonang	Balige
+2.33383	99.06247	20	Restaurant	Restaurat Bakmi Bahagia 2	Jl. Sisingamangaraja
+2.33383	99.06719	31	Restaurant	Warung Muslim Mak Akbar	Jl. Gereja No.8
+2.33385	99.06425	45	Other places	Kantor Sub Detasemen Polisi Militer-1/2-6	Jl. Patuan Nagari No.01
+2.33386	99.06407	49	Other places	Kantor DPC PERADI RBA Tapanuli	Jl. Patuan Nagari No.3
+2.33386	99.06729	42	Other places	Mual Pagar Batu Balige	Pagar Batu
+2.33387	99.05747	39	Other places	Jln Pemandian Lbn Silintong	Toba Samosir
+2.33387	99.06332	2	Restaurant	Hisana Fried Chicken Balige	Depan MR. DIY, Jl. Patuan Nagari
+2.33388	99.06291	15	Restaurant	Real's Bakery	Jl. Patuan Nagari Kelurahan No.91
+2.33391	99.05602	6	Hotel	Gemma Hotel Balige	Jalan Pemandian 2
+2.33391	99.08336	69	Other places	Lina Balige. CV	JL. Gereja, No. 21, Balige III
+2.33392	99.06353	35	Other places	Apotik Marudut Farma	Jl. Patuan Nagari No.5
+2.33392	99.06362	40	Other places	Praktek Dokter Irwan Wirya, M.Kes	Jl.Patuan Nagari
+2.33392	99.07031	27	Restaurant	BPK Karona	Jl. Sisingamangaraja No.Kelurahan
+2.33393	99.06377	28	Restaurant	Amoura Seafood	Jl. Patuan Nagari No.7a
+2.33394	99.06550	30	Other places	Danau Toba Balige	Toba Samosir
+2.33395	99.06898	-3	Indomaret	Indomaret SM Raja Balige	Jl. Sisingamangaraja
+2.33396	99.07082	59	Other places	Karisma Radio	Jalan S M Raja 258
+2.33397	99.06923	34	Other places	Klinik El Shadai	Ganesaha Operation, Jl. Sisingamangaraja No.107
+2.33398	99.06178	29	Other places	Polsek Balige	Jl. Patuan Nagari
+2.33398	99.06323	28	Attraction	Monumen Pahlawan Revolusi D.I Panjaitan	Jln. D I Panjaitan
+2.33398	99.06395	42	Sport	Antar Lintas Sumatera	Jl. Patuan Nagari No.5
+2.33398	99.06712	34	Shop	Ben.jo Games	Jl. Gereja
+2.33399	99.06287	49	Other places	Klinik Harapan Baru	Jl. Patuan Nagari No.28
+2.33399	99.06852	13	Bank	Bank BRI KC Tarutung	Jl. Sisingamangaraja No.97
+2.33400	99.07000	35	Other places	Balige II, Balige, Toba Samosir	Toba Samosir
+2.33401	99.06291	16	Pharmacy	Oloba	Sibola Hotangsas Balige
+2.33402	99.08288	64	Other places	Rajawali	Jalan Somba Debata
+2.33406	99.06841	26	Shop	Planet Cellular Balige	Toba Samosir
+2.33406	99.08327	11	School	Yayasan Abdi Rakyat	Jalan Soposurung
+2.33407	99.06463	51	Other places	Balige City_LAKE TOBA	Lumban Silintong
+2.33407	99.06647	41	Other places	Bank SUMUT Cabang Balige	Jalan Sisingamangaraja 37
+2.33409	99.06889	14	Restaurant	Bakso Rizky Ridho	Toba Samosir
+2.33410	99.04752	47	Other places	Kolam Renang Pagar Batu	Jalan Pagar batu
+2.33411	99.06074	1	Hotel	RAP Hotel Balige	Jl. Pendeta Munson Jl. Pardede Pasir No.9
+2.33411	99.06314	22	Restaurant	Rm Gumarang	Jl. Patuan Nagari No.30
+2.33411	99.06835	10	Shop	Jaya Komputer	Jl. Siborongborong - Parapat No.109
+2.33412	99.06495	45	Other places	Kota Balige	Toba Samosir
+2.33412	99.06859	24	Bank	BTN KCP Balige	Jl. Sisingamangaraja No.97
+2.33412	99.06886	15	Government office	KCP BPJS Ketenagakerjaan Toba Samosir	Toba Samosir
+2.33412	99.07134	5	Sport	Angel gym	JuaraMonang Balige
+2.33413	99.06982	7	Minimarket	Balige Ponsel	Jl. Sisingamangaraja No.Kelurahan
+2.33413	99.07095	16	Hotel	Kharisma Hotel Balige	Toba Samosir
+2.33414	99.05638	15	Hotel	Gelora Hotel	Jl. Pemandian No.1
+2.33414	99.06678	41	Other places	Pantai Pangkodian Meat Balige	Jl.Tarabunga
+2.33417	99.06349	15	Bank	Bank Mandiri Balige	Jl. Patuan Nagari
+2.33417	99.06745	18	Hotel	Balige	Toba Samosir
+2.33418	99.06761	21	Restaurant	Rumah Makan Muslim Berkah	Jl. Sisingamangaraja No.81
+2.33419	99.06634	31	Shop	Ester D Store	Jl. T.B. Simatupang No.4
+2.33419	99.06761	33	Shop	Galeri Telkomsel	Jl. Sisingamangaraja No.81
+2.33420	99.06755	30	Restaurant	Rumah Makan Islam Rene Mampir	Jl. Sisingamangaraja No.75
+2.33420	99.06778	57	Beauty and barber	Nova Salon	Jl. Sisingamangaraja
+2.33420	99.06917	8	Cafe	Lapo Laklak	Jl. Sisingamangaraja No.226
+2.33421	99.06794	35	Restaurant	Rumah Makan Jaya	Toba Samosir
+2.33421	99.06796	7	Travel	Kopi Partungkoan Balige	Jalan Sisingamangaraja 172
+2.33422	99.06567	6	Market	Pasar Balige	Jl. Sisingamangaraja
+2.33422	99.06758	51	Other places	CV. Udur Rouli	Jl. Sisingamangaraja No.81
+2.33423	99.04702	22	Government office	Kantor Desa Silalahi Pagar Batu	Toba Samosir
+2.33423	99.06387	17	Government office	Kejaksaan Tinggi Balige	Napitupulu Bagasan Balige Napitupulu Bagasan Toba Samosir
+2.33423	99.06704	22	Restaurant	Toko Roti Partungkoan 2	Jl. Sisingamangaraja
+2.33423	99.06761	18	Cafe	SSC Coffee and Resto Balige	Jl. Sisingamangaraja No.82
+2.33423	99.06886	25	Cafe	Sippin	Jl. Sisingamangaraja No.70
+2.33424	99.06666	38	Other places	Monumen Raja Sonakmalela	Jl. SM.RAJA
+2.33424	99.06721	35	Restaurant	Kedai Bakmi Laris	Jl. Sisingamangaraja
+2.33424	99.06721	6	Shop	Pardes Ponsel	Jl. Sisingamangaraja No.Kelurahan
+2.33424	99.06871	56	Other places	Kantor Notaris Maria N Sihombing	Jl. Sisingamangaraja No.158
+2.33425	99.06835	26	Restaurant	Toba Bakery	Jl. Sisingamangaraja No.200
+2.33426	99.06690	6	Restaurant	Bakmi Morina	Jl. Sisingamangaraja Kelurahan No.37
+2.33428	99.06692	25	Shop	Limbers Ponsel	Jl. Siborongborong - Parapat
+2.33429	99.06724	88	ATM	ATM Bank Sumut	Jl. Sisingamangaraja
+2.33429	99.06739	57	Other places	Prudential	Jalan Sisingamangaraja Balige II Balige
+2.33429	99.06871	44	Other places	GraPARI Balige	Jl. Sisingamangaraja No.204
+2.33430	99.06367	29	Other places	Pengadilan Negeri Balige	Jl. Patuan Nagari No.6
+2.33430	99.06590	40	Shop	Toko Buku Cemerlang	Jalan Sisingamangaraja 146
+2.33430	99.06691	25	Restaurant	kedai bakmi MARDOMU	Jl. Sisingamangaraja No.39
+2.33430	99.06831	11	Restaurant	Pizza Etnik Toba	Jl. Sisingamangaraja No.186
+2.33431	99.06686	7	Shop	Toko Kain Serangkai	Jl. Sisingamangaraja Kelurahan No.mor 47 A
+2.33432	99.06670	3	Restaurant	Bandrek Nagabaling Balige	jl.SM.RAJA No.1
+2.33432	99.06754	48	Other places	Adira Finance	Jl. Sisingamangaraja No.158
+2.33432	99.06801	2	Cafe	Partungkoan Coffee Shop	Jl. Sisingamangaraja No.172
+2.33433	99.06777	47	Other places	Ancy F Sihombing	NOTARIS & PPAT ANCY FOLORIDA. S., S.H. M.Kn, Jl. Sisingamang
+2.33433	99.06954	-3	Gas station	SPBU Pertamina Balige	Toba Samosir
+2.33435	99.06595	40	Other places	PT.macf Cab.Balige	Jalan Sisingamangaraja 176
+2.33435	99.06595	65	Other places	Tanya jawab ADAT BATAK	Jalan Sisingamangaraja 101
+2.33435	99.06740	14	Restaurant	Kedai Bakmi Lestari	Toba Samosir
+2.33436	99.06733	46	Restaurant	Toko Renova	Jl. Sisingamangaraja No.150
+2.33436	99.06738	7	Restaurant	Bakmi Sm Raja	Jl. Sisingamangaraja
+2.33436	99.06742	1	Cafe	The Nada Coffee & Resto	Jl. Sisingamangaraja No.156 A
+2.33437	99.05611	5	Restaurant	Tepi Danau Bistro	Jl. Pemandian No.1
+2.33438	99.06743	43	Shop	Binter Jaya	Jl. Sisingamangaraja No.156
+2.33438	99.06853	16	Bank	@BRI Balige	Toba Samosir
+2.33438	99.06954	48	Other places	Tugu Siahaan Juaramonang	Balige
+2.33439	99.05585	24	Hotel	Pelabuhan Tiara Bunga	Toba Samosir
+2.33439	99.06699	33	Other places	Rizki Art and Parfum	Jalan Sisingamangaraja
+2.33440	99.06705	39	Beauty and barber	Sari Salon	Jl. Sisingamangaraja
+2.33441	99.05567	2	Hotel	Hotel Ompu Herti	Jl. Pemandian No.02
+2.33441	99.06628	25	Restaurant	Bakmi Sukaria Balige	Jl. Patuan Nagari
+2.33442	99.06248	50	Other places	KoLam Renang TB,Silalahi Center	Balige
+2.33442	99.06531	30	Bank	Bank BRI Teras Pasar Pajak Balige	Pasar Balige
+2.33443	99.06506	26	Shop	Honas Huta Gur-Gur Kec.Sipahutar Kab.Tapanuli Utara	Toba Samosir
+2.33443	99.06509	33	Other places	Hotel Bahagia	Jalan Mulia Raja 28
+2.33443	99.06542	31	Other places	Balerong Balige	Jalan Sisingamangaraja
+2.33443	99.06704	39	Hotel	Thiara bunga	Jl. Sisingamangaraja No.130
+2.33444	99.06296	8	Government office	Kantor Kelurahan Pardede Onan	Jl. Dr. T.D. Pardede No.8
+2.33444	99.06411	47	Other places	Tugu D.I. Panjaitan	Jl sisingamangaraja
+2.33444	99.07149	46	Shop	UD. Marudut	Jl. Siborongborong - Parapat
+2.33446	99.06467	59	Other places	Losmen Gelora	Jl. Sisingamangaraja No.1
+2.33447	99.06641	46	Beauty and barber	Salon Ratu Ayu Butet	Jalan Sisingamangaraja No. 100 kelurahan Napitupulu Doloktol
+2.33448	99.06502	2	Restaurant	Bahagia Cafe & Resto	Jl. Sisingamangaraja Kelurahan No.21
+2.33449	99.06631	8	Shop	Toko Emas H. A. Harahap	Jalan Sisingamangaraja, Kelurahan No.96
+2.33450	99.06776	3	Restaurant	RM. Gemar (Chineese Food)	Jalan Sisingamangaraja 172
+2.33451	99.06507	65	Other places	Praktek Dokter Dan Dokter Gigi	Jl. Patuan Anggi
+2.33451	99.06598	22	Restaurant	Kedai Bakmi Makmur	Jl. Sisingamangaraja No.92
+2.33451	99.06630	58	Beauty and barber	Rosa Salon	Jl. Gereja No.6
+2.33456	99.05954	1	Hotel	Purnama Balige Hotel	Jl. Pardede Pasir No.10
+2.33456	99.06599	9	Shop	Toko Mercy's	Jl. Sisingamangaraja No.72
+2.33457	99.06606	43	Shop	Toko Mas & Berlian B.Pane	Toba Samosir
+2.33458	99.05955	1	Restaurant	The Deck Restaurant & Lounge	Jl. Pardede Pasir No.10
+2.33463	99.04189	26	Church	HKBP Hinalang Silalahi Lutheran Church	Toba Samosir
+2.33464	99.06509	16	Hotel	Hotel Mezra	Jl. Sisingamangaraja No.24
+2.33466	99.06465	34	Shop	Toko Sejahtera	Jl. Sisingamangaraja No.6
+2.33466	99.06586	28	Restaurant	Lumban bulbul street	Lumban bulbul
+2.33467	99.06520	35	Restaurant	Bakso Babi Basecame Balige	Jl. Siborongborong - Parapat No.32
+2.33468	99.06448	-19	Indomaret	Indomaret	Napitupulu Bagasan Balige
+2.33468	99.06522	24	Shop	Global Cell	Jl. Sisingamangaraja No.32
+2.33468	99.06566	8	Pharmacy	Duma Apotik	Jalan Sisingamangaraja 54
+2.33469	99.06554	35	Shop	TOKO RISMA	Toba Samosir
+2.33471	99.06049	41	Hotel	Aluna Bay Hotel	Jl. Pardede Pasir No. 20. Kel. Pardede Onan, Kec. Balige, Ka
+2.33473	99.06410	39	Other places	Loket Bintang Utara Balige	Toba Samosir
+2.33484	99.06413	18	Government office	Kantor Bawaslu Kabupaten Toba	Jl. D.I Panjaitan No.1
+2.33484	99.07185	18	Restaurant	RM. Khas Batak Monalisa	Toba Samosir
+2.33487	99.06105	38	Other places	Balige Jl.pardede Pasir	Jalan Siliwangi 26
+2.33487	99.06442	39	Restaurant	Sate Madura Balige	Toba Samosir
+2.33493	99.06429	20	Church	Gereja Bethel Indonesia Balige Kota	Jl. D.I Panjaitan No.1
+2.33493	99.06429	6	Government office	Kantor UPT PSDA ADT	Jl. D.I Panjaitan No.1
+2.33497	99.05782	27	Cafe	Cafe Tara Bunga-LBS BALIGE	Lumban Silintong Balige
+2.33501	99.06425	53	Other places	Lumban Silintong	Toba Samosir
+2.33503	99.06575	11	Mosque	Masjid Agung Al Hadhonah Balige	Jl. Mesjid
+2.33505	99.07247	35	Shop	Juan Salon	Toba Samosir
+2.33508	99.06123	53	Other places	Gerrard Florist	Jalan Siliwangi 26
+2.33512	99.06503	14	Restaurant	Bakmi Sadela	Jl. Patuan Nagari No.31
+2.33522	99.06172	39	Other places	Rutan Kelas IIB Balige	Jl. Siliwangi
+2.33535	99.06442	29	Other places	Kantorpos Balige	Jl. D.I Panjaitan No.4 Kel
+2.33552	99.06249	50	Other places	PT PLN (Persero) ULP Balige	Jl. Dr. T.D. Pardede No.14
+2.33557	99.06251	-14	Gas station	PLN Charging Station	Jalan T D Pardede 14
+2.33559	99.06207	23	Hotel	Pondok Siliwangi 26	Jl. Siliwangi
+2.33561	99.06220	25	Shop	Amuri Tailor Balige	Jalan Siliwangi 18
+2.33570	99.06443	8	Shop	Toko Haifen Balige	Jl. D.I Panjaitan
+2.33577	99.06795	19	Hotel	Lago Hotel dan Resto	Jl Sibolahotang Desa Sibolahotang SAS BALIGE
+2.33585	99.06246	1	Hotel	Hotel Nabasa	Jl. Siliwangi No.8
+2.33593	99.07342	12	Restaurant	Sinar Minang Restaurant	Jl. Siborongborong - Parapat No.2
+2.33598	99.06329	9	Government office	Disnaker Kab. Toba Samosir	Toba Samosir
+2.33607	99.06254	30	Other places	Danau Toba Balige	Toba Samosir
+2.33611	99.06400	31	Hotel	Mess Pemprovsumut Balige	Jl. D.I Panjaitan No.10
+2.33620	99.07404	62	Other places	Patologi Tobasa	Jl. P. Siantar No.05, RW.Simpang Sibulele
+2.33622	99.06265	27	Hotel	Losmen Toga Laut Tawar	Jalan Bukit Barisan
+2.33622	99.06339	20	Hotel	Brussels Homestay	Jl. D. I. Panjaitan no. 14
+2.33626	99.06326	2	Hotel	Hotel Sumatera Balige	Jl. Mulia Raja No.54
+2.33627	99.06444	4	Beauty and barber	Salon Bronson	Jl. D.I Panjaitan No.1
+2.33632	99.06345	4	Shop	Toko Semarak	Jl. D.I Panjaitan
+2.33634	99.07385	29	Restaurant	Balige Seafood	Jl. P. Siantar No.2
+2.33638	99.06398	17	Hotel	Hotel Dizomn	Jl. D.I Panjaitan No.19
+2.33656	99.07458	69	Other places	Aritonangos.cuci motor	Jl. Siborongborong - Parapat No.2
+2.33679	99.07471	69	Other places	Sofa berkualtas	Seisemayang
+2.33683	99.07615	11	Church	GPdI Sibulele Balige	Jl. P.Siantar, Sibolahotangsas
+2.33685	99.07512	5	Restaurant	Sibulele simpang 3	jakarta
+2.33690	99.07545	47	Shop	Vapetown Balige	Jl. Serma Muda No.4
+2.33703	99.07522	2	Cafe	Rumah Dimsum Balige	Jl. Gereja
+2.33712	99.07543	25	Shop	Toko Bangunan Posma Sari Balige	Jalan
+2.33713	99.07530	15	Cafe	Bapana Cafe	Jl.Pematang Siantar Sibulele Balige
+2.33714	99.07523	43	Other places	Kantor Dpc Pdi Perjuangan Tobasa	Jalan P Siantar 13
+2.33722	99.07594	21	Restaurant	Ayam Penyet & Seafood	Toba Samosir
+2.33722	99.07920	72	Other places	daritoba	Jl. Lintas Sumatera
+2.33726	99.08005	16	Church	Gereja HKBP Balige	Jalan Pematang Siantar KM 2
+2.33726	99.08044	23	Shop	Metrobaligeofficial	Jl.Gereja Komp Ruko Op Bisop Siahaan Balige
+2.33743	99.07852	36	Other places	Monumen Tuan Sihubil	J Dr TB Silalahi
+2.33745	99.07932	34	Shop	Hello Toba	Toba Samosir
+2.33746	99.06364	25	Government office	KPU TOBA Samosir	Jalan D I Panjaitan 1
+2.33751	99.06265	6	Travel	Pelabuhan Muliaraja Napitupulu Balige	Jl. Bukit Barisan No.15
+2.33756	99.08011	4	Church	Gereja HKBP Tampubolon Balige	Gereja HKBP Tampubolon
+2.33759	99.06270	37	Other places	Dermaga BaLige	Toba Samosir
+2.33761	99.08362	51	Other places	Mts Negeri Balige	Toba Samosir
+2.33770	99.03870	30	Other places	Smas Bintang Timur Balige	JL. PASTOR SYBRANDUS VAN ROSSUM
+2.33770	99.06352	29	Hotel	Wisma Laksamana	Jl. Mulia Raja No.20
+2.33804	99.06379	44	Shop	Tobabutiq	Jl. Mulia Raja No.45
+2.33807	99.08160	12	Cafe	Hutanta Cafe	Jalan P. Siantar No.KM 2
+2.33808	99.08147	8	Restaurant	Tabo seafood Balige	Jl. P. Siantar
+2.33811	99.08088	28	Hotel	Lago's Cafe Balige	Sibola Hotangsas
+2.33811	99.08088	41	Other places	Tugu Simanjuntak Sitolu Sada Ina - Boru Sihotang	Sibola Hotangsas, Balige, Kabupaten Toba Samosir, Sumatera U
+2.33812	99.08200	19	Mosque	Masjid Al Muhajirin Tampubolon	Jl. P. Siantar No.2
+2.33819	99.08138	1	Shop	Batikta	Tampubolon, Jl. P. Siantar
+2.33819	99.08149	29	Beauty and barber	Punxgoaran Toba Barber	Jl. P. Siantar No.KM
+2.33833	99.06390	18	Government office	Dinas Penanaman Modal Pelayanan Terpadu Satu Pintu dan Ketenagakerjaan	Jl. Mulia Raja No.24
+2.33844	99.08092	12	Restaurant	KFC	Jl Siborong Borong Parapat. Kec. Toba, Sumatera Utara Kab. T
+2.33849	99.08162	4	Hotel	Labersa Hotel and Convention Centre Toba	"Jalan Pematang Siantar, 22312 Balige, Indonesien"
+2.33852	99.06293	21	Government office	Kantor KPHL Unit XXII	Jl. Bukit Barisan No.19/21 E
+2.33864	99.08218	11	Park	Labersa Toba Fantasi Waterpark	Jl. Saribu Raja
+2.33868	99.06302	34	Other places	OYO 1344 Hotel Grand Toba	No.8A, Jl. Bukit Barisan, Toba Samosir
+2.33872	99.05243	15	Cafe	Vivi Cafe Lbn. Silintong	Lumban Silintong
+2.33875	99.06321	38	Other places	Tan0 Lapan6 Singamangaraj4 ᯖᯬᯅᯞᯪᯎᯩ	Topi Tao Toba Jl Lingkar Luar Danau Toba
+2.33880	99.06329	11	Shop	Christabelle Toba	Jl. Bukit Barisan No.8i
+2.33880	99.06395	15	Government office	Kantor Camat Balige	Jl. Mulia Raja No.26
+2.33888	99.05170	22	Government office	Kantor Desa Lumban Silintong	Unnamed Road
+2.33901	99.06312	72	Other places	Sahata Picture	Jl. Bukit Barisan No.28
+2.33901	99.08330	10	Church	Gereja HKBP Paindoan	Paindoan
+2.33902	99.08367	32	Car and motorbike	Bengkel Horas	Jl. Siborongborong - Parapat
+2.33911	99.04936	33	Other places	Gereja Hkbp Lumban Silintong	HKBP LUMBAN SILINTONG,PST
+2.33913	99.08390	25	Restaurant	Tampubolon Lbn Atas	Toba Samosir
+2.33923	99.08353	26	Shop	Batikta	Toba Samosir
+2.33933	99.06374	19	Sport	Lapangan Sisingamangaraja XII	Jl. Mulia Raja
+2.33963	99.01346	55	Other places	Pakkodian	Danau Toba
+2.34017	99.09341	53	Other places	Smkn 2 Balige	KARTINI NO. 1 SOPOSURUNG
+2.34033	99.06468	34	Other places	Pelabuhan Ferry Kmp Porapora Balige	Pelabuhan Ferry KMP PORAPORA Balige
+2.34042	99.05053	2	Restaurant	Damar Toba Lakeside Eatery & Stay	Jl. Pemandian No.94
+2.34068	99.05067	2	Hotel	Damar Toba Balige	Jln. Pemandian no. 94, Desa Lumban Silintong
+2.34074	99.06473	28	Minimarket	Michael Shop	Jl. Mulia Raja No.28
+2.34100	99.08771	10	Government office	Kabar Dari Kampung	Soposurung
+2.34100	99.08771	11	Government office	Dinas Kebudayaan dan Pariwisata Kabupaten Toba	Jalan Dr Td Pardede 6
+2.34100	99.08771	12	Cafe	Cinta cafe pakkodian	Balige, Toba Samosir, Indonesia
+2.34100	99.08771	17	Sport	Tarabunga	Balige, Toba Samosir, Indonesia
+2.34100	99.08771	18	Attraction	TB Silalahi Center	
+2.34100	99.08771	18	Hotel	Pondok Berata Dapdap	Balige
+2.34100	99.08771	20	Restaurant	Caldera Resto & Coffee Balige	Balige
+2.34100	99.08771	22	Hotel	JS HOTEL Balige	Jl. Bona ni Onan Balige
+2.34100	99.08771	23	Hotel	Homestay Mikha Balige	jl.guru somalaing hauma bange kelurahan lumban dolok balige
+2.34100	99.08771	25	Shop	UD. Miracle EGG	Jl. Pematang Siantar jembatan Sigeok-geok Tambunan
+2.34100	99.08771	27	School	SD Katolik San Francesco Balige	Balige
+2.34100	99.08771	28	Other places	Cafe Hollywood Soposurung Balige	Balige, Toba Samosir, Indonesia
+2.34100	99.08771	3	Church	HKBP Balige	Balige, Toba Samosir, Indonesia
+2.34100	99.08771	3	Hotel	Labersa Hotel and Convention Center Toba	Saribu Raja Janji Maria, Toba Samsori
+2.34100	99.08771	37	Beauty and barber	Cross Salon	Balige, Toba Samosir, Indonesia
+2.34100	99.08771	48	Other places	GBI Sukacita Balige Soposurung	Balige, Toba Samosir, Indonesia
+2.34100	99.08771	52	Other places	Ladang Tuhan GBT Silaen	Balige
+2.34100	99.08771	6	Beach	Pantai Pasir Putih Lumban Bul Bul Nauli Balige	Lumban Bul Bul
+2.34100	99.08771	65	Other places	Bertua Vlog	Balige
+2.34100	99.08771	9	Government office	Kominfo Kabupaten Toba	Jl. Tarutung Km 2 Soposurung
+2.34122	99.08820	8	Car and motorbike	Gs Motor	Jl. Siborongborong - Parapat No.12
+2.34124	99.08808	45	Other places	Kota Balige	Toba Samosir
+2.34143	99.08867	28	Car and motorbike	Bengkel Mobil Semarak Auto Service Balige	Jalan Raya Jl. P. Siantar No.KM 03
+2.34163	99.04952	21	Restaurant	Cafe Frengki	Unnamed Road
+2.34189	99.04894	12	Restaurant	Toba Rose, Lumban Silintong, Balige	Toba Samosir
+2.34237	99.08748	17	Sport	Janjimaria Desa Sariburaja	Toba Samosir
+2.34285	99.09162	55	Health	BPJS Tobasa	Napitupulu Bagasan Balige
+2.34368	99.07140	8	Beach	Pantai Pasir Putih Lumban Bul Bul Nauli Balige	Lumban Bul Bul
+2.34416	99.09486	3	Church	HKBP Pardomuan Nauli Balige Lutheran Church	Jl. P. Siantar No.4, RW.5
+2.34448	99.07879	5	Hotel	Nauli Inn	Jalan Sibola Hotang NO. KM 1
+2.34460	99.09534	15	Government office	KPPN Balige 125	Jln. Raya Balige Laguboti KM 3.5 Balige
+2.34501	99.07903	21	Restaurant	RM Tondongta 2	Jl. Sibolahotang
+2.34571	99.07851	12	Restaurant	Lagos Cafe	Jl. Sibola Hotang
+2.34577	99.07835	1	Hotel	Lago Hotel and Resto	Jl. Sibola Hotang
+2.34582	99.09861	26	Restaurant	Ud Yohara Tambunan	Jalan Raya
+2.34644	99.07112	31	Other places	Mitra Computer di Sibolahotang	jalan sibolahotang sas
+2.34655	99.06922	35	Restaurant	Lucas Park Resto	Jl. Sibola Hotang No.20
+2.34675	99.04466	16	Cafe	Betesta Cafe, Lumban Silintong, Danau Toba, Balige, Toba Samosir	Lumban Silintong, Toba Samosir
+2.34680	99.07471	21	Hotel	Homestay Melati Balige	Toba Samosir
+2.34682	99.04453	21	Restaurant	Betesda Cafe Balige	Danau Toba
+2.34689	99.04434	18	Restaurant	Wita Cafe	Sumatra
+2.34697	99.04455	36	Other places	LBS DanaUTobA BaligE	Balige
+2.34712	99.04424	33	Restaurant	Rolas Cafe, Lumban Silintong	Sumatra
+2.34732	99.04467	52	Other places	LBS Danau Toba	Toba Samosir
+2.34734	99.07426	8	Cafe	Kedai Kopi Mangiring	Jl. Sibola Hotang
+2.34754	99.07561	32	Church	HKBP Tiberias Lumban Bulbul	Jl. Ujung 22351, Jl. D.I Panjaitan
+2.34796	99.07399	30	Hotel	Penginapan Mawar	Pantai 2
+2.34805	99.07181	9	Restaurant	Saong Na Sio	Jl. Sibola Hotang
+2.34818	99.07507	14	Hotel	Podok Varace	Pantai Pasir Putih
+2.34828	99.07254	7	Cafe	Leon Cafe	Pantai Bul Bul
+2.34840	99.07323	15	Beach	Pantai BUL BUL	Toba Samosir
+2.34857	99.04270	40	Other places	Aek Lumbabi	Toba Samosir
+2.34984	99.06697	49	Other places	Aek Kalian	Toba Samosir
+2.35004	99.03992	23	Restaurant	Cafe terapung timothi	Toba Samosir
+2.35004	99.03992	31	Restaurant	Timothy Cafe Terapung	Jalan Ringroad, Lumban Silintong
+2.35024	99.08188	26	Church	Gereja HKBP Lumban Silintong, Balige	Lumban Silintong
+2.35077	99.08488	6	Beach	Pantai Pasir Putih Lumban Bul Bul Nauli Balige	Lumban Bul Bul
+2.35197	99.08508	13	Beach	Sunset Beach Lumban Gaol	Lumban Gaol
+2.35417	99.02547	14	Hotel	Pondok Berata Dapdap	Tara Bunga, Kec. Tampahan
+2.35464	99.02563	17	Sport	Tarabunga	Balige, Toba Samosir, Indonesia
+2.36304	99.03078	3	Hotel	Tiara Bunga Hotel & Villa	Jalan Raya Tarabunga

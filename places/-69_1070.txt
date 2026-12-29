@@ -1,0 +1,568 @@
+-6.80008	107.08454	36	Shop	Pucca's House	Cianjur
+-6.80016	107.09234	25	School	PKBM Junudurrahman	Cianjur
+-6.80032	107.09046	27	Cafe	D'ratna Cafe and Resort Cianjur	Cianjur
+-6.80053	107.07681	53	Other places	Waduk Cirata, Cianjur	Cianjur
+-6.80078	107.08597	13	Hospital	Puskesmas Cijedil, Kec.cugenang, Kab.cianjur Jabar	Cianjur
+-6.80080	107.08510	21	Bank	Bank BRI Unit Cijedil	Jl. Raya Ciherang
+-6.80088	107.06261	41	Car and motorbike	Iyangmotor Auto Body Repair	Jl. Perkebunan Gedeh, Kp Mangun, Ds Mangun Kerta, Rt01/05
+-6.80089	107.08605	9	School	SDN Gununglanjung	Kp. Gununglanjung RT 02/06 Desa Cijedil
+-6.80098	107.08635	49	Other places	Polsek Cugenang	Jl. Raya Cugenang No.100
+-6.80099	107.09705	45	Other places	Al Bahjah Infaq Center	Cijedil
+-6.80100	107.08764	70	Other places	Sunandar Agus Art Lab	JL. Raya Cugenang, No.54, Cugenang, 43252
+-6.80138	107.09338	17	School	Banjar Pinang	Cianjur
+-6.80147	107.04119	51	Other places	Kp.Pasir Sapi	Mangunkerta
+-6.80150	107.09075	2	Restaurant	Ikan Bakar Cianjur	Jalan Raya Cipanas 5
+-6.80153	107.09080	7	Restaurant	Pizza Hut	Jalan gandapura
+-6.80157	107.09359	20	Government office	Kecamatan Cugenang	Cugenang
+-6.80159	107.09001	53	Other places	Pondok Pesantren Minhajul Karomah Cijedil	Jl. Nasional 11
+-6.80164	107.09314	46	Other places	Al Bahjah Infaq Center	Cijedil
+-6.80167	107.06128	9	School	SDN Gununglanjung	Kp. Gununglanjung RT 02/06 Desa Cijedil
+-6.80179	107.04943	39	School	SDN Karamat	Cianjur
+-6.80181	107.09097	46	Health	Rumah Terapi Kejantanan	Jln ir juanda
+-6.80183	107.06141	35	Other places	Puskesmas Cugenang	Kampung Cariu
+-6.80188	107.06027	53	Other places	SMPN 1 Cugenang	Cianjur
+-6.80188	107.09138	-21	Gas station	SPBU Cugenang	Cijedil Cugenang
+-6.80198	107.09149	29	Hotel	Saung Koyan	Jalan H. Ir. Juanda
+-6.80199	107.09155	71	Other places	Agustry Indihome Cianjur	Jl ir h juanda
+-6.80202	107.09130	-10	Gas station	SPBU Cijedil	Jl. Raya Cipanas - Cianjur No.Km 7
+-6.80208	107.09290	53	Other places	Infaq Center Al-Bahjah Barat	Cianjur
+-6.80244	107.09936	35	Shop	Cihampelas walk	Cihampelas Bandung
+-6.80250	107.09899	37	Restaurant	Bubur ayam Arrayan	Jalan H. Ir. Juanda
+-6.80250	107.09901	19	Cafe	Warkop Ar-Royyan	Cijedil Cugenang
+-6.80253	107.09280	42	Other places	Perumahan Mekarsari Re	Jalan Ir H Juanda KM/7
+-6.80258	107.05331	42	Cafe	Selahuni Pabrik	Kp Selahuni
+-6.80268	107.09270	47	Other places	SMP IT Darul Hasan	Cianjur
+-6.80270	107.05646	24	Restaurant	Restoran Taman Rindu Alam Ciherang	Cianjur
+-6.80270	107.05646	51	Other places	Kampung aseupan chanel	Kp seueupan rt05 rw01
+-6.80274	107.01971	52	Other places	Kambing Unggul	Kampung Barujamas Desa Padaluyu
+-6.80275	107.07749	37	Mosque	Masjid Darur Faizin	Tugu, No
+-6.80278	107.09357	28	Restaurant	Tahu Sumedang Renyah Cugenang	Jl. Raya Cipanas - Cianjur No.km5
+-6.80281	107.09440	7	Restaurant	Lotek Bandung	Jl. Nasional No.11
+-6.80294	107.06593	19	School	Ponpes Al Hidayah Sirnagalih	Kp sirnagalih ds benjot kec cugenang kab cianjur prov jawa b
+-6.80294	107.06593	29	School	Ponpes_Sabilunnajah_Cugenang_Cianjur_Official	Cianjur
+-6.80294	107.06593	32	Other places	Saudagar Farm	Jl. Tegal Panjang, Kampung Jamaras, Desa Sarampad, Kec. Cuge
+-6.80294	107.06593	39	Other places	Saung Aqiqah Cianjur	Kp. Sarampad
+-6.80294	107.06593	45	Other places	Kampung Quran Cianjur	Koleberes, Talaga, Kec. Cugenang, Kab. Cianjur. Jawa Barat
+-6.80294	107.06593	52	Other places	Lion Parcel RJ Cugenang	Jalan raya cijedil cugenang no 11
+-6.80294	107.06593	6	Cafe	D'Ratna CAFE & Resort	Jl.Cipanas Km. 05 Cugenang, Cijedil, Kec. Cianjur, Kabupaten
+-6.80294	107.06593	63	Other places	Super.Bunga	jln cihampelas km 7
+-6.80296	107.09305	27	Mosque	Masjid Daarul Hasan	Jl. Raya Cugenang Cijedil Cianjur
+-6.80298	107.09280	28	Other places	MIZKA Al-Bahjah Cianjur	Jl. Raya Cianjur Puncak KM. 07, Desa Cijedil, Kec. Cugenang
+-6.80305	107.05930	31	Mosque	Masjid Jamii Al'Barokah	Unnamed Road
+-6.80305	107.07821	28	Mosque	Masjid Manbaul Gufron	Jalan Haji Hambali 5
+-6.80307	107.06014	30	Shop	Toko perak permata silver mangunkerta	Pasar cariu
+-6.80313	107.09725	14	Hospital	Puskesmas Cijedil, Kec.cugenang, Kab.cianjur Jabar	Cianjur
+-6.80318	107.06037	42	Other places	SDN Karyabakti	Cianjur
+-6.80320	107.09614	13	Sport	N4 Mini Soccer Stadium	Cianjur
+-6.80331	107.05531	43	Other places	The Wassenaar Villa	Cianjur
+-6.80345	107.07778	24	Mosque	Masjid Al Falah	Kampung Darungdung 7/3, Cikalong Kulon, Gadog
+-6.80363	107.05997	30	Shop	Toko Ts	Belakang Pasar Mangunkerta
+-6.80371	107.07574	36	Restaurant	Agro Farma Taruma Nusantara	Sukawarna, RT. 3 RW. 9, Sarapan, Cugenang
+-6.80371	107.07788	35	Mosque	Masjid Miftahul Husna	Haregem 05/01, Cugenang, Sarampad
+-6.80371	107.07790	35	Mosque	Masjid Darussalam	Kampung Pabuaran 03/04, Cugenang, Sarampad
+-6.80372	107.07584	32	Bank	KUD Sugema Mangunkerta	Mangun, RT. 10, RW. 04, Cugenang
+-6.80465	107.08990	6	Government office	Kantor Desa Gasol	Jl. H. Jupri
+-6.80468	107.06081	8	Restaurant	Mutiara Tani	Unnamed Road
+-6.80473	107.06608	41	Other places	Jasaaqiqahcianjur	sarampad 01/02 sarampad cugenang
+-6.80509	107.06096	68	Car and motorbike	Bengkel Las Yayan	Unnamed Road
+-6.80533	107.09579	31	Other places	Smpit Baitul Ilmi	Desa Gasol
+-6.80611	107.07607	39	Other places	Aqiqahcianjur_saungaqiqah	Jalan Tegal Panjang Sarampad 1
+-6.80611	107.07607	44	Other places	Saung Aqiqah Cianjur	Jalan Tegal Panjang Sarampad 1
+-6.80679	107.05739	44	Other places	BFC Farm By James	sarampad
+-6.80681	107.08511	17	Hotel	Hotel Palace Cipanas Cianjur	Cianjur
+-6.80691	107.07152	42	Other places	Ahmad Pigeon Loft	Kp. Jamaras Desa. Sarampad RT/RW - 02/05 Kecamatan Cugenang
+-6.80700	107.05765	12	School	Tahfizh Camp Daarul Quran	JL .Thamrin Ketapang cipondoh
+-6.80736	107.05206	28	School	Smkn 1 Cugenang Cianjur	Cianjur
+-6.80777	107.02563	51	Other places	Istana al-Qur'an Sebelas 'Nur al-Hafshoh'	Jalan Rancagoong, Padaluyu, Cugenang
+-6.80824	107.05986	27	Government office	Kantor Desa Sarampad	Tegal Panjang
+-6.80913	107.06258	51	Other places	Ruang Farm	Jalan Tegal Panjang, sarampad, cugenang
+-6.80925	107.09969	26	School	Pondok Pesantren Gasol Pusaka	Cianjur
+-6.81003	107.07687	48	Other places	Aqiqah Umat	RT.01/02
+-6.81043	107.08849	10	Shop	Miaroseflorist	Jl. Sadulur
+-6.81076	107.09916	7	School	Ponpes Darul Huda Gasol Kidul	Jalan Haji Jupri
+-6.81348	107.04453	37	Other places	Barulega	Cugenang
+-6.81372	107.09654	40	Other places	Harmoni Farm Ville	Cibadak Kec. Tanjungsari
+-6.81404	107.05828	29	Cafe	Baso Ukah	Jalan Haji Hambali
+-6.81412	107.09627	17	Mosque	Masjid Alkautsar MAI	gekbrong
+-6.81512	107.06775	66	Other places	Pengobatan alternatif Cianjur (Kang Harun)	Koleberes
+-6.81550	107.07233	34	Other places	Cugenang Gifted School	Jl. Kp. Angkrong, RT.03/RW.3
+-6.81554	107.08869	44	School	Rumah Tahfidz Baitul Quran Al-Karim	Jl. Awilarangan
+-6.81597	107.07341	50	Other places	Ormas Gaib 212 Ranting Talaga	Kp Koleberes, RT.02/RW.3
+-6.81633	107.09232	12	Restaurant	Agro Rasa	Jl. Salahuni, RT/RW 02/04, Kp. Jenggung, Ds. Benjot, Kec. Cu
+-6.81680	107.08795	68	Other places	Dinda Putri	Kp Awilarangan
+-6.81783	107.08794	41	Other places	Ridal Benjot	pesantren RiyadlulAlfiyyah.benjot
+-6.81789	107.08776	28	Shop	Qyasie69 Store	Jalan Raya Simpang 1
+-6.81833	107.08184	11	Restaurant	Agro Rasa	Jl. Salahuni, RT/RW 02/04, Kp. Jenggung, Ds. Benjot, Kec. Cu
+-6.81862	107.06989	51	Other places	KQC	desa talaga cugenang
+-6.81950	107.06915	32	Travel	Cirumput,Grass Water	Kp. Cirumput-cugenang-Cianjur
+-6.81956	107.05803	69	Other places	Bidan Siti Listari	Jl. Garung Cirumput
+-6.82136	107.08950	42	Shop	Istana Kencanalima	Koleberes
+-6.82178	107.08213	37	Other places	Ci Banteng	Cugenang
+-6.82178	107.09408	30	Other places	Sekolah Tahfidz Qur'an - STQ Al Umm	Kp. Garogol Desa Cibulakan Kecamatan Cugenang
+-6.82273	107.09955	32	Other places	Ziswaf Al-Bahjah Cianjur	Jl. Raya Cianjur Puncak KM. 07, Desa Cijedil, Kec. Cugenang
+-6.82308	107.09692	22	Car and motorbike	Pos daya motor cugenang cianjur	Kp Garogol
+-6.82405	107.09525	26	School	Ikhlasul Muhajirin	Cianjur
+-6.82429	107.09521	3	Sport	Mini Soccer Garogol	Mini Soccer, Garogol, Kp. Garogol
+-6.82472	107.07583	37	Other places	Ci Banteng	Cianjur
+-6.82494	107.09917	53	Other places	BHSI Manjur Cianjur	Cianjur
+-6.82598	107.08875	24	Restaurant	Wafer Chocolatosabdilah	kp.nagrog/des.cirumput/kec.cugenang/kab.cianjur
+-6.82616	107.08782	53	Other places	Rancapicung	Cianjur
+-6.82672	107.03799	34	Other places	Smp Al-Adzkiya	Kp. Wangun RT 02 RW 03 Desa Bunikasih Kec. Warungkondang
+-6.82698	107.09970	43	Other places	MIS Nurushibyan	Cianjur
+-6.82755	107.07442	43	School	AlbahjahcianjurPutri	53H7+VH3, Cirumput, Kec. Cugenang, Kabupaten Cianjur, Jawa B
+-6.82880	107.05501	4	School	SDN Kutamanis	Jalan Gekbrong
+-6.82964	107.06775	4	School	SDN Padaluyu	Kp Tanjakan kaler Rt 01 Rw 01 43252
+-6.83036	107.06728	37	Other places	Pondok Pesantren Sabilunajah Al Bariah	Kp.Tanjakan, Cugenang
+-6.83283	107.06341	22	Restaurant	Bubur Ayam Warung Gedang	Cianjur
+-6.83304	107.06139	23	School	dta nurul barokah	Cianjur
+-6.83413	107.06244	24	School	SDN Kembangmanis 2	Cianjur
+-6.83576	107.05842	8	Restaurant	Warung Nirwana Family	Kp kabandungan
+-6.83707	107.04890	58	Other places	Konter KP.Garung	Cianjur
+-6.83712	107.07558	23	Restaurant	Warung Anu Mamah	8f8c10883a1a705
+-6.83713	107.07562	62	Other places	HomeBase Rastagil Project	Cianjur
+-6.83716	107.07561	34	Car and motorbike	Rastagil stickerz	Cianjur
+-6.83727	107.07576	8	Hotel	Puncak Manis Village Indonesia	Puncak Manis
+-6.83752	107.07623	55	Travel	Jasa Supir Cianjur	Jl. Puncakmanis, RT.001 RW009
+-6.83774	107.07526	26	Mosque	Masjid jami Al AKBAR	Cianjur
+-6.83993	107.06380	36	Shop	Huluwotan	Cianjur
+-6.84004	107.08458	35	Cafe	Warung Teh Dewi Dapur Wiwie	cisalak
+-6.84097	107.06020	18	Restaurant	Sarampo Wrg Kondang	Cianjur
+-6.84097	107.08758	3	School	MTs As-Sulaimaniyyah	Kampung Manglad
+-6.84306	107.09550	19	Government office	Kantor Desa Sukawangi	Cianjur
+-6.84411	107.09501	0	School	Pesantren Alkautsar Cipaku Cianjur	Pondok Pesantren Al Kautsar Cipaku Sukawangi, Warungkondang
+-6.84435	107.09958	53	Other places	Tias Wisata Swimming Club	Jalan Cianjur
+-6.84454	107.09673	71	Other places	Dedi Sumur Bor Cianjur	KP. MENAK, RT.003/RW.004
+-6.84504	107.04858	-20	Alfamart	Alfamart	Kp. Tegalega, RT.004/RW.001
+-6.84526	107.04922	24	Government office	Kantor Desa Tegallega	Jalan Tegallega
+-6.84590	107.05128	34	Shop	Kitab Ma'na Jawa Dan Terjemah Sunda	Jalan Tegallega km.06
+-6.84611	107.06633	43	Other places	Sekolah Plus Baca Kitab Al-Asnawiyyah	Kp Wangun 01/03 Ds Bunikasih Kec Warungkondang Kabupaten Cia
+-6.84626	107.05322	9	School	Pondok Pesantren Al-i'tishom Choblong	Jalan Tegallega 06
+-6.84634	107.08235	7	Shop	Toko Barokah	Pasir cau rt02 rw 03 no o5
+-6.84636	107.09617	47	School	Yayasan Pendidikan Al Irsyad Cianjur	Cipaku Road
+-6.84691	107.09298	1	School	Pesantren Alkautsar Cipaku Cianjur	Pondok Pesantren Al Kautsar Cipaku Sukawangi, Warungkondang
+-6.84691	107.09298	52	Other places	Daun CIHEA asli	Kp sukawangi desa CIHEA kec haurwangi
+-6.84691	107.09298	6	Hotel	Paddies Homestay	Jln. Rancagoong Km3 Kp. Cisalak Rt. 03, RT.01, Sukawangi, Wa
+-6.84692	107.09270	11	Restaurant	Raff Manisan	Jl. Kp. Cipaku, RT.001/001
+-6.84708	107.05702	56	Other places	Pondok Pesantren Al-I'tishom Choblong	Cianjur
+-6.84747	107.04051	10	School	Yayasan Kesehatan Masyarakat	Jalan Tegalega
+-6.84748	107.04471	8	Shop	Kumala Rona Cahaya	JL. Tegallega
+-6.84859	107.06298	0	Hospital	RSUD Pagelaran	Jalan Raya Pagelaran 19
+-6.84861	107.06277	36	Other places	Ci Padang (vattendrag i Indonesien, Jawa Barat)	Cianjur
+-6.84920	107.06119	27	Other places	Pondok Pesantren Tematik Al-i'tishom 2	Jalan Jambu Dipa
+-6.84926	107.06978	28	School	SDN Bunikasih I	Unnamed Road
+-6.84939	107.05145	34	School	SMK Al-Ahmad	Cianjur
+-6.84952	107.01665	64	Other places	PT. Cibadak Agri	Cianjur
+-6.85040	107.06805	17	Mosque	Masjid Jami Al-Kubro Bunikasih	Cianjur
+-6.85087	107.02340	38	School	Yayasan Media Amal Islami	Cianjur
+-6.85234	107.08367	39	Shop	Salaawi	Cianjur
+-6.85289	107.08439	24	Shop	Warung Auliya Net.Cell	Cianjur
+-6.85459	107.02322	9	Restaurant	Baso Urat - Sesah Hilap	Perumahan Bumi Tirta Nirwana 32
+-6.85488	107.02592	30	Other places	Yayasan Al-Khilbi	Jalan Sukaratu 10
+-6.85523	107.02772	68	Other places	TK Nirwana Cendikia	Perumahan Bumi Tirta Nirwana 11
+-6.85532	107.07146	14	Restaurant	Warung Nasi & Aice Ice Cream	Unnamed Road
+-6.85575	107.03784	3	School	Ponpes Darul Anwar	Jl, Kp Bangkuwong Rt/Rw 003/007 Desa Kebonpeuteuy Kec Gekbro
+-6.85588	107.02578	18	Restaurant	Gekbrong	Gekbrong
+-6.85588	107.02578	26	Travel	Perumahan subsidi	Kp.cibogo,desa ci peuteuy, kelurahan gekbrong cianjur jawa b
+-6.85588	107.02578	37	School	Tiem Hadroh Durorul Musthofa Indonesia	Cianjur
+-6.85718	107.01552	36	Car and motorbike	Sinar Remaja Titisan SRT	Jalan Titisan 10
+-6.85802	107.02901	30	Other places	Perumahan Tirta Regency	Jalan Gekbrong 24
+-6.85806	107.09955	39	Other places	HONDA Nusantara sakti cianjur	Jalan Desa Ciwalen 1
+-6.85813	107.02752	46	Other places	Perumahan bumi tirta nirwana	Perumahan Jl. Bumi Tirta Nirwana No.1 Blok H3
+-6.85840	107.04162	35	School	SD Negeri Kebonpeuteuy 1	Kp. Bangkuwong
+-6.85845	107.01580	53	Other places	Penginapan dan Kontrakan AZIZ syariah	RT.4/RW.1 Jl Gedurahayu, Titisan, Sukalarang, Sukabumi Regen
+-6.85881	107.04173	7	Government office	Kantor Kepala Desa Kebon Peuteuy	Kebon Peuteuy
+-6.85907	107.03529	29	Other places	Blok A1 Pesona Gede Pangrango	Perumahan Gede Pangrango Padabeunghar
+-6.85994	107.02624	33	Other places	DKM Al-Hidayah Bumi Tirta Nirwana	Perum Bumi Tirta Nirwana
+-6.85994	107.08373	37	Government office	Kantor Desa Bunisari	Cianjur
+-6.86023	107.08375	53	Other places	Pandanwangi cianjur	jln desa bunisari warungkondang
+-6.86032	107.06273	29	School	SDN Songgom 3	Cianjur
+-6.86053	107.08362	30	School	SDN Bunisari	Cianjur
+-6.86073	107.07687	28	School	Media Amal Islami Cianjur	Kampung Loji Desa Gekbrong Kec Gekbrong
+-6.86092	107.06235	39	Shop	Anggur Aisyah	Jl. Kp. Songgom No. 21, RT.002, RW.008, Gekbrong
+-6.86135	107.08469	70	Other places	Ika Wedding	Kp.Cikadu, RT.02/RW.04
+-6.86195	107.03345	46	Other places	Perumahan Pesona Gede Pangrango	Jl. Padabenghar, Kp. Kebonkondang, Desa Gekbrong, Kec. Gekbr
+-6.86348	107.03318	53	Other places	Gedung Guru Gekbrong	Cianjur
+-6.86369	107.07910	5	Cafe	Warung Kopi Acoy	Jalan Tegallega
+-6.86390	107.07130	55	Other places	SDN Peuteuycondong	Cianjur
+-6.86456	107.06968	37	School	Paud Dahlia Ceria	Cianjur
+-6.86470	107.08117	8	Restaurant	Rm Buyung Jaya	Jl. Tegallega
+-6.86487	107.02995	61	Other places	Perumahan Mustika Cemerlang	Kp Babakan RT 01
+-6.86511	107.00630	6	School	SMP Negeri 2 Sukalarang	Jalan Goalpara
+-6.86519	107.02950	43	Shop	Sarana Tani Toko	JL. Gekbrong, RT 004/04
+-6.86544	107.00648	2	School	SDN Karamat Sukalarang	Jalan Goalpara
+-6.86566	107.09135	1	School	asmin.ajib	KP. MANGLAD RT 002 / RW 002
+-6.86601	107.04951	47	Other places	Perumahan Puncak Manis Gekbrong	Jalan Raya Cianjur-Sukabumi 1
+-6.86601	107.04951	48	Other places	Perumahan Puncak Manis Gekbrong	Kp.Cibogo RT 01 RW 07 Ds.Kebonpeuteuy,Gekbrong, Cianjur
+-6.86602	107.08536	19	Government office	Desa Jambudipa	Jalan Jambu Dipa 110
+-6.86611	107.04806	37	Other places	Ci Beleng	Cianjur
+-6.86616	107.08643	28	Government office	Kantor Camat Warung Kondang	Jalan Tegallega
+-6.86622	107.08578	44	Other places	PMR MTs Al-Hidayah warungkondang	Jalan Raya Sukabumi km.08
+-6.86633	107.08635	12	Shop	Khanza poultry shop	Jl. Jambudipa No.desa
+-6.86709	107.03976	44	Other places	PT. Tirta Investama Cianjur	Jl. Raya Sukabumi - Cianjur No.Km. 15
+-6.86710	107.08510	36	Restaurant	Centre Eleven Official	Centre Eleven Official, Jln.Darul Falah, No.37, RT/RW.003/00
+-6.86715	107.03397	34	Other places	Pt.TUA	National Rte 3
+-6.86717	107.08705	49	Other places	Lentera hias cianjur	gentur warungkondang
+-6.86725	107.04264	19	Government office	Kantor Kecamatan Gekbrong	Jalan Raya Sukabumi KM 13
+-6.86726	107.03189	16	Government office	Kantor Kepala Desa Gekbrong	Cianjur
+-6.86726	107.08549	4	School	Pondok Pesantren Darul Falah	Jalan Tegallega
+-6.86727	107.03130	53	Car and motorbike	Bintang Cemerlang Motor 1	Cianjur
+-6.86729	107.09851	4	Shop	PT Sumber Alfaria Trijaya Cabang Cianjur	Jl. Raya Cipanas - Cianjur No.Km. 15
+-6.86738	107.09891	31	Other places	DC Alfamart Cianjur	Bunisari
+-6.86743	107.03217	32	Beauty and barber	Dzalfa Salon	Jl. Raya Sukabumi
+-6.86745	107.03246	42	Restaurant	Warung Ibu Cucu	Cianjur
+-6.86746	107.03036	26	Government office	Palang Merah Indonesia	Jalan Raya Cianjur - Gekbrong Km. 16
+-6.86758	107.04700	14	School	SDIT Raudhatul Muttaqin Cianjur	Jalan Raya Cianjur-Sukabumi KM/14
+-6.86758	107.04700	17	Car and motorbike	Raden Motor	Jalan Raya Cianjur-Sukabumi KM/14
+-6.86758	107.04700	22	Shop	Mochaz Cell	Jalan Raya Cianjur-Sukabumi KM/14
+-6.86758	107.04700	40	Other places	Pt Tiv Geprong Cianjur	Jalan Raya Cianjur-Sukabumi KM/14
+-6.86758	107.04700	53	Sport	Dakota Cargo Gekbrong	Jalan Raya Cianjur-Sukabumi KM/14
+-6.86763	107.03284	4	Restaurant	Pasar Tradisional Gekbrong	Nasional3
+-6.86764	107.03342	39	Other places	Pusat Gadai Indonesia - Gekbrong	Jl. Raya Gekbrong,Desa Gekbrong
+-6.86765	107.03280	49	Other places	AssalamFarm Babussalam	Jalan raya H.mulya leles
+-6.86767	107.09035	58	Other places	PMB Bidan Tenti sakuRa	Jl. Jambudipa No.16 02, RT.01
+-6.86768	107.00709	37	Other places	Enthos Geo Survey	Jalan Sukalarang 9
+-6.86769	107.03342	-11	Indomaret	Indomaret Gekbrong	Cianjur
+-6.86770	107.03335	4	Bank	Kantor BRI Unit Gekbrong	National Rte 3
+-6.86771	107.03047	43	Other places	Klinik Pratama Pmi Kab. Cianjur	Cianjur
+-6.86783	107.03375	5	Shop	Sici Busana Cianjur	Jl. Raya Sukabumi - Cianjur
+-6.86786	107.09184	4	Car and motorbike	Pos Honda Daya Motor Warungkondang	Jl. Jambudipa
+-6.86792	107.04452	31	Shop	Sawargi cell online shop	Gunung Bubut
+-6.86798	107.03700	36	Other places	Puskesmas Gekbrong	Gekbrong
+-6.86799	107.03368	30	Mosque	Masjid Besar At-Taqwa Nurul Iman Gekbrong	Jalan Raya Sukabumi
+-6.86800	107.04912	25	Restaurant	RM Pancuran Luhur	Jalan Raya Sukabumi
+-6.86803	107.05975	14	School	SMK Satria Mandala Cianjur	Jl. Jambudipa Kp. Pondok Lame, RT.01/RW.05
+-6.86809	107.03526	42	Shop	RR STORE Makaroni Cikruh	Jalan Kahuripan 1
+-6.86809	107.03723	31	Other places	UPTD Puskesmas Gekbrong	Jl. Raya Sukabumi - Cianjur No.KM. 15
+-6.86812	107.03594	8	Shop	Mochaz Cell	jl sukabumi cianjur km 15 gekbrong Kp jati, RT.01/RW.03
+-6.86816	107.03487	47	Other places	PT BSK	Cianjur
+-6.86825	107.02979	3	Rest area	Rest Area Dawuan KM 62	Jl Tol Jakarta Cikampek Km 62
+-6.86825	107.03814	28	Hotel	Hotel Cikahuripan	Jl. Raya Sukabumi - Cianjur No.KM.15
+-6.86827	107.04984	54	Other places	Vidi Studio Percetakan Wedding Organizer	Kp. pajagan , Ds. gekbrong
+-6.86830	107.09261	25	Shop	Bumdes Jambudipa Mitra Sabilulungan	Jl. Jambudipa
+-6.86841	107.04217	45	Beauty and barber	dzalfa_salon	Dzalfa Salon , Jl.Raya Sukabumi - Cianjur, Gekbrong
+-6.86861	107.06805	36	Other places	Ci Cantu	Cianjur
+-6.86876	107.09346	15	Government office	UPTD P5A Wilayah Warungkondang	Komplek Lapang Jagaraksa
+-6.86878	107.09341	54	Sport	Lion Parcel Cianjur	Jl. Jambudipa No. 16 RT 03 RW 03 Jambudipa Warungkondang Cia
+-6.86878	107.09944	6	Bank	Bank Perkreditan Rakyat LPK Warungkondang. PD	Jalan Cilaku 5
+-6.86882	107.09968	39	Other places	Dealer Honda Nusantara Sakti Cianjur	Jalan Raya Sukabumi - Cianjur
+-6.86882	107.09968	43	Other places	Deler Honda	Jl Raya Sukabumi - Cianjur
+-6.86886	107.05285	44	Restaurant	Rumah Makan Sari Wargi	Cianjur
+-6.86889	107.09910	35	Restaurant	Dapur AkiNini	Warung kondang
+-6.86891	107.05269	21	Sport	Pos daya warkon	Warung kondang
+-6.86892	107.07944	42	Shop	Galeri Lampu	kp Gentur
+-6.86895	107.09936	69	Other places	Kang 0ne Jahit	Jalan Raya Cianjur-Sukabumi 8
+-6.86903	107.09954	14	School	RA Al-Hidayah Warungkondang	Jalan Raya Cianjur-Sukabumi 8
+-6.86917	107.09556	37	Other places	Ci Karoya	Cianjur
+-6.86918	107.05405	9	Mosque	Masjid Jami Darussalam	Pancuranluhur, Jl. Raya Sukabumi - Cianjur
+-6.86923	107.05305	31	Restaurant	Cianjur II Depot	Jalan Raya Sukabumi 60
+-6.86925	107.05474	46	Other places	YPI Raudhatul Muttaqin	Cianjur
+-6.86928	107.05539	7	School	SDIT Raudhatul Muttaqin Cianjur	Jalan Raya Cianjur-Sukabumi KM/14
+-6.86931	107.09925	30	Other places	KUD Sukamulya	Jl. Raya Sukabumi No.Km. 8
+-6.86937	107.09892	44	Other places	PMR MTs Al-Hidayah warungkondang	Jalan Raya Sukabumi km.08
+-6.86940	107.09882	31	Other places	Klinik Rafi-Khanza	Jalan Raya Warungkondang Cianjur
+-6.86944	107.09489	11	Shop	Lenteragentur 1	Kampung Gentur, RT.02/RW.06, Jambudipa, Kec. Warungkondang
+-6.86945	107.02862	44	Other places	Warung makan marangi 99	Kp. baros Ds titisan gekbrong
+-6.86949	107.02847	51	Other places	MUI KEC. Sukalarang	Kp. Titisan
+-6.86950	107.09464	26	Other places	Puskesmas Warung Kondang	Jl. Jambudipa No.43
+-6.86965	107.09474	27	Government office	Kantor Kecamatan Warungkondang	Jl. Jambudipa No.39
+-6.86976	107.09606	42	Shop	Azfa 2 Cellular	Jl jambudipa, desa jambudipa, kecamatan warung kondang, RT/R
+-6.86984	107.09496	22	Sport	Lapang Jagaraksa	Jalan Tegallega
+-6.86990	107.09646	4	Restaurant	Yomart Warungkondang Shop	Jl. Jambudipa
+-6.86995	107.09473	30	Government office	Pusbindik TK SD	Jl. Raya Cipanas - Cianjur
+-6.87002	107.09460	49	Other places	Lentera hias cianjur	gentur warungkondang
+-6.87002	107.09460	9	School	Dipaji_Official	Komplek Lapang Jagaraksa Desa Jambudipa Kecamatan Warungkond
+-6.87004	107.02767	49	Other places	SPBE Patra Trading Cimangkok	Sukabumi
+-6.87006	107.09629	2	School	SMP Cokroaminoto Warungkondang	Jl. Tegallega No.19
+-6.87007	107.00724	44	Restaurant	Elmas fresh	Kp.sirnagalih, RT.04/RW.02
+-6.87010	107.02818	63	Other places	Bekam Ruqyah & Herbal	Samping Kanan Mesjid Dhorifah Gekbrong
+-6.87010	107.09408	25	School	SMP PGRI Warungkondang	Jl. Jambudipa
+-6.87011	107.05932	23	Park	WarKon (warungkondag)	jln raya sukabumi bandung
+-6.87013	107.02802	26	School	Al Himmah Boarding School	Sukabumi
+-6.87015	107.09824	30	Other places	Polsek Warung Kondang	Jl. Raya Sukabumi No.59
+-6.87025	107.09522	9	Pharmacy	Apotik Abadi	Jalan Warung Kondang
+-6.87027	107.02831	6	School	SMP SMA IT Al-Himmah	Jalan Sukabumi Cianjur
+-6.87030	107.09768	31	Restaurant	RM Sunda Rasa	Raya Sukabumi - Cianjur Kp. Jl. KH Moh. Syuja'i
+-6.87036	107.05993	42	Bank	Danamon Simpan Pinjam	Jalan Raya Warungkondang 65
+-6.87037	107.09889	51	Other places	Sarah Regency Cianjur	Cibeber
+-6.87038	107.02818	16	Mosque	Masjid Al-Hikmah Cieundeur Rt20rw05 Titisansukalarangsukabumi	Jalan Sukalarang 19
+-6.87039	107.09961	17	Market	Pasar Warungkondang	Warungkondang
+-6.87040	107.09750	39	Other places	BRI Unit Cikaroya Cs_0811342428	Jl.Raya Warungkondang
+-6.87043	107.06564	26	School	Pondok pesantren islam	Cianjur
+-6.87048	107.09767	80	ATM	Bank BRI	Jl. Nasional 11
+-6.87049	107.02782	11	Mosque	Mesjid Dhorifah	jalan dhorifah
+-6.87053	107.06133	62	Other places	Pamokolan PB	Jalan KH Saleh
+-6.87054	107.05766	42	Shop	Ponco Indonesia PT	Jalan Raya Cianjur - Sukabumi
+-6.87054	107.05965	14	Restaurant	Pojok Buah	Kp Gombong
+-6.87057	107.08134	53	Other places	Jambu Dipa Village	CIANJUR
+-6.87061	107.02763	20	Government office	Kecamatan Gekbrong Cianjur Jawa barat	Sukabumi
+-6.87061	107.09711	16	Restaurant	Warung Nasi Kulit Sunda Rasa	Jalan Raya Cianjur-Sukabumi
+-6.87064	107.02795	54	Other places	Pondok Pesantren Bina Insan Madani	PP. Bina Insan Madani (Masjid dzorifah
+-6.87065	107.02586	1	School	SDN Pangestu	jalan gedurahayu
+-6.87067	107.02846	14	School	Bina Insan Madani Sukabumi	Jalan Raya Sukabumi Cianjur KM/10
+-6.87068	107.06209	42	Other places	Dpc Partai Demokrat Kabupaten Cianjur	Jalan Raya Sukabumi 105
+-6.87068	107.09733	8	Pharmacy	Apotek Amanah	Jl. Raya Sukabumi Jl. KH Moh. Syuja'i
+-6.87076	107.06038	15	Hospital	HNI Cianjur	Jalan Raya Cianjur-Sukabumi 5
+-6.87076	107.06038	28	Shop	Cahaya Rumah	Jl. Raya Sukabumi-Cianjur Gekbrong
+-6.87087	107.09835	9	Restaurant	CFD Warungkondang	Jl. Cilaku
+-6.87090	107.09716	30	Shop	Sumber Rejeki Elektronik	Jl. K.H. Achmad Munawar
+-6.87093	107.06126	3	Hotel	Charaka Hotel	Jl. Raya Cianjur - Sukabumi Km. 9, Bangbayang, Gekbrong
+-6.87094	107.09667	2	Bank	Bank BJB Warung Kondang	Jl. Warungkondang No. 66, Desa
+-6.87102	107.06126	12	Hotel	Hotel Carakha, Jl Raya Cianjur Sukabumi	Cianjur
+-6.87103	107.09758	47	Beauty and barber	Salon Asliesa	Cianjur
+-6.87108	107.06321	7	School	Pondok Pesantren al Musyarrofah	Jalan Raya Cianjur-Sukabumi
+-6.87109	107.06417	-15	Indomaret	Indomaret	Jalan Nasional III, Nagrak, Kec. Cianjur
+-6.87110	107.02711	9	Restaurant	Warung Karedok & Lotek 99 Ibu Aas	Jalan Raya
+-6.87112	107.09744	17	Government office	Kantor Desa Cikaroya	Jalan Kh. Achmad Munawar
+-6.87113	107.06322	39	Car and motorbike	Garuda Motor	Jalan Raya Bandung, Km. 8 No. 88
+-6.87113	107.06426	18	Gas station	Pom Bensin Gombong,jln Raya Cianjur Sukabumi	Cianjur
+-6.87120	107.09789	47	Shop	Family Jaya Gordyn	munawar, Jl. K.H. Achmad Munawar
+-6.87121	107.06158	41	Other places	Dealer Roda Motor	Jl.Raya Sukabumi, Warung Kiara, Sukamaju, Kec Cianjur
+-6.87123	107.08784	9	School	Dipaji_Official	Komplek Lapang Jagaraksa Desa Jambudipa Kecamatan Warungkond
+-6.87126	107.09564	33	Mosque	Masjid Agung Warungkondang	Cianjur
+-6.87126	107.09637	22	Pharmacy	Apotek Warungkondang	Jl. Raya Sukabumi - Cianjur
+-6.87127	107.09641	29	Minimarket	ELGI STORE	Jln hartono Cikalongkulon
+-6.87128	107.09641	27	Other places	Honda nusantara sakti cianjur	Jl.Raya Sukabumi,kp Cibinong Ciwalen Kab Cianjur,Jawa Barat
+-6.87128	107.09641	28	Restaurant	Bakso Alay	Jl.raya Cikancana Warungkondang (arah situs gunung Padang )
+-6.87128	107.09641	51	Other places	Nz karya las Cianjur	jalan raya Cianjur sukabumi kp.cipadang sebrang pertigaan jl
+-6.87128	107.09641	53	Other places	rither_griya	Jl. Raya Cianjur - Sukabumi, Kp. Dangdeur, Ciwalen, Warungko
+-6.87136	107.06416	0	Gas station	Spbu 34.43216	Jalan Raya Cianjur-Sukabumi
+-6.87136	107.08766	42	Travel	Kp Cijoho Jambudipa Warungkondang Cianjur	Cianjur
+-6.87137	107.09617	14	Car and motorbike	Planet Ban Raya Warungkondang Jambudipa	RT 004/RW 001, Kp Warungkondang
+-6.87138	107.09622	45	Shop	Azryl Shop	Cianjur
+-6.87142	107.09609	39	Other places	Pusat Gadai Indonesia - Warung Kondang	Kp. Warung Kondang Rt Rw 004 001,Kel. Jambudipa
+-6.87152	107.09802	1	Bank	PT BPR Cianjur Jabar Kantor Pusat	Jl. K.H. Achmad Munawar No 5, Cikaroya, Kecamatan Warungkond
+-6.87163	107.09566	13	Mosque	Masjid Al Barokah	Jalan Sukabumi-Cianjur
+-6.87175	107.06927	58	Other places	Ra Raudhatul Muttaqin	Jl. Raya Sukabumi
+-6.87179	107.03306	28	Mosque	Kp. Awilarangan	Cianjur
+-6.87181	107.02641	30	Restaurant	Warung Makan Sunda TEH NETI	National Rte 3 No.48
+-6.87191	107.02604	18	Church	Mesjid Jami Al Husna	NASIONAL3
+-6.87194	107.06716	40	Pharmacy	Kimia Farma	Jalan Cangkuang
+-6.87194	107.09592	33	Travel	BRIS TRANS	Jalan Raya Cianjur-Sukabumi 354
+-6.87196	107.09471	7	Gas station	SPBU Pertamina Warungkondang	Jl. Jambudipa
+-6.87202	107.06705	66	Other places	Racun Shopee Official	Jalan Raya Cianjur-Sukabumi 9
+-6.87204	107.09533	22	Shop	CK Bandana	ATAMI AKSESORIS, Jl Raya Sukabumi-Cianjur Cikaroya Warungkon
+-6.87205	107.09917	31	Restaurant	taufikfahreiz	Jalan K H Achmad Munawar 16
+-6.87210	107.09500	42	Restaurant	Bakso BMP Warungkondang	Jalan Nasional
+-6.87215	107.09480	-19	Gas station	Pom Bensin Warungkondang	Jalan Raya Cianjur-Sukabumi
+-6.87217	107.06912	26	Restaurant	Sunda Rasa	Raya Sukabumi
+-6.87219	107.06932	51	Other places	MTs Negeri Rancagoong	kp.bangbayang
+-6.87222	107.08298	49	Car and motorbike	ANC MOTOR Spesialis Motor Injection	SMP Cokroaminoto Warungkondang, Jalan Tegallega 19
+-6.87222	107.08298	5	Restaurant	CFD Warungkondang	Jl. Cilaku
+-6.87227	107.09939	37	Cafe	Kedai Berkah Sawargi	Jl. K.H. Achmad Munawar No.16
+-6.87241	107.07167	22	Government office	Kantor Kepala Desa Bangbayang	Jalan Raya Cianjur-Sukabumi
+-6.87253	107.02560	8	Restaurant	Bungo Jambak	National Rte 3
+-6.87253	107.07815	22	Government office	Kantor Kepala Desa Bangbayang	Jalan Raya Cianjur-Sukabumi
+-6.87255	107.07266	40	Shop	Maritza Store	Jl. Raya Sukabumi - Cianjur
+-6.87261	107.09970	14	Shop	Sumber Rejeki Elektronik	Jalan KH Achmad Munawar
+-6.87270	107.08906	47	Shop	Rare Store	Cianjur
+-6.87273	107.09392	29	Shop	Eltresna Batik Genturan	National Rte 3 No.64
+-6.87280	107.08901	42	Car and motorbike	CAW Garage Autocar Solution	Kp cijoho Rt03 04
+-6.87281	107.02541	34	Restaurant	Mie Ayam Kriyik	Kantor, Jl. Raya Sukabumi - Cianjur Depan No.KM 13
+-6.87281	107.09353	33	Restaurant	Rumah Makan Padang	JL. Warung Kondang, Km. 5
+-6.87285	107.07665	8	Car and motorbike	Winner Motor Toko	Jalan Raya Sukabumi 77E
+-6.87311	107.09972	62	Other places	Yena Perfume	Jl. Raya Cilaku
+-6.87332	107.02491	45	Other places	Erafone Ruko Cimangkok	Pasir Hayam Tugu al qur an
+-6.87342	107.07828	4	Hospital	Ash-ShiddiQ Clinic	Jalan Raya Cianjur-Sukabumi 11
+-6.87361	107.04304	36	Other places	Gunung Puntang	Cianjur
+-6.87364	107.02461	25	Shop	Joya Fashion	Sukabumi
+-6.87369	107.02454	14	Car and motorbike	Planet Ban Sukabumi Cianjur Titisan	Jl. Raya Sukabumi Cianjur RT 032/RW 007,Kel Titisan, Kec Suk
+-6.87375	107.02419	30	Minimarket	Yomart	Sukabumi
+-6.87375	107.03616	37	Other places	Ci Satong	Cianjur
+-6.87377	107.07958	7	Cafe	Warkop Rojali Squad	Jl. Raya Sukabumi
+-6.87378	107.02407	6	Shop	H&S Store	Antara pabrik GSI dan NIKE, Jl. Raya Sukalarang
+-6.87378	107.09230	36	Other places	Klinik Aliyya	Cisarandi
+-6.87390	107.03383	21	Government office	Kantor Desa Cikahuripan	Haurwangi, Gekbrong
+-6.87398	107.02426	7	Shop	TOKO Anggun Celluler	Jl. Raya Sukabumi - Cianjur No.km 13.5
+-6.87408	107.02398	-12	Alfamart	Alfamart	Jl. Raya Sukabumi No.Km.13, RT.27/RW.06
+-6.87411	107.09094	34	Restaurant	bakso sigembol	jl.raya sukabumi km.45 kp.cijoho rt 01, RT.01/RW.04 desa
+-6.87418	107.02285	14	Shop	Pusat Gadai Indonesia - Sukalarang	Jl. Raya Sukabumi Cianjur, RT/RW 023/006,Kel Titisan
+-6.87422	107.08167	22	School	SD Negeri Cipadang	Cianjur
+-6.87422	107.08167	39	Other places	Kampung gombong	Cianjur
+-6.87422	107.08167	45	Other places	SMP Cokroaminoto Gekbrong	Cianjur
+-6.87430	107.02382	36	Shop	Tanama Cell	Jl. Raya Sukalarang
+-6.87430	107.02394	43	Restaurant	Mutiara Minang	Jalan Raya
+-6.87432	107.02196	42	Other places	Pt.Gsi 2 Sukalarang	Jalan Sukabumi Cianjur
+-6.87433	107.08147	41	Car and motorbike	Sentra Makmur Motor	Jl. Bangbayang
+-6.87446	107.08174	8	Restaurant	Cipadang Pelung	cipadang pelung cianjur-sukabumi
+-6.87448	107.02556	60	Other places	Rian's Berry Farm	Sukabumi
+-6.87451	107.02360	17	Pharmacy	Apotek SukaLarang	Jl. Raya Sukabumi - Cianjur No.KM 13
+-6.87463	107.08279	20	Alfamart	Alfamart	Jl. Raya Sukabumi - Cianjur, RT.010/RW.004
+-6.87465	107.09048	55	Other places	Sinar Sosro PT	Jalan Raya Sukabumi, Km 5
+-6.87470	107.08691	25	Restaurant	Rumah Makan Sunda Rasa	Jalan Raya Sukabumi 75
+-6.87478	107.08862	25	School	SD Negeri Giriwinaya	Jalan Raya Cianjur-Sukabumi
+-6.87483	107.08845	46	Car and motorbike	selvi honda daya motor	Jl. Jambudipa Kp Jambudipa Desa Jambudipa Kec. Warungkondang
+-6.87483	107.08845	73	Other places	terrariumcrafts.id	kp.gentur desa.jambudipa kec.warungkondang
+-6.87494	107.02338	18	Government office	PT Gsi 2 Cimangkok	Sukabumi
+-6.87498	107.08602	58	Car and motorbike	AM Auto Service	FAZAR AUTO SERVICE
+-6.87503	107.00755	31	School	Manbaul Ihsan	Sukabumi
+-6.87507	107.08773	14	School	SMK Tunas Harapan Bangsa	Jl. Raya Sukabumi No.Km. 10 no. 44A
+-6.87510	107.02316	26	Minimarket	Rafa cell	National Rte 3 No.85-182
+-6.87512	107.08540	58	Car and motorbike	Bengkel Motor Kevin Rahayu Racing ( KRR )	Cianjur
+-6.87546	107.02259	26	Shop	Joya Store Sukabumi	National Rte 3 No.16-182
+-6.87565	107.09767	23	School	Pondok Pesantren Daar Adnan	Bojongkoneng
+-6.87575	107.04839	44	School	SDN Sukaratu 3	Cianjur
+-6.87578	107.09784	9	Government office	DAAR ADNAN	kp.bojongkoneng
+-6.87588	107.02236	43	Other places	Erafone Ruko Cimangkok	Pasir Hayam Tugu al qur an
+-6.87593	107.00785	42	Car and motorbike	Suzuki PMU Cimangkok	Jl. Raya Sukalarang, Cimangkok, Kec. Sukalarang
+-6.87620	107.02193	45	Car and motorbike	Yamaha Fortuna Sukalarang	Jl. Raya Sukalarang
+-6.87626	107.08691	40	Other places	Ponpes Darussalamah Al Mubarok	Cianjur
+-6.87637	107.02095	11	Alfamart	Alfamart	Jalan Cianjur Sukabumi, Rt. 01 Rw. 05
+-6.87640	107.02197	40	Shop	Optik B Riski Sukalarang	Jl. Raya Sukabumi
+-6.87659	107.02173	21	Government office	BP3K Sukalarang	Jl. Cianjur No.Km. 12
+-6.87668	107.02138	16	Mosque	Masjid Al-Hikmah Cieundeur Rt20rw05 Titisansukalarangsukabumi	Jalan Sukalarang 19
+-6.87671	107.02145	34	Other places	Polsek Sukalarang	Jalan Sukabumi Cianjur Km 13 Kp. Bumi Anten, RT.19/RW.05
+-6.87688	107.02168	33	Other places	Pintu besi press EISEN	jln. Raya Sukabumi-Cianjur
+-6.87729	107.02109	26	Restaurant	Bakso Sapi Mierasa	Sukabumi
+-6.87730	107.00639	38	School	Yayasan Pendidikan Islam Ulul Albab	Jalan Keramat
+-6.87731	107.02083	39	Government office	Instalasi BPBHAT	Jalan Raya
+-6.87762	107.02094	16	Health	Optik Optom	Optik Optom Sukabumi Ruko cimangkok kp cimangkok desa cimang
+-6.87782	107.08790	43	Other places	Pondok Pesantren Cinta Bagja	Cianjur
+-6.87791	107.08789	16	Church	Pontren Cinta Bagja	Jl. Cibeleng Hilir
+-6.87810	107.09274	1	Sport	Padepokan Pakusari Jurus V	Kp.Cipaku 01/01, Ds.Ciasarandi, Kec.Warungkondang
+-6.87813	107.09270	19	Sport	Cipaku	mariwati
+-6.87817	107.02003	3	Government office	Kantor Kecamatan Sukalarang	JL. Lembur No.Km 11
+-6.87831	107.02034	-21	Gas station	SPBU Sukabumi Sukalarang TAC	Jl raya cimangkok km 12 kec sukalarang kab sukabumi
+-6.87836	107.09248	35	Government office	DPAC PKB Warung Kondang	jln. siliwangi kp. cipaku, RT.001/RW.001
+-6.87842	107.02006	26	Restaurant	RM. Padang Taravak	Jalan Raya
+-6.87855	107.08531	21	School	Ponpes Darut Tolibin	Cianjur
+-6.87856	107.00669	33	Other places	SMA Islam Nurul Karomah	Jalan Keramat 99
+-6.87875	107.01859	42	Hotel	KosanKoe	Sukabumi
+-6.87882	107.01855	47	School	Yayasan Pendidikan Islam Ar Rahman	Jalan Raya Cirumput
+-6.87895	107.01944	17	Car and motorbike	Suzuki pusaka cianjur sukabumi	Sukabumi
+-6.87895	107.01944	42	Car and motorbike	Pusaka Motor Utama - Suzuki	Sukabumi
+-6.87917	107.01910	29	Beauty and barber	Maudy Salon MATRIX	Jl. Raya Sukalarang
+-6.87927	107.01944	26	Shop	Foryuna Fashion	Desa
+-6.87932	107.01888	7	Restaurant	Warung Iga Indung C'Jalu	Jl. Raya Sukabumi - Cianjur Gg. Sd
+-6.87946	107.01869	14	Car and motorbike	(Temy Suzuki Tea) Suzuki Pusaka Cimangkok	Square, Jl. Raya Sukalarang, Cimangkok
+-6.87955	107.01862	10	Hospital	Klinik Kimia Farma Cimangkok. Sukabumi	Cimangkok
+-6.87957	107.01885	6	Pharmacy	Apotek Cimangkok	Jl. Raya Sukalarang
+-6.87964	107.08126	43	Other places	Desa Sukaratu Cianjur	Cianjur
+-6.87982	107.01859	77	ATM	Cimangkok Scuare	cimangkok
+-6.87986	107.01853	3	Minimarket	Cimangkok Futsal Square	Nasional3
+-6.87990	107.01850	9	Shop	Toko Imun	Jl. Raya Sukalarang
+-6.87991	107.00590	22	School	SMP IT Karunia Insan Cendekia	RT.02/RW.06
+-6.88002	107.01871	5	Shop	Arie Suzuki Cianjur	Jalan Siliwangi 72
+-6.88012	107.08519	44	Cafe	Ali House	Jl. Cianjur - Gn. Padang
+-6.88014	107.00654	23	School	Pondok Pesantren Darul Quran Insan Cendekia	Jalan Sukalarang 2
+-6.88023	107.01762	23	Shop	GARAGE - X the original distro & cloth	jl. Raya Cimangkok
+-6.88038	107.01786	5	Restaurant	Bakso Yono Cimangkok	Jl. Raya Sukalarang Jl. Raya Sukabumi - Cianjur
+-6.88042	107.01666	45	Restaurant	Heinz ABC Indonesia PT	Jalan Raya Cogadog Km 4
+-6.88057	107.00460	8	Cafe	Karoket Bintang	Perumahan GSA, Jl. Bintang No.17A Blok B2 No
+-6.88065	107.06880	30	Other places	Darussalamah Al-Mubarok - Cianjur	Jl. Raya Cianjur-Sukabumi Kp. Cipadang Ds. Bangbayang Kec. G
+-6.88066	107.01315	64	Other places	Singamip Manufacturing Indonesia	Jalan Kedaung
+-6.88080	107.01711	45	Car and motorbike	Suzukicianjur	cimangkok
+-6.88095	107.01653	32	Other places	Smkn 1 Sukalarang	Jl. Sukaraja
+-6.88098	107.01706	51	Other places	Depo Pasir Cimangkok	Desa Cimangkok, Kec. Sukalarang, Kab. Sukabumi
+-6.88111	107.01620	59	Other places	Mulya Farm	JL Sayang Batukarut
+-6.88113	107.01658	27	Shop	Toko Kitab ASSDAF	jl. raya sukabumi-cianjur, kp. manglid No.km 12
+-6.88121	107.01704	13	Hospital	Klinik Sincu Medika	Sukabumi
+-6.88129	107.01648	28	Shop	Ali Design & Printing	Gg. Lipur ( Sukabumi Kota ), Dekat Nike Cimangkok
+-6.88154	107.01594	29	Car and motorbike	Maulana Selamat Lestari Mandiri	Jalan Raya Cimangkok 22
+-6.88164	107.01552	13	Bank	Bank BRI KCP Sukalarang	Jl. Raya Cianjur - Sukabumi, RT.KM12 Manglit/RW.RT1/2
+-6.88168	107.07687	32	Other places	Pusat Pelayanan Jasa Profesi Pekerja Sosial	Jl Cibeleng Citamiang (Sukaratu) RT 03 RW 02 Desa Sukaratu K
+-6.88170	107.01478	3	Hospital	Klinik 24 Sukalarang Medical Service	kp.manglid rt 3 rw 2 ds.cimangkok kec.sukalarang kab.sukabum
+-6.88191	107.00958	40	Shop	Abuashafisecond.Id	Jl. Kadu Gede, RT.003 RW004
+-6.88194	107.06750	37	Other places	Ci Sarandi (vattendrag i Indonesien, lat -6,88, long 107,07)	Cianjur
+-6.88198	107.01547	14	Bank	BRI Unit Sukalarang Cs_085134080129	Jalan Sukalarang Km.71
+-6.88204	107.00956	39	Other places	Majlis Ta'lim Assadiliyah	Jalan Raya
+-6.88225	107.01327	-2	Alfamart	Alfamart Manglid	Jalan Raya Sukabumi Cianjur 3
+-6.88230	107.01286	36	Shop	TB Jembar	Jalan Raya Sukabumi Cianjur
+-6.88245	107.01151	73	Beauty and barber	Galeri Skincare	Sukabumi
+-6.88253	107.01114	11	School	Kursus Bahasa Arab	Jalan Raya Sukabumi Cianjur KM/10
+-6.88253	107.01114	33	Other places	Dika Cell Optima Sukabumi	Jalan Sukabumi 16
+-6.88270	107.01007	21	Mosque	Masjid Daarul Falaah	JL Raya Manglid
+-6.88277	107.01021	39	Other places	Mesjid Darussalam	Jl. Raya Sukabumi-Cianjur
+-6.88277	107.01077	8	Car and motorbike	Suzuki Pusaka Cimangkok	JL.Raya Sukabumi-Cianjur Ruko Cimangkok Square
+-6.88304	107.09336	35	Shop	Syuja Servic Handphone	Cianjur
+-6.88309	107.00986	21	Car and motorbike	RS Racing Shop Sukabumi	Jl. Raya Sukabumi - Cianjur No.km No.11
+-6.88310	107.02405	68	Other places	Den_motovlog	Jalan Cimanggu 8
+-6.88311	107.00989	10	School	Smp Negeri 1 Sukalarang	Kp.Sukalarang
+-6.88311	107.00989	40	Other places	Warung Makan Bu Dayat	Jalan Pejuang Sukalarang KM/11
+-6.88311	107.00989	51	Other places	GGG bird farm	Kp. Cibrial, Rt. 003/011, Desa. Cimangkok, Kec. Sukalarang
+-6.88362	107.05110	41	Other places	Pasir Masigit	Cianjur
+-6.88368	107.00902	73	Other places	Mitsubishi sukabumi	Jalan raya sukabumi cianjur,kabupaten sukabumi
+-6.88372	107.00897	13	Restaurant	Ayam Rempah Kita	Jl.Raya Cianjur-Sukabumi, samping pabrik GSI
+-6.88372	107.00897	71	Car and motorbike	Riska Yamaha fortuna	Jl. Raya Sukabumi-Cianjur Kp. Manglid
+-6.88375	107.07986	40	Other places	BTN griya kondang lestari blok D2 no 42	Cianjur
+-6.88404	107.00828	16	School	SDN Sukalarang	Sukalarang
+-6.88421	107.08273	35	Other places	Bukit Refah Residence	Blok B1 Perumahan Bukit Refah Residence
+-6.88425	107.00851	48	Other places	Exito Sport Apparel Sukabumi	JL. Sukabumi-Cianjur
+-6.88426	107.00851	50	Other places	SD Negeri Sukalarang	Jalan Sukalarang 12
+-6.88430	107.01186	31	Other places	SMP Islam An-Najma	Jl. Panarosan Kaler
+-6.88447	107.01160	41	Other places	Kantor Sekretariat Manggala Garuda Putih Pac Sukalarang	Sukabumi
+-6.88473	107.00854	6	Sport	GOR Futsal Sukalarang	Jl. Lembur No.Km 11
+-6.88482	107.00834	13	Hospital	Puskesmas Sukalarang	Sukabumi
+-6.88482	107.01392	42	Car and motorbike	Pusaka Motor Utama - Suzuki	Sukabumi
+-6.88527	107.00851	20	Shop	Store D'purple Ride Hardcore	Jalan Lembur
+-6.88528	107.00812	15	Government office	Aula Kecamatan Sukalarang	Jalan Raya Sukabumi Cianjur KM/10
+-6.88538	107.01646	53	Other places	Garage - X distro&clothes	Jalan Raya Cimangkok KM/12
+-6.88539	107.08459	67	Other places	Pandawa Farm	Jl. Cianjur - Gn. Padang
+-6.88544	107.01667	39	Other places	Pesantren Ciburial Sukabumi	Sukabumi
+-6.88555	107.08403	30	Other places	Cikancana Residence Cianjur	Jalan Raya Cianjur Warungkondang Arah Situs Gunung Padang
+-6.88563	107.07809	19	Mosque	Masjid Tarbiathul Atfal Citamiang	Kp Jl. Citamiang, RT.17/RW.05
+-6.88598	107.01682	4	Mosque	Masjid Darul Ihsan	JL. SUKABUMI CIANJUR KM 12, KP Jl. Ciburial No.02/11
+-6.88610	107.00529	28	Other places	AUTO 2000 Sukabumi	Jalan Raya Sukabumi Cianjur 8
+-6.88614	107.00835	38	Other places	Klinik Kurnia	Jalan Pejuang Sukalarang
+-6.88619	107.00564	53	Car and motorbike	Pusaka motor utama	jl raya cianjur-sukabumi ruko cimangkok square
+-6.88623	107.00494	26	Other places	Pesantren Al-Qur'an Pulo Air	Jalan Raya Sukabumi Cianjur KM/10
+-6.88623	107.00494	28	Other places	SMA Islam As-Syafi'iyah Pulo Air	Jalan Raya Sukabumi Cianjur KM/10
+-6.88636	107.00499	50	Other places	Senyum Dental Care	Jl. Raya Sukabumi - Cianjur
+-6.88643	107.00507	7	Restaurant	Rumah Makan Saiyo Sakato	Jl. Raya Sukalarang
+-6.88653	107.00430	10	School	Kursus Bahasa Arab	Jalan Raya Sukabumi Cianjur KM/10
+-6.88655	107.00240	7	School	SMK Negeri Sukalarang	Jalan Raya Sukabumi - CIanjur KM.12 No.55
+-6.88665	107.00414	28	Other places	Klinik Hazafin	Jl. Raya Sukabumi - Cianjur No.km. 11 No.252, RT.018/RW.03
+-6.88670	107.00230	24	Shop	H&S Store Super Meriah Sukalarang	Jalan Raya Sukabumi Cianjur 27
+-6.88692	107.00246	50	Other places	Patung ABC	Jalan Sukabumi-cianjur
+-6.88696	107.00168	7	Shop	Tb. Pasekon	Jl. Raya Sukabumi - Cianjur Jl. Raya Pasekon No.km. 10
+-6.88698	107.00208	28	Other places	Mebel Cahaya Ibu	Jalan Sukamaju 16
+-6.88711	107.00091	40	Other places	Rumah Kong Abie	JL. Dangdeur Kulon Sukamaju Sukalarang Sukabumi
+-6.88723	107.08427	-11	Alfamart	Alfamart Cikancana	Jalan Cianjur - Gunung Padang 18
+-6.88739	107.00032	67	Car and motorbike	ABC Carwash	Sukabumi
+-6.88757	107.00309	48	Hospital	Sukabumi Pengobatan Alternatif	Jl.Nasional 1 Kp.Cilengka RT.03/RW 05 , Pasir Baru, Kec.Ciso
+-6.88764	107.00365	65	Travel	Syakila trans tour and travel	Kp. Margawangi No.4, RT./rw/RW.18/03
+-6.88770	107.00046	69	Other places	Sirkum Panda	Jalan Raya Sukabumi Cianjur 49
+-6.88832	107.00042	28	Other places	Klinik GMC Sukalarang	Jalan Raya Sukabumi Cianjur 15
+-6.88837	107.09567	10	School	SDN 01 Warung Kondang	Jalan Raya Sukabumi 101
+-6.88863	107.00023	25	Restaurant	D'celup Chiken Crispy Pasekon	Jl. Raya Sukabumi - Cianjur Jl. Raya Pasekon No.Km 10, RT./R
+-6.88894	107.00014	61	Other places	argo wisata PTP nusantara VIII	Sukabumi
+-6.88919	107.00069	0	School	Bina Insan Madani Sukabumi	Jalan Raya Sukabumi Cianjur KM/10
+-6.88919	107.00069	12	Government office	Aula Kecamatan Sukalarang	Jalan Raya Sukabumi Cianjur KM/10
+-6.88919	107.00069	19	Government office	BPP Sukalarang	Jalan Raya Sukabumi Cianjur KM/10
+-6.88919	107.00069	21	Shop	Benua Jaya Pratama	Jalan Raya Sukabumi Cianjur KM/10
+-6.88919	107.00069	25	Cafe	Kedai suruput	Jalan Raya Sukabumi Cianjur KM/10
+-6.88919	107.00069	26	Car and motorbike	Lapak Mobil Murah JAWA BARAT	jl.raya cireunghas km 11\n
+-6.88919	107.00069	32	Other places	Percetakan EXE Grafika Sukabumi	Jalan Raya Sukabumi Cianjur KM/10
+-6.88919	107.00069	39	Car and motorbike	RERE MOTOR	Jalan Raya Sukabumi Cianjur KM/10
+-6.88919	107.00069	4	Car and motorbike	Mitsubishi Sukabumi Mahligai	Jalan Raya Sukabumi Cianjur KM/10
+-6.88919	107.00069	44	Travel	Hilang Arah	Jalan Raya Sukabumi Cianjur KM/10
+-6.88919	107.00069	45	Other places	PT Mahligai Putri Berlian - Mitsubishi Motors	Jl Raya Sukaraja KM 14 Cirumput
+-6.88919	107.00069	69	Other places	Salwa Bunda Elsira	Jalan Raya Sukabumi Cianjur KM/10
+-6.88964	107.00188	41	Shop	Toserba Arrasyidiyah	Jalan Sukalarang - pulo air
+-6.88995	107.00858	20	Sport	GOR PGRI Sukalarang	Sukabumi
+-6.89074	107.08459	44	Shop	Icha Noviali A	Jalan Cianjur - Gunung Padang 21
+-6.89111	107.05054	40	Other places	Pasir Cikatomas	Cianjur
+-6.89119	107.00007	31	Sport	Gor Futsal BARA	Sukabumi
+-6.89171	107.09273	19	School	Sma asyura 17 cianjur	Kecamatan.Warungkondang desa.cisarandi .kp kadupugur
+-6.89176	107.00227	26	Other places	Pesantren Al-Qur'an Pulo Air	Jalan Raya Sukabumi Cianjur KM/10
+-6.89198	107.08436	46	Shop	D&D Fashion Frozen Food	Jln.gunung padang
+-6.89328	107.00018	27	Other places	Pondok Pesantren Al-Quran KH Abdullah Syafii	Sukabumi
+-6.89551	107.00007	37	Other places	Lembur kuring	Jalan Raya Sukabumi Cianjur
+-6.89686	107.08295	12	School	English 1 Cianjur	Cianjur
+-6.89686	107.08295	18	Hotel	Cianjur, Jawa Barat, Indonesia	Cianjur
+-6.89686	107.08295	41	Sport	Vn Fishing	cianjur
+-6.89686	107.08295	42	Government office	Ripal tedi	cianjur
+-6.89686	107.08295	44	Shop	Atqia Jaya Karpet	Cianjur
+-6.89686	107.08295	67	Other places	berbagi rezeki	cianjur
+-6.89686	107.08295	68	Other places	hobipapi	Cianjur
+-6.89686	107.08295	70	Other places	Nettoyeur	cianjur
+-6.89686	107.08295	70	Other places	Raja sparepart second	Cianjur
+-6.89686	107.08295	71	Other places	IndiHome Cianjur Pro	Cianjur
+-6.89686	107.08295	71	Other places	Sobat Tani	cianjur
+-6.89686	107.08295	72	Other places	Ahlan Sales WiFi IndiHome Cianjur	cianjur
+-6.89686	107.08295	72	Other places	PT Arum Dapta Andriana	Cianjur
+-6.89686	107.08295	73	Other places	Bagibagirejeki	Cikajur
+-6.89723	107.04137	37	Other places	Gunung Kancana	Cianjur
+-6.89817	107.09937	18	Health	Klinik Batra Gusmus	Kp.BOJONG MAJA .DS.SUKAMULYA.KC.WARUNG KONDANG..CIANJUR .JAW
+-6.89833	107.01250	36	Other places	Ci Mangkok	Sukabumi
+-6.89841	107.00016	23	School	Ponpes Nurul Hikmah	Sukabumi
+-6.89861	107.01111	37	Other places	Ci Kresek	Sukabumi

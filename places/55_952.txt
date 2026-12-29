@@ -1,0 +1,477 @@
+5.50023	95.26719	13	Shop	Toko Keripik Gading Gajah Saree Singkite	Jalan Banda Aceh-Medan KM45
+5.50116	95.24710	53	Other places	kue tradisional aceh	Jln. Syeh Bie, Meunasah Baro - Lamlhom
+5.50187	95.24984	26	Mosque	Mesjid Kemukiman Lamlhom	Gampoeng Meunasah Baroe, Kecamatan Lhoknga
+5.50190	95.29619	49	Other places	Pemandian Mata Air (Mata ie)	Jl. Mata ie
+5.50200	95.24964	53	Other places	Kampung turkey lampuuk	Lampuuk
+5.50215	95.29723	41	Sport	Lapangan Sepak Bola Geunta Putra FC	Aceh Besar
+5.50230	95.23275	17	Hotel	naidisvilla	Meunasah balee
+5.50235	95.23239	17	Hotel	Naidi’s Villa Floria Suite	Aceh Besar
+5.50253	95.26572	36	Shop	Bina Usaha Perabot	Aceh Besar
+5.50278	95.21611	39	Other places	Guha Sarang	
+5.50280	95.26871	46	Other places	Cabang Rutan Lhoknga	Jalan Batas Banda Aceh-Aceh Barat KM/13
+5.50283	95.26844	39	Other places	Lapas Kelas III Lhoknga	Jl. Meulaboh - Banda Aceh No.KM.09
+5.50317	95.25220	51	Other places	Desa Lhamlom	Aceh Besar
+5.50389	95.23082	45	Other places	Gle Bruk	Aceh Besar
+5.50396	95.26896	14	Cafe	Nusa Indah Coffee	Lhoknga
+5.50435	95.26904	37	Other places	Braden Galon	Jalan Banda Aceh - Meulaboh
+5.50446	95.26907	7	Gas station	SPBU Beradeun	Aceh Besar
+5.50472	95.28444	42	Other places	Goh Mataie Toda	Peukan Bada
+5.50500	95.27800	41	Other places	Beradeun	
+5.50522	95.26929	13	Hospital	Klinik Dr.Bakri Abdullah	Aceh Besar
+5.50522	95.26937	14	Hospital	Bakri Medical Center	Beradeun Peukan Bada
+5.50583	95.21944	38	Other places	Gunung Mulieng	Aceh Besar
+5.50602	95.25208	71	Travel	Sany Aceh Tour & rental mobil Banda Aceh	Jl. Lam Lhom
+5.50751	95.26500	36	Other places	Bukit Seubun	Peukan Bada
+5.50778	95.21387	41	Other places	Guha Sikale	
+5.50826	95.25358	35	School	Dayah Lampoh Beut	Unnamed Road
+5.50916	95.21750	50	Other places	Gle Kling	Lhoknga
+5.50976	95.29996	64	Other places	Surya Citra Televisi PT	Jalan Pintu Air 44
+5.51001	95.24444	42	Other places	Gle Ceue	Lhoknga
+5.51034	95.29603	47	Other places	Pondok Tahfidz Quran & Entrepreneur Darul Hikmah	Aceh Besar
+5.51036	95.29998	57	Travel	Tiket Cepat	Jl. Pintu Air No.12
+5.51067	95.29713	61	Other places	Bettaraa Mataie	Jl. Pintu Air
+5.51077	95.26717	26	School	Balai Pengajian Dayah Masyraf Al-Amiriah	Peukan Bada
+5.51131	95.29999	69	Other places	PT Bumkas Niaga Group	Jl. Pintu Air No.74
+5.51138	95.28362	41	Other places	Goh Batee Bamon	Darul Imarah
+5.51198	95.29787	28	Other places	Madrasah Aliyah Dayah Ruhul Islam Anak Bangsa	Jl. Ajun
+5.51208	95.29607	54	Other places	Aceh TV	Jalan Singgah Mata 10
+5.51361	95.26332	49	Other places	Gle Seudu	Peukan Bada
+5.51369	95.27200	34	Other places	Puskesmas Lampisang	Jalan Banda Aceh Meulaboh
+5.51424	95.29759	24	Government office	Pemakaman Umum	Aceh Besar
+5.51424	95.29959	65	Other places	Pintu Air Gue Gajah	Gue. Gajah
+5.51451	95.28984	53	Other places	Pesantren Raudhatul Mubarakah	Jalan Pasar Beutung
+5.51472	95.28165	41	Other places	Gle Tuan Cotcako	Darul Imarah
+5.51507	95.29698	48	Other places	KPS UIN Ar-Raniry	Banda Aceh
+5.51526	95.20463	24	Beach	Lange Beach	Meunasah Balee
+5.51557	95.29737	42	Other places	Komplek KORPRI	Keutapang II
+5.51575	95.20396	11	Beach	Lampuuk Beach	Lampuuk
+5.51583	95.27170	4	Restaurant	Istana Kueh Tradisional Aceh	Jalan Cut Nyak Dhien 7
+5.51634	95.29688	24	School	TK Islam Nurul Amalia	Jl. Cot Reubek V
+5.51653	95.29539	51	Other places	Pesantren Raudhatul Mubarakah	Jalan Pasar Beutung
+5.51666	95.23222	44	Other places	Gle Gire	Lhoknga
+5.51675	95.29019	20	Cafe	Yacek Coffe	Jalan Tgk Di Beutong
+5.51679	95.27161	29	Other places	Rumoh Cut Nyak Dhien	Lampisang Peukan Bada
+5.51688	95.29715	29	Beach	Pantai sigli	Aceh Besar
+5.51716	95.27142	16	Sport	Pulo Bunta	Pulau Bunta, Peukan Bada, Aceh Besar
+5.51750	95.26222	56	Other places	Goh Torapa	Peukan Bada
+5.51758	95.27160	12	Shop	Sultan Furniture Banda Aceh	Lampisang - Aceh Besar, Jl. Meulaboh - Banda Aceh
+5.51769	95.27148	53	Car and motorbike	Autovibes Garage	jl Banda Aceh Meulaboh
+5.51792	95.29784	31	Other places	Yudi Radix HPA Internasional	Banda Aceh
+5.51805	95.27888	48	Other places	Goh Uteuen Raya	Aceh Besar
+5.51833	95.29160	47	School	Yayasan Zawiyah Darul Murthada	JL. Perjuangan, Lam Isek, Banda Aceh
+5.51884	95.29910	52	Other places	Workshop RD-Aceh Home Interior	Komp, Jalan Desa Garot, Lr. Durian Lrg. Pd. Indah
+5.51944	95.29849	18	Cafe	Gampong Garot, Keutapang, Aceh Besar	Jl. Garot, Darul Imarah
+5.51953	95.27187	39	Government office	Balai Pelestarian Cagar Budaya Aceh	jl.raya Jl. Meulaboh - Banda Aceh No.Km 7 5
+5.51972	95.29472	53	Other places	Klinik Nurhamidar	Jalan Ajun Jeumpet
+5.51982	95.28682	23	School	Universitas Syiah Kuala	Jalan Permata 21
+5.51989	95.29877	35	Shop	Ketapang hill	Jalan pemancar
+5.51990	95.29188	53	Other places	Tia funfage	Seulanga utama desa ajuen Jeumpet kompleks Puskopal kecamata
+5.52012	95.29559	63	Other places	Baginda Palace	Banda Aceh
+5.52046	95.28146	17	Hotel	Komplek villa buana gardenia, jalan Nangka, Ajun	Komplek villa buana gardenia, jalan nangka No.221
+5.52074	95.27040	35	Mosque	meunasah gampong rima jeuneu	Peukan Bada
+5.52083	95.27862	43	Other places	Gle Geunteng	Aceh Besar
+5.52098	95.28078	49	Other places	Villa Buana Gardenia	Jl. Rambutan No.2 no.135
+5.52102	95.29247	13	Travel	Jeumpet Ajun	jl. jeumpet ajun, Kec.Darul imarah, Kab. Aceh besar
+5.52134	95.29079	39	Other places	Dayah Samudera Pasai Madani	Jl. Umong Guci, Jeumpet Ajun
+5.52145	95.29843	15	Mosque	Masjid Babul Jannah	Jl.hasan Saleh
+5.52161	95.27990	26	Other places	Ma’Had Daarut Tahfizh Al Ikhlas	G7CJ+P47 Villa buana gardenia, ajun
+5.52172	95.29858	32	Clinic	Komplek BTN Garot Dusun Indah	Komplek btn
+5.52196	95.29340	25	Cafe	Son Kupi	Aceh Besar
+5.52207	95.27155	32	Other places	Dayah Darul Ulum	Rima Jeune Kec. Peukan Bada Kab. Aceh Besar
+5.52215	95.29128	46	Shop	Buket Ready & Hampers by Haiyul Florist	Ajun jeumpet
+5.52248	95.29980	24	School	PAUD Indah	Banda Aceh
+5.52303	95.29795	40	Other places	Gle Seulawah Inong	Banda Aceh
+5.52303	95.29949	47	Car and motorbike	Mandiri Auto Service	Banda Aceh
+5.52308	95.29800	40	Other places	Sirkuit AMX Lamnyong	Jln. T.nyak Arief No.24 Lamnyong
+5.52319	95.27659	51	Car and motorbike	Bengkel Makmur Abadi Glee Genteng	jln. banda aceh-meulaboh, glee genteng
+5.52320	95.29948	22	Car and motorbike	Cash & Kredit Motor Aceh	Jalan Soekarno Hatta 15
+5.52320	95.29948	47	Beauty and barber	Salazar Industries	Garot, Darul Imarah, Kabupaten Aceh Besar
+5.52329	95.27687	30	Restaurant	Lamlhom Eungkot Paya	Jl. Cut Nyak Dhien
+5.52329	95.29970	33	Car and motorbike	Lapan Limong 85 Warkop and Doorsmer	Jl. Soekarno - Hatta
+5.52333	95.25916	42	Other places	Gunung Lamme	Peukan Bada
+5.52337	95.29930	23	Car and motorbike	Capella Daihatsu Aceh	Jalan soekarno- Hatta
+5.52349	95.29976	14	Cafe	Lapan Limong Warkop & Doorsmer	Geuceu Menara
+5.52359	95.27364	5	Alfamart	Alfamart Cut Nyak Dhien	W Trans - Sumatra Hwy
+5.52367	95.27390	25	Cafe	Fajri Cofee	Aceh Besar
+5.52370	95.27435	31	Park	Truck Workshop	Lamgeu-Eu Peukan Bada
+5.52380	95.29396	33	Bank	Komplek bank danamon	Jl.Palem Raya I
+5.52432	95.28044	40	Car and motorbike	Ecotec Bengkel Chevrolet Service	Jl. Cut Nyak Dhien
+5.52469	95.28055	39	Sport	Gudang Alfamart	jln. cut nyak dhien
+5.52471	95.27402	20	Government office	Cagar Budaya Aceh Sumut	Jalan Meulaboh - Banda Aceh 3
+5.52482	95.29846	46	Shop	Darisya Gallery	Jl. Soekarno - Hatta
+5.52484	95.28840	53	Other places	Dayah Raudhatul Muna	Aceh Besar
+5.52488	95.29848	46	Clinic	Frame Tastic	Jl. Soekarno Hatta
+5.52489	95.29854	47	Other places	Kumoto Pictures	Jalan Soekarno Hatta 43
+5.52494	95.29781	23	Government office	Geucu Meunara	Jl. Soekarno - Hatta No.17
+5.52498	95.29144	18	Government office	Markas PMI Provinsi Aceh, Ajuen Jempet	Banda Aceh
+5.52510	95.29729	64	Other places	Pupuk Indonesia	Jalan Geuceu Menara Kompl Pusri 23
+5.52515	95.28239	40	Shop	Counter HP	Aceh Besar
+5.52526	95.28250	21	Shop	Mega Toys_ Accessories N Stationery	jl.cut nyak dhien, ajuen B.Aceh
+5.52526	95.28250	29	Shop	JM Garden	Jln.Cut Nyak Dien Lamteumen Timur
+5.52526	95.28250	39	Car and motorbike	Clinic mobil aceh	Jl. Cutnyakdhin
+5.52527	95.29110	42	Other places	Pusat Pendidikan Dan Latihan (PUSDIKLAT) PMI ACEH	Jl. Ajuen Jeumpet
+5.52528	95.23526	50	Other places	Gleraya	Lhoknga
+5.52531	95.29904	29	School	Madrasah Imam Dan Khatib Aceh Darussalam	Jln. Mohd. Jam Menara Selatan
+5.52535	95.28259	3	Cafe	Warkop Tua Muda	Ajun Lam Hasan,pekan BadA
+5.52544	95.28340	9	Shop	Maktabah Imam Syafii	TOKO KITAB MAKTABAH IMAM SYAFI'I 3, Jl. Meulaboh - Banda Ace
+5.52544	95.29808	30	Other places	Pos Pemadam Kebakaran	Jl. Soekarno - Hatta No.39
+5.52545	95.28362	45	Other places	Kantor Lawfirm Taufik Hidayat SH and Partners	Jl. Cut Nyak Dhien No.08
+5.52551	95.27766	32	Other places	SkyFarm	Jl. Ujong
+5.52553	95.29967	31	School	TK Meunara Pancasila	Jl. Soekarno Hatta, Jln Tgk Chik Meunara. 3 No.35
+5.52559	95.29845	44	Other places	Kantor BPBD Kota Banda Aceh	Banda Aceh, Indonesia
+5.52603	95.29726	42	Other places	Klinik Latifah	Banda Aceh
+5.52604	95.29714	36	Government office	KPPBC Banda Aceh (Bea dan Cukai)	Jl. Soekarno - Hatta No.3a
+5.52605	95.28469	9	Shop	Cv Wandia Tailor	W Trans - Sumatra Hwy
+5.52608	95.28539	6	Restaurant	Talenta Tani	Jl. Cut Nyak Dhien
+5.52616	95.29747	32	Cafe	Rihoen Coffee Shop	Jl. Soekarno - Hatta
+5.52624	95.29697	47	Shop	Hebron cord	Jl. Soekarno Hatta
+5.52631	95.28397	15	Mosque	Masjid Bustanul Jannah	Komp.BTN Ajun Lamhasan
+5.52645	95.28749	23	Restaurant	Nasi Goreng Kampung Abi Malaya	Jl. Ajun Laksamana
+5.52647	95.28899	17	Restaurant	Pasar Rakyat	Jalan Cut Nyak Dien
+5.52650	95.29135	33	Other places	Grand Permata Townhouse	Unnamed Road
+5.52657	95.28751	4	Car and motorbike	MetroMotor	Jalan Cut Nyak Dien 18
+5.52659	95.28812	24	Bank	PT Bank Aceh Syariah Kantor Cabang Ajuen	Call_CS 0838-4388-7986
+5.52667	95.26500	43	Other places	Goh Panaih	Peukan Bada
+5.52672	95.29361	5	School	Ma'had Daarut Tahfizh Al-Ikhlas	Villa Buana Gardenia
+5.52682	95.29708	5	Cafe	Aan Adua Kupi	Jl. Soekarno Hatta
+5.52684	95.28965	8	Cafe	Hijrah Coffee	Jl. Cut Nyak Dhien
+5.52687	95.28983	8	Shop	Fidya Jepara	W Trans - Sumatra Hwy
+5.52695	95.29937	6	Cafe	Menara Bambu Cafe	Jalan Soekarno Hatta Geuceu Meunara
+5.52702	95.28896	28	Government office	PT Asabri	Jl. Cut Nyak Dhien No.27A
+5.52733	95.29102	13	Hotel	Wisma Montera	Jalan Cut Nyak Dien
+5.52734	95.29613	13	Travel	PT.Laris Cargo Cabang Banda Aceh	Jl. Soekarno - Hatta No.27
+5.52735	95.29624	26	Hotel	The Pade Hotel	Banda Aceh
+5.52743	95.29533	6	Hotel	Grand Emperom	Jl. H. Binti
+5.52755	95.29504	14	Government office	Panwaslih Provinsi Aceh	Banda Aceh
+5.52756	95.29607	8	Cafe	ROG Arena	W Trans - Sumatra Hwy
+5.52759	95.29272	44	Restaurant	Rumah Makan Nasional	Banda Aceh, Jalan Cut Nyak Dhien, Indonesia
+5.52762	95.29078	11	Hotel	Ajun Plaza Hotel	Jl.Cut Nyak Dien KM 5,Ajun Jeumpit
+5.52775	95.28521	33	Other places	Moxa Architect	Lorong Nusa Indah No.229
+5.52786	95.27612	68	Other places	Creative Sound System and Service	Aceh Besar
+5.52794	95.29408	58	Other places	Komplek Bulog Lamteumen	Jl. Cut Nyak Dhien
+5.52797	95.29292	31	Cafe	Citra Kupi	Jl. Cut Nyak Dhien No.Km 4, RW.5
+5.52803	95.29201	22	Hospital	Klinik Mutia Medika	Jl. Cut Nyak Dhien Subussalam No.17
+5.52815	95.29580	10	Cafe	Aulia Risky Kupi	jln.soekarno hatta,garut ketapang
+5.52819	95.29839	56	Other places	Kutaradja Studio	Lrg. Tgk Meunara I
+5.52823	95.29374	-24	Indomaret	Indomaret	Emperom Jaya Baru
+5.52829	95.29137	47	School	Yayasan Bayyinah	Jl. Cut Nyak Dhien No.27
+5.52829	95.29303	34	Cafe	Blackbeans Koffie Lamtemen	Jl. Cut Nyak Dhien
+5.52832	95.28886	48	Other places	komplek Taman Pola Permai, jl pola utama No. 61 Ajuen	Jalan Pola Utama, Ajuen
+5.52832	95.29456	29	Cafe	Taufik Kopi Sp. Dodik	Jalan Cut Nyak Dhien
+5.52835	95.28498	39	Other places	Komplek Perumahan BTN Ajun Lam Hasan	Ajun Lam Hasan
+5.52839	95.29826	42	Other places	Hafiz Studio Recording (Hsr)	Banda Aceh
+5.52841	95.29303	38	Car and motorbike	Auto Kencana Andalas	Jl. Cut Nyak Dhien No.530
+5.52845	95.29310	29	Travel	Abu Mekkah Tour and Travel	Jalan Cut Nyak Dhien No. 650 - 651 Kec. Jaya Baru Simpang Do
+5.52852	95.29578	41	Other places	SMPIT Nurul Fikri Banda Aceh	Banda Aceh
+5.52867	95.29319	64	Other places	Komunitas Kanot Bu	Banda Aceh
+5.52868	95.29285	46	Car and motorbike	Istana Deli Kencana. PT	Jl. Cut Nyak Dhien No.379
+5.52875	95.28342	33	Mosque	Mushalla Al Furqan BTN Ajun	Lorong Dahlia Komplek BTN Ajun
+5.52881	95.29354	35	Hotel	Wisma Cut Nyak Dien	Jalan Cut Nyak Dien 14
+5.52885	95.29389	19	Government office	Bpdas Krueng Aceh	Lamteumen
+5.52888	95.20055	63	Other places	Goh Bi	Peukan Bada
+5.52889	95.29458	48	Other places	Gunong Grutee	Banda Aceh
+5.52899	95.29379	47	Other places	Mesjid Polda Aceh Jeulingke	Jalan Cut Nyak Dien
+5.52909	95.28347	25	Mosque	Mesjid Ajun Lam Hasan	Ajun Lam Hasan
+5.52909	95.28549	41	Other places	Kougetsu School Association	Jl. Ateung Tuha
+5.52918	95.27096	12	Government office	Gampong Lamgeuriheu	Jalan Banda Aceh - Meulaboh
+5.52931	95.28464	26	Cafe	Ulee-lee	Ulee-lee
+5.52945	95.23387	42	Other places	Goh Leumo	Peukan Bada
+5.52945	95.28639	42	Other places	Komplek Pola Permai	Banda Aceh
+5.52946	95.28444	41	Minimarket	Cek Na	Lorong Melati No.77
+5.52955	95.26570	50	Other places	Dayah Babussaadah	Peukan Bada
+5.52957	95.28999	9	School	Tk Putra IV Ajun	Komplek PU dusun TGK Maleem Ajun Kecamatan Peukan Bada Kab A
+5.52968	95.29319	56	Other places	Komplek Emperom Permai	Jl. Tengku Abdurrahman
+5.52972	95.21277	42	Other places	Paran	Lhoknga
+5.52975	95.29683	35	Beach	Lhok mata ie	ujung pancu
+5.52983	95.29543	15	Mosque	Masjid Babuttaqwa Bhayangkara	Aspol lamteumen
+5.52984	95.29636	37	Other places	Bengkel IKM	Jl. Cut Nyak Dhien No. 10
+5.52984	95.29636	49	Other places	BPKH Wilayah XVIII Banda Aceh	Jalan Cut Nyak Dien 22
+5.52985	95.29691	8	Shop	Media Phone	Jl. Cut Nyak Dhien No.454
+5.52988	95.29061	57	Other places	Komplek PU Ajuen No 47	Banda Aceh
+5.52998	95.29350	14	Hotel	Asean Internasional Hotel	Jl. H. Adam Malik No.5
+5.53006	95.28375	2	Cafe	Grand Coffee dan Doorsmeer	Jalan Ateung Tuha 1
+5.53019	95.29749	31	Other places	Dirlantas Polda Aceh	Jl. Cut Nyak Dhien No.25
+5.53020	95.29476	4	Hospital	Rumah Sakit Bhayangkara Polda Aceh	Jl. Cut Nyak Dhien No.23
+5.53020	95.29577	42	Shop	HM Sampoerna PT Tbk	Jalan Cut Nyak Dien 522
+5.53028	95.28992	31	Other places	Perum PU Ajuen	Jalan Cut Nyak Dien Dsn. Tgk. Malem Ds. Ajuen
+5.53031	95.29623	44	Other places	Aspol Lamteumen 9. D	Jl. Cut Nyak Dien
+5.53058	95.29740	31	School	MIN 7 Kota Banda Aceh	Banda Aceh
+5.53060	95.29006	56	Other places	Komplek PU Ajuen No 75	Jl. Komp. P. U No.75
+5.53061	95.29759	49	Other places	Kantor Biro Logistik POLDA Aceh	Banda Aceh
+5.53068	95.29301	37	Shop	sentraumkmtegalwaru	Jalan Simomulyo Baru 51
+5.53083	95.29739	6	School	Min Teladan Banda Aceh	Jalan Tjut Nya' Dhien Lamteumen
+5.53087	95.28748	22	Mosque	Mushalla Al Muhajirin	Komplek Pola Permai
+5.53098	95.29280	14	Cafe	Mona Kopi	Jalan Tengku Abdurrahman
+5.53117	95.29536	16	Government office	Di Kota Banda Aceh	Banda Aceh
+5.53122	95.26800	17	Shop	Ummi Garden	Dusun Tgk.Chik Mahraja, Desa
+5.53138	95.22804	38	Other places	Gle Pintupelaut	Peukan Bada
+5.53142	95.28233	19	Cafe	Puncak Coffee Arabika	Aceh Besar
+5.53148	95.29964	65	Other places	Sharp Electronics Indonesia PT	Jalan Cut Nyak Dien 3
+5.53150	95.28711	45	Other places	Komplek Alam Beutari	Jalan Tgk. A. Rahman, Kec. Jaya Baru
+5.53152	95.29906	47	Other places	Medan Steel	Jalan Cut Nyak Dhien
+5.53157	95.29954	66	Other places	Sinar Jaya. CV	Jalan Cut Nyak Din 37
+5.53159	95.29983	55	Other places	Fokus aluminium	Jl. Cut Nyak Dhien No.298
+5.53167	95.22137	49	Other places	Gle Ubah	Peukan Bada
+5.53170	95.29278	10	School	Akademi Kebidanan Yayasan Pendidikan Mona	Jl. Tgk. Abdurrahman Meuasah Meucap Lr. Mona No. 1
+5.53172	95.27560	15	Cafe	Raja Coffee	Aceh Besar
+5.53173	95.29943	69	Other places	Craft Studio	Jl. Cut Nyak Dhien No.124
+5.53175	95.29881	40	Other places	Balai Konservasi Sumber Daya Alam	Jalan Cut Nyak Dien 3
+5.53182	95.28172	14	School	SMAN 1 Peukan Bada	Jalan Punge Blang Cut 5
+5.53199	95.27519	71	Other places	Polsek Peukan Bada	Polsek Peukan Bada, Desa Gurah Kec. Peukan Bada Kab. Aceh Be
+5.53208	95.27477	33	Other places	Puskesmas Peukan Bada	Lam Geu Eu, Aceh, Indonesia
+5.53208	95.28072	25	School	SMP 1 Peukan Bada	Banda Aceh
+5.53219	95.27668	19	Restaurant	Mie Kepiting Sarena	Aceh Besar
+5.53222	95.29003	59	Other places	Raja Sayur Aceh	Jl. Tengku Abdurrahman
+5.53225	95.29135	44	Other places	FBA Office	Jalan Tgk. Abd. Meunasah Meucap Emperom
+5.53228	95.26331	43	Other places	Kubah Mesjid Sisa Tsunami	
+5.53228	95.28561	53	Other places	Perumahan Harapan 4 Residence	Banda Aceh
+5.53235	95.28855	25	Government office	Kantor Camat Jaya Baru	Jalan Tgk Abd Rahman Mns Meucep
+5.53237	95.28246	9	Shop	Hopes Product Furnishings Idea	Lam Hasan, Kec. Peukan Bada, Kabupaten Aceh Besar, Aceh
+5.53241	95.27384	16	Mosque	Masjid Teungku Chik Mahraja Gurah	Aceh Besar
+5.53264	95.29015	32	Other places	Rumoh Ummy	Jl. Tengku Abdurrahman No.33
+5.53270	95.29954	28	Hospital	Klinik Bersalin Harapan Bunda	Jalan Cut Nyak Dhien Lamtemen Bar. Kec. Jaya Baru
+5.53310	95.28681	41	Other places	LIMA7fm100.3radioku	Jalan Beutari 44
+5.53314	95.28979	1	Indomaret	Indomaret Lampoh Daya	Jl. Tengku Abdurrahman
+5.53314	95.29443	14	Government office	Emperom City	Banda Aceh
+5.53321	95.29657	24	Mosque	Masjid Geuceu	Jl.Sudirman
+5.53333	95.28056	15	Government office	Kantorpos Peukan Bada	Ajuen Peukan Bada
+5.53359	95.28890	40	Shop	Banda Surf Clothing	Lampoh Daya Jaya Baru
+5.53369	95.29391	7	Mosque	Masjid Liwaul Hamdi	Jl. Jatu
+5.53382	95.29710	23	School	TPQ Hubbul Wathan	Banda Aceh
+5.53383	95.28652	6	Shop	Randa Rozakh Florist	Jalan Beutari 12
+5.53385	95.27972	36	Cafe	Peukan Bada Kupi	Jalan Banda Aceh-meulaboh
+5.53386	95.27993	63	Other places	Barka jahit	Jl. Banda Aceh - Calang
+5.53389	95.25610	44	Other places	Gle Cot	Peukan Bada
+5.53402	95.28828	49	Other places	Nadesain.com	Jl. T. Iskandar, Lambhuk (depan SPBU ) Ulee Kareng
+5.53406	95.29910	41	Other places	Binatika Ponsel & Komputer	Toko BINATIKA. Jl. Soekarno Hatta, Simpang Dodik, Emperom, K
+5.53415	95.28864	15	Mosque	Masjid Baiturrahmah	Lampoh Daya
+5.53425	95.29563	48	Travel	pulo batee ecotourism	pulo batee
+5.53426	95.28659	45	Other places	Komplek Alam Beutari	Jalan Tgk. A. Rahman, Kec. Jaya Baru
+5.53432	95.28783	43	Cafe	Region Kupi	Jl. Tengku Abdurrahman
+5.53438	95.27933	9	Shop	Rahmah Furniture. PT	Jalan Raya Banda Aceh - Meulaboh Km. 9
+5.53443	95.29634	40	Other places	Balai Konservasi Sumber Daya Alam	Jalan Cut Nyak Dien 3
+5.53448	95.28050	37	Bank	Koperasi Pegawai Negeri Bhineka Tunggal Ika	JL. Krueng Raya, Km 14, Banda Aceh
+5.53462	95.29432	51	Car and motorbike	MQ	jln. jatu lampoh daya
+5.53466	95.29095	8	Shop	Toko Cat Jinayza	Jl. Jatu Lr. H. Abdullah
+5.53491	95.28999	42	Other places	Puskesmas Jaya Baru	Lampoh Daya Jaya Baru
+5.53495	95.27727	5	Hotel	Imperium Residence	Jl. Lam Kuta No.23238
+5.53500	95.28111	43	Other places	Komplek Bosnila Puskopol	Aceh Besar
+5.53510	95.28264	31	Government office	Gedung TES	Peukan Bada
+5.53518	95.27417	68	Other places	Tantina Toko	JL. Syech Moh Amin No.1
+5.53542	95.28593	50	Other places	Polsek Jaya Baru	Banda Aceh
+5.53543	95.28064	31	Mosque	Rahmatullah Mosque	Peukan Bada
+5.53545	95.29173	27	School	Dayah Baitul 'Atiq	Banda Aceh
+5.53549	95.29149	57	Other places	Hafiz Studio Banda Aceh	Banda Aceh
+5.53555	95.27661	10	School	Madrasah Ibtidaiyah Negeri Krungmak	Jalan Lam Kuta Blang Me,Lamara,Meuraxa, BANDA ACEH, Indonesi
+5.53594	95.28544	53	Other places	Lembaga Dzurriyat Radja Sultan Se-Nusantara	Dusun Poteuraja - Gampong Lamjamee Kec.Jaya Baru
+5.53602	95.29455	47	School	Yayasan Kosyah Baitul Qiradh Laot Raya	Jalan Raya Krueng Psr Kota
+5.53616	95.28488	15	Hotel	Asrama Polisi Lamjamee, Banda Aceh	Banda Aceh
+5.53630	95.26859	31	Other places	Bidip-Bidip Laundry	Jalan Ateung Kursi 10
+5.53630	95.29893	42	Other places	Lamteumen Timur,jltuan Meurahlrlampoh Teubee,no 11	Jl.Tuan Meurah,Lr.Lampoh Teubee, Lamteumen Timur
+5.53631	95.28139	39	Other places	Komplek Kanwil Kehutanan	Banda Aceh
+5.53666	95.24944	42	Other places	Gle Bateemubinteh	Peukan Bada
+5.53666	95.28582	18	School	Dayah Mishrul Huda Malikussaleh Lam Jamee Jaya Baru Banda Aceh	Jln. Blang Ciep, Lamjamee, Jaya Baru
+5.53669	95.28585	31	Other places	Dayah Mishrul Huda Malikussaleh	Lam Jamee Jaya Baru
+5.53722	95.29216	26	Restaurant	V Cake and Food	Jl. Tengku Dibitai No.6
+5.53740	95.28752	37	Other places	SD Negeri 1 Lambheu	Jl. Krueng Daroy Utama Perumnas Lambheu
+5.53792	95.29193	19	Mosque	Mesjid Tengku Di Bitai	Jl. Teungku Di Bitay No.100
+5.53798	95.29723	16	Sport	Zeans Sport Center	Jl. Kampus Unida
+5.53843	95.28441	13	Shop	CV. Pangan Sate Apaleh Geurugok	Jalan Dr. Mr. Mohd Hasan
+5.53848	95.28529	35	Beauty and barber	Intan Beauty	Mahmud, Jl. Keuchik Budiman No.3
+5.53858	95.29902	34	Other places	linot_hj	madu linot hj jln kampus unida
+5.53887	95.28606	68	Other places	Minion Farm	Banda Aceh
+5.53889	95.28345	22	School	PAUD Kiddy Kid Center	Jln .Ulee lheuegampong
+5.53899	95.29921	45	Other places	Madinatul Aman	Jalan Tgk Cot Malem, Lorong Tgk Malem
+5.53940	95.29337	53	Other places	Komplek Perumahan Cemara Hijau Desa Surien	Banda Aceh
+5.53986	95.27806	53	Other places	Desa Lam Isek, Pekan Bada	Aceh Besar
+5.53992	95.27699	53	Other places	A.Klinik Gigi	Jln Nasional Kedai Runding
+5.54028	95.27795	15	Beach	Pantai Ule Lhee	Aceh Besar
+5.54038	95.28448	28	School	Sma N 1 Lhoknga	Jalan Banda Jaya 11
+5.54038	95.28448	46	Car and motorbike	Promo Mobil Honda Arista Aceh	Aceh
+5.54061	95.28593	27	School	Padepokan Alhikmah	Jl. Medan Banda Aceh
+5.54063	95.28593	22	Cafe	Kuala cangkoi	Ulelee
+5.54083	95.21832	45	Other places	Goh Bak Karieng	Peukan Bada
+5.54145	95.28598	33	Park	Wisata Krueng Neng	Lamjamee Jaya Baru
+5.54164	95.28613	18	Beach	Pantai Ule Lhee	Aceh Besar
+5.54196	95.28595	45	Other places	Waduk Surin	Surin
+5.54208	95.28521	56	Other places	Semen Andalas Indonesia	Jalan Raya Banda Aceh - Meulaboh Km 16,5
+5.54243	95.28571	47	Other places	Jembatan T 0080 Meuraxa	Jl. Meulaboh - Banda Aceh
+5.54301	95.28969	44	Cafe	Genap Mufakat. PD	Banda Aceh, Jalan Komplek, Indonesia
+5.54372	95.29695	43	Other places	Banda Radio	Jalan Perdamaian 35
+5.54383	95.28631	29	Hotel	Taman Tepi Laut Lhoknga Hotel	Banda Aceh
+5.54400	95.28699	39	Other places	Asoi Nanggro	Banda Aceh
+5.54410	95.29466	8	School	State Senior High School 6 of Banda Aceh	JL. TGK. COT ARON
+5.54417	95.28333	42	Other places	Krueng Lhokbi	Aceh Besar
+5.54460	95.29304	13	Shop	BARDI Aceh	Jalan Sultan Malikul Saleh 18
+5.54460	95.29304	29	Hotel	Taman Tepi Laut Lhoknga Hotel	Banda Aceh
+5.54472	95.21722	39	Other places	Goh Jaengkaleubuy	Peukan Bada
+5.54516	95.24530	51	Other places	Ujong pancu	Peukan bada
+5.54528	95.24509	5	Mosque	Masjid Indra Purwa	Jalan Indra Purwa
+5.54605	95.29769	12	Shop	USAHA BARU furniture	Jalan Tentara Pelajar 17
+5.54717	95.29352	59	Other places	CV Green Energy	Banda Aceh
+5.54751	95.22082	47	Other places	Gle Arun	Peukan Bada
+5.54771	95.28157	29	Cafe	Warkop Jembatan Lamteh	Lamteh
+5.54780	95.28764	69	Other places	Vida Home Cooking	rumah kedua sebelah kanan, Jln. Nuri. 41A Gampong Blang, Meu
+5.54795	95.28248	43	Other places	Jembatan Lamteh (ulee lheue)	Aceh Besar
+5.54796	95.28725	34	Restaurant	ULELE (Banda Aceh,Aceh)	Banda Aceh
+5.54806	95.28701	10	Minimarket	Bakso Loly	8f6553523a8d454
+5.54838	95.28691	7	Cafe	Hanakaru Coffee	Jl. Ujung Pancu
+5.54840	95.29920	19	Cafe	Mie 46	Jl. Pendidikan
+5.54847	95.28590	23	Restaurant	Arizsha Cafe	Jl. Ujung Pancu
+5.54859	95.28468	11	Cafe	Cafe Kuala Cangkoi	Ulee Lheue
+5.54914	95.28811	17	Cafe	Wisata Kuliner Kampoeng	Jl. Iskandar Muda sp tiga Ulee lheue
+5.54925	95.28732	12	Park	Taman Krueng Neng Banda Aceh	Ulee lhee
+5.54959	95.29660	38	Other places	YPI Dayah Pesantren Darul Fikri Al-Waliyyah	Jalan Blang Sawang, Dusun Tgk Jalara, Gampong Cot Lamkuweuh
+5.54985	95.28617	9	Restaurant	Banda Seafood	Jalan Ulee Lheue
+5.54992	95.28620	26	Cafe	Ulee lheue Bay Banda Aceh Cafe & Resto	Jl. Iskandar Muda, Taman Kuliner Ulee Lheue
+5.54992	95.28640	5	Restaurant	Aceh Seafood Restaurant and Meeting by Portola	Jl. Prof. Dr. Ibrahim Hasan No.31
+5.55038	95.25330	4	Beach	Pantai Lam Tengoh	Jalan Indra Purwa
+5.55048	95.29981	40	Restaurant	Takokichi Blang Oi	Jalan Sultan Iskandar Muda
+5.55050	95.29771	68	Other places	Bimbel akses	Jl. H. Bintang
+5.55102	95.29983	37	Restaurant	Gule Tanyoe	Jl. Merpati VI No.131
+5.55156	95.29652	1	School	SD Islam Qur'ani	Jalan Sultan Iskandar Muda 165
+5.55209	95.29726	11	Hotel	Hotel Renggali	Jalan Bintang
+5.55223	95.29740	1	School	Rumah Tahfizh Al-Quran	Gp, Jl. H. Bintang No.153
+5.55236	95.29813	38	Hotel	Oki Homestay	Jl. H. Bintang
+5.55242	95.29902	59	Car and motorbike	KGM Garage	Jl. Sultan Iskandar Muda No.210
+5.55245	95.29920	32	Hotel	Mess Jangkar	Unnamed Road
+5.55256	95.29951	30	Restaurant	Warung Aceh Tamiang	Jl. Sultan Iskandar Muda No.13
+5.55257	95.29203	69	Other places	CV Aceh Pestindo	Jl. sltn Jl. Sultan Iskandar Muda No.desa
+5.55262	95.29665	8	Bank	Bank Aceh	Jalan Sultan Iskandar Muda 25
+5.55284	95.29856	45	Other places	Nasibakar_family	Jln sultan Iskandar muda, blang oi, kec meuraxa
+5.55284	95.29856	52	Mosque	Masjid Baiturrahim Ulee Lheue	Sultan Iskandar Muda
+5.55293	95.29995	28	Cafe	CMY Resto & Arabica coffee	Jalan Ulee Lheue
+5.55295	95.29812	4	Hotel	Grand Permatahati Hotel and Convention Center	Jalan Sultan Iskandar Muda 27
+5.55301	95.29889	45	Cafe	Bengkel Cemilan	Jalan Sultan Iskandar Muda 11B
+5.55306	95.29865	17	Beach	Ulele Beach	Banda Aceh
+5.55307	95.29890	63	Car and motorbike	Motofix Service and Body Repair	Jl. Sultan Iskandar Muda No.11 B
+5.55309	95.29897	43	Other places	Sofnir Aqiqah	Jl. Sultan Iskandar Muda
+5.55316	95.29236	24	School	Dayah Darul Fikri Al-Waliyah Lamkuweuh Meuraxa Banda Aceh	Jln. Sultan Iskandar Muda, Cot Lamkuweuh, Meuraxa
+5.55318	95.29306	14	Cafe	Ojiel Coffee Ulele	Banda Aceh
+5.55323	95.29782	30	Mosque	Meunasah Gampong Lambung	Gampong Lambung
+5.55327	95.29911	7	Cafe	CS Warkop	Jl. Sultan Iskandar Muda
+5.55328	95.29073	17	Cafe	Kong Kow Koffe Ulee Lheu Banda Aceh	Ulee Lheu
+5.55331	95.29870	57	Car and motorbike	Bengkel Amanah Service Bersama	Jalan Sultan Iskandar Muda 6
+5.55332	95.29214	9	Restaurant	Fakultas ayam	Jalan Sultan Iskandar Muda 208
+5.55338	95.29552	41	Other places	Puskesmas Meuraxa	Blang Oi Meuraxa
+5.55340	95.29114	23	Restaurant	Ayam Ludes	Jalan Sultan Iskandar Muda 1
+5.55342	95.29319	35	Cafe	Myiesha Cafe and Resto	Jl. Sultan Iskandar Muda
+5.55343	95.29311	16	Restaurant	Hawaii Seafood & Coffee	Jalan Iskandar Muda 25
+5.55344	95.29075	39	Restaurant	Chili Pade Coffee and Resto	Jl. Sultan Iskandar Muda
+5.55347	95.29089	5	School	Tk Negeri 1	Jalan Sultan Iskandar Muda
+5.55347	95.29240	1	Restaurant	Grand Aceh Kuliner	Jl. Sultan Iskandar Muda Jl. Utama Gampong Lambung
+5.55349	95.29240	46	Clinic	Grand Aceh Dental Care | Praktik Mandiri drg. Mustaqim	Jl. Sultan Iskandar Muda
+5.55349	95.29253	4	Restaurant	Akhyok's Burger Shop	Akhyoks Burgers, Jalan Jenderal Ahmad Yani 74
+5.55349	95.29277	40	Restaurant	Bakso Sari Rasa	Jalan T. Iskandar
+5.55349	95.29303	26	Cafe	Empty Five Coffee And Food	Jalan Pelabuhan Ulee Lheue, Ulee Lheue, Meuraxa
+5.55349	95.29303	9	Restaurant	Ulee Lheue Bay	Jl. Iskandar Muda, Taman Kuliner Ulee Lheue
+5.55350	95.29795	38	Bank	KUD Lubuk	Jl. Sultan Iskandar Muda No.210
+5.55351	95.29171	20	Park	Pasar Lambung	Jl. Tengku Abdussalam, Lambung
+5.55355	95.29313	20	Cafe	154 Coffee and Resto	Jl. Medan Banda Aceh
+5.55356	95.29079	3	Cafe	Kopi Pasteh	Jl. Sultan Iskandar Muda
+5.55357	95.29752	3	Mosque	Masjid Syeikh Abdurrauf	Jl. TGK ABD SALAM No.25
+5.55366	95.29126	4	Cafe	Tropical Coffee Shop	Jalan Sultan Iskandar Muda, Deyah
+5.55366	95.29465	24	Cafe	D'ta5te Cafe	Jalan Sultan Iskandar Muda
+5.55366	95.29518	30	Cafe	Nav Coffee Shop	Jalan Iskandar Muda
+5.55367	95.29632	47	Restaurant	Dkriuk Fried Chicken Meuraxa	Jl. Sultan Iskandar Muda
+5.55367	95.29826	22	Car and motorbike	KTM Center Aceh	Lambung - Ulee Lheu
+5.55368	95.28579	36	Attraction	Escape Building Ulee Lheue	Banda Aceh
+5.55369	95.29115	23	Cafe	Nh Cafe & Resto	Banda Aceh
+5.55371	95.29762	53	Other places	Kampung Persahabatan Indonesia-Tiongkok	Neuheun
+5.55373	95.28572	21	Government office	Pusat Riset dan Mitigasi Bencana	Ulee Lheue Banda
+5.55373	95.29115	29	Health	Puskesmas Meuraxa	Jalan Ulee Lheepekan Bada
+5.55374	95.29034	21	Cafe	Kabuji	Cot Lamkuweueh
+5.55375	95.29031	4	Cafe	Surabi Bantai	Jl. Sultan Iskandar Muda
+5.55380	95.29736	26	School	Tkit Syeikh Abdurrauf	Jl. Sultan Iskandar Muda
+5.55394	95.28970	44	Restaurant	Warung Nasi Ceko	Banda Aceh
+5.55428	95.28878	31	Cafe	Muharram Kupi	Jl. Lintas Sumatera
+5.55434	95.28860	-22	Gas station	SPBU COCO Aceh Iskandar Muda	Jl. Iskandar Muda, Ulee Lheue, Meuraxa, Banda Aceh
+5.55451	95.29826	39	Other places	Aceh Selatan	Banda Aceh
+5.55454	95.29138	25	Park	Embung Lambadeuk Ujung Pancu, Peukan Bada	Ujung pancu
+5.55465	95.28472	23	Shop	Bento Beutong	Jalan Prof Dr Ibrahim Hasan 18
+5.55465	95.29765	31	Travel	Ananda Travelindo	Jl. Sultan Iskandar Muda
+5.55471	95.28771	15	Cafe	Gampong Pie Ulee Lheue	gampong pie
+5.55471	95.28896	24	Park	Taman Wisata Meuraxa	Deah Baro Meuraxa
+5.55474	95.29300	52	Other places	GOR Lambung	Gp
+5.55485	95.28590	27	Government office	Kuburan Massal Ulee Lheue	Jalan Sultan Iskandar Muda
+5.55492	95.28699	17	Government office	Kantor Camat Meuraxa Banda Aceh	Banda Aceh
+5.55494	95.28725	25	Restaurant	restoran mbak moel	jl.cut nyak dhien
+5.55497	95.28843	8	School	SMP Negeri 1 Kualasimpang	Jalan Sultan Iskandar Muda
+5.55499	95.29372	39	Shop	PT. Capital Eco Energy	Gp
+5.55507	95.28835	30	School	Universitas Samudra Langsa	Jalan Sutan Iskandar Muda 3-4
+5.55509	95.29362	32	Travel	PT. Pasha Jaya	Desa Lambung, Jl. Melati IV
+5.55510	95.28848	39	Bank	Bank BPD Aceh	Jalan Iskandar Muda 25
+5.55524	95.29425	54	Other places	PT. Polar Jaya Perkasa	Banda Aceh
+5.55529	95.29326	35	Mosque	Masjid Al-Fatah	Jalan Teladan
+5.55531	95.28622	47	Government office	Kuburan Massal Tsunami	Jl. Sultan Iskandar Muda
+5.55534	95.28281	32	Beach	Pantai Belakang Masjid	Banda Aceh
+5.55534	95.28703	7	Government office	Dinas Pariwisata Kota Banda Aceh	Alamat : jl Sultan Iskandar Muda Ulee Lheue Banda Aceh telp/
+5.55556	95.28697	9	Restaurant	Ulee Lheue Bay	Jl. Iskandar Muda, Taman Kuliner Ulee Lheue
+5.55558	95.28441	33	Restaurant	Poeloet Bakar Ulee Lheue	ulee lheue
+5.55561	95.28455	32	Cafe	Circle Coffee	Banda Aceh
+5.55561	95.28557	21	Beach	Wisata Pantai Aceh	Banda Aceh
+5.55562	95.28470	30	Restaurant	Gerobak Roti Seley Samahoney	Sp, Dsn. Tenggiri - Tgk Jl. Prof. Dr. Ibrahim Hasan No.11
+5.55564	95.29542	31	Restaurant	Waroeng Mie Podjok Desa	Jl. Melati VI desa No.55
+5.55566	95.28413	12	Beach	Desa Ulee Lheue Dusun Tenggiri Kecamatan Meuraxa Banda Aceh	Desa Ulee Lheue Kec.Meuraxa Banda Aceh
+5.55575	95.28488	25	Restaurant	Rumah Makan Spesifik Aceh	Jalan Prof Dr Ibrahim Hasan
+5.55578	95.28416	12	Mosque	Baiturrahim Mosque	Jl. P.Nyak Makam No.23
+5.55588	95.28560	13	Cafe	RJ Coffee Ulee Lheue	Jl. Iskandar Muda - Ulee Lheue
+5.55588	95.28560	27	Sport	Ulee Lheue Keumawe Club	Jl. Sultan Iskandar muda, Ulee Lheue
+5.55593	95.29257	70	Car and motorbike	Enda Suzuki ABJ Aceh	lampeunurut gampong jln m.hasan batoh no 99
+5.55609	95.23663	38	Cafe	Warkop Yah Mu	Jl. Ujung Pancu
+5.55610	95.28529	21	Cafe	Bandrek Ulelheu	Jalan Sulthan Iskandar Muda
+5.55613	95.29273	4	School	SMP Negeri 5 Banda Aceh	JLN Sultan Iskandar Muda,Banda Aceh, Aceh, Indonesia
+5.55624	95.28471	6	Restaurant	Dermaga Selera	Jalan Sultan Iskandar Muda
+5.55634	95.28831	15	Restaurant	Nyohoka	Uleelheu
+5.55639	95.28831	24	Restaurant	Lambung Resto	Banda Aceh
+5.55642	95.28367	7	Restaurant	Warung Kuliner Kuala Ulee	Jl. Sultan Iskandar Muda
+5.55643	95.28474	3	Cafe	Ulee Lheu Corner	Simpang Tiga Ulee Lheu
+5.55650	95.28880	14	Cafe	Laju 87 Cafe	Banda Aceh
+5.55722	95.22193	50	Other places	Gle Layang	Peukan Bada
+5.55726	95.28375	40	Other places	Krueng Arasan	Banda Aceh
+5.55802	95.28837	29	Cafe	Lambung Kuliner	Baro
+5.55852	95.29893	21	Restaurant	Kopi sareng aceh	Banda Aceh
+5.55852	95.29893	55	Other places	AF Property Banda Aceh	Ulee Kareng
+5.55858	95.28973	4	Cafe	Jambo Kupi	Jl. Rama Setia
+5.55881	95.28475	70	Sport	Samudra Veem. PT EMKL	Jl. Pelabuhan Ulee Lheue
+5.55888	95.28939	26	School	SD Negeri 48 Banda Aceh	Jl. Rama Setia
+5.55901	95.28426	30	Other places	Polsek Ulee Lheue	Jalan Sultan Iskandar Muda
+5.55933	95.29127	48	Other places	Ibadurrahman Tour dan Travel	jl. Rama Setia, Lampaseh Aceh, Meuraksa
+5.55935	95.29091	28	Restaurant	MEURASA	Jl Rama Setia, Deah Glumpang, Kec Meuraxa
+5.55941	95.28483	22	Beach	Pantai Ulee Lheue	Banda Aceh
+5.55944	95.28489	40	Other places	Ulee Lheue Bridge, Banda. Aceh	Jalan Sultan Iskandar Muda, Ulee Lheue
+5.55958	95.29166	29	Other places	Percetakan AGVS Grafika	Jl. Dharma No.10
+5.55969	95.29272	32	Other places	Fractal Studios ID	Jl. Rama Setia
+5.55981	95.28535	30	Restaurant	Warung Ayah Bachtiar Cek Leman	Jalan Pelabuhan Lama Ulee Lheue
+5.55984	95.29498	53	Travel	Wisata Pantai Aceh	JLn.Sultan Iskandar Muda,Ulee Lheue, Kec Meuraxa
+5.55993	95.28555	30	Beach	Kolam Bebek2	Ulee Lheu
+5.55995	95.28673	17	Restaurant	Mr Key Ice Cream	Jl.Pelabuhan Lama Ulee Lheue Meuraxa Banda Aceh
+5.56005	95.29391	61	Other places	ASDP Indonesia Ferry	Jl. Rama Setia
+5.56012	95.29228	30	Beach	Ulee Lheue Beach, Banda Aceh	Jl. Sultan Iskandar Muda
+5.56013	95.29127	31	Mosque	Mesjid Al I'tibar	Jalan rama Setia Deah Glumpang
+5.56025	95.29291	46	Pharmacy	Toko Ampera	Jalan Rama Setia
+5.56080	95.29569	56	Other places	Komp. Pilar Kuasa Utama	Banda Aceh
+5.56166	95.28912	29	Cafe	Ulele cafe	Banda Aceh
+5.56213	95.23475	26	Beach	Ujung Pancu	Peukan bada
+5.56221	95.29639	27	Mosque	Masjid Al-Uswah	Banda Aceh
+5.56283	95.29215	7	Restaurant	Warung Ayah Bachtiar Cek Leman	Jalan Pelabuhan Lama Ulee Lheue
+5.56390	95.29980	64	Other places	Di Dalam Kapal expres Bahari	Pelabuhan Ule Lhe
+5.56435	95.29269	68	Other places	Bangun Asphalt Sarana	Jalan Pelabuhan Malahayati
+5.56437	95.29230	14	Beach	Pantai Ulee Lheue	Banda Aceh
+5.56476	95.29532	26	Shop	Urbania Garden	Komplek Perumahan Arab Saudi
+5.56477	95.29533	52	Beauty and barber	SR12 Herbal Skin Care	Komplek surin Jln. Seroja perumahan Cemara hijau kec. meurax
+5.56477	95.29533	59	Other places	Kapal Feri Banda Aceh - Sabang	Pelabuhan Ulee Lheue
+5.56477	95.29533	64	Other places	Di Dalam Kapal expres Bahari	Pelabuhan Ule Lhe
+5.56480	95.29421	31	Cafe	Ulee Lheu REX	Jl. Pelabuhan Ulee Lheu
+5.56480	95.29421	54	Other places	KM Express Bahari	Pelabuhan Ulee Lheue
+5.56484	95.29420	53	Travel	Wisata Pantai Aceh	JLn.Sultan Iskandar Muda,Ulee Lheue, Kec Meuraxa
+5.56491	95.29418	2	School	Politeknik Aceh	politeknik aceh
+5.56492	95.29433	36	Other places	Pelabuhan Balohan, Sabang	Balohan
+5.56498	95.29430	43	Other places	Pelabuhan Ulhelheu,Banda Aceh	Banda Aceh
+5.56505	95.29403	11	Government office	Pelabuhan Penyeberangan Ulee Lheue	Jl. Pelabuhan Lama Ulee Lheue. Banda Aceh. Instagram @indori
+5.56522	95.29453	11	Hotel	Ulee Lhee Beach	Banda Aceh
+5.56973	95.23665	46	Other places	Gle Pancu	Peukan Bada
+5.57006	95.29845	11	Beach	Ulee Lheu Beach	banda aceh
+5.57006	95.29845	31	Cafe	Ulee Lheu REX	Jl. Pelabuhan Ulee Lheu
+5.57006	95.29845	54	Other places	KM Express Bahari	Pelabuhan Ulee Lheue
+5.57130	95.22636	48	Other places	Lhok Mata Ie	Ujung Pancu, Lam Pageu

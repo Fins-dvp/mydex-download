@@ -1,0 +1,963 @@
+-0.60002	100.11957	8	Shop	Mahkota Pelaminan	Jl. Wolter Monginsidi
+-0.60004	100.11530	30	Travel	Palala Trans	Jl. Wolter Monginsidi No.6
+-0.60011	100.12381	43	Other places	SDIT Khalifatul Fajar	Jl. Kol. H. Anas Malik ByPass, Tigo Jerong Desa
+-0.60025	100.12039	10	Car and motorbike	Anas Satria Motor Toko	Jalan P Diponegoro,Kampung Pondok I,Pariaman Tengah
+-0.60030	100.12946	43	Shop	kedai Fatih	Jl. Nan Tongga
+-0.60048	100.12109	27	Restaurant	Pondok Lesehan Joyo Makmur	Jl. Wolter Monginsidi
+-0.60069	100.14509	33	Car and motorbike	Shl teknik	Koto Marapak, Jl. Siti Manggopoh
+-0.60077	100.11383	30	Shop	Konter rizky cell	Jl. Wr. Supratman No.10
+-0.60077	100.13069	29	Mosque	Masjid Raya Padusunan	Kampung Gadang, East Pariaman
+-0.60083	100.11388	36	Restaurant	Mie ayam nagih	Jl. Wr. Supratman No.16
+-0.60086	100.12440	43	Other places	Fakultas Hukum Universitas Sumatera Barat	Pariaman
+-0.60093	100.11411	45	Pharmacy	Apotik Zia	Ruko Orchidwalk Arcade Bl D23
+-0.60108	100.11391	3	Shop	Rumah Gorden	Jl. Wr. Supratman
+-0.60117	100.10974	2	Park	Taman wisata hutan mangrove pariaman	Jln.H.dahlan abdulah, desa apar, pariaman utara
+-0.60117	100.12425	11	School	Sekolah Tinggi Ilmu Ekonomi Sumatera Barat	Jalan Letkol Anas Malik By Pass Kampung Gadang
+-0.60124	100.12444	32	Shop	Ririn Bordir	Pariaman
+-0.60137	100.12463	27	Travel	By Pass Pariaman	Pariaman
+-0.60177	100.12810	5	Restaurant	Bakso Bersaudara	Perumahan Nan Tongga Kampung Gadang
+-0.60181	100.13623	18	Mosque	Masjid baiturrahim	Jl. Kayu Belanti
+-0.60192	100.16367	25	Cafe	BM Cafe. Nasi goreng patai "Bunga Manggis"	Balai Baru simpang asam
+-0.60194	100.12513	2	Hotel	Hotel Al Madinah - Pariaman	Jl.Kol.H.Anas Malik ( by Pass Jati ) Pariaman
+-0.60194	100.12801	6	Government office	Perumahan Nan Tongga Padusunan	Jalan Nan Tongga
+-0.60199	100.11860	14	Restaurant	Rumah makan PAUH	Jl by.pass pariaman
+-0.60199	100.18304	28	Mosque	Masjid Raya Kalampaian	ampalu tinggi
+-0.60203	100.16126	2	Government office	KPU Kota Pariaman	Jl. Kemenag Air Santok Pariaman Timur
+-0.60206	100.12536	25	Government office	Desa Pauh Barat	pauh barat
+-0.60208	100.12786	5	Cafe	Lapau Da Givo	Jl. Nan Tongga
+-0.60210	100.12545	13	Hotel	Hotel Kassandra	Jl. Wolter Monginsidi
+-0.60251	100.10994	18	Beach	Konservasi Penyu	Apar North Pariaman
+-0.60255	100.19833	64	Other places	Simpang TV	Jl. Lubuk Puar
+-0.60257	100.15276	23	Government office	Kantor Camat Pariaman Timur	Jalan Siti Baheram Sungai Pasak
+-0.60264	100.13287	1	School	TK Thawalib Padusunan	Jl. H. Rasul Telur Jalan
+-0.60269	100.11018	9	Government office	KKPD Kota Pariaman Dinas Kelautan dan Perikanan Provinsi Sumatera Bara	Jln.Bgd.Dahlan Abdullah
+-0.60279	100.12742	16	Government office	Desa Kampung Gadang	Jalan Nan Tongga
+-0.60285	100.16656	35	School	SDN 12 Cubadak Mentawai	Pariaman
+-0.60318	100.11979	67	Other places	Yayasan Sahabat	Jl. Bundo Kanduang No.37
+-0.60366	100.11535	15	School	SDN 15 Ampalu	Pariaman
+-0.60370	100.16199	69	Other places	Badriyan Toko	Pasar Kurai Taji
+-0.60375	100.12775	29	Mosque	Masjid Raya Padusunan	Kampung Gadang, East Pariaman
+-0.60386	100.12932	14	Government office	Komplek Padusunan Lestari	Jalan Haji M Soeharto
+-0.60392	100.12939	14	Government office	Komplek Padusunan Lestari	Jalan Haji M Soeharto
+-0.60426	100.15145	34	School	SDN 10 Sungai Pasak Pariaman Timur	Pariaman
+-0.60429	100.19700	36	School	SDN 34 VII Koto Sungai Sarik	Balai jumaik
+-0.60442	100.12068	105	ATM	ATM Mandiri	Jalan Bundo Kandung 20-28
+-0.60442	100.12894	35	Car and motorbike	Nauli Jaya Aksesoris Mobil	Jl. Wolter Monginsidi
+-0.60444	100.11555	40	Restaurant	Zahra Cake	Jl. Wr. Supratman No.121
+-0.60446	100.12884	22	Travel	Nauli jaya fried cickhen	jln wolter monginsidi kp gadang atau dimuko perumahan padusu
+-0.60453	100.16508	5	Hospital	Puskesmas Aia Santok	Jl. Husni Thamrin No.595
+-0.60477	100.13580	28	Mosque	Masjid Aur	Pariaman
+-0.60480	100.15356	26	School	Tk Negeri 01 Pariaman Timur	Jl. Haji Saman Hudi, Desa Sungai Pasak
+-0.60484	100.14370	22	Mosque	Masjid Raya Nurul Jihad	Batang Kabung, East Pariaman
+-0.60491	100.11205	33	Other places	Akper Universitas Negeri Padang	Ampalu
+-0.60496	100.16523	22	Government office	BPBD Kota Pariaman	Jl. Husni Thamrin No.595
+-0.60496	100.19880	45	Restaurant	Simpang Balai Jumaik	Unnamed Road
+-0.60506	100.13041	28	School	Program Studi Perbankan Syariah IAI Sumbar Pariaman	Pariaman
+-0.60514	100.11291	11	School	SD Negeri 25 Jorong Pasir Tiku	JL. Pasir
+-0.60518	100.11808	27	Restaurant	Matcha Bakery	Pariaman
+-0.60533	100.16727	36	Sport	Cokes futsal	Jalan Kol. Ahmad Hosen, Desa Aia Santok, Pariaman Selatan
+-0.60542	100.19781	31	Restaurant	Mie Ayam Pangsit Mbak Tri	Jl. Raya Pariaman - Sicincin
+-0.60582	100.16904	4	School	SMK Negeri 1 Pariaman	Jl. Kol. Ahmad Hosen Air Santok, Pariaman Timur
+-0.60593	100.13173	60	Other places	ABING Variasi	Jl. Wolter Monginsidi No.Desa
+-0.60600	100.11500	12	Government office	Ampalu, Pariaman Utara, Pariaman	jln.Wr supratman
+-0.60600	100.14300	42	Other places	Batang Kabung	Pariaman
+-0.60607	100.11272	23	Government office	Pariaman Tourism	JL. H. BAGINDO DAHLAN ABDULLAH, DESA PASIR AMPALU, KEC. PARI
+-0.60610	100.15102	25	Cafe	Kedai Kopi Batovia	Alai Galombang
+-0.60610	100.15102	52	Other places	PRAKTEK dr.SHERLY MONALISA	Jl. H. Samanhudi
+-0.60613	100.13193	30	Car and motorbike	Cucian Yogi	Jalan Walter Mongonsidi
+-0.60632	100.19609	8	Shop	Basis Ponsel	balai jumaik
+-0.60638	100.11662	39	Restaurant	Usaha Kue Kering Ladu Ongga	Jl. Wr. Supratman No.Desa
+-0.60641	100.14368	8	Restaurant	Pondok sate aliar	Jl. Sisingamangaraja
+-0.60649	100.11271	34	Other places	Dinas Pariwisata dan Kebudayaan Kota Pariaman	Pariaman
+-0.60655	100.11629	45	Other places	SDIT At-Tin Sumbar	Pariaman
+-0.60663	100.19556	24	Restaurant	Katupek gulai tunjang Uni Nur	Jalan Raya Pariaman sicincin, Nagari Balai baru, Kec. Vll ko
+-0.60673	100.19522	53	Other places	Simpang Asam	Jl. Raya Pariaman - Sicincin
+-0.60678	100.12123	35	School	SDN 14 Pauh Timur	Pariaman
+-0.60680	100.11624	22	Mosque	Masjid Raya An-Nur	Jl. Wr. Supratman No.26
+-0.60695	100.11677	32	Other places	Habilq Advertising	Jl. Wr. Supratman
+-0.60728	100.16240	23	Restaurant	Donat Australi	Pariaman
+-0.60765	100.19347	7	Restaurant	Kardiya Cake	Jl. Raya Pariaman - Sicincin
+-0.60773	100.19354	42	Shop	Pusat Oleh-oleh Upik	Pasar balai baru padang Pariaman Kel. Toboh
+-0.60777	100.19358	9	Restaurant	Pasar Balai Baru	balai baru beseri perlis
+-0.60784	100.19350	20	Restaurant	Katupek Gulai Tunjang Buk Nani	Simpang Asam BALAI BARU
+-0.60787	100.17246	8	School	SMP Negeri 3	Jalan Imam Bonjol Kurai Taji
+-0.60787	100.17247	41	School	Laboratorium Bahasa	Jalan Kol. Ahmad Hosen, Air Santok, Pariaman Tim
+-0.60803	100.13791	8	School	SDN 09 Bato	Jalan Haji Rasul Telur, Bato, East Pariaman
+-0.60805	100.19259	11	Restaurant	Riza Brownies and Cakes	Jl. Raya Pariaman - Sicincin
+-0.60810	100.11402	5	Restaurant	Lapau Nasi Rang Pauah	Jl. Syech Abdul Arief
+-0.60820	100.12366	11	School	Rumah Tahfidz Qur'an Raudhotul Jannah Al Atsary	Jl. Nantongga Dusun Koto Mandakek Desa Pauh Timur Samping Me
+-0.60820	100.19256	28	Travel	Tommy Tour and Travel	Korong Tobo Sikumbang, Jalan Raya Sicincin Pariaman Balah ai
+-0.60850	100.17333	14	Restaurant	Kedai Kopi Parik City Pungguang Ladiang	Jalan H. Mohd.Yunus
+-0.60862	100.12330	3	Mosque	Masjid Al Ikhlas Kotomandakek	Jl Nan Tongga
+-0.60868	100.16483	27	Restaurant	RM Tiga Saudara	Jl. Tuanku Nan Renceh
+-0.60875	100.19080	11	Shop	Asri Elektrik	Jalan raya pariaman sicincin, Desa balah aia balai baru, Kec
+-0.60884	100.19461	27	Government office	Kantor Wali Nagari Balah Aie	Balai Baru Korong Toboh Sikumbang Nagari Balah Aie
+-0.60890	100.19459	29	School	TK Ade Irma	Padang Pariaman
+-0.60902	100.18917	13	Cafe	Lubuak Alia	Lubuak Alia
+-0.60913	100.13918	24	School	TK Aisyiyah Bustanul Athfal Bato	Jl. H. Rasul Telur No.15
+-0.60928	100.12141	0	School	Yayasan Islam Ibnu 'Abbas (YIIA) Pariaman	Jl. Nan Tongga, Koto Mandakek , Pauh Timur
+-0.60947	100.16549	3	School	SMP Negeri 5 Pariaman	Jalan Tuanku Nan Renceh
+-0.60953	100.18722	28	Restaurant	SATE STR	Padang Pariaman
+-0.60964	100.13625	28	School	Akademi Kebidanan Putri Bangsa Pariaman	Pariaman
+-0.60965	100.11811	17	Government office	Puskesmas Pariaman	jl. syech abdul arif desa pauh barat
+-0.61029	100.11413	6	Restaurant	Rumah Makan Pincalang	Pariaman
+-0.61062	100.11837	15	Restaurant	Kedai Nasi Labuh Raya PAUH	Jalan WR Supratman 45
+-0.61090	100.11857	15	Restaurant	Kedai Nasi Labuh Raya PAUH	Jalan WR Supratman 45
+-0.61128	100.14241	31	School	SD Negeri 07 Batang Kabung	Pariaman
+-0.61160	100.12054	27	Restaurant	Kedai daging mak itam syahril	Jl fatahilah no.108 kp sato, desa pauh timur,kota pariaman
+-0.61163	100.15767	37	Other places	Kantor Desa Kajai	Pariaman
+-0.61185	100.17716	18	Government office	Kota Pariaman, Sumatera Barat, Indonesia	Padang Pariaman
+-0.61187	100.12024	26	Sport	Lapangan Bola Kaki AMS FC	Pauh Barat
+-0.61193	100.11565	5	Restaurant	Cafe & Soup Pauh Pariaman	Jl. Syech Abdul Arief
+-0.61212	100.15741	23	Government office	Desa Kampung Tangah	Jl. Husni Thamrin Desa Kampung Tangah Kec. Pariaman Timur
+-0.61212	100.15741	41	Other places	SDN 04 Vll koto sungai sariak	Kampung panas
+-0.61220	100.15731	10	Shop	Ayrin Cell	Kajai Sungai Rotan. Pariaman Timur
+-0.61262	100.14637	9	Shop	Fr Ponsel	Jl. H. Saman Hudi
+-0.61273	100.17258	39	Restaurant	Indespices Agro Nusantara	Punggung Lading Village
+-0.61295	100.15653	4	Restaurant	MIN 2 Kota Pariaman	Jl. Husni Thamrin
+-0.61322	100.11591	6	Government office	Kantor LKAAM Bundo Kanduang	Jl. Syech Abdul Arief
+-0.61345	100.13245	48	Other places	Smp it Mutiara pariaman	pariaman
+-0.61358	100.11791	5	Health	Puskesmas pariaman	Jl. Syech Abdul Arief
+-0.61367	100.11747	43	Other places	Pariaman Pasir Pauh	Pasir Pauh
+-0.61392	100.12913	6	Cafe	Pondok Baselo Bungo Padi	Jl. Fatahillah No.Dusun
+-0.61400	100.14416	28	School	Laila Guru Paud Sayang Bunda	Kp Kandang,Sungai rotan, kecamatan Pariaman Timur, Kota Pari
+-0.61401	100.14402	15	Beach	Pulau Angso Duo Pariaman	Pariaman
+-0.61444	100.12356	27	Restaurant	RM Talao Pauah Pariaman	jl. pinggir pantai pauh barat
+-0.61444	100.12356	9	Shop	SiBoleangtoys	📍Si Boleng Toy, Kota Pariaman
+-0.61449	100.14130	21	Restaurant	Yayasan Bumi Fried Chicken	Jl. Sisingamangaraja
+-0.61455	100.12246	49	Beauty and barber	Roro Mendut Sumbar - Indonesian Traditional OrganSumbaric Skin Care	Jalan Fatahillah 28
+-0.61464	100.15707	37	Shop	Rumah Avail Online	Perumahan Tata Bakri
+-0.61467	100.17512	13	Clinic	kreasi.dentalcare	Jln. Pariaman Sicincin Km5 Simp. Punggung Lading - Pariaman
+-0.61471	100.17490	46	Car and motorbike	Rio_motor_wheels	jl raya pariaman sicincin.simpang aru
+-0.61477	100.14140	8	Shop	Idaman Cellular	Jl. Sisingamangaraja No.Simpang, RW.3
+-0.61477	100.14157	33	Beauty and barber	Pangkas Rambut NOUFAL	Jl. H. Saman Hudi
+-0.61479	100.11998	38	Beauty and barber	Irma Salon	Jalan Diponegoro 68
+-0.61483	100.14172	6	Restaurant	Yuli's Cake Pariaman	Jl. H. Saman Hudi No.112
+-0.61486	100.15749	26	Church	Komplek Perumahan Graha Tata Bakri	perumahan graha tata bakri No.01
+-0.61495	100.14007	31	Restaurant	RM Joyo Makmur	Jalan Jati
+-0.61497	100.13960	22	Restaurant	Lapau Kuretangin	Jalan Sentot Ali Basa 2
+-0.61501	100.13982	18	Shop	Tb. Usaha Muda Jati Pariaman	Pariaman
+-0.61506	100.14085	40	Shop	Naruto Distro	Pariaman
+-0.61514	100.14056	39	Shop	Dhila Olshop & DC HNI	Jalan W. Mongonsidi Simpang Empat Bypass Jati
+-0.61515	100.14001	8	Shop	Baim Baby mart	Jl. Sentot Ali Basa No.Kelurahan
+-0.61515	100.14039	20	Park	Taman Tugu Pedati	Pariaman
+-0.61516	100.13728	23	Government office	Kantor Kejaksaan Negeri Pariaman	Jalan Imam Bonjol Cimparuh Pariaman Tengah
+-0.61521	100.13956	5	Mosque	Masjid Raya Jati Pariaman	Pariaman
+-0.61521	100.13963	36	Restaurant	Nehsa cake	Jl. Sentot Ali Basa
+-0.61548	100.11600	43	Other places	MTsN Model Padusunan	Pauh, Jl. Syech Abdul Arief
+-0.61549	100.14084	23	Shop	Mezly Cell	Pariaman
+-0.61551	100.13819	15	Government office	Dinas Perikanan	Jati Mudik Central Pariaman
+-0.61552	100.14082	10	Restaurant	Simpang Jati Pariaman	Simpang Jati
+-0.61565	100.15752	44	Other places	F9 Studio's Jufe Roshar Management	Perumahan Graha Tata Bakri, Kp.Kandang-Pariaman Timur
+-0.61580	100.11987	9	Restaurant	Ikan asin lado hijau anak ayah	Jl. Diponegoro
+-0.61581	100.16874	4	Government office	MIN 1 Kota Pariaman	Jalan Tuanku Nan Renceh Desa Punggung Lading
+-0.61602	100.19045	23	Mosque	Guguak gajah	Padang Pariaman
+-0.61607	100.11997	3	Shop	Pauh Elektronik	Jalan Diponegoro nomor 28 Koto Kaciak
+-0.61614	100.11994	39	Health	Klinik Bersalin Al Hijrah	Pariaman
+-0.61645	100.13050	64	Other places	Radio Damai	Pariaman
+-0.61649	100.13200	53	Other places	Rumah Dinas Wakil Walikota Pariaman	Jl. Cut Nyak Dien
+-0.61658	100.13210	54	Other places	H21photography	Jln. Cut Nya' Dien. Kompel Ruko Jati Raya Indah
+-0.61658	100.16088	9	School	PAUD Sayang Bunda desa kampung kandang	Jl. Tuanku Mukadam
+-0.61660	100.13172	39	Government office	Rumah Dinas Ketua DPRD Kota Pariaman	Jl. Cut Nyak Dien
+-0.61691	100.14139	6	Restaurant	Rumah Makan Sungai Kalu	Jl. Wolter Monginsidi
+-0.61692	100.16944	35	Shop	UD. Edi Munir	Jl. H. Mohd.Yunus
+-0.61736	100.12023	45	Shop	Rafiq motor	Pariaman
+-0.61736	100.12023	70	Other places	Rafiq motor	Pariaman
+-0.61746	100.12015	30	School	LKP Pariaman's Education Center	Jl. Diponegoro No.34
+-0.61751	100.14192	1	Restaurant	Grand Djaros Swalayan	Jl. Wolter Monginsidi
+-0.61760	100.16918	5	School	MTsN 2 Kota Pariaman	Jl. Tuanku Nan Renceh
+-0.61766	100.13371	47	Restaurant	Toko Beras UD Manuai II	Pariaman
+-0.61766	100.13373	35	Shop	Tata Shoes	JL Lapai
+-0.61774	100.12050	3	Car and motorbike	AHASS Nirwana Service	Jl. Diponegoro No.34
+-0.61780	100.12053	33	Car and motorbike	Nirwana Motor	Jl. Diponegoro
+-0.61793	100.14207	39	Car and motorbike	KJM group	Pariaman
+-0.61795	100.13499	68	Other places	Ridho Adira Finance	Jl. Sentot Ali Basa No.11, Jati Mudik, Pariaman Tengah, Kota
+-0.61801	100.12032	26	Restaurant	Restoran Divha Kubang	Unnamed Rd
+-0.61807	100.16900	44	Restaurant	Punggung lading	Pariaman
+-0.61822	100.12043	33	Restaurant	RESTORAN Martabak Mesir	Jl. Diponegoro
+-0.61823	100.12056	7	Cafe	D'Games Cafe	Jl. Diponegoro No.66
+-0.61828	100.12064	1	Sport	Studio Primadona	Jl. Diponegoro
+-0.61828	100.13438	7	Government office	Badan Pusat Statistik BPS Kota Pariaman	Pariaman
+-0.61836	100.15332	17	Cafe	Kedai Kopi Apuak17	Belakang Mesjid Badano Sungai Rotan
+-0.61857	100.14079	33	Government office	UPUBKB Dishub Kota Pariaman	Terminal Bus Kota Pariaman, Jati Pariaman
+-0.61861	100.12035	6	Restaurant	Bofet Restu Bunda	Kp. Pondok Pariaman Tengah
+-0.61879	100.14162	32	Other places	Terminal Bus Kota Pariaman	Pariaman
+-0.61882	100.12021	26	Government office	Kantor Lurah Kampung Pondok	Jl. Diponegoro
+-0.61885	100.11691	7	Beach	Pantai Talao Pauah Pariaman	Pariaman
+-0.61886	100.12052	12	Restaurant	Pondok Indah	Jl. Diponegoro
+-0.61886	100.14259	8	Shop	Teguh Motor Pariaman	Jl. Wolter Monginsidi
+-0.61905	100.12052	5	Shop	toko selaris pariaman	Jl. Diponegoro No.72
+-0.61908	100.12062	8	Sport	D'Mulya Sport	Jl. Diponegoro No.64
+-0.61915	100.11680	31	Other places	Talao Pauah Piaman	Pariaman
+-0.61928	100.14288	31	Car and motorbike	Piaman Car Wash	Jl. Wolter Monginsidi
+-0.61934	100.13460	35	Other places	YABAS - Abu Bakar Ash Shiddiq Pariaman	Jl. Raya Sungai Geringging, Belakang Kantor Camat Sungai Ger
+-0.61943	100.16924	17	Government office	Desa Rambai, Pariaman Selatan	Pariaman
+-0.61945	100.16930	8	Restaurant	Ayam Bakokok Anak Ayah	Jl. Raya Pariaman - Sicincin
+-0.61948	100.14105	43	Other places	Kantor Dinas Perhubungan	Pariaman
+-0.61954	100.16930	4	Minimarket	Dhion Popeye Racing Shop	Punggung Lading
+-0.61957	100.12477	17	Government office	Skb rawang	Pariaman
+-0.61965	100.12482	52	Other places	Rawang	Pariaman
+-0.61975	100.16917	1	Mosque	Mesjid Raya Nurul Huda	Jl. Raya Pariaman - Sicincin
+-0.61994	100.12053	14	Restaurant	Rumah Makan Ikan Bakar Lapiak Pandan	Jalan Diponegoro 69
+-0.61995	100.12053	26	Government office	Badan Lingkungan Hidup Kota Pariaman	Jl. Diponegoro No.51
+-0.61998	100.14318	-12	Gas station	Pertamina	Jl. Wolter Monginsidi
+-0.62000	100.12061	21	Hospital	Klinik Bahagia	Jl. Diponegoro No.45
+-0.62000	100.14999	36	Other places	Bungo Tanjung (Pariaman Timur)	Pariaman
+-0.62003	100.12498	5	School	SMA Negeri 2 Pariaman	Jalan RA Kartini No. 75, Kampung Jawa I, Pariaman Tengah
+-0.62009	100.12029	44	Restaurant	Donat Madu Cihanjuang, cab. Pariaman	Jl. Diponegoro No.68
+-0.62013	100.14342	-21	Gas station	SPBU Cimparuah	Jl. Wolter Monginsidi
+-0.62014	100.12029	17	Government office	Dinas Koperasi Perindustrian Dan Perdagangan	Jalan Diponegoro
+-0.62022	100.12367	20	Government office	Kantor Desa Rawang	Jl. Dewi Sartika a
+-0.62035	100.13206	25	Sport	Raziq Fitness	Jl. Jend. Sudirman No.Kelurahan
+-0.62036	100.12043	32	Other places	Dinas Koperindag Kota Pariaman	JL. Diponegoro, No. 48, Kampung Pondok
+-0.62055	100.12031	26	Government office	Dinas Perumahan Rakyat Kawasan Permukiman dan Lingkungan Hidup Kota Pa	Jl. Diponegoro No.48
+-0.62060	100.12017	53	Car and motorbike	Sentral Motor pariaman	jln Diponegoro koto Kaciak pauh
+-0.62060	100.12017	71	Other places	Bonita Pariaman	Jl Diponegoro Blok D5/29 Kelurahan Kampung Pondok
+-0.62067	100.13163	11	Cafe	Dapoer Vee Studio	Jalan Sentot Ali Basa 18
+-0.62076	100.14721	59	Other places	Dilla Pelaminan	Bunga Tanjung
+-0.62082	100.16862	23	Government office	Kantor Desa RAMBAI	Jl. Raya Pariaman - Sicincin
+-0.62092	100.13143	58	Other places	Mifa Interior	Jl. Sentot Ali Basa
+-0.62095	100.18469	29	Mosque	Masjid Awaluddin Limau Hantu	Padang Pariaman
+-0.62100	100.15835	19	School	Ponpes Syekh Burhanuddin Al Muhajirin	Pariaman
+-0.62104	100.12552	1	Government office	Balai Guru Penggerak Provinsi Sumatera Barat	Jl. Dewi Sartika
+-0.62119	100.14352	52	Sport	Jne Pariaman	Pariaman
+-0.62121	100.12540	10	Government office	Bp Paud Dan Dikmas Sumatera Barat	Jl. Dewi Sartika Rawang - Kota Pariaman
+-0.62126	100.12024	7	Mosque	Masjid Nurul Hidayah	Jl. Diponegoro No.38
+-0.62132	100.12748	8	Restaurant	MI mart	Jl. Pahlawan
+-0.62133	100.16827	41	Other places	Rambai..pariaman Selatan	Pariaman
+-0.62141	100.12760	14	Sport	ZM Fitness	Jl. Pahlawan
+-0.62146	100.13061	50	Other places	Sahabat Cendikia Islamic Boarding School SCIBS	jalan lareh Muhammad Ali no.3 pariaman
+-0.62151	100.14406	17	Shop	Rian Accecories	Jl.wolter Mongonsidi . Cimparuh Pariaman
+-0.62151	100.14409	14	Car and motorbike	Rian Asesoris Mobil	Jalan Wolter Monginsidi
+-0.62189	100.12011	35	Restaurant	d'Besto Chicken and Burger Pariaman 3	Jl. Diponegoro No.32
+-0.62201	100.12907	49	Other places	Pendopo Walikota Pariaman	Pariaman
+-0.62217	100.12012	4	Restaurant	Rumah makan Ampera lubuk pandan	Jl. Diponegoro
+-0.62227	100.11975	47	Shop	Al Musik Toko	Jalan P Diponegoro
+-0.62234	100.12441	37	Health	Bidan Praktek Swasta Hj. Firdawaty	Jl. RA Kartini
+-0.62247	100.11713	46	School	SD 09	West Pauh Central Pariaman
+-0.62247	100.11965	4	School	SDN 07 Kp. Jawa II Pariaman	Jl. Soehartinah Kp. Jawa II
+-0.62247	100.12479	24	Sport	Gor Rawang	Pariaman
+-0.62250	100.12599	25	Government office	PDAM Kabupaten Padang Pariaman	Jalan Hartinah Soeharto
+-0.62261	100.12424	4	School	SD Negeri 04 Rawang	Jl. RA Kartini
+-0.62270	100.12967	14	Hotel	Simpang Paluang	Pariaman
+-0.62282	100.11978	9	Shop	Renza Fashion	Jl. Diponegoro No.18
+-0.62295	100.19635	47	Other places	Lapangan Sepak Bola Duku Banyak	Pariaman
+-0.62299	100.19569	34	Sport	Pacuan Kudo Balah Aia	Pariaman
+-0.62306	100.11983	34	Restaurant	sate Laweh	Jl. Pahlawan
+-0.62306	100.12450	25	Government office	Taman Makam Pahlawan Kusuma Bangsa	Jl. RA Kartini No.44
+-0.62309	100.11963	54	Other places	Nutrisi Otak OSB Pariaman	jl. Fatahillah, kel. Jati Hilir kec. pariaman tengah
+-0.62314	100.11935	19	Bank	Bank BRI Unit Pariaman Kota	Jl. Diponegoro No.5 B34
+-0.62320	100.12948	60	Other places	dr.Puty Beauty Clinic	Jl. HOS Cokroaminoto
+-0.62321	100.11723	65	Other places	Panti Jompo Syech Burhanuddin	Jl. Syekh Burhanuddin No.25538
+-0.62324	100.11581	41	Other places	Jembatan Gondoriah	Pariaman
+-0.62324	100.11957	38	Other places	Dr. Umi Aesthetic	kompleks fakhri group, Jl. Diponegoro
+-0.62329	100.12964	5	Bank	Bank Syariah Indonesia KCP Pariaman	Jl. HOS Cokroaminoto No.9-11
+-0.62331	100.11942	1	School	STIKES Piala Sakti	Jl. Diponegoro No.05
+-0.62338	100.12864	16	School	TK Kemala Bhayangkari	Samping Rumah Dinas Kapolres, Jl. Pahlawan No.106
+-0.62339	100.12451	34	School	LKP Mode Vak Indah	Jl. RA Kartini No.6A
+-0.62342	100.11954	14	Bank	Bank BNI KCP Pariaman l Whatshapp 0816868673	Jl. Diponegoro No. 14
+-0.62342	100.11983	7	Bank	BNI Pariaman	Jl. Diponegoro No.14
+-0.62347	100.11515	19	Beach	Gandoriah Beach	Pantai Gandoriah
+-0.62349	100.11977	11	Shop	Almera kids	Jl. Diponegoro No.18
+-0.62352	100.11984	54	Other places	Las Mega	Jl. Diponegoro No.34
+-0.62355	100.11646	11	Government office	Gallery Dekranasda Kota Pariaman	Jl. Nasri Nasar No.1
+-0.62357	100.11982	7	Shop	Bintang Tas and Parfum	Jl. Diponegoro No.Kel
+-0.62361	100.11980	19	Hotel	Wisma Cindua Mato	Jl. Diponegoro No.16
+-0.62367	100.12590	15	Mosque	Masjid Mujahiddin	Jalan Pahlawan
+-0.62369	100.11513	3	Cafe	Muaro City Piaman	Pantai gandoriah
+-0.62370	100.12803	14	Government office	Kelurahan Kampung Jawa II	Jl. Pahlawan No.110
+-0.62371	100.12655	16	Government office	Kantor Satlantas Kota Pariaman	Pariaman
+-0.62373	100.12001	54	Other places	Serba Guna CV	Jalan Pahlawan 13
+-0.62374	100.12784	52	Other places	Pt.Bumi Serambi Makkah Umroh & Haji Plus	Jl.Pahlawan Kel.Kampung Jawa I Kec.Pariaman Tengah Kota Pari
+-0.62375	100.11968	56	Other places	British Propolis Pariaman	Pariaman
+-0.62376	100.12015	25	Hotel	Hotel Tazkia	Jl. Pahlawan No.9
+-0.62376	100.12339	7	School	SDN 08 Kampung Jawa I	Jl. Pahlawan No.45
+-0.62376	100.12500	21	School	AKBID BNM Pariaman	Jalan Pahlawan 52
+-0.62378	100.11726	16	Government office	DPMD Kota Pariaman	Jl. Nasri Nasar No.1
+-0.62379	100.12328	33	School	Sekolah Tinggi Ilmu Administrasi Bina Nusantara Mandiri	Jalan Pahlawan 52
+-0.62381	100.12118	39	Mosque	Masjid Balimbiang	Pasar Usang
+-0.62382	100.11595	10	Beach	Pulau Tangah	Pariaman
+-0.62383	100.12144	16	Bank	Bank Nagari SYARIAH Pariaman	Jl. Pahlawan No.21
+-0.62384	100.12088	61	Other places	Photo Copy Xasuku	Jl. Pahlawan Kelurahan No.17
+-0.62386	100.12076	30	Restaurant	Hikmah Chicken & Burger	Jl. Pahlawan No.19
+-0.62387	100.12389	6	Shop	Prioritas Pariaman	Kampung Jawa I Central Pariaman
+-0.62387	100.12598	37	Other places	Polsek Pariaman	Jl. Pahlawan No.78A
+-0.62388	100.11975	4	Sport	EIGER & REI store kp pondok pariaman	jl. Rasul telur pariaman timur
+-0.62388	100.11996	23	Restaurant	Bofet Kubang Pariaman	Kampung Jawa I Central Pariaman
+-0.62389	100.12473	37	Restaurant	Toko Beras PAMAN	Jalan Pahlawan No.59, Kelurahan Kampung Jawa I, Kecamatan Pa
+-0.62390	100.12259	9	Restaurant	Restoran KUBANG KITA	Pariaman
+-0.62390	100.12295	39	Other places	Lion Parcel - Pt. Karya Rangkuti Indonesia	Jl. Pahlawan No 41, Kp.Jawa,Kampung Jawa I
+-0.62391	100.12257	43	Other places	Berlian Laundry Coin	Jl. Pahlawan, Kampung Jawa II
+-0.62391	100.12263	25	Health	klinik.permata.bunda01	kampung jawa 1
+-0.62391	100.12495	16	School	STIA BNM	Jl. Pahlawan No.52
+-0.62392	100.11797	3	Government office	perpustakaan gandoriah	Jl. Tugu Perjuangan
+-0.62392	100.11980	6	Restaurant	Rm One	Jalan Sudirman
+-0.62392	100.12213	10	Shop	Azzahra Baby and Kids Shop	Jl. Pahlawan No.31
+-0.62392	100.12282	32	Other places	Depot Air Minum Kesehatan Aura	Jl. Pahlawan
+-0.62393	100.11974	50	Beauty and barber	BErlian cosmetics Pariaman	jl. Diponegoro no.10, kel.Kampung Pondok, kec. Pariaman Teng
+-0.62394	100.12041	27	Restaurant	Goodbeb	Pariaman
+-0.62394	100.12531	14	School	Lembaga Peduli Tahfidz Al-Qur'an Indonesia	Jl. Pahlawan No.66
+-0.62396	100.12440	58	Other places	Kampung Jawa	Tengah SMK plus bnm, Jl. Pahlawan No.52a
+-0.62399	100.12128	52	Other places	Pt.Bumi Serambi Makkah Umroh & Haji Plus	Pariaman, Jalan Pahlawan 4
+-0.62399	100.12501	69	Other places	HomeBase Dirtha Group	Jl. Pahlawan No.56
+-0.62400	100.12027	21	Cafe	Pondok Bakso Bakar 86	Jl. Pahlawan
+-0.62400	100.12169	8	School	SD Negeri 05	Jl. Pahlawan No.22
+-0.62400	100.12416	14	Clinic	Praktek Dokter Gigi Sri Dumianti	Depan Kurnia Perabot/ Prioritas, Jl. Pahlawan
+-0.62401	100.12025	2	Restaurant	Restaurant Muda Mudi	Jl. Pahlawan No.10
+-0.62401	100.12238	33	Shop	IPD Florist	Jl. Pahlawan
+-0.62402	100.11998	54	Other places	Dunia Service	Kp. Jawa I, No 4
+-0.62403	100.11963	7	Shop	Artodidak	Jl. A . Yani
+-0.62403	100.12193	35	Restaurant	Warung Es Oyen Buk Nel	Jl. Pahlawan No.24
+-0.62403	100.12411	30	Restaurant	Admosfir Aquarium	Jl. Pahlawan
+-0.62404	100.12171	9	Shop	Forest Utama Jepara	Jl. Pahlawan No.22
+-0.62404	100.12266	14	Shop	Azzwar's Perfume	Jl. Pahlawan No.32
+-0.62405	100.12277	26	Government office	Kantor Lurah Kampung Jawa I	Jl. Pahlawan
+-0.62405	100.12430	50	Other places	BAF Griya Pariaman	Jalan Pahlawan 45
+-0.62406	100.11900	47	Other places	FIF Pos Pariaman	FIF pos Pariaman
+-0.62406	100.12437	30	Other places	SMK Plus Bnm	Jalan Pahlawan 52
+-0.62407	100.12172	16	Minimarket	Omart Mini Market	Jl. Pahlawan No.22
+-0.62407	100.12487	3	School	Sdit Daarul Falaah Pariaman	Jl. Pahlawan No.63
+-0.62410	100.12056	37	Cafe	Tongkrongan Durian Fhanez	Jl. Pahlawan
+-0.62410	100.12430	13	Shop	Pt. Columbus Pariaman	Jalan Pahlawan 69
+-0.62411	100.11895	39	Other places	Kantorpos Pariaman	Kampung Jawa I Central Pariaman
+-0.62414	100.11866	2	Hotel	Nan Tongga Beach Hotel	Jalan Tugu Perjuangan 45
+-0.62415	100.12499	14	Clinic	Dr. Rika Haryanti	Jl. KS Tubun No.4
+-0.62416	100.12286	61	Other places	Acreativ Studio	Sebelah Kantor Lurah, Jl. Patimura No.11
+-0.62420	100.12894	12	Hotel	Asrama Tribrata II Kota Pariaman	Pariaman
+-0.62421	100.11510	9	Beach	Pariaman Beach Train Station	Pariaman
+-0.62423	100.11669	10	Restaurant	Saiyo Sate	JL. M. Syafei No.72
+-0.62428	100.14527	35	Other places	Badan Pusat Statistik Kota Binjai	Jalan Walter Mongonsidi 22
+-0.62445	100.11708	54	Other places	Kwarcab 0305 Padang Pariaman	Jl. Tugu Perjuangan 45 No.45
+-0.62449	100.14594	26	Shop	Gema Audio	Jalan W R Mongonsidi
+-0.62459	100.12994	5	Government office	Pajak Pariaman	Jl. Jend. Sudirman No.165
+-0.62460	100.12982	10	Government office	KP2KP Pariaman	Jalan Jenderal Sudirman 164
+-0.62462	100.12956	63	Other places	Adira Dinamika Multi Finance	Jalan Jenderal Sudirman 121
+-0.62464	100.11806	9	Government office	DPRD Padang Pariaman	DPRD Kab. Padang Pariaman
+-0.62472	100.11781	14	Government office	Kantor bupati padang pariaman	Jalan M Syafei 10
+-0.62473	100.12957	20	Government office	Kantor Camat Pariaman Tengah	no Jl. Jend. Sudirman
+-0.62481	100.11919	15	Government office	Dinas Pendidikan kab. Padang Pariaman	Jl.A.Yani No.21 Pariaman
+-0.62488	100.12534	7	Cafe	Kopi Lain Hati	Jl. KS Tubun No.5. Kel
+-0.62489	100.12923	29	Shop	arthashop	Jl. Jend. Sudirman No.157
+-0.62491	100.12321	33	Government office	Kantor Lurah Jawi Jawi 1	Pariaman
+-0.62491	100.16057	46	Other places	SMK Karya	JL. KOMPI BARAYUN PARIAMAN
+-0.62491	100.16057	47	Other places	Smks Karya Pariaman	JL. KOMPI BARAYUN PARIAMAN
+-0.62492	100.11662	19	Sport	Pancing Muaro	Pariaman
+-0.62493	100.12923	14	Shop	Arul mode fashion	Jl. Jend. Sudirman No.Kel
+-0.62494	100.11930	24	School	SLB Negeri 2 Pariaman	Jl. Ahmad Yani, Kelurahan Pondok Duo
+-0.62499	100.11755	16	Government office	Gedung Daerah Saiyo Sakato Padang Pariaman	Jalan M Syafei 10
+-0.62500	100.13499	35	Other places	Alai Gelombang, Pariaman Tengah, Pariaman	alai galombang dekat kantor pengadilan
+-0.62501	100.11748	44	Other places	Dinas perhubungan Padang Pariaman	Pariaman Tengah
+-0.62504	100.11824	2	School	Padang Nihongo Gakuin	JL. Mohd. Syafei
+-0.62509	100.12688	25	Government office	Kecamatan Pariaman Tengah	Jln. Jendral Sudirman
+-0.62516	100.13110	27	Bank	Pt. BPD Sumatera Barat (Bank Nagari)	Pariaman
+-0.62519	100.11953	28	Government office	diskearpuspadangpariaman	Jl. A. Yani No. 19
+-0.62522	100.11492	33	Travel	Pantai Gandoriah	Pasir Central Pariaman
+-0.62522	100.11659	8	Cafe	Warkop Usaha Muda	Jl. Tugu Perjuangan No.184
+-0.62523	100.11996	28	Shop	Jaya Ponsel Simpang Tabuik	Jalan Jenderal Sudirman
+-0.62526	100.11754	65	ATM	Bank BRI	Jalan Merdeka No.21
+-0.62526	100.12031	24	Shop	Kapuyuak Kloting	Jalan Sudirman 19D
+-0.62526	100.12243	10	Shop	Tangkelek Pariaman	Jalan Jenderal Sudirman 58
+-0.62526	100.12840	8	Minimarket	Toko Usaha Sepakat	Kel, Jl. Jend. Sudirman No.141
+-0.62526	100.14854	22	Government office	Bkpsdm Kota Pariaman	Jalan Imam Bonjol 44
+-0.62528	100.12030	26	Other places	Bank Nagari	Jalan Talang Betutu 17
+-0.62529	100.12135	9	Shop	Kadai Tangkelek	Jalan Jenderal Sudirman 58
+-0.62530	100.15064	61	Car and motorbike	Henly motor	Jl. Soekarno-hatta No.134
+-0.62531	100.11954	9	Cafe	Rantau Coffee Garobak Cafe	Jl. A . Yani
+-0.62531	100.12835	70	Other places	imraimki85	Jalan Jenderal Sudirman 139
+-0.62535	100.12026	15	Bank	Kantor Bnk BPD Pariaman	tabuik
+-0.62536	100.12812	2	Shop	Grand Levis	Jl. Jend. Sudirman No.135
+-0.62540	100.14894	53	Other places	Tridaya Umroh Pariaman	Jl. Imam Bonjol
+-0.62541	100.14940	34	Shop	Benkelsepatubagoes	jl.soekarno hatta kampung paneh
+-0.62542	100.12024	16	Cafe	Warkop Inyiak	Jl. Jend. Sudirman No.21
+-0.62542	100.14899	41	Other places	Pelangi wallpaper pariaman	Pariaman
+-0.62544	100.12006	15	Shop	Simpang Tabuik Pariaman	Pariaman
+-0.62545	100.11934	23	Mosque	Masjid Piaman	Pariaman
+-0.62545	100.12341	17	Shop	Assyafiq Collection	Jl. Patimura
+-0.62546	100.12785	36	Bank	BTPN Kota Pariaman	Pariaman
+-0.62547	100.12243	28	Beauty and barber	Barber Shop Shiro Pariaman	Jl. Jend. Sudirman No.59
+-0.62547	100.12249	55	Other places	Fif group pos pariaman	Jalan Jenderal sudirman
+-0.62548	100.11960	3	Restaurant	Swalayan Ali	Jalan A. Yani No.Kel No.4
+-0.62548	100.12000	37	Hotel	Wisma Putra Bungsu	Jalan Pahlawan 57
+-0.62548	100.12778	59	Other places	DPD Golkar	Jl. Jend. Sudirman No.137
+-0.62548	100.14867	54	Other places	Takana JAYA	SIMPANG LAPAI, CIMPARUAH KOTA PARIAMAN
+-0.62550	100.12141	23	School	Albikan Bimbingan Belajar	jl sudirman
+-0.62553	100.11781	27	Shop	Toko Anugrah Shoes	Pertokoan ARD, Lapangan Merdeka, kelurahan Kp. Perak, pasar
+-0.62553	100.14933	14	Shop	Ajo Photo Studio	Kp Paneh
+-0.62555	100.12461	23	Mosque	Masjid Raya Air Pampan	Jalan Jenderal Sudirman 125
+-0.62557	100.12289	22	School	Universitas Sumatera Barat	Pariaman
+-0.62557	100.12289	49	Other places	Interna RS M Yamin	jl.m yamin dh
+-0.62557	100.12289	72	Other places	Fhaira .Property	Pariaman
+-0.62557	100.12470	46	Other places	Humaira Spa Pariaman	Jalan Jenderal Sudirman 1
+-0.62558	100.12251	45	Shop	sann_thriftjalanan	P95M+99J, Jl. Kamboja, Campago Guguk Bulek, Kec. Mandiangin
+-0.62559	100.12490	41	Shop	Jefry Omoda Jaecoo Batam	Pariaman
+-0.62559	100.12490	50	Other places	BAF Finance Pariaman 2	Jalan Jenderal Sudirman 38A
+-0.62559	100.12490	54	Car and motorbike	AP Astra Daihatsu Padang	Pariaman
+-0.62559	100.16621	33	Other places	Yayasan WADI Fatimah Pariaman	Pariaman
+-0.62560	100.11827	10	School	SMP N 1 Pariaman	Jalan Mohd. Syafei Kp. Perak Pariaman Tengah
+-0.62560	100.11993	16	Shop	Bintang Cell	Jl. Jend. Sudirman No.11
+-0.62560	100.12337	42	Cafe	Kantin coffe	Jln. Rahmah ely No.9A
+-0.62560	100.12337	50	Other places	Kp Jawa 1	Pariaman
+-0.62562	100.12025	41	Car and motorbike	Yamaha Pariaman real	Jalan Jenderal Sudirman 26
+-0.62562	100.12320	2	Cafe	D Brave Cafe and Resto	Jl. Jend. Sudirman No.63
+-0.62562	100.12466	6	Restaurant	Pala Lada	Jl. Jend. Sudirman No.99
+-0.62562	100.12604	41	Other places	SDN 04 Vll koto sungai sariak	Kampung panas
+-0.62563	100.11929	3	Government office	PT PLN Persero ULP Pariaman	Jl. A . Yani No.1
+-0.62563	100.14892	4	School	Rumah Jahit Bintu Alwi	Jl. Imam Bonjol No.110
+-0.62564	100.12298	49	Other places	99 smartphone	99 smartphone kp.terandam, depan telkom lubuk alung
+-0.62564	100.12492	24	Restaurant	Palanta kuliner AHA	Jl.pantai BINASI,Desa Marunggi,Pariaman selatan
+-0.62564	100.12492	25	Shop	Maumere Boutique Pariaman	jl nasri nasar, pantai cermin
+-0.62564	100.12492	48	Other places	Stadion UTAMA Sumatra BARAT	Pariaman, Indonesia
+-0.62564	100.12492	51	Other places	Sewa bus pariwisata pariaman- haskaratrans	Pariaman
+-0.62564	100.12492	56	Other places	Sungai limau	Pariaman, Indonesia
+-0.62565	100.12153	8	Restaurant	Kue Menda	Jl. Jend. Sudirman No.44
+-0.62565	100.12159	33	Cafe	Kopi Dari Hati	Jl. Jend. Sudirman No.40
+-0.62565	100.12490	39	Cafe	Esteh Indonesia Kebun Pariaman	Jl. S.B. Alamsyah No.1
+-0.62566	100.12136	17	Restaurant	Ayok3nasisalawaroengbuncit	Jl. Sm Abidin, kel pasir, pasar pariaman
+-0.62567	100.11761	33	Bank	Kantor Pusat Bank BPR JKT-PRM	Pariaman
+-0.62567	100.11810	8	Government office	Lapangan Merdeka Kota Pariaman	Psr pariaman
+-0.62567	100.12267	7	Shop	Saiyo Elektronik	Jl. Jend. Sudirman
+-0.62567	100.12623	34	Other places	Minhajus Sunnah Sumbar	Pariaman, Jalan Pahlawan 4
+-0.62568	100.11732	27	Hospital	Praltek Dokter Idris	Pariaman
+-0.62569	100.11761	45	School	Sanggar Kegiatan Belajar Lubuk Begalung	JL. Komplek Lemdadika, Taman Mutiara Padang Besi
+-0.62569	100.12006	35	Restaurant	Restoran Ambosiko	Jl. Jend. Sudirman No.24
+-0.62570	100.11998	34	Shop	Nandiati Shoes	Pariaman
+-0.62571	100.11819	5	Shop	Agung Ponsel	Pus Mall, Jalan St. Syahril Depan Lapangan Merdeka Blok I-E
+-0.62571	100.12644	70	Other places	AMANAH Rental motor pariaman	Jl. Jend. Sudirman No.119
+-0.62572	100.12655	63	Other places	Panti Asuhan Sahabat Yatim Dhuafa	Jalan Sudirman
+-0.62575	100.13177	19	Cafe	Twinscoffee	jl. wolter Monginsidi, talago sarik, by pass bato, pariaman
+-0.62575	100.13177	20	Restaurant	LEU Mart Tugu Padati Jati Pariaman	Jl. Wolter Mongonsidi Simpang Jati Pariaman Tengah
+-0.62575	100.13177	39	Other places	Dinas perhubungan Padang Pariaman	Pariaman Tengah
+-0.62576	100.12181	7	Shop	Aifa Furniture	Jl. Jend. Sudirman No.83
+-0.62576	100.12347	5	Shop	Distro BNP Pariaman	Jl. Jend. Sudirman No.72
+-0.62577	100.11652	14	Shop	Rumah Sunat Razka	Jl. Tugu Perjuangan No.12
+-0.62577	100.12263	0	Car and motorbike	Dealer Honda Hayati	Jl. Jend. Sudirman Kelurahan No.64
+-0.62578	100.11667	35	School	Madrasah Tsanawiyah Negeri	Jl. Tugu Perjuangan No.184
+-0.62579	100.11667	8	School	SD Negeri 22	Jl. Tugu Perjuangan No.184
+-0.62579	100.12381	28	Restaurant	Ampera puncak raso	Pariaman
+-0.62583	100.11668	8	School	SD Negeri 10 Gadur	Jl. Tugu Perjuangan No.184
+-0.62583	100.11942	13	Government office	PT.PLN (Persero) ULP Pariaman	Jl. A . Yani No.1
+-0.62584	100.12332	12	Restaurant	Simpang Sianik Pariaman	jalan jenderal sudirman
+-0.62584	100.12428	40	Shop	Aci Gorden	Jl. Jend. Sudirman
+-0.62584	100.12537	28	Beauty and barber	Barber Shop Sikumbang	Jl. Jendral sudirman Jawi jawi 2 Depan kantor KAN V koto
+-0.62586	100.11671	14	School	SMA Negeri 1 Mutiara	Jalan Bandar Gadang, Tebing Bandar Gadang
+-0.62586	100.11692	9	School	SD Negeri 07 Koto Bisati S Sarik	Jalan Raya Bisati
+-0.62587	100.11826	23	Shop	Putz Mall Pariaman	Jalan ST Syahrier
+-0.62588	100.11816	6	Pharmacy	Harrys Farma Apotik	Jl. Bagindo Aziz Chan No.33
+-0.62588	100.11940	10	Shop	Toko Sepatu Victory	Jl. St . Syahrir
+-0.62589	100.11865	30	Mosque	Mushalla Muaro	Kampung Dobi, Pariaman Utara, Kp. Perak
+-0.62589	100.12438	53	Other places	Goodbeb	Pariaman
+-0.62590	100.11674	41	Shop	Sulaman Indah Mayang	Jalan Naras II
+-0.62591	100.11641	32	Shop	Eky Cell	Jl. Tugu Perjuangan No.45 No 12
+-0.62591	100.11673	38	School	Sekolah Pelayaran Per	JL. Simpang Tiga
+-0.62592	100.14825	8	Restaurant	Kopmil Konco Palankin	kopmil konco palankin
+-0.62594	100.14655	12	Shop	Toko Bks	Jl. Wolter Monginsidi
+-0.62595	100.11690	7	School	SMP Negeri 1 Kota Pariaman	Jalan M Syafei
+-0.62596	100.11689	10	School	SD Negeri 18 Sungai Limau	JL Dusun Balai Naras
+-0.62596	100.14679	6	Restaurant	Bofet Sate H.Hasan Basri Tobaik	Jl. Wolter Monginsidi
+-0.62599	100.15247	60	Other places	Cover Advertising	Jl. Imam Bonjol No.153
+-0.62600	100.11823	39	Hotel	Surya Penginapan	Jl. S.B. Alamsyah No.16
+-0.62600	100.11823	39	Minimarket	Air Anisa Depot	JL. Simaka Paraman
+-0.62600	100.16563	64	Other places	Ibu Sukses Bersama	Jalan M Rasyid 20
+-0.62601	100.11649	6	School	TK Negeri	Jalan Tugu Perjuangan 1945
+-0.62602	100.11584	6	Cafe	Waroeng Gandoriah	Komplek Wisata Gandoriah, Jl. Nasri Nasar
+-0.62603	100.11867	33	School	Madrasah Tsanawiyah Negeri Kepala Hilalang	JL. Simpang Balai
+-0.62603	100.14716	21	Beach	Pantai pariaman	Pariaman
+-0.62604	100.11897	18	Cafe	Kafe Tapi Tang Aieh	belakang Plaza Kamper
+-0.62604	100.11977	28	Shop	Grand Citra Swalayan	Pariaman, Sumatera Barat
+-0.62605	100.11964	5	Shop	Optik Madya	Simpang Tabuik, Jl. S.B. Alamsyah No.2B
+-0.62606	100.11848	21	Shop	Putz Mall Pariaman	Jalan ST Syahrier
+-0.62606	100.14748	59	Other places	BKS Laundry	Jl. Soekarno-hatta No.100
+-0.62608	100.14742	8	Shop	Grosir Piala Bakri Trophy	Jl. Imam Bonjol No.123-126
+-0.62609	100.15269	52	Other places	Solidaritas Ummat Peduli - SUP Peduli	Musholla Aisyiyah Bungo Tanjung Kota Pariaman
+-0.62610	100.11944	6	Bank	Bank Pembangunan Daerah Sumatera Barat	Jalan Jenderal Sudirman 25
+-0.62610	100.12045	7	Restaurant	Lapana Cafe Eatery	Jalan ST Nasaruddin No.3
+-0.62616	100.11771	67	Other places	Ide Usaha	Indonesia
+-0.62617	100.11890	6	Sport	Algis Fitness Centre	Lantai 3 Plaza
+-0.62618	100.11859	38	Pharmacy	Apotek Ratna	Jl. St . Syahrir
+-0.62621	100.11626	65	Other places	Perpustakaan Mr. H. Sutan Mohd. Rasjid	Jl. Tugu Perjuangan No.184
+-0.62621	100.11983	35	Restaurant	DKRIUK Fried Chicken - Simp. Tabuik, Pariaman	Jl. S.B. Alamsyah No.9
+-0.62621	100.11983	36	Restaurant	Mie Ayam Simp. Tabuik	Jalan A.Yani 12
+-0.62623	100.14719	35	Shop	Puput Aquarium	Jl. Imam Bonjol No.92
+-0.62625	100.16113	40	Other places	Lapangan Kodim Kota Pariaman	Pariaman
+-0.62627	100.11972	6	Restaurant	Bakmi Ayam Bangka	Jl. S.B. Alamsyah No.6
+-0.62627	100.15209	3	Mosque	Masjid Annur Zainul Kampuang Paneh	Jl. Imam Bonjol, Kampung Paneh, Desa
+-0.62628	100.11742	42	Bank	Bank Rakyat Indonesia	Jalan Raya Padang-Bukittinggi Psr Kandang
+-0.62631	100.14684	24	Park	Simpang Lapai	Grosir Piala Bakri Trophy, Jalan Imam Bonjol 123
+-0.62633	100.11875	36	Other places	Toko Zul Listrik Pariaman	Putz Mall Plaza, Jl. Syekh Moh. Jamil No.04
+-0.62634	100.11794	21	Government office	Dinas Penanaman Modal Pelayanan Terpadu Perindustrian	Jl. Jend. Sudirman
+-0.62640	100.11739	70	Travel	CV. APDA Tour Travel	JL Pasar Kurai Taji
+-0.62641	100.11785	18	Shop	Pariaman Optical	Jl. St . Syahrir
+-0.62645	100.11781	17	Government office	Pasar Pariaman - Kota PariamaN	Pariaman
+-0.62645	100.11858	8	Shop	Yan Elektronik	Jl. Syekh Moh. Jamil
+-0.62646	100.11795	33	Shop	toko kaset	Pasar
+-0.62646	100.11800	9	Shop	Toko Mas Garuda	Jl. Bagindo Aziz Chan No.1
+-0.62651	100.11797	8	Shop	Toko Buku Merdeka	Jl. Bagindo Aziz Chan
+-0.62651	100.12705	24	Mosque	Masjid Raya Air Pampan	Jl. Jend. Sudirman No.125A
+-0.62651	100.15911	56	Other places	Gardu Induk Pariaman	Pariaman
+-0.62653	100.11764	17	Restaurant	Pasar Rakyat Kota Pariaman	Jl. St . Syahrir No.Kelurahan
+-0.62653	100.12331	1	Restaurant	Ayam PATUIH Pariaman	Jl. DR. M Gg. Aru No.4
+-0.62653	100.13263	56	Beauty and barber	Rossy Salon	Jl. Jend. Sudirman No.219
+-0.62654	100.11803	43	Shop	RumahKardus	RK - RumahKardus
+-0.62655	100.11812	53	Other places	Sempoa Binta	Jl. Bagindo Aziz Chan No.33
+-0.62656	100.11800	10	Bank	BPR LPN	Jl. Bagindo Aziz Chan No.33
+-0.62661	100.11621	16	Beach	Pantai Gondoh Riah - Pariaman	Pasar Pariaman
+-0.62662	100.11636	35	Other places	Stasiun Pariaman	Pariaman
+-0.62665	100.11597	31	School	SPP Negeri Pariaman	JL. Toboh, Kampung Kandang
+-0.62666	100.11990	4	Hotel	HCP Home Stay	Jl. S.B. Alamsyah No.10
+-0.62671	100.16212	-11	Gas station	Spbu Toboh	Jl. Imam Bonjol No.53
+-0.62672	100.16562	16	Restaurant	Simp Jagung	Jalan M Rasyid 20
+-0.62673	100.16257	32	Government office	Kodim 0308 Padang Pariaman	Jl. Imam Bonjol Ds Toboh Malabah Kec No.55
+-0.62674	100.11590	36	Restaurant	Nasi Sek Pondok Salero Ibu Ina	Jalan Pantai Gandoriah
+-0.62674	100.16120	26	Mosque	Mesjid Al-Ikhlas	Pariaman
+-0.62674	100.16280	9	Government office	SAMSAT Padang Pariaman	Pariaman
+-0.62677	100.13271	33	Car and motorbike	Yal Bengkel Mobil Pergaulan	Jl. Jend. Sudirman No.224
+-0.62678	100.11777	5	School	Sekolah Usaha Perikanan Menengah Pariaman	Jalan Simpang Toboh V Koto Kampung Dalam Pasir Pariaman Teng
+-0.62679	100.16451	17	Mosque	Mesjid Raya Katimbung Paguh Dalam	Pariaman
+-0.62680	100.15517	14	Shop	TB. Jasa Bukit	Jalan Soekarno Hatta 169
+-0.62683	100.13322	35	Shop	khadijah_muslimstoree	Jalan Imam Bonjol 1
+-0.62683	100.14631	5	Shop	Matrix Cellular	Jl. Imam Bonjol No.84
+-0.62684	100.11671	34	School	Modevak Karyawati	JL. Sutan Syahrir, No. 115 A, Kel. Pasir Kec. Pariaman Tenga
+-0.62690	100.16129	35	Shop	BB Phonsel	Jl. Imam Bonjol
+-0.62693	100.16410	9	Restaurant	Putri Siaga Poultry Shop	Jl. Imam Bonjol Kurai Taji
+-0.62694	100.14615	5	Restaurant	Feny Cafe	Jalan Imam Bonjol
+-0.62699	100.14561	5	Restaurant	Rumah Makan Pondok Lasuang	Jl. Imam Bonjol
+-0.62699	100.16189	33	Restaurant	RM Restu Bundo	Pariaman
+-0.62700	100.13351	2	Government office	DLHPKPP Padang Pariaman	Parit Malintang
+-0.62701	100.16087	35	Shop	RR Cell	Jl. Imam Bonjol
+-0.62703	100.11817	7	Restaurant	Paris Jaya	Jl. Bagindo Aziz Chan No.33
+-0.62703	100.16465	72	Car and motorbike	Toyota auto 2000	simpang jagung
+-0.62703	100.16470	64	Other places	Ibu Sukses Bersama	Jalan M Rasyid 20
+-0.62704	100.11818	9	Bank	Koperasi SPPN Pariaman	Jl. Bagindo Aziz Chan No.33
+-0.62706	100.12341	35	Hotel	Wisma Esra	JL. Dr. M Gg. Aru No.14
+-0.62708	100.11877	42	Shop	F2F Uci Jilbab	Jl. Bagindo Aziz Chan Pasar No.21
+-0.62708	100.13306	68	Other places	Taratak	Jl. M. Yamin
+-0.62708	100.16483	38	Other places	PT. Griya Kenzata Utama	Jalan Zaini No.13A Simpang Kurai Taji, Pariaman Selatan
+-0.62708	100.16488	54	Other places	PT. Karya Tata Bakrie	Jalan Zaini No.13A, Desa Simpang Kurai Taji, Kec. Pariaman S
+-0.62710	100.15986	14	Shop	Optik R3	Jl. Soekarno-hatta No.Kel
+-0.62710	100.16108	66	Beauty and barber	Segeh Yeah	Jl. Soekarno-hatta
+-0.62710	100.16481	50	Other places	Kantor Hukum YUDISTIRA KOMARA, SH &ASSOCIATES	Jl. Zaini Kuraitaji - Lubuk Alung No.15
+-0.62710	100.16557	35	Other places	Jasa Grafika	Jln. A Yani Kp. Cino Pariaman Tengah
+-0.62712	100.13440	29	Government office	Kantor Kejaksaan Negeri Pariaman	Jalan Imam Bonjol Cimparuh Pariaman Tengah
+-0.62714	100.13338	9	Restaurant	Pempek Palembang Rendy	Jl. Imam Bonjol No.Kel
+-0.62718	100.16045	55	Other places	Yandri Cell	Jalan Imam Bonjol
+-0.62719	100.15961	33	Government office	Desa Toboh Palabah	Jl. Soekarno-Hatta Desa Toboh Palabah Kecamatan Pariaman Sel
+-0.62719	100.15961	72	Other places	Home Therapy massage & Reflexology Avicenna	Jl. Imam Bonjol Toboh Palabah
+-0.62720	100.11633	31	Mosque	Masjid Raya Nurul Bahari	Kelurahan
+-0.62722	100.13323	40	Restaurant	Hanif juice	Jalan Imam bonjol simpang gelombang pariaman
+-0.62724	100.13326	35	Other places	Alai Gelombang, Pariaman Tengah, Pariaman	alai galombang dekat kantor pengadilan
+-0.62728	100.11825	33	Restaurant	RM. Mintuo Baru	Jl. Bagindo Aziz Chan No.31
+-0.62728	100.14558	45	Cafe	Teras Rumah	Jl. Imam Bonjol No.117
+-0.62730	100.13225	45	Hotel	Bestary-Property	alai gelombang
+-0.62730	100.13327	30	Beauty and barber	Rus Salon and Spa	Jl. Imam Bonjol
+-0.62732	100.13366	20	Beach	Pariaman city	pariaman
+-0.62735	100.11899	42	Restaurant	Ladu Arai Pinang Bunda	Jl. Syekh Moh. Jamil
+-0.62736	100.16646	20	Restaurant	Rumah Makan "TUKA Salero"	jln syehburhanuddin pantai Taluk-Karan Kota Pariaman
+-0.62741	100.11810	33	Shop	Toko Mas Sumatera	Jl. Bagindo Aziz Chan No.20
+-0.62742	100.11819	5	Sport	Kamper's Club Herbalife	Jl. Bagindo Aziz Chan Kelurahan No.28 D
+-0.62742	100.11835	32	Other places	Kampung Halaman Nan Tacinto (Padang Bungo Gadur)	Nan Sabaris
+-0.62742	100.15776	16	Restaurant	Los KMS	Jl. Imam Bonjol
+-0.62742	100.16594	53	Other places	Achane Tailor	Jalan. Zaini.85A dsn.Surau batu Ds.Simpang
+-0.62745	100.15748	21	Cafe	Sate NW	Jl. Imam Bonjol No.Kel
+-0.62746	100.12344	39	Restaurant	Restoran Daun Pisang	Jalan Gugu
+-0.62747	100.14526	34	Restaurant	Sate London	Jl. Imam Bonjol
+-0.62748	100.12340	7	Restaurant	RUMAH MAKAN AIR Tanang	Jl. Nan Tongga, Masjid Al Ikhlas, Pauh Timur, Kotomandakek
+-0.62754	100.11746	46	Shop	Syarez Cell	Jalan Ir. Jamaluddin No.4
+-0.62756	100.13211	29	Restaurant	Gulai Kambing One 2 Pariaman	Pariaman
+-0.62758	100.11751	15	Government office	Kelurahan Pasir	Pariaman
+-0.62759	100.11793	17	Restaurant	Ayok3nasisalawaroengbuncit	Jl. Sm Abidin, kel pasir, pasar pariaman
+-0.62759	100.16630	0	Restaurant	RM Sambalado Pariaman	Simpang South Pariaman
+-0.62760	100.12138	59	Other places	Kantor Lingkungan Hidup	JL Raya
+-0.62762	100.11576	31	Hotel	Wisata Bahari Pariaman	Pariaman
+-0.62764	100.11568	19	Beach	Pariaman Beach	Gandoriah Area
+-0.62770	100.11832	22	Restaurant	Bakso Malang Amerta	Jalan Bagindo Aziz Chan 4
+-0.62773	100.11631	33	Cafe	Lapau Af Brimob	Pariaman
+-0.62776	100.12362	21	School	Alfa Education Center	Jl. RM. Jamil No.23
+-0.62780	100.11863	47	School	Lembaga Pendidikan dan Pelatihan Komputer	Jl. Bagindo Aziz Chan No.33
+-0.62781	100.12045	34	Mosque	Masjid Darul Ma'arif Tapi Aia	Pariaman
+-0.62781	100.13393	7	Restaurant	Warung Mak Cik Tomyam	Jl. Imam Bonjol
+-0.62784	100.11668	9	Restaurant	Nasi Sala Ayang	Jl. SM. Abidin
+-0.62787	100.14423	52	Other places	Ajo Rimbo	Ajo Rimbo Jalan Imam Bonjol Cimparuah Kota Pariaman Sumatera
+-0.62788	100.11614	72	Travel	PT Anak Nagari Berkarya	Jalan Nasir Jl. Nasri Nasar No.9
+-0.62791	100.11848	18	Government office	Desa Pauh Kurai Taji	Jalan Bagindo Tulabiah
+-0.62795	100.13607	39	Other places	Polres Pariaman	Jalan Imam Bonjol 37 Pariaman
+-0.62799	100.13511	68	Other places	Bestary Property	Bestary Property, Alai Gelombang. Kec. Pariaman Tengah
+-0.62804	100.13486	36	Restaurant	Empat Saudara	Jl. Imam Bonjol No.Kel
+-0.62805	100.13560	39	Beauty and barber	Salon Ova Beauty	Jalan Imam Bonjol
+-0.62811	100.13116	1	Shop	Braderr Store	Jl. Chairil Anwar No.Kel
+-0.62812	100.13567	57	Travel	Athirah Tabuik Wisata	Alai Gelombang Central Pariaman
+-0.62812	100.14368	62	Other places	shabirah advertising	Jalan Imam Bonjol 15
+-0.62813	100.13544	58	Other places	Deki Zawendri	Jalan Imam Bonjol 23
+-0.62816	100.11785	51	Other places	Kedai Harri	Jl.Ir.Jamaluddin No.16
+-0.62818	100.13107	27	Shop	Azka Shop	Jl. M. Yamin No.20A
+-0.62818	100.13953	26	Hotel	Kompleks Perumahan Menara Bumi Asri	Pariaman
+-0.62819	100.13968	9	Cafe	Apulat Cafe	Jalan Imam Bonjol
+-0.62820	100.14356	26	Hospital	Puskesmas Air Santok	Jalan MH Thamrin Cimparuh Pariaman Tengah
+-0.62824	100.11890	16	Mosque	Mesjid Raya Kota Pariaman (Surau Pasa)	Pariaman
+-0.62825	100.13094	26	Restaurant	Aneka Buah AK	Jalan Moh Yamin
+-0.62825	100.13094	26	Restaurant	Aneka Kue Kampung	Jalan Moh Yamin
+-0.62829	100.16685	27	Restaurant	J Co Donuts	Basko Mall
+-0.62829	100.16685	38	Cafe	Suasso Restaurant	Hotel Pangeran Beach, Jalan Ir H Juanda 79
+-0.62832	100.13160	18	Mosque	Mesjid Taqwa Taratak	Taratak
+-0.62832	100.13560	50	Other places	Santaya Pariaman	Jl. Imam Bonjol Kelurahan No.26
+-0.62832	100.16719	9	Shop	Alven Listrik	Pariaman
+-0.62835	100.11680	41	Restaurant	Rumah Makan Takana Juo	Pasar Jl. SM. Abidin No.100
+-0.62836	100.16682	8	Sport	Musa Gym	Jl. Zaini
+-0.62840	100.12111	46	Other places	Bimbel ALFA Education Centre	Jl. S.B. Alamsyah
+-0.62841	100.14336	48	Sport	Jne Pariaman	Pariaman
+-0.62843	100.13509	0	Government office	Pengadilan Negeri Pariaman	Jalan Imam Bonjol 26
+-0.62845	100.13931	29	Other places	Klinik Dokter ENGGA Spogk	Jl. Imam Bonjol, Cimparuh Kota Pariaman
+-0.62848	100.13713	7	Restaurant	RM Uncu Jamaan	Jl. Imam Bonjol
+-0.62849	100.11880	10	Cafe	Warkop Fandos	Jl. Bagindo Aziz Chan No.61
+-0.62850	100.13687	2	Cafe	Delicious Coffee Roastery	Jl. Imam Bonjol No.34
+-0.62855	100.13925	19	Restaurant	Kepiting Nampar Pariaman	Jalan imam bonjol
+-0.62859	100.13056	37	Restaurant	Warung Pical Mak Ana	Jl. M. Yamin No.16
+-0.62862	100.16713	8	Restaurant	RM Baiyo Iyo	Jl. Zaini
+-0.62864	100.13148	32	Government office	Kantor Lurah Taratak	Jl. Abdul Muis No.24
+-0.62866	100.17045	20	Restaurant	Warung Bunda Desi	Jl. Moh. Rasyid tulabiah
+-0.62867	100.13990	28	Other places	Aroza Creative	Komplek LBH Angso Duo, Jl. Imam Bonjol No.38
+-0.62868	100.11938	9	Shop	Toko Oleh-oleh Rumah Tabuik	Jalan Syekh M Jamil 3
+-0.62871	100.13029	14	Restaurant	Bakso piak ancak	Jalan M. Yamin
+-0.62872	100.11720	31	Restaurant	Warung Nasi Sala Lauak Elli	Pasar Jl. SM. Abidin No.78
+-0.62872	100.11938	9	Restaurant	Soto Incim Yanti	Jl. Syekh Moh. Jamil No.46
+-0.62872	100.14384	32	Other places	Berkah Farm	Cimparuh, Jl. Imam Bonjol Gang Mesjid Raya
+-0.62874	100.14030	39	Restaurant	Yusacakes	Cimparuh Central Pariaman
+-0.62876	100.18510	11	Restaurant	Pagoda City	Padang Pariaman
+-0.62878	100.13513	52	Other places	Doka Pariaman Residence Group	Jalan Imam Bonjol 26
+-0.62881	100.13940	58	Travel	Hasanah Tour & Ukhuwah Group Pariaman	Jalan Imam Bonjol 38
+-0.62882	100.14228	18	Sport	Matahari Fitness Cimparuah	Cimparuah
+-0.62882	100.16685	9	Government office	DPPKB Kabupaten Padang Pariaman	Pariaman
+-0.62885	100.13947	9	Government office	Media Center Kominfo Kota Pariaman	Pariaman
+-0.62885	100.14294	2	Government office	Polres Pariaman	Jalan Imam Bonjol 37
+-0.62885	100.17119	24	Restaurant	Sal Catering	Pauh Kurai Taji
+-0.62886	100.12144	43	Shop	Rina Penginapan	Jalan Jenderal Ahmad Yani 15
+-0.62889	100.11881	35	Cafe	Warkop Bak Uwo	Jl. Bagindo Aziz Chan No.56
+-0.62892	100.11614	55	Travel	Pulau Angso Duo Pariaman	Pariaman
+-0.62892	100.14269	32	Car and motorbike	R16 Motor	Jl. Imam Bonjol No.44
+-0.62893	100.12610	16	Hospital	Balad Medical Centre	Jl. Dr. Soeharjo No.24
+-0.62893	100.16782	1	Government office	UPTD Puskesmas Marunggi	Jl.puti bungsu desa Marunggi Kec.pariaman Selatan Kota Paria
+-0.62896	100.13897	8	Government office	Kantor Balai Kota Pariaman	Jln. Imam Bonjol
+-0.62898	100.12971	8	Restaurant	Katupek Malam Iril Bonta	Jl. M. Yamin
+-0.62898	100.14161	31	Hospital	Klinik Kasih Ibu	Cimparuh Central Pariaman
+-0.62900	100.13838	18	Government office	Badan Keuangan Daerah Kota Pariaman	Cimparuh Central Pariaman
+-0.62900	100.13888	25	Government office	PPID Kota Pariaman	Pariaman
+-0.62900	100.14232	50	Beauty and barber	Ella's Salon and Boutique	Jl. Imam Bonjol
+-0.62900	100.16788	56	Other places	Dr. Apriyani Dewi	Pariaman
+-0.62901	100.11726	5	Restaurant	Rm Pondok Barasok	Jl. SM. Abidin
+-0.62901	100.13158	13	Hospital	RS Aisyiyah Pariaman	Jalan Abdul Muis 50
+-0.62902	100.14033	14	Restaurant	Cafe Helfitsya Ajotrans Minangkabau	Jalan Imam Bonjol
+-0.62902	100.16771	37	Shop	Toko Asia	Jl. Zaini
+-0.62904	100.13150	4	Hospital	Rumah Sakit Aisyiyah Taratak Pariaman	Kelurahan Taratak Kota Pariaman
+-0.62904	100.14041	27	Beauty and barber	Mr. Cebe Barbershop	Jl. Imam Bonjol
+-0.62907	100.14034	32	Other places	Kids Corner Pariaman	Jl. Lareh Moh. Ali
+-0.62908	100.13851	16	Government office	BAPPEDA Kota Pariaman	Jl. lmam Bonjol No.44, Pariaman Tengah, Kota Pariaman, Sumat
+-0.62911	100.16809	51	Other places	Rahmat Setiaji SH. Mkn	Pauh Kurai Taji, South Pariaman
+-0.62913	100.13877	13	Government office	Balaikota Pariaman	Pariaman
+-0.62915	100.12896	34	Cafe	Nasi Goreng Kp	Taratak Central Pariaman
+-0.62919	100.11697	13	Park	ASEAN Youth Park	Jalan Sm Abidin 60
+-0.62919	100.12222	20	Clinic	Dr Robert	Jl. S.B. Alamsyah
+-0.62921	100.12521	23	School	Sekolah Dasar Negeri 17 Kampung Baru	Pariaman
+-0.62922	100.12691	27	Government office	Dinas Peternakan dan Kesehatan Hewan	Jl. Dr. Soeharjo No.12
+-0.62924	100.12164	29	Other places	Karin Gorden	Jl. S.B. Alamsyah No.49
+-0.62926	100.11971	15	Government office	Kampung KB Kelurahan Kampung Perak	Jalan Syech M Jamil
+-0.62927	100.12656	24	Government office	Kantor satpol PP dan damkar pariaman	Jl. Dr. Soeharjo
+-0.62941	100.11938	17	Cafe	Pondok Rumbio Kubel	sp Kubel, Jl. Bagindo Aziz Chan No.80
+-0.62941	100.12562	20	Pharmacy	Instalasi Farmasi RSUD Pariaman	Jl. Dr.M.D Jamil
+-0.62944	100.12162	61	Other places	Kantor Notaris PPAT Rina Meilani	Jl. S.B. Alamsyah No.46A
+-0.62944	100.12808	4	Restaurant	Tamally Ko cafe n resto	Jl. Mawar No.11
+-0.62945	100.12161	0	Hotel	Hotel Shafira Pariaman Syariah	Jl. S.B. Alamsyah No.46C No 46 C
+-0.62946	100.12161	18	Restaurant	Sambel Cobek	Jl. S.B. Alamsyah No.46
+-0.62947	100.11913	8	Cafe	Kopi Dent	Jl. Bagindo Aziz Chan No.39
+-0.62947	100.11916	1	Government office	Bawaslu Pariaman	Jalan Bagindo Aziz Chan 84
+-0.62951	100.12156	30	Travel	Qiblatour	Jl. S.B. Alamsyah No.46C
+-0.62951	100.12635	38	Hotel	Kos Daat pariaman	Jalan P. Tandean No.4A
+-0.62952	100.12154	51	Travel	Samosha Holiday	Jalan Sb Alamsyah 46
+-0.62962	100.11987	7	Restaurant	Ladu arai pinang ETIOLA	Jl. Syekh Moh. Jamil No.59
+-0.62962	100.12180	20	School	TK Negeri Pembina	Pariaman
+-0.62965	100.12858	13	Hospital	Tin Iskandar Medical	Kampung Baru Central Pariaman
+-0.62966	100.16872	4	Government office	Kantor Camat Pariaman Selatan	Jl. Zaini No.1
+-0.62968	100.11744	23	Restaurant	Nasi Sek Gubuk Salero	Jl. SM. Abidin No.60-C
+-0.62972	100.12709	4	Government office	Dinas Kependudukan dan Pencatatan Sipil Kabupaten Padang Pariaman	Jl. Dr. Soehardjo No.7, Kampung Baru, Pariaman Tengah
+-0.62974	100.12724	6	Government office	Kantor Capil Padang Pariaman	Pariaman
+-0.62983	100.17043	13	Restaurant	CV Sal catering	Pauh Kurai Taji
+-0.62984	100.12708	14	Government office	Corpworking Space Dukcapil Padang Pariaman	Jalan DR. Soehardjo No. 7 Kampung Baru Kecamatan Pariaman Te
+-0.62985	100.12526	39	Hospital	Bangsal Jantung Kelas III B	Jl. Prof. H. M. Yamin No.5
+-0.62989	100.11802	33	Restaurant	Nasi SEK Bang Kamil	Jl. Nasri Nasar
+-0.62989	100.13271	10	Shop	Syam Cctv Pariaman	Jl. Abdul Muis
+-0.62993	100.12594	32	Other places	Andalas Fhoto Copy	Jl. Dr.M.D Jamil No.51
+-0.62994	100.11985	20	Restaurant	Pecel Lele & Ayam Kremes Teh Heny	Pariaman
+-0.62996	100.16962	10	Bank	Pt. Bpr La Mangau Sejahtera	Jl. H. Zaini., No. 28, Kuraitaji
+-0.62998	100.16937	6	Shop	Harapan Muda Zul	Balai Kurai Taji South Pariaman
+-0.63001	100.11961	31	Cafe	Helmi Luwak Kafe	jalan Bgd Aziz Jl. Bagindo Aziz Chan No.76
+-0.63001	100.16949	49	Other places	Mandiri cellular	Jl. Zaini
+-0.63002	100.12855	10	School	SMA Negeri 1 Pariaman	Jl. Prof. M Yamin SH No.38
+-0.63003	100.12911	53	Other places	Haji dan Umroh Risalah Madina Pariaman	perumahan griya Harapan blok i no 1 Desa Padang Birik Birik
+-0.63003	100.13276	14	Government office	Kantor Lurah Taratak	Jalan Abdul Muis 31
+-0.63010	100.12680	33	Other places	Klinik Pratama Fanisa	Jl. Kapten Pierre Tendean No.4
+-0.63014	100.11774	24	Cafe	Kafe Pasco	Jalan R A Kartini 1
+-0.63014	100.12796	26	School	TK Kartika-59	Kampung Baru, Central Pariaman
+-0.63016	100.11977	42	Travel	Ranah Minang Holiday	Jalan Bagindo Aziz Chan 84
+-0.63018	100.12609	26	Other places	SMP Negeri 2 Pariaman	Jl. Dr.M.D Jamil No.7A
+-0.63022	100.16844	31	Other places	Puskesmas Kurai Taji	Jl. Zaini
+-0.63026	100.16972	12	Bank	Bank BRI UNIT Kurai Taji	Pariaman
+-0.63028	100.11784	31	Cafe	Espresso Beach Cafe	Jl. SM. Abidin No.61b
+-0.63028	100.12531	27	Hospital	Bangsal Indera (Mata, THT, Kulit dan Kelamin)	Jalan M yamin
+-0.63044	100.11887	30	Restaurant	Kipang Kacang H. Daud	Jalan SM.Abidin No.48 Kelurahan Pasir, Jl. SM. Abidin No.48
+-0.63044	100.12721	34	Shop	Miky Valencya	Jl. M. Yamin
+-0.63044	100.16998	8	Restaurant	Katupek Gulai Tunjang One	Simpang Basoka Jl. Zaini
+-0.63047	100.12740	26	Restaurant	D'besto Pariaman	Jl. M. Yamin
+-0.63049	100.12754	5	Shop	IIK Cell	Jl. H. Agus Salim
+-0.63050	100.11880	8	Sport	Toko Amin Pancing	Pasir, Jl. SM. Abidin No.42.A
+-0.63054	100.17014	35	Minimarket	Basoka Mart	Jl. Zaini
+-0.63056	100.12025	6	Cafe	zoomfoodrink	Jl. Bagindo Aziz Chan No.104
+-0.63057	100.14003	46	Mosque	Masjid Raya Kampung Baru Pariaman	Pariaman
+-0.63058	100.12988	40	Other places	Inspektorat Kota Pariaman	Pariaman
+-0.63060	100.12576	14	Health	Ruang Hemodialisa RSUD pariaman	Jalan Dr.M.D Jamil 7
+-0.63061	100.12872	41	School	Akademi Perpajakan Ypkm	Jl. Arif Rahman Hakim No.6
+-0.63062	100.17029	11	Shop	Mus Listrik	Jl. Zaini
+-0.63072	100.12562	52	Other places	Pt.Bumi Serambi Makkah Umroh & Haji Plus	Pariaman, Jalan Pahlawan 4
+-0.63073	100.12589	43	Other places	Laboratorium RSUD Pariaman	Jalan M Yamin 5
+-0.63074	100.14364	16	Mosque	Surau Ketek Subarang	Pariaman
+-0.63077	100.12082	43	Shop	Sinar Jaya Toko	Jalan Bagindo Azizchan 16
+-0.63080	100.11938	52	Other places	Kedai BP Sehati	Pariaman
+-0.63082	100.12794	15	School	stitsb_pariaman	Jalan Agus Salim 7
+-0.63084	100.11829	49	Travel	wisatapulausumbar.com	Pantai Cermin, Jln Nasri Nasar
+-0.63086	100.12788	50	Travel	Wisata Bahari Kota Pariaman	Jalan Haji Agus Salim 30
+-0.63089	100.17041	35	Clinic	Praktek Dokter Gigi Drg. H. Maswir Koto	Jl. Samaun Bakri
+-0.63090	100.12664	1	Pharmacy	Apotek Makmur Mandiri	Jl. M. Yamin SH No.36
+-0.63097	100.12656	43	Shop	Toko Uni Leni	Jl. M. Yamin No.18
+-0.63099	100.12589	6	Hospital	RSUD Pariaman	Jalan Prof. Yamin SH No. 5
+-0.63102	100.12066	10	Restaurant	Piaman's Kitchen	Jl. Bagindo Aziz Chan No.111
+-0.63103	100.14483	29	School	SD Negeri 16 Cimparuh	Pariaman
+-0.63106	100.11937	56	Other places	Gabuo. CV	Jl. Bagindo Aziz Chan No.110
+-0.63114	100.12626	16	Minimarket	Al Fauzan	Jl. M. Yamin SH No.36
+-0.63118	100.12757	24	Mosque	Masjid Raya Kampung Baru	Pariaman
+-0.63119	100.13016	22	School	TK Negeri Pembina	Pariaman
+-0.63119	100.19669	35	School	SDN 12 Nan Sabaris	Unnamed Road
+-0.63126	100.12722	17	Mosque	Mesjid Kampung Baru	Pariaman
+-0.63129	100.13518	4	Shop	RA cell & Travel	jln zaini no.088
+-0.63144	100.11853	33	Other places	Taman Anas Malik	Jl. SM. Abidin
+-0.63160	100.17042	8	Shop	R&N Cell	Jl. Samaun Bakri
+-0.63164	100.12824	16	School	Sekolah Tinggi Ilmu Tarbiyah Sumatera Barat	Jalan Haji Agus Salim 3
+-0.63165	100.11904	7	Restaurant	DAPUR 86	Depan Taman Anas Malik, Jl Nasi, Jl. Nasri Nasar
+-0.63168	100.12767	30	School	SMA Manunggal Bakti	Pariaman
+-0.63170	100.12569	65	Beauty and barber	Evi Salon	Pariaman
+-0.63174	100.12582	70	Other places	juragan bubur	Jalan M Yamin 23
+-0.63186	100.12837	29	School	Syekh Burhanuddin STIT Pariaman	Jl. H. Agus Salim No.6
+-0.63190	100.12514	69	Other places	Dawan Pudding	Jalan M Yamin 10
+-0.63191	100.16934	12	Mosque	Masjid Kurai Taji	Pariaman
+-0.63193	100.16953	22	Mosque	Masjid Sejarah Muhammadiyah	Desa Bl. Kurai Taji, Pariaman Selatan
+-0.63197	100.12457	14	Restaurant	Bofet Bakso Mie Ayam Mas Nur	Jl. M. Yamin
+-0.63203	100.17028	25	Restaurant	Rumah Makan "TUKA Salero"	jln syehburhanuddin pantai Taluk-Karan Kota Pariaman
+-0.63210	100.12181	3	Hotel	Penginapan Kayu Manih	Jl. Bagindo Aziz Chan No.135
+-0.63219	100.17033	15	Cafe	Los Lambuang Balai Kurai Taji	Jl. Samaun Bakri No.45
+-0.63222	100.17046	18	Restaurant	Kurai Taji.los Lambung	Pariaman
+-0.63224	100.12433	7	Restaurant	Lotek Ayang	Jl. M. Yamin
+-0.63227	100.11945	21	Restaurant	Warung Nasi Sala Incim Susi	Pariaman
+-0.63232	100.17020	36	Shop	Los lam	Jl. Samaun Bakri No.45
+-0.63243	100.12408	25	Cafe	Saraso cafe	Jl. M. Yamin No.8
+-0.63245	100.16942	56	Other places	Pos Portal kereta api Kurai Taji	Pariaman
+-0.63246	100.11967	18	Cafe	Cafe Lisa	Jl. SM. Abidin No.23
+-0.63247	100.11950	27	Hotel	Fani Homestay	Jalan Nasri Nasar, Kelurahan Lohong
+-0.63247	100.12650	6	Government office	Satpol PP Pariaman	Kampung Baru Central Pariaman
+-0.63250	100.16954	19	Mosque	Surau Apa Darul 'Ulum	Jl. Samaun Bakri
+-0.63254	100.12391	11	Shop	Wangdi Store	Jl. M. Yamin No.8
+-0.63254	100.12836	29	Market	Nagari Kampuang Galapuang Ulakan	Kampuang aru
+-0.63254	100.13165	7	Government office	Kantor Kelurahan Jalan Kereta Api	Jl. Guru Jalaluddin
+-0.63260	100.17563	11	Restaurant	Pagoda City	Padang Pariaman
+-0.63262	100.17046	20	Restaurant	Katupek Gulai Tunjang	Kurai Taji Pariaman
+-0.63269	100.12904	13	School	Rumah ku	Jl. H. Agus Salim No.20
+-0.63274	100.17104	21	Shop	Ummy Flower	Jl. H. Rasuna Said No.29
+-0.63274	100.17171	46	Other places	Lapangan Merdeka	Kampung Perak Central Pariaman
+-0.63282	100.12353	14	Restaurant	Tongkopi Apaktu	Jalan M Yamin 5
+-0.63284	100.12050	26	Hotel	Fani Beach Home Stay	Jl. SM. Abidin No.11
+-0.63288	100.16961	11	School	TK Aisyiyah Kuraitaji	Jl. Samaun Bakri
+-0.63292	100.12337	41	Cafe	Tong Kopi	Pariaman
+-0.63296	100.17023	31	Other places	Stasiun Kereta Api Kurai Taji	Kurai Tadji
+-0.63297	100.17204	29	Restaurant	Pecel Lele dan Pecel Ayam Uncu	Jl. Zaini
+-0.63298	100.12833	38	School	SD Negeri 29 Kampung Baru	JL Kyai Haji Agus Salim No.1
+-0.63300	100.12013	37	Travel	Blue Ocean Tour Organizer	Jl Nasri No.nasar
+-0.63305	100.13405	4	Hospital	Rumah Sakit Aisyiyah Taratak Pariaman	Kelurahan Taratak Kota Pariaman
+-0.63305	100.16982	56	Other places	Iqbalphotography	Pasar kurai taji.. Kota pariaman
+-0.63310	100.12830	20	School	SDN 19 Kampung Baru	Jalan H Agussalim
+-0.63323	100.12282	37	Shop	Toko Berkah Herbal	Jl. Patimura No.7
+-0.63330	100.12697	55	Other places	Milenial Studio	Jalan Sam Ratulangi 1
+-0.63333	100.13299	20	Cafe	Padang Masyar	AKHIRAT
+-0.63333	100.13299	28	Beauty and barber	Yuen Home Beauty - Enda Yuen	Simpang Malai Sungai Geringging
+-0.63334	100.13300	29	Cafe	Warung Kopi Robert | Pariaman	Palak Aji, Korong Durian Gadang, Nagari Sikucua Tengah, Kec
+-0.63344	100.13129	23	School	Slb Negeri Kota Pariaman	Pariaman
+-0.63344	100.16759	15	School	MTs Muhammadiyah Kuraitaji	Pariaman
+-0.63345	100.13276	13	Beach	Pantai Talao Pauah Pariaman	Pariaman
+-0.63345	100.13276	16	Cafe	Cafe anugrah sop ice cream	Jln.mangon sidi , Pariaman...samping SPBU Jati
+-0.63345	100.13276	18	Government office	Desa Sikabu Kec. Pariaman Selatan	Desa Sikabu Pariaman Selatan
+-0.63345	100.13276	20	Beach	Pariaman city	pariaman
+-0.63345	100.13276	26	Government office	Padang Karambie	Jln.Padang Karambie - Koto Pauh 1 Km Sungai Limau
+-0.63345	100.13276	26	Restaurant	Warung Galau Simpang Akper Ampalu Pariaman	Ampalu Pariaman, Indonesia
+-0.63345	100.13276	26	Shop	ZM Cellular - Durian Gadang	Durian Gadang, Korong Durian Dangka, Kenagarian Sikucur, Kec
+-0.63345	100.13276	27	School	Pondok Pesantren Luhur Syech Balinduang-Aminullah	Kuku Alang Korong Sibaruas Nagari Pilubang Kec.Sei Limau KAB
+-0.63345	100.13276	27	Shop	Toko Kitab Darul 'Ulum	Simp. 4 Pauah Kamba
+-0.63345	100.13276	28	Government office	Kantor Wali Nagari Sikucur Barat	Sikucur Kenagarian Sikucua Utara Kec V Koto Kp Dalam Kab Pad
+-0.63345	100.13276	28	Mosque	Sughau Gadang Kotobaghu	Kampuang Panyalai Kotobaghu Padangsago
+-0.63345	100.13276	31	Other places	Sma n 1 batang anai	Jalan Dwi Warna No. 59 Pasar Usang
+-0.63345	100.13276	31	Travel	MULYA Travel	DEPAN KANTOR NAGARI LIMPATO SUNGAI SARIAK
+-0.63345	100.13276	36	Other places	Kantor Dinas Sosial Pariaman	Pariaman
+-0.63345	100.13276	42	Other places	Smp marunggi	Olo Sunur
+-0.63345	100.13276	44	Other places	Kipang Lakuak Sikabu	Kipang Lakuak Sikabu, Jalan Raya Malai Nagari, Malai III Kot
+-0.63345	100.13276	45	Other places	Faiha Ponsel - 3F cell	jln raya padang - bukittinggi km50,simpang lubuk bonta - kep
+-0.63345	100.13276	45	Other places	PKPU KK Pariaman	Jalan Sb Alamsyah 32B
+-0.63345	100.13276	48	Other places	Haifa'kreatif bordir	Jl tuanku nan renceh blok no 35
+-0.63345	100.13276	48	Travel	PT RINDU Baitullah Cab. Kota Pariaman	Jl. Tongkol (Naras III) Kec. Pariaman Utara
+-0.63345	100.13276	50	Car and motorbike	Abadi Auto Service	Jalan Lintas Padang - Bukittinggi, Nagari Tanjung Aur, Kec
+-0.63345	100.13276	52	Other places	Man motor	KAYUTANAM
+-0.63345	100.13276	52	Other places	Takana JAYA	SIMPANG LAPAI, CIMPARUAH KOTA PARIAMAN
+-0.63345	100.13276	52	Travel	Samudera Bahari	Pariaman
+-0.63345	100.13276	54	Other places	Sulaman Karya Frima - Pelaminan Minang	jl. Siti manggopoh, Nareh hilie
+-0.63348	100.16746	12	Cafe	Balai kuraitaji	pasar kurai taji
+-0.63359	100.12751	2	School	SMK Negeri 2 Pariaman	Jl. Sam Ratulangi No.11
+-0.63360	100.12966	8	School	PAUD SIMUNGIL Tersenyum	Jl. H. Agus Salim No.60
+-0.63371	100.16959	59	Other places	Azratech	Jl. Samaun Bakri
+-0.63371	100.17393	58	Other places	Jembatan Kurai Taji	Jl. Zaini
+-0.63378	100.12984	43	Cafe	Nadine Shop	Jl. H. Agus Salim No.Kel
+-0.63379	100.12068	18	Restaurant	pondok nasi nyanyak	pantai cermin
+-0.63387	100.16727	59	Other places	Panti Asuhan Yatim Miskin Muhammadiyah Kurai Taji	Jl. Puti Andam Dewi
+-0.63388	100.16936	31	Cafe	Cafee Ajo Kurin	Pariaman
+-0.63401	100.12330	56	Other places	Browniez59	Jalan Syekh Burhanuddin 59
+-0.63401	100.13824	34	Travel	Pulau Angso Duo	Pariaman
+-0.63401	100.13824	53	Other places	Kantor advokat Laberqi pamitama	Pariaman
+-0.63410	100.13351	37	Cafe	Warkop Milenial Pariaman	Jl. Guru Jalaluddin No.Rt III
+-0.63416	100.13550	1	School	SDIT Mutiara	Jln Abdul Muis, Kelurahan Jalan Kereta Api \n
+-0.63427	100.12110	26	Cafe	Baratie Beach Cafe	Jl. SM. Abidin No.7
+-0.63433	100.17848	25	School	Tk Carano Indah	Jalan Raya Padang Pariaman
+-0.63447	100.12127	4	Cafe	Romusha Garden	Karan Aur Central Pariaman
+-0.63462	100.17590	36	Restaurant	lontong sayur nurhayati	Jl. Lintas
+-0.63465	100.17587	42	Restaurant	Friend Chicken Simpang Asoi	Jalan Raya Pariaman Lubuk Alu g, Kel. Kuraitaji, kec. Nan Sa
+-0.63469	100.15038	26	Mosque	Masjid Raya Marabau	Jalan Kompi Bakipeh
+-0.63471	100.12813	14	Government office	BLK Padang Pariaman	Jalan Syamratulangi 30
+-0.63479	100.12315	33	Cafe	Cafe Ridho	Jalan Rasyib Broneng
+-0.63490	100.12197	5	School	SDN 18 Karan Aur	Karan Aur Central Pariaman
+-0.63506	100.12351	34	Government office	Pendopo Bupati padang pariaman,karan aur	Pariaman
+-0.63507	100.12963	24	Mosque	Masjid Dekat Kp.Baru Pariaman	Pariaman
+-0.63528	100.13217	34	Hotel	Perumahan Pratama Mandiri	Pariaman
+-0.63528	100.13418	35	Hotel	Perumahan Melati Indah	Jl. Guru Jalaluddin
+-0.63532	100.13079	2	Restaurant	Djaros Swalayan	Jl. H. Agus Salim Perumnas No.1f
+-0.63540	100.12246	18	Beach	Pantai Cermin, Karan Aur, Kota Pariaman	Karan Aur,kota Pariaman,sumatra Barat
+-0.63548	100.13775	42	Shop	Syahrul Cimory	Ujuang Batuang
+-0.63563	100.13055	70	Other places	Blink Kitchen	Jl. H. Agus Salim Perumnas No.1 Blok G
+-0.63576	100.13099	33	Shop	Jirai Nusantara	Jl. H. Agus Salim No.7
+-0.63587	100.17969	48	Shop	Pop.Flowie_Store	Perumahan Titian Puti Paguh Duku Kuraitaji (Gang Sebelum SDN
+-0.63593	100.13113	31	Cafe	La Cozy Pizza	Jl. H. Agus Salim
+-0.63597	100.12878	3	Government office	Kantor Dinas Perdagangan Tenaga Kerja Koperasi dan UKM	Jl. Sam Ratulangi No.30
+-0.63604	100.12881	16	Government office	UPTD BLK Padang Pariaman	Pariaman
+-0.63608	100.13065	25	Sport	Lapangan Volly Perumnas Kampung Baru	Pariaman
+-0.63609	100.12399	31	Attraction	Museum Budaya Kota Pariaman	Jalan Syekh Burhanuddin
+-0.63610	100.12283	31	School	SKB Kota Pariaman	Karan Aur Pariaman
+-0.63628	100.12299	25	Government office	KUA Pariaman Tengah	Karan Aur Central Pariaman
+-0.63630	100.12308	6	Government office	Kantor Kementrian Agama Kota Pariaman	Jalan Rasyid Baroneng
+-0.63658	100.12500	35	School	SD Negeri 02 Karan Aur	Pariaman
+-0.63658	100.12517	45	Other places	Dinsos Kota Pariaman	Jalan Syekh Burhanuddin 145
+-0.63677	100.12512	63	Other places	Cindy Monica Salsabila Setiawan, S.M	Jalan Syekh Burhanuddin 105
+-0.63684	100.17986	28	Restaurant	paguah duku	Jalan Raya Pariaman-Lubuk Alung, Paguah Duku
+-0.63700	100.12942	32	Other places	Sanggar Mustika Minang	Jln. Rohana Kudus, Dusun Tengah, Kampung Baru, Pariaman Teng
+-0.63709	100.18097	9	Restaurant	Sate 3 Saudara	Simpang Paguh, Jl. Raya Pariaman
+-0.63726	100.12478	20	Sport	Gor	Jl. Syekh Burhanuddin No.47
+-0.63729	100.13185	14	School	SD Negeri 29 Kampung Baru	Jalan Haji Agus Salim 1
+-0.63734	100.18273	68	Other places	Markas Dunia Hitam	Jl. Raya Pariaman
+-0.63749	100.18282	8	Restaurant	Bakso Arema Mas Nur	Jalan Raya Pariaman-Paguah Duku
+-0.63801	100.12531	22	Sport	Lapangan Tenis PELTI Pariaman	Pariaman
+-0.63807	100.12596	32	Other places	BabyMama	Jl. Syekh Burhanuddin No.61
+-0.63817	100.12897	25	Hotel	Safari Inn Pariaman	25514, Pariaman, Indonesia
+-0.63817	100.12897	46	Mosque	Masjid Raya Kampung Baru Pariaman	Pariaman
+-0.63822	100.13244	39	Other places	pengadilan agama pariaman	jl. syekburhanudin no 106
+-0.63827	100.12886	1	Hospital	RS Tamar Medical Centre	Jl. Basuki Rahmat No.1
+-0.63848	100.12905	14	Hospital	Rumah Sakit TMC Pariaman	Pariaman
+-0.63881	100.12805	20	School	Nibiis Pariaman	basuki rahmat
+-0.63896	100.13220	15	Cafe	Romusha Garden Cafe	gabuo, pantai cermin
+-0.63903	100.12645	49	Other places	Relasi jaya,photo & vidio shoting	JL.Syehburhanuddin Depan Penjara Kota Pariaman Kelurahan Kar
+-0.63910	100.13065	22	Government office	Perumahan Kelapa Gading Pariaman	Pariaman
+-0.63910	100.13245	58	Other places	Villa Mandiri Permai	Pariaman
+-0.63917	100.12645	6	School	SDN 03 Taluk Pariaman Selatan	Jalan Syekh Burhanuddin
+-0.63991	100.12689	31	Mosque	Mesjid raya karan aur	Karan Aur
+-0.63999	100.12716	6	School	TK. Surya	Jalan Syech Burhanuddin
+-0.64017	100.13226	36	Mosque	Surau Manggih	Banda Bakali
+-0.64044	100.12749	36	Other places	Keripik Balado Ane	Jl. Syekh Burhanuddin No.106
+-0.64068	100.12759	54	Travel	Pulau Angso Duo Pariaman	Pariaman
+-0.64084	100.12577	34	Restaurant	TPI Karan Aur	Pariaman
+-0.64134	100.17959	8	Shop	TB Putra Kreatif Tanah Tumbuh	Jalan Raya Lb Alung
+-0.64175	100.12798	6	Government office	Pengadilan Agama Pariaman	Jalan Syekh Burhanuddin 106
+-0.64178	100.12794	35	Other places	Kantor Dinas Sosial Pariaman	Pariaman
+-0.64220	100.13813	33	School	SD Negeri 02 Karan Aur	Pariaman
+-0.64235	100.13094	48	Other places	Lapas Kelas IIB Pariaman	Jl. Syekh Burhanuddin
+-0.64246	100.12939	32	Mosque	Mesjid Raya Karan Aua Piaman	Pariaman
+-0.64299	100.13252	18	Government office	Dinsosp3A Kab.Padang Pariaman	Karan Aur Central Pariaman
+-0.64336	100.15163	28	Other places	Sdit Unggulan Asyiyah	Padang Cakua
+-0.64348	100.13198	35	Other places	Kantor Dinas Sosial Pariaman	Pariaman
+-0.64366	100.12667	31	Park	Objek Wisata Sofa Angin	Karan Aur Central Pariaman
+-0.64367	100.13171	15	Government office	Kantor Andi Capil Kota Pariaman	Karan Aur
+-0.64376	100.13171	18	Government office	Dinas Kependudukan & Catatan Sipil Kota Pariaman	Pariaman
+-0.64378	100.13181	15	Government office	Kantor Pu Pariaman	Pariaman
+-0.64379	100.13175	17	Government office	Kantor CAPIL - Dukcapil	Pariaman
+-0.64385	100.16776	30	School	SLB Sabiluna	Pariaman
+-0.64387	100.13190	26	Government office	Dinas Kebudayaan Dan Pariwisata Kota Pariaman	Pariaman
+-0.64431	100.19852	37	School	SD Negeri 07 Nan Sabaris	Padang Pariaman
+-0.64448	100.19241	4	Government office	Pemerintah Nagari Kurai Taji Timur	Jl. Lintas
+-0.64452	100.19321	36	Cafe	Sailan Cafe	Sailan cafe
+-0.64489	100.16599	40	Other places	SMA Negeri 3 Pariaman	Pariaman
+-0.64506	100.14015	18	School	Smkn 4 Pariaman	JLAN TUANKU NAALI DESA TALUK PARIAMAN
+-0.64508	100.16640	18	Government office	Desa Sikabu Kec. Pariaman Selatan	Desa Sikabu Pariaman Selatan
+-0.64527	100.19698	6	Mosque	Surau Gadang Sungai Laban	Unnamed Road
+-0.64533	100.13389	6	School	SDN 12 Taluk	Taluk, Pariaman Selatan
+-0.64570	100.13029	4	Hotel	Hotel Safari Inn Pariaman	Pantai Kata
+-0.64570	100.19759	53	Other places	Simpang Tabek	Tk.Muoo Kapalo, Jalan
+-0.64583	100.15868	5	Mosque	Masjid Babussalam	Palak Aneh South Pariaman
+-0.64600	100.16032	46	School	SDN 10 Palak Aneh	Pariaman
+-0.64609	100.16708	27	Mosque	Masjid Raya Kampung Apar	Pariaman
+-0.64636	100.13226	4	Restaurant	Rumah Makan Ombak Taluak	Jl. Syekh Burhanuddin
+-0.64650	100.15957	50	Other places	SMA N 4 Pariaman	Basung kampung dalam
+-0.64742	100.13012	33	Cafe	Mie Petir Pantai Kata	Pariaman
+-0.65001	100.13643	14	School	SMP Negeri 1 Ulakan	Jalan Syekh Burhanuddin 10
+-0.65019	100.13663	30	Other places	SMA Negeri 1 Ulakan Tapakis	Jalan Syekh Burhanuddin 17
+-0.65089	100.13700	26	Shop	Handphone Jadoel Sumatera Barat	Jl. Wr. Supratman, Apar, Kec. Pariaman Utara, Kota Pariaman
+-0.65099	100.13737	5	Beach	Pantai kata kota pariaman	jln.syekh burhanudin
+-0.65228	100.19088	52	Other places	cv. Gerondonk gold free lakang home. plt	jalan raya lubuk Alung - Pariaman , nagari Kapalo koto mudia
+-0.65229	100.13612	22	Restaurant	Rumah Makan "TUKA Salero"	jln syehburhanuddin pantai Taluk-Karan Kota Pariaman
+-0.65233	100.13635	11	Restaurant	RM Pasia Taluak	Jl. Syekh Burhanuddin No.74
+-0.65250	100.17400	40	Other places	Man 2 Padang Pariaman	Paingan Sungai Limau Kabupaten Padang
+-0.65392	100.13828	6	Restaurant	Rumah Makan Harum Laut	Jl. Syekh Burhanuddin
+-0.65436	100.17151	26	Mosque	Masjid Raya Sunua	Jalan Raya Nagari Sunur
+-0.65532	100.15973	6	School	SDN 02 Marunggi	jalan puti lindung bulan, duku, Gadang
+-0.65587	100.16005	22	Government office	Kantor Desa Marunggi	Marunggi Pariaman Sel
+-0.65657	100.15874	23	Mosque	Masjid Raya Marunggi	Pariaman
+-0.65685	100.16820	14	Government office	Kantor Wali Nagari Sunua Tengah	Banda Sapuluah, Sunua Tengah
+-0.65713	100.14671	12	Shop	Aulia Legging	Unnamed Road
+-0.65824	100.14793	36	Other places	Puskesmas Marunggi	Marunggi South Pariaman
+-0.65836	100.14799	43	Other places	Pasar Ganting, Marunggi, Pariaman Selatan	jln mohd jamil jambek
+-0.65865	100.14391	15	Hotel	Binasi City	Pariaman
+-0.65872	100.14429	8	Cafe	Warung Kopi Ratna	Jalan Syekh Burhanuddin
+-0.65873	100.14676	36	Other places	Yulmega Pelaminan	Pasar hilalang, desa taluk pariaman selatan
+-0.65921	100.14964	26	School	SMP Negeri 9 Pariaman	Marunggi South Pariaman
+-0.66054	100.14574	66	Other places	Pondok Pesantren Modern Tapuz	Jl. Syekh Burhanuddin
+-0.66123	100.16320	29	Cafe	Simpang Marapalam Sunur	Simpang Marapalam, Sunur Tengah
+-0.66203	100.14706	6	Beach	Pantai kata kota pariaman	jln.syekh burhanudin
+-0.66644	100.15141	24	Mosque	Mushola Lereng	Jalan Syech Burhanuddin
+-0.66667	100.14999	38	Other places	Batang Mangau	
+-0.66698	100.15031	21	Restaurant	Rumah Makan Angin Berembus	Desa
+-0.66783	100.15295	6	Mosque	Masjid Raya Al Mukmin	Jl. Syekh Burhanuddin
+-0.66852	100.15334	8	Government office	Kantor Desa Pasia Sunua	Jl. Syekh Burhanuddin
+-0.66860	100.15203	6	Restaurant	Rumah Makan Ibu	Jalan Syekh Burhanuddin
+-0.67111	100.16032	65	Other places	Rasyid production	jln.syekh burhanuddin, korong pasa baru, nagari sunua barat
+-0.67417	100.16300	56	Other places	Kampung tangah sunur, pariaman	Kampung tangah
+-0.67885	100.16712	6	Mosque	Masjid Raya Al-Falah	Jl. Syekh Burhanuddin No.2
+-0.68019	100.19425	32	Church	Laga Laga Olo Padang	Pariaman
+-0.68072	100.16879	35	Other places	Ammar Faris Residence	Muaro, Jl. Syekh Burhanuddin (Jl. Lintas Pariaman - Ulakan
+-0.68241	100.19955	44	Pharmacy	Bidan Neni Sulastri	Ulakan Ulakan Tapakis
+-0.68377	100.17361	42	Other places	Sman 1 Ulakan Tapakis	JL. SYEKH BURHANUDIN
+-0.68388	100.19610	42	Travel	Khalifah Tour And Travel	Koto Panjang Timur, Nagari Sandi, Ulakan, Kec. Ulakan Tapaki
+-0.69358	100.19646	57	Travel	Bungo Net	Jalan Syeikh Burhanuddin Kabun Bungo Pasang Ulakan Ulakan Ta
+-0.69412	100.19646	64	Other places	Mas Persada	JL. SYEKH BURHANUDDIN BUNGO PASANG
+-0.69558	100.18160	22	Government office	Nagari Ulakan	jalan Syekh Burhanuddin Korong Gantiang Tangah Padang
+-0.69558	100.18160	53	Other places	Khalifah XV SYEKH Burhanuddin	Surau Pondok Ketek, Surau Pakain Syekh Burhanuddin, Koto Pan
+-0.69680	100.18259	66	Other places	Rimbun photo studio	jl.syehc burhanuddin balai raba'a kec,ulakan tapakis kab.pad
+-0.69759	100.18674	18	Mosque	Masjid AT TAQWA Ulakan	Padang Pariaman
+-0.69769	100.18388	32	Other places	Makam Syekh Burhanuddin Ulakan	Jl. Syekh Burhanuddin
+-0.69786	100.18712	14	School	Madrasah Ibtidaiyah Negeri 2 Padang Pariaman	Jalan Syekh Burhanuddin
+-0.69827	100.18388	40	Cafe	Rantau Coffee Cafe and Shop	Ulakan Ulakan Tapakis
+-0.69840	100.18486	8	Mosque	Masjid Agung Syekh Burhanuddin, Ulakan, Ulakan-Tapakis, Padang Pariama	Masjid Agung Syekh Burhanuddin, Ulakan, Ulakan-Tapakis, Pada

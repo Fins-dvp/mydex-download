@@ -1,0 +1,458 @@
+-0.50171	101.58665	8	Restaurant	Rumah Makan Muara Fajar	JL No.234
+-0.50227	101.53522	17	Government office	Kantor Satpol PP Kuantan Singingi	Kuantan Tengah
+-0.50268	101.53531	31	Government office	Dinas Perumahan, Kawasan Permukiman dan Pertanahan	Kuantan Tengah
+-0.50298	101.53616	32	Government office	Dinas Lingkungan Hidup	Kuantan Singingi
+-0.50494	101.53934	29	Government office	BPKAD Kuantan Singingi	Komplek Perkantoran Bupati
+-0.50511	101.53811	19	Government office	DPMPTSPTK Kabupaten Kuantan Singingi	Komplek Perkantoran Pemerintah Daerah
+-0.50512	101.53577	21	Government office	Dinas Perikanan	Kuantan Singingi
+-0.50522	101.53887	13	Government office	Inspektorat Kuantan Singingi	Komplek Perkantoran Pemkab
+-0.50539	101.53818	8	Government office	Kantor Bupati Kuantan Singingi	Komplek Perkantoran Pemda Kuansing
+-0.50542	101.53898	24	Government office	BKPP Kabupaten Kuantan Singingi	Komplek Perkantoran, Teluk Kuantan Pemerintah
+-0.50557	101.53834	53	Other places	Kesbangpol Kuansing	Komplek Perkantoran Pemerintah Daerah Kabupaten Kuantan Sing
+-0.50558	101.53533	41	Other places	Damkar Kab. Kuansing	Kompleks Perkantoran Kab. Kuansing
+-0.50570	101.53854	19	Mosque	Masjid Pemda Kabupaten Kuantan Singingi	Komplek Perkantoran Pemda Kuansing
+-0.50580	101.53555	33	Government office	Pemadam Kebakaran Kabupaten Kuansing	Sungai Jering Central Kuantan
+-0.50642	101.53860	12	Government office	Badan Perencanaan Pembangunan Daerah Kabupaten Kuantan Singingi	Komplek Pemda Kab.kuansing
+-0.50646	101.53971	5	Government office	Disdukcapil Teluk Kuantan	Komplek Pemda Kuansing
+-0.50649	101.53963	14	Government office	Dinas Kependudukan dan Pencatatan Sipil	Sungai Jering Central Kuantan
+-0.50671	101.53915	41	Other places	Damkar Kab. Kuansing	Kompleks Perkantoran Kab. Kuansing
+-0.50678	101.53902	24	Government office	BAPENDA	Kuantan Singingi
+-0.50704	101.53951	39	Other places	Dinas PUPR Kab.kuansing	Kuantan Singingi
+-0.50754	101.50505	7	School	UNIKS - Universitas Islam Kuantan Singingi	Jl. Gatot Subroto KM. 7 Kebun Nenas Jake - Teluk Kuantan
+-0.50761	101.53938	14	Government office	Disdikpora Kuansing	Komplek Perkantoran Pemerintah Kabupaten Kuantan Singingi
+-0.50767	101.53946	27	Other places	Dinas Pendidikan Pemuda & Olah Raga Kab. Kuantan Singingi	Komplek Perkantoran Pemda, JL. Teluk
+-0.50774	101.54093	3	Government office	Dinas Koperasi	Jl.Patimura Komplek Pemda 29562
+-0.50778	101.53516	17	Government office	DPRD kuantan Singingi	sinambek
+-0.50797	101.54066	11	Government office	Dinas Kesehatan Kabupaten Kuantan Singingi	KOMPLEK PERKANTORAN PEMERINTAH DAERAH 29562
+-0.50947	101.54200	16	Hospital	RSUD Kuansing	Kuantan Singingi
+-0.50990	101.53642	31	Car and motorbike	Cucian Mobil Carano	Jalan lurus kantor Bupati kab Kuantan Singingi (dekat bundar
+-0.51024	101.54158	15	Hospital	Rumah Sakit Umum Daerah Teluk Kuantan	Kuantan Singingi
+-0.51077	101.54124	11	Hospital	Rsud Teluk Kuantan	Unnamed Road
+-0.51128	101.53497	32	School	SDN 025 Sinambek	Kuantan Tengah
+-0.51151	101.50688	-21	Gas station	Bekas SPBU Jake	Pintu Gobang Kuantan Tengah
+-0.51166	101.52377	20	Church	HKBP Pardomuan Nauli Teluk Kuantan Lutheran Church	Desa Sinambek, Jl. Proklamasi
+-0.51176	101.51717	44	Other places	Kejaksaan Negeri Kuantan Singingi	JL. LINTAS TELUK KUANTAN - PEKANBARU KM.6
+-0.51210	101.56291	15	Government office	Kantor Kua Kecamatan Kuantan Tengah	Taluk
+-0.51221	101.56124	47	Other places	MTss Baiturrahman	Unnamed Road
+-0.51224	101.50260	63	Car and motorbike	Eva Tirta Racing	Taluk Kuantan
+-0.51229	101.50951	41	Other places	Rahmad Ponsel	Pintu Gobang Kari
+-0.51234	101.52050	27	Other places	Polres Kuantan Singingi	Jl. Proklamasi
+-0.51235	101.56254	3	Government office	Kantor Kementerian Agama Kabupaten Kuantan Singingi	Jl. Barangan
+-0.51245	101.57708	38	Other places	Pondok Pesantren Syafa'aturrasul	desa beringin
+-0.51263	101.53519	30	Other places	Klinik Malikha	Jl. Rusdi S. Abrus
+-0.51351	101.56349	7	Government office	Kantor BPN Kab.Kuantan Singingi - Provinsi Riau	
+-0.51436	101.58014	4	Shop	Toko Sentra Tani dan Bangunan	Samping Samping Hotel Angela, Jalan Raya
+-0.51456	101.57907	10	Hotel	Angela Hotel	Ampar Batu
+-0.51522	101.53374	14	Clinic	Dr. Alfredo Hariadi	Kel. S Jering Jalan Rusdi S. Abrus Sinambek Ling. III, Jl. P
+-0.51539	101.54878	39	Cafe	Pempek Mamang	Taluk Kuantan
+-0.51709	101.55025	26	Sport	NF Futsal	Kuantan Singingi
+-0.51711	101.57532	12	Government office	Komplek Koramil 02/taluk Kuantan	Kuantan Singingi
+-0.51720	101.53395	15	Restaurant	RM. Rahma Raya	Kuantan Singingi
+-0.51731	101.55015	28	Cafe	NF Kedai Kopi	Kuantan Singingi
+-0.51732	101.54977	24	School	TK Negeri Pembina Teluk Kuantan	Kuantan Singingi
+-0.51762	101.53400	29	Car and motorbike	ARENA Auto Service and Repair	Jl. Rusdi S. Abrus
+-0.51768	101.57535	16	Restaurant	Pondok Ikan Bakar Kuantan	Kuantan Singingi
+-0.51783	101.57051	62	Other places	Hideko Bird Farm	Jl. Borangan No.3B
+-0.51818	101.57558	57	Other places	Sekretariat DPD Partai GOLKAR	Beringin Taluk
+-0.51819	101.57552	34	Car and motorbike	Cucian Fitri	Jalan Jendral Sudirman
+-0.51866	101.53204	8	Restaurant	sate metek rambli goyang lidah	Jl. Proklamasi
+-0.51874	101.57011	27	Restaurant	Violyn Mart	Jl. Borangan
+-0.51911	101.58224	10	Sport	Kojar Sport	Jl. Ahmad Yani
+-0.51913	101.53250	61	Car and motorbike	Rama Motor	Jl. Proklamasi No.54
+-0.51927	101.57327	17	Hotel	Dikedai Intan Taylor,beringin Taluk	Kuantan Singingi
+-0.51947	101.57536	14	Restaurant	Warung ERMADI RISKI	Jalan Jenderal Sudirman
+-0.51954	101.54463	16	Church	Gereja GPIB Efrata Teluk Kuantan	Kuantan Singingi
+-0.51957	101.53693	70	Other places	Wanzah Craft	Jl. Proklamasi No.54
+-0.51958	101.59413	70	Other places	Kuantan Toko	Jalan Baserah
+-0.51969	101.53376	20	Cafe	WarKop Hassan Asyik	Jalan Proklamasi Sungai Jering Kuantan Tengah Koto Kari Kuan
+-0.51977	101.53313	21	Park	Tugu Carano	Jl. Proklamasi
+-0.51989	101.57291	9	School	LBIA Kampung Inggris	Jl. Raja Ali H
+-0.52007	101.54586	25	Cafe	Ketoprak Humor Cafe	Jl. Abdoer Rauf, Kel Sungai Jering
+-0.52024	101.55173	31	Other places	Advertising Teluk Kuantan	Kuantan Singingi
+-0.52040	101.53442	14	Mosque	Masjid Al-Furqon	Jl. Proklamasi
+-0.52041	101.53479	23	Restaurant	Rumah Makan Sederhana Cabang Taluak Kuantan	Jl. Proklamasi
+-0.52047	101.53496	39	Other places	Mesjid Agung Kuansing Teluk Kuantan , Riau	Kuantan Singingi
+-0.52057	101.56725	56	Car and motorbike	Mabes xckusi	Jl. Raja Ali Haji
+-0.52060	101.53979	9	Shop	Utama Variasi	Jl. Proklamasi
+-0.52071	101.53889	62	Other places	KPN Sadar	Jalan Pahlawan
+-0.52082	101.54341	42	Other places	Pendopo Rumah Dinas Bupati Kuantan Singingi	Jalan Abdura'uf
+-0.52090	101.53235	24	Sport	Stadion Bola dan Atletik - Taluk Kuantan	JL. Proklamasi - Taluk kUantan
+-0.52116	101.53443	7	Mosque	Masjid Agung Kuantan Singingi	Jl. Proklamasi No. 1, Sungai Jering, Taluk Kuantan
+-0.52124	101.53745	51	Other places	Klinik dr. Ratna	Jl. Proklamasi Sungai Jering
+-0.52131	101.53870	2	Car and motorbike	Agung Toyota Teluk Kuantan	Jl. Proklamasi No.13
+-0.52140	101.55651	8	Shop	Ersya Bag Collection	Jalan Sisingamangaraja Koto Taluk Kuantan Tengah
+-0.52142	101.53819	56	Other places	Kantor APKARKUSI	Jln. Proklamasi Sei Jering
+-0.52145	101.54308	25	Government office	Rumah Dinas Bupati Kuantan Singingi	Sungai Jering Kuantan Tengah Sungai Jering Kuantan Singingi
+-0.52147	101.53816	7	Cafe	Kedai Kopi Caghonti	Jl. Proklamasi
+-0.52155	101.57534	9	Hotel	Hotel Ade	Jalan Jendral Sudirman Desa
+-0.52157	101.53722	3	Hospital	Klinik Utama Zahra Medika	Taluk-Kuantan
+-0.52165	101.53710	4	Restaurant	Rumah makan Sari Bundo	Jl. Proklamasi, Koto Kari, Teluk Kuantan
+-0.52165	101.53719	38	Other places	Kantor PPAT Rico F A Hutauruk, SH,MKn	Jalan Proklamasi 54
+-0.52165	101.55792	28	Other places	Pacu Home Net	Jl. Sisingamangaraja
+-0.52172	101.57517	27	Shop	Zoya Teluk Kuantan	Jalan Jendral Sudirman No.Desa
+-0.52189	101.57516	28	Restaurant	RM. Sederhana	Jalan Jendral Sudirman Beringin No.70
+-0.52194	101.54282	55	Other places	Rumah Dinas Ketua DPRD Kuansing	Kuantan Singingi
+-0.52218	101.54518	27	Other places	Klinik Dokter Ratna	jalan proklamasi, sungai jering
+-0.52233	101.56095	31	Other places	MI Muhammadiyah Teluk Kuantan	Jl. Akasia
+-0.52237	101.54407	65	Other places	Sun Aesthetic	Jl. Proklamasi No.99c
+-0.52239	101.54987	36	Other places	Cempaka Property	Jl. Pandan Wangi Sungai Jering Teluk Kuantan
+-0.52244	101.55007	43	Other places	Perumahan Cempaka Pandan Wangi	Jl. Pandan Wangi
+-0.52245	101.54136	53	Other places	Santi plafon	jalan rustam s.abrus gang suka mulya 1 sungai jering teluk k
+-0.52254	101.54426	55	Car and motorbike	Putri Motor Service	Depan asrama polisi, Jl. Proklamasi
+-0.52267	101.55955	33	Beauty and barber	Salon Violet	Jl. Sisingamangaraja
+-0.52301	101.54531	37	Cafe	Kedai Kopi Sari Rasa	Jl. Proklamasi
+-0.52305	101.58111	31	Cafe	Kedai Kopi Ulak	Jl. K.H. Umar Usman
+-0.52324	101.55986	30	Car and motorbike	Bengkel Cat Arjuna Mtr	Jl. Sisingamangaraja
+-0.52344	101.54586	9	Government office	Kantor Camat Kuantan Tengah	Jalan Proklamasi Sungai Jering Kuantan Tengah
+-0.52354	101.54631	26	Hotel	Mustika Mas Hotel	Jalan Proklamasi 99
+-0.52447	101.57302	26	Mosque	Masjid Syuhada Beringin Taluk	RT./RW/RW.003/001
+-0.52497	101.54762	23	School	SMPN 6 Teluk Kuantan	Kuantan Singingi
+-0.52556	101.57373	1	Shop	Metro Elektronik	Jalan Jendral Sudirman
+-0.52557	101.56904	40	Beauty and barber	Rumah Cantik	Jl. Tuanku Tambusai
+-0.52561	101.57378	33	Cafe	Kedai Kopi Mian	Jalan Jendral Sudirman No.Kelurahan
+-0.52563	101.54028	1	Restaurant	Ummu Resto	Jl. Rustams Abrus
+-0.52563	101.56742	33	Park	Pasar Malam Rajawali Nusantara	Jalan Tuanku Ambusai Beringin Taluk Kuantan Tengah
+-0.52566	101.54858	14	Government office	Samsat Teluk Kuantan	Sungai Jering Central Kuantan
+-0.52572	101.56798	24	Shop	Asia Ponsel	Jl. Tuanku Tambusai
+-0.52576	101.56608	6	Pharmacy	Apotek Sakinah	Jl. Tuanku Tambusai
+-0.52576	101.56783	59	Car and motorbike	Vina Motor	Jl. Tuanku Tambusai
+-0.52576	101.56789	51	Other places	Laris Jaya	Jalan Tuanku Tambusai
+-0.52578	101.56607	7	Restaurant	Pasar Motdren Taluk Kuantan	Beringin Taluk Kuantan RIAU
+-0.52578	101.56966	40	Shop	Medan Shoes	Jl. Tuanku Tambusai
+-0.52580	101.56999	69	Beauty and barber	Lusi Salon & Spa	Jl. Tuanku Tambusai
+-0.52581	101.56871	33	Restaurant	Pecel Lele Cak Tono	Jl. Tuanku Tambusai
+-0.52582	101.56986	40	Shop	Toko Baju Ns Fashion	Jalan Tuanku Ambusai Ps. Taluk Kuantan Tengah
+-0.52591	101.56970	13	Restaurant	Pecel Lele Indie	Jl. Tuanku Tambusai No.Kelurahan
+-0.52596	101.56887	8	Restaurant	Pasar Motdren Taluk Kuantan	Beringin Taluk Kuantan RIAU
+-0.52597	101.56911	14	Bank	BNI Teluk Kuantan	Kuantan, l. Tuanku Tambusai No. 46. Kel. Pasar Teluk
+-0.52598	101.56989	48	Restaurant	Botani Cafe and Resto	Jl. Tuanku Tambusai
+-0.52598	101.57058	0	Shop	Diamora Smartphone Taluk Kuantan	Jl.Tuanku ambusai , Kuantan singingi
+-0.52599	101.59998	38	Other places	Berkah Air Water Treatment	Beringin taluk dekat kantor desa beringin
+-0.52606	101.57095	6	Shop	Sangsaka Kuansing	Jl. Tuanku Tambusai
+-0.52606	101.57097	4	Restaurant	Ampera Cindy	Jl. Tuanku Tambusai
+-0.52607	101.56580	5	Health	Klinik Kuantan Medika Teluk Kuantan	Kuantan Singingi
+-0.52607	101.57379	3	Hotel	Hotel Shinta	Jalan Jendral Sudirman NO. 19
+-0.52610	101.57365	39	Other places	Sumber Elektronik Taluk Kuantan	jalan Jenderal Sudirman samping apotik Kirzan
+-0.52620	101.57149	63	Other places	Alfalah Tour & Travel	Jalan Tuanku Tambusai 7
+-0.52621	101.56931	10	Bank	Bank Mandiri	Kuantan Singingi
+-0.52628	101.56541	19	Restaurant	Ampera Bang Ebi	Kuantan Singingi
+-0.52629	101.57144	11	Shop	Kuansing Store	Jl. Tuanku Tambusai
+-0.52637	101.56938	29	Cafe	Kedai Kopi Nikmat	Jl. Imam Munandar
+-0.52641	101.56948	64	Other places	PT Permodalan Ekonomi Rakyat Teluk Kuantan	Jl. Imam Munandar
+-0.52641	101.56963	15	Restaurant	Mm Resto	Jl. Imam Munandar
+-0.52643	101.56877	48	Other places	Adira Dinamika Multi Finance	Jalan Jenderal Sudirman 18
+-0.52646	101.57175	29	Sport	Kurnia fishing store	Jalan Tuanku Tambusai 7
+-0.52652	101.55143	13	Car and motorbike	Toyota Teluk Kuantan	Jalan Proklamasi 7
+-0.52652	101.55143	55	Other places	Khalifah Medika	Jalan Proklamasi 7
+-0.52654	101.54803	50	Car and motorbike	Hani Toyota Riau	Jalan Proklamasi 9
+-0.52673	101.57255	29	Other places	Studio Foto Digital Cahaya	Jl. Tuanku Tambusai No.Desa
+-0.52674	101.56573	34	Restaurant	Ayam Bakar Cak Tono	Jl. Tuanku Tambusai
+-0.52678	101.56953	36	Other places	SMP Negeri 2 Teluk Kuantan	Tuanku Tambusai
+-0.52689	101.56567	36	Restaurant	Pecel Lele & Ayam Penyet	Jl. Tuanku Tambusai
+-0.52690	101.56969	41	Other places	BAF Finance Taluk Kuantan	JL. IMAM MUNANDAR DESA BERINGIN (SEBELAH YAMAHA ANGKASA RAYA
+-0.52702	101.57345	30	Restaurant	Pecel Lele Sambel Cobek Salero Awak	Kuantan Singingi
+-0.52709	101.57315	35	Shop	Rezky Annisa	Jl. Tuanku Tambusai No.Desa
+-0.52712	101.56962	5	Shop	Aqsha Mebel	Jl. Imam Munandar No.Desa
+-0.52712	101.57342	28	Restaurant	Warung Pecel Lele Nasi Uduk	Kuantan Singingi
+-0.52720	101.56969	26	Restaurant	Sabana Fried Chicken	Jl. Imam Munandar
+-0.52720	101.57357	8	Beauty and barber	Anugerah Parfume	Qasyim (simp. 4 beringin),, Jl. Sultan Syarif Qasim
+-0.52721	101.55025	39	Car and motorbike	MM Bengkel Taluk Kuantan	Kuantan Singingi
+-0.52725	101.56151	27	Other places	MAN 1 Kuantan Singingi	Jalan Raja Ali Haji 5
+-0.52732	101.55205	38	Other places	Kantor PPAT Rico F A Hutauruk, SH,MKn	Jalan Proklamasi 54
+-0.52732	101.55205	39	Other places	Kantor PPAT Rico F A Hutauruk, SH,MKn	Jl. Proklamasi No. 64 Sungai Jering, Kec. Kuantan Tengah, Ka
+-0.52737	101.55169	17	Place of worship	Vihara Sriwijaya	Sei.jering Taluk Kuantan
+-0.52738	101.56514	5	Pharmacy	Apotek Kharisma	Jl. Tuanku Tambusai
+-0.52739	101.56509	37	Shop	Jalur duo	Kuantan Singingi
+-0.52744	101.57357	26	Restaurant	Warung Pecel Lele Nasi Uduk	Kuantan Singingi
+-0.52747	101.57344	20	Restaurant	Bakso Yaya	simpang sawah
+-0.52758	101.55209	5	Minimarket	Berkat Ponsel	Jl. Proklamasi
+-0.52761	101.56994	6	Restaurant	Safari Bakery and Cake	Jl. Imam Munandar
+-0.52763	101.55832	13	School	SMA Negeri Pintar Kuansing	Jl. Proklamasi No.51
+-0.52768	101.56982	12	Bank	Bank Riau Kepri Cabang BRKS Teluk Kuantan	Jl. Imam Munandar
+-0.52769	101.57346	20	Shop	Yanti Busana	Jalan Diponegoro, Simpang 4
+-0.52783	101.57341	7	Restaurant	Warung Makan Putra Pendowo	Jl. Diponegoro
+-0.52787	101.56712	1	Shop	Mega Komputer Teluk Kuantan	Jl. Imam Munandar Teluk Kuantan - Di depan Bank Riau Kepri S
+-0.52787	101.56985	27	Other places	Sumber Furniture and Electronic	Jl. Imam Munandar
+-0.52789	101.55214	19	Restaurant	Nasi Goreng Pakcik	Jl. Proklamasi
+-0.52795	101.57345	17	Cafe	Coffee Tepi Sawah	Jalan Jendral Sudirman
+-0.52796	101.57412	9	Shop	Chelsea frozen Food	Jl. Sultan Syarif Qasim
+-0.52797	101.55247	60	Other places	adillah kreasindo	Jl. Proklamasi No.911
+-0.52797	101.55251	28	Shop	Bunda Profil	Kuantan Singingi
+-0.52800	101.57169	44	Other places	Pelabuhan Boom Baru, Palembang	Kuantan Singingi
+-0.52801	101.57417	16	Cafe	Aunty Cafe	Jl. Sultan Syarif Qasim Desa
+-0.52803	101.56947	39	Other places	Arthaprima Printing	Jalan Imam Munandar 7
+-0.52807	101.55250	7	Bank	Bank Cempaka	Jalan Proklamasi 87B
+-0.52812	101.55228	5	Minimarket	Kuansing Mart	8f8cd2a20789cd9
+-0.52819	101.57343	14	Restaurant	Rumah Makan Selera Kampung	Jalan Jendral Sudirman No.Kelurahan
+-0.52822	101.56424	32	Shop	Roemah Butiq Anjali & Raysha	Jalan Tuanku Ambusai
+-0.52827	101.57322	28	Bank	Indomobil Finance	Jl. Diponegoro
+-0.52833	101.55598	8	Restaurant	Rumah Anggur KY Kuansing	Jl Proklamasi No 1 Kel Sungai Jering, Gg Sukaramai
+-0.52837	101.57414	33	Other places	Sahabat Pancing	Jl. Sultan Syarif Qasim
+-0.52842	101.57156	40	Other places	Klinik Sun Ho	Kuantan Singingi
+-0.52843	101.56989	2	Shop	Global Komputer	Jl. Imam Munandar No.5
+-0.52843	101.57155	54	Other places	Praktek Dokter Spesialis Saraf	Jl. Kaharudin Nasution No.Ps. 29566
+-0.52846	101.56407	44	Beauty and barber	OEMAR Barbershop	Jl.Jalur Dua Topan No.11
+-0.52846	101.57315	24	Restaurant	Nasi Goreng BreBes	Jl. Diponegoro
+-0.52847	101.57156	4	Pharmacy	Apotek Duta Farma	Jl. Kaharudin Nasution
+-0.52848	101.57335	21	Shop	Tabek Mainan	Depan Pasar Rakyat
+-0.52850	101.55257	19	Restaurant	RM Mak Itam	Jalan Jenderal Sudirman 140
+-0.52853	101.57288	62	Other places	Cahaya Pagi	Pasar Rakyat Kuantan Singingi, Lantai 2, Blok B, No. 14, JL
+-0.52857	101.57207	3	Shop	Feminim outlet	Pasar Taluk Central Kuantan
+-0.52860	101.57251	55	Beauty and barber	Lina Salon	Pasar Taluk Pekanbaru
+-0.52864	101.56418	15	Cafe	Warung Pidon	Jalan Tuanku Tambusai ( Di DEPAN KEDAI WANDA )
+-0.52864	101.57233	14	Government office	BPJS Kesehatan Teluk Kuantan	Jalan Diponegoro Ps. Taluk Kuantan Tengah
+-0.52866	101.56421	26	Cafe	Pindon Cafe	Jl. Tuanku Tambusai
+-0.52867	101.57328	7	Shop	Mekar Ponsel	Jalan Jendral Sudirman No.Kelurahan
+-0.52870	101.55530	4	Restaurant	Bakso Mba Iyam	Jl. Proklamasi, RT.02/RW.1
+-0.52871	101.55298	24	Restaurant	Fun Pizza	Jalan Proklamasi Koto Taluk Kuantan Tengah
+-0.52872	101.55330	32	Car and motorbike	Rama Ban	Jl. Proklamasi
+-0.52875	101.55541	5	Pharmacy	Apotik Pelangi	Jl. Proklamasi
+-0.52875	101.55620	15	Shop	CK Bandana	(FEBRIANI FIKRIA BOUTIQUE, Jl Proklamasi Kel Simpang Tiga Ke
+-0.52878	101.55367	22	Hotel	Wisma Oshin2	Jl. Proklamasi, RT..1/RW.1
+-0.52879	101.57190	4	Hospital	Klinik Duta Kuansing Medika	Jl. Diponegoro
+-0.52880	101.55429	49	Other places	Paypic Photography studio foto	Jl. Proklamasi No.55
+-0.52887	101.55619	15	Mosque	Masjid Al Muhajirin	Jl. Proklamasi
+-0.52891	101.57243	51	Other places	Aldorama Dealer	jalan Ahmad Yani
+-0.52892	101.56274	41	Other places	Gilanglaundry	Jalan Tuanku Tambusai 7
+-0.52899	101.57461	2	Restaurant	Surya Soto	Jl. Sultan Syarif Qasim No.Desa
+-0.52900	101.56316	39	Cafe	Master Jus & Bandrek	Jl. Tuanku Tambusai
+-0.52902	101.55529	7	Government office	Kantor BPN Kab.Kuantan Singingi - Provinsi Riau	
+-0.52907	101.56214	25	Hotel	Wisma Rani	Kuantan Singingi
+-0.52907	101.57331	63	Other places	Toko Jaya Baru Foto Taluk Kuantan	Jalan Jendral Sudirman No.38
+-0.52909	101.55624	34	Government office	Loket PMH teluk kuantan	Jl. Proklamasi No.Desa
+-0.52910	101.55836	7	Car and motorbike	PT Pekanperkasa Berlian Motor	Koto Taluk Central Kuantan
+-0.52912	101.55574	-22	Gas station	SPBU Sungai Jering	Jl. Proklamasi No.51
+-0.52913	101.55605	-19	Alfamart	Alfamart	Jl. Proklamasi, RT.001/RW.002
+-0.52913	101.55878	60	Car and motorbike	Abang Motor	Kuantan Singingi
+-0.52914	101.55585	29	Cafe	Kedai kopi ayyubi	Jalan Proklamasi Samping SPBU Sungai Jering
+-0.52914	101.56179	2	Shop	Alfa celluler	Jl. Proklamasi No.Kelurahan
+-0.52916	101.55531	30	Travel	Kabupaten Kuansing	Kuantan Singingi
+-0.52916	101.55855	6	Restaurant	Pecel Lele Gerbang Sari	Jl. Proklamasi
+-0.52916	101.57590	5	Restaurant	Dapur Maz Teg	Jl. K.H. Umar Usman
+-0.52919	101.55948	7	Restaurant	Bakso Toti Solo	Jl. Proklamasi
+-0.52920	101.55973	39	Beauty and barber	Dr. Dian Clinic Skin & Body Care	Jl. Proklamasi
+-0.52922	101.55621	45	Travel	Loket BUS PMH Taluk kuantan	Jl. Proklamasi
+-0.52922	101.56020	33	Shop	Febre Store	Kuantan Singingi
+-0.52923	101.53311	17	Restaurant	Teras Rm & Warkop "ikan Asin"	Koto Kari Sport Centre
+-0.52923	101.57115	41	Shop	Cinta Ponsel	Jl. Diponegoro
+-0.52930	101.56136	12	Shop	Mandiri Swalayan	Jalan Proklamasi 51
+-0.52930	101.57008	35	Restaurant	Terminal pasar lumpur	Kuantan Singingi
+-0.52930	101.57316	30	Shop	Gilang Gorden	Kuantan Singingi
+-0.52931	101.56128	8	Restaurant	Bakso Tenis Solo	Jl. Proklamasi No.51
+-0.52936	101.55864	23	Car and motorbike	Rayhan Motor	Jl. Proklamasi
+-0.52936	101.55869	11	Cafe	Kedai Kopi Mery	Jl. Proklamasi No.Desa
+-0.52941	101.55877	27	Cafe	Kedai Kopi Mak Cik	Kuantan Singingi
+-0.52943	101.56188	18	Sport	Kota Taluk Kuantan	Kabupaten Kuantan Singingi
+-0.52943	101.57012	30	Travel	Terminal Bus Telukkuantan	Pasar Taluk Central Kuantan
+-0.52943	101.57200	49	Other places	Pasar rakyat	Kuantan Singingi
+-0.52944	101.55861	40	Shop	Aufar Baby Shop	Kuantan Singingi
+-0.52944	101.56016	4	Shop	king ponsel	jl.perintis kemerdekaan (depan luasa kopi) simpang tiga telu
+-0.52944	101.56213	9	Restaurant	Semoga Berkah Resto	Jl. Belibis No.1
+-0.52945	101.55955	30	Restaurant	Pecel Lele Pak Badi	Kuantan Singingi
+-0.52947	101.55997	34	Shop	Optikal 99 Teluk Kuantan	Jl. Proklamasi
+-0.52948	101.56068	1	Restaurant	Rumah Makan Sederhana	Jl. Proklamasi No.Kelurahan
+-0.52948	101.56206	3	Car and motorbike	Keysha Motor Sparepart	Samping raja bina tani, Jl. Proklamasi
+-0.52949	101.56047	4	Shop	Kurnia Cell	Jalan Proklamasi 5
+-0.52951	101.57059	32	Restaurant	Ampera Kiky	Jl. Diponegoro
+-0.52953	101.56224	9	Shop	BuNDa Ponsel	Jl. Belibis
+-0.52956	101.53664	33	Car and motorbike	Bengkel doktor mobil	Jalan Rustam S, Jl. Rustams Abrus Jalur Dua Kiri Desa No.888
+-0.52964	101.56992	18	Restaurant	Jajanan Pasar Lumpur	Kuantan Singingi
+-0.52966	101.56918	47	Other places	Pasar Lumpur	Jalan Di Ponegoro
+-0.52968	101.57294	12	Car and motorbike	Mitsubishi DIPO - Teluk Kuantan	Jl. Proklamasi LK III
+-0.52969	101.55240	20	Travel	Travel Taluk Kuantan Pekanbaru	Jalan Proklamasi Sungai Jering LK III Sinambek
+-0.52969	101.56226	26	Shop	TB. Sumber Baru	Kuantan Singingi
+-0.52971	101.57300	35	Other places	SMPN 1 Teluk Kuantan	Jalan Proklamasi 20
+-0.52975	101.57220	17	Sport	Studio Senam Aira	Jln.merdeka Taluk Kuantan(kuansing)
+-0.52977	101.55258	18	Hotel	Hotel kuantan	Kuantan Singingi
+-0.52980	101.57272	3	Government office	Kantor BAZNAS Kuansing	Jalan Jendral Sudirman No.98
+-0.52996	101.57084	27	Other places	Lapas Teluk Kuantan	Jalan Imam Bonjol 48
+-0.53009	101.53668	17	Hotel	Wisma Wzr	Kuantan Singingi
+-0.53011	101.56090	27	Park	Waterpark Pelangi Regency	Jl. Proklamasi
+-0.53013	101.56248	42	Other places	Kantor DAPM Narosa Ke.kuantan Tengah	Jl.Gatot Soebroto
+-0.53015	101.57207	13	Hospital	Klinik Dr. Ade Sista	Kuantan Singingi
+-0.53016	101.55857	26	Sport	Evolution Gym	Jl. Proklamasi
+-0.53018	101.57111	6	School	TK Islam Masjid Raya Teluk Kuantan	Kuantan Singingi
+-0.53018	101.57189	8	Bank	Bank Syariah Indonesia KCP Teluk Kuantan	Jl. Merdeka
+-0.53023	101.57180	41	Restaurant	Yanti Lado	Kelurahan Pasta, Jl. Merdeka
+-0.53026	101.56920	2	Beauty and barber	Syifa Cosmetic and Herbal	14, Jalan Diponegoro, Pasar Taluk
+-0.53026	101.56924	8	Shop	Baby House BRA	Jl. Diponegoro
+-0.53029	101.57264	34	Car and motorbike	Sinar Jaya Motor	Jalan Jendral Sudirman No.Kelurahan
+-0.53035	101.56938	7	Shop	Dimensi Komputer	Jl. Diponegoro No.Kelurahan
+-0.53039	101.57146	12	Mosque	Mesjid Raya Teluk Kuantan	Pasar Taluk Central Kuantan
+-0.53039	101.57453	14	Sport	Arena Pacu Jalur Teluk Kuantan	Jalan Jendral Sudirman No.178
+-0.53041	101.56245	25	Shop	Abone Computer	Jl. Belibis
+-0.53043	101.57182	4	Cafe	Kedai Kita	Jl. Merdeka Depan Mesjid Raya No.Kelurahan
+-0.53044	101.57267	28	School	SMA Negeri 1 Singingi Hilir	Jalan Jendral Sudirman No.01
+-0.53046	101.56294	21	Restaurant	Sinar Ombilin	Jalan Belibis Kelurahan Simpang Tiga Koto Taluk Kuantan Teng
+-0.53048	101.53646	22	School	Vega English Course	Perumahan Graha Kuantan
+-0.53056	101.57027	4	Sport	Lapangan Limuno	Pasar Taluk Central Kuantan
+-0.53057	101.57256	25	Restaurant	Kedai Mie Ipunk	Jalan Jendral Sudirman No.73
+-0.53057	101.57256	7	Restaurant	Ipung	Pasar Taluk Kuantan Samping Danamon
+-0.53060	101.57409	22	Cafe	Air akar taman jalur	Jl. K.H. Umar Usman
+-0.53063	101.55148	14	Hotel	Cempaka indah	Jl. Suka Maju
+-0.53063	101.55271	18	School	Sekretariat Universitas Terbuka Pokjar Kuansing	Jl. Ade Irma Suryani
+-0.53078	101.57258	26	Shop	Kuantan Optical	Jalan Jendral Sudirman No.Kelurahan
+-0.53079	101.56910	36	Shop	Toko Nia Plastik	Kuantan Singingi
+-0.53080	101.55252	53	Other places	Kios Pupuk Mandiri Tani	Kuantan Singingi
+-0.53081	101.56915	6	Shop	Haspati Ponsel	Jl. Diponegoro No.Kelurahan
+-0.53085	101.56908	33	Shop	Kuansing Smartphone	Jalan Diponegoro, Kelurahan No.2
+-0.53086	101.57356	40	Shop	Kuns Bettafish	Jl. K.H. Umar Usman
+-0.53088	101.56337	58	Other places	Praktek Drg. Umi Arpah Lubis	Jl. Belibis No.6
+-0.53089	101.56264	15	Hotel	Ponpes Ahmad Dahlan Teluk Kuantan	Kuantan Singingi
+-0.53090	101.56905	2	Shop	Cahaya Listrik	Jl.P. Diponegoro No.1
+-0.53091	101.56302	14	Cafe	Dapoer Saloni	Jalan Belibis No.7 Kelurahan Simpang Tiga
+-0.53091	101.56399	8	Mosque	Mesjid Mekkah Teluk Kuantan	Kuantan Singingi
+-0.53093	101.57249	25	Cafe	Kedai Kopi Mian	Jalan Jenderal Sudirman No.Kelurahan Beringin Taluk Kuantan
+-0.53096	101.57184	5	Restaurant	Warung Nasi Pecel Lele Putra Pendowo	Jl. Imam Bonjol
+-0.53096	101.57240	7	Restaurant	Pondok Ayam Cobe'an	Jalan Jendral Sudirman
+-0.53101	101.57188	35	Shop	Toko Jaya Abadi	Kuantan Singingi
+-0.53102	101.56232	14	School	PonPes Muhammadiyah Ahmad Dahlan	Jalan Raya Kalibakung-Banjaranyar 10
+-0.53106	101.56436	63	ATM	Irfan Jaya BRILink	Simpang Tiga Teluk Kuantan
+-0.53107	101.57194	5	Restaurant	RM. Simpang Raya	Jl. Imam Bonjol Kelurahan No.8
+-0.53116	101.56895	8	School	SD Negeri 001 Koto Taluk	Kuantan Singingi
+-0.53122	101.56369	25	School	SMP Negeri 5 Teluk Kuantan	Jalan Perintis Kemerdekaan
+-0.53124	101.57343	2	Sport	Zone Pancing	Jl. K.H. Umar Usman No.Desa
+-0.53127	101.57008	54	Other places	klinikdoktertaswin	Jalan Ahmad Yani 29
+-0.53129	101.56736	29	Travel	Kabupaten Kuansing	Kuantan Singingi
+-0.53132	101.57210	16	Cafe	Kedai kopi Mandiri	Kuantan Singingi
+-0.53136	101.56357	48	Restaurant	SP Coffee	Jl. Perintis Kemerdekaan
+-0.53136	101.56892	10	Hospital	Dr. Locie	Kuantan Singingi
+-0.53137	101.56897	5	Hospital	Klinik Dr Taswin	Pasar Taluk Central Kuantan
+-0.53141	101.57087	5	Government office	Kpu Kuantan Singingi	Jalan Lintas Timur 49
+-0.53146	101.56207	12	School	MR SS Course	Perumahan Cempaka Pandan Wangi Blok D/17, Sungai Jering
+-0.53146	101.56921	43	Shop	Uma Baby & Kids Fashion	Disamping apotek jalur, Jl. Achmad Yani
+-0.53147	101.56490	5	Car and motorbike	CV. Surya Kuansing	Jl. Achmad Yani
+-0.53147	101.56809	22	Cafe	Bamboe Cafe	Jalan Ahmad Yani 11
+-0.53147	101.56818	6	Restaurant	Indrako Toserba	Jalan Ahmad Yani 11
+-0.53147	101.56910	34	Shop	Toko Bintang Listrik	Jl. Achmad Yani
+-0.53149	101.53289	5	Shop	Elok Pelaminan	Jalan Sungai Rumbio Dusun Merbau Desa
+-0.53151	101.56357	27	Shop	ULY PONSEL	Jl. Perintis Kemerdekaan
+-0.53153	101.57233	53	Other places	Harmonis Taylor TELUK Kuantan	Jalan Imam Bonjol 19
+-0.53154	101.57241	33	Beauty and barber	barber shop aril	Jl. Imam Bonjol No.30
+-0.53155	101.57050	4	Government office	Pt.pln - Persero Taluk Kuantan	Jl Limuno Pasar Taluk
+-0.53156	101.56583	42	School	SD Negeri 002 Taluk Kuantan	Kuantan Singingi
+-0.53158	101.56747	17	Restaurant	Teluk Kuantan	Kuantan Singingi
+-0.53158	101.56799	91	ATM	ATM Bank Riau	Kantor Cabang Taluk Kuantan, JL. Jend. Sudirman, No. 114
+-0.53160	101.57023	33	Restaurant	Sate Madura	Jl. Limuno Barat
+-0.53161	101.57175	29	Cafe	Kedai Kopi Bersama	Jalan Jendral Sudirman
+-0.53166	101.56542	28	Cafe	Nusantara Koffie	Jl. Achmad Yani No.31
+-0.53166	101.57196	39	Shop	Toko Mas Amazona	Jalan Jendral Sudirman
+-0.53167	101.56605	37	Cafe	Kopicovi	Jl. Achmad Yani
+-0.53167	101.57168	13	Cafe	Kedai Kopi Sinar Bali	Jalan Jendral Sudirman
+-0.53168	101.56897	40	Beauty and barber	Dr Aesthetic Kuansing	Jalan Ahmad Yani 39
+-0.53175	101.56558	17	Hotel	Latifa Hotel	Jl. Jend.Ahmad Yani No.17
+-0.53175	101.56773	44	Shop	busana berhijab	Jalan Achmad Yani, Ps. 29566
+-0.53175	101.56945	28	Shop	Pari Ponsel	Jl. Achmad Yani No.Kelurahan
+-0.53178	101.56327	36	Other places	Smp N 1 Teluk Kuantan	Jl. Perintis Kemerdekaan No.15
+-0.53180	101.55856	1	Shop	Jaya Electronik	Jl. H. Halim
+-0.53183	101.56271	35	Cafe	Teras Kopi Caghonti	Jl. Perintis Kemerdekaan
+-0.53183	101.56935	41	Other places	Grapari Teluk Kuantan	Jl. Achmad Yani
+-0.53184	101.56275	10	Shop	Toko Awe	Jl. Perintis Kemerdekaan
+-0.53184	101.56739	8	Restaurant	Ampera Ajo Nuar	Jl. Achmad Yani
+-0.53184	101.56943	28	Beauty and barber	King's Barbershop	Jl. Achmad Yani No.Kelurahan
+-0.53186	101.56671	51	Other places	Pangkas Rambut Putra Jalur	Jl. Achmad Yani
+-0.53192	101.56644	8	Shop	Istana Parfum	Jl. Achmad Yani
+-0.53193	101.56975	9	Shop	Sinar Cellular	Jl. Achmad Yani No.Kelurahan
+-0.53195	101.56747	27	Restaurant	Ampera Sutan	Jl. Achmad Yani No.Kelurahan
+-0.53198	101.58241	40	Shop	Toko Anggrek	Jalan Jenderal Sudirman Taluk Kuantan Seberang Tlk. Hilir Ku
+-0.53199	101.56262	0	Indomaret	Indomaret	8f8cd2a2053144a
+-0.53203	101.57121	36	Shop	Jembatan Merah Online Shop	Jalan Jenderal Sudirman 15
+-0.53205	101.56977	22	Restaurant	Pecel Lele Cak Adoen	Jl. Achmad Yani No.Kelurahan
+-0.53206	101.56704	34	Pharmacy	APOTEK Indah	Jl. Achmad Yani
+-0.53211	101.56258	27	Other places	CV Al-Fazza Printing	Jl. Perintis Kemerdekaan
+-0.53213	101.57008	7	Shop	Toko Mas Mutiara	Jl. Achmad Yani
+-0.53215	101.55625	4	Church	Gereja Katolik St. Antonius Padua Teluk Kuantan	Jl. Padat Karya
+-0.53252	101.57027	50	Other places	Berlian Studio Photo Digital	Kuantan Singingi
+-0.53258	101.57053	5	Cafe	The Zona Coffee	Jalan Achmad Yani 6
+-0.53259	101.56711	46	Health	pengobatan vitalitas taluk kuantan	jl prof m Yamin pasar Taluk kuantan Singingi
+-0.53267	101.57082	15	Cafe	Ngocal JUICE	Jalan Perintis Kemerdekaan
+-0.53272	101.57045	31	Restaurant	Kedai Nurman	Jl. Jend.Ahmad Yani
+-0.53284	101.57090	2	Park	Taman Jalur	Pasar Taluk Central Kuantan
+-0.53288	101.56172	28	Shop	Juleha Bird Shop	Jl. Perintis Kemerdekaan
+-0.53290	101.56608	34	Cafe	Gerai Rakyat Teluk Kuantan	Jl. Oemar amin hoesin
+-0.53295	101.57063	38	Other places	Polsek Kuantan Tengah	Jalan Jati 1
+-0.53317	101.57101	41	Other places	SDN 009 Sako Margasari	Jalan Jendral Sudirman Desa Sako Margasari
+-0.53328	101.57064	43	Other places	Gedung Narosa Taluk Kuantan	Kuantan Singingi
+-0.53332	101.58346	8	Cafe	kebun anggur dan caffe	jln sukaramai no 01.kelurahan sei.jering taluk kuantan
+-0.53333	101.58298	14	School	Teknik Informatika - UNIKS	Jalan Gatot Subroto 7
+-0.53333	101.58298	15	Hospital	SMPN 6 Kuantan Mudik	Jalan Ahmad Riva’i Desa Luai, Kecamatan Kuantan Mudik, Kabup
+-0.53333	101.58298	22	Cafe	Bamboe Cafe	Jalan Ahmad Yani 11
+-0.53333	101.58298	27	Cafe	Coffee Mugs	Jl Proklamasi kemerdekaan kel sungai jering
+-0.53333	101.58298	37	Other places	Berkah Air Water Treatment	Beringin taluk dekat kantor desa beringin
+-0.53333	101.58298	38	Car and motorbike	Rizki Toyota Riau	Jl.H imam mundandar
+-0.53333	101.58298	40	Other places	SDN 009 Sako Margasari	Jalan Jendral Sudirman Desa Sako Margasari
+-0.53333	101.58298	42	Other places	Ud. Irfan Jaya	Samping MASJID MAKKAH
+-0.53333	101.58298	45	Other places	MTs Nahdatul Wathan LTD	Perhentian Luas Kec. LTD
+-0.53333	101.58298	8	Shop	Sumber Elektronik Taluk Kuantan	jalan jendral Sudirman samping apotik Kirzan
+-0.53334	101.56034	7	School	Aula SMAN 1 Teluk Kuantan	Kuantan Singingi
+-0.53334	101.56925	33	Shop	Jr. Cell	Jl. Datuk Bisai
+-0.53336	101.57103	9	Government office	Lppl Kuansing Fm	Jalan Linggarjati 2
+-0.53344	101.56033	6	School	SMA Negeri 1 Teluk Kuantan	Jl. Perintis Kemerdekaan
+-0.53351	101.57111	8	Shop	Sumber Elektronik Taluk Kuantan	jalan jendral Sudirman samping apotik Kirzan
+-0.53358	101.58723	37	Hotel	Amery Hotel	Jalan Belibis 110
+-0.53370	101.56770	28	School	Sman 1 Pangean	Kuantan Singingi
+-0.53378	101.56770	39	Shop	Rinjani Fashion	Jl. Achmad Yani
+-0.53407	101.57053	52	Other places	Wisma Jalur	Jl. Tugu Barat, Koto Taluk
+-0.53421	101.57028	6	Government office	Puskesmas teluk kuantan Kota	Kuantan Singingi
+-0.53422	101.55535	25	Clinic	Klinik Gigi drg. Arni Suharti	Kuantan Singingi
+-0.53430	101.55544	58	Other places	Ab Phituluiq Home Studio	Kuantan Singingi
+-0.53435	101.55916	-5	Gas station	SPBU Pertamina	Sei jering
+-0.53436	101.55940	67	Car and motorbike	Cucian Ripza	Jl. Perintis Kemerdekaan No.Kelurahan
+-0.53445	101.55779	7	Mosque	Masjid Baitul Hamdi	Jl. Padat Karya
+-0.53446	101.55934	4	Shop	Spring Florist Studio	Jl. Perintis Kemerdekaan No.101
+-0.53461	101.56989	3	Government office	Bawaslu Kuansing	Jl. Kesehatan (balai Diklat Kab.Kuansing)
+-0.53473	101.55857	33	Other places	Plasa Telkom Teluk Kuantan	Jl. Padat Karya
+-0.53530	101.56903	8	Mosque	Masjid Al-Jihad	Koto Taluk
+-0.53565	101.56017	46	Shop	Rasyid Payment	Gg. Duku
+-0.53585	101.56094	38	School	SDN 018 Koto Taluk	Kuantan Singingi
+-0.53591	101.55792	21	Hotel	Hotel Pujangga	Jl. Perintis Kemerdekaan
+-0.53599	101.55805	32	Hotel	Tri Hasanah	Kuantan Singingi
+-0.53601	101.55865	33	Sport	Gor Angkasa	Jl. Perintis Kemerdekaan
+-0.53636	101.55387	17	Sport	Pb Serumpun Jaya Raya	Jl. Karet
+-0.53663	101.55795	37	Other places	Klinik Pratama Indah Medika	Jl. Perintis Kemerdekaan No.Desa
+-0.53697	101.55766	6	Restaurant	Sate Anto Padang Panjang	Jl. Perintis Kemerdekaan
+-0.53715	101.55800	21	Hotel	Wisma Hasanah	Jalan Perintis Kemerdekaan No. 147 Simpang Tiga
+-0.53716	101.55883	9	Shop	Adel Haura Boutique	Jl. Perintis Kemerdekaan
+-0.53726	101.55792	49	Other places	Tami Kusya Makeup Artist	Jalan Perintis Kemerdekaan (Samping wisma Sabilion) JAO
+-0.53751	101.55763	1	Restaurant	BME Bakso Mbak Erna	Jl. Perintis Kemerdekaan
+-0.53787	101.55992	2	School	Sekolah Islam Aqzia	Jalur Dua Wisma Hasanah, Simpang Tiga
+-0.53828	101.55745	7	Pharmacy	Apotek Alita	Jl. Perintis Kemerdekaan
+-0.53917	101.55748	36	Other places	Pengadilan Negeri Teluk Kuantan	Jl. Perintis Kemerdekaan No.181
+-0.53938	101.55760	14	Hotel	Wisma Sabillion	Jln perintis kemerdekaan No.157
+-0.54035	101.55713	2	Health	RSIA Milano	Jl. Perintis Kemerdekaan
+-0.54108	101.55593	7	Hotel	MH Homestay	Jl. Perintis Kemerdekaan
+-0.54184	101.55328	29	Cafe	Kedai Kopi Alung	Jl. Lintas Lubuk Jambi - Kari simp. Ceberlin No.14
+-0.54216	101.55302	17	Shop	Asa Elektronik	Jl. Perintis Kemerdekaan
+-0.54222	101.56561	38	Mosque	Masjid Imam Asy-Syafii - Taluk Kuantan	Simandolak
+-0.54293	101.57251	24	Mosque	Surau Nurul Yaqin	Unnamed Road
+-0.54376	101.55153	12	Restaurant	Rumah Makan Elok Saiyo	Jl. Perintis Kemerdekaan No.Desa
+-0.54398	101.55093	4	Shop	Hoki Pet Shop and Dokter Hewan	Kari, Jl. Perintis Kemerdekaan No.Desa
+-0.54412	101.55094	65	Car and motorbike	Cucian Anda	Kari, Jl. Perintis Kemerdekaan No.Desa
+-0.54462	101.54950	38	Other places	Klinik Khalifah Medika	Jalan Perintis Kemerdekaan Sungai Rumbio
+-0.54471	101.54926	35	Other places	Kita Store	Jl. Lintas Lubuk Jambi - Kari
+-0.54493	101.54762	14	Restaurant	Raja Kuliner	Jalan Perintis Kemerdekaan No.Desa
+-0.54503	101.54733	40	Other places	Klinik Kari Medika	Jl. Lintas Lubuk Jambi - Kari
+-0.54522	101.54468	26	Mosque	Masjid Nurul Iman	Koto Kari, Kuantan Tengah, Kuantan Singingi
+-0.54522	101.55043	28	Mosque	Masjid Baitul Hikmah	Kuantan Singingi
+-0.54646	101.54402	38	Restaurant	Sate Pariaman	Jl. Lintas Lubuk Jambi - Kari
+-0.54741	101.54293	8	Shop	Shakeel Sports & Clothing	Jl. Lintas Lubuk Jambi - Kari
+-0.54787	101.58681	32	Other places	Pondok Pesantren Nurul Islam guntor - PPNI	kampung baru, gunung toar, kuantan singingi, riau
+-0.54855	101.59128	51	Other places	KOne Hydroponic	Dusun Pinjongek, Desa Beringin Taluk, Kecamatan Kuantan Teng
+-0.54855	101.59128	8	Cafe	Kafe Geprek Bohay	Ps. Taluk, Kuantan Tengah, Kabupaten Kuantan Singingi, Riau
+-0.54944	101.54150	26	Restaurant	Pecel Lele Dua Putra	Jl. Lintas Lubuk Jambi - Kari
+-0.55005	101.54361	46	Other places	Lapangan Sepakbola Kenegerian Kari	Pintu Gobang Central Kuantan
+-0.55264	101.53941	66	Other places	TAM Studio Foto	Jl. Lintas Lubuk Jambi - Kari
+-0.55287	101.53619	50	Other places	Puskesmas Kari	Kuantan Tengah
+-0.55338	101.53878	6	Mosque	Masjid Al-Hidayah	Pintu Gobang
+-0.55489	101.56627	38	Cafe	Kedai Sarapan	Kuantan Singingi
+-0.55682	101.52438	25	Hospital	Klinik Pratama Syahira Medika	Jl. Brawijaya
+-0.56021	101.52225	16	Shop	Toko Central Keramik Kuansing	jln. Brawijaya kilo m 6, Desa Sitorajo kari, Kec.Kuantan ten
+-0.57360	101.51882	4	Shop	Rety Ponsel	Jalan Lintas Taluk Kuantan - Lubuk Jambi, Desa Pisang Berebu
+-0.58280	101.51514	30	Mosque	Masjid Ar Rahman	Gunung Toar
+-0.58479	101.50819	12	Government office	Kantor Camat Gunung Toar	Tang Bunai
+-0.58497	101.50655	35	School	PAUD Kembang Harapan	Jalan Al-Ikhlas
+-0.58521	101.51119	43	School	Pondok Pesantren Nurul Islam	Kuantan Singingi
+-0.58596	101.50970	35	Other places	Gunung Toar, Kuantan Singingi, Riau	Jalan lintas Lubuk Jambi - Taluk Kuantan
+-0.58670	101.50326	24	Government office	Kormi Kuansing	Jalan A Yani 19
+-0.58704	101.51107	70	Other places	Batik Tulis Anak Kuantan	Jl.UDKP No.07, RT.02/RW.02
+-0.59068	101.51940	30	Government office	Kantor Kepala Desa Lubuk Terentang	Gunung Toar

@@ -1,0 +1,405 @@
+-5.30094	105.03248	7	Church	Gereja Katolik Santo Damianus	Unnamed Road
+-5.30098	105.03020	26	Hospital	Puskesmas Panggungrejo Utara	Pringsewu
+-5.30104	105.03110	34	Car and motorbike	Aksal Motor	JL Raya Rowo Rejo, Panggung Rejo, Sukoharjo
+-5.30112	105.03027	30	Church	Gereja Bethel Indonesia Panggung Rejo	Unnamed Road
+-5.30166	105.00613	46	Restaurant	Nizam betta official	Pringsewu
+-5.30214	105.03229	68	Other places	Rojo Ijo Banana Fresh	Gg. Kemuning
+-5.30235	105.02056	44	Shop	Toko Yanti Deni	Jalan Pandan Sari, RT 5 RW 3
+-5.30255	105.01624	52	Car and motorbike	Steam Motor & Tambal Saryono	JL Pandan Sari, RT 4 RW 2
+-5.30263	105.00486	38	Shop	Gwen Fashion Pandansurat	Pringsewu
+-5.30265	105.01767	47	Shop	Amat Variasi	JL Pasar Pandan Sari, RT. 004 RW. 002, Pandan Sari, Sukoharj
+-5.31088	105.00613	46	Shop	Shasha Offline Shop	Pringsewu
+-5.31205	105.00436	29	Place of worship	Pura Dharma Loka	Jalan Raya
+-5.31222	105.00719	20	Government office	PPS Enggalrejo	Enggal rejo
+-5.31222	105.00719	38	Other places	Kiara Aqiqah Farm	Kalioyot. Pandansari, Sukoharjo. Pringsewu Lampung
+-5.32686	105.09470	1	Minimarket	Warung Dirga	Dusun adimulyo III Rt/Rw 004, 004
+-5.32881	105.07542	42	Restaurant	Kedai BABABA	Jl. Jambu Batu
+-5.32922	105.09480	22	Restaurant	Sambal Mewah Bernoeng Resto	Jl Raya Ganjaran Gg Masjid Al Jami No.79
+-5.33061	105.05867	22	Restaurant	src diana	Jl. Jambu Batu
+-5.33111	105.08052	62	Other places	SDN 30 Negeri Katon	Jl. Pemuda
+-5.33572	105.00703	43	Other places	Wai Buluh	
+-5.33646	105.04380	46	Other places	Fariz Aluminium	jl.sadewa
+-5.33651	105.04403	42	Other places	UPT Puskesmas Sriwijaya Mataram	Sriwijaya Mataram
+-5.33652	105.04380	23	Government office	Balai Desa Mataram	Mataram Gading Rejo
+-5.33741	105.08031	16	Restaurant	Warung Farhan	karangrejo
+-5.33817	105.08057	6	Restaurant	Kletikan Yan Yan	karang Rejo, kec negeri Katon,pesawaran lampung
+-5.33829	105.08363	15	Shop	Toko lia karang rejo	
+-5.33888	105.03914	17	Mosque	Masjid Al-Ikhlas	Jalan Mataram 15
+-5.33950	105.09425	22	Restaurant	Pasar Desa Kalirejo	Jl. Branti Raya
+-5.34328	105.01266	23	Government office	Kota Baru, Lampung	Perguruan Tinggi Nasional, No. 88
+-5.34460	105.00197	22	Government office	KPU Kabupaten Pringsewu	Jl. Raya Pemda Pringsewu
+-5.34461	105.00448	24	Government office	Kantor Inspektorat Kabupaten Pringsewu	Pringsewu
+-5.34503	105.00386	62	Other places	Dinas Pendidikan Pringsewu	Jalan Jenderal Sudirman 401
+-5.34510	105.00613	25	Government office	Humas Pemkab Pringsewu	Sekretariat Daerah Kabupaten Pringsewu \nKomplek Perkantoran
+-5.34523	105.00766	49	Other places	Lapangan Pemerintah Kabupaten Pringsewu	Klaten
+-5.34532	105.06144	18	Restaurant	Pupuk telek ayam telor murni	Pringsewu
+-5.34588	105.01090	47	Other places	BPKAD Kabupaten Pringsewu	Pringsewu
+-5.34638	105.00615	16	Government office	Kantor Kejaksaan Negeri Pringsewu Provinsi Lampung	Pringsewu
+-5.34687	105.04053	12	School	D'Pals Home Learning Center	Jalan Pasir Luhur 1
+-5.34695	105.01090	34	Other places	Rumahhantaranmamiel	Jln dadirejo komplek pasar jatirejo
+-5.34719	105.07288	69	Car and motorbike	Toko Lili	Jalan Raya Purworejo
+-5.34733	105.02951	63	Car and motorbike	Kelud Motor	Jalan Raya Kelud 246
+-5.34737	105.07557	10	Shop	Ataya Kidz Store	Jl Letnan Saidi Desa
+-5.34741	105.07284	46	Other places	Leo cell	Jalan Raya Purworejo 35
+-5.34772	105.03429	9	Restaurant	Toko Raeni	Jalan Mataram, RT. 05/03
+-5.34780	105.07762	4	School	Ponpes Nurul Iman Pesawaran	Purworejo Negeri Katon
+-5.34784	105.07767	22	School	SMP IT Nurul Iman	Pesawaran
+-5.34788	105.03355	15	Mosque	Masjid Al-Ikhlas	Jalan Mataram 15
+-5.34820	105.07322	31	School	Tk Gotong royong	Pesawaran
+-5.34841	105.03374	55	Other places	Pemborong Jasa Tukang Bangunan	Pringsewu
+-5.34883	105.06789	3	Shop	SRC Khumaira Tegalsari Gadingrejo	Jl. Raya Tegalsari Gadingrejo
+-5.34893	105.04377	51	Other places	Zayank Betta Fish	Jl. Raya Tulung Agung No.100 RT/RW 001/005 Dusun Tulung Rejo
+-5.34905	105.05865	36	Other places	SMA Negeri 1 Gadingrejo	Jalan Tegal Sari 1
+-5.34917	105.06274	16	Shop	Sarjana Cellular	Jl. Raya Purworejo
+-5.34924	105.06155	33	School	SMA Tegalsari Gadingrejo	Jalan Tegal Sari
+-5.34930	105.06029	32	Sport	TGS Raya Badminton Club	Pringsewu
+-5.34932	105.03010	6	Restaurant	Pasar Yogyakarta	Jl. Panglima Polim Jl. Raya Yogyakarta Selatan
+-5.34938	105.06966	8	Shop	Amri Cell	Jl. Tegalsari
+-5.34946	105.06717	30	Mosque	Masjid Baiturrohman Tegalsari	Pesawaran
+-5.34973	105.02677	23	Restaurant	Mie pangsit rudi	Jl. Raya Yogyakarta Barat
+-5.34975	105.07359	3	Government office	Desa Purworejo Kec. Negerikaton Kab. Pesawaran	Pesawaran
+-5.34992	105.07433	10	Health	Klinik Purworejo Medical Centre - PMC	Pesawaran
+-5.35024	105.02177	39	Other places	Klinik Api Pringsewu	desa Klaten kec Gadingrejo kab Pringsewu
+-5.35073	105.01286	47	Pharmacy	Cakra Farma CV	Jalan Kesehatan I 2
+-5.35077	105.02283	58	Other places	Base Camp V 2 L A S T	Jl. Raya Yogyakarta Barat (Depan Masjid Al-Barokah)
+-5.35084	105.02934	27	Mosque	Musholah Almaghfiroh	Jl. Kediri Raya
+-5.35103	105.02246	5	Shop	Kurnia Cell	Jl. Raya Yogyakarta Barat No.45
+-5.35133	105.02112	45	Cafe	karena Kopi	Pringsewu
+-5.35177	105.01966	34	Shop	Awara Service Elektronik	JL Raya Gadingrejo Timur, RT 02 RW 01, Gadingrejo
+-5.35210	105.07780	48	Other places	Smkn 1 Negeri Katon	DESA PURWOREJO NEGERI KATON
+-5.35255	105.05539	4	Shop	Counter Ry Cell	Jl. KH. R. Moh. Rosyidi, Tulungagung, Gadingrejo, Pringsewu
+-5.35287	105.01526	2	Government office	Bkpsdm Pringsewu	Jl. Raya Pemda Pringsewu, Jogyakarta, Gading Rejo, Kabupaten
+-5.35365	105.02316	18	Hotel	Buluwangi	jln.smk n 1 gadingrejo
+-5.35393	105.01803	43	Car and motorbike	Bengkel Mobil Waluyo	Jl. Manggis
+-5.35458	105.03026	32	Other places	Dealer honda pringsewu	jl.tambahsari kecamatan gadingrejo.depan SPBU TAMBAHSARI
+-5.35461	105.02045	36	Other places	Bulurejo, Gading Rejo, Pringsewu	Pringsewu
+-5.35500	105.00400	37	Other places	Bulukarto, Gading Rejo, Pringsewu	Pringsewu
+-5.35562	105.07582	12	Hotel	OYO HOMES 91255 Desa Wisata Embung Purworejo Syariah	Purworejo, Pesawaran, Lampung, 35371, Indonesia, Lampung
+-5.35566	105.06239	51	Other places	Bibit Azolla	Jln Lentera Harapan, Tegalsari, Gadingrejo
+-5.35576	105.06132	26	Mosque	Masjid At-TAQWA	Pringsewu
+-5.35705	105.00450	59	Other places	Yayasan Arrohman	Pringsewu
+-5.35752	105.00130	1	School	Rumah Tahfizh Al-Furqon	Jl. Ahmad Yani Gang Rawa IV, RT. 9 / RW. 3, Sidoharjo, Pring
+-5.35894	105.00847	7	Restaurant	Pondok Makan Kelapa Gading	Wates Gading Rejo
+-5.35900	105.06110	46	Hotel	Kobe Boarding House	Jl. Nangka
+-5.35968	105.06007	12	School	SMA Negeri 1 Gading Rejo	Tegalsari Highway No.001
+-5.35983	105.02470	31	Health	Al-Barkah wound care center	Pringsewu
+-5.35992	105.06132	8	Shop	Berkah Elektronik dan Furnitur	Jl. Raden Fatah Intan
+-5.36047	105.00703	5	School	SD Citra Bangsa	Jl. Pelita 2
+-5.36093	105.00546	10	School	D'Pals Home Learning Center	Jalan Pasir Luhur 1
+-5.36100	105.02099	36	Other places	Bulurejo, Gading Rejo, Pringsewu	Pringsewu
+-5.36136	105.04259	40	Other places	kios burung Mas Niki	desa tulungagung kecamatan gadingrejo
+-5.36160	105.00607	30	Beauty and barber	Nal's Barbershop	Jl. Pelita 2
+-5.36208	105.00558	35	Restaurant	Warung Soto Mbah Karmini	Pringsewu
+-5.36235	105.06077	26	School	PPHQ jatirenggo	Jl.mulawarman
+-5.36253	105.02321	34	Park	Pemancingan Kumbul Syahdu	Desa Bulurejo Kecamatan Gadingrejo
+-5.36281	105.00027	11	Shop	Multimart Belanja Cerdas Pringsewu III	Multimart Pringsewu
+-5.36283	105.00000	7	Shop	Multi Mart Pringsewu	Jl. Ahmad Yani
+-5.36285	105.02551	8	School	SMK Negeri 1 Gading Rejo	Jalan Raya Bulumanis No.KM. 1, RW.5
+-5.36293	105.00038	6	Shop	Sharp Servis Resmi Pringsewu	Jl. Ahmad Yani
+-5.36295	105.00072	13	Hospital	Klinik Dr Ulinnuha	Jalan Ahmad Yani
+-5.36297	105.00027	24	Restaurant	Armada Toko Plastik & Bahan Kue	samping multimart 1000, Jl. Ahmad Yani
+-5.36330	105.09449	14	Restaurant	Toko Makanan Ringan Berkah Gendis	Pesawaran
+-5.36373	105.00359	12	Government office	Kecamatan Gadingrejo	Jl.Raya Gadingrejo
+-5.36373	105.00359	14	School	SMK Widyayahya	Gading Rejo Perengsewu
+-5.36373	105.00359	3	Shop	Kafila Mart Gadingrejo	Jalan raya wonokriyo, gadingrejo kab pringsewu
+-5.36373	105.00359	53	Other places	SMK Patria Gadingrejo	Gadingrejo
+-5.36374	105.09494	9	Shop	kueasha	Jalan Branti Raya Belakang Balai Desa Karang Anyar - Gedung
+-5.36381	105.00386	48	Other places	ChaChaMilkTea	Jalan Ahmad Yani
+-5.36384	105.09454	34	Shop	SgPlafon	Jalan terusan beranti raya, Negri katon , Pesawaran
+-5.36391	105.00300	27	Restaurant	Bakso Karunia 1	Pringsewu
+-5.36400	105.09434	24	Restaurant	Sambal Mewah Bernoeng Resto	Jl Raya Ganjaran Gg Masjid Al Jami No.79
+-5.36400	105.09434	25	Hospital	Minji	Badan Pusat Statistik Kabupaten Pesawaran, Jalan Ahmad Yani
+-5.36419	105.00459	13	Restaurant	Tugu Gajah Pringsewu	Pringsewu
+-5.36423	105.00356	37	Other places	Bulukarto, Gading Rejo, Pringsewu	Pringsewu
+-5.36427	105.00489	12	Restaurant	Rumah Makan Perkut	Lampung Piring Sewu
+-5.36463	105.00475	25	Cafe	Cafe atlantis	depan tugu gajah pringsewu
+-5.36470	105.06014	8	Restaurant	Warung Qurrota	Jl. Tegalsari No.Km. 01
+-5.36500	105.00106	18	Restaurant	Athallah Frozen	Jl. Raya Bulukarto
+-5.36523	105.00134	10	Shop	Toko Harapan Jaya	Jl. Raya Wates
+-5.36662	105.06049	4	School	SMK Yapema Gading Rejo	Jl. Bima No.54
+-5.36700	105.06059	27	Government office	bps_pringsewu	Jalan Raya Tegalsari 53
+-5.36704	105.06042	15	School	SMA Muhammadiyah Gading Rejo	Jalan Raya Tegalsari 53
+-5.36723	105.05976	3	Mosque	Masjid Al Aqsha	Jl. Tegalsari Gg. Sengon, Wonodadi Utara Kecamatan Gadingrej
+-5.36750	105.06030	3	Shop	Azwa Phone Store	Jl. Raya Tegalsari Depan SMA Muhammadiyah Gading Rejo, Pring
+-5.36758	105.09534	46	Travel	CIVI TRANS	Jl. Branti Raya Desa Karang anyar Kecamatan Gedong tataan Ka
+-5.36759	105.06033	32	Beauty and barber	Nugros Barbershop	Jl. Tegalsari
+-5.36793	105.06046	58	Other places	Praktek Dokter Aswan Jhonet	Jl SMAN 1 Gading Rejo Wonokarto
+-5.36805	105.02718	67	Other places	Santri Jalanan	Jl. Lkr. Utara Pringsewu
+-5.36810	105.00932	12	Shop	Madu Elqowiy	Jl. lentera harapan, jl Sawo Purwosari Gadingrejo Pringsewu
+-5.36810	105.00932	20	Restaurant	Radja Pindang Andalas Resto	Tambah sari , Gadingrejo , Tambak rejo barat ,Kec.Gadingrejo
+-5.36810	105.00932	29	Other places	Optik Mulya Jaya	jalan nawatama gang arafah, RT/5 RW/1. podomoro Pringsewu
+-5.36810	105.00932	36	Other places	Tunas Honda Gading Rejo	Gading Rejo Pringsewu
+-5.36810	105.00932	41	Other places	Smk Widya Yahya	Gadingrejo
+-5.36810	105.00932	44	Other places	Wisata Dakwah Pringsewu	Jalan Pondok Pesantren Islam Al Anshor Putri, Dusun Way Baya
+-5.36810	105.00932	50	Other places	Bibit Azolla	Jln Lentera Harapan, Tegalsari, Gadingrejo
+-5.36810	105.00932	52	Other places	Pringsewu Bersenyum Maniss	Jl. Raya Wates, Gadingrejo, Pringsewu, Lampung
+-5.36877	105.04289	51	Other places	TK Al Azhar 7	Pringsewu
+-5.36889	105.09833	47	Other places	Erda Laundry	jln beranti raya ds kesugihan no 32 karang anyar.kec gedong
+-5.36897	105.01005	28	Shop	ABC Store Pringsewu	Jl. Ahmad Yani Gading Rejo
+-5.36921	105.05757	21	Government office	Pekon Wonodadi Utara	Jalan Ahmad Yani
+-5.36983	105.05559	24	Shop	Sahabat Pulsa Cell	Gadingrejo, Pringsewu, lampung
+-5.36988	105.07697	32	Other places	SMKS Yapema Gading Rejo	Pringsewu
+-5.36989	105.06577	13	Mosque	Masjid Al Muttaqin	Pringsewu
+-5.36997	105.06110	40	Shop	Senyum Cellular	Jl. Raden Intan
+-5.37018	105.05251	2	School	IBN Lampung	Jl. Irigasi, Wonodadi, Gadigrejo
+-5.37031	105.05632	66	Car and motorbike	Pius 00	JL. A. Yani, No. 1077, Pekon Wonodadi Utara, Gading Rejo, 35
+-5.37033	105.06046	40	Shop	Daya Com	JL Bima, No. 706, Wonodadi, Gadingrejo
+-5.37037	105.05273	30	Other places	Karaoke Mutiara	Jl. Ahmad Yani No.16
+-5.37040	105.05119	4	School	STMIK Pringsewu Kampus B	Jl. Ahmad Yani
+-5.37048	105.05875	36	Restaurant	Warung Sate Bang Anwar	Pringsewu
+-5.37053	105.04881	16	Cafe	De' Classic Cafe	Gading Rejo
+-5.37053	105.05893	30	Shop	Jajanpolosan	Jl. Kenanga
+-5.37067	105.04981	30	Other places	Polsek Gadingrejo	Jl. Raya Gadingrejo
+-5.37071	105.05695	8	Mosque	Masjid Hidayatulloh	wonokarto,gadingrejo,pringsewu,lampung
+-5.37087	105.06061	47	Shop	Sarjana Cellular Gadingrejo	Tegalsari GADINGREJO
+-5.37117	105.05696	38	Bank	Koperasi Sehati Makmur Abadi	Pringsewu
+-5.37121	105.04944	3	Government office	Badan Pusat Statistik Kabupaten Pringsewu	Jl. Raya Gadingrejo No.KM.33
+-5.37131	105.05697	50	Other places	Parahyangan gorden	Pringsewu
+-5.37131	105.07465	9	Restaurant	Saung Sewu Resto	Kutoarjo Gedong Tataan
+-5.37144	105.04561	18	Beach	Pantai Klara TNI AL LAMPUNG	Pringsewu
+-5.37167	105.04813	35	Restaurant	Bakso Kelingan	Jalan Ahmad Yani
+-5.37174	105.05730	39	Other places	Polsek Gadingrejo	Jl. Raya Gadingrejo
+-5.37180	105.04793	11	Shop	Kafila Mart Gadingrejo	Jalan raya wonokriyo, gadingrejo kab pringsewu
+-5.37181	105.06351	7	Cafe	Ben'to Tembakau	Jalan dewiratih 2 no.09 RT/RW 01/01
+-5.37184	105.04668	9	School	MI Swasta Az-Zahra	JL. Raya Adiluwih, Adiluwih
+-5.37192	105.04704	6	Restaurant	Lesehan Mbok Madjem	Jl. Raya Wates No.1324
+-5.37210	105.05775	27	Other places	Klinik Kosasih Gading Rejo	Pringsewu
+-5.37221	105.05786	9	Shop	Awa Cell grosir sparpate lcd handphone	JL Raya Gading Rejo, RT 01 RW 01, Wonodadi, Gading Rejo Gadi
+-5.37223	105.05743	68	Other places	Klinik Dokter Gigi Fery	JL. Raya Gadingrejo, Wonokarto no. 2046, RT./001/RW./008
+-5.37239	105.01237	18	Cafe	Resh Area Pringswu	Pringsewu
+-5.37239	105.05793	67	ATM	Bank BRI ATM	Jl. Raya Tulung Agung
+-5.37243	105.05730	5	Minimarket	Rizqi Galeri	Gg. Flamboyan Wonokarto, RW.08
+-5.37248	105.07543	21	Shop	Big Moom Shoop	Gadingrejo Timur
+-5.37250	105.05832	39	Mosque	Masjid Agung	Gading rejo
+-5.37266	105.05864	20	School	Psikologi UAP	Jl. A Yani No. 1 A Tambak Rejo, Wonodadi, Kec. Pringsewu, Ka
+-5.37267	105.05835	34	Car and motorbike	Duta Motor	JL. Raya Pasar Gading Rejo, No. 2227, Wonodadi, Gading Rejo
+-5.37282	105.05885	47	Shop	Toko Murahati	Jl. Raya Gadingrejo No.2340
+-5.37282	105.05888	31	Bank	Bank BRI UNIT Pringsewu	Jl. Ahmad Yani No.2243
+-5.37284	105.05894	26	Shop	Rahila Cell	Jl. Ahmad Yani
+-5.37287	105.05899	9	Shop	Optik Surya Abadi	JL Raya Gadingrejo, No. 6A, Wonodadi, Gading Rejo
+-5.37288	105.05906	48	Other places	Luwi Cell 2 Gadingrejo	Jln raya pasar
+-5.37289	105.05808	22	Restaurant	Jaya Bakery Gading Rejo	Wonodadi Gading Rejo
+-5.37290	105.05907	6	Shop	Oppo Store	Jl. Ahmad Yani No.2248
+-5.37292	105.05965	-3	Gas station	SPBU Pertamina	Jalan Tegal Sari 23
+-5.37296	105.01265	29	Government office	Dinas Pertanian Tanaman Pangan dan Hortikultura	Jl. Raya Wates
+-5.37296	105.04484	62	Car and motorbike	Cucian Mobil Suminto	JL Raya Wonokriyo, RT. 01 RW. 06, Wonodadi, Gading Rejo
+-5.37298	105.05955	51	Other places	Bakso Solo Baru	Jalan Ahmad Yani
+-5.37299	105.05889	50	Other places	Restu Jok Motor & Plat Nomor	Jl. Ahmad Yani, Pasar Gading Rejo
+-5.37305	105.05964	29	Government office	Ponpes Sabilillah Gading REJO	Wonokarto kec.gading rejo pringsewu
+-5.37307	105.05913	29	Health	Gadingrejo	Jl. Srikandi 101, Gadingrejo
+-5.37313	105.05964	7	Bank	Bank Lampung Gading Rejo	Jl. Ganjaran
+-5.37314	105.05964	72	Other places	Ponpes Dai Intrepreneur	Wonodadi Gadingrejo Pringsewu Lampung
+-5.37320	105.05987	19	Government office	Pekon Wonodadi Utara	Jalan Ahmad Yani
+-5.37320	105.06148	24	Church	Gereja Yustinus Martir Gading Rejo	Pringsewu
+-5.37322	105.07970	28	Car and motorbike	Roda Ban Bolon	Timur (Depan Pabrik Roti, Jordan, Jl. Ahmad Yani No.17
+-5.37323	105.05968	23	Restaurant	Warung Sate Bang Sony	Jl. Ganjaran
+-5.37327	105.07143	14	Shop	Penjahit Alfan Gadingrejo	Gadingrejo,Pringsewu
+-5.37329	105.05978	15	Restaurant	Mie Pangsit Mas Dakir	Jalan Ahmad Yani
+-5.37330	105.08606	40	Other places	Nairo Karya Persada Galery Alumunium, Rangka Baja ringan dll	Kutoarjo 1 Gg Sentana 3 Rt /Rw :001/001 Kelurahan Kutoarjo k
+-5.37331	105.05959	4	Shop	Chi Chi Elektronik	Jalan Raya
+-5.37332	105.06037	14	Shop	Toko Cha-Cha Gading Rejo	Pasar Gadingrejo
+-5.37335	105.06042	20	Government office	Pasar Gading Rejo Kab. Pringsewu	Pasar
+-5.37339	105.01230	21	Cafe	Kedai Laborate	Jalan Ahmad Yani
+-5.37344	105.06037	23	School	Paud Bina Melati 1 Mataram	Jl. SMPN 3 GADINGREJO
+-5.37344	105.06037	25	Government office	Pekon Wates Gadingrejo	Jalan Raya Wates KM 36 Pekon Wates Kecamatan Gadingrejo Kabu
+-5.37344	105.06037	36	Other places	TK ALAM Alkanzu	jl krandegan raya no 98, kec Gading Rejo, kab Pringsewu, pro
+-5.37344	105.06037	47	Other places	Nerd studio	Samping Bank BRI, JL. Raya, Tambak Rejo, Kec. Gading Rejo, K
+-5.37344	105.06037	51	Other places	HARI SALON	gadingrejo kecamatan gadingrejo,pringsewu lampung
+-5.37344	105.06037	6	School	Pondok Pesantren Islam Al Anshor Putri	Way Bayas, Panjerejo, Gadingrejo
+-5.37347	105.06023	31	Shop	Toko Cha-cha (Toys Shop)	Pasar Gadingrejo
+-5.37355	105.06245	24	School	SD Negeri 1 Gadingrejo	Pringsewu
+-5.37355	105.07226	26	Shop	Omah Jahit Hesty	Jl.Sadewa, RT.3/RW.1, Pekon Tulung Agung, Gading Rejo\nMap
+-5.37358	105.05341	5	School	STMIK Pringsewu Kampus B	Jl. Ahmad Yani
+-5.37358	105.06010	34	Restaurant	Nasi Goreng Sidul	Jl. Raya Gadingrejo No.132
+-5.37359	105.06040	44	Shop	Anggun	Jl. Raya Gadingrejo No.66
+-5.37361	105.06027	30	Shop	Toko Sepatu Azzahra	Jl. Sektor Ps
+-5.37368	105.05991	14	Bank	Bank BRI 0811342428	Unit Gading Rejo
+-5.37370	105.06026	31	Car and motorbike	Bengkel Mobil Sumber Makmur Motor Pringsewu	Gading Rejo Kel., Gading Rejo, Pringsewu, Indonesia
+-5.37380	105.04645	39	Restaurant	Geblek Mbah Nah	Jl. Cendrawasih
+-5.37383	105.06081	28	Restaurant	Mie Pangsit Hambali	Jalan Raya Gading Rejo
+-5.37385	105.05799	34	Shop	Pangkalan Gas Sunarto (Sejak 2007)	wonodadi, Jl. Anggrek I
+-5.37386	105.05950	19	Restaurant	Pasar Gading Bawah	Jalan Raya Gadingrejo
+-5.37386	105.06242	26	Other places	Puskesmas Gadingrejo	Jl. Dewi Ratih III
+-5.37393	105.06133	42	Other places	Terminal Gading Rejo	Jalan Ahmad Yani
+-5.37394	105.08390	20	School	Sanggar Sinau Ahe	Jl. Sentana
+-5.37395	105.06049	63	Other places	BMT Assyafi'iyah Gadingrejo	Jl. Srikandi No.101
+-5.37398	105.08366	22	School	Sanggar Sinau Kz Ahe	Jl. Sentana
+-5.37403	105.07758	44	School	Rumah Ahe Gadingrejo Timur	Pringsewu
+-5.37409	105.05907	28	Other places	meyezstudio	Jalan Raden Intan 232
+-5.37409	105.05907	32	Other places	Meyez Studio	Jl. Raden Intan No.186
+-5.37422	105.07010	4	Shop	Tara Cell	Jalan Ahmad Yani 152
+-5.37427	105.04075	1	School	Universitas Aisyah Pringsewu	Jl. Ahmad Yani No.1 A
+-5.37428	105.01336	7	Government office	Rapemda Pringsewu FM	Komplek Rest Area Km 37 Wates
+-5.37464	105.04082	17	Government office	Dinas Komunikasi & Informatika Kabupaten Pringsewu	Pringsewu
+-5.37469	105.06794	31	School	Lembaga Pendidikan Widya Yahya	Jl. Raya Gadingrejo No.14
+-5.37474	105.06297	26	School	SMPN 1 Gadingrejo	Jl. Raya Gadingrejo
+-5.37475	105.06167	51	Other places	Koperasi SahabatKu	Jalan Raya Gadingrejo 2
+-5.37478	105.06528	2	School	SMK Telkom Lampung	Jalan Raya Gadingrejo
+-5.37479	105.06438	13	Restaurant	Asano Pringsewu	Jalan Kesehatan 14
+-5.37482	105.06477	2	School	SMPIT Auladina Indonesia	Jalan Raya Gadingrejo 14
+-5.37485	105.04044	42	Restaurant	D'master fried chicken uap	Jl. Raya Wates No.41
+-5.37486	105.05832	2	School	Smp N3 Gadingrejo	Jl.Raya Mataram
+-5.37491	105.06389	24	Car and motorbike	Tunas Honda Pringsewu	Jalan Raya Gadingrejo 66
+-5.37493	105.06388	23	School	SMP Muhammadiyah 1 Gading Rejo	Jl. Raya Gadingrejo No.43
+-5.37494	105.06800	17	School	Kelas Karyawan Stie Krakatau	Jl. Raya Gadingrejo No.14
+-5.37498	105.04002	3	Restaurant	Ampera Kamang	Jl. Raya Wates No.16
+-5.37500	105.06800	33	Other places	SMK Widya Yahya	Jl. Pusat Kota Gadingrejo
+-5.37501	105.06824	36	Other places	TK ALAM Alkanzu	jl krandegan raya no 98, kec Gading Rejo, kab Pringsewu, pro
+-5.37502	105.06335	48	Other places	IWAPI Lampung Kripik Tahu Lis	jln satria gg tahu gadingrejo
+-5.37502	105.06335	48	Other places	Pemborong Bangunan Lampung	jl. Punta dewa no 92. desa krandegan kec gadingrejo kab. pri
+-5.37503	105.06285	9	Restaurant	Citra Rasa	Jl. Raya Gadingrejo No.02
+-5.37503	105.06702	19	Cafe	Bingxue Gadingrejo	Jalan Ahmad Yani 1
+-5.37506	105.06432	1	School	Pondok Pesantren Islam Al Anshor Putri	Way Bayas, Panjerejo, Gadingrejo
+-5.37506	105.06432	11	Government office	Pemerintah Pekon Blitarejo	Jl. Raya Pekon Blitarejo RT 006 RW 002 Kec. Gadingrejo Kab
+-5.37506	105.06432	31	Other places	Penjahit ALFAN Gadingrejo	Jl.Lintas Barat No.132 kel.Gadingrejo Kec Gadingrejo kompl.R
+-5.37507	105.06421	29	Restaurant	Jaya Bakery Gading Rejo	Pringsewu
+-5.37509	105.09937	25	Cafe	Waroeng kopi LA TIAN	Pesawaran
+-5.37510	105.08496	33	Car and motorbike	Ghaisan Car Wash	A Jl. Lintas Barat Sumatera
+-5.37515	105.08623	-23	Alfamart	Alfamart	Jl. Raya Kutoarjo, RT.03/RW.01
+-5.37517	105.06331	30	Shop	Tara Cell	Jl. Ahmad Yani No.152
+-5.37519	105.06355	1	School	Stit Pringsewu	Jalan Raya Wonodadi, Kecamatan Gadingrejo
+-5.37519	105.06355	27	Shop	TOKO WATI PASAR Gadingrejo	Pasar Gadingrejo
+-5.37519	105.06355	28	Shop	Oemah Rasa	Jln komplek kantor bappas Pringsewu
+-5.37519	105.06355	53	Other places	Dinas Pertanian Kab. Pringsewu	Jl. Raya wates pekon wates kec. gading rejo
+-5.37519	105.06355	6	Restaurant	Sate Jamur Bakso Bakar Rizky	pertigaan puskesmas gading rejo
+-5.37522	105.06533	19	Government office	TPU Gadingrejo	jln jend Jl. Ahmad Yani
+-5.37522	105.06767	15	Shop	Mangga Dua Tataan	toko MANGGA DUA TATAAN\nJl. Ahmad Yani, Gedong Tataan, Pesaw
+-5.37528	105.05974	29	Shop	Golex Cell	Jl. Lintas Kota Gadingrejo
+-5.37530	105.08194	23	Sport	Lapangan Sepak Bola Gelora Kutoarjo	Kutoarjo Gedong Tataan
+-5.37532	105.07696	68	Other places	Pengobatan alternatif USTD HARUN	Pringsewu
+-5.37535	105.08783	51	Other places	Yamaha LT Gedong Tataan	Jalan Ahmad Yani 68
+-5.37536	105.08639	4	Sport	Toranokai Inkanas Lampung	dusun way Hui, desa Wiyono, kecamatan gedong tataan, kabupat
+-5.37547	105.03448	69	Beauty and barber	Youlie eyelash extentions	Pringsewu
+-5.37550	105.03905	2	Car and motorbike	TDM GadingRejo	Jalan Ahmad Yani 55
+-5.37569	105.05566	17	School	SMP Patria	JL. RADEN INTAN WONODADI
+-5.37578	105.03852	35	Pharmacy	Apotek Bintang Medika	Jl. Ahmad Yani
+-5.37583	105.08164	7	Government office	Kantor Dinas Pemuda dan Olahraga Kabupaten Pesawaran	Jl. Gelora Desa Kutoarjo
+-5.37593	105.05811	39	Other places	Caffe Umbul Lima	Wonodadi RT. 02/RW. 02 Wonodadi Kec. Gading Rejo
+-5.37630	105.01513	8	Shop	Raffasya Florist	Jl. RA Kartini
+-5.37640	105.06358	58	Other places	Cafe Rita	Jl. Perjuangan
+-5.37655	105.05460	31	Beauty and barber	U saloon	Jl. Raden Intan
+-5.37661	105.09874	59	Other places	Khidmatul Ummah Lampung	Kasdi, Jl. Satria Jl. Ahmad Yani No.71
+-5.37663	105.09194	3	Car and motorbike	Lautan Teduh Interninga	Jalan Ahmad Yani 98
+-5.37675	105.03568	22	Shop	318 Cell - Grosir & Eceran Aksesoris HP	Jalan Ahmad Yani 29
+-5.37675	105.09186	12	Car and motorbike	Yamaha Gedong Tataan	Jl. Ahmad Yani
+-5.37680	105.06906	14	Government office	Kantor Bupati Pesawaran	Komplek Perkantoran Pemkab Pesawaran
+-5.37687	105.03603	49	Car and motorbike	Bengkel Mobil Abadi Mandiri	JL Raya Tambah Rejo, RT 01 RW 01, Tambah Rejo, Gading Rejo
+-5.37705	105.03533	1	Restaurant	Central Utama Jaya Karoseri	Jl. Ahmad Yani No.16
+-5.37710	105.01424	31	Other places	Kurnia Abadi Properti	Jl. Ahmad Yani, Wates, Kec. Gadingrejo, Kab. Pringsewu
+-5.37718	105.05730	35	Restaurant	SRC Zaki	Pringsewu
+-5.37729	105.05191	14	Shop	Warung mbak ella	Jalan Raden Intan
+-5.37732	105.03489	19	Shop	Dayat Cell	Pringsewu
+-5.37736	105.03419	8	School	STIKes Aisyah	Jln. Ahmad Yani, Gading Rejo
+-5.37740	105.01440	36	Sport	Club Balqis Family	Pringsewu
+-5.37740	105.06166	31	Other places	Akasia Studio	Jl. Pancasila
+-5.37741	105.03587	43	Other places	Bengkel Bubut Agung Jaya Abadi	Gang masjid nurul iman tambahkarto, RT.4/RW.2
+-5.37744	105.06106	20	Sport	Lapangan Aladin	Gading Rejo
+-5.37749	105.08576	39	Restaurant	Sultan Kebab House	Pesawaran
+-5.37761	105.03342	14	Hotel	RegencyHotel Pringsewu	Jl. Ahmad Yani. Kec.Gadingrejo. Kab Pringsewu
+-5.37776	105.05222	52	Other places	Kavling Kampung Tahfidz Gadingrejo	jl raden intan gadingrejo
+-5.37799	105.03316	-18	Alfamart	Alfamart	Jl. Raya Tambah Rejo, RT.007/RW.004
+-5.37807	105.05482	32	School	UPT SD Negeri 2 Wonodadi	Pringsewu
+-5.37814	105.02862	40	School	Madrasah Aliyah Nurul Ulum	Desa Payung Rejo
+-5.37819	105.05186	34	Beauty and barber	Khashp	Jl. Raden Intan Gang Kebudayaan, RT.002/RW.005
+-5.37829	105.06431	37	Shop	Jordan CHS	Pringsewu
+-5.37841	105.03158	21	Government office	Kantor Pekon Tambah Rejo Kecamatan Gadingrejo	W Trans - Sumatra Hwy
+-5.37862	105.09913	40	Other places	Pandawa JAYA	Bagelen 1
+-5.37873	105.09841	7	Cafe	Warbag	Jln Sendang No 134 Bagelen 1, Rt 001, RT.001/RW.003
+-5.37878	105.09744	8	Cafe	Triboys Coffee	Jl. Satria No.213
+-5.37893	105.09381	32	Car and motorbike	Anugrah Hawila Motor	Jl. Ahmad Yani No.98
+-5.37895	105.03301	55	Other places	Markas Fortuna BF	Jl. Sektor Tambahrejo
+-5.37899	105.02325	21	School	SMP Negeri 2 Gading Rejo	Jalan Raya Wates 1000
+-5.37906	105.09389	55	Other places	MMS Indosat Pesawaran	Jalan Ahmad Yani
+-5.37906	105.09392	23	Shop	Audio 999 Variasi Mobil	Jl. Ahmad Yani No.98a
+-5.37925	105.00011	4	Restaurant	Toko Asrianda Mart	Jl. Raya Panjerejo
+-5.37951	105.09433	-23	Gas station	SPBU Tugu Pengantin Pesawaran	Jl. Ahmad Yani No.16
+-5.37961	105.09433	-6	Gas station	Pertamina	Jl. Ganjaran No.16
+-5.37961	105.09835	22	Hospital	Ridho Husada 1	Jalan A Yani 91
+-5.37964	105.09409	3	Car and motorbike	Yamaha lautan teduh gedong tataan	jalan ahmad yani gedong tataan pesawaran
+-5.37983	105.09785	28	Restaurant	Dapur Mak Nyus	Jl. Ganjaran
+-5.37985	105.09988	23	Restaurant	Mie Ayam Lampung	Jl. Ahmad Yani RT 06 RW 10, Kab. Pesawaran
+-5.37986	105.09475	33	Beauty and barber	Salon Wanda	Tugu pengantin
+-5.37987	105.09833	5	School	SD Negeri 2 Gedung Tataan	Jl. Ps. Baru No.35371
+-5.37994	105.06676	40	Restaurant	Shanty buah	jln pramuka, gadingrejo, ringsewu
+-5.37995	105.04805	36	Cafe	Kedai Duo Jagoan	Pringsewu
+-5.37995	105.09931	19	School	STEBI Lampung	Jl. Ahmad Yani No.67
+-5.37997	105.09856	36	Restaurant	Ayam Bakar Wong Jowo	Pasar Gedong Tataan, JL. Ahmad Yani, Sukaraja, Gedong Tataan
+-5.38001	105.09954	48	Other places	Plaza Telkom	Jl. Ganjaran No.127
+-5.38005	105.05467	39	Other places	HnD CelL	Wonodadi RT. 01/RW. 05 Wonodadi Kec. Gading Rejo
+-5.38006	105.09949	8	Clinic	Klinik Ridho 1	Gedong Tataan. Pesawaran
+-5.38007	105.02418	12	Restaurant	Raja Pindang	Jalan Ahmad Yani km.34
+-5.38009	105.03521	39	Hotel	Wonosari	Sukamaju No.5, RT.8/RW
+-5.38012	105.09875	48	Shop	Toko Jakarta	JL Ahmad Yani, No. 624
+-5.38027	105.04669	19	Attraction	Kantor Pekon Wonosari	Jalan SMA Negeri 1
+-5.38028	105.02748	48	Other places	Karoseri Top Central Pringsewu	Jl. Raya Wates No.km34
+-5.38056	105.09689	4	Restaurant	King Rooster	Jalan Sukaraja 38
+-5.38066	105.04655	8	Restaurant	Warung Deni Coy	Jl. Raden Intan
+-5.38069	105.09984	37	Restaurant	Mie Ayam OKG	Jl. Ahmad Yani
+-5.38071	105.04673	63	Other places	Pengobatan Gus Majid	Jl. Raden Intan No.195
+-5.38086	105.09948	53	Other places	Pesawaran farm	Jl.PEMUDA NO.401 GG.MASJID RT/RW 03/01 DUSUN SUKARAJA 1 DESA
+-5.38088	105.07220	12	Restaurant	Holland Bakery	Jl Ahmad Yani, Desa Sukaraja Kecamatan Gedong, Tataan - Lamp
+-5.38104	105.02465	39	Other places	Lion Parcel - Auto Express Subagent Tks	Jl. A.Yani, Kel. Bulokarto
+-5.38105	105.09966	27	Shop	Toko Bangunan Dua Putra	Jl. Pramuka
+-5.38109	105.02502	16	Car and motorbike	Mitsubishi Budi Berlian	JL
+-5.38109	105.02522	0	Car and motorbike	Budi Berlian Motor	Jalan Tambah Rejo Raya Gading Rejo Tambak Rejo Kec. Pringsew
+-5.38116	105.02460	71	Other places	Aris ADS Lampung	Wonodadi, gading rejo
+-5.38119	105.09360	22	School	Mts pelita pesawaran	Pesawaran
+-5.38127	105.07101	63	Other places	Mitra Griya	Jl. Satria No. 147 Gadingrejo, Kec. Gadingrejo, Kab. Pringse
+-5.38148	105.02300	20	Restaurant	Rumah Makan Trans Jaya	Jl. Ahmad Yani
+-5.38151	105.09883	72	Other places	Ardt Production	Pesawaran
+-5.38177	105.02270	47	Shop	Reyy Petshop	ruko oren, gang masjid alwustho tambahsari pekon tambah rejo
+-5.38182	105.08788	45	Shop	Gading CV	Jalan Raya Pasar Gading Rejo, Gedongtataan, Bandarlampung
+-5.38197	105.09775	64	Other places	Toko Anisa Fashion	Pasar Tataan Blok C No. 21, JL Pasar Baru, RT 02 RW 02, Suka
+-5.38208	105.08330	9	School	SMK Pelita	Jalan Raya Penengahan - Gedong Tataan
+-5.38213	105.02159	62	Car and motorbike	Jogja Jok	JL Raya Tambaksari, RT 02 RW 07, Tambak Rejo, Gading Rejo
+-5.38219	105.02105	3	Hospital	Klinik Rawat Inap Shella Medika	Pringsewu
+-5.38234	105.01689	54	Other places	Radio Saburai FM	Jalan Raya Wates
+-5.38263	105.02114	9	Hospital	RSIA Mutiara Hati Gading Rejo	Jalan Raya Tambahsari No.15 Kelurahan Tambahrejo Barat, Jl
+-5.38269	105.01973	1	Hotel	Regency Hotel Pringsewu	Jalan Raya Ahmad Yani Tambak Rejo Barat
+-5.38296	105.01962	35	Car and motorbike	karoseri hidup mandiri	JL Tambah Sari, Rt. 02 Rw.07, Wonodadi, Gadingrejo
+-5.38306	105.01681	16	Government office	Puskesmas Wates Kabupaten Pringsewu	Jalan Raya Wates Kecamatan Gadingrejo Kabupaten Pringsewu
+-5.38321	105.03445	25	Restaurant	Indo American Seafoods	Jl. Ir Sutami Km 13, Sukanegara, Tanjung Bintang
+-5.38330	105.01819	46	Shop	Answr Wear -Toko Hijab Pringsewu	Jl. Saribumi Jl. Raya Wates Selatan No.10, RT.001/RW.001
+-5.38333	105.01641	30	Other places	Klinik Harum Melati	Jl. Ahmad Yani No.1
+-5.38333	105.08298	14	School	SMK Nusantara Pesawaran	Jl. PTPN VII Way Berulu, Ds. Kebagusan Kec. Gedong Tataan Ka
+-5.38337	105.08338	26	Church	Gereja GPIB	Jalan Raya Penengahan Gedung Tataan Kec. Gedong Tataan
+-5.38348	105.01530	24	School	STIES Alifa	Jalan Jenderal Ahmad Yani 1
+-5.38378	105.09898	20	Government office	Kantor Lingkungan Hidup Kabupaten Pesawaran	Pesawaran
+-5.38390	105.09173	28	Church	Gereja Penyebaran Injil	Jalan Raya Penengahan Gd. Tataan
+-5.38428	105.09955	46	Other places	Balai Desa Sukaraja	Sukaraja Gedong Tataan
+-5.38480	105.09050	46	Other places	Smks Muhammaddiyah Gedong Tataan	JL RAYA PENEGAHAN GEDONG TATAAN KAB.PESAWARAN
+-5.38614	105.09822	39	School	Bimbel Alfath	Jl.alvaro Bin Bahar
+-5.38615	105.03967	2	School	SMA Negeri 2 Gadingrejo	Jl. Ki Hajar Dewantara
+-5.38617	105.09060	71	Other places	icin properti lampung	Jln. Way Rumbai, perumahan grand artha blok N, Nomor 5, Nege
+-5.38645	105.05061	7	Government office	Dinas Sosial Kabupaten Pesawaran	Pesawaran
+-5.38652	105.09323	5	Church	GPdI Ekklesia Gedong Tataan	Jl. Raya Kedondong Gang Pala Dsn. Penengahan
+-5.38659	105.09106	14	Bank	BRI KCP Gedong Tataan l WhatsApp 08174800330	Jl Ahmad Yani No.173 Gedong Tataan
+-5.38695	105.02721	48	Other places	Tangkit Kementara	Pringsewu
+-5.38709	105.09933	42	Other places	Kompi Senapan A Yonif 143	Pesawaran
+-5.38827	105.08911	33	School	SMK Muhammadiyah Gedongtataan	Jl. Raya Penengahan
+-5.38914	105.04263	9	Cafe	Boba Putri	Jl. Raden Intan
+-5.38990	105.01281	14	School	Markaz Dakwah Al Bayazi	Pondok Pesantren Al Bayazi (BILBOS), Dusun III Way Bayaz
+-5.39020	105.09735	45	Other places	Balai Desa Bogorejo Gedung Tataan	Bogorejo Gedong Tataan
+-5.39089	105.04260	26	School	SD Negeri Baturaja	Jl. Raya Baturaja Desa Baturaja Kecamatan Way Lima
+-5.39217	105.03835	34	Restaurant	Warung Saropah	Pesawaran
+-5.39373	105.08097	5	Hospital	RSUD Pesawaran	Gedung Tataan Gedong Tataan
+-5.39458	105.07291	45	Other places	Desa Way layap	Jalan Raya Kedondong
+-5.39511	105.07551	60	Car and motorbike	Omahe Kang Tuwi	Jl. Kedondong - Gedung Tataan
+-5.39514	105.07652	29	Mosque	Masjid Nurus Sholih	Pesawaran
+-5.39578	105.08020	31	Other places	Pondok Pesantren Tahfidz Quran Darul Iman	Pesawaran
+-5.39599	105.07857	54	Other places	peternakan ayam petelur pesawaran	Binong waylayap gedung tataan pesawaran lampung
+-5.39643	105.07869	40	Travel	Wisata Pesawaran	Kabupaten Pesawaran
+-5.39685	105.06428	2	Government office	Kantor DPRD Kabupaten Pesawaran Provinsi Lampung	Waylayap Gedong Tataan
+-5.39692	105.07919	27	Other places	Kolam Renang Pesawaran City	Waylayap Kecamatan Gedong tataan Kabupaten Pesawaran
+-5.39696	105.07197	29	Government office	Gedung Serbaguna Kabupaten Pesawaran	Komp. Pemda Pesawaran Jl. Raya Binong Gedongtataan Pesawaran
+-5.39702	105.07189	20	Government office	GSG Kabupaten Pesawaran	Waylayap Gedong Tataan
+-5.39702	105.07902	45	Other places	Perumdam Pesawaran	jl ahmad yani gang sentana, kutoarjo kecamatan gedongtataan
+-5.39762	105.06998	44	Other places	Pusat Perkantoran Pemkab dan Instansi Pemerintah Pusat Kab. Pesawaran	Binong, Gedongtataan Kabupaten Pesawaran
+-5.39763	105.07028	14	Bank	Bank Lampung Pemda Pesawaran	Jalan Ktr. Bupati Jalan
+-5.39764	105.07056	24	Government office	Kantor Bupati Pesawaran	Kantor Bupati Pesawaran
+-5.39804	105.07007	35	Government office	BPKAD Pesawaran	Jl. Pemda
+-5.39838	105.06828	32	Other places	Smatiq Aisyah Lampung	SMATIQ AISYAH, Tamansari, Kec. Gedong Tataan, Kab. Pesawaran
+-5.39911	105.06873	31	Government office	Dinas Pariwisata Kabupaten Pesawaran	Pesawaran
+-5.39937	105.06930	53	Other places	Dinas Pendidikan Dan Kebudayaan Kabupaten Pesawaran	Komplek Pemerintah, Jl. Kedondong - Gedung Tataan
+-5.39937	105.06938	13	Government office	Kantor Dinas Pendidikan Pesawaran	Gedongtataan
+-5.39994	105.08668	1	Restaurant	Warung Mama Olhen	sukadadi, gedong tataan, pesawaran, Lampung

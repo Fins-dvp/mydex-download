@@ -1,0 +1,2308 @@
+0.90003	104.48457	29	Car and motorbike	Alpha Garage	Jl. Raja H. Fisabililah Km. IX
+0.90008	104.46634	53	Other places	Klinik Bunda Tiur	Jl. Arif Rahman Hakim
+0.90012	104.46511	34	Other places	SMP Negeri 6 Tanjungpinang	Jl. Arif Rahman Hakim Kelurahan No.2
+0.90013	104.48464	34	Cafe	Kedai Kopi Ce eS ku	Jl. Raja H. Fisabililah
+0.90020	104.45944	7	Car and motorbike	Bengkel cat 2warna	Jalan Pramuka 31
+0.90023	104.46439	5	School	Poltekkes Kemenkes Tanjung Pinang	Jl. Arif Rahman Hakim No.01
+0.90032	104.46586	30	Car and motorbike	Bengkel motor TMJ	Jl. Arif Rahman Hakim No.42
+0.90034	104.49641	22	Shop	Perumahan Graha Cendrawasih	Tanjungpinang
+0.90041	104.46291	6	Cafe	Warung Kopi Starbak	Jl. H. Ungar No.2
+0.90045	104.45783	9	Cafe	Cafe Senda Gurau	Jalan Pramuka lr. Bali Ujung Blok E No. 14
+0.90046	104.48898	9	School	Smasantamariatanjungpinang	Tanjungpinang
+0.90060	104.45040	13	Hotel	Hotel BBR Tg Pinang	Tanjungpinang
+0.90069	104.45084	0	Hotel	Bintan Beach Resort	Jl. Pantai Impian No.1
+0.90075	104.46431	8	Restaurant	Warung Mie Aceh Nyanyak	Jl. Arif Rahman Hakim No.Depan, RW.Poltekkes
+0.90076	104.46269	28	Cafe	Kurma KKS Cho	Jalan Lr Sumatera 2
+0.90076	104.46450	48	Shop	Toko Hosela	Jl. Arif Rahman Hakim No.8
+0.90080	104.46352	2	Restaurant	Zoom Swalayan	Jl. Pemuda
+0.90082	104.46376	17	Cafe	Kedai Kopi Pemuda	Jl. Pemuda
+0.90083	104.46455	24	Shop	Ruang Vape	Jalan Arif Rahman Hakim 2
+0.90083	104.46455	71	Other places	Bang Gondrong WIFI	Jalan A R Hakim 7a
+0.90083	104.48109	15	Shop	Batu 7 Pt Swakarya Indah Busana	Tanjungpinang
+0.90084	104.46451	29	School	Laboratorium keperawatan	Jalan Arif rahman Hakim
+0.90086	104.46275	39	Cafe	Kedai Kopi Rasa	Tanjungpinang
+0.90088	104.46382	27	Restaurant	Roti John	Tanjungpinang
+0.90093	104.46512	20	Mosque	Masjid Al-Muttahidin	JL.Pemuda
+0.90094	104.48769	58	Other places	Perumahan Metro Kepri 3 Block E	Jl. Raja H. Fisabililah
+0.90098	104.46384	10	Cafe	Kedai Kopi Coco (Cafe)	Jl. Pemuda
+0.90104	104.46384	14	Cafe	Coco Coffee	Jl. Pemuda Blok C No. 22
+0.90104	104.48521	4	Church	GKI Dutamas Tanjungpinang	Batu 8 atas, Jl. Raja H. Fisabililah
+0.90115	104.48528	29	Restaurant	Rm. Nasi Kapau	Batu 8 atas Jl. Raja H. Fisabililah
+0.90119	104.46246	67	Other places	Xxxxx	Jalan Pramuka 15
+0.90120	104.46714	27	Mosque	Surau Bayan	Tanjungpinang
+0.90125	104.49479	18	Hospital	Puskesmas Mekar Baru Km 8	Jalan Pembakaran Mayat
+0.90128	104.48556	18	Restaurant	Rumah Durian Nabila	Jalan Rh Fisabilillah KM8
+0.90129	104.48557	5	Cafe	Kedai Kopi Toyyib	Jl. Raja H. Fisabililah
+0.90135	104.48604	0	Hotel	CK Tanjungpinang Hotel & Convention Centre	Jalan Raja Haji Fisabililah.KM. 8, RW No.10
+0.90140	104.46387	30	Cafe	Kedai kopi Bahagia	Jalan Pemuda 13c
+0.90144	104.48807	19	Hotel	Perumahan Jala Bestari	Jl. Raja H. Fisabililah
+0.90145	104.46712	62	Other places	Perumnas Sei Jang	Geriya Bukit Bestari
+0.90147	104.46238	28	Cafe	Lihat Kebun Ku	Jalan Pramuka 17
+0.90150	104.46310	32	Other places	SMAN 4 Tanjungpinang	Tanjung Ayun Sakti Bukit Bestari
+0.90154	104.48601	33	Restaurant	Babi Panggang ABRI	Jalan Rh Fisabilillah KM8
+0.90159	104.45209	24	Restaurant	Restaurant Bandar Pinang	Jl. Pantai Impian
+0.90174	104.48564	17	Restaurant	Bakso Malang Ajeng	Tanjungpinang
+0.90179	104.46245	17	School	Rumah Tahfidz Balita dan Anak Andalusia	Jl. Kencana no 1c (belakang asrama haji) Tanjungpinag
+0.90179	104.46387	56	Beauty and barber	Salon Kerin	Jl. Senayang No.5
+0.90185	104.46428	13	School	SMK Negeri 1 Tanjungpinang	Jalan Pemuda 2
+0.90187	104.46453	39	Other places	Lion Parcel - Guntung Gemilang	Jl. Bunguran No 5 RT.4, RW.8,Bukit Bestari, Kepri
+0.90188	104.48577	9	Restaurant	Kedai kopi NWS	Jl. Menur Atas No.1 KM 8
+0.90190	104.49912	9	Shop	Toko Gunung Jati	Jl. Gatot Subroto No.3
+0.90196	104.46327	51	Other places	Osis SMAN 4 TPI	jalan Pemuda Km 4
+0.90196	104.46381	4	School	SMA Negeri 4 Tanjungpinang	Jl. Pemuda No.30
+0.90197	104.46950	9	Shop	Stu Cellular	Jalan
+0.90206	104.46470	56	Beauty and barber	Salon Bencong	Sei Jang
+0.90210	104.46686	32	Shop	foredi tnjgpinang	Jl. Rempang
+0.90210	104.47007	30	Church	GKPS Resort Tanjungpinang	Jl. Taman Sari
+0.90217	104.48589	31	Restaurant	3 Brother Kuliner	Jl. Menur Atas No.1 KM 8
+0.90218	104.46506	5	School	SDN 14 Binaan Bukit Bestari	Jl. Senayang Perumnas
+0.90219	104.46180	57	Beauty and barber	Blessing	Jl. Pramuka
+0.90221	104.47041	37	Shop	Enjie Handmade	gereja GKPS, Enjie handmade, Jl. Taman Sari belakang No.7
+0.90225	104.46949	39	Other places	Perumahan Taman Sari	Jalan Sei Jang
+0.90231	104.47842	17	Restaurant	FFC BATU 8	Tanjungpinang
+0.90231	104.47842	27	Other places	Creator Studio Tanjungpinang	Creator Studio
+0.90231	104.47842	31	Sport	MBS Cargo & Rental	Jl. Cendrawasih No. 01, Tanjungpinang
+0.90232	104.46395	32	Restaurant	Nasi Goreng Mas Bro Depan SMA Negeri 4	Jl. Pemuda No.12
+0.90232	104.47876	14	Restaurant	Babi Panggang ABRI	Jl. R.H. Fisahbillilah KM.6 Atas
+0.90234	104.46943	34	Other places	Western Union	Jl Pramuka No 30 A1, Sei Jang Bukit Bestari
+0.90237	104.46947	6	Restaurant	Brico Bakery-Food-Snack	Jalan Sei Serai 1
+0.90238	104.48664	9	Government office	Basarnas Tanjung Pinang	Jl. Raja H. Fisabililah
+0.90240	104.46397	5	Restaurant	Pempek Meja 8 H. Hasyim	Jalan Pemuda 5
+0.90245	104.46397	33	Restaurant	Kedai Kopi Hawai Anita	Jl. Pemuda
+0.90249	104.46941	2	School	Brilliant College and Training Center	Jalan A R Hakim 5, Sei Jang Kel., Bukit Bestari, Tanjungpina
+0.90251	104.46803	42	Cafe	Pondok etam	Jl. Singkep
+0.90257	104.44487	56	Other places	Kelong Kawal	Kawal Beach
+0.90262	104.46947	34	Travel	Sewa Mobil Tanjungpinang-Bintan, Tour & Travel (PT.Karya Bintan Wisata	Jalan Sei Jang No.09, Sei Jang, Kecamatan Bukit Bestari
+0.90264	104.46402	23	Restaurant	Ikan Bakar Sakurasa	Jl. Pemuda No.12
+0.90266	104.46400	21	Restaurant	RM. Sakurasa	Jalan Pemuda 12
+0.90267	104.47845	43	Other places	Raddim Creative Advertising Agency	Perumahan Mahkota Alam Raya A/1
+0.90268	104.46162	24	Mosque	Masjid Nurul Huda	Jl. Pramuka No.2
+0.90268	104.46401	31	Cafe	Kedai kopi adian	Jl. Pemuda
+0.90270	104.47842	67	Other places	OTTO TECHgarage	jl RH.Fisabilillah
+0.90273	104.46187	58	Other places	Aqiqah Tanjungpinang	Jln.pramuka
+0.90285	104.45956	34	School	Private Kursus Mengemudi Tanjungpinang	Jalan Pramuka 11
+0.90285	104.48711	26	Cafe	Kedai Kopi Sanak	Jl. Raja H. Fisabililah No.6
+0.90286	104.48695	21	Cafe	Kedai Kopi Labu Labi	Unnamed Road
+0.90290	104.48697	17	Cafe	Kastara	Tanjungpinang
+0.90292	104.46405	69	Other places	Koperasi Aneka Usaha Dinas Pendidikan	Jl. Pemuda No.5
+0.90292	104.48824	27	Other places	Pinang Mas Residence - Tanjung Pinang	Jalan Rh Fisabilillah 8
+0.90300	104.46161	14	School	LKP Nayaka Japan Course	Jl Pramuka
+0.90312	104.46119	61	Other places	Laundy BossQ	Jl. Pramuka No.60
+0.90312	104.46406	25	Pharmacy	Apotek Sakinah	Jl. Pemuda No.61
+0.90313	104.48373	13	Hotel	Perum Menur Indah Km.8 atas Tanjungpinang	Tanjungpinang
+0.90321	104.47824	10	Shop	Smart 88 Mobileshop	Jl. Raja H. Fisabililah
+0.90323	104.46406	42	Shop	Agen pulsa AGIEL CELL	Jl. Pemuda
+0.90324	104.46413	9	Restaurant	Pansut	Jalan Pramuka, Tg.pinang, Indonesia
+0.90324	104.46677	18	Hotel	Griya Bukit harapan	Tanjungpinang
+0.90325	104.46397	27	School	Pgri Tanjungpinang	Tanjungpinang
+0.90331	104.47761	55	Other places	PT Cahaya Anggun Segara	Jl. R. H. Fisabillilah, Lrg. Gurindam Indah No.9
+0.90333	104.46527	54	Other places	BJB = Bursa Jual Beli Tanjungpinang n Bintan	Bintan
+0.90337	104.47812	29	Restaurant	Nyonya Tanjungpinang	Jalan Rh Fisabilillah 9
+0.90338	104.47813	14	Shop	D’sayur Tpi	Jalan Rh Fisabilillah 7
+0.90339	104.47816	7	Restaurant	Mom's Kitchen	Jl. Raja H. Fisabililah
+0.90340	104.48183	46	Other places	Aneka Jajanan Bakar & Goreng	Tanjung Pinang, Km.8 Raja Haji Fisabillilah
+0.90346	104.47810	17	Restaurant	Holy Meat and Grill	RH. Fisabillah no 11 setelah STIE
+0.90347	104.47813	46	Travel	Nettour Tanjungpinang	Jalan Rh Fisabilillah 7
+0.90350	104.46406	57	Other places	Sablon Bintan	Jl. Pemuda No.18
+0.90350	104.48819	37	Shop	Mutiara Water	Jalan Rh Fisabilillah KM8
+0.90351	104.46584	70	Beauty and barber	Valoire Beauty Studio	Jl Seluan Perumnas No.01
+0.90351	104.47655	32	Other places	Eye Level Bintan Center	Jalan Arif Rahman Hakim 2
+0.90351	104.47655	5	Cafe	Theoishi Cafe Shop	Jalan Arif Rahman Hakim 2
+0.90356	104.46225	28	School	Man Tanjung Pinang	Tanjungpinang
+0.90359	104.46375	46	Shop	Jehan shop	Jl. Pemuda Gg. Setia No.22
+0.90359	104.47787	29	School	Penerimaan Mahasiswa Baru STISIPOL Raja Haji Tanjungpinang	Jalan Raja Haji Fisabililah 54
+0.90360	104.47189	2	Hotel	Hotel Sunrise City	Sei Jang Bukit Bestari
+0.90361	104.47381	14	Cafe	Kateng	Lorong Tiga No. 35
+0.90362	104.47788	26	Car and motorbike	Scuto Cuci Salon and Laminating Mobil	Jalan Raja Haji Fisabilillah No.58 A
+0.90363	104.48746	18	Restaurant	Martabak Bangka Teladan	Jl. Raja H. Fisabililah atas No.km.8
+0.90364	104.47815	21	Restaurant	Sugar Steak	Jalan Raja H. Fisabililah Sei Jang Bukit Bestari
+0.90368	104.47801	6	Cafe	Alto coffee and brew	Jl. Raja H. Fisabililah
+0.90373	104.46397	14	Cafe	Anugerah	Jl. Pemuda No. 11
+0.90376	104.47739	19	Cafe	Kedai Gelora	Jln Sei Jang, depan isana maju sedikit, deretan jual pancing
+0.90377	104.46414	1	Restaurant	Mama Fresh Market	Jl. Pemuda No.10
+0.90379	104.48778	22	Cafe	Pojok Kampung	Komplek Ruko, Jl. R. H. Fisabillah Perum. Jala Bestari No.01
+0.90380	104.46075	42	Restaurant	Bakso Bakar BANG JAGO	depan SMK Negeri 2, Jl. Pramuka No.57
+0.90389	104.46081	31	Car and motorbike	Bengkel cat 2warna	Jalan Pramuka 31
+0.90395	104.46284	4	Government office	Disperindag Prov Kepri	Jalan Sultan Mahmud 1
+0.90402	104.46400	45	Beauty and barber	Shiseido Salon	Jalan pemuda
+0.90408	104.48756	43	Other places	Dompak HILL Residence	JL. ABADI
+0.90416	104.46033	34	Other places	Berkah Mandiri grafika	Jl. Pramuka
+0.90416	104.46404	72	Other places	Notaris & PPAT Muslim Sh	Jl. Pemuda
+0.90423	104.46403	72	Other places	Record Studio	Jl. Pemuda
+0.90427	104.48819	32	Other places	Radio Pandawa FM	Jalan Abadi 12
+0.90428	104.46717	6	Mosque	Masjid Nurul Hidayah	Jalan Haji Unggar
+0.90429	104.46033	42	Car and motorbike	Cucian Mbak Wid	Jalan Pramuka 12
+0.90429	104.46962	24	Government office	Kantor Lurah Sungai Jang	Jl. Senayang No.98
+0.90429	104.48816	6	Restaurant	Miendok Dower	Jl. Abadi
+0.90430	104.45825	0	Hotel	Edotel Mahligai	Jl. Pramuka No.1
+0.90437	104.46004	23	Cafe	Kedai Kopi Paman Chow	Jl. Pramuka
+0.90450	104.46283	70	Car and motorbike	Patmos Paint	Jl. Dua Saudara No.36A
+0.90450	104.46420	33	Restaurant	Kedai Kopi Anugerah	Jl. Pemuda No.11
+0.90453	104.45983	64	Other places	Lorong timur jalannpramuka	Jl. Pramuka
+0.90454	104.47386	28	Mosque	Masjid Al Hakam	Jl.Raja Haji Fisabilillah
+0.90454	104.47386	28	Mosque	Mushollah Al-Hakam	Jl.Raja Haji Fisabilillah
+0.90456	104.46428	57	Beauty and barber	J shine de salon	Jalan Pemuda 39
+0.90459	104.46400	29	Cafe	NiCoffe	Jl. Pemuda
+0.90459	104.47735	22	Mosque	Masjid Al Mujahid	Tanjungpinang
+0.90467	104.47557	58	Other places	Teguh Waseso	Gg. Suka Jadi
+0.90468	104.45998	30	Other places	BPNB Tanjungpinang	Jl. Pramuka
+0.90469	104.46408	37	Cafe	Kedai Kopi 88	Jl. Pemuda
+0.90471	104.45969	16	Restaurant	Bakso Solo	Jalan Pramuka
+0.90476	104.45953	23	Restaurant	Bakso Ayam Bakar	Tanjungpinang
+0.90484	104.45950	32	School	Aula SMKN 2 Tanjungpinang	Jl. Pramuka No.1
+0.90485	104.45963	36	Shop	Optik	Jl. Pramuka
+0.90486	104.46413	31	Cafe	Kedai Kopi Kharisma Jaya	Jl. Pemuda No.5
+0.90489	104.46855	5	Hotel	Desa Toapaya Utara	Desa Toapaya Utara Kec. Toapaya
+0.90496	104.48814	37	Cafe	Dmr warkop garage	Dmrwarkopgarage Jl. Raja H. Fisabilillah, Komp. Ruko H. Bach
+0.90505	104.47681	2	School	Sekolah Tinggi Ilmu Ekonomi Pembangunan Tanjungpinang	Jl. R. H. Fisabillillah No.34
+0.90506	104.45948	16	Restaurant	Warung Mbak Wid	Jalan Pramuka 12
+0.90507	104.46434	24	Cafe	Kedai Kopi BATMAN	Jl. Pemuda No.12-13
+0.90507	104.47707	66	Other places	Tanjak.co.id office	Jl. Raja H. Fisabililah
+0.90511	104.46416	32	Other places	Yanna Laundry	Jl. Pemuda
+0.90513	104.46415	3	Restaurant	Waroeng Mbah Darno	Jalan Pemuda 10
+0.90514	104.46420	49	Other places	Laznas Wiz Kepri	Jalan Pemuda 9
+0.90514	104.47565	65	Other places	Sekretariat HMI Komisariat FISIP UMRAH	Jl. Raja H. Fisabililah Gg. Suka Jadi No.36, RT./RW/RW.02/05
+0.90516	104.48825	15	Restaurant	Warung Cetar	Jl. Raja H. Fisabilillah, Komp. Ruko H. Bachrun No. 7-8, Tim
+0.90517	104.47426	14	Health	Alaza Clinics	Tanjungpinang
+0.90518	104.45941	5	School	SMK Negeri 1 Tanjungpinang	No. 6 29124, Jl. Pramuka
+0.90519	104.47522	11	Cafe	kafella.id	Kafella Cafe, Air Raja, East Tanjungpinang, Tanjung Pinang C
+0.90521	104.49020	52	Other places	Partai Solidaritas Indonesia	Jalan Raja Haji Fisabililah 7
+0.90526	104.48843	7	Restaurant	Andika Burger	Jl. Raja H. Fisabililah
+0.90528	104.49071	25	Sport	Carwash by BeStep	Taman Pinang Mas
+0.90529	104.48828	41	Cafe	Kedai kopi nanda	Jl. Raja H. Fisabililah
+0.90529	104.49077	20	Sport	Combat by BeStep	Komplek Taman Pinang Mas
+0.90530	104.48823	36	Other places	Creator Studio Tanjungpinang	Creator Studio
+0.90530	104.49024	60	Other places	Kedai Fikri	Jl. RH. Fisabilillah Ruko Pinang Mas Blok B No.3a
+0.90531	104.45480	12	Hotel	Hotel O Duta Stay	Tanjung Pinang Barat, Tanjung Pinang, Riau Islands, Indonesi
+0.90531	104.48968	12	Shop	Zas Shop Tanjungpinang	Jalan Tanjung Pinang 12
+0.90532	104.46340	14	Beach	Pulau Bintan	Tanjungpinang
+0.90532	104.46876	38	Other places	TK Maitreyawira Bintan Center	Jl.Terminal Sei Carang
+0.90533	104.45035	17	Beach	Pantai Impian Gg. Bawal 1 Kota Tanjungpinang	Tanjungpinang
+0.90534	104.46435	34	Restaurant	Bebek Bumbu Mas Hendy	Jl. Pemuda
+0.90538	104.46427	71	Other places	Warnet Nabila	Jalan Pemuda 17
+0.90539	104.46853	12	Hotel	Hotel O Bagus Stay	Tanjungpinang, Kepulauan Riau, Indonesia, Tanjung Pinang
+0.90547	104.45496	39	Hotel	Kos Duta	Jl. Lembah Purnama No.3
+0.90547	104.48831	27	Other places	PT Teh Taiwan Bintan 台湾珍奶 汉华语学习班	Suka Berenang
+0.90549	104.46426	39	Pharmacy	Apotek Pemuda	Jalan Pemuda 33
+0.90549	104.48946	65	Travel	Babalovetrip	Bintan Island, Tanjung Pinang, Pinang Mas Ruko A10 Babahouse
+0.90554	104.48837	16	Restaurant	Ayam Goreng Asli Taiwan 正宗台灣雞排	Kepulauan Riau, Bintan Kec. Tanjungpinang Tim., Batu IX, No
+0.90557	104.46432	35	Restaurant	Iga Bakar Mas Pri	Jalan Pemuda, Sei Jang
+0.90558	104.46431	15	Shop	Kedai Runcit	Jalan Pemuda 3
+0.90559	104.46175	12	School	TK Negeri Pembina 1	Jl. Bukit Barisan
+0.90561	104.48841	53	Other places	ALAM SARI Tanjungpinang	Jalan Rh Fisabilillah 8
+0.90562	104.48849	24	Cafe	Kedai Kopi Abudafi	Jl. Raja H. Fisabililah atas KM.8 No.1
+0.90563	104.48843	7	Cafe	ALAMSARI	Unnamed Road
+0.90565	104.46428	27	Other places	AIEC Indonesia	Jalan Pemuda 20
+0.90565	104.48853	13	Gas station	Pertamina Bt 8	Tanjungpinang
+0.90569	104.46431	39	Other places	Koperasi Aneka Usaha Dinas Pendidikan	Jalan Pemuda 5
+0.90571	104.47404	19	Government office	Diasn Perhubungan Prov. Kepri	Dinas Perhubungan
+0.90574	104.47401	7	Restaurant	Aseng Sandwich	Jl. Raja H. Fisabililah
+0.90574	104.47660	32	Restaurant	Bakso dan mie ayam arema	Batu 5 atas
+0.90574	104.48766	-19	Gas station	SPBU Pertamina	Jalan Rh Fisabilillah KM8
+0.90576	104.44411	65	Other places	Rental Mobil Reza	Jl. Perikanan No.17A, RT.01/RW.03
+0.90580	104.46446	28	School	Kantor Pusat Afford International English Course	Jl. Pemuda
+0.90585	104.44514	16	Restaurant	Sam's Anna Seafood	Jalan Yos Sudarso Gang, Jl. Jahan II, RT.03/RW.02
+0.90587	104.45618	24	Government office	Badan Kesbangpol dan Linmas Provinsi Kepulauan Riau	Jalan Basuki Rahmat, Tanjungpinang, Kepulauan Riau, Indonesi
+0.90589	104.47382	9	Restaurant	Sop Tulang Batu 5	Jl. Raja H. Fisabililah No.2
+0.90589	104.48897	2	Cafe	Kopi Mael	Seberang Toko Bangunan Usaha Sebelum Pertamina Batu 8 Atas
+0.90591	104.47409	17	Restaurant	Peppermint Bistro & Terrace	Jalan Raja Haji Fisabililah 7
+0.90594	104.47139	49	Other places	Panti Asuhan Ummi Al Fitrah	Gg. Klp. Gading No.47
+0.90595	104.46732	13	Mosque	Masjid AlFauzan	Jl. Durian
+0.90599	104.44381	31	Other places	Markaz SG	Jalan Perikanan 42
+0.90599	104.47105	45	Other places	MUI Provinsi Kepri	Jl. Pemuda Komplek Asrama Haji Lantai 2
+0.90599	104.47435	38	Other places	Istana Carwash Tanjungpinang	JL. R.H FISABILILLAH KM.5 ATAS DEPAN SUPERMARKET JJ MART
+0.90599	104.47599	7	School	SMK Pembangunan	Gg. Pulau Angsa I No.5
+0.90600	104.45730	26	Restaurant	Rimbun Setapak	Jl. Basuki Rahmat No.1a
+0.90600	104.48929	46	Other places	Aneka Jajanan Bakar & Goreng	Tanjung Pinang, Km.8 Raja Haji Fisabillilah
+0.90601	104.47471	19	Cafe	Nyoena Cafe & Gym	Jalan Raja H. Fisbilillah
+0.90604	104.44427	63	Other places	Perikanan	Jl. Perikanan No.35
+0.90604	104.44967	2	Mosque	Masjid Al Azhar	Jl. Pantai Impian
+0.90604	104.46449	27	Car and motorbike	Ndy Workshop	Jl. Pemuda No.28, RT.1/RW.1
+0.90606	104.47271	22	Hotel	Batu 5 Atas	Tanjungpinang
+0.90608	104.47284	72	Other places	Putri IndiHome	Jl. Raja Ali Haji Fisabilillah
+0.90608	104.47426	30	Shop	Dequcha Shop	Jl. RH. Fisabilillah Km-5 atas Komplek ruko, Jl. Mutiara Vil
+0.90608	104.47465	31	Cafe	Xarasa Kitchen	Jl. Raja H. Fisabilillah No.15
+0.90608	104.47559	38	Cafe	Es Buah Bang Boy	Simpang Tiga (Pertigaan, Jln. RH Fisabilillah Batu 5 Atas, S
+0.90609	104.46452	33	Restaurant	Bofet Pak Haji	Jl. Pemuda
+0.90609	104.47285	49	Sport	Sibaik Cargo Indonesia	Jl. Raja H Fisabilillah
+0.90609	104.47417	9	Cafe	Panillo Coffee	Jl. Raja Haji Fisabillah B.24
+0.90610	104.46010	9	Sport	Lapangan Basket SMAN 2	Jalan Basuki Rachmat 4, Tanjungpinang, Kepulauan Riau, Indon
+0.90610	104.47601	14	Restaurant	MOM’S KITCHEN TG PINANG	42 Jalan Raja Haji Fisabilillah
+0.90613	104.46173	27	Shop	Dequcha Boutique	Jl. Bukit Barisan No.3
+0.90614	104.45120	16	Government office	Kantor Kelurahan Kampung Baru	Jl. Wiranto, gg. Pandu Logistik
+0.90618	104.47507	5	Cafe	Coffee addict	Jl. Raja H. Fisabililah
+0.90619	104.47643	26	Car and motorbike	Claris Carwash	Jl, Jl. Raja H. Fisabililah
+0.90620	104.46837	42	Shop	Pangkas Rambut iman Tole	Jalan
+0.90620	104.47487	5	Cafe	Kezia Kopi	Jl. Raja H. Fisabililah
+0.90621	104.46455	6	Restaurant	Nasi Goreng Ajho	Jalan Simpang Pemuda
+0.90622	104.45812	31	Government office	BPKAD Kota Tanjungpinang	Jl. Basuki Rahmat
+0.90622	104.47458	9	Cafe	Temacoffeeandspace	Tanjungpinang
+0.90623	104.47342	39	Other places	Lion Parcel - Lp Raja Fisabililah 10	Jl. Raja H. Fisabililah No.10
+0.90624	104.47512	31	Cafe	Jenggot Coffee	Tanjungpinang
+0.90625	104.45851	23	Cafe	Kedai Kopi Balal	Jl. Basuki Rahmat No.1
+0.90625	104.47330	59	Other places	Kantor Camat Bukit Bestari	Jalan Mt Haryono 3
+0.90625	104.47352	10	Car and motorbike	Sentral Jaya Motor	Jalan Rh Fisabilillah KM8
+0.90625	104.47505	23	Cafe	Kedai Kopi Hello Sayang	Jl. Raja H. Fisabililah
+0.90627	104.45850	25	Government office	Kantor Bappeda Kota Tanjungpinang	Jl. Basuki Rahmat No.1
+0.90627	104.45867	20	Government office	Dinas Perdagangan dan Perindustrian	Tanjungpinang
+0.90627	104.46838	65	Other places	Bina Citra Alam PT	Jalan Sei Jang 25
+0.90628	104.47361	51	Other places	Gerindra	Jl. Raja H. Fisabililah
+0.90630	104.46455	38	Other places	Klinik Husada	Jl. Pemuda No.10
+0.90631	104.46168	42	Cafe	Coffee House	Jl. Bukit Barisan No.18/21
+0.90633	104.45662	41	Other places	Kepri Smart Province	Tanjungpinang
+0.90634	104.45853	14	Bank	Bank Syariah Mandiri	Jl. Basuki Rahmat No.1
+0.90635	104.47343	24	School	Mapala Hang Tuah	Jalan Rh Fisabilillah 48
+0.90635	104.47343	28	School	Penerimaan Mahasiswa Baru STISIPOL Raja Haji Tanjungpinang	Jalan Raja Haji Fisabililah 54
+0.90635	104.47343	29	Other places	Syathibi Tour and Travel	Jalan Rh Fisabilillah 49
+0.90635	104.47343	53	Other places	iseven computer	Jalan Bintan km.16
+0.90638	104.46210	5	Government office	BRMP Kepulauan Riau	Jalan A R Hakim 38
+0.90638	104.47301	10	Cafe	Samanko Coffee Roasters	Jalan Raja Haji Fisabililah 28
+0.90638	104.47301	16	Restaurant	Kedai Mak Cik Zila - Mc'Z	Jalan Raja Haji Fisabililah 28
+0.90638	104.47301	71	Other places	Aslimotor Bt. 8 Atas	Jalan Raja Haji Fisabililah 28
+0.90638	104.47314	34	Restaurant	Makan Doeloe	Jl. Raja H. Fisabililah No.10
+0.90642	104.47308	14	Pharmacy	Bintan Philia	Jl. RH Fisabilillah
+0.90642	104.48941	26	Car and motorbike	Bintan Auto Boutique	Jl. R. H. Fisabililah, Batu 8 Atas No 6A (Deretan SPBU
+0.90643	104.46387	28	Government office	Kantor Lurah Gunung Lengkuas	Lingkar Wacopek
+0.90644	104.47304	52	Other places	Klinik Bintan Philia	Jl. Raja H. Fisabililah H. Fisabilillah No.28
+0.90646	104.45818	20	Government office	Badan Pengelolaan Pajak dan Retribusi Kota Tanjungpinang	Jl. Basuki Rahmat No.1A
+0.90646	104.46821	40	Other places	SDIT Ibnu Arsyad	Jl. Batu Naga Kp. Sei Jari Rt. 03 Rw. 03
+0.90648	104.47298	40	Shop	IMergency Tanjungpinang	Jalan Rh Fisabilillah 8
+0.90649	104.46318	17	Restaurant	Rm Uda Denai	Jalan Pemuda
+0.90651	104.45992	3	School	SMA Negeri 2 Tanjungpinang	Jalan Basuki Rahmat, Tanjung Ayun Sakti, Bukit Bestari
+0.90653	104.47293	28	Restaurant	holymeathalaltanjungpinang	Jalan Rh Fisabilillah 11
+0.90654	104.46414	15	Government office	Asrama Haji Tanjungpinang	Jl Pemuda
+0.90656	104.45630	31	Other places	TVRI Kepulauan Riau	Jl. Basuki Rachmad, Komplek Perkantoran Dinas Perpustakaan d
+0.90657	104.47288	33	Restaurant	Babi Panggang ABRI	Jalan Rh Fisabilillah KM8
+0.90661	104.48951	32	Car and motorbike	PT. Bintan Mobil	Jl. Raja H. Fisabililah
+0.90664	104.46644	58	Other places	Perintis 22	Jl. Perintis
+0.90665	104.46017	27	Other places	Majelis Guru SMAN 2 Tanjungpinang	Jalan Basuki Rahmat 4
+0.90670	104.47488	17	Hotel	Mutiara Villa Tanjung Pinang	perumahan Mutiara villa jalan Visabililah
+0.90672	104.46439	21	Mosque	Masjid Al Furqon	Jl. Pemuda
+0.90675	104.45909	31	Restaurant	Restaurant Singgah Selalu	Jl. Basuki Rahmat
+0.90677	104.46447	34	Restaurant	BAKSO Buwani	Jalan Pemuda 46
+0.90678	104.44891	25	Hotel	TPU Taman Bahagia	Jalan Taman Bahagia
+0.90678	104.45370	39	Other places	Cell on health & fresh SPA/Massage Spesial Wanita & BAYI	Jalan Pantai Indah 81
+0.90678	104.45636	42	Other places	Dinas Perpustakaan dan Kearsipan Daerah Provinsi Kepulauan Riau	Jl. Basuki Rahmat No.1
+0.90679	104.44395	63	Other places	Jl. Sidorejo Batu 8 Atas	Tanjungpinang
+0.90679	104.45393	4	Restaurant	dmariosunsetresto	Jl Manggar, Pantai Kampung bugis, Tanjung Uban
+0.90680	104.45914	4	Restaurant	Mr. Blitz	Jl. Basuki Rahmat
+0.90683	104.47272	10	Clinic	Klinik Gigi Luminara Tanjungpinang	Jalan Rh Fisabilillah 3
+0.90685	104.45623	33	Government office	Bappeda Provinsi Kepulauan Riau	Jalan Basuki Rahmat 17
+0.90685	104.45933	27	Restaurant	Mie Alak Gacowan	Jln Basuki Rahmat, Samping sungai di ramayana
+0.90685	104.47250	27	Health	Althea Medical Center	JL. RH. Fisabilillah 18, No. 7-8
+0.90685	104.47274	13	Restaurant	Bakso Barokah 2 Putra	Tanjungpinang
+0.90690	104.45334	14	Restaurant	Angkringan Arjuna	Jalan Wiratno
+0.90691	104.45943	34	Restaurant	Selera Bintan	No. 11-12-13, Jl. Basuki Rahmat
+0.90691	104.45943	9	Restaurant	Mak Ngah Resto	Jl. Basuki Rahmat
+0.90692	104.45940	14	Restaurant	Lontong Usus Kapau	Jl. Basuki Rahmat No.22
+0.90692	104.46458	26	Government office	Panwaslu Kecamatan Bukit Bestari	Jalan Pemuda 3
+0.90693	104.45200	52	Other places	SiCepat Ekspres	Samping Ayam Taliwang, Jl. Wiratno
+0.90694	104.45234	61	Other places	Night Club Karaoke	Jalan Suka Berenang, Tanjungpinang, Riau, Indonesia
+0.90694	104.46090	9	School	SMP Negeri 4 Tanjung Pinang	Jl. Basuki Rahmat No.3
+0.90695	104.45826	49	Beauty and barber	Brotherbox Barbershop Barber	Jalan Basuki Rahmat 4A
+0.90696	104.45656	28	Other places	Perpustakaan Yusuf Ahmadi	Jalan Basuki Rahmat 1
+0.90696	104.45918	10	Cafe	Jasuri Graha	Jalan Basuki Rahmat 5
+0.90697	104.45244	39	Other places	Lion Parcel - Wiratno Tanjung Pinang	Jl. Wiratno No. 9B,Kp. Baru
+0.90698	104.45200	0	Hotel	Kaputra Hotel	Jl. Wiratno No.18
+0.90698	104.45200	39	Restaurant	Mie Ayam MAS RUDI	Jalan Basuki Rahmat 27
+0.90698	104.45312	6	Government office	Baznas Kota Tanjungpinang	Jalan Basuki Rahmat 10
+0.90698	104.45319	30	Other places	Yayasan Ecology	Jalan Basuki Rahmat 9
+0.90698	104.45444	32	Cafe	Cafe Hawaii	Jl. Basuki Rahmat
+0.90698	104.48708	38	Restaurant	Ladudil Cake & Cookies	Jl.Raja Haji Fisabilillah, KM 8 atas, Kp.Mekar jaya Gg. Nuri
+0.90698	104.48711	38	Restaurant	Ladudil CakeShop Tanjungpinang	Jl.Nuri Gg. Nuri 10 no. 58 km 8 atas
+0.90699	104.45305	28	Hospital	Klinik Bersalin Bunda Medica	Jalan Basuki Rahmat 14
+0.90701	104.45255	27	Other places	monalisa massage	Jl. Wiratno No.6, RW.7
+0.90701	104.45356	36	Other places	Bandar Pulsa Tanjungpinang	Jl. Wiratno
+0.90701	104.45357	26	Other places	Klinik Gigi Dent Smile	Jl. Wiratno No.11
+0.90701	104.49490	32	Other places	Pinang printing	Jalan Aisyah Sulaiman 9
+0.90702	104.45358	32	Restaurant	Pecel Lele Lela	Jalan Wiratno
+0.90704	104.45161	30	Shop	Savenxa Indonesia	Jalan Basuki Rahmat 34
+0.90704	104.45206	0	Restaurant	Ayam Taliwang Tanjung Pinang	Jalan Wiratno 14
+0.90704	104.45270	15	Restaurant	Kaputra Restoran	Jl. Wiratno
+0.90705	104.45197	34	Restaurant	Mois	Jl. Wiratno No.23
+0.90708	104.45885	14	Cafe	monacocafe.id	Jalan Engku Putri 1
+0.90708	104.45959	1	Restaurant	Pempek 78	Jl. Basuki Rahmat No.20
+0.90708	104.45966	39	Other places	Klinik Bersalin Bunda Medica	Jl.Basuki Rahmat No 14
+0.90709	104.45962	70	Other places	Lion Parcel - Lidianti TNJ	Jl. Basuki Rahmat depan SMU 02 No.8
+0.90709	104.45977	14	Restaurant	ES TELER 21 Basuki Rahmat Tanjungpinang	Jalan Basuki Rahmat 21
+0.90710	104.45814	35	Sport	Lapangan Futsal Tri Mazmur	Tanjungpinang
+0.90711	104.45800	16	Cafe	Kedai Makan d'FAZ	jalan hanjoyo putro ruko no 1
+0.90714	104.45864	31	Cafe	Kedai kopi TM	Jl. Engku Putri
+0.90715	104.45265	46	Beauty and barber	Brotherbox Barbershop	Jalan Wiratno 2
+0.90715	104.45995	15	Cafe	Bang In Cafe	Bintan center street food court
+0.90715	104.46828	46	Other places	Inspired Photography	jln seijang no.5
+0.90716	104.46329	15	Cafe	Cogan Cafe	Jl. Basuki Rahmat
+0.90717	104.44629	22	Shop	Rumah Serabi Ibu	Tanjungpinang
+0.90717	104.45368	17	Shop	Akarhutan Store	Jalan WR Supratman 4
+0.90717	104.46317	14	Restaurant	Aneka Bakso & Pecel Lele Samsat	Jalan Basuki Rahmat
+0.90717	104.46321	34	Other places	Madina Stempel Otomatis	Jl. Basuki Rahmat
+0.90718	104.45803	3	Government office	Kejaksaaan Negeri Tanjungpinang	Jalan Basuki Rahmat
+0.90718	104.46435	18	Health	Dokter Anik Pemuda Street	Jalan Pemuda Belakang Masjid
+0.90718	104.48106	20	Restaurant	Sungai Enam (Kijang)	Sungai Enam
+0.90722	104.45215	36	Cafe	Kedai Kopi droom coffee	Jl. Wiratno No.7F
+0.90724	104.44618	16	Restaurant	JUJUR ECO resto online	Jl. Pantai Indah Gg. Pantai Indah No.mor 81
+0.90724	104.46383	6	Government office	Baznas Kota Tanjungpinang	Jalan Basuki Rahmat 10
+0.90724	104.46383	67	Other places	Sakera Mandiri Farm	Baznas Kota Tanjungpinang, Jalan Basuki Rahmat 10
+0.90725	104.48023	15	School	SMP Negeri 2 Tanjungpinang	Jl. Kuantan Tanjungpinang Riau No.9
+0.90726	104.45245	17	Government office	Kota Tanjungpinang Kepri	Tanjungpinang
+0.90726	104.46165	4	School	SMPN 4 Tanjung Pinang	Jalan Basuki Rahmat 3
+0.90728	104.45392	3	Restaurant	RM. Bundo Kanduang	Jalan Wiratno, Kp. Baru, Tanjungpinang Bar
+0.90730	104.45374	12	Restaurant	J.CO Donuts & Coffee	Jl. Wiratno
+0.90730	104.46374	13	Government office	Samsat Tanjung Pinang	Jl. Basuki Rahmat No.10
+0.90734	104.45889	0	Cafe	Halaman Belakang Coffee & Eatery	Jl. Engku Putri
+0.90735	104.46021	37	Cafe	White House	Jalan Basuki Rahmat 15
+0.90736	104.45387	65	Other places	Kantor Pos Indonesia	Tanjungpinang
+0.90737	104.45365	9	Restaurant	BreadTalk	Jalan Wiratno Kp. Baru Tanjungpinang Bar
+0.90737	104.46786	16	Cafe	Young Coffe & Eatery	Jl. Perintis No. 20
+0.90739	104.47979	43	Other places	Keprinesia	Jl. kuantan komp ruko villa kuantan blok b 3 (dekat SMP nege
+0.90740	104.45395	2	Hotel	RedDoorz at Hotel Novanda	Jl. Wiratno
+0.90740	104.46237	24	School	Pelita Nusantara School	Jl. Basuki Rahmat No.15
+0.90740	104.46237	9	School	SMP Pelita Nusantara Tanjungpinang	Jalan Basuki Rahmat 15
+0.90741	104.46031	14	Restaurant	Ayam Geprek Tanjungpinang	Jalan Basuki Rahmat
+0.90743	104.46891	58	Other places	Bintan Nusamulti PT	Jalan Letjen Haryono MT 28
+0.90743	104.49071	16	Restaurant	Pankeki Souffle & Baby Donat	Jalan Abadi 49
+0.90744	104.46019	41	Cafe	Ayco Space	Jalan Basuki Rahmat 4
+0.90744	104.48051	45	Other places	SMAN 2 Tanjungpinang	Jalan Kuantan 9
+0.90745	104.45259	14	Restaurant	McDonald's	Jalan Wiratno
+0.90746	104.44289	18	Government office	Desa Malang Rapat	Trikora 3
+0.90749	104.46825	10	Cafe	Car Wash & Cafe	Jalan Sidorejo 27
+0.90750	104.47213	64	Other places	Jl. Sidorejo Batu 8 Atas	Tanjungpinang
+0.90751	104.48895	41	Restaurant	STORE B	jl.kampung bukit
+0.90753	104.44211	24	Mosque	Masjid Hajar Aswad Lantamal IV Tanjung Pinang	Jl. Yos Sudarso No.3
+0.90754	104.47579	38	Other places	Bio Animal Health Clinic	Jl. Damai
+0.90755	104.44649	39	Other places	Cell on health & fresh SPA/Massage Spesial Wanita & BAYI	Wiratno Jln Pantai Indah no.81 Tanjungpinang
+0.90756	104.49074	3	Restaurant	Rumah Makan Salero Basamo	Jl. Raja H. Fisabililah Batu 8 Atas No.49
+0.90757	104.47935	61	Beauty and barber	Wee.Nailss	ruko blok a2, Jl. Kuantan
+0.90759	104.45396	22	Hotel	Novanda Hotel & SPA	Jl Wiratno - Komplek Mall Ramayana
+0.90760	104.44234	69	Travel	Bintan Taxi Private Driver / Guide Freelance	Jalan Yos Sudarso 7b
+0.90760	104.45710	28	Cafe	Pokoknya Cafe	Tanjungpinang
+0.90761	104.47938	2	Car and motorbike	WW Autocars	Ruko Villa Kuantan, Jl. Kuantan No.2 Blok A No
+0.90763	104.44695	6	Beach	Pantai Indah TANJUNG PINANG	Tanjungpinang
+0.90764	104.44234	2	Cafe	Rumah Donuts	Jl. Yos Sudarso No.3 A
+0.90765	104.44206	36	Other places	TPQ Hajar Aswad Tanjungpinang	Jl. Yos Sudarso
+0.90767	104.44857	9	Restaurant	Soto Ceker Bude	Jalan Soekarno Hatta, Gg Nangka
+0.90768	104.45283	14	Restaurant	RM. Damai	Jl. Wiratno
+0.90768	104.47115	26	Shop	Hidroponik bt 5	Jalan Sidorejo 27
+0.90768	104.47962	52	Other places	Yayasan Berkah Insan Kamil	Jalan Kuantan 30
+0.90770	104.48028	52	Other places	Grumpy Mechanic HQ	Jl. Kuantan
+0.90771	104.45397	56	Beauty and barber	Perfect Io Nail	Tanjungpinang
+0.90771	104.49102	25	Cafe	Kedai Kopi Awoo	Gg. Ilham
+0.90772	104.45485	43	Cafe	IMO_Space	Depan Flyover sebelah SPPG, Jl. Basuki Rahmat Gg. Tempinis I
+0.90772	104.45866	15	Government office	Bpjs Ketenagakerjaan Tanjung Pinang	Jl Engku Putri
+0.90773	104.45410	48	Beauty and barber	Blow and Glow Salon	Tanjungpinang
+0.90775	104.47897	65	Car and motorbike	H3 Mobil Servis	Jl. Kuantan
+0.90775	104.49870	29	Mosque	Masjid Al Fajarul Mubarokah	Jl. Handjoyo Putro
+0.90776	104.45882	39	Other places	Praktek Dr.fauzy	JL.ENGKU PUTRI NO 8
+0.90776	104.45981	14	Sport	Planet Futsal Wongsolo	Jl. Engku Putri No.5
+0.90776	104.46770	53	Other places	Law Office "S Azhari, SH, MH & Rekan	Jl seijang no 8
+0.90776	104.47179	16	Sport	Junior Futsal	Jalan Rh Fisabilillah 5
+0.90777	104.45901	27	Shop	Zen Tshirt	Jl. Engku Putri
+0.90778	104.45180	18	Mosque	Masjid al Kautsar	Jl. Pemuda
+0.90778	104.45351	5	Shop	Ramayana Tanjung Pinang Wiratno	Jl. Wiratno
+0.90778	104.46107	29	Restaurant	Alim Seafood Resto	Tanjungpinang
+0.90785	104.46567	46	Shop	Toko Butet88	Jl Ganet km.11 Tanjung Pinang
+0.90788	104.45956	25	Sport	Wong Solo	Jalan Engku Putri
+0.90789	104.48051	12	Shop	Kuantan Rezeki Studio Musik	SMP Negeri 2, Jl. Kuantan No.Depan
+0.90792	104.45511	46	Other places	Tan Interior & Design	Jalan Basuki Rahmat 2
+0.90792	104.46855	22	Minimarket	Artistik Stiker	Jalan Sidorejo
+0.90793	104.49848	26	Sport	Bintan Cargo	Jl. Handjoyo Putro Kp. Sukajaya No 1-3 RT.003 RW.003 Km 8 At
+0.90796	104.45910	71	Other places	Lion Parcel - Engku Putri Tanjungpinang	Jl. Engku Putri
+0.90796	104.47114	6	Restaurant	Kedai Jady Jaya	belakang Polres batu 5, Jl. Sidorejo
+0.90799	104.45908	14	Restaurant	Resto Panjang	Tanjungpinang
+0.90803	104.46384	30	Other places	Skoteng Pamedan	Jalan Raja Ali Haji
+0.90805	104.49515	3	Restaurant	Rumah Makan Pondok Sarbana	Jalan Aisyah Sulaiman 02
+0.90805	104.49516	7	Shop	Tanjungpinang City Center	Jl. Aisyah Sulaiman KM 8 Atas
+0.90806	104.45537	61	Other places	DPC PKB Kota Tanjungpinang	Jalan Wiratno 6
+0.90807	104.44193	33	Other places	Pemuda Bahita	Jl. Yos Sudarso
+0.90807	104.45148	5	School	SMK Indrasakti	JL. Wiratno, No. 55 A, Kampung Baru, 29113
+0.90807	104.45646	10	School	SMP Negeri 4 Tanjungpinang	jalan basuki rahmat
+0.90807	104.45646	13	Government office	Pemerintah Provinsi KEPRI	Tanjungpinang
+0.90807	104.45646	27	Hotel	Rumah Serabi Ibu	Jl.Basuki Rahmad
+0.90808	104.46693	44	Other places	Brilliant Cooking Class	Jl. Seijang No. 5
+0.90809	104.44942	9	Cafe	The Crab	Gedung Isana Delimart, Jl. Wiratno
+0.90810	104.44941	14	Sport	Lilierza	Jalan Basuki Rahmat 26
+0.90810	104.46421	53	Other places	Pos Polantas Pamedan	Tanjungpinang
+0.90812	104.46189	10	Restaurant	Rumah Makan Teras Ijo	Jalan Arjuna 1
+0.90813	104.45658	4	Government office	Bappelitbang.tanjungpinang	Jalan Basuki Rahmat 1
+0.90813	104.46169	27	Other places	GraPARI Telkomsel, Basuki Rahmat	Jalan Basuki Rahmat 9
+0.90816	104.45329	36	Sport	Sports Station	Panbil mall Lt 2 JL. Ahmad Yani , kawasan komersil
+0.90816	104.47221	35	Restaurant	Warung	Jl Jl. Raja H. Fisabililah
+0.90817	104.46162	23	Mosque	Masjid An-Nur Mayangsari	Lorong GRAPARI Telkomsel, Jl. Basuki Rahmat
+0.90818	104.47182	28	Shop	Souvenir Pernikahan Tanjungpinang	Jalan Sei Serai 1
+0.90819	104.44920	24	Restaurant	Tahu Goncang Office	Halaman Supermarket Rimba Jaya Tanjungpinang
+0.90820	104.46200	30	Cafe	Kedai Kopi Arjuna	Tanjungpinang
+0.90820	104.46201	28	Cafe	Kedai Kopi Warrior	Jl. Basuki Rahmat
+0.90820	104.46352	5	Park	Ahmad Yani Pamedan	Jl. Basuki Rahmat
+0.90821	104.44965	9	Restaurant	My Assam Laksa	Jl. Wiratno No.26
+0.90821	104.46002	2	Sport	Engku Putri Tennis Court	Engku Putri St
+0.90821	104.46606	44	Other places	Rumah Kreatif Samalayar	Jalan Ahmad Yani 14
+0.90822	104.45248	26	Government office	Baznas Kepulauan Riau	Soekarno Hatta
+0.90822	104.45290	14	Restaurant	Seoul Cafe	Komplek Ruko Ramayana
+0.90822	104.45294	9	Restaurant	Nasi Ayam Tan Kee	Ruko Pertokoan Ramayana, Jl. Wiratno No.6
+0.90822	104.46517	14	Car and motorbike	Yamaha Asli Motor	Jl. A. Yani
+0.90823	104.46456	34	Other places	PT.KGP (KERTA GAYA PUSAKA)	Sei Jang, Bukit Bestari
+0.90823	104.46656	22	Government office	ProSatu Rri Tanjungpinang	Jalan Ahmad KM 4
+0.90824	104.45424	18	Hotel	Hotel heri	komplek ruko mall ramayana, Jl. Wiratno No.9
+0.90825	104.45654	3	Bank	Bank Syariah Indonesia	Jl. Basuki Rahmat No.1-3
+0.90826	104.45103	11	Beach	Pantai Indah TANJUNG PINANG	Tanjungpinang
+0.90826	104.45660	61	Other places	Gang Tempinis II	Jl. Basuki Rahmat
+0.90826	104.45905	24	Sport	Planet Futsal	Tanjung Ayun Sakti Bukit Bestari
+0.90826	104.47063	67	Other places	D'Supa	Jl. Sidorejo gg Irian 1
+0.90827	104.49940	29	Other places	Dhani's Cakery & Snack	Perumahan Bukit Indah Lestari III Jalan Handoyo Putro No.01
+0.90829	104.44919	33	Cafe	Kedai Kopi Wak'jess	Jl. Wiratno
+0.90831	104.46584	1	Cafe	Waroeng Kopi W&W	Jl. Ahmad Yani
+0.90834	104.47053	44	Cafe	Djo.in	Jalan Sidorejo 1
+0.90835	104.44296	16	Cafe	Kedai Kopi Batam	Jl. Yos Sudarso
+0.90836	104.45083	29	Mosque	Surau Al-Mujaahiddin	Tanjungpinang
+0.90836	104.45153	38	Other places	Ponpes Darussilmi Tanjungpinang	Jl. Lintas Barat KM 18 Toapaya Bintan
+0.90840	104.44318	31	Other places	JAYABERKAH Percetakan	Jl. Yos Sudarso No.4
+0.90841	104.46978	43	Other places	Soto Madura & Rawon Surabaya	Jalan Ahmad Yani, Depan Kantor DPPP(Dinas Pertanian Pangan &
+0.90843	104.47623	17	Government office	Kantor Dprd Prov.kepri	Kantor DPRD Prov.Kepri
+0.90846	104.46261	22	Restaurant	Lesehan Sari Roso	Jl. Arjuna
+0.90849	104.45712	15	Shop	Rafiah Catering	Gg. Tempinis IV Jl. Basuki Rahmat No.51
+0.90849	104.45913	10	Cafe	Kedai Kopi Sentral Warung	Jl. Engku Putri No.59-61
+0.90849	104.46741	17	Restaurant	Soto Kwali	Jalan Rh Fisabilillah 8
+0.90851	104.46495	53	Other places	Telkom Plaza	Jl. Ahmad Yani
+0.90852	104.46447	25	Restaurant	Bumbu Desa	Jalan Raja Ali Haji 52
+0.90854	104.44392	31	Mosque	Surau Ar-Rahman	Unnamed Road, Kp. Baru, Bar
+0.90854	104.47784	28	Government office	Sekretariat APPPI Provinsi Kepulauan Riau	Jalan Kuantan 2
+0.90855	104.46499	27	Other places	Plasa Telkom Indonesia	Telkom Commerce Office
+0.90858	104.46846	36	Government office	Dinas Kesbang Pollinmas Bintan	Jalan Ahmad Yani
+0.90860	104.46151	48	Shop	Yuks Shopping Store	Jalan Basuki Rahmat 1
+0.90861	104.45354	41	Other places	JeeR Studio	Ramayana Jl. Wiratno
+0.90861	104.46158	38	Other places	Mitra Service Kompor Tanjungpinang	Jl. Arjuna Gg. Mayang Sari 1 No.1
+0.90862	104.46620	28	Other places	RRI Tanjungpinang	Jalan Jenderal Ahmad Yani
+0.90864	104.46841	1	Government office	KPP Pratama Bintan	Jl. Ahmad Yani No.22
+0.90865	104.46775	68	Other places	Pos Depan	Jalan Ahmad Yani 32
+0.90865	104.48463	1	Government office	Kelurahan Tanjungpinang Barat	Jalan Bali 1
+0.90866	104.44296	4	School	SDN 013 Tanjungpinang Barat	Jalan Yos Sudarso 24
+0.90867	104.47185	34	Other places	Kantor Polisi BT.5	KM 5
+0.90869	104.46644	61	Other places	RRI Regional Tanjungpinang	Jl. Ahmad Yani, Tanjung Ayun Sakti, Bukit Bestari
+0.90871	104.46522	29	Other places	Pengadilan Tinggi Kepulauan Riau	Jl. Ahmad Yani
+0.90871	104.49895	42	Other places	SMPIT Taruna Ar Risalah Tanjungpinang	Tanjungpinang
+0.90874	104.44939	54	Other places	Intan pelangi rental mobil di Tanjungpinang	Tanjungpinang
+0.90877	104.46253	28	Shop	Cumie Store	Jl. Menteng 2
+0.90878	104.46272	2	School	MAN Tanjungpinang	Jalan Raja Ali Haji KM. 4, Tanjungpinang, Kepulauan Riau, In
+0.90881	104.46942	6	Cafe	Warkop Askembo	Jl. Ahmad Yani
+0.90882	104.45915	33	Beauty and barber	La Bella Aesthetic Clinic	Jl. Engku Putri No.50-51
+0.90883	104.44322	7	Government office	Balai Karantina Ikan Tanjungpinang	Jl. Yos Sudarso No.25A
+0.90884	104.49873	42	Other places	Perumahan Bukit Indah Lestari III	Jalan Hanjoyo Putro, Batu 8 atas , RT.003/014 Kelurahan Batu
+0.90886	104.46413	2	Shop	Vista Komputer	Jl. Raja Ali H. No.2
+0.90886	104.46729	6	Government office	Kantor Imigrasi Kelas 1 Tanjungpinang	Jalan Ahmad Yani 31
+0.90887	104.46792	5	Government office	Rumah Detensi Imigrasi Pusat	Jl. Ahmad Yani
+0.90888	104.46363	3	Government office	KUA Bukit Bestari	Jl. Arjuna
+0.90890	104.45922	36	Beauty and barber	La BELLA	Jalan Engku Putri 20
+0.90891	104.44701	46	Other places	Rusunawa TNI AL Wiratno	Jalan Basuki Rahmat
+0.90891	104.46758	33	Restaurant	Rumah Makan Bundo Kanduang	Jalan Wiratno 1
+0.90891	104.47020	16	Government office	Dinas Kependudukan dan Catatan Sipil	Jl. Ahmad Yani
+0.90891	104.47101	18	Government office	Komisi Informasi Provinsi Kepulauan Riau	Sei Jang Bukit Bestari
+0.90892	104.46277	14	Shop	Record Studio Foto	Jl. Pemuda No.6b
+0.90894	104.47249	19	Sport	Mahakam Badminton Center	Sei Jang Bukit Bestari
+0.90895	104.45926	33	Restaurant	Rumah Makan Bakso Raksasa	Jalan Pantai Indah 81
+0.90897	104.46416	5	Shop	Toko Palugada	Jl. Raja Ali H. No.98
+0.90897	104.46792	49	Other places	Rudenim Pusat Tanjung Pinang	Jl. Ahmad Yani No.31A
+0.90898	104.44777	3	Restaurant	Damai Nusantara	Jalan Wiratno 1
+0.90898	104.44777	30	Restaurant	distributor tabung gas 3 kg tanjungpinang	Jalan Basuki Rahmat 1
+0.90898	104.47153	28	Other places	Sat Sabhara Polres Tanjungpinang	Sat Sabhara Polres Tanjunganjung, Jl. Ahmad Yani No.1
+0.90899	104.46192	22	Hotel	Jalan Kartika	Laundry, Jalan Sei Jang 25
+0.90901	104.45921	14	Cafe	Naya Oriental Coffee Shop	Jl. Engku Putri
+0.90901	104.47735	6	Shop	Rumah Kucing	Jl. Kuantan Komplek Ruko Kuantan No.2
+0.90902	104.46408	4	Pharmacy	Kimia Farma	Jalan Raja Ali Haji
+0.90903	104.46317	8	Restaurant	Jack Juice Suryadi	Jalan Raja Ali Haji
+0.90907	104.46325	17	Beach	Tanjung Setumu	Tanjungpinang
+0.90907	104.46403	37	Other places	Sdn 002 Buru	Jalan Raja Ali Haji 1
+0.90907	104.46403	9	Car and motorbike	HSK AUTO	Jalan Raja Ali Haji 3
+0.90908	104.44788	24	Restaurant	Mr. Blitz Indonesia	Jalan Wiratno 2
+0.90908	104.47096	7	Government office	Dinkes Kepulauan Riau	Jln. Jend. A. Yani
+0.90909	104.45896	50	Other places	Sinar Mas Asset Management	Gedung Bank Sinarmas Lantai 2, Jl. Engku Putri No. 41, Kelur
+0.90912	104.45930	7	Bank	Bank Sinarmas	Jl. Engku Putri No.41
+0.90913	104.45927	6	Restaurant	Resto & Cafė Dapur Kita	Jalan Dompak 2
+0.90913	104.46411	17	Minimarket	Oppo	Jl. Raja Ali H
+0.90914	104.46437	29	Restaurant	Rumah makan linda	Jl. Raja Ali H
+0.90915	104.45923	3	School	Learning Journey English School	Jl. Engku Putri No.39H
+0.90915	104.47188	44	Other places	Polresta Tanjungpinang	Jl. Ahmad Yani No.1
+0.90916	104.45923	26	Hotel	Pondok Najmun	Jalan Mahkota Alam 5
+0.90919	104.46406	14	Bank	BRI Unit Lancang Kuning Cs_085134080129	Jl. Raja Ali Haji KM.4 Pamedan
+0.90919	104.49705	8	Cafe	Kopi Passo	Jl. Handjoyo Putro
+0.90920	104.45921	3	School	Maestro Platinum Musik	Jl. Engku Putri No.39 C
+0.90921	104.46848	27	Sport	Cucian Motor Puspita	Jalan Ahmad Yani
+0.90923	104.46412	12	Restaurant	Bata Merah Resto	Jl. Raja Ali H
+0.90923	104.47053	30	Restaurant	Pari Bakar Mulyo	Tanjungpinang
+0.90924	104.46589	19	Mosque	Masjid Al Jannah	Jl. Citra No.35
+0.90925	104.47183	61	Other places	Forum Anak Kota Tanjungpinang	Jalan Ahmad Yani 17
+0.90925	104.47713	33	Other places	Gurindam Songkok	Toko Gurindam Songkok, di depan Gapura Perumahan Kuantan, In
+0.90926	104.46458	31	Cafe	Kedai Kopi Batman Hawaii Pak Haji	Jl. Citra
+0.90928	104.46444	36	Restaurant	Bakso Pamedan	Jalan Raja Ali Haji
+0.90929	104.44832	22	Church	GPPS_PETRA	Jl. Nangka No.85
+0.90929	104.45925	35	Beauty and barber	Vins Salon	Jl. Engku Putri
+0.90930	104.46678	42	Restaurant	Morning Bakery	Jalan D.I. Panjaitan KM. 7
+0.90934	104.46814	64	Other places	JL Studio	Jalan Sungai Jang
+0.90936	104.44878	6	Sport	Jembatan Dompak Jogging Area	Jembatan Dompak
+0.90937	104.44386	27	Beauty and barber	D'Barbershop	Jalan Yos Sudarso 9
+0.90939	104.46761	73	Other places	Post Monkey	Jalan Ahmad Yani 32
+0.90941	104.47176	57	Other places	Dinas Pemberdayaan Perempuan, Perlindungan Anak Dan Pemberdayaan Masya	Jl. Ahmad Yani No.17
+0.90941	104.47290	20	Cafe	Kedai Kopi Classic 69	Jalan A. Yani
+0.90944	104.46404	4	Health	Klinik Bersalin Pamedan	Jl. Raja Ali H. No.20 D
+0.90945	104.47083	31	Car and motorbike	Family Carwash	Tanjungpinang
+0.90947	104.46435	2	Restaurant	Suryadi Supermarket	Jalan Raja Ali Haji 20
+0.90948	104.45937	32	Cafe	Straat Black Coffe	Jl. Engku Putri No.39
+0.90949	104.45927	1	School	Dewi Study Centre	Jl. Engku Putri No.39A
+0.90950	104.44698	8	Government office	Provinsi Kepulauan Riau	Jalan Wiratno 1
+0.90950	104.47265	31	Restaurant	Rm. Makan Chef Tri	Jl. Ahmad Yani
+0.90952	104.49550	32	Restaurant	Warkop Dan Travel SAOS	Jalan Engku Putri 39
+0.90953	104.47821	39	Other places	Perumahan	Jl. Kuantan
+0.90954	104.46423	30	Car and motorbike	Nazz Car Wash and Bistro	Jalan R. Ali Haji 13-15
+0.90954	104.47647	28	School	SMK Kesehatan Widya	Tanjungpinang
+0.90958	104.46430	21	Cafe	Kedai Kopi BISS	Jl. Raja Ali H
+0.90962	104.46192	6	Hotel	Negeri Pasir Berdengung	La Por Por
+0.90962	104.49539	16	Cafe	SAS Planet	Jl. Handjoyo Putro No.35
+0.90965	104.46430	10	Restaurant	Masakan Padang Gembira	Jl. Raja Ali H
+0.90967	104.46402	39	Cafe	Prata Pagi Sore Pamedan	Jl. Raja Ali Haji no 48 Bt 4
+0.90969	104.45943	40	Restaurant	Panjang Resto & Cafe	WF 55+VQX, Jl. Engku Putri
+0.90970	104.49187	43	Other places	JNE Cabang Utama Tanjungpinang	Jl. RH Fisabilillah KM.8 No.1
+0.90971	104.46410	53	Other places	Kelapa Muda Pak Li	Jalan Raja Ali Haji
+0.90972	104.45096	28	Car and motorbike	Wiratno	Jalan Wiratno, Tanjungpinang, Indonesia
+0.90972	104.49232	53	Sport	JNE Tanjungpinang	Jalan Rh Fisabilillah 8
+0.90972	104.49232	54	Other places	ALAM SARI Tanjungpinang	Jalan Rh Fisabilillah 8
+0.90977	104.49532	39	Other places	Ok Laundry	Jl. Handjoyo Putro
+0.90978	104.44311	15	Hotel	Batuhitam - Tg Pinang, Kepri, Indonesia	Tanjungpinang
+0.90978	104.45911	34	Other places	Harmony Family Karaoke	Jalan Engku Putri 49-51
+0.90980	104.45975	61	Other places	88 Farm	Jl. Cendana No.5
+0.90982	104.46231	21	Mosque	Masjid Husnul Khatimah	Komplek MAN
+0.90982	104.46430	38	Shop	Force Komputer	Jl. Raja Ali H. No.10
+0.90982	104.49263	7	Shop	Sukses Makmur Auto	Jalan Air Raja 9
+0.90985	104.44108	11	Restaurant	Warkop Black Stone	Jl. Yos Sudarso
+0.90986	104.46484	47	Restaurant	Deloca Restaurant & Cafe	Jalan Raja Ali Haji
+0.90988	104.46402	24	Cafe	Bandrek Pamedan	Jl. Raja Ali H
+0.90989	104.46408	32	Other places	Mau Little Happiness	Jl. Raja Ali H
+0.90989	104.46432	24	Pharmacy	Apotek Assyifa	Jalan Raja Ali Haji 3
+0.90992	104.47648	35	Mosque	Masjid An Nur	Jalan Kuantan
+0.90994	104.49503	18	Cafe	Kedai Soto & Kue EMKA	Jalan Handjoyo Putro Sh 19
+0.90996	104.46403	13	Cafe	De'Daun Cafe	Jl. Raja Haji Fisabillilah
+0.90996	104.46416	35	Restaurant	Jalan Raja Ali Haji	Jl. Raja Ali H
+0.90997	104.45912	38	Beauty and barber	Beauty Inc. Aesthetic Clinic	Jl. Engku Putri No.20
+0.90997	104.46414	12	Park	Lapangan Ambatron Dika	rt2/rw8, Jl. Raja Ali H
+0.90997	104.47108	9	Cafe	Cafe Keboon	Tanjungpinang Sei Jang Bukit Bestari
+0.90998	104.45911	14	Cafe	Seven	Jalan Engku Putri No. 25
+0.90998	104.46330	7	School	MTsN Tanjungpinang	Tanjungpinang
+0.90999	104.45936	11	Cafe	Warung kopi dan cafe	Jalan Engku Putri
+0.91003	104.49280	49	Other places	GOTV News	Jl. Raja H. Fisabililah No.11
+0.91004	104.46429	32	Restaurant	Kedai kopi mega ria	Jl. Raja Ali H. No.98
+0.91004	104.47619	36	Health	Kretek Tanjungpinang	Jalan Kuantan 5
+0.91007	104.46404	6	Cafe	C11 Cafe	jl.Raja Haji Fisabililah Km 8 atas
+0.91008	104.44274	26	School	Tk Negeri Pembina Iii	Jl. Nila No.69
+0.91008	104.46400	7	Shop	Pegadaian Bukit Bestari	Jl. Raja Ali H. No.52
+0.91009	104.46402	25	Bank	Bank BRI Unit Lancang Kuning	Jl. Raja Ali H. No.52
+0.91011	104.47638	14	Cafe	Oasis Cafe Tanjungpinang	Jalan Kuantan 05
+0.91012	104.44579	48	Beauty and barber	Mr. Slambe Barbershop	Jalan Soekarno Hatta 38B
+0.91013	104.49287	23	Shop	idhanger	Jalan Rh Fisabilillah KM8
+0.91015	104.48083	10	Mosque	Masjid Al-Anshor	Jl. Kuantan
+0.91016	104.45817	1	School	Toan Hwa school	Jl. Engku Putri
+0.91016	104.45924	32	Clinic	Klinik Dr. Santoso Tanjungpinang	Jl. Engku Putri No.14
+0.91016	104.46419	3	Bank	Bank BTN Kantor Kas Raja Ali Haji	Komp. Ruko Pamedan, Jl. Raja Ali H. No.05
+0.91016	104.49455	8	Cafe	Titik Kopi	Jl. Handjoyo Putro No.20
+0.91017	104.47877	42	Shop	JASA Renovasi RUMAH	Jalan Kuantan 10
+0.91018	104.46465	35	Clinic	Praktek Dokter Gigi Ramadhan & Vonny	Jl. Batu Kucing No.2
+0.91019	104.44453	42	Cafe	Kedai Kopi Kawan Kita	Jl. Yos Sudarso No.9
+0.91021	104.46394	24	Restaurant	Famili Supermarket	Jalan Raja Ali Haji 7
+0.91021	104.46394	71	Other places	sahira shop	SMBC-KCP Tanjungpinang, Jalan Raja Ali Haji 7
+0.91021	104.49459	9	Health	Apotek Bee Pharmacy	Jl. Handjoyo Putro, Ruko Perum Gesya Blok A No. 18
+0.91030	104.44082	28	Mosque	Masjid Hajar Aswad Koarmada 1 Tanjungpinang	Jalan Yos Sudarso (Masjid Hajar Aswad )
+0.91031	104.44469	3	Clinic	Klinik Gigi Q Smile Dental Care Tanjung Pinang	Jl. Yos Sudarso No.23 A
+0.91031	104.45937	33	Cafe	Kedai Kopi Sehat	Tanjungpinang
+0.91032	104.44479	22	Cafe	Kopi Sandy	Jl. Yos Sudarso No.18
+0.91032	104.46411	34	Other places	Western Union	Jl Raja Ali Haji No 1, Kijang Kota Bintan Timur
+0.91035	104.49306	9	Car and motorbike	HSK AUTO	KOMP, RUKO METRO KEPRI 3 JL.RAJA HAJI FISABILILAH. KM 8 ATAS
+0.91035	104.49415	14	Cafe	Kedai Kopi Lapantas	JL. HANJOYO PUTRO RUKO GEISYA BLOK A NO. 3
+0.91038	104.46439	37	Other places	Lettice Clinic - Apotek Q-Nath Farma	Jl. Raja Ali H. No.6
+0.91038	104.49309	41	Restaurant	The Rolling Pin ID	Jl. Raja H. Fisabililah No.17
+0.91040	104.44103	39	Government office	Raudhatul Athfal Aisyiyah	Tanjung Pinang, Kauman Muhammadiyah, Km. 8, Indonesia
+0.91041	104.49290	23	Cafe	Kedai Kopi Daydo	jl raja haji fisabilillah
+0.91042	104.44574	39	Cafe	D'Pohon Coffee & Donuts	Tanjungpinang
+0.91042	104.46422	13	Bank	Bank BTN Kantor Kas Raja Ali Haji	Komp. Ruko Pamedan, Jl. Raja Ali H. No.05
+0.91045	104.47617	41	Restaurant	Ri-Zy Kitchen	Gg. Putri Cemp. II
+0.91047	104.49297	10	Cafe	Samanko Coffee Roasters	Jalan Raja Haji Fisabililah 28
+0.91048	104.46401	30	Bank	BANK BTPN KCP Tanjungpinang	No. 7 - 8, Jl. Raja Ali H. Komplek Ruko Pamedan
+0.91050	104.47353	18	Restaurant	Es Apollo	Jl. Ahmad Yani
+0.91051	104.44298	67	Other places	Jln nila	Jl. Nila
+0.91051	104.47161	70	Other places	Romy	Perumahan Putri Hijau Batu Aji
+0.91054	104.47336	8	Government office	Badan Pusat Statistik Provinsi Kepulauan Riau	Jl. Ahmad Yani No.21
+0.91055	104.44580	-11	Gas station	Pertamina	Jl. Soekarno Hatta No.44
+0.91057	104.44954	13	Restaurant	Restaurant Seafood Kelong Shangrila	Jalan Sei Serai 1
+0.91061	104.46967	12	Hotel	Batu Meong Tanjungpinang	Jln Batu Kucing Tanjungpinang
+0.91063	104.46400	14	Bank	Bank Tabungan Negara (BTN) - KC Raja Ali Haji Cs_083187065050	Jl. Raja Ali Haji No.1-2
+0.91067	104.44569	6	Cafe	Uncle Jarjid	Jl. Soekarno Hatta
+0.91068	104.45764	41	Other places	SMK Maitreyawira Tanjungpinang	Perm Jalan Akasia No.66, Jl. Ir. Sutami
+0.91073	104.46407	22	Restaurant	Warung Lamongan Cak Dien	Jl. Raja Ali Haji
+0.91075	104.44157	72	Other places	Mekar Abadi Sukses. PT	JL. Ir Juanda No.26
+0.91075	104.44565	53	Other places	Gotvnews.co.id	Jl. R.Haji Fisabillah Komplek Ruko Metro Garden No. 12
+0.91078	104.44181	20	School	Universitas Maritim Raja Ali Haji	Jalan Politeknik Senggarang
+0.91081	104.46401	9	Shop	Toko Buku Rumah Pintar Tanjungpinang	Jalan Raja Ali Haji 72
+0.91082	104.44660	71	Beauty and barber	Amin Salon	Jalan Soekarno-Hatta 61
+0.91082	104.46388	9	Government office	Kantor Badan Kesbangpol Penmas	Jl. Raja Ali H
+0.91085	104.45080	19	Restaurant	Citra Sari Snack and Catering	Jl. Delima No.78
+0.91085	104.49315	26	Cafe	Kedai Kopi Rayson	Jl. Raja H. Fisabililah
+0.91086	104.46867	18	School	TK Ash Shali'ah	Jl. Sudimulyo
+0.91087	104.44012	63	Other places	Es Buah Rumput Laut Ibu Wiwik	JL. Gatot Subroto, Rt. 01 / Rw. 01, Batu Ampar
+0.91087	104.45936	10	Cafe	Ar razzaq	Gang Putri Ayu IV 20
+0.91091	104.45921	32	Cafe	Kedai Kopi Tempat Biasa	Jl. Engku Putri, Tj. Pinang Timur, Bukit Bestari, Kota Tanju
+0.91091	104.47433	6	Government office	Bappeda Bintan	Jalan Jenderal Ahmad Yani Tanjungpinang
+0.91093	104.45551	39	Other places	GOR Cahaya Pinang	Jl. Ir. Sutami
+0.91094	104.45761	61	Other places	Villa Akasia 12B	Jl. Ir. Sutami
+0.91096	104.44648	7	Government office	Dinas Pendidikan Kota Tanjungpinang	Jl. Soekarno Hatta
+0.91098	104.45763	18	School	SMA Swasta Maitreyawira Tanjungpinang	Il, Jl. Ir. Sutami No.66
+0.91098	104.45953	7	Cafe	Koffsos	Jl. Engku Putri No.11
+0.91101	104.44623	26	Other places	MommyLaundry	Jl. Soekarno Hatta No.45
+0.91101	104.45509	72	Other places	Printist	Jl. Ir. Sutami Gg. Pinang II No.13
+0.91104	104.46598	8	Restaurant	Pretzel Dapoer Pinang	Jalan Batu IX 2
+0.91104	104.46785	31	Other places	SD Duta Al-Azhar Islamic School	Jalan Batu Kucing
+0.91104	104.49120	17	Hotel	Kompleks Griya Permata Kharisma	Tanjungpinang
+0.91107	104.47578	44	Restaurant	Pecel lele DnT	Jl. Kuantan
+0.91108	104.47578	34	Cafe	Kedai Kopi Batman	Jl. Kuantan
+0.91109	104.46086	42	Other places	Muter-muter	Tanjungpinang
+0.91110	104.46207	3	School	Madrasah Ibtidaiyah Negeri	Jalan Ir Sutami
+0.91110	104.47314	2	Government office	BPS Provinsi Kepulauan Riau	Jalan Ahmad Yani 21
+0.91111	104.45020	24	Cafe	Kedai Kopi Hawai Jl. Soekarno-Hatta	Jl. Soekarno Hatta
+0.91113	104.43872	1	Cafe	Kedai Kopi Pantai	Jl. Usman Harun
+0.91117	104.49311	40	Cafe	Kedai Kopi Kawan Kita	Jalan Raja H. Fisabililah Batu IX Kec. Tanjungpinang Tim
+0.91121	104.45659	28	Restaurant	Warung Tserah	Tanjung Pinang Timur Bukit Bestari
+0.91121	104.46197	24	School	Sekolah MIN Tanjungpinang	Jl. Menteng
+0.91121	104.49261	25	Restaurant	Cahaya Bintan-pinang	Jalan Yos Sudarso 1
+0.91122	104.45942	29	Mosque	Masjid Ar Ridhwan	Tanjungpinang
+0.91123	104.44624	19	Mosque	Masjid Jannatul Ma'wa	Jl Sukarno Hatta
+0.91123	104.45694	12	Hotel	Hotel O Zazezo Homestay Syariah	Tanjungpinang, Kepulauan Riau, Indonesia, Tanjung Pinang
+0.91124	104.45747	32	Restaurant	We Drink	Jl. Ir. Sutami
+0.91126	104.45710	2	Hospital	Prodia	Jalan Ir. Sutami 21
+0.91126	104.45787	1	Restaurant	Restaurant Bumi Maitri	Jl. Ir. Sutami No.168
+0.91127	104.44827	3	Government office	Kantor Imigrasi Kelas I Tanjungpinang	Jalan Jenderal Ahmad Yani 29
+0.91127	104.44827	54	Other places	Pengadilan Negeri Tanjungpinang	Jalan Jenderal Ahmad Yani 29
+0.91129	104.45723	6	Cafe	Lain Hati	Jl. Ir. Sutami No.23
+0.91129	104.45739	29	Cafe	89 Degrees Coffee	Jl. Ir. Sutami Jl. Akasia No.21
+0.91130	104.45634	5	Cafe	Kopi Konnichiwa	Jl. Ir. Sutami No.2
+0.91131	104.45676	28	Other places	Joy Karaoke	Jl. Ir. Sutami
+0.91134	104.45712	13	Restaurant	Sweetheart Cakes Shop	Jl. Ir. Sutam No.26
+0.91134	104.45718	32	Other places	Laboratorium Klinik Prodia	Ruko Villa Akasia Jl. Ir. Sutami No.20
+0.91134	104.45882	7	Restaurant	Tenryuudo	Jalan Ir Sutami 30
+0.91135	104.45661	3	Shop	Toko Salsa Marie	Komplek Ruko Akasia Jl. Ir. Sutami No.6
+0.91135	104.45720	29	Cafe	Taiwanese Tea Ir SutamiK	Jl. Ir. Sutami No.23
+0.91135	104.46128	21	Hotel	Komplek Pajak No 20	Jl. Ir. Sutami Gg. Akasia III No.10, RW.Sukaberenang
+0.91138	104.45805	15	Cafe	Fortunate Coffe	Gg. Beringin
+0.91139	104.45139	50	Travel	Bintan Sari Holiday	Jalan Delima 78
+0.91139	104.45728	14	Restaurant	Yak Seng Cakeshop	Jl. Ir. Sutami
+0.91139	104.46365	40	Sport	BNP Billiard & Cafe	Jalan Raja Ali Haji 52
+0.91142	104.45663	35	Other places	Toko Aluminium Style	Jl. Ir. Sutami Ruko Villa Akasia No.10
+0.91142	104.45712	24	School	Stai Miftahul Ulum Tanjungpinang	Jalan Ir Sutami 20
+0.91144	104.45670	7	School	Global Art Tanjungpinang	Jalan Ir Sutami 9
+0.91144	104.45670	8	Restaurant	Holland Bakery Tanjung pinang	Jalan Ir Sutami 9
+0.91144	104.49599	59	Other places	Komp Pertamina	Jl. Kauman
+0.91145	104.44675	14	Restaurant	Akuang 881	Jl. Soekarno Hatta No.5
+0.91145	104.45663	23	Restaurant	La Pizzeria	Jalan Ir Sutami 7
+0.91145	104.46147	21	Cafe	Kedai Kopi Belete	Jalan Ir.Sutami Gg. Akasia III No.10, Sukaberenang, Jl. Ir
+0.91147	104.45705	44	Shop	Dwi Sukses Mulia PT	Jalan Ir Sutami Kompl Taman Pinang Mas Bl A/44-45-46
+0.91149	104.45789	10	School	Sd Maitreyawira Tanjungpinang	Jl. Ir. Sutami No.38
+0.91150	104.45711	7	Bank	BPR Asia Sejahtera	Jalan Ir. Sutami 8
+0.91151	104.46033	14	Cafe	Tomoro Coffee	Jalan Ir Sutami
+0.91154	104.45667	34	Other places	dSsc Salman Bandung	Jalan Suka Berenang
+0.91154	104.45725	7	Health	Puskesmas Batu 4	Jalan Sutami
+0.91156	104.44675	1	Shop	PawPaw Petshop	Jl. Soekarno Hatta
+0.91156	104.46017	6	Hospital	Klinik Mata Avisenna	Jl. Ir. Sutami No.05
+0.91157	104.45621	14	Restaurant	Acia Ikan Bakar	Jl. Ir. Sutami Komp. Ruko Akasia No.4
+0.91158	104.44543	35	Other places	Perpustakaan dan Arsip Daerah Provinsi Kepulauan Riau	Jalan Soekarno Hatta 26
+0.91159	104.45694	49	Car and motorbike	Damas Carwash	Jl. Ir. Sutami No.61
+0.91160	104.45465	18	Beach	Pantai Trikora-Bintan	Tanjungpinang
+0.91160	104.45972	43	School	SDN 002 Bukit Bestari	SD Negeri No.002
+0.91160	104.46332	39	Sport	BNP Billiard & Cafe	Jalan Raja Ali Haji 52
+0.91160	104.46722	52	Other places	SMP Katolik Tanjungpinang-Kepulauan Riau	Jalan Batu Kucing
+0.91161	104.44765	19	Mosque	Masjid Ash-Shobirin	Jl. Cempedak No.98
+0.91163	104.44365	51	Other places	Es Kristal Tanjungpinang	Jl. Bhayangkara Gg. Tongkol III No.16 Blk B
+0.91163	104.45161	63	Other places	Tanah Jl Delima	Jl. Delima No.78
+0.91163	104.45856	46	Cafe	Kedai kopi ALI	Jl. Ir. Sutami
+0.91164	104.45715	18	Cafe	Warkop Bosque	Jl. Ir. Sutami
+0.91164	104.45721	14	Restaurant	Kedai Makan D'FAZ	Kedai Makan D'FAZ, Jalan Mt.Haryono GgEboni No 16
+0.91166	104.45837	5	Restaurant	Isana Minimart	8f65245907ad5b1
+0.91166	104.45853	54	Other places	Gereja Kristen Maranatha Indonesia Kep.Riau	Sekretariat JL IR SUTAMI KOTA TANJUNG PINANG. KEP.RIAU
+0.91166	104.49348	17	Restaurant	BAKSO IDOLA & Ayam Bakar Bt. 8 Atas	Jalan Rh Fisabilillah 8
+0.91166	104.49348	63	Other places	hariankepri	Jalan Rh Fisabilillah 8
+0.91167	104.44031	59	Other places	Gg sepat	Tanjungpinang
+0.91169	104.46042	9	Sport	One Punch Muaythai	Jl. Ir. Sutami No.4
+0.91169	104.46162	57	Car and motorbike	Belete Car Wash & Kopitiam	Mess Pengadilan Agama, Jalan Ir Sutami 23
+0.91172	104.46049	22	Shop	Babymart KM4	Jalan Ir. Sutami Tj. Ayun Sakti Bukit Bestari
+0.91173	104.45871	29	Restaurant	Jalan Ir.sutami	Jl. Ir. Sutami
+0.91173	104.46210	27	Government office	Kantor Pelayanan Perbendaharaan Negara Tanjungpinang	Tanjungpinang
+0.91174	104.46093	17	School	Excellent Course	Jalan Ir Sutami 116
+0.91179	104.46029	23	Government office	Tanjungpinang Fire	Jalan Ir Sutami 70
+0.91179	104.49496	26	School	SD Muhammadiyah Tanjungpinang	Tanjungpinang
+0.91181	104.45791	20	Place of worship	Vihara Bumi Maitreya	Jalan Ir Sutami 38
+0.91183	104.45881	35	Cafe	Enjoy Eatery	Jalan Ir Sutami 34c
+0.91183	104.45911	8	Sport	Two Six Cycle	Jl. Ir Sutami
+0.91184	104.47492	6	Government office	Pegadaian Nagoya	Komp. Penuin Center Blok B 10, Nagoya, Batam Timur, Kabil
+0.91185	104.46328	5	Shop	S & S Fashion	Jalan Ir Sutami 63
+0.91186	104.45462	4	Mosque	Masjid Al Uswatul Hasanah	Jl. Ir. Sutami Suka Berenang, City
+0.91190	104.45933	32	Other places	Klinik Amanah Ibu	Jl. Ir. Sutami No.01
+0.91191	104.45146	35	Restaurant	Bambu Kuning	Jalan Ir. Sutami
+0.91192	104.49397	2	School	Gedung Muhammadiyah	Jl. Raja H. Fisabililah
+0.91192	104.49680	16	Hotel	Komplek Pertamina Batu 8 Atas	Tanjungpinang
+0.91196	104.45769	30	School	SMP Maitreyawira	Jalan Ir. Sutami No. 38, Tanjungpinang Timur, Bukit Bestari
+0.91196	104.45944	8	Sport	Two Six Cycle	Jl. Ir Sutami
+0.91198	104.45220	36	Other places	PT Pelayaran Nasional Indah Bahari	Jl. Gudang Minyak No.133
+0.91200	104.47536	21	Car and motorbike	Duta Knalpot	Jl. Ahmad Yani simpang kuantan bt5 atas, Kampung Bulang, Tan
+0.91203	104.45900	3	Sport	Powermania gym	Jl.ir Sutami No:34C
+0.91203	104.47089	11	School	SMAK Santa Maria	Jl. Batu Kucing. Kel. Kampung Bulang, Tanjungpinang Timur, K
+0.91204	104.49014	52	Other places	Tempat Bekam	Perumahan Citra Garden Blok C. 15 Jl. DI Panjaitan Batu 7, J
+0.91205	104.44024	51	Mosque	Masjid Raya Sulthan Riau Penyengat	Penyengat
+0.91205	104.49323	9	Mosque	Masjid Jami Nurul Iman	Jl. Raja H. Fisabililah No.KM 8
+0.91206	104.49381	37	Cafe	Kedai Kopi Wak Bro	Jl. Raja H. Fisabililah
+0.91208	104.47048	31	Other places	SMP Katolik	Jalan Krajan Tapanrejo
+0.91211	104.49377	15	Cafe	Panger Coffee	Jalan Rh Fisabilillah KM8
+0.91215	104.44723	32	Restaurant	BBQ 99	Jl. Cempedak No.98
+0.91215	104.45347	15	Restaurant	Dokabu	Jalan Ir Sutami 13
+0.91216	104.49379	31	Cafe	Kedai Kopi Permata	Jl. Raja H. Fisabililah
+0.91220	104.46304	11	Government office	Dinas Inspektorat Kota Tanjungpinang	Jalan Ir. Sutami Tj. Pinang Timur Bukit Bestari
+0.91221	104.47497	42	Other places	Aneka Rental Mobil - Sewa Bus - Sewa Hiace & Elf Di Tanjung Pinang & B	Jalan Ganet 10
+0.91224	104.45435	32	Shop	PT. Bintan Colombia Group	Jl. Ir. Sutami No.46,47,48
+0.91224	104.45435	39	Other places	Bintan Colombia Group PT	Jalan Ir. Sutami 46,47,48
+0.91225	104.49464	21	Mosque	Masjid At Taqwa Muhammadiyah	Tanjungpinang
+0.91226	104.44711	3	Restaurant	Rumah Makan Adem Ayem	Jl. Soekarno Hatta No.22
+0.91229	104.46303	25	Government office	Dinkes Kab Bintan	Jalan Ir Sutami 50
+0.91232	104.47427	12	Sport	Giant Dive Center	Jl. Bukit Raya No.1
+0.91233	104.45406	12	Restaurant	Batagor Ihsan	Jalan Ir. Sutami 75
+0.91233	104.46246	28	Beauty and barber	Ameen Salon	Jl. Ir. Sutami gg. Kayu putih
+0.91233	104.47442	73	Other places	Promo WiFi TPI	Sei Jang, Kec. Bukit Bestari, Kota Tanjung Pinang, Kepulauan
+0.91234	104.45436	2	Sport	Polygon Roda Malaka Bikes	Jl. DI Panjaitan Km.9, Ruko Bintan Center Blok D5
+0.91235	104.47478	10	Government office	BPBD Kota Tanjungpinang	Jl.A Yani
+0.91236	104.45427	4	Pharmacy	Apotik Bunda Fajar	Jalan Ir. Sutami Tj. Pinang Timur Bukit Bestari
+0.91239	104.46364	16	Restaurant	Dream	Jln. Wiratno (Isana Delimart)
+0.91243	104.46349	13	Church	ICM GPI Tanjung Pinang	Jalan Ir Sutami km.4
+0.91244	104.45120	42	Other places	Kantor Advokat Muhammad Faizal	Komplek Pinang Mas, Jl. Ciku No.39
+0.91246	104.47629	10	Shop	Kedai Kasut Deni	Jl. Ahmad Yani simpang, Jl. Kuantan No.124
+0.91247	104.47346	49	Other places	SMPIT Tunas Ilmu	Jalan Karya
+0.91249	104.47439	31	Other places	Indo Giant Pacific	Jl. Bukit Raya No.1
+0.91251	104.47350	13	School	Tk Al-Marhamah Tanjung Pinang	Tanjungpinang
+0.91253	104.45438	8	Restaurant	Bambu Kuning	Jalan Ir. Sutami
+0.91253	104.48853	33	Other places	Lapangan Kantor Lurah	Tanjungpinang
+0.91257	104.48055	22	Health	Jln.kuantan	kg. Bintang
+0.91266	104.48740	30	Other places	Happy Laundry	Jl. Puskesmas
+0.91267	104.47945	61	Other places	SD Negeri 014 Tanjungpinang Timur	Kuantan
+0.91268	104.48587	1	Restaurant	Waroeng Nek Aji	Jl. Wonosari
+0.91270	104.45488	39	Other places	Kolam Renang Dendang Ria	Jalan Ir Sutami
+0.91271	104.47688	3	Government office	Kantor Kesehatan Pelabuhan Kelas II Tanjungpinang	Jl. Ahmad Yani
+0.91271	104.48888	14	Government office	Kantor Dinas PU dan Penataan Ruang Kota Tanjungpinang	Jalan Peralatan
+0.91275	104.48642	33	Other places	SPORT Massage 'Takmir Warkop'	Jalan Radar
+0.91281	104.45335	4	Car and motorbike	Kramat Motor	Jalan Ir. Sutami 6-7
+0.91285	104.46415	7	Car and motorbike	Bengkel Laris Jaya	Jalan MT. Haryono KM.3.5
+0.91288	104.45321	29	Shop	Sembilan7 Vape	Jalan Ir Sutami 29
+0.91288	104.48569	3	Cafe	Jantung Hati Coffee and Space	Jl. Wonosari No.17
+0.91289	104.45373	47	Other places	Lkp Nadhira	Tanjungpinang
+0.91293	104.44848	22	Mosque	Masjid Al Barokah	Jalan Sukarno Hatta, Tanjung Pinang Barat
+0.91294	104.47066	18	Hotel	Asrama Putra St. Tarsicius Tanjungpinang	Tanjungpinang
+0.91298	104.44279	46	Shop	Ibu Kota Toko	Jl. Beringin No.39
+0.91299	104.44728	30	Cafe	Kedai Kopi Izdihaar	Jl. Sukarno Hatta No.10, Kel
+0.91301	104.45386	68	Beauty and barber	Beauty Care TPI	Jalan prof.ir.sutami 20
+0.91303	104.44276	46	Shop	Heru Fashion	Jl. Beringin No.39
+0.91304	104.46353	41	Other places	Sanggar Lembayung	Jl. Ir. Sutami No.54B
+0.91304	104.46888	39	Other places	Sekolah Pelita Nusantara	Jl. Basuki Rahmat No. 15
+0.91305	104.46354	28	Other places	Nur Abadi Computer	Jl. Ir. Sutami
+0.91308	104.45084	63	Other places	Studio De'Flowers	Jl. Soekarno Hatta Jl. Ciku No.12
+0.91317	104.44279	27	School	SDN 008 TPI Barat	Jl. Beringin
+0.91319	104.49088	42	Other places	Sekre Imc Tanjungpinang	jl peralatan
+0.91320	104.44347	72	Other places	Sewa Motor Tanjungpinang	Tanjungpinang, Bayangkara
+0.91320	104.46448	27	Government office	Kantor Kecamatan Tanjungpinang Barat, KepRi	Tanjungpinang
+0.91321	104.47112	2	Church	Gereja Katolik Kristus Raja	Jl. Batu Kucing
+0.91323	104.44346	5	Shop	Alfa Thanjack	Jl. Bhayangkara
+0.91323	104.48121	29	Government office	Kantor Bahasa Provinsi Kepulauan Riau	Tanjungpinang
+0.91326	104.45366	7	Restaurant	Bakso Malang Cak Jon	Jl. Ir. Sutami No.23
+0.91327	104.44151	54	Other places	Klinik Computer	Jl. Bhayangkara
+0.91333	104.44350	40	Other places	Viandagrafica	Jl. Bayangkara Atas
+0.91333	104.44768	30	Restaurant	Singa Mas Pabrik	Jl. Soekarno Hatta
+0.91337	104.43858	25	Cafe	Kedai kopi Tower	Jl. Usman Harun No.20
+0.91341	104.45376	70	Other places	Bintan Traveling	Lagoi
+0.91342	104.44765	35	Other places	Cv. Delta Kharisma	Jl. Soekarno Hatta No.14 - 15
+0.91342	104.45370	48	Shop	Mega Indah	Jl. Ir. Sutami No.22
+0.91344	104.45344	27	Restaurant	Bubur Ayam Cianjur Sunda Rasa	Sukaberenang
+0.91346	104.46969	9	Restaurant	pasar baru Tanjung Pinang	Jalan Pasar Ikan
+0.91348	104.48870	38	Other places	Dinas Perkim Kota Tg Pinang	Jl Peralatan No 1
+0.91351	104.44697	17	Church	Buddha Amitabha	Jalan Soekarno Hatta 1
+0.91351	104.49435	46	Other places	Aula Muhammadiyah	Jl.RH Fisabilillah
+0.91358	104.46363	43	Shop	CV. Angkasa	Jl. Brigjen Katamso No.144, 29122
+0.91360	104.44752	33	Cafe	Kedai Kopi One 4 Coffee	jl.sukarno hatta
+0.91361	104.46445	44	Other places	PMI Provinsi Kepri	Jalan Gatot Subroto 3
+0.91361	104.47512	4	Hotel	Hotel Spring Garden	Jalan Gatot Subroto 5
+0.91362	104.46442	41	Other places	ADIRA Finance Batam Tanjung Pinang	Jalan Gatot Subroto km.5
+0.91364	104.45444	31	Other places	shakila komputer	Jl. Hutan Lindung No.35
+0.91367	104.44761	28	Other places	Istana Sticker Tanjungpinang	Jalan DI Panjaitan 1E
+0.91368	104.46420	53	Other places	LppGurindam	Jalan Gatot Subroto 56
+0.91368	104.46420	9	Restaurant	Kurnia Supermarket	Jalan Gatot Subroto 32
+0.91370	104.44748	15	Restaurant	Hell-O Chick	Jalan Soekarno Hatta
+0.91370	104.47504	71	Car and motorbike	Rahmat Yamaha	Jalan Gatot Subroto 4
+0.91370	104.47507	67	Other places	naawa	Jalan Gatot Subroto km.5
+0.91373	104.44732	31	Shop	Lucky mobile	Jl. Soekarno Hatta No.1b
+0.91374	104.48747	16	Government office	Kantor PU Kota Tanjung Pinang	Jl. Peralatan (Km.VII)
+0.91375	104.44732	5	Cafe	Ciak Kopi	Jl. Soekarno Hatta No.1
+0.91376	104.48441	60	Other places	Laundry Joy jalan singkong	Jl. Singkong No.02 km7
+0.91378	104.45230	47	Other places	Kantor Konsultan Pajak Drs. Iman Santoso	Tanjungpinang
+0.91378	104.45239	6	Cafe	Kedai Kopi Delima Mas	Jl. Delima No.1F
+0.91381	104.44756	25	Cafe	Kedai Kopi Pinang Merah	Jl. Soekarno Hatta No.1
+0.91387	104.44250	32	School	SD Negeri 006 TPI Barat	Jl. Sultan Syahrir Gg. Pari No.56
+0.91390	104.44570	36	School	Yayasan Insan Cemerlang Terpadu	Jl. Beringin No.10
+0.91390	104.44753	53	Other places	RANDOMshop	Jalan Soekarno Hatta 5
+0.91394	104.47377	4	Mosque	Masjid Baitut Taqwa	Perumahan Bea dan Cukai, Jl. Gatot Subroto
+0.91394	104.47507	30	Shop	Bintan Service	Jl. Raya Tj. Uban - Tj. Pinang
+0.91395	104.44762	50	Other places	Kelurahan Kapung Baru	Tanjungpinang
+0.91396	104.47499	26	Car and motorbike	Wijaya Mobil Honda	Jalan Gatot Subroto 6
+0.91397	104.47500	64	Other places	PinkLotus totokaura	Jalan Gatot Subroto 75
+0.91398	104.44324	27	Government office	TPU Batu Hitam	Batu Hitam
+0.91398	104.47514	1	Car and motorbike	Honda Bintan Pratama	Jalan Gatot Subroto 75
+0.91399	104.44234	26	School	RUMAH MUSIK 2021 Edutainment	Jalan Sultan Syahrir 57
+0.91399	104.47482	8	School	LPK Otto Djabil	Depan Hotel Spring Garden, Jl. Gatot Subroto Bawah No.KM.5
+0.91399	104.48509	15	Shop	Batu 7 Pt Swakarya Indah Busana	Tanjungpinang
+0.91400	104.47520	67	Car and motorbike	Alin Honda	Honda Bintan Pratama, Jl. Gatot Subroto 81
+0.91400	104.47530	67	Other places	Jual Beli Rumah Tangerang Gading Serpong Legok Dan Sekitarnya	Dasana Indah
+0.91402	104.45567	55	Other places	Reservoir Park	Tanjungpinang
+0.91403	104.47565	43	Shop	Toko Aneka Furniture	Jl. Gatot Subroto No.29-30
+0.91407	104.44645	55	School	Privat Bimbel Mengaji Al-Fasih	Perumahan Griya Permata Asri Blok D.1 Jl Hang Kesturi
+0.91407	104.44747	14	Restaurant	RM Melayu 7	Jl. Soekarno Hatta No.5
+0.91409	104.45232	20	Church	GPI Epikaleo	komp Pinang Mas, Jl. Ir. Sutami
+0.91409	104.47537	6	Car and motorbike	Astra Daihatsu Tanjung Pinang	Jl Gatot Subroto No 83-84 KM 5 Bawah
+0.91409	104.47573	27	Pharmacy	Kimia Farma	Jalan Gatot Subroto 91
+0.91412	104.44717	42	Restaurant	Based In Tanjungpinang🤗	Jalan Soekarno Hatta 7b
+0.91412	104.47318	31	Cafe	Morgan's Bakery	Jalan Gatot Subroto Tj. Pinang Timur Kec. Tanjungpinang Tim
+0.91413	104.46436	31	Other places	Citra Seraya HBC	Jalan Gatot Subroto 56
+0.91413	104.46436	71	Car and motorbike	Jeri Hyundai Batam	Jalan Gatot Subroto 56
+0.91413	104.47555	7	Car and motorbike	Alco Motor	Jl. Gatot Subroto No.91
+0.91414	104.44714	72	Other places	aldi wifi kepri	jl soekarno hatta gg nila II no 10
+0.91414	104.46449	14	Shop	Toko Tek Steel	Jalan MT Haryono No.63
+0.91417	104.46717	15	Mosque	Masjid Al Multazam	Jl. Anggrek Bulan
+0.91418	104.45351	39	Other places	Chatime	Jalan Ir. Sutami
+0.91420	104.44680	35	Place of worship	Avaloki Tesvara Sasana	Pasar Berdikari, Jl. Nangka
+0.91421	104.45162	63	Other places	Night Club Pub and Karaoke	Tanjungpinang
+0.91422	104.44717	15	Bank	BRI Unit Soekarno Hatta	Jl. Soekarno Hatta No.1
+0.91423	104.47291	68	Car and motorbike	Andreas Capella Honda	JL. Brigjend Katamso Batu 2 No. 4-6
+0.91424	104.46564	31	Pharmacy	Bintan Philia	Jalan Gatot Subroto
+0.91425	104.47581	31	Other places	Citra Seraya HBC	Jalan Gatot Subroto No.98A
+0.91425	104.49498	16	Car and motorbike	Setia Mobil	Jl. DI Panjaitan KM 7
+0.91431	104.43817	0	Restaurant	Sei Enam Restaurant	Jl. Usman Harun No.31
+0.91432	104.45266	2	Restaurant	Puja Sera Pinangrasa	Unnamed Road
+0.91432	104.45287	-4	Gas station	SPBU Pertamina	Jl. Ir. Sutami
+0.91432	104.47797	16	Government office	Badan Kesatuan Bangsa dan Politik Kabupaten Bintan	Jalan Ahmad Yani 7
+0.91433	104.44667	13	Restaurant	Tasty Pastry	Jl. Beringin No.3G
+0.91433	104.45158	8	Place of worship	STI Vihāra Guna Vijaya	Jalan Ir Sutami 8
+0.91433	104.46934	61	Beauty and barber	Bintan Salon	Jl. Anggur No.30-A
+0.91435	104.47630	19	Cafe	Waay	Jl. Gatot Subroto
+0.91435	104.47800	47	Beauty and barber	Enong Tattoo studio	Jl. Ahmad Yani
+0.91438	104.47639	12	Bank	Bank BRI Unit Kota Bestari	Jl. Gatot Subroto No.Km 5
+0.91439	104.45197	15	Restaurant	Kedai Kopi Asung	Jl. Raja H. Fisabililah
+0.91443	104.47321	19	Restaurant	Kurnia Supermarket	Jl. Gatot Subroto No.19
+0.91445	104.49578	39	Other places	Istana Sticker Tanjungpinang	Jalan DI Panjaitan 1
+0.91446	104.47805	48	Other places	Berdagang Kepri	Jl. Ahmad Yani
+0.91447	104.44708	33	Other places	Tugu Pahlawan	Tanjungpinang
+0.91448	104.47321	2	Restaurant	Restaurant Suka Ramai	Jalan Gatot Subroto 36
+0.91451	104.44337	25	Mosque	Masjid Al Mukhlisin	Sei Jang
+0.91451	104.46537	33	Car and motorbike	WiraDuta Batrenindo	Jl. Raya Tj. Uban - Tj. Pinang
+0.91452	104.47279	8	Shop	Arafah Shop	Jl. Gatot Subroto No.26
+0.91453	104.44702	28	Mosque	Masjid al- Huda	Tanjungpinang
+0.91454	104.45302	5	Restaurant	La Pizzeria	Jalan Ir Sutami 7
+0.91454	104.47304	36	Cafe	Kedai Kopi Biase	Tanjungpinang
+0.91455	104.44178	27	Other places	SMP Negeri 8 Tanjungpinang	Jl. Dewa Ruci No.57
+0.91457	104.49316	67	Other places	Transito 16	Jl. Transito
+0.91460	104.45222	30	Restaurant	Nasi Goreng Petai Nia	Gg. Suka Berenang
+0.91461	104.49567	37	Restaurant	Angkringan Pak Kembar	Jl. D.I. Panjaitan
+0.91462	104.46420	30	Restaurant	Sanggar Rasa Nasi Uduk	Jl. MT Haryono
+0.91464	104.48620	29	Other places	Pinang Merah Driving Range	Jalan DI Panjaitan batu 7, Tanjungpinang, Kepulauan Riau, In
+0.91465	104.49605	32	Cafe	Coffee Break Km.9	Jalan D I Panjaitan km.8
+0.91466	104.46420	3	Church	GBI Tabgha Tanjungpinang	Good Brothers Fitness Center, Jl MT Haryono 54 Km. 4, lantai
+0.91466	104.47935	67	Other places	Xiaomi Tanjungpinang	Jalan DI Panjaitan 3
+0.91471	104.46424	0	Sport	Good Brother's Fitness Centre	Jl. MT Haryono No.KM. 4
+0.91473	104.48022	37	Car and motorbike	Promo Suzuki Tanjungpinang	Jl. D.I Panjaitan KM 7 No.51
+0.91474	104.47214	39	Other places	Lion Parcel - Gatot Subroto	Jl. Gatot Subroto No 48, RT.1/RW.1,Kepri
+0.91475	104.46751	23	Government office	Pemakaman Umum Anggrek Merah	Unnamed Road, Kp. Bulang, Tim
+0.91476	104.47379	54	Other places	Rumah Dinas komplek beacukai	Km 5 tanjung pinang
+0.91479	104.44881	11	Hotel	Hotel Melayu Bedendang Abadi	Jalan indun suri
+0.91481	104.46352	38	Other places	Komplek Distrik Nagivasi	Jalan MT Haryono Bt. 4
+0.91481	104.49680	59	Other places	TV Kepri	Tanjungpinang
+0.91484	104.48470	17	Church	Gereja GPIB Bethel	Jl. Wonosari
+0.91486	104.46430	14	Restaurant	Gardenia Cake & Tart	Jl. MT Haryono No. 51
+0.91486	104.46581	28	Car and motorbike	Aneka Ban	Jl. Gatot Subroto No.23C
+0.91486	104.47748	45	Other places	Bumi Intan Asri	Jalan Gatot Subroto
+0.91486	104.48911	19	Mosque	Masjid Nur Alweini	Jl. Peralatan
+0.91488	104.45282	6	Restaurant	Sate Padang Harapan Baru	Jl. Ir. Sutami No.54
+0.91489	104.45267	39	Other places	Lion Parcel - Sutami Bukit Bestari Tnj	Jl. Ir Sutami No 57
+0.91489	104.48074	1	Hotel	Pelangi Hotel	Jl. D.I. Panjaitan No.KM, RW.6
+0.91490	104.44939	25	Sport	Lapangan Sepak Bola Ciku	Jl. Ciku No.6
+0.91490	104.49590	3	Shop	Kawan Lama Solution / Krisbow Tanjungpinang	Jalan D I Panjaitan KM 8 NO 6 - 7
+0.91491	104.47186	65	ATM	ATM BCA Km 5 Bawah	Jalan Gatot Subroto, Tanjungpinang, Kepulauan Riau, Indonesi
+0.91491	104.49583	13	Bank	Bprs Syarikat Madani	Jalan D I Panjaitan 8
+0.91492	104.45271	3	Restaurant	Sate Madura Cak Mad	Jl. Ir. Sutami No.55
+0.91492	104.47951	26	Shop	Elite Kredit Bintan	jln Di Panjaitan km 9
+0.91494	104.49416	30	Shop	Kingswood	Jalan D. I. Panjaitan Ruko Transito Nomor 9 (Kilometer 9 Bat
+0.91495	104.45248	49	Beauty and barber	Venna Salon	Jl. Ir. Sutami Gg. Suka Berenang No.48
+0.91495	104.48088	30	Other places	Megacom Batu 9 Tanjungpinang	Jalan D I Panjaitan km.9
+0.91495	104.48088	53	Travel	Zulindo D'La Vonex's	Jln. D.I Panjaitan Km.9 Ruko Grand Bintan Centre
+0.91496	104.48088	13	Car and motorbike	ACS Autocars	Jalan D I Panjaitan km.7
+0.91496	104.48088	20	Bank	Bank CIMB Niaga	Bri Kcp Bintan Center, Jalan DI Panjaitan 9
+0.91496	104.48088	28	Shop	Toko Pink Ladies Tpi	Jalan DI Panjaitan 9
+0.91496	104.48088	29	Restaurant	Bombodoughnut Tanjung Pinang	Jalan DI Panjaitan 9
+0.91496	104.48088	31	Shop	Modapaoloofficial.id	Jalan DI Panjaitan 9
+0.91496	104.48088	37	Other places	Bundaran Naga Bincen	Toko Buku LOTUS, Jalan Teuku Umar 9
+0.91496	104.48088	40	Other places	SMKS Kesehatan Widya Tanjungpinang	Jalan DI Panjaitan 9
+0.91496	104.48088	43	Shop	DUCK BILL	Jalan DI Panjaitan 9
+0.91496	104.48088	53	Car and motorbike	Yusizha Icha Honda	Jalan DI Panjaitan 9
+0.91496	104.48088	53	Other places	ABAH Classic	Jalan DI Panjaitan 9
+0.91496	104.48088	60	Other places	Sarana Rusel Victory PT	Jalan DI Panjaitan 9
+0.91496	104.48088	64	Car and motorbike	Bintang garage auto salon	Jalan DI Panjaitan 9
+0.91499	104.48076	11	Hotel	Pulau Pelangi Resort	Kepulauan Seribu Pelangi Island
+0.91502	104.46584	4	Car and motorbike	Makmur Motor	Jl. Gatot Subroto No.4
+0.91504	104.46436	18	Restaurant	Bakso Solo Batu	Jl. MT Haryono No.50
+0.91505	104.45222	32	Sport	Body Fitness	Tanjung Pinang Timur Bukit Bestari
+0.91505	104.45258	32	Shop	Pinang Busana	Jl. Ir. Sutami No.54
+0.91505	104.49662	20	Government office	Dinas Tenaga Kerja dan Transmigrasi Provinsi Kepulauan Riau	Jl. D.I. Panjaitan
+0.91506	104.49416	24	Sport	Rivic Sport	Jalan D. I. Panjaitan
+0.91507	104.46436	0	Sport	Fitcore Gym	Jl. MT Haryono No.48
+0.91508	104.49219	68	Beauty and barber	Dikutekin angel	Jl. Transito No.18
+0.91509	104.45223	45	Other places	Max Laundry Express	Gg. Suka Berenang No.5
+0.91509	104.49655	5	Government office	Kantor Disnaker Kepri	Tanjungpinang
+0.91510	104.45250	21	Restaurant	Kedai Kopi Raja Uduk	Jl. Ir. Sutami No.54
+0.91513	104.49621	2	Hotel	Wisma Pesona	JL. Mayor Jenderal DI Panjaitan No.23
+0.91516	104.49666	64	Other places	Rahmiy Master	Jalan D I Panjaitan 4
+0.91517	104.46420	26	Restaurant	Ayam Bakar Solo	Jl. MT. Haryono
+0.91523	104.46594	31	Car and motorbike	Aman Berkat Motor	Jl. Gatot Subroto No.7, RW.9
+0.91525	104.48025	15	Pharmacy	Apotek Central Care	Bri Kcp Bintan Center, Jalan DI Panjaitan 9
+0.91525	104.48025	21	Shop	Lucky Com 3	Jalan DI Panjaitan 9
+0.91525	104.48025	43	Other places	Tupperware Permata Kepri Tanjungpinang	Jalan Bintan Center 36
+0.91525	104.48025	53	Other places	Asli Motor 8 Dompak	Jalan DI Panjaitan 9
+0.91526	104.48026	3	Church	Gereja HKBP Nomensen	Jalan D I Panjaitan KM6
+0.91526	104.48113	72	Other places	Partai Demokrasi Indonesia Perjuangan	Jalan Mayjen DI Panjaitan 1
+0.91527	104.48026	36	Car and motorbike	Rawi Suzuki Mobil Tanjungpinang	Jalan DI Panjaitan 51
+0.91531	104.47136	54	Other places	Sekretariat Dpc Partai Hanura Kota Tanjungpinang	Jl. Gatot Subroto No.55
+0.91531	104.47846	16	Cafe	Lampu merah batu enam Tanjung Pinang	Tanjungpinang
+0.91533	104.46344	43	Other places	Komplek PERLA Tanjungpinang	Tanjungpinang
+0.91534	104.47143	30	Restaurant	Pecel Lele Sido Mampir Seafood	Tanjungpinang
+0.91534	104.48047	16	Government office	Dinas Kesehatan Kota Tg. Pinang	Jalan D I Panjaitan km.7
+0.91537	104.43928	13	Mosque	Masjid Ar Rahim	Jalan Usman Harun Tanjungpinang Bar
+0.91537	104.46595	2	Car and motorbike	PT Dinamik Intan Pimasda	Jl. Gatot Subroto
+0.91537	104.49648	29	Other places	Bagio Karaoke - Tanjung Pinang	Jalan DI Panjaitan 20
+0.91538	104.46444	9	Shop	Jayacom Km3	Jl. MT Haryono No.Km 3 5
+0.91538	104.47984	12	Sport	Hembas Pool668	Jalan D I Panjaitan KM6
+0.91538	104.47984	30	Government office	Dinas Kesehatan, Pengendalian Penduduk dan KB Kota Tanjungpinang	Jalan D I Panjaitan KM6
+0.91538	104.47984	9	Health	Klinik Ibumas Tanjungpinang	Jalan D I Panjaitan KM6
+0.91540	104.45229	29	Beauty and barber	Salon VERA	Tanjung Pinang Timur Bukit Bestari
+0.91541	104.47960	23	Cafe	Cafe Santai	Tim
+0.91541	104.48022	2	Car and motorbike	Suzuki Tanjung Pinang	Jalan D.I. Panjaitan Km. 6 No. 51 RT1 / RW1
+0.91542	104.45023	41	Other places	Victory Cell	jln. raya arah uban lama simpang bandara tugu pesawat gantun
+0.91544	104.44391	12	Sport	Football Field Sulaiman Abdullah	Jl. Sultan Syahrir No.12b
+0.91545	104.46606	41	Car and motorbike	Muhammad Rais Alfa Scorpii Tg.Pinang	Jl. Gatot Subroto Batu 5 bawah
+0.91545	104.46606	41	Car and motorbike	YamahaTanjungpinang	Jl. Gatot Subroto Batu 5 bawah
+0.91545	104.47095	10	Car and motorbike	Bang Thor - Yamaha Alfa Scorpii TPI	Jalan Gatot Subroto 5
+0.91545	104.47095	12	Car and motorbike	Yamaha Batu 5 Bawah	Jalan Gatot Subroto 5
+0.91545	104.47095	14	Car and motorbike	Alan Yamaha Batu 5	Jalan Gatot Subroto 5
+0.91545	104.47095	14	Car and motorbike	Rendy Yamaha	Jalan Gatot Subroto 5
+0.91545	104.47095	14	Shop	Toko Handphone SBB 58	Jalan Gatot Subroto 58
+0.91546	104.45232	14	Clinic	Dr. Wenny	Jalan Ir Sutami 70
+0.91547	104.47987	0	Hotel	Halim Hotel	Jl. D.I. Panjaitan No.KM, RW.6
+0.91548	104.47916	10	Shop	Optik Citra	Jalan D I Panjaitan 6
+0.91549	104.45229	7	School	Global Art Tanjungpinang	Jalan Ir Sutami 9
+0.91549	104.46457	22	Shop	Abadi Cell	Jalan Brigjen Katamso 147
+0.91549	104.47884	51	Other places	Jl.D I Panjaitan	Simpamg
+0.91550	104.45217	3	Restaurant	Stanley's Patisserie & Resto	Jl. Ir. Sutami No.18b
+0.91551	104.48184	3	Park	Alun Alun Pinang Park	Alun Alun Pinang Park (Batu, Jl. D.I. Panjaitan No.7
+0.91552	104.44903	30	Sport	Lapangan Tembak Gursa Marinir	Jl. Ciku No.6
+0.91554	104.44689	5	Cafe	Seoul Cafe	Jalan Soekarno Hatta
+0.91554	104.46441	60	Other places	PT. Harap Panjang	Jl. MT Haryono
+0.91554	104.47987	12	Hotel	Hotel Kita Tanjung Pinang Batu 6	Jalan D I Panjaitan KM6
+0.91556	104.47129	43	Car and motorbike	Prasmon Alfa Scorpii Tanjungpinang	Jalan Gatot Subroto 5
+0.91556	104.47129	70	Car and motorbike	Ghisel Yamaha	jalan gatot subroto km 5 bawah sebelah gudang bulog
+0.91558	104.44705	5	Cafe	Seoul Cafe	Jalan Soekarno Hatta
+0.91560	104.49392	3	Car and motorbike	Semangat Sejati Motor	Jl. D.I. Panjaitan
+0.91561	104.47958	39	Hotel	ZEN Rooms	Jalan DI Panjaitan KM 6, Kabupaten Bintan
+0.91562	104.46599	27	Shop	Toko Mitra Bangunan	Jl. Gatot Subroto
+0.91562	104.49147	31	Other places	Mesjid Sal-Sabila	Perum mekarsari
+0.91563	104.45539	30	Car and motorbike	ANLmodification Tanjungpinang KEPRI	jl.ir.sutami(hutanlindung?lapangan sepakbola)
+0.91563	104.46517	49	Other places	Barelang TV Kabel	Tanjungpinang
+0.91563	104.48080	1	Restaurant	Pelangi Restaurant Seafood	Jalan D I Panjaitan KM6
+0.91564	104.47948	10	Cafe	Kedai kopi Zie	Jl. D.I. Panjaitan No.Km.6
+0.91565	104.47114	26	Other places	GalaXy Pub & Ktv	JLN.RAWASARI km 5 bawah, TANJUNGPINANG, Indonesia
+0.91565	104.47979	1	Restaurant	Ayam Penyet RIA	Jalan D I Panjaitan KM6
+0.91566	104.47115	13	Cafe	G.E.S Station	Jalan Rawasari 5
+0.91566	104.47115	3	Sport	The GYM Tanjungpinang	Jalan Rawasari 5
+0.91566	104.49677	50	Car and motorbike	Santi Ban	Tanjungpinang
+0.91569	104.47117	2	Shop	Sukses Makmur Auto	Jalan Air Raja 9
+0.91569	104.47117	26	School	Sekolah Tinggi Ilmu Sosial dan Ilmu Politik Raja Haji Tanjungpinang	Bandar Udara Raja Haji Fisabilillah Tanjung Pinang, Jl. Adi
+0.91569	104.47971	28	Sport	Solitaire Sports Centre	Jalan D I Panjaitan KM6
+0.91569	104.47971	45	Restaurant	Hiro Houseware Batam	Jalan D.I. Panjaitan.KM. 8 Kelurahan : Air Raja Kecamatan :
+0.91569	104.47971	59	Beauty and barber	Priskila Salon	Jalan D I Panjaitan KM6
+0.91572	104.47983	3	Hotel	Kita Hotel	Jl. D.I. Panjaitan No.KM. 6
+0.91573	104.47377	19	Restaurant	Mie Selat Panjang	Jl. Gatot Subroto
+0.91575	104.46596	6	Cafe	Kedai Kopi Batman	Jl. Gatot Subroto
+0.91576	104.45209	2	Restaurant	Morning Bakery	Jl. Ir. Sutami
+0.91578	104.45213	27	Hotel	Wisma Tanjung	Jl. Ir. Sutami No.36
+0.91581	104.49385	11	Shop	Kacel and Usman Rental Mobil	Jl. D.I. Panjaitan
+0.91582	104.47064	45	Car and motorbike	R3 Galaxy Carwash	Kp. Kolong Enam Gang Angsa II
+0.91584	104.46800	1	Shop	Citra Seraya PT	Jalan Gatot Subroto 98
+0.91584	104.48042	44	Cafe	Kedai Kopi Friendly	Jalan DI Panjaitan
+0.91585	104.43961	15	Restaurant	reza rumah makan	Jalan Usman Harun 5
+0.91585	104.47842	10	Cafe	Coffee Pirates	Jl. RE Martadinata
+0.91586	104.48038	24	Government office	Bawaslu Tanjungpinang	Tanjungpinang
+0.91587	104.44009	2	Hotel	Karas Hotel	Jalan Usman Harun 1
+0.91587	104.48036	42	Other places	Kredit PLUS TG Pinang	Jl DI Panjaiatan km 9 no R1
+0.91587	104.48037	3	Car and motorbike	Suzuki Mobil Tanjungpinang	Jalan D I Panjaitan D/56
+0.91587	104.48037	51	Other places	Media Ulasan Network	Jalan DI Panjaitan 3
+0.91588	104.43990	11	Cafe	Koko	Jl. Usman Harun No.2
+0.91589	104.49728	10	Mosque	Masjid Salsabila	Jalan Mekar Sari KM 8
+0.91591	104.44713	6	Cafe	Kedai Kopi AJON	Jl. Soekarno Hatta No.Kel
+0.91593	104.45216	14	Restaurant	Sam's Anna Fast Food	Jl. Ir. Sutami
+0.91593	104.48044	43	Government office	Loka POM di Tanjungpinang	Jalan DI Panjaitan 3
+0.91594	104.45205	18	Car and motorbike	Honda Tajelin Suka Berenang	Jalan Ir. Sutami, Tanjungpinang 29119, Indonesia
+0.91594	104.45205	22	Restaurant	Grando Gelato	Jalan Ir Sutami 2
+0.91594	104.48048	31	Beauty and barber	BrotherboxBarbershop	Jalan D I Panjaitan km.9
+0.91594	104.48048	45	Shop	Echy OLshop	Jalan D I Panjaitan km.9
+0.91594	104.48048	52	Other places	Ajo basalero	Jalan D I Panjaitan km.9
+0.91595	104.45615	26	School	SD Maitreyawira	Tanjungpinang
+0.91598	104.49708	25	Restaurant	Morning Bakery	Tanjungpinang
+0.91601	104.48086	23	Sport	Rivic Sport	Jalan D. I. Panjaitan
+0.91602	104.48086	53	Other places	Furniture dan alat elektronik tnj	Jalan D I Panjaitan 4
+0.91602	104.48086	53	Other places	Furniture dan alat elektronik tnj	Komplek Pinlang mas no 4 dan 5 Riau Pinlang mas, Jl d. I. PA
+0.91606	104.43977	16	Cafe	Kedai Kopi Uncle Muthu	Jl. Usman Harun
+0.91606	104.48097	33	Other places	Indomobil Finance	Jl. D.I. Panjaitan No.7 km 7
+0.91606	104.49715	27	Shop	Toko Pesona Meubel	Jl. D.I. Panjaitan
+0.91608	104.47057	28	Cafe	Kopresso	Jl. Gatot Subroto
+0.91610	104.48939	42	Other places	Klinik Baitusy Syifa KM.7	Tanjungpinang
+0.91611	104.47170	45	Other places	Vihara Vimalakirti	Jalan Rawasari 5
+0.91611	104.49395	15	Shop	American Giant Mattress	Jl Di Panjaitan Km 9 No 1 - 4
+0.91612	104.47160	25	Restaurant	Kedai Kopi Suka	Jl. Rawasari
+0.91614	104.48221	34	Other places	Western Union	Jl Di Panjaitan Km X Komp Pertokoan Cent, Batu Ix 9 Tanjung
+0.91619	104.47178	4	Cafe	Kedai Kopi HARUM	Jl. Rawasari
+0.91621	104.44604	32	Mosque	Masjid Al Munawarah	Jl. Dewa Ruci
+0.91622	104.43980	32	Other places	Kietrans Marina Shipping PT	Jalan Usman Harun 59
+0.91623	104.45218	2	Restaurant	Supermarket Bintan 21	Jalan Ir Sutami 25
+0.91624	104.47040	6	Restaurant	Atomy Elegan Tanjungpinang Center	Jl. Gatot Subroto No.27
+0.91626	104.44707	17	Cafe	Kedai Kopi Batman Soekarno Hatta	No Jalan Soekarno Hatta No.58
+0.91626	104.48156	-11	Gas station	Pertamina Gas Station	Jln. D.I. Panjaitan No.KM 7
+0.91627	104.49385	7	Shop	Pt Kacel Indonesia Grup	Jl. D.I. Panjaitan No.Km.8
+0.91628	104.45201	4	Restaurant	Pasaraya Bintan	Jl. Ir. Sutami Jl. Hutan Lindung No.5
+0.91628	104.49725	53	Other places	Kantor Notaris/PPAT Luat Sinaga, S.H., M.Kn	Ruko Taman Pesona Asri, Jl. D.I. Panjaitan No.9
+0.91629	104.44556	20	Cafe	Jumpstart Roastery	Jalan Borobudur 45
+0.91629	104.47165	10	Cafe	Happy Catering	Jl. Rawasari No.78
+0.91632	104.43796	16	Cafe	Kedai Kopi Gurindam 59	Jl. Usman Harun
+0.91637	104.49780	26	Hotel	Restaurant Hotel Pelangi	Jalan D I Panjaitan 6
+0.91637	104.49780	29	Other places	Agam Rental Tanjungpinang	Jalan D I Panjaitan 6
+0.91642	104.45222	14	Restaurant	Pasaraya Bintan 21	Jl. Ir. Sutami No. 25
+0.91643	104.48428	46	Other places	Sekolah Swasta Kinarya Grasia	Jl. D.I. Panjaitan No.9
+0.91643	104.49741	2	Shop	dekor antik	jalan d i panjaitan No.16-17, Melayu Kota Piring
+0.91645	104.44710	21	Bank	BRI Soetta	Jalan Soekarno Hatta
+0.91645	104.47043	22	Restaurant	Rumah Bancakan Shabilla Bekakak	Jl. Gatot Subroto batu 5 bawah blok 1 no.1-3
+0.91646	104.44717	6	Restaurant	Resto Sri Gading	Jl. Soekarno Hatta No.1
+0.91647	104.44299	26	Cafe	Mie Lendir	Jl. Bintan
+0.91647	104.44715	7	Restaurant	Warung Semarang	Jl. Soekarno Hatta
+0.91647	104.47049	67	Beauty and barber	Pheony Studio Nail Art & Eyelash	Jl. Gatot Subroto No.4
+0.91649	104.44516	39	School	XI Ia 1 Sman 1 Tanjungpinang	Jalan Dr.Soetomo
+0.91654	104.44830	34	Mosque	Mushala Zulhijjah	Jalan Dr. Soetomo
+0.91656	104.48286	39	Other places	PT. Sarana Rusel Victory	Jl. Di.Panjaitan Gg. Balkis 3 Komp.Gudang Morning Bakery - K
+0.91657	104.48478	6	Restaurant	Morning bakery	Jalan D I Panjaitan 7
+0.91662	104.47555	44	Other places	Sekolah Dasar Teologi Kristen REAL	Gereja GBI, Jl. Rawasari
+0.91664	104.45018	51	Other places	Catering faaiz	Jl. Timbul Jaya
+0.91667	104.45000	11	Hotel	Lagoi Bintan Island	Tanjungpinang
+0.91667	104.45000	12	Health	Klinik Thibbun Nabawi Ke-Sultanan Bintan	Jl. Sei Jang No. 31. Komp. Masjid Baiturrahman
+0.91667	104.45000	12	Shop	Zas Shop Tanjungpinang	Jalan Tanjung Pinang 12
+0.91667	104.45000	13	School	English Clinic BintanCentre	Km.9
+0.91667	104.45000	14	Car and motorbike	Toyota Agung Tanjungpinang	Jl. Daeng Celak KM 8, Sei Carang, Air Raja, Tanjungpinang
+0.91667	104.45000	16	Restaurant	Lakora Resto	teluk bakau
+0.91667	104.45000	17	School	Excellent Course	Jalan Ir Sutami 116
+0.91667	104.45000	19	School	Akademi Kebidanan Anugerah Bintan	Jalan Jatayu 11
+0.91667	104.45000	20	Shop	SR12 YuNi TPI	Jalan Merpati 41
+0.91667	104.45000	21	Cafe	Siningopi Part 2	Jalan RE Martadinata 3
+0.91667	104.45000	21	Restaurant	Sop Ayam Klaten Mbak Dyah	Jalan DI Panjaitan 9
+0.91667	104.45000	22	Shop	Mazel Accessories	Jalan Bintan Center 8
+0.91667	104.45000	22	Shop	R Collection	Jalan DI Panjaitan 1
+0.91667	104.45000	27	Other places	AIEC Indonesia	Jalan Pemuda 20
+0.91667	104.45000	28	Car and motorbike	Jual mesin gelondongan	Jalan Bhayangkara 44
+0.91667	104.45000	3	Attraction	Museum Bahari Bintan	Jl. Pantai Trikora Km.36 Teluk Bakau
+0.91667	104.45000	30	Shop	Jasa Bersih Rumah Tanjungpinang	Jalan Pramuka 16
+0.91667	104.45000	31	Other places	SLB Negeri 2 Tanjungpinang	Jl. Daeng Kemboja,Km. 18 Senggarang
+0.91667	104.45000	31	Other places	Vative Percetakan Tanjungpinang	Jl. Ir Sutami
+0.91667	104.45000	31	Restaurant	Warung Kediri Km16 arah uban	Jalan soekarno hatta
+0.91667	104.45000	34	Other places	Jembatan Dompak Tanjungpinang	jl.Raya Dompak
+0.91667	104.45000	34	Other places	Pelabuhan Tanjung Mocoh	Tanjungpinang
+0.91667	104.45000	35	Sport	Yudi Mutiara Express	Jalan Jatayu 34
+0.91667	104.45000	41	Travel	Pratama Tour & Travel	Jalan Dompak 2
+0.91667	104.45000	42	Other places	Anak Melayu Kepri	Komplek Ruko Bintan Centre, Tanjungpinang, Provinsi Kepri
+0.91667	104.45000	42	Other places	Hidroponik Tanjungpinang	Jl. Srikandi Gg. Sanjaya No. 80 Kampung Sumberrejo Pinang Ke
+0.91667	104.45000	42	Other places	Tupperware Permata Kepri Tanjungpinang	Jalan Bintan Center 36
+0.91667	104.45000	43	Other places	Danau Biru Bintan	Tanjungpinang
+0.91667	104.45000	43	Other places	EPS CARGO Tanjung Pinang	Bandar Udara Raja Haji Fisabilillah Tanjung Pinang, Jl. Adi
+0.91667	104.45000	46	Other places	Rental Mobil Tanjung Pinang	And Rent Car, Jalan Aisyah Sulaiman 58
+0.91667	104.45000	47	Beauty and barber	Mr. Slambe Barbershop	Jalan Soekarno Hatta 38B
+0.91667	104.45000	47	Other places	Juragan Loundry Tanjungpinang	Jalan Ganet 8
+0.91667	104.45000	5	Hotel	Desa Toapaya Utara	Desa Toapaya Utara Kec. Toapaya
+0.91667	104.45000	51	Other places	Bintan Real Property And Developer	Jalan Plantar II 2
+0.91667	104.45000	52	Other places	Brother Laundry	Jalan Perumahan Lembah Asri A/5
+0.91667	104.45000	53	Beauty and barber	Rani Salon	Perum Air Raja Blok A No.6/7 KM 15 (Arah Uban), Depan kantor
+0.91667	104.45000	53	Other places	PB IndoBarca Tanjungpinang	Tanjungpinang
+0.91667	104.45000	54	Travel	Busung Bagus	Desa Busung Kecamatan Seri Kuala Lobam
+0.91667	104.45000	71	Other places	Aqiqah Dua Saudara	Jl. Harmoko No. 82
+0.91667	104.45000	8	Car and motorbike	Wuling dealer ResmiTanjungpinang	Jalan WR Supratman C1/18
+0.91667	104.48374	29	Shop	Nawi Jaya	Tanjungpinang
+0.91667	104.48385	17	Car and motorbike	Mobil 100	Gg. Putri Balqis III
+0.91668	104.45193	74	ATM	BII ATM Pasaraya Bintan 21	Pasaraya Bintan, Jl. Ir. Sutami No.21
+0.91668	104.45242	63	Other places	Best-K Family Karaoke	Jalan Ir H Juanda 23
+0.91668	104.47030	10	Restaurant	RM Bakar-Bakar 76	Jl. Gatot Subroto No.1, RT.1/RW.1
+0.91668	104.47835	50	Other places	Kepri Jaya Motor	Jalan R E Martadinata 19
+0.91670	104.48360	38	Restaurant	Warung Papa Mama	Tanjungpinang
+0.91672	104.47520	6	Church	GBI Rawasari	Perumahan Komplek PSMTI Jl. Rawasari No.1, RT.001/RW.007
+0.91672	104.48380	20	Shop	Sung Mahkota Jaya	Tanjungpinang
+0.91673	104.48505	34	Other places	Western Union	Jl Di Panjaitan Km 9 No 12
+0.91674	104.49766	31	Restaurant	RM Tanjung Jaya	Jl. D.I. Panjaitan
+0.91675	104.46762	16	Restaurant	Trisinar Teknik Sukses	Jalan Gatot Subroto km.5
+0.91676	104.44990	37	Other places	Cemilan Cemilin	Jalan Bukit Asri 21
+0.91676	104.46725	50	Other places	PT. Adira Finance	Jl. Gatot Subroto No.4
+0.91676	104.48904	5	Government office	Kantor Kecamatan Tpi. Timur	Jl. D.I. Panjaitan No.Km.7
+0.91676	104.49768	53	Other places	Asli Motor 8 Dompak	Jalan DI Panjaitan 9
+0.91677	104.48679	31	Other places	KiLondri Laundry	Batu.7, Jl. D.I. Panjaitan No.20A
+0.91678	104.46690	54	Beauty and barber	Salon Sinta	Jl. Gatot Subroto No.40
+0.91678	104.47533	13	Cafe	G.E.S Station	Jalan Rawasari 5
+0.91679	104.48487	2	Restaurant	Bang Azwar Dabo Fishball	Jl. D.I. Panjaitan No.Km 7
+0.91681	104.48557	70	Other places	Aqiqah Family Tanjungpinang	Jl. Wonosari, Kel. Melayu Kota Piring, Kec. Tanjungpinang Ti
+0.91683	104.46774	22	Restaurant	Kedai Kopi MW	Jalan Gatot Subroto KM. 5 bawah, depan sambas, NO. 14
+0.91684	104.48460	8	Car and motorbike	Mitsubishi Tanjungpinang	Jl. D.I. Panjaitan
+0.91685	104.44292	12	Shop	Toko Master Phone	29116, Tanjungpinang, Indonesia
+0.91685	104.44292	27	Restaurant	Makan bento tpi	Tanjungpinang
+0.91685	104.44292	48	Other places	Lj ktv	29116, Tanjungpinang, Indonesia
+0.91685	104.47847	53	Beauty and barber	Jupe beauty salon	Jl. RE Martadinata
+0.91685	104.49329	35	Other places	Kota Tanjung Pinang	Tanjungpinang
+0.91685	104.49329	8	Restaurant	Pretzel Dapoer Pinang	Jalan Batu IX 2
+0.91686	104.44415	54	Other places	Zada Tailor	Jl. Sulaiman Abdullah
+0.91687	104.45161	48	Beauty and barber	Dynasty Barbershop	Jl. DR. Sutomo
+0.91687	104.49817	34	Cafe	La Cuisine	Jl. D.I. Panjaitan No.km.9
+0.91688	104.46702	43	Car and motorbike	Bang Thor - Yamaha Alfa Scorpii TPI	Jalan Gatot Subroto 5
+0.91688	104.46709	24	Shop	Modern Furniture	Jl. Gatot Subroto No.27
+0.91688	104.46964	14	Sport	Pulati Pilates	Jl. Gatot Subroto No. 8 Lantai 2
+0.91688	104.47224	14	Cafe	Kedai Kopi Rawasari	Jl. Rawasari
+0.91688	104.49812	43	Other places	Pos Jaga New Bintan Spa	Jl. D.I. Panjaitan
+0.91690	104.46499	3	Church	Gereja Kristus Yesus Tanjungpinang	Jl. MT Haryono No.22 5, RW.Kilometer 3
+0.91690	104.46766	30	Car and motorbike	HKY Speed Shoop	Jalan Gatot Subroto 5
+0.91690	104.46766	39	Other places	Dr.budi Santoso.spog Tanjungpinang	Jalan Gatot Subroto km.5
+0.91690	104.47839	26	Government office	Diskominfo Prov Kepri	Jalan R E Martadinata 16
+0.91692	104.46983	47	Sport	I Can Dance Studio	Jl. Gatot Subroto
+0.91693	104.49024	15	Sport	Hembas Pool668	JL DI PANDJAITAN KM 7
+0.91694	104.48566	17	Government office	Dinas Kesehatan Kota Tanjungpinang	Tanjungpinang
+0.91695	104.49870	13	Restaurant	Pondok Jebung	Jl. D.I. Panjaitan
+0.91696	104.46810	12	Restaurant	"Bakso Idola" bt.5 bwh Tg.Pinang	Jalan Tugu Pahlawan 5
+0.91697	104.46741	22	Car and motorbike	Modish AutoShop	Jl.Gatot Subroto No.47
+0.91698	104.49828	27	Other places	Ding Tea	Komplek Pinang Garden, Jln DI. Panjaitan No.KM 9
+0.91699	104.46992	4	Shop	Iyaboss Computer	HK Motor, KM 5 Bawah No. 3 Depan, Jl. Gatot Subroto
+0.91699	104.48596	29	Minimarket	Andrian Motor - Samurai Paint	Tanjungpinang
+0.91702	104.46490	44	Car and motorbike	Jaya Ban	Jl. MT Haryono
+0.91702	104.48875	24	Government office	TPU Pusara Abadi Batu 7	City
+0.91703	104.43854	13	Cafe	Kedai Kopi Ujung 757	Jl. Usman Harun
+0.91703	104.45142	25	Restaurant	Martabak Mesir Azzam	Jl. DR. Sutomo
+0.91703	104.48733	12	Restaurant	Rm Mie Goreng Terempa Bt 7	Tanjungpinang
+0.91703	104.48875	47	Car and motorbike	Hcmotor_autodetailing	Jalan D. I. Panjaitan
+0.91703	104.48969	41	Other places	Allianz	Jl. D.I. Panjaitan
+0.91704	104.44298	34	Sport	BNP Futsal	Jalan Dewa Ruci
+0.91704	104.45117	20	Pharmacy	Apotek Family	Jalan Dr Sutomo 3
+0.91705	104.46501	31	Other places	Kantor Polisi Militer	Kantor PM
+0.91705	104.47464	47	Other places	Rumah Duka Yayasan Marga Tionghua Indonesia Tanjungpinang	Jl. Rawasari
+0.91705	104.49677	10	Hotel	Taman Pesona Asri @tanjungpinang	Tanjungpinang
+0.91706	104.48466	26	School	Sekolah Tinggi Ilmu Sosial dan Ilmu Politik Raja Haji Tanjungpinang	Bandar Udara Raja Haji Fisabilillah Tanjung Pinang, Jl. Adi
+0.91706	104.48650	19	Government office	Dinas Pertambangan dan Energi Prov. Kepri	Jalan D.I. Panjaitan
+0.91706	104.48994	9	Sport	Hembas Billiard and Net Gaming	Jl. Raya Tj. Uban - Tj. Pinang
+0.91706	104.49054	23	Cafe	Kedai Kopi Hawaii	Melayu Kota Piring East Tanjungpinang
+0.91707	104.44050	37	Other places	Toko Aluminium Tanjung Pinang	Teluk keriting (TB CAHAYA ABADI, Jl. Usman Harun No.21
+0.91708	104.44356	44	Shop	Sagara Sandang	Jalan Bhayangkara 15
+0.91709	104.48498	22	Mosque	Masjid al-Mubarakah	Tanjungpinang
+0.91709	104.49305	1	Cafe	satu.rasi coffee dealer	Jl. D.I. Panjaitan
+0.91710	104.45113	6	Pharmacy	Apotik Maestro	Jl. DR. Sutomo
+0.91710	104.49058	27	Restaurant	Bakso Arema	Jl. Pramuka
+0.91711	104.44661	38	Other places	Komplek TNI AL Tanjungpinang	Tanjungpinang
+0.91713	104.47462	42	Other places	Gedung PSMTI	Jalan Rawasari
+0.91713	104.49849	44	Other places	J&T Express	RUKO PINLANG MAS, Jl. D.I. Panjaitan No.14 NO 13
+0.91714	104.46962	4	Restaurant	Pondok Ciung Ikan Bakar	Jl. Gatot Subroto Km. 5 Bawah, Kampung Bulang, Tanjungpinang
+0.91714	104.47953	17	Church	HKBP Nomensen Tanjung Pinang	Jl. D.I. Panjaitan Gg. Putri Balkis No.10
+0.91714	104.48795	22	Car and motorbike	HC Motor	Jl. D.I. Panjaitan No.11-12
+0.91715	104.44286	24	School	TK Hang Tuah 2	Tanjungpinang
+0.91715	104.47606	28	Other places	Klinik Rumah Sehat Bet'el	Jl. Rawasari Kompleks PSMTI No.22-23
+0.91717	104.48983	17	Restaurant	Sop Ikan Kedai Kopi Abu	Tanjungpinang
+0.91718	104.49074	12	Cafe	Titik Kumpul Coffee	Jl. D.I. Panjaitan
+0.91719	104.49080	39	Other places	Lion Parcel - Batu Tujuh	Jalan D.I Panjaitan Km 7, 5 No 8,Kec. Tanjung Pinang Timur
+0.91720	104.45119	21	Restaurant	Kedai Kopi Raja Uduk	Jl. DR. Sutomo
+0.91720	104.46967	14	Restaurant	RM. Pondok Ciung	JL. Gatot Subroto 15-16
+0.91723	104.49143	28	Shop	Ma Gallery Souvenir & Craft	Jalan D I Panjaitan 8
+0.91725	104.44078	22	Cafe	Kedai Kopi Siang Malam	Jl. Usman Harun
+0.91726	104.48918	5	Government office	Loka Pom Tanjungpinang	Jl.D.I.Panjaitan No.10-11 Kel
+0.91727	104.46508	32	Shop	Clinic Computer	Jl. MT Haryono
+0.91727	104.46836	49	Other places	Taman Makam Pahlawan Pusara Bhakti	Jl. Gatot Subroto
+0.91727	104.48917	22	Government office	Badan POM Tanjungpinang	Tanjungpinang
+0.91729	104.49674	5	Hospital	Klinik Dara Melayu Medika	Kompleks Taman Pesona Asri, Jl Sriwijaya III blok I No.6
+0.91730	104.46992	10	Car and motorbike	HK MOTOR Showroom Mobil	Jl. Gatot Subroto
+0.91731	104.45237	26	Other places	Puskesmas Tanjungpinang	Jl. Ir.H. Juanda No.Timur
+0.91732	104.48717	6	School	Talent Point Tanjungpinang	Jalan DI Panjaitan 9
+0.91732	104.48856	7	Restaurant	L Family Resto	Allianz Building
+0.91732	104.49348	44	Car and motorbike	Wuling Motors Tanjungpinang	WR.SUPRATMAN
+0.91733	104.49869	27	Shop	Jackson's Homeware	Jln. D.I.Panjaitan
+0.91733	104.49869	47	Shop	Falave Bakehouse	Jl Panjaitan n0 8
+0.91734	104.48137	2	Gas station	Pom bensin bt 6	Bt 6
+0.91735	104.48829	41	Other places	Kantor Notaris / PPAT Lisbet Anita Kristine Purba SH,MKn	Jl. D.I. Panjaitan, Km 7, Depan TPU
+0.91736	104.49552	43	Other places	Aspol Km.8 Tanjung Pinang	Tanjungpinang
+0.91737	104.44087	35	Cafe	Air Kelapa	Jalan Usman Harun 24
+0.91737	104.44476	26	Sport	Lapangan Dewa Ruci	Jl. Dewa Ruci
+0.91737	104.49010	9	Cafe	Diva Coffee	Jl. D.I. Panjaitan No.10
+0.91738	104.44673	26	Hotel	Hotel Rimba Jaya	Tanjungpinang
+0.91738	104.49031	14	Restaurant	Bakar-Bakar	Jalan D.I. Panjaitan 10
+0.91739	104.49059	38	Shop	Toko Rezeki Lancar	Jl. D.I. Panjaitan No.8A, RT.001/RW.002
+0.91740	104.48116	7	Shop	Rumah Berlian	Balqis 1, Jl. Kijang Lama Gg. Putri Singkep No.68, RT.01/RW
+0.91740	104.49002	21	Cafe	Kedai Kopi Abu	Jl. D.I. Panjaitan
+0.91741	104.49021	22	Car and motorbike	Mandiri Variasi	Jalan Kijang Lama 11
+0.91741	104.49326	26	Restaurant	Sei Nam Seafood	Tanjungpinang
+0.91742	104.46967	31	Restaurant	King Kopitiam ( K2 )	Jl. Gatot Subroto
+0.91743	104.48602	28	Shop	Indo Bangunan	Jl. D.I. Panjaitan No.23
+0.91743	104.48796	49	Other places	PIM Grup, HM Sampoerna - Tanjungpinang	Jl Kijang lama, Tanjungpinang Timur
+0.91744	104.46897	9	Restaurant	Angkringan PAK DE	KM.5 bawah
+0.91745	104.46490	34	Cafe	Kedai Kopi Aek	Jl. MT Haryono No.13
+0.91747	104.46879	38	Restaurant	Mie Ayam & Bakso Idola	Depan Taman Makam Pahlawan
+0.91748	104.45059	34	Other places	Yayasan Marga Lim 林氏公會	Jl. DR. Sutomo
+0.91748	104.48372	27	School	SDN 04 Tanjungpinang Timur	Jalan D I Panjaitan 7
+0.91750	104.49126	21	Shop	Meubel88-Tanjung Pinang	Jalan DI Panjaitan 3
+0.91751	104.43893	3	Cafe	Kedai Kopi Sarang Sembilang	Jl. Agus Salim
+0.91753	104.45255	5	School	SMP Negeri 5 Tanjung Pinang	Jl. Ir. Juanda No.3
+0.91753	104.47250	18	Restaurant	Soto Ceker Sabar Menanti	Jl. Rawasari
+0.91754	104.49100	29	Shop	Furich Florist	Jalan DI Panjaitan 1E
+0.91755	104.46506	6	Restaurant	Dapoer Nasi Minyak	Jl. MT Haryono No.13
+0.91756	104.49316	45	Restaurant	Roti Bakar Bandung	Tanjungpinang
+0.91758	104.49873	17	Restaurant	N2 Cake House and Bakery	Air Raja East
+0.91760	104.45093	32	Other places	Sakura Laundry	Jl. DR. Sutomo
+0.91760	104.49941	4	Shop	Trimax Aquatic	Jl. D.I. Panjaitan.KM.8 No. 3 & 4
+0.91761	104.49883	14	Shop	Kitchenware by Bali Indah	Jl. D. I. Panjaitan KM. 9
+0.91762	104.49522	47	Car and motorbike	Wuling Tanjung Pinang	Jalan WR Supratman 4
+0.91762	104.49522	7	Government office	Bawaslu Kepri	Jalan WR Supratman 4
+0.91763	104.44595	22	Mosque	Masjid Al-Barkah	Jl. Iman Bonjol
+0.91764	104.46957	33	Car and motorbike	Auto Bridal Plus 55	Jalan Gatot Subroto 50A, Tanjungpinang, Kepulauan Riau, Indo
+0.91764	104.49985	26	Restaurant	FFC	Jalan D I Panjaitan 10
+0.91764	104.49985	40	Restaurant	De Island Bakery	Jalan D I Panjaitan km.10
+0.91768	104.44824	2	Church	Gereja HKBP	Jalan Dr Sutomo 1
+0.91768	104.49982	39	Other places	Kantor Pos Batu 10	Jalan D I Panjaitan 9
+0.91768	104.49982	47	Beauty and barber	Dewi Sarah Salon Hair & Beauty	Jalan D I Panjaitan 9
+0.91770	104.46519	10	Sport	Chan's Sport Hall	Jl. MT Haryono
+0.91771	104.47165	53	Other places	Chan's sport hall batu 3	Tanjungpinang
+0.91771	104.47291	58	Other places	Perumahan Graphika	Jl. Rawasari
+0.91773	104.48641	39	Other places	Puskesmas Melayu Kota Piring	Jl. Kijang Lama
+0.91773	104.49921	7	Cafe	Coffee Break Km.9	Jalan D I Panjaitan km.8
+0.91777	104.45284	47	School	Harvest Learning Center (TPI)	Jl. Ir. Juanda, B sebelah SMPN 5 No.8A, Tanjung Pinang Timur
+0.91784	104.44883	37	Other places	Gedung Serba Guna Hkbp Tanjung Pinang	Tanjungpinang
+0.91786	104.44681	11	Government office	Gedung Gita Bahari	Jalan Tugu Pahlawan
+0.91791	104.49361	29	Cafe	Cafe Pondok Kulit Kayu	tanjung uban
+0.91792	104.44355	47	Other places	Menpora RI (Jakarta Pusat)	Tanjungpinang
+0.91793	104.46530	52	Other places	D'Nirwana Massage & Spa	Jl. MT Haryono No.KM 3 5
+0.91795	104.48791	71	Other places	Aqiqah Dua Saudara	Jl. Datuk H. Basuki, Melayu Kota Piring, Kec. Tanjungpinang
+0.91796	104.44843	5	Church	HKBP Kampung Baru Tanjung Pinang Lutheran Church	Jl. DR. Sutomo
+0.91799	104.45244	2	Church	GPdI Tanjungpinang	Jl. Ir. Juanda No.49
+0.91799	104.45244	52	Other places	Baitani Tnj Kids	Jalan Ir H Juanda 49
+0.91800	104.48186	56	Sport	Men Cargo	Jl. Kijang Lama
+0.91801	104.44065	3	Government office	Kantor Kelurahan Tanjungpinang Barat	Jl. Bali
+0.91801	104.45266	63	Other places	Best-K Family Karaoke	Jalan Ir H Juanda 23
+0.91802	104.44249	41	Other places	Jalan Sulaiman Abdullah-Tanjungpinang	Tanjungpinang
+0.91803	104.45165	50	Car and motorbike	Arrayah Motor	Jl. Anggrek No.28
+0.91804	104.45408	4	Shop	Capella Honda Tanjung Pinang	Jalan Brigjen Katamso 4
+0.91804	104.48679	30	Government office	Dinas Perhubungan Kota Tanjungpinang	Jl. Kijang Lama
+0.91805	104.45006	32	Pharmacy	Apotik Muara	Jl. DR. Sutomo No.21
+0.91807	104.44782	70	Other places	PT Takari Raya Pelayaran Nasional	Bintan Mall, JL Pos No.14A Blok C No. 12A
+0.91809	104.45207	37	Other places	Fawnridge Pentecostal Hall	Jalan Ir H Juanda 49
+0.91812	104.44088	13	Mosque	Masjid Al Falah	Jl. Usman Harun
+0.91813	104.44063	7	Restaurant	Mie goreng simpang jl riau	Jalan riau
+0.91814	104.48903	59	Beauty and barber	Priskila Salon	Jalan D I Panjaitan KM6
+0.91817	104.49685	24	Mosque	Masjid Al Iman	Tanjungpinang
+0.91818	104.45285	52	Other places	Panti Asuhan Khadimul Ummah	Jalan Ir H Juanda 46
+0.91822	104.48547	12	Hotel	Perum. Pondok Gurindam Bt. 7	Jl. DI. Panjaitam KM 7
+0.91823	104.46457	51	Other places	Disnaker Kabupaten bintan	Tanjungpinang
+0.91823	104.47861	12	Restaurant	Mie lendir pakde doyok	Jalan Re Martadinata 3, Depan posyandu bunga tanjung, Jl. Ki
+0.91825	104.44025	33	Cafe	Kedai Kopi Pak Malau	Jl. Agus Salim
+0.91825	104.47861	29	Cafe	Kedai Kopi Selvie Hawaii	Jl. RE Martadinata
+0.91826	104.47880	68	Other places	PT. Batu Bara	Jalan R E Martadinata km.6
+0.91827	104.44710	12	Mosque	Masjid Al Ihsan	Jl. Tugu Pahlawan
+0.91828	104.44624	7	Shop	Korindo Abadi PT	Jalan Sungai Lekop Km 22
+0.91828	104.44859	33	Cafe	Kedai kopi no tam tam	Kp.Baru Tanjungpinang
+0.91828	104.47862	27	Cafe	Kedai Kopi Ole	Jl. RE Martadinata
+0.91828	104.49055	51	Other places	Jl.D I Panjaitan	Simpamg
+0.91829	104.47773	0	Cafe	89 Degrees Coffee and Roastery	Jl. Rawasari No.22a
+0.91830	104.48986	61	Other places	Taman Mekar Sari	Taman Mekar Sari
+0.91831	104.46616	59	Car and motorbike	Bengkel Patmos Service	Jalan Dua Saudara 36
+0.91832	104.47878	32	Other places	Lion Parcel - Batu 6	Jl. RE Martadinata No.70
+0.91833	104.44671	9	Pharmacy	Apotek E-Farmasi	Jl. Tugu Pahlawan No.37
+0.91833	104.44854	8	Cafe	Coffee 19	Jl. DR. Sutomo
+0.91836	104.45120	55	Other places	Sama Sama Weddig Card	Gang Bukit Cermin 5
+0.91837	104.44662	28	Beauty and barber	Meina Salon	Jl. Tugu Pahlawan No.F.88
+0.91837	104.49371	17	Government office	Dinas Kelautan dan Perikanan Kabupaten Lingga	Jalan Istana Kota Baru, Kawasan Kantor Bupati Kabupaten Ling
+0.91839	104.44643	36	Other places	VIP Clean	Jl. Tugu Pahlawan No.F.88
+0.91839	104.44703	42	Other places	Posbankum Kelurahan Bukit Cermin	Jl. Tugu Pahlawan
+0.91840	104.44030	52	Other places	Makaroni Judes Tanjungpinang	Jalan Sei Serai 1
+0.91841	104.44074	17	Government office	Dinas Pertanian Pangan dan Perikanan	Jalan Riau 15
+0.91842	104.44075	21	School	TK Pembina IV	Jl. Riau
+0.91842	104.45335	7	Hospital	Klinik mata avisena	Jalan Ir H Juanda 59
+0.91844	104.48507	34	Clinic	Klinik Mata dr. Norma Lubis	Jl. D.I.Panjaitan KM.7, PONDOK GURINDAM Blok G7/ No.4
+0.91845	104.46652	8	Hotel	Wisma Fajar	JL. M.T. Haryono, Komplek Bintan Plaza. 100 Tanjung Pinang K
+0.91847	104.44846	26	Cafe	Kedai Kopi ANE	Jalan Dr Sutomo 1
+0.91848	104.45312	4	Clinic	Praktek Dokter Gigi Halodent	Jl. Ir. Juanda No. 57 Pancur
+0.91848	104.45326	13	Restaurant	Sarapan Pagi RPM	Jl. Ir. Juanda No.2
+0.91848	104.45328	30	Shop	Destiny the bridal	Jalan Ir H Juanda 2
+0.91848	104.45328	8	Cafe	Kopi Konnichiwa Tanjungpinang	Jalan Ir Sutami 2
+0.91848	104.48739	9	Government office	Kantor Disduk Capil Tanjungpinang	Jalan Kijang Lama
+0.91849	104.44085	46	Other places	Bidan Praktek Mandiri Dewi Pertimah	Jl. Raya Uban No. 3 KM. 13 (Sebelah Hana Ria)
+0.91851	104.45331	61	Beauty and barber	Pangkas Rambut Setia	Jl. Ir. Juanda No.2
+0.91853	104.46529	27	Mosque	Masjid Ashhabul Yamiin	Tanjungpinang
+0.91855	104.46651	21	Mosque	Masjid Al mualimin	Kampung Banjar gang bakwan
+0.91855	104.47920	48	Other places	SDN No 008 Tanjungpinang Timur	Jl. Kijang Lama No.80
+0.91858	104.44944	25	Mosque	Masjid Al-Mukhlisin	Tanjungpinang
+0.91859	104.44490	40	Other places	Komp. TNI AL Jl. Rajawali Tanjungpinang	Tanjungpinang
+0.91859	104.46648	72	Other places	Toko Transistor	Jalan Bakar Batu 3 A,Kemboja,Tanjung Pinang Barat, Tanjungpi
+0.91861	104.44138	27	Sport	Lapangan Futsal Kejaksaan	Jalan Basuki Rahmat
+0.91861	104.46651	23	Church	Gereja Pentakosta Indonesia	Tanjungpinang
+0.91863	104.46573	28	Restaurant	Pecel Lele	Jalan MT Haryono 13
+0.91868	104.44601	58	Other places	Kantor DPC Golkar Tanjungpinang	Tanjungpinang
+0.91870	104.44690	42	Hotel	Selesa Stay	Lorong Pulau Raja III, Jl. Pramuka
+0.91870	104.46594	30	Restaurant	Bintang Sedap	Tanjungpinang
+0.91871	104.45419	50	Other places	Hutan Lindung	Jalan Pancur
+0.91878	104.44088	27	Other places	Garuda Mas Residence	Garuda Mas Residence, Jalan Garuda Batu IX Tanjungpinang Tim
+0.91878	104.44649	28	Other places	Tata Boga SMK Negeri 2 Tanjungpinang	Jalan Pramuka 1
+0.91879	104.43999	55	Other places	Gedung Kesenian Aisyah Sulaiman	H. 29113, Jl. Agus Salim
+0.91880	104.44921	8	Health	Klinik Rizki Ananda	Kampung Baru West
+0.91880	104.45199	28	Other places	SMP Negeri 15 Tanjungpinang	Jl. Borobudur No.34
+0.91880	104.47474	43	School	SD Negeri 009 Tanjung Pinang Timur	Jl. Rawasari
+0.91882	104.44973	25	Restaurant	Hubby nasi kebuli kampung baru	Jalan Dr. Sutomo
+0.91885	104.49133	27	Mosque	Surau Al Ikhlas kotapiring	Gg. Putri Riau 1 No.30
+0.91886	104.46631	33	Cafe	Mozza 2 Cafe	Tanjungpinang
+0.91887	104.44080	21	Government office	Balai Pelestarian Kebudayaan Kepri	Tanjungpinang
+0.91887	104.44080	34	Other places	Tanjungpinang City	Tanjungpinang, Kepulauan Riau, Indonesia
+0.91887	104.44080	45	Car and motorbike	Honda Batam Jefri	batam
+0.91887	104.44080	45	Shop	Juju Store	tanjung pinang
+0.91887	104.44080	45	Shop	Toko Kredit Rubi Buton	tanjung pinang
+0.91887	104.44080	63	Other places	Gemini Surya Properti	14311 karawang timur
+0.91887	104.44080	66	Car and motorbike	tj rent car	tanjungpinang
+0.91887	104.44080	69	Car and motorbike	Promo Daihatsu kepri	Tanjungpinang
+0.91887	104.44080	69	Other places	Rahmat Marketing	Tanjungpinang
+0.91887	104.44080	71	Car and motorbike	Bella Toyotatpi	Tanjung pinang kepulauan riau
+0.91887	104.44080	71	Other places	Rumah WiFi Kepri	Tanjung Pinang
+0.91887	104.44080	73	Other places	Bengkel Tralis 88	Tanjungpinang
+0.91891	104.46679	30	Other places	Bintan Plaza	jl.sultan sulaiman.bt5
+0.91892	104.44088	10	Car and motorbike	Sentral Jaya Motor	JALAN RAJA HAJI FISABILILLAH KM 8 DOMPAK
+0.91892	104.44088	19	Health	Noora Medika	RSUD Raja Ahmad Tabib Jl WR. Supratman No. 100 Km. 8
+0.91895	104.47880	27	Shop	Boedakpinang Vapestore	Jl. RE Martadinata Jl. Kijang Lama No.Km 6
+0.91896	104.44902	24	Government office	KPU Kota Tanjungpinang	Jalan Dr Sutomo 6
+0.91896	104.44918	50	Other places	tb gunung cantik	Jalan Dr. Sutomo
+0.91900	104.46458	37	Other places	Klinik Kartika TNI AD	Tanjungpinang
+0.91905	104.45066	35	Hospital	Dr. H.M Rizqa,M.Kes,Sp.A	Jalan Dr Sutomo 17
+0.91905	104.45341	2	Restaurant	Lontong Usus AJO Pancur	Jalan Ir H Juanda 95
+0.91906	104.48946	26	Place of worship	မင်္ဂလာရာမ မိတ္ထီလာကျောင်းတိုက်	jalan Drdap5,Taman Depat
+0.91907	104.47910	60	Other places	Kerajinan Tangan Yolam	Jalan R E Martadinata 1
+0.91908	104.48373	48	Other places	SMAIT Taruna Ar Risalah Tanjungpinang	Tanjungpinang
+0.91909	104.48544	4	Restaurant	Bakmie Medan Jaya	Gg. Putri Anjasmara I
+0.91912	104.46896	14	School	SDN 001 Tanjung Pinang Timur	Jl. Sultan Sulaiman No.1
+0.91913	104.47346	17	Restaurant	Little Krabi	Jalan Sultan Sulaiman 1
+0.91915	104.47387	26	Government office	Satpol PP Kota Tanjungpinang	Tanjungpinang
+0.91916	104.43991	5	School	SMA Negeri 5 Tanjungpinang	Jl. Agus Salim No.37
+0.91919	104.48927	26	Clinic	Praktek Dokter Gigi Novi Susanti	Tim
+0.91920	104.44092	16	Cafe	Batu 2 Tanjung Pinang	Tanjungpinang
+0.91920	104.44092	22	Shop	Fabiano Ricco Tanjungpinang	Jalan Bintan 2
+0.91920	104.44092	43	Other places	N land property	Jalan Hang Lekir 1
+0.91920	104.44092	49	Other places	Sekolah Tahfidz Ashabul Qur'an	Komplek Ruko Bintan Centre F no.2
+0.91920	104.48222	67	Other places	Bersandar Di UJUNG JALAN Kebaikkan	Jln Kijang Lama/ Gg PutriBintanII
+0.91921	104.44064	1	School	Sekolah Islam De Green Camp	Jl. Taman Siswa No. 1
+0.91921	104.44064	29	Other places	JeeR Studio	Ramayana Jl. Wiratno
+0.91921	104.44064	42	Other places	OK Laundry	Jalan Handjoyo Putro Sh 39
+0.91922	104.47514	53	Other places	Terminal ferry Roro asdp	Jl.uban
+0.91923	104.47361	31	Other places	Binta Samudera Training Center	JL. Sultan Sulaiman, Kampung bulang ( Tanjung Pinang )
+0.91923	104.48460	19	School	SLB Negeri 1 Tanjungpinang	Jl. Kijang Lama Blok A No.7
+0.91924	104.48364	32	Other places	SMA PGRI	Jl. Singkong No.19
+0.91925	104.44529	3	Restaurant	RM. Tanjung Jaya	Jalan Tugu Pahlawan 51-52
+0.91926	104.46426	42	Restaurant	Martabak Oyon Bt.3	Jalan MT.Haryono
+0.91926	104.46490	4	Car and motorbike	Majesty Automotive	Jl. MT Haryono No.Km 3
+0.91926	104.49537	2	Restaurant	Indah Rasa Foodcourt	Jl. W.R. Supratman No.12
+0.91928	104.44793	13	School	SMA Negeri 1 Tanjungpinang	Jl. DR. Sutomo
+0.91928	104.49303	14	Health	Sona Anggraeni	Jalan Kota Piring 3
+0.91930	104.45338	41	Other places	Klinik Dr. Johan Intan	Jl. Ir. Juanda No.94
+0.91933	104.44135	60	Other places	Semesta Pendingin	Jl. Bali No.14, RT.002/RW.006
+0.91933	104.46077	30	Other places	Java Jaya Gorden	Jalan D I Panjaitan 3
+0.91933	104.48917	50	Other places	Asrama Polisi Km 8	Jalan Baru Km 8 Atas
+0.91933	104.48917	53	Other places	sungai carang	Tanjungpinang
+0.91934	104.46080	53	Other places	Pisang_Jomblo	Jalan kota Piring KM 8 Masjid Annuruddin RT 1/RW 1 Kel. Air
+0.91935	104.44124	61	Other places	SDN TPI barat	Jl. Bali
+0.91936	104.44159	38	School	SDN No 003 Tanjungpinang Barat	Jl. Bali No.10/28
+0.91938	104.44803	49	Other places	SmansaFM	SMAN 1
+0.91941	104.44537	25	Restaurant	Rumah Makan Tanjung Jaya	Jl. Tugu Pahlawan
+0.91942	104.48260	8	Cafe	Warung Kopi KatroK	Gg. Putri Anjasmara I
+0.91944	104.44571	1	Restaurant	Gudeg Keraton Jogja Jeng Sulis	Jl.Rambutan No.14 Tanjungpinang Barat
+0.91944	104.46454	3	Beach	Pantai Atok Camping Farm	Jalan Trikora 1
+0.91945	104.48353	29	Other places	Yayasan Ar Risalah Tanjungpinang-Kepri	Jalan Kijang Lama km.7
+0.91948	104.47371	48	Other places	Vilioo Studio	Victory estate block C no. 2
+0.91948	104.47371	48	Other places	Vilioo Studio	Victory estate block C no. 2
+0.91951	104.46438	46	Cafe	Gyoza Cemara	Jl. MT Haryono No.11
+0.91953	104.46736	31	Other places	Rasa Yakin KTV	Jalan MT Haryono
+0.91953	104.49174	27	Other places	Perumahan Kota Piring Indah	Jalan Kota Piring
+0.91954	104.46714	6	Hotel	Hotel Bintan Plaza	Jalan Mt Haryono 5
+0.91954	104.48980	37	Other places	Perumahan Taman Mekar Sari	Jalan D.I. Panjaitan
+0.91954	104.49889	71	Other places	PKS Property	Jl merpati km 13 Setelah sd greencamp ruko sebelah kanan jal
+0.91955	104.46564	15	Clinic	Praktek Dr. Yenny	Jl. MT Haryono
+0.91956	104.44523	5	Restaurant	Rumah Makan 55	Jl. Tugu Pahlawan
+0.91957	104.46427	37	Restaurant	Mie Aceh	Jalan Brigjen Katamso
+0.91958	104.47996	43	Cafe	Otw coffee	Jl. Kijang Lama No.8
+0.91959	104.46926	57	Other places	VNews Official and Studio	Jl. Sultan Sulaiman No.1
+0.91961	104.44545	38	Other places	Zaigearmotor	Jalan Tugu Pahlawan 210C
+0.91963	104.44543	69	Other places	Indomobil Finance	Jalan Tugu Pahlawan 210
+0.91963	104.45338	32	Other places	Koperasitelkomsel Kepri	Jl. Raya Dompak , Komplek ruko D'green city NO 6-7
+0.91963	104.45340	26	Other places	Bintan Paradise SPA	No. 6 D-E, Jl. Ir. Juanda
+0.91968	104.47087	14	School	SMKN 3 Tanjung Pinang	Jalan Sultan Sulaiman Kampung Bulang
+0.91969	104.44083	65	Travel	Bintan day trip	Jalan Sumatera 34
+0.91971	104.45699	53	Other places	Bintan Buyu	Tanjungpinang
+0.91971	104.48318	21	Hotel	Perumahan Pondok Kelapa	perum pondok kelapa, Jl. Kijang Lama blok E no 6
+0.91972	104.44187	69	Other places	Rumah Jalan Bali	Jl. Bali no 40 RT.002/006
+0.91972	104.46383	27	Shop	Tambelan	Tanjungpinang
+0.91973	104.46410	26	Cafe	Suka Jaya	Jl. Bintan Plaza
+0.91975	104.44526	8	Restaurant	Meja 7	Meja 7
+0.91977	104.46381	21	Pharmacy	Apotek Kimia Farma Batu 3	Jalan MT Haryono Tj. Unggat Bukit Bestari
+0.91979	104.49551	34	Other places	Solnet Tanjungpinang	Jalan WR Supratman 12
+0.91980	104.46706	1	Hotel	Plaza Hotel Tanjung Pinang	Jl. MT Haryono
+0.91981	104.44537	54	Other places	Agen Prudent TanjungPinang	Jalan Nangka 35
+0.91983	104.45341	3	Restaurant	Kedai Makan Mak Ucu	Jl. Ir. Juanda
+0.91983	104.46381	67	Car and motorbike	venika jetour tanjungpinang	Jalan Mt Haryono 3
+0.91989	104.44521	8	Cafe	Kopi Tanju	Meja 7, Jl. Tugu Pahlawan No.38
+0.91989	104.44635	6	School	SMP Negeri 3 Tanjungpinang	Jl. Sawi
+0.91990	104.43952	35	Hospital	Pmi	Jalan Agus Salim 6
+0.91995	104.45434	18	Restaurant	Jln Pompa Air	Tanjungpinang
+0.91996	104.46317	13	Car and motorbike	Majesty Tj Pinang	Jl. MT Haryono No.Km III
+0.91996	104.46898	50	Other places	Barelang TV Kabel	Tanjungpinang
+0.92005	104.45326	25	Mosque	Masjid Nurul Iman	Tanjungpinang
+0.92005	104.47938	13	Park	Metro Industrial Park	Jalan Kijang Lama 7
+0.92005	104.47938	60	Other places	rumahbedelaubatik	Jalan Kijang Lama 7
+0.92006	104.44827	33	Other places	X.2 SMAN 1 Tanjungpinang	Jalan Dr.Sutomo
+0.92006	104.47940	52	Other places	Gang Quran Tanjungpinang	Jalan Kijang Lama 4
+0.92006	104.49184	53	Other places	Perpustakaan Poltekkes	Jl. Arif Rahman Hakim
+0.92010	104.44769	25	School	Lab. B.Inggris SMAN 1 Tanjungpinang	Teluk Bintan
+0.92010	104.47905	51	Other places	Sugianto	Jalan Kijang Lama 4
+0.92010	104.47905	53	Other places	Sanris Electronic	Tanjungpinang
+0.92011	104.46200	36	Other places	Polsek Bukit Bestari	Jl. MT Haryono
+0.92015	104.44534	34	Restaurant	Nasi Goreng Parit	Jl. Tugu Pahlawan No.20
+0.92015	104.45131	20	Restaurant	Ikan Bakar Nyaman	Tanjungpinang
+0.92019	104.46156	17	Bank	China Construction Bank Indonesia Tanjungpinang	Jalan Brigjen Katamso 88
+0.92019	104.46156	32	Car and motorbike	Nagoya Speed Tanjungpinang	Jalan Brigjen Katamso 88
+0.92023	104.47914	17	Church	GSJA Anugrah Teluk Bakau	Jalan Gunung Bintan 1
+0.92024	104.45966	7	Restaurant	Dapoer Nasi Minyak	Jalan Mt Haryono 5
+0.92024	104.45966	70	Car and motorbike	ivy jetour kepri	Jalan Mt Haryono 5
+0.92025	104.45324	11	School	TK Coconut School	Jl. Ir. Juanda No.25E-D
+0.92026	104.46142	2	Government office	Kantor Wilayah BPN Provinsi Kepulauan Riau	Jalan MT Haryono KM 3.5 No. 90, Tanjung Pinang Timur, Bukit
+0.92032	104.46068	21	Shop	Pondok Sri Payung	Jalan Mt Haryono 87
+0.92033	104.45342	0	Hotel	Hotel Bintan Nirwana	Jl. Ir. Juanda No.KM. 2
+0.92036	104.46204	39	Shop	Toko Star Furniture	Jl. MT Haryono No.21
+0.92038	104.45319	3	School	Coconut School-KB Coconut Tanjungpinang	Jalan Ir H Juanda 25
+0.92040	104.44639	15	School	SMP 3 Tanjung Pinang	Bukit Cermin West
+0.92040	104.46071	27	Other places	Perumda Air Minum Tirta Kepri	Jl. MT Haryono No.87
+0.92040	104.46197	68	Other places	Herbalife Klub Bintan Sehat	Jl. MT Haryono No.20
+0.92040	104.46246	4	Mosque	Masjid Al-Ikhlas	Jl. MT Haryono No.13
+0.92041	104.47932	21	Mosque	Masjid Tulus dan Ikhlas	Jl. Kijang Lama
+0.92043	104.44490	14	Government office	BPBD Prov Kepri	Jalan Tugu Pahlawan 18
+0.92043	104.44490	21	Government office	BPBD Provinsi Kepulauan Riau	Jl. Tugu Pahlawan No.18
+0.92047	104.43938	9	Sport	Lapangan Volly Tugu Pensil	29113, Jl. Agus Salim
+0.92047	104.46274	33	Car and motorbike	Heng Wang Jaya	Unnamed Road
+0.92049	104.46142	42	Other places	Kantor Notaris PPAT & Pejabat Lelang Kelas II Hendy Bkry Agustino	Jl. MT Haryono No.10
+0.92052	104.44234	12	Cafe	Merah Putih Kedai Kopi Melawan Lupa	Jl. Sumatera Gg. Swadaya II
+0.92053	104.46123	65	Travel	Bintan Habbana	Jl. MT. Haryono, Km.3, No.3
+0.92053	104.46469	40	Other places	Sekretariat Kombesgor Kepri	Jalan Mt Haryono 3
+0.92054	104.44875	26	Restaurant	Tg. pinang/kepri	jln. darussalam. kp. baru
+0.92054	104.46056	33	Mosque	Masjid al Mukminin	Tanjungpinang
+0.92055	104.46053	36	Other places	Komplek Distrik Nagivasi	Jalan Mt Haryono 3
+0.92056	104.46105	11	Restaurant	Sup Ikan Aulia	Jl. MT Haryono No.27
+0.92057	104.44491	41	Restaurant	KOIN de SOUP	Jalan Tugu Pahlawan
+0.92058	104.46048	68	Other places	Lia Central Utama PT	Jalan Brigjen Katamso 144
+0.92058	104.46049	30	Restaurant	Toko VitaCimin	Jalan Brigjen Katamso 6
+0.92068	104.46127	72	Other places	Toko Bintan Agency	Jalan Mt Haryono 29
+0.92070	104.48146	34	Church	Gereja GSPDI Filadelfia	Tanjungpinang
+0.92072	104.44220	32	Other places	MIS Annur	Jl. Sumatera
+0.92078	104.46026	26	Shop	Surya jaya	Jalan Mt Haryono 11
+0.92081	104.46499	21	Shop	Pondok Sri Payung	Jalan Mt Haryono 87
+0.92082	104.44585	41	Mosque	Masjid Al Mustaqin	Jalan BondoyudoJatiroto, JATIROTO, Indonesia
+0.92083	104.46117	7	Government office	Dinas Perhubungan Kota Tanjungpinang	Jln. D.I. Panjaitan
+0.92084	104.46045	19	Car and motorbike	Honda tanjung pinang	Jalan Brigjen Katamso 2
+0.92087	104.44649	73	Beauty and barber	Urban Roots Barber & Co	±60 meter dari SMAN 1, Jl. Srimulyo No.14 Gedung B
+0.92087	104.45398	4	School	Sekolah Tinggi Teknologi Indonesia Tanjung Pinang	Jalan Brigjen Katamso 92
+0.92091	104.46047	25	Shop	Super Jaya	Jalan Brigjen Katamso 33
+0.92093	104.44482	4	Restaurant	Gerai Selera Rasa	Jl. Tugu Pahlawan
+0.92093	104.49895	13	Hotel	Perum Graha Indonusa Permai Tg.Pinang	Tanjungpinang
+0.92094	104.44252	53	Other places	Bjb Tg. Pinang Kota	jalan sumatra
+0.92096	104.46047	7	Shop	Standard Music	Jalan MT Haryono No.38a-b
+0.92098	104.46037	46	Car and motorbike	Suzuki Agen	Jalan Brigjen Katamso 16-17
+0.92103	104.47959	30	Other places	SLB Negeri 1 Tanjungpinang	Jl. Kijang Lama
+0.92108	104.44475	42	Other places	Mercy 88 FM	Jl. Tugu Pahlawan No.31
+0.92108	104.45041	55	Other places	Panti Asuhan Hidayatullah	Jl. Matador
+0.92111	104.44754	6	Government office	Kelurahan Bukit Cermin	Jalan Tugu Pahlawan 29
+0.92112	104.45412	14	School	STT Indonesia	Jl. Pompa Air No.28
+0.92116	104.47939	50	Other places	Sentral Service Ac Tanjungpinang	Jalan RE Martadinata, Kel. Melayu Kota Piring, Kec. Tanjungp
+0.92118	104.45332	5	Restaurant	Bubur Ayam Bang Mot	Jl. Ir. Juanda No.37
+0.92122	104.45505	2	Mosque	Masjid Al-Hidayah	Jl. Brigjen Katamso KM.2,5
+0.92122	104.46013	15	Government office	Dinas Tenaga Kerja	Tanjung Pinang Timur Bukit Bestari
+0.92123	104.44495	42	Travel	Port of Tambelan	Tambelan
+0.92124	104.46457	9	Mosque	Surau Nurul Muhajirin	Kampung Tarandam
+0.92125	104.44259	66	Other places	New Style Tailor	Jl. Sumatera No.37
+0.92127	104.44487	11	Cafe	Kedai Kopi Tupal	Jl. Tugu Pahlawan
+0.92127	104.44972	16	Hotel	Kos Murah Tanjungpinang	Kost dan Ruko Tanjungpinang disewakan
+0.92128	104.44491	49	Other places	Kecamatan Bukit Bestari	Jalan Aisyah Sulaiman 2
+0.92130	104.44459	53	Other places	Sol Media TV Kabel	Jl. WR. Supratman, Pinang Kencana, Kec. Tanjungpinang Timur
+0.92131	104.43947	21	Government office	Kecamatan Tanjungpinang Barat	Jalan Agus Salim 1
+0.92131	104.43947	30	Other places	DPMPTSP Kota Tanjungpinang	Jalan Agus Salim 1
+0.92131	104.45464	7	Cafe	Kedai Kopi Batu 2	Samping masjid Al-hidayah, Jl. Brigjen Katamso
+0.92134	104.44262	14	Restaurant	Pondok Rezeki	Jalan Sumatera 37
+0.92138	104.45452	10	Cafe	Warung Kopi UAK KAO	Jalan Tambihul 19
+0.92139	104.45433	2	Shop	IT Solution	jl. BRIGJEN KATAMSO NO. 88
+0.92142	104.49250	16	Mosque	Masjid Annuruddin	Jl. Kota Piring
+0.92144	104.46394	13	School	SD Negeri 005 Bukit Bestari, Tanjungpinang	Tanjungpinang
+0.92145	104.46033	15	Minimarket	M-Mart	Jalan MT Haryono Tj. Unggat Bukit Bestari
+0.92154	104.44939	65	Other places	Mbak Nur Rias Pengantin	Jl. Darussalam Gg. Pokat No.22
+0.92154	104.49804	37	Other places	Bengkel las Pratama Jaya	perumahan indonusa lestari
+0.92162	104.45338	20	Cafe	Kedai kopi pancur	Jalan Juanda
+0.92162	104.45795	17	Restaurant	Warung Sederhana Cheff Wahyu	Tanjungpinang
+0.92163	104.44442	15	Car and motorbike	Yamaha Malaka Abadi	Jl. Tugu Pahlawan
+0.92163	104.46011	58	Other places	Notaris & PPAT Marhainis	Jl. Sultan Machmud No.13
+0.92164	104.44813	23	Restaurant	Ecopoda_	Jalan Matador Gg. Tengah, No. 16, Rt. 02/Rw.05, Tanjungpinan
+0.92165	104.45458	14	Mosque	Masjid suhada	Jalan gudang minyak
+0.92169	104.44497	19	Cafe	Kedai Kopi Bucer	Jl. Bukit Cermin No.44
+0.92176	104.46047	29	School	Gurindam Education and Training Institute	Jl. MT Haryono Jl. Ikroq No.07
+0.92179	104.44144	36	Restaurant	Sunny Side Up	Jl. Jawa
+0.92181	104.44445	29	Other places	Faznet Tanjung Pinang	Jl. Tugu Pahlawan No.41d
+0.92181	104.45389	2	Bank	BPR Asli Dana Mandiri	Jl. Brigjen Katamso No.18A-B
+0.92185	104.44346	3	Restaurant	Digimonz Ramen	Digimonz Ramen) ruko deretan penjahit style, Jl. Sumatera
+0.92187	104.48222	51	Other places	Zidane Rental Mobil Tanjung Pinang	Perumahan Pondok Kelapa Jl. Kijang Lama Blok H o7
+0.92188	104.45572	7	Shop	Royal Furniture	Jl. Brigjen Katamso No.8
+0.92192	104.45788	26	Restaurant	RM Seafood Tanjung Sebauk	Tanjung Sebauk
+0.92196	104.44356	68	Other places	MAGNETIC	Jalan Sumatera 55
+0.92197	104.43966	49	Other places	Dermaga Pulau Penyengat Berhias	Penyengat
+0.92197	104.45361	12	Restaurant	Ikan Bakar Pancur	Jl. Ir. Juanda, Tj. Pinang Timur, Kec. Bukit Bestari, Kota T
+0.92197	104.47980	21	Cafe	Siningopi Part 2	Jalan RE Martadinata 3
+0.92199	104.46015	72	Travel	VIN Tours & Event Organizer	Jl. MT Haryono No.27
+0.92202	104.45619	60	Other places	Dr. Bob Naime Ginting	Gg. Kenanga III No.11
+0.92202	104.46011	7	Pharmacy	Apotek Anggrek Farma	Jl.MT.Haryono No. 2B, Batu 3 simpang tanjung unggat, Kecamat
+0.92203	104.45654	25	School	SDN 001 Bukit Bestari	Jl. Brigjen Katamso Gg. Kenanga Sari No.17
+0.92210	104.44410	10	Cafe	Kopiway HQ	Jl. Sumatera No.200
+0.92212	104.45339	30	Shop	Destiny The Bridal House	Jl. Brigjen Katamso
+0.92217	104.44665	46	Mosque	Masjid Tis'atul Auliya'	Tanjungpinang
+0.92218	104.44421	35	Other places	Rent Car Rindu	Simpang Lampu Merah, Jl. Tugu Pahlawan Jl. Sumatera
+0.92220	104.45389	20	Car and motorbike	PT. Capella Dinamik Nusantara	JL. BRIG. JENDERAL KATAMSO NO. 2 A-B
+0.92221	104.44045	50	Other places	Kampoeng Jawa	Jl.Penjara
+0.92223	104.45325	27	Restaurant	Bambu Ijo	Jalan Juanda
+0.92224	104.45381	6	Shop	Super Mega Perkasa	Jl. Brigjen Katamso No.33/34
+0.92228	104.45308	69	Other places	Oriental SPA	Jalan Ir. Juanda no 2 Tanjung Pinang barat Tanjung Pinang ba
+0.92229	104.44543	30	Other places	Bukit Cermin Gg. Diana	Jl. Bukit Cermin Gg. Diana
+0.92230	104.44007	29	Other places	Lembaga Adat Melayu Kepulauan Riau	Jalan Agus Salim 17
+0.92230	104.45156	42	Other places	Sedaun House	Jl. Puncak Indah
+0.92231	104.45976	24	Hospital	Rumah Sakit Umum Provinsi Kepri	Jalan W.R.Supratman
+0.92234	104.43990	1	Hotel	Panorama Hotel	Jalan Agus Salim 17
+0.92236	104.44420	32	Cafe	Martabak Wak Kedai Kopi Kite	Jl. Tugu Pahlawan No.29a
+0.92236	104.46616	14	Government office	Kantor Kelurahan Tanjung Unggat	Jl. Sei Payung No.92
+0.92237	104.46425	6	Hospital	Puskesmas Tanjung Unggat	Jl. Sultan Machmud Gg. Waru No.9a
+0.92238	104.45941	20	Minimarket	Kedai Gunting Raja	Tanjungpinang
+0.92240	104.45379	31	Cafe	Kedai Kopi Abu Dafi #17	Jl. Brigjen Katamso No.19 2
+0.92242	104.45330	39	Cafe	Kedai Kopi 77	Jl. Ir. Juanda
+0.92246	104.46033	28	Restaurant	Komunitas Istana Hinggap Kopi Sekanak	Jalan Sungai Payung 11
+0.92247	104.45916	34	Other places	Western Union	Jl Brigjend Katamso No 47, Tanjungpinang Timur Bukit Bestari
+0.92247	104.45998	4	Sport	Sanggar Senam Sari	Jl. Sultan Machmud
+0.92248	104.48051	3	Church	GSJA Kasih Karunia Tanjungpinang	Jl. RE Martadinata No.Km 6
+0.92251	104.45359	47	Beauty and barber	Salon Evy	Jl. Brigjen Katamso
+0.92258	104.44215	28	Mosque	Surau Jamiatul Ihsan	Jl. Penjara Bar
+0.92258	104.45733	29	Car and motorbike	AHASS Capella Tanjungpinang	Jalan Brigjen Katamso 2
+0.92261	104.46038	33	Other places	Master Service AC	Jl. Sultan Machmud No.17
+0.92264	104.44353	40	Cafe	Kedai Kopi Kantil	Jl. Jawa No.188, RT.3/RW.4
+0.92266	104.45309	1	Hotel	Wisma Bintan Harmoni	Wisma Bintan Harmoni, Jl. Ir. Juanda
+0.92269	104.45325	15	Restaurant	Hotplate Fm	Jalan Ir H Juanda 117
+0.92269	104.45335	45	Clinic	DRG. Yohandra Steven	Jl. Ir. Juanda
+0.92270	104.45653	34	Other places	Air Tebu	Jalan Brigjen Katamso 68, Tanjungpinang, Indonesia
+0.92273	104.43954	34	Car and motorbike	Cuci Motor Sulaiman Abdullah	Jalan Sulaiman Abdullah
+0.92273	104.48000	11	Restaurant	PT Lim Siang Huat	8f6524596693518
+0.92274	104.45718	44	Other places	Jln. Brig. Katamso gg. Kenanga 3, tanjungpinang	Gg. Kenanga III No.21
+0.92276	104.45329	27	Travel	Pt. Tuah Abadi Tours & Travel	Jalan Ir H Juanda 117
+0.92278	104.45336	31	Restaurant	Bintang Rezeki Market	Jl. Brigjen Katamso
+0.92278	104.49650	36	Government office	Perumahan Indonusa	Jl. W.R. Supratman
+0.92282	104.45737	22	Sport	Lavender Physio Squad	Jl. MT Haryono No.13
+0.92283	104.44134	15	Government office	Kampung Jawa, Tanjungpinang Barat	Tanjungpinang
+0.92283	104.44405	1	Pharmacy	Apotek Rizki	Jl. Tugu Pahlawan No.blok A
+0.92283	104.49603	48	Other places	Smk bintan insani	Tanjungpinang
+0.92284	104.44340	23	Hospital	RS Angkatan Laut Tanjungpinang	Jalan Jawa Tanjungpinang Bar
+0.92285	104.45352	5	Car and motorbike	Suzuki Tanjungpinang	Jl. Brigjen Katamso
+0.92285	104.45354	5	Car and motorbike	MFORCE Tanjungpinang	Jl. Brigjen Katamso No.17
+0.92285	104.45869	29	Shop	Kud Furniture	Jl. MT Haryono
+0.92287	104.45361	2	Car and motorbike	Viar Tanjungpinang	Jalan Brigjen Katamso 16
+0.92289	104.44661	50	Other places	Bukit Cermin	Jl. Bukit Cermin Gg. Cermin IV No.5
+0.92292	104.45838	7	Shop	Beauty Corner	Jl. Brigjen Katamso No.3
+0.92293	104.46206	12	Shop	Yuliemart	Jl. Sultan Machmud gang mulia No.30
+0.92294	104.44373	29	Restaurant	Kumpo Tugu Pahlawan - Nasi Senggol x Sate Kai x Geprek Si Ken	Jl. Tugu Pahlawan No.173
+0.92294	104.44373	4	Restaurant	Nasi Senggol	Jalan Tugu Pahlawan 36
+0.92295	104.46425	12	Government office	Kantor Imigrasi Kelas I Tanjungpinang	Jl Jend A Yani No 31
+0.92295	104.46425	25	Church	Michael jerry ministry	jalan kartini no 9
+0.92295	104.46425	27	Church	Komsos HSMTB Tanjungpinang	Tanjungpinang
+0.92295	104.46425	45	Other places	Teh Taiwan Bintan	Jalan Hajifasibilla KM 08 ruko no 1 (samping SPBU)
+0.92295	104.46425	6	Hotel	Riau Island	Jalan Rh Fisabilillah 1
+0.92295	104.46425	9	Government office	Dispora Kota Tanjungpinang	Jalan Daeng Celak No. 2 Gedung B Lantai 3-4 Senggarang
+0.92296	104.43996	31	Restaurant	Bufet Mami Ana	Tanjungpinang
+0.92301	104.44842	46	Mosque	Masjid Tis'atul Auliya'	Tanjungpinang
+0.92303	104.44391	58	Other places	PT Solusindo Bintang Pratama	Jl. Tugu Pahlawan No.3 Blk B
+0.92303	104.44648	15	School	Sd Hang Tuah Tanjung Pinang	Tanjungpinang
+0.92305	104.43886	59	Other places	Badan SAR Nasional	Jalam Sm Amin 1
+0.92306	104.45349	36	Shop	Super Jaya Keramik	Jalan Brigjen Katamso 33/34
+0.92309	104.45432	17	Cafe	Batu 2 Tanjung Pinang	Tanjungpinang
+0.92314	104.44389	23	Restaurant	RM. Iqbal	Jl. Tugu Pahlawan Blok B No.5
+0.92316	104.45330	12	Restaurant	Gadih Minang	Tanjungpinang
+0.92317	104.44065	31	Other places	Kampoeng Jawa	Jl.Penjara
+0.92318	104.43908	26	Other places	DPMPTSP Kota Tanjungpinang	Jalan Agus Salim 1
+0.92320	104.45325	18	Shop	Toko Aero Furniture	Jl. Brigjen Katamso No.26
+0.92321	104.44862	50	Other places	SmansaFM	SMAN 1
+0.92324	104.44447	47	Other places	Resep Ninix Toxoxu	jln. kampung bukit no 38
+0.92328	104.43900	14	Government office	Mal Pelayanan Publik Kota Tanjungpinang	1 Jalan Agus Salim
+0.92332	104.48923	28	Park	Taman Wisata Hutan Nangrove	Sei Carang
+0.92335	104.43903	55	Other places	Kejaksaan Tinggi Kepulauan Riau	Jalan H. Agus Salim
+0.92335	104.43909	16	Government office	Kantor Mako Satpol Pp Kota Tanjungpinang	Tepi Laut. Jl H Agus Salim. Tanjungpinang
+0.92335	104.44539	18	Restaurant	"Warung "Pak Sugeng""	Jalan Taman Mekar Sari 13
+0.92336	104.45301	51	Other places	Angkasa Photo Studio	Jl. Brigjen Katamso
+0.92337	104.45311	26	Other places	Klinik Tiara Bunda	Jalan Brigjen Katamso 22
+0.92339	104.45293	39	School	SD Negeri 014 Tanjung Pinang Barat	Jl. Brigjen Katamso
+0.92342	104.43928	16	Government office	Dinas Perpustakaan dan Arsip Kota Tanjungpinang	Jalan Hangtuah
+0.92346	104.43997	42	Other places	Kantor LAM Tanjungpinang	Tanjungpinang
+0.92347	104.45284	8	Restaurant	Nasi Goreng Kampung	Jalan Brigjen Katamso
+0.92349	104.43929	49	Other places	Kantor Perpustakaan Dan Arsip Daerah Tanjung Pinang	Tanjungpinang Barat West
+0.92350	104.44531	24	Restaurant	Mie Goreng Pakde Sugeng	Jl. Tugu Pahlawan No.40
+0.92356	104.45302	29	Shop	Toko Bali Indah	Jl. Brigjen Katamso No.16
+0.92357	104.43973	24	Government office	Kantor Kecamatan Tanjungpinang Barat	Jl. Agus Salim
+0.92358	104.45064	17	Mosque	Islamic Center Masjid Alfalah Puncak Bukit Cermin	Tanjungpinang
+0.92358	104.49920	35	Cafe	Kedai d'Evlo	Tanjungpinang
+0.92359	104.44198	35	Other places	Rutan Kelas I Tanjungpinang	Jl. Lembaga Pemasyarakatan No.8
+0.92360	104.45300	26	Restaurant	Bintang rasa ayam penyet pinang	Jl. Brigjen Katamso No.16
+0.92360	104.45377	6	Sport	Gor Badminton Gembira	Jl. Gudang Minyak
+0.92361	104.44185	38	Other places	Rumah Jil Belanda Tanjungpinang	Jalan Lembaga Pemasyarakatan 8
+0.92361	104.49718	40	Other places	Perumahan Griya Satria Kencana 2 , No.2	Tanjungpinang
+0.92362	104.45295	50	Car and motorbike	Suzuki motor	Jalan Brigjen Katamso 15
+0.92363	104.45298	0	Car and motorbike	Asli Motor	Jl. Brigjen Katamso No. 3, 4, 5 Simpang, Jl. Ir. Juanda
+0.92364	104.43985	30	Other places	Lembaga Adat Melayu Kepulauan Riau	Jalan Agus Salim 17
+0.92365	104.44328	6	Shop	Ansyu Shop	Jl. Rumah Sakit
+0.92367	104.45281	8	Shop	Home Light Tpi	Jalan Brigjen Katamso 5
+0.92367	104.45297	6	Restaurant	Bintang Rasa Asli Motor	Jl. MT Haryono No.13
+0.92367	104.45681	48	Other places	Juragan Loundry Tanjungpinang	Jalan Ganet 8
+0.92368	104.44425	14	Government office	BPJS Kesehatan	Jl. Sunaryo
+0.92368	104.45303	41	Car and motorbike	Fira Yamaha Asli Motor 1 Tanjungpinang	Jalan Brigjen Katamso 3
+0.92369	104.44609	14	Restaurant	The Kelong Restaurant	Nirwana Gardens
+0.92369	104.44609	39	Other places	Calypso Bar	Nirwana Gardens
+0.92370	104.45025	13	Shop	Turkey Carpet	seberang Cafe Puncak, Jl. Puncak No.15
+0.92371	104.49455	59	Other places	Varash Agen Tanjung Pinang Kepri	Perum. Griya indonusa lestari blok.i no.51
+0.92377	104.45141	6	School	Stikes Hang Tuah Tanjungpinang	Batu 8
+0.92378	104.45052	34	Other places	Puncak Indah Bukit Cermin	Bukit Cermin
+0.92381	104.44420	14	Government office	BPJS Kesehatan	Jalan Sunaryo
+0.92382	104.45270	19	Cafe	Kedai Kopi Bogor	Jl. Brigjen Katamso No.4-6
+0.92384	104.44673	6	Hotel	TPU Taman Bahagia	Jalan Taman Bahagia
+0.92384	104.46046	1	Cafe	Kopi Sekanak Dapoer Melayoe	Tanjung Unggat Bukit Bestari
+0.92386	104.44296	28	Restaurant	Sop Ayam Kampung Banjar	Jl. Rumah Sakit
+0.92386	104.45502	12	Place of worship	慈悲廟 南海观音佛祖宮	Jalan Brigjen Katamso 49
+0.92388	104.44009	27	Restaurant	Warung Bintang Rasa Cak Tarmo	Jalan Soekarno Hatta
+0.92388	104.44283	3	Shop	Trijaya Komputindo	Trijaya Komputindo Tanjungpinang, Jl. Rumah Sakit No.10
+0.92388	104.45032	1	Cafe	Cafe Puncak Indah	Jl. Bukit Cermin
+0.92390	104.44338	20	Sport	Hanaria	JALAN BARU BT.8 ATAS DEKAT RUMAH SAKIT RSUP
+0.92392	104.46255	33	Car and motorbike	Cahaya Car Wash	Jl. Sultan Machmud
+0.92395	104.44223	16	Restaurant	Bakso Ceker Pak Dar	Jl. Lembaga Pemasyarakatan
+0.92398	104.44466	37	Travel	Tanjung Pinang, Bintan, Indonesia	Tanjungpinang
+0.92398	104.44611	11	Government office	Pusara Taman Bahagia	Jalan Taman Bahagia Kampung Bukit, Tanjungpinang, Kepulauan
+0.92404	104.46215	19	School	SDN 003 Bukit Bestari	Jl. Sultan Machmud
+0.92407	104.44225	57	Other places	TwoPointEight Studio	Jl. Rumah Sakit No.10
+0.92408	104.45274	5	Pharmacy	Klinik Surya Farma	Jl. Brigjen Katamso No.6
+0.92410	104.44028	11	Hospital	Rumah Sakit Umum Daerah	Tanjungpinang Barat West
+0.92411	104.43877	1	Park	Anjung Cahaya	Jalan H Agus Salim
+0.92411	104.43925	42	Beauty and barber	Tepi Laut Anjung Cahaya	Tanjungpinang
+0.92414	104.45288	9	Shop	Pinang Mode	Jl. Brigjen Katamso No.13
+0.92428	104.43903	37	Cafe	Vintage Cafe Tanjung Pinang	Tanjungpinang
+0.92428	104.43941	34	Restaurant	Bandrek ciuniang	Belakang bakso hoki
+0.92428	104.44423	15	Hotel	Jln. Sunaryo	Tanjungpinang
+0.92432	104.44221	14	Restaurant	Bakso Ikan Dewa Jln Rumah Sakit	Tanjungpinang
+0.92442	104.43942	6	Restaurant	Bakso Hoki	Jl. Haji Agus Salim Tanjung pinang Barat
+0.92442	104.45260	27	School	Saka Bhayangkara Polres Tanjungpinang	Jalan Brigjen Katamso 9
+0.92447	104.44205	27	Other places	UTD PMI Kota Tanjungpinang	Jl. Rumah Sakit No.32
+0.92450	104.44195	32	Sport	Lapangan Tenis Porkes	Jl. Kesehatan
+0.92450	104.44743	12	Shop	Guna Karya Jaya PT	Jalan Seijang Tanjungpinang, Riau
+0.92459	104.44379	39	Other places	Polsek Tg. Pinang Barat	Jalan Sunaryo 9
+0.92464	104.44190	9	Shop	Nayla Com	Jl. Rumah Sakit
+0.92470	104.44563	17	Hotel	Taman Bahagia	Tanjungpinang
+0.92483	104.44186	19	Restaurant	Bakso Ceker Pak Mul	Jl. Rumah Sakit
+0.92485	104.43976	29	Restaurant	Warung Anugerah Primkopal Lantamal IV	Jl. Sudirman
+0.92488	104.47476	28	Shop	Faya Berkah Store	Tanjungpinang
+0.92490	104.44828	35	Bank	BPR Duta Kepulauan Riau	Jalan Kemboja 21
+0.92490	104.45224	37	Bank	KPR BCS Tanjungpinang	Jalan Brigjen Katamso
+0.92491	104.43868	10	Government office	Dinas Sosial Kab. Bintan	Bandar seri bentan
+0.92491	104.43868	32	Other places	Gedung Gonggong Kota Tanjungpinang	Tanjung Pinang
+0.92495	104.43893	28	Other places	On Fire Bar	Jl. Hang Tuah
+0.92498	104.43864	46	Other places	ICI Regional Tanjungpinang	Sekretariat : Anjung Cahaya, Tepi Laut
+0.92499	104.43877	9	Restaurant	Api Biru Bar & Seafood Restaurant	Jl. Hang Tuah
+0.92500	104.44852	0	Bank	Bank Duta Kepri	Jl. Kemboja No.21
+0.92501	104.44777	39	Other places	Pondok Pesantren Tahfizhul Quran Al Fitrah	Jl. Kemboja
+0.92501	104.47616	4	Restaurant	Wisata Mangrove Panglima Bulang	kampung bulang rt3, RT.1 RT3/RW.9
+0.92503	104.44762	2	Hotel	Bintan Lumba Lumba Inn	Jl. Kemboja No.35-37
+0.92504	104.44781	56	Travel	PT Lumba-Lumba Tour & Travel	Jl. Kemboja No.37
+0.92504	104.45659	17	Restaurant	Warung Sederhana Cheff Wahyu	Tanjungpinang
+0.92506	104.46389	33	Mosque	Surau Al-Hikmah	Jl. Sultan Machmud Gg. Waru No.1
+0.92506	104.46494	11	Cafe	Kantin Bude SMK N 3	Jalan sultan Sulaiman
+0.92507	104.44026	20	Mosque	Masjid Al Irsyad	Jl. Sudirman
+0.92510	104.43954	33	Other places	Tugu Sirih Gading Tanjung Pinang	Tanjungpinang
+0.92511	104.46323	14	School	SMPN 10	Jl. Sultan Mahmud No. 57
+0.92512	104.44240	59	Health	Palang Merah Indonesia Kota Tanjungpinang	Tanjungpinang
+0.92516	104.44245	17	Hospital	PMI tanjung pinang	Jalan Kesehatan 1
+0.92517	104.44503	2	Mosque	Surau Nurul Islam	Jl. Taman Bahagia
+0.92519	104.44341	32	Sport	PORKES Tennis Court	Jalan Kesehatan
+0.92520	104.44910	72	Beauty and barber	DRDA Beauty Clinic	Jl. Kemboja No.58
+0.92521	104.43856	7	Restaurant	Melayu Square	Jalan Hang Tuah Tanjungpinang Kota
+0.92521	104.44888	39	Other places	dr. Daicy	Jalan Kamboja 99
+0.92521	104.44924	33	Church	GKII Tanjungpinang	Jl. Kemboja No.57
+0.92522	104.44053	63	Other places	Finederma Skincare	Jln. Jendral Sudirman
+0.92522	104.44367	38	Hotel	Rumah dinas jabatan Wakapolresta Tanjungpinang	Jl. Sunaryo
+0.92522	104.44877	9	Sport	C Qiu Billiard	Jl. Kemboja No.36-55
+0.92522	104.45173	3	Mosque	Masjid Al Jannatul Naim	JL. Kampung Melati Kamboja
+0.92523	104.44487	68	Other places	crmverified.id	Gang Bahagia 1 21
+0.92523	104.44757	37	Restaurant	Restoran Ria Ria	Jalan Kamboja 35
+0.92524	104.44761	2	Restaurant	Kedai Kopi Kemboja Centre	Jl. Kemboja
+0.92527	104.44927	5	Shop	Sarinah Bridal	Jl. Kemboja No.55-56
+0.92529	104.44040	17	Government office	Kantor Imigrasi Tanjung Pandan	Jalan Jenderal Sudirman
+0.92531	104.44706	44	Government office	Makam Kerkhoff	Jl. Kemboja No.23
+0.92531	104.44764	11	Restaurant	Resto & Cafe Kemboja	Jl. Kemboja
+0.92531	104.44945	11	Restaurant	RM. Siantan Ano	Jl. Kemboja
+0.92533	104.44656	55	Other places	SMA Negeri 7	Jalan Kamboja 3
+0.92536	104.44256	54	Other places	Kedai Teh Tarik Al-Attas	Jalan Rumah Sakit 6
+0.92537	104.44183	36	Other places	IGD RSUD Tanjungpinang	Jl. Sudirman No.795
+0.92537	104.44733	32	Other places	Permabudhi	Jl. Kemboja No.23
+0.92538	104.44244	14	Cafe	Kantin RSUD Tanjungpinang	RSUD
+0.92542	104.44344	27	Government office	Instalasi Farmasi Provinsi Kepulauan Riau	Jl. Kesehatan No.06
+0.92543	104.44818	39	Restaurant	Sinar Bodhi Vegetarian Food	Jalan Bakar Batu
+0.92546	104.44467	72	Car and motorbike	Dream Car wash	Jl. Taman Bahagia
+0.92547	104.43859	26	Park	Taman Bestari	Jalan Hang Tuah Tanjungpinang
+0.92547	104.44952	54	Beauty and barber	Salon Dyro	Jalan Potong Lembu.11, Depan gang Sulawesi satu
+0.92550	104.46448	50	Other places	NucClean Tanjungpinang	Jalan Sungai Payung 11
+0.92553	104.44279	39	School	SD Negeri 2	Jalan Mesjid raya
+0.92553	104.44833	52	Other places	SD Kristen Sion	Jalan Bakar Batu
+0.92554	104.44261	2	Hospital	RSUD Kota Tanjungpinang	Jalan Rumah Sakit Jalan Sudirman, Tanjungpinang, Kepulauan R
+0.92557	104.44810	34	Beauty and barber	W'lence Hair Gallery	samping kantor JNE, Jl. Bakar Batu No.C
+0.92557	104.44830	70	Other places	Kosangas Toko	Jalan Bakar Batu 97
+0.92557	104.44862	37	Restaurant	Durian Acong	Jalan Bakar Batu
+0.92557	104.45144	1	Restaurant	Rm. bakar bakar	Jalan Kamboja 58a
+0.92558	104.44850	26	Restaurant	Bestari Seafood Restaurant	Jl. Bakar Batu No.11
+0.92559	104.45146	30	Other places	Taipan Spa and Massage	Tanjungpinang
+0.92561	104.44842	47	Other places	DnD Studio Aerobic & Body Shaping	Jl. Bakar Batu (eks VIP Cafe)
+0.92561	104.44842	63	Other places	Sanford Mineral Water	Jalan Bakar Batu 11
+0.92563	104.48070	40	Other places	Pelabuhan Batu Enam Tanjung Pinang	Tanjungpinang
+0.92564	104.44876	34	Restaurant	Warung Makan Ayam Bale	Jalan Bakar Batu 11
+0.92564	104.45009	10	Shop	New Asean Electronics	Jl. Kemboja
+0.92564	104.45210	23	Government office	Tempat Pemakaman Umum Pohon Lanjut	Jl. Bakar Batu No.11
+0.92565	104.41911	24	School	SD Negeri 009 Tanjungpinang Kota	Tanjungpinang
+0.92565	104.44415	35	Other places	Laboratorium Adi	Jl. Taman Bahagia No.8
+0.92565	104.45369	17	Mosque	Masjid suhada	Jalan gudang minyak
+0.92566	104.45000	52	Other places	Gereja Kemenangan Iman Indonesia - Cabang Tanjungpinang	Jalan Kamboja 57
+0.92567	104.44326	46	Other places	TK Kemala Bhayangkari 8	Jalan Kesehatan 18
+0.92567	104.46700	44	Other places	Pelabuhan Telaga punggur	Batam
+0.92569	104.44638	54	Other places	Kurawalmediadotcom	Jalan Kamboja 30c
+0.92569	104.44760	6	Hotel	Sinta Hotel	Jalan Bakar Batu 7
+0.92571	104.45187	31	Shop	Nan's Florist and Decor	Jl. Bakar Batu
+0.92572	104.44813	6	Restaurant	Nasi Ayam Aki	Jl. Bakar Batu
+0.92573	104.47324	5	School	SMK Negeri 3 Tanjungpinang	Jalan Sultan Sulaiman
+0.92575	104.44770	9	Pharmacy	Lfc Farma	Jl. Bakar Batu
+0.92575	104.44795	7	Shop	Toko Happy House Petshop	Jl. Bakar Batu
+0.92580	104.44920	51	Other places	Yayasan Kinarya Grasia	Jalan Bakar Batu 7
+0.92580	104.44975	62	Other places	Seragamin tanjungpinang	batu 6
+0.92582	104.45380	33	Hotel	Tanjungpinang	Jl. Gudang Minyak No.42
+0.92583	104.46568	10	Cafe	kafella.id	Kafella Cafe, Air Raja, East Tanjungpinang, Tanjung Pinang C
+0.92585	104.44778	29	School	SDN 015 Bukit Bestari	Jalan Bakar Batu 3
+0.92585	104.44778	51	Other places	Yayasan Ibnu Arsyad	Jl. Batu Naga Kp. Sei Jari RT. 003 / RW. 003
+0.92586	104.44479	44	Restaurant	Ayong	Jalan Bakar Batu, Tanjungpinang, Kepulauan Riau, Indonesia
+0.92586	104.44766	41	Car and motorbike	Siti Yamaha Batu 5	Batu 5 Bawah
+0.92586	104.44772	42	Restaurant	Sushi Ramen Lezaat	Jalan Bakar Batu 22
+0.92586	104.45068	66	Other places	Frasamediadotcom	Jalan Bakar Batu 9
+0.92587	104.46443	35	School	MIS RM	Tanjungpinang
+0.92588	104.44762	20	Restaurant	MR Blitz KM10	Jalan Desa Pinang Kencana 10
+0.92588	104.44762	48	Sport	Sepatu Olahraga Lengkap 2026	Jalan Bakar Batu 10
+0.92588	104.44900	34	Cafe	Warkop Aman	Jalan Potong Lembu
+0.92591	104.46488	47	Shop	Toko Ada	Jl. Sultan Machmud No.34, RT.1 rw6
+0.92593	104.44791	13	Hospital	Klinik Gigi Dr.irzani	Tanjungpinang
+0.92594	104.43833	14	Hotel	Sadaap Hotel & Restaurant	Jl. Hang Tuah no.17
+0.92594	104.43833	14	Restaurant	The MANABU	Jl. Hang Tuah No. 17
+0.92594	104.44592	43	Government office	Ptsp Kemenag Tanjungpinang	Jalan Kamboja 24
+0.92594	104.44785	37	Restaurant	Dapurmadel Debirra	taman batu 10 , atas nama risol 1.000 dapur Madel Debirra
+0.92595	104.44994	14	Market	Toko Susu	Jl. Bakar Batu No. 71 b
+0.92595	104.45025	21	Mosque	Surau AL-FURQAN	Jl. Bakar Batu No.75
+0.92599	104.44765	44	Other places	Praktek dr. L. Dwi Hartadi	Jl. Bakar Batu No.9
+0.92602	104.44756	8	Pharmacy	CV Garuda Farma	Jl. Bakar Batu No.1
+0.92604	104.44866	0	Hotel	Paradise Hotel	Bukit Bestari, Jl. Potong Lembu No.58 B
+0.92604	104.45135	44	Restaurant	Vip	Jalan Bakar Batu 27
+0.92605	104.44769	26	Shop	TOKO LINA	bintancenter mall, batu 9
+0.92606	104.44958	71	Other places	Bintan Taxi Private Service	Jl. Potong Lembu No.82
+0.92606	104.45087	29	Other places	Kantor Telkom	Jl. Bakar Batu No.11
+0.92607	104.44121	3	Hospital	RSAL Dr. Midiyato Suratani	Jl. Ciptadi No.1, Tanjungpinang Kota, Kec. Tj. Pinang Kota
+0.92608	104.44682	24	Shop	New Sun Florist	Jalan Bakar Batu 29
+0.92608	104.44753	18	Pharmacy	Apotik Garuda	Jalan Bakar Batu 11
+0.92608	104.45078	43	Restaurant	Morning Bakery	Jalan Bakar Batu 8
+0.92612	104.45158	42	Beauty and barber	Zaroo Salon	Jl. Bakar Batu
+0.92615	104.44169	29	Pharmacy	Apotek Rsal	Jl. Sudirman
+0.92618	104.44109	51	Other places	Poliklinik Specialis	Jalan Ciptadi 1
+0.92618	104.45189	15	Restaurant	RM. Mamak Den	Jl. Gudang Minyak No.126
+0.92621	104.45124	43	School	SDN No 004 Tanjungpinang Barat	Jl. Bakar Batu No.47a
+0.92625	104.44698	36	Cafe	Kedai Kopi Susan	Jl. Bakar Batu
+0.92628	104.44688	57	Other places	Kantor Konsultan Pajak Thony	Jl. Bakar Batu No.56
+0.92629	104.44113	11	Hospital	Rumah Sakit Tni Angkatan Laut Tg Pinang	Jalam Sm Amin 1
+0.92630	104.44698	14	Shop	Sun florist Tg. Pinang	Jalan Bakar Batu 60
+0.92630	104.45081	26	Cafe	Kedai Kopi Santy	Jl. Bakar Batu
+0.92631	104.45090	60	Other places	Ez's Interior Design	Jl. Bakar Batu No.28D
+0.92634	104.44847	67	Other places	Info Toyota Tanjungpinang	Jalan daeng celak
+0.92634	104.45121	3	Shop	Silikon Komputer	SDN No 004 Tanjungpinang Barat, Jl. Bakar Batu No.26
+0.92635	104.44739	27	Cafe	Cafe Amben	Jalan bakar batu
+0.92636	104.44705	14	Government office	Kua Kec. Tanjung Pinang Barat	Tanjungpinang
+0.92644	104.43880	41	Hotel	Mess TNI AL Samadikun	Jl. Sultan Abdul Rahman
+0.92644	104.44680	28	Government office	Kantor Lurah Kemboja	Jalan Bakar Batu No.76, Tanjungpinang Barat
+0.92652	104.46649	5	Beauty and barber	Mastok Raletsia	Jl. Sultan Mahmud No.48
+0.92653	104.44689	45	Other places	Kantor KUA Tanjungpinang Barat	Jl. Bakar Batu No.11
+0.92658	104.44747	5	Cafe	Mea Cake Decor	Jl. Tambak No.17
+0.92660	104.44887	4	Cafe	Heng Long Bak Kut Teh	Jl. Potong Lembu No.28A
+0.92662	104.45232	14	Hotel	Shangrila Hotel	Jl. Gudang Minyak
+0.92664	104.45243	1	Hotel	Alltrue Hotel	Jl. Gudang Minyak No.133
+0.92664	104.45263	39	Other places	True Colours Lounge & KTV	124 Jalan Gudang Minyak
+0.92665	104.44701	22	Shop	Mazel Tanjungpinang	Jalan Tambak 33
+0.92666	104.49680	40	Other places	PT. Taspen Kantor Cab. Tanjungpinang	Ir Sutami
+0.92667	104.44791	23	Restaurant	Selera Malam	Bank Sampah Amad Potong Lembu, Jalan Tambak 92
+0.92669	104.43839	23	Restaurant	Cisangkuytanjungpinang	Jalan Agus Salim 12
+0.92669	104.43839	52	Other places	Polsek KKP Tanjungpinang	Tanjungpinang
+0.92671	104.44251	46	Hospital	Rsud Kota Tanjungpinang Ruang Anyelir & Flamboyan	Jl. Sudirman No.795
+0.92671	104.44669	34	Other places	PT PLN UP3 Tanjungpinang	Jl. Bakar Batu Kamboja No.55
+0.92676	104.41835	25	Government office	Gedung Tengku Bilik	Tanjungpinang
+0.92676	104.44079	39	Other places	Nicu Rumkital Dr.Midiyato Suratani	Jl. Ciptadi No.1
+0.92676	104.49673	41	Other places	Syila Wuling Tanjung Pinang	Tanjungpinang
+0.92677	104.44520	9	Government office	BPDAS Sei Jang Duriangkang	Jalan Kamboja 14
+0.92679	104.44244	52	Other places	Bibit Lele Tanjungpinang farm	Jl. Diponegoro komp keuangan
+0.92683	104.44427	4	Bank	Bca Kcu Tanjung Pinang	Jl. Sunaryo
+0.92684	104.43850	25	Park	Taman Gurindam	Jl. Hang Tuah
+0.92686	104.44170	7	Government office	Direktorat Jenderal Pajak	Jalan Memet 1
+0.92686	104.44864	27	Pharmacy	Apotek Citra	Jl. Potong Lembu No.35
+0.92687	104.44540	33	Other places	Aloha	Jalan Bakar Batu 102C
+0.92690	104.44422	91	ATM	ATM Bank BCA	Jl. Temiang No.27-29
+0.92692	104.44202	1	Government office	KPP Pratama	Jl. Diponegoro No.14
+0.92692	104.47108	30	Government office	Kantor Lurah Kampung Bulang	Tanjungpinang
+0.92694	104.42322	31	Other places	SMP Negeri 9 Tanjung Pinang	Jl. Pendidikan No.1
+0.92694	104.49583	43	Travel	Bintan BBS	Jl. Daeng Celak, Air Raja, Kec. Tanjungpinang Tim., Kota Tan
+0.92696	104.44413	16	Church	SD Swasta Katolik	Jl. Diponegoro No.741
+0.92697	104.44756	32	Sport	WTFC	Kemboja Tanjungpinang Bar
+0.92697	104.44872	9	Cafe	Kedai Kopi Gampang Ingat	Jl. Bakar Batu No.11
+0.92701	104.44698	38	Shop	Sega 88 Perlengkapan Play Station	Jl. Tambak
+0.92702	104.44270	35	Cafe	Kadai Bujang	Jl. Diponegoro
+0.92703	104.44610	4	Restaurant	RM Putri Minang	Jl. Bakar Batu No.173
+0.92703	104.44835	20	Church	Soka Gakkai	Jl. Potong Lembu No.1a
+0.92704	104.43853	33	Cafe	Sekre MRC.TPI / MRC Cafe	Jl. Hang Tuah
+0.92704	104.44580	36	Other places	SD Swasta Kristen Sion No. 017	Jl. Bakar Batu No.20
+0.92707	104.44659	39	Other places	Praktek Dr.Anawati	Jalan Mawar No.36
+0.92708	104.44892	24	Mosque	Masjid Al Muhajirin	No Jl. Bakar Batu No.11
+0.92708	104.44923	10	Government office	Layanan Pengaduan PLN Tanjungpinang	Jalan Bakar Batu
+0.92709	104.44882	3	Restaurant	Mie Goreng Kulub	Jalan Potong Lembu
+0.92711	104.45316	20	Hotel	Hotel Pinang Marina	Tanjungpinang
+0.92712	104.44379	17	School	TK Santa Bernadeth	Jl. Diponegoro No.741
+0.92712	104.44569	2	Church	Geprin Sion	Jl. Bakar Batu No.20
+0.92712	104.44912	39	Place of worship	天保佛堂	Jalan Hang Lekir Km 10
+0.92713	104.41479	40	Other places	Balai Adat Melayu	Pulau Penyengat
+0.92714	104.45203	32	Restaurant	Waroeng Mie Nyemek	Jl. Gudang Minyak No.133
+0.92718	104.44713	20	School	Super Kids	Jl. Tambak
+0.92718	104.44890	30	Restaurant	Tomo Ramen	Jalan Potong Lembu 53
+0.92720	104.41470	22	Government office	Pemerintah Kota Tanjungpinang	Jl. Raya Sebauk - Senggarang
+0.92720	104.41470	39	Other places	TK Maitreyawira Bintan Center	Jl.Terminal Sei Carang
+0.92720	104.44663	55	Other places	Drh Vira Marlina Pet's Station Vet Care	Jl. Tambak No.130
+0.92721	104.44585	8	Clinic	Dr.Ayunanto	Jalan Bakar Batu
+0.92721	104.44637	15	Hotel	Bakar Bakar Tambak	Jalan Tambak
+0.92723	104.44354	34	Church	Gereja Katholik	Jalan P Dipenogoro 12
+0.92724	104.44810	29	Cafe	Kedai Kopi Zappel	Jalan lorong banjar No.31
+0.92724	104.49597	17	Car and motorbike	MasNur CHERY BATAM	Komplek Inti Batam 7
+0.92726	104.43862	10	Cafe	Dcorner	Tanjungpinang
+0.92726	104.44350	33	Bank	cu jembatan kasih	Jl. Diponegoro No.737
+0.92726	104.49605	0	Car and motorbike	Agung Toyota Tanjung Pinang	JL. Daeng Celak Km 8 Sei Carang Air Raja
+0.92727	104.44549	25	Restaurant	Sweets	Jalan Bakar Batu, Tanjungpinang, Kepulauan Riau, Indonesia
+0.92728	104.44539	19	Restaurant	Dapoer Kita Tanjung Pinang	Jalan Bakar Batu
+0.92729	104.44656	36	Minimarket	Pinisi	Jalan Tambak, Tanjungpinang, Kepulauan Riau, Indonesia
+0.92730	104.44568	27	Shop	Vape Zone	Jl. Bakar Batu No.103
+0.92733	104.44861	17	Cafe	Kedai Kopi Modern	Jl. Potong Lembu
+0.92737	104.44553	27	Cafe	Kedai Kopi Gembira	Jl. Bakar Batu
+0.92738	104.44661	34	Restaurant	RM pondok seafood ibu Rohana	Jl. Tambak sebrang, RT.001/RW.001
+0.92739	104.44555	2	Restaurant	Sweet Resto	Jl. Bakar Batu No.102 C
+0.92739	104.44891	14	Restaurant	Akau Potong Lembu (PSP Street Food)	Jl. Potong Lembu
+0.92741	104.44659	38	Cafe	Awang Coffee House	Jl. Tambak
+0.92742	104.44549	30	Restaurant	Bakso Solo	Jl. Bakar Batu
+0.92744	104.44126	47	Restaurant	Kedai Yang Mana	Jalan Diponegoro seberang RRI lama, Tanjungpinang, Kepulauan
+0.92746	104.44691	28	Restaurant	Home-Made Cakes & Foods	Jalan Bakar Batu 102C
+0.92747	104.44630	42	Shop	uniQue factOry	Jalan Tambak 120
+0.92747	104.44926	38	Place of worship	Cetya Karya Maitreya	Jl. Potong Lembu
+0.92748	104.45259	42	Car and motorbike	Trendy Carwash	Jalan Gudang Minyak
+0.92749	104.44557	42	Beauty and barber	Zaroo Salon	Jl. Bakar Batu
+0.92750	104.44170	26	School	Paud Adelaide	Jl. Diponegoro No.9
+0.92750	104.44503	23	Shop	Natural Life Aquascpe	Jalan Bakar Batu 12a
+0.92751	104.44957	21	Restaurant	Soup Ikan Atek	Jalan Ir Sutami 4
+0.92752	104.44445	11	Restaurant	Chililio	Jl. Diponegoro No.1
+0.92752	104.44508	14	Pharmacy	Apotek Merdeka	Jl. Bakar Batu
+0.92752	104.45252	20	Restaurant	Rimba Garden	Jl. Gudang Minyak No.133
+0.92753	104.44498	15	Bank	Bank BTPN	Jalan Bakar Batu 2
+0.92754	104.44087	6	Church	Gereja Katolik Hati Santa Maria Yang Tak Bernoda	Jl. Diponegoro No.12
+0.92754	104.44894	19	Cafe	Kedai Kopi Pinang Rezeki	Jl. Potong Lembu No.67B
+0.92756	104.44339	23	Bank	Bank Permata Pos Tanjung Pinang	Jalan Pos 17 dan 17
+0.92758	104.42184	49	Other places	Makam Raja Ali Haji	Pulau Penyengat, Tanjungpinang, Kepulauan Riau, Indonesia
+0.92758	104.44470	56	Other places	Teh Taiwan Bintan 2 100 Persen	Jl. Diponegoro No.1E
+0.92759	104.44243	16	Mosque	Masjid Zul Firdaus	Bintan Centre
+0.92759	104.44593	17	Government office	KUA Tg.Pinang Timur	Tanjungpinang
+0.92760	104.44903	16	Restaurant	Potong Lembu Food Court	jln.potong lembu (akau potong lemb
+0.92760	104.44904	27	Restaurant	Rimba Garden Tpi	Rimba Garden Tanjungpinang
+0.92760	104.44904	46	Other places	ICI Regional Tanjungpinang	Sekretariat : Anjung Cahaya, Tepi Laut
+0.92760	104.44904	54	Other places	Praktek Anawati	Jalan Mawar 36
+0.92760	104.44907	47	Cafe	CendolAbi	Jalan Potong Lembu
+0.92760	104.44931	10	Shop	PSP (pasir putih) Tanjung Pinang	Tanjungpinang
+0.92761	104.44350	38	Other places	Kelurahan Tanjungpinang KOTA	Jalan Masjid 5
+0.92761	104.44932	33	Other places	Toko : Hasan Com	HASAN COM, Jl. Potong Lembu, Kemboja, Tanjungpinang Bar., Ko
+0.92762	104.43844	16	Government office	Laman Bunda Tanjungpinang	Gedung Gonggong
+0.92762	104.44518	6	Restaurant	Kitchy Ricebox and Foodbar	Jl. Bakar Batu No.88F
+0.92762	104.44922	33	Cafe	Kedai kopi ALI	Jl. Potong Lembu No.98
+0.92764	104.44480	6	Bank	BPR Dana Nusantara Cabang Tanjungpinang	Jl. Diponegoro No.1f
+0.92767	104.44849	20	Shop	Axlites Teleshop	Jl. Potong Lembu No.122
+0.92768	104.44397	31	School	SMP Yapendik	Jl. Gereja No.1
+0.92768	104.44630	31	Other places	Maju electronic Tpi	Jalan Temiang
+0.92772	104.42145	49	Other places	Makam Pahlawan Nasional Raja Ali Haji	Jl. Pendidikan
+0.92772	104.44626	24	Restaurant	Warung Soto Medan	Jalan Tambak 115
+0.92772	104.44763	34	Beauty and barber	Wei Salon	jl.potong lembu
+0.92773	104.44939	34	Restaurant	Alberki	Jl. Potong Lembu No.10
+0.92774	104.43874	1	Restaurant	Rumah Makan Sederhana	Jl. Hang Tuah Raya No.11
+0.92775	104.44955	30	Cafe	Kedai Kopi Jong Kie	Jl. Potong Lembu No.12-14
+0.92775	104.44990	31	Cafe	Kedai Kopi Indah Potong Lembu	Jl. Potong Lembu No.19
+0.92778	104.44891	25	Restaurant	Sop Ikan Akuang	Jl. Potong Lembu No.12A
+0.92778	104.44910	29	Cafe	Kedai Kopi Panorama	Jl. Potong Lembu
+0.92783	104.45299	39	Other places	FABRICA	Jl. Gudang Minyak
+0.92784	104.44468	0	Restaurant	Pizza Hut	Jalan Ketapang 123
+0.92784	104.45258	6	Restaurant	Chicken Partner	Jl. Gudang Minyak No.133
+0.92786	104.44128	3	Government office	KPPN Tanjungpinang	Jalan Diponegoro 14
+0.92787	104.44292	3	Mosque	Great Mosque of Al-Hikmah	Jl. Mesjid
+0.92791	104.44585	15	Mosque	Surau Al Jannah	Kampung Jl. Tambak
+0.92791	104.44932	21	Government office	Kantor BUMD Kota Tanjungpinang	Tanjungpinang
+0.92791	104.44936	25	Restaurant	Pasar Inpres Potong Lembu	Jalan Potong Lembu, Tanjungpinang
+0.92793	104.44121	15	Government office	Rumah Dinas Gubernur KEPRI	Tanjungpinang
+0.92797	104.44463	1	Shop	Dual Comm	Depan Pizzahut, Jl. Ketapang No.3
+0.92798	104.44292	14	Mosque	Mesjid Raya Al Hikmah	Jl. Masjid No. 1
+0.92803	104.44213	7	Shop	Citra Abadi Jaya	Jalan Letjen M T Haryono 1
+0.92804	104.44566	7	Cafe	WWW Boba Tea	Jl. Tambak No.93
+0.92804	104.44577	16	Shop	Come and Buy Phone Shop	Jl. Tambak
+0.92807	104.45100	40	Other places	Jln.teladan,g.g Gurindam IV	Tanjungpinang
+0.92808	104.44459	6	Restaurant	Wonderful Taste Cafe	Jl. Ketapang No.2
+0.92816	104.44550	41	Shop	Intelcom	No.92, 29112, Jl. Tambak
+0.92821	104.44447	3	Bank	Bank KB Bukopin KCU Tanjung Pinang	Jl. Ketapang No.609 I,J,K
+0.92824	104.44205	27	Restaurant	Ayam Gepuk Pak Gembus	Jalan Bintan 49
+0.92825	104.44441	2	Shop	Toko Infotech Computer	Sebelah Bank Bukopin, Jl. Ketapang No.51H
+0.92827	104.44519	32	Other places	Pet's Station	Jalan Tambak 69
+0.92828	104.44540	9	Car and motorbike	Agung Sentra Automotive	Jalan Ketapang 4
+0.92829	104.44360	36	School	Dilijen English Course	dekat KFC Kacapuri, Jl. Yusuf Kahar Gedung SD Mustika Bintan
+0.92829	104.44446	4	Shop	Mango Boutique Jl. Ketapang Samping Bank Bukopin Tanjungpinang	Tanjungpinang
+0.92830	104.44530	10	Attraction	Museum kota tanjungpinang	Jalan Ketapang 4
+0.92831	104.44507	26	Cafe	Yong Tahu Tempo Doloe	Jl. Mawar
+0.92832	104.43898	8	Cafe	Bacan Corner	Jl. Hang Tuah
+0.92833	104.41962	39	Other places	Teh Tarik Abu	Jl. Manunggal 3, Pulau Penyengat
+0.92837	104.44171	4	Hotel	Hotel Sampurna Inn	Jl. Yusuf Kahar No.4
+0.92837	104.44345	7	School	KB & TK Mustika	Jl. Yusuf Kahar No.1
+0.92838	104.44318	30	School	SMP Swasta Bintan	Jl. Yusuf Kahar
+0.92838	104.44426	58	Other places	DNA KTV	Jl. Ketapang
+0.92838	104.44431	45	Shop	Baby House	Jl. Ketapang
+0.92841	104.42056	12	Hotel	Hotel O Penginapan Sulthan Penyengat Syariah	Tanjung Pinang, Riau Islands, Indonesia, Tanjung Pinang
+0.92845	104.43913	9	Cafe	MyCoffee22 Twenty Two	Jalan Hang Tuah 7
+0.92846	104.44559	36	Place of worship	Cetiya Ksitigharba	Tanjungpinang
+0.92846	104.45303	27	Restaurant	Crepes Crispy Rimba	Jl.Rimba Jaya
+0.92851	104.44189	49	Other places	TAFA Sumber Rezeki	Jalan Bintan 4
+0.92852	104.44338	20	School	SD Swasta Bintan	Tanjungpinang Kota Tanjungpinang City
+0.92853	104.43910	32	Cafe	Kedai kopi AW	Jl. Hang Tuah
+0.92854	104.44503	24	School	TK Mawar TPI	Jl. Mawar
+0.92857	104.44412	7	Pharmacy	Apotik Mawar	Jl. Ketapang No.45
+0.92858	104.45318	57	Other places	Burgerimba	Tanjungpinang
+0.92859	104.45308	6	Cafe	Rimba	Jl. Gudang Minyak
+0.92864	104.44217	64	Other places	EnglishClinic Consultant PesisirKepri	Jalan Bintan 37
+0.92866	104.44366	8	Church	Gereja GPIB Bethel Tanjung Pinang	Jalan Gereja 1
+0.92867	104.44415	6	Bank	Bank Danamon Ketapang Tanjung Pinang	Jl. Ketapang No.49
+0.92871	104.44205	1	Hotel	Hotel Surya	Jl. Bintan No.53
+0.92871	104.44328	1	Restaurant	KFC Kaca Puri Tanjung Pinang	Jl. Teuku Umar No.88
+0.92874	104.44165	3	Pharmacy	Kimia Farma	Jalan Bintan 656-658
+0.92876	104.44196	24	School	Manajemen Sumberdaya Perairan FIKP UMRAH	Jln. Politeknik, Senggarang
+0.92876	104.44196	28	Restaurant	Gerai Kak Long	Gerai Kak Long
+0.92880	104.44074	49	Other places	Pengadilan Hubungan Industrial Tanjung Pinang	Jalam Sm Amin 1
+0.92880	104.44197	0	Hotel	Nite & Day Laguna Bintan	Jl. Bintan No.59
+0.92880	104.45304	65	Beauty and barber	Nail Art Rimba Jaya	Tanjungpinang
+0.92883	104.41781	39	Other places	Makam Raja Abdurrahman	Pulau Penyengat
+0.92883	104.44000	13	Government office	Gedung Daerah Tanjung Pinang	Jl. Hang Tuah No.1
+0.92883	104.45296	0	Restaurant	Tomo Japanese Restaurant	Jl. Gudang Minyak No.133
+0.92886	104.44460	33	Other places	SBP Tanjungpinang	Jalan Mawar 9
+0.92887	104.44320	31	Cafe	Bandrek Stmj	Jl. Teuku Umar
+0.92887	104.44321	55	Other places	Kantor Notaris & PPAT Fadril Usman	Tanjungpinang
+0.92893	104.44312	15	Mosque	Masjid Agung Alhikmah Kota Tanjungpinang	Jalan Masjid 1
+0.92894	104.44337	33	Shop	Toko Dewi Cipta	Jalan Teratai
+0.92896	104.43980	16	Government office	Gedung Daerah Provinsi Kepri	Tanjungpinang
+0.92896	104.44202	39	Beauty and barber	Martha Tilaar Salon & Spa	Jalan Teuku Umar
+0.92899	104.44166	30	Hotel	Wisma Transit	Jl. Bintan No.54
+0.92900	104.42072	5	Government office	Kelurahan Penyengat	Jalan Nangka III 7
+0.92900	104.44401	4	Restaurant	Hanly Cafe	Jalan Ketapang
+0.92904	104.44409	1	Government office	Bintan Inti Sukses	Jalan Ketapang 4
+0.92904	104.45358	23	Restaurant	Ikan Bakar Anguang	rimba foodcoard
+0.92907	104.43987	24	Government office	Gedung Daerah Provinsi Kepulauan Riau	Jalan S.M. Amin 1
+0.92908	104.44170	54	Other places	Bintan Industrial Estate	jalan tanjung Unnamed Road, Tlk. Lobam, Kec. Seri Kuala Loba
+0.92908	104.44170	68	Other places	Deplafon Tanjungpinang	Jalan Bintan 7
+0.92908	104.44170	71	Other places	Dealer Motor Honda Tanjungpinang - Algi	Jalan Kampung Simpangan 14
+0.92908	104.44320	15	Bank	BRI Tanjungpinang	KCU Tanjungpinang
+0.92909	104.44159	8	Restaurant	Zaman Tukang Roti	Jalan Bintan Tanjungpinang
+0.92909	104.46795	37	Restaurant	Pondok Lapana	Tanjung Unggat Ujung
+0.92911	104.44284	3	Shop	Book Store Lotus	Bestari Mall, Jl. Teuku Umar Blok A No. 7-9
+0.92911	104.44308	64	ATM	ATM - KC Tanjung Pinang	KC Tanjungpinang
+0.92913	104.44180	28	Restaurant	Di kijang kota Tanjung Pinang	jalan Kelong kecamatan Bintan Pesisir
+0.92913	104.44180	66	Other places	Icha Sapta Property	Kota Tanjungpinang dan Bintan
+0.92913	104.44318	34	Restaurant	Lumino and Leaf	Jalan Teuku Umar
+0.92913	104.44651	54	Car and motorbike	Wijaya Honda	Tanjungpinang
+0.92913	104.46645	28	Restaurant	Komunitas Istana Hinggap Kopi Sekanak	Jalan Sultan Mahmud 11
+0.92914	104.44391	42	Restaurant	Kelapa Hijau	Jalan Ketapang
+0.92917	104.44192	51	Other places	M. Indra Kelana & Associates	Jalan Bintan 25
+0.92919	104.44544	66	Other places	Bintan Transportation	Jl. Mawar
+0.92920	104.44263	2	Shop	Bestari MALL Tanjungpinang	JALAN TEUKU UMAR
+0.92922	104.44444	14	Shop	Pasar Swalayan Harmony	Jl. Mawar
+0.92924	104.43930	38	Cafe	Container Coffee Zona Nyaman	Jl. Hang Tuah Kawasan Taman Kota Ocean Corner Tepi Laut (Dep
+0.92924	104.44373	19	Sport	Teladan Basketball Court	Jl. Ketapang
+0.92929	104.44275	18	Place of worship	Buddhayana Centre	29111, Jl. Teuku Umar
+0.92930	104.44147	32	School	Ilmu Al-Qur'an dan Tafsir STAIN SAR Kepri	Jl. Lintas Barat KM. 19,5 Toapaya Kab. Bintan Prov. Kepri
+0.92935	104.44147	51	Other places	M. Indra Kelana & Associates	Jalan Bintan 25
+0.92937	104.44456	63	Beauty and barber	perfect10	Jalan Mawar 36
+0.92939	104.41737	53	Other places	Benteng Bukit Kursi	Tanjungpinang
+0.92939	104.44392	14	Attraction	Museum Sultan Sulaiman Badrul Alamsyah	Jl. Ketapang no.2
+0.92939	104.45348	34	Sport	Simba Futsal	Jalan Gudang Minyak
+0.92942	104.44141	52	Other places	Pt.Bintan Eka Utama	Tanjungpinang
+0.92942	104.44268	39	Other places	小酒家 Xiao Jiu Jia	Jalan Teuku Umar
+0.92942	104.44395	19	Travel	Sop Tulang. Dan Sop Ayam Kedai Kopi 178	km 16 tg uban
+0.92942	104.46709	24	Mosque	Masjid Al-Ghofur	Tanjungpinang
+0.92948	104.44408	6	Restaurant	Takadeli Tanjung Pinang	Jalan Ketapang 1
+0.92949	104.44156	37	Other places	Jalan Bintan,tanjungpinang	Jalan Bintan
+0.92949	104.44289	4	Restaurant	Isana Supermarket	Tanjungpinang
+0.92951	104.44260	7	Bank	BNI Tanjung Pinang	Jl. Teuku Umar
+0.92952	104.44232	9	Bank	Bank riaukepro	Jalan Teuku Umar
+0.92954	104.42081	1	Mosque	Mesjid Raya Sultan Riau	Pulau Penyengat
+0.92954	104.42092	4	Attraction	Makam Raja Hamida - engku Putri	Palau Penyengat
+0.92954	104.44132	43	Travel	Pratama Tour & Travel	Jalan Dompak 2
+0.92954	104.44143	22	Restaurant	Riuh Chicken	jalan handjoyo putro KM 8
+0.92954	104.44379	35	Other places	SD Negeri 003 Tanjungpinang Kota	Jl. Ketapang No. 05 Tanjungpinang Kota - Kota Tanjungpinang
+0.92956	104.43948	29	Restaurant	Ocean Corner	Jalan Hang Tuah
+0.92956	104.44467	53	Other places	Dr. Hardianto	Jl. Gambir
+0.92959	104.44050	39	Car and motorbike	Carwhoosh	Tanjungpinang
+0.92959	104.44271	19	Beauty and barber	Green Beauty Clinique	Jalan Bintan 4
+0.92960	104.44054	35	Car and motorbike	OTO Shine	Jl. Merdeka No.1
+0.92960	104.44264	14	Bank	BNI	Jl. Teuku Umar No. 630
+0.92961	104.44122	18	Shop	Bjb / Fjb Tanjung Pinang Batam Kepri	Jalan Handjoyo Putro Sh 3
+0.92961	104.44130	30	Other places	MobilKu WOMFinance	Bri Kcp Bintan Center, Jalan DI Panjaitan 9
+0.92961	104.44130	53	Travel	Zulindo D'La Vonex's	Jalan D I Panjaitan km.9
+0.92965	104.44147	12	Restaurant	Mi LendiR jl Bintan	Jalan Bintan 13
+0.92965	104.44148	36	Cafe	Aneka Ria	Jl. Bintan
+0.92966	104.44167	70	Other places	Kita Digital	Jalan Bintan km.16
+0.92969	104.42727	5	Government office	Kelurahan Penyengat	Jalan Nangka III 7
+0.92970	104.44297	30	Other places	Western Union - Bri Kc Tanjung Pinang	Jl Teuku Umar No 29 Tanjung Pinang, Cli No Pem Septi 0319202
+0.92973	104.43987	31	Other places	Tugu Proklamasi Riau	Jalan S.M. Amin
+0.92973	104.48195	14	Bank	BPR Duta Kepri	Jl. Kemboja no. 21
+0.92976	104.44041	2	Bank	Panin Bank	Jalan Merdeka 1
+0.92976	104.44049	26	Bank	Bank Mega	Jl. Merdeka No.1
+0.92979	104.43987	42	Travel	Gurun Pasir Bintan	Tanjungpinang
+0.92979	104.44045	0	Bank	BPR Dana Bintan Sejahtera	Jl. Merdeka No.5
+0.92979	104.49241	42	Car and motorbike	Toyota Tanjung Pinang	JL. Jendral Sudirman
+0.92984	104.44098	1	Hotel	Hotel Furia	Jalan Merdeka 6
+0.92984	104.44150	54	Other places	Justmine Beauty Clinic Kepri	Jalan Bintan 10
+0.92985	104.44498	41	Shop	Toko Indaco	Jl. Gambir
+0.92986	104.42062	57	Other places	Benteng Bukit Kursi	Tanjungpinang
+0.92988	104.44090	11	Restaurant	Marion Cake and Bakery	Jalan Merdeka 6
+0.92992	104.44116	2	Bank	Maybank KC Tanjung Pinang	Jl. Merdeka No.6F-G
+0.92993	104.44026	9	Government office	Bea Cukai Tanjungpinang	Jalam Sm Amin 1
+0.92994	104.44281	4	Bank	Mandiri Unit Mikro	Jl. Teuku Umar No.23
+0.92994	104.44373	69	Other places	Sinar Luas	Jl. Ketapang
+0.92996	104.44540	15	Cafe	Kedai Kopi Akaw Pelantar 3 Tanjungpinang Kepri	Jalan Pelantar I 20
+0.92997	104.44288	50	Other places	Haratua Tambunan	Jalan Teuku Umar 23
+0.92998	104.44086	54	Travel	PT Master Asia Shipping	Tanjungpinang
+0.92999	104.44031	17	Hotel	Hotel Gunung Bintan Jaya	Jl. Sultan Mahmud Amin No. 38
+0.92999	104.44277	20	Government office	kota tanjungpinang	Pl.Bentan
+0.92999	104.44434	21	Church	Gsja Kidung Agung	Jalan Gambir Tanjungpinang
+0.93000	104.41956	57	Other places	Gudang Mesiu	Penyengat Tanjungpinang Kota
+0.93000	104.43992	32	Other places	Gedung Gonggong Kota Tanjungpinang	Tanjung Pinang
+0.93000	104.43992	46	Other places	Aneka Jajanan Bakar & Goreng	Tanjung Pinang, Km.8 Raja Haji Fisabillilah
+0.93000	104.43992	9	Government office	Dinas Sosial Kab. Bintan	Bandar seri bentan
+0.93000	104.47115	2	Restaurant	Pondok Makan Sarbana	Jl. Sultan Sulaiman
+0.93001	104.44264	28	Restaurant	street teuku umar market	Tanjungpinang
+0.93005	104.44471	13	Hotel	Hotel Mutiara	Jl. Gambir
+0.93010	104.44450	28	Restaurant	RM. Pak Sidin	Kawal
+0.93012	104.44075	3	Government office	Kantor Dinas Pariwisata dan Kebudayaan Kota Tanjungpinang	Jl. Merdeka No.5
+0.93013	104.44466	16	Government office	Perbasi Kota Tanjungpinang	km 14
+0.93014	104.44388	57	Other places	Aslimotor Temiang	Jalan Temiang 18
+0.93015	104.44017	18	Government office	KPPBC Type Madya B Tanjungpinang	Jl. S. M. Amin No. 11
+0.93016	104.44128	39	Market	Tanjungpinang NIGHT Market	Jl. Merdeka
+0.93016	104.44263	26	Car and motorbike	Focal Audio	Jalan Kamboja 6
+0.93016	104.44265	13	Bank	Bank Riau Kepri Cabang Tanjung Pinang	Jl. Teuku Umar No.21
+0.93018	104.44157	31	Other places	Tashi Delek Foot Bath	Jl. Merdeka No.26
+0.93018	104.44157	7	Restaurant	Yang's Braised Chicken Rice	Jl. Merdeka No.26
+0.93019	104.44127	2	Bank	CIMB Niaga	Jl. Merdeka No.11
+0.93021	104.44256	20	Sport	PSHT Tanjungpinang	Jl. Merpati Gg. Murai Kp. Sido Jadi RT/RW 01/09 Kel. Batu IX
+0.93021	104.44256	46	Hotel	perumahan subsidi tanjungpinang ID	tanjungpinang & bintan
+0.93021	104.44402	32	Restaurant	Kedai Kopi Kopitiam	Jl. Temiang No.15
+0.93023	104.44132	32	Other places	Hai Li Money Changer	Jl. Merdeka No.13
+0.93024	104.44159	20	Cafe	Samanko Coffee Roasters 2	Ruko kuning depan raffles, Jl. Merdeka No.28
+0.93024	104.44212	34	Shop	Top Man	Jalan Teuku Umar
+0.93027	104.44412	32	Bank	Bca Kcp Lagoi	Jl. Temiang No.27
+0.93027	104.44446	40	Beauty and barber	Nina Salon	Jalan Plantar III
+0.93028	104.44252	4	Shop	Legend Com	Jl. Teuku Umar
+0.93030	104.44139	14	Shop	Toko Armani	Jl. Merdeka No. 13
+0.93030	104.49224	42	Other places	Jembatan Sei Carang	Jl. Raya Tj. Uban - Tj. Pinang
+0.93031	104.44143	46	Shop	Toko Rapi Jaya	Jl. Merdeka
+0.93036	104.44154	47	Shop	Toko Muliasin	Jl. Merdeka No.36
+0.93037	104.44199	54	Travel	Kepripunyecerite	Jalan Merdeka 44
+0.93038	104.44006	41	Other places	Kantor KSOP Kelas II Tanjungpinang	Tanjungpinang
+0.93039	104.44087	14	Cafe	Keko	Jalan Pos
+0.93039	104.44431	9	Shop	Toko Standard	Tanjungpinang Kota Tanjungpinang City
+0.93041	104.44370	14	Bank	BCA KCP Kas Temiang	Jl. Temiang 27, 29
+0.93041	104.44421	26	Other places	Toko mas cantik new	Jalan Gambir 17
+0.93043	104.43968	53	Other places	PT Pelindo I (Persero) Cabang Tanjungpinang	Depan Pelabuhan
+0.93045	104.43985	39	Other places	PT Pelabuhan Indonesia 1 (persero) Cab. Tanjungpinang	Tanjungpinang
+0.93045	104.44247	3	Shop	Surya Optical	Jl. Teuku Umar No.5
+0.93046	104.44199	14	Shop	Mini Market Super	Jl. Merdeka No. 60
+0.93047	104.49219	6	Car and motorbike	Jessietoyotatanjungpinang	JL. Daeng Celak, KM. 8, Kel. Air Raja, Kec. Tanjungpinang Ti
+0.93048	104.44016	12	Government office	Kantor Kesyahbandaran Dan Otoritas Pelabuhan Tanjungpinang	Jalam Sm Amin 1
+0.93049	104.44072	39	Other places	Majestic Branch Office	Jl. Pos
+0.93051	104.44003	15	Government office	Wisata Kota Tanjung Pinang	Jalan Merdeka
+0.93051	104.46706	36	Other places	Kangen Cappcin	Jl. Bandara (Ganet) Swalayan Indo Cemerlang
+0.93052	104.44366	39	School	SD Negeri 2	Jalan Mesjid raya
+0.93052	104.49219	68	Car and motorbike	Sandi Toyota	Jl Daeng Celak KM 8 (Belakang RSUP)
+0.93052	104.49219	70	Car and motorbike	Agung Toyota Tanjungpinang	JL. Daeng Celak Km 8 Sei Carang Air Raja
+0.93053	104.44370	8	Shop	Maju Radio & TV Service	Jalan Temiang 36
+0.93058	104.44213	26	Restaurant	Toko Super	Jl. Merdeka No.60
+0.93058	104.44221	41	Other places	Kota Tua Tanjung Pinang	Tanjungpinang
+0.93059	104.44392	5	School	Kampus STIE Galileo	Blok A 4-6, Komp. Graha Sulaiman, Lubuk Baja Kota
+0.93061	104.44335	20	Cafe	Kedai Kopi Pelantar Tiga	Jalan Pelantar 3
+0.93063	104.44363	43	Restaurant	Mie Ayam Budi Tanjungpinang	Jl. Temiang
+0.93067	104.44216	20	Cafe	Kedai Kopi Damai Baru	Jl. Merdeka No.53
+0.93067	104.44333	3	Place of worship	Vihara Bahtera Sasana	Jl. Merdeka No.102, RT./RW/RW.: 003/002
+0.93070	104.44224	14	Cafe	Roti'O	Jl. S. M. Amin No. 1
+0.93070	104.44224	14	Hotel	Gunung Bintan Jaya Hotel	Jl. S.M. Amin no.38
+0.93070	104.44224	14	Restaurant	Sei Enam Seafood Restaurant	Jl. Usman Harun no.31
+0.93070	104.44224	14	Shop	Baby House	Jl. Ketapang No. 609 E (Deretan Bank Bukopin)
+0.93070	104.44224	39	Other places	LJ Premium KTV	Jl. Pelantar 2
+0.93071	104.43974	18	Government office	KSOP Tanjungpinang	Jalam Sm Amin 1
+0.93072	104.43967	59	Other places	Badan SAR Nasional	Jalam Sm Amin 1
+0.93074	104.43974	21	Restaurant	Roti'O Coffee	Jalam Sm Amin 1
+0.93077	104.43992	31	Other places	Sri Bintan Pura Port	Tanjungpinang
+0.93079	104.44199	2	Shop	Toko Venus Revolution	Jl. Merdeka Lorong Hotel Wisata No.53C
+0.93080	104.44209	64	Travel	Indotama Setiawan. PT	Jalan Merdeka 51
+0.93080	104.44322	70	Other places	Polsubsektor Polsek Tanjungpinang Kota	Tanjungpinang
+0.93083	104.44087	14	Bank	Permata Bank	Jln. Pos No. 17-17A
+0.93083	104.44250	5	Shop	Toko Emas Batang Hari	Jl. Merdeka Lorong Sepatu No.69
+0.93084	104.44279	14	Cafe	bon bon	Jalan Merdeka
+0.93084	104.44331	39	Sport	Mitsubishi Motor	Jl. Merdeka No.92
+0.93085	104.44014	73	Other places	Mr.Aweek Digital	Jln Tepilaut, Pelabuhan Sri Bintan Pura
+0.93085	104.44415	43	Beauty and barber	Tanti Salon, Tanjungpinang	Jl. Bakar Batu
+0.93085	104.44461	36	Cafe	Kedai Kopi Hari Hari	Lorong Gambir 1 No.32
+0.93086	104.44245	3	Shop	Lorong Sepatu	Jl. Merdeka Lorong Sepatu No.69
+0.93088	104.44247	1	Shop	Toko Mas Sumbar Indah	Jl. Merdeka lorong sepatu No.4 No 69e
+0.93093	104.44139	45	Beauty and barber	Ayu Salon	Jl. Pos
+0.93094	104.43957	14	Government office	Kantor Kesehatan Pelabuhan Kelas II Tanjungpinang	South China
+0.93097	104.44193	6	Hotel	Hotel Wisata	Jl. Merdeka No.13
+0.93101	104.44147	67	Other places	Brabagus	Jalan Pos 68
+0.93102	104.44133	2	Bank	BPR Dana Mulia Sejahtera	Jl. Pos No.15
+0.93102	104.44277	33	Cafe	Kedai kopi sri menanti	Jl. Merdeka No.85
+0.93103	104.44300	49	Beauty and barber	R-Style Hair Studio	Jl. Merdeka No.91
+0.93104	104.44299	38	Shop	Toko Mickey Clubhouse	Jl. Merdeka No.95
+0.93105	104.44131	22	Shop	Toko Ocean Style	Jalan Pos 68
+0.93106	104.44360	22	Cafe	Kedai Kopi Sentral Baru	Jl. Gambir
+0.93107	104.44131	48	Shop	Dina Natalia PT	Jalan Pos 8
+0.93110	104.44273	8	Restaurant	Kedai Kopi Pagi Sore	Jl. Merdeka No.85
+0.93110	104.44391	12	Shop	Jl Gambir Pasar Tanjungpinang	Jl Gambir
+0.93115	104.44427	8	Restaurant	Toko Pasti Jaya	Lorong I Jl. Gambir No.26
+0.93118	104.44054	33	Hotel	Soto Kolong Hotel	Jalan Pos Gg. Wisata
+0.93122	104.44191	41	Shop	Toko Pink Ladies Tanjungpinang	Jl. Pos Lorong Hotel Wisata No.51H
+0.93125	104.44172	5	Shop	Matrix	Jalan Pos 68
+0.93126	104.44178	23	Shop	Sky Mobile ( Jual Hp & Acc )	Jalan Pos 68
+0.93133	104.43896	4	Government office	Pelabuhan Tanjung Pinang	Jl. POS
+0.93140	104.44166	14	Restaurant	Mie Pangsit 99	Jl. Pos (Bintan Indah Mall)
+0.93140	104.44373	4	Cafe	Kedai Kopi Bintan Indah 99	Tanjungpinang Kota Tanjungpinang City
+0.93155	104.44108	19	Restaurant	Mini Market Arena	Jalan Pos Komplek Bintan Indah Mal, Tanjungpinang, Kepulauan
+0.93155	104.44160	7	Shop	Bintan Indah Mall	Tanjungpinang Kota Tanjungpinang City
+0.93157	104.44440	10	Cafe	Kedai Kopi New Okinawa	JALAN LORONG GAMBIR.34, Jl. Ps. Baru No.1
+0.93159	104.44384	5	Restaurant	Pasar Baru I	Jl. Pasar Ikan
+0.93162	104.44061	2	Hotel	Melia Bintan Permai	Jalan Pos 25
+0.93162	104.44132	21	Shop	Isabella Bridal & MUA	Bintan indah mall, Jl. Pos Blok Bismo No.8
+0.93168	104.44136	41	Shop	Girl's	Bintan Indah Mall Lt 2
+0.93174	104.44157	33	Restaurant	RM. Panjang	Jalan Plantar 1 no.11
+0.93178	104.44244	16	Restaurant	Kedai Kopi BAIK	Jl. Temiang
+0.93180	104.44247	8	Hotel	Hotel Lesmina	Jl. Pasar Ikan No.29A
+0.93193	104.44277	38	Shop	Toko Jaya Mulia	Jalan Pasar Ikan 37
+0.93202	104.44372	36	Shop	Toko Budiman	Jl. Plantar II
+0.93203	104.44096	43	Sport	D'Bricks	3/F Bintan Indah Mall
+0.93212	104.44052	3	Restaurant	Rumah Makan Seafood Alim	Jalan Pelantar I 23
+0.93227	104.44042	1	Restaurant	RM. Alim	Jl. Pos No.6
+0.93228	104.44032	24	Shop	Zzostyle	Jalan Pelantar I 23
+0.93236	104.44444	10	Shop	Pasar Ikan Pelantar KUD	Jalan Pelantar KUD Pasar Baru, Tanjungpinang, Kepulauan Riau
+0.93244	104.44369	20	Restaurant	Murni Baru	Jl. Plantar II No.07
+0.93258	104.44135	63	Other places	Pelantar 1	Jalan Pelantar 1
+0.93263	104.44544	16	Cafe	Mrc Cafe, Anjung Cahaya Tanjungpinang	Tanjungpinang
+0.93267	104.44122	8	Hotel	Plantar 1 Tanjung Pinang Kpri	Tanjungpinang
+0.93313	104.44350	6	Minimarket	Toko Murni Baru	Jalan Plantar II 53
+0.93334	104.44501	17	Shop	Pasar Ikan Tanjung Pinang	Jalan Pelantar KUD Pasar Baru
+0.93364	104.44510	20	Restaurant	Pasar Baru II (Pasar Ikan KUD)	Tanjungpinang
+0.93420	104.44415	58	Other places	LJ Premium KTV	Jl. Plantar II
+0.93423	104.44416	6	Hotel	Hotel Laut Jaya	Jl. Plantar II No.98
+0.93626	104.49115	39	Other places	Lion Parcel - Daeng Celak	Jl.Daeng Celak
+0.93930	104.45527	14	Restaurant	Sei Ladi	Sungai ladi
+0.94099	104.44611	23	Cafe	Kedai Kopi Sederhana	RT.2/RW.01
+0.94402	104.43503	21	Place of worship	Sun Te Kong Temple	Tanjungpinang
+0.94423	104.43899	32	Cafe	Kedai Kopi Ana	Tanjungpinang
+0.94428	104.43523	5	Place of worship	Vihara Dharma Sasana	Jalan Pelantar Senggarang, TANJUNGPINANG, Indonesia
+0.94467	104.43560	17	Church	Gereja Katolik Santa Maria Goreti Senggarang	Tanjungpinang
+0.94470	104.43867	30	Cafe	Kedai Kopi Basket	Senggarang
+0.94594	104.49927	71	Other places	Umma Twin Family	Jalan Sei Timun
+0.94612	104.44360	34	School	SDN 005 Tanjungpinang KOTA	Tanjungpinang
+0.94769	104.47711	1	Restaurant	Golden Crab	Jembatan kedua, Jl. Daeng Celak
+0.94845	104.49629	35	Other places	Komando Resort Militer/033 Wira Pratama	Jl. Sei Timun, Senggarang Timur KM. 14
+0.94903	104.44639	6	Cafe	Lestari Coffee	Kampung Bugis
+0.94925	104.44749	14	School	SMP Negeri 11 Tanjungpinang	Jalan Abdul Rahim
+0.94970	104.49631	43	Other places	Makorem 033 Wira Pratama	Jalan Sei Timun Senggarang
+0.95333	104.47603	42	Car and motorbike	Bintan Anugrah Sejahtra	Jalan Brigjend Katamso 85
+0.95358	104.44279	16	Government office	BNN Kota Tanjungpinang	Tanjungpinang
+0.95495	104.47603	35	Car and motorbike	Bengkel Yamaha Asli Motor	Jalan Brigjen Katamso 5
+0.95529	104.48132	72	Other places	Koperasi Serba Usaha Bangun Jaya	Jalan Raja H Fisabilillah 7
+0.95533	104.48133	45	Bank	Koperasi Semangat Juang	Jalan St Machmud
+0.95534	104.48133	44	Bank	Koperasi Guru SD Kotip	Jalan Soekarno Hatta
+0.95539	104.48146	61	Other places	Madrasah Tsanawiyah Miftahul Ulum	Jalan Ir Sutami 20
+0.95539	104.48148	46	School	Sekolah Majelis Agama Budha NSI	Jalan Tambak 130
+0.95542	104.48152	24	School	Akademi Kebidanan Anugrah Bintan	Jalan Nusantara Km. 13
+0.95542	104.48152	26	School	Sekolah Tinggi Agama Islam Miftahul Ulum	Jalan Laksda Adi Kp. Bugis Tanjungpinang
+0.95542	104.48152	39	School	SD Negeri 22	Tanjungpinang
+0.95543	104.48116	34	Other places	Bina Riau Jaya PT	JL. Kamboja No.12-B
+0.95598	104.48139	72	Other places	Sentosa. UD	Jalan Ir H Juanda,Tanjungpinang Timur,Tanjung Pinang Timur
+0.95625	104.44176	35	Restaurant	Kantin UMRAH	Jalan Politeknik Senggarang
+0.95630	104.44130	32	Other places	Universitas Maritim Raja Ali Haji	Tanjungpinang
+0.95633	104.47687	28	Government office	Panwaslu Kecamatan Tanjungpinang Kota	Jalan Abdul Rahim RT.004 RW.002 kelurahan Kampung Bugis, Kec
+0.95633	104.47687	50	Other places	SMK Negeri 5 Tanjungpinang	Jl. Madung No 1 Kp. Bugis Tanjungpinang Kota
+0.95642	104.44408	21	Park	Taman Budaya	Tanjungpinang
+0.95645	104.47811	72	Other places	Tuah Permata Consultant	Tanjungpinang
+0.95647	104.47829	42	Other places	Perumahan Mentari Village	PERUMAHAN MENTARI VILLAGE Jl. Triwijaya Kp. Banjar Air Raja
+0.95667	104.44189	46	School	FIKP Umrah	Jalan Politeknik
+0.95675	104.44186	46	Other places	Fakultas Kelautan dan Ilmu Perikanan	Jalan Politeknik Senggarang
+0.95693	104.44776	26	Government office	Kantor Kementerian Agama Kota Tanjungpinang	Jl. Daeng Kemboja No.Km. 24
+0.95731	104.44855	2	Government office	Pengadilan Agama Tanjungpinang	Jl. Daeng Kamboja No.Km. 15
+0.95750	104.44212	4	School	Faculty of Engineering Maritim Raja Ali Haji University	Jl. Politeknik No.KM. 24
+0.95788	104.44225	47	Other places	Fakultas Teknik UMRAH	Jalan Politeknik
+0.95793	104.44233	43	Other places	Fakultas Ilmu Sosial dan Ilmu Politik	UMRAH
+0.95798	104.44302	60	Other places	Kantin UMRAH	Jalan Politeknik Senggarang
+0.95831	104.44380	23	School	SMA Negeri 6 Tanjungpinang	Jl. Sengarang
+0.96098	104.44823	6	Government office	BKPSDM Kota Tanjungpinang	Jl. Daeng Celak
+0.96109	104.44859	15	Government office	Dinas Komunikasi dan Informatika Kota Tanjungpinang	Jalan Daeng Celak, Senggarang
+0.96134	104.49483	34	Other places	Perumahan Jafa Nur	Jalan Kijang Lama 14
+0.96164	104.48878	29	School	SLB Negeri 2 Tanjungpinang	Jl Daeng Kemboja
+0.96200	104.45064	54	Travel	Bintan Indonesia	Tanjungpinang
+0.96233	104.49008	47	Government office	Balai Pengelolaan DAS Sei Jang Duriangkang	Jl Dieng Kamboja No.KM, RW.14
+0.96539	104.44151	1	Government office	Kantor Walikota Tanjungpinang	Jalan raya tanjung sebauk-senggarang
+0.96603	104.44016	11	Government office	Kantor DPRD Kota Tanjungpinang	Jalan Daeng Marewa No.2
+0.96625	104.43958	17	Place of worship	Banyan Tree Temple	Senggarang
+0.96627	104.47131	67	Car and motorbike	custom paint & airbrushing	kota Tanjungpinang
+0.96627	104.47133	41	Other places	Rental Mobil Tanjung Pinang Cv. Aulia Rent Car	Jl. Adi Sucipto km 11 Tanjung Pinang Kepulauan Riau
+0.96627	104.47133	43	Other places	Live musik 'ndy caffe	Tanjungpinang
+0.96630	104.47141	46	Car and motorbike	Rendy LKS	Jalan D I Panjaitan 7
+0.96630	104.47141	46	Hotel	Bentang Alam Villa	Bentang Alam City, Dompak, Bukit Bestari, Kota Tanjung Pinan
+0.96630	104.47141	72	Other places	Jawara Emas TPI	kota Tanjungpinang
+0.96632	104.43934	29	School	Computer Cyber Study Club	UMRAH Kampus Senggarang, Jln. Politeknik-Senggarang
+0.96695	104.47268	27	Government office	BNN Kota Tanjungpinang	Jl. Daeng Kemboja Senggarang
+0.96695	104.47268	33	Other places	Sakinah Boarding School	Jl.Daeng Marewa, Kp.Tanjung Sebauk, Senggarang, Kota tanjung
+0.96695	104.47268	41	Other places	Kelong Pancing Madu Tiga	Senggarang Besar RT.02/ RW.05
+0.96782	104.47445	49	Other places	Kartar03.Kel.Senggarang	Jalan Kamboja 1
+0.96783	104.47289	43	Other places	Kantor BPN Kota Tanjungpinang	Jalan Daeng Kamboja
+0.96785	104.47293	4	Government office	Kantor Pertanahan Kota Tanjung Pinang	Tanjungpinang
+0.97302	104.47276	22	School	SMK Negeri 5 Tanjungpinang	Tanjungpinang
+0.97624	104.41811	23	Government office	Pemerintah Kota Tanjungpinang	Jl. Raya Sebauk - Senggarang
+0.97693	104.41819	6	Restaurant	R.M. Tanjung Sebaok	Jl. Tj. Sebauk

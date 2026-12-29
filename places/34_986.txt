@@ -1,0 +1,718 @@
+3.40264	98.60075	7	Cafe	Warkop Ketaren	Jl. Jamin Ginting No.7
+3.40268	98.67808	58	Beauty and barber	Antoz Make Up	Simpang Ranting
+3.40459	98.60374	30	Church	GSJA Penuai Durin Pitu	Deli Serdang
+3.40464	98.60303	5	Church	Gereja Katolik Stasi Durin Pitu	Durin Pitu, Jalan Sugau 184
+3.40512	98.60281	42	Other places	GBKP Durin Pitu	Desa Sugau
+3.40587	98.60294	18	Church	Gereja GPdI Nehemia Durin Pitu	Jl. Jamin Ginting
+3.40592	98.67066	41	Other places	Lau Simantri	Biru-Biru
+3.40697	98.65681	26	School	SD Negeri 106818 Lubang Ido	Namo Rambe
+3.40759	98.69303	15	Church	Gereja Katolik Salib Suci Ujung Beringin	Ujung Beringin
+3.40907	98.67069	50	Other places	Lau Simaimai	Namo Rambe
+3.41098	98.66216	40	Church	GJAI Lubang Ido	Biru-Biru
+3.41296	98.60157	51	Other places	Joglo Pondok Seni	Jl. Jamin Ginting
+3.41352	98.64961	16	Beach	Pantai Adil Namorambe	Jalan Besar Namorambe
+3.42019	98.67366	10	Church	Gereja Katolik St. Bernardus Rampah	Namo Rambe
+3.42055	98.64513	29	Government office	Kantor Desa Rumah Keben	Deli Serdang
+3.42300	98.65400	16	Restaurant	Lubang Ido, Namo Rambe, Deli Serdang	
+3.42314	98.67374	7	Government office	Jambur Rampah Baru	Delitua
+3.42330	98.65654	43	Other places	Pesantren Tahfidz Al Qur'an Al Fitrah, Namorambe	Arnhemia
+3.42340	98.69919	58	Other places	Mas Al Washliyah Petumbukan	Jalan Besar Marendal 46
+3.42343	98.64574	30	Other places	Smp Yapim Namorambe	JLN BESAR NAMORAMBE
+3.42718	98.67498	18	Church	Gbkp Runggun Rampah	Deli Serdang
+3.42724	98.61373	45	Other places	Martabe Sejahtera Golf	Jalan Letjen Jamin Ginting 22
+3.42748	98.64326	17	Church	GKPS Tangkahan	Deli Serdang
+3.42828	98.64439	39	Shop	Toko El	Jl. Sembahe - Namorambe
+3.42841	98.60052	42	Other places	Barung Ketang indah	Jalan Jamin Ginting 2
+3.42934	98.64461	36	Other places	Klinik Pratama Eninta	desa tangkahan kec namo rambe
+3.43003	98.60052	6	Church	GBI Jehova Rapha Barung Ketang	jln. pantai arih ersada dusun II barungketang, desa Tiang La
+3.43130	98.60493	10	Hotel	Pt Medan Country Club	Desa Tiang Layar
+3.43140	98.64503	4	Restaurant	Yono Ponsel	Jl. Sembahe - Namorambe No.11
+3.43150	98.64779	51	Other places	Smas Masehi Namorambe	JL. SAMURA
+3.43160	98.64783	54	Other places	YPK GBKP Masehi Namorambe	3°25'57.4N 98°38'44.0E
+3.43232	98.68793	41	Other places	Jambur Sada Nioga	Dusun IV , Cinta Adil, Kecamat Sibiru-biru
+3.43265	98.64581	9	Church	GBKP Rg Namo Rambe	Jl. Perintis Kemerdekaan Desa Namo Rambe
+3.43284	98.64589	35	Other places	Jambur Namo Rambe	Jambur Namo Rambe
+3.43285	98.64569	42	Other places	Balai Desa Namo Rambe	Desa Namo Rambe
+3.43294	98.68848	15	Church	Gereja Katolik Keluarga Kudus	Deli Serdang
+3.43303	98.64587	42	Other places	GBKP Nabrita Kec Namorambe	Deli Serdang
+3.43335	98.64576	18	Church	Di Gereja Katolik Namorambe	Deli Serdang
+3.43338	98.64598	14	Government office	Polsek Namorambe	Namorambe
+3.43414	98.68852	38	Other places	Perumahan Asabri, Pasar 9	Deli Serdang
+3.43440	98.64545	22	Church	Gereja Katolik St Maria Namo Rambe	Deli Serdang
+3.43487	98.61199	65	Other places	Juma Sabah Kendit	Pancur Batu
+3.43527	98.64701	26	Mosque	Masjid Al-Hidayah	jalan
+3.43603	98.68884	40	Other places	Klinik Trinem Blues	Gg. Madrasah
+3.43612	98.68963	27	Other places	Klinik Pratama Sehati Husada	Gg. Madrasah
+3.43614	98.64820	42	Other places	GBKP Nabrita Kec Namorambe	Deli Serdang
+3.43631	98.68879	58	Other places	TAMAN TRAV Center	depan kantor desa selamat, Jl. Besar Delitua Biru Biru
+3.43706	98.64822	23	Church	GBKP Runggun Nabrita	Namo Landur Kec Namo Rambe Kab Deli Serdang
+3.43709	98.69735	36	Other places	Sapo Juma Durian	Jl. Besar Terang Bulan, Deli Serdang
+3.43750	98.68874	8	Pharmacy	Apotek Sinar Biru	Jl. Besar Sibiru Biru
+3.43757	98.68884	62	Beauty and barber	Princess Ciera Baby Shop	Pasar 9, Jl. Besar Sibiru Biru
+3.43759	98.68873	29	Beauty and barber	Vina Beauty Salon	Jl. Besar Delitua Biru Biru Jl. Wargo
+3.43790	98.60275	9	Shop	Tunas Muda Ponsel	Jl. Jamin Ginting
+3.43815	98.60582	24	Sport	Kolam Pancingta	Dusun II Desa Namo Riam
+3.43832	98.67576	17	Church	Gereja Katolik Santo Daniel Batu Mbelin	Batumbelin
+3.43892	98.60254	40	Restaurant	Sapo Limang	Namo Riam, Pancur Batu
+3.43907	98.69228	27	Park	Taman Peristirahatan Angsapura Sibiru-biru	Deli Tua
+3.44000	98.64998	34	Other places	Breginsu Cell	Jl. Sembahe - Namorambe
+3.44052	98.60345	4	Church	GBI Namoriam	Jl. Ktr. Desa Dusun II
+3.44059	98.61007	42	Other places	Gbkp Runggun Pancur Telu Klasis Pancur Batu	Desa Namo Riam Dusun II Pancur Telu
+3.44104	98.60083	20	Church	Gereja Katolik Stasi St. Cristoforus	Namo Riam
+3.44137	98.65063	28	Other places	Kantorpos Namorambe	Jl. Raya Namorambe, Kuta Tengah
+3.44155	98.69153	14	Restaurant	Ajibaho City	Deli Serdang
+3.44187	98.65501	10	Car and motorbike	Ryan.TOYOTAMEDAN	Jalan Adam Malik 12
+3.44259	98.68906	7	Government office	Kantor Desa Sidodadi	Dusun I Madyo Desa Sidodadi Kec.Biru-Biru Kab.Deli Serdang
+3.44279	98.60104	25	Other places	GBKP Namo Riam	Jalan Letjen Jamin Ginting 22
+3.44288	98.60297	53	Other places	Nona Grosir	Jalan Jamin Ginting 2
+3.44311	98.65162	43	Other places	Jambur Kuta Tengah	Jalan Besar Namorambe
+3.44323	98.65076	38	Other places	Smp N 1 Namorambe	Namorambe
+3.44327	98.60297	71	Other places	Praktek dr. Tinton Bastanta	Jl. Jamin Ginting No.desa
+3.44368	98.69193	25	Government office	Pemakaman Taman Paskah	Deli Serdang
+3.44380	98.65218	18	Government office	Kantor Camat Namorambe	Jl. Sembahe - Namorambe Jl. Perintis Kemerdekaan No.60
+3.44397	98.65247	19	Church	HKBP Namorambe Lutheran Church	Jl. Sembahe - Namorambe
+3.44430	98.65240	10	Hospital	Puskesmas Namorambe	Jalan Sembahe Namorambe
+3.44500	98.69299	40	Other places	Aji Baho, Biru-Biru, Deli Serdang	Deli Serdang
+3.44505	98.65281	16	Church	Gereja GBKP Kuta Tengah Simalem	Deli Serdang
+3.44519	98.68791	15	School	Sd Negeri 106817	Biru - biru, Sidodadi,Deli Seeding, Sumatra Utara
+3.44570	98.65355	5	Restaurant	Ud Nata Tani	Jl. Besar Delitua
+3.44594	98.68777	4	Restaurant	Bakso Argi Solmed	Dusun III Buntu
+3.44703	98.69081	8	School	Sd PAB 33	A, Jalan Raya Pasar Sidodadi
+3.44708	98.65353	34	Other places	Sumur bor dan Pompa air	Desa Jatikesuma, Kec. Namorambe
+3.44730	98.60303	33	Other places	Wandy Laundry	Deli Serdang
+3.44738	98.60398	3	Mosque	Nurul Yaqin Mosque	Jl. Jamin Ginting
+3.44744	98.60686	45	Car and motorbike	Novry Yamaha Aspacindo	Jl. Jamin Ginting No.KM 15.5, Durin Simbelang A, Kec. Pancur
+3.44744	98.60686	46	Car and motorbike	Yamaha motor	FHMW+4Q9, Jl. Jamin Ginting, Durin Simbelang A, Kec. Pancur
+3.44761	98.66155	18	School	SMA Negeri 1 Namo Rambe	3°26'35.0N 98°39'17.6E
+3.44801	98.62959	41	Other places	Doni Service Electronic	Jalan Perumahan Cendana 3
+3.44824	98.60340	33	Other places	Desa Durin Simbelang	Jln Lend Jend Djamin Gintings
+3.44825	98.69331	40	Other places	Aji Baho, Biru-Biru, Deli Serdang	Deli Serdang
+3.44842	98.68704	46	Beauty and barber	Kiki Mulki Rias Pengantin	jln biru-biru km.16,5 no 98
+3.44846	98.69971	38	Other places	Lau Seruai	Deli Serdang
+3.44848	98.69695	31	School	SDN 106170	Jl. Patumbak Deli Tua
+3.44936	98.69622	52	Other places	Rumah Subsidi Delitua	Deli Serdang
+3.44936	98.69622	52	Other places	Sepupu Kandung Aleysia	Deli Serdang
+3.44943	98.69552	51	Other places	Pemandian alam anugrah	Desa biru biru
+3.44944	98.68722	1	Restaurant	Toko Neng	Jl. Patumbak Deli Tua No.193
+3.44956	98.69585	21	Church	Gereja Gsri Ajibaho	desa Jalan Pertahanan Patumbak
+3.44973	98.68714	41	Other places	Simpang Tiga Pasar 8 Jln Delitua Biru-Biru	Pasar 8 Delitua.. Pas Simpang 3 Ke Biru" Talun Kenas
+3.44979	98.69739	42	Other places	Pt Pertangga Batu Abadi	Deli Serdang
+3.44984	98.60284	39	Other places	Jambur Namopuli	JLN Jamin GINTING Desa Durin SIMBELANG
+3.44995	98.67732	18	Church	GBKP Runggun Timba Lau	Jalan Rampah
+3.45016	98.60722	26	Health	Tambar malem	Jalan Pancur Batu Kota
+3.45019	98.67608	31	Other places	SMP Negeri 2 Namo Rambe	Desa Timba Lau
+3.45038	98.68705	14	Restaurant	Pasar 8 Sidodadi Biru Biru	Jalan Pasar I 7
+3.45073	98.68562	31	Other places	SDIT Ummu Hafidzah	Gg. Citarum
+3.45110	98.68701	40	Other places	Lovi Modiste	Psr 8, desa ajibaho
+3.45115	98.65404	27	Other places	MAS Insan Kesuma Madani	Jl. Perintis Kemerdekaan No. 345, Desa Jati Kesuma, Kecamata
+3.45117	98.60408	10	Cafe	Cafe & Resto Swimming Pool Tarban	Jalan Letjen Jamin Ginting KM/14
+3.45119	98.69588	28	Park	Taman Peristirahatan Sibiru(Mahkam Wijaya)	Jln.Sibiru Biru
+3.45123	98.60376	7	Restaurant	RM Tarban	Jalan Sidikalang - Medan
+3.45128	98.68681	36	Other places	GBKP Pasar VI Delitua, Deli Serdang	Deli Serdang
+3.45135	98.68403	29	School	Jln.Sakti lubis.Gg.Pegawai/Gg.Amal - Simpang Limun. kampus Akademi Aku	Deli Serdang
+3.45162	98.68665	30	Restaurant	RM Bunda Naira	Jalan Deli tua- sibiru-biru No134
+3.45218	98.60469	7	Church	Gereja Masehi Advent Hari Ketujuh	Jalan jamin ginting gg kejaksaan
+3.45225	98.68657	51	Car and motorbike	Citarum Bengkel	Jalan Pasar I
+3.45289	98.65260	7	School	MIS Kesuma LKMD	Jl. Sembahe - Namorambe No.20
+3.45300	98.65900	38	Other places	Batu Mbelin, Namo Rambe, Deli Serdang	
+3.45302	98.67744	22	Government office	Kantor Desa Batu Rejo	Unnamed Road
+3.45308	98.60399	43	Shop	Olla and Ela Shop	Jl. Jamin Ginting Kecamatan
+3.45320	98.68666	3	Church	Gereja GKPI Pasar 6 Delitua	Jl. Patumbak Deli Tua
+3.45359	98.68674	4	Mosque	Masjid Tawakkal	Jl. Besar Delitua Biru Biru
+3.45364	98.68663	8	School	TK Kartika 1-17	Jalan Pasar I
+3.45378	98.65346	14	Government office	Kantor Kepala Desa Jati Kesuma	3°27'13.3N 98°39'12.4E
+3.45420	98.60325	14	Hotel	Hotel Suani	Jl. Jamin Ginting No.km 20
+3.45450	98.64380	47	Other places	Sman 1 Namorambe	JL. PENDIDIKAN JATI KESUMA
+3.45456	98.65343	32	Other places	Villa Avicenna Sejahtera	Batu Mbelin Kel., Namo Rambe, Deli Serdang, Indonesia
+3.45472	98.67686	13	Church	GBKP Perpulungen Batu Gemuk	Namo Rambe
+3.45500	98.67000	41	Other places	Batu Rejo, Namo Rambe, Deli Serdang	
+3.45531	98.65346	8	Sport	Pemandian ALAM MITRA Jl. Sembahe - Namo Rambe	DESA BATU MBELIN. JL. SEMBAHE - NAMO RAMBE. KEC. SIBOLANGIT
+3.45541	98.68645	46	Other places	Dukun patah Frans Barus	Pasar VI, Dusun III Sukaramai
+3.45544	98.68651	17	Church	Gereja Katolik Sibaragas	Deli Serdang
+3.45555	98.69236	23	Sport	Kolam Pancing Atok	perumahan Hijau 2 Jl. Sekip No.18
+3.45588	98.68697	12	Shop	Kartika Collection	Jl. Besar Delitua Biru Biru
+3.45590	98.68673	35	Beauty and barber	Pangkas Bersama	Deli Serdang
+3.45607	98.60107	56	Other places	Sendi Anggara	Jl. Perintis Kemerdekaan
+3.45624	98.65350	17	Mosque	Masjid Al-Jihad	Jl. Sembahe - Namorambe
+3.45642	98.60094	47	Other places	Savanna Sumatera	Jl. Jamin Ginting
+3.45684	98.65517	43	Restaurant	Rumah Kue Hafiz	gang prawira
+3.45701	98.62905	61	Other places	Perumahan davarel	Jl. Deli Tua - Pancur Batu
+3.45701	98.68808	40	Other places	eNCe INDONESIA	Jl.Sepakat 14.Candirejo -Sibiru-Biru
+3.45714	98.65367	8	Restaurant	Atakana Cafe	Jl. Sembahe - Namorambe
+3.45726	98.69154	50	Other places	jl.delitua, psr.6, biru-biru	biru-biru
+3.45728	98.68127	31	Other places	Pondok Pesantren Saifullah	Jl. Besar Delitua - Biru-biru, Pasar 6, Desa, Batalyon Armed
+3.45731	98.60019	-13	Gas station	SPPBE SMC	Pancur Batu
+3.45836	98.65356	45	Other places	Service Laptop Namorambe	Jl. Sembahe - Namorambe
+3.45836	98.68780	4	Restaurant	Sate Madura Cak Yusron	dusun ||, Jl Jl. Sepakat
+3.45895	98.65362	42	Other places	River Valley - Resort Home	Jati Kesuma, Kec. Namorambe, Kabupaten Deli Serdang, Sumater
+3.45929	98.68792	22	School	Upt Spf Sdn 101807 Candirejo	Jl. Besar Delitua Biru Biru
+3.45935	98.63630	16	Pharmacy	Toko Obat VR JAYA	Central Kuta Namorambe
+3.45939	98.65353	60	Beauty and barber	Princess Salon	Jl. Sembahe - Namorambe
+3.45952	98.60750	66	Other places	Ksaint Raz Residence	Jl. Pancurbatu Kuta
+3.45964	98.65292	31	Other places	SMK Wira Kesuma Jaya	Jl. Namorat
+3.45970	98.65491	36	Government office	SDN 101806 Jatikesuma	Jl. Simpang Jaba
+3.45981	98.63600	4	Church	GBKP Runggun Tebing Ganjang	Jl. Deli Tua - Pancur Batu
+3.46006	98.63557	64	Other places	Jambur Diakonia GBKP	Jl. Deli Tua - Pancur Batu
+3.46020	98.69438	35	Other places	YP AR-Ridha	Jl. Delitua - Sibiru-Biru Ps. I No.Desa
+3.46037	98.63617	13	Church	HKBP Durin Tonggal Lutheran Church	Jl. Deli Tua - Pancur Batu
+3.46070	98.62284	26	Other places	Klinik Pratama Dewina Clinic	Jl. Deli Tua - Pancur Batu
+3.46076	98.63451	40	Other places	STT Anugrah Sinagoge Medan	jl. bunga Rampai
+3.46112	98.68676	30	Beach	Pantai Sibiru - Biru	Deli Serdang
+3.46217	98.63478	42	Other places	River valley Medan	jln.Sejohor baru,Simalingkar b
+3.46238	98.63700	3	Indomaret	Indomaret Simpang Deli Tua - Zoo	Jl. Bunga Rampe IV
+3.46250	98.63700	9	Restaurant	Rumah Makan Muslim Dua Bersaudara	Jl. Bunga Rampe IV
+3.46290	98.65387	50	Other places	PT. Karya Alam Sukses	Jl. Besar Namorambe Desa No.15
+3.46291	98.68646	9	School	Laras Bimbel	Jalan Pasar 1 Desa Sidomulyo A
+3.46324	98.63739	22	Mosque	Mesjid Nurul Iman	Jl. Bunga Rampe IV
+3.46383	98.63687	35	Restaurant	Oie Tiaw Sien Chinese Food	Jl. Bunga Rampe IV
+3.46393	98.68633	34	Cafe	Cafe Bambu Lubis jaya	Deli Serdang
+3.46398	98.63634	60	Other places	GitaBella Farm	Jl. Bunga Rampe IV No.11-48
+3.46409	98.68763	4	School	Smas Yapim Biru-Biru	Jalan Pasar I
+3.46416	98.68735	1	School	Smk Yapim Biru Biru	JL. Besar delitua biru biru, sidomulyo
+3.46472	98.63662	7	Cafe	Kukang Coffee Cafe	River Valley 32/1
+3.46477	98.68652	14	Cafe	Warkop Mantra	Jalan Besar Delitua
+3.46491	98.68636	43	Beauty and barber	Li Beauty Salon	Si Memei Batu, Jl. Besar Delitua
+3.46493	98.66238	60	Other places	Dunia Interior	Deli Serdang
+3.46534	98.65411	20	Church	GBKP Runggun Batu Penjemuran	Jalan Besar
+3.46568	98.66488	25	Mosque	Masjid Sultan Muhammad Husinsyah	Deli Serdang
+3.46573	98.63768	51	Other places	PADAN FURNITURE-perabot tempahan medan-minimalis	jl.bunga rampai IV Ruko Golden land, Simalingkar B Medan
+3.46595	98.68258	48	Other places	SuiArt	Komplek Taman Deli Kencana Blok F No, 60
+3.46598	98.63833	23	School	smart School	Deli Serdang
+3.46600	98.66700	36	Other places	Batu Gemuk, Namo Rambe, Deli Serdang	Deli Serdang
+3.46608	98.65573	31	Bank	Bank BRI UNIT Namorambe	Jl. NIP Xarim No. 359 Dusun Asuh
+3.46609	98.66119	55	Other places	Perumahan Xenia Village	Jl. Nipkarim
+3.46613	98.65514	70	Beauty and barber	Rumah make_upnamorambe	Jl. Nipkarim No.49
+3.46614	98.65517	18	Hotel	Graha Indah Palace	Jl. Nipkarim, Batu Gemuk, Kec. Namorambe, Kabupaten Deli Ser
+3.46614	98.65842	22	Hotel	Pasar 2 Sudirejo	Jalan Taman Tenera Indah
+3.46615	98.66614	40	Other places	Perumahan Taman Kurnia Indah	Deli Serdang
+3.46620	98.65424	33	Beauty and barber	Salon Purba	Jl. Nipkarim No.49
+3.46622	98.65668	18	Church	Gereja Katolik St. Fransiskus Xaverius	Jl. Nipkarim
+3.46623	98.65495	52	Beauty and barber	Lenny Saloon	Deli Serdang
+3.46626	98.65414	5	Restaurant	Bakso Kembar	Jalan Perjuangan Simpang 4 Kec. Namo Rambe
+3.46629	98.65540	32	Beauty and barber	Tami Salon	Jalan Besar Namorambe 1
+3.46631	98.65543	38	Church	Gsja Crown of Christ community Centre	perumahan rorinata, no2e pasar III Jl. Nipkarim
+3.46636	98.68047	19	Sport	Kolam Pancing Ujung Yemima	Jalan Pariwisata No.Desa
+3.46652	98.65750	25	School	Catholik St. Xaverius	Deli Serdang
+3.46667	98.65394	33	Restaurant	Warung Bakso Mas Ridho	Deli Serdang
+3.46677	98.63886	52	Other places	Golden Land Sejohor Blok J/4	Deli Serdang
+3.46685	98.63680	45	Other places	DnS Ponsel	Dusun I Desa Jati Kesuma
+3.46693	98.65378	14	Shop	Balai Desa Batu Penjemuran Psr 3	Deli Serdang
+3.46705	98.65391	13	Government office	Kantor Kepala Desa Batu Penjemuran	Jalan Besar Namorambe
+3.46712	98.65394	24	Church	Gkps Namorambe	Deli Serdang
+3.46727	98.63699	11	Church	Gereja GBI Golden Land	Jalan Bunga Rampe Raya
+3.46730	98.68365	49	Other places	Taman Deli Kencana	Taman deli kencana Blok b No.3
+3.46742	98.65394	17	School	Sd Swasta Gkps Psr 3, Namorambe	Deli Serdang
+3.46764	98.63821	16	Hotel	Kompleks Golden Land Sejohor,simaLingkar B Medan	Deli Serdang
+3.46765	98.63573	29	Other places	River Valley Resort Home	Jalan Sejohor Baru, Simalingkar B, Deli Serdang
+3.46769	98.68645	26	Government office	Kantor Desa Sidomulyo	Deli Serdang
+3.46795	98.66099	18	Hotel	Xenia Village, Jl.Besar Delitua - Pamah	Deli Serdang
+3.46803	98.68642	43	Cafe	Wak Yong	Jl. Besar Delitua - Medan
+3.46804	98.66483	42	Other places	Green Deli Recidence	Deli Serdang
+3.46813	98.63307	42	Other places	T - Garden	Jl. Deli Tua - Pancur Batu
+3.46813	98.69093	46	Shop	MUTRA collection	Perumahan permata biru
+3.46818	98.67049	16	Hotel	Xenia Village, Jl.Besar Delitua - Pamah	Deli Serdang
+3.46824	98.61709	29	Mosque	Masjid Al Haj Wara Rumah Mbacang	Jl. Deli Tua - Pancur Batu
+3.46825	98.66425	18	Restaurant	Abymanyu Cake Namo Rambe	Jl. Pahlawan III Gang Tukarmo No.95
+3.46828	98.65421	35	Health	Klinik Kemalemen	Jl Perjuangan
+3.46831	98.68023	38	Sport	Pison fishing pond	Jl. Kuala Simeme
+3.46839	98.68304	16	Restaurant	Cluster taman deli.kencana	Deli Serdang
+3.46842	98.65415	27	Church	Gereja Kristen Protestan Simalungun Batu Penjemuran	Jalan Besar Namorambe
+3.46853	98.64692	45	Park	Citra Pesona Ladangku	Deli Serdang
+3.46881	98.62971	54	Other places	Pesanggrahan Sola Gratia	Pancur Batu
+3.46881	98.63580	34	Other places	yayasan_wisma_remaja_indonesia	Medan, Indonesia
+3.46892	98.68655	24	Restaurant	BPK Felix delitua	Deli Serdang
+3.46921	98.61087	4	Cafe	Lapo Tuak Juma	Jln Gereja RK
+3.46932	98.65405	34	Other places	Surya Jaya Bubut Bengkel	Jl. Besar Namorambe No.120
+3.46968	98.66821	16	Government office	Jambur Namo Mbelin Psr 2 Delitu Pamah	Deli Serdang
+3.46975	98.68075	4	Restaurant	Resto and Kolam Renang Sinar 88	Jl. Kuala Simeme No.88
+3.46986	98.63567	50	Other places	Rivet Valley Home	Simalingkar B
+3.46986	98.68222	41	Other places	Komplek Dl Sitorus Delitua	Deli Serdang
+3.47005	98.66811	6	Church	GBKP Runggun Namo Mbelin	Jl. Deli Tua Pamah No.14
+3.47051	98.68478	8	Restaurant	Perumahan Deli Indah	Deli Serdang
+3.47072	98.68550	26	Hotel	Perumahan Griya Ganda Asri	Unnamed Road
+3.47090	98.68635	4	Restaurant	Rumah Makan Aura Minang	Jl. Besar Delitua - Medan
+3.47091	98.67941	18	Sport	Kolam pancing JUNIOR	Jl. Kuala Simeme
+3.47099	98.68654	13	Restaurant	Pasar 1 Delitua	Deli Serdang
+3.47107	98.68645	30	Shop	Sembiring PS and Pancing	Jl. Besar Delitua - Medan
+3.47108	98.65750	6	Sport	The BodyLite Studio	Capry Plaza C7 Citraland Boulevard
+3.47116	98.68670	11	Church	Gereja Katolik Santo Yosep Delitua	Deli Serdang
+3.47117	98.68646	22	Restaurant	Alonso Coffee and BFC Expresse	Jl. Besar Delitua - Medan
+3.47126	98.67972	16	Sport	Kolam Pancing 788	Jl. Kuala Simeme
+3.47126	98.68468	43	Other places	Komplek Dl Sitorus Delitua	Deli Serdang
+3.47132	98.61864	37	Other places	Smk Negeri 1 Pancur Batu	Jl. Delitua Dusun III Desa Namo Bintang
+3.47175	98.65311	48	Travel	GNNew Tour and Travel	Jl. Besar Namorambe Perumahan sumber mas No.64
+3.47184	98.68829	49	Other places	Artcraft Indonesia PT	Jl. Besar Delitua Biru Biru No.Km 13 9, RW.27
+3.47185	98.69014	16	Shop	Denmas garden & decorative plants	Denmas garden & decorative plants\nJl. Ps. 1 No.115, sidomul
+3.47186	98.65384	57	Other places	Orphanage Light for All	Ruko sumber mas, Jln.perjuangan No.4-8
+3.47191	98.68656	10	Indomaret	Indomaret Sidomulyo	Jalan Pasar I
+3.47225	98.68644	10	Restaurant	Mau Es & Burger	Jl. Ps. 1
+3.47287	98.63985	42	Other places	Leny salon	desa batu penjemuran
+3.47292	98.65665	2	Government office	Komplek Poni Garden	Jl. besar namorambe
+3.47292	98.68050	0	Hotel	Pancur Gading Hotel & Resort	Jl. Kuala Simeme
+3.47312	98.67989	12	Sport	Kolam Pancing TEPU	Jl. Kuala Simeme
+3.47333	98.67366	21	Sport	Kolam Pancing Fitria	Deli Serdang
+3.47342	98.67181	41	Other places	Balai Desa Kuta Tualah	jl.besar pamah
+3.47356	98.67204	41	Other places	Kuta Tualah	Desa Kutatualah Kec, Namorambe. DeliSerdang
+3.47377	98.66640	42	Other places	Pondok Indah Residence	Jalan Pahlawan 1 Desa Sudirejo Namorambe
+3.47384	98.66595	18	Restaurant	Kedai ILA	Jl.Sukatanam
+3.47388	98.69552	49	Other places	Taman Rekreasi Keluarga CKR	Desa Sidomulyo
+3.47417	98.62856	27	Church	GJAI	Pancur Batu
+3.47425	98.66663	27	School	TKIT Darul Qomarun Zuhriyah	Deli Serdang
+3.47425	98.67711	29	Sport	Kolam Pancing Udana	mei ( kolam pancing, Jln Medan, Jl. Deli Tua Pamah
+3.47447	98.64532	18	Hotel	Kompleks Golden Land Sejohor,simaLingkar B Medan	Deli Serdang
+3.47451	98.65435	49	Other places	GI Namorambe	Deli Serdang
+3.47451	98.65502	28	Other places	Gereja Anugerah Injil Sepenuh Gideon Gg Mejuah-Juah U Labuhan Namo Ram	Gg. Mejuah-Juah Desa Ujung Labuhan Kec. Namo Rambe
+3.47451	98.68642	36	Church	GSKI Sukacita Deli Tua	Jl. Ardagusema No.202
+3.47461	98.65515	15	Shop	Pangkalan Bahan Bangunan "usaha Brahmana Ujung Labuhan"	Jalan Perjuangan No 61 Ujung Labuhan Kecamatan Namo Rambe
+3.47467	98.61787	20	Church	GPdI Hosana	Jl. Deli Tua - Pancur Batu
+3.47496	98.65925	5	Church	Gereja Anugerah Injil Sepenuh Gidion	Jl. Menjuah - Juah
+3.47498	98.68666	5	Restaurant	Lesehan Rojo Koyo	Jl. Besar Delitua - Medan
+3.47500	98.63599	38	Other places	Batu Penjemuran	Deli Serdang
+3.47541	98.67251	10	Shop	Pelangi Selaras Internusa	Jalan Medan Delitua Sempurna 22
+3.47614	98.68663	16	Restaurant	Jambur Taras Deli Tua	Deli Serdang
+3.47619	98.68669	7	Cafe	Deli Center Coffee Shop	Jl. Besar Delitua Jl. Ardagusema No.100
+3.47622	98.67864	4	Restaurant	Lesehan UDANA	Deli Serdang
+3.47638	98.65946	42	Other places	Perumahan Pondok Mansion	Perumahan Pondok Mansion Blok R 04
+3.47648	98.68652	53	Other places	Davarel Green Wisata	Deli Serdang
+3.47651	98.61742	12	Church	GBKP Runggun Rumah Mbacang	Jl. Deli Tua - Pancur Batu
+3.47660	98.65605	17	Minimarket	Toko Sinuhaji	Jalan Besar
+3.47693	98.66079	19	Hotel	Komplek Pondok Mansion P13	Deli Serdang
+3.47720	98.65697	41	Other places	PT Karya Gunung Pudung	Jl. besar namorambe km 15. No.100 Desa
+3.47741	98.60589	28	Church	GBKP Runggun Namo Bintang	Deli Serdang
+3.47745	98.68228	5	Church	GBI Hotel Pelangi	Jl. Jamin Ginting, Simpang Selayang, Kec. Medan Tuntungan, M
+3.47757	98.61492	42	Travel	Wisata alam tgarden	Jl. Deli Tua - Pancur Batu
+3.47758	98.69303	1	School	SMA Negeri 1 Deli Tua	Jl. Pendidikan No.1 Deli Tua Bar., Kec. Deli Tua, Kabupaten
+3.47759	98.67926	28	Other places	Perumahan GSR Mantap	Perumahan GSR
+3.47811	98.60938	28	Shop	Rias Pengantin Putri	Jl. Deli Tua - Pancur Batu
+3.47830	98.69290	14	School	Sman 1 Deli Tua	Jalan Pendidikan 1
+3.47831	98.60499	53	Other places	Rizky Seni Budaya	Jln.Delitua Dusun II B Sei Nangka Pancur batu
+3.47831	98.68287	45	Other places	Perumahan GSR	Jl. Pamah Delitua
+3.47844	98.60981	40	Restaurant	RumahMakan Tanpa Nama	Deli Serdang
+3.47856	98.67739	5	Place of worship	Mahapajapati Buddhist Center	Jl. Deli Tua Pamah
+3.47869	98.65775	27	Church	GKAI Glory (Gereja Kristen Alkitab Indonesia)	Namorambe
+3.47905	98.68657	42	Other places	Medan Delitua Ardagusema	Pasar 1 Aradagusema
+3.47910	98.65095	46	Other places	Perumahan Taman Sejahtera Asri	Komplek Taman Sejahtera Asri, Jl. Pembangunan Dusun 1
+3.47911	98.60528	29	Restaurant	Bpk Purba Perimbana	Jalan Deli Tua
+3.47925	98.65610	50	Other places	Deli Food	Jl. Pembangunan No.33
+3.47938	98.68642	14	Hotel	Villa Pesona Anggrek	Jl. Besar Delitua No.91
+3.47943	98.66020	15	Government office	Kantor Kepala Desa Ujung Labuhan	Jl. Perjuangan No.19, Ds. Ujung Labuhan, Kec. Namo Rambe
+3.47950	98.65100	38	Shop	RoroMendut Medan	Jl. Pembangunan
+3.47995	98.66939	20	Mosque	Masjid Aisyah Abdullatif Farah	Deli Serdang
+3.48018	98.60052	28	Sport	Kolam Pancing Biring Uda	jalan pancur batu delitua\n
+3.48024	98.67140	32	Other places	The Rich - The 1st Private Resort	Jl. Durian No.10, Lau Mulgap, Kec. Namorambe, Kabupaten Deli
+3.48025	98.68992	49	Other places	J/05 Perumahan Pesona Khayangan	Deli Serdang
+3.48025	98.69458	8	Park	The Le Hu Garden	Jl. Pendidikan
+3.48041	98.65027	26	Government office	Villa Labuhan Asri	Jl. Pembangunan
+3.48053	98.66953	7	Church	HKBP Perumnas Putri Deli	Simpang Perumnas Taman Sri Deli
+3.48054	98.67114	5	Restaurant	Ayam Penyet Deli	Simpang Perumnas Taman Sri Deli
+3.48070	98.67924	9	Cafe	Rumah Nongkrong Venika VendikaFe	Jalan Delitua 55
+3.48084	98.60152	35	Cafe	Warkop Bolang Anetta	Deli Serdang
+3.48103	98.69086	24	Mosque	Masjid Haroen Al Rasyid	Jl. Pesona No.1
+3.48105	98.69954	43	Other places	perumahan nabila 7 blok j4	Jl. Bandrek
+3.48127	98.66311	20	Church	GBKP Kayu Embun Namorambe	jl.putri deli
+3.48132	98.66161	5	School	SD Internasional Putri Deli	Jl. Perjuangan
+3.48137	98.66206	49	Other places	Perumahan Nasional Taman Putri Deli Namorambe	Jalan Besar Namorambe
+3.48138	98.67244	9	Restaurant	Perumnas Taman Putri Deli Namorambe	Perumnas Taman Putri Deli
+3.48143	98.68830	21	Hotel	Perumahan Banyumas Asri	Deli Serdang
+3.48151	98.67248	63	Other places	mercimedanresortcity	medan resort city
+3.48151	98.67248	70	Other places	Seputar property	Jl. Rampah, Batu rejo, Namorambe
+3.48160	98.68568	26	Other places	PT PLN ULP Delitua	Jl. Ardagusema No.80
+3.48186	98.67873	73	Other places	Eka Jaya Toko	Jalan Besar Deli Tua 4
+3.48199	98.67878	37	Other places	Asrama Militer Batalyon Armed 2 Medan	Jalan Delitua Namorambe 6
+3.48229	98.66188	60	Beauty and barber	Minul Salon	Jl. Besar Delitua
+3.48265	98.60480	31	Church	GBI Namo Bintang	Jl. Simpang Kongsi
+3.48278	98.68565	9	Cafe	Gayo's Kopi	Jl. Besar Delitua - Medan No.42
+3.48284	98.67915	2	Government office	Kantor Lurah Deli Tua Barat	Jl. Deli Tua Pamah
+3.48314	98.67823	36	School	SD Negeri 108075 Deli Tua	Deli Serdang
+3.48316	98.64238	53	Other places	Kebun Binatang Simalingkar	Jl. Bunga Rampe IV
+3.48316	98.68850	47	Other places	Komplek Perumahan BanyuMas Asri	Jl. BanyuMas
+3.48323	98.68591	10	Church	Gereja HKBP DELITUA Jl.Banyumas No.32	Deli Serdang
+3.48326	98.68900	39	Other places	CV ALL TRANS GRUP	Jl. Sidomulyo, Hutan, Kec. Percut Sei Tuan, Kabupaten Deli S
+3.48327	98.67458	48	Other places	Pemandian Pancur Gading	Deli Serdang
+3.48328	98.64394	39	Other places	MEDAN ZOO	Jalan Bunga Rampe IV 100
+3.48329	98.60378	42	Other places	Sungai Nangka Pancurbatu	Deli Serdang
+3.48334	98.69970	54	Other places	Kubah Terbang	Deli Serdang
+3.48342	98.67248	40	Shop	Yanda maduku	Jl. Pala
+3.48342	98.69938	49	Other places	Nctrentalmedan	Jl. Topaz Raya No.54, Deli Tua Bar., Kec. Deli Tua, Kabupate
+3.48344	98.67242	44	Other places	Perumahan Namorambe City	jl besar namorambe desa kayu embun
+3.48347	98.67847	71	Other places	Larizadeli Ksatria PT	Jalan Deli Tua Km 10
+3.48350	98.66901	51	Other places	Terapi Imun Cerdas Seimbang	Abdul Haris Nasution
+3.48365	98.69952	52	Other places	Kolam Renang Ananda	Deli Serdang
+3.48372	98.67010	59	Other places	Cipta residence blok e No 210	Deli Serdang
+3.48384	98.68037	57	Other places	Yonarmed 2/105	Deli Serdang
+3.48392	98.67899	46	Shop	Vineracycles Road Bike Store	Jalan Deli Tua 12
+3.48394	98.68529	46	Beauty and barber	Yunita Salon and Nail Art	Jl. Besar Delitua Depan Sekolah Karya Pembangunan No.20
+3.48396	98.67893	3	Car and motorbike	Deli Motor CV	Jalan Deli Tua 274
+3.48403	98.68535	36	Other places	SMA Karya Pembangunan	Jl. Besar Delitua
+3.48409	98.68587	38	Other places	Yayasan Karya Pembangunan Delitua	Jalan Pasar VI 9
+3.48414	98.68517	6	Cafe	Coffee Delitua	Jl. Besar Delitua
+3.48434	98.67915	32	Mosque	Masjid Asysyahidin	Deli Serdang
+3.48436	98.68525	35	Health	Dukun Patah	Gg. Darma Sakti
+3.48449	98.67949	45	Shop	Workshop furniture custom Arterra Medan	Jl. Deli Tua Pamah
+3.48456	98.64676	54	Other places	PT. Tirta Alpin Makmur ( AMOZ )	Jln Besar Titikuning-Namorambe
+3.48457	98.67945	8	Shop	Alfa Paket Data	Jl. Deli Tua Pamah
+3.48484	98.68676	42	Other places	Aula Maximilianus Kolbe Delitua	Deli Serdang
+3.48495	98.68548	5	Church	Gereja Katolik St. Yosef	Jalan Sibiru-biru No.1, RT.2/RW.3
+3.48519	98.68644	15	Church	Gua Maria Deli Tua	Deli Serdang
+3.48523	98.67786	-7	Indomaret	Indomaret	Jalan Deli Tua 99
+3.48532	98.67888	52	Other places	Polsek Deli Tua	Jalan Deli Tua 18
+3.48536	98.69810	52	Other places	Perumahan BSD *Bumi Serdang Damai*	Patumbak
+3.48551	98.68993	44	Other places	Pondok Tahfidz Al-Qur’an Hurun ‘Iin	Jalan Masjid 8
+3.48553	98.67949	13	Car and motorbike	Honda Motor Medan	Jalan Deli Tua Pamah 274B
+3.48559	98.67902	9	Shop	Jaya Keramik Toko	Jalan Besar Deli Tua, Km. 11
+3.48561	98.65414	43	Other places	Nazwa Musik Karoke Intertainmen	Jln.Kowilhan Ds.Delitua Namorambe\n
+3.48565	98.60297	32	Beauty and barber	Tiara Beauty Salon	Jl. Karya
+3.48565	98.68690	9	Church	STP SANTO BONAVENTURA KAM-Delitua	Deli Serdang
+3.48570	98.67425	33	Beauty and barber	Maleakhi Salon (pindah ke sini)	Cluster Rumah Pondok, Jl. Kayu Embun Blk. D No.03
+3.48578	98.68530	12	Restaurant	Mie Aceh Seafood	Deli Serdang
+3.48587	98.68694	28	Other places	Sekolah Tinggi Filsafat St. Bonaventura Delitua	Gg. Nogio Jl. Besar Sibiru Biru No.111
+3.48588	98.67468	14	School	Assyafi'iah International School	Medan
+3.48590	98.68365	5	Church	GBI Delitua	Jl. Rela No.4a
+3.48594	98.69921	28	Shop	Perumahan Bumi Serdang Damai	Jl. Delima Raya
+3.48597	98.68598	24	Health	Pengobatan Patah Tulang Sitepu	Jl. Besar Delitua - Medan Jl. Nogio VII
+3.48598	98.67966	32	School	SD Negeri 101798 Deli Tua	Deli Serdang
+3.48600	98.68600	40	Other places	Dukun Patah Sitepu	Deli Serdang
+3.48603	98.67368	33	Other places	Kita Kita laundry	Jl. Durian
+3.48612	98.66136	21	Hospital	Klinik Lestari	Jl. Besar Namorambe No.176
+3.48622	98.68764	31	Other places	SMP Swasta RK Delimurni Delitua	Gang Lorong 2 Baru 119
+3.48629	98.66113	34	Cafe	Sunset Lotus Coffee	Deli Serdang
+3.48663	98.69889	17	Mosque	Masjid Asy Syakirin	Kec. Patumbak
+3.48669	98.67896	36	Car and motorbike	GLOSS LAB	Jalan Merci Raya 96
+3.48671	98.68678	26	Other places	SMA RK Deli Murni	Jl. Nogio VI No.117
+3.48672	98.68673	9	School	SD Katolik Delitua	Jl. Nogio VI No.117
+3.48676	98.68540	47	Hotel	Deli tua	Deli Serdang
+3.48679	98.68559	56	Other places	Marsa Reklame	Jl. Besar Delitua No.90
+3.48681	98.68423	33	Other places	Pengobatan Patah Tulang M. Barus Delitua	Jalan Delitua 75
+3.48681	98.68497	34	Restaurant	Rumah Makan BPK Ng Gessit	Jl. Besar Delitua - Medan No.81
+3.48691	98.67970	12	Hotel	Hotel O Modena Homestay Syariah Near SD Negeri 101798 Deli Tua	Deli Tua, Deli Serdang, Sumatera Utara, Indonesia, Medan
+3.48692	98.67983	42	Shop	Hendra	Jalan Besar Delitua 177
+3.48693	98.68415	37	Cafe	Kedai kopi kaban	Jalan LK IV No.73
+3.48696	98.67676	54	Beauty and barber	IRMA SALON ( Salon Perawatan Rambut Wanita )	Deli Serdang
+3.48696	98.69819	51	Other places	Klenteng Sun Lu Kong	Deli Serdang
+3.48699	98.69454	62	Other places	Sam City	Deli Serdang
+3.48712	98.64030	51	Other places	indojasamandiri_interior	Jl. Bunga Rampai IV Simalingkar B
+3.48719	98.68459	56	Beauty and barber	Tian Salon & Cosmetik	Jl. Taruna Apdn No.84
+3.48721	98.60174	41	Other places	Arimas Komputer	Jalan Karya 64
+3.48732	98.60120	71	Other places	Dingot Creative Studio	Jl. Karya No.58
+3.48742	98.68361	7	Cafe	Warung Kopi Adek Wawa	Jl. Besar Delitua
+3.48744	98.67957	36	Pharmacy	Klinik Sehat Prima	Jl. Deli Tua Pamah No.22
+3.48750	98.68539	7	Shop	VIRA Fashion	Jl. Kesehatan
+3.48762	98.60047	5	Government office	Kantor Kepala Desa Baru	Jl. Karya No.B A
+3.48762	98.63966	42	Other places	Johor Baru City	Medan
+3.48770	98.60030	46	Other places	Desa Baru Kecamatan Pancur Batu	Jalan Karya Desa Baru
+3.48775	98.68278	9	Restaurant	Fakultas Farmasi Institut Kesehatan Deli Husada	Institut Kesehatan Deli Husada
+3.48778	98.68316	16	Hospital	Rmh Sakit Sembiring Deli Tua	Jl. Besar Deli Tua
+3.48794	98.68363	29	Cafe	Cafe ODC	Jl. Besar Delitua - Medan No.140
+3.48795	98.68316	1	Hospital	Rumah Sakit Umum Sembiring	Jl. Besar Deli Tua
+3.48809	98.68439	27	Other places	SMP Negeri 1 Delitua	Jl. Taruna Apdn No.13
+3.48812	98.68452	36	Other places	Lapangan Sekolah	Delitua
+3.48815	98.68119	3	Shop	Toko Emas & Perak Mejuah-juah	Komplek deli old town.65, pintu F
+3.48815	98.68266	28	Restaurant	Akbid Deli Husada Deli Tua	Jalan besar 77 delitua kab.deli serdang - sumatera utara
+3.48829	98.67908	43	Other places	Bunga Indah Residence	Jl. Pantai Bunga, Pamah, Kec. Delitua Barat
+3.48830	98.68202	28	Shop	TK Singosari	Deli Serdang
+3.48832	98.66123	21	Church	Mesjid Nurul Amir	Jl. Besar Namorambe No.2
+3.48832	98.68135	20	Restaurant	Deli Old Town	Jl. Pamah delitua
+3.48833	98.67751	37	Cafe	Warung Kopi Hegin	Gg. Pantai Bunga
+3.48836	98.68253	33	Other places	Institut Kesehatan Deli Husada	Jalan Besar Delitua 79
+3.48837	98.68123	32	Other places	Toko Mas KlARA.M	komplek deli old town No, pajak
+3.48838	98.68288	18	Restaurant	Kampus Deli Husada RS.Sembiring	Deli Serdang
+3.48845	98.68122	6	Shop	Toko Emas Sembiring	Jalan pamah komplek deli old town BLOK H. No. 72 pasar
+3.48847	98.68128	2	Shop	TK Emas S. Pinem	Komplek Deli Old Town, Blok H No.76-77
+3.48852	98.69852	49	Other places	Sekolah Uli Arga	Jl. Mambang Diawan
+3.48855	98.68361	29	Beauty and barber	Betty Salon	Jl. Besar Delitua Depan RS SEMBIRING No.135
+3.48855	98.69712	51	Other places	Klinik Pratama Aset Husada	Jalan STM 4
+3.48856	98.68159	34	Shop	Toko Mas & Permata F. Sidauruk	Komplek Deli Old Town, Jl. Pamah Jalan Blok G No.18 Pintu E
+3.48868	98.68350	73	Other places	M. Barus KOST	Jl. Besar Delitua No.65-56
+3.48871	98.67978	28	Mosque	Masjid Tarbiyah Delitua-Pamah MEDAN	Jln. Delitua Pamah
+3.48891	98.68541	23	Church	GBKP Delitua Timur	Jl. Kesehatan No.70a
+3.48909	98.68100	31	Other places	Desi salon Delitua	Jalan Besar Delitua 73
+3.48909	98.68100	43	Other places	Rony Alviansyah Yamaha	Jalan Besar Delitua 73
+3.48910	98.68620	14	Minimarket	Toko Thisya	Jalan Kesehatan 70
+3.48913	98.60016	6	School	SMP Negeri 1 Pancur Batu	Jl. Jamin Ginting No.124
+3.48919	98.68424	70	Beauty and barber	Figlia Sulam Alis	Jl. Taruna Apdn No.41
+3.48924	98.60011	9	School	Pattern Music Course	Jl. Bakti No.99
+3.48927	98.68359	19	Restaurant	BPK Bandar Baru Deli Tua	Deli Serdang
+3.48927	98.68577	6	School	SMP Masehi Deli Tua	Jalan Kesehatan 43
+3.48934	98.68652	49	Other places	Jambur Prakarsa	Jl. Persatuan No.99
+3.48935	98.60010	32	Cafe	Kopi klotok barbar	Jl. Bakti No.99
+3.48949	98.68346	25	Church	GKII Delitua	samping praktek umum dr jingkat tarigan, Jl. Besar Delitua N
+3.48952	98.68504	17	Church	GBKP Runggun Delitua Timur	Deli Serdang
+3.48957	98.68085	68	Other places	Samura Raya	Jl. Deli Tua Pamah No.18
+3.48959	98.68505	37	Church	GBKP Nogio Church	Deli Tua Timur Deli Tua
+3.48961	98.68337	4	Minimarket	UD Deli Subur	Jl. Besar Delitua - Medan No.43
+3.48961	98.68568	41	Bank	Bank Syariah Mandiri PT	Jalan Kesehatan 84-86
+3.48968	98.66313	48	Other places	PT Gajah Mada Plastik	Deli Serdang
+3.48974	98.69595	34	Other places	SMP SMK Madani Marindal I	Jl. Pantai Rambung No.11
+3.48980	98.66201	14	Shop	Ud Sitepu Jaya	Deli Serdang
+3.48981	98.66163	43	Other places	Jambur Kuta Tengah	Jalan Besar Namorambe
+3.48981	98.66163	45	Shop	Makjeje Store Medan	Jalan Nipkarim Pasar III
+3.48981	98.68884	1	Church	Paroki St. Yosep Delitua	Jl. Sibiru-biru No. 1, Lk. V, RT 002, RW 003
+3.48987	98.66162	66	Beauty and barber	Pangkas Rudi	Jalan Besar
+3.48988	98.68333	6	Cafe	Warung Ginting Juma Padang	Jl. Besar Delitua
+3.48989	98.68336	18	Pharmacy	Apotek Ceria	Jl. Besar Delitua No.147
+3.49001	98.64388	20	Government office	Tpu Muslim Simalingkar B	Jl. Bunga Rampe IV No.53
+3.49002	98.68397	47	Beauty and barber	Wella Rose Group Deli Tua	Deli Serdang
+3.49026	98.68320	9	Shop	Toko Perabot Serba Ada Delitua	Delitua
+3.49034	98.68007	12	Place of worship	Vihara Buddha Ramsi	Gg. Kebun Sayur No.13
+3.49035	98.68451	1	Church	Paroki St. Yosep Delitua	Jl. Sibiru-biru No. 1, Lk. V, RT 002, RW 003
+3.49049	98.68020	14	Bank	BRI Deli Tua Cs_0811342428	Jl. Besar Deli Tua No. 97
+3.49054	98.68298	38	Other places	Polsekta Delitua	Jalan Pekan Delitua
+3.49056	98.68314	57	Other places	Yonarmed 2/105	Deli Serdang
+3.49058	98.68499	14	Hospital	Puskesmas Deli Tua	Jl. Kesehatan No.58
+3.49067	98.69304	26	School	Nurul Burhanuddin	Jl. Cemp. Dusun V
+3.49068	98.61794	17	Church	HKBP Eben Ezer Milala Tengah	Deli Serdang
+3.49072	98.60021	2	Shop	Putra Phonecell	Deli Serdang
+3.49078	98.68310	10	Shop	Pasar Deli Tua	Jalan Besar Deli Tua
+3.49082	98.60018	19	Cafe	Muas Coffee	Jl. Jamin Ginting
+3.49085	98.60063	12	Church	GBKP Simpang Tuntungan	Medan
+3.49092	98.68281	8	Minimarket	Pajak Deli Tua	Deli Tua
+3.49093	98.68353	45	School	Yayasan Abd Hakim Nasution	Jalan Besar Tembung Bandar Setia
+3.49095	98.66809	14	Church	GBKP Gedung Johor	Jalan Besar Namorambe
+3.49097	98.60033	51	Other places	Simpang Tuntungan	Medan
+3.49098	98.60001	21	Restaurant	Mie Rebus Ladang Bambu	Simpang tuntungan
+3.49102	98.60316	9	Church	PMCC	Jl. Let.Jend. Jamin Ginting No.29 KM 15 Simpang Tuntungan B
+3.49104	98.68304	39	Other places	Kantor Pemadam Kebakaran Deli Tua	Delitua
+3.49115	98.60040	72	Beauty and barber	REA SALON	Simp tuntungan arah ke 1,samping baim loundry no
+3.49119	98.68375	52	Other places	Jambur Stargin	Jalan K. A. Stasiun Delitua
+3.49131	98.68260	15	Restaurant	Rumah Makan Segar Ria To Eng	Jl. Utama No.22
+3.49137	98.65865	25	Hotel	Perumahan Bhumi Johor Asri	Jl. Penampungan No.Desa
+3.49149	98.67760	42	Other places	Sekolah Putra Bangsa Berbudi	Deli Tua Tim Deli Tua Tim. Kec. Deli Tua
+3.49151	98.60659	46	Other places	Winaya Advertising	Jalan Simpang Kongsi 35
+3.49151	98.60659	47	Other places	Ginbers advertising	Jl. Simpang Kongsi No.40
+3.49157	98.68233	26	Cafe	KEDAI KOPI	Gg. Mesjid
+3.49169	98.60184	44	Church	Rela Ginting	Jalan Jamin Ginting 45
+3.49169	98.60184	63	Other places	Kembaren Holidays	Medan
+3.49173	98.60090	58	Other places	Oke Photo Studio	Jl. Jamin Ginting No.36
+3.49175	98.60126	5	Cafe	Alii Cafe	Jl. Jamin Ginting No.35
+3.49177	98.60182	50	School	Spekta Academy Kabanjahe	Jl. Jamin Ginting, Ketaren
+3.49180	98.60139	47	Car and motorbike	Showroom Motor Perkuah Ate Simbelin	Jalan Jamin Ginting 31 E Simpang Tuntungan
+3.49181	98.60133	26	Cafe	Sarina Kopi	Medan
+3.49187	98.68262	2	Shop	Berkawan Shop	Jl. Besar Delitua No.5
+3.49195	98.60744	29	Mosque	Mushola Nur Yatin	Jl. Simpang Kongsi
+3.49195	98.68276	90	ATM	Bank BRI CRM Unit Deli Tua	Jl. Besar Delitua No.97
+3.49197	98.60142	38	Shop	Elkha Tupperware	Jl. Jamin Ginting No.29 km 15
+3.49199	98.68520	24	Church	Pastori GPdI Moria Delitua	Jl. Kesehatan No.55
+3.49206	98.67947	24	Health	Klinik Buddha Indonesia	Gg. Bayur 1 No.1
+3.49209	98.60069	34	Other places	Perumahan Namura Indah	Jl. Glugur Rimbun, Simpang empat, Namo Rangkup, Kabupaten De
+3.49215	98.67947	20	School	SMA Delitua School	Deli Serdang
+3.49217	98.68256	4	Shop	Deli Ponsel	Jl. Besar Delitua No.53
+3.49219	98.68253	5	Shop	Toko Tarigan Elektronik	Jl. Besar Delitua No.2
+3.49221	98.60150	17	Cafe	New cafe Ngopi Alumni	Jl. Jamin Ginting
+3.49223	98.68253	25	Shop	Victory Electronic	Deli Serdang
+3.49227	98.67964	39	Other places	Deli Old Town	Jl. Pamah delitua
+3.49241	98.68246	28	Other places	Western Union	Jl Besar Deli Tua No 17, Mekar Sari Deli Tua
+3.49241	98.69466	54	Other places	Mesjid Tawakal	Deli Serdang
+3.49243	98.69798	44	Shop	HandMade Shop	Gg. Rahayu
+3.49245	98.61658	8	Church	HKBP Maranatha Namobintang	Unnamed Road
+3.49246	98.68240	12	Shop	Mei Mei Ponsel	Jl. Besar Delitua No.48
+3.49247	98.68253	6	Restaurant	Leo Bakery	Jl. Besar Delitua No.3
+3.49249	98.69598	50	Other places	GM Water	Jl. Pantai Rambung No.11
+3.49257	98.68231	12	Mosque	Masjid Jamik Asyakirin Deli Tua	Deli Serdang
+3.49260	98.68226	26	Restaurant	Toko Putri Jaya	Jalan Besar Delitua 46
+3.49267	98.60229	52	Other places	Maria photo studio	Jl. Jamin Ginting No.km 14
+3.49268	98.68227	7	Car and motorbike	Jaya Servis	Jl. Besar Delitua - Medan No.46
+3.49269	98.68091	39	Other places	Perumahan Bayur Permai	Jl. Besar Deli Tua Perum. Bayur Permai
+3.49276	98.68161	28	Other places	Sma Swasta Deli Tua School	Jalan Bayur 3
+3.49279	98.61949	38	Church	HKBP Ebenezer Ress. Pancur Batu Lutheran Church	Medan
+3.49281	98.68240	11	Mosque	Masjid Jami As Syakirin	Jl. Besar Delitua No.34
+3.49295	98.68209	40	Shop	Mauren Optik	Deli Serdang
+3.49298	98.68208	24	Restaurant	SS Fried Chicken	Jl. Besar Delitua No.40
+3.49303	98.61369	33	Cafe	Pondok Kopi Poltak	Jl. Pertanian
+3.49303	98.66690	18	Church	GKII Namorambe	Jl. Besar Namorambe
+3.49307	98.69704	35	Shop	Kia Music	Gg. Rahayu
+3.49312	98.69631	9	Restaurant	Warung Dimas	Gg. Rahayu Jl. Marindal
+3.49317	98.60249	47	Car and motorbike	Bengkel 366	Deli Serdang
+3.49324	98.61630	30	Shop	Panglong Aurel Barus	Medan
+3.49326	98.68215	44	Car and motorbike	Tekun Jadi Mobil	Jl. Besar Delitua Jl. Teratai No.samping
+3.49331	98.60764	28	Cafe	Warkop Latersia	Jl. Simpang Kongsi
+3.49333	98.69127	7	Hotel	Affalya Indah Residence	Affalya Indah Residence Jl. Setia No.1 Blok A
+3.49334	98.61780	20	Mosque	Masque of Al Ikhlas	Medan
+3.49337	98.66689	1	Hospital	RSU Kasih Insani	Jl. Besar Namorambe No.10-15
+3.49343	98.61964	32	Church	Gmi Namobintang	Medan
+3.49343	98.66790	35	Other places	Komplek Namori Village	Jalan Karya Jaya
+3.49347	98.66788	41	Other places	Danau Toba, Prapat	Medan
+3.49348	98.66787	48	Other places	Perumahan konsep belanda Medan Resort City	jln.karya jaya
+3.49352	98.61018	14	Park	Hairos Indah Waterpark	Hairos Indah
+3.49356	98.69625	46	Restaurant	Toko Tarigan	Jl. Pantai Rambung No.56
+3.49357	98.68206	4	Shop	Zon Ria	Jl. Besar Delitua 18 G-Z
+3.49368	98.67693	45	Shop	Mancis 88	Jalan Bayur. 1 Perumahan Deli Garden 2, Blk. B No.8
+3.49374	98.68195	16	Bank	Bank Sumut	Jl. Pahlawan Deli Tua- Medan No.20
+3.49375	98.68207	20	Shop	Ratu Plaza Hp	Jl. Besar Delitua - Medan No.18E
+3.49380	98.68208	19	Bank	Bank Mandiri	CS, Jl. Besar Delitua No.18b
+3.49381	98.66118	14	Restaurant	BPK Bandar Baru Deli Tua	JL. Besar Deli Tua
+3.49385	98.68182	53	Other places	Deli Garden	Perumahan deli garden Jl No.1
+3.49390	98.60384	55	Car and motorbike	Door Smeer Halihap	Door Semer Halihap, Jl. Jamin Ginting No.24
+3.49393	98.60120	10	Shop	Dovi monza	Jl. Bunga Kardiol No.36
+3.49393	98.60749	47	Other places	Rudi Ginting	Jalan Jamin Ginting 2
+3.49394	98.66798	13	Church	GBKP Gedung Johor	Jl. Besar Namorambe
+3.49402	98.67731	27	Restaurant	Perumahan Deli Garden2 Blok B.04	Deli Serdang
+3.49402	98.68196	74	ATM	ATM BNI KK Deli Tua	Jl. Besar Delitua
+3.49403	98.67662	29	Health	Bidan Borneng	Perumahan Deligarden 2, Jl. Bayur No.02 Blok J
+3.49406	98.60440	23	Shop	Fajar Aquarium	Deli Serdang
+3.49406	98.64490	73	Other places	Jual Rumah River Valley	Bunga Rampe Simalingkar, Jalan Letjen Jamin Ginting 166
+3.49406	98.68195	22	Restaurant	Quality Fried Chicken	Jl. Deli Tua Pamah
+3.49409	98.68201	18	Shop	Warmat - Warung Hemat	Komplek Rispa 4, Jalan Kelapa IV 10
+3.49409	98.68546	7	Cafe	Warkop Asli	Jl. Kesehatan
+3.49410	98.69547	48	Other places	Lapangan Sepakbola SSB Putra Pespa	Deli Serdang
+3.49413	98.68209	29	Car and motorbike	CV. Deli Motor	JL. Deli Tua, No. 274 BCDE 20355
+3.49416	98.68205	20	Car and motorbike	Honda Motor Medan	Jalan Deli Tua Pamah 274B
+3.49417	98.68578	12	Restaurant	Jambur Deli Persada Delitua	Deli Serdang
+3.49418	98.61566	29	Church	Yayasan Gereja Kristen Baitha	Jalan Kapten Muslim
+3.49419	98.67709	62	Beauty and barber	Rose's Beauty	Jl bayur, Perumahan Deli Garden 2, Blk. C No.16
+3.49422	98.69405	58	Other places	Klinik Fatimah Ali	Jalan Setia Pasar III, Jl. Marindal I No.19
+3.49423	98.60756	18	Church	GKPS Pancur Batu	Deli Serdang
+3.49424	98.68724	32	Other places	Anagata Haus	Jl. Setia
+3.49425	98.69600	38	Other places	Lion Parcel Setia Pasar Tiga	Jalan Setia, Simpang empat, Pasar tiga Marindal satu
+3.49426	98.66410	29	Travel	Multi Pratama Asia	Dusun III, Jl. Penampungan Gg. Bersama No.V
+3.49427	98.61574	23	Church	Gereja Kristen Baithani, GKB JEMAAT NAMO BINTANG	Jl. Perumahan Milala
+3.49430	98.61543	40	Other places	Panti Asuhan Anugrah	Jl. Perumahan Milala
+3.49431	98.60513	40	Car and motorbike	Manalu Motor	Jl. Jamin Ginting
+3.49432	98.65963	27	Other places	Toko kaca dan alumnium Service aulia jaya	Deli Serdang
+3.49439	98.66836	13	Government office	Kantor Desa Deli Tua	Jalan Besar
+3.49439	98.68189	39	Shop	OPTIK UMMI	Deli Serdang
+3.49439	98.69139	2	Restaurant	Yulia Home Bakery	Jalan Pasar I 3
+3.49440	98.69781	39	Other places	Toko Al Fahri	Jl. Suka Tenang Desa Marindal I Pasar 3 Dusun X
+3.49442	98.68388	63	Beauty and barber	Andri Salon	Jalan husni tamrin 8
+3.49446	98.60492	18	School	J-English Pancur Batu	Jalan Jamin Ginting 20
+3.49446	98.60593	15	Shop	Nusantara Elektronik	Jalan Jamin Ginting 14
+3.49447	98.60482	5	Hotel	Hotel Sentabi Panembahen	Jl. Jamin Ginting No.Km, 14 5, RW.Kec
+3.49449	98.68665	17	Church	GBKP Runggun Delitua Timur	Deli Serdang
+3.49451	98.68184	8	Bank	PT BPR NBP 20 Delitua	Jl. Besar Delitua - Medan No.14
+3.49452	98.60773	54	Other places	Brastagi	Jalan jendral jamin ginting
+3.49452	98.61583	28	Other places	Yayasan Anastasia	Jalan Letjen Jamin Ginting 14
+3.49456	98.69201	29	Restaurant	Bakso Horor	Deli Serdang
+3.49459	98.68692	52	Other places	Setia Gading Permai	Jl. Setia Blk. A No.7
+3.49461	98.61366	21	Church	GPdI Lahai-Roi Namo Bintang	Jl. Pertanian
+3.49468	98.69611	64	Beauty and barber	Angelia Salon	Jl. Kebun Kopi No.256
+3.49470	98.61698	22	Hospital	Klinik Thasya	Jl. Perumahan Milala No.10
+3.49474	98.68173	38	Other places	Kantor Pos Delitua	Jalan Besar Delitua 58
+3.49476	98.61648	40	Other places	Perumahan Milala Griya Rumah Tengah	Medan
+3.49479	98.61607	14	Minimarket	Print Fotocopy Alat Tulis Simpang Gardu	Perum. Griya Rumah Tengah Blok B3 No. 12, Namo Bintang
+3.49481	98.69618	6	Shop	Rafika Kids Collection	Jl. Kebun Kopi Jl. Marindal No.256 a pasar 3
+3.49482	98.68021	27	Restaurant	Aroma Dimsum & Pancake	Gg. Gedek No.14
+3.49486	98.60677	2	Shop	Calista Florist	Komplek Putra Panorama Vista Jl. Jamin Ginting No.13
+3.49487	98.60599	6	School	SMK Gelora Jaya Nusantara	Deli Serdang
+3.49497	98.60662	26	Shop	Berkat Ganda Plastik	Jl Jamin Ginting Ginting, Simp. Kongsi
+3.49498	98.60664	29	Cafe	Warkop Karoja	perumahan putra panorama vista
+3.49499	98.66653	19	Church	GJAI Gedung Johor	Jl. Penampungan
+3.49500	98.60664	25	School	Bharlind School	Deli Serdang
+3.49512	98.66918	16	Shop	Alank Ponsel 2	Jl. Besar Namorambe No.2
+3.49520	98.67815	18	Restaurant	Perumahan Deli Gharden 2	Deli Serdang
+3.49529	98.66756	15	Restaurant	PT.Sentaplas	Deli Serdang
+3.49532	98.61471	7	Church	GSJA "Immanuel Namo Bintang" - INB	Jalan Perumahan Milala, Simpang Gardu - Medan
+3.49544	98.66956	42	Other places	Sma Islam Plus Alhaidar	Jl. pembangunan, Namorambe - Deli Serdang
+3.49550	98.68185	-6	Indomaret	Indomaret	Jl. Deli Tua
+3.49550	98.69614	5	Shop	Ragil Ponsel	JL Marendal 1, Gang Pasar 3, Petumbak, Deli Serdang
+3.49555	98.60825	2	Park	Hairos Water Park	Jl. Jamin Ginting No.14
+3.49561	98.64371	19	Church	GPDI Smirna	Jl. Bunga Rampai VII
+3.49564	98.68080	35	Other places	SMA Singosari	Jln. Besar Medan Delitua Km 11 no. 01
+3.49567	98.69604	28	Mosque	Masjid Al-Muhtadin	Deli Serdang
+3.49571	98.68152	37	Other places	Asrama Militer Batalyon Armed 2 Medan	Jalan Delitua Namorambe 6
+3.49575	98.60700	55	Other places	AkPar Nusantara Medan	Jl. Jamin Ginting No.KM 14, RW.5
+3.49589	98.68177	60	Other places	SMP Swasta Singosari	Jalan Besar Medan Deli Tua I Km 11 1, Delitua
+3.49596	98.67939	3	Restaurant	Kepiting Beserak Mansyur	jln.besar delitua
+3.49597	98.68175	29	Other places	Yayasan Pendidikan Singosari	Jl. Besar Delitua No.KM.11 No.1
+3.49603	98.60839	24	Government office	UMKM Centre Pemerintah Kota Medan	Jl. Jamin Ginting No.KM. 14,5
+3.49614	98.68181	44	Other places	Kantor Koramil 15/DT	Jl. Deli Tua Pamah No.16
+3.49619	98.60192	54	Other places	Majelis Ta'lim Mahabbatun Nur	Jln. bunga kardiol, ladang bambu, medan tuntungan
+3.49623	98.61357	25	Shop	Raya Modiste	jln pertanian perumahan milala
+3.49623	98.61613	40	Other places	Komplek Milala	Jalan Jamin Ginting
+3.49626	98.68166	50	Other places	PDAM Tirtanadi	Jl. Medan - Pematang Siantar Jl. Koramil No.81
+3.49627	98.61201	29	Minimarket	Rasyid Ginting	8f650d44371545b
+3.49627	98.68171	9	Shop	Asri Houseware	Jl. Besar Delitua - Medan
+3.49640	98.61497	14	Park	Pandia's House	Griya Milala Rumah Tengah Blok A4 no 05
+3.49647	98.68226	31	Car and motorbike	Ibnu Jaya Motor	Jl. Purwo Jl. Koramil No.63
+3.49655	98.68363	35	Restaurant	Mie Sop Kampung Bu Mindri	Sebelum Rel, Jl. Koramil
+3.49665	98.60996	29	Hotel	Mutiara Hawai Hotel	Jalan Letjen Jamin Ginting Km 8,6
+3.49668	98.66390	38	Other places	Komplek taman harapan permai (namorambe)	Deli Serdang
+3.49669	98.68107	28	Other places	Bengkel SS Sentosa	Jalan Besar Delitua No.KM, RW No.11
+3.49673	98.69616	37	Shop	Ahza Shop	Jalan Besar Marendal 3
+3.49677	98.67683	28	Restaurant	Warung Belut Singa Raja	Tuntungan
+3.49678	98.60989	4	Hotel	Delta Hotel	JL Jamin Ginting, KM 14, 5 No. 77
+3.49687	98.68101	70	Other places	Armay Developer	Jl. Setia Marindal Pasar III - Deli Tua
+3.49691	98.60780	21	Shop	Anggrek Moenthe	Jl. Bunga Turi II Gg. Anggrek No.6
+3.49691	98.68121	23	School	MTs YPI Delitua	Jl. Purwo
+3.49695	98.68671	39	Travel	H&S Delitua PPOB & Tiketing Travel Umroh & Haji	Jalan Delitua 1
+3.49699	98.61145	27	Mosque	Masjid Al-Wathan	Deli Serdang
+3.49702	98.60925	40	Other places	Perumahan Milala Griya Rumah Tengah	Medan
+3.49704	98.68141	23	Restaurant	R. A Home Bakery	Jl. Rampah, Desa batu mbelin
+3.49711	98.66996	51	Other places	Desa rimo Mungkur Simalem	Jln Besar Namo Rambe Sembahe
+3.49713	98.60524	52	Other places	Sekolah Swasta Alam Bukit Hijau Medan	Kec. Medan Tuntungan, Kota Medan
+3.49718	98.68070	14	Shop	Toko Matahari	Jalan Besar Delitua - Medan 5
+3.49718	98.69613	35	Other places	Grand Mekarsari Park	Jl. Kebun Kopi Marendal, Gg.Roso, Desa Kedai Durian, Kec. De
+3.49720	98.61111	45	Travel	Jalur Rel KA non-aktif lintas cabang Kampungbaru-Arnhemia (Pancurbatu)	Deli Serdang
+3.49720	98.68074	53	Other places	Kantor Notaris dan PPAT Buchler Tarigan	Jl. Besar Delitua No.208
+3.49728	98.68067	25	Restaurant	Dini Cafe	Jl. Besar Delitua No.2
+3.49728	98.68070	32	Car and motorbike	Halim Jaya Motor	Jl. Besar Delitua - Medan No.5
+3.49731	98.66988	18	Mosque	Masjid As-Salam	Komplex PU Jalan Medan, Jl. Besar Namorambe Lingkungan 6
+3.49732	98.61104	23	Minimarket	Ud pelangi	Medan
+3.49733	98.68069	53	Other places	Sri Uswati	Notaris SRI USWATI,SH,SpN, Jl. Besar Delitua No.2
+3.49734	98.61076	47	Other places	Griya Rumah Tengah Namo Bintang	Jalan Letjen Jamin Ginting
+3.49738	98.68079	39	Car and motorbike	Shaqira Motor	Jalan Besar Delitua 73
+3.49742	98.68066	14	Restaurant	Rumah makan Ampera Baru	Jalan Pahlawan Deli Tua- Medan
+3.49745	98.68077	33	Restaurant	Warung Bunda	Deli Serdang
+3.49753	98.60217	28	Hospital	Klinik Bersalin Babar Sari	Medan
+3.49760	98.61359	37	Other places	Sungai Siput	Medan
+3.49761	98.60558	39	Other places	Sekolah Alam Bukit Hijau Medan	Baru Ladang Bambu, Medan Tuntungan
+3.49779	98.64317	29	Other places	SMP Negeri 21 Medan	Jl. Bunga Rampe Raya
+3.49784	98.64554	42	Other places	Penjahit Romi	Jalan Bunga Rampe Raya
+3.49788	98.64669	25	School	Putra Sejahtera	Medan
+3.49791	98.64561	53	Other places	Persatuan Motor Jupiter Mx Medan - MJmx	Jl.bunga rampe raya Simalingkar B
+3.49791	98.69794	40	Other places	Pondok Pesantren Al Husna Marindal	pasar 3, Jl. Pelajar
+3.49799	98.69846	36	Government office	Marina Mutiara Residence	Jl. Pelajar No.23
+3.49808	98.64575	23	School	Putra Sejahtera	Medan
+3.49814	98.60908	-4	Gas station	SPPBE Lau cih	Deli Serdang
+3.49814	98.68403	70	Other places	Tabiat Architect	Jalan Genteng 14
+3.49822	98.65349	27	Government office	Pemakaman Kristen Simalingkar B	Medan
+3.49826	98.64586	61	Other places	Peti Mati Nasional	Jl. Bunga Rampe IV
+3.49828	98.65377	20	Government office	TPU Kristen Simalingkar	Simalingkar B
+3.49829	98.69689	50	Other places	Perumahan Villamera	Jl. Pelajar
+3.49832	98.69606	23	Restaurant	KEDAI Burger Merapi	Jalan Kebun Kopi Marindal I Pasar III Depan Alumex
+3.49835	98.61090	8	Cafe	Pondok Kita	Jl. Jamin Ginting No.KM. 14,5
+3.49835	98.68111	28	Mosque	Masjid Al-Muttaqin	Patumbak Kampung, Petumbak
+3.49839	98.64553	33	Government office	Jambur Haleluya	Jl. Bunga Rampai Raya
+3.49840	98.63299	36	Other places	Sungai Tualang (vattendrag i Indonesien, Sumatera Utara, lat 3,50, lon	Deli Serdang
+3.49843	98.60333	19	Government office	Balai Benih Ikan Kota Medan	Deli Serdang
+3.49844	98.63444	38	Other places	Kota Mandiri Bekala	Jalan Meranti 1, Simalingkar A, Kec. Pancur Batu, Kab. Deli
+3.49851	98.69401	49	Other places	Alfo Citra Abadi PT	no. 6, Pasar 3, 20361, Gg. Pembangunan
+3.49852	98.69437	39	Other places	ALCA METALS | Aluminium Extrusion Factory & Exporter	Jl. Pembangunan No.6 Pasar 3 Dusun X Desa Marendal I, Kec. P
+3.49853	98.64729	8	Church	Gereja GBKP Rg Simalingkar B	Jl. Bunga Rampai Raya
+3.49854	98.64634	71	Other places	Liongrapher Reseller Photostory	KEL, JL. Bunga Rampe LK.V SIMALINGKAR-B MEDAN
+3.49854	98.68021	42	Other places	Perumahan subsidi Program Sejuta Rumah Medan - Deli Serdang	Jalan Besar Delitua 28
+3.49858	98.68217	6	Cafe	Warkop Insom	Jl. Purwo
+3.49870	98.64737	27	School	Budi Murni Dua Medan (Sd-Smp-Sma )	Jl. Kapt. Purba I P. Simalingkar, Medan
+3.49872	98.61123	-22	Alfamidi	Alfamidi Jamin Ginting	8f650d44378c7ad
+3.49876	98.60232	49	Other places	Ayah Yatim Indonesia	Medan
+3.49876	98.68040	52	Other places	Klinik Rahmita	Jalan Pasar I
+3.49883	98.61170	50	Other places	Medan berastagi	Medan
+3.49886	98.64478	23	Church	Gbi Mawar Saron	Medan
+3.49893	98.67162	40	Other places	Perumahan Griya Mandiri	Jalan Raya Medan Namorambe
+3.49894	98.69838	40	Restaurant	Pabree The Drink and Coffee	Jl. Pelajar, Gg. Impres Gg. Pena 1
+3.49901	98.61107	17	Sport	Futsal Rajawali-Medan	Medan
+3.49901	98.66584	17	Park	Taman Wisata Medan Resort City, Medan Johor	Johor
+3.49901	98.69500	34	Restaurant	PT Agrosari Sentraprima	Deli Serdang
+3.49910	98.61097	16	Sport	Futsal Eagle 3	Jl. Jamin Ginting, KM. 14, Kel. Sidumulyo, Kec. Medan Tuntun
+3.49912	98.60883	26	Cafe	Rumah Makan Ajibuhara	Deli Serdang
+3.49915	98.68028	28	School	Kursus RAB MEDAN	Jalan Deli Tua - Medan komplek SANUR WALK Km. 8,5 Desa Sukam
+3.49915	98.68028	53	Other places	Smk Multimedia Istiqlal	Deli Serdang
+3.49929	98.66583	9	Restaurant	Kedai Bang Arya	Komplek graha deli permai blok b 2 no 24
+3.49935	98.68030	5	Shop	Sport pancing & musik	jl. besar Deli Tua, toko REZEKI sport pancing dan musik
+3.49935	98.68030	52	Other places	Pengeboran Sumur Bor	Deli Serdang
+3.49935	98.68030	53	Other places	Kekelengen Si Lakeri Keri	Deli Serdang
+3.49937	98.60340	3	School	Gemari Today - Sekolah Alam Gemari	Jalan Bunga Gayong ,Kelurahan ladang bambu,kecamatan medan t
+3.49943	98.61121	3	Government office	Kantor SAR Medan - SUMUT	Jalan Jamin Ginting 93
+3.49946	98.67669	14	Restaurant	Roti Bakar Geger - THE MILKY WAY	Setia Budi Square
+3.49957	98.64413	17	Church	GBI Simpang Beo Laudendang	Gereja Bethel Indonesia Jl.perhubungan simpang beo laudendan
+3.49957	98.64413	67	Other places	High Pass	Jl Bunga Rampe gg Bunga Rampe Simalingkar B
+3.49958	98.64816	66	Other places	Jadi Production	Jl. Bunga Rampai
+3.49959	98.64407	25	Church	Gereja Pentakosta Indonesia Simalingkar	Medan
+3.49961	98.68030	16	Hotel	Mayhome Residence Perumahan Johor	Deli Tua, Namorambe, Deli Serdang Regency, North Sumatra 203
+3.49961	98.68030	26	Government office	RSU Sembiring Delitua	Deli Serdang
+3.49967	98.67647	16	Restaurant	Perum KPUM Delitua Medan	Deli Serdang
+3.49970	98.68027	9	Car and motorbike	Subur Motor	Jalan Deli Tua 2
+3.49976	98.60752	4	Restaurant	RM Singa Raga Jaya	Jl. Bunga Turi II
+3.49981	98.68062	50	Other places	MIS Al Khairat	Gg. Madrasah No.15
+3.49983	98.67989	39	Car and motorbike	Hidup Baru	Jalan Besar Deli Tua 18
+3.49984	98.61134	13	Church	GSRI Medan Sidomulyo	Jalan Letjen Jamin Ginting, Medan Tuntungan
+3.49997	98.67986	32	Shop	Ginting Durian	Deli Serdang
+3.49997	98.67998	16	Hospital	Klinik Pratama Kasih Ibu	Deli Serdang

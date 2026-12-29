@@ -1,0 +1,801 @@
+-8.10003	115.12434	2	School	Rumah Belajar Rainbow (Jeri & Kristina)	Perumahan Puri Artha No. 231
+-8.10005	115.13883	17	Shop	Dewata Organik Bonsai	Unnamed Road Unnamed Road
+-8.10008	115.12357	38	Other places	Perum Bali Artha	Buleleng
+-8.10010	115.10371	14	Hotel	Ardinata Kos 1	Jl. Pulau Komodo, Gang Jeruk
+-8.10015	115.10675	55	Other places	Sanggar Seni Suara Mustika	Buleleng
+-8.10017	115.10370	26	Other places	CV. Werdi Media	Jalan Pulau Komodo, Desa/ Kelurahan Banyuning
+-8.10028	115.10088	12	Restaurant	JFC Surapati	Jl. Surapati
+-8.10044	115.11967	52	Beauty and barber	NiLuh SALON	Gg. Kutilang
+-8.10053	115.10286	33	Beauty and barber	Ayu Salon	Jl. Pulau Komodo
+-8.10054	115.14292	37	Restaurant	WR KEMBAR	Perumahan sangsit permai No.blok 3
+-8.10061	115.10285	34	Beauty and barber	Pangkas Rambut Vendetta	Jl. Pulau Komodo
+-8.10065	115.10287	4	Restaurant	Toko Bali Mardana	Jl. Pulau Komodo
+-8.10074	115.10278	1	Hospital	RSIA Puri Bunda Singaraja	Jl. Pulau Komodo
+-8.10079	115.11949	41	Restaurant	Es Comel Penarukan	Buleleng
+-8.10103	115.10224	37	Hotel	Bali Graha Residence	Jl. Pulau Komodo
+-8.10117	115.14349	58	Other places	Btn Sangsit Permai	Jl. Raya Abasan - Sangsit
+-8.10118	115.10269	34	Shop	Sumber Suara	Jl. Pulau Komodo
+-8.10138	115.11976	10	Shop	Rockpizz Singaraja	Jl. Samratulangi No.69
+-8.10150	115.13319	39	Other places	Tukad Kubulinggah	Buleleng
+-8.10164	115.10352	52	Other places	Jero Karang Batuaya	Gg. Timbul No.1
+-8.10167	115.10328	60	Other places	The Sanjaya's Private House	Gg. Timbul No.7B
+-8.10207	115.10262	23	Place of worship	Pura Dalem Kresek	Jl. Pulau Komodo
+-8.10210	115.10252	25	Shop	Delta Komputer	Banyuning Buleleng
+-8.10220	115.12012	71	Other places	Geometric House	Jl. Samratulangi No.83
+-8.10223	115.10191	38	Shop	IJC Plants House Bali	Gg. Mangga No.1 No 3
+-8.10238	115.10248	8	Restaurant	Pelangi Bakery And Cake	Jalan Pulau Komodo Banyuning Kec. Buleleng
+-8.10275	115.10214	1	Shop	RADJACOMS	Jl. Pulau Komodo
+-8.10289	115.10232	18	Restaurant	Penggak Kau Bulu	Jalan Pulau Komodo 23
+-8.10303	115.10217	59	Other places	Jepun Net	Jl. Pulau Komodo No.4
+-8.10303	115.10226	10	Restaurant	Cobek Bakar Singaraja	Jalan Pulau Komodo 8
+-8.10306	115.10921	47	Other places	Krisna Graha Penarungan 2 F3	Jl. Pulau Seribu
+-8.10307	115.10920	38	Government office	Perumahan Krisna Graha Penarungan 2 Blok D4	Jl. Pulau Seribu
+-8.10312	115.10333	3	School	Sanggar Dwi Mekar	Gg. Kedongdong
+-8.10340	115.10156	6	Car and motorbike	Bengkel Blitz	Jalan P komodo
+-8.10340	115.11973	49	Beauty and barber	Beautylashes.studio	Jl. Setia Budi No.07
+-8.10344	115.17718	2	Restaurant	Pasar Intaran Bali Utara	Jl. Gn. Batur
+-8.10352	115.17683	40	Restaurant	Pengalaman Rasa Gastronomy	Rumah Intaran, Jl. Gn. Batur
+-8.10355	115.17734	35	Other places	Rumah Intaran	Desa Bengkala, Kecamatan Kubutambahan Kabupaten Buleleng
+-8.10357	115.10115	41	Shop	Cherio Baby & Kids Shop	Jalan Ngurah Rai 68
+-8.10362	115.16526	41	Other places	Munduk Banteng	Buleleng
+-8.10376	115.11996	14	Shop	Delta Computer	Banyuning
+-8.10395	115.10173	39	Cafe	OKS	Buleleng
+-8.10409	115.10754	72	Other places	Laundry Express	Depan Stah Mpu Kuturan Banyuning Indah
+-8.10425	115.11285	40	Other places	Nawacita Law Office	Jalan Angsoka No.17 Singaraja
+-8.10437	115.10655	35	Shop	Ajeg Busana Bali	Jl. Pulau Obi
+-8.10443	115.13058	11	Government office	Desa Wanagiri	Jalan Singaraja Denpasar
+-8.10443	115.13058	51	Other places	Sari Makmur Bangunan	Desa jinengdalem
+-8.10449	115.10188	2	Minimarket	Toko Arta Sanjaya	Jl. Pulau Komodo No.66
+-8.10450	115.12150	33	Restaurant	Sambel mamo	Buleleng
+-8.10451	115.15994	51	Other places	Yayasan Sahabat Peduli Kasih Panti Asuhan Ganesha Sevanam	Jl. Raya Desa
+-8.10462	115.10794	37	Cafe	Tantri Coffee	Jl. Pulau Seribu No.108
+-8.10467	115.15988	39	Other places	Pondok Santhi Ganesha Pudja	Jl. Raya Singaraja - Sawan KM 12 Desa Jagaraga Kec. Sawan
+-8.10470	115.10680	14	Shop	Toko Ajeg Building	Jalan Pulau Obi
+-8.10473	115.17795	27	Hotel	Celuk Agung Hotel & Resort	Jalan raya anturan
+-8.10489	115.11771	23	Restaurant	Warung Cak Kempul	Gg. Sawo I
+-8.10502	115.10216	5	School	PAUD Terpadu Lila Hita	Jalan P. Komodo
+-8.10502	115.11775	14	Hotel	Br Satria Penarukan	Bale Banjar
+-8.10508	115.15992	58	Other places	Patung dan Museum Puputan Jagaraga	Jl. Raya Desa
+-8.10515	115.10225	33	Car and motorbike	Bengkel Swastawan	Jl. Pulau Komodo
+-8.10519	115.11732	40	Other places	Br Sidayu Penarukan Singaraja	Buleleng
+-8.10525	115.16019	45	Other places	Pura Merajan Arya Dauh Jagaraga	Pura Merajan Arya Dauh Jagaraga
+-8.10537	115.16009	15	Attraction	Monumen Perang Jagaraga	Jagaraga Sawan Jagaraga Sawan
+-8.10547	115.13067	15	Sport	Ganesha_gym_sinabun	Buleleng
+-8.10548	115.11729	54	Car and motorbike	Sumerta Motor	Buleleng
+-8.10550	115.11768	42	Other places	Desa Penarukan,,banjar Sidayu	Buleleng
+-8.10551	115.10229	30	Restaurant	Angkringan Papayu	Jl. Pulau Komodo No.82
+-8.10582	115.10213	6	Restaurant	Wr makan garasi JOE	Jalan Pulau Komodo 53
+-8.10589	115.11689	47	Shop	Toko Dupa Dewata520	Jl. Setia Budi No.69
+-8.10590	115.10239	5	Restaurant	Warung Makan Ayam Guling Pan Siut	Jl. Pulau Komodo
+-8.10591	115.16089	31	Place of worship	Pura Dalem Jagaraga	Jagaraga Sawan
+-8.10596	115.11819	37	Place of worship	Pura Dadia Dalem Segening	Buleleng
+-8.10599	115.13111	22	Shop	Pertenunan Artha Dharma	Desa Sinabun, 81171, Singaraja
+-8.10613	115.11645	31	Other places	Nada Studio Musik	Jl. Setia Budi No.58
+-8.10616	115.11662	11	Shop	Brata Elektronik 2	Jl. Setia Budi No.69a
+-8.10629	115.13113	26	Shop	Weda Shop	Buleleng
+-8.10631	115.14629	52	Other places	Braban Temple Abasan	Buleleng
+-8.10632	115.16048	32	School	Sd N 3 Jagaraga	Jl. Raya Desa
+-8.10644	115.10317	48	Other places	Salwa studio comunity	jalan komodo Kelurahan Banyuning
+-8.10644	115.11168	42	Other places	Perumahan Graha Arjuna Br. Penarungan Singaraja	Jln. Pulau Seribu Gg. Arjuna IIA No. 18 Singaraja
+-8.10647	115.13809	24	Place of worship	Pura Agung Menasa	Br dinas menasa
+-8.10653	115.11107	9	Restaurant	BakeryMama	Jl. Pulau Seribu Gg. Arjuna II A No.9
+-8.10655	115.11037	30	Beauty and barber	Anasthasya Salon and Spa	Jl. Pulau Seribu Gg. Arjuna II No.7
+-8.10659	115.13860	61	Other places	SDN 3 Sinabun	Buleleng
+-8.10666	115.12282	26	Shop	warung wifi cahaya	Jl. Ratulangi No.143
+-8.10673	115.10259	27	Restaurant	Warung Ayu Bercahaya	Jl. Pulau Komodo 1000x I
+-8.10678	115.10294	17	Sport	Dfc Gym	Jalan Pulau Komodo 56
+-8.10686	115.11548	5	School	SD Negeri 1 Penarukan	Jl. Setia Budi No.60
+-8.10701	115.10018	24	Church	Gereja Advent Singaraja Bali	Buleleng
+-8.10713	115.10271	53	Other places	Komodo Cell	Jalan Pulau Komodo 91
+-8.10720	115.11540	32	Other places	DADIA PASEK Gelgel Sidayu	Jln Setia Budhi
+-8.10726	115.10285	11	Shop	Mikro Komputer	Jl. Pulau Komodo No.90X
+-8.10729	115.11481	43	Other places	Subak Sidayu Ketewel-penarukan	Buleleng
+-8.10739	115.11537	29	Car and motorbike	Cacux motor	gg. bila,ketewel,kec, Gg. Sawo I
+-8.10746	115.11527	38	School	Penarungan, Singaraja-Bali	Buleleng
+-8.10765	115.10587	27	School	World Training Center Pemagangan Ke Jepang Cabang Singaraja	Buleleng
+-8.10773	115.12339	46	Shop	Pandawa Store	Desa
+-8.10779	115.10326	12	Shop	Race Life Store	Jl. Pulau Komodo No.33x
+-8.10779	115.11479	40	Other places	Tukang Jok Sudi Karya	Jl. Setia Budi
+-8.10821	115.17970	47	Beauty and barber	Potong Rambut Sadia Iponk	Jl. Gn. Batur
+-8.10822	115.10431	68	Other places	Andra Putra Carwash and Bengkel	Jalan Pulau Komodo 14
+-8.10824	115.16204	14	Place of worship	Pura Pande Dalem Kawitan Majapahit	Desa Jagaraga
+-8.10825	115.10699	36	Shop	Candra Bonsai Nursery	Jl. Pulau Obi Gg. Panca Kumara
+-8.10832	115.17980	5	Restaurant	Warung Ayu Sintya	Jl. Gn. Batur
+-8.10847	115.10349	2	Restaurant	Dapoer Bali Artayu	Gg. Rama No.1
+-8.10856	115.16122	23	Place of worship	Para Gotra Sentana Dalem Tarukan Jagaraga	Bd. Kauh Teben Ds
+-8.10863	115.13199	42	Other places	Karangasem Sebudi	sawan
+-8.10880	115.10421	61	Car and motorbike	Suastawan Motor	Jl. Pulau Komodo No.118
+-8.10882	115.18078	42	Other places	Munduk Bekul	Banjar Botoh
+-8.10884	115.18024	15	Market	Ud.duta Tani Sejahtera. Desa Bengkala	Desa bengkala
+-8.10896	115.10554	56	Other places	Puri Baratha Riverside	Jl. Pulau Komodo Gg. Bharata
+-8.10911	115.10425	48	Beauty and barber	Sri Devi Beauty Salon	Jalan Pulau Komodo 45
+-8.10913	115.13334	33	Other places	Ｍｅｒａｊａｎ Ｊｅｐｕｎ	Dusun Jero, Desa Sinabun, Kecamatan Sawan
+-8.10914	115.13280	15	Place of worship	Sinabun Banjar Jero	Buleleng
+-8.10916	115.10368	32	Hotel	Kostan Kang Ewoks	Gg. Wijaya Asri Lingk. Banyuning Tengah No.Kel
+-8.10922	115.10366	28	Shop	Gek Enyx Kebaya & Fashion	Gg. Wijaya Asri
+-8.10924	115.11250	6	Hotel	Pasraman Pinandita Brahma Vidya Samgraha	Jalan Setia Budi 108
+-8.10925	115.16245	50	Other places	Pura Merajan Arya Dauh Jagaraga	Pura Merajan Arya Dauh Jagaraga
+-8.10945	115.10799	37	Other places	Rawon Pangi Bu Nur	Buleleng
+-8.10947	115.10486	1	Sport	Fortune Gym	Jl. Pulau Komodo No.130
+-8.10951	115.11265	32	Shop	Ethnic Toko Musik	Jl. Setia Budi No.104
+-8.10953	115.10493	10	Restaurant	Warung Be Kebo	Jl. Pulau Komodo
+-8.10955	115.10806	36	Shop	Singa Bali Sablon	Gg. Purnajiwa
+-8.10958	115.11457	53	Other places	Garden villa residence	Jl. Setia Budi
+-8.10958	115.13225	17	Place of worship	Pura Desa Pakraman Sinabun	Buleleng
+-8.10966	115.10504	-2	Alfamart	Alfamart	Jl. Pulau Komodo Lingk. Banyuning Tengah
+-8.10970	115.16261	21	Place of worship	Pura Bale Agung Desa Jagaraga	Buleleng
+-8.10973	115.10432	34	Other places	Nawasena Rentcar&bike	Jl. Pulau Komodo Gang Ugrasena No.1
+-8.10987	115.12664	48	Other places	Pure Dalem Kelod Desa Sinabun	Buleleng
+-8.10992	115.11097	32	School	PAUD Pradnya Paramita	Jl. Pulau Seribu
+-8.10996	115.10533	28	Restaurant	Warung Makan Bu Niti	Jl. Pulau Komodo
+-8.11009	115.10718	6	Shop	Buleleng Orchid	Jl. Pulau Obi No.88
+-8.11011	115.16262	38	Beauty and barber	Adi's Salon & Spa	Jl. Raya Desa
+-8.11012	115.18139	58	Other places	BPP Kubutambahan	Jl. Gn. Batur
+-8.11019	115.10410	25	School	World Training Center Pemagangan Ke Jepang Cabang Singaraja	Buleleng
+-8.11039	115.11066	31	Other places	Puskesmas Buleleng III	Penarukan Buleleng
+-8.11040	115.12492	46	Other places	SD Negeri 3 Penarukan	Jl. Samratulangi
+-8.11040	115.15950	27	Other places	Kolam Renang Alambatannyuh	Unnamed Road
+-8.11050	115.11154	8	Shop	Ela Shop	Jl. Setia Budi
+-8.11071	115.11051	51	Other places	Uphone Service Singaraja	Jalan Pulau Seribu 2
+-8.11093	115.10104	49	Other places	Griya adi village	Jl. Pulau Komodo No.1
+-8.11095	115.12531	-15	Indomaret	Indomaret Jinengdalem	8f8db5c6d01d9b2
+-8.11096	115.10768	42	Other places	Flora Nikita	Jln Pulau Oby Banyuning Timur
+-8.11102	115.10603	68	Car and motorbike	Andra Putra Car Wash And Bengkel	Jl. Pulau Komodo No.14
+-8.11109	115.11081	60	Other places	SDN No 4 Penarukan	Buleleng
+-8.11110	115.16325	16	Beauty and barber	Distributor Terbesar Ms Glow	Banjar Dinas Kangin Luan
+-8.11141	115.11111	57	Other places	R Joss 24	Jl. Setia Budi No.185
+-8.11144	115.10551	2	School	Mediterranean Bali	Jl. Pulau Komodo I No.7 blok L
+-8.11149	115.11087	8	Shop	Alvian Gorden	Jl. Pulau Seribu No.Kec
+-8.11153	115.11086	30	Restaurant	Warung Mek Luh	Buleleng
+-8.11157	115.11107	9	Bank	Bank BRU	Jl. Pulau Irian No.1
+-8.11166	115.11110	31	Beauty and barber	Putri Dewi Salon	Jl. Pulau Irian
+-8.11173	115.10398	41	Other places	PT Arta Sedana Singaraja	Buleleng
+-8.11176	115.11134	7	Restaurant	Warung mek oni	Jl. Pulau Irian No.7
+-8.11183	115.10474	20	School	TK Varistha Kids	Buleleng
+-8.11188	115.11259	17	Government office	Pulau Irian Penarungan	Buleleng
+-8.11192	115.10639	42	Beauty and barber	Made Barbershop	Buleleng
+-8.11206	115.12592	34	Other places	Fajar_desigNphotography	fds.studio Desa Jinenegdalem Singaraja - Bali
+-8.11207	115.10669	26	School	Rainbow Training Center	Jalan Pulau Komodo 8
+-8.11210	115.10440	17	Hotel	Kost Nugraha Adi	Jl. Pulau Komodo I
+-8.11211	115.10715	22	Place of worship	Pura Dalem Banyuning Kangin	Jl. Pulau Komodo
+-8.11214	115.10670	5	School	SD N 5 Banyuning	Unnamed Road
+-8.11233	115.11234	12	Restaurant	Toko Roti Angga Bakery	Jln Setia Budi Banyuning, Jln Imam Bonjol
+-8.11239	115.10973	5	Shop	Rian Optical	Jl. Setia Budi No.71
+-8.11242	115.13438	21	Place of worship	pura dalem madura	Buleleng
+-8.11246	115.10749	36	Bank	Bank BRI banyuning	Jalan setia budi
+-8.11250	115.10870	14	Place of worship	Pr. Kawitan SKB Banyuning Timur	Jl. Pulau Obi
+-8.11260	115.10954	39	Restaurant	Perusahaan Kue Pia Ariawan	Buleleng
+-8.11267	115.10936	29	Restaurant	Depot Habbatussauda	timur samping balai banjar, Depot habbatussauda, Pas samping
+-8.11276	115.10958	36	Shop	Lagass D. Art	Banyuning Kecamatan Buleleng Banyuning Kec. Buleleng
+-8.11277	115.10651	41	Other places	Nawacita Law Office	Jalan Angsoka 17
+-8.11277	115.10912	29	Minimarket	Dewata Kenzo	Jl. Setia Budi
+-8.11280	115.10932	18	Hotel	banyuning timur,singaraja bali	jln setia budi
+-8.11281	115.10886	39	Other places	Adjuz Official ~ AV Production	Jalan setia budi banyuning timur singaraja bali
+-8.11281	115.10909	23	Restaurant	Martabak Oishii Banyuning	Jalan Setiabudi 99x Banyuning timur Singaraja Bali
+-8.11283	115.10697	5	Restaurant	Pasar Tradisional Desa Banyuning	Jl. Pulau Komodo No.Des
+-8.11285	115.10854	5	Pharmacy	Apotek Ginanti	Jl. Setia Budi
+-8.11286	115.10864	6	Shop	Toko Dupa Kantri	Buleleng
+-8.11291	115.10152	59	Beauty and barber	Balibeautys Makeup Studio	Gg. Elang No.20
+-8.11293	115.10837	8	Pharmacy	Apotek Mulia Farma Banyuning	Jl. Setia Budi No.19
+-8.11304	115.10860	27	Shop	Bee Olshop	jln. pulau obi, sebelah selatan gang purnajiwa, rumah no. 3
+-8.11320	115.13451	33	Restaurant	Warung Kual Team	Jalan Singaraja-Sudaji
+-8.11325	115.10814	22	Place of worship	Pura Desa Banyuning	Jl. Setia Budi
+-8.11327	115.10740	68	Beauty and barber	Mesari Spa Dan Salon	Timur, Jl. Setia Budi
+-8.11331	115.10558	23	Place of worship	Merajan Pasek Gelgel Delod Sekolahan Wit Ki Dira	Jl. Gempol
+-8.11334	115.10754	32	Shop	Tesa Elektronik	Jl. Setia Budi
+-8.11334	115.12866	24	Place of worship	Pura Dalem Sinabun	Desa Sinabun
+-8.11335	115.10654	17	Health	Bidan Putu Putrini	Jl. Gempol No.94a
+-8.11339	115.10716	34	Hotel	Keluarga Bujangga Waisnawa	Jl. Setia Budi
+-8.11344	115.13765	19	Place of worship	pura Belah Ketipat	Br. Dns. Menasa, Ds. Sinabun, Kec. Sawan, Kab. Buleleng - Ba
+-8.11345	115.13429	36	Restaurant	Aa Bread	gang laksamana No.13
+-8.11361	115.10590	8	Shop	Geria Pandawa 93	Jl. Gempol
+-8.11362	115.10639	5	Shop	Taksu North Bali	Jl. Gempol No.148
+-8.11362	115.10652	31	Car and motorbike	Planet Ban Jalan Gempol Banyuning	Jl. Gempol No.152
+-8.11362	115.17538	42	Other places	Munduk Bekul	Banjar Botoh
+-8.11370	115.10550	57	Other places	Sanjaya Property	Jln Gempol, Jl. Udayana No.1
+-8.11370	115.17542	26	Government office	Kantor Desa Bengkala	Bengkala
+-8.11373	115.17585	41	Other places	Desa Bengkala	Kecamatan Kubutambahan
+-8.11383	115.12672	52	Other places	Polsektif Singaraja	Buleleng
+-8.11386	115.10527	5	School	SD Negeri 1 Banyuning	Jl. Gempol No.136
+-8.11386	115.19906	19	Government office	KSM Bumi Asri	Banjar Dinas Lodguwuh. Desa Bulian, Kecamatan Kubutambahan
+-8.11399	115.10480	24	Restaurant	Cafe Mix	Jl. Gempol
+-8.11400	115.12769	39	Other places	Tukad Bukit (vattendrag)	Buleleng
+-8.11404	115.10518	18	Place of worship	Pura Gede Pemayun	Jl. Gempol
+-8.11407	115.10890	49	Other places	Umah Melah Banyuning	jalan pulau menjangan
+-8.11416	115.10411	35	Other places	Studio Sablon Remover	Jl. Gempol
+-8.11417	115.10324	49	Beauty and barber	KakaAbi Salon	Jl. Gempol
+-8.11417	115.10423	29	Other places	Greace Bali	Jalan Gempol. 118, Lingkungan Banyuning
+-8.11433	115.11404	4	Shop	HellyShopSingaraja	Jl. Pulau Irian
+-8.11438	115.12650	42	Other places	Jinengdalem Heritage	Jl. Raya Jinengdalem
+-8.11446	115.10753	32	Other places	Mayong Laundry	Jl. Pulau Menjangan No.8
+-8.11450	115.12598	56	Other places	M.Y Artwork	Jinengdalem
+-8.11455	115.10094	28	Shop	Madia Jaya Toserba Banyuning	Jalan Gempol 23
+-8.11456	115.10178	28	Government office	Electrical	jalan.gempol.Banyuning
+-8.11456	115.10178	30	Other places	Bagus Design & Printing	Jalan Gempol 50
+-8.11467	115.10108	18	Restaurant	Warung bu gusti	Jl. Pulau Batam gang gelatik No.mor 4
+-8.11481	115.10067	31	Other places	UD. Harta Vigatra	Jl. Gempol No.35
+-8.11481	115.11486	12	Restaurant	Dodol Memawar	Jl. Pulau Irian
+-8.11491	115.10023	34	Restaurant	Rumah Makan WS	Jl. Gempol No.26
+-8.11493	115.17551	40	Sport	Wantilan Desa Bengkala	Bengkala
+-8.11495	115.10006	1	Pharmacy	Apotek Nusantara Singaraja	Jl. Gempol No.25
+-8.11543	115.10828	15	Government office	Kantor Lurah Banyuning	Jl. Pulau Menjangan
+-8.11552	115.10613	37	Restaurant	Wr Billy'z and Asoka	Gg. Damarwulan
+-8.11554	115.10126	8	Restaurant	Warung Sari Rejeki	Jl. Srimadya, multi lestari, banyuning
+-8.11572	115.10818	18	School	Ilmu Komunikasi Mpu Kuturan	Jalan Pulau Menjangan 20
+-8.11584	115.10858	1	School	Kampus STAHN Mpu Kuturan Singaraja	Jl. Pulau Menjangan No.42
+-8.11584	115.12572	19	Place of worship	Pura Dalem - Jinengdalem Kelodan	Buleleng
+-8.11589	115.10622	25	Hospital	ICU RSUD Kabupaten Buleleng	Buleleng
+-8.11594	115.16516	27	Church	Gereja Katedral	Renon, Denpasar
+-8.11597	115.10868	34	School	Sekolah Tinggi Agama Hindu	Buleleng
+-8.11598	115.12621	63	Other places	Kantor Kepala Desa Jinengdalem	Buleleng
+-8.11601	115.10957	47	Shop	Dewanti Collection	BTN Banyuning Permai, Jl. Pulau Menjangan No.9 Blok A
+-8.11605	115.10983	45	Other places	Perumahan Banyuning Permai	Buleleng
+-8.11605	115.12623	34	Place of worship	Pura Dalem Desa Adat Alapsari	Buleleng
+-8.11622	115.18657	18	Shop	UD Rimba Alam	Jl. Gn. Batur
+-8.11631	115.10967	19	Shop	Myhome store Singaraja	Jl. Pulau Menjangan No.38
+-8.11633	115.10681	25	Beach	Pantai Kerobokan	Buleleng
+-8.11635	115.12733	42	Other places	Banjar dinas Gambang	Buleleng
+-8.11638	115.12692	18	Restaurant	Ayam Goreng Jinengantik	Jl. Raya Jinengdalem
+-8.11639	115.10773	45	Other places	Perumahan Banyuning Indah	Buleleng
+-8.11645	115.10747	44	Other places	BTN Banyuning Indah A No 15	BTN Banyuning Indah Blok C/5
+-8.11645	115.12450	63	Beauty and barber	The Last Barberhouse	Jalan
+-8.11655	115.10695	27	Sport	Candra Dipa Playground - Banyuning Selatan WA: 085951505161	Jalan Pulau Menjangan Banyuning Selatan Singaraja Buleleng
+-8.11655	115.10695	48	Other places	LPK Sanjiwani International College	Jl. Pulau menjangan, perbatasan banyuning petandakan
+-8.11656	115.10011	52	Other places	Perumahan Beo Permai	Buleleng
+-8.11664	115.10159	26	Other places	Dinas Lingkungan Hidup Kabupaten Buleleng	Jalan Srimadya
+-8.11670	115.10120	52	Other places	Pasek Govinda	Jalan SetiaBudi 9
+-8.11674	115.10723	39	Other places	Penjahit Mutia	Perum Banyuning Indah, Blok B 21
+-8.11678	115.10879	27	Hotel	Puri Menjangan Kost	Jl. Pulau Menjangan No.38
+-8.11679	115.10880	43	Beauty and barber	rumah hemas	Jl. Pulau Menjangan No.38
+-8.11681	115.10876	43	School	Info Pariwisata Budaya IMK	Jalan Pulau Menjangan 38
+-8.11694	115.10564	28	Other places	Radio Pesona Bali Singaraja	BTN Banyuning Indah, Jl.P.Menjangan BTN, Blk. H No.43
+-8.11695	115.10902	30	Other places	Muliawan Sticker	Jl. Pulau Menjangan
+-8.11698	115.10568	50	Other places	Penjahit SILA	Jalan pulau menjangan ,BTN Banyuning Indah Blok I/14 SINGARA
+-8.11716	115.10896	34	Other places	Wahyu Div Motor di Banyuning Selatan	Buleleng
+-8.11720	115.11743	18	Place of worship	Pura Dalem Purwa	Jl. Pulau Irian
+-8.11729	115.10341	18	Restaurant	Babi Guling Cokot	Depan Secata
+-8.11752	115.10625	36	School	HMJ Dharma Acarya STAHN MK	Jalan Pulau Menjangan 27A
+-8.11757	115.10374	4	Minimarket	Merry Mart	Multi Lestari BTN, Jl. Gempol
+-8.11760	115.10373	9	Market	Krakk Cafe & Nature Farm	Buleleng
+-8.11762	115.10369	12	Hotel	Btn Multi Banyuning Lestari F2 No 8	BTN Multi Lestari Banyuning
+-8.11781	115.10452	56	Other places	Perumahan Banyuning Lestari	Jl. Srimadya blok G2
+-8.11783	115.10426	39	Shop	Rumah Jahit Charis	perum banyuning multi lestari H1 no 11
+-8.11788	115.10466	12	Place of worship	Gedong Kelapa Gading	Buleleng
+-8.11816	115.12767	22	Place of worship	Pura Bukit Jinengdalem	Jl. Raya Jinengdalem
+-8.11817	115.12532	66	Other places	Oka farm	Banjar sanih, Desa
+-8.11820	115.10658	54	Other places	PT. Darma Karya Lestari	Buleleng
+-8.11820	115.12709	28	Car and motorbike	PROMO Daihatsu BALI	jl.a yani no.174 baktiseraga singaraja bali
+-8.11822	115.10341	72	Other places	Dapur Bunda Singaraja	BTN Banyuning Lestari No.9 Blok D1
+-8.11832	115.12505	48	Other places	Pia Cap Singaraja	Buleleng
+-8.11837	115.12508	14	Shop	Produksi Dodol Nangka	Banjar Sanih, Gg. Wijaya Kusuma, Penglatan
+-8.11846	115.12530	39	Other places	Ryan Agro Farm	Buleleng
+-8.11854	115.10435	48	Other places	UMAH SAIA	Banyuning Elektronik, Jalan Pulau Obi 8
+-8.11886	115.11003	6	Shop	Global Listrik and Leonk Service	Jl. Pulau Menjangan No.45
+-8.11891	115.10782	49	Car and motorbike	Team AHASS WDM Banyuning Selatan	Jalan Pulau Menjangan 48
+-8.11891	115.11755	41	Other places	Rumah Sumitra Suastini	Banjar Dauh Tukad. Desa Penglatan. Singaraja Bali
+-8.11895	115.11797	16	Hotel	Desa Penglatan	Buleleng
+-8.11954	115.15510	23	Church	Pura Lebah Suwug	Banjar Lebah Desa Suwug Singaraja Bali
+-8.12005	115.11929	45	Other places	Geria Kencana Sari	Jl. Pulau Irian
+-8.12043	115.10824	23	Shop	Gus Bintang Properti	lnformasi lebih lanjut hubungi :\nwa //api.whatsapp\n0812360
+-8.12050	115.11918	52	Other places	SMP Negeri 5 Singaraja	desa penglatan
+-8.12058	115.13097	30	Restaurant	Warung denniss	Buleleng
+-8.12071	115.12936	20	School	SDN 5 Jinengdalem	Buleleng
+-8.12091	115.11940	40	Other places	Bumdesa Penglatan	Buleleng
+-8.12091	115.13219	25	Minimarket	Warung Telagasari	Desa jinengdalem,dusun ketug ketug singaraja(atas nama:Kadek
+-8.12091	115.13219	9	Minimarket	Wr Arya Sari	Desa jinengdalem,dusun ketug ketug singaraja(atas nama:Kadek
+-8.12109	115.13222	40	Other places	Jinengdalem Heritage	Jl. Raya Jinengdalem
+-8.12120	115.16009	41	Other places	Tukad Menyali	Buleleng
+-8.12123	115.14997	41	Other places	Balai Banjar Lebah	Banjar Lebah Desa Suwug
+-8.12167	115.15060	17	School	Banjar Dinas Lebah,Desa Suwug,Kec Sawan.Kab Buleleng.Singaraja.Bali	Singaraja
+-8.12172	115.12012	36	Restaurant	Toko Tut Kelih	Buleleng
+-8.12186	115.12018	5	School	SD 1 Penglatan	Jalan Pulau Irian Desa Penglatan
+-8.12192	115.12617	20	Place of worship	Pura Bukit Kencana Mas	Gg. Nusa Indah
+-8.12201	115.10857	5	Hotel	Perumahan Graha Sinar Rahayu	Jl. Pulau Timor
+-8.12215	115.12501	51	Other places	Dwi'x Pot Bonsai	Jln. Pulau Irian, Banjar Sanih, Desa Penglatan, Singaraja, B
+-8.12223	115.10824	61	Other places	Blok APerumahan Graha Sinar Rahayu	Buleleng
+-8.12245	115.12053	29	School	Pondok Pesantren al-Iman	Buleleng
+-8.12262	115.16865	26	Place of worship	Pura Paninjowan	Buleleng
+-8.12273	115.10915	55	School	Mentora Academy	Jalan Pulau Timor 99
+-8.12275	115.10950	5	Restaurant	Rumah Makan Lawar Kambing Mbok Trisna	Jalan pulau timor Desa Padang
+-8.12281	115.16882	14	Government office	Kantor Perbekel Desa Menyali	Buleleng
+-8.12302	115.12488	20	School	SD Negeri 3 Penglatan	Buleleng
+-8.12312	115.11263	42	Other places	Smp Negeri 1 Kubutambahan	Buleleng
+-8.12329	115.16046	39	Other places	Tukad Tanahsabi	Buleleng
+-8.12340	115.12462	18	Place of worship	Pura Dalem Alit	Jl. Pulau Irian
+-8.12353	115.10764	17	Hotel	Padang Keling	Buleleng
+-8.12368	115.11201	40	Other places	Griya Menjangan Indah	Jl Pulau Menjangan Banyuning Selatan Singaraja
+-8.12368	115.11201	49	Other places	Penjahit SILA	Jalan pulau menjangan ,BTN Banyuning Indah Blok I/14 SINGARA
+-8.12379	115.12238	3	School	SMP Negeri 5 Singaraja	Jl. Pulau Irian
+-8.12384	115.15060	34	School	Smk Kertha Wisata	Suwug
+-8.12402	115.12237	6	Government office	Kantor Perbekel Penglatan	Jalan Pulau Irian, Desa Penglatan, Kecamatan Buleleng, Kabup
+-8.12434	115.10370	34	Car and motorbike	Sanjaya Teknik Buleleng	Buleleng
+-8.12473	115.11309	53	Other places	Oxcelia Mart	Jl. Pulau Menjangan
+-8.12523	115.17134	41	Other places	Jati Logam	Menyali
+-8.12523	115.17134	42	Other places	Bengkel las Jati Logam - Menyali	Buleleng
+-8.12525	115.17010	3	Hotel	Sunnas Pathya	Kubuanyar - Menyali
+-8.12538	115.11813	1	Place of worship	STI Vihāra Samyag Dresti	Ds. Penglatan, Kecamatan Buleleng
+-8.12563	115.19076	6	Place of worship	Dadya Pangeran Tangkas Kori Agung	Jl. Gn. Batur
+-8.12569	115.16878	1	School	SMK Negeri 1 Sawan	Buleleng
+-8.12582	115.16689	25	School	SD Negeri 3 Menyali	Buleleng
+-8.12625	115.19189	9	Government office	Kantor Perbekel Desa Bila	Buleleng
+-8.12634	115.11614	45	Other places	Stark Beer Brewery	Buleleng
+-8.12664	115.15561	17	School	Banjar Dinas Lebah,Desa Suwug,Kec Sawan.Kab Buleleng.Singaraja.Bali	Singaraja
+-8.12685	115.11659	52	Other places	Dewata Advertising	Jalan Pulau Menjangan 6X
+-8.12704	115.16729	31	Government office	Setra Ageng	Buleleng
+-8.12764	115.17383	3	Hotel	Sunnas Pathya Eco Stay	Banjar Jalan Kubu Anyar
+-8.12786	115.19359	7	Restaurant	Warung Bu Sadar	Jl. Gn. Batur
+-8.12832	115.16761	20	Place of worship	Pura Dalem Menyali	desa menyali kecamatan sawan singaraja
+-8.12864	115.14706	35	Hotel	Pondok wisma arta	Banjar dinas kelodan
+-8.12865	115.10298	47	Other places	Pangkung Apityeh	Buleleng
+-8.12871	115.13890	22	Government office	Desa Adat Poh Bergong	Jln.Raya Poh Bergong
+-8.12887	115.19427	58	Other places	Pln ulp tejakula pos tamlang tolong update fotonya padahal ini ada spk	Jl. Raya Singaraja
+-8.12913	115.14199	53	Other places	Desa Wisata Jatiluwih,Tabanan,Bali	Singaraja
+-8.12941	115.19743	16	Place of worship	Pura Dalem Desa Tamblang	Jl. Raya Desa
+-8.12961	115.19752	39	Other places	Ganesha English Course	Desa Tamblang
+-8.12968	115.19810	31	Bank	Bank BPD Bali	Jl. Gn. Batur
+-8.12980	115.19837	21	Government office	Kantor Perbekel Desa Tamblang	Buleleng
+-8.12980	115.19875	6	Restaurant	Pasar Tradisional Tamblang	Jalan Raya Kintamani-Singaraja
+-8.12998	115.19850	15	Restaurant	JFC Tamblang	Jl. Gn. Batur
+-8.13010	115.19884	53	Other places	Desa Tejakula	Desa Tejakula
+-8.13011	115.17577	19	Place of worship	Pura Prajapati	Buleleng
+-8.13037	115.19781	51	Other places	Ovil Ink Tatto	Tamblang
+-8.13038	115.19954	39	Restaurant	Warung Bu Mangku Tamblang	Buleleng
+-8.13049	115.19965	35	Place of worship	Sanggah Pande Tusan Tamblang	Jl. Raya Singaraja
+-8.13058	115.17558	9	Government office	Pemdes Menyali	Jalan Desa Menyali
+-8.13092	115.15330	23	Place of worship	Setra Suwug	Buleleng
+-8.13126	115.11627	8	Restaurant	Bakso Pak Pur	Jl. Pulau Menjangan
+-8.13134	115.12530	13	School	SMK Triatma Jaya Singaraja	Buleleng
+-8.13134	115.12530	18	Shop	Myhome store	Jalan Pulau Menjangan 6X
+-8.13134	115.12530	40	Other places	Saka Beach Bar	Jalan Singaraja - Seririt km6,Tukadmungga Bay,Lovina NorthBa
+-8.13134	115.12530	47	Other places	Asri Beauty Salon & Wedding	Jalan Laksamana 38
+-8.13181	115.15215	21	Place of worship	Pura Dalem Desa Suwug	Jl. Raya Keloncing
+-8.13212	115.17103	42	Other places	Lapangan I Wayan Mastra, Menyali	Lasakan street
+-8.13214	115.15156	12	Restaurant	Doremi Pizza & Chicken	Jl. Raya Suwug No.88
+-8.13218	115.15198	39	Other places	DESA SUWUG	Buleleng
+-8.13228	115.10034	6	Hotel	Woodstock in the Village	Jalan Mayor Metra 85
+-8.13233	115.15627	50	Other places	Lpks Bali Mars Spa School	Banjar Dinas Desa ,Desa Bebetin,Kec Sawan,Kab Buleleng
+-8.13241	115.15315	31	School	SD Negeri 1 Suwug	Buleleng
+-8.13255	115.11671	14	Shop	Pande Besi Gendis	Jalan Pulau Menjangan
+-8.13264	115.11549	42	Other places	Pande Besi Nasa	Jln Pulau Menjangan.petandakan
+-8.13265	115.10030	46	Car and motorbike	Tami Astra Motor	Jalan Raya Sangsit 1
+-8.13266	115.17667	33	Restaurant	Br. DINAS BRAHMANA, DESA SAWAN	Jl. Raya Desa
+-8.13282	115.18076	32	Restaurant	Agrowisata Lalangan	Unnamed Road
+-8.13286	115.17737	23	Place of worship	Griya Kelodan Sawan	Desa Munduk, Kecamatan sawan, Kabupaten Buleleng
+-8.13315	115.15531	32	School	SMP Negeri 3 Sawan	desa suwug
+-8.13321	115.13302	32	Other places	Kampus Undiksa Jinangdalem	Buleleng
+-8.13326	115.13271	39	Other places	Fakultas Kedokteran Undiksha	Fakultas Kedokteran UNDIKSHA
+-8.13327	115.10043	65	Other places	Bima sakti	Jalan Mayor Metra 96
+-8.13338	115.19154	9	Place of worship	Desa Bila Tua	Bila Tua
+-8.13341	115.13311	18	School	Fakultas Olahraga dan Kesehatan	Unnamed Road
+-8.13357	115.14137	54	Other places	Posko Gampes Tridatu	Poh Berong Village
+-8.13369	115.17678	36	Restaurant	Jfc	Jl. Raya Desa
+-8.13375	115.10346	50	Other places	Pura Dalem Desa Adat Sukasada	Buleleng
+-8.13399	115.15583	39	Place of worship	Merajan Ageng Cri Arya Sentong	Unnamed Road
+-8.13417	115.18249	42	Other places	Tukad Gelung	Buleleng
+-8.13429	115.11918	48	Other places	Rumah Plastik	Desa Petandakan kab. Buleleng
+-8.13431	115.10337	16	Church	Pura Dalem Sukasada	Sukasada
+-8.13442	115.12717	59	Beauty and barber	Salon Kusuma	Jalan Pulau Irian
+-8.13447	115.17695	28	Hotel	Kubu Astina	Desa Sawan
+-8.13455	115.17693	8	Restaurant	Warung Fen-Fin	Jl. Raya Desa
+-8.13458	115.17691	9	Cafe	Kedai Twins Kopi Duren Sawan	Jl. Raya Desa
+-8.13463	115.10037	6	Park	Taman Bung Karno	Jl. Jelantik Gingsir No.3
+-8.13481	115.10088	25	Restaurant	Warung Bu Nur	Jl. Jelantik Gingsir
+-8.13483	115.17959	44	Other places	Yayasan Panti Asuhan Destawan	Jl. Raya Desa
+-8.13541	115.10128	2	Gas station	SPBU Pertamina	Jl. Jelantik Gingsir
+-8.13548	115.13328	39	Other places	Asrama Undiksha Jinengdalem	alasangker
+-8.13559	115.17709	9	Government office	Kantor Perbekel Sawan	Banjar Dinas Kanginan
+-8.13570	115.19814	14	Restaurant	Warung Lily	Bilatua
+-8.13577	115.17709	18	Park	Desa Sawan	Bjr Kanginan Ds Sawan
+-8.13594	115.11527	31	Place of worship	Pura Taman Sari mekar	Buleleng
+-8.13622	115.13102	26	Hotel	Perumahan Pesona Asri	Banjar Dinas Alasangker. Desa Alasangker
+-8.13641	115.13715	50	Other places	BTN Bali Amertha Alasangker	Buleleng
+-8.13645	115.10162	-14	Indomaret	Indomaret Sukasada	Jl. Jelantik Gingsir No.27
+-8.13677	115.12220	33	Place of worship	Pura Dalem Petandakan	Buleleng
+-8.13679	115.10155	43	Beauty and barber	HDI Family Center Singaraja	Jl. Jelantik Gingsir No.26A
+-8.13679	115.10517	8	Restaurant	Erna Aneka Sosis	Jl. Puskesmas
+-8.13681	115.11024	34	Place of worship	Dadia Arya Tegeh Kori Lebah Mantung	Buleleng
+-8.13700	115.12215	38	Other places	Satya Petandakan Residence	Petandakan
+-8.13706	115.13062	46	Other places	Haka koi	desa alasangker dusun alasangker
+-8.13714	115.10402	9	Sport	Fitness Kingdom	Jalan Gunung Lempuyang
+-8.13716	115.11507	35	Place of worship	Pura Desa Pakraman Runuh	Buleleng
+-8.13720	115.14976	57	Other places	Dartok Batra	Bergong~Slonding
+-8.13731	115.10368	21	Restaurant	JFC Jaya Fried Chicken	Jl. Puskesmas No.8
+-8.13747	115.17429	3	School	Mandara Giri Sawan	Banjar Kawanan, Desa Sawan, Buleleng-Bali
+-8.13755	115.10191	5	Shop	Dzakir Cell	Jl. Jelantik Gingsir
+-8.13755	115.17753	39	Other places	Warung Purnama Desa Sawan	Buleleng
+-8.13760	115.10349	30	School	Bimbel Satya Dharma	Jl. Puskesmas Sukasada I, Gang 1 No.2
+-8.13773	115.10132	7	Place of worship	Merajan Dauh Peken Sukasada	Jalan Jelantik Gingsir
+-8.13777	115.10081	38	Other places	Lovina Nachoz Hot	Jalan AA Pandji Tisna
+-8.13778	115.10093	37	Other places	Sukasada Boulevard Avenue	Buleleng
+-8.13778	115.10290	40	Other places	Puskesmas Sukasada	Jl. Jelantik Gingsir No.51
+-8.13782	115.17770	38	Other places	Puskesmas Sawan Dua	Buleleng
+-8.13789	115.10207	15	Government office	Kantor Lurah Sukasada	Buleleng
+-8.13792	115.10233	29	Other places	Pura Desa Adat Sukasada	Jalan Jelantik Gingsir
+-8.13799	115.11490	14	School	SDN 1 Sari Mekar	Desa Sari Mekar
+-8.13801	115.17470	28	Cafe	BAKTInet	Desa Menyali, Kec. Sawan
+-8.13801	115.17470	35	Other places	Sekumpul waterfall	Buleleng
+-8.13805	115.12357	27	Place of worship	Pura Luwih	desa
+-8.13830	115.17812	7	School	SMP Negeri 1 Sawan	Buleleng
+-8.13831	115.17457	27	Car and motorbike	Edie Arta Motor Indonesia	Banjar Dinas Dauh Munduk, Desa Bungkulan, Kec. Sawan
+-8.13849	115.10049	6	Sport	TRUE SCUBA	Kecamatan Sukasada, Jalan Gelantik 81
+-8.13854	115.12376	20	Government office	Kantor Perbekel Petandakan	Jl. Pulau Menjangan
+-8.13855	115.12392	57	Other places	Kantor Kepala Desa Petandakan	Buleleng
+-8.13862	115.10304	2	Pharmacy	Apotek Karunia Farma	Jl. Jelantik Gingsir
+-8.13868	115.10177	13	Hotel	Puri Anyar Sukasada	Buleleng
+-8.13873	115.10327	50	Other places	Griya Sangket Sukasada	Jl. Jelantik Gingsir No.59
+-8.13878	115.10295	60	Other places	Toko Bambu Sari Jaya	Jalan Jelantik Gingsir 36
+-8.13881	115.13009	26	Other places	Vihāra Giri Manggala	Buleleng
+-8.13883	115.12376	45	Other places	SDN 2 Petandakan	Buleleng
+-8.13887	115.10626	47	Other places	Kitak Kituk Sablon & Konveksi	gang teratai Jl. Puskesmas No.05
+-8.13891	115.10615	72	Other places	KAS Story Bali	Jl. Jelantik Gingsir No.81b
+-8.13916	115.10339	22	Restaurant	Warung Betutu Wisala	Jl. Jelantik Gingsir
+-8.13928	115.10323	14	School	SMPN 1 Sukasada	Jl. Jelantik Gingsir No.26
+-8.13929	115.10320	41	Hotel	Munduk Harvest Palace	Bali Mie, Jalan Pura Puseh 15
+-8.13942	115.14256	32	Beauty and barber	Gizka Salon	Desa, Banjar Bergong
+-8.13954	115.11516	35	Health	Bidan Desak Made Kusarini	Buleleng
+-8.13957	115.12512	42	Bank	Koperasi Gotong Royong	Jalan Nakula 10
+-8.13962	115.17281	24	Church	Dadia Penataran Pande Besi Desa Sawan	Buleleng
+-8.13963	115.17283	35	Attraction	Pura Penataran Pande	Buleleng
+-8.13966	115.12495	10	Place of worship	STI Vihāra Samyag Darsana	Desa Petandakan, Singaraja Bali
+-8.13973	115.10375	52	Other places	Kantor camat sukasada	Jalan Gelantik 81
+-8.13975	115.10389	2	Government office	Kecamatan Sukasada	Buleleng
+-8.13980	115.10524	3	School	SMA Negeri 1 Sukasada	Jl. Jelantik Gingsir No.81 B
+-8.13993	115.10517	42	Other places	Humas SMA Negeri 1 Sukasada	Buleleng
+-8.13993	115.11225	6	Hotel	Kubu Reod Homestay	Jalan Sari Mekar - Jalan Subak Bedugul Indah 8
+-8.14023	115.10396	42	Beauty and barber	Mister Cukur Barber Shop BALI	Jalan Gelantik 81
+-8.14023	115.10396	68	Other places	Dewi Nailess & Salon	Jalan Gelantik 85
+-8.14027	115.10368	36	Beauty and barber	Mister Cukur Barber Shop BALI	Jalan Gelantik 81
+-8.14031	115.10375	23	Shop	Capitalkonveksi	Jl. Jelantik Gingsir No.12
+-8.14033	115.12376	25	School	TK Tunas Bangsa	Buleleng
+-8.14055	115.10406	31	Other places	Polsek Sukasada	Sukasada
+-8.14079	115.11569	33	Beauty and barber	Clara Salon	Jl. Sari Mekar
+-8.14093	115.10405	63	Other places	Duta Laundry	Jalan Jelantik Gingsir 3
+-8.14106	115.14364	49	Other places	PT. Membah Sari Karya	Banjar Dinas Bergong, Desa Poh Bergong
+-8.14152	115.13942	3	Shop	Warung Willy Cell	banjar dinas pendem
+-8.14178	115.17942	27	Sport	Lapangan Futsal desa Sawan	Buleleng
+-8.14194	115.19994	23	School	SD Negeri 1 Bontihing	Buleleng
+-8.14287	115.17957	24	Sport	Gonk futsal	Jl. Raya Bebetin
+-8.14291	115.10438	54	Beauty and barber	Salon Liatara	Jl. Jelantik Gingsir No.63 A
+-8.14296	115.19428	16	Hotel	Kudungan Desa Bontihing	Buleleng
+-8.14303	115.18677	24	Restaurant	Kue Bebengan	Banjar tabang desa bebetin
+-8.14310	115.19485	28	Place of worship	Pura Dalem Desa Bontihing	Unnamed Road
+-8.14310	115.19859	40	Travel	Desa Bontihing	Desa. Bontiying
+-8.14316	115.19980	25	Place of worship	Merajan Arya Wang Bang Pinatih Bontihing	Desa Bontihing Kec.Kubutambahan,Buleleng
+-8.14337	115.17350	32	Other places	Warung Pande	Dsn. kawanan desa sawan, kec. sawan, buleleng bali
+-8.14342	115.17178	16	Hotel	Desa Sudaji, Banjar Kajekangin, Kalong	Buleleng
+-8.14373	115.10452	16	Restaurant	Warung Dadong Sukasada	Jl. Jelantik Gingsir No.113
+-8.14383	115.17912	42	Hotel	Made King Homestay	Buleleng
+-8.14388	115.15770	71	Car and motorbike	PutraAdnyana.suzukibali	Sawan
+-8.14401	115.11620	25	Minimarket	Pande Besi Budi	Buleleng
+-8.14413	115.12633	34	Other places	Penglukatan	Buleleng
+-8.14439	115.10452	17	School	Hotel & Cruise International (H.I Singaraja)	Jl. Jelantik Gingsir No.9X
+-8.14448	115.10480	46	Other places	Restama Group Property Singaraja Bali	jalan jelantik gingsir no 6 sukasada
+-8.14466	115.16027	49	Other places	Nayottama Satria	Jl. Rarangan
+-8.14524	115.10493	8	School	SD Negeri 3 Sukasada	Jl. Jelantik Gingsir
+-8.14593	115.10516	8	Restaurant	T Tobacco	Jl. Jelantik Gingsir
+-8.14600	115.11603	20	Place of worship	grya asram tisning waringin	Lebah Mantung,sari Mekar, Buleleng, Singaraja
+-8.14617	115.10511	6	Shop	Rama Fashion	Jl. Jelantik Gingsir No.84
+-8.14624	115.10529	31	Car and motorbike	Edie Arta Motor	Jl. Jelantik Gingsir
+-8.14635	115.12865	3	Cafe	WR Rasta	Jl. Pulau Menjangan
+-8.14650	115.11581	46	Other places	Cempaka Mart Sari Mekar	Desa Sari Mekar\nBanjar Dinas Lebah Mantung\nKab Buleleng
+-8.14667	115.10364	29	Shop	Natuna Shop	Perum Graha Bantang Banua Blok A/7 (Sebelah Barat Terminal S
+-8.14669	115.10550	51	Other places	Koperasi Simpan Pinjam Bali Nasional Akuntan	Jalan Jelantik Gingsir 68
+-8.14676	115.10014	28	Beauty and barber	KAYON Salon Singaraja	BTN, Gg. Nyuh Gading No.2 Blok A
+-8.14676	115.14048	34	Other places	SMP Negeri 7 Singaraja	Desa Alasangker
+-8.14703	115.15002	33	Government office	Balai Banjar Pumahan	Alasangker
+-8.14708	115.12225	54	Other places	Nagasepaha	Buleleng
+-8.14724	115.10492	46	Bank	Koperasi Serba Usaha Harison	JL. Singaraja - Sambangan, Sukasada, Buleleng, Terminal Sang
+-8.14732	115.10472	43	Travel	Terminal Sukasada	Buleleng
+-8.14734	115.10525	31	Other places	Polsek Sukasada	Sukasada
+-8.14754	115.10893	42	Other places	Griya Adi Jaya Sangket	Buleleng
+-8.14759	115.10429	47	Other places	Terminal Sangket	Jalan Raya Terminal Sukasada
+-8.14774	115.10355	34	Cafe	Cafe Lima Kirana	Jl. I Dewa Made Kaler
+-8.14779	115.10318	16	School	TK Hardika Jaya	Buleleng
+-8.14799	115.10226	3	Car and motorbike	Bengkel Kck Racing	Sukasada, Kec. Sukasada, Kabupaten Buleleng
+-8.14823	115.11476	56	School	Purwadi Education	Banjar Dinas Runuhkubu
+-8.14837	115.10561	33	Other places	Patung Tri Yudha Sakti	Jl. I Dewa Made Kaler, Sangket, Kecamatan Sukasada
+-8.14844	115.19563	27	Other places	SMA Negeri 1 Kubutambahan	Banjar Dinas Kaja Kauh, Desa Tamblang, Kecamatan Kubutambaha
+-8.14848	115.10676	27	Other places	Pusat Sunat Modern Singaraja	jln Raya Sangket Sukasada Buleleng
+-8.14864	115.10194	16	Park	Taman Tao, Sangket, Sukasada	Sangket
+-8.14875	115.10836	4	Government office	Desa Adat Sangket	Buleleng
+-8.14883	115.10758	43	Shop	Sangket Bird Shop	Jl. Pratu Ginten
+-8.14886	115.16402	30	Other places	SD Negeri 5 Sudaji	BANJAR DINAS KUBUKILI, DESA SUDAJI KECAMATAN SAWAN
+-8.14887	115.10843	42	Other places	Desa Pakraman Sangket	Sukasada
+-8.14889	115.10634	-19	Alfamart	Alfamart Bantang Banua	Jl. Jelantik Gingsir Lingk
+-8.14897	115.17764	53	Car and motorbike	Bengkel Gede Motor Bebetin	Buleleng
+-8.14912	115.12441	27	Place of worship	Pura Dalem Desa Nagasepaha	Buleleng
+-8.14938	115.10528	14	Government office	Balai Penyuluhan Keluarga Berencana	Jln. Letda Putra
+-8.14939	115.10681	40	Other places	Merajan Arya Sentong Desa Sangket	Desa Sangket,Kec, Sukasada, Buleleng
+-8.14948	115.10652	27	Other places	Utami Care Bali	jl Raya Sangket - Sukasada Buleleng Bali
+-8.14964	115.14267	26	Place of worship	Pura Bale Agung	Unnamed Road
+-8.14981	115.12267	28	School	SDN 1 Nagasepaha	Desa
+-8.14992	115.17741	28	Place of worship	Merajan Pretisentanan Pasek Padang Subadra Desa Bebetin	Desa Bebetin
+-8.15000	115.16700	48	Travel	Pendiri Pokdarwis Gandameru	Sudaji
+-8.15004	115.16350	22	School	SMP Budhi Luhur Sudaji	Buleleng
+-8.15018	115.14960	29	Place of worship	Pura Bukit Pucak Mas	Alasangker
+-8.15034	115.11021	47	Shop	Dragonfly 's Craft	lingkungan Sangket, Jl. Pratu Ginten Perum bukit indah awang
+-8.15058	115.10014	9	Sport	Krisna Adventures	Desa Sambangan, Aling-aling waterfall
+-8.15069	115.10995	10	Hotel	Sangket Pondok Bukit Awangga	Buleleng
+-8.15075	115.12254	15	Hotel	Kubu Reod Tours & Accommodation	Jl. Subak Bedugul Indah No. 8 Desa Sari Mekar
+-8.15084	115.16080	17	Hotel	Sudaji Vilage,kelod Kauh	Buleleng
+-8.15085	115.13039	43	School	SD Negeri 2 Pegadungan	Buleleng
+-8.15093	115.10685	29	Other places	DisTrik Cellular	Jalan Raya Desa, Padangbulia, Kec. Sukasada, Kabupaten Bulel
+-8.15099	115.10693	12	Hotel	Pondok Kenangan Lumbanan Asri	Pondok Kenangan Lumbanan Asri
+-8.15100	115.16400	17	Place of worship	Pura Dalem Sudaji	sudaji
+-8.15101	115.10688	16	Park	Taman Tao, Sangket, Sukasada	Sangket
+-8.15101	115.10688	17	Cafe	The Angel's D'Kubu Asem	Jln. Pratu ginten lingkungan Sangket Sukasada Singaraja
+-8.15101	115.10688	22	School	SD Negeri 1 Pegayaman	Buleleng
+-8.15101	115.10688	23	Hotel	D'daun Homestay	Gitgit-Singaraja street, Buleleng, Bali, Indonesia
+-8.15101	115.10688	25	Hospital	Sunat Tanpa Jarum Suntik Bali	Sukasada Kel., Sukasada, Buleleng, Indonesia
+-8.15101	115.10688	48	Other places	Wiwanda Agrow Strawberry Petik Sendiri	dinas lalanglinggah .desa pancasari. kec.sukasada. buleleng
+-8.15101	115.10688	49	Other places	Yayasan Dharma Bhawanty Asram	Banjar dangin pura desa panji kec. Sukasada kab. Buleleng
+-8.15101	115.10688	52	Other places	Puri widya College	Jalan BTN Puri Sukasada No. 6 Sukasada-Singaraja
+-8.15101	115.10688	52	Other places	Sanggar Seni Eka Ulangun Santhi	Desa Padangbulia, Kec.Sukasada
+-8.15117	115.12463	22	Hotel	Desa Nagasepaha	Buleleng
+-8.15133	115.15768	2	Hotel	SunsetSala	Banjar dukuh
+-8.15136	115.16135	20	Hotel	Suwug Rock Village, Singaraja North of Bali	suwug
+-8.15145	115.16787	1	Hotel	ESA di Kubu Homestay	Sudaji, Sawan
+-8.15146	115.16134	44	Other places	Cv eka Astina Merta	Banjar dinas desa ,Desa sudaji
+-8.15147	115.16423	41	Other places	Warung Luh Nadi	Warung Luh Nadi
+-8.15147	115.16796	3	Hotel	Mandhasativa Homestay	Banjar Kajekangin, Desa Sudaji, Kecamatan Sawan, Kabupaten B
+-8.15158	115.16422	41	Other places	Peken Desa Adat Sudaji	Sudaji
+-8.15173	115.16423	2	Hotel	Jero Sudaji	Banjar Dinas Desa
+-8.15183	115.16370	27	Government office	Umkm desa panji	banjar dinas dauh pura desa panji, buleleng
+-8.15183	115.16370	40	Other places	SDN 4 Panji	Desa Panji, Banjar Dinas Kembangsari
+-8.15183	115.16370	48	Other places	Lpks Bali Mars Spa School	Banjar Dinas Desa ,Desa Bebetin,Kec Sawan,Kab Buleleng
+-8.15196	115.10786	26	Restaurant	Ayam taliwang as shiddiq bedugul	Depan pura ulu danun
+-8.15214	115.16071	1	Hotel	Omunitybali	Banjar Dukuh, Desa Sudaji, Kecamatan Sawan
+-8.15220	115.16071	3	Hotel	Collection O Omunity Bali	Dukuh, Sudaji, Sawan, Buleleng, Bali, 81171, Indonesia, Bali
+-8.15221	115.16210	25	Sport	Lapangan Sudaji	Buleleng
+-8.15223	115.19841	32	Bank	Koperasi Wangun Sejahtera	Banjar Dinas Sangburni
+-8.15228	115.14278	9	Restaurant	Toko Abim Cell	Unnamed Road
+-8.15235	115.16273	18	Government office	Kantor Perbekel Desa Sudaji	Buleleng
+-8.15251	115.18919	28	School	SD 3 Bebetin	Buleleng
+-8.15253	115.16458	29	Place of worship	Pura Desa Pekraman Sudaji	Sudaji sawan
+-8.15257	115.16615	41	Other places	Pura Ganda Meru Desa Sudaji	Buleleng
+-8.15264	115.16600	32	School	Taman Kanak-Kanak Budhi Luhur Sudaji	Banjar Dinas Kajekangin
+-8.15264	115.16611	22	School	SD Negeri 3 Sudaji	Buleleng
+-8.15265	115.11389	18	Hotel	Selingsing Sangket Kaja Kangin	Sangket
+-8.15267	115.10883	53	Other places	Yayasan Kaki Kita	jl pratu mas
+-8.15270	115.16097	39	Other places	Banjar Dukuh	Buleleng
+-8.15276	115.14907	57	Other places	SD Negeri 3 Alasangker	Unnamed Road
+-8.15287	115.19093	5	Minimarket	3R Cell	Jl. Raya Tabang
+-8.15315	115.19492	66	Other places	Dk Photography	Buleleng
+-8.15328	115.11320	27	Restaurant	Sangket Kubu	Jl. Pratu Ginten
+-8.15346	115.16460	66	Other places	Jro Nyoman Bek	Br. Dinas Ceblong
+-8.15346	115.16526	21	Place of worship	Pura Sangkumpi	Buleleng
+-8.15348	115.16106	9	Hotel	Lotus Guesthouse Sudaji	Jl. Raya Keloncing
+-8.15356	115.16503	14	Church	Desa Sudaji, Sangkumpi (Gersang)	Buleleng
+-8.15361	115.10840	5	School	Yayasan Widya Dharma Bali	Jalan Raya Singaraja-Bedugul 7
+-8.15372	115.16524	6	Hotel	Pangkung Sari Homestay	Jl. Raya Keloncing
+-8.15393	115.10612	40	Other places	Puri Kanaya	Jl Pratu Subrata
+-8.15395	115.15740	44	Other places	Tukad Tapang	Sudaji
+-8.15403	115.16739	16	Hotel	Desa Sudaji, Banjar Kajekangin, Kalong	Buleleng
+-8.15412	115.11745	29	Minimarket	Distrik Cellular	Jalan Raya Desa
+-8.15418	115.11985	14	Restaurant	Le Resto Lovina	jalan Desa Kalibukbuk Anturan Gg Mawar
+-8.15425	115.18596	17	Travel	Celebongan	Banjar Dinas Tabang Celebongan Gang Gancel Desa Bebetin
+-8.15433	115.16392	41	Other places	Telagi Sudaji Village	Jln
+-8.15434	115.17724	45	Other places	Kantor Kepala Desa Bebetin	Kantor kepala
+-8.15451	115.10940	2	Restaurant	Warung Wira Sangket	Warung Wira Sangket
+-8.15467	115.17759	16	Place of worship	Pura Dalem Bebetin	Bebetin Singaraja
+-8.15475	115.16826	9	Hotel	Tamansari Homestay	Banjar Dinas Ceblong
+-8.15485	115.17739	35	School	SD Negeri 4 Bebetin	Buleleng
+-8.15534	115.18550	8	Shop	Warung KUS	Jl. Banjar Tabang
+-8.15551	115.16557	25	Place of worship	Pelukatan Temple	Buleleng
+-8.15552	115.11104	57	Other places	Kantor Notaris	Buleleng
+-8.15561	115.19107	44	Beauty and barber	Salon Apna	Dusun Tabang
+-8.15567	115.11127	41	Hospital	Studio Orang Sinting	Lingkungan Jalan Sangket
+-8.15590	115.16953	33	Hotel	DWM Mandhasativa Homestay By Reccoma	Buleleng
+-8.15595	115.17826	8	Restaurant	Warung Makan Babi Guling Mawar III	Jl. Raya Bebetin
+-8.15623	115.16080	17	Hotel	Sudaji Vilage,kelod Kauh	Buleleng
+-8.15666	115.17859	39	Other places	Pura Bale Agung Bebetin	Desa bebetin
+-8.15676	115.13218	40	Other places	Desa Pegadungan	Desa Pegadungan
+-8.15676	115.13218	53	Other places	Sayram Garden	jln ke Lemukih km 4 tempek Panti,dusun Batudingding ,ds Pega
+-8.15685	115.12382	52	Other places	Gelinding	Br Dinas Padang Bulia
+-8.15719	115.12247	35	Place of worship	Dadia Pasek Gelgel Pegatepan Padangbulia	Buleleng
+-8.15730	115.10012	5	Shop	gitarkita Sambangan	Jl I Gst Ketut Jejer Sambangan
+-8.15737	115.12387	17	Attraction	Puri Gede Padangbulia	Padangbulia Sukasada
+-8.15743	115.13277	45	Place of worship	Pura Dadia Bendesa Manik Mas	Buleleng
+-8.15750	115.18861	35	Other places	Bukit Bebetin	Bebetin
+-8.15760	115.17929	29	Place of worship	Merajan Pretisentanan Pasek Padang Subadra	Buleleng
+-8.15762	115.12238	69	Other places	Warung Dek War	Buleleng
+-8.15778	115.12339	18	Hotel	Kampungku Ds.Padang Bulia	Desa Padang Bulia..dusun Widarba Sari
+-8.15812	115.11343	33	Beauty and barber	Mahkotabalibarbershop	Desa Lumbanan Kecamatan Sukasada Buleleng
+-8.15839	115.18434	50	Other places	Pura Puseh Desa Pakraman Bebetin	Desa Pakraman Bebetin
+-8.15857	115.11356	68	Other places	Arjuna cuci motor	Jalan Raya
+-8.15866	115.11354	28	Place of worship	Merajan Pasek gelgel lumbanan	Desa Lumbanan Sukasada
+-8.15873	115.19877	44	Church	Pura Taman Yeh Kesela	Buleleng
+-8.15888	115.17442	32	Place of worship	Pura Kumenak	Buleleng
+-8.15904	115.10096	55	Other places	Pemancar METRO TV & RTV Singaraja	Jl. Raya Desa Sambangan
+-8.15930	115.17068	38	Other places	Tukad Bukit (periodiskt vattendrag)	Buleleng
+-8.15931	115.17724	28	Hotel	Munduk Sari Bebetin	Desa Bebetin - Sawan - Buleleng
+-8.15935	115.13245	53	Car and motorbike	Bengkel Las & Mesin Dadi Luwih	Buleleng
+-8.15954	115.17061	13	Hotel	Omunity Bali	Sudaji Kel., Sawan, Buleleng, Indonesia
+-8.15954	115.17061	24	Hotel	Bali Homestay	Jalan raya Keloncing, Desa Sudaji, Kecamatan Sawan, Kabupate
+-8.15973	115.16139	42	Other places	Tukad Mati	Sudaji
+-8.15983	115.11410	12	Hotel	Pondok Kenangan Lumbanan Asri	Pondok Kenangan Lumbanan Asri
+-8.15987	115.11400	41	Other places	Desa Lumbanan,Sukasada,Singaraja	Sukasada
+-8.15997	115.13329	33	Place of worship	Pura Bukit Banjar Dinas Pegadungan	Buleleng
+-8.16014	115.17033	2	Hotel	Mandhasativa Homestay	Banjar Kajekangin, Desa Sudaji, Kecamatan Sawan, Kabupaten B
+-8.16014	115.17033	49	Travel	Sudaji Tourism	Sudaji
+-8.16014	115.18338	58	Other places	Bengkel Las Surya Chandra Logam	Jalan Pura Bukit No.3, Br. Dinas Desa
+-8.16021	115.12251	35	Other places	SMP Negeri 3 Sukasada	Buleleng
+-8.16043	115.12220	30	Place of worship	Pura Dalem Padangbulia	Buleleng
+-8.16043	115.19804	26	Hotel	Pondok Sunari Manuksesa	Buleleng
+-8.16180	115.12785	14	Place of worship	Dadia Dukuh Sakti Gamongan Tamansari	Br, Jalan Tamansari
+-8.16210	115.11973	29	Place of worship	Pura Ciwa Gunung Sari	Unnamed Road
+-8.16299	115.15021	27	School	SD Negeri 1 Silangjana	Sukasada
+-8.16302	115.10249	2	Minimarket	Toko Divya Sambangan	Jl. Gusti Ketut Jejer
+-8.16332	115.19688	53	Other places	Pura Beji Moendoek Sangkoer	Buleleng
+-8.16341	115.12897	53	School	Bimbel Bul	dusun tamansari
+-8.16350	115.16048	4	School	SD Negeri 4 Sudaji	Banjar Dinas Kajekauh, Jl. Raya Celuk
+-8.16350	115.19717	23	Restaurant	Kue Bebengan	Banjar tabang desa bebetin
+-8.16350	115.19717	39	Other places	Banjar Tabang, desa Bebetin	Buleleng
+-8.16361	115.10545	39	Other places	Pangkung Anyarlapang	Ambengan
+-8.16368	115.11689	51	Other places	Sada Medika	Jl. Raya Sukasada
+-8.16387	115.17810	7	School	SD Negeri 2 Bebetin	Unnamed Road
+-8.16440	115.12749	30	Other places	DKV SMKN 1 Sukasada	Babakan Homestay, Jalan Srikandi 20
+-8.16474	115.16293	30	Hotel	Griya Agung Watu Kailas	Unnamed Road
+-8.16494	115.10207	37	Hotel	Serenity Cabin	Jl. Raya Desa Sambangan
+-8.16497	115.10447	31	Other places	Villa Moselle Bali	Sukasada, Buleleng, Indonesia
+-8.16504	115.10361	14	Government office	Perum Griya Alam Sambangan	Jl. Raya Desa Sambangan
+-8.16519	115.12631	37	Place of worship	Taksu lawangan	Padang Bulia
+-8.16557	115.12938	58	Other places	Kubu Dek Uka	Buleleng
+-8.16564	115.17805	57	Other places	Gita Musik Studio	dusun pendem kec
+-8.16586	115.16542	30	Place of worship	Pura Pucak Padi Mas	desa sudaji kajekauh
+-8.16600	115.10426	2	Park	Alam Sambangan - The Secret Valley Club	Kecamatan Sukasada, Jalan Gelantik 81
+-8.16629	115.10368	1	Hotel	Lafyu Bali	Jalan Raya Sambangan
+-8.16634	115.11973	43	Other places	Damuh Alam	Sambangan
+-8.16642	115.10407	28	Beauty and barber	Harum salon	Jl. Raya Desa Sambangan
+-8.16654	115.13528	41	Other places	Desa Pakraman Batu Dingding	Sukasada
+-8.16654	115.14728	36	Other places	candikuning_yellowgate	Banjar dinas dajan margi,desa silangjana
+-8.16655	115.18954	28	Other places	Sekumpul waterfalls	desa sekumpul
+-8.16655	115.18954	4	Hotel	Sugigede homestay sekumpul& spice warung	jln Airterjun,Sekumpul,Sawan,Kabupaten Buleleng,Bali 81171
+-8.16655	115.18954	50	Travel	Sekumpul green tourism	desa sekumpul
+-8.16680	115.12607	41	Travel	Pokdarwis Babakan Sari Wana Ayu	dinas padangbulia, desa padangbulia
+-8.16788	115.15292	27	Other places	Alamandaoe Water Park	Banjar Dinas Delod Margi
+-8.16801	115.10438	6	Hotel	Shanti Natural Panorama View Hotel Bar and Restaurant	Jl. Raya Desa Sambangan
+-8.16810	115.10529	38	Other places	Pangkung Muara	Buleleng
+-8.16842	115.10158	42	Other places	Pondok Dharmakirti	Unnamed Road
+-8.16859	115.12650	47	Car and motorbike	Cahya Auto Servis Padangbulia	Unnamed Rd
+-8.16864	115.11990	59	Other places	PT Kavling Singaraja Property	Buleleng
+-8.16897	115.10126	56	Travel	Sari Mina Kolam pancing, resto, Wisata Agro	br. mandul, desa panji
+-8.16898	115.10123	35	Other places	Kolam Renang & Kolam Pancing Surya Mas	Br. Mandul, Sukasada
+-8.16910	115.14024	33	Place of worship	Merajan iGusti Gede Dangin	Pegayaman
+-8.16920	115.10422	34	Other places	Kolam Renang Alam Sambangan	Buleleng
+-8.16923	115.14097	31	Other places	Global SUNAT	jln Raya Sangket Sukasada Buleleng Bali
+-8.16931	115.10414	32	Restaurant	Alam Sambangan - The Secret Valley Club	Jl. Raya Desa Sambangan
+-8.16932	115.18690	26	Place of worship	Pura Desa Sekumpul	Buleleng
+-8.17017	115.14861	42	Place of worship	Pura desa Silangjana	Unnamed Road
+-8.17037	115.12152	44	Other places	Budidaya Vanili Singaraja	kc, Br.dinas, Budidaya vanili Singaraja bali
+-8.17042	115.11883	5	Sport	Desa Ambengan - Buleleng - Bali	Desa Ambengan Kecamatan Sukasada Kabupaten Buleleng - Bali
+-8.17057	115.14878	40	Other places	Desa Silangjana	Desa Silangjana,Kec.Sukasada
+-8.17065	115.10406	30	Church	NAC Sambangan	Buleleng
+-8.17116	115.11792	37	Other places	Ambengan,tumanggal	Buleleng
+-8.17154	115.12594	1	Minimarket	Restu Abadi	Banjar dinas prabakula, desa
+-8.17167	115.18243	8	Hotel	Sugi Gede homestay	Unnamed Road
+-8.17173	115.10523	26	Hotel	Dreamy Eco Tree House by 7 Waterfalls	Buleleng
+-8.17179	115.18625	32	Travel	Air Terjun Sekumpul	Air Terjun Sekumpul
+-8.17190	115.10500	24	Hotel	Wavi Eco Tree House	Jl. Raya Desa Sambangan
+-8.17194	115.10471	39	Other places	Rindu Adventures	Jl. Raya Desa Sambangan
+-8.17196	115.18427	32	Other places	WaterfalL sekumpul	Desa Sekumpul
+-8.17222	115.19610	35	Other places	Bukit Catu	Galungan
+-8.17237	115.10923	44	Travel	Twin Waterfalls Ambengan Jumping & Sliding	Dusun Pebantenan, Ambengan, Kec. Sukasada, Kabupaten Bulelen
+-8.17247	115.13728	37	Minimarket	Depot Air Minum Isi Ulang Al Iman	Banjar Dinas timur jalan
+-8.17249	115.12572	48	Hotel	Cloverise Cabin	Padangbulia. Sukasada. Buleleng. 81161
+-8.17250	115.10457	23	Restaurant	Warung Makan Aaling-Aling Bambu	Jl. I Gusti Ketut Jejer
+-8.17255	115.13685	35	Minimarket	Warung OZIL	Banjar Dinas timur, jalan.Desa
+-8.17266	115.10410	12	Sport	Sambangan Tourism Village	Buleleng
+-8.17266	115.10410	16	Sport	Pucuk Waterfall	jln raya desa sambangan
+-8.17266	115.10410	21	Sport	Natural River And Kuliner	sambangan,50 mtr utara waterfuul aling aling
+-8.17266	115.10410	21	Sport	Sambangan Secret Garden	Jl. Raya Desa Sambangan
+-8.17266	115.10410	22	Shop	Gitarkita music & accessories, Sound System Sambangan	Buleleng
+-8.17266	115.10410	32	Other places	Aling-Aling Waterfall, Sambangan, Buleleng	Jl. Raya Desa Sambangan, Sambangan, Sukasada, Kabupaten Bule
+-8.17266	115.10410	43	Other places	Gede maklar buleleng	Buleleng
+-8.17266	115.10410	48	Other places	Pok Darwis Tunjung Mekar	Desa Sambangan
+-8.17266	115.10410	6	Sport	Krisna Adventures	Desa Sambangan, Aling-aling waterfall
+-8.17271	115.10445	30	Travel	Secret Garden of Sambangan,North Bali	sambangan
+-8.17296	115.10408	27	Restaurant	Adi farm	Buleleng
+-8.17322	115.10432	44	Hotel	Anuraga villa and rooftop bar	Buleleng
+-8.17326	115.10339	15	Park	Kayoan Temuku Paras	Banjar dinas mandul
+-8.17353	115.10536	13	Restaurant	Pondok Kunang Kunang	Jalan I Gusti Ketut Jejer Banjar Anyar
+-8.17363	115.18212	2	Restaurant	Sekumpul Restaurant and Coffee Shop	Jl. Air Terjun
+-8.17383	115.18227	1	Hotel	Sekumpul Accommodation	Buleleng
+-8.17402	115.13659	47	Other places	Bibi Cinon	Bibi Cinon, Pegayaman, Kec. Sukasada, Kabupaten Buleleng, Ba
+-8.17411	115.10091	45	Hotel	Pondok Manis	Panji, Mandul
+-8.17432	115.10283	32	Cafe	Taman Bunga Sambangan	Jl. Panji Mandul
+-8.17455	115.10416	32	Hotel	Karna Homestay - Deluxe Double Room with Balcony and Sea View	Buleleng
+-8.17463	115.10345	25	Hotel	Pertivi Love	Sambangan, Sukasada, Bali
+-8.17476	115.13541	28	School	MA Miftahul Ulum	Buleleng
+-8.17517	115.13467	19	Hotel	Villa Cinon	Buleleng
+-8.17523	115.13298	37	Place of worship	Pura Dalem	Buleleng
+-8.17539	115.19031	53	Other places	Xanthie GL MB	Buleleng
+-8.17539	115.19345	35	Cafe	Kopi LUBAK Galungan	Galungan
+-8.17591	115.10683	32	Other places	Yin Yang Hill Resort	Aling Water Fall, Jalan Aling
+-8.17679	115.10627	32	Other places	Aling-Aling Waterfall, Sambangan, Buleleng	Jl. Raya Desa Sambangan, Sambangan, Sukasada, Kabupaten Bule
+-8.17726	115.10711	14	Sport	Banjar Dinas Pebantenan	Banjar Dinas Pebantenan, Desa Ambengan Kec Sukasada. Singara
+-8.17739	115.11092	18	Cafe	Banjar Pebantenan,ambengan	Buleleng
+-8.17745	115.13082	40	Other places	Banjar Dinas Pumahan Desa Gitgit Bali	Dusun Pumahan, Desa Gitgit
+-8.17805	115.13268	26	Place of worship	Pura Dadia Pesawaan	Jl. Raya Pumahan
+-8.17893	115.12330	2	Park	Taman Pandawa Swimming Pool	Unnamed Road
+-8.17895	115.11797	41	Other places	Tukad Pura	Buleleng
+-8.17900	115.19699	29	Church	GKPB Jemaat Galanging Jagat	Galungan
+-8.17967	115.13233	18	Restaurant	Warung Kak Oce	Jl. Raya Gitgit
+-8.17984	115.13457	24	Place of worship	Pura Siwa Silagatra	Jl. Raya Pumahan
+-8.18006	115.10532	27	Other places	Pondok Apsari	Banjar Anyar, desa Sambangan
+-8.18068	115.19720	29	Sport	Lapangan Desa Galungan	Br. Dinas Desa
+-8.18099	115.14007	37	Church	Keramat Jerontuan	Pegayaman
+-8.18102	115.10238	1	Hotel	D'kailash Retreat	Desa Panji, Dusun
+-8.18107	115.19767	15	Hotel	ECO GREEN Tours	Jalan Pura Taman, Desa Galungan, Kecamatan Sawan
+-8.18132	115.10588	43	Other places	Gede maklar buleleng	Buleleng
+-8.18144	115.13335	35	School	SD Negeri 1 Gitgit	Buleleng
+-8.18178	115.18311	27	Sport	Fiji Swing. The most beautiful swing in Bali	Desa Lemukih
+-8.18197	115.12933	37	Other places	Sambangan The Secret Garden - Lovina-Bali	Sambangan
+-8.18213	115.17457	39	Other places	BALIWARE	BALIWARE
+-8.18285	115.18327	41	Other places	Munduk Waterfalls	Munduk
+-8.18334	115.16666	39	Other places	Puncak Buleling	Silangjana
+-8.18342	115.10139	16	Shop	Panji Herbal	Desa Panji Kecamatan Sukasada
+-8.18342	115.10139	40	Travel	Ade Ketut	Banjar Mandul,Desa Panji,kec Sukasada, kab Buleleng-Bali
+-8.18371	115.10074	28	Government office	Pemdes.Panji	DESA PANJI
+-8.18371	115.10074	54	Beauty and barber	Santi Bali Makeup Genah Rias Sukla Semeton Buleleng Bali	Desa Panji
+-8.18449	115.10723	30	Sport	Sambangan Eco Village	Jl. Raya Desa Sambangan No.168x
+-8.18460	115.10496	0	Hotel	Maha Hills Resort by Mahaprana Experience	Jalan Tiying Tali, Banjar Anyar, No 8
+-8.18472	115.10462	4	Restaurant	TopVibes Pool & Eatery	Jalan Tiying Tali No.8
+-8.18472	115.16972	39	Other places	Gunung Centik	Lemukih
+-8.18487	115.10496	39	Other places	Soendaram Spa And Wellness	Jalan Tiying Tali 8
+-8.18500	115.10530	29	Hotel	The Sambangan Hills	Buleleng
+-8.18512	115.13467	28	Church	GKPB Jemaat Gunung Muria	Buleleng
+-8.18542	115.18790	4	Hotel	Buda's Homestay Lemukih	Unnamed Road Jl. Raya
+-8.18543	115.13461	33	Other places	Golden Goose Villas	Jl Raya Bedugul Pancasari, Singaraja
+-8.18552	115.18781	14	Hotel	Friendly Homestay	Jalan Raya Desa
+-8.18565	115.12108	29	Hotel	Shanti Hotel	Ds Sambangan
+-8.18655	115.11973	32	Other places	Desa Adat Ambengan	Ambengan Kel., Sukasada, Buleleng, Indonesia
+-8.18664	115.11982	31	Other places	STIT Center School Singaraja	Bd. Bukit Balu , Desa Ambengan , Kecamatan Sukasada , Kab
+-8.18664	115.11982	52	Other places	Puspa ada dekorasi	Desa ambengan dusun jembong
+-8.18664	115.11982	9	Sport	Jembong	Dusun jembong, desa ambengan
+-8.18721	115.10196	26	Cafe	Ranggon Kedu	Panji Sukasada
+-8.18729	115.10213	11	School	SMA N 1 Sukasada	Buleleng
+-8.18750	115.11952	34	Hotel	Villa Jembong	Banjar dinas jembong desa ambengan kec. Sukasada 400 meter s
+-8.18764	115.12038	13	Shop	Nasabali	400 Meter sebelum air terjun Jembong BD. Jembong Desa Ambeng
+-8.18780	115.13491	36	Place of worship	Pura Dukuh	Buleleng
+-8.18789	115.18353	9	Cafe	Fiji Coffee Bali	Banjar Nyuh Desa Lemukih Kecamatan Sawan
+-8.18805	115.13654	11	Sport	Gatep Lawas Bali	Banjar Pebantenan, Desa Ambengan, Kec Sukasada
+-8.18805	115.13654	12	Place of worship	Pura Desa Pakraman Panji Sakti Singaraja	Desa Panji Singaraja Buleleng Bali
+-8.18805	115.13654	13	Shop	Nasabali	400 Meter sebelum air terjun Jembong BD. Jembong Desa Ambeng
+-8.18805	115.13654	19	Park	Wisma Nangun Kerti	Buleleng
+-8.18805	115.13654	30	Other places	Alamanda Lovina Resort	Alamanda Lovina Resort, Gangcempaka, Kayu Putih, Sukasada, B
+-8.18805	115.13654	36	Other places	Bali Canyoning Adventure	Gitgit Bali
+-8.18805	115.13654	54	Other places	Lingga Yoni Bali	Pancasari
+-8.18805	115.13654	9	Park	NBL camp	pancasari sukasada Buleleng bali
+-8.18805	115.13655	11	Restaurant	Desa Gitgit	Gitgit
+-8.18809	115.13604	10	Sport	Gigit Waterfall Singaraja Bali	Buleleng
+-8.18814	115.13665	5	Park	Gitgit Waterfall	Jl. Raya Bedugul - Singaraja
+-8.18816	115.13677	12	Hotel	Spice Paradise	Jl. Raya Gitgit
+-8.18842	115.11710	58	Other places	Jembong Campsite	Jembong Waterfall, Ambengan
+-8.18852	115.13668	39	Travel	Adventure & Spirit Canyoning	Jalan Raya Bedugul - Singaraja, Gitgit, Kec. Sukasada, Kabup
+-8.18855	115.13313	50	Other places	Ceburan Dukuh Waterfall	Buleleng
+-8.18856	115.11667	6	Sport	Air Terjun Jembong Ambengan	Buleleng
+-8.18863	115.13605	30	Shop	Woodpecker	Jl. Raya Bedugul - Singaraja No.9
+-8.19009	115.10216	54	Other places	Pancoran Kedu	Buleleng
+-8.19067	115.13827	35	School	TK Kumara Stana Gitgit	Jl. Raya Bedugul - Singaraja
+-8.19106	115.10152	28	Cafe	Kubu Uwug Adex Tirta	Buleleng
+-8.19178	115.18420	36	Restaurant	Museng Breezee Resto	Bd Nyuh Desa Lemukih
+-8.19243	115.18441	31	Travel	Desa Lemukih	Desa lemukih, Singaraja
+-8.19246	115.18444	42	Other places	Air terjun ,perosotan Alam dan treking	dusun Nyuh desa Lemukiih
+-8.19251	115.18448	31	Other places	Lemukih Waterfalls	Lemukih
+-8.19251	115.18454	60	Other places	Banjar nyuh	Waterfall #water slide#water jumping #rice field
+-8.19285	115.18431	46	Travel	lemukihwaterfall_01	lemukih
+-8.19358	115.13509	41	Other places	Gitgit Waterfall,Buleleng	Sukasada
+-8.19386	115.16266	36	Other places	candikuning_yellowgate	Banjar dinas dajan margi,desa silangjana
+-8.19423	115.18682	31	School	Smp N Satap 1	Buleleng
+-8.19452	115.13894	26	Other places	Canyoning Bali	Jalan Raya Bedugul - Singaraja, Gitgit, Sukasada
+-8.19472	115.13944	37	Other places	Pondok Pesantren Al-Iman Pegayaman	Desa Pegayaman
+-8.19476	115.18274	39	Other places	Ocean Bumi Mart	Desa lemukih, singaraja
+-8.19566	115.18604	23	School	SD Negeri 3 Lemukih	Buleleng
+-8.19579	115.10473	42	Other places	PLTMH Muara	Dusun Banjar Anyar, Desa Sambangan
+-8.19649	115.13985	32	Sport	Gedung Serbaguna Satya Nugraha	Jl. Raya Bedugul - Singaraja
+-8.19666	115.10616	47	Other places	Pangkung Mungkak	Sambangan
+-8.19781	115.13958	17	Hotel	GitGit Riverside Glamping	Jalan singaraja - bedugul gitgit twin waterfall bali-indones
+-8.19825	115.18104	14	Cafe	Warung Fiji. Terrace Rice View	Desa Lemukih, Sawan, Buleleng
+-8.19825	115.18104	36	Travel	Lemukih Trekking Tours	Desa Lemukih Kecamatan Sawan Kabupaten Buleleng
+-8.19950	115.17662	41	School	SD Negeri 2 Lemukih	Lemukih

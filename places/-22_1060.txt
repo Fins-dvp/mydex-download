@@ -1,0 +1,474 @@
+-2.10000	106.10000	10	Hotel	Kota Pangkal Pinang	Alun Alun Taman Merdeka
+-2.10125	106.09252	55	Other places	Yayasan Ikan Endemik Bangka Belitung	Pangkalpinang
+-2.10139	106.09243	25	Cafe	Kedai Nale	Jalan fatmawati, Perumahan lega vista 4 blok i no 08, kel je
+-2.10139	106.09256	45	Other places	Rizky JAya Mandiri"	Jalan Fatmawati 2
+-2.10161	106.09238	30	Other places	Perumahan Lega Vista4	jalan fatmawati belakang GI PLN kampak kelurahan jerambah ga
+-2.10171	106.08018	48	Other places	Jelajah Bangka	Jl. Depati Hamzah
+-2.10206	106.08213	32	Restaurant	Pentol Pedas	Jl. Kampak
+-2.10211	106.09259	29	Other places	Bengkel Las Widi Jaya	jl.fatmawati perumahan lega vista 4 blok H no 10
+-2.10240	106.08019	13	Shop	Galery Al Fatih Bettafish	Perum Bumi Kampak Permai Jalan Mawar, Gang Asalam Indah
+-2.10241	106.08445	20	Restaurant	Family Seafood Pkp	Family Seafood
+-2.10243	106.08099	63	Other places	Kheyfar Guppy Farm	Pangkalpinang
+-2.10275	106.08669	14	Cafe	Warkop Kakank	jl. Fatmawati kampak
+-2.10277	106.09068	40	Other places	Gardu Induk Kampak	Pangkalpinang
+-2.10280	106.08595	38	Other places	BB Custom	Jl. Fatmawati No.160
+-2.10295	106.08057	43	Shop	Desta Gallery Musik	Perumahan bumi kampak permai, cluster cempaka blok G no 1
+-2.10301	106.08057	47	Mosque	Masjid As Salam Kampak Pangkalpinang	Masjid Assalam Kampaq, Bumi Kampak Permai, Tua Tunu, Gerungg
+-2.10331	106.09100	39	Beauty and barber	Beauty Story	Jl Fatmawati kampak, Pangkalpinang
+-2.10343	106.09611	71	Other places	Anjayo No.A5	Perumahan Anjayo Residence No.A5
+-2.10346	106.09024	9	Shop	Tangkas Media Parabola	Jalan Pahlawan No.12
+-2.10370	106.09671	34	Restaurant	Bubur Ayam Keiko	Jalan Kampak (Sebelah TK, Blok SD AL Azhar
+-2.10385	106.08545	4	Shop	Roster Center	Jl. Fatmawati
+-2.10425	106.05753	31	Other places	Pesantren Tahfizh Taajul Waqaar Bangka Belitung	Tua Tunu Indah gerunggang Pangkalpinang Bangka Belitung
+-2.10431	106.08017	17	Government office	Perumahan Taman Semesta Mas	Pangkalpinang
+-2.10441	106.09617	34	Cafe	Kimay Thaitea	samping TK-SD Al-Azhar, Jl. Fatmawati
+-2.10445	106.05952	51	Other places	Perumahan Subsidi Pondok Indah PGK	Jln Tua Tunu Raya Kel.TuaTunu Kec. Gerunggang
+-2.10450	106.09150	31	Restaurant	Pempek Abil	Jl. Fatmawati
+-2.10454	106.09391	21	Sport	Pemancingan Gentong Jaya	Pangkalpinang
+-2.10477	106.08733	35	Restaurant	Katering SMS	Pangkalpinang
+-2.10480	106.08014	50	Other places	Filosofi kaktus nursery	Perumahan Taman Semesta Mas No.57 (GG.Damai 1, Jl Mawar Kamp
+-2.10487	106.08715	58	Other places	Perumahan Cahaya Residence Vi Nomor 73	Pangkalpinang
+-2.10524	106.08595	21	Mosque	Masjid Baitul 'Adzim	Pangkalpinang
+-2.10568	106.08906	25	Hotel	Perumahan Bukit Baru Resindence 4	Gg. Vanilla
+-2.10582	106.09881	6	Mosque	Masjid Al Ikhlas Air Salemba	Jalan Cendrawasih - Air Salemba
+-2.10614	106.09966	2	Government office	UPT BKN Pangkalpinang	Jl. M.Saleh Zainudin, Air Salemba. Kec. Gabek
+-2.10631	106.07059	22	Restaurant	Ayam kfc Pangkal pinang	33124, Pangkalpinang, Indonesia
+-2.10631	106.07059	49	Other places	Perumahan Pangkalpinang	33122, Pangkalpinang, Indonesia
+-2.10659	106.06701	5	Mosque	Masjid Al-Mukarrom	Jl. Kampung Melayu
+-2.10691	106.08520	29	Restaurant	Bakso Amang	Pangkalpinang
+-2.10695	106.06746	53	Travel	Degan Sehat PGK	Jl. kampung Melayu Samping Cucian Mobil
+-2.10703	106.09151	29	Restaurant	Oemah Doellang	jl. kenari rt 10/03 bukit manggis
+-2.10746	106.09866	61	Other places	Muda Karya Mandiri	Pangkalpinang
+-2.10764	106.08523	14	Cafe	Betuah Anomali	Jl. Fatmawati, Tua Tunu, Kec. Gerunggang, Kota Pangkal Pinan
+-2.10797	106.09292	30	Restaurant	Dapoer Lala Cakes	Pangkalpinang
+-2.10809	106.07351	8	School	SD Negeri 17 Pangkalpinang	Jalan Raya
+-2.10817	106.07172	14	Mosque	Mesjid Raya tuatunu	Jalan Bukit Merapin Bukit Merapin Gerunggang Bukit Merapin G
+-2.10821	106.08185	41	Other places	Laundry Jersye Mandiri	Jalan Bukit Merpain Ujung sebelum Simpang Bengkel Karya Agun
+-2.10825	106.08270	22	Mosque	Masjid Al Amaliah	Jl. Mawar
+-2.10847	106.09453	66	Other places	Sekretariat PDBI BABEL	Jl. Rariang
+-2.10882	106.09465	31	Other places	SMP Negeri 4 Pangkalpinang	Bangka Tengah
+-2.10898	106.08660	37	Mosque	Masjid Baitul Muttaqin	Gg. Asoka
+-2.10959	106.09042	2	Mosque	Masjid Baiturrohim	Jl. Bukit Manggis No.53
+-2.10990	106.09999	14	Cafe	Kongsi Coffee	Jl. Delima 1 No. 279
+-2.10991	106.09605	18	Hotel	Bukit Baru Bangka Indonesia	Pangkalpinang
+-2.11007	106.07497	32	Other places	TAUD SaQu An Najm Pangkalpinang	Jalan Delima II No. 334 Kelurahan Taman Bunga Kecamatan Geru
+-2.11015	106.09488	46	Other places	Lembaga Pendidikan Al-Qur'an Zirr bin Hubaisy	Jl. Adhiyaksa, RT.01/RW.01, Kacang Pedang, Kec. Gerunggang
+-2.11027	106.09900	58	Other places	Natural Photo	Jl. Delima I
+-2.11032	106.08810	52	Other places	Perumahan Cahaya Residence V No. 26	Jl. Residence 5 No.26
+-2.11044	106.09085	32	Restaurant	Mie Ayam Bandung 284	Jl. Stania No.284
+-2.11115	106.09519	12	Shop	Homestay Cellular	Pangkalpinang
+-2.11123	106.09559	14	Cafe	Rvang Waktv Spasial	Jalan Stania No. 185
+-2.11129	106.09671	16	Cafe	Asekukopi	Jalan Stania, Bukit Baru Pangkalpinang (Depan Masjid Al A'la
+-2.11134	106.07740	38	Other places	Polsek Gerunggang	Jl. Kampung Melayu
+-2.11135	106.09657	18	Mosque	Masjid Al A'la Bukit Baru	Masjid Al A'la Bukit Baru
+-2.11135	106.09657	25	Restaurant	Admin Toko Buah Yuli	Jl kampung melayu, kelurahan bukit merapin pangkal pinang. s
+-2.11135	106.09657	37	Other places	Abdillah Konveksi	Jln. Kampung Melayu, Bukit Merapin, Kota Pangkalpinang (dere
+-2.11135	106.09657	43	Beauty and barber	Bosque Barbershop Pangkalpinang	Jalan Kampung Melayu, Pangkalpinang 33124, Indonesia
+-2.11135	106.09657	53	Other places	Pecel Lele Lamongan Mbak Eka 2112	Jalan Kampung Melayu, Bukit Sari, Depan Masjid Al-Fallah Pas
+-2.11135	106.09669	5	Cafe	Kolabore	Jl. Stania Jl. Bukit Baru
+-2.11136	106.09531	22	Car and motorbike	RIFA MOTOR Pangkal Pinang	Jalan Bukit Baru 20B
+-2.11143	106.07718	13	Government office	Kantor Kelurahan Tuatunu Indah	TUA TUNU INDAH
+-2.11154	106.07715	11	Restaurant	Bakso & Mie Ayam "Anugerah" Bukit Merapen	Jalan Kampung Melayu 181
+-2.11164	106.08880	5	Restaurant	NaNash's Kitchen	Jl Gang Karet Perum Bukit Primer Manchester No. 3
+-2.11165	106.08882	17	Government office	Perumahan Bukit Primer	Jalan
+-2.11168	106.09689	49	Other places	Jambu Air Citra Jumbo	Jl. Delima II no 333 Bukit Baru
+-2.11176	106.07681	12	Pharmacy	Puskesmas Gerunggang	Masjid Raya Tuatunu Jalan Tua Tunu Gerunggang
+-2.11183	106.09403	9	Restaurant	Rumah Aqiqah Pangkalpinang	Jl. Melati III
+-2.11194	106.08545	1	Cafe	Bukit Cafe	Tua Tunu Gerunggang
+-2.11212	106.09537	41	School	TKIT Qur'ani Adh Dhuhaa	Pangkalpinang
+-2.11233	106.08513	44	Car and motorbike	PT.suzuki jagorawi pangkalpinang	jalan koba Bangka belitung
+-2.11247	106.08366	31	Park	Taman Hijau	Pangkalpinang
+-2.11248	106.08630	-20	Gas station	SPBU Kampak	Jl. Kampak
+-2.11263	106.09547	22	School	Panti Asuhan Adduha	Jl. Melati I No.501
+-2.11273	106.09228	26	Cafe	Sgelog	Pangkalpinang
+-2.11290	106.09016	8	Mosque	Masjid Jabal Ar-Rahmah	Gg. Karet
+-2.11338	106.08672	29	Restaurant	Pawon Kahfi	Jalan Fatmawati 19
+-2.11343	106.08688	2	Shop	Bangka Petcare & Petshop	Jl. Fatmawati Jl. Kampak No.121
+-2.11360	106.09580	45	Hotel	Gang Dahlia IV	IV No.475B, Jl. Melati I Jl. Dahlia
+-2.11365	106.00221	32	Restaurant	Bumdes Banjar Mart and Angkringan KM 12	Bangka
+-2.11385	106.08345	48	Other places	Perumahan Diva Residence	Jalan Kampung Melayu
+-2.11396	106.08174	4	Shop	fithrygrosirbangka	Fithry Grosir\nJl. Kampung Melayu, Tua Tunu, Gerunggang, Kot
+-2.11404	106.08246	41	Other places	SDIT Al Bina	Pangkalpinang
+-2.11407	106.06469	38	Other places	Perumahan Anjaya Residence	Jalan Kemang Permata Air Kepala Tujuh
+-2.11430	106.09174	38	Other places	Club Yuyun Ceria	belakang tangsi, pasar pagi pangkalpinang
+-2.11435	106.08235	19	Restaurant	Perumahan Grand Gandaria blok lili no.28	Perumahan Grand Gandaria, blok lily no.28
+-2.11439	106.09153	1	Shop	Kurma Qurbee	Jl. Kh. Ali Mustafa, Bintang, Kec. Rangkui
+-2.11439	106.09351	20	Mosque	Masjid Al-Firdaus	Perumnas Bukit Merapin
+-2.11442	106.08526	3	School	SPNF SKB	Jl. Kampung Melayu No.16
+-2.11445	106.09809	22	Government office	Kantor Kecamatan Gerunggang	Jl. Dahlia, RT.002/RW.001
+-2.11447	106.01377	33	School	SMK Negeri 1 Mendo Barat	Jl. Pahlawan 12 Banjar 33173
+-2.11458	106.08382	29	Other places	Ponpes Modern 'Azamtu Pangkalpinang	Jalan Air Geligit Tua Tunu
+-2.11476	106.08979	32	Restaurant	Dapur Mak Ganak	Gg. Rantau No.299
+-2.11485	106.08035	35	Other places	Grand Gandaria	Blok lily No.10
+-2.11488	106.09187	28	Government office	Atlas Steel - Bengkel Las Atak	Jalan Elang II 19
+-2.11493	106.08488	46	Beauty and barber	Bosque Barbershop Pangkalpinang	Jalan Kampung Melayu, Pangkalpinang 33124, Indonesia
+-2.11498	106.07906	40	Other places	Madu Habang	Jl. Gandaria I Gang Berkah RT. 07 RW 03 Kelurahan Air Kepala
+-2.11503	106.08791	18	Sport	Be Pro Archery Bangka Belitung	Jln. Jendral Sudirman Depan Pujako Pangkalpinang
+-2.11504	106.08788	3	Clinic	Klinik Drg Teguh Budiarto M Kes	Jl Kampung Melayu Bukit Merapin Simp Kampak
+-2.11505	106.08504	73	Other places	Matahari Residence 2	Jalan Kampung Melayu Pangkalpinang
+-2.11506	106.09360	28	Other places	SMPIT As Sunnah	Jl. Belibis Raya perumnas No.181
+-2.11513	106.09145	67	Other places	Putra Semendo	Jalan Bukit Baru Atas 1
+-2.11515	106.09781	14	Mosque	Ma'had darul Fatah pangkalpinang	Ma'had Darul Fatah, Bukit Merapin, Gerunggang
+-2.11515	106.09781	27	Restaurant	SateTaichan_99Barokah	Jl. Tampuk Pinang Pura Jembatan 12
+-2.11515	106.09781	30	Other places	PAUD Muthmainnah	Jl. Bukit Manggis, Kelurahan Bukit Merapin, Kecamatan Gerung
+-2.11515	106.09781	47	Mosque	Masjid As Salam Kampak Pangkalpinang	Masjid Assalam Kampaq, Bumi Kampak Permai, Tua Tunu, Gerungg
+-2.11515	106.09781	50	Other places	Daarul Mahabbah Babel	Tampuk Pinang Pura
+-2.11515	106.09781	50	Other places	Perumahan Subsidi Pondok Indah PGK	Jln Tua Tunu Raya Kel.TuaTunu Kec. Gerunggang
+-2.11515	106.09781	7	Government office	Daarul Mahabbah Aqiqah Qurban	Jl. Tampuk Pinangpura (Seberang Perumahan Dealova Bahagia, K
+-2.11516	106.09781	61	Other places	Stokis Reglow Pangkal pinang	Stokis Reglow, Jalan Tampuk pinang pura, jalur 2 Dealova kel
+-2.11518	106.09366	26	Restaurant	Angkringan Jogja Mas Jendus	Jl. Kantor Pos
+-2.11524	106.08521	36	Other places	LP Tuatunu Pangkalpinang	Jl. Raya Tuatunu
+-2.11524	106.08637	28	Restaurant	Waroeng Solo	Pangkalpinang
+-2.11534	106.09197	47	Other places	Sampur residence	Jl.sampur,gang coklat 1,desa kebintik,padang baru,bangka ten
+-2.11536	106.09050	5	Cafe	Kedai Kopi Bang Yan	Area Foodcourt Seperadik Mart Pertigaan Karya Agung
+-2.11541	106.08905	41	Car and motorbike	Honda Nusantara Sakti NSS Pangkalpinang	Jl. Kampung Melayu Bukit Merapin
+-2.11541	106.08905	73	Other places	Bunga Marketing Pembiayaan	TJ TOWER, Jl. Kampung Melayu, Bukit Merapin, Kec. Gerunggang
+-2.11542	106.08907	51	Other places	SOHIB Laundry	Jl.Mangga Raya, Bukit Merapin, Pangkalpinang
+-2.11550	106.09016	14	Bank	BCA KCP Kas Kampak	Jl. Kampung Melayu Ruko City Hall No 7 & 8, Bukit Merapin
+-2.11551	106.09069	14	Restaurant	Warkop Ziggy	Jalan Kampung Melayu 3
+-2.11553	106.08319	17	Shop	Puncak Mall Pangkalpinang	Jalan Jenderal Sudirman 10
+-2.11555	106.09067	30	Cafe	Teras Cozy	Seperadik mart (toko grosir neneng simpang 3 karya agung, Jl
+-2.11557	106.09146	46	Restaurant	Warung Pak De	Jl. Kampung Melayu No.173
+-2.11558	106.09050	27	Shop	Pinqee House	Jalan Kampung Melayu 391
+-2.11558	106.09050	29	Other places	Sumber aquarium	Jalan Kampung Melayu 391
+-2.11560	106.09244	13	Restaurant	Ayam Jimbronk	Jalan Bukit Merapin ,simpang karya agumg
+-2.11566	106.09052	20	Health	Klinik Pratama Aisyah	Pangkalpinang
+-2.11568	106.09052	4	Pharmacy	Apotek Aisyah Farma Gerunggang	Bukit Merapin Gerunggang
+-2.11572	106.08980	67	Other places	LPPOM Bangka Belitung	Jalan Kampung Melayu 12
+-2.11572	106.09079	27	Clinic	Pusat Herbal Pangkalpinang	Jalan Kampung Melayu 1
+-2.11572	106.09242	37	Restaurant	Roti Ambon Kriwil	Jl. Kampung Melayu
+-2.11582	106.09192	25	Shop	Istana Accessories	Jl. Kampung Melayu
+-2.11585	106.09335	11	Restaurant	Ayam Bakar Cianjur	Jalan Tuatunu
+-2.11586	106.09208	44	Other places	Hijrah Medina Property	Jl. Kampung Melayu
+-2.11592	106.09257	27	Other places	JNE Bukit Merapin Pangkalpinang	Jalan Kampung Melayu 3
+-2.11592	106.09257	50	Other places	Rumah sehat herba dan madu center babel	Jalan Kampung Melayu 3
+-2.11599	106.09299	7	Restaurant	Warung Hersya	no 108 Perumnas Bukit merapin. RT 10, Jl. Kampung Melayu
+-2.11600	106.09486	31	Restaurant	KenShayGa Fruitmart	Pangkalpinang
+-2.11602	106.09381	38	Hospital	Rumah Sehat HMC	Jl. Kampung Melayu simpang 4 perumnas No.dekat
+-2.11602	106.09382	18	Hotel	Pondok kebon	Jl.Kmpng Melayu GG.Bhakti RT.03/01 Kel.Air Kepala Tujuh
+-2.11602	106.09382	33	Other places	Kantor Hukum JAS	Jalan Kampung Melayu 7
+-2.11603	106.09502	4	Restaurant	Warung Cak AKBAR	Jl. Kampung Melayu
+-2.11605	106.09543	8	Restaurant	Pentol Yellowcow	Jl. Kampung Melayu No.408
+-2.11613	106.09514	18	Shop	Ortiqlicht Bangka	Jl. Kampung Melayu, Bukit Merapin, Gerunggang
+-2.11613	106.09515	53	Travel	UMKM Pangkalpinang	jl kampungmelayu
+-2.11614	106.09061	56	Car and motorbike	Bengkel Karya Agung	Jl. Pahlawan 12 No.58B
+-2.11615	106.09473	45	Restaurant	Pisang Keju Bang Rudie	Jl. Kampung Melayu No.RT.005
+-2.11616	106.09529	41	Other places	Muhajir Aqiqah & Qurban	Pangkalpinang
+-2.11617	106.07952	50	Travel	Travel Haji & Umroh Lantama Wisata Babel	kel air kepala tujuh, Jl. Gandaria I, RT.07/RW.03
+-2.11620	106.09557	8	Restaurant	Nasgor Gila Wanget	Jl. Kampung Melayu No.3a
+-2.11623	106.09571	10	Shop	Zyla Bangka Kacamata	Jl. Kampung Melayu
+-2.11623	106.09717	2	School	SMP Negeri 3 Pangkalpinang	JL. Kampung Melayu No. 396
+-2.11625	106.09347	26	School	TK/PAUD As Syukur	Jl. Angsana Raya
+-2.11628	106.09619	28	Other places	Bandung Photo Studio	TJ TOWER, Ruko Jl. Bukit Merapin
+-2.11631	106.09638	33	Other places	Yaya Parfum	Jl. Kampung Melayu No.2
+-2.11633	106.01440	59	Other places	STAIN SAS Bangka Belitung	Jalan Raya Petaling Km 13
+-2.11634	106.09678	49	Other places	TOL Pangkalpinang	Jl. Soekarno-Hatta Km.5
+-2.11635	106.09350	67	Other places	Bawang goreng	Jalan Jati III 2
+-2.11635	106.09637	39	Restaurant	Boxer Chicken	Jalan Kampung Melayu 402
+-2.11637	106.09042	14	Restaurant	Bahagia Gelato	Jalan Pahlawan 12
+-2.11640	106.09605	0	Shop	TJ Tower	Jl. Kampung Melayu No.402
+-2.11640	106.09765	39	Other places	Sumber Aquarium Pgk	Jalan Kampung Melayu 391
+-2.11641	106.08054	46	Other places	Perumahan Ferza Mutiara Residence	Pangkalpinang
+-2.11641	106.09978	53	Other places	Ardy Stania	jl.keranji no.09 kelurahan bukitsari
+-2.11641	106.09978	68	Car and motorbike	eka suzuki jagorawi	pangkalpinang
+-2.11644	106.09057	50	Other places	Terminal 3 bandara internasional soekarno hatta	Pangkalpinang
+-2.11647	106.01530	29	Other places	IAIN SYAIKH ABDURRAHMAN SIDDIK BANGKA BELITUNG	Jl.Raya Petaling KM. 13 Mendo Barat BANGKA IAIN Syaikh Abdur
+-2.11648	106.09604	44	Other places	Panwascam Gerunggang	Tj Tower, Jalan Kampung Melayu 402
+-2.11649	106.08988	42	Shop	Rumah Jahit Ummi	Gg. AMD No.403
+-2.11649	106.09785	27	Restaurant	Drtundalaparsptc	Jl. Mentok, Asam, Kec. Rangkui, Kota Pangkal Pinang, Kepulau
+-2.11649	106.09833	26	Beauty and barber	Bosque Barbershop	Jl. Kampung Melayu
+-2.11660	106.09947	44	Shop	Konter forum ponsel (tempat service hp)	https://goo.gl/maps/K69Ejwx5TYuvf1vo7
+-2.11662	106.09803	44	Restaurant	Warung Berkah	Jl. Kampung Melayu No.296
+-2.11668	106.09861	39	Other places	Lion Parcel - Merapen Kampak	Jl. Kampung Melayu, Bukit Merapin
+-2.11668	106.09899	32	Restaurant	Martabak	Jl. Kampung Melayu
+-2.11669	106.09051	28	Shop	ZAHRA CELL	Jl. Pahlawan 12
+-2.11685	106.09589	40	Other places	BPRS Bangka Belitung	TJ TOWER, Jl. Kampung Melayu
+-2.11686	106.09941	35	Other places	Rental Mobil Raffa Utama	Jalan Mentok Pangkalpinang, Kampung Keramat, Pangkalpinang
+-2.11688	106.09056	16	Shop	Halal Mart Bc 5 Pangkalpinang	Pangkalpinang
+-2.11692	106.09844	31	Other places	SMP PGRI 2 Pangkalpinang	Jl. Kampung Melayu No. 301
+-2.11726	106.09369	15	School	SDN 55 Pangkalpinang	Jalan Angsana III 2
+-2.11732	106.09315	16	Mosque	Masjid Al Fitrah	Jl. Akasia III No.45
+-2.11732	106.09418	36	Other places	Alif Aqiqah Catering	Pangkalpinang
+-2.11749	106.09832	25	School	SMA PGRI Pangkalpinang	Gg. Tekukur
+-2.11759	106.06890	36	Shop	Perumahan Puri Mansion	Unnamed Road
+-2.11763	106.09272	10	Shop	Golden Shop	Jl. Akasia III PERUMNAS No.27
+-2.11782	106.09305	23	Government office	Kantor Kecamatan Bakam	Jalan Raya km.38
+-2.11794	106.09078	27	School	Paud Nurul Haqqi	Pangkalpinang
+-2.11800	106.09068	6	Government office	Kantor Bahasa Kepulauan Bangka Belitung	Pangkalpinang
+-2.11808	106.09216	6	School	SDIT Insantama	Jalan Pelawan Raya Pelawan 1 Kel
+-2.11820	106.09315	24	School	LKP PTI Inthibi	Jalan Beringin Raya 52
+-2.11845	106.09399	29	Other places	TK NegeriPembina 1 Pangkal Pinang	Bukit Merapin Gerunggang
+-2.11874	106.09020	73	Other places	Pancong Lumer 88	Jalan Depati Hamzah 10
+-2.11901	106.07759	22	Mosque	Masjid Al-Barokah	Gg. Sumber Rezeki
+-2.11903	106.09166	3	Restaurant	Doyan Makan ID	Jl. Letkol Saleh Ode, Kacang Pedang
+-2.11916	106.08887	23	School	Pondok Pesantren SMP It - Islam Tepadu Miftahul Khoirot Pangkalpinang	Pangkalpinang
+-2.11925	106.09184	23	Car and motorbike	Tunas honda pangkalpinang 6 Honda Gabek	jl.gabek kota pangkal pinang
+-2.11931	106.09532	11	Hotel	Bukit Merapin Indah Village	Pangkalpinang
+-2.11940	106.02209	15	School	LDK As-Siddik STAIN SAS BABEL	Jalan Raya Petaling KM 13 Kec. Mendo Barat Kab. Bangka
+-2.11940	106.08981	27	Shop	Citrajati Furniture	12, no.433, Jl. Kacang Pedang
+-2.11941	106.08946	21	Restaurant	Dapur ayu cake n food	Jl. Pahlawan 12 No.251
+-2.11941	106.09178	53	Other places	Yayasan Lembaga Bantuan Hukum Bangka Belitung (YLBH Babel)	Jl. Letkol Saleh Ode
+-2.11955	106.09645	9	Beauty and barber	R2 Family British Propolis	Jl. Melangir No.408
+-2.11959	106.09576	35	Travel	Sinai Babel Travel Umrah & Haji Plus	Jl Melangir no 407
+-2.11969	106.09245	8	School	SD Negeri 60 Pangkal Pinang	Jl. Letkol Saleh Ode No.196
+-2.11999	106.09634	33	Other places	Ruqyah Syar'iyyah Pangkalpinang	Jl Melangir
+-2.12004	106.09124	31	Sport	Club Zha Zha	Pangkalpinang
+-2.12020	106.08461	27	Shop	Izzah Shop Pangkalpinang - Hijab Syar'i	Jalan Kampung Melayu 70
+-2.12027	106.09395	67	Other places	mobil seken Bangka Belitung	pangkal pinang
+-2.12027	106.09395	67	Other places	sedot wc 2 putri	pangkal pinang
+-2.12028	106.09364	24	Hotel	Kost Rumbia	Jalan Rumbia II No.271. Pangkalpinang. Bangka
+-2.12041	106.09296	20	Hotel	Hotel Mufasa	Jl. Letkol Saleh Ode No.166
+-2.12063	106.09362	42	Clinic	Ys dental smile	Jl Pinang Raya No.106
+-2.12064	106.09373	47	Other places	SAFA Kreatif Studio	Jl Pinang Raya
+-2.12066	106.09328	28	Restaurant	Kantin Pak Wo	Jl. Letkol Saleh Ode No.160
+-2.12072	106.09999	40	Other places	Yayasan Bunda Salamah	Jl. Glatik Kel. Air Kepala Tujuh Kec. Gerunggang
+-2.12079	106.09446	14	Restaurant	Restaurant Mr.Adox	Jalan Mahoni Raya 4
+-2.12089	106.09337	44	Restaurant	Kerasa Martabak	Jl. Letkol Saleh Ode
+-2.12097	106.08285	28	Car and motorbike	Rifai Isuzu Borneo Auto Cemerlang Bangka	Pangkalpinang
+-2.12098	106.08953	17	Mosque	Masjid Al Hijrah	Gg. Merak
+-2.12116	106.08639	53	Other places	cetakseperadik	Jalan Gandaria 77
+-2.12121	106.09709	30	Other places	Sekolah Alam Bangka Belitung	Jalan Kamboja 125
+-2.12123	106.09370	57	Other places	Percetakan Hanan	Jl. Letkol Saleh Ode No.160
+-2.12125	106.08636	16	Sport	Zumba Lilac Studio	Jl. Gandaria I
+-2.12125	106.09379	21	Car and motorbike	zeehan mobilindo	jln letkol saleode
+-2.12141	106.08244	41	Other places	Yayasan Bunda Salamah	Jl. Glatik Kel. Air Kepala Tujuh Kec. Gerunggang
+-2.12141	106.08244	9	Mosque	Masjid Depati Amir	Jl. Gerunggang Dalam, Kelurahan Air Kepala Tuju/ Tua Tunu
+-2.12141	106.09785	9	Restaurant	Mr. YK Indonesia	Jl. Kamboja No.134
+-2.12152	106.08826	34	Shop	MDK Bingkai	Jalan Pahlawan 12 No.227
+-2.12186	106.08763	8	Cafe	Difa Aneka Kue	Jalan Gandaria II 1
+-2.12193	106.09513	43	Other places	Sarang Kreatif JiRaFfi	Jalan Letkol Saleh Ode 129
+-2.12199	106.08960	49	Other places	Majlis Ta'lim Daarul Ukhuwah	Jalan Gandaria II 1
+-2.12199	106.08960	69	Car and motorbike	Mobil Bekas Kualitas Baru Pangkalpinang	Jalan Gandaria II 1
+-2.12200	106.09526	48	Other places	Studio Foto Visualeta	Pangkalpinang
+-2.12202	106.09460	7	Restaurant	Nasi Goreng Mantri	Jl. Letkol Saleh Ode
+-2.12205	106.09479	43	Beauty and barber	Mozdeo Bangka Belitung	Jalan Letkol Saleh Ode 11
+-2.12208	106.09492	29	Other places	Gajah Bike Wash	Jl. Letkol Saleh Ode No.10
+-2.12211	106.09554	24	Restaurant	Resto Si Boss	Jalan Letkol Saleh Ode 129
+-2.12213	106.09494	35	Other places	Lula laundry kacang pedang	Jl. Letkol Saleh Ode
+-2.12222	106.09616	33	Shop	Althaf Cell	Jl. Letkol Saleh Ode
+-2.12225	106.08989	28	Shop	Shanum collection Pangkalpinang	Jalan Gandaria II 2
+-2.12228	106.09951	7	Restaurant	Bakso Raksasa Mas Kasoem	Jl. Adhiyaksa
+-2.12229	106.09867	6	School	SDN 40	Jl. Adhiyaksa No.101
+-2.12231	106.09504	23	Car and motorbike	Tunas honda pangkalpinang 6 Honda Gabek	jl.gabek kota pangkal pinang
+-2.12238	106.08518	30	School	PAUD Permata Bunda	Gg. Klp. No.Tujuh
+-2.12238	106.09609	23	Hotel	Wisma Maura	Pangkalpinang
+-2.12241	106.09985	42	Other places	Kebun Sayur Sehat Segar	sumedang street kacang pedang gerunggang
+-2.12253	106.08472	60	Other places	Bangka Belitung	Pangkalpinang
+-2.12255	106.09129	66	Other places	AnchaMoto	Jalan Gandaria II 1
+-2.12257	106.08161	39	Hotel	Home Laskar Kembar	Jl. Gandaria I Gg. Layang Layang
+-2.12257	106.09809	65	Other places	Radio Pratama	Jl. Adhyaksa No.186 (Jl. Veteran No.248) RT.06 RW.02 Prov. K
+-2.12258	106.09716	18	Shop	Cv. Plamonia Creativindo	Jl. Letkol Saleh Ode N0 210 Kacang Pedang Pangkalpinang
+-2.12259	106.09734	7	Mosque	Masjid Baitul Hikmah	Jl. Letkol Saleh Ode, RT.06/RW.02
+-2.12261	106.07528	52	Other places	Tolib knives dan madu bangka	jln jalur 2 gg rukun
+-2.12281	106.09736	70	Other places	Kacamata Murah Pangkalpinang	Jalan Sumedang 141
+-2.12313	106.09234	15	Hotel	Gandaria II	Pangkalpinang
+-2.12313	106.09570	23	School	Stikes Abdi Nusa	Kacang Pedang Gerunggang
+-2.12356	106.08750	50	Other places	Yogi business Center	Jalan Pahlawan 12 No.227
+-2.12367	106.08884	24	Mosque	Masjid Abu Hatim	Jalan Pahlawan 12
+-2.12387	106.08427	36	Mosque	Masjid Arrohim Gandaria 1 Pangkalpinang	Jalan Gandaria 1 Kelurahan Air Kepala Tujuh Kecamatan Gerung
+-2.12418	106.07729	32	Other places	Klinik Hewan "A"	Jalan Gandaria I 12
+-2.12423	106.07740	49	Other places	drh. Agus	Perumahan Gandaria Green Reciden Blok D13. Gandaria 1, Jl. F
+-2.12439	106.09820	60	Other places	Aris Sucahyo Law Office & Partner	town house, Jl. Sumedang No.perum
+-2.12443	106.09766	40	Hotel	Kacang Pedang Townhouse	Jl. Sumedang
+-2.12450	106.09767	7	School	Flexischool Pojok Bermain Dira	Jl. Tua Tunu Raya No.823
+-2.12476	106.07415	57	Other places	Perumahan Mutiara Ruby	Jl. Dealova Bahagia
+-2.12482	106.09047	21	Sport	GSKC BABEL	jalan adyaksa gg.panti asuhan RT.004 RW.002 kel.kacang pedan
+-2.12503	106.09549	22	Shop	Global Data Com	Pangkalpinang
+-2.12506	106.09923	18	Mosque	Mesjid Arrahman Pangkalpinang	jln kejaksaan
+-2.12516	106.09314	20	Cafe	Kedai Kopi Bandung	Jalan Usman Ambon Depan STIE IBEK Kacang Pedang
+-2.12540	106.09872	6	Cafe	Warung Bu Tura	Jl. Kacang Pedang Kejaksaan No.136
+-2.12552	106.09913	33	School	SD Negeri 5 Pangkalpinang	Jalan Kejaksaan 54
+-2.12553	106.09938	32	Restaurant	Bakso Sony	Jl. Kejaksaan
+-2.12557	106.09901	27	School	TK Pertiwi	Jl. Kejaksaan No.54
+-2.12558	106.09866	39	Other places	Kantor camat rangkui	Jl Pahlawan 12
+-2.12563	106.09856	43	Other places	Kotaku Provinsi Bangka Belitung	Jalan Sumedang 29
+-2.12564	106.08344	50	Other places	Rumah Tahfizh Salsabila	Jl. Gandaria I Kel. Air
+-2.12565	106.09846	12	Government office	Kantor Kelurahan Kejaksaan	Jl. Kejaksaan No.43
+-2.12565	106.09901	30	School	SD 5 Kacang Pedang	JL Kejaksaan, No. 3, Taman Sari
+-2.12568	106.09860	52	Other places	PT Yakult Indonesia Persada Bangka	Jl. Kejaksaan No.43
+-2.12588	106.09725	2	School	Ababil Schoolhouse	Jl. Sumedang
+-2.12589	106.09119	44	Other places	Perpustakaan Thalabul 'Ilmu	Perpustakaan Thalabul 'Ilmu Jln. Adhyaksa No. 181 Kacangpeda
+-2.12596	106.09128	7	Restaurant	Bahagia Gelato	Jl. Pahlawan 12
+-2.12597	106.08973	18	Mosque	Masjid Hakimah Arif	Jl. Pahlawan 12
+-2.12600	106.08981	28	School	TK Lamya Arif	Jl. Jembatan 12, kelurahan Kacang Pedang kecamatan Gerunggan
+-2.12642	106.09524	17	Travel	Perumahan Villa Sakinah, Kacang Pedang, Kota Pangkalpinang	Jl. Ikhlas Dalam, Kel. Kejaksaan, Kec. Taman Sari
+-2.12657	106.08699	24	Sport	Gantha Futsal	Pangkalpinang
+-2.12692	106.08780	60	Other places	CV Austindo Jaya Abadi	Jl. Tampuk Pinangpura
+-2.12693	106.08777	51	Other places	Daarul Mahabbah Babel	Tampuk Pinang Pura
+-2.12747	106.08599	24	Cafe	Warung kopi Tungtau	Jl.Jend.Sudirman Pangkal Pinang
+-2.12762	106.08739	31	Other places	SD N 3 Pangkalpinang	Kompleks Tampuk Pinang Pura
+-2.12767	106.08544	72	Other places	Bengkel Las Lambang Jaya PKP	Jl. Pinang pura
+-2.12791	106.08775	37	School	TK Model Pangkalpinang	Kacang Pedang Gerunggang
+-2.12811	106.09882	43	Travel	Waka Waka 88 Futsal Cafe	Pangkalpinang
+-2.12865	106.09444	66	Health	MRC (Massage Reposisi Cedera)	Rumah sebelum kolam ADM Jembatan 12, Jl. Amanas Seman, RT.07
+-2.12892	106.04158	51	Other places	Pondok Pesantren Alfatah	Bangka
+-2.12906	106.09306	35	Other places	Manda Gypsum	Jl. Pahlawan 12
+-2.12907	106.08454	5	Sport	Master Archery Club Bangka Belitung	Jln Kacang Pedang
+-2.12913	106.08469	43	Other places	Daarul Mahabbah Bangka Belitung	Pangkalpinang
+-2.12924	106.08685	42	Other places	Ponpes Abu Ayyub Al-Anshari Pangkal Pinang	Jalan Rawa Indah Gang At Tijaniyah\n
+-2.12999	106.03775	26	Other places	AVA Fotocopy	Jalan Pangkalpinang-Muntok KM. 10, Cengkongabang, Mendo Bara
+-2.13205	106.05655	3	Gas station	Pertamina	Jl. Pangkalpinang-Muntok
+-2.13241	106.09869	34	Restaurant	Warung Sate Kambing Muda Barokah	Jalan Masjid Jamik
+-2.13260	106.09901	30	Other places	Kolam Renang Hidayatullah	Jl. Batin Iso No.16
+-2.13298	106.09474	46	Other places	Pendopo indah flowers	Jl. Pahlawan No.12
+-2.13312	106.09702	8	Restaurant	Toko Arpan	Jl. Batin Iso No.138a
+-2.13318	106.09460	51	Other places	Kantor Kecamatan Rangkui	Jl. Pahlawan 12 No.16
+-2.13351	106.09499	33	Beauty and barber	Mocep Barbershop	Jln Pahlawan 12 Samping Kantor Camat Rangkui, Persimpangan J
+-2.13361	106.09512	4	Beauty and barber	Pgk Beauty Store	Jl. Pahlawan 12
+-2.13373	106.09559	13	Sport	Lapangan PB. Sarma	Pangkalpinang
+-2.13408	106.09536	25	Beauty and barber	Toko Kosmetik Pangkalpinang	Jl. Pahlawan 12, Keramat, Kec. Rangkui, Kota Pangkal Pinang
+-2.13410	106.08118	28	School	PAUD Terpadu Ar Rahmah	Perumnas Timah, Kace Timur
+-2.13423	106.09009	47	Other places	Nur Rahmah Orphanage	Jl. Air Nangka II No.6, RT.01/RW.03
+-2.13434	106.09119	52	Other places	Pramuka MAN 1 Pangkalpinang	Jalan Depati Amir 57
+-2.13436	106.06034	26	Shop	Gitta Boutique	Jl. Agus Setianto
+-2.13450	106.09966	27	Hotel	Hotel Santika Bangka	Jalan Soekarno Hatta, Km. 5 No. 17
+-2.13524	106.09554	2	School	SMP Negeri 5	Jl. Pahlawan 12 No.44
+-2.13537	106.06625	26	Mosque	Masjid Al-Kurnia	Bar
+-2.13551	106.08008	53	Other places	North Banka Creative	Jalan Mentok 3
+-2.13563	106.08374	10	Shop	Gita Rotan Furniture	Perumnas Jln mentok
+-2.13565	106.09716	46	Other places	iqointeriorbangka	Jalan Dewi sartika/ jalan eka rini Pangkalpinang No.91 Kel
+-2.13570	106.08473	21	Government office	Pemakaman Umum Air Perumnas Kace	Jalan Depati Amir
+-2.13570	106.08731	47	Other places	Bengkel Las Lambang Jaya PKP	Depan Kantor BPTP, Jl. Mentok No.KM 4 No 12
+-2.13572	106.09711	38	Other places	Artamedia Indonesia	Jl. Dewi Sartika No.91
+-2.13573	106.09707	3	Church	GMAHK-7 Jemaat Pangkalpinang - Babel	Jalan Dewi Sartika 54
+-2.13574	106.08632	36	Other places	Baja Ringan Bangka Bisma	Jl. Mentok
+-2.13574	106.08937	9	Restaurant	Rumah makan padang. Anak one	Jl. Mentok
+-2.13575	106.08607	13	Cafe	Cafe Lentera	Pangkalpinang
+-2.13580	106.09058	56	Other places	Kantor Urusan Agama Kecamatan Rangkui	Pangkalpinang
+-2.13581	106.09086	49	Car and motorbike	Irwan Daihatsu Pangkalpinang	Jalan Depati Amir 3
+-2.13590	106.08414	20	Government office	Kantor SNVT PJSA Bangka Belitung	Jl.Mentok Km.4pangkalpinang
+-2.13596	106.08405	14	Hotel	Hotel Aksi Natural Resort	Jl. Mentok Gang Aksi No.432
+-2.13612	106.08733	19	Government office	BPTP Balitbangtan Bangka Belitung	Jalan Mentok 4
+-2.13614	106.09186	17	Cafe	RAJA Bordir Pangkalpinang	Jalan Depati Amir 57
+-2.13614	106.09186	31	Other places	MTsN 1 Pangkalpinang	Jalan Depati Amir 57
+-2.13614	106.09186	51	Sport	PT SBKE	PT Angkasa Pura Kargo, Terminal Kargo, Bandara Depati Amir P
+-2.13615	106.09233	39	Car and motorbike	Mobil™ Car Care	Jl Mentok, RT01,Keramat
+-2.13620	106.06358	32	Mosque	Masjid Arrahman Kace	Bangka
+-2.13621	106.08482	53	Other places	terapi tinggi badan bangka	Jalan Mentok 4
+-2.13622	106.08474	17	Government office	Kementerian Sumber Daya Air Balai Wilayah Sungai Babel	Jln. Mentok Km.4Pangkalpinang
+-2.13624	106.09130	34	Travel	Stasiun DAMRI Pangkalpinang	Jl. Mentok No.24
+-2.13628	106.09199	7	Restaurant	Warung Nasi 5S	Jl. Mentok
+-2.13637	106.09248	18	School	MAN 1 Pangkalpinang	Jl. Depati Amir
+-2.13637	106.09531	69	Other places	JI Home Decor Pangkalpinang	Jl. Pahlawan 12, Keramat, Kec. Rangkui, Kota Pangkal Pinang
+-2.13643	106.08723	17	Government office	BPTP Balitbangtan Bangka Belitung	Jalan Mentok 4
+-2.13648	106.09315	44	Beauty and barber	Kimly Aesthetic Clinic Center	Jl. Depati Amir No.km. 4, RW.no. 196
+-2.13653	106.09528	6	School	SD Negeri 19 Pangkalpinang	Jl. Pahlawan 12 No.16
+-2.13656	106.06000	48	Other places	Hidayatul Mubaarok	Jl. Jalur Dua Raskin Kel. Air Kepala Tujuh Kec. Gerunggang K
+-2.13675	106.06220	39	Other places	Service Mesin Cuci	Jl. Mentok Desa Kace Kec.Mendo Barat Bangka, 33137
+-2.13692	106.09370	51	Other places	Yunko Station Copy Center	Jl. Mentok No.206
+-2.13712	106.09092	38	Other places	SD N 34 Pangkalpinang	Jl. Air nangka II Kel. Keramat, Kec. Rangkui 33134
+-2.13713	106.09408	20	Government office	Balai Sertifikasi dan Pengendalian Mutu	Pangkalpinang
+-2.13721	106.09387	19	Restaurant	Pecel Lele Mas Budi Lamongan	Jl. Mentok
+-2.13721	106.09388	54	Other places	Penginapan Syariah Bangka	Jalan Mentok 3
+-2.13721	106.09391	54	Travel	Bangka Sekapot Ancup	Jl. STKIP Muhamadiyah
+-2.13722	106.09663	37	Other places	SM Hall Pangkalpinang	Jl. Dewi Sartika ( TK Eka Rini)
+-2.13723	106.09396	33	Other places	Riskydotcom Printing	Jl. Mentok
+-2.13723	106.09664	20	Shop	Juan stokis milagros pangkal pinang MB790437	Jl. Dewi Sartika No.57
+-2.13732	106.09904	10	Restaurant	Pasmart Swalayan	Jalan Sukarno Hatta 18
+-2.13732	106.09956	41	Other places	Aula Polisi Militer	Jalan Mentok Kampung Keramat
+-2.13733	106.09369	29	Car and motorbike	Green Car Wash	Jl. SMA 3 No.150
+-2.13737	106.09861	53	Other places	BABEL teknik pertamini	jln mentok km 14
+-2.13740	106.09418	62	Other places	Flofha Home Design	Jalan Depati Amir 308
+-2.13746	106.09873	38	Other places	SD N 34 Pangkalpinang	Jl. Air nangka II Kel. Keramat, Kec. Rangkui 33134
+-2.13746	106.09873	51	Other places	Kurnia Furniture	jalan raya Mentok-Pangkal Pinang
+-2.13756	106.09498	26	Other places	Rumah Kemasan Bangka Belitung	Jalan Depati Amir 203
+-2.13762	106.09474	7	Restaurant	RM Sakato	Jl. Mentok
+-2.13764	106.09480	42	Other places	Terminal bus Mentok PKP	Pangkalpinang
+-2.13768	106.09868	47	Shop	Cahaya Planet Accessories	Jl. Mentok
+-2.13769	106.08015	33	Shop	Donygallery	gg Alhayati No.57
+-2.13769	106.09843	48	Other places	Penggilingan Zahara	Depan masjid almustaqim, Jl. Mentok Jl. Gajah Mada II
+-2.13771	106.09457	9	Government office	KPU Prov. Bangka Belitung	Jl. Mentok
+-2.13771	106.09848	5	Mosque	Masjid Al-Mustaqim	Jl. Irian I No.167
+-2.13774	106.09505	40	Other places	AC Tenda Pangkalpinang	Jalan Depati Amir 169
+-2.13789	106.06581	29	Shop	Rizki Clothing	Jl. Lap. Bola
+-2.13791	106.09831	14	Car and motorbike	HBM Hid Berkah Mobil	Sebelah Masjid AL Mustaqim, deretan PM, Jalan Mentok
+-2.13796	106.09347	36	Other places	Gudang Godong Farm Kaji Zain	Kace Tim., Kec. Mendo Bar., Kabupaten Bangka, Kepulauan Bang
+-2.13796	106.09824	6	Shop	Toko M.lusy Shoes	Jalan Depati Amir, Jl. Mentok Jl. Gajah Mada
+-2.13799	106.09840	17	Cafe	Celco Kopi Tegal	Gajah Mada
+-2.13803	106.09505	-22	Gas station	SPBU Kp. Keramat	Jl. Mentok
+-2.13805	106.09614	52	Other places	SALUT Mega Cendekia	Jl. Mentok - Pangkalpinang
+-2.13808	106.09619	1	Minimarket	Toko Dahri Pangkalpinang	Jl. Depati Amir
+-2.13812	106.09580	6	Restaurant	Warung Pempek Ujuk Fenny	Jl. Mentok
+-2.13812	106.09795	8	Shop	Paris parfum	Jl. Mentok
+-2.13814	106.09585	39	Shop	Windy kerudung	Jln depati amir. No169, Jl. Gajah Mada No.03.kEl
+-2.13815	106.09663	9	Government office	Kantor DPW PPP Babel	Jl. Dewi Sartika No.53
+-2.13822	106.09238	23	Hotel	Hotel Aksi 2	Jalan Depati Amir 57
+-2.13823	106.09798	21	Government office	KPU Babel	jalan mentok
+-2.13826	106.07559	48	Other places	Terapis Wicara Ratu Kurnaisih	Jl. Klp
+-2.13833	106.09511	3	Minimarket	Pom Aom	Jl. Pahlawan 12
+-2.13838	106.09906	34	Restaurant	Otak - Otek Cece Aisyah Buka Pagi & Sore	Jl. Irian I No.165
+-2.13854	106.09697	33	Shop	Imrin Cell Pangkalpinang	Jalan Mentok di depan toko Rio Burung 20
+-2.13858	106.09184	14	Mosque	Masjid Alkaromah	Kampung Keramat
+-2.13883	106.09306	43	Other places	SMA Negeri 3 Kota Pangkalpinang	Jalan K.A Jl. KH Abdul Rasyid
+-2.13890	106.09313	6	Cafe	Warkop Apatuh	Jl. SMA 3 No.88
+-2.13911	106.07553	15	Hotel	Perumahan Jasmine Villas Jalan Mentok	Jalan Mentok
+-2.13956	106.09064	28	Mosque	Masjid Al Amanah	Jl. Air Nangka I
+-2.13960	106.09975	25	School	Bimbel Wuridiani	Pangkalpinang
+-2.14083	106.09500	42	Travel	Terminal Keramat Pangkal Pinang	Pangkalpinang
+-2.14115	106.09475	35	Government office	Terminal Kampung Keramat	Pangkalpinang
+-2.14134	106.09877	3	Government office	Kantor Lurah Gajah Mada	Jl. Kota Bumi III
+-2.14165	106.09560	12	School	SMAK Seminari Mario John Boen	Jl. Solihin GP Dalam
+-2.14190	106.09713	5	School	SD Santa Familia	Jalan Kota Bumi Kelurahan Gajah Mada
+-2.14192	106.09391	21	Government office	Kantor Lurah Keramat	Jl. Lada
+-2.14242	106.09974	39	Other places	Lion Parcel - Solihin Pgk	Jl Solihin GP Depan TJ Mart RT.005/RW.002,Pangkal Pinang Cit
+-2.14251	106.09989	5	Shop	Family Gadget	Jl. Sungai Selan
+-2.14263	106.09334	72	Other places	PPKT TV Streaming	Villa Putih, Jl. Abd. Rasyid
+-2.14266	106.09978	2	Restaurant	KFC Box TJ Mart	Jl. Solihin GP No.27
+-2.14267	106.09982	10	Shop	Tj Mart	Jalan Sungai Selan 27
+-2.14278	106.09669	57	Other places	Bruderan Budi Mulia	Pangkalpinang
+-2.14285	106.09572	17	Hotel	Asrama Santa Theresia, Pkp	Jl sungai selatan km 4
+-2.14286	106.09991	37	Sport	Tiger Fit Pangkalpinang	Jalan Sungai Selan 27
+-2.14287	106.09940	24	Sport	Open Gym Sport Center	Jl. Solihin GP Jl. Sungai Selan
+-2.14315	106.09882	36	Other places	Bukit Batu Berambai _B3 Desa Teru	Pangkalpinang
+-2.14353	106.09637	6	Church	St. Bernadeth Catholic Church	Jl. Kota Bumi No.2
+-2.14360	106.09879	48	Restaurant	Mr Ceo	Jl. Solihin GP No.199
+-2.14362	106.09840	32	Church	Gua Bunda Maria Lourdes	Jalan Sungai Selan 2
+-2.14372	106.09853	27	Restaurant	Terrace-Xambel	Pangkalpinang
+-2.14390	106.09813	32	Other places	Rs bhakti wara	Jl. Solihin GP No.180
+-2.14418	106.09629	17	School	SMA Santo Yosef	Jl. Solihin GP, RT.08/RW.03
+-2.14477	106.09965	37	Restaurant	Bakso Goyang Lidah	Jl. Solihin GP
+-2.14499	106.09785	2	Shop	ARENA Souvenir	Jl. Sungai Selan
+-2.14506	106.09610	55	Other places	Babel Cleaning	Jl. KH A Dahlan No.372
+-2.14535	106.09728	15	School	SMP Santa Theresia	Jl Melintas
+-2.14538	106.09664	26	Restaurant	Warung Otong	Jl. Pahlawan 12
+-2.14566	106.09921	57	Other places	CV. Teman Jaya Abadi	Jl. Bina Marga No.263
+-2.14569	106.09674	9	Shop	Rajendra Shop	Jalan Pahlawan No.12
+-2.14572	106.09695	15	School	SD Negeri 42 Pangkalpinang	Jl. Solihin GP
+-2.14583	106.09336	2	School	Universitas Muhammadiyah Bangka Belitung	Jl. KH A Dahlan No.Km.4
+-2.14586	106.09714	46	Other places	Gelora Bung Karno (GBK)	Jakarta
+-2.14615	106.09261	29	School	SMA Muhammadiyah Pangkalpinang	JL KH Ahmad dahlan
+-2.14617	106.09799	26	Bank	Koperasi Cipta Sejahtera	Gg. Jeruk
+-2.14626	106.09363	6	School	SD STKIP Muhammadiyah Bangka Belitung	Kompleks Perguruan Muhammadiyah, Jl. KH. Ahmad Dahlan No.KM
+-2.14682	106.09824	32	Other places	Valeri Residence Pangkalpinang	Valeri Residence - Perumahan Subsidi
+-2.14728	106.09564	21	Mosque	Masjid Salsabila	Jl. Solihin GP No.13
+-2.14761	106.09540	48	Other places	POLDA Bangka Belitung	Pangkalpinang
+-2.14787	106.09551	30	Other places	SANDRA PRASASTI Convection	Jl. Sungai Selan
+-2.14790	106.09948	4	Restaurant	Rumah Makan Raja Lele	Asam Rangkui
+-2.14828	106.09433	58	Other places	The Aston Hotel Of Pangkalpinang, Kepulauan Bangka Belitong	Soekarno Hatta
+-2.14847	106.08666	42	Other places	CV. Benzz Production	Jl. Suka Damai Jl. Konghin No.RT 08
+-2.14863	106.09940	65	Other places	Zultanvenue.Bangka	Jalan Suka Makmur 15
+-2.14877	106.08616	25	Restaurant	BPK Kembaren Pangkalpinang	Jl. Suka Damai
+-2.14896	106.06064	6	School	Pondok Modern Daarul Abror Bangka	Bangka
+-2.15094	106.09362	26	Shop	Sentral Jaya Teknik	Bangka Tengah
+-2.15200	106.08711	72	Other places	Yudi Electrikal Pangkalpinang	Jl. Suka Damai Jl. Konghin
+-2.15358	106.08598	21	Park	Lapangan Mandara	Kacang Pedang Gerunggang
+-2.15367	106.08857	16	Shop	Taman Asri Valey	Bangka Tengah
+-2.15508	106.09003	16	School	Lembaga Psikologi Terapan Persona	Jl. Sungai Selan No.KM 05
+-2.15526	106.07677	52	Other places	Paket Aqiqah Pangkalpinang	Jalan Sungai Selan 39
+-2.15565	106.09165	69	Car and motorbike	Garage Redzone KVW Babel	Gang Sempurna
+-2.15594	106.07766	36	Other places	Sungai Layang (vattendrag i Indonesien, Bangka-Belitung)	Bangka Tengah
+-2.15897	106.08826	60	Other places	Perumahan Telaga Murni Pedindang	Jl. Sungai Selan No.119
+-2.16040	106.08360	17	Government office	Makodim 0413/Bka	Pangkalpinang
+-2.16195	106.08756	36	Shop	Naufal Cell	Jalan Sungai Selan No.km7 RT/RW,003 Kel.Pedindang Kec
+-2.16739	106.09751	24	Government office	Perkuburan Cina Bukit Pauh	Pedindang
+-2.16816	106.09320	23	Church	Gepekris Mangkol	Bangka Tengah
+-2.16994	106.08703	45	Shop	Servis kursi Bangka	Desa pendindang
+-2.17033	106.08651	43	Other places	Pedindang Village	Bangka Tengah
+-2.17064	106.08670	30	Mosque	Masjid Al Amin Pedindang	Jl. Sungai Selan No.132
+-2.17302	106.07327	37	Other places	Masturi Farm	Jl. Konghin
+-2.17389	106.08256	46	Restaurant	Mommy cake	Jl belimbing No.RT 03
+-2.17808	106.07930	19	Mosque	Masjid Al-Marhamah	Bangka Tengah
+-2.18709	106.07535	45	Other places	SMK Negeri 1 Simpangkatis	Terak Simpang Katis
+-2.18806	106.07682	41	School	Gerai Digital's	Pangkalpinang
+-2.19327	106.06957	2	Gas station	SPBU Pasir Garam	Pasir Garam Simpang Katis
+-2.19582	106.06243	23	School	SMP Negeri 3 Simpang Katis	Unnamed Road

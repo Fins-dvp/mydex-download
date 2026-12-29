@@ -1,0 +1,396 @@
+-6.62605	111.48616	6	School	Sma Al Yaqin Sluke	Jalan Rangga Santrek 42
+-6.62635	111.48592	19	School	SMP Al Yaqin Sluke	Rembang
+-6.63042	111.48826	29	Other places	SMP Al YAQIN SLUKE	Jalan Santren No 42 Desa Pangkalan Kecamatan Sluke
+-6.63209	111.49997	31	Beauty and barber	Griya Rias Sri Purwanti	Unnamed Road
+-6.63330	111.49809	35	Health	UKM UPT Puskesmas Sluke	Jln. Raya Lasem - Tuban Km 12
+-6.63345	111.49529	5	Hotel	Malindo Hotel	Jl. Raya Sluke
+-6.63368	111.49837	5	Government office	Kantor Kecamatan Sluke	Jl. Raya Sluke No.KM. 01
+-6.63376	111.49801	29	Other places	Puskesmas Rawat Inap Sluke	Jalan Raya Sluke
+-6.63379	111.49589	26	School	SD Negeri Sluke	Jalan Raya Sluke
+-6.63383	111.49562	23	Restaurant	Kedai Seventeen JTS	Jalan Raya Sluke 4
+-6.63411	111.49866	38	Other places	Lapangan Kridanggo	Rembang
+-6.63419	111.49621	2	School	SMP Negeri 1 Sluke	Jl. Raya Sluke No.4
+-6.63420	111.49078	8	Shop	Keriyes Snack	Jalan Pangkalan 42
+-6.63492	111.48760	22	Restaurant	RM Barokah	Rembang
+-6.63536	111.48709	7	Restaurant	RM Sumber Rejeki	Jalan Raya Lasem Tuban
+-6.63636	111.49789	38	Other places	Lapangan Kridanggo Sluke	Rembang
+-6.63761	111.47996	16	Shop	Toko Karangan Bunga Tuban 082298267271 / Bunga Papan Tuban / Florist T	Rembang
+-6.63763	111.48553	58	Other places	CV.Sekar Sari	Jalan raya lasem - sluke
+-6.63862	111.47888	8	Cafe	Cafe Jasmine Ice and Coffee House	Jl. Kragan - Rembang - Surabaya
+-6.63909	111.47819	47	Other places	Sarine Mineral Water	Sluke
+-6.63916	111.47832	43	Shop	Toko Sari Rasa	Rembang
+-6.64060	111.47643	35	Health	UKM UPT Puskesmas Sluke	Jln. Raya Lasem - Tuban Km 12
+-6.64110	111.47410	13	Beach	PLTU 1 Lasem, Rembang	Jalan Raya Lasem Sluke, Indonesia
+-6.64226	111.47424	23	Restaurant	Warung Makan Nyak Mukinah	Rembang
+-6.64268	111.47440	1	Gas station	SPBU Pertamina 44.592.05 Sluke	Jalan Raya Lasem
+-6.64284	111.47369	45	Other places	Falisha Trans	jalan raya Lasem Tuban km.10 Desa Leran Kecamatan Sluke Kabu
+-6.64373	111.47269	24	Restaurant	RM Gandess	Jalan Raya Lasem Tuban
+-6.64409	111.47229	26	School	MI Ishlahiyah Leran	Jl. Raya Semarang - Tuban No.KM.10
+-6.64413	111.47227	39	Other places	Yayasan Al Ishlahiyyah Arrohimiyyah	Jalan Raya Tuban-Semarang KM. 10 Desa Leran RT. 001 RW. 001
+-6.64427	111.47215	32	Shop	Toko Mukt	RT.01/RW.01
+-6.64592	111.47038	29	Government office	Kantor Desa Leran	Rembang
+-6.64700	111.46895	38	Restaurant	Rumah Makan Sahabat	Jalan Lasem-Tuban Jl. Raya Km 5 Lasem-Rembang, B Nangun
+-6.64764	111.46828	5	Restaurant	Ikan Bakar ALfa	Jalan Raya Lasem Tuban
+-6.64765	111.48370	39	Cafe	Warkop Sendok Jaya	Jl. Kali Kudu No.1
+-6.65052	111.46679	8	Beach	Pantai Binangun	Kebun & Sawah Binangun Lasem
+-6.65062	111.46676	36	Cafe	Warung Kopi Bang Malik	Rembang
+-6.65063	111.46656	53	Other places	Museum Islam Nusantara Lasem	lasem
+-6.65122	111.46724	23	Shop	Toko Sumber Barokah Lasem	Jl.Raya Lasem - Rembang Jawa Tengah
+-6.65137	111.47149	29	Sport	Lapangan Sepak Bola Binangun	Rembang
+-6.65428	111.46718	40	Other places	Wisata Watulayar 2021	wisata watulayar
+-6.65643	111.46706	3	Restaurant	Ikan Bakar Pak Fauzi	Jalan Raya Lasem Tuban
+-6.65954	111.46816	41	Government office	Makam Putri Cempa	Rembang
+-6.66006	111.46780	48	Other places	Pasujudan Sunan Bonang	Ex.Kadipaten, Bumi Jl. Binangun
+-6.66009	111.47018	14	School	Pon Tren Nurul Mustofa	Bukit Bonang, Desa Bonang
+-6.66065	111.46737	15	Shop	Pasujudan Sunan Bonang	RT.04/RW.02
+-6.66162	111.46642	5	Shop	Bonang Cell	Jl. Sunan Bonang
+-6.66179	111.46623	29	Other places	Pramuka MAN LASEM	Jalan Sunan Bonang 12
+-6.66187	111.46750	32	Mosque	Masjid Nurul Quran	RT.2/RW.1
+-6.66310	111.46507	22	Beauty and barber	Ms Glow Rembang Jateng	Jalan Sunan Bonang 2
+-6.66385	111.46567	22	Attraction	Pesarean Sunan Bonang	Jalan Sunan Bonang No.Km.4
+-6.66416	111.46394	25	Government office	Balai Desa Bonang	Jalan Sunan Bonang
+-6.66439	111.46442	17	Shop	Pasujudan Sunan Bonang	RT.04/RW.02
+-6.66445	111.46384	3	Restaurant	Rm. Bu Endang Bonang-Lasem	Jalan Sunan Bonang
+-6.66499	111.46591	1	Mosque	Masjid Sunan Bonang	Gg. Sunan Bonang No.Km5
+-6.66683	111.46119	29	Restaurant	Bakso Jenderal	Jl. Sunan Bonang
+-6.66688	111.46243	29	Restaurant	Rumah Makan Bonang	Jalan Sunan Bonang
+-6.66859	111.47264	56	Other places	Sd Negeri Sriombo	Rembang Regency
+-6.66867	111.47243	57	Other places	SMP N 3 Lasem	Jl.babagan
+-6.66877	111.45966	62	Car and motorbike	Borneo Motor	Jl. Sunan Bonang
+-6.67090	111.44337	25	Beach	Pantai Dusun	Lasem
+-6.67099	111.45465	26	Restaurant	Max Donuts	Ngmplak Tasiksono Lasem
+-6.67107	111.45856	7	Shop	Annury Mart Lasem	Jalan Sunan Bonang 110
+-6.67135	111.45837	35	School	SD Negeri Tasiksono	Rembang
+-6.67194	111.44250	42	Other places	Kali Lasem	
+-6.67236	111.45795	36	Cafe	Wedang Cemoe	Rembang
+-6.67291	111.45797	71	Other places	abadi kubah masjid	tasiksono lasem
+-6.67459	111.45773	40	Beauty and barber	JJ Salon	Rembang
+-6.67462	111.46604	6	Park	Sulo Indah Permai	Kebun Sriombo Lasem
+-6.67471	111.44400	29	Travel	Wisata Bahari Dasun	Wisata Bahari Dasun
+-6.67491	111.44990	62	Other places	Delta Net	Rembang
+-6.67499	111.45908	8	School	SMK Cendekia Lasem	Dukuh
+-6.67522	111.45741	53	Other places	Taruna Bhakti Desa Tasiksono	Desa Tasiksono
+-6.67740	111.45666	53	Other places	Jenggot NAGA Teknik	desa sendangasri rt01rw1 lasem
+-6.67799	111.44480	31	Government office	Kantor Desa Dasun	Jalan Desa, RT.01/RW.01
+-6.67856	111.42837	12	Restaurant	Angkringan Semilir Lasem	Perumahan Madina Asri, Pasar Duwur, Jolotundo, Lasem
+-6.67856	111.42837	47	Other places	Extra Printing	Lasem Rembang
+-6.67856	111.42837	50	Other places	Museum Islam Nusantara Lasem	lasem
+-6.67858	111.42838	13	Beach	Pantai Caruban Lasem	Rembang
+-6.67928	111.45227	6	School	SMP K Hamong Putra	Jalan Raya 24
+-6.68254	111.44435	58	Travel	RTH Dasun	Jalan Dasun
+-6.68290	111.46085	29	Mosque	Masjid LDII Baitul Haq	Rembang
+-6.68307	111.46082	54	Other places	Batik Tulis HASTADANA	Rembang
+-6.68341	111.46084	22	Shop	Mbatik Tulis Lasem	Desa Warugunung Rt 13 Rw 01, Pancur Indonesia
+-6.68357	111.43233	31	Church	Pesarean Mbah Nyai Ageng Maloko	Rembang
+-6.68388	111.43137	51	Other places	Pondok Caruban	Jl. Caruban No.1, RT.01/RW.03
+-6.68409	111.45470	45	Cafe	SA Angkringan & Agen Sosis	Rembang
+-6.68723	111.41209	24	Beach	Outbond Karang Jahe Beach Rembang	Desa Punjul Harjo
+-6.68781	111.41269	23	Restaurant	Warung Apung KJB	Rembang
+-6.68792	111.45322	27	Restaurant	Kedai Cowboy	Jalan Sunan Bonang 1
+-6.68802	111.44510	8	Cafe	Kopi Janah	Jalan Lawang Ombo
+-6.68823	111.41047	2	Shop	MB Cloths	Jl. Pantai Karang Jahe
+-6.68870	111.44531	14	Cafe	Punokawan Warkop	Nggalangan Jalan Dasun
+-6.68889	111.42022	18	Cafe	KAB Rembang	Pandean Kab Rembang
+-6.68952	111.44504	67	Other places	Kangmani Farm	Rembang
+-6.68956	111.45206	7	School	MA NU Lasem	Jl. Sunan Bonang No.87
+-6.68969	111.45247	55	Other places	Gedung PC NU Lasem	Jl. Nasional 1
+-6.68979	111.42159	-11	Gas station	Pom Bensin Lasem	Jalan Raya Lasem-Rembang
+-6.68979	111.42789	-19	Gas station	Spbu 44.592.18	Jl. Sultan Agung
+-6.68980	111.45221	4	School	SMP Ma SMK NU Lasem	Jl. Sunan Bonang Km. 1, Lasem
+-6.68983	111.43159	39	Other places	PD BPR BKK Lasem	Jl Sultan Agung No 2 Laem
+-6.69006	111.45276	14	Restaurant	Kopi Santri Indonesia	Jalan Soditan 9
+-6.69006	111.45276	17	Restaurant	Beli Seblak89 Prasmanan	desa soditan
+-6.69037	111.41408	37	Other places	SMK Umar Fatah	Jl. Rembang-Lasem No.Km. 7,5
+-6.69047	111.45365	21	Hotel	Asrama Perguruan Islam Bustanul Ulum Wal Hidayat	Gg. Flamboyan
+-6.69056	111.47596	33	Cafe	Warung Kopi Kopral	Unnamed Road
+-6.69057	111.45219	6	School	MTs Negeri 1 Rembang	Jl. Sunan Bonang
+-6.69062	111.45407	57	Other places	Pabrik Krupuk Sampurna	Jl. Sunan Bonang No.Km, RW.1
+-6.69063	111.45375	59	Other places	Galery Mr. Tyo	Gg. Flamboyan, RT.004/RW.001
+-6.69096	111.45242	37	Shop	Banana Kitchen	Jl. Nasional 1
+-6.69101	111.47192	53	Other places	perc. Kajar Arum	Jl. Kajar, RT09 / RW03 Desa Kajar
+-6.69104	111.45243	10	Travel	Desa Tasiksono	Kecamatan Lasem Kabupaten Rembang provinsi jawa Tengah
+-6.69107	111.43639	26	School	UGM (Universitas Gedong Mulyo)	Rembang
+-6.69108	111.45219	15	Cafe	An Nury Coffee Lasem	An Nury Coffee Pertokoan Ruko Barat Masjid Lasem Rembang Jaw
+-6.69108	111.45219	27	Cafe	Markas Coffee&Resto	jl japerejo-tuyuhan
+-6.69108	111.45219	27	Shop	Toko Pink Mbak Fatim	Jl. Ps. Kawak Pandeyan, Pertokoan alun-alun selatan Taman La
+-6.69108	111.45219	33	Shop	Barber Bro Rembang	Rembang
+-6.69108	111.45219	39	Other places	PonBod Alfrustasiyah	Rembang
+-6.69108	111.45219	4	School	SMK muhammadiyah lasem	Jalan Sunan Bonang KM/1
+-6.69108	111.45219	50	Other places	Saka Wira Kartika 06 Lasem	Komando Rayon Militer 06
+-6.69108	111.45219	6	Shop	Azilia Shop	Jalan Pandean Sumbergirang
+-6.69118	111.44966	28	School	Pesantren al Hamidiyah	Rembang
+-6.69122	111.41489	8	Restaurant	Kedai Kampung 27	Jl. Pantai Karang Jahe
+-6.69124	111.45203	37	School	SMAS Muh. Lasem	JL. Sunan Bonang Km. 1, Soditan, Lasem
+-6.69129	111.45098	26	Other places	Balai Latihan Kerja Komunitas Baitus Salam Qur'ani	Unnamed Road
+-6.69135	111.43225	62	Other places	Bengkel Sumber Api	Jl. Untung Suropati
+-6.69146	111.43332	33	Cafe	Oi Coffee	Rembang
+-6.69153	111.43199	57	Other places	PDAM Lasem	Rembang
+-6.69156	111.41506	9	Restaurant	Bawang Lanang Karangjahe	Jalan Karangjahe No.1
+-6.69158	111.43221	52	Other places	BMT Umat Sejahtera	Jalan Raya Lasem 4
+-6.69158	111.43628	6	Restaurant	Pasar Lasem	Jl. Sultan Agung No.15
+-6.69161	111.43216	29	Minimarket	Pt. Sumber Alfaria Trijaya	Rembang
+-6.69166	111.43331	25	Restaurant	Gava Catering	Dorokandang Kel., Lasem, Rembang, Indonesia
+-6.69170	111.44199	30	Other places	Omah studio photo jawa	Jl. Gedongmulyo
+-6.69174	111.43340	37	Restaurant	Bakso Sari Rasa	Jl. Sultan Agung
+-6.69177	111.43525	2	School	SMP Negeri 1 Lasem	Jl. Sultan Agung No.15
+-6.69180	111.45234	41	Sport	J&T Express Lasem	SMA Negeri Lasem, Jalan Sunan Bonang 1
+-6.69184	111.44114	14	Church	Gereja GPSDI Lasem	Jalan
+-6.69193	111.45207	5	School	TK Aisyiyah	Jalan Sunan Bonang
+-6.69195	111.45091	14	School	MAN Lasem	Jl Sunan Bonang
+-6.69198	111.45302	27	Beauty and barber	Substokis Resmi MCI	Gg. Anggrek No.8
+-6.69208	111.43488	26	Car and motorbike	Astra Lasem	Rembang
+-6.69209	111.45155	26	Shop	Batik Tulis Lasem Nalendra	Desa Ngemplak Rt. 04 Rw. 01 Kecamatan Lasem
+-6.69213	111.43690	28	Restaurant	Pasar Buah	Rembang
+-6.69214	111.43976	23	Government office	Balai Desa Gedongmulyo	Jl. Layur
+-6.69215	111.43547	7	Bank	PD. BPR. BKK Lasem	Jl. Sultan Agung No.2
+-6.69220	111.46568	27	School	SD Negeri 1 Selopuro	Rembang
+-6.69223	111.43481	16	Restaurant	Bakso Simponi	Jl. Sunan Bonang No.15
+-6.69223	111.45169	5	Government office	Kantor Kecamatan Lasem	JL Sunan Bonang, No. 45, Lasem
+-6.69237	111.41712	52	Other places	BKK SMK N 2 Rembang	Jl. Raya Lasem KM.04 Rembang
+-6.69242	111.40013	7	Beach	Pantai Nyamplung Indah	Jalan Raya Rembang-Lasem
+-6.69242	111.43615	47	Other places	terminal Lasem	
+-6.69244	111.43640	32	Restaurant	Warung Lamongan	Jl. Sultan Agung
+-6.69250	111.45158	60	Other places	Koramil 06 / Lasem	Rembang
+-6.69269	111.45218	10	School	SMA Negeri Lasem	Ruko SMA Negeri 1, Jl. Sunan Bonang No.1
+-6.69279	111.45229	40	Shop	Dunia Ibu & Anak	Jalan Sunan Bonang 2
+-6.69285	111.43240	34	Shop	Maaqo Air Minum Lasem	Gg. Nakulo
+-6.69288	111.43946	17	Hotel	Gedungmulyo Lasem	Rembang
+-6.69292	111.43675	27	Cafe	B Pren Caffe	Jalan Untung Suropati Pabeyan Kulon Gedongmulyo Kec. Lasem
+-6.69295	111.44661	25	Sport	Lapangan Voli Soditan	Pereng Soditan Kec. Lasem
+-6.69299	111.43673	23	Restaurant	Nasi Goreng Burani	jln sultan agung
+-6.69299	111.44315	12	Cafe	Gubuk Girli	Rembang
+-6.69309	111.44536	37	Cafe	Warkop Gayeng	Rembang
+-6.69310	111.46617	54	Other places	Alex Photostories	Selopuro, Topar, RT.2/RW.6
+-6.69335	111.44318	22	Mosque	Masjid Tiban Bean Wetan	Rembang
+-6.69344	111.44442	14	School	Sdn 3 Soditan	Jalan Dasun Soditan
+-6.69345	111.41492	9	School	TPQ Al Ummi Punjulharjo - Rembang	Desa Punjulharjo RT 02 RW 03
+-6.69352	111.44925	63	Other places	Enma Parrot Rembang	Jl. Soditan 4
+-6.69355	111.43779	44	Other places	KJKS BMT Bus Lasem	Jl. Untung Suropati No.16
+-6.69363	111.43730	7	Bank	BPR Saribumi	Jl. Untung Suropati No.09
+-6.69364	111.40887	24	Attraction	Museum Situs Perahu Kuno	Rembang
+-6.69368	111.43737	41	Other places	Smk Sultan Agung Kemlagi Mojokerto	Rembang
+-6.69375	111.43773	28	Shop	Nalendra Batik Tulis Lasem	Kecamatan Lasem kabupaten rembang
+-6.69380	111.43757	3	Hotel	Hotel Surya Lasem	Jl. Untung Suropati No.9
+-6.69395	111.44971	42	Other places	Warkop Kanggo Riko Pojok Lapangan Soditan	Pojok Lapangan Soditan
+-6.69405	111.45166	64	Car and motorbike	Toyota Rembang Blora Grobogan	Jalan Tuban 28
+-6.69408	111.43935	2	Shop	Kencana Pet Shop	Jl. Layur
+-6.69412	111.44431	27	Place of worship	Vihara Karuna Dharma	Soditan RT 07
+-6.69416	111.44447	37	Restaurant	Warung Mbak Nina	Soditan RT 07
+-6.69419	111.45115	69	Other places	Hasil Lasem Indah PT	Jalan Raya 22
+-6.69421	111.43540	16	School	SLB Lasem	Rembang
+-6.69422	111.43936	18	Shop	Dimas Electronic	Jalan Sultan Agung 2
+-6.69427	111.44174	67	Other places	Rental mobil Cak Sahal	DS.Gedong Mulyo RT.03/RW.02
+-6.69427	111.44547	38	Other places	Annury Batik Tulis Lasem	Jalan Untung Suropati 66
+-6.69430	111.43845	54	Other places	Admiral Club Laundry	Jl. Untung Suropati No.15 B
+-6.69431	111.43833	8	Cafe	Kopi Lelet Mbok Nur	Depan Garasi Hasil
+-6.69431	111.44389	14	Place of worship	Kelenteng Cu An Kiong	Jalan Dasun 19
+-6.69446	111.44830	35	Travel	ojeGOnline Lasem	Jl. Sunan Bonang Lor Dalem No.51, RT.4/RW.2
+-6.69451	111.43852	39	Beauty and barber	Salon Balqis	Jl. Puskesmas
+-6.69452	111.43899	35	Restaurant	Bakso Ora Nyono Pak Arif	Jl. Kragan - Rembang - Surabaya No.28b
+-6.69454	111.43869	28	Restaurant	Lontong Tuyuhan Pak Ridwan	Jl. Untung Suropati
+-6.69458	111.46490	28	Other places	Liz Comp Lasem - Spesialis Laptop & Komputer	Jalan Kajar 11
+-6.69459	111.44971	22	Government office	Makam Mbah Sareman	Jalan Mbah Ma'shoem
+-6.69463	111.43855	28	Cafe	Kandang Khamid	Jl. Puskesmas
+-6.69463	111.43952	9	Church	Goa Maria Katholik Santa Stella Maris LASEM	Jl. Sunan Bonang No.34
+-6.69487	111.43244	33	Beauty and barber	Rumah Shanty Salon	Jalan Raden Panji Margono Dk
+-6.69488	111.43524	17	Hotel	Dorokandang Lasem Jateng	Rembang
+-6.69492	111.45006	30	Other places	Extra Printing	Lasem Rembang
+-6.69505	111.43675	36	Other places	Stasiun Lasem	Rembang
+-6.69505	111.43833	39	Church	GKJ Lasem	Rembang
+-6.69510	111.45167	8	Car and motorbike	Toyota Nasmoco Rembang	Jalan Sunan Bonang 87
+-6.69522	111.44020	6	Bank	Bank BRI UNIT Lasem	Jl. Untung Suropati No.40
+-6.69523	111.43616	4	Sport	Diamond GYM	Sambong Dorokandang Lasem
+-6.69533	111.44039	71	Other places	Affiliator Dari Rumah	Soditan lasem rembang
+-6.69534	111.45122	47	Shop	Gallery Aira	Jl. Sunan Bonang
+-6.69535	111.44003	18	School	Dorkas Christian School, Lasem	Jl. Untung Suropati No.23
+-6.69536	111.43961	49	Other places	Polsek Lasem	Jl. Untung Suropati No.21
+-6.69540	111.44810	20	Cafe	PW PassWaroeng	Jl.KH.Ma'shoem Lordalem, Jl. Soditan No.05/03
+-6.69547	111.44155	44	Other places	Pendopo Tejokusumo Masjid Jami' Lawang Songo Lasem	Jl. Raya Nasional Jl. Mbah Sambu Lasem Rembang Jawa Tengah
+-6.69548	111.45094	2	Mosque	Al-Hamidiyyah Lasem	Jalan Sunan Bonang 9
+-6.69549	111.44994	14	School	Ponpes Al Islah Lasem	Soditan
+-6.69549	111.45170	28	Other places	SDIT Avicenna Lasem	Jalan Sunan Bonang 9
+-6.69551	111.45177	35	School	SMP IT Avicenna	Rembang
+-6.69556	111.46410	6	Mosque	Masjid Al Ma'shum	Jalan Kajar, Lasem, Tulis
+-6.69557	111.44939	71	Other places	B-Graf	Jalan Provinsi |
+-6.69558	111.44012	25	Car and motorbike	Terimo Dadi Chrome and Acsesoris Motor	jolotundo 07/03,lasem
+-6.69558	111.44522	5	Church	GBI Lasem	Jl. Gambiran No.16
+-6.69563	111.44464	33	Shop	DCK	Rembang
+-6.69564	111.45074	1	School	SD IT Avicenna	Jl. Sunan Bonang No.09, RT.02/RW.01
+-6.69565	111.46245	19	Government office	Balai desa selopuro lasem	Jalan Kajar
+-6.69566	111.41280	23	Mosque	Masjid Nurul Fatah	Godo, Punjulharjo, Jetakbelah, Punjulharjo, Kec. Rembang
+-6.69570	111.44800	31	Other places	Batik Najma	Jalan Soditan 9
+-6.69571	111.44073	8	Restaurant	Nasgor Mawut Cak Sahal	Jl. Kragan - Rembang - Surabaya No.28b
+-6.69574	111.43830	7	Hospital	Puskesmas Lasem	Jl. Puskesmas
+-6.69575	111.44041	4	Shop	Showroom Dekranasda	Jl. Untung Suropati
+-6.69576	111.45096	22	School	Alhamidiyyah Islamic Centre	Jl. Sunan Bonang No.152
+-6.69580	111.43887	28	School	SD Negeri 1 Dorokandang	Rembang
+-6.69582	111.44147	7	Church	GKI Lasem	Jl. Untung Suropati No.50
+-6.69583	111.44759	36	Other places	Pondok Pesantren Al Hikmah	Jl. Gambiran No.43
+-6.69584	111.44067	8	Cafe	Kedai 07	Jl. Untung Suropati No.27
+-6.69588	111.44752	30	Other places	Pondok Pesantren Al Hidayat Al Mashomi	Jl. Gambiran
+-6.69594	111.43966	25	Shop	Dot Cell Lasem	Rembang
+-6.69594	111.43966	56	Other places	SMP N 3 Lasem	Jl.babagan
+-6.69596	111.44148	53	Other places	Ahli kunci imobilizer	Rembang
+-6.69597	111.40898	52	Other places	safamix	Rembang
+-6.69598	111.45326	10	School	SMK Avicenna Lasem	Rembang
+-6.69602	111.43994	29	Cafe	warkop bamboe	belakang polsek lasem
+-6.69602	111.45113	35	Car and motorbike	Picco motor	Jalan Soditan 001
+-6.69604	111.40536	16	Mosque	masjid agung lasem	jl.raya lasem - surabaya
+-6.69610	111.45250	29	Cafe	Kopakopi	Desa Ngemplak Rt 001 Rw 004 No 10
+-6.69612	111.45248	68	Other places	Arwin Rental Playstation	Gg.mayit / kuburan No.10, RT.001/RW.004
+-6.69619	111.45054	57	Other places	Pondok Pesantren At Taslim	Soditan, RT. 02 RW. 01, Lasem
+-6.69620	111.44126	34	Restaurant	Nasi Goreng & Mie Rebus Pak Min	Babagan 02/01
+-6.69623	111.44116	19	Cafe	Warung Makan Mbagan	Jl. Gunem-Pamotan
+-6.69624	111.44820	48	Other places	AVAIL Rembang	Jalan Soditan 9
+-6.69627	111.46082	56	Other places	PA Darul Aitam Wadluafa	Jl. KH. Baidlowi
+-6.69628	111.44185	62	Other places	dr. Rudy Setiawan S	Jl. Untung Suropati No.58
+-6.69630	111.40822	43	Other places	Karya Mina Putra Wood Division	Jl. Rembang-Lasem No.KM.05
+-6.69633	111.44794	28	School	MTS An Nuriyah Lasem	Jalan Sunan Bonang km.1
+-6.69635	111.45238	4	Shop	IR Distro	Jl. Sunan Bonang No.01/04
+-6.69637	111.44958	36	Cafe	Kopi Lelet	Jl. Soditan, RT.02/RW.01
+-6.69639	111.44228	56	Travel	Pusaka LASEM	Jl Karangturi V/2 Lasem
+-6.69648	111.44814	37	Restaurant	Annury Bakery Lasem	Rembang
+-6.69649	111.44228	4	Car and motorbike	Astra Motor Lasem	Jl. Raya Lasem Dukuh Pabean Wetan No.62
+-6.69652	111.44787	5	Cafe	Rumah Kopi Lelet Pak John	Jl.KH.Ma'shoem
+-6.69655	111.46046	3	Mosque	Masjid Al Khittoh	Jl. KH. Baidlowi
+-6.69656	111.44705	35	Other places	Pondok Pesantren An Nur	AH2 No.94
+-6.69659	111.44353	17	Government office	Babagan-Lasem jateng	k
+-6.69665	111.44780	20	Cafe	Pak John Coffeesquare	Soditan 01/1
+-6.69669	111.45022	20	School	Pesantren al Mas'udy	Jalan Sunan Bonang
+-6.69674	111.44617	24	Cafe	Cafe Gang Boen toe	Jl.Gang Boentoe No.rt06, RW.03
+-6.69681	111.45933	15	School	Bahaswara Music School	Jalan KH Baidlowi, Rembang 59271, Indonesia
+-6.69681	111.45933	22	Shop	Karangan Bunga Rembang Telp. 082133440322	Rembang Jawa Tengah\n
+-6.69683	111.44357	57	Car and motorbike	Kajar Motor	Jl. Sunan Bonang No.70
+-6.69684	111.45080	39	Cafe	Simpel Kopi	Rembang
+-6.69694	111.44767	18	Shop	CK Bandana	NINE SHOP Komplek Pertokoan Dr Arif Depan Ex Gedung Bioskop
+-6.69698	111.45099	8	Shop	BINTANG accesories & toy's	Jl. Sunan Bonang No.123
+-6.69701	111.45087	5	School	Pesantren al Mas'udy	Jalan Sunan Bonang
+-6.69703	111.44463	15	Bank	Bank Jateng Lasem	Jl. Untung Suropati
+-6.69704	111.44721	7	School	SMA Negeri 1 Lasem	Jalan Sunan Bonang, KM. 1
+-6.69707	111.45010	33	Other places	ponpesalmasudylasem	pondok pesantren al mas'udy Lasem
+-6.69708	111.45082	5	Cafe	Kopi Tulen	Jl. Sunan Bonang No.152
+-6.69712	111.44387	96	ATM	ATM BRI Lasem	Rembang
+-6.69713	111.44724	60	Other places	Purnomo Batik Art and Handicraft	Jalan Gedong Mulyo IV 1, Lasem, Lasem
+-6.69713	111.44725	70	Other places	Kuda Batik	Jalan Gedong Mulyo IV 1
+-6.69714	111.44379	24	Bank	Bank Mandiri Lasem	Jalan Raya No. 57 Blok B&C
+-6.69721	111.44404	7	Bank	Bank BRI KCP Diponegoro Semarang	Jl. Setia Budi No.119-A
+-6.69721	111.44682	8	School	Yayasan Wijaya Kusuma	Jalan Raya 74
+-6.69721	111.45203	13	Shop	Nisma Cell	Jl Teratai Desa Ngemplak
+-6.69726	111.45074	36	Restaurant	Soto Ayam Lamongan	Jl. Sunan Bonang No.153
+-6.69727	111.44796	10	Shop	Aneka Batik	Komplek pertokoan JM Ceria
+-6.69727	111.45077	38	Cafe	Warkop	Jl. Sunan Bonang No.153
+-6.69729	111.45793	9	Cafe	Warung Murcit	Jl. KH. Baidlowi
+-6.69730	111.45067	65	Other places	NU LASEM	Jalan Sunan Bonang 1
+-6.69731	111.44719	8	School	Madrasah Ibtidaiyah An Nashriyah	Jalan Sunan Bonang 03
+-6.69731	111.44743	62	Other places	Yayasan Tri Ratna	Jl. Dasun
+-6.69732	111.45089	29	Other places	Warkop Rondo semox, lasem	Rembang
+-6.69738	111.45087	61	Other places	Kamsia Boba Lasem	Jl. Nasional 1 No.123
+-6.69739	111.44486	28	Bank	BNI Lasem	Jl. Untung Suropati No.73
+-6.69740	111.40654	10	Hospital	Rumah Sakit Islam Arafah Rembang	Jl. Rembang-Lasem No.Km.5
+-6.69740	111.44511	2	Shop	MD Cell	Jl. Untung Suropati
+-6.69741	111.44600	49	Other places	Kantor Pos Lasem	Rembang
+-6.69742	111.44786	33	Cafe	Warkop THOR	Jl.KH.Ma'shoem
+-6.69745	111.44842	62	Other places	Widi phone	Jl. Sunan Bonang No.81
+-6.69745	111.44843	29	Church	Gereja Kristen Jawa	Jalan Setasiun 1-2
+-6.69748	111.44742	67	Other places	Koperasi Pegawai Negeri Karya Mukti	Kp Krangan
+-6.69752	111.44781	36	Beauty and barber	Asfa Barbershop 1 Lasem	Jalan Sunan Bonang KM/1
+-6.69755	111.45085	48	Other places	Pondok Pesantren Kuttabul Banat	Jl. Sunan Bonang No.Km 1
+-6.69757	111.44636	35	Travel	Kencana Travel Lasem	Jl. Untung Suropati No.89
+-6.69759	111.44749	2	Clinic	Optik B Riski lasem	JL. Babagan, Gg. 3 No.6
+-6.69762	111.44626	52	Other places	Batik Art Lovers	Jalan Untung Suropati 23
+-6.69763	111.44289	41	School	Pondok Pesantren Putri Al Hidayat Al Mashumi	Jalan Gambiran 39
+-6.69763	111.44648	-20	Indomaret	Indomaret Lasem	Jl. Untung Suropati
+-6.69763	111.45092	17	Shop	Warung Sejahtera Lasem	MA Annashriyyah, Jalan Sunan Bonang 3
+-6.69766	111.44744	56	Other places	Yayasan Rukun Santoso	JL. Babagan Gg. 3 No.6
+-6.69766	111.44807	40	Shop	Dunia Ibu & Anak	Jalan Sunan Bonang 2
+-6.69766	111.44807	67	Other places	Saadatul Muhajiroh	Jalan Sunan Bonang 2
+-6.69771	111.45082	32	Other places	MI An Nashriyyah	Jl. Sunan Bonang No.3
+-6.69772	111.44364	27	Hotel	Lasem Boutique Hotel	Jl. Karangturi
+-6.69776	111.44837	51	Other places	Kelinik Analisa Abadi	Jl. Sunan Bonang No.81
+-6.69779	111.44711	15	Mosque	Taman Masjid Lasem	Jalan Raya Lasem
+-6.69780	111.40085	6	Cafe	Warung Sorpring Nyamplung	Jl. Anyar
+-6.69780	111.44980	29	Car and motorbike	Harpindo Jaya. PT	Jalan Sunan Bonang 70
+-6.69781	111.44777	16	Cafe	Taman	Taman Lasem
+-6.69781	111.44778	36	Restaurant	Ikan bakar fauzi	Rembang
+-6.69784	111.45077	34	Other places	Kedai Es Lenjeh	Jl. Sunan Bonang
+-6.69785	111.44675	55	Travel	Po. Hariyanto	Jalan Untung Suropati Mahbong Karangturi Kec. Lasem
+-6.69788	111.44721	22	Church	Makam KH. Baidhowi Lasem	Makam Simbah KH. M. Ma'shoem Achmad Masjid Jami' Lasem
+-6.69789	111.45129	9	Beauty and barber	Auglow Cosmetics	Jl. KH. Baidlowi No.12
+-6.69790	111.44674	-9	Rest area	Rest Area Pusat Wisata Agama Parkir Ziarah Masjid Jami' Lasem Jawa Ten	Rest Area Pusat Wisata Agama Parkir Ziarah Masjid Jami' Lase
+-6.69791	111.44704	6	Hotel	Maqbaroh Mbah KH. M. Ma'shoem Achmad Pendiri PP Al Hidayat Lasem	Rembang
+-6.69792	111.44794	37	Other places	Cakra Laptop	Jalan Sunan Bonang km.01
+-6.69792	111.44794	44	Other places	Pramuka MAN LASEM	Jalan Sunan Bonang km.01
+-6.69792	111.44977	35	Restaurant	Warung Makan Mbak Dinah	AH2
+-6.69792	111.45186	13	School	LPK Tunas Persada Indonesia	Jalan KH Baidlowi 15
+-6.69793	111.44681	14	Cafe	Annury Coffee Lasem Bubuk Kopi Lelet Khas Lasem	An Nury Coffee Pertokoan Ruko Barat Masjid Lasem Rembang Jaw
+-6.69795	111.44684	11	Mosque	Masjid Jami' Lasem Jawa Tengah 1588 M	Masjid Jami' Lasem Jawa Tengah 1588
+-6.69796	111.45364	13	School	Pondok Pesantren Al Aziz	Jl.KH.Baidhowi No.42 RT. 004 RW. 02, 59271
+-6.69800	111.45168	36	Other places	Liz Comp Lasem - Spesialis Laptop & Komputer	Jalan Kajar 11
+-6.69801	111.45059	1	Pharmacy	Apotek Ayu Derma Lasem	Jl. KH. Baidlowi
+-6.69802	111.44868	73	Other places	fashion terbaru	sumbergirang lasem
+-6.69802	111.45065	17	Hospital	Graha Central Dr.puput	Rembang
+-6.69803	111.44988	57	Car and motorbike	CM Jaya Motor	AH2
+-6.69804	111.45043	29	Shop	Toko Kuning	Rembang
+-6.69805	111.45363	37	Cafe	Warung Kopi Nasir	Jl. KH. Baidlowi
+-6.69807	111.45331	45	Mosque	Kubah Masjid	Jalan KH Baidlowi 29
+-6.69810	111.40343	52	Car and motorbike	Bengkel Ac Mobil Dan Spart Part	JLN REMBAN LASEM DEPAN LESTORAN PRING SEWU
+-6.69811	111.44788	32	Other places	ponpesalmasudylasem	pondok pesantren al mas'udy Lasem
+-6.69811	111.44796	2	Mosque	Al-Hamidiyyah Lasem	Jalan Sunan Bonang 9
+-6.69811	111.44796	22	Shop	KISS Distro LASEM	kiss distro
+-6.69813	111.40280	15	School	Teknik Pemesinan SMKN 2 Rembang	Jalan Raya 22
+-6.69813	111.40281	27	Other places	SMK Umar Fatah Rembang	Jalan Raya 22
+-6.69815	111.44441	23	Restaurant	Warkop Pak Huri	Rembang
+-6.69815	111.44797	14	Restaurant	Angkringan Semilir Lasem	Perumahan Madina Asri, Pasar Duwur, Jolotundo
+-6.69815	111.45560	8	Shop	Dofiko Accessories & Toys	Jl. KH. Baidlowi
+-6.69817	111.44813	22	Park	Alun-Alun Lasem	Jl. Sumbergirang No.32
+-6.69819	111.44685	48	Beauty and barber	Ms Glow Lasem	Mahbong, Karangturi, Kec. Lasem
+-6.69819	111.45404	2	Hotel	Baiti Homestay Lasem	Jl. KH. Baidlowi
+-6.69823	111.40309	49	Car and motorbike	Oase Solusindo	Rembang
+-6.69829	111.44424	66	Other places	KUD Santoso	Jalan Jatirogo 23
+-6.69834	111.44814	68	Other places	Rumah Kain Nadiya	Rembang
+-6.69834	111.45663	39	Cafe	Warkop Ngisor Asem	Rembang
+-6.69840	111.44448	38	Attraction	Rumah Gedong	Mahbong Karangturi Lasem
+-6.69841	111.44686	39	Restaurant	Idola Snack and Catering	Rembang
+-6.69842	111.45629	38	Other places	Tpq Fathurrahman Tulis	Rembang
+-6.69843	111.45066	4	Shop	Toko Karangan bunga Di lasem Kota Rembang	Jl. KH. Fathurrohman, Pandeyan, Sumbergirang, Kec. Lasem
+-6.69845	111.44117	13	Shop	Batik Kidang Mas Lasem	Gg. 5
+-6.69850	111.43872	39	Government office	Makam Han Wie Sing	Rembang
+-6.69858	111.45663	12	Restaurant	Angkringan Semilir Lasem	Perumahan Madina Asri, Pasar Duwur, Jolotundo, Lasem
+-6.69858	111.45663	32	Other places	ponpesalmasudylasem	pondok pesantren al mas'udy Lasem
+-6.69858	111.45663	50	Other places	Museum Islam Nusantara Lasem	lasem
+-6.69863	111.44745	55	Other places	Rembang Bangkit	Jalan Jatirogo KM/5
+-6.69865	111.45757	40	Other places	Lapangan Tulis	LapanganTulis Lasem
+-6.69867	111.44119	17	Government office	Babagan-Lasem jateng	k
+-6.69868	111.44327	14	Restaurant	Pondok Antik	Jalan Pantura 70
+-6.69871	111.45221	18	Mosque	Yayasan Pondok Pesantren Al Fatah	Jalan Kajar 34
+-6.69874	111.40182	6	School	TK Putra Bahari	Jalan Raya Rembang-Lasem
+-6.69877	111.44796	8	Restaurant	Soto Ringin Lasem Pak Maskuri	Lapangan Mesjid Kauman
+-6.69879	111.44788	3	Shop	Mandiri Cell	Jalan Provinsi | Lasem - Sale
+-6.69880	111.40174	4	School	SMPN 4 Rembang	Jalan Raya Rembang-Lasem
+-6.69881	111.44518	22	School	Pondok Pesantren Kauman Lasem	Desa Jalan, RT.02/RW.02
+-6.69883	111.44777	14	Shop	Jamu Herbal Manjur	Jalan Jatirogo 5
+-6.69883	111.44858	9	Shop	Mubarok Pondok Jilbab Lasem	Unnamed Road No.59271
+-6.69888	111.44777	20	Restaurant	Purnama Bakery	Jalan Eyang Sambu No.5
+-6.69898	111.44807	35	Cafe	Mini Cafe	Rembang
+-6.69904	111.44728	49	Other places	H.O.S Studio Foto	Rembang
+-6.69908	111.44604	33	Cafe	Kangen Kafe	Jalan Sultan Agung 20, Gedongmulyo Kel., Lasem, Rembang, 592
+-6.69908	111.44900	5	Cafe	Adiksi Kopi and Eatery	Jl. Ps. Kawak
+-6.69921	111.44768	32	Travel	Explore Lasem	Jalan Jatirogo 11
+-6.69926	111.45632	37	Cafe	kopi lelet java coffee	Rembang
+-6.69928	111.44627	70	Other places	Pijat Terapi dan Bekam Rembang	RT.2/RW.3
+-6.69937	111.45038	16	Shop	Ponpes Al Wahdah	Rembang
+-6.69940	111.43050	37	School	SD Negeri 2 Doro Kandang	Dorokandang, Lasem, Kebun, Dorokandang, Kec. Rembang
+-6.69945	111.44899	43	Other places	Lasem Kota Pusaka	Rembang
+-6.69950	111.45177	39	Beauty and barber	Cantika Beauty and Baby Care	Jalan Sumbergirang Ngemplak
+-6.69952	111.44765	6	Shop	SPS Lasem	Jl. Provinsi Lasem - Sale No.8I
+-6.69953	111.44756	39	Other places	Pusat Gadai Indonesia - Lasem	Jl. Eyang Sambu,Kelurahan Karangturi
+-6.69961	111.44766	7	Cafe	Warung Kopi Lelet RO	Jalan Provinsi | Lasem - Sale
+-6.69961	111.45839	29	Restaurant	Nuna Chicken	RT.1/RW.2
+-6.69965	111.44776	2	Hotel	Rumah Oei	Jl. Jatirogo No.10
+-6.69974	111.44754	32	Restaurant	Nasi Goreng SURABAYA	Jalan Provinsi | Lasem - Sale
+-6.69978	111.44794	21	Hotel	Roemah Oei Lasem	Jalan Jatirogo 10
+-6.69987	111.45658	42	Shop	Greenindon	Tulis, Selopuro, Kec. Lasem, Kabupaten Rembang, Jawa Tengah
+-6.69990	111.44760	28	Cafe	Jahesu Lasem (Jahe Susu)	Jalan Eyang Sambu, Lasem, Rembang, Indonesia
+-6.69992	111.44755	50	Car and motorbike	Arif baskoro	Rembang
+-6.69992	111.44755	7	Shop	Pt Laut Bonang.Com	Jalan Jatirogo 11
+-6.69993	111.44764	34	Shop	TB Sumber Laut/SUMBER KEMURAHAN ABADI	Jl. Jogorogo-Pancur No.10

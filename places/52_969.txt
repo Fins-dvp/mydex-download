@@ -1,0 +1,174 @@
+5.20148	96.93631	1	Hospital	Puskesmas Babah Buloh	Jl. Gampong Teungoh
+5.20200	96.93899	38	Other places	Babah Buloh, Sawang, Aceh Utara	
+5.20265	96.93676	48	Other places	Dayah Nurul Islam	Babah Buloh
+5.20303	96.91006	48	School	SD Negeri 11 Gandapura	Gandapura
+5.20500	96.95798	38	Other places	Cot Lambideng, Sawang, Aceh Utara	
+5.20526	96.97675	28	Other places	Capella Honda Lhokseumawe	Jln. Medan-B.Aceh Desa Pangoi
+5.20622	96.92217	37	Other places	Klinik Rumah Sehat Jln Krueng Mane Sawang	jln krueng mane sawang
+5.20700	96.90199	37	Other places	Cot Rambat, Gandapura, Bireuen	
+5.20765	96.97832	41	Other places	Puskesmas Banda Baro	Jln medan-banda aceh
+5.21092	96.91151	21	School	SD Negeri 5 Gandapura	Gandapura
+5.21100	96.91199	36	Other places	Blang Guron, Gandapura, Bireuen	
+5.21106	96.92574	21	Shop	Toko Yana jepara	Jalan Krueng Mane
+5.21106	96.92574	43	Sport	Greb	Kruengmane
+5.21286	96.90088	40	Other places	Cot Teubee	jl. gle kuprai km 3 desa cot teube kec.gandapura kab.bireuen
+5.22030	96.96648	36	Other places	Ulee Geudong	Jalan Elak 19
+5.22246	96.98914	29	Hotel	Komplek Kelapa Hijau	Aceh Utara
+5.22275	96.99060	8	Cafe	FERMO Coffee	Jl. Elak
+5.22283	96.98995	4	Cafe	Mr. coffee	Jln KKA SP. ELAK calok giri
+5.22297	96.98978	25	School	Dayah Raudhatul Huda Muarif Paya Dua	PT.KKA- Takengon
+5.22514	96.99347	21	School	MAS Darul Falah Calok Giri	Jalan PT KKA KM 1.2
+5.22579	96.99316	38	Sport	Lapangan Bola Calok Giri	Aceh Utara
+5.22600	96.97300	39	Other places	Cot Keumuning	Aceh Utara
+5.22614	96.99345	25	Government office	Majelis Adat Aceh-MAA Kecamatan Dewantara	Jln. B. Aceh - Medan
+5.22622	96.95034	29	Government office	BMKG - Stasiun Meteorologi Malikussaleh Lhokseumawe	Jln. Bandar Udara Malikussaleh
+5.22631	96.99364	33	School	Teungku Banta	Jalan PT KKA KM 1.2
+5.22667	96.95026	35	Other places	Bandar Udara Lhok Sukon	Aceh Utara
+5.22778	96.96249	37	Other places	Cot Teungkuni	Aceh Utara
+5.22865	96.99487	16	Hotel	Pangkalan TNI-AL Lhokseumawe	Aceh Utara
+5.22887	96.94916	26	Other places	Malikus Saleh Airport	Jalan Bandara Malikussaleh, Bungkah
+5.22895	96.94923	41	Other places	""Bandara Malikussaleh, Lhokseumawe""	Pinto Makmur Muara Batu
+5.22973	96.99549	39	Other places	Mako Lanal Lhokseumawe	Jl. PT. KKA KM 2
+5.23114	96.91846	1	Mosque	Masjid Besar Jabal Rahmah Muara Batu	Jl. Elak No.KM 1
+5.23157	96.98058	30	School	Jurusan Teknik Informatika Universitas Malikussaleh	Aceh Utara
+5.23201	96.94478	30	Other places	𝕋𝕠𝕜𝕠 𝔼𝕞𝕒𝕤 𝕀𝕟𝕥𝕒𝕟 𝕂𝕣𝕦𝕖𝕟𝕘 𝔾𝕖𝕦𝕜𝕦𝕖𝕙	62RF+MV Keude Krueng Geukueh, Kabupaten Aceh Utara, Aceh
+5.23217	96.98605	13	School	Universitas Malikussaleh	Cot Tengku Nie
+5.23252	96.98039	46	Other places	Fakultas Kedokteran Universitas Malikussaleh	Aceh Utara
+5.23316	96.98180	56	Other places	F. Teknik	Cot Tgk. Nie - Reuleut
+5.23335	96.98731	28	Other places	Perpustakaan Universitas Malikussaleh	Jl. Kalimantan, Blangpulo, Muara Satu, Lhokseumawe
+5.23350	96.98515	38	Other places	Prodi Psikologi Universitas Malikussaleh Lhokseumawe	Reuleut
+5.23399	96.90508	4	School	SD Negeri 10 Gandapura	teupin siron
+5.23440	96.98804	59	Other places	Biro Rektor Unimal	Jalan Medan - Banda Aceh, Reuleut
+5.23449	96.91732	2	Cafe	Warkop Himalaya	Jl. Elak
+5.23469	96.91667	19	Shop	Boy Peugot Elektronik	Kruengmane
+5.23499	96.98707	22	Church	Dayah Al Huda Malikussaleh	Tim
+5.23518	96.90414	20	Mosque	Masjid Munawwarah	Bireuen
+5.23539	96.93684	53	Other places	Paloh Raya	Jl. Line Pipa
+5.23558	96.91412	22	Mosque	Masjid Jamik Baitannur	Jl. Lintas Krueng Mane - Sawang
+5.23595	96.90622	-23	Gas station	SPBU Abad Jaya	Mane Tunong Muara Batu
+5.23619	96.90511	25	Cafe	Rujak Lia Syahrini	Teupin Siron
+5.23673	96.91370	4	Cafe	Central caffee	Jl. Elak
+5.23680	96.98761	16	School	Gedung Fkip Universitas Malikussaleh	Reuleut
+5.23699	96.91299	28	Cafe	Warkop Pak Guru	Aceh Utara
+5.23721	96.91144	16	Government office	Gampong Mane Tunong Kec. Muara Batu	Jalan Medan - Banda Aceh
+5.23740	96.91404	13	Shop	Toko Nabawi Krueng Mane	JL. Sawang, No. 10-11, Krueng Mane
+5.23742	96.91235	39	Beauty and barber	Simpang Elak Krueng Mane	Aceh Utara
+5.23745	96.91300	15	Government office	Krueng Mane Aceh Utara	Aceh Utara
+5.23764	96.91251	20	Bank	Bri Krueng Mane	Jalan Medan-Banda Aceh
+5.23766	96.91169	12	Shop	Krueng Mane	jln medan b.aceh kr.Mane aceh utara
+5.23818	96.98559	6	School	Kampus Unima Reuleut	Jln.Medan-B.aceh
+5.23823	96.91257	22	Bank	Bank Aceh Cabang Krueng Mane	JL. Medan Banda Aceh, No. 35 B, Kruengmane, Lhoksukon
+5.23830	96.91400	22	Shop	Toko Zafirah Busana Zb	Jln Sawang,Kr Mane
+5.23837	96.91286	27	Restaurant	Bakso Aceh Poe	Aceh Utara
+5.23840	96.91273	18	Cafe	BASE CAMP coffee	Kruengmane,Aceh,indonesia
+5.23844	96.91334	38	Shop	Toko Mely busana	Jln.Pasar Inpres
+5.23845	96.91377	48	Shop	Paris	Jalan Sawang Krueng Mane, Mane Tunong, Mane Tunong
+5.23847	96.98857	39	Cafe	kantin pak guru	Aceh Utara
+5.23854	96.91356	43	Beauty and barber	Brini Shop	Jl.Pasar Ikan Lama
+5.23855	96.91332	20	Shop	Toko Dua Putra Jaya	Jl. Pasar Ikan Lama No.13
+5.23858	96.91286	35	Cafe	Muara Santai	Krung Mane
+5.23858	96.91287	59	Other places	Giat Photo Krueng Mane	Jl. Medan - Banda Aceh
+5.23862	96.91386	38	Shop	Dumai Fashion	JL Sawang Krueng Mane, Mane Tunong
+5.23867	96.91290	60	Travel	Cv. Ubiet Tatusoe Travel	Mane Tunong Muara Batu
+5.23870	96.91392	8	Shop	Cantika Tex	JL Sawang Krueng Mane, Mane Tunong
+5.23878	96.91297	22	Government office	PTG Cell	kruengmane
+5.23879	96.91292	26	Cafe	Palapa Coffee	Jalan Lintas Medan - Jalan Banda
+5.23893	96.91330	17	Cafe	Warkop,krung Mane	Jalan Medan-Banda Aceh 4A
+5.23894	96.91324	45	Shop	Twenty One	JL.B. Aceh - Medan, No. 59B, Krueng Mane, Muara Batu
+5.23903	96.91374	47	Shop	Sentral Kado	JL Sawang Krueng Mane, Mane Tunong
+5.23941	96.91364	3	Cafe	Warung Tajmahal	Mane Tunong
+5.23984	96.91383	11	Shop	Paris Plastik	Jl. Lintas Krueng Mane - Sawang
+5.24048	96.91386	64	Car and motorbike	Hoki Ta Maju	JL. Medan - Banda ceh, No. 255A, Muara Batu, Aceh Utara, 243
+5.24079	96.91424	51	Other places	Polsek Muara Batu	Aceh Utara
+5.24136	96.91425	15	Government office	Kantor Camat Muara Batu	Krueng Mane A. Aceh Utara
+5.24147	96.91534	29	School	TK Negeri Pembina Muara Batu	Aceh Utara
+5.24154	96.91576	51	Other places	Stadion Surya Putra Krueng Mane	Jl.Mesjid Taqwa krungmane km238.1
+5.24168	96.91457	9	Mosque	Masjid Jamik Sunnah Al-Izzah	jalan medan banda aceh
+5.24192	96.91557	44	Other places	Krueng Mane Football Stadium	Jl. Pendidikan No.3
+5.24200	96.91558	15	Cafe	Stadion Coffe Krueng Mane	Komplek Stadion Krueng Mane, Kec. Muara Batu
+5.24234	96.91682	15	School	SMAN 1 Muara Batu	Jalan Pendidikan 5
+5.24282	96.95235	7	School	Ma'had 'Aly Raudhatul Ma'arif	Cot Trueng, Muara Batu, Aceh Utara, Dakuta, Indonesia
+5.24349	96.99951	72	Other places	Bulan Yamaha Sibuhuan	Sibuhuan, jl.lintas gunung tua
+5.24430	96.91820	32	Other places	Mas Syamsuddhuha	Jalan Medan-Banda Aceh 256
+5.24455	96.98985	45	Other places	Universitas Malikussaleh	Kampus Utama Reuleut, Kec Muara Batu
+5.24455	96.98985	54	Other places	Creative Minority	Kampus Utama Unimal Cot Tengku Nie Reuleut Muara Batu, Aceh
+5.24535	96.99384	16	School	Dayah Raudhatul Madina Ulee Reuleung	Jln. Tgk Di Balee No. 9 Desa Ulee Reuleung, Kec. Dewantara
+5.24562	96.91543	35	Other places	Puskesmas Krueng Mane	Krueng Mane Kecamatan Muara Batu Kabupaten Aceh Utara
+5.24566	96.91528	41	Health	Puskesmas Muara Batu	Aceh Utara
+5.24567	96.99686	33	Church	Dayah Raudhatul Madina	Jl. Tgk Dibalee No.09
+5.24629	96.98828	29	School	SMP Negeri 2 Dewantara	Bar
+5.24670	96.91741	26	Shop	Akil Ternak	Aceh Utara
+5.24677	96.91924	31	Cafe	Baiduri Doorsmeer & Cafe	Aceh Utara
+5.24700	96.92000	38	Other places	Cot Seurani, Muara Batu, Aceh Utara	Aceh Utara
+5.24756	96.98952	49	Other places	Trans Studio Theme Park Bandung	Jalan Ade Irma Suryani Nasution 36
+5.24761	96.98969	42	Cafe	El Clasico Cafe	Jalan Medan - Banda
+5.24781	96.92543	1	Cafe	Tram Coffee	Uteun Geulinggang, Dewantara, Kabupaten Aceh Utara, Aceh
+5.24790	96.98981	28	Hotel	KOTA Krueng geukueh	Dewantara
+5.24811	96.96246	30	Cafe	DS Kupi	Jalan Bandara Malikussaleh Ulee Madon
+5.24874	96.92910	34	Other places	Mangaat, Unit Pengolahan Ikan, Pertanian, Perkebunan dan Peternakan	Jalan Medan-Banda Aceh 5
+5.24880	96.98857	39	Other places	Yayasan Almadinatuddiniyah Syamsuddhuha	Jl. Medan - Banda Aceh No.KM 255
+5.24904	96.95452	-2	Gas station	SPBU Mns Aron	Jalan Mns Baktring Meunasah Aron Aceh Besar
+5.24954	96.92438	28	Cafe	Warkop Adeka	Muara Batu
+5.24956	96.90559	20	Beach	Pante Pangah	Bireuen
+5.24961	96.97732	5	School	MAN 3 Aceh Utara	Lancang Barat
+5.24969	96.97707	60	Other places	MAN Krueng Geukueh	Jalan Banda Aceh Medan KM 253
+5.25000	96.96670	40	Other places	Ië Rhët	Ulee Madoen
+5.25000	96.96670	41	Other places	Gampong Bueng Bakjok	
+5.25077	96.93082	7	Shop	UD Annasya Jaya Cell	Jl. Medan - Banda Aceh
+5.25106	96.92261	38	Other places	Stasiun Krueng Mane	
+5.25161	96.97742	18	Cafe	Keude Blang, Dewantara	Keude Blang
+5.25165	96.97566	28	Cafe	Link Net Coffee	Bar
+5.25168	96.93335	29	Restaurant	Jala-Jala	Jalan Letjen S Parman kav 21
+5.25169	96.97581	18	Cafe	Bakso Surya Tanjong	Dewantara
+5.25185	96.92753	19	Mosque	Mesjid Al Hamra	Kr.mane
+5.25198	96.93420	31	Cafe	Warkop KARIM	Aceh Utara
+5.25226	96.92802	32	School	Raudhatul Istiqamah Al-Aziziyyah	Muara Batu
+5.25240	96.93548	14	Cafe	Lampoeh Kupie	Dusun Barat Desa Meunasah Drang, Kecamatan Muara Batu, Kabup
+5.25256	96.99184	47	Other places	ACHEH BUMOE AULIA Atjeh Nanggroe Pusaka	cot murong
+5.25305	96.96487	14	School	Dayah rauhul maarif	Unnamed Road
+5.25310	96.93597	3	Mosque	Masjid Blang Panyang	Jl. Medan - Banda Aceh
+5.25373	96.97363	39	Other places	Lancang barat dewantara aceh utara	lancang barat dewantara aceh utara
+5.25381	96.93238	30	Cafe	Ceklah Coffee	Mns Drang, Muara Batu. Aceh Utara
+5.25401	96.98180	50	Other places	Benur Intan Asia farm	Rel kereta Api
+5.25420	96.96529	49	Other places	Smas Iskandar Muda	JL. SINGGALANG KOMPLEK PERUMAHAN PIM
+5.25426	96.96461	10	Cafe	Kantin Do'A Ayah	Jl. Airport Malikussaleh
+5.25430	96.95416	-20	Gas station	SPBU Mns Aron	Jalan Mns Baktring Meunasah Aron Aceh Besar
+5.25431	96.96521	5	School	SMP Negeri 2 Muara Batu	Jl. Airport Malikussaleh
+5.25433	96.97426	8	Restaurant	Mie Seafood Cek Ros	Jalan min 3
+5.25436	96.96420	13	School	SMA Negeri 2 Kesuma Bangsa	Bungkaih
+5.25474	96.94891	13	Cafe	Meunasah Cot Trueng	Jln MBA Cot Trueng.Muara Batu.Aceh Utara
+5.25480	96.94310	25	Government office	Dakuta	Jalan Banda Aceh Medan KM 249
+5.25490	96.94767	20	Cafe	Planet Coffee	Muara Batu
+5.25511	96.94812	14	School	SMK Negeri 1 Muara Batu	Jln PLN Cot Trueng
+5.25522	96.94915	28	Other places	Dayah Raudhatul Ma'arif Cot Trueng	Dayah Raudhatul Ma'arif, Cot Trueng, Muara Batu, Aceh Utara
+5.25524	96.94986	14	Shop	cot trueng	Aceh Utara
+5.25532	96.96796	3	Cafe	Apalet Warkop	JL. Pasar Ikan No.22
+5.25533	96.96516	23	Cafe	Rujak Malikussaleh	Aceh Utara
+5.25543	96.97813	19	Cafe	Malacanang Coffee	Dewantara
+5.25558	96.96719	56	Other places	Bungkaih	Aceh Utara
+5.25565	96.95197	40	Cafe	Warkop Peulale Hate	Jl. Medan - Banda Aceh
+5.25567	96.95225	16	Cafe	Rama Kupie	Aceh Utara
+5.25572	96.96753	47	Shop	Authentic	Jl. Pasar ikan No.3
+5.25576	96.95515	26	Restaurant	Farah dan Aby Ery	Jl. Rel Kereta Api Gampong Meunasah Drang Kec. Muara Batu Ac
+5.25581	96.95481	14	Shop	Chanel Parfume	desa meunasah Aron kec. Muara Batu, Aceh Utara, Indonesia
+5.25583	96.96174	44	Shop	Grosir Geubrina	Aceh Utara
+5.25590	96.96491	6	Mosque	Masjid Jamik Nurul Falah	Keude Bungkaih
+5.25590	96.96772	32	Restaurant	Rumah Makan Khas Selera Baru	Jln. Medan-Banda Aceh, Bungkah
+5.25591	96.95221	21	Cafe	warkop putra dua	jl.medan b. aceh simpang dayah cottrueng
+5.25593	96.95489	49	Other places	Barona Plastik 2	Aceh Utara
+5.25597	96.96753	45	Restaurant	Mie Aceh Legend Apa Liah	Aceh Utara
+5.25599	96.95214	10	Cafe	Meunasah Cot Trueng	Jln MBA Cot Trueng.Muara Batu.Aceh Utara
+5.25599	96.96046	31	Church	Meunasah Ulee Madon	Aceh Utara
+5.25601	96.96678	13	Hospital	Klinik Muda Chik	Jalan Medan - Banda Aceh Bungkah Muara Batu
+5.25609	96.96738	35	Shop	Sikureung	Jl. Medan - Banca No.9
+5.25623	96.95198	2	School	Ma'had 'Aly Raudhatul Ma'arif	Cot Trueng, Muara Batu, Aceh Utara, Dakuta, Indonesia
+5.25655	96.95918	56	Other places	Komplek Yayasan Dayah Darul Ihsan Ulee Madon	Aceh Utara
+5.25666	96.96874	25	School	SD Negeri 4 Muara Batu	Aceh Utara
+5.25700	96.95192	27	School	Pengajian Ayah Cot Trueng	Jln. Medan-Banda Aceh, Komplek Dayah Raudhatul Ma'arif, Cot
+5.25736	96.96207	13	Restaurant	Ië Rhët	Ulee Madoen
+5.25838	96.98198	44	Other places	Lancang barat dewantara aceh utara	lancang barat dewantara aceh utara
+5.25850	96.96258	60	Other places	Pesantren Modern Tgk Ie Rheut	DESA
+5.25970	96.96507	48	Other places	Stasiun Kereta Bungkah	Aceh Utara
+5.25989	96.96529	35	Other places	Stasiun Bungkaih	Aceh Utara
+5.26055	96.98415	37	Other places	Kuala Bungkaih-baro	
+5.26058	96.97346	46	Other places	Jino Koi Farm	Jl. Kuala

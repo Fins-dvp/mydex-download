@@ -1,0 +1,964 @@
+-8.60000	116.41700	10	Hotel	Link Homestay Tetebatu-Kembang Kuning	Waterfall street Tetebatu-Kembang Kuning
+-8.60011	116.43089	59	Other places	Lalu Saleh Green World	Jl. Paokmotong-Kotaraja No.Desa
+-8.60013	116.43069	35	Restaurant	Kedai ceiysa	Dekat
+-8.60031	116.44761	65	Other places	Bengkel las Ria harmonika lotim	jl. lingkar pasar baru masbagik selatan,lombok timur ntb
+-8.60036	116.44663	13	Shop	Ziadi Cell	Jl. Gelora-Lendang Nangka No.15
+-8.60039	116.47721	29	School	SMP Islam Pancor Kopong	Lombok Timur
+-8.60048	116.40059	1	Government office	Kantor Desa Montong Betok	JL Pariwisata Joben, Terara, Lombok Timur
+-8.60054	116.40083	53	Other places	BCC Berkah Jaya	Unnamed Road
+-8.60054	116.44408	27	Restaurant	Lesehan Kebon Manggis	Jl. Gelora-Lendang Nangka
+-8.60059	116.45093	42	Shop	Sulhiah	Pasar Umum Lendang Nangka Los 1 No. 38, JL Raya Masbagik, Ba
+-8.60075	116.46699	21	School	Pondok Pesantren Mambaul Ulum Alfauzi Jurit	Jl. Rinjani Jurit Selatan
+-8.60091	116.47801	31	Other places	Majelis Mahabbaturrosul Pringgasela	Jl.Pahlawan Pancor kopong utara, pringgasela selatan, kec. p
+-8.60112	116.46707	21	School	Mas Mamba'Ul Ulum Jurit	Jl. Rinjani Jurit Selatan
+-8.60137	116.40074	39	Other places	Puskeswan Montong Gading	Lombok Timur
+-8.60138	116.44818	29	Other places	Kantor Advokat Muhammad Amin & Partners	Jl. Nek Rengga Tojang
+-8.60141	116.45142	9	Hotel	Pondok Tunas Rinjani	Jalan Lintas Grilya
+-8.60143	116.40081	13	Hospital	Puskesmas Montong Betok	JL Pariwisata Joben, Terara, Lombok Timur
+-8.60156	116.44935	41	Other places	Gubuk Pande	Lombok Timur
+-8.60176	116.40094	62	Other places	SDN 10 Montong Betok	Jl. Kotaraja-Montonggading
+-8.60178	116.40154	39	Travel	Tour Lombok Nature	jln.pariwisata otak kokok joben
+-8.60183	116.45043	4	Government office	Puskesmas Lendang Nangka	Lendang Nangka
+-8.60188	116.42554	29	Restaurant	Warung Lembain	Jl. Raden Lung Negare, Kotaraja, Sikur, Kabupaten Lombok Tim
+-8.60205	116.44910	33	Restaurant	Kumbung, Desa Kumbang, Masbagik	Desa Kumbang
+-8.60205	116.46589	30	Car and motorbike	AHASS Duta Motor	Jl. Gelora-Lendang Nangka
+-8.60207	116.47625	1	Park	Pancor Kopong Pringgasela Selatan Lotim. Indonesia	Pringgasela selatan
+-8.60212	116.44889	4	Government office	Desa Kumbang	Jalan Jurusan Kumbung Timu-Kesik KM 01 Dusun Kumbung Timur
+-8.60213	116.44845	7	Mosque	Masjid Ittihadul Muslimin Kumbung	kumbung barat desa kumbang
+-8.60216	116.44706	38	Other places	Depo RINJANI99	Kumbung Barat-desa Kumbang
+-8.60219	116.46603	26	Other places	Kolam Renang Timba Changing	Jl. Gelora-Lendang Nangka
+-8.60221	116.44936	21	School	Dusun Kumbung Timur	Lombok Timur
+-8.60226	116.40106	58	Other places	BCC Printing	Jalan pulesari montong gading-kotaraja, Temusik, Desa
+-8.60227	116.40128	37	Travel	Lombok Piknik Tour	Jalan pariwisata Otak Kokok Joben
+-8.60232	116.45043	22	School	Dusun Kumbung Timur	Lombok Timur
+-8.60238	116.46607	55	Other places	Central Media Lombok	Lombok Timur
+-8.60264	116.45329	32	Other places	SMK Al-Mujahidin NW Kumbung	Jl. Lintas Laskar No.45
+-8.60274	116.44864	4	School	MTS Nw Kumbung	Lombok Timur
+-8.60277	116.43321	2	School	SMA Negeri 1 Sikur	Jl. Raya Paok Motong - Kotaraja Gelora, Jl Raya Gelora Sebel
+-8.60314	116.40137	9	School	SMP ISLAM Musthofa Kamal	Jl. Montong Gading - Perian Desa Montong Betok
+-8.60318	116.47472	27	Park	Pancor Kopong Waterfall	Lombok Timur
+-8.60320	116.43301	60	Other places	Kreasi Byru	Jalan Raya Kotaraja - Paokmotong - Desa Gerami Gelora Kec.Si
+-8.60324	116.43317	19	Shop	Toko G-Corner	Jl. Paokmotong-Kotaraja
+-8.60328	116.43314	30	Shop	Jp Collection	Jl. Paokmotong-Kotaraja
+-8.60391	116.45380	9	Beach	Pante Dermaga Labuhan Haji	Lombok Timur
+-8.60400	116.40125	20	Mosque	Masjid Besar Misbahul Munir Montong Betok	Lombok Timur
+-8.60422	116.47563	7	School	MI Yadinu 5	Pancor Kopong
+-8.60442	116.40165	4	Restaurant	Geprek Express Montong Betok	Jl. Kotaraja-Montonggading
+-8.60444	116.40161	23	School	SMAN 1 Montong Gading	JL. PRAUBANYAR-MONTONG BETOK
+-8.60447	116.40150	5	Cafe	Kedai Duatiga	Montong Gading, Desa Mt.Betok
+-8.60455	116.43333	49	Other places	Identintas Project	Jln. Paokmotong - Kotaraja, Desa Gelora Kecamatan Sikur
+-8.60457	116.46735	47	Other places	MBS Nibas Property	jalan rinjani
+-8.60489	116.42728	58	Other places	MTs NW Loyok	Jl. Raden Lung Negare
+-8.60490	116.45061	42	Shop	kapluk.official	kumbung desa kumbang kecamatan masbagik
+-8.60491	116.45055	11	Government office	Kantor Desa Kumbang	Desa Kumbang, Masbagik, Nusa Tenggara Bar. 83661
+-8.60492	116.45055	26	Other places	Perpustakaan Desa Beriuq Baca	Komplek Kantor Desa Kumbang, Jl. Kumbung Timur - Kesik Km. 1
+-8.60496	116.45464	33	Other places	Radio BKL FM	Lombok Timur
+-8.60499	116.45461	33	Restaurant	Kumbung, Desa Kumbang, Masbagik	Desa Kumbang
+-8.60512	116.43353	55	Other places	SDN 4 Loyok	Jl. Paokmotong-Kotaraja
+-8.60512	116.45453	18	Cafe	Bale Mesak	Kumbung Selatan
+-8.60518	116.42745	33	Other places	Mi Nw Loyok	Jln. Jurusan gunung siu, loyok-kotaraja
+-8.60568	116.46799	2	School	SDN 1 Masbagik Utara Baru	Nibas, Desa Masbagik Utara Baru
+-8.60569	116.40186	3	School	SMP Negeri 01 Montong Gading	JL Wisata Otak Kokok, No. 11, Montong Gading, Lombok Timur
+-8.60569	116.42747	29	Mosque	Masjid Syafa'Atul Jinan Loyok	Lombok Timur
+-8.60588	116.46873	26	Shop	Nibas Elektronik	Masbagik Utara Baru Masbagik
+-8.60608	116.45018	37	Mosque	Mushalla Nurul Aini	Bangket Daye, Kumbang, Masbagik, Lombok Timur
+-8.60614	116.42533	39	Other places	Sdn 1 Loyok	Lombok Timur
+-8.60659	116.45052	13	School	SMP Islam Terpadu Raudatul Mujahidin Kumbung	Lombok Timur
+-8.60662	116.42771	13	Shop	Kios Adelia	Desa
+-8.60683	116.42896	4	Shop	La Bonita	Jalan Sayyid Syeikh Abdullah Loyok, Sikur
+-8.60716	116.41694	8	Restaurant	UD Gumilang	Tanggan, Desa
+-8.60716	116.42754	5	School	PAUD Al Khair Desa Loyok	Jalan Jurusan Gunung Siu-Loyok, Desa Loyok, Kecamatan Sikur
+-8.60716	116.42879	33	Shop	Arfa Tailor Loyok Presak	Lombok Timur
+-8.60724	116.42780	35	Other places	Sentra Kerajinan Desa Loyok	Jalan Gunungsiu - Loyok
+-8.60724	116.42780	52	Other places	PAUD permata hidayatullah	Gunung siu -loyok
+-8.60732	116.43236	42	Shop	Ozil Cell	Jl. Paokmotong-Kotaraja
+-8.60839	116.42795	14	Restaurant	praja_coffee	Ajan Desa Loyok Kecamatan Sikur
+-8.60876	116.40331	10	School	SMK Al-Amin Kilang	JL. PARIWISATA OTAK-JOBEN
+-8.60905	116.49584	8	Cafe	Stalom_coffee	Jalan alternatif menuju sembalun, jalan Dasan Reban desa Beb
+-8.60907	116.46989	31	Other places	SMAN 1 Sukamulia	Masbagik Utara
+-8.60920	116.47688	45	Restaurant	Bale Ikan Hias	Lombok Timur
+-8.61003	116.48018	31	Other places	PP Almanshuriah Masbagik	Jln. Labuhan Lombok KM 1 Repok Masbagik Utara
+-8.61037	116.47963	3	Restaurant	Lesehan Akor	Lombok Timur
+-8.61038	116.45789	36	Mosque	Mushalla Halimatussa'diyah	Lombok Timur
+-8.61050	116.48726	27	Restaurant	Lesehan IKAN BAKAR PURNAMA	Tanah Maik - Lotim
+-8.61058	116.49905	25	School	MA NW Pringgasela	Jalan Pendidikan No.42 Desa Pringgasela
+-8.61074	116.49139	39	Other places	Kolam Jodoh Ambung	Dusun Ambung, Masbagik Timur, Lombok
+-8.61083	116.42931	38	Other places	Loyok	Lombok Timur
+-8.61087	116.47968	28	Restaurant	Lesehan IKAN BAKAR PURNAMA	Tanah Maik - Lotim
+-8.61091	116.47996	12	Restaurant	Lesehan Purnama	Masbagik Utara Baru Masbagik
+-8.61098	116.49953	50	Other places	Bale Amoorea	Jl. Belimbing, Gang Pendidikan, RW. Hikmah, Desa Rempung Kec
+-8.61102	116.47623	31	Other places	MTs. NW Tanak Maik	Jl. Pattimura
+-8.61118	116.40412	16	Government office	Kantor Desa Kilang	Lombok Timur
+-8.61139	116.45143	27	Other places	Milan Cell	Jl. Dusun Bengkaung Utara, Desa Danger, Masbagik
+-8.61141	116.48306	54	Other places	Kolam Wisata Senayu	Lombok Timur
+-8.61142	116.45146	34	Other places	Lyla Shop	Danger, Masbagik, Kabupaten Lombok Timur, Nusa Tenggara Bar
+-8.61163	116.49957	8	School	SDN 3 Rempung	JL. Raya Rempung
+-8.61170	116.48717	4	Sport	Sanggar DnG Yunix	Kp.Ambung Masbagik Tim. Masbagik
+-8.61171	116.48717	50	Other places	Pondok Pesantren Al Khair	Jl. Raya Masbagik
+-8.61186	116.49757	26	School	MA NW Rempung	MTSS NW Rempung, Jl. Raya Rempung
+-8.61191	116.45927	6	Government office	Desa Danger	Jalan Lintas Laskar 16
+-8.61196	116.48747	15	Mosque	Masjid Nurul Iman Dusun Ambung	Dusun Ambung, Masbagik Timur
+-8.61197	116.49956	28	Other places	Astrocell klinik service smartphone	jalan raya rempung labuhan lombok
+-8.61204	116.49971	33	Car and motorbike	Bengkel Serbaguna Motor	Rw Karang Baru
+-8.61205	116.49973	32	Car and motorbike	Serbaguna Motor and Modifikasi	Rw Karang Baru
+-8.61211	116.49779	17	Government office	Kecamatan Pringgasela	CF5F+62P, Aikdewa, Kec. Pringgasela, Kabupaten Lombok Timur
+-8.61211	116.49779	3	Cafe	Caffe Kokoday	Jln.Raya Pringgasela
+-8.61211	116.49779	30	Other places	Majelis Mahabbaturrosul Pringgasela	Jl.Pahlawan Pancor kopong utara, pringgasela selatan, kec. p
+-8.61211	116.49779	47	Other places	SMP Hudzaifah Bin Yaman Rempung	Desa Rempung Kecamatan Pringgasela Kabupaten Lombok Timur Pr
+-8.61211	116.49779	50	Other places	Indonesia Kagayaki Japan	Pringgasela, Lombok Timur, Indonesia
+-8.61211	116.49779	52	Other places	Nuansa Studio	Rw. Aman, Gubuk Daya, Desa Pringgasela Induk, kab. Lombok Ti
+-8.61218	116.49857	59	Other places	Rempung Setia Bakti	Rempng
+-8.61227	116.40442	23	School	TPQ/TTQ Nurul Ulum Kilang	Kec.MT.Gading Kan, selatan, RT.001/RW.002
+-8.61234	116.40400	29	Mosque	Masjid Nurul Ulum Kilang	Lombok Timur
+-8.61237	116.49798	53	Other places	PKH Kec. Pringgasela	Kantor Camat Pringgasela, Lombok Timur
+-8.61252	116.49859	36	Minimarket	Bronix Game	Jalan Raya Rempung
+-8.61262	116.45952	71	Other places	Hidayah Property Scd	Dusun Peresak, Desa Danger, Kec. Masbagik
+-8.61262	116.49838	66	Other places	Tina beauty	Pringgasela
+-8.61266	116.49781	10	Hotel	Rempung Lestari	Rempung
+-8.61278	116.45992	20	School	Mapasma Stitnu Al-Mahsuni	Jl. Lintas Laskar No.45
+-8.61278	116.49722	46	Other places	Seven Cell	Rempung
+-8.61290	116.49831	4	Mosque	Masjid Jami Nurul Yaqin	Jalan Raya Rempung
+-8.61302	116.45997	37	Restaurant	Hanin's Cakes	Lombok Timur
+-8.61308	116.42735	19	School	SMP Islam NWDI Ajan	Lombok Timur
+-8.61309	116.49722	4	Cafe	Es Ratu Durian	Jl. Raya Mataram - Labuhan Lombok
+-8.61310	116.49860	10	Restaurant	Lesehan ARBI	Rempung - Lombok Timur
+-8.61312	116.49763	7	Government office	Pemerintah Desa Rempung	Jln. TGH. Mahsun Desa Rempung Kec. Pringgasela
+-8.61324	116.49701	29	Other places	Terasi Udang Lombok Lakara Salwa	Rempung Kec. Pringgasela
+-8.61327	116.49931	29	Other places	MAN IC Lombok Timur	Jln. Soekarno Hatta Kenaot Baru Desa Suwangi Kec. Sakra Ka
+-8.61332	116.42612	3	Hotel	Peraja Coffee and Bungalow Loyok	Peraja Coffee
+-8.61332	116.49630	40	Other places	Afiphoto Studio	AFIPHOTO REMPUNG
+-8.61337	116.45222	45	Other places	SD Islam NW Bengkaung	Lombok Timur
+-8.61338	116.46056	16	School	MTs Al-Ijtihad	Jl. Lintas Laskar No.16
+-8.61339	116.42590	34	Other places	SPOT ON 93639 Kaila Guesthouse	01 Kec. Sikur, Kabupaten Lombok Timur, Nusa Tenggara Bar
+-8.61339	116.49552	16	Government office	Kantor Desa Rempung	Lombok Timur
+-8.61353	116.49603	19	Restaurant	Rumah Makan Pecel Rempung	Lombok Timur
+-8.61361	116.41808	33	School	SD Negeri 2 Pringgajurang	Lombok Timur
+-8.61379	116.41862	10	Mosque	Masjid Asasunnajihin Kayulian	Jl. Montong Baan - Pringga Jurang
+-8.61379	116.49081	53	Other places	Gudang undangan	jl. Raya Mataram - Labuhan Lombok No.18 Ambung, Masbagik Tim
+-8.61397	116.47717	17	Mosque	Masjid Darul Ihsan Montong Dao	Lombok Timur
+-8.61398	116.46032	41	Other places	MA Al Ijtihad Danger	Jl. Lintas Laskar No.18
+-8.61402	116.46122	20	Mosque	Masjid Jami' Nurul Jihad	Lombok Timur
+-8.61402	116.49884	32	School	SDN 2 Rempung	Jl. Raya Rempung No.17
+-8.61414	116.47684	21	Hotel	Montong Dao	Jl. Pattimura
+-8.61420	116.49904	14	Restaurant	Dapur Ibu Munjiah	Jalan Raya Rempung Selatan
+-8.61433	116.42655	24	Mosque	Masjid Matla'ul Badrain Ajan	Lombok Timur
+-8.61443	116.47740	45	Other places	Montong Dao Masbagik Utara Baru NTB	Masbagik Lombok Timur
+-8.61449	116.49231	6	Restaurant	Lesehan MELATI	Jl. Raya Jenggik No.168
+-8.61451	116.49239	24	Restaurant	Lesehan Mentari	Lombok Timur
+-8.61452	116.46127	52	Other places	Yayasan Sosial dan Pendidikan Islam Ihsanul Fikri Danger	Jalan Lintas Laskar 12
+-8.61452	116.46127	67	Car and motorbike	Garasi 12	Jalan Lintas Laskar 12
+-8.61467	116.47411	56	Other places	Gerai Wardah Masbagik	Jln patimura kokok daya , masbagik utara baru kecamatan masb
+-8.61477	116.42669	31	School	MI NW Ajan	Ajan
+-8.61481	116.49147	4	Restaurant	Lesehan Gelora Ambung	Ambung, Jl. Raya Mataram-Kayangan
+-8.61482	116.49118	15	Cafe	Praresta coffe	Jalan Raya Rempung KM/3
+-8.61482	116.49118	16	Cafe	Classic coffe shop dan lesehan	Jalan Raya sikur KM 41
+-8.61485	116.49175	58	Other places	UD. Candra	Jl. Raya Jenggik No.168
+-8.61487	116.47328	37	Other places	Kokok Daya	Desa Dasan Lekong
+-8.61489	116.45782	18	Mosque	Masjid Darussalam Repok Raden	Lombok Timur
+-8.61503	116.49178	32	Other places	SMP Negeri 3 Masbagik	Jl. Raya Jenggik No.168
+-8.61506	116.49096	39	Restaurant	Rumah Makan Rejowa	Lombok Timur
+-8.61511	116.47310	3	Sport	Antara Adventure	Jl. Gelora-Lendang Nangka
+-8.61529	116.45443	33	School	SDN 5 Danger	Lombok Timur
+-8.61530	116.46685	38	Other places	Kokok Jurit	Lombok Timur
+-8.61543	116.46502	42	Other places	Ambung, Masbagik Timur	Jln. Aik Ambung
+-8.61579	116.47392	32	Other places	Mas Yadinu Masbagik	Jl. Rinjani No.31
+-8.61581	116.49197	16	School	Smpn3 Masbagik	Lombok Timur
+-8.61588	116.45007	45	Other places	Madya Digital	Jalan Jurusan Paokmotong - Kotaraja KM 2 Desa Kesik Kec. Mas
+-8.61588	116.48875	21	Shop	𝐈𝐊𝐇𝐓𝐈𝐀𝐑 𝐏𝐇𝐎𝐍𝐄	Jalan raya masbagik
+-8.61592	116.48844	33	Other places	Art Media	Jl. Raya Masbagik
+-8.61603	116.48805	5	School	SD Negeri 2 Masbagik Timur	Jl. Raya Masbagik No.18
+-8.61604	116.47943	19	Mosque	Masjid Nurul Huda Repok Daye	Lombok Timur
+-8.61617	116.46944	31	Other places	Ananda Sporthall	Bangket Tengak
+-8.61618	116.46245	35	School	MI Al-Ijtihad	Jl. Lintas Laskar
+-8.61622	116.48804	69	Other places	Otak Lendang	Otak Lendang Desa Masbagik Timur
+-8.61625	116.47416	33	Other places	LKSA Yadinu	Komplek Yayasan Yadinu Masbagik Utara Kec. Masbagik Kab. Lom
+-8.61627	116.49078	34	Other places	LKSA Yadinu	Komplek Yayasan Yadinu Masbagik Utara Kec. Masbagik Kab. Lom
+-8.61627	116.49078	38	Other places	Tambora Karang Langkai	Masbagik
+-8.61627	116.49078	44	Other places	East Lombok Spearfishing	Jalan Raya Masbagik
+-8.61627	116.49078	46	Car and motorbike	Mr. Geps Yamaha SIP masbagik	Masbagik
+-8.61632	116.47421	33	Other places	Ponpes Yadinu Masbagik	Jl. Rinjani Kokok Daya, Masbagik Utara, Masbagik, Lombok Tim
+-8.61644	116.49043	2	Restaurant	Lesehan Mae Cenggo	Jl. Raya Jenggik
+-8.61648	116.40559	45	Travel	Golden Island Cruises	Jalan bung hatta kopang Rembige
+-8.61650	116.49037	25	School	MTs Raudhatul Azhar	Lombok Timur
+-8.61652	116.43391	48	Other places	Thoncell	Dasan Reban, Desa Loyok, Kecamatan Sikur
+-8.61654	116.47132	3	Cafe	Oasi Cafe Lombok	Jl. Raya Masbagik
+-8.61657	116.45709	38	Other places	Laskar Computer Lombok	Repo Raden Desa, Danger
+-8.61657	116.47397	3	Shop	RINJANICA	Jl. Rinjani Kampung Telaga Urung
+-8.61658	116.45707	70	Other places	Mutiara Property 12	Jl. Laskar Presak Danger Masbagik
+-8.61659	116.48693	30	Other places	PT Tamarin Jaya	Jl. Raya Masbagik No.168
+-8.61663	116.41896	18	Restaurant	Alamart Lombok	Jl. Jurusan Montong Baan - Pringgajurang, Pendem Desa Pringg
+-8.61663	116.46077	11	Shop	Seagana Batik Sasambo	Kedondong Desa Pringgasela Selatan Kecamatan Pringgasela Kab
+-8.61663	116.46077	6	Government office	Desa Danger	Jalan Lintas Laskar 16
+-8.61667	116.46699	10	Mosque	Masjid Nurul Islam	Lombok Timur
+-8.61667	116.46699	23	Restaurant	Lesehan Akor	Tanak Maik. Desa Masbagik Utara Baru. Kec Masbagik. Nusa Ten
+-8.61667	116.46699	33	Travel	Bije Jari Foundation	Lombok Timur
+-8.61667	116.46699	33	Travel	Nusa Trail	Kp.Nyakap, Desa Masbagik Selatan,Kec.Mssbagik,Lotim.NTB
+-8.61667	116.46699	41	Other places	Montong Dao Masbagik Utara Baru NTB	Masbagik Lombok Timur
+-8.61667	116.46699	6	Sport	Istana Sepeda NTB	Jalan jurusan masbagik-lb lombok, masbagik
+-8.61677	116.46949	45	Shop	Audina Hijab Official	kp.Bangket tengak
+-8.61686	116.47435	37	Other places	bbq.lombok	jln gelora jurusan ldg nangka ,pertigaan seblh kiri ke pekub
+-8.61692	116.47440	52	Beauty and barber	Telaga Urung	Jl. Rinjani
+-8.61696	116.46319	34	Other places	Yayasan Badar Al-Muttaqin Arsyii	Jalan Lintas Laskar, Danger, Masbagik
+-8.61698	116.47461	21	School	SDN 4 Masbagik	Lombok Timur
+-8.61717	116.48615	54	Other places	Aliza Travel Agen Tiket Pesawat	Jl. Raya Masbagik
+-8.61738	116.48972	43	Other places	Barang Kerajinan Gerabah UD Lombok Mulya	Jalan Wisata Masbagik Timur
+-8.61739	116.48195	3	Bank	Bank Mandiri Mataram Masbagik	Jl. Raya Masbagik Ruko No.6, Masbagik, Masbagik, Lombok Timu
+-8.61743	116.49014	47	Other places	Ponpes Raudhatul Azhar Masbagik Timur	Masbagik Timur
+-8.61753	116.46915	32	Other places	LPQ Madinatul Qur'an	Lombok Timur
+-8.61766	116.48837	21	Sport	Sangkok Outdoor	jalan raya masbagik-labuhan lombok
+-8.61825	116.48373	30	Shop	Sukses Andaria Toys	Jl. Raya Mataram - Labuhan Lombok
+-8.61828	116.48347	36	Shop	Anthra Cell	Lombok Timur
+-8.61829	116.46079	21	Mosque	Masjid Miftahul Khair	Dusun Semat
+-8.61833	116.46082	65	Other places	Tabby Computer	Lombok Timur
+-8.61834	116.48382	29	Other places	STI Vihāra Viriya Dhamma	Dusun Gerenggeng Desa Jenggala Kec. Tanjung Kab. Lombok Utar
+-8.61846	116.48857	28	Mosque	Masjid Nurul kamil	Lombok Timur
+-8.61866	116.47564	28	Government office	Kantor Desa Masbagek Utara Baru	Lombok Timur
+-8.61869	116.49034	30	Travel	PAJ Tour & Travel	Jln. Raya Masbagik Labuhan Lombok
+-8.61872	116.47390	37	Other places	Di Basechamp Maskr-C Masbagik King Raider Club Lombok	Masbagik Lombok Timur
+-8.61896	116.48167	4	Government office	Panwascam Masbagik	Belakang Pasar Nanas
+-8.61926	116.48143	15	Restaurant	Pasar Nanas Masbagik	Lombok Timur
+-8.61932	116.47028	21	Restaurant	Serkina	kampung rambit dewi Masbagik
+-8.61940	116.47034	5	Shop	Lombok Sepatu	jl.rinjani kokoq daya , masbagik utara
+-8.61940	116.47034	7	Restaurant	Lesehan Purnama	Jalan Masbagik Utara Baru 15
+-8.61947	116.49082	31	Other places	TBM Akaliris	Jalan Raya Penakak Masbagik Timur
+-8.61952	116.48119	20	Bank	Bank Samas	Jalan Raya Masbagik
+-8.61974	116.47660	41	Other places	Gelanggang Masbagik	Lombok Timur
+-8.61979	116.47987	31	Restaurant	Depot Rinjani	Ruko Jl. Raya Masbagik No.6
+-8.61980	116.42884	6	School	SDN 5 Loyok	Dasan Paok, Desa Jl. Gunungsiu - Loyok
+-8.61980	116.47986	55	Beauty and barber	Warna Salon	Ruko Jl. Raya Masbagik No.6
+-8.61998	116.47656	16	School	SDN 1 Masbagik Utara	Lombok Timur
+-8.62003	116.47952	15	Shop	Surya Kacamata	Lombok Timur
+-8.62011	116.44099	45	Other places	Madya Digital	Jalan Jurusan Paokmotong - Kotaraja KM 2 Desa Kesik Kec. Mas
+-8.62024	116.47706	30	Shop	Bhineka stationery	Jl. Rinjani No.5
+-8.62025	116.47696	27	Bank	Bank Mandiri Mataram Aikmel	Jl. Pendidikan No.123
+-8.62026	116.47127	31	Restaurant	Le_Bangket	Masbagik Utara Baru, Masbagik, Kabupaten Lombok Timur, Nusa
+-8.62026	116.47713	4	Bank	Bank BRI UNIT Masbagik	Jl. Rinjani No.5
+-8.62032	116.49919	13	Shop	312 Olshop	dusun montong ancak No.desa Rt 01
+-8.62034	116.48042	56	Other places	RA Terpadu Al-Fadhil	Jl. Raya Jenggik
+-8.62034	116.49929	53	Other places	Agen Jelap Sukamulia	Lombok Timur
+-8.62046	116.47776	7	School	SD Negeri 3 Masbagik Selatan	Jalan Raya Masbagik - Labuan
+-8.62054	116.48401	31	Restaurant	Zuppazuppa	Jalan Lingkar Selatan
+-8.62056	116.47871	1	Shop	EASTCLOUD VAPESTORE Masbagik	Jl. Raya Masbagik
+-8.62058	116.47156	14	Mosque	Masjid Baiturrahim Masbagek Utara	Jalan Raya Masbagek - Mataram 16
+-8.62058	116.47156	8	Mosque	Masjid Baiturrahim Masbagik Utara	JL. Raya Masbagek - Mataram, No. 16, Masbagek
+-8.62060	116.47102	45	Other places	BTN Rimbit Dewi	Lombok Timur
+-8.62066	116.47719	1	Restaurant	Rio Cell Masbagik	Jl. Rinjani No.6
+-8.62069	116.47848	14	Restaurant	Warung Sate Gubuk Motong	Samping Gg Datuk Syahir
+-8.62072	116.47738	22	Shop	Komala Dewi Toko	Jl. Gelora-Lendang Nangka No.836
+-8.62077	116.47784	42	Shop	Toko Emas Ratna	Jl. Raya Mataram - Labuhan Lombok
+-8.62079	116.47730	14	Car and motorbike	Planet Ban Rinjani MasBagik Utara	Jl. Rinjani No 2, Kel. Masbagik Utara
+-8.62079	116.47776	2	Sport	Istana Sepeda Masbagik	jalan jurusan Masbagik
+-8.62090	116.47713	19	Bank	Bank Muamalat	Jl. Komplek Masjid Jami’ Al-Akbar, Masbagik
+-8.62094	116.46294	33	Other places	Btn Bumi Catra Regency B1-27	BTN BUMI CATRA REGENCY No.B1-27
+-8.62097	116.48441	31	Other places	Puskesmas Masbagik Baru	jalan lingkar selatan kecamatan masbagik
+-8.62103	116.47587	44	Other places	Kebun Pepaya Indonesia	Desa Dames Damai Kecamatan Suralaga Kabupaten Lombok Timur
+-8.62104	116.47800	29	Clinic	Praktik Dokter Rahmad Dwi Juliadi	Jalan Raya
+-8.62108	116.47526	25	Restaurant	Masbagik Food Center	Eks Pasar Masbagik
+-8.62108	116.47685	7	Mosque	Masjid Jami' Al Akbar	Perempatan
+-8.62111	116.47774	41	Car and motorbike	Pos Online Yamaha Indoperkasa Masbagik (Rizal Ip)	Jl. Raya Masbagik No.3
+-8.62112	116.44574	42	School	SMK NW Kesik	Jalan Desa Kesik, Lombok Timur 83661, Indonesia
+-8.62112	116.47604	14	Hotel	Kampung Bumbang Masbagik Utara	Lombok Timur
+-8.62113	116.47732	39	Other places	Animal Market	Jalan Masbagik-Pancor 5
+-8.62114	116.44579	41	Other places	Yayasan Al-Majidiyah NW Kesik	KESIK
+-8.62114	116.48390	21	School	SMA Negeri 2 Masbagik	MASBAGIK SELATAN
+-8.62116	116.46535	61	Other places	SMKN 1 Masbagik	Jalan Raya Masbagik 1
+-8.62122	116.47818	66	Other places	Rizki Petshop and care	Jl. Raya Masbagik-Labuan Lombok Komplek Ruko Blok A No.01
+-8.62124	116.49187	53	Travel	D' Carasti Homestay	jln. raya penakak, gubuk luah desa masbagik timur kec. masba
+-8.62126	116.47895	34	Shop	Niawati	Pasar Masbagik Lantai 2 Los 4 No.27, JL Raya Masbagik - Labu
+-8.62126	116.47895	47	Shop	Baiq Sumariyah	Pasar Masbagik Lantai 1 Los 2 No. 19, JL Raya Masbagik - Lab
+-8.62126	116.47896	47	Restaurant	Rehanun	Pasar Masbagik Lantai 2 Los 4 No. 12, JL Raya Masbagik-labuh
+-8.62127	116.46815	51	Other places	East Lombok Spearfishing	Jalan Raya Masbagik
+-8.62130	116.47724	26	Shop	CK Bandana	Jalan Raya Masbagik 99
+-8.62131	116.47741	39	Shop	Tunas Agro	Lombok Timur
+-8.62131	116.47741	44	Shop	Natan Yamaha Lombok	Masbagik lombok timur
+-8.62131	116.47741	46	Car and motorbike	Intan Astra Motor Masbagik	Masbagik
+-8.62131	116.47741	51	Other places	Yayasan Yatim Care Lombok	Lombok Timur
+-8.62131	116.47741	56	Car and motorbike	Nazril Yamaha	masbagik lombok timur
+-8.62131	116.47742	15	Cafe	Classic coffe shop dan lesehan	Jalan Raya sikur KM 41
+-8.62131	116.47742	27	Car and motorbike	HI-standar workshop & garage	Jl. TGH Abdul Khadir No 9A Karang Siswa Selatan
+-8.62131	116.47742	28	Shop	Sambal Kemasan Gelora Ambung	lesehan gelora Ambung Masbagik timur Lombok timur
+-8.62131	116.47742	29	Hotel	Rinjani Mount Adventure & Tours Indonesia	Jalan Rinjani Gang Gakah Mada 7b. Karang Majelo-Masbagik Uta
+-8.62131	116.47742	3	Restaurant	Lumbung TA	Jalan Masbagik M 500 Selong
+-8.62131	116.47742	33	Other places	Bazzar Koi Masbagik-Lotim	Komp. Pasar Masbagik, Dpn Toko Bina Ria ( SANKEN )
+-8.62131	116.47742	35	Other places	Lembaga Perekrutan dan Pengerahan Tenaga kerja pemanen kelapa sawit	Jl.Masbagik -Pancor kec Masbagik kabupaten Lombok Timur
+-8.62131	116.47742	38	Other places	DPD PPNI Kabupaten Lombok Timur	Lombok Timur
+-8.62131	116.47742	39	Other places	Bale Sangkar Lotim	Jl. Lintas Laskar Desa Kumbang Kec. Masbagik
+-8.62131	116.47742	48	Other places	Ud.menara BETON	jimse
+-8.62131	116.47742	5	Shop	Pasar Masbagik Baru	Jln Pendidikan Masbagik Pancor Tanak Malit Desa Masbagik Sel
+-8.62131	116.47742	52	Travel	G-Dheng Adventure	Jalan Gelora - Lendang Nangka, Punik Jaya, Lendang Nangka, K
+-8.62131	116.47742	53	Other places	Gudang undangan	jl. Raya Mataram - Labuhan Lombok No.18 Ambung, Masbagik Tim
+-8.62131	116.47742	68	Other places	Sinar Las	Lombok Timur
+-8.62131	116.47742	8	Restaurant	Warung Rakyat	Masbagik Utara, Masbagik, Kabupaten Lombok Timur, Nusa Tengg
+-8.62133	116.47531	44	Bank	Bank Danamon Indonesia	Jalan Raya Masbagik 5
+-8.62137	116.47721	57	Other places	Taman Masbagik	Jl. Raya Masbagik No.6
+-8.62138	116.48010	15	Government office	Kubur Gb. Motong	Gb.motong,masbagik,NTB
+-8.62142	116.47773	24	Restaurant	pasar lama masbagik	Lombok Timur
+-8.62143	116.47761	25	Sport	Lion Parcel Lombok Timur	Komplek pertokoan pancor (PTC Pancor) jl. Tgh. Zaenuddin Abd
+-8.62144	116.47673	48	Travel	PT Herka Cahya Tour & Travel	JL Raya Masbagik, No. 12, Nyakap, Masbagik Selatan, Masbagik
+-8.62144	116.48396	34	School	SMKN 1 Masbagik	MASBAGIK SELATAN
+-8.62145	116.47770	39	Other places	Lion Parcel - Yumasa Lotim	Komplek Toko Pasar Bersih
+-8.62146	116.47678	13	Shop	Outfit of the Day	Jl. Raya Jenggik No.7
+-8.62148	116.47672	7	Pharmacy	Apotek Neva	Jl. Raya Masbagik No.12
+-8.62152	116.47680	32	Restaurant	Bakso Mas Boel	Jl. Raya Jenggik No.7
+-8.62153	116.47736	35	Travel	Nusa Trail	Kp.Nyakap, Desa Masbagik Selatan,Kec.Mssbagik,Lotim.NTB
+-8.62155	116.47941	27	Mosque	Musholla Al - Ikhlas Gubuk Motong	Lombok Timur
+-8.62156	116.48056	14	School	SMP Negeri 5 Masbagik	Jalan Lingkar
+-8.62166	116.47617	39	Other places	PKBI Lombok Timur	Jalan Raya Masbagik 27
+-8.62173	116.47578	31	Clinic	Praktek dr. Hj Shofi	Lombok Timur
+-8.62176	116.49238	6	Mosque	Masjid Miftahul Jannah	Jl. Raya Penakak Masbagik Timur
+-8.62181	116.47553	6	Shop	Vania Cell Masbagik	Jalan Raya Masbagik
+-8.62186	116.47594	14	Restaurant	Depot rinjani	Jalan raya masbagik
+-8.62186	116.47687	60	Travel	Senusa Adventure	Jln. Raya Lendang Nangka,masbagik,lombok timur Ntb
+-8.62187	116.47813	16	Restaurant	Pasar Masbagik	Lombok Timur
+-8.62194	116.46919	23	Car and motorbike	Samsul Astra Masbagik	tanak malit
+-8.62194	116.46919	37	Travel	Wisata Gerabah Penakak	Penakak, desa masbagik timur, Lombok timur
+-8.62194	116.46919	8	Car and motorbike	YAMAHA SIP Masbagik	Jalan Raya Mataram-Kayangan Paok Motong Masbagik
+-8.62197	116.47148	6	Government office	Kantor Camat Masbagik	Jl. Raya Mataram-Kayangan
+-8.62199	116.46878	6	Shop	Amigoo Masbagik	Jl. Raya Mataram-Kayangan No.6
+-8.62201	116.47771	72	Beauty and barber	Chandra Hair and Beauty Salon	Lombok Timur
+-8.62203	116.47182	29	Other places	Kantor Pos Cabang Masbagik	Jl. Raya Jenggik No.99
+-8.62205	116.46873	39	Other places	KUA Masbagik	Lombok Timur
+-8.62206	116.46928	4	School	Tk Islam Al Mina Bagek Bontong	Jalan Raya Masbagik
+-8.62211	116.47226	37	Restaurant	Warung Makan Mama Win	Lombok Timur
+-8.62213	116.46889	27	Sport	GARDA Express Cabang Lombok Timur	Jalan Raya Masbagik, Paokmotong, Bilasundung
+-8.62213	116.47349	47	Other places	Sektor Masbagik	Jl. Raya Masbagik-Sikur
+-8.62214	116.47501	5	Shop	Toko Buku Kitab Makmur Jaya	Jalan Raya
+-8.62214	116.47882	32	Other places	KP Taman Sari	Jalan Masbagik - Pancor
+-8.62218	116.47529	-19	Alfamart	Alfamart	Jalan Raya Masbagik Paok Motong Masbagik
+-8.62219	116.47350	41	Other places	Kapolsek Masbagik	Jalan Raya Masbagik
+-8.62220	116.46774	19	Bank	Bank Mandiri Mataram Masbagik	Jl. Raya Masbagik Ruko No.6, Jl. Raya Masbagik Ruko No.6
+-8.62227	116.46889	45	Other places	Sinarmas Finance	Jalan Raya Masbagik 3
+-8.62228	116.47780	14	Restaurant	Lapak 89	Jl. Pendidikan
+-8.62229	116.47147	13	Hospital	Puskesmas Masbagik	Jl. Raya Jenggik No.99
+-8.62230	116.49313	31	Other places	MI NW Penakak	Jl. Raya Penakak Masbagik Timur No.Desa
+-8.62231	116.46834	10	Restaurant	Parihun Kios Pide	Jl. Raya Mataram-Kayangan
+-8.62231	116.46837	21	Restaurant	K S Chicken	Lombok Timur
+-8.62234	116.44649	62	Other places	PONPES Al Abror Kesik	PAOKMOTONG-KOTARAJA
+-8.62234	116.46642	41	Other places	pd. indah permai group	Jalan Raya
+-8.62234	116.47372	66	Other places	faradillajingga phone	Jl. Raya Mataram - Sikur, Masbagik Sel., Kec. Masbagik, Kabu
+-8.62234	116.47372	72	Other places	Bisnis Cuan Terbaik	Jalan Raya Masbagik Desa Kota Selong
+-8.62236	116.47303	34	Other places	LKSA Yadinu	Komplek Yayasan Yadinu Masbagik Utara Kec. Masbagik Kab. Lom
+-8.62236	116.47303	8	Restaurant	Warung Rakyat	Masbagik Utara, Masbagik, Kabupaten Lombok Timur, Nusa Tengg
+-8.62236	116.47385	27	Other places	Indah Logistik Cargo Masbagik, Lombok timur	Jalan Raya Masbagik 3
+-8.62236	116.47385	37	Travel	Dream Island	Jl. Raya Masbagik - Labuhan Lombok
+-8.62236	116.47385	52	Car and motorbike	Dua Motor Masbagik	Jln: Raya Mabagik Lombok Timur
+-8.62238	116.47665	43	Car and motorbike	ABA Motor Toko	Jalan Bilasundung
+-8.62239	116.47665	35	Other places	Toko Bunda	Jalan Raya Masbagik
+-8.62240	116.46754	29	Shop	Bengkel Las CV.Al-Ihksan	Danger
+-8.62243	116.46770	55	Beauty and barber	Aditya Salon	Jl. Raya Mataram-Kayangan
+-8.62243	116.47298	6	Restaurant	Ngejuice	depan sektor, Jl. Raya Masbagik
+-8.62245	116.47442	5	Restaurant	Warung Bale Selera Masbagik Selatan	Peratoh, Masbagik Selatan
+-8.62247	116.47462	6	Shop	TOKOHAPE	Jl. Raya Masbagik
+-8.62259	116.47790	46	Beauty and barber	Ncek Salon & Barbershop	Lombok Timur
+-8.62261	116.46775	6	Hospital	Klinik Karya Husada Bagek Bontong	Bagek Bontong Desa Paokmotong
+-8.62263	116.46700	3	Sport	Arya Sport Lombok	Jl. Raya Jenggik No.99
+-8.62265	116.46703	42	Car and motorbike	Pasifik Motor	Jl. Raya Jenggik No.99
+-8.62268	116.47808	7	Restaurant	Rocket Chicken Masbagik	Padang Masbagik
+-8.62271	116.46596	3	Restaurant	DWarunk Dine and Chill	Jl. Raya Masbagik
+-8.62271	116.46607	56	Other places	Rumah Cantik Syifa	Jl. Raya Mataram-Kayangan, Bila Sundung
+-8.62276	116.46649	20	Bank	Bank BRI KCP Masbagik	Jl. Jurusan Masbagik
+-8.62278	116.46639	14	Shop	Indo Mart Bagek Bontong	Bagek Bontong, Lombok Timur
+-8.62283	116.46507	2	Restaurant	Lesehan Bebaloeng Masbagik	Masbagik, Lombok Timur, Indonesia
+-8.62284	116.44246	16	School	SMPN 6 Masbagik	Lombok Timur
+-8.62285	116.46651	18	Bank	BNI KLN Masbagik	Jalan Raya
+-8.62287	116.44300	36	Other places	Kantor Advokat Sofian	Dusun Selimur, Rt. 01, Desa Kesik, Kecamatan Masbagik, Lotom
+-8.62293	116.47245	23	Hospital	Posyandu Kampung Baru	Lombok Timur
+-8.62293	116.47811	32	School	MI Yadinu I Masbagik	Jl. Masbagik - Pancor
+-8.62295	116.47825	13	Government office	Kantor Desa Masbagek Selatan	Jalan Raya Dasan Lekong
+-8.62295	116.47852	5	School	TK Dharma Wanita Masbagik	Gg. Vandi Rajat
+-8.62296	116.47781	54	Other places	HONDA NTB	Jalan raya masbagik. Labuhan lombok
+-8.62302	116.46568	22	Shop	Rinjani Truss	Lombok
+-8.62307	116.46620	24	Shop	Rinjani Truss	Lombok
+-8.62308	116.46477	22	Bank	Bank Syariah Tulen Amanah	Jl. Raya Mataram-Kayangan
+-8.62316	116.46629	0	Car and motorbike	SPS MOTOR Paokmotong	Jl. Raya Paok Montong KM.45 Bilesundung Masbagik
+-8.62316	116.47921	19	Sport	Lapangan Gelora Masbagik	depan lapangan sikur
+-8.62317	116.40789	29	Other places	Ponpes Nurul Azhar , Sukadana Lombok Timur	Sukadana , Kec. Terara, Lombok Timur
+-8.62326	116.46426	29	Other places	Klinik Utama Global Medika	Jl. Raya Mataram-Kayangan
+-8.62331	116.46383	2	Bank	Bank NTB Syariah KCP Paokmotong	Jalan Raya Paokmotong
+-8.62332	116.47857	44	Shop	Evhan Store	Lapangan gotong royong
+-8.62336	116.47723	38	Other places	Tambora Karang Langkai	Masbagik
+-8.62347	116.47845	7	Pharmacy	Apotek Sunrise	Jl. Masbagik - Pancor
+-8.62348	116.47541	65	Beauty and barber	Letty MakeupArt	Lombok Timur
+-8.62350	116.46407	41	Other places	Lombok Alam Wisata	Jl. Raya Paok Motong Masbagik - Lombok Timur
+-8.62356	116.46413	8	Restaurant	Bilasundung-Masbagik	Lombok Timur
+-8.62357	116.47877	27	Other places	Kedai Rinjani backpaker	Jl pendidikan masbagik Pancor
+-8.62357	116.47877	39	Car and motorbike	Astra Honda Motor Masbagik PT	Jalan Pendidikan Depan Pasar Hewan Masbagik Lombok Timur
+-8.62358	116.47877	40	Car and motorbike	zulAstra motor masbagek	Depan pasar umum Jl.pendidikan masbagek sel kecamatan masbag
+-8.62361	116.46381	34	Car and motorbike	Fifi Motor	Jl. Raya Mataram-Kayangan
+-8.62363	116.47862	7	Restaurant	Kebab Wijaya 5 Cabang Masbagik	Jl. Pendidikan
+-8.62372	116.46350	57	Beauty and barber	Rudys & MQ Barber	Lombok Timur
+-8.62376	116.45445	22	Mosque	Masjid Baitul Muttaqin Sekomak	Jl. Paokmotong-Kotaraja No.45
+-8.62380	116.46313	31	Car and motorbike	AMAQ ZIYAD SPS Motor	Jalan Paokmotong 42
+-8.62383	116.47858	48	Shop	Polosku Project	Jl. Pendidikan No.99
+-8.62396	116.46378	50	Other places	Bpspam Desa Kumbang	sekretariat kantor desa kumbang jl jurusan kesik kumbung km
+-8.62398	116.46291	10	Mosque	Masjid At Taqwa Bilasundung	Lombok Timur
+-8.62400	116.46291	72	Other places	Ello sejagat raya	Lombok Timur
+-8.62403	116.48401	27	Other places	Yayasan Ponpes Mardhotillah NW Penakak	Jln. Penakak desa masbagik timur kecamatan masbagik Lombok t
+-8.62403	116.48401	8	School	Lpks Assyuro' Lombok Creative	Jln. Pariwisata Desa Masbagik Timur Kec. Masbagik
+-8.62406	116.47884	25	Beauty and barber	Mama Chenk Kosmetik	Jl.Pendidikan Masbagik Pancor Area Pertokoan Masjid Jamik Ma
+-8.62406	116.47884	31	Beauty and barber	Salon Warna Depan Lapangan Masbagik	Salon Warna
+-8.62410	116.48389	47	Health	aa mansur pusat terapi pengobatan vitalitas pria dan wanita	Lombok Timur
+-8.62417	116.40800	15	Restaurant	Lesehan Pancor Geru 2	Jalan Wisata Otak Kokok
+-8.62419	116.43301	51	Other places	Thoncell	Dasan Reban, Desa Loyok, Kecamatan Sikur
+-8.62426	116.47944	13	School	Smart English & Arabic Course	Lombok Timur
+-8.62432	116.47610	42	Health	Puskesmas MasbagikBaru	Masbagik
+-8.62432	116.47610	46	Car and motorbike	Mr. Geps Yamaha SIP masbagik	Masbagik
+-8.62442	116.47855	21	Clinic	Posyandu Padang	Padang Alang
+-8.62484	116.45763	46	Shop	Wponsel Lotim	Paokmotong
+-8.62504	116.47505	31	Clinic	Posyandu Kebon Lauk Barat 2	Lombok Timur
+-8.62510	116.45430	59	Other places	Mas Nw Sikur	JL. JURUSAN SIKUR-SAKRA
+-8.62511	116.47582	32	Restaurant	Kebon lauk timur	Gg. Vandi Rajat
+-8.62512	116.47984	27	Other places	SMA Muhammadiyah Masbagik	Jl. Masbagik - Pancor No.25
+-8.62516	116.46047	47	Shop	Alawiya Fashion	Lombok Timur
+-8.62517	116.46010	17	Restaurant	Warung Kota Raja2	Jl. Raya Mataram - Labuhan Lombok
+-8.62517	116.46024	15	Shop	Brabus Auto Wheels	Lombok Timur
+-8.62529	116.48415	24	Restaurant	SNS Lombok Timur	Jl. Raya Masbagik
+-8.62530	116.46005	9	Restaurant	Nasi Kutaraja	Jalan Raya Paokmotong
+-8.62531	116.47025	31	Other places	Yayasan Pendidikan Al-Madinatul Islamiyah	JL Raya Masbagik Bagek Bontong, LD Karang Rumeneng, Raok Mot
+-8.62535	116.45725	58	Beauty and barber	Eka Beauty ID	Belakang Giban Studio, Jl. Paokmotong-Kotaraja
+-8.62535	116.46021	6	Shop	Bajang5 Cellular	Jl. Raya Mataram-Kayangan
+-8.62541	116.47533	2	School	RA Al-Ansor	Gg. Vandi Rajat
+-8.62543	116.46969	54	Other places	DPC Peradi Selong	Lombok Timur
+-8.62549	116.47529	26	School	Yayasan Dhiya'ul Akhyar	Gg. Vandi Rajat Kebon Lauk Timur
+-8.62552	116.45742	18	Shop	Giban Studio	Gang Paok Motong 20
+-8.62556	116.47964	16	School	SMP Negeri 1 Masbagik	Jl. Masbagik - Pancor No.5
+-8.62560	116.45902	35	Shop	UD Sukanti	Lombok Timur
+-8.62561	116.45953	25	Bank	Bank Mandiri Mitra Usaha	Lombok Timur
+-8.62576	116.49146	28	School	SMA Mardhatillah Nw Penakak	Lombok Timur
+-8.62580	116.48019	25	School	UPTD Pendidikan Masbagik	Jalan Raya Dasan Lekong
+-8.62588	116.45889	52	Other places	Pasar Paokmotong	Paokmotong
+-8.62598	116.48016	26	Government office	UPTD Dikpora Masbagik	Jalan Masbagik Selong
+-8.62599	116.45864	17	Restaurant	Paok Motong,toko Ummi	paok motong,jalan pariwisata
+-8.62603	116.45734	30	Mosque	Musholla NURUL IMAN	Jl. Paokmotong-Kotaraja No.19
+-8.62607	116.47997	24	Car and motorbike	Samsul Astra Masbagik	tanak malit
+-8.62613	116.46923	42	Other places	SDN 3 Paokmotong	Rumeneng Desa Paokmotong
+-8.62629	116.43635	13	Park	Pariwisata Air Terjun Jeruk Manis	Lombok
+-8.62631	116.45989	11	Mosque	Masjid Darul Faizin	Lombok Timur
+-8.62640	116.48022	58	Other places	KORAMIL Masbagik	KORAMIL
+-8.62654	116.45831	6	Pharmacy	Apotik Niaga Farma	Jl. Raya Jenggik
+-8.62658	116.47922	47	Other places	Karang Siswa	Lombok Timur
+-8.62672	116.49574	23	Mosque	Masjid Pusaka jati penyaong	Lombok Timur
+-8.62674	116.45811	10	Restaurant	Nasi Kotaraja Hj Ratnisah	Jl. Paokmotong-Kotaraja No.14
+-8.62676	116.46001	7	Restaurant	Dapur Paokmotong (Lesehan dan Angkringan)	Jl. Paokmotong-Kotaraja
+-8.62679	116.46053	40	Other places	PLTD Paokmotong,Lombok Timur	Lombok Timur
+-8.62682	116.40866	41	Other places	LKS Kasih Ibu	Jl. Pariwisata Otak Kokok Desa Sukadana Kecamatan Terara Lom
+-8.62682	116.42983	14	Mosque	Masjid Nurul Yakin Mentaum	Mentaum
+-8.62683	116.49504	48	Other places	Penyaong	Lombok Timur
+-8.62686	116.45795	6	Shop	Cafe Biru	Lombok Timur
+-8.62700	116.49410	28	School	SDN 1 Masbagik Timur	jalan jurusan
+-8.62702	116.40772	34	Government office	Kantor Desa Sukadana	Sukadana Terara
+-8.62706	116.45983	7	School	Pondok Pesantren RTH NW Paokmotong	Jalan TGH.M. Nasib
+-8.62710	116.46008	4	School	Ponpes Raudlatuttholibin NW Paokmotong	Jl.TGH.M.Nasib Kholidi Paokmotong kec. masbagik
+-8.62712	116.40771	43	Other places	Anugerah Phonecell Praubanyar Lotim	Jalan Wisata Otak Kokok, Depan Kantor Desa Kalianyar
+-8.62712	116.46336	26	Shop	BG PastiAget	Jalan Desa Paok Motong 2
+-8.62726	116.45771	29	Bank	Bank Bpr Ntb	Lombok Timur
+-8.62728	116.43948	30	Other places	Bkk Smkn 1 Sikur	Jalan Kecamatan Sikur, Lombok Timur 83662, Indonesia
+-8.62728	116.43948	43	Car and motorbike	Agus Honda Mobil Ntb	jl. sikur mataram, Sikur lombok timur NTB
+-8.62728	116.43948	46	Other places	Pkbm Bina Taqwa	Kecamatan Sikur
+-8.62728	116.43948	51	Travel	DUSUN Kedondong	jalan kotaraja tetebatu,jalan pringga jurang otak kokok keca
+-8.62733	116.45773	37	Car and motorbike	AZAM HONDA	Lombok
+-8.62734	116.41604	18	Mosque	Masjid Syi'arul islam Montong Atas	Lombok Timur
+-8.62746	116.45711	40	Shop	Toko Bangunan Baru	Jalan Raya Paok Montong-Masbagik, No. 09, Selong
+-8.62748	116.45596	45	Mosque	Musholla Nurul Huda	Lombok Timur
+-8.62763	116.48140	28	Shop	Jaya Barokah Grosir	Jln. Labuhan Lombok, Kampung Ranca, Depan SDN 1 Masbagik Sel
+-8.62764	116.48127	6	Restaurant	Aneka Supermarket	Jl. Masbagik - Pancor
+-8.62768	116.45687	44	Shop	Pegadaian	Lombok Timur
+-8.62770	116.48142	15	Bank	Pegadaian Cabang Masbagik	Jl. Pendidikan No.99
+-8.62791	116.45680	36	Shop	2A Interior	samping salon iin, Jalan Raya
+-8.62792	116.45660	35	Restaurant	Warung Jombang	Jalan Raya
+-8.62795	116.48207	-23	Gas station	SPBU Pertamina	Jl. Pendidikan No.99
+-8.62811	116.45776	45	Other places	Damarata	Lombok Timur
+-8.62823	116.45442	42	Other places	Paokmotong Outdoor	depan pasar baru paokmotong
+-8.62823	116.46181	27	Travel	Dasan Bawak dusun tunjang selatan Desa Paok Motong Kec.Masbagik Lotim	dasan bawak desa paok motong kecamatan masbagik
+-8.62824	116.45633	37	Shop	Bunda Desy Store	Lombok Timur
+-8.62827	116.45644	46	Shop	Debufa Works	Jl. Paok Motong - Kotaraja, Paok Motong
+-8.62829	116.48761	34	Shop	UD Blessing Moulding	jln lingkar masbagik selatan
+-8.62832	116.45634	13	Bank	BANK BRI Unit Sikur	Jalan Raya
+-8.62836	116.48175	6	Sport	GOR Central Binaria	Jl. Pendidikan No.99
+-8.62837	116.45615	21	Restaurant	UD. Windari	"Jalan Raya Paok Motonh, Kabupaten Lombok Timur"
+-8.62838	116.45619	26	Restaurant	Nasi Goreng Inyong	Lombok Timur
+-8.62841	116.48219	52	Other places	TK Islam Bina Insan Kamil	Jl. Pendidikan No.99
+-8.62846	116.48221	5	Restaurant	Surya Minang	Jl. Pendidikan No.99
+-8.62863	116.46626	71	Travel	Sanmas Travel. CV	Paok Motong Masbagik
+-8.62864	116.46230	28	Government office	Kantor Desa Paok Motong	Jl Paok Motong, No. 03, Masbagik, Lombok Timur
+-8.62866	116.40761	24	School	SD Negeri 2 SUKADANA	Lombok Timur
+-8.62877	116.46638	37	Shop	Dirgahayu Toko	Kompl Ruko Tekstil Bl C-3/22, Jakarta
+-8.62895	116.45599	-2	Indomaret	Indomaret Paok Motong	jl
+-8.62905	116.42256	44	Other places	SDN 1 Montong Baan	Lombok Timur
+-8.62914	116.42258	42	Car and motorbike	ilham honda naga motor2	Jalan Terara Sikur 5
+-8.62919	116.48284	4	School	SMAN Model 1 Masbagik	JL. RAYA MASBAGIK SELATAN
+-8.62921	116.45540	28	Restaurant	Paokmotong	Lombok Timur
+-8.62921	116.45577	14	Mosque	Masjid THARIQUL JANNAH Damarata Desa paokmotong	Jalan Raya
+-8.62932	116.48820	24	Hotel	Griya Selaparang Asri	Jl. Masbagik - Pancor No.5
+-8.62938	116.42142	62	Other places	Agen BRILink Wirahadi Kusuma	Lombok Timur
+-8.62943	116.45554	4	Hospital	Klinik Alumni Agung	Jl. Raya Mataram - Sikur
+-8.62955	116.48631	41	Other places	Pasar Hewan Masbagik	Jl. Masbagik - Pancor No.5
+-8.62996	116.45463	-22	Gas station	Pertamina Paokmotong	Paok Motong Masbagik
+-8.63004	116.49522	66	Other places	Azriel Maulana	Azriel Maulana
+-8.63011	116.45785	53	Other places	Sulis skincare	Lombok Timur
+-8.63012	116.48356	5	Cafe	Kedai Nyante	Jl. Masbagik - Pancor No.5
+-8.63055	116.48414	1	Restaurant	Lumbung TA	Jl. Masbagik - Pancor
+-8.63060	116.48232	25	Car and motorbike	HI-standar workshop & garage	Jl. TGH Abdul Khadir No 9A Karang Siswa Selatan
+-8.63063	116.48447	69	Other places	Oasi Solutions Lombok	Masbagik, Lombok Timur
+-8.63069	116.48531	4	Shop	Pasar Masbagik Baru	Jln Pendidikan Masbagik Pancor Tanak Malit Desa Masbagik Sel
+-8.63071	116.48393	1	Car and motorbike	Astra Motor Masbagik	Depan pasar umum, Jl. Pendidikan, Masbagik Sel., Kec. Masbag
+-8.63077	116.48440	21	Restaurant	Masbagik Food Center	Eks Pasar Masbagik
+-8.63083	116.48417	51	Car and motorbike	Rolas Motor	Lombok Timur
+-8.63085	116.48482	1	Restaurant	Pasar Tradisional Masbagik	Jl. Pendidikan. Tanak Malit, NTB. 83661
+-8.63113	116.48438	15	Mosque	Masjid Baitussalam	Jl. Masbagik - Pancor
+-8.63130	116.45367	43	Car and motorbike	Ahass SO Masbagik	Jalan Raya Masbagik - Labuan, Lombok Timur
+-8.63130	116.48546	11	Cafe	Kedai Rinjani Backpacker	Jl. Pendidikan
+-8.63141	116.48599	3	Shop	Metro Bangunan Masbagik	Jl. Masbagik - Pancor
+-8.63152	116.48482	35	Other places	RSIA Permata Hati Lombok Timur	Jl. Raya Masbagik Dusun Tanak Malit Selatan
+-8.63160	116.45339	38	Shop	Galery Ponsel	Jl. Raya Mataram - Sikur
+-8.63167	116.45296	35	Restaurant	Warung Ibu Pat	Lombok Timur
+-8.63175	116.45100	47	School	Taman Pendidikan Al-Qur'an TPQ Ishlahul Muslimin Sikur	Masjid Besar Ishlahul Muslimin Sikur Desa Sikur Kecamatan Si
+-8.63176	116.45107	2	Mosque	Masjid Islahul Muslimin Sikur	Jl. Raya Sikur
+-8.63177	116.45181	15	Government office	Kantor Desa Sikur	Kr. Anyar desa Sikur kecamatan Sikur Kabupaten Lombok Timur
+-8.63180	116.45224	24	School	SDN 1 Sikur	Sikur
+-8.63182	116.45006	50	Other places	Smk Islam Nw Husnul Abror	pokmotong kabar
+-8.63183	116.40510	27	Mosque	Masjid Pastabiqul Khairot	Lombok Timur
+-8.63194	116.45000	32	Restaurant	Melodia Cake	Jalan Raya
+-8.63198	116.45103	19	Shop	Toko Denis Elektronik	Lombok Timur
+-8.63201	116.45137	30	Beauty and barber	Bale Pangkas Rambut FARLIN	Sikur,Kabupaten Lombok Timur, Nusa Tenggara Bar
+-8.63202	116.45239	8	School	TK Pertiwi Sikur	Jalan Paokmotong
+-8.63219	116.45335	25	Hotel	Novia Guest House Lombok-Tetebatu	Kembang Kuning, Dusun Benteng, Kabupaten Lombok Timur, Nusa
+-8.63227	116.44865	5	Pharmacy	Apotek Karya Anugrah	Jl. Raya Mataram - Sikur
+-8.63250	116.40475	42	Shop	Mebel Indah	JL. Raya Otak Kokok
+-8.63255	116.42512	17	Hotel	Talunume Montong Baan Utara	Depan Musholla Talunume Montong Baan Daye
+-8.63262	116.45493	5	Restaurant	Ayam Geprek Khas Lombok	Jln Jurusan Sikur-Sakra, gang mekar baru lapangan umum sikur
+-8.63268	116.44778	35	Restaurant	Bakso Roso Miroso	Jalan Raya
+-8.63268	116.46758	22	Mosque	Masjid Nurul Yaqin	Lombok Timur
+-8.63271	116.45327	59	Other places	SDN 2 Sikur	Jalan Raya
+-8.63271	116.46790	22	Shop	Bosku Gadget	Jalan Paokmotong 10
+-8.63279	116.47822	5	Hotel	Nenggung Barat	Nenggung barat
+-8.63280	116.44930	2	School	SMP Negeri 1 Sikur	Jl. Raya Sikur No.83662
+-8.63285	116.47830	47	Pharmacy	Apotek Reza Farma	Jl.H.Amsah nenggung timur desa paokmotong kecamatan masbagik
+-8.63299	116.44773	4	Shop	Lombok Roasters	antara Polsek - KUA, Jl. Raya Mataram - Sikur
+-8.63300	116.40865	17	Government office	Desa Sukadana Lombok Timur	Desa Sukadana Kecamatan Terara
+-8.63300	116.44740	48	Other places	KUA Sikur	Jalan Paokmotong
+-8.63302	116.44625	13	Hotel	Perum Bulog Subdivre Lombok Timur	Jalan Raya Sikur Km 4, Lombok Timur
+-8.63303	116.46812	6	Government office	Tunjang, paokmotong, masbagik	tunjang, paokmotong, masbagik, ntb
+-8.63305	116.44296	48	Car and motorbike	Uly Yamaha Indoperkasa Lombok	Jalan Raya Sikur
+-8.63306	116.44740	60	Other places	Kantor Polisi Sektor Sikur	Jalan Paokmotong
+-8.63311	116.49641	58	Other places	Posyandu Sejahtera II	Jl. Masbagik - Pancor
+-8.63313	116.49400	19	School	Mahad Utsman Bin Affan	Kebon Montong, Nyiur tebel, Sukamulia
+-8.63319	116.40938	26	Mosque	Masjid AL- MUSYAFAAT Dsn. Telaga	Lombok Timur
+-8.63323	116.48904	39	Other places	DPD PPNI Kabupaten Lombok Timur	Lombok Timur
+-8.63325	116.45119	36	Hotel	Dasa luah sikur	Lombok Timur
+-8.63333	116.44999	45	Other places	Segara Endut	Lombok Timur
+-8.63334	116.45377	31	School	MTs NW Sikur	Jalan Raya
+-8.63352	116.44320	5	Government office	Kantor Camat Sikur	Jl. Raya Sikur No.KM.4
+-8.63353	116.44540	6	Hotel	Novia Guest House Lombok-Tetebatu	Kembang Kuning, Dusun Benteng, Kabupaten Lombok Timur, Nusa
+-8.63354	116.44490	8	School	Sd Negeri 3 Sikur	Kebon Pancor
+-8.63365	116.44516	1	Hotel	Bale Kembang Kuning	Desa Kembang Kuning Sikur
+-8.63365	116.44516	19	Hotel	Full Moon Bungalow	Jln. Raya Tetebatu, Desa Tetebatu, Kec. Sikur
+-8.63365	116.44516	9	School	SMK Islam Al-Lathifiyah Tinggar	Tinggar-Desa Sikur Selatan
+-8.63366	116.43889	13	Government office	PERUM BULOG Kancab LOTIM	Jl. Raya Mataram Sikur
+-8.63380	116.44849	4	School	SMK Al-Banawa Sikur	JL. Raya Sikur, KM. 2, Sikur Sikur Mataram, Kabupaten Lombok
+-8.63382	116.49076	5	Restaurant	Rumah Makan Kemangi	Jl. Masbagik - Pancor
+-8.63386	116.49161	9	School	SD Negeri 4 Danger	Jalan Raya Masbagik - Labuhan
+-8.63389	116.44087	35	Beauty and barber	Bale Pangkas Rambut Farlin	Sikur,Kabupaten Lombok Timur, Nusa Tenggara Bar., Sikur, Sel
+-8.63401	116.49086	34	Restaurant	Sauri Suplement Lotim	Loang Sawak
+-8.63407	116.40686	30	Other places	Karya Kalitemu	Dusun Kalitemu Desa Kalianyar Kecamatan Terara
+-8.63412	116.49083	3	Cafe	Joe Cell Masbagik Selatan	Tanak Malit,Masbagik Selatan
+-8.63422	116.43768	26	Mosque	Masjid Praubanyar Terara Lombok Timur	Jl Raya Terara
+-8.63431	116.43925	27	Other places	Smk Negeri 1 Sikur	JALAN RAYA MATARAM SIKUR KM 41
+-8.63438	116.45435	15	School	TK Melati Sikur	Lombok Timur
+-8.63445	116.43700	5	Shop	Plaza Bangunan	Jl. Raya Mataram - Sikur No.1
+-8.63473	116.43306	20	Restaurant	Ice Teler 46	Jalan Raya Mataram Masbagik KM 38,\nGunung Siu, Montong Baan
+-8.63480	116.42840	55	Other places	Mas Nw Montong Baan	Jalan Pendidikan 5
+-8.63482	116.49693	46	Other places	SMK Al-Qur'an Zainab An-Nasir	Desa Nyiur Tebel, Dusun Kebon Montong Kec. Sukamulia Lombok
+-8.63494	116.47451	47	Other places	Yayasan Pondok Pesantren Tarbiyatul Muslimin Dasan Maalan	Jl. Jurusan Paokmotong - Padamara
+-8.63502	116.43391	14	Hotel	Gunung Siu	Lombok Timur
+-8.63502	116.49558	31	Travel	Lestariwisata Tour & Travel	JALAN RAYA MASBAGIK-DASAN LEKONG KEC. SUKAMULIA KAB. LOMBOK
+-8.63504	116.49590	8	School	SDN 5 Dasan Lekong	Jl. Masbagik - Pancor
+-8.63511	116.49556	51	Other places	Stockist Milagros Dasan Lekong Kec. Sukamulia Lombok Timur NTB	Jalan Dasan Dasan Lekong Kec. Sukamulia Lombok Timur NTB
+-8.63527	116.43230	6	Restaurant	RM.Surya Minang 2 masakan Padang	Jl.terara Lombok timur
+-8.63536	116.49485	11	Hospital	Puskesmas Dasan Lekong	Dasan Lekong Sukamulia
+-8.63545	116.47565	32	Car and motorbike	UD GIAN Tekhnik	Jl. H.Amsah.I
+-8.63568	116.43013	65	Other places	Praktek Dokter Umum dr. Rody Kurniawan	Jl. Raya Sikur
+-8.63570	116.47415	9	Shop	Toko SRC Cahaya Abdi	Dasan Malang Barat
+-8.63576	116.49998	71	Other places	LAUNDRY KU	Jl. Raden Anji
+-8.63585	116.42904	15	Government office	Kantor Desa Montong Baan	Lombok Timur
+-8.63600	116.49944	42	Shop	Muslim	Dasan Borok, Rt.13 Rw.10, Suralaga, Lombok Timur
+-8.63602	116.42772	29	Mosque	Masjid Nurul Iman Montong Baan	desa
+-8.63610	116.40723	2	Restaurant	Kios Grosir Kalitemu	Jln.praubanyar-kotaraja
+-8.63610	116.42790	37	School	SKB Sikur	Sikur, Lombok timur
+-8.63611	116.42902	17	Hotel	Talunume Montong Baan Utara	Depan Musholla Talunume Montong Baan Daye
+-8.63637	116.49807	42	Restaurant	Mas Dino	Pasar Dasan Lekong, Los Kios No. 4, JL Pancor - Masbagik, RT
+-8.63643	116.45329	21	Mosque	masjid mambaul muhtadin mumbul	Bar
+-8.63646	116.42816	1	School	SDN 1 Montong Baan Selatan	Jl. Raya Mataram - Sikur
+-8.63741	116.42672	18	Restaurant	Mt.baan Sikur Ntb	Sikur Nusa Tenggara Barat Indonesia
+-8.63764	116.47552	55	Other places	Cahaya Gorden	lombok timur
+-8.63789	116.49949	56	Other places	LOP Gadget	Jl. Raden Anji
+-8.63811	116.47816	5	School	SMP DH	Jalan Merdeka Timur No 11 Desa Padamara
+-8.63813	116.40414	42	Other places	Arzy Sticker	Cendaru, Desa Rarang, Kecamatan Terara
+-8.63817	116.47787	41	School	TK PGRI 02 Padamara	Jl. Raden Patik Wadira
+-8.63817	116.49995	26	Mosque	Masjid Jami' Raden Anji Ma'ra	Desa Dasan Lekong
+-8.63837	116.49094	31	Government office	UPT Penyuluhan Pertanian Kecamatan Sukamulia	Lombok Timur
+-8.63850	116.41089	6	Cafe	Imola Cafe	Jl. Raya Jenggik No.16
+-8.63851	116.47590	48	Other places	Tugu Bambu Padamara	Padamara
+-8.63854	116.40752	29	Government office	Pekuburan Umum Apitaik Kalitemu	Lombok Timur
+-8.63854	116.48822	54	Other places	Lapangan PAOK pampang	Jl. Raden Patik Wadira
+-8.63864	116.48431	18	Government office	Desa Paok Pampang Kec. Sukamulia Kab. Lombok Timur	Desa Paok Pampang, Kec. Sukamulia, Kab. Lombok Timur
+-8.63876	116.41995	34	Restaurant	Toko Sagita	Lombok Timur
+-8.63878	116.48991	50	Other places	Ka-Lam.Com	Lombok
+-8.63889	116.40026	-18	Alfamart	Alfamart	Jl. Raya
+-8.63893	116.40100	9	Shop	Orien Hijab Plaza	Jln. Raya
+-8.63896	116.47588	37	Other places	Padamara Mengaji	jln Padamara sukamulia Lombok Timur.NTB
+-8.63907	116.40125	15	Shop	Graha Insan Surya Lombok Timur	SUKADANA, TERARA , KABUPATEN LOMBOK TIMUR
+-8.63908	116.41814	6	Shop	Salam Elektro	Jl. Raya Mataram - Sikur No.16
+-8.63915	116.40221	8	Restaurant	Ruby Supermarket & Department Store	Lombok Timur
+-8.63916	116.48038	34	Mosque	masjid jami atul muk'min	Lombok Timur
+-8.63917	116.40133	14	Car and motorbike	Yamaha	Jl. Raya Mataram - Sikur No.16
+-8.63920	116.41908	36	Restaurant	Gudang Tembakau	Lombok Timur
+-8.63930	116.40142	27	Car and motorbike	Diamond Motor	Jln Raya Jl. Raya Mataram - Sikur
+-8.63935	116.41746	5	Restaurant	Plaza Bangunan 2	Jl. Raya Mataram Sikur No.89 Sikur LOMBOK TIMUR
+-8.63935	116.41746	6	School	Sdn 1 Sikur	Jln.Mataram - Sikur 83661
+-8.63937	116.41874	24	Mosque	Masjid Al Ishlah kremit	Lombok Timur
+-8.63948	116.41576	27	School	SD Negeri 1 Terara	Lombok Timur
+-8.63952	116.41593	7	School	Lkp. Palapa Education Center Lombok	Jalan Raya Rarang
+-8.63955	116.42126	28	Other places	Pt. Sadhana Arifnusa	Jalan Raya Sikur-Terara
+-8.63956	116.41055	51	Other places	Toko Pulsa Server	Jl. Darul Hikmah
+-8.63964	116.41491	34	Other places	Lapangan Umum Terara	Lombok Timur
+-8.63969	116.41451	1	Restaurant	Papilon	Jl. Raya Terara No.37
+-8.63970	116.41485	42	Car and motorbike	A2M Motor Terara	Jalan Raya Rarang 16
+-8.63970	116.41656	27	Hospital	Propolis Penyembuh Alami	Jalan Segara Anak KM/1
+-8.63971	116.41385	10	Mosque	Masjid Baitul Amal Terara	Lombok Timur
+-8.63973	116.40358	67	Travel	Zaenul Tetebatu Transport	Jl. Raya Tetebatu, Tetebatu, Kec. Sikur, Kabupaten Lombok Ti
+-8.63973	116.40359	26	Car and motorbike	Toko Aki Shop&Repair Terara Lombok Timur	Jl.Raya Mataram Terara Lombok timur Depan sektor Terara
+-8.63973	116.40359	27	Shop	Madina Mecca	Selagik, Desa Selagik, Kec. Terara Lombok Timur
+-8.63973	116.40359	35	Other places	SMP Negeri 1 Terara	Raya Terara
+-8.63973	116.40359	39	Other places	MTs NW Batu Bangka Jenggik	Jalan Batu Bangka, Jenggik, Terara
+-8.63973	116.40359	49	Beauty and barber	Pangkas Rambut Chun	Tsntang, Rarang Tengah kecamatan Terara kabupaten Lombok Tim
+-8.63973	116.40359	53	Other places	Paud Terpadu Tk Aba Terara	Orda baru terara
+-8.63976	116.40333	60	Other places	PT SARIGUNA PRIMATIRTA EX Pt. Bentoel	Jalan Raya Rarang
+-8.63982	116.41416	6	Shop	Ahass Perdana Motor Terara	Jl. Selaparang No.29
+-8.63985	116.41392	3	Shop	Cello Cell Terara	Jl. Raya Terara
+-8.63989	116.40321	61	Other places	PT Export Leaf Indonesia	Jl. Raya Terara No.KM. 36
+-8.63990	116.41000	49	Other places	Terara, Lombok Timur, NTB	Lombok Timur
+-8.63990	116.41521	67	Other places	Praktik dr. Haeril	Jl. Raya Mataram - Sikur No.16
+-8.63994	116.41344	7	Restaurant	UFChicken Terara	Jl. Raya Mataram - Sikur No.16
+-8.63994	116.47659	56	Other places	Kantor Desa Padamara	Lombok Timur
+-8.63996	116.41406	18	Shop	Arfa cell	Jl. Raya Terara selatan No.23
+-8.63999	116.41044	22	Restaurant	Atmosfhere Du	Lombok Timur
+-8.63999	116.41632	34	Other places	Sman 1 Terara	Jalan Segara Anak 5a
+-8.64001	116.41293	31	Restaurant	Bakso & Soto Pak Yusuf	Lombok Timur
+-8.64001	116.41386	17	Shop	Terara Aniza Cell	Terara
+-8.64002	116.40657	9	Government office	Kantor Desa Kalianyar	Jl. Raya Mataram - Sikur No.37
+-8.64005	116.40568	4	Shop	Raja Sepeda NTB	Jalan Raya Rarang 13
+-8.64007	116.41354	44	Restaurant	rumah makan ceria	Jl. Raya Mataram - Sikur No.16
+-8.64008	116.40610	37	Restaurant	Rm Makan Nusaku	Lombok Timur
+-8.64009	116.40663	33	School	TK Pertiwi Praubanyar	Jl. Raya Mataram - Sikur No.16
+-8.64011	116.41388	8	Shop	Citra Cell	Terara
+-8.64014	116.41258	8	Government office	Kantor Desa Terara	Jl. Raya Mataram - Sikur No.16
+-8.64020	116.41308	4	Cafe	Sentra Kuliner Terara	Jalan Raya
+-8.64024	116.44028	28	Mosque	Masjid Nurul Islam Jorong	Jorong, Sikur Barat
+-8.64026	116.40620	28	Minimarket	Travel Tiket Praubanyar	Lombok Timur
+-8.64026	116.41206	52	Other places	Terara, Lombok Timur, NTB	Lombok Timur
+-8.64026	116.41286	69	Other places	Sop Buah - Mandalika	warung murah bangket paok
+-8.64027	116.40885	30	Mosque	Masjid Praubanyar	Lombok Timur
+-8.64027	116.41157	46	Other places	Mas Nw Ridlol Walidain Batu Bangka	IK KECAMATAN TERARA
+-8.64032	116.41459	30	School	Bengkel Dapodik PAUD	Lombok Timur
+-8.64033	116.41154	14	Cafe	Berkah Cafe	Terara Utara Depan Sektor Terara
+-8.64034	116.41296	53	Other places	Kedai suka senang	Jalan Terara Pandan Dure
+-8.64038	116.41112	70	Other places	HS Print Terara	Timur Bakso Dako
+-8.64038	116.41166	31	Shop	Toko Bajang Jaya	Jalan Raya
+-8.64044	116.40923	1	Hospital	Klinik Permata Cinta	Sukadana Terara
+-8.64046	116.41090	0	Alfamart	Alfamart Terara	Lombok Timur
+-8.64051	116.41032	43	Other places	Kantorpos Terara	Jalan Raya Terara
+-8.64051	116.41126	23	Shop	Teras Vape Terara	Jalan Raya Rarang
+-8.64057	116.41049	9	Bank	Bank BRI UNIT Terara	Jl. Raya Terara
+-8.64062	116.40942	38	Shop	MyPlane Store	Jl. Raya Mataram - Sikur No.16
+-8.64065	116.41126	28	Other places	Kantor Polsek Terara	JL Raya
+-8.64086	116.41071	14	Government office	Kantor Camat Terara	Terara
+-8.64093	116.41020	5	Hospital	Puskesmas Terara	Terara
+-8.64099	116.41604	43	Other places	Lapangan Umum Terara	Lombok Timur
+-8.64200	116.41620	49	Other places	Mas Nw Terara	JALAN ORDE BARU TERARA
+-8.64205	116.41624	37	Other places	Pondok Pesantren Hikmatul Ummah Nw Terara Lotim	Jalan Orde Baru Terara Terara Lotim
+-8.64210	116.48785	25	Restaurant	Mie Jotos	Jalan Raya 5
+-8.64215	116.41379	27	Other places	Bank Mandiri Lombok Terara	Jl. Raya Terara, Terara, Terara, Terara, Lombok Timur
+-8.64218	116.42605	24	School	MTs NW Sikur	Jalan jurusan Sikur-sakra
+-8.64249	116.44227	11	Government office	Desa Sikur Barat	Lombok Timur
+-8.64253	116.49702	13	School	SDN 3 Dasan Lekong, Sukamulia, Lotim, NTB	Jalan Raden Muhammad
+-8.64323	116.43238	15	Mosque	Masjid Baitur Ridwan Rentang	Montong Baan Selatan
+-8.64330	116.47957	25	Restaurant	Istiqomah sayur Padamara	gembong desa Padamara lombok timur
+-8.64330	116.47957	7	Travel	Padamara, Nusa Tenggara Barat	Padamara
+-8.64452	116.45273	30	Mosque	Masjid Nurul Huda Bagek Belang( Babel)	Lombok Timur
+-8.64514	116.43873	5	Hotel	Praja Coffee	Jalan Wisata Desa Loyok
+-8.64518	116.43584	38	Other places	SDN 4 Montong Baan	Lendang Bao
+-8.64580	116.45829	23	Government office	Embung BATU Lawang	BATU LAWANG
+-8.64671	116.45908	15	Government office	Kantor Desa Sikur Selatan	Jalan Sikur Sakra
+-8.64705	116.45918	13	Hotel	Punik Bambang,Desa Sikur Selatan,Kec.Sikur,Kab.Lombok Timur	Punik Bambang,Desa Sikur Selatan,Kec.Sikur,Kab.Lombok Timur
+-8.64899	116.45663	36	Shop	Bale Traditional Lombok	Lombok Timur
+-8.64909	116.45768	54	Other places	SMP Islam Al Lathifiyah Tinggar	Jalan Raya
+-8.64909	116.49514	30	School	Paud Ar-Raehan Bagik Pituk	Lombok Timur
+-8.64912	116.40118	42	Shop	Herwia Web Design	Jalan Raya Rarang 13
+-8.65010	116.40257	20	Cafe	Impos Beach Caffe	Pantai Impos
+-8.65021	116.42908	28	Mosque	Masjid Nurul Yaqin	Lombok Timur
+-8.65078	116.40553	24	School	SDN 6 Suradadi	Jl. Selagik
+-8.65089	116.40748	46	Other places	Bibita	Jl. Raya Suradadi No.16, Terara, Kec. Terara, Kabupaten Lomb
+-8.65173	116.40453	43	Other places	Selagik City	jln peteluan selagek
+-8.65211	116.48278	6	School	SMP Negeri 2 Sukamulia	Jl. Jurusan Pademare - Paokmotong
+-8.65232	116.40355	66	Beauty and barber	Drwskincare Lombok	Desa: Selagik Kec: Terara Kab :
+-8.65248	116.41202	8	Hotel	Lendang Belo Rice Teracce	Jalan Desa Lendang Belo."".Kecamatan"Montong Gading"
+-8.65306	116.41486	42	Shop	Herwia Web Design	Jalan Raya Rarang 13
+-8.65332	116.48200	38	Shop	Ramdan	Pasar Umum Setanggor, Los Emper 3, No. 5, JL Raya Setanggor
+-8.65339	116.41570	37	Other places	Desa Suradadi, Terara, Lombok timur	Lombok Timur
+-8.65345	116.41563	10	Restaurant	Keisha Fruit's Salad	Jl. Raya Suradadi
+-8.65353	116.48248	45	Restaurant	Ripaah	Pasar Umum SetanggorLos Emper 3 No. 59, JL Raya Setanggor, R
+-8.65353	116.48249	30	Restaurant	Juminten	Pasar Umum Setanggor Los Emper 2 No.19, JL Raya Setanggor, R
+-8.65353	116.48263	45	Restaurant	Kastam	Pasar Umum Setanggor Los Emper 2 No.1, JL Raya Setanggor, RT
+-8.65354	116.48249	45	Restaurant	Leni Jihan	Pasar Umum Setanggor Los Emper 4 No. 7, JL Raya Setanggor, R
+-8.65363	116.40239	18	Government office	Kantor Desa Selagik	Lombok Timur
+-8.65390	116.41967	33	Other places	Yayasan Ponpes Al-MIZAANUL KUBRO	Montong Suradadi Kecamatan Terara, Kabupaten Lombok Timur
+-8.65414	116.46404	54	Other places	SD Negeri 3 Sikur Selatan, Sikur Selatan Lombok Timur	Jl. Raya Sikur - Sakra No.Km.03
+-8.65440	116.41684	41	Other places	Institut Sunan Doe	Lombok Timur
+-8.65440	116.45078	19	Government office	Kantor Desa Semaya	Lombok Timur
+-8.65551	116.48318	40	Mosque	Masjid Nurul Iman Setanggor Selatan	Lombok Timur
+-8.65727	116.48506	51	Other places	Setanggor selatan	Lombok Timur
+-8.65742	116.42445	28	Shop	Samsul Mandiri CELL	Terara,lombok Timur
+-8.65779	116.40794	51	Other places	Lembaga Sosial Desa Suradadi	Rarang
+-8.65785	116.40376	49	Other places	Bunter	Lombok Timur
+-8.65858	116.42644	28	School	SMPN Satu Atap 1 Terara	Pandan Duri
+-8.65904	116.47466	45	Other places	Ponpes Sa'adatuddarain NW Kabar	Kabar
+-8.66000	116.41644	43	Other places	SMK Yapis Santong	SANTONG
+-8.66062	116.47629	14	School	Sdn 2 Kabar	Jalan Jurusan Rumbuk-Kabar Desa Peresak Kec.Sakra
+-8.66078	116.47671	42	Other places	Gubuk Daya Desa Kabar Kec Sakra	Kabar
+-8.66106	116.47710	42	Other places	Darul Abror NW Gunung Rajak	Desa Montong Beter
+-8.66130	116.47586	28	Mosque	Masjid Al Mahabbah Desa Kabar	Lombok Timur
+-8.66203	116.49688	44	Other places	Yadaro Jalimerah	Lombok Timur
+-8.66221	116.49574	15	Hotel	Desa Sakra Selatan	Kecamatan Sakra
+-8.66221	116.49574	27	Car and motorbike	Lotim Variasi Mobil	Jalan Soekarno Hatta, Sakra Lotim
+-8.66221	116.49574	41	Other places	Smkn 3 Selong	Sakra
+-8.66221	116.49574	48	Other places	Ud Bawak Kuluh	Jln sangapati songak sakra
+-8.66226	116.47952	27	School	SD Negeri 2 Kabar	Lombok Timur
+-8.66250	116.47925	28	School	SD Negeri 2 Kabar	Lombok Timur
+-8.66253	116.48215	43	Other places	Kantor Desa Peresak	Kabar Sakra
+-8.66263	116.49323	30	Cafe	Ankringan Dm	Lombok Timur
+-8.66267	116.49273	50	Other places	SMPN 2 Sakra	Jl. Soekarno Hatta
+-8.66292	116.49449	6	Restaurant	Warung Soto Kikil Dianrana	Soto kikil dianrana, Jl. Soekarno Hatta
+-8.66303	116.41312	33	Other places	Yayasan Ponpes Al-MIZAANUL KUBRO	Montong Suradadi Kecamatan Terara, Kabupaten Lombok Timur
+-8.66306	116.49263	33	Other places	MTs NW Rumbuk	Jl. Soekarno Hatta No.Siren
+-8.66310	116.48869	25	Mosque	Masjid At-Taqwa Siren Rumbuk Timur Sakra Lombok Timur	Jl. Soekarno Hatta No.25
+-8.66312	116.49055	12	Shop	Wakha Serigrafia	Jl. Soekarno Hatta, Songak, Sakra
+-8.66314	116.49062	40	School	Paud Mandiri Rumbuk	Jl. Soekarno Hatta No.Siren
+-8.66351	116.48899	33	Car and motorbike	Umar Motor Rumbuk	Jl. Soekarno Hatta
+-8.66361	116.44645	62	Other places	Generasi NWDI	Lombok Timur
+-8.66365	116.42419	50	Other places	TK Assholihiyah	LINGKOK LEKONG
+-8.66384	116.48782	65	Other places	Halim Cell	Jalan Soekarno-Hatta
+-8.66397	116.48913	23	School	Yayasan Pondok Pesantren Darul Qur'an Al Mahdi NW songak	Desa songak kec sakra kab lombok Timur ntb
+-8.66434	116.48673	2	Government office	Apotek Ar- Rahman II	Tanah gadang 1 Rumbuk
+-8.66443	116.42451	31	Other places	Pondok Pesantren Assholihiyah	Jl. Santong
+-8.66444	116.48280	72	Other places	Tabek Walar	Lombok Timur
+-8.66446	116.48724	18	Mosque	Masjid Jami Al Wasilah	Rumbuk, Tanah gadang II
+-8.66447	116.49115	25	Government office	Pemakaman umum siren	Desa Rumbuk
+-8.66468	116.48792	51	Other places	Arfa Fhoto Copy	desa rumbuk kecamatan sakra
+-8.66599	116.47462	3	School	Pondok Pesantren Baiturrahim	Jl. Pendidikan No.KM. 01
+-8.66636	116.44192	29	Mosque	Masjid Sabilal Muhtadin Maji	Maji, Desa pandanduri, Kabupaten Timur, Nusa Tenggara Bar
+-8.66657	116.41119	40	Other places	Bale Jahit Destyn'A	Semango, Desa Leming Kecamatan Terara Kabupaten Lombok Timur
+-8.66733	116.48389	30	Restaurant	Bale Sesiong Rumbuk	Jl. Sangapati
+-8.66774	116.48369	63	Other places	Edelweis Studio	Lombok Timur
+-8.66833	116.48316	31	Shop	Lucky Lombok Cell	jalan suekarno hatta Nurmujahidin Rumbuk Tim. Sakra
+-8.66852	116.48310	33	Other places	SMP Negeri 1 Sakra	Jalan Soekarno-Hatta
+-8.66862	116.42973	37	Other places	Gunung Semelik	Lombok Timur
+-8.66880	116.48286	31	Other places	Kantor Desa Rumbuk	Jln Soekarno Hatta
+-8.66944	116.48196	40	Shop	Satar	JL. Peresak Idik, RT. 05 RW. 02, Sakra, Lombok Timur
+-8.67005	116.48207	7	Shop	Asia Tile	JL. Soekarno Hatta, No. 08, Sakra, Lombok Timur
+-8.67015	116.46828	31	Other places	Klinik Perulam Lombok	Lombok Timur
+-8.67029	116.48448	23	Shop	Jual Sutrah Shalat Kayu Jati 083114610391	jalan ampera gang kancil no 9 rw 9 rt 2
+-8.67036	116.49908	26	Mosque	MASJID AL-AZHAR Dasan Busur	Lombok Timur
+-8.67038	116.48201	12	Shop	Rosyid Electro Lombok	Jalan Soekarno Hatta
+-8.67038	116.48201	21	Cafe	Kampoeng Songak	Jl. Soekarno Hatta, Desa Songak, Kec Sakra
+-8.67038	116.48201	32	Other places	MAN IC Lombok Timur	Jl. Soekarno Hatta, Sakra
+-8.67050	116.48192	24	Shop	Rajawali Truss Lombok	jl Soekarno Hatta jurusan pancor keruak Rensing sakra barat
+-8.67050	116.48192	68	School	Kampus Institut Sunan Doe	Jl. Soekarno Hatta, Rumbuk, Kec. Sakra, Kabupaten Lombok Tim
+-8.67080	116.48173	18	Shop	Pusat Jamur Tiram Lombok Sukma Sehati	dasan kebon desa rumbuk
+-8.67080	116.48173	29	School	Rumah Tahfizh Darul Ulum Rumbuk	Kp. Tanah Gadang II Desa Rumbuk Kec. Sakra
+-8.67111	116.41916	40	Other places	Gunung Bage	Lombok Timur
+-8.67121	116.47501	39	School	SDN 1 Moyot	Lombok Timur
+-8.67260	116.49563	6	Government office	Desa Rumbuk Timur	Jalan Jurusan Rumbuk-Mt. Tangi
+-8.67288	116.49579	37	Other places	Clinik Durian	Kampung Sehat Rumbuk
+-8.67320	116.47653	53	Other places	desa moyot	Lombok Timur
+-8.67356	116.46587	16	Mosque	Pengajian Ponpes Irsyadul Ummah Kuang Derek	kuang derek desa rumbuk kecamatan sakra
+-8.67356	116.46587	45	Other places	Kampung Agro Ekonomi	Jl. Jurusan Letok-Lenting Kecamatan Sakra Kabupaten Lombok T
+-8.67428	116.46921	52	Other places	Bengkel Las teralis dan cat jumpalagi	gerepek.jln sakra gelanggang kiri jalan.\ndesa :sakra selata
+-8.67428	116.46921	8	Government office	Desa Tanak Kaken	Jln. Jurusan Tanak Kaken - Mengkuru
+-8.67428	116.47933	64	Other places	Toko Pertanian	Jalan Sumberingin Kulon
+-8.67446	116.47916	28	Shop	Ud. Cahaya Timur	Lombok Timur
+-8.67463	116.47717	-11	Gas station	SPBU Sakra	Pertigaan Moyot (Sakra-Moyot-Rumbuk)
+-8.67472	116.41415	46	Other places	Gunung Keang	Lombok Timur
+-8.67484	116.45837	24	School	Linkage Education	Jl.Gang Koramil Sakra
+-8.67486	116.47920	10	Sport	Toko Pancing Gerai Sasaq	Jalan Soekarno Hatta Karang Baru Desa Moyot Kecamatan Sakra
+-8.67509	116.47453	-3	Alfamart	ALFAMART Jerowaru	Lombok Timur
+-8.67519	116.46945	9	Restaurant	Anda Cake	Orok-Orok, Jl. Jurusan Sakra
+-8.67531	116.48307	14	Mosque	Masjid Al Abror	Lombok Timur
+-8.67534	116.47872	7	Minimarket	Toko Nusantara	Jl. Soekarno Hatta No.16
+-8.67539	116.48374	12	Hotel	Dusun Kuang Baru, Desa Kuang Berora Kec.Sakra Kab.Lombok Timur	Lombok Timur
+-8.67545	116.47732	26	School	Yayasan Darussalam Al-Kubro	JLN. SUKARNO HATTA KARANG BARU MOYOT DESA MOYOT KEC. SAKRA
+-8.67588	116.47731	24	School	Ponpes Yadaro	Jl. Soekarno Hatta No.16
+-8.67599	116.44813	36	Other places	Ponpes Darumuhyiddin	Lombok Timur
+-8.67607	116.47419	52	School	YPTQ Sabilurrosyad	Gubuk Borok Desa Sakra Kec.Sakra Kab. Lotim
+-8.67610	116.41839	36	Other places	Mas Nw Debok Santong	JALAN PASAR TERARA-DEBOK
+-8.67610	116.47855	39	Shop	Nona Outfit	Lombok Timur
+-8.67628	116.47850	43	Shop	Rainbow Hijab Store	Jalan Soekarno Hatta 1
+-8.67653	116.42416	48	Other places	SMP Islam NW Gayut	Gayut Desa Embung Raja
+-8.67659	116.48883	16	Mosque	Masjid At-Taqwa Kuang Derek	Kuang Derek, Jl. Hasanuddin
+-8.67660	116.47218	59	Other places	Hobi Teknik Lombok	Sakra Pusat,Kec.Sakra,Lombok Timur
+-8.67689	116.47827	-19	Gas station	SPBU Sakra	Pertigaan Moyot
+-8.67693	116.48260	19	Government office	Kantor Desa Kuang Baru	kantor desa kuang baru
+-8.67695	116.48261	34	Mosque	Masjid Asshabirin Dasan Baru, Desa Kuang Baru	Dusun Dasan Baru
+-8.67709	116.47816	-23	Gas station	Pertamina Sakra	Jl. Hasanuddin
+-8.67722	116.42359	54	Other places	Kantor Desa Embung Raja	Jl. Embung Raja
+-8.67729	116.47764	8	Government office	UPT Kecamatan Sakra Disdukcapil Kabupaten Lombok Timur	Jalan Soekarno Hatta km.21
+-8.67732	116.47762	16	Shop	SMART CELL	Jl. Soekarno Hatta
+-8.67733	116.47784	17	Restaurant	Bakso Pk De Moyot Sakra	Lombok Timur
+-8.67738	116.47785	35	Restaurant	Depot Bakso Pakde Solo	Jl. Soekarno Hatta
+-8.67795	116.47038	14	School	Linkage Education	Linkage Education\nJl.Gang Koramil Sakra, Semaya, 1Km, East
+-8.67804	116.49881	15	School	TK Bunda Rahmawati	Unnamed Road
+-8.67854	116.47655	41	Car and motorbike	Lotim Variasi Mobil	Jalan Soekarno Hatta, Sakra Lotim
+-8.67854	116.47655	9	Car and motorbike	Yamaha Sumber Karya Sakra Lombok	Jl.TGKH ZAINUDDIN ABDUL MAJID SEBELAH BANK BNI PANCOR
+-8.67858	116.47327	64	Other places	Goblok Itu Indah	jalan Moyot rambang
+-8.67873	116.47147	41	Shop	Toko baju Kikhie Probo	Lombok Timur
+-8.67875	116.46932	28	Hotel	Sandat	Lombok Timur
+-8.67939	116.47489	12	Shop	Toko Sherly Bintang R Fashion	jalan soekarno hatta sakra
+-8.67939	116.47554	3	Hospital	Klinik Elang Merah	Jl. Soekarno Hatta No.16
+-8.67953	116.47367	28	Other places	Smpn 1 Sakra	Jalan Soekarno-Hatta Sakra
+-8.67962	116.42280	36	Other places	Ponpes Darumuhyiddin	Lombok Timur
+-8.67962	116.47446	18	School	TK Negeri Pembina Pedesaan Sakra	Jl. Soekarno Hatta No.16
+-8.68007	116.47054	45	Shop	Liberiostore - Top Up Game Termurah, Tercepat, dan Terpercaya (Liberio	Lombok Timur
+-8.68032	116.47053	45	Restaurant	Warung Makan Kita	Jalan Jurusan
+-8.68036	116.47314	-20	Alfamart	Alfamart	Jl. Soekarno Hatta
+-8.68037	116.47075	12	Minimarket	Arsyla Cell Sakra	8f95a518cb018ce
+-8.68054	116.42200	40	Other places	Bale Jahit Destyn'A	Semango, Desa Leming Kecamatan Terara Kabupaten Lombok Timur
+-8.68059	116.47263	21	Shop	Batu Ngoek Reselling	Rensing
+-8.68061	116.47236	48	Other places	Griya Asri Village - Tanak Kaken	Jl. Raya, Tanak Kaken, Kec. Sakra Barat, Kabupaten Lombok Ti
+-8.68061	116.47236	66	Car and motorbike	Fitry Toyota Lombok	Lombok NTB
+-8.68062	116.47236	24	Restaurant	Desa sakra selatan	Lombok Timur
+-8.68062	116.47236	26	Health	Amru Ayyu Dental Clinic - AADC	Lombok Timur
+-8.68062	116.47236	28	Cafe	Lesehan Berugak Pejaring	Jln. Raya Tanak kaken - Pejaring km 0,5 Peresak desa pejarin
+-8.68062	116.47236	31	Other places	YPP Al Madani Indonesia Nahdlatul Wathan Batu Tangkok	Jl. TGH. Tajuddin Ahmad Batu Tangkok Desa Montong Beter Keca
+-8.68062	116.47236	42	Other places	Institut Sunan Doe	Lombok Timur
+-8.68062	116.47236	43	Other places	Mns store	Jln. Jurusan Rensing-Pijot, Kubur Nunggal, Pengkelak Mas, Sa
+-8.68062	116.47236	46	Travel	Rambang Beach	Sakra Kel., Sakra, Lombok Timur, Indonesia
+-8.68062	116.47236	48	Other places	SAKTI FARM	Sakra Kel., Sakra, Lombok Timur, Indonesia
+-8.68062	116.47236	53	Car and motorbike	BBRT channel	Soekarno hatta salut sakra selatan
+-8.68062	116.47236	57	Other places	Genta Studio	Sakra
+-8.68062	116.47236	57	Other places	Ma Nurul Islam Nw Sakra	Lombok Timur
+-8.68062	116.47236	59	Other places	Langit Lombok	Sakra
+-8.68062	116.47236	7	Shop	Kebun Rumahan Mart	Depan Pasar Umum Lepak
+-8.68077	116.47095	59	Other places	PDAM Desa Sakra	Lombok Timur
+-8.68080	116.47047	41	Other places	Bale Sangkep Kantor Desa Sakra	Lombok Timur
+-8.68097	116.47063	12	Mosque	Masjid KUNO AL- FALAH Desa Songak Kec. Sakra Kab.LOTIM NTB	Songak
+-8.68097	116.47063	17	Government office	Rades Computer	Lombok Timur
+-8.68097	116.47063	20	Mosque	Masjid Sangapati Songak	Jl. Soekarno Hatta Desa Songak Kecamatan Sakra
+-8.68097	116.47063	44	Other places	Sarjana Temerodok	King Temerodok dusun Kute Timuk
+-8.68097	116.47063	48	Other places	Sakra Mengaji	Jln. Sukarno-Hatta Sakra Lombok Timur NTB
+-8.68097	116.47063	51	Other places	Ps United	Jalan Soekarno Hatta, Lapangan Gora Sakra
+-8.68097	116.47063	63	Other places	Jalan Jalan Men	Lombok Timur
+-8.68101	116.47047	46	Other places	SMKN 3 Selong_official	jln soekarno-hatta Km 3 Rumbuk-Sakra Lpmbok Timur
+-8.68101	116.47047	50	Other places	APOTEK.PEGONDANG.Sakra	Jalan Soekarno-Hatta
+-8.68104	116.47086	3	Bank	Bank BRI UNIT Sakra	Jl. Soekarno Hatta
+-8.68122	116.46999	14	Bank	BRI Unit Sakra Lombok Timur	Jl Sukarno Hatta No.1 Sakra
+-8.68124	116.46971	43	Restaurant	Kenangan Photo n Music	Jl. Jurusan Sakra No.16
+-8.68125	116.46849	57	Car and motorbike	SRT	Jl. Soekarno Hatta No.83671
+-8.68137	116.47040	7	Mosque	Masjid As-syakirin	Jl. Jurusan Sakra No.16
+-8.68138	116.46802	46	Beauty and barber	Larasati Beauty Store	Lengkok Bone Daye, Jl. Soekarno Hatta
+-8.68138	116.46977	7	Beauty and barber	Rara Bale Inges	SD 2, Jln
+-8.68177	116.46641	22	Government office	Pemakaman Pegondang Sakra	BANK RAKYAT INDONESIA, Jalan Soekarno Hatta 16
+-8.68180	116.46501	61	Beauty and barber	Vera salon	Jl. Soekarno Hatta
+-8.68180	116.46553	14	School	Institut Sunandoe	Jalan Soekarno Hatta 16
+-8.68180	116.46553	14	School	Pmr.Smpn1Sakra	Jalan Soekarno Hatta 16
+-8.68187	116.46545	45	Bank	Bank BRI Teras Pasar Pegondang	Jl. Soekarno Hatta
+-8.68189	116.46558	42	Other places	vanara store	Jalan Soekarno Hatta 12
+-8.68194	116.46590	18	Minimarket	Warung Kembar	JL. Umum Jl. Soekarno Hatta Blok J No. 64
+-8.68195	116.46565	9	Cafe	pasar pegondang sakre	Jl. Soekarno Hatta
+-8.68210	116.46589	26	School	Sdn 7 Sakra	Pegondang, Desa Sakra, Kecamatan Sakra
+-8.68220	116.46971	63	Other places	Alita Entertainment	Jl. Soekarno Hatta No.83671
+-8.68223	116.46922	15	Beach	SakRa Lombok Timur	Lombok Timur
+-8.68268	116.47124	14	Government office	Makam Batu Bangka	Lombok Timur
+-8.68282	116.46540	47	Restaurant	Sinari	Pasar Sakra Los Emper No. 34, JL Sakra - Kruak, RT 01, Sakra
+-8.68284	116.46375	32	Other places	Lapangan Umum Sakra	BANK RAKYAT INDONESIA, Jalan Soekarno Hatta 16
+-8.68294	116.47090	37	Shop	Sakre Arts	Jl. Jurusan Sakra No.18
+-8.68338	116.46204	7	Government office	Camat Sakra	Sakra
+-8.68339	116.46255	1	Hospital	Puskesmas Sakra	Jl. Soekarno Hatta
+-8.68347	116.46991	22	School	SDN 2 Sakra	Jl. Jurusan Sakra
+-8.68360	116.47361	42	Other places	Darul Abror NW Gunung Rajak	Desa Montong Beter
+-8.68379	116.42731	40	Other places	TGS AL-Hikmah	Gayut Desa Embung Raja Kec.Terara Kab.Lombok Timur
+-8.68417	116.43835	31	Travel	Bendungan Pandanduri	Suangi Sakra
+-8.68574	116.42186	24	Mosque	Masjid tanjung	Lombok Tengah
+-8.68663	116.49366	18	School	SDN 1 Montong Tangi	Dusun Montong Tangi Bat, Desa Montong Tangi
+-8.68666	116.40359	10	Shop	Restu Cell	dusun batu kembar
+-8.68673	116.42973	14	School	SD ISLAM Yanuro	Kelagak Bongkot
+-8.68701	116.49467	47	Restaurant	Srimah	Pasar Tangi Los 3 No. 33, JL Motong Tangilepak, RT 01, Moton
+-8.68717	116.49456	46	Restaurant	Ayuna	Pasar Tangi Los 2 No. 20, JL Montong Tangi Lepak, RT 01, Mon
+-8.68718	116.49456	69	Other places	Paris	Pasar Tangi Los 5 No. 18, JL Motong Tangilepak, RT 01, Moton
+-8.68740	116.45922	13	Cafe	Pawon Kenaot	Jalan Soekarno Hatta
+-8.68756	116.49487	6	School	Sd Negeri 2 Montong Tangi	Jalan jurusan Selong-Montong Tangi
+-8.68771	116.43616	17	School	Yayasan ponpes 'Aunul 'Ibaad NW Maji Pandan Duri	Raya pandan duri terara suwangi
+-8.68797	116.41666	4	Government office	Pemerintah Desa Jango	Jln Pendidikan No 1 Desa Jango Kecamatan Janapria
+-8.68803	116.41628	34	Other places	Yayasan Pendidikan dan Pengembangan Darul Ijtihad	Unnamed Road
+-8.68857	116.49010	35	Other places	SDN 1 Sakra Selatan	Luhun Desa Sakra Selatan
+-8.68863	116.47558	26	Government office	TPU Pengonong Bat	Lombok Timur
+-8.68864	116.49013	54	Car and motorbike	BBRT channel	Soekarno hatta salut sakra selatan
+-8.68879	116.45872	16	Mosque	Masjid Khurfatul Jannah	Kenaot Baru
+-8.68879	116.45879	23	Shop	Sinar Baru	Kenaot Baru
+-8.68884	116.47332	29	School	SDN 4 Sakra	Dusun Pengonong
+-8.68917	116.44999	63	Other places	Embung Penye	Lombok Timur
+-8.68948	116.48312	35	School	Pondok Pesantren Darul Abror	Jalan Sukorejo
+-8.68997	116.47474	7	School	Kampoeng Riyadhoh	Unnamed Road
+-8.69065	116.40284	16	Mosque	Masjid Dusun Lemokek Janapria	Lombok Tengah
+-8.69075	116.40358	67	Other places	SAP Elektro Jnever	Lombok Tengah
+-8.69089	116.45548	4	School	SMKN 1 Sakra	Jl. Soekarno Hatta
+-8.69093	116.45759	69	Other places	Yayayummy	Dasan Bagik Timur
+-8.69135	116.45757	30	Other places	MAN Insan Cendekia Lombok Timur	Jl. Soekarno Hatta
+-8.69136	116.41835	24	Government office	Kantor Desa Jango	jango
+-8.69143	116.45181	25	Other places	MI Jabal Hikmah	Jl. Soekarno Hatta
+-8.69152	116.45551	19	School	SMK Negeri 1 Sakra	Lombok Timur
+-8.69153	116.41811	3	Government office	Pemerintah Desa Jango	Jln Pendidikan No 1 Desa Jango Kecamatan Janapria
+-8.69220	116.40315	42	Other places	Lapangan Janapria, Loteng	Lombok Tengah
+-8.69250	116.43582	37	Other places	Gunung Suwangi	Lombok Timur
+-8.69251	116.41277	57	Other places	Embung Gerimat	Lombok Tengah
+-8.69260	116.44566	46	Health	Bidan Neneng	Lombok Timur
+-8.69284	116.45332	16	Restaurant	Penye Timuk	Jalan Terara Palung
+-8.69294	116.45535	53	Other places	Vivi Nadhira	Lombok Timur
+-8.69318	116.40254	6	School	SMA Negeri 1 Janapria	Jl. Raya Mont. Gamang No.KM 09
+-8.69399	116.44393	17	Mosque	Masjid Syiarul Islam Suangi	Lombok Timur
+-8.69407	116.40006	35	Other places	Polsek Janapria	Praya, Jl. Bypass Bandara Int. Lombok
+-8.69420	116.45433	21	Mosque	Masjid Liwa'udin Penye Timuk	Lombok Timur
+-8.69431	116.45491	43	Other places	Water Park Kali Palung	Desa
+-8.69447	116.42647	50	Other places	MTs Darut Taqwa NW Kenyalu	Jango, Jl. Raya Kenyalu
+-8.69456	116.46612	51	Other places	SDN 6 Sakra	Peroa Km 1, Sakra, 83671, Jl. Jurusan Pademare - Paokmotong
+-8.69465	116.41492	39	Other places	Desa Wisata Religi Jabal Rahmah Desa Jango Janapria	Desa Jango Kecamatan Janapria Kabupaten Lombok Tengah
+-8.69472	116.40137	77	ATM	Bank BRI CRM - BRI Unit Janapria	Jl. Sakura Raya
+-8.69477	116.40134	20	Bank	BRI Unit Janapria	Unnamed Road
+-8.69487	116.44299	51	Other places	Ps United	Jalan Soekarno Hatta, Lapangan Gora Sakra
+-8.69500	116.40583	54	Beauty and barber	Fathan Bale Rias	Lombok Tengah
+-8.69501	116.44222	38	Other places	Gunung Jarak	Lombok Timur
+-8.69507	116.48248	25	Beauty and barber	WBS Cosmetics	Sepit, Keruak, Kabupaten Lombok Timur, Nusa Tenggara Bar. 83
+-8.69534	116.40159	34	Mosque	Masjid Janapria	Lombok Tengah
+-8.69538	116.42588	14	Mosque	Masjid Kenyalu	Lombok Tengah
+-8.69540	116.41808	35	Restaurant	Warung Bile Bireng	Lombok Tengah
+-8.69547	116.40280	26	Restaurant	Warung Lesehan Barokah Jawa	Lombok Tengah
+-8.69552	116.42159	35	Mosque	Masjid Babussalam Tanak Kaken	Masjid Babussalam Tanak Kaken
+-8.69556	116.45604	2	Restaurant	KP Minimarket	Tanak Kaken, Desa
+-8.69556	116.45610	39	Other places	Kali Palung	Lombok Timur
+-8.69562	116.45603	38	Other places	Kp Mart Digital	Jln.Soekarno-Hatta,Palung Sakra
+-8.69576	116.42406	5	School	SDN Kenyalu	Jango,Kecamatan Janapria
+-8.69580	116.49471	42	Other places	Pondok Pesantren Irsyadul Mujahidin NW Teliah	Teliah, Desa Sakra Selatan Kec.Sakra Kab. Lombok Timur Nusa
+-8.69589	116.49561	29	Mosque	Masjid AS-SYAFI'I TELIAH	Lombok Timur
+-8.69594	116.40293	4	Shop	Alfa Cell	Jalan Raya
+-8.69618	116.41222	34	Other places	Mandalika Institute	Jalan Raya Ubung-Praya 1
+-8.69638	116.43305	52	Other places	Embung Jeropoto	Lombok Timur
+-8.69663	116.40400	8	Shop	Amaq Udin	Pasar Umum Batu Bungus Los 2, No. 15, JL. Raya Beleke, Janap
+-8.69680	116.40392	46	Shop	Hj. Husnul	Pasar Umum Batu Bungus, Los 5, No. 20, JL. Raya Beleke, Jana
+-8.69696	116.40362	35	Other places	Mandalika Institute	Jalan Raya Pasar Janapria 4
+-8.69700	116.45615	37	School	SMAN 1 Sakra	Jalan Soekarno Hatta, Sakra
+-8.69705	116.40384	27	Shop	Pegadaian Upc Janapria	Lombok Tengah
+-8.69712	116.40363	38	Restaurant	Marzuki	Pasar Batu Bungus Utara Los 1 No. 111, JL Ganti Montong Gama
+-8.69734	116.40369	17	Shop	Pasar Batu Bungus Janapria	Janapria
+-8.69735	116.45608	31	Other places	SMA Negeri 1 Sakra	Sakra
+-8.69778	116.48613	27	Restaurant	Lesehan Enges	Lombok Timur
+-8.69825	116.41721	24	Shop	UD.nirwana pemantek	Pemantek desa persiapan prako kecamatan janapria
+-8.69829	116.41273	27	Restaurant	PIZZA KING	Jln batu bungus janapria

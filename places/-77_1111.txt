@@ -1,0 +1,653 @@
+-7.60010	111.12366	38	Other places	Kebun Teh Kemuning	Kemuning Karanganyar
+-7.60015	111.11459	1	Shop	ALZ Oleh - oleh Kemuning	ALZ Oleh Oleh \nJl.Raya Kemuning - Ngargoyoso
+-7.60044	111.11736	30	Restaurant	Omah bubur mbok sular	Tanen
+-7.60045	111.11312	25	School	SMP Negeri 1 Ngargoyoso	Jl. Ngaroyoso-Kemuning
+-7.60053	111.12656	19	Restaurant	Segoro Ijo	Karanganyar
+-7.60071	111.11916	23	Minimarket	Anik Toko Kemuning	8f8d81a632d6d43
+-7.60083	111.11938	39	Other places	Anas Cell	C42F+CCQ, Jalan Kemuning, Kemuning, Kecamatan Ngargoyoso, Ka
+-7.60255	111.12001	6	Government office	Kantor Kepala Desa Kemuning	Jl. Raya Kemuning
+-7.60257	111.11993	7	Travel	Desa Kemuning	Jln.Raya Kemuning - Karangpandan Km 7 Desa Kemuning Ngargoyo
+-7.60259	111.12329	16	Hotel	Rumaket Family Homestay Kemuning	Kedungringin, RT.04/RW.02
+-7.60266	111.11983	30	Cafe	DOT Coffee	Jl. Raya Kemuning No.44
+-7.60269	111.11990	8	Cafe	Angkringan Kemuning	Jl. Raya Kemuning No.44
+-7.60271	111.11924	5	Mosque	Masjid Al Hikmah	Terminal Wisata, Jl. Raya Kemuning
+-7.60271	111.12657	14	Restaurant	Rica Rica Menthok Lek Man	jl.kemuning-paralayang .Ds.Kemuning
+-7.60281	111.12148	27	Restaurant	Java Resto	Kemuning
+-7.60285	111.12174	29	Hotel	Villa Dalem Surjo Kemuning	Surjo, kedungringin, RT.04/RW.02
+-7.60287	111.11700	22	Restaurant	Pasar Mbatok	Dusun Badan, RT.04/RW.05
+-7.60287	111.11989	3	Travel	Terminal Wisata Kemuning, Ngargoyoso, Jawa Tengah	Karanganyar
+-7.60305	111.12035	38	Place of worship	Pura Jonggol Shanti Loka	Jlono, Kemuning Ngargoyoso
+-7.60311	111.12157	36	Hotel	Homestay SAROJA	Kedungringin, RT.04/RW.02
+-7.60326	111.11684	14	Cafe	Kebon Kopi Kemuning	Kebon Kopi Kemuning, RT.03/RW.04, Dusun Badan, Kemuning
+-7.60351	111.11933	35	Bank	Bank BRI Unit Ngargoyoso	Dk. Badran
+-7.60357	111.11917	31	Hospital	Klinik Pratama Siwi Medika Utama	Karanganyar
+-7.60374	111.12422	21	Hotel	Villa Kirana Kemuning	kemuning, ngargoyoso karanganyar
+-7.60411	111.12444	21	Hotel	Villa Kemuning Bu Kondang	kemuning, ngargoyoso karanganyar
+-7.60433	111.12527	1	Restaurant	Medjora Cafe Kemuning	Jl. Raya Kemuning
+-7.60438	111.11904	36	Shop	Tb. Ip Sempulur	Karanganyar
+-7.60442	111.12304	31	Hotel	Omah kidul etnik villa	Jl.Paralayang Rt03, RW.02
+-7.60443	111.12568	19	Restaurant	Warung Makan Entok Lek Man	Karanganyar
+-7.60449	111.10613	42	Hotel	Penginapan Mitra Sejati	Munggur, Rt. 02/I, Girimulyo, Ngargoyoso, Area Sawah
+-7.60453	111.12309	17	Restaurant	Floren Florist	Jl. Karangpandan-Ngargoyoso
+-7.60455	111.10606	4	Cafe	Pringgitan CafeResto	Kemuning, Kec. Ngargoyoso, Kabupaten Karanganyar, Jawa Tenga
+-7.60472	111.10405	25	Mosque	Masjid Al Hikmah Ngrayung	Ngrayung, Sambirejo
+-7.60503	111.10564	31	Park	Bali Ndeso Leizure Park	Ngargoyoso
+-7.60521	111.14400	36	Other places	Segoro Gunung	Karanganyar
+-7.60531	111.11900	54	Other places	Majelis Nurul Hidayah	Jalan Pandan Lor 6
+-7.60537	111.11890	38	Other places	Puskesmas Ngargoyoso	Jl. Raya Kemuning Karangpandan
+-7.60564	111.12075	24	Restaurant	HIK Pak Bin	Unnamed Road
+-7.60581	111.11684	39	Mosque	Masjid Iktifar	Melikan, Ngargoyoso
+-7.60624	111.11749	15	Cafe	Ndoro Donker Tea House	Jl. Afdeling Kemuning No.18
+-7.60638	111.11752	30	Other places	Rumah Teh Ndoro Donker	Jalan Afdeling Kemuning 18
+-7.60641	111.11845	32	Shop	Oleh Oleh Kemuning Anugrah Otela	Sayoran, RT.001/RW.004
+-7.60644	111.12221	42	Other places	Pring Kuning, River Tubing, Sayoran Kemuning	Karanganyar
+-7.60680	111.11324	57	Travel	Gunung Cilik Adventure	Desa Sepranten, RT.01/RW.07
+-7.60693	111.12539	28	Government office	Kecamatan Ngargoyoso	Ngargoyoso
+-7.60704	111.11562	15	Sport	Wisata Rumah Pohon Banyu Anyep	Punthuksari Wonorejo Jatiyoso
+-7.60746	111.12570	8	Restaurant	Warung Kopilanteh	Ngledok RT02/05
+-7.60759	111.11315	41	Restaurant	Mina Aqiqah and Catering	Karanganyar
+-7.60778	111.11434	28	School	SMK Negeri Ngargoyoso Kampus 2	Karanganyar
+-7.60783	111.11555	3	Restaurant	Bale Branti, Kemuning	Jl. Karangpandan-Ngargoyoso
+-7.60804	111.11472	65	Other places	Air Amanah	Tanen, Kemuning, Ngargoyoso
+-7.60835	111.11433	35	Hotel	Wisma Moening	Jl. Karangpandan-Ngargoyoso
+-7.60843	111.11304	28	Other places	Mulazamah Mutiara Muslimah	Gadungan, Girimulyo, Ngargoyoso
+-7.60859	111.13596	8	Sport	bukit_paralayang_karanganyar	Sedonorejo,Rt/Rw 01/08 Segorogunung,Kecamatan Ngargoyoso
+-7.60863	111.13546	20	Park	Taman paralayang	Karanganyar
+-7.60865	111.11535	40	Other places	Kampung Gadungan	gadungan Rt 04/13, gadungan, girimulyo
+-7.60879	111.11379	8	Restaurant	Kedai Watu Wangi	Jl. Karangpandan-Ngargoyoso
+-7.60883	111.11238	59	Other places	KUA Kecamatan Ngargoyoso	Girimulyo, Gadungan, Ngargoyoso
+-7.60940	111.11502	47	Restaurant	Hobi Cupang Karanganyar	Jl. Gadungan RT002 No.013
+-7.60992	111.19848	38	Other places	Gunung Selopundutan	Jawa
+-7.61026	111.11468	29	Shop	Rubi Cell	Jl. Karangpandan-Ngargoyoso, Selourik, Girimulyo, Kec. Ngarg
+-7.61042	111.11469	14	Cafe	Soewatu Cafe & Resto	ngargoyoso
+-7.61047	111.11559	14	Restaurant	Bale Botram	gadungan rt 01 rw 13
+-7.61203	111.13003	41	Hotel	kemuninghill	Jl. Kepuh
+-7.61210	111.11565	23	Restaurant	RM Nova Kemuning	Segondang Kemuning
+-7.61230	111.13070	55	Other places	Bumi Perkemahan Segorogunung	Karanganyar
+-7.61286	111.11675	20	Restaurant	Padas Ombo	Karanganyar
+-7.61330	111.18410	54	Other places	Smkn Jenawi	JL RAYA BALONG- SRAGEN KM 3,5 JENAWI
+-7.61343	111.19758	56	Other places	Sabana Gupakan Menjangan	Jawa
+-7.61391	111.11678	44	Other places	Kemuning, Ngargoyoso	Karanganyar
+-7.61596	111.11771	42	Hotel	Omah Gus Suro Lawu	Jl. Karangpandan-Ngargoyoso
+-7.61662	111.10215	9	Restaurant	Bakmi Jowo and Ayam Goreng	Jl. Raya Kemuning No.Km 2
+-7.61687	111.12108	14	Restaurant	Agrowisata Omah Jambu	Segondang, Girimulyo, Ngargoyoso, Karanganyar
+-7.61760	111.10330	67	Car and motorbike	XS Sticker	Jl. Karangpandan-Kemuning Km4 Drojo, RT.01/RW.11A
+-7.61845	111.10582	41	Other places	MBOLAPALA outdoor	Drojo.puntukrejo.ngargoyoso
+-7.61856	111.10605	35	Mosque	Drojo Puntukrejo	Karanganyar
+-7.61903	111.13133	62	Other places	Sri Mondol's house	Garjo Dsn Jl. Munggur Raya, RT.01/RW.01
+-7.61947	111.11716	34	Restaurant	Rumah Makan Bu Ary	Seledok rt 03/08
+-7.61950	111.13128	14	Mosque	Masjid LDII Baitul Mustaqim	Munggur, Girimulyo
+-7.61966	111.11880	6	Restaurant	Mba Ary Ayam & Bebek Goreng Kremes	Seledok Jl. Karangpandan-Ngargoyoso
+-7.62014	111.10957	3	Mosque	Masjid Syaikh Jabir	Jl. Karangpandan-Ngargoyoso No.Km.5
+-7.62028	111.11286	15	School	Universitas Kusuma Husada Surakarta	Karanganyar
+-7.62031	111.12048	39	Other places	Gubuk'E Mas Dhana	Griyo Pinggir Mergi
+-7.62040	111.12047	14	Restaurant	Kios Buah Mbak Puja	Seledok Rt.03/08 Girimulyo,Ngargoyoso,Karanganyar
+-7.62043	111.11129	14	Restaurant	Sate Kambing Berkah	Ngranten
+-7.62052	111.11104	8	Sport	The Lawu fresh	Jalan Karang Pandan-Ngargoyoso 15
+-7.62054	111.11292	24	Restaurant	Mbak Ning Lesehan	Jl. Karangpandan-Ngargoyoso No.KM.5
+-7.62066	111.11163	29	Restaurant	Bali Ndeso	Jl. Raya Kemuning
+-7.62091	111.13114	6	Hotel	Penginapan Kartikasari Parangijo	Jl. Munggur Raya
+-7.62091	111.13779	62	Other places	Saestu lemon	Karanganyar
+-7.62098	111.13268	49	Other places	Air Terjun Parang Ijo	Jl. Munggur Raya
+-7.62102	111.11147	40	Other places	Balai Desa Berjo, Ngargoyoso, Karanganyar	Karanganyar
+-7.62129	111.13280	45	Other places	Kolam Renang Parang Ijo	Jl. Munggur Raya
+-7.62132	111.13181	36	Park	Tourism Village Parang Ijo	Jalan Karang Pandan-Ngargoyoso Keprabon Karangpandan Karanga
+-7.62161	111.13004	15	Restaurant	Taman Saraswati	Gadungan, Girimulyo, Ngargoyoso
+-7.62161	111.13004	38	Other places	Gunung Cilik Tea Garden	Gadungan,Girimulyo,Ngargoyoso
+-7.62161	111.13004	4	Restaurant	Blowing Resto & Outbound	Jl.karangpandan-kemuning,Gentungan , Km6, Girimulyo, Ngargoy
+-7.62161	111.13004	40	Other places	Lembaga Pendidikan Qolbun Salim	Ngejring, Girimulyo
+-7.62161	111.13004	7	Sport	Senatah Tubing	94Q8+R2 Girimulyo, Kabupaten Karanganyar, Jawa Tengah
+-7.62232	111.12295	8	Hotel	Pondok Wisata Citra Indah	Jl. Candi Sukuh
+-7.62242	111.12306	12	Hotel	SPOT ON 91850 Hotel Citra Indah	Jl. Candi Sukuh, Tlogo, Girimulyo, Kec. Ngargoyoso, Kabupate
+-7.62264	111.14880	33	Other places	Kampung Gunung Kra	berjo
+-7.62269	111.10379	54	Other places	Kampung Karet	Karanganyar
+-7.62291	111.10376	22	Park	Kampoeng Karet Agrowisata	Karanganyar
+-7.62305	111.14776	59	Other places	tepi langit	gero berjo
+-7.62325	111.13650	18	Park	Taman Hutan Rakyat	Karanganyar
+-7.62332	111.10219	10	Restaurant	Rabbit Castle	Gelang, RT.03/RW.08
+-7.62363	111.12653	39	Travel	Kebun Teh Kemuning	Jalan Raya Kemuning - Ngargoyoso
+-7.62394	111.10029	39	Other places	KPC Ngargoyoso	Ngargoyoso
+-7.62500	111.19167	47	Other places	Gunung Lawu	Perbatasan Jawa Tengah - Jawa Timur
+-7.62508	111.10622	12	Restaurant	Tanka Steak and Resto	Jl. H. Trubus
+-7.62542	111.12741	5	Hotel	Pondok Wisata Sri Widodo	Jl. Candi Sukuh
+-7.62548	111.13176	16	Place of worship	Candi Sukuh	Jalan Desa Berjo, Kecamatan Ngargoyoso
+-7.62549	111.12612	42	Other places	Pabongan Orchid	Karanganyar
+-7.62715	111.13064	37	Other places	Tahura Mangkunagoro I di Karanganyar	Sukuh Berjo Ngargoyoso
+-7.62732	111.13129	24	Place of worship	Sukuh Temple	Jl. Candi Sukuh
+-7.62767	111.11784	4	Shop	KPC Nursery	tagung, Jl. Jumog, RT./1/RW./2
+-7.62772	111.11748	52	Other places	Lapangan Desa Berjo	Karanganyar
+-7.62777	111.10604	38	Hotel	Penginapan Fadhilah	Jl. Mbah Sontani
+-7.62833	111.11292	37	Government office	Tan Brojol	mbrojol, Ds. Karang, Kec. Karangpandan
+-7.62836	111.12876	2	Hotel	Sukuh Cottage	Sukuh Cottage, Gondangrejo, Berjo, Ngargoyoso
+-7.62839	111.10966	33	Shop	UD Rohman	Karanganyar
+-7.62865	111.10933	32	Restaurant	Warung Ndeso	Kemuning Karanganyar Jawa Tengah
+-7.62874	111.11902	38	Other places	Air Terjun Jumog Karanganyar	Berjo, Ngargoyoso
+-7.62887	111.11966	31	Other places	Kampung Keceh Umbul Sejurang	Barat air terjun jumog, Tangung RT/01/RW02
+-7.62920	111.13040	30	Hotel	New Citra Alam Sukuh	Karanganyar
+-7.62923	111.10678	3	Restaurant	Sendang Ndalem Seniyor	Jl. Pawiro Sutar
+-7.62991	111.10392	54	Other places	Omah Ngelo	ngelo rt02/rw08
+-7.63001	111.13292	3	Park	Tenggir Park	Karanganyar
+-7.63057	111.10587	49	Other places	Agrowisata	Telap, Karang, Kec. Karangpandan, Kabupaten Karanganyar, Jaw
+-7.63084	111.12523	39	Other places	Air Terjun Jumog Karanganyar	Berjo, Ngargoyoso
+-7.63097	111.12627	11	Sport	Jumog waterfall	Karanganyar
+-7.63108	111.10622	9	Hotel	Lembah Manah Mataram	Jalan Karang, Puntukrejo
+-7.63181	111.10622	14	Hotel	Amanah Outbond Karang Pandan	Jl. Srandon
+-7.63183	111.10619	54	Travel	Amanah Agrotourism	Jl. Raya Solo - Tawangmangu KM. 34, 3, RT. 01/03
+-7.63184	111.10625	31	Restaurant	Amanah Farm	JL. KEC Karangpandan , Gerdu , Karangpandan , Karanganyar
+-7.63188	111.10616	61	Other places	Amanah Resto & OutBound	Karanganyar
+-7.63228	111.10600	17	Sport	Agrowisata &outbound Amanah Tawangmangu	Karanganyar
+-7.63317	111.12759	9	Hotel	Ipienk Resort Tawang Mangu	Gandu Berjo Ngargoyoso
+-7.63349	111.11207	9	Restaurant	Rindu alam resto	Jalan Lawu Tawangmangu
+-7.63402	111.13286	39	Other places	Sekertariat Gentapala	Tambak rt 04 / 12
+-7.63408	111.13275	24	Hotel	Basecamp Lawu	Karanganyar
+-7.63441	111.10912	26	Restaurant	Rumah Makan Indah	Jalan Raya Solo-Tawangmangu 222
+-7.63454	111.10586	15	Restaurant	Warung Blangkon Nasi Goreng	Taji
+-7.63455	111.13397	24	Mosque	Masjid Tambak Berjo Ngargoyoso Karanganyar	Karanganyar
+-7.63498	111.10493	14	Restaurant	Ayam Tim Mbok Iyem	RT.01/RW.02
+-7.63518	111.10514	31	Church	GBIS Sentosa Karang	Karanganyar
+-7.63518	111.10514	31	Church	Gereja Bethel Indonesia Sentosa	Karanganyar
+-7.63541	111.10062	33	Restaurant	Roti Lawu	Karanganyar
+-7.63544	111.10073	12	Shop	Kirana Brandedkidswear	Pakel Rt 02/rw02 Gerdu (Depan EL-BETEL)
+-7.63566	111.11017	48	Other places	Wisma INRI Tawangmangu	Tawangmangu
+-7.63595	111.10229	14	Restaurant	Domba Lawu	Jl Solo Raya - Tawangmangu
+-7.63600	111.12878	46	Hotel	Puntuk rejo	puntuk puntukrejo ngargoyoso karanganyar jawa tenggah
+-7.63623	111.10136	14	Restaurant	Kebun Hanoman	ds Gerdu Ngemplak Karangpandan
+-7.63677	111.10262	26	Other places	Ma'had IsyKarima	Jl. Solo-Tawangmangu Pakel, Gerdu, Karangpandan
+-7.63684	111.10173	24	Restaurant	Dzakya Air Mineral	Karanganyar
+-7.63694	111.10446	33	Beauty and barber	Henny Salon	Jl. Srandon
+-7.63702	111.10455	1	Gas station	Karang Karanganyar	Karanganyar
+-7.63704	111.19480	36	Other places	Cemoro Sewu	Jalan Raya Sarangan
+-7.63708	111.10137	32	Other places	PT. Dzakya Tirta Utama	Jalan Raya Lawu KM/34
+-7.63718	111.10001	4	Restaurant	Resto Sawah	Jl. Pakel, RT.02/RW.02
+-7.63724	111.11941	14	Cafe	Tepi Langit Coffee And Eatery	Gero, Berjo
+-7.63727	111.10253	42	Other places	Rumah Belajar - StarSea Tawangmangu	Jalan Raya Lawu 2
+-7.63747	111.10204	1	School	STIQ Isy Karima	Jalan Raya Lawu 25
+-7.63761	111.10566	4	Cafe	Dandang Gulo Cafe & Resto	Jalan Pampung,Karang,Karangpandan
+-7.63772	111.10035	2	School	Kampung Wisata Bahasa	Jl. Pakel
+-7.63784	111.10316	0	Hotel	Jawa Dwipa Heritage Resort and Convention	Jl. Raya Solo - Tawangmangu No.KM. 34
+-7.63785	111.10323	27	Restaurant	Rumah Makan Citras	Jalan Raya Lawu 25
+-7.63806	111.10443	39	Other places	Kali Seklitik	Karanganyar
+-7.63839	111.10413	38	Restaurant	Lawu Bakery	Karanganyar
+-7.63860	111.11574	67	Other places	Creator bisnis	Gero karang kec karangpandan kab karanganyar
+-7.63861	111.12885	6	School	Ma'had Tahfizhul Quran Al Karim	Karanganyar
+-7.63864	111.10257	5	Hospital	KSG Indonesia	Jalan Lawu Tawangmangu
+-7.63945	111.13125	62	Other places	Sendang Lawu	Karanganyar
+-7.63987	111.13078	32	Travel	Tlaga Madirga	Karanganyar
+-7.64033	111.13042	32	Travel	Tlaga Madirga	Karanganyar
+-7.64039	111.12929	27	Cafe	Mbok 6 Coffee	Karanganyar
+-7.64084	111.10451	15	Sport	Mongkrang view sakura lawu	Tawangmangu
+-7.64084	111.10451	2	Restaurant	Rumah Atsiri Indonesia	Jl. Watusambang, Plumbon, Tawangmangu, Karanganyar
+-7.64084	111.10451	20	Cafe	Rahma Coffee & Resto	Karanganyar
+-7.64084	111.10451	28	Hotel	Villa Roemah Iboek	Tawangmangu
+-7.64084	111.10451	31	Other places	Ma'had Minhajus Salaf Tawangmangu	jln. ngledok sari, mogol Tawangmangu
+-7.64084	111.10451	31	Travel	Kopinan	Jalan Lawu 23
+-7.64084	111.10451	44	Other places	Sekarjinggo_camp	jl.raya kramat,kalisoro,Tawangmangu57792
+-7.64084	111.10451	47	Travel	Pringgondani	tawanggmanggu kaanganyar
+-7.64084	111.10451	5	Restaurant	Wahyu Mongkrang Tawangmangu	Tlogodringo, Gondosuli, Tawangmangu
+-7.64084	111.10451	52	Beauty and barber	Beauty Airin salon	timur BPR tawangmangu
+-7.64084	111.10451	61	Travel	Explore Tawangmangu	tawangmangu
+-7.64084	111.10451	7	School	Pondok Pesantren Darul Falah	Jln. Matesih - Tawangmangu KM.2, Margosanten Sepanjang Tawan
+-7.64084	111.10451	7	School	SDIT Taruna Robbani	Jalan Raya Lawu 2
+-7.64223	111.11571	65	Other places	E-Lead International Boarding School	Pampung, Plumbon, Kec. Tawangmangu, Kabupaten Karanganyar, J
+-7.64290	111.10387	47	Other places	Jangkar Hijau Farm	Jl. Doyosari
+-7.64311	111.10417	28	Travel	Jeep Wisata Tawangmangu	Tawangmangu 24
+-7.64311	111.10417	34	Other places	Tawangmangu Islamic Center	Jalan Raya Lawu 12
+-7.64472	111.12361	37	Other places	Gunung Purung	Karanganyar
+-7.64472	111.12861	40	Other places	Kali Tengah (periodiskt vattendrag i Indonesien, Jawa Tengah, lat -7,6	Karanganyar
+-7.64833	111.10254	25	Mosque	Masjid Al Hikmah	Watusambung, Plumbon
+-7.64926	111.10501	3	Cafe	Kedai Kopin	Jl. Lawu
+-7.64957	111.11211	52	Other places	Wonosetro	Nuton, Jl. Nuton
+-7.65038	111.15811	53	Other places	Pertapaan Pringgondani	Gunung Lawu
+-7.65049	111.10602	40	Other places	Utama Alumunium Kaca	Jl. Karanganyar - Matesih, Mayoretno, Matesih, Kec. Matesih
+-7.65060	111.10602	31	Restaurant	Sate Kelinci Sidodadi	Jl. Karangpandan-Tawangmangu
+-7.65099	111.10424	50	Other places	Stadion Mini Desa Plumbon	Jl. Watusambang
+-7.65139	111.11526	37	Other places	Bukit Grogol	Karanganyar
+-7.65277	111.11806	37	Other places	Bukit Kuncer	Karanganyar
+-7.65399	111.10441	8	Shop	Gloaming store	Jln. Tawangmangu-Matesih Km4, Rt4 Rw5 Karanglo Tawangmangu
+-7.65477	111.10155	2	Attraction	Museum Rumah Atsiri (Essence Oil Museum)	Watusambang (Kawasan Wisata Tawangmangu)
+-7.65481	111.10126	14	Hotel	Atsiri Glamping	Jl. Watusambang, Watusambang
+-7.65496	111.10342	25	Sport	Stadion Mini Plumbon	Jl. Watusambang
+-7.65556	111.10832	36	Other places	Bukit Setengger	Karanganyar
+-7.65611	111.11610	36	Other places	Bukit Penang	Karanganyar
+-7.65703	111.11193	35	Other places	Atsiri Jawa	Jl. Raya Solo - Tawangmangu
+-7.65722	111.12361	37	Other places	Bukit Sumberbatok	Karanganyar
+-7.65741	111.11012	27	Hotel	Villa Tebar Salam	Karanganyar
+-7.65835	111.12701	41	Other places	Kali Blumbang	Karanganyar
+-7.65845	111.11829	14	Shop	Twgames27	sodong tengklik Tawangmangu Karanganyar Jawa Tengah
+-7.65856	111.14678	22	Hotel	Villa Bougenville	Karanganyar
+-7.65883	111.14240	17	Hotel	Villa Kusuma Tawangmangu	Jl. Pancot Lor
+-7.65890	111.14544	17	Park	Wonderpark	Jalan Anggur Raya 173
+-7.65905	111.11575	20	Mosque	Masjid Luhur LDII Somokado	RT.o2/RW.4
+-7.65905	111.15549	42	Other places	Puncak pringgodani	Karanganyar
+-7.65917	111.18750	40	Other places	Kali Banlono	Magetan
+-7.65919	111.14174	27	Pharmacy	Apotek Jaten	Jalan Raya Solo Tawang Mangu KM 8.1
+-7.65928	111.14772	23	Hotel	Villa Bunda Hana	Karanganyar
+-7.65940	111.14486	11	Park	Camping Tawangmangu Resort	Karanganyar
+-7.65946	111.14694	45	Other places	Vila Sritex	Karanganyar
+-7.65957	111.11646	58	Other places	Adzra Hydro	Karanganyar
+-7.65960	111.14687	17	Hotel	Villa Sandang	Karanganyar
+-7.65980	111.14365	6	School	Pondok Pesantren Darul Falah	Jalan Tawangmangu-Matesih 8
+-7.66004	111.14535	18	Hotel	Tawangmangu Resort	Karanganyar
+-7.66014	111.11244	29	Restaurant	Jejamon Resto	Jl. Lawu, RT.1/RW.2
+-7.66016	111.15894	23	Sport	Lapangan Olahraga Blumbang	Karanganyar
+-7.66031	111.16022	14	Hotel	Hayya Glamping	Area Hutan Lindung
+-7.66040	111.11318	16	Hotel	Villa Bisri Tawangmangu	Jalan Lawu
+-7.66042	111.15588	36	Restaurant	Aura Snack	Unnamed Road
+-7.66100	111.15092	24	Hotel	Awun Awun Villa	Jl. Tawangmangu-Palaosan
+-7.66104	111.10526	58	Car and motorbike	Jok Mobil Tawangmangu	Jl. Krangean
+-7.66104	111.15585	42	Mosque	Masjid Istiqomah	Blumbang, Tawangmangu, Blumbang
+-7.66119	111.15888	13	Hotel	Villa Amira Syariah Tawangmangu	Near
+-7.66123	111.13407	11	Hotel	Pondok Sari 1 Tawangmangu	Karanganyar
+-7.66124	111.12388	52	Other places	Omega Room	River Hill Tawangmangu
+-7.66125	111.12450	25	Park	Taman Outbond River Hill	Karanganyar
+-7.66128	111.15145	32	Hotel	Wisma Sakti	Jl. Kalisoro
+-7.66128	111.15169	45	School	Yayasan Amal Mulya	JL. Kali Soro, RT.05/RW.02
+-7.66132	111.15373	29	Mosque	Masjid Khamiyatul Mustajabah	Jalan Raya Matesih
+-7.66137	111.12423	1	Hotel	River Hill Tawangmangu	Jalan Grojogan Sewu 2
+-7.66138	111.12612	27	Hotel	Villa Cemara	Karanganyar
+-7.66138	111.18439	8	Cafe	2020mdpl Highest Cafe	Jl. Tawangmangu-Plaosan
+-7.66139	111.11555	14	Restaurant	Sate Kambing Pak Pur Cabang T	Krangean, Nglebak
+-7.66146	111.15214	31	Travel	Tawangmangu - Karanganyar	Jalan Lawu Tawangmangu
+-7.66148	111.14629	3	Hotel	Omah Sekipan	Jalan Sekipan, Kramat, Kalisoro, Tawangmangu
+-7.66148	111.14629	8	Hotel	Villa Tentrem Tawangmangu	Jetis Kalisoro RT.02 RW.01 Tawangmangu
+-7.66149	111.12543	15	Restaurant	pineresto_tawangmangu	Karanganyar
+-7.66153	111.12863	35	Other places	Air Terjun Grojogan Sewu	Jl. Grojogan Sewu
+-7.66153	111.14615	25	Hotel	Harjuna Wisma	Jalan Raya Lawu
+-7.66156	111.10895	27	Other places	Klinik Medistra	Jl. Krangean
+-7.66167	111.15249	33	Other places	Grojogan Sewu - Tawangmangu	Jalan Lawu Tawangmangu
+-7.66169	111.14601	35	Restaurant	Rumah Makan Bu Mul	Karanganyar
+-7.66184	111.15388	45	Health	Madu Nahlabee - 100% Murni Bergaransi Full Nektar Bunga	Desa Blumbang
+-7.66189	111.12833	17	Hotel	Villa Kemuning	Karanganyar
+-7.66193	111.10547	31	Cafe	Negeri Antah Berantah	dunia fana
+-7.66196	111.11532	33	Restaurant	Roti Maulanajaya	Karanganyar
+-7.66197	111.15434	6	Restaurant	Watu Sewu Tawangmangu	Jalan Lawu Tawangmangu
+-7.66200	111.13358	8	School	STT Tawangmangu	Karanganyar
+-7.66204	111.12767	19	Hotel	Villa Pondok Wisata Ratna Mulya	Beji, Jl. Grojogan Sewu, RT.002/RW.008
+-7.66205	111.13342	32	Other places	Ikbptawangmangu	Kalisoro - Tawangmangu Jawa Tengah, Indonesia
+-7.66205	111.13387	4	School	Sekolah Tinggi Teologi Tawangmangu	Karanganyar
+-7.66209	111.14724	15	Restaurant	Blumbang Resto	Karanganyar
+-7.66214	111.14835	4	Restaurant	LEGENDER Eatery & Coffee	Jl. Tembus Alternatif
+-7.66219	111.13023	19	Hotel	Villa Indra Sari	Karanganyar
+-7.66220	111.14572	9	Government office	Kecamatan Tawangmangu	Jalan Lawu Tawangmangu
+-7.66223	111.15051	40	Other places	Bumi Lawu Resto	Jl. Tembus Alternatif, Ombang- Ombang, Blumbang, Kec. Tawang
+-7.66225	111.11781	11	Restaurant	Rm kanjeng mami tawangmangu	Karanganyar
+-7.66227	111.12764	27	Hotel	Villa Bima baru Tawangmangu	Jl. Grojogan Sewu
+-7.66227	111.13587	32	Hotel	Villa Wahyu Kinasih	Jl. Mbah Panjang Kalisoro
+-7.66229	111.13916	28	Hotel	Villa Rumah Nenek	Jl. Mbah Panjang Kalisoro
+-7.66229	111.14581	16	Mosque	Mushola An-Nur Tawangmangu	Jalan Solo- Tawangmangu
+-7.66233	111.13892	14	Hotel	Villa Minna Tawangmangu	Jl. Mawar Jambe No.97
+-7.66235	111.14584	9	Government office	Kantor Sekretariat PPK Tawangmangu	Kantor, Lantai, RW.2
+-7.66235	111.18674	24	Park	Taman Sakura Sakral	Gondosuli
+-7.66236	111.12737	31	Hotel	Pondok Wisata Mawar Bodas	Beji, Jl. Grojogan Sewu, RT.02/RW.8
+-7.66238	111.12363	32	Restaurant	Warung Makan. BU PRAPTI	Karanganyar
+-7.66239	111.12578	7	Hotel	Hotel Pringgosari Tawangmangu	Karanganyar
+-7.66243	111.13480	5	Hotel	Hotel & Restoran PONDOK SARI 2 Tawangmangu	Tawangmangu
+-7.66244	111.13000	10	Hotel	Hotel Wahyu Sari A	Jalan Grojogan Sewu 7, RT. 03/ RW. 08
+-7.66244	111.15058	29	Restaurant	Banyu Mili Resto & Cafe	Jl. Tembus Alternatif
+-7.66246	111.13426	26	Hotel	Rumah Makan dan Hotel Bangun Trisno	Jl. Balaikambang
+-7.66251	111.11472	39	Other places	Handayani Sewing Machine	Krangean ( Depan Balai Desa ) Nglebak Tawangmangu
+-7.66255	111.11343	5	School	SMP Penda Tawangmangu	Jalan Desa Ngelebak
+-7.66258	111.14713	14	Restaurant	Latar Lawu Eatery And Coffee	Jalan Tembus Tawangmangu
+-7.66261	111.12408	33	Hotel	Wisma Bhayangkara	Karanganyar
+-7.66261	111.13592	28	Hotel	Villa Bonita	Jl. Kalisoro No.02, RW.04
+-7.66262	111.14275	16	Hotel	Villa Tawangmangu Official	Jalan Lawu Tawangmangu 2
+-7.66264	111.18841	9	Restaurant	The Nikmat Cafe & Resto	jalan tembus tawangmangu-magetan
+-7.66271	111.13398	7	Park	Taman Balai Kambang	Unnamed Road
+-7.66272	111.14594	1	Restaurant	Sate Lawu	Jl Baru No.2
+-7.66276	111.11298	29	Sport	Lapangan nglebak	Karanganyar
+-7.66276	111.12925	3	Hotel	Pondok Wisata Novita Sari	Jl. Grojogan Sewu gang jambu 4, Beji No.rt 03/08
+-7.66276	111.14780	32	Restaurant	Warung Makan Buk Beni	jalan tembus tawangamngu sarangan
+-7.66278	111.11490	0	Rest area	Rest Area	Jalan Raya Lawu
+-7.66278	111.11496	47	Beauty and barber	Jongkatan Klimis Barbehome	Karanganyar
+-7.66280	111.13038	15	Restaurant	Cleguk Steak & Shake	Jl. Grojogan Sewu
+-7.66281	111.13324	71	Other places	Wartel Koperasi Pringgondani	Jalan Taman, Kalisoro
+-7.66283	111.15133	4	Cafe	La Mexicana	jl. tembus alternatif, ombang ombang, sarangan, tawangmangu
+-7.66283	111.15133	41	Other places	The Nikmat cafe & resto	Jln. Alternatif, Dawuhan, Blumbang, Karanganyar Regency, Cen
+-7.66283	111.15254	14	Cafe	Cold ‘N Brew Tawangmangu	Jalan Tembus Alternatif Dawuhan, Kel. Blumbang, Kec. Tawangm
+-7.66283	111.15308	3	Restaurant	Watu Ondo Resto and Coffee	Jl. Tembus Alternatif
+-7.66285	111.13607	5	Hotel	Villa Monalisa	Jl. Mbah Panjang Kalisoro
+-7.66287	111.13218	44	Travel	Daerah Wisata Tawangmangu	Tawangmangu
+-7.66288	111.13300	5	Park	Taman Balekambang	Jalan Raya Tawangmangu, Kalisoro, Tawangmangu, Solo
+-7.66290	111.13393	8	Shop	Toko Mbangun Tresno	Jl. Balaikambang
+-7.66290	111.15977	21	Mosque	Masjid Al Walidain	Karanganyar
+-7.66291	111.13039	31	Hotel	Hotel Mandaulin	Karanganyar
+-7.66291	111.15224	21	Restaurant	Bakso and Angkringan Mbok Jamiyem Khas Wonogiri	jl tembus cemoro sewu sarangan
+-7.66293	111.13420	0	Hotel	Facade Hotel Tawangmangu	Jl. Balaikambang
+-7.66295	111.11736	6	Church	Gereja GKAI Lembah Pujian	Krangean Rt 03/ 02
+-7.66298	111.11969	14	Restaurant	Soto Kare Bu Surati Khas Tawangmangu	Jalan Pringgosari Tawangmangu
+-7.66298	111.13182	16	Hotel	Pondok Indah Resort & Garden	Jalan Lawu Tawangmangu 22
+-7.66298	111.13707	35	Restaurant	Rumah Makan JAKARTA	Jalan Raya Tawangmangu, Kalisoro, Tawangmangu, Kabupaten Kar
+-7.66299	111.14610	6	Restaurant	Kedai Rahma	Jl. Tembus Alternatif
+-7.66299	111.18817	21	Church	Bancolono	Karanganyar
+-7.66301	111.13377	14	Hotel	Villa Sekipan Tawangmangu	keramat,bukit sekipan,,tawangmangu,jawa tengah
+-7.66301	111.13377	8	Hotel	Red Chilies Hill Hotel	Jl. Sekipan, Kramat, Kalisoro, Kec. Tawangmangu, Kabupaten K
+-7.66303	111.12838	8	Hotel	Penginapan Rama Sinta 2	Unnamed Road
+-7.66303	111.13903	25	Other places	Pondok asri tawangmangu	Jl. Raya Lawu
+-7.66303	111.15983	20	School	Ma'had Aly Salman Al-Farisi - MUFID	Karanganyar
+-7.66306	111.13246	38	Shop	Javenir	Balekambang
+-7.66312	111.12040	33	Hotel	Wisma Teguh	Jl. Pringgosari
+-7.66314	111.13438	30	Other places	Laboratorium Terpadu B2P2TOOT	Jalan Raya Lawu 11
+-7.66314	111.13634	22	Church	Gereja GBIS Kristus Gembala Tawangmangu	Karanganyar
+-7.66315	111.13276	36	Restaurant	Warung Sate Kelinci Asli Ngadiono	Jl. Lawu
+-7.66315	111.13279	3	Park	New Balekambang Tawangmangu	Jalan Raya Lawu Kalisoro, Tawangmangu
+-7.66315	111.13376	14	Cafe	Sakaw Coffee & Chocolate	JL. Lawu
+-7.66315	111.13698	37	Hotel	Villa Bugis	Karanganyar
+-7.66316	111.13836	39	Other places	W.m sate lesehan mbak tum	Jln tembus km 9 Bulakrejo Gondosuli Tawangmangu sarangan
+-7.66320	111.12965	14	Hotel	Ratna Mulya 3	BEJI RT 03 RW 08 TAWANGMANGU
+-7.66320	111.13367	1	Hotel	Javenir Home Hotel & Resto	Jl. Balekambang
+-7.66322	111.12333	14	Restaurant	Pine Resto And Cafe	Jl. Grojogan Sewu Pintu II
+-7.66328	111.12313	59	Other places	Rumah Atsiri Shop	Jl. Watusambang
+-7.66328	111.13301	26	Restaurant	Sop iga Bu ugiek	Tawangmangu
+-7.66330	111.12765	33	Hotel	Villa Alamanda	Karanganyar
+-7.66330	111.12888	22	Hotel	Wisma Giri Mulyo	Jl. Grojogan Sewu
+-7.66334	111.13194	5	Hotel	Hotel Indah Palace Tawangmangu	Jl. Lawu No.22
+-7.66335	111.13298	0	Hotel	Komajaya Komaratih Hotel	Jl. Lawu Kav. 150-151 Tawangmangu
+-7.66337	111.12329	0	Hotel	Nava Hotel Tawangmangu	Jl. Grojogan sewu Pintu II Ngunut Lor, RT.4/RW.6
+-7.66337	111.14021	50	Travel	CJ Travel	Jl. Deplat Kalisoro Tawangmangu,Karanganyar
+-7.66338	111.12972	12	Hotel	OYO 92759 Penginapan Piji Kembar	Twangmangu, Karanganyar, Jawa Tengah, Jawa, Indonesia, Karan
+-7.66339	111.13200	44	Hotel	Maliyawan Hotel	Jalan Raya Lawu, Tawangmangu
+-7.66339	111.16026	28	School	Pesantren Salman Alfarisi 2	Karanganyar
+-7.66339	111.18788	35	Restaurant	Warung Makan Mbah Man Cemoŕo Kandang	Jalan Raya Matesih
+-7.66340	111.13233	7	Restaurant	Warung Barokah	Jalan Raya
+-7.66341	111.13847	39	Other places	RM Bu UGIE	plaosan,tawangmangu,jawa tengah
+-7.66341	111.14052	13	Hotel	RedDoorz Hotel Tejomoyo Near Bukit Sekipan Tawangmangu	JL Kalisoro, RT 02 RW 03
+-7.66345	111.14027	2	Restaurant	Sup Buntut Bu Ugi Tawangmangu	Jalan Lawu Tawangmangu
+-7.66346	111.13576	5	Hotel	Hotel Muncul Sari Near Bukit Sekipan Tawangmangu RedPartner	Jalan Lawu No.87, Kel.Kalisoro, Kec.Tawangmangu
+-7.66347	111.14322	25	Other places	Allura Azana Resort	Karanganyar
+-7.66349	111.14047	15	Hotel	Hotel Tejomoyo Tawang Manggu	Jl Raya Lawu
+-7.66349	111.18642	38	Other places	Cemoro Kandang	Magetan
+-7.66352	111.11575	7	Restaurant	Rumah Makan Ayam Tim Barokah	Jl. Lawu
+-7.66352	111.13589	14	Shop	Griya Cellular	Jalan Lawu Tawangmangu Magetan
+-7.66353	111.13053	27	Hotel	Wisma Indah Palace	RT.Beji Rt004/RW./008
+-7.66354	111.12952	45	Restaurant	Lintanglawu.heritage	Jl. Tawangmangu-Palaosan, Ombang- Ombang, Blumbang, Kec. Taw
+-7.66355	111.14072	3	Hotel	Villa Pandawa	Jl. Lawu
+-7.66355	111.18783	34	Restaurant	Warung Makan Sumber Rejeki Pak Parlan	Perbatasan Jateng-Jatim, Cemoro Kandang Karanganyar
+-7.66356	111.14467	58	Other places	Bunderan HI Tawangmangu	Jl. Raya Matesih-Tawangmangu
+-7.66357	111.13326	31	Hotel	Pondok Mutiara	Jetis Kalisoro Rt.001/004 Surakarta 57792
+-7.66357	111.13400	14	Government office	Balai Besar Litbang Tanaman Obat & Obat Tradisional	Jln Lawu no 11 Tawangmangu
+-7.66357	111.13439	28	Other places	UPF Yankestrad	Jl. Raya Lawu No. 11, Tawangmangu
+-7.66357	111.14086	22	Hotel	Villa Ayem Tentrem	Karanganyar
+-7.66358	111.13480	7	Hospital	Klinik Saintifikasi Jamu Hortus Medicus	Jalan raya lawu
+-7.66358	111.14427	12	Hotel	Lesehan Kaki lima Tawangmangu	Karanganyar
+-7.66358	111.14454	24	Cafe	jagung bakar tawangmangu	Karanganyar
+-7.66361	111.14415	50	Other places	Cemoro Sewu	Karanganyar
+-7.66363	111.14412	15	Restaurant	Stationrasa Pujasera Hi Tawangmagu	kalisoro jalan tembus 0821-4731-3818
+-7.66366	111.13385	13	Health	HortusMedicus Tawangmangu	Jalan Raya Lawu 11
+-7.66366	111.14274	15	Government office	Kantor Lurah Kalisoro	Kalisoro Tawangmangu no 089
+-7.66366	111.18729	18	Restaurant	Warung Mas Aris	Warung makan mas Aris TRANSITE 55
+-7.66367	111.12961	33	Other places	Resto & Kedai Kopi Rahma	Jalan tembus km.1 Tawangmangu-sarangan
+-7.66368	111.18685	52	Other places	Warung Lesehan Mbok'e	cemoro kandang
+-7.66369	111.18702	32	Restaurant	Jalur evakuasi lapar Edi Mbah mo	Cemorokandang
+-7.66374	111.14377	21	Rest area	Rest Area Sekipan Tawangmangu	Karanganyar
+-7.66374	111.14445	14	Hotel	villa tawangmangu	solo-tawangmangu
+-7.66377	111.14015	23	Pharmacy	Balai Besar Penelitian Dan Pengembangan Tanaman Obat Dan Obat Tradisio	Karanganyar
+-7.66378	111.12947	11	Hotel	Wahyu Utomo Syariah	Gang Jambu 2
+-7.66378	111.14426	59	Other places	Lawu Resort	Karanganyar
+-7.66379	111.13991	59	Other places	B2P2 TO OT	Jalan Raya Lawu 11
+-7.66379	111.18732	37	Other places	Cemoro Sewu	Gunung Lawu
+-7.66380	111.13453	25	Hotel	Villa Bangun Tresno	Karanganyar
+-7.66381	111.14302	42	Shop	Mar Cellular	Karanganyar
+-7.66382	111.13565	16	Hotel	Hotel Sido Langgeng Tawangmangu RedPartner	Jl. Raya Tawangmangu No.16
+-7.66382	111.15999	17	Sport	WA. 0812-4954-8615 Outbound Wonderpark Tawangmangu	Jalan, Ombang- Ombang, Blumbang, Kec. Tawangmangu
+-7.66382	111.15999	3	Restaurant	Warunge' Mbah Man Dawuhan Blumbang Tawangmangu	Dsn Dawuhan Ds. Blumbang Tawangmangu
+-7.66383	111.13019	4	Hotel	Villa Ngesti Rahayu	Jl. Lawu
+-7.66383	111.13968	28	Church	Wisma santa maria	Desa ngunut
+-7.66383	111.14513	27	Cafe	Cafe Nagoya	Jalan Raya Matesih-Tawangmangu Kramat Kalisoro Kec. Tawangma
+-7.66384	111.13045	14	Hotel	Hotel Anugerah Indah	Jl. Lawu No. 6
+-7.66386	111.14281	5	Cafe	Lawu Break Coffee dan Nongki	Karanganyar
+-7.66386	111.14412	14	Restaurant	Kalisoro Tawangmangu	Karanganyar
+-7.66386	111.18735	41	Other places	Gunung Lawu	Magetan
+-7.66387	111.13894	11	Hotel	Villa griya santoso	Jalan Lawu Tawangmangu 2
+-7.66387	111.13894	16	Restaurant	Sate kambing Pak Pur Tawangmangu	Jalan Lawu Tawangmangu 2
+-7.66388	111.13454	19	School	Ma'had Aly Salman Al-Farisi - MUFID	Karanganyar
+-7.66389	111.13255	41	Other places	Klinik As-Syifa Tawangmangu	Karanganyar
+-7.66391	111.12328	7	Restaurant	Warmindo Ingsun	Pintu Loket 2, Jl. Grojogan Sewu
+-7.66394	111.17651	1	Park	The Lawu Park	Jl Tawangmangu-Magetan KM 9 Bulakrejo Gondosuli Tawangmangu
+-7.66395	111.18729	6	Cafe	CemoroSewu CoffeShop (siMbok)	Jalan cemoro sewu - Sarangan . Gunung Lawu
+-7.66396	111.14442	8	Hotel	Villa Diandra Tawangmangu	Jl. Sekipan
+-7.66398	111.18629	54	Other places	Bukit Sakura Lawu	desa: Tlogodringo Gondosuli kecamatan: Tawang Mangu Cemoroka
+-7.66399	111.13461	22	Hotel	Villa Homesate II	Karanganyar
+-7.66406	111.15540	14	Restaurant	The Bridge Co-Working & Eatery	Jl. Alternatif Lawu, Dawuhan
+-7.66407	111.12976	5	Hotel	Villa Wahyu Abadi	Beji, Rt. 04/VIII, Tawangamangu
+-7.66407	111.14030	5	Hotel	Villa Sandria	JL. Honggodilo No.2
+-7.66407	111.14236	37	Other places	Info Villa Tawangmangu	Jln. Sekipan, Kramat, Kalisoro
+-7.66408	111.12937	1	Hotel	Villa Samara Homestay	Jalan grojogan sèwu beji, RT.04/RW.08
+-7.66409	111.13574	21	Hotel	Villa Al Irsyad Tawangmangu	Jl. Jetis Jl. Sarean jetis, RT.2/RW.1
+-7.66410	111.13944	25	Shop	Bibit bunga	jln tengah ndeso nglurah rt 02 rw.11 kec tawangmangu kab.kar
+-7.66410	111.13944	33	Other places	Buper Pleseran Tawangmangu	Nglurah
+-7.66410	111.13944	43	Other places	SMP AMAL MULYA Tawangmangu	Karanganyar
+-7.66410	111.13944	5	Hotel	Villa Embun Lawu	embun lawu cottage
+-7.66412	111.12424	23	Hotel	Vila	Karanganyar
+-7.66413	111.12326	33	Church	Gereja Katolik Santa Maria Tawangmangu	Karanganyar
+-7.66414	111.12943	27	Hotel	Kartika Sari	Gg. Jambu I, RT.04/RW.08
+-7.66414	111.13020	5	Restaurant	Bakso Klenger & Mie Kriting Menteng Mas Kamto	Jl. Raya Tawangmangu - Matesih - Karanganyar, Km. 5, Barakan
+-7.66414	111.16064	44	Other places	H.E.I Group - Pemborong Bangunan - Bengkel Las Listrik	Jln. Giribangun - Tawangmangu km.1, Girilayu, Matesih, Karan
+-7.66416	111.18536	2	Hotel	Sakura Hills Tawangmangu	Sakura Hills, Cemoro Kandang, Tawangmangu
+-7.66416	111.18536	27	Cafe	watu.sewu	Taman & Cafe WATU SEWU Tawangmangu, Jl. Lawu, Nano, Tawangma
+-7.66417	111.13486	13	Hotel	Villa GrandSari 2	Jl. Bougenville Jetis Kalisoro Rt02/01
+-7.66425	111.12998	6	Mosque	Masjid AnNihayah	Nuton, Tengklik
+-7.66430	111.17702	31	Travel	Embun Lawu Tawangmangu	wisata embun lawu
+-7.66430	111.19153	49	Other places	Cemoro Sewu	Jl. Tawangmangu-Plaosan
+-7.66438	111.19099	26	Beauty and barber	Manson House	Manson House Jalan Raya Sarangan
+-7.66441	111.15549	14	Restaurant	Rengganis Resto	Jl. Alternatif Lawu, Dawuhan, Blumbang, Kec. Tawangmangu, Ka
+-7.66443	111.19159	38	Other places	Pos pendakian gunung lawu	Jalan raya tawangmangu - sarangan
+-7.66445	111.19129	43	Other places	Mt.Lawu cemoro sewu 3265 DPL	Karanganyar
+-7.66446	111.12905	27	Hotel	Wisma Kartini	Karanganyar
+-7.66446	111.15633	0	Restaurant	Waroenge Mbah Man	Jl. Alternatif Lawu
+-7.66448	111.19097	8	Restaurant	Cemoro Sewu Resto	Puncak Pass Cemoro Sewu
+-7.66449	111.19178	12	Sport	Cemoro Sewu Magetan Jawa Timur	cemoro sewu,, Sampe, Ngancar, Kec. Magetan, Kabupaten Mageta
+-7.66453	111.12309	36	Travel	Tubing Tawangmangu official	Jl Sekrincing pintuk masuk loket 2 Grojogan Sewu
+-7.66454	111.17598	39	Other places	Saung Lawu	(The Lawu Park Resort)
+-7.66457	111.12943	19	Restaurant	Soto Beji Daging Sapi Bu Zain	Jl. Raya Tawangmangu
+-7.66463	111.12735	7	School	SD Negeri 4 Tawangmangu	Jalan Bener 3
+-7.66466	111.19122	18	Mosque	Masjid An Nur	Jalan Thamrin 18
+-7.66479	111.12965	46	Hotel	Tejomoyo Losmen	Ds Kalisono
+-7.66483	111.19158	26	Restaurant	Petik Strowberry	Jalan Raya Sarangan
+-7.66484	111.12985	5	Mosque	Masjid Argomedjono	Ngunut Tawangmangu, Ngunut, Tawangmangu
+-7.66489	111.13270	32	Hotel	Wisma Suwandi	Unnamed Road
+-7.66492	111.13129	7	Hotel	Hotel Sarasvati	Jl. Banjarsari
+-7.66499	111.18516	12	Cafe	Kembang Pinus Cafe	Jalan Cemoro Kandang
+-7.66502	111.12057	14	Restaurant	Griya Dahar Ijo Royo-Royo	Jl. Pringgosari Jl. Nano
+-7.66502	111.13120	37	Hotel	Villa Pondok Wisata Ardi	Karanganyar
+-7.66510	111.12057	8	Shop	Ijo Royo-Royo Nursery	Jl. Pringgosari Jl. Nano
+-7.66511	111.15570	22	Restaurant	Pentuk View Coffee and Resto	Karanganyar
+-7.66514	111.16261	21	Government office	Balai Desa Gondosuli	Karanganyar
+-7.66517	111.12979	18	Hotel	Penginapan Tanjung	Rt003 Rw009 Banjarsari
+-7.66517	111.19131	11	Sport	Tirto Gumarang	Sampe, Ngancar, Plaosan, Magetan Regency, East Java
+-7.66518	111.12885	6	Mosque	Masjid Al Iman	Nano, Tawangmangu
+-7.66518	111.16173	42	Other places	Puncak pringgodani	Karanganyar
+-7.66519	111.12944	28	Restaurant	Sate Kelinci An Najah	depan research station jamu
+-7.66521	111.12425	37	Hotel	Rumah Kost Dibra Tawangmangu	Jl. KarangKulon, RT.02/RW.07
+-7.66524	111.11250	14	Shop	Pasar Tawangmangu	Jalan Raya Tawangmangu, Beji
+-7.66527	111.11736	27	Hotel	Villa Murni Husen	Jl. Srikaton Gundulan RT5 RW1, 57792
+-7.66532	111.12803	36	Restaurant	Sate dan Tongseng ATAYA	Jalan Raya
+-7.66540	111.12766	26	Government office	Telkom STO Tawangmangu	Jl. Lawu
+-7.66541	111.12984	24	Mosque	Masjid Datuk Umar	Dringo, Tawangmangu
+-7.66541	111.12996	26	Mosque	Masjid Al Hidayah	Pampung, Beji
+-7.66541	111.12997	24	Mosque	Masjid Miftahul Jannah	Dawuhan, Tawangmangu, Nano
+-7.66548	111.14316	18	Hotel	Villa Bunda Novi	Jl. Kalisoro Jl. Sekipan
+-7.66553	111.12217	34	Hotel	Rumah Sukowati	Jl. Ngunut No.Rt. 04/06
+-7.66553	111.16232	18	Mosque	Masjid Al-Furqon	Jl. Lawu
+-7.66555	111.19065	40	Other places	Puncak pass-cemoro kandang, Gn.Lawu	Magetan
+-7.66556	111.14379	21	Hotel	Griya TW Sekipan	Jl. Sekipan
+-7.66560	111.13214	43	Hotel	Homestay Lodji Tjandi	Karanganyar
+-7.66562	111.17467	8	Hotel	Red Chilies Hill Hotel	Jl. Sekipan, Kramat, Kalisoro, Kec. Tawangmangu, Kabupaten K
+-7.66565	111.18127	5	Restaurant	Warung Makan Nyawang Mongkrang	Jl. Raya Matesih-Tawangmangu No.16
+-7.66566	111.17663	28	Restaurant	RM bu ugik sop buntut	Tawangmangu
+-7.66574	111.12131	58	Other places	Jalin Event Organizer Tawangmangu	Jalan Grojogan Sewu 15
+-7.66574	111.12149	12	Restaurant	Agas Steak N Resto	Jln. Pringgosari Utara Kantor Pos Tawangmangu
+-7.66580	111.14524	3	Hotel	Villa Luxury 1 Tawangmangu	Jalan Sekipan Tawangmangu
+-7.66583	111.12756	8	Hotel	Sewa Villa Tawangmangu	Sekipan, Kramat, Kalisoro, Kec. Tawangmangu
+-7.66585	111.14304	18	Hotel	Villa Batumarta	Jl. Sekipan
+-7.66587	111.18103	14	Restaurant	Wahyu Mongkrang Resto & Homestay	Jl Lawu Tlogodringo RT 2/7, Gondosuli
+-7.66588	111.12772	12	Restaurant	Gelis Resto and Cafe	Jl. Lawu
+-7.66597	111.14426	13	Hotel	Kampoeng Bali Tawangmangu	Karanganyar
+-7.66598	111.12740	7	Restaurant	Pusat Oleh-Oleh & Kuliner Gesang Sayekti Tawangmangu	Jl. Lawu No.22
+-7.66598	111.12769	2	Rest area	Rest Area	Jalan Raya Lawu
+-7.66601	111.11494	56	Other places	Balekambang Tawangmangu	Jalan Lawu Tawangmangu
+-7.66601	111.13078	35	Hotel	Homestay ANARGYA	Jl. Banjarsari No.RT03/09
+-7.66602	111.14442	2	Hotel	Villa Budiluhur Tawangmangu	JALAN LAWU\nTawangmangu-Plaosan\n
+-7.66603	111.11914	24	Hotel	Wisma BK	Karanganyar
+-7.66603	111.12722	6	Restaurant	Sate Kelinci Pak Sakiyo	Jl. Raya Tawangmangu No.16
+-7.66609	111.11819	14	Health	Puskesmas Tawangmangu	Jalan Srikaton 38
+-7.66609	111.17138	17	Hotel	Villa Lotus by Suasana Villa	Jalan Lawu Tawangmangu 85mf
+-7.66613	111.14418	34	Hotel	Villa Wikrama	Jl. Sekipan
+-7.66614	111.12701	15	Hotel	HANA Villa Syari'ah	Area Hutan Lindung, Blumbang, Kec. Tawangmangu
+-7.66614	111.12701	17	Hotel	glamping sekipan tawangmangu oficial	jln hansip
+-7.66614	111.12701	24	Hotel	Villa Dimitria Tawangmangu	Kramat, Kalisoro
+-7.66614	111.12701	42	Restaurant	Table for 8	jalan tembus tawangmangu
+-7.66614	111.12701	69	Other places	HunianNow	Munggur\nKabupaten Karanganyar\nJawa Tengah\nIndonesia
+-7.66615	111.12814	6	Hotel	Info Penginapan Tawangmangu	Jln. Sekipan, Kramat, Kalisoro
+-7.66620	111.12885	35	Other places	Penginapan Ravinia	Jl. Banjarsari Jl. Nano
+-7.66620	111.14156	5	Hotel	Joglo Lawu 2	Jl. Wijayakusuma
+-7.66623	111.14258	2	Hotel	Bukit Sekipan Tawangmangu	Jl. Sekipan, Kalisoro, Karanganyar Regency
+-7.66623	111.14385	34	Hotel	Villa BL GARDEN	Jl. Sekipan
+-7.66626	111.18334	9	Place of worship	Vihara Lawu	Gondosuli Kidul, Gondosuli, Tawangmangu, Kabupaten Karangany
+-7.66640	111.18336	10	Park	Alun Alun Karanganyar	Jalan Raya Karanganyar
+-7.66648	111.12105	2	Hotel	OYO 2403 Hotel Bip	Jl. Pringgosari No.38
+-7.66657	111.12542	19	Hotel	Wisma Yanti New Style	Jl. Lawu No.16
+-7.66657	111.16425	20	Cafe	Mahadri Coffee	Jl. Lawu Lestari, Banaran, RT.02/RW.02
+-7.66658	111.17012	39	Other places	Dalan Tembus Cemoro Sewu Sarangan	Karanganyar
+-7.66659	111.18318	10	Cafe	Jungle_Cafe	jl.ngargoyoso-kemuning
+-7.66660	111.11389	21	Restaurant	Soto Sewu	Tawangmangu
+-7.66660	111.12810	12	Hotel	Villa Bhatilia	Bener
+-7.66668	111.15594	47	Other places	Blumbang Tawangmangu	Jalan Buntu Cemoro Kandang
+-7.66674	111.11823	39	Other places	rockron inc clothing	jl papandayan rt 02 rw 01 tawangmangu
+-7.66674	111.13014	42	Travel	jeeptawangmangu	Banjarsari Tawangmangu
+-7.66674	111.14360	15	Hotel	Villa Bonita 3	Jl. Sekipan
+-7.66680	111.12482	2	Hotel	Hotel Grand Bintang Tawangmangu	Jl. Lawu Jl. KarangKulon
+-7.66684	111.12498	21	Hotel	Pondok Fajar Indah	Jalan Raya Lawu
+-7.66684	111.17635	1	Restaurant	D'Lawu Bistro	Jl. Raya Tawangmangu-Sarangan Kilometer 9. Bulakrejo RT 3 RW
+-7.66685	111.11365	66	Other places	Kaiyacraft	Karanganyar
+-7.66685	111.12309	2	Hotel	Villa The Noman Tawangmangu by Suasana Villa	Jalan Lawu Tawangmangu M3/7
+-7.66689	111.11836	64	Other places	Rockron inc sablon	Jl. Papandayan, RT.02/RW.01
+-7.66691	111.12103	47	Other places	Puskesmas Tawangmangu	Jl. Srikaton No.1
+-7.66695	111.11976	38	Shop	Ahladdiyar Store	RT.03/RW.01
+-7.66697	111.12730	24	Hotel	Villa Masikama Tawangmangu	Jalan Lawu Tawangmangu 21
+-7.66700	111.11588	28	Government office	Kantor Kelurahan Tawangmangu	Jl. Lawu No.45
+-7.66706	111.12704	6	Mosque	Masjid Ar Rohman Bener	Jl. Bener
+-7.66706	111.12855	39	Other places	Pos Sesumber	Banjarsari Tawangmangu
+-7.66728	111.12688	14	Park	New Balekambang Tawangmangu	Jalan Raya Lawu Kalisoro, Tawangmangu
+-7.66730	111.11591	52	Beauty and barber	Beauty Airin salon	timur BPR tawangmangu
+-7.66730	111.11591	52	Beauty and barber	Rafika's Beauty Salon	Jl. Lawu No.45
+-7.66730	111.16581	33	Other places	Lawu Mountain	Tawangmangu
+-7.66734	111.11664	32	Other places	Polsek Tawangmangu	Jalan Lawu, Tawangmangu
+-7.66743	111.16757	7	Church	GKJ Tawangmangu	Jl. Raya Matesih-Tawangmangu No.16
+-7.66746	111.14340	2	Hotel	Bukit Sekipan Tawangmangu	Jl. Sekipan, Kalisoro, Karanganyar Regency
+-7.66755	111.11708	14	Bank	Bank BRI Unit Tawangmangu	Jl. Lawu
+-7.66760	111.17910	5	Restaurant	The Mongkrang Resto and Villa	Karanganyar
+-7.66765	111.11762	14	Shop	Pusat Gadai Indonesia	Jl. Lawu,Tawangmangu
+-7.66767	111.12701	25	Hotel	Griya TM Tawangmangu	Jl. Bener VII
+-7.66769	111.14403	12	Hotel	Villa Sekipan Tawangmangu	keramat,bukit sekipan,,tawangmangu,jawa tengah
+-7.66778	111.12720	39	Other places	Villa Jalasana Tawangmangu	Nano, Tawangmangu, Kec. Tawangmangu
+-7.66784	111.11944	11	Restaurant	Pasar Sayur Bengi Tawangmangu	terminal Tawangmangu
+-7.66786	111.12319	16	Restaurant	Warung Makan Bu Arbi	Jl. Ngunut
+-7.66787	111.12713	39	Other places	Villa Sri Widodo Tawangmangu	RT.03 RW.05 Nano, Tawangmangu, Kec. Tawangmangu
+-7.66790	111.14286	42	Hotel	Sare Cabin Sekipan	Jl. Sekipan, RT.02/RW.02
+-7.66790	111.14433	38	Hotel	Villa Nawa	Karanganyar
+-7.66806	111.10804	35	Other places	Bukit Ngudal	Karanganyar
+-7.66806	111.14426	6	Hotel	Villa Meteor Garden	Jalan Raya Kramat
+-7.66807	111.11806	3	Shop	Wijaya Cellular	Jalan Lawu, Tawangmangu Kabupaten Karanganyar
+-7.66808	111.12556	35	School	SD Negeri 05 Tawangmangu	Jl. Bener, RT.03/RW.05
+-7.66814	111.11462	14	Hotel	Samara Villa Tawangmangu	84J7+PRV, Jalan Raya Matesih, Boma, Rt04/Rw03, Kec. Tawangma
+-7.66818	111.11884	17	Restaurant	Sate Kambing Pak Suradi	Terminal Tawangmangu
+-7.66819	111.11960	35	Restaurant	Warung makan bu widodo kantin	Karanganyar
+-7.66822	111.12674	5	School	TK Perwita Asih	Jl. Bener VIII
+-7.66824	111.11925	45	Shop	Rochmat Stijarto	Pasar Wisata Tawangmangu, Lantai Dasar, Kios R 73, Jalan Law
+-7.66832	111.11906	17	Mosque	Masjid At Taqwa	Jalan Raya
+-7.66836	111.12283	30	Other places	"Balai Rehabilitasi Sosial Anak Jalanan "Kartini" Tawangmangu"	Kampung Nano
+-7.66841	111.11926	11	Restaurant	Kadino	Pasar Wisata Tawangmangu, Jl. Lawu Lt 1 Los E7
+-7.66842	111.11926	11	Restaurant	Galiamiati	Pasar Wisata Tawangmangu, Jl. Lawu Lt 1 Los E13
+-7.66842	111.11927	42	Bank	Teras Bri	Jl. Grojogan Sewu
+-7.66842	111.11928	44	Restaurant	Sumi	Pasar Wisata Tawangmangu, Jl. Lawu Lt 1, Los G i
+-7.66842	111.11928	9	Restaurant	Sariyem	Pasar Wisata Tawangmangu, Jl. Lawu Los F 13
+-7.66843	111.11929	11	Restaurant	Nardiyanto	Pasar Wisata Tawangmangu, Jl. Lawu Lt 1 Los E2
+-7.66843	111.11929	35	Restaurant	Priyanto	Pasar Wisata Tawangmangu, Jl. Lawu No.7 Lt 1, Los I
+-7.66843	111.14374	18	Hotel	Villa Cokro Joyo	Jalan Sekipan, Kalisoro
+-7.66846	111.11892	71	Other places	Gilang	Pasar Wisata Tawangmangu, Jl. Lawu No.39 Lantai 1, Kios R1
+-7.66846	111.12246	4	Church	GKJ Tawangmangu	Jl. Raya Lawu no 75, Nano RT 03
+-7.66849	111.11900	4	Shop	Pasar wisata Tawangmangu	Karanganyar
+-7.66853	111.14375	31	Shop	sekipan	Jl. Sekipan
+-7.66859	111.11974	11	Restaurant	Tugiyono	Pasar Wisata Tawangmangu, Jl. Lawu Lantai Dasar, Kios R 38
+-7.66859	111.12070	22	Restaurant	Rocket Chicken	Jl. Pringgosari No.15
+-7.66859	111.14328	13	Hotel	Villa Kagawa Private Pool	Jl. Sekipan
+-7.66864	111.12490	24	Sport	Lapangan Bener	Karanganyar
+-7.66866	111.14358	3	Hotel	Villa Kartika Sari	Sekipan, Kalisoro, Tawangmangu
+-7.66867	111.11967	71	Other places	Diyem	Pasar Wisata Tawangmangu, Jl. Lawu Lantai 1, Los Q 13
+-7.66868	111.12169	14	Restaurant	Warung Makan Bu Yayuk	Karanganyar
+-7.66870	111.11973	48	Restaurant	Pujiyati	Pasar Wisata Tawangmangu, Jl. Lawu Lantai 1, Los R 14
+-7.66870	111.11974	37	Restaurant	Tri Komariyah	Pasar Wisata Tawangmangu, Jl. Lawu Lantai Dasar, Kios R 18
+-7.66871	111.11972	48	Restaurant	Panikem	Pasar Wisata Tawangmangu, Jl. Lawu Lantai 1, Los Q 8
+-7.66876	111.12172	18	Restaurant	Sate Kambing Pak Joe	Jl. Lawu
+-7.66878	111.11908	33	Restaurant	Bakso Condong Raos	Jl. Lawu, RT.03/RW.02
+-7.66878	111.11951	24	Travel	Terminal Tawangmangu	Jl. Lawu
+-7.66882	111.12107	30	Bank	Bpr Bkk Tasikmadu	Jl. Lawu No.135
+-7.66882	111.12109	7	Shop	Toko Besi Rajawali	Jl. Lawu No.16
+-7.66883	111.12111	21	Restaurant	Warung Makan Tawangmanggu Indah	Jl. Ngunut
+-7.66885	111.11949	27	Restaurant	Mie bakso pasar tawangmangu	Pasar tawangmangu
+-7.66887	111.11945	21	Restaurant	Bubur Tumpang Tawangmangu	Terminal
+-7.66887	111.12128	33	Restaurant	Bakmi Cap Cay Nasi Goreng Pak Naryo	Jl. Raya Matesih-Tawangmangu No.16
+-7.66887	111.12136	15	Restaurant	Warung Ijo Tawangmangu	Karanganyar
+-7.66887	111.14515	25	Hotel	Villa Cemaraku	Sekipan Rt 02 Rw 02 Kalisoro
+-7.66889	111.14453	2	Hotel	Villa Impian 1	Jl. Sekipan
+-7.66891	111.11199	48	Other places	Indomedia Print	Jl. TP Jokosongo, Sido Mulyo, Dawung
+-7.66891	111.11944	43	Other places	Terminal Tawangmangu, Karanganyar	Jl. Poros Solo-Tawangmangu
+-7.66892	111.11925	14	Restaurant	Pusat Oleh-Oleh "69" Khas Tawangmangu	Jl Lawu, Nano, Tawangmagu (Ruko Terminal Bus Tawangmangu)
+-7.66892	111.12133	13	Restaurant	Warung Ijo Spesial Sup Iga	Tawangmamgu
+-7.66897	111.14342	14	Hotel	Griya Gayatri Homestay	Karanganyar
+-7.66901	111.14429	29	Hotel	VILLA MA	Jl. Sekipan
+-7.66903	111.14381	10	Hotel	Villa Hanif 3	Karanganyar
+-7.66905	111.11967	39	Restaurant	Warung Makan Bu Nardi	Jl. Raya Matesih-Tawangmangu
+-7.66905	111.12047	21	Shop	Three Jaya Cellular	Jalan Lawu -Tawangmangu, Tawangmangu Kabupaten Karanganyar
+-7.66947	111.12486	37	Hotel	Ndalem Djojo Mas Tawangmangu	Gg. Bener I
+-7.66956	111.16264	52	Other places	Matrixtrans rentcar	RT.03/RW.02
+-7.66957	111.11684	33	Mosque	Masjid Ash-Shiroth	Jl. Goa Maria
+-7.66959	111.12060	60	Other places	B2P2 TO OT	Jalan Perkasa Raya 9
+-7.66961	111.11985	26	Restaurant	Sate Kambing Pak Pur	Jl. Lawu
+-7.66997	111.11691	18	Sport	Laras Paintball	Karanganyar
+-7.67000	111.14422	14	Hotel	Sewa Villa Sekipan Tawangmangu	jalan sekipan kalisoro Tawangmangu Karanganyar Jawa Tengah
+-7.67000	111.15999	38	Other places	Kali Gentong (periodiskt vattendrag i Indonesien, Jawa Tengah)	Karanganyar
+-7.67008	111.11202	9	Mosque	Masjid Jami Al-Huda	Jalan Tawangmangu-Matesih
+-7.67027	111.12122	41	Travel	Samara Villa Tawangmangu	Nano Tawaangmangu, Tawangmangu
+-7.67084	111.14521	14	Restaurant	Rumah Makan & Hotel "Bangun Trisno"	Jalan Balaikambang Tawangmangu
+-7.67091	111.10518	47	School	Rumah Quran Sepanjang	Karanganyar
+-7.67092	111.16090	6	Cafe	Lesehan Lereng Lawu	Jl. Alternatif Lawu
+-7.67095	111.11182	35	Car and motorbike	Iseng iseng paint work	Jl. Raya Matesih-Tawangmangu
+-7.67098	111.10574	41	Restaurant	Salad buah menik	Karanganyar
+-7.67100	111.10123	54	Other places	Lapangan Desa Sepanjang	Jl. Pagerjurang
+-7.67112	111.10941	21	Restaurant	Soto Sewu	Tawangmangu
+-7.67125	111.15921	31	Restaurant	Warung Makan Bu Tia	Jl. Alternatif Lawu
+-7.67130	111.10900	25	Restaurant	RM Sate Landak	Jl. Raya Matesih-Tawangmangu
+-7.67137	111.11184	23	Restaurant	RPA Aziz Mubarok	Karanganyar
+-7.67147	111.12881	8	Shop	Dian Nursery	Jl. Candi Menggung Nglurah
+-7.67159	111.16222	6	Park	The Lawu Park	Jl Tawangmangu-Magetan KM 9 Bulakrejo Gondosuli Tawangmangu
+-7.67163	111.10434	49	Other places	Tanah Murah 2 Ha Wisata Grojogan Sewu Tawangmangu	sepanjang tawangmangu
+-7.67168	111.14654	14	Hotel	Diyanis Glamping	Bukit Sekipan Tawangmangu
+-7.67181	111.12631	19	Shop	Kebun Anggrek Zilquin	Karanganyar
+-7.67185	111.12817	23	Mosque	Masjid Yusuf Salman	Karanganyar
+-7.67189	111.10631	43	Other places	TK 01 Tawangmangu	Karanganyar
+-7.67192	111.16352	36	Restaurant	Warung Makan Bu TRI	Karanganyar
+-7.67199	111.16282	26	Cafe	Angkringan Sakera	Ngledok, RT.04/RW.02
+-7.67203	111.10561	27	Restaurant	Sempolan Lawu	desa sepanjang tawangmangu
+-7.67236	111.13634	39	Other places	Kampung Sakinah Nglurah Tw	Kampung Sakinah Nglurah Tw
+-7.67239	111.12817	18	Sport	Bejo Outdoor Tawangmangu	Karanganyar
+-7.67304	111.12955	30	Mosque	Masjid Ar-Rohman	Karanganyar
+-7.67305	111.19221	40	Other places	Gunung Sidoramping	Magetan
+-7.67384	111.12995	43	Shop	Laww Florist	Karanganyar
+-7.67704	111.10774	35	Hotel	Al Ikhlas Pondok	Jalan Jenek Wetan 25
+-7.67763	111.12261	31	Other places	Ma'had Minhajus Salaf Tawangmangu	jln. ngledok sari, mogol Tawangmangu
+-7.67889	111.11916	39	Other places	Gunung Panjang (berg i Indonesien, Jawa Tengah, lat -7,68, long 111,12	
+-7.67972	111.10165	37	Other places	Bukit Ngelo	Karanganyar
+-7.68083	111.12276	37	Other places	Bukit Tambi	Karanganyar
+-7.68140	111.12859	36	Other places	Bukit Celengkuing	Tawangmangu
+-7.68488	111.12309	16	Church	Gua Maria Sendang Pawitra	Tawangmangu, Karanganyar
+-7.68528	111.10973	36	Other places	Bukit Kalito	Karanganyar
+-7.68531	111.19858	34	Other places	Smpn 1 Puhpelem	Wonogiri
+-7.68584	111.10443	36	Other places	Bukit Sembung	Karanganyar
+-7.68917	111.18610	36	Other places	Gunung Mongkrang	Karanganyar
+-7.69527	111.10055	37	Other places	Gunung Kayangan	Beruk
+-7.69540	111.18139	54	Other places	Jobolarangan Utara	Karanganyar
+-7.69637	111.11751	36	Other places	Ulin Nuha jatiyoso	Dsn.Beruk Kulon Rt01/05 Ds.Beruk Kec.Jatiyoso Kab.Karanganya
+-7.69639	111.14000	38	Other places	Kali Pengkol (periodiskt vattendrag)	Karanganyar
+-7.69654	111.11448	15	Sport	Wisata Rumah Pohon Banyu Anyep	Punthuksari Wonorejo Jatiyoso
+-7.69666	111.18278	37	Other places	Gunung Jokolangan	Karanganyar

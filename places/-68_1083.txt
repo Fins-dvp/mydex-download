@@ -1,0 +1,933 @@
+-6.70000	108.36700	25	Cafe	JAMBU CELL	Depan MTsN Babakan pesantren
+-6.70003	108.37413	48	Other places	Batu Bleneng	Jawa
+-6.70017	108.36513	53	Other places	Andi rent car	Majalengka
+-6.70018	108.36429	52	Other places	Aditian Jaya Celluler	Jl. Prapatan-Panjalin, Kec. Sumberjaya, Kab. Majalengka
+-6.70023	108.32169	-9	Gas station	SPBU MA 2t Rombakan Bongas Sumberjaya	MT. HARYONO 55 BONGAS WETAN, SUMBERJAYA
+-6.70037	108.35866	67	Other places	Fazollasportapparel	Jalan Panjalin Kidul 5
+-6.70037	108.36514	27	Restaurant	Nasi goreng Pondok BAMBU majalengka	Jl.Prapatan - Rajagaluh
+-6.70040	108.36274	-11	Indomaret	Indomaret Panjalin	Depan lapangan bola panjalin
+-6.70043	108.32719	40	Hotel	The King	Jalan
+-6.70044	108.35831	68	Other places	Lekha Shine 2	Jalan Panjalin Kidul 2
+-6.70045	108.35936	65	Other places	PT Scudetto Prima	Jl. Raya Barat Ps. Prapatan No.109, Panjalin Kidul, Sumberja
+-6.70047	108.32175	8	Restaurant	Baso Urat Rombakan	Jl. MT. Haryono
+-6.70055	108.36281	59	Other places	Kosmetik Majalengka	Desa Prapatan blok RaksaBumi Jl. Kopral Khusin RT. 008 RW. 0
+-6.70055	108.36281	70	Other places	Nemuin	Nasi Uduk Prapatan, Nasional5 35
+-6.70055	108.36514	15	Travel	Bus Pariwisata Sri Maju Trans	Majalengka
+-6.70057	108.32182	2	Cafe	KopiPraktek	Jl. MT. Haryono No.43
+-6.70078	108.39700	52	Other places	TekMIRA Research Center	Palimanan
+-6.70081	108.36440	20	Minimarket	UD. Dimas Jaya Putra	Parapatan, Sumberjaya
+-6.70086	108.32174	5	School	SD Negeri Bongas Kulon 1	Jalan Raya Ligung
+-6.70098	108.36245	35	Other places	Rumah Adat Panjalin	Jalan Panjalin Kidul 5
+-6.70113	108.32593	45	Other places	Peternakan Domba Majalengka Akim Farm	Jl. Binaraga No.02 Blk Ahad, RT.01
+-6.70115	108.32671	24	Mosque	Masjid Jami Darussalam	Jalan
+-6.70115	108.35593	49	Other places	Raident Revolution Konveksi Sablon Manual dan Digital	Jalan Raya Prapatan 54
+-6.70149	108.32682	5	School	TK Budi Asih	Bongas Wetan Sumberjaya
+-6.70150	108.32667	48	Other places	Kantor Pos Sumberjaya	Sumberjaya
+-6.70166	108.32041	6	Government office	Alun-alun bongas kulon	Majalengka
+-6.70168	108.36243	36	Other places	Smpn 2 Sumber Jaya	Majalengka
+-6.70192	108.36321	17	Restaurant	Rocket Chicken Sumber Jaya	Jl. Raya Cirebon - Bandung No.1200
+-6.70195	108.36314	39	Other places	Momoyo	Prapatan Panjalin
+-6.70205	108.33815	9	School	Pondok Pesantren Darul Anshor معهد دار الأنصار للعلوم الدينية	Jl. Raya Sunia\nBanjaran, Kabupaten Majalengka, Jawa Barat 4
+-6.70207	108.32610	24	Sport	Lapang Bola Desa Bongas Wetan	Jl. Bongas Wetan No.315
+-6.70214	108.36322	39	Other places	Mixue	Prapatan Panjalin
+-6.70219	108.36266	8	Minimarket	Berlian Toserba	Jl. Raya Cirebon - Bandung No.1
+-6.70233	108.36240	33	Restaurant	Khansa Fried Chicken	Jl. Raya Panibgkiran Rajagaluh, RT.1/3, No. 24 Desa Paningki
+-6.70236	108.36232	13	Restaurant	Rm Pozoxelera Praptan Panjalin	Jln Raya Cirebon Bandung Km25 Prapatan Panjalin Sumberjaya
+-6.70246	108.36238	18	Shop	Box Collection	Jl. Prapatan Panjalin (Samping Pos Polisi)
+-6.70246	108.36238	4	Beauty and barber	BOX Parfume Center	Jl. Raya Prapatan Panjalin
+-6.70248	108.36279	41	Shop	Setya Parfum	Jl. Raya Cirebon - Bandung
+-6.70250	108.32352	32	Restaurant	Byme Bakery	Jl. Bongas Wetan
+-6.70251	108.36113	26	Restaurant	Panjalin Kidul Sumberjaya	Majalengka
+-6.70256	108.36231	9	Shop	GP Collections Store	Jl. Nasional 5
+-6.70257	108.32214	7	Shop	Syaidah HijabStore	Jl. Bongas Wetan
+-6.70258	108.36256	13	Bank	bank bjb KCP Sumberjaya	Jl. Raya Babelan No.Km.3
+-6.70259	108.32194	33	Restaurant	Nasi Lengko	Majalengka
+-6.70262	108.32185	3	Mosque	Masjid Jami Al-Falah	Jl. MT. Haryono No.16
+-6.70269	108.35826	14	Restaurant	NAPA'S Dining	Panjalin Kidul . Blok Jumat
+-6.70269	108.35826	39	Other places	Hexagon	Jl Raya Majalengka - Cirebon
+-6.70269	108.35826	39	Other places	Ruang TV	Panjalin Kidul . Blok Jumat
+-6.70274	108.36186	-24	Alfamart	Alfamart	Jl. Panjalin Kidul No.317, RT.01/RW.01
+-6.70274	108.36192	28	Restaurant	Rumah Makan Sederhana Ayam Goreng Kampung	Jl. Raya Barat Ps. Prapatan No.Desa
+-6.70277	108.35044	47	Other places	Sman 1 Sumberjaya	JL. DESA RANCAPUTAT
+-6.70284	108.36254	14	Restaurant	Rumah Makan Lido	Jalan Leuwimunding-Palimanan
+-6.70294	108.32696	29	Other places	Artama Design	Blok Ahad Jl. Bongas Wetan No.10, RT.02/RW.02
+-6.70295	108.34987	30	Other places	Sman 1 Sumberjaya	JL. DESA RANCAPUTAT
+-6.70317	108.36234	31	Pharmacy	Apotek Rossy	Majalengka
+-6.70318	108.35728	39	Other places	Kosan Hj. Konaah	Panjalin Kidul
+-6.70330	108.36121	14	Restaurant	Nasi Goreng Gila	Panjalin
+-6.70334	108.36111	32	Other places	Toko Rizquna Majalengka	Majalengka
+-6.70340	108.36223	31	Other places	Puskesmas Sumberjaya	Jalan Prapatan-Rajagaluh 10
+-6.70345	108.32133	34	Sport	Sanggar Tari Sekar Laras	Majalengka
+-6.70348	108.36095	21	Shop	Toko Ng Grosir	Jl. Raya Cirebon Bandung ( Depan Pasar Prapatan
+-6.70352	108.36075	39	Other places	Pusat Gadai Indonesia - Sumberjaya	Jl. Cirebon Bandung RT. 000 RW. 000, Desa Paningkiran,Majale
+-6.70353	108.34164	35	Other places	PT. Teknotama Lingkungan Internusa	Jl. Raya Sumber Jaya
+-6.70365	108.35923	4	Shop	Pasar Panjalin Sumberjaya	Jalan Raya Kadipaten- Raya Palimanan
+-6.70367	108.36217	-10	Alfamart	Alfamart Penjalin 2	Jalan Raya Prapatan 54
+-6.70376	108.36211	14	Beauty and barber	DAN+DAN Paningkiran	Jl. Prapatan Rajagaluh Blok 5 Rt.03/05,Desa Paningkiran
+-6.70377	108.35958	14	Restaurant	Ketoprak Jakarta Mas Roso	Pasar Panjalin Kidul
+-6.70377	108.35992	8	Shop	UD. TS Utama	8f8d89658533072
+-6.70381	108.35942	11	Restaurant	Waroeng Seblak Yyp	Blok Sukajaya RT.05/RW.02 Desa Kutamanggu Kec. Cigasong
+-6.70385	108.34229	24	Restaurant	Baratie	Jl. Nasional 5
+-6.70387	108.36008	0	Pharmacy	Apotek dan Klinik Pratama Berkah Farma	Jalan depan Jl. Raya Barat Ps. Prapatan
+-6.70392	108.32208	8	Restaurant	Bubur Ayam Gilang 88	Majalengka
+-6.70394	108.33553	-11	Gas station	SPBU Garawangi 34-45417	Majalengka
+-6.70399	108.34212	37	Restaurant	Warung Dennis	Jl. Nasional 5
+-6.70399	108.35950	8	Restaurant	Pasar Tradisional Prapatan	Jl. Raya Cirebon - Bandung
+-6.70400	108.35966	53	Other places	PT Glory Star Wisesa	Jl. Raya Cirebon Bandung, Paningkiran, Sumberjaya
+-6.70401	108.34285	12	Restaurant	Warung Nasi JA SUN	Jl. Raya Cirebon - Bandung
+-6.70408	108.33538	11	Gas station	SPBU Pertamina	Jalan Majalengka - Cirebon
+-6.70414	108.32725	67	Other places	nrrshop.id	Jalan Mayjen S Parman 34
+-6.70414	108.34339	3	Restaurant	RM. Minang Abadi	Jl. Raya Cirebon Bandung Banjaran
+-6.70418	108.36224	48	Restaurant	Mie Gadoan Wonton & Dimsum	Jl. Prapatan - Rajagaluh
+-6.70429	108.35911	33	Restaurant	Angkringan Mas Banyu	Depan, Jl. Raya Barat Ps. Prapatan
+-6.70431	108.33710	31	Shop	Goedang Baju	Majalengka
+-6.70436	108.33077	34	Other places	Greenland Sumberjaya	blok sinden lojikobong, sumberjaya
+-6.70436	108.33077	44	Beauty and barber	Barbershop Askara	pangkas rambut askara banjaran. jln. cirebon-bandung. desa b
+-6.70437	108.34200	36	Restaurant	Warung Nasi Teh Enok	Jl. Raya Cirebon-Bandung Banjaran
+-6.70447	108.33570	34	Other places	Grand Tirta Residence	Majalengka
+-6.70447	108.33570	43	Other places	Desa Garawangi	Desa Garawangi kec.Sumberjaya
+-6.70450	108.35868	32	Shop	Mantri Vape Majalengka MVM Vape Store	Majalengka
+-6.70452	108.33350	58	Car and motorbike	Irma Motor	Kp Lendang Bajur
+-6.70456	108.33337	14	Restaurant	KedaiWedanku	Blok Kamis RT. 003 RW. 005 Desa Garawangi Kec. Sumberjaya
+-6.70456	108.35859	41	Beauty and barber	Andre Salon	Jl. Raya Cirebon - Bandung
+-6.70457	108.39030	10	School	SD Muhammadiyah 3	Jalan Raya Siliwangi 64
+-6.70461	108.33307	14	Hotel	4S Kost	Blok pajagan, RT.02/RW.06
+-6.70461	108.35876	7	School	MTs Prakarya PUI	JL. Raya Barat No.267
+-6.70463	108.31261	15	Government office	Gerbang Tol Sumberjaya	Sumberjaya
+-6.70467	108.33447	44	Shop	Paket Usaha Kuliner Indonesia	Majalengka
+-6.70468	108.35736	39	Other places	Auditorium Rs Mitra Plumbon Majalengka	RS Mitra Plumbon Majalengka
+-6.70470	108.32954	37	Other places	Stasiun Gas Garawangi, Majalengka	Bongas
+-6.70470	108.35741	14	Restaurant	Kantin RS Mitra Plumbon Majalengka	RS Mitra Plumbon Majalengka
+-6.70473	108.35721	5	Pharmacy	Klinik Mitra Prapatan	Jalan Raya Majalengka-Cirebon
+-6.70476	108.35720	0	Hospital	RS Mitra Plumbon Majalengka	Jl. Raya Barat Ps. Prapatan No.109
+-6.70478	108.36215	13	Restaurant	Kedai Nasi Goreng Pondok Bambu	Jl. Prapatan - Rajagaluh
+-6.70483	108.34535	46	Beauty and barber	Ziya store	Jl. Nasional 5
+-6.70495	108.34844	32	School	TK Assalam	Desa
+-6.70504	108.34076	43	Other places	PT Kaldu Sari Nabati Indonesia	Majalengka
+-6.70510	108.32220	-23	Alfamart	Alfamart Bongas Wetan	JL. MT Haryono, No.15, Ds. Bongas Wetan, Kec. Sumber Jaya
+-6.70514	108.36164	50	Other places	Cv. Farindo	Paningkiran, Sumberjaya
+-6.70519	108.32285	52	Sport	JNE Bongas Sumberjaya Majalengka	Jl. Raya Cirebon - Bandung, Sumberjaya, Kec. Sumberjaya, Kab
+-6.70522	108.35635	14	Restaurant	Angkringan Mas Jo	Depan RS Mitra Prapatan
+-6.70524	108.34695	-24	Indomaret	Indomaret	Jalan Raya Leuwimunding - Rajagaluh
+-6.70524	108.35693	14	Restaurant	Bubur Ayam Dan Soto Ayam Ang Hanif	Depan Klinik Mitra Prapatan
+-6.70525	108.34901	16	Government office	Desa Rancaputat Kecamatan Sumberjaya Majalengka	Jalan Raya Bandung-Cirebon
+-6.70527	108.32208	27	Cafe	Gerai Martabak Citra Rasa Favorite	Jl. MT. Haryono No.73-22
+-6.70530	108.35685	41	Other places	PT Seger Plastik Majalengka	Jl. Raya Cirebon - Bandung
+-6.70530	108.36193	38	Shop	TB. Kami	Jl. Raya Paningkiran No.04
+-6.70535	108.34713	43	Restaurant	Warung Nasi	Majalengka
+-6.70536	108.34793	17	School	Sd Negeri Rancaputat	Majalengka
+-6.70542	108.31972	28	Other places	Polsek SumberJaya	JL. Raya Sumberjaya Kec., Sumberjaya
+-6.70543	108.32000	5	Bank	Bank BRI	Jalan Raya Bongas No.54
+-6.70550	108.32191	57	Other places	Bongas, Majalengka	Majalengka
+-6.70555	108.36202	14	Restaurant	Ice Dreams	Ds. Paningkiran No. 79
+-6.70556	108.32179	33	Car and motorbike	MEKAR MOTOR lojikobong	Majalengka
+-6.70569	108.32129	27	Government office	Kantor Koperasi Guru Sumberjaya	Majalengka
+-6.70574	108.33260	61	Other places	Qian Dingin Teknik	Raya cirebon Paliman No.23
+-6.70576	108.32113	42	Other places	Kamuning Sari Store	Blok Kamuning Sari Rt. 002 Rw. 006. Kec/Ds. Sumberjaya
+-6.70576	108.32113	44	Shop	PENA ATK	Gebang Kulon
+-6.70580	108.32027	33	Other places	Koramil Sumberjaya	Jalan Raya Ciborelang
+-6.70582	108.35583	39	Other places	Instalasi Gawat Darurat Rs Mitra Plumbon Majalengka	RS Mitra Plumbon Majalengka
+-6.70583	108.34875	33	Government office	Kantor desa Banjaran	Majalengka
+-6.70589	108.32121	28	Bank	Koperasi Guru Sumber Jaya	Jalan Raya Cirebon Majalengka
+-6.70589	108.32652	31	Cafe	Warnet	Jl. Raya Timur No.03 Blok Ahad
+-6.70590	108.32475	37	Restaurant	Rumah Makan Ibu Enur	Majalengka
+-6.70590	108.32635	25	Mosque	Mushola Al-Amanah	Majalengka
+-6.70593	108.32475	7	Restaurant	RM. Bu Nur	Jl. Raya Cirebon - Bandung
+-6.70614	108.34768	14	Clinic	Klinik Pratama Mitra Prapatan	Jl. Cirebon - Kadipaten
+-6.70618	108.32055	17	Restaurant	Bongas Kidul,sumberjaya	Majalengka
+-6.70626	108.32574	44	Other places	Komplek Pertamina Bongas	komplek pertamina bongas sumberjaya
+-6.70630	108.31589	3	Restaurant	RM. Ciligur	Jalan Raya Bandung-Cirebon
+-6.70644	108.32034	9	Government office	Kantor kecamatan Sumberjaya, Kabupaten Majalengka	Majalengka
+-6.70651	108.36169	31	Restaurant	Nasi Lengko Sate Kangkaji	Jl. Raya Paningkiran
+-6.70655	108.39709	40	Bank	Koperasi Sumber Rejeki	Ds Kedung Cangkring 19
+-6.70673	108.32097	32	Mosque	Masjid Darul Ikhlas Bongas Kidul	Majalengka
+-6.70685	108.31480	7	Mosque	Mesjid Siti Hawa	Sumber jaya Majalengka
+-6.70700	108.33210	58	Other places	Saung tani	Jl. Pancuran Desa Garawangi No.56
+-6.70717	108.32882	33	Shop	Lily Store	Blok kamuningsari, RT.06/RW.06
+-6.70726	108.32982	57	Other places	MSP Autorentcar	Jl. Kamuning
+-6.70734	108.32738	10	School	LPQ Daarul Falah	Blok Minggu
+-6.70734	108.32738	45	Other places	Desa Gelok Mulya	desa gelok mulya
+-6.70739	108.32095	44	Other places	Waroeng Ma Enah	Desa. Sumberjaya Blok. Bongaskidul Rt.04 Rw.05 No. 01
+-6.70753	108.34868	24	Shop	TITO Keripik	Desa banjaran JL KETOS
+-6.70773	108.36248	38	Other places	Paningkiran Loji Sumberjaya Majalengka	Majalengka
+-6.70802	108.34013	14	Shop	Apriliana Janatu Marwa	Jl. Nasional No 05 RT 01 RW 01 Desa Ciborelang Kec Jatiwangi
+-6.70806	108.32862	68	Other places	Kontruksi baja	Majalengka
+-6.70815	108.31406	38	Other places	Smpn 1 Sumberjaya	Majalengka
+-6.70833	108.36151	41	Cafe	Teras Roemah Cafe	Majalengka
+-6.70868	108.36137	71	Other places	Batas Beton	Desa Paningkiran
+-6.70903	108.37736	71	Other places	Barokah Jaya Aluminium	cirebon
+-6.70915	108.36162	13	School	Yayasan Ar-Rosyid	jl raya prapatan Rajagaluh blok pintu air
+-6.70929	108.36115	3	Mosque	Masjid Miftaahussa'aadah	Desa Paningkiran
+-6.70930	108.36343	14	Cafe	X'door Cafe	Paningkiran
+-6.70934	108.36142	22	Government office	Balai Desa Paningkiran	Jl.Suadi Paningkiran
+-6.70936	108.36052	8	Shop	TOKO RADO Plastik & Kelontongan	Jl. Raya Paningkiran Rajagaluh
+-6.70938	108.36093	21	Shop	CK Bandana	TILE ADVENTURE, Jl Raya Prapatan Rajagaluh Paningkiran Sumbe
+-6.70940	108.30928	1	Hospital	Klinik Ar Ridwan Bhakti Medika	Jl. Bandung - Palimanan No.234
+-6.70954	108.35963	37	Restaurant	Mie Ayam Syifa	Desa paningkiran, jln.Prapatan-leuwimunding
+-6.70963	108.30963	48	Other places	PT Perdana Firsta Garment	Jalan Raya Bandung-Cirebon
+-6.70982	108.33023	34	Other places	Grand Tirta Residence	Majalengka
+-6.71004	108.33188	38	Cafe	Bajigur Arma	Majalengka
+-6.71032	108.30843	41	Other places	PT Wintai Garment	Majalengka
+-6.71060	108.32665	26	Mosque	Masjid Jami An-nur Desa Gelok Mulya	Jl. Gelok, mulya, Kec. Sumberjaya, Kabupaten Majalengka, Jaw
+-6.71075	108.30521	18	School	Smp Palasah 2	Majalengka
+-6.71082	108.32574	26	Government office	Kantor Kepala Desa Sumber Jaya	Unnamed Rd No.45455
+-6.71084	108.38223	39	Other places	Gunung Dawa	Jawa
+-6.71099	108.39664	43	Other places	Desa Kedongdong Kidul Kecamatan Dukupuntang Kabupaten Cirebon	Kedongdong kidul
+-6.71130	108.30429	5	Restaurant	Warung Manda	Jalan Palasah
+-6.71204	108.36318	36	Other places	Ci Gorowong	Majalengka
+-6.71206	108.30347	39	Shop	Warung Si Persib	Majalengka
+-6.71223	108.39194	39	Other places	Gunung Picung	Jawa
+-6.71231	108.31069	39	Other places	Bri malausma	Desa malausma,kec malausma
+-6.71251	108.30095	32	Mosque	Masjid Al - Iman Majasuka	Majasuka, Palasah
+-6.71310	108.36015	17	Park	Desa Sepat, Kabupaten Majalengka	Majalengka
+-6.71343	108.30623	37	Other places	PT Kharisma Indah Bestari	Jl. Raya Cirebon - Bandung No.234
+-6.71388	108.38055	39	Other places	Danau Ciranca	Jawa
+-6.71398	108.34718	49	Other places	Blok Neblo Kulon	Blok Neblo, RT.001/Rw002
+-6.71435	108.35464	21	School	Smp Negeri 3 Leuwimunding	Jalan Raya Parungjaya
+-6.71567	108.30328	41	Other places	Pt Baso Balap	Jalan Raya Bandung-Cirebon 21
+-6.71627	108.35573	62	Beauty and barber	Orion Salon	Jl. Desa Sepat, RT.001/RW.001
+-6.71635	108.30321	29	Shop	Optimus Frame	Jalan Raya Bandung-Cirebon
+-6.71685	108.30784	42	Other places	Wika Industri&Konstruksi Majalengka	Majasuka Kecamatan Palasah
+-6.71694	108.30709	6	Restaurant	Rengginang Mama Ros	Jl. Buniwangi, Dusun SukaAsih Rt/003, Rw/003 Desa Buniwangi
+-6.71695	108.31042	16	Shop	MurahnaraCell	jl.palasah
+-6.71731	108.35032	19	Sport	Kolam Pemancingan Mamat	Jl. Gelok
+-6.71743	108.33569	5	Shop	Tiga Saudara putra ELectroNik&furniture	Jalan Raya Ciparai 3
+-6.71776	108.35426	43	Other places	Riskita Mandiri Las	Jalan Raya Ciparai 3
+-6.71781	108.39902	51	Other places	BUMDes Karya Mandiri	ds cikeusal-gempol
+-6.71791	108.35791	17	Park	Desa Sepat, Kabupaten Majalengka	Majalengka
+-6.71795	108.35870	24	Government office	Kantor Kepala Desa Sepat	Majalengka
+-6.71817	108.30236	31	Mosque	Masjid Jami Miftahul Yaqin	Majalengka
+-6.71830	108.30209	26	Cafe	Warung Kopi Haji Otong	Komplek Saung Balong
+-6.71837	108.30212	2	Restaurant	RM. Lesehan Saung Balong	Jl. Bandung Palimanan, Majasuka, Palasah
+-6.72111	108.38333	38	Other places	Gunung Koneng (kulle i Indonesien, lat -6,72, long 108,38)	
+-6.72124	108.35357	7	Restaurant	Sate Om Teteng	Jl. Raya Parungjaya Rt 01 Rw 07 Blok Kliwon Ds
+-6.72140	108.35729	26	Other places	Kolam Renang Banyuloka	Jl. Tugu
+-6.72149	108.35751	1	Cafe	Cafe Banyuloka	Jl prapatan-rajagaluh, tugu jebor
+-6.72196	108.33076	14	Restaurant	Dapur Asmara	blok selasa rt 02 rw 04 desa garawangi
+-6.72249	108.35437	37	Restaurant	RM Tobacco	jl.lewimunding PARAPATAN ds PARUNGJAYA
+-6.72293	108.35582	17	School	Pesantren at-Tamimiyyah	Majalengka
+-6.72301	108.35589	7	Restaurant	Warung Ceu Mena	jln.pondok panjang
+-6.72312	108.33096	59	Other places	MTs Al-Ishlah Garawangi	Desa Indonesia
+-6.72322	108.37734	8	School	RA Nur Siddiq	jln sunan bonang blok nanggerang desa cupang kecamatan gempo
+-6.72332	108.33086	56	Other places	Pondok Pesantren Al-Bukhori Garawangi	Majalengka
+-6.72355	108.33018	34	Mosque	Musholla Al Bukhorie	Majalengka
+-6.72360	108.33007	58	Other places	Bintang Mas Service	Blok Selasa dukuh anyar, RT.01/RW.04
+-6.72401	108.37714	50	Other places	Pemancingan Berkah Lestari	Jalan Sunan Bonang (Pertigaan Jl. Sunan Bonang - Batu Lawang
+-6.72450	108.34471	73	Other places	Koperasi Rajagaluh	Ds Leuwikujang
+-6.72499	108.33319	6	School	SDN Garawangi III	Jl. Ulon Harikukun
+-6.72536	108.33165	42	Shop	yanto collection cv.sumur bandung	Majalengka
+-6.72555	108.36445	41	Other places	Gunung Pendek	Majalengka
+-6.72584	108.38943	37	Other places	Gunung Hanjuang	Jawa
+-6.72611	108.37917	39	Other places	Gunung Jaya (berg i Indonesien, lat -6,73, long 108,38)	
+-6.72612	108.37916	39	Other places	Gunung Jaya	Jawa
+-6.72661	108.35126	1	School	MTs Sabilul Chalim	Jalan Raya Selatan No.09 Leuwimunding
+-6.72661	108.35126	15	Shop	Konveksi Majalengka	Majalengka
+-6.72661	108.35126	16	Restaurant	Hisana Leuwimunding	Depan Pasar Leuwimunding
+-6.72661	108.35126	27	Shop	Palma Shop Majalengka	Dusun Kendasari RW003 / RW007 Ds.Tanjungsari,kec.Leuwimundin
+-6.72661	108.35126	33	Other places	Griya Humania Majalengka	Jalan Rajagaluh-Leuwimunding 9
+-6.72661	108.35126	4	Restaurant	Xeppo Resto	Jln.Parungjaya Blok Kliwon Desa Parungjaya Kec.Leuwimunding
+-6.72661	108.35126	41	Other places	Agung Farm	JL. Dukuh Agung Rt/Rw 002/007 No.56 Desa Mindi, Kec. Leuwimu
+-6.72661	108.35126	45	Other places	Pusat Service Center Elektronik Majalengka	leuwimunding - majalengka
+-6.72661	108.35126	52	Other places	JMBT Printing & Design	leuwimunding
+-6.72661	108.35126	53	Other places	Warung pulsa kuota alhinzhu	Desa Rajawangi Kec. Leuwimunding Kab. Majalengka
+-6.72665	108.34229	40	School	Lembaga Kursus Dan Pelatihan Tiara	Jl. Wirasastra no. 1 Desa Ciparay, Leuwimunding
+-6.72668	108.38125	27	Park	Batu Lawang	Desa cupang kec.gempol kab.cirebon
+-6.72686	108.34223	58	Other places	Madrasah Diniyyah Nurul Ulum II	Jl. Wirasastra Dusun Mekarsari
+-6.72743	108.34570	45	Other places	tugu leuwimunding	leuwimunding
+-6.72771	108.38489	37	Other places	Gunung Leneng	Jawa
+-6.72783	108.38065	32	Other places	Tebing Batulawang	Desa Cupang
+-6.72862	108.36555	37	Other places	Gunung Windu	Majalengka
+-6.72952	108.35040	14	Restaurant	Es Campur Pasundan	Leuwimunding
+-6.72982	108.34983	8	Pharmacy	Isas Apotik	Jalan Raya Leuwimunding 735
+-6.73000	108.38971	39	Other places	Gunung Kidang	Jawa
+-6.73012	108.31563	6	School	SD Negeri Enggalwangi	Majalengka
+-6.73032	108.31120	27	Other places	Cv.rafa PUTRA Mandiri. - RpM	Jl reumah gabug desa Sindang haji kec.palasah\n
+-6.73042	108.30700	24	Shop	Energy Cell	Cekdam, Desa Buniwangi
+-6.73048	108.30736	16	Cafe	Irrigation Lateral Districts, Cekdam, Buniwangi	Cekdam, Buniwangi
+-6.73066	108.34303	36	Other places	Ci Kadondong	Majalengka
+-6.73156	108.31083	22	Sport	Lapangan Buniwangi	Majalengka
+-6.73206	108.34915	68	Other places	SD Mirat lll Shabita	Majalengka
+-6.73235	108.35238	14	Cafe	Kampung Mertua Cafe & Resto	Mirat
+-6.73256	108.33857	6	School	MTs Swasta Nurul Ulum	Jalan Madrasah
+-6.73262	108.34858	8	School	MA Nurul Iman	Jalan Raya Utara 57
+-6.73266	108.35105	18	Hotel	Rumah Sally & Shabita Ayu Mirat	Jl.Mekar saluyu no 67 Desa Mirat, Mirat, Kec. Leuwimunding
+-6.73268	108.34034	66	Other places	La Tahzan Travel	Jl. Madrasah
+-6.73282	108.34081	6	Park	Alun-Alun Desa Ciparay	Jl. Wangsa No.1
+-6.73294	108.34936	65	Other places	Markas Majelis Syubbaanul Musthofa	Majalengka
+-6.73313	108.34893	52	Other places	DESA MIRAT kecamatan leuwimunding	desa mirat
+-6.73318	108.35004	28	Sport	Alun-alun Desa Mirat	Depan Kantor Desa
+-6.73320	108.34843	40	Other places	Bumdes Nugraha	Dusun Mekar Saluyu 004/006 Desa Mirat Kecamatan Leuwimunding
+-6.73320	108.35014	15	Hotel	Blok Minggu Desa Mirat Leuwimunding Majalengka	Blok Minggu Dusun Mekarsaluyu 58Desa Mirat Leuwimunding 4547
+-6.73320	108.35024	24	Government office	Kantor BPD Desa Mirat kec.Leuwimunding Majalengka	Desa Mirat
+-6.73329	108.34823	22	School	SMA Negeri 1 Leuwimunding	Jl. Rajagaluh-Leuwimunding
+-6.73339	108.31041	15	Cafe	Irrigation Lateral Districts, Cekdam, Buniwangi	Cekdam, Buniwangi
+-6.73340	108.31039	14	Cafe	Cekdam tea & tahu sumedang	Jl. Raya Tegal Merak
+-6.73350	108.38635	28	Mosque	Masjid Hijratul Muttaqin	Perumahan GSI
+-6.73361	108.39722	37	Other places	Gunung Petot	Jawa
+-6.73376	108.34803	28	Other places	Puskesmas Leuwimunding	Prapatan Jl. Raya Rajagaluh
+-6.73389	108.34837	41	Other places	Majalengka Elektronik Center / Vip Service tv led - treadmill - mesin	jalan panglipur
+-6.73435	108.34734	53	Other places	SMPN 1 Leuwimunding	Majalengka
+-6.73440	108.34814	53	Other places	Informasi Seputaran DESA MIRAT	Desa Mirat
+-6.73470	108.34991	20	Hotel	Trans Elektronik Centre	ds.Mirat 01 / 06 no.22
+-6.73472	108.32359	28	Sport	Lapang Panjeleran Karangasem Teu Ka Urus	Majalengka
+-6.73487	108.34748	6	School	SDN 4 Leuwimuding	Jl. Prapatan - Rajagaluh
+-6.73498	108.34863	62	Car and motorbike	Kobeto 044 KRS Motor	Dusun Mekar Saluyu RT 01 RW 04 Desa Mirat Kecamatan Leuwimun
+-6.73499	108.32443	46	Other places	MTs Sabilul Huda Karangasem	Jl. Leuwimunding - Palasah No.27
+-6.73500	108.38138	38	Other places	Gunung Bendera	Jawa
+-6.73523	108.32185	38	Shop	Toren Murah Cirebon	Perumahan The Golden Mansion, Blok D/1
+-6.73530	108.32569	68	ATM	Toko BeeBee	Jl. Leuwimunding - Palasah
+-6.73534	108.32549	7	Shop	Detissa Jaya Tiga Saudara	Jl. Leuwimunding - Palasah samping jembatan kebon kalapa,Rt
+-6.73545	108.36382	8	Sport	Wisata Alam Cadas Gantung Majalengka	Desa Mirat
+-6.73578	108.34637	33	Other places	Adilla Fashion Majalengka	prapatan rajagaluh\n
+-6.73590	108.34693	42	Other places	TK-TPA Nurul Iman Leuwimunding	Majalengka
+-6.73591	108.32531	40	Other places	The Golden Mansion Official	Jalan Leuwimunding Palasah, Desa Karangasem, Kec. Leuwimundi
+-6.73591	108.32531	9	Restaurant	Tk Asep Majalengka	Jalan Raya Tugu Leuwimunding - Palasah Desa Karangasem
+-6.73592	108.32531	44	Other places	Ahyar Sewa Rental Mobil Majalengka	Jalan Kebon Kelapa No 3 Desa Karangasem
+-6.73592	108.32531	45	Travel	R-Tour&Travel	Jl. Leuwimunding-Palasah Desa Karangasem
+-6.73616	108.32713	16	Restaurant	Tahu Bulat Mutiara	Jl. Leuwimunding - Palasah
+-6.73629	108.32869	37	Other places	Alam Jaya Mas Majalengka	Karangasem, Leuwimunding, Majalengka
+-6.73642	108.33020	21	Cafe	Kedai Ashima	Majalengka
+-6.73645	108.33033	14	Shop	Azky Gaming	Jalan Leuwimunding-Palasah
+-6.73664	108.34657	64	Other places	Dr. Asep	Jl. Rajagaluh-Leuwimunding
+-6.73674	108.33286	42	Cafe	90 City	Jl. Leuwimunding - Palasah No.18
+-6.73676	108.33271	48	Other places	Majelis Ta'lim Ratib Wa Maulid Al Mustofal Mukhtar	Jalan Raya Ciparay, Desa Ciparay Kecamatan Leuwimunding
+-6.73696	108.34652	24	Restaurant	Kebab Nurr	Majalengka
+-6.73705	108.34646	14	Shop	Udhay Cell	Jalan Rajagaluh-Leuwimunding
+-6.73706	108.34129	61	Other places	Majlis Al Musthofal Mukhtar	Jl. Leuwimunding - Palasah
+-6.73708	108.34640	33	Restaurant	Warung Beunteur Maijoh	Jl. Raya Tugu Barat No.utara, RW.68
+-6.73714	108.34207	16	Shop	Djts Detissa Jaya Tiga Saudara	Jalan Raya Selatan Leuwimunding 3
+-6.73715	108.33994	27	Government office	Karang Taruna "saung urang" - desa Ciparay	Desa Ciparay
+-6.73715	108.33994	54	Other places	Rempah Embassy Store	Jl. Tugu Barat, dusun Karang Anyar, desa Ciparay, kecamatan
+-6.73715	108.34192	43	Other places	Riskita Mandiri Las	Jalan Raya Ciparai 3
+-6.73717	108.33805	26	Shop	Sujo Clothing	Majalengka
+-6.73722	108.34380	41	Other places	Smkn 1 Leuwimunding	Jalan Raya Ciparai 3
+-6.73722	108.34380	45	Travel	Pesona Purnama Wisata	Jalan Raya Ciparai 3
+-6.73723	108.34020	0	Shop	Tiga Saudara Putra Furniture	Jl. Raya Tugu Barat
+-6.73725	108.34317	47	Restaurant	kedai seblak teh yuli	Jl. Leuwimunding - Palasah
+-6.73725	108.34376	6	Shop	Toko Joni Alam Furniture	Majalengka
+-6.73726	108.34337	8	Cafe	Ayana Coffee & Graun	Jl. Raya Tugu Barat Jl. Rajagaluh-Leuwimunding
+-6.73727	108.34363	23	Restaurant	3D Cafe & Resto	Jln Raya
+-6.73738	108.34450	-19	Alfamart	Alfamart	Dusun Pekauman, RT.002/RW.002
+-6.73758	108.34621	14	Shop	Pusat Gadai Indonesia - Leuwimunding	Jl. Raja Galuh Prapatan Blok Jumat RT. 001 RW. 06
+-6.73771	108.34631	22	Restaurant	RFC Group	Jalan Raya Leuwimunding No.Pertigaan
+-6.73775	108.34609	35	Shop	Toko Rahayu Bags, Shoes and Accessories	Majalengka
+-6.73780	108.34616	27	Other places	Tugu Leuwimunding	Tugu Leuwimunding
+-6.73780	108.34616	37	Other places	Griya Humania	Karangasem, Leuwimunding, Majalengka Regency, West Java 4547
+-6.73780	108.34616	50	Other places	Dian Jaya Gordyn	Jl. Raya Tugu Barat, RT.01/RW.03, Ciparay, Kec. Leuwimunding
+-6.73780	108.34616	51	Other places	Ratu Duren Majalengka	jalan raya desa lame kecamatan leuwimunding majalengka
+-6.73781	108.34607	12	Shop	Toko Rahayu Mainan & Aksesoris	Jl. Prapatan-Rajagaluh Tugu Leuwimunding
+-6.73797	108.32600	5	Shop	Devi Collection	Jl KH Abdul syukur 001/005 45473
+-6.73806	108.35059	9	School	DTA Miftahul Ulum Mirat	Majalengka
+-6.73813	108.34606	9	Shop	Toko Boneka Melody Cinta	Jl. Rajagaluh-Leuwimunding
+-6.73847	108.34151	55	Other places	Makam buyut bokor	Gg. Buyut
+-6.73858	108.34615	14	Shop	Tb. Raharja	Jl. Raya Leuwimunding No. 38
+-6.73862	108.38084	39	Other places	Gunung Keusik	Jawa
+-6.73869	108.34608	14	Minimarket	Point Coffee Indomaret	Indomaret Point
+-6.73891	108.34606	29	School	RA Raudlatul Ulum Leuwimunding	Majalengka
+-6.73893	108.34720	17	Mosque	Mushola Abdul Rouf	Jln. Kiyai Abdul Rouf
+-6.73898	108.34528	43	School	LKP Tias Tailor	Jalan Raya Utara, Desa Bantarwaru
+-6.73931	108.34544	17	Shop	Pasar Tradisional Leuwimunding	Majalengka
+-6.73946	108.34569	15	Hotel	Pasar Leuwimunding, Majalengka, Jawa Barat	jalan raya leuwimundingx
+-6.73961	108.34570	14	Restaurant	Baso Mekarsari	Jl. Prapatan - Rajagaluh
+-6.73970	108.34570	10	Shop	Delard Fotocopy	Jalan Rajagaluh-Leuwimunding 9
+-6.73985	108.34532	19	Shop	Burdah Anyaman	Pasar Leuwimunding (pintu selatan pasar, Desa
+-6.73989	108.34556	3	Restaurant	Cyres Pizza	Jl. Raya Heuleut Ds
+-6.73990	108.34563	1	Cafe	Kedai 90	Sebelah Alun-Alun, Jl. Prapatan - Rajagaluh Desa
+-6.74040	108.34538	27	School	SMK ISAS Leuwimunding	Jalan Raya Utara 57
+-6.74055	108.36249	37	Other places	Gunung Sanghiang Dara	Jawa
+-6.74063	108.34541	14	Sport	Lapang Leuwimunding	Lapang Leuwimunding
+-6.74076	108.34112	16	Hotel	Desa Heuleut Leuwimunding	Majalengka
+-6.74078	108.34594	41	Other places	Gedung MWC NU Leuwimunding	Unnamed Road
+-6.74082	108.34541	28	Shop	Mughnii interior	patuanan Leuwimunding Majalengka Jawa barat
+-6.74083	108.34447	2	Cafe	Piknik Cafe	jl raya alun-alun leuwimunding
+-6.74088	108.34540	17	Government office	Kantor Desa Leuwimunding	Majalengka
+-6.74123	108.34555	17	School	SD Negeri Leuwimunding 1	Majalengka
+-6.74126	108.36175	50	Other places	Puncak Bukit Sanghyangdora	Jawa
+-6.74139	108.39000	36	Other places	Ci Kamuning	Palimanan
+-6.74177	108.34544	34	Other places	Western Union	Jl Raya Selatan No 16
+-6.74179	108.34557	45	Other places	Kantorpos Leuwimunding	Jl. Raya Cirebon-Bandung
+-6.74206	108.34459	6	Shop	Pusat Tanaman Hias	Jalan Raya Leuwimunding - Rajagaluh
+-6.74213	108.31602	1	Minimarket	Toko A&D Dua Putra	Jl. Mangle Blok Rabu, RT.012/RW.006
+-6.74222	108.34673	19	Cafe	Mie Ayam Bakso Mas Koko	Jl. Raya Prapatan Rajagaluh
+-6.74231	108.32030	17	Mosque	Majelis Talim Imam Bukhari Patuanan	https://maps.app.goo.gl/cLUbEEjnnWSBFnxe9
+-6.74254	108.34457	31	Shop	Sentra Anyaman	Jalan Raya Leuwimunding Ruko BLOK A-48 D-15
+-6.74267	108.34492	28	Other places	Klinik Hasanah Medika	Jalan Rajagaluh-Leuwimunding 9
+-6.74269	108.34520	10	Hotel	Bukit Sanghyangdora	Desa leuwikujang
+-6.74269	108.34520	14	Place of worship	Santri rimbo	Rimbo leuwikujang leuwimunding majalengka
+-6.74269	108.34520	19	Restaurant	Bimbel Ghaida	Dusun muara l,belakang kantor PLN desa Leuwikujang kecamatan
+-6.74269	108.34520	42	Travel	Ciboer Pass Terasering	Majalengka
+-6.74276	108.34507	14	Restaurant	Bihun Jambak	Jl. raya leuwimunding
+-6.74277	108.39527	38	Other places	Gunung Cikur	Jawa
+-6.74287	108.34492	34	Other places	Majelis Abah Chalim	Jl. Leuwimunding
+-6.74293	108.34511	39	Other places	MA Unggulan Amanatul Ummah	Jl. Raya Selatan Leuwimunding Desa Leuwikujang Kec. Leuwimun
+-6.74317	108.34466	21	School	PKBM Al Hikmah	Jl. Prapatan - Rajagaluh
+-6.74337	108.32367	39	Other places	Vinzi Laundry 1	Jalan Kebun Kelapa, Dusun Bungursari, Blok Jum'at No.3, RT.0
+-6.74337	108.32370	14	Shop	Vin Aquatic	Dusun Bungursari 3, RT.004/RW.001
+-6.74337	108.34399	27	Other places	Adilla Fashion Majalengka	prapatan rajagaluh\n
+-6.74359	108.32094	55	Other places	Ahe Patuanan	Blok Selasa, RT.10/RW.05
+-6.74366	108.33319	39	Other places	Pesantren Roudlotul Anwar	Kp.cisumur-dukuhkawung kec.leuwimunding kab.majalengka
+-6.74378	108.34388	7	Restaurant	Yomart Leuwimunding Majalengka	Jl prapatan rajagaluh, leuwimunding kecamatan leuwimunding k
+-6.74387	108.34402	34	Other places	Bara Barbershop	jl.raya perapatan rajagaluh tugubutara leuwimunding tugu uta
+-6.74444	108.37915	46	Other places	Pegunungan Kromong	Jawa
+-6.74445	108.34431	3	Pharmacy	Apotek Salsabilah Farma	Jalan Persatuan No.25
+-6.74453	108.34371	8	School	SD Negeri Leuwikujang I	Jl. Desa Leuwikujang
+-6.74455	108.34354	34	Restaurant	Nasi Jamblang Ang Alu	Jl. Prapatan - Rajagaluh
+-6.74473	108.34605	23	Church	mesjid nuril qirom	Jl. Desa Leuwikujang
+-6.74486	108.34341	6	Minimarket	Toko Indah Aqua	Jl. Desa Leuwikujang
+-6.74505	108.34321	35	Other places	Karyasela	Jl. Prapatan - Rajagaluh Kecamatan
+-6.74517	108.34301	34	Shop	Toko Planet Jaya	Jl. Prapatan - Rajagaluh
+-6.74517	108.34311	26	Other places	Sanara Printing	Jl. Desa Leuwikujang
+-6.74517	108.34846	36	Other places	Ci Jejeng	Majalengka
+-6.74533	108.34298	61	Travel	Holistik Travel Agent	Heuleut Leuwimunding
+-6.74534	108.34297	68	Other places	Pt Holistik Putra Jaya	Jl. Prapatan - Rajagaluh
+-6.74565	108.34258	40	School	Kangaroo Language Program	Majalengka
+-6.74567	108.34518	50	Other places	Pondok Pesantren Alquran Al-Mardliyyah Pamujaan	Jl. Pamujaan, Blok Pamulyaan Dusun Muara RT/003Rw/001
+-6.74570	108.32316	42	Shop	Salsa Store	Blok Senin, RT/RW 04/09, Desa Patuanan, Kec. Leuwimunding
+-6.74585	108.34258	14	Restaurant	Cafe Ria Jaya	Jalan Prapatan - Rajagaluh
+-6.74594	108.34241	32	Beauty and barber	Temanthecutbarber	Temanthecutbarber, Jl. Prapatan - Rajagaluh, Heuleut, Kec. L
+-6.74594	108.34241	47	Other places	Putra Tani Jaya	Jalan Raya Prapatan-Rajagaluh, Dekat Koramil Leuwimunding
+-6.74612	108.39632	43	Other places	Desa Kedongdong Kidul Kecamatan Dukupuntang Kabupaten Cirebon	Kedongdong kidul
+-6.74626	108.34214	52	Mosque	Masjid Jami Daarul Mutaqien	Majalengka
+-6.74647	108.31198	28	Restaurant	Mie Ayam Pasundan	Majalengka
+-6.74651	108.34334	0	Church	Pondok Pesantren Raudlatul Mubtadiin	Jl. Desa Leuwikujang
+-6.74653	108.34192	4	Shop	Toko Sahabat Tani	Jl. Raya
+-6.74658	108.34190	48	Other places	Gunung JAJAR Sinapeul	kampung Sinapeul
+-6.74663	108.34322	15	Hotel	Blok Minggu Desa Mirat Leuwimunding Majalengka	Blok Minggu Dusun Mekarsaluyu 58Desa Mirat Leuwimunding 4547
+-6.74663	108.34322	28	Shop	Mughnii interior	patuanan Leuwimunding Majalengka Jawa barat
+-6.74680	108.32280	69	Other places	Lebah industri official	Patuanan
+-6.74688	108.33765	50	Other places	Cafe Kita	Jl. Raya Heuleut, Heuleut, Kec. Leuwimunding, Kabupaten Maja
+-6.74693	108.37556	41	Other places	Danau Karamas	Danau Karamas
+-6.74695	108.39471	37	Other places	Gunung Koneng	Jawa
+-6.74701	108.33732	30	Other places	MTsN 1 Majalengka	Jl. Raya Selatan No. 03 Leuwimunding
+-6.74702	108.33635	6	Pharmacy	APOTEK Aslan Farma	Jl. Raya Heuleut
+-6.74703	108.32274	34	Other places	TK Selendang Asih Patuanan	Desa Patuanan, Leuwimunding
+-6.74720	108.33718	29	Restaurant	Kerajinan_Bakul_Bambu	Jalan Raya Heuleut 7
+-6.74721	108.33663	42	Other places	Pesantren Darul Hikmah	Jl. Kedaton
+-6.74771	108.33388	51	Other places	DTA Nasyrul Ulum 2	Majalengka
+-6.74781	108.31296	33	School	SDN Sindanghaji	Majalengka
+-6.74782	108.34068	25	Restaurant	Mari Dimsum	Jl. Prapatan - Rajagaluh
+-6.74783	108.33091	16	Cafe	Seblak Legowo	Majalengka
+-6.74787	108.33680	21	Sport	Lapang Heuleut	Majalengka
+-6.74855	108.33282	22	Cafe	Warung Bendoet#92	Jl. Mekarsari
+-6.74864	108.33088	28	Government office	Kabar Desa Tanjungsari Kec Leuwimundinh dst	jl Heuleut - Tanjungsari
+-6.74922	108.33060	19	Government office	Kantor Kepala Desa Tanjungsari	Tanjungsari, Leuwimunding
+-6.74973	108.34287	27	School	SD Negeri Rajawangi 1	Majalengka
+-6.75000	108.33298	16	School	Ponpes Al-Hikmah Kebon Jati	Majalengka
+-6.75000	108.38299	22	Restaurant	Villa & Restoran Benoah	Jl. Pacet no. 2 Cipanas - Puncak
+-6.75000	108.38299	6	Restaurant	Nicole's Kitchen & Lounge	Jalan Raya Cipanas 1
+-6.75000	108.38299	7	Hotel	Ajo Villa	Cipanas \n
+-6.75003	108.33868	31	Other places	Pondok Pesantren Aminatuzzahro	Jl. Rajagaluh-Leuwimunding
+-6.75008	108.34280	20	Shop	Vizay gordyn	Jl.Rajawangi No.41 pas tanjakan perempatan blok sabtu desa r
+-6.75055	108.37833	52	Other places	Pasir Jagojawa	Jawa
+-6.75070	108.32808	37	Shop	AILY STORE	Dusun Kendasari, RT.002/RW.007
+-6.75072	108.32117	24	Sport	Lapangan Bola Desa Patuanan	Desa Patuanan Samping SD Patuanan 1
+-6.75098	108.32097	65	Other places	Yayasan Nurul Huda Patuanan	Olahraga, Jl. Lapang Blk. Minggu
+-6.75114	108.32720	34	Other places	Warung Bakso Mas Tri	Nanggerang ,leuwimunding
+-6.75176	108.33707	-5	Gas station	Pom Heuleut	Kampung Kadaton
+-6.75196	108.33725	-6	Gas station	Spbu 34.454.16	Majalengka
+-6.75221	108.33729	29	Restaurant	Rm. Raja Pedesan A. Oyak	Majalengka
+-6.75315	108.33669	37	Other places	Ci Mindi (periodiskt vattendrag)	Majalengka
+-6.75329	108.39544	72	Other places	Sosial Yakum	blok karang anyar desa cipanas kecamatan dukupuntang kabupat
+-6.75333	108.39278	37	Other places	Ci Pancur (periodiskt vattendrag)	Palimanan
+-6.75388	108.38416	37	Other places	Gunung Goong	Jawa
+-6.75406	108.31916	10	Shop	Fadhillah Shop	Jl. Raya Patuanan
+-6.75410	108.31945	1	Restaurant	Toko Indah	Blok Kidul, RT.008/RW.002
+-6.75461	108.39865	16	Mosque	Masjid Nurul Huda	Cipanas, Dukupuntang
+-6.75493	108.33593	69	Other places	ArtOnly	Jalan Raya Selatan Leuwimunding 3
+-6.75516	108.33585	37	Other places	Mtsn Leuwimunding	leuwimunding
+-6.75527	108.36526	37	Other places	Gunung Pesahangan	Majalengka
+-6.75533	108.31525	43	Restaurant	Hasbijaya	RT.11/RW03
+-6.75539	108.33575	35	Government office	Dinas BMCK Leuwimunding	Jl. Prapatan - Rajagaluh
+-6.75540	108.31431	46	Other places	Kolam Renang Tria jaya	Jl.Reuma Gabug 02 Desa sindanghaji kecamatan palasah
+-6.75557	108.31697	26	Mosque	Mushola Al-Qodiri	Majalengka
+-6.75583	108.35943	37	Other places	Ci Panumbak	Majalengka
+-6.75604	108.38827	47	Other places	Couplephotography	Jalan Mariwati 18
+-6.75643	108.30076	18	School	Irma SMKN 1 Palasah	Jalan Raya Bandung-Cirebon KM/5
+-6.75649	108.31003	39	Shop	Toko Sakura	Majalengka
+-6.75667	108.37222	37	Other places	Gunung Girinata	Jawa
+-6.75684	108.30968	63	Other places	Horty House	Cikareo city Desa Tarikolot Kec. Palasah
+-6.75714	108.30122	44	Hospital	Rumah Sakit Haryanto	Ds Waringin 5
+-6.75737	108.30882	5	Restaurant	Sate Kambing Pak Oding	Jl. Raya Heuleut
+-6.75742	108.30125	46	Other places	SMP Negeri 1 Palasah	Majalengka
+-6.75749	108.32999	23	Government office	Kantor Kepala Desa Nanggerang	Jl. Ki Wanasari
+-6.75786	108.32724	48	Other places	Lapak Merpati Kolong Meja Lapak Nanggerang	Desa Nanggerang
+-6.75806	108.33749	37	Other places	Ci Mindi (periodiskt vattendrag)	Majalengka
+-6.75824	108.30189	13	Government office	Kantor Kecamatan Palasah	Majalengka
+-6.75833	108.30968	57	Other places	Helpro Photography	Desa karangasem Kec.Leuwimunding
+-6.75859	108.30186	48	Other places	UPTD Puskesmas Waringin	Jalan Raya Waringin Desa No.188
+-6.75883	108.33436	14	Shop	Toko Alfasa Elektronik & Furniture	Jalan tugu barat Leuwimunding
+-6.75883	108.33436	24	Shop	Acr Jaya Store	Jalan Parakan Blok jumat, RT.2/RW.7, Parakan, Leuwimunding (
+-6.75883	108.33436	28	Shop	JuaL Beli Elektronik Leuwimunding Rajagaluh & Sekitar y	HLT Leuwimunding
+-6.75883	108.33436	36	School	Nurul Falah	Enggalwangi-Leuwimunding
+-6.75883	108.33436	39	Other places	Perum.Grand Tirta Residence	Leuwimunding, Majalengka, Indonesia
+-6.75883	108.33436	4	Government office	Kecamatan Leuwimunding	Leuwimunding, Majalengka, Indonesia
+-6.75883	108.33436	43	Other places	Tukang tv	Majalengka
+-6.75883	108.33436	5	Shop	Tiga Saudara electronik & furniture ciparay	Ciparay leuwimunding
+-6.75883	108.33436	50	Other places	Pelung Dhapaser	dusun pasir endah RT/RW 001/001 desa mirat kec.leuwimunding
+-6.75883	108.33436	51	Other places	Khanza Rent Car	782M+R34, Tanjungsari, Kec. Leuwimunding, Kabupaten Majaleng
+-6.75883	108.33436	52	Restaurant	Pt Kaldu Sari Nabati Indonesia	Ciparay, Kec. Leuwimunding, Kabupaten Majalengka, Jawa Barat
+-6.75883	108.33436	62	Other places	Losaria Gorden	jln prapatan Rajagaluh desa sepat sumber jaya majalengka
+-6.75883	108.33436	67	Other places	Rumah Murah Majalengka	Jl. Leuwimunding - Palasah
+-6.75883	108.33436	8	Cafe	Banyuloka CAFÈ & Swimmingpool	Leuwimunding, Majalengka, Indonesia
+-6.75883	108.33436	8	Restaurant	Kampung Mertua Cafe & Resto	Jl Mekar Saluyu (Arah Cadas Gantung) Desa Mirat Kec Leuwimun
+-6.75889	108.33434	27	Other places	SMP Negeri 1 Leuwimunding	Jalan KH Abdul Halim 61
+-6.75889	108.33434	27	School	Ponpes Miftahul Huda Leuwimunding	Moch Tohir. Dusun Pekauman. RT/RW 002/001. No 70. Desa/Kecam
+-6.75889	108.33434	29	Restaurant	Mandala Chicken	TUGU LEUWIMUNDING
+-6.75889	108.33434	52	Other places	BIOLA MOM KID'S & BABY SPA Leuwimunding	Leuwimunding
+-6.75911	108.33394	36	Other places	Warung Bakso Mas Tri	Nanggerang ,leuwimunding
+-6.75944	108.37360	37	Other places	Ci Karamas (vattendrag)	Rajagaluh
+-6.75946	108.30598	7	Restaurant	Kedai Sambal Neng Fiqa	Jl. Raya Tarikolot
+-6.75951	108.33409	20	Restaurant	Kedai Yuni	Jl. Rajagaluh-Leuwimunding No.29
+-6.76056	108.33420	61	Other places	Cv Citra Basic Furniture	Jalan Rajagaluh Leuwimunding
+-6.76056	108.38165	39	Other places	Gunung Embe	Jawa
+-6.76104	108.32483	28	Other places	Pondok Pesantren Darurrohmat	Jl. Sugih Blok Jum'at RT/RW 004/007 Ds. Parakan Kec. Leuwimu
+-6.76192	108.30144	8	Shop	Naomi Cell	Jl. Raya Weragati
+-6.76221	108.33398	53	Other places	Ramdesign24	jl. rajagaluh - Leuwimunding (sebelum bale desa lame sebelah
+-6.76223	108.39415	38	Other places	Gunung Nawa	Jawa
+-6.76250	108.33334	37	Other places	Cv. mitra saluyu	Jalan Desa Nanggerang 1
+-6.76283	108.34180	32	School	SDN Mindi II	Unnamed Road
+-6.76361	108.38638	37	Other places	Gunung Jajar	Jawa
+-6.76394	108.30113	2	Sport	Hippelti Fitness Center	Jl. Raya Weragati
+-6.76416	108.35041	21	Shop	Cv.Maha Karya Export | Jawa	Jalan Desa Leuwilaja No;57 Kec.Sindangwangi Kab.Majalengka
+-6.76417	108.37083	41	Other places	Gunung Goang	Majalengka
+-6.76456	108.38838	6	Health	Perumahan Portia	Jalan Raya Cipanas 20
+-6.76468	108.33093	55	Other places	Bank BRI Leuwimunding	Jalan Raya leuwimunding
+-6.76481	108.30113	26	Sport	Lapangan Sepak Bola Weragati	Jalan Lapang Desa Weragati
+-6.76498	108.32944	39	Other places	Balai Desa Parakan	Ds. Parakan
+-6.76532	108.30127	8	Shop	TK Harum Manis	Jl. Lapang Desa Weragati
+-6.76544	108.33466	24	Health	Bidan Hj. Nunung	Majalengka
+-6.76607	108.30099	43	Other places	Komplek Siwang Sisi Wahangan	Blok Selasa Weragati Palasah majalengka
+-6.76651	108.33513	6	Shop	Krisna JAYA	KRISNA JAYA
+-6.76680	108.30257	17	Hotel	Pondok Pesantren Modern Ar-Rahmat Majalengka	Weragati, Kec. Palasah
+-6.76680	108.30257	29	Other places	Arrahmat.smp.majalengka	Jalan Weragati Selatan, Desa Weragati, Kec. Palasah
+-6.76680	108.30257	53	Other places	MTsN 13 Majalengka	JL WERAGATI KEC. PALASAH KAB. MAJALENGKA
+-6.76722	108.37833	39	Other places	Gunung Putri	Majalengka
+-6.76737	108.30156	9	Bank	Bank BRI	BRI Unit Tarikolot,, Weragati, Palasah
+-6.76768	108.33512	27	Restaurant	Bakso Mas Tri	Majalengka
+-6.76805	108.30160	30	Other places	Pondok Pesantren Modern Nurul Fajri	Desa Weragati Kecamatan Palasah
+-6.76846	108.30171	31	Cafe	Nasi Uduk Mamah Frans	Unnamed Road
+-6.76858	108.30463	34	Cafe	Warposa Kuliner	Majalengka
+-6.76881	108.32866	37	Shop	Gallery Umma	Jl. Raya Desa Parakan
+-6.76890	108.30300	56	Other places	LPK Dua Sobat	Jl. Raya Weragati No.677
+-6.76897	108.33170	37	Other places	Cv. mitra saluyu	Jalan Desa Nanggerang 1
+-6.76899	108.32929	26	Government office	Kantor Kepala Desa Parakan	Majalengka
+-6.76917	108.32860	41	Other places	Kali Hawanganjero	Majalengka
+-6.76945	108.39166	37	Other places	Gunung Sembalong	Majalengka
+-6.76956	108.35368	43	Restaurant	Dapur Hanindhya M.P	Majalengka
+-6.76965	108.36111	40	Cafe	Warung De' Azka	Blok Senin impres kidul
+-6.76968	108.32545	26	Shop	Sumber Tani Sibungsu	Majalengka
+-6.76968	108.32545	27	Shop	Elzidny Moslem Wear	Jl Sigra No 01,Blok Minggu RT 03/RW 02,Parakan,Leuwimunding
+-6.76968	108.32545	39	Other places	Bercocok tanam agar udara jadi bersih dan juga menghasilkan	jalan raya parakan
+-6.76983	108.33604	52	Other places	Ratu Duren Majalengka	jalan raya desa lame kecamatan leuwimunding majalengka
+-6.77001	108.37361	37	Other places	Gunung Kerud	Majalengka
+-6.77009	108.32451	50	Car and motorbike	Maslahat Motor	Desa Parakan leuwimunding majalengka
+-6.77124	108.30459	10	Minimarket	Warung Mang Ayi	Jl. Weragati, Kecamatan Palasah
+-6.77126	108.32175	42	Other places	Sahabat Tani Parakan	68HC+JQ Parakan, Kabupaten Majalengka, Jawa Barat
+-6.77181	108.32475	15	School	Pondok Pesantren Hidayatul Mubtadiiin	Jl Gang pariatna\n
+-6.77194	108.34556	38	Other places	Ci Pereng	Majalengka
+-6.77199	108.30447	46	Other places	TK Islam Ar-Rahmat	Majalengka
+-6.77244	108.30455	26	Other places	Pondok Pesantren Modern Ar-Rahmat	Jl. Weragati Selatan, Desa Weragati, Kecamatana Palasah, Kab
+-6.77254	108.30361	32	School	SMK Ar-Rahmat	Majalengka
+-6.77325	108.32367	37	Shop	Sucy Elektronik	Jl. Sigra
+-6.77351	108.31369	39	Other places	Paskoptam Adventure	blok jumat rt 04 rw 01 desa Trajaya
+-6.77361	108.39888	39	Other places	Gunung Kuda	Majalengka
+-6.77383	108.31678	28	Mosque	Pesantren Al-Fatah	Jalan Raya Utara
+-6.77393	108.36894	39	Sport	Tebing Kandaga	Majalengka
+-6.77440	108.31290	41	Other places	Alun Alun Trajaya	Depan Desa Trajaya
+-6.77491	108.32321	39	School	SDN Parakan 3	Majalengka
+-6.77517	108.33913	46	Other places	Mangkuraga	Blok Mangkuraga Jawa Barat
+-6.77521	108.34016	3	School	LPK Busan Majalengka	Jl. Mutiara No.24
+-6.77524	108.31277	-18	Gas station	POM Mini Yosi	Jalan Raya Utara
+-6.77536	108.37639	17	Hotel	Villa ciboer pass	ciboer
+-6.77536	108.37639	52	Other places	jhony gaseboo bambu	Trtalaksana blok Minggu ds.sindang kec sindang
+-6.77591	108.31855	38	Sport	Lapang Sepak Bola Trajaya	Majalengka
+-6.77591	108.34093	59	Other places	Light Art Revolution	Jl. Mutiara No.9
+-6.77621	108.32478	31	Other places	Zhang Reflexy	Jl. Sigra
+-6.77629	108.38596	49	Other places	Kolam Renang Tirta Indah	Jalan Raya Rajagaluh
+-6.77639	108.38564	38	Other places	Tirta Indah Majalengka	Majalengka
+-6.77639	108.38666	40	Other places	Saluran Irigasi Telagaherang	Majalengka
+-6.77647	108.38562	28	Other places	Tirta Indah Swimming Pool	Keramat Blok Lojiawi, Jl. Raya Rajagaluh, RT.19/RW.08
+-6.77652	108.38567	40	Other places	Tirta Indah Waterpark	Majalengka
+-6.77652	108.39235	49	Other places	Kandanguma yatama	jln. Imam Bonjol arah Majalengka
+-6.77656	108.38545	17	Hotel	Water Boom Tirta Indah	Majalengka
+-6.77657	108.38569	40	Other places	Waterboom Tirta Indah Raja Galuh	Majalengka
+-6.77658	108.33987	55	Other places	LKP Al-Fitriana	Jalan Mutiara 3
+-6.77663	108.33564	36	Hotel	The Pilla	Majalengka
+-6.77673	108.34188	21	School	SMA Negeri 1 Rajagaluh	Jl. Mutiara No. 60 Rajagaluh
+-6.77673	108.34188	31	Other places	SMAN 1 Rajagaluh	Jalan Mutiara 74
+-6.77683	108.34177	45	Other places	Kantor Urusan Agama (KUA) - Kecamatan Rajagaluh	Majalengka
+-6.77688	108.35152	39	Other places	YPI Ibtidaul Huda	Blok Sabtu RT.016/RW.007 Kampung Rendey Lor
+-6.77707	108.37640	18	Restaurant	Durian Sinapeul Pak Ujang	Desa Durian Sinapeul, RT.14/RW.07
+-6.77728	108.39039	62	Other places	CV. Global Jaya Stone	Jl. Rajagaluh-Kramat blok 1 Pengkolan ( Depan Gang Pakuwon D
+-6.77730	108.38966	29	Park	Buper telagapancar	Desa Lengkongkulon
+-6.77730	108.38988	1	Shop	Batu Alam Berkah Falmos	Jl. Raya Imam Bonjol
+-6.77731	108.34245	22	Shop	Distributor Jilbab Afra Ciayumajakuning	Jalan Mutiara 3
+-6.77731	108.34245	45	Restaurant	Eskrimbox majalengka	Jalan Mutiara 3
+-6.77741	108.38778	8	Minimarket	D'Naya Cell	Jl. Raya Rajagaluh - Kramat Rt. 4 Rw. 1 No. 5 Desa
+-6.77742	108.38766	87	ATM	Bank BRI ATM	Jl. Jaksa Naranata No.165
+-6.77746	108.39222	26	Other places	Sdtq Ibnu Hajar	Jalan Imam Bonjol 1
+-6.77749	108.39181	49	Other places	UD lingga jaya	Jalan Desa Lengkong Kulon 2
+-6.77762	108.38680	25	Restaurant	RM. Padang Harapan Jaya	Jl. Raya Imam Bonjol Rt01/Rw0w
+-6.77766	108.38588	9	Restaurant	Warung Makan Neng Gita	Jl. Raya Rajagaluh, Kramat
+-6.77776	108.34226	45	Other places	Kantor Cabang Telkom Rajagaluh-Rajagaluh	Jalan Mutiara
+-6.77780	108.34281	29	Other places	Kantorpos Rajagaluh	Jl. Mutiara No 2Rajagaluh Lor, Rajagaluh Lor, Rajagaluh
+-6.77782	108.30865	36	Government office	Kantor Kepala Desa Nanggewer	Majalengka
+-6.77792	108.37566	65	Other places	Rafka Rifky Putra	Durian Sinapeul No.05, RT.014/RW.007
+-6.77794	108.38279	43	Other places	Sman 1 Sindangwangi	JL. RAYA JEURUKLEUEUT SINDANGWANGI
+-6.77796	108.39514	65	Other places	Gallery Tiga Saudara	Majalengka
+-6.77798	108.34283	3	Shop	Optik B. Riski Rajagaluh	Jalan Mutiara 26
+-6.77800	108.34305	27	Other places	Bank Majalengka Cabang Rajagaluh	Jalan Mutiara 74
+-6.77801	108.34298	1	Restaurant	Kedai Mindo	Jalan Mutiara 74
+-6.77804	108.34299	34	Other places	Western Union	Jl Mutiara No 2
+-6.77805	108.34305	17	Sport	Den Futsal	rajagaluh
+-6.77805	108.39954	25	Shop	Putujaya	Jl. Nyi Ageng Serang, RT.03/RW.01
+-6.77806	108.34308	8	Shop	Burenell Distro	Jl. Mutiara
+-6.77812	108.38290	32	School	SMA Negeri 1 Sindangwangi	Majalengka
+-6.77818	108.38440	6	Shop	RB Wedding Gallery	Jl. Raya Rajagaluh
+-6.77826	108.37449	47	Shop	Wartel Lingkungan Kecil Industri	Jalan Soekarno-Hatta Km 13,8
+-6.77830	108.39953	52	Other places	Islamic Boarding School Hajar Abyadl	Blok Desa Gg. Loji
+-6.77833	108.39001	37	Other places	Gunung Pakuwon	Majalengka
+-6.77844	108.37772	37	Shop	Dini Gorden	Jl. Raya Jerukleueut No.16
+-6.77845	108.38245	49	Other places	Polsek Sindang Wangi	Jl. Raya Sindangwangi
+-6.77854	108.38298	5	Shop	Tirta Jaya Fashion	Jl. Raya Jerukleueut Depan SMAN 1
+-6.77861	108.38332	37	Other places	Ci Borongsong	Majalengka
+-6.77879	108.38132	7	Mosque	Masjid AL-Amanah, Sindangwangi	Jalan Imam Bonjol
+-6.77888	108.34798	15	Shop	CV Maha Karya Export	JL. Lontangsari Desa No.:57
+-6.77895	108.38373	38	Other places	Tirta Indah Waterpark	Majalengka
+-6.77906	108.38041	26	Shop	Shakila Olshop	Jl. Raya Rajagaluh Ujungberung, Jerukleueut, Kec. Sindangwan
+-6.77906	108.38041	39	Other places	RBwedding	Jalan Rajagaluh Keramat, Desa Jerukleueut Sindangwangi Majal
+-6.77910	108.37955	12	Restaurant	Sentra Durian Sinapeul	Jalan Rajagaluh
+-6.77915	108.38052	52	Beauty and barber	A. Allna Salon	samping pom bensin, Jl. Raya Rajagaluh, Kramat Durian Sinape
+-6.77917	108.34455	8	School	SMP Negeri 1 Rajagaluh	Majalengka
+-6.77917	108.37969	26	Shop	Alpukat Kocok Shakila	Jl. Rajagaluh - Kramat (Depan SPBU Sinapeul) Sindangwangi
+-6.77926	108.34450	69	Other places	Aldi BMT Al-Bahjah	Jalan Mutiara 3
+-6.77932	108.37869	41	Restaurant	Online jaya steel	Majalengka
+-6.77932	108.39250	23	Restaurant	Pasar Ikan Segar Lengkong Kulon	Majalengka
+-6.77934	108.37992	-23	Gas station	SPBU Sinapeul	Jl. Raya Ujungberung
+-6.77937	108.39223	11	Restaurant	PUTRA KSM Pasar Ikan Air Tawar Majalengka	Majalengka
+-6.77940	108.34470	6	Bank	Perumda BPR Majalengka Cabang Rajagaluh	Jl. Mutiara, No. 39, Rajagaluh
+-6.77940	108.37866	2	Hotel	Bukit Perwira	Blok Asem Dua
+-6.77940	108.37866	20	Government office	Kandaga Waterpark	JL. Pondok sapi Blok Wage Desa Sindangwangi. Kec Sindangwang
+-6.77940	108.37866	21	Government office	Karang Taruna Mekar Wangi Sindangwangi	JL. Lawang Gada Blok Pon Desa Sindangwangi. Kec Sindangwangi
+-6.77940	108.37866	26	Cafe	Binuang Integral Park	Majalengka
+-6.77940	108.37866	26	Cafe	Gapoktan Fajar Agung	Majalengka
+-6.77947	108.34479	3	Government office	Kantor Kecamatan Rajagaluh	Jalan Mutiara No. 189, Rajagaluh Lor, Rajagaluh
+-6.77948	108.37896	33	Cafe	Es Kelapa 99	Majalengka
+-6.77970	108.37531	9	Restaurant	Bapak Ulun Rumah Makan	Jalan Raya Rajagaluh
+-6.77971	108.34469	21	Restaurant	Warung Mamah Ende	Jalan Pangeran Muhammad
+-6.77973	108.37654	39	Restaurant	Neng Euis Rumah Makan	Jalan Raya Rajagaluh, Sumber Majalengka
+-6.77987	108.37688	29	Other places	Sdtq Ibnu Hajar	Jalan Imam Bonjol 1
+-6.78001	108.37600	7	Shop	TB Mekar Jaya	Jl. Raya Ujungberung
+-6.78006	108.37568	10	Sport	Bumdes Telar Maja Desa Ujungberung	Blok Desa Lama Desa Ujungberung Kecamatan Sindangwangi Kab
+-6.78006	108.37568	11	Sport	Tirta Indah Waterboom Majalengka	Jl. Rajagaluh - Kramat Ds. Ujungberung Sindangwangi - Majale
+-6.78006	108.37568	2	Restaurant	RM. Sari Tani	Jl. Raya Rajagaluh, Ujungberung Sindangwangi
+-6.78006	108.37568	4	Restaurant	Durian Shakila	Durian Shakila, Jl. Raya Rajagaluh Ujungberung, Jerukleueut
+-6.78024	108.39270	25	Government office	Pemdes Lengkong Wetan	Jl. Lengkong nomor 01 Desa Lengkong Wetan Kecamatan Sindangw
+-6.78024	108.39270	27	Sport	sultan sport ss	jl.lengkong baligo
+-6.78024	108.39270	47	Other places	Sinom Jaya Batu Alam	Jalan Desa Lengkong Kulon 2
+-6.78050	108.34540	42	Other places	Bukit Kanaga	desa cipulus
+-6.78072	108.37030	30	Restaurant	Saung Duren Ngki Djack	Majalengka
+-6.78077	108.37334	4	Restaurant	Kedai Seblak & Mie Yamso	Jl. Raya Rajagaluh Jl. Raya Ujungberung
+-6.78079	108.37305	26	Shop	Alpukat Kocok Shakila	Jl. Rajagaluh - Kramat (Depan SPBU Sinapeul) Sindangwangi
+-6.78080	108.34556	32	Other places	SMAN 1 Rajagaluh	Jalan Mutiara 74
+-6.78080	108.34556	34	Other places	Bank Majalengka Cabang Rajagaluh	Jalan Mutiara 74
+-6.78080	108.34556	9	Sport	DN. Waterplay	Jln. Mutiara Rajagaluh
+-6.78083	108.37333	16	Hotel	Pondok Sapi , Wage	Jl. Raya Jeruk Leueut
+-6.78083	108.38665	38	Other places	Gunung Lampitbiru	Majalengka
+-6.78087	108.37405	34	Mosque	Masjid Al Anshoriyah	Majalengka
+-6.78088	108.36709	40	Other places	putri_cahaya_batu_alam	Majalengka
+-6.78088	108.37406	14	School	TK TUNAS Bangsa Sindangwangi	Blok wage Desa Sindangwangi kec. sindangwangi kab. majalengk
+-6.78116	108.39735	25	School	MTs Hasbur Rachman Alif	Majalengka
+-6.78128	108.34569	39	Restaurant	Depot Isuka Ice Rajagaluh	Majalengka
+-6.78136	108.34589	68	Other places	Rmh iplik	RT.03/RW.3
+-6.78137	108.37238	29	Other places	Pondok Pesantren Sabilul Mardiyyah	Majalengka
+-6.78139	108.37228	50	Other places	Boga Milik	Jalan Lengkong Kiai 1
+-6.78142	108.37234	51	Other places	Mak Alhazen	Komplek Pon-Pen Sabilul Mardiyyah, Jl. Raya Rajagaluh, Gg. P
+-6.78144	108.37228	14	Shop	Batu Alam Dan Batu Nisan	ds bobos kec dukupuntang
+-6.78144	108.37228	48	Travel	Ojek wisata	Majalengka
+-6.78145	108.36420	1	Shop	Mumtaz Jati Furniture Cirebon	Jl. Raya Rajagaluh Ujung Berung Sumber, Buahkapas, Sindangwa
+-6.78145	108.37229	2	Hotel	Sari Leueut Suramadu	Jalan PD Sapi Sindangwangi
+-6.78147	108.36591	18	Restaurant	Warung Nasi Khas Sunda Mang Ulun	Jl. Raya Ujungberung
+-6.78151	108.36151	35	Restaurant	Warnas Ceu Amah	Jl. Raya Rajagaluh
+-6.78151	108.36660	25	Restaurant	Lesehan Saung Bambu	Jl. Raya Ujungberung
+-6.78152	108.36774	14	Restaurant	Bukit Perwira Cafe and Resto	Blok Asem 2 Desa Ujungberung
+-6.78152	108.36774	72	Other places	Ice Durian Alayna	Ds. Ujungberung Kec. Sindangwangi Majalengka
+-6.78156	108.36593	14	Restaurant	Rumah Makan Pak Ulun	Jalan Raya Rajagaluh, Kramat Blok asem dua, RT.003/RW.005
+-6.78157	108.36685	8	Shop	Harmoni Distro	Jl. Raya Rajagaluh
+-6.78158	108.37291	2	School	MIS Unggulan Maarif Tunas Bangsa Sindangwangi	Jl. Raya Sindangwangi
+-6.78161	108.36397	14	School	SMK Karnas Sindangwangi	Majalengka
+-6.78173	108.37132	2	Restaurant	Rumah Makan Lesehan Neng Euis	Jl. Ujungberung - Rajagaluh RT.10/RW.05, Sumber, Ujungberung
+-6.78175	108.34270	16	Clinic	Nawawi Dental Tempat Perawatan & Estetika Gigi Cabang Rajagaluh	Gang Karang Anyar No.Blok A, RT.004/RW.001
+-6.78177	108.36469	11	Restaurant	Rumah Makan Sari Tani	Jl. Raya Rajagaluh Ujung Berung Sumber, blok selasa, RT./rw/
+-6.78184	108.34567	45	Other places	Pondok Pesantren Mansyaut Tholibin	Majalengka
+-6.78192	108.36446	2	Restaurant	RM. Sari Tani	Jl. Raya Rajagaluh, Ujungberung Sindangwangi
+-6.78193	108.36928	14	School	Sdn Ujungberung 1	Jalan Imam Bonjol
+-6.78197	108.34606	33	Other places	PT Kresna Reksa Finance Posko Rajagaluh	Jl. Mutiara No.8 Blk C
+-6.78202	108.34679	54	Other places	Pondok Pesantren Miftahul Ilmi	Rajagaluh Lor No. 50
+-6.78209	108.35270	45	Other places	SMP Al-Tafaqquh Fiddin	JL. Raya Rajagaluh Kramat, Km. 1, Leuwilaja, Sindangwangi
+-6.78213	108.35950	53	Other places	Perkebunan Buah Bandong	Desa Buahkapas RT 09 RW 04 Kecamatan Sindangwangi Kabupaten
+-6.78221	108.34637	72	Other places	Sinsil. PT	Jalan Prapatan-Budur
+-6.78223	108.34566	45	Restaurant	Donat Madu Cihanjuang, Cab. Rajagaluh	Jl. Raya Rajagaluh
+-6.78224	108.35289	1	Hotel	Pondok Pesantren Mursyidul Falaah	Jl. Raya Timur Rajagaluh-Kramat Km 01, Blok Jum"at RT.001 RW
+-6.78227	108.34644	41	School	SMP Bina Taruna	Jl. Mutiara No.49
+-6.78227	108.34647	9	School	SD Negeri II Anjatan	Jl. Mutiara No.49
+-6.78230	108.34581	7	School	MTs Swasta Pui Rajagaluh	Jalan Kyai Haji Akso 1
+-6.78230	108.35796	26	Other places	Al-Bussaina	Jalan Raya Buahkapas
+-6.78232	108.34592	14	Car and motorbike	Yamaha Rajagaluh Jaya Motor	Jalan Mutiara Rajagaluh Lor 9
+-6.78233	108.34573	31	Pharmacy	Apotek Mutiara	Majalengka
+-6.78235	108.35880	47	Cafe	Amberley Koffie	Bl. Selasa, RT.006/RW.003
+-6.78249	108.35281	13	Hotel	Mursyidul Falaah Leuwilaja-Sindang Wangi-Majalengka	Leuwilaja-sindang wangi
+-6.78255	108.35654	39	Shop	Lia Cell	Majalengka
+-6.78256	108.35775	8	Restaurant	Rumah Makan Bhatarha	Jl. Raya Rajagaluh Kramat No.Km, RW.01
+-6.78262	108.35209	41	Other places	DKM Al Mubin Leuwilaja	Desa Leuwilaja Kecamatan Sindangwangi
+-6.78266	108.34579	7	Pharmacy	Apotek Global	Jl. Mutiara No.5
+-6.78268	108.35462	14	Restaurant	Toko Bqgora	Jalan Raya Rajagaluh KM 1, Leuwilaja, Sindangwangi
+-6.78268	108.35615	14	Restaurant	Mie YMN 33	Blok Sabtu, RT.03/RW.02
+-6.78269	108.35023	6	Hospital	Apotek Syifa Farma	Jalan Nurkamal Terminal Gunung Rajagaluh-Majalengka
+-6.78269	108.35656	64	Other places	Alfero musik studio	Majalengka
+-6.78277	108.34581	56	Other places	Sumber Alam Rattan CV	Ds Leuwilaja
+-6.78287	108.35430	43	Other places	MTs Siti Khadijah	Jl. Raya Rajagaluh Sumber No.KM 01
+-6.78288	108.35374	64	Car and motorbike	San's Motor	Majalengka
+-6.78298	108.35610	34	Car and motorbike	Bhotoy Racing Concept	Jl. Raya Rajagaluh No.16
+-6.78306	108.34586	7	Sport	Ujang Sport Rajagaluh	Jl. KH Abdul Chalim No.10
+-6.78306	108.35361	47	Other places	Pondok Pesantren Bustanun Nasyi'in	Jl. Raya Rajagaluh No.18 KM 01
+-6.78308	108.34827	33	Sport	Gumilang Futsal	Jl. Pangeran Muhamad No.6
+-6.78309	108.34824	40	Car and motorbike	Gumilang Motor	Jalan Raya Rajagaluh
+-6.78320	108.34576	31	Other places	Rubby Electronic Service	Jln. Mutiara Komplek Ruko.15
+-6.78327	108.37608	14	Hotel	Sari Leueut Suramadu	Jalan PD Sapi Sindangwangi
+-6.78333	108.33298	49	Other places	Tipasundan Design	Jl. Pangeran Muhammad Rajagaluh, Majalengka, Jawa Barat
+-6.78333	108.33298	51	Other places	Berkah Tani Bersaudara- Saung Jangkung	Jl. RAYA RAJAGALUH- CIGASONG
+-6.78333	108.33333	37	Other places	Ci Kadongdang	Rajagaluh
+-6.78334	108.34593	33	Restaurant	Aki Anom Fried Chicken	Majalengka
+-6.78346	108.34595	37	Shop	Surya Toys	Jl. Mutiara
+-6.78346	108.34605	14	Clinic	Optik D'Santika	Jalan Mutiara 3
+-6.78347	108.34770	50	Other places	Jembatan Ciputri	Jl. Pangeran Muhamad No.6
+-6.78348	108.34596	32	Beauty and barber	Salon Shafira	Jl. Mutiara No.Desa
+-6.78350	108.34515	15	Restaurant	Hasbi Catering	Gg. Jatiroke
+-6.78353	108.34597	24	Restaurant	Baso AA	Jl. Mutiara, Desa No.3
+-6.78357	108.34596	22	Bank	BRI Rajagaluh	Jl. Mutiara No.RT.01 Blok B No. 34, RT.01/RW.04
+-6.78360	108.34606	39	Restaurant	Warteg Jaya	Majalengka
+-6.78365	108.34695	7	Restaurant	Martabak Mavia	Jl. Pangeran Muhamad No.6
+-6.78371	108.34712	8	Restaurant	Kukuriuk	Jl. Pangeran Moh
+-6.78374	108.34629	32	Shop	Prima Photo Rajagaluh	Majalengka
+-6.78374	108.34672	12	Shop	Fortuna	Jl. Pangeran Muhamad
+-6.78375	108.34747	36	Other places	Ci Putri	Majalengka
+-6.78384	108.34632	43	Car and motorbike	Mitra Teknik Mandiri	jl.pangeran muhamad blok kliwon rajagaluh
+-6.78385	108.34602	65	Other places	Setia Budi Abadi	Jl. Pangeran Muhamad No.2
+-6.78386	108.34583	39	Other places	Pusat Gadai Indonesia - Rajagaluh	RT/RW 001/002,Jl. Cirebon Majalengka
+-6.78388	108.34425	25	Bank	Bank BJB	Jalan Pangeran Muhammad 26
+-6.78388	108.34748	9	Cafe	Warkop Ciputri	Jl. K.H. Aqsho
+-6.78391	108.34589	28	Other places	Terminal Rajagaluh	Jalan Pangeran Muhammad
+-6.78393	108.34486	-21	Indomaret	Indomaret	Jalan Pangeran Mahmud Rt. 21/05
+-6.78397	108.34515	44	Shop	PIKI FRAGRANCE (Refill Parfume)	Jl. Pangeran Muhamad No.2
+-6.78400	108.34513	6	Restaurant	Dimsum Kysah	Jl. Pangeran Muhamad
+-6.78402	108.34479	14	Beauty and barber	DAN+DAN Rajagaluh Majalengka	Jl. Pangeran Muhammad, Rt. 1/2, Desa Rajagaluh Lor,Kab Majal
+-6.78406	108.34518	9	Restaurant	Abey Fried Chicken	Jalan Pangeran Muhammad
+-6.78408	108.34461	93	ATM	ATM Bank BJB	Jl. Raya Wado - Malangbong No.Km 6, RT.4/RW.1
+-6.78409	108.34560	8	Restaurant	Bubur Sop Ayam SN	Jl. Pangeran Muhamad No.184
+-6.78412	108.34519	12	Bank	Bank Mandiri	Jl. Pangeran Muhammad, Desa Rajagaluh Lor, Rajagaluh
+-6.78415	108.33976	21	Restaurant	Warung Mamah Ende	Jalan Pangeran Muhammad
+-6.78417	108.34483	34	Car and motorbike	Planet Ban	Majale, Jl. Pangeran Muhamad Rt. 001/ 005 Desa Rajagaluh Kec
+-6.78419	108.35762	27	Mosque	Masjid Al Barokah	Buah Kapas, Sidawangi
+-6.78421	108.34460	33	Restaurant	Baso Laksana	Jl. Pangeran Muhamad
+-6.78424	108.34576	23	Minimarket	DN Toserba	Terminal Bis, Jl. Pangeran Muhamad, Desa
+-6.78431	108.34527	36	School	Informasi Kerja Ke Korea	Jalan Pangeran Muhammad 4
+-6.78434	108.34520	48	Other places	rajagaluh.com	Majalengka
+-6.78436	108.34358	2	Shop	Akhbar Cell 2 Rajagaluh	Jl. Pangeran Muhamad No.5
+-6.78436	108.39214	54	Other places	Hidayah Lengkongkulon	Jalan Desa Lengkong Kulon 2
+-6.78439	108.34446	20	Government office	Desa Rajagaluh	Jalan Pangeran Muhammad 1
+-6.78444	108.34354	4	Shop	Makmur Service iPhone & Android	Jl. Pangeran Muhamad No.24
+-6.78444	108.39528	37	Other places	Ci Bingcarung	Majalengka
+-6.78449	108.34333	48	Other places	Tipasundan Design	Jl. Pangeran Muhammad Rajagaluh, Majalengka, Jawa Barat
+-6.78450	108.34333	8	Restaurant	Baso Rudal	Majalengka
+-6.78450	108.34389	25	Shop	Sehu Cell	Jl. Pangeran Muhamad
+-6.78452	108.34321	28	Other places	Formula Komputer	Jl. Pangeran Muhamad
+-6.78453	108.34277	10	Restaurant	Arise Frozen Food Rajagaluh	Jl. Pangeran Muhamad
+-6.78453	108.34309	23	Shop	ISMyWear	Jl. Raya Cipinang Blok Pon RT 10 RW 03 Kecamatan Rajagaluh
+-6.78454	108.34265	5	School	SDN Rajagaluh Lor 1	Jl. Pangeran Muhamad No.2
+-6.78462	108.33890	53	Other places	Man Rajagaluh	Jl. Raya Barat Cipinang 228
+-6.78463	108.34299	43	Cafe	Comro Jelethot	Majalengka
+-6.78466	108.33858	17	Shop	Abdul Ghani Sandang Store	Jl Raya Simpang 3 Cipinang Arah Rajagaluh Jatiwangi, Desa Ci
+-6.78469	108.34272	13	Shop	Yumna Cell	Jalan Andansari Rt 02/02 Ds. Singawada Kec. Rajagaluh
+-6.78469	108.34272	37	Other places	Panineungan camping ground	desa payung
+-6.78469	108.34272	51	Other places	denada_sanggar_rias	jln dukuh lebak-pasirkumbung\nblok minggu\ndusun pasir\ndesa
+-6.78472	108.34972	36	Other places	Ci Putri	Majalengka
+-6.78473	108.34828	33	School	Pondok Pesantren Labuda	Gg. Indangsari
+-6.78477	108.34267	4	School	SD Negeri Rajagaluh 1	Jl. Pangeran Muhamad No.26
+-6.78478	108.39280	49	Other places	UD lingga jaya	Jalan Desa Lengkong Kulon 2
+-6.78483	108.34225	55	Other places	dr. Putri F. Bambang	Jl. Pangeran Muhamad
+-6.78483	108.34656	17	Restaurant	Pasar Tradisional Rajagaluh	Jl. Pangeran Muhamad
+-6.78486	108.34680	42	Shop	Chila Pet Shop	Jl. Anurkamal Rajagaluh
+-6.78491	108.34157	19	Restaurant	Roti Johns Bos gallant	Ds rajagaluh kecamatan rajagaluh kab majalengka depan konter
+-6.78491	108.34157	3	Shop	Yumna Collection	Jalan Andansari Rt 02/02 Ds. Singawada Kec. Rajagaluh
+-6.78491	108.34565	11	Mosque	Masjid Al Himmah	Majalengka
+-6.78493	108.34142	30	Bank	bank bjb KCP Rajagaluh	Jl. Pangeran Muhamad No.17 Blok A, RT.001/RW.001
+-6.78500	108.34518	46	Other places	Pengobatan Alternatif Therapy Totok & Pijat Saraf Al Famory	Majalengka
+-6.78521	108.34750	57	Beauty and barber	Salim Salon	Jl. K.H. Aqsho
+-6.78547	108.38802	52	Other places	UD Lingga Jaya	jl darma bakti kelurahan bukit kemuning lampung utara
+-6.78548	108.34036	10	Car and motorbike	HBM	Jl. Pangeran Muhamad
+-6.78554	108.34101	27	Shop	Alpukat Kocok Shakila	Jl. Rajagaluh - Kramat (Depan SPBU Sinapeul) Sindangwangi
+-6.78556	108.34028	10	School	Daarul Amanah Singawada	Dusun andansari rt 003 rw 003, desa singawada, kec Rajagaluh
+-6.78556	108.34028	28	Other places	Cikadongdong River Tubing	Desa payung kecamatan Rajagaluh
+-6.78556	108.34028	49	Other places	KMB Vapestore	Jalan Raya Desa 1
+-6.78556	108.34028	53	Beauty and barber	Ayu Cosmetics Dan Syar'i	Majalengka
+-6.78556	108.34028	7	Cafe	Kedai Sin Herbal Sinamelia Majalengka	Jln Raya Rajagaluh - Sindang km 4 pintu masuk wisata Curug T
+-6.78569	108.33968	18	Sport	DIAN MINI MOTOR Cipinang	Majalengka
+-6.78569	108.33968	28	Restaurant	Durian Sinapeul Atang D'Legiet Mania	jalan rajagaluh
+-6.78569	108.33968	42	Other places	SMAN 1 Leuwimunding	Jl. Rajagaluh-Leuwimunding, Rajagaluh, Kec. Leuwimunding, Ka
+-6.78569	108.33968	52	Other places	AHASS Gumilang MOTOR	Jl.Raya Rajagaluh
+-6.78569	108.33968	54	Other places	Trusmiland Majalengka	Jl. Raya Majalengka - Rajagaluh
+-6.78569	108.33968	56	Other places	Janawi Island	Payung - Rajagaluh
+-6.78569	108.34175	9	Sport	Lapang Galuh Pakuan	Gg. Lapang Galuh Pakuan
+-6.78572	108.33961	46	Shop	Akaraflora Penghijauan	Rajagaluh
+-6.78572	108.33961	70	Other places	Tunas Bumi Nusantara	Jalan Prapatan - Rajagaluh 60
+-6.78573	108.33963	16	Cafe	Om Heng Coffee	Jl. Pangeran Muhamad
+-6.78579	108.33456	24	Church	majelis ta'lim Sabilul Huda	Jl.Bunut Blok.Pahing 006/002 (Kpg.Bunut), Cipinang
+-6.78579	108.33941	11	Shop	Akhbar Cell 1 Cipinang	Jl. Pangeran Muhamad Blok Wage Desa
+-6.78580	108.33941	24	Government office	Buyut mangsur	Majalengka
+-6.78580	108.33941	35	Travel	BUMDes Pandansari Jerukleueut	Jl. Raya Sinapeul Desa Jerukleueut Kec. Sindangwangi
+-6.78580	108.33941	47	Other places	Aris tani holtikultura	Desa pajajar kecamatan rajagaluh kabupaten majalengka
+-6.78587	108.33966	65	Other places	KangLogo	Majalengka
+-6.78587	108.34770	3	Shop	Toko Bagora, Bawang Goreng Rajagaluh	Jl. K.H. Aqsho
+-6.78600	108.33941	32	Restaurant	Rocket Chicken	Majalengka
+-6.78624	108.34767	32	Beauty and barber	Arun Juliet Salon	Jl. K.H. Aqsho
+-6.78625	108.34602	42	Bank	Koperasi Mitraniaga	JL Pangeran Muhamad, Sumber Jaya, Psr Panjalin
+-6.78629	108.34297	20	School	Pondok Pesantren Daar Al Tarbiyah	Jl. Yudapati No.33/34
+-6.78637	108.37834	43	Shop	Reng Layeus Bambu Kayu	Majalengka
+-6.78647	108.33845	14	Restaurant	Neptunus Frozen Food	Jalan Pangeran Muhamad
+-6.78658	108.33829	32	Car and motorbike	Sinar Jaya Motor	Jl. Pangeran Muhamad
+-6.78667	108.34469	24	School	DTA Arrohim	Blok Wage
+-6.78687	108.34776	26	Car and motorbike	Yamaha Rajagaluh Jaya Motor	Jalan Raja Galuh Kidul 13
+-6.78687	108.34776	43	Travel	Blok Dangdeur, Rajagaluh Kidul	Jalan Raja Galuh Kidul 13
+-6.78687	108.35269	5	School	PPRH Manba'ul Huda Paria	Jl. Bojong
+-6.78698	108.34747	25	Cafe	Seblak Shakilla	Majalengka
+-6.78698	108.34794	22	Cafe	sonocoffeerjl_id	JALAN RAYA RAJAGALUH - LEUWIMUNDING
+-6.78701	108.33749	22	Shop	ISMyWear Fashion Store	Jl. Raya Cipinang Blok Pon, RT.10/RW.03
+-6.78704	108.34774	5	Sport	Majalengka Outdoor	Jl. K.H. Aqsho
+-6.78705	108.33750	42	Shop	My Wear	Majalengka
+-6.78706	108.33816	7	Government office	Balai Desa Cipinang	Jl. Pangeran Muhamad
+-6.78712	108.34682	7	Pharmacy	Apotik Cahaya Sehat	Jalan Dangdeur
+-6.78718	108.33752	65	Other places	Dian Sport Wear	Jlan Raya
+-6.78724	108.33813	30	Mosque	Masjid Al-Hidayah	Jl. Pangeran Muhamad
+-6.78732	108.33720	19	Restaurant	Warung Mamah Ende	Jalan Pangeran Muhammad
+-6.78738	108.37901	30	School	SD Negeri Jerukleueut	Majalengka
+-6.78741	108.34505	7	Hospital	Puskesmas Rajagaluh	Jl. Yudapati
+-6.78751	108.33669	9	Shop	Axel Dekor	Jl. Simpang Tiga
+-6.78759	108.37672	25	Government office	Kantor Kecamatan Sindangwangi	Majalengka
+-6.78763	108.34658	8	Minimarket	Maryonk	Jl. Cakraningrat
+-6.78766	108.33645	7	Restaurant	Toko Sembako Djadajat	Jl. Simpang Tiga Desa
+-6.78768	108.33664	20	Restaurant	Warung Sate Mang Emeng	Majalengka
+-6.78777	108.34657	5	Bank	BRI Ciputri	Jl. Cakraningrat
+-6.78779	108.33614	36	Beauty and barber	Gayur Salon	Jl. Simpang Tiga
+-6.78782	108.33584	23	Shop	Griya Rabbani Keke	jalan raya cipinang blok.pon no. 58 kec rajagaluh
+-6.78786	108.31818	21	Mosque	Masjid Desa Jayi	Majalengka
+-6.78786	108.33591	38	Minimarket	Arfa Printing	Jl. Simpang Tiga
+-6.78824	108.33450	37	Shop	L-Zha Collection	Majalengka
+-6.78825	108.33428	33	Other places	Tanaman sulthan habsyi assegaf	Jalan Desa Cipinang 1
+-6.78828	108.33423	6	Restaurant	Prima Cipinang	Jl. Simpang Tiga
+-6.78835	108.33430	4	Shop	Prima Group Toserba	Jl. Cipinang cisetu, Rajagaluh
+-6.78865	108.33208	19	School	SD Negeri Cisetu 2	Majalengka
+-6.78889	108.33832	36	Other places	Ci Jati (periodiskt vattendrag i Indonesien, Jawa Barat, lat -6,79, lo	Majalengka
+-6.78889	108.34410	24	Car and motorbike	Yamaha Rajagaluh Jaya Motor	Jalan Raja Galuh Kidul 13
+-6.78889	108.34410	43	Travel	Blok Dangdeur, Rajagaluh Kidul	Jalan Raja Galuh Kidul 13
+-6.78893	108.36967	34	Other places	Western Union	Jl Raya Sindangwangi Rt 01 Rw 01
+-6.78926	108.33508	25	Shop	Adeliacellular	Jalan Pangeran Muhammad
+-6.78926	108.33508	53	Other places	Bandar Hp Rajagaluh	Jln pangeran muhammad Rajagaluh
+-6.78926	108.33508	6	Shop	Grizzly Grosir Majalengka 2	Jl Pangeran muhammad Rajagaluh majalengka
+-6.78937	108.32959	28	Shop	Rumah Bawang	Majalengka
+-6.78938	108.33099	45	Other places	Shandika Playstations	Jl.Simpang 3 Cipinang, Cipinang, Rajagaluh
+-6.78941	108.32873	2	Shop	Ida Putri Furniture	Dusun Jatisari blok selasa Rt.004/Rw.002 Desa Cisetu Kecamat
+-6.78941	108.32873	21	Shop	Sapaliwat cloth production co	Jl.cimaya rt002 rw005 blok sabtu desa cisetu kecamatan rajag
+-6.78941	108.32873	27	Other places	Hulya Mom & Baby Care	Jl. Mayasari Blok Jumat, Desa Cisetu, Kecamatan Rajagaluh
+-6.78947	108.33124	19	Clinic	eldental.majalengka	Simpang Tiga, Cisetu\n
+-6.78952	108.32937	73	Other places	Teman Bisnis Legal	Jalan Pesantren 28
+-6.79008	108.38861	12	Hotel	Casa de Azura	Buper talagapancar
+-6.79018	108.33494	25	School	PP DAAR AL-ibtida Rajagaluh Majalengka	Jl. Pangeran Muhammad blok A
+-6.79021	108.32986	26	Mosque	Masjid Baitul Mutaqin	Cisetu, Rajagaluh
+-6.79030	108.38243	35	Cafe	Warung Zain's	Majalengka
+-6.79066	108.34780	39	Car and motorbike	revisa cell	Blok Dayeuh Rt02 Rw01 Rajagaluh Kidul
+-6.79071	108.34694	35	Other places	Alun Desa Rajagaluhkidul Rajagaluh	Majalengka
+-6.79082	108.34715	39	Other places	HNI Herbal	Jl. Cakraningrat No.51
+-6.79093	108.34719	14	Shop	AWANZONE	Jl. Cakraningrat No. 51
+-6.79095	108.34704	25	Cafe	Seblak Shakilla	Majalengka
+-6.79113	108.34472	41	Cafe	Artistic Coffee Agung	Jln. Dangdeur no.72, sebelah barat SDN No.2
+-6.79123	108.34369	35	Other places	MTs. DAARUL AMANAH	Majalengka
+-6.79124	108.37981	14	Restaurant	Rumah Durian Pak Rahmat	Jl. Curug Cipeuteuy
+-6.79139	108.37817	27	Cafe	Warung Kopi Sambara	Majalengka
+-6.79162	108.31205	16	Shop	Alumunium majalengka M-Truss	Jln.Pajajar Rajagaluh
+-6.79176	108.37671	34	Other places	Puskesmas Sindangwangi	Jl. Lawang Gada
+-6.79181	108.36290	49	Travel	Mata air sejodo	wisata alam mata air sejodo desa Babakankareo kec Rajagaluh
+-6.79213	108.38499	29	Restaurant	Ikan Bakar Mang Yaya	Majalengka
+-6.79217	108.38582	32	Restaurant	Talaga Herang	Unnamed Road
+-6.79222	108.38582	45	Other places	Telaga Nila	Majalengka
+-6.79240	108.35284	18	Shop	AlendaMart	Jl Raya Rajagaluh Sindangwangi Desa Leuwilaja Rt 001 Rw 001
+-6.79257	108.35488	3	School	Pondok Pesantren Daarul Amanah	Jalan Depok Gg Nursalim 6
+-6.79264	108.38605	29	Travel	Talagaherang Diving Spot	Jln Talagaherang no 1 Blok Heuleut
+-6.79272	108.33302	20	Travel	Travel Rajagaluh Majalengka	Dusun mayasari blok Sabtu RT 02/05
+-6.79274	108.35326	17	Government office	Desa Singawada	Majalengka
+-6.79274	108.38612	31	Other places	Wanda Waterpark	Jl. Talaga Herang
+-6.79288	108.33452	46	Other places	MAN 2 Majalengka	Jl. Raya Barat No.228
+-6.79328	108.33260	6	School	Kanal Informasi Yayasan Ponpes Nurul Huda Al Maarif	Jalan Pesantren 7
+-6.79336	108.34732	14	Restaurant	T'samie Noodle Bar	Rajagaluh Kidul, Kec. Rajagaluh
+-6.79347	108.34501	12	Shop	UD Abdul Ghani	Jln. Mesjid no.5 Terminal Rajagaluh
+-6.79347	108.34731	36	Other places	Saung Suung Yuceu	saung_suung_yuceu
+-6.79443	108.34439	39	Other places	Jin Tomang Si Sumpah Palsu	Blok Senin Rt2/1
+-6.79470	108.35147	28	Travel	Wisata Air Sharongghe	1, Jalan Desa sadomas Rt 04 Rw 02 desa sadomas kec.Rajagaluh
+-6.79470	108.35147	28	Travel	Wisata Air Sharongghe	Jalan Raya Desa 1
+-6.79473	108.38471	51	Other places	Telaga Herang	Majalengka
+-6.79485	108.35491	26	Sport	Lapangan Panganginan Singawada	Majalengka
+-6.79486	108.34991	30	Other places	SMA Daarul Amanah Rajagaluh	Rajagaluh Kidul, Rajagaluh
+-6.79505	108.33408	-8	Gas station	SPBU 34.45408 Cipinang Rajagaluh	Jalan Pangeran Muhammad
+-6.79520	108.32249	8	Minimarket	UD. ALDIWI	Jl. Raya Cigowok
+-6.79543	108.33380	35	Other places	Saung Suung Yuceu	saung_suung_yuceu
+-6.79554	108.33353	14	Shop	Optik Salsa Fortuna Rajagaluh	Jl Pangeran muhamad No.83 Rajagaluh kidul, Rajagaluh, Kabupa
+-6.79584	108.34731	23	Cafe	Stamplat GARELO	Jl. Sawah Asem
+-6.79619	108.34427	48	Shop	Meldisa Akses Media	Jl.Jatilanggong Blok Selasa RT 003/001, Kumbung, Rajagaluh
+-6.79622	108.35056	33	Other places	MTs Swasta Darul Amanah	JL. Depok, Singawada, Rajagaluh
+-6.79663	108.34957	33	School	SD Negeri Rajagaluh Kidul III	Majalengka
+-6.79670	108.33257	49	Other places	Toko Batu Alam	Jl Pangeran Muhammad Desa Tanjungsari Kecamatan Sukahaji Kab
+-6.79699	108.33189	43	Car and motorbike	Mitra Teknik Mandiri	jl.pangeran muhamad blok kliwon rajagaluh
+-6.79738	108.32603	8	Restaurant	Banana George	komplek cemplang, Jl. Pangeran Muhamad
+-6.79751	108.30734	24	Government office	Karang Taruna Surya Mandiri - KTSM - Desa Salagedang	Jl. Pangeran Muhammad
+-6.79767	108.34621	50	Other places	PP. Al-Ghozali Kumbung	Desa Kumbung
+-6.79776	108.34610	56	Other places	Ranting NU Kumbung	Majalengka
+-6.79785	108.34599	48	Other places	Aghnat Al-Ghozali Lil-Banat	Kumbung
+-6.79788	108.32140	37	Church	Padepokan Gotawa	Jl.lapang bola
+-6.79803	108.30500	39	Car and motorbike	Mobil™ Car Care	Jl. Pangeran Muhamad 63,Cikeusik
+-6.79813	108.33007	50	Beauty and barber	Ferro Salon	Jalan Raya Ciherang Simurugul Seberang Jalan Toko Grizlys
+-6.79821	108.32085	3	Hospital	Puskesmas Salagedang	Jl. Pangeran Muhamad
+-6.79826	108.32648	26	Other places	Cv. Manda Utama	Jl. Pangeran Muhammad Blok Cemplang Desa Tanjungsari Kec. Su
+-6.79832	108.32949	19	School	SMK Ibnu Sina Rajagaluh	Jl. Pangeran Muhamad
+-6.79844	108.32841	48	Other places	Jual Bibit Majalengka Jawa Barat Dan sekitarnya	Jalan raya Majalengka Rajagaluh,Alamat Tanjungsari,Desa Cemp
+-6.79862	108.31155	44	Restaurant	tetap semangat dan konsisten	Jalan Pangeran Muhammad 3
+-6.79866	108.31239	28	Other places	Sewa Mobil Kertajati Majaholiday	Jl. Majalengka-Rajagaluh Blok Pahing Salagedang Sukahaji Maj
+-6.79866	108.31239	42	Other places	Tajug Al - Ikhlas	Jalan Pangeran Muhammad 1
+-6.79866	108.31239	53	Other places	Batu Alam Majalengka	Majalengka
+-6.79868	108.32607	14	Shop	Jual Bibit Tanaman Buah	Jl. Pangeran Muhammad Blok Cemplang Desa Tanjungsari Kec. Su
+-6.79868	108.32607	29	Shop	optikshakila	jl pangeran muhamad cemplnag tanjungsari kec rajagaluh sukah
+-6.79871	108.32589	67	Other places	DN LAS Majalengka	desa tanjungsari kec Sukahaji kab majalengka
+-6.79887	108.32503	14	Health	Lestari Care	Jl. Majalengka-Rajagaluh No.6
+-6.79892	108.32380	68	Other places	Toko gorden majalengka	Komplek pasar desa tanjungsari-sukahaji.majalengka
+-6.79894	108.32417	2	Minimarket	Chasscell	Jl. Pangeran Muhamad, RT.05/RW.05
+-6.79908	108.32389	7	Cafe	Kopi Dilanceuk	Jl. Pangeran Muhamad
+-6.79911	108.32069	17	Restaurant	Salagedang, Kec Sukahaji Kab Majalengka ,jabar	Blok Kliwon Rt 01/05,Salagedang,Sukahaji
+-6.79914	108.32112	-18	Alfamart	Alfamart	Jl. Pangeran Moh. Manis, RT.002/RW.001
+-6.79918	108.31509	4	School	SMP Negeri 2 Sukahaji	Jalan Pangeran Muhammad
+-6.79919	108.32232	47	Other places	Tanjung Jaya	Jalan Pangeran Muhammad 42
+-6.79921	108.31892	39	Car and motorbike	Adi Jaya Ban	Jl. Pangeran Muhamad, Salagedang, Kec. Sukahaji, Kabupaten M
+-6.79922	108.31866	27	Other places	Klinik Salagedang Medika	Jl. Majalengka-Rajagaluh
+-6.79922	108.31906	31	Minimarket	pd usaha muda SIDADADI	Jl. Pangeran Muhamad
+-6.79923	108.32265	39	Other places	Alvan Gordyn	Komplek pasar tanjungsari
+-6.79926	108.32362	45	Shop	Enggal makmur furniture	Jl. Gn. Kuning - Sindang No.184
+-6.79927	108.32442	53	Other places	Majid Gordyn	Majalengka
+-6.79940	108.31817	39	Cafe	WarkopRaning	Majalengka
+-6.79942	108.30127	14	Government office	BPD Desa Cikeusik Kecamatan Sukahaji Kabupaten Majalengka	Jalan Pangeran Muhammad
+-6.79944	108.31834	26	Other places	Alwan's Catering Majalengka	Blok Pahing Jl. Pangeran Muhamad Desa Salagedang Kecamatan S
+-6.79955	108.35900	41	Restaurant	Warung nasi mirasa	Dusun 2, RT.1/RW.6
+-6.79958	108.30092	22	Government office	Dusun Sudahanten	Dusun Sudahanten Desa Tanjungsari Kec Sukahaji
+-6.79958	108.30092	26	Shop	CCTV Mitra Amanah Solusindo	Jl. Ahmad Yani No.34, Majalengka Wetan, Kec. Majalengka, Kab
+-6.79958	108.30092	28	Government office	DESA Bayureja	Majalengka
+-6.79958	108.30092	49	Other places	Kecamatan Sukahaji	Kecamatan Sukahaji
+-6.79959	108.35496	35	Shop	Waroeng Bintang	JL Babakankareo
+-6.79962	108.30083	29	Shop	BATU NISAN	57VR+W94, Palabuan, Sukahaji, Kabupaten Majalengka, Jawa Bar
+-6.79979	108.31976	1	School	LPK Jinsei Cemerlang Nusantara	Jalan Pangeran Muhammad Rt/Rw 001/001, Blok Manis

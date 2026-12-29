@@ -1,0 +1,243 @@
+0.90025	123.29777	10	Hospital	RSUD Bolaang Mongondow Utara	Jl. Desa Tomuagu
+0.90147	123.29906	18	Sport	Lapangan Desa Tomoagu	Bolaang Mongondow Utara
+0.90150	123.26775	7	School	Smk N 1 Kaidipang	Jalan manggis, desa bigo kecamatan kaidipang, bolmut
+0.90165	123.27581	31	Shop	Aneka Helem Naflah	Bolaang Mongondow Utara
+0.90196	123.26775	33	Restaurant	Kantin Sehat SMKN 1 Kaidipang	Kompleks smk 1
+0.90215	123.29993	7	Mosque	Masjid Nurul Iman	Bolaang Mongondow Utara
+0.90218	123.27547	14	School	SD Negeri 2 KUALA	Bolaang Mongondow
+0.90233	123.27181	49	Other places	PT. Ecogas Inti Alam	Desa Kuala
+0.90256	123.26598	14	Mosque	Masjid Al-Ikhwan Bigo	Bolaang Mongondow Utara
+0.90299	123.26687	39	Car and motorbike	Bigo,bengkel Berkah Motor	Bigo,Lorong SMK Negeri 1 Kaidipang
+0.90346	123.26718	35	Travel	Bigo	jalan manggis Desa Bigo Kecamatan Kaidipang Kabupaten Bolaan
+0.90356	123.27088	8	Shop	Citra Mart Boroko	Bolaang Mongondow
+0.90382	123.26765	26	School	SDN 1 Bigo	Bolaang Mongondow Utara
+0.90393	123.27041	35	Shop	Toko Roffy Jaya	Jln Trans Sulawesi Desa Bigo
+0.90394	123.27055	14	Restaurant	Lalapan Lamongan	Jalan Trans Sulawesi
+0.90406	123.26981	30	Government office	PNM mekaar kaidipang	Bolaang Mongondow Utara
+0.90407	123.27216	14	Mosque	Masjid Almuhlsin Desa Kuala	Bolaang Mongondow
+0.90421	123.27217	24	Mosque	Masjid Al-Mukhlisin	Jl. Trans Sulawesi
+0.90429	123.27251	13	Restaurant	RM. Aroma Padang	Jalan Trans Sulawesi 52
+0.90450	123.26943	50	Other places	PT.Indomobil Finance Indonesia Pos Boroko	Bolmut
+0.90455	123.26876	11	Restaurant	R.M Lestari	Jl. Trans Sulawesi
+0.90460	123.27888	30	Restaurant	pasar Rakyat Boroko	Bolaang Mongondow Utara
+0.90460	123.27888	57	Other places	pasar Rakyat Boroko	Bolaang Mongondow Utara
+0.90466	123.27245	33	Car and motorbike	Al-fazzamotowash	Jln Trans Sulawesi No. 32 Kuala Utara
+0.90481	123.26910	36	Other places	Kantor Bpjs Kesehatan Boroko	Jl. Trans Sulawesi. Desa Bigo
+0.90486	123.26843	44	Restaurant	Kantin Mutiara	Jl. Trans Sulawesi
+0.90487	123.26025	4	Government office	Dprd Bolmut	Bolaang Mongondow Utara
+0.90487	123.26030	9	Government office	Sekertariat DPRD Kab. Bolaang Mongondow Utara	Boroko
+0.90487	123.26860	42	Other places	FIFGROUP Pos Boroko-Bolmut - SULUT	Jalan Trans Sulawesi
+0.90490	123.26798	30	Restaurant	RM D'Fhiana	Jalan Trans Sulawesi
+0.90493	123.26826	5	Bank	Bank BRI UNIT Boroko	Jln. Trans Sulawesi
+0.90500	123.26765	-11	Alfamart	ALFAMART Bigo	Jalan Trans Sulawesi
+0.90505	123.26723	39	Other places	Perempatan Polsek Kaidipang	Bolaang Mongondow
+0.90513	123.25312	28	Restaurant	Rm Pogopita	Jl. Trans Sulawesi
+0.90513	123.26696	37	Other places	Polsek Urban Kaidipang	Bolaang Mongondow Utara
+0.90517	123.27296	-11	Alfamart	alfamart	Jl. Trans Sulawesi
+0.90518	123.28036	16	Beach	Pantai Boroko Bolmong Utara Sulut	Bolaang Mongondow Utara
+0.90520	123.25531	56	Other places	Gardu Induk PLN Boroko	Bolaang Mongondow Utara
+0.90523	123.26727	22	Restaurant	Toko Nadila	Jalan Trans Sulawesi
+0.90523	123.27269	33	Shop	Ud Amanah Jaya	Jl. Trans Sulawesi
+0.90525	123.26677	36	Other places	Polsek Kaidipang	Bolaang Mongondow
+0.90529	123.27382	52	Other places	DPRD Kabupaten Bolmut	Jalan Trans Sulawesi 2
+0.90530	123.27380	18	Government office	Kantor Desa Kuala	Desa Kuala
+0.90534	123.26998	39	Hotel	Kost Kirana	Jl. Kemang
+0.90539	123.25562	5	Church	Gereja Protestan di Indonesia Jemaat Kristus Jawaban Boroko	Jl. Trans Sulawesi
+0.90556	123.29800	38	Other places	MA Alkhairaat Bolangitang Barat	Jln. Trans Sulawesi Desa Jambusatang
+0.90556	123.29800	41	Other places	Lapangan Desa Sonuo	Bolaang Mongondow Utara
+0.90556	123.29800	41	Other places	Loteng International Airport Bolangitang	Bolaang Mongondow Utara
+0.90558	123.26732	14	School	SD Negeri 2 BIGO	Bolaang Mongondow
+0.90562	123.25965	28	Government office	BPBD Kab Bol Mong Utara	Bolaang Mongondow Utara
+0.90562	123.25965	44	Other places	Warung Abstrak Boroko	Jl. Trans Sulawesi Boroko No. 28 Desa Kuala Induk
+0.90562	123.25965	48	Other places	Bata Merah Bolmut - Tela	Pongihana
+0.90563	123.27278	19	Shop	Pegadaian Boroko	Jl. Trans Sulawesi
+0.90571	123.25672	12	Hotel	Hotel Boroko	Bolaang Mongondow Utara
+0.90571	123.25866	11	Government office	Bolaang Mongondow Utara	Jln. Imam Bonjol
+0.90572	123.27302	5	Shop	Nanda Store	Alamat - Jl Trans Sulawesi Desa Taludaa, Patokan Alfamart Ta
+0.90574	123.26957	9	Government office	Kantor kementrian Agama Kab.Bolmut	Bolaang Mongondow
+0.90575	123.26579	36	Other places	Koramil Kaidipang	Jalan Trans Boroko
+0.90582	123.26231	28	Hotel	Hotel De Keakar	Bolaang Mongondow Utara
+0.90583	123.26009	34	Government office	Badan Kepegawaian, Pendidikan dan Pelatihan	Bolaang Mongondow Utara
+0.90586	123.25871	85	ATM	ATM Bank Sulut KCP Boroko	Jalan Trans Sulawesi
+0.90588	123.25867	19	Church	GPDI jemaat kemurahan Inomunga	Jln.trans sulawesi utara
+0.90598	123.26322	27	Hotel	Hotel Boroko	Jalan Trans Sulawesi
+0.90601	123.23034	28	Other places	SMA Negeri 1 Pinogaluman Sulawesi Utara	Jalan Trans Sulawesi
+0.90601	123.25945	6	Government office	Bagian Protokol dan Komunikasi Pimpinan Setda Boltara	Jl.Trans Sulawesi
+0.90608	123.26536	63	Other places	Ephy Cell	Jl. Trans Sulawesi
+0.90614	123.25864	24	Government office	Inspektorat Kabupaten Bolaang Mongondow Utara	Boroko Kaidipang
+0.90615	123.26331	24	Hotel	Rafika Hotel	Bolaang Mongondow Utara
+0.90615	123.26762	8	Bank	Bank Bni Boroko	Bolmut
+0.90617	123.25945	23	Government office	Dinas PPKAD	Bolaang Mongondow Utara
+0.90619	123.25867	4	Government office	BPBD Kab. Bolaang Mongondow Utara	Jl. Trans Sulawesi Kec. Kaidipang Kab. Bolaang Mongondow Uta
+0.90619	123.25905	47	Other places	Pemerintah Kabupaten Bolaang Mongondow Utara	Jln. Trans Sulawesi
+0.90621	123.26768	36	Cafe	Kedai Kite	Bolaang Mongondow Utara
+0.90622	123.26461	14	Bank	Bpr Prisma Dana Boroko	Desa Boroko
+0.90622	123.29999	18	Mosque	Miftahul Jannah Mosque	Bolaang Mongondow Utara
+0.90626	123.26310	85	ATM	ATM Bank Sulut KCP Boroko	Jalan Trans Sulawesi
+0.90627	123.27187	35	Shop	Wiwi Fashion	East Boroko Kaidipang
+0.90628	123.26485	26	Restaurant	Ayam Singapore	Jl. Trans Sulawesi
+0.90631	123.25982	2	Government office	BPKPD Boltara	Jl. Trans Sulawesi Boroko
+0.90633	123.26341	11	Cafe	Warkop Basudara	Boroko
+0.90633	123.27155	25	School	Madrasah Aliyah Kaidipang	Bolaang Mongondow
+0.90641	123.26465	7	Bank	Bank Sulut Cabang Boroko	Boroko, Kec. Kaidipang
+0.90645	123.25897	42	Other places	Kantor Satpol PP Bolmut	Bolaang Mongondow Utara
+0.90648	123.26196	36	Other places	Kejaksaan Negeri Bolaang Mongondow Utara	Jalan Trans Sulawesi 3
+0.90648	123.26488	44	Other places	Kantor POS Boroko	Kuala Kaidipang
+0.90654	123.25881	4	Government office	BPBD Kab. Bolaang Mongondow Utara	Jl. Trans Sulawesi Kec. Kaidipang Kab. Bolaang Mongondow Uta
+0.90654	123.25921	29	Government office	Bagian Umum dαπ Perlengkapan Sekretariat Daerah Kab. Bolmut	Jl. Trans Sulawesi
+0.90656	123.25880	32	Other places	Auditorium Kantor Bupati Bolmut	Bolaang Mongondow Utara
+0.90656	123.27355	32	Cafe	D'philocoffee	Bolaang Mongondow Utara
+0.90658	123.25904	15	Government office	Kantor Bupati Bolaang Mongondow Utara	Bolaang Mongondow Utara
+0.90667	123.27364	7	Hotel	Try Putra Hotel	Bolaang Mongondow Utara
+0.90668	123.25935	29	Government office	Bidang Pendapatan	Boroko
+0.90669	123.27038	36	Shop	45 Cell	Bolaang Mongondow Utara
+0.90670	123.27312	4	Hotel	Hotel Tri Putra Boroko Bomut	Bolaang Mongondow
+0.90675	123.26765	12	Restaurant	Lapangan Kembar Boroko	Jl. L.G. KOROMPOT No.19
+0.90677	123.27355	31	Pharmacy	Pharmacy Drugs Care	Kuala Kaidipang
+0.90679	123.25916	34	Government office	Bagian Organisasi Setda Kabupaten Bolaang Mongondow Utara	Bolaang Mongondow Utara
+0.90679	123.26056	15	Government office	Dinas Kearsipan Dan Perpustakaan Daerah	Jl. Trans Sulawesi
+0.90683	123.25989	7	Government office	Bkpsdm Bolmong Utara	Jl. Jendral Sudirman
+0.90685	123.27329	30	Restaurant	Warung Bakso Duta	Desa Kuala Kec.Kaidipang Kab. Bolmut
+0.90687	123.26906	16	Government office	Kantor Pertanahan Kab. Bolmut	Kantor ATR/BPN Kab. Bolmut
+0.90689	123.27271	52	Other places	Paku Selatan	Bolangitang
+0.90691	123.26998	51	Mosque	Masjid al-Khairaat	Boroko
+0.90694	123.26373	45	Sport	Caty Studio	Jalan Trans Sulawesi RT.1/RW.1, Boroko, Kuala
+0.90694	123.26434	72	Other places	R3 Network Bolmut	Bolaang Mongondow Utara
+0.90695	123.25895	26	Government office	Bagian Barjas Bolmut	Bolaang Mongondow Utara
+0.90697	123.25914	19	Government office	Bagian perekonomian dan SDA bolmut	Jl. Trans Sulawesi
+0.90706	123.26038	18	Government office	Dinas Pariwisata Kab. Bolmut	Bolaang Mongondow Utara
+0.90712	123.27010	15	School	MTs Alkhairaat Boroko	Boroko Timur
+0.90715	123.26558	51	Mosque	Masjid al-Khairaat	Bolaang Mongondow
+0.90719	123.26518	18	Mosque	Masjid Agung Baiturrahman	Masjid Agung
+0.90725	123.26170	15	Government office	Rumah Dinas Kejaksaan Negeri Boroko	Bolaang Mongondow Utara
+0.90729	123.26953	26	Restaurant	Ivamart	Jl. Cendrawasih
+0.90738	123.26649	37	Government office	Kantor Pelayanan Perizinan Terpadu	lapangan Kembar, Jl. Alun-alun Utara
+0.90744	123.26654	42	Other places	Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu	Lapangan Kembar, Jl. Alun-Alun Utara
+0.90756	123.26039	6	Government office	Bapelitbang	Jl. Kihadjar Dewantara
+0.90765	123.26619	14	Government office	Kantor Pertanahan Kab. Bolmut	Kantor ATR/BPN Kab. Bolmut
+0.90765	123.26619	35	Other places	DMI Bolmut	Jl. Masjid Agung Baiturrahman
+0.90775	123.26601	16	Government office	Kantor Dinas Perhubungan Bolmut	Bolaang Mongondow Utara
+0.90791	123.29984	27	Government office	Kantor Desa Bolangitang I	Jl. Trans Sulawesi
+0.90800	123.26043	10	Government office	Dinas Pertanian Kab. Bolmong Utara	Bolaang Mongondow Utara
+0.90808	123.27367	29	Shop	Apotek setia farma	Bolaang Mongondow
+0.90812	123.29701	19	Hospital	Puskesmas Bolangitang	Bolangitang II West Bolang Itang
+0.90816	123.29401	17	Government office	Rudis Bupati Bolmut	Bolangitang
+0.90822	123.26632	13	School	TK KAMAGI	Jl. W.R Supratman
+0.90824	123.29633	42	Shop	Ana Collection	Jl. Trans Sulawesi
+0.90832	123.29401	40	Other places	Tk. Sinar Makmur Bolangitan	Bolangitan 1
+0.90842	123.29314	30	Restaurant	Rumah Makan Rezky	Jalan Trans Sulawesi
+0.90846	123.29268	17	Beach	Bunor Bolangitang Barat	Bolaang Mongondow Utara
+0.90850	123.26047	12	Government office	Dinas Pemuda dan Olahraga Bolmut	Boroko, Kuala, Kaidipang
+0.90851	123.26054	6	Government office	Dinas Pendidikan dan Kebudayaan Bolmut	Bolaang Mongondow Utara
+0.90852	123.26128	20	Government office	Kantor Camat Kaidipang	Jl. Pelabuhan
+0.90860	123.26594	25	Hotel	UD. Berkah Fizah Utama	Jl. Pelabuhan
+0.90861	123.26653	69	Other places	J&T Express Boroko	Jl. Pelabuhan No.334
+0.90864	123.29058	36	Shop	Toko Berkat Karya	Unnamed Road
+0.90873	123.26054	39	Car and motorbike	Bengkel Putra	Jalan Pogogusato Mohing
+0.90880	123.26901	37	Other places	Gedung Pb Mustika Mandiri Boroko Timur	Bolaang Mongondow
+0.90887	123.26873	42	Other places	Kantor Desa Boroko Timur	Jl. Pelabuhan
+0.90890	123.26057	8	Government office	Dinas Kesehatan Kabupaten Bolaang Mongondow Utara	Boroko
+0.90893	123.26478	37	Other places	Pt Pln Boroko	DESA BOROKO KABUPATEN BOLMUT
+0.90905	123.25977	11	Government office	Dinas Komunikasi Informatika dan Persandian BOLMUT	Jalan Imam Bonjol
+0.90906	123.26004	13	Government office	Dinas Perhubungan	Kuala Kaidipang
+0.90925	123.25091	54	Other places	DPD KNPI Bolaang Mongondow Utara - Official	Boroko Kel., Kaidipang, Bolaang Mongondow Utara, Indonesia
+0.90929	123.25089	23	Restaurant	Rumah Makan Kawanua Boroko	Jl. Trans Sulawesi
+0.90934	123.26901	17	Hotel	Resort Pengelolaan Hutan Unit Iv Kaidipang	Jl. Bhayangkara No. 123
+0.90944	123.26600	39	Travel	Pariwisata Bolmut	Kabupaten Bolaang Mongondow Utara
+0.90947	123.25985	21	Government office	Dinas Kelautan dan Perikanan	Bolaang Mongondow Utara
+0.90949	123.25020	28	Other places	SMA Negeri 1 Pinogaluman Sulawesi Utara	Jalan Trans Sulawesi
+0.90949	123.26335	16	Park	State Parks Keydupa	Boroko, Kuala, Kaidipang
+0.90957	123.26029	16	Government office	Dinas Tenaga Kerja dan Transmigrasi Kabupaten Bolaang Mongondow Utara	Jl. Baru
+0.90958	123.25140	42	Other places	Boroko Timur-Kaidipang	
+0.90962	123.26077	33	Health	UPTD Therapeutic Feeding Centre	Bolaang Mongondow Utara
+0.90971	123.26060	6	Hospital	Puskesmas Boroko	Jalan Imam Bonjol
+0.90995	123.26268	67	Other places	Zakki Zavier	Bolaang Mongondow Utara
+0.91005	123.26318	38	Other places	Pelabuhan Boroko	Bolaang Mongondow Utara
+0.91016	123.27144	21	School	SDN 2 Boroko Timur	Bolaang Mongondow Utara
+0.91017	123.27144	34	Cafe	lorong menara	Bolaang Mongondow Utara
+0.91017	123.27145	17	School	MTs Negeri 2 Bolaang Mongondow Utara	Jln Kemang
+0.91018	123.27485	37	Shop	Shakila Phone and Accessories	Bolaang Mongondow Utara
+0.91027	123.27146	16	Shop	Megacom Service Elektronik	jl.siswa boroko
+0.91031	123.26031	15	Government office	Balai Penyuluhan KB Kecamatan Kaidipang	Bolaang Mongondow Utara
+0.91037	123.27452	12	Mosque	Masjid Al-Ikhlas	Bolaang Mongondow Utara
+0.91064	123.26002	18	Government office	Kantor Dinas Sosial Bolmut	Boroko
+0.91075	123.27704	54	Other places	R Kost	Jl. Trans Sulawesi
+0.91083	123.26422	6	Cafe	Pogogusato Coffee and Food	Jl. Pomolanggo No.321
+0.91088	123.25996	25	Government office	UPTD Metrologi Legal Bolaang Mongondow Utara	Jalan Lingkar Kompleks Perkantoran Pemda
+0.91088	123.26002	16	Government office	Dinas Perdaginkop dan UKM Bolmut	KABUPATEN BOLAANG MONGONDOW UTATA
+0.91093	123.26020	4	Government office	Dinas Perdagangan Kab. Bolaang Mongondow Utara	Bolaang Mongondow Utara
+0.91098	123.26229	1	Government office	KUA Kecamatan Kaidipang	Jalan Pelabuhan 234
+0.91098	123.27209	34	Cafe	Nine Coffee Boroko Timur	Boroko Timur, Bolaang Mongondow Utara
+0.91098	123.28901	14	Restaurant	RM Pondok Alam Tepi Laut	Jl. Trans Sulawesi No.52
+0.91105	123.28902	18	Beach	Pantai Tepi Laut Kuta kuala Utara	Kuala Utara
+0.91106	123.26810	32	Shop	Boroko timur	Bolaang Mongondow Utara
+0.91114	123.25991	9	Government office	Kantor Dinas Pekerjaan Umum dan Penataan Ruang	Jln Pelabuhan Boroko
+0.91115	123.25991	1	Government office	Dinas PUPR Bolmut	Jl. Cut Nyak Dien No. 7 Boroko Kec. Kaidipang
+0.91115	123.29263	29	Beach	Pantai KuTa	Bolaang Mongondow Utara
+0.91121	123.21433	27	Church	Gmibm Eben Haezer Komus Ii Timur	Bolaang Mongondow Utara
+0.91124	123.28907	24	Park	Lapangan Boroko	Jalan Trans Sulawesi
+0.91127	123.28693	7	Restaurant	RM Ocit 2	Kuala Kaidipang
+0.91132	123.26237	30	Shop	An-Nahl Moeslim Wear & Refill Parfum	Bolaang Mongondow Utara
+0.91136	123.28657	17	Beach	Rm.ochid2 Pantai Boroko Bolmut	Bolaang Mongondow Utara
+0.91137	123.28607	17	Beach	Pantai Boroko Bolmong Utara Sulut	Boroko
+0.91138	123.26766	44	Other places	Ud Young Music Rental	UD Young Music
+0.91138	123.27065	41	Shop	Ratu Fashion	Jl. Cendrawasih
+0.91150	123.26882	36	Beauty and barber	Moharap Barbershop	Boroko Timur
+0.91152	123.26079	11	Government office	Dinas Ketahanan Pangan Kab. Bolaang Mongondow Utara	Jln. Lingkar Kompleks Perkantoran
+0.91153	123.28497	10	Restaurant	RM. Prisa Muslim	Jln. Trans Sulawesi Lintas Utara
+0.91157	123.28609	18	Beach	Boroko Pe Pante	Bolangitan
+0.91167	123.28354	19	Restaurant	RM. Laviesta	Jl. Trans Sulawesi No.52
+0.91172	123.26015	13	Government office	Dinas Pemberdayaan Masyarakat Dan Desa Kab. Bolaang M	Jl. Lingkar Boroko
+0.91176	123.26016	15	Government office	Dinas PMD Kab.bolmut	Bolaang Mongondow Utara
+0.91195	123.25971	18	Government office	Bawaslu Kabupaten Bolaang Mongondow Utara	Kompleks Perkantoran Pemda
+0.91197	123.25974	30	Other places	Dinas Dukcapil Bolmong Utara	Bolaang Mongondow Utara
+0.91197	123.28156	39	Other places	Dr Enjel	Kuskuta
+0.91198	123.26192	14	Government office	Kantor Samsat Boroko	Jl. Pelabuhan
+0.91206	123.25945	10	Government office	Psc119 Bolmut	Jl. pelabuhan, Boroko, Kaidipang, Kabupaten Bolaang Mongondo
+0.91211	123.27303	23	School	Pondok Pesantren Darul Muklasin Kaydupa	Bolaang Mongondow
+0.91213	123.26200	38	Other places	Candra Taylor	jln pelabuhan
+0.91213	123.27544	52	Other places	Bolmut Al-Fazza Laundry Service	Bolaang Mongondow
+0.91233	123.27199	25	School	SD Negeri 3 BOROKO TIMUR	Bolaang Mongondow
+0.91233	123.27544	37	Shop	mania motor	Jl. Trans Sulawesi
+0.91234	123.26719	9	Hotel	Keakar hoteL	Jalan Trans Sulawesi Nomor 92 Bolaang Mongondow Utara
+0.91241	123.25953	12	Government office	KPU Bolaang Mongondow Utara	Jln. Lingkar Boroko
+0.91241	123.25953	9	Government office	KPU Boltara	Jln. Lingkar Boroko
+0.91246	123.24506	32	Hotel	Rumahku Desa Inomunga	Jl. Desa Inomunga
+0.91247	123.27964	55	Other places	Simpang tiga terminal Boroko	Jl. Trans Sulawesi
+0.91249	123.26936	43	Other places	Perum Griya Pinagut Boroko	Bolaang Mongondow
+0.91250	123.26943	56	Other places	Perumahan Griya Pinagut Lestari	Bolaang Mongondow
+0.91253	123.26939	29	Shop	Lb Petshop	Perum griya pinagut lestari No.3 blok D
+0.91256	123.26924	69	Other places	Imperium Digital	Bolaang Mongondow
+0.91258	123.27195	13	School	TK Negeri Pembina Boroko	Jln Nangka Desa Boroko Timur Kecamatan Kaidipang, Jl. Nangka
+0.91261	123.27558	50	Other places	Sahabat Mesjid	Jl Trans Sulawesi Boroko
+0.91265	123.27559	36	Cafe	Kedai Inspirasi	Bolaang Mongondow
+0.91269	123.25900	34	Government office	Dinas Perumahan Permukiman dan Pertanahan	Bolaang Mongondow Utara
+0.91275	123.27703	-3	Gas station	Spbu Boroko	Spbu Boroko
+0.91281	123.27690	34	Other places	Kuta Beach Jl. Trans Sulawesi Boroko	Bolaang Mongondow
+0.91285	123.27709	-24	Gas station	Pertamina Boroko	Kuala Kaidipang
+0.91287	123.26538	43	Other places	TK Islam waladun sholeh	Mohing, Boroko Utara
+0.91295	123.27679	40	Other places	Smp Neg 2 Kaidipang	Bolaang Mongondow
+0.91342	123.26456	14	Mosque	Masjid Arridho Desa Boroko Utara	Bolaang Mongondow
+0.91353	123.26310	26	Restaurant	Teras Pisang Ijo Nakana	Jalan Mohing No.339
+0.91389	123.26664	21	Government office	Kantor Desa Boroko Utara	Bolaang Mongondow
+0.91413	123.26867	26	Other places	Pinagut Carwash	Jalan Wisata Indah
+0.91416	123.27317	23	Government office	Gedung Wanita	Jl. Cendrawasih
+0.91425	123.26053	16	Mosque	Masjid Al-Munawar	Bolaang Mongondow Utara
+0.91452	123.27398	13	Cafe	Citra Cafe	Citra Cafe
+0.91474	123.25961	18	Beach	Pantai Dolongulu,kaidipang	Bolaang Mongondow Utara
+0.91492	123.26070	38	Other places	Pelabuhan Boroko	Bolaang Mongondow Utara
+0.91492	123.27306	18	Cafe	Cafe Beach	Bolaang Mongondow
+0.91501	123.27252	43	Restaurant	Pusat Jajanan Kuliner Bolmut	Bolaang Mongondow
+0.91504	123.24582	14	School	SMP Negeri 3 Kaidipang	Bolaang Mongondow Utara
+0.91539	123.27233	10	Restaurant	Holistic Cafe	Kawasan batu pinagut
+0.91568	123.27129	19	Restaurant	The Coach Cafe n' Resto	Kawasan Pantai Batu Pinagut
+0.91631	123.27097	40	Travel	Pariwisata Bolmut	Kabupaten Bolaang Mongondow Utara
+0.91633	123.26609	10	Hotel	Perum Mangga bay	Bolaang Mongondow Utara
+0.91637	123.27044	16	Cafe	Mutiara Cafe Pinagut	Kawasan Wisata Pantai Batu Pinagut, Desa Boroko Timur, Kecam
+0.91949	123.24468	48	Other places	Lapangan Desa Inomunga	Bolaang Mongondow Utara
+0.92222	123.22332	50	Other places	Hukiru Solo	Bolaang Mongondow Utara
+0.92738	123.25434	27	Park	Pantai Air Belanda	Boroko Kaidipang
+0.93084	123.24722	39	Other places	Hukiru Bulang	Bolaang Mongondow Utara
+0.93194	123.20361	47	Other places	Hukiru Spera	Bolaang Mongondow Utara
+0.93637	123.21229	33	Church	GPDI jemaat filadelfia solo	Jl. Raya Solo
+0.93709	123.21085	22	School	SDN 1 Sokoputa	Bolaang Mongondow Utara

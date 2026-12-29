@@ -1,0 +1,627 @@
+-7.90030	111.98389	38	School	Mas Plus Hikmatul Mubtadi-Ien	Jl. Raya Pangeran Demang No. 160 Badal
+-7.90032	111.98998	1	Shop	Grosir bantal kediri	Gg. Abri No.02, RW.06
+-7.90045	111.98956	14	Cafe	Angkringan Kediri Raya	Purwoharjo, Purwokerto, Kec. Ngadiluwih
+-7.90060	111.98911	13	Cafe	Jayabaya Coffee	Jl. Prof. Dr. Mustopo No.18
+-7.90060	111.99938	53	Other places	Master Arsitek	Jalan Thamrin No.25 Selomanen, Purwokerto, Ngadiluwih
+-7.90083	111.96221	26	School	SD Negeri Tambebendo 2	Kediri Kabupaten
+-7.90102	111.98956	47	Car and motorbike	UD Alfisa Jaya	Kediri
+-7.90113	111.99580	37	Other places	Bless CCTV	Jl. Mulyorini No.599
+-7.90115	111.99615	34	Beauty and barber	Bilqis Salon dan Wedding	Jl. Mulyorini No.653 rt 02
+-7.90130	111.98904	27	Shop	Galeri Ummu Yahya	Jl. Prof. Dr. Moestopo no. 66 Desa Purwokerto Kec. Ngadiluwi
+-7.90131	111.98797	25	Mosque	Musholla Al Hidayah	Gg. Buntu
+-7.90141	111.98874	24	Restaurant	Soto Ayam Mbah Dji Ngadiluwih Kediri	Ngadiluwih Kediri
+-7.90146	111.98900	22	Restaurant	Soto Ayam Mbah Dji Ngadiluwih Kediri	Ngadiluwih Kediri
+-7.90158	111.98885	14	Mosque	mushola Al Hidayah Gg Buntu	Rt 01/01 Ngadiluwih
+-7.90160	111.98877	22	Church	GPdI Anugerah Ngadiluwih	Jl. Prof. Dr. Mustopo No.14
+-7.90183	111.98862	39	Other places	Ekoniaga Hijau Alam	Dusun : Selomannen, Desa:Purwokerto, Kecamatan : Ngadiluwih
+-7.90203	111.98840	44	Other places	Graha Aurora & Astana Biru	Kecamatan Ngadiluwih
+-7.90204	111.98839	13	Restaurant	Soto Ayam Pak Sumali	Jl. Prof. Dr. Mustopo No.2
+-7.90205	111.97197	43	Other places	PAUD Alam Happy Kids NU "Al Mochsin Center" Pagak - Banggle	Dsn. Pagak RT 03 RW 02 Ds. Banggle Kec. Ngadiluwih Kab. Kedi
+-7.90211	111.96135	8	Cafe	Angkringan BEJO MULYO	Via Net, Jl. Raya Mojo
+-7.90276	111.98830	1	Restaurant	Ayam Lodho Rasatama	Jl. Raya Ngadiluwih No.354
+-7.90279	111.98849	15	Restaurant	Depot Rasatama Ngadiluwih	Kediri Kabupaten
+-7.90315	111.96643	37	Other places	Jembatan Wijaya Kusuma	Jl.jembatan wijaya kusuma No.198
+-7.90351	111.99239	21	Cafe	Cafe Bintang	Kediri Kabupaten
+-7.90365	111.98712	70	Other places	Madrasah Tsanawiyah Sunan Ampel	Jalan Raya Ngadiluwih 77
+-7.90367	111.98263	21	Restaurant	Aqiqah Kras Kediri	Kediri
+-7.90377	111.98785	47	Car and motorbike	Indojaya Makmur Estusae	Jalan Raya Ngadiluwih 15
+-7.90384	111.99329	57	Other places	Bintang Kafe	Jalan Proborini 843
+-7.90399	111.96761	6	Cafe	Angkringan Rosster	Jl. Jemb. Baru No.19
+-7.90429	111.97084	18	Shop	Kapten Teknik	Unnamed Road Banggle, RT.03/RW.01
+-7.90430	111.93882	6	Travel	Ds Kraton Kec Mojo 64162 Kab Kediri Jawa Timur	Jl. Raya Kraton Blimbing, Mojo, Kediri, Jawa Timur 64162, In
+-7.90433	111.98705	20	Restaurant	Kampung Soto Branggahan	Branggahan - Ngadiluwih
+-7.90435	111.98705	14	Park	Anvaya Park Residencee	jl Saedang Branggahan, Ngadiluwih
+-7.90435	111.98705	24	Shop	Utama Jaya Shop	toko Tani Subur Dsn. Krajan Desa Branggahan Rt. 01 Rw 04 Kec
+-7.90435	111.98705	31	Car and motorbike	Sumber Jaya Motor	Jln Raya Branggahan Ngadiluwih
+-7.90435	111.98705	50	Other places	Bengkel las jaya abadi branggahan	ds branggahan .ngadiluwih
+-7.90435	111.98705	53	Other places	Toko putra ragil	Desa branggahan
+-7.90462	111.98694	37	Restaurant	Warung Nasi Goreng Pak Ajis	Jl. Raya Branggahan
+-7.90462	111.99628	51	Other places	Cahaya karaoke 393	Jl. Proborini No.824-843
+-7.90493	111.98687	-13	Gas station	Depan Pom Bensin Branggahan Ngadiluwih KEDIRI	Jalan Prof. Ir. Moestopo
+-7.90496	111.90030	35	School	SD Negeri Pamongan 1	Kediri Kabupaten
+-7.90517	111.95698	28	Shop	Kharim Toko Kitab Alystoree / Ayuberkah	Jl. Santri
+-7.90550	111.98801	38	School	Madrasah Diniyah Hidayatul Ulum	Jalan Pangeran Demang 160
+-7.90559	111.98414	62	Other places	Pupuk Pusri	Kediri Kabupaten
+-7.90575	111.95868	11	Mosque	musholla Al-Furqon	Unnamed Road
+-7.90575	111.98804	29	Restaurant	Rumah Makan Simpang Tiga Ngadiluwih	Jalan Prof Dr Mustopo 63
+-7.90583	111.96791	9	Shop	HAN Parabola Kediri	Jl. Dusun Banggle, RT.03/RW.03
+-7.90587	111.98806	6	Church	Gereja Baptis Maranatha	Jalan Stasiun 7 Stasiun 7
+-7.90635	111.94603	19	Mosque	Masjid al huda	Dsn. Talang Ds. Kraton Kec. Mojo Kab. Kediri
+-7.90642	111.97205	9	Shop	Scndols	Jl. Jemb. Baru
+-7.90643	111.95950	4	Restaurant	Rm Mbok Irah	Jl. Raya Mojo - Ds. Tambibendo - Kec. Mojo
+-7.90645	111.98567	2	Shop	lyana_garden	Dsn.Krajan Ds.Branggahan Kec.Ngadiluwih Kab.Kediri
+-7.90648	111.98610	71	Other places	Pengobatan ambeien dan tetapi	Jl. Raya Branggahan
+-7.90656	111.94650	40	Other places	SIT Bina Mulia Kediri	jln Makam
+-7.90657	111.98949	32	Government office	Kantor Camat Ngadiluwih	Jalan Raya Ngadiluwih
+-7.90669	111.98579	28	Minimarket	Toko Qurby	Jl. Raya Branggahan No.110
+-7.90711	111.95917	5	Minimarket	Toko Asmakin	Jl. Raya Mojo, RT.01/RW.09
+-7.90746	111.97997	24	Shop	CV Agrotani Sejahtera	Rembang, Ngadiluwih
+-7.90746	111.97997	25	Car and motorbike	sarwoyusuf	jl raya ngadiluwih (cucian mobil barokah) Kediri selatan\n
+-7.90746	111.98531	21	Restaurant	Soto Ayam Benno	Jl. Kediri - Tulungagung No.13
+-7.90750	111.96278	37	Other places	Kali Bruni (vattendrag i Indonesien, lat -7,91, long 111,96)	
+-7.90773	111.99353	72	Other places	Amber's Treat	Perumahan Graha Kota E/7
+-7.90791	111.96070	38	Bank	Bank BTN	Jalan Raya Mojo 108
+-7.90796	111.96001	41	Cafe	Kopisop	Jl. Raya Mojo, RT.03/RW.11
+-7.90842	111.97852	42	Other places	Mekar Wangi Kediri	Jl. Raya Ngadiluwih, Desa Banjarejo, kec. Ngadiluwih
+-7.90844	111.98470	7	Restaurant	Soto Ayam Branggahan	Kediri
+-7.90878	111.98764	25	Cafe	Warung BD	Jl kaji dakhlan
+-7.90883	111.96146	9	Shop	Pasar Mojo	Jalan Mojo
+-7.90912	111.98315	24	Sport	Lapangan Branggahan	Jl. Kertosono - Tulungagung No.48
+-7.90912	111.98444	8	School	PAUD Bunga Mulia Branggahan	Jl. Raya Branggahan, RT.02/RW.02
+-7.90915	111.98688	43	Other places	Stokis Nasa Kediri	Jl KH Saendang branggahan Ngadiluwih
+-7.90959	111.95531	25	Mosque	Masjid Al-Huda	Kediri Kabupaten
+-7.90959	111.98808	37	School	Pondok Pesantren Raudlatut Talibin	Jalan Mulyo 4
+-7.90980	111.98293	20	Restaurant	Kampung Soto Branggahan	Branggahan - Ngadiluwih
+-7.90981	111.98392	15	Government office	Kantor Desa Branggahan	Kediri Kabupaten
+-7.90994	111.98412	20	Restaurant	Soto ayam ngadih luwih kediri	Ngadihluwih
+-7.91027	111.98189	15	Restaurant	Jordan Bakery Kediri	Jl. Raya Tulungagung No.KM. 12
+-7.91028	111.95528	39	Other places	Kali Jati (vattendrag i Indonesien, Jawa Timur, lat -7,91, long 111,96	Kediri Kabupaten
+-7.91031	111.98360	20	Restaurant	Soto ayam ngadih luwih kediri	Ngadihluwih
+-7.91058	111.96139	1	Restaurant	Rumah makan mbok irah	Jl. Raya Mojo No.283
+-7.91060	111.99491	62	Restaurant	Rame Lancar Olstore	Jl. Supriyadi
+-7.91077	111.94774	52	Other places	SMP Negeri 2 Mojo	jln.raya kranding kec mojo kab. kediri
+-7.91077	111.98361	7	School	MI Swasta An Nidhom	Jalan Prof. Ir. Moestopo
+-7.91124	111.94757	8	Government office	Kantor Desa Kraton	Jl. Raya Kraton Blimbing
+-7.91131	111.98281	39	Restaurant	"RM "WAPO" Lesehan"	Jalan Raya Ngadiluwih - Kediri
+-7.91137	111.98332	36	Restaurant	Soto Ayam PAK KIN Branggahan	Kediri
+-7.91188	111.94862	3	Shop	Toko Listrik Mojo	ds tambibendo Kec Mojo Kab Kediri
+-7.91191	111.98963	23	School	TPQ Urwatul Wutsqo	Budi Mulya Beranggahan
+-7.91198	111.98270	64	Other places	Sekolah Menengah Pertama Persatuan Guru Republik Indonesia	Jalan Raya Batu Kras 151
+-7.91200	111.98297	21	Restaurant	Soto Ayam Kampung Berkah	Kediri
+-7.91213	111.98312	5	Hospital	RS Arga Husada	Jl. Raya Branggahan No.100
+-7.91215	111.99532	12	Hotel	Perumahan Anvaya Park	Jl. KH. Saedang
+-7.91222	111.90332	39	Other places	Kali Guyangan (vattendrag i Indonesien, Jawa Timur, lat -7,91, long 11	
+-7.91233	111.98624	6	Bank	Nii Cell Branggahan	Jalan Puskesmas. Dsn. krajan
+-7.91279	111.98241	24	Restaurant	Soto Ayam Kampung Bu Lina	Krajan, Branggahan no 53
+-7.91304	111.95544	50	Other places	Pondok Pesantren Roudlotul Ulum	Karangkates Tambibendo Mojo
+-7.91310	111.95577	27	Car and motorbike	Rizal AC Variasi	Kediri Kabupaten
+-7.91326	111.98783	52	Other places	Pondok Pesantren Al Basyari	Kediri Kabupaten
+-7.91349	111.96146	6	Cafe	Dodik Green House	Jl. Raya Mojo No.829
+-7.91365	111.98277	16	Mosque	Masjid Al Khoirot	Jalan Raya Batu Kras
+-7.91391	111.96155	5	School	TPA Al Falah Ploso	Jalan Raya Mojo 19
+-7.91391	111.96604	61	Beauty and barber	Sri Beauty	Jl. Soebari, RT.04/RW.02
+-7.91416	111.98026	22	Shop	Karya Abadi Jangkrik	RT.01/RW.5
+-7.91430	111.98553	50	Other places	Bakoel Omah	Kediri Raya
+-7.91471	111.95351	5	Travel	Farhan cell-Loket ppob	Jl. Raya Kraton Blimbing, Mojo, Kediri, Jawa Timur 64162, In
+-7.91484	111.98447	14	Restaurant	Seblak Mama Hafiz	perum griya bumi sedayu blok A8
+-7.91495	111.98656	32	Travel	Ferrari Tour and Travel Kediri	Budi Mulyo Branggahan Kec. Ngadiluwih
+-7.91500	111.95261	14	Restaurant	Warkop Cethe	Jalan Raya Kraton Blimbing
+-7.91530	111.95025	16	School	SMP Queen Al Falah	Kediri Kabupaten
+-7.91591	111.97163	51	Car and motorbike	Bengkel Motor Bayu Station	Jl. Soebari
+-7.91611	111.99489	44	Other places	Perumahan Subsidi, Griya Bumi Sedayu	Branggahan - Ngadiluwih
+-7.91617	111.98049	38	Other places	Dr. Ester Hana	Jalan Raya Tales
+-7.91620	111.98050	14	Pharmacy	Apotek Er Prima	Jalan Kediri - Tulungagung 37
+-7.91620	111.99451	41	Other places	SMA Negeri 1 Ngadiluwih	Jl. Puskesmas
+-7.91623	111.94884	27	Shop	Pusat bibit buah tambulapot	ngasem kediri jawa timur
+-7.91623	111.94884	39	Beauty and barber	ICon Beauty Center	Jalan Bangsore 10
+-7.91623	111.94884	53	Other places	Perumahan Kediri Family Residence	Jalan Raya Bangsore Nambaan Ngasem
+-7.91634	111.99463	30	Other places	SMA Negeri 1 Ngadiluwih	Jl. Puskesmas
+-7.91729	111.97988	30	Shop	Lancar Cell	Jl. Raya Seketi No.30
+-7.91763	111.98173	63	Other places	Megadewi Design	Kediri
+-7.91779	111.96167	32	Car and motorbike	BMKperformance	Jl. Raya Ngasinan No.97 Rejomulyo Kec.Kota, Kab.Kediri
+-7.91793	111.98221	35	Hotel	Grand Permata Ngadiluwih	Kediri Kabupaten
+-7.91817	111.98214	36	Other places	Perumahan Grand Permata Residance	Perum Grand Permata Resistance, Blok B No.13
+-7.91820	111.94195	33	Restaurant	Ichsan Koi	Jl. Raya Kedawung
+-7.91843	111.95987	63	Car and motorbike	Wahid Jok	Dsun
+-7.91973	111.99869	53	Other places	Perumahan Bumi Kalimasada III	Tajinan, Slumbung, Kec. Ngadiluwih, Kabupaten Kediri, Jawa T
+-7.92031	111.98265	14	Restaurant	Kampung Lele	Tales Cakruk
+-7.92036	111.95520	23	School	Pondok Pesantren Al Falah II	Jalan Raya Ploso Mojo
+-7.92052	111.97960	58	Other places	DESTRAWEB	Jalan Puspowarno No.155
+-7.92057	111.98264	4	Restaurant	Wisata Kampung Lele	Jalan Puspowarno, RT.01/RW.04
+-7.92068	111.98222	39	Other places	Pondok Pesantren Dzul Bayan	Desa Tales Dusun Cakruk RT 01 RW 04
+-7.92100	111.97906	6	Mosque	Mushola Al Firdaus	Gg. Puspo Yono, RT.01/RW.03
+-7.92112	111.97738	45	Shop	Cahaya Plafon Pvc	Kediri Kabupaten
+-7.92150	111.97745	5	School	SDN Jambean 1	Jl. Kediri - Tulungagung No.53
+-7.92161	111.97678	37	Cafe	Warkoppendoot	Jl. Raya Branggahan No.6
+-7.92181	111.96846	24	Mosque	Masjid Seketi	Kediri Kabupaten
+-7.92254	111.95843	36	Other places	Pondok Pesantren Nurul Falah	Ploso, Mojo
+-7.92420	111.97829	33	Government office	Balai Desa Tales	Jl. Balai Desa Tales
+-7.92450	111.94353	5	Minimarket	Toko Plastik R.A Jaya	Jl. Raya Kedawung, RT.012/RW.02
+-7.92453	111.97561	49	Other places	Heru mobil motor moge twin kuno tua lawas jadul klasik antik	Jalan Raya 2
+-7.92455	111.97599	29	Restaurant	Pasar Pucung Jambean	Kediri Kabupaten
+-7.92474	111.94161	67	Other places	RevanŽa wöödçraft	Jl. Raya Kedawung
+-7.92484	111.97585	23	Church	GPdI Tabita	Dsn. Krajan Ds. Tales RT. 001 RW 003 Kec. Ngadiluwih
+-7.92484	111.97585	42	Beauty and barber	MeLinda Salon	Tales Kel., Ngadiluwih, Kediri, Indonesia
+-7.92494	111.96936	14	Beauty and barber	SR12 Store	RT.03/RW.03
+-7.92500	111.95719	3	School	MTs Sunan Muria	Jl. Raya Mojo
+-7.92532	111.99953	28	School	SDN Slumbung Kediri	Jl. Tugu
+-7.92541	111.98277	35	Cafe	Warung Buah Ton	Kediri Kabupaten
+-7.92546	111.95717	28	Restaurant	C&C cafe and shop	Jalan Raya Mojo, Desa Ploso Kec. Mojo
+-7.92588	111.97767	23	Church	Gereja Pantekosta di Indonesia (GPdI) Tabita Tales	Dsn. Krajan Ds. Tales RT. 001 RW 003 Kec. Ngadiluwih
+-7.92606	111.97543	35	Shop	Aya Urbanz	Krajan Jalan Dusun, RT.01/RW.02
+-7.92612	111.96071	50	Other places	Spot Nila brantas banyu bening	Kediri Kabupaten
+-7.92615	111.95724	22	School	Pondok Pesantren Al Falah II	Jalan Raya Ploso Mojo
+-7.92633	111.97509	49	Other places	Hartani farm	Jalan gg pandan, Kediri Kabupaten 64171, Indonesia
+-7.92634	111.97630	9	Restaurant	Santoso Bird and Cafe	Jl. Gudang Pabrik
+-7.92636	111.97637	23	Restaurant	Warung tahu lontong x pecel tumpang	Jl. Gudang Pabrik
+-7.92637	111.95465	49	Other places	Pondok Pesantren DNE	Kediri Kabupaten
+-7.92639	111.98248	34	Car and motorbike	Bengkel P. SIS	Jl. Balai Desa Tales, RT.01/RW.05
+-7.92642	111.98056	56	Other places	Liya Laundry	Jl. Masjid Annur No.220
+-7.92646	111.94578	37	Other places	purnama jaya kubah	desa Kedawung kecamatan mojo kabupaten Kediri
+-7.92646	111.94578	46	Other places	RD PRO Kedawung	Kedawung Mojo
+-7.92646	111.94578	55	Other places	Irvan jaya wedding organizer	Kediri
+-7.92682	111.95539	20	School	Pesantren Az Zahir al Falah	Kediri
+-7.92687	111.95462	50	Other places	Pondok Pesantren Tabassam Al-Falah	Jl. Raya Mojo No.115
+-7.92711	111.97485	63	Other places	Gedung Rekola II PG Ngadirejo	Kediri Kabupaten
+-7.92723	111.97861	29	Restaurant	Simaru	RT.01/RW.02
+-7.92731	111.94302	46	Shop	Myesa Craft and Accessories	RT.01/RW.01
+-7.92752	111.94967	20	Shop	Roya Mukena Collection	Kediri Kabupaten
+-7.92755	111.95349	43	Shop	MS Hijabs	Jl. Lurah Demang, RT.02/RW.02
+-7.92760	111.95617	47	Other places	Pondok Pesantren Formal Al-Falah Putri Ploso Mojo Kediri	desa ploso kecamatan mojo
+-7.92760	111.95617	53	Other places	Pondok pesantren alfalah ll ploso mojo kediri	Ds ploso kec mojo kab kediri
+-7.92760	111.95618	10	Shop	Maktabah-Al-Falah	ponpes-Al-Falah Ploso Mojo Kediri
+-7.92761	111.98541	23	Beauty and barber	SR12 Herbal and Skincare	Karanglo, RT.01/RW.03
+-7.92774	111.94997	52	Other places	Pondok Pesantren Manhajul Quran Ploso	Jalan Lurah Demang Ploso
+-7.92774	111.98009	30	Beauty and barber	Mita Salon	Krajan, Jl. Dusun, RT.02/RW.01
+-7.92777	111.97526	63	Other places	Indogarden Kadiri	Kediri
+-7.92780	111.95597	32	Restaurant	Nasgor mas boy	Jl. Raya Mojo No.115
+-7.92822	111.95531	8	School	Ponpes Tsuroyya Alfalah Putri	Jl. Raya Mojo
+-7.92822	111.98181	38	Other places	Semi CompCell	Jl. Gudang Pabrik No.35
+-7.92831	111.97339	39	Other places	Pabrik Gula Ngadirejo Kediri	Desa Jambean
+-7.92834	111.95570	25	School	Pondok Pesantren Al Falah Putri Induk	Kediri Kabupaten
+-7.92837	111.95598	10	Shop	Toko Buku & Kitab ATS-TSUROYYA	Jl. Raya Mojo No.115
+-7.92840	111.95544	13	Hotel	Alfalahputri	Kediri Kabupaten
+-7.92852	111.98230	39	Other places	PT. ASTERIX INOVASI TEKNOLOGI	jalan gudang PG ngadirejo ke timur RT01 RW02 dusun Karanglo
+-7.92868	111.97632	35	Mosque	Masjid Haya-Alasaf	Jawa
+-7.92873	111.97363	19	Sport	Peternakan sapi potong	Kediri Kabupaten
+-7.92881	111.97701	51	Other places	Depo Pakan	Unnamed Road Selatan
+-7.92882	111.95551	33	Restaurant	Warung Makan Asiyah	RT.03/RW.02
+-7.92883	111.97388	52	Other places	KSL DESA Jambean	Dsn. Ngrombeh Ds.Jambean
+-7.92885	111.97333	25	Shop	Aya Urbanz Kids	\n\nPintu Gudang PG. Ngadirejo ke timur (toko Aya Urbanz) Ds
+-7.92897	111.95644	23	Sport	Lapangan Brantas	Brantas Al Falah
+-7.92899	111.97318	54	Other places	Pool Kendaraan PG Ngadiredjo	Jawa
+-7.92905	111.95638	14	School	PP AL FALAH	Ploso Mojo Kediri
+-7.92907	111.95402	40	Other places	Pondok Pesantren Al Falah	Kediri Kabupaten
+-7.92911	111.95403	3	School	SMA QUEEN Al FALAH	ploso mojo
+-7.92912	111.95634	28	Government office	Pendopo	AL FALAH
+-7.92916	111.94100	22	Restaurant	Pasar Jatimalang	Jatimalang Kedawong Mojo Kediri Jawa Timur
+-7.92917	111.95640	63	Other places	Hay Day	Ndyf Al Falah
+-7.92927	111.95507	41	Other places	Pp Al Falah Ploso Mojo Kediri Jatim	Desa Ploso Mojo Kediri Jatim Indonesia
+-7.92928	111.95368	27	School	Pondok Pesantren QUEEN AL FALAH	Kediri
+-7.92929	111.95531	34	Restaurant	Cafe G	Jl. Raya Mojo
+-7.92935	111.95486	49	Other places	Al Falah ploso mojo kediri	Jalan Raya Mojo
+-7.92942	111.95522	36	Cafe	Depot Sederhana	Kediri Kabupaten
+-7.92950	111.95424	24	School	Gedung Baru PPTQ Al Falah	Jl. Lurah Demang
+-7.92952	111.95628	10	Shop	Maktabah-Al-Falah	ponpes-Al-Falah Ploso Mojo Kediri
+-7.92960	111.97040	59	Other places	PT Citra Catur Utama Karya (CCUK) Jambean Kras Kediri	Gg. Kenikmatan
+-7.92962	111.95527	29	Shop	Toko Bil Hill Ploso	Jalan Raya
+-7.92963	111.97950	4	Shop	berkahalattulis	Selatan,Tales, Ngadiluwih
+-7.92971	111.97023	14	Shop	Colibry Garden	Perum Grand City Rembang ~ Ngadiluwih
+-7.92971	111.97023	44	Other places	Perumahan Subsidi, Griya Bumi Sedayu	Branggahan - Ngadiluwih
+-7.92976	111.95501	42	Other places	Ponpes Al Falah 2 Ploso	Kediri
+-7.92983	111.98004	21	Restaurant	Warung Pak Senet	Desa Tales
+-7.92998	111.95526	9	Restaurant	Kantin Sayur Alfa	selatan pondok alfalah
+-7.93019	111.97272	25	Mosque	Masjid PG Ngadiredjo	Jawa
+-7.93022	111.95578	22	Restaurant	Kantin Binbin	Jl. Raya Mojo
+-7.93025	111.96767	57	Other places	SDN Jambean 3	Blitar Kabupaten
+-7.93045	111.94184	60	Other places	Tropical House Plants	Jatimalang RT :02 RW 08
+-7.93052	111.98732	22	Cafe	Lesbilcop Cafe	Karanglo Jl. Gudang Pabrik, RT.01/RW.04
+-7.93077	111.95468	15	School	Pondok Pesantren Putri al Badrul Falah	Jalan Raya Mojo
+-7.93091	111.97236	39	Other places	UD. Sumber rezeki	Jalan Kertosono - Tulungagung
+-7.93150	111.97487	71	Car and motorbike	BM Teamwork	Jl. Pasirkaliki
+-7.93152	111.97082	43	Other places	ARN Project	RT.05/RW.01
+-7.93198	111.92992	36	School	SDN Kedawung 2	Kediri Kabupaten
+-7.93226	111.98592	2	Minimarket	SRC Toko Bu Isti	Unnamed Road
+-7.93232	111.94398	32	Minimarket	A-Din Shop	jatimalang
+-7.93303	111.93699	15	Car and motorbike	Saiqul Honda Motor	Jl. Kaliwagah Tritis
+-7.93319	111.97108	27	Church	Gereja Baptis Indonesia Ngadirejo	Blitar Kabupaten
+-7.93340	111.95763	39	Other places	Griyo Jambean Asri	Dusun Brenjuk, Jambean
+-7.93340	111.95763	40	Car and motorbike	Vapor Blasting DAV	Brenjuk Jambean kras kediri
+-7.93346	111.95302	4	School	PAUD IT Bunga Mulia Al Falah	Jalan Raya
+-7.93351	111.95872	7	Shop	H2 Furniture	Dusun Brenjuk, Jl. Diponegoro No.123
+-7.93380	111.94118	52	Other places	Pondok Pesantren Tuhfatul Athfal	Kediri Kabupaten
+-7.93412	111.93686	39	Other places	MI PSM Baran	Kediri Kabupaten
+-7.93460	111.91737	47	Other places	Kali Pandansari	Mojo
+-7.93464	111.98732	27	Mosque	Masjid Al-Ikhlas Tales Setono Ngadiluwih	Kediri Kabupaten
+-7.93506	111.96814	41	Other places	Pondok Eyang Mualif Jambean Kras Kediri	Kediri
+-7.93559	111.93639	39	Cafe	Warkop KIRANA	Unnamed Road
+-7.93577	111.96571	9	Shop	Zula Fashion	Jl. Diponegoro No.123
+-7.93639	111.90193	41	Other places	Kali Wagah	
+-7.93660	111.96931	41	Car and motorbike	Anam Mobil Murah Meriah	Jl. Nasional 22 No.45
+-7.93681	111.94117	58	Car and motorbike	Garage ARS Hyper Speed	Jl. Dusun No.Mbaran
+-7.93734	111.93143	71	Other places	Pusat Pintu Harmonika	MOJOWARNO
+-7.93755	111.93760	48	Other places	Pon.pes. Manhajul Qur'an	jl. lurah demang ploso Mojo Kediri
+-7.93890	111.95899	8	School	SD Negeri Purwodadi II	Jl. Sadewo No.123
+-7.93906	111.96806	55	Other places	Kecamatan Kras	Jl. Raya Kediri Kras
+-7.93993	111.96731	32	Restaurant	Warung Pak Supri	Jl. Raya Kras
+-7.94015	111.95017	25	Hospital	Klinik Rawat Inap Pratama Ibu Hawa	jalan
+-7.94042	111.95289	62	Other places	Sor Sawo	Unnamed Road
+-7.94084	111.96598	58	Other places	LPS Barokah at-Tahdzib	Jl. Raya Kras No.427
+-7.94085	111.96735	4	Government office	Balai Desa Banjaranyar - Kras - Kab. Kediri	Jl. Balai Desa, Area Persawahan, Banjaranyar, Kras, Kediri
+-7.94117	111.94920	35	Cafe	Syakimut Odong Odong & Warkop Free Wifi	Kediri Kabupaten
+-7.94129	111.96645	21	Sport	Kantor Urusan Agama	Jalan Raya Batu Kras
+-7.94149	111.94764	54	Other places	Astro Santri Kediri	Kediri Kabupaten
+-7.94151	111.96638	5	Shop	Bololawaspart	Jl. Kediri - Tulungagung
+-7.94204	111.94916	10	Restaurant	Seblak gendut	jl.raya maesan ds.maesan kec.mojo
+-7.94204	111.97112	51	Other places	Smk It Al Mubarok	Blitar Kabupaten
+-7.94211	111.97044	56	Car and motorbike	Bengkel Mobil Imam Kambali	Blitar Kabupaten
+-7.94218	111.97118	33	School	PAUD TK Baitul Muttaqiin	Cangkring
+-7.94219	111.97115	51	Other places	Yayasan Nur Al Mubarok	Blitar Kabupaten
+-7.94219	111.97620	33	Other places	Restu Bumi Kadiri Property	Krajan, Branggahan, Kec. Ngadiluwih
+-7.94230	111.94860	28	School	TK kusuma mulia maesan	Jl. Raya Mojo No.14
+-7.94267	111.94071	20	Mosque	Masjid Al Hikmah	Kediri Kabupaten
+-7.94321	111.94828	25	Cafe	Gombenk Coffe	Jalan Raya Mojo
+-7.94341	111.96526	39	Other places	Holy Electronic	Jalan Raya Kras 295
+-7.94344	111.99715	29	Other places	Puskesmas Krandang	Krandang rt rw
+-7.94351	111.99770	23	Hotel	Griya Permata Utama	Jl. Krandang - Kras
+-7.94351	111.99770	5	Shop	Konveksi & Grosir Sanjaya group	kanigoro - krandang
+-7.94364	111.99800	42	Shop	Pitupitulas Rabbit Farm	RT.03 rw03
+-7.94403	111.96490	30	Other places	POLSEK Kras	Jalan Raya Batu Kras 268
+-7.94411	111.99707	72	Other places	Mbak Londri	Dusun Ngemplak, RT.004/RW.003
+-7.94413	111.96488	40	Other places	Jagonya Kemasan	PT. MAHAKARYA KEMASAN DIGITAL
+-7.94419	111.96076	18	Shop	Mahkota Omah Manggis	Blitar Kabupaten
+-7.94431	111.94808	13	Shop	Maktabah-Al-Falah	ponpes-Al-Falah Ploso Mojo Kediri
+-7.94433	111.94807	26	Shop	Jayyid Jiddan Garden	Jln Nglegok, Krading, Mojo
+-7.94444	111.99304	42	Other places	Kali Dondong	
+-7.94454	111.96474	31	Restaurant	Warung mbak wid	Blitar Kabupaten
+-7.94565	111.93618	6	School	SD Negeri Kranding	Unnamed Road
+-7.94584	111.97532	41	Restaurant	Podo Seneng Snack	Kediri
+-7.94625	111.96003	52	Other places	QQQnet	Jl. Nakula, RT.03/RW.03
+-7.94632	111.93803	28	Shop	Jayyid Jiddan Garden	Jln Nglegok, Krading, Mojo
+-7.94648	111.94643	36	Cafe	Kedai Wedang Alang Alang	Njasem, Jl. Dusun No.Desa, RT.08/RW.03
+-7.94659	111.94654	8	Restaurant	Warung Bothok Iwak Kali	Jalan Raya Keranding, RT.08/RW.03
+-7.94664	111.95681	22	Shop	Istana Puring	Jalan Nakula 14
+-7.94687	111.98866	25	Shop	Jesicca & Maria Shop	Jawa
+-7.94688	111.96356	25	Shop	TB Sari Bumi Lancar Kras	Jl. Raya Kras
+-7.94710	111.97188	48	Shop	Perabot Jaya Kediri	Dsn. Boro, Rt 03/04
+-7.94718	111.97184	24	Shop	Jual HT Kediri	Dsn. Boro, Rt03/04, Ds. Banjaranyar, Kec. Kras, Kab. Kediri
+-7.94723	111.96303	8	School	MTs Darussalam Kras	Jalan Raya
+-7.94727	111.96191	3	School	SD Negeri Purwodadi 1	Jalan Nakulo 19 Desa Purwodadi Kec. Kras
+-7.94729	111.96095	34	Other places	Pos Indonesia	Jalan Raya Kras 540
+-7.94747	111.96312	35	Other places	SMA Kadiri 1	Jalan Raya Kras, Kras
+-7.94748	111.96301	20	Mosque	Masjid Jami' Nurusobah	Purwodadi
+-7.94755	111.96312	72	Other places	Gumelarbuild	Kras
+-7.94768	111.99249	33	Church	Ponpes KJNU	Jawa
+-7.94769	111.96375	51	Other places	GREEN HOUSE menjual Bunga Lily.anggrek aglonema.dll	dusun jagung.kec.kras.kab.kediri
+-7.94770	111.99870	39	Other places	Ngadiluwih	ngadiluwih,kediri
+-7.94779	111.94565	37	Cafe	STMJ Dan Susu Segar Kedai Omah Lawas	Jl. Raya Mojo No.RT.08, RW.03
+-7.94787	111.99538	21	Travel	Pt. Anak Elang Majapahit	Jl Kanigoro Krandang
+-7.94809	111.99397	47	Other places	Budidaya Jangkrik	Jalan Jagalan 1 14
+-7.94826	111.94139	24	School	Pondok Pesantren Sabilil Muttaqin	Kediri Kabupaten
+-7.94859	111.96268	4	Restaurant	Kuy Kuy Fried Chicken	Jl. Raya Kras
+-7.94874	111.93951	33	Other places	MA Sunan Kalijogo	Kediri Kabupaten
+-7.94881	111.96046	38	Other places	Stasiun Kras	Kediri
+-7.94888	111.96255	11	Shop	pawang kredit elektronik	Jalan Raya Batu Kras 17
+-7.94889	111.92624	40	School	MI Roudlotul Mubtadiin	Mojo
+-7.94945	111.99521	10	Cafe	Kape Kediri	Jl. Kanigoro - Krandang
+-7.94956	111.96187	52	Travel	Cahaya Abadi Travel	Jl. Raya Kras No.430
+-7.94956	111.96202	10	Cafe	Warkop mbok darmi	Jl. Raya Kras No.284
+-7.94958	111.96209	6	Bank	Bmt As Salam Jatim	Jl. Raya Kras No.94
+-7.94961	111.97812	48	Other places	Berkah Tani 99	Jl. Balaidesa Banjaranyar
+-7.94961	111.99271	14	School	Sdi Darul Qur'an Kanigoro	Desa Kanigoro RT 013 RW 006
+-7.94994	111.96078	-1	Gas station	SPBU Keras Kediri	Keras
+-7.95000	111.95000	45	Other places	Gembur Sablon	Demangan setonorejo
+-7.95000	111.96171	7	Restaurant	Soto Ayam Pak Jo 2	Jl. Raya Kras No.430
+-7.95001	111.92644	15	Shop	Maktabah-Al-Falah	ponpes-Al-Falah Ploso Mojo Kediri
+-7.95001	111.92644	26	Shop	Jayyid Jiddan Garden	Jln Nglegok, Krading, Mojo
+-7.95001	111.92644	47	Other places	Karya Mulia Aluminium	besuk
+-7.95003	111.96167	7	Restaurant	Warung Zam Zam	Jl. Raya Kras
+-7.95010	111.94440	42	Other places	Pondok Pesantren Al-Islahiyyah Kemayan Mojo Kediri Jawa Timur	Kediri Kabupaten
+-7.95011	111.96205	46	Other places	Toko besi kiloan tanjung abadi	No.14, Desa, Jl. Raya Kras
+-7.95043	111.99472	40	Other places	Balai Desa Kanigoro	Blitar Kabupaten
+-7.95044	111.93556	36	School	Pondok Pesantren Al Ijtihad	Jalan Demangan Kras, Ngadiluwih
+-7.95050	111.99477	43	Other places	Perempatan Kanigoro Wi-Fi Free	WarkOpenoor Perempatan Kanigoro Kras Kediri
+-7.95070	111.96519	8	School	SMKS Kadiri Kras	DS. KRAS
+-7.95072	111.99469	8	Cafe	Warkop Enor Kanigoro Kras	Kanigoro Perempatan Utara MTsN2
+-7.95075	111.94460	7	School	MA Sunan Kalijogo	Kediri Kabupaten
+-7.95076	111.96465	59	Other places	SMAS Kadiri Kras	RT.03/RW.01
+-7.95081	111.96767	12	Travel	Po.Pandujaya Transport	Banjaranyar - Kras
+-7.95084	111.96162	21	Government office	Kantor Kecamatan Kras	Jl. Raya Kras No.41
+-7.95090	111.96142	2	Government office	Pemerintah Kabupaten Kediri	Jl. Raya Kras Nomor 41
+-7.95118	111.96100	14	Cafe	Es Teh Pak Rete Stand Kras	Jl.Raya Kras-Kediri
+-7.95130	111.94212	32	Shop	samudra beton	Jl. Raya Mojo No.15
+-7.95142	111.94214	14	School	Smpn 2 Kediri	Jalan Padang Padi 18
+-7.95142	111.94214	26	School	Smp 2 Mojo	Kediri
+-7.95142	111.94214	47	Other places	Pondokmayan	Mayan - Kranding
+-7.95209	111.91478	34	Beauty and barber	Potong Rambut Yasmin	Jl. Boto Tambak, Ngadi, Mojo
+-7.95219	111.96064	7	School	Bmb Air-Langga Kras	Jalan Raya Batu Kras
+-7.95222	111.96090	28	Sport	Lapangan Kras	Jl. Raya Kras
+-7.95226	111.96001	52	Other places	Purwodadi Kras Kediri	Jalan Raya Batu Kras
+-7.95246	111.94128	8	Cafe	Warkop Gawink	Jl. Raya Mojo No.15
+-7.95248	111.99435	68	Other places	RS Computer	Jl. Kanigoro - Krandang
+-7.95254	111.99382	1	School	MIN 1 Kediri	Jl. Raya Kanigoro
+-7.95271	111.96120	11	Shop	Deana fashion muslim	Deana fashion\nKonveksi hijab\nJl. Pradana Bhakti\nDesa kras
+-7.95281	111.96014	33	Pharmacy	Apotek Yp	Jl. Raya Kras
+-7.95286	111.99413	14	Travel	Kanigoro Kras Kediri Jawatimur	Kanigoro, Kras, Kab. Kediri, Jawatimur
+-7.95286	111.99413	17	Shop	Kanigoro Orchid	kanigoro kras
+-7.95286	111.99413	27	Other places	Sanjaya Textile	Jl. sanjaya, jagalan, kanigoro, kras
+-7.95286	111.99413	40	Other places	Perempatan Kanigoro Wi-Fi Free	WarkOpenoor Perempatan Kanigoro Kras Kediri
+-7.95286	111.99413	45	Other places	Murai Rimba Kediri Management	desa kanigoro
+-7.95286	111.99413	54	Other places	MonaSusilo MONAS	Jl Raya Kras Kanigoro
+-7.95290	111.96396	39	Beauty and barber	Apotek YP	Jl Raya Kras 350 kras,Kediri
+-7.95294	111.91585	28	Shop	Wisnu Aquatic	https://maps.app.goo.gl/SDN3jDok11UKxawf6
+-7.95302	111.91780	42	Other places	Crefow Footwear	Jalan Raya Mojo 2
+-7.95302	111.96037	33	Other places	Bangjo Pasar Kras	Pertigaan Pasar Kras
+-7.95313	111.94061	58	Travel	Saga Travel	Jalan Dusun Tamansari Rt. 03, Rw 01, Desa
+-7.95321	111.96070	26	Restaurant	Bakso Barokah kras	Jl. Setia Bakti No.Desa No. 290
+-7.95322	111.92731	35	Travel	Pasar Sor Pring Ngadi Mojo Kediri	Ngadi Mojo Kediri
+-7.95322	111.92731	44	Travel	Wisata Sor Pring Desa Ngadi Mojo Kediri Jawa Timur Indonesia	Ngadi Kel., Mojo, Kediri, Indonesia
+-7.95322	111.92731	49	Other places	Angkringan Dhewata	Kediri Kabupaten
+-7.95322	111.96000	4	Restaurant	Pasar Kras Kabupaten Kediri	Jalan Setia Bhakti
+-7.95328	111.96658	20	Shop	DeAna Fashion Muslim	Kras kediri
+-7.95365	111.96165	5	Restaurant	surya swalayan	Jl. Raya Kanigoro
+-7.95369	111.96180	21	Government office	Kantor Desa Kras	Blitar Kabupaten
+-7.95375	111.96223	36	Restaurant	Waroeng Es	Blitar Kabupaten
+-7.95377	111.95975	8	Shop	Holly Elektronik	Menang, Jl. Raya Kras, RT.3/RW.2
+-7.95379	111.96478	54	Other places	Sanjaya Toys Kediri	Jalan Karya Bakti 83
+-7.95385	111.96212	2	Health	Puskesmas Kras	Jl. Setia Bakti
+-7.95395	111.96494	4	Cafe	Warung Kopi Agus	Ds. Kras
+-7.95397	111.96292	36	Cafe	STMJ KRAS	Jl. Setia Bakti No.319
+-7.95403	111.96308	44	Other places	Lestari Audio	lestari 4
+-7.95410	111.96187	25	Restaurant	Deana store kediri	Jl. Taruna Bhakti No.32, RT./RW/RW.004/002, Kras, Kec. Kras
+-7.95410	111.96317	32	Other places	Teh Baling Indonesia	Jl. Setia Bakti No.322
+-7.95415	111.96336	25	Restaurant	Resto Sabrina Brina	Blitar Kabupaten
+-7.95430	111.96371	35	Cafe	Warkop Mbak Win	Jl. Setia Bakti
+-7.95432	111.96358	14	Restaurant	Namera Nasi Kebuli Kras	Jl. Setya Bhakti
+-7.95441	111.96428	20	School	SDN KRAS 1	Jl. Raya Kanigoro
+-7.95453	111.96374	32	Other places	Raja Rasa	Jl. Setia Bakti, RT.03/RW.02
+-7.95468	111.96442	26	Cafe	Warung JN	Blitar Kabupaten
+-7.95471	111.92184	58	Other places	MI Nurul Auliya Tambak	Jalan Makam Auliya' Tambak
+-7.95483	111.93909	31	School	SMPN 2 Mojo	Mojo
+-7.95483	111.98369	33	Government office	Makam Mbah Parik	Blitar Kabupaten
+-7.95496	111.90762	22	Shop	Bayu Batako	Jl. Pandowo Limo
+-7.95499	111.96500	23	Shop	Deana Store kras	Jl. Taruna Bhakti, RT./RW/RW.004/002
+-7.95513	111.91722	32	Shop	Aroid Java	Kediri Kabupaten
+-7.95517	111.99347	46	Shop	Oliviashop11	dsn jatirejo desa kanigoro kec kras kab kediri rt/rw 002/001
+-7.95524	111.96465	37	Other places	Rumah Quran Al-Madinah Tulungagung	Jalan Pahlawan I 12
+-7.95524	111.96564	6	Restaurant	UD Wangi Buah	Jl. Raya Kanigoro No.208
+-7.95588	111.99070	52	Other places	Griyo Jamur Kromasan	Jl.Nambakan, Dsn.Kromasan, RT.017, RW.005, Ds.Bendosari, Kec
+-7.95597	111.95610	34	Restaurant	Warung Bothok bu Mis	Ds. Karangtalun Kec.Kras
+-7.95602	111.92121	5	Restaurant	Mie Nyablak	Jl. Makam Auliya, RT.01/RW.07
+-7.95605	111.95616	34	Restaurant	Warung Bothok bu Mis	Ds. Karangtalun Kec.Kras
+-7.95615	111.97300	14	School	SMK PGRI Kras	Jalan Raya
+-7.95660	111.95750	54	Other places	Smpn 1 Kras	Jalan Raya Batu Kras 26
+-7.95667	111.97201	30	Sport	CV Nugroho Motocross Training	Blitar Kabupaten
+-7.95680	111.96996	5	Beauty and barber	Toko Sanjaya	Jl. Raya Kanigoro No.212
+-7.95684	111.96967	20	Shop	DeAna Fashion Muslim	Kras kediri
+-7.95684	111.96967	52	Other places	Lilawatix herbal nasa kediri	dsn.brenjuk rt 01 rw 04 ds jambean kec.kras kediri
+-7.95692	111.93200	33	Other places	Puskesmas Ngadi (baru)	Jl. Raya Ngadi, RT.02/RW.02
+-7.95726	111.95773	24	Shop	Pasar Kaget Pagi Ratih Mart	Jabang, Kras, Kediri
+-7.95726	111.95773	29	Other places	TB. Rejomulyo	Desa. Rejomulyo Kras Kediri
+-7.95726	111.95773	5	Government office	AAN Fotocopy Bendosari	Jln. Simpang Tiga Bendosari RT. 012 RW. 004 Desa Bendosari K
+-7.95733	111.97286	8	Cafe	Warkop KM	Jl. Tri Bhakti, RT.02/RW.03
+-7.95739	111.95771	28	Cafe	Angkringan Ayres	Blitar Kabupaten
+-7.95743	111.97115	28	Other places	SMK KRAS Kadiri	Setya bhakti
+-7.95769	111.97828	17	Travel	SIAGA Trans Travell	Jl. Dharma Bakti, RT.01/RW09
+-7.95773	111.98313	37	Cafe	Warkop Cethe Mbak Ipul	Jl. Dharma Bakti
+-7.95778	111.93096	33	Other places	UPTD Puskesmas Ngadi	Jl. Raya Ngadi No.88
+-7.95781	111.92536	7	Cafe	Warkop Mak Kitrok	Jl. Makam Auliya
+-7.95785	111.98479	8	Restaurant	Minthuk Barokah	Jl. Raya Kanigoro No.32
+-7.95792	111.95744	59	Beauty and barber	Griya Paes Wenny salon	Jl. Raya Kras, RT.02/RW.01
+-7.95819	111.97710	21	Shop	Azahra furniture	Jalan Raya Kras Sumberjo\n
+-7.95839	111.90627	29	Other places	MTs Sunan Kalijogo Sendang	PICISAN, SENDANG
+-7.95848	111.98819	39	Other places	Lbb Smart Kanigoro	Kanigoro
+-7.95854	111.99218	41	Restaurant	Sir Donat	Jl. Raya Kanigoro No.106
+-7.95855	111.99238	6	Restaurant	Surya Swalayan Kanigoro	Jl. Raya Kanigoro No.173
+-7.95858	111.99287	39	Other places	Es Teh Pak Rete Stand Kanigoro	Jl.Totok Kerot Jatirejo,Kanigoro
+-7.95863	111.92972	48	Cafe	See You Cafe	Mojo
+-7.95869	111.99294	7	Restaurant	Bakso Sonya	Jl. Raya Kanigoro, RT.03/RW.02
+-7.95875	111.95699	59	Travel	Sapta Wisata	Jl. Raya Kras
+-7.95880	111.99435	73	Other places	Pusat Pijat Tunanetra Profesional ono massage	Jl. Raya Kanigoro no 145 dsn jatirejo RT5 RW3, Perempatan to
+-7.95898	111.99602	32	Shop	Toko Mebel Sumber Lancar	Jl. Raya Kanigoro, RT.06/RW.03
+-7.95909	111.98318	24	Cafe	Karaoke Keluarga Matoa	Blitar Kabupaten
+-7.95909	111.99853	22	Restaurant	Sahabat Kopi Bendosari	Desa Bendosari
+-7.95909	111.99853	52	Other places	SMPN 2 Kras	Kediri
+-7.95910	111.99251	26	Restaurant	SA Bakery	Blitar Kabupaten
+-7.95920	111.92722	32	Cafe	Warkop Riko Ngamori	Jl. Makam Auliya, RT.01/RW.01
+-7.95921	111.92963	4	Restaurant	Pasar Ngadi	Jl. Raya Ngadi
+-7.95929	111.92945	35	Restaurant	Warung Zuri	Dusun Belimbing, RT.9/RW.2
+-7.95935	111.92565	28	Government office	Taman Makam Umum Ngadi	Kediri Kabupaten
+-7.95966	111.99239	6	Shop	Murai Rimba Kediri	RT.04/RW.02
+-7.96023	111.99203	21	Hotel	Pasar Kanigoro	Blitar Kabupaten
+-7.96040	111.91090	29	Other places	Bengkel las dan plafon BARIKLANA	Kediri Kabupaten
+-7.96040	111.91090	40	Other places	Bengkel las BAARIKLANA	Kediri Kabupaten
+-7.96044	111.99222	5	Shop	Mie Newmind	Jl. Kartini, Jatirejo, Kanigoro, Kec. Kras, Kabupaten Kediri
+-7.96053	111.98099	45	Shop	Bekasan 95	Unnamed Road
+-7.96062	111.95549	-13	Gas station	Pom Bensin Nyawangan	Jalan Raya Ngantru
+-7.96064	111.95552	7	Gas station	SPBU Pertamina 54.641.18	Purwodadi, Kras
+-7.96067	111.99209	24	Pharmacy	Apotek Kanigoro	Blitar Kabupaten
+-7.96079	111.92236	43	Beauty and barber	Wisma Rias Lestari Ayu	Desa Ngadi Rt 01 Rw 04 Kecamatan Mojo Kabupaten Kediri
+-7.96094	111.91202	51	Other places	Bengkel Las LASNO	Dsn Dukun RT/RW 04/02
+-7.96160	111.92385	42	Other places	Bengkel Las JAYA UTAMA Tlusungjelikarangrejotulungagung	Jalan Raya Karangrejo 24
+-7.96194	111.95504	22	Shop	Gudang Gitar Kediri	Kediri
+-7.96194	111.95504	23	Shop	Jual HT Kediri	Dsn. Boro, Rt03/04, Ds. Banjaranyar, Kec. Kras, Kab. Kediri
+-7.96194	111.95504	6	Cafe	FreeTime.Indo	Jl. Setia Bakti No.214, Kras, Kec. Kras, Kabupaten Kediri, J
+-7.96197	111.95514	4	Hotel	Al-Amanah International College	kras
+-7.96197	111.95514	43	Other places	UPTD Puskesmas KRAS	Jl. Satyabhakti No.222 Kras
+-7.96197	111.95514	51	Other places	Salon Rias Lintank wedding 354	kras
+-7.96224	111.95508	25	Restaurant	Botok Tawon Bu Yeni	Jl. Raya Kras No.17
+-7.96369	111.92508	52	Other places	Ronaprint Desain Grafis & Advertising	Jl. Raya Desa Jeli (Gg. Blimbing), Karangrejo, Tulungagung
+-7.96419	111.95396	50	Car and motorbike	berlian car wash	Jl. Raya Kras No.17
+-7.96433	111.95393	17	Restaurant	Aneka Bothok Bu Misiyah	Jl. Raya Kedir - Tulunagung
+-7.96439	111.95424	52	Other places	Berlian Farm Kediri	Karangdoro, Jl. Raya Kras
+-7.96443	111.93250	29	Shop	SriRatu Pasaraya Kediri	Jalan Hayam Wuruk
+-7.96488	111.99965	53	Other places	SMPN 2 Kras	Kediri
+-7.96576	111.96689	18	Cafe	Coffee nyawiji	Ds karangtalun kec kras kab kediri
+-7.96578	111.92394	26	Mosque	Masjid Al-Hasan	Jl. Jeli No.99
+-7.96586	111.95737	38	Restaurant	Warung Tengah Sawah Bu' Cik	Jawa
+-7.96593	111.90240	15	Hotel	Desa Tulungrejo	Tulungrejo
+-7.96617	111.95944	22	Restaurant	Pentol Valencia	Jl. Dusun, RT.01/RW.02
+-7.96626	111.98009	27	School	SMP Negeri 1 Kras	Kediri
+-7.96630	111.95941	30	Restaurant	Lesehan Pentol Karangtalun Sakdulur	Jl. Dusun, RT.01/RW.02
+-7.96638	111.94143	46	Restaurant	Sppg Banjarsari, Ngantru	Jl Kampung KB
+-7.96667	111.95923	57	Other places	SDN Karangtalun 2	Karangtalun, Kras
+-7.96680	111.91472	37	Shop	Thrift Store	Dsn Denok Rt17 Rw03
+-7.96719	111.98035	11	Cafe	Real Mix Coffee	64172, Kediri, Indonesia
+-7.96766	111.96964	12	Shop	JeffHardy KoiFarm	Jawa
+-7.96812	111.99074	28	Other places	Wilis Panorama Reborn	Jl. Totok Kerot, RT./RW/RW.01/01
+-7.96824	111.91959	34	Mosque	Masjid An Nawar	Jeli Karangrejo, Kauman, Tulungagung, Kauman, Kec. Tulungagu
+-7.96831	111.92120	30	School	MIN 2 Tulungagung	Jalan
+-7.96831	111.92136	40	School	RA PSM Jeli	Jalan
+-7.96835	111.91936	67	Other places	Madrasah Tsanawiyah Pesantren Sabili Muthaqin	Jalan Jeli Karangrejo
+-7.96847	111.92124	4	School	MTs PSM Jeli	Karangrejo, Jeli
+-7.96861	111.94012	41	Other places	Berlian. Inc	Cari
+-7.96884	111.92091	34	Shop	Nada Collection	Jl. Jeli, RT.09/RW.02
+-7.96925	111.96801	46	Restaurant	Inagiri Kediri	Dusun Kembangsore RT.3/RW.4
+-7.96927	111.96888	54	Car and motorbike	Bengkel Pnt Motor	Dsn. Kembangsore Ds. Karangtalun
+-7.96959	111.93197	47	Restaurant	Pamusu	Banjarsari,Ngantru
+-7.97012	111.93197	37	Other places	Murai Batu Jazlinbirdfarm	Ds. Banjarsari Kec. Ngantru Kab. Tulungagung
+-7.97012	111.93197	43	Other places	MI Hidaayatut Thullaab Banjarsari	Jln. Pusara, RT: 04/ RW: 01 Ds. Banjarsari
+-7.97022	111.91995	58	Other places	Yayasan Yatim Piatu Mambaul Hidayah	Tulungagung
+-7.97054	111.90469	61	Other places	Kandang Sengkrek Jaya	Jl. Jebok
+-7.97099	111.92818	37	School	SDN Banjarsari 1	Tulungagung
+-7.97142	111.91841	51	Other places	bengkel las logam	karangrejo tulung agung
+-7.97142	111.91877	45	Other places	Cahaya Mandiri Construction	Desa Jeli Kecamatan Karangrejo Kabupaten Tulungagung
+-7.97142	111.91877	51	Other places	Asri Dwi Wulandari	Tulungagung
+-7.97142	111.91877	54	Other places	kandang ayam petelur	Desa Jeli Kecamatan Karangrejo
+-7.97178	111.99001	25	Cafe	Warkop 99	Jl. Hasanudin, RT.11/RW.04
+-7.97185	111.94964	61	Beauty and barber	Salon Cantiq	Jl. Raya Kras, RT.01/RW.01
+-7.97218	111.90958	15	Hotel	Desa Tulungrejo	Tulungrejo
+-7.97223	111.96776	67	Car and motorbike	Vtech RC	RT.04/RW.04
+-7.97231	111.94916	64	Other places	Randyarta Studio	Dsn. Jarakan No.Ds
+-7.97233	111.96761	55	Car and motorbike	Bengkel Pnt Motor	Dsn. Kembangsore Ds. Karangtalun
+-7.97247	111.99945	63	Beauty and barber	Barber Shop Gaul	Jl. Balai Desa No.17
+-7.97298	111.94904	52	Other places	Perumahan Bale Tentrem	Jl.Raya ngantru Bendosari
+-7.97313	111.95090	27	Cafe	Warung Makti	Jl. Dusun Ngasem, RT.01/RW.02
+-7.97324	111.95119	30	Restaurant	Warung Botok Lumayan	Jawa
+-7.97326	111.94903	61	Other places	JTL POS Plus Kras	Jalan Raya Batu Kras 2
+-7.97338	111.91732	6	Restaurant	Warung Pojok Bu Rasemi	Jl. Denok
+-7.97401	111.91641	35	Cafe	Trend	Tulungagung
+-7.97402	111.99394	15	Cafe	PDS Cafe	RT.05/RW.02
+-7.97441	111.95470	38	Cafe	Kedai Kopi Allesio76	RT.02/RW.02
+-7.97453	111.98945	16	Restaurant	Lojonggo Fried Chicken	Blitar Kabupaten
+-7.97461	111.94799	28	Cafe	warkop gp	RT.15/RW.05
+-7.97461	111.99058	28	Other places	Klinik Panca Husada Satata	Jl. Majapahit
+-7.97464	111.99152	38	Shop	AJBS Ardelia Jaya Bird Shop	Jl. Majapahit, RT.03/RW.01
+-7.97469	111.91826	36	Shop	CV. Ikrom Mandiri	Jl. Jeli No.29
+-7.97477	111.94362	42	Restaurant	Nirbaya Fish Farm	Jalan Pojok 15
+-7.97477	111.94362	66	Other places	shankara puyuh	Jalan Pojok 15
+-7.97477	111.99946	37	Restaurant	Guppy Bros KDR	dsn. sumberdadi, RT.11/RW.03
+-7.97527	111.94447	28	Other places	NuansaDia Waterboom	Jl Pojok City, RT.10/RW.3
+-7.97531	111.94801	29	Government office	Kantor Kepala Desa Pojok	Jalan Raya Pojok, Pojok, Ngantru
+-7.97577	111.97431	51	Other places	Bale Hasta Loka Art	dusun kembang sore desa, RT.004/RW.004
+-7.97579	111.98940	24	School	SDN Jabang 1	Blitar Kabupaten
+-7.97581	111.90087	30	Beauty and barber	Marva Salon	Jl. Tawang RT.018rw004Desa Punjul Karangrejo
+-7.97601	111.99924	31	Other places	SDN PARON	JL. Balai Desa No 2 Desa Paron
+-7.97611	111.94723	35	Sport	Gor Lbc	Jl. Raya Ngantru No.40
+-7.97613	111.98922	7	Restaurant	Real Mix Coffee	Jl. Totok Kerot
+-7.97622	111.91797	10	Health	Jeli	Tulungrejo Karangrejo Tulungagung
+-7.97634	111.97445	28	Other places	SMP Negeri 3 Kras	Jalan Doko Ds. Mojosari Kec. Kras
+-7.97710	111.94269	57	Other places	Nida Multimedia	Unnamed Road
+-7.97745	111.94665	29	Car and motorbike	Ibud Ac Mobil dan Variasi	Jl. Raya Ngantru
+-7.97759	111.94162	43	Other places	Sdn Pojok 03	Jalan Pojok 15
+-7.97763	111.94734	25	Restaurant	warung sompel pojok	Unnamed Road
+-7.97788	111.91759	42	Other places	Produksi kopiah peci songkok Bola Dunia	Tulungagung
+-7.97901	111.94694	39	Other places	Yuda Kaca dan Aluminium	Jl. Raya Pojok, RT.017/RW.006
+-7.97951	111.94550	9	School	Pesantren fikrul ummah	Jalan raya ngantru Dusun ngantru kel.Sekaran kec.kasiman kab
+-7.98036	111.94160	40	Shop	Langgeng cell	PojoK ngantru
+-7.98058	111.99230	39	Other places	Kali Petung Satu	Blitar Kabupaten
+-7.98070	111.97096	47	Other places	Kripik Gadung Dagangdung	Desa Mojosari RT 02 RW 02 Kec. Kras Kab. Kediri
+-7.98079	111.97558	38	Cafe	Warkop Gembrot & Vape	Unnamed Road
+-7.98080	111.97520	17	Shop	Yellow Cell	Jl. Kenanga, RT.01/RW.03
+-7.98093	111.93171	27	Mosque	Masjid Ngasbuntung	Tulungagung
+-7.98100	111.94831	29	Cafe	Warkop Adinda	Tulungagung
+-7.98116	111.97622	20	Shop	Jaya Abadi Yoga Furniture	Unnamed Road
+-7.98119	111.94082	12	Shop	Ud Kepuhjaya impala	Jalan Raya
+-7.98141	111.94099	59	Beauty and barber	Jihan Fotocopy	Tulungagung
+-7.98190	111.96361	27	Other places	Gelora_Pojok_Raya_Official	Desa Pojok, Kec. Ngantru
+-7.98205	111.96240	71	Other places	Kedai YY	Jawa
+-7.98210	111.96239	31	Beauty and barber	Kedai'yy'+salon Mobil Winner	dsn bulur ds rejomulyo kras
+-7.98243	111.94375	33	Travel	DeWisnu Tour and Transport	Ds. Pulerejo RT/RW 04/01 No.7 Kec. Ngantru
+-7.98308	111.90260	65	Car and motorbike	Bengkel las Hutamatehnik	Jl. Temon, RT./RW/RW.02/02
+-7.98323	111.90554	6	Cafe	Bakso temon	temon sukorejo,karangrejo
+-7.98378	111.95619	41	Other places	Kandang Tunggak	Dsn Demangan, RT.04/RW.05
+-7.98380	111.90545	30	Government office	Kantor Kepala Desa	Jl. Protokol No. 11, Sukorejo, Karangrejo
+-7.98386	111.94330	31	Other places	Langgeng Mebel	Ds Kepuhrejo Nganru 165
+-7.98397	111.98664	1	School	Pondok Pesantren Tirakat Padhang Ati	Jawa
+-7.98426	111.94323	32	Other places	Merak Muda Gas	Jalan Raya Pojok Ngantru Km 10
+-7.98440	111.93958	30	Mosque	Mushola Baitul Amal	Tulungagung
+-7.98464	111.92345	21	Cafe	Capcin Simpang Lima	Unnamed Road
+-7.98481	111.95580	51	Other places	Kandang Apung	Unnamed Road
+-7.98489	111.95570	19	Shop	Krupuk Impala Mekar Jaya	RT.004/RW.005
+-7.98499	111.90905	10	Shop	Butik Annisa	banyu biru
+-7.98511	111.90876	42	Shop	Rukma Store	Tulungagung
+-7.98533	111.93182	41	Restaurant	Sae Dates Milk	Dusun. Mojosari RT/RW 01/02
+-7.98568	111.93944	38	Shop	Rokim Koi	Tulungagung
+-7.98582	111.96404	65	Other places	Sasana Anggur Merah	Blitar Kabupaten
+-7.98611	111.90546	64	Other places	folding gate langgeng jaya steel	Sukorejo karangrejo
+-7.98617	111.95797	66	Other places	El_Farm	Blitar Kabupaten
+-7.98633	111.90557	27	Other places	Plafon pvc elegant Jawa timur	jl.raya jeli karangrejo
+-7.98652	111.94176	52	Car and motorbike	RESTU bengkel LAS & BUBUT	Desa kepuhrejo kecamatan ngantru
+-7.98692	111.94257	24	Restaurant	Fortuna Koi Farm	Tulungagung
+-7.98703	111.95659	30	Other places	Gembur Sablon	Demangan setonorejo
+-7.98736	111.90547	42	Cafe	Angkringan Sor Pace	Unnamed Road
+-7.98741	111.94093	28	School	TK Mardisiwi Kepuhrejo	Jl. Raya Ngantru No.73
+-7.98759	111.94094	20	Sport	Lapangan Desa kepuhrejo	Jl. Raya Ngantru No.73
+-7.98763	111.94098	26	Cafe	angkringan SEMBARANG	Jl. Nasional 22
+-7.98765	111.94080	28	Government office	Kantor Desa Kepuhrejo	Jl. Jembatan Timbang No.135
+-7.98787	111.93793	22	Shop	Stationery of Sarjana ngunut	Tulungagung
+-7.98794	111.94069	6	Shop	Bima Sakti Mebel	Jalan Raya Ngantru
+-7.98798	111.91599	63	Beauty and barber	Griya Paes Sekar Arum	Jl. Jeli No.18
+-7.98812	111.94086	26	Cafe	Mapan 58	Jl. Raya Ngantru 13 RT. 01 RW. 05, Darungan
+-7.98821	111.96253	24	Government office	Kantor Desa Setonorejo	Blitar Kabupaten
+-7.98834	111.95649	2	Cafe	Akoh Cafe N Game	Jalan Dusun Demangan Dsa Setono Rejo RT.04/RW.04
+-7.98836	111.94083	-23	Indomaret	Indomaret Kepuhrejo	Jl. Raya Ngantru No.73
+-7.98846	111.96498	17	Restaurant	Ayam Exotic Kediri	Ds Setonorejo Kras Kediri Jawa Timur
+-7.98864	111.96510	14	Restaurant	Dustek Farm, Peternakan Etawa	Ds. Setonorejo RT/RW 04/02
+-7.98891	111.90685	44	Restaurant	Kedai Vanta	Tulungagung
+-7.98901	111.95775	7	School	MTsS Jam'iyatul 'Ulum	Jl. Dusun Desa, RT.01/RW.04
+-7.98915	111.95732	21	School	SMKN 1 Kras	Blitar Kabupaten
+-7.98925	111.94031	22	Health	Merak Muda Gas Tulungagung	Tulungagung
+-7.98964	111.95181	42	Other places	Kandang Singo gathi Sajhudi farm	Blitar Kabupaten
+-7.98967	111.94180	9	Restaurant	Latare Food and Coffee	Jl. Ndaru lor No.1, RT.02/RW.05
+-7.98980	111.95905	25	Restaurant	Depot JengLi	Blitar Kabupaten
+-7.99011	111.93971	66	Car and motorbike	Oto Derek Tulungagung	Jl. Raya Ngantru
+-7.99057	111.96136	45	Other places	Kolam Renang Niagara	Blitar Kabupaten
+-7.99083	111.91547	6	Church	Makam sesepuh Desa Jeli	Jl. Jeli No.54
+-7.99111	111.98944	39	Other places	Kali Petung Dua	
+-7.99112	111.94313	38	Other places	Bor sumur Tulungagung	Jalan Raya Ngantru 3
+-7.99134	111.93848	49	Other places	Langgeng Mebel	Ds Kepuhrejo Nganru 165
+-7.99141	111.93916	6	Restaurant	CCOD Tulungagung Ngantru	Jl. Raya Ngantru No.2 11
+-7.99260	111.90403	32	Other places	Desa Sukodono Kec Karangrejo Kab Tulungagung Jawa Timur	Tulungagung
+-7.99272	111.91439	36	Cafe	Warkop Raya	Tulungagung
+-7.99273	111.93811	66	Sport	Mega Mulya. PO	Jl. Raya Ngantru KM.7
+-7.99292	111.93735	9	School	SD Negeri 01 Kepuhrejo	Jalan Kepuhrejo
+-7.99306	111.97066	42	Restaurant	DM Trans	Unnamed Road
+-7.99336	111.90392	58	Other places	Produsen Mesin Cacah Rumput Multifungsi	Tulungagung
+-7.99347	111.90159	44	Other places	Hutamatehnik	Sukorejo,Karangrejo
+-7.99366	111.93744	8	Pharmacy	Apotek Wisnu Farma	Jalan Raya Ngantru 59b
+-7.99369	111.90657	37	Government office	Situs Astana Gedong	Tulungagung
+-7.99379	111.93758	33	Other places	Sinar Abadi Studio	Jl. Raya Ngantru No.25
+-7.99406	111.97148	69	Car and motorbike	Bengkel HY Garage	Jl. Raya Pelas
+-7.99433	111.97230	19	Shop	Toko Sinar Jaya Pelas	Desa Pelas Dusun Jenggolo RT 01, RW.03
+-7.99442	111.97375	14	Restaurant	Anjasmona.cnc	Pesantren Rt 2 Rw 2, Pelas
+-7.99463	111.98649	25	Restaurant	Lesehan Sidomulyo Plosokerep	Jawa
+-7.99475	111.95211	34	Other places	CV HM Sriwijaya Chemical	Jln. Pertigaan masjid Al irsyad
+-7.99486	111.99411	25	Mosque	Masjid Baiturrohim Nglungur	Jawa
+-7.99494	111.95013	45	Cafe	Rumah Reptil	Tulungagung
+-7.99498	111.95216	27	Mosque	Mushola Al-Irsyad	Tulungagung
+-7.99520	111.93699	28	Shop	Sae Jaya Furniture	Pucung Lor Ngantru Tulungagung
+-7.99557	111.94283	44	Shop	Pt. Bnos Media Komunikasi	Ngantru
+-7.99561	111.98166	37	Other places	Puskesmas Pelas	Jawa
+-7.99611	111.91499	37	Other places	Kali Ngrowo	Tulungagung
+-7.99622	111.93652	4	Shop	FDI Store Tulungagung	Jalan Raya Ngantru 11
+-7.99636	111.90347	35	Car and motorbike	Andri BAN	Jl. Sukodono
+-7.99639	111.92645	22	Mosque	Masjid Darussalam Banyuurip Ngantru	Tulungagung
+-7.99649	111.92342	22	Cafe	Warkop Mbah Rus Krecek Ngantru	krecek
+-7.99672	111.90388	29	Shop	WDtech9 Comm	006/01 karang no 32
+-7.99736	111.91397	40	Shop	Avarell	Jl Anggrek gg II, dsn
+-7.99788	111.91287	58	Other places	Bengkel Las Karya Logam	Unnamed Road
+-7.99829	111.92930	37	Other places	NEXT Building	NEXT Building, Ngantru
+-7.99830	111.91196	37	Travel	Rove	Jl. Dahlia No.4
+-7.99857	111.92355	49	Beauty and barber	Salon Fadhila	Krecek Banyu Urip
+-7.99874	111.91171	10	Shop	Dzakiya'shop	Jl. Raya Karangrejo desa No.5, RT.3/RW.2
+-7.99901	111.98128	25	Minimarket	Rajawali Ps	Pelas
+-7.99915	111.91071	59	Other places	Kantor Kecamatan Karangrejo	Jalan Raya Karangrejo 24
+-7.99954	111.91137	1	School	SDN Karangrejo 2	Jalan Raya Karangrejo
+-7.99970	111.93528	30	Shop	Subur Jaya Mie	Jalan Raya Ngantru

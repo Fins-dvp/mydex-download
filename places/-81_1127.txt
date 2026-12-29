@@ -1,0 +1,627 @@
+-8.00002	112.76086	-21	Indomaret	Indomaret	Jl. Raya Malangsuko No.19
+-8.00019	112.76260	33	School	SMK Multimedia Tumpang	Jl. Kamboja No.01
+-8.00034	112.70043	35	Other places	Rumah subsidi lavanaaland	kedungboto, kel. kedungrejo, kec. pakis, kab. malang, JATIM
+-8.00034	112.76309	30	School	SDN 01 Malangsuko	Jl. Kamboja No.6
+-8.00046	112.76372	42	Other places	OSIS Smaneta	Sman 1 Tumpang, Jalan Kamboja 10
+-8.00053	112.76105	22	Hospital	Klinik Dokter M.Fauzi	Malang
+-8.00053	112.76217	54	Travel	Bintang 4x4 Bromo Tengger Semeru	Jl. Anggrek Kebonsari Tumpang
+-8.00059	112.76092	26	Minimarket	Toko Serba Perkakas	Jalan Anggrek Indah V
+-8.00072	112.76384	26	School	SMAN 1 Tumpang	Jalan Kamboja 10
+-8.00072	112.76384	30	Other places	SMAN 1 Tumpang	Jalan Kamboja 10
+-8.00074	112.73157	37	Shop	Evo Pulsa Tumpang	Malang Kabupaten
+-8.00076	112.73689	8	Mosque	Mushola Al-Hidayah	Jalan Wiroto 17
+-8.00093	112.73145	32	Cafe	Kopi Letho	DUSUN KARANGJAMBE, DESA
+-8.00127	112.76153	38	Other places	Madu Ruqyah GN13 Agen Resmi Kota Malang Jawa Timur	Jalan Raya Tumpang 56
+-8.00139	112.73269	56	Other places	Greenorama | Landscape & Garden Design	Jl. Raya Slamet No.RT 15, RW.04
+-8.00151	112.76160	54	Other places	Dea Bakery Tumpang	Jalan Raya Tumpang 292
+-8.00161	112.72905	15	Sport	Solaris Pemancingan dan Bale Dahar	Dusun
+-8.00161	112.76165	16	Sport	Stadion Tumpang	Jalan Raya Kauman
+-8.00168	112.76167	37	School	SD Katolik Wignya Mandala	Jalan Raya Tumpang 292
+-8.00182	112.76178	14	School	SMP Negeri 1 Tumpang	Malangsuko City
+-8.00187	112.73440	26	Government office	Kota Tumpang	Tumpang
+-8.00187	112.73440	6	School	ma.integratif	Jl. Jeru Kec. Tumpang, Kab. Malang
+-8.00188	112.73440	54	Travel	Empat Journey	Empat Journey
+-8.00194	112.76179	42	Other places	Saptajaya Transindo	Jalan Raya Tumpang 169
+-8.00210	112.76205	17	Church	Gereja MDKS Tumpang	Malang
+-8.00259	112.76227	16	Government office	Kantor Kecamatan Tumpang	Seberang Masjid Jami' Tumpang
+-8.00268	112.72983	2	Attraction	Museum Panji	Ringin Anom Slamet Tumpang
+-8.00269	112.76273	57	Other places	Asrama Polsek Tumpang	Malang Kabupaten
+-8.00282	112.76221	40	Other places	Polsek Tumpàng	Malang
+-8.00282	112.76230	39	Other places	Kantor Polisi Sektor Tumpang	Jalan Raya Tumpang
+-8.00287	112.76159	42	Other places	lbb Cordova SMART ATK-PRINT Tumpang	Jl. Raya Bokor
+-8.00290	112.76180	26	Bank	Bank BRI UNIT Tumpang	Jl. Ruko Pusung Raung
+-8.00293	112.76196	1	Cafe	Cafe Masbro Tumpang	Jalan Raya Tumpang No, 146, RT.13/RW.10
+-8.00296	112.76142	8	School	Sekolah Dasar Negeri 02 Tulus Besar	Jalan Padepokan Mangun Darmo 85
+-8.00297	112.76191	41	Restaurant	Ekasari Toko	Jalan Raya Kebonsari 675
+-8.00298	112.76135	70	Other places	Madrasah Tsanawiyah Islamiyah	Jalan Brawijaya Sukopuro 37
+-8.00298	112.76222	41	Restaurant	Pizza Rakyat	Jalan Raya Tumpang, Ruko Blok P2
+-8.00305	112.76167	7	School	SD An Nur	Jalan Kauman 20
+-8.00316	112.76191	7	Restaurant	D'Pedhes	Jalan Kauman, Tumpang
+-8.00328	112.76221	32	Shop	Pegadaian Tumpang	Jl. Raya Tumpang No.17
+-8.00337	112.73111	48	Other places	Taman Baca Nyawiji Slamet	Malang Kabupaten
+-8.00351	112.74168	7	Restaurant	Waroeng Ledok Buwid	Jl. Sumberingin No.156
+-8.00356	112.76230	39	Other places	PT Pegadaian UPC Tumpang	Jalan Raya Tumpang No.17
+-8.00361	112.76360	67	Travel	Surya Gemilang Tour	Jl. Kertanegara 10 No.45, RT.16/RW.10
+-8.00363	112.73946	61	Other places	Qta Laundry Malang	Jalan Raya Bokor 19
+-8.00368	112.76213	8	Shop	Sabar Karpet	Jl. Raya Kauman Tumpang Malang. RT/RW: 13/10 No: 04
+-8.00373	112.76383	55	Other places	PT. Kridho Yakti Bangun	Jl. Kertanegara No.77
+-8.00373	112.76606	39	Other places	Taman Pemakaman Umum Jago Tumpang	Dukuh Jago
+-8.00377	112.76381	21	Shop	Lambaza Shop	Jl. Kertanegara No.94
+-8.00387	112.73942	60	Other places	Bengkel TI	Jl. Raya Bokor No.RT01 RW 01
+-8.00391	112.73929	52	Beauty and barber	AYUDIAH beauty saloon	Jl. Raya Bokor No.19
+-8.00391	112.76237	14	Restaurant	Bakso Samarasa (Kabul-Madiun)	Jago Wetan
+-8.00396	112.76523	3	Health	Alauddin Herbal, 081553970517	Jalan Kertanegara 165
+-8.00397	112.76369	14	Mosque	Langgar Al-Mubarokah	Jl. Kertanegara
+-8.00405	112.73945	54	Car and motorbike	Warwer Rakerekeri	Jl. Raya Bokor No.45, RT.14/RW.05
+-8.00431	112.76367	26	Shop	Munawarpart Tumpang	Malang Kabupaten
+-8.00443	112.76241	5	Shop	Alif Toys	Jl. Raya Tumpang I No.I, RT.02/RW.10
+-8.00454	112.74222	43	Other places	Funvita Frozen Tumpang	Raya Bokor,Tumpang
+-8.00454	112.76458	26	Other places	SMA Diponegoro Tumpang	Jalan Tunggul Ametung 18
+-8.00458	112.76741	32	Other places	Oyi Mblo Adventure	Jl. Kertanegara No.183
+-8.00466	112.76388	52	Sport	CV. Aditya Perkasa	Jalan Tunggul Ametung
+-8.00467	112.76225	58	Other places	Kantor Konsultan Pajak Mohammad Fadel Akbar	Jalan Raya Kauman No. 24, Desa No.010 013, RT./RW:
+-8.00472	112.76545	37	Restaurant	Rumah Yopi	jalan kertanegara
+-8.00478	112.76199	14	Mosque	Masjid Jami' Al Hurriyyah Tumpang	Kauman
+-8.00478	112.76273	39	Other places	Panwaslu Kecamatan Tumpang	Jl. Tunggul Ametung No.05
+-8.00485	112.75925	20	Shop	Gunung & Laut	Jalan Punta Dewa 126
+-8.00486	112.76209	2	Mosque	Al Hurriyyah Great Mosque	Jl. Raya Tumpang No.48
+-8.00486	112.76498	59	Travel	Albayt Tours	Asrama Diponegoro
+-8.00488	112.76520	49	Other places	P.wox's Productions	Jl. Tunggul Ametung No.75 a, RT.09/RW.10
+-8.00489	112.75749	44	Shop	Bakul Online Malang	Jl. Bima No.253, RT.015 / Rw012
+-8.00499	112.74479	28	Other places	Kecamatan Tumpang Kabupaten Malang	Jalan Raya Bokor 1
+-8.00500	112.75748	36	Shop	Pay Store	Jl. Bima No.248
+-8.00502	112.75798	45	Travel	Universal wisata	Jl. Bima
+-8.00518	112.76220	39	Car and motorbike	Indah Motor, Tumpang	Jalan Kauman 24
+-8.00522	112.76254	22	Government office	Kantor Pos Tumpang	Jalan Kauman
+-8.00530	112.72844	8	Church	Pondok Rehabilitasi Mental Az-Zainy	Malang Kabupaten
+-8.00530	112.74525	5	School	SDN Bokor	Jl. Raya Bokor No.378
+-8.00534	112.76061	62	Other places	Hamur Nawak	Hamur Nawak, Jl. Puntadewa No.60
+-8.00534	112.76073	40	Shop	Chantik	Jl. Puntadewa No.61, RT.-5/RW.-11
+-8.00543	112.76215	39	Other places	Riotrans88	Jalan Dhalia Malangsuko 17
+-8.00556	112.76266	0	Cafe	Mesem Cafe and Art Gallery	Jalan Wisnuwardhana No.1 Rest Area Deforest Toko C8
+-8.00559	112.76392	42	School	SD Negeri 2 Tumpang	Jl. Wisnuwardhana No.49
+-8.00559	112.76424	35	Other places	Jago temple	Malang
+-8.00562	112.76408	4	School	TK ABA Tumpang	Jl. Wisnuwardhana
+-8.00570	112.76701	36	School	Start ink djago	Jalan Tunggul Ametung 2
+-8.00573	112.76526	2	School	SD Muhammadiyah 03	Jl. Wisnuwardhana No.66
+-8.00576	112.76725	13	Shop	Toko Arliza	2 Nomor 126, Jl. Tunggul Ametung No.2
+-8.00580	112.76202	68	Other places	Transku Tumpak Sewu	ruko rest area pole tumpang kabupaten malang
+-8.00581	112.76424	47	Travel	D'Ca_tour Bromo_Tengger_Semeru	Malang
+-8.00585	112.76206	8	Shop	Toko Emas Sabar Mas	Ps. Tumpang, Jl. Raya Tumpang No.6 Blok C
+-8.00586	112.74730	15	Sport	Wijaya Fitness Center Tumpang	Jalan Raya Bokor
+-8.00595	112.76282	45	Shop	Sony	Jl. Kudusan
+-8.00596	112.76208	2	Shop	Silver King Tumpang	Jalan Raya Tumpang, Pasar Tumpang Baru Blok C No. 11-12
+-8.00597	112.76191	34	Other places	Western Union	Jl Puntodewo No 340, Kec Tumpang
+-8.00597	112.76231	27	Shop	Sinar Jaya Elektronik dan Alat-Alat Listrik	Bedak dalam pasar tumpang No.29
+-8.00598	112.76373	44	Other places	Candi Jago	Jalan Raya Kauman
+-8.00614	112.76711	20	Restaurant	Today coffee	dusun summberingin kec,tumpang
+-8.00615	112.75873	10	Restaurant	Mie Arjuna	Jl. Arjuna No.372
+-8.00619	112.76218	31	Shop	Sabar Jaya Gold	Ps. Tumpang, Dalam
+-8.00620	112.76165	25	Shop	Toko Pojok 70	Jl. Raya Tumpang No.68
+-8.00627	112.76340	20	Travel	Hamoer koe Paino Camp	Jl. Ronggowuni No.82 Rt 09 / 06
+-8.00630	112.75998	37	Shop	Utama Jaya Style	Jl. Arjuna No.35
+-8.00637	112.76305	8	Restaurant	Kedai Mie Bengor	Jl. Ronggowuni No.68, RW.01
+-8.00638	112.76266	73	Travel	Java Adventures Trip Organizer	Jl. Kudusan No.45
+-8.00639	112.76182	11	Shop	Pasar Tumpang	Jl. Ps
+-8.00641	112.76012	61	Other places	Javaland 3676 Camp	Jl. Arjuna No.16
+-8.00642	112.76196	37	Restaurant	Toni Ikan Segar	Pasar Tumpang Blok A Kios, Jl. Raya Tumpang No.177
+-8.00659	112.70187	42	Other places	Puri Lamusi	Jl Raya Kedungrejo - Kambingan perum Puri Lamusi A3
+-8.00659	112.70190	46	Other places	The Puri Lamusi Office	Malang Kabupaten
+-8.00661	112.76373	52	Beauty and barber	Salon Ida	Jalan Dorowati
+-8.00673	112.76355	52	Beauty and barber	Salon Ida	Jalan Dorowati
+-8.00676	112.76384	63	Beauty and barber	Ida	Jl. Ronggowuni No.193
+-8.00682	112.76107	11	Bank	Koperasi Makmur Sejati	Jl. Raya Tumpang No.02
+-8.00685	112.76142	4	Travel	Terminal Tumpang	Jl. Raya Tumpang No.306
+-8.00687	112.75939	35	Travel	Smartway Indonesia Tours	Jalan Nakula 51 Tumpang
+-8.00688	112.76420	36	Cafe	Saujana Coffee and Story	Jl. Ronggowuni No.208
+-8.00693	112.73059	67	Car and motorbike	Nazil Garage	Malang Kabupaten
+-8.00700	112.76469	50	Other places	Tracking and Hiking	Jalan Ronggowuni 69A
+-8.00702	112.76790	48	Shop	Syarqeeya agent	Jalan Wisnu Wardhana 13
+-8.00706	112.75622	4	Sport	Wijaya Fitness Center Tumpang	Jalan Raya Bokor
+-8.00706	112.76082	21	Restaurant	Sate Gule Depot	Jl. Raya Tumpang No.2
+-8.00707	112.76111	29	Travel	Bromo Tengger Semeru National Park	Jalan Raya Tumpang 200
+-8.00712	112.76138	7	Cafe	Stamplat Point	Jl. Raya Tumpang
+-8.00719	112.76108	39	Other places	Stadion Gelora Mas Tulus Ayu Tumpang	Jln. RAYA TULUS AYU - TULUS BESAR - TUMPANG
+-8.00722	112.75197	64	Other places	Permodalan Nasional Madani	Jalan Tunggul Ametung
+-8.00727	112.76055	52	Other places	UD. Aulia Putri Sejati	Jl. Glendangan, Ngigit RT 09 RW 03 Tumpang
+-8.00731	112.75950	8	Hotel	Homestay Noil Sadewa	Jl. Dworowati No.112
+-8.00734	112.76056	21	Bank	Bank Jatim Cabang Tumpang	Jl. Raya Tumpang
+-8.00737	112.76154	3	Sport	Klub Sumber Rejo	Jl. Raya Tumpang
+-8.00739	112.75753	4	Cafe	D'Gallery Cafe and Resto	Jl. Raya Bokor, RT.01/RW.16
+-8.00741	112.75610	2	Restaurant	Chill Coffee	Jl.Raya Jeru,Tumpang
+-8.00741	112.75610	61	Travel	Setia Bromo	jl. raya tumpang
+-8.00742	112.75726	20	Restaurant	Pecel Pincuk Mbak Diah	Komplek Tumpang Lestari, Jl. Raya Bokor Kav.11
+-8.00747	112.76272	27	Travel	Iwan Tour Travel	Jl. Tunggal Ika
+-8.00751	112.75990	7	Restaurant	Pujasera Sadewa	Jl. Sadewa No.V
+-8.00751	112.75991	32	Government office	Kantor Desa Tumpang Kecamatan Tumpang Kabupaten Malang	Jl. Sadewa No.V
+-8.00755	112.75967	2	Hotel	Hotel O Wisma Air Mancur Homestay Syariah	Jl. Sadewa No.128, Ledoksari, Tumpang, Kec. Tumpang, Kabupat
+-8.00758	112.76033	62	Other places	Perusahaan Umum Perhutani	Jl. Raya Tumpang
+-8.00759	112.75906	27	Cafe	Barista latte art artist coffee	Jalan Candi Sapto Argo 6
+-8.00763	112.76414	66	Other places	WDx Studio	Jl. Ronggowuni No.253
+-8.00765	112.76054	7	Restaurant	Dea Bakery Tumpang	Jl. Raya Tumpang No.292
+-8.00774	112.76039	3	Bank	BCA KCP Tumpang	Jl. Raya Tumpang No.1
+-8.00774	112.76039	74	ATM	Bank Central Asia	Jalan Raya Tumpang 1
+-8.00776	112.75974	49	Other places	Agro Mineral Water	Malang
+-8.00776	112.76015	12	Government office	Gedung Rakyat Kantor Desa Tumpang	Tumpang Malang
+-8.00790	112.78426	18	Hotel	Coban Kalung	Desa Benjor, Kecamatan Tumpang, Kabupaten Malang
+-8.00795	112.75999	35	Pharmacy	Apotek Budaya Sehat	Jl. Raya Tumpang No.132
+-8.00796	112.76035	10	Restaurant	Fun Chicken	Jalan Raya Tumpang 112
+-8.00815	112.76007	35	Restaurant	Warung Lalapan Bebek dan Ayam Goreng Toempang	Jl. Raya Tumpang No.166a
+-8.00815	112.76025	29	Hotel	Savana Hotel & Convention	Jl. Letjen Sutoyo
+-8.00827	112.76130	16	Hospital	UPT Puskesmas Tumpang (Rawat Jalan)	Jl. Setiawan No.227
+-8.00833	112.75989	21	Shop	CK Bandana	PONDOK GUNUNG, Jl Raya Tumpang Tumpang (Depan KUA)
+-8.00834	112.75982	6	Travel	Tumpang - Kab. Malang	Jln. Pasar Tumpang - Kecamatan Tumpang
+-8.00834	112.76230	6	Cafe	Sruputs Coffee	Jl. Stasiun
+-8.00854	112.75921	27	Travel	Info TOUR Ke BROMO ya 0822 3173 7000	Jalan Raya Tumpang 130
+-8.00861	112.75954	53	Travel	Tourkita	jl.wisnuardana no 1 Jago Tumpang
+-8.00868	112.76228	33	Shop	Cahaya Terang	Jl. Statsiun
+-8.00900	112.76646	53	Other places	Bengkel Las Mbesar Tehnik	Jl. Raya Tulusbesar Rt.03/Rw.02, Tulusbesar, Tumpang
+-8.00908	112.75888	35	Cafe	Cakno Kopi	Ruko Tumpang Makmur, Jl. Raya Tumpang
+-8.00909	112.72430	11	Shop	Gembul Olshop	Jl. Raya Pandanajeng
+-8.00910	112.77852	36	Travel	Lembah Tumpang	Dusun Nglanggang Desa Slamet Kecamatan Tumpang Kabupaten Mal
+-8.00915	112.75877	6	Restaurant	Moongfish store	Ruko Tumpang Makmur, Jl. Raya Kebonsari No.9
+-8.00916	112.75870	28	Restaurant	Sruputscoffee	Jl. Statsiun No.194, Ledoksari, Tumpang, Kec. Tumpang, Malan
+-8.00916	112.75878	28	Restaurant	Waroeng Sate Gule H. Abu Bakar	Jl. Raya Kebonsari Kav.8
+-8.00921	112.75871	23	Restaurant	Es teler Durian	Ruko Tumpang Makmur, Jl. Raya Kebonsari No.9
+-8.00922	112.76300	42	Travel	Bromo Nuswantara	Jl. Karyawan No.330
+-8.00925	112.75889	6	Shop	Toko Wallpaper LARIS	Bekas ps hewan, Pertokoan Transit Wisata Tumpang, Pertokoan
+-8.00925	112.76085	31	Hotel	Wisma Satriya Pinayungan	Jl. Karyawan No.61
+-8.00926	112.76055	41	Other places	Iras_codeL	Malang
+-8.00937	112.76678	5	School	SD Negeri 1 Tulusbesar	Jl. Raya Tulusbesar No.41
+-8.00944	112.76650	6	Government office	Kantor Desa Tulus Besar	Jalan Raya Tulus Beras
+-8.00951	112.75880	18	Cafe	@ Tumpang City	Malang Kabupaten
+-8.00957	112.75123	50	Other places	Surya Sayur Vegetables Supplier	Desa Gendro Dusun Tuban, Kecamatan Tutur Nongkojajar
+-8.00977	112.76281	45	Car and motorbike	MOBIL KITA	Jalan Karyawan 167
+-8.00985	112.74578	13	Government office	Gedung Rakyat Kantor Desa Tumpang	Tumpang Malang
+-8.00996	112.75842	33	Government office	Rph Tumpang	Jl. Raya Kebonsari
+-8.00996	112.76699	31	Travel	Desa Wisata Budaya Tulusbesar	Jalan Raya Tulusbesar
+-8.01007	112.70671	8	Shop	Serbu Computer Pusat	Jl. Raya Kambingan No.11
+-8.01020	112.75786	30	Hotel	Pertapaan Karmel Ngadireso	Jalan Kebonsari 47, Tumpang, Tromol pos 7
+-8.01040	112.75736	11	Car and motorbike	Amanah Motor	Jalan Kebon Sari, Indonesia
+-8.01046	112.75790	-16	Alfamart	Alfamart	Jl. Raya Kebonsari No.Kav E
+-8.01052	112.70763	18	Shop	Asifa sembako dan BRILink	Jl patimura Rt 03 Rw 01 desa kambingan,.tumpang
+-8.01068	112.75745	14	Car and motorbike	Planet Ban Raya Kebonsari Tumpang	Jl. Raya Kebonsari 720 Rt 38 Rw 3,Kec.Tumpang
+-8.01076	112.72273	6	Government office	Kantor Desa Pandanajeng	Jalan Raya
+-8.01076	112.75559	20	Shop	Osedplant	Jl. Kamboja
+-8.01083	112.75744	27	Restaurant	Warung Pecel Kebonsari Bu Tutik	Jl. Raya Kebonsari No.717
+-8.01094	112.75734	18	School	SMK Muhammadiyah 8 Pakis	Malang
+-8.01105	112.75748	26	Bank	BPR Tumpang Arthasarana	Jl. Raya Kebonsari No.94
+-8.01116	112.75726	2	Mosque	Masjid At Taqwa Kebonsari Tumpang	Kebonsari, Tumpang, Kec. Tumpang, Malang, Jawa Timur 65156
+-8.01116	112.75726	28	Other places	Shila Tirta - Kolam Renang dan Cafe	Jl. Raya Tumpang-Bokor, Tumpang
+-8.01125	112.75687	36	Bank	Bank Mandiri	Jalan Kebon Sari 218
+-8.01142	112.75701	1	Restaurant	Pawon Bromo Cafe & Resto	Jl. Raya Kebonsari No.662
+-8.01170	112.74883	11	Church	GBI Dorkas Tumpang	Jl. Pahlawan Barat No.64
+-8.01177	112.75708	11	Church	Paroki Gereja Katolik	Jalan Kebonsari 67
+-8.01183	112.75710	51	Other places	Bezmax Care & Protection	Jalan Raya Kebonsari 225
+-8.01192	112.75699	72	Sport	J&T Cargo Tumpang	Jl. Raya Kebonsari No.232
+-8.01199	112.75690	30	Other places	Toko Komputer Invikom Malang Tumpang	Jl. Raya Kebonsari No.202
+-8.01217	112.76299	14	Shop	Toko pojok 70	Jl raya tumpang 70
+-8.01224	112.74527	60	Other places	B-dh@h digital printing	Jalan Raya Pulungan 59
+-8.01243	112.75443	30	Other places	Hamur Mamy Cafe	Jl. Cemp
+-8.01245	112.74402	18	Church	Gereja Gkjw Tumpang	Malang
+-8.01254	112.75598	10	Restaurant	Bakso Kerikil Kebonsari	Jl. Mawar No.582
+-8.01255	112.75648	1	Hotel	Adela Homestay	Jl. Raya Kebonsari No.354
+-8.01263	112.75645	5	Shop	Istana Hijab Collection	Jl. Raya Kebonsari No.354
+-8.01288	112.75626	9	Shop	Toko Keramik Ananda	Jl. Raya Kebonsari, RT.26/RW.02
+-8.01309	112.76259	48	Other places	Agro Mineral Water	Malang
+-8.01309	112.76259	53	Travel	Anaphalis Adventure	📍https://www.google.com/maps/place/Anaphalis+Adventure,+Jl.+
+-8.01311	112.74211	7	School	SMP Islam Kha'thohir	Jalan Raya Pulungdowo 146
+-8.01313	112.75648	16	Hospital	Rumah Sakit Sumber Sentosa	Jl. Raya Kebonsari No.221
+-8.01315	112.75392	63	Car and motorbike	Azka tech	Malang Kabupaten
+-8.01316	112.75195	62	Other places	Karunia Laundry	Jl. Pahlawan Barat, RT.21/RW.2B
+-8.01323	112.75887	13	Restaurant	Mie ayam Lucari	Jl. Lucari
+-8.01331	112.75201	67	Other places	Hamur Design	Jl. Pahlawan Barat, RT.19/RW.02
+-8.01333	112.74171	8	School	SMPN 2	Jalan Raya Pulungdowo
+-8.01337	112.75174	14	Government office	Kantor Kecamatan Tumpang	Seberang Masjid Jami' Tumpang
+-8.01337	112.75197	12	Restaurant	Kedai Kloewoeng	Jl. Pahlawan Barat No.165
+-8.01338	112.75605	13	Shop	D&D Collection	Jl. Raya Kebonsari No.102
+-8.01341	112.75598	35	Shop	Toko Sepatu dan Sandal La Mode	Jalan Raya Kebonsari 451
+-8.01344	112.75146	34	Church	GPdI Bethesda Tumpang	Jl. Pahlawan Barat No.165
+-8.01347	112.75220	2	Cafe	Genta Specialty Cafe	Jl. Pahlawan Barat, Kebonsari, Tumpang, Kab. Malang, Jawa Ti
+-8.01347	112.76911	52	Beauty and barber	Putri Ayu Salon	Jalan Empu Barada No.44
+-8.01353	112.75593	20	Shop	Day Store Malang	Jalan Raya Kebonsari 451
+-8.01354	112.74231	9	Government office	Pemdes Malangsuko	Jalan Raya 1
+-8.01354	112.75614	15	Mosque	As-Saajidin Mosque	Jl. Raya Kebonsari No.489
+-8.01359	112.75319	32	Shop	Sakaw Bikin Kaos	Unnamed Road
+-8.01361	112.75296	14	Restaurant	Kebonsari, Tumpang	jln Raya Kebonsari
+-8.01365	112.75607	15	Mosque	Masjid As-Saajidin	Malang
+-8.01371	112.74530	19	School	SMP Negeri 2 Tumpang	Jalan Raya
+-8.01386	112.75576	23	Car and motorbike	Pratama Sparepart 5758 Tumpang	Jl. Raya Kebonsari No.451
+-8.01401	112.76516	20	Cafe	Kedai Mamo	Malang Kabupaten
+-8.01404	112.75566	8	Shop	Toko Sandal DAY SHOP TUMPANG	Jl. Raya Kebonsari No.450
+-8.01407	112.72218	42	Beauty and barber	Distributor Resmi MCI Bioglass	Dusun Bletok, RT.06/RW.02
+-8.01407	112.75645	5	Hospital	RSU Sumber Sentosa Tumpang	Jalan Raya Kebonsari 221
+-8.01421	112.76514	22	Government office	padepokan mangun darmo tumpang desa kemulan	怕的破看
+-8.01425	112.75560	14	Health	Alauddin Herbal, 081553970517	Jalan Raya Kertanegara 165 RT.5/RW.10,Jago, TumpangKec. Tump
+-8.01425	112.75560	21	Mosque	WKarpet Malang	Ruko Pasar Atas Tumpang, Tumpang - Malang
+-8.01425	112.75560	27	Shop	Naura Store Tumpang	Malang
+-8.01425	112.75560	40	Other places	Bromo Candu	Desa Wisata Wringinanom, Jalan Raya 12
+-8.01425	112.75560	53	Other places	Percetakan Malang	Jalan Raya Tumpang 20
+-8.01425	112.75560	54	Other places	Sate Layah	Tumpang
+-8.01425	112.75560	6	Travel	Tumpang - Kab. Malang	Jln. Pasar Tumpang - Kecamatan Tumpang
+-8.01425	112.75560	70	Travel	The Beautiful Malang	Malang
+-8.01451	112.72197	5	School	MTSN 7	Jl. Raya Pandanajeng No.25
+-8.01454	112.75494	50	Other places	Ayrasasushop	jl.pahlawan barat no.437 kebonsari tumpang malang
+-8.01464	112.75542	17	Shop	Tugu distro	Jl. Raya Kebonsari No.442
+-8.01485	112.75500	14	Restaurant	Warung Tugu Pahlawan Bu Endang	Jalan Pahlawan Barat 360
+-8.01487	112.75507	18	Sport	Sumber Jenon	Desa Gunungronggo Kecamatan Tajinan Kabupaten Malang
+-8.01497	112.74077	48	Other places	NU Ranting Glagahdowo	Dusun Glagahdowo Desa Pulungdowo Tumpang Malang
+-8.01503	112.74085	16	Shop	Batu Gombong Malang	Jalan Raya Tumpang 2
+-8.01507	112.75562	44	Travel	Jeep Bromo Malang	tumpang
+-8.01514	112.75569	12	Park	Taman Makam Pahlawan Tumpang	Malang
+-8.01517	112.72076	28	School	Mas Mambaul Ulum	Jl. Raya Pandanajeng No.18
+-8.01539	112.72099	7	School	MIS Mambaul Ulum	JL. Bletok Pandanajeng, Tumpang
+-8.01555	112.75694	7	School	SD Negeri 03 Tumpang	Jl. Pahlawan Tim. No.273
+-8.01556	112.71999	33	Other places	Pondok Pesantren Al IZZA	Jl. Selowogo
+-8.01563	112.72169	29	Travel	Bromo Tengger Semeru National Park	Jalan Raya Tumpang 200
+-8.01565	112.75833	31	Other places	Micromedia Net	Jl. Pahlawan Tim. No.305
+-8.01571	112.75834	23	Cafe	Podomoro Coffee	Jl. Pahlawan Tim. No.305
+-8.01591	112.75771	10	Government office	Poslap Timur (Tumpang) Bpbd	Jalan Pahlawan 289
+-8.01612	112.75943	72	Travel	Jeep Trans Bromo & Semeru partner pendaki malang	Jl. Raya Tulus Ayu, RT.41/RW.06
+-8.01616	112.75816	2	Pharmacy	Apotek Kebonsari	Jl. Pahlawan Tengah
+-8.01638	112.73807	21	Shop	Purnama cell	Jalan raya pulungdowo
+-8.01665	112.75874	4	Restaurant	Warung Bromo Semeru	Jl. Pahlawan Tim., RT.17/RW.02A
+-8.01711	112.75958	55	Beauty and barber	FM Beauty Care Center	Jl. Pahlawan Tim., RT.017/RW.02A
+-8.01718	112.75973	25	Minimarket	toko pertanian TULUS AYU	Tumpang
+-8.01720	112.75951	33	Other places	MS Glow Tumpang	Jl. Raya Tulus Ayu No.132, RT.2/RW.02
+-8.01728	112.73489	30	Other places	Pasar Pulungdowo	Jalan Raya
+-8.01738	112.76140	34	Other places	Perusahaan Listrik Negara	Jalan Tulus Ayu
+-8.01751	112.76034	12	Shop	Armada Mall	Malang
+-8.01751	112.76034	2	Shop	Armada Tumpang	Jl. Raya Tulus Ayu No.167
+-8.01752	112.73391	19	Restaurant	Soto Pulung Dowo Tumpang	Malang Kabupaten
+-8.01769	112.76099	6	Shop	Toko Syahrul Jaya Listrik	Jl. Raya Tulus Ayu No.167, RT.41/RW.06
+-8.01771	112.73473	17	Shop	Batu Gombong Malang	Jalan Raya Tumpang 2
+-8.01783	112.73740	15	Mosque	Pondok Pesantren al-Qur'an Darussalam	Malang Kabupaten
+-8.01797	112.76207	1	Restaurant	Warung Pak Po Mentok & Bebek Pedas	Ruko POLE, Jl. Raya Tulus Ayu Kav. C2
+-8.01801	112.76207	71	Other places	Transku Lite	Ruko POLE, Jl. Raya Tulus Ayu, Krajan, Tulusbesar, Tumpang
+-8.01807	112.76218	50	Other places	Pos Pemantauan BTN Bromo Tengger Semeru Tumpang	tumpang
+-8.01814	112.76205	9	Restaurant	Hajj Chicken	pole rest area, Jl. Raya Tulus Ayu
+-8.01815	112.76202	49	Travel	Bromo Alvis	jalan raya tulusayu
+-8.01819	112.76186	28	Shop	Khafka Cell	jl raya prapatan tulus ayu
+-8.01821	112.76216	5	Park	Srikandi Park	Jl. Raya Tulus Ayu No.26
+-8.01824	112.76208	-18	Rest area	Rest Area Pole	Jl. Raya Tulus Ayu No.29, RT.2/RW.02
+-8.01824	112.76231	32	Other places	Empat Journey Store	Ruko POLE, Jl. Raya Tulus Ayu Kav. C2
+-8.01824	112.76231	53	Travel	Empat Journey Store	Ruko POLE, Jl. Raya Tulus Ayu Kav. C2
+-8.01829	112.76231	49	Travel	Bromo No Limit	Rest Area Jeep Bromo, Jl. Raya Tulus Ayu
+-8.01851	112.73227	38	Other places	Lazisnu Glagahdowo	Glagahdowo Pulungdowo Tumpang
+-8.01852	112.76115	57	Other places	Universitas Muhammadiyah Malang	Jalan Tlogomas
+-8.01853	112.76286	5	Hotel	Omah Tulusayu	Jl. Raya Tulus Ayu No.66
+-8.01857	112.76280	13	Restaurant	Soto Betawi TA 66	Jl. Raya Tulus Ayu No.66
+-8.01862	112.70975	36	Other places	Kidal temple	Malang Kabupaten
+-8.01878	112.77258	6	Park	Bromo Transit Park	Jalan Raya Petungsewu- Duwet
+-8.01891	112.73292	33	Other places	BULE Farm	Gang Pulungdowo 65
+-8.01904	112.71120	63	Other places	Keripik Buah Malang	Jalan Panggung 19
+-8.01909	112.71210	1	Restaurant	Waroeng Lumayan	Jl. Kidal Tumpal No.55
+-8.01914	112.76355	36	Other places	PT PLN Rayon Tumpang	Jl. Raya Tulus Ayu No.15
+-8.01929	112.71170	6	School	SD Negeri Kidal	Jl. Kidal Tumpal
+-8.01948	112.76424	19	Sport	Tumpang Journey	PLN, Jalan Tulus Ayu 30
+-8.01967	112.76515	50	Other places	Pos Pemantauan BTN Bromo Tengger Semeru Tumpang	tumpang
+-8.01973	112.71109	31	Mosque	musholla khoirul amin	Jalan Raya
+-8.01985	112.74670	50	Other places	Athalya Residence	Jalan Klengkeng
+-8.02004	112.73561	54	Other places	Generasi Birru Advertising	Glagahdowo
+-8.02022	112.72253	28	Travel	Wisata Bromo Tengger Semeru	Jalan Raya Pandaan 10
+-8.02022	112.72253	60	Travel	Rekreasi Lagi	Jalan Raya Pandaan 10
+-8.02028	112.72218	13	Restaurant	Mie Cetar	Jalan Raya Pandaan 8
+-8.02035	112.76595	44	School	TK PGRI 3 Tumpang	Jl. Raya Tulus Ayu No.01, RT.39/RW.05
+-8.02046	112.72584	64	Other places	Jaya Farm	Jl. Raya Pandaan No.34
+-8.02064	112.72230	51	Other places	Tanaman Nusantara	Jalan Raya Pandaan 66
+-8.02065	112.72079	46	Mosque	Masjid Ar Rojihi Pandaan	Jalan raya pandaan bangil km 2
+-8.02066	112.76627	21	Sport	Lapangan GAZON FC	Tulusbesar Kel., Tumpang, Malang Kabupaten, Indonesia
+-8.02067	112.76728	27	Shop	Khafka Cell	Jl. Raya Tulus Ayu, RT.39/RW.05
+-8.02079	112.72317	52	Travel	Wisata Murah Bromo	Jl. Raya Gubugklakah No.147, Gubukklakah Kec. Tumpang
+-8.02083	112.70823	50	Other places	Tpq nurul jadid-cabang malang 2-jawa timur	kidal panggung
+-8.02090	112.76717	29	Other places	Mitra Media Digital Printing	Jl. Prapatan Tulusayu
+-8.02092	112.72233	56	Other places	Dino Playland	Jalan Raya Pandaan 84b
+-8.02132	112.73106	19	Government office	Bengkel LAS dua jaya malang	jln raya puLungdowo
+-8.02152	112.75950	42	Other places	Stadion Gelora Mas Tulus Ayu Tumpang	Jln. RAYA TULUS AYU - TULUS BESAR - TUMPANG
+-8.02160	112.76783	28	Mosque	Masjid Baitul Muttaqin	Malang
+-8.02161	112.71010	-21	Alfamart	Alfamart	Jl. Raya Kidal
+-8.02170	112.76740	54	Other places	Wildtrack Adventure	Jl. Raya Tulus Ayu, RT.38/RW.05
+-8.02182	112.76855	54	Other places	Mr. Laman's-Semeru Jeep Basecamp, Tumpang	Malang Kabupaten
+-8.02228	112.78054	38	Shop	Dea Jaya Sound System dan Dekorasi	Unnamed Road
+-8.02262	112.76881	8	School	RA Insan Kamil	Malang Kabupaten
+-8.02273	112.76941	39	Travel	INFO LIBURAN BROMO	Jl. Raya Tulus Ayu, Sumber Sari, Tulusbesar, Kec. Tumpang, K
+-8.02323	112.75805	29	Mosque	Masjid Baitut Taqwa	Malang Kabupaten
+-8.02328	112.79711	40	Other places	Kali Suri	Kabupaten Malang
+-8.02345	112.75880	6	School	Sd Islam Baitut Taqwa	Gg. Masjid, RT.03/RW.06
+-8.02397	112.74290	21	Cafe	Wisata Cafe Sawah Ambrek	Jalan Malang
+-8.02497	112.70791	21	Mosque	Masjid Al-Fadlol	Jalan Raya
+-8.02512	112.75430	33	Shop	Kebun Anggrek All Orchids	Desa Belung Dsn.Buntaran, RT.04/RW.05
+-8.02564	112.75549	47	Other places	Perpustakaan Harapan Bangsa	Belung Buntaran rt3 rw 5 Kec. Poncokusumo
+-8.02578	112.75541	25	Restaurant	Belung Buntaran	Malang Kabupaten
+-8.02584	112.70909	45	Other places	Candi Kidal	Jalan Raya Kidal, Panggung, Kidal
+-8.02604	112.77351	2	Hotel	Omah Semar Malang Gallery	Jalan Raya Wringinanom 10A
+-8.02672	112.76723	33	Travel	Desa Wisata Gubugklakah	Jl Raya Coban Pelangi, Desa Gubugklakah, Kec. Poncokusumo, K
+-8.02706	112.76725	52	Other places	Belung Musik	Malang Kabupaten
+-8.02707	112.76731	14	Restaurant	Warung Mbelung	Raya Belung
+-8.02779	112.74839	10	Mosque	Masjid AT-Taqwa Kebonsari Tumpang Kab. Malang Jawa Timur	Jl. Raya Kebonsari Kecamatan Tumpang Kab. Malang Jawa Timur
+-8.02839	112.71632	14	Government office	Balai Desa Ngingit	Jl. Teuku Umar No.6
+-8.02841	112.76788	35	Hotel	Pondok Pesantren Salafiyah Al	Jalan Raya Belung
+-8.02880	112.76823	56	Other places	TDR Tenda Decoration	Rt-Rw:002:001, jalan kavling kampung baru
+-8.02931	112.72981	21	Minimarket	Alfa Cell	Jalan Dusun Wangkal, RT.08/RW.02
+-8.02945	112.77844	28	Shop	Catalog of Omah Semar	Jl. Raya Simpar No.3 Desa Wringinanom Kecamatan Poncokusumo
+-8.02971	112.77955	54	Other places	Omah Semar Malang	Jl. Raya Simpar Wringinanom No.3
+-8.03055	112.76762	42	Travel	Anatour BROMO Malang	Jalan Raya Belung 17
+-8.03064	112.73434	28	Shop	TJL	Argosuko Kel., Poncokusumo, Malang, Indonesia
+-8.03064	112.73434	3	Car and motorbike	Tekad Jaya Motor	Jalan Raya 2
+-8.03064	112.76767	50	Travel	SiniKeBromo Basecamp	Jl. Raya Belung No.11
+-8.03084	112.73506	34	Other places	NR berkah	Jl. Raya Wangkal Poncokusumo, RT./RW/RW.020/004
+-8.03101	112.78102	55	Other places	X-Maro Tubing Adventure	Dusun Kunci, Desa Wringinanom
+-8.03125	112.76763	6	Pharmacy	Apotik Narila Farma	Jl. Raya Belung No.13
+-8.03135	112.78656	24	Cafe	Avocado Coffee House	Jl. Raya Tumpang-Gubug Klakah
+-8.03164	112.76766	36	Other places	Klinik An-Nisa	Malang Kabupaten
+-8.03168	112.76765	8	Shop	Cemerlang Bangunan	Jl. Raya Belung
+-8.03203	112.76788	52	Other places	Yazana Care	Jalan Raya, Belung Dua, Belung, Poncokusumo, Malang Regency
+-8.03208	112.70393	29	School	Pondok pesantren Raudlatul amin	Desa nginit kecamatan tumpang
+-8.03208	112.70393	42	Sport	EDAN BOLA	Dsn.alasgede ngingit tumpang
+-8.03208	112.70393	49	Other places	Prabaswara Orphanage Foundation	Jalan Raya Tumpang 20
+-8.03224	112.79722	56	Travel	𝗕𝗥𝗢𝗠𝗢 𝗧𝗥𝗜𝗣	Tumpang
+-8.03236	112.79783	51	Other places	BROMO ID	REST AREA BROMO 0812-1899-4590
+-8.03239	112.76793	7	Car and motorbike	Eka Jaya Motor	Jalan Raya Belung RT01 RW02, Poncokusumo
+-8.03250	112.71564	31	Other places	Smk Nh Multimedia Poncokusumo	Jalan Gajah Mada 3
+-8.03252	112.76896	14	Shop	Daffa Jaya Glass	Jalan Sunan Ampel Gg 4, RT.04/RW.02
+-8.03259	112.76482	6	Hospital	Balai Pengobatan & Rumah Sakit Bersalin An-nisa	Jalan Raya Belung
+-8.03272	112.71600	29	Other places	PPS. Nurul Huda Pajaran	Jalan Gajah Mada 2
+-8.03277	112.76791	17	Rest area	Rest Area Mbelung	tumpang
+-8.03289	112.76792	7	Shop	Toko Kain Rahish Jiddan	Jl. Raya Belung, RT.03/RW.02
+-8.03293	112.71950	54	Other places	Mts Mathlaul huda	Argosuko
+-8.03327	112.73980	26	Shop	Catalog of Omah Semar	Jl. Raya Simpar No.3 Desa Wringinanom Kecamatan Poncokusumo
+-8.03328	112.76788	34	Restaurant	Adifa fried chiken	Jl. Raya Belung No.MOR 17, RT.008/RW.002
+-8.03333	112.71665	45	Other places	Candi Kidal	Jalan Raya Kidal, Panggung, Kidal
+-8.03357	112.76795	34	Other places	Western Union	Jl Belung No 1 Poncokusumo
+-8.03358	112.71821	31	School	RA Nurul Huda	Jl. Gatot Subroto Gg. Masjid No.2A
+-8.03371	112.71827	11	Shop	Subulussalam farm	Jalan Diponegoro 16
+-8.03374	112.73061	29	School	SD Negeri 1 Argosuko	Kabupaten Malang
+-8.03386	112.71818	38	Other places	Ud. Dani Jaya Beton	Jl.Diponegoro rt2 rw7 Desa Padi Talangsuko Kec.Turen Kab.Mal
+-8.03402	112.76736	28	Restaurant	Hana Kitchen Cake Dan Bakery	Malang Kabupaten
+-8.03403	112.76798	23	Restaurant	Belung Mie Ayam Bule	Jl. Raya Belung No.1, RT.02/RW.04.gg 15
+-8.03405	112.74075	47	Other places	Mesin Cuci / Kulkas Bergaransi Malang	Ry. Argosuko Rt.39/08 Poncokusumo
+-8.03407	112.76797	35	Other places	Mie KH Romly Tamim Belung	Jalan Raya
+-8.03410	112.71441	1	Minimarket	Toko Arkupas Pajaran	Jl. Pajaran
+-8.03424	112.76778	66	Other places	Madrasah Ibtidaiyah Ittihad	Jalan Raya Belung 01
+-8.03435	112.76813	2	Minimarket	Tawakkal Sticker	Jl. Raya Belung, RT.07/RW.02
+-8.03441	112.76797	68	Other places	Fillea	Jalan Imam Bonjol 35
+-8.03444	112.76832	41	Other places	Kali Amprong	Malang Kabupaten
+-8.03460	112.76880	69	Other places	Sinikebromobasecamp	Jl Raya belung
+-8.03462	112.76807	56	Beauty and barber	Fakih BaberShop	Jl. Raya Belung No.14
+-8.03464	112.72895	6	Mosque	Masjid Baiturrohim Wangkal Kidul	Jl. Argosuko Wangkal Kidul
+-8.03468	112.74055	3	Car and motorbike	Tekad Jaya Motor	Jalan Raya 2
+-8.03475	112.76899	47	Other places	Balai Desa Karangnongko	Desa Karangnongko Kecamatan Poncokusumo
+-8.03494	112.76807	30	Minimarket	Ks cell	Jl. Raya Belung No.46
+-8.03620	112.76848	65	Car and motorbike	Wildan motor	Jalan Raya
+-8.03630	112.76867	25	School	Madrasah Aliyah Al-Ittihad Poncokusumo Malang	Jalan Raya Belung 1
+-8.03630	112.76867	26	School	Madrasah Aliyah Al-Ittihad Poncokusumo Malang	Jl. Raya Belung 01 Poncokusumo
+-8.03633	112.76964	10	Restaurant	MieGo Bones	Jl. Imam Bonjol No.35
+-8.03644	112.76844	26	Shop	Firdaus Sophie Paris	Jalan Raya Belung 6
+-8.03652	112.70185	7	Shop	CMS Audio Sound System	Desa Glendangan dusun Ngingit kec tumpang kabupaten malang
+-8.03666	112.76836	8	Pharmacy	Apotek Belung Sehat	Jl. Raya Belung No.33
+-8.03668	112.76840	52	Travel	Ojekbromo	Jl. Raya Belung No.33
+-8.03686	112.76841	52	Other places	Noah Laundry	Jl. Raya Belung No.44, RW.3
+-8.03713	112.71651	30	Other places	SMK Darul Fikar Al Latifi Poncokusumo	Jl. Ahmad Yani No.09
+-8.03719	112.75687	10	Hotel	Robyong, Poncokusumo, Malang	Malang Kabupaten
+-8.03720	112.77014	7	Shop	AMJAD STORE jual beli hp bekas dan servis	Jl.diponegoro No No.gg. 10, RT./rw 6/RW.3
+-8.03730	112.76844	69	Travel	Umroh An Nahdloh Malang | Umroh Termurah di Malang Jatim	Jl. Raya Belung No.I No. 07, RT.7/RW.4
+-8.03738	112.77035	11	Shop	Subulussalam farm	Jalan Diponegoro 9
+-8.03741	112.76842	14	Hotel	Ponpes Alittihad	Jalan Raya Belung 1
+-8.03741	112.76842	45	Other places	Newreal modifikasi Malang	Jalan Raya Belung 1
+-8.03745	112.76842	14	School	MA al-Ittihad	Malang Kabupaten
+-8.03747	112.77500	26	Restaurant	flamepot_hs	Jalan La Sucipto 242
+-8.03774	112.75858	7	School	TK PGRI 2 Wonomulyo	Jl. Raya Robyong
+-8.03790	112.76839	0	School	MTS Al Ittihad	Jalan Raya
+-8.03790	112.76846	23	Car and motorbike	Honda Ekajaya Malang	Jalan Raya Belung 1
+-8.03792	112.75846	5	School	SD Negeri 2 Wonomulyo	Jl. Raya Robyong
+-8.03821	112.71687	15	Sport	porsep.official	Porsep stadium, Dusun Krajan, Pajaran, Poncokusumo, Jawa Tim
+-8.03879	112.76921	53	Other places	Gedung 2 "Kpri Poncokusumo"	Malang Kabupaten
+-8.03882	112.76927	34	Shop	Toko Ayu	Jl. Raya Belung No.1-2 Gedung 2
+-8.03910	112.78605	40	School	Madrasah Ibtidaiyah Al-Hikmah	Jl. Garuda Jl. Raya Simpar Wringinanom No.01
+-8.03926	112.72045	37	Other places	Kali Dawuan	Kabupaten Malang
+-8.03933	112.76910	7	Shop	FX Furniture	Jalan raya Wates Belung
+-8.03937	112.76920	26	Restaurant	Bakso & Mie Ayam Cak Budi	Jl. Raya Belung
+-8.03955	112.76903	31	Beauty and barber	Salon Lely Rambut	Jl. Raya Belung
+-8.04001	112.76902	0	Sport	Prilla Sport Arena	Jalan Raya Soetomo
+-8.04042	112.76849	70	Travel	Exotic jatim trans	Jl.sangadi wates, RT.021/RW.007
+-8.04048	112.76930	2	Shop	Satu cell	Jl. Wates Kulon No.1A
+-8.04108	112.76932	72	Other places	KH Al Syarief	Wates,Desa Wonomulyo,Kec Poncokusumo,Rt/Rw 024/008
+-8.04129	112.77094	1	Mosque	Masjid Besar Sabilal Muhtadin	Jl. Raya Subandi
+-8.04139	112.78555	37	Other places	Kali Simpar (vattendrag)	Malang Kabupaten
+-8.04140	112.76913	67	ATM	ATM Mandiri Koperasi Lestari Poncokusumo	Jl. Sutomo No.29
+-8.04144	112.76901	26	Restaurant	Koperasi Lestari Makmur	Jl. Raya Karangnongko
+-8.04144	112.77113	26	Shop	Toko Loma Casila	Malang Kabupaten
+-8.04145	112.77099	40	Other places	Jamur Restu Bunda	Jl. Raya Wonorejo Poncokusumo Malang
+-8.04145	112.77099	44	Other places	Wonorejo Kec Poncokusumo	Jalan Raya Wonorejo Kec. Poncokusumo
+-8.04154	112.77147	6	School	SMP Sunan Ampel	Jl. Raya Subandi No.59
+-8.04156	112.77058	2	Restaurant	Pasar Wonomulyo	Jalan Wonorejo
+-8.04161	112.76895	6	School	SDN 01 Wonomulyo	Jl. Raya Karangnongko
+-8.04168	112.77224	5	School	SMK NU Sunan Ampel	Jl. Raya Subandi
+-8.04170	112.76900	23	Restaurant	Pawon Luwe Cafe	Jl. Sutomo No.52
+-8.04173	112.76904	39	Other places	Koramil 0818/24 Poncokusumo	Jl Raya Soetomono No : 48 Wonomulyo
+-8.04175	112.77176	33	Other places	Nisfa Foto Copy dan Studio Foto	Jalan Raya
+-8.04179	112.72105	27	Car and motorbike	Dealer astradaihatsu malang	Jalan Ahmad Yani Malang
+-8.04179	112.72105	44	Mosque	Masjid Assalam Poncokusumo, Kab. Malang	Jl. Kh. Ahmad Dahlan
+-8.04190	112.77104	45	Other places	Lapangan Wates Wonomulyo	Jl. Raya Subandi No.53
+-8.04193	112.77228	7	Cafe	Boto Abang	Jl. Raya Subandi No.5
+-8.04209	112.77269	40	Shop	Gerai Casila	Wonorejo, Jl. Raya Wonorejo
+-8.04212	112.76865	38	Shop	Rumah Pelangi	Jl. Raya Karangnongko
+-8.04230	112.77199	14	Government office	Kantor Kecamatan Poncokusumo	Jl. Raya Wonorejo
+-8.04237	112.77348	38	Restaurant	Kedai Mewah	Jl. Raya Wonorejo, RT.01/RW.01
+-8.04239	112.77292	4	Government office	Eksotika Poncokusumo	Jalan Raya Wonorejo 4
+-8.04240	112.77281	10	Government office	Kantor kwaran	Jalan Raya Wonorejo 4
+-8.04242	112.77027	68	Other places	Arkipas	Jl. Wates Kulon
+-8.04244	112.76928	17	Shop	Dwi Mulia Cctv	rt12, RW.4
+-8.04264	112.76984	67	Other places	N84 Nolbas	Malang Kabupaten
+-8.04285	112.76837	46	Other places	POLSEK Ponco Kusumo	Malang Kabupaten
+-8.04288	112.72118	36	Mosque	Mushola	Kabupaten Malang
+-8.04323	112.77001	53	Travel	Jeep Bromo Semeru	wates
+-8.04343	112.76738	17	Hospital	Modern Klinik	Jl. Sutomo No.90
+-8.04365	112.78090	41	Shop	Oviexnet	Jl. Raya Wonorejo No.89
+-8.04371	112.76562	53	Other places	Batik Selaras Karangnongko	Jln mawar, RT.01/RW.01
+-8.04387	112.77882	23	Government office	Pemdes Wonorejo	Desa Wonorejo 6
+-8.04399	112.76999	32	Other places	UPT Puskesmas Poncokusumo	Jl. Raya Paras No.101
+-8.04441	112.78517	72	Travel	Javanara Indonesia Holiday	Wonorejo Kecamatan Poncokusumo Rt 13/3
+-8.04466	112.71576	34	Other places	Sumber Air Jenon	Tajinan
+-8.04466	112.78048	8	Shop	Alas Rame	Jl. Raya Wonorejo No.89
+-8.04468	112.78405	30	Restaurant	Nusantara Fruits	Desa Wonorejo Gg. IV
+-8.04471	112.73177	6	Restaurant	Warung Jamur Ayu	Dusun III Curahsat Desa poncokusumo
+-8.04483	112.78511	20	Shop	Felvio Center	Jl. Raya Wonorejo, RT.13/RW.03
+-8.04503	112.78754	65	Other places	Madrasah Tsanawiyah Al Amin	Jalan Wonorejo, Poncokusumo
+-8.04522	112.78931	57	Other places	Mess PT Panca Patriot Prima	Jalan Raya
+-8.04534	112.78624	48	Beauty and barber	Bioaqua Poncokusumo Tumpang Wajak	Jl. Raya Wonorejo sebelah Kantor Kecamatan
+-8.04546	112.73831	35	Shop	Felix gift	RT.07/RW.2
+-8.04587	112.76315	34	Other places	Rumah Jahit Neza	Jl. Kenanga
+-8.04602	112.79362	47	Other places	Malang Dreamland - Properti	Ngadireso, Kec. Poncokusumo, Kabupaten Malang, Jawa Timur
+-8.04625	112.79286	7	Government office	Kantor PPK Kecamatan Poncokusumo	Jalan Raya Wonomulyo
+-8.04696	112.77078	24	School	SMP PGRI Poncokusumo	Jl. Raya Paras No.805
+-8.04699	112.76369	25	Government office	Village Office Karangnongko	Jalan Raya
+-8.04722	112.77033	7	Sport	Sangkar Garuda Sakti	Dusun Paras 19
+-8.04760	112.78511	10	Shop	Poncokusumo Orchid	Rt 33 Rw 6 no 1128 Wonorejo wonorejo poncokusumo
+-8.04798	112.76226	15	Mosque	Masjid Jami' Babussalam	Jalan Raya
+-8.04803	112.77326	48	Government office	Kuburan umum	Malang Kabupaten
+-8.04814	112.76192	8	School	MI KH Hasyim Asy'ari	Jl. Raya No. 34, Karangnongko, Poncokusumo
+-8.04825	112.77090	37	School	RA Al-Ittihad	Jl. Raya Paras
+-8.04836	112.76369	24	Restaurant	Lestari Makmur Swalayan	Jl. Raya Wonomulyo No. 44
+-8.04837	112.76227	37	Bank	Bank Rakyat Indonesia	Jalan Raya Ngebruk 34
+-8.04838	112.76224	38	School	RA Perwanida 3	Jl. Raya Karangnongko No.34
+-8.04861	112.76218	47	Travel	SGS agroteknopark	Jl. Raya Paras No.18, Paras, Karangnongko, Kec. Poncokusumo
+-8.04894	112.76225	53	Other places	Kantor Pemkab Malang (baru)	JL. Panji Suroso
+-8.04965	112.77032	35	Restaurant	Daffa Bakery	Jl. Raya Paras No.20
+-8.05000	112.79999	23	Mosque	Masjid Al-Fallah pajaran	PAJARAN
+-8.05002	112.70837	33	Other places	TPQ-Madin Darussalamah	Jalan Argomulyo 2 No.2, RW.17
+-8.05010	112.70348	46	Other places	paujek_guppy	Jl. Sidodadi, Argomulyo I, Gunungronggo, Kec. Tajinan, Malan
+-8.05019	112.70825	8	School	SD Negeri 3 Ngantru	Jalan KH Wachid Hasyim 1
+-8.05052	112.70930	24	Shop	Solusi keperkasaan Pria	Gunungronggo Kel., Tajinan, Malang, Indonesia
+-8.05052	112.70930	28	Restaurant	Sumber jenon	desa gunung ronggo, kecamatan tajinan, kab.malang
+-8.05079	112.79458	32	Other places	SMP PGRI Poncokusumo	Jalan Paras 805
+-8.05084	112.77041	4	Government office	Eksotika Poncokusumo	Jalan Raya Wonorejo 4
+-8.05204	112.76089	39	Travel	Wisata Umkm	Malang Kabupaten
+-8.05299	112.77180	64	Other places	official.osis_esensip	Dusun Paras 8
+-8.05306	112.76053	49	Restaurant	Lembah Bromo	Desa Wisata Wringinanom, Jalan Raya 12
+-8.05306	112.76053	58	Other places	Sumber jamban argosuko wangkal lor	wangkal lor
+-8.05343	112.72432	32	Other places	RA Sunan Ampel	Jl. KH Bahauddin Ketitang
+-8.05451	112.72566	22	Mosque	Masjid Baiturrahim	Jl. Saiful Sulun Ketitang
+-8.05549	112.79165	50	Travel	Rinja Adventure	poncokusumo
+-8.05577	112.72468	41	Other places	PP. Mamba'ul Ulum	Jl. KH. Hasyim Asy'ari Ketitang Pajaran
+-8.05703	112.72480	39	Other places	Pp. Nurul Hikmah Aassalafiyah	Jalan Hasyim Asy'ari
+-8.05721	112.72481	27	School	Pesantren Nurul Hikmah Assalafiyah	Malang Kabupaten
+-8.05944	112.74399	70	Travel	Umroh Amanina Jakarta	JL APEL 4 F 2 NO 8 RT 04/07 Pondok makmur kutabaru
+-8.05950	112.75970	7	School	Sekolah Menengah Pertama Negeri 2 Poncokusumo	Jalan Karang Anyar
+-8.06015	112.70029	8	School	SD Negeri Purwosekar 01	Jalan Garuda
+-8.06025	112.73598	26	Health	VJ Audio Pro	Jalan Raya Sumbersari, Jambesari, Poncokusumo
+-8.06027	112.70943	45	Other places	Gunung Ronggo	Kabupaten Malang
+-8.06128	112.75845	7	Cafe	Warung Bamboo	Jl. Raya Karang Anyar
+-8.06132	112.73532	37	Other places	Cargo logistic malang	Jl. Sumbersari 1 No.39, RT.29/RW.06
+-8.06139	112.73779	5	Shop	Ant Led Project	Dusun Sumbersari Jb Sari 30
+-8.06145	112.74088	34	Mosque	Mushola al-istiqomah	Malang Kabupaten
+-8.06156	112.75191	28	Market	Teh Kuras Tuntas - Perut Kempes, BB Ideal	Jalan Selopuro 3
+-8.06408	112.75671	47	Other places	Karanganyar Poncokusumo	Malang Kabupaten
+-8.06421	112.74480	14	Restaurant	Dua Putra Fish Farm	sumberjambe rt 19 rw04 jambesari poncokusumo kabupaten malan
+-8.06483	112.75735	6	School	MTs Al-Hikmah	Jl. Raya Karang Anyar No.15
+-8.06483	112.75774	66	Travel	Bromo Indonesia tour	Jl. Pancuran
+-8.06541	112.76031	61	Other places	Warung Pancuran	Malang Kabupaten
+-8.06568	112.78333	56	Restaurant	Dc Hni Hpai	Kabupaten Malang
+-8.06577	112.75729	21	Mosque	Masjid Jami Al-Falah	Jalan Raya Pagelaran, Indonesia
+-8.06614	112.75736	5	Government office	Balai Desa Karanganyar	Jalan Raya Karanganyar
+-8.06695	112.71027	36	Other places	Kali Dukuh (vattendrag i Indonesien, Jawa Timur, lat -8,07, long 112,7	
+-8.06695	112.78638	39	Other places	Kali Tempuran (vattendrag i Indonesien, Jawa Timur, lat -8,07, long 11	
+-8.06722	112.74017	20	School	SDN Jambesari 01	Malang Kabupaten
+-8.06725	112.70116	31	Beauty and barber	Gareng Barber & Salon	Jl. Suroyudo No.mor 36
+-8.06754	112.72098	39	Car and motorbike	Hasby Garage Car Specialist, Custom, Modifikasi, Kaki-Kaki, Dan Mesin	Jl. K.H. Amir, RT.07/RW.05, Ngembal, Kec. Wajak, Kabupaten M
+-8.06845	112.75812	14	School	Smp Negeri 2 Poncokusumo	Jalan Karanganyar
+-8.06897	112.75395	34	Other places	Madrasah Ibtidaiyah Nurul Ulum	Jalan Gadungan 36, Tumpang
+-8.06936	112.72669	27	Other places	Pondok Pesantren Ash-shobuur Ngembal Wajak	Jl. KH. Amir Rt. 11 Rw. 05 Ds. Ngembal Kec. Wajak
+-8.06948	112.72320	15	Shop	GRS MRCH	JL.Kh.Amir Ngembal
+-8.07044	112.70442	52	Beauty and barber	Rissa Salon	Malang Kabupaten
+-8.07059	112.75787	64	Other places	Alya Cellular	Jalan Karang Anyar
+-8.07077	112.70488	40	Cafe	D' Menthik	Malang Kabupaten
+-8.07123	112.75530	44	Shop	Pabrik Tusuk Sate Malang	Jl. S.Suparman Gg. Paving
+-8.07129	112.76979	30	Church	Sendang Retno Adi	Kabupaten Malang
+-8.07139	112.72446	59	Other places	Pondok Pesantren Annur Al Badar	Unnamed Road
+-8.07183	112.75357	25	Restaurant	Suminto Industri Bahan Baku Selai	8f8da36992634c3
+-8.07229	112.75722	43	Other places	RA Al-Hikmah I	Jl. Raya Karanganyar
+-8.07235	112.77940	49	Other places	Umbulan Swiming Pool	ngadireso
+-8.07263	112.77210	2	Church	Pertapaan Karmel	RT.02/RW.01
+-8.07292	112.73324	36	Other places	Pabrikan Kidule Sawah	Pabrikan Kidule Sawah
+-8.07326	112.77200	13	Church	Gereja St. Yohanes Pemandi Malang	Poncokusumo
+-8.07363	112.77754	22	Mosque	Masjid Baiturrohman	Jalan Raya
+-8.07389	112.78054	37	Other places	Gunung Pusungkeris	Kabupaten Malang
+-8.07411	112.77854	21	Government office	Balai Desa Ngadireso	Desa Ngadireso, Kec. Poncokusumo
+-8.07465	112.70594	48	Car and motorbike	Kenzie Carwash	Jl. Suroyudo No.Desa, RT.11/RW.7
+-8.07515	112.70578	6	School	SMPI Hasyim Asy'ari	Jl. Suroyudo
+-8.07532	112.70592	11	Shop	Klanceng Ledokan	Jalan Raya Suroyudo 9
+-8.07532	112.70592	8	School	Pp Annur Al Huda	Jl.Mertoyoso Ngawonggo Tajinan
+-8.07556	112.72112	37	Other places	Gunung Ngembal	Malang Kabupaten
+-8.07605	112.77909	14	Shop	Wisata Malam Dreamland	Ngadireso
+-8.07619	112.70641	68	Other places	sari jahe okee	Malang Kabupaten
+-8.07778	112.70744	24	Mosque	Masjid Pondok Mambaul Karaamah	Unnamed Road
+-8.07865	112.70535	20	Restaurant	Kuliner Bubur Ayam, Bubur Kacang Hijau dan Bubur Ketan Hitam NANASAN N	Gang situs purbakala
+-8.07890	112.74977	43	Travel	RORO Nusantara Tour And Travel	Jalan Raya Karanganyar 15
+-8.07890	112.74978	34	Other places	Opentrip, Private Trip, Study Tour, Paket Wisata, Sewa Bus (Roro Nusan	jl raya gadungan rt34 rw14, Krajan, Karanganyar, Kecamatan P
+-8.07927	112.74874	7	School	MTsS Nurul Ulum	Gadungan, No. 36
+-8.07933	112.70451	5	Restaurant	Tomboan Ngawonggo	jln rabidin No.Dusun, RT.03 rw04
+-8.07936	112.74952	35	School	TK Dharma Wanita Persatuan 1	Jl. Raya Karang Anyar No.463
+-8.07953	112.70451	46	Other places	Situs Patirtaan Ngawonggo	Jl. Rabidin, RT 04 - RW 03, Dusun
+-8.07994	112.73763	28	Other places	Smp Kh Amir Wajak	jl kh amir Rt 14 Rw 04 Ngembal - Wajak
+-8.08183	112.74741	36	Other places	Klinik As Syifa	Malang Kabupaten
+-8.08222	112.77360	39	Other places	Kali Baran (vattendrag i Indonesien, Jawa Timur)	Malang Kabupaten
+-8.08303	112.73160	26	Other places	Griya Lansia Husnul Khatimah	Dusun Baran RT.03 RW.19
+-8.08328	112.73156	27	Cafe	Warkop Moe	Jl. Masjid No.01, RT.02/RW.19
+-8.08370	112.70468	52	Other places	TB Cell Wajak	Malang Kabupaten
+-8.08396	112.71301	41	Shop	Viki Store	Jl. Sopongiro utara No.29, RT.011/RW.003
+-8.08512	112.74748	44	Shop	Kaysha Gallery Malang	Jl. Kartini No.43
+-8.08591	112.70434	40	Beauty and barber	Stockist Nasa N.2004 Kidangbang Wajak Malang	Jalan Raya Kidangbang 14
+-8.08598	112.74094	61	Other places	Bengkel Elektro Maskot Teknik	Malang Kabupaten
+-8.08640	112.74562	30	Other places	Kolam Renang Tirta Dewata	Jl. Dewi Sartika
+-8.08715	112.73356	50	Other places	Griya Lansia Husnul Khatimah	Jl. Suropati Wajak
+-8.08916	112.70359	9	School	Madrasah Ibtidaiyah Nuzulul Ulum	JL. Ranggawuni No.16
+-8.09319	112.71067	22	Mosque	Mushola Ar Rozaq	Malang Kabupaten
+-8.09330	112.77320	50	Other places	Agrowisata Petik Buah Green Ahmed Farm	Malang Kabupaten
+-8.09380	112.73318	27	School	Sman 1 Sumbermanjing	JL.TAMBAKASRI
+-8.09418	112.70006	33	Other places	Puguh Foundation	Jalan Raya Kidangbang 2
+-8.09446	112.70122	16	Health	Klinik Pratama Amirudin	Jl.Raya KIdangbang Wajak
+-8.09468	112.70171	43	Shop	Meubel aneka jaya	wajak, kidangabang, malang, jawa Timur
+-8.09501	112.70306	28	Government office	Kantor Kepala Desa Kidangbang	Jl. Raya Kidangbang No.14
+-8.09508	112.70779	1	Hospital	RSU Wajak Husada	Jl. Raya Kidangbang No.02, RT.016/RW.05
+-8.09510	112.70772	8	Hospital	Klinik Amiruddin	Jl. Raya Kidangbang No.3, RT./rw/RW.16/5
+-8.09524	112.70456	4	Mosque	Masjid Sabilul Huda	Jl. Raya Kidangbang
+-8.09575	112.73680	31	Other places	Griya Lansia Husnul Khatimah	Dusun Baran RT.03 RW.19
+-8.09615	112.71859	37	School	MI Manarul Huda	Malang Kabupaten
+-8.09644	112.70361	47	Other places	CV Armas Media Network	Jl. Mataram No.10 rt23, RW.06
+-8.09673	112.71339	14	Sport	Studio Senam Nonimoni Fit 4	WP37+89F Sukoanyar, Kabupaten Malang, Jawa Timur
+-8.09674	112.70969	4	Park	Taman Keceh	Jl. Raya Sukoanyar
+-8.09678	112.73642	6	Restaurant	Raos Cetho	Suropati Raya
+-8.09678	112.73653	37	Other places	Stadion Suropati	Stadion Suropati
+-8.09685	112.73613	27	School	Smart House English Course	jl. kemuning no. 6 suropati
+-8.09695	112.70967	32	Restaurant	Warung Enneh	Jl. Suko Anyar
+-8.09695	112.71377	14	School	MI Al Fattah	Dusun Baran Desa Sukoanyar Kec. Wajak
+-8.09728	112.71484	18	Restaurant	Warung majo	Jl. Raya Sukoanyar, RT.06/RW.16
+-8.09731	112.71445	15	Cafe	Msglow_malang	Dusun Dadapan Rt 01 Rw 01 Desa Dadapan Kecamatan Wajak Kabup
+-8.09739	112.71428	29	Other places	SMP Negeri 1 Wajak	Jl. Raya Sukoanyar No.504
+-8.09755	112.71523	34	Shop	Muebel Cahaya	Jl. Raya (depan kantor desa
+-8.09762	112.71512	30	School	SMK PGRI 01 Wajak	Jl. Suko Anyar
+-8.09764	112.73568	38	Other places	Al-Hidayah Kadar Regency	Desa Wajak, Kecamatan Wajak, Kabupaten Malang
+-8.09781	112.73592	37	School	SDN 02 Wajak	Jl. Suropati No.07
+-8.09782	112.70126	36	Other places	Eiya Cellular	Jalan Kidangbang Wajak, Kidangbang
+-8.09784	112.71592	5	Cafe	Im Cafe	Jl. Raya Sukoanyar, RT.16/RW.06
+-8.09811	112.70321	47	Shop	Raja Rumput	Jl. Mataram No.51
+-8.09816	112.71663	59	Beauty and barber	Hadi Salon	Jl. Raya Sukoanyar No.32
+-8.09820	112.71587	6	Mosque	Mosque Manarul Huda	Masjid Jami Manarul Huda, Jl. Raya Sukoanyar, RT.16/RW.06
+-8.09854	112.73544	29	Other places	Kios ikan segar SINAR JAYA	Wajak Kel., Wajak, Malang Kabupaten, Indonesia
+-8.09854	112.73544	30	Other places	Ponpes Mazro'atul 'Ulum Wajak	Pakem, Wajak, Wajak
+-8.09854	112.73544	39	Beauty and barber	Van Dhanu Barbershop	Jalan Raya Kidangbang, Wajak, Malang, Jawa Timur, Indonesia
+-8.09854	112.73544	43	Other places	SEGO EMPOK DAN tiwul CAK ABLEH	Telon pasar wajak
+-8.09854	112.73544	50	Other places	SR12 Malang Jatim	Desa Codo Kec.Wajak
+-8.09856	112.73563	31	Beauty and barber	Barbershop	Malang Kabupaten
+-8.09873	112.71811	69	Other places	Base Camp APM Group	Jl. Raya Sukoanyar
+-8.09874	112.73515	32	Cafe	Kafe Rangin Bune	Jl. Serayu No.2
+-8.09875	112.72575	32	Other places	Distributor Milagros Wajak 0852-5959-6093	jl. wilis utara masjid attaqwa jaruman wajak
+-8.09891	112.71854	26	Cafe	Jaruman Wajak	Jalan Sukoanyar
+-8.09902	112.71839	28	Shop	Fajar Aquatic	Pangkalan Lpg Toko Fajar, Jl. Raya Sukoanyar
+-8.09909	112.71918	14	Restaurant	Warung Ireng (Mbak Yuyun)	Jl. Raya Sukoanyar
+-8.09915	112.71852	23	Shop	TOKO Elektronik Harapan JAYA	Jalan raya sukoanyar Wajak
+-8.09915	112.73534	8	Shop	Kibul Cell	Jl. Suropati, RT.4/RW.13
+-8.09923	112.77659	18	Travel	Duren - Poncokusumo	Dure
+-8.09925	112.71671	15	Restaurant	Wisata Gentong Mas	Wisata Gentong Mas Dusun Napel, Sukolilo, Wajak, Malang
+-8.09939	112.71677	55	Beauty and barber	Rosaweddingmalang	Jalan Sukolilo, RT.01/RW.01
+-8.09957	112.73522	9	Shop	Queena Baby	Jl. Suropati No.71
+-8.09973	112.73516	31	Other places	Pondok Kue Mbak Sri	Jl. Suropati No.41
+-8.09995	112.73011	5	School	MIS Al-Hidayah	Jl. Lawu No.12
+-8.09997	112.73300	37	Hotel	Cuci motor	jl.panglima sudirman

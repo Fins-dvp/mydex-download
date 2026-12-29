@@ -1,0 +1,877 @@
+-3.40054	119.31023	5	Mosque	SMK Maarif Husnul Khatimah	Jalan Gatot Subroto 34
+-3.40055	119.34360	38	Other places	Buttu Conggo	Polewali Mandar
+-3.40061	119.30624	22	Hotel	Pondok Putri Azzahra	Polewali Mandar
+-3.40118	119.30994	25	Other places	MTs Husnul Khatimah	Jl. Gatot Subroto
+-3.40125	119.30670	37	Other places	MA DDI Polewali	Jln Gatot Subroto Kel. Madatte
+-3.40125	119.30974	36	Other places	BTN Stadion	Polewali Mandar
+-3.40130	119.30920	13	School	TK. Pembina Polewali	Jl. Gatot Subroto
+-3.40139	119.30685	57	Other places	Sekretariat UKM BALA TAU IAI DDI POLMAN	Jalan Gatot Subroto
+-3.40140	119.30639	7	School	IAI DDI Polewali Mandar	Jl. Gatot soebroto Madatte kec. Polewali Kab. Polewali manda
+-3.40153	119.31145	9	Cafe	Warkop Visual	Jl. Gatot Subroto
+-3.40157	119.31329	2	Cafe	Story coffee roastery	Polewali Mandar
+-3.40181	119.33125	38	Travel	Mayumi Farm	kampung Arra, Dusun Leppan, desa Kelapa Dua, Kecamatan Anrea
+-3.40181	119.33125	45	Other places	Ponpes Madinatul Quran polman	Polewali Mandar
+-3.40191	119.30568	48	Other places	Sekretariat KPA Kalpataru Sulbar	POLEWALI MANDAR SULAWESI BARAT
+-3.40192	119.30685	50	Other places	STAI DDI	polewali mandar
+-3.40194	119.30656	52	Other places	Racana IAI DDI Polman	Madatte
+-3.40195	119.30691	5	School	SMK DDI Polewali	Jl. Gatot Subroto
+-3.40206	119.30669	12	School	Markas KSR PMI IAI DDI Polewali Mandar	Jl Gatot Soebroto kel. madatte, kec. polewali
+-3.40217	119.31343	28	Shop	Boyang Sablon / Mandar Collection	Jalan Gatot Subroto
+-3.40218	119.30619	13	Government office	Dinas Pekerjaan Umum Dan Penataan Ruang Polewali Mandar	Jalan Gatot Subroto 34
+-3.40223	119.31429	46	Other places	Pondok putri pelangi balakang kampus unasman	Jl.Gatot Subroto Kel.Madatte
+-3.40223	119.31429	50	Other places	Laundry Karpet Polewali	Jalan Gatot Subroto 11
+-3.40243	119.31804	37	Government office	Dinas Kominfo Statistik dan Persandian Kabupaten Polewali Mandar	Jl. Gatot Subroto
+-3.40263	119.33006	61	Other places	Sman 4 Polewali	jl pameran pembangunan
+-3.40270	119.30827	55	Other places	Kolam Renang Polman	Polewali Mandar
+-3.40271	119.31806	16	Mosque	Masjid Imam Malik	Jl. Gatot Subroto No.17
+-3.40295	119.31049	10	School	SDN No. 019 Manding	Jl. KH. Agussalim
+-3.40301	119.30494	28	Mosque	Masjid As Shalihin	Jl. Pembangunan Berlanjut
+-3.40307	119.30746	24	Car and motorbike	Suzuki Polewali mandar	JI. Poros majene no.18.lingkungan sederhan.kel.matakali.kec
+-3.40313	119.31432	44	Beauty and barber	Dr. Emy Beauty Care	Jl. Beru-Beru No.1
+-3.40315	119.30556	6	Shop	Pearl Coco Company	20th Gatot Subroto St
+-3.40322	119.30675	31	Other places	P4S cahaya duta palili	91315, Polewali Mandar, Indonesia
+-3.40322	119.30675	42	Other places	REBAR DJAGA Gallery	Patampanua Kec. Matakali 91315, Polewali Mandar, Indonesia
+-3.40325	119.31996	26	Government office	PLN Koppe ( Gardu Induk )	JLn. Gatot Subroto
+-3.40328	119.30547	35	Other places	H2art Production	Jalan Gatot Subroto Kel. Madatte (depan kampus Unasman) Pole
+-3.40328	119.30549	4	Cafe	Kopi Kampong	Jl. Gatot Subroto
+-3.40328	119.30561	10	School	UNASMAN	Jln. Budi Utomo No. 2 Manding
+-3.40341	119.30176	47	Other places	Ukki rental car	Jl. Pembangunan Berlanjut
+-3.40344	119.30968	41	Other places	Bank Mini Iai Ddi	Jalan Gatot Subroto Pekkabata, Kampus Institut Agama Islam (
+-3.40359	119.30147	27	Government office	BNN Kabupaten Polewali Mandar	Jl. Pameran Pembangunan
+-3.40361	119.30983	41	Other places	Stadion S. Mengga	S. Mengga Sport Area
+-3.40372	119.30518	9	Minimarket	DjR Cemilan	Jl. Gatot Subroto, RW.ling. Prumtel
+-3.40376	119.30755	26	Sport	Basketball Sport Center Polewali	Madatte Polewali
+-3.40380	119.31767	49	Beauty and barber	Acca Salon	Jl. Todilaling
+-3.40391	119.30906	45	Other places	Stadion S. Mengga	Polewali Mandar
+-3.40393	119.32294	15	Mosque	Masjid Al Aqsha	Polewali Mandar
+-3.40401	119.30817	25	Sport	GOR Bulutangkis	Jalan Stadion
+-3.40410	119.31600	31	Mosque	Masjid Al Jihad	Pole Indah Mas, Koppe
+-3.40411	119.30545	18	School	Universitas Al-Asyariah Mandar	Jalan Budi Utomo 02
+-3.40416	119.30249	37	Other places	Buttu Piolongan	Polewali Mandar
+-3.40421	119.30546	40	Other places	Aula Kampus UNASMAN POLMAN	Polewali Mandar
+-3.40422	119.30018	12	Park	BTN Pesona Taman Madatte	Polewali
+-3.40426	119.30584	39	Other places	Auditorium Prof Kh Sahabuddin Msi	UNASMAN, Jln.Budi Utomo. No.2 Manding
+-3.40432	119.30438	34	Other places	Jual Abon Ayam, Ikan, Abon Daging	H8W3+7P9, Madatte, Kecamatan Polewali
+-3.40432	119.32149	44	Other places	Kredit Mobil Toyota Sulbar	Jalan Gatot Subroto 21
+-3.40455	119.30595	26	Mosque	Masjid Unasman	Polewali Mandar
+-3.40460	119.31285	22	Restaurant	Zidna Food	Polewali Mandar
+-3.40463	119.30087	55	Other places	Sekretariat Himagrotek Unasman	Jl. Pembangunan Berlanjut
+-3.40465	119.30564	63	Other places	Sekretariat MAPALA UNASMAN	Polewali Mandar
+-3.40466	119.30558	42	Other places	Puncak Sumandilo	Kaleok
+-3.40475	119.30637	16	Government office	Kampus Unasman, Polewali Sulbar	Polewali Mandar
+-3.40483	119.30423	14	School	MTs Husnul Khatimah	Jalan Gatot Subroto 34
+-3.40484	119.30424	52	Other places	ILC UI DDI AD Polman	Jalan Gatot Subroto 34
+-3.40486	119.30798	2	Shop	Gitar Second	Jl. Stadion
+-3.40486	119.31356	36	Other places	Sudutlagi	Polewali Mandar
+-3.40488	119.31972	28	School	Febi iai ddi polman	Jalan Gatot Subroto Manding Kel. Madatte Kec. Polewali Kab
+-3.40489	119.30759	45	Other places	Perumahan Mubarak Recindence	jl stadion manding
+-3.40493	119.31543	43	Other places	Alun alun Polman	Polewali Mandar
+-3.40494	119.30787	14	Restaurant	De Coffeecoustic	Jalan Stadion Madatte Polewali
+-3.40500	119.33915	37	Other places	Buttu Sarabbakan	Polewali Mandar
+-3.40511	119.30621	10	Restaurant	Toko QiKha Frozen Food	Jl.budaya,madatte
+-3.40515	119.30419	46	Other places	Kredit Mobil Toyota Sulbar	Jalan Gatot Subroto 21
+-3.40517	119.30910	23	Sport	Sport Center Polewali	Madatte Polewali
+-3.40523	119.30600	43	Other places	Sipakatau Percetakan and Digital Printing	Jl. Budaya
+-3.40532	119.30600	8	Cafe	Azigi Smoothies	Jl. Budaya No.25
+-3.40532	119.31447	13	School	SMAN 3 Polewali	Mammi, Jalan Kyai Jl. H. Agus Salim
+-3.40541	119.30470	20	Hotel	Pondok Putri Pelangi	Jl.Gatot Subroto Kel.Madatte
+-3.40549	119.30812	66	Travel	Travel Talenta	Jl. Stadion
+-3.40550	119.30832	69	Other places	Sazhia laundry	Ruko bisnis polewali residence, Jl. Stadion No.14 blok b
+-3.40551	119.30807	42	Health	Asyifa Dental Specialist	Jl. Stadion Ruko No.4
+-3.40554	119.30916	1	Shop	The King Vape	Jl. Hos. Cokroaminoto
+-3.40558	119.32069	67	Other places	Sekretariat Computer Center Club	Polewali Mandar
+-3.40566	119.30582	8	Cafe	Kedai Kopi Rakyat Polman	Jl. Budaya No.16
+-3.40568	119.30579	28	Beauty and barber	Salon NB Nurliani Berjaya	Jl. Budaya
+-3.40570	119.30375	15	Sport	Mancing Spot Polman	Polewali Mandar
+-3.40573	119.32218	49	Health	Unit Transfusi Darah PMI Kabupaten Polewali Mandar	Jl. Dr.Ratulangi No.52
+-3.40575	119.31436	13	Government office	Kantor Seksi Konservasi Wilayah 1 BBKSDA Sulsel	Jl. H. Agus Salim
+-3.40577	119.33553	22	Church	Jemaat Getsemani Saruran	Polewali Mandar
+-3.40580	119.30822	8	Restaurant	Warung Makan Fahri Berkah	Jl. Stadion
+-3.40582	119.30585	43	Car and motorbike	Perum Berlian Residence Manding Polewali	Jl. Budaya Kel. Madatte Blok A10
+-3.40587	119.31656	26	Clinic	Sandeq medika	Jalan Todilaling 31
+-3.40594	119.31248	21	Park	Taman Pacuan Kuda	Polewali Mandar
+-3.40599	119.32246	14	Health	Ugd	Jalan Poros Pinrang
+-3.40603	119.31052	58	Other places	Taman Pacuan Kuda	Manding
+-3.40606	119.30862	59	Other places	Polewali Business Center and Residence	Polewali Mandar
+-3.40608	119.30573	17	Shop	Husnul Khatimah Shop	Jl. Budaya Kompleks Ruko Berlian No.10
+-3.40614	119.30977	15	Government office	Gedung PKK Polewali Mandar	Jl. Tritura
+-3.40616	119.30566	32	Shop	ARB Collection	Jl. Budaya
+-3.40624	119.32241	10	Hospital	Kamar Bedah RSUD Polewali	Darma Polewali
+-3.40628	119.30619	24	Shop	Nasya Book Store	VILLA BERLIAN, Jl. Budaya BLOK D2
+-3.40634	119.31117	22	Government office	Pemerintah Kabupaten Polewali Mandar	Kantor Bupati Kabupaten Polewali Mandar
+-3.40637	119.31045	11	School	Pondok Tahfidz al-Qur'an H. Baharuddin	Pengadilan Agama Polewali, Jalan Budi Utomo 23
+-3.40638	119.30557	35	School	Kampus UNASMANReal	jl. budaya
+-3.40641	119.31053	23	Government office	Kantor Dinas Transmigrasi Tenaga Kerja dan ESDM	Polewali Mandar
+-3.40649	119.30266	18	School	SD Negeri 039 Manding	Jl. Gatot Subroto No.03
+-3.40651	119.32157	14	School	Kabar Pena MAN 2 Polman	Jalan poros Polewali Majene
+-3.40652	119.31071	40	Sport	Lapangan Tenis Outdoor Kantor Bupati	Polewali Mandar
+-3.40653	119.30661	25	Sport	Lapangan Bulutangkis Perumahan Polewali Residence	Jl. Mr. Muh. Yamin No.171
+-3.40657	119.30919	9	School	UNASMAN	Jalan Budi Utomo 2
+-3.40659	119.30733	61	Other places	Btn Polewali Residence	Polewali Mandar
+-3.40660	119.30711	71	Other places	Polewali Residence B10	Jl. Stadion
+-3.40660	119.31287	23	Cafe	Coffee Kanneq 2	Polewali Mandar
+-3.40661	119.32177	19	Hospital	Radiologi RSUD Polewali Mandar	Darma Polewali
+-3.40676	119.32140	46	Other places	Mamasa Community Development Foundation	Jl. Poros Mamasa-Polewali. Desa. Osango, Kec.Mamasa, Kab.Mam
+-3.40676	119.32140	51	Other places	SalonArtikapolewali	Jlan poros kartini polewali Mandar
+-3.40676	119.32140	53	Other places	Barbershop The Ahmed	Jalan Poros Mamasa 59
+-3.40679	119.30104	43	Other places	Asrama militer	Polewali Mandar
+-3.40681	119.32135	16	Pharmacy	Apotek Gunawan	Depan RSUD, Jl. Dr.Ratulangi No.57
+-3.40685	119.30304	46	Other places	Kodim 1402 Polman	Jl. Mr. Muh. Yamin No.197
+-3.40687	119.31285	5	Restaurant	Kedai Quimby	Jl. Manunggal
+-3.40687	119.32135	2	Shop	Udara Segar Computer	Jl. Dr.Ratulangi No.50
+-3.40692	119.32130	31	Pharmacy	Apotek Taskia Farma	Polewali Mandar
+-3.40701	119.31223	7	Restaurant	Warung Bebek CS	Sudut pacuan kuda smping kntor bupati sudut alun2
+-3.40703	119.30241	50	Car and motorbike	RUBEL Computer	Jl. Gatot Subroto, Lingk. Perumtel, Lorong II Manding
+-3.40703	119.31796	10	School	SDN No. 019 Manding	Jl. KH. Agussalim
+-3.40706	119.30968	16	Government office	Kantor BPN	Polewali Mandar
+-3.40707	119.31049	15	Government office	Bappeda Kab. Polman	Polewali Mandar
+-3.40707	119.32191	11	Health	RSUD Polewali	Jalan Poros Mamasa
+-3.40712	119.30956	14	Government office	BPN Polewali Mandar	Jalan Tritura 10
+-3.40717	119.31030	9	Government office	Kantor Bappeda Litbang	Jl. Manunggal No.11
+-3.40719	119.31178	8	Restaurant	Kuliner Daeng Ratu	Jalan Budi Utomo 34
+-3.40722	119.30887	32	Sport	Mandiri Nusantara Futsal Stadium	Jl. Tritura
+-3.40727	119.30884	47	Car and motorbike	Mandiri Nusantara Futsal and Carwash	Jl. Tritura No.9
+-3.40732	119.31101	22	Government office	Bagian Hukum Setda Polman	Jalan Manunggal 11
+-3.40736	119.31305	38	Other places	Auditorium Prof Kh Sahabuddin Msi	Jalan Budi Utomo 2
+-3.40736	119.31305	9	School	UNASMAN	Jalan Budi Utomo 2
+-3.40736	119.32152	12	Hospital	Rumah Sakit Umum Polewali	Jalan Poros Mamasa
+-3.40747	119.30338	17	School	TK Kartika candrakirana	Jl. Mr. Muh. Yamin No.163
+-3.40747	119.32173	40	Other places	Ponek Rsud Polewali	Polewali Mandar
+-3.40750	119.30920	2	Government office	Kantor Camat Polewali	Jl. Tritura No.9
+-3.40751	119.31310	11	Health	Klinik Fisioterapi Physio Polar Polewali	Jl. Stadion, Ruko Polewali Residence Blok A. 06, Manding, Po
+-3.40752	119.30853	17	Government office	BPS Polman	Polewali Mandar
+-3.40754	119.30501	53	Other places	Tipalayo	Jalan Budaya 3
+-3.40757	119.31129	23	Government office	Kantor Bagian Tapem	Jl. Manunggal No. 11 Pekkabata
+-3.40760	119.31320	18	Cafe	KampoengKopiPolman	Jalan Budi Utomo Pekkabata Polewali
+-3.40761	119.30631	52	Other places	Dandim 14020 Polmas	Jl. Mr. Muh. Yamin
+-3.40762	119.32211	13	Government office	Poliklinik Saraf Rsud Polewali	Jalan Andilatan Ratu 56
+-3.40764	119.31081	26	Government office	Ruang Pola	Polewali Mandar
+-3.40766	119.30753	22	Restaurant	Dapoerr SaYa	Jl. HOS. Cokroaminoto
+-3.40767	119.31116	52	Other places	Dr. Emy Beauty Care	Jln. Beru-Beru No. 1 Madatte Kec. Polewali Kab. Polewali Man
+-3.40767	119.31330	7	Cafe	D'Cla Cafe	Jl. Budi Utomo
+-3.40769	119.30743	51	Other places	Chyci Anggraeny Cake and Catering	Jl. Hos. Cokroaminoto
+-3.40771	119.31019	4	Government office	Kantor Dpmptsp Kab. Polewali Mandar	Jln manunggal
+-3.40773	119.30119	41	Other places	ASMIL YONIF 721 MAKKASAU Compi B Manding,Polewali,Sulbar	Kompi Senapan B Yonif 721 Makkasau
+-3.40774	119.31830	33	Government office	UPTD Instalasi Farmasi Kabupaten Polewali Mandar	Jl. H. Agus Salim
+-3.40775	119.31113	11	Health	Klinik Fisioterapi Physio Polar Polewali	Jl. Stadion, Ruko Polewali Residence Blok A. 06, Manding, Po
+-3.40775	119.31116	6	Government office	Kantor Bupati Polewali Mandar	Pekkabata Polewali
+-3.40779	119.31347	4	Restaurant	Dapur Hijau Food and Drink	Jl. Hoscokroaminoto Jalur Dua Pekkabata Polman
+-3.40785	119.31093	17	Government office	Satuan Polisi Pamong Praja Polman	Jalan Manunggal 11
+-3.40787	119.30496	3	Hospital	Klinik Manding	Bar
+-3.40788	119.30931	9	Restaurant	Ea Campur Kedai 17 Polewali	Jl. Tritura No.9
+-3.40791	119.30869	22	Cafe	Warung Kopi Marendeng	Jl. Tritura No.05
+-3.40791	119.31098	20	Government office	kantor Daerah	Manding
+-3.40792	119.30943	16	Government office	Balai Penyuluhan KB Kec. Polewali	Jl. Tritura Kel. Madatte Kec. Polewali Kab. Polewali Mandar
+-3.40793	119.30550	36	Shop	Focus Studio	Jl. Mr. Muh. Yamin
+-3.40793	119.31007	14	Government office	Dinas Pendapatan dan Perizinan Kab. Polman	Kompleks Ktr. Bupati Polman
+-3.40794	119.30327	8	School	SMK Bina Generasi Polewali	ANOA MANDING
+-3.40794	119.31372	10	Hospital	Puskesmas Pekkabata	Jalan Budi Utomo
+-3.40795	119.31360	35	Cafe	Arcoffee	Jl. Hos. Cokroaminoto
+-3.40797	119.31375	35	Restaurant	Nyamanna Kafe	Jl. Budi Utomo
+-3.40806	119.30727	19	Cafe	Warkop Kopi Raja	Jl. Stadion No.1
+-3.40808	119.31096	47	Other places	Badan Keuangan Daerah Kabupaten Polewali Mandar	Jl. Budi Utomo No.11
+-3.40810	119.31349	1	Cafe	HAUTE Coffee Shop	Jl. Budi Utomo
+-3.40811	119.30575	8	Government office	Kantor Kelurahan Madatte	Jl. Mr. Muh. Yamin
+-3.40812	119.30644	30	Other places	Percetakan Nusantara Digital Printing	Polewali Mandar
+-3.40813	119.30918	48	Other places	Kantor Imigrasi Kelas II	Polewali Mandar
+-3.40814	119.32146	54	Other places	Poli CPMI RSUD Polewali	Polewali Mandar
+-3.40816	119.30525	3	Government office	Dinas Pertanian dan Peternakan	JL. Muhamad Yamin No.177
+-3.40817	119.30621	5	Cafe	KPO Cafe	Jl. Poros Majene - Mamuju No.146
+-3.40820	119.30678	50	Beauty and barber	Barber Shop	Jl. Mr. Muh. Yamin No.134
+-3.40820	119.31538	27	Mosque	LKSA Ashabul Jannah Polewali	Jalan Haji Agus Salim 3
+-3.40826	119.30536	26	Shop	Barber Shop 99 Aslam Polewali	Jl. Mr. Muh Yamin (Depan Kodim 1402 Polmas)
+-3.40826	119.30536	30	Car and motorbike	Tunas Jaya Honda Motor	jl.Mr.Muh.Yamin
+-3.40826	119.30536	40	Other places	Rb hair studio	Jl.mr muh yamin
+-3.40827	119.31427	2	Restaurant	RM Timbul Sejati	Jl. Budi Utomo
+-3.40829	119.30723	45	Other places	Rara Photo	Jl. Mr. Muh. Yamin No.20
+-3.40830	119.30733	12	Restaurant	Perempatan Lampu Merah Manding	Manding
+-3.40832	119.30699	7	Shop	Manding Cell	Jl. Mr. Muh. Yamin No.163
+-3.40835	119.31083	25	Mosque	Masjid Bir Ali	Polewali Mandar
+-3.40835	119.32004	30	Restaurant	Ichiban	Polewali Mandar
+-3.40839	119.30259	29	Other places	Sditasadiyahpolman	Jl. Budaya
+-3.40842	119.30983	6	School	Rohis SMK DDI Polewali	Jl. Gatot Soebroto Komplek STAI DDI Polman
+-3.40846	119.31174	4	Cafe	Bakudapa coffeeice	Jln manunggal alun alun kota polewali
+-3.40850	119.31730	23	Cafe	AML Coffee	Jalan Tammanjara Pekkabata Polewali
+-3.40855	119.31000	30	Shop	VW Store	Jl. Budi Utomo
+-3.40859	119.30781	29	Restaurant	Warung Sederhana	Jl. Mr. Muh. Yamin No.163
+-3.40859	119.31961	68	Other places	Arajaya Group. CV	JL. Poros Mamasa, Osango, Mamasa
+-3.40861	119.30552	47	Other places	ksp polman abadi	Jalan Mr. Muh. Yamin
+-3.40861	119.31750	48	Other places	CV. Haq Tani	Polewali Mandar
+-3.40862	119.36361	41	Other places	Buttu Buo	Polewali Mandar
+-3.40864	119.30798	21	Restaurant	Warung Trisna 02	Jalan Mr. Muh. Yamin
+-3.40864	119.30812	44	Shop	Sarung Sutra Mandar	Jl. Mr. Muh. Yamin No.147
+-3.40865	119.30807	1	Cafe	Sandeq Rock Coffee	Jl. Mr. Muh. Yamin No.147 B
+-3.40868	119.30810	8	Shop	Toko Karya	Jl. Mr. Muh. Yamin No.147
+-3.40868	119.30879	6	Shop	Famor Water	Jl. Mr. Muh. Yamin No.90
+-3.40871	119.31484	28	School	Smpn 4 Polewali	Jalan Budi Utomo
+-3.40874	119.30827	7	Cafe	Kedai Kopi Klasik	Jl. Mr. Muh. Yamin No.145
+-3.40875	119.31171	17	Cafe	Pojok the Alun-alun	Polewali Mandar
+-3.40875	119.31475	28	Car and motorbike	OK Car Wash	Jl. Hos. Cokroaminoto
+-3.40876	119.30862	53	Car and motorbike	Alif Motor	Polewali Mandar
+-3.40877	119.30739	1	Government office	Kantor Kejaksaan Negeri Polewali Mandar	Jalan Mr M Yamin 163
+-3.40877	119.30898	3	Shop	Dee Ja Grosir	Jl. Mr. Muh. Yamin
+-3.40877	119.31519	9	Restaurant	Bakso Booming 88	Jl. Hos. Cokroaminoto
+-3.40879	119.30901	7	Restaurant	Bakso Boeing Polman	Jl. Moh. Yamin I
+-3.40879	119.31517	5	Cafe	NR Coffee House	Jl. Budi Utomo
+-3.40883	119.31076	5	Cafe	Indo Map Coffee	Jl. Budi Utomo
+-3.40883	119.31155	43	Other places	MAN Lampa, Polewali Mandar	Jln Poros Majene, lampa
+-3.40884	119.31158	36	Cafe	Lapak Wan Abu	Jl. Budi Utomo
+-3.40885	119.30808	39	School	Rumah Cahaya Quran Al-Hikmah	Jl. Kenari No.2
+-3.40885	119.31906	10	School	Smkn 1 Polewali	Darma Polewali
+-3.40886	119.31069	36	Cafe	My Coffee Shop	Jalan Budi Utomo Pekkabata Polewali
+-3.40891	119.30950	58	Other places	Indomobil Finance	Jl. Mr. Muh. Yamin
+-3.40897	119.32056	42	Other places	BPJS Kesehatan Polman	Darma Polewali
+-3.40898	119.31777	30	Other places	Sekretariat PC GP Ansor Polewali Mandar	Jl. Pemuda
+-3.40899	119.30901	30	School	SD Negeri 050 Manding	Jl. Moh. Yamin I
+-3.40901	119.30604	43	Other places	Lapangan Cadika	Madatte
+-3.40902	119.31646	15	Hotel	Indah Homestay	Polewali Mandar
+-3.40904	119.31201	19	Park	Alun-alun Kota Polewali	Pekkabata Polewali
+-3.40904	119.31496	53	Other places	OBAT HAUS	Polewali Mandar
+-3.40904	119.32001	19	Government office	Rujab Sekda	Jl. Poros Mamasa No.1
+-3.40909	119.31458	14	Hotel	Hotel Bumi Raya	jl todilaling pekkabata
+-3.40912	119.31252	8	Cafe	Chaca Tea	Pekkabata Polewali
+-3.40915	119.30975	33	Cafe	Read Cafe	Jl. Poros Majene - Mamuju No.94
+-3.40916	119.30978	18	Cafe	Red Cafe, Manding Polewali Mandar Sulawesi Barat	manding, pekkabata
+-3.40917	119.30946	32	Pharmacy	Apotek Ilham	Polewali Mandar
+-3.40920	119.31836	20	Mosque	Imam Muslim Pekkabata	Jl.Gatot Subroto Lingk.Koppe, Kel.Darma Polewali
+-3.40922	119.30998	39	Other places	IMFI Indomobil Finance PT	Jalan Poros Majene - Mamuju 94
+-3.40923	119.31473	49	Other places	Universitas Al Asyariah Mandar	Jl Budi Utomo
+-3.40928	119.30993	27	Cafe	TKP Coffee 94	Jl. Mr. Muh. Yamin No.125
+-3.40929	119.31010	41	Restaurant	Rocket Chicken Polewali Mandar	Jl. Mr. Muh. Yamin No.96
+-3.40929	119.31625	3	Cafe	Purnama Cafe & Coffee	Jl. Tammanjara
+-3.40932	119.30981	8	Shop	Famor Computer	Jl. Mr. Muh. Yamin No.133
+-3.40933	119.30987	34	Other places	Silva motor custom Garage Polman sulbar	Polewali Mandar
+-3.40935	119.31020	8	Restaurant	Balok Lava N.03	Jl. Mr. Muh. Yamin No.96
+-3.40935	119.31654	26	Shop	USAHA ANDA	Jl. Tammajarra Pekkabata Polewali
+-3.40936	119.31167	2	Cafe	Zam Zam Coffee	Jl. Budi Utomo No.34
+-3.40943	119.31047	7	Hospital	Praktek drg. Munirah, Sp.KG	Jl. Mr. Muh. Yamin No. 90
+-3.40951	119.30539	32	Other places	Kampus Stikes Biges Polman	Polewali Mandar
+-3.40951	119.31026	30	Other places	Apotek Anugerah Farma & Praktek Dokter Spesialis Anak (dr. Boko) sejak	Jl. Mr. Muh. Yamin No.94
+-3.40952	119.31034	32	Other places	Syifa Digital Printing	Jl. Poros Majene - Mamuju No.111-123
+-3.40955	119.31666	64	Health	A&A Club	Penjahit NUSANTARA, Jl. Hos. Cokroaminoto
+-3.40956	119.30815	27	Other places	Smks Ddi Polewali	JL.GATOT SUBROTO KAMPUS DDI POLEWALI
+-3.40959	119.30674	22	Mosque	Masjid Taqwa	Polewali Mandar
+-3.40961	119.31030	32	Pharmacy	Apotek Sulawesi	Jl. Mr. Muh. Yamin No.111
+-3.40961	119.31033	11	Shop	Aulia Cell	Jl. Mr. Muh. Yamin No.121
+-3.40964	119.31037	42	Restaurant	Hafa Kebab Polman	Jl. Poros Majene - Mamuju No.146
+-3.40967	119.31673	66	Other places	Penjahit Nusantara	Polewali Mandar
+-3.40969	119.31085	60	Beauty and barber	Lesha Salon	Polewali Mandar
+-3.40971	119.31049	38	Restaurant	"Waroeng "Bandung""	Jalan Mr. Muh. Yamin 119
+-3.40971	119.31063	37	Beauty and barber	Zesha beauty salon	Jl. Mr. Muh. Yamin No.82
+-3.40978	119.31701	39	Other places	Toko Ergon Listrik	Jalan HOS Cokroaminoto 13
+-3.40981	119.31416	1	Cafe	Kedaikopi89	Jl. Todilaling
+-3.40986	119.30547	6	School	STISIP Bina Generasi	Jl. Mr. Muh. Yamin No.195
+-3.40987	119.31084	39	Other places	Pinggir Pantai Mirring Binuang Polman	Jl. Poros Polman Pinrang
+-3.40990	119.31393	25	Sport	Anugrah Futsal Club	Polewali Mandar
+-3.40995	119.30525	31	School	Mabes Mapala Biges Polman	Jl. Mr. Muh. Yamin No.195
+-3.40995	119.31586	30	Other places	Athaya Laundry	Pekkabata, Jl. Tamajarra
+-3.41000	119.31121	-9	Alfamidi	Alfamidi	Polewali Mandar
+-3.41001	119.31406	37	Other places	Azzera Store and Playstation	Jl. Todilaling
+-3.41004	119.31131	15	Restaurant	Bakso Lembo Manding	Polewali Mandar
+-3.41006	119.30553	28	Hospital	Sunat Modern Polman	Polewali Mandar
+-3.41007	119.31104	31	Restaurant	Rumah Ice Cream	Jalan Mr Muhammad Yamin 90
+-3.41008	119.30893	6	Government office	Dinas Perhubungan Kab. Polewali Mandar	Jalan Mr M Yamin 73
+-3.41010	119.30662	52	Other places	Madatte	Madatte
+-3.41011	119.31316	49	Other places	Blink Betta Farm	Jalan Todilaling Dusun Sumael Desa Samasundu Kecamatan Limbo
+-3.41013	119.30534	51	Beauty and barber	Pulang Tampan Barbershop	Polewali Mandar
+-3.41017	119.31567	14	Pharmacy	Apotek Lestari	Jl. Tammanjara
+-3.41020	119.31258	53	Other places	PekaBata, PoLewaLi	Polewali Mandar
+-3.41026	119.31703	34	Cafe	Kopi Starbek	Jl. Pemuda
+-3.41029	119.31231	48	Other places	Lapangan futsal mandiri nusantara	Jalan Tritura 9
+-3.41030	119.31144	13	Cafe	Young Cafe	Young Cafe
+-3.41035	119.31380	17	Cafe	Warkop Atong	Jl. Todilaling
+-3.41035	119.31382	59	Other places	Fajar Tondo' Farm	Jalan Todilaling 5
+-3.41035	119.31829	11	School	SMAN 2 Polewali	Jl. Hos. Cokroaminoto No.02
+-3.41036	119.31310	6	Hotel	Hotel Al Ikhlas	Jl. Budi Utomo
+-3.41037	119.31558	19	Cafe	Latarruuma Coffee and Space	Jl. Tammanjara
+-3.41039	119.31023	39	Other places	Kraken Production	Jl. Pipit
+-3.41039	119.31178	32	Car and motorbike	AKbar Jaya Motor	Jl. Poros Majene - Mamuju No.94
+-3.41043	119.31156	32	Restaurant	Apang Panas Pinrang	Polewali Mandar
+-3.41045	119.31694	34	Beauty and barber	GWEN Salon	Jl. Pemuda No.37
+-3.41046	119.31343	7	Cafe	Kopi Merdeka	Jl. Budi Utomo
+-3.41047	119.31696	7	Cafe	KopiNol	Jl. Pemuda No.37
+-3.41052	119.31226	60	Other places	Fahra Anugrah Mandiri	Jl. Mr. Muh. Yamin No.163
+-3.41055	119.30165	20	Shop	Ambicha Kids Fashion	jl Anoa
+-3.41055	119.31395	19	School	UPTD SMA Negeri 2 Polewali	Jalan HOS. Cokroaminoto Nomor 2, Pekkabata, Polewali, Polewa
+-3.41059	119.30639	53	Other places	Sahril Suzuki polman	Manding Cell, Jalan Tritura 163
+-3.41060	119.31208	20	Shop	Galery Computer	Jl. Mr. Muh. Yamin No.163
+-3.41061	119.31210	24	Bank	BTN KCP Polewali Mandar	Jl. Mr. Muh. Yamin No.163
+-3.41061	119.31292	9	School	Pondok Tahfidz al-Qur'an H. Baharuddin	Pengadilan Agama Polewali, Jalan Budi Utomo 23
+-3.41068	119.31811	29	Other places	DLHK Kabupaten Polewali Mandar	Jalan R A Kartini 4
+-3.41068	119.31811	43	Government office	DLHK Kab. Polewali Mandar	Jl. R.A Kartini No.1 Kel. Darma Kec. Polewali
+-3.41069	119.31191	60	Car and motorbike	Garuda Jaya Motor	Jalan Ciputat Raya 23
+-3.41070	119.31351	5	Cafe	Agita Car Wash and Cafe	Jl. Todilaling
+-3.41071	119.31205	43	Other places	Armada Tunas Jaya Motor	Jl. Mr. Muh. Yamin, Pekkabata Kec. Polewali
+-3.41076	119.31253	4	Mosque	Masjid Ar - Rahman	Jl. Mr. Muh. Yamin No.90
+-3.41077	119.31680	8	Restaurant	Mono's Corner Donat	Jl. Pemuda
+-3.41083	119.31254	70	Other places	Desta Honda Tunas Jaya Polewali	Jl.Mr.Muh.Yamin, Samping Mesjid Ar rahman
+-3.41089	119.30148	42	School	Rumah Pintar Anak Hebat Polman	BTN Villa Tamara 5 No. 204, Kelurahan Manding, Kecamatan Pol
+-3.41090	119.30334	34	Other places	Btn Berkat Pesona Manding	Jln. Anoa
+-3.41097	119.30798	16	School	MTs DDI Manding	Polewali Mandar
+-3.41098	119.31681	26	Shop	Pegadaian Upc Pekkabata Polewali	Jalan Budi Utomo
+-3.41099	119.30954	8	Mosque	Masjid Taufiq	Polewali Mandar
+-3.41107	119.31333	31	Car and motorbike	BRAM MOTOR	Jl. Todilaling
+-3.41111	119.37526	45	Other places	Buttu Katumbangan	Polewali Mandar
+-3.41113	119.31274	48	Other places	PT Rahmat Pratama Nusantara	Jalan Mr. Muhammad Yamin No.74
+-3.41116	119.31244	2	Bank	Bank Syariah Indonesia KCP Polewali	Jl. Muh. Yamin No.73
+-3.41116	119.31280	58	Car and motorbike	Toko Sinar Makmur	Jl. Mr. Muh. Yamin No.67
+-3.41121	119.31799	34	Other places	SMP Negeri 4 Polewali	smp negri 4 polewali
+-3.41123	119.31325	7	Restaurant	Rumah Makan Salero Minang	Jalan M Yamin I 29
+-3.41127	119.31269	11	Shop	Tisuma Polewali	Jl. Mr. Muh. Yamin No.69
+-3.41127	119.31303	12	Restaurant	Koto Gadang	Jl. Mr. Muh. Yamin
+-3.41128	119.31284	7	Shop	Altitude Komputer	Jl. Mr. Muh. Yamin No.67
+-3.41130	119.31319	30	Restaurant	Warung Trisna	Polewali Mandar
+-3.41135	119.31286	35	Cafe	RM.Coffee Black	Jalan Mr. Muh. Yamin
+-3.41141	119.31738	16	Government office	Dinas Perumahan permukiman dan pertanahan Kab.Polman	Jl. KH Wahid Hasyim No.6
+-3.41141	119.31980	3	Government office	Dinas Lingkungan Hidup dan Kehutanan Kabupaten Polman	Jl. R.A. Kartini
+-3.41145	119.31508	8	Shop	Toko Alif Sandal	Jalan Mr. Muh. Yamin
+-3.41148	119.31203	50	Other places	Kedai Quimby	Outlet Wonomulyo : Jl.Poros Kediri Sidorejo, Wonomulyo \nOut
+-3.41148	119.31944	33	Mosque	Masjid Al-Hisba	Polewali Mandar
+-3.41152	119.31287	10	Shop	LCD HP Polewali	Jl. Mr. Muh. Yamin
+-3.41153	119.31760	49	Other places	RnD Group	91314, Polewali Mandar, Indonesia
+-3.41154	119.31676	5	Government office	KPU Kabupaten Polewali Mandar	Jl. KH Wahid Hasyim
+-3.41160	119.30129	4	School	Pondok Pesantren Ibnu Mas'ud	Lingkungan Kampung Baru
+-3.41165	119.31935	17	Beach	Dermaga Silopo	silopo
+-3.41167	119.30391	17	Hotel	BTN Taman Manding Raya	Polewali Mandar
+-3.41167	119.32000	1	School	SMK Ma'arif Husnul Khatimah	jl pameran pembangunan dara
+-3.41167	119.32000	13	School	SDN 004 mombi	jln poros tinambung alu
+-3.41167	119.32000	15	School	Sdn 026 Bulo	Jalan Olahraga 4
+-3.41167	119.32000	16	Beach	Tanjung Buku	Polewali Mandar
+-3.41167	119.32000	22	Shop	Toko kerajinan	Jln. segerang, lampa toa, mapilli, polewali mandar
+-3.41167	119.32000	24	School	Pembangunan Masjid Imam Syafi'i Polman	Lingk. Kampung baru, Kel Manding
+-3.41167	119.32000	25	Restaurant	Ummah Bakery	Jl. Poros Majene Makassar
+-3.41167	119.32000	25	School	SMP Katumbangan Campalagian	CAMPALAGIAN
+-3.41167	119.32000	29	Cafe	Thokopi	Jalan Haji Andi Depu 5
+-3.41167	119.32000	30	School	MI DDI No. 361 UGI BARU	Polewali Mandar
+-3.41167	119.32000	33	Other places	Skb Polman	Jln Masjid Jami, Tanro
+-3.41167	119.32000	34	Travel	Pambusuang Travel	Jl. Cambanna No. 36 Kompleks Masjid Jami' at-Taqwa Pambusuan
+-3.41167	119.32000	39	Other places	Percetakan BOSPrinting	Jln. Poros Pinrang Majene, Amassangan Kec.Binuang, Kab. PolM
+-3.41167	119.32000	39	Other places	SMA NEG 1 Tinambung	sulawesi barat
+-3.41167	119.32000	39	Sport	PT.kanan kiri oke	jln.h.masdar
+-3.41167	119.32000	4	School	MTs Al-Mubarak Lambepanda	Jl.Poros Pussui Barat Desa Pussui Kec. Luyo Kab. Polewali Ma
+-3.41167	119.32000	4	School	Yaponpes Nur Ma'arif Sepang	sepang
+-3.41167	119.32000	40	Other places	Warna Berlian Advertising	Jl. H. A. Depu Komp. Ruko Pekkabata No. 5
+-3.41167	119.32000	42	Other places	Desa Kunyi	Desa Kunyi, Kec. Anreapi
+-3.41167	119.32000	42	Other places	Puncak Sumandilo	Kaleok
+-3.41167	119.32000	53	Other places	Perdana music karaoke	pelitakan
+-3.41167	119.32000	6	Church	Gereja Hosana Pekkabata	Polewali Mandar
+-3.41167	119.32000	66	Other places	PMR	Jalan Haji Andi Depu 116
+-3.41172	119.31763	58	Other places	Aula SLB	Darma Polewali
+-3.41173	119.31346	28	Other places	Al-Ikhlas Residence Permai	Jalan Mr M Yamin 73
+-3.41173	119.31346	7	Car and motorbike	Honda Tunasjaya Motor polman	Jalan Mr. Muh. Yamin
+-3.41173	119.31871	19	Government office	KUA Polewali	Jl. Dr.Ratulangi
+-3.41174	119.31351	71	Car and motorbike	Bandung Motor	Polewali Mandar
+-3.41176	119.31323	54	Other places	JNE Agen Polewali Mandar	Jalan Mr M Yamin 73
+-3.41177	119.31333	30	Other places	Zijaya Design	Jl. Mr. Muh. Yamin No.63E
+-3.41179	119.30495	44	Restaurant	Zhafran Snack	BTN Taman Manding Raya 10
+-3.41181	119.31782	7	School	SLB N Polewali	Jalan Kiai Haji Wahit Hasyim Nomor 5 Kelurahan Pekabata Keca
+-3.41182	119.31995	1	Hospital	Klinik Bhayangkara Polres Polewali Mandar	Darma Polewali
+-3.41183	119.31992	27	Hotel	HK HomeStay & Kost	Jalan Bhayangkara 10
+-3.41184	119.31369	1	Restaurant	Saung Al-Ikhlas	Jl. Mr. Muh. Yamin No.36
+-3.41189	119.31337	66	Other places	Karya Photo	Jl. Mr. Muh. Yamin No.17
+-3.41192	119.31351	15	Restaurant	RM. Idola Polewali	Jalan Mr. Muh. Yamin
+-3.41195	119.31690	18	School	SD Negeri 060 Pekkabata	Jl. KH Wahid Hasyim No.6
+-3.41197	119.31861	3	Government office	Badan Kesatuan Bangsa dan Politik	Jl. Dr.Ratulangi
+-3.41198	119.31194	29	Cafe	Thokopi	Jalan Komplek PU 9
+-3.41198	119.31935	28	Other places	Polres Polman	Jalan Dr. Ratulangi 17
+-3.41202	119.31429	24	Hotel	Penginapan SIMPATI	Polewali Mandar
+-3.41211	119.31457	8	Restaurant	Warung Coto Makassar Pasar Sentral	Komp Pasar Sentral, Jln Tammajarra No.2
+-3.41213	119.31776	3	Government office	Inspektorat Kab Polewali Mandar	Jalan KH Wahid Hasyim 6
+-3.41215	119.31643	46	Restaurant	UD Alif Mart	Polewali Mandar
+-3.41216	119.31403	26	Shop	Baco Phone	Jl. Poros Majene - Mamuju
+-3.41217	119.30476	33	Clinic	Praktek Dokter Gigi	BTN Taman Manding Raya (TAMARA) Blok Anggrek no. 14
+-3.41217	119.31375	47	Shop	Klinik Gadget Polewali	Jl. Mr. Muh. Yamin
+-3.41218	119.31381	41	Restaurant	Golqi Chicken Polewali Mandar	Jalan Mr Muhammad Yamin 36
+-3.41219	119.31384	9	Restaurant	Coto Makassar Iqram Pekabata	Polewali Mandar
+-3.41220	119.31445	53	Other places	sumber berkah plastik	belakang pasar sentral polewali
+-3.41220	119.31805	62	Other places	Kompleks Pekkabata	Jl. KH Wahid Hasyim No.6
+-3.41222	119.31447	27	Shop	Toko Malioboro	Jl. Mr. Muh. Yamin No.12
+-3.41224	119.31447	28	Bank	Gadai Sepakat Polewali	jalan pemuda no 4 kelurahan Pekkabata, kecematan Polewali (
+-3.41229	119.31400	25	Restaurant	wr.rejo mulyo	pekkabata
+-3.41230	119.31419	82	ATM	ATM BNI	Jl. Tammanjara
+-3.41232	119.31499	12	Shop	Pasar Sentral Polewali	Pasar sentral, blok I No.5
+-3.41234	119.31407	29	Shop	Sentral Jaya Cell	Jalan Poros Majene - Mamuju Pekkabata Polewali
+-3.41243	119.31433	73	ATM	Bank BRI CRM	Jl. Mr. Muh. Yamin No.28
+-3.41243	119.31847	14	Cafe	Synergi Kopi	Jl. DR. Ratulangi No. 27
+-3.41244	119.31456	1	Shop	Toko Suka Hati	Komplek pasar sentral
+-3.41247	119.31730	17	Health	Pkm Pekkabata	Polewali Mandar
+-3.41252	119.31465	38	Shop	Maharani Fashion	Jalan Mr. Muh. Yamin
+-3.41252	119.31483	9	Shop	Toko Filla Toys	Pasar Sentral, Jl. Mr. Muh. Yamin
+-3.41254	119.31429	14	Restaurant	Sop Saudara Polewali	Jalan Mr. Muh. Yamin 45
+-3.41256	119.31449	15	Hospital	RSUD Polman	Polewali Mandar
+-3.41256	119.31734	6	Hospital	Puskesmas Pekkabata	Darma Polewali
+-3.41259	119.31695	11	Restaurant	Rm. Warung Molyo	Jln budi Utomo Sentral Pekabata
+-3.41260	119.31873	13	Government office	KP2KP Polewali	Polewali Mandar
+-3.41269	119.31824	48	Other places	BHAKTI	Jl. Poros Tabone-Polewali No.19
+-3.41275	119.31470	25	Cafe	Cafe Liberty	Jalan Mr Muhammad Yamin 11
+-3.41276	119.31457	19	Shop	Amin Cell	Jalan Mr. Muh. Yamin
+-3.41278	119.31488	28	Restaurant	Siomay Tokyo	polewali
+-3.41295	119.31767	25	Hotel	Kompleks Perumahan Daerah 16	Polewali Mandar
+-3.41297	119.31580	19	School	SD Negeri 028 Pekkabata	Polewali Mandar
+-3.41297	119.31624	45	Other places	Junior High School 3 Polewali-The Best School	Jalan Mr Muhammad Yamin 11
+-3.41305	119.31629	25	Hotel	Penginapan Matahari	Jl. Budi Utomo No.10
+-3.41322	119.32256	6	Church	Gereja Hosana Pekkabata	Polewali Mandar
+-3.41326	119.32188	9	Hotel	Villa Mutiara Sejatera	jln.soepomo
+-3.41327	119.30163	28	Restaurant	Jeyu Takoyaki	Jl.Dg.Mangimpung Manding
+-3.41338	119.31627	7	School	SMP Negeri 3 Polewali	Darma Polewali
+-3.41341	119.32294	22	Hospital	Rumah Sakit Bhakti Kasih	Jl. R.A. Kartini No.72
+-3.41367	119.31572	30	Other places	Pengadilan Negeri Polewali Kelas II	Jl. Mr. Muh. Yamin No.15
+-3.41389	119.31792	38	Other places	Dinas Perpustakaan dan Kearsipan Daerah	Jl. Dr.Ratulangi
+-3.41389	119.31894	7	Government office	Dinas Kependudukan dan Catatan Sipil	Polewali
+-3.41395	119.31833	14	Hotel	Gedung Gadis Polewali Mandar	jl.muh yamin.pekkabata,lapangan pancasila
+-3.41396	119.31602	34	Hotel	Kompleks PU Pekkabata	Jl. Mr. Muh. Yamin
+-3.41398	119.31709	6	Mosque	Masjid Agung Syuhada	Jalan Poros Polewali Majene
+-3.41399	119.31921	60	Other places	PTM AIM Table Tennis Club	Polewali Mandar
+-3.41400	119.31667	33	Other places	Baznas Kab. Polman	Jl. Mr. Muh. Yamin, Pekkabata
+-3.41401	119.31830	17	Government office	Mandar Convention Centre ( MCC ) Polewali Mandar	Jalan Poros Polewali Mamasa
+-3.41404	119.31931	31	Other places	Kantor Capil Polewali Mandar	Polewali Mandar
+-3.41405	119.31617	10	Government office	DISHUB Polman	Polewali Mandar
+-3.41405	119.31821	7	Government office	Gedung Gadis Pekkabata Polman	Gedung Gadis
+-3.41409	119.31851	63	Other places	Dinas Pemuda Olahraga dan Pariwisata	Polewali Mandar
+-3.41411	119.31444	30	Sport	Lake Bulawang	Jalan Elang 28
+-3.41411	119.31444	66	Other places	Sukriwandi 2	Jalan Elang 28
+-3.41423	119.31419	9	Sport	Sekretariat Sanggar Tari DC	Jl. Elang No.20
+-3.41426	119.32502	39	Travel	Paotere Travel Polman	📍Paotere polman, Jl. Poros majene - mamuju (samping Alfamart
+-3.41427	119.32502	17	Restaurant	Mietime	Jl. Poros Kediri, Sidorejo Wonomulyo
+-3.41427	119.32502	24	Shop	Dapur Sehat Sulawesi	Jalan Ha Depu 14
+-3.41427	119.32502	28	Shop	Dua-Dua phone & Cell Polewali	Polewali, Polewali Mandar, Indonesia
+-3.41427	119.32502	29	Cafe	S3 Coffee Cafe	Polewali, Polewali Mandar, Indonesia
+-3.41427	119.32502	29	School	Madrasah Tahfidzul Qur'an Ashabus-Sunnah Polewali	Polewali
+-3.41427	119.32502	34	Mosque	Masjid Imam Malik Koppe	Polewali, Polewali Mandar, Indonesia
+-3.41427	119.32502	36	Car and motorbike	Bengkel otomotif	Kantor Pos Polewali, Jalan Basiru 11
+-3.41427	119.32502	37	Shop	Fikriah MAR	Polewali, Polewali Mandar, Indonesia
+-3.41427	119.32502	41	Other places	Rumah Pengantin Heri	Polewali, Polewali Mandar, Indonesia
+-3.41427	119.32502	49	Car and motorbike	Tunas Jaya Motor Polman	Polewali, Polewali Mandar, Indonesia
+-3.41427	119.32502	52	Other places	MVC Polman Update	Desa Ihing, Kecamatan Bulo, Kabupaten Polewali Mandar
+-3.41427	119.32502	52	Other places	Master Kulit Aj	Madatte Kel., Polewali, Polewali Mandar, Indonesia
+-3.41427	119.32502	53	Other places	Ambopadang Ramah	Polewali
+-3.41427	119.32502	53	Other places	Bakso K' Ros	Polewali, Polewali Mandar, Indonesia
+-3.41427	119.32502	53	Other places	RM.Besan cendrawasih	Polewali
+-3.41427	119.32502	54	Car and motorbike	Dealer Resmi Daihatsu Polman	Polewali, Polewali Mandar, Indonesia
+-3.41427	119.32502	6	School	IAI DDI Polewali Mandar	Jl. Gatot soebroto Madatte kec. Polewali Kab. Polewali manda
+-3.41427	119.32502	7	Shop	Miskah Computer Polman	Madatte Kel., Polewali, Polewali Mandar, Indonesia
+-3.41458	119.31791	3	Sport	Lapangan Pancasila	Jl. Mr. Muh. Yamin
+-3.41461	119.31547	37	Other places	Btn Bumi Griya Cendrawasih	Polewali Mandar
+-3.41462	119.31369	42	Other places	Lapas Kelas IIB Polewali Mandar	Polewali
+-3.41472	119.32037	13	Government office	Bandara Sumarorong	Kab.mamasa
+-3.41473	119.31859	67	Other places	Rumah Dinas Bupati Polewali Mandar	Jl. Pancasila
+-3.41474	119.32464	15	Government office	Dinas Damkar Kab. Polewali Mandar	Poros polewali mandar
+-3.41474	119.32464	20	Cafe	Bakudapa coffeeice	Jln manunggal alun alun kota polewali
+-3.41474	119.32464	21	Government office	Disbudporparekraf Polewali Mandar	Jl. Pancasila Kompleks Pekkabata, Kelurahan Pekkabata
+-3.41474	119.32464	23	Restaurant	Bapas Polewali	Polewali, Polewali Mandar, Indonesia
+-3.41474	119.32464	25	Car and motorbike	Jual Motor Bekas Polewali Mandar 085 211 217 962	Polewali Mandar
+-3.41474	119.32464	28	Restaurant	Warung Jannah	kompleks pasar pelitakan, Kelurahan Pelitakan, Kecamatan Tap
+-3.41474	119.32464	28	Sport	Alun Alun Kota Polewali Mandar	Polewali
+-3.41474	119.32464	31	Other places	PP. Al-Risalah Batetangnga	Jl. Poros Permandian Biru Desa Batetangnga, Kec. Binuang
+-3.41474	119.32464	39	Beauty and barber	rumah cantik aryani "salon kecantikan dan perawatan tubuh"	Jl. Haji Andi Depu (depan lapangan pancasila)
+-3.41474	119.32464	43	Other places	Perumahan "Bumi Sarampu Residence"	Jalan pakkandoang, dusun 1 Sarampu, Desa Kuajang, Kecamatan
+-3.41474	119.32464	44	Mosque	Masjid Umar Ibn Khattab	Jl. Merdeka Kab. Polewali Mandar Lantora
+-3.41474	119.32464	51	Other places	Sarampu	Jl. Masjid Al Ma'arif Sarampu
+-3.41475	119.31605	13	School	SD 066 Pekkabata	JL. MR. MUH. YAMIN
+-3.41483	119.31409	41	Shop	Elha Fashion Polman	Perumahan Graha Safa Marwah, Jl. Elang Lembaga No.Samping B/
+-3.41487	119.31414	37	Restaurant	Warung Bakso Fortuna	Jl. Elang
+-3.41504	119.31760	8	Government office	Kantor Kementrian Agama	Jalan H. Andi Depu
+-3.41523	119.31824	51	Other places	Griya Mambulilling	Jl. H. Andi Depu
+-3.41523	119.31824	7	Government office	Kemenag Polman	Jalan H. Andi Depu No. 182 Pekkabata Kec. Polewali Kab. Pole
+-3.41523	119.32594	45	Hotel	Residence Pesona Pekkabata	Unnamed Road
+-3.41527	119.37250	37	Other places	Buttu Panambung	Polewali Mandar
+-3.41528	119.31696	61	Other places	Posko Kotaku Polman	Jalan Cendrawasih
+-3.41529	119.31361	38	Other places	Perum. Graha Safa Marwah Pekkabata	Polewali Mandar
+-3.41532	119.31958	33	Other places	PMI Polewali Mandar	Jl. Mr. Muh. Yamin, No. 1 Pekkabata, Kec. Polewali
+-3.41543	119.32647	18	Church	Gereja Toraja Jemaat Polewali	Jl. R.A. Kartini
+-3.41554	119.30286	59	Other places	BTN Pesona Taman Marwah 2	MARWAH 2 blok G no 20, RW.5
+-3.41561	119.31796	40	Beauty and barber	rumah cantik aryani "salon kecantikan dan perawatan tubuh"	Jl. Haji Andi Depu (depan lapangan pancasila)
+-3.41583	119.31934	2	School	SMA Negeri 1 Polewali Mandar	Jl. H. Andi Depu No.116
+-3.41596	119.31814	72	Other places	Suka Laundry Polewali	Jl. H. Andi Depu No.209
+-3.41599	119.32018	7	Cafe	Kara Coffee	Jl Dr Supomo No 9
+-3.41600	119.31930	5	School	Smansa Green School	Jalan Haji Andi Depu 116
+-3.41606	119.31865	2	Restaurant	Rumah Makan Pangkep Mega Rasa	Depan SMN Jl. H. Andi Depu No.1
+-3.41606	119.31866	29	Cafe	Warkop KaPeKa	Jl. Poros Majene - Mamuju No.197
+-3.41608	119.32039	51	Travel	Pakem Tours Polewali	Polewali Mandar
+-3.41620	119.32024	3	Cafe	Kopi Republik	Jalan Mr. Soepomo 5
+-3.41631	119.32021	15	Car and motorbike	XL Velg N Ban Polewali Mandar	Jl. H. Andi Depu Komp. Ruko Asri No 9-10-11 Kel. Takatidung
+-3.41638	119.31997	62	Other places	99.9 Mario FM	Jalan Handi Depu, Pekkabata, Polewali
+-3.41641	119.31992	25	Cafe	rotbondcoffee	Jl.Mr.Soepomo Pekkabata
+-3.41644	119.31915	5	Shop	Optik Internasional	Jl. H. Andi Depu No.41
+-3.41645	119.30630	28	Government office	Kantor Kelurahan Manding	Polewali Mandar
+-3.41654	119.31925	9	Shop	Kartika Cell Polewali	Jl. h and Jl. H. Andi Depu
+-3.41660	119.31958	13	Restaurant	Warkop BM	Jalan Handi Depu Takatidung Polewali
+-3.41661	119.34534	47	Other places	PT PNM Mekar Cabang Polewali Mandar	Jl. Gn. Mambulilling
+-3.41665	119.30710	48	Pharmacy	Apotek Zalfa Medika	Perum Villa Tamara III, Manding
+-3.41687	119.32838	18	Church	Gereja Paroki St. Joseph Polewali	Polewali Mandar
+-3.41692	119.31944	46	Other places	Telkom Polewali	Bar
+-3.41692	119.31944	55	Other places	PT Digi Karsa Nusantara	BTN Telkom No.21 Blok B
+-3.41694	119.34511	25	Shop	Agen Pinjaman Dana	jl. G.Mambulilling
+-3.41705	119.31972	18	Restaurant	Toko Fahmi Bakery and Cake	Jalan Andi Depu Samping Telkom
+-3.41723	119.30283	51	Other places	Perumahan pesona taman marwah blok c	Perumahan btn pesona marwah
+-3.41730	119.31982	39	Restaurant	Zero Seven	Jalan Haji Andi Depu 197
+-3.41735	119.34506	42	Other places	Gereja Toraja Jemaat Polewali	Jl. Baru
+-3.41747	119.32036	21	Government office	Kantor BKKBPP	Polewali Mandar
+-3.41748	119.30576	41	Other places	Stadion S. Mengga	S. Mengga Sport Area
+-3.41762	119.32048	41	Other places	PT Meida Wisata Polman	Komp. Ruko Berlian, Jl. H. Andi Depu
+-3.41768	119.32066	14	Car and motorbike	Showroom Central Berlian Motor	Jalan H. Andi Depu
+-3.41777	119.32068	25	Other places	Warna Berlian Tour dan Travel	Jl. H. Andi Depu
+-3.41793	119.32088	20	Hotel	Penginapan Hanin	Jl. Poros Majene - Mamuju No.197
+-3.41810	119.32119	4	Restaurant	Warung ASIA	Jl. H. Andi Depu
+-3.41817	119.32115	28	Restaurant	Rm Asia Jaya Pekkabata	Bar Takatidung Polewali Takatidung Polewali Mandar
+-3.41818	119.30695	12	Cafe	Emak-emak +62	Emak-emak +62
+-3.41818	119.30695	3	Cafe	Batistuta cafe	Btn Villa Tamara
+-3.41821	119.32114	41	Cafe	Ei8ht Coffee	Jalan H. Andi Depu Lantora Polewali
+-3.41821	119.32129	27	Restaurant	Maharani Masakan Padang	Polewali Mandar
+-3.41831	119.30732	9	Hotel	Gedung Gadis Polewali Mandar	jl.muh yamin.pekkabata,lapangan pancasila
+-3.41840	119.32128	52	Other places	BFI Finance	Polewali Mandar
+-3.41877	119.30470	57	Other places	BTN Villa Tamara 5 no 134	Polewali Mandar
+-3.41878	119.30430	42	Other places	Hadiwijaya Residence	Daeng Mangimpung
+-3.41906	119.32230	29	Restaurant	Cilacap Polewali	Polewali Mandar
+-3.41915	119.32244	2	Government office	Bawaslu Polewali Mandar	JL. H.Andi Depu Komp.Ruko Asri Nomor 100 Ruko 10 - 12 Kel.Ta
+-3.41923	119.34441	31	School	SDN 008	Polewali Mandar
+-3.41928	119.32263	34	Other places	Agita Karaoke	Lantora Polewali
+-3.41947	119.34418	29	Mosque	Masjid Babul Khair	Jl. Patoke
+-3.41959	119.32311	45	Restaurant	Warung Makan Mekar Rahayu	Polewali Mandar
+-3.41967	119.31149	60	Other places	Rawa Bangun	Polewali Mandar
+-3.41968	119.33461	42	Other places	Gereja Toraja Jemaat Polewali	Jl. Baru
+-3.41985	119.30324	52	Other places	TKIT Ar Rahmah Polman	Lingkungan Kampung Baru, Kelurahan Manding
+-3.41996	119.31746	44	Other places	BTN Marwah Regency	Jl. Cendrawasih
+-3.42001	119.33429	14	Church	Gereja GPDI Filadelfia	Polewali Mandar
+-3.42014	119.32421	19	Shop	Toko Alrafaeyza	Jl. H. Andi Depu (samping SPBU Lantora)
+-3.42020	119.32380	31	School	Prima rib bimbel	jl. H. Andi depu depan pertamina
+-3.42021	119.37744	18	Restaurant	Produsen Sagu kering pertama dan terbesar Se Sulawesi Barat	Jln Basseang Raya Nomor 1 Kec. Anreapi
+-3.42031	119.32452	-1	Gas station	SPBU Pertamina Polewali	Jalan Trans Sulawesi
+-3.42038	119.32406	25	Hotel	Mess Agraria Polewali	Mess Agraria Polman, Jl No.173
+-3.42040	119.31662	53	Other places	REA BARAT	Rea barat
+-3.42051	119.31431	39	Other places	La Bello Studio	Cendrawasih
+-3.42051	119.31431	51	Other places	Kedai madakka	Cendrawasih Car Wash, Jalan Cendrawasih 29
+-3.42056	119.32433	12	Government office	Kantor Bersama SAMSAT Polman	Polewali Mandar
+-3.42067	119.31595	55	Other places	BTN Marwah Green Land Q22	Jl. Cendrawasih No.52
+-3.42072	119.32547	41	Other places	Rumah Kemasan Polman	JL. A. DEPU ( Depan Bank Sulselbar/ Big Resto )
+-3.42100	119.32606	3	Government office	Badan Kepegawaian dan Pengembangan Sumber Daya Manusia Polewali Mandar	Jalan Haji Andi Depu 149
+-3.42106	119.32602	14	Government office	BKPP Kabupaten Polewali Mandar	Jalan Haji Andi Depu 106
+-3.42120	119.32510	49	Other places	Badan Pemberdayaan Masyarakat dan Pemerintahan Desa	Jalan H. Andi Depu No
+-3.42144	119.35842	21	Government office	Kantor Desa Mammi	Polewali Mandar
+-3.42160	119.33516	6	Church	Gereja GTTK Jemaat Kristus Penolong	Jln. Kartini, Kel. Lantora
+-3.42169	119.35870	52	Other places	Ratih Resort and Lounge	Polewali
+-3.42177	119.32667	67	Other places	Ziti Nuhaliza	Pappang
+-3.42177	119.32667	67	Other places	jaminan bpkb	polewali
+-3.42180	119.32697	26	Bank	Bank BPD Sulselbar	Polewali Mandar
+-3.42188	119.32664	66	Other places	ismailsales	polewali mandar
+-3.42191	119.31484	53	Other places	PT. Nur Aliyah Teknologi	Komplek Villamas Cendrawasih Manding No. B1.48
+-3.42192	119.31488	41	Other places	Nur Aliyah Engineering	Komplek Villamas Cendrawasih Manding No. B1.48
+-3.42196	119.32603	15	Government office	DPRD Polewali Mandar	Jl. Handi Depu No.17, Takatidung, Kec. Polewali, Kabupaten P
+-3.42212	119.35696	24	Mosque	Masjid Darul Iman Mammi	Polewali Mandar
+-3.42221	119.32748	1	Restaurant	BIG Polewali Resto & Cafe	Jl. Poros Majene - Mamuju
+-3.42223	119.32761	29	Other places	Uptd Lantora Dinas Pertanian Provinsi Sulawesi Barat	Jalan Poros Polewali Mamuju
+-3.42235	119.32808	26	Government office	Dinas Pemberdayaan Masyarakat dan Desa Kab. Polewali Mandar	Jalan Haji Andi Depu 149
+-3.42237	119.32802	53	Other places	Kantor Departemen Agama Kabupaten Polewali Mamasa	Jalan Haji Andi Depu 182
+-3.42237	119.32802	70	Other places	kemenagpolman	Jalan Haji Andi Depu 182
+-3.42249	119.32744	13	Government office	Kantor Dinas Sosial Kab.polewali Mandar	Jalan Haji Andi Depu 147
+-3.42252	119.32768	5	Government office	Dinas sosial Tenaga Kerja dan Transmigrasi	Jln H. Andi Depu
+-3.42258	119.32781	7	Government office	Pemdes	Polewali Mandar
+-3.42265	119.32732	10	Government office	BPMPD Polman	Jl. Haji A. Depu
+-3.42305	119.31598	33	Hotel	BTN Villa Mas Cendrawasih melati 9	Kel. Takatidung
+-3.42330	119.32879	9	Government office	Balai Benih Padi Lantora	Jalan H. Andi Depu
+-3.42332	119.31293	45	Shop	Armiaty Vlog	Polewali Mandar
+-3.42333	119.33875	27	Restaurant	Dapur Konro Thala	Lantora Polewali
+-3.42352	119.31163	41	Other places	Perumahan Villa Berlian.cendrawasih	Jln.Cendrawasih.Takatidung
+-3.42363	119.32989	14	Shop	HP Store-in-Store Kartika Cell N Com Polewali	Jl. H Andi Depu, Takatidung,Jl. H Andi Depu, Takatidung
+-3.42398	119.33031	63	Other places	Gerakan Perubahan	Jalan Haji Andi Depu 121
+-3.42429	119.33118	29	Hotel	Delima Hotel	Jalan Terminal Entrop
+-3.42431	119.31455	41	Other places	Btn Villamas Cendrawasih	Kel. Takatidung
+-3.42460	119.31281	53	Other places	Perumahan Cendrawasih Permai	Jl. Cendrawasih
+-3.42467	119.33531	19	Government office	Kompleks Perumahan Pesona Lantora 1	Polewali Mandar
+-3.42501	119.36777	40	Other places	Buttu Macera	Polewali Mandar
+-3.42503	119.33218	36	Other places	Skinlogic by dr.Shu	Jalan Haji Andi Depu 98
+-3.42508	119.33082	28	Restaurant	Beru Beru Cafe Resto	Jl. H. A. Depu
+-3.42514	119.33216	22	Hotel	Wisma agussalim	Jl. H. Andi Depu
+-3.42522	119.30332	36	Travel	Pambusuang Travel	Jl. Cambanna No. 36 Kompleks Masjid Jami' at-Taqwa Pambusuan
+-3.42546	119.33315	9	Hotel	Penginapan Balanipa	Jl. H. Andi Depu
+-3.42552	119.31455	30	Car and motorbike	Bengkel Agam Body Repair	Jl. Cendrawasih
+-3.42567	119.33345	13	Hotel	Penginapan Mandiri	Jl. H. Andi Depu
+-3.42577	119.33338	14	Hotel	Penginapan Mahkota	Jalan Haji Andi Depu 75
+-3.42618	119.33460	22	Mosque	Masjid Baiturrahim	Polewali Mandar
+-3.42627	119.34091	15	Church	Gereja Toraja Mamasa Musafir Lantora	Polewali Mandar
+-3.42653	119.33505	56	Other places	𝐏𝐨𝐧𝐝𝐨𝐤 𝐏𝐞𝐬𝐚𝐧𝐭𝐫𝐞𝐧 𝐒𝐚𝐥𝐚𝐟𝐢𝐲𝐚𝐡 𝐊𝐡𝐨𝐝𝐢𝐣𝐚𝐡\n	Jalan Haji Andi Depu 110
+-3.42657	119.33469	5	Car and motorbike	Rezky Mandiri Motor	Jl. H. Andi Depu No.52
+-3.42665	119.34456	32	Restaurant	Sop Ubi Keke	Jl. Gn. Mambulilling
+-3.42665	119.35370	40	Other places	Salewang, Sulawesi Selatan Indonesia	Jl. Poros majene mamuju Masjid Al Muhajirin Salewang
+-3.42665	119.35384	26	Mosque	Masjid Babul Jannah	Polewali Mandar
+-3.42667	119.34456	34	Beauty and barber	Keke Salon	Jl. Gn. Mambulilling
+-3.42667	119.39360	39	Other places	Buttu Pusuk	Polewali Mandar
+-3.42679	119.33591	29	Shop	Chyda Qonita Shop	Jalan H. Andi Depu 52
+-3.42687	119.32394	52	Other places	Megah Berlian Tehnik Polewali	jalan andi depu polewali,samping BANK BNI POLEWALI
+-3.42689	119.33675	48	Other places	Hotel Ratih Pool	Jalan Ahmad Yani
+-3.42690	119.33566	12	Bank	Bank Sulsel Cabang Polmas	Jalan Andi Depu 102
+-3.42692	119.32308	32	Other places	Perumahan Malaqbiq Indah Permai	KEL.ALLI-ALLI
+-3.42695	119.34563	20	Government office	Kel - Sulewatang	jl. gunung Conggo
+-3.42699	119.33607	18	Restaurant	Rumah Makan Suroboyo	Jalan H. Andi Depu 52
+-3.42701	119.33560	39	Bank	Bank Pembangunan Daerah Sulawesi Selatan	Jalan H Andi Depu 102
+-3.42704	119.31205	24	Beach	Pantai Cendrawasih	Btn Pole Indah Mas Jl. Delima D/34
+-3.42706	119.35146	71	Other places	Mitra Muda Pembaharuan	Jl. Masjid Jami 6 No.4
+-3.42708	119.33589	32	Restaurant	Bahnana Polewali	Jl. Hj. Andi Depu No. 12 (di dalam halaman Hotel Nirmala
+-3.42713	119.33578	5	Hotel	Hotel Nirmala	Jl. Hj Jl. H. Andi Depu No.12
+-3.42717	119.33607	23	Cafe	Warung Kopi Uyaku	Polewali Mandar
+-3.42718	119.33596	17	Cafe	Rumah Kopi Dg Sija' Polewali Lantora	Jalan Haji Andi Depu 73
+-3.42718	119.34033	31	Restaurant	Be Hotdog	Jl. Tamengundur
+-3.42725	119.33735	3	School	SMP Negeri 1 Polewali	Jalan H. A. Depu Lantora Polewali
+-3.42730	119.33710	4	Car and motorbike	Hasrul Honda Internusa Polman	Jalan Haji Andi Depu 7
+-3.42740	119.35142	37	Shop	Bali Toko	Jalan Ammana Pettola 1
+-3.42749	119.33671	35	Other places	Karya Ponsel	Jl. Wai Manurung No.2a
+-3.42751	119.35361	28	Mosque	Masjid Taqwa	Polewali Mandar
+-3.42753	119.31940	46	Other places	Smp Negeri 6 Polewali	Polewali Mandar
+-3.42759	119.33698	25	Car and motorbike	Astra Motor	Polewali Mandar
+-3.42761	119.33693	-6	Indomaret	Indomaret Andi Deppu	8f952316a86a96e
+-3.42768	119.33707	36	Other places	Penjualan ASTRA MOTOR Polman	Jl. H. Andi Depu Polewali Depan SMP Negeri 1 Polewali
+-3.42774	119.33714	19	Hotel	Hotel Arham	Jl. H. Andi Depu No.52
+-3.42791	119.33795	3	Restaurant	Teras Asmara Polewali	Jl. Andi Depu lantora polewali
+-3.42791	119.33795	51	Travel	Pakem Tours	Lantora Jl.H.Andi Depu (Depan Kantor Pegadaian/Asus Center)
+-3.42807	119.35316	65	Other places	AyoWedding	Jalan Poros Majene 29
+-3.42810	119.35323	57	Other places	Buyung. CV	Rantekallang Tutallu, Polewali Mandar
+-3.42816	119.37817	6	Shop	Kampung Jamur Polman	jl. teuku umar desa kuajang kecamatan binuang kabupaten pole
+-3.42830	119.33920	23	Mosque	Masjid Raodathul Aisyiah	Polewali Mandar
+-3.42834	119.33884	49	Beauty and barber	Lily Salon	Jalan H. Andi Depu Lantora Polewali
+-3.42835	119.33891	7	Shop	Pegadaian Polewali	Jl. H. Andi Depu No.54
+-3.42840	119.33885	34	Other places	Western Union	Jl H A Depu No 54, Lantora Polewali
+-3.42848	119.33875	19	Government office	Kelurahan Lantora	Jalan Haji Andi Depu 131
+-3.42862	119.37836	45	Other places	BTN Bumi Sarampu Residence Kab. Polman	Jl. Pakkandoang Kampung Ressa, Desa Kuajang, Kec. Binuang
+-3.42869	119.33932	8	Cafe	Warkop Dhani 83	Jl. H. Andi Depu
+-3.42870	119.33966	2	Shop	Focus Kamera	Jl. H. Andi Depu
+-3.42878	119.34439	56	Other places	TK Bhayangkari	JL. Oting Balanipa, Balinapa
+-3.42888	119.33961	4	Cafe	Verdom Cafe	Jalan Haji Andi Depu 21
+-3.42904	119.34904	20	Hotel	Hotel salama wali	Jl. Kartini No.21
+-3.42913	119.34429	48	Other places	Polsek Polewali	Jl. Gn. Mambulilling
+-3.42914	119.34062	4	Shop	Saleko Cell	Jl. H. Andi Depu No.52
+-3.42923	119.34032	13	Government office	Office Bulog Polewali Mandar	Jl. H. Andi Depu No.17
+-3.42928	119.33899	51	Travel	Pakem Tours	Lantora Jl.H.Andi Depu (Depan Kantor Pegadaian/Asus Center)
+-3.42928	119.34091	60	Beauty and barber	Violet Salon	Polewali Mandar
+-3.42930	119.33723	23	Mosque	Masjid Babul Akram	Polewali Mandar
+-3.42937	119.34200	12	Government office	Dinas Kesehatan kabupaten Polewali Mandar	Jalan Jenderal Ahmad Yani Polewali
+-3.42944	119.37137	37	Other places	Buttu Pakandoang	Polewali Mandar
+-3.42945	119.34080	3	Bank	Bank BRI KC Polewali	Jalan Ahmad Yani No.8
+-3.42946	119.34068	5	Bank	BRI Kantor Cabang Polewali	Jalan Ahmad Yani 8
+-3.42955	119.34188	3	Health	Dinas Kesehatan Kab. Polman	Jl. H. Andi Depu No.02
+-3.42960	119.34091	14	Bank	BRI	KC Polewali
+-3.42960	119.34091	14	Bank	BRI Kantor Cabang Polewali - 0811342428	Jln. Ahmad Yani No. 8
+-3.42965	119.34117	30	Other places	Madrasah Tsanawiyah Yapis	Jl. H. Andi Depu No.11
+-3.42972	119.34403	15	Mosque	Masjid Nurul Iman Mambulilling	Jln g mambulilling
+-3.42982	119.33469	49	Other places	BTN Bulan Regency	Polewali Mandar
+-3.42993	119.34416	59	Beauty and barber	B&B Barber Shop	Jl. Gn. Mambulilling No.18, Kel. Wattang, Kec. Polewali, Kab
+-3.42994	119.33497	11	Shop	Galeri Muslimah	Jl. Bulan Regency
+-3.42994	119.34238	64	ATM	ATM BRI Alfa Midi	Jl. H. Andi Depu
+-3.42997	119.34198	22	Bank	BNI ATM Polewali	Jl. Jend.A.Yani No.233
+-3.42998	119.34189	23	Shop	Kartika Cell Polewali	Jalan Haji Andi Depu 1
+-3.42998	119.34189	39	Other places	Mediator Bfi Polewali Mandar	Jalan Haji Andi Depu 1
+-3.42998	119.34189	53	Other places	Astra motor honda jl. Andi depu lantora depan smp 1 polewali	Jalan Haji Andi Depu 1
+-3.42998	119.34189	55	Other places	Griya Mambulilling	Jalan Haji Andi Depu 1
+-3.42998	119.37784	47	Other places	Lemo baru	Polewali Mandar
+-3.43015	119.34222	23	Bank	Bank BNI Polewali	Jl. H. Andi Depu
+-3.43023	119.34248	38	Shop	Dua Dua Tehnik	Jalan Ahmad Yani No223
+-3.43028	119.34307	66	Car and motorbike	Arnold Motor	Jalan Ahmad Yani, Wattang (Samping ASUS Center Polewali)
+-3.43036	119.34282	46	Car and motorbike	Megah Berlian Motor	Jl. H. Andi Depu
+-3.43044	119.34688	14	Church	Gereja Katolik Santo Yosep Polewali	Wattang Polewali
+-3.43049	119.34612	55	Other places	Percetakan Wirajaya Polewali	Jl. Ahmad Yani dekat mesjid muhammadiyah No.171
+-3.43065	119.34252	42	Car and motorbike	Bengkel Berlian Polewali	Polewali Mandar
+-3.43068	119.34454	3	Hotel	Penginapan Sinar Mas	Jalan Trans Sulawesi
+-3.43082	119.34452	10	Hotel	Hotel Sinar Mas	Jl. Ahmad Yani No 200 Polewali Prov Sulawesi Barat
+-3.43084	119.34366	30	Car and motorbike	Starwash Sulbar	Jl. A. Yani
+-3.43101	119.33729	70	Other places	Belajar Bahasa Korea	Jalan Haji Andi Depu 74
+-3.43102	119.37757	38	Shop	Fikriah MAR	Polewali, Polewali Mandar, Indonesia
+-3.43105	119.34354	22	Sport	Star Gym	Jalan Dematande 2
+-3.43114	119.33863	22	Mosque	Masjid Taufiq kalawa	Jl. A. Latanratu Lrg. Dahlia
+-3.43115	119.34415	37	Shop	Halal Mart	Polewali Mandar
+-3.43119	119.35026	35	Government office	Btn Villa Mas Polewali	Polewali Mandar
+-3.43123	119.33910	24	Government office	Cemetery of Kalawa Barat	jn bahari
+-3.43125	119.34454	17	Shop	Toko Harapan Mandar	Jl. A. Yani No.208
+-3.43130	119.32603	58	Other places	HyRO Water	Polewali Mandar
+-3.43143	119.32832	13	Government office	Poliklinik Saraf Rsud Polewali	Jalan Andilatan Ratu 56
+-3.43145	119.32882	46	Other places	Smp Negeri 6 Polewali	Polewali Mandar
+-3.43157	119.34472	20	Mosque	Masjid Usman Bin Affan	Jl. A. Yani
+-3.43160	119.34343	48	Other places	Laundry 9	Jl. Demmatande No.18
+-3.43164	119.34574	8	Government office	Pengadilan Agama Polewali	Polewali Mandar
+-3.43170	119.33945	25	Shop	RE_store 62	Jalan Andilatan Ratu 59
+-3.43171	119.34172	34	Cafe	Cafe Nan	Jl. A. Latanratu
+-3.43174	119.37766	28	Other places	Ponpes Al-Wasilah Lemo	Dusun. Lemo Baru, Desa. Kuajang. Kec. Binuang. Kab. Polewali
+-3.43183	119.35083	25	Government office	Kantor SKB POLMAN	Jl. Masjid Jami No. 27, Mammi, Binuang
+-3.43184	119.34489	54	Other places	Ratih Resort and Lounge	Polewali
+-3.43186	119.34111	34	Mosque	Masjid Nurul Hidayah	Polewali Mandar
+-3.43190	119.34499	26	Clinic	Fiadent Klinik - Dental Care	Polewali Mandar
+-3.43190	119.34499	48	Other places	PKBM INSAN Berkah MULIA	JL. Poros Pussui, Luyo, Pussui, Polewali, Kabupaten Polewa
+-3.43190	119.34499	61	Car and motorbike	Honda Balindo Polman	Jalan A. Yani 190
+-3.43190	119.34499	62	Other places	Brkah Jaya Abadi	Polewali Mandar
+-3.43192	119.34422	42	Cafe	Warkop My Ki' 59	Jl. Olah Raga
+-3.43192	119.34557	29	Restaurant	Warung Banyumas	Wattang Polewali
+-3.43193	119.34524	54	Other places	Malolo Kosmetik	JL MR MUH YAMIN
+-3.43195	119.32945	34	School	SDN 027 Takatidung	Jalan Andilatan Ratu
+-3.43199	119.34679	34	Shop	Mandar Warrior	BTN BERLIAN BLOK E-5, CERBON, DESA BANUA BARU, WONOMULYO, PO
+-3.43202	119.34267	32	Shop	Toko Sawitto	Jl. Kemakmuran No.222
+-3.43202	119.34270	7	Restaurant	Warung Makan Mas Utur Khan	Pasar Baru, Jl. Kemakmuran No.222
+-3.43209	119.33961	38	School	SD Negeri 003 Polewali	Bahari Barat
+-3.43214	119.34513	53	Other places	Kedai Alfatih	Jalan olahraga
+-3.43216	119.34264	35	Shop	Toko Putri Sinar	Pasar baru polewali
+-3.43218	119.34142	32	Cafe	Any's Cafe	Jalan Pantai Bahari Polewali
+-3.43220	119.34653	27	Restaurant	Kedai Uzhumaki Aja	Polewali Mandar
+-3.43223	119.34291	1	Minimarket	MJ Cell	Jl. Kemakmuran
+-3.43223	119.38583	37	Other places	Buttu Kalumbia	Polewali Mandar
+-3.43224	119.34324	31	Shop	Toko Makmur	Jl. Kemakmuran No.234
+-3.43230	119.34286	34	Bank	Bank Rakyat Indonesia	Jalan Kemakmuran 228
+-3.43235	119.34572	26	Sport	MandarCamp	BTN Villa Mas (Belakang Kantor DPRD Polewali)
+-3.43235	119.34907	59	Other places	Tirza Photo Studio	Jl. Semangka Jl. Masjid Jami
+-3.43236	119.34322	24	Restaurant	Sop Saudara	Jl. Kemakmuran No.239
+-3.43243	119.35111	33	Other places	Skb Polman	Jln Masjid Jami, Tanro
+-3.43244	119.34354	49	Beauty and barber	Salon Strawberry	Jl. Kemakmuran No.190
+-3.43247	119.34718	34	Shop	Toko 22 Teknik	Jalan Ahmad Yani 223
+-3.43248	119.34342	67	Other places	Metro Foto	Jl. Kemakmuran No.231
+-3.43249	119.34348	9	Restaurant	Warung Idola Polewali	Jl. Kemakmuran No.234
+-3.43258	119.34351	50	Other places	Hasby Bravo Hotel	Jalan Kemakmuran 143
+-3.43265	119.33953	19	Government office	Kantor Dinas Kelautan dan Perikanan	Jl. Bahari No.1
+-3.43266	119.34420	8	Sport	Toko istana sepeda	Jl. Kemakmuran No.170
+-3.43267	119.34673	27	Shop	Rabbani Polewali	Jalan Kemakmuran 221
+-3.43267	119.34673	35	School	SALUT Polewali	Jalan Kemakmuran 120
+-3.43273	119.34666	61	Other places	PT PLN ULP Polewali	Jl. A. Yani No.168
+-3.43274	119.34663	28	Bank	BTPN KCP Polewali	Jl. Poros Majene - Mamuju No.166-132
+-3.43298	119.35075	38	Hotel	Mery Losmen	Jalan Masjid Jami 4
+-3.43306	119.34692	6	Restaurant	Rumah Makan Pinrang	Jl. Poros Majene - Mamuju
+-3.43309	119.34714	14	Cafe	Pribumi Coffee	Jln ahmad yani
+-3.43311	119.34383	2	School	MTs DDI Polewali	Jl.Kemakmuran
+-3.43328	119.35014	33	Restaurant	Kue Rezky	Jl. Masjid Jami No.14
+-3.43329	119.34309	15	Shop	Pasar Baru	Jl. Andilatan Ratu
+-3.43331	119.34305	3	Shop	Arifana Daster	Jl. Bahari No.150
+-3.43341	119.34767	52	Other places	Megah Jaya	Jalan Jend. Ahmad Yani
+-3.43348	119.34974	7	Mosque	Masjid Jami Polewali	Tanro, Jalan Masjid Jami 22
+-3.43358	119.34660	16	School	TK Idhata Polewali	Jl. Olah Raga
+-3.43361	119.34395	23	Mosque	Masjid Al-Muttaqin	Palessenna, Limboro Jl. Pangiu No.134
+-3.43365	119.34647	1	School	SMP Kartika Jaya XX-5	Jl. Olah Raga
+-3.43377	119.34816	26	Bank	Bank BTPN	Jalan Ahmad Yani 60
+-3.43379	119.34824	34	Hospital	RS Mifta	Jl. A. Yani No.100
+-3.43380	119.34833	5	Hospital	Miftah Medical Clinic	Jalan Jenderal Ahmad Yani 75
+-3.43390	119.34717	49	Other places	CikiShop	Polewali madar ,Sulbar dekat RS umum polewali
+-3.43391	119.34830	71	Other places	Darma Bakti Trading	JL. Ahmad Yani No.75
+-3.43393	119.34847	40	Other places	Digital Elektronik Servis	Polewali Mandar
+-3.43397	119.34815	7	Restaurant	Chicken Day	Jl. A. Yani, Mammi, Binuang, Jl. Poros Majene - Mamuju No.11
+-3.43404	119.34523	30	Cafe	Warkop Zolata	Lorong Vulle
+-3.43405	119.34844	9	Hotel	Harapan Jaya Wisma	JL Jend A Yani 91311 No.70
+-3.43405	119.34963	31	Hospital	SMK Surya Husada Polewali	Jalan Olahraga 4
+-3.43407	119.34846	46	Shop	Rumah Kado	Polewali Mandar
+-3.43407	119.34968	39	Beauty and barber	Salon lizha	Jalan Masjid Jami 8
+-3.43412	119.34864	11	Church	Gereja Jemaat Sion Polewali	Jl. A. Yani No.116
+-3.43419	119.34637	31	Beauty and barber	Salon Nourma	Jalan Kemakmuran 108
+-3.43426	119.34849	24	Hotel	Graha Melati Hotel	JL. Jenderal Ahmad Yani No.71
+-3.43429	119.34633	13	Government office	Kantor Lurah Wattang	Jl. Kemakmuran No.145
+-3.43429	119.35230	31	Other places	PT. Packaging House Farid	Jl. Durian Lorong 2
+-3.43431	119.34619	14	Government office	Kantor Kelurahan wattang	Jl. Kemakmuran No.64
+-3.43435	119.34886	8	Restaurant	Warung Madangkara	Jl. A. Yani
+-3.43437	119.34660	57	Other places	ADFA Printing	Jl. Kemakmuran No.102
+-3.43439	119.37617	40	Mosque	Mesjid Babul Irsyad	Jl. Lemo
+-3.43454	119.34924	20	Shop	Toko Tujuh Dua Jaya	Jalan Jend. Ahmad Yani
+-3.43479	119.35149	43	Shop	Kalkulus Polewali	polewali mandar
+-3.43488	119.34610	8	Beach	Pantai Bahari Polewali	Jalan Bahari
+-3.43497	119.34589	37	Cafe	Humble coffee shop	Jl. Bahari No.92
+-3.43501	119.35088	33	Other places	Makappa.Cloth	jl pipit Pekkabata Kec Polewali
+-3.43501	119.35088	49	Other places	MTs Negeri Luyo	Kecamatan Luyo
+-3.43508	119.34918	22	Hospital	Rumah Sakit TNI AD	Polewali Mandar
+-3.43510	119.34917	6	Hospital	Klinik Pratama Rawat Inap TNI AD Polewali	Jl. Ammana Pattola
+-3.43510	119.34985	4	School	SD Negeri Polewali 001	Jl. H. Andi Depu
+-3.43510	119.35054	1	Hotel	Hotel Ratih	polewali
+-3.43522	119.34883	6	Government office	Bapas Klas II Polewali	Jl. Ammana Pattola
+-3.43523	119.34994	44	Other places	Darul Adam	Jl. A. Yani No.72
+-3.43526	119.34850	4	Cafe	Dzafo	Jalan Olahraga
+-3.43534	119.35356	41	Other places	Jaldur Community	jalan durian
+-3.43540	119.34983	11	Government office	Kantor Kelurahan Polewali	Jl. Basiru No.1
+-3.43550	119.34958	66	Other places	Rumput Wistora	Jalan Basiru 5
+-3.43560	119.34764	0	Mosque	Masjid Abdullah bin Abbas Polewali	Jl. Kemakmuran
+-3.43560	119.34914	28	Sport	Lapangan Tennis Tammajarra	Jl. Olah Raga
+-3.43563	119.34879	9	Restaurant	Mie Pedas 99 Polewali	Jl. Ammana Pattola No.10
+-3.43566	119.34897	10	Cafe	Adhyaksa Coffe	Adhyaksa Coffe
+-3.43569	119.34892	21	Government office	RS Tentara Polewali	Jl. Ammana Pattola No.2
+-3.43577	119.34653	34	Cafe	Reza Cafe	Polewali Mandar
+-3.43577	119.34819	5	Restaurant	Alya Cakery and Dessert	Jl. Kemakmuran No.62
+-3.43577	119.35055	5	Shop	Terminal Cell	Jl. Kemakmuran No.16A
+-3.43578	119.35104	23	Shop	Terminal Lama	Polewali Mandar
+-3.43582	119.34863	44	Shop	Toko BALI Polewali	Jl. Ammana Pattola No.18
+-3.43584	119.34908	31	Other places	Puskesmas Massenga	Jl. Olah Raga
+-3.43590	119.34933	29	Other places	Kantor Pos Polewali	Jl. Basiru No.11
+-3.43594	119.35081	51	Travel	Galeri Wisata Alam Kona waterfall	Polewali Kel., Polewali, Polewali Mandar, Indonesia
+-3.43600	119.35072	16	Park	Taman Bambu Runcing	Mammi Binuang
+-3.43600	119.35072	2	Shop	Warung Buku Dialektika Polman	lingkungan Perumahan Telkom, Kelurahan Madatte
+-3.43600	119.35072	31	Other places	Mitra Cetak	Jl.Poros Polewali Majene Desa Patampanua Kec.Matakali Sulawe
+-3.43600	119.35072	47	Other places	Nnzz Laundry	jln. DG. Mangimpung (Belakang Kantor Kejaksaan Negeri Polewa
+-3.43600	119.35072	5	Shop	Asus Service Center Sulawesi Barat - Authorized	Jl. H. Andi Depu, Dekat Pegadaian Polewali, Lantora, Polew
+-3.43600	119.35072	9	Hotel	Hotel Sinar Mas	Jl. Ahmad Yani No 200 Polewali Prov Sulawesi Barat
+-3.43601	119.34757	52	Other places	PT. Celebes Multiplikasi Indonesia	Jalan Kemakmuran 28
+-3.43601	119.35416	33	School	SD Negeri 006 Polewali	Jl. Langsat TANRO No.29
+-3.43603	119.35231	2	School	SMP Negeri 2 Polewali Mandar	Jl. Durian No.7
+-3.43608	119.35211	33	Hotel	Penginapan Anugrahpertiwi	Polewali Mandar
+-3.43616	119.35153	40	Other places	Grapari Telkomsel Polewali Mandar	Polewali Mandar
+-3.43620	119.34711	29	Cafe	Any's Cafe	Jalan Pantai Bahari Polewali
+-3.43622	119.34861	16	Hospital	Rumah Sakit Tentara	Jalan A. Pattola 2
+-3.43630	119.35128	34	Restaurant	Rm. Hegar Manah	Jl. Durian No.64
+-3.43637	119.34715	32	Cafe	Cafe Ani Pantai Bahari	Jl. Bahari
+-3.43644	119.35063	57	Car and motorbike	Andri Auto Service	Polewali Mandar
+-3.43648	119.35155	33	Other places	SD Negeri 001 Polewali	Jalan Ahmad Yani 110
+-3.43651	119.35127	37	Shop	Debes Cell	Polewali Mandar
+-3.43654	119.35163	28	Beauty and barber	Lilianto Salon	Jl. Durian No.6
+-3.43669	119.34779	4	Restaurant	Cafe 7 Bakul	Jl. Ammana Pattola
+-3.43671	119.34917	11	Mosque	Mesjid Al-Munawwarah Polewali	Jalan Kemakmuran 42
+-3.43672	119.34782	37	Restaurant	Rm. Tujuh Bakul	Polewali Mandar
+-3.43673	119.34898	44	Shop	Toko SAHABAT	Jl. Kemakmuran No.49
+-3.43683	119.35233	1	Hotel	Lilianto Hotel Polewali	No. 54-G, Jl. Poros Majene - Mamuju
+-3.43684	119.35278	12	Restaurant	Albe Burger	Jl. Ahmad Yani lorong
+-3.43694	119.34824	62	Other places	Gudang BULOG Polewali	Polewali Mandar
+-3.43698	119.34837	34	Sport	Chandra Sport	Jl. Basiru No.63
+-3.43699	119.35188	16	Restaurant	Karamasang	Binuang
+-3.43708	119.34837	4	Shop	Asia Cell Polewali	Jalan Basiru 66
+-3.43717	119.35111	19	Mosque	Mesjid Al Fatah	Jl. Mangundang No.7
+-3.43719	119.34827	3	Restaurant	RM. Surya	Jl. Basiru No.65
+-3.43742	119.35317	16	Cafe	Nasi Goreng 5000	Jl. A. Yani Lorong Saoraja Galung
+-3.43756	119.35108	41	Other places	Digital Elektronik Servis	Polewali Mandar
+-3.43775	119.35284	28	Beauty and barber	Gastral Barbershop	Jl. A. Yani
+-3.43782	119.35290	8	Beach	Pantai Bahari Polewali	Jalan Bahari
+-3.43805	119.35061	48	Other places	Lion Parcel - Kemakmuran Polewali	Sudut Lapangan Gaspol, Jl. Kemakmuran
+-3.43810	119.34898	-21	Indomaret	Indomaret	Lantora Polewali
+-3.43843	119.35119	54	Other places	Berkah Farm Hidroponik	Jl. Mangundang No.18
+-3.43871	119.34963	13	Beach	Taman Bahari Timur	Jl.Bahari Kelurahan Polewali
+-3.43892	119.35070	8	Sport	Lapangan Bola Gaspol	Polewali Mandar
+-3.43915	119.35413	22	Shop	Galaxy Game Polewali	Jl. Bahari
+-3.43946	119.35854	48	Other places	Pstren Nahdatul Ulum Sarampu	Bar
+-3.43987	119.35185	23	Mosque	Masjid Darul Falah	Polewali Mandar
+-3.44077	119.35408	28	Cafe	Terlaris Kopi Bubuk Enak, Call +62 851 7303 6126, Jual Kopi Bubuk Sula	Desa Tapango Barat, Kecamatan Tapango
+-3.44078	119.38771	50	Other places	Sekolah Rakyat UPTD SMK Rea Timur SPPN Polman	UPTD SMK Rea Timur/SPPN Polman
+-3.44079	119.35691	73	Other places	Dilfood	Jl.A. Yani, Tonyaman, Binuang Perumahan BTN Binuang
+-3.44089	119.37254	17	Restaurant	Lemo Tua Desa Kuajang	Lemo Tua Desa Kuajang
+-3.44100	119.35687	51	Other places	Binuang Alam Permai	Jl. Teuku Umar No.01
+-3.44104	119.35646	27	Car and motorbike	Dinda Toyota	Jalan Teuku Umar 3
+-3.44104	119.35646	54	Other places	Hadjikalla Toyota Sulbar	Jalan Teuku Umar 3
+-3.44104	119.35646	73	Other places	ALIF KALLA toyota polman	Jalan Teuku Umar 3
+-3.44105	119.35632	28	Car and motorbike	Olylife Sulbar Call 081243034545	JL. Teuku Umar, No. 03, Kec. Binuang, Kuajang, Polewali, Kab
+-3.44110	119.35645	24	Car and motorbike	Dealer Mobil Toyota	JL. Teuku Umar, No. 03. Kec. Binuang
+-3.44113	119.35647	36	Car and motorbike	Hadji Kalla. PT	Jl. Poros Majene - Mamuju No.82
+-3.44118	119.35674	32	Car and motorbike	Yamaha Sumber Baru Motor II	Sarampu
+-3.44121	119.38766	29	School	SMK-PP Negeri Rea Timur	Rea Binuang
+-3.44246	119.35876	29	Other places	Kutus Kutus Polman	Jalan Teuku Umar 41
+-3.44251	119.35828	51	Other places	afcsop100sulbar	AFCSop 100+Sulbar
+-3.44266	119.35863	5	Shop	Karangan Bunga Polewali Mandar Hp 081343677247	Jalan Teuku Umar 36
+-3.44266	119.35898	28	Restaurant	mGanik Sulbar Wa 08114250847	Jalan Teuku Umar 41
+-3.44267	119.35936	11	Car and motorbike	Toyota Kalla Polewali Mandarr	Jalan Teuku Umar 3
+-3.44268	119.35877	15	Shop	Zahra Florist	Jalan Teuku Umar 41
+-3.44286	119.37108	23	Mosque	Masjid Jami' Nurul Hidayah	Polewali Mandar
+-3.44321	119.39423	53	Other places	Mokhaa Travel	Jl. Poros Pinrang - Polman
+-3.44444	119.39985	3	Restaurant	Pondok buah saleko	Jl. Poros rea timur desa
+-3.44461	119.36068	73	Other places	ALIF KALLA toyota polman	Jalan Teuku Umar 3
+-3.44461	119.36138	56	Other places	Sanjaya Print	Jl. Poros Majene - Mamuju No.82
+-3.44461	119.38574	19	Car and motorbike	Mas Taqim Kalla Toyota	Jalan Teuku Umar 3
+-3.44462	119.36146	34	Other places	Teknisi Polman	Jl. a. pasindringi No.04
+-3.44465	119.38827	1	Health	Kutus Kutus Polman Shafwan Store	Jl. Poros Majene - Mamuju
+-3.44467	119.38701	53	Other places	REA BARAT	Rea barat
+-3.44538	119.36394	45	Other places	Jual Jamur Tiram Polewali Mandar, Call 085341663548	jl. teuku umar desa kuajang
+-3.44540	119.36433	-12	Gas station	SPBU Sarampu	Kuajang Binuang
+-3.44550	119.38996	27	Other places	Polman Waterboom	Polewali Mandar
+-3.44561	119.38007	24	Park	Taman Makam Pahlawan	Polewali
+-3.44574	119.36058	30	Hospital	Puskesmas Pembantu Kampung Nelayan	Tonyaman Binuang
+-3.44611	119.36060	46	Other places	SDN 054 Rappoang	Jalan Desa Binuang 12
+-3.44620	119.36637	8	Hospital	Puskesmas Polewali	Kuajang Binuang
+-3.44698	119.36841	29	Other places	Jamur Polman	jl. teuku umar dusun lemo tua, Desa kuajang, kecamatan Binua
+-3.44749	119.37142	43	Other places	SMP Negeri Binuang	Jl Teukku Umar
+-3.44753	119.37693	13	Travel	Terminal Tipe- A Tipalayo Polman	Jalan Poros Teuku Umar , Binuang
+-3.44938	119.36337	16	Restaurant	Lemo Tua Desa Kuajang	Lemo Tua Desa Kuajang
+-3.45232	119.36972	27	School	Ma Al Maarif Qasimiyah Tonyaman	Polewali Mandar
+-3.45626	119.39313	53	Travel	Water Bike In Bajoe	Bajoe Rea Binuang
+-3.46033	119.37054	53	Other places	Desa Tonyaman	Desa Tonyaman
+-3.46833	119.37332	39	Other places	Selat Belangbelang	

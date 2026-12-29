@@ -1,0 +1,476 @@
+-7.10001	110.91334	7	Cafe	OK Cafe Karaoke	Jl. Diponegoro No.1
+-7.10003	110.91441	33	Cafe	Lesehan cofe mas Billy	Unnamed Road
+-7.10009	110.90607	24	Cafe	mahyracoffee	Jl. Kepodang II, Simpang Selatan, Danyang, Kec. Purwodadi, K
+-7.10024	110.91063	29	School	SD Negeri 16 Purwodadi	Jl. MH. Thamrin No.5
+-7.10026	110.90880	10	Restaurant	wj.waroengjakarta	WJ.waroengjakarta (RAMONA HOUSE) Jl. Mangga Raya, RT.03/RW.0
+-7.10031	110.91300	28	Cafe	Okey Cafe and Karaoke	Jl. Diponegoro
+-7.10032	110.90654	21	Cafe	Mahyra Coffee and Food	Jl. Kepodang II No.2
+-7.10032	110.91823	45	Other places	Pesona Kahuripan	Jl. Kyai Busro Kuripan
+-7.10033	110.91281	24	Restaurant	Ayam Goreng Lombok Ijo Cafe & Resto	Grobogan
+-7.10059	110.91839	1	Cafe	Lovina Caffee and Eatery	Jl. Tentara Pelajar No.36
+-7.10060	110.91272	34	School	Komunitas SMK Kabupaten Grobogan	Jalan Diponegoro 23
+-7.10060	110.91272	4	School	SMPN 2 purwodadi	Jalan Diponegoro 28
+-7.10062	110.91305	14	Restaurant	Sate Ayam Asli Madura Bu Siti	Jl. Diponegoro
+-7.10062	110.91308	21	Bank	BPR Semeru	Grobogan
+-7.10064	110.91109	39	Other places	Stadion krida bakti	Jl.Thamrin
+-7.10078	110.91293	47	Beauty and barber	Nandy Barbershop	Grobogan
+-7.10082	110.91115	43	Other places	Krida Bhakti Stadium	Jl. MH. Thamrin
+-7.10088	110.90993	2	Government office	Pengadilan Agama Purwodadi	Jl. MH. Thamrin No.9
+-7.10092	110.91297	62	Car and motorbike	Max-steam carwash	Jl. Diponegoro No.17
+-7.10096	110.90975	47	Other places	Kantor KPPN Purwodadi	Jalan M H Thamrin 16
+-7.10106	110.91527	7	Shop	Hendra Cloth Store	Perumahan Mekarsari, RT.3/RW.4
+-7.10113	110.95170	39	Other places	Ngrebo Kedungrejo	Grobogan
+-7.10114	110.91239	9	Restaurant	Sea food tenda rahayu depan SD XII	Jalan gajah mada
+-7.10115	110.90887	70	Other places	Welcome Ink Tattoo	Sambak RT06 RW05 NO5A
+-7.10122	110.90521	31	Other places	Griya sambak residence	Sambak
+-7.10126	110.90476	31	Shop	UD Azis Mebel Purwodadi	Area Sawah
+-7.10132	110.90865	3	Car and motorbike	Mbahe Aki	SAMBAK RT.06/RW.5
+-7.10168	110.91289	17	Government office	ROHIS RUHAMA SMK N 1 Purwodadi	Jalan Pangeran Diponegoro 24
+-7.10175	110.90921	52	Other places	Kantor Notaris dan PPAT Mulyono	Jl. MH. Thamrin No.23
+-7.10177	110.91257	25	Restaurant	Babalu Cafe	Jalan Gajah Mada Tugu Adipura, ADIPURA PURWODADI, Purwodadi
+-7.10179	110.90919	73	Beauty and barber	Victoria Lash Lift and Eyelash Extension	Jl. MH. Thamrin, RT.006/rw005
+-7.10196	110.91288	3	School	MAN 1 Grobogan	Jl. Diponegoro No.22
+-7.10199	110.91255	44	Shop	SLR aksesoris paling murah	Jl. Diponegoro
+-7.10204	110.90720	40	Other places	Ilham Bordir Komputer	Jl. Gn. Merapi Gg. III
+-7.10204	110.91251	33	Bank	KSP Bhina Raharja	Jl. Pangeran Diponegoro No.31
+-7.10214	110.91826	67	Other places	Maklorhehe	Jalan Tentara Pelajar 51
+-7.10216	110.91467	46	Shop	Faditsa Toko Sayur Modern	Jl. Mekarsari Raya No.18
+-7.10221	110.91309	30	Other places	MAN purwodadi	Jalan Diponegoro 22
+-7.10232	110.91283	6	Mosque	Masjid Ki Abdur Rahman MAN Purwodadi	Jl. Diponegoro No.22
+-7.10233	110.90830	5	Mosque	Masjid Jami Mubarok	Jl. MH. Thamrin No.III
+-7.10244	110.91742	4	Cafe	Cerita Senja Purwodadi	Jl. Mekarsari
+-7.10246	110.90833	44	Sport	Area Parfum Sambak Purwodadi	Jl. MH. Thamrin, Sambak, Danyang
+-7.10258	110.90569	46	Restaurant	Yasmin Bakery	Jalan Kepodang II 2
+-7.10261	110.91714	41	Other places	Sd Negeri 1 Menduran	Grobogan
+-7.10281	110.90974	57	Other places	Valencia Music Gallery	Jl. Bogasari 1 No.44
+-7.10283	110.91392	29	Other places	Ponpes Darun Najah MAN 1 Grobogan	Jl. Diponegoro No.22
+-7.10283	110.91831	26	Other places	Lazis Jateng Grobogan	Jl. Tentara Pelajar No.212
+-7.10313	110.91238	26	Other places	Gbi Purwodadi	Jalan Purwodadi Pati 42
+-7.10329	110.91238	55	Other places	SMP Negeri 2 Purwodadi	Jalan Diponegoro 45
+-7.10329	110.91288	1	School	SMK Negeri 1 Purwodadi	Jl. Pangeran Diponegoro No.24
+-7.10329	110.91814	25	Restaurant	Pizza hut Matahari Plaza simpang lima semarang	Grobogan
+-7.10330	110.91243	11	Shop	D'Zenza Store	Jl. Diponegoro No.45
+-7.10342	110.91308	48	Other places	BKK SMKN 1 Purwodadi	Jl. Pangeran Diponegoro No.24
+-7.10347	110.90898	35	Beauty and barber	Salon Rose	Jl. MH. Thamrin Jl. Bogasari 3 No.1
+-7.10351	110.90875	40	Restaurant	Bandeng Jawara	Jl. MH. Thamrin Selatan Stadion Krida Bakti No.34
+-7.10357	110.90801	33	Car and motorbike	ALHA Berkah Motor	Jl. MH. Thamrin No.5
+-7.10368	110.91084	7	Clinic	Dokter Gigi Purwodadi drg. Rahayu	Jalan MH Thamrin
+-7.10371	110.91186	46	Other places	OCS Loket PPOB	Jl. Bogasari 1 No.10
+-7.10382	110.91396	46	Other places	SMK Pancasila	Jl. Pangeran Diponegoro
+-7.10384	110.91153	24	Shop	Budi Mixed Farming	Jalan Purwodadi Pati 42
+-7.10387	110.91797	34	Other places	Q-AUTO	Jl. Tentara Pelajar
+-7.10389	110.99416	41	Other places	Kali Peganjing	
+-7.10402	110.91265	30	School	SMP Negeri 2 Purwodadi	Jl. Pangeran Diponegoro No.26
+-7.10404	110.96770	14	Shop	DEKAT, WA 0813-1858-5085 Perusahaan Spektrofotometer Melayani Grobogan	Grobogan
+-7.10442	110.90829	4	Restaurant	Es Potong Tempo Doeloe	Jl. MH. Thamrin
+-7.10463	110.98118	44	Shop	DPJ Prabot	Gendol Nglobar Rt/Rw 02/08
+-7.10498	110.91982	18	Hotel	Perum Ganesha Regency	Grobogan
+-7.10520	110.91300	3	Government office	Dinas Pertanian	Jalan P. Diponegoro 20
+-7.10548	110.96034	36	Hotel	Selo kromo nglobar,kec.purwodadi	Grobogan
+-7.10551	110.91267	47	Car and motorbike	Yudha Motor	Jalan P Diponegoro 109
+-7.10553	110.91193	30	Car and motorbike	Enggarira Yamaha Mataram Sakti Danyang	Jalan Pangeran Diponegoro 96
+-7.10559	110.99829	31	Government office	Makom Nyai Ageng kare	Grobogan
+-7.10563	110.92052	33	Car and motorbike	Bengkel Mobil Indra	Jalan Desa Bakalan 1
+-7.10570	110.95919	38	Other places	Kholil	undaan Kidul
+-7.10600	110.90817	1	School	SMK Negeri 2 Purwodadi	Jl. MH. Thamrin No.50
+-7.10601	110.91805	45	Other places	Tommy Karya Mandiri	Dusun Krajan 1
+-7.10609	110.91273	42	Shop	Tata Yamaha	Jalan Pangeran Diponegoro 96
+-7.10655	110.91425	57	Other places	Grand Safira Purwodadi	Belakang dinas Pertanian
+-7.10662	110.91221	20	Car and motorbike	Suzuki danyang purwodadi	Grobogan
+-7.10672	110.90735	27	School	SLB YPLB Danyang	slb b, yplb di dekat
+-7.10675	110.90861	28	Restaurant	Warung Makan Noroyono	Jl. Gajah Mada
+-7.10688	110.90739	42	School	Prodi PAI STAI Grobogan	Jl. Kapten Rusdiyat KM. 1 RT 01 RW 04 Ling. Kablukan, Danyan
+-7.10725	110.98386	31	Cafe	Pencol nglobar	Grobogan
+-7.10727	110.91206	29	Car and motorbike	Ahass Akmal Jaya Danyang	Jl. Diponegoro No.87
+-7.10730	110.90652	13	Shop	Axia Computer Purwoodadi	Purwodadi
+-7.10730	110.90652	34	School	Pondok Pesantren Nurul Qur'an	Gading
+-7.10734	110.91226	65	Other places	KSP Merak	Jalan Raya Danyang
+-7.10758	110.91228	24	School	SMP Negeri 2 Purwodadi	Jalan Pangeran Diponegoro 34
+-7.10773	110.91169	20	School	SMA Pancasila Purwodadi	Jl. Pangeran Diponegoro Lukitosari II
+-7.10774	110.91194	56	Car and motorbike	Alam Sakti Motor	Jl. Diponegoro No.93, RT.03/RW.01
+-7.10775	110.91379	26	Other places	SD Islam Integral Luqman Al Hakim	Jl. Pangeran Diponegoro Gg. Keling 2
+-7.10776	110.91382	24	School	TK Islam Integral Yaa Bunayya Purwodadi	Unnamed Road
+-7.10790	110.90919	70	Other places	Goodwear Custom Sablon	Jalan Kapten Tendean 9
+-7.10793	110.91223	14	Restaurant	Tahu Bakso dan Pangsit Bakso Dian	Jalan Diponegoro 40, RT.01/RW.02
+-7.10793	110.92457	51	Other places	Perum Asabri Dsn Tempel Ds Ngraji Purwodadi	Grobogan
+-7.10794	110.91219	43	Other places	Sukorjo Kidul Pom	JALAN SOLO- PURWODADI
+-7.10824	110.91218	11	Indomaret	Indomaret Diponegoro	Jl. Diponegoro No.44
+-7.10824	110.92237	9	Attraction	Oemah Keris Grobogan	Perum ,asabri blok a no 15
+-7.10844	110.91064	3	Restaurant	Nasi Jagung Bu Harsiti	Jl. Kapten rusdiyat, RT.06/RW.02
+-7.10855	110.91180	27	Restaurant	Sate Kambing dan Sapi Ora Nyono	Jalan Diponegoro, Danyang, Purwodadi
+-7.10882	110.91152	4	Shop	Toko Bthoro Danyang	Jl. Diponegoro No.105
+-7.10886	110.92572	16	Shop	Nadine Cell	Grobogan
+-7.10887	110.91317	29	Bank	PT. BPR. Sungkunandhana Cabang Purwodadi	Jalan Harjuna 1
+-7.10891	110.91208	21	Government office	Makam Keling	Keling, Jalan Gajah Mada 18
+-7.10896	110.99997	45	Shop	Dewa Mebel	Banjardowo Pulokulon Grobogan Purwodadi
+-7.10901	110.91185	14	Shop	Manunggal mebel	Jalan Raya Danyang 29
+-7.10901	110.91185	47	Other places	jhonkenedy703703	Jl kapten RUSDIYAT RT 06 RW01 danyang Purwodadi Grobogan
+-7.10906	110.91280	46	Other places	Kantor Samsat Grobogan	JL. Diponegoro, Purwodadi
+-7.10935	110.91177	58	Car and motorbike	Bengkel Mobil Yanto Ndul	Jl. Diponegoro No.115
+-7.10952	110.91198	41	Other places	Sd Negeri 1 Menduran	Grobogan
+-7.11040	110.91171	10	Shop	SB Store Purwodadi	Jl. Diponegoro No.137
+-7.11060	110.99986	2	School	SMA Negeri 1 Pulokulon Grobogan	Jl. Ki Ageng Selo No.- Sembungharjo, Pulokulon Grobogan 5818
+-7.11060	110.99986	52	Other places	KUBAH Masjid Modern	Ds.jambean RT 0.3 RW 11.sembung harjo.pulokulon.grobogan 082
+-7.11060	110.99986	53	Other places	Cuap rizky saka parfume gatak pulokulon	jalan gatak-ki ageng selo
+-7.11077	110.91162	29	Shop	Toko Sumber Air	Grobogan
+-7.11090	110.90831	5	School	SD Negeri 2 Danyang	Grobogan
+-7.11094	110.90582	5	Shop	SADEYAN	Jl. MH. Thamrin No.Km 1,5
+-7.11098	110.91164	14	Car and motorbike	Planet Ban Jalan Diponegoro Danyang	Jl. Diponegoro No 147 Rt 003 Rw 003,Kec Purwodadi, Jateng
+-7.11100	110.90085	53	Other places	Warung.Tani.Purwodadi	Jalan Raya Danyang 38
+-7.11108	110.91199	35	Restaurant	Depot Es Kolak	Jl. Solo - Purwodadi No.78
+-7.11132	110.90591	57	Other places	Iluxia Photo	Jl. Kapten Rusidyat Danyang
+-7.11132	110.91365	11	Restaurant	Seblak radhita 2 Danyang	Jalan Diponegoro 56
+-7.11136	110.90132	54	Other places	BEM STAI Grobogan	Danyang Kec.Purwodadi Kab.Grobogan
+-7.11138	110.91354	24	Government office	Makam Kalongan	Grobogan
+-7.11139	110.91103	22	Restaurant	nagihan.foodpurwodadi_	GBI Purwodadi, Jalan Pangeran Diponegoro 59
+-7.11142	110.90800	4	Mosque	Masjid Jami' Babul Jannah	Jl. Kapten Rusdiyat
+-7.11144	110.90133	8	School	STAIG - STAI Grobogan	Jln. Kapten Rusdiyat No.II Kel. Danyang, Kec. Purwodadi, Kab
+-7.11145	110.90469	37	Restaurant	jamu jambu alas	Grobogan
+-7.11154	110.90722	5	Cafe	Heritage Coffee	Jalan Kapten Rusdiyat Kelurahan, RT.06/RW.01
+-7.11157	110.91642	26	Restaurant	Bakso Terbit Mantep	Jl. Brigjend Suprapto
+-7.11158	110.91096	14	Shop	Ulaa Project	Jln. Kapten. Rusdiyat selatan Rt.02/Rw.02
+-7.11168	110.90776	6	Beauty and barber	ULAA Parfum	Masjid Babul Jannah, Jln. Kapten. Rusdiyat Selatan, RT.06/RW
+-7.11184	110.90898	60	Other places	Ppakn Korwil Purwodadi	Danyang
+-7.11192	110.91116	14	Car and motorbike	Obenk Motor	Jl.kapten rusdiat
+-7.11199	110.90508	15	Sport	Lapangan Danyang Purwodadi	Grobogan
+-7.11200	110.91207	58	Travel	Haidar Tours	Grobogan
+-7.11207	110.91418	7	Shop	Toko El Jaya Danyang	Jl. Danyang - Kuwu
+-7.11210	110.91281	2	Beauty and barber	Chizie Shop Purwodadi	Jl. Danyang - Kuwu
+-7.11211	110.90793	21	Shop	Bs Shop Fery Riansa	Jl. Pemuda
+-7.11212	110.91171	10	Restaurant	Uri Chikin	Selatan Lampu Merah, Jl. Diponegoro No.84
+-7.11215	110.91611	26	Government office	Kantor Desa Kalongan	Grobogan
+-7.11220	110.91534	57	Beauty and barber	Elephant Barbershop	Grobogan
+-7.11225	110.91367	28	Car and motorbike	Bengkel dan Karoseri Karya Manunggal	Jl. Brigjen Sudiarto No.38
+-7.11225	110.91387	4	Shop	TB Adji Soko	Jl. Danyang - Kuwu No.44
+-7.11231	110.91502	-18	Alfamart	Alfamart Kalongan	Jl. Danyang - Kuwu No.17
+-7.11241	110.91143	60	Other places	YLBH Sultan Ageng	Jl. Diponegoro No.171
+-7.11242	110.91795	9	Shop	Fuji San Elektronik & Furniture	
+-7.11243	110.93571	20	School	SDN 5 Ngraji	Grobogan
+-7.11255	110.91871	25	Cafe	Leker Krenyes	Jl. Danyang - Kuwu
+-7.11256	110.91142	-23	Indomaret	Indomaret Diponegoro	Jln . Diponegoro Rt 8 Rw 2, Purwodadi
+-7.11257	110.91581	31	Mosque	Masjid Jami Baitul Muminin Kalongan	Grobogan
+-7.11260	110.91138	67	ATM	ATM BNI Indomart Dayang	Jl. Diponegoro No.85
+-7.11260	110.91821	70	Other places	Amaya Cluster Danyang	Jl. Raya Danyang-Purwodadi
+-7.11270	110.91142	57	Other places	Pt. Harum Ossamac	Jl. Diponegoro No.172
+-7.11278	110.92104	6	Shop	TK Ananda Elektronik and Furniture	Jl. Brigjend Sudiarto No.89, RT.02/RW.01
+-7.11281	110.91628	16	Shop	CCTV dan Komputer Kasir, TERAS TECHNOLOGY	RT05, RW.01
+-7.11282	110.91628	39	Other places	TERAS MIRAI TECHNOLOGY || DIGITAL SECURITY SYSTEM	Jln Danyang-Kuwu RT05/01 Kelurahan Kalongan,Kecamatan Purwod
+-7.11282	110.91981	39	Car and motorbike	Agung Motor Service	Jalan Danyang - Kuwu
+-7.11284	110.91795	18	Hotel	Kalongan,Danyang PWD	Grobogan
+-7.11294	110.91573	24	Shop	Petani azolla	Kab.Grobogan
+-7.11294	110.91573	27	Shop	Tb. Putra Karya Besi	Grobogan
+-7.11294	110.91573	29	Other places	Madin Miftahul Ulum Grogol	Dusun Grogol Nambuhan
+-7.11299	110.91867	70	Beauty and barber	Elsya Beauty	Grobogan
+-7.11300	110.92389	15	Restaurant	Dukuh Tempel, Ngraji, Purwodadi	Grobogan
+-7.11312	110.92475	30	Other places	Klinik Pratama Darus Salam Medika	Jl. Danyang - Kuwu No.KM 1
+-7.11320	110.92413	31	Beauty and barber	Yuni Salon dan Spa	Jl. Danyang - Kuwu
+-7.11327	110.92469	7	Minimarket	Alfira Cell dan Fotocopy	Jl. Danyang - Kuwu
+-7.11341	110.90475	6	School	SMP IT Pelita	Jl. Ponpes Pelita No.1
+-7.11350	110.90779	39	Hospital	Ahli Gigi Pak Toriman	Grobogan
+-7.11356	110.91154	4	Car and motorbike	Sinar maju motor	Jalan Solo - Purwodadi.191, RW No.RT.03
+-7.11378	110.91267	42	Other places	Perempatan PUK purwodadi	Grobogan
+-7.11388	110.94938	22	Mosque	Masjid Baitus Solihin	Grobogan
+-7.11397	110.93220	21	Shop	Fuji San Elektronik Furniture	Ngraji
+-7.11412	110.97379	56	Other places	Stel Velg Pak Slem	Purwodadi
+-7.11414	110.93494	4	Shop	Agung Putra Elektronik	Jl. Danyang - Kuwu
+-7.11422	110.91151	9	Car and motorbike	Yamaha Mataram Sakti	Jl. Diponegoro No.96
+-7.11425	110.93583	2	Minimarket	Lautan Cell	Jl. Danyang - Kuwu
+-7.11442	110.91151	36	Restaurant	Warung Makan Tombo Ati Bu Parjiyem	Grobogan
+-7.11477	110.94012	19	Restaurant	Bakso dan Mie Ayam Pak Tompel	Jalan Raya Danyang
+-7.11478	110.98663	50	Travel	Wisanggeni trans	Unnamed Road
+-7.11515	110.94675	13	School	Smp n 4 pwdd	kandangan
+-7.11538	110.91109	32	Shop	Van's Cell	P Jl. Diponegoro No.191
+-7.11538	110.92236	72	Other places	Dewata ANC	Perumahan Permata Hijau No.Blok 5G, RT.010/RW.001
+-7.11545	110.94666	34	Travel	Desa Ngraji - Kec. Purwodadi	Jalan Raya Danyang KM/7
+-7.11545	110.94666	69	Other places	Info Lomba Plus	Jln. Raya Danyang - Genuksuran KM 03 Dsn. Tumenggungan RT. 0
+-7.11569	110.91100	35	Bank	Bank BRI UNIT Danyang	Grobogan
+-7.11588	110.91145	26	School	Les Baca Ahe Cita Kita	Jalan Desa Depok 11
+-7.11623	110.95580	52	Other places	BB Comp	Jalan Jolotundo 9
+-7.11631	110.91119	8	Restaurant	RM. Putra Ora Ngiro	Jl. Diponegoro
+-7.11652	110.90423	9	Shop	Liandiva Computer Sukorejo	Dusun Sukoharjo, RT.01/RW.04
+-7.11697	110.97173	14	Restaurant	Restoran	Nambuhan
+-7.11699	110.91084	35	Beauty and barber	Milen Skin Aesthetic	Jl. Solo - Purwodadi Ruko Kuning A, RT.05/RW.04
+-7.11722	110.91227	30	Other places	Griya Sehat Mubarok	perum semesta mulia no A2,nglarik,Kalongan, Purwodadi, Grobo
+-7.11725	110.92735	34	Travel	Desa Ngraji - Kec. Purwodadi	Jalan Raya Danyang Km.1
+-7.11729	110.91241	30	Other places	Griya Sehat Mubarok	perum semesta mulia no A2,nglarik,Kalongan, Purwodadi, Grobo
+-7.11736	110.97330	23	Cafe	Warung Dhuwur Corner Coffee	Pujapura
+-7.11746	110.96665	13	Government office	Kantor Desa Nambuhan	Jalan Raya Nambuhan
+-7.11746	110.96968	8	Hospital	Puskesmas Purwodadi	Jl. Danyang - Kuwu No.Km. 11
+-7.11753	110.99868	5	School	SMAN 1 Pulokulon	Jl. Ki Ageng Selo
+-7.11757	110.96730	28	Government office	Balai Desa Nambuhan	Jl. Danyang - Kuwu
+-7.11760	110.97012	22	School	MTS Nambuhan	Jalan Raya Nambuhan
+-7.11772	110.90777	4	Shop	Faster Limited Store	Jl. Siswa No.39
+-7.11774	110.93640	35	Mosque	Musholla As Suchaimy	Ngablak RT.07 / RW.03, Ngraji, Purwodadi
+-7.11775	110.97122	14	Restaurant	Pasar Nambuhan	Grobogan
+-7.11780	110.96708	37	Other places	Bengkel Las Jaya Abadi	Nambuhan.Rt03/01
+-7.11786	110.90826	29	Other places	SD negeri 3 purwodadi	JLn.siswa miharja
+-7.11796	110.97200	8	School	SDN Nambuhan	Jl. A. Yani No.126
+-7.11805	110.97272	20	Shop	Sunwish Cell	Jl. Danyang - Kuwu
+-7.11826	110.97614	24	Government office	Kecamatan BRATI, KAB. Grobogan	Jl. Raya Purwodadi-Kudus
+-7.11828	110.97542	61	Other places	Toko Sepeda Pak Slem MAAF/stel velg pak slem	Grobogan
+-7.11830	110.91080	32	Restaurant	Soto Bening	Grobogan
+-7.11835	110.97784	22	Minimarket	Toko Dinda Putri	8f8d812e855d741
+-7.11836	110.90964	6	School	SDN 2 Krangganharjo	Jl. Siswa No.39
+-7.11837	110.92796	27	Shop	Fuji San Elektronik	Grobogan
+-7.11856	110.99883	26	Other places	Saka Parfume	Grobogan
+-7.11862	110.91076	17	Shop	Rinda Cell	Jl. Siswa
+-7.11862	110.91076	66	Other places	LpksLodestar	LPKS LODESTAR
+-7.11872	110.91095	59	Car and motorbike	Bengkel Mobil Surya Dharma Motor	Jalan Raya Purwodadi - Solo
+-7.11874	110.92923	29	Mosque	Masjid Baitut Taqwa	Grobogan
+-7.11899	110.91118	5	Restaurant	RM sukarasa purwodadi	Jl. Raya Purwodadi - Solo KM 3
+-7.11908	110.91138	14	Restaurant	Taman Wisata Kuliner Suka Rasa Resto	Jl. Raya Purwodadi - Solo KM 3
+-7.11948	110.91078	24	Restaurant	Rumah makan padang	Jl. Solo - Purwodadi No.191
+-7.11950	110.91077	10	Cafe	Angkringan pak eko	Jl. Solo - Purwodadi No.191
+-7.11955	110.99831	31	Cafe	Getuk blondo Dan Es dawet Adek Nahda	Grobogan
+-7.11984	110.99476	57	Other places	CV Sujinah Produsen Bibit Kedelai	Jl. Danyang - Kuwu Dusun No.KM9
+-7.12026	110.99577	8	Shop	Griya Hijab Mariya	Jl. Danyang - Kuwu
+-7.12027	110.99657	25	Restaurant	Es Teler Bontot Siomay	Jl. Danyang - Kuwu
+-7.12033	110.99670	43	Other places	Ngampel,Ds Panunggalan Grobogan	ngampel,panunggalan
+-7.12038	110.99772	29	Other places	Radjateh Nusantara Gatak	Jl. Danyang - Kuwu
+-7.12039	110.99693	23	Shop	Nirwana elektronik 2	jl danyang-kuwu sembungharjo
+-7.12039	110.99786	11	Shop	Toko Sony Dan Baby Shop	Jl. Danyang - Kuwu
+-7.12039	110.99786	13	Shop	Toko Sony Gatak	Gatak Rt 2/Rw 12, sembungharjo Pulokulon
+-7.12047	110.91610	27	Other places	Pondok Mbodo	jln tombo ati
+-7.12049	110.99666	9	Shop	Udin Busana Collection	Jl. Danyang - Kuwu,Pulokulon,Grobogan
+-7.12056	110.99758	17	Hospital	Puskesmas Pulokulon II	Jl. Danyang - Kuwu No.1357
+-7.12056	110.99926	35	Other places	Risma Shiatsu	JLN PURWODADI-KUWU
+-7.12059	110.99705	17	Restaurant	Hk Bakaran & mie ayam bakso	barat puskesmas2 gatak pulokulon grobogan
+-7.12063	110.99733	47	Shop	Konveksi Laksita	Jalan Danyang - Kuwu, Gatak, Rt.003/ 012 Sembungharjo. Sampi
+-7.12072	110.99850	48	School	TK DW Sembungharjo IV	Dusun Sembung Rt 03 Rw 03 Desa Sembungharjo
+-7.12074	110.91051	25	Pharmacy	Apotek Sukowaras	Jl. Solo - Purwodadi
+-7.12079	110.99992	44	Other places	ASA Photo Studio	Jl. Danyang - Kuwu No. 1358, Lodran, Karangharjo, Kec. Pulok
+-7.12081	110.91701	15	Park	Taman Suwuk Nusantara	Grobogan
+-7.12082	110.99802	5	Restaurant	Ayam Geprek and Cafe Koplak Pedasnya	Jl. Legundi
+-7.12085	110.99806	7	Restaurant	Rumah Hobbit Purwodadi	Jl. Legundi
+-7.12097	110.91044	-16	Alfamart	Alfamart	Jalan Diponegoro Sukoharjo Krangganharjo Kec. Toroh
+-7.12098	110.91047	30	Shop	Queen Cellular	Jl. Solo No.Km. 04
+-7.12101	110.91066	3	Shop	Toko Alkendi	Depan Alfamart Krangganharjo
+-7.12103	110.91050	31	Other places	Pengajar PPKN	Jalan Raya Solo 1
+-7.12129	110.91065	34	Restaurant	Sale Pisang Goreng Aroma Rasa	Sale pisang goreng aroma rasa Sukoharjo, RT.07/RW.05
+-7.12142	110.99361	29	Other places	Yayasan Safinatun Najah	Legundi 01/05
+-7.12167	110.90954	14	Restaurant	Angkringan Pak Jack	Jalan Toroh 5
+-7.12192	110.91399	34	Other places	Tellow Gang Basecamp	Dsn. Sendangsari 02/07 Ds
+-7.12194	110.91402	2	Cafe	Warung Kopi Dusun	Dusun Sendangsari Desa
+-7.12198	110.91411	69	Other places	Pusat Bata merah & Genteng press Berkualiats	dusun sarip
+-7.12205	110.91469	48	Other places	Sendangsari mbodo tambirejo	Grobogan
+-7.12241	110.93628	35	Restaurant	Dapur Muluverie	Jl. Jend S. Parman, RT.01/RW.03
+-7.12243	110.91049	33	Restaurant	Seafood Nikmat Rasa Pak Hendro	Jl. Solo - Purwodadi
+-7.12282	110.95438	28	Restaurant	Bakso & Mie Ayam Mas Liem	Jl. Jolotundo
+-7.12309	110.91016	6	Mosque	Masjid Baitus Solihin	Jalan Raya Solo
+-7.12373	110.91805	7	Restaurant	Toko Darmaji	Jl. Pemuda
+-7.12419	110.91567	33	Hotel	Perdana Residence Sendangsari	Jl. Pemuda
+-7.12505	110.92669	23	Mosque	Masjid Jami Nurul Falah	Grobogan
+-7.12518	110.90997	32	Restaurant	Bakso dan Mie Ayam Terbit Manteb	Jl. Solo - Purwodadi
+-7.12530	110.92200	29	School	SDN 4 Tambirejo	Kepoh Tambirejo
+-7.12540	110.90997	69	Other places	Pijat Refleksi Among Rogo	Jl. Solo - Purwodadi
+-7.12542	110.90993	11	Shop	34 SAM SA Sparepart (Bandar’e Oli Samping 2T)	jln.purwodadi-solo No.km5
+-7.12542	110.95618	38	Shop	Griya Rizky Loster	Wirosari
+-7.12544	110.91009	7	Restaurant	Rumah Makan Soybean Resto	Jalan Purwodadi-Solo Km 5 Kranggan Harjo Toroh, Grobogan
+-7.12546	110.95617	26	School	SMA N 1 Wirosari	Jalan Raya Blora
+-7.12671	110.92622	29	Cafe	Kepuh tambirejo	Grobogan
+-7.12702	110.90960	34	Hotel	Pangkalan Truck Purwodadi	Grobogan
+-7.12747	110.90900	30	Other places	Pengajar PPKN	Jalan Raya Solo 1
+-7.12750	110.90920	15	School	Senior High School 4 of Budi Utomo Purwodadi	Grobogan
+-7.12772	110.91555	64	Other places	Aqila Permak	RT.3/RW.12
+-7.12777	110.90938	39	Other places	Inti Karya Baja	Dsn. Sukoharjo, Krangganharjo, Kec. Toroh
+-7.12813	110.95480	6	School	SMA Negeri 1 Godong	Jalan Raya Manggarmas, Godong
+-7.12917	110.95912	17	Hospital	Dusun Geri Desa Kandangan, Purwodadi	Dusun Geri Desa Kandangan
+-7.12934	110.95521	15	Hospital	Dusun Geri Desa Kandangan, Purwodadi	Dusun Geri Desa Kandangan
+-7.12934	110.95521	35	Other places	Rumah Terapi Raga Sehat	Grobogan
+-7.12955	110.90873	19	Government office	Dinas Perhubungan Kabupaten Grobogan	Jl. Solo - Purwodadi No.151
+-7.12955	110.90873	26	Other places	Dishub Grobogan	Jalan Raya Solo 151
+-7.12969	110.90871	10	Government office	Kantor Dllajr Purwodadi Grobogan	Grobogan
+-7.12972	110.90929	32	Shop	Kreasi Yiyi	Jl. Raya Purwodadi - Solo Km. 5 Klumutan Rt. 6, RT.6/RW.12
+-7.13010	110.90880	18	Cafe	Angkringan Kliwier	Jl. Solo - Purwodadi No.61
+-7.13102	110.90842	8	Restaurant	Bakso and Mie Ayam Tip Top	Jl. Pemuda
+-7.13146	110.90829	18	Car and motorbike	Berkat Motor Purwodadi	Jln. Raya Purwodadi - Solo KM 5 Gendingan Purwodadi Grobogan
+-7.13269	110.97169	14	Shop	Alba Computer Purwodadi	Dsn. Clepat - Ds. Tunggak
+-7.13283	110.98987	70	Other places	PT Rambo Network Telekomunikasi Indonesia	Grobogan
+-7.13327	110.90694	42	Other places	Gudang Bulog 104 Purwodadi	Depok Purwodadi-solo Km5
+-7.13334	110.90711	42	Other places	Gudang Bulog 104 Purwodadi	Depok Purwodadi-solo Km5
+-7.13334	110.98650	44	Other places	Kang Malik pasarx.com	Purwodadi
+-7.13351	110.94431	37	Restaurant	Warung Mbah Kaper	Unnamed Road
+-7.13361	110.96110	41	Other places	Kali Jomblong	Grobogan
+-7.13369	110.98611	0	School	MTs WARU.com Purwodadi	Jl. Pasarx
+-7.13421	110.90790	28	Shop	Bandar Bibit	jl raya purwodadi solo km 5 gendingan depok toyoh
+-7.13493	110.90672	8	Restaurant	RM Sekar Abadi	Jl. Solo - Purwodadi No.61
+-7.13540	110.90666	2	Minimarket	PM Boutiqueee	ruko pertigaan, Jl. Solo - Purwodadi
+-7.13564	110.90754	22	Restaurant	Gorengan si bontot	Jl. Solo - Purwodadi No.61
+-7.13573	110.90639	30	Other places	Genteng Metal Pasir Kingroof	Jl. Solo - Purwodadi, Gendingan, Depok, Kec. Toroh, Kabupate
+-7.13577	110.90628	22	Shop	Distributor Genteng Metal Pasir, 0813-9086-8503	Jalan Gemolong Purwodadi No 102 Depok Utara, Depok Kecamatan
+-7.13585	110.90647	4	Sport	Platinum Gym Depok Toroh	Jl. Solo - Purwodadi
+-7.13613	110.91199	6	Sport	Elang Bilyard	Jl. Pemuda
+-7.13617	110.90620	11	Shop	PVC,Gypsum dan baja ringan termurah di purwodadi grobogan	jalan raya purwodadi - solo desa gendingan kec.toroh
+-7.13633	110.91225	39	Restaurant	Warung Makan Mbak Putri Gendingan	Dusun gendingan,Desa Depok RT.05/RW.11
+-7.13673	110.92629	47	Other places	Taman Desa Tambirejo	Desa Tambirejo
+-7.13697	110.90601	5	Restaurant	Sea Food Cak Agus	Jl. Gemolong Purwodadi No.102
+-7.13751	110.90588	27	Restaurant	Sate Ayam Madura Cak Asisi	Grobogan
+-7.13794	110.92516	29	Other places	Sanggeh	Sanggeh
+-7.13890	110.90517	19	School	SMP Negeri 2 Toroh	Jl. Solo - Purwodadi No.61
+-7.13895	110.90551	4	Government office	Balai Desa Depok	Jl. Solo - Purwodadi No.61
+-7.13919	110.90626	43	School	SMA Muhammadiyah Toroh	Dsn. Dongko
+-7.13921	110.95303	27	Government office	Pemakaman Singkil	Grobogan
+-7.14016	110.95164	17	Mosque	Masjid Nurul Huda Pejaren	Grobogan
+-7.14035	110.90361	62	Car and motorbike	Sella	Jl. Solo - Purwodadi KM.5
+-7.14059	110.90471	35	Pharmacy	Sumber Mulyo	Jl. Solo - Purwodadi KM.7
+-7.14062	110.90488	32	Other places	SMA Negeri 1 Toroh	Jalan Raya Solo, Depok Selatan, Depok, Purwodadigrobogan
+-7.14064	110.90490	48	Health	Praktek Dokter Gigi Daffa Dental Care	Jalan Raya Boloh-tunggak, Rt 5 Rw 4, Desa Boloh, Kecamatan T
+-7.14068	110.95044	37	Cafe	Wisma Rumi	Jl. Walet
+-7.14069	110.95003	61	Other places	Katering Tiga Putra	Grobogan
+-7.14094	110.95047	4	Shop	A.S Jaya Petshop and Poultry	Jl. Kauman Jl. Raya Boloh Kandangan
+-7.14118	110.90421	31	Other places	KID ZONE Assalam Playground	KID ZONE Assalam Playground, Dsn. Gendingan, Depok, Toroh, G
+-7.14123	110.90437	14	Restaurant	Bambang Sale (Pusat Oleh Oleh Mas Bambang Khas Purwodadi)	Jalan Raya Solo-Purwodadi
+-7.14133	110.93671	13	Hotel	Desa Plosoharjo	Grobogan
+-7.14142	110.93658	7	Shop	Mitra Jakarta	Jl. Proyudo
+-7.14150	110.96577	42	Travel	Dafian Cell & Travel	Jln. Proyudo No.57 Boloh, Toroh, Grobogan (±)450M sebelah ba
+-7.14157	110.93723	36	Shop	AFF audio digital	Plosoharjo Toroh
+-7.14160	110.92277	28	Mosque	Masjid Almubarokah Dusun Sanggeh	Grobogan
+-7.14178	110.90452	42	Other places	Pasar Ngandon Depok	Grobogan
+-7.14186	110.92535	53	Other places	Wijaya kusuma rias pengantin	sendangsari tambirejo- toroh -grobogan- jateng
+-7.14201	110.94953	34	Beauty and barber	Nex's Salon	Jl. Kenongo
+-7.14208	110.94951	42	Cafe	Sebelah Sana	Jl. Kenongo desa No.1
+-7.14233	110.92215	9	Restaurant	Warung Jenk Tyaz	Sanggeh, RT.03/RW.03
+-7.14237	110.94205	4	School	MA Shofa Marwa	Ds Plosoharjo
+-7.14267	110.91028	39	Car and motorbike	Bengkel 5758 (Maju Mapan)	Dusun Pengkol Rt.02 Rw.05 Depok Toroh Grobogan
+-7.14271	110.91050	39	Other places	5758 Majumapan Garage	Pengkol Rt.02 Rw.05 Depok, Toroh, Grobogan
+-7.14282	110.94481	40	Beauty and barber	Bianca Kosmetik	Jl. Proyudo
+-7.14291	110.90394	5	Government office	UPTD district. Toroh	Jl. Solo - Purwodadi No.92
+-7.14298	110.90363	60	Other places	Depok Utara	RT.06/RW.01Depok
+-7.14321	110.94858	71	Travel	Agen Travel Boloh Agus Bagir	Jl. Proyudo
+-7.14332	110.94935	5	Restaurant	Bakso dan Mie Ayam Moro Seneng Mbak Hana	Jl. Proyudo
+-7.14336	110.94978	9	Restaurant	Pasar Boloh	Grobogan
+-7.14338	110.96474	19	Mosque	Musholla An Nur	Grobogan
+-7.14345	110.92312	20	School	PAUD Aisyiyah Sanggeh	Grobogan
+-7.14348	110.90333	27	Other places	Klinik Ngudi Waras Depok	Depok , Toroh
+-7.14351	110.90295	12	Bank	Bank BRI UNIT Depok	Jl. Solo - Purwodadi No.7
+-7.14351	110.95043	36	Bank	Bank BRI UNIT Boloh	Jl. Proyudo No.111
+-7.14358	110.90323	11	Shop	Toko Pertanian & Peternakan SIDO MULYO	Grobogan
+-7.14358	110.90323	27	Restaurant	Martabak MANIS_mbah POER	Jl. Barokah.krangganharjo, Toroh, Grobogan, Indonesia
+-7.14388	110.98186	33	Minimarket	Toko Beras Alif	Pasar waru
+-7.14393	110.91506	27	Other places	Gambringan	Grobogan
+-7.14394	110.95173	41	Mosque	Mushola Gedung IPHI Toroh	Grobogan
+-7.14396	110.95099	6	Shop	Mitrasphoncell Sadeyan Boloh	Desa Jl. Proyudo No.115
+-7.14399	110.94913	25	Mosque	Masjid Al-Munawaroh	Ds. Boloh, Kec. Toroh, kab. Grobogan, Sebelah selatan Pasar
+-7.14406	110.98139	26	Minimarket	Shelvy Laundry	pasar waru proliman
+-7.14435	110.91241	24	Cafe	AURUM Kitchen	sebelum Stasiun Gambringan, Dusun Pengkol
+-7.14442	110.95145	6	Restaurant	warung Mbak Dina	Jl. Proyudo
+-7.14453	110.95205	37	Other places	Puskesmas Toroh 2	Jl. Proyudo No.108
+-7.14457	110.95148	9	Shop	Rizquna fashion	Grobogan
+-7.14467	110.95177	3	School	SMP Negeri 1 Toroh	Jl. Prayuda
+-7.14468	110.95203	9	Shop	Momo Petshop	Jl Boloh-Tunggak , Ruko Selatan No 32 Ds Boloh , Kec Toroh
+-7.14479	110.90276	23	Shop	Depok Utara	RT.08/RW.01
+-7.14493	110.90446	37	Cafe	Pemancingan Ikan Depok	RT.10/RW.03
+-7.14496	110.90269	5	Restaurant	Popeye Purwodadi	Depok, Toroh
+-7.14522	110.90082	27	Other places	Stasiun Ngrombo	Grobogan
+-7.14536	110.90319	68	Car and motorbike	Bengkel vespa suwungspeed	Dsn
+-7.14542	110.90499	26	Hotel	Mbah Joyo Depok Timur	Grobogan
+-7.14564	110.93385	13	Shop	Plafon Pvc purwodadi	Jl. Raya Pamor Road, RT.003/RW.006
+-7.14626	110.90212	32	Sport	Lapangan Bola Depok Toroh	Jl. Solo - Purwodadi No.61
+-7.14628	110.96225	14	Shop	Wahyu Service Hp, Gps, Cctv Tunggak	Kecamatan Toroh
+-7.14643	110.94489	54	Beauty and barber	Tata Salon Rias Pengantin	Jl. Wijaya Kusuma
+-7.14648	110.90240	14	Hotel	DEPOK Selatan	Grobogan
+-7.14656	110.97121	34	Other places	Jasa pembuatan kolam ikan Koi, Prima Koi Purwodadi	Dusun Tunggak 2, RT.05/RW.04, Tunggak II, Tunggak, Kecamatan
+-7.14680	110.97094	42	Other places	Prima Koi Purwodadi	Desa Tunggak. kec Toroh. kab Grobogan
+-7.14693	110.96200	20	Government office	Balai Desa Tunggak	Desa Tunggak Kecamatan Toroh
+-7.14698	110.90210	31	School	SMP Karya Toroh	RT 02 RW02
+-7.14741	110.90219	2	Pharmacy	Apotek Bersama	Jl. Solo - Purwodadi No.KM 7
+-7.14780	110.90224	-14	Indomaret	Indomaret	Jalan Solo - Purwodadi 172
+-7.14781	110.94917	5	School	SDN 1 Boloh	Boloh II Boloh Toroh
+-7.14786	110.92863	53	Other places	KTT Subur Makmur Plosoharjo	Dusun Jl. Kleben
+-7.14791	110.90188	34	Other places	Puskesmas Toroh 1	Jl. Solo - Purwodadi No.171
+-7.14796	110.90247	7	Restaurant	Sego Pecel NDESO	Jl. Solo - Purwodadi No.172
+-7.14796	110.94659	24	Mosque	Masjid Al-Istiqomah Boloh II	Grobogan
+-7.14797	110.94720	34	Restaurant	Warung Bu Murni Boloh	Grobogan
+-7.14800	110.90230	66	Other places	Souvenir pouch kosmetik	Jalan Toroh 2
+-7.14805	110.90259	19	Government office	Kecamatan Geyer	Jalan Raya Solo 2
+-7.14805	110.90259	40	Other places	PP DARUL MU'IN ketileng	Grobogan
+-7.14805	110.90259	54	Other places	Dapoer Erni	Jalan Raya Solo 3
+-7.14806	110.90215	-21	Alfamart	Alfamart Depok Toroh	Jl Ry Pwdd-Solo No.170
+-7.14824	110.90267	39	Beauty and barber	Souvenir Pouch SAGARA	RT.04 rw02
+-7.14824	110.90307	51	Other places	SMP Negeri 1 Brati	Alamat \tJL.RAYA BRATI NO 07
+-7.14826	110.94250	31	Other places	SMP Negeri 3 Purwodadi	Jalan Gajah Mada 20
+-7.14830	110.93974	42	Other places	Dsn Bandil Ds Plosoharjo Kec Toroh Kab Grobogan	Bandil Plosoharjo Kec. Toroh Kab. Grobogan
+-7.14833	110.94839	44	Travel	AGEN bus/trevel, ARAtour, BOLOH	jl.prayodo. Ds boloh 1
+-7.14836	110.90173	5	School	SD Negeri 2 Depok Toroh	Jl. Solo - Purwodadi No.KM 7 No 173
+-7.14837	110.90203	26	Cafe	Warkop HD	Jl purwodadi-solo km7 depok toroh
+-7.14853	110.94131	5	School	LPK AMJI	bandil Boloh II Plosoharjo Kec. Toroh
+-7.14877	110.90157	7	Shop	Service Hp Aluna Cell	dusun depok selatan, RT.06/RW.02
+-7.14894	110.99913	29	School	SD Negeri 3 Ngrandah	Grobogan
+-7.14908	110.90189	3	School	Sdn 2 Depok	Jalan Raya Solo 7
+-7.14910	110.90179	12	Mosque	Masjid Darut Taqwa	Jl. Raya Solo - Purwodadi
+-7.14994	110.90186	41	Other places	Anur Comp	dusun depok selatan, RT.07/RW.02
+-7.15000	110.92361	57	Other places	Waduk Sange	Grobogan
+-7.15001	110.91583	48	Other places	Waduk Gambringan	Grobogan
+-7.15078	110.94540	20	Church	Ponpes Al-Munawwir Kaluwan Boloh	Grobogan
+-7.15156	110.90221	10	School	SMA Negeri 1 Toroh	Jl. Solo - Purwodadi No.Km 7
+-7.15173	110.90154	30	Other places	SMA Budi Utomo 4 Purwodadi	Jalan Raya Solo KM/7
+-7.15237	110.90142	34	Restaurant	Seafood Arela Cak Pur	Jalan Solo - Purwodadi RT.07/RW.05
+-7.15271	110.90134	36	Restaurant	Warung Makan Sehati	Grobogan
+-7.15338	110.90152	16	Restaurant	RM Sambel Pawon	Jl. Solo - Purwodadi
+-7.15387	110.95090	9	School	SMK Swasta Nusantara Gubug	JL. Letjend Suprapto, Grobogan, Kuwaron, Gubug
+-7.15404	110.95116	43	Bank	KPRI Bangun	JL. Katamso, No.16, Godong
+-7.15458	110.90142	41	Restaurant	Katana Koi Farm	Jl. Purwodadi - Solo No.102, Rt 3 / Rw 4, Kedung Mulyo
+-7.15465	110.90101	56	Other places	SMP Karya Toroh	Jalan Raya Solo
+-7.15467	110.90160	28	Other places	Kantorpos Toroh	RT.3 / RW.4
+-7.15727	110.99621	60	Other places	ASHFinch	Dusun Sumberejo, Kelurahan Ngrandah, Kecamatan Toroh, Kabupa
+-7.15731	110.90177	26	Pharmacy	Apotek Bagas Waras Toroh	Grobogan
+-7.15731	110.90177	47	Other places	Menik HWI Purwodadi	Jalan Purwodadi-Solo Km7 2
+-7.15766	110.90513	34	Other places	Ngasem Depok	Grobogan
+-7.15770	110.90262	32	Restaurant	Perusahaan Umum Bulog	Jalan Solo Km 5
+-7.15792	110.90214	39	Other places	Kantor Notaris Yohanes Rendi Riyanto, S.H, M.Kn	Jl. Purwodadi Solo No.52 Toroh, Grobogan, Jawa Tengah
+-7.15859	110.97848	47	Restaurant	BeZm@rt	Grobogan
+-7.16083	110.90333	29	Shop	Rudii_Barbershop	Jln. Raya Solo-Purwodadi, Depok Selatan, Kecamatan Toroh, Ka
+-7.16091	110.90374	7	Shop	Next Aio	Sindurejo, Toroh
+-7.16143	110.90376	44	Car and motorbike	Shinta Laksana Motor	Dealer Laksana Motor
+-7.16179	110.90089	28	Sport	Lapangan Toroh	Toroh
+-7.16194	110.98806	9	Hotel	Villa Golden Palm Bali	Kerobokan Kaja, Kec. Kuta Utara, Kabupaten Badung
+-7.16244	110.90333	29	School	SD Negeri 2 Sindurejo	Jalan Raya Solo
+-7.16315	110.90322	26	Other places	Polsek Toroh	Jl. Solo - Purwodadi No.112
+-7.16328	110.90259	10	Shop	CK Bandana	Jalan Raya Solo KM/7
+-7.16330	110.90263	7	Shop	DRC Rissa Collection	Jl. Solo - Purwodadi No.KM.9
+-7.16333	110.90305	18	Government office	Kantor Kecamatan Toroh	Jl. Solo - Purwodadi No.116
+-7.16357	110.90237	42	Restaurant	Wm.mbak Eka Kremesan	Grobogan
+-7.16360	110.90191	12	Government office	Pasar Toroh	Jl. Solo - Purwodadi No.110
+-7.16364	110.90188	4	Health	Klinik Pratama Hadani	Kuwojo, dimoro, kec toroh, kabupaten Grobogan, Jawa tengah 5
+-7.16364	110.90188	8	Minimarket	Mbah Ros SRC	Dusun Sugihan RT 02/07 Ds. Sugihan Kec. Toroh (Depan SD N 2
+-7.16378	110.90194	11	Restaurant	RM Mbah Margo	Koplaan Pasar Toroh
+-7.16382	110.90060	14	Restaurant	Ht Club Toroh	dsn Krajan rt 06 rw 01 Sindurejo Toroh
+-7.16382	110.90224	19	Shop	Aneka tehnik Purwodadi	bandungharjo kulon Ds.bandungharjo kec.toroh kab.grobogan
+-7.16382	110.90224	27	School	SD Negeri 1 Katong Kec. Toroh	Desa Katong, Kecamatan Toroh
+-7.16423	110.90214	54	Other places	Sarang Burung Walet Berbahan Dasar Daun Cemara Asli	Gki Purwodadi Grobogan, Jalan Raya Solo 121
+-7.16445	110.90205	29	Church	GKI Purwodadi Bajem Toroh	Grobogan
+-7.16494	110.90222	11	Hospital	Klinik Sindu Medika Toroh	Grobogan
+-7.16503	110.90346	34	Other places	MADU MURNI purwodadi 152	Alamat Penjual : \nMADU MURNI PURWODADI asli TAWON GLODOK\nj
+-7.16505	110.90199	6	School	SMP Kristen Putra Wacana Toroh	Jln . Proklamasi No.01
+-7.16539	110.97643	16	Restaurant	Pasar Bogo	Desa Kenteng, Dusun Kenteng
+-7.16659	110.98160	21	Mosque	Masjid Nurul Iman	Grobogan
+-7.16833	110.98405	4	School	SDN 2 Kenteng	Domas, RT./RW/RW.02/10
+-7.16838	110.98219	54	Other places	MTs Tarbiyatul Athfal	Jl. Desa Kenteng, Jeblogan 04/09, Kel
+-7.16909	110.97701	51	Other places	Markas Oi Kenteng	Jeblogan Jeblogan Ngrandah Kec. Toroh
+-7.16941	110.95905	7	Cafe	Warung Kopi Mas Ebit Tempel	Jl. Ronggo Warsito
+-7.17016	110.90041	63	Beauty and barber	Pureclean58112-shoestreatment	Jawa, Dusun Ngemplak RT 01/RW 02 Kel Sindurejo Kec Toroh
+-7.17034	110.90163	19	School	SMK AT-Thoat	Jl. Solo - Purwodadi No.Km. 10
+-7.17053	110.97549	35	Shop	Ekavino Laundry	dusun kenteng desa kenteng rt/03 rw/07
+-7.17063	110.98576	9	Shop	Santoz Aksesoriz	Dusun Domas, RT.03/RW.10
+-7.17083	110.98003	50	Other places	MI Tarbiyatul Athfal Kenteng	Grobogan
+-7.17147	110.90115	-17	Gas station	SPBU Ngemplak	Grobogan
+-7.17155	110.99512	13	Shop	Rezacell	Grobogan
+-7.17196	110.90133	7	Shop	Melati agro	Jl. Solo - Purwodadi No.Km10
+-7.17232	110.97643	22	Government office	Makam Kenteng	Grobogan
+-7.17280	110.97092	32	Other places	Waduk Sumber Agung	kenteng sumber agung
+-7.17344	110.90152	32	Restaurant	Warung Makan Ndeso Mojolegi	Grobogan
+-7.17361	110.90137	41	Other places	Mojolegi.toroh.purwodadi Grobogan	Toroh
+-7.17493	110.97798	24	Mosque	Masjid Jami' Al Huda	Grobogan
+-7.17534	110.90195	42	Other places	Mojolegi.toroh.purwodadi Grobogan	Toroh
+-7.17658	110.90114	26	Hotel	Toroh, Grobogan, Jawa Tengah	Toroh
+-7.17658	110.90114	5	School	Pondok Pesantren Hasan Munjahid Sugihan	Grobogan
+-7.17744	110.91733	44	Other places	Griya Terapi Sehat Bagus Nusantara	Harjowinangun Rt 4 Rw 8, dukuh sampangponcolan
+-7.17943	110.90074	30	Restaurant	Warung Makan Ikan Segar	Jl. Raya Purwodadi - Solo
+-7.18009	110.90094	16	Shop	Maju jaya plafon pvc	Jl Raya Purwodadi-solo kecamatan toroh kabupaten grobogan
+-7.18079	110.90096	25	Restaurant	RM Rahayu	Jl. Purwodadi - Solo Km 12
+-7.18104	110.90080	24	Hotel	Hotel Kendedes	Banyuurip Bandungharjo Toroh
+-7.18195	110.94662	7	Pharmacy	Pustu Genengsari	Unnamed Road Karangtengah
+-7.18485	110.92553	38	Other places	Waduk Cindelaras	Grobogan
+-7.18831	110.95502	38	Other places	Gunung Giri	Grobogan
+-7.19528	110.92333	39	Other places	Kali Tanjung (vattendrag i Indonesien, Jawa Tengah, lat -7,20, long 11	
+-7.19601	110.92949	41	Other places	Kth Sepakat Makmur	Jalan Toroh - Jambangan

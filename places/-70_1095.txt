@@ -1,0 +1,689 @@
+-6.90003	109.54126	23	Cafe	Angkringan Bellgross	Setikung Rt 03/02
+-6.90004	109.52168	36	Shop	Pabrik kaos comal	Jl. Jendral Sudirman No.21
+-6.90007	109.53214	27	Hotel	kos bougenvil - (kos siempati)	Gg. Bougenville No.06
+-6.90012	109.51902	51	Other places	Jl.Raya Pemalang - Pekalongan km.15	Jl.Raya Pemalang - Pekalongan Km.15
+-6.90012	109.52088	26	Car and motorbike	Kaca Mobil Variasi Sinar Pelangi Glass	Jalan Raya Cibiuk
+-6.90013	109.53288	31	Restaurant	Sate kambing muda pak wandi tegal	Jl. Raya Ahmad Yani blok
+-6.90017	109.53319	39	Other places	Pusat Gadai Indonesia - Comal	Jl. Ahmad Yani Utara RT. 006 RW 07,Desa Purwoharjo
+-6.90018	109.51967	55	Car and motorbike	eMKa Ban	Pemalang
+-6.90019	109.51315	18	Mosque	Masjid Al Aqobah	Pemalang
+-6.90024	109.52218	37	Restaurant	Rencang Kepiting	Jl. Pantura
+-6.90028	109.50139	39	Other places	Kali Semut (kanal)	Pemalang
+-6.90030	109.53551	51	Other places	Perum Puri Asri Comal	Pemalang
+-6.90032	109.52071	5	Shop	Sinar Pelangi Glass	Jl. Raya Ujunggede No.141
+-6.90032	109.52287	40	Other places	Bariklana Aqiqah Comal	Jalan Teratai Raya 31
+-6.90033	109.52086	0	Shop	Progress Distro	Jl. Jendral Sudirman No.140
+-6.90036	109.53320	5	Restaurant	Warung Makan Hj. Warsiti	Jl. A. Yani Sebelah Utara
+-6.90037	109.53319	41	Car and motorbike	Yamaha Nusantara Pemalang	Comal,kab.pemalang
+-6.90039	109.51473	48	Car and motorbike	Asia Motor	Jalan Jenderal Sudirman 19-23
+-6.90043	109.52198	52	Other places	Desa Jatirejo - Ampelgading - Pemalang	Pemalang
+-6.90044	109.51308	51	Car and motorbike	Racingfast Industries	Jl.Raya Comal Baru Barat, Desa ujunggede, Kec.ampelgading, K
+-6.90047	109.57872	22	School	SMP Negeri 1 Siwalan	Gg. 1
+-6.90053	109.53344	52	Car and motorbike	Nusantara Motor	Pemalang
+-6.90054	109.57969	53	Mosque	Masjid Pait	Pekalongan
+-6.90059	109.50545	52	Other places	Toko Mukti Jaya	Jl. Comal Baru, Ampelgading
+-6.90060	109.53241	48	Other places	Rumah jahit dan permak dan perbaikan pakaian 'siti badriyah'	Gang Bougenville 17
+-6.90061	109.51087	34	Other places	Pasar Semut Sidokare	Jl.Sidokare Raya
+-6.90064	109.51659	52	Other places	Balai Desa Jatirejo - Ampelgading	Desa Jatirejo KM: 0,3
+-6.90067	109.53172	6	Cafe	Ruby Cafe and Resto	Gg. Bougenville
+-6.90068	109.51097	27	Other places	PT Daiwabo Garment Indonesia	Jl. Raya Comal Baru Barat No.KM, RW.15
+-6.90072	109.51956	15	Restaurant	RM H Utomo	Pemalang
+-6.90074	109.53029	7	School	SD Muhammadiyah 02 Purwoharjo	Jl. Bougenville
+-6.90084	109.50587	33	Other places	Polsek Ampelgading	Jl. Raya Pekalongan-Pemalang KM No.21
+-6.90086	109.53329	16	Government office	Kantor Camat Comal	Jalan Ahmad Yani
+-6.90096	109.57964	30	Other places	UPTD Puskesmas Siwalan	Jl. Raya Wonosari
+-6.90097	109.52725	34	Beauty and barber	Satria Salon	Gg. Kenanga Jl. Gatot Subroto No.80 X1
+-6.90097	109.52888	50	Other places	Bioglass-Nanospray MCI Comal	Gang Kenanga 5
+-6.90098	109.53560	60	Other places	Poernama Graphic	Jl. Puri Asri
+-6.90099	109.50398	19	Restaurant	Restoran Taman Pringjajar	Jalan Raya Pemalang - Pekalongan KM 15
+-6.90105	109.53353	7	Restaurant	Sego Megono Mbak YAH	Jl. Raya Ahmad Yani
+-6.90105	109.53354	16	Cafe	cafe' COD oentoekdjoealan	Jalan A Yani 6
+-6.90105	109.53354	16	Restaurant	Le’Gita -Coffee & Bistro	Le'Gita Coffee & Donuts - Grand Comal Residence - EA 12B 2nd
+-6.90105	109.53354	24	Restaurant	Ok Bento Comal	Jl. A Yani, Balutan, Purwoharjo Comal (seberang Kantor Kecam
+-6.90105	109.53354	37	Car and motorbike	BURSA EMAS	jln A yani Comal purwosari utara smp n 2 comal
+-6.90105	109.53354	52	Other places	Agen Resmi B ERL Cosmetics	Pemalang
+-6.90110	109.53333	14	Sport	Toko Fortuna Comal	Jalan A Yani 71F - Sebelah Barat Yen Pop, Comal
+-6.90111	109.52748	30	Other places	Dana Tunai FIFGROUP Kios Comal	Jl. Gatot Subroto No.17
+-6.90117	109.53294	8	School	SMA Negeri 1 Comal	Jalan Ahmad Yani 77
+-6.90118	109.53375	29	Restaurant	Kue Pancong Lumer Nusantara	Jl. Raya Ahmad Yani No.77
+-6.90118	109.53520	32	Other places	Lapangan Futsal Kebun Bambu	Puri asri, Comal, pemalang
+-6.90120	109.53300	18	School	KAMUS Smanco	Pemalang
+-6.90128	109.53465	5	Restaurant	Keboen Bambu Comal	Jalan A Yani 30
+-6.90130	109.53346	34	Restaurant	Sego Megono Mba Is	Jl. Raya Ahmad Yani
+-6.90131	109.53363	59	Car and motorbike	AHASS Ratu Motor	Jalan A Yani No. 30 Comal
+-6.90132	109.52388	8	Shop	Simple Distro Ujunggede	200 meter dari Pantura, Jl. Raya Ujunggede
+-6.90134	109.52402	11	Shop	Binta Busana dan Celullar	Jl. Raya Ujunggede No.Desa
+-6.90134	109.53357	37	Bank	BTM Comal	Jl. Raya Ahmad Yani No.32
+-6.90141	109.53434	17	Restaurant	Kepiting Prima comal	Jalan A Yani 30
+-6.90142	109.50496	43	Other places	Pringjajar Rest Pemalang,pos Pengendali Perum Damri Divre II	Pemalang
+-6.90151	109.53269	14	School	SMAN 1 Comal	Jl. A. Yani 77, Comal
+-6.90154	109.52773	8	Beauty and barber	Ina Cosmetik	Jl. Gatot Subroto No.48
+-6.90155	109.50587	2	School	SMK Negeri 1 Ampelgading	Jalan Raya Cibiuk 15
+-6.90156	109.53340	38	Other places	Kebab Baba Salim	Pemalang
+-6.90156	109.53353	6	School	Taman Kanak Kanak Bhayangkari	Jalan A. Yani
+-6.90157	109.53368	2	Restaurant	Rumah Makan Prima Spesial Kepiting Comal	Jl. Raya Ahmad Yani No.31A - 33A
+-6.90158	109.52303	35	Restaurant	Ayam Bakar Ruang Rindu	Gg. Kresna No.16, RT.002/RW.001
+-6.90160	109.57911	18	Hospital	Puskesmas Pait	Pekalongan
+-6.90161	109.53322	9	Cafe	Duren Babeh Pemalang	Jalan Ahmad Yani 122
+-6.90162	109.53366	4	Shop	King Computer-comal	Depan Kantor Pos/TELKOM COMAL (selatan Lampu merah Blandong
+-6.90169	109.52938	36	Travel	Samira Travel Umroh Comal	Gg. Kenanga VIIB, RT.01/RW.07
+-6.90170	109.52932	28	Shop	Substokis MCI Atie Comal	Balutan, Gg. Kenanga VIIB, RT.01/RW.07
+-6.90171	109.51105	43	Other places	GKRI Eppata Ampelgading	Pemalang
+-6.90171	109.53346	33	Beauty and barber	AURA Kosmetik	Jalan A Yani 54
+-6.90174	109.52396	46	Restaurant	Warung Nasi Mbak Intan	Jl. Raya Ujunggede No.16, RT.02/RW.02
+-6.90176	109.50597	39	Car and motorbike	Alvin Jaya Motor	Jalan raya sirangkang
+-6.90177	109.53358	6	Shop	Az Zahra Parfum	Jalan Ahmad Yani
+-6.90179	109.53342	51	Car and motorbike	Ayes Body Center	Jalan Ahmad Yani 54
+-6.90180	109.53348	67	Other places	Erningsih	Jalan A Yani 30
+-6.90182	109.53355	33	Shop	BHN 1	Jalan A Yani, Comal, Balutan
+-6.90188	109.52770	32	Shop	Toko Bagus	Jl. Gatot Subroto Gg. Kenanga No.Gg.10
+-6.90192	109.53352	12	Shop	Aquarium Mu	Jl. Raya Ahmad Yani No.73
+-6.90199	109.53370	6	Bank	Bank BRI KCP Comal	Jl. Raya Ahmad Yani, RT.001/RW.001
+-6.90204	109.51381	7	Minimarket	Toko Rahayu CB	Jl. Comal Baru
+-6.90205	109.53369	80	ATM	Bank BRI CRM	Jalan A.Yani, Komplek Ruko Marlin No 31 Pekalongan, Kab
+-6.90211	109.52393	3	Mosque	Masjid Al Mubarok	Gg. Bisma No.3
+-6.90213	109.52791	39	Shop	Toko Sulthan	Jl. Gatot Subroto, RT.08/RW.05
+-6.90216	109.53354	25	Bank	Bank Jateng KCP Comal	Jl. Raya Ahmad Yani No.10
+-6.90217	109.52792	11	Shop	aladdin Gordyn	Jl. Gatot Subroto No.1
+-6.90223	109.51246	1	School	Smp N 2 Ampelgading	Pemalang
+-6.90226	109.52813	66	Other places	Samier konveksi baju muslim pria	Pemalang
+-6.90232	109.53461	15	Shop	Distributor Miulan Pemalang	Gg. Teratai III
+-6.90233	109.53460	1	Shop	FeeLuna Boutique	Gg. Teratai III
+-6.90234	109.53399	47	School	Bimbel Brilliant	Jalan Ahmad Yani 40
+-6.90239	109.57769	36	Travel	Tausit	Pait, Siwalan, Kab.Pekalongan
+-6.90248	109.52974	27	Restaurant	pistopp.comal	Jalan Gatot Subroto 5
+-6.90254	109.52766	23	Mosque	Masjid AN-NUR (samping AL IRSYAD)	Jl.gatot Subroto
+-6.90269	109.53403	31	School	SMP Negeri 2 Comal	Jln. A yani
+-6.90280	109.53391	23	Shop	Aman furniture	Pemalang
+-6.90290	109.52840	10	Restaurant	Barra kitchen comal	Jl. Gatot Subroto
+-6.90297	109.57313	23	Sport	Kolam pemancingan Kp.FLAMBOYAN	Pekalongan
+-6.90302	109.51427	30	Other places	Rsu Comal Baru, Ampelgading	Jalan Raya Comal Baru,Ujunggede,Ampelgading
+-6.90302	109.53365	44	Restaurant	Crepes Oi	Jl. Raya Ahmad Yani No.21
+-6.90304	109.53361	14	Restaurant	RM Red Dragon Comal	Jalan Raya Ahmad Yani
+-6.90304	109.53392	28	Health	Klinik Dokter Gigi drg. Lidya Damayanti	Pemalang
+-6.90314	109.53414	35	Other places	Dr Hermawan Comal	Jl. A. Yani
+-6.90322	109.53385	29	Restaurant	RM Ti-To-Tie	Jl. Ahmad Yani purwoharjo,comal
+-6.90329	109.53369	38	Other places	Grand Comal Residence	Jl. A. Yani Comal
+-6.90331	109.53384	38	Other places	LKP LILY Comal RIAS Pengantin DAN Kursus Berijazah Nasional	Jalan A Yani 30
+-6.90338	109.52925	11	Shop	Zafira Collection	Jalan Gatot Subroto 31
+-6.90344	109.52435	10	School	SD Negeri 01 Ujunggede	JL. Ujunggede, Rt 4/Rw 2, Ujunggede, Ampelgading
+-6.90348	109.53409	13	Shop	Karunia Teknik	Jalan Ahmad Yani 31
+-6.90349	109.53276	14	Place of worship	MWC NU 05 Comal	Jalan A. Yani Gg. Kenanga 2
+-6.90354	109.52430	26	Government office	Kantor Desa Losari	Jl. Raya Ujunggede
+-6.90360	109.53381	54	Car and motorbike	Rudi jaya jok comal	Jl. Raya Ahmad Yani No.08, RT.02/RW.01
+-6.90362	109.53387	28	Restaurant	yescafe_comal	Jalan A Yani 6
+-6.90364	109.53368	10	Restaurant	Roket Chiken	Jalan A Yani 30
+-6.90364	109.53368	31	Shop	Gudang HP area Pekalongan - Pemalang Jawa Tengah	Jalan A Yani 30
+-6.90366	109.52321	38	School	Majlis Ta'lim Nurul Hasan	Pemalang
+-6.90367	109.53054	29	Cafe	Chalista Food	Jl. A. Yani Gg. Kenanga 2
+-6.90368	109.52945	32	Restaurant	Purimas 3 Cake & Bakery	Jl. Gatot Subroto
+-6.90375	109.51351	12	Restaurant	Waroeng Enom	Pemalang
+-6.90383	109.53039	14	Restaurant	Warung botok setan	Jalan Gatot Subroto 5
+-6.90383	109.53921	70	Other places	Kacca Gemilang Idn	purwosari, comal, pemalang
+-6.90385	109.53367	3	Shop	Sumeh Selluler	Jalan Ahmad Yani 34
+-6.90385	109.53384	41	Shop	Elektronik Murah-COD	Jalan A Yani 30
+-6.90389	109.53368	60	Travel	SUMEH	Jalan A Yani 6
+-6.90390	109.53278	32	Cafe	Purimas 3	Jalan Gatot Subroto 17
+-6.90390	109.53382	1	Restaurant	Orlineta Cake's Kue & Bolu	Jl. Raya Ahmad Yani
+-6.90396	109.53909	24	School	SD Negeri 04 Purwosari	Mbejagan
+-6.90402	109.53377	12	Restaurant	Warung Botok Rumahtua	Purwoharjo Comal Rt.04/05
+-6.90403	109.53382	8	Shop	Glory Cell	Jl. Raya Ahmad Yani No.Desa
+-6.90409	109.53420	27	Other places	Devangga Petshop	Jl. Teratai Raya
+-6.90413	109.51375	1	School	SMK Nusa Mandiri	Jl. Comal Baru
+-6.90413	109.52454	1	Shop	Fredy Audio	Rt1 rw4
+-6.90414	109.52969	31	Shop	Toko Madinah	Jl. Gatot Subroto
+-6.90415	109.53442	55	Beauty and barber	Anita salon spa	Jl. Teratai Raya
+-6.90420	109.54056	2	Government office	Kantor Kepala Desa Sikayu	Sikayu, Comal, Pemalang, Jawa Tengah
+-6.90421	109.53351	67	Other places	Godaofficial_Comal	Jalan Ahmad Yani 71
+-6.90423	109.53352	1	School	SMP Negeri 1 Comal	Jl. Raya Ahmad Yani No.22
+-6.90435	109.53440	28	Church	Gereja Protestan Di Indonesia Bagian Barat	Jalan Jenderal A Yani Selatan Kompl Pabrik Sepritus
+-6.90437	109.53461	12	Restaurant	RM Kepiting Pak Kardi	Jl. Teratai Raya
+-6.90442	109.55379	24	Restaurant	Warung Makan Lek Taryumi	Arjosari Ulujami Pemalang
+-6.90445	109.52986	10	Shop	Toko Mebel Setia Kawan	Jl. Gatot Subroto
+-6.90446	109.53696	8	Shop	Aisah Fashion	Jl. Terate Raya Bayatan Purwosari comal
+-6.90453	109.53905	38	Other places	Bejagan Garage	Dk. Bejagan, Jl. Teratai Raya No.44
+-6.90455	109.52498	14	Shop	Karunia Teknik	Jalan Ahmad Yani 31
+-6.90455	109.53831	48	Shop	Toko Biru	Jl. Teratai Raya No.10
+-6.90458	109.53365	11	Beauty and barber	AURA Kosmetik	Jl. Raya Ahmad Yani No.68
+-6.90459	109.53533	69	Other places	ak photowork	Jl. Teratai Raya No.10, RT.02/RW.03
+-6.90461	109.53130	8	Restaurant	Substokis Comal	Gang Kenanga 5
+-6.90463	109.53799	3	Sport	Metro Gym Fitness Club	Bejagan
+-6.90469	109.53338	7	Restaurant	Sabana Fried Chicken Comal	Jl. A. Yani Sebelah Utara No.71f
+-6.90471	109.53331	44	Beauty and barber	AURA Aesthetic Center	Jl. A. Yani Sebelah Utara
+-6.90471	109.53338	63	Other places	Starnet Comal	Jl. A. Yani Sebelah Utara No.71F
+-6.90471	109.53342	14	Pharmacy	Apotek Mitra Ab	Jl. A. Yani Sebelah Utara No.127
+-6.90472	109.53338	14	Shop	Toko Fortuna Comal	Jl. A. Yani Sebelah Utara No.71 f
+-6.90475	109.52559	5	Restaurant	Ayam Bakar & Geprek Ruang Rindu	Gg.Sadewa 16,Ujunggede,Ampelgading
+-6.90493	109.51632	18	Hotel	Ujunggede	Pemalang
+-6.90496	109.53299	39	Beauty and barber	La Sofis Salon & Spa	Pemalang
+-6.90499	109.53102	7	Shop	Kiku Cat Shop	Gg. Kenanga 1 No.31 Rt.06/04
+-6.90506	109.53360	30	Bank	BPR Hidup Artha Putra Comal	Jl. Raya Ahmad Yani No.a8
+-6.90508	109.53368	35	Sport	Toko Sepeda Sumber Prima Comal	purwoharjo
+-6.90526	109.53344	20	Government office	kelurahan purwoharjo	purwoharjo
+-6.90526	109.53790	63	Other places	APW Rent Car	Comal, RT.01/RW.05
+-6.90527	109.53316	41	Shop	Vizta Game Zone	No 3, Jl. A. Yani Ruko, Blok D
+-6.90530	109.53323	7	Restaurant	Mie Modern Comal	Jl A. Yani Ruko D3
+-6.90530	109.53336	42	Restaurant	Miester Musi	Jl. Raya Ahmad Yani No.10a
+-6.90532	109.53316	44	Sport	Queena Club	Jl. Raya Ahmad Yani Ruko, RW.3
+-6.90533	109.53374	1	Restaurant	Pasar Comal	Jalan Ahmad Yani
+-6.90546	109.56548	30	Other places	Bengkel Las MD	rembun kidul - tengeng kulon
+-6.90554	109.53308	31	Beauty and barber	ORENS Kosmetik	Jl. Raya Ahmad Yani No.c8
+-6.90555	109.53365	21	Car and motorbike	Sido Mukti Motor	Jl. Raya Ahmad Yani No.48
+-6.90558	109.53362	16	Restaurant	Bakso Sedayu Comal	Jl. Raya Ahmad Yani No.45
+-6.90573	109.52707	31	School	TK Aisyiyah Ujunggede	Pemalang
+-6.90579	109.57712	33	Bank	UPK PNPM Kecamatan Siwalan	Pekalongan
+-6.90585	109.53345	7	Shop	Jasa Tani	Jalan A Yani 54
+-6.90586	109.53355	62	Other places	Ayes Besi Comal	Jalan A Yani 48
+-6.90596	109.53355	33	Restaurant	Lesehan Nasi Megono	Jalan Ahmad Yani Utara
+-6.90598	109.53142	34	Other places	Toko Jamu Ny Pinter	Gg. Kenanga 1
+-6.90613	109.53157	7	Restaurant	Warung Makan Ibu Naimah	Pasar Comal Gg. 1 Jl. Gatot Subroto
+-6.90613	109.53893	8	Restaurant	Pawon Kakong	Jl. Batako 1
+-6.90623	109.51333	36	Other places	Sekipan Comal Baru	Pemalang
+-6.90637	109.53043	8	School	SDN 06 Purwoharjo	JL. Gatot Subroto, No. 1 Rt 2/Rw 5, Purwoharjo, Comal
+-6.90638	109.53605	37	School	TK Muslimat NU	Pemalang
+-6.90639	109.51898	39	Other places	Puskesmas losari	Jalan raya Losari-Ampelgading
+-6.90644	109.53053	2	Park	Taman Kota Comal	Jl. Gatot Subroto
+-6.90673	109.52331	22	Hotel	Ujunggede	Pemalang
+-6.90674	109.53124	14	Shop	Hans Marcelo Jersey Comal	Jalan Kenanga 4
+-6.90677	109.53300	25	Bank	BRI Unit Pasar Comal	Jalan Gatot Subroto
+-6.90690	109.53080	34	School	SD Negeri 01 Purwoharjo	Jalan Jenderal Gatot Subroto
+-6.90693	109.53345	6	School	TK Kemala Bhayangkari 24	Jl. Raya Ahmad Yani No.144
+-6.90693	109.53923	3	Restaurant	Mie Ayam Halimah Di Comal	Jl. Batako 1
+-6.90699	109.53268	11	Shop	neli fashion	Pasar comal, blok C
+-6.90704	109.53323	33	Shop	Rafa Silver 925	Jl. Gatot Subroto
+-6.90704	109.54190	30	School	TK Pertiwi Sekayu	Pemalang
+-6.90705	109.53170	14	Restaurant	Soto Tauto Pak Darji	Comal
+-6.90705	109.53329	2	Shop	Toko Emas Ikan Mas	Jl. A yani block c no 40, Comal
+-6.90706	109.53275	41	Shop	Aqa Bags	Pemalang
+-6.90709	109.53143	28	Mosque	Masjid Besar Baitussalam Comal	Purwoharjo, Comal, Jawa tengah
+-6.90715	109.53294	8	Shop	Hj. Toen Meubel	Jl. Gatot Subroto No.C 30
+-6.90721	109.53400	31	Other places	Polsek Comal	Polsek Comal
+-6.90722	109.53289	6	Shop	Barra Baby Comal	Comal, Jl. Gatot Subroto
+-6.90723	109.53194	29	Cafe	Warung Bajigur Manyir	Jl. Gatot Subroto
+-6.90724	109.53174	72	Other places	Baby story	pemalang
+-6.90725	109.53220	5	Shop	Toko Surya Electronic	Jl. Gatot Subroto No.362
+-6.90730	109.52397	5	Shop	Saputra Busana	Jl. Raya Ujunggede No.Desa
+-6.90739	109.53181	16	Restaurant	Pegadaian Pasar Comal	Pemalang
+-6.90746	109.54248	8	Shop	Hebroon store	Dusun tunggul Ds.sikayu,rt 01/rw o1 no.12 comal
+-6.90763	109.53323	1	Bank	Primkoveri 02 Comal	Jl. Raya Ahmad Yani No.57c
+-6.90773	109.53320	14	Shop	Optik B. Riski Comal	Jalan Raya Ahmad Yani 77
+-6.90787	109.53322	33	Restaurant	Gitamas Cake and Bakery	Jl. Raya Ahmad Yani
+-6.90791	109.53333	32	Beauty and barber	Widi Salon	Jl. Raya Ahmad Yani
+-6.90794	109.53075	12	Shop	Aloes Game	Gg. Anggrek 7
+-6.90807	109.53338	-3	Alfamart	Alfamart A Yani Comal Pml	Jalan A Yani 105
+-6.90811	109.53135	8	Shop	Dhana Swara Comal	Gang Anggrek No.7
+-6.90826	109.53347	28	Car and motorbike	Astra Motor Pemalang Pos Comal	Jl. Raya Ahmad Yani No.12
+-6.90826	109.53668	8	School	Taman Kanak-Kanak Aisyiah Bustanul Athfal 04	JL. Teratai Raya, Purwosari, Comal
+-6.90827	109.53349	9	Restaurant	Husna Roti	sebelah timur masjid al mukaeromah, depan mie naga, Jln.arah
+-6.90836	109.53362	14	Restaurant	Toko Surip	Jalan Stasiun 10
+-6.90836	109.53362	60	Travel	Albilad Comal	Jalan Stasiun 10
+-6.90837	109.53336	5	Pharmacy	Apotek Comal	Jl. Raya Ahmad Yani No.90
+-6.90849	109.53312	24	Restaurant	Mie Ayam Special Jamur Moga Indah	Jl. Raya Ahmad Yani No.71f
+-6.90852	109.53439	3	Restaurant	Ayam Geprek Sai Comal	Jl. St.Ka. No.76
+-6.90856	109.53474	45	Shop	Kiello Jam Dinding	comal
+-6.90856	109.53474	45	Shop	Wiastore	comal
+-6.90856	109.53474	71	Other places	Grosir Jam Seventime	comal
+-6.90862	109.53444	9	Shop	Toko Riri Hijab Collection 2	Jl. St.Ka. No.76
+-6.90869	109.53553	36	Cafe	Ecacau Comal	Jl. St.Ka
+-6.90870	109.55607	41	Shop	grosir kemeja	Jl. Astinapura, RT.008/RW.008
+-6.90872	109.54671	50	Other places	Gor Melati II Sikayu	Pemalang
+-6.90874	109.53536	34	Beauty and barber	Sheva Salon	Jl. St.Ka. No.7
+-6.90874	109.55367	12	Shop	Ang Collection	Desa Sukorejo Rt. 3 Rw. 5 No. 13
+-6.90875	109.53149	28	Car and motorbike	Dealer Uwinfly Indonesia, +62 822-2617-8182	Desa Sidorejo RT 02 RW 04 Kecamatan Comal seberang SMK Nusan
+-6.90875	109.55367	44	Shop	Pusatnya Kemeja	Dk. Sabrang No.13, RT.03/RW.05
+-6.90883	109.53592	57	Other places	Wasilah Refresh Laundry	Jl. St.Ka. No.29
+-6.90885	109.53314	29	Cafe	Angkringan GC	Jl. Raya Ahmad Yani
+-6.90886	109.53256	38	Restaurant	Toko Kelontong Mbak Trie	Pasar Comal
+-6.90890	109.53990	36	Shop	Depot Pasir Kaisar	Pemalang
+-6.90896	109.53937	7	Restaurant	Mi Ayam Jamur Mbeji	Jl. Raya mbeji utara
+-6.90897	109.52163	71	Other places	Arci Agrifarm	Jl. Raya Comal Baru Barat No.28
+-6.90898	109.53642	50	Other places	Bioglass, pendant, nanospray Mci	Jalan Stasiun 29
+-6.90899	109.53625	53	Car and motorbike	Kibar rata custom	Jalan Stasiun Kereta Api 13
+-6.90899	109.53629	33	Beauty and barber	Ayu Putri Bioglass	Jl. St.Ka., RT.01/RW.10
+-6.90902	109.52365	17	Cafe	Perempatan Ujunggede	Pemalang
+-6.90904	109.53660	51	Other places	Khalisa_Collection	JL. Stasiun KA Gg. Lanjutan Purwosari Comal Pemalang
+-6.90905	109.55772	61	Other places	Gadget On Official	Desa Sukorejo
+-6.90906	109.55777	25	Shop	Antono Gallery	Jl. Sukorejo Tumbal No.27
+-6.90915	109.53681	57	Other places	Stasiun Comal	Pemalang
+-6.90919	109.55775	44	Car and motorbike	Asyila Motor Cuci Salju	Jl. Irigasi RT 004 RW 001 Ds. Bumirejo, Kec. Ulujami, Kabupa
+-6.90922	109.57849	64	Other places	Klewer Kambing	RT.06/RW.01, Ds
+-6.90924	109.55576	31	Mosque	Masjid Islakhul Iman	genuk
+-6.90927	109.53845	50	Other places	Mommy Creative Laundry & Parcel	Jl. St.Ka
+-6.90941	109.53822	24	Cafe	Stasiun Ice Cream	Pemalang
+-6.90945	109.53319	13	Health	Dr Pipih	Comal
+-6.90946	109.53847	23	Restaurant	Bakmi Jowo Pak Joni	Jl. St.Ka
+-6.90948	109.53854	48	Restaurant	Toko Surip	Jl. St.Ka
+-6.90948	109.55698	34	Shop	Konveksi S&C	Jl. Astinapura, RT./RW/RW.01/07
+-6.90959	109.53954	35	Shop	LovieCell	Jl. St.Ka
+-6.90960	109.53175	19	Restaurant	MieJus.Tikungan	Jalan Gatot Subroto 1
+-6.90960	109.53315	22	Health	Klinik Pratama Huwa Yasyfiin	Jl. Raya Ahmad Yani Selatan No.38
+-6.90977	109.52972	31	Other places	Jembatan Juwet	Jl. Raya Comal Baru Barat
+-6.90978	109.55759	38	Shop	Zevin Kids	Jalan Raya Sukorejo 4
+-6.90979	109.53161	14	Restaurant	Waroeng Penyet Spesial	Jl Tugu Pahlawan, Kel. Purwoharjo Kec. Comal
+-6.90984	109.51359	53	Other places	TKR Sakura Seal Manufaktur Indonesia	Jl. Comal Baru, Sewuni, Ujunggede, Kec. Ampelgading, Kabupat
+-6.90986	109.53330	29	Bank	Uba	Pemalang
+-6.90994	109.57700	33	Government office	TPU Desa Tengeng Wetan	Pekalongan
+-6.91001	109.54636	39	Shop	RK colection	Dukuh bendo, RT.02/RW.03
+-6.91005	109.55755	18	Shop	Bagazo store	Jl. Sukorejo Tumbal
+-6.91008	109.55596	33	Minimarket	Kios Bahagia Mbak Puput	Dk legenuk rt/rw 003/007 Desa
+-6.91015	109.55619	37	Shop	Grosir Hem Lucio	sukorejo arjosari kec ulujami kab pemalang
+-6.91026	109.53323	37	Bank	Bank Mandiri KCP Comal	Jl. Raya Ahmad Yani Ruko Blk. A No.10
+-6.91038	109.52628	41	Other places	Lapangan Ujung Gede Ampelgading	Pemalang
+-6.91039	109.53311	1	Cafe	Le'Gita Coffee and Donuts	Komplek Ruko, Jl. Raya Ahmad Yani Jl. Grand Comal Residence
+-6.91039	109.55730	37	Shop	Arist fashion design	Pemalang
+-6.91043	109.53332	14	Bank	BCA	KCP Comal, Grand Comal Residence Blok EA A19-20
+-6.91058	109.57366	55	Other places	Ayra Laundry	Jl. Raya Wonosari
+-6.91061	109.53822	35	Restaurant	Warung Makan Mbak Cus	Pemalang
+-6.91064	109.53319	14	Bank	Bank Central Asia	Jalan Raya Ahmad Yani 20 Blok EA A19
+-6.91065	109.53306	20	Shop	Legita coffee & resto	Ruko grand comal
+-6.91074	109.53369	4	Hotel	Grand Comal Residence	Ruko Emerald Orchid, Jl. Raya Ahmad Yani Blok B8
+-6.91085	109.53378	25	Restaurant	Pandawa Resto	Ruko, Jl. Grand Comal Residence No.08 - 09 Blok EAC
+-6.91091	109.53350	39	Beauty and barber	Fifi Skin Clinic Comal	Jl. Grand Comal Residence No.6 blok AE
+-6.91092	109.52364	32	Restaurant	Candra Mie Ayam Bakso Seblak Corndog Waffle	Jl. Nusa Indah Dalam No.23
+-6.91112	109.53316	26	Bank	Bank BRI Pasar Comal	Jl. Grand Comal Residence
+-6.91134	109.57371	27	Government office	Balai Desa Wonosari	Pekalongan
+-6.91181	109.52301	8	Shop	Mutif store Ampelgading	Ruko Losari Center, Jl. Raya Losari
+-6.91194	109.52309	30	Car and motorbike	IRS Speed Shop	Jl. Raya Losari
+-6.91221	109.53352	18	Cafe	Warung Soto Enak Boyolali	Jl. Raya Gebyog
+-6.91226	109.53341	24	Church	GPIB Betlehem Comal	Jl. Raya Gebyog
+-6.91252	109.53629	38	Sport	Matahari Sport	Unnamed Road
+-6.91255	109.52287	35	Shop	Alesha Fashion	Jl. Raya Losari_ruko
+-6.91267	109.52286	9	Shop	Ardan Collections	Jalan Raya Losari Kompleks Pertokoan Losari Indah, Blok A1
+-6.91278	109.53236	27	Shop	Kios Aneka Buah Comal	Pemalang
+-6.91322	109.53255	29	Shop	ELBEE Collection	jalan batako raya desa bejagan purwosari rt 01 rw 06 kecamat
+-6.91328	109.53316	64	Car and motorbike	Kate Racing 67	Jl. Raya Gebyog
+-6.91333	109.55590	47	Shop	Kemeja fhasion	Pemalang
+-6.91345	109.54173	39	Restaurant	Meriem Hot Plato Ayam Geprek	Bayatan
+-6.91380	109.58061	28	Government office	Kantor Kepala Desa Tengeng Wetan	Pekalongan
+-6.91387	109.53494	30	Other places	Kmc Photo Studio Comal	Pemalang
+-6.91401	109.52271	22	Mosque	Masjid Al Falah	Pemalang
+-6.91437	109.53345	0	Shop	IRP Komputer	Jl. Raya Gebyog No.22
+-6.91438	109.53350	31	Beauty and barber	Salon Atien	Jalan Raya Gebyog Dukuh
+-6.91460	109.53801	10	Shop	Bundakids Collection	Jl. Merpati sijambu No.raya
+-6.91462	109.53774	26	Government office	Balai Desa Pecangakan	Jalan Merapi Raya 30
+-6.91476	109.54302	2	Shop	Mommi Heppi Kids and Baby Shop	Jalan Raya Purwosari- Pecangakan. Dukuh Beji Wetan , Desa. P
+-6.91478	109.53370	9	Shop	Raiza Butik	Jl. Raya Gebyok Jl. Dusun Gedangan No.30
+-6.91482	109.53837	29	Beauty and barber	Salon Kartini	Jl. Merapi Raya No.15
+-6.91490	109.54264	62	Other places	Jastrik Fafa & Laundry	Jl. Raya Gebyog
+-6.91496	109.54187	33	Beauty and barber	Dini Salon dan Rias Pengantin	Unnamed Road
+-6.91507	109.55489	38	Shop	Bruzz Genuine Store	Unnamed Road
+-6.91510	109.52409	16	Beach	Pantai Kertosari Pemalang	Pemalang
+-6.91513	109.51801	28	School	Ponpes KH Zainal Asyikin	Jalan Raya Banglarangan
+-6.91527	109.53386	8	Bank	Kospin Mitra Usaha	Jl. Raya Gebyog No.63
+-6.91528	109.52271	29	Other places	Balai Desa Losari	Jalan Raya Losari Ampelgadiing
+-6.91535	109.52244	44	Shop	kemco	desa Losari karet rt01 RW02 Ampelgading Pemalang Jawa Tengah
+-6.91538	109.53825	35	Shop	Konveksi grosir kemeja pria brands JENKS.apprel”	Desa pecangakan Dukuh sijambu, RT.005/RW.001
+-6.91539	109.52223	9	Shop	Toko Tiga Putra	Jl. Raya Losari No.184
+-6.91543	109.54465	22	School	SD Negeri 01 Pecangakan	Pemalang
+-6.91546	109.53374	60	Other places	Steam Motor Usaha Resik	Jalan Raya Pendowo
+-6.91566	109.54523	4	School	Pesantren Baitul Izzah	Jalan dahlia dusun 3 rt 01 rw 03 desa Pecangakan, Comal
+-6.91566	109.54523	51	Car and motorbike	Rdsinarlas	Pecangakan comal
+-6.91572	109.54437	45	Beauty and barber	Kanaya griya manten	Unnamed Road
+-6.91577	109.53378	4	Restaurant	Bakso Bang Alex	Jalan Raya Gebyog
+-6.91604	109.52115	25	Hospital	Puskesmas Losari	Jl. Raya Losari
+-6.91630	109.51794	29	Restaurant	Mie Ayam Bakso Manshurin	Jl. Raya Banglarangan
+-6.91643	109.56512	46	Shop	Lia Fashion and Boutique	Ruko Duta Permai 7, Jalan Raya Sragi, Kaliwungu
+-6.91659	109.51705	14	Pharmacy	Apotek Comal	Jalan A Yani 105
+-6.91659	109.51705	27	Shop	Bos Mercon Comal	Jl Himalaya no 144 Butak Pecangakan
+-6.91659	109.51785	5	Shop	Aziziah Collection	Jalan Raya
+-6.91667	109.56699	24	School	SMP N 4 Sragi	Sragi, Pekalongan
+-6.91667	109.56699	28	Restaurant	Nyoklat Sragi	Jl. Raya Sragi - Depan BTM Muhammadiyah
+-6.91667	109.56699	28	Restaurant	Pantura Nasgor	Sragi pekalongan
+-6.91667	109.56699	3	Shop	Adinesstar Tropical Fish Indonesia	Jalan Raya Sragi 5
+-6.91677	109.59978	28	Mosque	Masjid Baru NU Tunjungsari	Jl. Innova No.372
+-6.91683	109.51651	37	School	yeniscom	Pemalang
+-6.91707	109.56698	66	Other places	PTP Nusantara IX	Ds. Sragi
+-6.91758	109.55692	49	Other places	Deswita kolam minapadi Sukorejo Arjosari Ulujami Pemalang Jateng	jl.ambo -- tumbal Sukorejo\n
+-6.91813	109.55515	67	Other places	Chis clothing merpati team	Jalan Raya Sukorejo 10
+-6.91837	109.53402	26	Shop	Syahlevy STORE	Desa Gebyog Comal
+-6.91865	109.56196	28	Restaurant	RM Pak Kardi special Kepiting	Jl. Raya Sragi Comal
+-6.91870	109.59625	32	Other places	Puskesmas Desa Tunjungsari	Gang Kempel
+-6.91896	109.55028	36	School	SDN 01 Tumbal	Jl. Raya Tumbal No.51
+-6.91899	109.52003	48	Other places	Herni Stokis Milagros Ampelgading	Jl. Loboyo, RT.:002/004
+-6.91901	109.50339	27	Cafe	QUEEN CAFE	Karangtengah,warungpring pemalang
+-6.91932	109.58572	45	Shop	Saemoro Store	Jl. Kyai Ngabehi Bahurekso
+-6.91982	109.51727	69	Other places	Kios WiFi	Jalan Raya Banglarangan 12
+-6.91990	109.53370	49	Other places	Cemoro_sewu	Jalan Raya Pendowo 15
+-6.91993	109.50991	32	Beauty and barber	Potong Rambut	Jl.Pandan Sari, RT.012/RW.003
+-6.92014	109.55267	29	Government office	Kantor Kepala Desa Tumbal	Pemalang
+-6.92026	109.51699	31	Government office	Balai Desa Banglarangan	Pemalang
+-6.92032	109.51729	-14	Indomaret	Indomaret Banglarangan	8f8d88a98a4999b
+-6.92037	109.56951	46	Other places	Jembatan kedungjaran	Jalan Raya Sragi 5
+-6.92041	109.57903	39	Other places	RKMdesign	desa Tengengwetan rt 03 / rw 04
+-6.92047	109.56982	47	Other places	MItra Jaya Komputer	Jalan Raya Sipait 2
+-6.92062	109.59572	45	Shop	TEH RAJA racikan teh solo	Desa tunjungsari kecamatan siwalan kabupaten pekalongan
+-6.92063	109.51724	22	Shop	Pusat Kaos Ardan, 0858 6554 0971	Marketing Office ARDAN KAOS Jl. Raya Losari RT 6 RW 2 (Sebel
+-6.92073	109.54317	42	Other places	Gintung, Pecangakan, Comal	Pemalang
+-6.92076	109.53897	39	Mosque	Mushola Al Muttaqin	Pemalang
+-6.92100	109.55079	30	Mosque	Musholla Nurul Iman	Jalan Raya Tumbal Comal
+-6.92101	109.57182	37	Shop	bomber audio mobil	Perumahan Paraduta, Tegalontar, Blok C 9
+-6.92116	109.50866	56	Other places	TPQ Al Fatah	Jl. Wonogati
+-6.92200	109.51391	29	Government office	Kantor Kepala Desa Banglarangan	Pemalang
+-6.92211	109.50648	25	Shop	Galeri Eka Babyshop	Ds Ampelgading RT 03 RW 01 Kec. Ampelgading
+-6.92216	109.56374	33	School	TK Cempaka	Pekalongan
+-6.92221	109.57161	29	Hotel	Perumahan Paraduta Sragi	Pekalongan
+-6.92255	109.57150	39	Shop	BATIK DVIN	Perumahan Paraduta
+-6.92263	109.55913	24	Mosque	Masjid Jami' Al-Amin	Pemalang
+-6.92279	109.53503	67	Other places	jual mobil	kode
+-6.92282	109.56826	34	Other places	SMK 1 Sragi Pekalongan	Jalan Raya Sragi 139
+-6.92300	109.50899	6	Mosque	Masjid Istiqomatul Umat	Jalan Wonogati No. 100, Ampelgading
+-6.92303	109.56884	62	Beauty and barber	Barber Shop Potong Rambut	Pekalongan
+-6.92310	109.53721	44	Beauty and barber	Salon kecantikan dan Rias pengantin comal,kabupaten Pemalang	Jalan Raya Comal Sragi 23
+-6.92327	109.56898	1	Hospital	Puskesmas Sragi	Jl. Raya Sragi No.139
+-6.92333	109.51052	16	Government office	Kantor Kecamatan Ampelgading	Jl. Raya Ampelgading No.98
+-6.92334	109.55909	24	Restaurant	Bakso Goyang Lidah	Pemalang
+-6.92336	109.50962	6	School	TK Pertiwi Karangtengah	Jl. Raya Karangtengah
+-6.92345	109.51193	34	Other places	Budidaya Cacing Omrip	Jl. Raya Ampelgading No.81
+-6.92348	109.56875	32	Other places	Polsek Sragi	Jl. Sragi No.138, RW.RT 2
+-6.92360	109.56786	17	School	SMPN 1 Sragi	Jl. Raya Sragi No.137
+-6.92382	109.57101	35	Other places	Stasiun Sragi	Sragi
+-6.92416	109.56831	28	Hospital	Klinik dokter bpjs	Pekalongan
+-6.92422	109.53263	32	Restaurant	Roti RA	Pemalang
+-6.92424	109.53289	34	Restaurant	Bakso Tikungan Pak H. Khasani	Jl. Pendowo Tiga No.Desa
+-6.92429	109.53210	28	School	TK Pertiwi Pendowo	Jalan Raya Pendowo
+-6.92467	109.56840	8	Shop	Hr PARFUM	Raya Sipait No.51
+-6.92474	109.53038	37	Shop	Titie Kosmetik	pendowo
+-6.92478	109.56840	14	Restaurant	Rocket Chicken Sragi	Raya Sipait No.51
+-6.92500	109.55861	41	Other places	Kali Silumpina	Pekalongan
+-6.92505	109.50837	4	Bank	BRI Unit Ampelgading	Jl. Raya Ampelgading, RT.05/RW.03
+-6.92509	109.55721	39	Shop	Stockist Milagros Sragi	Jalan Raya
+-6.92511	109.55885	9	Restaurant	Raja Bakar Resto	Jl. Raya Tumbal-Sragi Pesantren Sragi Kab. Pekalongan
+-6.92519	109.52409	37	Hotel	Rumah Pelangi Athaya	Jl. Bima
+-6.92528	109.50694	38	Other places	Kali Semangu	Pemalang
+-6.92551	109.55453	39	Shop	ayugrosirkaos	Jalan Sakura II 3
+-6.92562	109.52864	24	Shop	Pendowo Toserba	Jl Raya Pendowo Bodeh
+-6.92562	109.54538	45	Shop	klambindo	Jl. Durian Rt. 04 Rw. 01 no. 04, Dukuh
+-6.92573	109.57005	33	Government office	Makam Dukuh Jatimalang	Pekalongan
+-6.92577	109.56510	2	Restaurant	Toko Plastik Bunda	Jalan Klunjukan, Kec. Sragi, Kab. Pekalongan
+-6.92580	109.56516	40	Restaurant	Ellita Sragi 1	jl.raya Sragi-Kesesi,ringinpitu,Sragi, Pekalongan
+-6.92581	109.52841	30	Other places	Pendowo	Pendowo
+-6.92584	109.55578	51	Other places	Dompet Kulit Asli	Jalan Sakura II 3
+-6.92586	109.52300	14	Shop	Semesta Studio 2	3GFF+M84, Jl. Arjuna, RT.02/RW.01, Pendowo Dua, Pendowo, Kec
+-6.92586	109.52371	8	School	SD Negeri 03 Pendowo	JL. Arjuna, No. 56, Pendowo, Bodeh
+-6.92609	109.52820	42	Other places	Ipnu-ippnu Pendowo	desa Pendowo kecamatan Bodeh kabupaten Pemalang
+-6.92610	109.52466	53	Other places	arabella beauty	gang arjuna, gembyang
+-6.92612	109.55997	28	Restaurant	Marwa Pizza	gombong no 36 rt 001 rw 009 desa bulakpelem
+-6.92615	109.57048	6	School	Pondok Pesantren Manufa Sragi	Jl. Raya Jatimalang No.8694
+-6.92616	109.57057	28	School	Tpq Nurul Furqon Jatimalang	Pekalongan
+-6.92624	109.56317	33	Government office	Makam Kyai Gede Santren	Pabrik Gula
+-6.92628	109.58385	31	Mosque	Mushola Kentung Tegalontar	Pekalongan
+-6.92633	109.56475	32	Government office	KUA SRAGI	Jl. Raya Sragi No.45
+-6.92636	109.55993	44	Other places	UD. Sukses Mandiri Rakindo	Basaran, Purworejo
+-6.92638	109.55991	46	Other places	Jembatan kedungjaran	Jalan Raya Sragi 5
+-6.92642	109.56757	31	Shop	Sablon Kaos Lbe Sragi	Pekalongan
+-6.92644	109.56506	28	Restaurant	WM Bu Kanti	51155, Jl. Desa Mejasem
+-6.92646	109.56231	28	Restaurant	Pujasera Sragi II	Pekalongan
+-6.92647	109.56704	8	Shop	Pegadaian UPC Sragi	Jl. Raya No.235
+-6.92650	109.56788	25	Restaurant	Pujasera Sragi	Pekalongan
+-6.92651	109.59227	65	Other places	Jembatan begal	Pekalongan
+-6.92652	109.54396	43	Shop	Alza Konveksi	Unnamed Road
+-6.92652	109.56364	30	Other places	PT Wijaya Laras Alifindo	Jl. Raya Sragi PERUMAHAN DINAS PABRIK GULA PTPN IX No.5
+-6.92653	109.56483	34	Beauty and barber	Pangkas Rambut 77	Jl. Sragi No.1060
+-6.92654	109.56653	16	Bank	Bank BRI UNIT Sragi	Pekalongan
+-6.92655	109.56778	7	Mosque	Masjid Besar Baiturrokhim Sragi	Pujasera Sragi
+-6.92656	109.56460	23	School	TK PG Sragi	Jl. Sragi
+-6.92657	109.56343	1	Restaurant	Omah Carkonah	Jl. Raya Sragi No.6
+-6.92658	109.56665	1	Indomaret	Indomaret Sragi	Jl. Raya Sragi No.503
+-6.92661	109.56562	13	Bank	BTM Sragi	Jl. Raya Sragi No.45
+-6.92661	109.56928	45	Shop	Grosir Kemeja Flanel Pria Wanita	Masjid Besar Baiturrochim, Jalan Jatimalang RT 02 RW 04 No
+-6.92662	109.56667	33	Other places	Klinik Eny Medika	Jl. Raya Sragi No.1006
+-6.92664	109.56320	4	Cafe	Teman Semeja Coffee and Space	Rumah dinas No.7 PG, Jl. Raya Sragi
+-6.92664	109.56583	25	Government office	Kantor Kelurahan Sragi	Jalan Raya
+-6.92669	109.56653	-12	Alfamart	Alfamart Sragi	Pekalongan
+-6.92671	109.56774	10	Shop	Zeppine Fashion	Jl. Raya Sragi
+-6.92672	109.56557	30	Mosque	Masjid AT TAQWA Sragi	Jalan Raya
+-6.92677	109.56544	25	Car and motorbike	Ahass Agung Kusuma Sragi	Jl. Raya Sragi, selatan SPBU Sragi - Pekalongan
+-6.92677	109.56670	28	Bank	PD.BKK Cabang Sragi	Pekalongan
+-6.92678	109.56851	32	Cafe	Kebab Turki Spesial Sragi	Jl. Raya Jatimalang
+-6.92687	109.50728	24	Mosque	Masjid Jami Baiturrahman	Jalan Raya Ampel Gading
+-6.92695	109.56885	9	Shop	ABAH CELL	Jl. Raya Jatimalang
+-6.92695	109.56893	33	Other places	Kedai Ben-Tho	Jl. Raya Jatimalang
+-6.92713	109.57007	34	Other places	Cloudy Cell	Dk Jatimalang, RT.02/RW.04
+-6.92714	109.57011	59	Other places	Eka Tronika	Pekalongan
+-6.92722	109.56876	34	Other places	Tonto Kacang Pak Kaji Khozen	Jl. Raya Jatimalang
+-6.92728	109.56544	44	Other places	PG Sragi	Jalan Raya Desa 34
+-6.92739	109.57264	8	Shop	BeeBee Butik	Jl. Raya Tegalontar No.140
+-6.92743	109.56746	45	Government office	Dinas PSDAESDM	Jl. Raya Sragi No.505
+-6.92755	109.56356	41	Restaurant	Nasi Kenyang 23	Jalan Ringin Pitu No.19
+-6.92765	109.57638	47	Other places	Faozi tegalontar	Pekalongan Kabupaten
+-6.92774	109.57523	33	Other places	Depot Air Minum Mineral Damiu Taqua	Jl. Raya Jatimalang
+-6.92775	109.57394	7	Cafe	FairY NeT - Sragi Pekalongan	Jl tegalontar - sragi
+-6.92790	109.57555	42	Other places	Rony bike28	Jatimalang - sragi
+-6.92790	109.57555	8	School	Pondok Pesantren Manufa Sragi	Dukuh Jatimalang Sragi
+-6.92793	109.57420	34	Restaurant	Soto Kudus Jayin	Jalan Raya
+-6.92795	109.57553	24	School	Jatimalang Sragi	Pekalongan
+-6.92813	109.56728	32	School	SDN 01 Sragi	Pekalongan
+-6.92815	109.56559	43	Restaurant	Bumbu Dapur Sragi	jl. Raya Sragi Pekalongan 51155
+-6.92822	109.56286	35	Restaurant	Mie Ayam Bang Pi'i	Pekalongan
+-6.92845	109.56599	13	Church	GKBI Purwodadi Sragi	Pekalongan
+-6.92845	109.56599	14	Shop	Toko bangunan sanjaya	Jalan Raya Bulakpelem Sragi
+-6.92845	109.56599	17	School	Sekolah Dasar Negeri Purwodadi	Pekalongan
+-6.92845	109.56599	29	Other places	Toko Belanza Sragi	Sragi Kel., Sragi, Pekalongan Kabupaten, Indonesia
+-6.92845	109.56599	41	Shop	Moch Rizki Farm	Alamat: Kalijambe, Kec. Sragi, Kabupaten Pekalongan, Jawa Te
+-6.92845	109.56599	5	Government office	Puskesmas Siwalan	Jalan Raya Pait-Sragi (Jl. Raya Tengeng Wetan)
+-6.92845	109.56599	55	Other places	OMJ JEANS	Sragi Kel., Sragi, Pekalongan, Indonesia
+-6.92845	109.56599	72	Other places	grosirkemejapekalongan	Jl. raya sragi
+-6.92848	109.56755	18	Shop	Toserba Huda Putra	Pekalongan
+-6.92855	109.56741	28	Cafe	Nyocolate Factory Sragi	Pekalongan
+-6.92859	109.58324	40	Shop	Percetakan Boto	Pekalongan
+-6.92878	109.56714	8	Cafe	SRAGI Corner	Jalan Raya Sragi 519
+-6.92881	109.56573	53	Other places	ADR GROUP	Dk. Keyudan, Rt 2/Rw 2, Ds. Ketanon Ageng, Kec. Sragi
+-6.92896	109.56733	54	Other places	Jembatan Tentrem	Jl. Raya Sragi No.45
+-6.92921	109.56345	62	Beauty and barber	Rias Pengantin CANTIKA	Pekalongan
+-6.92978	109.56458	41	Shop	Mami Rak NN	Jl. Raya Tentrem
+-6.92983	109.56715	71	Other places	Bekam Ruqyah Pijat Syaraf	Jl. Raya Sragi - Kesesi
+-6.92984	109.57368	47	Restaurant	Nyidam Me	dk serut
+-6.92985	109.57471	9	Shop	Loso Store	Tegalontar Kel., Sragi, Pekalongan Kabupaten, Indonesia
+-6.93039	109.57735	2	School	Pondok Pesantren Asy-Syafi'iyah Tegalontar	Pegirikan Tegalontar
+-6.93039	109.57735	25	Shop	Racun Shopee Termurah	Pekalongan
+-6.93054	109.58578	33	Other places	Tolani MESIN - Pekalongan	Jl. Innova, Dk. Klanyah, Ds. Tunjungsari, Kec. Siwalan, Kab
+-6.93068	109.56658	65	Other places	Pusat Mahar Murah	Putri Diana Sragi, Ruko Duta Sragi Permai No 4
+-6.93084	109.54731	42	Other places	Cahaya print	jl. sakura II dukuh krandon rt2 rw.7 ds. sijeruk
+-6.93087	109.54731	52	Other places	Warta Desa Sijeruk	Desa Sijeruk Kecamatan Sragi
+-6.93110	109.54671	35	School	Rias Pengantin Anggun Sragi	Jalan Raya Sijeruk 2
+-6.93146	109.56553	6	Restaurant	Rumah Makan BU NANA	Jl. Raya Sragi No.72
+-6.93159	109.56541	34	Restaurant	Warung Sate Putra Adhi	Jl. Raya Sragi No.45
+-6.93211	109.56470	36	Cafe	SRAGI Corner	Jalan Raya Sragi 519
+-6.93213	109.56635	14	Hotel	Perumahan Griya Sragi Indah Pekalongan	Jln. Semeru. 369 Perum GSI Sragi
+-6.93221	109.56496	65	Beauty and barber	Brothers Barbershop	Jalan Raya
+-6.93247	109.56466	-12	Gas station	Spbu Sragi	Pekalongan
+-6.93279	109.51873	51	Other places	Kandang Azda Jaya Farm	Desa Kelangdepok, Kecamatan Bodeh, Kabupaten Pemalang, Provi
+-6.93287	109.50448	10	Restaurant	Pasar Blimbing	Jl. Raya Ampelgading No.126
+-6.93289	109.56491	35	Restaurant	Toko Sembako dan Buah Bu Tatik	Jl. Raya Purwodadi
+-6.93300	109.56668	51	Other places	SDIT Mutiara Amanah Sragi	Pekalongan
+-6.93321	109.56501	66	Other places	J&T Express Sragi	Pekalongan
+-6.93342	109.56077	31	Sport	Lapangan Tegalpacing Bulakpelem	Pekalongan
+-6.93350	109.56266	36	Shop	Maz Agus PS	Pemalang - Batang Toll Rd
+-6.93439	109.50246	29	School	PKBM Ngudi Ilmu Barokah	Pemalang
+-6.93463	109.50301	72	Other places	MS Steel	Jalan Raya, Jatingarang, Jatirejo, Ampelgading, Pemalang Reg
+-6.93471	109.50229	33	Government office	Balai Desa Blimbing	Jl. karang taruna
+-6.93488	109.50396	26	Shop	Toko Griya Khanza	Pemalang
+-6.93494	109.57079	40	Other places	Base Camp Sragi Pt.sumber Mitra Jaya	Jl.Pemalang Batang Tol Road ,kec.sragi ,kab.pekalongan
+-6.93518	109.55470	37	Restaurant	Warung Bakso Pak Jangkung	Pekalongan
+-6.93565	109.56490	58	Other places	Lapangan Olahraga Desa Purwodadi	Pekalongan
+-6.93567	109.50050	30	Minimarket	Putra Goda Cell	Desa No.38
+-6.93613	109.56167	7	Restaurant	Angkringan jadoel	Jalan Raya
+-6.93658	109.50387	14	Restaurant	Lesehan Mbak Ci	Jl Karangtalok
+-6.93658	109.59399	65	Other places	Sembung jambu	8/2
+-6.93683	109.56124	37	Bank	PD BKK Sragi	Jl. Raya
+-6.93692	109.50404	31	Car and motorbike	Via ban motor	Jl. Raya Karangtalok
+-6.93702	109.56070	9	School	SMAN 1 Sragi	Jl. Raya
+-6.93714	109.56121	14	Government office	Kantor Kecamatan Sragi	Jalan Raya Sragi 591
+-6.93782	109.56047	33	Restaurant	Mie ayam Castam	Jalan Bulak Pelem
+-6.93787	109.56036	7	Restaurant	Mie Ayam Tenda Biru (castam)	Pekalongan
+-6.93847	109.58676	20	Mosque	Yayasan Walisongo Klunjukan	Pekalongan
+-6.93849	109.50456	27	Beauty and barber	Aldila Salon	Jl. Raya Karangtalok
+-6.93851	109.50451	39	Other places	Merdekanet Pop Amga	Jl. Raya Karangtalok
+-6.93878	109.51443	6	School	SDN Muncang 02	JL. Samba Desa Muncang RT 08 / RW 01, Kec. Bodeh
+-6.93881	109.56731	44	Other places	ppkfm sragi	Jl. Raya purwodadi-bojong No.75
+-6.93883	109.56741	2	Minimarket	manis mart sragi	Jl. Raya Purwodadi
+-6.93914	109.55127	33	Restaurant	Camila Frozen Food	Gg. Duku
+-6.93921	109.56685	64	Other places	Nabila Putri	Purwodadi Sragi
+-6.93921	109.56685	64	Other places	Sheil4 Rose	Purwodadi, Sragi
+-6.93963	109.53404	59	Other places	EMERZED / Mirza ZDesign (Sablon Cup)	Pekalongan
+-6.93985	109.59049	8	Shop	Bakoel Teknik	Gg. Pemuda
+-6.94056	109.57100	35	Other places	Stasiun Sragi	Sragi
+-6.94107	109.59056	46	Other places	SMPN 4 Sragi	Pekalongan
+-6.94118	109.53558	6	Mosque	Masjid Miftakhul Jannah	pekijingan ds.krasak agenk kec.sragi
+-6.94138	109.55000	38	Beauty and barber	Mbs salon tegalsuruh	Mbs salon
+-6.94166	109.55527	38	Other places	SMA 1 Sragi Pekalongan	Jalan Raya Bulak Pelem, Sragi
+-6.94189	109.55447	49	Car and motorbike	Bengkel PK sport	Jl. Kyai Muhammad Al-Khidhir
+-6.94213	109.53317	34	Government office	Makam Pekijingan	Pekalongan
+-6.94230	109.54684	51	Car and motorbike	Garasi Yoga Motor	Desa Tegalsuruh Kecamatan Sragi
+-6.94230	109.59058	28	Shop	Toko Ziyaadah	Pekalongan
+-6.94250	109.54166	40	Other places	Kali Mundu (vattendrag i Indonesien, Jawa Tengah, lat -6,94, long 109	Pekalongan
+-6.94313	109.54545	42	Other places	Warung62	Desa Tegalsuruh
+-6.94313	109.54545	57	Other places	Angsa Team	Pekalongan
+-6.94321	109.59275	16	School	SDN 02 Klunjukan	JL. Desa, RT.1/RW.3
+-6.94367	109.50436	26	Government office	Kantor Kepala Desa Karangtalok	Pemalang
+-6.94374	109.51244	51	Other places	Penabesi Woodcuts	Gg. Hudowo RT 21 RW 02 No. 28
+-6.94446	109.50433	42	Restaurant	Surya Tani	Jl. Raya Karangtalok
+-6.94537	109.52495	34	Other places	Pabrik Gula Sragi	Jl. Raya Sragi
+-6.94537	109.52495	38	Car and motorbike	Vio Astra Motor Bojong- Kajen, Pekalongan Jawa Tengah	jalan raya Bojong, wiroditan
+-6.94562	109.50626	11	Shop	Chumbaes	Gg. Asem I
+-6.94569	109.50429	28	Mosque	Mushola Baitun Na'im	Jl. Raya Karangtalok - Ampelgading
+-6.94623	109.50429	54	Beauty and barber	Al qarni joe	Jalan Raya Ampel Gading 12
+-6.94691	109.52245	68	Other places	IKA Glow Beauty	Unnamed Road
+-6.94707	109.52222	38	Shop	Pisang MONGKY	Jl. Raya Krasakageng
+-6.94750	109.51259	40	Other places	Kali Gawe (vattendrag i Indonesien, Jawa Tengah, lat -6,95, long 109,5	Pemalang
+-6.94771	109.51382	42	Other places	Desa Ketanonageng, Sragi, Pekalongan	Desa Ketanonageng
+-6.94785	109.51219	30	Beauty and barber	Screamcut Majestic Barbershop	Screamcut Majestic Barbershop https://maps.app.goo.gl/zTtuVe
+-6.94810	109.52383	34	Other places	Ari Print	Jl. Raya Krasakageng
+-6.94867	109.58729	50	Other places	Pasar Desa Kedungjaran	Desa Kedungjaran Kecamatan Sragi Pekalongan
+-6.94886	109.50909	40	Other places	Dunia Bambu	Jalan Raya Karangtalok 5
+-6.94896	109.59908	4	School	SMK Muhammadiyah Bojong	Jl. Desa Sembungjambu
+-6.94916	109.50944	46	Shop	Acinda Hijab	Gg. Prahu
+-6.94940	109.58995	31	Car and motorbike	Bengkel Tojeh Jaya Motor	Jl. Kedung Jaran
+-6.94972	109.51269	21	Restaurant	Rumah Makan Kebun Jeruk	Pekalongan
+-6.94980	109.52170	37	Restaurant	Warung Pak Watmo	Pekalongan
+-6.95000	109.60000	24	Restaurant	Gelateria Padovana	via delle Cisterne, 99
+-6.95027	109.59141	34	Shop	Riwanto & winda Batik	Desa Kedungkaran
+-6.95032	109.52000	30	Restaurant	Warung Lotek Mak Bodong	Dk. Tempuran
+-6.95050	109.59316	56	Other places	Kali Sragi	Pekalongan
+-6.95060	109.59530	4	School	Smk Islam Bojong	Jl. Raya Karangsari-Bojong
+-6.95088	109.55614	19	Shop	DINA JAYA Pekalongan	Jalan Puri Utara II B 33
+-6.95101	109.51348	42	Other places	Desa Ketanonageng, Sragi, Pekalongan	Desa Ketanonageng
+-6.95103	109.55164	27	Restaurant	Marwa Pizza	Dukuh gombong No.36, RT.1/RW.9
+-6.95111	109.54249	40	Other places	Kali Winong (vattendrag i Indonesien, Jawa Tengah, lat -6,95, long 109	Pekalongan Kabupaten
+-6.95132	109.59149	28	Minimarket	Irwan Kangen Water	8f8d88ab300da53
+-6.95140	109.50013	39	Other places	Merdeka Steel	gg. ujung alit karangtalok
+-6.95244	109.51228	6	School	SD Negeri Ketanon Sragi	Jl. Desa Ketanonageng Kecamatan Sragi
+-6.95251	109.51073	53	Beauty and barber	GOVE HOME NIKEN muncang	JL. Raya Muncang, Rt 25/Rw 02, belakang indomart baru , Munc
+-6.95254	109.53644	40	Beauty and barber	Rias Pengantin Indah	dukuh winong, Jl. Sumub Lor
+-6.95363	109.50909	27	Restaurant	Toko Artha	8f8d88a8e3a2019
+-6.95438	109.52959	25	Government office	TPU Sogo	Pekalongan
+-6.95491	109.50826	39	Bank	Bri Unit Muncang	Jl. Raya Pendowo - Bodeh
+-6.95504	109.50802	33	Car and motorbike	ASW Motor	Pemalang
+-6.95554	109.50764	14	School	SD Negeri 1 Muncan	Jalan Raya Muncang
+-6.95591	109.50730	18	Government office	Kantor Panwas Kecamatan Bodeh	Pemalang
+-6.95602	109.54440	14	School	Pon Pes Manufa Sragi	Pekalongan
+-6.95602	109.54440	20	Restaurant	Mie Remen Sragi	Jl.Raya Tegalontar, Sragi, Kab.Pekalongan
+-6.95602	109.54440	27	Government office	Kuburan Desa Blacanan Cokra Kecamatan Siwalan Kabupaten Pekalongan	Blacok
+-6.95602	109.54440	68	Other places	Lovelly Invitation	Pekalongan Kabupaten
+-6.95602	109.54442	3	Hotel	Gombong, Bulak Pelem, Sragi	Gombong Dua, Bulak Pelem, Sragi
+-6.95616	109.50710	26	Pharmacy	Apotek Muncang	Pemalang
+-6.95617	109.59822	3	Minimarket	Toko Almira	Jalan Bojonglor, RT.13/RW.04
+-6.95662	109.50728	29	Restaurant	TOKO YULIA	Pemalang
+-6.95693	109.50764	50	Car and motorbike	onoservismotor	Pemalang
+-6.95701	109.50657	40	Other places	Bintang audio sound	Bintang audio sound sistem desa muncang kebadinan kec bodeh
+-6.95820	109.50559	3	Restaurant	Warung soto mba ru	Jl. Raya Pendowo - Bodeh Dusun IV No.15A, RT.033/RW.004
+-6.95849	109.57687	31	School	SDN 01 Purworejo	Jalan Desa
+-6.95873	109.57903	37	Other places	Kali Buangan	Pekalongan
+-6.95893	109.55442	42	Beauty and barber	Zam-Zam Cosmetics	Pekalongan
+-6.95912	109.50629	38	Restaurant	Trez Sukses Jaya	Pemalang
+-6.95915	109.51172	53	Other places	Cikulur Pokdarwis	Jl Menoreh Raya Pekuluran
+-6.96050	109.50587	50	Other places	Famasha	Unnamed Road
+-6.96059	109.55074	3	Restaurant	SATE MBK ANIK Kalijambe	Kalijambe sragi
+-6.96077	109.52869	58	Other places	Kamilah Pampers	Jalan Raya
+-6.96087	109.50536	22	Restaurant	Warung Pecel & Keong Hj. Mak Kiwil	Pemalang
+-6.96130	109.53869	43	Sport	Lapangan B Tangkis	Pekalongan
+-6.96145	109.55368	28	Shop	Ankerbettafish	jalan smp 4 sragi gg.pemuda
+-6.96146	109.55404	1	Health	Puskesmas Sragi II	Jl. Raya Kalijambe No. 728 Kecamatan Sragi Kabupaten Pekalon
+-6.96165	109.55423	27	School	SMP 2 Sragi	SMP Negeri 2 Sragi, Gandulan Kidul
+-6.96199	109.52101	48	Shop	AijazCollection03	Bulaksari
+-6.96214	109.55308	4	Mosque	Masjid Al-Huda	Jl. Raya Kalijambe No.13
+-6.96238	109.55380	14	Market	Pasar Kalijambe	Jalan Raya Kalijambe 215
+-6.96238	109.55380	52	Other places	Pasar Kalijambe	Jl. Raya Kalijambe No.215
+-6.96256	109.55285	43	Restaurant	Waroeng Bejo	Pekalongan
+-6.96267	109.56618	40	Shop	Kesya craft	Kesya Craft , randumuktiwaren ,bojong
+-6.96284	109.52528	53	Other places	SMP Negeri 3	Jalan Bulak Sari, RT. 01 RW. 02
+-6.96315	109.55303	28	Shop	Toko Perabotan Umi	pasar
+-6.96344	109.55112	33	Other places	MTs Ma'arif NU Sragi	Jl. Raya Kalijambe
+-6.96356	109.55140	32	Government office	TPU Kalijambe	Jalan Raya Kalijambe
+-6.96367	109.55285	26	Restaurant	Pondok Dahar Mbak Is	Jalan Raya
+-6.96414	109.55526	45	Shop	Rhonez Store	Jl. Raya Kalijambe
+-6.96446	109.57339	50	Other places	Alun Alun KEPYAR	Jalan Desa
+-6.96460	109.56441	23	Shop	Konveksi Baju	Jalan Bojong 2
+-6.96460	109.56441	49	Travel	Randumuktiwaren bojong	Randumuktiwaren bojong pekalongan 51156
+-6.96468	109.57320	14	Shop	Rak Gondola Pekalongan	Jl.Desa Basaran - Purworejo Sragi Pekalongan
+-6.96506	109.54896	26	Sport	Anisa Futsal	Jalan Raya Kalijambe
+-6.96558	109.54838	36	Restaurant	Toko Caom	Jl. Raya Kalijambe No.13
+-6.96561	109.53932	33	Restaurant	Toko Subaida	rt 15 rw 5 dukuh, peklontongan
+-6.96583	109.55778	37	Other places	Kali Benawi (vattendrag i Indonesien, Jawa Tengah)	Pekalongan
+-6.96628	109.57023	4	Shop	SMRakindo Pekalongan	Basaran, Purworejo
+-6.96654	109.55724	52	Other places	SDN Randumuktiwaren 02	Jl. Desa Randumuktiwaren No.549
+-6.96663	109.57107	40	Other places	Supplyer Rak Gondola Sragi	Basaran Lor, Purworejo Pekalongan
+-6.96722	109.59277	39	Other places	Kali Boro (vattendrag i Indonesien, Jawa Tengah)	
+-6.96850	109.53837	20	Shop	Toko Griya Wangi	Jalan Sumub Kidul 18
+-6.96858	109.58069	49	Other places	RPL SMK Islam Bojong Pekalongan	Jl. Raya Karangsari Gg. Masjid Asy-Sya'ban Bojong Pekalongan
+-6.96920	109.53922	52	Other places	MM-oke	dukuh peklontongan desa sumub kidul kecamatan sragi kabupate
+-6.97082	109.51964	4	Government office	Pemdes Bulaksari	Jalan Raya Bulaksari 12
+-6.97087	109.54100	70	Other places	Pijat Capek Pekalongan Eko Mulyo	dk. karang emas, RT.04/ RW01
+-6.97096	109.54237	22	Minimarket	Winda M Collection	Sumubkidul
+-6.97222	109.59277	42	Other places	Kali Kemuning (vattendrag i Indonesien, Jawa Tengah, lat -6,97, long 1	
+-6.97307	109.53599	37	Other places	Kali Gosek	Pekalongan
+-6.97393	109.54049	34	Shop	PP Audio	Pekalongan
+-6.97624	109.50092	61	Other places	Arya Poles Kaca	Pekalongan
+-6.97639	109.50166	37	Other places	Kali Brondong (vattendrag i Indonesien, lat -6,98, long 109,50)	
+-6.97769	109.53759	51	Car and motorbike	Gagak Rimang Tech	Pekalongan
+-6.97787	109.59444	72	Other places	Qothrunnada Collection Pekalongan	
+-6.97858	109.52586	22	School	TK Lestari Pantirejo	Jl. Sutosari
+-6.97996	109.53548	4	School	SMK Prima Kesesi	Jl. Raya Sragi - Kesesi
+-6.98490	109.59657	20	School	Ponpes Hidayatul Mubtadiin	Pekalongan
+-6.98516	109.50824	41	Other places	Oemah kidul Desa Kwigaran	
+-6.98584	109.52966	24	Government office	Balai Desa Mulyorejo	Unnamed Road
+-6.98592	109.59969	35	Restaurant	Mie Ayam & Bakso Kembar	Jalan Raya Wangundowo
+-6.98628	109.58624	3	Government office	Balai Desa Sumurjomblangbogo	Jl. Raya Sumurjomblangbogo No.167
+-6.98661	109.58034	43	Other places	Kandang Merpati Ring HR174	Sumurjomblangbogo Kec. Bojong Pekalongan
+-6.98718	109.57361	34	Mosque	Mushola Baiturrahman	Pekalongan
+-6.98734	109.58032	49	Other places	sumur Jomblang bogo	Gg. Durian
+-6.98775	109.59831	14	Restaurant	Warung Pondok Gaul	Jalan Pahlawan
+-6.98777	109.59830	14	Restaurant	RM Pondok Gaul Mbak Nur	Jl. Pahlawan
+-6.98880	109.57521	32	Government office	TPU Sumurwatu	Pekalongan
+-6.98892	109.59366	2	School	UIN K.H. Abdurrahman Wahid	Jl. Pahlawan, Rowolaku Kajen Pekalongan
+-6.98911	109.59823	24	Government office	Taman Makam Pahlawan Bakti Wiratama	Wangandowo
+-6.98963	109.59682	14	Restaurant	Waroeng Osing	2H6W+4PW, Jl. Pahlawan, Cokrah, Wangandowo, Kec. Bojong, Kab
+-6.98966	109.59708	14	School	Fakultas Syariah UIN K.H. Abdurrahman Wahid Pekalongan	Jalan Pahlawan, Km. 5
+-6.98976	109.59177	15	School	KSPMS FEBI UIN Gusdur Pekalongan	Jalan Pahlawan 36
+-6.99008	109.59496	7	School	HMJ HKI UIN Gusdur Pekalongan	Jl. Pahlawan, Rowolaku, Kec. Kajen
+-6.99028	109.59644	42	Other places	HMJ Tadris Bahasa Inggris IAIN Pekalongan	Jl. Pahlawan Km 5, Rowolaku, Kajen
+-6.99036	109.59549	14	School	Institut Agama Islam Negeri Kabupaten Pekalongan - Fakultas Syariah &	Jl. Pahlawan, Rowolaku, Kajen, Kabupaten Pekalongan, Jawa Te
+-6.99048	109.59674	30	Other places	Perumahan RCS Garden	Jl. Pahlawan
+-6.99066	109.59604	11	School	UPB UIN gusdur	Jalan Pahlawan Kajen 2
+-6.99087	109.56281	28	Government office	Balai Desa Kalipancur	Pekalongan
+-6.99094	109.55728	27	Other places	Puskesmas Bojong II	Jl. Raya Kalipancur, RT.012/RW.005
+-6.99096	109.59624	7	Shop	Fotocopy SJ	Jalan Pahlawan Kajen 2
+-6.99152	109.59517	6	School	Balai Latihan Kerja Kabupaten Pekalongan	Jl Kajen - Wiradesa KM 5, Desa Rowolaku, Kajen
+-6.99167	109.56122	14	Shop	NOVAN Frozen FOOD	Bojong Kalipancur
+-6.99168	109.56752	14	Sport	PTM REGAXY	Jl.Raya Kalipancur
+-6.99180	109.52037	14	Bank	BRI Unit Kesesi	Jl. Pasar Kesesi
+-6.99188	109.52105	43	Other places	SD Negeri 01 Sidosari	Pekalongan
+-6.99201	109.56116	48	Shop	Aika Hijab Official	Pekalongan
+-6.99225	109.59460	34	Restaurant	Griya Dahar Cantika	RT.05/RW.02
+-6.99356	109.59336	39	Other places	PP Ittihadus Syafi'iyah Rowolaku	Jl. Pahlawan Rowolaku Kajen Pekalongan
+-6.99485	109.53823	63	Other places	Faiz Gledek Elektrik	RT.18/RW.05
+-6.99581	109.51517	36	Other places	Leko	Pekalongan
+-6.99586	109.51521	39	Other places	RDR Farm	Jalan Raya Ponolawen 198
+-6.99713	109.50649	18	School	Sekolah Dasar Negeri Kalimade	Unnamed Road
+-6.99735	109.50671	4	School	Sekolah Dasar Negeri Kalimade	Unnamed Road
+-6.99757	109.50639	35	Restaurant	Warung Teh dan Koli Sebeh	Jl. Raya Srinahan
+-6.99769	109.59411	12	School	Institut Agama Islam Negeri Kabupaten Pekalongan	Jalan Pahlawan 36
+-6.99785	109.59187	54	Other places	Pondok Pesantren Bustanul Mansuriyah	Jl. Pahlawan No.5, RT.001/RW.01
+-6.99805	109.54680	50	Other places	Mbak Nana Farm	dk dakiran,desa bukur,kec bojong,kab pekalongan
+-6.99807	109.50681	67	Mosque	Masjid Jami At Taqwa Kalimade	Jl. Desa Kalimade, RT.2/RW.2
+-6.99808	109.54632	24	Restaurant	Warung Swike Bu Gambreng	Pekalongan
+-6.99850	109.50685	47	Other places	P Dedi Print	Desa Kalimade Rt 003 rw 002
+-6.99895	109.50570	37	School	MDA & TPQ Nurussalam	Pekalongan
+-6.99900	109.59095	26	Other places	SMK Maarif NU Kajen	Pekalongan
+-6.99939	109.50538	47	Other places	Arsy chinos	Jl. Desa Kalimade
+-6.99971	109.54232	7	School	SD Negeri 1 Bukur	Unnamed Road

@@ -1,0 +1,865 @@
+-3.70000	128.18182	5	Church	Gereja Advent	JL P Diponegoro No.73
+-3.70001	128.17543	32	Restaurant	Rumah Makan Nasi Padang Ampera	Jl. Sultan Babullah
+-3.70002	128.18529	3	Church	Gereja Bethania	Jl. Jend. A Yani
+-3.70005	128.18198	9	Cafe	Sariwangi	Jl. Diponegoro
+-3.70007	128.17744	2	Hospital	Klinik Mata Utama Maluku	Dr. Apituley
+-3.70007	128.19472	59	Other places	Kayu tiga	Jl. Rijali
+-3.70009	128.17548	32	Sport	Ardians Gym	Kel Silale Nusaniwe
+-3.70013	128.17734	12	Government office	Barak Bintara Kesdam Xv/Ptm	Dr. Apituley
+-3.70014	128.17810	27	Hospital	Rst	Jalan Dr Tamaela 2
+-3.70015	128.17738	13	Hotel	Sakinah Grand Soabali Hotel	Jl Dr. Apituley No.65
+-3.70018	128.18378	13	Shop	Gracia Oleh Oleh Khas Ambon	Jalan Jl. DR. Setiabudi No.21
+-3.70019	128.17740	34	Other places	OYO 1872 Sakinah Grand Soabali Hotel	I, Dr. Apituley No. 65, Kel Silale, Nusaniwe, Ambon
+-3.70020	128.17979	54	Other places	Smas Gemah 7 Ambon	JL. BATU KABOLU AMBON
+-3.70021	128.10208	17	Government office	Kantor Negeri Tawiri	Ambon
+-3.70021	128.17796	27	Shop	Tenun Ralsasam	Jl. Pendidikan No 6 ( belakang pastori 2 )
+-3.70022	128.17801	7	Church	Gereja Jamahan Kasih	Dr. Tamaela No.2
+-3.70026	128.18748	16	Church	Batu Meja: Gedung Gereja Syaloom	Ambon
+-3.70028	128.18214	25	Cafe	Sabite coffeshop	Jl. Diponegoro
+-3.70029	128.18507	2	Government office	Dinas Pendidikan Provinsi Maluku	Jalan Jend a Yani 19
+-3.70030	128.17551	31	Beauty and barber	OTTA Salon and Bridal	Jl. Sultan Babullah No.9
+-3.70030	128.17870	9	School	Smas 45 Ambon	Jalan Dr Tamaela 4
+-3.70034	128.17799	15	Hospital	R. VIP Kartika -RST Ambon	Jln. Dr. Tamaela
+-3.70037	128.18385	5	Cafe	Toko Kue New Cinderella	Jl. DR. Setiabudi No.21
+-3.70037	128.18857	13	Church	Gereja Anugerah	Jalan
+-3.70039	128.18471	53	Other places	Jamsostek Kacab Maluku PT	Jalan Jenderal Ahmad Yani
+-3.70040	128.17549	26	Cafe	tunascafe	Jl Sultan Babullah Waihaong Dpn Mesjid Al Fallah
+-3.70041	128.17833	-20	Gas station	Bakso Tusuk SPBU Soabali	Ambon
+-3.70042	128.18227	1	School	SD Kristen Urimessing A3 Ambon	Jl. Diponegoro No.61
+-3.70042	128.18228	3	Bank	Bank Artha Graha	Hub (O8II)_342O19, JL. Diponegoro SK III No.33
+-3.70045	128.17809	28	Mosque	Masjid Nurussyifa RST	Ambon
+-3.70047	128.17676	63	Other places	Muhammadiyah	Jalan Permi 37
+-3.70047	128.18195	15	Bank	Kantor Cabang JNE, Ambon	Ambon
+-3.70048	128.17844	8	Restaurant	Roti O	Jl. Soa Bali No.115
+-3.70048	128.18390	49	Other places	Yobel Party Supplier	Jalan Dr Setia Budi 15
+-3.70048	128.18564	43	Other places	Sinar Mas Asset Management	Jalan Ahmad Yani 1
+-3.70049	128.18405	51	Other places	Gidion Jaya PT	Jalan Dr Setia Budi 8
+-3.70050	128.17722	32	Other places	Akper Rumkit Tk.llldr.latumeten	akper Rumkit TK.lll Dr.J.A. Latumeten
+-3.70050	128.18240	14	Sport	Borsumij Wehry Indonesia PT	Jalan P Diponegoro 69
+-3.70050	128.18408	17	Shop	Indah Patana Pancing	Jalan Dr Setia Budi 8
+-3.70051	128.18234	33	Restaurant	Nasi Kuning 46	Jl. Diponegoro
+-3.70051	128.18240	10	Bank	Bank Danamon	Jalan P Diponegoro 20
+-3.70051	128.18506	13	Government office	BPJS Ketenagakerjaan Cab Maluku	Ambon
+-3.70052	128.18213	50	Other places	Paparisa Ambon Bergerak	Jl. Diponegoro Lorong Sagu No.58
+-3.70053	128.17519	9	Mosque	Masjid Al Falah Waihaong	Jl. Sultan Babullah
+-3.70053	128.17871	38	Other places	Sdn2latihanspg	Jalan Dr Tamaela 1
+-3.70054	128.17195	66	Sport	AGI Logistics Indonesia	JL. Dr Kayadoe Farmasi Atas, RT 005/07
+-3.70054	128.18402	27	Sport	Patana Pancing	Jalan Setia Budi 9
+-3.70058	128.18221	49	Other places	Hubdam XV/Pattimura	Ambon
+-3.70059	128.18262	57	Other places	GraPARI Ambon	Jalan Diponegoro 78
+-3.70061	128.18260	67	Other places	PT. Asuransi Bumi Asih Jaya	JL P. Diponegoro No.43
+-3.70062	128.17874	8	School	Gedung Pascasarjana S2 Hukum Universitas Pattimura Ambon	Jl. Dr. Latumeten
+-3.70063	128.18256	6	Restaurant	Imperial Restaurant	Jl. Diponegoro No.53
+-3.70064	128.18489	13	Restaurant	Rumah Makan Arumbay	Jl. Jend. A Yani Jl. Batu Kerbau No.2
+-3.70066	128.18178	17	Hotel	Urimeseng Ambon	Urimessing . Ambon
+-3.70067	128.10039	39	Cafe	Bobaben Tawiri	Ambon
+-3.70068	128.17915	5	School	SD Negeri 2 Latihan SPG Ambon	Pohon Pule
+-3.70071	128.18263	68	Other places	Eigerambon	Jalan Diponegoro 57
+-3.70071	128.18463	0	Bank	Bank BPR Modern Express	Jl. Jend. A Yani No.7
+-3.70073	128.18184	14	Hotel	Belakang Hotel Anggrek	Ambon
+-3.70074	128.18234	9	Pharmacy	Apotek dan Klinik Kimia Farma Urimesing	Jl. Diponegoro No.66
+-3.70077	128.17717	34	Hotel	Penginapan Upin Ipin	Kantor Agama Kota, Dr. Apituley no : 9o Belakang
+-3.70078	128.18265	63	Other places	Terbit Cellular	JL. Pangeran Diponegoro No.47
+-3.70079	128.18266	32	Restaurant	Sate Urimesing	Jl. Diponegoro No.59
+-3.70080	128.17648	4	Government office	KUA Kec. Nusaniwe	Jl Pengeringan pantai Waihaong
+-3.70080	128.18242	48	Other places	Sharetea Ambon	Jalan Diponegoro 72
+-3.70081	128.17070	37	Government office	Yayasan Kemanusiaan Kasih Dan	Pertokohan Mardika
+-3.70083	128.17561	19	Hotel	Kos Kosan Upin Ipin	Jl dee fretes : 99. 081343373801
+-3.70084	128.18263	56	Other places	Pustikom	Jl. Diponegoro No.59
+-3.70084	128.18626	61	Other places	Ambon Manise	Jalan Lapangan Merdeka
+-3.70086	128.18274	35	Shop	Wartel Paldam Ambon	Jalan Skip Paldam
+-3.70087	128.18352	39	Car and motorbike	Gedung Putih	Jln. Setia Budi
+-3.70088	128.17273	68	Travel	Anugerah Libers Bahari	Jalan Dr Setiabudi 37
+-3.70088	128.17566	56	Other places	Stasiun Karantina Ikan Kelas I Patimura Ambon	Jalan Laksdya Leo Wattimena, Waiheru
+-3.70089	128.17517	53	Other places	Samsat Kota Ambon	Jl. Pengeringan Pantai Waihaong
+-3.70090	128.17598	20	Hotel	Permi Indah Kost & Laundry	permi
+-3.70090	128.18481	27	Other places	RRI Ambon	Jalan Ahmad Yani 1
+-3.70091	128.17589	39	Other places	Kos kos permi indah	jl.permi
+-3.70091	128.17715	26	School	TK Kartika Jaya	Jl Dr. Apituley
+-3.70091	128.18306	48	Other places	Ajendam XVI/Pattimura	Jl.Ajen No.1 Batu Gajah
+-3.70092	128.10329	24	Church	Gereja Ebenhaezer	Jl. Pendidikan
+-3.70093	128.17694	1	Hotel	Penginapan Sentosa	Dr. Apituley No.SK 31/17
+-3.70108	128.18268	47	Other places	Blitz92 Diskotik and Resto	Jl. Diponegoro
+-3.70109	128.18269	26	Church	Gereja Rumah Bapa	Ambon
+-3.70109	128.18269	9	Church	GBI Jemaat PM2B Ambon	Ambon
+-3.70113	128.17528	34	Hotel	Rumah Dinas Bank BTN	Jl. Sultan Babullah
+-3.70113	128.18689	39	Other places	SMA Xaverius	Jalan.Pattimura
+-3.70115	128.18269	0	Restaurant	KFC	Jl. Diponegoro No.82-84
+-3.70117	128.18230	33	School	Campus PGSD	Jalan Dr. Tamaela
+-3.70120	128.16547	29	Hotel	Aston Natsepa Ambon Resort & Conference Center	Natsepa Raya St 36
+-3.70120	128.18181	47	Shop	Andra Meubel	Kota Ambon
+-3.70120	128.18181	67	Other places	S̷l̷o̷t̷ ̷g̷a̷c̷o̷r̷ ̷g̷a̷m̷p̷a̷n̷g̷ ̷j̷a̷c̷k̷p̷o̷t̷ ̷2̷0̷2̷6̷	Kota Ambon
+-3.70122	128.18266	97	ATM	ATM CIMB Niaga	Jl Jl. Diponegoro
+-3.70122	128.18271	1	Hotel	Amaris Hotel Ambon	Jl. Diponegoro No.82-84
+-3.70124	128.17105	64	Other places	Surabaya Studio	Jalan Nona Saar Sopacua
+-3.70125	128.17862	6	School	Kampus PGSD	Jln Dr. Tamaela
+-3.70125	128.18292	17	Cafe	Om Joas	Kel Ahusen Sirimau
+-3.70127	128.17833	33	Other places	SMP Kartika xiii-1 AMBON	Jl dr Tamaela Ambon
+-3.70128	128.18375	54	Other places	Sd Advent	Jl. Diponegoro No.73
+-3.70131	128.17520	17	Pharmacy	Simpang 3 prigilima	Jalan Sultan Babullah Kel Waihaong Nusaniwe
+-3.70131	128.17676	38	Other places	Dr Andi Tasrif Azis	Ambon
+-3.70132	128.17528	28	Restaurant	Bengkel Aprilia Racing Team	Jalan Sultan Babullah
+-3.70133	128.17868	23	School	Prodi Bimbingan dan Konseling	Dr Tamaela, Kel Urimeseng, Teluk Ambon
+-3.70136	128.17517	14	Pharmacy	Apotek Perigilima	Dr. Latumenten 22
+-3.70136	128.17778	12	Hospital	Rumah Sakit Tk II dr J A Latumeten Ambon	Jalan Dr. Tamaela No.2
+-3.70137	128.17601	17	Hotel	Aspolda Perigi Lima,ambon	Ambon
+-3.70137	128.19272	44	Other places	PT. Telkom SB Kayu Tiga	Ambon
+-3.70138	128.18529	6	Church	Gereja Sion	Jalan Batu Gajah Bawah
+-3.70140	128.18320	21	Restaurant	Bakso Moro Seneng Mas Jufri	Jl. Diponegoro
+-3.70141	128.18375	58	Other places	Ganesha Operation	Ambon
+-3.70142	128.17456	25	Shop	Toko Korasaki	Dr. Pattimapau
+-3.70142	128.17789	44	Other places	Ppnikotaambon	Jalan Dr Tamaela 2
+-3.70142	128.17999	22	Cafe	Joas Coffee	Jl. Said Parintah
+-3.70144	128.17538	3	Cafe	Warkop Prigilima	Jalan Dr Latumetten 10
+-3.70145	128.17406	2	Government office	Kanwil Kemenkumham Maluku	Jl. Sultan Babullah No.17-18
+-3.70148	128.17548	45	Other places	FKTP Klinik Prigilima Biddokkes Polda Maluku	Jalan Dr Latumetten 10
+-3.70148	128.17802	20	School	SD Negeri 72 Ambon	Dr. Tamaela No.1
+-3.70148	128.18338	17	Restaurant	RM. Ganesha	Urimessing
+-3.70152	128.17554	25	Restaurant	Perum BULOG Kanwil Maluku & Maluku Utara	Jl. Pengeringan Pantai Waihaong
+-3.70153	128.17671	33	Other places	Stikes_Latumeten	Jln. Dr. Apituley, Kel. Silale
+-3.70157	128.18341	55	Other places	Urimessing Beltojons	Jl. Diponegoro
+-3.70160	128.17570	34	Other places	TK Bhayangkari	Jalan Prigilima
+-3.70161	128.18341	31	Restaurant	Nasi Kuning Tati	Samping Gereja Advent
+-3.70162	128.18436	12	Restaurant	Padiiis Kitchen	Jl. Jend. A Yani
+-3.70163	128.16283	17	School	Pendidikan Kimia FKIP Unpatti	Ambon
+-3.70164	128.17419	39	Other places	Pegadaian Nusaniwe	Ambon
+-3.70164	128.17784	35	Other places	Kesdam Xvi Ptm	Jalan Dr Tamaela 2
+-3.70167	128.16344	42	Other places	PT. Semen Tonasa	Jalan Dr Siwabessy
+-3.70172	128.17882	37	Other places	Kmps Pgsd Ambon	Pgsd
+-3.70172	128.18388	26	Other places	BRI Cabang Ambon	Urimessing
+-3.70173	128.17914	50	Other places	PT Damai Berkati Lestari	Ambon
+-3.70174	128.18272	24	Restaurant	Kedai Beta	Jl. Diponegoro, RT.003/RW.005
+-3.70176	128.17401	13	Beach	Pantai Wainitu	Jl. Nn Saar Sopacua,Kelurahan Wainitu, Kecamatan Nusaniwe
+-3.70176	128.17401	15	Car and motorbike	Dealer Yamaha Outlet Wainitu	Jln. Dr Siwabessy - Wainitu, Ambon
+-3.70177	128.17458	17	Hotel	Resort Tial	Ambon
+-3.70177	128.17661	14	Pharmacy	Apotik Ainun Farma	apitulay, Dr. Apituley
+-3.70178	128.17717	17	Hospital	RST Rumah Sakit Tentara	Ambon
+-3.70179	128.18640	14	Hotel	Belakang Hotel Anggrek	Ambon
+-3.70181	128.18243	28	Restaurant	Imperial Resto	Jalan Ponegoro
+-3.70182	128.18349	34	Other places	GMAHK Jemaat Ambon Pusat	Jalan Diponegoro 73
+-3.70186	128.18712	23	Church	Church Anugerah Batu Meja Puncak	Ambon
+-3.70187	128.17316	36	Hospital	Dokter Bertha Jean Que Amaheka	Apotek Cahaya Farma, JL. A.Y. Patty, 97124
+-3.70187	128.18129	35	Restaurant	Lalapan Mama Ica	Jl. Halmahera
+-3.70189	128.17401	35	Other places	Pri Andri Sinarmas Multifinance Ambon	Ambon
+-3.70190	128.17912	14	Restaurant	Pujasera Universitas Pattimura	Ir. M. Putuhena - Kampus Unpatti poka
+-3.70190	128.19815	35	Other places	Kayu Tiga , Three Wood DC	Kayu Tiga
+-3.70193	128.17888	5	School	Prodi Bahasa Inggria	Jl. Dr Tamaela
+-3.70195	128.17392	1	Car and motorbike	Tridharma Auto Mobilindo	Jalan Dr Sitanala 20
+-3.70195	128.17427	17	Mosque	Mesjid Al Istiqamah Ambon	Ambon
+-3.70195	128.18346	45	Other places	Gedung Wanita	Kel Ahusen Sirimau
+-3.70195	128.18347	48	Other places	Kantor Klasis GPM Kota Ambon	Jl. Diponegoro
+-3.70197	128.18095	17	Hotel	Ponegoro Puncak	Ambon
+-3.70201	128.17375	0	Car and motorbike	Hyundai Ambon	Dr. Sitanala No.84
+-3.70203	128.17572	26	Other places	Satpas Polres Ambon	Jl. Sirimau Dr. Latumenten No.10
+-3.70204	128.17606	19	Government office	Diskominfo Maluku	Jln. dr. Latumeten
+-3.70204	128.17690	12	School	SMP Negeri 2 Ambon	Dr. Apituley
+-3.70206	128.17238	29	Other places	Zulvis Printing & Offset Ambon	Jl. Dr. Sitanala (samping dealer honda talake)
+-3.70206	128.17238	35	Other places	Perpustakaan Ukim	Talake
+-3.70206	128.18228	12	Mosque	Masjid Al-Huda Diponegoro	Jl. Halmahera
+-3.70208	128.18608	43	Restaurant	Putri Sirimau	Jl. Batu Kerbau No.46
+-3.70211	128.17856	26	Other places	SMA Pertiwi Ambon	Jl. Mr. J. Latuharhary Jl. Mangga Dua
+-3.70212	128.18715	4	Church	Gereja Getsemani	Jl. Sirimau
+-3.70215	128.17525	27	Mosque	Masjid Al Wahyu	RW.Perigilima
+-3.70215	128.17633	61	Other places	PT Perusahaan Perdagangan Indonesia	Dr. Apituley
+-3.70215	128.18367	40	Government office	Hubdam Xv/ Pattimura	Ambon
+-3.70216	128.17572	44	Other places	Polres P. Ambon & P.P. Lease	Jl. Sirimau Dr. Latumenten No.10
+-3.70218	128.18733	27	Pharmacy	Apotek galeno mbd	Ambon, Indonesia
+-3.70218	128.18733	48	Other places	Jemaat GPM Lumahlatal	Ambon, Indonesia
+-3.70218	128.18733	54	Car and motorbike	Yamaha Outlet Kebun Cengkeh	Ambon, Indonesia
+-3.70218	128.18733	9	Church	GKPII Bahtera Halong	Ambon, Indonesia
+-3.70218	128.18735	19	Restaurant	Sari.Rasa1 ambon	jl.anthonirebok depan ayam poton sehat
+-3.70219	128.18739	13	Beach	Pantai Leahari	Desa Leahari
+-3.70219	128.18739	13	Shop	Alif Mebel Ambon	Jalan Poros STAIN\nDekat Indomaret Lorong Putri\n( Depan Jal
+-3.70219	128.18739	14	Shop	D5 shoop	Ambon, Indonesia
+-3.70219	128.18739	14	Shop	Toko lucky ambon	JL.D.I.Panjaitan No.46
+-3.70219	128.18739	16	Government office	Mts Hasyim Asy'ari Ambon	Wara
+-3.70219	128.18739	18	Hotel	OSM Kampung Timur	Ambon
+-3.70219	128.18739	19	Shop	Ma'Olla	Hotel Santika Premiere Ambon, Jalan Jenderal Sudirman 88
+-3.70219	128.18739	20	Beach	Pantai Indah	Jl. Dr. Malaihollo
+-3.70219	128.18739	20	Restaurant	Istanbul KEBAB Cabang Waiheru	Ambon, Indonesia
+-3.70219	128.18739	20	School	SMP N 6 Ambon	Jalan Kakialy 10
+-3.70219	128.18739	20	Shop	Toko Pusat Cahaya Listrik Ambon	Ambon
+-3.70219	128.18739	21	Cafe	Elk Coffee	Poka
+-3.70219	128.18739	22	Church	GPM KEZIA	Jln Bukit Cenda Wangi
+-3.70219	128.18739	26	Other places	CitraLand Ambon - Bay View City - Lia	Jl. CitraLand Utama
+-3.70219	128.18739	26	Shop	Toko Buku Pelita	Jl. Tirmidzi Taher
+-3.70219	128.18739	27	Other places	Rumah CitraLand Ambon	Jl. CitraLand Utama. Kelurahan Lateri. Kecamatan Baguala
+-3.70219	128.18739	27	Shop	Toko boneka viona	Ruko Batu Merah Blok B, Lorong Pasar Ikan, Lorong Ke 3 dari
+-3.70219	128.18739	27	Sport	Air Terjun Ureng	Ambon
+-3.70219	128.18739	31	Other places	Racana Al-Mulk UIN AMSA	Jl. Dr. Tarmidzi Taher UIN AMSA
+-3.70219	128.18739	32	Other places	Akper Rumkit Tk.llldr.latumeten	akper Rumkit TK.lll Dr.J.A. Latumeten
+-3.70219	128.18739	33	Other places	Gereja Diakonos Passo	Desa Passo
+-3.70219	128.18739	34	Other places	Pardeis Tenga	PARDEIS TENGAH
+-3.70219	128.18739	35	Other places	Gunung Nona Pura	Kota Ambon
+-3.70219	128.18739	35	School	Badan Eksekutif Mahasiswa Stikes Pasapua	Jln. Raya Wayari
+-3.70219	128.18739	36	Other places	Gedung Islamic Center Kota Ambon	Pantai Waihaong
+-3.70219	128.18739	37	Other places	Dinas Lingkungan Hidup Dan Persampahan Kota Ambon	Jl. Rijali Belakang Soya
+-3.70219	128.18739	37	Other places	Lapangan Merdeka, Balai Kota	Jalan Pattimura
+-3.70219	128.18739	39	Other places	Batu Gajah Bawah Jembatan Nanihahung	Ambon
+-3.70219	128.18739	39	Other places	Gereja House of Glory	Amplas Lantai 4
+-3.70219	128.18739	43	Other places	Asrama Bentas	Bentas
+-3.70219	128.18739	46	Other places	DPW KPN Provinsi Maluku	MALUKU
+-3.70219	128.18739	46	Other places	Promocitralandambon	Jl. CitraLand Utama Kav. 1 Lateri Kec. Baguala
+-3.70219	128.18739	48	Other places	Malukudagang	Maluku
+-3.70219	128.18739	5	Church	Gereja St. Yosep Rumah Tiga	Poka, rumah tiga
+-3.70219	128.18739	50	Other places	Pondok Pesantren Al-Anshor Ambon	Ambon
+-3.70219	128.18739	52	Other places	Radio Suara Pattimura	universitas pattimura
+-3.70219	128.18739	54	Other places	HMPS Teologi - IAKN Ambon	Ambon
+-3.70219	128.18739	64	Other places	Saka Mese Maluku	Melanesia
+-3.70219	128.18739	7	Cafe	Warung Katong	Islamic Center Ambon, Jl. Waihaong Pantai, Kel Silale, Nusan
+-3.70219	128.18739	8	School	SASI	Jalan Ir. M. Putuhena
+-3.70223	128.17247	43	Other places	Kantor Fisip UKIM	Jl Ot Pattimaipauw Talake
+-3.70224	128.17320	0	Government office	BPTD Kelas II Maluku	Jln. OT Pattimaipauw Talake
+-3.70225	128.17299	27	Other places	SMA Muhammadiyah Ambon	Dr. Pattimapau
+-3.70230	128.16277	59	Other places	PT S and T Mitra Mina Industri	Jl. Gudang Arang
+-3.70232	128.17937	68	Other places	JandriPhotoart89	Jl. Mangga Dua
+-3.70234	128.16283	25	School	PAUD Mamana	Jl. Gudang Arang
+-3.70237	128.10159	60	Other places	Kampung pisang	Unnamed Road
+-3.70239	128.17194	4	School	Fakultas Teknik	Jl. Ott Pattimaipauw, Talake, Kelurahan Wainitu, KeKecamatan
+-3.70240	128.17940	37	Shop	Matthewcollection	Kota Ambon,Maluku
+-3.70242	128.17638	44	Other places	Dinas Kominfo Provinsi Maluku	Dr. Latumenten
+-3.70242	128.17862	27	Church	Gmahk Jemaat Mangga Dua Ambon	Ambon
+-3.70243	128.17514	47	Other places	Aspol Perigilima Blok L	Dr. Latumenten Jalan No.10, RT.002/RW.3
+-3.70249	128.18758	26	School	SMP Negeri TIAKUR	Ambon
+-3.70251	128.17235	30	School	Universitas Christen Indonesia Maluku	Jln Ot Pattimaipauw, RT.003/RW.003
+-3.70253	128.17642	12	Government office	Aula Infokom Ambon	Jl. Dr. latumeten
+-3.70254	128.17735	37	School	SD Kartika XIII-1	Ambon
+-3.70255	128.17274	34	Other places	Western Union	Jl Raya Pattimura No 20 Srimau
+-3.70256	128.17175	38	School	Sekolah Tinggi Perikanan Hatta-Sjahrir	Kel Wainitu Nusaniwe
+-3.70257	128.17276	13	School	UKIM Ambon	jl. OT. Pattipamaipauw
+-3.70257	128.17276	25	Health	Distributor Dr Laser Ambon Maluku 0813 2595 1892 Gogomall Homeshoping	wa telp 081325951892 dr laser ambon JL. OT. PATTIMAIPAUW TAL
+-3.70257	128.17276	27	Restaurant	Rumah Tembakau Ambon	Ambon
+-3.70263	128.17413	27	Other places	Dealer PT. Ambon Sakti Motor	Jl. Dr. Sitanala (Depan Telkom Talake)
+-3.70263	128.17720	18	School	SMA Kartika 181	Ambon
+-3.70264	128.18420	43	Other places	Korem 151 Binaiya	Jl. Diponegoro
+-3.70264	128.19818	22	School	PAUD Rafflesia Arnoldy	Jl.perumtel kayu tiga, Negeri
+-3.70267	128.17221	21	Church	Aula UKIM	Jl. Ot Pattimaypauw
+-3.70269	128.17249	36	Other places	Ruang Kuliah Teologi 3	Talake Dalam
+-3.70273	128.17421	23	Cafe	Khayal Coffee Studio	Jl. Doktor J.B Dr. Sitanala No.88
+-3.70274	128.17543	20	Hotel	Asrama Polresta P. Ambon	Ambon
+-3.70275	128.18794	36	Shop	Batik Ambon B'gaya by Efie	Jl. Sirimau No.62, RT.01/RW.05
+-3.70276	128.18373	63	Other places	Ajendam Xvi Pattimura	A Jl. Jend. A Yani
+-3.70277	128.18790	27	Car and motorbike	Zulfikar Honda selaras Ambon	batu meja
+-3.70280	128.16573	8	Church	Gereja Zebaoth	Gudang Arang Gereja Sebaut
+-3.70280	128.17245	16	School	Program Studi Informatika UKIM	Jl Ot Pattimaipauw
+-3.70285	128.17114	15	Beach	Talake Pantai Wainitu	Talake
+-3.70286	128.17200	41	Other places	Prodi Ekonomi Pembangunan Fe Ukim	jalan ot pattimaipauw talake
+-3.70288	128.17809	66	Other places	DPC PDI Perjuangan Ambon	Jl. Mangga Dua Jl. Mahasin No.90, RT.003
+-3.70293	128.16570	43	Other places	Detroit of Jargaria	Ambon
+-3.70295	128.10226	41	Other places	Basecamp Astercontalla	Kampis City
+-3.70300	128.16399	32	Other places	BK Bahtera	Jln. Gudang Arang
+-3.70305	128.17220	25	School	teologi._ukim	Jln Ot Pattimaipauw
+-3.70305	128.17380	30	Other places	Grapari Telkomsel Ambon	Jalan Dr Sitanala 9A
+-3.70314	128.17149	31	Other places	SMK Negeri 7 Ambon	Jl. OT Pattimaipauw
+-3.70315	128.17349	51	Other places	Digiarena.Tsel	jln Dr sitanala
+-3.70316	128.16251	33	Other places	Gereja Salem	lrng pasar benteng
+-3.70319	128.18558	10	Hotel	Rumah Asrama	Jl. Batu Kerbau
+-3.70327	128.17728	50	Other places	Batu Gantung Dakomib Ambon	Godislove dance
+-3.70328	128.18860	25	Restaurant	Biji Bakso Ikan Tuna	Ambon
+-3.70331	128.17426	47	Travel	PT Nanuru Tour and Travel	Dr. Sitanala
+-3.70331	128.17429	59	Other places	Tickha Arminareka	Jl. Dr. Sitanala, Waringin
+-3.70332	128.17516	16	Church	Gereja Sinar Kasih	Parigi Lima
+-3.70332	128.17706	38	Restaurant	Es Buah Petak 10	Jl. Mangga Dua
+-3.70335	128.16359	39	Other places	Pt. Binakarya Multi Struktur	SK 40/31, Jalan Gudang Arang No.39, Ambon
+-3.70336	128.17442	31	Restaurant	Bebek Cideng	Unnamed Road
+-3.70340	128.17688	32	Other places	Sewa Mobil di Ambon	Jalan Manganga Dua 90
+-3.70342	128.17914	49	Other places	Mangga Dua	Ambon
+-3.70343	128.16821	17	Beach	Pantai Wainitu	Jl. Nn Saar Sopacua,Kelurahan Wainitu, Kecamatan Nusaniwe
+-3.70344	128.17445	23	Bank	Bank BRI Unit Benteng Ambon	Jl. Dr. B Dr. Sitanala
+-3.70346	128.17654	37	Other places	FKIP PGSD Unpatti	Jl. Dr. Tamaela
+-3.70346	128.17654	49	Other places	SMP Kartika Ambon	Jalan dr. Tamaela
+-3.70347	128.16280	59	Car and motorbike	Marsel motor	Jl. Gudang Arang
+-3.70348	128.16357	17	Church	GPT Kristus Pengasih	Ambon
+-3.70350	128.18442	17	Government office	Kantor Kelurahan Batu Gajah	Batu Gajah, Keamatan Sirimau, Ambon, Maluku, Indonesia
+-3.70352	128.17236	15	Hotel	Talake Tengah	Talake Tengah
+-3.70352	128.18553	10	Hotel	Asmil POMDAM XVI/PATTIMURA	Jln. Listrik, Bt. Gajah
+-3.70354	128.10031	23	Hospital	RS TNI AU Lanud Pattimura	Laha Teluk Ambon
+-3.70354	128.17595	63	Other places	Rental Mobil Lentera	Ambon
+-3.70356	128.16307	28	Other places	Puskesmas Benteng	Jl. Gudang Arang
+-3.70358	128.17108	28	Church	Gereja Hosana	Asrama Mattoangin
+-3.70359	128.16296	56	Other places	SMTPI Ebenhaezer Imanuel	Jl. Gudang Arang
+-3.70364	128.18399	32	Other places	Belskrom	Belskrom
+-3.70365	128.17451	23	Restaurant	Wr. Mas Imam	Talake
+-3.70367	128.17169	11	School	SMP Negeri 19 Ambon	Talake
+-3.70368	128.17570	23	Church	Gekari Air Hidup Ambon	Ambon
+-3.70369	128.18204	4	Church	Gereja Sejahtera Jemaat GPM Klasis Kota Ambon	Ponegoro Atas
+-3.70371	128.17598	49	Beauty and barber	Maglen Salon and Bridal	RW.Petak 10
+-3.70372	128.17778	17	Hotel	Manggadua Jl Mahasin	Ambon
+-3.70374	128.16699	31	Other places	Asrama Militer OSM	Jln.Nona Saar Sopacua
+-3.70375	128.17256	13	Sport	VIDHI Fitness centre talake	Jl. Ot. Pattimaipauw
+-3.70378	128.15967	30	Other places	SMA Maria Mediatrix	Jl. Dr. Malaihollo. Benteng Ambon
+-3.70378	128.17325	52	Other places	Waringin	Dr. Sitanala
+-3.70380	128.17017	44	Health	Dagifa medical	Jalan Sultan Babullah 22
+-3.70383	128.17004	35	Cafe	Warnet Aladin	Jalan Sultan Babullah 48
+-3.70384	128.18063	69	Other places	Gang TEXAS	Jl. Mangga Dua
+-3.70386	128.17461	5	Shop	Flower House Ambon	Dr. Sitanala
+-3.70389	128.16080	5	Church	Gereja Bk Benteng	Ambon
+-3.70390	128.17447	14	Hospital	Klinik Mulia Husada	Dr. Sitanala
+-3.70391	128.19006	67	Other places	Gedung Sekretariat AM Ranting Dekapolis	Jl. Sirimau
+-3.70393	128.17267	67	Other places	Muslimatrial PT	Jalan Dewi Sartika No.97123
+-3.70394	128.16586	27	Car and motorbike	Hyundai Ambon Official	Jl. dr Sitanala no. 84, Wainitu, Nusaniwe, Kota Ambon, Maluk
+-3.70394	128.16975	66	Other places	Surya Cipta Televisi PT	Jalan Kapt Pattimura 11
+-3.70394	128.17896	41	Other places	Batu Gantong Batzom	Batu Gantung Dalam (Bagada Steel)
+-3.70395	128.17389	9	Mosque	Masjid Al Mukhlisin	Jl Dr. Sitanala No.RT.003
+-3.70395	128.17880	8	Church	Gereja Menara Kasih	Jl. J. Latuharhary Jl. Mangga Dua No.Kelurahan
+-3.70396	128.16905	5	Shop	Butik BeySan Shop	Kel Wainitu Nusaniwe
+-3.70396	128.16975	30	Hotel	Rasfany Hotel	JL. Wim Reawaruw, No. 15, Uritetu Sirimau
+-3.70401	128.17468	38	Other places	Kantor Jasindo Ambon	jl Dr. Sinatala,no 43 ambon
+-3.70402	128.16255	33	Other places	Black Sinyo	Benteng Pertamina
+-3.70405	128.17557	53	Other places	Pasar Tagalaya	Batu Gantong, Pasar Tagalaya, Jl. DR. Siwabessy No.25 Lt 2
+-3.70406	128.17737	40	Beauty and barber	Minyak Kayu Putih Asli Pulau Buru	Jl.mahasin no21c Mangga, RT.003/002
+-3.70407	128.10199	27	Church	Gereja Santo Ignasius	Ambon
+-3.70410	128.17458	32	Cafe	Gelateria da Marieto	Jalan Dr. Sitanala 3
+-3.70410	128.17477	49	Car and motorbike	Oriental Car Wash	Jalan Dr Sitanala
+-3.70412	128.17409	27	Hotel	Kost YanthyKha Waringin	Batu Gantung Waringin Dr. Sitanala, RT.002 RW003
+-3.70412	128.18552	6	Church	Gereja Eirene	Jl. Propinsi
+-3.70413	128.17458	25	Beauty and barber	Barberbro Waringin	Dr. Sitanala
+-3.70413	128.17461	25	Other places	War Box Ambon	Dr. Sitanala
+-3.70413	128.17474	14	Restaurant	Ayam Gepuk Pak Gembus Waringin	Waringin (Depan M Artwear, Dr. Sitanala
+-3.70413	128.17552	40	Other places	DPP IKAPatti	Kampus Universitas Pattimura
+-3.70414	128.16000	54	Other places	Sekolah Menengah Pertama Naskat Maria Mediatrix	Ambon
+-3.70418	128.19052	73	Other places	Kelas Marketing	Jln. Sirimau
+-3.70419	128.17455	57	Beauty and barber	Gavel Tattoo Studio	Dr. Sitanala No.005
+-3.70420	128.17451	8	Government office	Ombudsman RI Perwakilan Provinsi Maluku	Jl. Rijali, Kel. Rijali, Kec. Sirimau, Kota Ambon
+-3.70420	128.19051	34	Other places	Western Union	Jl St Hairun
+-3.70421	128.16705	4	Church	Gereja Imanuel Osm	Jl nn saar sopacua
+-3.70421	128.18427	51	Other places	Garuda Executive Lounge Bandara Pattimura	Ambon, Jalan Mutiara 54
+-3.70428	128.16905	10	Church	Gereja Siloam Wainitu	Nn Saar Sopacua
+-3.70430	128.18597	37	Other places	BATU_GAJAH city	Ambon
+-3.70431	128.17368	55	Beauty and barber	Ayfa Beauty Studio	RT.002/RW.03
+-3.70432	128.16130	71	Other places	Yayasan Gereja Penyebaran Injil	Jalan Dewi Sartika
+-3.70433	128.16174	15	Church	Gereja Karmel, Benteng	Ambon
+-3.70433	128.17030	24	Bank	Bank Mandiri	Jalan Pantai Mardika 1
+-3.70436	128.18549	41	Shop	dedhio gracello	Jl. Batu Kerbau jalan listrik negara, RT.01/RW.001
+-3.70438	128.16675	53	Other places	Smtpi Bethabara Imanuel OSM	Ambon
+-3.70439	128.16631	9	Beach	Pantai Osm	Ambon
+-3.70440	128.16165	43	Other places	Benteng - Soakacindan	Ambon
+-3.70440	128.16966	33	Hotel	Samudera Hotel	Jl. Nona Saar Sopacua No.39, RT.003
+-3.70440	128.16991	29	Hospital	Klinik Evangeline Booth	Jalan Mayor Jenderal DI Panjaitan 50
+-3.70440	128.17001	47	Shop	Toko Fadilma	Ruko Batu Merah Blok C, Batu merah, Sirimau
+-3.70442	128.16820	20	Church	Gereja Kristen Reformasi Indonesia	Jalan Bentas
+-3.70445	128.16995	72	Other places	Wartel Alam Eka Permatasari	Jalan Petra Karpan,Amantelu,Sirimau
+-3.70445	128.17003	67	Other places	Lusila. UD	Jl. Nona Saar Sopacua No.39, RT.003
+-3.70446	128.16823	53	Other places	Kantor Imigrasi Kelas I TPI Ambon	Jalan DR. Kayadoe 48
+-3.70447	128.15939	22	Beach	Pantai Liang	Ambon
+-3.70448	128.16031	7	Church	Catholic Center Ambon	Jln. Dr. Malaihollo - Benteng
+-3.70456	128.17929	13	Church	GBI PM2B	Jl. Mr. J. Latuharhary No. 89 Ambon
+-3.70457	128.17029	9	Church	(Gkii)Gereja Kemah Injil Jemaat Josua	Bank Panin Ambon, Jalan Diponegoro 20
+-3.70458	128.17422	42	Restaurant	Sweet Bite Amboina	gereja Rehoboth, antara apotik batu gantung dan foto copy, D
+-3.70459	128.16051	42	Other places	Generalat Tarekat Maria Mediatrix Tmm	Jl. Dr. Malaihollo. No. 01 Benteng Ambon. 97117. Maluku-Indo
+-3.70461	128.16953	12	Hotel	Kompleks Pelayaran Wainitu	Ambon
+-3.70461	128.17194	69	Other places	Pastori II Halong	JL. Halong Batu Batu, Halong, Tl Ambon Baguala
+-3.70469	128.18712	4	Government office	Batu Gajah PLN	Jl. Propinsi
+-3.70470	128.15967	49	Other places	Apin Production	Jl. Dr. Malaihollo No.7
+-3.70471	128.18703	33	Sport	Gedung Serba Guna	Ambon
+-3.70473	128.17006	67	Beauty and barber	Nasyella Salon	JL. Batu Gantung Dalam
+-3.70473	128.17480	2	Church	GBC Ambon	Momoyo Batu Gantung, Jalan Dr Siwabessy 1
+-3.70474	128.10023	32	Other places	Pangkalan TNI AU Pattimura	Ambon
+-3.70474	128.10023	6	Church	Gereja Katolik St Ignatius Ambon	Ambon
+-3.70474	128.15999	17	Park	Taman Benteng Bima	Jl. Dr. Malaihollo
+-3.70475	128.15793	42	Other places	Tapal Kuda Baleho Emas Putih	Ambon
+-3.70475	128.19235	15	Church	Gereja Polri Bukit Kasih	Jalan Sirimau
+-3.70479	128.16013	47	Other places	SMA Negeri 12 Ambon	JL. DR. MALAIHOLLO
+-3.70479	128.17496	0	Hotel	RumaRuma Farvet Residence Ambon	Jl. DR. Kayadoe
+-3.70479	128.18472	42	Other places	OMK Katedral Ambon	jln pattimura Ambon
+-3.70481	128.17906	38	Other places	Gbi Mangga Dua Blessing_ambon	Jl. Mr. J. Latuharhary No. 89 Ambon
+-3.70482	128.17056	58	Other places	Lembaga Penyiaran Publik TVRI	Jalan Gn Nona
+-3.70484	128.16362	1	Church	Gereja St. Maria Bintang Laut Benteng	Jln. Dr. Malaihollo
+-3.70484	128.17470	9	Restaurant	Barat Bakery	Jl. DR. Siwabessy No.3, Kel Wainitu, Nusaniwe, Batu
+-3.70485	128.16960	23	Church	Gereja Katedral	Jalan Raya Pattimura
+-3.70485	128.16960	38	School	Akademik Keperawatan Kesdam XVI Pattimura	Jalan Dr Tamaela 2
+-3.70486	128.16959	25	Church	Gereja Hattu	Ambon
+-3.70486	128.19267	8	Hotel	Aspol Kapolsek Amahai	Jl. Sirimau
+-3.70487	128.16959	38	School	SD Kartika XIII-1	Ambon
+-3.70487	128.17578	13	Church	Gereja Kasih Setia	Batu Gantung
+-3.70489	128.18639	34	Other places	Batu Gajah Jembatan Dolorosa	Ambon
+-3.70491	128.10197	31	Mosque	Masjid Al-Huda	Ambon
+-3.70494	128.16696	71	Other places	osm	Jl. Nona Saar Sopacua
+-3.70494	128.17021	38	Restaurant	Jawa Timur Rumah Makan	Jalan Mesjid Raya
+-3.70494	128.17082	30	Minimarket	UD. Berkat Lestari	Jl. Nona Saar Sopacua No.39, RT.003
+-3.70494	128.19814	19	Church	Gereja Betfage	Kayu Putih Ambon
+-3.70495	128.16716	18	Church	Jln nona saar sopacua	Jl. Nona Saar Sopacua
+-3.70496	128.16623	49	Other places	Risto.net	Jl. Nn. Saar Sopacua, OSM, kampung Timur
+-3.70496	128.16991	28	School	PAUD Filma	Jalan Kusu-Kusu
+-3.70497	128.16867	20	Church	Homg - Gbi Rock Ambon	Jl. Nona Saar Sopacua No.85
+-3.70497	128.17390	20	Church	Gereja Rehoboth	Jalan Batugantung
+-3.70497	128.17421	19	Pharmacy	Apotik Pelita	Jl. DR. Siwabessy
+-3.70498	128.10005	39	Other places	AURI LANUD PATTIMURA AMBON	Jl. Dr. Leimena Laha No.1
+-3.70498	128.16086	47	Car and motorbike	CV. Crisindo Multi Perdana	Jl. Dr Malaihollo
+-3.70498	128.16994	29	Church	Gereja Jemaat GPM Petra	Jalan Ahuru - Depan Lorong Copetra
+-3.70498	128.16994	56	Other places	Barokah Group PT Emkl	Jalan AM Sangaji 65
+-3.70499	128.16559	23	Restaurant	Rumah Makan KOK-Jr2	Air Salobar
+-3.70499	128.16997	63	Other places	UD. Angin Timur	JL Kenangan No.1/2-21
+-3.70499	128.16998	14	School	SD Negeri 71 Ambon	Jalan Nona Saar Sopacua 50
+-3.70499	128.16998	35	School	Sekolah Menengah Pertama Kartika	Jl. Nona Saar Sopacua No.39, RT.003
+-3.70499	128.16998	37	Shop	Saparua Toko	JL. Dr Sam Ratulangi No.98
+-3.70500	128.16997	29	Church	GPM Percetakan	JL Mayjen DI Panjaitan No.2
+-3.70500	128.16997	66	Beauty and barber	Salon Amon	Jl. Nona Saar Sopacua No.39, RT.003
+-3.70500	128.16998	14	School	Sekolah Menengah Pertama Kristen	Jalan Nona Saar Sopacua 50
+-3.70500	128.16998	24	Bank	Bank Danamon	Jl. Nona Saar Sopacua No.39, RT.003
+-3.70500	128.16998	26	Church	Gereja Eirene	Jl. Nona Saar Sopacua No.39, RT.003
+-3.70500	128.16998	31	Pharmacy	Apotek Chaffah	Jl. Karel Satsuit Tubun No.3
+-3.70500	128.16998	32	Church	GMI Genesaret Ambon	Jl. Nona Saar Sopacua No.39, RT.003
+-3.70500	128.17000	12	Church	Gereja Bukit Zaitun	Ambon
+-3.70500	128.17000	13	School	Marlene's Language Center	Jl. Laksdya Leo Wattimena
+-3.70500	128.17000	16	Beach	Huluwa Beach Wakasihu Ambon	Ambon
+-3.70500	128.17000	16	Mosque	Masjid Al-Istikhlash Ambon	Jln. Raya Air Kuning Samping Tanjakan 2000 Menuju IAIN
+-3.70500	128.17000	16	School	Lab Bahasa Universitas Pattimura Ambon	Ambon
+-3.70500	128.17000	16	Shop	Nepa Mekar	Jalan Perumahan Sirimau 3
+-3.70500	128.17000	17	Beach	Ora Beach	Ora Beach Bay
+-3.70500	128.17000	17	Restaurant	RM. Tindoi Kuliner Ikan Bakar khas Maluku	jln.Sam Ratulangi Samping Amplas Lorong ikan Bakar
+-3.70500	128.17000	20	Government office	Penerangan LANUD Pattimura	Pangkalan TNI-AU Pattimura,Laha,Indonesia
+-3.70500	128.17000	27	Bank	Bank Sinarmas	JL. Ahmad Yani, RT 001 RW 06
+-3.70500	128.17000	36	Other places	Molukken (provincie)	Ambon
+-3.70500	128.17000	41	Other places	AMGPM Cabang ELIM I	Amahusu
+-3.70500	128.17000	43	Other places	Gedung Gereja Maranatha Ambon	Gedung Gereja Maranatha
+-3.70500	128.17000	43	Other places	Sinar Mas Asset Management	Gedung Bank Sinarmas Lantai 3, Jl. Ahmad Yani RT 006/RW 001
+-3.70500	128.17000	45	Other places	Nacha	Bank Tabungan Negara, Jalan Diponegoro 75
+-3.70500	128.17000	46	Other places	Ambon Mariculture Development Centre -Indonesia	Jl. Leo Wattimena, Waiheru Kec. Teluk Ambon
+-3.70500	128.17000	47	Other places	Takepon Rabbitry	Kompleks Perum Kehutanan, Kebun Cengkeh
+-3.70500	128.17000	54	Other places	Azzamulti Ambon	Jalan Kebun Cengkih 13
+-3.70500	128.17000	60	Other places	Ambon Manise	Jalan Lapangan Merdeka
+-3.70500	128.17000	61	Travel	Exotic Moluccas	Desa Seman Pulau Seram
+-3.70500	128.17000	9	School	Institut Agama Kristen Negeri Ambon	Ambon
+-3.70500	128.19292	4	Church	Jemaat Kategorial Polri Bukit Kasih	Jl Sirimau kompleks Aspol Kayu Putih
+-3.70502	128.16338	-14	Gas station	Pertamina Cabang Ambon	Jalan Dr Maiholo 7
+-3.70505	128.15746	58	Other places	Pengadilan Tinggi Ambon	Jalan Dr Maiholo 7
+-3.70507	128.16742	46	Other places	Osm Atas Lorong Vista	Jalan S Sopacua
+-3.70507	128.17200	18	Government office	Kantor Lurah Wainitu Kecamatan Nusaniwe	Ambon
+-3.70508	128.16153	27	Minimarket	Toko Hero	Ambon
+-3.70508	128.16243	17	Government office	Kantor Firma Bandil Ambon	Jln. DR Malaihollo
+-3.70508	128.16701	39	Other places	Dinas Kelautan dan Perikanan Provinsi Maluku	Jl Nn Saar Sopacua
+-3.70508	128.16748	27	Minimarket	Toko Harapan Baru	8f954195dcd0989
+-3.70508	128.17255	14	Place of worship	Paroki Hati Kudus Yesus Batu Gantung Ambon	Jalan Dr Siwabessy 31
+-3.70510	128.17041	66	Other places	DMS PT Radio	Jalan Dr Kayadoe
+-3.70511	128.19289	3	Hotel	Aspol Kayu Putih Ambon	Jl. Sirimau
+-3.70513	128.17358	6	Alfamidi	Alfamidi Siwabessy	Jl. DR. Siwabessy
+-3.70514	128.16188	20	Sport	BRAVO cafe & biliar	BRAVO Cafe & Biliar Batu Gantung Dalam, Kecamatan Nusaniwe
+-3.70514	128.16188	30	Other places	Filadelfia Eri Church - GSJA	Jl. Nusaniwe, Dusun Erie, Negeri Nusaniwe
+-3.70515	128.16412	7	Government office	PT. PLN (Persero) Rayon Nusaniwe	Jln. Nn Saar Sopacua
+-3.70516	128.10124	50	Other places	Komplek Lanud Pattimura	Blok C15 Komplek Lanud Pattimura, Laha
+-3.70516	128.16151	40	Other places	Jembatan Batu Bentas	Jl. Dr. Malaihollo
+-3.70516	128.16295	51	Other places	Pos Benteng	Ambon
+-3.70517	128.17357	16	Church	Gereja Gekari	Ambon
+-3.70518	128.16003	42	Other places	Benteng - Soakacindan	Ambon
+-3.70518	128.17276	3	Church	Sacred Heart of Jesus Catholic Church	Jl. DR. Siwabessy No.31
+-3.70518	128.18874	61	Other places	Kel. Leleuly (jnz computer)	Ambon
+-3.70519	128.17236	6	Church	Pastoran Hati Kudus Yesus Ambon	Jl. DR. Siwabessy No.26
+-3.70520	128.17326	38	Cafe	Waroonk Cascara Ambon	Jl. DR. Siwabessy No.21, RT.004/RW.003
+-3.70521	128.15814	17	Hotel	@Tapal Kuda_Kediaman Pangdam XVI/Ptm	Ambon
+-3.70521	128.16942	61	Other places	Titasomi_net	Jalan Dr Kayadoe kudamati jalan baru farmasi atas
+-3.70522	128.16432	7	Restaurant	D' Lekker Food Court	Tanah Tinggi
+-3.70523	128.17381	24	School	Teruna Bhakti Music School	Ambon
+-3.70524	128.16278	1	Government office	Puskesmas Air Salobar Kota Ambon	Jalan Dr Maiholo 69
+-3.70530	128.16431	7	Government office	Dinas Kelautan dan Perikanan Provinsi Maluku	Jalan Nn Saar Sopacua
+-3.70531	128.17000	26	Shop	Toko Linda	JL Cendrawasih, No. 27 A
+-3.70532	128.17035	39	Travel	Residence Syariah Maluku	Jl Dee Freters, Belakang Rumah Sakit Tentara
+-3.70532	128.17044	31	Other places	Pelayaran Nasional Indonesia	Jalan Mayjen DI Panjaitan 19
+-3.70534	128.17114	31	Church	Gereja Pantekosta Tabernakel Kristus Ajaib	Jl. DR. Siwabessy
+-3.70537	128.16280	4	Church	Gereja Nehemia	Ambon
+-3.70537	128.16859	60	Other places	PT Tarawesi Arta Megah	Jl. Nona Saar Sopacua
+-3.70537	128.17186	11	Government office	Kantor DPD RI Provinsi Maluku	Jalan Dr Siwabessy 18
+-3.70537	128.17281	3	Shop	Stela Stationery	Depan Gereja Katolik Hati Kudus Yesus, Batu Gantong, Jl. DR
+-3.70537	128.17288	29	Other places	PT. NSC Finance Cab. Nusaniwe	Gereja Hati Kudus Yesus, Jalan Dr Siwabessy 31
+-3.70537	128.17422	7	Church	Gereja Rehoboth	Jl. DR. Kayadoe
+-3.70538	128.17220	25	Shop	Rumah Dagang Uppks Maluku-Ambon Manise	BKKBN PROVINSI MALUKU
+-3.70538	128.17284	9	Car and motorbike	Daniel - Dealer Yamaha Out'Wainitu	Jalan Dr Siwabessy 31
+-3.70539	128.10179	47	Other places	PT AKFI	Unnamed Road
+-3.70540	128.16513	7	Church	Gereja Bahtra, Gudang Arang	Ambon
+-3.70541	128.17094	32	Other places	Planet Wainitu	Jl. DR. Siwabessy
+-3.70541	128.17271	3	School	SD Negeri 78 Ambon	Jln Dr G. A Siwabessy Wainitu (SD Komplek Air Putri)
+-3.70542	128.17323	24	Church	GMKI Ambon	Jl. DR. Siwabessy
+-3.70543	128.17177	11	Car and motorbike	Yamaha Outlet Wainitu	Jl. DR. Siwabessy
+-3.70544	128.17136	55	Other places	PT Thunggal Manise Vision	Jl. DR. Siwabessy
+-3.70544	128.19916	47	Cafe	House of Praise and Worship	Kayu Tiga
+-3.70545	128.15945	2	School	SMK Kesehatan Nusaniwe	Jl. Gajah Bentas
+-3.70547	128.17250	48	Shop	DropshipBeta	Jl. DR. Siwabessy
+-3.70548	128.16888	44	Other places	Rental Mobil Ambon	Jalan Dr Siwabessy 2
+-3.70551	128.17189	48	Other places	Maluku Maritime Forensics	Jalan Ir. M. Putuhena
+-3.70553	128.16252	30	Other places	Ellisha Depo Air Minum & Laundry Ambon	Depan Gereja Nehemia Benteng, Jl. Nona Saar Sopacua No.33
+-3.70553	128.17207	48	Other places	Bethabara Male Choir, Ambon	Address
+-3.70554	128.17203	28	Car and motorbike	IMFI Cab Ambon	Jl Dr Siwabessy
+-3.70554	128.17203	31	Other places	Perpustakaan SMA Kristen Rehoboth	Jln. Dr. Siwabessy
+-3.70554	128.17209	4	Restaurant	Nasi kuning air putri	Jl. DR. Siwabessy
+-3.70557	128.17969	28	Hotel	MANGGA 2	Jl. Mangga Dua
+-3.70558	128.16916	7	Car and motorbike	Diler Yamaha Wainitu	Gbc Ambon, Jalan Dr Siwabessy 1
+-3.70560	128.16966	25	Bank	Bank Maluku	Ambon
+-3.70562	128.18933	30	Restaurant	Batu gajah	air jatuh-jatuh, Batu gajah dalam No.kel
+-3.70562	128.19931	44	Hotel	Latupapua	Ambon
+-3.70564	128.17082	48	Other places	Credit Union Hati Amboina	Ambon
+-3.70565	128.17056	68	Other places	Christel Shop	Jalan DR. Siwabessy, Air Putri
+-3.70569	128.19524	39	Other places	Kediaman Pribadi Walikota AMBON	Jln. Sirimau
+-3.70570	128.16571	54	Other places	PT. Triduta Kasih	Ambon
+-3.70571	128.17377	4	School	SMA Lentera Harapan Ambon	Jl. Dr. Kayadoe
+-3.70572	128.15965	5	Park	Taman (Bentas)	Ambon
+-3.70573	128.17729	40	Other places	Puncak Lotra	Batu Gantung. Lorong Trampil
+-3.70575	128.16586	13	Hotel	OSM Puncak	Ambon
+-3.70576	128.18353	6	Church	Gereja Bukit Sion	Ambon
+-3.70578	128.17224	16	School	SD Negeri 7 Ambon	Jl. DR. Siwabessy
+-3.70581	128.19043	17	Church	Gereja Pniel Batu Gajah	Jalan
+-3.70584	128.16533	37	Shop	Rental Genta	Jl. DR. Kayadoe No.Rt.008/05
+-3.70585	128.15671	28	Cafe	Pusat Rujak Tapal Kuda Air Salobar	Jalan Dr. Maiholo
+-3.70586	128.16518	31	Other places	Pelor Sampe Mati	PELOR SAMPE MATI
+-3.70586	128.17381	14	School	Smp Kristen Rehoboth	Jl. DR. Siwabessy
+-3.70590	128.17990	56	Other places	PT Tempo Ambon	Jl. Mr. Latuharihari No.99
+-3.70594	128.16902	70	Other places	Asosiasi Pengusaha Pengadaan Barang dan Jasa Indonesia	Jl. Kopi No.1
+-3.70595	128.17404	2	School	SD Kristen Rehoboth Ambon	Jalan Dr Siwabessy 31
+-3.70595	128.17671	14	Shop	TOKO MITRA UTAMA Ternate	Ambon
+-3.70595	128.17671	16	Restaurant	Chicken MART	JL.Mangga Dua Raya No.680 (Depan Tani Satwa)
+-3.70595	128.17671	20	Sport	Ambon Manise	Ambon
+-3.70595	128.17671	48	Other places	Gereja Kemenangan Iman Indonesia Cab-Ambon-Gkii	Mangga dua
+-3.70596	128.16985	43	Hospital	Drg. Murphy Kaihatu	Ambon, Jalan Tulukabessy, Indonesia
+-3.70597	128.19737	56	Beauty and barber	Salon henny	Jalan
+-3.70598	128.17337	30	Church	Gereja Sidang Tuhan	JL Hative Kecil, RT 002/02
+-3.70603	128.16620	7	Church	Gereja Petra	Kudamati
+-3.70603	128.17169	24	Minimarket	Perusahaan Daerah Air Minum	Jalan Slamet Riyadi Kel Kudamati Nusaniwe
+-3.70603	128.17328	44	Shop	Cumindo Perdana PD	Jalan Anthony Rhebok 38
+-3.70619	128.15898	35	Other places	Taman Decent	Ambon
+-3.70628	128.17764	8	Church	Gereja Ora Et Labora Batugantung	Ambon
+-3.70632	128.16348	38	Other places	Perumahan Pelindo IV Persero C	Ambon
+-3.70638	128.19922	50	Other places	J4 Hidroponik	Unnamed Road
+-3.70641	128.16225	16	Beach	Namalatu Beach	Latuhalat, Kec Nusaniwe
+-3.70642	128.16791	16	Church	Gereja Ebenhaezer Kudamati	Jln.Dr.Kayadoe
+-3.70644	128.15651	39	Other places	Tk Pertiwi 2 Air Salobar	Ambon
+-3.70644	128.15967	55	Other places	Asmil Bentas	Ambon
+-3.70654	128.19167	69	Other places	Walang Om Pit	Ambon
+-3.70655	128.15672	4	School	SD Negeri 67 Ambon	Jl. Dr. Malaihollo
+-3.70656	128.16409	33	Other places	Red Cross Melanesia	Jl.DR.KAYADOE. (Kudamati-Ambon)
+-3.70656	128.16437	46	Other places	ujung aspal pondok gede	Ambon
+-3.70659	128.15654	3	School	SD Teladan Ambon	Jl. Dr. Malaihollo No.57
+-3.70660	128.16518	3	Church	Gereja Sinar	Ambon
+-3.70663	128.17847	47	Travel	777 Maluku Travel	Batu gajah bawah RT 005/RW 01
+-3.70667	128.17215	39	Other places	SMA Negeri 1 Ambon	Jalan Raya Pattimura Nomor 28
+-3.70673	128.17792	22	Church	Gereja Adven Hari Ke Tujuh	Jalan Dr J Leimena 1
+-3.70674	128.16360	15	Government office	Kudamati Red Cross	Ambon
+-3.70676	128.19861	52	Other places	RR Studio	Ambon
+-3.70677	128.15996	67	Other places	Schoem family	Ambon
+-3.70682	128.15582	3	Government office	Dinas Perhubungan Promal_sub Bag Keuangan	Air Salobar
+-3.70682	128.17392	63	Travel	Tugu Dolan	Kel Kudamati Nusaniwe
+-3.70683	128.16260	33	Other places	Panca Karya PD	Jalan Dr Setiabudi 5
+-3.70685	128.16319	26	Government office	Kantor Kelurahan Benteng	Jl. DR. Kayadoe
+-3.70688	128.16792	63	Other places	Two Churches	Ambon
+-3.70688	128.19820	13	Government office	Kantor Desa Soya	Soya Sirimau
+-3.70689	128.15570	6	Church	Gereja Betesda, Airsalobar	Air Salobar
+-3.70691	128.16112	37	Other places	Bukit Larat	Ambon
+-3.70691	128.16245	67	Other places	Indosat PT Persero Tbk	Jalan Kamboja
+-3.70691	128.16245	72	Travel	Anugrah Tour & Travel	Jalan Tulukabessy 30
+-3.70691	128.16296	17	Government office	Kantor Lurah Benteng Kecamatan Nusaniwe	Ambon
+-3.70702	128.16689	13	Church	Gereja Paulus	Jl. DR. Kayadoe
+-3.70704	128.15605	2	School	Sma Negeri 12 Ambon	Jl. Dr. Malaihollo
+-3.70708	128.17526	6	Church	Gereja Calvary Batu Gantung Ganemo	Jl. Danau Limboto Kampung Ganemo
+-3.70710	128.18658	4	Church	Gereja Elim	Kampong Boy
+-3.70711	128.16707	68	Other places	Sekretariat AMGPM Ranting Paulus	Jl. DR. Kayadoe Lorong Gereja Paulus
+-3.70713	128.15526	19	Beach	Tapal Kuda	Air salobar
+-3.70713	128.16476	48	Health	kantor transfusi darah AMBON	Jalan Nona Saar Sopacua Kel Benteng Nusaniwe
+-3.70714	128.10292	26	Sport	Ambon Dive Explore	Ambon
+-3.70715	128.16362	10	School	SD Negeri 14 Ambon	Jalan Dr Setiabudi
+-3.70717	128.18251	17	Shop	Buket Ambon	Jl. Mangga Dua
+-3.70720	128.17728	8	Church	Gereja Betlehem	Batu Gantung Dalam
+-3.70723	128.15530	5	Church	Gereja Bethesda	Air Salobar, Jl. Dr. Malaihollo, RT.01/RW.05
+-3.70725	128.16286	39	Other places	Kantor Perpustakaan Daerah	Jl. Perumtel
+-3.70728	128.16980	9	Shop	Sulawesi Toko	Jalan AY Patty 53
+-3.70728	128.19872	46	Other places	SD Negeri 167 Malteng	Allang
+-3.70729	128.17258	14	Sport	Lapangan Bola Hagel	Kudamati Hagel
+-3.70732	128.16734	21	School	Akademi Maritim Maluku	Ambon
+-3.70736	128.16451	35	Other places	GPM. Nehemia - Benteng	jl. dr. kayadoe
+-3.70736	128.16451	51	Other places	Generasi Maluku Barat Daya	Kayodoe
+-3.70737	128.17014	12	Government office	Kudamati Imigrasi	Ambon
+-3.70737	128.17320	42	Other places	Poka, Lovino Mt	Ambon
+-3.70741	128.16051	41	Other places	Asrama Intel-Bentas	Ambon
+-3.70743	128.16487	0	Cafe	Trotovar Coffee	Jl. DR. Kayadoe
+-3.70745	128.15610	27	Bank	PT. SSI SO Ambon	Jl. Kanguru No.39,Air Salobar Atas
+-3.70746	128.17848	15	Church	Gereja Sumber Kasih, Kudamati, Farmasi Atas	Ambon
+-3.70748	128.16418	50	Other places	Gajah Mada Taylor	Jalan Silale
+-3.70750	128.16693	38	Other places	Sd Inpres 25	Ambon, Jalan Dr Kayadoe, Kudamati, Indonesia
+-3.70752	128.16692	28	Hotel	Kudamati lorong coker	kudamati, lorong coker rumah dinas kantor pos, rumah No.mor
+-3.70753	128.19283	11	Government office	Batu Bulan Batu Gajah	Jalan Sirimau
+-3.70755	128.16479	30	School	Kudamati	Jl. Nona Saar Sopacua
+-3.70756	128.15991	17	Hotel	Asmil Intel Bentas	Benteng Atas
+-3.70759	128.16154	3	Church	Gereja Sumber Kasih Benteng	Jln.Dr.Kayadoe, Benteng
+-3.70762	128.17938	47	Other places	Immanuel Ministry	Jl. Dr. Kayadoe (lorong kantor imigrasi) kudamati
+-3.70763	128.17494	43	Other places	TK Rehoboth Ambon	Jalan Dr. Kayadoe
+-3.70770	128.17140	49	Other places	Baku Bantu Kasi badiri Student Centre GMKI Cabang Ambon	Jalan Dr Siwabessy 26
+-3.70770	128.17252	56	Other places	Kuda mati	Kuda mati
+-3.70771	128.17252	8	Shop	Kios Allya	Kudamati Depan RSU Haulussi Ambon
+-3.70773	128.15913	92	ATM	ATM BNI Bentas	Bentas
+-3.70774	128.15950	13	School	SD Negeri 41 Ambon	Jl. Benteng Kapaha
+-3.70774	128.19316	27	Church	Jemaat GPM Pniel	Jalan Batu Gajah Atas
+-3.70777	128.16376	27	Other places	SMP Negeri 17 Ambon	Jl. DR. Kayadoe
+-3.70777	128.16930	35	Bank	Bank Modern Express PT	Jalan Dr Kayadoe 7
+-3.70778	128.16570	28	Minimarket	Toko Hero	Ambon
+-3.70781	128.17191	29	Restaurant	Mie Huy Kudamati	Jl. DR. Kayadoe
+-3.70783	128.16669	36	Church	GBI House of Grace	Ambon
+-3.70787	128.15727	5	School	Akademi Maritim Maluku	Ambon
+-3.70787	128.17531	16	Church	Ghanemoe Camp	Batu Gantung Ganemo
+-3.70789	128.17145	18	Pharmacy	Kudamati Farmasi	Ambon
+-3.70790	128.17567	22	Church	GPM KEZIA	Jln Bukit Cenda Wangi
+-3.70790	128.17567	34	Restaurant	Rumah Makan Sari Gurih	Jalan Dana Kopra
+-3.70792	128.17212	16	School	Sd Negeri 38 Kudamati-Ambon	Kudamati
+-3.70793	128.17047	1	Church	GBI Grace Family Home	Jl. DR. Kayadoe No.48A
+-3.70795	128.15947	13	Church	Jemaat Kategorial Tni-Ad Pniel Bentas	Gereja pniel bentas
+-3.70795	128.15947	13	Government office	Sd Inpres 27 Ambon	Bentas
+-3.70795	128.15947	43	Other places	Asrama Bentas	Bentas
+-3.70795	128.19516	26	Church	Gereja Zebaoth	Desa Soya
+-3.70796	128.17249	24	School	SD Inpres 21 Ambon	Jl. Dr. Kayadoe
+-3.70797	128.17146	39	Other places	ASABRI Cab. Ambon PT	Jalan Dr Kayadoe 20
+-3.70798	128.16226	17	Restaurant	Benteng Kuburan Cina	Ambon
+-3.70798	128.16866	35	Pharmacy	Ambon Apotek	Jalan Dr Kayadoe Kompl RSU
+-3.70798	128.16866	4	School	SD Negeri 83	Jalan Dr. Kayadoe
+-3.70799	128.17035	48	Other places	Immanuel Ministry	Jl. Dr. Kayadoe (lorong kantor imigrasi) kudamati
+-3.70799	128.17114	71	Other places	Melanesia	Ambon
+-3.70800	128.17113	22	Health	Uptd Balai Pelatihan Kesehatan Provinsi Maluku	jln. dr Kayadoe Kudamati\n
+-3.70801	128.16618	43	Other places	Kantor Yayasan Pelangi Maluku	Jln Dr Kayadoe Kudamati
+-3.70801	128.16852	2	Church	Gereja Eden Kudamati	Jl. Dr Kayadoe
+-3.70801	128.17038	0	Government office	Kantor Imigrasi Kelas I TPI Ambon	Jl. DR. Kayadoe No.48A
+-3.70803	128.17046	18	Church	Gereja Kalvari	Batugantung Ganemo
+-3.70808	128.19931	12	School	SMP Negeri 10 Ambon	Kayu Putih, Desa, Jl. Sirimau
+-3.70810	128.17111	33	Government office	Laboratorium Mikrobiologi BPOM Ambon	Ambon
+-3.70812	128.15433	30	Beach	Nusaniwe ERI	Desa Nusaniwe eri
+-3.70813	128.16887	16	Hospital	Klinik Komunitas Candela	Jalan DR. Kayadoe Kel Kudamati Nusaniwe
+-3.70813	128.17000	31	Other places	RSUD dr. M. Haulussy Ambon	Jl Dr Kayadoe
+-3.70813	128.17000	42	Other places	Kantor Yayasan Pelangi Maluku	Jln Dr Kayadoe Kudamati
+-3.70813	128.17000	42	Other places	TK Rehoboth Ambon	Jalan Dr. Kayadoe
+-3.70817	128.15901	5	Church	Gereja Pniel Bentas	Jl. Gajah Benteng Atas
+-3.70818	128.17041	2	Church	Gereja Sidang Jemaat Allah Jemaat Kana	Jl. DR. Kayadoe
+-3.70820	128.16548	59	Other places	Yayasan Siwa Lima	Jalan Dr Kayadoe Tugu Dolan
+-3.70821	128.17085	2	Government office	Balai POM di Ambon	Jalan Dr Kayadoe 20
+-3.70821	128.17085	5	Government office	Badan Pengawas Obat dan Makanan	Jl. DR. Kayadoe
+-3.70823	128.16638	35	Other places	Cailenn's Garden	Jl. DR. Kayadoe, Benteng, Nusaniwe, Kota Ambon, Maluku
+-3.70823	128.16641	8	Shop	Kios Allya	Kudamati Depan RSU Haulussi Ambon
+-3.70825	128.16663	5	Church	Gereja Rp Kesehatan Kudamati	Jln Dr. Kayadoe Kudamati Ambon
+-3.70826	128.15892	10	Church	Benteng Atas Gereja Peniel	Benteng Atas
+-3.70840	128.16473	10	Government office	Bapelkes Kudamati	Ambon
+-3.70841	128.17513	34	Other places	Gereja Bukit Sion Jemaat Gpm Rehoboth	Batu Gantung Ganemo
+-3.70842	128.16493	56	Other places	Laboratorium RSUD dr. Haulussy	Ambon
+-3.70842	128.16812	12	Church	God's Grace Ministry	Jln. Setia Budi
+-3.70844	128.19191	34	School	Fakultas HUKUM, Universitas PATTIMURA	Jl. Ir. M. Putuhena
+-3.70847	128.10080	1	Sport	LAHA Divepacker	Laha, Jl. Lahasuang (samping jembatan Amerika) RT 001/RW 01
+-3.70857	128.17494	16	Hotel	Batu gantong Ganemo	Jl. Danau Limboto, RT.002/RW.003
+-3.70858	128.18906	43	Travel	Batu gaja	Batu gaja
+-3.70860	128.10156	19	Hotel	Penginapan Syifa	Jalan Sultan Khairun Djamil, Negeri
+-3.70860	128.18283	20	Church	Gereja Ora Et Labora Bak Pica	Jl. Mangga Dua
+-3.70867	128.16681	9	Government office	Gedung SPK Ambon. . Kudamati	Ambon
+-3.70868	128.10164	64	Other places	Mess Sam Air	Pattimura Airport
+-3.70868	128.15399	29	School	SD Negeri 1 Amahusu	Ambon
+-3.70868	128.17322	21	Church	Gereja Gais Gideon Kudamati	Jl. DR. Kayadoe
+-3.70872	128.17841	42	Other places	Batu Gantung Goga	Ambon
+-3.70873	128.17175	2	Church	Gereja Gepam Kota	Jln Setiabudi Waititar Ambon
+-3.70878	128.17433	3	Church	Gereja Bukit Sion	Jln. Danau Limboto
+-3.70883	128.15698	36	Other places	Asrama Den Intel Ambon	Ambon
+-3.70885	128.19998	56	Other places	SD Impres 17 Ambon	Ambon
+-3.70887	128.10144	1	Sport	Ambon Blue Rose Divers	ambon bluerose divers
+-3.70887	128.15564	37	Other places	Bukit Larat	Ambon
+-3.70891	128.15747	2	Sport	Feraldo Gym	kEL NUSANIWE Nusaniwe
+-3.70895	128.19991	3	School	SD N 74	Kayu Putih
+-3.70904	128.15648	31	Other places	Rusun Denintel Kodam Pattimura	Air Salobar
+-3.70918	128.16881	16	Church	Gereja Getsemani	Kudamati
+-3.70920	128.15427	20	Mosque	Masjid As-Salamah	Jl. Dr. Malaihollo No.57
+-3.70922	128.17043	18	Hotel	Asmil Kudamati	Lorong Rumah Tingkat
+-3.70926	128.15933	10	Church	Gereja Gpdi Elsyadai Bentas	GEREJA GPDI ELSYADAI BENTAS
+-3.70928	128.15350	22	Beach	Rumah makan mama Atta	DEPAN Kantor Pengadilan Tinggi, Jl. Dr. Malaihollo, RT/RW 00
+-3.70928	128.15808	23	Shop	Rachong Bentas	Jl. Gajah Bentas
+-3.70928	128.17157	22	Cafe	Kopikirkafe	Kudamati, Ambon
+-3.70929	128.17065	27	Government office	Kantor PU Prop.Maluku. Ambon	Jalan.Tulukabessy
+-3.70929	128.17686	11	Church	Gereja Bukit Zaitun	Ambon
+-3.70933	128.17143	15	Church	Gereja Christy Natalia	Jl. Nona Saar Sopacua
+-3.70939	128.16112	11	Restaurant	Air salobar	air salobar
+-3.70939	128.16112	17	Church	Gedung Gereja Bethesda	Air Salobar
+-3.70939	128.16112	18	Hotel	Tapal Kuda Salobar	salobar
+-3.70939	128.16112	32	Other places	BK Bahtera	Jln. Gudang Arang
+-3.70939	128.16112	6	Church	Gereja Betesda, Airsalobar	Air Salobar
+-3.70941	128.16112	14	Church	GPM Pancaran Kasih Ambon	Ambon
+-3.70945	128.15376	5	Government office	Pengadilan Tinggi Ambon	Jalan Dr Maiholo 7
+-3.70953	128.16411	42	Other places	Markas Unpas_Virama '14	Ambon
+-3.70954	128.16978	14	Church	GMII Genesaret Ambon	Jl. Dr. Kayadoe - Kudamati
+-3.70968	128.15341	53	Other places	Post Office	Jalan Pattimura
+-3.70968	128.17253	9	Government office	Kelurahan Kudamati	Jl. DR. KAYADOE, Kel. Kudamati, Kec. Nusaniwe
+-3.70971	128.15547	14	Travel	Jalur Gaza Air Salobar	Air Salobar Pohon Mangga
+-3.70984	128.10060	39	Other places	Majelis Jalsatul Falah	Ambon
+-3.70985	128.15323	11	Restaurant	Air salobar	air salobar
+-3.70985	128.19972	24	Hospital	Puskesmas Kayu Putih	Ambon
+-3.70986	128.17429	3	Church	Gereja Debora	RT.001/RW.06
+-3.71013	128.15640	50	Other places	MIS At-Thohiriyah Ambon	Air Salobar, Jl. Dr. Malaihollo Jalan Pohon Mangga
+-3.71014	128.15581	14	Travel	Jalur Gaza Air Salobar	Air Salobar Pohon Mangga
+-3.71024	128.15300	5	Government office	Puskesmas Air Salobar	Air Salobar
+-3.71035	128.16823	6	Church	Gereja Zebaoth	Jln Dr Kayadoe Kuda Mati
+-3.71047	128.16826	14	Restaurant	Kudamati Bailoman	Kudamati
+-3.71057	128.15294	62	Other places	Mardika Digital	Taman Makmur, Jl. dr. Malaihollo
+-3.71081	128.15277	16	Government office	Mesjid Baitul Makmur, Taman Makmur	Ambon
+-3.71086	128.15276	24	Government office	Kantor BPBD Provinsi Maluku	Jl. Dr. Malaihollo No.57
+-3.71089	128.16003	17	School	SMA Kristen Oikumene	BENTAS (SPG. PHB - AD)
+-3.71089	128.16206	4	School	Sd Inpres 20 Ambon	Jalan Perumtel
+-3.71090	128.15976	20	Church	Gereja Kristen Reformasi Indonesia	Jalan Bentas
+-3.71100	128.16220	7	School	Sekolah SD37 Ambon	Jl. Perumtel
+-3.71102	128.16982	4	Church	Gereja Sumber Kasih	Ambon
+-3.71102	128.17464	5	Church	Gereja Anugerah Jemaat Sersing	Ambon
+-3.71102	128.17470	9	Church	Gereja Irene Siwang	Dusun Siwang
+-3.71103	128.15906	68	Other places	Bentas Oikumene	Jl. Gajah Bentas
+-3.71107	128.15515	6	Mosque	mesjid Jabal Iman	Air Salobar, Jl. Dr. Malaihollo No.75
+-3.71110	128.15265	23	Government office	Komnas HAM RI Perwakilan Maluku	Jl. Dr. Malaihollo No.57
+-3.71116	128.16193	40	Other places	Anggun Family	Jln Perumtel Gn Nona
+-3.71119	128.15764	11	Church	Gereja Gpdi Elsyadai Bentas	GEREJA GPDI ELSYADAI BENTAS
+-3.71119	128.15979	23	Church	Gereja GKRIA Solagracia	Ambon
+-3.71126	128.16246	7	Church	Gereja Pancaran Kasih	Jl. Perumtel
+-3.71132	128.15791	3	Church	Gereja Petra Benteng Atas	Temapat Putar Oto Ke Atas
+-3.71149	128.19302	13	Government office	Batu Bulan Batu Gajah	Jalan Sirimau
+-3.71151	128.16252	70	Other places	Alfajek	Jl. Perumtel
+-3.71154	128.15710	10	Mosque	Masjid Jabal Tsur	Ambon
+-3.71157	128.17575	34	Other places	Karang Tagepe	Jl. Karang Tagepe, Farmasi Atas
+-3.71158	128.16177	40	Other places	Gunung Nona - Anggun	Ambon
+-3.71161	128.16232	33	Other places	Tera Indo Pratama	Jl. Perumtel
+-3.71167	128.16328	37	Hotel	Asrama SMK Negeri	Jalan Petra
+-3.71171	128.15190	29	Other places	Rental mobil dan motor Rossy	Jl. Dr. Malaihollo
+-3.71176	128.17400	35	Government office	Kantor BPD GSJA Maluku	Ambon
+-3.71181	128.16139	6	Restaurant	Dapoer June	Jln Perumtel
+-3.71189	128.15909	14	Church	Gereja Lahai-Roi Bentas	jlan benteng Atas
+-3.71215	128.16214	17	Restaurant	Varash Ambon	Jln. Perumtel Lrg Anggun Gunung Nona, Kecamatan Nusaniwe
+-3.71215	128.16214	25	Car and motorbike	RYAN Daihatsu Ambon	Jl. Leo Wattimena Passo, Depan kantor Pos Passo
+-3.71228	128.15109	51	Other places	Wisata Batu Capeo	Jalan Dr. Maiholo
+-3.71251	128.16214	43	Other places	Puskesmas Benteng Kota Ambon	jln. Gudang Arang Kel. Benteng
+-3.71252	128.16211	0	Church	Paroki Sta. Maria Bintang Laut	Benteng Kel., Nusaniwe, Ambon, Indonesia
+-3.71252	128.16211	13	Church	Jemaat Kategorial Tni-Ad Pniel Bentas	Gereja pniel bentas
+-3.71252	128.16211	5	Church	Gereja St. Maria Bintang Laut Benteng	Jln. Dr. Malaihollo
+-3.71252	128.16211	54	Other places	Sekolah Menengah Pertama Naskat Maria Mediatrix	Ambon
+-3.71304	128.16298	4	Church	Gereja Kalvari Gn. Nona	Ambon
+-3.71307	128.16681	5	School	SD Negeri 95 Ambon	Jln Perumtel Gunung Nona
+-3.71308	128.16138	17	Church	GPM Pancaran Kasih Ambon	Ambon
+-3.71315	128.16006	15	Church	Vihara Swarna Giri Tirta	Jl. Perumtel
+-3.71321	128.15813	35	Other places	Gunung Nona Pura	Kota Ambon
+-3.71338	128.16805	47	Other places	AMGPM Cabang Bukit Zaitun	Jln. Kramat Jaya
+-3.71346	128.15309	61	Other places	Mardika Digital	Taman Makmur, Jl. dr. Malaihollo
+-3.71347	128.15298	22	Attraction	Museum Siwalima	Jl. Dr. Malaihollo Taman Makmur
+-3.71357	128.15376	27	Church	Hindu Center Ambon	Pura Siwa Stana Giri, Kompleks Museum Siwalima Kota Ambon
+-3.71361	128.16777	15	Church	Bukit Zaitun Church @Gn,Nona	Ambon
+-3.71372	128.15376	23	Place of worship	Pura Siwa Stana Giri	Jl. Taman Makmur, Kompleks Museum Siwa Lima
+-3.71386	128.17842	40	Hotel	Pastori Jemaat GPM Kezia	Kezia, Jl. Bukit Cendana Wangi
+-3.71404	128.17831	24	Church	GPM KEZIA	Jln Bukit Cenda Wangi
+-3.71405	128.16176	32	Other places	Tvri Stasiun Maluku	Jl. Perumtel, Gunung Nona Ambon, Maluku, Indonesia
+-3.71415	128.15817	29	Hotel	Hotel Tirta Kencana	Jalan Raya
+-3.71416	128.16028	14	Church	GBI Shalom	Jl. Wihara Gunung Nona
+-3.71419	128.16196	10	Government office	TVRI Maluku	Ambon
+-3.71424	128.17909	21	Church	Kezia Church (Bukit Cendana Wangi - Metro TV, Farmasi)	Ambon
+-3.71428	128.16209	18	Church	Stasi St Patrisius	Ambon
+-3.71443	128.15988	10	Government office	Molukken (Provinz)	Ambon
+-3.71447	128.15190	60	Other places	Rapha's Garden of Serenity	Taman Makmur, Jl. Dr. Malaihollo
+-3.71450	128.15904	39	Church	Rumah Doa Families Ecclesia	Ambon
+-3.71469	128.16769	57	Other places	Radio Dian Mandiri	Ambon
+-3.71473	128.16742	15	Church	GBIS Nusaniwe	Ambon
+-3.71477	128.16454	52	Other places	PT. Telkom Gunung Nona	Jl. Perumtel
+-3.71506	128.16269	15	Hotel	Perumahan LPP TVRI Stasiun Maluku	Jl. Perumtel, RT.007/RW.07
+-3.71538	128.17995	32	Travel	Wisata Puncak Kezia	Jl. Bukit Cendana Wangi
+-3.71543	128.17026	26	Sport	Spartan Gym	Farmasi atas lorong sekot
+-3.71569	128.17532	7	Hotel	Penginapan Fillian	Kudamati farmasi Atas
+-3.71634	128.16664	11	Church	Gereja Bukit Zaitun	Ambon
+-3.71655	128.16881	67	Other places	Perumahan BTN Gunung Nona	RCTI, Jl. Perumtel
+-3.71666	128.16277	64	Other places	Rompis Family	Ambon
+-3.71667	128.20000	21	Shop	Rumah Dagang Uppks Maluku-Ambon Manise	BKKBN PROVINSI MALUKU
+-3.71667	128.20000	28	Travel	Jembatan Pasanea Pulau Tujuh	Home - Pasanea, North West Seram, Central Maluku Regency, Ma
+-3.71667	128.20000	57	Other places	Lapangan Negeri Pasanea	Home - Pasanea, North West Seram, Central Maluku Regency, Ma
+-3.71711	128.14929	29	Beach	Batu Lubang	Ambon
+-3.71723	128.19289	51	Other places	Perumahan Bukit Hijau Urimesing	Ambon
+-3.71739	128.17128	62	Other places	Wira Bordir Ambon	Asrama Belakang Kota
+-3.71751	128.16727	39	Other places	Freth Choker Rental Mobil Dan Motor	Jl. Perumtel, Pensip, Gunung Nona Negeri Amahusu
+-3.71767	128.16171	11	Church	St.Joseph's Anglican Church Ambon	Jln.Perumtel Gunung Nona
+-3.71851	128.16660	7	Church	Gereja Getsemani Gunung Nona	Jl. Propinsi
+-3.71867	128.19080	35	Other places	Puskesmas Urimessing	Dusun Kusu Kusu Sereh.Negeri Urimessing
+-3.71880	128.17397	26	Church	GPM KEZIA	Jln Bukit Cenda Wangi
+-3.71939	128.14977	3	School	SMA Negeri 6 Ambon	Jln Aman Huse
+-3.71972	128.17679	9	Church	Gereja Irene Siwang	Dusun Siwang
+-3.72051	128.14835	11	Beach	@pantai Nussy	Ambon
+-3.72107	128.19057	42	Other places	Gang Slouw Kusu Kusu Sereh	Kusu Kusu Gang Slouw
+-3.72123	128.14902	19	Government office	Kompleks Tahalele	Jl. Amanlanite
+-3.72229	128.19061	7	Church	Gereja Beth Fage	Kusu-Kusu Sereh
+-3.72287	128.14844	62	Other places	grey grea glory home	Ambon
+-3.72303	128.19049	30	Other places	Puskesmas Urimessing Kota Ambon	jln. Kusu-Kusu Sereh Desa Urimessing Kec Nusaniwe
+-3.72314	128.14616	2	Cafe	Voralle Coffee	Jl. Amanhuse No.Depan
+-3.72422	128.14493	14	Restaurant	Tirta Kencana Restaurant	Jl Amahusu no 1
+-3.72423	128.14862	15	Church	Gedung Efata Centre	Negeri Amahusu
+-3.72434	128.14484	41	Other places	Museum Siwalima Provinsi Maluku	Taman Makmur, Ambon
+-3.72434	128.14484	61	Other places	Mardika Digital	Taman Makmur, Jl. dr. Malaihollo
+-3.72447	128.16396	38	Shop	Tower Radio DMS Ambon	Amahusu Nusaniwe
+-3.72457	128.14491	7	Hotel	Tirta Kencana Hotel	Jl. Raya No.1
+-3.72525	128.14751	6	School	SD Inpres 42	Jl. Rusa
+-3.72549	128.14571	5	Church	GPM Imanuel Amahusu	Ambon
+-3.72559	128.14532	17	Government office	Kantor Camat Nusaniwe	Ambon
+-3.72579	128.17505	13	Hotel	Walang Gantung	Siwang
+-3.72632	128.14507	27	School	SD Negeri 2 Amahusu	Ambon
+-3.72647	128.14601	60	Other places	Pondok Sion	Ambon
+-3.72668	128.14456	13	Hospital	Puskesmas Amahusu	Jalan Aman Huse
+-3.72715	128.14713	26	School	TK Mutiara Negeri Amahusu Ambon	Amahusu Nusaniwe
+-3.72752	128.14323	7	Church	Gereja Lama Amahusu	Jl. Amanlanite
+-3.72785	128.14233	9	School	Sanggar Booyratan, Amahusu	Ambon
+-3.72820	128.14590	26	Church	Paparisa Zaitun	Jalan Mata Ina
+-3.72913	128.14363	38	Church	BK Getsemani	Ambon
+-3.72949	128.14122	57	Other places	Rumah keluarga M. Lohy	tempat putar, Jl. Amanhuse, RT.003/RW.001
+-3.72972	128.14101	11	Beach	@pantai Nussy	Ambon
+-3.72992	128.14485	59	Other places	CV Super Inti Perkasa	jalan soa westopong
+-3.73861	128.17555	48	Other places	Gunung Siwang	Ambon
+-3.73869	128.19963	15	Church	Gereja Pniel Jemaat GPM Mahia	Jl. Urimesing
+-3.73885	128.16072	7	School	Akademi Maritim Maluku (Amm) Ambon	Jl. Dr. Malaihollo Air Salobar ( Samping Kantor DenIntel AD
+-3.73975	128.19626	23	School	SD YPPK Mahia Ambon	Jalan Pohon Mangga
+-3.74407	128.18285	26	Beach	Pantai Awahang	Maluku
+-3.74861	128.16566	16	Church	Gereja Eirene	Negeri Urimessing
+-3.75012	128.13197	20	Church	GSJA Filadelfia Eri	Jl. Amanhuse
+-3.75109	128.13240	32	School	SD Negeri ERI	Jl. Amanhuse
+-3.75166	128.13188	41	Cafe	Empiren caffe	Jl. Amanhuse
+-3.75394	128.13084	22	Government office	Kantor Negeri Nusaniwe	Negeri Nusaniwe
+-3.75401	128.13066	33	School	Sma Negeri 6 Ambon	amanhuse
+-3.75409	128.13083	15	Church	Gereja Kehidupan Erie	Jl. Amanhuse
+-3.75451	128.13031	19	Beach	Pantai Hollywood-Eri	
+-3.75622	128.12965	19	Beach	Pantai Hollywood-Eri	
+-3.76319	128.12784	25	Church	Gereja Bethesda Jemaat GPM Kayeli	Ambon
+-3.76658	128.12996	7	Church	Gereja Bukit Pengharapan	Dusun Airlouw
+-3.76663	128.11882	30	Church	Pastori 2 Jemaat Gereja Protestan Maluku Seilale	Ds Seilale,Airlou,Nusanive
+-3.76732	128.11874	17	Hotel	Seilale Latuhalat	Ambon
+-3.76734	128.11296	29	Other places	Ambon Dive Resort	RT001/RW003 Negeri
+-3.76747	128.11896	2	Church	Gereja Karn Hattin Seilale	Jln. Pancuran Tujuh Desa Seilale
+-3.76776	128.12015	33	Restaurant	Kedai Peony	Jl. Amanhuse
+-3.76785	128.12021	48	Other places	Sewa Mobil Ambon	Jalan Sa'id Perintah
+-3.76786	128.11671	39	Hotel	Rumah Besar Kailola	Unnamed Road
+-3.76808	128.11967	1	School	SD Negeri Seilale	Ds Silale Latuhalat,Airlou,Nusanive
+-3.76817	128.11964	40	Other places	Secont (seilale country)	Ambon
+-3.76853	128.11958	14	Government office	Balai Arkeologi Maluku	Ambon
+-3.76911	128.11902	17	Church	Gereja Sektor Irene	LATUHALAT RATA
+-3.76986	128.12140	32	Car and motorbike	Bengkel Perbaikan Mobil Pak Jemmy	Dibelakang SMP 5
+-3.77044	128.12236	9	School	SD Inpres 33 Ambon	Jl. Amanhuse
+-3.77064	128.15244	18	Beach	Pantai Pintu Kota...Ambon	Nusaniwe
+-3.77086	128.11751	17	Church	Gereja Elpido PUNCAK latuhalat	Ambon
+-3.77089	128.12007	6	School	SMP Negeri 5 Ambon	Latuhalat
+-3.77149	128.11993	9	School	Sma Negeri 10 Ambon	Latuhalat Nusaniwe
+-3.77156	128.12102	51	Travel	Pintu Kota Beach	hdbv hxhfbNusaniwe Nusaniwe
+-3.77162	128.14525	48	Hotel	Rumah Belanda	Unnamed Road
+-3.77198	128.12029	13	Church	Gereja Sektor Sion	Latuhalat
+-3.77207	128.14951	49	Other places	Oxana Cliff	Ambon
+-3.77229	128.13263	10	Church	GPM Bethesda Nusaniwe	Airlouw
+-3.77234	128.13298	10	Church	Gereja Bethesda Airlouw	Airlouw
+-3.77267	128.13605	11	Church	Gereja Joseph Kam - Ambon	Jl. Rijali
+-3.77273	128.13052	50	Other places	AMGPM Ranting 2 Erie	Jl. Nusaniwe
+-3.77310	128.12624	4	Church	Gereja Bukit Pengharapan Airlouw	Airlouw
+-3.77371	128.12585	16	Church	Gereja Imanuel	Ambon
+-3.77493	128.12236	21	Hotel	Collin Beach Hotel	Jalan Amalanite 1
+-3.77540	128.12146	35	Other places	Polsek Nusaniwe	Jl. Amanhuse
+-3.77571	128.12985	25	Beach	Felawatu Beach	Ambon
+-3.77585	128.11261	17	Church	Gereja Elpido PUNCAK latuhalat	Ambon
+-3.77588	128.10988	56	Other places	SD Inpres 49 Anahu Latuhalat Ambon	Unnamed Road
+-3.77596	128.12338	28	School	Paud Cataleya	Jl.Hatiary No.147
+-3.77754	128.10501	56	Other places	Tanita Tiga	Ambon
+-3.77778	128.12383	20	Church	GBI ZAMIR	Ambon
+-3.77785	128.12497	19	Beach	Santai Beach	Jl. Amanhuse
+-3.77787	128.11229	55	Other places	Dermaga Ferry - Hunimua	Desa Liang
+-3.77812	128.12172	44	Other places	Puskemas Latuhalat	Latuhalat
+-3.77821	128.10602	19	Government office	SPKKL Ambon	Ambon
+-3.77855	128.12016	24	Restaurant	Ojolali	Jl. Amanhuse
+-3.77865	128.12144	68	Beauty and barber	Lortja Haircut	Alfira Haircut
+-3.77874	128.12080	7	Church	Gereja Pniel - GPM Latuhalat	Ambon
+-3.77877	128.12097	44	Other places	AMGPM Cabang Elim III	Jl. Amanhuse
+-3.77908	128.12024	3	Hotel	Collin Beach Hotel	Jl. Amalanite No.1
+-3.77961	128.12082	54	Other places	Biara Karmel - Tomohon	Kakaskasen, Tomohon
+-3.78044	128.11794	8	Beach	Namalatu Beach Ambon	Latuhalat
+-3.78069	128.11804	21	Beach	Pantai Namalatu	Jl. Amanhuse
+-3.78290	128.11336	40	Other places	Tanjung Latuhalat	Nusaniwe
+-3.78352	128.11264	17	Church	Gereja Nazareth Latuhalat	Ambon
+-3.78494	128.11032	42	Other places	Tupa,Latuhalat	Ambon
+-3.78513	128.10745	9	Church	Gereja Air Kehidupan	Waimahu
+-3.78694	128.10426	26	School	SD Kristen Waimahu	Jl. Amanhuse
+-3.78742	128.10397	7	Church	Gereja Syaloom - GPM Waimahu	Ambon

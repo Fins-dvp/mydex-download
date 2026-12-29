@@ -1,0 +1,512 @@
+2.81378	117.36674	28	Other places	PLTMG Tanjung Selor	Jl. Meranti
+2.81403	117.36346	69	Other places	Intake Sungai Kayan	Bulungan
+2.81674	117.38369	18	Government office	Desa Tengkapak	Desa TENGKAPAK
+2.82366	117.32465	36	Other places	Desa Pejalin	Desa pejalin,Kalimantan utara,Indonesia
+2.82628	117.39893	47	Other places	KB/TK Islam Al Mubarak	Jalan Jelarai Raya
+2.82642	117.38937	21	Park	MEX Waterpark	Jl. Rajawali
+2.82676	117.36513	24	Travel	Buluh Perindu, Bulungan, Kalimantan Utara	Buluh perindu
+2.82774	117.38930	3	Park	Bahtra Mex Water Park	Jl. Rajawali
+2.82994	117.34392	37	Other places	Gunung Batu Putih Tanjung Selor	Bulungan
+2.82996	117.35670	31	Government office	TPU Masjid Sultan Kasimuddin	Jl. Budiman Arifin
+2.82998	117.38106	37	Pharmacy	Apotik Enggang Farma	Jl. Cendrawasih No.135
+2.83004	117.38075	10	Hospital	Rmh Sakit Umum Tanjung Selor Kab. Bulungan Kaltim	Bulungan
+2.83010	117.35754	20	Mosque	Masjid Sultan Maulana Muhammad Kasimudin	Bulungan
+2.83019	117.38126	8	Restaurant	Warung As-Salam	Jl. Cendrawasih
+2.83029	117.38077	12	Hospital	BLUD RSD dr. H. Soemarno Sosroatmodjo	Jl. Cendrawasih
+2.83041	117.34145	47	Other places	Bengkel Las Putra Sidenreng	Tanjung Palas, Gunung Putih, Jln. Trans Kaltim
+2.83042	117.38070	17	Hospital	RSUD Dr. SOEMARNO SOSROADMOJO Tanjung Selor	Bulungan
+2.83097	117.34465	64	Beauty and barber	Ayu Salon	Jl. Pramuka No.62
+2.83125	117.38299	15	Hospital	PMI Cabang Bulungan	Jl. Cendrawasih
+2.83138	117.35015	7	School	SMA Negeri 1 Tanjung Palas	Jl.Pramuka, RT 002 Kel
+2.83145	117.37893	6	Cafe	Red Baret Coffee	Jl. Gelatik
+2.83149	117.38551	50	Other places	PLTD Sei Buaya	Bulungan
+2.83152	117.36308	32	Hotel	PENGINAPAN Tepian Kayan	Jl. Soedirman
+2.83170	117.36523	35	Cafe	Kopi Jahe Cik Salmah	Jl. Cik Ditiro No.06, RT.21/RW.02
+2.83194	117.35720	13	Attraction	Museum Kesultanan Bulungan	Central Tanjung Palas Tanjung Palas
+2.83251	117.36288	54	Other places	Citra Benuanta 98,3 FM	Komplek Kantor Bupati Lantai 2 Jl. Jelarai Selor Raya
+2.83278	117.37877	29	Mosque	Masjid Darussalam	Jl. Gelatik
+2.83286	117.36269	6	Pharmacy	Apotek Kampung Arab	Jl. Sudirman Tepian Sungai Kayan
+2.83315	117.36442	15	Mosque	Masjid Jami Habib Ahmad Alkaf	Jl. Imam Bonjol
+2.83326	117.34154	72	Other places	Toko Valerie	Jl. Diponegoro
+2.83342	117.36285	39	Car and motorbike	88 Car Wash	Jenderal Sudirman Avenue
+2.83345	117.36427	31	School	Rumah Tahfidz Al Abrar	Jl. S. Parman
+2.83365	117.38021	52	Other places	Jln gelatik	Jl. Gelatik
+2.83369	117.33868	58	Other places	perpustakaan kasih bunda	Jl. Puskesmas, RT.013/RW.003
+2.83382	117.38067	28	School	SD Negeri 006 Tanjung Selor	Jl. Gelatik No.012
+2.83401	117.38042	49	Other places	Tennis Indoor Bulungan	Bulungan
+2.83408	117.36586	69	Other places	Kantor Partai Idaman	Jl. Diponegoro No.22 RT.07 RW.02 Tanjung Selor Hulu, Tanjung
+2.83412	117.38042	14	Hospital	PMI Cabang Bulungan	Jl. Cendrawasih
+2.83421	117.36237	33	Hotel	Penginapan Harapan Kita	Jl. Soedirman No.36
+2.83434	117.38279	22	School	TK Negeri 1 Tanjung Selor	Kol.Soetadji
+2.83440	117.35534	35	Bank	Bank Danamon Indonesia	Jalan Skip II Kav 20
+2.83442	117.36231	33	Other places	Lion Parcel Tanjung Selor	Jl. Soedirman No.36, RT.5/RW.4
+2.83449	117.33918	27	Other places	Perpustakaan Taruna Pustaka (Perpus Tarpus)	Bulungan
+2.83463	117.38178	31	School	TK Pembina	Bulungan
+2.83471	117.36607	7	Restaurant	Ais Cake	Jl. Diponegoro
+2.83475	117.38232	57	Other places	SLBN Tanjung Selor	Jalan Kakatua 10
+2.83478	117.38261	28	Other places	SLB Negeri Tanjung Selor	Jl. Kakak Tua
+2.83488	117.36509	41	Other places	Kantor Bpbd Kabupaten Bulungan	Bulungan
+2.83494	117.36526	39	Other places	BRI Kanca Tanjung Selor	Jl. Teratai No. 4 Tanjung Selor
+2.83496	117.36548	16	Bank	BRI Cab. Tanjung Selor	Jln Ahmad Yani
+2.83499	117.39703	31	School	TK Muslimat an-Nuur	Bulungan
+2.83501	117.36535	6	Bank	Bank Rakyat Indonesia	Jalan Teratai 4
+2.83507	117.36556	26	Bank	Bank BRI KC Tanjung Selor	Kalimantan, Jl. Teratai Utara No.4
+2.83508	117.36283	4	Government office	Kppn Tanjung Selor	Tanjung Selor, Kalimantan Utara
+2.83512	117.36246	14	Restaurant	Bundaran caffe	Jalan Soetoyo
+2.83513	117.36479	33	Sport	Lapangan Basket	Bulungan
+2.83534	117.33869	11	Church	Gereja Protestan di Indonesia Getsemani Gunung Putih	Jl. Diponegoro, RT.013/RW.001
+2.83536	117.36223	44	Hotel	Penginapan Bahagia	Jl. Katamso
+2.83543	117.36303	34	Other places	Dinas Arsip Dan Perpustakaan Tanjung Selor	Jl. Soetoyo No. 03 Tanjung Selor, Kalimantan Utara
+2.83546	117.36227	32	Beauty and barber	Salon Soraya	Jl. Katamso
+2.83549	117.36244	41	Other places	Pelabuhan Sungai Kayan 1	Pelabuhan Sungai Kayan I
+2.83563	117.36454	27	Sport	Lapangan Tenis Ahmad Yani	Jl. A. Yani
+2.83567	117.35626	9	Restaurant	warung lurinta	Jl. Sultan Agung
+2.83567	117.36498	27	Sport	Lapangan Sepak Bola Ahmad Yani	Bulungan
+2.83573	117.38717	47	Other places	Rumah Susun ASN Provinsi Kaltara	Jl. Handal
+2.83574	117.36218	17	Shop	Pujasera Tanjung Selor	Jl. Katamso No.48
+2.83586	117.33949	8	Government office	Kecamatan Tanjung Palas	Bulungan
+2.83586	117.39880	46	Other places	Radio Kaltara FM	Jl. Perum Korpri
+2.83595	117.39283	20	Government office	Kantor Camat Tanjung Selor	Jalan Jelarai Raya Tanjung Selor Hilir Tanjung Selor Tj. Sel
+2.83605	117.36240	26	Restaurant	Kuliner Pujasera	Bulungan
+2.83606	117.36654	21	Hotel	Penginapan Star In	Bulungan
+2.83611	117.36218	41	Other places	Pelabuhan Umum Kayan Tanjung Selor	PeLabuhan Kayan
+2.83611	117.36610	12	Government office	Kantor Balai Prasarana Permukiman Wilayah Provinsi Kalimantan Utara	Jl. P. Diponegoro No.90
+2.83615	117.38638	34	Government office	Komplek Perumahan Telkom	Bulungan
+2.83618	117.38839	18	Government office	Koni Provinsi Kalimantan Utara	Bulungan
+2.83619	117.36407	53	Other places	Radio Prolink 89,5 FM Kaltara	Jln.S,parman gedung graha pemuda KNPI Bulungan,Lantai II
+2.83625	117.38859	24	Sport	Gedung Bulutangkis Handal	Bulungan
+2.83625	117.39143	8	Government office	Dinas Perhubungan Kabupaten Bulungan	Bulungan
+2.83635	117.36592	15	Church	GPIB Jemaat Maranatha	JL Mayjen DI Panjaitan
+2.83643	117.36677	37	Government office	Pemakaman Umum	Jl. A. Yani
+2.83645	117.39800	58	Other places	Perum korpri	Jl. Aparatur Blk. P No.11
+2.83657	117.39016	23	Cafe	Kattara Kopi	Jl. Jelarai Raya
+2.83662	117.36391	37	Other places	Gkii Tanjung Selor	Jl. S. Parman Tanjung Selor
+2.83663	117.36249	17	Cafe	Titik Labuh Coffee Shop	Jl. Langsat, Tanjung Selor, Kalimantan Utara
+2.83663	117.36380	59	Other places	Kantor GKII Daerah Kayan Hilir	Bulungan
+2.83669	117.36190	33	Cafe	Exoduz Cafe	Jalan Kolonel Soetadji 63
+2.83675	117.33813	8	Government office	Kecamatan Tanjung Palas	Bulungan
+2.83687	117.39017	3	Government office	Pengadilan Negeri Tanjung Selor	Jelarai Raya
+2.83687	117.39017	49	Travel	Tanjung Selor	Jl. Jelarai Raya
+2.83694	117.36194	35	Restaurant	Warung Makan MBOK LAM	depan kontener biru/belakang halte, Jl. Soedirman No.depan
+2.83703	117.36192	25	Restaurant	Warung ETAM	Jl. Katamso
+2.83704	117.38811	7	Restaurant	IKM Mila Kitchen	Jl. Handal
+2.83709	117.36301	20	Hotel	Banjar Indah Inn	Jalan F Tendean
+2.83709	117.38998	2	Restaurant	Lakuzi	Jl. Jelarai Raya
+2.83711	117.37291	28	Cafe	PutraNet 47	Jalan Skip II 13
+2.83717	117.36188	50	Other places	Dermaga Kayan IV	Bulungan
+2.83717	117.39026	28	Mosque	Langgar At Taubah	Bulungan
+2.83725	117.38937	2	Shop	Chepito Electronic	Raya 211AB Jalan Jelarai Tanjung Selor Hilir Tanjung Selor
+2.83730	117.36246	50	Other places	Pasar Subuh Tanjung Selor	Jl. P. Tendean
+2.83733	117.38966	55	Travel	CA Travel and Tour	Jl. Jelarai Raya
+2.83739	117.38965	12	Pharmacy	Apotek Muqaddim	Jl. Jelarai Raya
+2.83759	117.38688	49	Other places	Gedung Wanita	Tanjung Selor Hilir Tanjung Selor
+2.83760	117.38977	7	Health	Klinik Bersalin & Praktek Dokter Bersama MUQADDIM Bulungan-Kalimantan	Jalan Jelarai Raya RT.034
+2.83765	117.36555	14	Church	Gereja Maranata Tanjung Selor	Jl. D.I. Panjaitan No. 35 Tanjung Selor Kalimantan Utara
+2.83768	117.38766	15	Sport	HANDAL Stadion Badminton	Bulungan
+2.83769	117.36179	40	Car and motorbike	Pencucian Mobil 88, Hydrolik Carwash, Cuci Mobil dan Motor	Bulungan
+2.83775	117.39236	14	Restaurant	Saung & Lesehan Parahyangan	Jl. Jelarai Raya
+2.83783	117.38974	17	Restaurant	rn_foodanddrink	Pertigaan Jl.Kolonel Soetadji - Jl.Salak
+2.83810	117.37297	35	Other places	Bandar Udara Tanjung Harapan	Tanjung Selor Airport
+2.83810	117.38882	6	Shop	Fotocopy Nafiz Jaya	Jl. Jelarai Raya, RT.73/RW.06
+2.83818	117.38823	27	Park	Tugu Telur Pecah	Jalan Sengkawit Tanjung Selor Hilir Tanjung Selor Tj. Selor
+2.83825	117.36320	19	Shop	Mako Vape Bulungan	Jl. S. Parman No.41
+2.83825	117.38152	34	Shop	Al Azhar Store	Jalan Nuri 2 RT.18 RW.6
+2.83828	117.38873	52	Other places	PN Tanjung Selor	Bulungan
+2.83845	117.36459	41	Other places	4 Serangkai Laundry	Jalan Skip 1 No.15, Perempatan Jalan Kamboja, Di depan Langg
+2.83845	117.38873	30	Cafe	One Zero Coffee	Jalan Jelarai Tj. Selor Hilir Tj. Selor
+2.83847	117.36485	49	Other places	Badan Pusat Statistik Kabupaten Bulungan	Jalan Kolonel Soetadji 83
+2.83872	117.37300	13	Government office	BMKG Tanjung Harapan	Bulungan
+2.83875	117.36324	28	School	SD Negeri 005 Tanjung Selor	Bulungan
+2.83883	117.36664	30	Sport	Studio Senam TAMARA	Jl. Kamboja
+2.83896	117.37336	42	Other places	Ruang Tunggu Bandara Tanjung Harapan Tanjung Selor	Bulungan
+2.83904	117.36318	30	Hotel	Hotel Yordan	Jl. H. Maskur No.84
+2.83905	117.36419	35	Church	Majelis Talim Al Fudholah	Jl. Suprapto Gang Delima
+2.83911	117.39300	4	Pharmacy	Apotek Ummi	Tanjung Selor Hilir Tanjung Selor
+2.83916	117.38843	43	Other places	Marketing BAF Finance Tanjung Selor	JL.CEMPEDAK RT.34 RW.12, KEL.TANJUNG SELOR ILIR, KEC.TANJUNG
+2.83944	117.33720	35	Other places	MSHN ID	Jalan Padat Karya Karang Jinawi
+2.83944	117.36160	33	Other places	Kelenteng 宫公伯	Jalan Jendral Sudirman 9 RT.11 RW.4
+2.83971	117.37107	52	Other places	Badan KesbangPol Kabupaten Bulungan	Jl. Meranti No.114
+2.83985	117.36297	31	Hotel	Hotel B&C	Jl. H. Maskur
+2.83991	117.37364	16	Government office	DPRD Kabupaten Bulungan	Bulungan
+2.84004	117.38848	14	Government office	Dinas Kesehatan Kabupaten Bulungan	Jl. Sengkawit
+2.84006	117.36441	18	Church	St. Mary of the Assumption Cathedral	Jl. Skip I
+2.84010	117.37261	10	Government office	Kantor Capil Bulungan Aà	Bulungan
+2.84014	117.39853	52	Other places	Bappeda (Badan Perencanaan Pembangunan Daerah) Kab. Bulungan	Komplek Kantor Bupati Bulungan
+2.84018	117.36292	41	Other places	Paramita Buddhist School	Jl. H. Maskur
+2.84020	117.37264	30	Government office	Dinas Kependudukan dan Catatan Sipil	Jl. Meranti
+2.84028	117.36272	13	Government office	BPS Provinsi Kalimantan Utara	Jalan Haji Maskur 2
+2.84028	117.36287	9	Place of worship	STI Vihara Dharma Cakra	Jalan Haji Maskur 59
+2.84028	117.36465	52	Other places	Kantor Pos Tanjung Selor	Jalan Kolonel Soetadji 63
+2.84030	117.37323	5	Government office	BPS Kabupaten Bulungan	Jalan Kolonel Soetadji 83
+2.84032	117.36160	19	Pharmacy	Apotek Sumber Sehat Baru	Jl. Soedirman No.28
+2.84041	117.36161	54	Other places	NTIA Cellular	Jl. Katamso
+2.84041	117.39805	26	Government office	Pemkab Bulungan	Bulungan
+2.84045	117.37200	43	Other places	SMK Negeri 2 Tanjung Selor 2015	Jalan Meranti 34
+2.84060	117.36461	21	School	TK Tunas Rimba	Jl. Skip I
+2.84061	117.36439	25	Health	Apotek Benuanta	Tanjungselor
+2.84063	117.36246	40	Other places	Tepian Sungai Kayan	Jalan Jenderal Sudirman
+2.84064	117.36163	9	Hotel	Hotel River View	Jl. Soedirman No.99
+2.84064	117.39809	15	Government office	Kantor Bupati Bulungan	Tanjung Selor Hilir Tanjung Selor
+2.84068	117.37360	4	Government office	KPU Bulungan	Jl. Ulin No. 115 Tanjung Selor, Kab. Bulungan, Prov. Kaliman
+2.84070	117.37235	40	Other places	Rossifumi Travel	Bulungan
+2.84088	117.36154	25	Restaurant	Warung Sate Mbak Na	Jl. Soedirman
+2.84098	117.36153	16	Shop	Toko Manggala Tehnik	ADMIN : O&2I5OOO3I9, Jl. Soedirman
+2.84101	117.36162	18	Cafe	Kopi Lain Hati Tanjung Selor	Jl. Soedirman
+2.84106	117.36436	34	Other places	JNE Express	Jl. Skip I No.54
+2.84110	117.38930	4	Government office	Dinas Lingkungan Hidup Kabupaten Bulungan	Jl. Sengkawit
+2.84116	117.37353	10	Government office	Kantor Baru Gubernur Kalimantan Utara	Jl. Kolonel Soetadji No.1
+2.84123	117.37379	14	Government office	Kantor Gubernur Provinsi Kaltara Jl.kolonel Soetadji	Agatis
+2.84125	117.36157	11	Government office	Bawaslu Provinsi Kalimantan Utara	Jl. Soedirman No.28
+2.84125	117.37263	15	Government office	Kantor Satpol Pp Dan Damkar Kab Bul	Bulungan
+2.84127	117.36160	33	Restaurant	Angkringan Mas Broto	Bulungan
+2.84134	117.38641	44	Beauty and barber	Lokky Exclusive	Jl. sengkawit (samping apotek Tanjung Selor)
+2.84134	117.38641	47	Other places	Apotek Kimia Farma Sengkawit	jln.sengkawit
+2.84134	117.38641	53	Other places	CIS PLUT KUMKM Kabupaten Bulungan	Jl. Sengkawit, Gang Niaga
+2.84148	117.36423	31	Other places	SMP Negeri 1 Tanjung Selor	Bulungan
+2.84154	117.36279	35	Government office	Kantor pol pp prov	Jl. H. Maskur No.25-1
+2.84161	117.37427	42	Other places	Biro Pengadaan Barang & Jasa Prov. Kaltara	Jalan Kolonel Soetadji 3
+2.84168	117.36446	17	School	SMKN 1 Tanjung Selor	Jalan Pahlawan Tj. Selor Hilir Tj. Selor
+2.84168	117.37253	22	Government office	Badan Penanaman Modal dan Perizinan Terpadu Kabupaten Bulungan	Jalan Skip Tj. Selor Hilir Tj. Selor
+2.84175	117.37400	4	Government office	Dinas Pertanian dan Ketahanan Pangan	Jl. Agatish No.1
+2.84177	117.37399	40	Government office	Dinas Perhubungan Provinsi Kalimantan Utara	Jl. Kol. H. Soetadji No.01
+2.84186	117.37258	30	Government office	Kantor BPMD Bulungan	Jl. Kolonel Soetadji
+2.84198	117.38791	24	Car and motorbike	Yamaha Bulungan	Bulungan
+2.84198	117.38791	5	Hotel	M2 Hotel Resto & Karaoke	Sengkawit
+2.84203	117.36154	36	Restaurant	Warung Makan Mara Hebby Lumajang	Jl. Soedirman
+2.84203	117.37222	4	Government office	Badan Pertanahan Nasional	Jl. Kolonel H. Soetadji No.46
+2.84206	117.37439	11	Government office	Inspektorat	Jl. Rambutan
+2.84213	117.37494	14	Government office	Gedung PU dan Tata Ruang Provinsi Kaltara	Jalan Agathis
+2.84224	117.36266	13	Restaurant	Toko Fortuna	Jl. H. Maskur
+2.84225	117.36267	7	Shop	Kakiko	Jl. H. Maskur
+2.84228	117.37477	17	Government office	Bappeda Provinsi Kalimantan Utara	Jalan Agatis
+2.84229	117.37498	12	Government office	Dinas Pupr Provinsi Kaltara	Jl. Agathis No.1
+2.84245	117.37289	12	Government office	Biro Administrasi Pimpinan Pemprov Kaltara	Jl.Kol.Soetadji No.1
+2.84246	117.36266	28	Pharmacy	Apotek Segar	Jl. H. Maskur
+2.84246	117.37199	47	Other places	PD BPR Bulungan	Jalan Kolonel Soetadji, RT.11/RW.04
+2.84249	117.37184	32	Government office	Dinas Perikanan Kabupaten Bulungan	Jl. Kolonel Soetadji
+2.84255	117.37370	21	Government office	Dinas Sosial Kabupaten Bulungan	Bulungan
+2.84266	117.35220	14	Government office	Kecamatan Tanjung Palas	Bulungan
+2.84278	117.37482	43	Other places	Kantor Polisi Tj Selor	Bulungan
+2.84282	117.36282	12	Minimarket	Crown Palace Square	Jalan Pahlawan 88
+2.84289	117.37384	23	Government office	Dinas Pariwisata Provinsi Kalimantan Utara	Jl. Rambutan
+2.84294	117.36282	0	Cafe	Urban Space	Tanjung Selor Hilir Tanjung Selor
+2.84297	117.37405	7	Government office	Gedung Gadis Prov. Kaltara	Jl. Rambutan
+2.84299	117.37404	16	Government office	DKISP Kaltara	Jalan Rambutan
+2.84303	117.37497	32	Other places	Polres Tanjung Selor	Jalan Agatis No 4
+2.84311	117.36245	11	Pharmacy	Apotek Bulungan Farma	Jl. Pahlawan
+2.84312	117.36257	9	Shop	23 Distro	Jl. Pahlawan
+2.84314	117.36158	17	Mosque	Langgar Al-Inayah	Jl. Pahlawan
+2.84314	117.37360	37	Government office	Dinas Lingkungan Hidup Provinsi Kalimantan Utara	Lt.2 Gedung Gabungan Dinas, Jl. Rambutan
+2.84317	117.36158	26	Hotel	Bulungan Indah Penginapan	Jalan Brigjen Katamso Tanjungselor
+2.84318	117.37325	40	Other places	Kolam Renang Kodim	Kodim Tanjung Selor, Kalimantan Utara
+2.84319	117.37366	15	Government office	Kantor Gabungan Dinas Provinsi Kaltara	Jl. Rambutan
+2.84321	117.37228	14	Hospital	Kantor Bpjs Tanjung Selor	Bulungan
+2.84321	117.37543	29	Other places	Satlantas Polres Bulungan	Jl. Agatish
+2.84323	117.37218	16	Government office	Badan Pengelola Pajak Dan Retribusi Daerah Kabupaten Bulungan	Jl. H Kolonel Soetadji
+2.84323	117.37469	42	Other places	Polda Kalimantan Utara	Jalan Agatis
+2.84328	117.36599	8	School	Raudhatul Athfal Al Ikhlas	Jl. Mualaf
+2.84340	117.36523	37	Other places	Min 1 Bulungan	Jl. Kol. Soetadji, Kel. Tanjung Selor Hilir, Kec. Tanjung Se
+2.84347	117.38675	42	Hotel	Harapan Kita Penginapan	Jalan Jenderal Sudirman 40
+2.84351	117.37189	7	Government office	Dinas Pendidikan Kabupaten Bulungan	JL. Skip II, Tanjung Selor
+2.84352	117.36323	14	Restaurant	Pujasera Kuliner Tanjung Selor	Jl. Pahlawan
+2.84358	117.37121	10	Bank	Bank Bni Tanjung Selor	Jl. Kolonel Soetadji No.45
+2.84358	117.37121	14	Bank	Bank BNI Cabang	Jalan Kolonel Soetadji 45
+2.84361	117.36427	22	Church	GKPI Jemaat Lahai Roi	Bulungan
+2.84370	117.36147	14	Shop	Link King Minimarket	Jalan Katamso 33
+2.84372	117.37112	22	Restaurant	Warung Kopi Mekar	Bulungan
+2.84375	117.36654	29	Other places	MTsN Bulungan	Kolonel Soetadji Gg.muallaf
+2.84376	117.36304	35	Other places	Rumah Belajar Cerdas Mulia	Jl. Semangka Gg. Majapahit No. 40
+2.84393	117.36992	68	Other places	Praktek Mandiri Bidan Ennike dan Bidan Wiwit	Jl. Manggis II
+2.84394	117.36156	29	Hotel	Penginapan LAMIN	Bulungan
+2.84401	117.37307	7	Cafe	Nayanika Tjs	Jl. Rambutan No.113
+2.84402	117.37089	29	Shop	Optik Internasional	Bulungan
+2.84410	117.37077	10	Restaurant	Jessie Jie Cake and Bakery	Jl. Kolonel Soetadji
+2.84412	117.35325	57	Other places	Pegadain Tanjung Palas	Bulungan
+2.84415	117.36532	12	Mosque	Masjid Agung Istiqomah	Jl. Skip I
+2.84416	117.37064	16	Bank	Bankaltimtara Cabang Tanjung Selor	Jl. Kolonel Soetadji
+2.84441	117.37006	4	Hotel	Hotel Teduran Mas	Jalan kolonel H. Soetadji (hotel teduran mas Tanjung Selor
+2.84468	117.38544	54	Other places	Gkii Gunung Hermon Tanjung Selor	Jalan Sengkawit RT 72 RW. 27
+2.84469	117.37268	23	Cafe	Bergil coffee	Jalan Rambutan Tj. Selor Hilir Tj. Selor
+2.84472	117.36469	3	Cafe	Coffesomnia	Skip I - Kota Tanjung Selor - Kabupaten Bulungan - Provinsi
+2.84473	117.33060	35	Other places	Gunung Putih	Tanjungselor
+2.84473	117.37006	10	Cafe	Kedai Sudut RN	Jl. Kolonel Soetadji
+2.84475	117.37200	13	School	SMA Negeri 1 Tanjung Selor	Jl. Kolonel Soetadji
+2.84475	117.37675	14	Government office	Kantor DIKLAT Kabupaten Bulungan	Jalan Agatis Tanjung Selor Hilir Tanjung Selor Tj. Selor Hil
+2.84483	117.36874	40	Other places	Sekretariat Dprd Provinsi Kalimantan Utara	Jalan Kolonel Soetadji 33
+2.84485	117.36903	19	Bank	Bank Danamon Tanjung Selor	Jl Skip II (sebelah Pegadaian)
+2.84486	117.36549	22	Government office	Dinas Pertanian Kabupaten Bulungan	Tanjung selor
+2.84488	117.36986	2	Restaurant	MiLo Restaurant	Jalan Kolonel Soetadji 6
+2.84490	117.39529	21	Hotel	Graha Permata Tiga Tawai 11A	Jl. Tiga Tawai
+2.84491	117.37309	5	Cafe	Epicco Kopi	Jl. Durian No.109
+2.84497	117.37661	12	Government office	Bkpsdm Kab.Bulungan	Jl. Agatish
+2.84500	117.37467	8	Government office	Badan Kesbangpol Provinsi Kalimantan Utara	Jalan Bhyakara Lorong III Tj. Selor Hilir Tj. Selor
+2.84513	117.36504	20	Government office	Kanwil Kementerian Agama	Jalan Kolonel Sutadji Tj. Selor Hilir Tj. Selor
+2.84514	117.36770	41	Other places	Biro Pengadaan Barang & Jasa Prov. Kaltara	Jalan Kolonel Soetadji 3
+2.84517	117.37023	34	Shop	Artha Motor	Jalan Kolonel Soetadji 6
+2.84518	117.36729	30	Restaurant	Kuliner Tepi Kayan (KULTEKA)	Jln. Sabanar Lama
+2.84518	117.36850	34	Restaurant	Sate Putri Laila	Kol. Soetadji
+2.84518	117.36903	27	Beauty and barber	Barrel Barbershop	Jl. Kolonel Soetadji
+2.84523	117.36842	32	Restaurant	Warung Lamongan Asli	Jl. Kol. H. Soetadji
+2.84528	117.36519	32	Other places	Kanwil Kemenag Kaltara	Jalan Ahmad Yani Poros Bulungan-Berau Km 2
+2.84528	117.36615	16	Government office	Kantor Kelurahan Tanjung Selor Hilir	Jl. Kolonel Soetadji
+2.84529	117.36465	7	Sport	Surya futsal	Jl. Gapensi
+2.84530	117.36639	56	Other places	Sman 1 Tanjung Selor	JL. KOL. SOETADJI
+2.84534	117.36891	47	Other places	Apotek Kimia Farma Sengkawit	jln.sengkawit
+2.84542	117.37350	14	Government office	Dinas Perhubungan Provinsi Kalimantan Utara	Jalan Durian 99
+2.84544	117.36755	1	Hotel	Crown Hotel	Jl. Skip II No.14
+2.84545	117.36751	15	Government office	Aula Ktr Kemenag Kab Bulungan	Bulungan
+2.84547	117.37179	7	School	SMP Agape	Jl. Rambutan
+2.84550	117.36657	27	Shop	Panen Raya	Jl. Manggis III
+2.84562	117.36609	9	Shop	Toko Adlin	Jl. Skip II
+2.84562	117.36746	1	Government office	KP2KP Tanjung Selor	Jalan Kolonel Soetadji
+2.84564	117.36349	30	Cafe	Kosakata	Jl. Gapensi No.7
+2.84570	117.37330	15	Shop	Isabella Cellular	Jl. Durian
+2.84572	117.36834	29	Hotel	Hotel tawakkal	Jl. Semangka 19
+2.84572	117.37073	3	Restaurant	RM Alhamdulillah	Jalan Salak
+2.84576	117.36984	45	Other places	Kaltara TV	Depan MS Kafe, Jl. Langsat, RT.35/RW.13
+2.84583	117.36483	12	Government office	Pengadilan Tinggi Kalimantan Utara	Jl. Gapensi
+2.84583	117.37085	14	Restaurant	Warung Ince	Indonesia
+2.84584	117.37091	4	School	SMA Agape	Tanjung Selor Hilir Tanjung Selor
+2.84587	117.36633	2	School	BPMP Provinsi Kalimantan Utara	Jalan Poros Tanjung Selor - Tanah Kuning KM. 09 Bumi Rahayu
+2.84587	117.38466	39	Other places	Novi BFI Finance	Sengkawit 1
+2.84587	117.38466	62	Other places	Dreamhouse Kaltara	Sengkawit 16
+2.84593	117.37342	7	Cafe	Morven Bulungan	Jl. Durian No.64
+2.84595	117.36893	14	Car and motorbike	Bumi Indah Motor	Jalan Langsat RT 33 RW 12
+2.84597	117.36732	25	Cafe	Wedang Ronde WeRond	Jl. Skip II
+2.84599	117.38461	27	School	Fakultas Teknik - Universitas Kaltara	Jl. Sengkawit
+2.84599	117.38461	47	Other places	CV. Jaya Makmur	sengkawit
+2.84599	117.38461	72	Car and motorbike	Hasrul Honda Bulungan	JL SENGKAWIT
+2.84604	117.36489	48	Other places	Sahabat Yatim Duafa	Tj. Selor
+2.84610	117.36885	18	Cafe	Titik Labuh Coffee Shop	Jl. Langsat, Tanjung Selor, Kalimantan Utara
+2.84611	117.37177	4	Government office	Kantor Komisi Informasi Provinsi Kaltara	Jl. Rambutan, RT.98/RW.No 12
+2.84612	117.37700	26	Other places	Ma Nurul Mujahidah NW Tanjung Selor	Jalan Salak 2
+2.84635	117.37785	37	Hotel	Rumah Kost Pondok Ince 2	Jl. Jambu
+2.84637	117.36777	13	Restaurant	RM Gadis Minang	Jl. Jeruk
+2.84639	117.36797	3	Hotel	Anugerah Hotel	Jl. Jeruk
+2.84639	117.36801	22	Travel	Buluh Perindu, Bulungan, Kalimantan Utara	Buluh perindu
+2.84639	117.37370	51	Beauty and barber	Keren Barbershop	Jl. Durian
+2.84646	117.37086	10	Church	GPdI Filadelfia Tanjung Selor	Jl.Rambutan
+2.84652	117.36180	16	Hotel	Hotel B'Lien	Jl. Katamso
+2.84653	117.36826	16	Park	Taman Tugu Cinta Damai	Bulungan
+2.84655	117.37119	34	Cafe	Kedai Kopi Bean Laden	Bulungan
+2.84660	117.36945	70	Other places	Perkumpulan Lingkar Hutan Lestari	Jl. Kedondong
+2.84669	117.36893	59	Other places	PT. Rio Indotama Group	Jl. Kedondong
+2.84669	117.36927	37	Restaurant	Depot Ayam Penyet 46	Jl. Kedondong
+2.84676	117.36929	14	Restaurant	Ayam Penyet 46	Jalan Jeruk
+2.84687	117.37358	13	Restaurant	Ince Bakery	Jl. Rambai Padi Rt.96 Utara No.6
+2.84692	117.37006	25	Government office	Dinas Pemberdayaan Masyarakat dan Desa	Jl. Rambutan
+2.84704	117.37788	37	Church	Gereja Sidang Jemaat Allah Charismatic	Jl. Jambu
+2.84705	117.37794	10	Church	Gereja GSJA Tanjung Selor	Jl. Jambu
+2.84722	117.39938	8	Church	Gereja HKBP Tanjung Selor	Bulungan
+2.84726	117.36736	6	Government office	Dinas Kesehatan Provinsi Kalimantan Utara	Jalan Kedondong 2
+2.84729	117.36200	14	Cafe	Titik Koma Tanjung Selor	Jl. Katamso No.32, Tj. Selor Hilir
+2.84740	117.38348	-15	Gas station	SPBU Sengkawit	Tanjung Selor Hilir Tanjung Selor
+2.84755	117.36832	31	Other places	Anugrah Foto Studio and Digital Printing	Jl. Jeruk
+2.84763	117.36568	23	Sport	Vitabel Studio	Jl. Langsat
+2.84764	117.36533	23	Restaurant	Kedai Mie Arema	Jl. Langsat No.14
+2.84765	117.37758	13	Restaurant	BFC Kaltara	Tanjung Selor Hilir Tanjung Selor
+2.84766	117.36202	29	Shop	Konter Lapake Ziya	Bulungan
+2.84767	117.36554	20	Sport	Salon Vitabel	Jalan Langsat Tj. Selor Hilir Tj. Selor
+2.84768	117.37241	5	Restaurant	Nasi Krawu Kedai Puja Rambai Padi	Jl. Rambai Padi
+2.84771	117.38284	3	Car and motorbike	Dealer Yamaha Jaya Indah	Jl. Sengkawit
+2.84778	117.36597	14	Hotel	Hotel Mutiara	Jalan Hassanudin II RT. 26 (Depan Bais Cafe)
+2.84783	117.36523	12	Restaurant	Leppak' Komai Cafe and Resto	Jl. Langsat No.22
+2.84794	117.36973	66	Other places	Parcel Hampers Kalimantan Utara	Jalan Duku
+2.84803	117.36843	8	Shop	Toko Lariso Collection	Jl. Jeruk
+2.84804	117.36911	15	Church	Gereja Toraja SION	Jl. Jeruk No.60
+2.84808	117.36655	41	Shop	jstoretjs	Jl. Mangga (Depan Warung Makan Parahyangan), Tanjung Selor
+2.84808	117.36990	63	Other places	Wiranata Store	Sebelum Persimpangan, Jl. Duku Jl. Rambutan
+2.84810	117.36790	28	Restaurant	Roti Jempol	Bulungan
+2.84813	117.36252	4	Restaurant	Warung Orange	Jl. Nangka
+2.84815	117.37184	26	Cafe	Starbox	Jl. Salak
+2.84820	117.37781	5	Shop	Toko Tommy Plastik Tanjung Selor	Jl. Jambu
+2.84822	117.33549	12	Hospital	Puskesmas Tanjung Palas	Jl. Padat Karya
+2.84822	117.37402	62	Car and motorbike	Service Pro	Jl. Kapur
+2.84827	117.36421	33	Other places	PT. Borneo Multindo Perkasa	Jl. Langsat No.04, RT.026/RW.010
+2.84833	117.37050	7	Restaurant	Bitter Sweet Cake Tjs	Jl. Rambai Padi
+2.84838	117.36724	72	Car and motorbike	Bengkel Fardan SpeedShop	Jl. Kedondong No.29a
+2.84839	117.36438	26	Restaurant	warung nasi kuning lembur kuring	jl. skip I
+2.84839	117.37332	6	Restaurant	Cafe Akaila Boss	Jl. Cempedak
+2.84842	117.37190	34	Other places	BRI Unit Tanjung Palas	Jalan Kasimuddin Tanjung Palas Tengah
+2.84842	117.37363	24	Restaurant	RM Ikan Bakar Fathur	Bulungan
+2.84846	117.37009	14	Mosque	Masjid Agung Al Istiqomah	Jl.Skip II
+2.84847	117.37460	8	Shop	Cahaya Maubel	Jl. Durian No.99
+2.84856	117.37025	14	Shop	Star Swalayan	Jl. Duku
+2.84859	117.36496	8	Shop	Rumah Daniran	Gg. Merudung No.64
+2.84869	117.36806	23	Park	New Selimau Park	Jalan Selimau 3
+2.84871	117.37267	33	Hotel	Berlian Homestay	Jl. Cempedak
+2.84875	117.36646	14	Restaurant	Warung Rw	Jl. Rambutan
+2.84877	117.36584	8	Cafe	Paddock Coffee Labolong	Jl. Rambutan
+2.84880	117.36799	39	Other places	Puskesmas Tanjung Selor	Jl. Mangga III
+2.84882	117.37041	25	Church	Gereja GPSI Tanjung Selor	Bulungan
+2.84896	117.36999	23	Government office	Inspektorat Provinsi Kalimantan Utara	Bulungan
+2.84905	117.36917	38	Cafe	NRS Food	depan alen Jalan Jeruk Tj. Selor Hilir Tj. Selor
+2.84910	117.36913	14	Restaurant	Warung Bu Amir	Jalan Jeruk
+2.84910	117.36925	14	Cafe	4G Cafe	Bulungan
+2.84917	117.36314	51	Other places	Coating Factory Bulungan	Jl. Semangka
+2.84936	117.36529	28	Cafe	Our coffe	Jalan Nangka
+2.84948	117.37042	17	Government office	LPMP Kalimantan Utara	Jl. Kol. Soetadji
+2.84965	117.37394	11	Shop	HANANIA Babyshop	dekat hotel nusantara, Jl. Binjai
+2.84978	117.36246	34	Shop	Metro Mini Market	Jl. Katamso
+2.84993	117.37313	14	Restaurant	Warung Makan Gawe Lego	Jl Binjai Tg Selor
+2.84999	117.36252	11	Cafe	Roadhouse Coffee	Jl. Katamso
+2.84999	117.36729	27	Hospital	RS Umum Daerah Tanjung Selor	Bulungan
+2.85000	117.36700	13	Government office	Kabupaten Bulungan, Kalimantan Utara	Jl sengkawit Tanjung selor
+2.85000	117.36700	20	Hotel	Hotel Kaltara	Jl.Sengkawit, No. 123
+2.85000	117.36700	26	Beach	Tanjung Selor, Kalimantan Utara	jl. Kol. soetadji Kab. Bulungan Prov. Kalimantan Utara
+2.85000	117.36700	28	Government office	Kantor Sekretariat APHI Komisariat Daerah Kalimantan Utara	Gedung KPP GROUP\nJalan Sabanar Lama No. 117 RT.61 RW. 22\nK
+2.85000	117.36700	31	Other places	SMA Al Anshar Tanjung Selor	Jl. Sabanar Lama RT. 068 RW.025 Kelurahan Tanjung Selor Hili
+2.85000	117.36700	46	Other places	KB/TK Islam Al Mubarak	Jalan Jelarai Raya
+2.85000	117.36700	53	Other places	Radio Prolink 89,5 FM Kaltara	Jln.S,parman gedung graha pemuda KNPI Bulungan,Lantai II
+2.85000	117.36700	71	Other places	Mutiara Hati	Bulungan
+2.85000	117.36700	72	Other places	Pesantren Modern Al Manar	Bulungan
+2.85007	117.37086	30	Cafe	Teras Kaltara	Jalan Duku Tanjung Selor Hilir
+2.85008	117.36726	34	Restaurant	Soto Ayam Lamongan Lestari Widodo	Jl. Mangga
+2.85017	117.36958	50	Other places	Sandhika Karyatama Consultant	Jl. Jeruk, RT.034/RW.012
+2.85021	117.36393	35	Restaurant	Sate MJ	Jl. Semangka
+2.85022	117.39043	27	Shop	PT Bulungan Nuansa Beton	NO WA O&2I3OOOII8l, Jl. Sabanar Kel. Tg
+2.85025	117.36402	53	Other places	Kaltara Indah Teknik	Jl. Semangka
+2.85027	117.37535	7	Hotel	Hotel Platinum	Jl. Durian No.88
+2.85034	117.36682	11	Shop	Cozy Shoes Care	Jl. Mangga II
+2.85035	117.37946	3	Car and motorbike	Toyota Sumber Harapan	Tanjung Selor Hilir Tanjung Selor
+2.85041	117.33782	27	Other places	SMK Negeri 1 Tanjung Palas	Jl. M. Thayib
+2.85048	117.36264	16	Bank	Bank Mandiri Cabang	Jl. Katamso
+2.85050	117.37122	24	Restaurant	DEPOT Nusantara	Jalan Duku
+2.85052	117.36650	49	Other places	Aimar Production	Jalan Amarilis III 7
+2.85063	117.37896	19	Hotel	Hotel Kaltara	Sengkawit 103
+2.85063	117.37896	9	Government office	Kpu Kalimantan Utara	Sengkawit 103
+2.85072	117.37569	23	Restaurant	Warung 3 Lombok	Jl. Durian
+2.85077	117.36493	24	Beauty and barber	MSI Jet Biotik Kaltra	Jl. Semangka Gg. Majapahit, Kelurahan No.40
+2.85082	117.37861	4	School	MAN Bulungan	Jl. Sengkawit
+2.85083	117.38376	66	Other places	Wise Studio	Tanjung Selor
+2.85095	117.37600	1	School	Universitas Kaltara	Sengkawit 31
+2.85097	117.37305	3	Shop	Rental Kamera Bulungan	Jl. Salak
+2.85103	117.37294	31	Other places	AYYSTHETIC Skin And Laser	Jalan Salak
+2.85104	117.37407	3	Restaurant	Reni's Cake	Jl. Pinus
+2.85115	117.36967	15	Restaurant	Laka-Laka Resto dan Cafe	Tanjung Selor Hilir Tanjung Selor
+2.85122	117.37402	1	Hotel	SM Hotel Syariah	Jl. Pinus
+2.85127	117.37012	6	Restaurant	Steamboat House	Jl. Jeruk
+2.85129	117.37500	19	Cafe	Kedai 99 Tanjung Selor	Jalan Lembasung Tj. Selor Hilir Tj. Selor
+2.85134	117.37552	22	School	Fakultas Ekonomi Unikaltar	Sengkawit 31
+2.85149	117.37773	9	Minimarket	Toko Semar Jaya	Jl. Sengkawit
+2.85158	117.37697	31	School	TK Muslimat an-Nuur	Bulungan
+2.85160	117.37586	28	Government office	Laboratorium Cat	Jl. Durian
+2.85167	117.36286	1	Hotel	Grand Pangeran Khar Hotel	Jl. Katamso Tanjung Selor Hilir Tanjung Selor Bulungan Regen
+2.85199	117.37698	38	Other places	Kantor Satpol Pp Tanjung Selor, Prov Kaltara	Sengkawit 103
+2.85235	117.37045	9	Shop	Sora Muslim Store	Jl. Jeruk
+2.85235	117.37093	16	Government office	Bpsdm Provinsi Kalimantan Utara	Jalan Jeruk
+2.85238	117.36839	53	Other places	LDNU Bulungan	Kabupaten Bulungan
+2.85238	117.36847	43	Beauty and barber	Dr.putri Aesthetic - Skin Care	Jalan Mangga 34
+2.85253	117.37115	38	Other places	Djiro Kaltara	Jalan Kruing
+2.85254	117.37607	1	Restaurant	Panen Square	Jl. Sengkawit
+2.85262	117.36854	14	Cafe	Connor (Coffee Northern)	Jl. Mangga
+2.85283	117.37562	41	Shop	Toko Buku Ragil Makmur	Jl. Sengkawit Kompleks Pasar Induk Ruko 3, RW.10
+2.85287	117.37061	26	Government office	Kantor Kepala Desa Salimbatu	Desa Salimbatu
+2.85302	117.37380	7	Cafe	Warung Kopi Dialektika	Jl. Salak No.100
+2.85311	117.37466	2	Pharmacy	Apotek Super Sehat	Pasar Induk, Kompleks ruko seberang depan Jl. Sengkawit
+2.85313	117.37538	16	Cafe	Esmudrc	Jl. Sengkawit
+2.85327	117.37234	32	Other places	Kantor Dpd Hanura Provinsi Kaltara	Jl. Duku No.Kelurahan
+2.85328	117.36877	1	Cafe	Kopi Janji Jiwa Cafe	Jl. Mangga II, RT.027/RW.010
+2.85355	117.37389	6	Shop	69 Cellular	Jl. Sengkawit
+2.85356	117.37378	29	Shop	Istana Ponsel	Jl. Sengkawit No.1-2
+2.85359	117.37247	3	Cafe	Cendana Cafe and Resto	Jl. Duku
+2.85367	117.37124	18	Government office	BPBD Prov. Kaltara	Jalan Jeruk Tj. Selor Hilir Tj. Selor
+2.85367	117.37512	9	Cafe	Etnic Cafe	Jalan Niaga
+2.85372	117.36781	54	Other places	Percetakan Nurussalam	Jl. Mangga
+2.85380	117.36324	27	Other places	SMA Al Anshar Tanjung Selor	Jl. Sabanar Lama RT. 068 RW.025 Kelurahan Tanjung Selor Hili
+2.85397	117.37174	15	Hotel	Hotel Lima Dara Tanjung Selor	Bulungan
+2.85407	117.37125	6	Shop	Bulungan Vape Store	Bulungan Vape Store, Jl. Jeruk
+2.85424	117.37776	6	Car and motorbike	Annisa Jaya Speedshop	Jl. Cendana
+2.85429	117.36346	28	Other places	Markas Pemadam Kebakaran Tanjung Selor	Jl. Katamso
+2.85430	117.36647	22	Mosque	Masjid Nurussalam	Bulungan
+2.85431	117.37788	4	Restaurant	Soto Banjar Pak Husni	Jl. Cendana
+2.85439	117.37025	6	Shop	Mall Baby Tanjung Selor	Jl. Sengkawit
+2.85441	117.36457	29	Gas station	SPBU H. Muchsin Jalan Katamso	Jalan Katamso
+2.85441	117.37575	51	Car and motorbike	Bambapuang Car Wash	Bulungan
+2.85452	117.37251	43	Other places	Kantor Dinas Pendidikan Provinsi Kaltara	Jalan Sengkawit
+2.85458	117.36481	31	Beauty and barber	Bintang Beauty Salon	Jalan Semangka Tj. Selor Hilir Tj. Selor
+2.85459	117.37058	37	Restaurant	RM. Bagi Alam	Bulungan
+2.85467	117.36679	17	School	SMPIT Bina Benuanta	Jl. Semangka Gang Masjid, RT 85, RW 31
+2.85470	117.37389	22	Shop	Pasar Induk Tanjung Selor	pasar induk tanjung selor
+2.85473	117.37306	7	Market	pasar rakyat malam	Jl. Sengkawit
+2.85475	117.37415	41	Restaurant	Warung Makan Sederhana Mama Ida	Jl. Sengkawit
+2.85477	117.36875	35	Other places	Gemini Service HP	Depan Hotel Mega DC/Honda Astra Motor, Jl. Sengkawit No.36
+2.85481	117.36485	8	Beauty and barber	NH Kosmetik	Jl. Semangka
+2.85481	117.37825	17	Sport	Rajawali Futsal Arena	Bulungan
+2.85483	117.37833	20	Cafe	Dapoer Cendana	Jl. Cendana
+2.85490	117.37245	21	Travel	DAMRI Pasar Induk	Bulungan
+2.85492	117.36884	3	Car and motorbike	Astra Motor	Jl. Sengkawit No.27-28, RT.054/RW.033
+2.85495	117.36913	63	Beauty and barber	Pinkz Studio	Jl. Sengkawit
+2.85498	117.36888	5	Hotel	DC Mega Hotel	Jl. Sengkawit No.27-28, RT.054/RW.033
+2.85504	117.36835	13	Cafe	Cafe 55 Tanjung Selor	Jl. Sengkawit, Kelurahan Tanjung Hilir, Kabupaten Bulungan
+2.85506	117.37189	24	Mosque	Masjid Nurul Mukhlisin	Bulungan
+2.85507	117.36897	39	Beauty and barber	DrC Beauty Skin Centre	Jl. Sengkawit
+2.85513	117.36710	17	Government office	KPU Kaltara	Jl. Sengkawit
+2.85515	117.37456	18	Shop	Toko Bintang Timur	Jl. Kemayoran
+2.85518	117.36665	10	Restaurant	Kedai Ay'Na	Jl. Sengkawit
+2.85521	117.36645	17	Restaurant	Cendana Fried Chicken	Jl. Sengkawit
+2.85521	117.37192	14	Restaurant	Coto Makassar	Jl. Sengkawit gg. H. Thamrin
+2.85521	117.37196	23	Restaurant	Sop Konro Warung Pangkep	Jalan Sengkawit
+2.85527	117.36685	15	Cafe	FE 88 Karaoke Keluarga & Cafe	Jalan sengkawit
+2.85536	117.36578	6	Hotel	Hotel Kaltara	Tanjung Selor Hilir Tanjung Selor Tj. Selor Hilir Tj. Selor
+2.85536	117.36579	32	Shop	Boowkaosh	Jl. Sengkawit
+2.85539	117.37685	42	Other places	SD Muhammadiyah Tanjung Selor	Jl. Sengkawit Gg. Padaidi
+2.85542	117.37492	13	Cafe	Warkop Labolong Coffee	Pasar Induk
+2.85547	117.36631	32	Government office	Dinas Kepemudaan dan Olahraga	Jl. Sengkawit
+2.85553	117.36485	15	Cafe	Dapoer Cendana	Jl. Sengkawit Jl. Semangka No.simpang
+2.85567	117.36392	16	Park	Taman Tugu Cinta Damai	Bulungan
+2.85572	117.37791	26	Restaurant	Risni Alam	Tanjungselor
+2.85578	117.37444	35	Other places	Pasar Mitra Tani/TTIC Kaltara	Jl. RA. Kartini Tanjung Selor (Belakang Pasar Induk
+2.85581	117.36489	39	Other places	Tjakra Teknik	Jl. Semangka
+2.85586	117.36439	10	Sport	99 Aulia Sport	Jl. Sengkawit No.kelurahan
+2.85589	117.36358	24	Park	Tugu Cinta Damai	Jalan Katamso
+2.85599	117.37226	22	Restaurant	Warung Makan Mugi Berkah	Jl. H. Tamrin
+2.85629	117.36369	6	Shop	Ole Ole Kaltara	Jl. Sabanar Lama
+2.85646	117.37236	11	Hotel	Hotel Neo City Tanjung Selor	Tanjungselor
+2.85681	117.37213	12	Cafe	Esmudrc	Jl. Sengkawit
+2.85693	117.37191	33	Restaurant	Lisa Cake	Gg. Kumis
+2.85693	117.37592	47	Hotel	Home Stay AURA	Kota Tanjung Selor
+2.85725	117.36375	14	Restaurant	Bahtera Seafood	Jl. Sabanar Lama
+2.85732	117.37747	31	Sport	Studio Aura	Jalan Kemayoran, Perumahan Nadira Griya Indah
+2.85824	117.37326	36	Beauty and barber	Salon Anna	Jl. H. Tamrin
+2.85826	117.36382	42	Other places	Tepian Tanjung Selor	Bulungan
+2.85848	117.36344	38	Other places	Min 1 Bulungan	Jl. Kol. Soetadji, Kel. Tanjung Selor Hilir, Kec. Tanjung Se
+2.85999	117.37296	40	Other places	KAYOS	
+2.86003	117.36616	29	Cafe	naracoffee.tjs	Jl. Jeruk, Tj. Selor Hilir, Tj. Selor, Kabupaten Bulungan, K
+2.86003	117.36616	43	Other places	Polres Bulungan	Jalan Agathis No 4 Tanjung Selor
+2.86003	117.36616	45	Other places	Polda kaltara	JL.KOMJEN POL PURN DR M JASSIN NO.86 DESA BUMI RAHAYU, KEC
+2.86005	117.37280	35	Other places	Polda Kaltara	Tanjungselor
+2.86025	117.36411	46	Other places	Delta Travel @jasa Angkutan Dan Rental Mobil	Jl. Sabanar Lama, RT.59/RW.22
+2.86030	117.36464	50	Other places	Gkii Gunung Hermon Tanjung Selor	Jalan Sengkawit RT 72 RW. 27
+2.86571	117.36803	36	Other places	Mesjid Al Muqarrabin Sabanar Lama	Jl. Sabanar Lama Gg Muqarrabin
+2.86583	117.33601	33	Cafe	Warung Ria	JL. Jenderal Sudirman, Tanjungselor Ulu, Tanjungpalas
+2.86598	117.33624	39	Hotel	Bahagia Hotel	JL. Jenderal Sudirman, Tanjungselor Ulu, Tanjungpalas
+2.86601	117.33627	63	Other places	Pos Indonesia. PT	JL. Skip II, Tanjungselor Ilir, Tanjungpalas
+2.86604	117.33609	27	Hotel	Bulungan Indah Penginapan	Jalan Brigjen Katamso Tanjungselor
+2.86707	117.33574	67	Other places	Bahtra Indah Jaya PT	Jalan Sabanar Lama
+2.86708	117.33598	37	Shop	Margawijaya Toko	JL. Skip II, Tanjungselor Ulu, Tanjungpalas
+2.86755	117.36774	2	Restaurant	Kios Cahaya Sengkang	Jl. Sabanar Lama
+2.86762	117.36826	42	Other places	Oleh oleh Bulungan	Sabanar lama jl.mengkudu
+2.86764	117.36823	51	Other places	Gawi Plantation	Jl. Sabanar Lama No.168
+2.86829	117.33485	28	Bank	Bank Mandiri	Jalan Sengkawit
+2.86855	117.37099	41	Car and motorbike	Ar1_speedshop	Bulungan
+2.86868	117.37128	28	Restaurant	Warung kopi ria	Jalan Katamso
+2.86927	117.37097	39	Shop	jstoretjs	Jl. Mangga (Depan Warung Makan Parahyangan), Tanjung Selor
+2.86927	117.37097	50	Other places	Gkii Gunung Hermon Tanjung Selor	Jalan Sengkawit RT 72 RW. 27
+2.86927	117.37097	51	Other places	LDNU Bulungan	Kabupaten Bulungan
+2.86931	117.38804	11	Mosque	Masjid Al Anshar Sabanar Lama Kaltara	Bulungan
+2.86936	117.37086	5	Hotel	Luminor Hotel Tanjung Selor	Jl. Sabanar Lama
+2.86972	117.33332	42	Other places	GKII Jemaat Teras Baru	Teras Baru Tanjung Palas, Bulungan
+2.86972	117.38750	14	Restaurant	Amplang Azahra	Jalan sabanar lama rt.31 No.35
+2.86977	117.37682	6	Mosque	Masjid Al Akbar	Jl. Sabanar Lama
+2.87039	117.38078	2	Hotel	Luminor Tanjung Selor	Jl. Sabanar Lama, Tj. Selor Hilir, Tj. Selor, Kabupaten Bulu
+2.87050	117.37817	19	Government office	Kabupaten Bulungan, Kalimantan Utara	Jl sengkawit Tanjung selor
+2.87058	117.36874	53	Other places	Sungai Kayan, Tanjung Selor	Bulungan
+2.87104	117.37298	16	Park	Taman Tepian Kaltara Abadi	Jl. Sabanar Lama
+2.87137	117.38144	43	Other places	Dermaga Pelabuhan Kayan	Jln.Sabandar Lama
+2.87182	117.37708	8	Minimarket	ZikriWaAhlam	Jl. Sabanar Lama
+2.87213	117.37638	18	Government office	Koni Provinsi Kalimantan Utara	Bulungan
+2.87214	117.37645	15	Travel	Pelabuhan Speed Boat Kayan II	Jl. Sabanar Lama
+2.87236	117.37568	43	Other places	Dermaga Pelabuhan Kayan	Jln.Sabandar Lama
+2.87253	117.37630	39	Other places	Pelabuhan Kayan II Tanjung Selor	Sabanar Lama
+2.88213	117.34045	64	Other places	Rumah Teras Nawang	Bulungan

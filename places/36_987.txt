@@ -1,0 +1,2195 @@
+3.60001	98.70515	29	Shop	Toko Sepatu Enjelita	Jl.perhubungan komplek pwi gang pertama
+3.60002	98.75696	27	Restaurant	Warung Laris Manis Mak Rum	Deli Serdang
+3.60008	98.71428	5	Church	GPI Sidang Tobanauli	Jl. Tobanauli No.29
+3.60013	98.70145	34	Cafe	Warkop Pulang Sebentar	Jl. Sentosa Baru No.20
+3.60014	98.75691	21	Car and motorbike	Raja Motor 56	Jalan Pasar 5 Tembung 10
+3.60014	98.75691	52	Other places	yayasan annajmi	Jalan Pasar 5 Tembung 10
+3.60016	98.70255	41	Shop	Toko Sepatu Jihan Syahreza	Jl. Kesehatan No.15
+3.60016	98.75758	11	Restaurant	Wong Potato Irian Tembung	"Irian Tembung Supermarket, Jl. Medan - Batang Kuis"
+3.60018	98.75706	41	Other places	Lapangan Reformasi Tembung	Deli Serdang
+3.60019	98.71291	40	Other places	GPI Medan Area	Jl. Pukat VI
+3.60020	98.70198	72	Car and motorbike	Win towing	Jl. Kesehatan No.7
+3.60021	98.75676	5	Car and motorbike	PT Berlian Bintang Mas	Pasar 9 Jalan Raya Tembung No.9
+3.60021	98.75680	16	Car and motorbike	Salles Honda tembung	5,8 km, Pasar 9 Jalan Raya Tembung No.9
+3.60021	98.76346	51	Other places	AGUNG Dimsum	Jalan Sidomulyo 9
+3.60022	98.71616	21	Park	Taman Kampus I UMA	Jl. Kolam
+3.60025	98.75704	56	Other places	Notaris Elly Rozalia	Desa Bandar Klippa, Pasar 9 Jl. Batang Kuis Medan No.15B
+3.60027	98.70144	27	Other places	Pusat Kesehatan Masyarakat Sentosa Baru	Jl. Sentosa Baru
+3.60027	98.78214	38	Other places	Mesin Antrian Medan	Jalan Gambir Pasar 46
+3.60028	98.75755	6	Restaurant	Irian Supermarket and Department Store	Gg. Pendidikan
+3.60029	98.74144	7	Shop	Global Cell Medan	Jl. Benteng Hilir No.54
+3.60032	98.75789	32	Restaurant	Ayam Penyet Doa Ibu Mas Man	Gg. Bromo
+3.60033	98.74088	35	Hotel	Taman Wahana Residence	Gg. Seroja 4
+3.60033	98.75717	17	Hospital	Klinik Adisma Husada	Jl. Batang Kuis Medan No.27 Pasar 9
+3.60035	98.70667	11	School	MAN 1 Medan	Jl. Williem Iskandar No.7 B
+3.60036	98.78247	13	Church	Gereja Bnkp Petrus Paya Gambar, Batang Kuis	Desa Paya Gambar, Batang Kuis
+3.60037	98.74133	55	Car and motorbike	Seroja Jaya	Jl. Benteng Hilir
+3.60044	98.71497	20	School	Institut Bisnis dan Komputer Indonesia	Jl. Kolam No.41
+3.60045	98.75339	42	Other places	Perumahan Citra Graha Blok H-6	PERUMAHAN CITRA GRAHA
+3.60046	98.72287	13	School	Balai Bahasa Sumatera Utara	Jl. Kolam No.7
+3.60049	98.74147	24	Cafe	Warung Burger 1210	Jl. Benteng Hilir No.37
+3.60049	98.75029	26	Mosque	Masjid Al Muhajirin	Jl. Perintis
+3.60051	98.71789	53	Other places	Asrama Polisi Bandar Selamat	Jl. Kolam No.8 Blok C
+3.60053	98.71669	11	Shop	Asha Jaya Shop	Jl. Kolam No.15
+3.60053	98.78235	13	Church	Gereja GKPI Sei Rotan	Jl. Ps. Melintang No.60
+3.60054	98.72047	27	School	SMK Negeri 1 Percut Sei Tuan	Medan
+3.60055	98.71365	5	Government office	Kantor Desa Medan Estate	Jl. Kolam No.12
+3.60056	98.70898	29	Other places	Sekolah Cinta Budaya	Jl. Willem Iskandar, Jl. Pancing Blok Cinta Budaya No.1
+3.60057	98.70647	14	Shop	Pusat Gadai Indonesia	Jl. Williem Iskandar, RT. 000 RW. 000,Desa Sidorejo
+3.60059	98.70561	35	Restaurant	Warung Nasi Nenek & Jus Kantin Agil	Jl. Gurilla No.24
+3.60060	98.70444	40	Shop	Penjahit pak kalis	Jalan Gurilla 45
+3.60062	98.70602	5	Cafe	Sururu coffee	Jl. Gurilla No.3
+3.60063	98.70379	32	Other places	TK Swasta Mentari	Jalan Gurilla 57
+3.60063	98.70500	42	Clinic	Gurilla Dental Clinic	Jl. Gurilla No.56
+3.60064	98.70433	8	Cafe	Warkop Aceh Gurila	Jl. Gurilla
+3.60064	98.71842	43	Other places	Fakultas Teknik Universitas Medan Area	Jl. Rektorat Universitas Area
+3.60065	98.70411	8	Restaurant	Cemilan ibun	Jl. Gurilla No.42
+3.60070	98.70619	30	Other places	LKP Karya Prima Kursus	Jl. Gurilla No.2
+3.60070	98.70963	2	Place of worship	Prasadha Jinadhammo (PJM)	Komplek MMTC, Jl. Williem Iskandar
+3.60072	98.70238	9	Mosque	Masjid Malikus Saleh	Jl. Gurilla No.10
+3.60072	98.70248	32	Restaurant	Ayam Penyet Gledis	Jl. Gurilla No.53
+3.60072	98.71773	25	School	Faculty of Psychology	Jalan Kolam
+3.60075	98.70583	65	Other places	Chelly Wilika	Jalan Gurilla 12
+3.60075	98.75384	69	Other places	Mutiah Dewi	Perumahan Citra Graha Blok F No. 1C Jl. Mesjid Raya Al Firda
+3.60076	98.70634	23	Restaurant	Produsendimsummedan	Jalan Gurilla 2
+3.60076	98.70634	44	Restaurant	VitMore.id	Graha Metropolitan
+3.60080	98.70332	7	Restaurant	Warung Makan WITA	Jl. Gurilla No.131
+3.60080	98.70736	27	Mosque	Masjid Al-Qurra'	Jl. Williem Iskandar No.7A
+3.60082	98.70122	4	Restaurant	Khansa Risol	Jalan Gurilla 79
+3.60083	98.70364	7	Mosque	Masjid Al-Ikhsaniyah	Jl. Gurilla
+3.60083	98.78747	54	Other places	Pt Pln (Persero) Upt Medan Gi Sei Rotan	Deli Serdang
+3.60086	98.70170	35	Other places	Cateringbundamia	Jalan Gurilla 98
+3.60086	98.70264	45	Other places	Yayasan Islam Abu Thalib	Jalan Gurilla 82
+3.60086	98.70705	36	Hospital	Klinik Bersalin Lili	Jalan Pancing 115
+3.60087	98.70052	24	Restaurant	Lontong Malam ''MAK TEAM''	Jl. Gurilla No.71
+3.60087	98.70108	5	Cafe	Warung 81	Jl. Gurilla No.81
+3.60089	98.75433	58	Other places	Dr. Erwinsyah	Jl. Citra Graha
+3.60090	98.75078	19	Restaurant	Risoles ayam kak KIA	Jl. Nusantara Gg. Rukun No.15
+3.60099	98.70648	39	Cafe	45 Corner	pancing simp, Jl. Gurilla No.43
+3.60099	98.74165	30	Travel	Syakhofa Nurul Madani	Jalan Benteng Hilir 69
+3.60104	98.70647	64	Other places	Damai dalam kristus yesus	medan
+3.60104	98.75847	2	Church	Gereja Katolik Stasi Santo Petrus, Bandar Klippa Tembung	Jalan Medan - Batang Kuis Gang Gereja Katolik No.1, RW No.38
+3.60105	98.72144	9	School	Suka Melesat	Medan
+3.60107	98.70191	42	Other places	Pt.Bagus Holidays Taxi	Jalan Prapat 11
+3.60107	98.70502	27	School	TK al Quran Umaira	Medan
+3.60109	98.71811	17	School	Fakultas Hukum Uma Sumut	Jalan Setia Budi 79b
+3.60112	98.70647	64	Beauty and barber	Maya Muslimah Beauty Salon and Spa	Jl. Williem Iskandar No.47
+3.60114	98.71815	26	Other places	Universitas Medan Area	Jalan Kolam 1
+3.60120	98.75554	8	Restaurant	Burung Goreng Si Mas	Jl. Mesjid No.13
+3.60122	98.71196	2	Cafe	Kampoes Coffee	Komplek MMTC Logistik No.12 - 12A, Jalan Selamat Ketaren
+3.60123	98.75763	57	Beauty and barber	Da May Salon & Tata Rias Pengantin	Deli Serdang
+3.60124	98.75752	8	Shop	Raihan Fashion	Jl. Medan - Batang Kuis No.666
+3.60125	98.71440	14	Shop	Gudang Mmtc Logistic	Jalan Selamat Ketaren
+3.60125	98.74164	63	Other places	Rumah Tahfidz Nurul Madani QTa	Jl. Benteng Hilir Dusun XIV
+3.60126	98.70940	28	Restaurant	Telorgulongmedan	Pasar Raya komplek MMtc
+3.60128	98.71448	48	Other places	Tam Cargo Medan	kompleks pergudangan mmtc logistic, Jl. Selamat Ketaren
+3.60130	98.75764	8	Shop	AR-V Phone Cell	Jl. Batang Kuis Medan
+3.60133	98.70502	53	Other places	Gedung Auditorium Universitas Negeri Medan	Jalan Williem Iskandar Pasar V Medan Estate, Kec. Medan Temb
+3.60133	98.71183	7	Shop	Gudang Mmtc Logistic	Jalan Selamat Ketaren
+3.60137	98.71277	29	Car and motorbike	PT. Calispo Multi Utama	Jl.Selamat Ketaren Kompleks, Jl. MMTC Logistik C No.5
+3.60137	98.71848	24	School	Fakultas Sains dan Teknologi	Jalan Kolam
+3.60140	98.70113	17	Mosque	Masjid Ar-Rahmah	Jalan PROF HM YAMIN SH NO
+3.60140	98.70138	36	Cafe	WARKOP DWS	Medan
+3.60141	98.71236	2	Shop	PT. Sinarmonas Industries - Medan | Sumatera Utara	Komplek MMTC Logistik Blok C No. 1, Jl. Selamat Ketaren - De
+3.60141	98.75538	42	Other places	SLB Melati	Pasar 9, Jl. Masjid Raya Al-Firdaus No.806
+3.60147	98.79053	40	Other places	Bakaran Batu, Batang Kuis, Deli Serdang	Deli Serdang
+3.60149	98.71860	24	School	Fakultas Hukum UMA	Jl. Kolam No.1
+3.60151	98.70689	51	Other places	State Madrasa Aliyah 2 Model Medan	Jl. Williem Iskandar No.7A
+3.60159	98.70635	13	Mosque	Masjid At Tawwabin	Jl. Pimpinan
+3.60159	98.77073	41	Other places	Madinatussalam School	Deli Serdang
+3.60160	98.70624	62	Other places	Melanie HERBS	Jalan Pimpinan 1
+3.60160	98.75767	14	Hospital	Laboratorium Klinik Sm Raja	Deli Serdang
+3.60161	98.71860	34	Other places	Biro Bantuan Hukum UMA	Jalan Kolam No.1, Kenangan Baru, Kecamatan Percut Sei Tuan
+3.60163	98.70599	6	Restaurant	Kedai Hafiz	Jl. Pimpinan No.3-140
+3.60166	98.70597	47	Other places	Kantor Advokat Vivian Arnie	Jl. Pimpinan No.7b
+3.60170	98.70329	52	Other places	Meilisa Bridal & Photography	Jl. Pimpinan No.108-110
+3.60170	98.71522	21	Park	Taman Kampus I UMA	Jl. Kolam
+3.60173	98.70383	27	Beauty and barber	Hanifa Beauty Salon	Jl. Pimpinan
+3.60175	98.70479	13	Restaurant	R.M. Onen	Jl. Pimpinan No.137B
+3.60176	98.70325	50	Other places	Priority Tax	Jalan Pimpinan 17
+3.60176	98.70325	60	Other places	Lex Priority Law Firm	Jl. Pimpinan No.108
+3.60176	98.78240	55	Other places	Toko Tiara	Dekat Mesjid Chaibar alqudus, Jl. Ps. Melintang No.54-A
+3.60177	98.77350	14	Restaurant	Warung Mari Mampir	Jl. Sidomulyo Pasar 9 Depan Komplek Harmoni Asri Pintu Hijau
+3.60178	98.75607	49	Beauty and barber	Rica Salon	Jl. Mesjid
+3.60179	98.71521	32	Government office	Star International School	Jalan Kolam 8
+3.60180	98.75518	14	Restaurant	Raihan Bakery	Pasar Tembung
+3.60182	98.70121	46	Restaurant	Dapur Mak Umeq	Jl. Pimpinan Gg. Sedar No.5
+3.60186	98.70651	0	Restaurant	Warung Konglo	Jl. Williem Iskandar No.57A
+3.60186	98.75748	14	School	Noble English Course	Jalan Batang Kuis Medan
+3.60187	98.79096	67	Other places	SolusinyaWeb | IT Konsultan, Jasa Website & Digital Agency	Jl. Utomo Dusun 3
+3.60191	98.70013	6	Restaurant	Warbak	Jl. Pimpinan No.70/74
+3.60191	98.74940	40	Other places	Lembaga Pendidikan Islam dan Pelatihan Bahasa Arab Al-Husna	Perumahan Griya Permata IV 28
+3.60192	98.71754	52	Other places	SMP Negeri 35 Medan	Deli Serdang
+3.60194	98.76600	27	Restaurant	Bakso Mas Herman	Gg. Manyar
+3.60195	98.70072	1	Government office	Kelurahan Sei Kera Hilir I	Jl. Pimpinan No.79
+3.60196	98.75843	18	Mosque	Nurul Hidayah Mosque	Jl. Sidomulyo
+3.60197	98.70654	49	Other places	Jl.Pukat2/Sejati	Medan
+3.60199	98.71353	39	Other places	Smp Budi Murni 4	jl.selamat ketaren
+3.60199	98.77699	25	Hospital	Balai Pengobatan Sahli Tembung	Deli Serdang
+3.60200	98.76038	17	Shop	CCTV Medan	Jalan Sei Batu Gingging 12
+3.60201	98.75721	26	Mosque	Masjid Taqwa	Deli Serdang
+3.60201	98.75793	30	School	Bimbel Kedinasan D'Master	Pasar 9, Jl. Sidomulyo No.5
+3.60201	98.76385	4	Mosque	Masjid Al-Falah	Jl. Sidomulyo
+3.60206	98.71189	46	Other places	Persekutuan Gereja Indonesia Wilayah Sumatera Utara	Jalan Selamat Ketaren 100
+3.60206	98.77405	3	Shop	Zee Ponsel	Jalan Sidomulyo Pasar 9 Desa Sei Rotan,Medan Tembung
+3.60208	98.75751	15	Cafe	Bandrek Popaye	Jalan Pasar 3 9
+3.60209	98.74180	7	Cafe	Warung Mamak 38	Jl. Benteng Hilir No.38
+3.60211	98.71666	55	Other places	Perpustakaan UMA	Jln. Kolam
+3.60212	98.75752	30	Other places	BingKing Laundry	Jl. Medan - Batang Kuis Pasar IX Tembung, Percut Seituan
+3.60213	98.76059	4	Cafe	PS9 Coffee	Jalan Sidomulyo 9
+3.60213	98.76059	47	Other places	Amro Pure Water	Jalan Sidomulyo 9
+3.60213	98.76059	63	Other places	Harmoni Asri Tembung	Jalan Sidomulyo 9
+3.60214	98.71710	17	Mosque	Masjid At-Taqwa UMA	Jl. Kolam No.30 B
+3.60214	98.75630	29	Restaurant	Amat Bakso	Jl. Medan-Bt. Kuis
+3.60216	98.71594	1	School	SDIT Nurul Ilmi	Universitas Medan Area
+3.60218	98.70687	5	Restaurant	Pizza Hut	komplek mmtc, Jln . Pancing Medan, Ruko No.23 - 26
+3.60221	98.76022	17	Shop	eCOM GLOBAL VISION	Jalan Pasar 7 62
+3.60221	98.76508	28	Hotel	JL.Sidomulyo Pasar IX Dusun V Tembung	Jalan Sidomulyo 9
+3.60222	98.75121	23	Mosque	Masjid Nurul Aman	Jl. Mesjid
+3.60227	98.70700	14	Attraction	N E N O SPIONGOT NGANTUK	Jln Utama No 52
+3.60227	98.75763	6	Restaurant	Bakso Rudal Mas Adi	Jl. Batang Kuis Medan No.45
+3.60228	98.75755	36	Hospital	Rumah Sehat Thibun Nabawi	Jl. Medan - Batang Kuis Jl. Sidomulyo No.3a
+3.60231	98.70692	42	Other places	Barcelona Pool Bar Diskotik Club KTV and Lounge	Jln wiliam iskandar(komp mmtc) pancing 54
+3.60232	98.70250	28	School	Feraco Taekwondo Club	Gg. Sukadamai I No.1
+3.60232	98.70698	37	Shop	Ruang Service	komplek mmtc, Jl. Williem Iskandar No.AA-22
+3.60232	98.71745	20	School	Fakultas Agama Islam Universitas Medan Area	Deli Serdang
+3.60238	98.71378	14	School	Smas Katolik Budi Murni 3	Jalan Teratai 21
+3.60241	98.70723	18	Cafe	Rencong Kupi	Komplek MMTC Blok A, Jl. Williem Iskandar Jl. Pancing
+3.60243	98.74049	18	Shop	lili.shop_medan	Jl. Benteng Hilir Gg. Seroja 13 No.24
+3.60246	98.75597	26	Restaurant	UD Hanifah Jaya	Gg. Dahlia 1
+3.60248	98.70649	24	Church	Gereja Advent William Iskandar	Gang Murni
+3.60248	98.70947	36	Other places	Bundaran MMTC	Medan
+3.60250	98.70953	18	Park	MMTC Air Mancur	Jalan Pancing
+3.60253	98.71171	5	Minimarket	Yes248	Komplek Perht Permai 4
+3.60253	98.72839	33	Sport	Lapangan Sepak Bola Ladon	Deli Serdang
+3.60257	98.71097	50	Other places	Deli Metropolitan Group	Komplek MMTC, Jl. Williem Iskandar Blok A No. 36
+3.60258	98.71091	56	Other places	K-Link Medan WA 082260759590	Komplek Mmtc A/35
+3.60258	98.74289	9	Shop	Notebook gallery Tembung	Jln . Benteng hilir Gg. Rambutan No.65B
+3.60259	98.70659	29	Shop	PASGO PS3	Jl. Williem Iskandar No.79
+3.60262	98.75769	14	Restaurant	Raihan Bakery & Cake Shop	Jl. Medan - Batang Kuis
+3.60263	98.71075	11	Shop	Stockist Tittu	Jalan Pancing 35
+3.60264	98.71394	39	Other places	RSU Rantau Prapat	Jl Dewi Sartika
+3.60267	98.74731	53	Other places	Rezkyazril Gorden	jln m yakub lubis dusun III Desa Tembung
+3.60268	98.70839	0	Hospital	Klinik Atlantis Medan	Komplek MMTC, Jl. Williem Iskandar No.17-18 Blok A
+3.60269	98.70802	48	Other places	Sequislife MMTC	Jl. Williem Iskandar
+3.60269	98.74693	3	Mosque	Masjid Jami' al-Muharram	Jalan M Yakub Lubis
+3.60272	98.70154	6	Hospital	Klinik Rizki	Gg. Perkauman Jl. Perjuangan No.8
+3.60273	98.70768	1	Church	GBI MMTC	Jl. Williem Iskandar
+3.60273	98.74184	64	Other places	Instan Digital	Jl. Benteng Hilir No.68
+3.60274	98.70433	5	Church	GMAHK William Iskandar Medan	jl. williiam iskandar medan
+3.60274	98.70775	31	Other places	Sumber Mandiri MDN	Komplek Mmtc A/9
+3.60274	98.70775	69	Other places	Luminara Indonesia	Komplek Mmtc A/9
+3.60274	98.70831	25	Shop	Pupuk Organik Dyna Grow ACEH	Jalan Pancing 22
+3.60274	98.74869	54	Other places	PT. Alesha aluminium & kaca	Jalan M Saman 642
+3.60276	98.70264	20	Mosque	Masjid Al-Ikhlas	Jl.PIMPINAN , GG SUKADAME MEDAN PERJUANGAN
+3.60280	98.70699	-16	Alfamidi	Alfamidi MMTC Pancing	Jl. Pancing No.107
+3.60280	98.70715	16	Cafe	Nest Cafe	Jalan Williem Iskandar / Pancing, Komp. MMTC a-2
+3.60282	98.70653	8	Shop	Graha Second Medan	sebrang gerbang blok AA MMTC Pancing, Jl. Williem Iskandar
+3.60283	98.74906	-17	Gas station	Bengkel Vespa Jhon and Part ACC	Jl. M. Saman
+3.60288	98.70765	25	Shop	Risma Fashion Designer	Jalan Willem Iskandar 8
+3.60290	98.71114	52	Other places	Komplek MMTC Forin Cargo BLOK C	Medan
+3.60294	98.72262	17	Hotel	Ma'had Al-Jami'ah Uinsu Medan	Deli Serdang
+3.60295	98.70922	30	Restaurant	Foodcourt MMTC Bundaran Air Mancur	Jl. Pancing Kompleks MMTC
+3.60296	98.75752	53	Other places	Cv Ilham Abadi Jaya	Alamat: komplek mesjid Al faridho(citra Khalifah, Jl. Medan
+3.60297	98.75782	33	Car and motorbike	Pt Dwi Karya Swadaya Tembung	medan no 18, Jl. Besar Tengah
+3.60300	98.72265	30	School	Mas Darul Azhar	JLN. KUTACANE-BLANGKEJEREN DELENG MEGAKHE
+3.60301	98.70660	8	Restaurant	Putri Padang Panjang	Jl. Williem Iskandar Jl. Pancing No.89
+3.60302	98.70848	15	School	Kumon	Komplek MMTC, Jl. Williem Iskandar
+3.60307	98.70890	26	Beauty and barber	Shelly Salon Beauty and Hair Treatment	Kompleks MMTC, Jl. Pancing Blok B 46
+3.60307	98.71047	15	Church	GBI BAITH SALOMO KOMPLEK MMTC BLOK C No. 76	Jalan William Iskandar 32J
+3.60307	98.71173	70	Other places	H. Abdul Lawali Hasibuan	Jalan Selamat Ketaren 10
+3.60308	98.70084	44	Other places	Penerbit CV Kencana Emas Sejahtera	Gg. Agama No.17
+3.60308	98.70858	51	Other places	Naraya Medical Center	Ruko MMTC, Blok B38
+3.60309	98.71110	55	Sport	PT Kamalindo Maju Lestari	Jl. Williem Iskandar
+3.60309	98.71150	45	Sport	PT Berlian Transtar Abadi	komplek mmtc, Jl. Williem Iskandar No.93 Blok C, RW.94
+3.60311	98.71179	1	Cafe	Aceh Corner	Komplek MMTC, Jl. Selamat Ketaren Blok. Q No.10-11
+3.60314	98.71619	28	Other places	Ninja Express Warehouse	Jalan Pasar V Pergudangan Warehouse
+3.60319	98.70753	40	Other places	CV Nexindo Wiratama	Jl. Komp. MMTC Jl. Pancing No.10 Blok C
+3.60320	98.70660	20	Shop	CK Bandana	COUGAR ADVENTURE EQUIPMENT (EIGER), Jl.William Iskandar No 8
+3.60321	98.70796	17	Clinic	Intan Dental Clinic	kompleks MMTC, Jl. Pancing blok C 24
+3.60322	98.71169	39	Shop	Blessing Store	Jl. Garuda Raya No.311
+3.60323	98.72133	37	Other places	Perpustakaan Fakultas Syariah dan Hukum UIN Sumatera Utara	Jl. Wilyam Iskandar Muda Ps V Medan
+3.60323	98.75771	60	Other places	Family Foto	Jalan Medan - Batang Kuis Pasar IX, Percut Sei Tuan, Jl. Mes
+3.60324	98.71217	39	Sport	Maha Putra	Kompl MMTC Bl A/07
+3.60326	98.70940	7	Restaurant	Ayam Geprek Kak Mey	Komplek MMTC, Jl. Williem Iskandar
+3.60326	98.71145	27	Other places	Indonesia Bird Nest - PT. Ori Ginalnest Indonesia	Jalan Williem Iskandar Komp. MMTC Blok C 99
+3.60327	98.72115	41	Other places	Perpustakaan UIN Sumatera Utara Medan	Jalan William Iskandar Ps. V Kenangan Baru Kec. Percut Sei T
+3.60327	98.72250	16	Mosque	Masjid Al Izzah IAIN SU	Jalan Willem Iskandar
+3.60328	98.70596	14	Restaurant	Warung Kost Perjuangan	Jl. Perjuangan No.180
+3.60328	98.71589	9	School	Sekolah Islam Terpadu Nurul Ilmi Medan Estate	Deli Serdang
+3.60334	98.71031	32	Other places	Abeng_MutualProperty	Jalan William Iskandar 32J
+3.60334	98.71181	54	Other places	Lembaga Bantuan Hukum & Kopja New Mitra Karya	Jalan Selamat 16
+3.60335	98.70606	59	Beauty and barber	Beauty Care	Jl. Perjuangan No.130
+3.60335	98.70636	24	Cafe	Funtere cafe	Jl. Perjuangan Jl. Williem Iskandar
+3.60335	98.70691	29	Shop	Akiba Hobby Inc	Jalan Pancing 1
+3.60335	98.70695	22	Bank	PT. BPRS Amanah Insan Cita	Komplek MMTC, Jl. Williem Iskandar
+3.60337	98.70637	45	Other places	Paduan Suara Magnificum Et Bonum	Jalan Perjuangan 3
+3.60339	98.70658	3	Shop	Pioneer Ponsel	Jln. W. Iskandar, Simp Jl. Perjuangan No.97
+3.60341	98.70542	25	Mosque	Masjid Ikhlashiah	Jalan Bubu No.142
+3.60342	98.70638	43	Other places	SMK Negeri 1 Panei	Jalan Pelajar 1
+3.60343	98.70526	6	Cafe	Perjuangan Kita Kopi	Jl. Perjuangan No.138
+3.60343	98.70667	19	Restaurant	UD Reh Jorena	Jl Kampung Karo
+3.60343	98.73841	26	Shop	CV. Putra Mas Pratama	Komplek Pergudangan PT. INTAN No.55, Jl. Peringgan
+3.60344	98.71070	56	Other places	The One Spa	Jl. Pancing Komplek MMTC Blok E No. 23-24
+3.60344	98.75758	20	School	Yayasan Pendidikan Ikhwanul Muslimin	Jl. Batang Kuis Medan No.17 B Pasar 9
+3.60345	98.70591	21	Sport	Kalibrejlnperjuangan	jalan Denai GG morneng
+3.60345	98.71069	47	School	Sasana Bimbel & Edukasi	Jl. Williem Iskandar Blk. D No.78
+3.60346	98.70396	2	Shop	Doctorhelmetmedan	Jl. Perjuangan No.118
+3.60347	98.70219	51	Other places	Yuin Wash Laundry, Wet&Dry Clean	Jl. Perjuangan
+3.60348	98.70295	59	Car and motorbike	Bengkel New Pelangi Service / Mitra Jaya	Jl.perjuangan no.102 (seberang pergudangan MMTC jl.willem is
+3.60348	98.75298	8	School	SDS Syarifah	Jl. Kapuk No.912
+3.60349	98.74218	21	Cafe	Warkop Har	Titisewa Benteng Hilir Desa Bandar Khalifah
+3.60350	98.70319	43	Other places	Soema motor	Jalan Perjuangan 12
+3.60350	98.70371	66	Other places	PT.invirtika	Jl. Perjuangan No.112
+3.60350	98.70603	6	Minimarket	Toko Petualang	Jl. Perjuangan No.173
+3.60350	98.70874	41	Shop	Toko Beras Sht(Medan)	KOMPLEK MMTC, Blk. D No.47
+3.60351	98.70044	17	Mosque	Masjid Baitul Ghafur	Jl. Perjuangan No.72
+3.60352	98.70488	48	Restaurant	Nasi Goreng & Mie Balap Seafood Abu Atha	Jl. Perjuangan No.159
+3.60352	98.70844	6	Shop	Wira Computer and CCTV	Blk. D Jl. Pancing No.32
+3.60352	98.71006	0	School	Harvard Tuition Centre	KOMPLEK MMTC, Blk. D No.61- 63
+3.60352	98.71051	8	Shop	Toko Dupa MMTC ( Blok D No 72 )	Komplek MMTC, Jalan Williem Iskandar No.76, Blk. D No.72
+3.60353	98.70551	12	Restaurant	Warung Bakso Mas Suri Perjuangan	Jalan Perjuangan 161
+3.60353	98.71173	29	Cafe	Warkop Cakliem	Medan
+3.60354	98.70071	7	Shop	Rstore Medan	Jl. Perjuangan No.76
+3.60354	98.70204	38	Other places	Klinik Dunia Sehat	Jl. Perjuangan
+3.60356	98.72157	6	School	Perpustakaan Universitas Islam Negeri Sumatera Utara - UINSU	Jalan Williem Iskandar Pasar V Medan Estate
+3.60358	98.70375	31	Restaurant	Rumah Makan Gadih Minang	Jl. Perjuangan
+3.60358	98.75771	34	Restaurant	Bakso Beranak Sesar	Jl. Medan - Batang Kuis
+3.60360	98.70114	19	Shop	BAGUS Computer	Jl. Perjuangan No.80A
+3.60360	98.70578	54	Beauty and barber	Rachel Salon	Jl. Perjuangan No.167
+3.60362	98.74467	15	Hotel	Komplek Benhil Indah	Deli Serdang
+3.60363	98.71282	15	Church	GPdI Kasih Bapa	Deli Serdang
+3.60364	98.74336	39	Other places	RumahA11 banyu indah	Jl. Banyu Indah
+3.60364	98.75770	46	Beauty and barber	AINE SALON	Deli Serdang
+3.60365	98.75191	10	Shop	Ms Glow Tembung Distributor	Jalan Bustamam 81
+3.60367	98.70067	35	Car and motorbike	Epic Auto Wrap - Sticker Mobil	Jl. Perjuangan, Sidorejo, Kec. Medan Tembung, Kota Medan, Su
+3.60367	98.70322	53	Other places	MADA Laskar Merah Putih Provinsi Sumatera Utara	Jalan Perjuangan 50
+3.60370	98.71965	15	Sport	GOR PBSI	Deli Serdang
+3.60371	98.70216	18	Restaurant	Burung goreng cabe ijo,perjuangan	Jalan Perjuangan 68
+3.60372	98.70076	56	Other places	Yakuza Music Studio	Jl. Perjuangan No.99
+3.60372	98.70182	35	Restaurant	Warung Bakso Mas Joni	Jl. Perjuangan No.113
+3.60373	98.70164	25	School	Yayasan Bhineka Tunggal Ika	Jalan Perjuangan 22
+3.60373	98.70712	51	Other places	Karya Graha Agung	Kompleks MMTC, Jl. Williem Iskandar No.1 Blk. D
+3.60374	98.74264	48	Other places	Perumahan Banyu Indah	Deli Serdang
+3.60378	98.77908	25	Church	GKJ Agung Sei Rotan	Jalan Pendidikan 2
+3.60381	98.71178	13	Cafe	Ice Cream Garden	Jalan Slamet Ketaren Komplek MMTC Blok Q No.17
+3.60383	98.71770	18	Government office	Balai Besar Pengawas Obat dan Makanan-Medan	Jalan Williem Iskandar Pasar V Barat 1B
+3.60384	98.70366	53	Beauty and barber	Perjuangan Kita Barbershop	Medan
+3.60387	98.70655	28	Restaurant	Ayam Penyet Safa Marwa	Jl. Williem Iskandar No.101
+3.60388	98.70791	30	Cafe	Warkop Sinuraya	Medan
+3.60389	98.70856	14	Market	Pasaraya Mmtc	Jalan Pancing, Komp MMTC, Pasaraya MMTC blok F no 3
+3.60389	98.71176	33	Car and motorbike	Sejati Jaya Ban	komplek mmtc, Jl. Selamat Ketaren Blok. Q No.23 24, RW.00
+3.60390	98.71378	51	Other places	Bank BPRS PUDUARTA INSANI	Deli Serdang
+3.60391	98.70897	4	Restaurant	Swalayan Maju Bersama MMTC	Jl. Taut
+3.60392	98.70825	26	Shop	VJ Laundry Mart	Jl. Pancing Medan
+3.60392	98.71763	39	Other places	Poltekes Analis Kesehatan Medan	Jl Pancing
+3.60393	98.70866	43	Shop	Elmyra Fashion	Jl Willem Iskandar
+3.60396	98.74302	66	Other places	Perumahan Ray Pendopo No. 40	Jl. Benteng Hilir
+3.60397	98.70975	69	Other places	Ell Consultant Property	Jalan Blok N N/16
+3.60399	98.70913	14	Restaurant	CFC	Jalan William Iskandar, Pasar Swalayan Maju Bersama Komplek
+3.60402	98.74748	56	Other places	Perumahan Cipta Pesona 3	Jl. Moh. Yakub Lubis
+3.60406	98.71353	43	Other places	Jasa Cargo & Pengangkutan DSI daerah pancing, kota medan estate	Jl. William Iskandar Ps. V, Kenangan Baru
+3.60407	98.70663	18	Bank	Bank Bri	Jl. Pancing
+3.60409	98.77861	41	Other places	Kantor Kepala Desa Sei Rotan	Jalan Medan Batang Kuis
+3.60412	98.75759	23	School	Harford Institute	Pasar 9, Jl. Medan - Batang Kuis
+3.60413	98.70660	52	Other places	Yayasan Binalita Sudama Medan	Medan
+3.60413	98.74294	47	Other places	Perumahan Ray Pendopo No.5	Jl. Benteng Hilir
+3.60414	98.74516	31	Restaurant	Perumahan Benhil Indah I	Komplek Benhil 1, blok D18
+3.60417	98.71078	57	Other places	Platinum Spa	Medan
+3.60418	98.71852	43	Other places	Balai Laboratorium Kesehatan	Deli Serdang
+3.60420	98.71178	27	Cafe	Warung DeWe	Medan
+3.60420	98.72231	6	School	Fakultas Dakwah dan Komunikasi UIN-SU	Jl. William Iskandar Ps. V
+3.60421	98.70655	39	Travel	Sewa Ambulance Medan	Jl. Williem Iskandar No.107b
+3.60421	98.70660	56	Other places	Dotri Computer	Jalan William Iskandar 149
+3.60421	98.71854	51	Other places	Labkesda	Deli Serdang
+3.60422	98.70789	15	Restaurant	Pasar Induk Pancing	MMTC Pancing
+3.60427	98.71208	14	Restaurant	Steak & Cheap	Jalan Slamet Ketaren
+3.60433	98.70762	12	Restaurant	Fresh Sayur Kita	Pasar raya mmtc
+3.60434	98.71352	33	Shop	PT. Elektrim Indonesia	Jl. Pasar V Barat Komplek MMTC Warehouse Blok.B No.28 & 30
+3.60435	98.70971	7	Restaurant	Geprek Mak Yul	Mr Soft Ice Cream, Komplek MMTC, Blk. P No.20
+3.60435	98.71165	1	Cafe	Matador Country	Komplek MMTC Blok Q 32
+3.60436	98.70959	19	Restaurant	Mr. Soft Ice Cream	Komplek MMTC
+3.60437	98.70663	64	Other places	CV. Arya Sejahtera	Jl. Williem Iskandar D No.113
+3.60438	98.70663	14	Hospital	Klinik Pratama Haji Medan-Pancing	Jl. Williem Iskandar Blk. D No.113
+3.60441	98.76032	14	Shop	KAIU Indonesia	Jalan Jatiluhur Gg Pasaman No 2 Tembung
+3.60442	98.71198	31	Restaurant	Rumah Makan Situngkir	Jl. Selamat Ketaren No.100
+3.60443	98.71167	28	Cafe	Matador Cafe	Komplek MMTC Jalan Pancing
+3.60445	98.70667	40	Restaurant	Warung Pak Wahyu	Jl. Williem Iskandar
+3.60447	98.70554	5	School	TK Ilmi Insani	Jl. Taut No.130A
+3.60448	98.70590	10	Restaurant	RM BPK Colia	Jl. Taut No.134
+3.60448	98.76335	31	Church	Gereja Pantekosta di Indonesia Tegaldlimo	Jalan Sumber Luhur
+3.60449	98.70975	23	Church	GIAT MMTC	Blk. P No.22
+3.60450	98.71198	14	Church	GGP Jemaat Filadelfia	Jl. Selamat Ketaren No.114
+3.60450	98.71198	21	Cafe	Find Coffee	Jl. Selamat Ketaren No.114
+3.60452	98.74254	25	School	SD - SMP Al Mukmin	Jl. Benteng Hilir
+3.60453	98.70900	31	Restaurant	Bakso kurcaci	Pajak Kedan MMTC Jl. Williem Iskandar F1-G1
+3.60456	98.70488	28	Restaurant	warung Ndeso S'giro	Jl. Taut No.122
+3.60456	98.71032	42	Travel	ATP Logistik Medan	Jl. Williem Iskandar
+3.60458	98.70296	47	Church	Pentecostal Church of Indonesia	Jl. Taut No.102
+3.60458	98.70370	54	Other places	Yayasan cinta kasih	Jalan Taud 49
+3.60458	98.70667	13	Hospital	Klinik Rs. Haji Medan	Jalan Suka Ria
+3.60458	98.70667	52	Other places	Percetakan Karina	Medan
+3.60460	98.70220	5	School	Romalbest	Jl. Taut No.90
+3.60460	98.74393	43	Other places	Adi Mansar Law Institute	Medan
+3.60461	98.74418	40	Other places	YLBH - RI	Jalan Perdana 125
+3.60462	98.70693	27	Other places	Karyatama Mitra Sejati	Jl. Williem Iskandar No.41-42
+3.60464	98.71983	16	School	Akademi Teknik Elektro Medik Binalita Sudama	Jl Gedung PBSI/Jl. Pancing Pasar V Medan Estate
+3.60464	98.71998	30	School	Yayasan Binalita sudama Medan	Jalan Pasar 3 5
+3.60466	98.71002	12	Restaurant	Gudang Dapur Bahagia	Komplek MMTC, Jl. Williem Iskandar Blk. I No.5
+3.60466	98.72926	22	Hotel	Rumah Karina	Jl. Merak No.1
+3.60469	98.73890	8	Shop	Sandika Florist	Jl. Peringgan
+3.60470	98.70224	16	Church	Gereja Methodist Wesley	Jl. Taut
+3.60470	98.71443	27	Other places	CV Multi Filter Indonesia	Jl. William Iskandar Ps. V , Komplek Pergudangan Logistic Ce
+3.60470	98.71840	15	Government office	Badan Narkotika Nasional Provinsi Sumatera Utara	Jalan Williem Iskandar Pasar V Barat 1B
+3.60471	98.78622	42	Other places	Kantor Pemasaran Perumahan Dayasa Prima	Jalan Gardu 3
+3.60474	98.70660	31	Hotel	Kost Kasih Karunia	Jl. Williem Iskandar No.117
+3.60475	98.70505	27	Car and motorbike	Kokoina Garage	Jl. Taut No.115
+3.60475	98.72086	53	Other places	Uinsumut	Jalan Williem Iskandar Pasar V Medan Estate
+3.60476	98.70399	31	Cafe	Sahabat Coffe	Jl. Taut No.97
+3.60477	98.71349	32	Shop	Adidaya Karya Indotama	Komplek MMTC Warehouse Blok B18 Medan Estate, JL. Pasar V Ba
+3.60479	98.71832	5	Government office	Balai Besar POM di Medan	Jalan Willem Iskandar 7
+3.60480	98.71822	10	Government office	Kantor BNN Sumut	Deli Serdang
+3.60482	98.70169	19	Restaurant	My Bakso Mutiara Pancing	Jl rumah sakit haji
+3.60482	98.72782	18	Restaurant	Luti Gendang Medan	Jl. Meranti Blok IX No.36
+3.60483	98.70504	18	Hospital	Klinik Suka Sehat	Jalan Sukaria 115
+3.60485	98.71182	0	Pharmacy	Apotek Berkah Utama Farma	Komp. MMTC, Jl. Selamet Ketaren Blok. Q No.38
+3.60486	98.70837	42	Other places	Pasar Raya Mmct	Medan
+3.60486	98.70977	22	Shop	Tb. Hosana Generation	Jl. Komp. MMTC Blk. P No.25
+3.60486	98.75310	29	Other places	Komplek Perumahan Griya Pinang Mas	Jl. Bustamam
+3.60491	98.71181	52	Other places	Mutiara Laundry Express	Komplek MMTC, Jl. Selamat Ketaren No.mor 39A
+3.60492	98.70889	14	Shop	Riza Ponsel 2	Jalan William Iskandar 93
+3.60492	98.70890	6	Restaurant	MMTC Food Court	Jalan William Iskandar 93A
+3.60493	98.70698	31	Beauty and barber	Triple B Salon	Jl. Williem Iskandar No.35A
+3.60494	98.72136	4	School	Uinsu pancing	Gg. Belimbing
+3.60495	98.72872	38	Shop	Buku ABC	Jl. Kapten Batu Sihombing
+3.60496	98.75690	35	Other places	Rehabilitasi Narkotika Medan Islam Ashabul Kahfi	Jalan Persatuan 11
+3.60498	98.74852	51	Other places	Vertical Garden Ve - ga ,Medan	Jalan M Yakub Lubis 19
+3.60499	98.72137	39	School	Biro Rektorat UIN Sumatera Utara	Deli Serdang
+3.60505	98.75001	39	Other places	Master Solution Computer (Msc)	Jln. M. Saman Gg. Madura No.39 Pasar XII Bandar Khalipah - T
+3.60507	98.79340	19	Shop	Bumdes Cahaya Abadi	Jalan Medan Batang Kuis 133
+3.60511	98.70712	26	Cafe	D & R Waroeng dan GYM	Jalan Williem Iskandar No.33 - 34 Indra Kasih Medan Tembung
+3.60511	98.77670	6	Church	Padepokan Nuruttauhid	Jl. Widya Utama No.95
+3.60514	98.70701	13	Sport	L & H GYM	Medan
+3.60515	98.70688	33	Other places	Bluechem Filter	Bluechem Centre - Komplek Pergudangan Intan 2 Blok A1, Tembu
+3.60515	98.70688	5	Clinic	Klinik Mata SPEC	Jalan William Iskandar 36
+3.60515	98.70688	70	Other places	GBfN	Jalan William Iskandar 61
+3.60515	98.71180	14	Cafe	Filedelfia Cafe	Komplek MMTC, Jl. Selamat Ketaren No.41 Blok Q
+3.60516	98.70687	61	Beauty and barber	Ericha salon	Jalan William Iskandar 32
+3.60516	98.71146	43	Other places	CV Medan Express	Komplek Mmtc
+3.60519	98.70981	32	Other places	Jimart	Jalan Selamat Ketaren 36
+3.60521	98.71062	44	Restaurant	BosTeri Ikan Teri Medan, Oleh-Oleh dari Medan	Jl. Williem Iskandar blok k21
+3.60525	98.70802	32	Restaurant	Toko Sembako Serasi	Jalan Wilem Iskandar Pasaraya Komplek MMTC, Blok A-23
+3.60529	98.75760	22	Restaurant	K K J (kedai kopi D'Jadoel)	Jl. Batang Kuis Medan
+3.60530	98.71181	8	Cafe	Taka Kuphi	Jln. Selamat Ketaren no.Q 44-45
+3.60531	98.70580	49	Other places	CU HarapanKita	medan
+3.60532	98.70671	3	Restaurant	Kapau Jaya	Jl. Williem Iskandar No.127A
+3.60532	98.70674	27	Restaurant	Ayam Penyet Jonggol	Medan
+3.60534	98.72227	41	Other places	LPM Dinamika UIN SU	UIN
+3.60535	98.71239	45	Other places	Yayasan Buddha Amithaba medan	Jalan Pancing
+3.60543	98.75777	29	Other places	Kolam Renang Brunei Tembung	JL Medan - Batang Kuis, No. 18, Pasar 9 Tembung, Bandar Klip
+3.60544	98.73919	43	Other places	Az-Zahra Jazirah Wisata	Jalan Ismail Harun 4
+3.60545	98.73918	21	Hotel	Puri Livina	Jl. Ismail Harun
+3.60545	98.73950	30	Car and motorbike	Saffa Doorsmeer	Dusun 15, Jl. Ismail Harun No.2 B
+3.60549	98.70525	10	Cafe	Graha Jaya	Medan
+3.60552	98.70670	31	Restaurant	You and me coffee	Jalan William Iskandar 129
+3.60552	98.70670	68	Other places	RUMAH KOST	Jalan William Iskandar 129
+3.60553	98.70898	13	Mosque	Masjid Nurul Hidayah Mmtc	Medan
+3.60560	98.70440	25	Church	Gereja Methodist Indonesia Medan Timur-Medan	Jalan Taduan 114
+3.60562	98.70549	1	Restaurant	Toko Tian Dan Agen BRI Link	Jl. Taduan No.128
+3.60564	98.70567	35	Cafe	Kopi Legit Sumut	Jl. Taduan
+3.60565	98.71186	8	Cafe	Double Egg Coffee	MMTC Medan, Blok. Q Jl. Selamat Ketaren No.49-51
+3.60565	98.72881	71	Other places	Kinora Property Bali	Lume Estate
+3.60565	98.76860	2	Shop	A2PRO SOUND-Jual beli sound system medan-deli serdang	Jalan Medan Batang Kuis 17A
+3.60566	98.70444	5	School	SD Methodist 9	Jl. Taduan No.134-130
+3.60566	98.70545	14	Place of worship	Pardamean Medan Timur Methodist Church	Jalan Taud 100
+3.60566	98.70666	32	Restaurant	RM. Elok Jaya & Ayam Penyet (masakan minang)	Jl. Taduan No.145-153
+3.60566	98.70705	48	Other places	Cv.Moraja Gadai Online	Medan
+3.60566	98.72039	5	School	UPT SMP Negeri 35 Medan	Jl. Ismail Harun
+3.60566	98.72760	5	Shop	Saga Konveksi & Bordir	Jl. William Iskandar Ps. V No.11
+3.60569	98.71062	24	Shop	Wira Computer	Komplek Mmtc l/20
+3.60569	98.75793	25	Bank	Bank BRI Unit Simpang Kolam	Jl. Besar Batang Kuis No. 35 Pasar X Km 12
+3.60571	98.70428	17	Church	GMI Pardamean Medan Timur	Jl. Taduan No.114
+3.60573	98.71140	39	Sport	Planet futsal	Universitas amir hamzah
+3.60573	98.74260	54	Other places	Griya Benteng Asri	Jl. Benteng Hilir
+3.60574	98.76983	21	Mosque	Mesjid Awaluddin	Jl. Abdulah
+3.60575	98.70289	23	Church	HKBP Pardamean	Jl. Taduan No.94
+3.60575	98.71672	6	School	Universitas Amir Hamzah	Jl. William Iskandar Ps. V
+3.60576	98.70589	33	Cafe	Salad Buah Aliyah	Jl. Taduan No.145
+3.60576	98.70660	7	Restaurant	Hota Bread and Cake	Jalan Pancing
+3.60579	98.70153	57	Other places	Komplek Taduan Harmony	Jl. Taduan No.80
+3.60580	98.70354	34	Mosque	Masjid Ubudiyah	Jl. Taduan No.109
+3.60581	98.70705	43	Other places	Bandrek Krakatau	Jl. William Iskandar Ps. V
+3.60583	98.74943	54	Other places	Bengkel Sahabat Las	Jl. M. Saman No.89
+3.60585	98.70055	3	School	SD Islamiyah Medan	Jl. Taduan No.74
+3.60585	98.70447	66	Other places	Jasa Tukang Sumur Bor di Medan Binjai Tlp/Wa 082365332686	Jalan Taduan 40
+3.60586	98.70280	56	Other places	Help Clinic	Jl. Taduan No.99
+3.60586	98.71987	39	Other places	Kantor Kas BRI IAIN Sumut Cs_0811342428	Jalan Willem Iskandar
+3.60587	98.70082	10	Cafe	Warkop Rakyat	Jl. Taduan No.113
+3.60587	98.71192	9	Church	GBfN	Klinik Atlantis, Komplek Mmtc 17-18
+3.60588	98.71767	69	Other places	So.hikari sumut	Jalan William Iskandar 2
+3.60592	98.70676	8	Pharmacy	Apotik Ridho Farma	Jl. Williem Iskandar No.177
+3.60594	98.71334	26	Shop	PT Multi Medika Laboratory	MMTC WAREHOUSE, Pasar V Barat, Kompleks Blk. A No.8
+3.60596	98.70706	18	Restaurant	Pink Chilling	Medan estateKec, Jl. Williem Iskandar No.13
+3.60597	98.75764	49	Car and motorbike	barokahmotor_tembung	Jalan Batang Kuis 15B
+3.60601	98.70149	16	Shop	Pusat Pakaian Dalam	SD Negeri Medaeng I No 394, Jalan Joyoboyo 49
+3.60601	98.70668	16	Health	Simpang Unimed	Medan
+3.60602	98.71033	29	Restaurant	Aulia	Komplek MMTC, Jalan William Iskandar Blok N No. 12
+3.60602	98.71077	31	Cafe	Coffee Shop SURAMADU	Jl. William Iskandar Ps. V
+3.60604	98.71777	43	Other places	Koni Prov. Sumut	Pasir 5 Barat
+3.60605	98.70992	3	Cafe	Loket sejahtera pancing	Jl. William Iskandar Ps. V No.6
+3.60606	98.71178	31	School	Birek Unimed	Klinik Atlantis, Komplek Mmtc 17-18
+3.60606	98.71178	51	Other places	Kitamoto Media	Klinik Atlantis, Komplek Mmtc 17-18
+3.60606	98.76339	31	Other places	Yayasan Islam An-Najah Centre	Jalan Medan Batang Kuis 2
+3.60608	98.71029	32	Other places	CV AMOR Chemical	Jalan Pancing 2
+3.60609	98.70982	14	Travel	Loket Paradep Taxi Pancing	Komplek MMTC
+3.60612	98.71177	13	Restaurant	Warkop Anugerah novaliza	Jl. William Iskandar Ps. V No.Blok N
+3.60612	98.78268	27	Government office	Griya Sei Rotan Sakinah	Deli Serdang
+3.60614	98.70663	37	Restaurant	3M Bakso Raksasa	Jalan Pancing
+3.60615	98.71052	5	Shop	Buana Optik	Jalan Williem Iskandar Pasar V, Komplek MMTC Blok N, No.9 (S
+3.60616	98.70698	44	Other places	Lael Arofah, SH	Jl. Williem Iskandar No.32
+3.60616	98.71040	8	Cafe	MMTC Cafe and Karaoke	Jl. Selamat Ketaren
+3.60617	98.70994	27	Shop	Pancing PetShop	Komplek MMTC Blok N No. 2, Jalan Pancing, Medan Perjuangan
+3.60617	98.75778	10	Hospital	RSU Citra Medika	Pasar 9, Jl. Batang Kuis Medan No.377
+3.60618	98.70986	23	Restaurant	warkop mascurhat	Jl. William Iskandar Ps. V No.6
+3.60618	98.75756	14	Restaurant	Ayam penyet matang	Jl. Medan - Batang Kuis
+3.60619	98.79413	50	Travel	Satrio jowo legowo	jln sultan Serdang arteri bandara Kualanamu\n
+3.60621	98.70732	17	Restaurant	Bakso simas cab unimed	Klinik Atlantis, Komplek Mmtc 17-18
+3.60622	98.71087	23	School	Program Perkuliahan Karyawan Universitas Amir Hamzah	Jl. William Iskandar
+3.60622	98.71214	6	Restaurant	Ayam Penyet Jamur MMTC	Jl. Selamat Ketaren
+3.60624	98.72223	7	Minimarket	Warung Bintang Siagian	Jl. Jalur Hijau
+3.60626	98.74947	49	Other places	Scooterist Tembung	Jl. M. Saman, Tembung, Kec. Percut Sei Tuan, Kabupaten Deli
+3.60627	98.72413	17	Sport	Fit by Force	Komplek Citraland Gama City, Blk. R2 No.15 No.16
+3.60629	98.72555	37	Mosque	Masjid Baiturrahman Unimed	Williem Iskandar Street, Pasar Lima Medan Estate
+3.60631	98.72422	40	Other places	CitraLand Bagya City Property	CITRALAND GAMA CITY
+3.60632	98.72088	29	School	Unimed-Fakultas Ilmu Pendidikan	Deli Serdang
+3.60632	98.72344	50	Other places	Duta Genius Indonesia - DGI	Komplek Citra Land Bagya City Blok R9/15 Medan Estate Percut
+3.60634	98.71836	24	Shop	CitraLand Bagya City	Citraland Bagya City
+3.60637	98.79294	42	Other places	MTs Umar Bin Khattab	Jl. Utomo No.88
+3.60638	98.70702	48	Other places	Kantor Notaris Lael Arofah. Sh	Medan
+3.60638	98.73923	46	Other places	Blok B 34 Puri Livina	Jl. Ismail Harun
+3.60639	98.72410	32	Sport	PT. Sumatera Jaya Transindo	(Komplek Citraland Bagya City) Jl. Boulevard Barat Blok R10
+3.60642	98.70857	17	Attraction	Museum Sejarah Al-Qur'an	Jl. William Iskandar Ps. V
+3.60643	98.71947	28	Mosque	Masjid Baiturrahman Unimed	Williem Iskandar Street, Pasar Lima Medan Estate
+3.60649	98.74268	19	Mosque	Masjid Darul Haq	Jl. Tuan Guru Suman
+3.60650	98.72578	18	School	Program Studi S1 Hukum - Universitas Murni Teguh	Jl. Kapten Batu Sihombing, Kenangan, Kec. Percut Sei Tuan, K
+3.60651	98.75778	19	Restaurant	TST Pratama Aprillia	Jl. Batang Kuis Medan Pasar X Deli Serdang
+3.60653	98.70029	57	Other places	Tifany studio	Medan
+3.60657	98.71421	44	School	Gedung 77 Ilmu Komputer	Deli Serdang
+3.60657	98.72462	26	Beauty and barber	Spartan Barbershop Citraland Gamacity	Kompleks Citraland Gamacity Blok R3 8, Jalan Boulevard Barat
+3.60657	98.73682	44	Other places	Komplek Pergudangan Intan	Jalan Letda Sujono
+3.60658	98.70670	18	Shop	Infected.mdn	Jalan Pancing 174
+3.60661	98.72482	44	Other places	Club House Citraland Bagya City	Citraland Bagya City
+3.60662	98.70652	3	Restaurant	Mie Aceh Erwadi	Jl. Rela No.122 A
+3.60665	98.75085	36	Restaurant	Sarapan pagi	Jalan Bustamam 1 10
+3.60666	98.74751	59	Other places	Pondok Madrasah Fadhlul Qurro'	Gg. Saudara
+3.60669	98.71430	21	School	Anak PTKI Medan	Jl. Medan Tenggara VII Medan Denai
+3.60670	98.70805	35	School	Politeknik Kesehatan Medan	Jalan Willem Iskandar Pasar 5, 6
+3.60670	98.74207	45	Other places	Rentalmobil Medan Traveller	Jl. Tuan Guru Suman Jl. Kemuning 4 No.2A
+3.60673	98.72498	39	Other places	Lm&Partners Law Firm	Jl. Citraland Gama City, Kenangan, Kec. Percut Sei Tuan, K
+3.60676	98.72332	29	Other places	Bungsuland Property	Komplek Citra Land Bagya City BLOK R9/16
+3.60678	98.70546	33	Other places	Wisma Mahinna Center	Jl. Rela No.119 107
+3.60679	98.74362	32	Restaurant	Ayam penyet Wahyu 2	Jl. Benteng Hilir gg. Hafsah
+3.60680	98.70182	10	Shop	Rumah Buket Medan	Jl. Keruntung No.74
+3.60680	98.70650	30	Other places	Wisma Lambok	Jl. Rela No.123
+3.60680	98.72351	27	Other places	Mulia Residence Group	Jl. Boulevard Raya, Citraland Gama City Blok R9/16
+3.60680	98.72353	12	Hotel	Hotel O Gamacity Residence	Blok R3 No 65-67 Gamacity Citraland, Medan Tembung, Kenangan
+3.60681	98.70424	9	Church	GBI Medan Tembung	Jalan Rela 41
+3.60683	98.72306	61	Other places	One Contruction	Komp. Citraland Gama City No.8 Blok R10
+3.60684	98.70282	48	Shop	Warnet Martin	Jl. Rela No.76
+3.60684	98.75310	14	Shop	Gudang & Homebase UD. ANUGERAH LESTARI	Jl. Puskesmas, Tembung Psr 10
+3.60685	98.72418	72	Other places	Fresco Laundry Medan	Jl. Citraland Gama City Jl. Blk. R3 No.27
+3.60685	98.74292	3	School	TK Zis Zahra Islamic School	Jl. Tuan Guru Suman No.2
+3.60685	98.75482	53	Other places	Stockist NASA Medan BK. 517	jalan bustamam gg wijaya kesuma 9A No.9 bandar kaliphah kec
+3.60686	98.70512	13	Church	GBI Betlehem	Jl. Rela No.99
+3.60686	98.79214	39	Other places	Lion Parcel - Jembatan Sei Rotan	Jl.medan Batang Kuis No.36
+3.60687	98.70527	2	Shop	DUTA MEDAN - Media Terkini Sumatera Utara	Jalan keruntung 119. 107, Sidorejo, Medan Tembung, Sempakata
+3.60688	98.77952	25	School	MTs Al-Jumhuriyah	Jl. Medan - Batang Kuis No.76
+3.60689	98.70716	14	Sport	Gedung Olah Raga Pempropsu	Jl Pancing Medan
+3.60689	98.77944	5	Mosque	Masjid Raya Nurul Iman	Jl. Medan - Batang Kuis
+3.60691	98.70148	27	Cafe	HH warkop	Jl. Rela ggpilitan no 18c
+3.60691	98.70492	67	Other places	𝖲𝖺𝗅𝗈𝗇 𝖻𝗒 𝖠𝗆𝗆𝖺	Jalan Rela 34
+3.60693	98.70357	5	Cafe	Warkop Rumor	Jl. Rela No.79
+3.60693	98.71346	25	School	Lab Boga Unimed	Jl. William Iskandar Ps. V
+3.60696	98.72498	6	Cafe	Mocha Men	Jl. Boulevard Barat Raya No.Kav. 1, Ruka Citraland Bagya Cit
+3.60696	98.78320	42	Other places	SD Santa Lusia	Jl. Medan - Batang Kuis No.114
+3.60696	98.78868	25	School	RA Fadillah Chaliq	Jalan Sei Batang Gadis 60
+3.60699	98.72426	30	Other places	Citraland Gama City Medan	Jl Boulevard Barat Raya Kav 01
+3.60699	98.79279	4	Restaurant	SRC Rian	Jl. Medan - Batang Kuis
+3.60700	98.75771	49	Other places	PT. Mekkah Alam Semesta - MAS Travel	Jalan Pasar 3 10
+3.60700	98.75771	67	Other places	JD.decoration production	Jalan Pasar 3 10
+3.60701	98.77922	17	Cafe	Cafe Himalaya	Deli Serdang
+3.60702	98.78056	58	Beauty and barber	Lorenza Salon	JL Medan - Batang Kuis, Km. 15, Bakaran Batu, Percut Sei Pua
+3.60703	98.71384	52	Other places	Jurnal Pendidikan Biologi	Universitas Negeri Medan, Jalan Willem Iskandar, Pasar V
+3.60704	98.72490	14	Restaurant	Seafood Mak Judes	Komplek CitraLand Gama City Blok.R5 No.8
+3.60704	98.77807	30	Other places	Bandar Parfum	Jalan Medan - Batang Kuis, Gg. Sejahtera Jl. Dusun II
+3.60705	98.72484	5	Restaurant	Citra Java	Ruko Citraland gama city, Blk. R5 No.02/06
+3.60705	98.76610	19	School	Cendikia Islamic Integrated Playgroup and Kindergarten	Jl. Medan - Batang Kuis No.68
+3.60708	98.70377	59	Other places	Wisma Lambok	Jalan Rela/Keruntung 123
+3.60708	98.75346	37	Restaurant	Pondok Lesehan Keluarga El Ha	Jalan Bustamam Pasar X Tembung
+3.60709	98.77577	8	Cafe	Cafe Z-Two	Jl. Medan - Batang Kuis Dusun 2
+3.60710	98.72356	39	Travel	Sky Pacific Tour	Ruko Citraland Gama City Blok D5 No.67
+3.60710	98.75866	2	Restaurant	Ayam Jink'Krak Mas Budi	Depan Mode Fashion, Pasar 10, Jalan Tembung Jl. Medan - Bata
+3.60710	98.77005	54	Other places	Bidan Rama Siregar	Jl. Medan - Batang Kuis No.84
+3.60711	98.76488	16	Hospital	Klinik Bersalin Bidan Nurhalma	Jl. Medan - Batang Kuis No.34
+3.60711	98.77062	45	Shop	Nila Collection Cosmetic	Deli Serdang
+3.60712	98.76663	11	Restaurant	Toko Radit	Jl.Medan-Batang Kuis Pasar 10 Bandar Klippa no.70 kec Kecama
+3.60712	98.76867	28	Restaurant	Toko Nahira Outlet Binaan Alfamart	Deli Serdang
+3.60713	98.70831	14	Attraction	Museum Sejarah Al-Quran Sumatera Utara	Jalan Williem Iskandar 9
+3.60713	98.72382	14	Restaurant	Zeribowl	Citraland Gama City
+3.60713	98.76741	30	Car and motorbike	Barokah Motor	JL Medan - Batang Kuis Pasar 10, Deli Serdang, Percut Sei Tu
+3.60713	98.78127	33	Restaurant	Rumah Makan SOFIA JAYA	Deli Serdang
+3.60714	98.75697	6	Restaurant	Toko Mitra Berkah	no 03, Jl. Bustamam No.3 Pasar 10
+3.60714	98.75837	53	Other places	Al Faridho	Jalan Medan Batang Kuis
+3.60714	98.76717	24	Restaurant	Warung Ayo Mampir Lamongan Ayam Penyet	Deli Serdang
+3.60715	98.72373	52	Other places	Appeknas Sumatera Utara	Blk. R5 No.78
+3.60715	98.77887	41	Other places	Kantor Kepala Desa Sei Rotan	Jalan Medan Batang Kuis
+3.60715	98.77937	7	School	MIS Nurhafizah	Jl. Medan - Batang Kuis
+3.60716	98.76495	22	Cafe	cafe selera baru	Jl. Medan - Batang Kuis No.34
+3.60717	98.75153	19	Sport	RCMGym	Deli Serdang
+3.60717	98.77550	56	Other places	PT Djabes Depo Fortuna Medan	Jalan Medan Batang Kuis 26
+3.60717	98.77554	8	Restaurant	RM Garuda Jaya	Jl. Medan - Batang Kuis
+3.60718	98.75848	8	Restaurant	RM. Uda Sayang	Jl. Medan - Batang Kuis
+3.60718	98.77205	53	Other places	Family Interior Medan	JL.medan batangkuis komplek yapim blok A 3, Sei rotan, Percu
+3.60718	98.79377	39	Other places	Setrika uap & Peralatan Laundry	Jln medan Batang kuis, Bakaran batu, Deliserdang\n
+3.60719	98.71781	47	Other places	Digital Library	Jl. William Iskandar Ps. V
+3.60719	98.75677	1	Restaurant	Bakso Lava Ibrahim	Jl. Bustamam Samping Gg. Wijaya kusuma 1 No.06
+3.60720	98.75597	7	Restaurant	Selera Bakery	Jl. Bustamam
+3.60720	98.77447	13	Restaurant	Soto Kak Nisa	Jl. Medan - Batang Kuis Jl. Dusun II No.17A
+3.60721	98.71783	37	Other places	Perpustakaan Universitas Negeri Medan	Willem Iskandar Pasar V
+3.60721	98.76987	67	Other places	RA Al-Mahir	Jl. Medan - Batang Kuis Dusun I No.123
+3.60721	98.77206	54	Car and motorbike	Prima Mobil Doorsmer	Jl. Medan - Batang Kuis
+3.60721	98.77267	1	Restaurant	Bakso Rudal Mas Adi	Jalan Medan Batang Kuis 1
+3.60721	98.77267	10	Shop	Mode Fashion Olshop	Jalan Medan Batang Kuis 1
+3.60721	98.77450	66	Other places	Dimas Batre	Jalan Medan Batang Kuis 7
+3.60721	98.77450	71	Other places	Genset Center Indonesia	
+3.60722	98.76687	13	Mosque	Masjid Alfaridho	Jl. Medan - Batang Kuis No.15
+3.60723	98.71548	11	School	FMIPA Unimed	Deli Serdang
+3.60723	98.75333	8	Shop	BIG ARLI Kids Clothes	Jl. Bustamam No.91
+3.60723	98.76421	7	Minimarket	Toko R Lubis	Jl. Medan - Batang Kuis
+3.60724	98.75581	37	Beauty and barber	Mr Als Barbershop	Jl. Bustamam No.31
+3.60725	98.75344	52	Other places	Bekam Ruqyah Mitra Sehat Tembung	Jl. Bustamam No.90 Pasar X
+3.60725	98.76559	34	Restaurant	Bakso Rizky	Jl. Medan - Batang Kuis No.11
+3.60725	98.76736	36	Other places	Praktek Dr. Susanto	Deli Serdang
+3.60725	98.77068	20	School	Paud Gudiseju	jl.medan batang kuis km.13 dusun I no.139 kec
+3.60726	98.76608	22	Cafe	Mie Aceh Cek Nas	Jl. Pendidikan
+3.60726	98.78960	6	School	Pentas Seni United For One 6	Jalan Imam Bonjol 35
+3.60727	98.75199	3	Shop	Naldi Ponsel Service	Jalan Bustamam. 122, Disamping Masjid Al-Ishlah No.Pasar 10
+3.60728	98.70676	43	Shop	Toko sepatu Bg Napit	Samping JNE, No.165 C, Jl. Williem Iskandar
+3.60728	98.75370	11	Sport	Shiroite Dirga Kencana Dojo	Deli Serdang
+3.60728	98.75370	28	Restaurant	Bakso Putri Tunggal	Jalan Pasar 5 10
+3.60728	98.75423	32	Other places	Klinik Vania	Jl. Bustamam No.48/66
+3.60728	98.75504	7	Restaurant	Bakso Mie Ayam Jamur Mas Didik	Jl. Bustamam No.48
+3.60729	98.71664	30	School	Birek Unimed	Klinik Atlantis, Komplek Mmtc 17-18
+3.60729	98.72484	3	Restaurant	Chicken Holic Citraland Gama City	Jl. Ismail Harun Citraland Gama City Madison Avenue Kawasan
+3.60729	98.75517	6	Cafe	WTC warung tas coffee	Jl. Bustamam Desa No.46
+3.60730	98.74988	18	Cafe	Warkop Si Babe	Jl. Bustamam No.164
+3.60731	98.72385	36	Restaurant	Haikou Dimsum	Komp. Citraland Gama City, Blk. R5 No.68/70
+3.60731	98.72458	12	Cafe	J.CO Donutes and Coffee	Jalan H. Adam Malik 19
+3.60731	98.72459	28	Other places	CitraLand Gama City Official	jl boulevard barat raya kav 01 CitraLand Gama City Medan
+3.60731	98.74984	27	Bank	Bank BRI Unit Simpang Kolam	Deli Serdang
+3.60732	98.75636	8	Restaurant	Mi Balap Dika	Jl. Bustamam No.10
+3.60733	98.75515	62	Other places	Djagerang Plantation Office	Jl. Bustamam No.46
+3.60734	98.74969	6	Restaurant	Bakso Putri Tunggal	Jalan Pasar 5 10
+3.60734	98.75002	7	Cafe	Warung Salsabila	Jl. Bustamam No.162
+3.60734	98.75233	2	Mosque	Masjid Al-Ishlah	Jl. Bustamam mesjid al-ishlah No.samping
+3.60735	98.72324	38	Other places	Springkraf	Ruko, Jl. Citraland Gama City No.1 Blk. R8
+3.60735	98.72384	26	Shop	International Sleep Centre	Jalan Boulevard Raya 8
+3.60735	98.72384	59	Other places	Promis Conveyor Chain	Jalan Boulevard Raya 8
+3.60735	98.72384	61	Other places	Jesselyn Citraland Gama	Jalan Boulevard Raya 8
+3.60735	98.72384	63	Other places	Internationalproperty.medan	Jalan Boulevard Raya 8
+3.60735	98.75304	25	Restaurant	Mie Ayam Jamur 243	Jl. Bustamam
+3.60735	98.75858	19	Shop	Mode Fashion Tembung	Jl. Medan - Batang Kuis No.1
+3.60736	98.79456	3	Shop	Sina Ponsel	Jl. Medan - Batang Kuis
+3.60737	98.75564	5	Restaurant	Pondok Lesehan Ayam Penyet App	Jl. Bustamam No.10
+3.60739	98.75792	30	Other places	Cipta Tirta Swimming School	KOLAM RENANG TIRTA FUN SEI ROTAN
+3.60740	98.75570	34	Restaurant	Pondok lesehan C.O.D	Jalan Bustamam pasar10
+3.60741	98.74969	21	Restaurant	Warong Bakso Putri Tunggal	Jl. Bustamam
+3.60742	98.70679	10	Shop	Toko sepatu bang geng	Jl. Williem Iskandar No.165 D
+3.60742	98.74967	8	Restaurant	Ayam Penyet Ar - Rahman Pasar 10 Tembung	Jl. M. Saman
+3.60743	98.70673	4	Shop	Parna Kaos	Jl. Pancing No.171
+3.60743	98.70679	34	Shop	Axcel Surfing & Skate	Depan gedung serbaguna PEMPOVSU, Jl. Williem Iskandar No.171
+3.60747	98.71677	14	School	Biro Rektor UNIMED	Jalan Williem Iskandar
+3.60750	98.71529	22	Restaurant	Kantin KPRI Universitas Negeri Medan	Universitas Negeri Medan
+3.60752	98.72501	10	Restaurant	Hai Kou Restaurant Citraland	Komp. Citraland Gama City Blk. R1 No.58
+3.60753	98.71329	28	Other places	Fakultas Teknik Unimed	Jl. Willem Iskandar / Pasar V
+3.60759	98.72078	24	Hotel	Asrama Mahasiswa UNIMED	Jl. Ismail Harun No.55
+3.60759	98.74017	26	Church	GKPA Bandar Khalipa	Bandar Khalipah
+3.60761	98.70824	51	Other places	Gedung Serba Guna Pemprov Sumatera Utara	Jl. Williem Iskandar No.9
+3.60762	98.72402	5	Restaurant	Xin Xian Guo (Hotpot & Shaokao)	Komp. Citraland Gama City Blk. R6 No.58 - 62
+3.60763	98.76972	50	Other places	Babaparfum.pusat	Jalan medan-batang kuis
+3.60763	98.78970	34	Other places	GPdI Alfa & Omega Janjimarapot	Deli Serdang
+3.60765	98.70243	57	Other places	Sekret Up Fbs	Jl. Rela Gg. Pribadi No.11
+3.60766	98.77771	20	Restaurant	Stokis Nasa Tembung	Jalan medan -batangkuis
+3.60771	98.71473	22	School	Laboratorium Fisika	Laboratorium Fisika Unimed
+3.60773	98.76890	64	Car and motorbike	Ah Moil	JL Makmur Pasar 8 Tembung, Sambi Rejo Timur, Percut Sei Tuan
+3.60773	98.76913	27	Shop	Sun Plaza Medan	Deli Serdang
+3.60774	98.70243	24	Cafe	Warkop Regina	Jl. Keruntung Gg. Simalungun No.13
+3.60774	98.70721	57	Other places	Edervin	Komplek Mmtc 8
+3.60774	98.74755	8	Shop	Kios Sahabat	Jl. Moh. Yakub Lubis No.102
+3.60778	98.75004	16	Government office	Kantor Kepala Desa Bandar Khalipah Kec. Percut Sei Tuan	Deli Serdang
+3.60779	98.71687	2	School	Universitas Negeri Medan	Jalan Willem Iskandar
+3.60781	98.75824	19	Mosque	Masjid Umar bin Abdul Aziz Tembung	Jl. Pusaka
+3.60788	98.71803	50	Other places	UNIMED Digital Library	Jalan Pasar V
+3.60791	98.71816	18	Bank	BNI UNIMED	Gedung Serba Guna Universitas Negeri, Jl. William Iskandar P
+3.60793	98.74741	27	Mosque	Masjid Fastabiqul Khairat	Jl. Moh. Yakub Lubis
+3.60794	98.74918	57	Car and motorbike	Auto Lestari Doorsmeer	Jl. Bustamam No.Pasar 10
+3.60796	98.75065	69	Other places	Timothy Interior Medan	Jalan Satria 36
+3.60796	98.75065	72	Other places	Mimyrepublic	Jl. Satria, Tembung, Kec. Percut Sei Tuan, Kabupaten Deli Se
+3.60796	98.75831	31	Other places	Yayasan Abdi Kasih Sayang	Jalan Kolam Jaka 10
+3.60797	98.76646	14	School	Bimbel North Education	Jalan Karya Kesuma 41
+3.60799	98.78352	36	Other places	SMP Santa Lusia Sei Rotan	Deli Serdang
+3.60800	98.70683	28	Restaurant	Warung K3 Cahaya	Jalan Taduan 116
+3.60800	98.70683	34	Other places	Abeng_MutualProperty	Jalan William Iskandar 32J
+3.60800	98.70683	54	Sport	Cargo jenazah medan	Medan
+3.60801	98.71668	12	School	State University of Medan	Deli Serdang
+3.60801	98.76344	48	Other places	Trans premium rental	Jl. Karya Sakti No.236 E/F DUSUN XIV
+3.60802	98.71694	34	Other places	Perpustakaan Umum Unimed	Jalan William Iskandar
+3.60803	98.71886	39	Other places	Kolam Renang SCC Unimed	Universitas Negeri Medan
+3.60809	98.70399	37	Cafe	Kost & Cafe	Jl. Sering No.94a
+3.60810	98.70650	53	Other places	HKBP Gg Sado Medan	Jalan Sering 4
+3.60817	98.70499	47	Hotel	Sialang mudah residance	Jalan Sering 28
+3.60817	98.70499	70	Other places	Shopee Affiliate	Jalan Sering 28h
+3.60818	98.70556	42	Hotel	Kost Sihaloho	Jl. Sering No.137
+3.60818	98.71519	53	Other places	Auditorium UNIMED	Jalan Willem Iskandar
+3.60821	98.70420	21	Health	Lembaga Rehabilitasi Khalid Bin Walid	Jl. Sering No.103-109
+3.60825	98.70683	5	School	UKS MAN 1 Medan	Jalan Pancing 4
+3.60826	98.71523	28	Restaurant	KPRI Unimed	JL. Williem Iskandar
+3.60826	98.71801	44	Other places	Gedung Serba Guna Unimed	Jalan William Iskandar Pasar V, Medan Tembung, Kenangan Baru
+3.60826	98.76641	30	Travel	Perwakilan PT Al Saha Mitra Wisata Travel	Jl. Karya Kesuma DSN XV No.99
+3.60828	98.70289	57	Other places	DPK Himapsi Unimed	Jl. Sering
+3.60828	98.75843	44	Beauty and barber	Yemima salon	HQW2+QP Kec. Percut Sei Tuan, Kabupaten Deli Serdang, Sumate
+3.60829	98.70447	36	Cafe	Warkop Tempat Biasa	Jl. Sering No.107
+3.60829	98.72305	67	Beauty and barber	Citra Beautyland	Citraland Gama City, Ruko Blok R8 No.27
+3.60831	98.70295	30	School	Sekretariat IKBKF	Jl. Sering No.91
+3.60832	98.71706	37	Other places	Pusat Perpustakaan Universitas Islam Negeri Sumatera Utara	Jalan Williem Iskandar Pasar V Medan Estate, Percut Sei Tuan
+3.60832	98.71971	53	Other places	Lapangan Bola Unimed	Deli Serdang
+3.60832	98.79609	16	Health	Klinik Puja Bt Kuis	Deli Serdang
+3.60838	98.72605	26	Other places	CitraLand Gama City	Jalan Boulevard Raya No.01
+3.60849	98.79604	11	Shop	Asra Bintang Petshop	Gg. Bersama
+3.60851	98.70400	54	Other places	Zal Printing Percetakan Sablon	Jl. Durung Gg. Ibu No.66
+3.60851	98.74708	43	Other places	SBS Cosmetics	Jalan M Yakub Lubis 23
+3.60851	98.75993	14	Shop	DKING HAMSTER	Jalan Pusaka Gang Istirahat
+3.60852	98.74710	41	Pharmacy	Toko Obat Prima	Jalan M. Yakub Lubis, Bandar Klippa
+3.60853	98.75258	26	School	SDN 104203 Bandar Khalipah	Jl. Puskesmas
+3.60861	98.79623	8	Cafe	Warung Kopi Rizky	Jl. Medan - Batang Kuis
+3.60862	98.70683	19	Car and motorbike	Yamaha Aspacindo Kedaton motor	jl. Willem Iskandar
+3.60862	98.70683	29	Car and motorbike	Nmax Turbo	jl. Williem iskandar kec Medan Tembung
+3.60862	98.70683	46	Car and motorbike	Yamahagalihmedan	Jalan Willem Iskandar 227
+3.60863	98.72010	14	Sport	Stadion UNIMED	Jalan Pasar 5 Timur
+3.60864	98.74183	28	Shop	Grosir Gamis & Syari - Arumi Collection	jln bejo no 54
+3.60865	98.70689	67	Other places	Baby Flower 💐	Jl. Willem Iskandar (Pancing)
+3.60866	98.70079	8	Cafe	AZF BETTA	Gg. Ibu No.38-36
+3.60866	98.74448	25	Hotel	Perumahan Griya Nafisa 3	Jl. Benteng Hilir No.27
+3.60868	98.70759	46	Other places	GOR Mini Disporasu	Jl. Williem Iskandar No.209
+3.60870	98.74748	6	Cafe	Warung Bos Gila Bos	Jl. Moh. Yakub Lubis Jl. Bustamam No.Simpang
+3.60874	98.70054	69	Other places	Cv Sinergi Prima Bersama	Gang Ibu 34
+3.60878	98.79642	17	Restaurant	Rumah Makan Az Zahra	Jl. Medan - Batang Kuis
+3.60879	98.75867	19	School	Sekolah Tinggi Ilmu Ekonomi lmii	Deli Serdang
+3.60881	98.74757	4	School	TKQ-PAUD Fadhilah Islamic School	Jl. Moh. Yakub Lubis BANDAR KHALIFAH No.13
+3.60881	98.75814	35	Other places	Yayasan Pendidikan Riad Madani	Jl. Rel No.6
+3.60884	98.76633	46	Other places	SDN 106812	Gg. Taruna
+3.60885	98.71581	40	Other places	Gedung Puskom Universitas Negeri Medan	Jl. Williem Iskandar Pasar V Medan Estate, Kec. Medan Tembun
+3.60886	98.75430	29	Shop	Toko Assunnah Collection dan Hpai	Jalan Pasar 3 14
+3.60889	98.70387	39	Cafe	Esensi_Coffee	Jl. Durung No.158E
+3.60890	98.71754	51	Other places	Nagoya,japan	Deli Serdang
+3.60892	98.70522	17	School	SD Khatolik Budi Murni 7	Medan
+3.60892	98.70522	4	Church	Gereja Katolik Stasi Santo Mikael	Jl. Durung No.178
+3.60892	98.74487	53	Other places	Komplek Griya Nafisa 2	Jl. Benteng Hilir
+3.60893	98.70069	27	Restaurant	Kopitiam Pajak Beruang	Madong lubis
+3.60894	98.70179	13	School	Sekolah Dasar Negeri 060858	Jl. Durung No.132
+3.60894	98.71151	19	Shop	Pasaraya MMTC	Kenangan Baru, Percut Sei Tuan, Deli Serdang Regency, North
+3.60894	98.71439	26	School	fis unimed	Gg. Delima
+3.60896	98.70612	5	Restaurant	Tengkudimsum	Jalan Durung 14
+3.60897	98.72333	67	Other places	GFoutlet.id	Blok C 11
+3.60899	98.70492	63	Other places	Kamman Service	Jl. Durung No.172
+3.60899	98.70640	30	Restaurant	Gabe Cafe	Jl. Durung No.194
+3.60899	98.78068	29	Other places	Al Farisi School	Unnamed Road
+3.60901	98.70615	25	Restaurant	Ayam Goreng Hayati	Jl. Durung No.192b
+3.60902	98.75343	37	Other places	Sukses cipta karya adv production	jl. Bustamam psr10 tembung
+3.60903	98.70367	35	Restaurant	Eat Me Medan	Jalan Durung 49
+3.60904	98.70348	35	Other places	Jendela pantau	Jl. Durung No.154 C-D
+3.60905	98.70205	13	Mosque	Masjid Jami Nurul Ihsan	Jl. Durung No.134
+3.60905	98.70379	47	Car and motorbike	Exgarage Motor	Jalan Durung 47
+3.60905	98.70549	32	Other places	Durung Doorsmeer Motor	Jalan Durung 178
+3.60905	98.75578	17	Restaurant	Pasar 10 Tembung	Deli Serdang
+3.60906	98.71642	6	School	Fakultas Ilmu Keolahragaan Unimed	Jl. Williem Iskandar/Pancing, Pasar V Medan Estate, Medan Te
+3.60906	98.72182	53	Other places	SD Swasta Islam Terpadu Ar Rasyid Btang Kuis	Jl. Medan Batang Kuis Dusun VI Desa Batang Kuis Pekan, Batan
+3.60906	98.75254	3	Government office	UPT Puskesmas Bandar Khalipah	Jl.Puskesmas
+3.60908	98.70309	13	Shop	Fimell Shop	Jl. Durung No.148
+3.60909	98.70652	20	Clinic	Praktek Dokter Gigi Elvira Rosa Sinabutar	Jl. Durung No.196
+3.60913	98.71449	17	School	Fakultas Ilmu Sosial, Universitas Negeri Medan	Jl. Willem Iskandar Psr V , Medan Estate
+3.60914	98.71445	56	Other places	Antropologi FIS UNIMED	Jl. willem iskandar
+3.60917	98.70363	29	Other places	Visi Printing	Jalan Durung, A Jl. Pancing No.158
+3.60919	98.70664	29	Restaurant	You and me coffee	Jalan William Iskandar 129
+3.60920	98.71890	31	Other places	Lapangan Serbaguna UNIMED	Klinik Atlantis, Komplek Mmtc 17-18
+3.60922	98.71524	30	Other places	Pascasarjana Universitas Negeri Medan	Jalan Williem Iskanda Pasar V Medan
+3.60923	98.74915	54	Car and motorbike	Jarot auto service	Deli Serdang
+3.60924	98.70119	26	Cafe	Kedai Kopi DEMAK	Jl. Durung No.120
+3.60924	98.70447	26	Restaurant	Warung Mami Rara	Medan
+3.60925	98.70136	19	Restaurant	Warkop Merah Putih	Jl. Durung Depan PLN No.122
+3.60926	98.70118	6	Cafe	Kedai Kopi Coklat	Jl. Durung No.120
+3.60928	98.70028	9	Hotel	RedDoorz Plus	Jl. Durung No.106
+3.60928	98.70073	36	Cafe	Lazeez Cafe	Jl. Durung No.114
+3.60928	98.70384	24	Cafe	Mami's Various Juices	Jl. Durung No.162
+3.60928	98.70438	72	Other places	Pai News	Jl. Durung No.197B
+3.60929	98.70384	47	Restaurant	Pempek Katesa	Jl. Durung No.162
+3.60930	98.70342	39	Other places	Laundry Amanah Vip	169 Jalan Durung
+3.60930	98.70555	61	Other places	CV. Mitra Jaya Mandiri	Jl. Durung No.219
+3.60932	98.70358	26	Restaurant	Bakso Mas Agus	Jl. Durung No.183
+3.60933	98.70621	34	Shop	Ken Net	Jalan Durung 154
+3.60935	98.70551	64	Other places	Tukang Apa Saja	Medan
+3.60935	98.70551	7	Cafe	Arion Coffee	Jl. Durung No.219
+3.60937	98.70300	53	Other places	Konsultan Cafe	Jalan Durung 166
+3.60937	98.70303	45	Beauty and barber	Nevi Salon Jln Durung 172	Jalan Durung 174
+3.60937	98.71157	7	Cafe	Kuphi Punya Kita	Unnamed Road
+3.60939	98.74366	21	Mosque	Masjid Al-Rasyid	Jl. Benteng Hilir
+3.60941	98.70217	69	Other places	Sahabat.rumah	Medan
+3.60941	98.70261	6	Cafe	Warung Indomie Pak HARAHAP	Jl. Durung No.163
+3.60941	98.73981	5	School	TKIT dan SDIT An Najah Deli Serdang	Gg. Sejahtera Gg. Titi Manaf No.26
+3.60944	98.70067	28	Mosque	Masjid Taqwa	Jalan Pimpinan Gg.Delima
+3.60944	98.79691	45	Beauty and barber	Syarifah Makeup	Deli Serdang
+3.60945	98.70095	53	Other places	Yayasan Anak Kebon Indonesia	Jalan Durung 151
+3.60947	98.70144	28	Other places	PLN East Medan	Jl. Durung
+3.60949	98.71200	35	Restaurant	Bung diksum	Jalan Selamat Ketaren 49
+3.60955	98.74859	5	Cafe	cafe tongseng	Jl. Kutilang Dalam No.6
+3.60956	98.70192	66	Other places	bunga mama arsy	Komplek Perumahan Raya Pondok 4
+3.60958	98.70650	13	Shop	Laba2Nusantara1 Medan	Jalan William Iskandar 9
+3.60958	98.70650	46	Health	Avia dental care	Jalan William Iskandar 9
+3.60958	98.70687	-19	Alfamart	Alfamart Williem Iskandar	Jl. Williem Iskandar 229 Hgb-12, Kel
+3.60968	98.70430	67	Beauty and barber	Maha Lashbrow and Beauty	Gg. Amal
+3.60970	98.70670	40	School	STMIK AMIK InteLCom Global Indo	Jalan Williem Iskandar 81A, Medan Tembung, Medan, Indonesia
+3.60972	98.78152	66	Other places	Denis Property	Jalan pendidikan sei rotan deli serdang
+3.60978	98.71724	31	Restaurant	Kantin Fik Unimed	Kampus Unimed Jln Willem Iskandar Medan
+3.60979	98.70203	64	Other places	Rental Mobil PT Reborn Perdana Mandiri	Jl. Durung Komp. Ray Pondok Platinum 1 No
+3.60979	98.71475	23	School	Lab. Otomotif Unimed	Deli Serdang
+3.60979	98.75392	18	School	Mode Fashion	Jalan RS Fatmawati 39 ITC Fatmawati 24
+3.60980	98.70515	4	School	SMP Pahlawan Nasional	Jalan Durung 205
+3.60981	98.70687	62	Travel	Putra barus	Jl. Williem Iskandar Jl. Pancing
+3.60984	98.71025	42	Other places	Danau Laut Tawar Takengon	Medan
+3.60985	98.70691	53	Other places	Global Media	Jl. Williem Iskandar No.229
+3.60985	98.75121	43	Other places	Perumahan Graha Bintang Mencirim	Jl. Macan, Sei Mencirim
+3.60986	98.75941	6	Mosque	Masjid Baitul Aziz	Jl. Pusaka Ps
+3.60986	98.79411	7	Shop	ALIYA Fashion	Jl. Medan - Batang Kuis Jl. Perbatasan &
+3.60987	98.72021	24	School	Sanggar Pramuka UNIMED	Deli Serdang
+3.60990	98.79018	8	School	SMK/SMA Swasta Yapim Taruna Sei Rotan	Gg. Pribadi
+3.60991	98.70710	49	Other places	9BAKO	Komplek Mmtc 8
+3.60991	98.78098	15	School	Smp Swasta Nur Ilmi	Deli Serdang
+3.60995	98.75522	46	Other places	A Bordir Scout	Jalan Teratai 13
+3.60996	98.70393	16	Cafe	Razio Cafe	Medan
+3.60997	98.71182	-16	Indomaret	Indomaret	Kenangan Baru Percut Sei Tuan
+3.60997	98.75966	37	Other places	Yayasan Baitul Aziz	Jl. Pusaka Ps
+3.61003	98.71436	47	Other places	Galeri Baginda Sirait	Galeri Seni Rupa
+3.61004	98.78067	53	Other places	Kantor Imigrasi Medan	Deli Serdang
+3.61008	98.70692	36	Shop	Horas Material Building Store	Jl. Pancing No.233
+3.61008	98.71324	55	Other places	Lab Elektro Unimed	Deli Serdang
+3.61009	98.71040	56	Other places	Mutiara Palace	Jl. Selamat Ketaren
+3.61014	98.70872	44	Shop	buanaoptic	Jalan Willem Iskandar 8
+3.61015	98.70844	23	Government office	Kantor Distarukim Provsu	Jalan William Iskandar 9
+3.61017	98.71429	47	Other places	Gedung H.Anif Universitas Negeri Medan	Pancing
+3.61024	98.70901	17	Government office	Dinas Perkebunan Sumatera Utara	Jalan Jenderal Besar Abdul Haris Nasution 6
+3.61030	98.70568	67	Other places	Terimakasih UD	Jalan Willem Iskandar 135
+3.61032	98.70176	55	Other places	Sekretariat GMKI FT UNIMED	Jl. Belat
+3.61034	98.72677	51	Other places	Jembatan Layang UNIMED	Deli Serdang
+3.61034	98.74795	1	Restaurant	Warung Yoyo	Jl. Moh. Yakub Lubis No.37
+3.61035	98.70805	61	Other places	Wisma Atlet Dispora Sumut	Jl. Williem Iskandar
+3.61036	98.70489	5	Church	Di Gereja St. Mikael	Jalan Durung 138
+3.61037	98.70192	42	Cafe	Triple Two Kopi Extraangkringan	Jl. Belat No.81
+3.61037	98.71597	33	Other places	Pengadilan Tinggi Tata Usaha Negara Medan	Jalan Peratun Medan Estate, Kec. Percut Sei Tuan, Kab. Deli
+3.61038	98.70001	71	Other places	Volt Studio | Service Elektronik | Jasa Pembuatan Website | Jasa Pembu	Jl. Belat Gg. Mulio No.11
+3.61042	98.75968	55	Other places	Sumber Mas Bengkel	Jalan Batang Kuis Gg Sumber 99
+3.61047	98.70693	65	Other places	Investasikost.premium	Jl. Raya Medan Pancing
+3.61052	98.70898	14	Government office	Kantor Dispora Sumatera Utara	Jalan PANCING Deli Serdang
+3.61055	98.70026	17	School	TK Hafnisa	Gg. Mulio No.14
+3.61055	98.79903	7	Bank	Bank Mandiri Medan Batang Kuis	Jl. Medan - Batang Kuis Dusun Enam No.49
+3.61056	98.79458	55	Other places	Griya Amanah Residence 2	Jl. Perbatasan
+3.61057	98.79916	1	Bank	Bank BRI	Jl. Medan - Batang Kuis No.55
+3.61059	98.70746	72	Other places	Youklean	Jalan Willem Iskandar 91
+3.61059	98.74763	8	Mosque	Mesjid Al-Hasaniyah	Jl. Moh. Yakub Lubis
+3.61060	98.79897	28	Shop	Optik Merah Putih	Jl. Medan - Batang Kuis Dusun Enam No.49
+3.61062	98.70121	20	Beach	Pasir Putih Parababa	Samosir
+3.61063	98.74036	5	Mosque	Masjid Nurul Hasanah	Jl. Bejo Gg. Pribadi
+3.61064	98.70246	60	Other places	Hwi_manjorang	Gang Mesjid 16
+3.61069	98.70062	54	Other places	Kost belat 69	Jl. Belat No.69
+3.61070	98.70692	9	Restaurant	Syurga kurma ID	Jl. Williem Iskandar No.235
+3.61075	98.74576	44	Other places	Komplek Griya Nafisa 4	Jl. Benteng Hilir
+3.61082	98.70190	49	Other places	PKK Kelurahan Sidorejo	Jl. Suluh No.84
+3.61082	98.70672	29	Restaurant	Sei Buluh	Sei Buluh
+3.61082	98.70695	-1	Indomaret	Indomaret Pancing	Jalan Suluh
+3.61082	98.74978	31	Shop	Nova Cessa	Jl. Kenari Raya II No.5
+3.61084	98.70547	68	Other places	Aliansi Solidaritas Driver Medan	Jalan Suluh 28
+3.61087	98.70658	17	Mosque	Masjid Al Ihsan	JL. Suluh, No. 148, Sidorejo, Medan Tembung
+3.61087	98.71484	38	Other places	Growth Centre Kopertis Wilayah I	Jl. Peratun No.1
+3.61088	98.70405	31	Other places	Panti asuhan	Jalan Suluh 48
+3.61088	98.70557	14	Restaurant	Rumah Rasa 21	Jalan Suluh 26
+3.61089	98.70152	6	School	SMA Swasta Utama	Jl. Suluh No.80 A
+3.61090	98.72856	29	Hospital	Puskesmas Kenangan	Jalan Tiung Raya
+3.61091	98.71178	29	School	Gifty Education Centre	Medan
+3.61091	98.75245	25	School	Yayasan Pendidikan RA Darun Najwa	Jl. Puskesmas
+3.61094	98.70428	49	Other places	Madrasah Al-Ihsan	Jl. Suluh No.110 A
+3.61096	98.70694	48	Other places	English Department UINSU	Jalan Williem Iskandar Pasar V Kenangan Baru, Medan Estate
+3.61096	98.70694	72	Other places	Sumut Local Guides	Medan
+3.61098	98.70667	31	Other places	Fazza Com	Jl. Suluh No.165
+3.61099	98.71427	9	School	Madrasah Tsanawiyah Negeri 2	Jalan Peratun 3
+3.61101	98.70271	57	Other places	Percetakan Diatei Tupa Grafika	Jl. Suluh No.94 B
+3.61101	98.70854	28	Restaurant	Kantin Disporasu	Jalan Williem Iskandar
+3.61103	98.70189	17	Government office	Kantor Lurah Sidorejo	Jl. Suluh No.84
+3.61103	98.70585	31	Other places	Balai Besar Pelatihan SDM Komunikasi dan Digital	Jalan Tombak 31
+3.61106	98.70158	14	School	SDIT Tahfizul Qur'an Medan	Jalan Suluh 80
+3.61106	98.78559	15	Mosque	Mushalla Villa Indah Pratama	Deli Serdang
+3.61107	98.74300	12	Restaurant	Kios Softlens Medan	Jl. Guru Suman
+3.61111	98.70553	26	Cafe	Coffe'e Tongki	Jalan Suluh 23
+3.61111	98.71181	14	Sport	Vizta Gym	Mutiara Palace
+3.61111	98.74380	14	School	Medan Tourism Academy	Jalan Rumah Sakit Haji 2
+3.61112	98.70078	49	Other places	OrchidGarden.RumahMedan	Jalan Suluh
+3.61118	98.75054	9	Mosque	Masjid Al-Mizan	Jl. Kenari
+3.61119	98.72430	26	Cafe	Sakapulo Coffee & Dine	Komplek, Jl. Citraland gama city 3 blok R9, kenangan, Kec. P
+3.61121	98.70211	62	Other places	Suluh Town House	Jl. Suluh
+3.61121	98.70235	1	Government office	Balai Pelaksana Penyediaan Perumahan Sumatera II	Jl. Suluh No.99
+3.61122	98.70691	29	Travel	Ambassador Tour Travel	Jl. Williem Iskandar No.245
+3.61123	98.70685	14	Car and motorbike	Dwita Yamaha Aspacindo	Jalan William Iskandar 245
+3.61123	98.70685	45	Car and motorbike	Ade Aspacino	Jalan Willem Iskandar 254
+3.61131	98.70107	63	Other places	Starwash	Jl. Suluh No.80 A
+3.61132	98.70080	53	Other places	Sma swasta utama	Jalan Suluh 80A
+3.61134	98.70695	16	Church	GKII Medan Timur Pancing	Jl. Williem Iskandar No.247
+3.61136	98.71487	27	Other places	MTs Negeri 2 Medan	Jalan Peratun 3
+3.61136	98.75488	56	Other places	Komplek Amat Tirto	Jl. Amat Tirto
+3.61139	98.74993	14	Car and motorbike	Wedoy Sparepart Scorpio 225	Jl. Kenari No.17
+3.61140	98.74910	29	Other places	Mts Manunggal	Jl. Kenari No.10
+3.61143	98.70792	51	Other places	Kantor Kormi Provinsi Sumatera Utara	Medan
+3.61146	98.75281	47	Other places	PT Mekkah Alam Semesta Travel	Jl. Kenari
+3.61150	98.70671	62	Other places	Konecranes	Jalan Williem Iskandar, Medan Mega Trade Center Blok A 33
+3.61156	98.70108	46	Restaurant	Juli catering	Gg. Keluarga No.4
+3.61164	98.71665	37	School	Himpunan Mahasiswa Jurusan Kimia Unimed	Jln Willeam Iskandar Pasar V
+3.61166	98.78191	9	School	SD Negeri Sei Rotan	Jl. Medan - Batang Kuis
+3.61169	98.72616	44	Other places	Club House Citraland Bagya City	Citraland Bagya City
+3.61171	98.70700	62	Other places	Bekas Kantor Gubernur	Jalan pancing
+3.61172	98.70611	26	Church	Gereja Advent Kebun Pisang	Jalan Willem Iskandar 8
+3.61174	98.75975	4	Hospital	Klinik Harapan Keluarga	Jl. Rel
+3.61175	98.71437	21	Hospital	Hijir Ismail	Jalan Willem Iskandar
+3.61176	98.71172	20	Hotel	Rindu Rumah	Jalan Pasar 7 12
+3.61176	98.76323	4	Restaurant	Tahan Iman Cafe dan Resto	Jalan Pusaka Pasar 85
+3.61176	98.76323	70	Other places	Sales Internet CBN Indonesia	Jl. Muchtar Basri simpang Gunung Singgamata
+3.61178	98.72626	39	Other places	CitraLand Bagya City Property	CITRALAND GAMA CITY
+3.61180	98.70542	68	Other places	Anabul Petshop	Medan
+3.61183	98.70686	14	Shop	Optik 150K	Jl. William Iskandar No. 260
+3.61188	98.72533	32	Other places	CitraLand Bagya City Medan	Citraland Bagya City
+3.61190	98.70133	6	Mosque	Mesjid ikhlasiyah	Jalan suluh
+3.61194	98.70674	3	Hotel	Cendana Homestay	Jl. Williem Iskandar No.261
+3.61195	98.71033	5	Sport	Billy Pilates Medan	Jalan Kenangan Baru 6
+3.61196	98.70676	37	Other places	Politeknik Cendana	Jl. Williem Iskandar No. 261
+3.61200	98.70547	57	Travel	Tour Guide Medan	Jalan Seser 15
+3.61201	98.70464	63	Other places	Jalan Seser no 97	Jl. Seser No.97
+3.61203	98.70167	60	Other places	Tri Al Wallpaper and Interior	Jl. Seser No.Kel no.66
+3.61203	98.70576	69	Other places	Rental mobil Medan	Jalan Seser 11
+3.61203	98.79951	-11	Gas station	SPBU Pertamina 14.203.1103	Jl. Medan - Batang Kuis
+3.61211	98.70040	41	Restaurant	Nabila Dimsum Frozen Food	Jl. Seser
+3.61212	98.70441	68	Other places	Sahland Kontraktor	Jalan Seser 30
+3.61212	98.74826	67	Other places	Dapoer Lyra	Komplek Bandar Kenari Indah Jl. Moh. Yakub Lubis No.Blok A1
+3.61213	98.70062	26	Restaurant	Durian TOP Medan	Jl Seser Komplek Villa Mulia Sejahtera Medan
+3.61214	98.71085	28	Mosque	Mesjid Distarukim/Disporasu	Jl. Williem Iskandar
+3.61217	98.70676	27	Shop	UD Larisma Karpet	Jalan Willem Iskandar 249
+3.61221	98.71598	7	Hospital	Poli THT RS Haji Medan	Universitas Haji
+3.61226	98.70689	15	Restaurant	Bakso Mas Ronggo	Jl. Pancing
+3.61227	98.70198	2	School	TK Lely Medan	Jl. Tuamang Gg. Mesjid
+3.61227	98.71596	14	Health	SMK Kesehatan Haji Sumut	Jl. Rumah sakit haji medan estate
+3.61228	98.70662	14	Church	GBfN	Klinik Atlantis, Komplek Mmtc 17-18
+3.61228	98.70662	68	Other places	RUMAH KOST	JL. WILLIAM ISKANDAR/PANCING NO. 117 MEDAN
+3.61234	98.70689	71	Other places	yukitour.official	Jalan Willem Iskandar 114C
+3.61236	98.70699	46	Car and motorbike	Gita Toyota Medan	Jalan Pancing 29
+3.61236	98.70699	62	Other places	Putra Hasibuan66	Jalan Pancing 29
+3.61236	98.70699	68	Car and motorbike	PROMO Toyota MEDAN	Jalan Pancing 29
+3.61237	98.79970	2	Mosque	Masjid Jami' Ar Rasyid	Jl. Medan - Batang Kuis
+3.61239	98.75327	62	Other places	Rina Inai Art	Gg. Amal No.20
+3.61240	98.70749	58	Other places	GOR Bowling Disporasu	Jl. Williem Iskandar
+3.61245	98.74834	49	Other places	Perumahan Bandar Kenari Indah	Jl. Moh. Yakub Lubis
+3.61249	98.70768	67	Beauty and barber	Meri Salon	Jalan Williem Iskandar 136
+3.61255	98.71532	18	Sport	Aikido Medan	Jalan Rumah Sakit H 74
+3.61255	98.71532	67	Other places	Pasaraya Khupi Mutiara	Jalan Rumah Sakit H 74
+3.61259	98.70589	33	Other places	DPD SWPI Provinsi Sumatera Utara	Jl. Tuamang No.226
+3.61261	98.71327	52	Other places	Yayasan Islamic Centre Sumatera Utara	Deli Serdang
+3.61262	98.70032	16	Restaurant	Vinita Cafe	Jalan Tuamang 80
+3.61265	98.70678	27	Car and motorbike	Aseng Ketok	Jalan Tuamang 2
+3.61266	98.70694	3	Cafe	reykafemedan	Jalan Tuamang 1
+3.61267	98.70700	10	Shop	Duta makmur	Jl. Williem Iskandar Jl. Pancing
+3.61268	98.73938	23	Cafe	Kopi Ari	Jalan Usman Siddik 14B
+3.61268	98.79531	4	School	Paud Nursyamsiani	Jl. Pimpinan
+3.61269	98.70109	25	School	Angsapura Blok 1	Medan
+3.61270	98.70699	5	Cafe	Warkop Mie Aceh Agam Berkah	Jl. Williem Iskandar Jl. Pancing
+3.61270	98.75191	43	Other places	Perumahan Griya Selasih	Deli Serdang
+3.61271	98.70602	30	Hotel	Pondok Putri Tuamang Indah	Jl. Tuamang No.228
+3.61272	98.70677	3	Cafe	Sejiwa Cafe	Jl. Tuamang No.236-228
+3.61273	98.70538	54	Other places	Tuamang Elok	Jl. Tuamang No.214
+3.61273	98.71759	28	Other places	Akademi Pariwisata Negeri Medan	Jalan Rumah Sakit Haji 12
+3.61274	98.70485	34	Cafe	Warung Ibu Inun	Jl. Tuamang No.208
+3.61276	98.70374	43	Car and motorbike	188 Mobil jual beli mobil bekas	Jalan Tuamang 46
+3.61279	98.71467	26	Hospital	Recovery Room RS.Haji	Jalan Williem Iskandar
+3.61283	98.71754	15	School	AKPAR '05	Jalan Haji Adam Malik 12
+3.61283	98.74353	43	Other places	Law Office Khairul Anwar Hasibuan, SH,MH	Jalan Usman Siddik 91
+3.61284	98.78159	39	Other places	Kolam Renang Tirta Fun	Jl. Pendidikan I
+3.61286	98.75271	54	Other places	Yayasan Pendidikan Hidayatussalam	Jalan Puskesmas 93
+3.61286	98.79876	42	Other places	Mts. Islamiyah Ypi Batang Kuis	Jalan Ampera 30
+3.61287	98.70697	14	Cafe	Starbucks	Jalan Willem Iskandar
+3.61289	98.75273	48	Other places	YP.Hidayatussalam Percut Sei Tuan	Jalan Puskesmas 93
+3.61291	98.70052	24	Hotel	Kost LS Istana Putri	Jl. Tuamang No.76
+3.61291	98.70531	33	Cafe	Warung Farid	Jl. Tuamang
+3.61291	98.71645	13	Government office	Sekretariat Dinas Kebudayaan dan Pariwisata Provinsi Sumatera Utara	Jalan RS Haji 10
+3.61292	98.70697	31	Car and motorbike	Dealer Yamaha Medan	Jalan Willem Iskandar 327
+3.61292	98.70697	36	Other places	yamaha aspacindo medan	Jalan Willem Iskandar 327
+3.61292	98.70697	46	Car and motorbike	Flora Aspacindo	Jalan Willem Iskandar 327
+3.61292	98.70697	46	Car and motorbike	Nadiya Yamaha	Jalan Willem Iskandar 327
+3.61292	98.70697	46	Car and motorbike	Raya Aspacindo	Jalan Willem Iskandar 327
+3.61292	98.70697	67	Other places	Melati	Jalan Willem Iskandar 327
+3.61296	98.70126	56	Other places	Smartpaper Interior	Jl. Tuamang No.102
+3.61297	98.70033	25	Pharmacy	Nordstrom of Delaware	Jalan Tuamang 94
+3.61297	98.73994	25	Shop	Blazter Music Studio	Deli Serdang
+3.61297	98.74145	23	Cafe	Kopi Ari	Jalan Usman Siddik 14B
+3.61298	98.70071	47	Shop	Zio Jastip Medan - Sri Langka	Jalan Tuamang No. Ag
+3.61301	98.70534	19	Cafe	Ruang lima coffee	Jl. Tuamang No.231
+3.61301	98.70681	70	Other places	Komite Olahraga Nasional Indonesia	Jl. Ambai No.114
+3.61302	98.70707	36	Car and motorbike	wirda medan	Jl. Williem Iskandar
+3.61305	98.70698	13	Government office	Kantor Dispora Sumatera Utara	Jalan PANCING Deli Serdang
+3.61305	98.70698	17	Hospital	Icu Rs Haji Medan	William Iskandar
+3.61305	98.70698	20	School	Imm Syariah Uinsu	Kampus II UINSU, Jl. Willem Iskandar Psr V, Medan Estate
+3.61305	98.70698	25	Shop	Pupuk Organik Dyna Grow ACEH	Jalan Pancing 22
+3.61305	98.70698	27	Other places	88 Kursus Mengemudi Medan	Jalan Pancing 327
+3.61305	98.70698	30	School	Gedung Serbaguna Universitas Negeri Medan	Jalan Williem Iskandar Pasar V Medan Estate, Kec. Medan Temb
+3.61305	98.70698	32	Other places	Pioneer Ponsel	Jalan Pancing 97
+3.61305	98.70698	40	School	Forum Kajian Ilmu Syariah	Jl. Williem Iskandar Estate V
+3.61305	98.70698	53	Other places	DPD KNPI Sumatera Utara	Jalan Willem Iskandar
+3.61307	98.70079	11	Minimarket	Grafindo Media Pratama	Jl. Tuamang No.114
+3.61308	98.79520	30	Beauty and barber	Monica Salon	Unnamed Road
+3.61312	98.70065	5	Hotel	Sari House	Jl. Tuamang No.103
+3.61312	98.74043	28	Shop	Usaha Bunda	Jl. Usman Siddik No.17
+3.61313	98.70672	69	Other places	Filbert Mutual Property	Jalan William Iskandar 32J
+3.61313	98.70705	14	Restaurant	Warung Konglo	Jalan William Iskandar 53
+3.61313	98.71499	49	Other places	Laboratorium RSHM	Rumah Sakit Gleneagles, Jalan Listrik 6
+3.61316	98.70719	12	Shop	Bata	JL. PANCING KOMP. MMTC BLOK AA NO. 9 MEDAN JL.PANCING MMTC M
+3.61316	98.71503	23	School	Sekolah Tinggi Ilmu Kesehatan Rumah Sakit Haji Medan	Jalan RS Haji
+3.61317	98.73883	28	School	SD Negeri 106161 Lau Dendang	Jl. Usman Siddik No.4
+3.61317	98.75265	8	Restaurant	Anie's Bakery	Jl. Puskesmas
+3.61322	98.70010	52	Other places	Antar.In Laundry	Jl. Tuamang No.87
+3.61322	98.70093	52	Other places	Yayasan Ikhlasiyah	Jalan Tuamang
+3.61322	98.70726	36	Restaurant	Burger & ayam penyet marnesya	Jl. Williem Iskandar
+3.61323	98.70692	25	Other places	Medan Murni Foundation Funeral Hall	Jl. Pancing No.321
+3.61323	98.70692	71	Car and motorbike	Berkah Yamaha	jalan pancing
+3.61323	98.70714	39	Other places	Naga Nusantara	jln. William iskandar komp. MMTC pasar malam
+3.61323	98.73917	47	Cafe	Warkop Kita - Kita	Jl. Usman Siddik No.01
+3.61327	98.70722	7	Cafe	Angkringan pancing	Jl. Williem Iskandar No.138
+3.61329	98.70665	45	Other places	Medan Murni	Jalan Willem Iskandar 128
+3.61331	98.70753	31	Other places	Stadion Mini Pancing	Jl. Williem Iskandar No.272
+3.61333	98.70310	30	Car and motorbike	Tuamang	Jalan Tuamang 33
+3.61342	98.71656	7	Government office	balmonmedan	Deli Serdang
+3.61346	98.73994	24	Mosque	Masjid Baitul Makmur	Gg. Makmur
+3.61347	98.70706	43	Shop	buanaoptic	Jalan Willem Iskandar 8
+3.61347	98.70706	45	School	Deltaruna	Jalan Willem Iskandar 103
+3.61348	98.71600	20	School	STIKes RS. Haji Medan	Rumah Sakit Haji, Jalan
+3.61350	98.70702	72	Car and motorbike	Dian Yamaha Aspacindo	Jalan Willem Iskandar 327
+3.61351	98.70702	14	Car and motorbike	Mutia YamahaAspacindo	Jalan Willem Iskandar 327
+3.61355	98.79978	33	Other places	Kantor Hukum OK. Hendra Julianta & Rekan	Jalan H. Jalal Nomor 57 Bintang Meriah kecamatan Batang Kuis
+3.61357	98.71825	5	School	Politeknik Pariwisata Medan	Jalan Rumah Sakit Haji 2
+3.61360	98.72910	24	Shop	Roemah Zilska	Jl. Kapten Batu Sihombing
+3.61363	98.74807	45	Shop	GTC 💻 Gold Tech Center	Jl. Moh. Yakub Lubis
+3.61371	98.71812	38	Other places	Akademi Pariwisata Negeri Medan	Jalan Rumah Sakit Haji 12
+3.61375	98.70690	46	Market	Sahabat Rasa Toko	Jl. Ambai No.114
+3.61375	98.79973	29	Other places	SMP Wiraswasta	Gg. Tabah
+3.61376	98.71387	10	Government office	Kantor Baznas Provinsi Sumatera Utara	Deli Serdang
+3.61378	98.73061	29	Other places	Perpustakaan Wilmar Bisnis Indonesia	Jl. Kapten Batu Sihombing, Medan Estate, Deli Serdang
+3.61382	98.71454	4	Hospital	Poli Psikiatri RS Haji	Jalan Rumah Sakit Haji - Medan Estate
+3.61382	98.75226	32	Restaurant	Bakso Mas Sholeh	Jl. Puskesmas
+3.61383	98.71665	14	Hotel	Achmad Tahir Hotel	Jalan Rumah Sakit Haji No.12
+3.61384	98.70698	46	Other places	Almatech Medan	Jalan Ambai 1
+3.61385	98.73006	20	School	Wilmar Bisnis Indonesia Polytechnic	Laut Dendang Jl. Warakauri
+3.61387	98.71506	87	ATM	Bank BRI	Deli Serdang
+3.61390	98.70563	40	Shop	Medansecondshoes	Jalan Ambai 21
+3.61391	98.72913	57	Beauty and barber	Yunda Salon and Makeup Studio	Jl. Kapten Batu Sihombing
+3.61393	98.70483	27	Mosque	Mesjid IMTAQ STIPAP	LPP-STIPAP
+3.61394	98.74793	8	Shop	Risma Fashion	Jl. Moh. Yakub Lubis
+3.61396	98.70139	8	Cafe	Beutari Computer	Jl. Ambai No.70B
+3.61403	98.72911	39	Beauty and barber	DBoss Swalayan Laundry Medan	Jalan Jamin Ginting 841
+3.61406	98.70673	32	Car and motorbike	Trans Indo Utama PT	Jalan Williem Iskandar Sidorejo Kec. Medan Tembung
+3.61406	98.78539	47	Restaurant	한국 투자 인사이트	jalan sugeng
+3.61407	98.72906	48	Beauty and barber	Twin Beauty Care	Jl. Purnawirawan No.1
+3.61410	98.71674	5	Shop	Angkasa Perabot	Komplek Mutiara Residence, Jl. Rumah Sakit H. No.88 Blok R86
+3.61416	98.71257	25	Restaurant	kolak durian & es teler creamy durian Alif’ta	Jl. Rumah Sakit H
+3.61419	98.70847	24	Sport	Circuit Multifungsi IMI Sumut Pancing	willem Iskandar/Pancing
+3.61424	98.71734	3	Cafe	Warkop Fayonesse	Jl. Rumah Sakit Haji
+3.61424	98.76185	39	Other places	Riad Madani Islamic School	Jalan Rel 6
+3.61429	98.76087	6	School	TK Agung Persada	Dusun 8, Jl. Pendidikan
+3.61430	98.75346	6	Restaurant	Izul Durian Medan	Jl. Pendidikan
+3.61431	98.71284	32	Other places	Antropologi FIS UNIMED	Jl. willem iskandar
+3.61431	98.71487	33	Other places	CV Wiratama Perkasa Engineering	Komplek Ruko Mutiara Residence, Jl. Rumah Sakit H. No.60
+3.61432	98.70706	4	Restaurant	Fritto Chicken	Jl. Williem Iskandar No.297
+3.61433	98.71471	5	Cafe	Kopi Dinda	Jl. Rumah Sakit H
+3.61436	98.70703	26	School	SD Cinta Budaya National School	Jalan Pancing
+3.61436	98.71428	-4	Alfamart	Alfamart Jl. Rs Haji	Jalan Willem Iskandar 41
+3.61436	98.78156	6	Cafe	Waroeng Kopi Pak Sari	Jl. Pendidikan I
+3.61442	98.71487	45	Pharmacy	Apotik Aisya Farma	Jalan Rumah Sakit Haji Medan 45
+3.61443	98.71290	25	Park	Balai Taman Nasional Batang Gadis	Deli Serdang
+3.61445	98.71399	38	Car and motorbike	Fajar Bursa Motor	Jalan Williem Iskandar 133
+3.61446	98.71460	38	Car and motorbike	Moncer Autosport Medan	Jalan Willem Iskandar 7
+3.61446	98.76163	2	Restaurant	Warung Mie Sop Pak Semin	Jl. Pendidikan No.4
+3.61451	98.70182	31	Government office	Samsat Corner Plaza Medan Fair	Jalan Gatot Subroto Medan
+3.61453	98.71383	51	Other places	Perpustakaan Universitas Negeri Medan	Jalan Williem Iskandar Pasar V Medan Estate, Kec. Medan Temb
+3.61453	98.72919	20	Health	Mitra Bekam Medan	Jalan Kapten Batu Sihombing
+3.61453	98.75031	25	School	SD Negeri No 107399 B Khalipah	Jl. Pendidikan
+3.61456	98.75101	50	Other places	Yayasan Pendidikan Zia Salsabilah	Deli Serdang
+3.61457	98.70991	37	Other places	Cabdisdik Wilayah 1	Jalan Willem Iskandar 9
+3.61458	98.71027	33	School	Lpp Kampus Medan	Jl. Rumah Sakit H
+3.61459	98.71310	61	Other places	Panasonic Sentra Service	Jalan Williem Iskandar 265
+3.61460	98.70296	3	Church	GKPI Partahanan	Jl. Tombak No.66 E
+3.61460	98.71361	37	Other places	Riasarana Internusa PT	Jalan William Iskandar 231
+3.61468	98.78464	36	Shop	Sukses Ekspor	Jalan Sugeng 12
+3.61473	98.72816	44	Car and motorbike	Aldo Honda	Jalan Juang 45 12
+3.61476	98.70364	26	Other places	Balai Besar Pelatihan SDM Komunikasi dan Digital	Jalan Tombak 31
+3.61477	98.79413	30	Hotel	Perumahan Grand Mutiara Residence	Jl. Laksana Jl. Benteng
+3.61482	98.70532	35	Shop	Megacom	Jl. Tombak No.63
+3.61488	98.71176	31	Other places	Perpustakaan LPP	Jalan Willem Iskandar
+3.61500	98.72410	7	Cafe	Pondok Hijau Araika	Jl. Juang 45 No.54
+3.61508	98.70123	46	Beauty and barber	PT. Berkah Karya Family	Perumahan Angel Residence, Jl. Tombak No.37M
+3.61510	98.72626	44	Other places	Komplek Veteran Purnawirawan	Komplek Veteran Purnawirawan
+3.61515	98.70984	36	Other places	Planters Archery	Jl. Willem Iskandar/ Pancing ( Lembaga Pendidikan Perkebunan
+3.61531	98.70715	57	Other places	Pajak Sore Pancing	Jl. Williem Iskandar No.325
+3.61538	98.70531	27	Restaurant	waroengfariz	Medan
+3.61539	98.70695	44	School	RichBeembel Bimbel Medan	Jalan Tuasan 8a
+3.61539	98.70705	1	School	SMA ISLAM Plus Adzkia	Jalan Tuasan 4
+3.61548	98.70485	39	Restaurant	Bakso Sabar	JL. Tuasan, Simpang Tempuling Deli Serdang
+3.61548	98.74814	46	Shop	Dian Collection	Jl. Moh. Yakub Lubis No.220
+3.61553	98.70409	5	Shop	Almos Distro Medan	Jalan Tuasan 76
+3.61556	98.74338	71	Other places	Depot bisnis premium store	Jalan Usman Siddik 85
+3.61557	98.70363	14	Restaurant	Kue Balok Asiwa 2	Jalan Tuasan
+3.61558	98.70024	7	Shop	Namoya Galleries	Komp Tuasan Geoju No.1 c-d
+3.61558	98.70360	4	Mosque	Masjid Al-Mukhlisin	Jl. Tuasan No.134
+3.61558	98.70714	38	Shop	ZOyawedding art	Jalan Pancing 1
+3.61559	98.70406	33	Cafe	Kupie Bray	Jl. Tuasan No.148
+3.61560	98.70300	27	Government office	Atha Express Medan	Jalan Tuasan 96
+3.61560	98.70512	24	Shop	Trisat ac	Jalan Tuasan 51
+3.61560	98.70512	35	Other places	Toko Segimas ATK Stationery Medan	Jalan Tuasan 51
+3.61561	98.70354	73	Other places	Mami Laundry	Jl. Tuasan No.142 A
+3.61561	98.70438	13	Cafe	Caffe Kita Kita	jln.tuasan
+3.61562	98.70182	1	Shop	UCOK Keramik	Jl. Tuasan No.112
+3.61562	98.70393	30	Restaurant	Nasgor Hallal Pattaya	Jl. Tuasan No.141, Sidorejo Hilir, Kec. Medan Tembung, Kota
+3.61564	98.70501	53	Car and motorbike	Medan Auto Concept	Jalan Tuasan 96
+3.61564	98.70709	28	Other places	PT.Camar Jaya Perkasa	Jl. Williem Iskandar No.321
+3.61565	98.73864	42	Other places	Perguruan Silat Naga Merah Sumut	JL. DATUK KABU
+3.61566	98.70447	3	Cafe	Istana cafe	Jl. Tuasan No.106
+3.61566	98.70645	49	Car and motorbike	Bintang Makmur Servis	Jalan Tuasan
+3.61567	98.70199	5	Car and motorbike	XL-Kom Motor	Jl. Tuasan No.114A
+3.61567	98.70203	23	Church	GBKP Runggun Indra Kasih	Jl. Tuasan No.116 A
+3.61567	98.70585	5	Shop	GOPEK	Jalan Tuasan 31
+3.61568	98.70570	28	Other places	SMP Islam Al Ulum Terpadu Medan	Jalan Tuasan 35
+3.61568	98.72836	55	Other places	Sekolah Karya Bunda Mandiri	Jl. Vetpur Utama
+3.61569	98.70161	2	Clinic	Maxx Clinic Gigi	Jl. Tuasan No.108
+3.61569	98.70399	43	Beauty and barber	Wisma Pangkas Tampan	Jalan Tuasan 53
+3.61571	98.70451	53	Other places	Namoya galleries	Jalan Tuasan 69a
+3.61571	98.75662	49	Other places	Griya Angsana	Jl. Pendidikan
+3.61573	98.70095	47	Restaurant	makanantuasan	Jl. Tuasan Jl. Pasar III
+3.61573	98.70411	32	Other places	Kalimaniez Photography	Jalan Tuasan 99
+3.61573	98.70563	52	Other places	Las Vegas Sands	Los Angeles
+3.61574	98.70061	61	Beauty and barber	Salon Helm	Jl. Tuasan No.96 A
+3.61575	98.70460	16	Restaurant	Bakso Bogem	Jln.Tambak Bayan dsn.XVII saintis, Deli serdang SUMUT
+3.61576	98.70363	8	Restaurant	Rm.Putri Amanah	Jl. Tuasan
+3.61577	98.70049	6	Restaurant	XC Cafe and Resto	depan PDAM Tirtanadi, kode pos 20222, Jl. Tuasan No.98B
+3.61577	98.70334	4	School	Islamic School Middle School Ummi Fatimah	Jl. Tuasan No.87
+3.61579	98.70174	18	Restaurant	Chicken Crush Medan	Medan
+3.61579	98.70174	52	Other places	SMA Islam Plus Adzkia Dimedan , 082164042839	jl.tuasan
+3.61579	98.70174	66	Other places	Jujuu My XL home	jl tuasan
+3.61580	98.70118	25	Restaurant	Rumah Makan Ranah Minang	Jl. Tuasan No.41
+3.61580	98.75124	6	Mosque	Masjid Al Mubiin	Masjid Al Mubiin, Jalan
+3.61581	98.70315	4	Sport	Amour's Gym Jr	Jl. Tuasan
+3.61583	98.70328	41	Shop	Juragan Frozen	Jalan Tuasan 97
+3.61584	98.74815	14	Restaurant	Sederhana Pondok Lesehan Keluarga	Jl. Moh. Yakub Lubis
+3.61587	98.70166	2	Beauty and barber	Toko Intan Kosmetik	Depan maxx clinic gigi, Jl. Tuasan No.71
+3.61592	98.70361	49	Car and motorbike	Lison Services	Jalan Tuasan 150
+3.61595	98.70213	28	Hospital	Klinik Sari Ratna	Jalan Tuasan 160
+3.61595	98.70223	1	Restaurant	Eightyone Coffee and Eatery	Jl. Tuasan No.75
+3.61597	98.74819	4	Cafe	Bandar Kopi Khans Burger	Bandar Kopi Khans Burger, Jl. Moh. Yakub Lubis
+3.61598	98.70009	22	Restaurant	Nasgor Hallal Pattaya	Jalan Tuasan 141
+3.61598	98.70718	5	Government office	Sentra Bahagia Medan	Jl. Williem Iskandar No. 377 Medan
+3.61601	98.70097	13	Government office	Pdam Tirtanadi Cabang Tuasan	Jalan Tuasan 61
+3.61604	98.70706	41	Shop	Petri Pradana PT	Jl. Tuasan No.145
+3.61605	98.70171	41	Beauty and barber	Parfum	Jl. Tuasan
+3.61606	98.71541	66	Other places	Sozo Skin Medan Cemara	Jalan Mutiara Boulevard 63
+3.61609	98.72566	53	Other places	Blok D No.25 Komplek Veteran Purnawirawan	Jl. Vetpur II
+3.61610	98.70908	39	Other places	Wisma LPP Kampus Medan	Jl. Willem Iskandar
+3.61613	98.76209	53	Other places	Tembung pasar XI	Jl. Teratai gang pepaya
+3.61617	98.70713	4	Car and motorbike	PT. Aspacindo Kedaton Motor	Jl. Williem Iskandar No.327 A-D
+3.61624	98.71334	40	Other places	Komplek mutiara resident	Jalan Pancing
+3.61626	98.74814	39	Shop	Toko Seragam Alphabet	Jl. Moh. Yakub Lubis No.254
+3.61627	98.79973	30	Other places	Klinik Pratama Bunda Yona	Jl. Ampera No.18
+3.61628	98.70520	48	Restaurant	Ayam Bakar Mas Hery	Jl. Tuasan No.117
+3.61630	98.71275	9	Cafe	warkop_fayonesse	Komplek Mutiara Residence 15
+3.61630	98.71902	43	Shop	Rains.bouquetbinjaimedan	Jalan Tangga Batu Lorong 6
+3.61642	98.74012	25	Cafe	Dias Cake & Crafts	Gg. Makmur
+3.61653	98.70605	58	Other places	Gadai Bpkb Medan	Jalan Pancing 60A
+3.61657	98.75048	9	Shop	Rozi rabbitry medan	Jl. Moh. Yakub Lubis Gg. Dame
+3.61659	98.74803	16	Shop	Yuri Fashion	Gg. Moh No.261
+3.61661	98.70670	23	Cafe	Cerita kopi indonesia	Jalan Willem Iskandar 327
+3.61663	98.72718	51	Other places	Komplek Vetpur Jalan Vetpu IV	Komplek Vetpur, Jl. Vetpur IV No.B 28
+3.61666	98.72678	40	Other places	Klinik Trismalia	Komplek Veteran Desa Medan Estate Percut Sei Tuan
+3.61667	98.74818	6	Minimarket	Toko Kana Restu I	bandar Khalifah, Jl. Moh. Yakub Lubis No.44
+3.61669	98.71506	28	Restaurant	Mie Sop Simpang Meteorologi	Jl. Meteorologi (di sebelah BMKG)
+3.61670	98.71660	64	Other places	Mutiara residence C64	Jl. Mutiara 5 No.25
+3.61676	98.74042	60	Other places	B16 Perumahan Surya Berlian Indah	Jl. Suryahaji
+3.61677	98.72124	21	Cafe	Malta Social Space	Jalan Darmais I 140
+3.61681	98.74818	6	Shop	ADIPONSEL	Jl. Moh. Yakub Lubis No.50
+3.61685	98.72211	34	Other places	Chandra Rental Mobil Medan	Jl. Perintis III No.82, Tembung Percut Sei Tuan, Deli Serdan
+3.61686	98.72346	41	Shop	Tokoo Saritio Sianipar	Jl. Darmais 1 No. 34, Komplek Veteran Raya, Laut Dendang, Pe
+3.61697	98.70076	72	Car and motorbike	Homme’s Auto Saloon	Jl. Tangkul I No.40
+3.61701	98.70518	23	Government office	DPD Garnizun Medan	Jalan Tangkul I 13
+3.61706	98.70191	70	Other places	AR6 Studio	Jl. Tangkul I No.49a
+3.61707	98.72842	15	Church	Gereja Katolik Santo Gabriel Laud Dendang	Deli Serdang
+3.61709	98.72395	24	Government office	algaproject	Jl. Darmais III No.31, Tembung, Kec. Percut Sei Tuan
+3.61716	98.72549	42	Cafe	De Raden Coffee	Jalan Vetpur Raya 3 1
+3.61718	98.70720	3	Government office	BRSODH Bahagia	Jl. Williem Iskandar No.377
+3.61719	98.70602	9	Church	HKBP Pertahanan Church	Jl. Tuasan Gg. Rukun
+3.61721	98.70768	2	Restaurant	Wizzmie Medan Pancing	Jl. Williem Iskandar No.137
+3.61721	98.79555	45	Sport	Medan sekitar	makmur
+3.61722	98.73936	25	Church	HKBP Laut Dendang Lutheran Church	Deli Serdang
+3.61726	98.76525	14	Church	Gereja GBI Jln. Pusaka Gg Melati Tembung	Jln Pusaka Gg. Melati
+3.61728	98.72943	5	School	SD Swasta Perguruan Swakarya	Jl. Pertahanan
+3.61735	98.74077	55	Other places	Jl. Surya Haji Lau Dendang	Deli Serdang
+3.61737	98.70567	6	Restaurant	Seblak Jeletet Medan	Jl. Tuasan Gg. Rukun No.19
+3.61742	98.74382	41	Other places	Sei Tembung	Deli Serdang
+3.61749	98.72327	39	Other places	IG shope distributor acc dan perabot rumah tangga	jalan darmais 1 no 34 lautdendang
+3.61755	98.70135	37	Other places	Seblak Jeletet Medan	Jalan Dahlia 70
+3.61755	98.73923	10	Church	Gereja Katholik Santo Gabriel, Laut Dendang	Jalan
+3.61765	98.70724	20	Car and motorbike	Yamaha Service Centre	Jl. Williem Iskandar
+3.61772	98.72928	48	Shop	Warung Baim	Jl. Kapten Batu Sihombing
+3.61783	98.70184	25	Hotel	Dahlia	Jl. Dahlia No.15a
+3.61783	98.74825	1	Restaurant	Mie Ayam Bakso Juara	Jl. Pengabdian No.72
+3.61785	98.76378	46	Other places	Bador Hantaran Tembung	Jl. Rel pasar 12 tembung, JLn.Pusaka
+3.61789	98.73386	56	Other places	Jl. Surya Haji Lau Dendang	Deli Serdang
+3.61790	98.70267	65	Other places	Pia Pratama Cargo PT	Jalan Dahlia 15
+3.61799	98.73003	8	Hotel	The Village Kost Putri	Jl. Suryahaji No.100
+3.61804	98.72948	22	Mosque	Mesjid Al-Mukhlisin	Jl. Suryahaji
+3.61806	98.70747	60	Car and motorbike	Bimantara Motor	Jl. Pancing 1386
+3.61808	98.70717	32	Car and motorbike	PJ. Gintar Motor	Jl. Williem Iskandar No.3
+3.61815	98.70741	55	Car and motorbike	Bengkel Motor Sempurna Jaya	Jl. Williem Iskandar No.138
+3.61816	98.72590	15	Church	Gereja Katolik Santo Gabriel Laud Dendang	Deli Serdang
+3.61818	98.76466	18	Health	Bidan Flora	Jl. Pusaka Ps. No.12
+3.61820	98.70174	22	Church	Graha Maria Annai Velangkanni	Medan
+3.61824	98.70759	73	Car and motorbike	Sandi HSR Wheel	Jl. Williem Iskandar Jl. Cemara No.Simpang, Medan Estate, Ke
+3.61825	98.70651	53	Other places	Surya Awan	Medan
+3.61827	98.70680	53	Other places	Gps Medan | Gps Tracker Medan	Jl. Kemenangan No. 123, Kel : Sidorejo Hilir, Kec : Medan Te
+3.61831	98.70699	68	Other places	Maintenance Water heater	Jalan Kemenangan 145
+3.61842	98.70753	35	Shop	Duta Sumatera Lestari	Jalan Pancing Kompl MMTC A-18
+3.61846	98.70760	24	Car and motorbike	Cakrawala Mega Racing	Jalan Pancing 138
+3.61852	98.70400	23	Mosque	Musholla Nurul Iman	Jl. Kemenangan
+3.61852	98.70760	30	Car and motorbike	Cakrawala Mega Motor Sport	Jl. Williem Iskandar No.138 A
+3.61852	98.73938	15	Hotel	Perumahan Ray PondoK PLaTinum 2	Deli Serdang
+3.61852	98.79925	6	Mosque	Masjid Ar-Rahman	Jl. Ampera
+3.61856	98.70469	44	Other places	Kedai Mayan Medan	Jalan Kemenangan 23
+3.61862	98.71922	41	Shop	Store Enjelitaa Kids	Jalan Meteorologi 10
+3.61865	98.70184	41	Cafe	Kembar Cafe sederhana	Medan
+3.61868	98.70216	39	Car and motorbike	Eko Matic Medan	Jl. Kemenangan No.94
+3.61871	98.70026	57	Other places	Klinik Bidan P. Br. Hutasoit	Jl. Kemenangan No.116
+3.61874	98.70725	22	Car and motorbike	Medan Motor	Jl. Williem Iskandar No.135
+3.61882	98.70751	39	Car and motorbike	Sahabat Motor	C/10 Jalan Willem Iskandar
+3.61883	98.73939	38	Other places	Komplek ray pondok platinum 2	Jl. Perhubungan
+3.61886	98.76517	7	Cafe	Warung Teras	Jalan Pusaka 15A
+3.61890	98.70722	29	Car and motorbike	Fajar Bursa Motor	Medan
+3.61894	98.73674	4	Church	GPdI Agape	Jl. Sukarela Tim
+3.61903	98.70750	7	Car and motorbike	Cemerlang Motor	Jl. Williem Iskandar No.128
+3.61906	98.70686	34	Restaurant	Snack Mamak Wawan	Jl. Williem Iskandar Jl. Pendidikan No.7B
+3.61906	98.70808	60	Other places	PT Jaya Fermex	Jalan Wiliam Iskandar No. 128 CC
+3.61909	98.70490	52	Other places	Rumah Sakit Memorial Sejahtera	Jl. Pendidikan No.47
+3.61911	98.70541	67	Other places	Platinum Garden	Jalan Pendidikan 2
+3.61911	98.76135	6	School	SMP Swasta IT Dhinukum Zholtan	Jl. Pendidikan Gg. Pemuda
+3.61911	98.76555	47	School	Yayasan Yokudo Indonesia	12 no. 66, Jl. Pusaka Ps
+3.61913	98.70492	30	Shop	Indo gallery	Jalan Pendidikan 12
+3.61918	98.70196	14	Hotel	Paranginan Residence	Jalan Pendidikan 62
+3.61918	98.70196	34	Other places	SMKS Teladan Sumut 1	Jalan Pendidikan 62
+3.61923	98.70572	2	School	Sds Josua	Jalan Pendidikan
+3.61926	98.70718	39	Other places	BRI Unit Willem Iskandar Cs_0811342428	Jl Willem Iskandar No 127 BC
+3.61929	98.70771	31	Car and motorbike	Central Motor Sport	Jl. Pancing No.128 G
+3.61930	98.70505	12	Shop	Mari Belanja	Jl. Pendidikan No.26 C
+3.61931	98.70553	28	Shop	ariperabotmedan	Jalan Pendidikan 1
+3.61931	98.70553	47	Other places	Mesjid Samudra PASAI MEDAN	Jalan Pendidikan 1
+3.61931	98.70553	54	Other places	Cuti Kat Medan	Jalan Tangguk Bongkar X 67b
+3.61932	98.70546	67	Other places	Tukang cat medan	Jalan Pendidikan 3
+3.61939	98.70033	47	Other places	Kos Kosan Muslimah	Jalan Ambai 62
+3.61939	98.70732	19	Bank	Bank BRI Unit Wilem Iskandar	Jl. Williem Iskandar No.116
+3.61940	98.70486	53	Other places	CV RR Utama Mandiri	Jalan Pendidikan 15
+3.61941	98.70729	14	Car and motorbike	Cemerlang Motor Sport	Jl. William Iskandar (Pancing) komp. 128 - I/J
+3.61943	98.70770	39	Other places	PT. Jumbo Power International	Jl. Pancing No. 128 GG
+3.61947	98.70718	42	Shop	Alya seprei store	Jalan Pancing 2
+3.61947	98.70718	42	Shop	Qahira Herbal Indonesia	Jalan Pancing 2
+3.61957	98.74590	32	Hotel	Komplek flamingo	Unnamed Road
+3.61959	98.71581	26	Government office	Komplek Aritonang	Deli Serdang
+3.61959	98.72628	8	Church	Gereja Katolik Paroki St.lusia Parlilitan	Deli Serdang
+3.61960	98.70763	8	Hotel	Widya Kost	Jl. Pancing
+3.61961	98.74864	48	Other places	Jasa Aqiqah Medan 0813 7040 2229 Care Aqiqah	care aqiqah
+3.61961	98.74969	40	Restaurant	Mie Ayam Homood	Gg. Kurnia
+3.61964	98.71863	10	Church	Gereja GPdI Meteorologi	Jln Meteorologi
+3.61964	98.74816	39	Other places	Praktek Dr Kiranjit Singh	Jl Pengabdian No 33 Bandar Setia
+3.61965	98.70744	26	School	Perpustakaan Universitas Islam Negeri Sumatera Utara - UINSU	Jalan Williem Iskandar Pasar V Medan Estate
+3.61965	98.70744	27	School	Himmah UIN Sumatera Utara	Klinik Atlantis, Komplek Mmtc 17-18
+3.61965	98.70744	43	Other places	CV. Venusia Global Medan "Mesin Digital Sablon dan Cutting"	Jalan Willem Iskandar 114
+3.61965	98.70744	50	Other places	DEMA Fakultas Ushuluddin Dan Studi Islam	Jalan William Iskandar Pasar V Medan Estate
+3.61965	98.70744	51	Other places	Kitamoto Media	Klinik Atlantis, Komplek Mmtc 17-18
+3.61965	98.76135	1	School	SMA Negeri 2 Percut Sei Tuan	Jl. Pendidikan
+3.61968	98.72308	29	Shop	Aqua Sheva	Jl. Sukarela Bar. No.84
+3.61972	98.72379	4	Church	GKPI Laut Dendang	Jl. Sukarela Bar. No.28
+3.61973	98.79671	14	Cafe	Cafe Sawah Food And Coffee Shop	Jl. Perjuangan Dusun 5, Bintang Meriah, Kec. Batang Kuis, Ka
+3.61976	98.78976	35	Other places	Sekolah Yayasan Perguruan Citra Bangsa	Jl. Perjuangan, Sei Rotan, Perbatasan (Jl.Rahayu) Samping Su
+3.61982	98.77943	3	Restaurant	Lesehan Hj. Yanti	Jl. Perjuangan
+3.61989	98.72114	52	Beauty and barber	Iing Msglow Medan	Medan
+3.61990	98.73533	50	Other places	Villa Indah Pendopo	Jl. Perhubungan
+3.61990	98.79921	60	Mosque	Masjid Taqwa	Jalan Gaharu 8
+3.61991	98.77678	5	Hotel	Nusantara Garden Hotel	Jalan Perjuangan 28
+3.61993	98.70531	22	Mosque	Yayasan Masjid Nurul Aldys	Jalan Karya Bakti 34
+3.61994	98.78590	46	Other places	SMP Negeri 8 Percut Sei Tuan	Dusun XII Desa Sei Rotan Kec. Percut Sei Tuan
+3.61997	98.74830	28	Pharmacy	Apotik Berkat Farma	Deli Serdang
+3.61999	98.77796	26	Restaurant	Kafe Sugeng	Jl. Perjuangan
+3.62000	98.74206	31	Travel	Al-Qayyuum Umroh & Wisata Islami	Jl. Perhubungan No.14A
+3.62000	98.75389	50	Other places	Jeje Pancake	Jalan Pendidikan Gang Rahayu Desa Bandar Khalipah
+3.62004	98.74509	9	Hospital	Klinik Tiara Medistra	Jalan Pendidikan 83
+3.62005	98.74065	5	Shop	Toko Mainan Anak-Anak Podomoro	Jl. Perhubungan Laut Dendang
+3.62005	98.75729	41	Other places	Pt. Green World Indonesia Stokis Medan	Jalan Pendidikan 104
+3.62005	98.75729	53	Other places	Pgt Art Production	Jalan Pendidikan 1
+3.62006	98.70723	8	Cafe	Gleg Gleg Fresh Drinks	Jl. Karya Bakti No.3
+3.62006	98.74834	11	Hospital	Klinik Trimurti Setia	Deli Serdang
+3.62008	98.70103	9	School	SMA Unggulan Al-Manar	Jalan Karya Bakti 34
+3.62010	98.73961	33	Other places	Sultan Jepara	RPP II, Jl. Perhubungan Desa No.12
+3.62012	98.70694	9	Restaurant	cv sahabat indo grub	Jalan Karya Bakti 9
+3.62012	98.73949	30	Beauty and barber	Bopak The BarberShop	Jalan Perhubungan
+3.62012	98.73977	26	Shop	toko HPL paradise purbajaya	Jalan Perhubungan 12A
+3.62012	98.76812	19	School	Rumah Tahfiz Sirojul Mukhlasin	Deli Serdang
+3.62013	98.70203	66	Other places	Panti Asuhan Cahaya Solai	Jl. Karya Bakti No.69
+3.62014	98.74162	43	Car and motorbike	Yamaha Motor Sumatera Perkasa	Jalan Perhubungan 18
+3.62015	98.74622	51	Other places	Meteorologi W House	Jalan Perhubungan Bandar Setia Percut Sei Tuan Kab Deli Serd
+3.62016	98.70284	2	Restaurant	Alfazza Food and Beverages	Jalan Durung 146
+3.62016	98.71056	45	Other places	Komplek Al-Barokah Jl. Meteorologi Sampali	Jl. Meteorologi
+3.62018	98.73750	12	Shop	Toko Kacamata Haloptik | Optik Fashion Terlengkap	Laut Dendang Jl. Perhubungan No.60C
+3.62018	98.74068	5	Mosque	Masjid Al-Hijrah	Jl. Perhubungan
+3.62018	98.74870	2	Restaurant	Konawak Coffee & Eatery	Jln. Pendidikan no 244 (Simpang Bandar Setia)
+3.62019	98.70167	54	Other places	marthinus production	Jalan Rela 1
+3.62021	98.70568	44	Other places	Panti Asuhan Sempurna Cinta Kasih	Jl. Karya Bakti No.20b
+3.62021	98.74079	14	School	SDIT Al Hijrah 2	Jalan Perhubungan Laut Dendang
+3.62021	98.74927	32	Beauty and barber	Yomato Barbershop	Jl. Pendidikan Jl. Terusan
+3.62022	98.73915	43	Car and motorbike	Bengkel Rizky Auto Car	Jalan Perhubungan 12
+3.62023	98.74506	7	Restaurant	Sirin Frozen Food	Jalan Lauk Dendang
+3.62023	98.74907	30	Restaurant	Mie Aceh Nabila	Jl. Perjuangan No.10
+3.62023	98.75575	5	School	Taman Siswa Insan Mandiri	Deli Serdang
+3.62024	98.70757	15	School	College of Health Sciences Widya Husada	Jl. Pancing No.116
+3.62024	98.75185	28	School	Perguruan Nurul Fadhilah	Jl. Pelaksanaan III, Tembung, Kecamatan Percut Sei Tuan
+3.62024	98.75185	47	Restaurant	Bhineka Tunggal Ika	Jalan makam pahlawan kecamatan percut sei tuan Deli serdang
+3.62024	98.75185	73	Other places	Terapi properti Tradisional	kabupaten deli serdang, kecamatan percut sei tuan. tembung s
+3.62024	98.75233	49	Other places	Panti Asuhan Baitul Amanah Irwansyah Dakhi	Jalan Pendidikan 2
+3.62024	98.75277	64	Car and motorbike	Ono Service	Jl. Moh. Yakub Lubis
+3.62026	98.70483	30	Travel	Danau Toba	Jalan Karya Bakti 39
+3.62026	98.70483	43	Travel	LakeToba Holiday	Jalan Karya Bakti 39
+3.62026	98.70483	58	Travel	AT LakeToba Travel	jalan karyabakti 39 teladan barat medan
+3.62026	98.73540	28	Pharmacy	Apotek Matahari	Jl. Perhubungan No.6
+3.62026	98.74007	29	Other places	MTA Laut Dendang	Jalan Perhubungan 17
+3.62028	98.70747	45	Other places	SMK Swasta Widya Husada	Jl. Williem Iskandar No.116
+3.62028	98.70993	39	Other places	PT. Kamalindo Maju Lestari	Jalan Williem Iskandar
+3.62028	98.73527	-1	Alfamart	Alfamart Lau Dendang	Jl. Perhubungan No.6
+3.62030	98.75034	21	Cafe	Cafe Beuna Raseuki	Jl. Pendidikan Jl. Dusun II
+3.62031	98.73936	57	Beauty and barber	Aurel spa salon	Jl. Perhubungan No.23
+3.62031	98.74113	38	Other places	TK it bunayya 7	Jl. Perhubungan
+3.62031	98.74874	8	Restaurant	Ayam Penyet Bangzizz	Jl. Pendidikan No.244
+3.62032	98.74580	17	Shop	Gemilang Perabot	Medan
+3.62033	98.70318	69	Other places	Panti Cahaya Solai	Jalan Karya Bakti 69
+3.62033	98.70763	3	School	Akademi Kebidanan Widya Husada	Jalan Willem Iskandar 116
+3.62033	98.73578	13	Shop	Agen Ainiqua Laudendang	Jalan Perhubungan 6
+3.62033	98.74737	5	Clinic	Ketemu Dental Care	Jl. Perhubungan
+3.62035	98.74551	32	Other places	Beckh Aquarium and Pet Shop	Jl. Perhubungan No.4
+3.62035	98.74644	37	Other places	Kakkoi	Jl. Perhubungan
+3.62035	98.74942	18	School	Public Elementary School 101765	Jl. Perjuangan
+3.62036	98.74551	32	Car and motorbike	Heri Motor	Jl. Perhubungan
+3.62037	98.73282	4	Car and motorbike	Yamaha Laut Dendang	Jl. Perhubungan No.76 N
+3.62038	98.73375	14	Shop	Hamsan Kaligrafi	Jalan Perhubungan
+3.62038	98.74510	20	Restaurant	Bakso Java	Jl. Pembangunan dsn. III No.520
+3.62038	98.74834	39	Other places	Lion Parcel - Pengabdian Dusun 1	Jl. Pengabdian Dusun 1,Percut Sei Tuan, Kabupaten, Simpang B
+3.62043	98.70252	18	School	Balita Schooling	Jl. Karya Bakti No.68
+3.62043	98.74519	52	Other places	Griya Lestari Indah	Deli Serdang
+3.62044	98.73424	48	Car and motorbike	nabila yamaha	Jl. Perhubungan laut dendang No.47
+3.62048	98.73418	38	Other places	SMPIT Al Hijrah Deli Serdang	Jl.Perhubungan,Desa Laut Dendang Kec.Percut Sei Tuan
+3.62049	98.72994	11	Shop	Toko Haga Mura	Jl. Perhubungan No.73
+3.62051	98.74564	5	Shop	Bistion Ponsel	Jl. Perhubungan No.4
+3.62052	98.73214	-15	Indomaret	Indomaret	Jalan Perhubungan, Tembung
+3.62053	98.74837	30	Restaurant	Dapur Bu Ida	Jl. Pengabdian No.52
+3.62054	98.72997	36	Restaurant	Karomah Bakery and Cake Shop	Jl. Perhubungan
+3.62054	98.73476	39	Sport	Indah Kargo	Jl. Perhubungan No. 76 Laut Dendang
+3.62055	98.73265	16	Restaurant	Mie Aceh Laut Dendang	Jl. Perhubungan No.107
+3.62055	98.73275	29	Other places	Ayris Laundry	Laut Dendang Jl. Perhubungan No.101
+3.62056	98.70763	36	Restaurant	Aritopet	Jalan Pancing 112
+3.62056	98.70763	69	Other places	Bantuan Korban Penipuan Online	Jalan Pancing 129
+3.62056	98.73274	3	Sport	One R Gym	Jl. Perhubungan No.101
+3.62056	98.73286	42	Restaurant	shawarma.alarabi.id	Mie Aceh Laut Dendang Dropm Forever Bescam Ojol Percut Mobil
+3.62057	98.70735	33	Car and motorbike	Sinar Otomotive Motor	Jl. Pancing No.111A
+3.62057	98.72928	35	Restaurant	Warung Mie Aceh Bang Udin	Jl. Perhubungan
+3.62057	98.74837	36	Restaurant	Resto Ummat	Deli Serdang
+3.62058	98.73185	2	Shop	Toko Sarah fashion anugerah	Jln.Perhubungan Laut Dendang
+3.62058	98.73185	53	Other places	Sann Jaya Cell	Jl. Perhubungan Simp Beo\nlau dendang\nSANN JAYA CELL
+3.62058	98.73214	46	Other places	Restu Jaya Motor Medan	Jalan Pasar 7 114
+3.62058	98.74834	6	Restaurant	Ayam Penyet Kak Lisa	Jl. Pengabdian No.54 B
+3.62059	98.72636	29	School	SMA Swasta Bina Siswa	Jl. Perhubungan No.42
+3.62059	98.73358	47	Beauty and barber	TOP Barber Shop	Jl. Perhubungan No.38
+3.62063	98.72821	35	Other places	Jembatan Tol Metreologi Lau Dendang	Jl. Perhubungan
+3.62063	98.72944	51	Other places	Simpang Beo	simpang beo lau dendang
+3.62064	98.72805	43	Other places	Rumah Bersalin Nilawati Sari	Dusun 4 Melati 3, Jl. Perhubungan No.76
+3.62066	98.70734	46	Restaurant	UD. Tabah	Jalan Pusong Baru
+3.62066	98.70736	25	Restaurant	Seafood Nasi Uduk	Jl. Pancing No.111a
+3.62067	98.70756	13	Restaurant	Mie Aceh Barona	Jl. Pancing
+3.62068	98.70752	6	School	Addini TK Islam	Jl. Williem Iskandar Gg. Pamio Jl. Williem Iskandar No.110 F
+3.62068	98.72961	9	Restaurant	RM Sinar Padang	Jl. Perhubungan No.2
+3.62068	98.74071	38	Other places	SMPIT Al Hijrah Deli Serdang	Jl.Perhubungan,Desa Laut Dendang Kec.Percut Sei Tuan
+3.62069	98.72924	5	Cafe	Kopi Ayah	Jl. Perhubungan No.99
+3.62069	98.72926	6	Restaurant	Mie Balap Seafood	Jl. Perhubungan No.99
+3.62070	98.70751	33	Sport	PALEMBANG EXPRESS (Palex Group)	Jl. Williem Iskandar Jl. Pancing No.112
+3.62070	98.72620	8	Shop	Oval Elektronik	Jl. Perhubungan No.42
+3.62070	98.72921	3	Cafe	Kopi Takar Madina	Jl. Perhubungan, Laut Dendang
+3.62070	98.73071	7	Shop	Dewijaya Distro	Jl. Perhubungan No.18 A
+3.62071	98.70277	58	Other places	Bintang Terang Kilang Papan	Jalan Bintang Terang 98
+3.62073	98.73413	3	Cafe	Temui Cafe	Jl. Perhubungan No.4
+3.62074	98.72575	39	Sport	J&T Express	235 Jalan Perhubungan
+3.62075	98.70732	31	Other places	David keramik	Jalan Pancing 99A
+3.62078	98.73189	13	Cafe	Serasa Cafe	Jl.perhubungan Desa Laut Dendang
+3.62079	98.72705	5	Government office	BPD Desa Laut Dendang	Jalan Perhubungan
+3.62085	98.71188	63	Other places	Titik Tuju Studio	Jl. Arafah
+3.62085	98.78146	32	Car and motorbike	Mulson speed	Jl. Rahayu
+3.62087	98.72359	71	Car and motorbike	Fazrin Racing	Deli Serdang
+3.62088	98.72237	36	Other places	Jembatan Tol Metreologi Lau Dendang	Jl. Perhubungan
+3.62089	98.72896	25	Shop	Paradise purbajaya	Jl. Perhubungan No.12
+3.62089	98.74824	6	Mosque	Masjid Jami' Al Ikhlas	Jl. Pengabdian
+3.62090	98.71036	42	Other places	Kompleks Al	Kompleks Al - Barokah
+3.62093	98.72224	53	Other places	Ameera Mekkah Travel Umrah	Gang Perhubungan 48B
+3.62100	98.70567	69	Other places	Parfum	Jl. Bhayangkara No.500E
+3.62100	98.72326	29	Shop	Pajak Malam Lau Dendang	Deli Serdang
+3.62108	98.73469	9	Hotel	Krisna Hostel	Jalan Perhubungan 5
+3.62108	98.76721	2	Sport	Sani Sport Tembung Futsal	Jl. Pusaka Ps. No.12
+3.62111	98.70638	67	Other places	Yenny Susanda	Gang Keluarga 12
+3.62113	98.73607	69	Other places	perumahan dahlia indah permai	Jl. Mesjid
+3.62116	98.73869	6	Restaurant	Cemilan Mama Ikhmalhafizh	jalan perhubungan dusun VIII lau dendang
+3.62116	98.74187	49	Other places	Perguruan Al Ittihadiyah Laut Dendang	Jalan Mesjid 21
+3.62122	98.71597	39	Other places	Komplek Al-Barokah Jl. Meteorologi Sampali	Jl. Meteorologi
+3.62128	98.71481	37	Other places	Bmkg Stasiun Klimatologi Sampali	Deli Serdang
+3.62129	98.71078	51	Other places	Pondok Pesantren Ibtihaj	Jl. Arafah No.26
+3.62132	98.71578	30	Travel	Lintas Mandiri Travel	jln meteorologi raya
+3.62132	98.71578	5	Travel	Travel Medan-Baganbatu-Balam (Lintas Mandiri Travel)	Jl. Meteorologi Raya
+3.62133	98.71577	7	Shop	Toko selin	Jl. Meteorologi Raya
+3.62134	98.79868	72	Other places	Hni Dc Wana	Jl. Ampera
+3.62135	98.74832	25	School	SMKS BANDUNG 2 TI PS Tuan Deli Serdang	Jalan Pengabdian 72
+3.62137	98.74842	51	Other places	Smas Bandung Percut Sei Tuan	Jalan Pengabdian 72
+3.62138	98.72510	65	Other places	Baim Channel	Jalan Persatuan II 08
+3.62145	98.74836	47	Other places	Sekolah Perguruan Bandung	Deli Serdang
+3.62154	98.70470	28	Hotel	Perum Subsidi Pemerintah Medan Sumatera Utara Romeby Lestari	Romeby Lestari Tahap V
+3.62156	98.74862	58	Other places	Yayasan Perguruan Bandung	Jl. Pengabdian No.14
+3.62164	98.70627	69	Other places	Minivlogzahra	Gang Keluarga 5
+3.62166	98.71238	58	Other places	Marketing Office CitraLand City Sampali	Citraland City Sampali, Jl. Meteorologi Raya No.037 Blok R6
+3.62167	98.71053	68	Other places	Enjelita Clothing Store	Jalan Meteorologi Raya 20
+3.62170	98.70845	8	Mosque	Masjid Akbar Baitus Sujud	Jl. Meteorologi Raya No.9b
+3.62170	98.74860	47	Travel	Sumatera Trip	Jalan Pengabdian 87
+3.62172	98.70951	54	Beauty and barber	Salon Kecantikan Muslimah "Umma"	Jalan Meteorologi Raya
+3.62173	98.70763	27	Shop	Toko jam sumber rezeky	Jalan Pancing
+3.62173	98.70764	39	Restaurant	RM. Berkah Jaya	Jalan Ciputat Raya
+3.62175	98.70758	10	School	Pusat Karir Perkebunan Stipap	Jalan Willem Iskandar Medan
+3.62175	98.70758	6	School	Perpustakaan Institut Teknologi Sawit Indonesia	Jalan Willem Iskandar Medan
+3.62176	98.70757	8	Shop	Amnai Polem Aquarium (Since 2011)	Jl. Pancing
+3.62176	98.73223	28	Restaurant	Grosir Dodol Medan	Jl. H.M. Sariman No.80a Gg. Jatian, Dusun kamboja, Desa Laut
+3.62180	98.70863	30	Other places	Easy Digital	Jl. Meteorologi Raya No.14
+3.62181	98.74633	10	Cafe	Warunk DPR	Jl. Pembinaan Hilir Bandar Setia No.48
+3.62182	98.70664	52	Travel	Kurindu Baitullah	Medan
+3.62187	98.70859	48	Shop	Grosir Sepatu Nadatee	Jalan Bunga Kenanga 9b
+3.62190	98.70856	10	Restaurant	Donat Kentang Filling	Jl. Meteorologi Raya No.9
+3.62192	98.70635	7	Minimarket	Nadeak Grocery Store	Jl. Bhayangkara No.512
+3.62192	98.79864	30	School	SDN 101865	Jl. Ampera
+3.62193	98.70816	57	Beauty and barber	Rumah Cantik Vick's	Jl. Meteorologi Raya No.4
+3.62193	98.70858	15	Restaurant	Jeumpa Baru Mie Aceh Meteorologi	jln. Meteorologi Raya
+3.62193	98.70858	31	Other places	Metro Laundry Medan	Jalan Meteorologi Raya
+3.62193	98.70858	46	Other places	JEWEL Garden MEDAN	JPC8+HH3, Jl. Meteorologi Raya, Indra Kasih, Kec. Percut Sei
+3.62194	98.70432	1	School	Tritech Vocational High School of Informatics	Jl. Bhayangkara No.484
+3.62194	98.70542	30	Car and motorbike	Pangeran auto service	Jl. Bhayangkara No.492 A
+3.62194	98.70789	59	Other places	Meteor Aquarium	Jl. Meteorologi Raya No.3
+3.62194	98.70879	8	Restaurant	Warung Ayu	Jl. Meteorologi Raya No.11D
+3.62195	98.70885	5	Restaurant	Ayam Bakar LDR DOWER	Jl. Meteorologi Raya No.13E
+3.62196	98.70583	32	Restaurant	Ayam Penyet Harmoni	Jl. Bhayangkara No.500 A
+3.62197	98.70936	59	Other places	Boutique Enjelita Store	Jalan Meteorologi Raya 17
+3.62197	98.70936	6	Shop	Karsindo Furniture	Jalan Meteorologi Raya 17
+3.62197	98.70936	66	Other places	Jelita Shopping Medan	Jalan Meteorologi Raya 17
+3.62198	98.70258	30	School	Upt Sdn 064977	Jalan Bhayangkara 303
+3.62198	98.70424	32	Mosque	Mushalla Al-Iman	Jalan Bhayangkara, Indonesia
+3.62198	98.70844	14	Restaurant	Kedai Kue Kak Ita	Jalan Meteorologi Raya 1
+3.62199	98.70876	5	Restaurant	Warung Ayam Bakar Kak Ita	Jl. Meteorologi Raya No.11d
+3.62200	98.70712	7	Restaurant	Rm. Minang Prima	Jl. Bhayangkara No.457
+3.62201	98.70547	17	Cafe	Pereka Coffee	Jl. Bhayangkara No.494
+3.62202	98.70485	67	Other places	jayabersama	Jalan Bhayangkara 480
+3.62202	98.70933	47	Other places	Kolonel H.D. Matondang	Jl. Meteorologi Raya No.17
+3.62203	98.70667	8	Restaurant	Green Bakery and Cake Shop	Jl. Bhayangkara
+3.62203	98.70744	29	Restaurant	Warung Nasi Goreng Bang Mansyur	Jl.Bhayangkara
+3.62204	98.70500	30	Other places	Alex Ponsel	Jl. Bhayangkara No.419
+3.62204	98.70669	8	Restaurant	Warung Nanda	Jl. Bhayangkara No.447-457
+3.62204	98.70707	20	Shop	Crown parfumerie bayangkara	Jalan Bhayangkara 433
+3.62205	98.70303	27	Other places	AC Rajawali Samudra	Jl. Bhayangkara No.448
+3.62205	98.70699	6	Restaurant	RM. Sidi Sakato	Jl. Bhayangkara No.453A
+3.62206	98.70688	66	Other places	Klinik Hewan Wiratama Animal Health	Jl. Bhayangkara No.499
+3.62210	98.70250	39	Other places	Mc Furniture	Jalan Bhayangkara 99
+3.62211	98.70224	26	Travel	PT. Linjaya Tours & Travel	Jl. Bhayangkara No.432b
+3.62212	98.70250	30	Shop	Smc Furniture	Jl. Bhayangkara No.440
+3.62213	98.70157	70	Other places	koharu coffe	Jalan Bhayangkara 4
+3.62213	98.70302	23	Clinic	iCare Medan	Jl. Bhayangkara No.448 B/C
+3.62214	98.70587	38	Health	Klinik Amal Kita	Jalan Bhayangkara 50
+3.62216	98.70217	52	Health	Komplek The Prime	Jl. Bhayangkara No.432
+3.62216	98.70276	39	Beauty and barber	Rumah Cantik Vick's	Jl. Bhayangkara
+3.62216	98.70758	34	Other places	Samudra Jaya Printing	Jl. Williem Iskandar No.88
+3.62217	98.70163	22	Shop	Mattas Gallery	Jalan Bhayangkara 424
+3.62217	98.70217	33	Car and motorbike	Bengkel Sehat Motor	Komplek the prime, no R8, Jl. Bhayangkara No.432
+3.62217	98.70236	31	School	SMK Tritech Informatika COMMUNITY	Jalan Bhayangkara 522
+3.62217	98.70476	14	School	Sekolah Pelangi Medan	Jalan Bhayangkara 417
+3.62218	98.70420	31	Restaurant	Bakso mas david	Jl. Bhayangkara
+3.62218	98.70558	11	Shop	Junita Ponsel Bhayangkara	Jalan Bhayangkara 384
+3.62218	98.70559	33	Other places	Pembangunan Mesjid Al Iman	Jalan Bhayangkara 411
+3.62218	98.70560	55	Other places	Jln bhayangkara	jln bhayangkara
+3.62219	98.70547	70	Other places	Santo Rafael Medan Timur	Jalan Bhayangkara 384
+3.62219	98.74837	31	Cafe	Tuan Two One Barbershop and Coffee	Deli Serdang
+3.62219	98.74837	32	Cafe	Tuan Barbershop and Coffee	Deli Serdang
+3.62220	98.70168	53	Other places	Gemilang aluminium	jln bayangkara
+3.62221	98.70421	57	Other places	Bhayangkara	Jl. Bhayangkara No.99
+3.62222	98.70556	39	Beauty and barber	Mr. Chan Barbershop	Jalan Bhayangkara 429
+3.62222	98.74834	38	Hotel	Jalan pengabdian Gg nazib desa bandar setia	Gg nazib desa' bandar setia, Jl. Pengabdian
+3.62223	98.70724	7	School	Prodi PTIK Unimed	Jalan Willem Iskandar Pasar V
+3.62224	98.70558	37	Shop	Family Elektrik	Jl. Bhayangkara No.429B
+3.62224	98.76948	43	Health	RSU Haji Medan	Jalan Rumah Sakit Haji 55R
+3.62226	98.70021	35	Shop	Azkee Project Studio (KONVEKSI BORDIR MEDAN)	Jl. Bhayangkara No.410A
+3.62226	98.70464	30	Shop	Rayha Second Brand	Jl. Bhayangkara No.413
+3.62228	98.70481	4	School	TK dan SD Pelangi	Jl. Bhayangkara No.417
+3.62230	98.70260	10	Shop	Cosmetik Beauty girls	Jl. Bhayangkara No.379
+3.62230	98.70261	8	Restaurant	Rumah Makan Minang Asri	Jl. Bhayangkara No.379
+3.62234	98.70871	4	School	SDIT Ummi Aida	Jalan Meteorologi Raya 8
+3.62235	98.70185	28	Other places	Allianz Jati Junction	Jalan Jati 9
+3.62235	98.70462	12	Government office	Kantor Lurah Indra Kasih	Jl. Bhayangkara No.415
+3.62236	98.70751	22	Car and motorbike	Toyota Medan Pancing	Jalan William Iskandar 68A
+3.62237	98.74837	14	Restaurant	Lontong Nagih 3	Jalan Pengabdian No.389D
+3.62239	98.70695	14	Cafe	Jamila By Dokter Intan Pratiwi	Jalan Willem Iskandar 91
+3.62239	98.70695	44	Restaurant	JChicken	Jalan Willem Iskandar 57
+3.62239	98.70695	54	Other places	Unihealth Medan	Jalan Willem Iskandar 91
+3.62241	98.70089	31	Car and motorbike	Veloce	Jl. Bhayangkara No.361
+3.62241	98.70093	25	Car and motorbike	Bosanotov CBU Sportcars Workshop	Jl. Bhayangkara No.361C / 355
+3.62242	98.70231	7	Cafe	KOPI WM	Jl. Bhayangkara No.375
+3.62242	98.70232	33	Car and motorbike	Metro Service	Jl. Bhayangkara No.375
+3.62242	98.70750	25	Government office	Dispora Sumut	Jl. Williem Iskandar, Medan
+3.62242	98.70750	27	Health	rumah sehat as-syifa holistik	Jalan Cemara 3
+3.62242	98.70750	32	Other places	Smp negeri 35	Jalan Pancing 3
+3.62243	98.70165	28	Restaurant	Waroeng Cabe Ijo	Jalan Bhayangkara 369
+3.62243	98.70165	51	Other places	Kelurahan Indra Kasih	Jalan Bhayangkara
+3.62244	98.70148	25	Car and motorbike	Wahyu Mobil	Jalan Bhayangkara 367
+3.62245	98.70200	9	Cafe	Bundo Kanduang. RM	Jalan Bhayangkara 144
+3.62247	98.70057	44	Other places	Krakatau Point	Jl. Bhayangkara
+3.62247	98.70162	64	Beauty and barber	Rumah Cantik Vicks Boutique	Jalan Bhayangkara
+3.62250	98.70031	30	School	TK Pelangi	Jalan Bhayangkara 417
+3.62250	98.70364	31	Other places	Lysaght Point	Jalan Bhayangkara 393
+3.62250	98.70722	68	Other places	Harapan Kita. CV	Jalan Williem Iskandar 17
+3.62252	98.70794	12	Restaurant	Risol Special Nenek	Jl. Pancing No.76 - A
+3.62255	98.76443	22	Sport	Kolam Pemancingan Al Capone	Jl. Perjuangan/Rahayu Pasar.12
+3.62259	98.70718	32	Car and motorbike	Info Toyota Sumut	Jalan Willem Iskandar 36
+3.62259	98.75401	55	Other places	Sekretariat BPRPI Kampong Bandar Setia	Jl. Afnawi Noeh No. 1A
+3.62261	98.70928	25	Shop	Perabot Murah Medan	Jalan Metrologi 13
+3.62262	98.79996	32	Mosque	Mesjid Al-Hadi	Jl. Al-Hadi
+3.62265	98.70878	6	Mosque	Masjid An Nur	Jl. Meteorologi I No.11
+3.62266	98.74463	41	Restaurant	Stokis HNI HPAI Bandar Setia	Gg. Sejahtera No.580
+3.62268	98.74412	18	Restaurant	Rumah Makan Cahaya Putri	Jln. Bagan Percut, Kec. Percut Sei Tuan, Kabupaten Deli Serd
+3.62271	98.70743	28	Cafe	Burger Supply	Jalan Pancing 76
+3.62273	98.72858	23	Mosque	Masjid Al-Hidayah	Deli Serdang
+3.62274	98.70383	51	Other places	Tukang AC Medan Tembung	Jl. Bhayangkara Gg. Rahmat No.64
+3.62274	98.70763	16	School	sekolah	Jl. Williem Iskandar
+3.62275	98.70802	54	Other places	Sir Trafford	Jalan Pancing 72
+3.62277	98.70712	34	Cafe	Rumah Makan Kapau Jaya	Medan, Jalan Williem Iskandar, Indonesia
+3.62279	98.70155	38	Other places	Conwood Medan	Medan
+3.62281	98.70748	47	Shop	Mustika Perabot	Jl. Willem Iskandar No.77ABCD
+3.62287	98.76869	6	Mosque	Mushollah AMALIYAH	Psr, Jl. Pusaka Ps. No.13
+3.62289	98.70650	9	Restaurant	KETRINGAN Atok&Mie BALAP	Gg. Mesjid
+3.62290	98.70138	66	Other places	Madrasah Ibtidaiyah Bina Keluarga	Gang Setia Jadi 28
+3.62295	98.72964	57	Other places	Yayasan Pendidikan Amir Hamzah	Deli Serdang
+3.62304	98.74667	19	Government office	Perumahan Bandar Setia Asri	Deli Serdang
+3.62308	98.70773	28	Other places	PT. Erga Buana Kencana	Jalan Williem Iskandar No 68 A, Indra Kash, Medan Tembung Me
+3.62311	98.75154	57	Other places	Nusa Selaras Indonesia PT	B & G Tower - J. W. Marriot Medan Lt. 5 Suite 509-510
+3.62325	98.70215	63	Other places	Bhayangkara Nodigon	Jl. Bhayangkara I
+3.62325	98.74996	5	School	Sd It Insan Madani	Jl. Terusan Dusun II
+3.62326	98.70449	23	School	Smk Negeri 3 Medan	Jalan Baru 12
+3.62326	98.75156	39	Other places	PT. Nusa Selaras Indonesia (Nuskin)	B & G Tower - J. W. Marriot Medan Lt. 5 Suite 509 - 510
+3.62333	98.70004	32	Other places	GPSDI Maranatha Medan	Jln.Bhayangkara gang sosial
+3.62333	98.70171	71	Other places	Dr.ssa Rossella Fiorini	Italy
+3.62333	98.70733	14	Restaurant	Bebek Goreng H. Slamet	Pancing
+3.62337	98.78162	30	Minimarket	Kilang Padi Pak Iyul	Jl. Pendidikan I
+3.62342	98.70738	14	Restaurant	Waroeng Steak	Pancing
+3.62349	98.70212	37	Travel	Anda Sumatra Tour and Travel	Jl. Bhayangkara I No 44, LK VI No.Kel
+3.62356	98.72118	63	Other places	Panti Asuhan Sobat Peduli	Jalan Pwi 11
+3.62357	98.70789	43	Cafe	Cold 'N Brew - Medan Pancing	Jl. Williem Iskandar No.58A
+3.62362	98.70748	48	Restaurant	Monunitas ESCO Medan Ayam Kriuk	Gedung Serba Guna Sumut, Jl. Pancing
+3.62365	98.73712	29	Government office	Tpu Kuburan Desa Laut Dendang	Jl. Jatian
+3.62370	98.70770	28	Shop	Cemara Agromart | Medan	Jalan Pancing
+3.62374	98.74635	4	Mosque	Masjid Al Hadi	Jl. Pembinaan Hilir Bandar Setia No.461
+3.62378	98.74868	60	Other places	711 Ponsel	Jl. Pengabdian No.109
+3.62379	98.73917	47	Other places	UD Hasil Tani Medan	Jl. Jatian Gg. Kuini No.01
+3.62379	98.74737	42	Beauty and barber	Abaya Parfum Store	Jl. Pengabdian komplek graha pengabdian No.18
+3.62382	98.70776	14	Restaurant	CCM Multifinance Medan	Jalan Pancing 58
+3.62386	98.70322	68	Other places	ZAB	Gang Amal 20
+3.62389	98.70655	0	School	MTs Al-Jihad	Gg. Mesjid No.33
+3.62392	98.70242	44	Travel	Rental Mobil Medan	Jalan Bhayangkara I 34
+3.62392	98.70782	47	Shop	Satria Gunung Mas	KOMPLEK IMPERIAL COURT, Jl. Pancing No.8H
+3.62397	98.70341	43	Hotel	Kost Hijo	Gang Amal 5
+3.62398	98.74532	12	Restaurant	Ternama kuliner	Jln pembangunan Gang Amal dusun 3 desa bandar setia No.2
+3.62399	98.74842	38	Other places	Graha Pengabdian	Jl. Pengabdian No.7
+3.62407	98.74495	50	Other places	Perumahan Arafah Syariah I	Jl. Pembangunan
+3.62408	98.70778	40	Other places	Komplek Imperial Court	KOMPLEK IMPERIAL COURT, Jl. Pancing No.24
+3.62410	98.76848	27	Mosque	Mushola Al-Ikhlas	Jl Medan Batang Kuis Pasar X Tembung
+3.62414	98.70064	67	Other places	Aimi'S Home Cafe Matcha Ube Dan Kopi	Jalan Komplek I 2
+3.62419	98.70752	29	Car and motorbike	Dewindo Ban	Jl. Williem Iskandar No.57
+3.62429	98.70769	26	Restaurant	Bakso Arifin 1	Jl. Pancing No.59a
+3.62445	98.70554	48	Shop	fad laundry	Jl. Pancing III
+3.62448	98.70747	-11	Gas station	Majestyk SPBU H. Anif	Jl. Cemara
+3.62448	98.70763	51	Car and motorbike	Total Auto Service	Jl. Williem Iskandar No.53
+3.62450	98.74650	13	Shop	Gytha Servis Elektronik	Jl. Pembinaan Hilir Bandar Setia
+3.62451	98.70363	60	Other places	Bertanam	Jl. Pancing III No.57
+3.62454	98.72617	45	Other places	Panti Asuhan Kasih Nurani	Jl. Pengabdian III No.20
+3.62455	98.70914	71	Other places	Arista Ringroad Fahmi	Komplek OCBC
+3.62457	98.70613	39	Other places	pantiasuhan_faomasi_sumut	Jalan Pancing 16
+3.62457	98.70916	16	Mosque	Masjid Al-Anwar	Unnamed Road
+3.62460	98.70919	27	Restaurant	Ayam Penyet Cabe Hijau KakTari Tasbi	Jalan Komplek I 28
+3.62470	98.74673	18	Government office	Perumahan Arena Lestari 1	Deli Serdang
+3.62481	98.70755	-1	Gas station	Spbu	Medan
+3.62482	98.74018	41	Other places	Yayasan Santa Lusia	Deli Serdang
+3.62483	98.70913	30	Other places	MIS Al-Anwar	Jl. Willem Iskandar/Pancing 2 Komplek 1 Perumahan IAIN-SU
+3.62483	98.77127	38	Sport	Dojo Satria Utama	Jalan Kampung Kolam, Tembung, Indonesia
+3.62493	98.70836	34	Other places	Pengadilan Tinggi Tata Usaha Negara Medan	Jalan Peratun Medan Estate, Kec. Percut Sei Tuan, Kab. Deli
+3.62509	98.70786	13	Sport	Shoorum HONDA - AHM	Jln. William iskandar/Pancing
+3.62512	98.70798	1	Car and motorbike	PT. Sumber Jaya Motor 3	Jl. Williem Iskandar No.32
+3.62518	98.74852	7	Restaurant	Ayam Pecak Waroeng Gilang	Jl. Pengabdian No.67b
+3.62519	98.78049	26	Other places	Yayasan Islam An-Najah Centre	Jalan Medan Batang Kuis 2
+3.62522	98.74975	32	Other places	Pusat Kampung Qur'ani	Gg. Nusa
+3.62523	98.70756	62	Other places	Dedi Pasaribu	Jalan Pancing 34
+3.62524	98.70255	47	Cafe	Ayu Net	Jalan Bhayangkara
+3.62524	98.74855	22	School	Smks Bandung 1 Ps Tuan Deliserdang	Deli Serdang
+3.62529	98.70777	9	Shop	S Home Furniture	Jl. Williem Iskandar No.30
+3.62531	98.70778	39	Other places	Ulfa Rizqi Tour & Travel	Jalan Pancing II 20
+3.62532	98.70776	46	Other places	SM Audio	Jl. Williem Iskandar No.32 J
+3.62532	98.70921	41	Health	Cendekia Indonesia Training Center Medan	Jalan Komplek I 5b
+3.62536	98.70756	70	Other places	Mililand	Jalan Pancing 33
+3.62539	98.70987	34	Other places	Darul Ibtihaj Medan	Daurul Ibtihaj, Jl. Kemuning Baru, Komp. Arrahman
+3.62543	98.70824	15	Restaurant	Pizza Hut Indonesia (Official)	Jl. Pancing Medan Ruko MMTC No 23 - 26, Kec. Medan Tembung
+3.62543	98.70843	67	Other places	Law Office Andris Tarihoran, SH,MH & Partners	Jalan Pancing 26
+3.62544	98.70788	40	Other places	pantiasuhan_faomasi_sumut	Jalan Pancing 16
+3.62548	98.70920	37	Restaurant	Dapoerku	Jalan Komplek I 3
+3.62550	98.70817	13	Shop	G-Power Store	Jalan Pancing 8
+3.62551	98.70826	46	Car and motorbike	Toyotamedanfitri	Jalan Pancing 10
+3.62551	98.70826	72	Car and motorbike	Adinda Toyota Medan	Jalan Pancing 10
+3.62553	98.70781	28	Other places	Pusdikra Publishing	Jl. Williem Iskandar No 22/2 K
+3.62553	98.74399	43	Other places	Engineermotoshop	Jalan Krakatau 65
+3.62559	98.70772	2	Restaurant	Mie Ayam Jamur Hasan. S	Jalan Pancing 22
+3.62559	98.70774	9	Health	Klinik Atlantis Medan	Jalan Pancing 22
+3.62560	98.70927	38	Other places	Ali Service Paloma	Jalan Pancing 2 158
+3.62582	98.70849	40	Car and motorbike	Hydropaint Mdn	Jl. Sempurna 1 No.01 Medan Selayang, Kec Tanjung sari, Hydro
+3.62582	98.79955	3	Park	Waterpark Bima Utomo International	Jl. Ampera No.Pasar 6
+3.62587	98.70554	14	Travel	Ulfa Rizqi Tour and Travel PT	Jalan Pancing II 18
+3.62591	98.70763	11	Restaurant	Rumah Makan Tiga Saudara	Jl. Williem Iskandar No.33
+3.62591	98.70763	46	Restaurant	Rumah Makan Tiga Saudara	Jl. Williem Iskandar No.33
+3.62596	98.70786	6	Shop	Best CCTV Medan	Jl. Williem Iskandar No.14
+3.62597	98.70802	0	Car and motorbike	Toyota Auto2000 Medan Pancing	Jalan Pancing 10
+3.62606	98.70493	20	Hotel	Asrama Gayo lues Medan	Jl. Pancing II No.38
+3.62607	98.70470	7	School	SMK Dharma Analitika	Jl. Pancing II No.40
+3.62608	98.70026	52	Other places	Fasade23 Architect	Sketsa Kopi, Jalan Pasar 5 Tembung 19
+3.62618	98.71137	5	Cafe	Waroeng Panjoel	Jl. Kemuning
+3.62634	98.76511	31	Restaurant	City Ice Cream Cafe	Jalan Thamrin 75
+3.62636	98.70750	1	Restaurant	Sonics Cafe & Eatery	Jl. Pancing No.29
+3.62636	98.71113	18	Shop	Baim ponsel kemuning	Jl. Kemuning
+3.62639	98.73077	43	Other places	Sdi Al Azhar Asy Syarif Sumut	Jl. Mahoni Pasar II Timur, Bandar klippa, Percut Sei Tuan, K
+3.62643	98.74446	20	School	Perguruan Nurul Fadhilah	Deli Serdang
+3.62673	98.70784	7	Car and motorbike	Harapan Jaya Motor	Jl. Williem Iskandar No.28 B
+3.62688	98.78950	39	Restaurant	Sejahtera	Jalan pasar melintang dusun V sei rotan
+3.62690	98.70805	28	Car and motorbike	Retno Toyota Medan	Jalan Willem Iskandar 36
+3.62707	98.70765	17	School	BPLP MEDAN	Jalan Pancing 45B
+3.62717	98.78162	63	Other places	Andre poles	Jl. Perbatasan
+3.62724	98.70769	12	Hotel	Hotel O Nami House	Jl. Pancing No.17, Indra Kasih, Kec. Medan Tembung, Kota Med
+3.62725	98.71093	44	Other places	Clarissa Wallpaper Interior	Jl. Kenari dusun12 sampali No.110
+3.62730	98.70686	66	Beauty and barber	Classy studio medan	Jl. Pancing I No.7
+3.62731	98.71285	32	Other places	Vera Jok Mobil	Jalan Melati I 20
+3.62733	98.73116	9	School	SD It Al-Fatih	Jln. Pelaksanaan I Dusun IV No. 185 Desa Bandar Setia Kec. P
+3.62736	98.70784	17	Sport	Sekolah Futsal Medan	Medan
+3.62736	98.70784	48	Other places	LPK Hikari SUMUT Center	Fak. Pertanian Universitas Amir Hamzah, Jl. Pancing, Jl. Wil
+3.62739	98.70380	23	Shop	Sepatu / Sneakers MEDAN .ID	Jalan Pancing I 57
+3.62739	98.70380	50	Car and motorbike	Medan Jual Beli Mobil Bekas	Jalan Pancing I 57
+3.62748	98.70784	23	Health	rumah sehat as-syifa holistik	Jalan Cemara 3
+3.62749	98.70383	39	Car and motorbike	Medan Odometer	Jl. Pancing 1 No.57
+3.62758	98.75060	47	Other places	Dojo Platinum Balai Desa Bandar Setia	Jl. Terusan
+3.62760	98.70131	14	Car and motorbike	Encar Daihatsu Palembang	Jl.angkatan 45
+3.62761	98.70578	48	Travel	Risvan Travel	Jalan Pancing I 36
+3.62761	98.75069	12	Government office	Kantor Kepala Desa Bandar Setia	Deli Serdang
+3.62768	98.71409	30	Beauty and barber	Indah Pangkas	Jl. Kesuma Jl. Irian Barat Desa Sampali
+3.62779	98.70353	26	Beauty and barber	Davinza Barbershop	Jalan Melinjo 91
+3.62780	98.71339	34	Other places	Mesin Antrian Medan	Jalan Gambir Pasar 46
+3.62785	98.70774	15	Cafe	Cafe Anja Yani	Jalan Wiliem Iskandar
+3.62793	98.72212	53	Other places	Panti Asuhan Anugerah Kasih Abadi	Deli Serdang
+3.62795	98.71397	41	Other places	Pasar Nawacita Sampali	Jl Irian Barat Sampali
+3.62799	98.70794	12	Place of worship	Maha Vihara Maitreya	Jalan Cemara Boulevard 8
+3.62799	98.70794	27	Restaurant	Gultik Djadoel	Medan
+3.62799	98.71341	17	School	Smk Pab 8 Sampali	Jl. Ps. Hitam Sampali No.69
+3.62803	98.71304	51	Other places	SMA PAB 4 Sampali	Jl. Medan - Sampali Road Gg. Ujung
+3.62804	98.70326	20	School	SD Muhammadiyah 28, MEDAN	Jalan Cemara 3
+3.62810	98.75085	26	Government office	Taman Permata Hijau	Unnamed Road
+3.62811	98.70678	26	Restaurant	WinWon Getukeju	Jalan Cemara 60
+3.62811	98.70678	52	Other places	Idek Hartodinata	Jalan Cemara 60
+3.62811	98.70678	68	Other places	Frengky Honda Medan	Jalan Cemara 60
+3.62816	98.77647	33	Hotel	Perumahan Mutiara Biru	Deli Serdang
+3.62817	98.70767	14	Cafe	Fore Coffee	Jalan Willem Iskandar No. 1
+3.62818	98.70734	45	Other places	Klinik Tara	No. 2DD, Jl. Cemara
+3.62818	98.73087	60	Other places	Pembangunan Panti Asuhan Kemah Kasih Anak Indonesia	Jl. Kesatuan No.04
+3.62823	98.74934	10	Shop	Medan Baby Store	Jl. Bersama Gg. Keluarga No.171 E
+3.62827	98.70767	45	Shop	Toko Online Kasir Android	Jalan Pancing 11
+3.62828	98.71120	11	Cafe	Cafe & Resto Outdoor Medan	Jalan Irian Barat 39B
+3.62830	98.70738	42	Other places	Supolo & Partner's Office	Deli Serdang
+3.62831	98.70741	18	Restaurant	Pang 5 Durian	Jalan Cemara 60
+3.62831	98.70741	18	Restaurant	Toke Durian	Komplek Cemara Asri, Jl. Cemara No.116-117
+3.62831	98.71193	36	School	Hmj Bimbingan Penyuluhan Islam UIN SU	Jl. William Iskandar Ps. V, Medan Estate, Kec. Percut Sei Tu
+3.62841	98.70309	13	Car and motorbike	Zulkhairi Toyota Sumut	Auto 2000 Medan Gatot Subroto
+3.62843	98.70190	39	Car and motorbike	Mobil Car Care	Jln. Cemara, No 21, Medan,Pulo Brayan Darat
+3.62843	98.70595	14	Cafe	Kopi Kenangan	SPBU Cemara Asri
+3.62844	98.70630	25	Cafe	KOF Coffee	Medan
+3.62844	98.70630	30	Car and motorbike	Promo Mitsubishi Medan	Medan
+3.62855	98.70193	30	Car and motorbike	Young Service Ac Mobil	Jalan Cemara
+3.62858	98.74582	53	Other places	Griya Lestari Indah	Deli Serdang
+3.62862	98.70405	58	Other places	Kalimantan PO	Jalan Cemara 110
+3.62865	98.70654	39	Car and motorbike	CEMARA Car Salon	Jl. Cemara No.10
+3.62874	98.70116	28	Cafe	Fortunate Coffee	Jalan Cemara
+3.62874	98.70116	45	Other places	Yayasan HAJI ANIF	Jl. Cemara Komp. Cemara Asri Sampali
+3.62875	98.70752	0	Restaurant	KFC	Jalan KOMP. CEMARA ASRI
+3.62876	98.70559	19	Cafe	Two Odd Souls	Jalan Cemara 147
+3.62876	98.70721	-9	Gas station	Indomaret SPBU Cemara	Jl. Cemara
+3.62877	98.71485	3	Mosque	Masjid Raya Istiqomah	Jl. Medan - Sampali Road No.Desa
+3.62882	98.70636	64	Other places	FedEx Ship Center	Jl Cemara Komplek Grand Cemara
+3.62882	98.70718	-13	Gas station	Spbu Cemara Asri	Jalan CEMARA SIMPANG PANCING
+3.62884	98.70510	58	Car and motorbike	J1 Racing Autosport	Jl. Cemara Komplek Grand Cemara Asri.88AN-AO
+3.62884	98.70588	49	Other places	Praktek Dokter Hewan Cemara	Komplek Grand Cemara Asri, Jl. Cemara No.88 BM
+3.62886	98.70551	48	Other places	MANULIFE BSA Medan	Jl. Cemara komplek Grand Cemara Asri.88AX - 88AY
+3.62887	98.70650	9	School	SMARTSchool Medan	Komp. Grand Cemara Asri, Jl. Cemara Desa Sampali No 88CD
+3.62888	98.70385	47	Sport	Regarli Trans	Komplek Grand Cemara Asri, Jl. Cemara No.88L
+3.62888	98.70651	5	Restaurant	Kedai 3 nyonya	Komplek cemara asri
+3.62889	98.70334	3	Restaurant	Kemangi seafood	Jalan Cemara, Komplek Grand Cemara 8AM - 8
+3.62890	98.70582	59	Other places	Yayasan Perguruan Krakatau	Jalan Cemara 32-34
+3.62891	98.70428	7	Shop	Kacang Utama	Jalan Cemara No.88U
+3.62892	98.70168	32	Restaurant	RM Dapoer_Ts	Jl. Cemara No.28
+3.62893	98.70065	5	Clinic	PediaClinic	Jalan cemara No 109 Ruko Great Arcade Kompleks Cemara Asri S
+3.62893	98.70734	-11	Gas station	SPBU Pertamina	Jl. Cemara
+3.62894	98.70465	11	Shop	Putra Toys	Jl. Cemara komp Grand Cemara No.88ai
+3.62896	98.70139	8	Restaurant	Bakmi Hakka	Jl. Cemara No.130
+3.62899	98.70734	14	Gas station	SPBU 14.203.1199 H. Anif	Jl. H. Anif No.1
+3.62901	98.70323	30	Cafe	cafe emai	Deli Serdang
+3.62902	98.70319	3	Restaurant	GALA Seafood	8AE & 8AF, Komplek Grand Cemara Asri, Jl. Cemara, Kompleks R
+3.62904	98.70081	14	Restaurant	Toke Durian	Jalan Cemara No 116-117
+3.62904	98.70734	-2	Gas station	Kopi Kenangan - SPBU H. Anif Cemara Asri	SPBU H. Anif Cemara Asri, Jl. Cemara
+3.62906	98.71628	53	Other places	Agung Cold Storage - Medan	Jl. Irian Barat No. 203 Sampali, Percut Sei Tuan Deli Serdan
+3.62912	98.71603	70	Other places	Pixel Digital	Jl. Melati
+3.62913	98.70312	41	Shop	Lilis Gordyn	Jalan Cemara Boulevard Kompl Cemara Asri Bl B1/68
+3.62913	98.70671	26	Cafe	Skyline Cafe	Jalan Cemara 2
+3.62913	98.70671	62	Other places	Komunitas Pengusaha Anti Riba, Medan	Jalan Cemara 2
+3.62917	98.71608	31	Travel	Armada Mandiri	Jl. Melati
+3.62927	98.70256	44	Other places	fred.brewcoffeehouse	Deli Serdang
+3.62929	98.70688	14	Restaurant	Killiney Kopitiam	SPBU Pertamina Cemara Asri, Jalan Cemara
+3.62930	98.71598	9	Cafe	Teras Kopi	Jl. Medan - Sampali Road
+3.62932	98.70745	-11	Gas station	Indomaret SPBU H. Anif	Cemara
+3.62942	98.71598	3	Restaurant	Warung Burung Mbak Gita	Jl. Irian Barat Desa Sampali No.2
+3.62957	98.70702	39	Car and motorbike	Cemara Car Wash	Cemara Asri ( SPBU H.Anif )
+3.62985	98.77093	52	Car and motorbike	Bengkel OB Motor	Jl. Kolam Belakang
+3.62995	98.71822	57	Other places	PKBM Generasi Amanah	Sampali Percut Sei Tuan
+3.63010	98.77488	6	Shop	Toko Umi Zahra Laris	Jl. Utama 1 No.76
+3.63012	98.71113	28	Car and motorbike	Sinaga Mitsubishi	Jalan boulevard barat no 8 komplek cemara asri bundaran
+3.63019	98.70438	57	Other places	Kantor Notaris M Arif Fadilah	Komplek Cemara Asri Blok A/135
+3.63029	98.72068	4	Government office	Balai Besar POM di Medan	Jalan Willem Iskandar 7
+3.63033	98.70277	72	Car and motorbike	Adil Mandiri CV	Jalan Boulevard Kompl Cemara Asri Bl A-1/42
+3.63035	98.70181	34	Other places	Komplek Cemara Asri	Jl. Bangau No.8AD
+3.63062	98.70128	72	Other places	Hexapure Indonesia	Ruko Great Arcade no. 98, Komplek Cemara Asri
+3.63064	98.77519	13	Church	Gereja Kristen Jawa Kampung Kolam	Jl. Utama 1 No.84
+3.63082	98.70204	38	Other places	Indah jaya stell	Deli Serdang
+3.63099	98.70474	2	School	Global Art Cemara Asri	Ruko Golden Gate No. 18M
+3.63108	98.70205	25	Bank	Bank Mestika Dharma PT	Kompl Cemara Asri Bl A-1/34
+3.63124	98.70749	28	Restaurant	Masterchef Seafood Restaurant	Jalan Cemara Bouvelard Raya 8
+3.63126	98.71884	37	Other places	Negeri BADUT	Jalan Duyung
+3.63131	98.75111	28	Other places	SMP Swasta Bandung	Jalan Pengabdian Bandar setia\n
+3.63144	98.70567	61	Other places	Jesselyn Citraland Gama	Jalan Boulevard Raya 8
+3.63146	98.70733	10	Shop	La Wish	Jl. Boulevard Raya
+3.63147	98.70637	2	Cafe	Caffein Time	Jl. Boulevard Raya Komplek Cemara Asri No.88
+3.63147	98.70663	26	Shop	Wisdom Springbed	Jalan Boulevard Raya 8
+3.63148	98.70702	16	Restaurant	Warung wak dower	Jl. Boulevard Raya
+3.63150	98.70596	44	Restaurant	Nayam Mak – Chicken Rice & Nasi Lemak	Jl. Boulevard Raya No.8k
+3.63151	98.70728	4	Restaurant	Rasa Seafood	Jalan Boulevard Raya.8a-ghi
+3.63151	98.70744	14	Restaurant	Mie Rebus & Sate Kacang Lubuk Pakam	8MM Jalan Boulevard Raya
+3.63151	98.71700	29	Car and motorbike	Workshop DMC	Gg, Jalan Irian Barat 9
+3.63152	98.70745	49	Other places	Ank SMPTk mohagahili sisiwaewali	Gunung Sitoli
+3.63152	98.70747	28	Car and motorbike	Zeuspartsmoto	Jl. Letda sujono Komplek pergudangan
+3.63152	98.70747	66	Other places	C&C Flower Store	Komplek Cemara Asri
+3.63152	98.70747	9	Shop	diya buket tembung	Gg. Musholla Ar Rahman Jl. Besar Tembung,Hutan, Kec. Percut
+3.63153	98.70648	42	Other places	S2K Bar & Resto	Medan
+3.63153	98.70673	8	Restaurant	Rumah Kong Kow	Komplek Cemara Asri Jl. Boulevard Raya No.8w
+3.63153	98.70785	47	Other places	Sunny Property	Medan
+3.63155	98.70670	14	Restaurant	Rm Aroma 8	8X Jalan Boulevard Raya
+3.63157	98.70782	55	Other places	Terminal Bis Sempati Star	Jalan Asrama
+3.63158	98.70734	18	Restaurant	Shao Kao Cemara	Medan Estate Percut Sei Tuan
+3.63161	98.70631	36	Restaurant	Mie Pangsit GO-8 (Cemara Asri)	Komplek Cemara Asri, Jl. Boulevard Raya No.8-O
+3.63163	98.70736	14	Restaurant	Distributor snack dan manisan	Jalan Cemara 88
+3.63163	98.70736	60	Other places	Queen V 3	Jalan Cemara 88
+3.63163	98.70736	65	Other places	Soowan Bakes	Jalan Cemara 88
+3.63164	98.70551	31	Restaurant	Aho Top Fried Chicken	Jl. Boulevard Raya No.150
+3.63164	98.70708	34	Cafe	Kopitiam 88	Deli Serdang
+3.63164	98.70723	1	Restaurant	Zisel Gelateria	Jl Boulevard Raya No. B80 - 82, Komp. Cemara Asri
+3.63164	98.70723	14	Restaurant	Seafood MAK JUDES	Takobar Gamacity, Jalan Kenangan Baru 6
+3.63164	98.70723	67	Other places	Megasale	Komplek Cemara Asri, Jl Boulevard Raya
+3.63164	98.70744	23	Cafe	Kedai Kopi Joeragan	Komplek cemara asri jalan boulevard raya no 8P
+3.63165	98.70728	12	Restaurant	Shaokao BBQ Medan	Jalan Cemara 88
+3.63167	98.70554	26	Restaurant	Delima Kitchen	Komplek Cemara Asri, Jalan Meranti 58D
+3.63167	98.70760	17	Cafe	Juju Eatery	Jalan Boulevard Raya 88QQ
+3.63168	98.70672	4	Restaurant	Mama Sangwo Cemara Asri	Jl. Boulevard Raya
+3.63171	98.70492	30	School	CreativKids & UArt Medan	Komplek Cemara Asri, Jalan Berjaya. 8R
+3.63171	98.70592	15	Restaurant	Rasa Kita Seafood	Jl. Boulevard Raya No.88 E-F Komplek Cemara Asri
+3.63172	98.70697	57	Beauty and barber	Lisvia Skincare and Anti Aging	Y Jl. Boulevard Raya No.88X Komplek Cemara Asri
+3.63173	98.70583	4	Shop	AC Sukses Makmur	JL. Boulevard Raya, No. 88 C, Komplek Cemara Asri
+3.63178	98.70573	17	Restaurant	Zeribowl Cemara Asri	Jalan Pari Raya 88
+3.63204	98.70573	2	Restaurant	Mie Kam Pak	Kompleks Cemara Asri
+3.63211	98.70723	33	Beauty and barber	Golden Scissors Beauty and Hair Salon	Jl. Bahagia 88HH
+3.63220	98.70633	21	Restaurant	Dekko miesop	Jalan Bahagia 8
+3.63239	98.70692	14	Restaurant	Booster Dessert	Kompleks Cemara Asri , Jl. Makmur no. 8aa
+3.63240	98.70345	32	Other places	Oranges MaFiA Tuition	Komp.Cemara Asri
+3.63254	98.70636	7	School	Union Education Centre	JL. Makmur, No. 8, Komplek Cemara Asri, 20371
+3.63265	98.70668	43	Other places	Ready Go Laundry	Jalan Sugeng 12
+3.63267	98.70745	7	Travel	Go Adventure Tour and Travel	Jalan Makmur 88
+3.63274	98.71600	9	Government office	Kantor Desa Sampali	Jl Sampali
+3.63282	98.70838	59	Other places	PT. Lintas Aman Andalas	Pertokoan H Anif, Jalan H Anif No. 06, Cemara
+3.63286	98.70274	57	Other places	Vane's Music Room	Jalan Anggur 2
+3.63288	98.78101	14	School	SD Negeri No 104201 Kolam	Jl. Pendidikan
+3.63289	98.70638	6	Park	WePlay Medan	Jalan Berjaya 8R
+3.63295	98.70578	14	Restaurant	Hello Teppanyaki	Jl. Berjaya no 8 G
+3.63297	98.70837	14	Car and motorbike	Engineer Motoshop	Kompleks Bilal Sejahtera 8
+3.63301	98.70587	32	Restaurant	Joyful Veggie House	Jl. Berjaya No.8D
+3.63303	98.70713	1	Shop	Tsu Gown	Jl. Berjaya Komplek Cemara Asri No.88EE
+3.63308	98.70559	38	Other places	Our's Brew Resto & Lounge	Komp Cemara Asri Jalan Berjaya
+3.63308	98.70771	30	Beauty and barber	Head to Toe Cemara Asri	Komplek Cemara Asri, Jl. Berjaya No.88RR
+3.63310	98.70586	10	School	Concertino Music School	Komplek Cemara Asri, Jl. Berjaya
+3.63314	98.70450	58	Travel	Complex Cemara Asri	Jalan Cemara
+3.63315	98.70580	2	Restaurant	Hotpot Steamboat and Dimsum	Jl. Berjaya KOMPLEK CEMARA ASRI No.88ab
+3.63317	98.71682	31	Other places	Kota Mandiri Bekala	Deli Serdang, Sumatera Utara
+3.63318	98.70727	69	Travel	One Millionaire Travel	Jalan Boulevard, Sampali
+3.63326	98.77428	37	Government office	Komplek Perumahan Pondok 6	Deli Serdang
+3.63336	98.70775	62	Other places	JA Medicalskincare	Jalan Boulevard Timur 88RR
+3.63337	98.70782	21	School	Universal Training and Education Center	Cemara Inn, Jalan Boulevard Timur 88
+3.63338	98.70245	28	Cafe	Yirui & Shawn Cafe Bar	Cemara Asri
+3.63339	98.70371	32	Other places	Junio ​​Photo Studio	Komplek Cemara Asri, Jalan Cemara Jl. Boulevard Timur No.88
+3.63340	98.70759	23	Restaurant	Mei donuts	Jl. Boulevard Timur No.88qq
+3.63341	98.70760	50	Beauty and barber	Ocean Hair Salon by Denny	Komplek Cemara Asri, Jl. Boulevard Timur GG -HH No.88
+3.63342	98.70375	56	Other places	Idelio	Komplek Cemara Asri, Jl. Boulevard Timur No.88A
+3.63342	98.70773	6	Restaurant	Bakpao Aeng	No 88 RR, Jl. Boulevard Timur
+3.63344	98.70774	28	Place of worship	Maitreyawira Temple	Komp. Cemara Asri
+3.63346	98.70712	14	Restaurant	Ma-Bac (Madam Bacon)	Komplek Cemara Asri, Jl. Boulevard Timur CC No.88, Medan Est
+3.63346	98.70734	38	Car and motorbike	ardentdetails	Garuda Cemara, Jalan Boulevard Timur 88W
+3.63346	98.70736	55	Beauty and barber	Boulevard Salon	Jl. Cemara Boulevard Timur No.88JJ
+3.63348	98.70752	14	Restaurant	Dimsum Babura12 Cemara Asri	Jl. Cemara Jl. Boulevard Timur No.88 MM, Medan Estate, Kec
+3.63349	98.71523	30	School	SMA Negeri 1 Percut Sei Tuan	Jl. Irian Barat Desa Sampali No.37
+3.63350	98.70728	44	Other places	Ocean Spa	JL. Boulevard Timur, No. 88 GG-HH, Komplek Cemara Asri, 2037
+3.63355	98.70280	21	Restaurant	Aroi Dee	Garuda Cemara, Jalan Boulevard Timur 88W
+3.63356	98.70376	27	School	LPK MAT	Komplek Cemara Asri, Jl. Cemara Asri Boulevard Raya No.88 A
+3.63356	98.70556	33	Travel	Seindo Travel	Komp. Cemara Asri Jl. Boulevard Timur No.28 AI-AJ
+3.63357	98.70661	39	Beauty and barber	Ja Mansion	Komplek Cemara Asri, Jl boulevard Timur 88R, Kota Medan, Sum
+3.63359	98.70377	20	School	IMAT	Komplek Cemara Asri, Jl. Boulevard Timur No. 88–88A
+3.63360	98.70273	62	Other places	Happy VISTA	Apple Store Cemara Asri Gcell, Jalan Cemara 19
+3.63360	98.70312	32	Other places	Petro Wash	Jl. Boulevard Timur
+3.63360	98.70312	32	School	RACC Indonesia - Australia Migration and Education Agent	Jalan Cemara Boulevard 7
+3.63360	98.70312	36	Other places	Uncle Durian Cemara Asri	Jalan Boulevard Timur Blok BBC No. 8 GG Cemara Asri
+3.63360	98.70312	65	Other places	Catta Tea House	Jalan Cemara 8
+3.63361	98.70223	29	Restaurant	Chef Lee 31	Jalan Boulevard Timur Blok Q5 No. 88
+3.63361	98.70527	14	Restaurant	Huangpao	Komplek Cemara Asri, Jl. Boulevard Timur
+3.63365	98.70187	9	Restaurant	Sri Kandi Cemara Asri	Medan
+3.63365	98.70425	9	Restaurant	Sergai Fresh Seafood	Jl. Boulevard Timur Komplek Cemara Asri No.28H
+3.63367	98.71666	27	Sport	GoldenFitness&Spa	Suzuya Plaza Tj. Morawa No. B1-B2, Deli Serdang Telp: 0813 6
+3.63367	98.71666	29	School	STIKES Deli Husada	deli serdang
+3.63371	98.70255	4	Hotel	Cemara Asri Inn	Jalan Boulevard Timur
+3.63371	98.70347	24	Cafe	Kedai Kopi Atlantis	Komplek Perumahan Cemara Asri Jl. Boulevard Timur No.88F Blo
+3.63371	98.70426	16	Restaurant	RM Idola	Jl. Boulevard Timur
+3.63372	98.70188	2	Restaurant	Ayam Goreng Kalasan	Jalan Boulevard Timur 80-82
+3.63372	98.70360	15	Shop	SINBU wedding portraiture & bridal	Jalan Cemara 8g
+3.63378	98.70191	21	Restaurant	Warung Kopi Srikandi	Jl. Boulevard Timur No.80-82 Komplek Cemara Asri
+3.63379	98.70189	7	Restaurant	Kalasan Cemara Asri	Jl. Cemara Asri Boulevard Raya No.80-82
+3.63382	98.70160	38	Restaurant	Rainbow Mee	Jalan Boulevard Timur 70
+3.63382	98.70565	12	Minimarket	Aqua Plus	Jl. Boulevard Timur No.88 i
+3.63384	98.70677	26	Other places	Chandra Kumala School	Jl. Boulevard Timur Komplek Cemara Asri
+3.63388	98.70282	4	Shop	Iclip	Jalan Cemara Boulevard Timur Bl Q5/88
+3.63389	98.70141	27	Cafe	TROVE CAFE	Jl. Boulevard Timur No.8ab, Cemara Asri
+3.63389	98.70141	71	Other places	Sponsor Kerja Australia	Jalan Komplek I 8
+3.63389	98.70141	73	Other places	RACC Sponsor Australia	Komplek Cemara Asri, Jl. Boulevard Timur No. 8 MM, Medan, Su
+3.63390	98.70380	14	Restaurant	Ever Luck	Kompleks Cemara Asri
+3.63391	98.71532	0	School	SMP Negeri 6	Jl. Irian Barat Desa Sampali No.5
+3.63392	98.70420	4	Restaurant	Alan's Kitchen	Jl. Boulevard Timur No.8AA
+3.63392	98.70518	8	Cafe	Douce Petite Patisserie	Jl. Boulevard Timur No.8zz
+3.63392	98.70531	5	Restaurant	Satei by Sand’s	No.8AF, Jl. Boulevard Timur
+3.63393	98.70535	14	Restaurant	Mie Keriting Asiong	Boulevard Timur
+3.63393	98.71532	50	Other places	Ika grosir shope	Jalan Irian Barat 7
+3.63394	98.70108	2	Restaurant	Good Luck Restaurant	Jalan Cemara Boulevard Kompl Cemara Asri Bl C6/54-56-58
+3.63395	98.70358	30	Other places	Yayasan Pelatihan Moralitas Budi Pekerti Bangsa Indonesia	Jalan Boulevard Timur 8U
+3.63396	98.70361	12	Sport	Powerbox Cemara Asri	Cemara Inn, Jalan Boulevard Timur 88
+3.63397	98.70134	12	Restaurant	MekarSari Bakery	Jalan Cemara 5
+3.63397	98.70157	19	School	Universal Training and Education Center	Cemara Inn, Jalan Boulevard Timur 88
+3.63398	98.70345	16	Sport	Yoga Grounded Studio	Jl. Boulevard Timur.8RS, Komplek Cemara Asri
+3.63398	98.70508	7	Restaurant	Mari Mampir Vegetarian	Jl. Cemara Boulevard Utara Timur No.8YY Komplek Cemara Asri
+3.63399	98.70305	13	Cafe	Happy X Habitat	Deli Serdang
+3.63399	98.70367	22	Car and motorbike	Mitsubishi M.Alwan Medan SUMUT	Dimsum Corner Medan, Jalan Boulevard Timur 8
+3.63399	98.70367	25	Car and motorbike	Mitsubshi Medan di Pt. Sardana berlian cemara medan	Medan
+3.63399	98.70367	62	Car and motorbike	Mitsubishi medan cullen	Cemara Inn, Jalan Boulevard Timur 88
+3.63401	98.70840	0	Hotel	Miyanna Hotel	Jl. H. Anif No.28
+3.63402	98.70122	14	Restaurant	Good Luck Morning Food Stall and Restaurant	Jalan Cemara Boulevard Jalan Boulevard Timur C5 No. 52-54 56
+3.63402	98.70425	4	Shop	KomputerMedan Cemara	Komplek Cemara Asri. Jl. Boulevard Timur Blok Q5, No. 88 B-C
+3.63403	98.70156	14	Cafe	de'Coffee Bar	Cemara Boulevard Timur, No. 66-68
+3.63405	98.70827	6	Cafe	Cemara Kafe	Jl. H. Anif No.28
+3.63406	98.70267	32	Sport	Family Fitness Cemara Asri	Jl. Boulevard Timur
+3.63406	98.70305	34	Restaurant	Cemara Vegetarian	Deli Serdang
+3.63407	98.70116	5	Sport	Cherlixir Billiard	Jl. Boulevard Timur No.C5 No.54-56-58 Komplek Cemara Asri
+3.63407	98.70303	39	Other places	Happy Family Karaoke	Jalan Boulevard Timur 8
+3.63407	98.70452	39	Restaurant	Guli Guli	Jalan Cemara Asri
+3.63414	98.70089	9	Restaurant	Good Luck Seafood	Jl. Boulevard Timur No.C5 No. 50-52 Komplek Cemara Asri
+3.63416	98.70267	15	Sport	MFC Fitness	Jalan Mutiara Boulevard 63
+3.63416	98.70277	46	Cafe	Mangala The Slow Bar Cafe	Jl. Boulevard Timur No.8 B
+3.63418	98.70097	29	Cafe	Mie HOKI 88	Jl. Boulevard Timur
+3.63419	98.70330	14	Restaurant	Orizuru Ramen	Komplek cemara asri
+3.63420	98.70112	11	Restaurant	Resto Good Luck Cemara Asri	Cemara Asri
+3.63423	98.70077	42	Cafe	The Cups & Co Cemara	Komplek Mmtc 16
+3.63430	98.71712	-11	Gas station	Jinjit Kafe Nongkrong Jl Irian Barat Depan Spbu Sampali	Jinjit Kafe Nongkrong Jl Irian Barat Sampali
+3.63432	98.70525	5	Restaurant	Sands Dining	Jl. Royal 88AE, Komplek Cemara Asri
+3.63439	98.70866	23	Government office	Gerbang Tol H. Anif 2	Tol Belmera
+3.63444	98.70307	24	Restaurant	NASIKU	Komplek Cemara Asri, Jl. Royal No.88-E
+3.63448	98.71558	5	School	SD Negeri	Jl. Irian Barat Desa Sampali
+3.63451	98.70782	47	Other places	Cemara Kuta	Jl. H. Anif
+3.63455	98.75148	8	Mosque	Masjid Alikhlas Bandar Setia	Jl Terusan Bandar Setia
+3.63456	98.70036	13	Restaurant	Waroeng Idola	Jl. Boulevard Timur No.36
+3.63459	98.70099	72	Other places	Australia JobSponsor RACC	Jalan Boulevard Timur 8
+3.63459	98.71600	15	Mosque	Masjid Mathla'ul Anwar	Jl. Irian Barat Desa Sampali No.Ps. 7
+3.63465	98.70014	29	Other places	Kumon Institute of Education	Jalan Blok 10
+3.63467	98.70097	6	Restaurant	Cemara Food Court	Jl. Cemara Asri Boulevard Raya
+3.63472	98.70007	2	Restaurant	Fountain Ice Cream Cafe and Restaurant	Jl. Boulevard Timur
+3.63504	98.71630	21	Restaurant	Bakso Urat Mas Bagong	Jl. Irian Barat Desa Sampali
+3.63516	98.78242	36	Health	Klinik Bidan Fitri Wahyuni, Am. Keb	Jalan Besar Tembung 15K
+3.63528	98.72182	51	Other places	Panti Asuhan Cahaya Natanael Indonesia	Jl. jati rejo desa sampali kec.percut sei tuan, kab.Deli Ser
+3.63541	98.79822	39	Other places	Garuda Check In Counter Bandara Internasional Kuala Namu Medan Sumater	Kuala namu
+3.63543	98.70468	20	Place of worship	Cetiya Satya Dharma	Jl. Jambu No.118
+3.63546	98.70748	19	School	IPAC Inspire Performing Arts School	Cemara Inn, Jalan Boulevard Timur 88
+3.63554	98.75146	37	Cafe	Warkop Samsudin	Jl. Terusan
+3.63570	98.71600	36	Other places	Gudang TujuhEnam	Jl. Medan - Sampali Road, Sampali, Kec. Percut Sei Tuan, Kab
+3.63581	98.72402	57	Other places	Yayasan Anak Cahaya Kasih Sayang	Jl. Jati Rejo
+3.63597	98.70107	26	Park	Taman Burung Cemara Asri	Komplek Cemara Asri, Jl. Cemara Asri Boulevard Raya
+3.63607	98.70670	14	Bank	BCA	KCP Cemara Asri
+3.63613	98.70332	29	Restaurant	depotcemara88	Medan
+3.63615	98.79770	26	Other places	Klinik Pratama Batang Jambu	Jl. Perhubungan
+3.63617	98.75166	13	Hospital	Klinik Pratama Loyah	Jalan Pengabdian
+3.63656	98.70246	35	Cafe	Double 7	Cemara Inn, Jalan Boulevard Timur 88
+3.63657	98.71645	44	Other places	PT. Karya Furnindo Modern	Jl. Irian Barat Desa Sampali
+3.63659	98.72482	25	Government office	algaproject	Jl. Darmais III No.31, Tembung, Kec. Percut Sei Tuan
+3.63662	98.76237	19	Mosque	Masjid Baburrahman	Jalan Swadaya I 7
+3.63681	98.75249	29	Other places	Master Kaos Screen Printing	Jl. Swadaya I Gang Tabah No.5 Dusun 6
+3.63694	98.73691	30	Sport	Lapangan Sepak Bola Pondok Rawa	Jl. Pd. Rw
+3.63703	98.70000	14	Restaurant	Liu’s Garden Nelayan Cemara Asri	Jl. Boulevard Raya
+3.63713	98.75564	10	Sport	Knalpot Racing Free test	jl Buntu GG solatun bandar setia
+3.63720	98.70139	3	Restaurant	Teko Healthy Resto	Maha Vihara Maitreya, Jl. Cemara Boulevard Utara No. 8
+3.63729	98.70119	54	School	RACC Indonesia - Australia Migration and Education Agent	Jalan Cemara Boulevard 7
+3.63741	98.70094	2	Restaurant	Fortunate Coffee	Komplek Cemara Asri, Komplek Jl. Kiwi No.8
+3.63742	98.70045	28	Cafe	Kopi Danau	Komplek Cemara Asri, Jl. Boulevard Raya No.8
+3.63755	98.70013	16	Restaurant	Goodluck Restaurant Komplek Cemara Asri	Cemara Inn, Jalan Boulevard Timur 88
+3.63755	98.70013	6	Restaurant	Grand Ocean Restaurant	Cemara Inn, Jalan Boulevard Timur 88
+3.63770	98.75211	37	Other places	MTs Amin Darussalam	Jl. Terusan Desa Bandar Setia
+3.63774	98.75079	28	Mosque	Masjid Baitul Rahman	Deli Serdang
+3.63787	98.70071	28	Restaurant	Ice Cream HOKLAI Cemara	Jl. Cemara
+3.63794	98.77533	53	Other places	Desa kolam	Dusun X
+3.63797	98.70119	2	Place of worship	Maha Vihara Maitreya	Medan, Jl. Cemara Asri Boulevard Raya No.8
+3.63830	98.70007	31	Other places	Sekolah Maitreyawira Deli Serdang	Jalan Cemara Boulevard Utara 8
+3.63831	98.77728	41	Other places	mts al-washliyah kolam	jl utama 2 medan
+3.63833	98.70044	43	Other places	Mahakaruna Buddhist Center	Cemara Abadi
+3.63853	98.77483	19	Church	HKBP Kampung Kolam Lutheran Church	Jl. Perhubungan
+3.63869	98.76282	5	School	Tk Rahmatul Iman	Jl. Buntu
+3.63874	98.77435	72	Other places	Aneka kaca aluminium upvc	Jalan Perhubungan 4
+3.63888	98.70068	8	Place of worship	Vihara Sakyamuni Buddha - ITBC	Boulevard No.I
+3.63947	98.77898	27	Hotel	Perumahan taman permata blok B 71	Deli Serdang
+3.63967	98.77010	49	Other places	Perguruan Al Ittihadiyah Laut Dendang	Jalan Mesjid 21
+3.63967	98.79772	23	Health	PMB Novita Br. Saragih	Jl. Batang Kuis - Pantai Labu
+3.63996	98.71677	31	Shop	Modis Sofa & Spring Bed	Jalan Irian Barat 435 Desa Sampali Percut Sei Tuan
+3.64010	98.71643	-13	Gas station	Jinjit Kafe Nongkrong Jl Irian Barat Depan Spbu Sampali	Jinjit Kafe Nongkrong Jl Irian Barat Sampali
+3.64034	98.77401	15	School	RA Nabila Hafsah	Jalan Masjid, Komplek Griya Nabila 2 Desa Kolam
+3.64071	98.77718	25	Mosque	Masjid Jamik Al Hakim	Desa
+3.64086	98.77694	37	School	SDN 101773 Kolam	Deli Serdang
+3.64087	98.77882	27	Beach	Sabang	Deli Serdang
+3.64098	98.71509	28	Other places	PT Sumber Pangan Nusantara Indonesia	Jalan Irian Barat, Komplek Gudang Cemara No 88 (87-92), Samp
+3.64098	98.71599	38	Other places	PT Astajaya Nirwighnata	Jl. Medan - Sampali Road
+3.64099	98.70001	42	Other places	Wihara Mahavira Graha Medan	Jalan H.Anif Cemara Abadi
+3.64102	98.70728	15	Shop	SINBU wedding portraiture & bridal	Jalan Cemara 8g
+3.64112	98.77206	51	Other places	Perumahan Perhubungan Permai	Deli Serdang
+3.64115	98.70844	31	Sport	JNE Haji Anif	Jl. H. Anif Ruko Cemara Kuta No.88 M
+3.64119	98.70779	38	Other places	Cemara Kuta	Jalan Cemara 8uu
+3.64155	98.75136	66	Other places	Rumah Komersil	Jl. Tambak Bayan Saentis
+3.64165	98.77937	54	Other places	Perumahan Taman Permata	Deli Serdang
+3.64175	98.77977	40	Other places	Kontraktor Kubah Masjid Milari JAYA	Jalan Medan 5
+3.64176	98.74780	71	Other places	Perumahan athalla	Jl.Tambak Bayan,Sampali,,Percut Sei Tuan
+3.64177	98.77264	31	Church	GPIB Pniel Kampung Kolam	Jl. Perhubungan
+3.64182	98.70789	15	Restaurant	Distributor snack dan manisan	Jalan Cemara 88
+3.64191	98.70824	46	Other places	PT. Sumatera Ega Mekinka	Komplek Cemara Kuta, Jl. H. Anif Komplek Ruko No.88E
+3.64195	98.75855	29	Other places	Pratama welding steel	Jl. Rukun No.189
+3.64203	98.71685	27	Other places	Elite Marmer & Granit	Jl. Irian Barat Desa Sampali No.399
+3.64215	98.70742	42	Other places	Cemara Kuta ,No.8G	Jl. H. Anif No.10
+3.64231	98.76485	32	School	RA Al-Fajri	Jl. Rukun No.30
+3.64237	98.76608	26	Other places	Yayasan Pendidikan Prima Mandiri	Jl. Rukun No.38
+3.64238	98.76716	61	Other places	SDN 105289 Kolam	Jl. Rukun
+3.64240	98.70013	22	Place of worship	Vihara MKBC	Jalan Haji Anif Komplek, MKBC - Cemara Abadi
+3.64248	98.71529	39	Other places	PT. Alam Lestari Unggul / Nikko Steel	Komplek Pergudangan Cemara, Jl. Irian Barat Desa Sampali Pas
+3.64254	98.70016	43	Other places	Mahakaruna Buddhist Center	Cemara Abadi
+3.64295	98.71522	10	Shop	diya buket tembung	Gg. Musholla Ar Rahman Jl. Besar Tembung,Hutan, Kec. Percut
+3.64295	98.71522	28	Car and motorbike	Zeuspartsmoto	Jl. Letda sujono Komplek pergudangan
+3.64295	98.71522	37	Restaurant	Che Cheong Fun Hong Kong	Komplek Cemara Asri - Yummy Foodcourt
+3.64295	98.71522	51	Car and motorbike	Pt.Sardana Indah Berlian Motor	Jln Cemara Komplek Cemara Asri
+3.64307	98.70738	36	Other places	GKRI Jemaat Perisai Iman Jl.H.Anif 078 BS Sampali Percut	Deli Serdang
+3.64366	98.76218	10	Shop	A2PRO SOUND-Jual beli sound system medan-deli serdang	Jalan Medan Batang Kuis 17A
+3.64449	98.76814	47	Other places	Yaspen.Karya Shabirah	Jl. Pringgan
+3.64463	98.76800	51	Mosque	Masjid Al Hamdy	Deli Serdang
+3.64463	98.76800	52	Other places	RA Al-ANSHOR	Deli Serdang
+3.64464	98.76800	18	Park	Taman Air Percut	Jalan Kawasan Industri, Paluh Gelombang, Tanjung Rejo, Percu
+3.64464	98.76800	21	Health	Naraya Medical Center Medan	Jalan Kenangan Baru 38
+3.64464	98.76800	36	Other places	Gudang TujuhEnam	Jl. Medan - Sampali Road, Sampali, Kec. Percut Sei Tuan, Kab
+3.64464	98.76800	51	Car and motorbike	Buday garage	Deli Serdang
+3.64485	98.70828	51	Other places	Panti Asuhan Kelestarian	Jalan Haji Anif 10
+3.64487	98.75067	53	Car and motorbike	Brother Speed Sticker	Medan
+3.64489	98.74971	45	Other places	Tambak bayan	Jl. Tambak Bayan Gg. Pribadi
+3.64492	98.77049	57	Other places	Puri Sustainable Arena	Jl. Pringgan
+3.64563	98.70087	8	Beauty and barber	Stokis MoX Gg. Jambu	Gg. Jambu
+3.64648	98.79722	29	Other places	LKP Mulan	Jl. Batang Kuis - Pantai Labu
+3.64713	98.70192	34	Place of worship	Vihara Samka Ang Kun Lauco	Jl. Cemara Abadi
+3.64743	98.70407	27	Other places	HKBP Parsaoran Nauli Sampali	Jalan Pasar 3 4
+3.64805	98.79774	25	Church	POS PI Batang Kuis	Jalan Kebun 76
+3.64949	98.75888	28	Restaurant	Medan Linting Tembakau	Jl. Aceh
+3.64986	98.75917	59	Other places	Duta Marga Group PT	Jalan Sikas Kompl Cemara Asri 79
+3.64990	98.70106	29	Clinic	Aqiqah Premium MEDAN	Jl. Suasa Tengah Pasar IV Kampung Lingkungan V Kelurahan Mab
+3.65023	98.76556	56	Other places	Mulia Residence 4 Tahap 3	Deli Serdang
+3.65027	98.75763	20	Church	HKBP Bandar Setia Lutheran Church	Deli Serdang
+3.65058	98.71184	22	Shop	Alradwan Global	Jalan Haji Anif 86
+3.65066	98.70062	28	Other places	Yaspens GhaFa Medan	Deli, Jln Suasa Tengah Pasar IV Lk. VIII, Gg. Abdi Guna No.1
+3.65066	98.70062	29	Other places	Yayasan Pendidikan Ghafa Medan	Perumahan Mabar Hilir 6
+3.65079	98.76888	24	Government office	Komplek Perumahan Perhubungan Indah	komplek perumahan perhubungan indah, Jl. Pringgan No.7 blok
+3.65086	98.70086	71	Beauty and barber	Abriella Beautycare	Jl. Suasa Selatan Tengah No.108 Lingkungan 8
+3.65105	98.70608	43	Other places	Warung Bu Leli	Jln Suriyadi
+3.65278	98.78944	38	Other places	Sungai Batang Kuwis (flodgren)	Deli Serdang
+3.65303	98.71347	22	Mosque	Surau Daarul Muhajirin	Deli Serdang
+3.65383	98.79800	54	Other places	Bima Utomo Waterpark Internasional	Jl. Ampera Pasar 6 Batang Jambu Sidodadi, Bintang Meriah, Ke
+3.65539	98.75207	24	Restaurant	Halwa Bakery & Cake	Jl. Terusan Pekan Senin Bandar Setia
+3.65861	98.78777	39	Other places	Sungai Tengku	
+3.65919	98.75063	25	Place of worship	Sri Mariamman Kuil	Jl. Semar Belakang No.84
+3.65968	98.74744	9	School	Pesantren Anwaruzzain	Desa seantis dusun XIV Lr abioso Gg Darmin,Kec percut sei tu
+3.66049	98.75280	55	Other places	Sablon Kampoeng Medan	Semar 1, Jl. Semar Depan Desa No.54
+3.66051	98.75209	42	Cafe	Dapur Azkayra	Gg. Abimanyu No.28
+3.66102	98.73367	33	Place of worship	Shri Mahishasura Mardini Koil	Deli Serdang
+3.66144	98.75387	27	Other places	Klinik Pratama Suroso	Jl Medan Percut Desa Saentis Lorong Kali Serayu Keli Serdang
+3.66199	98.74452	43	Other places	Klinik Pratama Yazid	Deli Serdang
+3.66207	98.74081	18	Restaurant	Warung mak gardam	Jl. Medan Percut No.1150
+3.66227	98.73575	47	Other places	Klinik Serumpun Bambu Sudiono Taslim	Jl. Kepercut Km 14,7 No.90B, Jl. Musyawarah No.90
+3.66230	98.73512	56	Other places	Kilang padi DMJ	Jalan ke percut km 13,1
+3.66233	98.73727	26	Cafe	wedding cafe	jalan musyawarah D desa saentis
+3.66235	98.73287	31	School	Miska	Jalan Musyawarah
+3.66237	98.74738	46	Other places	Lapangan Sepak Bola Portis	Gg. Dewi Sinto B
+3.66240	98.74577	15	Cafe	Cafe Cikal Saentis Percut	Deli Serdang
+3.66240	98.74586	9	School	Tk-It Gdds 926	Jl. Musyawarah No.E
+3.66241	98.74582	6	Cafe	Waroeng Cikal	Jl. Musyawarah E
+3.66243	98.74561	35	Car and motorbike	Klieck Workshop	Jl. Musyawarah
+3.66247	98.72564	47	Other places	PramService	Jalan Musyawarah 101
+3.66248	98.73164	33	Other places	CV. Graha Tiga Weldindo	Deli Serdang
+3.66257	98.73498	27	Shop	saentis, jl. musyawarah A	Jalan Musyawarah 3
+3.66261	98.72588	7	Cafe	Waroeng Kopi Pak Sutikno	A 1, Gg. Puri
+3.66266	98.72592	29	Shop	Kq5 Calular	Jl. Medan Percut No.16
+3.66269	98.74828	16	Health	praktek bidan adinda	Jl. Abioso No.19
+3.66272	98.72927	45	Shop	Toko Mayumi	Jalan Musyawarah 9
+3.66280	98.72848	47	Other places	Lumbung Bumi Percut	Jl. Kawasan Industri, Jl. Ps. 1 Desa No.19
+3.66287	98.74809	33	Other places	Perguruan Al-Ittihadiyah Percut	Jalan M. Yusuf Jintan, Percut, Indonesia
+3.66294	98.72681	14	Shop	saentis, jl. musyawarah A	Jl. Musyawarah A KM.13, 5
+3.66304	98.71856	4	Sport	Gym Fitness Bagong	Sampali Percut Sei Tuan
+3.66340	98.74594	9	Mosque	Masjid Nurul Qomar	Jl. Besar Percut Desa Saentis
+3.66349	98.71946	42	Other places	Pasar 6 Sampali , Medan	Deli Serdang
+3.66359	98.72055	35	Mosque	Masjid Subulul Huda	Simpang KM Jl. Mesjid No.13 Dusun X
+3.66363	98.75066	26	Other places	SMK Swasta PAB 12 Saentis	Jl. Kali Serayu Desa Saentis
+3.66364	98.75089	28	Other places	SMA Swasta PAB 8 Saentis Percut Sei Tuan	Jl. Kali Serayu Dusun 16
+3.66378	98.74385	43	Other places	RAtuwin mek up ARt-WO Medan	Jln.lembaga percut sei tuan
+3.66383	98.74577	15	Restaurant	Jodoh Centre Swalayan	Jalan Musyawarah
+3.66422	98.75053	18	Mosque	Masjid Subulul Huda Saentis	Deli Serdang
+3.66428	98.79879	36	School	UPT SPF SD Negeri 104252 Sei Tuan	Jl. Dusun I
+3.66435	98.74826	33	Restaurant	Grosir adi telor	Jl. Musyawarah No.220
+3.66439	98.74833	41	Cafe	Dn'L Sop Durian Saentis	Jl. Musyawarah No.220
+3.66443	98.74570	28	Beauty and barber	Mega Salon Beauty Care gn	Jalan Musyawarah 31
+3.66444	98.74592	33	Health	Klinik SUFI SEHAT	Jalan Musyawarah 123
+3.66449	98.74621	36	Restaurant	Seafood Cakmoro	Jl. Musyawarah No.F
+3.66469	98.74738	7	Restaurant	Ayam Bakar Lela Leli	Jl. Musyawarah No.184
+3.66469	98.75061	5	Hospital	Rumah Sakit Umum Joko	Jalan Sudirman Cinta Rakyat, Percut
+3.66493	98.75064	9	Restaurant	Warung Bu Wanik	Jl. Musyawarah F Percut Sei Tuan
+3.66497	98.72054	7	Shop	Iis Ponsel	Jalan mesjid dusun IX, percut sei tuan, Jl. Mesjid Jl. Dusun
+3.66524	98.79684	57	Other places	MTs Nurul Khairiyah	Pantai Labu
+3.66581	98.72186	31	Other places	Mie Ayam Hot Plate Angkringan KQ5	Jl. Musyawarah Dusun IX-B Desa Pematang Johar Kec. Labuhan D
+3.66583	98.75611	28	Cafe	Viro Cafe	Desa Cinta Rakyat, Jl. Teruno Joyo
+3.66632	98.71986	63	Other places	Klinik dan Praktek Bidan Henny Saragih	Jln mesjid, Jl. Musyawarah Jl. Dusun IX
+3.66635	98.72382	44	Shop	D Syahli Project	Jl. Musyawarah
+3.66639	98.75166	31	Cafe	Wayang Kopi Mas Ngger	Jl. Satria Cinta Rakyat
+3.66655	98.75095	4	Shop	A2ACC	Jl. Sudirman
+3.66655	98.75448	6	Shop	Pekan Minggu Percut	Jl. Besar Percut
+3.66676	98.70497	16	Restaurant	PT Cerestar Flour Mills	Labuhan Deli
+3.66676	98.72511	6	Shop	Lia Perabot	Jl. Perpas
+3.66679	98.75187	46	Other places	CR Farm Ayam Hias Medan	Deli Serdang
+3.66688	98.75107	-19	Gas station	SPBU Pertamina	Jl. Sudirman No.110
+3.66702	98.70897	31	Other places	PT. Tri Mulia Mujur	Jl. Pulau Pinang V
+3.66707	98.75428	21	School	YPI Habibilla	Jl. Satria Cinta Rakyat
+3.66717	98.70167	20	Restaurant	PT Agri First Indonesia	Jl. Pulau Pinang V No.9
+3.66718	98.71146	19	Church	GKPS Suka Mulia	Medan
+3.66723	98.75417	6	Cafe	Angkringan Ngopi Pencerah Hati	Jalan satria Desa Cinta Rakyat Kec Percut Sei Tuan Kab Deli
+3.66725	98.70587	49	Other places	PT VVF Indonesia	Kawadan Industri Medan, Jl. Pulau Pinang VI - VII
+3.66743	98.72031	17	Government office	Puskesmas Pematang Johar	Deli Serdang
+3.66761	98.75095	20	Shop	Rumah Susu Gusti	f Jl. Musyawarah No.178
+3.66773	98.75538	31	Other places	Yayasan Perguruan Al-Maksum	Jl. Al Maksum
+3.66783	98.73991	41	Other places	Rizaldi Farm	Jalan Pasar 1
+3.66785	98.75098	41	Other places	PAUD Fiyaumi	Gg. Cinta
+3.66801	98.70302	32	Sport	PT. Kamadjaja Logistic Medan	Kim 2 Mabar, Jl. Pulau Pinang V
+3.66805	98.71766	10	Government office	Kantor Desa Pematang Johar Deli Serdang Sumatera Utara	Deli Serdang
+3.66815	98.70569	28	Government office	VVF Project Indonesia	Medan
+3.66823	98.72044	23	Mosque	Masjid Nurul Huda	Jl. Mesjid No.Simpang Dusun X
+3.66833	98.72778	51	Other places	Atok Puyuh	Deli Serdang
+3.66843	98.71920	6	School	RA-MI-TPA-MDA Al-Habib	Jalan Pasar 6 Jl. Mesjid No.KM 13 Dusun 10
+3.66966	98.70045	59	Other places	Konten motivasi	KIM II
+3.67076	98.75084	-24	Alfamidi	Alfamidi cinta rakyat	Jl. Sudirman No.110
+3.67106	98.75096	2	Hospital	Klinik Pratama Harapan Jaya	Jl. Sudirman No.110
+3.67124	98.75108	8	Shop	Yeyen Fashion	Jl. Sudirman
+3.67127	98.75092	35	Beauty and barber	Komplek Sudirman Permai	Jl. Sudirman
+3.67143	98.75093	39	Other places	Stokis Nasa medan	Jalan sudirman.kec.percut sei tuan.kabupaten Deli Serdang.Su
+3.67156	98.75983	73	Other places	Daerah Irigasi Bandar Sidoras	Deli Serdang
+3.67167	98.71252	49	Other places	GKPS Sinar Gunung	Jl. Padat Karya,sampali, Dusun Sinar Gunung Desa
+3.67190	98.71245	16	Hotel	Sinar Gunung	jl. padat karya
+3.67345	98.75203	66	Other places	SD Swasta Salsa	Deli Serdang
+3.67349	98.70574	26	Other places	PT Budijaya makmursentosa	Jln Sangir Talaud I KIM IV Pematang Johar, Labuhan Deli Suma
+3.67352	98.70267	42	Other places	Victorindo Group	JL.P.BUNAKEN A3, KIM 3
+3.67388	98.70589	52	Other places	Kawasan Industri Modern (KIM) IV	Medan
+3.67401	98.70546	31	Other places	PT Triroyal Timur Raya	Kawasan Industri Modern IV, Jalan Pulau Sangir Talaud 1 No.8
+3.67491	98.72179	42	Other places	Pasar 6 Sampali , Medan	Deli Serdang
+3.67529	98.75306	27	Mosque	Masjid Al Iman, Desa Cinta Rakyat	Deli Serdang
+3.67557	98.73074	27	Mosque	Masjid Istiqomah	Jl. Piso surit Dusun 8
+3.67561	98.72914	26	Other places	PT Teknologi Air Perkasa	Komplek Harmoni Warehouse, Jl. Ps. 1 No.8C
+3.67570	98.75663	7	Cafe	Waroeng Kawan Kita	Jalan Teruno Joyo 47
+3.67575	98.75317	39	Other places	Aim Laundry	Jl. Diponegoro no. 19
+3.67639	98.75116	59	Other places	MIS Al Barkah	Jalan sudirman desa cinta rakyat, Percut Sei Tuan
+3.67646	98.73076	3	School	Sir English Indonesia	jl. Patak garuk, 41 komplek dharma deli
+3.67653	98.73117	24	Hotel	Komplek Dharma Deli Blok B	Deli Serdang
+3.67657	98.75208	7	Restaurant	Kios Fachri	Gg. Laksana
+3.67661	98.75261	38	Other places	UD.BNR	Deli Serdang
+3.67676	98.70242	72	Other places	PT Victorindo Kencana Teknik	Jl. Pulau Bunaken B3, Kawasan Industri Medan 3, RW.3
+3.67685	98.75221	28	Shop	Siska Collection	Gg. Laksana
+3.67693	98.79076	22	Church	HKBP Pakkat	Percut Sei Tuan
+3.67705	98.78072	33	Other places	Pardomuan NAULI	pardomuan nauli/percut
+3.67748	98.70302	49	Other places	PT Timur Jaya	Jl. Pulau Bunaken No.A-10 A
+3.67750	98.75120	5	Bank	BRI Unit Cinta Rakyat	Jl. Sudirman No.110
+3.67752	98.75242	31	Other places	Toko Emas Ginting Suka	Jalan Sudirman Permai\ncinta rakyat, Percut SEI tuan\n
+3.67753	98.72909	43	Other places	PT. Sahabat Jaya Farm	Dusun III, Pasar II, Tanjung Selamat, Percut Sei Tuan
+3.67758	98.74114	38	School	Sd SMP Salsa	Jalan medan-percut gg.siliwangi 1
+3.67773	98.75119	21	Shop	Panglong Berdikari	Jl. Sudirman
+3.67802	98.75681	2	School	SMP Negeri 3 Percut Sei Tuan	Jl. Mesjid Dusun IV
+3.67807	98.75128	9	Shop	3F Jersey Medan	Gg. Selamat Jl. Sudirman No.160
+3.67812	98.75327	7	Restaurant	Bakso Mie Ayam M. Rizky Sedulur	Jl. P. Diponegoro Dusun 5
+3.67819	98.70291	3	Shop	PT. Sabas Indonesia	Jl. Pulau Bunaken No.A-11
+3.67825	98.75277	26	Restaurant	Cahaya Putri Seafood	Bagan - Percut Sei Tuan
+3.67826	98.70300	56	Other places	KIM 3 Mabar	Jalan Pulau Bunaken 9
+3.67862	98.73042	11	Shop	PT Cipta Mebelindo Lestari	Pasar 1 No. 168, Sintis
+3.67917	98.77805	38	Other places	Sungai Brohol	Deli Serdang
+3.67937	98.70340	58	Other places	PT.Pasifik Palmindo Industri	Medan
+3.67947	98.75111	7	Cafe	Mie aceh keluarga	Jl. Sudirman
+3.67956	98.75137	13	Restaurant	Resto Atha Dimsum & Pancake Durian	Deli Serdang
+3.67961	98.75117	-21	Alfamart	Alfamart Cinta Rakyat	JL. SUDIRMAN DESA CINTA RAKYAT KEC. PERCUT SEI TUAN KAB. DEL
+3.67991	98.73489	68	Other places	CV.Lautan Rezeki	Deli Serdang
+3.68002	98.75279	-18	Indomaret	Indomaret	Unnamed Rd Saentis Kec. Percut Sei Tuan
+3.68012	98.75266	6	Shop	Pekan Minggu Percut	Jl. Besar Percut
+3.68017	98.77142	26	Church	Gereja Katolik Stasi Santa Theresia, Janjimatogu	Jl. Besar
+3.68026	98.75520	36	Cafe	Irzha Juice	Jl. H. M. Harun No.149
+3.68080	98.75616	37	School	SD 101779	Jl. Medan Percut No.12
+3.68093	98.73634	54	Other places	PT. Volkopi Indonesia	Jl. Ps. Melintang No.28
+3.68119	98.75742	48	Other places	zia eyelash salon	jl medan saentis
+3.68127	98.76178	28	Other places	Perumahan Percut Indah Asri	Jl. Siyong Wanara Dusun VII
+3.68156	98.70808	29	Other places	PT. Cahaya Alam Sejati	Jl. Pulau Pamagaran
+3.68162	98.75893	24	Restaurant	Tobacco Medan	Jl. Rahayu Gg. Melayu No.304, Bandar Klippa, Kec. Percut Sei
+3.68168	98.70258	16	Church	Gereja Batak Karo Protestan GBKP Runggun Martubung	Medan
+3.68184	98.76660	6	School	SMP Cinta Damai	Jl. Protokol desa cinta damai
+3.68199	98.75730	1	School	Yayasan Citra Harapan Jaya	JL. MEDAN PERCUT
+3.68208	98.75139	32	Other places	Graha Tiga Weldindo	Jalan Musyawarah 56
+3.68209	98.75973	37	Other places	Klinik Pratama Fazza	Jalan Medan Percut. Kec Percut Sei Tuan. Kab Delinserdang
+3.68215	98.76020	17	Church	Gereja Katolik St Theresia Janji Matogu	Jalan Gereja
+3.68267	98.74011	19	Church	Katolik St. PaulusTanjung Rejo	Lorong Sedia Barat
+3.68270	98.70220	32	Other places	PT Toba Surimi Indonusantara	Gang Kim No.3, M A
+3.68290	98.76325	20	Church	GKPI Percut Sei Tuan	Deli Serdang
+3.68294	98.76271	32	Minimarket	Toko Hutagaol 2	Deli Serdang
+3.68303	98.76643	36	School	SDN 104207 Cinta Damai	Jalan Pasir Putih, Gg. Inpres, Cinta Damai, Percut Sei Tuan
+3.68325	98.76289	41	Other places	Kantor Hukum Fist & Partners	Jl. Gereja Dusun VIII Percut
+3.68328	98.76427	30	Other places	HKBP Percut Ressort Percut	Jl. Gereja Dusun VIII
+3.68330	98.75136	49	Other places	Desa Medan Estate	Deli Serdang
+3.68333	98.75000	42	Other places	PT.Nusantara Door Industry	Jalan Irian Barat 435
+3.68333	98.75000	46	Other places	Yayasan Sulthan Perkasa Alamsyahbana	JL PEMBANGUNAN DUSUN X DESA TANJUNG REJO PERCUT SEI TUAN DEL
+3.68365	98.76197	18	Church	GBKP Runggun Percut	Deli Serdang
+3.68370	98.70461	18	Church	Gereja Katolik Paroki Santo Konrad Martubung	Jl. Pasar 6
+3.68404	98.75331	57	Other places	Perguruan Islam Al Khairat Percut	Jl.HM.HARUN GANG MULIA UJUNG
+3.68405	98.76757	16	Hospital	Klinik Sumber Waras	Deli Serdang
+3.68450	98.75475	3	School	SMP Arrahman	Jl. Ps. 2
+3.68482	98.70239	4	Church	GBKP Griya Martubung	Jl. Tenggiri 11
+3.68509	98.70220	17	Church	HKBP Getsemane Martubung	Jl. Bawal Raya No.12
+3.68514	98.76375	41	School	SD Swasta Patria Al Ittihadiyah	Deli Serdang
+3.68549	98.70325	17	Church	Mesjid Al Ikhlas Griya 2 Martubung	Jalan Tenggiri 8/9, Blok B, Griya 2 Martubung
+3.68559	98.70222	30	Church	Gereja Methodist Indonesia Imanuel	Jl. Tongkol Raya
+3.68578	98.70140	30	Mosque	Masjid Al-Jihad Imam Nawawi	Jl:pasifik raya,griya2martubung
+3.68586	98.70171	65	Other places	Perumahan Medan	Jl. Goldenrod No. 1 Kel. Tangkahan
+3.68592	98.76432	30	Shop	Ajeng Paket Internet	Jl. M. Yusuf Jintan
+3.68593	98.70171	58	Other places	Pangkatan	pangkatan
+3.68617	98.70266	21	Church	GPdI Sukacita Medan	Jl. Bawal Raya No.11 No. 163 Griya 2
+3.68631	98.70327	17	Government office	Gereja GPdI	Medan
+3.68722	98.72961	28	Shop	Terraland office chair Medan	Medan
+3.68729	98.70230	38	Other places	ISA School	Jalan Jurung Raya 16
+3.68750	98.70164	68	Other places	Teh Surya	Jalan Jurung 1
+3.68762	98.70209	28	Other places	YP Wiranusa Pratama	Perumnas Martubung, Jl. Jurung Jl. Jala Raya No.II 1 No. 39
+3.68764	98.70353	36	Shop	Toko Buku dan Mainan Edukasi	Jalan Hiu 3 162
+3.68768	98.79539	17	Church	St. Anthony Catholic Church	Jl. Dusun III
+3.68772	98.76511	24	Mosque	Masjid Raya Nurul Yaqin	Deli Serdang
+3.68810	98.76523	29	Other places	Kantor Desa Percut	Jalan HM. Yusuf Jintan Desa Percut
+3.68811	98.71319	36	Other places	Mitra Bisnis Ponsel	Jalan Johar Raya, Pematang Johar Dusun 7 ( Dekat Wisata Sawa
+3.68817	98.70327	2	Church	Gereja Bethel Indonesia Jemaat Yehuda Griya Martubung II	Jl. Hiu 2 No. 54 Blok A Griya Martubung, II Pasar VII
+3.68817	98.74127	5	Mosque	Masjid Miftahul Jannah	Jl. Lembaga
+3.68823	98.70363	66	Other places	Cetak Undangan Pernikahan di Medan	Jl. Rawajali II. Jl. Pipit XI No 158
+3.68852	98.71190	37	Restaurant	Mie Soap Kampung Bik Ana	Medan
+3.68880	98.70335	39	Restaurant	Toko Adev Berkat Ganda	Jl. Rawe 7
+3.68884	98.70590	50	Other places	Griya 3 Martubung	Jl. Rawe 7
+3.68887	98.70589	44	Other places	Griya Matubung III	Medan
+3.68887	98.74241	30	School	PKBM Laskar Pelangi	Lorong Usaha Timur
+3.68890	98.76785	65	Other places	Rumah Belajar Afnan	Jl. M. Yusuf Jintan Dusun 13
+3.68893	98.70202	27	Shop	Panglong Sinaga Jaya	Jalan Rawe 1
+3.68901	98.70335	8	Government office	Kantor Lurah Tangkahan	Jl. Rawe 7 No.115
+3.68914	98.70072	37	Cafe	PJP Coffee	Medan
+3.69024	98.74910	15	Shop	Khikhi Grosir	Jl Sudirman
+3.69046	98.70124	42	Other places	Perumahan Magnolia 02 Martubung	Medan Tangkahan
+3.69046	98.71095	45	Other places	Peternakan Saudara Kita	Jalan Johar Raya Dusun VI Desa Pematang Johar
+3.69049	98.70428	21	Mosque	Mesjid al muhajirin	Jl. Violet 1
+3.69050	98.70617	21	Shop	Mawar Super Laundry Martubung	Griya 3 Martubung Jln.Gurami V No.44 Blok AA
+3.69059	98.74168	8	School	TK Nabidzar	Jl. Lembaga
+3.69067	98.70376	44	Shop	Toko Baju Ima Online	Jalan Violet 1 10
+3.69068	98.70334	66	Other places	derpanzer07	Jalan Raya Griya Martubung 3
+3.69096	98.78661	21	Church	Gereja Pentakosta Pasir Putih	Percut Sei Tuan
+3.69123	98.70640	6	Restaurant	Gibran pancake durene	Jalan Gurami No.11
+3.69146	98.70406	12	Shop	Bakso Madame Magi	Jalan Salmon 3
+3.69155	98.70190	26	Cafe	Donny	Perumahan Griya Martubung 3 7
+3.69179	98.74151	36	Other places	Aula Kantor Desa Tanjung Rejo	Desa Tanjung Rejo, Kec. Percut Sei Tuan, Kab. Deli Serdang
+3.69180	98.70950	26	Other places	Pesantren Tahfizh Zawiyatul Huffazh	Jl. Pesantren Kel. Tangkahan Kec. Medan Labuhan
+3.69193	98.71051	26	Other places	Pesantren Tahfiz Ibnu Aqil	Jl. Pesantren Lingkungan XI
+3.69194	98.70305	8	Shop	Ikid Marley Landak Mini	Jl. Magnolia 1 No.043 blok 2
+3.69194	98.74173	32	Other places	Puskesmas Tanjung Rejo	Jl. Lembaga
+3.69213	98.70618	51	Other places	Kkd Mapn 4 Medan	Jl. Jala Raya Perumahan Griya Martubung Medan
+3.69216	98.70094	11	Church	HKBP Sion Nauli Griya Martubung	Jalan Griya Martubug 1 3
+3.69236	98.71017	25	Other places	NURUL AZMI	Jalan Rawe 9
+3.69279	98.70257	43	Shop	Warung Siregar	Jln. Tulip 14 No. S2 griya martubung, RW.3
+3.69281	98.70971	29	Shop	Sultan Second Medan	Jl. Rawe 9 Lingkungan XI
+3.69284	98.70778	38	Other places	SD Negeri 064005 Medan Labuhan	Jalan Rawe 6, Tangkahan Kel., Medan Labuhan, Medan, 20259, I
+3.69308	98.70750	31	Minimarket	Ahmed Pulsa	Jalan Kepiting 2
+3.69354	98.70747	32	Other places	Klinik Bidan Anggi Pardede Skm	Jl. Kepiting II
+3.69379	98.70741	44	Beauty and barber	Nuel Salon	Medan
+3.69395	98.71824	8	Sport	Kampung Wisata Sawah	Deli Serdang
+3.69423	98.70506	65	Other places	Sky Light Clothing	Perumahan Griya Martubung 3 8
+3.69428	98.72997	10	Minimarket	TOKO CHIKA	Jl. Paluh Gelombang
+3.69436	98.71602	63	Other places	Peternakan Saudara Kita	Dusun VI Desa
+3.69454	98.71854	28	Other places	Kampoeng Wisata Sawah Official	Jalan Johar Raya, Desa Pematang Johar
+3.69745	98.77019	15	Restaurant	Apin Siobak806	Pesisir Bagan Percut) Unnamed Road, Percut, Percut Sei Tuan
+3.69773	98.71944	18	Restaurant	Lesehan Sawah Lilik	Jl. Johar Raya Dusun V
+3.69870	98.70940	59	Other places	Smks Yaspi Labuhandeli	K.L. YOS SUDARSO KM. 16.8 MEDAN
+3.69870	98.74243	65	Other places	Bidan Debby Rahmasari.AmKeb	Deli Serdang

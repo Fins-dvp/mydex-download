@@ -1,0 +1,456 @@
+2.10001	99.83329	48	Shop	TOKO Soraya | Rantauprapat	Jalan kartini No.Kelurahan Labuhan Bilik Panai Tengah
+2.10002	99.81922	5	Mosque	Masjid Al-Hidayah	Jl. Pelita I No.22
+2.10004	99.83066	14	Bank	BNI KC Rantauprapat	Jl. Jend. Ahmad Yani
+2.10004	99.83108	81	ATM	ATM CIMB Niaga Rantau Prapat - Ahmad Yani	Jl. Jend. Ahmad Yani No.73 C-D
+2.10009	99.82139	7	Cafe	Sudut.Koffie	Jl. D.I. Panjaitan
+2.10009	99.83092	6	Shop	Mode Fashion Rantau Prapat	Jl. Lintas Sumatera No.50
+2.10013	99.82551	25	Place of worship	Vihara Sila Maitreya	Jl. Imam Bonjol No.76
+2.10014	99.83083	30	Shop	Ramayana Selular	Labuhanbatu
+2.10016	99.82292	34	Cafe	Mie Aceh Gatsu	Jl. Gatot Subroto
+2.10018	99.82888	44	Shop	Toko Kain Cantik	Jl. Diponegoro
+2.10025	99.82576	31	Other places	Rapicomp	Jalan Imam Bonjol 61
+2.10025	99.82825	34	Shop	Central Computer	Jl. K. H. Ahmad Dahlan No.75
+2.10028	99.82549	51	Other places	Prakter dr. Sri Damayana Harahap, M.Ked(OG), Sp.OG (dr.Nana)	Jl. Imam Bonjol No.70
+2.10028	99.83054	3	Restaurant	Mie Aceh Baroena	Jl. Jend. Ahmad Yani
+2.10030	99.82549	16	Pharmacy	Apotik Matahari	Jl. Imam Bonjol No.68
+2.10030	99.82979	26	Restaurant	RM. Aziziah Rantau Prapat	Jalan Jenderal Ahmad Yani 32
+2.10031	99.82979	29	Government office	SMK Swasta PGRI 15 Rantauprapat	Jl. Jend. Ahmad Yani
+2.10031	99.82980	25	School	SMK Negeri 1 Rantau Utara	Jl. Jend. Ahmad Yani No.32
+2.10031	99.84444	42	Other places	Perumaha Botimoon Karya Residence 2	Jl. Kp. Baru, Sioldengan, Rantau Sel., Kabupaten Labuhan Bat
+2.10032	99.82289	18	Bank	BTPN KCP Rantau Prapat	21413, Jl. Gatot Subroto No.38C-D
+2.10032	99.82809	20	Hotel	Hotel Bilah	Jl. K. H. Ahmad Dahlan
+2.10038	99.83037	7	Bank	Bank Sampoerna	Jl. Jend. Ahmad Yani No.6
+2.10040	99.82899	47	Other places	SMA Methodist Rantauprapat	Rantau Parapat-Aek Nabara 24
+2.10040	99.83037	27	Other places	IamFashion Store Rantauprapat	Jalan Jenderal Ahmad Yani 15
+2.10042	99.83052	14	Restaurant	Bang Nasir Burger	Jl. Gatotsubroto
+2.10042	99.83096	2	Cafe	Istana Coffee C.A.D	Jl. Jend. Ahmad Yani
+2.10043	99.82965	13	Cafe	Kedai Kopi dan Roti Bakar Akur	Jl. Jend. Ahmad Yani No.24 26B
+2.10043	99.83070	10	Church	GBI Hotel Indah Rantauprapat Cabang GBI medan plaza	Jalan Jenderal Ahmad Yani 53
+2.10044	99.82550	2	School	Kumon	Jl. Imam Bonjol
+2.10045	99.82656	16	Mosque	Masjid Baiturrahmah	Jl. K. H. Ahmad Dahlan
+2.10045	99.82675	39	Other places	SMA Swasta Muhammadiyah 10 Rantauprapat	Jl. K. H. Ahmad Dahlan No.94
+2.10045	99.82887	20	Government office	Pos Lantas Kota Rantauprapat	Rantauprapat North Rantau
+2.10048	99.82719	17	School	Sekolah Panglima Polem	Labuhanbatu
+2.10051	99.82945	18	Restaurant	Cafe & Resto Akur	Asian Highway No.25
+2.10051	99.83087	11	Shop	Garuda Mas	Jalan Jenderal Sudirman, Rantauprapat
+2.10055	99.83012	29	Shop	Brastagi Supermarket - Rap	Jalan Jenderal Sudirman 11
+2.10055	99.83023	18	Car and motorbike	Cakra Adi Dharma. PT	Jalan Jenderal Ahmad Yani 107
+2.10056	99.82996	14	Car and motorbike	Matahari Motor ads	Jalan Jenderal Ahmad Yani 107
+2.10059	99.82742	26	Bank	Mestika	JL.Kh.Ahmad Dahlan
+2.10059	99.82906	13	Hotel	Hotel Platinum	Jalan Jenderal Ahmad Yani 32
+2.10060	99.82987	47	Other places	Bombay Textile	Jl. Jend. Ahmad Yani No.43
+2.10062	99.82947	28	Car and motorbike	Rio Honda Idk	Jalan sisingamangaraja, ruko aek tapa rantauprapat
+2.10064	99.82334	32	Shop	Ningrat Cellular	Jl. Gatot Subroto
+2.10065	99.82545	14	Health	Dr. Sanny Sitompul	Jl. Imam Bonjol No.64
+2.10065	99.82549	35	Restaurant	Sate Madura	Jl. Imam Bonjol No.64-51
+2.10071	99.82914	30	Travel	Ameera Mekkah Travel	JL. SISINGAMANGARAJA KOMPLEKS RUKO AEK TAPA INDAH
+2.10071	99.82914	34	Other places	PT. Indako Rantau Prapat	Jl. Jend. A. Yani
+2.10071	99.82914	36	Other places	Prodi Teknologi Informasi - ULB	Jalan Sisingamangaraja 121
+2.10073	99.82321	17	Hospital	RS Ibu dan Anak Harapan Bunda	Labuhanbatu
+2.10075	99.82863	38	Shop	Toko Sepatu Osama	Labuhanbatu
+2.10075	99.82981	7	Restaurant	Lucky Ponsel	Jl. Lintas Sumatera No.15
+2.10076	99.82633	59	Other places	Metal Kids	Jl. Imam Bonjol No.76
+2.10077	99.82705	33	Shop	Juwita Salon	Jl. K. H. Ahmad Dahlan No.63
+2.10077	99.83088	42	Cafe	Dakar Khupi	Jl. Jend. Ahmad Yani
+2.10079	99.82822	26	Restaurant	bakso mas Alex jln perisai no44 Rantauprapat	PT Prolis Rantauprapat, Jalan Perisai 42
+2.10079	99.82857	4	Shop	Toko Mas Berlian	Jl. Jenderal Sudirman No.136
+2.10081	99.82545	35	Restaurant	Smiley Bakery	Jl. Imam Bonjol No.50
+2.10081	99.82680	32	Restaurant	Toko Sumatera Jaya	Jl. K. H. Ahmad Dahlan No.41Q
+2.10083	99.82893	32	Other places	SMKS Methodist Aek Nabara	Jl. Jend. Ahmad Yani No.58
+2.10084	99.83119	44	Beauty and barber	Mutiara Skin Care	Komplek Oasis No. 3, Jl. Jend. Ahmad Yani
+2.10086	99.82614	40	Beauty and barber	Monita	Jl. K. H. Ahmad Dahlan
+2.10088	99.82882	15	Hotel	Hotel Permata Land Rantauprapat	Jalan Jenderal Ahmad Yani 107
+2.10089	99.82879	26	Shop	Gotong Royong	Jl. Jenderal Sudirman
+2.10089	99.83131	5	Cafe	Kok Tong Cafe	Jalan Jendral Ahmad Yani no. 55G Kelurahan Kartini
+2.10090	99.81686	2	Church	GPDI Pemulihan	Jl. Pelita I No.48
+2.10090	99.82896	30	Car and motorbike	Promo Toyota Rantauprapat	Jalan Jenderal Ahmad Yani, Labuhanbatu 21412, Indonesia
+2.10093	99.82348	3	Sport	M-fit Fitness Centre	Jl. Gatot Subroto No. 30 E, Rantauprapat, Kampung Tempel
+2.10093	99.82594	38	Cafe	Babaji Coffee	Jl. K. H. Ahmad Dahlan
+2.10098	99.82851	2	Restaurant	Restoran Danau Toba	Jl. Jenderal Sudirman No.123
+2.10100	99.82555	42	Restaurant	Rumah Makan Hari-hari	Jl. Imam Bonjol
+2.10100	99.84416	49	Other places	Perumahan Botimoon Karya Residence 3	Sumatera
+2.10101	99.82776	38	Shop	Toko Sepatu Ok	Jl. Jenderal Sudirman No.6
+2.10101	99.82848	6	Car and motorbike	Alfa Scorpii Kotapinang	Jalan Jenderal Sudirman 117
+2.10102	99.82829	68	Other places	Pustaka Budi	Jl. Jenderal Sudirman No.73
+2.10104	99.81599	6	Restaurant	Rumah Makan Holat Pondok Bambu	Jl. H. Adam Malik Jl. Aek Matio No.50
+2.10104	99.82793	9	Shop	Bata	JL.SUDIRM 107 R.PRAPAT JL. JEND. SUDIRMAN 197
+2.10105	99.82607	24	Bank	Bank Danamon Indonesia	Jl. K. H. Ahmad Dahlan No.94
+2.10106	99.82597	20	Pharmacy	Apotik Mentari	Jl. K. H. Ahmad Dahlan No.23
+2.10110	99.82362	21	Restaurant	Mie Goreng Br. Siahaan (non-halal)	Jl. Gatot Subroto No.22
+2.10113	99.83303	14	Bank	Bank BCA KCP Rantau Prapat	JL. Ahmad Yani
+2.10114	99.82745	25	Shop	Toko Mas Mulia Baru	Labuhanbatu
+2.10118	99.82351	31	Restaurant	Awi pangsit	Jl. Gatot Subroto No.30
+2.10119	99.82742	35	Shop	Toko Sepatu Sudi	Jl. Jenderal Sudirman
+2.10119	99.82889	34	Restaurant	Mie Pansit Ling In Suk	Labuhanbatu
+2.10120	99.82516	11	Cafe	Kedai kopi atak	Jl. K. H. Ahmad Dahlan No.44
+2.10121	99.83512	41	Other places	Puri Kampung Baru	Labuhanbatu
+2.10123	99.82667	27	School	PPR Lama	Jl. K. H. Ahmad Dahlan
+2.10126	99.82765	3	Shop	Serba warna Optical	Jl. Jenderal Sudirman No.93/105
+2.10127	99.82767	14	Restaurant	Metro (non-halal)	Jl. Jenderal Sudirman No.91
+2.10129	99.82706	7	Beauty and barber	Toko Lestari	Jl. Jenderal Sudirman
+2.10134	99.82878	15	Bank	Mandiri Martinus Lubis R.Prapat	Labuhanbatu
+2.10135	99.82684	38	Shop	Cahaya Ria Elektronik	Jl. Jenderal Sudirman
+2.10135	99.82758	24	Shop	Optik Kalimantan	Labuhanbatu
+2.10136	99.82556	31	Other places	Rahayu Gorden	Jl. Imam Bonjol
+2.10139	99.81863	31	Cafe	Waroenk Mama Q	Jl. Pelita III No.32
+2.10139	99.82731	26	Restaurant	Martabak Pagaruyung	Jl. Jenderal Sudirman No.80
+2.10140	99.82410	17	Shop	Master Rantauprapat	Jalan. SM RAJA no.100ab simpang mangga Rantauprapat
+2.10140	99.82410	22	Cafe	Bahat Coffee	Jalan. H. Adam Malik (disebelah Ram Sawit PT. Milano)
+2.10140	99.82410	22	Shop	New alfath variasi	Jalan sisingamaraja aektapa
+2.10140	99.82410	28	Other places	Super Sticker	JL.SM.RAJA.SIMP.MANGGA BAWAH RANTAUPRAPAT
+2.10140	99.82410	34	Other places	Ar Royyan Premiere Rantauprapat	Rejo Mulyo II Kelurahan Perdaman Kecamatan Rantau Selatan
+2.10140	99.82410	37	Other places	Percetakan Jaya Utama Rantauprapat	Labuhanbatu
+2.10140	99.82410	42	Other places	PLN ULP Labuhan Bilik	JL. Tanjung Sarang Elang, Sei Jawi jawi
+2.10140	99.82410	42	Other places	Perpustakaan Sdn 116241 Kampung Baru	ASROL ADAM KAMPUNG BARU RANTAU SELATAN
+2.10140	99.82410	48	Other places	Kodekaos Screen Printing	Jl. Mesjid No.10 Rantauprapat - SUMUT
+2.10140	99.82410	59	Other places	Pegadaian Area Rantauprapat	Jalan Cut Nyak Dien 8
+2.10141	99.82089	2	School	SMP Tunas Harapan Mandiri	Jl. Pelita IV
+2.10143	99.82588	61	Other places	Minang Jaya	Jalan Kandis III Nanggalo 6, 0
+2.10144	99.82699	19	Restaurant	Temannongkrong.Rantauprapat	Jl. SM. Raja Rantauprapat
+2.10144	99.82774	32	Cafe	K2 Ropang	Labuhanbatu
+2.10149	99.82713	43	Car and motorbike	Yamaha Rantauprapat Official	Jalan Jenderal Sudirman 174
+2.10150	99.82413	31	Hotel	Villa Aek paing atas	Aek paing atas
+2.10151	99.82700	22	School	sma rk bintang timur rantau Prapat	JL CUT MEUTIA UJUNG RANTAUPRAPAT
+2.10151	99.82700	42	Other places	Uli Salon Rantauprapat	Rantauprapat
+2.10151	99.82700	43	Car and motorbike	Dian Toyota RantauPrapat	RantauPrapat
+2.10151	99.82700	45	Car and motorbike	SALES Mitsubishi Sumatra Utara	Rantauprapat
+2.10151	99.82700	46	Car and motorbike	Erna silalahi yamaha	Rantauprapat
+2.10151	99.82700	46	Car and motorbike	nasyaa yamaha	rantauprapat
+2.10152	99.82690	15	Restaurant	Rm Sudirman Jaya	Jl. Jenderal Sudirman
+2.10153	99.82407	52	Other places	SMAS Buddhists Jayanti	Jl. Gatot Subroto No.9
+2.10154	99.81554	26	Mosque	Masjid Uchwatun Hasanah	Jl. H. Adam Malik
+2.10155	99.82743	15	Restaurant	Veteran Nasi Goreng Mas Adi	Labuhanbatu
+2.10157	99.82549	33	Shop	Inti Cell	Jalan Imam Bonjol 28
+2.10157	99.82687	18	Restaurant	Rumoh steak rantau prapat	Jl. Jenderal Sudirman
+2.10157	99.82687	39	Shop	Tokoh LG	Jl. Jenderal Sudirman
+2.10159	99.82406	12	Place of worship	Vihara Buddha Jayanti	Jl. Gatot Subroto No.9
+2.10166	99.82871	44	Beauty and barber	NAIFA SPA	Jalan Martinus Lubis Rantauprapat
+2.10167	99.82610	7	Cafe	Warkop ini budi	Jl. Lintas Sumatera No.26
+2.10171	99.82024	36	School	THM	Jalan Pelita IV 8
+2.10172	99.82642	33	Shop	Toko Tilam	Labuhanbatu
+2.10174	99.82474	30	Sport	RPH GYM Center & Swimming PooL	Jl. Jend.A.Yani
+2.10174	99.82541	8	Restaurant	RM Sunkist Vegetarian	Jl. Imam Bonjol No.9
+2.10176	99.82449	17	Restaurant	Pecel Lele Gatsu	Jl. Gatot Subroto
+2.10176	99.82531	38	Shop	Yang's Komputer	Jl. Cendana Jl. Imam Bonjol No.34
+2.10176	99.82796	5	Cafe	Warkop bara	Jl. Pattimura
+2.10177	99.82310	5	Shop	Rumah Satu	Jl. Abdurrahman No.6
+2.10178	99.82743	20	Restaurant	Pasar Lama Rantauprapat	Labuhanbatu
+2.10179	99.82453	9	Restaurant	Jajanin Ajja	Jl. Gatot Subroto No.5
+2.10179	99.82528	36	Restaurant	Rumah Makan Susi (RM Susi)	Jl. Imam Bonjol No.30
+2.10180	99.82361	47	Other places	Perguruan Buddha Jayanti	Jl. Abdurrahman No.6c
+2.10181	99.82454	22	Cafe	Warkop SOBAT	Jl. Gatot Subroto No.5
+2.10181	99.82622	18	Pharmacy	Apotik Jakarta	Rantau Parapat-Aek Nabara 25
+2.10181	99.82812	41	Cafe	Kedai Kopi Sap	Labuhanbatu
+2.10182	99.82907	44	Restaurant	Mie Balap Afung	Jl. Martinus Lubis No.15-21
+2.10184	99.82459	8	Hotel	Wisma Almira Syariah	Jl. Gatot Subroto No.5
+2.10186	99.82625	14	School	Smp Negeri 2 Rantau Utara	Jalan Ir. H.Juanda 4
+2.10196	99.82450	31	Cafe	Warung Waffle	Jl. Gatot Subroto No.15
+2.10200	99.81635	34	Other places	Goa Maria Rantauprapat	Rantauprapat
+2.10200	99.81635	42	Other places	Gua Maria Pertolongan, Rantauprapat	Jalan Pelita 3
+2.10202	99.81645	22	Hotel	Asrama Putri Santa Maria	Jl. Pelita III
+2.10202	99.82537	19	Restaurant	Mie Ayam Bandung	Jl. Imam Bonjol No.1
+2.10203	99.82191	13	Church	GKPB MDC Rantauprapat	Jl. D.I. Panjaitan No.7
+2.10204	99.82586	56	Other places	Central Aluminium Service	Labuhanbatu
+2.10207	99.81661	6	Hotel	Asrama RK St Katolik	Jalan Pelita III
+2.10209	99.82547	19	Restaurant	Mie ayam Simpang Enam	Simpang Enam
+2.10209	99.82553	56	Other places	Nbp Group	Asian Highway No.25
+2.10209	99.82581	26	Other places	Toko Jogja Fashion Rantauprapat	Jalan Jenderal Sudirman 10
+2.10211	99.82623	3	Shop	Najlabatik Rantauprapat	Jalan Lintas Sumatra Rantauprapat Rantau Utara
+2.10217	99.82395	2	Cafe	Cafe Abstrak	Jl. Cemp
+2.10219	99.82816	8	Shop	Toko Sahabat Tani Rantau Prapat	Jl. H. Agus Salim
+2.10220	99.82469	6	Cafe	Kedai Kopi Kong Kali Kong	Jl. Gatot Subroto No.2H, Jl. Gatot Subroto
+2.10221	99.82568	83	ATM	Bank BRI	Jl. Sisingamangaraja No.128
+2.10225	99.81989	27	Church	GPdI ELSHADDAI	Jl. Pelita V No.18
+2.10228	99.81583	5	Church	Gereja Katolik St. Petrus Rasul	Jl. Pelita III
+2.10228	99.82550	15	Restaurant	Simpang 6	Rantau Parapat-Aek Nabara 7
+2.10228	99.82828	36	Shop	Tani Makmur. UD	Jl. H. Agus Salim No.110-112
+2.10229	99.83278	25	Hotel	Kfc suzuya hotel (ranto prapat)	Labuhanbatu
+2.10230	99.82487	43	Other places	Dr.Chen-Rantau Prapat	Labuhanbatu
+2.10230	99.82757	20	Cafe	Martabak Banditz RantauPrapat	Jalan Ahmad Yani 133
+2.10230	99.82757	42	Other places	SUNS Properties	Jl. SM. Raja, Kompleks Ruko Aek Tapa Indah no. 6-7
+2.10232	99.82478	44	Cafe	Number One | #01 Coffee, Roastery, and Tea House	Jl. Gatot Subroto No.01
+2.10233	99.82486	61	Other places	Klinik Chen Skin Care	Jl. Gatot Subroto No.18-2
+2.10234	99.82719	62	Other places	ToyotaRantauprapat_Ferry	rantauprapat
+2.10234	99.84077	33	Other places	Perumahan Padang Pasir Permai - PT. Lexindo Kontraktor Indonesia	JL. Perumnas Urung Kompas ( JL. Kampung Lalang )
+2.10235	99.82719	11	Government office	Labuhan Bilik	Jalan Panglima Sudirman
+2.10235	99.82719	11	Hospital	Rumah Sakit Umum Elpi Al Azis	Labuhanbatu
+2.10235	99.82719	16	Cafe	Ipong kane	JL. K. H. Dewantara
+2.10235	99.82719	18	Car and motorbike	Showroom Toyota Rantauprapat	Rantauprapat Kel., Rantau Utara, Labuhanbatu, Indonesia
+2.10235	99.82719	19	Health	EVA WOUND CARE Center	jalan Sempurna no 16 . Bakaran Batu Rantau Selata
+2.10235	99.82719	23	Shop	VIVO R.prapat	Rantauprapat Kel., Rantau Utara, Labuhanbatu, Indonesia
+2.10235	99.82719	26	Cafe	F2 Cafe Studio	Rantauprapat Kel., Rantau Utara, Labuhanbatu, Indonesia
+2.10235	99.82719	27	Other places	Doktor Barbershop	Jln.SM.Raja No.04 Aek Tapa depan Bank BRI
+2.10235	99.82719	28	Other places	Kreator Basimbah Tani	Kantor Distributor Pabrik Pupuk Organik Basimbah Tani \n\n08
+2.10235	99.82719	33	Shop	Wijaya Store	Jl Sirandorung Gg Setia No 29 Rumah Kuning WIJAYA STORE
+2.10235	99.82719	41	Other places	Perumahan Karya Mandiri Residence	Jalan Karya Aek Tapa B, Samping Asrama Haji
+2.10235	99.82719	49	Other places	Grafika Center	Rantauprapat Kel., Rantau Utara, Labuhanbatu, Indonesia
+2.10235	99.82719	5	Car and motorbike	Pt Sardana Indah Berlian Motor Rantau Prapat	Rantauprapat Kel., Rantau Utara, Labuhanbatu, Indonesia
+2.10235	99.82719	50	Other places	Jasa laundry karpet sofa springbed rantau prapat	jln. sirandurung simp. balai desa
+2.10235	99.82719	52	Other places	Agen asuransi prudential	Rantauprapat Kel., Rantau Utara, Labuhanbatu, Indonesia
+2.10235	99.82719	53	Other places	Kwarcab 05 Labuhanbatu	Rantauprapat Kel., Rantau Utara, Labuhanbatu, Indonesia
+2.10235	99.82719	69	Other places	Shoppe Affiliate Umi	Labuhanbatu
+2.10235	99.82719	7	Mosque	Pesantren Imam Syafii	Rantauprapat Kel., Rantau Utara, Labuhanbatu, Indonesia
+2.10235	99.82719	72	Other places	Rows production	Labuhanbatu
+2.10235	99.82719	8	Hospital	Rumah sehat Ath - ThibunNabawi	Labuhanbatu
+2.10235	99.82719	8	Pharmacy	Berkah Sehat	Rantauprapat Kel., Rantau Utara, Labuhanbatu, Indonesia
+2.10235	99.82719	8	Shop	Jasa angkut barang dan bahan bangunan dalam dan luar kota	23 Jl. Tengku Moh. Chan\nhttps://maps.app.goo.gl/c5GshQxLcuA
+2.10239	99.82748	30	Shop	Junior Ponsel	Jl. Imam Bonjol No.90
+2.10241	99.81901	53	Other places	Jemaat BNKP Rantauprapat	Jalan Pelita V 1
+2.10241	99.82509	18	Restaurant	Restaurant Lapaloma	Rantauprapat North Rantau
+2.10241	99.82552	20	Bank	BRI Cabang Rantau Prapat	Jl. Jenderal Sudirman No.1
+2.10243	99.82751	3	Car and motorbike	Kedé Ayam	Jalan Gatot Subroto 61D
+2.10249	99.84895	59	Other places	SMP Negeri 1 Bilah Hulu	Jalan Dewantara Sioldengan Sioldengan Rantau Sel
+2.10250	99.81811	7	Restaurant	Rumah Makan BPK Ardea Itingna	Jl. Pelita V
+2.10254	99.84889	59	Other places	SMP N 1 Bilah Hulu	Jalan Dewantara Sioldengan Sioldengan Rantau Sel
+2.10255	99.82465	13	Bank	Bank Sumut Cabang RantauPrapat	Jalan Cut Nyak Dien 15A
+2.10258	99.82525	47	Other places	Simpang Enam Rantau Prapat	Jl. Jenderal Sudirman
+2.10260	99.82447	28	Shop	Pegadaian. PT	Jalan Raya Cluring 10
+2.10262	99.82547	20	Cafe	Dapor Gayo Kopi	Simpang 6
+2.10262	99.82665	72	Other places	Kimprasda	Jl. Meranti
+2.10274	99.82401	38	Cafe	Warkop tata cafe	Jl. Cut Nyak Dhien No.15
+2.10275	99.82680	5	Mosque	Masjid Nurul Iman	Jl. H. Agus Salim No.80-14
+2.10278	99.82599	42	Other places	Abdul Hakim Dalimunthe	Jl. Cemara No.89
+2.10278	99.82599	52	Other places	Doktor Coffee	https://maps.app.goo.gl/8hj2bTJ48oKJWbpq8
+2.10282	99.82335	33	Other places	Perintis Darussalam Rantauprapat	Jl. Perintis 7 Kelurahan Padang Bulan Kecamatan Rantau Utara
+2.10282	99.82335	59	Other places	Amanda_Toyota	SM RAJA
+2.10282	99.82509	51	Other places	Apin Digital	APINDIGITAL.ID, Jalan Karya Bakti Aek Paing Atas Kecamatan R
+2.10285	99.82370	16	Clinic	Praktek Dokter Spesialis Dr. Tanzil Alhair	Jl Cut Nyak Din No 214
+2.10285	99.82465	33	School	PAUD Kemala Bhayangkari	Jl. Cut Nyak Dhien
+2.10286	99.82973	70	Other places	Agro Bahana Bina Lestari	Jalan Dewi Sartika Kompl Ganda Asri 14
+2.10287	99.82339	18	Restaurant	TFC Cut Nyak Dhien	Jalan Cut Nyak Dhien Cendana Rantau Utara
+2.10289	99.82530	7	School	Ganesha Operation Husni Thamrin	GANESHA OPERATION, Jl. M. H. Thamrin No.2&3
+2.10291	99.82310	53	Other places	Kawai Bridal	Jl. Cut Nyak Dhien No.23B
+2.10291	99.82312	48	Other places	Nana Nini Education Center	Jl. Cut Nyak Dhien No.23 A
+2.10292	99.82970	39	Other places	Kendik Garmen	Jalan Dewi Sartika 14
+2.10296	99.84282	14	Hotel	Perumahan Raja Habib	Jl. Bendahara
+2.10297	99.82504	43	Shop	Rantauprapatbranded2	jalan air bersih masuk ke dalam 20 meter kecamatan rantau Ut
+2.10298	99.82349	26	Hospital	Internal Clinic Rantau Prapat	Jl. Cut Nyak Dhien
+2.10300	99.82144	14	Cafe	ZnS Cafe & Resto	Jalan Cut Nyak Dien
+2.10300	99.82359	46	Restaurant	Nasi Aten	Labuhanbatu
+2.10300	99.82500	22	Health	Klinik Internal Rantauprapat	Jalan Cut Nyak Dien 234C
+2.10301	99.83083	3	Shop	New Al Fatih Aksesoris	Jl. Martinus Lubis No.113
+2.10307	99.82893	8	School	Gallery andawi	Jl. Martinus Lubis No.60
+2.10310	99.82242	26	Cafe	Warkop koh wa	Jalan Cut Nyak Dhien Rantauprapat Rantau Utara
+2.10313	99.82140	21	Cafe	ZnS Vapestore	Jalan Cut Nyak Dhien Rantauprapat Rantau Utara
+2.10317	99.82071	48	Other places	drg jubeltim	Jl. Cut Nyak Dhien No.61
+2.10318	99.84277	17	Restaurant	Mr.OZ Pizza Kebab Burger Waffle	Labuhanbatu
+2.10322	99.82991	24	Mosque	Masjid At Taqwa	Jl. Martinus Lubis No.37-113
+2.10326	99.82256	28	Other places	Puskesmas Kecamatan Rantau Utara	Jl. Cut Nyak Dhien
+2.10327	99.82076	9	Restaurant	RM. AI Lambat	Jl. Cut Nyak Dhien No.22
+2.10335	99.82140	17	Mosque	Mesjid Fatmah Hasanah	Jl. Cut Nyak Dhien
+2.10337	99.82352	55	Other places	Perguruan Panglima Polem	Jalan Cut Nyak Dien
+2.10339	99.81618	13	School	RK Bintang TIMUR	JL.IMAMBONJOL R.PATRAPA
+2.10348	99.82319	16	School	SD Bhayangkari_R.Prapat	JL. CIKDITIRO RANTAUPRAPAT
+2.10354	99.82564	49	Other places	UD.Anggi secondbrand	Jalan Perisai 45
+2.10360	99.82317	11	Restaurant	RM Barokah	Jalan Sekip 1
+2.10360	99.82317	2	Restaurant	Rumah Makan Barokah	Jl. Cik Ditiro No.15
+2.10364	99.86341	31	School	Min Urung Kompas	Labuhanbatu
+2.10368	99.82626	18	Hotel	Hotel Permata Land Rantauprapat	Jalan Jenderal Ahmad Yani 107
+2.10368	99.82626	28	Cafe	Coffee Rakyat Ranto	Jalan Jenderal Ahmad Yani 198
+2.10368	99.82626	8	Car and motorbike	Dealer Resmi Honda Rantauprapat	Jalan Jenderal Ahmad Yani 198
+2.10368	99.82628	72	Other places	Mega Central Finance PT	Jalan Siringo Ringo 107
+2.10369	99.86806	28	School	RTNQ Rantauprapat	Gg Amal kelurahan Urung kompas.Rantau selatan
+2.10369	99.86806	4	Restaurant	Surya Agung Bengkel Las Dan Aluminium	Jalan Perumnas, Urung Kompas, Rantau Selatan, Labuhan Batu
+2.10369	99.86806	40	Other places	Harmoni Regency Rantauprapat	Jalan Suka Dame Urung Kompas Kec. Rantau Selatan
+2.10369	99.86806	5	Restaurant	Surya Agung Bengkel Las Dan Aluminium	Jalan Perumnas, Urung Kompas, Rantau Selatan, Labuhan Batu
+2.10387	99.82537	16	Park	Lapangan Ika Bina	Jl. M. H. Thamrin
+2.10388	99.82464	3	Government office	Polres Labuhanbatu	Jl. M. H. Thamrin No.07
+2.10401	99.84595	8	Shop	Alisha's Store	Jl. Martinus Lubis
+2.10406	99.82558	39	Car and motorbike	Alfa Scorpii PT	Jalan Ombak
+2.10412	99.83578	47	Other places	Pesantren Imam Syafii Rantauprapat	Jl. Panti Asuhan Putra
+2.10422	99.81600	50	Other places	SMA RK Bintang Timur	Labuhanbatu
+2.10425	99.82315	18	Cafe	The Fam’s Coffee & Cafe	Labuhanbatu
+2.10425	99.82691	16	Mosque	Masjid Uswatun Hasanah	Jl. Paindoan
+2.10429	99.82490	35	Government office	Bawaslu Kabupaten Labuhanbatu	Aek Tapa A
+2.10429	99.82490	40	Other places	SDS Methodist Rantauprapat	Jl. Bilah No.24 Rantauprapat
+2.10429	99.82490	45	Car and motorbike	Annisa yamaha	Labuhanbatu
+2.10429	99.82490	45	Other places	Gereja Hki Resort Khusus Rantauprapat	jalan baru
+2.10429	99.82490	46	Car and motorbike	Yuni Yamaha Labuhanbatu	Labuhanbatu
+2.10429	99.82490	71	Car and motorbike	Yulia.suzukirantauprapat	Rantau Parapat-Aek Nabara, Labuhanbatu 21412, Indonesia
+2.10429	99.82490	71	Other places	Kavling syariah rantauprapat	labuhanbatu
+2.10429	99.82490	72	Other places	Fifit Toyota Labuhanbatu	JL SM RAJA
+2.10451	99.82708	46	Pharmacy	Saudara Apotik	Jalan Dewi Sartika
+2.10460	99.82555	68	Other places	Pemuda Pancasila	Jalan Lintas Sumatera 999
+2.10462	99.82706	57	Other places	Cisadane Sawit Raya PT	Jalan Lingga Tiga Sigambal
+2.10464	99.82755	29	Church	Gereja Methodist Indonesia	Jalan Bilah 28
+2.10469	99.82706	14	Pharmacy	Mitra Apotik	Jalan Imam Bonjol 58
+2.10473	99.82720	32	Beauty and barber	Juwita Salon	Jalan KH Ahmad Dahlan 63
+2.10476	99.84324	7	Restaurant	Warkop Botimoon	Jalan Sibuaya, Depan Perumahan Raja Habib
+2.10478	99.82699	16	Hotel	Rantauprapat Convention Center	ika bina
+2.10488	99.82504	26	Shop	Agung Tailor	Perumahan Raja Habib, Rantau Prapat
+2.10488	99.82504	9	School	Biro Akademik Unisla	Jln. H. M. Yunus No. 09 Padang Bulan Rantauprapat
+2.10490	99.81830	40	Other places	Smas Panglima Polem Rantauprapat	JL. CUT NYAK DIN RANTAUPRAPAT
+2.10496	99.82645	34	School	SMA Negeri 2 Rantau Selatan	Jalan Kancil
+2.10497	99.82697	8	Shop	Harahap S Toko	Jl. Pajak Lama No.39 Blk D
+2.10511	99.82782	42	Shop	Icha Collection	Komplek Pajak Lama
+2.10511	99.82783	48	Shop	Jual knalpot	Ranto
+2.10511	99.82784	32	Hotel	Kampung tempel	Jl. Imam Bonjol No.96
+2.10512	99.82783	66	Car and motorbike	Gohal Mitsubishi	Rantauprapat sigambal
+2.10514	99.82370	40	Other places	Bhayangkari Labuhanbatu	jl. T. Cik Ditiro
+2.10518	99.82421	19	Mosque	Musholla Baitul Ma'arif	Jl. Cik Ditiro
+2.10523	99.82763	46	Car and motorbike	Yuli Yamaha Rantau Prapat	Rantau Prapat
+2.10523	99.82763	71	Other places	Syuhada Alfascoorpii Rantauprapat	Jl. Sisingamangaraja (Alfascoorpii Rantauprapat)
+2.10530	99.82782	69	Other places	Maxi Dana BPKB Labuhan Batu	Jalan Sisingamangaraja 40
+2.10539	99.82358	36	Church	Gereja Penyebaran Injil	Jalan Bakti Lama
+2.10555	99.81475	1	Hotel	Wisma Adian Bilah	Jl. H. Adam Malik No.10
+2.10555	99.82825	27	Restaurant	MieSop BHP	Jl.H.Adam Malik Komplek Bukit Hijau Permai
+2.10572	99.87206	22	Government office	Perumahan Urung Kompas	Labuhanbatu
+2.10580	99.87286	18	Government office	Labuhan Batu Induk	Labuhanbatu
+2.10581	99.82483	40	Shop	Denie Dewi	Labuhanbatu
+2.10582	99.82485	27	Other places	Rantau Prapat Labuhan Batu	Jl. M. H. Thamrin
+2.10592	99.82488	35	Government office	Dinas Bina Marga	JL MH. Thamrin No.4
+2.10598	99.82516	25	Government office	TPU Pindoan	Jalan M H Thamrin
+2.10603	99.82467	35	Car and motorbike	Toyota Rantauprapat Viona	Jl. SM RAJA (Depan Bank Mandiri)
+2.10605	99.82681	42	Other places	TK dan SD IT Imam Syafi'i Rantauprapat Sumatera Utara	Jalan Perintis masuk dari depan Terminal Jalan Baru
+2.10691	99.82871	32	Government office	Perkuburan Muslim Barangan	Labuhanbatu
+2.10727	99.81400	3	Cafe	De'Bridge Cafe	Jl. H. Adam Malik
+2.10773	99.86250	16	Shop	Arirah Florist	Jln. Kampung Lalang Padang Pasir
+2.10775	99.82495	43	Other places	Titi Sungai Bilah	Labuhanbatu
+2.10791	99.82336	20	Mosque	Masjid Uswatun Hasanah Padang Matinggi Rantauprapat	Jalan Padang Matinggi
+2.10861	99.86364	50	Other places	Perumahan Padang Pasir Permai	JL. Kampung Lalang / Perumnas Urung Kompas Urung Kompas
+2.10868	99.82453	28	Restaurant	Wr. Supratman	Jl. W. R. Supratman
+2.10930	99.82719	53	Other places	MTs. Al-Washliyah	Panti Asuhan Putra, Jalan
+2.10951	99.82361	29	Other places	PDAM Labuhanbatu Tirta Bina	Jalan Jl. W. R. Supratman No.16
+2.10963	99.82692	32	Other places	Mas Al Washliyah Padangmatinggi	JL.PANTI ASUHAN PUTRA PADANGMATINGGI
+2.10969	99.82393	18	Cafe	FO Cafe Resto	Jalan W. R. Supratman Padang Matinggi Rantau Utara
+2.10984	99.82887	5	Restaurant	Warung Wak Udin	Jl. Padang Matinggi
+2.10985	99.81828	14	School	Paud.ra.mardiah	Jl.Dahlia
+2.10998	99.82858	40	Other places	Kantor Pemadam Kebakaran Rantau Prapat	Labuhanbatu
+2.11001	99.82478	48	Other places	Dinas Perindustrian Perdagangan Dan Koperasi Usaha Kecil Dan Menengah	pdng.bln
+2.11002	99.82342	28	Government office	Dinas Peternakan Kabupaten Labuhanbatu	Jl. W. R. Supratman No.48
+2.11014	99.83389	21	Mosque	Masjid Al-Amin	Jalan
+2.11017	99.81882	23	Hotel	Hotel Sederhana	Labuhanbatu
+2.11019	99.82368	19	School	Yayasan Paud Terpadu Kartini	Labuhanbatu
+2.11019	99.82455	25	Government office	Dinas Koperasi dan UMKM Kabupaten Labuhanbatu	Jalan listrik nomor 15 rantau prapat
+2.11029	99.81895	17	Hotel	Jln Dahlia Rantauprapt	Labuhanbatu
+2.11034	99.82342	25	Restaurant	Rumah Makan Warung Bambu Hj. Rahma	Jl. Lintas Sumatera
+2.11036	99.81338	10	Hospital	Puskesmas Belongkut	Labuhanbatu
+2.11042	99.82227	1	Restaurant	Ranu Raseyan	Lingkungan air bersih Jl beringin no 59. Belakang dinas peri
+2.11043	99.82455	27	Other places	PT PLN UP3 Rantauprapat	Jl. Listrik
+2.11068	99.82329	26	Government office	Kantor Dinas BINA MARGA (Pengairan, Pertambangan dan Energi) Labuhanba	Jalan WR Supratman 48
+2.11093	99.82041	27	Other places	SMP Harapan Bandar Manis	Jl. Protokol Kuala Beringin
+2.11103	99.81741	25	Mosque	Masjid Furqoniyah	Labuhanbatu
+2.11116	99.82262	39	Other places	Bri Unit Agus Salim Cs_0811342428	Jl. WR Supratman
+2.11132	99.82314	43	Other places	Kantor Dinas Pertanian	Labuhanbatu
+2.11132	99.82610	53	Other places	Maulana Aqiqah	Jalan Jalan Padang Martinggi Gg. Sentosa (Depan Panti Asuhan
+2.11133	99.82343	18	Government office	Dinas Pertanian dan Tanaman Pangan	Jl. W. R. Supratman
+2.11141	99.82365	3	Government office	Dinas Perumahan Rakyat dan Kawasan Permukiman	Jl. W. R. Supratman
+2.11142	99.82447	30	Other places	Dinas Perpustakaan dan Kearsipan Kabupaten Labuhanbatu	Jl. Meranti
+2.11146	99.82604	12	Mosque	Masjid Uswatun Hasanah	Jalan
+2.11147	99.82590	40	Other places	UPT SDA Kualuh Barumun	Jl. Padang Matinggi No.24
+2.11152	99.82391	16	Shop	Fathan Ponsel	Jalan Mawar No.395 Ujung Bandar
+2.11153	99.82413	12	Government office	Dinas Catatan Sipil Rantau Prapat	Jalan WR Supratman 38
+2.11156	99.82422	14	Government office	Padang Matingi	Labuhanbatu
+2.11158	99.80976	5	Restaurant	Warkop Green Blue	Tugu Adipura Simpang kompi
+2.11159	99.82329	9	Government office	Gedung Pkk Kab Labuhan Batu	Labuhanbatu
+2.11160	99.82319	10	Government office	Kantor PKK Labuhanbatu	Labuhanbatu
+2.11165	99.81010	10	Park	Taman Adi Pura Kota Rantau Prapat	Labuhanbatu
+2.11167	99.82822	42	Other places	Abdul Hakim Dalimunthe	Jl. Cemara No.89
+2.11184	99.82888	43	Other places	Padang Matinggi Cemara Ujung	Labuhanbatu
+2.11185	99.82359	48	Other places	Plasa Telkom Rap	Jl. W. R. Supratman
+2.11187	99.82364	42	Other places	Kantor Telkom Cabang Rantauprapat	Jl. W. R. Supratman
+2.11193	99.82209	53	Other places	Kesbang, Pol dan Linmas	Jalan WR Supratman 48
+2.11195	99.81086	10	Park	Taman Adi Pura Kota Rantau Prapat	Labuhanbatu
+2.11197	99.82580	7	School	SMKS Islam Terpadu Madani	Jln. Besar Aek Buru Dusun Barnung Desa Janji Kec. Bilah Bara
+2.11200	99.82400	70	Other places	Telkomsel Branch Rantauprapat	Jalan WR Supratman 38
+2.11203	99.81410	56	Other places	Sman 3 Rantau Utara	JL. W.R. SUPRATMAN RANTAUPRAPAT
+2.11210	99.81008	60	Other places	Tugu Adipura Kota Rantau Prapat	Jl. H. Adam Malik
+2.11222	99.82211	26	Restaurant	Veteran, Nasi Goreng Warung Mas Adi	Jalan Veteran 17
+2.11228	99.81150	10	Mosque	Masjid Ar Rahman	Labuhanbatu
+2.11236	99.82310	27	Other places	Kantorpos Rantau Prapat	Jl. W. R. Supratman No.51
+2.11248	99.81857	56	Other places	Sman 3 Rantau Utara	JL. W.R. SUPRATMAN RANTAUPRAPAT
+2.11254	99.81936	11	Hotel	Madani hotel medan	Jl.Sisingamaharaja
+2.11258	99.81601	6	Hospital	Elvi Al Azis	Labuhanbatu
+2.11267	99.81174	11	School	Smk Negeri 2 Rantau Utara	Labuhanbatu
+2.11279	99.81627	14	Hotel	Rantauprapat Convention Center	ika bina
+2.11279	99.81627	32	Other places	Smk Swasta Teladan Rantau Selatan, Rantau Prapat	Jalan Arrahman 3
+2.11279	99.81627	50	School	Tempat PKL Komputer Rantauprapat	Jl. Fatmawati No. 04 Rantauprapat
+2.11280	99.81558	29	Cafe	Keude Kupie	Jalan W. R. Supratman Rantauprapat Rantau Utara
+2.11280	99.82342	24	Government office	Dinas Pekerjaan Umum dan Penataan Ruang	Labuhanbatu
+2.11280	99.82417	7	Government office	KPU Labuhanbatu Sumut	Jl. WR Supratman
+2.11282	99.82281	8	Cafe	Halat Warkop	Jl. W. R. Supratman No.33
+2.11286	99.81543	58	Other places	BPJS Ketenagakerjaan	Labuhanbatu
+2.11287	99.81561	1	Cafe	Warkop SAA Ulee Kareng	Jl. W. R. Supratman
+2.11287	99.81752	2	Restaurant	Doa Ribu Warkop Rantau Prapat	Jln Wr Supratman
+2.11288	99.81595	1	Hospital	Rumah Sakit Umum Al Aziz	Jl. W. R. Supratman
+2.11290	99.81611	7	Restaurant	Rumah Makan Ampera Bunda	Jl. W. R. Supratman
+2.11291	99.81807	-24	Indomaret	Indomaret W. R. Supratman	Jl. W. R. Supratman
+2.11292	99.81626	12	Cafe	Mie Aceh Abi Sultan	Jl. W. R. Supratman
+2.11295	99.82331	40	Other places	Pemadam Kebakaran	Labuhanbatu
+2.11299	99.82391	7	Government office	KPUD Kab. Labuhanbatu	Labuhanbatu
+2.11301	99.81918	9	Hotel	Mie Aceh Kagura Rantau Prapat	JLn.wr supratman
+2.11301	99.82343	9	Government office	Kantor Satpol PP dan Linmas Kab. Labuhanbatu	Labuhanbatu
+2.11301	99.82405	15	Cafe	Hits Cafe	Jl.sena
+2.11303	99.81576	21	Hotel	Hotel Sederhana	Jl. W. R. Supratman No.11
+2.11304	99.81985	29	Hotel	Wisma Seruni	Labuhanbatu
+2.11305	99.82087	7	Restaurant	Rumah Makan Soto Medan	JL. Wage Rudolf Supratman No.205
+2.11306	99.82079	20	Restaurant	France bakery	Jl. W. R. Supratman No.119
+2.11306	99.82390	18	Government office	KPU Kabupaten Labuhanbatu	Jl. W. R. Supratman No.52
+2.11307	99.81750	58	Other places	Kerta Gaya Pusaka Pt	Jl. W. R. Supratman No.140
+2.11307	99.82097	4	Travel	PT. Raja Travel Rantauprapat	Jalan WR Supratman 167
+2.11308	99.81766	7	Restaurant	Toko Maju Jaya	Jl. W. R. Supratman
+2.11308	99.81872	68	Other places	Parianto Keraton Photography	Jl. W. R. Supratman
+2.11309	99.81029	28	School	SMA Negeri 3 North Rantau	JL. WR. Supratman No.1
+2.11310	99.82163	27	Cafe	Fo Coffe & Resto - Ho	Jalan M H Thamrin
+2.11310	99.82231	69	Beauty and barber	Salon Khusus Wanita	Labuhanbatu
+2.11311	99.82195	18	Mosque	Masjid Kodim Rantauprapat	Labuhanbatu
+2.11311	99.82642	14	Shop	Zahra Boutique Jl Sm Raja	Jl Sm Raja. Dekat Asrama Haji
+2.11313	99.82383	26	Restaurant	Warung Oziel	Jl. W. R. Supratman, Rantauprapat, Kec. Rantau Utara, Kab. L
+2.11313	99.82383	53	Other places	Sdn 17 Bilah Barat	Jln WR Supratman
+2.11314	99.82043	42	Other places	Klinik Cahaya Mitra	Jl. W. R. Supratman No.163
+2.11316	99.82026	57	Other places	PT. Anugrah Fajar	Jl. Lintas Sumatera No.19
+2.11316	99.82287	37	Other places	Pendopo Rantauprapat	Labuhanbatu
+2.11319	99.82304	63	Other places	Rumah Dinas Bupati Labuhanbatu	Jl. W. R. Supratman
+2.11326	99.82072	40	Car and motorbike	Harapan Labuhan Motor	Jalan WR. Supratman 27
+2.11331	99.81183	8	Church	Gereja HKBP Immanuel Rantauprapat	Jl. W. R. Supratman
+2.11338	99.82092	29	Other places	Stasiun Rantau Prapat	Labuhanbatu
+2.11338	99.82150	63	Travel	Cv.Rantauprapat Travel	Jalan W. R. Supratman Padang Matinggi Rantau Utara
+2.11346	99.80704	8	Restaurant	RM. Ambun Pagi	Jl. Lintas Sumatera
+2.11349	99.82423	2	Cafe	Warkop Labong	Jl. Sena Jl. Meranti
+2.11357	99.81078	27	School	SMAN 3 Rantau Utara	Jalan Sman Plus Padang Matinggi Rantau Utara
+2.11360	99.80861	10	Government office	Gedung Olah Raga Rantau Prapat	Labuhanbatu
+2.11381	99.81159	53	Other places	Jual Beli Rantauprapat	Jl. Batu sangkar Rantauprapat Labuhanbatu - Sumut
+2.11400	99.82000	13	Government office	Padang Matingi	Labuhanbatu
+2.11400	99.82201	63	Other places	Elsa Water RO	Komplek Kodim Jl. Pramuka
+2.11417	99.80554	34	Restaurant	Warung Terminal 5 Menit	Labuhanbatu
+2.11445	99.82189	12	Mosque	Masjid Kodim Rantauprapat	Labuhanbatu
+2.11464	99.82200	4	Government office	Kantor Pertanahan Kabupaten Labuhanbatu	Jl. Abdul Aziz No.03
+2.11467	99.82121	9	School	SMA Negeri 1 Rantau Utara	Jl. Mahoni Rantau Prapat
+2.11468	99.82187	4	Government office	BPN Labuhanbatu	Rantau Prapat
+2.11504	99.80367	12	Hotel	Bercerita Kita	Labuhanbatu
+2.11504	99.80367	35	Other places	LBH BRI - Yayasan Lembaga Bantuan Hukum Bela Rakyat Indonesia	Jalan Haji Adam Malik 7
+2.11523	99.82454	26	Other places	Gedung Kesenian Rantauprapat	Jalan MERANTI
+2.11530	99.82477	30	Government office	Dewan Kesenian Daerah Labuhanbatu	Rantauprapat, Jl. Pramuka No No.5A, Padang Matinggi, Rantau
+2.11535	99.82214	3	School	SDN 02 Rantau Utara	Jl. Abdul Aziz
+2.11558	99.82457	14	Restaurant	Pondok Waringin	jl pramuka
+2.11638	99.81028	25	School	SMKN 2 Rantau Utara	Jl. W.R Supratman
+2.11919	99.83955	38	Other places	Puskesmas Perlayuan	Jl. Sepak Bola Jl. Pulo Padang No.1
+2.12254	99.81646	30	Government office	TPU aek paing atas	Labuhanbatu
+2.12317	99.82364	44	Shop	Brankas Amanah Rantau prapat	Jalan Aek Paing Atas 1
+2.12330	99.81017	16	Restaurant	Cafe Ex Vaink	Jln. Ahmad Darmo Aek Paing
+2.12365	99.81013	26	Government office	Kantor Lurah Aek Paing	JL Aek PAING
+2.12371	99.82051	63	Other places	Poskesdes Aek Paing	Jl. Aek Paing Atas
+2.12380	99.81912	43	Other places	Kolam Banyuwangi	Jalan
+2.12380	99.82474	55	Other places	DPC HM Sampoerna	Jl. Kualuh
+2.12383	99.82111	42	Other places	MTs Al Fauzan Aek Paing	Labuhanbatu
+2.12413	99.80692	60	Travel	Bastian Rental Mobil	Labuhanbatu
+2.12428	99.80809	65	Other places	Aek Paing Bawah 1 No.20	Labuhan Batu Regency
+2.12461	99.81623	35	Restaurant	Bakso Edo	Jl. Aek Paing Tengah
+2.12592	99.81793	4	Shop	Aniez Loket	Jl. Aek Paing Tengah
+2.12618	99.82205	27	Cafe	Kopi Itam Puti	Jalan Besar Aek Paing Atas menuju Perlayuan, dekat pesantren
+2.12626	99.82152	8	Cafe	Warung Kopi Tg Aek Paing Atas	Jl. Aek Paing Atas No.18
+2.12627	99.85468	41	Car and motorbike	Perlayuan	Labuhanbatu
+2.12632	99.82394	6	School	MTs Hafizul Ikhsan	Jl. Aek Paing Atas No.16
+2.12761	99.82694	32	Other places	Pondok Pesantren Darus Sholihin	Labuhanbatu
+2.12832	99.80569	50	Other places	Dr. Edi A. Moko	Labuhanbatu
+2.13200	99.82200	13	School	Aek Paing, Rantau Utara, Labuhanbatu	Rantauprapat
+2.13449	99.85886	38	Other places	Hoop Farm	Jalan Pulo Padang-Merbau
+2.13449	99.85886	38	Other places	Irm Nurul Iman Ark Brotan Pulo Padang	Lingkungan aek brotan,Pulo padang,Rantau utara
+2.13487	99.85897	4	School	MTsS Misbahul Dzikri	Jl. Pulo Padang
+2.13685	99.87045	47	Cafe	Kedai Santai	KEDAI KONSENTRASI
+2.13806	99.85750	16	Government office	Pulo Padang	Labuhanbatu
+2.13972	99.87795	8	Shop	Ud.Rambe Manis	Suka Makmur Depan Ram
+2.14320	99.87888	22	Church	Gereja HKBP Suka Makmur	Jl. Pulo Padang - Marbau
+2.15083	99.80778	18	Shop	Master Rantauprapat	Jalan. SM RAJA no.100ab simpang mangga Rantauprapat
+2.15811	99.83613	59	Other places	Perkebunan Nusantara IV	Jalan Sariki 7
+2.18230	99.81599	52	Other places	Ptpn Iii Marsel Kec. Marbau-Labura	

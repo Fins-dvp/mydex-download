@@ -1,0 +1,305 @@
+0.80001	102.04703	36	Beauty and barber	Pakcik Barbershop	Jl. Raja Kecik No.Kelurahan
+0.80005	102.05305	14	Bank	Bank Riau Kepri Cabang BRKS Siak Sri Indrapura	Jl. Dr. Soetomo
+0.80006	102.04854	63	Other places	Madrasah Aliyah Negeri	Jalan Raja Kecik
+0.80008	102.04744	93	ATM	ATM Bank Riau Kepri	Jl. Raja Kecik No.1
+0.80016	102.04776	15	Hospital	Rumah Sakit Umum Siak	Siak
+0.80018	102.05351	28	Cafe	Cafe Asa	Siak
+0.80019	102.05303	13	Bank	Bank riau cab.siak	Sri Indrapura
+0.80020	102.04556	48	Pharmacy	Apotek Sehati	Jl. Mentangor
+0.80021	102.04558	6	Clinic	Klinik Utama Sehati	Siak
+0.80023	102.02077	29	Cafe	Geka Cafetaria	Jl. Buatan - Siak
+0.80025	102.06108	40	Cafe	Nasi Goreng Petaya	Siak
+0.80030	102.05360	19	Bank	Bank BNI Siak	Siak
+0.80033	102.04376	13	Restaurant	PLN Ranting Siak Sri Indrapura	Siak
+0.80038	102.04496	51	Other places	IEC SIAK	Jl. Raja Kecik
+0.80039	102.04384	2	Mosque	masjid raya syahabuddin siak sri indrapura	jl.sultan ismail, kampung dalam, siak
+0.80046	102.05322	15	Government office	Kantor Kelurahan Kampung Dalam	Jl. Sutomo Kel. Kampung Dalam Kec. Siak
+0.80046	102.05360	37	Restaurant	Oh My Bread	jl sutomo (didepan kantor lurah), kelurahan kampung dalam
+0.80050	102.04170	31	Government office	Taman Pemakaman Umum Suak Santai	Jl. Sultan Ismail
+0.80051	102.04663	7	Restaurant	Warung albaik siak	Jl. Raja Kecik
+0.80060	102.05922	28	Sport	PS SIAK	Stadion Kampung Rempak
+0.80067	102.04650	42	Shop	Family Fashion	Jl. Raja Kecik Gg Family
+0.80070	102.04589	22	Restaurant	O'Chicken	Jl. Raja Kecik
+0.80074	102.04566	1	Cafe	Lantai Dua Koffie	Jl. Raja Kecik
+0.80078	102.04564	-16	Alfamart	Alfamart Raja Kecik	Jl. Raja Kecik Kel, RT.014/RW.004
+0.80095	102.04333	52	Other places	Rutan Kelas IIB Siak Sri Indrapura	Jl. S. Syarif Hasyim
+0.80098	102.02279	8	Government office	Pengadilan Agama Siak Sri Indrapura	Komplek Perkantoran, Jalan Buatan
+0.80098	102.04559	8	Restaurant	Martabak bangka NIKMAT	Jl. Raja Kecik
+0.80102	102.05405	39	Other places	Pegadaian Siak	Jalan Nenas
+0.80132	102.02247	20	School	SMA Negeri 1 Mempura	Benteng Hilir, Mempura, Siak Sri Indrapura
+0.80138	102.01634	20	Cafe	Kedai Kopi Yong Bengkalis Siak	Jl. Buatan - Siak
+0.80144	102.04480	15	Car and motorbike	Toko Baru Diesel	Jl. Raja Kecik No.68
+0.80148	102.05404	6	Bank	Bank BRI Unit Siak Sri Indrapura	Jl. Dr. Soetomo
+0.80155	102.01615	35	Restaurant	Bakso Granat	Jl. Buatan - Siak
+0.80157	102.05408	62	Other places	Foto Copy Berkah	Jl. Dr. Soetomo
+0.80165	102.05270	5	Government office	Kantor Satpol PP Kabupaten Siak	Jl. Syarif Ali
+0.80174	102.04098	42	Minimarket	Coca Cola Toko	JL. Ismail
+0.80179	102.02399	40	Travel	Kantor Imigrasi Kelas II Siak	Jalan Jaksa Agung R. Soeprapto
+0.80180	102.02016	10	Government office	Siak Kabupaten	Dinas Komunikasi dan Informatika Kabupaten Siak Komp. Perkan
+0.80180	102.05173	28	Other places	BAZNAS Kabupaten Siak	Jl. Sultan Syarif Ali
+0.80188	102.05427	47	Car and motorbike	Dealer Yamaha Siak	Jl.Dr.Sutomo
+0.80194	102.04050	41	Cafe	Sate Sahabat	Jl. Sultan Ismail No.Kelurahan
+0.80201	102.04390	30	Car and motorbike	Siak Jaya Motor	Jl. Raja Kecik
+0.80202	102.01784	20	School	IAI Sulthan Syarif Hasyim Siak Sri Indrapura Riau	Jl. Raudhatul Thullab, Kampung Tengah, Kecamatan Mempura
+0.80203	102.04385	19	Cafe	Kedai Kopi Luak Agam Pak Zam	Jl. Raja Kecik
+0.80208	102.02074	44	Government office	Diskominfo Siak	Sri Indrapura
+0.80212	102.02332	27	Other places	Kejaksaan Negeri Siak	Jalan Jaksa Agung R. Soeprapto
+0.80213	102.02057	14	Government office	Dinas Perhubungan Kabupaten Siak	Sri Indrapura
+0.80221	102.04035	28	Restaurant	Rumah Makan Al Baik	Jalan Sultan Ismail Kp. Rempak Siak
+0.80228	102.02226	41	Other places	PN Siak	Sri Indrapura
+0.80231	102.05025	46	Other places	SMP 2 Siak	Jalan Sultan Syarif Kasim 64
+0.80234	102.02224	25	School	SD Negeri 02 Kampung Dalam	jl. pangeran no. 8
+0.80234	102.02224	5	Government office	Dp3ap2kb Kab. Siak	Kp. Rempak, Kec. Siak, Kabupaten Siak, Riau
+0.80240	102.02249	34	Other places	Pengadilan Negeri Siak Sri Indrapura Kelas II	Kota Siak Sri Idrapura
+0.80250	102.05424	23	Car and motorbike	fira yamaha	Siak
+0.80252	102.01918	26	Other places	Dpmptsp Kabupaten Siak	Komplek Perkantoran Tanjung Agung Kelurahan Sungai Mempura
+0.80263	102.01850	9	Government office	DKP Siak	Komplek perkantoran tanjung agung, kantor Bappeda lt 1, Kec
+0.80263	102.04041	43	Shop	Kea Wood Industries PT	Jalan Ismail
+0.80268	102.01848	12	Government office	Samsat Siak Sri Indrapura	Komplek Perkantoran Tanjung Agung Sei Mempura
+0.80269	102.04042	61	Other places	Siak Raya Timber PT	Jalan Ismail
+0.80275	102.05051	50	Other places	SMPN 20 Siak	Jalan Sultan Syarif Ali
+0.80293	102.03943	53	Other places	Kantor Kabupaten Siak	Siak
+0.80294	102.02083	17	Government office	Kantor Dinas PU Tarukim Kabupaten Siak	Siak Sri Indrapura
+0.80311	102.05297	24	Park	Taman Hutan Kota Arwinas	Kampung Dalam Siak
+0.80319	102.04123	9	School	Istana Education College Siak	Jln. Raja Kecik, Kampung Rempak
+0.80334	102.01915	2	Government office	Kantor DPPKAD Kabupaten Siak	Komplek Perkantoran Tanjung Agung
+0.80339	102.04167	47	Car and motorbike	Fahri Asli Motor Bungaraya	Jl. Sultan Syarif Kasim, Bunga Raya, Kec. Bunga Raya, Kabupa
+0.80341	102.01920	11	Government office	Badan Keuangan Daerah Kabupaten Siak	Badan Keuangan Daerah Kab.Siak
+0.80348	102.02266	14	Government office	Inspektorat Kabupaten Siak	Komplek Perkantoran Pemda Tanjung Agung
+0.80350	102.02100	23	Government office	Dinas Pekerjaan Umum	Sri Indrapura
+0.80361	102.04134	4	Cafe	Kedai Kopi Prona	Jl. Raja Kecik
+0.80361	102.04140	56	Beauty and barber	Dyana Salon	Jl. Raja Kecik No.Kelurahan
+0.80365	102.03860	3	Restaurant	Seafood Rija	Jl. Sultan Ismail
+0.80366	102.04134	8	Shop	Butik Planet Fashion	Jl. Raja Kecik No.Kelurahan
+0.80368	102.04115	28	Other places	FIFGROUP - Siak	Cs (O82)_111, RW.O69985
+0.80370	102.03844	26	Restaurant	Warung Ice Cream & Sop Buah Ninda	Jalan Indragiri / Sultan Ismail No.44, Kampung Rempak
+0.80374	102.04854	31	School	Akbid Salma Siak	Kampung Dalam Siak
+0.80379	102.03835	6	Cafe	Warung Jogja	Gg. Indragiri No.Kelurahan
+0.80381	102.04108	37	Other places	BPJS Ketenagakerjaan	Jl. Raja Kecik
+0.80382	102.04087	48	School	Kursus Komputer	Jl. Raja Kecik No.167
+0.80386	102.04054	42	Shop	Sundra Electronic Centre	Jl. Raja Kecik No.Kelurahan
+0.80388	102.05977	38	Other places	Putri Bungsu Rental	jln sma2 suak lanjut
+0.80389	102.03819	55	Travel	Bumi Siak Wisata	Jl. Teungku Ismail
+0.80402	102.05537	43	Restaurant	Bebek goreng pak jenggot	Jl. Dr. Soetomo
+0.80403	102.04755	20	Government office	Kantor KUA Siak	Siak
+0.80409	102.04877	10	School	Kampus Itptpn	Jalan Sultan Syarif Kasim 64
+0.80412	102.04060	6	Cafe	Kedai Kopi Wutama	Jl. Raja Kecik No.Kelurahan
+0.80420	102.00481	51	Other places	Ustadz Abdul Ghofur Saputra Al Hafidz	Jalan M Nur Abidin RT 1 RW 1
+0.80420	102.04088	36	Park	Jalan raja kecik	Jl. Raja Kecik
+0.80435	102.00449	28	Other places	Pondok Pesantren Tahfidz Nurul Furqon	Jalan M Nur Abidin, Kampung Rawang Air Putih, RT 001, RW 001
+0.80439	102.02176	6	Government office	Kantor Bappeda Siak	Sungai Mempura, Mempura
+0.80444	102.02199	30	Government office	Dinas Koperasi dan UKM	Unnamed Road
+0.80445	102.05547	29	Shop	Salsya & Dara Collection	Jl. Dr. Soetomo
+0.80451	102.04809	53	Car and motorbike	Berkah automotive	Jl. stadion lubuk dalam. kabupaten siak riau
+0.80453	102.04755	33	Restaurant	Lubuk Nila	Jalan Raja Kecik
+0.80454	102.03747	34	Shop	Tenun Bu Atun	Gg. Indragiri No.08
+0.80454	102.05555	37	Other places	SYABIL Kontruksi & Interior	Jl. Dr. Sutomo Kelurahan Kampung Dalam
+0.80457	102.03724	29	Cafe	Pondok Mie Aceh	Gg. Indragiri No.Kelurahan
+0.80463	102.02135	21	Government office	Dinas Lingkungan Hidup	Sri Indrapura
+0.80494	102.03936	54	Other places	Frocky Faldio	Jl. Raja Kecik
+0.80495	102.03677	7	Restaurant	Pondok Seafood Asam Pedas Pak Iwan	Jl. Sultan Ismail
+0.80502	102.02073	34	Other places	Prokopim Siak	Komplek Perkantoran Tanjung Agung, Kecamatan Mempura, Kabupa
+0.80505	102.02041	5	Government office	Kantor Bupati Siak	Komplek Perkantoran Tanjung Agung
+0.80506	102.03648	10	Restaurant	Resto SS Asam Pedas Profesor	Jalan Indragiri, Kampung Rempak Sri Indrapura
+0.80536	102.04503	25	Cafe	Kedai Kopi Shakila	Ali, Jl. S. Syarif Hasyim
+0.80539	102.03635	8	Cafe	Warung Kopi WAK AKUB	inderagiri, Gg. Indragiri
+0.80539	102.05645	33	Restaurant	Lin's Kitchen	Jl. Sapta Taruna
+0.80540	102.04504	25	Government office	Panwaslu Kecamatan Pusako	Jalan Sultan Syarif Qasim 2
+0.80544	102.03867	3	Car and motorbike	Indomotor	Jl. Raja Kecik No.Kelurahan
+0.80554	102.03620	26	Mosque	Masjid Raudhatussalam	Siak
+0.80554	102.03842	46	Beauty and barber	PAKCIK barbershop	Siak
+0.80569	102.01899	10	Government office	LPSE Kabupaten SIAK	KOMPLEK PERKANTORAN TANJUNG AGUNG KECAMATAN MEMPURA
+0.80570	102.04793	25	Cafe	Cafe Garden Lepas Petang	Siak
+0.80573	102.03760	14	Hospital	Klinik Dr.phindo,spog	Jln.Raja Kecik
+0.80591	102.03594	43	Hotel	Penginapan Monalisa	Jalan Sultan Ismail 1
+0.80591	102.03760	26	Restaurant	Grobak Burger	Jalan Raja Kecik
+0.80596	102.03558	66	Other places	Sekretariat Forum Anak Siak	Jl. Sultan Ismail
+0.80615	102.03763	41	Other places	Sekolah Alam Sahabat Quran	Jl. Raja Kecik
+0.80620	102.03533	13	Restaurant	Hafis Resto	Jl. Indragiri
+0.80621	102.03507	23	Cafe	Menara kafe	Siak
+0.80652	102.03453	33	Restaurant	bakso muda mudi	Jl. Sultan Ismail, RT.03/RW.01
+0.80664	102.05318	15	School	Pondok Pesantren Salafiyah Bahrul Ulum Siak	Jl.Rajawali
+0.80664	102.05318	29	Shop	Oranje Phone Cell	Jl. Sri Indra Dewa, Balai Kayang
+0.80664	102.05318	51	Other places	Klinik Keluarga dr.Suryadi,MMkes	Sikijang Mati-Simpang Lago 2
+0.80667	102.03429	67	School	Santri Store Siak	Perumahan Pemda Jl. Kerinci Kanan Kampung Rempak Kec. Siak K
+0.80669	102.03682	3	Bank	Bank Mandiri	Jl. Raja Kecik
+0.80672	102.05469	42	School	TPQ An-Nahdliyah AR-RASYID Siak Riau	Perumahan PEMDA Kampung Rempak Kec.Siak
+0.80685	102.05334	12	Restaurant	O'chicken siak	Siak, Sri Indrapura, Indonesia
+0.80685	102.05334	17	Hotel	Kerajaan Siak Sri Indrapura	Siak
+0.80685	102.05334	17	Mosque	Mesjid Syuhada Jkn.suak Lanjut Siak Sri Indrapura	Sri Indrapura
+0.80685	102.05334	20	School	SDN 01 Suak Lanjut	Suak lanjut
+0.80685	102.05334	21	School	Yayasan Nurul Furqon Siak	Siak
+0.80685	102.05334	27	Shop	Fadillah Gorden Decoration	jln dr sutomo
+0.80685	102.05334	28	Restaurant	Pondok Seafood Asam Pedas	Siak
+0.80685	102.05334	28	Restaurant	Warung Kita 79	Jalan Lintas Sumatra KM 79
+0.80685	102.05334	29	Car and motorbike	Surya Sakti Motor Siak	Jl.siak tumang kwalian kampung rempak
+0.80685	102.05334	29	Restaurant	Bersama Hijrah Ke Produk Halal Islam	Desa Merangkai Rt 08 Rw 03 Kec.Dayun Kab.siak
+0.80685	102.05334	3	Government office	Dinas Kesehatan Kabupaten Siak	Komplek Perkantoran Sei Betung
+0.80685	102.05334	31	Other places	SD Negeri 10 Lubuk Dalam	Jl. Pertamina RT 004 RK 003
+0.80685	102.05334	32	Other places	Fayola fotoCopy	Jl.Kwalian, Rt 003 Rw 004, Kelurahan Kampung Rempak
+0.80685	102.05334	34	Other places	KONI Kab. Siak	Jl. Tengku Ismail Gedung Siak Sport Hall
+0.80685	102.05334	34	Other places	Kampung Pangkalan Makmur	Siak, Sri Indrapura, Indonesia
+0.80685	102.05334	38	Other places	Sungai mempura siak	Jl.tengku buang asmara sungai mempura kec.mempura Kab. SIAK
+0.80685	102.05334	39	Other places	Dinas Kependudukan Dan Pencatatan Sipil Kab. Siak	Koplek Perkantoran Sei, Betung
+0.80685	102.05334	42	Other places	Dewan Masjid Indonesia Kab Siak	Siak Sri Indrapura
+0.80685	102.05334	45	Other places	Dokter Hewan Yuna	Sultan Syarif Qasyim Pasar Pagi Paket C Jayapura Bungaraya
+0.80685	102.05334	46	Other places	Agenpos adeera	jl padat karya .benteng hilir.mempura\n
+0.80685	102.05334	46	Other places	Hot Movie 99	Siak
+0.80685	102.05334	47	Car and motorbike	Dealer Yamaha Siak	Jl.Dr.Sutomo
+0.80685	102.05334	5	Sport	Harmonis Fitness	Jln.Sultan Ismail (Depan Turap Singapura Siak)
+0.80685	102.05334	53	Other places	rumahsaladtumpehabizar17siak	Siak
+0.80685	102.05334	54	Other places	BIMA Finance perawang	jalan raya km 5.5 perawang
+0.80685	102.05334	63	Car and motorbike	Fauzi Suzuki riau	Sri Indrapura
+0.80692	102.04452	24	Restaurant	Warung SRC Naya	jln.sultan yahya - balaikayang 2
+0.80706	102.03388	56	Car and motorbike	Cucian Mobil, Motor dan Karpet	Siak
+0.80723	102.03592	8	Cafe	Kayuh Kunyah	Jl. Raja Kecik
+0.80731	102.03581	8	Shop	Kemilau Permata	Jl. Raja Kecik No.Kelurahan
+0.80743	102.05175	20	Sport	Stadion Siak	Jl. Tengku Buang Asmara
+0.80744	102.03320	40	School	SD Negeri 03 Kampung Rempak	Siak
+0.80757	102.02657	36	Other places	Tengku Agung Sultanah Latifah Bridge	Jl. Buatan - Siak No.raya
+0.80761	102.04262	60	Other places	Agreeby Parfume Siak	Balai Kayang II, Jl. Sultan Yahya
+0.80762	102.05501	37	Other places	Perumahan Pesona Indrapura siak	jl Sultan Syarif Hasyim
+0.80777	102.03574	21	Government office	Kompleks Perumahan Abdi Praja	Siak
+0.80785	102.05134	55	Other places	PT. Permodalan Siak	Jl. Tengku Buang Asmara
+0.80795	102.01506	25	Mosque	Masjid Al Munawwarah	Sungai Mempura
+0.80800	102.05090	63	Other places	Workshop PU Tarukim	Jl. Tengku Buang Asmara
+0.80820	102.05038	23	Restaurant	Rumah Makan Pondok Bambu Jihan	Kampung Rempak Siak
+0.80832	102.04401	34	Travel	Wisata Edukasi Mangrove Sungai Bersejarah	Jalan Kelapa Kampung Kayu Ara Permai Kecamatan Sungai Apit
+0.80843	102.03271	6	School	SMA N 1 Siak	Jl. Hang Tuah No.19
+0.80852	102.02663	46	Other places	Jembatan Siak	Sri Indrapura
+0.80859	102.03458	28	Government office	Pendopo Perumahan Bupati Siak	Siak
+0.80863	102.03372	2	Restaurant	Ocky's Resto	Jl. Raja Kecik No.Kelurahan
+0.80864	102.03553	28	Government office	Pendopo Perumahan Bupati Siak	Siak
+0.80868	102.03365	10	Shop	D'Siak Malay	Jl. Raja Kecik No.10
+0.80868	102.03819	24	Mosque	Masjid Al Alim	Siak
+0.80883	102.03337	52	Other places	D'siak Cattery	Jl. Raja Kecik
+0.80889	102.04026	7	Restaurant	Kedai Lawo	Balai Kayang, Jl. Mempelu No.2
+0.80897	102.04031	32	Other places	Aqlan Photography	Balai Kayang, Jl. Mempelu No.2
+0.80938	102.03404	47	Other places	Rumah baca Hafrita Dara	Jl. Raja Kecik
+0.80967	102.04984	41	Mosque	Masjid Taqwa Siak Sri Indrapura	Siak
+0.80976	102.03399	27	Government office	Kantor Perpustakaan dan Arsip Kabupaten Siak	Siak
+0.80989	102.02705	26	Government office	Kampung Lubuk Tilan	Dayun Siak
+0.80989	102.02705	33	Other places	SMK Negeri 1 Dayun	Komplek Perkantoran Kampung Sawit Permai Kec. Dayun Kab. Sia
+0.80989	102.02705	41	Other places	Humas Polres Siak	Jl. Lintas Siak - Perawang KM. 70 Dayun
+0.80989	102.02705	53	Other places	Marketing Adira Perawang - Pangkalan Kerinci	Jl. Akasia no. 58 E-F, RT. 001 RW. 003, 28300. Siak, Riau
+0.80990	102.02704	21	Church	HKBP Zamrud	DAYUN
+0.81010	102.03370	23	Sport	Lapangan Tenis Siak Lama	Siak
+0.81025	102.05090	28	Car and motorbike	Bengkel ARS Siak	Jl. Pusaka No.kelurahan
+0.81067	102.02863	13	Government office	Kantor Dinas Pendidikan Kab.Siak	Sri Indrapura
+0.81068	102.04548	42	Health	albugo.id	Jalan Bungur Besar Raya 40E
+0.81077	102.02921	21	Hotel	Hotel Yasmin Siak	Jalan Indragiri
+0.81081	102.03185	41	Restaurant	RM Urang Awak	Siak
+0.81085	102.03202	33	Cafe	E.Sy Coffee	Siak
+0.81094	102.04170	28	Shop	Oranje Boutique & Kidswear	Jl. Alamuddin Syah III, Balai Kayang, Kampung Rempak, Siak S
+0.81098	102.02534	6	Park	Taman Tengku Agung	Jl. Panglima Jimbam
+0.81101	102.05823	25	Shop	Pasar Raya Belantik	Siak
+0.81124	102.03265	10	Restaurant	On'chicken Siak	Jl. Hangtuah, Kelurahan Kampung Rempak
+0.81146	102.03368	17	Government office	Balai Sultan Yahya Gedung LAMR Kab. Siak	Siak
+0.81170	102.03281	54	Other places	Istana celluler	Jl. Hang Tuah No.13
+0.81196	102.02865	2	Mosque	Sultan Syarif Hasyim Mosque	JL. Komplek Islamic Center
+0.81204	102.02857	18	Mosque	Mesjid Islamic Center	Jl.Islamic Center. Kp.Rempak
+0.81236	102.02074	27	Sport	Venue BMX Kab. Siak	Jalan Hang Tuah
+0.81239	102.03166	4	Restaurant	kedai kopi meranti	Jl. Laksamana No.87
+0.81246	102.03630	7	Hotel	Homestay Tok Jenggot Syariah	Jl. Sri Indra Dewa No.01
+0.81254	102.03288	23	Cafe	Kupi Aceh	Jl. Hang Tuah
+0.81258	102.03097	36	Restaurant	Gerai cik Dagho	Siak
+0.81267	102.03902	31	Clinic	Praktek Dokter Gigi Yuliansyah	Jl. Tengku Buang Asmara
+0.81291	102.02869	51	Other places	TK Sains Tahfizh Islamic Center	Center Madinatul Ulum, Jl. Islamic
+0.81339	102.02225	4	Government office	DPRD Kabupaten Siak	Jl. Panglima Ghimbam No. 2
+0.81387	102.02988	52	Other places	SD Sains Tahfizh Islamic Center	Jl. Kompleks Islamic Center Madinatul Ulum, Kampong Rempak
+0.81390	102.03000	18	Mosque	Masjid Sultan Syarif Hasyim	Jalan Kompleks Islamic Center Madinatul Ulum Kampong Kp. Rem
+0.81401	102.01987	14	Government office	BPBD Kabupaten Siak	Unnamed Road, Kp. Rempak
+0.81403	102.01987	31	Government office	Kantor Pelayanan Terpadu Satu Pintu Kabupaten Siak	Komplek Perkantoran Pemda Siak Sungai Betung
+0.81404	102.03551	30	Other places	Smk Pariwisata Kab.Siak	Kampung Rempak Siak
+0.81433	102.01917	46	Other places	Kantor Bawaslu Kabupaten Siak	Siak
+0.81440	102.02103	1	Government office	Dinas Pertanian Kabupaten Siak	Jl. Datuk Tun Habib
+0.81450	102.04939	3	School	Ponpes Abu Musa Al Asy'ari	Jl Mustaqim No.kel
+0.81451	102.03345	31	Other places	Bkpsdmd Kabupaten Siak	Jalan Hang Tuah 13
+0.81468	102.03391	26	Other places	Perpustakaan Daerah Siak	Jl. Tengku Buang Asmara
+0.81498	102.02286	4	Government office	KPU Kabupaten Siak	
+0.81522	102.03419	6	Hotel	Grand Royal Hotel	Jl. Hang Tuah No.21
+0.81537	102.02192	15	Government office	Kemenag Siak	Sri Indrapura
+0.81542	102.02960	61	Other places	Adira Dinamika Multi Finance	JL. Prona
+0.81544	102.02197	16	Government office	Kantor Kementerian Agama Kabupaten Siak	Sri Indrapura
+0.81570	102.02401	16	Government office	Disdukcapil Kab Siak	Siak
+0.81572	102.02302	13	Government office	Kantah Bpn Siak Sri Indrapura	Sri Indrapura
+0.81572	102.02405	26	Government office	Dinas Kependudukan dan Pencatatan Sipil	Jalan Sultan Syarif Qasim
+0.81603	102.02225	7	Government office	BPS Kabupaten Siak	Jalan Sultan Syarif Kasim
+0.81606	102.03142	27	Mosque	Masjid Baitun Nimah	JL. Yj. Sari, Koto Gasib
+0.81616	102.02264	7	Government office	Kantor Pertanahan Kabupaten Siak	Kompleks pemda sei betung jalan agraria, Kp. Rempak, Siak
+0.81626	102.02435	7	Government office	Dinas Sosial, Tenaga Kerja dan Transmigrasi	komplek perkantoran sei betung
+0.81637	102.02235	23	Government office	Dp3ap2kb Kab. Siak	Kp. Rempak, Kec. Siak, Kabupaten Siak, Riau
+0.81646	102.03381	61	Other places	Markaz Dakwah DPD PKS Siak	Siak
+0.81675	102.03395	70	Other places	Herich Translations	Jl. Hang Tuah No.21
+0.81680	102.03183	18	Government office	Asrama Haji Siak- kab. Siak- Riau	Sri Indrapura
+0.81687	102.02294	21	Health	Dinas Kesehatan Kabupaten Siak	Jl. Sultan Syarif Kasim No.28671
+0.81687	102.03283	25	Mosque	Islamic Center Mosque	Sri Indrapura
+0.81692	102.02878	19	Mosque	Masjid Asrama Putri Islamic Center	Jl. Buatan-Siak
+0.81710	102.02482	13	Government office	Kantor Dinas Pendidikan Kab.Siak	Sri Indrapura
+0.81726	102.02492	5	Government office	Dinas Pendidikan dan Kebudayaan	Jalan Pendidikan
+0.81743	102.01578	49	Other places	Perumahan Pemda Siak	Jl. Dayun Perumda
+0.81774	102.02898	21	Government office	Kecamatan Sungai Mandau	Jalan Arif Rahman Hakim 17
+0.81775	102.02897	39	Other places	Jembatan Siak Tengku Agung Sultanah Latifah	Siak
+0.81777	102.03501	7	Shop	Ucin Petshop	Jl. Hang Tuah
+0.81782	102.03519	21	Restaurant	RM Lintau	Kampung Rempak Siak
+0.81804	102.03503	52	Other places	DK Sapusa	Lintas Siak
+0.81812	102.03564	10	Car and motorbike	Yamaha Alfa Scorpii kampung rempak Siak	Jl. Hang Tuah
+0.81901	102.01839	56	Other places	Kompleks Perumahan Pemda No. 55	Jln.Kandis Komplek Perumahan Pemda No.54
+0.81915	102.03424	31	School	SMA Negeri Siak	Jalan Hang Tuah, Siak Sri Indrapura
+0.81989	102.04240	17	Mosque	Musholla Ash Shobirin	Gg. Meranti
+0.82006	102.03323	20	Sport	Siak Sport Hall	Siak
+0.82148	102.03349	47	Other places	Stadion Bola Siak	Kampung Rempak Siak
+0.82161	102.02609	31	Mosque	Masjid Al-Jihad	Siak
+0.82191	102.03667	3	Hotel	Hotel Harmoni 21	Jl. Hang Tuah
+0.82214	102.03275	28	Mosque	Masjid Al-Mujahidin Indah Kiat	Mes 26 K PT.Indah Kiat
+0.82250	102.00816	39	Other places	Kodim 0322/Siak	Jl. Siak - Tumang
+0.82313	102.02424	42	Shop	Galeri Hijab Siak	Jalan Prenjak
+0.82415	102.02646	6	Mosque	Musholla Darul Muhajirin	Jl. Bangau No.Road
+0.82427	102.03482	26	Other places	Puskesmas Siak	Jl.Siak Tumang No.001 Kelurahan
+0.82452	102.03571	23	Sport	Lapangan Sepak Bola Kwalian	Siak
+0.82453	102.03476	31	Car and motorbike	Arssy Motor	Jalan Hang Tuah
+0.82466	102.03746	9	Shop	Mita Olshop Siak	Jl. Kwalian No.Kelurahan
+0.82473	102.03653	41	Other places	Simpang Kwalian	Jalan Kwalian
+0.82481	102.07149	29	Government office	Kantor Desa Koto Ringin	Mempura
+0.82490	102.03620	27	Car and motorbike	Lucky Motor	Jalan Lintas Siak Tumang / Simpang, Jl. Kwalian No.Kelurahan
+0.82491	102.03605	24	Car and motorbike	Kawasaki Greentech Siak	Jl. Kwalian
+0.82494	102.03601	33	Car and motorbike	Suzuki Mobil Siak	Jalan lintas Siak Tumang
+0.82496	102.03449	15	Shop	Honda Sm Amin Cab. SIAK	Sri Indrapura
+0.82497	102.03613	9	School	Lkp Siak Com	Jl. Siak - Tumang, Simpang, Jl. Kwalian No.Kelurahan
+0.82498	102.03529	28	Shop	Cahaya keramik	Jl. Kwalian No.Kelurahan
+0.82501	102.03489	17	Cafe	Pondok Makan Zahra	Jl. Raya Siak - Tumang depan Puskesmas Siak (kwalian)
+0.82505	102.03418	32	Market	Bumitani	Siak
+0.82513	102.03652	12	Restaurant	Rumah Makan Guci Raya	Jl. Kwalian No.RT. 01, RW.03
+0.82514	102.03677	8	Restaurant	Pecel Lele Cak Rokhim	Jl. Kwalian No.Kelurahan
+0.82515	102.02823	9	Cafe	Andesku Caffee and Coffee	Jalan Lintas Siak Tumang
+0.82530	102.02603	-11	Gas station	SPBU 14	Kampung Rempak
+0.82543	102.03676	14	Cafe	Kedai Kopi Akok	Siak
+0.82544	102.03684	21	Government office	Dp3ap2kb Kab. Siak	Kp. Rempak, Kec. Siak, Kabupaten Siak, Riau
+0.82546	102.03654	20	Shop	Toko Baju Siak Nada Busana	Jl. Kwalian No.Kelurahan
+0.82547	102.02911	16	Park	Queens Water Park	Jalan Lintas Siak - Tumang 13
+0.82550	102.03654	16	Cafe	Kedai kopi Kwalian	Jl. Kwalian
+0.82583	102.03681	26	Cafe	Meuligo Atjeh Kupi	Kampung Rempak Siak
+0.82615	102.06955	27	Government office	Markas Manggala Agni Daops Siak	Jl. Pemda
+0.82619	102.03663	3	Cafe	WR CoffeeShop	Jl. Kwalian
+0.82644	102.06942	27	Government office	Kantor Daops Siak	Jl. Pemda Kp. Kotoringin Kec. Mempura Kab. Siak
+0.82764	102.03667	15	Shop	Butik Bayi	Jl. Kwalian
+0.82766	102.03671	46	Other places	Kantor Notaris Dadang Solihin	Jl. Kwalian
+0.82957	102.03325	29	School	SD Negeri 08 Kwal	Siak
+0.82984	102.04310	67	School	Bimbel Baca Tulis AHE Siak	Perumahan PEMDA
+0.82999	102.03696	49	Car and motorbike	Honda SM Amin Siak	jalan kwalian no.168 siak-riau
+0.83024	102.03680	60	Car and motorbike	Promo Suzuki Mobil Riau	R2FP+XCC Suzuki Mobil Siak, Jalan lintas Siak Tumang, Kp. Re
+0.83301	102.03540	25	School	PAUD Terpadu Tunas Bangsa	Siak
+0.83383	102.03635	47	School	Yayasan Pondok Pesantren Tahfidzul Qur'an Al-Hubbu	Sri Indrapura
+0.83600	102.03803	9	Clinic	Praktek Dr. Wilson	Siak
+0.83615	102.04156	20	Mosque	Masjid Baiturrohim	Jl. Parit Baru
+0.83670	102.03632	44	Restaurant	Jajanan nicko	Jl. Kwalian gg meranti kampung rempak kec. Siakpak, Gg. Mera
+0.83708	102.04168	38	Shop	Angga Ponsel	Jalan Perjuangan 30
+0.83895	102.04072	25	Restaurant	Fauzan Sop AYAM	JL Lintas Siak Bungga Raya, RT 02 RW 01, Langkai
+0.86336	102.03288	26	School	SD Negeri 02 Kampung Dalam	jl. pangeran no. 8
+0.86336	102.03288	38	Car and motorbike	Dania yamaha	Siak
+0.86336	102.03288	38	Other places	Pondok Pesantren Nur Hidayah	Siak
+0.86336	102.03288	42	Shop	Batak Parholong Nadenggan	Siak
+0.86336	102.03288	45	Other places	SMPS YPPI Perawang	KPR I Jl. Gaharu
+0.86336	102.03288	49	Other places	Gereja Pentakosta	jl.keluarga
+0.86336	102.03288	49	Other places	PCNU Siak Tour & Travel	Siak
+0.86336	102.03288	52	Other places	SMK Kesehatan Al Fath Siak	Jl. Meranti, Kp. Rempak, Siak

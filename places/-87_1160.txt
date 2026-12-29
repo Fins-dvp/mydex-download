@@ -1,0 +1,661 @@
+-8.60003	116.09328	47	Shop	Kaos X Surf	Jl. Sultan Kaharudin
+-8.60003	116.09431	27	Shop	Alfin mutiara lombok	Jalan Sultan Kaharudin 6
+-8.60004	116.09412	32	Other places	Pusat Pengerajin Mutiara	Sekarbela, Mataram -NTB
+-8.60005	116.09487	6	Shop	Risza Pearl	Jl. Sultan Kaharudin
+-8.60006	116.09374	21	Shop	sekarbela	Sekarbela,Pande Besi Gg.Masjid Al-raisiah
+-8.60006	116.09438	10	Shop	Hida Mutiara	Jl. Sultan Kaharudin No.79
+-8.60007	116.08716	40	Car and motorbike	Pandawa Car Wash	Jl. Sultan Kaharudin-Batu Ringgit Utara
+-8.60007	116.09117	43	Shop	Gallery Ummat	Jl. Sultan Kaharudin No.10
+-8.60007	116.09338	6	Mosque	Masjid Darut Taqwa	Jl. Sultan Kaharudin No.99
+-8.60008	116.09438	11	Shop	Citra Mutiara	Jl. Sultan Kaharudin
+-8.60009	116.09410	43	Shop	Gallery Mutiara	Jl. Sultan Kaharudin
+-8.60009	116.09438	28	Other places	Tazkia Mutiara	Jl. Sultan Kaharudin No.80
+-8.60010	116.09364	7	Shop	Ikhlas Pearl	Jl. Sultan Kaharudin
+-8.60011	116.09212	50	Other places	Mutiara Asli lombok	jln sultan kaharuddin depan pemakaman muslim sekarbela, Mata
+-8.60011	116.09215	39	Other places	Lentera Senja	Seoul
+-8.60012	116.08864	49	Other places	Perumahan Royal Golden	Mataram
+-8.60012	116.09211	45	Shop	SheJewellery.id	Jl Sultan kharudin Sekarbela
+-8.60013	116.09180	28	Shop	EKAL CELL	Jl. Sultan Kaharudin No.16
+-8.60014	116.09332	47	Shop	786 Smartphone	Jl. Sultan Kaharudin
+-8.60015	116.07932	13	Restaurant	Catering Gizi	Jl. Sultan Salahudin No.14B
+-8.60016	116.08939	33	Shop	Bintang Gadget Store	Jalan swasembada 138 Jln swasembada kr.pule perempatan lapan
+-8.60017	116.09505	52	Other places	Toko buah Nur jannah	Jalan Sultan Kaharudin 18A
+-8.60018	116.09384	24	Shop	Lyra mutiara shop	jl. sultan kaharudin sekarbela
+-8.60019	116.09368	9	Shop	Tukang Emas Alexander	Jl. Sultan Kaharudin
+-8.60019	116.09460	41	Shop	Mutiara88 Lombok	Jl. Sultan Kaharudin No.09
+-8.60021	116.08456	58	Car and motorbike	Surya Mobil Car Wash & Salon	Jalan Sultan Salahudin 1
+-8.60021	116.09525	22	Government office	Taman Pemakaman Muslim Sekarbela	Jl. Sultan Kaharudin
+-8.60024	116.08896	28	School	SD Negeri 27	Jl. Sultan Kaharudin No.6
+-8.60024	116.09173	5	Shop	YONO camera STORE	Jalan Sultan Kaharudin 6
+-8.60025	116.08562	-12	Alfamart	Alfamart Batu Ringgit	Jl. Batu Ringgit
+-8.60031	116.08426	36	Car and motorbike	Cahaya Abdi Motor	Jalan Sultan Salahuddin 25
+-8.60037	116.07526	43	Cafe	Titik Temu Cafe	Jalan Arya Banjar Getas 33
+-8.60039	116.09080	13	Mosque	Masjid Nurul A'la Karang Pule	Jl. Sultan Kaharudin
+-8.60040	116.07501	9	Restaurant	Rumah Makan Taliwang Raya	Jalan Arya Banjar Getas 33
+-8.60040	116.08306	33	Other places	SMP Negeri 1 Sikur	Jl. Raya Mataram Selong No.74, Sikur
+-8.60040	116.08457	29	Other places	LAYANA Transport	Jl. Sultan Salahudin No.1a
+-8.60044	116.07937	31	School	Sdn 37 Ampenan	Jalan Kapuas Raya 3
+-8.60046	116.08648	14	Shop	Kang Maman	jl sultan kaharudin batu ringgit utara tanjung karang sekar
+-8.60047	116.08476	29	Other places	Nursula Property	Jalan Sultan Salahuddin 2
+-8.60047	116.08582	72	Travel	Neheri Trip Advisor	Mataram
+-8.60047	116.09689	14	Government office	Setra Pagesangan	Sekarbela Pagesangan
+-8.60048	116.08559	43	Shop	Bestbuds Store	Mataram
+-8.60048	116.08563	43	Beauty and barber	Giba Cosmetic	Sekarbela
+-8.60049	116.08675	8	Minimarket	KS Via	Jl. Sultan Kaharudin
+-8.60049	116.09046	8	School	SDN 2 Ampenan	Jalan Sultan Kaharudin 16
+-8.60054	116.08333	47	Other places	Lombok & Sumbawa Land Sales	Jalan Sultan Salahuddin 1
+-8.60055	116.08512	28	Bank	Btn Batu Indah Regency	Jalan Sultan Salahudin Sekarbela
+-8.60057	116.08338	62	Other places	SMPN 11 Mataram	Jalan Panji Asmara
+-8.60058	116.09340	44	Shop	Mutiara Lombok Fauzi	Gg. Fatoni No.5B
+-8.60059	116.09288	37	Other places	Pondok Pesantren Al Raisiyah	Mataram
+-8.60060	116.08526	4	Hotel	Rumah Kost Putri "Pondok NadiRa"	Jalan Sultan Salahuddin 2
+-8.60064	116.08335	33	Other places	Posyandu Edelways	Jl. Sultan Salahudin
+-8.60064	116.08363	26	Other places	Care PHC Tanjung Karang	Jl. Sultan Salahudin No.23
+-8.60066	116.07890	42	Other places	BTN Graha Satelit Batudawe	Mataram
+-8.60066	116.08007	30	Government office	BPKP Perwakilan NTB	Jalan Majapahit 23
+-8.60067	116.09658	20	Place of worship	Pura Dalem Arsana Pagesangan	Jl. Sultan Kaharudin
+-8.60069	116.08006	46	Beach	Neraka	Alam Baka
+-8.60069	116.08300	18	School	SDN 15 Ampenan	Jl. Sultan Salahudin Batudawa No.9
+-8.60071	116.08207	39	Restaurant	Ayam geprek moiq	Jl. Sultan Salahudin
+-8.60071	116.08911	44	Other places	Lapangan Karang Pule	Karang Pule
+-8.60073	116.08271	13	Shop	Lobibaya Production	Jalan Sultan Salahuddin 6
+-8.60078	116.07903	41	School	Pondok Pesantren Al Intishor	Jalan Sultan Salahuddin 141
+-8.60080	116.07531	4	Restaurant	Restaurant Lesehan Taliwang 33	Jalan Arya Banjar Getas 33
+-8.60081	116.08089	62	Other places	Hanifa reels	Jalan Sultan Salahuddin 7a
+-8.60084	116.07905	6	Minimarket	Elyansa Cell	Jl. Sultan Salahudin
+-8.60084	116.07971	51	Other places	Mitra Samya	Jl. Sultan Salahudin No.17
+-8.60085	116.08064	55	Other places	Lingkar Peduli Indonesia	Jalan Catur Warga 4A
+-8.60085	116.09594	26	Mosque	Masjid Nurul Islam	Jalan Karang Seme, Ampenan, Karang Pule, Kec. Mataram
+-8.60087	116.08053	23	Shop	Mutiara Lombok&hijab ranee	Jl gajah mada Blakang krida jempong perumahan griya permata
+-8.60090	116.07799	21	Mosque	Masjid Al-Abror	Jl. Sultan Salahudin No.RT. 05
+-8.60095	116.09011	64	Other places	Perhiasan Toko	Jalan Sultan Kaharudin,Karang Pule,Ampenan
+-8.60098	116.08800	25	Beach	Pasific Beach Cottages Lombok	Jalan Raya Senggigi
+-8.60099	116.07861	46	Other places	99 Copier and Printing	Jl. Sultan Salahudin No.10
+-8.60099	116.09464	7	School	SD Negeri 31 Ampenan	Jl. Sultan Kaharudin No.76
+-8.60104	116.09583	36	Other places	KUD Rukun	JL Raya Ubung
+-8.60105	116.08389	37	Shop	Mutiara Toko	Jalan Sultan Kaharudin
+-8.60107	116.08033	47	School	Lkp Tips Lombok	Jl. Sultan Salahudin Batu Dawe No.3A
+-8.60108	116.07664	41	Other places	Gudang Material Pln Tanjung Karang	Mataram
+-8.60108	116.09177	25	Mosque	Masjid Darul Jihad Karang Pule	Masjid darul jihad
+-8.60109	116.08213	17	Hotel	Batu Dawe	Jalan Sultan Salahudin
+-8.60110	116.07980	33	Other places	Puskesmas Tanjung Karang	Jl. Sultan Salahudin
+-8.60112	116.07986	33	Other places	Inti Dinamika Grafika	Mataram
+-8.60114	116.09303	71	Other places	Nomer Rumah Lombok	Jalan TGH Rafil Hambali Karang Pule
+-8.60114	116.09303	71	Other places	Perumahan Komersil Pusat Kota Mataram Hanya 2,5 Juta Terima Konci	Karang Pule, Sekarbela, Mataram
+-8.60115	116.07365	11	Beach	Pantai Tanjung Karang	Jl. Sultan Kaharudin
+-8.60120	116.08737	35	Shop	Iwansanid store	Mataram
+-8.60129	116.07632	7	Shop	UD. Alam Tanjung Karang	Jl. Sultan Salahudin
+-8.60132	116.07842	15	School	Universitas Bhakti Kencana	Sultan Salahuddin
+-8.60133	116.07667	71	Other places	Green Lombok Trans	Jl. Sultan Salahudin No.155, RW.bedega
+-8.60135	116.07592	35	School	SD Negeri 35 Ampenan	Jl. Sultan Salahudin No.1
+-8.60145	116.09286	28	Mosque	Masjid Baiturrahman	emas mutiara
+-8.60152	116.08205	27	Place of worship	Pura panti Batu Dawe	Gg. Jambu
+-8.60154	116.08586	59	Other places	Batu ringgit	Perum. Villa Batu Ringgit, Tanjung Karang, Sekarbela
+-8.60176	116.07967	67	Other places	Karya Perdana. CV	Jalan Cilinaya Indah, Tanjung Karang 32
+-8.60176	116.08729	13	School	Les Baca AHE Unit Tanjung Karang	Jl. Sultan Kaharudin No.52
+-8.60179	116.08918	7	Cafe	Kedai Una	jln.tgh.moh.rafil hamdani
+-8.60179	116.09126	52	Beauty and barber	Ingez Salon and Spa	Jl. Baiturrahman
+-8.60189	116.08635	16	Shop	Baturinggit selatan	Jl. Batu Ringgit
+-8.60194	116.08930	63	Other places	Pincut	Jln. teguh M, Rafli Hambali
+-8.60195	116.09161	4	Restaurant	Mahyyra Bakery	Jl. Baiturrahman Gg.Berkah
+-8.60196	116.09044	50	Other places	Grand casa perla	Jl. Baiturrahman No.29
+-8.60199	116.08638	27	Mosque	Masjid Nurul Huda	Jl. Batu Ringgit
+-8.60201	116.07812	39	Other places	Btn Graha Cendana Mataram	Mataram
+-8.60212	116.07919	13	Shop	Kantor Cabang HNI Mataram	Gg.Radio Dalam No.99 Lingkungan Bendega, Tanjung Karang Kec
+-8.60214	116.07538	7	Restaurant	Lesehan Sekarbela	Jl. Dr soedjono No.01
+-8.60222	116.09576	14	Restaurant	Warung Mas Joko	Jalan Baiturrahman
+-8.60223	116.09171	50	Other places	Sani Drama series	Rumah kue AL-Mahyyra \njl. Baiturrahman gang Barokah No.2\nK
+-8.60228	116.08116	42	Other places	Lombok Disability Center Endris Foundation	Jalan Satelit 1
+-8.60232	116.07532	3	Restaurant	Sukma Rasa II	Jl. Lingkar Selatan No.97
+-8.60234	116.09579	47	Other places	Nasi Selak	Jl Baiturrahman karang pule. Sekarbela mas mutiara
+-8.60235	116.07526	17	Cafe	Lombokhits Cafe	Mataram, Indonesia
+-8.60241	116.07523	14	Restaurant	RM. Sukma Rasa Loang Baloq	Jl. Dr. Sodjono
+-8.60256	116.09159	53	Other places	padangbay harbor	bali
+-8.60259	116.09846	46	Other places	Law Office Suaedin, SH & Partners	Jalan Merdeka 4
+-8.60260	116.07479	14	Shop	Taman Loang Baloq	Jalan Dr Soedjono Lingkar Selatan
+-8.60264	116.07375	17	Beach	Pantai Loang Baloq	Tanjung Karang Sekarbela Mataram
+-8.60264	116.08137	12	Hotel	Hotel O Kos Agi Mataram Near Masjid Hissoh Al-Faham	Gang Manggis, Lingk. Batu Dawa, Kel. Tanjung Karang, Mataram
+-8.60271	116.07449	17	Park	Taman Kota Mataram Pantai Lombalok	Mataram
+-8.60272	116.08652	23	Restaurant	Coco Nusantara	Jalan Batu Ringgit 11
+-8.60275	116.08591	47	Other places	Panti Asuhan Al Hidayah Baturinggit	Mataram
+-8.60277	116.08921	64	Other places	Smootin indonesia	Jln.Teguh Rafil Hamdani
+-8.60281	116.09258	57	Other places	UD. Lestari Mandiri	Jl. Sultan Kaharudin
+-8.60311	116.08128	14	Hotel	Batu Dawe	Jalan Sultan Salahudin
+-8.60320	116.08950	20	Hotel	Royal Kenari Sekarbela Mataram	Jl. Tgh. Moh. Rafil Hamdani
+-8.60330	116.08757	69	Other places	manAman Kayu	Jalan Sultan Kaharudin 2
+-8.60333	116.08808	43	Shop	Dian Parcel Lombok	Komplek Al hidayah Jl. Batu Ringgit No.4
+-8.60334	116.09675	28	Place of worship	Pura Laksana Wirabhakti	Baru, Jl. Merdeka XIV Kelurahan
+-8.60335	116.08888	19	School	SMP Negeri 21 Mataram	Jl. Tgh. Moh. Rafil Hamdani
+-8.60356	116.08591	67	Other places	Ichan	Jalan Sultan Kaharudin 05
+-8.60366	116.08918	27	Sport	Nakayoshi Futsal	Mataram
+-8.60366	116.09568	17	Health	Mandalika Medic Care	Perumahan sudak palace II, Terong Tawah, Labuapi, Kab. lombo
+-8.60390	116.08628	7	School	Universitas BIMA Internasional MFH	Jl. Medica Farma No.1 Batu Ringgit Selatan, Sekarbela
+-8.60396	116.09553	38	Restaurant	Pawon Sasak	Jalan Sultan Kaharuddin
+-8.60403	116.08842	53	Other places	Call Center 112	Mataram
+-8.60406	116.08602	1	School	Politeknik Medica Farma Husada	Jl. Batu Ringgit
+-8.60433	116.09035	9	Restaurant	Warung ZamZam	Jl. Merdeka Raya No.Pemekaran
+-8.60435	116.09709	58	Other places	SPO 1478	Jl. Merdeka Raya No.56
+-8.60435	116.09851	60	Other places	MM Production Lombok	Jl Merdeka Pagesangan
+-8.60436	116.09277	63	Other places	LEIT (Leadership-English Institute) Mataram	Jl. Merdeka Raya No.209A
+-8.60436	116.09500	36	Other places	Muara Majaya Banyumulek Rumah Bersubsidi	Jalan Merdeka Raya 98
+-8.60436	116.09940	56	Beauty and barber	LKP Kartika Salon & Spa Tradisional	Jl. Merdeka Raya No.26
+-8.60437	116.09541	34	Other places	UD Yasa Kerti	Jl. Merdeka Raya No.116-120
+-8.60437	116.09754	14	Cafe	Dapur madam n	jl.merdeka raya no.48, pagesangan baru
+-8.60438	116.09600	35	Other places	Rujak Es Krim Spinate	Jl. Merdeka Raya No.78
+-8.60442	116.08836	4	Shop	Toko DAR Karangpule	Jl. Merdeka Raya
+-8.60443	116.09024	17	Shop	Grosir Mutiara Lombok Izzah	Jalan Tgh Lopan 10
+-8.60444	116.09048	9	Shop	Outlet Bunay	Jl. Merdeka Raya Barat Pertokoan Kampus NW No, RW.4
+-8.60445	116.08834	1	Shop	House of Dharma Ar Royal	Jl. Merdeka Raya No.188
+-8.60445	116.08834	30	Other places	Cv Darma Ar Royal	Jl Merdeka Raya, Batu Ringgit, Karangpule
+-8.60445	116.09554	8	Cafe	Summer Cafe	Jl. Merdeka Raya No.116-120
+-8.60445	116.09660	5	Restaurant	Toko Anugrah	Jl. Merdeka Raya No.45
+-8.60448	116.09289	35	Cafe	Waroeng KpK	Jl. Merdeka Raya
+-8.60449	116.09240	51	School	Kami Kompeten	Jalan Merdeka Raya Kelurahan Karang Pule Kecamatan Sekarbela
+-8.60450	116.09050	7	Cafe	Kedai Kopimu	Jl. Merdeka Raya No.128
+-8.60451	116.09042	54	Other places	disainer gorden&interior	Jln merdeka raya btn taman nirwana(matarm lombok)
+-8.60451	116.09044	23	Cafe	KaneKafe	jl Merdeka Raya
+-8.60451	116.09044	54	Travel	PT. AN Namiroh Travelindo	Jln. Merdeka Raya (Depan Masjid Al- Arkom Karang Pule Kel. S
+-8.60452	116.09660	32	Other places	SMK NW Anjani	Jalan Merdeka Raya 45
+-8.60455	116.09100	43	Other places	Btn Taman Nirwana	Jl. Merdeka Raya, BTN Taman Nirwana Blk. C No.2
+-8.60455	116.09547	5	School	SMPN 21 Mataram	Jalan TGH. M. RAFIL HAMDANI, KARANG PULE, KECAMATAN SEKARBEL
+-8.60455	116.09556	28	Cafe	Kopi Kenangan	Jalan Pelor Mas II 13
+-8.60455	116.09556	34	Restaurant	Lombok Cooking Class	Jalan Merdeka Raya 48
+-8.60456	116.08211	34	Other places	SPOT ON 92420 Kos Agi Mataram Near Masjid Hissoh Al-Faham	01, Gang Manggis, Lingk. Batu Dawa, Kel. Tanjung Karang, Mat
+-8.60457	116.08934	12	School	Fakultas Ilmu Kesehatan	Jalan Kaktus 1
+-8.60460	116.07925	35	Shop	M&M Pearls	Jalan Sultan Salahudin Green Boulevard A14
+-8.60462	116.09576	11	School	SMK Negeri 5 Mataram	Jl. Merdeka Raya
+-8.60465	116.09074	65	Other places	Printees Jersey Lombok	Jalan Merdeka Raya 9
+-8.60471	116.09129	11	Restaurant	Waroeng semilir lombok	Mataram
+-8.60476	116.08494	17	Mosque	Masjid Darul Arqom	Jln.Baturinggit
+-8.60487	116.08574	29	Travel	Bina Trans Indonesia	Karang Pule, Kec. Sekarbela, Kota Mataram, Nusa Tenggara
+-8.60509	116.08987	51	Other places	Panti Asuhan NW Mataram	Jalan Merdeka Raya 72
+-8.60515	116.09998	49	Other places	KSP Karunia	Jalan Gang Merdeka I 2
+-8.60559	116.09624	50	Other places	Mira Laundry & Kost	Jl. Merdeka XVII
+-8.60571	116.08958	49	Other places	Studio Kita	Jl. H. Moh. Ruslan, Karang Pule, Kec. Sekarbela, Kota Matara
+-8.60584	116.08575	26	School	Kost Putri Safira	Jalan Merdeka Raya 132
+-8.60585	116.09094	48	Other places	Pondok Alnofira Mataram Tlp/wa : 087879500168	Jalan Merdeka Raya 7
+-8.60610	116.08801	58	Other places	Cv. Generasi Hijau	Jln Merdeka Raya, Batu Ringgit
+-8.60623	116.07524	25	Restaurant	Sami Rasa Food & Drink	Jl. Lingkar Selatan
+-8.60630	116.08762	41	Other places	Perumahan Taman Alamanda	Jl. Merdeka Raya
+-8.60630	116.09696	63	Other places	Suara Perempuan Nusantara	Jl. Gaharu No.17B
+-8.60638	116.09354	24	Shop	Original Mutiara II	Gang Asri IX 5
+-8.60654	116.09649	35	Other places	SDIT Anak Sholeh Mataram	Mataram
+-8.60654	116.09649	41	Other places	SDIT Anak Soleh	Mataram
+-8.60681	116.07573	35	Other places	BBS Oxygen Production Plant	Jalan Lingkar Selatan 6
+-8.60682	116.07532	21	Restaurant	Sukma Rasa	jln.lingkar selatan tanjung karang
+-8.60682	116.07532	22	Government office	DPRD Kota Mataram	Jalan Dr Sujono Lingkar Selatan
+-8.60684	116.08521	55	Other places	Btn Kehutanan Karang Pule	Jl. Flamboyan BTN Kehutanan No.30
+-8.60693	116.07480	10	Restaurant	Cafe Yulia	Mataram
+-8.60693	116.08572	14	School	Taman Flamboyan	Mataram
+-8.60703	116.09309	5	Shop	Original Mutiara	Perumahan Citra Mutiara 12
+-8.60728	116.08855	47	Other places	Perumahan Graha Sulthan - Mataram	Karang Pule, Jempong Baru, Kota Mataram, NTB
+-8.60746	116.09291	15	Hotel	Griya Cempaka Asri, Krg. Pule, Mataram	Mataram
+-8.60754	116.09895	20	School	Cheery Little Club - Preschool	Jl. Gajah Mada Perum. Cahaya Permata No.C-1
+-8.60778	116.09893	33	Other places	Salome Bima La Yunny	Perum Griya Permata, Jl. PERMATA I No.04
+-8.60780	116.09892	27	Other places	Ruang Bunda Smart	Perum Griya Permata, Jl. Gajah Mada A-4
+-8.60781	116.08797	53	Other places	PT Eka Dana Consultant	PERUMAHAN TAMAN ALAMANDAN 3 BLOK M.4
+-8.60782	116.09911	28	Other places	Al Badri Lombok	Jalan Permata IV 7
+-8.60783	116.09901	50	Other places	GALE Desain Konstruksi	Perum Griya Permata, Jl. Gajah Mada A -4
+-8.60787	116.07543	27	Restaurant	ragitelulombok	Jl. Dr.Sujono Lingkar Selatan Depan Perumahan Hamaya Graha D
+-8.60789	116.08583	20	Restaurant	d'Gili	TK AL Fath, Jl. Merdeka Raya Selatan
+-8.60791	116.09251	53	Other places	Sunat Sholtan	Jl.Adi sucipto, Ampenan
+-8.60810	116.09914	17	Restaurant	Susu Bubuk Kambing Etawa Supergoat	Jalan Pagesangan Indah X 7
+-8.60827	116.09222	51	Other places	BTN Griya Cempaka Asri	Jl. Merdeka Raya
+-8.60840	116.07645	9	Beach	Pantai Sembalun	Pantai Sembalun-Mataram
+-8.60854	116.07555	38	Other places	Halona Lombok Property	Jalan Lingkar Selatan 6
+-8.60854	116.07555	41	Travel	Lombok TranSmart Holidays	Jalan Lingkar Selatan 6
+-8.60864	116.08920	22	Shop	Batu Mediri	Mataram
+-8.60865	116.09886	18	Restaurant	Dkantin	Jalan Permata IV 7
+-8.60885	116.07561	31	Other places	TK Alang-alang Mataram	Mataram
+-8.60885	116.07561	33	Car and motorbike	Dj Carwash 2 Krystal coating	Jalan Lingkar Selatan 56
+-8.60889	116.08833	32	Hotel	Perumahan As-Sami	BTN Perumahan As-sami Blok J No 8, Jl. Sultan Kaharudin No.1
+-8.60907	116.07860	22	Shop	Murcle Invasion Office	Perumahan Hamaya Graha Block C21
+-8.60928	116.08829	10	Government office	Geguntur City	Mataram
+-8.60928	116.08992	8	Cafe	DJ.Carwash,Hydroponics&Cafe	JL.HM Ruslan Batu Mediri Jempong Baru
+-8.60941	116.09661	69	Travel	Desir Trans	BTN, Bumi Kodya Asri, Jl. Sunan Giri VI No.12 Blk O
+-8.60952	116.09993	67	Other places	Iconnet Nusa Tenggara Barat	Jalan Gajah Mada 20
+-8.60952	116.09993	71	Other places	Dena Iconnet	Jalan Gajah Mada 22
+-8.60958	116.07667	46	Other places	Samoel Elektrindo	Lingkar Selatan Hamaya Graha II
+-8.60963	116.07690	25	Beach	Pantai pink	Kedai Sayur Lombok Timur, Jalan Sultan Kaharudin 23
+-8.60965	116.09789	16	Hotel	Perumahan Grand Kodya	Jalan Gajah Mada
+-8.60970	116.07827	69	Travel	CV. Coren Lombok Travel	Jl. Dr. Soedjono Lingkar Permai Blok R 7A, Tj. Karang, Matar
+-8.60971	116.07551	9	Restaurant	Ragi Telu	Jl doktor sujono
+-8.60972	116.07490	7	Restaurant	Seafood Gendut	Jl. Lingkar Selatan
+-8.60976	116.07800	46	Travel	Paket Wisata Lombok Murah	Jalan Lingkar Selatan 6
+-8.60978	116.07558	7	Restaurant	Dapur Mama ila	Jl. Lingkar Selatan
+-8.60983	116.07643	53	Other places	BTN lingkar permai m27	BTN lingkar permai m27
+-8.60984	116.07842	63	Travel	Harga Paket Wisata Lombok	Jl. Dr. Soedjono Perum Lingkar Permai, Blk. R No.8
+-8.60984	116.09944	47	Travel	Andiraya wisata lombok	Jalan Haji Naim Geguntur 19
+-8.60993	116.07742	20	Hotel	Perumahan Hamaya Graha II	Perumahan Hamaya Graha II Blk. A No. 18. Lingkungan Sembalun
+-8.60995	116.07776	49	Other places	Lombok SEA Wedding	Perumahan Hamaya Graha 2 17
+-8.60996	116.07579	46	Restaurant	Dapoermuza	Jl. Dr. Sudjono
+-8.61008	116.07830	21	Shop	Abian Sekar	jl lingkar selatan
+-8.61013	116.09970	35	Shop	Sari Buana	Jalan Gajah Mada Pagesangan Kec. Mataram
+-8.61021	116.09537	66	Other places	Harvest Lomboks	Jalan Alexandria V 11
+-8.61033	116.07614	70	Other places	PT Intan Selaras Pertiwi	Blk. A-Blok C No.1
+-8.61033	116.07693	66	Other places	Arisanti Property's	Jalan Perumahan Lingkar Asri D/8
+-8.61038	116.07490	27	Car and motorbike	Dealer Honda Naga Motor NTB	Jalan Dr Sujono Lingkar Selatan, Mataram 83116, Indonesia
+-8.61038	116.07490	47	Other places	GRIYA Samara	Jln Lingkar Selatan Perumahan Lingkar Pratama Blok B NO $
+-8.61038	116.07490	48	Other places	MasterSteak	Jalan. lingkar selatan Area Sunset Land Mataram
+-8.61038	116.07490	59	Other places	dayathondamobilmataram	jln dr Soedjono lingkar selatan mataram jempong baru
+-8.61051	116.09787	66	Other places	Grand Kodya G-12	Perumahan Grand Kodya, Jl. Alexandria V No.G/12
+-8.61053	116.07771	48	Other places	Lavida by Meka Asia	Perumahan Lingkar Pretama
+-8.61056	116.07928	28	Church	Pura Dalem Tanjung	Jalan Raya Tanjung
+-8.61057	116.09474	49	Other places	Mobil Honda Lombok	Jln.Dr.Soejono Km 3.7 jempong mataram
+-8.61058	116.09616	66	Other places	Lombok Property. PT	Jalan Wali Songo F5
+-8.61061	116.09662	37	Restaurant	Rumah Jajan Cake and Cookies	Q4 Jl. Sunan Muria I
+-8.61063	116.09495	20	Shop	Jul Running Text dan Jam Sholat	Jalan Sunan Ampel III 4
+-8.61071	116.07954	22	Sport	Desa cahaya rangsot	Rangsot barat sigar penjalin,kecamatan Tanjung
+-8.61071	116.07954	67	Car and motorbike	H&F CarWash	tanjung karang, sekarbela
+-8.61072	116.07484	32	Other places	JP Cafe	Sunset Land, Jl. Lingkar Selatan, Kota Mataram (Depan Kantor
+-8.61072	116.07629	44	Other places	Perum Puri Anggrek	Perum Puri Anggrek Blk. B No.104
+-8.61075	116.07628	58	Other places	Janur Kuning Office	Perumahan Lingkar Permai, Jl. DR. Soedjono, Jl. Lingkar Sela
+-8.61076	116.08923	12	Beach	Mapak Beach	Mataram
+-8.61076	116.08923	19	School	Kemahasiswaan_MFH_Mataram	83116, Mataram, Indonesia
+-8.61076	116.08923	25	Cafe	Bamboos Cafe Mapak	83116, Mataram, Indonesia
+-8.61076	116.08923	29	Other places	Lazis Muhammadiyah	Jalan Lingkar Selatan / Dr.Sujono
+-8.61076	116.08923	35	Shop	Nabil Mutiara Indah Lombok	Mataram
+-8.61078	116.07630	67	Other places	Janur Kuning Wedding Organizer	Jl. Lingkar Selatan Perumahan lingkar Permai
+-8.61080	116.07955	53	Other places	BTN Lingkar Permai X2	BTN Lingkar Permai Blok X2, lingkungan sembalun
+-8.61083	116.08833	42	Other places	Erat Rakidaye	Mataram
+-8.61086	116.09920	73	Other places	Lombok Cikal Mandiri	JL. Sunan Kudus, Karang Pule, Ampenan, Blok A/12
+-8.61088	116.09650	68	Other places	PT Ratu Lombok Property	Jalan Walisongo 5
+-8.61089	116.09971	43	Other places	Havia Canon-kyocera Copier	jl.gajah Mada , jempong baru,sekarbela, Mataram NTB
+-8.61093	116.07629	30	Government office	Kantor Lurah Tanjung Karang	Jalan Dr Soedjono
+-8.61093	116.09898	58	Travel	Lombok Arfa Tour	Jalan Gajah Mada Jempong Baru Kec. Mataram, Kota Mataram, Nu
+-8.61102	116.09771	45	Shop	Infinitypack	Jalan Sunan Muria I 15
+-8.61105	116.07848	64	Other places	Lingkar asri AQ 15	Mataram
+-8.61107	116.07571	18	Beach	Ikan Bakar Pantai Loang Baloq	Jl. Lingkar Selatan
+-8.61115	116.09678	16	Hotel	Bumi Kodya Asri	Jalan Gajah Mada
+-8.61117	116.09919	60	Other places	PT. Riona Cahaya Ilahi	Jl. Sunan Kudus l D8
+-8.61122	116.07616	8	Government office	Kantor Camat Sekarbela	Jl. Lingkar Selatan
+-8.61134	116.09943	14	Clinic	Samantha Dental Care Jempong	Ruko Lingkar 2 No 8, Grand Lingkar, Jl Gajah Mada No 170, Ke
+-8.61134	116.09943	42	Other places	Umroh Bareng Yuks	Jalan Gajah Mada 8
+-8.61134	116.09962	36	Restaurant	Warung Pojok Sahrah	Mataram
+-8.61136	116.09724	41	Clinic	Psikologi Abata Mataram	Perumahan Citra Mutiara 5
+-8.61137	116.09976	40	Restaurant	Warung Zahra	JL. Gajah Mada, Pagesangan
+-8.61140	116.09585	47	Travel	Lombok Sinar Trans	BTN Bumi Kodya Asri Jl. Sunan Derajad 3 Blok A No. 8
+-8.61142	116.09585	52	Car and motorbike	Jimmy motor	Ranjok , Gunungsari, lobar
+-8.61143	116.09585	72	Other places	Chillin Lombok	Monjok
+-8.61145	116.09875	27	School	Taman Kanak-Kanak Permata Bangsa	BTN Kodya Asri, Jl. Wali Songo E No.3 E No
+-8.61148	116.09916	7	Pharmacy	Apotek Kodya Farma	Bumi Kodya Asri, Jl. Wali Songo A No.E 1
+-8.61159	116.09982	14	Restaurant	Cita Rasa Pawon Rinjani	Komp. Ruko Kodya Asri No. 08
+-8.61162	116.09681	51	Other places	Hazco Lombok Property	Komplek Pertokoan Bumi Kodya Asri Jln. Walisongo (Belakang I
+-8.61162	116.09681	54	Other places	Sahaya Pulsa Server dan PPOB	PERUMAHAN GSM
+-8.61166	116.09872	23	Government office	PAUD Permata Hati Islamic Preschool	Jalan Walisongo, Blok F3 No. 4
+-8.61170	116.09975	26	Travel	Muhsinin Tour and Travel	Jl. Gajah Mada No.108
+-8.61171	116.09851	46	Other places	Permata Hati Smart Solution - PHSS	Jalan Walisongo 4
+-8.61180	116.09939	17	Shop	ASLi Mandiri Computer	Jl. Gajah Mada
+-8.61191	116.09998	68	Other places	PT. Citra Jaya Graha	Jalan Gajah Mada 59
+-8.61194	116.09969	11	Shop	Bintang Computer	Jl. Gajah Mada No.112
+-8.61195	116.09655	65	Other places	Pagar Nusa Ntb	Jalan Sunan Malik Ibrahim III 17
+-8.61197	116.09643	58	Other places	Praktek dr. Wiwik	Mataram
+-8.61207	116.08932	27	Other places	TKIT Lebah Kecil	Jl. Geguntur Raya
+-8.61207	116.09940	14	Shop	Mutiara Lombok	Jalan Gajah Mada 10
+-8.61207	116.09940	36	Travel	Mandalika	Jalan Gajah Mada 10
+-8.61207	116.09940	8	School	Udinus Lombok	Komplek Ruko Grand Lingkar No. 11-12, Jl. Gajah Mada No.170
+-8.61217	116.09938	48	Other places	LombokNesia	Jalan Gajah Mada 10
+-8.61219	116.09878	14	Mosque	Masjid Al-Furqon	Kekalik Indah
+-8.61229	116.09682	28	Mosque	Mesjid UM-Mataram	Mataram
+-8.61234	116.09959	4	Shop	Lombok Computer	Jl. Gajah Mada
+-8.61244	116.09956	7	Restaurant	Mie Ayam Bakso mbah nur	Jl. Gajah Mada
+-8.61246	116.09927	43	Other places	Puskesmas Karang Pule	Jl. Gajah Mada No.14
+-8.61258	116.07659	29	Cafe	Cafe buah rinjani	Jln. Lingkar Jempong Baru
+-8.61267	116.07639	6	School	SMK Pelayaran	Jalan Lingkar Selatan 62
+-8.61271	116.09736	63	Other places	Cyraphoto	Jalan Sunan Kalijaga II 4
+-8.61295	116.09935	26	Restaurant	KIS Chicken Jempong	Jln Gajah Mada, Jempong Baru
+-8.61295	116.09935	54	Other places	A&A Gorden	Jln. Rengganis Jerneng Trongtawah\n
+-8.61296	116.09869	18	Mosque	Masjid Al-Ijtihad	Jl. Gajah Mada
+-8.61308	116.09078	45	Other places	SD TaQu Cahaya Ummat	Mataram
+-8.61313	116.07570	31	Government office	Kantor Rupbasan Kelas I Mataram	Jl. Dr soedjono Jl. Lingkar Selatan No.99x
+-8.61316	116.09080	19	School	Riyadlul Qur'an Mataram	Jl.Haji Na'im Gang Cahaya Ummat Jempong Baru, Sekarbela Mata
+-8.61333	116.09936	18	Restaurant	Dkantin	Jalan Gajah Mada 6
+-8.61333	116.09936	43	Other places	PT Mudahan Berkah Sejahtera Tour & Travel	Jl. Airlangga No 40 C Gomong Mataram - NTB
+-8.61333	116.09936	72	Other places	Indira Dentist Lombok	Jalan Gajah Mada 6
+-8.61334	116.07732	32	Shop	Bonsai Mapak	Jl. Pahlawan Mapak indah No.15A
+-8.61337	116.08929	19	Restaurant	Depot Durian Mama ANNA	Jl. Guntur Raya
+-8.61349	116.09913	20	Shop	SuperLaris Lombok	jln gajah mada jempong pagesangan
+-8.61349	116.09913	50	Other places	Graha Insan Cita Mataram	Jalan Haji Naim, Jempong Barat, Kelurahan Jempong Baru
+-8.61358	116.07716	43	Other places	Perumahan Mapak Indah	Mataram
+-8.61358	116.07716	62	Other places	Pelatihan Kesehatan Sahabat Ceria Care	Lkr. Selatan, komplek perumahan mapak indah No.19 kelurahan
+-8.61364	116.09916	39	Other places	Rinjani Spa	Jl. Catur Warga
+-8.61374	116.09526	48	Other places	Darut Taklim Ar-raehan	jalan h.naim geguntur
+-8.61377	116.07618	26	Other places	PT. Cipta Perisai Mandiri	Jl. Dr. Soejono Lkr. Selatan
+-8.61380	116.09512	60	Other places	Sahri Elektrik	Jalan Haji Naim
+-8.61385	116.07458	21	Beach	Pantai Pondok Kapur	Mapak Dasan
+-8.61394	116.09088	30	Other places	SMP IT Tunas Cendekia Mataram	Jl. H. Naim Geguntur
+-8.61394	116.09682	33	Cafe	Es Jegol Mataram	Mataram
+-8.61401	116.08764	42	Other places	Pesantren Ribat Al-Fath	Geguntur
+-8.61401	116.09882	5	Shop	M Jempong Cell	Jl. H. Naim Geguntur
+-8.61405	116.09916	8	Restaurant	Toko Taqarah	Jl. Gajah Mada No.101
+-8.61407	116.09883	49	Other places	Ponpes Al Madaniyah	Jl. H. Naim No. 5, Jempong
+-8.61408	116.09756	7	School	SD Negeri 19	Jalan Haji Naim 19
+-8.61410	116.09874	50	Other places	Kantor Kelurahan Jempong Baru	Jempong Selatan
+-8.61414	116.09676	38	Other places	Jempong Barat Jln. H.naim	Lingkungan Jempong Barat Kelurahan Jempong Kec. Sekarbela
+-8.61421	116.07668	2	Restaurant	Medahar Warung	Jl. Lingkar Selatan
+-8.61421	116.09829	44	Travel	Andiraya wisata lombok	Jalan Haji Naim Geguntur 19
+-8.61425	116.09892	3	Shop	Vega 3 Cell	Jl. Gajah Mada No.123
+-8.61426	116.09228	41	Other places	Gajah Mada Residence - Mataram	Jl. H. Nuim Geguntur. Jempong Baru
+-8.61433	116.07735	47	Shop	Kios Kiki	JL Pahlawan 2, No. 9, Mapak Indah
+-8.61435	116.07674	43	Other places	Perumahan Mapak Indah	Mataram
+-8.61437	116.09633	62	Other places	Rdp Wisata Lombok	Gg. Rambutan
+-8.61441	116.08400	32	Other places	Guest House Jempong Barat Lombok	Jalan Jempong Baru 5
+-8.61443	116.07716	13	School	Universitas Terbuka Mataram	Jl. Lingkar Selatan, Jempong Baru, Kec. Sekarbela, Kota Mata
+-8.61443	116.07716	23	Shop	GNET Lombok	Jl. Lingkar Selatan, Jempong Baru
+-8.61443	116.07716	72	Other places	Xmax Riders Indonesia Lombok	Jalan Lingkar Selatan 79
+-8.61446	116.07848	18	School	Akademi Kesehatan Gigi Karya Adi Husada	Komplek Perumahan Mapak Indah, Jl. Dr. soedjono Jl. Lingkar
+-8.61448	116.07559	23	Mosque	Masjid Badrussalam	Mapak Indah
+-8.61448	116.07849	12	School	Akg Mataram	Lkr. Selatan, komplek perumahan mapak indah No.19 kelurahan
+-8.61450	116.08874	54	Other places	lili_dental	jln. geguntur raya
+-8.61456	116.08775	5	School	Elementary School 43 Ampenan	Jl. Geguntur Raya
+-8.61462	116.08735	6	Mosque	Masjid Nurul Hidayah	Jl. Geguntur Raya
+-8.61468	116.08720	10	Government office	Geguntur City	Mataram
+-8.61473	116.09563	20	Hotel	btn bumi mataram indah	jalan H.Naim
+-8.61475	116.08827	5	School	MAN 3 Kota Mataram	Jl. Geguntur Raya
+-8.61477	116.09895	6	Shop	KSRF Store	Jl. Gajah Mada No.110
+-8.61478	116.09901	41	Shop	Kios Langgananku	Jl. Gajah Mada No.109
+-8.61493	116.09871	36	Restaurant	Warung Erma	Jl. Gajah Mada
+-8.61502	116.07646	3	Government office	UPTD Pengujian Kendaraan Bermotor	Jl. Lingkar Selatan
+-8.61516	116.09872	28	Shop	Doni Satria Wijaya,S.AB	SMILE COMPUTER, Jl. Sriwijaya No.260, Pagesangan, Kec. Matar
+-8.61516	116.09872	68	Other places	Zamani Tour	Jalan Gajah Mada 102
+-8.61521	116.08730	37	Other places	Pesanggrahan Sakral AURA SONA	Jalan Jempong Baru 93
+-8.61539	116.09870	45	Shop	Mandalika Petshop Mataram	Jl. Gajah Mada No.122
+-8.61543	116.09850	41	Beauty and barber	Athaya Salon	Mataram
+-8.61547	116.09850	39	Other places	Asia Asri Regency	Jl. Gajah Mada
+-8.61548	116.09840	43	Shop	Pusat Laptop Second Mataram	Jalan Gajah Mada Ruko, Asia Asri Regency No.11
+-8.61550	116.08553	43	Other places	BTN Mataram Asri	Mataram
+-8.61550	116.09851	64	Sport	PT Dwi Upaya Sukses	173, Jl. Gajah Mada No.101
+-8.61555	116.08397	67	Other places	නස්මුල් හොසේන්	Gang Asri IX 29
+-8.61561	116.09883	26	Sport	Club Restumi	Jalan Gajah Mada Jempong Baru Kec. Mataram
+-8.61562	116.09850	28	Other places	IT Care	Ruko, Asia Asri Regency No.11
+-8.61564	116.08311	47	Other places	PT CPM outsourcing dan diklat satpam	Gang Asri IX 6
+-8.61569	116.07716	52	Other places	BTN Lingkar Asri Mapak Indah	Mataram
+-8.61574	116.08543	37	Other places	Jempong Mataram	Kuras WC Jempong timur
+-8.61574	116.08543	44	Other places	Perumahan Taman Inara Kota Mataram	Jalan Jempong Baru, Sekarbela, Mataram
+-8.61574	116.08543	50	Other places	Stockist Reglow NTB	Jalan Jempong Baru 9
+-8.61574	116.08543	6	Cafe	Kava coffee and eatery 2.0	jempong baru, mataram - Nusa Tenggara Barat
+-8.61574	116.08543	68	Other places	Perumahan Subsidi Lombok	Gang Asri IX 1
+-8.61576	116.09825	41	Other places	Toko Alkes Benvie MedicShop	Ruko, Asia Asri Regency Jl. Gajah Mada No.14
+-8.61578	116.08622	21	Hotel	BTN Elite Mataram	Mataram
+-8.61584	116.09843	14	Restaurant	Ws Penyetz	Jl. Gajah Mada No.15
+-8.61586	116.07578	12	Beach	Mapak Beach	Mataram
+-8.61587	116.08513	44	Other places	Perum Elit Kota Mataram Jl. Asri VIII no. 01	Gang Asri VIII 247
+-8.61588	116.07886	28	Shop	Toko mutiara anifaizal	mataram
+-8.61588	116.09841	56	Car and motorbike	Pakar Motor	No. 4, Ruko Asia Asri Regency, Jalan Gajah Mada, Jempong Bar
+-8.61595	116.09866	26	Restaurant	KIS Chicken Jempong	Jln Gajah Mada, Jempong Baru
+-8.61598	116.07696	38	Beauty and barber	Pangkas Rambut Mm	JL. DR. SOEDJONO_LINGKAR SELATAN_JEMPONG BARU_SEKARBELA
+-8.61600	116.08800	17	Government office	Jempong Baru	Mataram
+-8.61602	116.07892	41	Other places	Sumur bor lombok	Jempong Baru, Jalan Sultan Kaharudin 31
+-8.61602	116.07892	45	Other places	Pusat kerajinan emas, perak, mutiara lombok	Sekarbela Mataram lombok
+-8.61609	116.09873	42	Restaurant	Mie Ayam GB	Jl. Gajah Mada
+-8.61611	116.09856	60	Other places	Green Land Property	Yudia, Komp. Ruko Jempong, Jl. Gajah Mada No.6, RT.01
+-8.61612	116.07885	38	Other places	PLN Rayon Sribhawono	Jl. Raya Mataram Baru No. 91 Lampung Timur
+-8.61614	116.07811	41	Other places	Mutiara Asli Lombok	Mataram
+-8.61615	116.08920	72	Other places	Geometri Project	Unram residence
+-8.61617	116.09926	52	Other places	Perumahan pesona Azalea	Mataram
+-8.61624	116.09869	6	Restaurant	Samata and Co	Mataram
+-8.61624	116.09991	40	Other places	Yayasan Penyuluhan Kanker Indonesia	Jalan Gajah Mada 2
+-8.61625	116.09758	63	Other places	Guest house BPPNFI Reg VII	Jalan Gajah mada
+-8.61636	116.09840	65	Other places	Segitiga Emas Property	Mataram
+-8.61638	116.08643	39	Other places	Rental Mobil Lombok - Lombok Rent Car	Perumahan Elit Kota Mataram Asri, Blok O No.39
+-8.61639	116.07449	40	Other places	Pantai Mapak Indah	Mataram
+-8.61650	116.07674	11	School	SMP Negeri 17 Mataram	Jl. Lingkar Selatan
+-8.61662	116.09781	0	Government office	Balai Guru Penggerak NTB	Jl. Gajah Mada No.173
+-8.61666	116.09830	25	Government office	Dinas Kebudayaan Pariwisata	Jalan Gajah Mada 126
+-8.61680	116.09829	27	Other places	RA Thariqul Izzah	Jln. Gajah Mada, Jempong Baru
+-8.61688	116.08909	51	Other places	SLBN 3 Mataram	Jln. Guntur Raya, Jempong Baru, Sekarbela, Kota Mataram
+-8.61691	116.09233	5	Shop	Original Mutiara	Original Mutiara, Grand Lingkar, Cluster Granada, Perum Jl
+-8.61692	116.08446	3	Sport	Bale Tactical Lombok	Gg Asri V No.122 Perumahan Elit Kota Mataram Asri, Kelurahan
+-8.61699	116.08416	50	Travel	Lombok Comfort Travel	Perum Elit, Jl. Asri V Jl. Lingkar Selatan No.101
+-8.61699	116.08471	61	Other places	Klinik ambeien Nachan	Jl. Asri V No.118
+-8.61706	116.09737	30	School	LPKS Bali Tosha Lombok Kochi	Grand Lingkar, Komplek RuKan Varindo, Jempng Baru Blok Utara
+-8.61729	116.09700	18	Cafe	Kava Coffee & Eatery	Mataram
+-8.61740	116.09777	11	School	Straya Language Institute	Grand Lingkar, Jalan Gajah Mada No.170, Komplek Ruko No.8
+-8.61744	116.07786	37	Other places	MTs. Jamaluddin Paok Pondong Desa Lenek Kec. Lenek	Jalan Merdeka Raya 50
+-8.61744	116.09779	25	Other places	PT. Varindo Lombok Inti	Jl. Gajah Mada No.170
+-8.61748	116.09820	3	Restaurant	AyamTaliwang Putra	Jl. Gajah Mada
+-8.61750	116.09738	27	Shop	The Blackops Petshop	Jalan Gajah Mada 15
+-8.61764	116.09161	14	Hotel	Lingkar Mahkota Residence Mataram	Mataram
+-8.61766	116.09976	11	Sport	Vista Billiard & Cafe	Jalan Lingkar Selatan
+-8.61766	116.09976	14	Restaurant	Sukma Rasa Lesehan 2	Jl. Lingkar Selatan (samping taman loang baloq)
+-8.61766	116.09976	20	School	Yayasan Pondok Pesantren Ribath Al Fath	JL. LINGKAR SELATAN
+-8.61766	116.09976	26	Car and motorbike	Dealer Mobil Honda NTB	Jln dr. Sujono KM 3,7 Lingkar Selatan Mataram-Lombok
+-8.61766	116.09976	29	Shop	Bale elektronik	Mapak jalan lingkar selatan Mataram
+-8.61766	116.09976	44	Other places	SMA IT YARSI Mataram	Jl. TGH Moh Rais Lingkar Selatan
+-8.61766	116.09976	55	Other places	Rizbar Teknik	Jln. Lingkar Selatan, Kr. Genteng, Kel. Pagutan, Kec. Matara
+-8.61766	116.09976	71	Other places	Rumah Impian	Jl. Dr. Soedjonolingkar selatan
+-8.61767	116.07809	53	Other places	Karang Taruna Desa Anjani	Anjani Lombok Timur
+-8.61767	116.08347	16	Mosque	Masjid Al Asbath	Jl. Asri V
+-8.61782	116.09091	57	Other places	Pt Vando Sejahtera Group	Perumahan lingkar mahkota residence Blok E 9
+-8.61787	116.08068	43	Other places	Btn royal mataram	Jl. Hiro III No.19
+-8.61795	116.09827	24	Shop	Al Hafizh Bookstore	Jalan Gajah Mada 2
+-8.61795	116.09827	53	Other places	Good Muslim Academy - Mataram	Jalan Gajah Mada 2
+-8.61795	116.09827	69	Other places	Santun Foundation	Jalan Gajah Mada 2
+-8.61799	116.07836	24	Shop	Indofon PVC Lombok	Jalan Royal Mataram 30
+-8.61827	116.08331	14	Government office	BPBD Provinsi NTB	Jl. Dr. Soejono-Lingkar Selatan Mataram
+-8.61830	116.07903	16	Minimarket	T2 Ethnic	Perumahan Royal Mataram, Jl. Marwa No.2
+-8.61838	116.07751	42	Shop	Ada Baju Disini	BTN Royal Mataram, jalan madina 2 nomor 12, Tanjung Karang
+-8.61843	116.09767	3	Shop	Atlantis Aksesoris Handphone	Jl. Gajah Mada No.168
+-8.61853	116.09550	49	Other places	PT Damai Indah Utama	Jempong Baru
+-8.61863	116.07868	27	Other places	Konveksi Mataram Vido Garment	Perumahan Royal Mataram, Jl Arafah I No 2, Jempong Baru, Kec
+-8.61865	116.07513	12	Beach	Pantai Gading Mapak	Mataram
+-8.61865	116.08857	21	Government office	Badan Penanggulangan Bencana Daerah Provinsi Nusa Tenggara Barat	Jl. Lingkar Selatan
+-8.61873	116.07739	34	Other places	Mura' Laundry	Jl. Lingkar Selatan
+-8.61881	116.07706	1	Government office	Balai Taman Nasional Gunung Rinjani	Jl. Dr. Soedjono Jl. Lingkar Selatan
+-8.61884	116.08856	16	Government office	BPBD Prov. Ntb	Mataram
+-8.61904	116.09499	16	Beach	Pantai Mujang, Kampung Banjar Ampenan Mataram Ntb	Mataram
+-8.61905	116.09495	17	Beach	Senggigi Beach - Senggigi, Lombok, Indonesia	Mataram
+-8.61908	116.09494	56	Other places	Radio Rinjani Permai. PT (Radio Riper FM)	Jl. Lingkar Selatan No.369
+-8.61909	116.08852	15	Government office	BPBD Prov. Ntb	Mataram
+-8.61914	116.08897	3	Minimarket	Kantor Bahasa Nusa Tenggara Barat	Jalan Dokter Sujono, Kelurahan Jempong Baru, Kecamatan Sekar
+-8.61914	116.09384	49	Other places	PT Sinar Sosro KP Mataram	Jl. Lingkar Selatan No.369
+-8.61914	116.09972	23	Hotel	Lingkar Permata Residence	Lingkar Permata Residance, Jl. Lingkar Selatan
+-8.61916	116.09351	8	Car and motorbike	Dealer Mobil Honda NTB	Jln. Dr. Sudjono Km 3,7 Lingkar Selatan
+-8.61917	116.09982	71	Other places	Pt Nusa Properti Lombok	Jl. Lingkar Selatan ruko lingkar permata No.mor 6
+-8.61918	116.09349	13	Car and motorbike	Fisioterapi ANAK	Jln Tgh Abdul HAfidz, Kuripan Kec. Kuripan Kabupaten Lombok
+-8.61920	116.08323	5	Government office	Kantor Lurah Jempong Baru	Jl. DR. Soedjono
+-8.61923	116.08366	0	Government office	BPS Provinsi Nusa Tenggara Barat	Jl. Dr. Soedjono No.74
+-8.61923	116.09350	42	Car and motorbike	Honda Lombok	Mataram
+-8.61928	116.08909	49	Other places	Perpustakaan Kantor Bahasa NTB	Jempong Baru, Jalan Sultan Kaharudin 31
+-8.61928	116.09093	3	School	MTs Negeri 3 Mataram	Jl. Lingkar Selatan No.191
+-8.61929	116.09497	56	Other places	Sutra Bandar Dangdoet	Jl. Lingkar Selatan No.369
+-8.61930	116.09020	51	Other places	Tirta Agung Mataram	Jl. Dr. Sudjono
+-8.61934	116.09309	11	Car and motorbike	Dealer Mobil Honda Mataram	Jl dr sujono km 3,7 Lingkar Selatan
+-8.61934	116.09483	23	Sport	Dynamic Studio	Jalan Dr Sujono Lingkar Selatan 189
+-8.61936	116.08783	4	Government office	BNN Nusa Tenggara Barat	Jempong Baru Sekarbela
+-8.61937	116.08394	10	School	UPBJJ-UT Mataram	Jl. Lingkar Selatan
+-8.61937	116.08453	31	Other places	PT. Dasar Group	Jl. Raya TGH. Ali Batu No. 1 Lingkar Selatan, Depan DPRD Kot
+-8.61939	116.08965	24	Car and motorbike	Dani Toyota NTB	Jln. Dr. Sujono km 3,7 lingkar selatan mataram lombok 83114
+-8.61939	116.08965	49	Car and motorbike	Dayat honda naga motor	Jln dr Soedjono lingkar selatan. Dealer mobil HONDA NAGA MOT
+-8.61942	116.09291	2	Government office	Kejaksaan Negeri Mataram	Jl. Lingkar Selatan No.189
+-8.61946	116.09351	7	Car and motorbike	Honda Naga Motor	Jl. Lingkar Selatan
+-8.61953	116.08358	43	Car and motorbike	MAYA KIA Mataram	Jalan AA Gde Ngurah 120
+-8.61953	116.08372	25	Car and motorbike	Cv.Honda Naga Motor Mataram Authorized Dealer Mobil	Jl DR Sujono KM 3.7 Lingkar Selatan
+-8.61953	116.08372	38	Travel	Anjani Tour Lombok	Jalan Lingkar Selatan. Jempong Baru. Kec.Sekarbela
+-8.61959	116.08300	17	Restaurant	Nice Coffee	Jl. Lingkar Selatan
+-8.61959	116.09998	-15	Gas station	SPBU Lingkar Selatan	Jl. Lingkar Selatan
+-8.61966	116.09375	43	Car and motorbike	Dayat Honda Mobil Mataram	jln dr. soejono lingkar selatan mataram. dealer honda naga m
+-8.61968	116.08758	45	Other places	Fanspage SMAIT Anak Sholeh Mataram	Jl. Pd Indah, Lingkungan Pekandelan, Kelurahan Jempong Baru
+-8.61969	116.09609	52	Other places	Kantor Pimpinan Wilayah Muhammadiyah Nusa Tenggara Barat	Jl. Lingkar Selatan
+-8.61971	116.07999	21	Car and motorbike	Green Corner Garden Cafe & Resto Dakota	jl.lingkar selatan,jempong baru mataram
+-8.61972	116.09383	31	Car and motorbike	Nippon Paint	Jl. Lingkar Selatan
+-8.61973	116.07819	43	Other places	PT. Netzen Media Akses	Mapak Belatung, Jl. Dr. Sudjono Jl. Lingkar Selatan
+-8.61978	116.09862	22	Shop	PT Massindo Solaris Nusantara	Jl. Lingkar Selatan No.64
+-8.61980	116.08755	24	Government office	KPU Kota Mataram	Jl. Lingkar Selatan
+-8.61981	116.09390	57	Other places	Dealer Honda Mobil Lombok-NTB	Jl. Dr Sujono KM 3.7 Lingkar Selatan, Mataram-Lombok
+-8.61984	116.07908	3	Government office	Pengadilan Tata Usaha Negara Mataram	Jalan Dr. Soedjono
+-8.61987	116.08215	53	Other places	Senior High School 10 Mataram	Mataram
+-8.61987	116.08995	40	School	Galeri MTsN 3 Mataram	Jalan Dr Sujono Lingkar Selatan 189
+-8.61990	116.08986	15	Government office	Satuan Polisi Pamong Praja SATPOLPP	Jl. Dr. Soedjono Komplek Perkantoran PEMKOT Mataram
+-8.61990	116.09513	14	Government office	Balai Pelaksanaan Jalan Nasional Ix Ntb	Jalan Lingkar Selatan, Mataram
+-8.61993	116.09565	18	Government office	Gedung Dakwah Muhammadiyah Ntb	GEDUNG DAKWAH MUHAMMADIYAH NTB
+-8.61994	116.08980	25	Car and motorbike	Dealer Honda Naga Motor NTB	Jalan Dr Sujono Lingkar Selatan, Mataram 83116, Indonesia
+-8.61994	116.08980	28	Travel	Halima Transport Lombok	perumahan elit kota mataram asri blok N 1 jln.lingkar selata
+-8.61994	116.08980	38	Other places	GRIYA Samara	Jln Lingkar Selatan Perumahan Lingkar Pratama Blok B NO $
+-8.61994	116.08980	45	Other places	MasterSteak	Jalan. lingkar selatan Area Sunset Land Mataram
+-8.61996	116.08925	4	Government office	Dinas Kesehatan Kota Mataram	Jl. Dr. Soejono
+-8.61998	116.07956	7	Government office	DPPKB Kota Mataram	Jl. Dr. Soedjono Lingkar Selatan
+-8.62000	116.07995	5	Government office	Inspektorat Kota Mataram	Jl. Dr. Soedjono Lingkar Selatan
+-8.62000	116.09500	28	Other places	Balai Pelaksanaan Jalan Nasional Nusa Tenggara Barat	Jalan Dr. Soedjono No.106
+-8.62002	116.07867	26	Beach	Pantai mapak	Lingkar selatan Mapak
+-8.62009	116.07789	8	School	PAUD KB Tri Dharma Kosgoro	Jl. Lingkar Selatan
+-8.62009	116.08970	15	Government office	Dispenduk Capil Mataram	Komplek Perkantoran Pemkot Mataram Lingkar Selatan, Jalan Dr
+-8.62009	116.08976	6	Government office	Dinas Kependudukan dan Pencatatan Sipil Kota Mataram	Komplek Kantor Pemerintahan, Jl. Lingkar Selatan
+-8.62010	116.08360	9	Government office	Ruang Rapat Utama DPRD Kota Mataram	Jln.dr Sujono, Lingkar Selatan
+-8.62012	116.07896	40	Other places	PTUN Mataram	Jalan Dr. Soedjono
+-8.62026	116.08379	10	Government office	Gedung DPRD Kota Mataram	Mataram
+-8.62028	116.08219	47	Other places	MasterSteak	Jalan. lingkar selatan Area Sunset Land Mataram
+-8.62030	116.08368	10	Government office	Kantor Dprd Kota Matram	Jln. Dr. Soedjono
+-8.62037	116.07896	21	Government office	Dinas Kearsipan dan Perpustakaan Kota Mataram	Jl. Dr. Sudjono, Lingkar Selatan, Kelurahan Jempong Baru, Ke
+-8.62037	116.07896	25	Car and motorbike	Dealer Honda Naga Motor NTB	Jalan Dr Sujono Lingkar Selatan, Mataram 83116, Indonesia
+-8.62037	116.07896	56	Other places	dayathondamobilmataram	jln dr Soedjono lingkar selatan mataram jempong baru
+-8.62055	116.08939	19	Government office	Kantor BPBD Kota Mataram	Jalan DR. soedjono kompleks perkantoran Pemerintah Jempong B
+-8.62057	116.09718	2	Cafe	KOVI.in Coffee and Eatery	Jalan KH Ahmad Dahlan 1
+-8.62067	116.08978	8	Government office	Dinas Perdagangan Kota Mataram	Jl. Lingkar Selatan No.189
+-8.62070	116.08921	4	Government office	BAZNAS Kota Mataram	Komplek Perkantoran Lingkar Selatan Kota Mataram
+-8.62089	116.08160	28	Government office	Gedung Bir Ali I Asrama Haji Lombok	Jalan Lingkar Selatan, Tanjung Karang
+-8.62103	116.09789	14	Cafe	Nyoklat 212	Jl. Bypass Lombok Barat
+-8.62124	116.08125	14	Hotel	Asrama Haji NTB	Jl. Lingkar Selatan Jempong Baru Sekarbela
+-8.62154	116.08878	46	Other places	Dealer Honda Mobil	Dr. Soedjono
+-8.62160	116.09692	35	School	Hmj P. Ipa Biologi Iain Mataram	Jln. Gajah Mada, Jempong Mataram
+-8.62170	116.09090	25	Government office	Makam Loang Baloq	Jalan Lingkar Selatan
+-8.62180	116.09090	47	Other places	Pekandelan Village	jalan lingkar selatan
+-8.62235	116.09471	31	School	Smait Anak Sholeh Mataram	Jl. Pd. Indah Jl. Lingkar Selatan No.9
+-8.62239	116.07658	72	Other places	Bengkel Las Kuranji	kuranji bangsal
+-8.62244	116.09249	64	Car and motorbike	solahgarage	Jl. Pd. Indah
+-8.62258	116.09817	33	Restaurant	Coklat Gila Bundaran Jempong	Jln. By Pass
+-8.62274	116.09666	14	Shop	Toko Xtra Mart	Jalan KH Ahmad Dahlan 100
+-8.62274	116.09666	39	Restaurant	Komplek Xtra Mart	Jl. K.H. Ahmad Dahlan No.100
+-8.62282	116.09846	6	Restaurant	Lesehan Raja Seraten	Baypass Lingkar Selatan
+-8.62296	116.09641	25	Other places	Krida Honda NTB	Jalan Gajah Mada 100
+-8.62296	116.09641	39	Other places	Sanjaya Thanry Bahtera PT	Jalan Gajah Mada 100
+-8.62296	116.09641	4	Hotel	Training center hotel UIN Mataram	Jalan Gajah Mada 100
+-8.62296	116.09641	45	Car and motorbike	Tasya Krida Honda	Jalan Gajah Mada 100
+-8.62296	116.09641	49	Other places	PAULA KRIDA HONDA Mataram	Jalan Gajah Mada 100
+-8.62297	116.09642	45	Other places	Vega Haditon	Lombok Barat
+-8.62297	116.09642	54	Other places	PKBH UIN Mataram	Jalan Gajah Mada 100
+-8.62297	116.09642	6	School	Fakultas Dakwah dan Ilmu Komunikasi - UIN Mataram	Jalan Gajah Mada 100
+-8.62304	116.09727	52	Car and motorbike	Lisa Honda Mobil Lombok	Jalan Lingkar Selatan, Jempong Baru, Kec. Sekarbela, Kota Ma
+-8.62352	116.09484	30	Other places	SDIT, SMPIT & SMAIT Anak Sholeh	Jl. Pd. Indah
+-8.62386	116.07433	7	Restaurant	Black ant cafe	Pantai batas senja No.2
+-8.62505	116.08360	8	Mosque	Masjid Nurul Hidayah Mapak Dasan	Mapak DasanJempong Baru
+-8.62525	116.09887	41	Other places	Monumen Tembolak	Lombok Barat
+-8.62576	116.09579	51	Other places	Hmi Kom. Hijau Hitam Mataram	Jl. K.H. Ahmad Dahlan, dan sekretariat utama ada dijalan
+-8.62660	116.09563	10	Minimarket	Toko Foredi	Jalan KH Ahamad Dahlan
+-8.62728	116.08997	60	Travel	LOGO Holiday	Perumahan mavilla rengganis, jl matahari 3 blok A 60
+-8.62730	116.08999	42	Other places	Pt.lombok go holiday	PERUMAHAN MAVILA RENGGANIS, Jl. Matahari Raya No.III BLOK A
+-8.62736	116.09500	22	School	TKIT Lebah Madu	Jalan KH Ahamad Dahlan
+-8.62742	116.07478	20	Restaurant	De confidence sunset bar and grill resto	jl aneka GG Welly Dasan agung
+-8.62754	116.09548	16	Restaurant	Bundaran Lingkar Selatan	JL.K.H.Ahmad.Dahlan,Pohdodol,Kel.Bajur,Kec.Labu Api
+-8.62761	116.08930	34	Travel	PT Eksotisme Lombok Indonesia	Jl. Galaxy III
+-8.62797	116.09566	42	Other places	Casakara Home	Jalan KH Ahmad Dahlan 22
+-8.62803	116.09809	61	Other places	Devema Clinic & Implant Center	Jl. Rengganis Raya No.191 Komplek Pertokoan Green Emerald Ru
+-8.62847	116.08309	65	Other places	Master Pipa	Vando Mavilla, Jl. Raya Mapreo
+-8.62883	116.09142	59	Other places	Papan Construction	Jl. Mars, BTN Mavilla Rengganis Jl. Lingkar Selatan Blok. B/
+-8.62886	116.09144	51	Other places	Papan Architect	Jalan Mars 51
+-8.62894	116.09232	54	School	Bimbel Lentera Ilmu	Jalan Permas Desa Labuapi Kecamatan Labuapi (Samping Puskesm
+-8.62894	116.09232	71	Other places	Majelis Keluarga Bahagia	Surau Sementara Masjid Jalan Cahaya, Griya Perembun Asri, Bl
+-8.62900	116.09126	21	Hotel	BTN Mavilla Rengganis	BTN Mavilla, Jl. Mars Blk. B No.94 95
+-8.62923	116.08812	35	Other places	Pt. Nata Alam Raya	Kuranji, kec. labuapi, kabupaten lombok barat, Nusa tenggara
+-8.62962	116.08761	66	Other places	Karya Juara	Perumahan Tevana Mandara, Jl. Raya Mapreo No.15 Blk A
+-8.62973	116.09325	22	Park	Taman Loang Baloq	Jalan Lingkar Selatan
+-8.63007	116.08266	42	Other places	Sparepart Laptop Murah Second & Baru	Jl. Tgh Ibrahim Al-Khalidy Perumahan BTN Graha Al Hajjat Blo
+-8.63048	116.08018	72	Other places	Avicenna Property	casakara mavilla
+-8.63060	116.08976	49	Other places	HalonaProperty	Jalan Perumahan Kodya Asri 8
+-8.63169	116.07362	22	Beach	Pantai Kuranji	Lombok Barat
+-8.63224	116.09290	27	Other places	MENTARI Residence	Jl. Mentari No.C12
+-8.63275	116.08932	51	Other places	Mount Rinjani	Mataram
+-8.63318	116.09608	61	Other places	Bale Lumbung Residence	Jl. K.H. Ahmad Dahlan
+-8.63335	116.08351	14	Hotel	BTN Royal Madinah	Lombok Barat
+-8.63342	116.09413	14	Mosque	Masjid Baitussuhada BTN Pepabri Perampuan	Jalan TGH Jl. K.H. Ahmad Dahlan
+-8.63382	116.09676	28	Government office	Kantor Gubernur	Lombok Barat
+-8.63396	116.08231	31	Mosque	Masjid Nurul Huda	Lombok Barat
+-8.63433	116.09714	37	Shop	Sasambo Bumigora UD	Jalan Perumahan Lingkar Asri 6
+-8.63438	116.09392	52	Other places	Perumahan pesona Azalea	Mataram
+-8.63479	116.09425	12	Shop	UD Adila	Jl. K.H. Ahmad Dahlan
+-8.63494	116.09589	32	Other places	Puskesmas Perampuan Lombok Barat	Jl Griya Perampuan Asri
+-8.63556	116.09821	16	Hotel	Bale Lumbung Residence 2	Karang Bongkot Labuh Api
+-8.63613	116.09429	26	Pharmacy	Apotek Nurul Farma	Jl. K.H. Ahmad Dahlan
+-8.63631	116.09425	18	Restaurant	Serabi Inaq Ghaziya	Lombok Barat
+-8.63653	116.09410	55	Travel	Matalombok Tour Travel	Jl. K.H. Ahmad Dahlan
+-8.63664	116.08203	42	Other places	Adhyaksa Residence	Kuranji
+-8.63666	116.08389	39	Other places	Gunung Prampuan	Lombok Barat
+-8.63677	116.09022	25	School	Sekolah Anak Tangguh	Perampuan Timur, Kecamatan Labuapi
+-8.63701	116.09647	45	Other places	BTN Citra Persada Nyamarai Blok D1	Lombok Barat
+-8.63707	116.09597	36	Beach	"Lepas Pantai Mati "Tanjung Karang""	Jalan Lingker
+-8.63794	116.09389	13	Restaurant	Mumurasa Chicken	Jl. K.H. Ahmad Dahlan
+-8.63838	116.09388	-21	Alfamart	Alfamart	Jl. K.H. Ahmad Dahlan
+-8.63859	116.09116	5	School	MA Al-Ikhlashiyah Perampuan	JL Tegu Muhamad Rais Perampuan, Labuapi
+-8.63860	116.08276	50	Other places	ANDY TEKHNIK | Service AC Mataram Lombok Murah & Bergaransi	Jl. Raya pengsong BTN Pengsong Indah No.15
+-8.63910	116.09399	48	Restaurant	Es Coklat Kwentel	Jl. K.H. Ahmad Dahlan
+-8.63925	116.08881	71	Other places	Majelis Keluarga Bahagia	Surau Sementara Masjid Jalan Cahaya, Griya Perembun Asri, Bl
+-8.63926	116.09772	6	Hotel	Perampuan Regency	Karang Bongkot Labuapi Lombok Barat
+-8.63935	116.09393	45	Shop	Keki	Jl.gunung pengsong Ruko perampuan
+-8.63944	116.09344	61	Car and motorbike	Subandii Motor	Lombok Barat
+-8.63964	116.09380	4	Mosque	Masjid Agung Ar-Rauffurrahim	Jl. Raya pengsong
+-8.63968	116.09908	36	Restaurant	Samili	Pasar Perampuan Pelataran Los 2 No. 43, JL Pengsong, RT 03
+-8.63989	116.09727	40	Shop	Mulya Fashion	Jalan Gn. Pengsong Karang Bongkot Kec. Labuapi
+-8.63992	116.09266	27	School	SDN 2 Karang Bongkot	Jl. gunung pengsong, perampuan kecamatan labuapi
+-8.63993	116.09035	8	Travel	Pt. Trip Healing Tours	Perumahan Griya Perembun Asri Blok G Nomor 13: Kode Pos, Jl
+-8.64000	116.09468	18	Hotel	Bumi Harapan Permai Telagawaru	Jl. Planet Raya
+-8.64000	116.09956	5	Shop	Sixshop Lombok Prampuan	Jl. Gn. Pengsong
+-8.64010	116.08711	36	Other places	Bukit Citra Kencana	Labuapi
+-8.64154	116.08574	49	Other places	Pura Gunung Pengsong	Perampuan Labuapi
+-8.64210	116.07143	47	Other places	Lapan Kelongkong	Lombok Barat
+-8.64271	116.09884	45	Shop	Lumbung Gorden	mataram
+-8.64278	116.08750	37	Other places	Gunung Pengsong	Lombok Barat
+-8.64292	116.09427	22	Car and motorbike	Zoya Motor	Kr. Bongkot Perampuan Timur
+-8.64295	116.09999	54	Other places	Bunga Kita	Kediri NTB
+-8.64523	116.08435	17	Church	geria sengkongo	Jl. Raya Sengkongo
+-8.64657	116.08536	65	Other places	creativein.ig	Jl Raya Sengkongo
+-8.64800	116.09505	13	Mosque	Masjid Baitul Yaqin	Lombok Barat
+-8.64821	116.08630	41	Other places	SMK Negeri 2 Gerung	Lombok Barat
+-8.64826	116.09515	16	Government office	Kantor Kementerian Agama Kabupaten Lombok Barat	Lombok Barat
+-8.64862	116.09528	29	School	MI Al Muslimun NWDI	Gg. Al- Musliman 1
+-8.64863	116.08609	28	School	TK Al Muttaqin Bongor	Lombok Barat
+-8.64909	116.08596	47	Other places	Bongor Desa Taman Ayu	Lombok Barat
+-8.65000	116.10000	39	Other places	Kokok Babak	Lombok Barat
+-8.65375	116.09870	26	Shop	Al Azmi Cell	Ketejer
+-8.65544	116.07376	13	Government office	PLTU Jeranjang, Lombok	Lombok Barat
+-8.65591	116.09743	39	Other places	RA Ittihaad Al-Umam Egok Suka Makmur	Egok, Desa Suka Makmur
+-8.65691	116.09660	38	Health	Poskesdes Sukamakmur	Ketejer
+-8.65750	116.09749	39	Other places	Lapan Penandah	Lombok Barat
+-8.65833	116.09082	38	Other places	Gunung Ketejer	Lombok Barat
+-8.65837	116.07999	28	School	Sekolah Tinggi Ilmu Dakwah Mustafa Ibrahim Al-Islahuddiny	Lombok Barat
+-8.65898	116.07374	14	Government office	PLTU Jeranjang, Lombok	Lombok Barat
+-8.65926	116.07428	26	School	TK Al Muttaqin Bongor	Lombok Barat
+-8.65936	116.07434	40	Other places	PLN Indonesia Power Unit PLTU Jeranjang	Jalan Raya PLTU Jeranjang, Dusun Jeranjang, Desa Taman Ayu
+-8.65968	116.09667	46	Other places	PP Ittihaad Al-Umam Egok	Lombok Barat
+-8.66119	116.08630	7	School	Sdn 1 Taman Ayu	Lombok Barat
+-8.66270	116.09862	18	School	SDN 3 Suka Makmur	Lombok Barat
+-8.66362	116.09193	37	Other places	Gunung Egok	Lombok Barat
+-8.66639	116.07222	43	Other places	Kokok Babar	Lombok Barat
+-8.66680	116.07533	38	School	Sdn 4 Taman Ayu	Lombok Barat
+-8.66920	116.08410	39	Other places	Smkn 2 Gerung	JL. RAYA KEBON AYU
+-8.66922	116.08421	18	Cafe	Smp3 Gerung	Jalan Raya Kebon Ayu
+-8.66922	116.08421	42	Other places	Karang Genteng, Taman Ayu, Gerung	Taman Ayu Gerung
+-8.67083	116.09444	37	Other places	Gunung Kawangan	Lombok Barat
+-8.67372	116.07108	16	Beach	Pantai Induk	Nusa Tenggara Bar, Kebunayu, Gerung
+-8.67486	116.07413	27	Park	Perumahan Taman Ayu	Lombok Barat
+-8.67648	116.08812	4	Cafe	Smp3 Gerung	Jalan Raya Kebon Ayu
+-8.67889	116.06776	42	Other places	Kokok Dodokan	
+-8.67917	116.06750	41	Other places	Muara Bakong	
+-8.68244	116.09052	47	Other places	Sdn 2 Kebon Ayu	Dusun Bakong Kebon Ayu LOBAR
+-8.68388	116.09042	41	Shop	Toko Bale Rezeki	Lombok Barat
+-8.68421	116.08641	53	Other places	Madrasah Nurul Hidayah NW	Unnamed Road
+-8.68429	116.09460	31	Shop	Chasa Mebel	Lombok Barat
+-8.68499	116.08656	14	Government office	Direktorat Kepolisian Perairan Polda NTB	Jalan Raya Pantai Cemara - Lembar
+-8.68570	116.09582	34	Other places	OYO 93582 Liani Homestay Syariah	83363 Jl tuhumena gang I mekarsari montongsari
+-8.68585	116.09412	31	Other places	Ud.Penarukan Komputer	Jl. Selamet No.7
+-8.68623	116.08639	26	Restaurant	Baksongewol Lembar sekotong	Jln pel.lembar serumbung
+-8.68623	116.08639	34	Other places	Saudagar Tahfizh	Pesantren Saudagar Tahfizh, Lembar, Kec. Lembar, Kabupaten L
+-8.68623	116.08639	46	Travel	Kedai Nabil	pantai cemare lembar
+-8.68623	116.08639	49	Travel	Bun Beleng	Bun Beleng
+-8.68628	116.08607	16	Cafe	Bakong Dasan Link	dusun bakong dasan
+-8.68635	116.09567	21	Mosque	Masjid Nurul Huda Penarukan Lauq	Jl. Selamet
+-8.68677	116.09785	7	School	Lombok Global Education	Jl. Selamet
+-8.68892	116.09970	27	Beach	pantai batu bolong	ampenan
+-8.69324	116.06676	40	School	Pesantren Saudagar Tahfizh	Pesantren Saudagar Tahfizh
+-8.69392	116.06725	33	Other places	Saudagar Tahfizh	Pesantren Saudagar Tahfizh, Lembar, Kec. Lembar, Kabupaten L
+-8.69457	116.07955	43	Travel	Kuranji Lembar Lombok Barat	Kuranji
+-8.69836	116.09467	0	School	Yayasan Tarbiyatul Ikhlas	Jln. Kates, Dusun Al-Abror Timur No.100

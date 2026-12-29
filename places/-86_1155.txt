@@ -1,0 +1,623 @@
+-8.50002	115.53493	0	Hotel	Abalone Resort, Manggis, Karangasem	Balina beach, Jalan, Balina Beach, Pantai Buitan Bali Buitan
+-8.50006	115.54145	8	Hotel	Villa Perle	Kalyana Bay
+-8.50010	115.53812	1	Restaurant	SeaSalt Manggis	Lotus pond, Alila
+-8.50016	115.53679	8	Beach	Royal karma beach club	Candidasa beach
+-8.50019	115.55614	28	Sport	Paket Snorkeling Blue Lagoon Bali	jalan Nirwana resort & SPA
+-8.50020	115.55614	27	Other places	Rama Spa Bali	Jl. Raya Sengkidu, Sengkidu, Kec. Manggis
+-8.50023	115.52807	0	Hotel	Amankila Hotel	Ds Manggis
+-8.50024	115.55585	26	Cafe	Amerta Coffee Shop and Mini Market	Jalan Raya Sengkidu Sengkidu Kec. Manggis
+-8.50031	115.58208	57	Other places	Wacky Jackys Textiles	Jl. Raya Candidasa, Dusun Samuh
+-8.50033	115.53605	10	Beach	Pantai Buitan	Unnamed Road
+-8.50036	115.53761	57	Other places	Ocean Bar Manggis	Desa Jl. Raya Buitan
+-8.50038	115.55335	21	Place of worship	Pura Galuh Desa Sengkidu	Jl. Mendira
+-8.50050	115.55280	27	Other places	Alam Zempol Natural Bath & Aroma product	JLn Mendira Sengkidu Manggis Karangasem Bali Indonesia
+-8.50058	115.55644	39	Beach	Kembang Jepun	Karangasem
+-8.50077	115.59745	29	Place of worship	Pura Dalem Desa Bugbug, karangasem	Jl. Pasih Kelod barat
+-8.50100	115.55692	15	Hotel	Dimel-Sengkidu	Karangasem
+-8.50109	115.55680	40	Travel	Joe Bali Tour Driver	Jl. Raya Candidasa
+-8.50109	115.55685	6	Cafe	Zonic Internet	Jl. Raya Sengkidu
+-8.50112	115.52805	14	Restaurant	Terrace	Jalan Raya Manggis
+-8.50119	115.50724	25	Bank	Bank BRI UNIT Manggis	Jl. Raya Manggis
+-8.50120	115.55257	25	Shop	Mendira House Bali	Jalan Mendira
+-8.50130	115.50714	36	Other places	Western Union	Jl Raya Ulakan Kel Selumbung
+-8.50138	115.55711	28	Other places	Klinik Yagya Dasa	Jl. Raya Candidasa
+-8.50142	115.53993	1	Hotel	Bali Villa Stella	Jalan Raya Candidasa
+-8.50148	115.55674	51	Other places	Klambi Mas Laundry	Jl. Raya Candidasa
+-8.50148	115.55724	37	Other places	Raditya cab Karangasem	Karangasem
+-8.50148	115.59375	8	Minimarket	Dodol Ketan Luh Ninja	Jln. Tambak Udang Malegok, Bugbug, Karangasem
+-8.50149	115.54026	38	Other places	Villa Dahlia	Jl. Emerald Bay
+-8.50150	115.54046	4	Hotel	Villa Gumamela	Jalan Raya Buitan
+-8.50150	115.54094	3	Hotel	Villa Aamisha	Jl. Raya Buitan
+-8.50154	115.55244	1	Restaurant	Qnara Indian Food Restaurant	Jl. Mendira
+-8.50154	115.55703	29	Car and motorbike	AHASS Jaga Kemala Motor	Jl. Raya Sengkidu No.100x
+-8.50171	115.54011	8	Hotel	Villa Lucia	Gg. Ratna
+-8.50172	115.55773	8	Hotel	Hotel Taman Air	Denpasar, Jalan Raya Candidasa
+-8.50178	115.54108	7	Hotel	Villa Asada	Jalan Raya Sengkidu, Candi Dasa, Manggis, Karangasem, Candid
+-8.50183	115.50729	30	Restaurant	Warung Crusty Ulakan	Karangasem
+-8.50187	115.55266	39	Other places	Lestari Bali Spa	Jalan Mendira
+-8.50195	115.55754	26	Restaurant	Aldente Candidasa	Jalan Raya Candidasa, Sengkidu
+-8.50208	115.55275	0	Restaurant	Warung Lu Putu	Jl. Mendira No.9
+-8.50209	115.50730	70	Other places	A P interior	Jl raya ulakan manggis karangasem
+-8.50225	115.55283	39	Other places	LU PUTU SPA	Jl. Mendira No. 8, Sengkidu, Manggis
+-8.50232	115.54080	7	Hotel	Villa Perla Bali	Jl. Emerald Bay
+-8.50240	115.55356	16	Hotel	Villa Kelapa Candidasa	Jl. Pura Segara
+-8.50250	115.54079	5	Hotel	Villa Blanca by Alfred in Bali	Jl. Emerald Bay
+-8.50261	115.55793	2	Shop	Alby Cell	Jl. Raya Candidasa
+-8.50271	115.55014	3	Restaurant	Sate & Pepes Marlin Rengkeg Rurung Sengkidu	Jl. Rurung Anyar
+-8.50278	115.55257	42	Other places	Dusun Mendira Desa Sengkidu	Karangasem
+-8.50280	115.55255	6	Cafe	Mendira House	Jalan Mendira
+-8.50292	115.58743	14	Place of worship	Pura Gumang	Bugbug
+-8.50297	115.55235	6	Hotel	Candi Beach Cottage	Ds Sengkidu,Karangasem,Karang Asem, Amlapura
+-8.50302	115.55828	29	Shop	Sagita Cell	Karangasen,Bali, Jl. Raya Sengkidu
+-8.50309	115.55650	13	Cafe	Candidasa Hidden Activities	Jalan Nirwana resort
+-8.50310	115.50741	28	Other places	Desa Pakraman Ulakan	Jln. Raya Ulakan, Manggis-Karangasem
+-8.50313	115.50758	53	Other places	Odyssey Water Sport	Jalan Raya Ulakan-Karangasem, Antiga, Kabupaten Karangasem
+-8.50319	115.55205	10	Restaurant	Warung Boga Samatra	Jl. Mendira
+-8.50327	115.55157	12	Restaurant	Warung Smiley	Jalan Mendira, Sengkidu, Manggis
+-8.50328	115.56301	24	Restaurant	Warung Makan OlinCan	Jl. 1 Gusti Ngurah, Pesedahan
+-8.50331	115.55145	8	Minimarket	Di Mart	Jl. Mendira
+-8.50334	115.55189	1	Hotel	Dwi Utama Bungalow	Jalan Mendira Beach, Sengkidu, Candidasa, Bali, Indonesia
+-8.50339	115.50703	7	Restaurant	Warung Makan Mina Bukit	Jl. Raya Ulakan-Karangasem No.45
+-8.50342	115.50716	34	Restaurant	Warung Aditya Ulakan	Jl. Raya Ulakan-Karangasem
+-8.50353	115.54932	23	Beach	Candi Dasa Sunrise Beach Bungalow	Karangasem
+-8.50355	115.50775	25	Government office	Setra Desa Ulakn	Jl. Raya Ulakan-Karangasem
+-8.50359	115.55115	7	Restaurant	Warung Padang Kecag	Jl. Mendira
+-8.50364	115.50662	16	Sport	Ary Jaya Gym	Depan Lapangan Ulakan
+-8.50365	115.50603	34	Travel	Handyman Express	Jalan Raya Ulakan 24
+-8.50366	115.54294	9	Restaurant	Warung B,Tok	Karangasem
+-8.50366	115.54921	17	Hotel	Ashyana Candidasa Resort	Jl Raya Candidasa Beach
+-8.50367	115.55022	40	Other places	Br mendira,sengkidu	Karangasem
+-8.50367	115.55058	42	Other places	Pos Pengungsian Wantilan Banjar Mendira	Banjar Mendira
+-8.50376	115.55282	30	Beach	Anom Beach Bungalow	Jalan Mendira
+-8.50377	115.55832	51	Other places	Kecamatan Manggis	Karangasem
+-8.50377	115.55864	56	Other places	Praktek Dokter Lioe Sioe Chen ( Dokter Lin)	Jl. Raya Candidasa No.4
+-8.50379	115.55864	45	Other places	Herbal Center Bali	Jalan Raya Candidasa Sengkidu Manggis Sengkidu
+-8.50382	115.58105	21	School	SD Negeri 6 Bugbug	Karangasem
+-8.50385	115.54806	13	Hotel	Pantai Mendira	Jl. Mendira
+-8.50386	115.50729	9	Sport	Lapangan Umum Ulakan	Jl. Raya Ulakan-Karangasem
+-8.50392	115.55650	24	Sport	Base Camp Antiga dan Candidasa Hidden Activities	Jalan Nirwana resort and Spa sengkidu
+-8.50398	115.55255	7	Sport	diving.DE Candidasa	Jl. Mendira, Sengkidu, Kec. Manggis, Kabupaten Karangasem, B
+-8.50400	115.55268	22	Restaurant	Basil Restaurant and Pool Bar	Jl. Mendira
+-8.50408	115.54906	19	Restaurant	Warung B	Jl. Mendira
+-8.50410	115.55354	0	Hotel	Nusa Indah Candidasa	Jl. Pura Segara No.8
+-8.50411	115.55244	10	Sport	Bukit Bayem	Banjar Pekarangan Desa Ngis - Manggis - Karangasem
+-8.50411	115.55244	25	Sport	Base Camp Antiga dan Candidasa Hidden Activities	Jalan Nirwana resort and Spa sengkidu
+-8.50411	115.55244	28	Sport	Paket Snorkeling Blue Lagoon Bali	jalan Nirwana resort & SPA
+-8.50411	115.55244	36	Other places	Quenzo Beach Resort	pantai mimba\n
+-8.50411	115.55244	40	Other places	Planet Biru Villa	Planet Biru Villa
+-8.50411	115.55244	42	Other places	Balai Banjar Adat Karanganyar, Nyuhtebel	Jl. Pura Dalem Desa Adat Nyuhtebel
+-8.50411	115.55244	43	Other places	Banjar Babakan Desa Adat Gegelang	Br Babakan Desa Gegelang
+-8.50411	115.55244	45	Other places	Pashuttama Farm	Banjar Dinas Gumung, Tenganan, Manggis
+-8.50411	115.55244	50	Other places	Padangbai Harbour Taxi	Padangbai
+-8.50412	115.50625	2	School	SMP Negeri 1 Manggis	Jl. Raya Ulakan-Karangasem
+-8.50420	115.50580	14	Restaurant	BFC Ulakan	Jalan Raya Ulakan-Karangasem, Ulakan, Kec. Manggis, Kabupate
+-8.50420	115.55321	63	Other places	Ocean Spa	Karangasem
+-8.50421	115.54416	0	Hotel	Sea Breeze Candidasa	Pantai Mendira, Banjar Mendira, Desa Sengkidu, Manggis
+-8.50425	115.55405	6	Hotel	Villa Rumah Isah	Jl. Pura Segara No.9
+-8.50425	115.55905	68	Other places	Dewi Spa	JL Raya Candi Dasa Candi Dasa Bali
+-8.50430	115.55351	42	Hotel	Ayodya Beach Inn	Jalan Candidasa
+-8.50432	115.54465	1	Hotel	Beachfront Citakara Sari Villas	Jl. Mendira
+-8.50434	115.56289	19	Hotel	Ayu Tamansari, Manggis, Karangasem	Jl. Raya Nyuh Tebel
+-8.50437	115.55894	1	Minimarket	Wijaya Cell	Jalan Raya Candi Dasa
+-8.50438	115.56302	14	Hotel	Ayu Taman Sari	Jalan Raya Nyuh Tebel BTN 7
+-8.50438	115.58044	30	Other places	Bengkel Autotama Candidasa	Jalan Raya Candidasa, Jl. Raya Bugbug Jl. Samuh
+-8.50439	115.50542	16	Shop	Yoga Ponsel	Jl. Raya Ulakan-Karangasem
+-8.50440	115.50678	20	Shop	Pondok MekMan Rempuh	Jl. Raya Ulakan-Karangasem No.81 A
+-8.50443	115.57874	42	Other places	Samuh. Tanggun Paluh Samuh Kja	autotama candidasa
+-8.50448	115.55209	28	Restaurant	Ocean Terrace Restaurant	mendira beach, Jl. Raya Candidasa
+-8.50449	115.55917	30	Beauty and barber	Lucky Barbershop	Jl. Raya Sengkidu
+-8.50458	115.55920	2	Restaurant	DCC Candidasa	JL Raya Candidasa
+-8.50459	115.54453	30	Beach	Oddysey	Karangasem
+-8.50459	115.55408	33	Hotel	Villa Candi	Jl. Pura Segara
+-8.50467	115.56271	33	Other places	Candidasa Surroundings	Candidasa
+-8.50472	115.54681	17	Hotel	Villa Gumamela	Jalan Raya Buitan
+-8.50473	115.54621	29	Cafe	Bloo Lagoon Bar & Lounge	Pantai Bloo Lagoon
+-8.50473	115.55635	11	Gas station	Pertamina	Nyuh Tebel Manggis
+-8.50474	115.57935	5	School	Monarch Bali Candidasa	Jalan Raya Samuh, Bugbug
+-8.50474	115.57948	36	Car and motorbike	UD.Samudra motor	bugbug, Jl. Samuh Jl. Raya Bugbug
+-8.50476	115.50776	30	School	SDN 3 Ulakan	Karangasem
+-8.50479	115.55149	1	Hotel	Amarta Beach Cottages	Jalan Sengkidu, Mendira
+-8.50480	115.55387	35	Hotel	Sengkidu Beach	Sea
+-8.50482	115.50764	21	Government office	Kantor Korwil Disdikpora Kecamatan Manggis	Jl. Raya Ulakan-Karangasem
+-8.50486	115.55145	1	Restaurant	Tirta Amarta Restaurant	Unnamed Road
+-8.50486	115.55158	26	Beach	Pantai Anom Mendira	Jl. Mendira
+-8.50487	115.54560	1	Hotel	Crystal Beach Bali	Jalan Dalem Agung Jl. Mendira
+-8.50488	115.54565	26	Restaurant	Pasar Mentigi Nusa Penida	Karangasem
+-8.50490	115.55643	0	Hotel	Nirwana Beach and Resort	Jalan Sengkidu Jl. Raya Candidasa
+-8.50492	115.59840	26	Beach	Pantai Bugbug	Karangasem
+-8.50496	115.55660	5	Restaurant	Sea Side Restaurant Candidasa	Jl. Raya Sengkidu Jl. Raya Candidasa
+-8.50497	115.54898	17	Hotel	Villa Gils	Banjar Mendira, Desa Sengkidu
+-8.50506	115.56401	17	Place of worship	Pura Giri Natha Batu Gede	Jl. Raya Nyuh Tebel
+-8.50509	115.54610	16	Hotel	Bali Villa Jukung	jalan Raya Candidasa
+-8.50513	115.55749	0	Hotel	Ramayana Candidasa Beach Resort	Jl. Raya Sengkidu
+-8.50517	115.55649	10	Sport	Bukit Bayem	Banjar Pekarangan Desa Ngis - Manggis - Karangasem
+-8.50517	115.55649	39	Other places	Quenzo Beach Resort	pantai mimba\n
+-8.50518	115.54897	31	Other places	Anjani Villa	Jalan Dalem Agung, Banjar Mendira
+-8.50519	115.54895	34	Other places	Anjani Villa	Jalan Dalem Agung, Banjar Mendira, Sengkidu, Kecamatan Mangg
+-8.50520	115.54497	26	Beach	Pantai Nyuh Gading Mendira	Karangasem
+-8.50524	115.54714	7	Hotel	Villa Nilaya Bali	Karangasem
+-8.50524	115.54958	18	Beach	Mendira Village	Jalan Dalem Agung
+-8.50526	115.57587	39	Health	Shaman Pranic -Healing	Jalan tunas mekar, Jl. Samuh Jl. Raya Bugbug
+-8.50527	115.54696	2	Hotel	Pondok Pisang, Manggis, Karangasem	Karangasem
+-8.50528	115.54939	0	Hotel	Villa Talia Vashti	Jalan Dalem Agung, Banjar Mendira
+-8.50530	115.54919	14	Hotel	The Village of Angels	Jalan Mendira, Sengkidu, Manggis, Karangasem Regency
+-8.50530	115.55965	22	Hotel	Villa Pondok Caribia	Jl. Raya Candidasa
+-8.50533	115.55732	23	Restaurant	Flamingo Bali	Jl. Raya Candidasa
+-8.50540	115.54971	1	Hotel	Siri Mendira Beach Villas	Banjar Jl. Mendira
+-8.50543	115.59859	35	Hotel	Rumah Mawar	Jl. Pasih Kelod
+-8.50544	115.55972	4	Restaurant	Warung Budiayu	Jl. Raya Candidasa
+-8.50551	115.59506	34	Other places	Ashram Shree Baba Ji	Karangasem Regency
+-8.50552	115.59500	17	Place of worship	Pasujan City	Karangasem Regency
+-8.50555	115.58862	45	Other places	Bukit Gumang	Bugbug
+-8.50560	115.56045	6	Hotel	The Villa Gita Segara	Jalan Raya Candidasa
+-8.50563	115.55772	14	Sport	Zen Dive Bali	Jalan Raya Sengkidu, Sengkidu, Manggis, Karangasem Regency
+-8.50566	115.50432	30	Government office	Balai Penyuluhan Pertanian Kecamatan Manggis	Jalan Raya
+-8.50567	115.56031	8	Hotel	genggongcandidasa	Karangasem
+-8.50568	115.55773	3	Hotel	Rama Candidasa Resort & Spa	Jalan Raya Sengkidu
+-8.50571	115.55756	50	Other places	Sub Ocean Bali	Jalan Sengkidu
+-8.50574	115.55757	0	Restaurant	Garpu Restaurant	Ramayana Candidasa, Jl. Raya Sengkidu
+-8.50576	115.58871	7	Place of worship	Gumang Temple	Jl. Raya Bugbug
+-8.50580	115.56102	11	Cafe	Palms cafe - the shack	Karangasem
+-8.50583	115.57481	33	Restaurant	Eta Cake and Cookies	Jl. Raya Candidasa
+-8.50584	115.50443	34	Other places	Tukang Kunci Ulakan 081239599053 terdekat Karangasem Bali	Jalan Raya Ulakan Manggis-Karang Asem 21
+-8.50584	115.56049	2	Hotel	The Seed Bali	Jl. Raya Candidasa
+-8.50584	115.56049	2	Hotel	The Seed Bali – Luxury Beach Resort	Jl. Raya Candidasa
+-8.50589	115.56072	14	Hotel	Bayside Bungalows	Jalan Raya Candidasa 4
+-8.50591	115.55936	1	Hotel	Villa Manis Beachfront	Jl. Raya Candidasa, Sengkidu, Manggis, Nyuh Tebel, Karangase
+-8.50598	115.56120	2	Shop	HO-Q Cell Candidasa	Jl. Raya Candidasa
+-8.50599	115.56097	2	Restaurant	Warung Mina Candidasa	Jalan Raya Candidasa
+-8.50599	115.56097	20	Restaurant	Vincent's Restaurant Candi Dasa	Jl Raya Candidasa
+-8.50602	115.55995	0	Hotel	Lotus Bungalows Candidasa	Jl. Raya Candidasa
+-8.50608	115.50417	54	Other places	Western Union	Jl. Raya Ulakan-Karangasem No.24
+-8.50614	115.56125	32	Restaurant	Warung Nasi Campur Bu Dita	Jl. Raya Candidasa
+-8.50614	115.59908	2	Hotel	Bugbug Beach Resort	Jl. Pasih Kelod
+-8.50624	115.56094	26	Other places	Bali Santi Bungalows	Jl. Raya Candidasa
+-8.50627	115.51743	43	Other places	Pelabuhan Pariwisata Tanah Ampo	Manggis karangasem
+-8.50631	115.56239	3	Cafe	Loaf Candidasa Cafe	Jl. Raya Candidasa
+-8.50641	115.55988	56	Other places	Royal Bali Beach Club	Jalan Raya Manggis, Puri Buitan, Desa Manggis
+-8.50646	115.58899	33	Other places	Pura Gumang Desa Bugbug	Jln. Pura Gumang, Desa Bugbug
+-8.50652	115.59618	6	Government office	Balai Produksi Induk Udang Unggul Dan Kekerangan	Jalan Raya Bugbug, Manggis, Kabupaten
+-8.50653	115.56277	53	Other places	Wisnu Art Shop	Tenganan Pegringsingan
+-8.50660	115.56247	17	Travel	Gotya Tour and Taxi Service	Jl. Raya Candidasa
+-8.50666	115.56271	2	Restaurant	Warung Makan De 5	Jl. Raya Candidasa
+-8.50670	115.56268	1	Hotel	Dasa Wana Resort	Jalan Raya Candidasa
+-8.50673	115.56281	3	Sport	Bali Bubbles Dive Center	Jl. Raya Candidasa
+-8.50685	115.59591	40	Other places	BPIU2K Desa Bugbug Karangasem Bali	Karangasem Regency
+-8.50690	115.56145	14	Hotel	Bayshore Residence	Jalan Candidasa 4
+-8.50696	115.56270	0	Hotel	Bali Palms Resort	Candidasa, Jl. Raya Candidasa
+-8.50707	115.56161	2	Restaurant	Terrace Restaurant at Bayshore Villas	Jl. Raya Candidasa
+-8.50708	115.56135	0	Hotel	Bayshore Villas	Candi Dasa St
+-8.50708	115.56323	35	Restaurant	The Hungry Crocodile	Nyuh Tebel Manggis
+-8.50711	115.56344	30	Beach	Anom Beach Bungalow	Jalan Mendira
+-8.50715	115.56310	15	Hotel	Villa Pantai Bali	Jalan Raya Candi Dasa, Karangasem, Amlapura
+-8.50720	115.56315	38	Other places	the48resort	Jalan Raya Candi Dasa 67
+-8.50723	115.56229	26	Hotel	Bali Palms Resort 222-Upstairs Hotel Suite	Karangasem
+-8.50727	115.56274	2	Hotel	Candi Dasa Accommadation - Catra Apartments	Jl. Raya Candidasa, Karangasem
+-8.50740	115.50341	18	Government office	UPTD Kesehatan Manggis 1	Karangasem
+-8.50740	115.57505	31	Beauty and barber	Artini home beauty salon	jl,tunas mekar samuh - candidasa
+-8.50742	115.56341	7	Hotel	Saputra Bungalow	Jalan Raya Candidasa Candidasa
+-8.50749	115.50334	34	Other places	Puskesmas Karangasem Manggis	jln raya ulakan
+-8.50749	115.56219	11	Beach	Batu Madeg	Candidasa Rock City
+-8.50756	115.56277	1	Hotel	Bali Secrets Retreat	Jl. Raya Candidasa
+-8.50764	115.57582	36	Restaurant	Warung Be-Note	Jl. Raya Bugbug
+-8.50781	115.56346	0	Restaurant	Lotus Seaview Restaurant	Jl. Raya Sengkidu Jl. Raya Candidasa
+-8.50793	115.56731	0	Hotel	The Watergarden Hotel and Spa	Jalan Raya Candidasa, Bali, Indonesia
+-8.50797	115.56383	15	Restaurant	Warung Mek Kopi Candidasa	Jalan Raya Candidasa
+-8.50797	115.56383	5	Restaurant	Flamingo Bali	Jl. Raya Candidasa
+-8.50812	115.56394	12	Beach	Pantai Candidasa	Jalan Raya Manggis
+-8.50824	115.56609	-21	Alfamart	Alfamart	Jl. Raya Candidasa
+-8.50829	115.56355	49	Other places	Kantor Pos Manggis	Karangasem
+-8.50829	115.56514	18	Beach	Candi Dasa	Jln Raya Candidas
+-8.50831	115.56602	33	Shop	Gogo Silver	Jl. Raya Candidasa,Br.Tengah,Nyuh Tebel,Karangasem,Bali
+-8.50832	115.56635	2	Restaurant	New Queen Pub and Restaurant	Jl. Raya Candidasa
+-8.50833	115.56558	1	Restaurant	LaRouge restaurant	Jl. Raya Candidasa
+-8.50833	115.56622	0	Hotel	Ashyana Candidasa	Jalan Raya Candidasa Beach
+-8.50834	115.56542	2	Restaurant	The Dining Room Restaurant & Pizzeria	Jl. Raya Candidasa
+-8.50834	115.56621	13	Hotel	Rama Bungalow	Jl. Raya Candidasa
+-8.50834	115.56640	8	Restaurant	You and Me Lounge Bar	Jl. Raya Candidasa
+-8.50835	115.56419	2	Restaurant	DCC Candidasa	JL Raya Candidasa
+-8.50835	115.56419	29	Shop	Candidasa Florist	Jl raya Candidasa
+-8.50835	115.56419	52	Other places	Bukit Guungan Candidasa	Karangasem
+-8.50835	115.56420	23	Hotel	Alam Asmara Hotel * Dive Resort * Restaurant * Candidasa * Bali * Indo	Jalan Raya Candidasa * Candidasa
+-8.50837	115.56654	6	Restaurant	Candidasa Café	Jalan Raya Candidasa
+-8.50839	115.56395	31	Place of worship	Batu Madeg Temple	Jl. Raya Candidasa
+-8.50839	115.56650	44	Other places	D Aura Candidasa	Jl. Raya Candidasa
+-8.50840	115.56477	17	Sport	Candidasa Fitness Club	Jl. Raya Candidasa
+-8.50841	115.56701	10	Hotel	Sunshine Bungalows & Restaurant	jln amed bunutan
+-8.50845	115.56631	2	Hotel	Bungalow Geringsing	Jl. Raya Candidasa Beach
+-8.50846	115.56694	1	Restaurant	Joglo Bar and Restaurant	Jl. Raya Candidasa
+-8.50846	115.56700	-23	Indomaret	Indomaret Candidasa	Jl. Raya Candidasa
+-8.50847	115.56721	23	Sport	Salty Finns Diving Bali	Jl. Raya Candidasa
+-8.50851	115.56550	11	Hotel	Villa Pantai	Jl. Raya Candidasa
+-8.50852	115.56580	0	Hotel	Magic View Bungalows	Jalan Raya
+-8.50853	115.56699	35	Beach	Royal karma beach club	Candidasa beach
+-8.50854	115.56644	16	Sport	Yes Dive Bali	Jl. Raya Candidasa Yes Dive Divecenter
+-8.50855	115.56450	37	Shop	os sandy	Jl. Raya Candidasa
+-8.50855	115.56806	2	Restaurant	Ciao Pizzeria Candidasa	Jl. Raya Candidasa
+-8.50857	115.56713	24	Sport	Bali Ashram Yoga Retreats	Jalan Raya Candidasa
+-8.50861	115.56601	8	Government office	BPC PHRI Karangasem	Jl. Raya Candidasa, Bugbug
+-8.50863	115.56454	25	Beach	Candidasa Beach	Karangasem
+-8.50865	115.56687	1	Hotel	Segara Wangi Beachfront Cottages Candidasa	Jl. Raya Candidasa
+-8.50866	115.56722	0	Hotel	Temple Cafe	Jalan Raya Candidasa, Candidasa, Sengkidu, Manggis, Jl. Raya
+-8.50868	115.56643	4	Hotel	Geringsing Homestay	Jalan Raya Candidasa
+-8.50869	115.56736	9	Sport	Candidasa Bali Dive	Karangasem
+-8.50871	115.56740	7	Shop	Widyasara Cellular	Jl. Raya Candidasa
+-8.50874	115.56583	1	Restaurant	Lezat Beach Restaurant	Same Areas with Ashyana Resort, Jl. Raya Candidasa Beach
+-8.50876	115.56785	15	Sport	CFC gym, candidasa	Karangasem
+-8.50882	115.56801	71	Other places	Safari Rent Car	Jl. Raya Candidasa
+-8.50888	115.57484	7	Shop	Pandanus Flowers	Jl. Raya Candidasa
+-8.50890	115.56818	21	Restaurant	ACK Candidasa Fried Chicken	Jl. Raya Candidasa No.4
+-8.50892	115.56828	27	Shop	Meka Store	Jalan Raya Candi Dasa 4
+-8.50892	115.56828	28	Sport	Candidasa Snorkeling	Jalan Raya Samuh 10, Bugbug
+-8.50906	115.57488	7	Shop	Saiko Music Studio and Store	Jl. Raya Bugbug
+-8.50909	115.56866	1	Restaurant	Asri Shop Candidasa	Jl. Raya Candidasa
+-8.50909	115.56895	18	Bank	BPD Bali Capem Candidasa	Jalan Raya Candi Dasa
+-8.50911	115.50287	48	Other places	Puskesmas Manggis 1	Karangasem
+-8.50919	115.56832	8	Hotel	The Rishi Candidasa Beach Hotel	Jl. Raya Candidasa
+-8.50920	115.56580	14	Restaurant	Ashyana Sea View Restaurant	Jalan Raya Candidasa No.Raya
+-8.50928	115.56974	18	Hotel	Genggong Cottages	Jalan Candidasa
+-8.50929	115.57445	16	Hotel	Vila Acarya Graha	Jl. Samuh Candidasa 17, Jl. Raya Bugbug
+-8.50930	115.56769	1	Hotel	Relax Beach Resort	Jalan Raya Candidasa
+-8.50932	115.56911	46	Other places	Andre Bali Spa	Candidasa street, Jl. Raya Candidasa
+-8.50936	115.56924	14	Car and motorbike	Dive Shop "Old Diver"	Jalan Raya Candidasa Karangasem
+-8.50936	115.56934	40	Other places	Dewi Spa and Salon	Jl. Raya Candidasa
+-8.50941	115.56756	50	Other places	Harmony Beauty and Spa Bali	Jalan Raya Candidasa, Karangasem Bali ( Next to Ari Home Sta
+-8.50943	115.56927	39	Other places	Lotus Lagoon Indonesia	Karangasem
+-8.50944	115.56900	8	Pharmacy	Apotek Fortuna Candidasa	Jl. Raya Candidasa
+-8.50944	115.56912	32	Travel	Wayan east bali tours	Jl. Raya Candidasa
+-8.50944	115.56927	15	Hotel	Lilaberata Bungalow	Jalan Raya Candidasa
+-8.50944	115.56927	46	Travel	Suarjaya Bali Taxi	jln raya candidasa karangasem bali
+-8.50944	115.56927	7	Shop	UD.Tukad Buhu	Jl. Raya Candidasa - Bugbug (Sebelah Barat Tukad Buhu)
+-8.50944	115.56930	14	Restaurant	S.K Fast Food & Frozen Store	Jalan Raya Candidasa
+-8.50945	115.56931	36	Hotel	DW Jungle Resort Candidasa	Jl. Raya Candidasa, Nyuh tebel, Manggis
+-8.50946	115.56787	0	Hotel	Puri Pandan Restaurant and Bungalow	Jalan Raya Candi Dasa 4
+-8.50947	115.57001	14	Restaurant	Crazy Kangaroo Bar and Restaurant	Jalan Raya Candidasa
+-8.50948	115.57002	13	Restaurant	Kubu Bali	Jalan Raya Candi Dasa
+-8.50951	115.56969	-21	Alfamart	Alfamart (Candidasa)	Jl. Raya Manggis
+-8.50953	115.57044	61	Travel	Wayan Coeplis Taxi Driver	Jl. Raya Candidasa Jl. Raya Bugbug
+-8.50954	115.56942	44	Travel	No Problem Transport	Jl. Raya Candidasa
+-8.50956	115.57079	21	Restaurant	Balissa Restaurant	Jalan Raya Candidasa
+-8.50957	115.56961	34	Travel	Candidasa Transport	Jl. Raya Candidasa No.10
+-8.50960	115.56931	3	Restaurant	Legong Bar and Restaurant	Jalan Raya Candidasa
+-8.50962	115.57002	26	Cafe	WJ's Coffee House	Jl. Raya Candidasa
+-8.50963	115.56958	1	Restaurant	Wine House Candidasa	Jl. Raya Candidasa
+-8.50964	115.56963	1	Hotel	Agung Bungalows Candidasa	Jl. Raya Candidasa
+-8.50970	115.57005	26	Hotel	Dian's East Bali Villas	Amlapura
+-8.50970	115.57005	43	Other places	Surya Candra Bhuana Cabang Karangasem	Jalan Telaga Ngembeng, Gang Belibis No. 4, Bugbug
+-8.50972	115.57027	18	Restaurant	Warung Puspa	Jalan Raya Candidasa
+-8.50975	115.50333	41	Other places	Depot Tanjung Manggis Karang Asem Bali	Karangasem
+-8.50975	115.57004	10	Place of worship	Gapura Sanghyang Ambu	Jalan Desa Bugbug
+-8.50981	115.57037	6	Cafe	Wacky Jacky's Bali	Candidasa, Jl. Raya Candidasa
+-8.50984	115.56969	15	Sport	Dive Lite	Jalan Raya Candidasa
+-8.50985	115.57027	31	Travel	Bugbug Village	Desa Bugbug
+-8.50985	115.57027	33	Other places	Pura Gumang Desa Bugbug	Jln. Pura Gumang, Desa Bugbug
+-8.50992	115.57082	15	Hotel	Puri Bagus Hotel	Jalan Raya Candidasa
+-8.50993	115.57082	26	Hotel	Rama Ocean View	Ds Manggis Br Sengkidu, Manggis, Amlapura
+-8.50994	115.57027	0	Hotel	Dewa Bharata Bungalows	Jl. Raya Candidasa
+-8.50995	115.57378	24	Hotel	Villa Karma Candidasa	Jl. Raya Candidasa
+-8.50998	115.56850	34	Beach	Candidasa Beach	Sea Manggis
+-8.51000	115.57044	1	Hotel	Sagara Candidasa	Jl. Raya Candidasa
+-8.51003	115.57085	4	Minimarket	Gubuk Kita	Jl. Raya Candidasa No.99
+-8.51004	115.56991	0	Hotel	Pondok Bambu Dive Resort and Restaurant	Jl. Raya Candidasa
+-8.51005	115.50316	13	Hotel	PT. PERTAMINA (Persero) S&D Region III Terminal BBM Manggis	manggis
+-8.51005	115.57028	19	Hotel	The Natia	Jalan Raya Candidasa
+-8.51006	115.57089	36	Travel	Candidasa Bali Driver	Jl. Raya Candidasa
+-8.51008	115.57041	11	Beach	Batu Madeg	Candidasa Rock City
+-8.51010	115.56977	1	Sport	Bambu Divers	Jalan Raya Candidasa, Candidasa
+-8.51018	115.50301	54	Other places	PT. Pertamina (Persero) TBBM Manggis, Bali	Klungkung
+-8.51019	115.50256	47	Other places	Ayu Transport	Jl Raya
+-8.51024	115.57029	8	Restaurant	Flamingo Restaurant	Jl. Raya Candidasa
+-8.51026	115.57046	13	Hotel	Segara Hotel	Karangasem
+-8.51028	115.57080	6	Hotel	Ida Homestay	Jl. Raya Candidasa
+-8.51028	115.57175	30	Restaurant	Agen Galon Le Minerale Gemini Shop	Jl. Raya Candidasa
+-8.51032	115.57190	40	Beauty and barber	Mahaputri Bali Beauty Studio	Jl. Raya Candidasa
+-8.51033	115.50248	22	Restaurant	Warung Babi Guling Bu Ardani	Jl. Raya
+-8.51036	115.57237	10	Place of worship	Pura Candidasa	Jl. Raya Candidasa Jl. Raya Bugbug
+-8.51037	115.57123	9	Hotel	Kelapa Mas Candidasa	Jl. Raya Candidasa, Amlapura
+-8.51040	115.57153	24	Cafe	Casa Coffee	Jl. Raya Candidasa
+-8.51049	115.57296	28	Restaurant	Raja's Rest	Jalan Raya Candidasa
+-8.51054	115.57308	56	Beauty and barber	Robby's Spa and Salon	Jl. Raya Candidasa
+-8.51057	115.57283	61	Other places	Praktek Dokter Ni Nyoman Sri Okwati	Jl. Raya Candidasa
+-8.51059	115.57330	0	Restaurant	Vincent's	Jl. Raya Candidasa
+-8.51060	115.57371	0	Hotel	Benthos Bali Dive Resort	Jl. Raya Candidasa
+-8.51061	115.57014	1	Hotel	Sagara Candidasa	Jalan Raya Candidasa Karangasem
+-8.51062	115.57252	27	Park	Taman Bunga Teratai	Karangasem
+-8.51068	115.57368	46	Restaurant	Puja Dekorasi	desa bugbug, kecamatan karangasem, kabupaten karangasem, bal
+-8.51069	115.57319	6	Restaurant	Tropicana Bar and Grill	Jl. Raya Candidasa
+-8.51071	115.57349	2	Restaurant	Warung sixnine bar and bakery	Jl. Raya Candidasa No.48
+-8.51075	115.57433	2	Restaurant	Warung Anwar	Jl. Raya Bugbug
+-8.51076	115.57336	20	Restaurant	Friends Bar and Restaurant	Jl. Raya Candidasa
+-8.51079	115.57290	50	Other places	Padang Baee	Karaangasem
+-8.51079	115.57384	11	Shop	Family Shop	Jalan raya Candidasa, Jl. Raya Bugbug Jl. Samuh
+-8.51086	115.57407	31	Restaurant	Candi Agung	Jalan Raya Candidasa-Karangasem
+-8.51090	115.57328	0	Restaurant	The 48 Shisha and Resto	Jl. Raya Candidasa No.48
+-8.51091	115.57375	39	Travel	Bali Tridatu Vacations	Jl. Raya Candidasa Jl. Samuh No.Desa
+-8.51092	115.57380	48	Other places	Candidasa Wellness	Jl. Raya Candidasa
+-8.51096	115.57425	7	Restaurant	Restoran Dewata Agung	Jalan Raya Candi Dasa
+-8.51105	115.57401	5	Sport	Bali Club	Jalan Ray Candidasa
+-8.51111	115.57442	44	Travel	Candidasa Transport	Jl. Puri Bagus No.2
+-8.51139	115.57664	3	Hotel	Arcoiris	ArcoIris
+-8.51144	115.57487	0	Hotel	Discovery Candidasa Cottages & Villas	Jl. Puri Bagus No.06
+-8.51146	115.57520	44	Travel	Candidasa Taxi Wayan	Jl. Puri Bagus No.3
+-8.51151	115.57603	8	Hotel	Villa Barong	Jalan Puribagus Candidasa
+-8.51158	115.50190	-18	Gas station	SPBU Labuan Amuk	Jalan Raya Ulakan-Karangasem, Antiga, Manggis
+-8.51158	115.57159	1	Church	Gedong Gandhi Ashram	Jalan Raya Candidasa, Sengkidu, Candidasa
+-8.51164	115.57529	16	Hotel	Vista del Mar	Jl. Puri Bagus No.3
+-8.51165	115.57298	0	Hotel	Rama Shinta Hotel	Jalan Raya Candidasa, Dusun Samuh, Bugbug
+-8.51167	115.57530	10	Hotel	Villa Tenganan, Kura Kura Villas, Candidasa, Bali	Karangasem
+-8.51172	115.57542	8	Restaurant	Warung Candidasa Moka	Jl. Puri Bagus
+-8.51174	115.57542	1	Hotel	Kura Kura Villas & Candidasa Mini Golf	Kura Kura Villas, Jl. Puri Bagus
+-8.51182	115.57535	1	Hotel	Villa Sasoon	Jl. Puri Bagus
+-8.51197	115.57632	5	Restaurant	Bali Hotel & Resto Arco Iris	Karangasem
+-8.51200	115.57611	3	Minimarket	Warung Saburo	Jl. Puri Bagus
+-8.51208	115.57688	23	Beach	Gili Tepekong Dive Spot	Karangasem
+-8.51213	115.57317	2	Hotel	D'Tunjung Resort & Spa	Jl. Raya Candidasa, Desa Bug-bug, Banjar Jl. Samuh
+-8.51213	115.57349	8	Hotel	Alam Asmara Dive Resort	Jalan Raya Candidasa
+-8.51215	115.57446	2	Hotel	Aquaria Eco Resort Bali	Jalan Puri Bagus Jl. Samuh No.desa
+-8.51218	115.57676	24	Hotel	Villa Mutiara Bali	Karangasem
+-8.51223	115.57343	1	Hotel	Alam Candi Resort	Candidasa, Jl. Raya Candidasa
+-8.51230	115.57355	4	Hotel	Villa Kaniksa	Jl. Puri Bagus
+-8.51240	115.57375	33	Hotel	Villa Oceana	Gg. Ratna
+-8.51246	115.57712	28	Place of worship	Pura Candidasa Bugbug	Candidasa
+-8.51247	115.57777	37	Restaurant	Lagoon View	Jalan Candidasa Raya
+-8.51250	115.57430	2	Hotel	Villa Gita	Orion Beach Villas, Jl. Puri Bagus
+-8.51259	115.57660	14	Restaurant	Le Jardin Restaurant	16 Jalan Pantai Indah
+-8.51260	115.57523	17	Hotel	Villa Hanoman	Jl. Puri Bagus
+-8.51267	115.57705	21	Hotel	At The Beach Candidasa	Jl. Puri Bagus Jl. Raya Candidasa No.16
+-8.51272	115.57540	31	Hotel	Waterfront Villa Laksmana	2 Jl. Puri Bagus Kompleks Villa Matahari Terbit, Sengkidu, C
+-8.51273	115.57510	3	Hotel	Anantya Candidasa	Jl. Puri Bagus
+-8.51282	115.57748	4	Hotel	Ida Beach Village Candidasa	Jalan Raya Bugbug Candidasa
+-8.51282	115.57758	27	Other places	The Ariras Resort	Same Area With The Sarira Restaurant, Bugbug, Jl. Puri Bagus
+-8.51288	115.57758	1	Restaurant	The Sarira Restaurant	Same area with The Ariras Resort, Jl. Puri Bagus Jl. Samuh
+-8.51290	115.57559	1	Hotel	Bali Seascape Beach Club	Jl. Puri Bagus Candidasa
+-8.51292	115.57532	5	Hotel	Villa Rama	Terbit, Kompleks Villa Matahari, Villa Rama, Jl. Puri Bagus
+-8.51292	115.57593	16	Hotel	Villa Cocoa Maya	Sengkidu, Jl. Puri Bagus
+-8.51304	115.58944	27	Restaurant	Basil Restaurant	Jalan Segara 8
+-8.51310	115.57655	1	Hotel	Hotel Genggong	Jalan Pantai Indah
+-8.51310	115.57789	0	Hotel	Ganesh Lodge	Jalan Puri Bagus
+-8.51313	115.57570	1	Hotel	Bali Shangrila Beach Club	Ds. Samuh, Candidasa
+-8.51318	115.58044	41	Hotel	Villa Arti	Karangasem
+-8.51320	115.57635	16	Restaurant	Samuh restaurant	Jl. Pantai indah,candidasa
+-8.51321	115.57637	25	Sport	Base Camp Antiga dan Candidasa Hidden Activities	Jalan Nirwana resort and Spa sengkidu
+-8.51321	115.57637	28	Sport	Paket Snorkeling Blue Lagoon Bali	jalan Nirwana resort & SPA
+-8.51321	115.57637	42	Other places	Samuh. Tanggun Paluh Samuh Kja	autotama candidasa
+-8.51322	115.58070	24	Restaurant	Warung Boni Candidasa	Jl. Puri Bagus
+-8.51323	115.58065	27	Other places	Healing Spa	Jl. Puri Bagus Jl. Samuh
+-8.51326	115.57692	24	Hotel	Sekar Orchid Beach Bungalows	Jalan Pantai Indah Barat 26
+-8.51344	115.57714	47	Other places	Villarossa Bar Dan Restaurant	Karangasem
+-8.51346	115.57713	14	Hotel	Jasri Dalem Surf Retreat	Amlapura, Indonesia
+-8.51346	115.57713	16	Beach	White sand beach	Pasir Putih West Manokwari
+-8.51346	115.57713	17	Hotel	Jasri ombak	Jasri beach
+-8.51346	115.57713	23	Restaurant	Warung Gusti Virgin Beach	jln pasir putih ,desa perasi ,pertima karangasem bali
+-8.51346	115.57713	26	Car and motorbike	Firman kano	ujung pesisi, tumbu
+-8.51346	115.57713	32	Shop	Material Karangasem	Sarip karangasem
+-8.51346	115.57713	35	Beach	Royal karma beach club	Candidasa beach
+-8.51346	115.57713	40	Other places	Pura Puncak Bukit Penyu Desa Bugbug Karangasem	Desa Bugbug Karangasem
+-8.51346	115.57713	40	Restaurant	Pasti mesari warung	Taman ujung
+-8.51346	115.57713	45	Sport	JNE Express SC Bugbug	Jalan Raya Bugbug, Sebelah Barat EX Abangan Desa Bugbug, Kar
+-8.51346	115.57713	46	Restaurant	gusti kaca aluminium	karangasem subagan terminal karang sokong
+-8.51346	115.57713	47	Restaurant	putra almunium	karangasem subagan
+-8.51346	115.57713	49	Other places	Bali Sibetan	Desa Sibetan
+-8.51346	115.57713	52	Other places	Candidasa Explorer Tours	jalan raya Puri Bagus Candidasa, Dusun Samuh, Desa Bugbug, K
+-8.51346	115.57713	52	Other places	Sanghyang Ambu Hills	Karangasem
+-8.51346	115.57713	68	Other places	ar.moment.bali	Jln. Selamat Desa tumbu, Br. Dinas Tumbu Kaler, Karangasem
+-8.51346	115.57713	71	Other places	Abah Dori	Bali
+-8.51346	115.57713	72	Other places	Dewata Aluminium	Subagan, Kabupaten Karangasem, Bali
+-8.51351	115.57709	1	Hotel	Puri Oka Beach Bungalows	Jln Puri Bagus Candidasa, Jl. Samuh Jl. Raya Bugbug
+-8.51372	115.57775	15	Hotel	Puri pundak bungolows	Candidasa, Karangasem
+-8.51381	115.57920	25	Other places	Puri Bagus Candidasa Resort	Jl. Puri Bagus
+-8.51381	115.57921	21	Restaurant	Geringsing Restaurant	Jl. Raya Candidasa
+-8.51407	115.57925	2	Sport	ORCA Dive Club Bali	Hotel Puri Bagus, Jl. Raya Candidasa
+-8.51421	115.58081	12	Hotel	Villa Kami Candidasa	Jln Puri Bagus Samuh, Jl. Raya Candidasa
+-8.51449	115.58076	19	Hotel	Rumah Imbang Villa	Jl. Raya Candidasa Jl. Puri Bagus
+-8.51500	115.58135	35	Other places	Samuh Hill Residence	Jalan Pantai Indah, Amlapura
+-8.51653	115.58076	49	Other places	Casa Doudou Bali	Candidasa, Jl. Raya Candidasa Jl. Samuh No.Br
+-8.51707	115.50716	12	Park	Odyssey Submarine	Amuk Bay
+-8.51707	115.58112	6	Hotel	Neano Cliff	
+-8.51757	115.50358	17	Beach	Pantai Labuhan Amuk Bay	Karangasem
+-8.51783	115.50363	25	Sport	Snorkeling Labuhan Amuk	Jalan pantai labuhan amuk
+-8.51958	115.50778	22	Sport	Ketut's Hideaway	Jalan Pantai Labuan
+-8.52445	115.50383	11	Shop	Bali Queen house	Jl. Pelabuhan Padang Bai
+-8.52458	115.50141	17	Hotel	BTN Padangbai	Karangasem
+-8.52510	115.50321	38	Other places	Wayan arta massage	Jl. Pelabuhan padangbai kec manggis kab karangasem bali
+-8.52590	115.50465	10	Beach	White Sand Beach, Padangbay	Karangasem
+-8.52591	115.50413	28	Hotel	Wisma Kerti	Karangasem
+-8.52597	115.50467	1	Hotel	Dewi Villa Padangbai Hotel	Jl. Raya Padang Bai No.KM1.1
+-8.52639	115.50422	24	Car and motorbike	Kesyahbandaran Otoritas Pelabuhan (Ksop) Padangbai	Jalan Pelabuhan Padang Bai
+-8.52702	115.50439	50	Other places	Pura Batur Pinajeng	BR. Babakan
+-8.52845	115.51318	14	Restaurant	Helix 64	Padangbai
+-8.52858	115.51308	0	Hotel	Bloo Lagoon Eco Village	Jl. Silayukti
+-8.52952	115.50481	28	Travel	Panda Bali Journey	Jl. Pelabuhan Padang Bai No.1
+-8.52962	115.51437	39	Sport	Blue Lagoon Bali Snorkeling Tour	Padangbai
+-8.52964	115.50931	5	Hotel	Celagi Inn	Jl. Silayukti
+-8.52966	115.50883	3	Sport	Ikandive	Jl. Silayukti gang luhur
+-8.52979	115.50858	0	Sport	Tauchen Bali Paradise Diving - Tauchschule	Jalan Silayukti 7
+-8.52980	115.50896	14	Hotel	Serangan Inn II - Superior Double Room	Karangasem
+-8.52980	115.50896	8	Hotel	Serangan II Guest House	Jalan Silayukti 7
+-8.52983	115.50867	31	Other places	Aura Spa	Jl. Silayukti
+-8.52983	115.51310	14	Beach	Blue Lagoon Beach	Jl. Bloo Lagoon
+-8.52984	115.50530	39	Other places	Self Storage Bali - World Safe Service - Luggage Storage Ubud Lodtundu	Jl. Cok Rai Pudak, Peliatan, Kecamatan Ubud
+-8.52994	115.51297	6	Restaurant	Warung Shanti	Blue Lagoon Beach
+-8.52997	115.51078	15	Hotel	Padang Bai Beach Resort	Amlapura Bali Jalan Pantai Silayukti
+-8.52998	115.50901	1	Cafe	Double Barrel Cafe	Jl. Silayukti
+-8.52998	115.50908	0	Restaurant	Omang Omang Bar and Diner	Jl. Silayukti No.12
+-8.53002	115.50889	39	Other places	Golden Queen Fast Boat	Jalan Silayukti Jalan Pelabuhan, Padangbai, Manggis, Karanga
+-8.53008	115.50880	5	Sport	We Do OCEAN Divecenter Bali	Central Parking Area, behind the big tree, Jl. Silayukti
+-8.53009	115.51262	29	Sport	Made Dana Snorkeling Service	Blue lagoon beach, Jl. Silayukti
+-8.53012	115.50909	1	Cafe	D'Steel Coffee Kitchen	Karangasem
+-8.53013	115.50908	2	Sport	Blue Lagoon and Tanjung Jepun Snorkeling	D'Steel Coffe Kitchen, Jl. Silayukti
+-8.53013	115.50908	3	Sport	Blue Lagoon Snorkeling	D'Steel Coffe Kitchen, Jl. Silayukti
+-8.53013	115.51214	13	Beach	Bloo Lagoon Beach	Karangasem
+-8.53014	115.50903	27	Travel	Padangbai Booking	Jl. Silayukti
+-8.53016	115.50732	31	Place of worship	Pura Dadya Pejenengan Padang Rata	Jln. Raya Pura Jl. Silayukti
+-8.53017	115.51098	14	Cafe	PESISIR Coffee	Jl. Silayukti
+-8.53017	115.51191	35	Other places	Beji Bay Resort	Jl. Silayukti
+-8.53017	115.51316	30	Beach	Tabaluga Black Sand Beach	Karangasem
+-8.53020	115.51085	45	Other places	Taman Sari Spa	Absolute Scuba Bali Padangbai - PADI 5 Star Dive Resort, Jl
+-8.53020	115.51090	43	Other places	Karangasem Silayukti	Karangasem
+-8.53021	115.51120	26	Place of worship	Setra adat padangbai	Jl. Silayukti
+-8.53022	115.51092	4	Sport	Water Worx Dive Center	Jalan Silayukti
+-8.53023	115.51051	43	Travel	Wahana Virendra Fastboat	Jl. Silayukti
+-8.53023	115.51083	23	Restaurant	La Cabana Restaurant	Jalan Pantai Jl. Silayukti
+-8.53023	115.51115	0	Sport	Geko Dive Bali	Jl. Silayukti No.5
+-8.53024	115.51074	39	Other places	Buddha Bar	Jalan Pelabuhan Padang Bai
+-8.53024	115.51080	20	Sport	Absolute Scuba Bali Padangbai	Jl. Pantai Silayukti, Padangbai Bali
+-8.53025	115.50895	42	Other places	Padang Bai, Bali	Karangasem
+-8.53025	115.51184	11	Sport	Blue Ocean Dive	Jl. Silayukti No.99
+-8.53028	115.50875	50	Travel	Booking Ticket Fastboat to Gili Trawangan	Jalan Silayukti 6
+-8.53028	115.50894	55	Travel	BlueWater Express	Jl. Silayukti
+-8.53028	115.51064	9	Travel	Wahana ferendra	Karangasem
+-8.53028	115.51176	0	Hotel	Topi Inn	Jl. Silayukti No.99
+-8.53030	115.51027	28	Hotel	Padang Bai Beach Inn	Karangasem
+-8.53033	115.50989	14	Beach	White Sand Beach, Padangbay	Karangasem
+-8.53034	115.50561	36	Beauty and barber	RAH Tattoo Studio	Jl. Pelabuhan Padang Bai No.5
+-8.53034	115.50912	22	Travel	Jojor Bali Tours	Jl. Silayukti
+-8.53036	115.50786	1	Sport	Padangbai Bali Dive	Jalan Silayukti , Padangbai, Manggis
+-8.53036	115.51014	13	Restaurant	Kerti Restaurant	Jl. Silayukti
+-8.53036	115.51014	13	Travel	Padang Bai	Karangasem
+-8.53036	115.51028	16	Beach	White Sand Beach, Padangbay	Karangasem
+-8.53037	115.50912	24	Restaurant	Warung Pandawa	Central Parkir, Jl. Silayukti
+-8.53038	115.50854	22	Restaurant	Surf & Turf warung	Jalan Silayukti
+-8.53038	115.50991	2	Hotel	Puri Rai Hotel	Jalan Silayukti 7
+-8.53038	115.51005	2	Restaurant	Puri Rai Restaurant	Jl. Silayukti No.7X
+-8.53038	115.51015	30	Sport	Blue Sea Snorkel	Jl. Silayukti No.7x
+-8.53038	115.51042	12	Sport	Snorkling Trip Center	Unnamed Rd
+-8.53039	115.50555	28	Travel	Luggage Storage Padangbai Fast Boat Harbour - Radical Storage	no 5 Jalan Pelabuhan Padang Bai
+-8.53039	115.50820	70	Other places	Fortuniatour	Jl. Silayukti No.1
+-8.53039	115.50912	39	Other places	Sunshine Bar	Jalan Silayukti Padangbai
+-8.53040	115.51010	13	Beach	Padangbai Beach, Bali	Karangasem
+-8.53043	115.50913	33	Minimarket	Toko Anti Plastik	Jl. Silayukti
+-8.53045	115.50994	4	Sport	Momo Dive And Snorklinh	Jalan Silayukti 7x
+-8.53046	115.50813	43	Restaurant	Warung AdiSepi Mesari	Jl. Silayukti No.1
+-8.53049	115.50826	1	Travel	Bagus Tourism Service	Jl. Silayukti
+-8.53049	115.50828	12	Hotel	Bagus Homestay	Jl. Silayukti No.1
+-8.53050	115.50822	70	Travel	Dekde Bay Trip	Jl. Silayukti
+-8.53051	115.50920	38	Sport	BuceoBali	Martini's Warung Parking Area
+-8.53051	115.50928	25	Other places	The Colonial Restaurant & Bar Padangbai	Jl. Silayukti No.6
+-8.53052	115.50922	69	Other places	Kapal Ferry Padangbai - Lembar	Karangasem
+-8.53055	115.50957	23	Hotel	Made Homestay	Jl. Silayukti
+-8.53057	115.50583	34	Restaurant	Warung Ken Ayu	Karangasem
+-8.53058	115.50916	27	Shop	Warung Sinar	Jalan Silayukti
+-8.53058	115.50938	2	Hotel	OK Divers Resort and Spa	Jl. Silayukti No.6
+-8.53059	115.50849	15	Hotel	Serangan Inn	BR. Padangbai
+-8.53059	115.51107	13	Beach	Pantai padang bai	Padang bai
+-8.53061	115.50726	30	Travel	Bali Fastboat Service	Jl. Silayukti Jl. Segara No.2
+-8.53062	115.50829	73	Other places	Sawitri Homestay	Jl. Silayukti No. 1 A
+-8.53062	115.50914	30	Travel	Sesana Tour And Travel	Padangbai Manggis
+-8.53064	115.50958	32	Travel	Made Tourist Service	Jl. Silayukti
+-8.53065	115.50920	54	Travel	Pak Pret Tours	Pelabuhan, Jl. Silayukti
+-8.53068	115.50924	61	Other places	Wayan Tour & Trevel	jln silayukti
+-8.53069	115.50932	24	Travel	Janten Generation Transport	Jalan Silayukti Padangbay
+-8.53069	115.50932	25	Restaurant	Pantai Ayu Restaurant	Jalan Silayukti 27
+-8.53069	115.50932	33	Travel	Padangbai indah fast boat service & snorkling trip	Jalan Silayukti
+-8.53069	115.50932	42	Travel	Bloo Lagoon & Tanjung Jepun Snorkling - Trip Babylon Mania	Jalan Silayukti 5
+-8.53069	115.50932	7	Sport	Bloolagon Snorkeling	Jalan Silayukti
+-8.53069	115.50932	8	Shop	Bali Karkasa Busana	Jl Pertigaan Padangbai -Antiga Manggis
+-8.53070	115.50861	58	Travel	Jamblang Tourist Information	Karangasem
+-8.53073	115.50934	25	Sport	Digdig Snorkeling Center	Jl. Silayukti
+-8.53074	115.50927	29	Travel	Eka Tiket Fast Boat Gili T	Jl. Silayukti
+-8.53075	115.50838	44	Restaurant	Rak Kaca Dulang minimalis	Karangasem
+-8.53076	115.50846	6	Restaurant	Ozone Cafe	Jl. Silayukti
+-8.53078	115.50681	4	Restaurant	Toko Kue Justin Patisserie	Br. Dinas Luhur, Jl. Silayukti No.7
+-8.53078	115.50907	32	Travel	Marlin Tourist Information	Jl. Silayukti Desa
+-8.53082	115.50742	18	Hotel	Dewi Villa Padangbai	Padangbai Booking, Jalan Silayukti 80872
+-8.53082	115.50922	18	Travel	Padang Bai Harbour	Jl. Silayukti
+-8.53084	115.50658	24	Place of worship	Pura Preti Sentana Pasek Padang Subadra	Jl. Pelabuhan Padang Bai No.11
+-8.53084	115.50831	0	Hotel	Harmony Guest House	Jl. Silayukti Jl. Segara No.3 No.7
+-8.53087	115.50837	68	Other places	WATERJET.id - Bali fastest ferries	Karangasem
+-8.53089	115.50849	46	Travel	Giligili Fash Boat Padang Bai	Jalan Silayukti
+-8.53092	115.50950	45	Other places	Padangbai Cove	Karangasem
+-8.53092	115.51287	19	Place of worship	Pura Telaga Mas	Padangbai, Manggis
+-8.53095	115.50954	4	Hotel	Padangbai Port	Karangasem
+-8.53096	115.50802	33	Restaurant	Kai Spirits Bali	Karangasem
+-8.53096	115.50851	5	Hotel	Kembar inn	Jl. Segara No.6
+-8.53098	115.50809	64	Other places	Koperasi Bina Usaha	Ds Padang Bai, Manggis, Amlapura
+-8.53102	115.50632	21	Place of worship	Pura Pesamuhan Agung	Karangasem
+-8.53104	115.50831	4	Hotel	Tirta Yoga Inn	Jl. Silayukti Gg. Tongkol
+-8.53105	115.50809	9	Hotel	Dharma Homestay	Jl. Silayukti Gang Tongkol No.6
+-8.53108	115.50664	11	Travel	Agus Suprapta Bali Tour	Jl. Silayukti
+-8.53108	115.51311	40	Place of worship	Silayukti Temple	Jl. Silayukti
+-8.53109	115.51008	6	Sport	Blue Lagoon Snorkeling With Komang Elot	Padangbai Bali Dive, Jalan Silayukti 80872
+-8.53111	115.50885	33	Place of worship	Pura Segara Desa Adat Padangbai	Karangasem
+-8.53127	115.50816	1	Hotel	Bay View House	Jl. Silayukti Jl. Segara No.8
+-8.53130	115.50854	2	Restaurant	Depot Segara	Jalan Segara
+-8.53135	115.50950	40	Other places	Dermaga Rakyat Padang Bai	Karangasem
+-8.53137	115.50861	25	Sport	Base Camp Antiga dan Candidasa Hidden Activities	Jalan Nirwana resort and Spa sengkidu
+-8.53137	115.50861	7	Beach	Hidden Beach	Padang Bai
+-8.53138	115.50809	33	Restaurant	Rumah Makan Darma	Jl. Pelabuhan Padang Bai
+-8.53145	115.50814	2	Hotel	Padangbai Beach Homestay	Jalan Silayukti, Padangbai
+-8.53146	115.50696	51	Other places	Wayan Arta massage i	FGF3+V76, Padangbai, Kec. Manggis, Kabupaten Karangasem, Bal
+-8.53146	115.50816	46	Hotel	Mustika Sari Hotel	Jalan Raya Silakyukti, Padang Bai
+-8.53153	115.50845	14	Cafe	Cafe Papa John	Jl suliyakti, padangbai
+-8.53156	115.50819	64	Other places	Joe's Bar	Jalan Pelabuhan Padang Bai
+-8.53156	115.50826	61	Other places	Louis 13 Ink Bali	Jl. Silayukti
+-8.53158	115.50809	39	Other places	Lotus spa	Jalan Segara II
+-8.53164	115.50837	25	Travel	Ganggari Fast Boat	Jalan Pantai Segara, Pelabuhan Padang Bai
+-8.53166	115.50832	38	Restaurant	Grand Cafe	Jalan Segara
+-8.53168	115.50843	36	Restaurant	Warung Tepi Segara	Jl. Segara
+-8.53171	115.50663	52	Beauty and barber	Intan Salon & Spa	Jl. Pelabuhan Padang Bai
+-8.53172	115.50560	45	Restaurant	aluminium indo bali	Indonesia bali karangasem
+-8.53174	115.50753	22	Place of worship	Pura Dalem	Karangasem
+-8.53179	115.50648	24	Place of worship	Pura Penataran Alit	Jl. Pelabuhan Padang Bai No.14
+-8.53183	115.50838	29	Restaurant	Warung Lesehan Bali	PADANG BAI
+-8.53187	115.51269	28	Other places	Pura Silayukti	Pelabuhan padang bai karangasem
+-8.53193	115.50653	64	ATM	ATM Mandiri DPS CB PADANGBAI	Jl. Pelabuhan Padang Bai
+-8.53209	115.50668	26	Government office	Kantor Kepala Desa Padangbai	jln.pelabuhan padangbai
+-8.53209	115.50826	12	Sport	Widana Dive Service	Jl. Segara 38, Amlapura
+-8.53215	115.50801	45	Travel	AW TRANS	Jl. Pelabuhan Padang Bai
+-8.53216	115.50477	7	Hotel	Villa Manouria Padang Bai	Gg. Abian Kepah 2
+-8.53222	115.50677	5	Bank	UNIT Padangbai	Jl. Pelabuhan Padang Bai
+-8.53224	115.50674	15	Government office	Kantor Perbekel	Karangasem
+-8.53226	115.50726	1	Hotel	Zen Inn	Gang Segara, Padangbai, Manggis
+-8.53227	115.50703	39	Other places	Bali Gili Ferry	Jalan Pelabuhan Padang Bai, Padangbai, Kec. Manggis, Kabupat
+-8.53237	115.50713	58	Other places	Tri Putra Laundry	Jl. Pelabuhan Padang Bai
+-8.53239	115.50695	3	Sport	Livingseas Asia	Jl. Pelabuhan Padang Bai
+-8.53240	115.50542	11	Hotel	Lemon House	Jalan Pelabuhan, Gg Melanting 5
+-8.53240	115.50694	14	Travel	Perama Tour & Travel - Padang Bai	Padang Bai Center
+-8.53243	115.50690	38	Other places	Gerobak Es	Jl. Pelabuhan Padang Bai
+-8.53253	115.50768	27	Pharmacy	Apotek Tantra Farma	Jalan Pelabuhan Padang Bai Antiga Kec. Manggis
+-8.53258	115.50710	43	Other places	KP3 Padang Bai	Padangbai, Manggis
+-8.53262	115.50731	14	Restaurant	Mr Friday's Restaurant	Jalan Sidayukti On Right As You Turn Down Towards The Beach
+-8.53263	115.50603	30	Beach	Tabaluga Black Sand Beach	Karangasem
+-8.53270	115.50710	14	Hotel	Quenzo Beach Resort	Br. Dinas Mimba Padang Bai
+-8.53276	115.50767	43	Travel	Pelabuhan Penyebrangan Padangbai	Karangasem
+-8.53280	115.50732	14	Government office	Kantor Kesyahbandara Dan Otoritas Kelas Iv Padangbai	Pelabuhan padang bai
+-8.53281	115.50657	53	Other places	Bali Queen Kebaya	Jl.pelabuhan PadangBai Gg.Melanting
+-8.53284	115.50751	53	Other places	Bali Padangbai - Blue Lagoon Transport	Manggis
+-8.53286	115.50751	10	Sport	Blue lagoon Island	jln silayukti
+-8.53291	115.50706	16	Mosque	Masjid Al Falah Padang Bai	Pelabuhan Padangbai
+-8.53317	115.50828	24	Restaurant	Basil Restaurant	Jalan Segara 8
+-8.53318	115.50858	50	Other places	Padangbai Harbour Taxi	Padangbai
+-8.53323	115.50805	22	School	SDN 4 Tenganan	Tenganan Dauh Tukad
+-8.53328	115.50600	19	Place of worship	Pura Penataran Padang Bai	Padangbai, Manggis
+-8.53333	115.50000	49	Other places	Biland	Jalan Sandan 58
+-8.53333	115.50000	52	Other places	Absolute Scuba Bali	Jln Pantai Silayukti
+-8.53333	115.50000	52	Other places	Bali Padangbai - Blue Lagoon Transport	Manggis
+-8.53336	115.50535	32	Other places	Sadamatra Resort	Jalan Penataran Agung Padangbai
+-8.53350	115.50814	48	Other places	Kapal RORO NUSA JAYA ABADI	Pelabuhan NUSA PENIDA
+-8.53361	115.50765	13	Government office	Pelabuhan Penyeberangan Padangbai	Jl. Raya Pelabuhan Padangbai
+-8.53362	115.50611	40	Other places	Tlaga Beteng	Karangasem
+-8.53363	115.50849	20	Government office	Pelabuhan Padang Bai	Jl. Pelabuhan Padang Bai
+-8.53364	115.50799	41	Travel	Pelabuhan Lembar, Lombok	Karangasem
+-8.53364	115.50864	54	Travel	Padang Bai Bali Tours	Karangasem
+-8.53367	115.50767	28	Shop	Galangan Kapal	Jalan KeMimba
+-8.53368	115.50774	25	Travel	Dharma Lautan Utama. PT	JL. Raya Pelabuhan
+-8.53369	115.50929	68	Other places	Kapal Ferry Padangbai - Lembar	Karangasem
+-8.53380	115.50659	23	Cafe	Alola Cafe's And Bungalows	Bali
+-8.53391	115.50616	2	Hotel	Bamboo Paradise	Jl. Penataran Agung
+-8.53400	115.50914	47	Other places	Agus Permana Transport	Karangasem
+-8.53404	115.50941	62	Travel	Padangbai	Karangasem
+-8.53550	115.50546	10	Hotel	Villa Suari Padang Bai	Jl. Penataran Agung
+-8.53622	115.50910	7	Beach	Hidden Beach	Padang Bai
+-8.53623	115.50890	8	Beach	Bias Tugel Beach	Padangbai Manggis
+-8.53625	115.50887	13	Beach	White Sand Beach	Jalan Pantai Bias Tugel, Padangbai, Kec. Manggis, Kabupaten
+-8.53681	115.50884	29	Beach	Secret Beach	Padangbai, Manggis
+-8.53745	115.50493	1	Hotel	Serangan Inn Mimba	Jl. Penataran Agung
+-8.53843	115.50440	26	Hotel	Pondok Mimba	Dusun Mimba
+-8.53886	115.50597	14	Restaurant	mimba food corner	Padang
+-8.53920	115.50376	30	Hotel	Mimba Private House	Jalan Raya Mimba
+-8.54024	115.50256	0	Hotel	Bali 85 Beach Inn	Jl. Mimba
+-8.54065	115.50259	26	Hotel	Villa Abadi	Dusun Mimba, Desa Padangbai, Kec.Manggis
+-8.54070	115.50774	38	Hotel	Raaga Samudra Villa	Padangbai, Manggis
+-8.54155	115.50263	2	Hotel	Casa Mimba	Br. Mimba
+-8.54227	115.50286	23	Hotel	Black Pearl Villa	Karangasem

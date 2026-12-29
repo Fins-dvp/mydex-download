@@ -1,0 +1,526 @@
+-7.30049	109.80994	33	Government office	Kantor Desa Pagentan	Banjarnegara
+-7.30049	109.80996	17	Government office	Balai Desa Pagentan	Jl. Raya Pagentan
+-7.30073	109.81009	20	Hospital	Puskesmas 1 Pagentan	Jalan Raya Wanayasa
+-7.30075	109.81001	7	Cafe	Kasmaran coffee	Jl. Raya Pagentan kios no 2 depan puskesmas, RW.1
+-7.30076	109.81001	43	Restaurant	Toko Bahar	depan puskesmas
+-7.30078	109.81000	34	Mosque	Masjid Al Bayan	Banjarnegara
+-7.30100	109.81001	31	Other places	Yayasan Islam Bina Ummat Banjarnegara	Desa metawana , kelurahan Pagentan ,Kecamatan Pagentan , Kab
+-7.30117	109.81017	56	Other places	Pendopo Kecamatan Pagentan	Banjarnegara
+-7.30139	109.81017	4	Shop	D5 Collection	Jalan Raya Pagentan 001
+-7.30184	109.80888	31	Other places	Komplek Kios Pasar Pagentan	Jalan Raya Pagentan
+-7.30226	109.81006	7	School	Madrasah Ibtidaiyah Muhammadiyah Pagentan	JL. Masjid Baitul Makmur
+-7.30352	109.81022	7	Hotel	RTM Pagentan	Jl. Raya Pagentan (Pasar Pagentan), Kec. Pagentan
+-7.30423	109.80988	24	School	SD Negeri 1 Pagentan	Jl. Krajan
+-7.30666	109.81832	44	Other places	Kali Jawan	Banjarnegara
+-7.30698	109.89832	14	Hotel	Vila Kebrengan Indah	kebrengan//
+-7.30719	109.85958	43	Other places	Bukit Sembrani	Depok, Krinjing, Watumalang
+-7.30726	109.85958	32	School	SD Negeri 2 Lumajang	Wonosobo
+-7.30728	109.89833	20	Mosque	Masjid Al-Mannan	Wonosobo
+-7.30754	109.89844	45	School	MI Maarif Kebrengan	Wonosobo
+-7.30759	109.89996	7	Government office	Kantor Desa kebrengan	Unnamed Road
+-7.30828	109.82681	33	School	SD Negeri 2 Watumalang	Wonosobo
+-7.30868	109.84192	46	Other places	Rego Watumalang	Watumalang
+-7.30938	109.89380	11	Shop	Mami Laundry & ika devi make up Wonosobo	Wonosobo
+-7.30938	109.89380	27	Shop	Asri Store Wonosobo	Coffee Shop Ceria Kalibeber, Jalan Serayu 144
+-7.30938	109.89380	4	Restaurant	Prasasti Coffee & Gym	Gg. Nakula, Perum Madukoro Asri, Bumireso, Kec. Wonosobo, Ka
+-7.30976	109.89556	69	Other places	Agree Sentra Dombing	wonokromo
+-7.31252	109.82076	52	Other places	Goath 232	Wonosobo
+-7.31296	109.88677	5	Mosque	Masjid Serang Dero Ngisor	No.16, Serang, Jl. Derongisor
+-7.31621	109.89060	28	Mosque	Masjid Mojotengah	Wonosobo
+-7.31676	109.89044	9	Restaurant	Aquamikh	Mojotengah rt/rw 002/003
+-7.31714	109.81544	25	Restaurant	Sugeng_byshul,1838	Jl. masjidt agung nurul hudha watumalang rt/ rw 03/02 watuma
+-7.31781	109.88527	28	Other places	SMP Negeri 3 Mojotengah	Lemiring, Mojosari, Mojotengah
+-7.31800	109.83939	27	Mosque	Masjid Al Ikhlas	Klesem Lor, Watumalang, Guntur Madu, Kec. Wonosobo
+-7.31845	109.80600	25	Place of worship	Vihara Dharmasari	Banjarnegara
+-7.31990	109.88667	33	School	SDN 1 Mojosari	Wonosobo
+-7.32090	109.85799	20	Travel	Muda Tani	Sumber lumajang watumalang
+-7.32164	109.88569	25	Mosque	masjid wonoyoso	Wonosobo
+-7.32211	109.88625	66	Other places	Tukang kunci wonosobo	wonoyoso RT02/01 mojotengah
+-7.32242	109.85759	41	Shop	Finastic.wildbetta	Jalan Watumalang KM/10
+-7.32325	109.89871	9	Cafe	Warkop SS kebondalem	Jl. Serayu No.144
+-7.32372	109.89742	28	Other places	Pondok Pesantren Raudhah Al-Asyariyyah Kalibeber	Raudhah, kebondalem No.002/004
+-7.32388	109.85835	29	Other places	Puskesmas Watumalang	Jl. Kyai Jebeng Lintang
+-7.32466	109.85601	57	Other places	Madrasah Diniyah Al Ikhlas Mergowati	Wonosobo
+-7.32537	109.85851	31	Other places	Polsek Watumalang	Jl. Kyai Jebeng Lintang
+-7.32543	109.85860	40	Other places	Bukit Sembrani	Depok, Krinjing, Watumalang
+-7.32704	109.84893	6	Government office	Kantor Kelurahan Wonoroto	Jl. Kyai Rotowono No.1
+-7.32815	109.84960	36	Beauty and barber	Pujangga Salon	Wonosobo
+-7.32991	109.85894	8	Restaurant	RM Cita Rasa	Jl. Kyai Jebeng Lintang
+-7.32997	109.85706	38	Other places	Tk Pertiwi Wonoroto	Welahan, wonoroto, watumalang, jateng indonesia
+-7.33026	109.85571	38	School	SD Negeri 3 Wonoroto	Wonosobo
+-7.33067	109.85777	40	Other places	Tlaga Warna Dieng	Wonosobo
+-7.33369	109.85471	35	Mosque	Masjid Nurul Huda	Temanggung, Kuripan
+-7.33452	109.88666	27	Shop	Toko Tanjakan 3vie	Jl. Bumiroso Gondang Watumalang
+-7.33528	109.80471	38	Other places	Gunung Pandan	Wonosobo
+-7.34167	109.86150	30	Other places	SMA Negeri 1 Watumalang	Jl. Kyai Banjaran Bedali Kuripan Watumalang KM. 10
+-7.34175	109.86166	44	Other places	Sman 1 Watumalang	DESA KURIPAN WATUMALANG
+-7.34306	109.80082	38	Other places	Gunung Carangpanggil	Wonosobo
+-7.34472	109.88870	6	Restaurant	Toko Kelontong Adem Ayem	Jl. Watumalang
+-7.34497	109.80381	27	School	SD Negeri 2 Kalibening	Wonosobo
+-7.34501	109.89986	43	Other places	Stadion Wonobodro	Cempong Kejiwan Wonosobo
+-7.34509	109.86336	32	Restaurant	SRC Jangkar Mart	Jl. Kyai Jebeng Lintang
+-7.34580	109.89394	29	Shop	Zs elektronik	Wonosobo
+-7.34593	109.82838	31	Government office	Balai Desa Gumawang Kidul	Dsn Sumurup
+-7.34624	109.86057	43	Car and motorbike	Biofk Wonosobo	Lenggerang RT 02 RW 04 Desa Kuripan Kecamatan Watumalang
+-7.34624	109.86057	53	Other places	RADIO Defasta FM	Jl. Kyai Banjaran, Kuripan, Watumalang
+-7.34647	109.88904	30	Other places	SMA Negeri 1 Watumalang	Jl. Kyai Banjaran Bedali Kuripan Watumalang KM. 10
+-7.34647	109.88904	32	Other places	Pondok Miftahul Huda Ma'had D	jl.Larangan Kulon, Siwatu, RT.05/RW.05, Siwatu, Bumiroso, Ke
+-7.34647	109.88904	33	School	Ponpesdaruttholibin	Gumawang, Krinjing, Kec. Watumalang, Kabupaten Wonosobo, Jaw
+-7.34647	109.88904	45	Other places	WM Screen Printing	Jl. Ndumalindu, Kemiri 001/006, banyukembar, Watumalang
+-7.34685	109.86411	38	Other places	Great Star Studios - Fotografi, Video Shooting dan Percetakan	Sigaok RT. 01 RW. 10, Kuripan, Watumalang
+-7.34778	109.87111	40	Other places	Kali Gintung (vattendrag i Indonesien, Jawa Tengah, lat -7,35, long 10	
+-7.34816	109.89984	40	Other places	PT. Tirta Investama Plant Wonosobo	Wonosobo
+-7.34861	109.88758	62	Other places	Consp. Studio	Jalan
+-7.34940	109.89882	26	Shop	Dieng Kalingga Batik	Kampung Mangli, RT.6/RW.2
+-7.34953	109.89883	32	Other places	Gelanggang Renang Mangli Wonosobo	Wonosobo
+-7.35017	109.89676	26	School	Pondok Siwatu	Wonosobo
+-7.35054	109.89667	28	Other places	Karantina Tahfidz Al-Quran	Siwatu, Bumiroso Watumalang, Bumiroso, Watumalang
+-7.35055	109.89665	15	Shop	Pengrajin Al Muqorrobin Rebana	Dsn
+-7.35055	109.89679	4	School	MTs Al-Ghozaly	Wonosobo
+-7.35082	109.89670	22	School	Ponpes Miftahul Huda Mahad Bustanul Quran	Siwatu 5/5
+-7.35090	109.88672	60	Other places	Balqis Corporation	Wonosobo
+-7.35096	109.89646	29	Church	Pondok Pesantren Miftahulhuda ma'had H	Wonosobo
+-7.35108	109.89665	29	Other places	SMK Al Ghozaly	Jl. Watumalang
+-7.35167	109.89697	53	Other places	Lensa Wonosobo	Lstudio.id Dusun Siwatu RT 02, RW.05
+-7.35169	109.89703	34	Other places	lstudio.id	Lstudio.id Dusun Siwatu RT 02, RW.05, Siwatu, Bumiroso, Kec
+-7.35177	109.88631	7	Shop	Sobo Jati Londho	Unnamed Road
+-7.35214	109.88670	35	Shop	Baskara Sablon	Wonosobo
+-7.35263	109.89258	37	Other places	Pondok Pesantren Ash Sholihin	Wonosobo
+-7.35274	109.89606	14	Restaurant	Rumah Makan Selera	Jalan dieng
+-7.35281	109.89597	50	Other places	Safa Marwah Residence	Pandansari, Mudal, Kecamatan Mojotengah
+-7.35286	109.89608	41	Other places	Kecamatan Mojotengah	Jln Raya Kalibeber
+-7.35320	109.87135	52	Other places	Agen Nasa Wonosobo	https://goo.gl/maps/KGVqcNvAU8S2
+-7.35334	109.88773	30	Restaurant	KL Home Made Bakery	Jl. Watumalang
+-7.35344	109.88647	8	Shop	Marwa Cell 4	Jl. Watumalang
+-7.35347	109.89938	53	Other places	Sumberan Barat, Wonosobo Barat	Wonosobo
+-7.35358	109.88776	36	School	MA Al Fatah Gondang	Jalan
+-7.35363	109.89970	39	Beauty and barber	Raffa Barbershop Sumberan Wonosobo	Jl Pakuwojo No1
+-7.35380	109.88819	5	School	MTS Maarif Gondang	Jalan Watumalang
+-7.35391	109.88625	30	Other places	Kantor Pos Gondang	Jalan Gondang Pacarmulyo, Gondang, Watumalang
+-7.35403	109.87744	48	Other places	Balai Desa Limbangan	Wonosobo
+-7.35408	109.89548	14	Shop	Javas Sablon Kaos Custom	Jalan Watumalang No.km.02
+-7.35410	109.88888	33	Other places	Pondok Miftahul Huda Ma'had D	jl.Larangan Kulon, Siwatu, RT.05/RW.05, Siwatu, Bumiroso, Ke
+-7.35431	109.88615	8	Shop	Ayu's Mebel	Jl. Pacarmulyo Gondang
+-7.35522	109.89971	13	Restaurant	Ayam Geprek Lestari	Wonosobo
+-7.35526	109.89133	58	Other places	Few Crew Studios	Wonosobo
+-7.35534	109.89279	39	Other places	Drewel Permai	Drewel
+-7.35546	109.89377	39	Other places	Penjahit Hasan Bumiroso	Bumiroso 7/4 Watumalang, Wonosobo
+-7.35556	109.89299	55	Other places	Fier Jacket	Hp 085228911411, Desa Bumiroso, RT.10/RW.04
+-7.35581	109.89899	37	Cafe	Panggonan Ngombe Swegeer	Jl. Pakuwojo rt03 rw02
+-7.35585	109.89867	45	Shop	Nevan Olshop	Wonosobo
+-7.35614	109.83211	43	Cafe	Warung Bakso Mbok Saminem	Wonosobo
+-7.35628	109.89931	61	Car and motorbike	Bengkel Rumana 58 Concept	Wonosobo
+-7.35650	109.89859	56	Other places	Sanggar SATRIA Wonosobo	Jl. Pakuwojo, RT./Rw:02/RW.02
+-7.35653	109.89845	57	Other places	Awan Teknik	Jl. Pakuwojo No.15
+-7.35679	109.89979	44	Other places	Kantor PPAT Lisnina Retnowati	Jl. Pakuwojo No.22
+-7.35697	109.89949	16	Shop	Pasar Ikan Sumberan	Wonosobo
+-7.35775	109.89226	43	Other places	Fairus cell watumalang	Watumalang,wonokampir,RT4RW2,wonosobo
+-7.35775	109.89226	52	Other places	Madrasah Diniyah Safinatunnuh	Sumber Lumajang Watumalang Wonosobo
+-7.35775	109.89948	13	Cafe	Sumberan Selatan	Rooftop Sumberan Selatan
+-7.35808	109.89944	50	Other places	Madrasah Diniyah Ash Shirath	Jalan Serayu 5
+-7.35906	109.89982	44	Hotel	Lily Kost	Jl. Bismo
+-7.35943	109.89956	7	Shop	Tb. Jadi	Jl. Kolonel Kardjono
+-7.35951	109.89983	18	Cafe	Seblak brug menceng	Stasiun perempatan brug menceng
+-7.35975	109.89982	9	Shop	Exist Computers	Stasiun, Jl. Kolonel Kardjono No.2A
+-7.35978	109.89890	2	School	SMK Wiratama 45.1 Wonosobo	Jalan Kolonel Karjono 39
+-7.35981	109.89878	15	Restaurant	Kedai Fresh	Jalan Setjonegoro No.15
+-7.35982	109.89874	34	Restaurant	Warung Bu Kodri	jl.kolonel Karjono 04/04 wonosobo 56311
+-7.35982	109.89887	43	Other places	Toko Alat Tulis Donna Atk Dan Kertas Wonosobo	Jalan Kolonel Karjono, RT.04/RW.04
+-7.35985	109.89972	52	Other places	Rakazone 21	Brugmenceng, Jl. Kolonel Kardjono No.2A
+-7.36030	109.89957	6	Restaurant	Bakso GIGA	Jalan Girimargo 8
+-7.36034	109.89968	0	Shop	Armada Computer	10A Kerkop, Jl. Girimargo
+-7.36082	109.89957	9	Government office	Kelurahan Wonosobo Barat	Jalan Girimargo
+-7.36101	109.89854	17	Shop	Jadoelshop	Jl. Kolonel Kardjono No.33
+-7.36112	109.89811	6	Restaurant	Warung Sepoer	Perum PJKA No.4, RT.002/RW.004
+-7.36115	109.89796	50	Other places	yuno.ink sablonase	Jl.Mayjend Bambang Sugeng
+-7.36118	109.89954	20	Cafe	Kedai Lazida	Jalan Girimargo 20
+-7.36123	109.89835	24	Shop	Dusdusan Wonosobo	Jalan Kolonel Karjono 32
+-7.36127	109.89951	25	Restaurant	Ketan susu	Jalan Kliwonan 12
+-7.36132	109.89923	71	Other places	KSU Paguyuban Pedagang Pasar Induk Wonosobo	Jalan Pasar 11
+-7.36135	109.89911	53	Other places	Cebong Imelindo. PT	Jalan Banyumas No.KM. 4
+-7.36141	109.89947	29	Restaurant	Warung Makan Mbah Manten	Jl. Girimargo No.2A
+-7.36159	109.89935	38	School	TK Pertiwi Gotong Royong	Wonosobo
+-7.36162	109.89834	8	Sport	Studio Senam Rara	JL. Kolonel Karjono
+-7.36162	109.89912	70	Other places	Mekar Jaya. TB	Jalan Raya Puworejo, KM. 0, 5
+-7.36172	109.89935	1	Shop	Connect Computer	Jalan Girimargo 33
+-7.36178	109.89930	38	Shop	Prima Swalayan	Jalan Wonosobo - Purworejo Km 1
+-7.36186	109.89771	43	Shop	Ayu Florist Wonosobo	Jl. Kolonel Kardjono
+-7.36192	109.89920	19	School	SMA Muhammadiyah Wonosobo	Jalan KH Ahmad Dahlan 10
+-7.36195	109.88314	26	Mosque	Masjid Al Anwar Gondang	Wonosobo
+-7.36195	109.89892	39	Mosque	Masjid Al Mutaqin	Dalangan Purwojati
+-7.36201	109.89820	35	Restaurant	Nasi Goreng Pak Jaelan	Jl. Kolonel Kardjono
+-7.36206	109.89949	70	Other places	Indosat PT Persero Tbk	Jalan Jenderal A Yani 1
+-7.36207	109.89951	7	Hotel	Wisma Duta Homestay	Jalan Rumah Sakit Umum 3
+-7.36209	109.89920	27	Government office	PMI Kabupaten Wonosobo	Jalan Kolonel Karjono 2
+-7.36211	109.89942	21	Mosque	Masjid Al Huda	JL. Bakatan, Kepil
+-7.36215	109.89919	29	Mosque	Masjid Mangunsari	Jalan Segug
+-7.36218	109.89816	27	Other places	Sukma Animal Care	Jalan Kyai Muntang 13
+-7.36218	109.89913	40	Mosque	Masjid Miftahul Hidayah	Jalan Sabrang
+-7.36219	109.89906	28	Mosque	Masjid Munajatul Khoir	Pangempun Lor, Sumberdalem
+-7.36232	109.89975	25	Mosque	Masjid Rohman Al Ikhlas	Banaran, Kalierang
+-7.36235	109.89842	24	Restaurant	Bakso & Mie Ayam Melati	Jl. Sugondo
+-7.36236	109.89882	5	Restaurant	Serabi Mbah Toer	Jl. Sugondo
+-7.36237	109.89922	14	Cafe	Dot. Wonosobo	Jalan Sugondo, Kliwonan, West Wonosobo, Wonosobo, Wonosobo R
+-7.36240	109.89919	40	Other places	SMK Madina Jebengplampitan-Sukoharjo	Desa Jebengplampitan Kecamatan Sukoharjo
+-7.36247	109.86328	13	Health	Klinik Pratama Mulia Husada Sumingkir	jl gerilya
+-7.36247	109.89924	26	Shop	Toko Kain Punthuk	Jl. Girimargo No.36
+-7.36247	109.89959	12	Mosque	Masjid Jami'atul Ikhwan	Sirandu, Pagerkukuh, Sumberan Barat, Wonosobo Bar., Kec. Won
+-7.36248	109.89982	31	Other places	Eat me snack n juice	Puntuksari no 83 rt2 rw6
+-7.36264	109.89931	32	Shop	Oki-Doki Kidswear	Jalan Girimargo Sumberan Barat Wonosobo Bar. Kec. Wonosobo
+-7.36269	109.89936	41	Other places	Kp Puntuk Sari, Wonosobo Barat	jln girimargo kel wonosobo barat 56311
+-7.36271	109.89972	49	Other places	Puntuksari 92	Puntuksari No.92, RT.02/RW.06
+-7.36291	109.89909	39	Cafe	Tempe Kemul Mbak Lilik	Puntuksari
+-7.36294	109.89925	9	Restaurant	Toko Mainan Mas Huda	Jl. Girimargo
+-7.36316	109.85403	53	Other places	Pratama Digital Net	Wonosobo
+-7.36316	109.88318	17	Shop	Jawara Trophy Shop Wonosobo	KOMPLEK PASAR GONDANG-WATUMALANG
+-7.36322	109.88344	19	School	PKBM Prospek	Wonosobo
+-7.36326	109.89948	68	Other places	BolaTheory	Jalan Girimargo 67
+-7.36332	109.89844	46	Restaurant	Bakso Remaja 16	Jl. RSU Setjonegoro
+-7.36332	109.89859	2	Hospital	RSUD KRT Setjonegoro	Jl. RSU Setjonegoro No.1
+-7.36333	109.89590	71	Other places	Studio Design Genesia	Sambek 168, RT.01/RW.2
+-7.36339	109.89943	62	Other places	Puntuksari no 161 wonosobo	Jl. Girimargo
+-7.36341	109.80459	68	Other places	Ksp Bhina Raharja Sukoharjo	Begajah Sukoharjo Jawa Tengah
+-7.36344	109.89821	51	Other places	Rakazone 21	Jl. Kolonel Kardjono.2A Brugmenceng
+-7.36347	109.89912	57	Other places	Winecloth sablonase	Kp.Puntuksari, RT.05/RW.06
+-7.36350	109.89852	51	Other places	Dharma Wanita Persatuan Rsud Setjonegoro Kabupaten Wonosobo	Jalan Rumah Sakit Umum Sedjonegoro No. 1 & Jalan Kolonel Kar
+-7.36355	109.89821	3	Shop	Aura Computer	Jl. Kolonel Kardjono
+-7.36361	109.89954	12	Sport	Seven Teen	Jl. Girimargo
+-7.36373	109.89821	31	Attraction	Ajie Dharma Art and Culture Studio	Jl. Kolonel Kardjono No.2
+-7.36376	109.89521	27	Other places	Pondok pesantren Tanbiihul ghoofiliin sambek wonosobo	Wonosobo
+-7.36376	109.89728	12	School	SLB / B Karya Bakti Don Bosco Wonosobo	Jl. Sambek No.33
+-7.36377	109.89816	69	Other places	Toko Karangan Bunga Wonosobo	Jalan Kolonel Karjono 1
+-7.36392	109.89906	23	Church	Jki Shekinah Glory Wonosobo	Wonosobo
+-7.36393	109.89930	4	Bank	Bank Muamalat Indonesia	Jalan RSU 10
+-7.36396	109.89800	14	Restaurant	Spesial Geprek	Jalan Kolonel Karjono 32
+-7.36399	109.89996	8	Shop	Sumber Teknik	Jl. Resimen 18 Pertokoan Giri Permai No.A-15
+-7.36400	109.89697	45	Other places	SD Agape	Wonosobo
+-7.36407	109.89843	5	Car and motorbike	Honda Tunas Jaya Mobil	Jl. RSU Setjonegoro No.9
+-7.36411	109.89776	26	Bank	Mandiri Micro Business Unit Wonosobo	Jl. Sumbing No.18
+-7.36411	109.89781	3	Hotel	Nostos Guest House	Jalan Sambek 3a
+-7.36412	109.89784	14	Hotel	Active	Jalan Sambek 3A, Ngedok, West Wonosobo, Wonosobo, Wonosobo R
+-7.36413	109.89590	56	Other places	Imupart	Jalan
+-7.36421	109.89996	14	School	SD Kristen 1 Wonosobo	Jl. Bhayangkara No.4
+-7.36423	109.89992	2	Church	GKJ Wonosobo	Jl. Bhayangkara No.2
+-7.36430	109.89999	44	Bank	BPR Kusuma Sumbing PT	Jalan Bhayangkara 1
+-7.36436	109.89383	71	Other places	arta projects	Unnamed Road
+-7.36440	109.89752	24	Sport	Toko Clickers	Jalan Kiai Haji Ahmad Dahlan 1
+-7.36442	109.89995	14	Restaurant	Warung Bobor mbak Pawit	Jl. Angkatan 45 no.15
+-7.36443	109.89850	30	Other places	Pimpinan Daerah Muhammadiyah (PDM) Wonosobo	Jl. Rsu, Gang Cemara Jalan Tosari No.1A, Stasiun, Jaraksari
+-7.36447	109.89742	7	Restaurant	Geprek Jago	Jl. Kh. Ahmad Dahlan
+-7.36449	109.89691	5	Hotel	Kost TerasKita Wonosobo ꦏꦺꦴꦱ꧀ꦠ꧀ꦠꦼꦫꦱ꧀ꦏꦶꦠ	SMK Muhammadiyah 1, Jl. Kh. Ahmad Dahlan Kapling Baru Sebela
+-7.36451	109.87008	27	School	SD Negeri Durensawit	Burahol
+-7.36461	109.89754	38	Shop	Holly Shoes	Jl. Kh. Ahmad Dahlan No.4
+-7.36472	109.89758	13	Shop	Azimut.comp wonosobo pusat laptop second	Jalan Kiai Haji Ahmad Dahlan 3
+-7.36476	109.89987	4	School	TK Kristen Wonosobo	Jl. Bhayangkara No.6
+-7.36480	109.89976	14	Cafe	mouw milk	Jl. Bhayangkara 17D
+-7.36483	109.89986	12	School	Yayasan Purwa Wiyata Wonosobo	Jl. Bhayangkara No.6
+-7.36487	109.89506	39	Other places	Jarot Honda Wonosobo	Jalan A.Yani
+-7.36487	109.89506	48	Other places	Diler Honda Wonosobo	Penjahit Pakaian Wanita Yani, Jalan Sambek 55
+-7.36507	109.89768	11	Shop	Azimut Laptop	Jl. Kh. Ahmad Dahlan
+-7.36509	109.89978	15	Government office	Pelayanan Pajak Pratama	Stasiun West Wonosobo Wonosobo
+-7.36512	109.89787	40	Other places	GOR SMA Muhammadiyah Wonosobo	Jalan Kh. Ahmad Dahlan No. 10, Jaraksari
+-7.36514	109.89988	1	Government office	Kantor Pelayanan Kepabeanan (KP2KP) Wonosobo	Jl. Bhayangkara No.8
+-7.36514	109.89989	31	Government office	Kementrian Keuangan Direktorat Jenderal Pajak	Jl. Bhayangkara No.8
+-7.36526	109.89493	32	Travel	Candi Dieng	Jalan Sambek 427
+-7.36533	109.89801	26	School	SMA Muhammadiyah Wonosobo	Jl. Kh. Ahmad Dahlan No.10
+-7.36535	109.89983	27	Other places	SMP 2 Wonosobo	Jalan Bhayangkara 10
+-7.36540	109.89728	8	School	SMK Muhammadiyah 1 Wonosobo	Jl. Kh. Ahmad Dahlan No.6
+-7.36547	109.89742	1	Mosque	Masjid Al-Arqom	Jalan KH. Ahmad Dahlan Tosarirejo
+-7.36564	109.89731	24	Restaurant	Mie Ongklok Instant	Wonosobo
+-7.36572	109.89973	27	Restaurant	Comow - Milk Based From Local Farm	Jalan Bhayangkara 39
+-7.36575	109.89662	44	School	SD Negeri Sumberejo 1	Jalan Kalibening
+-7.36581	109.89767	8	School	Stikes Muhammadiyah Wonosobo	Wonosobo
+-7.36581	109.89953	22	Church	GPdI Jemaat Agape Wonosobo	Jalan Bhayangkara 88
+-7.36581	109.89967	37	Restaurant	Sempol dan Cireng Royal 2	Jl. Bhayangkara No.12
+-7.36584	109.87147	9	Bank	PD. BPR BKK Wonosobo	Jalan Manggis 1
+-7.36594	109.89657	41	Other places	Purwaceng Albain	Tosarirejo RT.09/RW.06 Tosari Rejo Tegalrejo Tegalrejo
+-7.36596	109.89931	8	School	SMK Negeri 1 Wonosobo	Jl. Bhayangkara No.12
+-7.36604	109.89787	34	Other places	Toya	Jl. Kh. Ahmad Dahlan
+-7.36611	109.89787	6	Cafe	Etsuko Dapur Inspiratif	Jl. Kh. Ahmad Dahlan No.3
+-7.36613	109.89986	5	Cafe	Seruput Kopi	Jl. Bhayangkara No.31
+-7.36619	109.89754	44	School	Sekolah Sanggar Cilik	Jalan Kiai Haji Ahmad Dahlan 3
+-7.36624	109.89782	7	School	Sd Nasional Kakuka	Jalan Kh. Ahmad Dahlan No 3, Cemara Indah IV, Jaraksari, Kec
+-7.36625	109.89789	4	Hotel	KOST IBU DEVI Wonosobo	Jl. Ahmad Dahlan Belakang SC Club KAKUKA Ngepelan
+-7.36632	109.89761	15	School	SC Club	Wonosobo
+-7.36633	109.89992	6	Hotel	Dieng Hotel	Jalan Bhayangkara
+-7.36653	109.89794	49	Other places	Fremilt Thai Tea	Puntuk Sari West Wonosobo Wonosobo
+-7.36665	109.89390	32	Hotel	Kos Pondok Rosa	Unnamed Road
+-7.36667	109.89999	14	Cafe	Tembelang NY coffee	dsn.TEMBELANG ds.perboto kec.kalikajar kab.Wonosobo
+-7.36667	109.89999	15	Hotel	Istirahat Drama	Wonosobo
+-7.36667	109.89999	15	Hotel	Malik Guest House	Jalan Dieng KM 7 Kalikuning Sendang Sari
+-7.36667	109.89999	16	Restaurant	Wr. Mb Inah	Bugangan
+-7.36667	109.89999	17	Cafe	Goeboek Kopi & Cell "erday"	Welahan Watumalang
+-7.36667	109.89999	17	Government office	Yososari, Reco	Jalan Raya Kretek 13
+-7.36667	109.89999	17	Shop	El-Zeno Wonosobo	Jalan K H Hasyim Asyari 1
+-7.36667	109.89999	17	Shop	Hiedayah Computer's	Jl. Purworejo Km 14 Semunggang Sedayu Sapuran
+-7.36667	109.89999	21	Restaurant	Toko Roti & Lapis Legit Harum Sari Wonosobo	Jalan Ahmad Yani 167
+-7.36667	109.89999	28	Cafe	WorkspaceSrikandy Kedai Kopi, Bakso Soto Sembako	Spot on 2829 Hotel Arjuna Syariah, Jalan Soekarno Hatta 7A
+-7.36667	109.89999	28	Hotel	De- Syarif Homestay	Jalan Raya Dieng 2
+-7.36667	109.89999	28	Other places	Smk Garda Nusa Wonosobo	Jln. Raya Bangon Desa Sojokerto Leksono
+-7.36667	109.89999	29	Health	DAUN YAKON - Diabetes	Kaliurip 05/022 Damarkasiyan Kertek
+-7.36667	109.89999	3	School	Asy-Syujaa'iyyah Wonosobo	Jalan Pramuka 1
+-7.36667	109.89999	31	Other places	Telaga Warna Dieng	Desa Dieng Wetan, Kecamatan Kejajar, Kabupaten Wonosobo
+-7.36667	109.89999	32	Travel	Wisata telaga menjer&bukit seroja	Wonosobo
+-7.36667	109.89999	33	Other places	SMP Negeri 4 Wadaslintang	Desa Erorejo, Kecamatan Wadaslintang \nKabupaten Wonosobo Pr
+-7.36667	109.89999	33	Travel	Desa Wisata Budaya Sendangsari Garung Wonosobo	Jalan Kayugiyang RT. 2 / RW. 1, Kayugiyang, Garung, Sendangs
+-7.36667	109.89999	34	Other places	SMP Negeri 5 Watumalang	WONOSROYO
+-7.36667	109.89999	34	Other places	Sikunirdieng	jl. Dieng km. 27 , Dieng Wetan, Kejajar, Wonosobo, Central J
+-7.36667	109.89999	35	Other places	Gunung Pangonan	Desa Dieng Wetan, Kecamatan Kejajar, Kabupaten Wonosobo
+-7.36667	109.89999	37	Other places	Bukit Sidengkeng	Dieng
+-7.36667	109.89999	38	Other places	Rainbow Digital Printing	Jalan Kiai Muntang 202
+-7.36667	109.89999	39	Other places	Bagas Jaya Sangkar	Jl. A yani , Ruko SPBU Sapen
+-7.36667	109.89999	4	School	Bayt Tamyiz Junior High School	Mandala Wisata Complex Siwuran,Garung, Wonosobo ,56353
+-7.36667	109.89999	40	Car and motorbike	Amazone Car Wash and Laundry	Komplek Pasar Gondang, Kalitulang
+-7.36667	109.89999	40	Other places	SMK Madina Jebengplampitan-Sukoharjo	Desa Jebengplampitan Kecamatan Sukoharjo
+-7.36667	109.89999	41	Travel	Sunrise spot bukit suryo	Wonosroyo, Tempurejo, Kalibawang / Sapuran
+-7.36667	109.89999	44	Travel	Gunung Pakuwaja	Homestay Parikesit Dieng, Jalan Raya Dieng 12
+-7.36667	109.89999	46	Other places	Phenomena Music Studio	Jalan Lingkar Selatan km.02
+-7.36667	109.89999	48	Other places	JBS Property	Jalan Dieng 54A
+-7.36667	109.89999	48	Other places	Violet Wedding	Jalan Bismo 67
+-7.36667	109.89999	49	Other places	Bikordstells Jasa Las Kontruksi Besi	Wonosobo
+-7.36667	109.89999	49	Other places	LAUDY CELL	binangun watumalang
+-7.36667	109.89999	49	Other places	yuno.ink sablonase	Jl.Mayjend Bambang Sugeng
+-7.36667	109.89999	50	Other places	DEAL konveksi & sablon wonosobo	kaliasem rt 35 rw 08 gondang watumalang wonosobo
+-7.36667	109.89999	50	Other places	Madrasah Diniyah Ash Shirath	Jalan Serayu 5
+-7.36667	109.89999	51	Other places	Bukit Skoter	Desa Dieng Wetan, Kecamatan Kejajar, Kabupaten Wonosobo
+-7.36667	109.89999	52	Other places	Panggah Agung Ki Ageng Wonosobo	wanusaba,plobangan,selomerto
+-7.36667	109.89999	6	Hotel	Basecamp Gunung Sindoro Via Sigedang	Jl Tambi Desa Sigedang kejajar wonosobo
+-7.36667	109.89999	6	Hotel	Dieng EropaNe Wonosobo	Dieng Wonosobo Jawa Tengah
+-7.36667	109.89999	7	Shop	Pusat Oleh-Oleh Anugrah 1 & 2	Jalan Raya Dieng 11A
+-7.36669	109.89964	36	School	SD Negeri 10 Wonosobo	Jl. Bhayangkara No.31
+-7.36672	109.89989	19	Restaurant	Bersaudara,sop kambing gondangdia	Jalan Srikaya 11
+-7.36674	109.89799	14	Restaurant	Bkmi jawa pak blangkon	Jalan KH Ahmad Dahlan No
+-7.36691	109.89287	59	Travel	CV. Suka Suka Wisata	Jalan Sambek 2
+-7.36697	109.89959	16	Mosque	Masjid Al Mujahidin	Jl. Bhayangkara No.18
+-7.36719	109.89929	4	Hotel	Grand House Dieng	jalan telaga warna, Dieng, kejajar, wonosobo
+-7.36719	109.89929	46	Health	Maxdales Store	ngasinan wonosobo
+-7.36719	109.89929	47	Shop	Anisa Gold	Jalan Wonosobo
+-7.36719	109.89929	68	Other places	Violet Studio	Jl. KH. Abdurrahman Wahid No.132, Kalianget, Kec. Wonosobo
+-7.36719	109.89929	68	Travel	Sowandieng	Jalan Dieng KM 17 Wonosobo jawa tengah
+-7.36720	109.89962	1	Government office	Pelayanan SKCK dan Perizinan Sat Intelkam Polres Wonosobo	Jl. Bhayangkara
+-7.36721	109.89713	31	Government office	TPU Mainan	Jalan K. H. Ahmad Dahlan
+-7.36721	109.89977	30	Beauty and barber	Naava Green Wonosobo	Ruko Bhantos No. 3-5, Jalan Bhayangkara
+-7.36729	109.89452	1	Cafe	Koyokopi	Wonosobo
+-7.36733	109.89983	7	School	Kumon Bhantos	Jl. Bhayangkara
+-7.36737	109.89974	6	Restaurant	Popeye chicken Express	Depan Polres Wonosobo
+-7.36741	109.89990	40	Other places	Polres Wonosobo	Jalan Bhayangkara 18
+-7.36747	109.89986	39	Other places	Selfiebox	Ruko Bhantos, Jl. Bhayangkara Depan Polres, Ngepelan
+-7.36751	109.89935	28	Other places	Humas Polres Wonosobo	Jalan Bhayangkara 18
+-7.36752	109.89955	39	Other places	Klinik Polres Wonosobo	Jalan Bhayangkara
+-7.36754	109.89967	6	Restaurant	Donat Go Wonosobo	Jl. Bhayangkara No.47
+-7.36771	109.89964	8	Cafe	MEWA	Jl. Bhayangkara No.45
+-7.36818	109.89688	4	Place of worship	Vihara Bodhi Wahana	Jl. Jolontoro No.173
+-7.36827	109.89931	7	Bank	Bank BRI KK Polres Wonosobo	Jl. Bhayangkara No.18
+-7.36829	109.89531	41	Cafe	Kedai AL	Wonosobo
+-7.36831	109.82906	14	Hospital	Puskesmas Sukoharjo II	Tlogo, Sukoharjo, Wonosobo, Jawa Tengah
+-7.36840	109.89767	15	Church	Gereja Pantekosta Gunung Hermon	Jl. Jolontoro
+-7.36844	109.89841	15	Shop	CK Bandana	Jalan Kiai Haji Ahmad Dahlan 1
+-7.36847	109.89953	8	Restaurant	kupat tahu pak pri	Jl. Bhayangkara
+-7.36851	109.89839	53	Other places	alun alun kota banjarnegara	Wonosobo
+-7.36853	109.89840	2	Restaurant	Waroeng Dodo	Jl. Mayjend. Bambang Sugeng No.KM 02
+-7.36853	109.89934	32	Other places	Satpas Sim Polres Wonosobo	Jl Bhayangkara Wonosobo
+-7.36859	109.89931	29	Other places	PPILN Rayon Wonosobo	Jl. Mayor Kaslam
+-7.36860	109.89975	33	Other places	BPJS Kesehatan Wonosobo	Jl. Bhayangkara No.45
+-7.36869	109.89870	45	Other places	Pjtki Resmi	Jalan Jolontoro 1
+-7.36869	109.89870	49	Car and motorbike	Hiro Autocare	Jalan Jolontoro 1
+-7.36872	109.89878	10	Hotel	Hotel Mulyo Aji	Tegalrejo Jaraksari Wonosobo
+-7.36884	109.89733	4	Restaurant	Pibee Resto And Coffee	Jl. Jolontoro Gang Melati No.10
+-7.36888	109.86150	28	Mosque	Dukuh Ngepoh	Ngepoh Manggis
+-7.36893	109.89661	12	School	MTs Al-Fatah Kemutug	Wonosobo
+-7.36908	109.89846	69	Other places	Cester Creative	Wonosobo
+-7.36910	109.89850	57	Other places	Cester Studio	Wonosobo
+-7.36950	109.88212	27	Sport	Grow Again Futsal	Jl. Pacarmulyo Gondang
+-7.36956	109.89977	32	Other places	Banar Photo Studio	Jl. Bhayangkara No.12
+-7.36959	109.82094	37	School	SDN Pulus	Wonosobo
+-7.36993	109.89605	27	Other places	Pondok pesantren Tanbiihul ghoofiliin sambek wonosobo	Wonosobo
+-7.36999	109.89969	72	Travel	Haastour | Haji | Umroh | Badal	Jl. R. Soemindro No.255 A, RT.02/RW.08
+-7.37001	109.89990	43	Other places	Ivana Rabbit Farm Wonosobo	Jl. R. Soemindro, Kampung Campursari no 1
+-7.37006	109.89975	33	Other places	IVANA Rumah Sehat & Cantik	Jl. R. Soemindro No 20 , Rt 01 Rw 08, Jaraksari, Wonosobo (
+-7.37007	109.89563	42	Hotel	Smooth villas	Wonosobo
+-7.37007	109.89606	44	Shop	Wahyuw	Wonosobo
+-7.37007	109.89606	52	Other places	Zafira Residence Wonosobo	Mlipak Wonosobo
+-7.37013	109.89397	14	Restaurant	Warung Persatuan	Jalan Persatuan
+-7.37041	109.89809	14	Restaurant	Pasar Pagi Wonosobo	Jalan Jolontoro
+-7.37043	109.89989	40	School	Yayasan Persatuan Dana Kematian	Jalan Sumindro 5
+-7.37055	109.89998	42	Other places	Grace Fellowship Centre - Indonesia	Jl. R. Soemindro 20 , Wonosobo
+-7.37060	109.89610	35	Other places	SMA Kristen Wonosobo	Jalan Mlipak 1
+-7.37088	109.89587	43	Shop	Bento Bird Shop	Jalan Mlipak 4
+-7.37116	109.85220	25	Sport	Lapangan Wanadipa	Wonosobo
+-7.37120	109.89352	46	Shop	Azimut Laptop Wonosobo	Jl. Kh. Ahmad Dahlan, Ngedok, Wonosobo Bar., Kec. Wonosobo
+-7.37121	109.89508	54	Other places	Mafi Laundry	RT.003/RW.003
+-7.37122	109.89254	7	Minimarket	TELKOMSEL Gerai Halo	Jalan RSUD Setjonegoro
+-7.37125	109.89808	33	Shop	AKSA musik	madusari
+-7.37133	109.89941	33	Other places	Ticat Garden	Kp. Madusari No.08, RT.06/RW.09
+-7.37144	109.89621	7	Restaurant	JLo Brownies	Gg. Sadewa
+-7.37152	109.89509	61	Other places	Jayadi Mart	RT.03/RW.03
+-7.37193	109.89392	67	Other places	Ceria Parfum	Unnamed Road
+-7.37259	109.89528	4	School	SD Negeri 01 Mlipak	Jalan
+-7.37277	109.89456	29	Shop	Zize Grabah	Wonosobo
+-7.37312	109.89663	22	Hotel	Griya Mentari	Mlipak
+-7.37315	109.89993	26	Restaurant	Fukurou sushi dan ramen	Jl. A. Yani komplek ruko wonoboga No.2
+-7.37318	109.89983	45	Sport	JNE Cabang Wonosobo	Jl. A. Yani No.2
+-7.37330	109.89989	2	Restaurant	Rumah Makan Wono Boga	Jl. A. Yani No.2
+-7.37362	109.89314	6	Mosque	Masjid Jami' Baytul Muttaqin	Jalan Mlipak, RT.02/RW.02
+-7.37380	109.83537	33	Other places	Salak Pondoh Asli Wonosobo	Pucung Wetan, Sukoharjo, Wonosobo, Jawa Tengah 56363
+-7.37385	109.89964	13	Cafe	Malibu Cafe & Resto - Wonosobo	Jalan Ahmad Yani 3
+-7.37387	109.89966	46	Other places	A'is klinik	Jalan A Yani 2
+-7.37392	109.89956	13	Hospital	Ai.S Klinik Obsgin & Rb	Jalan A Yani 2
+-7.37400	109.89551	14	Shop	Moza Cell Wsb	Jalan Mlipak 3
+-7.37411	109.89902	39	Other places	Klinik dr. Ai, SpK.Og	Jl. A. Yani No. 2A
+-7.37422	109.89962	2	Restaurant	Lesehan Ayam Baqar Mister Bakar	Jl. Raya Brengkok - Banjarnegara
+-7.37422	109.89962	2	Restaurant	Mister BaQar	Jalan Veteran 8
+-7.37439	109.89999	29	Government office	Dinas Perdagangan Koperasi dan UKM	Jalan Jenderal Ahmad Yani No. 8 Wonosobo Barat
+-7.37460	109.89677	38	Shop	Rumah Kopi dan Buku Bimalukar	Wonosobo
+-7.37464	109.89793	6	Restaurant	HOMEY Cafe & Guest house	Jalan Banjarnegara Wonosobo
+-7.37486	109.89974	3	Government office	Dinas PPKBPPPA Kabupaten Wonosobo	Jl. A. Yani No.13
+-7.37513	109.88051	8	Minimarket	Toko Tohiyah	Jl. Pacarmulyo Gondang No.KM 6, RT.06/RW.06
+-7.37532	109.89986	9	Government office	Kantor Disnaker Wonosobo	Wonosobo
+-7.37550	109.89914	53	Other places	Rumah Outdoor	Kp.ASRIMULYO RT02/07 , JARAKSARI
+-7.37553	109.88165	19	Shop	Arka Raya konveksi	Wonosobo
+-7.37555	109.89600	51	Other places	Victory Clothing	Jl. Kasiran No.77 RT.01/09
+-7.37556	109.89829	3	Hotel	Hotel Sindoro Sumbing	Jalan Raya Kalierang NO. 40
+-7.37567	109.89879	11	Shop	El-As Meat Shop Wonosobo	Jalan Kyai Muntang 14
+-7.37567	109.89879	68	Travel	MMB Travel Wonosobo	Jalan Kyai Muntang 14
+-7.37567	109.89964	15	Cafe	D'Holic Barber & Coffee	Wonosobo
+-7.37571	109.89973	10	Shop	alonababykids	Jl. Ajibarang Secang Jl. Tosari
+-7.37574	109.89912	87	ATM	ATM BRI Sapen	Wonosobo
+-7.37584	109.89960	-18	Gas station	SPBU Sapen	Jalan Ajibarang Secang Tosari Jaraksari Kec. Wonosobo
+-7.37585	109.89680	35	Other places	Rumah Cantik Herbaskin	Kantor MOMIKU MEDIA GROUP Kasiran Baru RT.02 RW.06 Komplek P
+-7.37587	109.89904	1	Restaurant	Sangkar Bgz Jaya	Jl. Raya Kalierang No.40, RT.3
+-7.37589	109.89677	72	Other places	herbaskin	Jl. Kasiran No.2
+-7.37590	109.89688	50	Other places	Sunflow Beauty	Taman Kanak Kanak Pertiwi, Jalan Sindoro 12
+-7.37591	109.89680	47	Beauty and barber	Momiku Media Group	Jl. Kasiran, RT.02/RW.06
+-7.37591	109.89941	-22	Gas station	Pom Bensin Sapen	Jalan Banyumas KM/5
+-7.37594	109.89928	39	Other places	Bagas Jaya Sangkar	Jl. A yani , Ruko SPBU Sapen
+-7.37596	109.89692	54	Other places	Gaishan Group	Jl. Kasiran, Kasiran, Mlipak
+-7.37597	109.89943	17	Minimarket	Toko Maju Bersama	Singkir, 005/004. Jaraksari, Wonosobo
+-7.37598	109.89819	23	Sport	ALiiEn Cell+PS&BirdShop	Jalan Pacarmulyo Kasiran Wonosobo
+-7.37598	109.89936	5	Cafe	Kopi Kenyo	Komplek SPBU sapen, Jl. Tosari No C1
+-7.37608	109.89924	10	Shop	Kios Burung Toni Bird	Jalan A. Yani No. 2 Pasar, Unggas
+-7.37615	109.89747	7	Restaurant	RM Pondok Bambu Special Ikan Kremes	Jl. Kasiran No.308
+-7.37615	109.89889	19	Restaurant	Super Bakso	Jl. A. Yani No.40
+-7.37636	109.89909	8	Restaurant	Bakso Hoki Wonosobo	Jl. A. Yani Jl. Tosari
+-7.37639	109.89965	72	Car and motorbike	bandi daihatsu wonosobo	singkir jaraksari
+-7.37641	109.89559	11	Shop	Allenshop	Gg. Mawar Biru
+-7.37647	109.89919	47	Car and motorbike	Armada International Motor Daihatsu Wonosobo	No 21, Jl. A. Yani No.2
+-7.37653	109.89714	14	Restaurant	Red LOTUS Resto and Coffee	Jalan Kasiran, Kasiran, Mlipak, Kec. Wonosobo, Kabupaten Won
+-7.37657	109.89902	20	Car and motorbike	Mas Ratno Daihatsu wonosobo	Jl. A. Yani No.21
+-7.37660	109.89896	22	Car and motorbike	Dealer Mobil Daihatsu Wonosobo	Jl. Ajibarang Secang No.22
+-7.37674	109.89894	33	Car and motorbike	Kings Motors	Jl. A. Yani No.22
+-7.37701	109.89893	6	Car and motorbike	Toni Daihatsu	Jalan Ahmad Yani 2C
+-7.37708	109.89883	29	Other places	PT. Putra Bragas Mandiri	Jl. A. Yani No.15B
+-7.37712	109.89877	22	Government office	Dinas Perdagangan Koperasi Usaha Kecil Dan Menengah Kabupaten Wonosobo	Jalan A. Yani
+-7.37713	109.89859	2	Minimarket	Toko Kulon Wonosobo	Jalan Jenderal Gatot Subroto No.40, Tawangsari, Wonosobo
+-7.37759	109.89796	53	Mosque	Masjid Mlipak	Wonosobo
+-7.37764	109.89845	21	Shop	Zone Computer	Jl tumenggung jogonegoro No.33
+-7.37765	109.89791	44	Car and motorbike	Faiz tukang kunci panggilan	Jl Wonosobo kertek Krakal Dawung depan SMP negeri 1kertek
+-7.37789	109.89857	63	Other places	Dealer Astra Motor Wonosobo	Jalan Ahmad Yani 98
+-7.37795	109.89808	19	Mosque	Masjid Abu Dardiri	Jl. Tumenggung Jl. Jogo Negoro
+-7.37808	109.89850	4	Restaurant	Jakarta Seafood and Geprek	Jl. Raya Brengkok - Banjarnegara
+-7.37817	109.89927	11	School	SMANSA Wonosobo	wonosobo,,jalan.A.Yani
+-7.37817	109.89928	26	School	Satria Harapan Bangsa High School	Jalan Tumenggung Jogonegoro km.2
+-7.37833	109.89811	31	Government office	Kementerian Agama Kabupaten Wonosobo	Jalan Tumenggung Jogonegoro No.38
+-7.37834	109.89779	27	Other places	Pengadilan Negri Wonosobo	wonosobo
+-7.37840	109.89805	9	Government office	PLHUT Kemenag Wonosobo	Wonosobo
+-7.37843	109.88080	49	Other places	Bima farm	Gendol Pacarmulyo Rt :4 Rw9 Leksono Wonosobo
+-7.37846	109.89909	3	School	SMA Negeri 1 Wonosobo	Jl. T. Jogonegoro Jl. Tata Bumi No.KM. 2
+-7.37893	109.89745	18	Car and motorbike	Yamaha TEGUH PUTRA Mandiri	jalan tawangsari km 2
+-7.37898	109.89688	21	Car and motorbike	Honda wonosobo	Jalan A Yani 101
+-7.37898	109.89688	25	Car and motorbike	Afnan Ali Faozi Sumber Baru motor wonosobo	Jalan A Yani 101
+-7.37898	109.89688	45	Car and motorbike	Very Astra Wonosobo	Jalan A Yani 101
+-7.37921	109.89810	24	Bank	KSPPS Marhamah Kantor Pusat	Jl. T Jogonegoro No.Km 0 5
+-7.37942	109.86912	40	Health	Pusat Tugingo Asli	kalierang
+-7.37945	109.89814	21	Restaurant	Soto Broto	Jl. Ajibarang Secang No.40
+-7.37962	109.89799	14	Shop	Berkah Abadi Osaka Furniture	Jalan Tumenggung Jogonegoro & Jalan Raya Banjarnegara-Wonoso
+-7.37981	109.89725	18	Government office	Dinas Ppkbpppa Kab. Wonosobo	Jl. T. Jogonegoro No.13 Kab. Wonosobo
+-7.37989	109.89745	54	Other places	PLN GI Wonosobo	Wonosobo
+-7.38006	109.88673	6	Shop	Daffa Cellular	sapen- road
+-7.38033	109.89616	31	Other places	Asri Jaya Laundry	Sari Mulyo Indah, RT.009/RW.002
+-7.38034	109.89774	12	Restaurant	Eatbox Kitchen	Jl. Raya Banjarnegara - Wonosobo No.40
+-7.38037	109.89778	39	Other places	Funbox Family Karaoke Resto & Cafe	Jalan T. Jogonegoro Gg. Bumi Godean I
+-7.38056	109.89765	2	Shop	Merahputih Textile Expert	Jl. Raya Banjarnegara - Wonosobo
+-7.38057	109.82918	14	School	SMP Negeri 3 Sukoharjo	Wonosobo
+-7.38101	109.89883	15	School	TKIT Insan Mulia	Wonosobo
+-7.38154	109.89735	8	Cafe	Kedai Bu Siti	Jl. Raya Banjarnegara - Wonosobo No.40 k
+-7.38154	109.89815	25	Hotel	King Kabba Guest House	Jl. Bumi Godean II
+-7.38160	109.86639	28	Restaurant	Siliwangi (Grosir Jual-Beli Salak Pondoh)	Limbanga 01/04 kalimendong leksono
+-7.38182	109.89759	6	Shop	Gadjah Mada Konveksi	Jln T jogonegoro 40 H
+-7.38213	109.89697	32	Car and motorbike	Aneka Otomotif Wonosobo	Jalan Tumenggung Jogonegoro No.257
+-7.38255	109.89819	21	Restaurant	Bakso Soto Pak Nen	Jl. Tumenggung Jl. Jogo Negoro
+-7.38261	109.89624	47	Travel	Gunung Sumbing	Wonosobo
+-7.38298	109.89669	29	Other places	Kantor Partai Golkar Kabupaten Wonosobo	Jalan Ahmad Yani
+-7.38315	109.89648	14	Car and motorbike	Planet Ban Tumenggung Jogonegoro Tawangsari	Jl. Tumenggung Jogonegoro Rt 007 Rw 002
+-7.38316	109.89226	38	School	Taman Pendidikan Al-Quran Miftachul Huda	Wonosobo
+-7.38326	109.89587	1	Mosque	Masjid Nur Rusyamsi	Jl. Muntuk
+-7.38363	109.81051	28	School	SMP Negeri 2 Sukoharjo	Leksono
+-7.38384	109.81030	9	Government office	Gunungtugel	Jalan raya gunungtugel-sukoharjo km05
+-7.38398	109.89606	1	Church	GBI House Of Glory	Jl. Jogonegoro No.km 1
+-7.38434	109.89252	30	Shop	Batik Tulis Bumi Tanoshi	Penawangan, Tawangsari RW 1
+-7.38557	109.89569	42	Other places	Gedung IBI Wonosobo	Jl. T Jl. Jogo Negoro No.KM. 02
+-7.38581	109.89547	5	Car and motorbike	Yamaha Teguh Putra Mandiri Wonosobo	Jl. Nasional 9
+-7.38784	109.89510	25	Shop	Babeku	Jl. Raya Banjarnegara - Wonosobo
+-7.38807	109.89990	41	Other places	Kali Semanggung	Wonosobo
+-7.38847	109.89466	2	Shop	Bin Muhsin Oleh-oleh Haji	JL. raya banyumas km 3. serang Ngampel , wonorejo , wonosobo
+-7.38851	109.89482	14	School	LPK Putra Bragas Mandiri	Jalan Ahmad Yani 16
+-7.38876	109.89457	52	Car and motorbike	Bengkel Panggilan Wonosobo	Wonosobo
+-7.38889	109.89506	34	Government office	Kelurahan Wonorejo	Jl. Desa Wonorejo No.204
+-7.38909	109.81010	49	Other places	TheRoyal Studio3	Jalan Raya Tawangsari 1
+-7.38909	109.81010	55	Car and motorbike	Astra Motor Wonosobo Nurjanah	Jalan Jend. A Yani No. 100A Jaraksari Wonosobo
+-7.38911	109.89293	42	Other places	Perumahan Tawang Sari Indah	Wonosobo
+-7.38943	109.89427	4	Cafe	Tomo Kopi	Jl. Banyumas No.km3, Tawangsari Indah
+-7.38949	109.89445	30	Bank	KSU Syariah Berkah Amanah Sabilillah	Jalan Raya Banjarnegara No.Km 03
+-7.38952	109.89754	56	Other places	MP Wonosobo	NgampeL 003/003
+-7.38963	109.89311	39	Other places	Perumahan Tawangsari Indah Wonosobo	Tawangsari Indah
+-7.38964	109.89301	34	Other places	Perum Tawangsari Indah Blok I.5	Jalan Perumahan Tawang Sari Indah F/2
+-7.38990	109.89502	29	Restaurant	Grosir Oleh Oleh Khas Wonosobo	Jl. Raya Brengkok - Banjarnegara No.113
+-7.38994	109.89417	14	Cafe	White Gloves Coffee	Jalan Banyumas Km. 03 Ngampel, Wonorejo, Kec. Selomerto, Kab
+-7.38997	109.89400	48	Restaurant	Moosell Donuts	Wonosobo
+-7.39005	109.89434	6	Shop	Toko Dunia Anak Wonosobo	Jalan Banyumas 1
+-7.39025	109.89534	25	Car and motorbike	Nasmoco Wonosobo	Jl Banyumas km. 3 Ngampel Wonosobo
+-7.39035	109.89383	65	Car and motorbike	Cucian Mobil dan Motor Shinta Motor	Jalan Banyumas, Km. 3, Ngampel, Wonorejo
+-7.39041	109.89400	72	Other places	Loker Kerja	perum bpd pedurungan
+-7.39046	109.89377	39	Car and motorbike	Dealer Yamaha Wonosobo Sumber Baru Motor SBM	Jalan Ahmad Yani 110
+-7.39065	109.89370	63	Other places	Lotus Billiard and Karaoke	Wonosobo
+-7.39066	109.89379	32	Beauty and barber	Tiyana Salon	Jalan Raya Banyumas Km3, Tawangsari
+-7.39098	109.89993	14	School	SMA Kristen Wonosobo	Jln. Mlipak No. 1 Wonosobo
+-7.39100	109.89433	44	Other places	SMK Wiratama 45.1 Wonosobo	Lokal Atas, Jalan Tumenggung Jl. Jogo Negoro No.Km 4
+-7.39119	109.89335	8	Restaurant	Seblak Bandung Endolita Prasmanan	Jl. Banyumas Tawangsari Indah.Km 5, RW No.358
+-7.39128	109.89336	12	Park	Taman Fatmawati	Jl. Banyumas Tawangsari Indah
+-7.39205	109.88079	29	Government office	Balai Desa Timbang	Desa
+-7.39206	109.88099	26	School	SD Negeri Timbang	Wonosobo
+-7.39212	109.89310	4	Car and motorbike	Mitsubishi Wonosobo	Jl. Banyumas No.113
+-7.39214	109.89286	16	School	SMK Purnama Wonosobo	JL. BANYUMAS KM 3 WONOSOBO
+-7.39216	109.89276	25	Restaurant	Iwak Kali Sambel Gosreh W.M Anisa	Jl. Banyumas No.Km.3, RT.03
+-7.39249	109.89323	0	Car and motorbike	Sun Star Motor Wonosobo	"Jl. Raya Banjarnegara Km. 1,6"
+-7.39270	109.89262	26	School	MTs Negeri 1 Wonosobo	Wonosobo
+-7.39286	109.89193	54	Other places	PT. Fedatri Mandiri Jaya	Wonosobo
+-7.39298	109.89265	29	Restaurant	Lovely Parfum Laundry	Karangsari 01/01, Wonorejo, Selomerto, Wonosobo
+-7.39298	109.89265	47	Other places	Klinik Kesehatan	SD Negeri 1 Wonosobo, Jalan Tentara Pelajar 7
+-7.39298	109.89265	68	Other places	JNKY Production	Jalan Banyumas KM/5
+-7.39336	109.89279	23	Restaurant	Oleh.Oleh Wonosobo	Perumahan Tawangsari Indah Blok N. 4 RT.02 RW.04 Kab. Wonoso
+-7.39352	109.89250	0	Car and motorbike	Nasmoco Wonosobo	Jl. Banyumas No.KM 3
+-7.39384	109.89217	16	Cafe	Bakul Dieng Cafe & Resto	Jl. Banyumas No.02 KM 4
+-7.39385	109.89219	1	Hotel	The Cabin Tanjung Hotel	Jl. Banyumas Km. 4 No.2
+-7.39501	109.89140	41	Sport	PT. Cebong Imelindo	Jl. Banyumas No.KM. 4
+-7.39517	109.87329	46	Other places	Kali Kiyep	Wonosobo
+-7.39593	109.88993	11	Shop	Peternakan Merpati Ring Raja Gilas	kalierang rt2rw1 kecamatan selomerto kabupaten Wonosobo
+-7.39593	109.88993	20	Park	Kebun Ijo Kawista	Kawista, Adiwarno, Selomerto, Wonosobo
+-7.39593	109.88993	40	Health	Pusat Tugingo Asli	kalierang
+-7.39593	109.88993	49	Car and motorbike	M2N Racing Modification Workshop	Jl. Banyumas, Tawangsari, Krasak, Kec. Selomerto, Kabupaten
+-7.39593	109.88993	9	Shop	Saddam Bougenville	giyanti,selomerto,wonosobo
+-7.39605	109.89013	30	School	SMP N 2 Selomerto	SELOMERTO,WONOSOBO,JAWA TENGAH
+-7.39700	109.89091	27	Shop	UD Asto Maron	Wonosobo
+-7.39718	109.88850	47	Other places	Pondok Pesantren An-Nuur	Jl. Banyumas No.Km. 5
+-7.39734	109.88995	25	Mosque	Masjid At-Taqwa Kalierang	Jl. Banyumas No.KM. 05
+-7.39753	109.89068	22	Restaurant	Mie Ayam Catur	Kalierang, Jl. Banyumas No.km 04
+-7.39785	109.89043	8	Shop	TB Opit	Jl. Banyumas No.Km. 4
+-7.39792	109.89037	61	Beauty and barber	Salon Sari	Jl. Banyumas No.Km. 5
+-7.39828	109.89030	20	Minimarket	Satria Sticker	Jl. Banyumas No.Km. 5
+-7.39837	109.89169	30	Restaurant	Es Durian Ghenduren	wonosobo
+-7.39853	109.89036	31	Car and motorbike	Klerang Motor	Jl. Banyumas No.KM5
+-7.39859	109.89727	5	Travel	Wilayu selomerto wonosobo	jln. lingkar selatan km 02 wilayu selomerto
+-7.39917	109.88277	43	Other places	Kali Lempong	Wonosobo
+-7.39920	109.89043	31	Other places	Biro Umroh Java Tour Haromain	Jalan Lingkar Selatan 1
+-7.39920	109.89043	39	Other places	CV Akkrab Sukses Mandiri	Jalan Lingkar Selatan 1
+-7.39932	109.89036	20	Restaurant	Mie Ayam Giyo	Jl. Banyumas No.Km. 4
+-7.39939	109.89401	14	Bank	BRI Unit Selomerto Cs_0851.3408.0129	Selomerto

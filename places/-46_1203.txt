@@ -1,0 +1,1668 @@
+-4.50031	120.30717	35	Restaurant	Warung Berkah	Bone
+-4.50082	120.30715	40	Cafe	Warung Kopi	Bone
+-4.50168	120.30816	41	Other places	Satuan Pendidikan Dakwah Tauhid	
+-4.50183	120.30727	-17	Gas station	Pertamina	Jalan Urip Sumoharjo
+-4.50201	120.30756	27	Restaurant	Rumah Makan Setia Kawan	Bar
+-4.50603	120.34157	16	Government office	Kantor Lurah Pappolo	Jalan Cempalagi
+-4.50616	120.30575	59	Other places	Mrcl Apparel	Bone
+-4.50637	120.32642	41	Shop	boby flafon	Muarawahau
+-4.50845	120.36310	33	Other places	Pondok Pesantren Hidayatullah Bone	Jl. Sungai Musi KM.5 Kel. Panyula, Kec. Tanete Riattang Timu
+-4.50879	120.32888	24	Mosque	Masjid Bentenge	Bone
+-4.51011	120.36047	23	School	SMP Amir Islam Panyula	Tim
+-4.51201	120.35941	36	School	SD Inpres 3/77 Panyula	Tim
+-4.51353	120.35717	27	Minimarket	Teluk Bone Fish	Jl. Sungai Musi No.KM, RW.4
+-4.51382	120.33465	38	Other places	Griya Ifah Bukaka Bone	Bukaka, Tanete Riattang, Kabupaten Bone, Sulawesi Selatan 92
+-4.51389	120.31026	16	School	Tk Pancamarga	Jln Urif Sumoharjo Cabalu Kel.Mattirowalie
+-4.51448	120.31239	59	Other places	SMPN 4 watampone	Bone
+-4.51477	120.31265	28	Mosque	Masjid Miftahul Khaer	Bone
+-4.51488	120.31236	27	Other places	Aru Land Cabalu	Jln. Urip sumoharjo
+-4.51506	120.31297	32	School	Mi Al Amin Cabalu	Jalan Urip Sumoharjo
+-4.51543	120.34123	70	Other places	Juli Rahayu PT	Jalan Pelabuhan Bajoe 15
+-4.51575	120.31387	16	Government office	Kantor Lurah Mattiro Walie	Bone
+-4.51655	120.32557	8	Cafe	Coffee Society	Jl. Vetera. (Komp. Pasar Lama) Watampone
+-4.51664	120.35601	16	Mosque	Masjid Jami Nurul Hidayah	Tim
+-4.51684	120.31496	4	School	Kampu II STIA Puangrimaggalatung Bone	Jl. Poros Bone - Wajo
+-4.51688	120.31451	39	Other places	Perumahan Aru Land Cabalu	Jl. Urip Sumoharjo, Kabupaten Bone, Provinsi Sulawesi Selata
+-4.51728	120.35753	49	Other places	TK Ananda Panyula	Unnamed Road, Panyula, Tim
+-4.51741	120.30740	22	Mosque	Masjid Habibullah	Kelurahan
+-4.51768	120.35680	28	School	Smp Neg. 1 Bulukumba	Bone
+-4.51775	120.35838	13	School	Smkn 2 Bone	JL. Sungai Musi Km 4 Kelurahan Panyula
+-4.51775	120.35838	32	Other places	btn bumi palanga mas	jln sungai Musi
+-4.51805	120.31559	37	Other places	Cambang Furniture	Jl. Urip Sumoharjo No.99
+-4.51856	120.35936	52	Other places	SD Negeri 21 Panyula	Tim
+-4.51892	120.35590	35	Other places	Smas Islam Athirah	KEL. PANYULA
+-4.51892	120.35590	41	Other places	Sekolah islam athirah Bone	Bone
+-4.51975	120.31677	28	Restaurant	D'kedaiku chicken crispy and shake	Bone
+-4.51979	120.31686	2	Clinic	Poli Mata RS. Hapsah	Jl. Urip Sumoharjo No.10
+-4.51992	120.31684	13	Hospital	Rumah Sakit Hapsah	Jl. Urip Sumoharjo No.10
+-4.52003	120.31683	6	Hospital	Rs Hapsah	Jalan Urip Sumoharjo 10
+-4.52014	120.35241	29	Hotel	Cluster Shafira Garden	Jl. Sungai Musi
+-4.52025	120.31597	16	Mosque	Masjid Agung Al Markaz Al Ma'arif Kab. Bone	Bone
+-4.52025	120.36019	22	Mosque	Masjid Baitul Iman	Bone
+-4.52056	120.35268	35	School	SMK Negeri 2 Watampone	Jl. Sungai Musi No.KM 3
+-4.52123	120.31821	33	School	Perguruan Tinggi STIA Prima Bone Kampus 1	Bone
+-4.52126	120.31533	48	Shop	Humairah Collection	Jl. Wahidin Sudirohusodo
+-4.52155	120.31860	28	School	STIA Prima Bone I	Bone
+-4.52158	120.33508	53	Other places	Perumahan Griya Ifah 2	Bone
+-4.52184	120.31472	38	Other places	MubaraQ Ol Shop	mubaraq ol shop
+-4.52196	120.36166	33	Other places	Pondok Pesantren Hidayatullah Bone	Jl. Sungai Musi KM.5 Kel. Panyula, Kec. Tanete Riattang Timu
+-4.52196	120.36166	47	Other places	Btn bumi cilellang mas bone	jln sungai pareman
+-4.52216	120.31548	48	Other places	Rumah Bekam Thibbun Nabawi Bone	Jl. Dr.Wahidin S.husodo No. 9., Kel. Mattiro Walie, Kec.Tane
+-4.52240	120.33772	56	Other places	BTN Dirz Residence Bukaka Block F No. 30	Jl. Cempalagi
+-4.52252	120.31532	33	Car and motorbike	AA Variasi Mobil	Jl. Wahidin Sudirohusodo
+-4.52268	120.31512	11	Government office	Ktr Dinas Pendidikan	Jl. Dr. Wahidin Sudiro Husodo
+-4.52268	120.31512	18	Cafe	588 coffee shop	jl DR.wahidin sudiro husodo
+-4.52269	120.31615	49	Other places	BTN Mahkota 1	Jl. Wahidin Sudirohusodo
+-4.52294	120.35144	40	Other places	Btn Dilla Permata Indah	BTN Dilla Permata Indah
+-4.52302	120.31487	56	Other places	PT Bentoel Bone	Jl. Wahidin Sudirohusodo
+-4.52306	120.31992	30	Hotel	BTN Griya Mutiara Asri	Jl. Poros Bone - Wajo
+-4.52311	120.32236	44	Other places	Kantor Yayasan Ibnu Qayyim Wahdah Islamiyah Bone	Jl. Jend Jl. Urip Sumoharjo
+-4.52321	120.31962	26	School	Prodi Manajemen Ritel Uncapi	Jalan Jendral Urip Sumoharjo
+-4.52365	120.32142	6	School	SMPS IT Teknologi	Jalan Urip Sumoharjo KM/1
+-4.52371	120.32246	26	Other places	Pesantren Ibnu Qayyim Mallojena	Bone
+-4.52387	120.31388	14	Sport	SIRKUIT PURI GRAHA PERMAI	F8G7+CHJ, Matirro Walie, Kec. Tanete Riattang Bar., Kabupate
+-4.52389	120.32036	16	School	Yayasan Ibnu Qayyim Bone	Jalan Urip Sumoharjo KM/1
+-4.52389	120.32036	32	School	Sekolah Tinggi Ilmu Administrasi Puangrimaggalatung	Jalan Urip Sumoharjo KM/1
+-4.52395	120.32025	27	Other places	Wahdah Islamiyah Bone	Jl. Poros Bone - Wajo Jl. Urip Sumoharjo
+-4.52396	120.32026	2	Cafe	Kedai Abah Muda	Jl. Poros Bone - Wajo Jl. Urip Sumoharjo
+-4.52415	120.32011	26	Other places	Sd It Rabbani	Jl. Wajo
+-4.52446	120.36783	26	Other places	Sekolah Islam Athirah Bone	Panyula, Kec. Tanete Riattang Timur
+-4.52446	120.36783	51	Other places	Bumi Cilellang Mas	Bone
+-4.52454	120.33635	48	Other places	Dirz Residence	Majang
+-4.52454	120.33635	67	Other places	Perumahan Grand Asera Bone	Jl. Cempalagi Kel. Bukaka Kab. Bone
+-4.52478	120.32108	32	Shop	Ar Parfum Bone	Jl. Urip Sumoharjo
+-4.52484	120.33250	35	Hotel	Perumahan Bukaka Residence	Bone
+-4.52526	120.32166	36	Other places	bugisbone.id	JL. MT HARYONO DEPAN GUDANG TADISANGKA poros bone-makassar
+-4.52549	120.31380	22	Mosque	Masjid Nurul Barlian Akil	Jalan Dr Wahidin Sudirohusodo
+-4.52569	120.33553	6	School	MTs Ma'had Hadits Biru	Jalan Jenderal Sudirman 5
+-4.52595	120.31153	16	Hotel	BTN Bumi Mahkota 2 (Watampone,Sul-Sel)	Bone
+-4.52605	120.32193	17	Mosque	Masjid Nurul Iman Mellojena	Bone
+-4.52606	120.31409	42	Other places	Songkok Recca Tembaga	Jl. Dr. Wahdidin. \nPerum. Rama Residence Blok A4 (Rumah ke
+-4.52609	120.31298	36	Hotel	Perumahan Villa Muhinda Mas	Jl. Wahidin Sudirohusodo
+-4.52609	120.31417	42	Other places	Rama Residence A/9	Jl. Wahidin Sudirohusodo
+-4.52641	120.32235	63	Other places	Restty Clinic Cabang Bone	Aru Land Cabalu Jl.Urip Sumoharjo
+-4.52655	120.31271	25	Hotel	BTN Mahkota	Jl. Wahidin Sudirohusodo
+-4.52680	120.31196	35	Other places	Planet Cinema Bone	Jl. Wahidin Sudirohusodo
+-4.52734	120.32114	43	Other places	BTN Puri Mutiara Indah	Bar
+-4.52780	120.31250	36	Minimarket	Mr. Br Cell	Jl. Wahidin Sudirohusodo
+-4.52835	120.32354	13	Mosque	Masjid Darussalam	Jalan Wajo
+-4.52842	120.31245	43	Other places	KSR PMI Unit 01 Arung Palakka Markas PMI Kabupaten Bone	Watampone
+-4.52855	120.36732	21	Restaurant	Rumah Makan Aulia	Toro East Tanete Riattang
+-4.52862	120.31464	8	Cafe	B22coffee	Jalan Petta Nompo Kel. Unyi Kec. Dua Boccoe Kab. Bone
+-4.52868	120.32378	37	Other places	PUPUK Organik pembenah TANAH	Jalan Urip Sumoharjo 39
+-4.52878	120.34138	23	Mosque	Masjid Kampung Qur'an Palanga	Bone
+-4.52878	120.34138	33	Other places	ra_muslimcendekia	Jalan Sungai Musi, Palanga. Kelurahan TA, Kecamatan Tanete R
+-4.52897	120.30521	14	Mosque	Masjid Fathur Rahman Pinra	Jalan A. M. Yusuf
+-4.52908	120.36698	16	Government office	Kantor Kelurahan Toro	Tim., Toro, Tanete Riattang Timur
+-4.52910	120.32342	15	School	SD Negeri 6 Watampone	Jalan Urip Sumoharjo
+-4.52910	120.32526	38	Shop	Atifah Shop	Jalan Urip Sumoharjo 71
+-4.52918	120.34093	41	Other places	Perumahan Bumi Palanga Mas	Jl.Sungai Musi Kel.Ta Kec.Tanete Riattang Kab.Bone
+-4.52920	120.31192	33	Travel	PT Restindo Penyelenggara Umroh dan Haji Khusus	Jl. Wahidin Sudirohusodo
+-4.52945	120.31188	47	Other places	PT. Citra Sugina Utama	Bone
+-4.52974	120.32277	54	Other places	Alhamdulillah Bengkel Las	Jl. Urip Sumoharjo
+-4.52985	120.32463	14	Restaurant	Roti Sarjana	Watampone Tanete Riattang
+-4.52988	120.32477	18	Mosque	Mesjid Istiqamah Caloko	Bone
+-4.52996	120.32483	19	Government office	Kantor Kelurahan Walannae	Bone
+-4.53024	120.31128	41	Government office	BPS Kabupaten Bone	Jalan Dr Wahidin Sudirohusodo 5
+-4.53024	120.31128	5	Government office	Badan Pusat Statistik Kabupaten Bone	Jalan Dr Wahidin Sudirohusodo 5
+-4.53037	120.33180	45	Shop	Elyant Accessories	Jl. Cempalagi
+-4.53042	120.32377	24	School	TK Kemala Bhayangkari Watampone	Bone
+-4.53044	120.35309	31	Other places	Perumahan Bumi Cilellang Mas Blok C/39N	Jln sungai pareman
+-4.53056	120.30332	46	Other places	Perumahan Citra Bone	Jalan Andi muhammad yusuf Pinra
+-4.53057	120.30681	36	Shop	A5 Daster	Jln.Dr Wahidin, Sudirohusodo Btn Griya Darussalam blok F/2
+-4.53058	120.32620	27	Government office	Humas Polsek Tanete Riattang	Bone
+-4.53058	120.35117	39	Other places	Btn bumi cilellang mas bone	Jalan Sungai Pareman
+-4.53060	120.32504	62	Car and motorbike	Galaxy variasi	Jl. Wajo No.27
+-4.53062	120.33888	19	Mosque	Masjid Samanhudi	Bone
+-4.53071	120.30408	25	Government office	Perumahan Citra Bone	Jl. A. Moh. Yusuf
+-4.53091	120.30912	32	School	Rumah Tahfizh Sahabat Qur'an Bone	Jl.Wahidin Sudirohusodo, Lorong Masuk Kampus Sipatokkong Mam
+-4.53092	120.31801	52	Other places	Perumahan Fatma Indah	Jl. Gunung Kinabalu
+-4.53123	120.32533	67	Other places	wifi rumah cepat dan stabil	Ahmad yani
+-4.53123	120.32533	68	Other places	Rumah Subsidi Yushyka Land	Watampone
+-4.53123	120.32535	43	Shop	Terkini Fashion	jl.k.h. agussalim
+-4.53123	120.32535	70	Car and motorbike	Pabbalu Oto	watampone
+-4.53123	120.32535	72	Other places	RBA Shop	Bone
+-4.53132	120.30948	53	Beauty and barber	Galery fkc 111 Bone	Watampone Kel., Tanete Riattang, Bone, Indonesia
+-4.53132	120.30957	17	School	Institut Sains dan Kesehatan Bina Sehat Nusantara	Bar
+-4.53161	120.37740	38	School	SD Inpres 12/79 Toro	Bone
+-4.53176	120.32839	17	Hotel	Grand Arta Hotel Watampone	Bone
+-4.53222	120.31039	12	Shop	Alika furniture	Jl dr Wahidin Sudiro husodo
+-4.53224	120.31040	39	Cafe	Kedai Kopi Dg. Sida	Jl. Wahidin Sudirohusodo
+-4.53224	120.31380	15	Hotel	Puri Graha Permai	Jl. DR. Wahidin Sudirohusodo
+-4.53231	120.30957	27	Other places	Rawallangi Adventure	Jl. Wahidin Sudirohusodo
+-4.53233	120.31028	44	Cafe	Mie Bunda	Jl. Wahidin Sudirohusodo
+-4.53244	120.31030	11	Clinic	Trisya Medika Dental care	Jln dr Wahidin Sudirohusodo ±250 meter dari RSUD Tenriawaru
+-4.53244	120.31030	36	Restaurant	J.lo Donuts	Jalan Dr.Wahidin Sudirohusodo
+-4.53250	120.31028	23	Health	RSU Tenriawaru BONE	Jl. Dr. Wahidin Sudirohusodo
+-4.53250	120.31028	46	Other places	Qirani Water Filter and packaging	Jl Ap. pettarani Sinjai & Jl. Dr. Wahidin Sudiro husodo kab
+-4.53266	120.32400	65	Other places	Azizah Beauty Care	no 1, Jl. Bayangkara No.dalam
+-4.53275	120.32391	21	Mosque	Mesjid Nurul Husni	Bone
+-4.53276	120.31013	52	Other places	planetsinemaindonesia	Dr. Wahidin Sudiro Husodo
+-4.53292	120.33030	15	School	TK Islam Athirah Bukaka	Jalan Cempalagi
+-4.53299	120.32256	30	Other places	CV.Dapoer Ratu Catering Bone	Jl. Bayangkara Dalam No.188
+-4.53311	120.30901	17	Hotel	Btn Harvana	jln. dr. wahidin sudirohusodo, BTN Harfana Halim Indah
+-4.53312	120.34047	46	Other places	Perumahan Amanda 2	Bone
+-4.53317	120.30987	8	Shop	Metro Cloth	Jl. Wahidin Sudirohusodo
+-4.53317	120.32644	18	Shop	Dpr24Bone	Jalan Veteran
+-4.53317	120.32644	40	Other places	Pasar Baru Bajoe	Jl. Veteran Bajor
+-4.53318	120.31067	41	Shop	Madu Aqsa & Kurma	Jl. Wahidin Sudirohusodo
+-4.53327	120.32652	27	Shop	Rumah Jahit NurKamsi	Jl. Vetran Lorong II
+-4.53329	120.30921	20	Mosque	Masjid Nurul Halim	kompleks perumahan Harfana Halim Indah
+-4.53332	120.30977	46	Other places	Perumahan Macanang Indah Permai	Jl. Wahidin Sudirohusodo
+-4.53332	120.33125	45	Other places	Sdit Insan Madani Bone	Jalan Sungai Kapuas 20
+-4.53361	120.32339	24	Pharmacy	Apotek bahari	Bone
+-4.53362	120.32410	11	Park	Kabupaten Bone	Kabupaten Bone, Sulawesi Selatan, Indonesia
+-4.53362	120.32410	16	Sport	Goa Cempalagi Bone	Bone
+-4.53362	120.32410	2	Restaurant	Warung Bebek Makmur	Jl. Badak, Watampone, Kec. Tanete Riattang, Kabupaten Bone
+-4.53362	120.32410	23	Shop	Galeria Phone Bone	Watampone Kel., Tanete Riattang, Bone, Indonesia
+-4.53362	120.32410	28	Shop	Amanah Cellular	Watampone Kel., Tanete Riattang, Bone, Indonesia
+-4.53362	120.32410	33	Other places	SMK Negeri 1 Unggulan Bone	Watampone Kel., Tanete Riattang, Bone, Indonesia
+-4.53362	120.32410	42	Other places	YLBH Pukhad LKS	Bone
+-4.53362	120.32410	43	Other places	KSR PMI Unit 01 Arung Palakka Markas PMI Kabupaten Bone	Watampone
+-4.53362	120.32410	53	Other places	Konstruksi Walet/Bangunan Gedung design interior sound system	Jl. Timor no.7A (Belakang Puskesmas Kota)
+-4.53362	120.32410	67	Other places	Bixsa Laundry Bone	Jalan Gunung Bawakaraeng 7
+-4.53362	120.32410	67	Other places	Idha collection	Bone
+-4.53362	120.32410	7	Government office	Balai Pemasyarakatan Kelas II Watampone	Jalan Laksamana Yos Sudarso KM 5 Kelurahan Cellu Kecamatan T
+-4.53365	120.32891	60	Other places	Pusat Dakwah Muhammadiyah Bone	Bone
+-4.53372	120.32401	53	Other places	Rumah Qur'an Panrita	Jalan Gunung Bawakaraeng
+-4.53373	120.32779	17	Shop	Toko Oriental	Jln. Jend. Sudirman
+-4.53375	120.32294	33	Shop	Pabbalu Laptop Second	Jl. Bayangkara Lrg. II No.91
+-4.53377	120.33020	28	Shop	Pesan Label Merk Baju	0878-3886-5010 (Bu Lestari) - Jl. Cempalagi
+-4.53385	120.32626	37	Restaurant	Warung Aszera	Jl. Gn. Semeru
+-4.53385	120.32682	9	Car and motorbike	Daya Guna Motor	Jl. Urip Sumoharjo
+-4.53400	120.33468	27	School	SD Negeri 3 Ta	Jalan Sungai Musi
+-4.53408	120.32920	9	Mosque	Masjid Raya Watampone	mesjidraya watampone
+-4.53410	120.32716	13	Restaurant	Rumah Makan Maliku Bone	Jln Veteran Bone Sulsel
+-4.53415	120.33979	48	Other places	btn amanda	Unnamed Road
+-4.53422	120.30951	57	Car and motorbike	VIP CAR WASH ft RUMAHBONE	Jl. Wahidin Sudirohusodo No.88
+-4.53422	120.31783	19	Mosque	Masjid BTN Karmila	BTN Karmila Sakti
+-4.53424	120.32698	30	Pharmacy	Apotik Makkawaru	Bone
+-4.53425	120.32963	48	Shop	Sandwich Bone	Melle
+-4.53427	120.33456	3	Mosque	Masjid Achmad Yani	Jl. Sungai Musi
+-4.53428	120.36451	25	School	Yayasan Nurul Amilin Lona	Lona Rilau, Kelurahan Toro, Kecamatan Tanete Riattang Timur
+-4.53431	120.30921	38	Other places	Mandiri Utama Finance Cabang Bone	Jl. Wahidin Sudirohusodo
+-4.53433	120.32710	5	Shop	Supernova Cell	Jl. Poros Bone - Wajo
+-4.53434	120.32724	11	Restaurant	Maliku Fried Chicken	Jl. Poros Bone - Wajo
+-4.53436	120.30933	34	Cafe	Roemah Kopi	Jl. Wahidin Sudirohusodo
+-4.53455	120.38399	3	Mosque	Masjid Al Amin Tippulue	Jl. Tippulue, Tanete Riattang Timur
+-4.53457	120.32722	14	Hotel	TOKO Al - baroqah	jl veteran No
+-4.53469	120.33165	39	Cafe	Kedai Rakyat Indonesia	Jl. Sungai Kapuas
+-4.53476	120.32716	34	Restaurant	Rumah Makan Restu Mande	Jl. Makmur No.111
+-4.53481	120.33210	29	Other places	SMA Amir Islam Watampone	Jl. Sungai Kapuas
+-4.53483	120.33391	37	Hotel	Jalan sungai musi	Jl. Sungai Musi No.57
+-4.53488	120.32716	45	Shop	Awfa Hijab	Jl. Makmur No.107
+-4.53489	120.31680	63	Other places	BTN Azzahra	Watampone
+-4.53489	120.32935	27	Restaurant	May Warkop 55	Jalan Mesjid Bukaka
+-4.53490	120.32613	6	Government office	Gerakan Infaq Beras Bone	Jl. Macan
+-4.53493	120.34302	22	Government office	Kodim 1407/Bone	jl. Manurunge, Kec. Tanete Riattang, Kabupaten Bone, Sulawes
+-4.53495	120.33241	8	Minimarket	PT Mojong Mitra Maju Depo Bone	TA Tanete Riattang
+-4.53496	120.32707	8	Shop	Toko Arrow	Jl. Makmur No.105
+-4.53497	120.33400	42	Restaurant	dapurgatria2723	Jalan Sungai Musi 12
+-4.53505	120.32758	33	Restaurant	Coto Makassar Veteran	Bone
+-4.53506	120.30901	6	School	SIT Asshiddiq Bone	Jl. Kinibalu
+-4.53511	120.32615	6	Hotel	Boarding House Syariah MM Bone	Jl. Macan No.59
+-4.53514	120.32747	68	Other places	Mivi project	Jl. Veteran
+-4.53518	120.32774	12	Restaurant	Warung Pangkep Sop Konro	Jl. Poros Bone - Wajo
+-4.53522	120.32723	15	Hospital	Klinik & Apotik Mitra Abadi	Jl.vetran
+-4.53525	120.32459	4	Restaurant	Mie udang laccokkong	Jl. Letjen DI Panjaitan No.174
+-4.53527	120.32710	56	Beauty and barber	Salon Dewi	Jl. Makmur No.69
+-4.53528	120.32777	40	Pharmacy	Apotik Valencia	Jl. Veteran No.44
+-4.53531	120.32708	16	Restaurant	C'Bezt Fried Chicken	Jl. Makmur No.69
+-4.53533	120.32696	7	Pharmacy	Apotek Mitra Keluarga	Jl. Makmur No.77
+-4.53534	120.32744	24	Cafe	D'Home Coffee Eatery and Cafe	samping pegadaian syariah, Jl. Makmur No.25
+-4.53534	120.32921	11	School	FP2AI Bone	Jl. Masjid No.86
+-4.53535	120.32706	3	Restaurant	Rumah makan Losari	Jl. Makmur No.62
+-4.53540	120.32234	12	School	SMP Negeri 2 Watampone	Jl. G. Bawakaraeng No.63
+-4.53544	120.32701	58	Other places	Kurniaty Zainudin SH	Jalan Makmur 21
+-4.53544	120.32790	16	Shop	Toko Sari Kembang	Jl. Poros Bone - Wajo No.32
+-4.53545	120.32692	34	Shop	Toko Fajar Baru	Jl. Makmur
+-4.53545	120.32701	11	Restaurant	Home Snack	Jl. Makmur No.73
+-4.53545	120.32765	4	Restaurant	Oke Mie	Jalan Veteran
+-4.53545	120.33906	24	Government office	BTN Griya Amanda 2	Bone
+-4.53552	120.33296	37	Hotel	Pondok Soraya	Jl. Sungai Musi No.45
+-4.53556	120.30865	4	Pharmacy	Apotek Syahira Farma	Jalan Dr. Wahidin Sudirohusodo, Ruko Nirwana 18
+-4.53558	120.32803	4	Restaurant	Rumah Makan Lumayan	Jl. Poros Bone - Wajo
+-4.53560	120.32764	-3	Alfamidi	Alfamidi Veteran	Jalan Veteran
+-4.53562	120.32497	17	Hotel	Bintang Homestay	Jl. Letjen DI Panjaitan
+-4.53565	120.32683	23	Shop	Gemini Ponsel	Jl. Makmur No.63
+-4.53565	120.32884	41	Other places	AQAlma AMDK	Jl. Cempalagi, Bukaka, Tanete Riattang, Kabupaten Bone, Sula
+-4.53566	120.32774	65	Other places	Double-X	Jl. Poros Bone - Wajo
+-4.53569	120.31031	29	Other places	Griya Sehat ArRahman	Jl. Wahidin Sudirohusodo Jl. Langsat Lrg. 2
+-4.53571	120.32755	28	Restaurant	RM. Larista Watampone	Pantai Kering, Sebelah Alfa, Jl. Urip Sumoharjo
+-4.53573	120.32883	9	Shop	Mahlil Bae Shop	Jl. Cempalagi
+-4.53575	120.32479	22	Restaurant	RM. SUNDA Karasa	Ruko Dekat SMP 4, Jl. Letjen DI Panjaitan
+-4.53578	120.32538	56	Beauty and barber	Mels Shoes Care Laundry Sepatu	Bone
+-4.53579	120.32508	72	Travel	Perwakilan Bone-Bulukumba	Jl. Letjen DI Panjaitan Jalan Letjen D.I panjaitan No.19
+-4.53579	120.32699	26	Cafe	Coffee shop raja coffee	jalan kompleks pasar lama
+-4.53579	120.32816	9	Restaurant	Boon Bakery	Jl.veteran.26i Jl.Veteran.26, Jl. Urip Sumoharjo No.26
+-4.53579	120.33022	62	Beauty and barber	Tari Salon	Jl. Sungai Citarum No.15
+-4.53580	120.32564	28	Other places	Familya Laundry	Jl. Teduh Bersinar
+-4.53583	120.33279	68	Other places	At Taufiq Tikupon	Jalan Sungai Musi 17
+-4.53584	120.32816	28	Travel	Cahaya Bone	Jl. Urip Sumoharjo No.26
+-4.53586	120.32538	6	Cafe	Klop kopi	Jl. Beringin
+-4.53588	120.32565	5	Cafe	Warkop A1	Jl. Letjen DI Panjaitan No.1
+-4.53589	120.32405	25	School	SMP Negeri 4 Watampone	Jl. Letjen DI Panjaitan
+-4.53589	120.32597	14	Shop	Mega Cell	Jalan Beringin 95
+-4.53591	120.33269	42	Other places	PT. Djarum Bone	Jalan Sungai Musi 35
+-4.53592	120.32864	56	Other places	Wisma Fahdil	Jalan masjid
+-4.53592	120.33025	24	Cafe	Kedai 191	Jl. Sungai Citarum No.36
+-4.53593	120.32885	39	Restaurant	Mom Uung Bone	Jl. Cempalagi
+-4.53594	120.30848	6	Restaurant	Buah Segar Manis	Jl. Wahidin Sudirohusodo
+-4.53594	120.32625	19	Cafe	KPK cafee	Jalan Beringin
+-4.53597	120.32613	13	Restaurant	Rumah Makan Setia Budi	JL. Beringin, No. 89, Kabupaten Bone
+-4.53599	120.32626	33	Cafe	Boulevard Cafe	Bone
+-4.53599	120.32832	30	Cafe	Warkop Sahabat	Jln.Veteran Wtp
+-4.53599	120.32880	33	Restaurant	RM Rono Nasi Kuning	Bone
+-4.53600	120.32578	29	Restaurant	Kios Marennu	Jl. Gn. Semeru No.67
+-4.53602	120.32621	28	Cafe	Fort Cafe	Jl. Macan
+-4.53604	120.32755	38	Shop	Three Seven	Jl. Beringin No.49
+-4.53606	120.32665	32	Shop	Star Cell	Jalan Makmur 69
+-4.53607	120.30848	37	Restaurant	Warung G and G	Jl. Wahidin Sudirohusodo
+-4.53607	120.32988	9	Mosque	Mesjid Tua Al Mujahidin	Jl. Sungai Citarum
+-4.53609	120.32671	3	Restaurant	De Pasalama Cafe and Resto	Jl. Makmur No.57A
+-4.53610	120.32681	11	Shop	Dunia Ponsel Bone	Jalan Makmur 5
+-4.53610	120.32743	17	Cafe	Klinik Pecinta Kopi	Jalan Beringin 48
+-4.53611	120.32803	18	Cafe	Sahabat Kopi	Jln Veteran
+-4.53612	120.32793	9	Beach	Pantai Kering Bone	Jalan Veteran
+-4.53614	120.30846	37	Restaurant	Kapurung Khas Palopo	Jl. Wahidin Sudirohusodo
+-4.53614	120.32720	10	Cafe	Triple f	Jl. Beringin
+-4.53614	120.32987	26	Government office	Kompleks Makam Raja Bone	Bone
+-4.53614	120.32987	26	Government office	Makam Raja Bone ke 24 Sultan Ismail Muhtajuddin	Jl. Sungai Citarum No.28
+-4.53615	120.32692	40	Shop	Toko Pelita Elektronik Bone	JL. Beringin, Jagong, Pangkajene
+-4.53615	120.32784	15	Market	Pasar Malam Watampone	Bone
+-4.53618	120.32956	39	Government office	Kuburan Islam Laleng Bata	Bone
+-4.53619	120.30759	39	Other places	Griya Kayu Manis Blok C6	Jl. Wahidin Sudirohusodo
+-4.53624	120.32570	30	Restaurant	Dapur Ayie	Bone
+-4.53625	120.32793	22	Restaurant	Rumah Makan Mandiri	Bone
+-4.53628	120.32678	39	Beauty and barber	Salon Mega	Jalan Makmur
+-4.53630	120.35080	39	Other places	SMP Negeri 3 Watampone	Jl. Yos Sudarso No.40
+-4.53631	120.32719	26	Cafe	warkop makmur	Bone
+-4.53631	120.33231	18	Shop	Champoen Tengah Cell	Jl. Sungai Musi No.33
+-4.53632	120.32748	64	Other places	Toko Nurul Kerudung	Jl.beringin
+-4.53634	120.32664	32	Cafe	WarKop Hegar	Jl. Makmur No.51
+-4.53638	120.32725	15	Cafe	Warkop Beringin	Jalan beringin
+-4.53639	120.32743	28	Bank	BRI Unit Bukaka	Bone
+-4.53639	120.32851	36	Car and motorbike	Ramah Motor	Jl. Mesjid No.44
+-4.53640	120.30945	47	Other places	SD Islam Terpadu Asshiddiq	Jl. Wahidin Sudirohusodo
+-4.53641	120.31807	16	Government office	Pengadilan Negeri Watampone-Kab. Bone	Bone
+-4.53642	120.33699	17	Shop	Toko Brand Matahari Murah	Jl. Sungai Limboto Watampone
+-4.53643	120.32670	60	Car and motorbike	Yamaha Merpati Motor	Jl. Makmur No.30
+-4.53645	120.32761	14	Restaurant	Warung Pojok	Jl. Beringin No.92712
+-4.53646	120.32105	14	School	SMP Negeri Cina	Jalan Gunung Bawakaraeng 81
+-4.53648	120.32104	62	Other places	SMA Negeri Cina	Jalan Poros Arasoe Kec Cina, Watampone
+-4.53649	120.30829	64	Other places	dr. Hape phs tracent	Jl. Wahidin Sudiro Husodo
+-4.53650	120.30766	7	Mosque	Masjid Al-Ikhlas	Perumahan Griya Kayu Manis
+-4.53654	120.32574	1	Church	Gereja Kristen Kalam Kudus Watampone	Jalan Gunung Semeru 1
+-4.53654	120.32796	27	Cafe	Warkop Sarlim	Jl. Beringin
+-4.53654	120.32800	10	Cafe	Warkop Gemilang Bone	Jl. Beringin
+-4.53660	120.31509	47	Other places	TKIT Asshiddiq	Jl. Gunung Kinabalu
+-4.53662	120.32302	64	Other places	Bengkel Las 14	Bone
+-4.53662	120.32662	7	Restaurant	Kampoeng Pizza	Jl. Makmur
+-4.53662	120.33211	55	Other places	Damai Group	Jalan Sungai Citarum 12
+-4.53663	120.32765	15	Restaurant	Mas timbul	Tana bangkala'e
+-4.53664	120.32523	39	Other places	Rumah Sakit Umum Tenriawaru Watampone	Jl. Dr. Wahidin Sudirohusodo 1 RT 001/01,Macanang,Tanete Ria
+-4.53664	120.33214	67	Other places	Percetakan ONE DESAIN	Jl. Sungai Musi,Tanete Riattang,Bone, Provinsi Sulawesi Sel
+-4.53668	120.30876	16	Government office	Poli Jantung RSUD Tenriawaru Bone	Jl. Wahidin Sudirohusodo
+-4.53672	120.32560	33	Other places	Tk Kalam Kudus Bone	Jl. Gn. Semeru No.24-26
+-4.53673	120.30816	10	Cafe	Mister Jo	Jalan Wahidin Sudiro Husodo (depan RS Tenriawaru)
+-4.53673	120.32655	27	Shop	Volten	Jl. Makmur No.26
+-4.53674	120.30832	1	School	Universitas Sipatokkong Mambo	Jalan Dr Wahidin Sudirohusodo 77
+-4.53675	120.33055	8	Cafe	Warkop Hitam Putih	Jl. Sungai Tangka
+-4.53676	120.32399	23	Hospital	Puskesmas Cenrana	Bone
+-4.53678	120.38348	29	School	MI Amir Al-Jannah Tippulue	Jl. KH. Syamsuddin
+-4.53679	120.32843	51	Other places	SINAR ALAM Kosmetik	JL.TANA BANGAKALAE NO.27-29
+-4.53680	120.30807	7	Restaurant	Rumah Makan Citra Minang	Jl. Wahidin Sudirohusodo
+-4.53681	120.32313	53	Other places	SMA Negeri 5	Bene Watampone Tanete Riattang
+-4.53682	120.38378	66	Other places	Timur Kota Electro Service	Bone
+-4.53685	120.38396	13	Mosque	Masjid Ummul Hajja Mondeng	Bone
+-4.53686	120.32639	5	Bank	Bank Panin. PT	Jl. Makmur No.37
+-4.53691	120.30804	34	Pharmacy	Apotik Aulia Farma	Jl. Wahidin Sudirohusodo
+-4.53696	120.30807	5	Restaurant	Mas Gareng Restaurant	Jl. Wahidin Sudirohusodo
+-4.53701	120.32644	6	Shop	Internasional Cell	Jl. Makmur No.35
+-4.53702	120.32787	45	Other places	Bangkala'e	Bone
+-4.53703	120.32387	52	Other places	Plafon bahan pvc 085218347121	poros bone-wajo
+-4.53706	120.32380	40	School	SMK Negeri	Jalan Lapawawoi, Tanete Riattang, Karaeng Segeri III, Watamp
+-4.53706	120.32867	42	Car and motorbike	Toko Fuji	Jl. Sungai Serayu No.16
+-4.53707	120.30797	16	Cafe	Warung Kopi Tembus Paci	Jl. Wahidin Sudirohusodo
+-4.53708	120.32635	47	Cafe	Makmur Abadi	Jl. Makmur
+-4.53708	120.32668	40	Other places	Mandala Multi Finance	Jl. M.H Thamrin No.1, RT.001/RW.001
+-4.53709	120.32529	20	Mosque	Masjid Darul Rasjid	Jl. Gn. Semeru
+-4.53709	120.32773	6	Restaurant	RM Victoria Watampone	Jl. Beringin No.15
+-4.53712	120.32317	12	Pharmacy	Apt.aila farma	Jl. Gn. Jaya Wijaya No.4
+-4.53714	120.30782	0	Hotel	Hotel Sarlim	Jalan Dr Wahidin Sudirohusodo 17
+-4.53716	120.30772	15	Cafe	Kafeologi Coffee Sarlim Bone	HOTEL SARLIM, Jl. Wahidin Sudirohusodo No.23
+-4.53717	120.32777	14	Shop	Toko fajar	Jl mesjid no.8
+-4.53718	120.35125	32	Government office	Kompleks Peternakan	Jl. Sungai Preman
+-4.53719	120.32937	33	Other places	Percetakan Damai	Jl. Sungai Citarum No.20
+-4.53721	120.30849	18	Hospital	RS Tenriawaru	Jl. Dr Wahidin
+-4.53722	120.32983	16	Cafe	Warkop Mappasitujue	Jalan Sungai Saddang Watampone Tanete Riattang
+-4.53724	120.32629	8	Shop	Matahari Toko	Jl. Makmur No.33
+-4.53726	120.32443	49	Other places	Hello Kitty Laundry	Jalan Gunung Klabat 11
+-4.53726	120.32752	16	Hospital	Praktek Dr Dewi Liana	tanah bangkalae
+-4.53728	120.33191	47	Shop	Elyant Accessories	Jl. Sungai Musi
+-4.53729	120.32615	34	Car and motorbike	Toko Internasional Motor	Jl. Makmur No.29
+-4.53730	120.32607	17	Restaurant	Zona Frozen	Jl. Makmur No.29
+-4.53733	120.32632	13	Restaurant	Mama Bakery	Jalan Makmur 37
+-4.53733	120.32676	51	Other places	Rumah Jabatan Ketua Dprd	Bone
+-4.53737	120.34941	18	Mosque	Masjid Al Arasy	Tibojong, Sulawesi Selatan, Indonesia
+-4.53738	120.32923	44	Hotel	Kost Citarum	Jl. Sungai Citarum
+-4.53738	120.33131	43	Restaurant	Warung Pepes	Jl. Sungai Saddang
+-4.53740	120.32744	30	Cafe	Kedai Kampoeng Coffee	Jl. M.H Thamrin
+-4.53742	120.30389	45	Other places	Telekomunikasi Selular PT	JL. Letjen MT Haryono, Lorong 5, Macanang, Tanete Riattang B
+-4.53742	120.32479	21	Pharmacy	Apotek Kimia Farma Tenri Awaru Bone	Jalan Dr Wahidin Sudirohusodo
+-4.53743	120.32755	21	Cafe	Warkop 23	Jl. M.H Thamrin
+-4.53749	120.33066	23	Cafe	Cafe Sehat Padaidi	Unnamed Road
+-4.53752	120.33363	31	Other places	Day Care Al Wildaan	F8CF+5R8, Walenae, Kec. Tanete Riattang, Kabupaten Bone, Sul
+-4.53755	120.30768	6	Government office	Dinas Perhubungan Kabupaten Bone	Jl. Wahidin Sudirohusodo
+-4.53760	120.30788	23	Hospital	Palang Merah Indonesia	Jalan Dr Wahidin Sudirohusodo, Tanete Riattang, Watampone
+-4.53761	120.30802	7	Hospital	RSUD Tenriawaru	Jl. Wahidin Sudirohusodo No.12
+-4.53762	120.32717	3	Government office	Baruga La Teya Ri Duni	Jalan Petta PonggawaE 1
+-4.53763	120.32733	10	Government office	Rumah Jabatan Bupati Bone	Jalan Monginsidi 1
+-4.53763	120.32841	27	Other places	Kantor Pos Watampone	Jl. M.H Thamrin No.7
+-4.53767	120.32520	45	Car and motorbike	San Prima Motor	Jalan Veteran 2-4
+-4.53772	120.32368	3	Shop	Bandarkaos.wtp	Jl. Gn. Klabat
+-4.53772	120.32512	20	Church	Gereja Katolik Darah Mulia Kristus Bone	Jl. Gn. Semeru No.10
+-4.53772	120.32569	43	Other places	SD Negeri 1 Watampone	Jalan Makmur 27
+-4.53776	120.32784	33	Other places	Pos Polisi Lalu Lintas Taman Arung Palakka	Jl. Jend. Ahmad Yani
+-4.53778	120.30660	48	Shop	Pabbalu	Jl. DR Wahidin S Husodo
+-4.53781	120.32871	52	Other places	Rumah Kreasi Budaya Bangsa	Jl.M.H Thamrin
+-4.53784	120.32877	9	Attraction	Museum Lapawawoi	Jl. M.H Thamrin No.9
+-4.53785	120.32863	15	Attraction	Saoraja Arts	Jalan MH Thamrin Manurunge Tanete Riattang
+-4.53790	120.32848	16	Government office	Kantor Pos Bone	Bone
+-4.53793	120.32456	63	Other places	Toko Paris	Jalan Mesjid, Watampone
+-4.53794	120.33096	52	Other places	Dandhy Smartphone	Jalan Makmur 2
+-4.53797	120.32278	26	Mosque	Mesjid Nurussholihin	Jl. G. Jayawijaya
+-4.53802	120.33418	26	Shop	Cakatu_Branded_Watampone	Ponceng (Dekat Penjual Konro, Jl Sungai Asahan BTN Mahkota 3
+-4.53806	120.33342	7	Mosque	Mesjid Fathur Rahman Ponceng	Jl. Sungai Musi No.90
+-4.53807	120.32551	24	Shop	Toko Kadim	Jalan Makmur 51
+-4.53808	120.32393	41	Restaurant	Heema Dessert	Jl. Gn. Klabat, Watampone, Kec. Tanete Riattang, Kabupaten B
+-4.53809	120.32497	22	Shop	Label Baju Custom	0878-3886-4997 (Bu Latifiyah) - Jalan Benteng Lama
+-4.53810	120.30887	16	Beach	Pantai Tete Tonra	Bone
+-4.53812	120.32224	3	School	SMP Negeri 1 Watampone	Jl. Gn. Jaya Wijaya No.15
+-4.53813	120.32394	49	Other places	Suci Fm Bone	BTN Bonewood Gardenia Blok E No. 24
+-4.53821	120.32245	30	Restaurant	Penjual Ayam Beku Bone (JAKU)	Jalan Gunung Jaya Wijaya 15
+-4.53825	120.32474	4	Cafe	Omer Coffee House	Jl. Gn. Semeru
+-4.53827	120.32415	68	Other places	Maerks Line PT	Jalan Wiyata Mandala,Watampone,Tanete Riattang, Watampone
+-4.53828	120.32938	1	Restaurant	Kepiting bone	Jl. M.H Thamrin No.21
+-4.53831	120.32490	28	Government office	Dinas Kebudayaan Kabupaten Bone	Jl. Gn. Semeru No.20
+-4.53832	120.32534	5	Restaurant	Warung Mas Bejo Watampone	Jl orde baru
+-4.53834	120.32397	8	Restaurant	Nasi Bakar	Jl. Gn. Klabat
+-4.53835	120.33006	9	Hospital	Klinik Ayu Medika	Manurunge Tanete Riattang
+-4.53837	120.32484	37	Bank	Koperasi Pegawai Negeri Sipakainge	Jalan Andi Mappanyukki, Watampone
+-4.53837	120.32787	6	Park	Taman Merdeka	Petta Ponggawae
+-4.53838	120.32853	52	Other places	Rujab wakil bupati bone	Jl. Wolter Monginsidi
+-4.53841	120.35011	28	Beauty and barber	Lulu Salon Btn Puri Indah Permai Tibojong	Btn Puri Indah Permai Tibojong
+-4.53842	120.32544	38	School	SD Inpres 06-75 Majang	Bone
+-4.53842	120.32545	8	School	SD Inpres 6-7 Bukaka	Jalan Makmur
+-4.53843	120.32545	18	School	SD Negeri 11	Jalan Makmur, Watampone
+-4.53843	120.32546	8	School	SD Negeri 06 Bone	Jalan Jenderal Urip Sumoharjo, Tanete Riattang, Watampone
+-4.53845	120.32848	30	Other places	Plasa Telkom Bone	Jl. Wolter Monginsidi No.3
+-4.53845	120.38365	5	Restaurant	Cinta Cell	Jl. KH. Syamsuddin
+-4.53846	120.30092	60	Other places	BTN Azahra Green land	Bone
+-4.53846	120.32784	58	Other places	Patung Koningh der Bougies Arung Palakka	Bone
+-4.53847	120.32714	39	Other places	Tugu Arung Palakka Bone	Lapangan Merdeka Watampone
+-4.53848	120.32989	29	Other places	Klinik Dr. H. MUSKAMAL TABBATE, Sp.Og	Jalan MH Thamrin
+-4.53849	120.31064	18	Government office	Gedung FKUB Kab. Bone	Bone
+-4.53849	120.31065	27	Government office	Laboratorium DLH Kabupaten Bone	J. Andi, Jl. HA Mappanyukki No.5
+-4.53849	120.32544	14	Bank	Bank Danamon Indonesia Tbk PT	Jalan KH Agus Salim 1
+-4.53849	120.36259	7	Mosque	Masjid Nurul Falaq	Jl. Sungai Brantas
+-4.53851	120.31073	5	Government office	Dinas Lingkungan Hidup Bone	Jl. A. Mappanyukki, Kel. Macanang
+-4.53854	120.32397	5	School	Madrasah Ibtidaiyah Negeri 8 Bone	Jl. Gn. Klabat
+-4.53856	120.32480	34	School	Sekolah Menengah Negeri 4 Watampone	JL. Letjen D.I. Panjaitan, Tanete Riattang
+-4.53859	120.30910	15	Government office	Dinas Ketenagakerjaan bone	Bone
+-4.53860	120.34161	33	Other places	Percetakan REDESIGN	Jl. Sungai Limboto
+-4.53861	120.32497	30	Other places	Toko Jaya Besi	Jalan Kyai Haji Agus Salim, Macege, Tanete Riattang Barat, W
+-4.53861	120.32964	11	Government office	Dinas Peternakan dan Kesehatan Hewan Kabupaten Bone	Jl. M.H Thamrin
+-4.53861	120.32972	17	Government office	Regierungsbezirk Bone	Bone
+-4.53861	120.32999	11	Restaurant	Corner Ice Station - CIS	lapawawoi ( depan btn timurama 1) wtp
+-4.53861	120.32999	13	Cafe	LaMone Coffee shoop	Jl. Gunung Klabat
+-4.53861	120.32999	14	School	Paskibra SMA Neg 2 Model Watampone	Jalan Ternate 1
+-4.53861	120.32999	18	Cafe	Cafe Nongky	Jl. Yos Sodarso
+-4.53861	120.32999	22	Restaurant	Tembuspagi	Jln. Dr wahidin Sudirohusodo
+-4.53861	120.32999	23	Hotel	Assalam Home	Jl. Bandara ,Componge Desa Lappo Ase
+-4.53861	120.32999	23	Shop	Makkita desa sijelling	desa sijeling
+-4.53861	120.32999	24	Mosque	Pembangunan Masjid Nurul Amal Kamp. Baru	Bone
+-4.53861	120.32999	24	Pharmacy	Apotek EVY FARMA	JL. A. SAMBALOGE BARU (DEPAN BTN PEPABRI, SAMPING PERMANDIAN
+-4.53861	120.32999	24	Shop	88cell_info	Bone
+-4.53861	120.32999	25	Car and motorbike	Pt. Megahputra Sejahtera	Jl. Let. Jend. Sukawati
+-4.53861	120.32999	25	School	Himpunan mahasiswa Islam HmI Cabang Bone	Bone
+-4.53861	120.32999	27	School	SDN 129 Waempubbu	Waempubbu
+-4.53861	120.32999	27	Shop	Palattae BookShop	Palattae
+-4.53861	120.32999	28	Shop	RU Aluminium	Jalan Poros Bone Wajo Desa Uloe
+-4.53861	120.32999	29	Other places	Darul Huffadh Boarding School	Tuju Tuju, Kajuara
+-4.53861	120.32999	4	School	Kelompok Ilmiah Remaja MAN 1 Watampone	Jl. Letjend. Sukawati
+-4.53861	120.32999	41	Other places	Ananda Collection computer	lappariaja,watampone sulawesi selatan
+-4.53861	120.32999	43	Other places	Air Milagros Watampone	Barugae, Lamuru
+-4.53861	120.32999	45	Other places	sthijab_sudirman	Jalan jendral sudirman
+-4.53861	120.32999	46	Other places	Rumah Tahfizh Nurul Yaqin	BTN DEA PERMAI (Jl. A. Pangerang Petta Rani)
+-4.53861	120.32999	46	Shop	Indojaya Plafon PVC Bone	INDOJAYA PLAFON PVC BONE
+-4.53861	120.32999	47	Other places	Jalan Sungai Barito, Ponceng, Sulawesi Selatan	Bone
+-4.53861	120.32999	48	Restaurant	Mama Dibah	Jalan bahagia
+-4.53861	120.32999	50	Other places	Konsultan Anwar Jual Properti	Jalan M H Thamrin 29
+-4.53861	120.32999	50	Other places	Songkok to Bone / Songkok Recca	Desa Paccing,Kec.Awangpone
+-4.53861	120.32999	51	Other places	Achmad Fudi J	Bone
+-4.53861	120.32999	52	Other places	Ma Al-Ihsan Kajuara Awangpone	jl.sungai Limboto
+-4.53861	120.32999	52	Other places	Mapala To Manurung UPP PGSD BONE FIP UNM	Jln.Jendral Sudirman Kecamatan tanete riattang kab.Bone
+-4.53861	120.32999	54	Other places	Sitawala Group	MT Haryono
+-4.53861	120.32999	54	Travel	Belawae, Ujung Tanah Kec Mare Kab Bone	Jalan Poros Makassar 35
+-4.53861	120.32999	55	Other places	DOC ayam Kampung Super Bukaka Farm	Watampone
+-4.53861	120.32999	56	Other places	Bone Dagang	Watampone
+-4.53863	120.32500	52	Mosque	Masjid al Manar	Bone
+-4.53863	120.32835	22	Government office	dinas Pendapatan Daerah	Jalan W Monginsidi 2
+-4.53866	120.30863	40	Other places	Capil	Bone
+-4.53866	120.32505	28	Hotel	Nasional Losmen	Bone
+-4.53866	120.32505	28	Hotel	Nusa Indah Wisma	Bone
+-4.53866	120.32505	9	School	SMA Negeri Lapri	Jalan Poros Makassar
+-4.53866	120.33082	15	Hospital	Klinik dr. Ahmad Gassing	Bone
+-4.53867	120.30103	2	School	STIE Yapi Bone	Jl. A. Moh. Yusuf No.21
+-4.53867	120.32996	-13	Indomaret	Indomaret	Manurunge Tanete Riattang
+-4.53867	120.33083	34	Other places	Klinik Nurannisa Al Islamiah	Jalan Sungai Musi 24B
+-4.53869	120.33014	20	Restaurant	Dapoer Ibramina	Jl. M.H Thamrin
+-4.53870	120.32848	34	Other places	Bapenda Kab Bone	Bone
+-4.53872	120.32849	14	Government office	Dispenda kab.Bone	Bone
+-4.53873	120.30858	9	Government office	Dinas Catatan Sipil Bone	Bone
+-4.53875	120.30784	30	School	Bps Kab. Bone	Jl. Wahidin Sudirohusodo No.4
+-4.53875	120.30785	13	Restaurant	Bubur Ayam Cirebon Bone. Sulsel	jln dr wahidin dpn BPs kab Bone
+-4.53875	120.32643	36	Government office	Sekretarian Kantor PPS Kelurahan Watampone	Jl. Orde Baru
+-4.53876	120.31065	2	Government office	Kantor Lurah Macanang	Jl. HA Mappanyukki
+-4.53877	120.32500	20	School	Akademi Keperawatan Lapatau Bone	Bone
+-4.53878	120.32497	53	Other places	PLN. PT Persero	Ds Uloe, Watampone
+-4.53880	120.33002	14	Restaurant	Dynasty	Jalan MH Thamrin 8
+-4.53881	120.30824	6	Government office	Dinas Komunikasi dan Informatika dan Persandian Kabupaten Bone	Jl. A. Mappanyukki
+-4.53883	120.32844	2	Government office	Dinas Perumahan, Kawasan Permukiman dan Pertanahan Kab. Bone	Jalan R.W. Monginsidi 5
+-4.53884	120.32530	41	Shop	Umum Toko	Jl. Gn. Jaya Wijaya No.7B
+-4.53884	120.33578	62	Other places	Sulawesi Agro Utama PT	Jalan Pajalele Tellusiattinge
+-4.53885	120.32413	14	Cafe	Warkop Idola(ex.Warkop Sija)	Watampone
+-4.53886	120.30775	11	Cafe	kopitani.bone	Jalan Dr. Wahidin Sudirohusodo (Depan Alfamidi Hotel Sarlim)
+-4.53886	120.30775	44	Other places	Qirani Water Filter and packaging	Jl Ap. pettarani Sinjai & Jl. Dr. Wahidin Sudiro husodo kab
+-4.53887	120.32200	33	Other places	PDAM Kab.Bone	Jl. G. Jaya Wijaya
+-4.53893	120.31071	8	School	TK Ariani	Bar
+-4.53894	120.31065	40	Government office	Kantor Badan Kesbangpol Kabupaten Bone	Bar
+-4.53895	120.32908	17	Government office	Kantor Lurah Manurungnge	Jl.Budiutomo
+-4.53896	120.32451	47	Shop	Anugrah Toko	Jalan Makmur, Watampone
+-4.53898	120.32840	9	Park	Taman Bunga Watampone	Jalan Merdeka
+-4.53898	120.33033	1	Bank	Bank Mandiri	Jl. M.H. Thamrin. 10, Jl. M.H Thamrin No.10
+-4.53899	120.32166	46	Other places	Denbekang XIV-44-01	Jl. Gn. Jaya Wijaya No.17
+-4.53900	120.33038	28	School	SD Negeri Negeri 2 Watampone	Jalan M. H. Thamrin
+-4.53902	120.32787	43	Other places	Lapangan Merdeka	Panyiwi Cenrana
+-4.53903	120.32535	40	Car and motorbike	Berkah Morindo PT	JL. Husain Jedawi
+-4.53905	120.32794	53	Other places	MALL Panakukang	Bone
+-4.53906	120.32434	52	Other places	Akademi Keperawatan Batari Toja	Jl Majang
+-4.53906	120.32455	40	Cafe	La Mone Coffee Shop	Watampone Tanete Riattang
+-4.53906	120.32499	31	Mosque	Masjid Imaduddin	BTN Makkio Baji Antang
+-4.53907	120.33020	31	Restaurant	Dinasty Restaurant	Jalan MH Thamrin Manurunge Tanete Riattang
+-4.53911	120.32575	1	Restaurant	Rumah Pangsit Mas Kis	Jalan Makmur Watampone Tanete Riattang
+-4.53912	120.30932	13	Government office	Inspektorat Bone	Jl. HA Mappanyukki Lt III
+-4.53914	120.33719	50	Other places	Sekolah Tinggi Agama Islam Al Gazali Bone	Jalan Sungai Limboto Ta'
+-4.53916	120.30473	11	Government office	Pemakaman Islam Macanang	Bar
+-4.53917	120.32822	27	Sport	Lapangan Tennis Merdeka	Jalan Merdeka, Watampone
+-4.53917	120.32858	24	Shop	De Vaders Vape Store	jl merdeka
+-4.53917	120.32880	21	Cafe	Warkop Merdeka	Jl. Merdeka No.12
+-4.53919	120.32426	45	Other places	TK Islam As-Sholichin	Jl. Gunung Klabat
+-4.53919	120.32551	44	Car and motorbike	Bengkel Nurcahaya	Jl. Transmigrasi Mampise.BETAO. Kec. Pitu.riawa Kab. Sidenre
+-4.53919	120.32959	4	Restaurant	Sate Solo Indah	Jalan Merdeka
+-4.53920	120.32880	26	Other places	Perpustakaan Umum Daerah Kabupaten Bone	Manurunge Tanete Riattang
+-4.53921	120.30765	8	Government office	Dinas Perindustrian Kab.bone	Jalan Dr. Wahidin Sudirohusodo 27
+-4.53921	120.31857	61	Other places	Finansia Multi Finance	JL. Jenderal Ahmad Yani, No. 53, Watampone
+-4.53922	120.30879	39	Government office	Dinas Pemberdayaan Perempuan dan Perlindungan Anak Kabupaten Bone, Sul	Jl. HA Mappanyukki No.3
+-4.53923	120.32629	15	Shop	Bakso tumpeng	jl. Ahmad Yani
+-4.53923	120.32985	46	Other places	Sdit Insan Madani Bone	Jalan Sungai Kapuas 20
+-4.53923	120.34118	27	School	Kampus STAI Al Gazali Bone	Jl. Sungai Limboto Watampone No.18
+-4.53924	120.30753	36	Cafe	Brotherhood Coffee	Jalan Dr wahidin sudiro husodo
+-4.53925	120.30879	6	Government office	Gedung PKK	Kota,bone
+-4.53927	120.30992	49	Other places	muhnurigo	jln. ahmad yani macanang (depan BRI unit palakka. depan wism
+-4.53927	120.30992	53	Other places	Leasing Bpkb Mobil Termurah Bone	Jl. Ahmad Yani, samping Bank BTN Bone, Kota Bone. 92762\t\t\
+-4.53928	120.32545	44	Sport	Gallery Import	Jl. Makmur
+-4.53929	120.30987	6	Government office	Kantor Dinas Pengelola Keuangan Dan Aset Daerah Kab Bone	jl.andi mappanyukki
+-4.53931	120.30930	29	Shop	Telkomsel Bulukumba	Kantor TDC Alcom jl. Ahmad Yani (Samping Bank Mega), Kel. Je
+-4.53931	120.30930	38	Shop	Jims Honey Bone Store	Jln ahmad yani Pas Depan SD inpres Macanang
+-4.53931	120.32446	7	Cafe	sore.bn coffee cafe workspace	Jl. Gn. Klabat No.38
+-4.53931	120.32697	33	Park	The Poci's	Jalan Merdeka
+-4.53931	120.32908	16	Cafe	Kusuka Coffee & Break	Jl. Merdeka, Watampone
+-4.53933	120.32083	34	Beauty and barber	Princess Lash Brow	Jl. Gn. Bawakaraeng No.6
+-4.53936	120.32460	28	Other places	Heroes Karaoke BONE	Jalan Gunung Klabat 22
+-4.53938	120.32912	2	Cafe	Chill Coffee and Space	Jl. Merdeka No.12
+-4.53940	120.32667	15	Sport	Kantor Koni Bone	Bone
+-4.53941	120.32861	1	Cafe	RC Teras	Jl. Jenderal Sudirman No.1
+-4.53943	120.32869	5	Cafe	Cafe Teras	Jalan Merdeka 3
+-4.53943	120.33067	32	School	SDN 4 Manurunge	Jl. Kawerang No.48
+-4.53945	120.32509	49	Other places	Dewan Pimpinan Cabang AKLI	Jl. Bayangkara
+-4.53946	120.32739	39	Other places	Kantor Ajenrem Watampone	Bone
+-4.53949	120.32160	34	Cafe	Kopi Daerah	Bone
+-4.53949	120.33118	62	Other places	GG florist	Jl. M.H Thamrin
+-4.53950	120.31696	70	Other places	Fr Digital Printing	Jl. Jend. Ahmad Yani
+-4.53950	120.32659	37	Other places	Asrama Bekang Bone	Bone
+-4.53953	120.33060	41	Restaurant	Boon bakery	Jalan vetran
+-4.53954	120.32668	38	Restaurant	Dapoer ummi 1.7	Sudut Lapangan merdeka, Jl. Jend. Ahmad Yani
+-4.53957	120.30610	9	Minimarket	MGM	Jalan MT. Haryono
+-4.53957	120.31382	64	Car and motorbike	Jazuka Auto Garage	JL.G. KINIBALU
+-4.53958	120.32155	25	Hotel	N&J Homestay Syariah	Bar
+-4.53959	120.30913	23	Government office	Bag. Perencanaan dan Keuangan Setda Bone	JL. AHMAD YANI NO. 3 WATAMPONE Bone, South Sulawesi 90122
+-4.53960	120.30054	11	Mosque	Az Zikra Mosque	Bar
+-4.53961	120.31370	36	Car and motorbike	Azhar Astra Motor Bone	jalan Ahmad Yani
+-4.53961	120.33675	68	Other places	Sinar Dunia Toko	Jalan KH Agus Salim 28
+-4.53962	120.32590	63	Other places	Dsign interior	Bone
+-4.53962	120.33675	60	Other places	Sumber Cahaya PT	Jalan Husain Jedawi 46
+-4.53962	120.33675	65	Other places	SMA Negeri 1 Mare	Jalan Makmur, Tanete Riattang, Watampone
+-4.53964	120.32612	10	Church	GPIB Immanuel Watampone	JL. Jend A Yani, Watampone, 92713
+-4.53964	120.34087	29	Other places	Sumber Cipta Multiniaga	Jalan Sungai Limboto 35
+-4.53965	120.30886	5	Government office	Kantor Po PP Kab. Bone	Jalan Ahmad Yani
+-4.53966	120.32138	53	Beauty and barber	Nevermind barbershop	Jl. Gn. Jaya Wijaya
+-4.53966	120.32951	16	Cafe	Cafe 86	Jl Merdeka
+-4.53967	120.32756	71	Other places	Denpom Bone	Bone
+-4.53967	120.33672	40	School	SLB Amanah	Jalan Apalesangi 2
+-4.53968	120.30966	45	Other places	Kantor Bappeda dan Statistik	Jalan Jenderal Ahmad Yani 3
+-4.53969	120.31990	28	Cafe	D'bro Green Cafe	Jalan Jenderal Ahmad Yani, Macanang, Tanete Riattang Bar
+-4.53969	120.32428	11	Bank	Bank Bukopin Bone	Bone
+-4.53970	120.32707	41	Other places	Ajenrem 141/TP	Jl. Orde Baru No.6
+-4.53971	120.30112	53	Other places	Arthalia Bisnis Center	Bone
+-4.53971	120.30897	88	ATM	ATM Bank SULSELBAR	Jl. Jend. Ahmad Yani
+-4.53971	120.30962	4	Government office	Bappeda Bone	Jl. Jend. Ahmad Yani No. 1, Watampone
+-4.53972	120.32063	42	Other places	Notaris Lukman	Jl. Gn. Bawakaraeng No.3
+-4.53972	120.32100	50	Other places	Bone Kota Beradat	Bone
+-4.53972	120.32581	5	Car and motorbike	Suraco Yamaha Cab. Watampone	Jalan Jenderal Ahmad Yani 46
+-4.53973	120.30970	19	Government office	Bidang Perekonomian dan Sumber Daya Alam	Jl. Jend. Ahmad Yani
+-4.53973	120.32809	22	Sport	Lapangan Basket Watampone	Bone
+-4.53973	120.32835	29	Other places	Superior Beauty Lounge	Jalan Topaz Raya
+-4.53974	120.30984	23	Car and motorbike	Astra Motor Bone1	Jl Jend Ahmad Yani depan BRI Unit Palakka
+-4.53974	120.32348	1	Cafe	Kubus Coffee Shop	Jl. Jend. Ahmad Yani
+-4.53975	120.32542	41	Shop	Five5hop	Jl. Makmur
+-4.53975	120.32553	36	Restaurant	Martabak & Terang Bulan Royal Bangka	Jl. Jend. Ahmad Yani No.2a
+-4.53975	120.32581	34	School	TK dan SD Kristen Watampone	Bone
+-4.53976	120.30019	57	Other places	Taman Kota Bone	Jl. A. Moh. Yusuf
+-4.53976	120.30129	3	Shop	St Hijab MT Haryono	Jl. M.t. Haryono
+-4.53976	120.32484	17	Government office	Dinas Ketahanan Pangan Kab. Bone	Jalan Jenderal Sudirman 15
+-4.53976	120.32484	30	Other places	Planet Sinema Indonesia	Jl. Dr. Wahidin Sudiro Husono
+-4.53976	120.32484	35	Car and motorbike	Shelvi toyotabone	jalan Sukawati no.36\n\n
+-4.53976	120.32484	55	Other places	Home wedding evivara	Jalan Jenderal Ahmad Yani 41
+-4.53976	120.32484	72	Other places	Ikbal ball	desa bainang,kec palakka
+-4.53976	120.33159	9	Shop	Athifah Furniture	Jl. M.H Thamrin
+-4.53977	120.32321	2	Mosque	Masjid Songkok Recca	Jl. Jend. Ahmad Yani
+-4.53977	120.32403	25	Car and motorbike	Arga Ghifari Yamaha BONE	Jalan Jenderal Ahmad Yani 16
+-4.53978	120.30078	23	Shop	Diva	Bone
+-4.53979	120.36829	54	Other places	Printing Rumahan dan Fotocopy	Lona Rilau
+-4.53981	120.32552	21	Hotel	Wisma Amrach	Jl. Jend. Ahmad Yani No.2A
+-4.53981	120.33532	42	School	Sempoa Sip Thamrin Bone	Jalan MH Thamrin 10
+-4.53982	120.30765	14	Restaurant	Coto Manalagi Bone	Jalan Wahidin Sudirohusodo
+-4.53982	120.32233	8	Car and motorbike	NSS BONE	Jalan Jenderal Ahmad Yani 17b
+-4.53983	120.31528	47	Car and motorbike	Zaqral Honda NSS	Jalan Ahmad Yani 17
+-4.53983	120.31528	48	Car and motorbike	Hera NSS Bone	Jalan Ahmad Yani 17
+-4.53983	120.32210	5	Hotel	Novena Hotel Watampone	Jalan Jenderal Ahmad Yani 25
+-4.53983	120.32465	51	Beauty and barber	Artha Barbershop	Jl. Jend. Ahmad Yani No.14-12
+-4.53984	120.30447	18	Restaurant	Oke Fruits Bone	Jalan M T Haryono 1
+-4.53984	120.30447	44	Other places	ADIRA Bone MT . Haryono	Jalan M T Haryono 1
+-4.53984	120.32233	27	Car and motorbike	Dahri Honda NSS	Jalan Jenderal Ahmad Yani 17
+-4.53984	120.32233	42	Car and motorbike	Honda Nss Bone	Jalan Jenderal Ahmad Yani 17b
+-4.53984	120.32233	51	Other places	Asrul Honda	Jalan Jenderal Ahmad Yani 17
+-4.53984	120.32545	26	Car and motorbike	Asma Astra Motor Bone	BANK RAKYAT INDONESIA-KC Bone, Jalan Jenderal Ahmad Yani 11
+-4.53985	120.30153	28	Other places	Radar Bone	Jl. M.t. Haryono
+-4.53985	120.32209	48	Restaurant	Percetakan Bone	Jalan Jenderal Ahmad Yani 24
+-4.53986	120.30164	17	Restaurant	Es teler Mataram jl M.T Haryono	Bone
+-4.53986	120.30766	43	Shop	Bintang Komputer Bone	Dekat Lampu Merah, Jl. Wahidin Sudirohusodo
+-4.53986	120.31996	8	Sport	DIDI Futsal Centre	Jalan Ahmad Yani
+-4.53986	120.32207	52	Other places	S4Famz Carpentere Bone	Jalan Jenderal Ahmad Yani 27
+-4.53986	120.32320	50	Other places	Songkok to Bone / Songkok Recca	Desa Paccing,Kec.Awangpone
+-4.53986	120.32353	7	Restaurant	RM. Selera nelayan	Jalan Ahmad yani
+-4.53986	120.32776	6	Hospital	Tenriawaru Hospital	Jalan Dr. Wahidin sudiro husodo
+-4.53988	120.30236	40	Restaurant	Sari Laut Mas Heri	Jl. M.t. Haryono
+-4.53988	120.30989	4	Government office	DPKAD Kab. Bone	Jalan A. Mappanyukki
+-4.53988	120.32349	26	Shop	Cyber Computer	Jl. Jend. Ahmad Yani No.26b
+-4.53991	120.30784	25	Park	Taman Lontara	Bar
+-4.53991	120.32597	13	Restaurant	Madura Satay Ahmad Munir	Jalan Ahmad Yani
+-4.53991	120.32619	15	Cafe	Rabica Coffee & Cake	Jl. Sultan Hasanuddin
+-4.53992	120.31940	42	Car and motorbike	Bengkel Resmi Daihatsu Bone	Jl. Jend. Ahmad Yani No.1
+-4.53992	120.32073	3	Hospital	Klinik Zahra	Jalan Jenderal Ahmad Yani Jeppee Tanete Riattang Bar
+-4.53992	120.32627	26	Health	Kampus Batari Toja Watampone	Jalan Majang 17
+-4.53992	120.32627	32	Other places	Universitas Muhammadiyah Bone	Jalan Abu Daeng Pasolong 45
+-4.53992	120.37939	52	Other places	Aice watampone	Jl wiyatamandala
+-4.53993	120.32219	26	Cafe	Okey Cafe "Food & Coffee"	Jalan Jenderal Ahmad Yani 32
+-4.53993	120.32558	51	Other places	Laboratorium Klinik Prodia	Jalan Sukawati
+-4.53994	120.30257	2	Minimarket	Barraq Cell	Jl. Poros Leppangeng - Watampone
+-4.53994	120.32110	37	Shop	Garuda Taylor	Bone
+-4.53994	120.32632	16	Cafe	Kedai Simpang Tiga, Bone	Jalan Sultan Hasanuddin
+-4.53995	120.30792	24	Government office	KPH Ulubila	Bone
+-4.53995	120.32542	6	Shop	Sumber BEBEK	Jl. Badak, Watampone, Kec. Tanete Riattang, Kabupaten Bone
+-4.53996	120.30807	17	Government office	Pemkab BONE	Jalan Jend. Ahmad Yani
+-4.53996	120.30807	2	Hotel	B-0NE Karaoke Novena HOTEL	JL.AHMAD YANI
+-4.53996	120.31943	26	Car and motorbike	Yudhys Daihatsu Bone	Jalan Jenderal Ahmad Yani 1
+-4.53996	120.31943	5	Car and motorbike	Daihatsu Bone	Jalan Jenderal Ahmad Yani 1
+-4.53997	120.31566	34	Other places	Western Union	Jl Ahmad Yani No 48 Watampone
+-4.53998	120.30304	6	Hotel	Wisma Yulia	Jl. M.t. Haryono No.91
+-4.53998	120.30444	22	Government office	Pekuburan Macanang	Jl. M.t. Haryono
+-4.53999	120.30270	55	Other places	Deluxe Fashion Official	Jalan M T Haryono 43
+-4.53999	120.31087	3	Government office	Kantor Kemenag Kab. Bone	Bone
+-4.54000	120.31919	5	Bank	BNI Bone	Bone
+-4.54000	120.32030	5	Cafe	Warkop Afika	Jl. Jend. Ahmad Yani
+-4.54000	120.38014	29	School	SMAN 7 Bone	Jl. Wiyatamandala
+-4.54001	120.30990	1	Government office	Kantor Bupati Kab. BONE	Jl. Jend. Ahmad Yani
+-4.54001	120.31654	37	Other places	LPPL Radio Suara Bone Beradat	Jalan a.yani
+-4.54001	120.31881	47	Other places	Jasa Raharja	Jeppee West Tanete Riattang
+-4.54001	120.32531	36	Restaurant	Mas Udin Chicken and Fish	Jalan Gang Code 16
+-4.54002	120.30271	68	Other places	Grand Zuhayr Palakk	Jl. Mt Haryono
+-4.54002	120.31895	5	Car and motorbike	Marwis Yamaha Bone	Jl. Jendral Ahmad Yani, Kel. Jeppe'E
+-4.54002	120.31940	11	Car and motorbike	Dealer Resmi Daihatsu PT Makassar Raya Motor Bone	samping BNI, Jl. Jend. Ahmad Yani No.01
+-4.54002	120.32556	4	Pharmacy	Apotik Watampone	Jl. Jend. Ahmad Yani No.5A
+-4.54003	120.30376	22	Bank	Bank Mandiri Kcp Watampone Palakka	Jalan M. T. Haryono
+-4.54003	120.31921	61	Beauty and barber	Raar's Barbershop	Jl. Jend. Ahmad Yani
+-4.54003	120.32176	53	Other places	Kantor Notaris & Ppat Edyanto Sh	Jalan Jend Ahmad Yani
+-4.54003	120.32382	37	Cafe	YOMB	Jl. Jend. Ahmad Yani
+-4.54004	120.30598	23	Restaurant	rm.ratu	Mt haryono macanang ( depan experto )
+-4.54004	120.30606	6	Shop	Src Mgm Bone	Jl. M.t. Haryono No.Kel
+-4.54004	120.30644	7	Cafe	Seven Coffe Break	Jl. M.t. Haryono
+-4.54004	120.31818	34	Shop	Jati Star Jepara Bone	Jl. Jend. Ahmad Yani No.20 B
+-4.54004	120.31898	24	Car and motorbike	Arga Ghifari Yamaha BONE	Jalan Jenderal Ahmad Yani 16
+-4.54004	120.32690	3	Government office	Dinas Pertanian Tanaman Pangan Hortikultura dan Perkebunan	Jl. Sultan Hasanuddin
+-4.54004	120.33577	23	Hospital	Palang Merah Indonesia	Jalan Dr Wahidin Sudirohusodo, Tanete Riattang, Watampone
+-4.54005	120.30159	30	Restaurant	Warung Martabak Jatim Mas Yusuf	Bar
+-4.54005	120.30606	3	Pharmacy	Apotek Siporennu Farma	Jl. M.t. Haryono No.14
+-4.54005	120.31762	45	Other places	BFI Finance Tanete Riattang Barat	Jl. Jend. Ahmad Yani
+-4.54005	120.31892	43	Car and motorbike	Yamaha Suracojaya Bone	Jl. Jend. Ahmad Yani
+-4.54005	120.32244	12	Shop	Butik Siti Hajar Bone	Jl. Ahmad Yani
+-4.54006	120.31796	8	School	ganesha operation bone	Jl. Jend. Ahmad Yani
+-4.54007	120.30605	13	Beach	Pantai Malenreng Sinjai	Bone
+-4.54007	120.30663	53	Other places	Sitawala Group	MT Haryono
+-4.54007	120.31951	39	Car and motorbike	Mobil Car Care - Aneka Subur	Jl Pisang No 1 Watampone,Jeppe
+-4.54007	120.32350	32	Bank	Bank Mega	Jl. Jend. Ahmad Yani No.2
+-4.54007	120.32830	34	Restaurant	Sari Laut CAH PEN	Bone
+-4.54008	120.31416	26	Car and motorbike	IIN Daihatsu	Jalan Jenderal Ahmad Yani 1
+-4.54008	120.31694	17	Shop	Optik Mulia Jaya	Jalan Jenderal Ahmad Yani 40
+-4.54008	120.31860	8	Shop	Toko Mahkota Listrik	Jl. Jend. Ahmad Yani
+-4.54008	120.32037	29	Shop	Telkomsel Bulukumba	Kantor TDC Alcom jl. Ahmad Yani (Samping Bank Mega), Kel. Je
+-4.54009	120.30328	1	Restaurant	Experto Food and Coffee	Jl. M.t. Haryono No.Kelurahan
+-4.54009	120.31071	26	Other places	Kementerian Agama Kabupaten Bone	Jl. Jend. Ahmad Yani
+-4.54009	120.31361	57	Other places	SMS Finance Cab. Bone	Jln MT Haryono
+-4.54009	120.31558	15	Bank	Bank Syariah Indonesia KCP BONE	Jalan Durian 5
+-4.54009	120.31841	18	Restaurant	Fat BBQ	Jl. Jend. Ahmad Yani
+-4.54009	120.32226	43	Other places	Keisya Digital Photo	Jl. Jend. Ahmad Yani
+-4.54009	120.32252	13	Cafe	Kaboci	Jl. Poros Leppangeng - Watampone No.47
+-4.54010	120.30222	36	Cafe	Be Drink Indonesia	Jl. M.t. Haryono No.35
+-4.54010	120.30406	20	Shop	Pelita Mandiri Batu Alam	Jl. MT Haryono
+-4.54010	120.30872	9	Government office	SAMSAT Bone	Bar
+-4.54010	120.31649	12	Government office	Dinas Perpustakaan dan Kearsipan Kabupaten Bone	Jalan Jend. A.Yani No.1
+-4.54010	120.31699	14	Car and motorbike	PT. Makassar Raya Motor	Jalan Ahmad Yani
+-4.54010	120.31785	4	Shop	Grand Pelita Bone	Jl. Jend. Ahmad Yani No.24, RT.II/RW.I
+-4.54010	120.32235	14	Shop	Light Store Distro	Jalan Jendral Ahmad Yani Jeppe'e
+-4.54010	120.32500	20	Bank	Bank BRI KC Watampone	Jl. Jend. Ahmad Yani No.11
+-4.54011	120.30112	26	Car and motorbike	Zonal Marking Bone	Jl. M.t. Haryono
+-4.54011	120.31539	0	Restaurant	KFC	Jl. Jend. Ahmad Yani
+-4.54011	120.32496	2	Bank	BRI CAB.Watampone	Jalan Jenderal Ahmad Yani 11
+-4.54012	120.31495	19	School	SMK Bina Bakti Watampone	Bone
+-4.54012	120.32095	60	Other places	Kampus Harwad Profesional	Jl. Jend. Ahmad Yani No.51A
+-4.54012	120.32309	31	Bank	BTN KCP Watampone	Jl. Jend. Ahmad Yani No. 27, Watampone
+-4.54013	120.30762	14	Restaurant	Kapau Rice Restaurant	Jalan Poros Leppangeng - Watampone
+-4.54013	120.31544	52	Other places	Family KTV	Jalan Jendral Ahmad Yani No. 169 WatamponeKelurahan Macege
+-4.54013	120.31563	14	Bank	Bank Syariah Mandiri	Jl. Jend. Ahmad Yani No.48
+-4.54013	120.32027	46	Car and motorbike	Aswal Honda Nss Bone	Jl. Jendral Ahmad Yani
+-4.54013	120.32027	47	Car and motorbike	Azhar Astra Motor Bone	Jalan ahmad yani
+-4.54013	120.32027	57	Other places	Astra motor bone	Jln Ahmad Yani
+-4.54013	120.32027	71	Car and motorbike	Darlis Astra Honda	Jalan Ahmad Yani
+-4.54013	120.32027	9	Car and motorbike	SJAM Yamaha Bone	Jl. Jendral Ahmad Yani
+-4.54013	120.32288	11	Bank	Hasamitra Cab. Bone	Jl. Jend. Ahmad Yani No.31
+-4.54013	120.32708	33	Other places	Motox Bone digitalprinting	Jalan Sultan Hasanuddin 8
+-4.54014	120.30334	16	Cafe	Warkop Eksperto Kab Bone	Bone
+-4.54014	120.32076	8	Shop	Xsport Bone	Jl. Jend. Ahmad Yani No.51
+-4.54014	120.32098	30	Shop	Smooth Vape Store	Jl. Jend. Ahmad Yani
+-4.54014	120.32140	4	Restaurant	Magaya Cafe	Jl. Jend. Ahmad Yani No.47
+-4.54014	120.32475	31	Car and motorbike	Suzuki Finance Indonesia	Jalan Jenderal A Yani 170
+-4.54015	120.31371	8	Hotel	Grand Arta Hotel	Jl. Jend. Ahmad Yani
+-4.54015	120.31477	7	Restaurant	Dapur Latifah	Jl. Jend. Ahmad Yani No.44
+-4.54015	120.32251	5	Government office	Emergency Center Sao Masiga UPT Wilayah Tanete Riattang	Jl. Apa. Yani
+-4.54015	120.32359	11	Shop	TDC Alcom	Bar
+-4.54015	120.38019	41	Other places	SMA Negeri 7 Bone	Jl. Wiyatamandala
+-4.54016	120.32408	29	Government office	Badan Pendapatan Daerah Kabupaten Bone	Bone
+-4.54016	120.32436	11	Health	Dinas Kesehatan Kabupaten Bone	Jl. Jend. Ahmad Yani No.13
+-4.54017	120.31236	9	Shop	Kia Cell	Bar
+-4.54017	120.31261	42	Car and motorbike	Dealer Daihatsu MRM Cab Bone	Jl. Jend. Ahmad Yani
+-4.54017	120.31434	8	Cafe	Coffee 21	Jl. Jend. Ahmad Yani No.44 Kel
+-4.54017	120.32312	14	Bank	Bank BTN Wtp	Bone
+-4.54017	120.34142	4	Restaurant	Lesehan Ladina	Jalan Sungai Limboto 3
+-4.54018	120.30523	0	Shop	Rumahku Pusat Meubel	Jl. M.t. Haryono
+-4.54018	120.32054	6	Shop	Tim Junior Bone	Jl. Jend. Ahmad Yani
+-4.54018	120.32214	11	Hotel	Cahaya Lise Wisma	Jalan Jenderal A Yani 15
+-4.54018	120.32709	6	Restaurant	Bevpa	Jl. Sultan Hasanuddin No.8
+-4.54019	120.31122	9	School	UPT SD Negeri 24 Macanang	Jl. Jend. Ahmad Yani No.30
+-4.54020	120.31771	15	Bank	Bank BTPN Purna Bakti Watampone	Jalan Jend Ahmad Yani
+-4.54020	120.31771	59	Other places	Otomotif	Jalan Langsat Watampone Tanete Riattang Bar
+-4.54020	120.31937	16	Car and motorbike	Daihatsu Sulawesi Selatan	Jalan Jenderal Ahmad Yani 1
+-4.54020	120.32612	66	Other places	Info Promo Daihatsu Bosowasi	Jln langsat, Kel. Jeppee, Kec. Tanete Riattang Bar., Kabupat
+-4.54020	120.32717	10	Cafe	HomeBase JCI chapter BONE	Jalan Sultan Hasanuddin 23
+-4.54022	120.31202	33	Car and motorbike	Astra Motor Bone	Depan Pertamina, Jl. Jend. Ahmad Yani
+-4.54022	120.32455	65	Other places	Koperasi Purnama Abadi	Jalan Jenderal A Yani 50
+-4.54022	120.32681	33	Other places	PT PLN (Persero) ULP Hasanuddin	Jalan Sultan Hasanuddin 23
+-4.54023	120.31352	21	Hotel	Wisma BuloGading	Bar
+-4.54023	120.31430	6	Cafe	D'Noer Coffee	Jalan Jenderal Ahmad Yani Macanang Tanete Riattang Bar
+-4.54023	120.31759	11	Car and motorbike	NSS BONE	Jalan Jenderal Ahmad Yani 17b
+-4.54023	120.32024	28	Cafe	Dirasa Kopi	Jl. Jend. Ahmad Yani No.63
+-4.54024	120.30988	3	Government office	Bkpsdm Bone	Jalan Kusuma Bangsa 3
+-4.54024	120.31251	47	Car and motorbike	Penjual motor Honda	Jalan Ahmad Yani depan Pertamina Ahmad Yani
+-4.54024	120.31429	4	Cafe	Warkop 21	Jalan Jenderal Ahmad Yani Macanang Tanete Riattang Bar
+-4.54024	120.31557	26	Restaurant	Quick Chicken A. Yani Bone	Jalan Jenderal Ahmad Yani
+-4.54025	120.31543	39	Other places	BCA KCP Bone	Jalan Ahmad Yani 169
+-4.54025	120.31846	68	Other places	PT Taspen Cabang Bone	Jl. Jend. Ahmad Yani No.15
+-4.54025	120.32732	10	Government office	UPTD PPRSA Seroja Bone	Jl. Sultan Hasanuddin
+-4.54026	120.30728	5	Shop	KURNIA Computer system	Jl. M.t. Haryono No.12
+-4.54026	120.30767	34	Car and motorbike	Mister King Otoproject	Jl. M.t. Haryono No.1
+-4.54026	120.31951	15	Bank	Bank Syariah Indonesia KCP BONE	Jalan Durian 5
+-4.54026	120.31991	43	Other places	GeraiHALO Telkomsel Watampone	Jl. Ahmad Yani
+-4.54026	120.32410	5	Bank	Bank Sulselbar Cabang Bone	Hub (O8II_342O19, Jl. Jend. Ahmad Yani No.15
+-4.54026	120.32993	2	Hospital	Polkes Denkesyah Bone	Jl. Kawerang No.27
+-4.54027	120.30763	38	Other places	ADIRA Bone MT . Haryono	Jalan M T Haryono 1
+-4.54027	120.31207	51	Other places	Base Camp Satria Fu 150 Bone Club	Jl. Jend. Ahmad Yani
+-4.54027	120.31456	23	Cafe	Planet Coffee Watampone	Jl. Jend. Ahmad Yani
+-4.54027	120.31700	59	Other places	PT. Safari Haristy Wisata	Jl. Jend. Ahmad Yani No.25
+-4.54028	120.30766	16	Restaurant	RM.Padang NASI KAPAU	Jalan M. T. Haryono
+-4.54028	120.31711	5	Cafe	Kedai Rakyat Coffee Shop	Jl. Jend. Ahmad Yani
+-4.54028	120.31795	8	Hotel	Wisma Cahaya Lise	Jl. Jend. Ahmad Yani
+-4.54028	120.31885	29	Cafe	Rocket Cyber Gaming	Jl Pisang no 8 Watampone, Jeppee TRB
+-4.54028	120.31893	14	Mosque	Masjid Makmur	Jl. Jend. Ahmad Yani
+-4.54029	120.30943	30	Other places	Baznas Kab. Bone	Jl. Jend. Ahmad Yani
+-4.54029	120.31165	14	Sport	Melbee Studio	Jalan Jenderal Sudirman
+-4.54029	120.32869	13	Hotel	Asrama Korem	Asrama Korem 141
+-4.54029	120.33026	8	Government office	Gedung Pemuda Kab.Bone	Jalan Kawerang
+-4.54030	120.30757	9	Shop	Syakura Collection	Jl. MT Haryono A, depan Mesjid Agung No.4
+-4.54030	120.31592	35	Car and motorbike	Ramli 𝘼𝙨𝙩𝙧𝙖 𝙈𝙤𝙩𝙤𝙧 𝘽𝙤𝙣𝙚	jl ahmad yani
+-4.54030	120.31592	39	Car and motorbike	Promo Daihatsu Bone	Jl ahmad yani
+-4.54031	120.31644	1	Cafe	RM Latanete	Jl. Jend. Ahmad Yani
+-4.54032	120.30311	46	Hotel	Makkasau Indonesia	Jalan M T Haryono 39
+-4.54032	120.31754	27	Car and motorbike	A Muh Khaerul Honda NSS	Jalan Jenderal Ahmad Yani 17b
+-4.54034	120.32602	48	Other places	Dealer RESMI Daihatsu Bone	Jl. Ahmad Yani Watampone
+-4.54035	120.31518	6	Bank	Bank Muamalat	Jl. Jend. Ahmad Yani
+-4.54035	120.31551	9	Cafe	Vip Cafe	Jalan Ahmad Yani
+-4.54036	120.31059	27	Travel	PT.Hajar Aswad Bone & KBIHU Hajar aswad	Jalan Jend. A Yani Watang Palakka
+-4.54036	120.31456	2	Shop	RJA STORE Bone	Jalan Jenderal Ahmad Yani 169
+-4.54036	120.31925	14	Cafe	Alpin Resto & Cafe	Jalan Pisang 1
+-4.54036	120.31995	9	Shop	Rawallangi x Kitaccan	Jl. Sulawesi
+-4.54037	120.31412	16	Government office	Gedung PGRI Watampone	ahmad yani
+-4.54037	120.32043	28	Hotel	Rennuta Hotel	Jalan Latenri Tatta 37
+-4.54037	120.32809	22	Restaurant	Warung Makan Pak De	Jalan Jenderal Sudirman
+-4.54038	120.31465	43	Car and motorbike	Honda Ahmad Yani Kab.Bone	Bone
+-4.54038	120.32420	8	Government office	Dinas Kesehatan Bone	Jalan Jenderal Ahmad Yani 13
+-4.54038	120.32479	3	Restaurant	RM Prasmanan Flamboyan	Jl. Besse Kajuara
+-4.54039	120.31087	33	Shop	Toko Semeru	Bone
+-4.54039	120.31102	58	Other places	GAPENSI BPC Bone	Bone
+-4.54039	120.31511	21	Cafe	Phoenam	Jl. Jend. Ahmad Yani
+-4.54039	120.31931	29	Restaurant	AlpinMart	Jl. Pisang
+-4.54040	120.31155	31	Restaurant	Warung Makan Emba Aziza	Bone
+-4.54041	120.31267	13	Shop	Butik Siti Hajar Bone	Jl. Ahmad Yani
+-4.54041	120.31267	40	Other places	Baf Dana syariah cabang bone	Jln. Jend Ahmad Yani kelurahan jepp'E kecamatan tanete riatt
+-4.54041	120.32739	2	Cafe	Teduh Coffee	Bone
+-4.54041	120.33295	-12	Alfamart	Alfamart	Jl. M.H Thamrin, RT.02/RW.03
+-4.54042	120.31465	23	Shop	Planet Surf	Jl. Jend. Ahmad Yani No.178
+-4.54042	120.31487	6	Cafe	The Oasis Novena Coffee and Food	Jl. Jend. Ahmad Yani No.25
+-4.54043	120.31281	-22	Gas station	Pertamina Ahmad Yani	Macanang West Tanete Riattang
+-4.54043	120.31561	-3	Alfamidi	Alfamidi Ahmad Yani Bone	Bone
+-4.54043	120.31596	23	Cafe	Mr. Bojo (cheese, Tea ID.)	Bone
+-4.54043	120.31718	23	Government office	Kantor Lurah Jeppe'e	Jl. Jambu No.04
+-4.54043	120.32458	31	Other places	ADIRA Finance Bone Sengkang	Bar.,, Bulu Tempe, Tanete Riattang Bar., Kabupaten Bone, Sul
+-4.54044	120.31487	17	Hotel	Hotel Novena Bone	Jl. Jend. Ahmad Yani No.25
+-4.54044	120.31543	12	Bank	BCA Cabang Bone	Jl. Jend. Ahmad Yani No.169
+-4.54045	120.31384	6	Government office	KPP Pratama Watampone	Jl. Jend. Ahmad Yani
+-4.54045	120.32444	17	Government office	Dinkes Kab.bone	Jl.ahmad Yani
+-4.54046	120.31378	18	Hotel	Arta Inn Hotel	Jalan A. Yani, Watampone
+-4.54046	120.33157	27	Other places	Percetakan Triasmuda	Bone
+-4.54047	120.31183	12	Hotel	Wisma Rajawali	Jl. Jend. Ahmad Yani
+-4.54047	120.31254	48	Car and motorbike	Eka. F Astra motor Bone	Jln Ahmad Yani Depan Pertamina
+-4.54048	120.31489	14	Restaurant	Marina Resto | Novena Hotel | WTP	Jl. Jend A Yani no. 25
+-4.54048	120.31489	39	Other places	Executive Lounge Novena Hotel	Jl.Ahmad Yani No.25 Watampone (Bone)
+-4.54049	120.30650	30	Other places	Pengadilan Negeri Watampone	Jl. M.t. Haryono
+-4.54049	120.32481	27	Restaurant	Warung Solo Beskar	Jl. Besse Kajuara No.5
+-4.54049	120.33373	14	Sport	Mars Gym Bone	Jalan MH Thamrin 39
+-4.54050	120.30833	10	Mosque	Masjid Agung Kabupaten Bone	Jl. Jend. Ahmad Yani No.1
+-4.54051	120.31217	63	ATM	Bank BRI UNIT Palakka	Jl. Jend. Ahmad Yani
+-4.54051	120.32487	66	Car and motorbike	Pusat Penjualan Mobil Daihatsu Sengkang	Jalan Langsat 50a
+-4.54052	120.31392	4	Government office	Gedung Guru Kab. Bone	Jl. Jend. Ahmad Yani
+-4.54052	120.33001	13	Government office	Badan Pemberdayaan Masyarakat	Jl. Kawerang No.24
+-4.54053	120.31532	38	Car and motorbike	Tk Jakarta Motor Bone	Jl. Letjen Suprapto
+-4.54054	120.31345	6	Car and motorbike	Mitsubishi Motors Bone	Jalan Ahmad Yani Watampone
+-4.54055	120.32476	2	Cafe	Okita	Bone
+-4.54056	120.31350	14	Car and motorbike	Ismail mitsubishi bosowa	Jl. Ahmad yani ( samping kantor pajak pratama bone )
+-4.54058	120.31534	67	Other places	Erafone Bone	Jl. Jend. Ahmad Yani No.169
+-4.54060	120.31934	36	Cafe	Warkop Macege	Bone
+-4.54061	120.32777	34	Shop	Fareski Cell	Jl. Sultan Hasanuddin No.1
+-4.54061	120.33355	4	Restaurant	Seruni Catering Cabang Bone	Jl. M.H Thamrin No.38
+-4.54062	120.30917	16	Mosque	Mesjid Agung Watampone	Jl Ahmad Yani Watampone Kota Beradat
+-4.54062	120.32458	40	Other places	ARP Gadget STORE	Jl.besse kajuara depan diva store
+-4.54063	120.31344	4	Car and motorbike	Bosowa Berlian Motor	Samping Kantor Pajak Bone, Jl. Jend. Ahmad Yani No.2
+-4.54064	120.31495	12	Shop	TIM Junior Emporium	Jalan Jenderal Ahmad Yani 45
+-4.54064	120.31496	5	Car and motorbike	Suraco Yamaha Cab. Watampone	Jalan Jenderal Ahmad Yani 46
+-4.54065	120.32668	9	Cafe	Warkop Bolapute	Jl. Irian
+-4.54067	120.32987	23	Government office	DPMD Bone	Jl. Kawerang No.20
+-4.54068	120.32466	47	Other places	Puskesmas Kota Watampone	Jl. Besse Kajuara
+-4.54068	120.36878	15	Mosque	Mesjid Nurul Amilin Lona	lona
+-4.54069	120.32854	26	Sport	Lapangan Tenis Korem 141 Toddopuli	Jl. Jenderal Sudirman Kab No.9
+-4.54069	120.34095	21	School	TK Idhata 1	Bone
+-4.54070	120.31494	39	Other places	Bar Novena Hotel Watampone	Jln. Ahmad Yani, No.25
+-4.54077	120.31950	10	Restaurant	Warung Pangkep	Jl. Durian
+-4.54078	120.30804	4	Clinic	Klinik Izza	Jl. Hos Cokroaminoto
+-4.54079	120.32487	8	Sport	Pade Fitnes Centre	Jl. Besse Kajuara
+-4.54080	120.30921	16	Mosque	Masjid Agung Al Markaz Al Ma'arif Kab. Bone	Bone
+-4.54080	120.32659	42	Mosque	Masjid Lassonrong	Jl. Irian
+-4.54080	120.38328	14	Mosque	Mesjid Abbasiyah	Tim
+-4.54083	120.30906	5	Mosque	Masjid Al Markaz Al Maarif	Jl. Jend. Ahmad Yani No.1
+-4.54084	120.33441	30	Shop	Jln MH Thamrin	Jl. M.H Thamrin, RT.010/RW.009
+-4.54088	120.33427	7	Hospital	Klinik Madani	Bone
+-4.54090	120.31145	18	Restaurant	Pizza Hut Indonesia (Official)	Jl. Jendral Achmad Yani Kel. Maccanang Kec. Tanete Riattang
+-4.54090	120.31875	28	Other places	Qirany Laundry	Jl. Pisang No.8
+-4.54094	120.33672	28	Shop	Uyha Craft Shop	Jalan M H Thamrin 53
+-4.54096	120.32056	39	Shop	Rumah Mode Alisya	Jl. Sumba No.12
+-4.54098	120.32487	44	Other places	Puskesmas Tana Batue	Bone
+-4.54098	120.33642	26	Restaurant	Buguri BONE	Jalan M H Thamrin 48
+-4.54098	120.33642	51	Other places	Marasa Saoraja Food N Cafe	Jalan M H Thamrin 48
+-4.54103	120.32263	53	Other places	Tina B Erl Cosmetics Bone	Jl. Ahmad Yani
+-4.54104	120.31340	42	Car and motorbike	Nusantara Surya Sakti	Jalan Kapt P Tendean,Macege,Tanete Riattang Barat, Watampone
+-4.54105	120.32978	37	School	TK. Adhyaksa	Jl. Kawerang No.22
+-4.54107	120.31992	5	Cafe	Aqifah Cafe Kuliner	Jl. Mangga No.A. 2/3
+-4.54108	120.31363	31	Restaurant	Dapoor asri	Jl. Jend. Ahmad Yani
+-4.54108	120.31485	2	Hotel	B-0NE Karaoke Novena HOTEL	JL.AHMAD YANI
+-4.54108	120.32986	3	Hotel	Hotel Mario Pulana Bone	Jalan Kawerang 16
+-4.54110	120.33619	15	Sport	Mabes Harisma	MH.THAMRIN
+-4.54110	120.33619	25	Government office	DPKH Bone	Jalan MH Thamrin 10
+-4.54113	120.32172	17	Cafe	Centro Cafe	Jl. Bali No.21
+-4.54115	120.32516	15	Restaurant	Lesehan Kapurung	Jl. Kalimantan
+-4.54115	120.32612	38	Restaurant	Rumah Makan Beringin Jaya	Jalan Sumatra 62
+-4.54117	120.32471	22	Shop	Optik Internasional Bone	Jl. Besse Kajuara No.2
+-4.54119	120.32142	48	Other places	BFI Finance Bone	Jl. Ahmad Yani, Kel. Jeppee, Kec. Tanete Riattng Barat, Wata
+-4.54121	120.33617	26	Cafe	Rinn Cafe Park	Jl. M.H Thamrin
+-4.54122	120.32832	28	Government office	UPT Dinas Perhubungan Provinsi Sulawesi Selatan	Jl. Jenderal Sudirman No.12
+-4.54127	120.30698	39	Other places	Perpustakaan IAIN Bone	Jl. Hoscokro Aminoto
+-4.54128	120.32963	12	Government office	Kantor Upt Kph Cenrana Kab Bone	Bone
+-4.54128	120.33588	36	Other places	Batalyon C Pelopor	Bone
+-4.54133	120.31986	26	Restaurant	Kaboci resto	Jalan Ahmad Yani
+-4.54134	120.31641	26	School	TK Bataritoja	Bone
+-4.54136	120.32006	26	Shop	Fitrah Cell	Bar
+-4.54136	120.33117	48	Other places	SAPMA PP Kab.bone	Bone
+-4.54138	120.33553	35	Other places	Mako Detasemen C Pelopor	Jalan MH Thamrin 40
+-4.54139	120.31966	37	Car and motorbike	Nusantara Surya Sakti. PT	Jalan Jenderal Ahmad Yani 17
+-4.54142	120.32917	15	Mosque	Masjid Korem 141 Toddopuli	Bone
+-4.54149	120.32446	3	Restaurant	Pocan Bone	Jl. Besse Kajuara
+-4.54150	120.31690	27	Other places	Amil Komputer	Jeppe'e, Jl. Jambu
+-4.54151	120.30710	33	Government office	Gedung Fakultas Syariah IAIN Bone	Bone
+-4.54151	120.31444	55	Other places	Bimbingan Belajar Jilc Bone	Jl Ahmad Yani
+-4.54151	120.31957	51	Other places	Pegadaian Watampone	Jl. Durian
+-4.54152	120.30713	37	Other places	Aula Kampus Iain Bone	Bone
+-4.54157	120.33094	14	Restaurant	Yukita Sushi	Bone
+-4.54160	120.33576	36	Other places	Asrama Brimob Den C bone	Jalan MH.Thamrin Kel.Ta Kec. Tanete Riattang Kab.Bone
+-4.54161	120.32919	14	Cafe	RABICA COFFEE & CAKE	Jendral Sudirman
+-4.54161	120.34204	15	Mosque	Mesjid Al-Ikhlas Polres Bone	Jl.yos sudarso
+-4.54162	120.32838	31	Restaurant	Bakso Mas Gareng	Jl. Jenderal Sudirman No.35
+-4.54163	120.32048	29	Cafe	Manunggal Cafe	Jl. Bali No.19
+-4.54166	120.33927	25	School	SD Negeri 9	Bone
+-4.54167	120.30681	47	Other places	Mapala Petta to Risompae	Jalan H.O.S. Cokroaminoto No.2
+-4.54167	120.32046	47	Other places	Pinggir Sungai	Pinggir sungai
+-4.54167	120.32885	3	Hotel	Hotel Rio Rita	Jl. Kawerang No.4
+-4.54169	120.33016	6	Shop	Vape 18	Jalan Manurunge No. 5
+-4.54169	120.33018	7	Cafe	to the point	Jalan ManurungE 5
+-4.54170	120.30872	23	Restaurant	Jakarta Chicken Restaurant	RS Harapan Kita
+-4.54172	120.33973	16	Government office	Kantor Camat Tanete Riattang	Jalan Laks. Yos Sudarso
+-4.54173	120.30765	18	School	Institut Agama Islam Negeri Makasar	Jalan Gn. Klabat 1
+-4.54174	120.30685	28	School	DEMA Fakultas Tarbiyah IAIN Bone	Hos. Cokroaminoto Watampone
+-4.54176	120.33008	27	Cafe	DelapanBelas Coffee Outdoor	Jl. Manurungnge No.5
+-4.54179	120.33869	18	Shop	Teras Muslimah Ar-Nur	Jln. M. H. Thamrin dari pusat kota Setalah Masjid Al-Mubarak
+-4.54180	120.33876	17	Shop	Teras Muslimah Ar-Nur	Jln. M. H. Thamrin dari pusat kota Setalah Masjid Al-Mubarak
+-4.54183	120.31963	10	Shop	Media komputer	Jalan Veteran No.14c Kel. Watampone Kec. Tanete Riattang
+-4.54183	120.31979	39	School	Pesantren Hidayatullah	Jalan Durian 13
+-4.54183	120.33538	27	Mosque	Mesjid BA,BUL IKHLAS	Jl. M.H Thamrin No.70
+-4.54183	120.33871	3	Restaurant	Warung Mantap Bakso Limboto	Jl. Yos Sudarso
+-4.54186	120.32745	39	Restaurant	Faiz Kitchen	Jl. Kalimantan No.41
+-4.54190	120.34393	22	Government office	Multimedia Polres Bone	Jalan Laksamana Yos Sudarso 27
+-4.54191	120.32428	38	Cafe	Komar. - Besse Kajuara Bone	Jl. Besse Kajuara
+-4.54194	120.32377	40	Shop	New Meya Ria Shop	Jl. Besse Kajuara No.6
+-4.54194	120.33916	22	Hospital	Klinik Hapsah	Jl. Yos Sudarso
+-4.54195	120.30801	3	School	IAIN Bone	Bone
+-4.54195	120.32423	37	Restaurant	Sinar Harapan PS	Jl. Besse Kajuara No.37
+-4.54198	120.32410	25	Restaurant	Taichan_muda	alfamidi beskar
+-4.54198	120.32832	47	Other places	Harmoni Florist Bone	Jalan Jenderal Sudirman 28
+-4.54200	120.31750	46	Other places	Tk ABA Massalewangeng	Bone
+-4.54200	120.31750	50	Other places	Gp Ansor Bone	Jl Pisang Lama
+-4.54201	120.31107	33	Car and motorbike	Watampone 01 Motor	Bar. Macanang Tanete Riattang Bar
+-4.54201	120.32402	6	Restaurant	Cotoku	Jl. Besse Kajuara
+-4.54202	120.32395	9	Shop	Base Distro	Jl. Besse Kajuara
+-4.54202	120.32404	32	Shop	Amard Distro	Jl. Besse Kajuara
+-4.54204	120.34399	0	Government office	Pelayanan Skck Polres Bone	Jalan Laksamana Yos Sudarso 27
+-4.54205	120.30947	42	Shop	UMAYAH ruangmode	Jl. Langsat (dekat dari pertigaan cokro)
+-4.54207	120.32392	47	Shop	Syakura Collection	Jl. Besse Kajuara
+-4.54209	120.30985	24	School	STAIN Watampone	Cokrominoto, Jl. Hos Cokroaminoto
+-4.54209	120.31161	35	Shop	Mitra 78 Cellular	Jl. Langsat
+-4.54209	120.34035	10	Shop	AKS Fashion	Jl. Yos Sudarso
+-4.54210	120.31130	16	Government office	Kantor Cabang Dinas PU Bina Marga Bone	Bone
+-4.54210	120.31559	3	Car and motorbike	Mitsubishi Sulawesi Berlian - Bone	Jl. Langsat
+-4.54211	120.31078	33	Other places	Mobil Murah Bone	Jl. Langsat No.18
+-4.54211	120.31104	9	Shop	Lina Fashion	Bar
+-4.54211	120.33960	25	Restaurant	Lesehan Surabaya	Jalan MH Thamrin
+-4.54212	120.31495	57	Car and motorbike	Bgc Watampone	Jl. Langsat
+-4.54213	120.31983	17	Cafe	Cave 99, Watampone	Jalan durian, watampone
+-4.54213	120.32858	23	Pharmacy	Salon La Rose	Jalan Jenderal Sudirman Masumpu Tanete Riattang
+-4.54214	120.31009	61	Other places	Watampone Kaos Custom	Jl. Langsat
+-4.54214	120.31467	11	Restaurant	Cafe bexprezza	Jl. Langsat No.33
+-4.54214	120.32398	9	Shop	Double S	Jl. Besse Kajuara
+-4.54216	120.34359	14	Mosque	Masjid Qadrul Islam	Bone
+-4.54217	120.31466	39	Car and motorbike	Pusat mobil Daihatsu Sulawesi Selatan	Jalan Langsat
+-4.54217	120.31534	10	Car and motorbike	Daihatsu Murah	Jl. Langsat
+-4.54217	120.31554	19	Bank	Bank Sinarmas	Jl. Langsat
+-4.54217	120.31588	32	Other places	Pawero	Jl. Langsat No.47B
+-4.54217	120.32395	4	Shop	Bombay Textile	Jl. Besse Kajuara
+-4.54218	120.31304	5	Shop	Gaya Indah Tailor New	Jalan Langsat Jeppee Tanete Riattang Bar
+-4.54219	120.31537	6	Car and motorbike	Astra Daihatsu	Bar
+-4.54219	120.32849	18	Pharmacy	Apotik Besari Farma	Bone
+-4.54220	120.31516	5	Shop	Toko Cahaya Barokah Mainan	Jl. Langsat No.52
+-4.54220	120.32394	15	Shop	Naura Cell	Jl. Besse Kajuara
+-4.54222	120.31708	62	Car and motorbike	Asyiqin Info Astra Daihatsu Bone	Jalan Langsat 50
+-4.54222	120.31708	64	Other places	Indira Astra Daihatsu	Jalan Langsat 50
+-4.54222	120.31708	73	Car and motorbike	Info Promo Daihatsu Sulawesi	Jalan Langsat 50
+-4.54223	120.32388	8	Shop	Toko booz	Jl. Besse Kajuara
+-4.54224	120.31115	39	Beauty and barber	Familya Laundry Jl. Langsat	Jalan Langsat
+-4.54224	120.31309	61	Other places	sablon kaos bone (SERIGRAPHIE.IDN)	depan hotel helios, Jl. Langsat
+-4.54224	120.32393	34	Restaurant	Warung Lamongan	Jl. Besse Kajuara
+-4.54224	120.34151	7	School	MAN 2 Watampone Jln Yos Sudarso	Bone
+-4.54225	120.31707	38	Restaurant	Rumah Makan Sop Konro Idola	Jalan Langsat Jeppee Tanete Riattang Bar
+-4.54225	120.32874	5	Restaurant	Toko Oriental	Jl. Jenderal Sudirman No.11
+-4.54227	120.30951	54	Other places	Alfathar Print	Bone
+-4.54227	120.31332	15	Cafe	Warkop Tenri Pakkua	Jl. Langsat
+-4.54227	120.31340	31	Other places	Klinik Halimatus Sadiyah	Jl. Langsat
+-4.54228	120.38502	28	Government office	Cabang Dinas Kelautan Bosowasi	Bone
+-4.54229	120.31539	14	Restaurant	Usaha Baru Swalayan	Jl. Langsat
+-4.54229	120.31625	7	Shop	Raja Variasi Motor	Jeppe'e, Jl. Langsat
+-4.54230	120.32382	36	Restaurant	Bakso Mantili	Jl. Besse Kajuara No.39
+-4.54231	120.31712	29	Restaurant	Idola Restaurant	Jl. Langsat No.50
+-4.54231	120.32367	36	Pharmacy	Apotek Kiky Farma	Jl. Irian No.50
+-4.54232	120.32364	20	Shop	Iki Bes HFD	Jl. Besse Kajuara
+-4.54233	120.31495	71	Other places	Studio foto Rahmat Waji	Jl. Langsat No.51
+-4.54234	120.31275	64	Car and motorbike	Bengkel Sandi Motor	Jl. Langsat
+-4.54235	120.31729	22	Cafe	Arnaysi Donat Outlet	dan, Jl rambutan, Jl. Langsat Jl. Pisang No.Perempatan
+-4.54236	120.32373	30	Cafe	Mr. Coffee	Jalan Besse kajuara watampone
+-4.54236	120.32577	27	Shop	Baruga vape bone	Jl. Flores
+-4.54238	120.32374	72	Beauty and barber	XSHOES CLEAN shoes and bags Laundry	jl besse kajuara ( depan Miranda ) /watampone
+-4.54239	120.30938	9	Restaurant	Kios Larista	Jl. Hos Cokroaminoto
+-4.54241	120.32722	11	Government office	Dinas Koperasi dan UKM Kabupaten Bone	Jl. Kalimantan
+-4.54243	120.32364	34	Shop	Anugrah Mandiri	Jl. Besse Kajuara
+-4.54248	120.31730	51	Car and motorbike	Bengkel Andry	Jl. Rambutan
+-4.54248	120.34140	51	Other places	Mapala Mattola Palallo STIP YAPI Bone	Jl. Laks. Yos Sudarso
+-4.54251	120.31310	0	Hotel	Helios Hotel Bone	Jl. Langsat No.88
+-4.54252	120.31942	4	Mosque	Masjid Nur Al-Wahid	jalan Wahid
+-4.54252	120.31985	18	Shop	Pondok Hp Murah	Jalan Durian 12
+-4.54253	120.31494	66	Other places	Info Promo Daihatsu Bosowasi	Jln langsat, Kel. Jeppee, Kec. Tanete Riattang Bar., Kabupat
+-4.54253	120.34391	27	Other places	Polres Bone	Jln. Yos sudarso
+-4.54261	120.32877	14	Restaurant	Sao jus	Jalan Jenderal Sudirman
+-4.54264	120.32867	16	Restaurant	Cobek Sari	Jalan Sultan Hasanuddin Masumpu Tanete Riattang
+-4.54265	120.30953	19	School	Hm-Ps Pba Iain Bone	Fakultas Tarbiyah IAIN Bone, Jalan Hos Cokroaminoto
+-4.54265	120.30953	28	Other places	Kantor FIF GROUP BONE	jl.hos Cokroaminoto, macanang Tanete Riattang
+-4.54266	120.34455	6	Government office	kejaksaannegeribone	Bone
+-4.54268	120.30959	50	Beauty and barber	Ketenk Salon	Jl. M.t. Haryono
+-4.54269	120.34282	47	Other places	Istana Bermain Dora	Jl. Yos Sudarso
+-4.54270	120.32323	32	School	Sd Inpres 12/79	Jl. Besse Kajuara
+-4.54271	120.31947	31	Cafe	Warkop 24	Jl. Durian No.24
+-4.54273	120.31028	8	Sport	Bolaku Outdoor Equipment	Jalan Hos Cokroaminoto Comp CKC Baru (Belakang Gedung Lestar
+-4.54278	120.34079	20	Government office	Dinas Bina Marga, Cipta Karya & Tata Ruang	Jl. Yos Sudarso
+-4.54280	120.32169	6	School	PKS Sman 1 Watampone	Jalan Ternate No. 1 Watampone
+-4.54281	120.34335	9	Sport	EAF Futsal	Tipojong East Tanete Riattang
+-4.54282	120.30964	37	Minimarket	Usaha Buah Hati	Bar
+-4.54282	120.32848	14	Restaurant	RM. Cobek Sari	Jend. Sudirman No.28
+-4.54282	120.34425	4	Government office	Dinas Perdagangan	Yos sudarso
+-4.54285	120.30941	2	School	SMAN 13 Bone	Jl. Hos Cokroaminoto
+-4.54285	120.32321	38	Restaurant	Nasi Goreng Sehati	Jl. Besse Kajuara
+-4.54286	120.32538	15	Restaurant	Watampone Green Epicentrum	Watampone
+-4.54287	120.32346	35	Restaurant	Yasaka Andalas Bone	Jl. Andalas No.51-53
+-4.54288	120.31941	36	Car and motorbike	Durian Car Wash	Jl. Durian No.11
+-4.54288	120.34081	6	Government office	Bidang Penataan Ruang Dinas PU-PTR	Jl. Yos Sudarso
+-4.54292	120.32309	38	Shop	Andank Cell	Jl. Besse Kajuara No.59
+-4.54299	120.34056	17	Government office	Dinas Pariwisata Kab. Bone	Jl. Yos Sudarso
+-4.54300	120.34061	16	Government office	Kantor Disbudpar Kab.bone	Jl.Yos Sudarso
+-4.54306	120.31761	8	Shop	Rambutan Cell	Bar.,, Jl. Rambutan No.24
+-4.54306	120.32167	23	Cafe	Azzahra Cafe	Jl. Mangga
+-4.54306	120.32194	39	Shop	Lokasi perencanaan pasar malam	Jalan KH Agus Salim
+-4.54306	120.32304	60	Other places	Kwartir Cabang Gerakan Pramuka Kabupaten Bone	JL. Bessekajuara
+-4.54306	120.34049	3	Government office	Kantor Pemadam Kebakaran Kabupaten Bone	Jalan MH Thamrin, Manurungnge, Tanete Riattang
+-4.54307	120.34132	12	School	Sekolah Tinggi Ilmu Pertanian Yapi Bone	Jl. Yos Sudarso 1 No. 3 Watampone
+-4.54308	120.34029	12	Government office	Balitbangda Kab. Bone	Jln Yos Sudarso, Kab. Bone
+-4.54316	120.31849	3	Hospital	Klinik Asri	Bar
+-4.54320	120.31523	32	School	TK Aisyiyah Bone	Jl. Pisang Baru
+-4.54322	120.32175	36	Shop	Yoyo Bordir	Jl. Mangga
+-4.54323	120.34736	50	Car and motorbike	Dealer Resmi Mobil Honda Sulsel	Jalan Yos Sudarso 43
+-4.54325	120.32599	27	Place of worship	Empat lima forever	jl seram
+-4.54334	120.31853	49	Other places	Pondok Hp Bone	Jalan Durian 12
+-4.54336	120.32182	30	Car and motorbike	Mitra Gtwash Jetwash Autocare Bone	Jl. Mangga No.1
+-4.54338	120.32369	2	Government office	Dinas Sosial Kab. Bone	Jalan Andalas 49
+-4.54340	120.34450	51	Other places	Dinas Kehutanan Dan Perkebunan Kabupaten Bone	Jalan Laks. Yos Sudarso
+-4.54341	120.31802	13	Car and motorbike	Ismail mitsubishi bosowa	Jl. Ahmad yani ( samping kantor pajak pratama bone )
+-4.54344	120.32886	24	Travel	bunir_coffee	Jl.Jend.Sudirman
+-4.54344	120.32886	52	Other places	rsbarbershop_21219	Jl. Jendral Sudirman
+-4.54346	120.32883	47	Other places	Sekretariat V-One Bone	Jl. Jenderal Sudirman
+-4.54350	120.32418	23	Mosque	Masjid Hikmah	Bone
+-4.54350	120.34445	30	School	SMP Negeri 3 Watampone	Jl. Yos Sudarso No.40
+-4.54351	120.32364	36	Other places	Sekretariat TAGANA Kab. Bone	Jl. Andalas
+-4.54358	120.31850	3	Clinic	Optik B Riski Bone	Jl. Jend. Sukawati No.16
+-4.54360	120.34746	13	Shop	TOKO WARA	Jalan Yos Sudarso (Samping Kiri Pengadilam Agama)
+-4.54362	120.32404	23	Restaurant	Mas Rojer	Jl. Andalas
+-4.54362	120.32404	26	School	SD Negeri 23 Jeppee	Jl. Andalas No.45
+-4.54362	120.34643	25	Government office	Dinas Psda Kab. Bone	Jalan Yos Sudarso
+-4.54362	120.34717	2	Government office	Pengadilan Agama Watampone	Jl. Yos Sudarso No.49A
+-4.54364	120.32203	-20	Gas station	Pertamina	Jl. KH.Agus Salim
+-4.54368	120.34671	28	Clinic	drg. Iis Siti Aisyah	Jl. Yos Sudarso No.62
+-4.54373	120.32907	41	Other places	Perc. Duta Sarana Media	Jalan Jenderal Sudirman 1
+-4.54374	120.32200	4	Hospital	Rumah Sakit Dr.M.Yasin	Jln.jend.sudirman
+-4.54376	120.32964	14	Cafe	Ta ' Sugi Cafe	Jl. Jend. Sudirman
+-4.54377	120.31844	43	School	Prima Education Centre Bone	Jalan Sukawati 18
+-4.54377	120.32706	35	Cafe	Cafe 279 Persibo	Jl. Kalimantan No.51
+-4.54380	120.32130	17	Hotel	Jln Mangga	Bone
+-4.54380	120.34821	11	Cafe	Alfin Cafe	Tibojong
+-4.54382	120.32583	4	Shop	Aisyah Bookhouse	Jl. Andalas No.14 B
+-4.54383	120.32524	10	Restaurant	Berkah Food & Drink	Jl. Andalas No.32
+-4.54383	120.34842	18	Cafe	Cafe Nongky	Jl. Yos Sodarso
+-4.54385	120.32221	19	Bank	Bank Danamon	Jl. KH.Agus Salim
+-4.54385	120.32430	17	Shop	Ridho Fashion	Jalan Andalas 35
+-4.54385	120.34872	26	Government office	UPT PSDA Wilayah Palakka	Jl. Sungai Pareman
+-4.54386	120.32938	34	Restaurant	Omo Foodpedia	Jl. Jenderal Sudirman
+-4.54386	120.38439	24	Government office	Kantor Lurah Lonrae	Bone
+-4.54389	120.32595	28	Beauty and barber	Pluto Barbershop	Jl. Andalas
+-4.54390	120.32520	17	Restaurant	Warung Berkah Ayam Geprek	Bone
+-4.54395	120.32594	23	School	SDN 10 Manurunge	JL.Andalas
+-4.54396	120.32909	68	Other places	Titip Gadai Kota Bone	Bone Jalan Jendral Sudirman
+-4.54399	120.32955	36	School	Pendidikan Guru Sekolah Dasar	Jl. Sultan Hasanuddin No.8
+-4.54400	120.30442	4	Government office	Kantor Pertanahan Kabupaten Bone	Jalan Stadion
+-4.54404	120.32642	14	Bank	BCA KCP Watampone l Whatshapp 0817168934	Jl. Jend. Ahmad Yani
+-4.54408	120.31699	37	Other places	Rumah Tahfidz Babul Jannah	Jl. Salak
+-4.54409	120.31700	4	School	SMK Kesehatan YAPI Bone	Jl. Salak
+-4.54409	120.32167	36	Shop	Aneka Sandal	Bone
+-4.54409	120.32170	39	Shop	Toko Mega Sepatu	Jl. KH.Agus Salim
+-4.54412	120.34936	1	Car and motorbike	Honda Bone Indah	Jl. Yos Sudarso No.85
+-4.54414	120.32919	35	Restaurant	Warung Makan Lesehan Surabaya Nasi Uduk	Jl. Sultan Hasanuddin No.8
+-4.54416	120.31852	36	Car and motorbike	Aza Auto Otomotif	depan alfamidi, Jl. Jend. Sukawati No.41
+-4.54418	120.32206	27	Sport	Toko Mujur	Jl. KS. Tubun No.1
+-4.54418	120.32919	38	Restaurant	Bakso Bakar Mas Ron	Jl. Jend Sudirman Samping sungai, dekat RS M yasin
+-4.54419	120.32156	32	Shop	Tb. Varia Makmur	Bone
+-4.54420	120.31070	36	Other places	Kantor Bpjs Watampone Sulsel	Jl. Hos Cokroaminoto
+-4.54420	120.32738	18	Sport	Lapangan Persibo Bone	Andalas - Latenri Tatta
+-4.54421	120.32329	14	Hotel	Wisma Tirta Kencana	Jl. Kajaolalido
+-4.54421	120.32711	4	Restaurant	Watampone Green Epicentrum	Watampone
+-4.54424	120.32189	1	Sport	Sama Indah Bikeshop	Jl. KH.Agus Salim
+-4.54424	120.32191	59	Other places	Toko Emas Sulolipu	Bone
+-4.54424	120.32300	17	Restaurant	Mie Daging	Jl.Lapatau
+-4.54426	120.32887	5	Cafe	Kedai Morsy	Jl. Andalas (Samping Hotel Wisata)
+-4.54427	120.32738	27	Cafe	Warkop Deng Ancu	Jl. Andalas No.7
+-4.54433	120.32054	40	Restaurant	Jalangkote88	Bar
+-4.54436	120.31814	28	Other places	Kontur Study for Adventure Kab. Bone	Jalan Sukawati 10
+-4.54436	120.31814	38	Other places	Sekretariat KONTUR Study for Adventure	Jln. Sukawati, Lr. 10
+-4.54436	120.32507	27	School	SD Inpres 3/77 Manurunge	Jl. Andalas
+-4.54436	120.32788	3	Cafe	Warkop Bang IFUL	Jl. Andalas
+-4.54440	120.32095	10	Shop	Bone Trade Center	Jl. KH.Agus Salim
+-4.54441	120.30379	15	Government office	BPBD Kab.bone	Komp. Stadion Lapatau
+-4.54441	120.32123	8	Shop	Istana Tas	Jl. KH.Agus Salim
+-4.54442	120.32923	57	Car and motorbike	Hidayat Ban	Jl. Jenderal Sudirman
+-4.54444	120.31878	14	Shop	Circle Store	Jalan Sukawati 27
+-4.54447	120.32816	16	Mosque	Masjid Al Faatihah	Jalan Andalas
+-4.54448	120.31093	7	Cafe	GreenCaf	Jl Hos Cokroaminoto
+-4.54449	120.31083	46	School	Hypnopreneur Indonesia	Depan SMA PGRI, Jl. Hos Cokroaminoto
+-4.54449	120.32151	21	Shop	Bata	Komplek Pasar Sentral, Jl. KH.Agus Salim No.12-14
+-4.54450	120.31564	3	Bank	Bank Suar Data	Jl. Salak No.12
+-4.54453	120.32081	4	Shop	Mall BTC Watampone	Pelataran mall btc bone, Watampone
+-4.54454	120.32909	7	Cafe	warkop gema bone	Jl. Sultan Hasanuddin No.5
+-4.54455	120.31518	1	School	Cliff English Academy	Jl. Salak
+-4.54455	120.32124	11	Bank	Bank Muamalat	Jl. Ahmad yani
+-4.54456	120.31919	7	Car and motorbike	United E Motor Bone Kalla Kars	Jl. Jend. Sukawati
+-4.54456	120.32127	74	ATM	ATM Bank Sulselbar BTC	Jalan Husain Jeddawi
+-4.54457	120.32110	23	Restaurant	Aston Bakery	BTC
+-4.54460	120.31570	4	Bank	Bank Pataru Laba Cab Bone	Jl. Salak No.12
+-4.54460	120.32079	29	Other places	45cell.bone	jl. kh. agussalim /Mall BTC bone
+-4.54461	120.32130	17	Bank	Bank Bni Bone Trade Centre	Jl. KH.Agus Salim
+-4.54462	120.31902	35	Shop	Exsmartphone	SAMPING TOYOTA, Jl. Jend. Sukawati
+-4.54463	120.31532	5	Place of worship	Vihara Dharma Palakka	Jl. Salak No.8
+-4.54464	120.34804	30	Other places	UD. Tower Meubel Interior	Jl. A. Massakkirang, Lappo Batue, Kel. Tibojong
+-4.54466	120.32813	16	Sport	Goa Cempalagi Bone	Bone
+-4.54466	120.38396	19	Mosque	Mesjid Annurain	Jl. KH. Syamsuddin
+-4.54467	120.32693	11	Hotel	Wisma Rennutta	Jalan Latenri Tatta No.37
+-4.54468	120.32915	39	Car and motorbike	RPM Garace	Jl. Jend. Sudirman No
+-4.54469	120.31924	3	Car and motorbike	Wuling Kumala Bone	Jl. Jend. Sukawati No.2
+-4.54469	120.31924	8	Car and motorbike	Mega Motor	Jl. Jend. Sukawati
+-4.54474	120.31104	19	School	TK PGRI Watampone	Jl. Hos Cokroaminoto
+-4.54474	120.31115	20	Mosque	Masjid Bayturahman	Jl. Hos Cokroaminoto
+-4.54481	120.32268	22	Shop	Toko Pelita Furniture	Aiptu, Jl. KS. Tubun
+-4.54483	120.32936	15	Car and motorbike	Rpm Auto Garage	Jl. Jenderal Sudirman
+-4.54485	120.31937	15	Car and motorbike	Sinar Variasi	Jl. Jend. Sukawati No.38A
+-4.54487	120.31470	45	Other places	Aira 22 Oto	Jalan Salak 21
+-4.54490	120.30156	35	Restaurant	Dapoer Joglo Catering	Jalan Btn Bumi Palakka Residence
+-4.54491	120.31116	37	Hotel	Rumah Kos Cokroaminoto	Jl. Hos Cokroaminoto
+-4.54492	120.31123	45	Car and motorbike	Dolphin Wash	Jl. Hos Cokroaminoto
+-4.54496	120.32710	8	Restaurant	Coto Makassar	Jl. Latenritatta
+-4.54497	120.31934	10	Car and motorbike	Mitsubishi Bosowa Bone	Jalan Jenderal Ahmad Yani 11
+-4.54498	120.32256	9	Shop	Toko Morsy	Komplek Pasar Sentral, Jl. KS. Tubun
+-4.54501	120.31077	41	Other places	5Am Hypnotherapy	JL.H.O.S.Cokroaminoto (Depan SMA PGRI)
+-4.54501	120.31130	34	Car and motorbike	PT. Armada Finance BONE	Jl. Hos Cokroaminoto
+-4.54501	120.32098	38	Beauty and barber	Salon Irwan Jaya	Jl. KH.Agus Salim No.22
+-4.54503	120.31135	33	Other places	JACCS MPM Finance Indonesia	Jl. Hos Cokroaminoto
+-4.54503	120.38379	13	School	MTs. Annurain Lonrae	Jl. KH. Syamsuddin
+-4.54505	120.31956	6	Cafe	A and Z Cafe	Jl. Sukawati, No. 11 (Depan Dealer TOYOTA H. Kalla)
+-4.54505	120.31973	17	Shop	ARP GADGET	Depan Dealer Kalla Toyota, Jl. Jend. Sukawati No.11
+-4.54509	120.38154	12	Cafe	Alpin Resto & Cafe	Jalan Pisang 1
+-4.54511	120.32092	39	Beauty and barber	salon anita	Jl. KH.Agus Salim
+-4.54513	120.31937	5	Car and motorbike	Info Toyota Bone	Jalan Sukawati 36
+-4.54514	120.31940	0	Car and motorbike	Kalla Toyota Bone	Jl. Jend. Sukawati No.36
+-4.54514	120.31940	10	Car and motorbike	Andi Tenri Toyota Bone	Jalan Sukawati 36
+-4.54515	120.31944	72	Car and motorbike	nirwana info toyota	Jalan Sukawati 36
+-4.54515	120.32689	11	Shop	Toko Cahaya Bangunan	Jl. Latenritatta
+-4.54517	120.32082	22	Bank	Bank BRI KCP Bone Trade Center	Jl. KH.Agus Salim
+-4.54519	120.31953	13	Bank	Danamon Cab Bone	Jl. KH Agus Salim
+-4.54521	120.31932	2	Car and motorbike	Toyota bone	Jalan Sukawati 36
+-4.54521	120.31932	36	Car and motorbike	Vera Toyota	Jalan Sukawati 36
+-4.54523	120.38334	-2	Indomaret	Indomart Yos Sudarso	Jalan Yos Sudarso, Watampone
+-4.54525	120.31151	39	Restaurant	Waroeng Pink 80	Bone
+-4.54526	120.32022	5	Government office	KPPN Watampone	Jalan KH Agus Salim 7
+-4.54529	120.31933	28	Car and motorbike	Tk. Aneka Baru	Jl. Kh. Agus salim
+-4.54530	120.30455	42	Other places	Kolam Renang Wae Manurunge	Bar
+-4.54532	120.32589	4	Shop	Toko New Bone Textil	Jl. Lapatau
+-4.54533	120.32291	41	Shop	Penjual Ikan pinggir sungai	Jalan Ade Irma
+-4.54541	120.31979	24	Restaurant	Rumah Makan Putri	Jl. Jend. Sukawati
+-4.54541	120.32690	44	Restaurant	Seblak Ngamook Prasmanan	samping bola soba lama, Jl. Latenritatta
+-4.54543	120.31428	26	Mosque	Masjid Al Qadar	Jalan Salak
+-4.54548	120.32394	24	School	TK Kartika Jaya	Bone
+-4.54550	120.34766	17	School	SD Inpres 05/81 Tibojong	Jl. Yos Sudarso
+-4.54551	120.32036	19	Shop	Toko Emas Agung Jaya	Macege West Tanete Riattang
+-4.54551	120.32055	8	Cafe	Megazone Cafe	Jl. Husain Jeddawi
+-4.54553	120.31156	14	Shop	Kharisma Walet	Jalan Hos Cokroaminoto
+-4.54554	120.31977	39	Shop	Toko kesya	Bone
+-4.54554	120.32363	26	Restaurant	Warung Pangkep H.MAJID	Jl. Lapatau Dalam
+-4.54555	120.32107	17	Government office	Mesjid Kompleks Pasar Sentral	Bone
+-4.54557	120.32359	31	Restaurant	Pempek Palembang Ny. Rusli	Jl. Lapatau
+-4.54560	120.32961	37	Other places	Pt suracojaya abadimotor bone	Jalan Jenderal Sudirman 15
+-4.54561	120.32275	26	Pharmacy	Apotek Ghony Farma	Jl, letjen Suprapto
+-4.54563	120.31996	4	Cafe	Dubai Coffee and More	DUBAI COFFEE AND MORE
+-4.54563	120.32027	38	Shop	Toko La mode Sandal	Jalan KH Agus Salim
+-4.54565	120.32065	13	Shop	Toko Rianti 2	Jl.Kf Tendean
+-4.54568	120.31695	59	Other places	Mrcl Apparel	Bone
+-4.54568	120.32001	25	Shop	Emas Jaya	Jalan Sukawati
+-4.54569	120.30372	27	Sport	Stadion lapatau bone	Gor
+-4.54571	120.32430	45	Other places	Kodim 1407 Bone	Bone
+-4.54574	120.32946	29	Hotel	Wisma Cempaka	Jl. Jenderal Sudirman No.6
+-4.54575	120.37432	36	Other places	SLB Negeri 1 Bone Prov.sul.sel	Bone
+-4.54577	120.32257	8	Shop	Ananda Collection	Jl Letjen Suprapto
+-4.54579	120.30396	22	Sport	Gor Matanna Tikka	Kompleks Stadion Lapatau
+-4.54582	120.31619	45	Other places	Rumah Sehat Ismul Haq	Jalan Pepaya 18
+-4.54582	120.32066	62	Other places	47 FARM	Jalan Lapawawoi
+-4.54583	120.32017	22	Cafe	𝐂𝐑𝐈𝐌𝐒𝐎𝐍. 𝐁𝐑𝐄𝐖	Jl. Sukawati No. 188
+-4.54583	120.32017	23	Car and motorbike	Hera Toyota Bone	Jl. Sukawati
+-4.54583	120.32017	4	Shop	Toko.H.USMAN 03	jalan sukawati
+-4.54584	120.32010	8	Shop	D'Galaxy Fashion	Jl. Jend. Sukawati
+-4.54584	120.32048	51	Beauty and barber	Vhy_Salon	Jln. Lapawawoi
+-4.54585	120.32024	52	Other places	SMS Finance Cab. Bone	Jln MT Haryono
+-4.54586	120.32059	52	Other places	Laboratorium Klinik Prodia	Jalan Sukawati
+-4.54588	120.32021	11	Restaurant	Warung Maju Lancar	Jl. Jend. Sukawati
+-4.54588	120.32034	10	Shop	Toko New Pelita Elektronik Bone	Jl. Jend. Sukawati No.51-52
+-4.54589	120.31981	17	Shop	Toko Emas H.Ambo	Jl. Husain Jeddawi
+-4.54593	120.32967	27	Shop	Surya Indah Computer	Jalan Sambaloge Baru, Watampone
+-4.54594	120.32001	29	Travel	Gerai Cokelat Klasik “Bone”	Jalan Agussalim
+-4.54594	120.35766	21	Shop	Depo Kutus Kutus Cellu	Jl. Yos Sudarso
+-4.54595	120.31621	44	Other places	Rumah Sehat Ismul Haq	Jl. Pepaya No.19
+-4.54596	120.32899	65	Other places	Es Kelapa Muda	Jalan Sukawati
+-4.54598	120.32693	11	Government office	Dinas Kebudayaan Kabupaten Bone	Kompleks Saoraja Petta Ponggawae ( Bola Soba, Jl. Latenritat
+-4.54599	120.31651	68	Other places	Bengkel Las 3 Putra Bone	Jl. Pepaya
+-4.54599	120.32233	1	Pharmacy	Apotek Wahyu Farma	Jl Letjen Suprapto
+-4.54601	120.32580	15	Mosque	Mesjid Al-Mukarrabin	Bone
+-4.54602	120.32673	15	Government office	Dinas Kebudayaan Kab. Bone	Jln Latenritatta No. 1
+-4.54606	120.35882	36	Government office	Kantor Lurah Cellu	Bone
+-4.54607	120.31207	26	Shop	Istana Ternak	Jalan Hoscokroaminoto
+-4.54608	120.31716	72	Other places	Cempaka Asri PT Radio	Jalan Pepaya 27
+-4.54612	120.33708	16	Hotel	Wisma Nusa Indah	Jalan Lanto Dg Pasewang
+-4.54613	120.32865	16	Cafe	Warkop Dottoro Bone	Jalan Sukawati Macege Tanete Riattang Bar
+-4.54614	120.32882	25	Cafe	Foresthree Coffee Bone	Jl. Jend. Sukawati
+-4.54618	120.32055	17	Shop	Toko Semeru Kab.Bone	Bone
+-4.54618	120.32935	24	School	Kampus Pascasarjana UNM Bone	Jl. Jend. Sukawati
+-4.54619	120.32066	3	Shop	Toko Hongkong	Jl. Jend. Sukawati No.30/31
+-4.54622	120.32115	43	Shop	Arfan	Bone
+-4.54623	120.31211	52	Other places	Panrita Cellular	Bone
+-4.54623	120.32252	37	Sport	Toko Marwah	Bone
+-4.54626	120.32735	18	Restaurant	Jalangkote Ratulangi	Manurunge Tanete Riattang
+-4.54627	120.31339	41	Other places	Oxygen Laundry	Jl. Langsat Watampone, Kelurahan Macanang, Kecamatan Tanete
+-4.54627	120.32526	42	Other places	Puskesmas Tana Batue	Bone
+-4.54628	120.32052	27	Shop	Aneka Logam	Jl. Jend. Sukawati
+-4.54630	120.31632	8	Shop	Appink Parfum	Jl. Pepaya
+-4.54630	120.32839	31	Cafe	KALULA	Jl. Jend. Sukawati
+-4.54631	120.32835	13	Minimarket	Kios Mufhli	Jl. Jend. Sukawati
+-4.54632	120.32211	22	Restaurant	Warung Pangkep Sop Saudara	Jl, letjen Suprapto
+-4.54633	120.32070	26	Shop	Toko Hidayat Elektronic	Jl. KH.Agus Salim No.24
+-4.54633	120.32794	6	Cafe	Kedai Rakyat Coffee Shop,Bone	Jalan Sukawati 8
+-4.54634	120.32771	48	Other places	Wuling Kumala Watampone	jln Petta Rani Makassar & Jln sukawati Watampone (Bone)
+-4.54634	120.32858	35	Shop	Andian cell	Jl. Jend. Sukawati
+-4.54636	120.32191	10	Shop	Toko Hj. Kaya	Jl. Letjen Suprapto
+-4.54637	120.32130	30	Shop	Toko Aneka Perhiasan	Jl. KF. Tendean
+-4.54639	120.33729	48	Other places	PRINT +	Jalan Lanto Dg Pasewang 26
+-4.54641	120.32185	34	Car and motorbike	Tk Jakarta Motor Bone	Jl. Letjen Suprapto
+-4.54642	120.36050	34	Other places	Lapas Watampone	Jl. Yos Sudarso
+-4.54643	120.32781	37	Car and motorbike	Laguna Car Wash	Jl. Jend. Sukawati
+-4.54644	120.31632	13	Government office	Kantor Kelurahan Macege	Bone
+-4.54647	120.32690	46	Other places	Bola Soba' Saoraja Petta Ponggawae	Jalan Latenri Tatta
+-4.54647	120.36079	27	Government office	Lembaga Pemasyarakatan Kelas IIA Watampone	Jl.Pelabuhan
+-4.54649	120.32539	29	Beauty and barber	Lhala salon	Jl. Laumasa No.20
+-4.54650	120.32094	39	Car and motorbike	Bengkel Damai Motor	Jl. Sukawati, Watampone
+-4.54651	120.31333	8	Restaurant	Rm. Mandiri Menyediakan	Jl. Salak
+-4.54651	120.32069	10	Shop	Toko Surya Plastik Bone	Jl. Jend. Sukawati
+-4.54652	120.30294	32	Other places	Stadion La Patau	Gor Macanang Watampone Macanang Tanete Riattang Bar
+-4.54652	120.32126	5	Shop	Toko 88 Celluler	Jl. KF. Tendean
+-4.54652	120.36342	25	Government office	BLK BONE	Jl Yos Sudarso Km 5 Cellu
+-4.54652	120.36342	37	Car and motorbike	Queen Jaya Motor	Jl. Yos Sudarso, Cellu, Kec. Tanete Riattang Tim., Kabupaten
+-4.54652	120.36342	51	Other places	Dinas Kehutanan Dan Perkebunan Kabupaten Bone	Jalan Laks. Yos Sudarso
+-4.54655	120.32095	24	Shop	Toko Kain Timbangan & Sutera	Jl. Jend. Sukawati
+-4.54655	120.32983	29	Restaurant	Warung Sari Laut	Jl. Jenderal Sudirman No.45
+-4.54657	120.30204	31	Government office	Dinas Pemuda dan Olahraga Bone	Bone
+-4.54657	120.32800	24	School	SD Inpres 6/75 Manurungnge	Jalan Sukawati
+-4.54659	120.30200	28	Government office	disnaker_bone	Jln. H. A. Mappanyukki
+-4.54659	120.30200	48	Shop	daster kekinian	BTN villa art regency
+-4.54661	120.32188	42	Other places	Bone Jlan Letjen Suprapto	Bone Jln. Letjen Suprapto
+-4.54663	120.31869	46	Car and motorbike	Terminal Motor	Jalan KH Agus Salim
+-4.54663	120.32276	6	Cafe	Es Teler Sulawesi	Jl. Ade Irma Nasution
+-4.54664	120.32709	14	Shop	Lindha Honda Bone Indah	Jalan Yos sudarso
+-4.54664	120.32710	19	Car and motorbike	Merpati JAYA MOTOR	JL.SUKAWATI NO.188
+-4.54666	120.31910	19	Car and motorbike	Suzuki Watampone	Jl. KH.Agus Salim No.38
+-4.54670	120.32105	19	Pharmacy	Apotik Rahmat Jaya	Jl. Jend. Sukawati No.9
+-4.54671	120.30277	18	Shop	Mitra Unggul	Jl. Welalange, Kel. Bulu Tempe, Kec. Tanete Riattang Barat
+-4.54672	120.36042	8	Shop	Dzoelhank cell	Jalan Yos sudarso
+-4.54673	120.32161	15	Shop	Surya Indah Toko	Jl letjend suprapto
+-4.54676	120.31879	9	Restaurant	Warung Ikan Bakar Annisa	Jalan H Agussalim
+-4.54679	120.37209	17	Government office	Btn Citra Permai	Bone
+-4.54682	120.30206	12	School	SDIT Rabbani Bone	Kabupaten Bone
+-4.54682	120.30206	28	Government office	Dinas Lingkungan Hidup Kab. Bone	Jl. A. Mappanyukki, Kelurahan Macanang, Kecamatan Tanete Ria
+-4.54682	120.36381	1	School	Universitas Andi Sudirman	JL. YOS SUDARSO CELLU
+-4.54685	120.30206	8	Government office	Kantor BNNK Bone	Unnamed Road, Macanang, Tanete Riattang Bar
+-4.54685	120.32124	40	Car and motorbike	Sentral Motor	Jl. Jend. Sukawati No.9
+-4.54686	120.32404	40	Shop	Top In Mode	Jalan Sukawati 10
+-4.54688	120.32716	40	Government office	Mess Korem 141/TP	Bone
+-4.54691	120.33033	25	School	MTs Ma'had Hadits Biru	Jalan Jenderal Sudirman 5
+-4.54696	120.36334	21	School	Akademi Keperawatan Lapatau Bone	Bone
+-4.54698	120.32115	2	Bank	Bank BRI UNIT Bone Kota	Jl. Jend. Sukawati
+-4.54699	120.38434	14	School	RA al-Amir Filjannah	Jalan Laks. Yos Sudarso
+-4.54700	120.31403	3	Mosque	Masjid Nurul Bahrah	Jl. Salak No.54
+-4.54700	120.32615	1	School	Man 1 Bone	Jl. Jend. Sukawati
+-4.54703	120.32114	42	Car and motorbike	Trisno Yamaha Bone	Bone Kota
+-4.54705	120.32455	28	Other places	LKP Prima Education Centre	Jl. Sukawati
+-4.54709	120.30923	63	Other places	KIA Flasher Group	Jl stadion lapatau
+-4.54711	120.32510	26	Shop	Eight Plus Distro	Jl. Letjen R. Suprapto
+-4.54711	120.37230	40	Other places	Lembaga Pemasyarakatan Kelas IIA Watampone Official	Jalan Laksamana Yos Sudarso 2
+-4.54712	120.32513	43	Restaurant	Kebab eightplus	Jl. Jend. Sukawati No.32
+-4.54712	120.37261	15	Pharmacy	Apotek Marowa Bajoe	Jl. Yos Sudarso Bajoe
+-4.54712	120.37261	47	Other places	Dinas Pemadam Kebakaran Dan Penyelamatan Kabupaten Bone	Jl. Yos Sudarso Kab. Bone - Sulsel
+-4.54712	120.37261	48	Car and motorbike	Agen mobil	jl. yos sudarso watampone
+-4.54712	120.37261	48	Car and motorbike	Promo Mobil Honda	Jalan Yos Sudarso, No 85 Kec. Tanete Riattang Timur
+-4.54712	120.37261	71	Car and motorbike	Honda bone indah	Jl yos sudarso
+-4.54713	120.38451	20	Restaurant	Lonrae	Jl. KH. Syamsuddin
+-4.54714	120.32568	31	Other places	Surya Indah Computer	Jalan Sukawati 73
+-4.54714	120.37134	15	Government office	BLK BONE	Jl. Yos Sudarso No.KM 5
+-4.54716	120.32137	28	Other places	Sukawati Bone	Jl. Jend. Sukawati
+-4.54718	120.31091	49	Other places	Ibrahim Kaligrafi Bone	Ibrahim Art (Modern Islamic Chaligraphy & Decoration )JL. St
+-4.54718	120.32737	16	Cafe	Analogi Coffee	Jl. A.Pangeran Pettarani No.2
+-4.54719	120.30769	61	Other places	Radio Eljaya 105.2 FM	Lorong 2 No.2
+-4.54719	120.32493	31	Restaurant	Warung Bakso Mas Supoyo	Jl. Jend. Sukawati
+-4.54720	120.31844	6	Sport	RPM Futsal	Jl. Husain Jeddawi No.50
+-4.54722	120.32616	62	Other places	PIK Remaja Wisata Hati MAN 1 BONE	Jln. Sukawati, watampone
+-4.54723	120.31272	28	Travel	PT Mahabbul Karim	Jl. Majang No.2
+-4.54725	120.32144	4	Shop	Toko Cahaya Metrocom	Jl. Jend. Sukawati No.16k
+-4.54725	120.37142	14	Government office	Uptd Llk Ukm Watampone	Tim
+-4.54727	120.38105	17	School	Baitul Quran Ababil	Jl. Yos Sudarso, Lonrae
+-4.54728	120.32515	9	Restaurant	JBS BONE	Depan Toko EightPlus, Jl. Jend. Sukawati
+-4.54730	120.30116	72	Other places	Andi Avif Honda bone	Kabupaten bone
+-4.54731	120.32473	17	Car and motorbike	Dealer Resmi Toyota Bone	Jalan Sukawati 36
+-4.54732	120.31259	17	Government office	Cokro Street	Bone
+-4.54732	120.32169	22	Shop	Toko Safari	Jl. Jend. Sukawati
+-4.54734	120.32467	56	Other places	Bone Dagang	Watampone
+-4.54734	120.32991	31	Pharmacy	Apotek Eira Farma	Jl. Jenderal Sudirman No.54
+-4.54734	120.33002	27	Car and motorbike	Narmada Motor Raih Mimpimu	Bone
+-4.54736	120.32427	8	Shop	Planet Parfum	Jl. Jend. Sukawati
+-4.54736	120.32468	54	Travel	Rental Travel Lapri Bone Kota Makassar dan lain-lain	JL SUKAWATI (SAMPING SWALAYAN SURYA INDAH)
+-4.54736	120.36948	15	Mosque	Masjid Amirul Ikhtiar	Bone
+-4.54737	120.32408	18	Car and motorbike	Yamaha Merpati Jaya Motor	Jl. Jend. Sukawati
+-4.54737	120.36361	13	School	Sekolah Tinggi Ilmu Hukum Pengayoman	Bone
+-4.54738	120.31301	61	Other places	Alfin Copration	Jl. Lapawawoi Karaeng Sigeri No.24
+-4.54740	120.36945	25	Restaurant	RM Latifah	Cellu
+-4.54741	120.31322	12	Car and motorbike	JBL Bone Cokro	Jalan HOS Cokroaminoto 34
+-4.54743	120.30400	6	Restaurant	Ratu Lingga Resto	Macanang West Tanete Riattang
+-4.54746	120.32369	4	Shop	SURYA INDAH Dept.store	LANTAI 2 JL.SUKAWATI BONE
+-4.54746	120.32369	4	Shop	Surya Indah ATK	Jl. Jend. Sukawati
+-4.54746	120.32441	47	Travel	Tour & Travel Irfan Jaya	Jl. Sukawati Samping Swalayan Surya Indah
+-4.54751	120.31803	43	Other places	Pt. Niagatama Intimulia Watampone	Bone
+-4.54753	120.31779	65	Other places	PT FMF or Kredit Plus Cabang Bone	Bone
+-4.54755	120.32445	20	Car and motorbike	Toyota Bone	Jalan Sukawati 36
+-4.54755	120.32445	65	Other places	Kumpulan Twibbon	Jalan Sukawati 36
+-4.54756	120.30088	4	Government office	Kantor DPRD Kabupaten Watampone	Bone
+-4.54757	120.32343	20	Shop	Toko Sejahtera Aluminium	Jl. Jend. Sukawati
+-4.54757	120.32388	23	Car and motorbike	Aneka Variasi	Jl. Jend. Sukawati
+-4.54757	120.37130	52	Other places	Percetakan Sebelas Imma Iwan	Kota Watampone
+-4.54758	120.31788	66	Other places	Duta Logam Bone	Jalan KH Agus Salim 55
+-4.54759	120.37517	51	Other places	Agung Jaya Pabrik Es	Jalan Pelabuhan Bajoe
+-4.54760	120.32491	33	Car and motorbike	Kalla Toyota Cab. Bone	Jalan Sukawati 36
+-4.54760	120.33002	36	Other places	Klinik Al-Fatih	Jl. Jenderal Sudirman
+-4.54761	120.32347	3	Shop	Surya Indah Swalayan	Jalan Sukawati Masumpu Tanete Riattang
+-4.54763	120.31322	60	Other places	Alfin Group	Jl. Lapawawoi Karaeng Sigeri No.24
+-4.54764	120.31340	47	Shop	Familya Store Bone	JL. Hoscokroaminoto
+-4.54764	120.31340	68	Car and motorbike	AbizarZaka	jalan hos cokro aminoto
+-4.54765	120.31280	27	Government office	Btn Tenriawaru	BTN Tenriawaru, Jl. Hos Cokroaminoto
+-4.54768	120.32173	28	Shop	Toko Mega Mas	Jl. Jend. Sukawati
+-4.54771	120.32262	45	Shop	Circle Store	Jl. Jend. Sukawati
+-4.54772	120.32352	16	Restaurant	Surya Indah Sukawati	Jl. Jend. Sukawati
+-4.54772	120.37392	40	Shop	Toko Alvhya Muslimah Style	Bone
+-4.54775	120.31788	40	Other places	Toko Mega Sepatu	Jalan KH Agus Salim 20
+-4.54776	120.31788	26	Shop	Toko Sinar Mas	Jalan KH Agus Salim 42
+-4.54776	120.32326	11	Cafe	Rumara Indonesia | Coffee Shop & Cafe Bone	Jl. Jend. Sukawati
+-4.54777	120.32271	15	Cafe	D'Simple 1	Jl. Jend. Sukawati
+-4.54778	120.32249	17	Shop	Paramount Shop Bone	Jl. Sukawati
+-4.54779	120.31208	37	Other places	Majang Madani Travel	Jalan Majang 29
+-4.54779	120.31208	46	Sport	Mitra Lion Parcel Majang Madani	Jalan Majang 29
+-4.54779	120.31435	2	School	Yayasan Tamoponreng	Jl. Hos Cokroaminoto
+-4.54779	120.32620	24	Mosque	Masjid Al-Markaz Al-Maarif	Jalan Jenderal Ahmad Yani
+-4.54780	120.31213	19	Cafe	Warkop 55 Food & Coffee	Jalan Majang 29
+-4.54780	120.37446	6	Government office	Kantor Kesehatan Pelabuhan Watampone	Tim
+-4.54780	120.37579	72	Other places	Info Perumahan Bone	Komp.Btn lonrae,kel lonrae,kec. Tanete Riattang Timur,Kab.Bo
+-4.54782	120.31790	28	Shop	#KARANGAN BUNGA BONE (Zulkifli Florist)	Jl. Husein Jeddawi
+-4.54787	120.32269	35	Shop	788 Kids	Jl. Jend. Sukawati
+-4.54791	120.32225	71	Other places	Foto Mitra	Jl. Jend. Sukawati
+-4.54791	120.32253	54	Car and motorbike	Hosana Motor	Bar
+-4.54791	120.32273	3	Shop	ARP centre	Jl. Jend. Sukawati
+-4.54797	120.37714	21	Cafe	Inbox Cafe	Jalan Yos Sudarso 3
+-4.54802	120.32227	70	Other places	Praktek Dokter Gigi	Bone
+-4.54802	120.37495	40	Government office	Pos SAR Bone	Jl. Yos Sudarso
+-4.54804	120.37814	46	Shop	Toko Kharisma	Jl. Yos Sudarso
+-4.54804	120.37834	9	Cafe	Ngopidibajoe	Jalan Yos Sudarso
+-4.54806	120.32400	7	Restaurant	Jaya Bessi Swalayan	Jalan sukawati
+-4.54807	120.37859	62	Other places	Pegadaian	Bone
+-4.54810	120.31812	18	Mosque	Masjid Nurul Jihad	Jalan husein Jeddawi
+-4.54812	120.37885	4	Alfamidi	Alfamidi	Jl. Yos Sudarso
+-4.54817	120.32204	39	Clinic	Hj Syamsiar Yunus M Kes	Jl. Husain Jeddawi No.2
+-4.54817	120.37941	25	Restaurant	Arabian Coffee	Jalan Laksamana Yos Sudarso 7
+-4.54818	120.32127	44	Restaurant	Anthy shop Bone	Jl Huseinjeddawi lr 1 samping misrajaya 4 masuk lorong
+-4.54818	120.32198	7	Shop	Pojok Cell	Jl. Husain Jeddawi No.18
+-4.54821	120.37830	13	Bank	Bank BRI Unit Apala Bajoe	Jl. Yos Sudarso
+-4.54825	120.31821	14	Car and motorbike	Irsan Motor	Jl Husain Jeddawi, Kelurahan Macege
+-4.54825	120.38017	6	Government office	Kantor Camat Tanete Riattang Timur	Tim
+-4.54830	120.32219	12	Shop	Bata	JL. KH. AGUS SALIM NO. 12-14 PS. SENTRAL WATAMPONE JL.KH.AGU
+-4.54830	120.33024	23	Hotel	BTN Be One Residence KPR	Jl.Kyai Abd. Hamid Kab. Bone
+-4.54834	120.31960	23	Cafe	Master Stokis Kopi Dynamic & Susu Dyco	Bone
+-4.54837	120.32184	68	Other places	Familya laundry husjed	Jl. Husain Jeddawi
+-4.54840	120.32840	14	Mosque	Masjid Nurul Yaqin	Jln. Andi Pangeran Petta Rani (BTN Dea Permai)
+-4.54840	120.37880	32	Other places	Puskesmas Bajoe	Jalan Yos Sudarso 43
+-4.54845	120.38043	34	Pharmacy	Apotik Bahagia	Jl. Yos Sudarso
+-4.54846	120.32159	5	Shop	Misra Jaya 3	Jalan Husain Jeddawi 11
+-4.54846	120.38077	39	Other places	Cv.bina Diesel	Jln.yos sudarso
+-4.54848	120.32142	7	Shop	HOME cell bone	Lrg. 1
+-4.54850	120.38328	33	Other places	Familya laundry bajoe	Jl. Yos Sudarso
+-4.54851	120.32151	4	Shop	Ungu Cellular Service Handphone Bone	Jalan Husain Jeddawi 19b
+-4.54851	120.32170	25	Shop	Sinar Plastik	Jl. Husain Jeddawi
+-4.54857	120.38117	5	Cafe	Bacan Cafe	bajoe watampone Bajoe Tanete Riattang Tim
+-4.54859	120.37817	15	Government office	Btn Griya Permai Bajoe	di belakang BRI
+-4.54862	120.31924	7	Shop	Muslihah Hijab House	Jl. Husain Jeddawi
+-4.54865	120.37788	42	Other places	Praktek dr. Bidasari Azikin	Jl.Yos Sudarso Bajoe, Belakang Bank BRI Cabang
+-4.54867	120.38309	9	Restaurant	Surya Indah Swalayan Bajoe	8f950520c555584
+-4.54868	120.32336	33	Other places	Harvest Grafika	Jl. Laummasa
+-4.54878	120.38227	43	Other places	Di Tk Nurul Huda Bajoe	Bone
+-4.54880	120.31857	1	Restaurant	Rumah Makan Kaluku Resto	Jl. Husain Jeddawi No.44
+-4.54883	120.37951	13	School	SMP Negeri 7 Watampone	Jl. Yos Sudarso
+-4.54883	120.38397	39	Other places	Jalloe Bajoe	Jl. Yos Sudarso
+-4.54884	120.38396	50	Sport	ASDP Indonesia Ferry PT Persero	Jalan Pelabuhan 14
+-4.54886	120.32112	5	Shop	11 Cell Bone	Jl. Husain Jeddawi No.27
+-4.54886	120.38255	24	Mosque	Masjid Nurul Huda Bajoe	Tim
+-4.54887	120.32445	18	Hotel	Jl.Bataritoja	Bone
+-4.54888	120.31879	10	Restaurant	Rumah Canai Husjed	Jl. Husain Jeddawi
+-4.54889	120.32108	31	Cafe	Kaka Ade Cafe	Jl. Husain Jeddawi No.27
+-4.54889	120.38340	48	Restaurant	Aunty Kitchen Bajoe	Jl. KH. Syamsuddin
+-4.54897	120.32115	16	Mosque	Mesjid Miftahul Imam	Jl. Husain Jeddawi
+-4.54900	120.38410	11	Government office	Kantor Lurah Bajoe	Gulf of Boni
+-4.54901	120.38361	40	Other places	Prapatan Bajoe	Jalan bajoe
+-4.54902	120.32289	6	Church	Petra Worship Bone	Jl. Samballoge Baru
+-4.54903	120.38416	7	Government office	KPPBC Tipe Pratama	Jl. Yos Sudarso
+-4.54904	120.32100	17	Shop	Bone Dagang	Jalan KH Dewantoro 24
+-4.54904	120.32100	72	Travel	Jariyah Umrah	Bone
+-4.54909	120.31452	30	Other places	Familya laundry	Jl. Hos Cokroaminoto
+-4.54913	120.31295	20	Shop	CK Bandana	BOLAKU OUTDOOR EQUIPMENT, Jl HOS Cokroaminoto (Komp CKC Baru
+-4.54913	120.32081	26	Other places	Ajija Laundry	Jl. Husain Jeddawi No.33
+-4.54914	120.32471	13	Government office	Kantor Kelurahan Masumpu	Jl. Bataritoja No.19
+-4.54915	120.32303	53	Car and motorbike	Bengkel Resmi SUZUKI Mobil4844	Jalan A. Sambaloge Baru
+-4.54925	120.38359	33	Pharmacy	Apotek Yana Farma	Tim
+-4.54932	120.33617	6	Restaurant	Jambul Ladewa	Watampone, Tanete Riattang
+-4.54934	120.31091	7	Restaurant	Mie level pedas majang	Jl. Majang
+-4.54934	120.33108	6	Hospital	RS. Dr. M. Yasin Bone	Jl. Jend. Soedirman
+-4.54935	120.31583	63	Other places	PromoDaihatsusulsel	Jalan Langsat 50a
+-4.54935	120.32072	2	Shop	M2M Aksesoris Husjed	Jl. Husain Jeddawi No.13
+-4.54935	120.32588	14	Church	GPdI Eben-Haezer	Husein jeddawi
+-4.54935	120.37967	40	Cafe	Bajoe	Bone
+-4.54937	120.30120	42	Other places	Perumahan Rezky Graha 2	Jalan Reformasi
+-4.54938	120.33031	38	Restaurant	SariLaut Surajaya	Jl. Jenderal Sudirman No.76
+-4.54939	120.32310	60	Other places	SMPN 4 watampone	Bone
+-4.54940	120.32065	1	Shop	Lintas Cellular	Jalan Husain Jeddawi 23
+-4.54940	120.37839	31	Other places	Smks Baruna Jaya Watampone	JL. YOS SUDARSO
+-4.54942	120.32074	8	Park	UD.Nabila	Jalan Husain Jeddawi 15
+-4.54942	120.33095	9	Hotel	Hotel Wisata	Jalan Jend.Sudirman 14
+-4.54943	120.33170	21	Hospital	Jl.biru Rumah Sakit Tentara	desa Barebbo kec.barebbo
+-4.54944	120.33037	68	Other places	Glow Bone Page	Bone
+-4.54951	120.31650	15	Car and motorbike	Dealer Resmi Mobil Suzuki Bone	92732, Bone, Indonesia
+-4.54951	120.32037	46	Pharmacy	Apotek Mizqa Medika Nutrition	Jl. Husain Jeddawi
+-4.54960	120.32043	39	Shop	Istana Mainan	Jl. Husain Jeddawi
+-4.54961	120.38047	4	School	Mas Amir Al-Jannah	JLN. KESEHATAN
+-4.54967	120.31548	49	Other places	Ibrahim Kaligrafi Bone	Ibrahim Art (Modern Islamic Chaligraphy & Decoration )JL. St
+-4.54972	120.32031	-20	Alfamart	Alfamart	Jl. Husain Jeddawi Ruko 12 Rt
+-4.54978	120.32008	17	Church	GPdI Eben Haezer Watampone	Jl. Husain Jeddawi No.21
+-4.54980	120.31963	57	Other places	Sukses Mulya Sejahtera AC	Jl. Husein Jeddawi
+-4.54983	120.38101	28	Restaurant	Aira Kitchen	bajoe. jl. kesehatan
+-4.54984	120.38096	1	School	SDIT Al-Amir Fil Jannah	Jl. Pendidikan (Kompleks Pasar Baru Bajoe)
+-4.55003	120.33052	7	Pharmacy	Apotik Soedirman	Masumpu Tanete Riattang
+-4.55004	120.33073	3	Cafe	M Kopi Time Watampone	Jl. Jenderal Sudirman
+-4.55027	120.31550	22	Mosque	Masjid Miftahul Khaer	Jl. Lapawawoi Karaeng Sigeri
+-4.55028	120.38616	12	Restaurant	Tanggul Bajoe	jln tanggul
+-4.55030	120.38307	37	Other places	Klinik Tata Medika	Jalan Veteran 16a
+-4.55034	120.31205	49	Other places	PT Cipta Niaga Semesta	Bar
+-4.55039	120.32278	51	Other places	CV. Albar Pratama	Bone
+-4.55045	120.38647	13	Restaurant	RM Teluk Bone	Jalan Tanggul Bajoe
+-4.55050	120.33058	20	Cafe	Losari Cafe & Bakery	Jl. Jenderal Sudirman
+-4.55053	120.31569	53	Beauty and barber	Vhy_Salon	Jln. Lapawawoi
+-4.55053	120.31569	62	Other places	47 FARM	Jalan Lapawawoi
+-4.55065	120.31348	52	Other places	Mesjid an Naimah	Bone
+-4.55066	120.32180	55	Other places	Atujuh Hijab	Jl. Sambaloge Baru
+-4.55066	120.32194	29	Shop	AnbarShop	Jalan A Sambaloge Baru 3
+-4.55070	120.32481	9	Restaurant	Dapur Lagaligo	Jl. A. Sulolipu No.25
+-4.55074	120.33089	7	Restaurant	Behot Bebek Goreng	Jl. jend sudirman (ruko griya amanda)
+-4.55081	120.33067	28	Other places	Percetakan DSM Duta Sarana Media	Jl. Jenderal Sudirman No.86
+-4.55081	120.33067	41	Other places	Perc. Duta Sarana Media	Jalan Jenderal Sudirman 1
+-4.55082	120.33067	8	School	SD Inpres 04-02	Jl. Jenderal Sudirman No.86
+-4.55083	120.33101	39	Shop	Diciess	Jl. Jenderal Sudirman
+-4.55085	120.35612	70	Other places	Miracle Apparel	worshop
+-4.55089	120.31938	59	Other places	Armi Klin Laundry	Jl. Husein Jeddawi No.11B
+-4.55093	120.31938	48	Other places	Manual Fokus Studio	Jl. Husain Jeddawi No.18
+-4.55103	120.30855	53	Other places	Briton Bone	Bone
+-4.55108	120.31445	27	School	TK Pattimpa Deceng	Bar
+-4.55116	120.33034	15	Shop	Toko Amanda Fashion & Kids	Bone
+-4.55117	120.33060	48	Other places	Dkotak Family Karaoke	Jl. Jenderal Sudirman
+-4.55118	120.33067	4	Cafe	Bunir Coffee	Jl. Jenderal Sudirman
+-4.55120	120.32480	17	Mosque	Masjid Lailatul Qadar	Jl. A. Sulolipu
+-4.55128	120.30823	14	Health	Kampus Batari Toja Watampone	Jalan Majang 17
+-4.55136	120.30846	4	School	Kampus Akper-Akbid Batari Toja Watampone, Jln.Majang	Bone
+-4.55136	120.30853	34	Pharmacy	99 Home Care	Bar
+-4.55143	120.31446	41	Other places	Bottoe	Bone
+-4.55148	120.31631	28	Shop	al_asri_distrotoar	Bone
+-4.55148	120.31631	33	Other places	Pesantren Tahfidz Qur'an Baytul Mukarromah Watampone	Bone
+-4.55148	120.31631	53	Other places	Pupuk Paten	92732, Bone, Indonesia
+-4.55148	120.31631	54	Car and motorbike	Taufiq Mobil Suzuki	Bone
+-4.55148	120.31631	55	Car and motorbike	Nss Honda Bone	Bone
+-4.55154	120.33073	39	Other places	Smart Finance	Jalan Jenderal Sudirman 30
+-4.55169	120.33238	33	Shop	PT. Wira Eka Persadatama	Bone
+-4.55175	120.31700	13	Health	Bekam Bone Al Ghaffar Care	Jl. Lapawawoi Karaeng Sigeri
+-4.55178	120.38326	58	Other places	Madrasah Ibtidaiyah Nurul Ulum	Bone
+-4.55183	120.31705	3	School	SMK Veteran	JL. Lp Krg Sigeri, Biru, Tanete Riattan
+-4.55190	120.32502	36	Other places	Mie Dowerr	� jl. Sambaloge baru, dekat pabrik tahu jembatan masumpu. Wa
+-4.55191	120.36646	42	Other places	Rumah Tahfidz Muhammad Ariendra	Jl. Gunung Latimojong Kelurahan Watampone
+-4.55196	120.32495	32	Cafe	Warkop Megazone	Jl. A. Sulolipu No.46B
+-4.55202	120.31714	26	Other places	HR Smartphone Service shop 01 BONE	Jalan KH Dewantoro 24
+-4.55205	120.38455	32	School	Sekolah Alam Suku Bajo	kampung bajo
+-4.55208	120.32500	17	Restaurant	Atiga Mart Bone	Bone
+-4.55212	120.33031	2	Cafe	Diamond Cafe & Resto	Jalan.jend.sudirman 888
+-4.55213	120.38593	2	Restaurant	Rm. Wiring Tasi, Bajoe	Jalan Tanggul, Bajoe
+-4.55217	120.31809	33	Other places	MI Darul Hikmah	Jl. Husain Jeddawi No.567
+-4.55227	120.33087	47	Cafe	THE Wii'S Coffee	Jl. Jenderal Sudirman
+-4.55246	120.33292	30	Government office	Pekuburan Islam Masumpu Biru	Bone
+-4.55249	120.32451	39	Other places	Bank BRI KCP BTC Bone 0811342428	Jl KH. Agussalim
+-4.55249	120.32657	11	Hotel	Jl. Sambaloge Baru	Bone
+-4.55268	120.33130	11	Cafe	Bugis Garden, Watampone	Jalan Jenderal Sudirman Masumpu, Tanete Riattang, Bone Regen
+-4.55282	120.33441	30	Restaurant	Wisata Ratulangi	Jalan Pramuka
+-4.55291	120.33116	1	Hotel	Hotel Wisma Syariah Biru	Jl. Jenderal Sudirman
+-4.55296	120.33233	15	Mosque	Masjid Al-Madinah Bone	Lokasi: Jl.Andi Massakkirang, Kelurahan TA, Kecamatan Tanete
+-4.55313	120.31784	20	Restaurant	Warung Thayyibah	Bone
+-4.55321	120.34032	61	Other places	Radio Suara Daya Indah FM	Jl. A. Massakirang No.30
+-4.55336	120.38217	16	Mosque	Masjid Nahdatus Saadah	Bone
+-4.55362	120.33900	60	Other places	BTN Rizqa Aulia Permai	Bone
+-4.55372	120.35419	54	Other places	Griya Tano Watampone	Jalan Sungai Pareman, Kel. Toro, Kec. Tanete Riattang Timur
+-4.55393	120.32643	43	Other places	Bank Danamon	Jalan Haji Agus Salim 73
+-4.55426	120.32956	3	Restaurant	RM. Azimah Bone	Jl. A. Amir No.54
+-4.55441	120.33131	35	Clinic	Ubai Dental Clinic	Ubai Dental Care, Jl. Jenderal Sudirman No.131
+-4.55442	120.38513	32	Other places	R.M. Seruni Pantai Bajo	Jalan Tanggul
+-4.55446	120.38513	2	Restaurant	RM Pantai Bajoe	Pantai Bajoe
+-4.55450	120.38446	21	Mosque	Masjid Zahratuddin	Bone
+-4.55452	120.33956	24	Clinic	Praktek Dokter Gigi A. Arnia Parhum	Jl. A. Massakirang No.30
+-4.55455	120.38547	15	Restaurant	Rumah Makan Seruni Pantai Bajo	Jalan Tanggul Bajo'E
+-4.55462	120.33562	4	School	STKIP Muhammadiyah Bone	Jalan Abu Daeng Pasolong 45
+-4.55463	120.38549	35	Other places	R.M. Seruni Pantai Bajo	Jalan Tanggul
+-4.55473	120.33562	21	School	Universitas Muhammadiyah Bone	Bone
+-4.55479	120.33913	28	Mosque	Masjid Al Muttaqin	Bone
+-4.55485	120.33249	1	School	Grace Greenfield Language College	Jl. Jenderal Sudirman No.6
+-4.55507	120.33182	14	Government office	PT. PLN Persero Area Watampone	Jl. Jend. Sudirman, Biru, Tanete Riattang
+-4.55522	120.32172	0	Church	Gereja Toraja Jemaat Watampone	Jl. Lapawawoi Karaeng Sigeri
+-4.55523	120.33129	4	Mosque	Masjid Nurul Islam Biru	Jl. Jenderal Sudirman
+-4.55528	120.33154	26	Cafe	Calon Mertua	Jalan Jend. Sudirman
+-4.55529	120.32971	47	Other places	MTs Al Hidayah Bakke	Bakke
+-4.55535	120.32927	60	Other places	CV Mangenre Bone	Jl. A. Mangenre No.21
+-4.55554	120.31894	25	School	TK Tenri Pakkua	Bar
+-4.55556	120.33166	17	Sport	Sarlyta Fitness	Bone
+-4.55571	120.33171	15	Restaurant	Toko Surya Indah	Bone
+-4.55576	120.33086	31	School	SD INPRES 12/79 Biru I	Jl. Jenderal Sudirman
+-4.55578	120.33138	4	School	SD Negeri 13 Biru	Jl. Jenderal Sudirman
+-4.55580	120.31885	18	Mosque	Masjid Syuhada 45	Bar
+-4.55585	120.32506	53	Other places	Btn Pepabri blok H4	Bone
+-4.55589	120.32248	15	Mosque	Mesjid Nurul Hamirah	Jalan Lapa Wawoi Kr Sigeri
+-4.55591	120.32157	39	Other places	Pt. Sinar Surya Cemerlang Cab. Bone	Jl. Lapawawoi Karaeng sigeri
+-4.55598	120.32186	26	Hospital	Mia Varash Bone	Jalan Lapawawoi Kel.Biru Kec.Tanete Riattang
+-4.55613	120.33801	13	Mosque	Masjid Al-Djufri Makkadera	Jl. Abu DG. Pasolong
+-4.55642	120.31760	53	Other places	Adhy motor	Unnamed Road
+-4.55643	120.32294	22	Sport	Erzy Futsal	Jl. Lapawawoi Karaeng Sigeri
+-4.55646	120.33244	0	School	PDF Ulya Al Junaidiyah Biru Bone	Jl. Jenderal Sudirman No.5, RW.7
+-4.55647	120.33167	3	Cafe	The Wii's Coffee	Jl. Jenderal Sudirman
+-4.55660	120.30199	18	Shop	Mitra Unggul	Jl. Welalange, Kel. Bulu Tempe, Kec. Tanete Riattang Barat
+-4.55660	120.30199	2	School	SMP Islam Asshiddiq Bone	Jln. Majang, BTN Graha Mulya
+-4.55663	120.32468	6	Cafe	Caralla Cafe	Jl. Lapawawoi Karaeng Sigeri
+-4.55664	120.33633	62	Other places	Zeronine Saranamedia	Bone
+-4.55665	120.33717	38	Government office	BTN Menara Biru	BTN MENARA BIRU, Kelurahan
+-4.55692	120.34167	16	Hotel	Btn Citra Permai Dua	Bone
+-4.55696	120.33133	2	School	Kampus VI UNM UPP PGSD	Jl. Jenderal Sudirman
+-4.55730	120.33644	25	Hotel	Pondok Ani	Jl. Jendral Sudirman
+-4.55735	120.33199	67	Other places	Glow Bone Page	Bone
+-4.55742	120.33202	27	Restaurant	HomeSnack	Jalan Jenderal Sudirman Depan Bulog
+-4.55774	120.33210	60	Beauty and barber	1001 Barbershop	Jl. Jenderal Sudirman jl
+-4.55776	120.33244	8	Government office	Kantor Dppkb Kab.bone	Jln.A.Azis Bustam
+-4.55786	120.32616	25	Car and motorbike	Dana Tunai	Bone
+-4.55790	120.32622	24	Health	Klinik medissa	Jl. Lapawawoi Kr sigeri
+-4.55790	120.32622	25	Shop	Bintang Komputer Bone	Jalan Lapawawoi kr Sigeri
+-4.55790	120.32622	26	Hospital	Mia Varash Bone	Jalan Lapawawoi Kel.Biru Kec.Tanete Riattang
+-4.55790	120.32622	27	Health	RUMAH KUTUS KUTUS Akbar27	Jl.lapawawoi kr.sigeri
+-4.55790	120.32622	38	Restaurant	KOPUNESIA	Jalan Lapa Wawoi Kr Sigeri 36
+-4.55790	120.32622	4	School	Perhotelan SMKN 7 Bone	Jl. Lapawawoi Kr. Sigeri. Watampone
+-4.55790	120.32622	46	Beauty and barber	Lontara Barbershop	Jl. Lapawawoi kr. sigeri
+-4.55790	120.32622	50	Other places	Aula Edotel Panrita Pitu SMKN 7 BONE	Jl. Lapawawoi Kr. Sigeri
+-4.55792	120.33228	42	Other places	Mulking Smart Centre	Gatot Subroto Kelurahan Biru Kecamatan Tanete Riattang
+-4.55793	120.38094	41	Other places	Pasar Baru Bajoe	Jl. Veteran Bajor
+-4.55801	120.35508	27	Mosque	Masjid Muhajirin	BTN Pepabri, Tanete Riattang, Cellu, Tanete Riattang Tim
+-4.55802	120.35509	31	Mosque	Masjid Nurur Rahman	Jalan Manurunge
+-4.55805	120.33347	14	Hotel	Kosan Mayra	Jl. Kol. Pol. A. Dadi
+-4.55810	120.38094	0	School	SDIT Al-Amir Fil Jannah	Jl. Pendidikan (Kompleks Pasar Baru Bajoe)
+-4.55817	120.32577	53	Other places	Yayasan Sabiqulhaq Nursyarifa	Jl. Lapawawoi Karaeng Sigeri
+-4.55838	120.32706	31	Other places	Nayla Rajaya Property	Jl. Lapawawoi Karaeng Sigeri No.179
+-4.55852	120.33178	63	Other places	Madani Interior Rumah	jl lapatta biromaru
+-4.55853	120.33224	10	Cafe	Wanua Stick	Jl. Jenderal Sudirman
+-4.55863	120.32744	3	Government office	Kantor Kelurahan Biru	Jl. KH Sulaeman
+-4.55882	120.33202	42	Other places	Perum BULOG Kansilog Bone	Bone
+-4.55897	120.37995	24	Shop	CV. Veteran Abadi	Tim
+-4.55922	120.32677	7	Restaurant	Papizza Bone	Jl. Lapawawoi Karaeng Sigeri
+-4.55934	120.30250	5	School	Sekolah Islam Modern Alfalah Bone	Jalan Majang
+-4.55958	120.32697	36	School	Binlat BIBIT Bone	Bone
+-4.55958	120.33405	52	Travel	Promo Umrah & Haji	Bone
+-4.55960	120.32953	23	Hotel	Hotel Panrita Pitu	Bone
+-4.55961	120.32928	4	School	Perhotelan SMKN 7 Bone	Jl. Lapawawoi Kr. Sigeri. Watampone
+-4.55963	120.33244	4	Shop	An Parfume Bone	Jl. Jenderal Sudirman
+-4.55969	120.33061	14	School	SMKN 1 Bone	Jalan Lapawawoi Karaeng Sigeri kr. sigeri
+-4.55970	120.32894	29	Other places	Aula SMKN 7 Bone	Jl. Lapawawoi Kr. Sigeri
+-4.55972	120.33067	14	School	SMK Negeri 1 Bone	Jalan Lapawawoi Karaeng Sigeri kr. sigeri
+-4.55979	120.32889	4	School	SMK Negeri 7 Bone	Biru Tanete Riattang
+-4.55979	120.33244	17	Government office	Dinas Ketahanan Pangan Kab. Bone	Jalan Jenderal Sudirman 15
+-4.55982	120.30199	37	Other places	apsstudioproject	jalan majang dusun labekku
+-4.55992	120.34681	32	Shop	An-Nuur Hijab	Jalan Abu Daeng Pasolong
+-4.55998	120.33095	34	Other places	Alumni Smpn 6 Watampone	Jl.Lapawawoi kr. Sigeri
+-4.56020	120.33031	4	Mosque	Mesjid Nurul Ilmi	Jl. Lapawawoi Karaeng Sigeri No.9
+-4.56044	120.30177	41	Other places	Villa Art Regency	Bar
+-4.56059	120.33051	14	Mosque	Mushollah SMAN. 2 Watampone	Jl. Jend. Gatot Subroto
+-4.56060	120.33130	16	School	Sman 3 Bone	Jl. Gatot Subroto
+-4.56092	120.33216	14	Government office	Taman Makam Pahlawan Watampone	Jl. Jenderal Sudirman
+-4.56103	120.33176	3	School	SMA Negeri 3 Bone	Jl. Jenderal Gatot Subroto
+-4.56103	120.33271	37	Restaurant	Warung Makan Mba Wati	Jalan Poros Pattito Bajo
+-4.56111	120.32945	5	Restaurant	Toko Tembakau Lintingers	Jl. KH Sulaeman
+-4.56123	120.32710	8	School	SMP Islam Asshiddiq Bone	Jln. Majang, BTN Graha Mulya
+-4.56212	120.33102	36	Cafe	Warkop 27	Jl. Jenderal Gatot Subroto
+-4.56235	120.33296	44	Other places	Percetakan Fiqa Digital Printing	Bone
+-4.56237	120.33102	9	Government office	Kantor Kpu Kabupaten Bone	Bone
+-4.56252	120.33128	0	Hospital	RSUD Pancaitana	Jl. Jenderal Gatot Subroto
+-4.56255	120.33593	62	Other places	Sipudalle Art	Perumahan Bone Biru Indah Permai E/5
+-4.56289	120.33088	42	Other places	Puskesmas Biru-Biru	Jl. Jenderal Gatot Subroto
+-4.56301	120.33050	36	Other places	Bone Tiga Permai	Bone Tiga Permai, Jl.Jend Gatot Subroto, Kelurahan Biru, Kec
+-4.56301	120.33050	47	Other places	SMA Neg 2 Model Watampone	Jln Jnd Gatot Subroto
+-4.56309	120.33675	30	Other places	Aqilah Komputer	Jl. A. Malla
+-4.56345	120.33091	48	Other places	Islamic Center Watampone	Jl. Jenderal Gatot Subroto
+-4.56379	120.33006	8	Restaurant	Bakso Rudal Bone	Jl. Jenderal Gatot Subroto No.14
+-4.56390	120.33133	12	Government office	Ktr Dinas Pendidikan	Jl. Dr. Wahidin Sudiro Husodo
+-4.56417	120.32979	31	Pharmacy	Apotek Bone Tiga Farma	Jl. Jenderal Gatot Subroto No.6
+-4.56421	120.33220	25	Mosque	Masjid Quba Islamic Centre	Jalan Arung Salampe
+-4.56462	120.37711	7	Restaurant	RM Pantai Bajoe	Pantai Bajoe
+-4.56465	120.33057	14	Hotel	Asrama Militer Bone 3	Jl.Gatot Subroto
+-4.56496	120.33420	4	Restaurant	Kedai Wangi	Jl A.Malla ( Lr Perumnas Tibojong)
+-4.56534	120.33363	42	Government office	Perumahan Permata Biru	Unnamed Road No.mor 3 blok c
+-4.56543	120.33360	28	Clinic	Praktek dr.ahmad yoSi	Jalan a.malla watampone
+-4.56546	120.30650	48	Other places	Rumah Yatim Al-Hijrah	Majang
+-4.56547	120.33508	25	School	SD 14 Biru	Jl.andi.massakkirang
+-4.56585	120.33958	45	Restaurant	Ngemieki	Perumnas No.20 Blok C
+-4.56594	120.32851	8	Gas station	PERTAMINA	Jl. Jenderal Gatot Subroto No.14
+-4.56611	120.33511	17	Government office	Btn Permata Biru Soddangnge	Bone
+-4.56620	120.32863	-21	Gas station	SPBU Bone Tiga	Jl. Jenderal Gatot Subroto
+-4.56661	120.33774	18	Mosque	Perumnas Tibojong	perumnas tibojong
+-4.56667	120.33818	16	Mosque	Masjid Al-Muhajirin	Tim, Prumnas
+-4.56679	120.33895	61	Other places	Muhzulzidan digital marketer	perumnas tibojong block A NO 49
+-4.56693	120.32951	21	Mosque	Masjid Al Muawanah	Bone
+-4.56703	120.32805	27	School	PKBM Pendidikan Afizah Profesional	Desa Turu Adae dan Kelurahan Biru
+-4.56722	120.32936	15	Hotel	Perumahan Dosen STAIN Watampone	Bone
+-4.56764	120.32824	35	School	SD Inpres 6/75 Biru	Jl. Jend. Gatot Subroto
+-4.56803	120.32993	15	Hotel	Perumahan Dosen IAIN Bone	Jl. Kh. Abd. Hamid
+-4.56806	120.32726	6	Shop	Toko Berkah Electric	Jl. Jenderal Gatot Subroto
+-4.56809	120.32731	3	Pharmacy	Apotek Berkah Farma	Jl. Jenderal Gatot Subroto
+-4.56824	120.32736	3	Restaurant	Toko Aqilah Laundry Bone	Jl. Jenderal Gatot Subroto
+-4.56836	120.33814	28	Clinic	Praktek dr.ahmad yoSi	Jalan a.malla watampone
+-4.56846	120.32722	8	Shop	Toko Rhara Tupperware	Jl. Jenderal Gatot Subroto
+-4.57009	120.33259	26	Other places	Be One Residence	Perumahan Be One Residence, Jl. Kh. Abd. Hamid No.21 Blok F
+-4.57149	120.32518	27	Shop	Naruto Cell	Jl. Jenderal Gatot Subroto
+-4.57264	120.32026	35	Other places	Alfalah islamic school	Jalan Majang
+-4.57273	120.32644	30	Other places	BTN. Baruga Biru	jl.Jend Gatot Subroto
+-4.57285	120.37110	41	Other places	Tengnge City	Tengnge, Sulsel, Indonesia
+-4.57303	120.32401	57	Other places	Perumahan Baruga biru	samping masjid Al Muhajirin pallengoreng, Jl. Jenderal Gatot
+-4.57307	120.32407	16	Mosque	Masjid Al Muhajirin	Bone
+-4.57722	120.37041	27	School	Smp Negeri 2 Barebbo	Bone
+-4.57837	120.37094	31	Other places	SD Inpres 3/77 Bajoe II	Jalan Pendidikan 73
+-4.57893	120.33681	36	Cafe	Benji Cafe	Jl. Poros Pattito Bajo
+-4.57910	120.31596	41	Other places	Smkn 4 Bone	Jl. Poros Bone Sinjai KM 6 Corawali Barebbo
+-4.57919	120.33711	29	Government office	Kantor Kepala Desa Talungeng	Bone
+-4.58073	120.31982	27	Government office	Kantor Desa Corawali	Bone
+-4.58149	120.33744	24	Mosque	Masjid Nurul Huda	Jl. Poros Pattito Bajo
+-4.58193	120.31947	27	Beauty and barber	Paccukuru Hair Studio	Jl. Poros Bone
+-4.58207	120.37338	4	Mosque	Mesjid Nurul Huda	Jl. Pole Baru
+-4.58375	120.36227	37	Mosque	Masjid Abu Bakar Ash Shiddiq	Desa Barebbo Kec Barebbo
+-4.58392	120.31902	34	School	SD Inpres 6/75 Corawali	Jl. Poros Bone
+-4.58447	120.37306	63	Other places	Kaddene desa kadinh	Bone
+-4.58484	120.36762	48	Other places	Barebbo, Desa Kading'	Desa Kading, Brb
+-4.58627	120.37112	35	Minimarket	Alifah Cell	8f950521d1aa4c9
+-4.58648	120.37093	24	Shop	Pasar Desa Kading/Barebbo	Bone
+-4.58691	120.35601	38	Other places	Salo Lamerung	
+-4.58736	120.37785	8	School	Trans Jaya Flight School	Makassar
+-4.58820	120.37030	27	School	TK TERATAI	Barebbo
+-4.58842	120.33829	27	Mosque	Masjid Nurul Hidayah	Jl. Poros Pattito Bajo
+-4.58878	120.37186	30	Government office	Perkuburan Islam Desa Watu	Sulawesi
+-4.58942	120.31811	28	Mosque	Masjid Nurul Yaqin	Bone
+-4.59009	120.36724	30	Mosque	Masjid Rahmatullah	Jalan Inspeksi Pam, Indonesia
+-4.59166	120.31818	67	Other places	Gudang BULOG Apala	Bone
+-4.59397	120.38775	54	Other places	SMP Negeri 3 Mare	Bone
+-4.59991	120.31727	26	Sport	Rindu Alam Waterpark Apala	Barebbo
+-4.59991	120.31727	27	Other places	Permandian Rindu Alam Apala	Barebbo, Bone, Indonesia

@@ -1,0 +1,476 @@
+-7.00000	112.38385	31	Cafe	Sungai Hening	Jl. Raya Kalitengah - Karangbinangun No.16
+-7.00001	112.38625	1	School	SMK Negeri 1 Kalitengah	Jl. Mahkota No.280
+-7.00003	112.34354	24	School	MIN 2 Lamongan	Lamongan
+-7.00003	112.34356	28	School	MI Negeri Kawistolegi	Lamongan
+-7.00007	112.38206	39	Cafe	Warung Pinggiran	Jalan Raya Embong Anyar, mertani, karanggeneng
+-7.00007	112.38558	41	Cafe	Griya Mahkota	Jl. Raya Kalitengah - Karangbinangun, RT.13/RW.1
+-7.00019	112.36642	40	Cafe	Kopi.Kuadrat	Sumberwudi, karanggeneng, lamongan
+-7.00020	112.39221	33	Government office	Kantor Kecamatan Kalitengah	Lamongan
+-7.00021	112.38477	37	Cafe	Warung Kopi Mak Cang	Lamongan
+-7.00029	112.39217	14	Government office	Pendopo Agung Kecamatan Kalitengah	Lamongan
+-7.00030	112.38544	23	Cafe	Cafe Sakura	Dsn Pandanarang Ds Dibe Kec Kalitengah
+-7.00031	112.34429	14	School	RA Perwanida VI dan KB Al Muslimun	Jalan Masjid 279
+-7.00033	112.34409	26	Other places	Ma Al-Muslimun Kawistolegi	Jl. Masjid No.279
+-7.00048	112.39173	28	Other places	POLSEK Kalitengah - Lamongan	Jl. Mahkota No.108
+-7.00052	112.39142	20	Bank	Bank BRI Unit Kalitengah	Lamongan
+-7.00052	112.39149	6	Health	Puskesmas Kalitengah	Jl. Mahkota No.100
+-7.00059	112.36732	5	Shop	Bravo Cell Sumberwudi	Jl. Sumberwudi No.312
+-7.00066	112.39090	7	Cafe	Kedai Kopi Pak Yooss	Jl. Mahkota No.18, RT.005/RW.002
+-7.00068	112.39742	8	Cafe	warung kopi wonge teko	Jl. Mahkota
+-7.00069	112.36509	24	Shop	Chen Vapor	DESA SUMBERWUDI RT.2 / RW.2, KEC. KARANGGENENG
+-7.00075	112.39821	26	Mosque	Masjid Al Akbar	Desa Kalitengah
+-7.00078	112.39754	33	Other places	Percetakan Hoed's Duta Reklame	Jalan Mahkota Rt. 01/Rw. 03
+-7.00082	112.35037	37	Other places	Desa Jagran	
+-7.00085	112.36743	24	Restaurant	Anggrek Coffee	Jalan raya Sumberwudi
+-7.00085	112.39075	41	Cafe	Kedai Ka' Zhu	Jl
+-7.00091	112.36774	33	Other places	Trijaya Photo	Jl Pertigaan, RT.01/RW.02
+-7.00096	112.36774	53	Other places	Nibras Partner Karanggeneng	Jl. Raya Karanggeneng Ds. Karanggeneng Kec. Karanggeneng Kab
+-7.00128	112.36718	35	Hospital	Balai Pengobatan Islam	Jalan Jeruk Gamping 38
+-7.00129	112.36526	50	Car and motorbike	RBT Motor Sport	RT.01/RW.02
+-7.00130	112.34296	45	Shop	Toko Wingko Bu Tin	Lamongan
+-7.00133	112.36414	28	Other places	PP. Nurul Huda Sumberwudi	RT 01 RW 02 DESA SUMBERWUDI KARANGGENENG
+-7.00137	112.36368	29	Other places	MI Islamiyah Sumberwudi	Sumberwudi Karanggeneng
+-7.00138	112.36677	14	Shop	Boran Second Brand	Jalan Sumberwudi
+-7.00142	112.36688	6	Restaurant	Naura Jaya Seafood	meter dari Pertigaan (arah, Jl. Sumberwudi ke barat No.30
+-7.00150	112.36411	39	Other places	SMA Wahid Hasyim Model	Jl. Raya Sumberwudi-Maduran Desa Sumberwudi Kecamatan Karang
+-7.00150	112.36562	13	Hotel	Karanggeneng - Lamongan - Jawa Timur - Indonesia	Lamongan
+-7.00150	112.36615	44	Restaurant	Mie Ayam Bakso Rafi Jaya	Jl. Sumberwudi-Sekaran
+-7.00152	112.36659	18	Restaurant	Telon Sumberwudi MURKA	JL.Sumberwudi Karanggeneng Lamongan
+-7.00153	112.36654	38	Shop	Dewaku cell	Lamongan
+-7.00157	112.36625	60	Other places	Choir Express	Lamongan
+-7.00158	112.36615	7	Shop	Er Cell Sumberwudi	komplek pertokohan pertelon sumberwudi hadap utara
+-7.00161	112.39058	24	Shop	Meubel AZOLA	Jl. sugihwaras Dsn pengkol Ds. Sugihwaras Rt 3 Rw 5. kec. Ka
+-7.00164	112.36636	46	Other places	Santri MAWAR	PP.MATHOLI'UL ANWAR
+-7.00174	112.36221	7	Cafe	Dewa Kopi	Jl. Sumberwudi-Sekaran
+-7.00187	112.36681	8	Cafe	ILUNG KOPI	Jl. Sumberwudi No.88
+-7.00197	112.31203	31	Restaurant	Desa Banteng Putih, kec. karanggeneng Lamongan	banteng putih
+-7.00202	112.36626	29	Other places	Lion Parcel Karanggeneng	Ruko Pertigaan, Jl. Sumberwudi No.1
+-7.00218	112.35958	33	Car and motorbike	Bengkel Akbar Motor	Jl. Sumberwudi-Sekaran, RT.07/RW.01
+-7.00239	112.35973	32	Other places	Rihana Print	Jl. Raya Desa Karangwungu, Rt. 01 / Rw. 01, Kecamatan Karang
+-7.00254	112.36667	39	Health	Klinik Islam Sumberwudi	Lamongan
+-7.00298	112.36404	27	Mosque	Masjid Al-Ikhlas Sumberwudi	Jalan Raya Sumberwudi
+-7.00368	112.36564	6	Restaurant	Soto Ayam Ceker dan Mie Ayam Cak Zain	Jl. Sumberwudi No.144
+-7.00487	112.34099	33	Other places	Kawistolegi Karanggeneng Lamongan	Kawistolegi Karanggeneng Lamongan
+-7.00492	112.36523	25	Cafe	Mie time karanggeneng	Jalan raya sumberwudi Karanggeneng
+-7.00492	112.36523	28	School	SMPN 1 Karanggeneng	Sumbermudi Kec.Karanggeneng
+-7.00492	112.36523	29	Other places	KIRA Aesthetic Center	Jalan sumberwudi nomor 31 Glogok karanggeneng lamongan
+-7.00492	112.36523	3	Car and motorbike	amrozi.spsmotor	Jl. Raya Sumberwudi
+-7.00492	112.36523	5	Restaurant	chickenoya6	Chickenoya, Jl. Sumberwudi No.001/002, Sumberwudi, Karang Ge
+-7.00579	112.36452	16	Restaurant	Seblakassalam	Jl. Sumberwudi No.28, Sumberwudi, Kec. Karang Geneng, Kabupa
+-7.00579	112.36452	18	Hotel	Desa Simo In Love	Lamongan
+-7.00579	112.36452	19	Shop	JOSS Meubel"	JL. BARONGAN, NO.99 TRACAL KARANGGENENG
+-7.00579	112.36452	47	Other places	Sentra Industri Genteng Lamongan	Lamongan
+-7.00617	112.34435	41	Other places	Industri genteng kawistolegi Karanggeneng lamongan	desa kawistolegi klagen Karanggeneng
+-7.00680	112.33522	10	Restaurant	Madam's Cake	Jl. Sumberwudi-Sekaran
+-7.00681	112.32420	0	Pharmacy	Klinik Sahabat Sehat Karanggeneng	jalan raya PU Desa Guci Rt 2 Rw 1 karanggeneng
+-7.00709	112.34020	44	Restaurant	Warung Organik	Jalan Raya
+-7.00727	112.32927	6	Cafe	Terascoffee Boyo	Ds.sonoadi- Karanggeneng
+-7.00732	112.33567	48	Other places	Prodigy Printing Lamongan	Jalan Karanggeneng 2
+-7.00759	112.33218	69	Other places	Klinik Felita Medika	Lamongan
+-7.00787	112.36167	40	Shop	Sahabat Shop	Jl. Mawar, RT.1/RW.3
+-7.00992	112.36268	58	Other places	TK Bunga Harapan	Ds Sumber Wudi
+-7.01035	112.36225	37	Bank	Koperasi Serba Usaha Kencana Makmur	JL Sumberwudi, RT 01 RW 02, Desa Karang Cangkring Karanggene
+-7.01074	112.38515	2	School	SDN Mungli	Jl. Pandan Rejo
+-7.01339	112.38366	27	Government office	mungli_lamongan	Mungli
+-7.01389	112.30057	31	Government office	Makam Umum Islam Desa Gumantuk	Lamongan
+-7.01432	112.30978	40	Other places	Goedang Demit Cabang Lamongan	Dsn: Belakang,BANTENGPUTIH
+-7.01535	112.39343	55	Other places	Perumahan Baru Lukrejo	Perumahan baru
+-7.01630	112.35947	36	Cafe	Warung Kopi & Ketan	Lamongan Regency
+-7.01671	112.32562	36	Shop	FJS Wedding	Jalan Raya Kh.Agus Salim Desa, RT.07/RW.02
+-7.01792	112.32481	34	Government office	Makam Umum Desa Latukan	Latukan, Karang Geneng
+-7.01865	112.39288	45	Cafe	Arek Cover	RT.01/RW.03
+-7.01896	112.35841	7	Restaurant	Cafe N Resto 3 Boy	Jalan Raya Madulegi
+-7.01897	112.32278	33	Mosque	Masjid Jami Baitur Rosyid Wal Muttaqin Latukan	Lamongan
+-7.01932	112.32578	20	Government office	Balai Desa Latukan	Latukan
+-7.01948	112.32594	39	Other places	Latukan	Lamongan
+-7.01956	112.32832	40	Restaurant	toko fara Ven	Jl. Ahmad Yani
+-7.01956	112.39541	6	Cafe	Sayonara Lestari	Jalan Sepat RW 1 RT 2, Desa
+-7.01969	112.35807	4	Shop	Toko Abill Fish Aquatic	Jl. Sumberwudi No.122
+-7.01998	112.32629	24	Sport	Lapangan Desa Latukan	Lamongan
+-7.02002	112.35603	60	Other places	Basecamp lembah hitam	Lamongan
+-7.02021	112.32784	32	Cafe	Warung Kartimah	Lamongan
+-7.02061	112.39265	27	Cafe	Sakura Cafe&Resto	Ds.Dibee Dsn.Pandanarang
+-7.02061	112.39265	40	Other places	SDN Tiwet	https://sites.google.com/site/sdnegeritiwet/
+-7.02117	112.35187	31	School	MIM Kendal Kemlagi	Pondok Lor
+-7.02203	112.35075	21	Cafe	Cafe Karapetak	kendal, RW.05
+-7.02221	112.35220	14	Restaurant	Mommy Deea Pizza Lamongan	Kendalkemlagi Karanggeneng
+-7.02227	112.32608	23	Restaurant	Depot Jamu Lucky Jaya	jl.hasanudin latukan
+-7.02243	112.34982	57	Other places	Basecamp Squad Karapetak	Lamongan
+-7.02279	112.35063	3	Mosque	Masjid Al Muttaqin Kendal Karanggeneng Lamongan	Kendal 1/5 Kendalkemlagi
+-7.02284	112.34966	7	Cafe	Warung Pecel Emperan	Jl. Kendal - Latukan
+-7.02290	112.35205	31	Mosque	Masjid Mukhlisin Nalahuddin (LDII)	Lamongan
+-7.02296	112.34991	43	Travel	Pandawa Tour & Travel	Jl. Embong gede Kendal No.1/5
+-7.02314	112.35152	34	School	Yayasan Hidayatus Shibyan	Jl. Embonggede
+-7.02333	112.32404	43	Shop	Embun Pohon	Unnamed Road
+-7.02344	112.34254	4	School	MI Muhammadiyah Latukan	Jl.Patimura 57
+-7.02360	112.35609	59	Other places	MWC-NU Karanggeneng Lamongan	Jl. Raya Simo Sungi Lebak Karanggeneng
+-7.02422	112.34838	41	Cafe	Warung Kopi Pojok Sersan	Jl. Kendal - Latukan No.122
+-7.02427	112.35591	23	Shop	Pasar Kendal	Jalan Lingkar Ds Psr Timur Bl K
+-7.02450	112.35548	33	Cafe	Angkringan Sak Karepmu	Lamongan
+-7.02485	112.35535	14	Sport	Pusat Senapan Angin Bella Sport	Jalan Raya Kendal Kemlagi No.Ds, RT.02/RW.06
+-7.02510	112.35514	-23	Alfamart	Alfamart	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan
+-7.02537	112.35173	30	Cafe	Warkop Bayan	Kaligupitan
+-7.02537	112.35503	7	Cafe	Pelangi Coffee	Jl. Sumberwudi No.112
+-7.02543	112.35490	34	Other places	Distributor Alat Pertanian dan Usaha Galipat Jaya	Jalan Karanggeneng 6
+-7.02607	112.35297	29	Shop	Lapak Berontak	RW 3 RT 3 dusun kemlagi, kecamatan
+-7.02618	112.35464	64	Other places	CV. RENI GROUP (Cabang Kendalkemlagi)	Jalan Raya Kendalkemlagi Jl. Nasional 1 No.6
+-7.02666	112.35262	70	Other places	Gudang Sepatu Lamongan	Dusun Kemlagi, RT.01/RW.03
+-7.02730	112.35277	21	Cafe	Warkop Telogo Tengah	warkop
+-7.02741	112.35243	36	Other places	Toko chika	Kendalkemlagi
+-7.02810	112.35375	14	Minimarket	Toko Besi Logam Jaya	Indonesia
+-7.02826	112.38935	54	Other places	CV Bumi Resource Indonesia	glumo 001/003 desa jelak catur kecamatan kalitengah
+-7.02847	112.35361	38	Other places	Tratas Indo Pump pompa air irigasi	Alamat: Jalan Raya kendalkemlagi RT 1 RW 6 kendal Kendal, Ke
+-7.02856	112.30673	62	Other places	Kaji zeroun bird farm	RT.01/RW.02
+-7.02890	112.35334	14	Restaurant	Mommy Deea Pizza Lamongan	Kendalkemlagi Karanggeneng
+-7.02890	112.35334	24	Government office	Karangtaruna Dsn. Kemlagi Sub RW 01	RW 01 Dsn Kemlagi Ds Kendalkemlagi
+-7.02890	112.35334	24	Shop	Distributor Jual Pompa Air Celup Sibel Submersible ese 2 3 4 Murah Sur	Jln Raya Kendalkemlagi Rt1 Rw 6
+-7.02890	112.35334	33	Other places	Kemlagi Jaya	Dsn Kemlagi Ds KendalKemlagi
+-7.02890	112.35334	40	Other places	Sakura FARM	kendalkemlagi,karanggeneng,lamongan
+-7.02979	112.35291	6	Hospital	Klinik Al-Madinah	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan No.116
+-7.02985	112.30741	33	Cafe	Warkop Mbeo Begundal	Sungegeneng
+-7.02996	112.30692	20	Restaurant	Warung Pojok Telogo Sungegeneng	Ds. Sungegeneng
+-7.03008	112.30702	19	Restaurant	Warung Pojok Telogo Sungegeneng	Ds. Sungegeneng
+-7.03053	112.30791	22	Mosque	Masjid Jami' At-Taqwa	Lamongan
+-7.03072	112.35294	58	Other places	Hidaya Bordir	KSM
+-7.03078	112.35294	27	Beauty and barber	Bibba Salon	Jalan Raya Kemlagi RT04/RT01
+-7.03155	112.35204	18	Government office	Dusun Prambon, Desa Pucangtelu, Kecamatan Kalitengah, Lamongan	Dusun Prambon, Desa Pucangtelu, Kecamatan Kalitengah
+-7.03186	112.35130	8	School	Madrasah Aliyah Tanwirul Qulub Sungelebak	Sungelebak
+-7.03202	112.37350	27	School	Pondok Mustika Ilahi	Lamongan
+-7.03207	112.30936	54	Other places	Waduk karangtawar	Karang tawar
+-7.03220	112.35165	28	Cafe	Klithik Coffee	Jalan Raya Pasar Sungelebak No.5 Karang Geneng
+-7.03269	112.30865	45	Other places	Desa Sungegeneng	Sungegeneng, Lamongan
+-7.03303	112.31145	41	Other places	Buminu Sungegeneng	Desa Sungegeneng, Kecamatan Sekaran
+-7.03333	112.36665	42	Other places	Kali Gondang (vattendrag i Indonesien, lat -7,03, long 112,37)	
+-7.03434	112.35116	26	Other places	Tinna Salon	Jalan Desa Pucangtelu 76
+-7.03456	112.35088	31	Cafe	Arah Langkah Coffee	desa pucangtelu dusun dandang RT2 RW4
+-7.03485	112.35088	13	School	SMK NU 1 Karanggeneng	Simo, Sungelebak, Karanggeneng
+-7.03512	112.35624	43	Other places	Yayasan Abdul Mukti Sarkam	Jl. Pierre Tendean, RT.002/RW.003
+-7.03517	112.35068	39	Other places	Kspp Syariah Mawar Jatim Pusat	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan No.5
+-7.03536	112.30859	10	School	MTs Maarif Sungegeneng	Lamongan
+-7.03539	112.35042	2	Pharmacy	Apotek Zafran	Jl. Raya Sukodadi
+-7.03539	112.35065	2	School	MA Matholi'ul Anwar	Jl. Raya Simo Sungelebak Karanggeneng Lamongan
+-7.03559	112.35050	3	Minimarket	Toko Basmalah	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan No.5
+-7.03612	112.35002	46	Shop	Zam Zam Komputer	Raya
+-7.03620	112.35122	25	Other places	PP Matholi'ul Anwar	Jalan Raya Simo Sungelebak Karanggeneng
+-7.03622	112.35032	15	School	Mts Putra Putri Simo	Simo sungelebak karanggeneg lamongan
+-7.03653	112.35265	38	Car and motorbike	Pojoke Genuk	Simo Karanggeneng
+-7.03673	112.35120	46	Other places	Santri MAWAR	PP.MATHOLI'UL ANWAR
+-7.03690	112.34998	33	Cafe	Win Juice & Ropisbak	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan Jl. Raya No.54
+-7.03732	112.34872	19	School	MA Tanwirul Qulub	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan No.184
+-7.03741	112.34856	31	Other places	SMA Negeri 1 Model	Tanwirul Qulub
+-7.03743	112.30678	32	Other places	El Laundry Lamongan	Desa Sungegeneng RT 03 RW 01
+-7.03744	112.35935	19	Government office	Dusun Prambon, Desa Pucangtelu, Kecamatan Kalitengah, Lamongan	Dusun Prambon, Desa Pucangtelu, Kecamatan Kalitengah
+-7.03763	112.35025	32	Other places	SNC Digital Simo	RT.15/RW.05
+-7.03764	112.35012	17	Hotel	Desa Simo In Love	Lamongan
+-7.03783	112.34953	27	Other places	PAM • MA Matholi'ul Anwar	MA Matholi'ul Anwar Simo Sungelebak Karanggeneng Lamongan Ja
+-7.03789	112.34083	64	Other places	Percetakan MUEZZA	RT.11
+-7.03843	112.34933	19	School	Yayasan Pondok Pesantren Tanwirul Qulub	Jl Raya Sungelebak Karanggeneng Lamongan
+-7.03843	112.34933	48	Car and motorbike	Tony Jaya Motor	jl.raya.simo.sungelebak.karanggeneng.lamongan
+-7.03857	112.34921	29	Shop	Toko Exsen	Jl. Raya Simo Sungelebak - Karanggeneng - Lamongan
+-7.03909	112.34872	38	Other places	Block-M Sungelebak	Jalan Desa Sungelebak Sungelebak Karang Geneng
+-7.03911	112.39807	33	Mosque	Masjid Al-Falah Gambuhan Kidul	Lamongan
+-7.03915	112.34968	42	Other places	Muallimin Muallimat Internasional Kuttab	Jl. Raya Simo Sungelebak Karanggeneng Lamongan
+-7.03924	112.34867	34	Hotel	Gubuk'e Brunjoet	Jl. Desa Sungelebak No.3
+-7.03962	112.34882	48	Shop	Toko Yodi 1	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan No.184
+-7.03963	112.38918	48	Restaurant	Warung Sempol 12	Lamongan
+-7.03967	112.37871	35	Church	TPQ Madin khoirul Anwar	Lamongan
+-7.03979	112.34907	7	Restaurant	Pasar Sungelebak	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan No.184
+-7.03980	112.34444	35	Shop	Alisti Hijab	Lamongan
+-7.03988	112.34778	55	Other places	Gang Tlangap Sungelebak	Jl. Kadet Suwoko
+-7.03989	112.34869	48	Restaurant	Bakso rusuk Dan mie ayam 2	Jl. Desa Sungelebak No.3-5
+-7.03999	112.34832	66	Other places	Ceragem	JL Raya Talun, No. 40B, Surodadi
+-7.04002	112.38985	41	Cafe	Warung Hamzah	Lamongan
+-7.04051	112.38988	14	School	Mis Miftahul Qulub Tiwet	Desa Tiwet Kecamatan Kalitengah Kabupaten Lamongan
+-7.04059	112.38972	38	Shop	Galeri Klambiku	RT.003/RW.001
+-7.04136	112.38911	41	Church	Pesantren Al-Adnan	Tiwet, Kalitengah
+-7.04145	112.32890	33	Other places	Satria Motor	Gg teratai Rt 02 Rw 01 Ds Kalanganyar Karanggeneng Lamongan
+-7.04185	112.37997	22	Hotel	Morogo	Morogo
+-7.04221	112.39023	64	Other places	Succes Production Tiwet	Desa Tiwet Kecamatan Kalitengah Kabupaten Lamongan
+-7.04234	112.34828	41	Other places	Gunung Rengit	Lamongan
+-7.04263	112.39185	49	Other places	Telaga Blajo	Utara TELAGA BIRU Ds.Blajo Kalitengah Lamongan
+-7.04283	112.34844	9	School	Madrasah Ibtidaiyah Islam Pucangro	Jalan Raya Pucangro
+-7.04292	112.39064	44	Car and motorbike	Hasyim Tehnik	Jl. Raya Ps. Kiringan
+-7.04294	112.37971	47	Other places	Gapura Dusun Morogo	Morogo
+-7.04301	112.35270	5	Mosque	Masjid Rahmat	Pucangro, Kali Tengah
+-7.04305	112.37947	5	School	SD Negeri Putatkumpul	dusun dungun, dusun Morogo, desa Putatkumpul, kecamatan Turi
+-7.04308	112.39088	40	Other places	Jembatan kiringan	Jl. Raya Ps. Kiringan
+-7.04345	112.39097	25	Restaurant	Pasar Tradisonal Kiringan	Kiringan
+-7.04359	112.35103	27	Government office	Kantor Kecamatan Kalitengah	Kalitengah
+-7.04361	112.34753	66	Car and motorbike	Pucangro Motor	Jalan Kalangayar Pucangro No. 1, RT.01/RW.04
+-7.04361	112.39096	1	Shop	Toko Nia Kiringan	Jalan Raya Kiringan Desa, RT.04/RW.03
+-7.04365	112.35110	26	School	TBM Bintang Brilliant	Lamongan
+-7.04370	112.35432	29	Restaurant	kios BEBEK	RT.03/RW.02
+-7.04379	112.34790	32	School	SDN Pucangro	Lamongan
+-7.04396	112.38660	25	Restaurant	Zaheera	Lamongan
+-7.04432	112.38822	19	Shop	Ud. Yus Vatik Mulia	Lamongan
+-7.04457	112.38964	6	School	Al Futuh	Putatlor, RW.Putatlor
+-7.04467	112.35423	51	Other places	Sungai cangkro	Cangkro
+-7.04521	112.37924	36	Cafe	warkop cak jais	Lamongan
+-7.04581	112.34692	47	Other places	SMPN 1 Kalitengah	Kalitengah,Jawa Timur,Indonesia
+-7.04581	112.34692	67	Other places	Napnap	lamongan
+-7.04582	112.34692	22	Shop	Konveksi Dan Grosir Tas 30 rb	SMP Negeri 1 Kalitengah, Jalan Mahkota 280
+-7.04612	112.37849	28	Shop	MAS PRABU	Lamongan
+-7.04615	112.33095	14	Place of worship	Pendopo Amerto	Gang sunan prapen Rt.01/Rw.01 desa kalanganyar
+-7.04776	112.30562	51	Other places	Madin Tarbiyatul Quran	BUGOHARJO PUCUK LAMONGAN
+-7.04843	112.38450	39	Minimarket	sutris pijat urat	8f8d80a94263b0e
+-7.04888	112.34592	44	Car and motorbike	Bengkel Sumber Rejeki	Pucangro RT 3 RW 2 Kalitengah
+-7.04898	112.30080	26	Other places	MTSS Hidayatul Muta'allimin	Jl. Ki Hajar Dewantoro No.002
+-7.05195	112.39024	23	Mosque	Masjid Baitul Muttaqin	Jl.Dusun Baru
+-7.05320	112.36439	43	Other places	Dusun Balonggatel, Desa Karang Wedoro, Lamongan	Balong Gatel Turi Lamongan
+-7.05385	112.38705	43	Mosque	Musholla Mambaul Huda	Jalan Kambo
+-7.05444	112.34389	36	Restaurant	Kedai Es Siwalan & Rujak Buah Karanggeneng	Jalan Karanggeneng
+-7.05473	112.38982	32	Shop	Toko Hartono Abadi	Lamongan
+-7.05554	112.39146	22	Shop	Konveksi Alldress Company	Jalan raya Kemlagilor
+-7.05628	112.39140	15	Mosque	Masjid Jami Darul Falihin Kemlagilor	Desa Kemlagilor
+-7.05639	112.39181	12	School	Madrasah Tsanawiyah Bahrul Ulum Kemlagilor	RT.01/RW.02
+-7.05648	112.39165	29	School	TPQ Mambaul Huda Kemlagilor	Lamongan
+-7.05704	112.34293	-2	Gas station	SPBU Sumberwudi	Jalan Raya Karang Geneng
+-7.05934	112.31345	6	Cafe	Warung cak nur	Jl. Telaga Biru
+-7.05996	112.34240	26	Hotel	Banjarmadu	banjarmadu
+-7.05997	112.34240	2	Health	Arrohmah Medica	Jalan Raya, Banjarmadu, Karanggeneng, Lamonga
+-7.06061	112.39917	69	Other places	H Triyo	Lamongan
+-7.06087	112.36671	37	Other places	My Home Karang Wedoro	Lamongan
+-7.06112	112.31062	36	Sport	Lapangan Sepak Bola Ngambeg	Lamongan
+-7.06149	112.31961	31	Other places	MTs Al-Hidayah	Desa Padenganploso, Pucuk
+-7.06163	112.34274	51	Other places	IKADI Lamongan	Jalan Demangan Residence 16
+-7.06172	112.32031	60	Car and motorbike	Dafen Motor	Lamongan
+-7.06186	112.31273	55	Other places	Puskesmas	Lamongan
+-7.06196	112.31229	25	Mosque	Masjid Jami Nurul Yaqin	Lamongan
+-7.06230	112.31431	35	Cafe	Agen Es Batu Higienis Plastikan	Lamongan
+-7.06231	112.31269	5	Cafe	Teras Jajan bellilla	jalan raya .RT.04 RW.01, 20m selatan puskesmas
+-7.06233	112.38914	28	Other places	SDN Kemlagigede	Jl. Kemlagigede
+-7.06234	112.34345	25	Mosque	Masjid Sirothol Mustaqim	Dusun Ngembet, Desa Banjarmadu, Kec. Karanggeneng
+-7.06271	112.31265	33	Shop	Gorengan Krupuk Pasir Mustiko Agung	Lamongan
+-7.06285	112.39221	32	Other places	Yayasan Dr. Haji Maruf Syafii	RT.08/RW.02
+-7.06307	112.31397	29	Restaurant	Toko Cak Zoedy	8f8d80a8e4ea4a2
+-7.06308	112.39201	57	Other places	Ra Assa'Diyah Kemlagigede	Kemlagigede
+-7.06319	112.31411	41	Cafe	Warung Mbok Sa Umisa	Lamongan
+-7.06477	112.34034	11	Mosque	Masjid Banjarmadu	Lamongan
+-7.06479	112.31924	35	Cafe	Warung 2F	Lamongan
+-7.06480	112.34193	67	Other places	Sekolah Menengah Pertama Negeri 1 Geger	Jalan Raya Geger
+-7.06491	112.34034	21	Mosque	Masjid Ussisa Alattaqwa	Jalan Raya
+-7.06569	112.34042	59	Other places	Kocha Kafe	Jalan Raya Pasar Sungelebak Karanggeneng Lamongan Tanggulang
+-7.06569	112.34067	2	School	SMK Abdurrahman Wahid	SMK ABDURRAHMAN WAHID Jl. Raya Banjarmadu, Karanggeneng
+-7.06569	112.34074	10	Health	Arrohmah Medica	Jalan Raya, Banjarmadu, Karanggeneng, Lamonga
+-7.06608	112.34049	29	Government office	Kantor Kepala Desa Banjarmadu	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan
+-7.06613	112.34130	34	Other places	Pondok Pesantren Rochmatul Maula	Lamongan
+-7.06632	112.38795	28	School	SMK Nusantara Turi Lamongan	Kemlagigede Turi Lamongan
+-7.06650	112.34007	18	School	SDN Banjarmadu Karanggeneng Lamongan	Desa Banjarmadu kecamatan Karanggeneng
+-7.06850	112.33940	53	Other places	Universitas amet posenk 07	ngembet , jawa timur , indonesia
+-7.06992	112.33824	38	School	Pondok Pesantren Nurul Huda	Sumber Wudi, Karanggeneng
+-7.07032	112.33902	25	Cafe	Warung Pondok Bambu	ds. Banjarmadu kec. Karanggeneng kab. Lamongan
+-7.07165	112.38725	26	Government office	Blajo city	Jl.Raya Blajo
+-7.07212	112.33829	28	Government office	Kantor Desa Madulegi	Jalan Raya Madulegi
+-7.07236	112.33836	41	Travel	Tentram Jaya Karoseri	Lamongan
+-7.07251	112.33774	32	Other places	Puskesmas Karanggeneng	Jalan Raya Karanggeneng 110
+-7.07312	112.39625	51	Car and motorbike	Rani Suzuki	Jl.Jaksa Agung Suprapto No.50
+-7.07342	112.34910	14	Mosque	Masjid Nurul Islam Geger	RT.01/RW.01
+-7.07353	112.35941	19	Shop	Agen Belajar Aplikasi Jagoapa, Lamongan	Dsn.Badu Ds.Badurame
+-7.07380	112.39320	51	Mosque	Musholla Baitur Rohman	Lamongan
+-7.07397	112.39134	32	Other places	MTs Darussalam Getung	Dusun Getung, DesaTawangrejo, Kec. Turi
+-7.07407	112.31177	34	Cafe	Warkop Ozil O Silo	Pajangan
+-7.07409	112.34859	71	Other places	Sedulur Lighting	RT.2/RW.3
+-7.07409	112.39301	54	Other places	Terminal Lamongan	Lamongan
+-7.07434	112.33700	54	Other places	Warnet rizky banjarmadu	banjarmadu
+-7.07473	112.33751	28	Cafe	Atalata Kopi	Jl. Raya Ps
+-7.07616	112.38300	24	Restaurant	Warung Ratu Mie Ayam Pojok	Jl. Raya Turi
+-7.07628	112.35030	31	Other places	Njawol Stadion	Dusun Ndungus Desa Geger Kecamatan Turi Kabupaten Lamongan
+-7.07633	112.38302	26	Restaurant	Bakso Joko Tingkir	Jl. Raya Turi, RT.01/RW.01
+-7.07638	112.37776	15	Shop	Kali Piengsengan	Lamongan
+-7.07641	112.37496	41	School	Yayasan Pendidikan dan Pengajaran Mandiri	JL. Raya Kruwul, No. 61, Turi
+-7.07671	112.38300	4	School	SPMAA Pusat Lamongan	Jl. Raya Desa Jl. Raya Turi No.61, RT.1/RW.1
+-7.07675	112.38320	51	Other places	Distributor Resmi Nasa Turi	Jalan Raya Lamongan-Babat 67
+-7.07686	112.31883	7	School	SD Negeri Pajangan	Jalan Dr. Sutomo 1
+-7.07709	112.31773	28	Shop	Agen Theraskin Lamongan	Pajangan 001/001 - Sukodadi
+-7.07757	112.33644	59	Car and motorbike	SJM Garage	Lamongan
+-7.07778	112.39119	48	Shop	BestiPhone	Lamongan
+-7.07797	112.33652	4	Hospital	Klinik Mahirah Medika	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan
+-7.07838	112.33617	39	Cafe	Warkop Heri	Jl. Raya Ps. Sungelebak Karanggeneng Lamongan
+-7.07907	112.30814	14	Cafe	Warung Rowo Kuwanon	kuwanon babatkumpul
+-7.07910	112.30816	14	Cafe	Warung Kopi Telogo	kuwanon,babatkumpul
+-7.07963	112.38135	21	Restaurant	Bakso Kotak Lamongan	Jl. Raya Turi, RT.6/RW.1
+-7.07987	112.38123	14	Shop	Toko Gumilang	Jl. Raya Turi RT.06 RW.01 Ds. Turi Kec. Turi Kab. Lamongan
+-7.07999	112.38106	65	Other places	Toko Kasmuri Pertanian & Perikanan	RT.06/RW.01
+-7.08027	112.33566	51	Other places	Perumahan Syariah Lamongan	jl. urip sumoharjo sukodadi Lamongan
+-7.08081	112.38069	37	Government office	Balai Desa Turi	Lamongan
+-7.08136	112.37890	41	Other places	Al-Mubarokkah	Desa Turi Kecamatan Turi
+-7.08137	112.37890	20	School	MA. Maarif 6	Putatlor Turi
+-7.08137	112.37890	32	School	TK Aisyiyah Bustanul Athfal	Lamongan
+-7.08137	112.37890	41	Other places	Desa turi	turi lamongan
+-7.08137	112.37890	53	Other places	Lala MUA	Dsn. Berasan RT 1 RW 3 Desa Kemlagilor, Kecamatan Turi Lamon
+-7.08246	112.33112	39	Other places	SMPN 2 Sukodadi	Jalan Sukolilo, Sukodadi, Banjaran, Banjarejo, Kec. Lamongan
+-7.08410	112.33224	52	Other places	Kolam renang MALINDO lowayu dukun gresik	Ds lowayu
+-7.08441	112.33441	36	Other places	Day Clean Laundry	Jl. Urip Sumoharjo
+-7.08450	112.38322	37	School	MTsS Darussalam	Getung, Tawangrejo, Turi
+-7.08462	112.38406	39	Other places	Aisyah Project	Lamongan
+-7.08486	112.33401	33	Cafe	Warkop Ijo 78	Jl. Urip Sumoharjo No.101
+-7.08495	112.33407	52	Other places	Star Media Production	jl urip sumoharjo sukodadi (desa sukolilo)
+-7.08543	112.33993	33	School	MIS Choiriyah Sidogembul	Lamongan
+-7.08556	112.33249	39	School	SD Negeri Sukodadi 2	Jalan Pandu 1
+-7.08626	112.32710	69	Other places	MI Ma'arif NU Sukolilo	Lamongan
+-7.08662	112.33449	8	School	SD Negeri 01 Tlanak	Jalan Desa Tlanak
+-7.08693	112.36988	54	Other places	SD Negeri Tawangrejo 1	Dusun Kauman Desa Tawangrejo
+-7.08698	112.39841	33	Cafe	Ceketer cafe	CandiPari Gg.4
+-7.08717	112.33315	17	Restaurant	Wss Mbahkung	Lamongan
+-7.08718	112.39587	24	Cafe	warkop bang jhon	gabus
+-7.08732	112.39683	6	School	MI Mambaul 'Ulum Candipari	Dsn. Candipari Ds. Tambakploso Kec. Turi
+-7.08745	112.32796	20	Beauty and barber	Mraskin glow Lamongan	Ds.Pajangan Rt 2 Rw 3 ,kec.sukodadi
+-7.08754	112.33325	32	Other places	Mebel Jaya Makmur	Jl. Urip Sumoharjo No.313
+-7.08784	112.33892	30	Hotel	Pagak Sidogembul	Rt 2 Rw 3
+-7.08890	112.31653	26	School	TK Bunga Harapan Karangrejo	Sukodadi
+-7.08898	112.31347	37	Cafe	Warkop 2 Putra	Jl. Dusun Kebo Cilik Rt 03 Rw 06 Kek
+-7.08952	112.35500	25	School	SD Negeri Wangunrejo	Lamongan
+-7.09012	112.33224	32	Restaurant	Warung Sego Sambelan Mbahkung	Jl. Urip Sumoharjo, RT.01/RW.01
+-7.09048	112.32074	45	Other places	La Frame	dsn Nogo rt1/5 ds Sukolilo kec Sukodadi
+-7.09057	112.33232	5	Cafe	SATYA kedai	Jl. Urip Sumoharjo
+-7.09082	112.31627	39	Mosque	Masjid At Taqwa	Lamongan
+-7.09117	112.33176	34	Travel	Mekar Jaya Karoseri	Jl. Urip Sumoharjo No.65
+-7.09122	112.33175	28	Shop	Agen Theraskin Lamongan	Pajangan 001/001 - Sukodadi
+-7.09127	112.31110	40	Other places	Swimming Pool WBA Kebonsari	Kebonsari, RT 01
+-7.09147	112.32491	31	Mosque	Masjid Nurusshobah	Lamongan
+-7.09160	112.33166	62	Other places	Kantor sekretariat senkom mitra polri	Jl. Urip Sumoharjo No.37, RW.1
+-7.09199	112.31184	49	Other places	Phoenix Lamongan Bird Farm	Lamongan
+-7.09210	112.31380	6	School	Smks Telekomunikasi Sabilillah	JL. RAYA KEBONSARI
+-7.09224	112.31371	40	Other places	Balai Desa Kebonsari	Unnamed Road
+-7.09230	112.33164	23	Shop	Rifqi jaya alumunium	jalan urip sumoharjo kecamatan sukodadi
+-7.09252	112.31890	18	School	Ponpes Roudlotul Quran	Lamongan
+-7.09258	112.31521	30	Other places	CV. Bunga Tani Grup	Jl. Veteran No.01
+-7.09259	112.33167	2	Shop	BOSS Gorden Lamongan	Jalan Urip Sumoharjo 108
+-7.09280	112.32284	12	Restaurant	Pasar Sumlaran	Lamongan
+-7.09294	112.33151	11	Shop	BJ PLAFON lamongan	Jl. Urip Sumoharjo No.42
+-7.09295	112.32708	18	Government office	Kantor Kecamatan Sukodadi	Lamongan
+-7.09307	112.31806	33	School	Pondok Pesantren Sabililah Putri	Jalan Raya Kebonsari
+-7.09320	112.33150	34	Other places	Awan Adventure (Rental Alat Camping)	Jl. Urip Sumoharjo No.40, RT.01/RW.01
+-7.09321	112.31866	59	Other places	SMP Sabilillah Lamongan	Jalan Raya Kebonsari
+-7.09332	112.32403	26	Other places	Yebe Gadget	Jln. Raya
+-7.09333	112.32400	16	Cafe	Opsi Coffee	Lamongan
+-7.09333	112.32407	7	Restaurant	Warung Cak Inung	Jl. Panglima Sudirman No.56
+-7.09334	112.32494	48	Other places	MTs Ma'arif NU	Jl. Panglima Sudirman No.130
+-7.09335	112.33129	14	Shop	Ayx Music studio N Shop	Jl. Urip Sumoharjo No.18
+-7.09337	112.32530	12	Cafe	Warkop Dan Bakso Jones Free Wifi	Jl. Raya Gresik - Babat No.42
+-7.09339	112.32355	61	Other places	Majelis Ulama Indonesia	JL Panglima Sudirman 62253, RT.02/RW.01
+-7.09340	112.32152	32	Other places	PT Linggar Jati Indonesia	Ruko Kartini, Jl. Panglima Sudirman No.67
+-7.09340	112.32335	38	Shop	Citra Alam Sejati UD	Desa Madulegi, RT. 08 RW. 01, 62253
+-7.09340	112.32480	7	School	SMK NU 1 Sukodadi	Jl. Raya Gresik - Babat No.42
+-7.09344	112.33060	17	Mosque	Masjid Sabilillah Sukodadi	Telon Sukodadi
+-7.09344	112.33130	42	Restaurant	Dapursiijah	Jl. Urip Sumoharjo No.30
+-7.09347	112.31549	35	Sport	JPmx Academy	Jl. Kragan - Rembang - Surabaya
+-7.09347	112.32571	14	Cafe	Kaikai Homefood	Jl. Panglima Sudirman No.40a
+-7.09348	112.32574	39	Other places	Fawwaz Photocopy	Jl. Panglima Sudirman No.40a
+-7.09349	112.32219	26	Park	Taman Lamongan	Sukodadi
+-7.09349	112.32613	24	School	PT. Linggar Jati Indonesia	Jalan Panglima Sudirman 43
+-7.09349	112.32613	50	Travel	Radja Tiket	Jalan Panglima Sudirman 33
+-7.09352	112.32597	34	Other places	Puskesmas Sukodadi	Jl. Panglima Sudirman Jl. Raya Gresik - Babat No.39
+-7.09352	112.32610	29	Other places	POLSEK Sukodadi - Lamongan	Jl. Panglima Sudirman
+-7.09356	112.31727	43	Shop	Queen juice	Jalan Raya Lamongan-Babat 6
+-7.09359	112.30522	32	Other places	Smp N 1 Pucuk	Jalan Raya Lamongan-Babat
+-7.09359	112.37562	71	Other places	Sedot WC Lamongan	Sukorejo
+-7.09362	112.31717	55	Other places	SCT Group	Kebonsari
+-7.09363	112.31692	7	Restaurant	Warung Bu Khotijah	Jl. Raya Kebonsari No.23
+-7.09365	112.32206	36	Cafe	Warung kopi	Jalan Raya
+-7.09371	112.32639	29	Shop	Daffi lamongan	ds. banjaran rt/rw 01/03 desa banjarejo kec. sukodadi
+-7.09371	112.32639	46	Other places	Persewaan Kamera Lamongan	DS pucuk RT 1 RW 3. belakang pasar pucuk Lamongan .\n\nWA: 0
+-7.09373	112.32183	36	Other places	Stasiun Sumlaran	Lamongan
+-7.09377	112.31508	4	Restaurant	Soto Phitik Jowo Cak Wakhid	Jl. Raya Kebonsari, RT.01/RW.3
+-7.09377	112.33118	44	Shop	Toko Citra Media	Jl. Urip Sumoharjo No.16
+-7.09379	112.32327	53	Other places	Kost Tiga Putra	Jl. Raden Wijaya, RT.04/RW.05
+-7.09383	112.30039	33	Other places	PT Kayan Wood Industries	Jl. Raya Gresik - Babat No.KM 58, RW.3
+-7.09383	112.32307	70	Other places	MI Hidayatul Mutaalim	Jalan Brumbun
+-7.09384	112.31189	-2	Indomaret	Indomaret Raya Sukodadi	8f8d80a8cc2d29a
+-7.09384	112.32264	4	Cafe	Rail Coffee	Jl. Raden Wijaya, RT.04/RW.06
+-7.09388	112.33102	31	Beauty and barber	Salon Sundari	JL Urip Sumoharjo, No. 19, Sukodadi Sukodadi
+-7.09394	112.32286	61	Other places	Sekolah Menengah Pertama Negeri Kalitengah	Jalan Raya Karang Geneng
+-7.09394	112.32722	14	Restaurant	Warung putri kembar	Jalan Panglima Sudirman Jalan Raya Sumlaran No.Kel
+-7.09394	112.32722	17	Restaurant	Ayam Bakar Putri Kembar	Jl. Panglima Sudirman Jl. Raya Sumlaran No.Kel
+-7.09395	112.33009	1	Car and motorbike	Surya Gemilang Motor Lamongan	Jalan Panglima Sudirman 33
+-7.09395	112.33089	14	Shop	Mebel Jaya Makmur 2	Jalan Urip Sumoharjo 1
+-7.09395	112.33089	25	Shop	Toko Rifqi Jaya	Jalan Urip Sumoharjo 1
+-7.09396	112.31100	6	Hotel	Pondok Pesantren Islam Putra Ar-Raudloh	Jl. Pajangan, RT.03 RW.03, Singosari Timur Kebonsari, Sukoda
+-7.09396	112.32564	8	Cafe	Station Coffee	Jalan Raya
+-7.09396	112.32880	66	Other places	PT. Bumi Putra	JL Jend Sudirman
+-7.09403	112.31012	32	School	SDN Kebonsari	Lamongan
+-7.09404	112.33778	71	Other places	SDN.Sidogembul	Dusun Talun Desa Sidogembul Kecamatan Sukodadi
+-7.09405	112.32726	39	Cafe	Jotin Coffe 42	Jl. Panglima Sudirman Jl. Raya Sumlaran No.Kel
+-7.09406	112.31483	29	Other places	Stokis Nu Amoorea Lamongan JATIM	Jalan Raya Lamongan 33
+-7.09410	112.32600	31	Church	Majelis Talim Kendhali Sodo	Lamongan
+-7.09426	112.32242	20	School	SMPM 11 Sukodadi	Lamongan
+-7.09427	112.32928	37	Cafe	Warkop Let's Go Go	Jl. Panglima Sudirman, RT.01/RW.1
+-7.09432	112.32233	3	Mosque	Masjid Darussalam Muhammadiyah	Jl. Raden Wijaya No.19
+-7.09436	112.30588	62	Other places	Anton Ayah Eno	Lamongan
+-7.09437	112.30744	28	Travel	Lamongan	Lamongan
+-7.09439	112.32257	46	Other places	SMA Muhammadiyah 8	Lamongan
+-7.09439	112.33167	-5	Indomaret	Indomaret Telon Sumlaran	Jl. Raya Gresik - Babat No.13
+-7.09441	112.33124	36	Other places	Generus_Jirekan	Dusun Jirekan Desa Balungtawun Kecamatan Sukodadi Kabupaten
+-7.09441	112.33124	47	Other places	HMS Music Studio	Jalan Raya Lamongan 33
+-7.09443	112.31640	47	Other places	Lapangan SAMS singosari	Lamongan
+-7.09446	112.33085	53	Other places	Pertigaan Sukodadi ( Telon Sumlaran )	Jl. Nasional 1 No.47
+-7.09451	112.33186	13	Cafe	Telon Sumlaran	Telon Sumlaran Lamongan
+-7.09455	112.32275	5	Cafe	Kuntho Coffee	Jl.Jokotingkir Stasiun Sumlaran
+-7.09457	112.32265	53	Other places	Kantor Urusan Agama (KUA) Sukodadi	Lamongan
+-7.09459	112.31143	43	Other places	Fatimah Kids and Baby Spa	JALAN RAYA SUKODADI, KEBOH KECAMATAN No.DUSUN, RT.002/RW.001
+-7.09465	112.33177	14	Shop	Reza Optik	Jalan Jenderal Sudirman 82
+-7.09477	112.33299	34	Car and motorbike	Planet Ban Raya Talun	Jl. Raya Talun 45 RT 02 RW 02 Kelurahan : Sidogembul Kecamat
+-7.09478	112.33291	34	Restaurant	Rumah Makan Cak Gatot	Jl. Panglima Sudirman
+-7.09478	112.33318	-17	Alfamart	Alfamart	Sukodadi
+-7.09482	112.32168	7	Mosque	Masjid An Namiroh (LDII)	Lamongan
+-7.09482	112.33347	87	ATM	ATM Bank Mandiri	Jl. P.Sudirman RT.001 RW.001, Sukodadi
+-7.09482	112.33588	10	School	SD Negeri Sidogembul	Ds Talun Sidogembul
+-7.09486	112.32596	42	Other places	Janitra Tour Organizer	Jl. Gajah Mada No.34
+-7.09494	112.30345	47	Cafe	Waroeng Yogie Naufa	Jl. Desa Paji Rt 03 RW 02 Kel
+-7.09494	112.33302	7	Restaurant	Putradana Buah II	Jalan Raya
+-7.09501	112.30333	30	Other places	SD Muhammadiyah 1 Pucuk	Jl. Pantura No.151
+-7.09506	112.33581	54	Other places	Jati Mulya	Jalan Panglima Sudirman 24
+-7.09506	112.33581	59	Other places	Bank Pembangunan Daerah Jawa Timur Cabang Lamongan PT	Jalan Panglima Sudirman 24
+-7.09509	112.33518	23	School	Pondok Pesantren Raudlatul Muttaqin	Jl. Pantura No.38
+-7.09523	112.33562	8	Restaurant	JN Cafe and Resto	Jl. Panglima Sudirman No.24, RW.RT.01
+-7.09526	112.30045	42	Other places	SLB Bina Harapan	Jalan KH Samanhudi 37
+-7.09526	112.30265	63	Other places	Little Bhuu	RT.002/RW.003
+-7.09526	112.33192	1	School	Universitas Islam Darul Ulum Lamongan	Jl. Airlangga No.03
+-7.09539	112.33643	20	Shop	Manna Cell	Lamongan
+-7.09539	112.33690	16	Government office	Desa Sidogembul ,lamongan	Pagak Sidogembul Sukodadi Lamongan
+-7.09547	112.33693	16	Mosque	Masjid Al Mubarok	Jl. Nasional 1
+-7.09554	112.33115	14	School	Unisda Lamongan	Jalan Airlangga
+-7.09558	112.33723	37	Cafe	Warkop DP Coffee 22	Jl. Panglima Sudirman Sebelah Masjid Talun
+-7.09595	112.33182	29	Beauty and barber	Synna Salon	Jl. Airlangga No.23
+-7.09599	112.30316	32	Mosque	Masjid Jami' Al-Huda	Lamongan
+-7.09605	112.34113	-19	Gas station	SPBU Pertamina	Jl. Raya Gresik - Babat No.37
+-7.09611	112.32168	69	Other places	tintaluxe studio	Jalan Brawijaya 13
+-7.09622	112.34063	17	Restaurant	Soto Pom Talun	Lamongan
+-7.09627	112.30308	23	School	Smpn 1 Pucuk	Jalan Desa Paji 3
+-7.09627	112.30308	49	Other places	Toko kosmetika 24 lamongan	Jalan Desa Paji 3
+-7.09631	112.33173	42	Car and motorbike	SR Barokah Motor	jl.erlangga no 27
+-7.09634	112.30334	8	School	MI Nahdlatul Ulama Paji	Jl. Kyai Patih
+-7.09636	112.33189	22	Bank	BRI Unit Sukodadi	Jl. Airlangga No.15
+-7.09645	112.34150	-12	Gas station	Pom bensin blangit	Jalan raya babat
+-7.09654	112.33170	36	Shop	Mebel Putra Jaya Makmur	Jalan Airlangga 31
+-7.09664	112.35436	32	Other places	Perumahan Galadriel Regency	Kedangean - Surabayan - Sukodadi
+-7.09669	112.33163	8	Cafe	Ipokane	Jl. Airlangga No.33
+-7.09684	112.30296	32	Shop	naycraft	Paji RT 02, RT.02/RW.07
+-7.09687	112.39896	45	Other places	HK Professional Sound System BALUN	BALUN RT 05/ RW. 02, KEC. TURI. INDONESIA
+-7.09693	112.37400	3	Government office	Kantor Kecamatan Turi	Jalan Raya
+-7.09714	112.33153	2	Shop	Aerotech	Jl. Airlangga No.37
+-7.09716	112.34434	1	School	SIBS Lamongan	Jl. Veteran Kebonsari, Sukodadi
+-7.09716	112.34434	43	Other places	Bemfmipa Unisda	Gedung Rektorat Lantai 3 No. 318 Kampus UNISDA Jl. Airlangga
+-7.09716	112.34434	47	Shop	R2 olshop	Jalan Desa Sukodadi 19
+-7.09716	112.34434	50	Other places	Smk Nu 1 Sukodai official	Lamongan
+-7.09718	112.31441	30	Other places	Smks Kesehatan Insan Bhakti Husada Lamongan	RAYA LAMONGAN BABAT
+-7.09746	112.33137	41	Other places	Rumah Lensa / Persewaan Kamera Lamongan	Jalan Airlangga 11
+-7.09747	112.33150	43	Other places	Cinda Putra printing	Jalan Airlangga
+-7.09754	112.34670	71	Other places	UD Maju Lancar	Jalan
+-7.09779	112.33142	23	Shop	Rental Kamera Sukodadi	Jalan Airlangga Pertelon Sukodadi No. 28
+-7.09795	112.37124	26	Restaurant	Alfi Jaya Bakery	Unnamed Road
+-7.09805	112.35016	33	Other places	Kantor Notaris Ppat Nuke Sabilawati Sh Mkn	Jalan Raya Surabayan Timur 2
+-7.09813	112.33138	25	Shop	Arta Cell	Dsn Bugan Desa Kadung Rembug Rt 03 Rw 01\nGang tengah rumah
+-7.09852	112.36679	31	Restaurant	Warung mbak fiah	Kruwul rt 03, RW.01
+-7.09878	112.35226	18	Sport	Galeri Silat Predator Sport Production	Jl. Raya Kedangean Surabayan RT No.01, RT.01/RW.02
+-7.09886	112.33136	2	School	SMK PGRI Sukodadi	JL. Pud Menongo, No. 1, Sukodadi
+-7.09907	112.35486	34	Government office	Dinsosnakertrans Kab. Lamongan	Jalan Jaksa Agung Suprapto 7
+-7.09939	112.37337	40	Other places	Sewa HT Lamongan	Jl Raya Ds Turi Kec Turi Kab Lamongan Jawa Timur Indonesia
+-7.09945	112.35611	69	Travel	Travel Lia Jaya Sentosa	Jalan Raya Sukoanyar 40
+-7.09946	112.37379	3	Shop	Optik Assa Mandiri	Dsn. Kepatihan RT.01 RW.01 Ds. Sukorejo Kec. Turi
+-7.09948	112.35824	67	Other places	Madrasah Tsanawiyah Tasisut Taqwa	Galang, Sukoanyar
+-7.09974	112.35938	61	Other places	Kartar MAJU Bersama Dsn.Wudi	Dusun wudi, Desa Sukoanyar, Kecamatan Turi
+-7.09978	112.35697	53	Other places	Padepokan Iks.pi Kera Sakti Cab. Lamongan - Jawa Timur	Lamongan - Sugio
+-7.09980	112.36346	40	School	Yayasan Pondok Pesantren Baiturrohmah Drs Abdul Aziz	Jalan Sukoanyar Cokro
+-7.09983	112.35777	28	Other places	Polsek Turi	Jl. Raya Talun
+-7.09989	112.35542	35	Other places	Stasiun Surabayan	Lamongan

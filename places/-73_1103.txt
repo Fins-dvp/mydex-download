@@ -1,0 +1,960 @@
+-7.20052	110.39192	-11	Gas station	SPBU Pertamina Pakopen	Jl. Mayor Soeyoto
+-7.20054	110.38814	29	Place of worship	Pusdiklat Buddhis Bodhidharma Pusat	Jl. Mayor Soeyoto Jl. Saiman
+-7.20056	110.39190	8	Gas station	Pom Bensin Jimbaran	Jl. Mayor Soeyoto No.km 5
+-7.20062	110.38780	44	Other places	Lereng gunung ungaran	Gunung ungaran
+-7.20069	110.38979	13	Hotel	Miniatur Kampung Surga - PT NMA	Jl. Saiman, Kali Kembar, Pakopen, Bandungan, Kabupaten Semar
+-7.20069	110.39188	43	Other places	SA Karaoke Bandungan	Jl. Lemah Abang, Bandungan
+-7.20108	110.30171	8	Restaurant	Ripka Jaya Grosir	Jl. Piyanggang
+-7.20128	110.39188	32	Hotel	Hotel Permata Indah	Jl. Lemah Abang Bandungan No.35
+-7.20136	110.39171	2	Restaurant	Joglo Agung Resto and Gallery	Jalan Lemah Abang 6
+-7.20172	110.39168	1	Hotel	Hotel Abimanyu	Jl. Lemah Abang Bandungan
+-7.20263	110.31493	52	Other places	Monggo Mulyo Farm	Jl. Bantir Blok B Kemawi Sumowono
+-7.20266	110.30404	40	School	SD Negeri Piyanggang 02	Semarang
+-7.20272	110.38612	35	Travel	Putra maheswara tour organizer	Semarang
+-7.20280	110.39074	22	Hotel	Hotel Permata	Jl. Mayor Soeyoto No.18
+-7.20290	110.39581	53	Other places	Rumah Sehat Cipto Husodo	Jl. Kauman
+-7.20323	110.39111	15	Shop	Raja Bunga Aglonema	Semarang
+-7.20333	110.39120	3	Shop	Raja Bunga Anggrek	Jl. Jimbaran No.18
+-7.20362	110.39228	30	Sport	Lapangan Bina Taruna	Semarang Kabupaten
+-7.20383	110.34021	14	Place of worship	Candi Gedong Iii	Candi Gedong Songo
+-7.20426	110.39011	4	School	SDN Pakopen 02	Near, Jl. Jimbaran No.18
+-7.20427	110.39089	11	Hotel	Grand Panorama Hotel	Jl. Mayor Soeyoto No.KM. 6
+-7.20430	110.31886	5	Cafe	Liberate Bantir Coffee House	Prokimad Bantir, Blok A
+-7.20437	110.34025	52	Other places	Rias Gantari	Jl Candi Gedongsongo
+-7.20457	110.39071	1	Hotel	Hotel Panorama Bandungan	Jl. Jimbaran - Bandungan
+-7.20466	110.39051	31	Other places	Coblong Sayur Bandungan	Dsn. COBLONG, DS. PAKOPEN, KEC. BANDUNGAN, KAB. SEMARANG
+-7.20466	110.39051	35	Shop	Indosky parabola	Kp.Tanjung Sari
+-7.20467	110.38882	27	Hotel	Hotel Bromo Indah	Jimbaran
+-7.20479	110.38911	14	Hotel	Hotel Medison	jl Jimbaran sukorejo pakopen
+-7.20486	110.34066	14	Place of worship	Candi Gedong Ii	Candi Gedong Songo
+-7.20533	110.37819	39	Car and motorbike	Bengkel Pak Tris (Sidomukti)	Jalan ke Umbul, Atas SD
+-7.20533	110.38918	8	Hotel	Perengsari Indah	Jalan Lemah Abang
+-7.20549	110.37818	33	Hotel	Homestay Nana's	Semarang
+-7.20555	110.33776	37	Other places	Gunung Kedungsongo	Semarang Kabupaten
+-7.20579	110.38924	35	Mosque	Masjid Al Hidayah Bandungan	Semarang
+-7.20605	110.37882	33	Hotel	Homestay n'Dalem Adem	Jl. Goa Jepang
+-7.20620	110.38959	16	Restaurant	Pemancingan Pondok Indah	Jl. Mayor Soeyoto No.KM.4
+-7.20626	110.38982	37	Other places	Gunawan Teknik - Spesialist Pendingin	Dalam area parkir Pemancingan Pondok Indah, Jl. Mayor Soeyot
+-7.20632	110.36410	48	Other places	Gumuk Pereng Puteh	Lingk. Piyoto Jl. Pereng Putih
+-7.20674	110.31608	43	Hotel	Lupita Amanda PT	Ds Losari
+-7.20700	110.38921	8	Restaurant	WM. Lamongan Ryan Jaya	Jl. Jimbaran Tegalpanas
+-7.20756	110.38273	34	Travel	Septi Aji Management	Jl. Goa Jepang
+-7.20757	110.30931	51	Other places	UPK PNPM Kec. Sumowono	Desa Losari, Sumowono
+-7.20775	110.34193	7	Church	Gbi Aletheia	Jalan Magelang 141-143
+-7.20810	110.39927	58	Other places	Green House Santri Blater	Bondolan
+-7.20817	110.34173	2	Place of worship	Candi Gedong I	Jl. Ke Candi Gedong Songo
+-7.20840	110.30823	29	Sport	The Jagad Waroeng Olahraga	Jl. Watu Kenong
+-7.20844	110.31636	28	Park	Lapangan TNI	Bantir
+-7.20852	110.38824	34	Restaurant	Warung Makan Mbok Nah	Jl. Raya Lemah Abang KM 05 Jimbaran, Bandungan, Semarang, Ce
+-7.20889	110.31048	29	Shop	Derry Central Aksesoris	Jalan Ahmad Yani
+-7.20897	110.31211	14	Restaurant	Jaya Kembar Cafe	Jalan Kyai Minak Prakoso
+-7.20901	110.31068	26	Other places	MTs Nuril Huda Losari	Jl. Jend. Ahmad Yani No.15
+-7.20910	110.38997	53	Travel	Performa Tour	Jalan Raya Lemahabng No.KM 03
+-7.20914	110.31355	29	Mosque	Masjid Nurul Hidayah	Jl. Bantir
+-7.20922	110.31390	36	Shop	Jaya Kembar	Jl. Kyai Minak Prakoso
+-7.20923	110.31762	48	Restaurant	Mastah digital	Bantir, Desa losari
+-7.20950	110.39123	25	Travel	Bukit Bandungan	Semarang Kabupaten
+-7.20963	110.38805	15	Restaurant	Rumah Makan Jimbaran Indah	Jalan Jimbaran-Tegal Panas
+-7.20965	110.34167	36	Restaurant	Warung Sate Kelinci	Jl. Ke Candi Gedong Songo KM.1 No.16
+-7.20972	110.31299	19	Hotel	Bantir Hills	Bantir Losari
+-7.20998	110.34216	30	Other places	Gedong Songo Temple	Jl. Ke Candi Gedong Songo
+-7.21004	110.38750	26	Shop	Pasar Jimbaran	Jl. Jimbaran No.12
+-7.21025	110.38692	8	Shop	Duta cell jimbaran	Jl. Kalimosodo, Krasak, RT. 01 / RW. 03, Jimbaran, Bandungan
+-7.21028	110.38652	12	Cafe	Mr. Pudot Ocean vs Sempolan	Jl. Goa Jepang
+-7.21052	110.38858	31	Beauty and barber	Salon Valentin	Jalan Mayor Soeyoto,Jimbaran,Bandungan
+-7.21054	110.38661	23	Restaurant	Bakso Pak Mitro	Jl. Kalimosodo No.17
+-7.21090	110.34345	18	Cafe	Sanggar Kopi Gedong Songo	Darum
+-7.21132	110.38959	34	Shop	Waroeng Sepatoe	Jalan Jimbaran tegalpanas, Bandungan, Bawen
+-7.21146	110.38972	6	Restaurant	Omah Kuliner Punakawan	Jl. Jimbaran Tegalpanas
+-7.21148	110.38585	10	Pharmacy	Toko Obat Laras	JL. Raya Bandungan
+-7.21151	110.39281	5	School	SD Alam Azida	Jalan Jimbaran Km.01 Tegal Panas, Kelurahan Jimbaran, Kecama
+-7.21167	110.38995	21	School	RA Sabilul Huda	Jalan Jimbaran Tegalpanas No.05, RW No.Km 03
+-7.21173	110.39303	3	Restaurant	Pemancingan dan Lesehan Andheng-Andheng	Jl. Jimbaran Tegalpanas Jl. Agrowisata Mina Blater Jimbaran
+-7.21178	110.39302	43	Other places	Mako humas petamandala	jl witjitraland ruko A2 langenharjo kendal
+-7.21180	110.39020	20	Shop	Java Mesin Laundry	Jalan Jimbaran-Tegal Panas 1
+-7.21182	110.39017	23	Church	Gereja Katolik Bunda Maria	Jalan Jimbaran-Tegal Panas
+-7.21188	110.38576	20	Restaurant	Tungkubumi	Jl. Kalimosodo
+-7.21192	110.39507	20	Restaurant	Pemancingan joko tarub 01	Jalan Jimbaran
+-7.21201	110.39008	33	Other places	Dinesa Asih clinic	Jl. Jimbaran Tegalpanas
+-7.21208	110.38594	4	Hotel	Hotel Kartika	Jl. Bandungan - Lemah Abang KM. 3
+-7.21239	110.34271	31	Restaurant	Joglo Nglaras Resto	Jl. Ke Candi Gedong Songo
+-7.21239	110.39175	39	Hotel	Hotel Yonanda	Jalan Raya Jimbaran, KM 2
+-7.21252	110.39493	24	Restaurant	Pemancingan Cak Hendrik	Jl. Jimbaran Tegalpanas
+-7.21255	110.34450	39	Other places	Wisata Sunrise Hill Gedong Songo	Darum, Candi, Bandungan
+-7.21267	110.38837	56	Other places	Markas Satu Garasi	Semarang
+-7.21269	110.38525	35	Hotel	Hotel Yonanda	Jalan Mayor Soeyoto Km 6 Jimbaran Bandungan
+-7.21272	110.31958	38	Shop	Dark Art Creations	Jl. Sumowono - Boja
+-7.21273	110.38927	11	Hotel	Penginapan Griya Sidomukti	Blanten Kidul, Jimbaran, Bandungan
+-7.21281	110.39598	23	Restaurant	Pemancingan Sumber Agung 2	Semarang
+-7.21283	110.39647	38	Restaurant	Erni Cake & Puding	Blater Lor, RT.02/RW.06
+-7.21303	110.39692	13	Hotel	Pondok Blater	Semarang
+-7.21308	110.39103	46	Other places	Lapangan Jimbaran	Jl. Jimbaran Tegalpanas
+-7.21310	110.39702	32	Other places	SMP Gapuro	Pondok Pesantren Blater Gapuro
+-7.21314	110.39771	10	Restaurant	Pemancingan Pendowo	blater jimbaran
+-7.21317	110.38500	22	Restaurant	Warung Ndeso	Jl. Kalimosodo No.14
+-7.21318	110.39155	2	Hospital	Puskesmas Jimbaran	Jl. Raya Tegal Panas - Jimbaran Jimbaran, Sidomukti
+-7.21325	110.39200	40	Other places	Sunanstore	GBI Ambarawa, Jalan Dr Cipto 3
+-7.21325	110.39200	40	Other places	Sunanstore	jln dr cipto mangunkusumo km 02 bandungan,ambarawa, semarang
+-7.21331	110.39241	28	Restaurant	Pemancingan Joko Tingkir	Bandungan
+-7.21332	110.39217	26	School	MTS Sudirman	Jalan Jimbaran-Tegal Panas
+-7.21338	110.39346	28	Hotel	Pondok Wisata Umbul Sidomukti	Dsn Sidomukti
+-7.21340	110.31288	30	School	SD Negeri Mendongan	Semarang
+-7.21345	110.39345	33	Sport	Panorama Agro Sidomukti	Ds Sidomukti
+-7.21350	110.38452	12	Hotel	Hotel Frieda	Jalan Lemah Abang Bandungan No.Km 2, RW.5
+-7.21359	110.39610	30	Restaurant	Pemancingan Mas BEP	Krandengan, Sidomukti, Bandungan, Semarang, Central Java
+-7.21365	110.39705	46	Other places	PP Al-Mas'udiyyah Putra-Putri	Blater,bandungan
+-7.21382	110.30959	17	Restaurant	Bintang Rejeki Travellezza	8f8d8c75241d128
+-7.21387	110.39622	27	Restaurant	Pemancingan Sumber Agung	Semarang
+-7.21399	110.39109	4	School	SMP Negeri 1 Bandungan	smpn 1 bandungan, desa
+-7.21402	110.37681	30	Hotel	Griya FAMILIA	Dusun Talun, Gedong Songo,Bandungan
+-7.21403	110.39758	27	Sport	Pemancingan Kendali Sodo	Blater
+-7.21405	110.30960	30	Other places	Hafizh Elektronik servis	Mendongan, kec.sumowono
+-7.21412	110.39419	25	Shop	Yr Elektronik Om Yudi Axs Usa	Jl. Jimbaran Tegalpanas
+-7.21413	110.39693	25	Restaurant	Pemancingan & Lesehan Suharno 1	Semarang
+-7.21417	110.39367	17	Restaurant	Pemancingan MINA SARI	Jl. Jimbaran Tegalpanas
+-7.21442	110.39650	40	Other places	Wajik Suharno Jimbaran Bandungan	Blater Rt 02 / Rw O6 Jimbaran - Bandungan
+-7.21443	110.39458	54	Car and motorbike	Bengkel Motor Bang Karto	Jl. Jimbaran Tegalpanas No.17
+-7.21446	110.38522	4	Restaurant	Pondok Alam Bang Khohar	Jl. Jimbaran Tegalpanas
+-7.21446	110.39710	14	Restaurant	Pemancingan Suharno II	Semarang
+-7.21447	110.39706	42	Other places	Suharno 2 Pemancingan Blater - Jimbaran	Semarang
+-7.21449	110.38541	47	Other places	Sinar Abadi	Jalan Kendali Sodo
+-7.21451	110.39714	7	Restaurant	Rumah Makan dan Pemancingan Suharno 3	Jalan Jimbaran 4
+-7.21453	110.34563	2	Hotel	Sunrise Hill Gedong Songo	Darum Rt.01 Kel.Candi Kec.Bandungan Kab.Semarang
+-7.21453	110.34563	9	Sport	King Garden Bandungan	di Dusun Tlogosari, Desa Banyukuning, Kecamatan Bandungan, S
+-7.21484	110.39690	12	School	Al-Mas'udiyyah Putri	Blater, Jimbaran, Bandungan
+-7.21491	110.39722	28	Shop	QN Cell	Jalan Jimbaran-Tegal Panas KM/1
+-7.21492	110.38506	6	Hotel	Khayangan Hotel	Jl Kalinyamat
+-7.21515	110.39713	8	Restaurant	Pancingan Balongsari	Jalan Jimbaran-Tegal Panas 5
+-7.21544	110.34566	36	School	Madrasah Tsanawiyah Manba'us Sa'diyah	JL. Kalipawon, Km. 1, 5, Banyukuning, Bandungan
+-7.21563	110.36436	17	Cafe	Sky Garden Bandungan	Semarang
+-7.21575	110.36412	23	Restaurant	Pandan Resto	Susan Spa & Resort
+-7.21576	110.38462	8	Hotel	Hotel Kediri	Jl. Lemah Abang KM. 2 Candi
+-7.21576	110.38575	22	Hotel	Kartika Hotel	Sidomukti, Jimbaran
+-7.21591	110.36413	33	Other places	Susan Spa & Resort	Dusun Piyoto
+-7.21592	110.36430	14	School	LL satya wacana christian university	jl.diponegoro 52-60
+-7.21730	110.32436	27	Sport	Stadion Balong Sari	Semarang
+-7.21786	110.38378	6	Hotel	Kalinyamat Graha Hotel	Jalan Kalinyamat 3-5
+-7.21798	110.37759	17	Shop	Bergas Mina Sejahtera Fishery	RT.01/RW.04
+-7.21824	110.32069	26	Restaurant	Aayaa Cafe and Eatery	Jalan Diponegoro, Karang Wetan
+-7.21826	110.36264	42	Bank	Bank Mandiri	Jalan Gintungan 3
+-7.21832	110.32944	54	Mosque	Mushola Tajuk Dsn. Suruhan Jubelan	Semarang
+-7.21842	110.38562	28	Mosque	Masjid NURUL HUDA	Semarang
+-7.21857	110.36444	5	Hotel	Hotel Griya Pesona Bandungan Jawa Tengah	Semarang
+-7.21858	110.37770	44	Beauty and barber	Sanggar Rias Arum Sari	Semarang
+-7.21889	110.38108	31	Cafe	Iwakpreneur Cafe	Jl. Ke Desa Duren Ngablak
+-7.21896	110.36511	4	Sport	Jagat District	Jl. Gintungan Utara No.77
+-7.21902	110.36497	14	Restaurant	Rama Shinta Resto	Griya Persada Convention
+-7.21913	110.36620	5	Restaurant	Hydroponic Farm Griya Persada	Jl. Gintungan Utara No.77
+-7.21913	110.37716	21	Mosque	Masjid Nurul Huda	Desa, RT.02/RW.04
+-7.21915	110.32069	53	Other places	Toko Pertanian Makmur Bersama Sumowono	Jalan Diponegoro 33
+-7.21920	110.36520	1	Cafe	Kahyangan Terrace	Jl. Gintungan 77 Bandungan Kabupaten Semarang
+-7.21924	110.38380	17	Hospital	Klinik Iman Husada	Jalan Kendali Sodo
+-7.21927	110.32074	29	Hotel	terracassahotel	Jl. Diponegoro KM 0 Bandungan, Kab. Semarang
+-7.21933	110.32073	14	Restaurant	Rios Buah Segar	Jalan Raya Sumowono Boja
+-7.21935	110.34935	53	Other places	Ayra flower Farm	Semarang
+-7.21943	110.36431	2	Hotel	Hotel Giri Mulyo	Jalan Gintungan Utara No.79A, Bandungan
+-7.21951	110.36491	1	Hotel	Griya Persada Convention Hotel & Resort	Jl. Gintungan Utara No.77
+-7.21963	110.36023	3	Hotel	Amanda Hill Hotel	Bandungan Ambarawa
+-7.21967	110.35963	24	Hotel	Villa Eko Linda	Semarang
+-7.21982	110.36018	9	Hotel	Amanda Hills Hotel & Resort	Bandungan, Central Java
+-7.22006	110.36845	27	Mosque	Masjid Baituttaqwa	Jl. Beringin Raya
+-7.22010	110.36069	21	Hotel	Amanda Hills Hotel Bandungan	Jl. Nusa Indah
+-7.22021	110.38215	37	Restaurant	Hikmah Buah	Jl. Kalimosodo
+-7.22023	110.32078	32	Shop	Jaya Kembar	Jl. Bantir
+-7.22027	110.36473	23	Hotel	Hotel Wisma Sinar	Jl. Gintungan Utara No.40 - 42
+-7.22027	110.38313	31	School	Pesantren Ummul Quro'	Gedangan, RT. 01 RW. 08, Duren, Bendungan
+-7.22028	110.38232	25	Hotel	Hotel Surya Sari Bandungan	Jl. Kalimosodo
+-7.22037	110.34663	32	Hotel	El Shaddai House	Jl. Ke Candi Gedong Songo Jl. Dusun Talun No.Desa
+-7.22037	110.35995	1	Hotel	Louis Kienne Bandungan	Jl. Nusa Indah Dsn. Golak RT01/RW07
+-7.22051	110.31666	51	Other places	SDN Sumowono	Semarang
+-7.22065	110.36533	18	Hotel	Hotel Natalia	Jl. Gintungan Utara No.37 - 38
+-7.22072	110.32060	25	Other places	Pondok Pesantren Al-Iman	Jalan Sumowono-Boja, gang Kauman Raya Jalan Sukorono No.Km 0
+-7.22072	110.32938	62	Other places	SMA Virgo Fidelis Bawen	Jalan Palagan 59
+-7.22080	110.36561	2	Restaurant	Istana Kuliner	Jl. Gintungan Utara.18-22, Jetis, Bandungan, Kabupaten Semar
+-7.22103	110.32275	30	Clinic	Gedung KUA Sumowono	Jl. Pahlawan No.22
+-7.22103	110.32575	22	School	Baitul Munaja - Suruhan, Jubelan	Dsn. Suruhan, Ds. Jubelan, Kec. Sumowono
+-7.22107	110.32147	34	Shop	Jeack Plafon PVC	Jl. Sumowono - Boja
+-7.22117	110.32168	63	Other places	Mertaake Studio	Ruko Toko Sedar, Jl. P.Diponegoro Lt. 2
+-7.22122	110.36546	7	Hotel	Hotel Bandungan Semarang Gaya 5, 0888 02 65 65 65	Jalan Gintungan
+-7.22130	110.32286	37	Government office	Makam Pahlawan	Semarang
+-7.22132	110.34525	53	Other places	Pasar Legi Tegaron	Semarang
+-7.22136	110.34695	39	Hotel	Griya Familia	Jl.Raya Jl. Ke Candi Gedong Songo
+-7.22140	110.36976	47	Other places	Mawar Adem Ayem	Jalan Kalinyamat 151
+-7.22146	110.36655	0	Hotel	Wisma Gaya Bandungan	Jl. Gintungan No.6, Kel. Bandungan, Kec. Bandungan
+-7.22149	110.36999	32	Other places	AA Java Group Pub Karaoke dan Bar	Jl. Kalinyamat No.151
+-7.22153	110.37048	32	Hotel	Java Hotel	Jl. Citra No.03
+-7.22158	110.38080	24	Mosque	Masjid Mejing	Jalan Kendali Sodo
+-7.22165	110.32043	35	Other places	Panti Yatim Piatu & Fakir Hisyam Nur Musthofa - Sumowono Kab. Semarang	Jl. Khotib Anom 36 Desa Sumowono
+-7.22168	110.36449	24	Hotel	Mess Bank Mandiri Bandungan	Jalan Raya Ambarawa
+-7.22173	110.36632	6	Hotel	Kencana Hotel	Jl. Gintungan Utara
+-7.22174	110.32264	26	School	Alumni SMP Theresiana Sumowono	Jalan Pahlawan Sumowono Semarang
+-7.22176	110.36863	7	Park	Taman Rekreasi Bandungan Indah	Bandungan
+-7.22179	110.35369	5	Church	GBT Anugrah Allah	Unnamed Road
+-7.22179	110.37094	2	Hotel	Spot On Dewi Safitri Hotel	Jalan Mawar, Duren, Bandungan
+-7.22180	110.32255	48	Other places	Lapangan Sumowono	Semarang
+-7.22181	110.34669	37	Shop	Toko Bunga Gedong Songo	Semarang
+-7.22185	110.32629	6	Government office	Balai Desa Jubelan	JL. Palagan, No. 36, Sumowono
+-7.22185	110.37540	7	School	SDN Duren 1	Jl. Kendalisodo No.29
+-7.22190	110.37148	20	Hotel	Parahita Hotel	Jalan Kendalisodo 16
+-7.22191	110.36797	36	Hotel	New Bandungan Indah	Semarang
+-7.22192	110.35344	26	Hotel	Villa House Of Kimira	Depan GBT Anugrah Allah/Rumah Warna Putih, VILLA HOUSE OF KI
+-7.22193	110.37351	37	Park	Taman bunga	Bandungan
+-7.22193	110.37351	50	Other places	Karikatur semarang	Candi pawon
+-7.22194	110.38052	5	Hotel	Bandungan Homtel Indah	Jalan Raya Lemah Abang Bandungan km.6
+-7.22195	110.37009	33	Hotel	Hotel Kalinyamat Graha	Jalan Kalinyamat No. 3-5, Bandungan
+-7.22199	110.36756	28	Bank	BMT Hubbul Wathon Cab Bandungan	Lingk. Junggul RT 01/04 Bandungan Kab. Semarang, Lingkungan
+-7.22199	110.37189	27	Other places	Diamond Karaoke	Jalan Kendalisodo, Bandungan, jetak rt04 rw 02
+-7.22200	110.36857	29	Hotel	Capital O 1808 New Bandungan Indah	Jl. Veteran No.3
+-7.22200	110.37294	46	Other places	Regina Karaoke	Jalan Kendalisodo, Bandungan
+-7.22202	110.35555	51	Beauty and barber	Sholihah Wedding	Jl. Ampel Gading
+-7.22203	110.36854	18	Park	Water Park Gendro Sari Banyukuning Bandungan	Semarang
+-7.22205	110.37356	53	Car and motorbike	Bengkel Bubut Rapi Jaya	Semarang
+-7.22207	110.32555	44	Other places	Kolam Kurnia	Jalan Palagan 36
+-7.22207	110.36704	52	Beauty and barber	Kemuning salon & spa	Semarang
+-7.22208	110.36817	16	Hotel	Bandungan Indah Hotel	Semarang
+-7.22210	110.37037	6	Cafe	Ben's Cafe & Resto	Jl. Kendalisodo No.29
+-7.22211	110.37070	6	Hotel	Hotel Trikusuma Bandungan	Jl. Mayor Soeyoto No.22,Jetak,Duren, Bandungan
+-7.22213	110.37227	49	Other places	paradise karaoke	Jl. Kendalisodo No.64
+-7.22214	110.32739	30	Restaurant	Kedai Hotplate	Jl. Palagan No.184
+-7.22214	110.37070	16	Hotel	Java Inn Hotel	Jl. Kendalisodo No.38A
+-7.22216	110.32368	7	Government office	Dsn. Suruhan Jubelan	Jalan Suruhan, Jubelan, Sumowono
+-7.22216	110.37147	2	Hotel	Hotel Citra Dewi	305, Bergas Lor, Krajan
+-7.22217	110.36485	20	Clinic	Yayasan Villa Pemulihan Pelita	Jl. Gintungan Selatan RT. 01 RW. 01 Jetis, Bandungan, Kab Se
+-7.22217	110.37144	33	Other places	Karaoke Tiara Valentine	Tiara karaoke, Jl. Kendalisodo No.57
+-7.22217	110.37254	49	Other places	Java Music	Semarang
+-7.22218	110.36726	-23	Alfamart	Alfamart	Lainnya, Jl. Gintungan Utara No.37
+-7.22220	110.37331	26	Hotel	Hotel Srikandi	Semarang
+-7.22221	110.37024	6	Hotel	Tri Buana 1 Hotel	Hotel Citra Dewi 1, Jl. Kendalisodo No.36
+-7.22221	110.37035	30	Hotel	Wisma Pjka	Jl. Raya Bandungan
+-7.22222	110.32100	25	Restaurant	Aayaa Cafe and Eatery	Jalan Diponegoro, Karang Wetan
+-7.22222	110.32100	28	School	SMP ISLAM Sudirman Sumowono	Semarang
+-7.22222	110.32100	69	Other places	JURAQUIL	
+-7.22223	110.37036	59	Travel	Nirvana Tour and Travel	Jl. Kendalisodo No.50
+-7.22224	110.37045	59	Other places	Java Entertainment	Jl. Kendalisodo No.38
+-7.22225	110.37131	18	Hotel	Villa Joglo Ngunut	Jalan Alternatif 5
+-7.22225	110.37131	39	Other places	Ngawinan Jetis Bandungan	Semarang
+-7.22225	110.37131	42	Other places	Dusun Duren, Bandungan - Kabupaten Semarang	Semarang
+-7.22225	110.37131	6	Restaurant	Bakso pak brengos	Pasar bandungan
+-7.22226	110.37433	17	Government office	Kantor Desa Duren	Jl. Mayor Soeyoto No.KM 09
+-7.22227	110.32252	29	Other places	Polsek Sumowono	Jl. Pahlawan
+-7.22227	110.32455	2	School	SMPN 1 Sumowono	Jl. P.Diponegoro No.25
+-7.22227	110.37096	5	Restaurant	Warmob Bandungan	Jl. Kendalisodo No.45
+-7.22228	110.36708	30	Other places	Telkom Bandungan	Jl. Gintungan Utara No.41
+-7.22228	110.36716	2	Hotel	Hotel Griya Persada Bandungan	JALAN VETERAN
+-7.22229	110.32880	29	Restaurant	Wm bukit intan	Jl. Palagan Jl. Suruhan, RT.01/RW.01
+-7.22229	110.37032	5	Restaurant	Sate Joos Bandungan	Jl. Kendalisodo No.44, RT.03/RW.07
+-7.22229	110.37051	14	Hotel	Dwi Putra Hotel	Jalan Kendali Sodo 4
+-7.22229	110.37070	41	Other places	Kota Dingin Bandungan	Kota Dingin Bandungan
+-7.22231	110.37997	15	Shop	Siswanto Nursery	Jalan Lemah Abang Bandungan KM 1.5
+-7.22232	110.36973	19	Government office	Ngasem, Bandungan, Jawa Tengah	Ngasem
+-7.22233	110.32995	32	Restaurant	Bakso Super Jumbo	Jl. Palagan No.184
+-7.22233	110.37073	17	Hotel	Utomo 1 Hotel	Jalan Kendalisodo 34
+-7.22234	110.37043	25	Hotel	Hotel Ernawati	Jl. Kendalisodo No.35
+-7.22235	110.32909	36	Car and motorbike	Wa-One Exhaust Racing	Jl. Palagan
+-7.22236	110.37008	16	Hotel	Htl Utama. Bandungan Ambarawa	Semarang
+-7.22238	110.36742	16	Restaurant	Bubur Spesial Bandungan	Jl. Veteran
+-7.22240	110.33172	21	Cafe	Qii,coffee	Dusun logung, RT 03 RW 05. Desa Jubelan
+-7.22240	110.37456	10	Government office	Puskesmas Duren	Jl. Mayor Soeyoto No.19
+-7.22242	110.33024	29	Restaurant	Kampoeng Djawa	Jl Palagan, Bawen
+-7.22244	110.37015	21	Restaurant	Babe Resto	Sub. Terminal
+-7.22246	110.36847	15	Cafe	Bandungan - Ungaran, Semarang	Bandungan, Ambarawa Town
+-7.22247	110.32414	8	Restaurant	Ayam Bakar Bu Keke	Jalan P. Diponegoro, Sumowono
+-7.22247	110.32956	42	Other places	Ram Aquatic	Jl. P.Diponegoro, Suruan, Jubelan, Sumowono, Semarang, Jawa
+-7.22248	110.37039	26	Hotel	Ernawati Hotel	Jalan Kendali Sodo 35
+-7.22250	110.36908	29	Hotel	Sri Kandi	Jl. Kendalisodo No.3
+-7.22250	110.37964	30	Other places	Victory Karaoke Bandungan	Jl. Mayor Soeyoto
+-7.22251	110.36768	19	Hotel	Wisata bandungan	Bandungan
+-7.22251	110.36945	32	Cafe	Karna Coffee	Jl. Kendalisodo No.33
+-7.22251	110.37321	54	Other places	Karaoke Dynasti	Jl. NGASEM,alternatif No.1
+-7.22252	110.36951	17	Hotel	Hotel Utomo I	Jl. Kendalisodo No.33, RT.03/RW.04
+-7.22253	110.37379	35	Hotel	Hotel Dewi Ratih	Jl. Kendalisodo No.14
+-7.22254	110.36782	25	Restaurant	Tahu Campur Pasar Buah Bandungan	Jl. Jetis
+-7.22255	110.36943	17	Hotel	Mbandungan	Jalan Raya Bandungan 5
+-7.22256	110.36546	16	Hotel	Wina Wisata Bandungan	Bandungan Kabupaten Semarang Jawa Tengah
+-7.22256	110.36753	7	Hotel	The Resort Bandungan	Dusun Ngasem Desa Jetis Bandungan
+-7.22256	110.36840	43	Hotel	Dewi Ratih	Jalan Kendalisodo 37
+-7.22257	110.36801	6	Restaurant	Bakso pak brengos	Pasar bandungan
+-7.22258	110.32147	33	Restaurant	Warung Makan Damai Sumowono	Jl. P.Diponegoro
+-7.22259	110.36775	18	Restaurant	Sate Kelinci Pak Jenggot	Jl. Veteran
+-7.22264	110.36528	-7	Indomaret	indomaret bandungan	Semarang
+-7.22264	110.36765	11	Shop	Pasar Bandungan	Semarang
+-7.22266	110.32232	46	Other places	Sumowono Town Square	Jalan Diponegoro 15
+-7.22266	110.36683	12	Hotel	Wisma Com Inn	Jl. Tirtomoyo No.72
+-7.22266	110.36864	14	Restaurant	Hugo Chicken Bites & Coffee	Jalan Gintungan Utara 77, Jetis, Bandungan, Kabupaten Semara
+-7.22266	110.36864	24	Sport	Number One Billiard	bandungan
+-7.22266	110.36864	25	Hotel	Bandungantourism	bandungan
+-7.22266	110.36864	26	Other places	Dialogué Bar & Bistro	Jl. Gintungan Utara No.77, Jetis, Bandungan, Kabupaten Semar
+-7.22266	110.36864	27	Other places	Bayubajra Karaoke	Jl. Gintungan Utara No.77, Jetis, Bandungan, Kabupaten Semar
+-7.22266	110.36864	28	Hospital	Klinik Herbal Cipto Husodo	pakopen Rt02 Rw01 kec.Bandungan
+-7.22266	110.36864	36	Other places	susansparesort	Jalan Gintungan Utara Piyoto, Deso, Jetis, Kec. Bandungan
+-7.22268	110.36828	27	Hotel	Bandungantourism	bandungan
+-7.22270	110.39407	14	Restaurant	Warung Sakjose Sembako & Pupuk	Jl Gaton Mlilir RT 02 RW 02, Dusun Jurang Belik, Desa Mlilir
+-7.22274	110.32158	27	Shop	TB Mulyo Jati	Jl. P.Diponegoro No.5
+-7.22274	110.36648	38	Other places	Terminal Bis Wisata Bandungan	Semarang
+-7.22274	110.36741	26	Park	Alun-alun Bandungan	Jl. Tirtomoyo No.82
+-7.22275	110.36869	32	Hotel	Mustika 1 Hotel	Jl. Kendalisodo No.54
+-7.22276	110.36658	29	Shop	Legend cookies and snack	Jalan Tirtomoyo 72
+-7.22280	110.36710	19	Shop	Pasar Bunga Bandungan	Bandungan
+-7.22282	110.37955	21	Hotel	Hotel Seblender Indah	Jalan Raya Bandungan Lemah Abang Km.1,5
+-7.22283	110.36644	19	Government office	Kantor Kecamatan Bandungan	Jl. P.Diponegoro No.Km.0.5
+-7.22283	110.36700	18	Hotel	Villa kasih	Semarang
+-7.22283	110.37569	31	Hotel	Hotel Annisa	Jl. Kendalisodo No.mor 9
+-7.22285	110.36771	17	Restaurant	Bandungan kota dingin	Bandungan jawa tengah
+-7.22286	110.36068	24	Church	Gereja Katolik Bunda Kasih, Wilayah Bandungan	Jl. Nusa Indah
+-7.22290	110.36700	3	Restaurant	Restaurant Rina Rini	Jl. Tirtomoyo
+-7.22291	110.32667	37	Sport	Omah Barbell Gym	Semarang
+-7.22293	110.37495	22	Restaurant	wrg.pojok.ngganjel	jl mayor soeyoto 19 duren,kec bandungan
+-7.22294	110.37532	5	Hotel	Hotel Anggun	Semarang
+-7.22297	110.32169	-10	Indomaret	Indomaret	Jalan Veteran 3
+-7.22298	110.35313	0	Hotel	Green Valley Resort	Jl. Ampel Gading
+-7.22298	110.36626	23	School	TK Pancasila Bandungan	Semarang
+-7.22299	110.36762	22	Restaurant	Warung Sate Kelinci	Jl. Dr. Cipto No.56
+-7.22302	110.32156	5	Shop	Toko Mulyojati Sumowono	Depan Terminal Sumowono
+-7.22302	110.36948	14	Hotel	Hotel Aoe	Jl. Widosari, Jetis
+-7.22304	110.37294	44	Other places	Zahira Karaoke	Jl. Ngasem
+-7.22305	110.37885	24	Hotel	Hotel Jennita	Jl. Kalimosodo
+-7.22306	110.32153	33	Other places	Terminal Sumowono	Mepet Pasar
+-7.22308	110.32140	7	Minimarket	Bstore	Komplek Pasar Sumowono,lantai 2, Block B.12
+-7.22308	110.32207	56	Beauty and barber	Salon Ameera	sumowono
+-7.22311	110.32163	25	Restaurant	Bakso Pak Sarijo	Ps. Kambing Sumowono
+-7.22311	110.32208	36	Bank	Bank BRI UNIT Sumowono	Jl. Palagan No.05
+-7.22312	110.37005	3	Hotel	Flamingo Hotel	Jl. Widosari No.mor 5
+-7.22312	110.37502	21	Hotel	Dwi Putra Hotel	Jl. Kendalisodo No.4
+-7.22314	110.32214	28	Restaurant	Sate Kambing Joss	Jl. Palagan
+-7.22314	110.36827	38	Restaurant	Bakso Kawi Bandungan	Jl. Kendalisodo No.22
+-7.22315	110.36419	9	Hotel	Puri Kayana	Dusun Darum, Candi, Kec. Bandungan, Semarang, Jawa Tengah, I
+-7.22315	110.36806	35	Other places	Rumah Tenun Magelang	Jl.Raya Bandongan Km 7 Tonoboyo Bandongan 081129400905
+-7.22317	110.36424	10	Hotel	Hotel Pojok Sari	Jalan Sukorini No. 12, Banyukuning, Bandungan
+-7.22319	110.36964	17	Mosque	Masjid Jami' Annur	Semarang
+-7.22321	110.37071	30	Other places	Fortuna Karaoke	Jl. Widosari
+-7.22322	110.36512	11	Hotel	Hotel Permata Biru Cottage	Jl. Gintungan Sel. No.301
+-7.22322	110.36823	33	Shop	Toserba Dewi	Semarang
+-7.22323	110.37007	5	Hotel	Maya Bandungan Hotel	Jalan Widosari 35
+-7.22324	110.32259	6	Minimarket	Ita Minimarket and Arena Bermain Anak	Jl. Palagan No.10
+-7.22324	110.33042	37	Other places	Puskesmas Sumowono	Jl. Palagan No.45
+-7.22324	110.37073	36	Other places	Pesta Karaoke	Jl. Widosari
+-7.22325	110.36871	51	Beauty and barber	Kemuning salon dan spa	ngisor klengkeng, balai desa bandungan turun dikit ada gapur
+-7.22325	110.37017	27	Other places	Happy Rich Karaoke Resto & Billiard	Jl. Widosari No.2
+-7.22325	110.37017	58	Other places	Happy Rich Karaoke Resto & Billiard	Jl. Widosari No.2
+-7.22331	110.36820	35	Restaurant	Mie ayam bakso ojolali	Jl. Kendalisodo
+-7.22337	110.36816	39	Restaurant	warung makan Adem Ayem	Semarang
+-7.22337	110.39435	5	Mosque	Masjid Hidayatul Muttaqin	Jurang Belik, Mlilir, Bandungan
+-7.22338	110.36640	18	Hotel	Kusuma Madya Hotel	Jl. P.Diponegoro No.Km. 0
+-7.22341	110.33852	27	Hotel	Ponpes Kali Ngrowo	Semarang
+-7.22345	110.36803	38	Shop	Aneka Silver	Jl. Kendalisodo
+-7.22346	110.36594	4	School	SD Negeri Bandungan	Jl. P.Diponegoro No.KM 1
+-7.22347	110.37103	33	Other places	Khanza Karaoke	Jl. Widosari
+-7.22347	110.37688	14	Hotel	Hotel citra dewi 3	Jln.gintungan bandungan
+-7.22349	110.32146	51	Other places	UPK PNPM Kec. Sumowono	Desa Losari, Sumowono
+-7.22353	110.32155	52	Other places	Toko Pertanian Makmur Bersama Sumowono	Jalan Diponegoro 33
+-7.22354	110.32151	7	Shop	Joy Cellular	Jl. Jend. Sudirman
+-7.22355	110.32318	63	Other places	Mbah bari nyampuran	Semarang
+-7.22355	110.36430	39	Other places	Karanglo,kenteng Bandungan	Semarang
+-7.22357	110.36832	42	Restaurant	RM MORO SEBO Bandungan	Jalan Tirtomoyo 4
+-7.22357	110.37691	20	Hotel	Sport & Recreation by Griya Persada Convention Hotel & Resort Bandunga	Jl. Gintungan 77 Griya Persada Convention Hotel & Resort Ban
+-7.22357	110.37691	23	Restaurant	Rumah Makan Sekecho	Bandungan
+-7.22357	110.37691	26	Restaurant	Rama Shinta Resto	Jl. Gintungan No.77 Bandungan
+-7.22357	110.37691	31	Other places	SMK Theresiana Bandungan	Jalan Dokter Cipto 17
+-7.22363	110.36149	26	Hotel	Villa Ebony	Semarang
+-7.22363	110.36610	0	Hotel	Terra Cassa Hotel	Jl. P.Diponegoro No.KM 1
+-7.22364	110.38276	32	Mosque	Masjid Baitul Ma'ruf	Jalan Mejing
+-7.22368	110.32127	38	Other places	Halaman Pasar Desa Sumowono	Jalan Diponegoro 33
+-7.22368	110.36605	1	Hotel	Kusma Hotel Bandungan	Jalan Raya Bandungan Sumowono
+-7.22369	110.36353	11	Hotel	Hotel Rawa Pening	Semarang, Indonesia
+-7.22373	110.31815	45	Restaurant	Grubi Mekar Jaya	Jl. Sukoharjo No.59, RT.002/RW.006
+-7.22373	110.32144	2	Church	Gereja GSJA Sumowono	Nyampuran, Jl. Kyai Gusti No.16
+-7.22374	110.38200	43	Other places	Warung onlen bandungan	Semarang
+-7.22375	110.36574	27	Church	Gereja Kristen Jawa Bandungan	Terra Cassa Hotel, Jl. Sukorini No.184
+-7.22377	110.32029	19	Park	Kawasan Sumowono	Semarang
+-7.22385	110.36832	33	Restaurant	Sate Mbak Kutik	Jl. Tirtomoyo No.29
+-7.22388	110.39596	56	Other places	Keboen Angku	Jurang Belik
+-7.22389	110.32126	2	Restaurant	Pasar Sumowono	Jl. Jend. Sudirman
+-7.22389	110.37289	43	Beauty and barber	Salon Griya Sari	Jl. Ngasem
+-7.22390	110.32230	14	Restaurant	Lakupayu Tahu Bakso	Jl. kyai Gusti No.26, dusun nyampuran, sumowono
+-7.22397	110.32084	14	Restaurant	Yuyun Novitasari	Jalan Sukorini 9
+-7.22397	110.32147	14	Hospital	Klinik Rawat Inap Permata	Jl. Sukorini No.57
+-7.22398	110.36508	14	Hospital	Anugrah Medika	Jl. Sukorini No.184
+-7.22399	110.35518	15	Hotel	Villa Trawas Bandungan	Jl. Ampel Gading, Tangaran, Duren, Bandungan, Kabupaten Sema
+-7.22400	110.31773	61	Other places	Taman Baca Radhwa	Semarang
+-7.22400	110.36927	2	Shop	Trippy Vapestore	Samping Hotel Riana Baru, Jl. Kauman No.42
+-7.22402	110.33462	40	Sport	Lead Sport Apparel	Jl. P.Diponegoro No.Km.4
+-7.22403	110.32128	6	Restaurant	Toko Air Mancur Sumowono	Jl. Sukorini No.21
+-7.22404	110.36852	32	Other places	Radio Palapa FM	Jl. Tirtomoyo No.65
+-7.22406	110.36873	41	Shop	Cricket thrift	Jl. Dr. Cipto No.32
+-7.22406	110.37270	50	Other places	Number One VVIP Karaoke Resto & Bar	Jalan Alternatif, Jimbaran
+-7.22412	110.36863	52	Other places	Pop FM Ambarawa	Jalan Tirtomoyo 65
+-7.22420	110.37143	11	Church	Gereja Bunda Kasih - Bandungan	Semarang
+-7.22421	110.36891	33	Bank	Bank BRI UNIT Bandungan	Jl. Dr. Cipto Mangunkusumo Ruko No.2-3 RT2/7
+-7.22427	110.36211	14	Church	RR KSED	Jl. Nusa Indah No.15
+-7.22437	110.32092	9	Shop	Plamboyan Jilbab	Komplek Pasar Sumowono, Jl. Sumowono-Kaloran Kios Nomor 4
+-7.22438	110.35970	28	Sport	Golak Sport Center	Jl. Nusa Indah IV
+-7.22438	110.36610	26	Hotel	Villa Ebony	Bandungan
+-7.22441	110.34540	16	Shop	tbjeka	jalan beringin bandungan
+-7.22441	110.36923	9	Shop	Gadai Sakti Bandungan	Jl. Tirtomoyo No.44
+-7.22442	110.36922	39	Beauty and barber	Thata Salon	jalan tertomoyo
+-7.22447	110.32005	30	Restaurant	Pasar hewan Sumowono	Jl. Sukorini No.2
+-7.22448	110.36366	17	Government office	Kantor Kepala Desa Kenteng	Jl. Sukorini
+-7.22449	110.34557	33	Park	Celosia Happy and Fun	Jalan Gedongsongo Beroken Banyukuning Kec. Bandungan
+-7.22450	110.34542	38	Other places	Lereng Gedong Songo	Jln.Hadiningrat Sumowono-bandungan
+-7.22459	110.32057	20	Government office	Kantor Kecamatan Sumowono	Ktr. Kec. Sumowono, Jl. Jend. Sudirman No.12
+-7.22465	110.32084	7	Restaurant	Warung Makan Sumowono	Jl. Jend. Sudirman No.17
+-7.22466	110.36341	6	School	SD Negeri Kenteng 01	Jl. P.Diponegoro, RT.01/RW.01
+-7.22470	110.33720	15	Hotel	Ngonto Bandungan	Jl. P . Diponegoro II Ngonto Candi Bandungan Kab.Semarang
+-7.22472	110.33111	39	Other places	Guguk Jonggol	Semarang
+-7.22474	110.33462	34	Other places	Sekar Jagad Bunga Potong	Unnamed Road
+-7.22476	110.36961	45	Park	Lokasi shuttle bandungan ,tujuan gedongsongo,celosia,umbul sidomukti,d	Jl. Tirtomoyo No.32 bandunganrt4, RW.7
+-7.22477	110.37227	9	School	SMK Theresiana Bandungan	Jl. Dr. Cipto, Mangoenkoesoemo, No.1, Bandungan, Kab
+-7.22479	110.36158	0	Hotel	Hotel Azaya	Semarang, Indonesia
+-7.22486	110.37273	8	Shop	Griya Mozart	Jl. Ngasem No.1111
+-7.22491	110.32054	5	Restaurant	Rm Padang Pandan Wangi	Jl. Sukorini
+-7.22497	110.35791	9	School	SD Negeri 02 Duren	Jalan Kendali Sodo 3 RT. 3 RW. 3
+-7.22502	110.36349	41	Restaurant	Tahu Bandungan Ibu Ida	Jalan Sukorini
+-7.22503	110.32036	3	Restaurant	Pasar sayur	Jalan Sukorini 24
+-7.22503	110.36280	24	Restaurant	Rumah makan Anggara	Jl. Sukorini
+-7.22505	110.37257	30	Other places	Hidroponik Agrofarm Bandungan	Jl. Ngasem No.1111
+-7.22508	110.36294	14	Restaurant	Wisnu Jaya Durian	Jl. P.Diponegoro No.rt01 RW.01, Karanglo, Kenteng, Kabupaten
+-7.22510	110.33257	7	Cafe	Coffee 9	Jl. Raya Sumowono Bandungan No.184
+-7.22512	110.37111	17	Park	Water Park Gendro Sari Banyukuning Bandungan	Semarang
+-7.22516	110.33730	16	Mosque	Masjid Al-Iman Ngonto	Jl. Hadiningrat No.02
+-7.22519	110.32048	34	Other places	Western Union	Jl Sukorini No 18 Sumowono
+-7.22519	110.37010	6	Restaurant	Soto Betawi Bang Zaenal	Jl. Raya Ambarawa Bandungan No.81
+-7.22522	110.33528	6	School	MTs Al Bidayah Candi Bandungan	Jl. P.Diponegoro No.KM 4
+-7.22522	110.37026	28	Restaurant	Slamet	Semarang
+-7.22525	110.35597	14	Hotel	Vila Elroi Bandungan	Jalan Ampel Gading 7
+-7.22525	110.36810	13	Church	Gkj Bandungan	Semarang
+-7.22529	110.35271	18	Hotel	Wisma Theresia	Jl. Langen Harjo
+-7.22533	110.32036	52	Other places	Kantor Pos Sumowono	Jl. Sukorini No.18
+-7.22536	110.32018	30	Mosque	Masjid Darul Hikmah	Jl. Jend. Sudirman No.17
+-7.22538	110.35533	42	Other places	Villa Joekanie Bandungan	Semarang
+-7.22539	110.30988	1	Restaurant	waroeng pizza	Semarang
+-7.22541	110.37238	33	Shop	Galery Mozart	Jalan Ngasem rt1 rw1, Bandungan
+-7.22546	110.33292	46	Other places	Pondok Pesantren Edi Mancoro	Ds Bandungan
+-7.22548	110.37064	51	Other places	Warung bakmi margirencang 1 jombor	Jalan Tirtomoyo
+-7.22553	110.37077	34	Other places	Western Union	Jl Tirtomoyo No 16
+-7.22555	110.36244	25	Restaurant	Warung sate & rica rica kelinci Tanto tanti	Jl sukorini bandungan
+-7.22558	110.37012	14	Shop	Pusat Gadai Indonesia - Bandungan	Jl. Tirtomoyo
+-7.22560	110.36045	24	Travel	Bukit Bandungan	Semarang
+-7.22563	110.35583	17	Hotel	Villa Victory	Jl. Ampel Gading
+-7.22573	110.35545	52	Other places	Candi Wali Songo	Semarang
+-7.22579	110.35529	69	Other places	Lakon Gesang Decoration	Jalan Ampel Gading 7
+-7.22580	110.37193	14	Hotel	Bandungan-Kab.Semarang	Semarang
+-7.22585	110.36247	55	Other places	Catering Ibu Sri	Jl. Anggrek Raya Karanglo, RT.1/RW.1
+-7.22599	110.37181	30	Other places	Pesona Van Java Karaoke	Jl. Ngasem
+-7.22600	110.33852	64	Other places	Bidan ANA	Ngonto, Jl. Hadiningrat Jl. Raya Sumowono Bandungan
+-7.22605	110.36068	10	Hotel	Hotel Nugraha Wisata Bandungan	Jalan Raya Bandungan-Sumowono Km 1
+-7.22608	110.37167	33	Restaurant	Margi Rencang 1	Jl. Tirtomoyo No.4
+-7.22614	110.36722	7	Church	Gereja Pantekosta Immanuel	Jl. Kelinci Raya No.118
+-7.22614	110.37154	26	Bank	Koperasi Jasa Keuangan Syariah Inti Muamalat	Jl. Raya Ambarawa Bandungan
+-7.22621	110.36696	64	Car and motorbike	Bengkel Mobil Kang Toglik	Semarang
+-7.22621	110.37383	53	Other places	Hab Agrowisata	Jl. Cipto Mangunkusumo
+-7.22624	110.36695	39	Hotel	Griya Kenes	Jl. Dahlia No.2
+-7.22629	110.33648	17	Mosque	Musholla Al Hidayah	Jalan Pangeran Diponegoro 4
+-7.22630	110.37185	17	Hotel	Hotel Mutiara Indah	Jalan Tirtomoyo 3
+-7.22635	110.36098	9	Hotel	Rumah Retret Elika Bandungan	Jl. Sukorini
+-7.22641	110.36040	18	Restaurant	Bukit Alam	Semarang
+-7.22643	110.33972	17	Mosque	Mushola Al Istiqomah	Dusun Candi Rt:01 Rw:03 Desa
+-7.22644	110.36143	37	Restaurant	Rumah Makan Matahari	Sukorini Villako E, Karanglo, Bandungan, Jl. Kenteng
+-7.22660	110.35606	28	Hotel	Blue Mansion Villa	Jl. Ampel Gading No.9
+-7.22662	110.35570	28	Park	Susan Spa & Resort Park	Bandungan
+-7.22670	110.37141	40	Other places	Bandungan Pelabuhan pk Pabrik Kimcil Avatar SF Mr OB	bandungan
+-7.22671	110.36102	11	Restaurant	Tahu Bandungan Oom Shin	Jl. Raya Bandungan - Sumowono, Ambarawa (depan Hotel Nugraha
+-7.22671	110.36714	30	Mosque	Masjid Awalin Nur	Semarang
+-7.22674	110.31924	36	Restaurant	aileen19_snack	Jalan Sukorini 1
+-7.22674	110.35619	20	Hotel	Villa Charity Bandungan	Jl. Ampel Gading No.21
+-7.22676	110.35989	28	Restaurant	FULL HOUSE chicken noodles	Semarang
+-7.22676	110.36958	42	Minimarket	Senja Art	Jalan Tirtomoyo 2
+-7.22679	110.37069	36	Beauty and barber	NaturaWorld Official	Gamasan, RT.04/RW.02
+-7.22680	110.39855	26	Sport	Lapangan Tegalsari	Semarang
+-7.22683	110.36102	8	Restaurant	Tahu Serasi Bandungan	Bandungan
+-7.22694	110.36999	12	Restaurant	Prima freshmart	Jalan Segar II 9
+-7.22694	110.36999	24	Hospital	Wasir Klinik Safute	Jalan Surapati 2
+-7.22694	110.36999	42	Travel	Desa Keseneng	Blantir
+-7.22694	110.36999	52	Car and motorbike	Threxco Autocare	Jl. bandungan ambarawa km.5
+-7.22694	110.36999	6	Park	Ngasem flower park	Ngasem lor kec bandungan kab semarang
+-7.22696	110.39231	62	Other places	Kitchenset ambarawa	Kauman RT.03/RW.03
+-7.22708	110.31901	21	School	SMP Islam Sudirman Sumowono	Jl. Sukorini No.30, RT.03/RW.01
+-7.22710	110.36979	58	Other places	Gamasan	Semarang
+-7.22723	110.31878	40	Other places	Michelia Flower Garden	Michelia Flower Garden\nJl. Kenteng, Meijing, Duren, Kec. Ba
+-7.22723	110.34527	39	Car and motorbike	macmoo auto service	Jl Hadiningrat, Banyukuning
+-7.22728	110.36724	44	Other places	Balai RW Bandung Jero	Jl. Bima
+-7.22733	110.35548	5	Church	RR Syalom	Ampel Gading 26
+-7.22733	110.37363	-6	Gas station	SPBU 44.506.11 Jetis - Bandungan	Jl. Raya Ambarawa Bandungan No.KM. 43
+-7.22750	110.35719	22	Church	Griya Assisi	Jl. Ampel Gading
+-7.22765	110.34942	38	Other places	Lereng Gedong Songo	Jln.Hadiningrat Sumowono-bandungan
+-7.22765	110.36742	25	Sport	Lapangan Sepak Bola Mandiri	Linkungan, RT.05/RW.01
+-7.22767	110.35921	19	Hotel	Kusma Hotel	Jln. Diponegoro, Km.0
+-7.22769	110.36724	36	Shop	Warung Davizza	Jl. Bima
+-7.22775	110.34618	32	Restaurant	Rumah makan sekecho	Semarang
+-7.22777	110.31820	24	Sport	Lapangan Sudirman Sumowono	Jl. Sumowono-Kaloran
+-7.22778	110.34689	12	Cafe	Omah Kopi	Jl. Ke Candi Gedong Songo, Beroken, Banyukuning, Bandungan
+-7.22779	110.31871	38	Restaurant	Mie Ayam Lumayan	Semarang
+-7.22782	110.34671	1	Gas station	SPBU Pertamina 44.506.05 Bandungan	Jl. Raya Bandungan
+-7.22787	110.34650	12	Restaurant	Angkringan Sego Kucing Palbapang	Semarang
+-7.22795	110.34679	63	ATM	ATM BNI SPBU Bandungan 1	Jl. Bandungan - Gedong Songo
+-7.22807	110.35092	20	Hotel	Hotel Azaya Bandungan	Jalan Nusa Indah, Desa Kenteng Bandungan
+-7.22823	110.34701	10	Hotel	Pondok Pesantren An Nahdliyyah-Kupang Dukuh Ambarawa	Semarang
+-7.22823	110.37443	39	Beauty and barber	Griya Ikka Salon	Perum Pessona Residance C - 01 Jetis ,Ngasem - Bandungan
+-7.22824	110.36210	25	Restaurant	Pabrik Tahu Serasi	Semarang
+-7.22826	110.37386	44	Other places	Pessona Residence	Jalan Tirtomoyo 42
+-7.22832	110.35889	27	Other places	Polsek Bandungan	Jl. Sukorini No.24
+-7.22834	110.34460	4	Market	Pembibitan Hortikultura Zahrana Bertani	Dsn.Banaran Gedong Songo. Bandungan
+-7.22846	110.37796	66	Beauty and barber	Rhezqia Sasa Wedding Galeri	Jl. Ngasem
+-7.22849	110.37592	60	Other places	MAJU MIE FreshNoodles	jln.ngasem
+-7.22851	110.37529	25	Cafe	Warung Tepi Sawah Jombor Bandungan	Jalan Tirtomoyo 1
+-7.22856	110.35883	41	Other places	Clowok Bandungan	Jalan Sukorini
+-7.22861	110.35095	26	Restaurant	Pusat Oleh-Oleh Torakur	Jalan Sukorini KM1
+-7.22865	110.37858	48	Restaurant	BBQ Daebak	RT.05/RW.02
+-7.22871	110.35024	34	Restaurant	H&M Milkshake and Steak	Tarukan
+-7.22871	110.35620	44	Cafe	Tani Jaya	Jalan raya bandungan Km 2
+-7.22875	110.34760	15	Shop	tbjeka	jalan beringin bandungan
+-7.22886	110.34864	6	Restaurant	Wisata Kuliner Bandungan	Jalan Sukorini
+-7.22890	110.34956	33	Car and motorbike	Smooth Luxury Wash	Jl. Sukorini
+-7.22894	110.31796	43	Shop	Prioritas Sumowono	Jl. Jend. Sudirman
+-7.22898	110.31814	36	Hotel	Perum Citra Garden	Semarang
+-7.22905	110.31299	14	Restaurant	Tegalroto City	Sumowono
+-7.22906	110.36069	21	Government office	Villa Charity	Bandungan
+-7.22913	110.34812	21	Restaurant	Mi Ayam Bakso Kali Pawon	Tarukan RT07 RW 05
+-7.22927	110.34947	3	Cafe	Kebon Kencana Plants and Coffee	Dusun Tarukan, RT.03/RW.05
+-7.22929	110.34551	26	Mosque	Masjid Darussalam	Semarang
+-7.22940	110.35503	46	Other places	Kebun Bunga Pak Yoto	Dusun Jurang Desa Kenteng Kecamatan Bandungan
+-7.22944	110.35367	42	Other places	Gereja Kristen Jawa Bandungan	Jalan Sukorini 2
+-7.22960	110.36521	39	Other places	Karanglo,kenteng Bandungan	Semarang
+-7.22975	110.37345	16	Shop	Gudang Grosir Callista	Jalan Bandungan-Ambarawa. Atass Pasar sayur Ngasem/Jetis Ban
+-7.22979	110.38014	8	Park	Ngasem flower park	Ngasem lor kec bandungan kab semarang
+-7.22982	110.37399	20	Restaurant	Kuliner alun alun bandungan	Jalan Tirtomoyo 73
+-7.22982	110.37399	42	Other places	Taman Ternak Kelinci bandungan	Jalan Tirtomoyo 73
+-7.22987	110.31950	36	Other places	SMK Muhammadiyah Sumowono	Jalan KH Ahmad Dahlan 89
+-7.22993	110.38009	32	School	SD Negeri Jetis 02	Semarang
+-7.22997	110.37373	28	Shop	Sekretariat Ambarawa Tiger Club	Jl. Tirtomoyo
+-7.23001	110.31772	6	Restaurant	Warung Brongkos Kepala Kambing	jl.kauman kaloran temanggung
+-7.23014	110.37369	17	Travel	PO. Citra Dewi	Jl. Raya Ambarawa Bandungan Jl. Ngasem No.Km.1
+-7.23032	110.37680	37	Shop	Bunga potong Ain	Unnamed Road
+-7.23059	110.36936	27	Shop	Jack Parabola	RT.3/RW.3
+-7.23060	110.37517	17	Shop	Pasar NGASEM bandungan	Semarang
+-7.23061	110.37473	7	Restaurant	Soto kwali & kedai kopi Pak Yok	Ruko pasar sayur, Jl. Ngasem blok A No.03
+-7.23073	110.32121	31	Government office	Perumahan Bukit Sumowono Indah	Semarang
+-7.23085	110.31688	41	Mosque	Mushola Istiqlal	Semarang
+-7.23095	110.37453	16	Restaurant	Soto Betawi Bang Zaenal Bandungan	Jalan Raya Bandungan 77
+-7.23098	110.31651	16	Government office	Kantor Kepala Desa Lanjan	Kantor Desa Lanjan Kec Sumowono Kab Semarang Jawa Tengah
+-7.23103	110.31701	41	Other places	TK Pertiwi 30 Semarang	Semarang
+-7.23116	110.30254	51	Other places	Sumowono Bamboo Garden	Semarang
+-7.23117	110.31454	14	Cafe	D'Lanjan Rest & Coffee	Desa Lanjan, Jl.Sumowono-Kaloran, Kabupaten Semarang
+-7.23117	110.37456	14	Pharmacy	Apotek Nita Farma	Jalan Raya Ambarawa Bandungan
+-7.23122	110.37482	21	Government office	Kantor Kepala Desa Jetis Bandungan	Semarang
+-7.23127	110.35828	23	Hotel	Jade Vine Family Homestay	Jl. Dahlia Sakura, RT.02/RW.05
+-7.23153	110.37473	4	Shop	Sunanplafon pvc distributor	Jl. Dr. Cipto
+-7.23174	110.37500	35	Restaurant	Soto Ayam Dek Senyum Ngasem	Jl. Dr. Cipto
+-7.23179	110.35818	6	School	SDN Kenteng 02	Jl. Sukorini
+-7.23192	110.37504	67	Other places	Cuci mobil rifky rifka	Jl. Dr. Cipto No.23
+-7.23200	110.37512	42	Restaurant	Soto PK Bandungan	Semarang
+-7.23215	110.37514	25	Restaurant	Warung Makan Bebek Goreng Oke	Jl. Raya Ambarawa Bandungan No.23
+-7.23273	110.36480	23	School	Pondok Pesantren Al Khidzir	Semarang
+-7.23277	110.38014	9	School	MI Al Mina	Ngawinan Jetis Bandungan Bandungan
+-7.23307	110.38036	15	Market	Pasar Ngasem Jetis Bandungan	Dusun Jetis Kelurahan Bandungan Kecamatan Bandungan
+-7.23312	110.37627	3	School	TKIT Assalam	Jl. Ambarawa No.km.02
+-7.23324	110.37710	28	Other places	Ardy Photo	Jl. Tirtomoyo, Bandungan, Dusun Deso No.01/03
+-7.23356	110.37643	15	Shop	Dk Florist Bandungan	Jl. Ambarawa Bandungan Ngawinan Jetis
+-7.23362	110.30693	39	Other places	Gunung Cengek	Semarang
+-7.23377	110.38014	66	Other places	Alvin's Alpukat	Ngawinan rt 01/04
+-7.23394	110.35947	45	Other places	Desa Kenteng Bandungan	Jl. Bandungan-Sumowono
+-7.23412	110.37802	54	Beauty and barber	Bengkel Rambut Jentelmen	Bandungan
+-7.23430	110.38152	49	Other places	Kota Wisata Bandungan	Bandungan, Central Java Indonesia
+-7.23445	110.37771	15	Shop	Siswanto Nursery	Jalan Tirtomoyo 2
+-7.23460	110.37951	39	Other places	Smp It Alfalah Bandungan	Ngawinan Jetis
+-7.23474	110.37966	36	Car and motorbike	Cucian Mobil Yasmin Anisa	Jl. Raya Ambarawa Bandungan
+-7.23492	110.38666	27	Cafe	Warung Tepi Sawah Jombor Bandungan	Jalan Tirtomoyo 1
+-7.23500	110.36058	45	Other places	Pondok Pesantren Nurul Amal Kenteng Bandungan	Jalan
+-7.23507	110.32587	24	Mosque	Masjid Kalibanger	Jl. Ke Desa Genting
+-7.23518	110.38937	42	Other places	Kali Kupang	Semarang
+-7.23553	110.32661	44	Other places	Rosok komputer Semarang	dusun kalibanger, RT.02/RW.02
+-7.23566	110.38392	31	School	SMP Theresiana Bandungan	Jalan Tirtomoyo
+-7.23585	110.38111	38	Park	B.02 Art	dsn.jetis No.ds, RT.03/RW.06
+-7.23600	110.32638	39	Other places	Mbah Man Kalibanger (aansilanx)	Kalibanger
+-7.23600	110.32639	59	Other places	aansilanX	Semarang
+-7.23661	110.38521	3	Restaurant	Astoria Brew n Bite	Jl. Nusa indah Golak Bandungan
+-7.23662	110.38521	26	Other places	Louis Kienne Bandungan	Jl. Nusa Indah, Kec. Bandungan, Semarang
+-7.23672	110.34823	7	Restaurant	Banyukuning View	Jl. Banyukuning
+-7.23673	110.38525	25	Shop	Nusa Indah Nursery	Jl. Raya Ambarawa Bandungan No.Km. 03
+-7.23740	110.31860	60	Other places	Architecture Studio 86	Jl. Sumowono - Pingit KM.2 Dsn. Susukan, RT.04/RW.04
+-7.23744	110.38634	2	Hotel	Rama Shinta Resto Bandungan	Griya Persada Convention Hotel & Resort Jl.Gintungan No.77 B
+-7.23744	110.38634	20	Shop	Taman Bunga Celosia	Bandungan
+-7.23744	110.38634	23	Restaurant	Kepiting Nampol	jl goa Jepang sidomukti bandungan
+-7.23744	110.38634	25	Restaurant	Rumah Makan Sekecho	Bandungan
+-7.23744	110.38634	33	Other places	Susan Spa & Resort La Kana	Bandungan, Kab.Semarang
+-7.23744	110.38634	45	Other places	Fast Laundry Express	Bandungan Kel., Bandungan, Semarang, Indonesia
+-7.23744	110.38634	46	Car and motorbike	Ihsan. icus custom	ngasem krajan rt2 rw5 ke bandungan kab semarang
+-7.23744	110.38634	52	Other places	akbar_audio_085799909758	Dsn Manggung rt01 rw04 desa jimbaran kec bandungan kab semar
+-7.23744	110.38634	6	Hotel	Penginapan Griya Sidomukti	Blanten Kidul, Jimbaran, Bandungan
+-7.23750	110.37167	41	Other places	Kali Legawang	Semarang
+-7.23778	110.38789	34	Other places	Kedai Ayam dan Bebek Betutu Pak Bejo	Jalan Jenderal Sudirman 132
+-7.23802	110.38799	8	Shop	Insyafa Bunga	Jl. Raya Ambarawa Bandungan No.60
+-7.23821	110.39793	32	Other places	Anggur Teralis Ambarawa	Baran gunung, RT.02/RW.07
+-7.23828	110.38843	27	Hotel	SOTO Alang-Alang Bandungan	BANDUNGAN, jl.Tirtomoyo
+-7.23862	110.38924	36	Other places	Forbiden Farm	Semarang
+-7.23949	110.38994	15	Shop	Alesha Plant	Jalan Tirtomoyo 5
+-7.23985	110.39783	46	Other places	Klinik Pratama Choiri Husada	"klinik choiri husada" Baran Gunung 01/07 Baran
+-7.23990	110.39011	40	Other places	Wahid Bandungan Hotel & Resort	Jl. Tirtomoyo Ambarawa - Bandungan No.km. 3, Barandukun, Bar
+-7.23990	110.39011	6	Shop	GadaiSakti Bandungan	Jl.Tirtomoyo, Jombor, Jetis, Bandungan, Kabupaten Semarang,J
+-7.24101	110.39067	24	Restaurant	Toko Barokah Bu Yuli	Semarang
+-7.24121	110.39169	29	Shop	NASA Ambarawa	Jalan Ambarawa Bandungan KM 04 Desa Baran Dukuh Kidul (RT04
+-7.24161	110.32079	39	Other places	Pondok Pesantren Al Mas'udiyyah II Jambon	Jambon, Lanjan, Sumowono, Semarang
+-7.24334	110.31583	39	Other places	Gunung Pagu	Semarang
+-7.24354	110.39373	30	Cafe	Pathrap Coffee	Jalan Raya Bandungan, Semarang Kabupaten 50566, Indonesia
+-7.24357	110.39033	32	Church	Klasis Salatiga Bagian Utara	Jalan Anggrek III Panjang Kidul 1
+-7.24400	110.39787	70	Other places	Sewa Mobil	Jl. Raya Ambarawa Bandungan No.60
+-7.24407	110.39467	28	Hotel	Glamping Sunrise Hill	Semarang
+-7.24418	110.39496	28	Other places	SMP Negeri 1 Ambarawa	Jl. Bandungan No.42, Baran no BuKauman
+-7.24418	110.39687	71	Other places	Yayasan Sosial Djanoer Kuning	JL. Dr Cipto, No. 24 RT. 01/06, Ambarawa
+-7.24429	110.39481	30	Restaurant	Mie Ayam Bakso Wong Solo	Semarang
+-7.24438	110.32603	27	Other places	Peternakan Ayam Telur BK Farm	Dsn. Ngeséng Desa Banyukuning No.08, RT.02
+-7.24457	110.39781	44	Cafe	Pathrap Coffee	Jl. Raya Ambarawa Bandungan No.60
+-7.24473	110.32472	39	Other places	Gunung Tugu	Semarang
+-7.24481	110.39803	31	Other places	Day Art Tattoo Studio	Jl. Raya Ambarawa Bandungan No.km 3
+-7.24511	110.39844	8	Restaurant	Cafe Coy	Jl. Raya Ambarawa Bandungan No.60
+-7.24515	110.39845	24	Cafe	WaroenkCOY	Gembyang
+-7.24573	110.38170	26	Shop	Pasekan Cell	Semarang Kabupaten
+-7.24574	110.35297	6	School	SD Swasta Kanisius	Banyukuning, Jambu, Kaliwinong, Bandungan
+-7.24576	110.35506	11	Shop	ElBarkah Pakan	Jl. Menur 99 Jangglengan ,Banyukuning
+-7.24583	110.30054	38	Other places	Gunung Kepiting	Semarang
+-7.24619	110.38856	13	Government office	Gunung Gugon	Semarang Kabupaten
+-7.24688	110.38499	15	Car and motorbike	TRI JAYA Wheels	jl.jendral sudirman no 1 mijen,gedang anak rt 1 rw1,ungaran
+-7.24696	110.37169	58	Other places	Gayuz bangunan	Semarang
+-7.24743	110.37877	40	Other places	Desa tambakselo	TambakSelo Pasekan
+-7.24765	110.31644	28	School	Sdn Ngadikerso 01	RT.001/RW.001
+-7.24778	110.31016	14	Shop	D70 Anggreks	Semarang
+-7.24781	110.39836	33	Restaurant	Sabana Fried Chicken	Jalan Dr. Cipto Baran Gambyang Ambarawa
+-7.24854	110.35312	45	Other places	Desa Kenteng Bandungan	Jl. Bandungan-Sumowono
+-7.24862	110.35623	18	Hotel	Tlogosari Bandungan	Semarang
+-7.24907	110.39790	11	Cafe	Angkringan Ganendra	Jl. Dr. Cipto No.mbaran
+-7.24912	110.35731	22	Mosque	Masjid Nurul Iman Tlogosari	Semarang
+-7.24937	110.39825	39	Restaurant	Pak Jimin Es Degan	Jalan Dr. Cipto
+-7.24939	110.35406	30	Sport	Studio ardista	tlogosari banyukuning
+-7.25013	110.39192	28	Beauty and barber	Ambarawa tradisional barber	clove barbershop Kadipiro Pasekan
+-7.25043	110.32196	12	Cafe	Kube Suka Maju Jlegong	Dusun Jlegong Rt 03/04 Desa Ngadikerso Kec Sumowono Kab Sema
+-7.25124	110.31297	35	Other places	Kawedusan Village	kawedusan. ngadikerso
+-7.25125	110.31299	3	Shop	Nova Florist	Gondangan, Ngadikerso, Sumowono
+-7.25139	110.33915	37	Other places	Gunung Kantong	Semarang
+-7.25187	110.37561	67	Other places	Tri Karya Mukti. CV	JL. Kalipawon, No. 7-A, Panjang
+-7.25223	110.31750	38	Other places	Gunung Gedeg	Semarang
+-7.25262	110.39413	56	Other places	Badranaya Studio	Semarang
+-7.25278	110.36223	47	Other places	Gunung Srati	Semarang
+-7.25350	110.31371	37	Travel	Wisata Dieng jawa tengah Indonesia	Dieng Wonosobo
+-7.25467	110.39896	28	Cafe	Ten And Half Coffee	Semarang
+-7.25500	110.39840	26	Other places	Panti Wredha Maria Sudarsih	Jl. Gua Maria Kerep Jl. Tentara Pelajar
+-7.25505	110.39996	34	Other places	Taman Doa Gua Maria Kerep	P9VX+XXP, Kerep, Panjang, Kecamatan Ambarawa
+-7.25535	110.37399	29	Church	Gereja Kristen Jawa Pastori	Jalan Anggrek III 1
+-7.25537	110.39954	2	Church	Gua Maria Kerep Ambarawa Petapa	Jl. Tentara Pelajar
+-7.25546	110.37879	4	Mosque	Masjid Agung Palagan Ambarawa	Jalan MGR Sugiyopranoto
+-7.25548	110.39879	37	Restaurant	Bakso Sapi Mak Timbul Kios No. 21 Pujasera	Gua Maria Kerep
+-7.25585	110.39928	0	Hotel	Hotel Griya Wijaya	Jl. Tentara Pelajar No.90
+-7.25590	110.39966	14	Restaurant	Harapan baru mini market	Jalan Tentara Pelajar 23
+-7.25590	110.39972	24	Shop	Dade's Bubur	Jalan Tentara Pelajar 18
+-7.25591	110.39944	19	Shop	Oox Guitarmaker Ambarawa	Jalan Tentara Pelajar 90
+-7.25592	110.39967	47	Other places	PaPaPu Q - Pipe	Jalan Tentara Pelajar 90
+-7.25610	110.39802	29	Hotel	Arjuna Sari Hotel	Ds Bergas Kidul 37
+-7.25646	110.39996	6	School	SDN Panjang 4 Ambarawa	Jl. Gua Maria Kerep
+-7.25650	110.39972	5	Hotel	Griya Katarina	Jl. Tentara Pelajar
+-7.25652	110.39637	59	Other places	Bandha Ghara Reksa PT	Jalan PTP Ngobo
+-7.25653	110.39629	30	Hotel	Tiga Dara Hotel	Jalan Kalinyamat
+-7.25666	110.39594	30	Church	Gereja Sidang Pantekosta	JL Temenggungan I, No.26-B, RT 004/03
+-7.25681	110.37151	4	School	Sd n pasekan 3 kintelan	Mbulu sari dekat rumahnya pengek (gina anjar)
+-7.25682	110.37112	26	Other places	SDN Pasekan 03 Ambarawa	Jl. Tentara Pelajar
+-7.25713	110.39668	53	Other places	Congol	Semarang
+-7.25752	110.32822	41	Other places	Kali Kringin	Semarang
+-7.25769	110.37183	8	Car and motorbike	erka motors	Kintelan Jaten
+-7.25865	110.39260	47	Government office	Makam Dangkel	Semarang
+-7.25882	110.39294	39	Beauty and barber	Omah Warangan Gubug Sumber	Semarang
+-7.25883	110.39569	60	Travel	Ambarawa Tour Agency	Lingkungan
+-7.25889	110.36445	49	Other places	Gunung Sraba	Semarang
+-7.26022	110.39954	9	School	SMP Pangudi Luhur Ambarawa	Jl. Mgr. Sugiyopranoto No.191
+-7.26027	110.39957	14	Restaurant	RM. AA	Jalan Semarang - Temanggung
+-7.26031	110.39622	47	Other places	SMP Mater Alma Ambarawa	Jalan Mgr Sugiyo Pranoto 201
+-7.26035	110.39905	14	Shop	de ZARA Underwear	jalan sugiopranoto 193
+-7.26050	110.39916	34	Car and motorbike	Sekawan Jaya Motor	Jalan Mgr Sugiyo Pranoto 12
+-7.26052	110.39911	2	Cafe	SanKen Cafe	Jl. Mgr. Sugiyapranata S.I. No.23
+-7.26055	110.39989	1	Mosque	Masjid Agung Palagan Ambarawa	Jalan MGR Sugiyopranoto
+-7.26056	110.39935	2	Shop	Toko Cat Warna Abadi Ambarawa	Kranggan, Panjang, Kecamatan Ambarawa
+-7.26073	110.32521	40	Cafe	Teras Kopi Berani	Semarang
+-7.26083	110.39844	21	Restaurant	Catring Ayam Bakar Pak Trimo	Kios terminal ambarawa
+-7.26091	110.39805	14	Shop	Pusat Gadai Indonesia	Jl. Kalipawon,Panjang
+-7.26096	110.39816	60	Other places	Income Sukses Sejahtera	Jalan Mgr Sugiyo Pranoto 1
+-7.26100	110.32522	25	Other places	Sodong Lestari	Dsn Sodong Ds Genting Jambu Semarang Jawa tengah
+-7.26102	110.38950	34	Other places	Ngampin Regency	Perumahan
+-7.26103	110.39766	14	School	SMK Pertanian Pembangunan Kanisius	Jalan Mgr Sugiyo Pranoto 56
+-7.26104	110.39807	19	Attraction	Monumen Palagan	Jl. Mgr. Sugiyopranoto, Panjang Lor, Panjang, Kec. Ambarawa
+-7.26120	110.39719	0	Church	Gereja Santo Yusup Ambarawa	Jl. Mgr. Soegijapranata, No. 56, Sumber, Panjang, Kec. Ambar
+-7.26125	110.39777	7	Bank	BPR Adil Jaya Artha	Ruko Palagan Plaza No.9, Jl. Mgr. Sugiyopranoto
+-7.26128	110.39828	38	Restaurant	Einstein Corner Ambarawa	Jl. Naryoatmajan
+-7.26134	110.39683	45	School	Stekom Ambarawa	Jl. Semarang- Yogyakarta, Krajan Atas, Ngampin, Kec. Ambaraw
+-7.26135	110.39574	36	Other places	RR. Pangesti Wening ambarawa	Semarang
+-7.26140	110.39837	14	School	Foltus	Jalan Naryoatmajan 4
+-7.26146	110.39075	41	Car and motorbike	Bravo Asia Motor	Jalan Mgr Sugiyo Pranoto 183
+-7.26166	110.33736	5	Cafe	The Pakc Coffee Roastery	Jl. Raya Kalitangi, RT.02/RW.09
+-7.26171	110.38955	25	Sport	Lapangan Sepak Bola Ngampin	Semarang
+-7.26178	110.39656	25	Hospital	Klinik Mardi Rahayu	Jl. Mgr. Sugiyopranoto Jl. Kaliputih No.58
+-7.26187	110.39871	56	Beauty and barber	Jezz Salon and Beauty	Kalipawon rt 01 rw 05 no 21
+-7.26189	110.39300	52	Other places	Jasa Pembuatan Website di Ambarawa, Ungaran, Salatiga, Semarang	Jl. Sarjono RT.01 / RW.6 Rengas Tambakboyo, Kec. Ambarawa
+-7.26198	110.39300	1	School	SMP N 6 Ambarawa	Pluwang Desa Pasekan Kecamatan Ambarawa
+-7.26199	110.39056	56	Other places	SD Negeri Ngampin 1	Semarang
+-7.26201	110.39311	26	Car and motorbike	SG Artomoro Autocare	Jl. Sugio Pranoto No.73
+-7.26204	110.39298	16	Health	MITRA SEHAT Sejahtera	Bedono Krajan, Bedono, Kec. Jambu, Kabupaten Semarang, Jawa
+-7.26204	110.39298	19	Shop	Mr.DANIELLO SMG	Ambarawa, Semarang, Indonesia
+-7.26204	110.39298	28	Shop	Istana Interior Ambarawa	Semarang
+-7.26204	110.39298	5	Cafe	Kopi BIMA kab.Semarang	Kalimalang Desa kelurahan kec Jambu
+-7.26204	110.39298	53	Sport	Cargo IJX Ambarawa	Semarang
+-7.26204	110.39298	57	Other places	Harson Media	jl HM Noor
+-7.26204	110.39922	30	Beauty and barber	Ananda Griya Pengantin	Jl. Naryoatmajan No.42
+-7.26204	110.39983	10	Restaurant	Bebek Goreng Kremes Panjang	Jl. Naryoatmajan No.38
+-7.26208	110.38924	9	Government office	Kejaksaan Tinggi Amabarawa	Jl.Raya Ngampin Ambarawa
+-7.26208	110.39211	52	Other places	PT. Hasil Alam Satria	Jl. Mgr. Sugiyopranoto S.I No.91
+-7.26215	110.39392	58	Other places	PT Antera Jaya Abadi	Jl. Mgr. Sugiyopranoto No.69, RT.01/RW.06
+-7.26216	110.39117	5	Shop	Beljack Cell	Jl. Raya Semarang - Yogyakarta
+-7.26217	110.39582	14	Government office	Yayasan Marsudirini	Jl. Mgr. Sugiyopranoto No.68
+-7.26220	110.39552	18	School	SD Virgo Maria 1 Ambarawa	Semarang
+-7.26229	110.30672	34	Other places	Slametstiyo Birojasa	
+-7.26229	110.38958	32	Other places	Pengadilan Agama Ambarawa	Jalan Mgr. Sugiyopranoto No.105, Ngampin
+-7.26230	110.39603	46	Shop	Toko Dan Bird Shop	DAN BIRD SHOP
+-7.26248	110.38998	7	Restaurant	Bakso Balungan Aryati Sinden	Jl. Nasional 14
+-7.26248	110.39001	6	Restaurant	Soto Mbak Han Triloka	Jl. Raya Ngampin
+-7.26248	110.39489	20	School	SMK SPP Kanisius Ambarawa	Jalan Mgr Sugiyo Pranoto 56
+-7.26252	110.39529	29	Restaurant	Omponk Angkringan	Jl. Mgr Sugiyopranoto
+-7.26274	110.38939	50	Other places	LBH Rawe-Rawe Rantas	Jl. Mgr. Sugiyopranoto
+-7.26281	110.38687	39	Other places	Graha Aga Puruhita	Jl. Bima Ksatria 5 rt 2/rw 4 Kretek
+-7.26281	110.39639	73	Other places	Indo Artha Syariah Ambarawa	jl sugiyono pranoto no. 209 kaliputih panjang ambarawa
+-7.26290	110.38918	42	Other places	Pengacara Kita	Jalan Mgr. Sugiyopranoto No.105
+-7.26300	110.39734	10	Gas station	SPBU Tuntang	Jalan Tuntang Salatiga
+-7.26301	110.39484	16	School	MI negeri ambarawa	SMA Bakti Awam, Jalan Mgr Sugiyo Pranoto 226
+-7.26304	110.39546	26	Government office	Kerkop Ambarawa	Jalan Mgr. Soegiyopranoto Belakang SMA Bhakti Awam
+-7.26307	110.39699	47	Other places	Yanco's Garage Ambarawa	Jalan Kali Putih 35
+-7.26322	110.39304	39	Shop	Omahflanel	Garung, RT.02/RW.06
+-7.26328	110.38457	40	Other places	Tosca Undangan	Lonjong, RT.01/RW.03
+-7.26329	110.31557	23	Hotel	Prapatan Sedono	Genting,Jambu
+-7.26340	110.39886	56	Other places	Grain Studio	Gg. Irawan No.rt 06, RT.06/RW.05
+-7.26345	110.39483	36	Government office	Kerkhoff Ambarawa	Jl. Kali Putih
+-7.26352	110.39890	6	Shop	Trench Shophouse	Gang Irawan Kalipawon rt 06, Jl. Naryoatmadjan, RW.05
+-7.26353	110.38793	22	Restaurant	Warung Srabi Bu Paryanti	Jalan Mgr Soegiyopranato S.I
+-7.26353	110.39889	15	Restaurant	Warung Pethel	Gg. Irawan No.rt 06, RT.06/RW.05
+-7.26371	110.38786	25	Restaurant	Serabi Bu Yuni, No. 76, Ngampin Ambarawa	Gg. Ngampin Kulon Krajan, RT.01/RW.01
+-7.26377	110.39625	8	Shop	Mahesa 32 Store	Jl. Kaliputih No.33, RT.3/RW.6
+-7.26388	110.38737	14	Cafe	Kopi Toples Bening	lingkungan seneng RT.02/RW.04 ngampin
+-7.26390	110.38764	13	Government office	Kelurahan Ngampin	Jl. Sugio Pranoto No.116 A S.J
+-7.26390	110.38818	33	Restaurant	Pusat serabi Ambarawa	Jl. Mgr. Sugiyapranata S.I. No.191
+-7.26397	110.38717	14	Cafe	Toples Bening Roastery	seneng, Jl. Mgr. Sugiyopranoto No.rt02 /04
+-7.26440	110.38649	26	Restaurant	Serabi Ambarawa	Jalan Raya Ambarawa
+-7.26447	110.39162	34	Cafe	Deff coffee	Garung no.7 rt5 rw6
+-7.26449	110.38621	12	Church	Gereja Kristen Jawa Ngampin	Jl. MGR. Sugiyopranoto No.210
+-7.26470	110.38575	2	Hotel	Joglo Mbah Guru Homestay	Jl. Mgr. Sugiyapranata S.I
+-7.26472	110.33833	42	Other places	Kali Jalantoro	
+-7.26473	110.38616	66	Other places	CSKS Professional Wrap	krajan, RT.02/RW.1
+-7.26480	110.39787	54	Travel	Marcopolo Tour Ambarawa	Jalan Ambarawa 32
+-7.26481	110.37340	51	Other places	Bibit Buah Heri Nuri	jl kalibening kebondalem
+-7.26482	110.36435	21	Church	Yayasan Pondok Pesantren Nurul Huda	Jl. Ploso
+-7.26488	110.38472	40	Other places	TGM Bengkel	Jl. Sugiyapranata, Ngampin
+-7.26492	110.38580	53	Other places	PT Sigma Power Semarang	Jalan Mgr Sugiyopranoto
+-7.26619	110.38322	-24	Gas station	SPBU Jambu	Jalan Raya Ambarawa-Magelang, Karang Kerah, Gondoriyo
+-7.26635	110.38319	-22	Gas station	SPBU Pertamina Ngampin Ambarawa	Jalan Raya Bawen - Pingit No.Km. 41, RW.5
+-7.26656	110.38723	11	Hotel	Pondok Pesantren An Nahdliyyah-Kupang Dukuh Ambarawa	Semarang
+-7.26656	110.38723	16	School	Adiwiyata MIN 1 Semarang	Semarang
+-7.26656	110.38723	35	Other places	La Billiard Table	Jl.perumahan kauman , Kebondowo , Banyubiru , kab. Semarang
+-7.26656	110.38723	38	Other places	GKII Ambarawa	Semarang
+-7.26656	110.38723	67	Other places	hardghost.co	ambarawa semarang
+-7.26657	110.38507	32	School	Rumah Tahfidz Mustika Ilmu	Unnamed Road
+-7.26695	110.33500	38	Other places	Toko Wahid Mubarak	Semarang
+-7.26713	110.38080	3	School	MTs Ibnu Mas'ud 01	Gg. Ngampin Kulon, RT.04/RW.02
+-7.26716	110.38316	50	Other places	Kolam Renang Bu Sri	Jl. Raya Ambarawa - Magelang
+-7.26721	110.38272	36	Restaurant	Sate Kambing Pak Amin	Jl. Raya Ambarawa - Magelang
+-7.26733	110.38302	2	School	Universitas STEKOM Ambarawa Komputer Desain Grafis Bisnis Akuntansi Ke	Jalan Semarang - Yogyakarta, Krajan Atas, Ngampin, Ambarawa
+-7.26734	110.38290	15	Restaurant	Prbatasan Magelang Semarang	Semarang
+-7.26738	110.38676	37	Other places	Ngampin Krajan	Semarang
+-7.26750	110.38272	51	Other places	Snega ambarawa	Jalan Raya Magelang-Ambarawa 3
+-7.26750	110.38272	55	Other places	Cloth Design & Garment	Jalan Raya Magelang-Ambarawa 3
+-7.26755	110.38251	29	Hotel	Hotel Tenteram	Jalan Mgr. Soegiyapranata S.I. 181
+-7.26756	110.38260	8	Park	Halte Bis Ngampin	Jalan Raya
+-7.26793	110.33112	14	Cafe	Es Teh Desa Genting	Ruko Rest Area Desa Genting
+-7.26843	110.38191	22	Restaurant	RM Sedulur Lamongan	Jalan Raya Magelang-Ambarawa
+-7.26845	110.38411	25	School	SDIT Ibnu Mas'ud Ambarawa 2	Semarang
+-7.26850	110.38146	14	Shop	Pusat Gadai Indonesia - Ambarawa	Jl. Raya Ambarawa Magelang,Kel Ngampin
+-7.26850	110.38183	62	Other places	Wahid Bandungan Hotel & Resort	Jl. Raya Ambarawa Bandungan No.Km. 3, Barandukun, Baran, Kec
+-7.26858	110.36281	7	Mosque	Masjid Al Mujahidin	Gunuk, Kebondalem
+-7.26862	110.38178	37	Restaurant	RM BOGA	RM Selera Panas-Pedas, Jl. MGR Soegiopranoto Gg. Ngampin Kul
+-7.26864	110.30746	49	Other places	Kreasi Parabola	Rt04/01, Kebonagung
+-7.26865	110.36279	27	Mosque	Masjid Al Falah	Banyunganti,, Gunuk, Kebondalem
+-7.26877	110.38338	5	Mosque	Masjid Jamiatul Muslimin	Gg. Ngampin Kulon, RT.5/RW.2
+-7.26932	110.38106	37	Restaurant	Warung Makan Luwis	Semarang
+-7.26940	110.38108	23	Market	Sentral Durian Ambarawa	Semarang
+-7.26946	110.35631	5	Mosque	Masjid Al Asyhar	Weru, Kuwarasan
+-7.26954	110.33420	29	Other places	Galih Jamur	RT.02/RW.01
+-7.26957	110.38072	27	Restaurant	Mie Ayam Bakso Gajah Mungkur Wonogiri	Jalan Raya Magelang-Ambarawa
+-7.26972	110.32915	38	Other places	Kali Kedungpasang	
+-7.26982	110.39082	17	School	SMP Negeri 3 Ambarawa	Ngampin
+-7.27010	110.38010	6	Restaurant	Warung Soto Mbak Pri	Jl. Raya Ambarawa - Magelang No.3
+-7.27011	110.37991	28	Restaurant	Kios Buah Duren Jambu	Semarang
+-7.27018	110.32468	35	Mosque	Masjid Al Maarif	Gintungan, Genting
+-7.27030	110.33110	19	School	SMP Negeri 2 Jambu	Semarang
+-7.27046	110.37991	43	Shop	Toko Busana Muslim	Jl. Raya Ambarawa - Magelang
+-7.27070	110.37782	18	Cafe	AGEN KRBA Kab.Semarang	Jl.Magelang-Semarang, Kecamatan Jambu
+-7.27081	110.37885	10	Restaurant	Spesial Ayam Kampung Goreng Pak Brewok	Jalan Raya Magelang-Ambarawa KM/3
+-7.27100	110.37891	43	Other places	Wangsa ARneyva hills	Jalan Raya Magelang-Ambarawa
+-7.27100	110.37891	53	Other places	Bengkel las ambarawa	Semarang
+-7.27100	110.37891	53	Other places	Waris 3 jambu	Semarang
+-7.27111	110.37748	41	Other places	SD Negeri Gondoriyo 01	Semarang
+-7.27149	110.39587	39	Other places	Pesisir Rowo Pening	Semarang
+-7.27153	110.37745	46	Bank	KKMP Gondoriyo Kecamatan Jambu Kabupaten Semarang	Komp. Kantor
+-7.27158	110.37749	27	Government office	Kantor Kelurahan Gondoriyo	Jl. Raya Ambarawa - Magelang No.3
+-7.27158	110.39590	-6	Gas station	Spbu 44.506.10	Jl. Lkr. Ambarawa No.KM.40
+-7.27159	110.37783	28	Restaurant	Sup Iga Semawis	Gondoriyo
+-7.27168	110.36948	41	Other places	Kali Gladak	Semarang
+-7.27180	110.37749	8	Restaurant	Warung Sejahtera	Jalan Raya Ambarawa-Magelang No.KM3 Karang Kepoh
+-7.27200	110.39400	47	Other places	Ngablak Rental	Semarang
+-7.27212	110.39668	39	Other places	Pesisir Rowo Pening	Semarang
+-7.27213	110.39856	46	Cafe	Kopi Dari Hati Ambarawa	Semarang
+-7.27231	110.38232	26	Shop	Jaya Saudara Electric	Gondoriyo
+-7.27233	110.39503	56	Other places	Balai lingkungan ngablak	Semarang
+-7.27242	110.37328	56	Other places	Perum Gondoriyo Asri 2	Semarang
+-7.27245	110.32095	23	Hotel	Prapatan Sedono	Genting,Jambu
+-7.27249	110.39774	29	Shop	Extra Media Studio	Jl. Rejosari Raya
+-7.27260	110.37598	14	Cafe	Es Teh Desa Gondoriyo	Karangkepoh, Gondoriyo, Jambu
+-7.27264	110.37558	18	Market	Kios Duren Ibu Harni	Semarang
+-7.27266	110.39936	23	Restaurant	Seblak Aduhay69	Jl.Pemuda, Sanggar, Pojoksari, Kec.Ambarawa, Kab.Semarang, J
+-7.27288	110.39825	45	Other places	Berkah Cell - Arta Tronik	Jalan Ambarawa 5
+-7.27321	110.39850	18	Restaurant	RM Sate Kambing , Gulai & Tongseng Mbah Wo'	P9HV+FVJ, Ngablak, Pojoksari, Kec. Ambarawa, Kabupaten Semar
+-7.27321	110.39851	67	Other places	MP Puspita Sound System	Jl. Rejosari Raya Jl. Lkr. Ambarawa
+-7.27326	110.36761	16	Sport	Klepon Jambu	Dsn Klepon Ds Jambu Kab Semarang, Jawa Tengah Indonesis
+-7.27337	110.39925	9	School	SMPN 4 Ambarawa	Semarang
+-7.27343	110.32050	33	Restaurant	Aneka Snack Setia	Semarang
+-7.27358	110.39498	14	Cafe	KONG JAVA Cafe & View	Ngablak, Pojoksari, Ambarawa, Kab.Semarang, Jawa Tengah 5061
+-7.27361	110.37468	-13	Gas station	SPBU Jambu	Jl. Raya Ambarawa - Magelang
+-7.27368	110.39525	14	Restaurant	Kong Java Cafe & Resto	Ngablak, Pojoksari, Kec. Ambarawa, Kabupaten Semarang
+-7.27424	110.37624	21	School	TK Proklamasi	Link.karang Kepoh Rt 02 RW 03 Kel.Gondoriyo
+-7.27447	110.37320	5	Government office	Kantor Desa Jambu	Jl. Raya Ambarawa - Magelang No.7501
+-7.27462	110.37399	8	Shop	Alfalach Camera Store and Accessories	aLfaLach kamera Jambu Lor rt1/1 no.41
+-7.27467	110.37353	1	Restaurant	Pasar Jambu	Jl. Sugio Pranoto
+-7.27484	110.37309	30	Car and motorbike	Margorejo Ban Jambu	Jalan Raya Magelang-Ambarawa KM/4
+-7.27505	110.37540	25	Mosque	Masjid Amin Sidiq	Semarang
+-7.27530	110.37344	7	Hospital	Klinik Dokter Noor Said Dadi Waras	Jl. Jambu Utara
+-7.27542	110.37148	4	Restaurant	Warung makan Condong Raos Jambu Ambarawa	Jalan Raya Magelang-Ambarawa KM/4
+-7.27542	110.37253	5	Restaurant	Mie Ayam & Bakso Pak Jenggot	Jl. Raya Ambarawa - Magelang No.7501
+-7.27543	110.37258	7	Restaurant	Pattaya Corner Jambu	Jl. Raya Ambarawa - Magelang No.7501
+-7.27544	110.37257	18	Car and motorbike	RPM Super Jambu	RT.4/RW.1
+-7.27555	110.34524	14	Mosque	Mushola Baitur Rohim.rt 05 Kebondalem Jambu	RT 05 kebondalem kec jambu kab semarang
+-7.27556	110.37159	39	Restaurant	RM Condong Raos	Jl. Raya Ambarawa - Magelang No.37
+-7.27556	110.37223	34	Other places	Western Union	Jl Raya Ambarawa Magelang No 14, Kec Jambu
+-7.27570	110.37163	29	Minimarket	Toko Mekar Sari	Semarang
+-7.27571	110.37053	28	Other places	Polsek Jambu	Jl. Raya Ambarawa - Magelang No.Km. 4
+-7.27572	110.37182	10	Restaurant	Pondok Makan Kembang Sore	Jl. Jambu Utara
+-7.27591	110.35495	7	Mosque	Seroto Kebondalem Jambu	Seroto Kebondalem Jambu JawaTengah
+-7.27600	110.37047	23	Bank	Bank BRI UNIT Jambu	Jl. Raya Ambarawa - Magelang
+-7.27604	110.35519	60	Other places	Akupuntur Ambarwa	Jl. Kebondalem
+-7.27611	110.37199	45	Travel	CTP Gunung Kelir	Wonokasihan RT 2 RW 8, Desa Bedono Kec.Jambu Kab.Semarang
+-7.27616	110.36977	14	Bank	Bank BRI Unit JambuCs_083133355955	Ambarawa Magelang KM 4
+-7.27634	110.37429	39	Shop	Saitama Boutiq	Semarang
+-7.27637	110.35526	23	Health	Ahli Ruqyah Bekam Gurah Ambarawa	Jalan Kebondalem 1
+-7.27643	110.37040	7	Shop	Dinas Pengairan Jambu	Semarang
+-7.27643	110.37449	34	Mosque	Mushola Raudlotul Huda	Jl KH Mathlubi Hasyim No.2, RT.5/RW.1Jambu
+-7.27648	110.34662	34	Other places	Dapur Rizky Snack and Catering	Unnamed Road
+-7.27659	110.37348	2	Shop	RIZQUNA Parabola	Jl. Nyambahmu
+-7.27670	110.37002	33	Restaurant	Mie Ayam Bakso Mas Yanto	Jl. Raya Ambarawa - Magelang
+-7.27675	110.32050	17	Mosque	Masjid Darul Maarif Gintungan	Semarang
+-7.27675	110.35215	14	Cafe	Es Teh Desa Banyunganti	Dusun Banyunganti
+-7.27697	110.37240	7	Restaurant	Warung Mak Ani	Jl. Raya Ambarawa-Secang
+-7.27707	110.36993	44	Shop	Gudang Karpet Berkah Prima	Jalan Raya Magelang-Ambarawa KM/5
+-7.27718	110.34924	41	Hotel	My chicken coop	Semarang
+-7.27723	110.31586	27	School	Wisata Edukasi Kalipucung Genting	Ngadikerso
+-7.27745	110.33788	2	Shop	Bibit Alpukat Unggul	Bpk.Sabar) Bibit Alpukat Unggul Jl.kalibening, Kalibening, R
+-7.27759	110.36920	17	Government office	Puskesmas Kecamatan Jambu	Jalan Raya Ambarawa-Magelang, Jambu Lor
+-7.27767	110.37408	31	Shop	Toko Levino	Semarang
+-7.27768	110.36926	5	Government office	Kantor Kecamatan Jambu	Jalan Letkol Isdiman KM. 1,5 No. 50 Jambu 50663
+-7.27806	110.36871	53	Other places	SMPN I Jambu	jambu,kab.semarang indonesia
+-7.27813	110.33682	61	Other places	nabel pokat	NabelpokatJl
+-7.27813	110.37286	59	Other places	Peternakan Kelinci Aan Jambu	Semarang
+-7.27833	110.38805	37	Other places	Kali Soka (vattendrag i Indonesien, Jawa Tengah, lat -7,28, long 110,3	
+-7.27840	110.37397	44	Shop	Jamkid Smart Service	Jl. Jambu Utara, RT.02/RW02
+-7.27841	110.36914	42	Other places	Kec. Jambu, Ambarawa	Jalan Raya Ambarawa - Magelang
+-7.27844	110.35186	39	Other places	Mabes Hubbussyafa'ah Jambu	Banyunganti, Kebondalem, kec.Jambu, Kab.Semarang, Jawa Tenga
+-7.27845	110.36890	5	Mosque	Masjid Fatkhussa'diyah Jambu	Jl. Nasional 14 No.16
+-7.27853	110.33729	39	Shop	Bibit Alpukat HERI NURI	Jl. Kalibening
+-7.27856	110.35205	36	Other places	PP Aliman	banyunganti, jalan k Banjar
+-7.27856	110.37150	7	School	SMP Muhammadiyah Jambu	Jambu, RT.7/RW.3
+-7.27867	110.37138	48	Beauty and barber	Pangkas Rambut Kang Haircuts	RT.7/RW.3
+-7.27872	110.36861	5	Restaurant	RM Soto Sedeep	Jl. Raya Ambarawa - Magelang No.Km.5
+-7.27873	110.36894	31	Beauty and barber	mltncuts	Jl. Raya Ambarawa-Magelang, Karangkepoh, Gondoriyo, Jambu, K
+-7.27892	110.36851	7	Hospital	Klinik DADI WARAS Dr Noersahid Jambu	Jalan Raya Magelang-Ambarawa KM/4
+-7.27896	110.34534	9	School	SD Negeri Kebondalem 1	Semarang
+-7.27899	110.34584	25	Government office	Kantor Desa Kebondalem	Jl. Ke Desa Rejosari
+-7.27909	110.36870	27	Restaurant	Soto Seger	Jalan Raya Magelang-Ambarawa
+-7.27910	110.34546	26	Other places	Taman Tirta Kebondalem	Jl. Ke Desa Rejosari
+-7.27910	110.36871	29	Restaurant	Rumah Makan KEDOYA	RT.4/RW.3
+-7.27917	110.39417	39	Other places	Kali Garung (vattendrag i Indonesien, Jawa Tengah, lat -7,28, long 110	Semarang
+-7.27927	110.37466	16	Sport	Lapangan Gelora Desa Jambu	Semarang
+-7.27945	110.31721	39	Other places	Guguk Kukusan	Semarang
+-7.27980	110.36874	36	Other places	Stasiun Jambu	Semarang
+-7.27983	110.36769	49	Car and motorbike	Bengkel Mobil Giyat Motor	Jalan Raya Magelang-Ambarawa KM/5
+-7.27983	110.37608	49	Other places	SMK Negeri 1 Jambu	Jl. Setro
+-7.28000	110.34000	40	Other places	Kali Banyutarung (periodiskt vattendrag i Indonesien, lat -7,28, long	
+-7.28028	110.34250	40	Other places	Kali Secang (vattendrag i Indonesien, Jawa Tengah, lat -7,28, long 110	
+-7.28032	110.36676	57	Other places	Bfine Studio	Semarang
+-7.28059	110.35838	28	Other places	Rumah Ennal Farm	Kalangan RT 07/02, Kuwarasan, Jambu
+-7.28079	110.36659	29	Shop	IZZU Clothing	Semarang
+-7.28083	110.35443	39	Other places	Kali Kemesu	Semarang
+-7.28135	110.30103	22	Mosque	Surau Ngadiroso	Ngadiroso Wonokerso, Pringsurat
+-7.28143	110.36659	70	Other places	Garasi police woman	Jl. Raya Ambarawa - Magelang No.14
+-7.28181	110.33167	39	Other places	Kali Galeh	Semarang
+-7.28284	110.35366	17	Park	Dsn. Santan	Dusun Santan, RT.10/RW.02
+-7.28452	110.38585	25	Government office	Desa ngrapah	M H NOOR
+-7.28518	110.36376	63	Other places	Aryasatya Gallery and Art	Semarang
+-7.28529	110.39363	45	Other places	Kali Klegung	Semarang
+-7.28695	110.36466	14	Shop	Gorden rumah, gorden kantor	Jalan Raya Magelang-Ambarawa KM/5
+-7.28731	110.39935	31	Beauty and barber	Danoenk Potong Rambut	Jl. HM Noor
+-7.28845	110.36453	29	Government office	Kelurahan	Ktr. Kepala Desa (Kelurahan), Jl. Nasional 14
+-7.28854	110.36347	54	Other places	Plafon pvc Ambarawa	Semarang
+-7.28927	110.31037	36	Mosque	Masjid At-Taqwa	Jl. Masjid At-Taqwa
+-7.28963	110.37354	30	Sport	Turen Sari Stadium	Jl. Ke Desa Brongkol
+-7.29001	110.35221	39	Other places	Gunung Blabak	Semarang
+-7.29017	110.37358	28	Cafe	Joglo Turen Sari	dekat lapangan Turen Sari
+-7.29028	110.36889	40	Other places	Kali Candisari	
+-7.29068	110.37006	44	Shop	GEN DUREN	Jln Ki Joyo Proyo Km 04 Brongkol
+-7.29072	110.36997	27	Restaurant	Tigalima Durian	Semarang
+-7.29084	110.36417	17	Government office	Pangkalan Truk Jambu Ambarawa	Jalan ambarawa - magelang kec Jambu
+-7.29085	110.36407	7	Mosque	Masjid Isdiman	Krajan No.RT.006
+-7.29092	110.39597	60	Other places	Pamungkas Trans	Semarang
+-7.29096	110.36565	23	Cafe	Kopi gunung kelir	jambu kulon rt.04/03 kec.jambu
+-7.29105	110.37341	18	Mosque	Masjid Al Huda Brongkol	Semarang
+-7.29114	110.39534	35	Other places	Budidaya Ikan Lele Mandiri	Dusun gemenggeng rt2, rw11 Jl. Melati
+-7.29130	110.36405	28	Restaurant	RM Sopo Nyono	Dusun Krajan Desa Kelurahan
+-7.29134	110.31306	3	Mosque	Masjid Darul Mutaqin Soboketro	Jl.Wonokerso-Rejosari
+-7.29156	110.36371	-4	Rest area	Rest Area Ambarawa	
+-7.29213	110.36361	51	Other places	Balai Desa Brongkol	Brongkol
+-7.29222	110.36337	34	Restaurant	Warung Ijo Bu Maro'ah	Semarang
+-7.29222	110.38360	39	Other places	Kali Curug (vattendrag i Indonesien, Jawa Tengah, lat -7,29, long 110	Semarang Kabupaten
+-7.29223	110.36337	43	Restaurant	WRM IJO	Semarang
+-7.29245	110.38811	20	School	Pondok Pesantren Nurul Huda	Mejing, Jambu, Grogolan, Ngrapah
+-7.29255	110.37194	36	Shop	Rumah Hijab Hanum	Semarang
+-7.29263	110.39979	28	School	SMP Negeri 1 Banyubiru	Jalan melati
+-7.29264	110.37414	26	School	SD Negeri Brongkol 01	Jambu
+-7.29268	110.37254	5	Mosque	Masjid Al Hidayah	Jl. Ke Desa Brongkol
+-7.29288	110.37471	39	Other places	Kali Curug	Semarang
+-7.29296	110.37631	28	Cafe	Kedai Cundomanik	Jl. Ke Desa Brongkol
+-7.29311	110.36175	33	Other places	SDN Isdiman	Jl. Letkol Isdiman km 3.7 Kecamatan Jambu Kabupaten Semarang
+-7.29369	110.37768	23	Restaurant	Kopi gertas	Dsn gertas Desa Brongkol
+-7.29401	110.34310	14	School	SD Negeri Isdiman	Jalan Raya Magelang, Km. 7, 3 RT. 6 RW. 1
+-7.29405	110.33771	33	Hotel	Dusun Bulusari	Semarang
+-7.29419	110.37818	28	Cafe	Coffe n Tobacco	Jl. Kunir
+-7.29450	110.38089	61	Other places	Satker Itik Banyubiru	Jl. Kunir
+-7.29454	110.37206	51	Other places	Balai Desa Brongkol	Brongkol
+-7.29461	110.38613	35	Mosque	Masjid Riyadlul Athfal	Ngogak, RT. 01 RW. 09, Ngrapah, Banyubiru, Grogolan, Ngrapah
+-7.29547	110.36027	15	Car and motorbike	jayanti_motor	Dsn. Tempuran RT 1/3 , Kec.Jambu
+-7.29552	110.38839	32	Other places	B Master 2 Digital Printing	Jalan Raya Banyubiru 6
+-7.29553	110.38868	28	Shop	Gugell farm	Semarang Kabupaten
+-7.29642	110.35150	36	Other places	Balai Dusun Kaligaleh	4, RT./Rw/RW.4
+-7.29710	110.39687	32	Sport	Lapangan Tembak Sekip	Jalan Flamboyan
+-7.29741	110.39567	53	Other places	Wijaya broiler	dsn. ngogak ds. rapah kec. banyubiru kab. semarang
+-7.29750	110.35889	37	Other places	Kali Malang (periodiskt vattendrag i Indonesien, Jawa Tengah, lat -7,3	Semarang
+-7.29760	110.39493	11	School	PAUD TK Harapan Umat	Jl. Banyubiru-Brongkol KM1
+-7.29773	110.36099	3	Cafe	Yaaman coffee	Tempuran, Jl. Raya Semarang - Yogyakarta
+-7.29800	110.36112	36	Restaurant	Soto kelir	Jalan Semarang - Yogyakarta Jambu Tempuran
+-7.29815	110.36098	51	Other places	Humas_PolsekJambu	Semarang
+-7.29816	110.36098	18	Hospital	Gorden rumah sakit	Jalan Sugiyopranoto no. 2 Dsn. Krajan RT. 04 RW. 01 Ds. Kelu
+-7.29851	110.39445	14	Hotel	Perum Pondok Banyubiru	Semarang
+-7.29861	110.39441	46	Shop	Inova BF	Semarang
+-7.29879	110.34790	33	School	MA Darul Amanah Bedono	Wawar Lor, RT.02/RW.04
+-7.29894	110.34772	34	School	Ponpes Darul Amanah Bedono	Wawar Lor, RT.02/RW.04

@@ -1,0 +1,463 @@
+-6.70101	110.95547	31	Government office	Makam Mbah Ki Ageng Selo	Pati
+-6.70137	110.92345	7	School	Mts Tsamrotul Huda	Ds. Tergo Kec.Dawe
+-6.70174	110.93806	29	Other places	Rumah Sunat Pati Fefa Centre	Jl. Raya Pati - Gembong, Karang Dalem, Rt.03/04
+-6.70196	110.95551	24	Sport	lapangan selorejo	Pati
+-6.70226	110.94606	20	Shop	Agung Computer	Sentul
+-6.70256	110.95554	36	Restaurant	Ngunyah ricebowl	Pati
+-6.70261	110.95546	48	Other places	Yuka Rigging Stage	Pati
+-6.70264	110.96896	12	School	SDN Ketanggan 02 Gembong	Desa Ketanggan 01/01 Gembong-Pati
+-6.70264	110.96896	29	School	Yayasan Al Anwariyah	JL Bermi-Gembong KM 03
+-6.70264	110.96896	30	Other places	Yayasan Pendidikan Islam Muwahidun Pati	Jl.Muria Gang 08 No 705 Gembong
+-6.70264	110.96896	45	Other places	waduk seloromo	waduk seloromo gembong pati
+-6.70264	110.96896	54	Other places	ABNAA Daycare	bergat, gembong
+-6.70279	110.97217	14	School	Mts Negeri 3 Pati	Jalan Raya Pati Gembong Km10
+-6.70311	110.94461	29	School	Islamic Elementary School Hidayatul Islam Gembong	Jln. Km 1 Kec. Gembong Kab
+-6.70314	110.94225	34	Shop	Pasar Pasir 789	Dk. Sentul, RT.04/RW.02
+-6.70342	110.94086	5	Restaurant	Toko Mbak Diah	Jl. Pati - Gembong
+-6.70344	110.94492	25	School	Smk Nu Gembong	RT.4/RW.2
+-6.70356	110.97127	30	Other places	Perumahan Green Harmoni Pati	Jl. Raya Pati - Gembong, Desa Wonosekar , Gembong
+-6.70363	110.94814	52	Other places	Waduk Gunung Rowo	Ds Sitiluhur, Kec Gembong
+-6.70367	110.97291	36	Other places	Bukit Santika Baru 2	Jl. Pati - Gembong, Wonosekar, Kec. Gembong Kabupaten Pati
+-6.70368	110.94514	18	School	MTs Al-Ma'arif	Pati
+-6.70374	110.94437	40	Beauty and barber	HWI Gembong Kecantikan dan Kesehatan	Pati
+-6.70379	110.94405	43	Other places	Sentul Raya,gembong	Pati
+-6.70388	110.99154	37	Other places	Ashab dekorasi pati	Pati
+-6.70405	110.92560	23	School	SD 1 TERGO	Ds. Tergo Kec.Dawe
+-6.70480	110.94377	31	Government office	Kantor Kecamatan Gembong	Pati
+-6.70505	110.94405	1	School	PAUD Insan Mulia	Jalan Raya Gembong-Pati 13
+-6.70508	110.94368	49	Other places	Polsek Gembong	Pati
+-6.70513	110.94432	31	Restaurant	Warung Lontong Bu Karini	Pati
+-6.70516	110.94482	6	School	SD N Gembong 01	DS. GEMBONG RT. 02 RW. 02 KEC. GEMBONG
+-6.70520	110.99231	23	Mosque	Masjid Baitul Ma'mur	Pati
+-6.70531	110.94434	32	Church	GITJ Gembong	Pati
+-6.70544	110.95213	35	Cafe	Warung Pojok Ngembes	Jl .gabus-tlogoayu Km 2
+-6.70578	110.94373	28	Cafe	Dream Buz Cafe	Pati
+-6.70590	110.90553	15	Mosque	Darul Abidin Mosque	Kudus
+-6.70608	110.94371	62	Travel	Garasi PO Dreamliner	Unnamed Road
+-6.70610	110.94347	24	Government office	Balai Penyuluhan Kecamatan Gembong	Jalan Raya Pati-colo
+-6.70615	110.94687	22	Sport	Lapangan Joko Tingkir	Pati
+-6.70642	110.95995	39	Car and motorbike	Antok Motor	Jl. Pati - Gembong
+-6.70646	110.95874	27	Restaurant	Pondok Dahar Sekar Prasmanan	GEMBONG PATI KM2
+-6.70651	110.93962	24	Cafe	Dapoer Dinar ( Food & Fish Therapy )	dk. kembang, RT.3/RW.5
+-6.70658	110.95244	8	School	Smp Islam Raudlatul Falah Gembong	Jalan Raya Bermi - Gembong Km.1 Pati
+-6.70658	110.95357	71	Other places	Rumah Murah Pati	jl. raya pati gembong pati jawa tengah
+-6.70664	110.95950	8	Shop	pelangi cell	Jl. Pati - Gembong
+-6.70679	110.95006	40	Other places	Mulia Jamur Jamur Udin	Jl.raya Pati-Kec,gembong Km15
+-6.70688	110.97792	37	Other places	JK Computer	Dk.Tambak Mijen, Ds.Wonosekar Rt2 Rw3
+-6.70694	110.96047	5	School	SMP Negeri 1 Gembong	Jl. Kapten Ali Mahmudi
+-6.70694	110.99271	70	Other places	Vans Jaya Cuci Motor	Pati
+-6.70706	110.95420	8	Mosque	Masjid Nurul Huda	Pati
+-6.70721	110.93007	33	Shop	Labib Collection	Jl. Colo - Gembong No.3, RT.04/RW.02
+-6.70737	110.94290	8	Restaurant	Kedai Kane Sate Kelinci	Jl. Pati - Gembong No.1
+-6.70749	110.95148	43	Other places	waduk gembong(loji)	Pati
+-6.70750	110.95021	40	Shop	Jual Beli Ayam Pak Sarwi Edy	Pati
+-6.70751	110.98449	17	Cafe	Warung Kopi Mbalon Semirejo	Pati
+-6.70765	110.94028	54	Other places	SPI Jateng	jalan pati colo KM 3
+-6.70773	110.94021	7	Car and motorbike	Sumber Lestari Motor	Jalan Alternatif Cranggang
+-6.70778	110.94312	38	Shop	Gesutan Sablon	Pati
+-6.70792	110.94356	20	Restaurant	Nasi Goreng Pemuda	Pati
+-6.70806	110.94344	29	Minimarket	Gudang Manuk Jenggot	8f8d8e8ab64c61a
+-6.70813	110.93217	56	Other places	Berkah An-Noor Welding Workshop	Gg. Masjid
+-6.70813	110.94381	20	Shop	Hitam Putih Studio	jln raya Pati-Gembong,Desa Gembong (depan BRI Gembong)
+-6.70815	110.94441	10	Hotel	Ponpes Shofa Azzahro	Pati
+-6.70828	110.94413	21	Bank	Bank BRI Unit Gembong	Hub_Cs_24jam_0819_5884_3939
+-6.70831	110.98039	27	Restaurant	Warung Lontong Bu Murni	Jalan Raya Gembong-Pati
+-6.70844	110.94404	-9	Alfamart	Alfamart Gembong	Pati
+-6.70852	110.94417	2	School	SD N Gembong 01	DS. GEMBONG RT. 02 RW. 02 KEC. GEMBONG
+-6.70855	110.94392	31	Cafe	Babe Coffee Shop	Pati
+-6.70877	110.98114	14	Restaurant	Kampoeng Ndeso Gembong	Jl. Pati-Gembong wonosemi, Desa Semirejo, Kecamatan Gembong
+-6.70884	110.99078	12	School	Pondok Manaqib Center	Jl. Randangan No.99
+-6.70885	110.94382	0	Hospital	Puskesmas Gembong	Jln. Raya Kecamatan Gembong
+-6.70885	110.94479	13	Government office	Gedung Haji Gembong Pati	Pati
+-6.70900	110.94395	38	Cafe	Meet Up cafe	Pati
+-6.70903	110.98914	32	Church	GITJ Semirejo	Pati
+-6.70908	110.98071	30	Other places	Perumahan Dayan Pesona Asri I	Kantor Pemasaran Dayan Pesona Asri
+-6.70908	110.98071	46	Other places	Semirejo	Semirejo
+-6.70908	110.98071	56	Other places	Pasar Gembong	Desa Semirejo Rt02/02
+-6.70908	110.98071	9	School	Mi Nurul Ma'arif	Desa Semirejo RT 01/RW 03 kecamatan Gembong Kabupaten Pati
+-6.70909	110.94183	32	Beauty and barber	Alwy Salon	Jl. Pati - Gembong
+-6.70912	110.98097	4	Restaurant	Resto Kampoeng Ndeso	Gembong
+-6.70916	110.94198	28	School	SD Negeri Gembong 02	Pati
+-6.70919	110.91907	31	Restaurant	PG. H. Ali Zubaidi	Kudus
+-6.70925	110.93142	44	Cafe	VIZI Catering	Jl. Raya Jurang
+-6.70927	110.94743	64	Car and motorbike	MJ tech	ds gembong
+-6.70927	110.94744	10	Travel	Agrowisata Kebun Jollong	Situluhur, Gembong
+-6.70927	110.94744	19	Shop	Hitam Putih Studio	jln raya Pati-Gembong,Desa Gembong (depan BRI Gembong)
+-6.70927	110.94744	24	Restaurant	Najib Las kastem	Najib Las Kastem
+-6.70927	110.94744	26	Pharmacy	Apotek Muria Husada	Sebelah barat Pasar Gembong
+-6.70927	110.94744	27	Cafe	𝗖𝗮𝗸𝗴𝗿𝗼𝘀𝗶𝗿.𝗶𝗱	Pati
+-6.70927	110.94744	29	Cafe	KOPI BRINS Jollong	Desa Gembong . Rt.03 Rw.02 Kecamatan Gembong
+-6.70927	110.94744	30	Shop	AA variasi mobil pati	DS sitiluhur RT 04 RW 04 kec gembong kab pati
+-6.70927	110.94744	36	Other places	Mulia Jamur Jamur Udin	Jl.raya Pati-Kec,gembong Km15
+-6.70927	110.94744	5	Cafe	Modjo Coffee	Dk.Bengkal, Rt.03/Rw.06 Ds.Plukaran Kec. Gembong
+-6.70927	110.94744	51	Travel	Makam Kh. Muh. Muin Abalfaqir	dk.posono klakahkasihan gembong
+-6.70930	110.90015	70	Other places	Garudastores	Kudus
+-6.70930	110.94162	51	Other places	Balai Pengobatan Sumber Waras	Pati
+-6.70933	110.94258	27	Restaurant	Istana Ayam Gembong	Gembong
+-6.70936	110.94572	42	Other places	KSPPS "KUD Bahagia" Gembong	Jl Raya Pati-Colo Km 14, Kecamatan Gembong, Kabupaten Pati
+-6.70936	110.94654	33	Restaurant	Warung Makan Bu Tin	Pati
+-6.70938	110.94629	8	Restaurant	Warung Makan pak BG	Jl. Pati - Gembong
+-6.70945	110.94698	31	Restaurant	Bakso Boom Super Cak Manto	Jl. Pati - Gembong
+-6.70953	110.98945	64	Other places	KUD Bahagia	Ds Semirejo
+-6.70954	110.94286	14	Shop	Pusat Gadai Indonesia	Jl. Pati Gembong,Gembong
+-6.70958	110.93319	7	Restaurant	Waroeng mbok tin kajar	Jalan Raya Gemboong Colo KM/2
+-6.70961	110.94363	2	Shop	Mutif Store Gembong Pati	Pasar Gembong (Barat Tugu Pahlawan Jalan Pati Muria KM. 19
+-6.70961	110.94369	7	Shop	Toko mas gajah	Jl.Raya Pati-Gembong
+-6.70979	110.94539	31	Other places	KING Laundry Gembong	Jl Raya Dk Godang KM.1, RT.1/RW.10
+-6.70984	110.94349	10	Shop	Pasar Gembong	Jl. Raya Gembong-Kudus
+-6.70990	110.94374	30	Other places	Tugu Gembong	Jl. Pati - Gembong
+-6.70994	110.94318	13	Restaurant	Nasi Uduk Ayam Bakar Mbak Lya Pasar Gembong	Gembong
+-6.70997	110.94415	51	Other places	Foto Anak Bangsa	Pati
+-6.71005	110.94410	3	Indomaret	Indomaret Gembong	Pati
+-6.71010	110.94418	32	Shop	Toko Sandal Dan Elektronik	dk gudang mulyo rt 4 rw 9
+-6.71030	110.93938	67	Other places	New Way Design	Jalan Sunan Muria 1
+-6.71051	110.94463	11	Pharmacy	Apotek Gembong	Jln. Gembong - Bermi Km 1, Dukuh: Godang, Desa:, Gudang
+-6.71113	110.90492	29	School	MTs NU Darul Anwar	RT.01/RW.3
+-6.71123	110.94221	49	Other places	Pondok Pesantren Muwahidun 2	Jl. Muria, RT.2/RW.8
+-6.71126	110.93031	52	Other places	Monumen Macan Putih Komando Daerah Muria	Kudus
+-6.71128	110.94666	35	Restaurant	Rujak Godang Bu Mar	Pati
+-6.71158	110.94483	14	Government office	Sandeng Pasar Gembong	Pati
+-6.71180	110.97030	54	Other places	Smk Tiara Gembong	JL. RAYA PATI - GEMBONG KM 7
+-6.71189	110.94386	61	Other places	Perpustakaan Al-Azizy	Pati
+-6.71203	110.94542	67	Other places	Shinesia Rental Outdoor	RT.2/RW.10
+-6.71220	110.94531	34	Shop	Kamila Store	Pati
+-6.71228	110.94534	42	Shop	Sprei homemade pati	Unnamed Road
+-6.71238	110.94543	26	Restaurant	Warung mbah salim	Jalan gembong bermi, RT.2 rw10
+-6.71265	110.94440	15	Mosque	Masjid Baiturrochim Bergat Gembong	Masjid Baiturrochim, Bergad Rt 02 / Rw 08 Dk Bergat / Bergad
+-6.71299	110.91867	42	Travel	Stunggale Office	Jl. Alternatif Cranggang - Gembong
+-6.71309	110.94321	60	Other places	Lion Parcel Gembong	RT.2/RW.8
+-6.71327	110.93686	21	Cafe	Kopi Muria	Kudus-Colo KM.11
+-6.71335	110.91903	20	Restaurant	WM. Bu Harni Sudo	WM. Bu Harni Sudo
+-6.71354	110.91891	7	Shop	muria istimewa store	sudo tergo rt4 rw 4, Jl. Dawe Kudus
+-6.71363	110.91826	30	Mosque	Masjid Baitul Izzah	sudo, desa
+-6.71382	110.90141	5	Restaurant	Tugu Desa Cranggang	Unnamed Rd
+-6.71386	110.94582	45	Other places	Pusat Bibit Mekar Sari	Bergat Gembong Rt1 Rw7
+-6.71434	110.98392	18	Shop	Griya Kirana Mas Reborn Part 3	Pati
+-6.71468	110.98414	40	Other places	Marison kedungbulus	Desa kedungbulus Kec gembong Kab.Pati Jawa tengah
+-6.71497	110.91804	31	Mosque	Masjid Baitur Rohman	Kudus
+-6.71501	110.91805	40	Other places	Pangestu Jamur	Jl. Alternatif Cranggang - Gembong
+-6.71617	110.98490	37	Cafe	Kadlapan	Blok A1
+-6.71677	110.98079	37	Shop	Butik Arrafi	Serutbunu Kedungbulus Gembong
+-6.71798	110.91438	33	Mosque	mushola prapat sudo	Kudus
+-6.71827	110.98588	20	Government office	Bukit Santika Baru	Pati
+-6.71879	110.98671	36	Restaurant	Warung Makan Mak Jumisih	Pati
+-6.71940	110.91486	62	Other places	TPQ darul ulum	Kudus
+-6.71946	110.94778	60	Beauty and barber	Shantik Salon	Unnamed Road
+-6.71971	110.91576	14	Shop	FAS automotive lighting	kandangmas rt3/rw9
+-6.72049	110.94857	30	Shop	Ethica store gembong	Pati
+-6.72051	110.94850	22	Shop	Nibras House	Jl. Bermi - Gembong, RT.02/RW.01
+-6.72053	110.94859	27	Shop	Elye Boutique	Jl. Bermi - Gembong, RT.02/RW.01
+-6.72099	110.94901	40	Other places	Psb Pprtq Rf	Pati
+-6.72136	110.94931	28	Cafe	Wakijo Coffee	Ds.bermi Rt2 Rw1 Gembong
+-6.72217	110.94775	18	School	SMA/SMP Islam Rafa Bermi Gembong Pati	JL.RAYA BERMI - GEMBONG KM 1 PATI
+-6.72229	110.94812	54	Other places	Kantor Yayasan Raudlatul Falah	Pati
+-6.72262	110.99071	36	Restaurant	Warung makan Bu Yati	Jl. Pati - Gembong
+-6.72266	110.94799	29	Shop	Cadaz Studio Sablon	Ds. Bermi 01/04 (Selatan SMA Islam RF
+-6.72301	110.99135	36	Other places	Wadja Recruitment	Jalan Gembong-Pati 2
+-6.72312	110.93160	41	Other places	Kali Cuwet	Gembong
+-6.72329	110.95174	14	School	PPTKTQ Raudlatul Falah	Unnamed Road
+-6.72395	110.99216	30	Other places	Perumahan Dayan Pesona Asri I	Kantor Pemasaran Dayan Pesona Asri
+-6.72444	110.94985	29	Other places	PPATQ RF- Pondok Pesantren Anak Tahfidzul Qur'an	gembong
+-6.72459	110.95084	30	Beauty and barber	Kios Mahira	Rt03/Rw03
+-6.72475	110.99463	20	Shop	kembang berkembang	Tlogowungu, Pati
+-6.72475	110.99463	68	Other places	Bosstania Park Pati	Bongsri, Tamansari, Tlogowungu, Pati – Jawa Tengah 59161
+-6.72569	110.94805	43	Other places	Pondok Tahfidh Yanbuul Furqon	RT./RW/RW.03/04
+-6.72571	110.99662	37	Other places	Wisata Bukit Kayangan Klakah	Pati
+-6.72571	110.99662	42	Other places	Perumahan Bukit Santika Baru - BSB	Jl. Pati Gembong KM 7
+-6.72610	110.90323	28	Other places	𝐍𝐒𝟒𝟎𝐌𝐎𝐓𝐎𝐑	Jalan Raya Colo 2
+-6.72617	110.94797	5	Shop	RIF cell	Pati
+-6.72628	110.90323	46	Other places	Kusuma Learning Center	Jl. Bareng - Colo, Kandangmas Kec, Dawe
+-6.72650	110.99895	8	Cafe	Warkop Reno	Jl. Pati - Gembong No.KM 3,7
+-6.72692	110.94845	20	Mosque	Musholla Al-Amin	Pati
+-6.72693	110.99956	37	Other places	Wadja Recruitment	Jalan Gembong Pendole Tremol 1
+-6.72693	110.99956	67	Other places	Wahyu galeri sepakbola	Jalan Gembong Pendole Tremol 1
+-6.72696	110.94875	58	Other places	Barokah Steam Cuci Motor dan Mobil	Pati
+-6.72800	110.94656	22	Shop	Zain Cell	59162, RT.01/RW.07
+-6.72837	110.94739	45	Other places	DK Percetakan	Unnamed Road
+-6.72879	110.95113	28	Mosque	Masjid Nurul Huda	Desa Bermi, Kecamatan Gembong
+-6.72938	110.95094	50	Other places	Khanza Laundry	Gembong
+-6.72963	110.91386	69	Beauty and barber	Maura Wedding OrganiZER	Kudus
+-6.72997	110.98046	35	Cafe	Kopi Luwak Asli Pati	Pati
+-6.73028	110.92360	40	Other places	Kali Sudo (vattendrag i Indonesien, Jawa Tengah, lat -6,73, long 110,9	
+-6.73130	110.95209	51	Other places	Rahma Sanggar Rias	Jl. Bermi - Sokobubuk, RW.02/RW.09
+-6.73180	110.98102	2	School	Taman Pendidikan Al-Quran Al-Akrom	JL. Raden Santri, Margorejo, Banyuurip
+-6.73236	110.99998	44	Other places	HanzichaLand	Jalan Pati - Gembong Km.7
+-6.73284	110.95271	63	Other places	Stokis.ID	Jl. Bermi - Sokobubuk, RT.04/RW.09
+-6.73361	110.97942	35	Other places	Tk Kasih Ibu	
+-6.73361	110.97942	53	Other places	Anda Konstruksi	jalan Banyu Urip km 1\n
+-6.73361	110.97942	54	Other places	JP BAI	Pati
+-6.73481	110.90791	35	Mosque	Musholla Roudlotul Huda	Kudus
+-6.73510	110.91241	5	Shop	Galery Meisya Kudus	Kandang Mas Kel., Dawe, Kudus, Indonesia
+-6.73533	110.90824	57	Other places	YS audio "news"	KANDANG MAS
+-6.73535	110.90207	28	Shop	Barokah Jaya Elektronik	kajar
+-6.73584	110.93728	22	School	MA Darus Salam	Jl. Raya Bermi-Gembong KM 03
+-6.73584	110.93728	24	School	Pondok Tahfidh Yanbu'ul Furqon Pati	Jl Raya Bermi Gembong KM 1 (sebelah utara Balai Desa Bermi)
+-6.73584	110.93728	45	Other places	Bank Sampah Tunas Beringin	Bermi RT 01 RW 03 (utara masjid baitul izzah)
+-6.73584	110.93728	53	Other places	Mts Manbaul Ulum Bermi	Pati
+-6.73640	110.91350	9	Shop	Mebel Mbach Jenggot	Jalan Raya
+-6.73658	110.90770	30	Shop	Sam Kudus	Jalan Bareng 200mtr utara bale desa kandangmas
+-6.73709	110.90790	45	Other places	Thoriqoh Qodiriyah wa Naqsyabandiyah & Wa Naqsyabandiyah Kholidiyah Ku	Kudus
+-6.73730	110.99380	52	Other places	Rumah Jakenan Jaken	Jalan Raya Jakenan-Jaken
+-6.73800	110.90999	12	Sport	Air Terjun Gua	Kudus
+-6.73835	110.91089	18	Mosque	Darussalam Mosque	Jl.kudus-gembong Km 1 Kandangmas Dawe Kudus
+-6.73845	110.90975	6	Restaurant	Mie Ayam & Bakso Nuw Malvinas	Kandangmas Dawe Kudus
+-6.73868	110.90481	40	Government office	Kuburan Kandangmas	Kudus
+-6.73908	110.95414	17	Restaurant	Sukobubuk Wetan Kali Loran	Jalan Raya Pati-Tayu 2
+-6.73982	110.90025	15	Hospital	Pusk.rejosari	Jalan Bareng-Colo
+-6.73992	110.90711	18	Mosque	Masjid Darul Khidmah	Jalan Raya Colo 7
+-6.73999	110.90977	29	Other places	MA NU Raden Umar Sa'id	Jalan Raya Colo 1
+-6.73999	110.90977	33	Other places	Muria Grafis	Jalan Raya Colo 1
+-6.74023	110.90922	4	School	MTs NU Miftahul Falah	Jalan Raya Colo 7
+-6.74042	110.91634	33	Pharmacy	Razendra	JL Bareng - Colo, km. 13 RT 5 RW 1, Rejosari
+-6.74130	110.95008	19	Mosque	Masjid Al-Musthofa	Margorejo
+-6.74276	110.95375	16	Mosque	Masjid Jami' Al Ikhlash Sukobubuk	Pati
+-6.74281	110.90889	19	Hotel	Pondok Tahfidh Putri Yanbu'ul Qur'an 2 Muria	Jl. Colo Pati KM 01 Desa Dukuhwarigin Rt 01 Rw 02
+-6.74301	110.94962	61	Other places	Cak Met Rabbity Sukobubuk	Unnamed Road
+-6.74337	110.95273	30	Other places	Yayasan Al-ikhlas Assalafy	003/001 Desa Sukobubuk Kecamatan Margorejo Kabupaten Pati
+-6.74365	110.99026	59	Other places	Bioreaktor Kapal Selam	Margorejo
+-6.74413	110.95360	31	Other places	Pondok Pesantren Tahfidh Anak-Anak Miftahul Huda	Pati
+-6.74493	110.90967	18	Hospital	Balai Pengobatan Kusuma Medika	Jalan Raya Colo
+-6.74711	110.94702	21	Government office	Balai Desa Sukobubuk	Desa Sukobubuk Kecamatan Margorejo
+-6.74735	110.99979	23	Shop	Duta Donasi MgiClub Indonesia	Jalan Amarta II 2
+-6.74736	110.99988	39	Other places	Pondok Komunitas Usaha dan Dakwah Mutiara 99 NKRI	Jl. Mutiara No.2 Jagan 02/01 Sukoharjo Margorejo
+-6.74762	110.90008	15	Health	Terapi Kudus	JL WERKUDARA RT 02/04 REJOSARI DAWE KUDUS JAWA TENGAH INDONE
+-6.74762	110.90008	29	School	SMK Negeri 2 Kudus	Rejosari Dawe
+-6.74776	110.90114	68	Other places	Artha Media Network	Jalan Rejosari 1
+-6.74776	110.91507	22	Restaurant	Tirta Subur	Kudus
+-6.74784	110.90219	31	School	RA Nu Rejosari	Kudus
+-6.74787	110.94876	12	Mosque	Masjid Jami' Darussalam Sukobubuk	Margorejo
+-6.74823	110.99000	52	Other places	W Desain	Sukoharjo, Margorejo Pati Jawa Tengah
+-6.74939	110.94653	50	Other places	Hinagizawa Groups	Hinagizawa Store, Ds. Sukobubuk, RT RW 02/03
+-6.75099	110.91293	51	Other places	Mitra karya kaca dan aluminium	RT.1/RW.1
+-6.75103	110.91048	38	Other places	Rumah Khalwat Balai Budaya Rejosari	Kudus
+-6.75153	110.90598	5	Car and motorbike	Sony kings	RT.06/RW.04
+-6.75161	110.92435	25	Restaurant	Warung keboen iboe	Jl raya kudus - muria
+-6.75168	110.90962	19	Church	Gereja Katolik Stasi Rejosari	Gg. Gereja
+-6.75305	110.96611	38	Other places	Gunung Mojopitu	Margorejo
+-6.75329	110.92311	44	Other places	Kali Gajah	Kudus
+-6.75375	110.90610	67	Other places	Pejuang Nafkah15	Rejosari dawe kudus
+-6.75375	110.90623	28	Hospital	Rejosari	Kudus
+-6.75446	110.90623	4	Shop	Kencur Muria Barokah	Jalan Rejosari 1
+-6.75446	110.90623	49	Travel	Agen bus Gunung HARTA	rejosari
+-6.75446	110.90623	50	Other places	Aufa Creative Media & Fotocopy	Kudus
+-6.75446	110.90623	53	Other places	SMP 2 DAWE	rejosari
+-6.75745	110.98660	64	Other places	KUD Margorejo	Ds Margorejo Pati
+-6.76018	110.99821	48	Other places	Tri Shinta Catering	Unnamed Road
+-6.76056	110.90583	39	Other places	Kali Jatipasekan	Kudus
+-6.76076	110.99885	18	Shop	OriginalityOfficial	Jln. Pati Kudus Km.4. Gg.Desa Badegan, RT.1/RW.1, Margorejo
+-6.76108	110.91165	37	Other places	Waduk Logung Kudus	Kudus
+-6.76195	110.96387	38	Other places	Gunung Bulak	Margorejo
+-6.76356	110.91470	22	Mosque	Masjid Baitul Muqoddas	Jalan Tenggeles 7
+-6.76400	110.91477	55	Other places	SD 9 Tanjungrejo	Kudus
+-6.76469	110.91894	25	Shop	Naza Hijab	Kudus
+-6.76492	110.91874	32	Shop	Fast Cell	Dukuh Selalang, RT.:03/07
+-6.76556	110.94556	38	Other places	Gunung Payaman	Kudus
+-6.76576	110.98779	35	Restaurant	Toko Yuriz Mandiri	Dukuh Jenglong, Pegandan Rt 03/02
+-6.76663	110.91891	46	Travel	WADUK Logung KUDUS	TANJUNG REJO JEKULO
+-6.76730	110.98779	21	School	SD Negeri Pegandan 02	Dk.Jengling, RT.3/2/RW.NPSN: 20316119
+-6.76778	110.99638	27	School	SD Negeri Pegandan 01	Pati
+-6.76889	110.91306	37	Other places	Kali Kajar (vattendrag i Indonesien, Jawa Tengah, lat -6,77, long 110	
+-6.76944	110.94083	37	Other places	Gunung Cangkraman	Kudus
+-6.77074	110.93202	38	Mosque	BaiturRohmah	Klaling, Jekuko, Area Gn., Klaling
+-6.77096	110.99940	43	Other places	PT Tri Jaya Tissue	Jl. raya pati kudus km4 desa
+-6.77192	110.94006	63	Other places	Sendang pengilon	Kudus
+-6.77229	110.91325	49	Other places	Sableng Farm Group	Area Sawah, Tanjungrejo, Kec. Jekulo
+-6.77362	110.91859	67	Other places	Bagas Arya	Jalan Tanjungrejo 6
+-6.77362	110.91859	67	Other places	KB Baitul Ilmi	Jalan Tanjungrejo 6
+-6.77375	110.99908	45	Other places	PT Sinar Indah Kertas	Pegandan, Jl. Raya Kudus - Pati No.km4
+-6.77382	110.99815	5	Hotel	Perum Gunung Bedah Permai	Jalan Raya Pati-Kudus Desa Pegandan Kec. Margorejo
+-6.77389	110.99574	42	Hotel	Ibu Noor	Jalan Pati-Kudus Raya, Gg Bedah Permai Jalan Muria 1
+-6.77394	110.99477	34	School	Akademi Kebidanan Duta Dharma Pati	Jalan Raya Pati-Kudus Km 6
+-6.77403	110.91171	39	Car and motorbike	Garasi Cakra Manggilingan	Tanjungrejo
+-6.77444	110.99885	15	Government office	Balai Desa Ngawen	Jalan Ngawen 1
+-6.77454	110.99528	51	Other places	babarafa clothing	Pati
+-6.77481	110.99461	49	Other places	SMPIT Ittihadul Muwahidin	Pati
+-6.77506	110.99780	59	Other places	Simpang 5 TV	JL Pati, kudos Raya No.KM. 6, 5
+-6.77518	110.99943	39	Other places	Kali Ngamben	Pati
+-6.77563	110.92027	18	Cafe	Wisata Cengkir Manis	Jl. Tanjungrejo No.08/06
+-6.77564	110.92058	6	Restaurant	Tlempoz Duren Kudus	Jl. Tanjungrejo No.08/06
+-6.77624	110.99673	5	Shop	PT Intimix Mitra Perkasa	WA ADMIN : O&2I3OOOII8I
+-6.77648	110.99911	43	Other places	Waduk Gembong Pati	Gembong
+-6.77701	110.99506	3	School	Estekom Pati	Jalan Gambiran Gang Litbang 1
+-6.77701	110.99522	19	Government office	Dinas Perhubungan Kabupaten Pati	Pati
+-6.77703	110.99508	51	Beauty and barber	Wo. Salon Istikomah	Ds bumirejo dkh tamba'an kec margorejo
+-6.77718	110.99421	58	Other places	Gudang Semen Tiga Roda	Jl. Raya Kudus - Pati
+-6.77722	110.99979	24	Mosque	Masjid Miftahul Falah	Ngawen Margorejo Pati
+-6.77746	110.99425	36	Restaurant	Warung Makan Sumber Jangkung	Pati
+-6.77773	110.99332	-21	Gas station	Sppbe PT Rejeki Berkah Empat Putra	Jalan Pati Kudus Km 6
+-6.77776	110.90512	47	Restaurant	Warung Pojok Kudus	Desa Honggosoco Rt 01/05
+-6.77897	110.98960	55	Other places	Cucung Snow Wash	Pati
+-6.77928	110.99153	9	Shop	Pusat Wallpaper Pati	Perumahan dua kelinci, jl Raya Pati Kudus km 6,3. Rt 5 RW 3
+-6.77944	110.99195	38	Restaurant	Warung Mbak Sari	Pati
+-6.77945	110.98912	65	Other places	Sobari NASA	Jl. Dukuh Gantungan, RT.01/RW.03
+-6.77945	110.99203	44	Shop	Sophie Sub BC Sri Sumarlin	Jl. Raya Kudus - Pati Jl. Raya Semarang - Tuban No.Km. 7
+-6.77947	110.91807	38	Car and motorbike	Bengkelku	Jl. Tanjungrejo
+-6.77959	110.91801	31	Other places	Percetakan Karunia	Jalan Tanjungrejo 1
+-6.77968	110.99083	32	Car and motorbike	Volta Pati	Jl. Raya Kudus - Pati No.KM 6
+-6.77975	110.99081	45	Hotel	Muria Utama Residence Pati	Ds. Muktisari Kec. Margorejo Kab. Pati
+-6.77975	110.99081	48	Hotel	Rumah Murah Pati	Tisari, Muktiharjo kec. Margorejo Kab. Pati
+-6.77975	110.99081	71	Other places	Adeliamur	Ds. Tisari - muktiharjo kec. Margorejo kab. Pati
+-6.78010	110.98360	54	Other places	Sma It Ittihadul Muwahidin	Jalan Raya Pati-Kudus Km 6
+-6.78023	110.91618	39	Other places	SAFANA Corporation	RT.01/RW.06
+-6.78042	110.90038	32	Shop	Abrizar Shop	Gg. 03
+-6.78107	110.97151	27	Restaurant	Resto Dua kelinci	Jl raya pati kudus
+-6.78109	110.99436	42	Other places	Tuban Jatim	Pati
+-6.78121	110.98879	41	Other places	Sdn Bumirejo 1	Jalan Raya Pati-Kudus 2
+-6.78143	110.98900	30	Other places	Pesantren Islam Ittihadul Muwahidin Pati	Jalan Raya Pati-Kudus 6
+-6.78146	110.98895	31	Beauty and barber	Griya Salon Ambar	Jalan Margorejo 1
+-6.78147	110.98888	6	Shop	Kios Dua Kelinci	Jl. Raya Kudus - Pati
+-6.78148	110.91652	29	Shop	Ud.Sumber Jaya	Kudus
+-6.78159	110.98843	44	Other places	Pabrik Kacang Dua Kelinci	Pati
+-6.78165	110.98880	1	Restaurant	Waroeng Pati	Jalan Raya Pati Kudus KM 63
+-6.78184	110.98786	11	Restaurant	RM Sumber Urip	Pati
+-6.78202	110.90665	39	Other places	Kali Ngelo	Kudus
+-6.78204	110.91190	25	Pharmacy	Apotek Tanjungrejo	Kudus
+-6.78206	110.98809	27	Restaurant	Warung Makan Pak Pri	Pati
+-6.78219	110.92843	40	Other places	Kali Salaman	Kudus
+-6.78232	110.98865	29	Other places	PT. Dua Kelinci	Jl. Raya Kudus - Pati No.Km 6, RW.3
+-6.78237	110.98757	47	Restaurant	Pondok Sate	jalan raya pati kudus km 8
+-6.78244	110.98753	49	Car and motorbike	Tambal dan jual beli ban fuso/tronton pati	jl pantura pati depan R.M dua putri
+-6.78264	110.91427	27	Restaurant	Rumah Makan Ikan Bakar Sri Tanjung	Kudus
+-6.78279	110.91298	46	Other places	Powder Coating dan Fabrikasi	Jalan Tanjung Rejo 1
+-6.78279	110.98585	27	Other places	Kantor Imigrasi	Jalan Raya Pati-Kudus
+-6.78288	110.90642	35	Hotel	Padepokan Mbah DAYUN	Beji
+-6.78304	110.98681	44	Car and motorbike	Bengkel Anugrah Motor	Jalan Raya Pati-Kudus
+-6.78327	110.98635	2	Government office	Kecamatan Margorejo Kab. Pati	Jalan Raya Pati-Kudus 2
+-6.78327	110.98635	5	Government office	Imigrasi Pati	Jalan Raya Pati-Kudus 1
+-6.78327	110.98635	52	Other places	Dispermades	Pati
+-6.78333	110.93889	39	Other places	Kali Kancilan (periodiskt vattendrag)	
+-6.78383	110.91186	37	Other places	Liba Photo	Jl. Tanjungrejo, RT.4/RW.4
+-6.78402	110.97469	12	Restaurant	Warung Kerang Lesehan Kaliampo	Perum Taman Mutiara Persada Ds.wangunrejo
+-6.78402	110.98544	25	Restaurant	Rumah Makan Menara	Jl. Raya Kudus - Pati No.km 7.5
+-6.78421	110.91146	27	Other places	Puskesmas Tanjungrejo	Jalan Bareng Colo No.KM, RW.2
+-6.78431	110.90689	3	Restaurant	Pawon Mak Emuk	tanjung rejo Rt 1/ Rw 4
+-6.78436	110.90860	60	Other places	Madrasah Diniyyah Al-Falah	Kudus
+-6.78438	110.98692	66	Restaurant	Karni Catering Pati	Pati
+-6.78449	110.98462	30	Other places	DANS Salon	jln pati -kudus
+-6.78449	110.98462	57	Other places	Toyota nasmoco	Jalan Raya Pati-Kudus, Pati 59163, Indonesia
+-6.78452	110.98665	11	Hotel	Bunda Rose 03 Kos Pati	Desa Bumirejo kecamatan Margorejo
+-6.78460	110.90852	48	Other places	Pondok SorLoteng	Gang Masjid Al Muqorrobin, Beji, Gg. Kauman No.02/04
+-6.78490	110.90007	63	Car and motorbike	karsa Jaya Audio	Jl. Kudus - Dawe
+-6.78499	110.91172	5	Cafe	Angkringan JR	Kudus
+-6.78507	110.91158	36	School	SD 2 Tanjungrejo	Jalan
+-6.78507	110.91187	14	Restaurant	Warung Makan Sate Ayam Madu Rasa	Jalan Bareng-Colo km 2 Ds.Tanjungrejo Rt.01/Rw.05
+-6.78510	110.91770	9	Bank	Western Union	Jl Kudus Pati Km 12 Kudus Klaling, Kec Jekulo
+-6.78510	110.98384	44	Shop	Noor Jasmine Boutique	Jl. Raya Kudus - Pati, RT.02/RW.03
+-6.78522	110.91173	11	School	PonPes Tahfidh Darus Salam	Jalan Tanjungrejo 1
+-6.78543	110.98701	52	Other places	Griya asri annaba	Jl. Dukuh Lumpur
+-6.78553	110.90683	14	Mosque	Masjid Jami' Al Muqorrobin	Jl. Masjid Al Muqorrobin
+-6.78559	110.91231	47	Shop	BP Subadi	Tanjungrejo, RT.1 RW/RW.5
+-6.78606	110.93896	14	Health	RSU Nurussyifa	Jalan Kudus Pati 17
+-6.78606	110.93896	39	Other places	Pt. Pura Agro Mandiri Kudus	Jalan Kudus Pati 17
+-6.78607	110.91174	10	Minimarket	Aquinda Fresh	Jl. Krawang Colo No.Km. 1, 5, RT.1/RW.4
+-6.78618	110.91234	31	Cafe	Sabin caffe	Jl. Bareng
+-6.78631	110.98164	31	School	SD Negeri Wangunrejo 01/02	Jl. Pantura
+-6.78643	110.90649	5	School	MTs NU Al-Falah	Jl. Krawang Colo
+-6.78660	110.91341	4	Shop	Netta Komputer Kudus	Desa Tanjungrejo Dukuh Ngablak RT 3 RW 5 No.546
+-6.78675	110.91730	54	Car and motorbike	Bengkel Manda Servis Motor Injeksi & Karbu	Klaling jeploso
+-6.78684	110.93514	61	Other places	Padepokan Mentaos Pati Ayam	Mentaos patiayam, Dukuh Ketileng, RT 02/02
+-6.78694	110.96066	47	Other places	Kali Caleri	Kudus
+-6.78763	110.91165	69	Other places	Istiq	Jalan Tanjung Rejo, RT 2 RW 2
+-6.78773	110.97961	-17	Alfamart	Alfamart Wangunrejo	Jl. Raya Kudus - Pati, RT.002/RW.002
+-6.78806	110.99207	14	Church	Gereja Kristen Baithani Sejahtera	Suko Kulon, Sukokulon
+-6.78809	110.97713	44	Shop	Quinzashabbychic	Dukuh Kaliampo Desa Wangunrejo 100 Meter Ke Utara Depan SPBU
+-6.78841	110.97727	43	Other places	Pupuk Sriwidjaja	Ds Wangunrejo
+-6.78865	110.94456	10	Government office	Kranget Desa Terban	Kudus
+-6.78875	110.93542	56	Other places	Putra GRT Audio Sound System	Kudus
+-6.78886	110.93087	39	Other places	Sekretariat Klub Ageng Tirta Kudus	Perumahana Griya Watu Putih Terban Blok F3
+-6.78893	110.99305	25	Shop	RK AUDIO sound system	Unnamed Road
+-6.78897	110.97804	28	Car and motorbike	Karoseri Bak Truck Putra Kembar	Jalan Raya Pati-Kudus Km. 7
+-6.78911	110.99309	29	Mosque	Mushola Al-Ikhlas Rt 01/Rw01	Sukokulon rt 01/01
+-6.78912	110.91746	4	Shop	PUTRI Konveksi Kudus	Jalan Kudus Pati 24
+-6.78946	110.97768	68	Other places	Ikatan Persaudaraan Haji Indonesia	Jalan Raya Pati-Kudus Km 3
+-6.78947	110.97639	38	Other places	Padepokan Spiritual Suryo Pitu	AH2
+-6.78961	110.97761	-10	Gas station	SPBU Kaliampo	Jalan Nasional 1 Ds wangunrejo RT.05 RW.01
+-6.78975	110.94033	8	Hospital	Kancilan Terban	Kudus
+-6.78986	110.92876	18	Restaurant	Roti Qori	Jl. Perum Griya Watu Putih
+-6.78988	110.92871	52	Other places	CCTV Online Kudus	Jalan Hos Cokroaminoto 101
+-6.78995	110.93060	33	Other places	Griya Watu Putih Kudus	Perumahan Griya Watu Putih\n
+-6.78995	110.93126	42	Hotel	Perumahan Griya Watu Putih	Perumahan Watuputih No.12 blok D
+-6.78996	110.92985	31	Restaurant	Durian Pancake Kudus	Kudus
+-6.79001	110.98782	30	School	SD Negeri Bumirejo 02	Lumpur, Bumirejo Margorejo
+-6.79006	110.97633	43	Other places	Kaliampo, Pati	Kaliampo
+-6.79010	110.90999	14	Restaurant	Tirta Sumber Abadi Farm	Tanjungrejo, RT.06/RW.03, Jekulo, Kudus, Kabupaten Kudus, Ja
+-6.79011	110.98793	47	Hotel	Umar Jual Rumah	Tisari Muktiharjo, Margorejo Pati
+-6.79011	110.98793	67	Other places	Jasa spritual	Jl.Srigoto no.1 Mukiharjo Margorejo Pati Jawa Tengah
+-6.79011	110.98793	73	Other places	Rumah Modern Muria Utama	Tisari Muktiharjo Margorejo Pati
+-6.79056	110.97568	22	Government office	Kantor Desa Wangunrejo	Pati
+-6.79069	110.91847	31	Car and motorbike	Bengkel Manda	Unnamed Road
+-6.79072	110.91160	8	Shop	Insta Cell	Kudus
+-6.79078	110.90034	26	Restaurant	Sumber Jaya Bulusan	sumber hadipolo rt 005 rw 005 hadipolo
+-6.79106	110.97447	63	Car and motorbike	Bengkel Per Mulyani Jaya	Jl. Raya Kudus - Pati KM.8
+-6.79134	110.97437	23	Cafe	Angkringan Pinggir Kali	Jl. Raya Semarang - Tuban
+-6.79142	110.91142	31	Restaurant	Warung Nyet	Jl. Bareng - Dawe
+-6.79193	110.90007	34	Hotel	Pondok Nurul Qur'an Dau Hadipolo	Kudus
+-6.79208	110.97286	42	Other places	PT Starindo Jaya Packaging	Jl. Raya Kudus - Pati No.KM 9
+-6.79213	110.91035	47	Other places	Kolam Renang Puas Mandiri	Kudus
+-6.79244	110.99268	29	School	SDN Jimbaran	desa jimbaran kec.margorejo
+-6.79251	110.93963	36	Government office	Patiayam Adventure	Kudus
+-6.79254	110.97032	25	Park	Hutan Kota Pati	Jalan Pati-Kudus
+-6.79263	110.98776	39	Other places	Kali Kedungjomblang	Pati
+-6.79269	110.98927	31	Beauty and barber	Griya Salon Ambar	Jalan Margorejo 1
+-6.79315	110.94944	29	Cafe	Prum Terban Indah	Kudus
+-6.79320	110.95056	60	Beauty and barber	Kalyna lash	Perumahan terban indah gang melon Rt 01/09, gang melon
+-6.79345	110.95038	50	Other places	PPM Daerah Kudus	Jalan Terban 1
+-6.79385	110.91603	32	Other places	Madin Nurul Ummah Patihan	Jl. Tanjungrejo No.01/I
+-6.79398	110.99216	23	Mosque	Masjid Al Hidayah	Desa Jimbaran, Kecamatan Margorejo
+-6.79401	110.96575	9	School	MI NU Salafiyah	Jl. Raya Kudus - Pati No.Km. 14, RT.09/RW.III
+-6.79405	110.93896	31	Other places	PT Pura Barutama Unit Coating & Adhesive	Kudus
+-6.79405	110.93896	49	Other places	INARI - Pura Engineering	Jalan Kudus Pati 17
+-6.79405	110.93896	6	Car and motorbike	Suzuki MOBIL Remaja KUDUS	Jl. Kudus Pati KM 3 Kudus
+-6.79405	110.93896	8	Travel	KurirSetiamu17	Kudus
+-6.79408	110.97979	26	School	SDN Bumirejo 01	Pati
+-6.79408	110.98993	41	Other places	Kali Pati	Pati
+-6.79420	110.98005	24	Government office	Balai Desa Bumirejo	Desa
+-6.79432	110.91284	2	Shop	Sablon Gelas Cup Kudus	Jl. Tanjungrejo
+-6.79440	110.99341	46	Other places	ZakkiyJaya	Ds. Jimbaran Margorejo
+-6.79451	110.90096	8	School	KBIT Raudlotul Mu'minin	Jl. Desa Hadipolo No.134
+-6.79457	110.93913	48	Other places	Griya Watu Putih Kudus	Watuputih, Terban, Jekulo, Kudus Regency, Central Java 59382
+-6.79457	110.93913	52	Other places	bursa_karbu_kudus	desa terban rt5 rw7 kecamatan jekulo kabupaten kudus
+-6.79466	110.98553	43	Other places	Dukuh Blado Desa Bumirejo Kec.margorejo	Pati
+-6.79469	110.99239	39	Other places	Mabes Assalafy	Ds Jimbaran Margorejo Pati
+-6.79474	110.96740	26	Mosque	Masjid Jami' At-Taqwa	Jl. Raya Kudus - Pati
+-6.79491	110.97905	65	Other places	Fasara Farm	Bumirejo
+-6.79523	110.92151	40	Cafe	Omahe Boy	Kudus
+-6.79529	110.92154	55	Other places	Huruf Timbul Stainless	Jalan Klaling Kambang No.2, RT.5/RW.3
+-6.79543	110.96124	19	Restaurant	Waroeng Bunda	Desa Gondoharum Jekulo Kudus RT 8 Rw2
+-6.79544	110.96298	23	Government office	Kantor Pemerintah Desa Gondoharum	Jalan Raya Kudus, Gondoharum, Jekulo
+-6.79551	110.95933	13	School	SMK Muhammadiyah Ponpes Kudus	Jalan Kudus Pati 17
+-6.79556	110.92584	51	Other places	SMP 3 Jekulo	Jalan Kudus - Pati Km 14
+-6.79582	110.95526	16	Restaurant	Lereng Pati Ayam	Kudus
+-6.79598	110.95813	49	Travel	Jasa Timbang Depan PT SIK 2	Kudus
+-6.79608	110.91357	37	Travel	PO.Sudiro Tungga Jaya Ponorogo	Jalan Selo Aji 15
+-6.79632	110.92036	2	Cafe	SakuraNet	Ds. Klaling Kambang RT.04 RW.03
+-6.79649	110.97971	31	Mosque	Masjid Baitussalam	Pati
+-6.79657	110.98013	34	Other places	Kb Pertiwi Bumirejo	Dk. Tambakan Ds. Bumirejo Kec. Margorejo Kab. Pati
+-6.79680	110.94505	16	Restaurant	Lereng Pati Ayam	Kudus
+-6.79691	110.90060	2	Car and motorbike	Aji Jaya Shockbreaker	Jl. Kudus - Dawe
+-6.79695	110.98053	32	Cafe	Waroeng Banyu Mili	Pati
+-6.79703	110.95210	53	Other places	PT Djarum Kudus	Kudus
+-6.79706	110.91224	26	Church	GITJ Patihan	Tanjungrejo RT.01 / RW.01, Jekulo
+-6.79734	110.95131	-14	Gas station	Indomaret Point SPBU Terban	Jl. Raya Kudus - Pati No.Km
+-6.79736	110.95189	28	Shop	Arneeta	Depan Masjid Al-Ittihad, Desa Terban, RT.01/RW.08
+-6.79741	110.95140	37	Church	GITJ Kaliseger	Kudus
+-6.79750	110.95049	28	Other places	Perumahan Kudus Griya Watu Putih	Terban Kel., Jekulo, Kudus, Indonesia
+-6.79750	110.95049	38	Other places	Griya Permai Dan Watu Putih	Terban Jekulo Kudus
+-6.79750	110.95049	48	Other places	Aan kudus Grapess	terban jekulo
+-6.79752	110.95046	40	Other places	PT. Enggal Subur Kertas	Jl. Nasional 1
+-6.79758	110.92229	54	Other places	Koperasi Bina Artha Prima	Jalan Desa Klaling 42
+-6.79758	110.95913	26	School	SMP 3 Jekulo	Jl. Raya Kudus - Pati No.KM, RW.14
+-6.79759	110.92207	5	Shop	Andalan Cell	Jalan Desa Klaling
+-6.79773	110.95189	52	Other places	PT. Sinar Indah Plastik	Kudus
+-6.79774	110.91339	19	Shop	Barokah jaya phone kudus	RT.04/RW.02
+-6.79775	110.98103	51	Other places	Radjin farm	Unnamed Road
+-6.79778	110.99360	41	Other places	Kali Langkir	Pati
+-6.79786	110.95025	51	Other places	PT Finexco Prima Kudus	Jl. Raya Kudus - Pati No.KM.12, RW.5
+-6.79825	110.91914	14	Shop	Vando Clothing | Kaos Polos & Sablon Satuan	Tambak, Jekulo, Kudus Regency, Central Java 59382
+-6.79841	110.94795	29	Other places	Mega Baja Kudus - Distributor Besi | Atap UPVC | Baja Ringan | Plat La	Terban, Kecamatan Jekulo
+-6.79862	110.94323	13	Government office	Desa Terban, Kec. Jekulo, Kab. Kudus	Kudus
+-6.79877	110.90045	9	Shop	Zawiyah Cell	Jl. Bareng No.RT. 02, RT.02/RW.03
+-6.79904	110.90593	34	Mosque	Masjid Al Badrowi	Jalan Hadipolo, Jekuko, Barengbodro, Hadipolo
+-6.79930	110.90772	37	Other places	Ponpes Darus Saadah	Bareng Polo, RT.01 RW02
+-6.79946	110.94704	35	Car and motorbike	Larospeed	Kudus
+-6.79991	110.90345	7	Government office	Kantor Kepala Desa Hadipolo	Kudus

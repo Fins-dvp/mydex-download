@@ -1,0 +1,569 @@
+-6.10024	107.23539	4	School	MA Daarul Huffazh	Jl. Raya Batujaya KM 80
+-6.10028	107.23505	14	Mosque	Masjid Jami Al Hidayah Teluk Ampel	Karawang
+-6.10038	107.27245	36	Cafe	Dusun Campea	Karawang
+-6.10039	107.25020	28	School	Pesantren Tahfizh Daarul Falah Tamiang	jalan raya pisang sambo
+-6.10042	107.21810	28	Mosque	Masjid Jami Al-Adzhim	Jl. Raya Batujaya No.10
+-6.10063	107.23322	29	Other places	Pondok Pesantren Daarul Huffazh	Dusun Telukampel I RT. 002/001
+-6.10068	107.23360	3	Cafe	Kedai Deswana	Jalan Raya
+-6.10072	107.23444	18	School	Smp Pelita Nusantara Karawang	Karawang
+-6.10078	107.21943	28	Restaurant	Mie Ayam Bang Endang	Jalan Raya
+-6.10082	107.27331	19	School	Pon Pes Darul Ilmi	kampung sawah
+-6.10088	107.21017	30	School	SDN Karangharja 03	Jalan Raya Pebayuran 4
+-6.10100	107.23169	30	School	SDN Karyamakmur 3	Karawang
+-6.10116	107.23351	22	Restaurant	Kabelan Fried Chicken	Jln Raya Pasar Telukbango Kecamatan Batujaya Kabupaten Karaw
+-6.10116	107.23351	35	Other places	Rumah Edukasi "Dewi Lia Astuti"	Dusun Mekar Jaya Desa Batujaya Kecamatan Batujaya
+-6.10116	107.23351	51	Other places	SMP 1 Batujaya	Gongcai
+-6.10119	107.27386	8	Mosque	Masjid jam'i Nurul Falah	Jl. Raya Batujaya No.1
+-6.10139	107.22400	7	Clinic	Primera Dental Grand WIsata	Primera Dental Clinic
+-6.10147	107.26993	30	Other places	SDN Kampungsawah V	RT.08/RW.03
+-6.10148	107.22595	40	Cafe	Warkop Ma Iing	Karawang
+-6.10154	107.25085	46	Other places	SDN Kutaampel 3	Dusun Pisang Sambo RT 004/RW 002, Desa Kutaampel, Kecamatan
+-6.10159	107.27089	9	Cafe	BILQISnet Kampungsawah	Dusun Campea, Desa Kampungsawah, Kecamatan Jayakerta
+-6.10164	107.22507	25	School	Pesantren Minhajul Falah	Karawang
+-6.10226	107.27149	35	Restaurant	Warung Lotek Mama Eje	Karawang
+-6.10230	107.27077	42	Other places	Paguyuban Putra Muda Campea	Dusun Campea, Desa Kampungsawah, Kecamatan Jayakerta, Kabupa
+-6.10247	107.27032	57	Other places	MTsS. Mursyidul Falah	RT.008/RW.003
+-6.10247	107.27091	2	School	MIS Mursyidul Falah	Jl. Karajan Rt 10 Rw 04 Kampung sawah Kecamatan Jayakerta
+-6.10250	107.20714	37	Other places	Pondok Pesantren Hidayatussalām	Ponpes Hidayatussalam
+-6.10260	107.27492	9	Mosque	Mesjid Jamie Darurrohman	jln gang hj ali dusun karamat
+-6.10282	107.29623	9	School	Bumi Perkemahan Jayakerta	Jl. Medangasem. Dusun Bubulak, Desa Medangasem, Jayakerta, K
+-6.10298	107.27006	53	Other places	Gapoktan Mekarjaya Kampungsawah	Karawang
+-6.10299	107.20782	14	School	Saung Bocah Angon	karngharja
+-6.10303	107.27098	11	Hotel	Kampungsawah 0703	Desa Kampungsawah, Kecamatan Jayakerta
+-6.10326	107.27687	8	School	SDN Ciptamarga III	Dusun Cilogo 2, RT. 024 RW. 008, Desa Ciptamarga, Kecamatan
+-6.10344	107.26631	1	School	SDN Kampungsawah III	Dusun, Jl. Puloharapan Desa
+-6.10355	107.27020	27	Other places	Yayasan Riyadul Quran Asshidiqiyah	RT.007/RW.003
+-6.10369	107.27032	12	Hotel	Kampungsawah 0703	Desa Kampungsawah, Kecamatan Jayakerta
+-6.10369	107.27538	23	School	Madrasah Ibtidaiyah Mabdaul Falah	Karawang
+-6.10388	107.27533	32	Mosque	Masjid Nurul Amal Ciptamarga Karawang	Masjid Nurul Amal Ciptamarga
+-6.10419	107.26890	25	Shop	DhanStore	Dsn.PuloHarapan Rt05 Rw02 Ds.Kp.sawah kcec.jayakerta
+-6.10496	107.23985	39	Church	GBI Sion cabang Pisang Sambo	Kabupaten Bekasi
+-6.10518	107.24672	34	Cafe	Jajanan Mamah	Jl. Teluk Bango
+-6.10521	107.26897	17	Restaurant	Konter Pasha Cell	Desa Kampungsawah
+-6.10575	107.27391	39	Shop	Dinaya Collection	Karawang
+-6.10647	107.25180	14	School	SMA Negeri 1 Batujaya	Pisangsambo
+-6.10730	107.26825	37	Mosque	Masjid Jam'i Al Istiqomah	Karawang
+-6.10799	107.27617	33	Cafe	Warunk Tpu Perbatasan	Karawang
+-6.10833	107.26741	8	Hotel	Villa Balong Kampungsawah	kampung sawah
+-6.10846	107.26755	50	Other places	Majlis Ta'lim Nurul Hasanah	Dusun Pasar Heubeul, Desa Kampungsawah, Kec. Jayakerta
+-6.10880	107.27209	53	Other places	Smas Islam Nurussalam	JL. RAYA MEDANG ASEM
+-6.10904	107.26747	14	Government office	Pemdes Kampungsawah	Karawang
+-6.10907	107.26743	94	ATM	Bank BRI ATM	Jl. Raya Batujaya No.5, RT.1/RW.1
+-6.10971	107.26131	28	Other places	Toko Pakan Burung & Umpan Pancing Arudam Jaya	Jln.Raya Batujaya kampungsawah jayakerta karawang
+-6.11203	107.27084	5	Restaurant	Rumah Makan Mato Aia	Jl. Raya
+-6.11222	107.27178	16	Government office	Kantor Kepala Desa Medangasem	Jl. Raya Medangasem
+-6.11256	107.27109	17	Indomaret	Indomaret Medangasem	8f8c129489538ed
+-6.11266	107.27131	24	Mosque	Masjid Jamie Syiarul Mu'minin	Dsn Karajjan 06/02 Ds Medangasem Kec Jayakerta Kab Karawang
+-6.11294	107.27168	14	Shop	Pusat Gadai Indonesia - Jayakerta	Jl. Raya Medangasem,Kelurahan Medangasem
+-6.11333	107.27174	33	Restaurant	Warung Soto Ibu Kokom	Karawang
+-6.11344	107.26432	43	Other places	Puskesmas Karangharja	Desa Sumberurip Pebayuran
+-6.11361	107.24703	27	Government office	Kantor Desa Karangsegar	Desa Karangsegar
+-6.11479	107.27817	62	Other places	Rizki Akbar Production	Jalan Medangasem 2
+-6.11487	107.27358	34	School	Madrasah Ibtidaiyah Swasta Riyadusshibyan	Jalan
+-6.11495	107.27499	10	School	PAUD Permata Bunda	Jalan raya Medangasem, Dusun Babakan desa, RT.08/RW.03
+-6.11533	107.27532	50	Travel	Seblak gobyos bunda meseil	Jalan Batu Jaya 10
+-6.11539	107.25694	48	Other places	Majelis Ta'lim Al-Hidayah	Karawang
+-6.11576	107.27287	14	School	SMK Rismatek	Saluran Induk Tarum Utara Cabang Barat
+-6.11608	107.24727	-23	Alfamart	Alfamart Karangsegar	Kp.Babakan Rengas Rt.01 Rw.02 Desa Karangsegar Kec.Pebayuran
+-6.11612	107.27297	62	Car and motorbike	Steam Motor Cekas	Karawang
+-6.11664	107.27354	28	Other places	Pondok Pesantren Modern Nurussalam	Jl. Raya Medangasem No.4
+-6.11687	107.27364	2	School	RA Tunas Nurussalam	Jl. Raya Medangasem
+-6.11700	107.27389	30	Other places	SMA Islam Nurussalam	jl. Raya Rengas Dengklok-Batujaya, Medangasem, Jayakerta
+-6.11767	107.27316	28	Other places	Puskesmas Medangasem	Karawang
+-6.11816	107.27319	-11	Gas station	Pom Bensin Medang Asem	Karawang
+-6.11878	107.27262	12	School	SDN Medangasem 1	Jl. Raya Medangasem
+-6.11881	107.29861	23	Mosque	Masjid Nurul Hikmah	Rengasdengklok
+-6.11882	107.27345	-1	Gas station	SPBU Medangasem	Jl. Raya Medangasem
+-6.11892	107.27233	61	Other places	Adwa Percetakan	Dusun Pawanda RT.10/04, Desa
+-6.12027	107.25064	68	Other places	Babakan Rengas TSM	Unnamed Road
+-6.12056	107.20443	37	Other places	Kali Cangkring (kanal i Indonesien, Jawa Barat)	
+-6.12181	107.26816	16	Mosque	Masjid Jami As-Syafa'ah	Sumberurip
+-6.12190	107.29729	43	Restaurant	Mister Akur	Jawa
+-6.12258	107.27685	8	School	MTs Nurul Falah Batujaya	Desa Batujaya
+-6.12288	107.26752	8	School	SDN Sumberurip	Jl.Sentiong
+-6.12460	107.27231	17	School	SMPN 2 Jayakerta	Medangasem
+-6.12766	107.28291	8	Cafe	Warung Kopi Cenat-Cenut	Unnamed Road
+-6.12802	107.28332	50	Travel	Seblak gobyos bunda meseil	Jalan Batu Jaya 10
+-6.12828	107.28392	32	School	PAUD Pelita	Raya Cikungkung Irigasi
+-6.13067	107.28480	48	Other places	SMP Negeri 2 Jayakerta	Jalan Pawanda-Medangasem
+-6.13131	107.28558	23	Mosque	Masjid Al-Barkah	Karawang
+-6.13214	107.27235	2	Hospital	Klinik Ihsan Medika Pebayuran	Jl. Raya
+-6.13228	107.28149	31	School	SD Negeri Karangreja 03	Bekasi
+-6.13326	107.27304	1	School	SDN Sumbersari 03	Jalan Pebayuran 1
+-6.13442	107.28271	40	Car and motorbike	PT HGI Sewa/Rental Motor dan Sepedah	jln Raya Badami
+-6.13442	107.28271	44	Shop	Mat Creatives	jln Arwiga Raya
+-6.13556	107.24249	37	Other places	Rawa Segaran	Kabupaten Bekasi
+-6.13666	107.29964	3	School	Majlis Tawasul Al Athosiyah	Jl. Tegal Asem
+-6.13757	107.29918	14	Mosque	Masjid Jami Al Hurriyyah	Unnamed Road
+-6.13779	107.28580	7	School	Pondok Modern Al-Furqon	Jl. Dewisari No.KM. 1
+-6.14085	107.29496	23	Shop	Cikangkung timur	Jalan Cikangkung Barat 41
+-6.14093	107.29504	15	Government office	Kantor Kepala Desa Kertasari	Jalan Raya Cikangkung
+-6.14189	107.29620	58	Car and motorbike	Bengkel Bapak Madi	Jalan
+-6.14314	107.26623	31	Other places	Kp kenyam	Kp kenyam
+-6.14314	107.26623	49	Car and motorbike	Klinik Hidayah Motor	Kp Teluk Haur Rt003/001 Desa Karang Haur Kec. Pebayuran Kab
+-6.14314	107.26623	5	Health	Klinik Ihsan Medica	jl. pebayuran Desa Sumberreja
+-6.14339	107.29886	8	Restaurant	Ketoprak Al Fiqri	kw15, Jl. Raya Cikangkung
+-6.14356	107.29912	35	Restaurant	Khas Suramadu	Karawang
+-6.14357	107.29919	43	Other places	Ahonk Celuller	Dsn. Cikangkung Timur, Rengasdengklok Utara, Kec.Rengasdengk
+-6.14421	107.28351	48	Restaurant	Citra Rasa	Jalan Raya Tegal Asem 129
+-6.14547	107.29858	20	School	Pesantren Mandalla Khair	Karawang
+-6.14574	107.27901	8	Restaurant	Big Fish Strike H2M	Kamp. Pacing Bedeng. Desa Sumber Sari Kec.Pebayuran
+-6.14575	107.27908	31	Other places	Pemancingan Saung Desa	Jalan Raya Pebayuran
+-6.14579	107.27898	6	Restaurant	Saung Desa BFS	Jl. Raya Pebayuran Kampung Pacing Bedeng, RT.01/RW.05
+-6.14639	107.29933	39	Health	BIDAN Neni Sugiarti Amd. Keb	Karawang
+-6.14679	107.29362	11	Restaurant	Warung ABAH NET	Jalan Katalaya 61
+-6.14712	107.20437	14	Bank	Nobu National Bank	Kp. Pulo Semut Rt 001/006 Desa Sukalaksana
+-6.14713	107.29400	54	Other places	intan_salonrengasdengklok	Dusun Krajan 30
+-6.14724	107.29575	13	Indomaret	Indomaret Kertasari	Karawang
+-6.14762	107.28368	62	Other places	Bumi Bosowa International	Jalan Katalaya 133
+-6.14798	107.20473	8	Health	Klinik Amanah Bunda Medika	RT.001/RW.006
+-6.14804	107.20480	17	Government office	Sdn.sukalaksana 02	kp.bluo rt/rw:03/03,desa:sukalaksana,kec:sukakarya
+-6.14809	107.28359	39	School	Yayasan Pondok Pesantren Miftahul Ulum	Kp. Krajan
+-6.14824	107.29677	16	Shop	Nibras Ethica Keke Yasmeera Rauna Rengasdengklok	Jalan Krajan 6
+-6.14830	107.20520	26	School	SDN Sukalaksana 04	Bekasi
+-6.14836	107.28305	39	Shop	Sabar Menanti Toko	Jalan Pasar Berdikari 96
+-6.14850	107.29807	29	Mosque	Mushola Nurul Islam	Karawang
+-6.14859	107.27087	33	Beauty and barber	Herbal kesehatan dan kecantikan Pebayuran Bekasi	Jalan Raya Pebayuran 67
+-6.15060	107.29816	19	Shop	𝕯𝖎𝖘𝖙𝖗𝖎𝖇𝖚𝖙𝖔𝖗 𝕭𝖎𝖒𝖆 𝕶𝖆𝖗𝖆𝖜𝖆𝖓𝖌	Jalan Caimulang 1
+-6.15151	107.29583	32	Other places	Home Komputer	Perum PDP Blok H.3 No.8
+-6.15174	107.28652	35	Church	Majlis Al'Husaini As'Sundawi	kp Jl. Bojong Jaya, RT.008/RW.02
+-6.15176	107.29707	45	Cafe	skullnet	Karawang
+-6.15190	107.29865	54	Other places	Pabrik Kerupuk Udang Mas	Jl. Kali Jaya No. 571
+-6.15201	107.29994	36	Restaurant	Sate Marangi	Karya bhakti
+-6.15204	107.30000	10	Restaurant	Liu Betta Fish	warnet mike, Jln.caimulang RT.02 RW.01 depan
+-6.15223	107.29898	57	Car and motorbike	Bengkel Lampung Caimulang	Unnamed Road
+-6.15231	107.29323	16	Shop	Aksara Cactus	Aksara Cactus
+-6.15238	107.29757	61	Other places	Pabrik Kerupuk Yose Putra	Karawang
+-6.15243	107.26929	36	Mosque	Masjid At Taqwa	Kampung Cibenda, RT. 07 RW. 04, Sirnajaya, Serang
+-6.15250	107.26929	23	Mosque	Masjid Ar Rohman	Kampung Pagadungan, RT. 11 RW. 06, Jayasampurna, Serang
+-6.15250	107.26930	23	Mosque	Masjid Nurul Jannah	Kampung Cikarang, RT. 03 RW. 02, Jayamulya, Serang
+-6.15287	107.29140	38	Sport	Lapangan AU	Karawang
+-6.15356	107.29806	14	Pharmacy	Apotik surya farma	Jalan. Karya bakti no.95
+-6.15357	107.29771	52	Other places	SDN Rengasdengklok Utara 1	Karawang
+-6.15394	107.29794	27	Church	GBI Rengasdengklok	Jl. Kalijaya
+-6.15403	107.29953	61	Beauty and barber	Clarista Hair Design	Komplek MAN Cilamaya
+-6.15419	107.25992	42	Other places	Kbc City	Bekasi Kabupaten
+-6.15430	107.29446	48	Other places	Jama'ah Masjid Jami Darurrahman Rengasdengklok	Gang Darurrahman RT. 035 RW. 008 Warudoyong Utara, R. Dengkl
+-6.15436	107.29906	28	Restaurant	serabi ijo rengasdengklok	rengasdengklok
+-6.15467	107.29427	57	Other places	B3 N0 2 perumahan permata dengklok permai	Karawang
+-6.15469	107.29498	6	School	Heria Music Rengasdengklok	Perumahan Jl. Permata Dengklok Permai No.16 Blok A.12
+-6.15471	107.29005	14	Health	Thabib Ahmad Dimyathi	Ruko – Depan Kolam Renang – Rengas Jaya - Jalan Tugu Proklam
+-6.15508	107.29324	72	Other places	Miss Cimory Rengasdengklok 2	Jalan Letnan Ukin 3
+-6.15512	107.28476	9	Bank	Western Union	Jl Raya Pebayuran No 110 Pebayuran
+-6.15519	107.29916	31	Restaurant	Mie Ayam Baso Pangsit Busro	Jl. Karya Bhakti
+-6.15526	107.20815	15	Hotel	Kp Bluwo Indah	Bekasi Kabupaten
+-6.15579	107.29704	2	Sport	Lucky Fitness	Unnamed Road
+-6.15584	107.29907	21	Restaurant	Warung Baso H.Sajim Al Basori	Karawang
+-6.15610	107.29847	33	Other places	RA Al-Muawanah Rengasdengklok	Jl. Kaum No. 1310 Karajan RT 06/08
+-6.15620	107.29032	23	Attraction	Rumah Sejarah Rengasdengklok	Jl. Perintis Kemerdekaan No.33
+-6.15621	107.29975	63	Other places	Toko Anugrah Elektronik	Jl. Raya R.Dengklok
+-6.15626	107.27896	22	Government office	Kantor Desa Sumbersari	Kabupaten Bekasi
+-6.15629	107.29986	30	Shop	Toko Mas Mantap	Jl. Raya R.Dengklok No.67
+-6.15630	107.29041	5	Attraction	Museum Pengasingan Soekarno	North Rengasdengklok Rengasdengklok
+-6.15639	107.29923	0	Shop	Hoki Ponsel	Jl.Raya Rengasdengklok.Warudoyong Utara.\nSebrang Toko Mini
+-6.15644	107.29926	24	Shop	Pertemuan.Cellular.Official	Jalan Permata Dengklok Permai 50
+-6.15647	107.28024	27	Other places	Warung Sunda KABITA	Sumbersari, Pebayuran, Bekasi, West Java 17710
+-6.15647	107.29922	19	Restaurant	AYAM Penyet CABE Ijo-SAWUNGGALIH	seberang shelby plaza blok tengah.RENGASDENGKLOK
+-6.15647	107.29922	24	Restaurant	Mie njerit GA RengasDengklok	jl Raya amansari (samping POM bensi terminal lama bedeng)
+-6.15647	107.29922	71	Other places	Pusat Service Hp Rengasdengklok Karawang	Area Pasar Lama Rengasdengklok,Jl.Raya Rengasdengklok - Tanj
+-6.15649	107.28963	40	Other places	Posko Ipsm Rengasdengklok	Jl. Rumah Pengasingan Bung Karno (Tugu Proklamasi),Dusun Kal
+-6.15650	107.28960	40	Other places	Dusun Kalijaya 1 - Rengasdengklok Utara	Karawang
+-6.15650	107.29907	35	Shop	ACC Phone	No Jl. Raya R.Dengklok No.333
+-6.15656	107.29922	5	Shop	Planet Ponsel	Jl. Raya R.Dengklok No.35
+-6.15658	107.29173	36	Shop	Rengasdengklok Betta Farm	Karawang
+-6.15662	107.29923	38	Other places	Pertemuan Cell Rengasdengklok	Rengasdengklok
+-6.15663	107.29914	8	Shop	Toko Krisna electronic	Jl. Raya R.Dengklok No.1
+-6.15669	107.29916	41	Beauty and barber	Toko Cekatan Kosmetik	Jl. Raya R.Dengklok No.1
+-6.15671	107.29900	1	Shop	Mega Celluler	Jl. Ps. R.Dengklok No.67
+-6.15685	107.28554	29	Other places	Jembatan Pebayuran	Eretan ke tugu bojong, Unnamed Road
+-6.15686	107.29499	54	Other places	Sempoa IMA Rengasdengklok	Perumahan Permata Dengklok Permai Blok A2 No. 15, RT.09/RW.0
+-6.15699	107.29903	56	Car and motorbike	Harapan Jaya Motor	Karawang
+-6.15702	107.28893	16	Park	Tugu Proklamasi Rengasdengklok - Karawang	Karawang
+-6.15708	107.29880	41	Car and motorbike	Suzuki RMK Rengasdengklok	Karawang
+-6.15708	107.29880	50	Car and motorbike	Akls workshop	Jl. Raya Rengasdengklok
+-6.15709	107.28899	28	Other places	Monumen Kebulatan Tekad	Karawang
+-6.15714	107.28859	45	Car and motorbike	Ridah Tunas Daihatsu Rengasdengklok	Jalan Tugu Proklamasi 91
+-6.15714	107.28933	5	Restaurant	Bakso Mas Parto	Depan Tugu Proklamasi
+-6.15728	107.29036	8	Cafe	d'SRUPUT Rengasdengklok	Jl. Raya Tugu Proklamasi
+-6.15728	107.29473	55	School	Kumon Dengklok Permai	Karawang
+-6.15731	107.29620	40	Other places	Dusun Kalijaya 1 - Rengasdengklok Utara	Karawang
+-6.15736	107.29806	24	Hotel	The Cafe Hotel Mulia	Asia Afrika
+-6.15737	107.29869	21	Shop	Toko Sederhana Rengasdengklok	Jalan Raya Amansari 23
+-6.15738	107.29009	35	Restaurant	Mie ayam simpang 3	Pertigaan alun alun Bojong tugu rengasdengklok
+-6.15741	107.29678	26	Restaurant	Hamzah Reload	Jl. Perintis Kemerdekaan
+-6.15748	107.29987	36	Shop	Toko Utama Kosmetik	Jl. Ps. R.Dengklok
+-6.15750	107.29090	8	Shop	Bagya 2 Celluler	Jalan Tugu Proklamasi
+-6.15750	107.29110	36	Beauty and barber	Lita Salon Wedding	Jalan Tugu Proklamasi 1
+-6.15753	107.29443	2	School	Bimba Rengasdengklok	Perumahan, Jl. Permata Dengklok Permai Jl. Astrajingga No.15
+-6.15755	107.29371	18	Restaurant	Seblak sambalada	jln.perintis kemerdekaan, rengasdengklok selatan
+-6.15762	107.29618	3	Restaurant	Raja Sorabi Hijau	Karawang
+-6.15763	107.29782	33	Restaurant	Stokis Rokok Sindengklok	Jalan Rengasdengklok 2
+-6.15764	107.29624	8	Restaurant	Sorabi Hijau Rengasdengklok	Jalan Kalijaya Rengasdengklok
+-6.15765	107.29858	7	Minimarket	Toko Mini Putra	Jl. Raya R.Dengklok No.31
+-6.15767	107.29192	52	Other places	Radio Toe Pro FM 98,5 MHz	Jalan Tugu Proklamasi RENGASDENGKLOK
+-6.15770	107.29857	5	Shop	Harapan phone cell	Jl. Raya R.Dengklok No.31
+-6.15773	107.29326	1	Cafe	Kedai Aben	No, Jl. Perintis Kemerdekaan No.33
+-6.15774	107.29274	14	Shop	Pusat Gadai Indonesia - Perintis Kemerdekaan	Jl. Perintis Kemerdekaan,Kelurahan Rengasdengklok Utara
+-6.15774	107.29790	45	Beauty and barber	Intan Salon	Dekat
+-6.15774	107.29855	37	Restaurant	RADEN Piscok And PutuAyu	Jl. Raya No.2043
+-6.15775	107.29114	41	Other places	Smpn 1 Rengasdengklok	Jalan Tugu Proklamasi 9
+-6.15778	107.29757	51	Other places	Monumen Proklamasi Rengasdenglok	Karawang
+-6.15782	107.29853	6	Bank	Bank BCA kcp Rdk	JL. Raya rengasdengkLok
+-6.15789	107.29295	22	School	SDN Rengasdengklok Selatan II	Jl. Perintis Kemerdekaan No.64
+-6.15792	107.29851	5	Shop	Store Celine Ponsel	Jl. Ps. R.Dengklok Jl. Raya R.Dengklok No.550
+-6.15795	107.29181	8	Hospital	Puskesmas Rengasdengklok	Rengasdengklok
+-6.15796	107.29025	65	Other places	Es Teh Poci Rengasdengklok Tugu Proklamasi	Jl. Alun-Alun
+-6.15801	107.29779	42	Other places	Ponpes Al-Khoiriyyah Rengasdengklok, Karawang	Karawang
+-6.15806	107.29868	57	Other places	Surya Cellular	Jalan Raya Rengasdengklok
+-6.15811	107.28567	64	Other places	Amday Arena	Karawang
+-6.15814	107.29832	29	Cafe	kedai the rhollass	jl,proklamasi Des Amansari kec Rengasdengklok kab Karawang J
+-6.15826	107.29259	0	Restaurant	Me Jablay	Jalan Tugu Proklamasi 9
+-6.15828	107.29163	13	Attraction	Rengasdengklok - Pangkal Perjuangan	Karawang
+-6.15842	107.29529	41	Restaurant	Toko Kue Sakinah	Jl. Perintis Kemerdekaan
+-6.15844	107.29529	13	Church	Gereja GKI Rengasdengklok	Jl. Perintis Kemerdekaan
+-6.15846	107.29855	40	Other places	Riabusana_official	Jl. Raya Rengasdengklok Dusun Krajan, Jawa Barat (Depan Pasa
+-6.15846	107.29855	52	Other places	Komplek 1 Kaum Yayasan Almuawanah Karawang	Jalan Raya Rengasdengklok
+-6.15859	107.29588	29	Clinic	Dokter Gigi Lydia T	Karawang
+-6.15864	107.29639	3	Shop	NYI Fashion	Jl. Perintis Kemerdekaan No.33
+-6.15866	107.29652	41	Restaurant	Es Teler Ngiler - Rengasdengklok, Karawang	Depan Toko H Suma, Jl. Perintis Kemerdekaan No.30
+-6.15868	107.29655	4	Hospital	Klinik Ash Shofaa	Jl. Perintis Kemerdekaan No.27
+-6.15877	107.29695	14	Shop	Pusat Gadai Indonesia - Rengasdengklok Utara	Jl. Perintis Kemerdekaan RT. 002 RW. 07,Kel Rengasdengklok U
+-6.15878	107.29051	26	Shop	Alesha Fashion	alesha fashion
+-6.15885	107.29745	39	Bank	Bank Rakyat Indonesia	Jalan Raya Rengasdengklok 102
+-6.15886	107.29745	29	Bank	Bank Perkreditan Rakyat Pantura Abadi	Jalan Raya Rengasdengklok 5
+-6.15891	107.29817	52	Other places	TOKO TEH ERNA Fashion	Jalan Tugu Proklamasi 17
+-6.15892	107.29747	14	Shop	Pusat Gadai Indonesia - Jl. Perintis	Jl. Perintis Blok Karton No 02 Rt. 026 Rw. 006,Kel. Rengasde
+-6.15893	107.29051	15	Cafe	Kedai 127 Es Coklat Sama Sosis	Smpn 1 Rengasdengklok, Jalan Tugu Proklamasi 9
+-6.15893	107.29770	8	Restaurant	Sate Maranggi Asli Plered	Jl. Perintis Kemerdekaan, Dusun Karajan RT/RW: 003/007 Desa
+-6.15897	107.29822	11	Car and motorbike	Andri Motor	Jl. Perintis Kemerdekaan No.37
+-6.15899	107.29838	32	Pharmacy	Apotek Dian Farma	Karawang
+-6.15907	107.28611	46	Cafe	Warung Babeh Isap	Karawang
+-6.15917	107.29831	2	Mosque	Masjid Nurul Amal	Jl. Raya R.Dengklok No.10
+-6.15940	107.28574	9	Shop	RYZ CELL RENGASDENGKLOK (Konter Pulsa)	Jl. Kapten Masrin Dusun Bojong Tugu 1 No.27, RT.14/RW.03
+-6.15945	107.29099	42	Other places	Lapang Tugu Kebulatan Tekad	Lapang Basket Tugu Rengasdengklok
+-6.15946	107.29090	9	Government office	Kantor Kecamatan Rengasdengklok	Jalan Raya
+-6.15959	107.28410	34	Other places	F-lia Cell	Jl. Raya Tugu Proklamasi
+-6.15961	107.29979	32	School	Paud Harapan Bunda	Warudoyong Selatan,, Jl. Raya R.Dengklok
+-6.15962	107.29404	28	Other places	CV Unggas Jaya Putera	Jl. Perintis Kemerdekaan No.44
+-6.15963	107.29045	18	Park	Tugu Bojong Rengasdengklok	Bojong Karya 2, Jalan Tugu Proklamasi 6
+-6.15964	107.28648	52	Other places	Radio Toe Pro FM 98,5 MHz	Jalan Tugu Proklamasi RENGASDENGKLOK
+-6.15978	107.29391	47	Other places	Percetakan Aing	Jl. Perintis Kemerdekaan
+-6.15979	107.29221	17	Cafe	Seblak QUEEN	Karawang
+-6.15991	107.28208	47	Other places	Pelopor Sofa	Rengas Dengklok
+-6.15991	107.28345	33	Restaurant	Nasi Uduk Ibu Engkas	Karawang
+-6.15995	107.29810	53	Other places	kolam renang dg pool	Jalan Proklamasi
+-6.16001	107.28365	29	Church	Mesjid Jamie Rhodhotul Mu'kminin	Karawang
+-6.16002	107.29987	16	Sport	Sanggar Senam 3berlian	Gang Haji Munir
+-6.16006	107.22085	30	Mosque	masjid jami nurul iman	Kabupaten Bekasi
+-6.16009	107.29025	20	Cafe	Warung kopi Toke	Jl. Raya Tugu Proklamasi
+-6.16014	107.29833	5	Bank	BNI Rengasdengklok	Jalan Raya
+-6.16019	107.28223	33	Other places	Klinik Alifia Medika	Jl. Raya Tugu Proklamasi
+-6.16023	107.29472	30	School	Pondok Pesantren Bani Ali	Jl. Perintis Kemerdekaan
+-6.16038	107.27774	35	Other places	Klinik Arief Medika	Kabupaten Bekasi
+-6.16043	107.29840	31	Car and motorbike	Planet Ban Raya Rengasdengklok Selatan	Jl. Raya R.Dengklok
+-6.16043	107.29842	27	Shop	Prapatan	Jalan Raya
+-6.16044	107.29079	17	Restaurant	Bizzahat	Bojong Tugu
+-6.16046	107.29475	19	Hotel	Blok Kraton	Karawang
+-6.16050	107.29060	24	Restaurant	Baso Pengkolan Bojong	Karawang
+-6.16057	107.29937	27	Restaurant	Kedai Arul	Gg. H. Munir No.41352
+-6.16077	107.29410	33	Other places	Smks Pgri 3 Karawang	Jalan Rengasdengklok 2
+-6.16093	107.25217	53	Other places	Citarum Group Management	Jalan Pebayuran 99
+-6.16101	107.29823	5	Pharmacy	Apotek Sentosa	Jalan Raya Rengasdengklok
+-6.16143	107.29828	27	Shop	Toko Mainan Wonderland	Jalan Raya
+-6.16144	107.29843	29	Shop	KIKI CELL	Karawang
+-6.16148	107.29819	-10	Alfamidi	Alfamidi Rengasdengklok	Jl. Raya R.Dengklok No.10
+-6.16153	107.29112	7	Restaurant	RM Tin Khumaira	Jl. Alun-Alun
+-6.16156	107.29246	36	Restaurant	Pecel Lele Kremes Inyong Jaya	Karawang
+-6.16161	107.29839	28	Minimarket	Apajada22	Jl Pasar Rengasdengklok - Rengasdenklok Selatan Rengasdengkl
+-6.16161	107.29839	32	Beauty and barber	Salon Kidangrangga	Jln. Raya Rengasdengklok no.2043
+-6.16162	107.25083	32	Other places	Kobak rengas	kp kobak rengas,pebayuran
+-6.16164	107.24766	23	School	SDN Karangjaya 01	Kabupaten Bekasi
+-6.16169	107.29826	56	Other places	PT Elkomindo	Jl. Raya R.Dengklok No.94
+-6.16181	107.29394	26	Other places	Klinik Pratama Marhamah dan Rumah Sunat Marhamah	Jl. Rengasjaya
+-6.16187	107.29834	4	Shop	TB Cahaya Intan	Jalan Raya Rengasdengklok
+-6.16189	107.29816	27	Car and motorbike	Sales Daihatsu Karawang	Jalan Raya Rengasdengklok 93
+-6.16189	107.29816	34	Car and motorbike	Naufal Suzuki Karawang	Jalan Raya Rengasdengklok 93
+-6.16196	107.29416	6	Cafe	Seblak Zesika	Jl. Rengasjaya
+-6.16213	107.29983	28	Mosque	Masjid Jamek Kampung Baru	Karawang
+-6.16222	107.29160	7	Cafe	Ruang Rehat	Karawang
+-6.16225	107.29811	24	Place of worship	Vihara Surya Adhi Guna	Jl. Raya R.Dengklok No.94
+-6.16228	107.29830	36	Shop	Klik Computer	Jl. Raya R.Dengklok
+-6.16229	107.29830	9	Restaurant	Rumah Makan Padang Cahaya Malam	Jl. Raya Bedeng
+-6.16233	107.29427	12	Mosque	Masjid Mabdaul Falah Rengasjaya 1	Rengasjaya Rengas Dengklok
+-6.16234	107.29826	18	Hotel	Rengasdengklok,karawang	Karawang
+-6.16237	107.21190	18	Mosque	Masjid Jami Al'Ikhlas	Kp.bluwo Mesjid
+-6.16241	107.29182	8	Cafe	deMari Cafe	Jl. Raya Tugu Proklamasi No.1
+-6.16241	107.29826	39	Other places	Pusat Gadai Indonesia - Karawang Barat	Dusun Warudoyong RT 046 RW 010,Jl. Raya Rengasdengklok
+-6.16248	107.29182	33	Car and motorbike	Bengkel Tex Motor	Jl. Raya Tugu Proklamasi No.1
+-6.16255	107.29531	24	Restaurant	Rengasjaya	Jl. Rengasjaya
+-6.16264	107.29632	27	Other places	SMP Islam Rengasdengklok	Jalan Rengasjaya 1
+-6.16268	107.29813	8	Bank	Bank BRI KCP Rengasdengklok	Jl. Raya R.Dengklok No.338
+-6.16268	107.29833	28	Clinic	Optik B. Riski Rengasdengklok	Jl. Raya R.Dengklok No.87
+-6.16270	107.29813	5	Bank	Bank Mandiri Rengasdengklok	Jl. Raya R.Dengklok
+-6.16271	107.29617	28	Health	Klinik Pratama dr. Reza Fahlevi	Jl. Rengasjaya No.1
+-6.16271	107.29832	42	Other places	Telkom Rengasdengklok	Jl. Raya R.Dengklok No.87
+-6.16287	107.29208	51	Other places	Kolam Renang DGS Pool	Jl. Alun-Alun
+-6.16287	107.29596	14	Shop	Mitra Ternak	DUSUN Jalan Rengasjaya
+-6.16292	107.29411	33	Shop	Toko Buku SRI	Jkn.raya proklamasi rengasjaya rengasdengklok selatan
+-6.16294	107.29688	37	School	TKQ Mahajussa'adah	Karawang
+-6.16301	107.21274	22	Government office	Kantor Desa Sukalaksana	Bekasi Kabupaten
+-6.16320	107.29690	10	Sport	Limitless Mini Soccer	Jl. Dua Tugu Kebulatan Tekad (Depan RSUD Rengasdengklok), Re
+-6.16327	107.27464	32	Beauty and barber	Herbal kesehatan dan kecantikan Pebayuran Bekasi	Jalan Raya Pebayuran 67
+-6.16330	107.29808	16	Bank	Bank Bjb Rengasdengklok	Jl. Raya R.Dengklok No.94
+-6.16331	107.29704	1	School	SMK Mandalla Entrepreneur School	Jl. Rengasjaya No.01
+-6.16332	107.29832	18	Park	Tugu Proklamasi Rengasdengklok - Karawang	Karawang
+-6.16335	107.24603	55	Other places	Markas Riswan99 Sound System	Unnamed Road
+-6.16338	107.29750	23	Mosque	Musholla Nurul ihkwan	Jalan Rengasjaya 1
+-6.16338	107.29811	26	Beauty and barber	Skin KR Klinik Kecantikan Kidang Rangga	Jl. Raya R.Dengklok No.2043
+-6.16347	107.24608	56	Other places	BJM tekhnik cool	Kp pulopipisan rt02/rw02, Kp pulopipisan, RT.01/RW.02
+-6.16347	107.29211	17	Restaurant	Waroeng cobek sumoreang	Jl. Raya Tugu Proklamasi
+-6.16351	107.28631	1	School	SDIT Bina Cinta Muslim	Kampus YAPIQ BCM, Dusun, Jl. Bojongkarya I No.1, RT.006/RW.0
+-6.16394	107.29819	7	Cafe	Angkringan Desa	Jalan Raya
+-6.16403	107.29816	1	Bank	Western Union	Jl. Raya R.Dengklok Bank Danamon Cabang No.111
+-6.16407	107.29217	14	Cafe	Kedai Azka Azkiya	Jalan Rengasdengklok 19
+-6.16407	107.29217	28	Restaurant	Maranggi Sari Raos	Jl. Swadaya No 2191 Rt 023 Rw 005, Blok Kraton, Rengasdengkl
+-6.16407	107.29796	21	Pharmacy	Apotek Kimia Farma Rengas Dengklok	Jl. Raya Proklamasi Jl. Proklamasi No.115
+-6.16420	107.27744	38	Other places	Pebayuran Dr.perdi	Pebayuran
+-6.16420	107.29226	5	Restaurant	Warung Prasmanan RM Joglo	Jl. Raya Tugu Proklamasi Jl. Bojongkarya I, RT./RW/RW.002/00
+-6.16421	107.29796	48	Other places	Bank Danamon Cab Rengasdengklok	Jl. Raya Bedeng
+-6.16426	107.29219	3	Restaurant	Rumah Makan SAUQI	Jl. Raya Tugu Proklamasi Jl. Bojongkarya I No.89
+-6.16434	107.29796	26	Other places	Kantor Pos Rengasdengklok	Jl. Raya R.Dengklok
+-6.16439	107.29216	26	Other places	Gedung Serba Guna Rumah Joglo	Jl. Raya Tugu Proklamasi
+-6.16440	107.29819	4	Church	GPdI Rengasdengklok	Jl. Raya Bedeng No.70
+-6.16445	107.29449	61	Car and motorbike	Apotik Ban 135	Jl. Rengasjaya No.1, RT./RW/RW.51/11
+-6.16456	107.29789	33	Other places	PLN Rayon Rengasdengklok	Jalan Raya Rengasdengklok 17
+-6.16463	107.24667	39	Other places	Aji Soleh Tekhnik	aji soleh tekhnik
+-6.16479	107.29814	3	Restaurant	Ayam Geprek Oneng	Jl. Raya R.Dengklok depan PLN No.87
+-6.16494	107.29809	4	Restaurant	CFC	Jl. Raya R.Dengklok No.88, R.Dengklok Sel., Kec. R.Dengklok
+-6.16523	107.29809	10	Car and motorbike	Tara Sales Consultan Daihatsu	Jalan Raya Serang 21
+-6.16533	107.29819	24	Car and motorbike	Jual beli mobil second - 0812.1035.1103	Dusun Krajan, Kemiri, Jayakerta
+-6.16562	107.29089	44	Other places	Merdeka gemilang	Jl. Bojongkarya I No.1
+-6.16571	107.20220	31	Cafe	Kp Kranding	Bekasi Kabupaten
+-6.16571	107.27610	15	Sport	Mega Sari Waterpak	Bekasi
+-6.16586	107.27791	-8	Alfamart	Alfamart Pebayuran 3	Jalan Pebayuran 1
+-6.16602	107.29787	17	Pharmacy	Apotek Atlanta	Jl. Raya R.Dengklok No.16
+-6.16614	107.27725	38	Shop	Sentral Cell	Jl. Raya Pulo Panjang
+-6.16625	107.27693	26	School	SDN Karanghaur	Bekasi Kabupaten
+-6.16628	107.27623	2	Park	Waterpark Megasari	waterpark megasari telukhaur pebayuran
+-6.16628	107.29804	19	Car and motorbike	Sales Daihatsu Karawang	Jalan Raya Rengasdengklok 93
+-6.16634	107.29806	19	Car and motorbike	INFO Daihatsu Karawang	Jalan Raya Rengasdengklok 93
+-6.16635	107.27737	42	Other places	SMA Negeri 1 Pebayuran	Jalan Raya Pebayuran 2
+-6.16661	107.29861	15	Bank	Bank Danamon Rengasdengklok	Jalan Raya Karanganyar 105
+-6.16678	107.29885	48	Shop	Kerupuk Indonesia	Dusun Karajan, Rt. 003/Rw. 007, Rengasdengklok Utara, Rengas
+-6.16682	107.29118	11	School	SDN Rengasdengklok Selatan VII	Jl. Bojongkarya I
+-6.16689	107.27839	39	Car and motorbike	Klinik Hidayah Motor	Kp Teluk Haur RT003/001 Desa Karang Haur
+-6.16689	107.29021	6	Car and motorbike	Virgi motor karawang	Jl pangkal perjuangan
+-6.16696	107.29900	14	Restaurant	Toko Sederhana	Raya Rengasdengklok
+-6.16714	107.29795	5	Hospital	Klinik Puri Medika	Jl. Raya R.Dengklok
+-6.16716	107.29807	50	Other places	Pratama Asri	Jalan Raya Rengasdengklok
+-6.16732	107.25315	34	School	SDN Karangjaya	Kabupaten Bekasi
+-6.16740	107.29810	53	Car and motorbike	Suzuki	Jl. Raya Bedeng No. 147
+-6.16782	107.23961	41	Other places	CO-R SHOP	Kp.Rumbia Rt/Rw 005/003 Desa Karangreja Kec. Pebayuran
+-6.16795	107.27837	62	Other places	HJK Studio	Bekasi Kabupaten
+-6.16796	107.29817	3	School	BPK PENABUR Rengasdengklok	Jl. Raya Bedeng No.147
+-6.16826	107.29791	37	Restaurant	RM Bu Hj Eem	Karawang
+-6.16864	107.29800	39	Other places	Polsek Rengasdengklok	Jl. Raya R.Dengklok
+-6.16884	107.29784	3	Sport	Desa Amansari Rengasdengklok Karawang Jawa Barat	Rengasdengklok
+-6.16887	107.29785	16	Church	GBT Nazareth Rengasdengklok	Jl. Raya R.Dengklok No.633
+-6.16892	107.22844	72	Other places	Studio Foto	Moment studio photo
+-6.16906	107.29748	5	Mosque	Masjid Besar Rengasdengkok	Jln. Raya proklamasi No.9
+-6.16918	107.29766	27	School	Primagama Rengasdengklok	Jalan Raya Rengasdengklok
+-6.16919	107.29707	36	Cafe	Warung Mang Arab	Jalan raya Bedeng
+-6.16924	107.24408	24	School	SMPN Satu Atap Pebayuran	Kp, Jl. Rumbia Desa
+-6.16926	107.29764	39	Other places	Pos Security Mabes Rengasdengklok	rengasdengklok selatan
+-6.16931	107.29743	17	Shop	Yobagus Busana	Karawang
+-6.16936	107.29749	7	Mosque	Masjid Agung Rengasdengklok Karawang	Karawang
+-6.16937	107.25192	10	Shop	Ghifari Jaya Minimarket	kp pulopipisan, RT.001/RW.01
+-6.16958	107.29761	30	Other places	Komplek Pergudangan BULOG AMANSARI	No Jl. Raya R.Dengklok No.16
+-6.16972	107.22471	39	Other places	Sungai Sekeler	Bekasi Kabupaten
+-6.16973	107.24982	38	Car and motorbike	Bengkel Intan Jaya Motor	Kp.pulopipisan Rt 001Rw001
+-6.16976	107.24669	27	Shop	Dusun Enar Percetakan	Bekasi
+-6.16979	107.27805	32	School	Ponpes Tahfidzul Qur'an Darul Hasanah	Jalan Pebayuran 1
+-6.16984	107.24566	-22	Alfamart	Alfamart Karangreja	Kp. Rumbia Rt.001 Rw.001 Desa Karangreja Kec.Pebayuran Kab.B
+-6.16984	107.24746	22	School	TKIT and SDIT Al-Ihsan Pebayuran	Bekasi Kabupaten
+-6.16986	107.25324	18	Gas station	Pertamina Ep Tegal Pacing	Bekasi
+-6.16987	107.24639	24	Restaurant	Nasi Goreng Kang Dadang	Bekasi Kabupaten
+-6.16988	107.29452	45	Travel	Gedung serbaguna rumah joglo rengasdengklok	Karawang
+-6.16990	107.29021	40	Park	Villa Cikelor	Karawang
+-6.16990	107.29819	14	School	SMK PGRI 3 Karawang	Jalan Rengasdengklok 2
+-6.16991	107.24741	9	School	Yayasan Ihsanul Amal Bekasi	Bekasi Kabupaten
+-6.17005	107.24459	21	Minimarket	Pasar Mini Rumbia	8f8c104b4a91bac
+-6.17006	107.29761	29	Restaurant	Warung Nasi Umi Arum	Jalan Raya
+-6.17008	107.23859	41	Other places	CO-R SHOP	Kp.Rumbia Rt/Rw 005/003 Desa Karangreja Kec. Pebayuran
+-6.17022	107.23895	60	Other places	Klinik Kamas Medika	Bekasi Kabupaten
+-6.17036	107.29733	6	Hospital	Rs.Proklamasi Rengasdengklok	Jalan Raya Rengasdengklok KM/2
+-6.17038	107.29813	11	Government office	UPTD Pendidikan Kec. Rengasdengklok	Jl. Raya Proklamasi
+-6.17060	107.23552	59	Other places	Ayam Potong Ibu Amel	Karangpatri, RT.01 / RW.04, Pebayuran
+-6.17077	107.29029	34	Restaurant	RN Bacco	Karawang
+-6.17079	107.23446	26	Other places	Pesantren Hidayatullah Tahfidz Bekasi	Pesantren Hidayatullah Bakung Kidul
+-6.17088	107.29764	5	Shop	Toko Mas Jaya Baru Karawang	Jalan Raya Rengasdengklok 36
+-6.17090	107.22925	16	Cafe	Bakung,pebayuran	Bekasi Kabupaten
+-6.17095	107.29777	31	Other places	Pondok Pesantren Al-Khoiriyyah	Jalan Raya Rengasdengklok 38
+-6.17103	107.29765	14	Shop	Pertemuan Celullar	Jalan Permata Dengklok Permai 50
+-6.17103	107.29765	27	Shop	Pertemuan.Cellular.Official	Jalan Permata Dengklok Permai 50
+-6.17112	107.22443	19	Shop	Kali Ranggon	Bekasi Kabupaten
+-6.17125	107.29002	34	Shop	Marvel Cell	Desa Amansari Rt17/05 Kecamatan Rwngaadengklok
+-6.17139	107.22459	34	Other places	Klinik Syifa medika Sukakarya	kp. kobakrotan rt. 02 rw. 002 ds. sukamakmur kec. sukakarya
+-6.17139	107.29018	26	Mosque	Masjid Jami' Al Quddus	Karawang
+-6.17139	107.29740	38	Other places	Aqiqah Kandang Domba Pariwisata	jln proklamasi km 2 rengasdengklok
+-6.17139	107.29740	4	Hospital	Rumah Sakit Umum Proklamasi	Jalan Raya Rengasdengklok KM/2
+-6.17154	107.29764	43	Other places	KR Baby SPA	Jalan Raya Rengasdengklok 25
+-6.17165	107.29552	26	Government office	Kantor Lurah Rengas Dengklok Selatan	Karawang
+-6.17171	107.29771	53	Other places	Toko Utama Cantik	Jalan Raya Rengasdengklok 21
+-6.17178	107.21711	43	Other places	Prapatan Muara Sukakarya	jl raya muara prapatan muara sukalaksana
+-6.17189	107.20826	45	Other places	PKBM Darul Hikmah	Jl. Raya Pulo Panjang Kp. Pulopanjang No.RT 02/01 Ds
+-6.17222	107.20635	8	Restaurant	Soto Ayam Sasak Ibu Pram	Jl. Sukalaksana
+-6.17223	107.20759	21	Cafe	Angkringan Pepe	Kampung Cangkring 16
+-6.17225	107.29758	19	School	Madrasah Darul Hikmah	Dusun Dukuh RT 02 RW 01 Desa Kutakarya
+-6.17226	107.20628	30	Shop	Warung pulsa Aqilah	Jl. Sukalaksana
+-6.17263	107.20173	2	Mosque	Masjid Jeddah	
+-6.17283	107.23265	13	Mosque	Masjid Jamie Al Hikmah	Bekasi Kabupaten
+-6.17306	107.21735	6	School	SDN Sukamakmur 02	Jl. Raya Sukamakmur
+-6.17321	107.29752	14	Shop	Pusat Gadai Indonesia - Desa Amansari	Jalan Raya Rengasdengklok, Desa Amansari
+-6.17332	107.27897	25	School	SDN 02 Karanghaur	Jalan Karanghaur 3
+-6.17332	107.27897	25	School	sdn_karanghaur_01	Kp. Teluk Haur Rt.001/003 Ds. Karanghaur Kec. Pebayuran
+-6.17350	107.21792	5	School	SMAN 1 Sukakarya	Bekasi Kabupaten
+-6.17361	107.29730	31	Restaurant	Warung Mie Ayam Bang Sobur	Karawang
+-6.17376	107.29722	63	Other places	Kedai Keripik Cihoey	Rengasdengklok
+-6.17414	107.21825	36	Park	CBR Parkir	Bekasi Kabupaten
+-6.17420	107.29299	26	Other places	SMPN 3 Rengasdengklok	Jl. Intri
+-6.17423	107.27966	13	Mosque	Masjid Raya Miftahul Herlaniyah	Kp. Telukhaur Rt. 01/01 Ds. Karanghaur
+-6.17439	107.21852	11	Health	Bidan Tiah M Pandi	Jalan Raya Sukamakmur 50
+-6.17442	107.27946	23	Mosque	Masjid Karang Haur	Jalan Raya Pebayuran
+-6.17447	107.29745	27	Other places	SAMSAT Outlet Rengasdengklok	Jalan Raya Rengasdengklok No.110, Amansari, Kecamatan Rengas
+-6.17453	107.27939	28	Health	Puskesmas Medang Asem	Jalan Raya Batujaya
+-6.17453	107.29738	71	Other places	Heri Utama Rengasdengklok	Jalan Raya Rengasdengklok 110
+-6.17456	107.29719	6	Bank	PT BPR Pantura Abadi	Jl. Raya Bedeng No.109
+-6.17457	107.29723	25	Car and motorbike	Dealer Motor Yamaha Utama Sejahtera Rengasdengklok	warudoyong utara, rengasdengklok selatan
+-6.17463	107.27995	29	Shop	Toko fotocopy aliftah	Jl. Raya Pebayuran No.18
+-6.17483	107.27989	43	Other places	MTs El-Yasiniyah	Jalan Raya Pebayuran 1
+-6.17504	107.27740	53	Car and motorbike	Bengkel motor MAA JAYA	jalan raya pebayuran
+-6.17523	107.28090	26	Hospital	Klinik Lisa Medika	Bekasi Kabupaten
+-6.17561	107.29697	64	Other places	FIF Pos Rengasdengklok	New Office
+-6.17584	107.28203	8	Restaurant	Toko Aam	Jalan Raya Pebayuran Bekasi, Desa Kertajaya, Kec. Bebayuran
+-6.17587	107.29704	18	Restaurant	RM Mak Neng	Amansari
+-6.17606	107.27096	15	Government office	Desa Karang Haur	Kp. Teluk Haur Desa Karang Haur
+-6.17657	107.29056	48	Beauty and barber	Zaina Salon Muslimah	Jl. Jatipeureuh, Desa Amansari, Rengasdengklok
+-6.17658	107.29713	40	Other places	Terminal Rengasdengklok	Jalan Raya Rengasdengklok
+-6.17662	107.22063	14	Mosque	Masjid Nurul Iman Sukakarya	Kp. Kobak Rotan, RT.001/RW.002
+-6.17662	107.22066	18	School	Ponpes Daarul Iman	Kp. Kobak Rotan
+-6.17669	107.28957	17	Mosque	Masjid Jamie Darul Huda	Jl. Citarum
+-6.17696	107.29707	3	Restaurant	Mie Ayam NUR	Jalan Raya
+-6.17707	107.22005	35	School	SMP Nurul Iman	Smp Nurul Iman Sukakarya
+-6.17734	107.21500	40	Sport	Lapangan HALBUM FC	Bekasi Kabupaten
+-6.17737	107.29734	-19	Gas station	Spbu 34-41331	Jl. Raya Rengasdengklok Amansari
+-6.17750	107.29715	34	Restaurant	ErablueTelukjambe	Erablue Telukjambe
+-6.17750	107.29715	39	Shop	Pusat HP & Elektronik Xiaomi Rengasdengklok	Xiaomi Authorized Store Rengasdengklok
+-6.17750	107.29715	71	Other places	Indihome Rdk-krw	Rengasdengklok
+-6.17750	107.29715	71	Other places	Mutiara Dibalik Musibah	WARUNG DOYONG UTARA, RENGASDENGKLOK
+-6.17790	107.29707	34	Other places	Western Union	Jl Raya Rengasdengklok Rt 46 Rw 10, Kec Rengasdengklok Selat
+-6.17791	107.29531	47	Other places	Tapak Katarumanan	Perum Pesona Baru Kalangsurya Blok G2 No. 9 Ds.Kalangsari Ke
+-6.17842	107.29547	40	Other places	Smkn 1 Rengasdengklok	Karawang
+-6.17858	107.29182	3	Restaurant	Bakso Setan Beranak Hot Zeletot	Jl.Dsn Sasak Rt,11/03
+-6.17940	107.29320	26	School	SD Negeri Amansari 2	Karawang
+-6.17967	107.29382	3	Church	Ponpes Al Baghdadi	Jl. Proklamasi, Ds. Aman Sari Rengas Dengklok
+-6.17976	107.29700	37	Shop	Kesayangan Bunda	Jl. Jatipeureuh 13/04 Desa Amansari
+-6.18026	107.28588	69	Other places	Faridi farm kandang B	Dusun teluk Haur No.78, RT.001/RW.005
+-6.18028	107.28992	62	Other places	Yanto Tailor	Jl. Pangkal Perjuangan No.RT.010/003
+-6.18053	107.28942	64	Car and motorbike	Bengkel Motor OPIC UP	Jl. Pangkal Perjuangan, Dsn Sasak RT,10/RW,03,Dsa
+-6.18059	107.29674	6	Pharmacy	Apotek Kidang Rangga	Jalan Raya Rengasdengklok
+-6.18090	107.28925	16	Mosque	Masjid Al Istiqomah	Dsn.Sasak
+-6.18092	107.29710	50	Other places	Distributor Plafon PVC Karawang AJP	Karawang
+-6.18121	107.29255	38	Travel	Taman Hud-hud	Ponpes Al Bagdadi, Jl. Proklamasi
+-6.18142	107.28808	17	Travel	CIXAL TRANS / Rental Mobil Karawang	Jl. Rengas Dengklok - Tambak Sumur, Dusun. Jamantri III, Ds
+-6.18145	107.29214	18	Shop	Cikangkung timur	Jalan Cikangkung Barat 41
+-6.18179	107.28891	30	Shop	Warung Ma Kayah	Jl,Dsn Sasak Rt,10/03
+-6.18254	107.28354	33	Mosque	Musolah Al-Istiqomah	Karawang
+-6.18305	107.29674	52	Other places	Waterboom Elmujira Rengasdengklok"	Jl. Raya Rengasdengklok
+-6.18347	107.29681	9	Restaurant	Warung makan Nyi Ina	Jl. Raya R.Dengklok No.6
+-6.18361	107.28922	43	Car and motorbike	Rafly Yamaha Utama	Jalan Rengasdengklok 110
+-6.18388	107.28907	23	Shop	Telaga Sari Karawang	Karawang
+-6.18407	107.24902	46	Travel	Bakung poncol	Bakung poncol
+-6.18425	107.28412	32	Mosque	Masjid Al-Hidayah	Jl. Raya Pebayuran rt002/004
+-6.18430	107.24955	48	Restaurant	Pos Ronda	Jl. Pisangan
+-6.18445	107.28543	5	School	SMK Negeri 1 Pebayuran	Jalan Raya Pebayuran
+-6.18466	107.29651	43	Other places	Adira Finance	Karawang
+-6.18467	107.29649	16	Park	Waterboom El-Muziera Dengklok	Karawang
+-6.18477	107.25300	18	School	SMK Al-Jazari	Bekasi Kabupaten
+-6.18514	107.20367	19	Shop	Satria Jaya Optik	Cikarang 3
+-6.18518	107.29871	42	Health	Rumah Luka Karawang	Jalan Kutakarya 2
+-6.18540	107.28419	50	Other places	Loket Fastpay	Telukhaur Rt 001/005 No 76 Kertajaya.Pebayuran\n
+-6.18540	107.28419	67	Other places	Fitri Sumiati	Jalan Kertajaya 5
+-6.18559	107.29816	16	Cafe	Warung Klinik Kopi	Karawang
+-6.18566	107.29675	9	Shop	PLAFON WPC KARAWANG TOKO ANEKA JAYA PVC	R79W+GQ7, Jalan Raya, Amansari, Kecamatan Rengasdengklok
+-6.18574	107.25367	49	Other places	SMK Al Jazari	Kp. Pisangan Desa Karangpatri
+-6.18619	107.29668	6	Restaurant	Saung Beureum	Jl. Raya R.Dengklok RDK No.69
+-6.18622	107.29669	57	Travel	Arrofiq Tour Travel Wisata Mandiri	Jl. Raya Proklamasi, Gg. Otoy Krajan No.Rt 06/02
+-6.18652	107.29777	34	Restaurant	An Pakan	Jalan Rengasdengklok 200
+-6.18673	107.29893	39	Church	majlis taklim ANNUR	Karawang
+-6.18692	107.29661	31	Shop	dDhoL CeLL	Jl. Raya R.Dengklok No.6
+-6.18694	107.29665	37	Restaurant	Rumah Makan Mangga Dua Masakan Padang	Karawang
+-6.18726	107.29854	16	Mosque	Masjid Miftahul Falah	Karawang
+-6.18729	107.21774	26	Mosque	Masjid Nurul Fallah	Bekasi Kabupaten
+-6.18733	107.29663	40	Car and motorbike	Bengkel Karina Jaya Motor	Jalan Raya
+-6.18749	107.28777	42	Other places	Klinik Az-Zahra, Kertasari Pebayuran	Bekasi Kabupaten
+-6.18749	107.28777	45	Other places	Paskibra SMK Negeri 1 Pebayuran	Jl. Raya Pebayuran
+-6.18751	107.28782	48	Other places	Bintang Teknik	jln raya Sukatani Pebayuran\ndesa karangjaya \nkec Pebayuran
+-6.18765	107.29652	2	Restaurant	Seafood Wakwaw	Jalan Rengasdengklok
+-6.18765	107.29652	36	Other places	RSUD Rengasdengklok	Rengasdengklok
+-6.18788	107.29622	28	Other places	PT Monokem Surya	Jl. Proklamasi No.KM.12
+-6.18790	107.29660	3	Sport	Zona Game Station	Amansari, Rengasdengklok
+-6.18804	107.29716	43	Other places	Ponpes Al-Khoiriyyah Rengasdengklok, Karawang	Karawang
+-6.18857	107.29660	7	Shop	Warung Kampring	Jl. Raya No.Km 12 No 20
+-6.18865	107.26668	46	Other places	Kp.Kobak Pasir Pebayuran Bekasi	jln. HM Yasin
+-6.18866	107.29256	28	Other places	BARA RIMBA SMKN 1 Rengasdengklok	Jalan Rengasdengklok 1
+-6.18874	107.29259	66	Other places	Jasa Cuci Toren Karawang	Jalan Rengasdengklok 3
+-6.18876	107.28851	35	Church	Vihara Kertajaya	Bekasi Kabupaten
+-6.18933	107.28193	17	School	Smpn 1 Pebayuran (Onebay-Bekasi)	Pebayuran
+-6.18942	107.21737	35	School	Sdn Sukamakmur 01	Bekasi Kabupaten
+-6.18971	107.29641	8	Restaurant	RM Bumbu Karawang	Jl. Raya R.Dengklok No.6
+-6.18999	107.28876	14	Pharmacy	Apotek Pebayuran Farma	Jalan Raya Pebayuran 99
+-6.19011	107.29505	8	Shop	Rumah potong aditya	Dsn krajan barat, RT.003/rw001
+-6.19053	107.29459	17	Hotel	Gg.galunggung-amansari RDK	Karawang
+-6.19076	107.28965	16	Hotel	Desa Kertajaya Teko	Bekasi Kabupaten
+-6.19084	107.29629	34	Beauty and barber	Ari cuts	Jl. Raya R.Dengklok
+-6.19090	107.28950	31	Shop	Toko Asih Furniture	Bekasi Kabupaten
+-6.19109	107.29956	70	Other places	Aghna Photography	Karawang
+-6.19138	107.29581	1	Government office	Kantor Pemdes Amansari Kec. Rengasdengklok	Jl. Raya R.Dengklok No.6
+-6.19167	107.20929	25	School	MTs Al-Falah Sukakarya	Kabupaten Bekasi
+-6.19174	107.20933	54	Other places	MIS Tarbiyatul Falah	Kabupaten Bekasi
+-6.19199	107.29517	25	School	PKBM Bunda Mutiara	Jl. Dusun Krajan No.001, RT.001
+-6.19209	107.29456	64	Other places	Masrifah wedding	Rengasdengklok Desa karyasari RT 01/001
+-6.19232	107.29613	5	School	Nurul Hikmah 2	Jalan Rengasdengklok
+-6.19254	107.29761	50	Other places	Pemancingan Talaga Karawang	Jalan Rengas Dengklok
+-6.19264	107.29873	50	Other places	Pemancingan Talaga Karawang	Jalan Rengas Dengklok
+-6.19266	107.29700	46	Other places	Ponpes Miftahul Huda Nurul Amal	Jalan Raya Proklamasi
+-6.19280	107.25711	25	Government office	Kantor Kepala Desa Karang Patri	Bekasi Kabupaten
+-6.19319	107.29639	58	Other places	JNE	Jalan Rengasdengklok
+-6.19323	107.29704	37	Hotel	Gardu EyrusBoys	Jl. Proklamasi No.126
+-6.19328	107.29639	62	Other places	Bunda Cell	Karawang
+-6.19365	107.29639	31	Car and motorbike	Bengkel Surya Motor	Jl. Raya R.Dengklok
+-6.19380	107.29991	56	Other places	Klinik TIARA Medika	Gank lentera bangsa
+-6.19383	107.28931	5	Mosque	Masjid Al hidayah 2	Bekasi Kabupaten
+-6.19438	107.29646	2	Shop	Distro Racingend	Jalan Raya Proklamasi, Karyasari, Rengasdengklok
+-6.19491	107.22905	46	Other places	Kp. Pengasinan	Bekasi
+-6.19530	107.28891	34	Cafe	Steam Motor Voelcozta	Jl. Raya Pebayuran
+-6.19540	107.29688	46	Pharmacy	Apotek Ibrar Farma 2	Karawang
+-6.19551	107.29665	6	School	SD Negeri 1 Karyasari	Jl. Proklamasi
+-6.19581	107.29691	14	Shop	Pusat Gadai Indonesia - Raya Karyasari	Jl. Raya Karyasari No 05 Rt. 042 Rw.18,Karawang Barat, Kel
+-6.19613	107.29286	44	Shop	Keenar Hijab	Karajan Utara, RT 006/003, Gg.PPK5 (Lap. Bola GB), Desa Kary
+-6.19666	107.29716	7	Restaurant	Mie Bakso Mas Gober	Jalan Raya Proklamasi, Karyasari, Rengasdengklok
+-6.19695	107.29907	46	Other places	Percetakan Azrina Printing	Gang H. Gozali
+-6.19710	107.29571	28	Other places	Square Studio	Jl. Bojong Tugu, Rengasdengklok Utara
+-6.19756	107.29963	67	Other places	YGT Apparel	Jalan Babakan Jati 42
+-6.19757	107.29687	26	Other places	SMK Mitra Karya Rengasdengklok	Jalan Raya Proklamasi 73
+-6.19774	107.23974	17	Mosque	Masjid Al Hikmah - Pulomalang	Kampung Pulo 15
+-6.19785	107.29622	20	School	MTs Al Ikhlas Proklamasi	Dusun karajan selatan Rt.08/04 Desa Karyasari,Kec Rengasdeng
+-6.19801	107.29756	51	Car and motorbike	ABAHsticker	jln. raya rengadengklok dsn
+-6.19803	107.29751	48	Restaurant	Tk.Cayla	Karawang
+-6.19804	107.29757	67	Other places	Erland Kasepisan	Kertasari
+-6.19804	107.29757	72	Other places	Kredivo Resinda Park	Resinda Park Mall, Jalan Resinda Raya 2
+-6.19805	107.23993	55	Other places	Kp. Pulo Kecil	Cikarang
+-6.19805	107.23994	72	Other places	Tanah kavling Bekasi	Kp Jl. Peundeuy Barat No.ds
+-6.19869	107.29295	18	Shop	M2 CELL Rengasdengklok	jl.pasundan no.10
+-6.19870	107.29319	39	Travel	Office Alwansyahtour& Trevel	Dusun Krajan Selatan,Rt/Rw 11/05 Desa Karyasari
+-6.19913	107.29829	18	Restaurant	Kedai katen	Jalan Tugu Proklamasi 88
+-6.19926	107.29850	40	Restaurant	Jl. Proklamasi, Karyasari, Rengasdengklok, Karawang	Jl. Proklamasi
+-6.19938	107.29464	23	School	Yayasan Ainul Huda Nurul Ikhlas	gang jamblang
+-6.19982	107.29856	37	Restaurant	Raihan Mart	Karawang
+-6.19993	107.29285	36	School	Miftahul Huda Nurul Amal	Unnamed Road

@@ -1,0 +1,708 @@
+-6.40001	108.28705	23	School	SD Negeri Lohbener II	Indramayu
+-6.40002	108.24216	2	Restaurant	Kedai Mie Ayame 91	Unnamed Road
+-6.40008	108.28303	24	School	Pondok Pesantren al Muminien	Jalan Panyindangan Wetan
+-6.40034	108.28352	28	Cafe	Jamu bersalin celeng	Jl. Bojong
+-6.40038	108.20687	26	Travel	Larangan-Pantura Indramayu	Jl Raya Pantura
+-6.40038	108.28249	12	Government office	Kecamatan Lohbener	Jalan Raya Lohbener 3
+-6.40040	108.27219	22	School	Sekolah alam indramayu	jl gatot subroto
+-6.40044	108.28202	26	Shop	Adsila Konveksi	Adsila Center, Jl. Raya Lohbener No.2, RT.19/RW.05
+-6.40045	108.28206	7	School	LPK Seoul	jalan raya celeng No.32
+-6.40046	108.27893	26	Other places	Puskesmas Lohbener	Jl. By Pass
+-6.40048	108.28360	51	Other places	Sanggar Wayang Langen Budaya	sanggar Wayang Langen Budaya H. Rusdi) Jalan jembatan merah
+-6.40049	108.28146	65	Other places	Koprasi Warga Makmur	Jalan Raya Celeng 38
+-6.40050	108.27994	-18	Indomaret	Indomaret Lohbener	Jl. Lohbener - Jatibarang Lama
+-6.40050	108.28111	30	Shop	Photo Copy Putra Chaniago	Jl. Nasional 7
+-6.40051	108.28072	21	Shop	Toko Besi Alam Baja Lohbener- Indramayu	Depan simpang ABC Celeng, Lohbener
+-6.40051	108.28087	21	Government office	PDAM Cabang Lohbener	Jl. Raya Lohbener No.30
+-6.40053	108.27913	36	Car and motorbike	Andi Motor	Jalan Raya Celeng No.88
+-6.40069	108.21064	13	Hotel	Jln. Tanggul Malang, Kiajaran Kulon, Lohbener, Indramayu	Jln. Tanggul Malang, Kiajaran Kulon, Lohbener Indramayu
+-6.40069	108.21523	48	Other places	Jln Kalen Sema, Kiajaran Kulon, Lohbener Indramayu, 45252	Jln Kalen Sema Kiajaran Kulon, Lohbener Indramayu, 45252
+-6.40070	108.28799	3	Mosque	Mas Pesantren Al Mu Minien	JL. JONGKARA NO 17 -222
+-6.40071	108.28016	25	Park	Simpang Tiga Celeng Batu Baterai	Indramayu
+-6.40076	108.27941	4	Car and motorbike	Dealer Yamaha Arista Indramayu	Jl.Raya Celeng Lohbener Depan Puskesmas Lohbener
+-6.40081	108.27824	6	Car and motorbike	Arista Indramayu	Jl. Raya, RT.27/RW.06
+-6.40082	108.25629	20	Mosque	Masjid Nurul Imam Al Wasi'ah	blok ceplik
+-6.40086	108.27750	26	Shop	Sewidak Wood	Jl. Lohbener-Cirebon
+-6.40089	108.28922	24	Cafe	DenisNet	Indramayu
+-6.40104	108.28391	53	Other places	Sekar Tehnik Listrik	Jalan Rw Kuning 23
+-6.40106	108.27514	14	Clinic	Rini Dental Care	Rini Dental Care, Jalur Lohbener-Cirebon, Komplek Ruko Sampi
+-6.40109	108.27621	33	Restaurant	Warung Makan Lesehan DD 666	Jl. Nasional 7
+-6.40110	108.21180	70	Other places	Starindo Indramayu	Jl. Nasional 1, Kiajaran Kulon, Kec. Lohbener
+-6.40116	108.27605	53	Other places	New dewi malam_official	Jalan Raya Lohbener
+-6.40122	108.27544	12	Restaurant	Nasi Jamblang Aliyah	Jl. Raya Lohbener
+-6.40123	108.27775	15	Car and motorbike	Promo Yamaha Arista Indramayu	Jl Raya Lohbener - Celeng
+-6.40124	108.27595	29	Sport	Jongkara GOOD BOY	desa Lohbener blok Jongkara kecamatan Lohbener kabupaten Ind
+-6.40127	108.27531	32	Other places	Bontot Variasi	jl. raya celeng. lohbener
+-6.40127	108.27531	46	Other places	UPTD SDN 1 Lohbener	Jalan Raya Utara Lohbener Kec. Lohbener
+-6.40127	108.27531	5	Shop	Semut brengos indramayu	pantura kiajaran wetan
+-6.40134	108.28081	55	Other places	MI Pui Fatahillah	Jl. Raya Lohbener No.3
+-6.40141	108.27495	27	Car and motorbike	Mobil Car Care - Pd Sukses	Jl. Raya Lohbener No.18
+-6.40152	108.21568	41	Other places	Balai Desa Kiajaran Kulon, Lohbener, Indramayu	Balai Desa Kiajaran Kulon, Lohbener Indramayu
+-6.40159	108.27418	6	School	Paud Al-Munawaroh	Jalan Raya Lohbener 1
+-6.40163	108.28219	49	Other places	CV. Jasmine Hertha	Jalan Raya Lohbener 85
+-6.40170	108.28155	67	Other places	Tukang Listrik Terdekat Indramayu	Jalan Raya Lohbener 23
+-6.40171	108.27246	6	Beach	RM Abah Pantai Utara	Jl. Raya Eretan Kulon
+-6.40173	108.27338	14	Market	Pasar Bangkir	Jalan Raya Pasar Bangkir
+-6.40190	108.21422	44	Other places	Juragan Lampu	Jl. Terisi - Cikedung, Mundakjaya, Kec. Terisi, Kabupaten In
+-6.40202	108.21442	15	Minimarket	Wishnu Cell	Jalan Raya Kiajaran Kulon Anjata
+-6.40221	108.27100	2	Hospital	Medisina Hospital	Jalan Raya Celeng Barat 57
+-6.40223	108.27090	15	Hospital	Rumah Sakit Medicina Indramayu	Jalan Raya Losarang
+-6.40239	108.27090	32	Other places	RS Medissina Lohbener	Jl. Nasional 7
+-6.40243	108.27141	51	Other places	Sekar Teknik Listrik	Blok.Jembatan Kuning RT 16/RW 04 No.23 Desa Lohbener Kec Loh
+-6.40258	108.27024	21	Minimarket	Perumahan Graha Asri Perdana	Perumahan Jl. Graha Asri Perdana
+-6.40288	108.27034	60	Car and motorbike	Derek Lintas Pantura Indramayu	Samping Polsek, Jln. By Pass Lama
+-6.40293	108.26991	40	Other places	Polsek Lohbener	Jl. Raya Lohbener No.21
+-6.40297	108.26981	46	Car and motorbike	Alfin Yamaha Arista Indramayu	jl. celeng Lohbener Indramayu
+-6.40297	108.26981	54	Other places	MTs Negeri 7 Indramayu	Jl. Raya Utara Blok Demang Lohbener
+-6.40297	108.26981	66	Other places	Aldo Yamaha Arista Indramayu	Jl raya celeng Lohbener-Indramayu
+-6.40297	108.26981	66	Other places	Tasya Yamaha Arista Indramayu	Jl raya celengan lohbener indramayu
+-6.40340	108.22086	0	Car and motorbike	PT Srikandi Diamond Motors	Blok Terisi, RT.01/RW.01
+-6.40367	108.26886	31	Other places	Pos Polantas Lingkar Lohbener	AH2 No.65
+-6.40377	108.26826	16	Park	Taman UKS Celeng Lohbener	Jl. Simpang Tiga Celeng
+-6.40378	108.26857	49	Other places	Alesha Fashion Lohbener	JL Raya Lohbener kec Lohbener kab Indramayu (patokan disampi
+-6.40378	108.26857	6	School	Yayasan Fatahillah Lohbener	Jl. Raya Selatan No. 03 RT 25 RW 06 Kec. Lohbener - Indramay
+-6.40385	108.22086	8	Gas station	SPBU Kiajaran Wetan	JL. By Pass Kiajaran Wetan
+-6.40397	108.26759	40	Other places	PT.Mega Utama Sakti	Indramayu
+-6.40442	108.22717	15	Gas station	Spbu,kiajaran.kec Lohbener,indramayu	Losarang
+-6.40449	108.22598	42	Other places	Pt. Nindya Beton	Kiajaran Wetan
+-6.40449	108.22719	13	Hotel	Jln. Tanggul Malang, Kiajaran Kulon, Lohbener, Indramayu	Jln. Tanggul Malang, Kiajaran Kulon, Lohbener Indramayu
+-6.40457	108.22725	12	Gas station	Pom Bensin Kiajaran Wetan	Lohbener
+-6.40460	108.22672	14	Bank	BRI KCP PatrolCs_083133355955	Jl. Raya Patrol KM 45 No. 07
+-6.40461	108.22720	-17	Gas station	Spbu 34-45219	Jl. Raya Patrol
+-6.40470	108.26639	-11	Alfamart	Alfamart	Ds.Larangan Blok Maja, Desa
+-6.40471	108.26693	19	Cafe	Warkop Khoddam Jaya	Jalan Raya Lohbener 5
+-6.40471	108.26693	34	School	LPK Hanabi	Jalan Raya Lohbener 5
+-6.40474	108.26630	31	Other places	KSP DJAYA Anjatan	Jl.raya kopyah No.8 ( samping dealer honda tridjaya motor )
+-6.40476	108.21142	47	Other places	Blok Kalen Bojong, Desa Pangkalan Losarang, Indramayu 45253	indramayu
+-6.40476	108.22905	22	School	SD Negeri Kiajaran Wetan1	Lohbener
+-6.40477	108.27299	13	School	Lohbener - Indramayu	Indramayu
+-6.40490	108.28278	32	Car and motorbike	Yamaha Indramayu	Jl. Raya Celeng Lohbener - Lohbener - Indramayu
+-6.40493	108.22768	26	Shop	Nta-Nti & Fetra Shop Indramayu	Jalan Raya Lohbener 38
+-6.40493	108.22778	11	Hospital	Puskesmas Kiajaran Wetan	Jl. Raya Kiajaran Wetan, Lohbener - Indramayu
+-6.40497	108.26720	5	Shop	Herry Yamaha Arista Indramayu	JL.Raya Celeng Lohbener-Indramayu
+-6.40501	108.26637	6	Cafe	Dewi Malam Cafe	Jl. Raya Lohbener-Jatibarang Baru No.2
+-6.40502	108.22667	25	Restaurant	Warteg Mie Ayam Tukul	Jl.kiajaran Wetan Depan Pom Bensin
+-6.40506	108.22910	4	Government office	Kantor Kuwu Kiajaran Wetan	Jl. Raya No.01
+-6.40508	108.22859	16	Mosque	Masjid Jami Hidayatul Muttaqien	Kiajaran Wetan
+-6.40517	108.24284	31	Restaurant	Ikan bakar najla	Ds Langut
+-6.40522	108.26554	8	Mosque	Masjid Nurul Fajriyah	Indramayu
+-6.40542	108.24258	27	Health	praktek kebidanan Dede Ita. R Amd. keb	Indramayu
+-6.40556	108.22913	26	Other places	SMP Negeri 2 Losarang	Jl Raya Jangga - Terisi Kec. Losarang
+-6.40559	108.26840	50	Travel	Pertigaan Widasari	Widasari, Indramayu, Jawa Barat
+-6.40562	108.26572	28	Restaurant	Seafood Pantura	Larangan
+-6.40585	108.24261	2	Beauty and barber	Toko SR12 Herbal Skincare	Indramayu
+-6.40591	108.23225	29	Car and motorbike	Bengkel Vespa Semut Brengos	Jalan Raya Pantura No.16 Kiajaran wetan, blok
+-6.40604	108.23105	5	Restaurant	Rumah Makan Salero	Jalan Raya Langut Lohbener Kiajaran
+-6.40617	108.24207	32	Church	Pendopo Al Khalim II Langut	Jl. Kiyai Syihabuddin
+-6.40648	108.27561	25	Restaurant	RM Pantai Pesona Laut	Jalan Raya Pantura
+-6.40655	108.26376	5	School	Harapan Mulia	Jl. Raya Lohbener-Jatibarang Baru No.65
+-6.40656	108.28527	6	Cafe	Kopi Sinom	Jl Telukan No.8
+-6.40657	108.25070	6	Hospital	Klinik Centra Medika	Indramayu
+-6.40657	108.29190	65	Other places	Mel's Pisang Keju Krispy	pasar Jum'at an celeng Lohbener
+-6.40682	108.26289	26	Shop	CSB Mall Cirebon	Indramayu
+-6.40687	108.26397	59	Car and motorbike	Bengkel Agus Motor	Indramayu
+-6.40689	108.25673	43	Other places	GabusWetan	Gabuswetan
+-6.40706	108.26189	28	Car and motorbike	Gabriel - Yamaha Arista Indramayu	Jl. Raya Lohbener Celeng
+-6.40706	108.26189	28	Car and motorbike	Kendi Yamaha Indramayu	JL RAYA CELENG LOHBENER
+-6.40712	108.27059	10	School	SD Negeri 01 Rambatan Kulon	Jalan Rambatan Kulon, RT. 036/05
+-6.40715	108.24271	2	School	Mts Ma'arif Langut	Jalan Raya Langut No. 48 Lohbener
+-6.40716	108.25058	30	Other places	Rumah Sakit Sentra Medika Langut	Jl. Raya No.100
+-6.40718	108.28321	44	Hotel	Kost As Syifa	Indramayu
+-6.40721	108.23890	28	Other places	PT Mitra Periangan Persada M	Jalan Raya Langut Lohbener Kiajaran
+-6.40721	108.23908	13	Park	Jabakarang Desa Langut	Langut Lohbener
+-6.40721	108.23908	5	Health	RS Sentra Medika Langut	Jl Raya Langut No 100 Lohbener
+-6.40721	108.23911	13	Restaurant	RM Suka	Jl. Indramayu
+-6.40722	108.23924	44	Other places	Riva Studio	Jl.Larangan Blok Doblang Gg kuwu
+-6.40726	108.26112	27	Car and motorbike	Mandiri Jaya Per	Indramayu
+-6.40736	108.21937	28	Other places	Yayasan Maruf Utsmanawi	Unnamed Road
+-6.40736	108.24599	8	Restaurant	RM. Arema	Jl. Pantura No.16
+-6.40736	108.25178	59	Other places	Hasna Medika Indramayu	Jl. Raya No.KM 150
+-6.40741	108.23774	-16	Gas station	SPBU Pertamina 3445220	SPBU, Jl. Pantura Jl. Raya Losarang
+-6.40744	108.23753	17	Gas station	Spbu lohbener-indramayu	Indramayu
+-6.40748	108.24715	32	Car and motorbike	Adikarya motor	Indramayu
+-6.40749	108.23766	37	Other places	RM. Sinar Jaya Indramayu	Indramayu
+-6.40750	108.25762	44	Other places	Studio WM Indramayu	Indramayu
+-6.40752	108.25900	27	Restaurant	Seafood Pantura	Larangan
+-6.40752	108.25900	29	Car and motorbike	Stock King Part's	Lelea / larangan
+-6.40752	108.25900	53	Sport	Berkah Bersama Xpress	Indramayu
+-6.40757	108.24242	42	Other places	Mesjid Miftahul Huda, Loh Bener	Indramayu
+-6.40758	108.23759	-17	Gas station	Kantin Ceria-Area SPBU Lanjan	Jalan Raya Langut Lohbener Kiajaran
+-6.40758	108.25757	26	Restaurant	Toko Meta Larangan	Ds. Larangan Kec. Lohbener Kab. Indramayu
+-6.40760	108.23778	16	Gas station	CFC Pom Bensin Indramayu	Indramayu
+-6.40764	108.24100	8	Restaurant	RM. Tanggamus	Jl. Nasional 1
+-6.40772	108.24570	17	Restaurant	RM. Siang Malam Baru	Indramayu
+-6.40774	108.24206	8	Mosque	Masjid Jami Miftahul Huda	By Pass Langut, Lohbener
+-6.40780	108.29469	10	Government office	Buyut Angling Darma	Desa kràsak Jatibarang Indramayu
+-6.40782	108.25609	19	Bank	Bank BRI Unit Kiajaran Wetan	Jl. Raya
+-6.40784	108.24039	39	Other places	Lembaga Pendidikan dan Keterampian Dai Ninki	JALAN BY PASS LANGUT, RT.01/RW.01
+-6.40784	108.25608	91	ATM	Bank BRI Langut	Asian Highway No.2
+-6.40788	108.24430	28	Other places	Ormas GRIB Jaya Indramayu	Jalan By Pass Kiajaran Wetan, Nomor 01, RT 001 RW 001, Desa
+-6.40788	108.24430	50	Other places	bengkel motor MMS	Desa langut
+-6.40788	108.25484	26	Park	Desa sukasari kec. Arahan-kab. Indramayu	Sukasari
+-6.40792	108.28159	64	Other places	Taman polindra	Indramayu
+-6.40793	108.25266	23	Restaurant	Warung Makan Jawa Timur	Jalan Pantura Larangan
+-6.40801	108.24025	51	Other places	Mustari Mitra Mahkota PT	Indramayu
+-6.40801	108.25663	14	Mosque	Masjid Nurul Huda Larangan	Indramayu
+-6.40802	108.25651	36	Government office	Pos Pam Simpang 3 Larangan	Indramayu
+-6.40807	108.24191	6	School	SMK Maarif Langut Lohbener	JL. Raya Langut Lohbener, Langut Lohbener, 45252
+-6.40808	108.28097	6	School	Jurusan Teknik Informatika Politeknik Negeri Indramayu	Jl. Raya Lohbener No.08
+-6.40813	108.21066	29	Mosque	Musholla Adzikro	Kabupaten Indramayu
+-6.40813	108.22526	45	Restaurant	Soto dan Bubur Ayam Abah Darlan	Indramayu
+-6.40813	108.25636	1	School	Mts Ma'arif Langut	Jalan Raya Tugu-Lelea 49
+-6.40821	108.25423	28	Other places	Jne Larangan Baru & Adyan Cell	Jalan Raya Larangan 05
+-6.40824	108.25414	7	Restaurant	Toko MAMA AIS	Jl. Pantura Larangan Lohbener
+-6.40827	108.25426	31	Sport	BBX	Jl. Raya Larangan No. 5 Blok Doblang Ds. Larangan Kec. Lohbe
+-6.40833	108.28175	4	School	Gedung Direktorat POLINDRA	Jalan Raya Tugu-Lelea 49
+-6.40844	108.24227	30	Government office	Balai Desa Langut	Jl. Pantura No.16
+-6.40863	108.22222	55	Other places	Yayasan Islam Izzuddin	Indramayu
+-6.40877	108.25433	71	Other places	RiVA mstudio	blok doblang
+-6.40889	108.25742	58	Other places	Service AC Indramayu	Induk Jln. Raya Induk, RT.25/RW.05
+-6.40903	108.25580	13	Restaurant	Warung Makan Pedesan Entog Mimi Artisem	Jl. Larangan - Lelea
+-6.40916	108.22686	6	Cafe	Warkop tiga perkasa	Jl. Surasakti
+-6.40949	108.25558	52	Beauty and barber	Salon Widiya	Indramayu
+-6.40958	108.22914	7	Shop	Toko Outlet Kang Seykh Abah Rosidi	Unnamed Road
+-6.40963	108.29956	32	Other places	Ponpes Mu Krasak	Jalan Desa Jangga 2
+-6.40969	108.25557	0	Cafe	Kelapa Bakar Ngidam Larangan Lelea	Jl. Raya Tugu Lelea (toang larangan lelea)
+-6.40971	108.25555	1	Health	RS Sentra Medika Langut	Jl Raya Langut No 100 Lohbener
+-6.40977	108.25459	30	Shop	Yhana express 1	GG macan No.2, RT.29/RW.06
+-6.40993	108.25510	14	Bank	Bank BRI Unit Kiajaran Wetan Cs_0811342428	LARANGAN LOHBENER INDRAMAYU
+-6.41009	108.25834	-20	Alfamart	Alfamart	Jalan Pertigaan Larangan 06
+-6.41037	108.24518	45	Other places	Riva Studio	Jl.Larangan Blok Doblang Gg kuwu
+-6.41038	108.25526	27	Restaurant	Rumah Makan Satria Shintya	Jalan Raya Tugu-Lelea
+-6.41068	108.24471	16	Park	Jabakarang Desa Langut	Langut Lohbener
+-6.41109	108.21210	5	Mosque	Masjid Al-isti'la	Jl. KH. Abdul Rozaq
+-6.41148	108.27782	21	Hotel	Asrama Haji Indramayu	Jl. Nasional 1
+-6.41150	108.29543	56	Other places	Lapangan Bola Desa Krasak	Indramayu
+-6.41235	108.28732	39	Mosque	Majelis syamsi Syumus	Indramayu
+-6.41325	108.29285	33	Sport	Lapangan Bola Krasak Pulo	Indramayu
+-6.41362	108.28290	32	Other places	Gedung Direktorat Politeknik Indramayu	Jalan Raya Lohbener
+-6.41379	108.25880	14	Mosque	DKM Masjid Al-Mubarok Desa Waru	Desa Waru, Kecamatan Lohbener
+-6.41379	108.25880	32	Mosque	Masjid almubarok waru	Desa waru blok kedung kecamatan lohbener kabupaten Indramayu
+-6.41383	108.25368	25	Shop	Jondol Tani Kios Bunga Hias dan Bibit Buah	Jalan Raya Larangan 79
+-6.41403	108.29280	33	School	MTs Maarif Legok	Jalan Pamijahan 1
+-6.41413	108.29257	3	School	Pesantren DML (Darul Ma'arif Legok)	Jl. Suryanegara blok Kolot No.1, RT.013/RW.003
+-6.41415	108.25358	7	Sport	Prima Futsal	Jl. Lohbener - Lelea
+-6.41431	108.29230	5	Mosque	Masjid Jami Darussalam Legok Kolot	Indramayu
+-6.41457	108.25345	36	Restaurant	Baso Tulang Lintang Persada	Indramayu
+-6.41465	108.29259	14	School	SMK NU Darma Aji	Jalan Suryanegara 1
+-6.41487	108.25357	22	School	Smpn 1 Lelea	Jl. Larangan - Tugu
+-6.41488	108.25374	41	Travel	Hitsbah Transport	depan smp 3 lelea desa pengauban kecamatan lelea kabupaten i
+-6.41488	108.25374	51	Other places	Lpp Tipikor Jabar	Jalan Raya Tugu-Lelea 1
+-6.41491	108.29304	31	Other places	SMPN Satu Atap 2 Cantigi	Jl. Karanguyah Desa Cemara
+-6.41549	108.28297	36	Car and motorbike	Bengkel Mobil MJ CAR Service	jln slaur raya legok kecamatan Lohbener
+-6.41549	108.28299	13	Restaurant	Mie ayam ceker seblak mang udin slaur	legok blok slaur rt10 rw02..lohbener
+-6.41549	108.28299	40	Other places	Pondok Pesantren Darul-Ma'arif	Indramayu
+-6.41549	108.28299	50	Other places	LPK Trisakti Indramayu	Indramayu
+-6.41556	108.27575	39	Other places	PT. Jaya Konstruksi Manggala Pratama Tbk	Indramayu
+-6.41564	108.27586	9	Restaurant	RM. Ibu Lilis 38	Jalan Raya Baru Lohbener
+-6.41571	108.27556	41	Other places	PT. Jaya Konstruksi Manggala Pratama Tbk	Indramayu
+-6.41575	108.29543	15	Government office	Balai Desa Jatisawit Lor	Unnamed Road
+-6.41620	108.25317	54	Other places	PD. Kayu Kiloan Lelea	Indramayu
+-6.41633	108.28181	41	Bank	PD. BPR Lohbener	Komplek Kantor Kecamatan Lohbener
+-6.41651	108.22392	42	Other places	Sekretariat Bpkel. Ormas Oi Bongkar	Blok Jemeti RT.09 RW. 03 Desa Cempeh Kec. Lelea Kab. Indrama
+-6.41680	108.25234	65	Other places	Beras A-Sheng	ID Jawa Barat Kabupaten Indramayu JL. Raya Lelea - Tugu , De
+-6.41764	108.25436	37	Restaurant	B'Camp SAKA Betta Farm	Indramayu
+-6.41776	108.28879	37	Travel	Desa Krasak Jatisawi	Jalan Jatisawit 16
+-6.41776	108.28879	39	Restaurant	wong putek	Jalan Jatisawit 15
+-6.41782	108.22375	49	Travel	Travel indramayu - bogor	deket cidempet,kec arahan
+-6.41814	108.29128	6	School	Mahad Isama Dzakira	Blok Bojong, RT.016/RW.004
+-6.41848	108.29351	26	Travel	Tambangan JatisawitLor	Indramayu
+-6.41865	108.25156	15	Government office	Balai Desa Lelea	Indramayu
+-6.41868	108.25171	39	Other places	Kantor Kuwu Lelea	Jl. Raya No.48
+-6.41891	108.25069	8	Shop	Iyan Jaya Aquatic	blok ilir, RT.05/RW.2
+-6.41894	108.27288	25	Hotel	Legok	Indramayu
+-6.41902	108.25206	6	Restaurant	Bakso Solo Pae Limin Lelea	Jl. Larangan - Lelea No.72
+-6.41908	108.25252	25	Clinic	Drg Ujang Marsono	Blok Ilir RT 08/02 no 65, Desa
+-6.41909	108.25214	6	Pharmacy	Apotek Jaya Sukma	Jl. Lelea - Tugu
+-6.41936	108.26979	25	Government office	Balai Desa Waru	Waru
+-6.41953	108.25321	37	Restaurant	Baso PA'E	Jl. Lelea - Tugu
+-6.41959	108.25333	68	Other places	Chili Oil	Jalan Raya Pengauban 12
+-6.41964	108.25323	38	Other places	Polsek Lelea	JL. Raya Lelea, No. 86, Lelea
+-6.41972	108.25362	32	Restaurant	Es Pisang Ijo Widoko	Indramayu
+-6.41977	108.22913	6	School	SD Negeri Lanjan	Jalan Pintu Air Desa Lanjan
+-6.42006	108.25436	26	Other places	UPTD Puskesmas Lelea	Jalan Raya
+-6.42010	108.22437	10	Clinic	Griya Khitan Indramayu	Desa Cempeh Blok Jemeti Kidul RT07 RW03
+-6.42010	108.25336	46	Other places	Upzisnu Kec.Lelea	jl raya lelea sampung pasar lelea
+-6.42016	108.25335	16	Bank	bank bjb KCP Lelea	Jl. Lelea - Tugu
+-6.42016	108.25359	2	Restaurant	Pasar Lelea	Jl. Raya Blok Pasar
+-6.42019	108.25333	6	Bank	BRI Unit Lelea	Jalan Lelea Larangan 271
+-6.42023	108.26981	31	Mosque	masjid nur jamiah	Indramayu
+-6.42027	108.25346	37	Restaurant	Nasi Goreng Babat Pak'e Sarip	Jalan Pasar
+-6.42028	108.25317	40	Other places	E Farm Hidroponik Lelea Indramayu	jl raya lelea tugu, desa lelea, kec lelea, kab indramayu
+-6.42037	108.26697	8	Shop	Imron Service	waru blok kedung
+-6.42039	108.22829	7	Cafe	Warkop 24 JAM	
+-6.42071	108.25303	7	Shop	El cobain cell	outlet El cobain cell, Jl. Lelea - Tugu, RT.9/RW.03
+-6.42083	108.25300	68	Other places	Salon Melani	Jalan Raya Lelea 01
+-6.42088	108.22436	51	Other places	UPTD SDN 1 Cempeh	Desa Cempeh Blok Mijen Kec. Lelea
+-6.42089	108.27104	61	Other places	Umae Mas Totong	Waru RT.01
+-6.42113	108.25279	14	Shop	Pusat Gadai Indonesia - Lelea Jangga	Jl. Lelea Jangga, RT/RW 009/003,Kel Lelea
+-6.42137	108.25253	27	Shop	int'qua water treatment specialist	Jl. Lohbener - Lelea
+-6.42142	108.25250	36	Cafe	Angkringan Joss (mang dadan)	Jl. Larangan - Lelea
+-6.42152	108.25269	14	Restaurant	Pecel Lele Arto Moro Lelea	Jalan Larangan - Lelea 110
+-6.42153	108.25475	5	Minimarket	Toko Linda Lea	Jl. Larangan - Lelea No.50
+-6.42161	108.26983	47	Beauty and barber	ShineSkin Indramayu	Blok Balai Desa, RT.08/RW.03
+-6.42167	108.25265	19	Restaurant	Warung Nasi	JL: RAYA LELEA-TUGU Rd., RT.03/RW.01 No.27
+-6.42169	108.25230	68	Other places	Mamika Playground	Dekat Emas, Tamansari, Kec. Lelea, Kabupaten Indramayu
+-6.42184	108.25249	11	Government office	Kantor kecamatan Lelea	Jl.Lelea - tugu
+-6.42203	108.27116	42	Other places	Kantor Hukum Mohamad Nasir	Blok kedung, Jl. Raya Lohbener-Jatibarang Baru, RT.01/RW.01
+-6.42226	108.29562	34	Beauty and barber	rere salon	Jalan Jatisawit 16
+-6.42236	108.25193	8	Restaurant	Warung Ciip'S	Jl. Lelea - Tugu Blok Girang, RT./RW/RW.005/001
+-6.42236	108.25356	61	Other places	Lea Esatoe Birdfarm	RT./Rw/RW.05/01
+-6.42251	108.25240	46	Other places	Dokter Firman	Jalan Raya Lelea-Tugu
+-6.42267	108.22627	18	School	Kantor Kuwu Desa Cempeh	Indramayu
+-6.42306	108.20305	13	Shop	Kali Irigasi	Kabupaten Indramayu
+-6.42306	108.28316	62	Car and motorbike	Bengkel Gilang Jaya	Jalan
+-6.42319	108.25143	14	Shop	Kepudang Barokah Gypsum Lelea	Jl. Raya Lelea, Blok Ilir, Kec. Lelea, Kab. Indramayu
+-6.42360	108.25605	20	Mosque	Masjid Jami Al-Ikhlas	Indramayu
+-6.42376	108.27322	53	Other places	Toko KAYLA	Kasmaran,Widasari,Indramayu,Jawa Barat
+-6.42380	108.28895	8	Shop	PD. Putra Sulung Las	Desa Jatisawit Lor RT/RW.011/003 Blok Bojong Kec.Jatibarang
+-6.42382	108.25126	70	Other places	siwang rebon dapur mini	Jalan Desa Taman Sari 1
+-6.42401	108.28841	46	School	MIS PUI Jatisawit Lor	Jalan Jatisawit Lor 11
+-6.42407	108.28346	1	School	SMPN Satu Atap 1 Lohbener	Jl. Indramayu
+-6.42422	108.26413	42	Sport	Elang Express Indramayu	Kasmaran
+-6.42442	108.25076	6	Restaurant	Ayam bakar alay	Jalan Raya Pengauban 9
+-6.42443	108.25075	25	Government office	Pemdes NUNUK	Indramayu
+-6.42443	108.25075	29	Other places	SMK Negeri 1 Lelea	Jalan raya Lelea desa Tamansari Kec. Lelea
+-6.42477	108.25064	28	Cafe	Toko Alby 1900	Jl. Lohbener - Lelea
+-6.42495	108.28316	51	Other places	Kursus LES Privat + Bimbel EGPI Center Indramayu Cirebon	Jl.Raya Kongsijaya. Widasari. Indramayu. Jawa Barat
+-6.42495	108.28316	51	Other places	Percetakan & Digital Printing Indramayu	Jl Raya Kongsijaya Widasari Indramayu Jawa Barat
+-6.42552	108.25024	36	Restaurant	Baso Obong Zidan	Indramayu
+-6.42561	108.25884	28	Mosque	Masjid Al Mubarok	Indramayu
+-6.42590	108.28311	35	Cafe	Warung Gaul Kasbul	Indramayu
+-6.42611	108.29571	63	Other places	Praditha pictura	Jatisawit blok mudang, RT.13/RW.04
+-6.42647	108.24990	30	Attraction	Kediaman Fil'Ardli	Indramayu
+-6.42675	108.26134	5	Health	Bidan Dewi Setianingrum	Waru, Blok Tengah RT/RW 009/002
+-6.42686	108.27582	59	Car and motorbike	Bengkel Yudha Motor	Jl. Nasional 1
+-6.42689	108.24937	66	Other places	Suka Seneng Foto	Jl. Larangan - Tugu Jl. Larangan - Lelea
+-6.42690	108.28391	56	Other places	Radio Citraswara	Jalan Raya Slaur No 5, Lohbener
+-6.42698	108.28301	14	Government office	Kantor Kuwu Legok	Jalan Raya Slaur
+-6.42701	108.24905	5	Government office	Kua Kecamatan Lelea	Jl. Larangan - Lelea No.13
+-6.42706	108.29733	8	School	SMK N 1 Jatibarang	Jl. Jatisawit Raya
+-6.42710	108.28740	60	Other places	arshe cell	Indramayu
+-6.42714	108.29823	16	School	SMPN 2 Jatibarang	Jl.Raya Jatisawit Jatibarang-Indramayu
+-6.42726	108.27474	33	Restaurant	Warung Nasi Buras	Indramayu
+-6.42731	108.29799	37	Shop	Toko Saripah	Jl. Raya Jatisawit, Desa No.13
+-6.42733	108.28558	9	Cafe	Warung Jani	Slaur legok Rt.10/Rw.02
+-6.42741	108.29773	10	Cafe	Riana net	Jl. Raya Blk. Karang Malang No.II
+-6.42750	108.29660	22	Government office	Pemakaman Buyut Mudang	Indramayu
+-6.42767	108.28569	42	Other places	Perpustakaan S16 Leuwigede	Jalan Kapten Ibrahim Blok Wetan No.41, RT./RW/RW.006/003
+-6.42771	108.24893	16	School	SMK Negeri 1 Lelea	lelea indramayu
+-6.42796	108.28315	15	Government office	Balai Desa Leuwigede	Indramayu
+-6.42802	108.24888	21	School	Kantor Balaidesa Tamansari	Unnamed Road
+-6.42839	108.29655	8	Restaurant	Seblak Kolaborasi	blok karangmalang No.2
+-6.42844	108.27557	21	Mosque	Masjid Al-Anwar	Jl. Raya Lohbener
+-6.42846	108.27576	28	Restaurant	RM Joglo Jawa Timur Indramayu	Jalan Jatibarang-Lohbener
+-6.42904	108.28644	33	Minimarket	Warung Abah Goyol	Unnamed Road
+-6.42923	108.28339	30	Bank	Bank BRI UNIT Leuwigede	Jl. Ujungaris
+-6.43009	108.28934	39	Other places	SMAN 1 Kroya - Indramayu	jalan Rancawas Desa Temiyang
+-6.43021	108.28356	5	Shop	dea comcell	Jl. Ujungaris
+-6.43033	108.29263	25	Mosque	Masjid Bojongslawi	Indramayu
+-6.43053	108.28334	22	Mosque	Masjid At Taqwa Leuwigede	JL
+-6.43128	108.23575	63	Other places	KUD Nikmat Tani	Jalan Pasar Lelea
+-6.43129	108.24651	21	Government office	Kantor Kecamatan Lelea	Indramayu
+-6.43141	108.28186	60	Other places	SMK Negeri I Widasari	Jalan Raya Widasari 87
+-6.43193	108.24667	2	Shop	Ningrat Phonecell	Jl. Larangan - Lelea
+-6.43194	108.24678	42	Other places	Upzisnu Kec.Lelea	jl raya lelea sampung pasar lelea
+-6.43210	108.27595	57	Car and motorbike	Mitsubishi_Indramayu	Baypass Widasari Jatibarang Indramayu
+-6.43236	108.29121	49	Other places	TK PLUS Ababil Bojongslawi	Ds. Bojongslawi Blok Gablog RT/RW 004/002 Kecamatan Lohbener
+-6.43277	108.24627	-3	Gas station	SPBU Lelea	Indramayu
+-6.43314	108.29784	68	Other places	Suafi Teknik Service AC	Blk. Karang Malang
+-6.43429	108.28445	46	Other places	Radio Hadena 106,7 FM Ujung Jaya Widasari Indramayu	Jalan By pass lama Ujung Jaya widasari-indramayu
+-6.43443	108.29931	42	Other places	Hidroponik Reang	Desa Jatisawit Kidul
+-6.43461	108.29941	26	Restaurant	Indramayu leuwigede	Jalan Raya Pawidean 7
+-6.43532	108.29913	46	Car and motorbike	Dika Honda Eiyu Indramayu	Jl. Karang Malang Pasar Baru
+-6.43584	108.24457	49	Other places	HASAN production	Ds. Tamansari blok. Nagrak Rt 08 Rw 02 Kec. lelea - Indramay
+-6.43693	108.28706	45	Other places	Embung Bugel Indah	Indramayu
+-6.43707	108.29958	31	Sport	Lapangan Bola Kompa Pawidean	RT.01/RW.01
+-6.43774	108.28741	8	Sport	Bugel Indah Permay	Jl.by pass leuwigede
+-6.43809	108.26488	42	Sport	Elang Express Indramayu	Kasmaran
+-6.43835	108.29916	28	Other places	Ladu Jaya Production	blok. kayumanis No.23, RT.01/RW.01
+-6.43839	108.28796	32	Shop	Haikal Adenium	Blok Pasar Senggol, RT.12/RW.06
+-6.43840	108.28702	37	Cafe	Komunitas Midang Bengi	Blok Pasar Senggol, RT.12/RW.06
+-6.43846	108.24319	33	Mosque	Musholah Hj Masturoh	Jln Larangan Tugu Rt13 Blok Hilir Selatan 45261
+-6.43876	108.28726	44	Shop	Mitologi Clothing	Jl. By Pass Widasari Lama Blok Pasar Senggol RT 12 RW 006 De
+-6.43943	108.24339	17	Restaurant	Jondol Kuning Tingkat, Wetan Dalan	blok karang moncol
+-6.44030	108.24332	43	Other places	Balai Pokdakan KTC	Pengauban
+-6.44032	108.28532	58	Other places	PT Asar Adipati Inti Walls Indramayu	Indramayu
+-6.44091	108.24308	9	Restaurant	Toko Mikha	Jl. Lelea - Tugu
+-6.44098	108.24221	28	Other places	Milagros Air Ajaib	Blok Karang Moncol RT RW 003/002
+-6.44102	108.24222	39	Other places	Balai Pokdakan KTC	Pengauban
+-6.44113	108.24217	37	Other places	Rumah Agen Milagros Indramayu	Jl. Larangan - Tugu blok Karang moncol No.RT 03/02
+-6.44139	108.22415	38	Other places	Kali Pengauban	
+-6.44146	108.24244	23	Mosque	Masjid Ash-Habul Kahfi	Indramayu
+-6.44189	108.24258	37	Other places	Perempatan Desa Pengauban	Lelea
+-6.44189	108.24258	6	Government office	Kantor Kuwu Desa Pengauban	Lelea Indramayu
+-6.44190	108.24266	6	School	SDN Pengauban 1	Jl. Lelea - Tugu
+-6.44198	108.24271	16	School	YPI Al-Wardah Pengauban	Jalan Raya Pengauban 9
+-6.44222	108.24277	6	Government office	Pangkas Rambut Mahkota	Jln Tugu Larangan
+-6.44222	108.27026	39	Other places	Danau Kalentawa	Ujungpendokjaya
+-6.44303	108.24229	43	Other places	SMKN 1 Lelea	Jl. Raya Lelea - Taman Sari
+-6.44325	108.24216	17	School	LKP Sejong Education	Lelea
+-6.44562	108.29005	17	Restaurant	Griya Pedesan Bang Toya	Blok Balai Desa
+-6.44617	108.29993	60	Beauty and barber	Dhini Extens Beauty	Ds pawidean Blok desa (Gg buyut bandung) Rt270 Rw04 no 29
+-6.44634	108.24016	68	Other places	Novi ajah	Jalan Raya Tugu-Lelea 06
+-6.44641	108.24004	28	Mosque	Masjid Al Iklas Telagasari Lor	Indramayu
+-6.44745	108.28632	26	Other places	SMK N 1 Widasari	jl,bay pas ujung jaya widasari
+-6.44819	108.28685	27	Other places	Dealer HONDA Widasari - Indramayu	JL By Pass Widasari ( Sebelah SPBU ) - Widasari
+-6.44853	108.21165	62	Other places	Masbow Multimedia	Jalan Raya
+-6.44896	108.24416	41	Other places	Kali Dermaga	Indramayu
+-6.44913	108.20403	31	Other places	MDTA Miftahus Salafiyah	Blok Asem, RT./017/RW./006
+-6.44940	108.20159	19	Health	LELEA, Tempel KULON	LELEA, TEMPEL KULON
+-6.44958	108.20522	53	Other places	SDN 1 Tempel KULON	Jl. raya telagasari-tempel desa tempel kulon
+-6.45028	108.28834	27	Shop	Distro Reversible Indramayu	Jalan Leuwigede 64
+-6.45031	108.21288	9	Government office	Kantor Desa Tempel Kec.lelea	Indramayu
+-6.45055	108.20881	24	Mosque	Masjid Baiturohman Desa Tempel	Indramayu
+-6.45089	108.21306	49	Other places	Tk Tunas Eka Sakti	Blok Sana DS. Tempel Kulon Kec Lelea
+-6.45126	108.29797	4	Restaurant	Mie Ayam and Bakso Legendaris Mas Yanto	Indramayu
+-6.45145	108.28937	59	Other places	Ayam Hias Abay Game Farm	Blok Bruntak, Jl. Kibuyut No.77, RT.001/RW.003
+-6.45177	108.26136	40	Other places	Kali Lodang	Kabupaten Indramayu
+-6.45178	108.29004	31	Restaurant	Warung Genul	Indramayu
+-6.45209	108.28705	11	School	SMP Nurul Halim	Indramayu
+-6.45240	108.27927	29	School	Smpn 1 Arahan	Indramayu
+-6.45240	108.27927	52	Beauty and barber	Aqila salon	ds kalensari blok jarong kidul rt 02 rw 01\n
+-6.45244	108.27927	25	School	Yayasan Al-Ma'Sum	Indonesia
+-6.45250	108.27709	32	Other places	Sanggar Tari Topeng Gemiras Mapan	Blok Kesesih RT.002 RW.001 Desa Ujungjaya Kec. Widasari
+-6.45257	108.28716	30	Other places	Zakir Konveksi	Jalan Raya Ujung Jaya 23
+-6.45292	108.28362	52	Other places	Kavling Widasari	Jl. Nurul Halim
+-6.45305	108.28816	34	Other places	Puskesmas Widasari	Jalan Gatot Subroto No.3
+-6.45340	108.28408	33	Other places	Kota Baru Widasari	Indramayu
+-6.45356	108.28890	17	School	PAUD TKQ Nurul Husna	Indramayu
+-6.45358	108.27979	46	Other places	Tugu Blok Kesesih	Jl Raya Ujungjaya, Blok Jl. Nurul Halim
+-6.45413	108.28728	22	Mosque	Masjid Nurul Falah	Jalan Ujung Jaya
+-6.45452	108.24233	65	Other places	Uni Alvi	Unnamed Road
+-6.45480	108.28419	10	Mosque	Masjid Agung Sumber, Cirebon	Indramayu
+-6.45520	108.29711	61	Other places	Pertani PT Persero	Ds Kebulen
+-6.45539	108.29322	36	School	LPK Raksa Wibawa Deswa	Indramayu
+-6.45560	108.27187	30	Other places	SMP Nurul Halim Widasari Indramayu	Jalan Raya Ujung Jaya 212
+-6.45571	108.28823	17	Hotel	Ujung Jaya - Widasari-Indramayu	Indramayu
+-6.45592	108.29224	31	School	Yayasan Raksa Wibawa Deswa	Blok Gejleg (Lapangan Bola, RT.001/RW.004
+-6.45593	108.29220	28	School	Yayasan Raksa Wibawa Deswa	Blok Gejleg (Lapangan Bola, RT.001/RW.004
+-6.45597	108.24062	31	School	SD Negeri Langgengsari	Indramayu
+-6.45606	108.23667	16	Minimarket	Syatorih Mart	RT./Rw/RW.: 01
+-6.45644	108.28843	1	Clinic	Praktek Dokter Gigi drg. Ririz Arrizqiyya	Jl. Ujungaris
+-6.45650	108.28925	4	School	TK Islam Nurul Halim Widasari	Jl. Ujungaris No.121 0234
+-6.45691	108.28620	5	Cafe	Cafe R&R	Gg. Perbatasan
+-6.45705	108.23553	66	Other places	Siska Broiler	jalan Raya Langgengsari - Lelea Samping Pabrik Bpk Carwinah
+-6.45706	108.28850	14	Car and motorbike	Mitsubishi Mitdi Indramayu	Jl. Baru by Pass Kongsijaya Kec. Widasari Indramayu
+-6.45728	108.28271	7	Hospital	RS Mitra	Ujungjaya Widasari
+-6.45739	108.23499	37	Mosque	Masjid NURUL AMIN Langgengsari	Desa Langgengsari
+-6.45772	108.28861	61	Other places	Kedai jamu Semut Ireng	Jl. Ujungaris
+-6.45791	108.28776	36	Shop	UnyilShop Idm	Indramayu
+-6.45802	108.23463	35	Other places	Syafiah Fotocopy	Jl. Larangan - Tugu
+-6.45805	108.28558	40	Other places	TK Tunas Sejati Ujungaris	Gang H. Sayuti Desa Ujungaris Kec. Widasari
+-6.45822	108.28708	69	Other places	Semangat interaksi	Gang Bunder 2
+-6.45827	108.28286	2	Restaurant	Rumah Makan Mangga	Jalan raya baru widasari ujungaries
+-6.45837	108.28224	16	Rest area	Rest area jatibarang_indramayu	Jl. Raya Pantura
+-6.45841	108.28265	37	Travel	Pompa Bensin Widasari	Jalan Karang Baru
+-6.45842	108.28200	53	Other places	WOM Finance JTB	Indramayu
+-6.45851	108.29974	16	Government office	Kantor Kuwu Desa Kebulen	Kebulen, Jatibarang
+-6.45876	108.28510	58	Beauty and barber	Peles Salon	Indramayu
+-6.45879	108.23983	65	Other places	Jasa cetak kartu	Desa. Langgengsari, kec. Lelea
+-6.45893	108.21657	12	Government office	Pemdes Tempel	Desa Tempel
+-6.45894	108.21657	28	Shop	Rajawali Cellulare Indramayu	Ds. Tempel, Blok. Karanganyar, Rt/Rw : 20/03 Kec. Lelea
+-6.45920	108.28657	46	Restaurant	Cha's Kitchen	Blok Tiga, Jl. Ujungaris
+-6.45933	108.29457	7	Shop	Kiki Hijab Shop	Desa
+-6.45964	108.29589	20	Government office	Pemdes Kebulen	Jalan Raya Tentara Pelajar no.16 Kebulen Kec. Jatibarang
+-6.46005	108.29688	5	Car and motorbike	Mulia Jaya Motor Lajer	jl raya. jatibarang - kadipaten. ds. lajer. samping puskesma
+-6.46017	108.28514	14	Hospital	Rs. Mitra Plumbon Indramayu	Jl. By Pass Jalan Baru Desa Ujungaris
+-6.46017	108.29800	21	Shop	Griya Cuci Aish Laundry	Jln. Raya Cidempet Rt/Rw: 04/01 blok Masjid Baitul A'la
+-6.46031	108.28467	1	Hospital	Rumah Sakit Mitra Plumbon	Jl. Pantura
+-6.46074	108.29862	73	Other places	Mitra Dana Putra Utama Finance	Jl. Bulak
+-6.46085	108.23318	20	Health	Apotek Jaya Sukma Lelea	Jalan Raya Larangan 79
+-6.46092	108.28432	36	Other places	PT Fajar Cahaya Pantura	Jalan Raya Indramayu
+-6.46103	108.28889	50	Other places	WOM Finance Jatibarang	Jl. Raya Kongsi No.17, Desa Kongsi Jaya, Kec.Widasari Kab.In
+-6.46109	108.29810	32	Other places	SMP Negeri 2 Jatibarang	Jalan Raya Jatisawit
+-6.46112	108.29860	63	Other places	Makmur Jaya Toko	Jalan Mayjen Sutoyo 18A
+-6.46128	108.29867	7	Shop	Putra Kardaun Toko	Jalan Jatibarang Raya Blok Pasar A/2
+-6.46132	108.29807	6	Restaurant	Arta Boga Cemerlang PT	Jalan Raya Kongsi Jaya
+-6.46134	108.29865	33	Other places	SD Negeri Ujung Pendok	Dusun Ujung Pendak Jaya, Widasari
+-6.46134	108.29865	58	Other places	Sekolah Dasar Negeri Pui	Jalan Sindupraja
+-6.46136	108.28798	3	Restaurant	Waroeng Sabila	Gg. H Zaenudin
+-6.46188	108.29216	33	Restaurant	Warung Nasi Lengko Ibu Nap	Indramayu
+-6.46193	108.29173	1	Restaurant	Warung Haringga Sirla	Jalan Kebulen 7
+-6.46217	108.28960	29	Mosque	Musholah Babul Jannah	Indramayu
+-6.46274	108.27327	56	Other places	Madrasah Diniyah Miftahul Mubtadiin	Raso Wanasari, Widasari
+-6.46310	108.28932	7	Cafe	Warkop Aji Rumongso	Jl. Raya Kongsijaya No.10, RT.5/RW.2
+-6.46344	108.28666	63	Other places	Radio DFAS FM Widasari	By Pass
+-6.46349	108.28622	31	Other places	Fajar Beton Sentosa	Kongsijaya, Kec. Widasari, Kabupaten Indramayu, Jawa Barat 4
+-6.46385	108.29271	52	Other places	Pos Ronda 04 buyut jali	jln. Tanggul cimanuk Rt.04 Rw.01 Desa Kebulen Jatibarang Ind
+-6.46393	108.28737	39	Other places	Polsek Widasari	Jl Raya Kongsi Widasari
+-6.46417	108.20763	18	Hotel	Sukaraja Tempel Indramayu	Indramayu
+-6.46445	108.24582	23	Shop	Kali Jaso	Indramayu
+-6.46450	108.28805	39	Other places	MTs Negeri Widasari	Dusun Kongsi Jaya, RT. 01 RW. 02, Jatibarang
+-6.46469	108.28979	16	Car and motorbike	Mitdi Indramayu	Jl. Kongsijaya Widasari
+-6.46469	108.28979	70	Car and motorbike	DAYA widasari POS kongsijaya	Kongsijaya widasari
+-6.46483	108.28989	2	Car and motorbike	Suzuki CDPB Jatibarang	Jl.Raya Kongsijaya, Kec.Widasari
+-6.46484	108.23499	35	Other places	Stasiun Telagasari	Indramayu
+-6.46486	108.23144	27	Restaurant	WaroengTelakop	jalan Lelea Telagasari
+-6.46486	108.23144	44	Other places	GG ScreenPrinting.co	Perumahan Graha Artha Residence 3
+-6.46489	108.28992	58	Car and motorbike	Abdu Suzuki CDPB	jln kongsi jaya, widasari
+-6.46495	108.29012	2	Car and motorbike	Dealer Suzuki Mobil Jatibarang	Jl. Raya Kongsijaya
+-6.46505	108.29001	14	Car and motorbike	Riyanti Suzuki Jatibarang	Jalan Kongsi Jaya, Widasari-Jatibarang
+-6.46505	108.29001	67	Car and motorbike	Iqbal Suzuki Indramayu	Jl. Raya Kongsijaya Widasari
+-6.46514	108.28841	49	Other places	PT Pinus Merah Abadi Jatibarang	Jl. Raya Kongsijaya
+-6.46524	108.29028	20	Car and motorbike	Deler yamaha jg jatibarang	Jalan Raya Kongsi Jaya 208
+-6.46524	108.29028	20	Car and motorbike	Intan Yamaha Indramayu	Jl Siliwangi No.65
+-6.46532	108.28800	52	Car and motorbike	Sanita Suzuki mobil Jatibarang	blok dorex sliyeg lor, sliyeg, Indramayu
+-6.46538	108.29003	50	Other places	SMA NU Widasari Indramayu	Jalan Raya Kongsi Jaya 49
+-6.46541	108.29185	40	Shop	Ilona Production Konfeksi Indramayu	Kongsijaya Kecamatan Widasari Rt/rw 008/003
+-6.46542	108.29945	52	Other places	Cimol Wash	Jl.Sukadana - Tukdana
+-6.46548	108.29948	31	Cafe	Joe coffee cafe	Jatibarang, Samping Champion Fitnes
+-6.46551	108.29971	4	Hospital	Klinik Utama Al Hikmah	klinik utama al hikmah
+-6.46554	108.29999	64	Health	GenZi Khitan Jatibarang Indramayu	Genzi Khitan ID Sunat Modern Indramayu
+-6.46567	108.28969	27	Restaurant	Lamongan Obong	Jalan Simpang Tiga Widasari
+-6.46570	108.23473	54	Other places	Station Jatibarang	Jl Mayor Dasuki
+-6.46581	108.29816	42	Other places	Lapangan 25 Mei	Indramayu
+-6.46585	108.29076	41	Restaurant	Aa Lele	Indramayu
+-6.46587	108.29839	10	Sport	Gor Mini Jatibarang Bersama	Jl. Mayor Dasuki
+-6.46589	108.29940	68	Beauty and barber	Wanda Salon	Jalan Raya Mayor Dasuki 53
+-6.46597	108.29955	13	Shop	MAGENTA CELL Jatibarang Jual Beli Hp BARU & Second Original Bergaransi	Jl. Mayor Dasuki No.66
+-6.46599	108.29724	6	School	SMK PGRI Jatibarang	Jl. Mayor Dasuki No.159
+-6.46603	108.29010	14	Government office	Kantor Kecamatan Widasari	Jalan Raya Kongsi Jaya
+-6.46606	108.29986	3	Cafe	Immortal Cafe and Resto	Jl. Mayor Dasuki No.146
+-6.46608	108.29944	3	Restaurant	Bakso Kliwon Jatibarang	Jl. Mayor Dasuki, Desa No.68
+-6.46621	108.29097	29	Restaurant	AYAM BAKAR MADU CBR New	Jalan Raya Kongsi Jaya 4
+-6.46621	108.29097	30	Other places	Yulia Daya Motor Honda	Jalan Raya Kongsi Jaya 15
+-6.46623	108.29935	27	Bank	BSM JTB	Indramayu
+-6.46624	108.29075	43	Car and motorbike	Honda daya motor widasari	honda daya motor widasari ,kongsijaya kota indramayu
+-6.46625	108.29069	25	School	TK Merpati Pertiwi	Indramayu
+-6.46627	108.29916	-7	Gas station	Pom Bensin Jati Barang	Indramayu
+-6.46630	108.29984	14	Sport	Kampung Kelir Jatibarang	Indramayu
+-6.46642	108.29059	47	Car and motorbike	Debby Marketing Honda Indramayu	Jl. Raya Kongsijaya No.15, Kongsijaya, Kec. Widasari, Kabupa
+-6.46644	108.29061	4	Car and motorbike	Daya Motor Widasari	Jalan Raya Kongsi Jaya 15
+-6.46646	108.29877	1	Shop	Diru Vape Store	Jl. Mayor Dasuki
+-6.46653	108.29845	7	Health	Apotek K-24 Jatibarang	Jalan Mayor Dasuki 123
+-6.46667	108.29999	11	Restaurant	Nasi Pecel Mbak Ayuk	Jalan Besi-Jangkang Dsn. Klidon Sukoharjo Ngaglik Sleman Yog
+-6.46672	108.29864	10	Mosque	Masjid Al Istiqomah Jatibarang	Indramayu
+-6.46672	108.29864	11	Cafe	Hijau daun	Perumahan Sapphire Residence. jln. Tentara Pelajar Jatibaran
+-6.46672	108.29864	29	Other places	Mulia Jaya Katul	Jl. Raya Lajer, Kec. Tukdana, Kab. Indramayu
+-6.46672	108.29864	7	School	Politek IBC	POLITEK IBC, JL. TENTARA PELAJAR NO 3 JATIBARANG (UTARA TERO
+-6.46673	108.29858	3	Shop	Bagus Cellular Jatibarang	Jl. Mayor Dasuki No.123
+-6.46673	108.29858	4	Restaurant	Kedai Jeletot Mba Ade	Jl. Mayor Dasuki No.123
+-6.46674	108.29857	41	Restaurant	Martabak Bangka Queen 99	Jl. Mayor Dasuki No.123
+-6.46678	108.28920	44	Other places	Mitsubishi Dipo	Jl Raya Widasari Jatibarang
+-6.46678	108.29544	24	Restaurant	Kedai Bakso Tulang Kardaun	Jalan Mayor Dasuki 71
+-6.46678	108.29689	42	Restaurant	Sobari Sani Broiler	JL. Widasari Raya, Blok 1/50 RT. 001/01, 45273
+-6.46680	108.29245	28	Cafe	Wapilo	Kongsijaya Widasari
+-6.46689	108.29829	17	Restaurant	D'rizzq Pizza Friendly Jatibarang	Area Parkir (Pintu Keluar) Toserba Surya Jatibarang
+-6.46690	108.29179	28	Other places	Crazylazy sablon dan konveksi	Jalan Raya Kongsijaya Gg.Balaidesa Rt 04/01 No.37
+-6.46690	108.29810	30	Other places	Surya Jatibarang	Jl. Mayor Dasuki No.131
+-6.46694	108.21138	21	Shop	Kali Pulutan	Indramayu
+-6.46695	108.20139	39	Other places	Kali Kedungpedati	
+-6.46696	108.28987	65	Other places	Kereta Api Bima Executive Class	
+-6.46697	108.29829	4	Restaurant	Baso Tulang Kardan	Jl. Jatibarang - Balongan No.123
+-6.46698	108.29836	9	Shop	Fans Aksesoris	Jl. Mayor Dasuki No.75
+-6.46701	108.29813	35	Other places	BKK SMK PUI Jatibarang	Jalan Bypass 19
+-6.46701	108.29813	35	Other places	Kalijero Corporation	Jl By Pass Bangkaloa Widasari Ruko Keandra Estate No. 4 Jati
+-6.46701	108.29813	50	Other places	tunas nurcahya	Pasar jatibarang
+-6.46702	108.29101	15	Shop	Fractal Sablon	Jalan By Pass Pantura 47
+-6.46705	108.29793	9	Restaurant	Mie Ayam Baso Tulang Jatibarang	Jalan By Pass Pantura
+-6.46713	108.29758	55	Other places	Armada Finance. PT	Jalan Widasari 17
+-6.46725	108.29803	24	Restaurant	Wargul Warung Gulai Pak Dhe H Toyo Widasari	Jln. Sungai Cipelang Barat, Blok Karang Baru (Samping ATM Br
+-6.46728	108.29050	61	Other places	Barokah jaya	Kongsi jaya indramayu
+-6.46728	108.29237	14	School	Smas Nu Widasari	Jalan Raya Indramayu 67
+-6.46728	108.29237	31	Other places	SMA NU Widasari Indramayu	Jalan Raya Kongsi Jaya 49
+-6.46748	108.29743	8	Shop	Unyil Shop	Indramayu
+-6.46750	108.29684	43	Shop	Columbia Toko	Jalan May Dasuki Blok Ruko Bl B/4
+-6.46757	108.29751	42	Beauty and barber	Salon Annie	Indramayu
+-6.46760	108.29245	40	Other places	Integral Sablon	Kongsijaya , Widasari
+-6.46761	108.29983	15	Restaurant	Warung Makan Mba Titi	Gg Serma Jubaedi Jatibarang
+-6.46770	108.29765	8	Shop	RESTA JAYA Gordeng Indramayu	Indramayu
+-6.46776	108.29691	51	Other places	Puskesmas Babadan	Jalan Ponorogo madiun
+-6.46776	108.29707	4	Shop	Badar Cellular	Jl. Mayor Dasuki No.48
+-6.46782	108.29153	34	Other places	PT Surya Donasin Cabang Jatibarang	Jalan Raya Kongsi Jaya 34
+-6.46785	108.29094	25	Car and motorbike	TRIO HONDA	Jln Raya Pantura Widasari \n
+-6.46794	108.29679	41	Shop	Nissa Store	Jl. Mayor Dasuki
+-6.46800	108.29149	29	Car and motorbike	Yamaha JG Jatibarang Official	Jl. Raya Kongsijaya No.208
+-6.46801	108.29156	66	Other places	Perbengkelan	Jalan Raya Kongsi Jaya 208
+-6.46801	108.29700	67	Other places	Cimanuk Cellular	Jalan Raya Mayor Dasuki 015
+-6.46801	108.29755	36	Other places	Jatibarang Karang Anyar	Jatibarang
+-6.46808	108.29647	24	Restaurant	Dapur Sedap	Jl. Mayor Dasuki No.1
+-6.46810	108.29642	27	Other places	Jembatan Music Studio	Jl. Mayor Dasuki
+-6.46814	108.29641	3	Shop	Amelia Carpets	Jl. Mayor Dasuki
+-6.46814	108.29665	29	Other places	Toko Doni Meubel	Jl. Mayor Dasuki No.230
+-6.46824	108.29712	8	Cafe	Puber Shop	Jalan Jatibarang - Balongan No.123, Jatibarang
+-6.46842	108.29389	46	Other places	Anita Konveksi	Indramayu
+-6.46877	108.29446	51	Other places	Filter Air	Jalan Mayor Dasuki 57
+-6.46906	108.29139	31	Restaurant	Rumah Makan Jogja	Indramayu
+-6.46922	108.29487	48	Car and motorbike	Amax Motor Indramayu	Jalan Mayor Dasuki 27
+-6.46923	108.29483	6	Cafe	RDF Widasari	Blok II, RT.001/RW.2
+-6.46929	108.29549	34	Beauty and barber	Putri Andi Salon	Jl. Mayor Dasuki
+-6.46932	108.29537	66	Other places	Suzuki Finance Indonesia	JL Widasari, Jatibarang
+-6.46963	108.29509	21	School	Sd Nu Widasari	Indramayu
+-6.46973	108.29151	39	Restaurant	Rumah Makan Joko	Asian Highway No.2
+-6.46982	108.29220	34	Car and motorbike	RALLY Variasi	Jalan Raya No.15
+-6.46983	108.29508	6	Restaurant	Ikan Bakar Ibu Mumun	Jembatan Merah, Widasari
+-6.46994	108.29995	9	Hospital	Klinik Dokter Rezka	Indramayu
+-6.47010	108.29463	53	Other places	Wuling Indramayu Jatibarang	Jl. Raya By Pass Pantura 648 Widasari- Jatibarang 45271
+-6.47013	108.29436	7	School	Smp Nu Widasari	Jalan Bypass Pantura No.47
+-6.47019	108.29420	7	Mosque	Masjid Besar Fathillah	Jl. Mayor Dasuki Desa No.003, RT./w:001/RW.001/003
+-6.47047	108.29331	11	Shop	Rumah Galon	Jalan Mayor Dasuki 57
+-6.47071	108.29282	34	Other places	FIF Office Jatibarang	Jl. Raya Jatibarang
+-6.47077	108.29384	5	Restaurant	RM. Lamongan Widasari	widasari
+-6.47088	108.29360	18	Shop	Rumah Galon	Jalan Raya Bangkaloa 3
+-6.47090	108.29359	13	Minimarket	Toko Tiga Putra Pigura	Jalan Mayor Dasuki Widasari Kec. Widasari
+-6.47091	108.29237	5	Restaurant	RM Minang Raya	Jl. Raya Lohbener-Jatibarang Baru
+-6.47092	108.29319	36	Restaurant	Warung Pempek Maya	Jl. Mayor Dasuki
+-6.47094	108.29350	21	Shop	Rezka Store Rezka Sparepart HP	blok pertelon, Jl. Raya
+-6.47115	108.29325	15	Government office	PT. Gudang Garam TBk. (Area Office Indramayu)	Jl. Simpang Tiga Widasari
+-6.47119	108.29300	43	Travel	Pertelon Widasari	Indramayu
+-6.47139	108.29253	35	Other places	Best Family Karaoke	Jalan Raya Indramayu 67
+-6.47140	108.29253	12	Minimarket	Ririh Tailor Dan Textile	Jalan Raya Indramayu
+-6.47147	108.29266	4	Shop	Dua Saudara SPS & Textile	Jalan Widasari Tlakop 20
+-6.47148	108.26720	53	Other places	Krupuk KULIT IKAN	Jalan Desa Ujungaris 14
+-6.47155	108.29282	56	Other places	WPRINT Digital Printing	Jl. Nasional 1
+-6.47159	108.29259	20	Car and motorbike	Dealer MOTOR HONDA Indramayu	DEALER HONDA KARYA PERDANA WIDASARI\nSAMPING POM BENSIN DAN
+-6.47162	108.29260	14	Shop	Pusat Gadai Indonesia - Widasari	Jl. Raya Widasari, Desa Kongsijaya,Kongsijaya
+-6.47163	108.29259	7	Shop	Noana Store	Jl. Bypass Widasari No.36, RT.005/RW.003
+-6.47165	108.29262	41	Beauty and barber	Lampu Merah Widasari	Indramayu
+-6.47169	108.29285	7	Restaurant	Toko ghina	Jl. Nasional 1
+-6.47173	108.29288	7	Restaurant	Empal Gentong Bang Mamat	AH2
+-6.47182	108.29266	41	Other places	Pantura Indramayu	Indramayu
+-6.47212	108.29272	-19	Alfamart	Alfamart Widasari Baru	Jl. Bangkaloa Ilir - Widasari Jl. Raya Kongsijaya No.18, RT
+-6.47232	108.29075	36	Church	Sekre Rengeng Santrian	Indramayu
+-6.47232	108.29305	13	Restaurant	RM.Empal Gentong Abah Tarim	Indramayu
+-6.47242	108.29284	28	Cafe	Pus-Net/Hotspot	Widasari
+-6.47242	108.29284	7	Shop	Mie Edan Eling	Jalan Jatibarang - karangampel
+-6.47247	108.29190	10	Restaurant	Sahaja Buah Widasari	Desa Widasari Blok Karang anyar Rt/Rw : 02/03
+-6.47255	108.29285	7	Restaurant	RM Rizky Pantura	Jl. Jatibarang-Lohbener
+-6.47256	108.29076	33	Other places	Gapoktan Sri Rahayu Kongsijaya Widasari Indramayu	blok karang anyar rt/rw 11/12 desa kongsijaya kec.widasari
+-6.47258	108.26559	8	Mosque	Masjid Al Munawiroh	Ujungaris, Widasari
+-6.47264	108.29773	15	Shop	Magenta Cell Jatibarang	Jalan Mayor Dasuki 66
+-6.47274	108.28666	53	Other places	PT Artaboga Cemerlang	Indramayu
+-6.47279	108.27511	10	Shop	Pasar Jatibarang	Pasar jatibarang
+-6.47280	108.28967	7	Restaurant	Jajanan Mey's	Jl. Jatibarang - Lelea
+-6.47280	108.29324	27	School	SD Negeri 2 & 3 Widasari	Jl. By pass Pantura Widasari, Blok Karang Baru, Rt/w : 02/03
+-6.47290	108.28968	51	Car and motorbike	Honda daya motor widasari	honda daya motor widasari ,kongsijaya kota indramayu
+-6.47290	108.28973	4	Government office	Blok Karang Anyar Widasari	Blok Karang Anyar Desa Widasari Kecamatan Widasai
+-6.47297	108.29774	29	Sport	Sanggar Memey Keylin	Jalan Sungai Cipelang Barat 13
+-6.47309	108.29755	31	Other places	pb.Putra Sumber Jalan (PSJ)	Jalan Sungai Cipelang Barat 13
+-6.47310	108.28467	8	Cafe	Warung bi endon	Jl. Jatibarang - Lelea
+-6.47310	108.28889	2	Restaurant	Pawone Mamah Caca	Jl.Cibogor Blok Kr.Anyar Widasari Widasari Indramayu
+-6.47332	108.29327	47	Shop	Toko Keramik Murah	Jl. Raya No.136
+-6.47335	108.28632	8	Shop	Nupus Meubel	Blok karanganyar Widasari
+-6.47340	108.29301	23	Restaurant	Rumah Makan Trio Indah	Jalan Raya Losarang, Karanganyar
+-6.47342	108.29356	35	Other places	Spirogyra Productions	BTN Jatibarang Baru, Jatibarang
+-6.47360	108.28476	40	Other places	Wahidcell	Jl.cibogor Kongsijaya Widasari
+-6.47375	108.28484	20	Mosque	Mushola Nurul Hidayah	Indramayu
+-6.47384	108.29314	27	Car and motorbike	Planet Motor Widasari	Indramayu
+-6.47386	108.29363	41	Other places	Oto Kredit Motor Jatibarang	Jl Raya Widasari No.26
+-6.47401	108.29350	33	Other places	Summit Oto Finance	Jl Raya Widasari No. 26, Jatibarang
+-6.47408	108.29366	30	Restaurant	Empal Gentong Yu Sum	Jl. By Pass Pantura Gg. Batas Buk Gajah
+-6.47417	108.20721	39	Other places	Ci Lengkrang (vattendrag i Indonesien, lat -6,47, long 108,21)	Tempel
+-6.47423	108.29396	27	Shop	sinar jaya 2	Indramayu
+-6.47424	108.28242	16	Government office	Kantor Kuwu Desa Widasari	Indramayu
+-6.47425	108.28495	27	Other places	SD Negeri Widasari I	Jl. Ki Buyut Sayu. Blok Cibogor. Widasari
+-6.47474	108.29359	54	Other places	Sumber Mulya	Jl.Siliwangi
+-6.47534	108.22624	23	Mosque	Masjid Al Mutaqin	Indramayu
+-6.47557	108.29359	53	Other places	Sri lungguh (SL)	Indramayu
+-6.47592	108.28527	13	Health	Klinik Utama Momyfafa	Jalan Jatibarang Lelea 4
+-6.47626	108.28598	8	School	Sekolah Dasar Negeri 01 Tambi	Jalan Raya Tambi 15
+-6.47667	108.27164	10	Restaurant	Kedai Kampoeng Salada	Kedai Kampoeng Salada �\nJl.Raya desa bunder jimpret-Widasar
+-6.47667	108.27164	10	School	TK Islam Hidayatul Mubtadi'in	Widasari - tlakop
+-6.47667	108.27164	20	School	MTs Negeri 8 Indramayu	Jl. By Pass Widasari
+-6.47667	108.27164	27	Government office	UPZ Desa Ujungaris Kec. Widasari Kab. Indramayu	Jl By Pass Ujungaris Kec Widasari Kab Indramayu kode pos 452
+-6.47667	108.27164	67	Other places	RIZKY MOTOR Second	Widasari
+-6.47681	108.29379	24	Beach	Pantai Nyai Widuri	Indramayu
+-6.47693	108.27284	50	Other places	Sekretariat MWCNU Widasari	Blok Cideng
+-6.47695	108.22549	6	School	SMK Miftahul Jannah Lelea	Jalan Raya Larangan
+-6.47778	108.25521	70	Other places	Pt. Cahaya Qolbu Mandiri	Jl. Jatibarang - Lelea
+-6.47784	108.25614	4	Mosque	Masjid Jamie Baitul Makmur	Bunder, Widasari
+-6.47784	108.29385	16	Government office	Gedung Kpri Widasari	Indramayu
+-6.47785	108.25071	52	Other places	Toang jimpret	Jl. Jatibarang - Lelea
+-6.47792	108.25390	69	Other places	YJ Teknik	
+-6.47806	108.23888	40	Other places	Kali Combrang	
+-6.47809	108.29409	23	Shop	PT Multi Inti Parahyangan	Jl. Bangkaloa Ilir - Widasari No.8
+-6.47810	108.25794	8	Government office	Desa Bunder Widasari Indramayu	Desa Bunder Jimpret Kecamatan Widasari Kabupaten Indramayu P
+-6.47813	108.29450	-16	Gas station	SPBU Widasari	JL Raya Widasari, No. 152
+-6.47814	108.23202	46	Other places	Anindia Print	Jl. Raya Telagasari - Tempel Blok Limbangan RT.001 RW.001 De
+-6.47815	108.29486	-11	Gas station	Pom Bensin Widasari	Jatibarang - Indramayu
+-6.47824	108.26231	4	Shop	Dua Saudara SPS & Textile	Jalan Widasari Tlakop 20
+-6.47828	108.25727	37	Restaurant	Rumah Makan Cantik	Jalan Raya Widasari, Bangkalan Ilir, Widasari
+-6.47830	108.22592	7	School	UPTD SMPN 2 Lelea	Jalan Raya
+-6.47841	108.29388	18	Shop	WINGS Jatibarang	Jalan Raya Bangkaloa 3
+-6.47848	108.29453	28	Restaurant	Widasari blok cibogor	Cibogor Widasari Indramayu
+-6.47850	108.29402	4	Car and motorbike	Yamaha Bahana Jatibarang	depan pom bensin, Jl raya bangkaloa ilir
+-6.47852	108.29462	7	Car and motorbike	Karya Perdana	Jl. Bangkaloa Ilir - Widasari
+-6.47858	108.29462	37	Bank	BRI Unit Widasari	Indramayu
+-6.47873	108.29456	7	Car and motorbike	Andi Sentosa Motor	Jl. Raya Lohbener-Jatibarang
+-6.47879	108.29456	51	Other places	Adira Dinamika Multi Finance	JL. Mayor Dasuki, Ruko Pasar Jatibarang, B - 6 Jatibarang
+-6.47908	108.29477	57	Car and motorbike	Mitsubishi_Indramayu	Baypass Widasari Jatibarang Indramayu
+-6.48010	108.29433	48	Other places	Djarum Office DSO Jatibarang	Jalan
+-6.48022	108.29483	59	Car and motorbike	Cuci Steam Matrix	Indramayu
+-6.48044	108.29496	3	Restaurant	RM. Sekar Wangi	Jl. Raya Lohbener-Jatibarang No.88
+-6.48054	108.25162	32	Church	Kuburan keramat jimpret	Indramayu
+-6.48146	108.29780	27	Restaurant	Widasari blok cibogor	Cibogor Widasari Indramayu
+-6.48159	108.29644	35	Other places	Kolam Renang Cimanuk Bangkaloa	Agung Fantastik Widasari
+-6.48162	108.29405	10	Car and motorbike	Wijaya Toyota Jabar	Jalan Raya Bangkaloa 88
+-6.48180	108.29511	-7	Alfamart	Alfamart Jatibarang	Indramayu
+-6.48195	108.29527	28	Other places	Best Karaoke cafe & resto	Jl. Raya Lohbener-Jatibarang No.77
+-6.48210	108.29530	1	Cafe	Kopi Sahabat 27	Sebelum Lampu merah, Jl By Pass No.58
+-6.48218	108.29455	14	Shop	Deka Jaya Motor Indramayu	Jalan Di Panjaitan, Lemah Mekar Indramayu
+-6.48218	108.29522	2	Cafe	Cafe Cimanuk Widasari	Jl. Bangkaloa Ilir - Widasari No.58
+-6.48219	108.29529	53	Other places	TKIT Miftahul Jannah	Jl.Raya Jatibarang-Kadipaten Ds Bangkaloa Ilir Depan RM Cant
+-6.48219	108.29568	6	Restaurant	Rumah Makan Cimanuk Widasari	Jalan Raya Widasari 58
+-6.48242	108.29606	7	Restaurant	Lesehan Ema Soto Sapi	100MLampu Merah Pertigaan Kadipaten-Cirebon-Jakarta
+-6.48277	108.29961	66	Car and motorbike	Rudin Honda karya perdana	bangkaloa
+-6.48327	108.29558	6	Restaurant	Empal Gentong Bang Mamat	Widasari, Kec. Widasari, Kabupaten Indramayu, Jawa Barat
+-6.48342	108.29524	27	Car and motorbike	Rejeki toyota	Jalan Raya Indramayu 88
+-6.48342	108.29524	52	Car and motorbike	Kang ipin Toyota	Jalan Raya Indramayu 88
+-6.48396	108.29523	44	Car and motorbike	Dealer Toyota Tatang	Jl. Bangkaloa Ilir - Widasari No.88
+-6.48420	108.29537	71	Car and motorbike	Nata Toyota Widasari Indramayu	Bangkaloa ilir
+-6.48454	108.29771	32	Car and motorbike	Arfy Toyota Indramayu	Jalan Raya Bangkaloa 88
+-6.48454	108.29771	35	Car and motorbike	toyotaindramayu.nanda	Jalan Raya Bangkaloa 88
+-6.48460	108.29771	39	Other places	Merpati Cell	Jalan Raya Bangkaloa 3
+-6.48469	108.29535	70	Other places	RadbooX.net - PT. SSR Digital Informatika	Jl. Bangkaloa Ilir - Widasari No.08
+-6.48470	108.29558	40	Car and motorbike	Bengkel Proatv	ruko gedung gincu blok A3 -A4,bangkaloa Ilir Widasari Indram
+-6.48474	108.29523	53	Car and motorbike	Deka Nugroho toyota Indramayu	Jalan Raya Bangkaloa 88
+-6.48480	108.29722	38	Other places	Desa Bangkaloa Ilir	Desa Bangkaloa Ilir
+-6.48508	108.22195	24	Shop	Angkringan Pojok	Jl. Bypass Larangan-tugu Desa Lelea (Depan Prima Footsal)
+-6.48512	108.29893	27	Sport	Lapangan badminton	Jl. Dermaga Malang
+-6.48618	108.29572	15	Government office	Kantor Desa Bangkaloa Ilir	Jl. Bangkaloa Ilir - Widasari
+-6.48621	108.22024	26	Mosque	Mushola Al Mawaddah	Nunuk
+-6.48639	108.21926	22	Shop	Kios nicel resto cell id	Leles
+-6.48645	108.23092	38	Other places	Desa tebelah,indramayu	Indramayu
+-6.48755	108.29639	14	Restaurant	Blink Resto & Coffe	samping SMP N1 No.10
+-6.48784	108.26333	14	Government office	Desa Lajer, Kecamatan Tukdana, Indramayu	Desa Lajer. Tukdana
+-6.48791	108.27499	68	Other places	Koperasi Mulya Harja	Ds Leuwi Gede
+-6.48823	108.29650	28	Other places	SMPN 1 Widasari	Indramayu
+-6.48890	108.29646	12	Car and motorbike	Wijaya Toyota Jabar	Jalan Raya Bangkaloa 88
+-6.48890	108.29646	19	Car and motorbike	Rejeki Toyota Jatibarang	Indramayu
+-6.48890	108.29646	53	Car and motorbike	Galeri Motor Hobi indramayu	Jalan Raya Bangkaloa
+-6.48891	108.29646	62	Car and motorbike	Achmad Rifai	Jl. Raya Bangkaloa Ilir
+-6.48898	108.29648	28	Shop	UBI Cilembu bangkaloa	Jl raya bangkaloa blok lampu merah RT/022 RW/004 kec Widasar
+-6.48911	108.29658	66	Other places	Honda karya perdana	pos deler karya perdana widasari bangkaloa
+-6.48912	108.29640	70	Car and motorbike	Yuli Honda Karyaperdana	bangkaloa ilir samping pombensin bangkaloa
+-6.48924	108.29658	-9	Gas station	SPBU 34.45233 Bangkaloa Ilir	Indramayu
+-6.48958	108.21716	49	Other places	Depo Air NeRO	blok Selip/Heler Hj. Masri, Jl. Sumur Gede, RT.03/RW.07
+-6.48990	108.21981	26	Restaurant	Toko H.Sulaiman	Kabupaten Indramayu
+-6.49022	108.29764	35	Other places	Pesona Jatibarang Asri	Jl. Bangkaloa Ilir Kec. Widasari
+-6.49036	108.21749	27	Other places	Balai Desa Nunuk	Jl. Balai Desa NUNUK
+-6.49046	108.21810	27	Other places	SMA Negeri 1 Lelea	Jalan Raya Utara Larangan -Tugu Desa Telagasari Kec. Lelea
+-6.49060	108.21950	6	Shop	Tyapon Cell	Jl. Larangan - Tugu
+-6.49064	108.29626	22	Mosque	Masjid Umar bin Khattab	Indramayu
+-6.49074	108.29613	28	Other places	Yayasan Miftahul Jannah	Jl. Jatibarang - Kadipaten, RT.003/RW.001
+-6.49098	108.21545	34	Shop	Anee Comcell	blok f
+-6.49107	108.21941	24	Restaurant	Nina Cake	Jalan Raya Tugu-Lelea
+-6.49129	108.21992	51	Other places	Mangga Agrimania	Jln , situbolang desa jatisira kec cikedung
+-6.49167	108.21899	14	School	SD Nunuk II	Jalan Raya Tugu-Lelea
+-6.49265	108.21837	38	Health	Rumah Sunat Nakama	Jalan Raya Lelea, Desa Tamansari, Kec. Lelea, Kabupaten Indr
+-6.49344	108.29700	25	Car and motorbike	Wuling Indramayu Cirebon	Jalan Raya Jatibarang 234
+-6.49344	108.29700	29	Car and motorbike	Bahana Jatibarang	Jl.Pantura Bangkaloa Ilir - Widasari
+-6.49344	108.29700	39	Other places	ATAR Rejeki Toyota Indramayu	Jalan Bangkaloa Ilir 88
+-6.49419	108.21704	2	Cafe	Ketika Kopi	Blok D No. 85 RT.013/007
+-6.49421	108.21708	49	Other places	Dermayu Stationery	Jl. Raya Lelea Desa Tugu - Indramayu
+-6.49423	108.26405	10	Government office	Rumah, Kalensari Widasari Indramayu	Kalensari Rt/Rw. 01/01, Widasari, Indramayu 45271
+-6.49449	108.21752	5	School	PKBM Nusa Indah Tugu Liyep	Jalan Raya Tugu Lelea Blok D, Desa Tugu, Kec. Lelea
+-6.49545	108.26351	10	Government office	Rumah, Kalensari Widasari Indramayu	Kalensari Rt/Rw. 01/01, Widasari, Indramayu 45271
+-6.49549	108.21731	25	Minimarket	Toko Banyu	8f8c16896058126
+-6.49556	108.26405	10	School	PKBM Mangga Suci	Gg. Kosan
+-6.49650	108.29767	44	Other places	𝐓𝐔𝐊𝐔𝐑	jalan raya wanasari tegal girang blok barat kidul pojok damp
+-6.49679	108.21655	13	Restaurant	RM. Pesona Liyep	JL Tugu, RT. 03 RW 07, Tugu Liat
+-6.49715	108.25411	40	Other places	Ponpes Tahfidz Al-Umm Gadel Indramayu	
+-6.49722	108.29833	33	Other places	SMK Atthahiriyah Bangodua	Jl. Jatibarang - Kadipaten
+-6.49755	108.29826	2	Health	Puskesmas Dpt Bangodua	Indramayu
+-6.49806	108.21615	9	School	SD Negeri 2 Tugu	Jalan Kesinoman Blok B RT.007 RW.004, Tugu, Lelea, Kabupaten
+-6.49939	108.29724	43	Shop	SAGINDO Interior	jl widasari bangodua desa tegal girang, blok
+-6.49966	108.21544	6	School	uptd SD negeri 3 Tugu Kecamatan Lelea	Jl. Raya Tugu-Lelea Desa Tugu Blok D
+-6.49989	108.26283	26	Hotel	Kombayana - Babadan Tenajar. Kec. Kertasemaya	Jl. Raya Tenajar tengah, blok Kombayana

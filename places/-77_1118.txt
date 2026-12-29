@@ -1,0 +1,838 @@
+-7.60006	111.89642	28	Other places	Radar Nganjuk	Jl. Jaksa Agung Suprapto No.55A
+-7.60007	111.89487	3	Hospital	Rumah Sakit Bhayangkara Nganjuk	Jl. Abdurahman Saleh VI No.56
+-7.60008	111.89796	3	Restaurant	Moji Cafe Resto and Bakery	Jl. Jaksa Agung Suprapto No.24
+-7.60009	111.89873	28	School	TK Mutiara Hati	JL. Bromo III, No. 1, Kertosono
+-7.60011	111.89693	14	Shop	Toko Migube	Jl. Jaksa Agung Suprapto No.49
+-7.60012	111.89755	23	School	OSIS MTsN Tanjunganom	Jalan Jaksa Agung Suprapto 5
+-7.60013	111.89506	27	Cafe	The Coffee Mien	Jl. A.R. Saleh No.47
+-7.60017	111.89821	43	Other places	Polres Nganjuk	Jalan Gatot Subroto
+-7.60027	111.89255	17	Government office	UPT Balai Latihan Kerja Nganjuk	Jalan Kapten Kasihin Hs 3
+-7.60027	111.89313	49	Other places	Libra - Konveksi Dan Bordir Computer	jalan m. yamin , Bogo ,Nganjuk
+-7.60030	111.88864	14	Government office	UPT BLK Nganjuk	Jl. Kapten Kasihin HS No. 3
+-7.60030	111.88881	10	School	UPT Pelatihan Kerja Nganjuk	Jl. Lurah Surodarmo No.79
+-7.60031	111.89776	46	Other places	Dr. Elyani Spesialis Obstetri dan Ginekologi	Jln Jaksa Agung
+-7.60033	111.87426	21	Mosque	Masjid Al Hikmah Buduran	Unnamed Road
+-7.60039	111.89825	6	Cafe	Angkringan Mbah Singo	Jl. Jaksa Agung Suprapto No.29
+-7.60041	111.89327	5	Cafe	VIP Rental PS and Coffee	Jl. Ronggo Warsito No.24
+-7.60048	111.89359	8	Restaurant	Toko Totok Cilembu	Perempatan Selatan Bhayangkara nganjuk pas, belok ke Barat 💯
+-7.60056	111.89913	31	Beauty and barber	Othentic barber	Jl. Jaksa Agung Suprapto No.11
+-7.60056	111.89974	2	School	Smk Dr. Soetomo	Jl. Jaksa Agung Suprapto No.2
+-7.60060	111.89672	6	School	Gedung Aula SMK Negeri 1 Nganjuk	61C- Jalan DR. Soetomo Kauman Kec. Nganjuk
+-7.60061	111.88841	9	School	Balai Latihan Kerja Nganjuk	Jl. Kap. Kasihin Hs No.3
+-7.60083	111.88522	31	Other places	Kurnia Art Glass	Jl. Lurah Surodarmo No.125
+-7.60089	111.89291	9	Shop	Toko Tas dan Sepatu Bu Joko	Jl. Moh. Yamin
+-7.60093	111.89502	68	Other places	Jati Murni 2	Jln raya madiun 48 guyangan nganjuk
+-7.60099	111.89968	33	Cafe	Warles Favorite Cafe	Jl. HOS. Cokroaminoto No.2
+-7.60108	111.89472	16	Restaurant	Masternya Chicken Nganjuk	Jl. A.R. Saleh No.67e
+-7.60112	111.88954	30	Other places	BLK Nganjuk	Kelurahan Cangkringan
+-7.60113	111.87666	7	School	UPTD SMK Negeri 1 Bagor	Jalan Raya Gandu, Gandu
+-7.60113	111.88612	2	Restaurant	Prima Barokah Tani	Jl. Lurah Surodarmo No.111
+-7.60113	111.88614	10	Shop	Sebelas Duabelas	Jl. Lurah Surodarmo No.107
+-7.60116	111.89274	54	Other places	Echo Esthu Catering	Jl. Prof Moch Yamin 44, Kauman, Nganjuk
+-7.60124	111.89172	42	Beauty and barber	Milagros	Jl. Lurah Surodarmo 1 No.17
+-7.60128	111.89629	7	School	SDN Kauman 2	Jl. KH. Wachid Hasyim No.46
+-7.60131	111.89442	61	Other places	Gang semeru	Jalan Hos Cokroaminoto 3
+-7.60134	111.89864	59	Other places	Gerai Muslim Arsyfa	Jalan Hos Cokroaminoto 1 31
+-7.60134	111.89869	8	Government office	Rutan Ponorogo	Jalan HOS Cokroaminoto 53
+-7.60135	111.89412	17	Restaurant	Warung Hidroponik Nganjuk	Jl. A.R. Saleh Jl. Abdurahman Saleh VI No.4
+-7.60143	111.89557	53	Sport	Abang Express Nganjuk-Pace	Jl. KH. Wachid Hasyim, Timur SMK NU PACE, Kauman, Pacekulon
+-7.60147	111.89757	41	Restaurant	Toko Sembako Mbak Yanti	Jalan Gubernur Suryo 10
+-7.60154	111.89154	44	Beauty and barber	Reglow Nganjuk	Jl. Lurah Surodarmo 1 No.25
+-7.60165	111.89437	35	Other places	Rumah Sunat Herro Nganjuk	Jl. A.R. Saleh Selatan RS Bhayangkara No.68
+-7.60166	111.87054	7	Government office	Balai Desa Pesudukuh	Jl. Utama No.1
+-7.60166	111.89655	63	Other places	Rumah Khitan Modern Arjuna	Jl. KH. Wachid Hasyim No.53
+-7.60169	111.89952	3	Minimarket	Hyuna Pet Shop	Jalan Hos Cokroaminoto
+-7.60172	111.89434	24	Restaurant	Ayam Geprek Lyla	Jl. A.R. Saleh No.70
+-7.60174	111.89708	26	School	SMA Pomosda	Jalan Wahid Hasyim 312
+-7.60175	111.88865	7	Hospital	Puskesmas Pembantu Bogo	Jl. Lurah Surodarmo No.79
+-7.60176	111.89445	5	Restaurant	Ayam Geprek Ibox	Jl. A.R. Saleh No.69A
+-7.60176	111.89700	48	Other places	Nganjuk Adventure	Jalan Wahid Hasyim 48
+-7.60178	111.89666	63	Other places	Yanie Joyo Kitchen	Jl. KH. Wachid Hasyim No.51 B1
+-7.60180	111.89130	6	School	Yayasan Pendidikan Musairi Latifah	Nganjuk
+-7.60180	111.89690	9	Cafe	Warung Cak Pendik	Jl. KH. Wachid Hasyim No.47
+-7.60181	111.88804	9	Restaurant	Asem-Asem Balungan Bu Djum	Jl. Lurah Surodarmo No.81
+-7.60184	111.88814	51	Other places	Penjahit Setia	Jl. Lurah Surodarmo No.79
+-7.60184	111.89709	8	Restaurant	Tulip Cake	Jalan KH Wachid Hasyim Kauman Kec. Nganjuk
+-7.60187	111.89057	10	Cafe	Ngafein	Jl. Lurah Surodarmo, RT.03/RW.03
+-7.60191	111.89082	0	School	KB TK Islam Mutiara Bunda	Jl. Lurah Surodarmo IA No.03, RT.003/RW.003
+-7.60191	111.89430	33	Restaurant	Rumah Makan Rossa Minang	Jl. A.R. Saleh No.74
+-7.60192	111.89777	26	Shop	TYB Racing Kolor ijo	Jalan Wahid Hasyim 26
+-7.60194	111.81161	73	Other places	SP Architect	Nganjuk
+-7.60196	111.89423	26	Other places	Sakura Banner and Sticker	Jl. A.R. Saleh No.78
+-7.60199	111.89481	47	Shop	Cahaya Cathouse & Beauty Nails	Jl. Gubernur Suryo II No.41
+-7.60220	111.88863	38	Restaurant	Sate Kambing Muda and Gule Mas Pri	Jalan Letjen S. Parman, Cangkringan, Kecamatan Nganjuk, Cang
+-7.60238	111.87843	39	Mosque	Mushola Al Huda	VI Jl. Anggrek IV
+-7.60241	111.88849	56	Other places	Cuci Motor Temurose	JL Letjend s parman no : 4
+-7.60244	111.88981	5	Sport	Light Fitness and Aerobic	Jl. Lurah Surodarmo No.53
+-7.60244	111.89932	28	Beauty and barber	Amiin Barbershop	Jl. HOS. Cokroaminoto No.23
+-7.60248	111.88996	14	School	Ngadipiro-Wilangan	Jalan Lurah Surodarmo
+-7.60253	111.89500	9	Hotel	Rumah Kost Bu Ririn	Jl. Gubernur Suryo III
+-7.60257	111.89649	8	Shop	Virma Computer	Jl. Gubernur Suryo No.11
+-7.60258	111.88953	14	Cafe	Kedai Sedjahtera	Jl. Lurah Surodarmo No. 55
+-7.60260	111.89102	70	Other places	Kayon studio	Jl. Lurah Surodarmo No.42
+-7.60263	111.89077	8	Restaurant	RestArt Colony Cafe and Vapestore	Jl. Lurah Surodarmo No.42
+-7.60265	111.89413	38	Restaurant	Soto Ayam Mbak Fery	Jl. Dr. Sutomo V No.13
+-7.60267	111.89943	35	Other places	Badan Amil Zakat	Jalan KH Agus Salim 2,Kauman,Nganjuk
+-7.60277	111.89947	6	School	SMA Diponegoro	Jl. Kyai H. Agus Salim No.6
+-7.60278	111.88851	15	Shop	Mebel Putra Jaya	Jl. Letjen S. Parman, RT.01/RW.06
+-7.60279	111.89558	7	Shop	Efriza Souvenir and Craft	Jl. Gubernur Suryo III
+-7.60280	111.89921	53	Other places	Peternakan Perkutut " Salam Keteg "	Jalan H O S Cokroaminoto I 2
+-7.60286	111.89594	71	Other places	Ruaslidi	Jl. Gubernur Suryo III No.32
+-7.60288	111.88853	3	Shop	Toko Meubel Sumber Rejeki	Jl. Letjen S. Parman II
+-7.60288	111.89912	10	Restaurant	Icha Brownies	Perumnas Blok H20
+-7.60289	111.89433	26	Clinic	Agoes Boediono Dr SpA	Jl. Dr. Sutomo V No.11, RT.002/RW.003
+-7.60292	111.89996	15	Mosque	Masjid Agung,Alun2 Nganjuk	nganjuk
+-7.60293	111.89130	10	Shop	Muslimah Boutique	Jl. Lurah Surodarmo No.35B
+-7.60294	111.87694	22	Government office	Kantor Desa Sekar Putih	Nganjuk
+-7.60296	111.89979	59	Other places	Islamic Centre Pondok Modern Gontor	Jl. Kyai H. Agus Salim No.9
+-7.60296	111.89979	9	Shop	Ibrahim Muslim Store	Jl. Kyai H. Agus Salim No.7
+-7.60297	111.89106	33	Government office	Kantor Kelurahan Bogo	Jl. Lurah Surodarmo II No.4
+-7.60297	111.89586	50	Other places	Incinerator RSUD Nganjuk	Jl. Dr. Sutomo III
+-7.60305	111.89026	33	Other places	Griya Spa Permata Hati	Jl. Lurah Surodarmo III No.02
+-7.60310	111.88923	42	Cafe	Kedai 515	Jl. Letjen S. Parman
+-7.60312	111.89174	41	Other places	Laboratorium Klinik Cahaya Medika	Jl. Lurah Surodarmo No.31
+-7.60312	111.89461	10	Hospital	Paviliun Alamanda RSUD Nganjuk	RSUD Nganjuk
+-7.60313	111.89634	25	Restaurant	Soto Ayam Mbak Mar samping Gedung Juang	Jalan Doktor Sutomo
+-7.60316	111.89166	5	Shop	Nusa Optik	Jalan Lurah Surodarmo 20
+-7.60320	111.89437	17	Shop	Mbah Sulaiman Ponsel Nganjuk	Jalan Dr Sutomo 38
+-7.60321	111.87723	46	Shop	Toko Agung	Jl. Raya Guyangan, RT.10/RW.04
+-7.60327	111.89645	37	Shop	DanHomy Electronics & Home Center	Nganjuk
+-7.60327	111.89645	41	Park	Pusat Penghijauan	nganjuk
+-7.60327	111.89645	42	Shop	Rafa abhista	tegaron prambon nganjuk
+-7.60327	111.89645	43	Car and motorbike	Fahriagungmotor	Nganjuk
+-7.60327	111.89645	46	Car and motorbike	Dealer Yamaha Motor Nganjuk	Nganjuk
+-7.60327	111.89645	46	Shop	Atiga Garden	Nganjuk
+-7.60327	111.89645	48	Shop	Witwitan Official	Sukoharjo
+-7.60327	111.89645	70	Car and motorbike	Mukhlis Motor	Nganjuk
+-7.60327	111.89645	71	Other places	BA.Studio	Kota Nganjuk, Jawa Timur
+-7.60327	111.89645	71	Other places	Jasa Sedot Wc Murah nganjuk	Nganjuk
+-7.60327	111.89645	71	Other places	Rois Kredivo Nganjuk	Nganjuk Jawa Timur
+-7.60329	111.89907	29	School	MTs Aisyiyah 1 Nganjuk	Jalan Kyai H. Agus Salim 9
+-7.60330	111.89272	67	Other places	Trisena Beauty Center by Dokter Kulit Nganjuk - Klinik Kecantikan Ngan	Jalan Lurah Surodarmo 130
+-7.60334	111.89598	23	Cafe	Warung Indah	Nganjuk
+-7.60336	111.89243	61	Beauty and barber	Real Man Go To Barber Shop	Jl. Lurah Surodarmo No.21
+-7.60344	111.89609	16	Attraction	Museum 45 Nganjuk	Nganjuk
+-7.60347	111.89639	41	Other places	Gedung Juang Nganjuk	Jl. DR. Soetomo No.60
+-7.60351	111.89022	7	Hotel	Kost Permata Pinang and Homestay	Jl. Lurah Surodarmo III No.5A
+-7.60354	111.89326	29	Clinic	Dokter Mata Dr. Sutrihardjo	Jl. Lurah Surodarmo No.10
+-7.60355	111.89287	17	Mosque	Masjid Jami' Nurul Iman	Jl. Lurah Surodarmo No.25
+-7.60357	111.89086	2	Cafe	Triplekeys	Jl. Lurah Surodarmo II No.4
+-7.60358	111.89687	6	Cafe	Niki Kafe 45	Jl. Gubernur Suryo, RT.03/RW.02
+-7.60359	111.89519	3	Hospital	RSD Nganjuk	Jl. DR. Soetomo No.62
+-7.60359	111.89684	6	Shop	Griya Batik Hana	Jl. Gubernur Suryo, RT.03/RW.02
+-7.60360	111.89695	35	Restaurant	Bakso Goyang Lidah	Gedung Juang Nganjuk, Jalan Dr Sutomo 60
+-7.60360	111.89803	30	Shop	Dzofar Production	Jl. Hos. Cokroaminoto III No.16
+-7.60361	111.88770	18	Cafe	Desa Cangkringan	Jalan Lurah Surodarmo
+-7.60366	111.89793	19	School	SMP Negeri 1 Kertosono	Jalan H O S Cokroaminoto I 2
+-7.60367	111.89258	5	Restaurant	Bale Raos Keraton	Jalan Lurah Surodarmo 9
+-7.60367	111.89368	48	Shop	Kurnia Bag Collection	Jl. A.R. Saleh No.1
+-7.60370	111.89392	9	Shop	Ummi Collection Moslem Store	Jalan DR. Soetomo 66
+-7.60370	111.89627	15	Hotel	Gedung Juang 45 Nganjuk City	Nganjuk
+-7.60372	111.89340	53	Other places	FIF	Jalan Lurah Surodarmo
+-7.60373	111.89381	8	Shop	Nakulo Daleman	Jl. DR. Soetomo No.68
+-7.60381	111.89679	2	Restaurant	Pecel Bledek Rice	Jl. Gubernur Suryo III
+-7.60388	111.89425	35	Restaurant	Warung Makan P. Gio	Jl. DR. Soetomo No.64
+-7.60391	111.85796	63	Other places	Aji Jaya Cet	Jl. Dusun, RT.19/RW.05
+-7.60392	111.89466	55	Other places	Laboratorium RSD Nganjuk	Jl. DR. Soetomo No.62
+-7.60397	111.88832	40	Other places	Dr. Jaka Nugraha	RT.:02/RW:06
+-7.60404	111.89191	40	Other places	Mitra Baru Kaca dan Aluminium	Jl. Letnan Sudibyo No.10
+-7.60407	111.89060	39	Other places	Juzz For You	Jl Letjend .S. Parman
+-7.60412	111.89063	61	Other places	Padepokan Persaudaraan Setia Hati Terate	Jalan Lurah Surodarmo 28
+-7.60412	111.89465	8	Shop	Onyiz Cell	Jl. DR. Soetomo No.77
+-7.60418	111.89635	23	School	SMP Negeri 1 Berbek	Jalan Dr Soetomo
+-7.60419	111.88541	9	Minimarket	Ady Tirta DAN Toko Ady Siregar	Jalan Letjen S Parman 37
+-7.60423	111.89770	22	Shop	Lapak Nganjuk	Jalan HOS Cokroaminoto 17
+-7.60426	111.89540	46	Travel	AMBULANCE RSUD Nganjuk	Jl. DR. Soetomo No.62
+-7.60430	111.87688	40	Car and motorbike	Deler Agung Motor Bagor	Jalan Raya Guyangan
+-7.60431	111.89662	37	Sport	Herbalife Nganjuk	Jl. Gubernur Suryo No.63
+-7.60441	111.89925	42	Car and motorbike	Airlangga Abadi Bumi Agung	Jalan Jenderal Sudirman 72
+-7.60442	111.89877	34	Government office	Pemakaman Umum Kelurahan Kauman	Jl. HOS. Cokroaminoto
+-7.60447	111.89594	24	Restaurant	Mie Ayam dan Bakso Mas Jhon	Jl. DR. Soetomo
+-7.60452	111.87701	8	Cafe	Warkop Kidul Pom	Jl. Raya Guyangan, RT.01/RW.02
+-7.60455	111.89716	40	Other places	Pln Nganjuk	PLN, Jalan Doktor Sutomo 91
+-7.60455	111.89716	40	Other places	Pln Nganjuk	Pln Nganjuk
+-7.60457	111.89420	18	School	TK Aisyiyah Bustanul Athfal	Jl. DR. Sutomo IV No.2
+-7.60460	111.89534	6	School	SMK Negeri 1 Nganjuk	Jl. DR. Soetomo
+-7.60463	111.89662	37	School	Perkumpulan Kematian Rukun Santoso	Jalan Dr Soetomo 17
+-7.60464	111.89732	49	Other places	Cahaya Kemasindo	Jalan Dr Sutomo 24
+-7.60469	111.89182	14	Restaurant	Warkop Pak Mantik	Jalan Letnan Sudibyo VII 31
+-7.60472	111.89040	70	Other places	PKBM Anak Bangsa	Jl. Lurah Surodarmo II No.33 A
+-7.60472	111.89107	46	Other places	Haji Ady Studio Arsitek	Jalan Letjen Sudibyo 56A
+-7.60473	111.89653	8	Restaurant	Toko 59 Cell	Jl. DR. Soetomo No.71
+-7.60478	111.89314	8	Hotel	Kost Orange Bogo	Jalan Letnan Sudibyo H1/1 No. 9 Rt. 6/Rw. 4
+-7.60483	111.89177	30	Shop	Sophie Paris Umi Hanif Faturosida	Jl. Letnan Sudibyo H No.37, RT.02/RW.04
+-7.60484	111.89369	73	Other places	Klinik ambeyen	Jl. Dr. Sutomo VI No.7
+-7.60485	111.89696	17	Shop	Pustaka 2000	Jl. DR. Soetomo No.56
+-7.60491	111.89175	46	Other places	Golden Kids	Jalan Letjen Sudibyo 56A
+-7.60491	111.89682	36	Hospital	Prodia Laboratorium	Jalan Mastrip I/7
+-7.60493	111.89715	3	Restaurant	Hits Chicken	Jl. DR. Soetomo No.48
+-7.60495	111.89591	1	Government office	Dinas Kesehatan Kabupaten Nganjuk	Jalan Dr Sutomo 75
+-7.60502	111.89745	2	Shop	Mama Fashion	Jl. DR. Soetomo No.44
+-7.60507	111.88440	47	Shop	Ruang Branded	Jl. Letjen S. Parman IV No.47, RT.02/RW.05
+-7.60508	111.84800	64	Other places	Sma Sukomoro Comunity	dsn.gawok,ds.balongrejo-bagor
+-7.60511	111.89700	45	Hotel	Nganjuk Family Guest House	Jl. DR. Soetomo No.61I
+-7.60512	111.89361	5	School	OSIS SMKN 1 Nganjuk	Jalan Dr Soetomo 66
+-7.60512	111.89361	52	Other places	RumahKita.Studio	Jalan Dr Soetomo 66
+-7.60512	111.89361	63	Other places	Dr Anangwib Nganjuk	Jalan Dr Soetomo 66
+-7.60514	111.89356	9	Restaurant	Tantan Streetfood	Jl. Dr. Sutomo VI No.28
+-7.60515	111.89714	63	Other places	Koperasi Pegawai Republik Indonesia Bima	Jalan Dr Soetomo 5
+-7.60522	111.89829	44	Restaurant	Katakan Dimsum Nganjuk	Jl. HOS. Cokroaminoto No.49
+-7.60523	111.89272	6	School	TK ISPA Baitussalam	Jalan Letjen Jl. Letnan Sudibyo H III No.6
+-7.60525	111.89828	8	Restaurant	Waroeng Bu Praban	Jl. HOS. Cokroaminoto No.49
+-7.60535	111.89825	22	Restaurant	Bakmi Andayani	Jl. DR. Soetomo No.30
+-7.60541	111.89139	31	School	Yayasan Baitussalam	Jalan Letnan Sudibyo H/III
+-7.60551	111.89129	34	Restaurant	Meime Bakery	JL LET.SUDIBYO HVII/01
+-7.60553	111.89838	33	Car and motorbike	Bengkel Panglima Motor	Jl. DR. Soetomo No.41
+-7.60555	111.89841	32	Car and motorbike	Pang 5 Motor	Jl. DR. Soetomo No.41
+-7.60559	111.89875	17	Shop	Mbah Sulaiman Ponsel Nganjuk	Jalan Dr Sutomo 38
+-7.60559	111.89897	29	Car and motorbike	Mega Motor	Jl. DR. Soetomo No.20
+-7.60561	111.89899	42	Restaurant	Warung Makan Indo Sinyo	Jl. DR. Soetomo No.20
+-7.60562	111.89135	40	Beauty and barber	Wisma Rias Aurora	Jl. Letnan Sudibyo VII No.32
+-7.60565	111.89930	14	Restaurant	Parama Kuliner Asli Cabang Kediri	Jl.DR. Soetomo No.16
+-7.60569	111.89608	45	Health	PMI Nganjuk	Jl. Mayjen Sungkono No.10
+-7.60577	111.89948	23	Restaurant	Sate Ayam Ponorogo	Jalan Kyai H. Ahmad Dahlan Payaman Kec. Nganjuk
+-7.60579	111.89925	49	Other places	LPPL Radio Suara Anjuk Ladang Kab. Nganjuk	Jalan Doktor Sutomo 54
+-7.60587	111.89152	57	Other places	Anandria Birdfarm	Jl. Letnan Sudibyo No.53
+-7.60588	111.89348	54	Beauty and barber	DN Salon Wedding	Jl. Dr. Sutomo VI No.13
+-7.60589	111.89927	7	Restaurant	WW Bebek Goreng	Jl. DR. Soetomo No.25
+-7.60595	111.89126	70	Other places	RR STUDIOS	Jl. Letnan Sudibyo No.56
+-7.60602	111.89588	25	School	TK Pembina	Jl. Mayjen Sungkono I No.34
+-7.60607	111.89993	5	Restaurant	Warung Nasi Becek Khas Nganjuk	Jalan Dr Sutomo 2
+-7.60608	111.89989	2	Restaurant	Nasi Becek dan Sate Kambing Khas Nganjuk	Jalan Dr. Soetomo
+-7.60615	111.89821	36	Shop	Sekai Vapor	Jl. Kapten Tendean No.05, RT.1/RW.6
+-7.60618	111.88798	40	Shop	M&M Fashion	Jl. Letjen S. Parman, RT.02/RW.05
+-7.60624	111.89571	23	School	PG Pembina Nganjuk	Jl. Mayjen Sungkono No.34
+-7.60624	111.89599	10	Hotel	Kantor Pemasaran Hunian Harmoni	Jl. Mayjen Sungkono No.33
+-7.60627	111.88822	47	Other places	Spesialis Laptop Second / Bekas wilayah Nganjuk	Jl. Kopral Usman Nomer 156
+-7.60638	111.89761	27	Shop	Supplier Durian Praktis	Jalan Dr Sutomo 24
+-7.60652	111.89197	10	Cafe	Giras Sunyenk	Jl. Kopral Usman No.50
+-7.60679	111.89115	29	Other places	divanaphoto	Jalan Kopral Usman 3
+-7.60692	111.89515	26	Other places	Oke Distro Nganjuk	Jalan Mayjen Sungkono 10
+-7.60697	111.89983	59	Other places	Optik Primadona	Jalan Jenderal Ahmad Yani 233
+-7.60711	111.89992	6	Sport	Sarayu Ebike Nganjuk	Jalan Jenderal Ahmad Yani 280
+-7.60721	111.89643	11	Restaurant	R.A Kitchen	Jl. Kapten Tendean No.4 no 48
+-7.60723	111.89671	13	Shop	Rully Olshop Nganjuk	Jl. Kapten Tendean No.4 no 48
+-7.60730	111.89992	45	Other places	Po.nogo Wijoyo	Jl. Ahmad Yani No.120
+-7.60731	111.89547	19	Church	GSJP Kristus Firman Kekal	Jl. Mayjen Sungkono No.18
+-7.60734	111.89433	30	Church	Gereja Bethel Indonesia	GEREJA BETHEL INDONESIA, Jl. Mayjen Sungkono I No.25
+-7.60738	111.89970	18	Car and motorbike	Bagus Agung Motor	Jalan Ahmad Yani 182
+-7.60738	111.89970	34	Other places	Lizza Agung Motor	Jalan Jenderal Ahmad Yani 171
+-7.60743	111.89961	22	Shop	Toko Buah Laris Manis	Jalan Dr. Soetomo
+-7.60746	111.89922	11	Restaurant	Soto Ayam Belakang Pasar Wage	Jalan Mayor Jenderal Di Panjaitan 64-34
+-7.60758	111.89986	3	Shop	Toko Emas Subur	Jl. Ahmad Yani No.128
+-7.60762	111.89890	67	Other places	KSU BMT As Salam	Jalan Mayjen DI Panjaitan 13
+-7.60763	111.89381	7	Shop	Wilbi gallery furniture	Jl. Mayjen Sungkono No.2 no.21
+-7.60767	111.89657	21	Shop	Souvenir Pernikahan Nganjuk	Jl. Kapten Piere Tendean II
+-7.60773	111.89749	22	Shop	Kamila Collection	Jl. Kapten Tendean RT. 02 RW. 03, Juwet, Kartoharjo, Nganjuk
+-7.60779	111.89761	53	Other places	Agen Resmi paytren	Jalan Kapten Tendean 3
+-7.60784	111.89979	2	Shop	Toko Emas Brotoseno	Jl. Ahmad Yani No.168
+-7.60789	111.89925	5	Shop	Pasar Nganjuk	Jalan Ahmad Yani Nganjuk
+-7.60789	111.89981	8	Shop	Sumber Listrik Toko	Jalan Jenderal A Yani 166,Payaman,Nganjuk
+-7.60793	111.89537	28	Government office	Makam Juwet Kel. Kartoharjo	Nganjuk
+-7.60800	111.88745	3	Minimarket	Toko Anugerah Snack Grosir.Eceran Pak Haji Sakimun	Jalan Letjen. S. Parman
+-7.60813	111.89381	21	Sport	Lapangan Kelurahan Kartoharjo	Jl. Sersan Harun No.26
+-7.60815	111.89466	14	Minimarket	Toko Jam BAROKAH	Jln.A Yani 115 Nganjuk
+-7.60820	111.89901	32	Cafe	Angkringan Bayol	Jl. Mayjend Di Panjaitan No.64-32
+-7.60821	111.88757	53	Other places	Matra Furniture	Jalan Letjen S Parman 73
+-7.60821	111.89319	26	Park	Hutan Kota Kartoharjo	Jl. Mayjen Sutoyo
+-7.60823	111.88644	42	Other places	Ds.Puyang-Kartoharjo,Nganjuk	Nganjuk
+-7.60833	111.88756	14	Shop	Mebel Putra Jaya	Jalan Letjen S Parman
+-7.60838	111.89986	54	Other places	Nganjuk Kota Angin	Nganjuk
+-7.60846	111.89750	41	Other places	Dalem Simbah Kiyai Asmui Ponpes Al Ihklas Mantusari	Nganjuk
+-7.60854	111.89995	5	Restaurant	Martabak Dubai Nganjuk	Jl. Ahmad Yani No.157
+-7.60857	111.88805	22	Cafe	Warkop Mbok War	JL.LETJEN S PARMAN VII KLUMPIT-KARTOHARJO
+-7.60858	111.89518	22	Park	Kota nganjuk Kelurahan kartoharjo	Jl mayjen sungkono
+-7.60865	111.88815	12	Government office	Klumpit Kartoharjo Nganjuk	Nganjuk
+-7.60872	111.89561	7	Restaurant	Toko Mariyam	Jl. Sersan Harun No.70
+-7.60874	111.89954	38	Bank	Danamon Simpan Pinjam	Jalan Jendaral Ahmad Yani, Tanjung Anom, Kompleks Ruko Kavli
+-7.60881	111.89983	0	Car and motorbike	Agung Motor Nganjuk	Jl. Ahmad Yani No.171-173
+-7.60883	111.89457	23	School	SDN Kartoharjo I	Jl. Kopral Usman No.01
+-7.60885	111.89789	27	Cafe	Nahamoloka	Jalan Sersan Harun 22
+-7.60889	111.84570	17	Hotel	Dsn gawok	Dsn Sekar putih, RT.06/RW.02
+-7.60897	111.89741	29	Other places	Klinik Dokter Keluarga Anda	Jl. Sersan Harun No.35
+-7.60897	111.89850	40	Restaurant	Kotak Nasi Box Nasi Kotak Roti Box Seserahan Nganjuk	Jalan Sersan Harun 30
+-7.60898	111.89740	65	Other places	Klinik Dr. Evet Tinus	Jl. Sersan Harun No.35
+-7.60898	111.89851	49	Other places	TK Muslimat NU Khadijah 1	Jalan Sersan Harun 9
+-7.60902	111.89783	25	Other places	Kisanak Distro	Jl. Sersan Harun No.23
+-7.60903	111.89696	25	Cafe	Cibita Cappuccino Cincau	Jalan Sersan Harun 49
+-7.60907	111.89957	5	Restaurant	Pasar Wage Nganjuk	Jl. Ahmad Yani
+-7.60913	111.84599	25	School	Sdn Balongrejo 3	Nganjuk
+-7.60915	111.89975	33	Cafe	Warung mbak yun	Jl. Ahmad Yani No.185
+-7.60926	111.89959	17	Shop	Dancell Nganjuk	Jalan Jenderal Ahmad Yani 233B
+-7.60931	111.89976	7	Shop	Lestari Supply	Jl. Ahmad Yani No.187
+-7.60934	111.89990	33	Bank	BPR Artha Pamenang PT	Jalan Jenderal A. Yani 189
+-7.60937	111.89953	15	Shop	Maju Hardware Berbek	Jalan Jenderal Ahmad Yani 107
+-7.60937	111.89953	67	Other places	Dinda Elektronik	Jalan Jenderal Ahmad Yani 109
+-7.60938	111.89955	27	Hospital	Apotik Sumber Waras	Jalan Raya Ahmad Yani 135
+-7.60943	111.89960	39	Restaurant	Sego Pecel Mami Telo	Jalan Ahmad Yani, Payaman, Kec. Nganjuk
+-7.60950	111.89878	34	Car and motorbike	P-Sink Tekno	Jl. D.I. Panjaitan
+-7.60960	111.89878	7	Mosque	Masjid Baitus Sholihin	Jl. Mayjend Di Panjaitan No.66
+-7.60961	111.89948	43	Shop	Toko Tas	Jl. Ahmad Yani
+-7.60965	111.89880	31	Cafe	Angkringan Qohwah	Jl. Mayjend Di Panjaitan No.66
+-7.60978	111.89948	22	Restaurant	Ma'fia Genk	taman nyawiji
+-7.60981	111.89805	31	Restaurant	Bubur Ayam Tamala	Stand Pasar Wage Baru Jl. Karasan
+-7.60991	111.89964	42	Shop	Toko Emas HIJO	Jalan Jendral Jl. Ahmad Yani
+-7.60997	111.89962	34	Restaurant	Roti Bakar Arum	Jl. Ahmad Yani
+-7.60998	111.89935	33	School	Ganesha Operation	Jalan Jenderal Ahmad Yani 313
+-7.61007	111.89963	10	Bank	Bank Mandiri	Jl. Ahmad Yani No.207
+-7.61009	111.89813	70	Other places	Kantor Pemasaran City Inside	Pasar Wage Baru Ruko No.9
+-7.61010	111.89932	35	Pharmacy	Apotek Sehat Sempurna	Jalan Jenderal Ahmad Yani 396
+-7.61021	111.89970	7	Shop	Toko Serba Jaya Textile	Jalan Jenderal Ahmad Yani 215
+-7.61024	111.84708	68	Beauty and barber	Kheisa Salon	Jalan Dusun Gawok RT. 02 RW. 02
+-7.61034	111.89901	6	Shop	Samsung Store Mega Nganjuk	Jalan Jenderal Ahmad Yani 59
+-7.61052	111.86794	2	Restaurant	Novi Nasi Goreng Super Lezat	Jl. Wilis Rt003Rw001
+-7.61061	111.89962	4	Cafe	Mae Kopi	Jl. Dermojoyo No.1
+-7.61071	111.89912	45	Car and motorbike	Riska agung motor	jl a yani
+-7.61077	111.89980	9	Cafe	Angkringan Mas Andik	Jl. Dermojoyo No.1-15
+-7.61091	111.87683	33	Other places	Bengkel Las Gunung Mulia	Jl. Raya Guyangan, RT.1/RW.1
+-7.61106	111.89905	53	Other places	Msglowformen Barber and store Nganjuk	Jalan a.yani no 348 Nganjuk Selatan cafe Barello
+-7.61116	111.87470	7	Shop	NaaZaa Store	Jalan Dusun Pesu Lor RT. 09 RW. 03
+-7.61132	111.89887	47	Restaurant	Kerbau Merah Perus	Jalan Jenderal A Yani 71-73
+-7.61133	111.89378	48	Other places	Emerald Petcare	Jl. Mayjen Sutoyo III
+-7.61144	111.85092	32	Restaurant	Bakso Mie Ayam Google	Jl. Desa Gawok, RT.8/RW.1
+-7.61171	111.89910	72	ATM	ATM BCA	Jl. Ahmad Yani
+-7.61174	111.84108	29	Restaurant	Sentra Melon Kepuhtelu	Dsn.kepuhtelu
+-7.61181	111.89190	14	School	Bimbel Thrive	Jl. Mayjen Sutoyo No.74
+-7.61187	111.89902	14	Bank	BCA	KCP Nganjuk
+-7.61196	111.89926	-18	Alfamart	Alfamart Ahmad Yani	Kel, Jl. Ahmad Yani
+-7.61217	111.89902	24	Car and motorbike	Semarang Motor	Nganjuk
+-7.61222	111.89896	41	Shop	Optik luwis nganjuk	Jl. Ahmad Yani No.288
+-7.61231	111.85832	1	Restaurant	Tk Alam Prima	Jl. Desa Gawok, RT.01/RW.01
+-7.61232	111.85811	2	Restaurant	Soto N Sate Mas agus pilangbangu	pilangbango girirejo bagor
+-7.61234	111.89918	16	Restaurant	Dimsum Inc	Jl. Ahmad Yani No.277
+-7.61248	111.89888	31	Cafe	Angkringan Kebo Ijo	Jl. Ahmad Yani No.334
+-7.61249	111.89919	35	Shop	Griya Muslim Nabilla	Jl. Ahmad Yani No.283
+-7.61253	111.89861	30	Other places	Percetakan ''panda Offset Advertising''	Jalan D I Panjaitan 87
+-7.61265	111.89304	55	Other places	Perumahan Wilis Park Residence	Jl. Mayjen Sutoyo VI No.13, RT.02/RW.08
+-7.61267	111.89933	36	Car and motorbike	Timbul Jaya Motor	Jalan Ahmad Yani 289
+-7.61269	111.89828	11	Restaurant	Kios sembako Mbak Ning	Jl. D.I. Panjaitan No.23
+-7.61275	111.88491	35	Minimarket	Mbah Puk tempe	Unnamed Road
+-7.61275	111.89894	14	Car and motorbike	Planet Ban A Yani Kertoharjo	Jl. A Yani No 338 Rt 001 Rw 001,Kel Kerto Harjo
+-7.61276	111.89911	35	Other places	Rex Kiriman Express	Jl. Ahmad Yani No.285
+-7.61279	111.88560	47	Shop	belva jaya rakindo	Jl. Letjen S. Parman XI
+-7.61288	111.89165	42	Other places	arjuna Gym & Cellular	Jalan Mayjen Sutoyo 135
+-7.61290	111.89864	23	Bank	BTN KCP Nganjuk	Jl. Ahmad Yani No.340
+-7.61293	111.89156	4	Restaurant	Bakso Rudal Pak No	Jalan Mayor Jenderal Sutoyo 10 No.135
+-7.61305	111.89888	12	Restaurant	Bakso Solo	Jl. Ahmad Yani
+-7.61316	111.87086	36	Shop	Blokkade Apparel	Nganjuk
+-7.61329	111.89881	0	Cafe	Barelo Cafe And Resto	Jl. Ahmad Yani No.346
+-7.61336	111.89883	14	Cafe	Kofiara	Jl. Ahmad Yani No. 348
+-7.61341	111.87660	25	Restaurant	Soto Ayam Jlumpang Pak Kartono	Jalan Raya Berbek
+-7.61344	111.88676	26	Other places	Anggun Plafon PVC NGANJUK-masrul	Jalan Letjen S Parman 93B
+-7.61344	111.89808	36	Other places	gpm series	perempatan winong ke barat mentok .Rumah ada baner bertulisk
+-7.61345	111.89632	20	Sport	Nganjuk Futsal	No.I/13B Jalan Letnan Jenderal Mt Haryono Jatirejo, Jatirejo
+-7.61347	111.89808	61	Other places	Nganjuk Rent Car	Jl. Letjen. Mt. Haryono I No.10
+-7.61352	111.89943	29	Mosque	Masjid At-Taqwa	Nganjuk
+-7.61363	111.86775	29	Other places	Klinik Giri Husada	Teleng Girirejo Bagor
+-7.61373	111.88266	29	Shop	Babybee Nganjuk	perumahan jatirejo indah, Jl. Letjen Suprapto Blk. F No.37
+-7.61375	111.86879	33	Shop	Walidina Cell	Nganjuk
+-7.61378	111.89944	8	Shop	Istina Busana	Jl. Teuku Umar No.7B
+-7.61381	111.89904	39	Restaurant	Demen njajan	Jl. Teuku Umar II
+-7.61388	111.89015	39	Beauty and barber	Nu Amoorea	Jalan Mayjen Sutoyo VIII
+-7.61388	111.89777	40	Other places	Sekar Sakti	Nganjuk
+-7.61392	111.89868	19	Shop	Dancell Kota 2	Jl. Ahmad Yani No.354
+-7.61401	111.89907	1	Car and motorbike	Suzuki Ibar R2 Nganjuk	Nganjuk
+-7.61410	111.89863	30	Car and motorbike	Suzuki SMG Nganjuk	Jalan Jenderal Ahmad Yani 318
+-7.61410	111.89900	47	Other places	Label Woven di Nganjuk	0823-3651-2700 ( Bu Okvi ) Jl. Teuku Umar Kec. Nganjuk Kabup
+-7.61418	111.89889	6	Shop	Madina Mart	Jl. Ahmad Yani No.299
+-7.61420	111.89893	14	Cafe	Cloud Coffee	Jl. A. Yani
+-7.61421	111.89864	14	Cafe	Seradja Coffee	Jl. Jenderal A. Yani
+-7.61435	111.88517	35	Other places	Mustika Laras	Ds Jatirejo
+-7.61436	111.88518	38	School	MTs Swasta Al Huda Ngetos	Dusun Jatirejo, Ngetos, Nganjuk, Indonesia
+-7.61458	111.85596	42	Other places	UB. Sa'udara Lestari	Nganjuk
+-7.61460	111.88666	37	Restaurant	Lontong cacingan	Jl. Letjen S. Parman No.166-150
+-7.61463	111.89873	34	Shop	Surya Cakra Computindo Nganjuk	Jalan Jenderal Ahmad Yani 309
+-7.61469	111.89883	67	Other places	Satu titik distro	Jalan Jenderal Ahmad Yani 333
+-7.61470	111.88341	27	Shop	Toko Hijab Arrafi Nganjuk	Nganjuk
+-7.61477	111.88376	45	Restaurant	Cemilun	Jatirejo, Nganjuk, Jawa Timur
+-7.61483	111.89876	42	Shop	Pusat Kredit Nganjuk	Jl. Ahmad Yani No.357, Winong, Ploso, Kec. Nganjuk, Kabupate
+-7.61484	111.89874	28	Other places	Dr. Djatmiko	Jl. Ahmad Yani No.333
+-7.61485	111.89874	72	Other places	Fia Kredivo Nganjuk	Jalan Jenderal Ahmad Yani 297
+-7.61496	111.87862	35	Other places	Storylines Foto Studio	Jl. Letnan Jenderal Suprapto No.254
+-7.61498	111.89629	17	Mosque	Masjid Baitul Matin	Jalan Letnan Jenderal MT Haryono, Ploso, Kecamatan Nganjuk
+-7.61500	111.84852	53	Other places	PT Borneo Jaya Sakti	Nganjuk
+-7.61502	111.88640	45	Other places	MirrorDP	Jalan Letjend S Parman
+-7.61509	111.88608	32	Other places	SDI Plus Baitul Ikhlas	Jl. Letjen Suprapto
+-7.61514	111.89870	13	Shop	Agny Cell	Jl. Ahmad Yani No.357
+-7.61522	111.89807	45	Cafe	Angkringan Babe(bagio-bebek)	Jl. Letnan Jenderal Mt Haryono No.21-25
+-7.61529	111.89867	35	Car and motorbike	Grand Motor	Jl. Ahmad Yani No.357
+-7.61530	111.88365	66	Other places	Bias Persada Mandiri	Jalan Letnan Jenderal S Parman, Rt. 002/002, Kel. Cangkringa
+-7.61532	111.89786	29	School	Bintang Kelas Nganjuk	Jalan M. T. Haryono III no. 131 Kel. Templek kec. Nganjuk ka
+-7.61533	111.87959	21	School	SMP Negeri 6 Nganjuk	Jl. Letnan Jenderal Suprapto
+-7.61540	111.88653	33	Shop	Toko A.S. Gorden	Jl. Letjen S. Parman XI
+-7.61554	111.86657	70	Other places	H Hari	Jl. Wilis
+-7.61576	111.88330	34	Cafe	Angkringan “Sido Dulur”	griya
+-7.61576	111.89262	6	Shop	Aulia Cellular and Accessories	Jl. MT. Haryono III
+-7.61576	111.89621	31	Other places	SD Negeri 01 Ploso	Jalan Letjen Suprapto 46
+-7.61579	111.89718	42	Other places	Tk Idhata Ploso	Ploso
+-7.61581	111.89800	5	Cafe	Toko kopi Bintang Mas Nganjuk	Jl. Letnan Jenderal Mt Haryono No.27a
+-7.61589	111.88453	52	Other places	Jeanputry_NasaNganjuk	Jalan Letjen Suprapto 288
+-7.61594	111.88648	5	Shop	Prabu Sepatu 2	Jl. Letjen Suprapto No.195
+-7.61603	111.88689	25	Restaurant	Bakso Bledek	Jl. Letjen Suprapto, RT.01/RW.05
+-7.61614	111.88515	17	Restaurant	Eco Jaya Plastik	Jalan Letjen Suprapto 203
+-7.61618	111.89828	18	Car and motorbike	Trio Motor	Jalan Jenderal Ahmad Yani 385
+-7.61622	111.88696	63	Other places	Sanggar Ukir Kudu	Jalan LetJend Suprapto 05 Ds. Kudu RT. 01 RW. 02
+-7.61627	111.88811	32	Restaurant	Bakso Emploken	Jl. Letnan Jenderal Suprapto No.171
+-7.61628	111.88633	30	Other places	Jago_Subur	Nganjuk
+-7.61634	111.88196	63	Other places	XYT Design	Jl. Letjen Suprapto VII
+-7.61635	111.89848	26	Cafe	Angkringan HIK	Jl. Ahmad Yani No.383
+-7.61636	111.88960	14	Restaurant	Warung Makan Mbak Nar	Jalan Letjen Suprapto 148
+-7.61638	111.87674	5	Shop	Amee nganjuk	Jl. Lurah Kartoprawiro
+-7.61640	111.88909	10	Shop	Toko Haylala	Jl. Letjen Suprapto No.157
+-7.61641	111.88231	7	Mosque	Musola Nor Dzat	Jl. Letnan Jenderal Suprapto No.VII, RT.04/RW.02
+-7.61642	111.88932	27	Restaurant	Katering Sasa Diet Kitchen	no.149 A, Jl. Letjen Suprapto No.149 A
+-7.61645	111.88878	63	Other places	Rrarsitek	Jalan Letjen Suprapto 159
+-7.61658	111.88920	46	Other places	Rumah Subsidi Nganjuk	Desa Balongrejo
+-7.61660	111.89213	6	Shop	Sumber Rejeki Nganjuk	Jalan Letjen Suprapto 106
+-7.61664	111.87669	45	Restaurant	lukman kasur busa foam	nganjuk
+-7.61665	111.89196	12	Pharmacy	Apotek Roro Kuning	Jl. Letjen Suprapto No.104
+-7.61666	111.89120	15	Hotel	Kost Putri	Jl. Letjen Suprapto No.111
+-7.61669	111.89140	14	Shop	TB Rizky	Jalan Letjen Suprapto
+-7.61680	111.89230	7	Shop	TB. Tri Jaya	Wa: O&2I5OOO3I6, Jl. Letnan Jenderal Suprapto No.87
+-7.61682	111.89259	0	Restaurant	Bakso Bathok 2 Nganjuk	Jl. Letjen Suprapto No.81
+-7.61689	111.89847	72	Car and motorbike	Technics Audio Mobil Variasi	Jl. Ahmad Yani No.418
+-7.61691	111.89409	45	Shop	Toko Podo Jodo	Jl. Letjen Suprapto No.74, RT.6/RW.4
+-7.61691	111.89844	18	Government office	Kelurahan Ploso Nganjuk	Jalan Jenderal Ahmad Yani 412
+-7.61691	111.89844	42	Car and motorbike	suzuki kediri suzuki nganjuk	Jalan Ahmad Yani 436
+-7.61695	111.89349	3	Sport	Sampeyan Sepeda	Jl. Letnan Jenderal Suprapto No.67, RT.6/RW.4
+-7.61696	111.89811	14	Restaurant	Papacookies Cake & Bakery Nganjuk	Jl. Ahmad Yani No.422, Ploso, Kec. Nganjuk
+-7.61701	111.89819	14	Cafe	Lumora Cafe & Eatery	Jl. A Yani No. 418
+-7.61702	111.89496	7	Restaurant	Kuane Foodcourt	Jl. Letjen Suprapto No.56
+-7.61704	111.87519	40	Restaurant	Lyn's Cake	RT./RW/RW.02/02
+-7.61705	111.89399	5	Shop	Toko Besi Sampeyan	Jl. Letjen Suprapto No.57
+-7.61712	111.89502	1	Cafe	Giri Kopi	Jalan Letjen Suprapto 43
+-7.61712	111.89805	14	Restaurant	Dpawon Resto	Jl. Ahmad Yani No.424
+-7.61715	111.89037	11	Shop	Eldece Online Shop	Jl. Letjen Suprapto No.123
+-7.61717	111.89607	1	Car and motorbike	Sampeyan Motor	Jl. Letnan Jenderal Suprapto IA No.28
+-7.61731	111.89007	30	Other places	MAN 2 Nganjuk	Jl. Letnan Jenderal Suprapto No.121c
+-7.61732	111.89716	7	Restaurant	Seblak miaw	Jl. Letnan Jenderal Suprapto No.12
+-7.61733	111.89725	42	Restaurant	Warung Makan Pak Soetoyo	Jl. Letnan Jenderal Suprapto No.08
+-7.61734	111.89666	71	Car and motorbike	Anugrah ban ploso	Jl. Letjen Suprapto No.5
+-7.61737	111.89836	17	Shop	Toko Hijrah Grosir Alquran dan Buku Islami	Jalan Jenderal Ahmad Yani 5
+-7.61739	111.89606	26	Other places	Pondok Al-Huda Bonggah	Jalan Letjen Suprapto 1c
+-7.61740	111.89716	51	Other places	Mezisan Tukang Sablon	Nganjuk
+-7.61741	111.89642	5	School	Papungan Mungkung Loceret	Jalan Letjen Suprapto 5
+-7.61749	111.89793	32	Hotel	Ds. Tempel Wetan	Loceret
+-7.61758	111.89902	70	Other places	Dan Airco	Jl. Ahmad Yani
+-7.61768	111.89794	10	Car and motorbike	Dealer Mobil Suzuki Nganjuk	Jl. Ahmad Yani No.438
+-7.61771	111.87926	29	School	Sekolah Tinggi Teknik Pomosda	Nganjuk
+-7.61779	111.89802	65	Car and motorbike	Iwan.Suzukitradajatim	Nganjuk
+-7.61785	111.87639	7	School	SDN Sonopatik	Jl. Lurah Kartoprawiro
+-7.61797	111.89803	3	Restaurant	Soto Dok Lamongan Cak Ji	Jalan Ahmad Yani 438
+-7.61798	111.89567	31	Shop	Surya Cakra Computindo Nganjuk	Jalan Jenderal Ahmad Yani 309
+-7.61798	111.89567	48	Other places	Tk Aisyiyah Bustanul Athfal 3 Nganjuk	JAWA TIMUR
+-7.61798	111.89567	7	Car and motorbike	Suzuki Ibar R2 Nganjuk	Nganjuk
+-7.61818	111.89808	47	Other places	Jembatan Ploso Nganjuk	Jl. Raya Kediri - Nganjuk
+-7.61832	111.89684	52	Other places	Muda Anjuk Ladang	Jl. Anjuk Ladang I No.20A
+-7.61839	111.89780	20	Restaurant	Warung Makan Ayam Bakar Anjuk Ladang Pak Suparji	Jalan Anjuk Ladang 2
+-7.61849	111.86587	43	Shop	Re-Re Fotocopy	Jl. Wilis
+-7.61849	111.89238	43	Other places	Tk Idhata Ploso	Ploso
+-7.61850	111.89219	34	School	MI Al Huda Ploso	Jl. Letjend Suprapto Ic No. 15, Ploso
+-7.61852	111.89805	24	Government office	samsat_nganjuk	Jalan Anjuk Ladang 7
+-7.61852	111.89805	29	Other places	Sashoki Merchandise Nganjuk	Jalan Anjuk Ladang 7
+-7.61858	111.89816	58	Other places	SDN Ploso 2	Nganjuk
+-7.61864	111.89233	28	Travel	Ubaidillah Tour & Trans	Ploso
+-7.61871	111.89832	34	Car and motorbike	Grand Motor	Jalan Jenderal A. Yani 357
+-7.61877	111.89513	17	Shop	Plastik Baju Plong Murah di Nganjuk	0878-3886-5004 (Bu Okvi) Jl. Raden Wijaya Kec. Nganjuk Kabup
+-7.61900	111.89395	37	Other places	Gotakan pondok Az-Zahid	nganjuk
+-7.61914	111.89414	28	Restaurant	Ida catering	Nganjuk
+-7.61942	111.89750	14	School	TK Aisyiyah Bustanul Athfal III	Jalan Anjuk Ladang I 1
+-7.61967	111.89774	45	Other places	colourfull printing	Depan sma 2
+-7.61969	111.89626	46	Other places	SD Luqman Al Hakim	Nganjuk
+-7.61978	111.89586	5	Restaurant	HNI AC Ardya Shaila Halalmart	Nganjuk
+-7.61996	111.89830	18	School	SMA N 2 Nganjuk	Jalan Anjuk Ladang, Nganjuk, Nganjuk, East Java
+-7.61997	111.89813	19	School	Paskibra SMAN 2 Nganjuk	Jalan Anjuk Ladang 9
+-7.61999	111.89779	20	School	SMADA Nganjuk	Jl. Anjuk Ladang No.9A
+-7.62011	111.89928	32	Restaurant	Mueza Dimsum	Jl. Bromo VII Jl. Bromo No.8
+-7.62013	111.89590	34	Other places	GCP Ghibran Custeem Part	Jalan Anjuk Ladang 1
+-7.62014	111.89765	4	Restaurant	HAHA Asian Food	Jl. Anjuk Ladang No.38C
+-7.62026	111.89782	10	Minimarket	Nya-Nyo Frozen	Jalan Anjuk Ladang 21
+-7.62026	111.89782	37	Other places	Sablon Cup Nganjuk	Jalan Ir Soekarno Papungan Mungkung, Kecamatan Loceret
+-7.62028	111.89526	42	Other places	Kali Selumbung (vattendrag i Indonesien, lat -7,62, long 111,90)	Nganjuk
+-7.62032	111.87380	42	Other places	Sedudo Waterfall	Nganjuk
+-7.62032	111.89819	18	Mosque	Masjid Nurul Iman SMA Negeri 2 Nganjuk	Jalan Anjuk Ladang 9
+-7.62036	111.89780	43	Car and motorbike	Suzuki Ag-Raya jatim	Jalan Ahmad Yani 438
+-7.62036	111.89780	69	Other places	BG skincare	Jalan Anjuk Ladang 36
+-7.62036	111.89780	9	Car and motorbike	Infosuzukijawatimur	Jalan Ahmad Yani 438
+-7.62052	111.89780	23	Restaurant	Sasha Donat	Jalan Anjuk Ladang 38
+-7.62055	111.89727	36	Sport	Lapangan Tenis Anjuk Ladang	Nganjuk
+-7.62065	111.89774	33	Park	Taman selatan smada	Jl. Anjuk Ladang No.39b
+-7.62098	111.89799	59	Other places	Koperasi Tunas Arta Mandiri	Jalan Bromo 1
+-7.62110	111.89731	33	Cafe	WKS 88 Anjuk Ladang	Ploso Nganjuk Sub-District
+-7.62111	111.89735	39	Cafe	Warung Kopi Stadion Line	Jalan Raya Kediri
+-7.62131	111.89852	25	Mosque	Masjid Baitul Kariim	Jl. Bromo
+-7.62139	111.89439	44	Shop	Revano Diecast	Jl. Raden Wijaya Perum Graha Mulia No.A2
+-7.62178	111.89677	27	Other places	Stadion Anjuk Ladang	Jalan Anjuk Ladang
+-7.62179	111.89890	31	Other places	Tunas Indra Nuansa Mulia	Jl. Bromo No.1
+-7.62185	111.89859	67	Other places	Lowongan Kerja Miss Cimory	Jalan Bromo V 11
+-7.62189	111.89853	69	Other places	Sekilas Info Miss Cimory Indonesia	Purworejo, Geger
+-7.62217	111.89400	39	Other places	Perumahan Berlian Ploso Regency	jalan raden wijaya
+-7.62225	111.89400	14	Shop	Wthell Grosir Kaos Polos Nganjuk	perumahan berlian ploso regency
+-7.62319	111.89722	34	School	Stt Abdi Gusti	Nganjuk
+-7.62394	111.87547	34	Restaurant	Bakso Dan Mie Ayam Karomah	Jl. Lurah Kartoprawiro, RT.03/RW.04
+-7.62408	111.89726	4	Government office	SAMSAT Nganjuk	Jl. Anjuk Ladang
+-7.62441	111.89680	59	Other places	Stempel Warna	Sashoki Merchandise
+-7.62442	111.89719	19	Government office	Dinas Pendapatan	Jl. Anjuk Ladang Kotak Pos 7
+-7.62445	111.87253	65	Other places	Pupuk green diamond nganjuk	Nganjuk
+-7.62469	111.89683	7	Cafe	Udheg kopi	Jl. Anjuk Ladang
+-7.62483	111.89349	33	Government office	Kuburan Kelurahan Ploso	Nganjuk
+-7.62521	111.89716	22	Government office	Dinas Pertanian Kabupaten Nganjuk	Jl. Anjuk Ladang No.37
+-7.62523	111.89677	68	Other places	Karaplanner	Desa Sukorejo Kecamatan Loceret
+-7.62523	111.89678	32	Beauty and barber	Aura Salon	Jl. Raya Kediri - Nganjuk No.07
+-7.62568	111.88493	37	Restaurant	Ikan Bakar Pangkep	Jalan Letjend. Suprapto
+-7.62573	111.89658	16	Mosque	Masjid Baitussalam	Jalan Anjuk Ladang
+-7.62580	111.87208	4	Car and motorbike	Azka cell	Azka cell
+-7.62584	111.89684	20	Hospital	Klinik Mitra 03 Nganjuk	Nganjuk
+-7.62607	111.89683	7	Car and motorbike	Viar - Cv. Surya Mas Citra Niaga	Jalan Anjuk Ladang 35
+-7.62630	111.87525	46	Other places	lazisnu MWC NU Berbek	Nganjuk
+-7.62639	111.86166	40	Other places	Kali Tunggak	
+-7.62652	111.89526	66	Beauty and barber	Ika Salon	Perumnas Candi Rejo, Jl. Loceret-Nganjuk No.1 blok w
+-7.62672	111.89715	34	Beauty and barber	Lely Salon	Jl. Semeru IX No.10
+-7.62676	111.89244	57	Other places	Taman Wisata Edukasi Gejagan	Nganjuk
+-7.62684	111.89751	10	Cafe	Djiwa Jawa Coffee And Eatery	Jalan Semeru 9 69
+-7.62688	111.89799	4	Restaurant	Warung Batas Kota	Jl. Semeru IX, RT.3/RW.4
+-7.62689	111.89771	28	Other places	SMP Islam Al A'la	Jalan Semeru 9 69
+-7.62704	111.89327	52	Other places	Griya Batik Sri Siji Nganjuk	Nganjuk
+-7.62706	111.89491	41	Restaurant	Dapur esemmoe	Perumnas candirejo megah blok T/07
+-7.62722	111.89535	3	Mosque	Masjid Baitul Ishlah	Perumnas Candirejo
+-7.62722	111.89568	35	Restaurant	Deliciouso Pizza	Griya Candirejo Megah Blok B.20
+-7.62724	111.89447	53	Other places	Perumnas Candirejo Blok S No. 2	Perumnas Candirejo Megah, Jl. Raya Kediri - Nganjuk
+-7.62728	111.89329	41	Other places	Gedung Bustanul Asyiqin	Jalan Bengawan Solo 12
+-7.62746	111.89494	58	Other places	Perum Candirejo Blok S16	Perumnas Blok S16
+-7.62750	111.85563	58	Other places	Mirnathar Tailor	Dsn. Tawing RT.02, RW.06
+-7.62763	111.89633	39	Travel	Halte Bus Anjuk Ladang	Nganjuk
+-7.62774	111.89493	62	Other places	Yukika Oishii & Shop Nganjuk	Perumnas No.19
+-7.62782	111.89649	20	Restaurant	Mie Petir	Jl. Raya Kediri - Nganjuk, RT.2/RW.4
+-7.62793	111.89513	51	Other places	Terapi Hebat Kangen Water	Jalan Perumnas Candirejo 9
+-7.62793	111.89513	52	Other places	Terapi Hebat Kangen Water	Perumnas Candirejo Blok K-21 Nganjuk
+-7.62798	111.89648	26	Shop	Safira MS GLOW	Jalan Anjuk Ladang 5
+-7.62810	111.89520	26	Restaurant	Bawang Goreng Nabati	Jalan Perumnas Candirejo 9
+-7.62815	111.89645	39	Other places	Basmalah computer	Jalan Anjuk Ladang 29
+-7.62821	111.89810	56	Car and motorbike	Bengkel tumpi Brother	Jl. Merapi IV No.11
+-7.62833	111.89368	14	Shop	Rumah Pulsa OFFICE Nganjuk	Jalan Perumnas Candirejo 9
+-7.62835	111.89532	22	Shop	Toko & karangan bunga murah nganjuk arjhuna florist	Jalan Perumnas Candirejo 9
+-7.62844	111.89555	30	Other places	Bimbel Congruent	Perumnas No.8 Blok J
+-7.62844	111.89586	33	Hotel	Perum Candirejo Blok D-14	Perum Candirejo Blok D-14
+-7.62844	111.89638	48	Other places	Hot print	Jalan Anjuk Ladang 26
+-7.62847	111.89539	43	Other places	Perumnas Candirejo	Jalan Raya Kediri-Nganjuk
+-7.62856	111.89635	26	Cafe	Warkop 52	Jl. Anjuk Ladang Jl. Raya Kediri - Nganjuk No.52
+-7.62869	111.89665	33	Shop	Lita Grosir Jilbab	Jl. Merapi Jl. Raya Dusun Bedingin, RT.003/RW.002
+-7.62899	111.88163	34	Beauty and barber	Retha Salon	Jl. Jatiarum, RT.20/RW.02
+-7.62901	111.88188	8	Shop	Ud. Karya Jati Meubel	Jl. Sumbermulyo No.2
+-7.62901	111.89599	32	Shop	East Java Vapestore	Nganjuk
+-7.62904	111.88580	46	Other places	Rumah Subsidi Nganjuk	Desa Balongrejo
+-7.62924	111.89804	10	Restaurant	Halal Mart Al Mukmin	Jl. Merapi V, RT.5/RW.2
+-7.62925	111.89799	9	Restaurant	Griyo Herbal Al Mukmin	Jl.Merapi V Bedingin,Sukorejo,Loceret
+-7.62954	111.89459	45	Other places	Perumnas Candirejo Blok M 1	Perumnas No.1 Blk M
+-7.62977	111.89585	4	Shop	Arjhuna Florist	Jl. Anjuk Ladang No.200
+-7.62992	111.87010	60	Other places	Rajh Hidroponik	Jl. Semeru 1
+-7.63015	111.87002	41	Shop	Danang Nganjuk Brand	Jl. Semeru 1
+-7.63017	111.89155	34	Beauty and barber	Potong Rambut Joker	Jl. Dusun, RT.02/RW.02
+-7.63025	111.89610	34	Government office	Sono Praloyo	Taman Makam Pahlawan Yudha Pralaya, Jl. Anjuk Ladang
+-7.63034	111.89608	30	Government office	Taman Makam Pahlawan Nganjuk	Nganjuk
+-7.63079	111.86909	37	Other places	Ikhlas Digital 21	Jl. Lurah S Kartoprawiro RT01/RW05, Tiripan,Berbek,Nganjuk,J
+-7.63079	111.86909	50	Other places	Service ac nganjuk bergaransi	RT. 007/RW. 003, Desa Tiripan
+-7.63079	111.89138	4	Hotel	Pondok Pesantren Hidayatut Tholibin Gejagan Loceret Nganjuk	Desa Gejaga Loceret
+-7.63089	111.89138	34	Mosque	Masjid Al-Falah	Nganjuk
+-7.63134	111.87954	8	Cafe	Warung Mbah Gyem	Jl. Sumbermulyo, RT.02/RW.02
+-7.63156	111.87124	54	Other places	SMPN 2 Berbek	Nganjuk
+-7.63185	111.89580	25	Shop	TOKO SETIA KARYA aluminium	Jln. Anjuk ladang, depan kantor samsat nganjuk
+-7.63218	111.89516	35	Other places	New Star Cineplex	Nganjuk
+-7.63227	111.88365	24	School	Papungan Mungkung Loceret	Jalan Letjen Suprapto 5
+-7.63239	111.86510	17	Shop	Toko & karangan bunga murah arjhuna florist nganjuk	sumberurip berbek
+-7.63262	111.87385	52	Car and motorbike	Bengkel Las Jaya Abadi	Dusun Sepang, Desa Balongrejo, Kecamatan Berbek
+-7.63276	111.89571	58	Other places	Kantor Bersama Samsat Nganjuk	Jalan Anjuk Ladang
+-7.63307	111.89294	69	Other places	hasymfax-nganjuk	Jalan Raya Melati 1
+-7.63309	111.86750	12	Hotel	Tiripan City	Berbek
+-7.63355	111.88976	19	Shop	Ullaya queen gypsum	Jl. Mawar V
+-7.63409	111.88564	11	Shop	Sablon Gelas Nganjuk	Jalan Ir Soekarno, Papungan, Mungkung, Kecamatan Loceret, Ka
+-7.63481	111.89994	3	Shop	Setia Olshop Nganjuk	Jl. Merapi I
+-7.63508	111.86898	39	Cafe	Warung Kopi Wifi Sabda Alam	Nganjuk
+-7.63537	111.86932	17	Sport	Lapangan Desa Tiripan	Nganjuk
+-7.63566	111.88721	47	Car and motorbike	Berkat Abadi Surya Cemerlang	Jalan Raya Madiun 9
+-7.63570	111.88558	35	Other places	Kosku Service	Jl.Panglima sudirman no.4 Ds.mungkung kec.loceret
+-7.63597	111.88276	22	Shop	Ugik Parabola	RT.02/RW.02
+-7.63606	111.89478	2	Hospital	Rsia Alf Subtin	Jalan Anjuk Ladang Candirejo Kec. Loceret
+-7.63608	111.88708	52	Other places	Kantor Pos Pace	Jalan Raya Nganjuk Kediri 53
+-7.63620	111.87302	4	Bank	Bank BRI Sumberwindu	Jl. Raya Guyang No.58
+-7.63645	111.87301	37	Cafe	Warung Mbak Jum	Jl. Lurah Kartoprawiro, RT.01/RW.05
+-7.63671	111.88474	37	School	Madrasah Diniyah Al Hidayah	Mungkung, Loceret, Nganjuk, Indonesia
+-7.63702	111.86673	27	Mosque	Masjid Nur Yasin	Nganjuk
+-7.63723	111.89175	47	Other places	Sewa Mobil Nganjuk "Rizky Shafira"	JL. Empu Sendok 18 ds.Candirejo kec.Loceret kab.Nganjuk (Lam
+-7.63740	111.89630	63	Other places	Imedia Nusantara	Nganjuk
+-7.63748	111.89239	52	Other places	Kayana Logistic	Graha Evolvere Gedung B-1st Floor, Jl. Mpu Sendok No. 35 Can
+-7.63772	111.89219	30	Other places	Candi Lor	Jalan Raya Candirejo, Loceret
+-7.63773	111.88315	9	Cafe	Cian's Warkop	Jl. Dusun Barong, RT.05/RW.03
+-7.63807	111.89431	50	Beauty and barber	WS Skincare	Jl. Raya Madiun, RT.4/RW.5
+-7.63808	111.89438	34	Restaurant	Bakso Candi Muda	Jl. Raya Madiun
+-7.63890	111.89186	57	Beauty and barber	Virgo Salon	Jalan Sumber
+-7.63897	111.89024	32	Other places	Graha Baja Gemilang	jalan Brawijaya Candirejo
+-7.63904	111.89973	8	Restaurant	Warung Zahra	Perum sima, Perumahan Sambijajar, Loceret, Kwagean
+-7.63915	111.89941	47	Other places	Perum Sima Blok C1	Perum Sima Blok C1
+-7.63924	111.89525	45	Other places	Yahsun Parabola	Jl. Dahlia Dsn, Setren Ds. Teken glagahan
+-7.63925	111.89586	37	School	Gomain	Jl. Villa Candimas, Blok D5
+-7.63932	111.89426	6	Shop	TOKO SETIA KARYA aluminium	Jln. Anjuk ladang, depan kantor samsat nganjuk
+-7.63947	111.87293	68	Other places	Niki Subur Perus	Ds Patranrejo
+-7.63952	111.89972	51	Beauty and barber	Estu Annora Rias Pengantin	Perum SIMA Blok D No. 1
+-7.63953	111.89409	-9	Gas station	SPBU Candi - Loceret Nganjuk	Nganjuk
+-7.63956	111.89960	42	Hotel	Perum Sima A8	perum sima sambijajar, kwagean nganjuk
+-7.64071	111.87109	71	Other places	putra busa foam	berbek
+-7.64131	111.88519	25	Park	Waterfall RoRo Kuning	Desa Bajulan, kecamatan Loceret
+-7.64141	111.89404	7	Restaurant	Katanya Kopi	Jl. Raya Kediri - Nganjuk No.01
+-7.64164	111.82007	40	Other places	Kali Konang	Nganjuk
+-7.64166	111.89034	39	Cafe	Warung Makan dan Cafe Mak Ti	Nganjuk
+-7.64177	111.89504	26	Government office	Kantor Kecamatan Loceret	Jalan Raya Nganjuk Kediri
+-7.64180	111.87081	5	Cafe	Shokeh Kopi	Jl. Lurah S. Karto Prawiro No.01
+-7.64208	111.89363	27	Other places	Abadi Digital Printing	Jl. Raya Kediri - Nganjuk, RT.02/RW.01
+-7.64218	111.88858	28	Government office	Balai Desa Candirejo	desa Candirejo
+-7.64281	111.89269	31	Other places	Ska Jok Jaya	Jl. S.Parman
+-7.64413	111.89333	29	Shop	Prima Jaya Audio	Jl. Raya Kediri - Nganjuk No.55
+-7.64422	111.89338	14	Shop	Cahyarama Creative	jalan raya kediri 57 loceret nganjuk
+-7.64423	111.89113	25	Other places	JS-26 Store	Jl. Suprapto no. 26 Ngelan, Loceret
+-7.64439	111.88156	14	Restaurant	Bakso 4 Mata	Jalan Dusun Glagahan, RT.01/RW.01
+-7.64450	111.86967	9	School	SMA Negeri 1 Berbek	Jalan Sendangbumen, Berbek, Pogalan
+-7.64483	111.89239	18	Hotel	Villa Candi Mas,Nganjuk,Jawa Timur	Nganjuk
+-7.64483	111.89239	18	Shop	Jaya makmur plafon PVC	Loceret Kel., Loceret, Nganjuk, Indonesia
+-7.64483	111.89239	37	Travel	Sumber BARU Advertizing & Commersial Transpot	Dsn.Congol Ds.Macanan Kec.Loceret Kab.Nganjuk
+-7.64483	111.89239	4	School	Bimbel Cendekia Abaca CERIA	Dsn Bulak Rt 03 Rw 05 Ds Nglaban Kec Loceret
+-7.64483	111.89239	50	Beauty and barber	Zaneta Shop	Jalan Loceret 01
+-7.64483	111.89239	6	School	SMAI As Syafiah	Ds. Ngepeh Kec. Loceret
+-7.64502	111.89281	8	Cafe	Warung Kopi Plus	Jl. Suprapto, RT.03/RW.01
+-7.64503	111.86940	30	Restaurant	Bakso Kikil & Soto Daging Pogalan	Jl. Berbek-Nganjuk No.KM.10
+-7.64509	111.89904	7	Restaurant	Siomay Kang Deny	dusun sambijajar, kwagean , loceret
+-7.64517	111.89295	38	Restaurant	Lesehan pringodani	Jl. Anjuk Ladang
+-7.64550	111.89139	32	Shop	Arofah Fashion	Jl. Letjend Sutoyo No.16, RT.04/RW.02
+-7.64564	111.89304	14	Shop	Toko Bangunan Sahabat	Jalan Raya Kediri 85
+-7.64565	111.89162	58	Other places	Plapon GIFSUM	Jl. Sutoyo No.23
+-7.64575	111.89183	7	Restaurant	Pawon Mak Nab	Jl. Sutoyo No.17
+-7.64580	111.89286	7	Car and motorbike	MPM Motor Nganjuk AHASS 12696	Jl. Raya Kediri - Nganjuk No.48-50
+-7.64612	111.89292	49	Other places	Barokah Plastik Nganjuk	Jalan Anjuk Ladang 54
+-7.64631	111.89292	32	Bank	Bank BRI Unit Loceret	Jl. Raya Kediri - Nganjuk
+-7.64637	111.89144	27	Shop	H2O	Jl. Dahlia 18 Teken Lor Rt 1 Rw 7 Teken Glagahan, Loceret
+-7.64645	111.89438	22	School	MTs Enterpreneur Al-aly Sukomoro	lurah Ismail
+-7.64645	111.89438	51	Car and motorbike	Yamaha timbul jaya loceret	Jalan raya kediri (barat polsek loceret)
+-7.64661	111.89274	23	Shop	UD. JATI Sampurna	Jl. Jendral Suprapto 5, Balongrejo, Berbek, Kabupaten Nganju
+-7.64669	111.89260	7	Cafe	Angkringan Nikung	Jl. Raya Kediri - Nganjuk No.02
+-7.64707	111.89243	19	Restaurant	Warung Adipura	Nganjuk
+-7.64711	111.89249	34	Other places	Stockist Nasa Nganjuk	Jl. Dr. Soetomo No.52
+-7.64712	111.89127	44	Shop	BCA Phone	Jl. May Jend. Supeno No.7
+-7.64738	111.89985	29	Other places	SMK Al-Husna Loceret	Nganjuk
+-7.64747	111.89979	38	Shop	Serba Serbi	Jalan Raya Kediri 4
+-7.64778	111.89456	30	Restaurant	Pasar Loceret	Jalan Raya Kediri Loceret
+-7.64778	111.89456	57	Other places	Pasar Loceret	Nganjuk
+-7.64792	111.89957	45	Other places	Salim Toko Parabola.Cctv.& Wifi	Jln. Raya loceret
+-7.64802	111.89567	58	Other places	SDN Loceret I	Jalan Raya Kediri 168
+-7.64836	111.89626	7	Restaurant	Ayam Bakar Pedas Kinanti	Jl. Raya Kediri - Nganjuk No.96
+-7.64843	111.89665	33	Other places	Polsek Loceret	Jl. Raya Kediri - Nganjuk
+-7.64849	111.89638	68	Other places	SPPG Maron	Jalan Raya Kediri-Nganjuk 108
+-7.64850	111.89397	28	Other places	Puskesmas Loceret	Jl. P. Tendean No.14
+-7.64859	111.89688	42	Shop	Amin Phone	Jalan Raya Kediri - Nganjuk Loceret
+-7.64862	111.89677	-10	Indomaret	Indomaret Fresh Loceret	Jl. Raya Kediri
+-7.64863	111.89831	40	Other places	Nsc Nganjuk	Jalan Raya Kediri-Nganjuk 191
+-7.64864	111.89731	1	Restaurant	Nasi Pecel Pincuk Mbak Tutik	Jl. Raya Kediri - Nganjuk
+-7.64879	111.89786	21	Shop	Plafon PVC Nganjuk	Jalan Raya Kediri 171
+-7.64880	111.89924	32	Cafe	Cafe Kanpai	Jl. Desa, RT.04/RW.03
+-7.64892	111.88705	71	Other places	Cv.Darma Jaya Samudra	RT.01/RW.05
+-7.64896	111.86749	6	Cafe	Warunge Mbah Diro	Puskesmas Tiripan, Jl. Berbek-Nganjuk
+-7.64898	111.89786	33	Restaurant	Rumah Makan Putri Minang	Jl. Raya Kedir, RT.04/RW.03
+-7.64928	111.89936	30	Other places	SMPN 1 Loceret	Jl. Raya Kediri - Nganjuk No.303
+-7.64931	111.89867	8	Restaurant	Sego Pecel Mak Tum	Jalan Raya Kediri
+-7.64932	111.89889	45	Car and motorbike	Reva MPM Loceret	Jalan Raya Kediri 50
+-7.64940	111.89882	48	Other places	Mulya Asri Florist Nganjuk	Toko Bunga Mulya Asri Florist Nganjuk, Jalan Raya Kediri 57
+-7.64941	111.89877	22	Shop	Toko Bangunan Sahabat	Jalan Raya Kediri 85
+-7.64942	111.89876	36	Shop	Sahabat Alumunium Nganjuk	Jalan Raya Kediri 85
+-7.64944	111.89885	52	Other places	CAHYARAMAcreative	Jalan Raya Kediri 57
+-7.64944	111.89886	45	Travel	P.O Exindo57 Achmad	Jalan Raya Kediri 57
+-7.64948	111.89892	25	Shop	El-Zatta Nganjuk	Jalan Raya Kediri 29
+-7.64949	111.89893	43	Restaurant	Seblak Ngambek	Jl. Raya loceret
+-7.64963	111.89560	45	Restaurant	rumahkamii	Jl. D. I. Panjaitan No.13, RT.003/04/RW.04
+-7.64968	111.89946	42	Other places	Jawa Timur Chemical	Jalan Raya Kediri 4
+-7.64992	111.89947	37	Sport	Nusa Futsal Nganjuk	Jl. Raya Kediri - Nganjuk No.2
+-7.65002	111.89900	8	Shop	Dewi Distro	Jalan Desa Godean, RT.05/RW.10
+-7.65017	111.89996	52	Other places	Kantor Pos Pace	Jalan Raya Nganjuk Kediri 53
+-7.65017	111.89998	66	Other places	Amanah Travel 22 Reborn	Jalan Raya Kediri 53
+-7.65074	111.89497	25	Sport	Sanggar Senam Rosalia	Jalan Kenanga II RT.03/RW.02
+-7.65167	111.88274	53	Other places	PT. Pupuk Indonesia Nganjuk	no, Jl. May Jend. Supeno No.76
+-7.65284	111.86376	35	Cafe	Angkringan Cak Mus Topa	Unnamed Road
+-7.65303	111.88823	57	Other places	Kampung endul 02	desa Jatirejo Loceret
+-7.65311	111.86935	31	School	SMA Negeri 1 Berbek	Jalan Sendangbumen
+-7.65344	111.86914	72	Other places	Madrasah Aliyah Berbek	Jalan Masjid
+-7.65404	111.89754	17	Shop	GreenHouse Salna	Jl. Wilis Godean No.09, RT.03/RW.01
+-7.65423	111.89785	16	Government office	Desa Sekarputih	Jalan Anggrek 8
+-7.65509	111.89695	23	Government office	Kantor Desa Godean	Jl. Wilis Godean No.23
+-7.65552	111.87802	16	Bank	Bank Jatim Capem Berbek	Jalan Mayjend Supeno 107-109
+-7.65554	111.87836	27	Mosque	Masjid Tiban Berbek	Jl. May Jend. Supeno
+-7.65557	111.87816	26	Government office	Kecamatan Berbek	Jalan Mayjen Soepeno 136
+-7.65582	111.89650	8	Restaurant	Krupuk Pecel Mbok Nem	Jl. Wilis Godean, RT.01/RW.3
+-7.65593	111.88214	24	Shop	Worshop Furniture jati garage	Unnamed Road
+-7.65728	111.87554	5	Shop	Cahaya Creative (CHY Bags & Clothes)	Jl. May Jend. Supeno
+-7.65757	111.86761	28	Travel	Putra Wijaya Tours & Rental Mobil Nganjuk	Warung Kopi Singosari 21, Gerekan, Kacangan, Berbek, Kabupat
+-7.65767	111.86811	29	Shop	Prisil Store	Jalan Ronggolawe, RT/RW 001/001
+-7.65770	111.86810	47	Shop	Daffi Hijab Nganjuk	Kampung Dalem, RT.001/RW.001
+-7.65833	111.84233	21	Shop	Toko Fajar Mulia furniture dan Kramik	Desa kuncir Kecamatan Ngetos Kabupaten Nganjuk
+-7.65874	111.88078	41	Other places	Putrabungsu Pictures	Nganjuk
+-7.65876	111.86319	20	Shop	Batik Bayu Mukti	Jl. Lurah S. Karto Prawiro, RT.09/RW.03
+-7.65888	111.87293	9	Indomaret	Indomaret sengkut	Jl. May Jend. Supeno No.27
+-7.65894	111.86432	55	Other places	KUD Sumber Pangan	Ds Kacangan Berbek
+-7.65927	111.86466	48	Other places	one stop education	Jl. Dermojoyo No.10
+-7.65943	111.86101	28	Other places	MTsN berbek	kacangan , berbek
+-7.65952	111.87211	37	Shop	Abadi Baby Shop	Jl. May Jend. Supeno No.74
+-7.65971	111.86598	8	Cafe	Warung Kopi Singosari	Jl. Dermojoyo
+-7.65991	111.86677	27	Government office	Kantor Desa Kacangan	Nganjuk
+-7.66003	111.87164	30	Bank	Bank BNI Cabang nganjuk	Jalan Ayani
+-7.66009	111.86722	7	Sport	AMS Futsal Berbek	Jl. Dermojoyo
+-7.66017	111.86341	24	Government office	Polsek Berbek	Jl. May Jend. Supeno
+-7.66017	111.86660	8	Park	Alun Alun Berbek	Jalan Mayjen Supeno No.76, Berbek
+-7.66020	111.86514	16	Government office	Makam Kanjeng Djimat	Nganjuk
+-7.66032	111.86120	29	Mosque	Masjid Al-Mubaraak	Berbek
+-7.66032	111.86272	62	Other places	Bang Jo Pak Jo Barat Polsek Berbek	no Jl. May Jend. Supeno No.76
+-7.66033	111.86729	13	Government office	Pendopo Berbek	Nganjuk
+-7.66033	111.87114	26	Pharmacy	Apotek Sedudo	Jl. May Jend. Supeno No.76
+-7.66037	111.86284	6	Cafe	Pentol Corah dan Ayam Geprek	Jl. May Jend. Supeno No.10
+-7.66043	111.86553	21	Mosque	Masjid Al-Mubarok	Jl. May Jend. Supeno No.76
+-7.66043	111.87090	20	Shop	Mahargyo Cellular dan Elektronik	Jl. May Jend. Supeno No.76
+-7.66057	111.86530	9	School	MTs MA At-Taqwa	Jl. May Jend. Supeno
+-7.66059	111.87068	3	Pharmacy	Apotek Panggung Farma	Jalan Mayjend Soepeno Ds. Sengkut Kec. Berbek
+-7.66061	111.86250	22	Restaurant	Depot Bu Marem	Jl. Wilis No.05
+-7.66071	111.87029	28	Restaurant	Warung Tahu Lontong Balai Desa	jalan mayjend soepeno
+-7.66074	111.87047	24	Restaurant	Warung Niarso	Jl. May Jend. Supeno, RT.1/RW.1
+-7.66078	111.86653	34	Other places	Puskesmas Berbek	Jl. May Jend. Supeno No.135
+-7.66078	111.86739	7	School	SDN Berbek I	Jl. May Jend. Supeno No.113
+-7.66087	111.87010	41	Shop	Ranumia Collection	Jl. May Jend. Supeno No.100
+-7.66089	111.87060	17	Pharmacy	Apotek Setya Farma	Jl. Dr. Soetomo No.11
+-7.66089	111.87100	11	Shop	Rizquna Aquarium	Jl. Dr. Soetomo No.11B
+-7.66090	111.86781	7	Restaurant	Outlet Dimsum Wow	Jl. M Supeno No.121
+-7.66092	111.87135	6	Cafe	Hoki Coffee & Photography	Jl. Dr. Soetomo No.17
+-7.66093	111.86832	7	Bank	Bank BRI UNIT Berbek	Jl. May Jend. Supeno No.138
+-7.66095	111.87032	8	Shop	Sinar Elektronic	Jl. Dr. Soetomo No.4
+-7.66097	111.86801	20	Restaurant	Bakso Tenis Pusat	Jl. May Jend. Supeno, RT.04/RW.01
+-7.66098	111.86581	31	Other places	Stadion Berbek Nganjuk	Jl. May Jend. Supeno No.76
+-7.66099	111.86808	43	Restaurant	Nasi Pecel Pincuk Godong Jati	Jl. May Jend. Supeno, RT.04/RW.01
+-7.66099	111.87111	31	Restaurant	Warung Mayoran	Jl. Dr. Soetomo No.16
+-7.66100	111.87289	56	Other places	Leo Jaya Beton	Jl. Dr. Soetomo
+-7.66101	111.86872	4	Shop	Mahargyo Cell	Jl. May Jend. Supeno No.132 C
+-7.66104	111.86833	15	Indomaret	Indomaret Berbek	Jl. May Jend. Supeno
+-7.66108	111.86835	14	Shop	Maju Hardware Berbek	Jalan Jenderal Ahmad Yani 107
+-7.66110	111.86960	8	Restaurant	Terminal Pasar Berbek	berbek nganjuk
+-7.66112	111.86943	37	Cafe	Martabak Dubai Berbek	Jln. Mayjend. Supeno Kec. Brebek (Depan Pasar Berbek)
+-7.66117	111.86982	34	Restaurant	Zainal Kfc	Nganjuk
+-7.66118	111.87400	26	Beauty and barber	Sherly Salon	Jl. Dr. Soetomo No.rt 003/006
+-7.66119	111.86897	9	Shop	Alizza Fashion	Jl. May Jend. Supeno, RT.04/RW.01
+-7.66123	111.87654	26	Minimarket	Diva Cell Nganjuk	Jalan Dr. Sutomo
+-7.66125	111.87730	28	Other places	SMPN 1 Berbek	Jl. Dr. Soetomo No.2
+-7.66128	111.87811	62	Beauty and barber	Nadiyas Salon	Jl. Dr. Soetomo, RT.01/RW.01
+-7.66129	111.86938	5	Cafe	Warkop Ngarep pasar Berbek	Ngarepe pasar Berbek
+-7.66130	111.86829	26	Bank	Bank Danamon Indonesia	Jalan Mayjen Supeno 132
+-7.66130	111.87817	5	Cafe	Akustik Cafe & Studio	Jl. Dr. Soetomo, RT.01/RW.01
+-7.66130	111.87820	30	Restaurant	oayam geprek	Jl. Dr. Soetomo No.03
+-7.66144	111.87882	34	Shop	Pusat Grosir Berbek	Jl. Dr. Soetomo, RT.01/RW.02
+-7.66144	111.87891	23	Shop	DNR Cellular	Jl. Dr. Soetomo, RT.01/RW.02
+-7.66148	111.88123	20	School	SMP Negeri 1 Berbek	Nganjuk
+-7.66165	111.86975	18	Shop	Pasar Berbek Nganjuk	Stand pasar brebek Jl.supeno No.22
+-7.66207	111.86857	34	Cafe	Sego Banting Mbak Mah	Jalan Kawi
+-7.66220	111.87048	36	Shop	Nayla Bebi Kids	Nganjuk
+-7.66233	111.85665	67	Other places	Mebel Jati Semi	Nganjuk
+-7.66263	111.89209	56	Other places	Istana Dyas xp	Jl. Dr. Soetomo No.1, RT.3/RW.3
+-7.66289	111.86644	8	Shop	Millenium Babyshop	Unnamed Road
+-7.66297	111.89200	22	School	Madrasah Al Hikmah	jln. dr. soetomo
+-7.66349	111.85825	17	Restaurant	Martabak Holland cilik	Nganjuk
+-7.66349	111.85825	43	Other places	SMAN 1 Berbek	Nganjuk
+-7.66349	111.85825	9	Restaurant	Holland Cilik Martabak Terang Bulan	Jl kawi
+-7.66355	111.85823	21	Shop	Toko Noerboat Plastik	Jalan Sawahan
+-7.66358	111.85834	41	Other places	Dsn Semanding Ds Berbek Kec Berbek	Dsn Semanding Ds Berbek Kec Berbek
+-7.66407	111.85776	17	Hotel	Padepokan Santri Luwung Berbek Nganjuk	Jln Wilis Semi Berbek Nganjuk
+-7.66436	111.87912	27	Government office	Kota nganjuk - jawa timur	Nganjuk
+-7.66527	111.88430	22	Shop	Toko Lancar Jaya Ngepeh	RT.1/RW.2
+-7.66569	111.88870	26	Sport	Lapangan Ngepeh	RT.001/RW.003
+-7.66599	111.88375	19	School	SMA Negeri 1 Loceret	Jl. Dr. Soetomo
+-7.66602	111.85322	51	Other places	BPR Tunas Artha Jaya Abadi Nganjuk-Bank Taja	Jalan Raya Berbek Sawahan
+-7.66635	111.88773	35	Shop	Guntari Toys	Unnamed Road, RW.rt1.rw3
+-7.66658	111.87592	21	Restaurant	TAHU TEK MBAH SMAR 2 Madiun	Jalan Taman Asri 10
+-7.66673	111.89838	31	Other places	SMK Negeri 1 Nganjuk	Jl. Dr.Soetomo 61C
+-7.66728	111.85126	20	Sport	Wushu Yitong	Ds. Semare, Kec. Berbek
+-7.66757	111.89979	15	Restaurant	Bakso Kelud	Jalan Dr. Sutomo
+-7.66761	111.86440	40	Government office	Kuburan Cendet	Nganjuk
+-7.66799	111.88966	2	School	STAIZ Ponpes Mojosari Nganjuk	RT/RW 02/06, Dusun Mojosari, Desa Ngepeh, Kecamatan Loceret
+-7.66805	111.87843	36	Other places	Waduk Bendung Rejo	Nganjuk Regency
+-7.66851	111.88910	1	School	SMA Islam As-Syafi'ah	Mojosari, Ngepeh, Loceret, Nganjuk
+-7.66862	111.84898	38	Restaurant	Mie Ayam Es Campur Jetis	Nganjuk
+-7.66911	111.88855	54	Other places	SDI As Syafi'ah	Mojosari,Ngepeh,Loceret,Nganjuk 64471
+-7.66932	111.84767	25	Minimarket	Lestari Keramik	Admin : O&2I5OOO6I5, Jl. Sawahan-Berbek
+-7.66944	111.88911	1	School	Institut Teknologi	Mojosari Ngepeh Loceret
+-7.66952	111.88869	15	School	SMK Al Basthomi Loceret	Nganjuk
+-7.66959	111.88537	55	Other places	Madin Wahid Hasyim	Nganjuk
+-7.66962	111.86948	62	Other places	Lesbu Eli Mlilir	Nganjuk
+-7.66976	111.88858	5	School	MA NU Mojosari	mojosari,ngepeh loceret
+-7.67028	111.89510	41	Other places	Pon-Pes Anak Al-Ghufron Mojosari Ngepeh Loceret Nganjuk	mojosari ngepeh loceret
+-7.67076	111.88887	60	Other places	Kaban Resto	Unnamed Rd
+-7.67103	111.89570	24	Shop	Wilis Garden	Dusun sugihwaras rt002 rw012 desa ngepeh kecamatan loceret
+-7.67105	111.87107	38	Other places	Kali Mangu	Nganjuk
+-7.67115	111.88917	39	Car and motorbike	Mojosari motor	Jl. Wachid Hasin, RT.04/RW.05
+-7.67129	111.86076	20	Mosque	Masjid Poleng	Nganjuk
+-7.67139	111.87276	40	Other places	Kali Secang (periodiskt vattendrag i Indonesien, Jawa Timur, lat -7,67	Nganjuk
+-7.67156	111.89431	8	Hotel	PP Mojosari Nganjuk	Nganjuk
+-7.67162	111.84422	8	Bank	Bank BRI UNIT Ngetos	Jl. Sedudo
+-7.67171	111.89548	55	Other places	Pondok Modern PSM Sugiwaras	MA PSM plus ketrampilan Sugihwaras Ngepeh Loceret, Rt. 02, R
+-7.67189	111.89433	70	Other places	GMDP Nganjuk	Nganjuk
+-7.67216	111.89577	52	Other places	Mas Psm Loceret	Nganjuk
+-7.67221	111.83659	41	Other places	Ds.maguan Berbek Nganjuk	Ds.Maguan Berbek Nganjuk
+-7.67236	111.89729	23	School	Dna Business School	Nganjuk
+-7.67238	111.85852	27	Mosque	Mushola Kanigoro	Nganjuk
+-7.67252	111.89686	14	Shop	Arva studio/Jamu sugihwaras	Karangsono, Loceret, Nganjuk
+-7.67253	111.85717	8	Hotel	Ponpes Al Arfiyyah Mojoduwur	Desa Mojoduwur, Kecamatan Ngetos
+-7.67289	111.84326	45	Other places	Jembatan Kuncir	Jl. Sawahan-Berbek
+-7.67300	111.84969	34	Restaurant	Warung Rujak Cingur Bu Ponimah	Nganjuk
+-7.67302	111.84383	34	Restaurant	Warung sate ayam kambing gule mas agus	Nganjuk
+-7.67303	111.84702	24	Mosque	Masjid Agung Sabilul Huda	Nganjuk
+-7.67322	111.85646	42	Other places	Kali Joho	Nganjuk
+-7.67323	111.84763	16	Government office	Kantor Kepala Desa Kuncir	Nganjuk
+-7.67367	111.85932	34	Mosque	Langgar Kidul	Nganjuk
+-7.67443	111.89246	39	Other places	Kali Pare	Nganjuk
+-7.67520	111.84799	19	Government office	Sumber-Bendo	Nganjuk
+-7.67524	111.89922	50	Other places	Tukang pasang Rangka Atap Baja Ringan&plafon nganjuk	dsun.klumpit.dsa.jampes.kec.pace.kab.nganjuk 64472
+-7.67540	111.83418	0	Hotel	Baitul Atieq Cepoko	Nganjuk
+-7.67549	111.83422	25	School	SMK Baitul Atieq Berbek	Nganjuk
+-7.67599	111.85418	70	Other places	Ternak Bowo	Jl. Dusun Sambong, RT.2/RW.1
+-7.67635	111.83338	19	Mosque	Masjid Jami' Al-Muhtar	Nganjuk
+-7.67645	111.83340	7	School	MI Darul Muta'alimin Cepoko	Jalan Raya Wilis
+-7.67650	111.82911	33	Other places	SMK Baitul Atieq	Jalan Raya Nganjuk-Sawahan, Cepoko Berbek Nganjuk
+-7.67650	111.82911	47	Car and motorbike	IDaman Motor	DS.Cepoko kec.berbek kab.nganjuk
+-7.67679	111.89734	53	Other places	Di desa karangsono loceret	karangsono
+-7.67698	111.89419	24	Government office	Balai Desa Karangsono	Desa Karangsono Kecamatan Loceret
+-7.67816	111.89959	14	School	SDN Jampes 1	Nganjuk
+-7.67837	111.83151	14	School	Smk Baitil Atiq	Jalan Raya Nganjuk-Sawahan, Cepoko Berbek Nganjuk
+-7.67915	111.89386	52	Other places	Di desa karangsono loceret	karangsono
+-7.67980	111.86434	42	Other places	Kali Gayu	Nganjuk
+-7.68014	111.83586	28	School	MI AL AMIN	Nganjuk
+-7.68019	111.83533	20	School	SMK Al Amin Ngetos	JL. Padasmalang
+-7.68086	111.82188	3	Shop	Moro-Reload	MORO-RELOAD Jl.Tunggorono 03,PANDANSILI-KWEDEN.NGETOS
+-7.68086	111.82188	49	Other places	CAR 3i-Networks	Jalan Sawahan 1
+-7.68097	111.82204	19	Restaurant	Sentra pembibitan ikan konsumsi IWAK JAYA	Dsn pandansili Ds kweden Kec ngetos
+-7.68255	111.88666	24	Shop	Riverside Cellular	Jln. Dusun Pare (Barat Jembatan
+-7.68286	111.81843	28	Travel	Wisata River Park	Jawuh Kweden Ngetos
+-7.68308	111.89291	41	Other places	Kali Punggang	Nganjuk
+-7.68400	111.88256	39	Other places	Taman Lembah Djati	Jl. Mojosari, Dusun Sumber Unut
+-7.68524	111.81627	67	Other places	Defashya Srinarti	Jalan Sawahan 1
+-7.68568	111.81606	49	Other places	CAR 3i-Networks	Jalan Sawahan 1
+-7.68619	111.80591	43	Other places	Kebonagung Nganjuk Jatim	Nganjuk
+-7.68784	111.82079	34	Shop	Meubel Anugerah Dwi Putra	Nganjuk
+-7.68832	111.80719	29	School	LPSA Mambaul Ulum	Nganjuk
+-7.68851	111.80585	11	School	Tk Khodijah Kebonagung	Desa Kebonagung Kecamatan Sawahan Kabupaten Nganjuk
+-7.68855	111.80544	55	Other places	Pp. Darunnajah	Kebon Agung, Sawahan
+-7.68870	111.80570	51	Other places	MA Darunnajah Sawahan	Nganjuk
+-7.68884	111.80298	42	Other places	MTs Darunnajah	Kebonagung
+-7.68900	111.80268	8	Cafe	Warkop Selepan	Jl. Sawahan-Berbek, RT.01/RW.02
+-7.68907	111.88978	17	Government office	Parisya Gigi	jl. kamboja
+-7.68907	111.88978	25	Shop	Rumah Bibit unggul	64471, Nganjuk, Indonesia
+-7.68907	111.88978	65	Other places	Padepokan Persaudaraan Setia Hati Terate Nganjuk	Hutan Kota 3, Jalan Jenderal Gatot Subroto 48
+-7.69017	111.81087	41	Cafe	Warkop Mdr	Unnamed Road
+-7.69066	111.84321	31	Other places	Polsek Ngetos	Jl. Raya Ngetos
+-7.69071	111.89515	40	Beauty and barber	Ngledok Jampes	Dsn.ngledok, ds Jampes Pace
+-7.69102	111.84338	8	School	SD Negeri 1 Ngetos	Jl. Jend. Ahmad Yani No.3
+-7.69114	111.80993	34	Other places	Pt. Bejo Panuntun	palohombo
+-7.69166	111.83624	41	Other places	Kali Kasian	Nganjuk
+-7.69276	111.84206	24	School	Pondok Pesantren Al-Ikhlas Ngetos	Jl. Gg. Pondok
+-7.69334	111.80387	37	Other places	Bukit Dalem	Nganjuk
+-7.69350	111.84234	14	Place of worship	Ngetos Temple	Jalan Raya Ngetos, Selopuro, Ngetos, Nganjuk Regency, East J
+-7.69583	111.81082	42	Other places	Kali Dodol	
+-7.69837	111.87029	5	Government office	Kantor Desa Oro-oro Ombo	Jl. Paworo No.1

@@ -1,0 +1,635 @@
+0.80018	108.99621	7	School	SDN 57 Singkawang	Trans SP 1 Pangmilang
+0.80018	108.99628	24	School	Trans Sp-2 Pangmilang	jln trans sp2 panilang
+0.81722	108.97575	35	Mosque	Masjid Nurul Jannah	Jalan Trans SP 2 Blok F, RT. 12
+0.82126	108.98903	-7	Gas station	AKR Passy	Pangmilang South Singkawang
+0.82827	108.98740	39	Other places	Gunung Pasi pangmilang	Singkawang
+0.82830	108.91370	5	Mosque	Masjid Baiturrahman	Jl. Marhaban
+0.82961	108.94972	48	Other places	PT Fajar Semesta Indah	Jl.kaliasin Dalam Gang Pamblon
+0.82983	108.98333	58	Other places	BJPF-JCI	Jl. Sagatani
+0.83046	108.91531	23	School	Pesantren Ash Shomadiyah	Singkawang
+0.83076	108.91502	9	School	MIN Singkawang	Jl. Marhaban
+0.83179	108.98522	39	Other places	Gunung Pasi pangmilang	Singkawang
+0.83234	108.97504	3	Government office	Kelurahan Sagatani	Singkawang
+0.83257	108.90672	8	Shop	Saifullah.id	Jalan Raya Pasir Panjang, RT.61/RW.10, Nomor 126, Bukmakong
+0.83263	108.90475	5	School	SMP Negeri 14 Singkawang	Jl. Raya Sedau
+0.83271	108.90672	25	School	Bimbel Queen Singkawang	Jl. Raya Pasir Panjang, Gg. Keluarga, No.126, Bukmakong, Sed
+0.83273	108.98056	17	Restaurant	Toko X.O Nito	8f8c9005b0c5940
+0.83287	108.96358	6	Mosque	Masjid Al Hikmah	SDN. 4, Sedau
+0.83288	108.96356	36	Mosque	Masjid SPP Tarbiyah	Komplek SPP Sejangkung
+0.83412	108.90668	29	Other places	Rindam xii/Tpr	jalan pasir panjang
+0.83469	108.97941	45	Other places	Vimala Chanda Ārāma (VCA) [净愿寺]	Jl. Sagatani, Gg. Anugerah, R.T. 08/ R.W. 02, Desa Sijangkun
+0.83477	108.97929	59	Other places	XXI mega mall pontianak	Jalan A. Yani
+0.83482	108.91009	29	Other places	Rindam xii/Tpr	jalan pasir panjang
+0.83489	108.91017	31	School	Mako Rindam XII TPR	Pasir Panjang
+0.83494	108.98254	28	School	SMK Negeri 04 Spp Spma	Singkawang
+0.83527	108.96336	27	Mosque	Masjid Darussalam	Kepisan Dalam
+0.83527	108.96336	34	Mosque	Masjid Al Iman	Dodiklat Pasir Panjang
+0.83536	108.97262	43	Other places	Perumahan Sand paradise Singkawang	jl.Padang pasir ,Saliung Sakok, Singkawang Selatan
+0.83536	108.97262	46	Shop	Megah Jaya Interior	Megah Jaya Interior, sungai garam hilir, Kota Singkawang, Ka
+0.83536	108.97262	71	Other places	Kontrakan Bapak Herlan - Syariah	Gg. Jahwi Ja'far, Sungai Garam Hilir, Singkawang Utara, Sing
+0.83538	108.97266	15	Church	GSKI Singkawang	Jl. Padang Pasir No.10 Saliung, Singkawang Selatan
+0.83538	108.97266	52	Other places	Taman Bougenvile	Jl. Pertanian, Sijangkung, Kec. Singkawang Sel., Kota Singka
+0.83538	108.97268	13	Hotel	Dayang Resort Singkawang	Jl. Raya Pasir Panjang KM. 15 RT. 10 RW. 64, Singkawang Sela
+0.83538	108.97268	22	Hotel	Kost putri hijrah singkawang	jl. sejati gg. perdana sakok singkawang selatan kalbar
+0.83538	108.97268	29	Other places	Golden Hawaii Residence	Jl. padang pasir , Kaliasin - Singkawang Selatan
+0.83538	108.97268	59	Car and motorbike	Roy Daihatsu Singkawang	Jl. Raya Tanjung Batu, Sekok, Kec Singkawang Selatan
+0.83725	108.93465	19	Restaurant	Rumah Makan Sau Kian	Sedau, Singkawang Selatan, Singkawang City, West Kalimantan
+0.83833	108.97921	31	Other places	Asrama Putri SMK Negeri 4 SPP-SPMA Singkawang	Jl. Sagatani
+0.83846	108.91125	68	Car and motorbike	tubagusjetoursingkawang	Jln alianyang, deretan CV.arly (depan SPBU)
+0.83866	108.91216	6	School	SD Negeri 46 Singkawang	Jl. Raya Sedau
+0.83894	108.91821	49	Other places	Wisata kota Singkawang	Singkawang
+0.83901	108.97871	24	School	Spp Singkawang	Singkawang
+0.83945	108.97784	18	Church	Gereja Tiranus	Singkawang
+0.83987	108.98870	14	Place of worship	Kelenteng Surga Dan Neraka	Gg.Pasqua
+0.84009	108.91293	6	Government office	Kantor Kelurahan Sedau	Jl. Raya Sedau
+0.84013	108.91244	34	Restaurant	Pentol kuah sobat kacong	Jl. Raya Sedau
+0.84016	108.91335	12	Hospital	Puskesmas Perawatan Singkawang Selatan	Jalan Raya Pasir Panjang
+0.84153	108.90710	24	Beach	Pantai Pasir Panjang Singkawang	Singkawang
+0.84259	108.96960	52	Other places	Taman Bougenville	
+0.84405	108.97893	44	Other places	PT Pakunam Tirtajaya Perkasa (Maskua)	Desa Sijangkung, Gg. Tujuh Belas
+0.84649	108.92013	43	Other places	Duta Mix Singkawang	Jl. Raya Sedau ( Depan Pasir Panjang )
+0.84699	108.94118	43	Other places	Kelurahan Sedau	Kaliasin Dalam Road, Kelurahan Sedau, South Singkawang, West
+0.84798	108.94501	23	Place of worship	Cetya Sam Chin Kaw Cu	Jl.Kaliasin Dalam Gg.Cetya No.55
+0.84803	108.93687	26	Park	Alami Kopisan	Jalan Raya Sedau 1
+0.84851	108.92295	6	Hotel	Villa Diamond Hills	Jl. Raya Sedau
+0.84885	108.97559	3	School	SMP Negeri 18	Jl. Pertanian
+0.84917	108.97603	4	School	SD Negeri 42	Jl. Sagatani
+0.85057	108.96741	33	Restaurant	Riipik	Singkawang Selatan
+0.85170	108.91669	42	Other places	Gunung Besar (berg i Indonesien, lat 0,85, long 108,92)	
+0.85410	108.92354	64	Car and motorbike	Morris garages	MG Singkawang, Jalan Alianyang 8
+0.85572	108.92432	25	Government office	Pengadilan Agama Singkawang	Jalan alianyang
+0.85572	108.92432	27	Beauty and barber	Sweed Barbershop	Jl.Alianyang
+0.85572	108.92432	43	Other places	Almuna Singkawang	jl ratu sepudak sungaiwie deretan Pertamina sungai wie depan
+0.85572	108.92432	45	Car and motorbike	Rahma Astra Motor	JL ALIANYANG
+0.85572	108.92432	68	Car and motorbike	BAGAS Toyota auto2000 kalbar	jalan alianyang
+0.85688	108.92512	71	Beauty and barber	Saribeautysalonskw	Singkawang jl m suni , ruko pintu kaca. Sari beauty
+0.85725	108.98042	18	Government office	Kelurahan Sijangkung,singkawang selatan	Jalan Sagatani
+0.85743	108.98087	27	School	Sekolah Dasar Swasta Pelangi Kasih	Singkawang Selatan
+0.85829	108.98518	25	Church	Kuil Dewa Raja Batu	Singkawang Selatan
+0.85986	108.98701	24	School	SDN 54 Singkawang	JL. RAYA SAGATANI\n
+0.86004	108.92715	13	School	SMA Negeri 4 Singkawang	Jl. Tiung Raya Gg H. Zainal
+0.86129	108.99560	25	Place of worship	Ambavana Arama	Singkawang Selatan
+0.86168	108.92626	36	Beauty and barber	MOODA more off dare	Jl.bambang ismoyo, depan pt.bisa, kel.sungai wie
+0.86168	108.92626	63	Other places	ER Properti Singkawang	Jln Alianyang Gg Batu Mas
+0.86212	108.96030	58	Other places	Susan farm	Singkawang
+0.86233	108.94925	9	Church	Klenteng Naca Thai zi	Kelenteng Naca\nSedau, Singkawang Sel., Kota Singkawang, Kal
+0.86278	108.99050	31	Other places	Rumah makan abui 168	
+0.86280	108.92606	51	Other places	Pelabuhan Sedau	Jalan Raya Sedau
+0.86307	108.91643	27	Other places	Pesantren Yayasan Ibnu Taimiyah	Jl. Pendidikan
+0.86318	108.92709	20	Park	Alami Kopisan	Jalan Raya Sedau 1
+0.86318	108.92709	49	Other places	DGolden Singkawang	Jalan Raya Sedau 1
+0.86320	108.92716	7	Mosque	Masjid Baiturrahman	Jl. Raya Sedau
+0.86360	108.90645	32	Other places	Kolam Renang Opung	Jl. Malindo No.97
+0.86471	108.92933	31	Other places	JulianaDonuts	jln malindo, sedau, singkawang selatan
+0.86485	108.90550	54	Other places	Rumput Tetangga	jalan malindo teluk karang RT039 RW 007 kelurahan sedau keca
+0.86506	108.90553	20	Beach	Pantai Batu Burung	Jl. Malindo No.97
+0.86565	108.93117	28	Sport	Lapangan Sepak Bola Thungku Bahrun Sedau	Gg. Garuda
+0.86579	108.92911	7	Government office	Kantor Kecamatan Singkawang Selatan	Singkawang
+0.86592	108.90330	20	Beach	Sinka Island Park	Singkawang
+0.86674	108.93064	15	Beach	Pantai Taman Pasir Panjang Indah	Jalan Alianyang
+0.86687	108.93036	-21	Indomaret	Indomaret Sedau Singkawang	Jl. Ahmad Yani No.61
+0.86689	108.93040	20	Restaurant	Kampung Rawit	Jalan Raya Sedau 61
+0.86689	108.93040	6	Restaurant	neonormal.skw	Jalan Raya Sedau 61
+0.86689	108.93040	68	Other places	Pantai Gratis Butir Pasir	Jalan Raya Sedau 61
+0.86779	108.99305	28	School	SDN 52 Singkawang	Jl. Sagatani
+0.86781	108.93161	16	Government office	KUA Singkawang Selatan	Jln.Raya Sedau No. 78A
+0.86789	108.93113	38	Other places	Sungai Sedau	Singkawang Selatan
+0.86808	108.93255	30	Other places	SD Negeri 50 Singkawang	Jl. Raya Sedau No.165
+0.86863	108.99235	60	Beauty and barber	Vianz Salon	Sijangkung South Singkawang
+0.86875	108.92665	2	Cafe	Coffee Journey	Jl. Malindo No.5
+0.87045	108.98998	44	Other places	Rusunawa Batalyon Pelopor B Singkawang	Singkawang
+0.87064	108.93474	70	Car and motorbike	Promo Daihatsu Kalbar	Jl Raya Tanjung Batu sakkok
+0.87069	108.93839	-11	Gas station	SPBU Kaliasin	jl.raya sedau skw
+0.87092	108.94218	38	Other places	Jamthang Village	Jl. Sedau, Sedau, Singkawang Sel., Kota Singkawang, Kalimant
+0.87093	108.94180	16	Government office	Polsek Singkawang Selatan	Singkawang
+0.87100	108.93718	18	Restaurant	Pondok Seafood Thailand	Singkawang Selatan
+0.87115	108.94011	48	Other places	Radio Mustika FM	JL.Kaliasin Raya No166
+0.87117	108.94107	33	Other places	Lavender Club	Jl. Raya Sedau
+0.87119	108.94104	50	Travel	Singkawang Berwisata	singkawang selatan
+0.87133	108.99074	50	Other places	Mako Brimob Singkawang	Singkawang
+0.87137	108.96351	59	Other places	Bengkel Las Laurensius	Jl. Blki
+0.87140	108.99088	42	Other places	Detasemen B Pelopor	Jl. Sagatani Lohabang
+0.87221	108.94460	25	Church	GPdI Ebenhaezer Kaliasin	Jl. Padang Pasir
+0.87279	108.94453	-15	Alfamart	Alfamart	Jl. Padang Pasir Komplek Villa Permata No.Depan
+0.87287	108.94411	3	School	TK Budi Luhur	Jl. Padang Pasir
+0.87288	108.99088	38	Other places	Vihara Cikung	Jl. Sagatani (Sin-Nam)
+0.87294	108.99100	51	Other places	Yayasan Panti Werdha Sinar Abadi	Jl. Sagatani
+0.87298	108.94412	62	Other places	Rental Mobil Zayn	Villa Permata Agung 32
+0.87383	108.94582	10	Beach	Pantai Pasir Panjang Singkawang - Indonesia	Singkawang
+0.87413	108.96902	64	Other places	Borneo Property	Jl. Suka Maju RT 012/RW 003, Kel. Sedau, Kec. Singkawang Sel
+0.87415	108.94583	49	Car and motorbike	Abadi Berlian Motor	Singkawang
+0.87417	108.94347	16	Government office	Polsek Singkawang Selatan	Singkawang
+0.87431	108.99102	3	Park	Taman Agro Bukit Bougenville	Jl. Pertanian, Sijangkung, Singkawang Sel., Kota Singkawang
+0.87431	108.99102	52	Other places	Taman Bougenvile	Jl. Pertanian, Sijangkung, Kec. Singkawang Sel., Kota Singka
+0.87443	108.99098	30	Beauty and barber	Ervi Salon	Jln Sagatani (Ruko Samping Vihara Cikung)
+0.87496	108.94539	63	Other places	Prestige Landmark	Singkawang
+0.87513	108.99068	36	Other places	Perumahan Gerbang Kemuliaan	Jalan Sagatani
+0.87525	108.99109	20	Restaurant	Bakmi Kungfu	Jln Sagatani No 84 singkawang
+0.87543	108.94709	41	Cafe	Wk 96	Jalan Padang Pasir
+0.87571	108.94453	24	Hotel	Villa Golden hawai residence	JL.Padang pasir
+0.87680	108.94890	10	Beach	Pantai Pasir Panjang Singkawang - Indonesia	Singkawang
+0.87681	108.96631	7	Minimarket	Mini Market Athian	Jl. Blki
+0.87708	108.94898	26	Cafe	Pisang Goreng Akian Saliung	Jl. Padang Pasir
+0.87753	108.95704	3	School	State Senior High School 9 Singkawang	Jl. Latsitarda
+0.87764	108.94998	33	Place of worship	Ma Zu Temple	Singkawang
+0.87784	108.95112	25	Car and motorbike	Olive Chery	jln padang pasir kel sedau kec singkawang selatan kota singk
+0.87818	108.95642	31	Other places	Polsek Singkawang Selatan	Jl. Latsitarda
+0.87820	108.99097	4	Place of worship	Vimala Chanda Arama	Jl. Sagatani No.22
+0.87824	108.95020	30	Other places	Salon and Refleksi Yin's	Jl. Padang Pasir
+0.87926	108.99055	27	Other places	Sekolah Asoka	Jl. Sagatani
+0.87966	108.92953	43	Other places	Rindu Alam Peak . Singkawang	Puncak Pass
+0.87976	108.95200	20	Restaurant	Nasi Padang Saliung	Singkawang
+0.88028	108.99665	37	Other places	Yayasan Bumi Langit	Jl. Baru No.38
+0.88034	108.99044	-7	Indomaret	Indomaret sagatani	8f8c903b674bae9
+0.88081	108.95893	31	Mosque	Masjid Al-Islam Sedau	Jl. Bhinneka Bhakti
+0.88081	108.95953	2	School	SDN 51 Singkawang	Jalan Bhineka Bakti
+0.88094	108.95544	0	School	Sekolah Kasih Bapa Singkawang	Jl. Latsitarda No.14B
+0.88100	108.95525	73	Other places	Saudagar Residence	Jl. Latsitarda
+0.88134	108.95322	47	Other places	Daihatsu Kalbar	JALAN TANJUNG BATU SEKOK NO 28 KEELURAHAN
+0.88157	108.95354	27	Other places	Wahid Daihatsu Singkawang	Jalan Alianyang 28
+0.88157	108.95354	45	Car and motorbike	Autoplaza88 Andre	Kota baru
+0.88162	108.95341	2	Restaurant	Rujak Se Moi	Jl. Padang Pasir No.14
+0.88162	108.98525	50	Other places	Bunfui Residence	Jalan Bunfui
+0.88169	108.95335	49	Other places	DGolden Singkawang	Jalan. Raya Sedau, Sakkok, Rt 08 / Rw 02 Singkawang Selatan
+0.88195	108.98944	29	Other places	LKP Sinar Abadi 新光明印华学校	jln sagatani
+0.88240	108.98819	28	Government office	Pemakaman Kristen GKKB & GSRI	Singkawang
+0.88255	108.95454	23	Restaurant	RM 689	Jl. Padang Pasir
+0.88265	108.95441	8	Restaurant	RM Family	Jl. Padang Pasir
+0.88315	108.95518	41	Other places	Yayasan Pendidikan Kasih Bapa Singkawang	Jl Karang Intan No. 062 RT. 08 RW. 02 Kel. Sedau
+0.88324	108.95529	37	Restaurant	Kedai Buah Abang	Jl. Padang Pasir
+0.88324	108.98756	39	Restaurant	Bakmi Asit	Singkawang
+0.88327	108.95689	51	Other places	Rumah negara tipe D lapas singkawang	Jl. Padang Pasir No.33
+0.88340	108.95524	16	Restaurant	Bakmi Alip Singkawang	Singkawang
+0.88358	108.95655	21	Government office	Lembaga Pemasyarakatan Klas IIB Singkawang	Jalan Tanjung Batu 33
+0.88391	108.95619	18	Government office	Lembaga Pemasyarakatan Klas II B Singkawang	Jl. Padang Pasir No.33
+0.88419	108.95392	52	Other places	Havana Residence Singkawang	Jalan Padang Pasir Gang Intan
+0.88423	108.98753	59	Beauty and barber	Yessy Salon	Jl. Kridasana
+0.88429	108.98768	37	Restaurant	Dapur Si Teteh	no.039
+0.88502	108.95702	46	Car and motorbike	maulia.daihatsu.singkawang	Jalan Tanjung Batu 28
+0.88581	108.95705	3	Restaurant	Neo Normal Cafe	Jl. Sedau Raya No.52
+0.88626	108.97787	14	Hotel	Taman Gunung Sari Singkawang	Jalan Ahmad Yani, Gg. Telaga Biru
+0.88635	108.95669	0	Restaurant	Restoran Kampung Rawit Singkawang Tepi Sawah	Jalan Raya Sedau No.53
+0.88644	108.95785	10	Cafe	Dapur Selera Kita	Jl. Padang Pasir
+0.88678	108.98708	27	School	SD Swasta Santa Fransiska	Singkawang
+0.88733	108.95996	29	Hotel	Halo Singkawang	Singkawang
+0.88749	108.98846	17	Church	Pekong Hoklonam	Singkawang
+0.88751	108.96188	10	Government office	Gedung Diklat BKPSDM Kota Singkawang	Gg. KLK
+0.88807	108.95966	2	Restaurant	Chai Kue Sak Kok	Jl. Padang Pasir No.70
+0.88863	108.95953	9	Beach	Horison Ultima Pasir Panjang Beach Singkawang	Pasir Panjang
+0.88867	108.95954	14	Restaurant	Bakmi Aku	sakkok no. 35
+0.88871	108.96227	24	Government office	Rehabilitasi Narkoba Merah Putih	Jl. Blki
+0.88898	108.95995	31	Restaurant	Bakmi Abui 29	Singkawang
+0.88920	108.96006	7	Restaurant	Rumah Makan Pondok Minang	Jl. Padang Pasir No.85
+0.88937	108.96040	15	Hospital	Klinik Sehat Aqila	Jl Demang Akub Perum Bumi Sinka Permai Blok B No. 28 Kelurah
+0.88937	108.97720	33	School	SD Biam	Jln Gunung Sari
+0.88959	108.96090	1	Hotel	Sri Holy Kost	Jalan Ahmad Yani 47
+0.88960	108.96099	21	Beach	Tanjung Bajau	Singkawang
+0.88963	108.97702	34	School	RA Bina Anak Muslim Singkawang	Singkawang Barat
+0.88974	108.98646	44	Other places	Smk N 3 Pariwisata Singkawang	Singkawang
+0.89012	108.96104	16	Hospital	Klinik Sehat Aqila	Jl Demang Akub Perum Bumi Sinka Permai Blok B No. 28 Kelurah
+0.89025	108.96134	36	Restaurant	Pondok Buah Awan	Singkawang
+0.89032	108.95387	6	Hotel	Nagata Suite	Gg. Berlian
+0.89032	108.96170	5	Restaurant	Sakkok	apotek harapan
+0.89035	108.98428	40	Other places	Aula SMKN 1 Singkawang	Pasiran West Singkawang
+0.89041	108.96230	20	School	SMK Pratiwi Singkawang	Jl. Padang Pasir
+0.89049	108.96162	57	Car and motorbike	Bengkel Acung Motor	Singkawang
+0.89051	108.96155	37	Bank	Bank BRI Teras Pasar Sekok	Jl. Ahmad Yani No.18, RT.01/RW.01
+0.89051	108.97254	14	Hotel	RedDoorz near RSUD Dr. Abdul Aziz	Jalan Ahmad Yani, Gg. Persatuan, RT.032/RW.006
+0.89052	108.97258	29	Other places	Villa Bukit Mas Singkawang	Jl. A. Yani Gg. Batu Mas
+0.89053	108.96154	39	Restaurant	Cafe Bandar Nelayan	Tanjung Bajau, Sinka Island Resort
+0.89054	108.96194	17	School	TK Torsina III	Singkawang
+0.89067	108.96220	28	Other places	SDS Torsina	Jl. Padang Pasir
+0.89074	108.98672	32	Other places	SMK Negeri 1 Singkawang	Jalan Karya Pasiran
+0.89076	108.98592	54	Other places	Gedung Serba Guna Sun Moon	Singkawang
+0.89086	108.99284	22	Government office	Kuburan hoklonam	Hoklonam singkawang
+0.89088	108.97354	0	Hotel	Kampung Batu Villa & Resto	Gg. Batu Mas
+0.89093	108.97731	31	Other places	Laundry Putra Kencana	Jl. Gn. Sari No.75
+0.89105	108.98106	16	School	SMP Santo Tarsisius Singkawang	Jl. Gn. Bawang No.35
+0.89110	108.96970	7	Hotel	Hotel Taman Sari	Jl. Ahmad Yani Gang Telaga Biru
+0.89110	108.98757	27	School	SMK Torsina Singkawang	Jl. Tanjung Batu Sedau
+0.89112	108.98957	21	School	SMP Santo Tarsisius	Singkawang
+0.89120	108.96958	14	Hotel	Taman Sari Hotel Spa Sauna Resto & Swimming Pool	a yani komplek taman sari
+0.89125	108.96227	37	Restaurant	Pasar Pagi Sakkok	Singkawang
+0.89127	108.96930	39	Restaurant	Cafe Bandar Nelayan	Tanjung Bajau, Sinka Island Resort
+0.89128	108.96716	13	Government office	Dinas Pekerjaan Umum dan Penataan Ruang Kota Singkawang	Pasiran West Singkawang
+0.89139	108.96744	14	Restaurant	Pondok Ikan Bakar Singkawang	Ahmad Yani
+0.89145	108.98531	7	Cafe	Pabrik Kopi Jangkar	Jl. Karya No.1
+0.89158	108.96741	58	Car and motorbike	Bengkel Mobil AJM Mobil dan AC	Jl. Ahmad Yani No.47
+0.89160	108.98539	22	Shop	kopicapjangkar	Jln. Karya No 1 PABRIK KOPI JANGKAR, SUMBER CAHAYA
+0.89163	108.96741	31	Car and motorbike	Dian Wuling Arista Singkawang	Jalan Ahmad Yani 47
+0.89168	108.96561	24	Beach	Pantai Pasir Panjang Singkawang	Singkawang
+0.89173	108.96248	8	Shop	Wan Lee Electronic	jl.tanjung batu harapan
+0.89176	108.96884	42	Sport	Five Star Mini Soccer Singkawang	Jl. Ahmad Yani
+0.89176	108.96903	14	Restaurant	Bandar Singkawang	Jl. Ahmad Yani
+0.89178	108.96725	14	Government office	Dinas Pertanian dan Kehutanan	Jl. Achmad Yani No.73
+0.89178	108.96800	4	Government office	Perikanan Kota Singkawang	Jl. A Yani No 76 Kota Singkawang Kalimantan Barat Singkawang
+0.89183	108.96803	21	Hospital	Dinas Pertanian Dan Kehutanan Pemerintah Kota Singkawang	Jalan Ahmad Yani
+0.89188	108.96523	9	Restaurant	GePREK	Jl. Ahmad Yani
+0.89188	108.96837	10	Restaurant	Rumah Makan Ayam Ulakan	WX2H+945, Jl. Doktor Sutomo, Pasiran, Kec. Singkawang Bar
+0.89190	108.96584	3	Restaurant	Pondok Firdaus	Jl. Ahmad Yani
+0.89191	108.96840	20	Government office	Dinas Perumahan, Permukiman dan Pertanahan	Jalan Ahmad Yani No. 74, Pasiran, Singkawang Barat
+0.89192	108.97264	52	Mosque	Masjid Naqsyabandi	Singkawang
+0.89193	108.96532	48	Other places	Puncak Bukit Rindu Alam	Jalan Lintas Singkawang
+0.89196	108.96514	8	Cafe	Cafe Angkringan	Jl. Ahmad Yani
+0.89198	108.96934	29	Car and motorbike	tvsmotorsingkawang	Jalan Ahmad Yani 11
+0.89198	108.96934	51	Other places	Paud Salimah Singkawang	Jalan Tani 57
+0.89198	108.96934	62	Car and motorbike	Datsun Singkawang	Jalan Ahmad Yani 8
+0.89199	108.96276	54	Beauty and barber	Mawan Barbershop	Singkawang
+0.89199	108.96860	38	Other places	Grand Harmoni 2	Jl. Demang Akub, Sungai Bulan, Singkawang Utara, Kota Singka
+0.89201	108.96498	34	Attraction	Gerbang Selamat Datang	Jl. Padang Pasir No.45
+0.89201	108.97755	15	Health	Klinik utama Sa'adah	Jalan Gunung Merapi 1
+0.89202	108.96638	20	Government office	Badan Lingkungan Hidup Pemerintah Kota Singkawang	Jalan Ahmad Yani
+0.89202	108.97748	13	Restaurant	Pondok koko	Jalan Gunung Merapi 1
+0.89203	108.95985	49	Other places	Stonerise Land	Jl. Blki No.15b
+0.89206	108.96530	2	Restaurant	RM Mitra Minang	Jalan Ahmad Yani, Melayu, Singkawang Bar
+0.89206	108.96859	3	Government office	BPS Kota Singkawang	Jalan Ahmad Yani 75
+0.89206	108.97597	48	Other places	Borneo Bengkel Hp	Jalan Gunung Raya 26
+0.89211	108.96854	26	Government office	Badan Pusat Statistik Kota Singkawang	Jalan Ahmad Yani 75
+0.89212	108.96526	29	Restaurant	Rm. Bahari Seafood	Jalan Alianyang 89
+0.89212	108.96935	31	Car and motorbike	Cristal Car Wash SKW	Jl. Ahmad Yani
+0.89213	108.96879	20	Restaurant	Rumah Makan Soto Ableh	Jalan Ahmad Yani,, Pasiran, Singkawang Barat, Pasiran, Singk
+0.89213	108.96879	27	Restaurant	Bakmi aloi	Jl. P. Belitung, Pasiran, Kec. Singkawang Bar., Kota Singkaw
+0.89213	108.96879	29	Restaurant	Dapur selera kita	Jl. Padang Pasir, Sedau, Kec. Singkawang Sel., Kota Singkawa
+0.89213	108.96883	9	Government office	Dinas Kominfo Singkawang	Jl. Ahmad Yani No.76
+0.89216	108.96671	8	Shop	Tupperware Elite Director Eriwati	Jl. Alianyang No.115
+0.89217	108.96686	9	Shop	Rangka Atap Baja Ringan Singkawang	Jalan Alianyang 85
+0.89219	108.96299	13	Bank	Bank Mandiri Kcp Singkawang Ps Sakok	Singkawang
+0.89220	108.98734	54	Other places	Penni Hair Salon	jalan Kridasana
+0.89220	108.98734	8	Hotel	Grand Makassar Inn	Jalan Kridasana Gg Makassar\n79123
+0.89222	108.96420	38	Church	Altar Thai Pak Kung	Singkawang
+0.89224	108.96902	6	Mosque	Masjid Nurul Iman	Jl. Ahmad Yani
+0.89228	108.96966	36	Hotel	Hotel Le Medina Singkawang by Tamansari	Jalan A. Yani Gang Telaga Biru, Pasiran, Kec. Singkawang Bar
+0.89235	108.98736	24	Shop	Real Phone Singkawang	jalan kridasana
+0.89236	108.96415	6	Restaurant	Bakmi Kering Haji Aman	Jl. Ahmad Yani
+0.89237	108.96972	49	Car and motorbike	Toyota Singkawang	jl ahmad yani
+0.89237	108.96972	53	Car and motorbike	Wuling Arista Singkawang	Jl.Ahmad Yani
+0.89249	108.96738	31	Government office	Mess Singkawang Lanud Harry Hadisoemantri	Jl. Alianyang
+0.89252	108.96335	38	Restaurant	Rumah Makan Minang Gantino Baru	Jl. Padang Pasir No.052
+0.89254	108.97121	24	Hotel	Hotel Dangau Singkawang	Jalan Ayani
+0.89256	108.97013	35	Hotel	Rabina	Jl. Ahmad Yani No.57 A
+0.89263	108.96339	41	Other places	Bundaran 1001 Ai	Bundara 1001 Ai Sekok
+0.89265	108.96697	9	Cafe	Kedai Alifa	Jl. Alianyang No.54
+0.89272	108.96349	45	Car and motorbike	Astra Motor Sedau	Bundaran 1001 AI, Jl. Padang Pasir
+0.89276	108.97571	36	Mosque	Surau Haqqul Yaqin	Jl. Gn. Sari
+0.89281	108.97048	29	Other places	Samsung Service Center	Jl. Ahmad Yani No. 3, Ruko No.2
+0.89284	108.96925	8	Hotel	Dangau Resort	Jalan Ahmad Yani
+0.89293	108.97169	23	Sport	Adventure West Borneo	Jl. A Yani No. 1A
+0.89301	108.97591	1	Hospital	Rumah Sakit Ibu dan Anak Wempe	Jl. Gn. Sari No.10
+0.89303	108.97021	4	Government office	Kominfo Singkawang	Jalan Ahmad Yani 75
+0.89303	108.97021	51	Other places	Sriholy	Jalan Ahmad Yani 75
+0.89305	108.96944	29	Car and motorbike	Tunas Jaya Motor. PD	Jalan Hermansyah 54
+0.89310	108.96110	5	School	Smks Torsina Singkawang	JALAN TANJUNG BATU SEDAU
+0.89312	108.96748	51	Health	Sunat Modern Dokter Leo	Leo Medical Center (Jl. Yos Sudarso Gg R Kesuma, Kelurahan M
+0.89313	108.96366	26	School	SMP Negeri 7	Jl. Tani No.1
+0.89316	108.96052	14	Hotel	Zeevee Kost - Singkawang	Gg. Famili, Sedau, Singkawang
+0.89317	108.97243	4	Hotel	Airy Singkawang Barat Ahmad Yani Graha Wahana	Jl. Ahmad Yani
+0.89319	108.97052	22	Restaurant	Rumah Makan Kenzo	Jl. Ahmad Yani
+0.89320	108.96349	24	Restaurant	Nasi Liwet Lewat	Jalan Tani 1
+0.89320	108.96349	30	Shop	Thrift Az Ball segel import	Jalan Tani 1
+0.89320	108.96349	44	Hotel	The Bougenville Homestay	Jalan Tani 1
+0.89320	108.96349	46	Other places	Haje Laundry, Instal N Design SQC	Jalan Tani 1
+0.89320	108.96349	55	Other places	Kote Singkawang	Jalan Tani 1a
+0.89320	108.96349	59	Other places	Bpks Mandiri Singkawang	Jalan Tani 1
+0.89320	108.96349	60	Other places	Central property sinka	Jalan Tani 1
+0.89320	108.96349	65	Other places	Kota Amoi Property	Jalan Tani 1
+0.89320	108.96349	67	Other places	Markas Pool & Cafe	Jalan Tani 1
+0.89326	108.97025	35	Other places	Rumah Tahfidz Al-Ikhwan	Gg. H. Isma'il Jl. Ahmad Yani
+0.89328	108.97227	37	Restaurant	Talago Denal	Jl. Ahmad Yani
+0.89329	108.97252	26	Car and motorbike	One Touch Garage	Jl. Ahmad Yani No.95-96
+0.89331	108.97104	43	Other places	Tugu Adipura	Singkawang
+0.89334	108.97269	6	Restaurant	Singgah Singkawang	Jl. Ahmad Yani
+0.89335	108.97210	4	Shop	EIGER Store Singkawang	Pasiran West Singkawang
+0.89336	108.98726	7	School	SDN 28 Singkawang	Jl. Kridasana
+0.89343	108.97829	6	School	SDN 24 Singkawang	Jl. Gn. Bawang No.61A
+0.89344	108.97900	46	Beauty and barber	Salon Andine	Jl. Gn. Bawang No.29a
+0.89345	108.97166	4	Restaurant	Wahana Karaoke	Jalan Ahmad Yani 11
+0.89345	108.97198	21	Government office	Seksi Pengembangan Permukiman	Jl. Ahmad Yani No.3
+0.89352	108.97172	1	Hotel	Wahana Inn	Graha Wahana, Jl. Ahmad Yani
+0.89352	108.97173	23	Car and motorbike	Kawasaki Singkawang	Jalan Ahmad Yani 11
+0.89356	108.97804	32	Cafe	Kau Thaitea Singkawang	Jl. Gn. Bawang No.42
+0.89361	108.97403	48	Other places	Paud Salimah Singkawang	Jalan Tani 57
+0.89362	108.97771	37	Other places	Fisioterapi Gang Sehat Singkawang	Jl. Gunung Bawang No.72
+0.89363	108.98163	53	Other places	ORBEE	CV.TARUNA MANDIRI
+0.89363	108.99093	16	Restaurant	Restaurant Teratai Indah Singkawang	Singkawang
+0.89366	108.97269	27	Car and motorbike	Markus Toyota Kalbar	Jalan Ahmad Yani 8
+0.89366	108.97269	46	Car and motorbike	Lusy Toyota Singkawang	Jalan Ahmad Yani 8
+0.89371	108.97878	6	Government office	Kelurahan Pasiran Singkawang Barat	Singkawang
+0.89375	108.96473	6	Restaurant	Pondok Ikan Senangin	Jln Tani
+0.89379	108.98096	34	Other places	Clinic Gadget	Jl. Gn. Merapi Gg.Radjuni No.3A
+0.89379	108.99055	1	Hotel	Tamañ Rekreasi Danau Teratai Singkawang	Jalan Burhani
+0.89380	108.96819	5	School	SD Negeri 27	Jl. Alianyang No.56C
+0.89388	108.97388	0	Car and motorbike	Anzon Toyota Singkawang	Jl. Ahmad Yani No.8
+0.89390	108.97147	39	Cafe	Warung Kopi Sabar	Jalan Dr. Soetomo 55
+0.89391	108.97372	39	Cafe	Open House	Jalan Jenderal A. Yani
+0.89399	108.96820	51	Other places	SMA Negeri 1 Sungai Betung	Singkawang
+0.89402	108.99200	49	Other places	Danau Teratai	Singkawang
+0.89404	108.97769	40	Other places	Singkawang Kota Tertoleran, Kalimantan Barat	Singkawang
+0.89406	108.96828	38	Car and motorbike	Toyota Auto2000 Singkawang	Jl.Alianyang,Pasiran,Singkawang
+0.89406	108.96828	52	Other places	Sabiru Baja	Jl.Raya Ratu Sepudak, Sungai Garam, Singkawang Utara
+0.89406	108.97421	30	Other places	Yayasan Team Sosial Bakmie Loncat	Jl. Ahmad Yani No.18, RT.032/RW.06
+0.89406	108.98048	47	Restaurant	Takoyaki & Es Pisang Ijo ALY BABA	Jl. Gn. Merapi No.5
+0.89408	108.99005	27	School	Sdn 12 Singkawang	Singkawang
+0.89409	108.97337	39	Car and motorbike	Datsun Singkawang	Jalan Ahmad Yani 8
+0.89412	108.97527	20	Restaurant	KIBAE	Dangau Resort singkawang
+0.89412	108.97620	35	Cafe	Z Food & Drink	Jalan Gunung Sari
+0.89413	108.97769	30	Park	Taman Gayung Bersambut Singkawang	Jalan Firdaus, Pasiran Singkawang Barat
+0.89422	108.97215	8	Hotel	Wisma Nusatara	Jl. Dr. Sutomo
+0.89424	108.97505	-20	Gas station	POM Bensin Alianyang	Jalan Alianyang
+0.89425	108.97102	41	Other places	Media Grafika	Jl. Dr. Sutomo
+0.89433	108.97500	-6	Gas station	SPBU Pasiran	Jl. Ahmad Yani
+0.89437	108.98862	22	Government office	Kuburan hoklonam	Hoklonam singkawang
+0.89439	108.96482	24	Shop	Hypermart Singkawang	Jalan Tani Singkawang
+0.89439	108.96482	53	Other places	Sinar Sahabat	Jl. Tani Gg. Sahabat Kel. Pasiran
+0.89447	108.97666	21	Cafe	Warkop Simpang Siur	Jl. Yohana Godang
+0.89449	108.97575	20	Restaurant	ABleh	Jalan Ayani
+0.89450	108.97666	19	Restaurant	Bakso Bintang Singkawang	Singkawang
+0.89451	108.97385	14	Pharmacy	Apotik Merdeka Singkawang	Jalan Diponegoro No. 132
+0.89451	108.98685	51	Beauty and barber	H and R Salon	Gg. Karya 1 No.16
+0.89452	108.99113	4	Park	Taman Teratai Indah Singkawang	Pasiran West Singkawang
+0.89455	108.97738	18	Cafe	Warkop Say Hello	Jl. Yohana Godang
+0.89460	108.97223	30	Hotel	Anugerah Kost	Jl. Dr. Sutomo No.18 A
+0.89467	108.97648	32	Restaurant	Warung Haji Madinah	Jalan P. Diponegoro
+0.89469	108.97728	28	Restaurant	Cemilan MAK TYA	Singkawang
+0.89478	108.97733	47	Restaurant	Bakmi Raos	Samping hotel mahkota
+0.89480	108.97826	7	School	SMA Pertiwi	JL. YOHANA GODANG SINGKAWANG
+0.89487	108.96924	65	Other places	Moinyin Phanlong MC	Jalan Alianyang 62
+0.89489	108.97336	31	School	Jurusan Keperawatan Singkawang	Singkawang
+0.89491	108.97332	35	School	Sekolah Perawat Kesehatan	Jalan Dr Sudarso
+0.89492	108.96919	44	Shop	Kreatifika	Jalan Alianyang 62
+0.89495	108.97330	50	Other places	Manggala Agni Daops Singkawang	jl. Raya Bengkayang
+0.89496	108.97784	21	School	sekolahalam_biam	Jl. Gunung sari, Gg.Puncak Sari
+0.89496	108.97784	24	Hotel	Kayu Ulin Homestay	Jl. Gn Sari No. 19A Singkawang Barat
+0.89497	108.97741	0	Hotel	Mahkota Hotel Singkawang	Jl. P. Diponegoro No.01
+0.89498	108.96918	32	Other places	Raf Digital	Jl. Alianyang No.62
+0.89501	108.97866	24	Cafe	Coffee Mania Skw	Jalan Yohana Godang
+0.89505	108.97284	18	Cafe	Alpha Cafe	Jalan Dr Sutomo (Seberang Global Kost)
+0.89505	108.97284	35	Other places	alpha Barbershop	Jl. Dr. Sutomo, Pasiran, Kec. Singkawang Bar., Kota Singkawa
+0.89505	108.97284	52	Car and motorbike	Berkah Jaya Motor	Alamat Gg. Haji latif. Jl Dr Sutomo Pasiran Singkawang
+0.89505	108.97697	40	Restaurant	Lestari bakery	jalan saman bujang nomor 30
+0.89506	108.97841	30	Shop	Hidden Game'S (Rental Ps 3-4 Reguler & Vip)	Jl. Yohana Godang
+0.89509	108.96877	26	Government office	Kodim 1202 Skw	Jl. Alianyang No.61
+0.89509	108.97259	20	School	STIE Mulia Singkawang	Jalan Dr Soetomo 28
+0.89511	108.97737	33	Cafe	Cafe Talia	Jl. P. Diponegoro No.1
+0.89512	108.97864	7	Restaurant	Pondok Formosa	Jl. Pelita
+0.89513	108.97873	14	Hotel	Guest House Pasiran Singkawang	Jalan Yohana godang 66
+0.89513	108.97873	42	Car and motorbike	Winda Mitsubishi Singkawang	Jl. Yohana Godang No.3
+0.89513	108.97873	45	Car and motorbike	Josen Mitsubishi Singkawang	Jalan Yohana Godang No.3, Singkawang, Indonesia, 79123
+0.89513	108.97873	51	Car and motorbike	Isuzu Singkawang	Jalan Yohana Godang, Singkawang 79123, Indonesia
+0.89513	108.97873	65	Other places	Kris Multi Motor Singkawang	Jalan Yohana Godang 14
+0.89513	108.97873	9	Restaurant	Pondok Lobster Singkawang	Jalan Yohana Godang 3
+0.89518	108.97893	33	Restaurant	Bakso Pak Kumis	Jln.yohana Godang
+0.89519	108.97884	17	Cafe	Time coffe	Jl. Yohana Godang
+0.89524	108.97368	15	School	AKPER Singkawang	Jalan Dr Sutomo 46
+0.89528	108.97276	1	Hospital	RSUD dr. Abdul Aziz Singkawang	Jalan Dr Soetomo 28
+0.89534	108.97278	1	Hospital	Dr. Abdul Aziz Hospital	Pasiran, Jl. Dr. Sutomo No.28, RT.34/RW.14
+0.89535	108.97724	6	Cafe	Warung Indihome	Jl. P. Diponegoro
+0.89543	108.98070	38	Car and motorbike	Bengkel Mobil Putra Motor	Jalan Yohana Godang
+0.89544	108.97269	7	Travel	BENUA Mobile	Jalan Dr Sutomo 28
+0.89546	108.96597	66	Other places	My Home	Jalan Tani 118
+0.89546	108.97759	4	Cafe	Coffee Jaguar	Jalan P.Diponegoro
+0.89549	108.98248	6	Government office	Kelurahan Pasiran Singkawang Barat	Singkawang
+0.89550	108.98126	9	Cafe	Pluto Cafe	Jalan Pelita
+0.89550	108.98148	20	Hotel	Penginapan Cahaya	Jl. Yohana Godang No.3A
+0.89558	108.98282	19	Government office	Bappeda Singkawang	Jl. Pelita
+0.89560	108.97234	40	Hospital	Instalasi Bedah Central	Singkawang
+0.89565	108.97976	10	Sport	Gor Bantilan	Jl. Yohana Godang
+0.89567	108.98243	33	Beauty and barber	Jun Touch Studio	Jl. Pelita Gang Era Baru No.67
+0.89568	108.98161	46	Restaurant	Shin Katsu	Jl. Yohana Godang No.54B
+0.89571	108.96585	27	Other places	Three Koi Cafe and Bar	Jl. Tani
+0.89571	108.98525	39	Car and motorbike	Wahana Service	Jalan G.M. Situt No.43
+0.89577	108.97799	7	Cafe	Khonen Coffee	Jl. P. Diponegoro No.9
+0.89578	108.98005	39	Other places	Taman Gayung Bersambut Singkawang	Jl Firdaus, Pasiran Singkawang Barat
+0.89579	108.96519	29	Car and motorbike	PD Prima Jaya Motor	Gg. Padi
+0.89586	108.98074	16	Government office	Kantor Camat Singkawang Barat	Bar. Pasiran Singkawang Bar
+0.89588	108.98681	40	Restaurant	RC Kedai Nikmad	Jl. Kridasana
+0.89592	108.98085	53	Other places	Kantor KECAMATAN SINGKAWANG BARAT	Jalan Ismail Tahir
+0.89597	108.97389	43	Government office	Badan Kesbangpol Kota Singkawang	Singkawang
+0.89597	108.97802	57	Other places	Jamsostek	Jl. P. Diponegoro No. 9 Y
+0.89598	108.97847	52	Other places	Orycafe	Jalan P Diponegoro 9
+0.89604	108.97825	35	Other places	Gallery Kost	Jl. P. Diponegoro No.9 B
+0.89614	108.98467	30	Park	Taman Parkir Kridasana	Jalan Pelita Pasiran Singkawang Bar
+0.89618	108.98267	1	Church	Mer-c Community Church Singkawang	Jalan Yohana Godang 65
+0.89619	108.98259	3	Church	GBI Singkawang	Jl. Yohana Godang No.65, Kel. Pasiran Kec. Singkawang Barat
+0.89621	108.98048	39	Sport	Lapangan Futsal Dangau	Jalan Sei Garam
+0.89624	108.98421	47	Other places	Stadion Kridasana	Pasiran West Singkawang
+0.89625	108.97850	8	Restaurant	Bakso Bolak Balik	Jalan Diponegoro, Pasiran, Singkawang Barat
+0.89632	108.96660	7	Hotel	Global Kost 2	Jl. Tani
+0.89636	108.97030	71	Other places	Dedy Reflexology	samping swiss belin & grand mall, jalan alianyang, ruko kodi
+0.89639	108.97850	37	Other places	BPJS Ketenagakerjaan Cabang Diponegoro	Jalan Diponegoro 9
+0.89642	108.98066	14	Restaurant	Mey Kitchen	jalan gang senujuh
+0.89646	108.96649	6	Shop	Vita Jaya	Depan Global Kost, Jl. Tani No.118
+0.89647	108.97012	17	Restaurant	Pondok vege 9988	Jl. Alianyang No.53
+0.89650	108.97412	4	Government office	Dinas Kependudukan Dan Pencatatan Sipil Kota Singkawang	Singkawang
+0.89650	108.98169	66	Other places	HC Aquatica	Singkawang
+0.89656	108.97872	28	Car and motorbike	Podium Auto Detailing	Jl. P. Diponegoro No.17
+0.89663	108.97842	39	Restaurant	Ory Food & Drink	jl p diponegoro
+0.89666	108.98300	70	Other places	2M Studio Photo and Bridal	Jl. Yohana Godang No.47A
+0.89667	108.97019	13	Restaurant	Kedai Rindu Rasa	Jl. Alianyang
+0.89674	108.97883	18	Shop	Borneo Wood Furniture	Singkawang
+0.89674	108.97883	47	Other places	Pt.Rajawali Bintang Timur	79123, Singkawang, Indonesia
+0.89674	108.97883	50	Car and motorbike	Multi Motor	Jalan Yohana Godang 14
+0.89674	108.97883	7	Shop	Parombi Fishing Store	Jl. Terminal Induk komplek pasar semi modern singkawang
+0.89674	108.98277	22	Church	Gereja PIBI Gosyen	Jalan Yohana Godang, Singkawang
+0.89680	108.97074	10	Cafe	Bungkus Kopi	Jl. Alianyang No.48
+0.89681	108.98380	7	Car and motorbike	Erwin Mitsubishi Singkawang	Jalan Yohana Godang 3
+0.89681	108.98531	39	Restaurant	Tasty Land	Singkawang
+0.89682	108.98617	11	Government office	Kantor DISHUB	Singkawang
+0.89683	108.98494	53	Beauty and barber	Glamour Beauty Bar by Joe	Glamour Beauty Bar, Jl.Sakkok belakang Klinik Aqilla
+0.89685	108.97065	28	Other places	Teh Poci Alianyang	Jl. Alianyang No.48
+0.89686	108.97429	21	Government office	KPU Kota Singkawang	Jl. Dr. Sutomo
+0.89687	108.97073	5	Cafe	Kopi Dari Hati	Jl. Alianyang No.48
+0.89687	108.98138	39	Restaurant	Kantin Fariz	Singkawang
+0.89697	108.97081	68	Travel	MedAccess Travel Indonesia	Jl. Alianyang No.47
+0.89698	108.98601	5	Government office	Rumah Dinas Walikota Singkawang	Jl. Kridasana
+0.89701	108.98560	4	Cafe	Hollybar	Jl. Pelita No.41
+0.89706	108.97993	53	Other places	Wifi IndiHome Area Singkawang	Jalan Pangeran Antasari 42
+0.89708	108.97066	30	Shop	Zelika Shops	Pasiran West Singkawang
+0.89715	108.98038	3	Government office	Dinas Penanaman Modal dan Tenaga Kerja	Jl. Gunung Kerinci Nomor 11 Pasiran Singkawang Barat, Kota S
+0.89720	108.98538	14	Government office	Komplek Rumah Dinas Pengayoman	Jln Gusti Sulung Lalanang
+0.89721	108.97501	36	Restaurant	pondok RAS Q-TA	Jl. Dr. Sutomo
+0.89728	108.97482	29	Restaurant	Gubuk Anget	Jalan Dr Sutomo 10
+0.89728	108.97942	19	Cafe	Cafe Pangeran	Jalan Diponegoro
+0.89728	108.97992	21	Restaurant	Bubur Gunting Asun	Jalan Pangeran Antasari 42
+0.89729	108.98331	46	Shop	Kiospon Wisma Tanjung	Jalan Yohana Godang Singkawang,Pasiran,Pasiran
+0.89736	108.98148	68	Other places	PD AS	Jl. Gn. Senujuh No.33
+0.89738	108.97902	24	Cafe	Betuah coffé	Jl. P. Diponegoro
+0.89740	108.97076	2	Restaurant	J.Co	Grand Mall, Jl. Tani No.83
+0.89742	108.96945	32	Cafe	D'Cendol	Jl. Kesatriaan No.18
+0.89750	108.98619	64	Other places	Dewan Pimpinan Cabang Partai Demokrat Kota Singkawang	Jl. Kridasana
+0.89752	108.98383	0	Car and motorbike	Mitsubishi Gemilang Berlian Indah	Jl. Yohana Godang No.3
+0.89753	108.97102	20	Cafe	amingcoffee_singkawang	jalan alianyang komplek singkawang grand mall lt 1
+0.89759	108.98630	30	School	SMK 3 Singkawang Jurusan Upw	Jalan Kridasana 75
+0.89759	108.98630	51	Car and motorbike	Ajm ( Afen Jaya Motor )	Jalan Kridasana 39
+0.89762	108.98631	4	Cafe	Coffee Shop Biru	Jl. Kridasana
+0.89763	108.97127	6	School	SMP Negeri 5 Singkawang	Jl. Alianyang No.1A
+0.89763	108.98008	25	Mosque	Masjid Baitul Huda	Kuala, West Singkawang
+0.89766	108.98087	15	Mosque	Masjid Al-Hikmah	Jl. Gn. Kerinci
+0.89766	108.98087	26	Shop	Central Computer	Jalan Yohana Godang, Pasiran, Singkawang Bar
+0.89766	108.98468	1	Restaurant	Pondok Lobster	Jl. Yohana Godang
+0.89766	108.98615	11	Restaurant	Ayam Geprek Kridasana	Singkawang
+0.89766	108.98625	14	Restaurant	Warkop suikhui	Jalan Kridasana 75
+0.89767	108.97715	67	Other places	Manggala Putra Sparepart	Jalan Gunung Raya 26
+0.89770	108.97612	14	School	Lembaga Kursus Pelatihan Bahasa Mandarin Norma Hidup Cinta Sejahtera	jalan bukit barisan
+0.89771	108.97762	48	Travel	Kawan Travel	jl merdeka no 6a (depan masjid raya)
+0.89771	108.98598	67	Other places	Perfect World One	jalan pelita
+0.89772	108.98038	22	Shop	Borneo Picture - Jasa Studio Foto & Video - Wedding Singkawang	Jalan Firdaus 2
+0.89772	108.98038	42	Other places	Golden Land Property	Jalan Padang pasir, kaliasin, saliung
+0.89775	108.97040	23	Restaurant	Breadtalk	Grand Mall, Jl. Alianyang No.133 Lantai 3
+0.89776	108.97063	13	Restaurant	J.Co Singkawang Grand Mall	Jalan Tani 83
+0.89778	108.97906	29	Cafe	Kong Cs	Pisang Street, West Singkawang, Singkawang City
+0.89779	108.97053	2	Restaurant	Hypermart Indonesia	Singkawang Grand Mall
+0.89779	108.98411	41	Shop	Agen Tangki Penguin PT Borneo Kawan Kita	Jl. Yohana Godang No.7
+0.89781	108.97035	2	Hotel	Barelo	Swiss-Belinn Singkawang 3rd Floor
+0.89788	108.97015	4	Shop	Matahari Department Store	Grand Mall, Jl. Alianyang
+0.89788	108.97791	51	Other places	Rumah Dex Di Lage	Jalan Nusa Baru, Kelurahan Tengah, Kecamatan Singkawang Bara
+0.89789	108.96874	25	Restaurant	Reborn For Good	Jalan Alianyang, Pasiran, Singkawang Barat
+0.89792	108.97005	23	Restaurant	Crepe Signature	Singkawang Grand Mall, GF
+0.89797	108.96915	14	Shop	ALPHAROMEO SINKA	Jl. Kesatriaan No. 18
+0.89797	108.97061	2	Restaurant	KFC	Jl. Alianyang, RT.39/RW.15
+0.89800	108.98419	3	Car and motorbike	Astina Mobil	Jl. Yohana Godang No.10
+0.89801	108.97010	16	Restaurant	Crunch N' Crunch	GRAND MALL, Jl. Tani
+0.89801	108.97012	14	Cafe	Cha Time Singkawang Grand Mall	Singkawang Grand Mall
+0.89804	108.98253	4	Cafe	Michafei Singkawang	Jl. Gusti Sulung Lelanang
+0.89806	108.97015	4	Restaurant	D'Penyetz	Singkawang Grand Mall, GF
+0.89806	108.97607	14	Cafe	Spot Cafe And Eatery	Jl. Dr. Sutomo
+0.89808	108.97012	17	Restaurant	Ayam Bejo Singkawang Grand Mall	Jl.alianyang
+0.89813	108.98508	28	Restaurant	Samudra	Singkawang
+0.89815	108.98446	23	Car and motorbike	Multi Motor	Jl. Yohana Godang No.14
+0.89816	108.98595	26	Government office	Pemakaman Muslim Tariqqul Jannah	Jl. Kridasana
+0.89817	108.97907	46	Car and motorbike	H2 Auto Car Service Singkawang	JLN. PADANG PASIR NO. 17
+0.89818	108.98219	53	Other places	Klinik Polres Singkawang	Jl. Gusti Sulung Lelanang
+0.89821	108.96761	26	Hotel	Chandra Kost	Jl. Tani Gg Kemuning No.depan
+0.89822	108.98624	38	School	SDS 03 Torsina	Jalan Stasiun 45-46
+0.89824	108.96767	1	Cafe	Omni Cafe Indonesia	Jl. Tani
+0.89824	108.98175	31	Restaurant	Dapur Desa	Pasiran West Singkawang
+0.89824	108.98225	35	Other places	Taman Bacaan Kemala	Jl. Gusti Sulung Lelanang No.23
+0.89827	108.98077	51	Other places	ONE Bridal-Photo-Video	Yohana Godang No 3A
+0.89827	108.98447	54	Car and motorbike	Bengkel Mobil Mentari Motor	Jl. Yohana Godang
+0.89828	108.97926	8	Restaurant	Toko Agus	Jl. Gn.Ceremai No.3
+0.89832	108.96949	3	Restaurant	Solaria	Solaria Singkawang Grand Mall, Jl. Alianyang Lt GF
+0.89834	108.97015	8	Restaurant	Sambal Dabu Dabu	Jalan Alianyang 15
+0.89834	108.98215	5	Cafe	Shareloc Coffee Singkawang	Jl. Gusti Sulung Lelanang No.23
+0.89835	108.96968	39	Other places	Bioskop 21 Grandmal Singkawang	Singkawang
+0.89838	108.96957	18	Cafe	Kopi Tani	Jalan Tani
+0.89838	108.97018	42	Other places	Fun World Grand Mall Singkawang	Singkawang
+0.89839	108.97755	6	Shop	Vein Guitar Store / Gitar Singkawang	Jalan Pangeran Antasari 76
+0.89840	108.96970	1	Shop	Singkawang Grand Mall	Jl. Alianyang
+0.89840	108.96996	0	Hotel	Swiss-Belinn Singkawang	Grand Mall Area, Jl. Alianyang
+0.89844	108.97782	31	Cafe	Pondok Jambu	Jl. Gn. Raya No.26b
+0.89845	108.97501	41	Government office	KUA Singkawang Barat	Jl. Bukit Barisan No.93
+0.89845	108.97967	12	Restaurant	Mr.crispy	Jln Ponogoro Singkawang
+0.89848	108.98215	39	Other places	Kantor Notaris dan PPAT Apri Nurdianto	Jl. Gusti Sulung Lelanang No.22A
+0.89849	108.98030	8	Cafe	Kopi Rumah Kaca Skw	Jl. P. Diponegoro No.23A
+0.89850	108.97507	50	Other places	Balai Nikah KUA Singkawang Barat	Singkawang
+0.89850	108.98077	40	Cafe	limitless Coffe	Jl. P. Diponegoro
+0.89852	108.96947	39	Other places	SGM XXI	Singkawang Grand Mall, 3rd Floor
+0.89853	108.97477	70	Other places	LBH RAKHA	Jl. Bukit Barisan No.23 A
+0.89857	108.96985	2	Restaurant	Hypermart Singkawang	Jl. Alianyang No.133
+0.89859	108.97172	33	Shop	Photo Copy Sinar Surya	Singkawang
+0.89860	108.97378	31	Hospital	Rumah Sakit Kusta Alverno	Jalan Gunung Sari 17
+0.89860	108.97378	4	Restaurant	Meykitchen	Jalan Gunung Raya 26
+0.89864	108.98241	5	Government office	Pajak Singkawang	Jalan Gusti Sulung Lelanang 35
+0.89869	108.96980	4	Shop	Samsung Premium Store Singkawang Grandmall	Jl. Alianyang
+0.89869	108.98239	5	Government office	KPP Pratama Singkawang	Jl. Gusti Sulung Lelanang No.35
+0.89870	108.98197	27	Hotel	Sentosa Kost	Jalan GS Lalanang 42
+0.89870	108.98420	27	Church	GBI Singkawang	Jalan Yohana Godang 44
+0.89872	108.96977	26	Other places	Family Karaoke Masterpiece Signature	Singkawang
+0.89878	108.98507	13	Hotel	Hotel Mitra Tanjung	Jl. Yohana Godang No.21
+0.89879	108.96977	17	Shop	Borneo Wood Furniture	Singkawang
+0.89884	108.97207	7	Restaurant	Warung Nasi Hawati	Jl. Alianyang No.5a
+0.89884	108.98135	53	Other places	Kota Singkawang	Singkawang
+0.89886	108.96951	37	Other places	Xx1 Granmall Singkawang	Lt. 3 Singkawang Grand Mall
+0.89887	108.96927	43	Other places	Gbi Singkawang Grand Mall	Jl.alianyang
+0.89888	108.96945	17	Travel	Pt. Putra Sami Jaya	Jalan Cendrawasih No.3 RT001/RW001, Kel. Melayu, Kec. Singka
+0.89888	108.96945	22	Shop	kopicapjangkar	Jln. Karya No 1 PABRIK KOPI JANGKAR, SUMBER CAHAYA
+0.89888	108.96945	27	School	Summer Bar & Lounge	Jalan Komplek Pasar Baru, Pasiran, Kec. Singkawang Barat, Ko
+0.89888	108.96945	28	Restaurant	Bakmi aloi	Jl. P. Belitung, Pasiran, Kec. Singkawang Bar., Kota Singkaw
+0.89888	108.96945	29	Restaurant	Dapur selera kita	Jl. Padang Pasir, Sedau, Kec. Singkawang Sel., Kota Singkawa
+0.89888	108.96945	35	Other places	alpha Barbershop	Jl. Dr. Sutomo, Pasiran, Kec. Singkawang Bar., Kota Singkawa
+0.89888	108.96945	39	Other places	Grand Harmoni 2	Jl. Demang Akub, Sungai Bulan, Singkawang Utara, Kota Singka
+0.89888	108.96945	53	Other places	BAF Finance Singkawang	Pasiran, Singkawang Bar., Kota Singkawang, Kalimantan Barat
+0.89888	108.96945	64	Other places	Borneo Property	Jl. Suka Maju RT 012/RW 003, Kel. Sedau, Kec. Singkawang Sel
+0.89888	108.98379	39	Other places	Pos Lalu Lintas Polres Singkawang	Jalan Yohana Godang 66
+0.89889	108.98501	65	Other places	Kris Multi Motor Singkawang	Jalan Yohana Godang 14
+0.89889	108.98505	49	Other places	Axioo Dealer Singkawang (Central Computer)	Singkawang
+0.89891	108.98510	9	Cafe	Minum Sini	Jl. Yohana Godang No.21
+0.89893	108.96391	54	Other places	Kedai Meranti Singkawang	Jalan Tani 1
+0.89893	108.96391	62	Other places	Marlindo Oktabuzz	Jalan Tani 1
+0.89894	108.98510	71	Car and motorbike	Isuzu Singkawang Rian	Jalan Yohana Godang 68
+0.89897	108.98084	39	Other places	JoJo Daily Bar	Jalan P. Diponegoro
+0.89901	108.98396	7	Restaurant	Hypermart Indonesia	Singkawang Grand Mall
+0.89903	108.98515	34	Cafe	Warkop JL	Singkawang
+0.89905	108.98586	33	Restaurant	Mie Sua Fuk Siu	Alamat jalan kridasana no.33A Rt/w 053/012, Jl. Kridasana No
+0.89906	108.98132	26	Cafe	Warung Gaul Singkawang	Jl. Gusti Sulung Lelanang No.40 A
+0.89908	108.97213	8	Shop	Koko distro singkawang	Pasiran No 18
+0.89909	108.96986	41	Other places	PT. Matahari Dept Store tbk (Grand Mall Singkawang)	JL. Tani
+0.89910	108.98525	15	Restaurant	Tahu Maju Jaya	Jl. Yohana Godang No.23
+0.89912	108.98136	23	Restaurant	Al's Pizza	Jl. Gunung Merapi Gg. Astala. 60A, Gg. Astala No.60A
+0.89915	108.98028	53	Other places	Green Warkop Hakiki	Jalan Diponegoro
+0.89920	108.98392	58	Beauty and barber	Susi Salon	Gg. Sukses No.64
+0.89925	108.98087	1	Church	Paroki Singkawang	Jalan P Diponegoro 5
+0.89925	108.98088	21	Cafe	Renz Cafe	Jalan P. Diponegoro
+0.89925	108.98088	7	Restaurant	Bakso Bolak Balik	Jalan Diponegoro, Pasiran, Singkawang Barat
+0.89926	108.98524	9	Shop	Galeri Furniture	Jl. Yohana Godang No.89
+0.89926	108.98536	15	Park	Taman Bukit Bogenville Singkawang	Singkawang
+0.89930	108.98116	9	Shop	Pusat Kerajinan dan Oleh-Oleh Kota Singkawang	Jl. Gusti Sulung Lalanang
+0.89931	108.98114	46	Other places	Galeri Dekranasda Kota Singkawang	Jl. Gusti Sulung Lelanang No.Blok A1
+0.89931	108.98132	5	Cafe	Warkop Ponegoro	Jalan P. Diponegoro
+0.89933	108.98552	34	Sport	Sinar Karya	Jalan Yohana Godang No.48, Pasiran, Kecamatan Singkawang Bar
+0.89934	108.96762	1	Hotel	Hotel Paragon	Gg. Cisadane
+0.89935	108.97957	35	Other places	Pocky Pet House	Gg. Ceremai
+0.89935	108.98100	43	Car and motorbike	Aga Astra Motor	Jln. PADANG PASIR - SEDAU,, BUNDARAN 1001 AI, SINGKAWANG BAR
+0.89937	108.98125	23	School	SMP Santo Tarsisius	Singkawang
+0.89940	108.98568	38	Beauty and barber	Lenny Salon	Jl. Kridasana No.30
+0.89942	108.98536	7	Restaurant	Chao Hao Chi	Jl. Yohana Godang Gg. Bunga No.samping
+0.89943	108.98108	53	Other places	BAF Finance Singkawang	Pasiran, Singkawang Bar., Kota Singkawang, Kalimantan Barat
+0.89944	108.98535	14	Shop	Matahari Singkawang	Grand Mall, Jl. Alianyang, Pasiran, Singkawang Bar., Kota Si
+0.89944	108.98535	24	Shop	BAKSO IKAN	Kopitiam Kita Skw, Jalan Alianyang 9A
+0.89944	108.98535	58	Other places	Sandy Jetour Kalbar	Jl alianyang Deretan CV Arli ( Depan SPBU )
+0.89949	108.96946	28	Restaurant	Roti'O	Singkawang
+0.89957	108.97867	3	Restaurant	Warung Makan Lemukutan	Jl. Gn. Raya No.14
+0.89957	108.98083	28	Car and motorbike	Rhya Marketing Suzuki Singkawang	Jl. P. Diponegoro,Pasiran Kec. Singkawang Barat Kota Singkaw
+0.89957	108.98083	7	Restaurant	Red Rooster Mini soccer	jalan Diponegoro, GG Agustus
+0.89957	108.98083	73	Travel	Asafi Tour Umroh Kalimantan Barat	Jl. Diponegoro, Kec, Singkawang Barat
+0.89959	108.98067	34	Other places	Danau Biru Singkawang	jl veteran
+0.89960	108.98127	18	Restaurant	Pondok Lezat Singkawang	Gg. Timur No.31 No. 30
+0.89962	108.96758	4	Cafe	PaperPlane Coffee	Gg. Cisadane
+0.89962	108.98926	15	Hotel	Hotel Metro Inn Singkawang	Singkawang
+0.89967	108.98125	31	Shop	Optik Jingga	Jl. P. Diponegoro No.29
+0.89970	108.98131	5	Cafe	Q Cafe	Jl. P. Diponegoro
+0.89973	108.98140	14	Restaurant	CM Cafe	Jalan Pangeran Diponegoro 37
+0.89976	108.98582	6	Shop	Micro Electronic & Service	Jl. GM Situt No.40
+0.89984	108.98141	5	Hotel	Hotel Khatulistiwa	Jl. P. Diponegoro No.25
+0.89989	108.98058	57	Other places	DPC PKB Kota Singkawang	DPC PKB, Jl. Firdaus
+0.89990	108.97273	72	Beauty and barber	Le Belle Art	Kode pos : 79123, Patokan : Samping Apotik Sinkaka, sedereta
+0.89995	108.98536	14	Cafe	Krisana Tea House	Jalan GM Situt №.58
+0.89995	108.98581	14	Shop	Sinar Sempurna	Jalan Yohana Godang Pasiran Singkawang Bar
+0.89997	108.97266	43	Hotel	Home Suite Home Singkawang	Jl. Alianyang No.28A
+0.89997	108.98609	10	Shop	Hallo Ponsel	Jalan GM Situt 39
+0.90000	108.98299	17	Car and motorbike	SURYA SAKTI MOTOR Singkawang	jln. Ratu Sepudak, Sei. Garam singkawang
+0.90000	108.98299	17	Shop	Singkawang Grand Mall	Singkawang
+0.90000	108.98299	18	Beach	Pantai Karta Singkawang	Singkawang
+0.90000	108.98299	18	Government office	Kelurahan Sijangkung,singkawang selatan	Jalan Sagatani
+0.90000	108.98299	18	School	Adjaran Garoedha - PALEA	Jalan Veteran 68
+0.90000	108.98299	19	Shop	Cap Go Meh Singkawang Store	Jl. Ratu Sepudak (Sei Garam - RM. Takana Juo)
+0.90000	108.98299	21	Health	Milzam Kangen Water Singkawang 082155276656	Jl. Ratu Sepudak No. 14 Ruko 8 Pintu, Kel. Sungai Garam Hili
+0.90000	108.98299	21	Shop	Toko Target Singkawang	JL. JENDERAL SUDIRMAN, DEPAN ALFA MART, KOTA SINGKAWANG
+0.90000	108.98299	23	Hotel	Homestay Singkawang	Singkawang
+0.90000	108.98299	23	Restaurant	Bubur Ikan Tenggiri Singkawang	Jalan Sejahtera, Melayu singkawang city, West Borneo
+0.90000	108.98299	24	Restaurant	Sedap Sari Bakery	Jl. Trisula, gg Palem (bukit batu)
+0.90000	108.98299	25	School	SDN 4 Singkawang	Jl. R.A. KArtini, Gg. Patora, Kel. Sekip Lama
+0.90000	108.98299	28	Cafe	Kopi Tani	Jl.Tani, dekat Grand Mall Singkawang
+0.90000	108.98299	28	Restaurant	Manna Ice Cream House	Jl. Yohana Godang
+0.90000	108.98299	37	Travel	Teluk Surau Wisata Lemukutan	PONDOK STM(Sinca'an Tanjung Mak kandut)
+0.90000	108.98299	38	School	SDS 03 Torsina	Jalan Stasiun 45-46
+0.90000	108.98299	43	Other places	Haje Laundry, Instal N Design SQC	Jalan Tani 1
+0.90000	108.98299	44	Other places	Bukit bougenvil	bugenvil no.jl gfd
+0.90000	108.98299	45	Other places	Kelenteng NACA HANG KIUNG	Kaliasin dalam
+0.90000	108.98299	45	Other places	Stadion Kridasana	Jl.Kridasana
+0.90000	108.98299	46	Other places	Pelangi Laundry Singkawang	JALAN PELANGI NO 304 SAMPING SALON GUNTUR
+0.90000	108.98299	47	Other places	Sungai jage komunitas	Sungai jage city
+0.90000	108.98299	50	Other places	RAYA MOTOR Rental Motor Singkawang	jln alianyang
+0.90000	108.98299	51	Other places	Milagros Singkawang	Jln. Ahmad Yani No.811 Kalimantan Barat
+0.90000	108.98299	56	Travel	Wisata Pulau Lemukutan	pulau lemukutan
+0.90000	108.98299	71	Other places	Baihaqi Estate Official	Jalan Alianyang 99
+0.90000	108.98299	9	Beach	Horison Ultima Pasir Panjang Beach Singkawang	Pasir Panjang

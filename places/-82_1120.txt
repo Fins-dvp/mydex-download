@@ -1,0 +1,841 @@
+-8.10000	112.01700	5	School	SDI Ar-Rohmah Balesono	Dsn.Balekambang,Balesono,Kec.Ngunut,Kab.Tulungagung
+-8.10004	112.00110	33	School	Muhammadiyah	Jalan RA Kartini 35
+-8.10030	112.01441	39	Other places	CV. Jaya Agung	Jl. Raya Blitar No.12
+-8.10038	112.00130	38	Government office	Batik Toko	JL. RA Kartini, No. 3
+-8.10038	112.00510	6	Car and motorbike	Anugrah Motor	Jl. Raya I No.24
+-8.10038	112.08270	2	School	TK ISLAM Srengat	Jalan Masjid 7
+-8.10040	112.08279	45	Other places	Pondok Pesantren Al-Hikmah Langkapan	Jalan Masjid 7
+-8.10065	112.01483	41	Cafe	Warkop Susi	Tulungagung
+-8.10067	112.01475	2	School	SDI Sunan Giri Official	Jalan Brantas II 18
+-8.10067	112.01475	28	Other places	Auditorium PPHM Asrama Sunan Giri Ngunut	Jalan Brantas II 18
+-8.10073	112.00603	14	Sport	Java Gym Ngunut City	Jl. Raya 01 Ngunut
+-8.10091	112.00609	14	Restaurant	Bothok Sambal Cobek Alila	jalan raya ngunut, gang joyokusumo rt 01 rw 02 ngunut tulung
+-8.10106	112.00620	10	School	Pesantren Hidayatul Mubtadiien	Jalan Raya Ngunut
+-8.10117	112.00988	6	Cafe	WAPE (Warung Etan Pema)	Jl. Pribadi
+-8.10118	112.00883	21	Sport	Lapangan Pema	Tulungagung Lingkungan 10
+-8.10123	112.09083	28	Restaurant	salamah	selokajana rt5 rw4
+-8.10123	112.09083	30	Shop	Pangesti Art acoustic guitar custom	selokajang srengat
+-8.10123	112.09083	41	Other places	Pp. Darur Roja	SELOKAJANG
+-8.10126	112.00622	43	Shop	Toko Pelangi Accesories	Jl. Raya Ngunut II No.73
+-8.10160	112.08063	37	Shop	Mebel Jati Sae	Blitar
+-8.10160	112.08063	44	Shop	Tunggal jati	Desa maron
+-8.10160	112.08063	53	Other places	MtsN Langkapan	Blitar
+-8.10162	112.00805	89	ATM	ATM Mandiri Indomaret Ngunut	Jalan Raya Ngunut 98
+-8.10164	112.08409	6	School	SMA Terpadu Darur Roja	Jl. KH. Wahid Hasyim No.01
+-8.10172	112.00761	28	Car and motorbike	Wijaya Motor	Jl. Raya I No.18
+-8.10172	112.00858	39	Restaurant	DEPOT Kuning ES	Jalan Brantas No. 07 Lingkungan 10
+-8.10180	112.00806	62	Other places	Nanik Putra Rinjani	Jalan Raya Ngunut 1
+-8.10181	112.01259	41	School	SMPN 3 Ngunut	Jl. Adil
+-8.10183	112.00616	33	Other places	PPHM Ngunut	Jalan Raya 2 39
+-8.10191	112.09309	62	Other places	Tatah Sungging Adi Purwanto	Unnamed Road
+-8.10194	112.01488	50	Other places	Pasar Sapi Ngunut	Tulungagung
+-8.10200	112.01243	68	Other places	Timbul Jaya Perus	Jalan Ngunut 1
+-8.10204	112.00690	25	Restaurant	Nasi Pecel Tumpang Ngunut Tulungagung	Ngunut Tulungagung
+-8.10207	112.01272	16	School	SDN 2 Ngunut	Jalan Demuk 6
+-8.10210	112.01246	35	Government office	UPTD Pemeliharaan Jalan dan Jembatan Ngunut	Jalan Adil 44 Lingkungan 5
+-8.10218	112.00835	4	Bank	Bank Jatim Ngunut	Jalan Raya 1
+-8.10222	112.08521	35	Hotel	Pondok Pesantren Salafiyah Darur Roja'	JL. KH. Wahid Hasyim No.01
+-8.10227	112.00803	2	Government office	Kantor Kecamatan Ngunut	Jl. Raya I No.9
+-8.10228	112.01449	25	School	TK Kemala Bhayangkari	Jl. Adil No.58
+-8.10231	112.01264	14	Bank	Bank Rakyat Indonesia	Jalan Adil 15
+-8.10231	112.01614	14	Cafe	Xwungu Coffee	Kaliwungu
+-8.10232	112.00854	5	Government office	SAMSAT Ngunut	Jl. Adil No.65
+-8.10235	112.01044	54	Other places	CV. Goeno	Jl. Adil No.44
+-8.10236	112.00858	21	Bank	Bank Jatim KCP Ngunut	Jl. Adil No.1
+-8.10237	112.01263	41	Restaurant	Depot Anugerah	Jalan Adil 24
+-8.10238	112.01638	27	Shop	Toko Samudra	Jalan Raya Blitar Tulungagung
+-8.10239	112.01177	2	Restaurant	Kedai Pak Ipong	Lingkungan 10, Jl. Adil, RT.01/RW.02
+-8.10242	112.01058	5	Shop	Sawunggaling Cell	Jl. Adil No.14
+-8.10242	112.01093	15	Restaurant	Bakso Kita Bolone Dewe	Jl. Adil Lingkungan No.5, RT.01/RW.02
+-8.10248	112.00206	33	Other places	Warkop & Karaoke Melati	Sumberjo Kulon
+-8.10248	112.01199	44	Other places	Stasiun Ngunut	Tulungagung
+-8.10251	112.01881	9	Travel	Magersari kaliwungu ngunut tulungagung Jawa timur	Magersari desa Kaliwungu ngunut Tulungagung Jawa timur
+-8.10253	112.00898	19	Bank	Bank BRI KCP Ngunut	Jl. Raya I No.229
+-8.10254	112.00836	6	Cafe	angkringan tugurante	Jl. Raya I
+-8.10262	112.01913	43	Shop	Arjuna CV	Jalan Selorejo
+-8.10263	112.05933	63	Other places	Sahabat Laundry 6	Jalan Desa Purwokerto, RT.01/RW.6
+-8.10265	112.00916	36	Bank	Bank BRI Tugu Rante	Jl. Adil No.15
+-8.10275	112.00085	40	School	MTs Modern Putra Buana	Jl. Kidangan Barat No.133
+-8.10290	112.00856	7	Restaurant	Lapis Kukus Blitar Mitra Ngunut	Jalan Raya Ngunut
+-8.10296	112.00677	8	Cafe	Warkop Engkel Lingkungan IX	Jl. Pandean No.9
+-8.10303	112.09122	31	Sport	Lapangan Sepak Bola Selokajang	Blitar
+-8.10304	112.00081	62	Other places	MI Mutiara Iman	Tulungagung
+-8.10310	112.00907	25	Cafe	Warkop Kauman	Jln Waluyo
+-8.10314	112.01215	13	Restaurant	Warung Jadah Bakar Legendaris	Jalan Stasiun
+-8.10316	112.01101	19	Cafe	Warkop Mbah Mi	Tulungagung
+-8.10316	112.04398	34	Other places	Super Cabe Srengat	Dsn Bedali Ds Kec Kab
+-8.10317	112.00862	26	Bank	BNI NGUNUT	Jl. Raya I
+-8.10319	112.05855	41	Shop	fajarplaystation	Blitar
+-8.10323	112.01357	7	Restaurant	Warung Bebek Begadang	Jl. Pahlawan No.179
+-8.10334	112.00694	8	School	SD N 3 Ngunut	Jalan Stasiun 10
+-8.10334	112.01365	26	Pharmacy	Apotek Siska Farma	Jl. Pahlawan No.228
+-8.10336	112.01109	11	Minimarket	Afa Ada Swalayan	Jalan Raya Ngunut 9
+-8.10340	112.00702	21	Restaurant	Rachacha Thai Tea Ngunut	Jalan Raya I 10
+-8.10346	112.00619	39	Other places	Klinik Mata Malang	Jl dr cipto no 3
+-8.10347	112.01359	37	Restaurant	Warung Tumbrong	Jalan Adil Ngunut Tulungagung
+-8.10348	112.00839	45	Restaurant	Angkringan Duniawi	Karangsono, Ngunut, Kec. Ngunut, Kabupaten Tulungagung, Jawa
+-8.10349	112.01376	33	Shop	Toko Wetan	Jl. Pahlawan
+-8.10350	112.01830	26	Restaurant	Warung Pecel Tumpang Mbak Tut	Ngunut
+-8.10354	112.00996	53	Other places	SDN 2 Ketanon	Tulungagung
+-8.10355	112.00986	68	Other places	Joyo ponsel	Jalan Raya 2 64
+-8.10357	112.00861	25	Bank	BRI KCP Ngunut	Jl. Raya Ngunut II No.78
+-8.10358	112.00869	4	Shop	Dancell Ngunut	Jl. Raya Ngunut II No.78
+-8.10359	112.01218	25	Hotel	Hotel Srikandi	Jl. St. No.7
+-8.10362	112.05305	42	Shop	Rumah Gamis BLT	Blitar
+-8.10366	112.00974	48	Other places	Depot & Catering Cobain	National Rte 3 No.94
+-8.10370	112.00859	11	Hospital	RSU Satiti Prima Husada	Jln. Raya Balesono
+-8.10370	112.00859	19	Cafe	Wedank ASEM	WEDANK ASEM Jl. Raya Pulosari, Karang Tengah, Ngunut, Kec. N
+-8.10371	112.01214	67	Travel	Widya	Jl. Raya Blitar No.15 A
+-8.10372	112.00609	4	Cafe	Mareno Cafe	Jl. Pandean No.8
+-8.10373	112.00846	14	Car and motorbike	Planet Ban Jalan Raya Ngunut	Jl. Raya Ngunut No 00 Rt 01 Rw 01,Kecamatan Ngunut
+-8.10375	112.01031	17	Church	Gereja Katolik Yesus Gembala Yang Baik, Ngunut	Jl. Adil, Ngunut
+-8.10376	112.01374	16	Health	Klinik Era Medika	Jl. Pahlawan No.05
+-8.10380	112.00842	5	Bank	BCA KCP Ngunut	Jl. Raya Ngunut I No.100
+-8.10381	112.09366	46	Other places	Sanggar Wijaya Kusuma	Blitar
+-8.10382	112.01464	32	Other places	Kantor Pos Rejotangan	Jalan Raya Blitar 10
+-8.10384	112.00980	37	Restaurant	Camilan Cap Burung Walet	Jl. Pribadi No.20
+-8.10387	112.01128	12	Mosque	Masjid Besar Al-Falah	Jalan Raya Ngunut
+-8.10387	112.01247	28	Church	Gereja Yesus Penolong	Jalan Raya Ngunut Lingkungan 3
+-8.10390	112.00979	33	Mosque	Masjid Baitul Falah	JL. Raya Ngunut, Ngunut
+-8.10393	112.05665	36	School	TK Dharma Wanita	Blitar
+-8.10395	112.01208	20	Restaurant	Tahu Campur Stasiun	Jl. St
+-8.10395	112.03359	29	Other places	Eva Jaya Print	Dusun umbut sewu, Desa Kaliwungu RT 02 RW.03
+-8.10397	112.00851	67	Other places	wahyu	ngunut
+-8.10400	112.09396	28	Restaurant	salamah	selokajana rt5 rw4
+-8.10401	112.00862	13	Shop	Mutif Ngunut Tulungagung	Demuk
+-8.10401	112.00862	14	Hotel	Toko Pancing Kusnan	Ngunut
+-8.10401	112.00862	25	Cafe	OmaLondo Caffe	Ngunut Kel., Ngunut, Tulungagung, Indonesia
+-8.10401	112.00862	27	Shop	Plafon pvc ngunut tulungagung	Ngunut Kel., Ngunut, Tulungagung, Indonesia
+-8.10401	112.00862	28	Shop	Lazarus Bird Shop	ngunut
+-8.10401	112.00862	29	Restaurant	Frozen food ngunut	Ds. Gilang Kec. ngunut Kab. Tulungagung
+-8.10401	112.00862	37	Other places	camp guppy ngunut	Rt02 Rw03 beji ngunut
+-8.10401	112.00862	44	Other places	0852 4451 4241, Setrika Uap Tulungagung	Jalan Agung 9
+-8.10401	112.00862	53	Other places	LOTUS JAYA	TULUNGAGUNG
+-8.10401	112.00862	9	Mosque	Masjid Baiturrahim Gilang	Jln. Luntas Ds Gilang Kec.Ngunut
+-8.10402	112.01088	68	Other places	Samudera Keramik Toko	Jalan Raya II/22
+-8.10406	112.00842	31	Cafe	Warkop 420	Jl. Raya I No.19, RT.01/RW.01
+-8.10406	112.01077	6	Bank	Bank Mandiri	Jalan Raya II 26
+-8.10408	112.00538	24	Restaurant	Bakar batu	Jalan Pandean 78 samping selip kopi gales , desa Ngunut kabu
+-8.10411	112.00964	68	Other places	Indonesia Housewares	Jalan Ngunut LK II
+-8.10413	112.00523	57	Car and motorbike	Cuci Motor & Warkop Kicrut	Jalan Pandean 8
+-8.10417	112.00370	62	Beauty and barber	Salon Oliv	Jl. Pandean Lingkungan No.6, RT.01/RW.02
+-8.10417	112.00934	13	Shop	AP Home Ngunut	Jalan Raya 2 66
+-8.10418	112.01266	25	Restaurant	Geprek Protiga Ngunut	Tulungagung
+-8.10419	112.00724	32	Shop	Partner Laptop	Jln.Pandean No.20, Lingkungan No.8, RT.3/RW.1
+-8.10419	112.01304	1	Restaurant	Pasar Ngunut	Jalan Raya Blitar-Tulungagung
+-8.10421	112.00817	52	Beauty and barber	Retro Barbershop	Tulungagung
+-8.10422	112.00842	10	Cafe	warkop NN	Jalan Raya Ngunut 10
+-8.10422	112.00842	40	Restaurant	Warung sate madura bu awiyah	Tulungagung
+-8.10422	112.01011	41	Shop	Toko Manfa'at	Jl. Raya Ngunut II No.52
+-8.10425	112.00723	60	Other places	GTECH Komputer Servis	Jl. Pandean Lingkungan 8 No.20, RT.3/RW.1
+-8.10425	112.00819	34	Beauty and barber	Citra Ayu Salon	Jl. Pandean No.8
+-8.10425	112.00832	38	Restaurant	Warung Ijo	Jalan Tulungagung- Blitar
+-8.10425	112.00935	37	Cafe	NuCobain Cafe	Jl. Raya Ngunut II No.41
+-8.10426	112.00819	43	Shop	Sukardi UD	Jl. Pandean No.8
+-8.10426	112.01170	11	Shop	Toko Tiga Enam	Jl. Raya Ngunut II No.14
+-8.10427	112.01240	67	Other places	DapurKu	Jalan Raya Ngunut 4a
+-8.10429	112.00647	49	Other places	Polsek Ngunut	Tulungagung
+-8.10429	112.01089	8	Shop	Toko Berkat Fashion	Jl. Raya Ngunut II No.34
+-8.10432	112.00833	35	Restaurant	Koperasi Unit Desa Sumber Makmur	Jl. Raya Panjerejo - Rejotangan
+-8.10434	112.00749	9	Shop	Kembang Mas Accessories	Jl. Pandean, RT.02/RW.01
+-8.10435	112.00634	7	Sport	Otes Sport	Tulungagung
+-8.10435	112.01081	19	Sport	Java Gym	Jalan Raya Ngunut II Lingkungan 9
+-8.10436	112.00904	35	Shop	Agung Meubel	Jl. Raya Ngunut II No.71
+-8.10436	112.01227	41	Shop	Toko Prasodjo TM Ngunut	National Rte 3
+-8.10437	112.00805	33	School	SMA Negeri 1 Rejotangan	Jalan Raya Buntaran Rejotangan, Ngunut, Ngunut
+-8.10437	112.01370	28	Shop	Ria Boutique	Jl. Raya Blitar No.1
+-8.10437	112.01430	8	Car and motorbike	Terminal Motor	Jl. Raya Blitar No.135
+-8.10438	112.00258	8	Minimarket	TK. Bu Tyas	"Jl. Pandean, RT.1/RW.4"
+-8.10438	112.00833	11	School	SD Negeri 04	Jl. Recobarong
+-8.10438	112.00924	-9	Indomaret	Indomaret , Ngunut , Tulungagung	Jalan Raya Ngunut
+-8.10438	112.01330	33	Shop	Toko Emas Murni 22 Nain Ngunut	Jl. Pahlawan No.6
+-8.10440	112.01013	15	Pharmacy	Apotek Jago Pusat Waras	Jl. Raya Ngunut II No.59a
+-8.10440	112.01279	19	Shop	Martabak Thamrin	Jl. Raya Blitar No.5, Lingkungan 5, Ngunut, Kec. Ngunut
+-8.10441	112.01054	32	Shop	TB Bina Ilmu	Jl. Raya Ngunut II No.36A
+-8.10441	112.01160	9	Shop	Toko Samudra	Jl. Raya Ngunut II No.23
+-8.10442	112.01089	22	Restaurant	Toko Kue Wijaya	Jl. Raya Ngunut II No.36, RT.01 RW01/RW.Lingkungan 5
+-8.10442	112.01445	8	Sport	Toko Hobi	Jl. Raya Blitar No.133
+-8.10442	112.01537	3	Hotel	OYO 3329 Hotel Mulya Jaya	Jl. Raya Blitar No.29
+-8.10443	112.00752	33	Cafe	Kedai Kopi Lupa Lelah	Jl. Pandean No.17
+-8.10443	112.00971	5	Shop	Sarjana Ngunut	Jl. Raya No.36, Gg Langgar Waqof Abdussyukur
+-8.10444	112.00972	45	Restaurant	Quick Chicken Ngunut Very Good	Jl. Raya II, Ngunut
+-8.10446	112.01064	54	Car and motorbike	Wijaya Motor	Jalan Raya I 10
+-8.10446	112.01284	44	Shop	Murni 22 Nain	Jalan Raya Pasar Atom 9-10, Ngunut, Lingkungan 5
+-8.10446	112.01579	8	Restaurant	Warung mbak Ira	Jl. Raya Blitar No.29
+-8.10447	112.02361	14	Shop	Rabbani Reshare Blitar	Jalan Ir Soekarno 104
+-8.10448	112.01064	35	Shop	Bimatoys Ngunut	Jalan Raya 2 28
+-8.10448	112.01170	36	Restaurant	Soto Ayam Lamongan Cak Tohar	Tulungagung
+-8.10448	112.01196	32	Shop	Pasti Jaya	Jl. Raya Ngunut II No.9
+-8.10448	112.01507	6	Shop	Toko Media Elektronik	Jl. Raya Blitar No.26
+-8.10448	112.01514	17	Shop	VaporTA	Jl. Raya Blitar No.25
+-8.10449	112.02555	47	Hotel	Sekar Gading Asrama Putri	Jalan Kaliwungu, RT. 002/ RW. 03
+-8.10450	112.00819	64	Other places	SMA Veteran	Jalan Raya Rejotangan 31
+-8.10450	112.00841	44	School	TK Kartini	JL. Sambirobyong
+-8.10452	112.01469	53	Other places	Gunung Gamping	Jalan Raya Blitar-Rejotangan
+-8.10453	112.01454	51	Car and motorbike	Bengkel TVS Motor	Jl. Raya Blitar No.24
+-8.10453	112.01454	58	Car and motorbike	Rajawali Motor	Jl. Raya Blitar No.24
+-8.10453	112.03562	9	Cafe	Angkringan Bamboo	Unnamed Road
+-8.10454	112.01260	29	Cafe	Warkop Bangjo Ngunut	Ngunut
+-8.10454	112.01629	35	Restaurant	Sego Tahu Mak Gingsul	Jalan Raya Blitar
+-8.10456	112.01071	34	Car and motorbike	Aries Motor	Jalan Raya Ngunut No.45
+-8.10457	112.01408	31	Restaurant	WARUNG ECO	Tulungagung
+-8.10458	112.01299	26	Restaurant	Bebek & Ayam Goreng Lamongan	Jl. Tulungagung Blitar (Depan Apollo Ngunut, Pojokan Pasar A
+-8.10458	112.02463	4	Church	GPdI Jemaat Ngunut	Jl. Blitar Komplek EX.PG Kunir No.1
+-8.10459	112.01441	4	Shop	Sawunggaling Cell	Jl. Raya Blitar No.12
+-8.10461	112.01588	31	Other places	Koi Kopi	Jalan Blitar Ngunut
+-8.10462	112.02367	33	Car and motorbike	Putra Rinjani II PT	Jalan Raya Blitar 1
+-8.10464	112.01117	63	Beauty and barber	Kartika salon	Jalan teuku umar
+-8.10465	112.01883	24	Cafe	Warkop Sardot	Magersari.kaliwungu.ngunut
+-8.10465	112.01883	48	Beauty and barber	Nova Salon	Kaliwungu Ngunut
+-8.10466	112.01922	39	Car and motorbike	Kingkong Carwash	jalan blitar no 99
+-8.10470	112.01760	9	Travel	Magersari kaliwungu ngunut tulungagung Jawa timur	Magersari desa Kaliwungu ngunut Tulungagung Jawa timur
+-8.10473	112.02944	60	Other places	PT. Eraha Dulur Sentosa	Dusun Umbut Sewu RT.001/003
+-8.10474	112.01747	7	Pharmacy	Apotek Duta Baru (Tidak buka toko online)	Jl. Raya Blitar - Tulungagung No.44
+-8.10481	112.01891	33	Beauty and barber	Adelia Hair and Beauty Salon	Tulungagung
+-8.10483	112.01842	9	Shop	Jamu Jago	National Rte 3
+-8.10483	112.01912	1	Church	Gereja Kristen Injili Nusantara Agape	Jl. Raya Blitar No.10
+-8.10484	112.02514	20	Shop	Springbed Tulungagung	Jalan Raya Blitar 21
+-8.10485	112.05679	16	Hotel	Purwokerto, Srengat, Blitar	
+-8.10486	112.02835	61	Other places	Madrasah Tsanawiyah Negeri Aryo Jeding	Jalan Raya Blitar 34
+-8.10488	112.01953	3	Restaurant	Pasar Ngunut	Jalan Raya Blitar-Tulungagung
+-8.10489	112.02090	10	Car and motorbike	Mas Ardi Putra Rinjani	Jalan Raya Blitar 1B
+-8.10489	112.02090	59	Car and motorbike	Putri Sabilla Rinjani	Jalan Raya Blitar 1B
+-8.10489	112.02091	43	Car and motorbike	Honda Putra Rinjani Ngunut	Jl. Raya Blitar No.1B
+-8.10490	112.02341	59	Other places	Shanghai Sulingmas PT	Jalan Raya Blitar, Ngunut
+-8.10490	112.02692	16	Shop	Ardi Rinjani Tulungagung	Jalan Raya Blitar 56
+-8.10491	112.02280	26	Restaurant	Soto Ayam Doplangan	Tulungagung
+-8.10492	112.02127	34	Restaurant	Warkop Joy	Jl. Raya Blitar No.58
+-8.10493	112.02502	15	Car and motorbike	Sales Putra Rinjani Motor	Jalan Raya Blitar 1B
+-8.10493	112.02502	40	Other places	Ukaa	Tulungagung
+-8.10493	112.02502	64	Other places	Motor Honda	Jalan Raya Blitar 1B
+-8.10496	112.02083	30	Other places	Putra Rinjani Motor	66292, Tulungagung, Indonesia
+-8.10499	112.00846	17	Shop	Prapatan Ngunut	Tulungagung
+-8.10500	112.02926	39	Other places	GPdI-Ngunut	Kompleks Eks. PG Kunir
+-8.10502	112.02615	15	School	SDN 1 Kaliwungu	Jalan Raya Blitar 56
+-8.10503	112.01276	4	Restaurant	Pujasera Niagara	Jl. Demuk No.7
+-8.10503	112.02641	10	Cafe	Warkop MEGA	Jl. Raya Blitar No.59
+-8.10505	112.02788	-18	Alfamart	Alfamart	Jl. Raya Ngunut ( Harmony Ngunut Sari Regency
+-8.10508	112.02264	27	Restaurant	Warung Pecel Tumpang Mbak Tut	Ngunut
+-8.10509	112.01279	15	Restaurant	Depot Soto Daging pak masrap	Jl. Demuk
+-8.10510	112.00846	7	Shop	Srirama Parfum	Jl. Reco Barong, RT.01/RW.01
+-8.10510	112.02435	18	Shop	Surya Jangkrik	Tulungagung
+-8.10510	112.02435	21	Cafe	Crew Warung Kopi Langkir Pacitan ngunut	jln raya blitar
+-8.10514	112.00922	48	Other places	GUE Networking	Jalan Raya Demuk 27
+-8.10515	112.02677	59	Car and motorbike	Timbul Jaya. CV	Jl. Raya Blitar No.5
+-8.10517	112.02906	16	Shop	Gilang Optical	Jln Luntas No 49 Ds Gilang Rt/Rw 01/09 kec Ngunut
+-8.10517	112.02906	42	Shop	Suoercook Honeycomb	Desa Gilang Ngunut
+-8.10520	112.02585	2	Cafe	Warkop Langkir	Jl. Raya Blitar No.56
+-8.10520	112.02632	33	Car and motorbike	Sinar Abadi Ban	Jl. Raya Blitar
+-8.10521	112.01262	31	Restaurant	Warung Sarinten	Jalan Demuk
+-8.10529	112.00317	25	Cafe	Warkop Surya	Tulungagung
+-8.10529	112.00846	9	Shop	Neo Phone	Jl. Reco Barong No.9 1
+-8.10531	112.00909	45	Shop	Tumiran UD	Jalan Pandean Ngunut 12
+-8.10533	112.07329	54	Other places	Kuntadewa Air Rifle	Jl. Merdeka Barat
+-8.10539	112.01868	51	Other places	Motorin Studio Photography	Tulungagung
+-8.10541	112.01292	2	Cafe	Bale Begja	Jl. Demuk No.9
+-8.10550	112.01265	43	Hotel	Royal Guest House	Jalan Demuk 3a
+-8.10552	112.03267	33	Car and motorbike	Yudi Motor Bengkel	Jalan Blitar 127
+-8.10553	112.08779	31	Shop	Alden Frozen Dan Toserba	RT.1/RW.5
+-8.10566	112.00854	47	Other places	Putra Rinjani Ngunut	Jalan Raya 2
+-8.10572	112.00862	54	Car and motorbike	Bengkel Regent	Jalan Reco Barong, LK. 4/No. 2, Ngunut, Lingkungan 9
+-8.10574	112.00782	28	Shop	Topi Indian dan Dreamcatcher	Jalan Raya Ngunut 7
+-8.10578	112.00764	29	Church	GKJW Jemaat Ngunut	Tulungagung
+-8.10582	112.00810	30	Restaurant	Warung Lumintu	Jl. Reco Barong
+-8.10588	112.00740	26	Shop	Rajawali Hanger	Jl. Reco Barong No.21
+-8.10590	112.00804	31	Other places	Bumdesa Ngudi Sejahtera	Tulungagung
+-8.10596	112.00793	32	Other places	SDN 4 Ngunut	Jl. Reco Barong No.27
+-8.10596	112.01080	15	Cafe	Sor Tower	Tulungagung
+-8.10598	112.00832	4	Government office	Kantor Desa Ngunut	Jl. Reco Barong No.1
+-8.10600	112.08931	69	Other places	Cabe Merah Farm	desa selokajang 004/004
+-8.10603	112.09335	32	Shop	Veny Kumala	Blitar
+-8.10605	112.06477	17	Sport	VMG virgo master gun official	desa.purwokerto kec.srengat\nkab.blitar
+-8.10605	112.06479	25	Sport	Bratasena x	Mawar
+-8.10605	112.06479	49	Car and motorbike	Radja Tigan group	Tumpuk Purwokerto
+-8.10607	112.00856	7	Restaurant	Sate Ayam Madura Pagi Dan Sore	Unnamed Road
+-8.10608	112.01273	8	Sport	Toko Sepeda Sumber Rejeki	Jl. Demuk No.5
+-8.10609	112.00599	49	Mosque	Masjid Ngunut	Jl. Stasiun Ngunut
+-8.10612	112.01574	19	Restaurant	Sate Gule Kambing Pasar Ngunut	Jl. Pahlawan (Pasar Atom)
+-8.10619	112.00837	26	Minimarket	Raja Pompa Air Modifikasi	ds,pandansar ngunut tulungagung jawa timur
+-8.10619	112.00837	38	School	Smpn 1 Ngunut	Jl. Recobarong, Ngunut
+-8.10619	112.00837	4	Car and motorbike	Warehouse RIZKI MOBIL	PULOSARI NGUNUT
+-8.10622	112.00560	8	School	PKBM Kasih Ibu	Jl. Reco Barong No.II
+-8.10624	112.00371	4	Shop	Wijaya Pakan Ternak	Jl. Reco Barong Gg. Damai No.lk.07
+-8.10624	112.00839	10	Restaurant	Bakso & Mie Ayam Mas Browww	Jl. Reco Barong, RT.04/RW.01
+-8.10624	112.04322	53	Other places	Tambangan Buntaran Rejotangan	Jalan Raya Blitar
+-8.10625	112.00484	8	Restaurant	Sop Ayam Kampung Bu Dewi	Jl. Reco Barong
+-8.10633	112.00497	32	Cafe	Warkop Bromo	Jl. Reco Barong Lingkungan No.7, RT.2/RW.1
+-8.10636	112.00276	49	Beauty and barber	SAGARA Skin Solution	Jl. Reco Barong No.115, RT.01/RW.02
+-8.10639	112.00836	8	Shop	Top 1 Sell Tulungagung	Jl. Reco Barong
+-8.10640	112.00857	47	Cafe	Mafia Susu	Jalan Reco Barong Lingkungan 05, RT.004/RW.1
+-8.10640	112.01233	4	Restaurant	Amirah Bakery	Jalan Demuk RT.1/RW.2 Lingkungan 9
+-8.10643	112.01274	28	Other places	Kantor Pos Ngunut	Jl. Demuk No.9
+-8.10650	112.01286	31	Restaurant	Depina Buah	Jl. Demok, RT.02/RW.01
+-8.10654	112.01031	40	Cafe	Warkop Mini	Jl. Demuk, RT.04/RW.01
+-8.10655	112.00831	27	Restaurant	Kwali	Pulosari, Ngunut
+-8.10655	112.00831	52	Car and motorbike	Mobil Bekas Berkualitas	Jl. Raya Pulosari Ngunut (depan SPBU Pulosari) Ngunut Tulung
+-8.10655	112.00831	63	Other places	Arjuno Perus	Jalan Recobarong 22
+-8.10656	112.00542	63	Other places	Arjuno Perus	Jalan Recobarong 22
+-8.10660	112.02960	34	Other places	PT Wisma Abadi Gemilang	Ds Gilang RT/RW 03/08
+-8.10662	112.00559	50	Other places	Recobarong Farm	Jl. Recobarong No.Lk.7
+-8.10664	112.00863	35	Cafe	Warkop 59 Corner	Jl. Reco Barong, RT.04/RW.01
+-8.10664	112.00888	38	Cafe	Warkop Ojo Lali	Jl. Demuk Lingkungan No.3, RT.04/RW.02
+-8.10670	112.00108	35	Restaurant	Warung Mak Lah	Jl. Reco Barong
+-8.10674	112.01279	7	Sport	Mutiara Fitness Center	Jl. Demuk No.37A
+-8.10675	112.01295	32	Beauty and barber	LPK Salon Christina	Jl. Demuk No.124
+-8.10676	112.01236	30	Restaurant	Warkop ON	Gg. Roda
+-8.10680	112.01015	3	Cafe	Cethoel Kulon	gang roda ngunut
+-8.10684	112.01294	6	Restaurant	Dea Bakery Ngunut	Jl. Demuk No.52
+-8.10684	112.07075	40	Sport	Lapangan Sepak Takraw Purwaja	Srengat
+-8.10690	112.00808	34	Other places	Pojok Hydroponik	Jl. Recobarong Gg. Buntu No.10
+-8.10693	112.00852	5	Restaurant	Warung Resmi	Jl. Recobarong
+-8.10693	112.01240	13	Cafe	Chetoel Cofee Shop Etan Dewe Kidul Ndalan	Tulungagung
+-8.10695	112.01248	14	Cafe	Warkop cethoel's etan	Ngunut
+-8.10699	112.01732	42	Other places	Sentosa las & aluminium	Tulungagung
+-8.10706	112.01294	11	School	Sekolah Dasar Negeri Ngunut 06	Jl. Demuk No.56
+-8.10714	112.01282	4	Restaurant	Kedai Kalea	Jalan 𝚁𝚎𝚌𝚘𝚋𝚊𝚛𝚘𝚗𝚐,𝚂𝚞𝚖𝚋𝚎𝚛𝚓𝚘 𝙺𝚞𝚕𝚘𝚗,𝙽𝚐𝚞𝚗𝚞𝚝
+-8.10717	112.01233	14	Cafe	Kopian Ngunut	Jl.Demuk
+-8.10718	112.02042	33	Restaurant	Tahu Campur Bu Lin	Jl. Raya Blitar No.26
+-8.10722	112.01305	7	School	SDN Ngunut VI	Jl.Demuk
+-8.10733	112.01519	23	Mosque	Masjid An-Nur	Unnamed Road
+-8.10740	112.00738	28	Other places	MI Aisyiyah Ngunut	Jl. Reco Barong, RT.02/RW.01
+-8.10745	112.00891	9	Cafe	Nice Coffee Tulungagung	Tulungagung
+-8.10748	112.01180	32	Cafe	Cafe Under Jati	Tulungagung
+-8.10754	112.01003	36	Shop	Go AL Betta Ngunut	Perum Genteng Asri
+-8.10756	112.00857	21	Shop	Mahkota Ngunut	Jl. Gentengan Barat Jl. Recobarong No.12
+-8.10757	112.01433	1	Restaurant	Warung krengsengan Bekicot Perdana	Jalan Demuk 3a
+-8.10774	112.01431	2	Restaurant	perdana coffe n resto	Jl. Demuk No.13
+-8.10776	112.00855	43	Cafe	Heaven Cafe	Jl. Recobarong
+-8.10781	112.01172	42	Other places	Taman Indah Putri Wongso	Tulungagung
+-8.10787	112.01159	1	School	SDN 2 Sumberingin Kidul	Jalan Raya Sumberingin Kidul Desa Sumberingin Kidul
+-8.10788	112.03000	4	Government office	Balai Desa Gilang	Gilang Ngunut
+-8.10790	112.00861	0	Cafe	Awal Jumpa Coffee and Eatery	Jl. Recobarong
+-8.10791	112.00890	47	Other places	MTs Modern Putra Buana Ngunut	Jalan Lingkungan 8
+-8.10795	112.00811	39	Church	GPdI Lembah Pujian Ngunut	Jl. Recobarong No.12
+-8.10798	112.01289	59	Other places	Dyani Percetakan and Digital Printing	Jl. Demuk No.77
+-8.10815	112.01288	32	Other places	Mebel Jati Unggul Ngunut	Jalan Demuk 8
+-8.10817	112.02969	65	Other places	Albib Art Studio	Jl
+-8.10821	112.02423	64	Beauty and barber	Adelia's Hair&Beauty Salon	Jalan Blitar
+-8.10826	112.03953	38	School	SMAN 1 Rejotangan	Tulungagung
+-8.10830	112.09100	6	Restaurant	Toko Xello	Jl. Raya Kediri - Blitar No.1
+-8.10833	112.02494	28	Hospital	Klinik Bu.Tris	Tulungagung
+-8.10836	112.00837	27	Shop	Ancom and Drw Skincare Ngunut	Jl. Reco Barong
+-8.10841	112.01265	2	Cafe	Cafe Joglo Sarwiaji	Gg Genthengan Ngunut
+-8.10847	112.01154	3	School	PPHM Asrama Sunan Pandan Aran Ngunut	Jl. Gentengan Barat
+-8.10850	112.01320	72	Other places	Pengobatan Ambeien Bapak Harri Ngunut	Jl. Demuk No.13
+-8.10851	112.09007	56	Car and motorbike	Aneka Motor Garage	Blitar
+-8.10852	112.09506	7	Shop	Pangesti Art acoustic guitar custom	selokajang srengat
+-8.10855	112.01172	14	School	LBB Pelita Bangsa	Jalan Gentengan Barat 4
+-8.10858	112.01125	38	Cafe	Warkop Refro	Jl. Gentengan Barat, RT.1/RW.1
+-8.10862	112.01907	28	Beauty and barber	Diayu Salon and Wedding	Jl. Sri Rejeki No.71
+-8.10864	112.01076	43	Other places	Kantor MWC NU Ngunut	Jl. Gentengan Barat No.23
+-8.10869	112.01326	53	Other places	Invansion Computer	Tulungagung
+-8.10871	112.00886	11	Cafe	Nice Coffee Tulungagung	Tulungagung
+-8.10875	112.01060	36	Cafe	Warkop Teposeliro	Jl. Gentengan Barat Lingkungan No.8, RT.2/RW.3
+-8.10876	112.09774	35	Church	JKI Mahanaim Selokajang	Blitar
+-8.10880	112.00919	6	Cafe	White House Coffee	Jl. Gentengan Barat No.13
+-8.10887	112.01388	20	Restaurant	Pabrik Kacang Gangsar	Jl. Demuk No.37
+-8.10889	112.01229	25	Sport	Sumber Agung	Jalan Demuk 16 Lingkungan 8
+-8.10889	112.03956	32	Other places	SMP Negeri 2 Rejotangan	Jalan Raya Blitar Rejotangan
+-8.10891	112.00840	45	Restaurant	PIZZA PANJANK Ngunut	Jl. Recobarong
+-8.10894	112.05659	51	Other places	Pelabuhan Tambangan	Selokajang
+-8.10899	112.00825	14	Restaurant	Toko Endik	Jalan Gentengan Barat
+-8.10899	112.00963	46	Car and motorbike	Joglo Mobil	Jl. Gentengan Barat No.13
+-8.10914	112.03027	21	Clinic	Gilang Optical	Jl. Luntas, RT.1/RW.9
+-8.10919	112.00855	59	Other places	Logam Indonesia CV	Jalan Gentengan II
+-8.10923	112.00658	5	Cafe	Warkop Danilo	Jl. Gentengan Barat, RT.2/RW.2
+-8.10924	112.01149	46	Restaurant	Kelantan Mas	Jl. Demuk No.98
+-8.10925	112.00852	2	Pharmacy	Apotek DIPA Farma	Jl. Gentengan Barat No.04
+-8.10958	112.01626	12	Cafe	NCC.Ngunut City Coffee	Jalan Jatiwayang (Hotel Mulya Jaya ke selatan kurang lebih 2
+-8.10962	112.01346	41	Car and motorbike	Java Sticker Tulungagung	Jalan Demuk 55
+-8.10980	112.03958	14	School	Smkn 1 Rejotangan	Jl. Buntaran
+-8.10996	112.03978	6	School	SMK Negeri 1 Rejotangan	Jalan Raya Buntaran, Rejotangan
+-8.10996	112.04385	27	Car and motorbike	Bengkel "Ketok Magic Kilat" Blitar	V47X+HX tuliskriyo, Blitar, Jawa Timur
+-8.10998	112.01328	4	Cafe	Warung Kopi Langkir	Pacitan Ngunut Tulungagung
+-8.11014	112.09457	39	Other places	Kali Corah	Karanggayam
+-8.11018	112.00595	29	Cafe	Warkop Nongko Sewu	Jl. Gentengan Barat No.23
+-8.11020	112.00590	29	Other places	Radio Pandowo 104,3 FM	Jl Mayor Sujadi
+-8.11021	112.02993	25	Mosque	Baiturrohim Mosque	RT.01/RW.05
+-8.11026	112.02999	2	Mosque	Masjid Baiturrahim Gilang	Jln. Luntas Ds Gilang Kec.Ngunut
+-8.11046	112.04116	53	Other places	Jasa Cetak Kartu Nama Tulungagung	Jl. Raya Buntaran - Rejotangan- Tulungagung
+-8.11047	112.01635	3	Restaurant	ABA DONAT	Jl. Jatiwayang
+-8.11051	112.01645	47	Other places	MTs Modern Putra Buana Ngunut	Jalan Lingkungan 8
+-8.11052	112.01319	5	Cafe	Warkop Merdeka	Jl. Demuk, RT 1 RW 3, Lingkungan 3, Pacitan, Timur
+-8.11058	112.02913	14	Cafe	Classic Cup	Jl. Lintas no 12 Desa Gilang Kecamatan Ngunut
+-8.11065	112.01875	65	Car and motorbike	Bengkel Mobil and Truck Suhar	Tulungagung
+-8.11086	112.01782	33	Beauty and barber	Keysa Salon	Jl. Demuk, RT.3/RW.4Lingkungan 3, Pacitan
+-8.11100	112.00880	22	Mosque	Masjid Al Aqso	Tulungagung
+-8.11100	112.01209	14	Restaurant	Saridera Roti	Jalan Demuk, RT.2/RW.3
+-8.11106	112.01286	29	Other places	Putra Kelantan Birdfarm	Jl. Demuk Lingkungan 3, No. 62, Ngunut, RT. 02 / RW. 03
+-8.11111	112.00816	14	Cafe	Kedai Kopi Bogel	Jl. Raya Reco Barong Lingkungan 4, Ngunut, RT.02/RW.02
+-8.11111	112.01318	7	Cafe	Distrik Dualapan Coffee and Space	Jl. Demuk No.8
+-8.11123	112.06988	30	Park	Kampoeng Baron	RT.02/RW.09
+-8.11126	112.01353	39	Other places	GUE Digdaya GROUP Indonesia	Jl.Raya Demuk Dusun Beji Desa Ngunut Kecamatan Ngunut Kab. T
+-8.11132	112.01332	5	Cafe	Warung Semilir	Jl. Demuk
+-8.11135	112.01334	9	Restaurant	Warung Mbak Yur	Jl. Demuk No.98
+-8.11156	112.00829	4	Cafe	Kedai Magnum	Jl. Inspeksi
+-8.11183	112.01116	50	Car and motorbike	Bengkel mobil PAK PENCENG	Kel. Ngunut
+-8.11193	112.03032	23	Shop	Gilang Beton Cor	Tulungagung
+-8.11198	112.01248	8	Sport	Lapangan Basket	Deket Sungai
+-8.11209	112.01316	55	Beauty and barber	Twin S Salon	Jl. Demuk
+-8.11231	112.04007	58	Other places	BLK Komunitas Yayasan Al-Huda Manbaul Ulum	Tulungagung
+-8.11248	112.01345	6	Restaurant	Baihaqi Buah	Jl. Demuk No.47-97
+-8.11251	112.03952	6	Bank	BMT Rizwa	Jl. Jatisari
+-8.11268	112.01334	50	Other places	perusahaan genteng kaolin sumberingin kulon ngunut	Jl. punden lumpang sumberingin kulon ngunut tulungagung
+-8.11272	112.03944	65	Other places	MI Manba'ul 'Ulum Buntaran	Jatisari, RT./RW/RW.02/02
+-8.11286	112.01315	5	Shop	Soni Elektronik	Toko Soni Elektronik, Jl. Demuk No. 141, Ds. Ngunut, Kec. Ng
+-8.11308	112.00614	24	Travel	Seven Express Tulungagung	Tulungagung
+-8.11312	112.00817	26	Government office	Kantor Desa Sumberejo Wetan	Tulungagung
+-8.11312	112.01753	27	Government office	Pemakaman Umum Jatiwayang	Tulungagung
+-8.11314	112.00119	32	Shop	Salwa Os Tulungagung	Tulungagung
+-8.11326	112.01008	37	Beauty and barber	Niko Salon	Jl. Wahid Hasyim, RT.1/RW.2
+-8.11327	112.00973	21	Shop	Arafa Service	Tulungagung
+-8.11330	112.02744	23	Cafe	Idealist Coffee & Kitchen	Jalan Imam Bonjol
+-8.11336	112.01276	45	Beauty and barber	Asy Syifa	Jl. Wahid Hasim LK No.2
+-8.11337	112.00459	5	Cafe	Warkop Panjalu	Unnamed Road Jl. Wahid Hasyim No.69
+-8.11338	112.00452	32	Other places	Tas Pos Putra Jaya	Unnamed Road
+-8.11338	112.02133	28	Cafe	Warkop Ndeso 28	Tulungagung
+-8.11339	112.01005	58	Other places	Ponpes Far'U Hidayatul Mubtadi'Ien	JL.WAHID HASYIM RT/RW 002/002
+-8.11341	112.01231	40	Cafe	Warkop THUKUL	Tulungagung
+-8.11341	112.01405	27	Other places	Klinik Madinah Pratama	Jl. Raya Demuk-Kalangan
+-8.11352	112.01275	53	Other places	Telkomcell	Jalan Raya Ngunut 1
+-8.11358	112.09632	48	Other places	Jembatan Kereta api Nguri Rejotangan	nguri Jajar REJOTANGAN
+-8.11361	112.02698	48	School	Les Privat Berhitung Cepat Prisma	Tulungagung
+-8.11362	112.00883	38	Other places	SINAR MULYA Karoseri Bak Truck & Variasi	Tulungagung
+-8.11375	112.01347	7	Shop	Afi 2 Cellular	Jl Demuk LK 02 Beji Ds Ngunut Kec Ngunut Kab Tulungagung Pro
+-8.11393	112.01350	11	Health	Wiyata Herbal Nariyah	Jl. Demuk No.103
+-8.11393	112.01364	44	Restaurant	Warung Barokah Lamongan(lalapan)	Jl. Demuk RT. 2 RW. 2
+-8.11397	112.08496	0	Restaurant	Warung Iwak Kali maksri	Unnamed Road
+-8.11407	112.01349	3	Shop	TP Beji Cell	Jl. Demuk No.105
+-8.11408	112.00996	47	Other places	Madin Far'u Hidayatul Mubtadi'ien	Tulungagung
+-8.11415	112.01363	8	Restaurant	Depot mini	Jl. Demuk No.113-103
+-8.11419	112.05203	16	School	MTsN Aryojeding	Tulungagung
+-8.11419	112.05203	26	Shop	Warung Punten Syurty doplangan Sepur Rejotangan	JL. RAYA BLITAR REJOTANGAN
+-8.11428	112.00975	34	School	PAUD Qurrota A'yun Ngunut	Jl. KH. Wahid Hasyim LK II Beji Ngunut
+-8.11433	112.01361	31	Shop	Devia Digital Printing	Jl. Demuk No.71
+-8.11433	112.04623	65	Other places	Bimbel dan Les Privat Creative	Buntaran
+-8.11452	112.04642	18	Government office	Buntaran Rejotangan	buntaran Rejotangan
+-8.11453	112.07793	56	Other places	Goa Tumpuk Kencana	Tulungagung
+-8.11460	112.01341	31	Restaurant	Kebab Kuwait	Jl. Demuk No.113a
+-8.11465	112.01349	8	Shop	Berkat Jaya Baut	Jl. Demuk No.111
+-8.11476	112.09650	1	Restaurant	Omah Botok	Jalan Raya Tulung Agung - Blitar Jajar, RT., 03/RW., 02
+-8.11476	112.09653	8	Restaurant	Waroeng Mbak Endah	Jl. Biluk No.1
+-8.11490	112.01365	7	Cafe	Kedai Kopi dan Cafe Clasik	Jl. Demuk No.65
+-8.11497	112.01343	32	Other places	Istana Stiker	Tulungagung
+-8.11498	112.01276	9	Shop	Chiara Wallpaper Ngunut	Jl. Demuk No.113a
+-8.11498	112.01286	36	Other places	Sablon Cup	Jl. Demuk Gg. Sayang Lk.2
+-8.11504	112.01297	35	Other places	Nomi Powder	Lingkungan 02 Dusun Beji, RT.003/RW.001, Kalangan, Ngunut, T
+-8.11505	112.01301	34	Other places	Nomi Powder Drink	Lingkungan 2 RT.03 RW.01
+-8.11511	112.00880	16	Cafe	Warkop dipo	Jl. Reco Barong No.86
+-8.11512	112.01586	5	School	Rumah Tahfidz Imam Syafii	Perumahan GRIYA MUSTIKA 10 BLOCK A NO.1-2 Ngunut
+-8.11514	112.01359	7	Shop	Ramajaya 2 Ngunut	Jl. Demuk No.115
+-8.11532	112.01270	13	Cafe	Surabaya Bubble Drink	Jl. Demuk , Ngunut
+-8.11550	112.09385	25	Mosque	Masjid Sabilillah	JL
+-8.11554	112.01367	6	Shop	WIJAYA Pakan Ternak PS	Jl. Demuk No.57
+-8.11559	112.04055	29	Mosque	Masjid Al-Muslimun Buntaran	Tulungagung
+-8.11576	112.00790	53	Other places	Nineteen Warkop n Karaoke	Ngunut
+-8.11581	112.05634	14	School	MTsN Aryojeding	Tulungagung
+-8.11588	112.01363	24	Cafe	Angkringan Iqbal	Jl. Demuk
+-8.11589	112.01361	2	Shop	Toko Sepatu Top Shoes	Jl. Demuk
+-8.11589	112.01364	7	Shop	AWW Fashion Ngunut	Demuk Beji Ngunut
+-8.11597	112.05824	48	Cafe	Kedai Kopi	National Rte 3 No.172
+-8.11604	112.05807	26	Restaurant	ABF BUAH Tulungagung	jln mbaran 1, panjerejo,kec.rejotangan,kab.tulungagung,Jawa
+-8.11604	112.05807	46	Health	Ferswit Edamame	rejotangan
+-8.11604	112.05807	49	Beauty and barber	Deta Salon Tulungagung	Dsn.Banjarsari Kidul RT.02 RW.02 Banjarejo Rejotangan
+-8.11604	112.05807	6	Shop	Anggrek Abbas Rejotangan	Rejotangan, Tulungagung, Indonesia
+-8.11606	112.01375	54	Other places	Kazano Mainan	Jl. Raya kalangan, ngunut
+-8.11617	112.01389	11	Restaurant	JCOCO ICE - Es Degan Segar Ngunut	Jl. Demuk, RT.2/RW.1
+-8.11617	112.09975	31	Restaurant	Warung Makan Semilir Tikungan	Jl. Raya Kates
+-8.11627	112.09987	9	Cafe	Warkop Yesky	Jl. Biluk No.1
+-8.11643	112.01387	50	Other places	Depot degan Ria	Jl. Demuk No.47
+-8.11667	112.08298	49	Other places	Jembatan Kereta api Nguri Rejotangan	nguri Jajar REJOTANGAN
+-8.11667	112.08298	51	Other places	Tambangan Rejotangan Brantas Membara Jawa Timur	REJOTANGAN
+-8.11667	112.08298	58	Other places	Rejotangan KOTA KU	jln.Raya Rejotangan
+-8.11669	112.06060	1	Car and motorbike	Medjo Motor	Jalan Raya Tulungagung - Blitar RT. 2 RW. 3
+-8.11670	112.09200	57	Other places	Sinar Abadi Las jajar	Tulungagung
+-8.11677	112.00652	19	Church	Gereja Bala Keselamatan Korps Ngunut	Sumberejo Wetan Ngunut
+-8.11680	112.06033	26	Shop	Areta Parcel	Rt 02/Rw03, Dungmanten,Aryojeding
+-8.11683	112.01385	6	Restaurant	Warung Sarinten	Jl. Demuk, RT.3/RW.1
+-8.11687	112.05166	11	Restaurant	AKA Bakery Rejotangan	Dsn. Kedungmanten, Ds Kebonagung
+-8.11707	112.01391	24	Restaurant	Warung prasmanan sego iwak kali	Jl. Demuk No.16
+-8.11708	112.01378	3	Shop	makibo parfum	Jl. Demuk No.131-115
+-8.11710	112.09093	21	Cafe	LISA lidah sakti cafe & kuliner	jl Raya Tulungagung - Blitar, kebon agung, Buntaran, kec. Re
+-8.11717	112.01359	7	Car and motorbike	Aditya Motor	JL Demuk, No. 137, Ngunut
+-8.11725	112.06264	27	Other places	MTsN 3 Tulungagung	Jl Raya Blitar Aryojeding Rejotangan
+-8.11735	112.04500	22	Shop	Media Sellular & Komputer Ngunut Tulungagung	desa gilang kecamatan ngunut tulungagung
+-8.11740	112.06299	20	Shop	Freedom Cell	Jalan Raya Tlogo - Serut RT.02/RW.02
+-8.11743	112.06255	21	Mosque	Masjid Al Wasilatu Taqwa	National Rte 3 No.173
+-8.11744	112.05839	26	Shop	Dulkemid Paten	barat balai desa ariyojeding rt01 rw 03
+-8.11758	112.00381	18	Restaurant	Landung Jaya	Jalan Raya Sumberingin 2
+-8.11759	112.01369	35	Other places	Gorden elegan. Dendi gorden	Jalan Demuk 75
+-8.11770	112.06624	66	Other places	Hismala Farm	Tulungagung
+-8.11784	112.06366	4	School	Pramuka Ambalan Rama Sinta SMKN 1 Rejotangan	jl. raya buntaran kecamatan rejotangan
+-8.11804	112.01379	26	Cafe	Jund’s Kopi	Jalan Demuk 77
+-8.11804	112.01379	68	Other places	Toko Aki OXIX Ngunut	Jalan Demuk 77
+-8.11816	112.08722	-12	Gas station	SPBU Rejotangan	Tulungagung
+-8.11831	112.00426	14	Shop	Embrio Farm	RT 01 RW 01 Desa Sumberingin Kidul Kec. Ngunut Kab. Tulungag
+-8.11840	112.00348	39	Other places	Jembatan Mbalong	Sumberingin Kidul
+-8.11849	112.08661	19	Cafe	Cafe Bledex	National Rte 3, RT.2/RW.4
+-8.11850	112.01386	39	Other places	LPK SO Serbaindo Tulungagung	jl.demuk Rt.02 Rw.03 Desa Kalangan Kec. Ngunut
+-8.11863	112.08221	21	Hospital	Puskesmas Rejotangan	Rejotangan
+-8.11878	112.01391	32	Shop	Maggali Hijab	Jl. Demuk No.81
+-8.11879	112.01407	9	Restaurant	Warung Pak GUN	Jl. Demuk, RT.3/RW.6
+-8.11898	112.00340	27	Restaurant	Nasi Goreng Selera Malam	Sumberingin Kidul Ngunut Tulungagung
+-8.11907	112.02538	29	Car and motorbike	Bengkel Mobil NT Automobile Injection Jepang	Lingkungan 1
+-8.11910	112.04395	36	School	SD Negeri 2 Buntaran	Tulungagung
+-8.11922	112.09486	3	Shop	Mitra Megah Lima	Jl. Raya Kediri - Blitar, Togogan I, Togogan Depan RS umum A
+-8.11952	112.00303	39	Car and motorbike	Bengkel Sepeda Motor Areva	RT 01 RW 01 Sumberingin Kidul
+-8.11967	112.01442	23	Shop	Aneka Sandal grosir dan eceran	Jalan Demuk 1
+-8.11984	112.08337	59	Other places	ULaMM Rejotangan	Jl. Raya No.15
+-8.11995	112.08006	48	Other places	Rejotangan Stadium	Jalan Tulungagung- Blitar
+-8.11998	112.07586	54	Other places	Pondok Pesantren Raudlatul Musthofa	Tulungagung
+-8.12015	112.01408	3	Shop	Optik b riski ngunut tulungagung	Jalan Demuk 5
+-8.12015	112.01408	43	Car and motorbike	Sarti Mechanic Service - Bengkel MOBIL	Jalan Demuk 5
+-8.12015	112.08330	30	Restaurant	Bakso Solo Dan Mie Ayam Rejotangan	Jl. Raya Blitar - Tulungagung, RT.02/RW.02
+-8.12033	112.08328	57	Other places	Virga Juice & Burger	National Rte 3 No.25
+-8.12046	112.07284	39	Restaurant	Terbul Hokkian	National Rte 3
+-8.12050	112.08514	7	Health	Rumah Terapi HATTRA	RT.03/RW.03
+-8.12053	112.08309	-3	Indomaret	Indomaret Rejotangan	Jl. Raya Rejotangan No., Rejotangan, Rejotangan
+-8.12060	112.08043	24	Sport	Lapangan Rejotangan	Jl. Ki Ageng Sengguruh No.10
+-8.12069	112.08330	41	Shop	Fala gordyn	RT.04/RW.03
+-8.12076	112.01408	34	Cafe	Warkop DJURI	Jl. Demuk, RT.1/RW.3
+-8.12078	112.07364	27	Other places	Sempulur Boer Farm	Jl. Raya Blitar - Tulungagung
+-8.12093	112.01421	32	Car and motorbike	AHASS Ngunut Lestari Motor	Jl. Raya Demuk-Kalangan, RT.3/RW.6
+-8.12095	112.01434	49	Other places	Abdillah Baby Spa	Ds.Kalangan, gang paving utara SPBU kalangan ke barat 300 m
+-8.12101	112.08116	35	Other places	Stasiun Rejotangan	Tulungagung
+-8.12115	112.08310	15	Attraction	Tuga Garuda Rejotangan	National Rte 3 No.16
+-8.12116	112.08314	32	Beauty and barber	Cukuran Barbershop	Kios Pasar Rejotangan, Jl. Raya Tlogo - Serut No.46
+-8.12117	112.01431	23	Restaurant	Bakso & Mie Ayam Mas Gembul	Jalan Demuk
+-8.12120	112.08378	27	Other places	Citra Boer Mandiri Farm	Jl. Doho No.10 003, RT./Rw:/RW.004
+-8.12121	112.08173	35	Restaurant	Warung Tahu Lontong, Tahu Tek, Tahu Telur, Sompil	RT.04/RW.04
+-8.12121	112.08334	6	Restaurant	Sari-Sari Swalayan	National Rte 3 No.16
+-8.12124	112.01420	31	Shop	AWW Fashion Ngunut	Demuk Beji Ngunut
+-8.12124	112.01420	40	Other places	LPK SO Serbaindo Tulungagung	jl.demuk Rt.02 Rw.03 Desa Kalangan Kec. Ngunut
+-8.12124	112.01420	7	Shop	Toko Wijaya Pakan Ternak	JL. DEMUK BEJI - NGUNUT
+-8.12128	112.08280	6	Shop	Pasar Rejotangan	Jl. RAYA BLITAR REJOTANGAN JAWA TIMUR
+-8.12139	112.08369	47	Other places	35 Farm House	JL.Doho no. 16 Ds. Rejotangan. Kec. Rejotangan
+-8.12145	112.08176	6	Bank	BRI Unit Rejotangan	Jl. Raya Blitar - Tulungagung
+-8.12146	112.01371	30	Other places	Berdikari Tehnik Bengkel Las Tulungagung	jalan demuk gang Astrodimedjo
+-8.12151	112.08359	26	Hospital	Faskes 1 Dr Aris Setiawan	Tulungagung
+-8.12152	112.08358	33	Restaurant	Martabak Artomoro	Tulungagung
+-8.12153	112.08356	2	Restaurant	Es Jenang Campur ALDI	Jl. Dhoho
+-8.12167	112.08036	38	Restaurant	Warung SR	National Rte 3 No.RT.03, RT.03/RW.03
+-8.12171	112.07933	60	Other places	SMA Veteran Rejotangan	Tulungagung
+-8.12172	112.01486	32	Cafe	Warung DD imout	Kalangan
+-8.12175	112.06226	33	Restaurant	Koblong Cafe & Resto	Jl. Panglima Sudirman Aryojeding, Rejotangan
+-8.12185	112.07984	7	Restaurant	Depot New RJ	Jalan Nasional III RT. 03/RW.03
+-8.12186	112.07834	31	Other places	Polsek Rejotangan	Jl. Blitar
+-8.12186	112.08773	20	School	LPK Cahaya Bina Insani Group	Jl. Kahuripan Ds, RT.03/RW.03
+-8.12188	112.01436	17	Shop	GUSTO FC CELL Kalangan Ngunut Tulungagung	GUSTO FC CELL Kalangan
+-8.12193	112.08366	67	Other places	Puskesmas Rejotangan	Jl. Doho No.1
+-8.12214	112.01416	18	Government office	Balai Desa Kalangan	Jl. Raya Demuk-Kalangan No.19
+-8.12229	112.05392	42	Restaurant	DEMADU Natural Honey	Jl. Ra Kartini
+-8.12250	112.08118	4	Government office	Kecamatan Rejotangan Kab. Tulungagung	Jalan Kandung No. 1, Desa Rejotangan, Kecamatan Rejotangan
+-8.12277	112.04081	33	Beauty and barber	Devi Salon	Jalan Dusun Jatisari, RT.03/RW.03
+-8.12291	112.08184	43	Shop	Naya Kaos murah	Naya Kaos Murah
+-8.12321	112.01431	31	Other places	Dapur Karunia	Jl. Demuk
+-8.12332	112.03346	64	Other places	Cerisha Photography	Padangan Karangsari Rejotangan
+-8.12336	112.01444	8	Restaurant	Warung Buk Wan	Jl. Demuk, RT.2/RW.5
+-8.12342	112.07535	9	Mosque	Keluarga Besar Mushola Al-Mubaarok	Punden Sari, Jl. Kandung Gg. I No.4
+-8.12359	112.03439	36	Cafe	Nanang / celeng MD intertemen	Unnamed Road
+-8.12362	112.08082	29	Mosque	Masjid Besar Al Khoir	Tulungagung
+-8.12380	112.01453	37	Restaurant	War-Les Idola	Jl. Demuk, RT.2/RW.5
+-8.12392	112.01830	29	Car and motorbike	HK Auto Service	Tulungagung
+-8.12400	112.08279	60	Other places	Bengkel Bubut&Las Pak Nur	Rejotangan
+-8.12426	112.08119	25	School	Sekolah Dasar Negeri Rejotangan 1	Tulungagung
+-8.12442	112.04449	4	Restaurant	warung al jabbar	Jl. Desa Jatirejo Jatirejo, RT.2/RW.2
+-8.12457	112.06582	49	Other places	Mitra Puyuh Peksi PS	gludug ariyojeding rejotangan
+-8.12471	112.07719	26	School	SMP Negeri 1 Rejotangan	Jl. Kandung Gg. I
+-8.12481	112.04454	34	Mosque	Mushola Baitusyakirin	Tulungagung
+-8.12496	112.01407	1	Restaurant	Infopirasi - Info dan Inspirasi	Jalan Demuk 117
+-8.12498	112.08471	3	Cafe	Paw's Barbercafe	Jl. Dhoho No.32
+-8.12526	112.04408	37	Shop	Abadi Mebel	Unnamed Road
+-8.12528	112.01447	23	Restaurant	Nirwana Bambu	Jl. Raya Demuk-Kalangan No.117 No. 117
+-8.12570	112.08146	34	Cafe	Moshi Moshi	Jl. Kandung, RT.01/RW.01
+-8.12598	112.05255	16	Shop	Coffe Leny Jaya	Jl. Desa, RT.01/RW.10
+-8.12600	112.05254	17	Shop	Mini Market Leny Jaya	Tulungagung
+-8.12604	112.04476	4	Shop	Sedunia PS	Tulungagung
+-8.12620	112.08709	5	Shop	Manggar Laptop 2	Tulungagung
+-8.12631	112.00104	29	Other places	Putra Rinjani Motor	66292, Tulungagung, Indonesia
+-8.12683	112.01436	70	Other places	Gangsar Official	Jalan Demuk 37
+-8.12684	112.08475	8	Restaurant	Depot Utomo Ayam Bakar	Jl. Dhoho No.22
+-8.12691	112.02477	8	Park	Singapure Park	Ds Karangsari, Rejotangan, Tulungagung
+-8.12708	112.01482	26	Car and motorbike	Ahmaji Car Wash	Jl. Raya Demuk-Kalangan
+-8.12708	112.01482	30	Car and motorbike	Ahmaji Premium Auto Care	Jl. Raya Demuk-Kalangan
+-8.12714	112.01517	30	Car and motorbike	Ahmaji Garage	Jl. Raya Demuk-Kalangan
+-8.12720	112.08158	3	Shop	Halona	Jl. Kandung No.51
+-8.12721	112.01255	7	Cafe	Warung Pentol Cilot	Jl. Demuk, RT.01/RW.01
+-8.12738	112.08488	6	Shop	Toko roti jaya bakery	Dhoho rejotangan
+-8.12740	112.01469	8	Cafe	Warkop Paksu	Jl. Demuk, RT.02/RW.02
+-8.12742	112.08491	70	Other places	Puskesmas Rejotangan	Jalan Dhoho 1
+-8.12745	112.00291	36	Beauty and barber	Zaida Official	Tulungagung
+-8.12754	112.07491	20	Shop	Toko Dian Plastik	Jl. Raya Panjerejo - Rejotangan, RT.04/RW.01
+-8.12801	112.07372	57	Travel	Semar Travel	Jl. Raya Panjerejo - Rejotangan
+-8.12801	112.07391	22	Shop	Sentrat Jangkrik	Jl. Sidodadi No.5, RT.02/RW.05
+-8.12810	112.07944	39	Other places	Kandang Pak Hasan	Kecamatan Rejotangan
+-8.12815	112.08991	8	Shop	Azkha Store Tulungagung & Azkha Pop Drink	Jl. Kp. Kambing
+-8.12823	112.01501	15	Cafe	Hakui Kedai Timur	Jalan Raya Demuk,Kalangan,Tulungagung
+-8.12823	112.04234	23	Restaurant	Shujin Koi 99	Tulungagung
+-8.12832	112.08646	10	Restaurant	Warung Sabar Narimo	Jl. Raya Panjerejo - Rejotangan, RT.2/RW.3
+-8.12833	112.08987	41	Car and motorbike	Engkol Teyeng Garage	Jl. Kampung Kambing, Dsn/Ds. Blimbing, Kec. Rejotangan
+-8.12840	112.08163	10	Shop	Primadona Tobacco	Jalan Kandung 2
+-8.12845	112.08695	19	Mosque	Masjid Rohmatullah	Tulungagung
+-8.12847	112.03653	14	Hotel	Pondok Pesantren Alfalah Karangsari	Tulungagung
+-8.12851	112.01492	20	Pharmacy	Apotek Putra Rahayu	Jl. Demuk No.78
+-8.12861	112.01471	14	Restaurant	Jund’s Kopi	Jalan Demuk, Ds. Kalangan 78
+-8.12863	112.01286	19	Mosque	Masjid Sunan Kalijogo	Tulungagung
+-8.12875	112.01482	14	Restaurant	Kedai Mbok Yem	Jl. Raya Demuk-Kalangan
+-8.12887	112.01305	15	Restaurant	Cilotan Sor Pelem	Tulungagung
+-8.12895	112.03905	29	School	RA Al Khodijah	Jl. Masjid Al Muthohharoh
+-8.12897	112.01271	43	Other places	SD Islam Az Zahra Panjer Raya	Desa Panjerejo, RT. 001/03, Kec. Rejo Tangan
+-8.12897	112.08074	6	Shop	Toko Samudra Jaya	Jalan Raya Panjerejo No.34, RT.2/RW.1
+-8.12900	112.01485	14	Restaurant	Roti Canai Rasa Sayang	Jl. Demuk No.RT.01/RW.03
+-8.12903	112.01878	42	Other places	Perum Bmw Gatotkaca	Tulungagung
+-8.12904	112.01355	34	Cafe	Cilot Barokah	Tulungagung
+-8.12907	112.07838	43	Shop	Exotic antique	Desa pakisrejo kecamatan Rejotangan
+-8.12908	112.07997	7	Cafe	Kedai GUTHIL Angkringan	Jl. Raya Panjerejo - Rejotangan No.3500, RT.04/RW.01
+-8.12909	112.07816	4	Restaurant	WPC Kuliner	Jalan Kandung, Pakisrejo, Rejotangan
+-8.12910	112.07730	5	Cafe	SinoenG Kopi	SinoenG Kopi
+-8.12915	112.07805	9	Car and motorbike	Sutikno Mobil	Jl. Raya Panjerejo - Rejotangan, RT.04/RW.01
+-8.12916	112.06010	35	School	MI Darussalam	Tulungagung
+-8.12931	112.01900	31	Other places	Dita Alumunium	Dsn Wonokromo Desa Panjerejo
+-8.12932	112.03734	64	Other places	PT. Bintang Sembilan Group	Jl. Masjid Al Mutoharoh, Dsn. Jatirejo, RT.01/RW.02
+-8.12933	112.03750	1	Shop	BSG Koi Center	Masjid Al Muthohharoh, Jalan
+-8.12944	112.07402	44	Shop	Verro Bird Shop	Jl. Raya Panjerejo - Rejotangan No.12
+-8.12945	112.00130	72	Other places	Pondok Pesantren Bidayatul Quran	sumberingin kidul
+-8.12952	112.07278	11	Shop	Bandung Remaja Fashion	Ds.tegalrejo (depan gedung kkpr)
+-8.12956	112.06443	59	Other places	Ternak Jaya	Tulungagung
+-8.12959	112.07285	18	Government office	KPRI KKPR Kecamatan Rejotangan	Tulungagung
+-8.12963	112.01489	49	Beauty and barber	Haniel Brow Studio	Jl. Demuk
+-8.12964	112.06910	39	Other places	Aula Mwcnu Rejotangan	JL. Raya Panjerejo Rejotangan
+-8.12969	112.04887	36	Other places	Penjahit Astutik Tenggur	tenggur rejotangan
+-8.12978	112.07114	-8	Indomaret	Indomaret Tegalrejo	Jl. Raya Panjerejo - Rejotangan
+-8.12996	112.06638	6	Mosque	Masjid Agung Tegalrejo	Jl. Raya Panjerejo - Rejotangan No.16
+-8.13008	112.06679	15	Government office	Kantor Balai Desa Tegalrejo Kec	Tulungagung
+-8.13010	112.01503	16	Shop	Aroma Semesta Parfum	Jl. Demuk No.RT.3/RW.5
+-8.13015	112.03464	3	Gas station	Pom Bensin Rejotangan	Jalan Raya Rejotangan-Blitar
+-8.13017	112.01506	28	Other places	Dealer Yamaha Motor Tulungagung	Jalan Raya mBaran Panjerejo Rejotangan Tulungagung
+-8.13024	112.01493	7	Car and motorbike	Roda Mas tulungagung	Jl. Demuk
+-8.13067	112.01508	20	Shop	Timbul Jaya Putra	Jalan Demuk 55, Jl. Dusun Baran No.2
+-8.13069	112.01501	68	Other places	Khalishaaaa25	Jalan Panjerejo 1
+-8.13094	112.08212	26	School	SD Negeri Pakisrejo	Tulungagung
+-8.13107	112.05946	11	Hotel	Depan puskesmas banjarejo	banjarejo rejotangan tulungagung
+-8.13108	112.01502	8	Shop	Deva Game dan Elektronik	Jl. Demuk
+-8.13114	112.05746	31	Other places	TK kuncup Mekar dan SD N Banjarejo	jl. raya desa banjarejo
+-8.13117	112.01502	18	Restaurant	Indo Burger dan Maklor	Jl. Demuk dusun baran 2 No.11, RT.01/RW.04
+-8.13122	112.05683	34	School	SD Negeri Banjarejo	Tulungagung
+-8.13126	112.00523	38	Other places	SMAN 1 Ngunut	Jalan Raya Sumberingin Kidul Ngunut
+-8.13129	112.05570	37	Cafe	Warkop pangsit	Jl. Kandung, RT.01/RW.01
+-8.13140	112.00481	25	School	SMA Negeri 1 Ngunut	Jl. Raya
+-8.13146	112.05361	1	Cafe	Kedai Kopicho	Jl. Raya Panjerejo - Rejotangan No.3000
+-8.13161	112.05291	22	Hospital	Puskesmas Banjarejo	Jl.Puskesmas No 1 Desa Banjarejo Kec Rejotangan
+-8.13168	112.01466	22	Restaurant	Chicken Day Ngunut	Jalan Demuk 6
+-8.13179	112.01511	35	Pharmacy	Apotek Diva Sejahtera	Tulungagung
+-8.13184	112.01519	11	Shop	C'ria ATK and Accessories	Jl. Demuk No.32
+-8.13187	112.04993	30	Car and motorbike	Bengkel P. Bendot	Jl. Kandung No.10, RT.2/RW.1
+-8.13190	112.01524	42	Restaurant	Ceria Kue Kering	Jl. Demuk No.30
+-8.13198	112.01488	19	Pharmacy	Apotek Mbaran	Jalan Raya Demuk 33
+-8.13200	112.01494	44	Car and motorbike	Yamaha Golden Wheels Tulungagung	Jalan Raya Demuk 24
+-8.13205	112.01511	4	Bank	BRI KCP Panjerejo	Jl. Raya Demuk-Kalangan
+-8.13216	112.05651	48	Other places	Puskesmas Banjarejo	Tulungagung
+-8.13219	112.04604	-14	Indomaret	Indomaret Tenggur	Jl. Raya Panjerejo - Rejotangan No.48
+-8.13227	112.04727	4	Restaurant	Warung Cilot Lesehan Lodoyo	Jl. Raya Panjerejo - Rejotangan, RT.2/RW.2
+-8.13247	112.08124	34	Cafe	Subarashi Warkop	JL.MADRASAH NO.21 RT1RW2 66293 JATIMJawa Timur
+-8.13248	112.04365	2	Restaurant	Mie Ayam Tenggur	Jl. Raya Panjerejo - Rejotangan No.47
+-8.13261	112.04274	51	Other places	Gihato Koi Tulungagung	Jatirejo,tenggur,Rejotangan
+-8.13281	112.04131	8	Shop	Toko Sekar Barokah	Jl. Raya Panjerejo - Rejotangan, RT.03/RW.01
+-8.13283	112.04072	28	Shop	NusantaraMart Rejotangan	Jalan Panjerejo 23
+-8.13287	112.01519	30	Car and motorbike	Aziz Yamaha Alvina	�Lokasi Jl. Demuk, Baran, Panjerejo, Kec. Rejotangan, Kab.Tu
+-8.13289	112.03871	42	Other places	Tugu, Rejotangan	Tulungagung
+-8.13301	112.08890	23	School	Dreamland Montessori	Dsn. Ngremang, Desa Blimbing, Kec. Rejotangan
+-8.13301	112.08890	27	Restaurant	Prima Ghoi Center	Ds. Blimbing, Kec. Rejotangan, Kab. Tulungagung
+-8.13321	112.01207	48	Beauty and barber	MEOW Hair Studio	II, Jalan Kidangan Barat 135
+-8.13325	112.01207	2	Car and motorbike	Yamaha Tulungagung Roda Mas Motor	Jln Raya Demuk, Baran, Panjerejo Rejotangan, Tulungagung
+-8.13344	112.03472	34	Beauty and barber	Thalia Beauty Salon	Jl. Raya Panjerejo - Rejotangan RT. 2 RW. 2 Pakisaji
+-8.13354	112.00957	6	Shop	CyVapor Panjerejo	Jalan Panjerejo 1
+-8.13367	112.03319	43	Other places	Tugu, Rejotangan	Tulungagung
+-8.13393	112.03069	7	Shop	Toko Maharani	Jl. Raya Panjerejo - Rejotangan RT. 1 RW. 2 Pakisaji
+-8.13395	112.01394	31	Other places	Toko Gerabah dan Plastik Griya Rahayu	Jalan Raya Demuk 20
+-8.13402	112.02689	15	Government office	Balai Desa Karangsari, Rejotangan, Tulungagung	Desa Karangsari, Kecamatan Rejotangan, Kabupaten Tulungagung
+-8.13404	112.01120	9	Shop	LA Collection	Dsn. Baran 2 No.68 Ds, RT.02/RW.06
+-8.13408	112.05662	38	Shop	Ista Sophie Paris	jln.puskesmas Banjarejo, Banjarsari Kidul
+-8.13415	112.07526	14	Shop	Mimi Fashion and Babyshop	Jalan Balai Desa, RT.2/RW.2
+-8.13416	112.01478	23	Shop	Panda Grosir	Tulungagung
+-8.13416	112.02744	7	School	SDN Karangsari 01	Jl. Raya Panjerejo - Rejotangan No.16
+-8.13432	112.05596	67	Other places	Terus Jaya Terop	RT.002/RW.003
+-8.13447	112.01543	10	Shop	Harini Textile	Jl. Demuk No.19B
+-8.13462	112.02023	14	Market	pasar panjer	panjerrejo rejotangan
+-8.13465	112.01551	3	Shop	YHS Cell	Jl. Raya Demuk-Kalangan, RT.001/RW.005
+-8.13470	112.06833	35	Mosque	Musholla	Tulungagung
+-8.13473	112.08459	28	Shop	Denmaskoi	Unnamed Road Blimbing
+-8.13477	112.01545	8	Restaurant	Warung Bebek Panjer	Sekitar Pasar Panjerejo
+-8.13477	112.02326	27	Beauty and barber	Salon Santi	Jl. Raya Panjerejo - Rejotangan
+-8.13479	112.02281	34	Car and motorbike	Cuci Motor Rafa	Jl. Raya Panjerejo - Rejotangan, RT.03/RW.04
+-8.13481	112.01865	53	Other places	Kantor pemasaran bes tea/teh hitam	Jalan Raya Demuk 14
+-8.13487	112.01550	43	Sport	Harini Busana	Jl. Raya Demuk-Kalangan No.20
+-8.13488	112.08414	18	Shop	sagarakoi_center	Tulungagung
+-8.13491	112.01462	4	Restaurant	ABF Buah Tulungagung	jalan raya panjerejo
+-8.13491	112.01462	45	Other places	Yamaha Motor Blitar Tulungagung Kediri Trenggalek	Jln Raya Demuk , Panjerejo Rejotangan
+-8.13491	112.01462	51	Other places	Fazira Roda Mas Motor Tulungagung	Jln raya demuk, Baran-panjerejo Rejotangan
+-8.13496	112.02425	41	Travel	Lavina Car Wash Tour N Travel	Tulungagung
+-8.13510	112.04436	29	Mosque	Masjid Al Ikhlas	Tenggur, Rejotangan
+-8.13523	112.01509	4	Restaurant	Pasar Panjerejo Rejotangan	"Panjerejo, Rejotangan, Tulungagung"
+-8.13524	112.00491	40	Restaurant	Warung Ndorubuh	Tulungagung
+-8.13525	112.08929	38	Other places	Living Brave Industries	Living Brave Industries
+-8.13526	112.01894	34	Shop	Rajawali Cellular	Jalan Raya Panjerejo RT.03 RW.09
+-8.13527	112.01504	4	Cafe	Roti Bakar Tumbaso	Jl. Raya Panjerejo - Rejotangan
+-8.13530	112.01787	7	Car and motorbike	UD Godho Motor Panjer	Jl. Raya Panjerejo - Rejotangan, RT.01/RW.09
+-8.13535	112.09135	58	Other places	Denaya Denta & Partner's	RT.01/RW.07
+-8.13538	112.01721	49	Other places	Klinik Pratama Nita Jaya Husada	Tulungagung
+-8.13538	112.01746	45	Car and motorbike	Rahayu Yamaha Motor	tulungagung
+-8.13538	112.01746	47	Car and motorbike	hery roda mas motor	jln raya demuk - baran panjerejo rejotangan
+-8.13539	112.01649	43	Cafe	Warung Kopi Pak Joko	Jl. Raya Panjerejo - Rejotangan, RT.1/RW.9
+-8.13548	112.01649	8	Restaurant	Bakso Solo Pak Amin	Jl. Raya Panjerejo - Retongan, Rejotangan
+-8.13557	112.01607	15	Restaurant	Ter-Bul MAMA	Jalan Raya Blitar 9
+-8.13557	112.01607	18	Restaurant	INDO Burger & Maklor	Jalan Demuk 6
+-8.13557	112.01607	29	Shop	GaMa Fashion 35 Panjerejo	Stand pasar panjerejo ( barat lampu merah, utara jalan )
+-8.13557	112.01607	41	Beauty and barber	Reyvan Barbershop Tulungagung	Panjerejo
+-8.13557	112.01607	41	Other places	Family phone	panjerejo
+-8.13557	112.01607	50	Car and motorbike	Gazslor Racing Tulungagung	Pajerejo Rejotangan
+-8.13563	112.01598	38	Shop	CyVapor Panjerejo	Jl. Raya Panjerejo - Rejotangan No.1
+-8.13563	112.01707	39	Cafe	warkop Pajero	Ds. Panjerejo
+-8.13571	112.01443	40	Clinic	Praktek drg. Satrio K	Jalan Raya
+-8.13589	112.06689	53	Travel	AQSHA transport	jl tantik siu RT 02 RW 10 Sumberagung Rejotangan Tulungagung
+-8.13589	112.06689	9	Restaurant	LE Coffee Rejotangan	Tegalrejo, timur Indomaret 100meter. Utara jalan
+-8.13590	112.01357	71	Car and motorbike	Fia Yamaha Roda Mas Motor	Panjerejo, Rejotangan, Tulungagung
+-8.13599	112.08356	41	Cafe	warkop bolo dewe	Tulungagung
+-8.13611	112.07459	31	Government office	Pemakaman Umum Tegalrejo	Tulungagung
+-8.13619	112.01249	59	Other places	TPMD dr Mansur Safi'i	Jl. Raya Panjerejo no.22, RT 02 RW 07, Dsn. Panjer Tengah
+-8.13628	112.00966	37	Restaurant	Kedai Roti Canai Bolodewe	Tulungagung
+-8.13633	112.01700	52	Other places	Desa panjerejo	Desa panjerejo
+-8.13633	112.08078	7	Mosque	Masjid Al-Ikhlash Pakisrejo	Unnamed Rd
+-8.13641	112.00877	35	Restaurant	Warung Sate Pak Mungi	Tulungagung
+-8.13647	112.09281	17	Mosque	Masjid Al Huda	Unnamed Road
+-8.13669	112.00757	28	Car and motorbike	Bengkel Putra Agung Senterbody	RT.01/RW.04
+-8.13671	112.00648	-19	Alfamart	Alfamart	Jl. Raya Kacangan Panjerejo
+-8.13676	112.00742	21	Restaurant	Warung Ndeso	Kacangan,Ngunut (barat Pasar Panjer)
+-8.13677	112.00600	37	School	PAUD Al-Muttaqien Kacangan	Tulungagung
+-8.13679	112.08018	52	Beauty and barber	Dyani Salon Pakisrejo	Jl. Kandung
+-8.13684	112.00909	34	Cafe	Kedai D'Kope	Jl. Kalidawir-Panjerejo
+-8.13696	112.00554	27	Other places	SMP Negeri 2 Ngunut	jalan jambu desa Kacangan Kec. Ngunut
+-8.13710	112.01495	41	Shop	Bangkit Jaya CV	Jalan Tugu
+-8.13715	112.00419	11	Restaurant	Annisa Kuliner	Jl. Raya Kacangan, RT.01/RW.3
+-8.13727	112.01746	35	School	SDN Panjerejo 01	Tulungagung
+-8.13730	112.06883	9	Restaurant	Warung Bakso Mbak Ririn	Unnamed Road
+-8.13736	112.00408	6	School	SDN Kacangan II	Jl. Raya Kacangan
+-8.13782	112.05724	18	Shop	Basecamp Omah Dayak	Banjarejo
+-8.13806	112.03750	44	Shop	Uswa Gallery	Tulungagung
+-8.13810	112.01750	29	Government office	Kantor Balai Desa Panjerejo	Tulungagung
+-8.13843	112.00810	27	Cafe	Warkop RASTA Kacangan	Jl Raya Kacangan, Ngunut
+-8.13853	112.00134	7	Mosque	Masjid Misbakhul Khoirot	Tulungagung
+-8.13944	112.01794	24	Mosque	Masjid Baitul Mu'minin	Desa Panjerejo Kecamatan Rejotangan
+-8.13947	112.04588	22	Government office	TPU Ngipik	Tulungagung
+-8.13964	112.03552	30	Other places	Pabrik Pakaian	Jl. A. Yani Timur No.14
+-8.13968	112.01807	6	Restaurant	Ngecamp Coffee	Jl. Demuk
+-8.13990	112.01955	2	Restaurant	LE Coffee Rejotangan	Tegalrejo, timur Indomaret 100meter. Utara jalan
+-8.13990	112.01955	36	Other places	Penjahit Astutik Tenggur	tenggur rejotangan
+-8.13990	112.01955	53	Travel	AQSHA transport	jl tantik siu RT 02 RW 10 Sumberagung Rejotangan Tulungagung
+-8.13996	112.01954	21	School	Madrasah Al Ghozali	Tulungagung
+-8.14007	112.01954	29	Other places	LPI Al Ghozali	Jl. H. Ghozali 26-B
+-8.14030	112.02554	20	Restaurant	Bengkel Solder	Tulungagung
+-8.14100	112.03034	17	Government office	Pemdes Tugu Rejotangan	Jln. Sungai Kembar No. 01
+-8.14106	112.00557	18	Cafe	Ud.dewa Motor Ngunut	Tulungagung
+-8.14162	112.01947	21	Sport	Kolam Renang Tirta Rahayu	Tulungagung
+-8.14172	112.07217	9	Restaurant	LE Coffee Rejotangan	Tegalrejo, timur Indomaret 100meter. Utara jalan
+-8.14258	112.04042	54	Other places	Pencak silat cempaka putih ranting rejotangan	Ds. Tugu-Kec. Rejotangan
+-8.14275	112.01317	8	Mosque	Masjid Baitul Huda	Tulungagung
+-8.14351	112.03218	49	Other places	Pencak silat cempaka putih ranting rejotangan	Ds. Tugu-Kec. Rejotangan
+-8.14361	112.03210	30	Cafe	Warkop Giroon	Unnamed Road
+-8.14425	112.02749	31	Shop	Nugraha Food	Tulungagung
+-8.14428	112.02927	19	Cafe	LISA lidah sakti cafe & kuliner	jl Raya Tulungagung - Blitar, kebon agung, Buntaran, kec. Re
+-8.14431	112.00971	42	Travel	Bondet Travel	Tulungagung
+-8.14453	112.00824	5	Shop	Cenna Komputer	Jl. Timur Makam, RT.02/RW.06
+-8.14536	112.00967	5	Shop	Punjab Cell	Jl. Kacangan, RT.03/RW.05
+-8.14605	112.05521	49	Car and motorbike	Bengkel Mobil Pelangi Motor	RT.01/RW.08
+-8.14633	112.05952	46	Other places	RA "halimah Assa'diyah"	Jalan Masjid 29
+-8.14633	112.05952	72	Other places	Sagara Koi Indonesia	Blimbing ,Rejotangan ,Tulungagung JATIM
+-8.14687	112.02052	35	Other places	Baretta Multi Graphia (Baretta Desain)	Tulungagung
+-8.14694	112.00458	15	Hotel	Samir City	Ngunut
+-8.14701	112.01019	62	Travel	Bumi Indah Karya	Unnamed Road
+-8.14753	112.04758	18	Government office	Tulungagung, Ds Jatidowo	Rejotangan
+-8.14815	112.04820	31	Restaurant	Al Khidmah	Jl. Raya Desa Jatidowo, RT.02/RW.03
+-8.14849	112.00917	31	Mosque	Masjid Al Hidayah	karangsono
+-8.14861	112.00567	38	Cafe	Mak Rom Cofee	Unnamed Road
+-8.14932	112.07538	40	Shop	Toko YY	Tulungagung
+-8.14945	112.05554	16	Cafe	Kali Lungur	Tulungagung
+-8.14992	112.00000	37	Other places	Kanigoro, Blitar	Jl. Irian
+-8.15084	112.00607	7	School	MTs Miftahul Huda Ngunut	Unnamed Rd No.66292
+-8.15111	112.09928	39	Other places	MTs Arrosidiyah Sumberagung	Jl. Tantik Siu
+-8.15155	112.01148	32	Travel	Fajar Jaya Mandiri Travel	Timur Pasar Karangsonon 300M Ds. Karangsono Kec. Ngunut
+-8.15218	112.00672	33	Shop	Toko Kasimm 2	Jalan Dusun Krajan RT. 02/RW.01 Krajan
+-8.15359	112.00684	35	Cafe	Warkop Prapatan	Tulungagung
+-8.15363	112.00561	29	Mosque	Masjid Baitul Muttaqin	Tulungagung
+-8.15498	112.07425	0	School	MAN 3 Tulungagung	Jl. Supriyadi Ds. Tanen Kec. Rejotangan
+-8.15530	112.07792	43	Other places	Desa Tanen Rejotangan Tulungagung	Tulungagung
+-8.15532	112.07352	10	Shop	Toko Karunia	Dsn Tanen RT 001/006 Desa Tanen Kec. Rejotangan
+-8.15539	112.07808	31	Other places	MTs PSM Tanen	Jl. Raya Kandung Dsn. Purwodadi Kidul, RT.02/RW.08
+-8.15565	112.09205	59	Other places	Ruangjahit sagita	Tulungagung
+-8.15570	112.07448	73	Other places	Jaka Setiawan	Ds Tanen, Dsn Purwodadi Rt 02 Rw 07, Kec Rejotangan
+-8.15596	112.07786	42	Shop	Bengkel Las Sempaja Stell	Tulungagung
+-8.15605	112.07759	60	Other places	Salon Diabet	Tulungagung
+-8.15611	112.05722	40	Other places	Kali Sumbertepus	Tulungagung
+-8.15612	112.08808	7	School	MI PSM Sumberagung	Sumberagung, Rejotangan
+-8.15621	112.02334	27	Hotel	Lotus Garden Hotel & Restaurant	Kediri
+-8.15675	112.04916	22	Restaurant	Pasar Sukorejo Wetan	pasar sukorejo,rejotangan
+-8.15737	112.02000	26	Other places	MK Create & Restoration	Jl. Demuk No.24
+-8.15743	112.02141	33	Other places	Golden Plafon PVC Tulungagung	Tulungagung
+-8.15752	112.02112	30	Mosque	Masjid Baitul Amin	Dsn. Troboyo RT 002/RW004
+-8.15787	112.02449	59	Other places	Smk Muhammadiyah Kalidawir	Jln. balai desa karangtalun kecamatan kalidawir
+-8.15835	112.07529	39	Other places	Kerajinan Vandel Marmer - Wa.gallery Percetakan Digital Printing	Tanen 03/06
+-8.15861	112.07507	43	Other places	Desa Tanen Rejotangan Tulungagung	Tulungagung
+-8.15870	112.01657	40	Beauty and barber	Kerincha Salon&griyapaes	Sucen Tenggong
+-8.15897	112.01689	40	Beauty and barber	Kerincha Salon&griyapaes	Sucen Tenggong
+-8.15912	112.08862	30	Other places	Suromenggalan- Sumberagung Kec. Rejotangan	Desa Sumberagung, Rejotangan
+-8.15922	112.09199	31	Cafe	Warkop Umay	Tulungagung
+-8.15945	112.03194	37	Other places	Gunung Cemenung	Tulungagung
+-8.15968	112.09056	70	Other places	Griya Anggrek Yayuk Iqbal	Tulungagung
+-8.16056	112.09637	38	Other places	Gunung Semampir	Tulungagung
+-8.16164	112.01682	5	Shop	Karpet TulungAgung	Jl. Demuk
+-8.16327	112.02538	51	Other places	Kantor pemasaran bes tea/teh hitam	jln.demuk no.14 Tenggong Rejotangan
+-8.16388	112.04249	47	Other places	Putuk Kerlop	Tulungagung
+-8.16518	112.00035	17	Shop	Ruko Ngubalan permai	Ds.Ngubalan
+-8.16520	112.00291	26	Mosque	Masjid Jami Baitul Ubbad	Tulungagung
+-8.16555	112.01392	50	Other places	Perseta Peduli Kasih	Jln.Demuk.sucen.Tenggong.Rejotangan
+-8.16557	112.00505	42	School	MI Mambaul Hikam	Tulungagung
+-8.16639	112.09749	39	Other places	Gunung Gadang	Tulungagung
+-8.16810	112.00110	17	Mosque	Masjid Sabilul Ghofur (LDII)	Ngubalan
+-8.16861	112.04916	41	Other places	Kali Tirno	
+-8.16910	112.07648	34	Other places	Wana Wisata Alam Kandung	Desa Tanen Kec. Rejotangan
+-8.16930	112.07159	34	School	Pondok Pesantren Sabilil Mustaqien	Jalan Tanen
+-8.16937	112.02259	8	Cafe	Mranggi Coffee	Tulungagung
+-8.17083	112.00388	39	Other places	Kali Kedungkancu	Tulungagung
+-8.17778	112.02139	39	Other places	Kali Judelan	
+-8.18096	112.01865	37	Restaurant	Warung Mak MINTHIL	Tulungagung
+-8.18233	112.01866	40	School	SD Negeri 3 Demuk	Tulungagung
+-8.18265	112.02794	49	Other places	Mandiri Jaya Mebel	Ds
+-8.18435	112.04047	39	Other places	Ardana Djaja Mebel	Ds. Maron Dsn Kampung Tengah RT 03 RW 08 Kec. Kademangan
+-8.18460	112.01900	27	Cafe	Wisma Indah Grosir Snack and Sosis	Demuk, Pucanglaban
+-8.18460	112.01900	46	Travel	Angkasa Coffee	Demuk
+-8.18610	112.01933	26	Cafe	Dewa Warkop	Tulungagung
+-8.18668	112.07152	31	Travel	Air Terjun Alas Kandung	Desa Tanen, Kecamatan Rejotangan, Kabupaten Tulungagung
+-8.18807	112.04068	59	Other places	MEBEL DAFA Blitar	ds maron RT . 03/11.kec kademangan
+-8.18883	112.01916	40	School	Lembaga Pendidikan Komputer Amicom	Jalan Demuk Lingk III 20, Ngunut
+-8.18946	112.01757	5	School	Tpq Madrasah Diniyah Baiturrahman Demuk Pucanglaban	Jalan Raya
+-8.19137	112.02102	8	Cafe	Cafe Husna	Jl. Raya Demuk No.14, RT.07/RW.01
+-8.19416	112.02129	29	Mosque	Masjid Baitussalam	Jl. Raya Puser
+-8.19497	112.05009	39	Other places	Attalah mebel	Blitar
+-8.19672	112.03592	14	Mosque	Mushola Hidayatut Ta'ibin	Krajan PANGGUNG DUWET KADEMANGAN BLITAR
+-8.19710	112.03600	17	School	Sdn Panggungduwet 02	Blitar
+-8.19726	112.02199	33	Cafe	MJ COFFEE	Tulungagung
+-8.19728	112.02171	42	Shop	Wiwik Fashion	Jl. Raya Puser, RT.07/RW.01
+-8.19731	112.02202	56	Other places	The Cikal Cloth	Jl. Desa Sumberdadap, RT.6/RW.1
+-8.19739	112.02186	35	Beauty and barber	Naf Henna Art	Jl. Raya Puser No.70, RT.06/RW.01
+-8.19767	112.04887	63	Other places	El furniture	desa maron kademangan
+-8.19768	112.04887	20	Shop	Mebel Orlando	dusun Krajan desa maron rt 01 rw 04 kec. kademangan ( Mebel
+-8.19793	112.04199	30	Shop	Manggala Karya Meubel	Jl. Trisula
+-8.19821	112.02382	5	School	MTsN 8 Tulungagung	Jl. Gang kecil Timur Mtsn8
+-8.19885	112.02148	16	Shop	Riduwan azhar furnitur	Tulungagung
+-8.19898	112.05491	46	Shop	Arkana Mebel Furniture	desa maron dusun Krajan kec Kademangan kabupaten Blitar Jati
+-8.19898	112.05491	46	Shop	mahkota mebel cv	ds maron
+-8.19898	112.05491	48	Shop	SM MEBEL Blitar	Ds. maron kecamatan. kademangan
+-8.19939	112.04329	33	Other places	Akbar Sablon dan Konveksi	Jl. Trisula
+-8.19961	112.05177	43	Shop	Mebel jati aji	Jl. Trisula No.65

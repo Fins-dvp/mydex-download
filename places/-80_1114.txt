@@ -1,0 +1,807 @@
+-7.90002	111.42592	10	Sport	Samsak Custom GGC	Jl. Sidomakmur, RT.03/RW.01
+-7.90031	111.42567	30	Health	Parigi Sunat Ponorogo	Jln.sutonolo RT/RW : 03/01 Ds.Ngrandu Kec.Kauman
+-7.90038	111.46879	5	Mosque	Masjid Al Hikmah	Jl. Wibisono Jl. Sanan
+-7.90044	111.46171	31	Car and motorbike	Andira Variasi Mobil	Jl. Laksamana Yos Sudarso No.66
+-7.90072	111.49704	61	Other places	Pacitan	Ponorogo
+-7.90109	111.49244	37	Sport	Lapangan Futsal Universitas Darussalam	Ponorogo
+-7.90116	111.40205	47	Shop	AamShop Berkah	Jalan sutonegoro No.45 A, RT.2/RW.1
+-7.90172	111.49181	24	School	ISID Gontor	Siman
+-7.90178	111.47041	10	Shop	Anka Studios	Jalan Wibisono 3
+-7.90194	111.40618	22	Restaurant	Warung kuliner madev	Jl. Sutonegoro
+-7.90200	111.46170	7	Cafe	Warung Kopi Bangjo	Jalan Raya Trenggalek - Ponorogo No.351 Beton
+-7.90208	111.40736	28	Restaurant	Pasar Condong	Ponorogo
+-7.90213	111.40667	37	Shop	Geje apparel	Ponorogo
+-7.90214	111.40642	9	Shop	Room Thrift	Dsn. Candi 001/001
+-7.90224	111.46332	38	Other places	Griya dhuwung	jalan puntodewo
+-7.90225	111.49204	4	School	Universitas Darussalam - UNIDA Gontor	Siman
+-7.90237	111.40813	44	Other places	Rahill Snack and Catering	Ponorogo
+-7.90237	111.49155	18	School	Darussalam University	Ds. Demangan Kec. Siman Jawa Timur
+-7.90237	111.49218	39	Other places	LAZISWAF UNIDA Gontor	Gedung Terpadu Lantai II, Siman
+-7.90238	111.44933	13	Restaurant	TOKO PAKAN Ternak	Dukuh Krajan Desa PENGKOL Kecamatan KAUMAN
+-7.90245	111.46173	16	Shop	Mustika Reog Ponorogo	Jalan Raya Ponorogo Pacitan Dengok Ponorogo
+-7.90256	111.49147	39	Other places	Darussalam Institute of Islamic Studies	Siman
+-7.90260	111.46185	7	Restaurant	SURYAmart Ndengok	Jl. Dengok
+-7.90261	111.41109	21	Health	Puskesmas Ngrandu	Ngrandu
+-7.90272	111.46401	35	Other places	Pengacara Perceraian W. Sidik Rastra Hendra	Jl. Sri Gading
+-7.90279	111.49016	36	Sport	Lapangan Basket Universitas	Ponorogo
+-7.90293	111.41519	30	Restaurant	Pentol Kuah Pak Rin	Jl. Raya Ngrandu, RT.1/RW.2
+-7.90294	111.46185	15	Bank	BRI Unit Dengok	Dengok
+-7.90299	111.46165	47	Restaurant	Depot Sari Nikmat	Jl. Raya Dengok - Pacitan No.269
+-7.90302	111.46169	65	Travel	Danata Travel	Jl. Ponorogo - Pacitan KM.2
+-7.90341	111.49054	7	Hotel	Darussalam University Hotel	Ponorogo
+-7.90345	111.46168	6	Restaurant	Sate Gule Kambing Moro Marem	Jl. Ponorogo - Trenggalek No.1, RT.1/RW.RW
+-7.90346	111.46169	10	Shop	G-Vape Service	Utara Lampu merah dengok barat, Jl. Dengok jalan
+-7.90348	111.49057	52	Other places	Centre for Islamic and Occidental Studies	Ponorogo
+-7.90351	111.45910	51	Mosque	Masjid Gontor	Ponorogo
+-7.90351	111.46168	16	Shop	Toko Kaca & Aluminium Maju Karya	Jalan Laksamana Yos Sudarso
+-7.90351	111.48672	41	Other places	Kali Srabah	Ponorogo
+-7.90351	111.49029	28	Other places	Unida Gontor Inn	Ponorogo
+-7.90362	111.46181	4	Shop	Toko Kaca & Aluminium Maju Karya	Jalan Laksamana Yos Sudarso
+-7.90372	111.46179	8	Shop	Zona petshop ponorogo	Jl. Ponorogo - Pacitan Jl. Dengok
+-7.90378	111.46140	63	Beauty and barber	Potong Rambut Dengok	Jl. Ponorogo - Trenggalek, RT.1/RW.1
+-7.90384	111.46125	31	Restaurant	Singgah Selalu Cafe and Restaurant	Jl. Dengok No.354
+-7.90385	111.42483	28	Shop	Pondok Laptop Ponorogo	Ds.Ngrandu Kec.Kauman
+-7.90385	111.42483	5	Restaurant	Pentol Kuah Pak Rin Ngrandu	Raya Ngrandu
+-7.90441	111.46135	34	Other places	Optik Cakra	Jl raya Ponorogo Pacitan Dengok
+-7.90443	111.46144	20	Cafe	Angkringan Sankita Ria	Jl. Ponorogo - Pacitan Jl. Dengok No.9
+-7.90452	111.46195	17	Mosque	Masjid Jami Trenggalek	Ponorogo
+-7.90453	111.46122	10	Hotel	Sankita Ponorogo	Jalan Laksamana Yos Sudarso 9
+-7.90454	111.46164	38	Restaurant	Kedai Kita	Ponorogo
+-7.90475	111.46165	-20	Gas station	SPBU Pasti Pas Pertamina Madusari Dengok	Jl. Ponorogo - Pacitan No.9
+-7.90495	111.46119	72	Other places	Hidayah Egg	Ponorogo
+-7.90521	111.46255	11	Restaurant	Warung Makan Sederhana Mba	Ponorogo
+-7.90544	111.46110	58	Other places	Laundry INAYAH Ponorogo	Jl. Ponorogo - Pacitan No.A8
+-7.90570	111.46065	68	Other places	Diamor Wedding Organizer	Jalan Madusari 9
+-7.90572	111.46111	0	Shop	Toko Gordyn Fadila	Jl. Ponorogo - Pacitan
+-7.90573	111.46091	15	Hospital	Klinik Medis D'Ngok	Majasem Madusari Siman
+-7.90588	111.45726	25	Mosque	Masjid Jami' Gontor 2	Ponorogo
+-7.90592	111.46080	11	Shop	Laa Syakka Hijab	Perum Pesona
+-7.90593	111.46082	12	Government office	Perumahan Pesona Madusari	Ruko perum pesona Jl. Madusari II No.17 no 9 A
+-7.90593	111.46301	58	Other places	Seratus	Jl. Ponorogo - Trenggalek No.347, RW.Rt1/Rw1
+-7.90594	111.46087	10	Cafe	Angkringan alfa	Jl. Ponorogo - Pacitan No.83
+-7.90600	111.46287	47	Car and motorbike	AHASS NUSA	Jalan Jenderal Sudirman 11
+-7.90600	111.46288	4	School	SMAN 1 Ngrayun	Jl. Jenderal Sudirman, Desa Selur, Kec. Ngrayun
+-7.90603	111.46084	7	Shop	Toko Raja Murah	Perum Pesona Madusari Jl. Ponorogo - Pacitan No.B5, RT.1/RW
+-7.90615	111.46078	40	Restaurant	Wen Cake and Bakery	Jl. Nasional 3 No.14
+-7.90627	111.46081	22	Health	RSUD .Dr.HARJONO Ponorogo	Jl.raya ponorogo -pacitan
+-7.90627	111.48470	14	Bank	Teras BRI Pasar Bajang	Pasar Bajang
+-7.90639	111.45904	7	Mosque	Pondok pesantren Gontor 2	Madusari Siman
+-7.90641	111.45906	28	Shop	Latansa Convection and Distro	Ponorogo
+-7.90645	111.46451	24	Shop	Daw Stores	Jl. Sri Rahayu
+-7.90671	111.44134	29	Other places	CV. Bringin Sejahtera	Sambeng Bringin Kauman
+-7.90677	111.46042	52	Other places	Pondok Modern Darussalam Gontor Putra	Madusari, Siman
+-7.90718	111.46061	3	Restaurant	Pawon Dengok	Jl. Ponorogo - Pacitan No.18
+-7.90765	111.44246	14	Restaurant	Rm Sri Rejeki	3CRR+WXP, Jl. Raya Bringin, RT.1/RW.2, Krajan, Bringin, Kec
+-7.90766	111.48595	-12	Gas station	SPBU Bajang	Selewut Bajang Mlarak
+-7.90793	111.44237	33	Other places	PT MAS	Jl. Raya Bringin, RT.01/RW.02
+-7.90800	111.46028	27	Shop	Toko Buah Aji Jaya	Jln ponorogo_pacitan dengok,Madusari,siman,ponorogo
+-7.90800	111.46028	32	Other places	Anugrah diesel ponorogo	Jln raya ponorogo pacitan utara perempatan dengok
+-7.90800	111.46028	49	Other places	tya salon ponorogo	jln raya ponorogo pacitan Madusari siman
+-7.90800	111.46028	50	Other places	Abbasy Refleksology	Jln Raya Ponorogo - Pacitan
+-7.90800	111.48555	71	Other places	UD Anugerah Roda Mulia Transport	Jl. Raya Siman No.km 6
+-7.90800	111.48578	7	Cafe	SOCMED Coffee Break	Utara SPBU siman
+-7.90845	111.48546	7	Restaurant	Makaroni Bulan Sabit Ponorogo	Jln. Pengkeran RT 02/RW 02 Dukuh 4 Desa Demangan, Kecamatan
+-7.90884	111.45481	5	Restaurant	Tiwul & Gatot Instan Sistava	Dkh.Grenteng Ds.Ngampel Kec.Balong Kab.Ponorogo
+-7.90889	111.45480	14	Restaurant	Tiwul Dan Gatot Instan "Andita"	Dkh.Grenteng Ds.Ngampel Kec.Balong Kab.Ponorogo
+-7.90924	111.48531	65	Other places	Kantor IKPM Cabang Ponorogo	Ponorogo
+-7.90933	111.44192	38	Restaurant	UD. Hasil Bumi	Jl. Raya Bringin, RT.02/RW.0
+-7.90937	111.46634	60	Other places	Celline Laundry	Jl. Dusun Pandanderek, RT.15/RW.7
+-7.90944	111.48612	23	Mosque	Masjid Besar ISID Gontor	Siman
+-7.90944	111.49071	10	Travel	Raya Trans	Kepuh Rubuh Kel., Siman, Ponorogo, Indonesia
+-7.90945	111.46738	6	Restaurant	Istana Lesehan Warock Warrent Caffe	Jl. Diponegoro
+-7.90961	111.49077	21	Travel	Warkop Ridho Boh Boto	Unnamed Road
+-7.91040	111.49072	37	Car and motorbike	Baitul Motor	Ponorogo
+-7.91068	111.48482	10	Travel	Raya Trans	Kepuh Rubuh Kel., Siman, Ponorogo, Indonesia
+-7.91109	111.48699	50	Car and motorbike	Udam Jaya Bengkel	Kepuhrubuh Siman
+-7.91162	111.46801	32	Other places	Pesantren Tahfizh Alam Quran	Pandanarum
+-7.91166	111.45831	55	Other places	Gudang Bulog Madusari	Jalan Raya Ponorogo - Pacitan Km.7
+-7.91195	111.42776	41	Other places	Gunung Daloko	Ponorogo
+-7.91235	111.47002	49	Other places	PUTRA Teknik	Jalan Jendral a Yani 137
+-7.91275	111.49146	48	Other places	NINUK Tailor	Jalan Sultan Agung 8
+-7.91297	111.43320	4	Shop	Pesantren Darut Tilawah	Muneng, Balong
+-7.91327	111.47253	14	Restaurant	Telur Asin Kang Pri Ngabar	Jln. Sunan Gunung Jati
+-7.91342	111.42469	36	Hospital	Puskesmas Sukosari	JL. Sukosari
+-7.91365	111.49110	31	Other places	Sanggar Komputer	Jl.Sultan trenggono dukuh krajan, RT.:03/RW.:01
+-7.91403	111.48362	18	Restaurant	Rumah Makan Kampung Dawet	Ponorogo
+-7.91408	111.42232	29	Other places	MM audio sound system	karanggayam, sukosari, kauman
+-7.91432	111.48356	8	Shop	Panah Sakti	Jl. Ki Ageng Kutu, RT.02/RW.02
+-7.91447	111.40221	3	School	Mtsn 4 Ponorogo	Jalan Kembang Sore,Demangan,Desa Karanglo Kidul
+-7.91505	111.48341	33	Restaurant	Rumah Makan Bumbu Griyo	Ponorogo
+-7.91511	111.45911	17	Cafe	Grenteng	Ponorogo
+-7.91550	111.44100	6	School	MI Darul Fikri	Jalan Pesantren
+-7.91558	111.46696	66	Other places	Toha Property	Jalan Walisongo 1
+-7.91576	111.44091	72	Other places	Imam Lele	Ponorogo
+-7.91615	111.45636	37	Other places	Pemdes Ngabar Kec. Siman Kab. Ponorogo	Desa Ngabar Kec. Siman Kab. Ponorogo
+-7.91621	111.47274	34	Mosque	Masjid Ar-Rahmah	Jl. Wali Songo No.114
+-7.91622	111.48507	15	Restaurant	Dukuh Caru Bajang Mlarak	Cari Bajang Mlarak
+-7.91637	111.45423	27	Other places	Galeri Reyog Suromenggolo	rt.4 rw.1, dusun grenteng, desa
+-7.91639	111.45427	28	Other places	Ud. Suromenggolo	Jalan tirtosuro dsn. Grenteng Area Sawah/Kebun Ngampel Balon
+-7.91650	111.47424	22	Restaurant	Tetes Tebu Murni Pak Maryono	Jl. Wali Songo No.98, RT.2/RW.02
+-7.91650	111.49034	23	Sport	ARBA SPORT	RT.02/RW.02
+-7.91652	111.47459	15	Minimarket	Ngabar Business Center	Ponorogo
+-7.91655	111.47449	4	Bank	BMT Ngabar	Jl. Wali Songo
+-7.91658	111.47451	53	Other places	lefancyinterior_ponorogo	Jl Gunoseco
+-7.91665	111.47417	5	Pharmacy	Apotek Safa Marwa	Jl. Wali Songo No.73
+-7.91692	111.48887	17	Mosque	Masjid Purbakala, Setono, Jetis	Ponorogo
+-7.91694	111.48871	45	Other places	LazisnuMlarak	Ponorogo
+-7.91709	111.45309	14	Sport	Grc Cup 1 Grenteng Volly Ball	Dukuh Grenteng Ngampel Balong Ponorogo
+-7.91713	111.49446	10	Government office	Desa Bajang Mlarak Ponorogo Jawa Timur	jl wisnu no. 8 Bajang Mlarak
+-7.91717	111.48771	39	Other places	Desa Siwalan	Desa Siwalan Mlarak Ponorogo Jawa Timur
+-7.91726	111.47668	29	Car and motorbike	Joss Motor Auto Service	Jl. Wali Songo No.60
+-7.91735	111.48428	7	Cafe	Warung Kopi Sor Tower	Jl. Raya Jabung - Mlarak
+-7.91747	111.48271	28	Other places	Al qalam sablon	Jabung mlarak
+-7.91759	111.48265	8	Restaurant	Dawet Jabung	Jl. Raya Jabung - Mlarak
+-7.91761	111.47419	28	Other places	Pondok Pesantren Wali Songo	Jl. Sunan Kalijaga
+-7.91763	111.43086	9	Shop	Hasanah Pigura Kaligrafi	muneng balong ponorogo
+-7.91777	111.49374	14	Restaurant	Pasar Bajang	"Gandu, Mlarak"
+-7.91778	111.49395	6	Sport	kedaipramuka.net Office	RT/RW 1/1 Dusun Jetak Desa Bajang Kec. Mlarak
+-7.91780	111.47418	5	School	Institut Agama Islam Riyadlotul Mujahidin	Jl. Sunan Kalijaga Ds
+-7.91782	111.48275	33	Other places	Pondok Pesantren Al-Muqoddasah Mlarak Gontor Ponorogo	Jetis
+-7.91783	111.49379	14	Restaurant	Pasar Bajang	"Gandu, Mlarak"
+-7.91796	111.48428	93	ATM	Bank BRI CRM Pasar Bajang	Jl. Raya Jabung - Mlarak
+-7.91797	111.48380	8	Restaurant	Rumah Makan Modern	Jl. Raya Jabung - Mlarak, RT.01/RW.02
+-7.91804	111.48433	37	Shop	Sheptian Fashions and Shoes	Jl. Raya Jabung - Mlarak
+-7.91819	111.48257	22	Shop	Enggeng Cell	Jl. Ki Ageng Kutu, RT.02/RW.02
+-7.91820	111.48264	60	Other places	Lion Parcel Mlarak	Jl. Ki Ageng Kutu, RT.02/RW.02
+-7.91833	111.45582	39	Other places	Kali Genting (vattendrag i Indonesien, Jawa Timur)	Ponorogo
+-7.91834	111.48570	3	Restaurant	Nafisa Roti and Snack	Jl. Raya Jabung - Mlarak, RT.02/RW.01
+-7.91835	111.47270	26	Mosque	Musholla Ash Shiraat	Ponorogo
+-7.91842	111.48624	6	Restaurant	Bakso Mie Ayam Barokah	Jl. Raya Jabung - Mlarak, RT.01/RW.01
+-7.91847	111.48253	31	Cafe	Dawet Jabung Ratu Ayu	Jl. Ki Ageng Kutu
+-7.91848	111.48711	4	Restaurant	Bakso & Mie Ayam Trisno Roso	Caru, Jl. Raya Jabung - Mlarak, RT.02/RW.01
+-7.91849	111.48475	27	Beauty and barber	Panda Salon	Jl. Raya Jabung - Mlarak No.1, RT.1/RW.2
+-7.91854	111.47283	33	Other places	Kalijaga Outdoor	Jl. Sunan Kalijaga
+-7.91862	111.48763	6	Shop	Top Mode Jabung	Jl. Raya Jabung - Mlarak, RT.1/RW.1
+-7.91866	111.49173	26	Pharmacy	KUK La-Tansa Gontor	Jalan Raya Mlarak 151
+-7.91869	111.47389	61	Other places	Jasim Interior Furniture	Jl. Sunan Kalijaga
+-7.91875	111.48987	4	Restaurant	Pak Yanto	Jl Raya Bajang Mlarak Ponorogo
+-7.91875	111.48987	52	Other places	Sableng Production	Ds. Bajang kec. Mlarak kab. Ponorogo prov. Jawa timur
+-7.91881	111.49020	58	Car and motorbike	Tambal Ban Aneka Usaha	Ponorogo
+-7.91882	111.49055	14	Shop	Abian Florist Ponorogo	Jalan Raya Mlarak 18
+-7.91909	111.49393	40	Other places	CV. ILHAM MOTOR / Rental Mobil dan Bengkel Mobil Gandu Mlarak Ponorogo	Jl.Dahlia20, Gandu Mlarak
+-7.91917	111.49480	5	Shop	HALTE DATA Cellular	Jalan Raya Mlarak 151
+-7.91922	111.48202	26	Shop	Awidiya Ningsih Nasa	Ponorogo
+-7.91922	111.48206	4	Restaurant	Warung Bakso Bogel	Jalan Raya Dusun I, RT.02/RW.01
+-7.91925	111.49470	34	Hospital	Klinik Dr. Wegig Widjanarko	Jl. Raya Jabung - Mlarak, Jetak, Bajang
+-7.91930	111.40848	6	Shop	Tira Jaya PS	Jl. Sumoroto
+-7.91934	111.49557	50	Other places	Kharisma Photo Studio	Jalan Raya Jabung - Mlarak, RT.02/RW.01
+-7.91945	111.49364	14	Shop	Rumah Belanja Asy Syifa	Gandu Mlarak
+-7.91948	111.49718	28	Other places	POLSEK Mlarak - Ponorogo	Jl. Mlarak Sambit
+-7.91950	111.47529	11	Shop	JASIM Interior Design	Jalan Sunan Kalijaga 9
+-7.91952	111.49696	47	Cafe	Thai tea chagocha	Jl. Raya Jabung - Mlarak No.99
+-7.91954	111.49680	19	Shop	Asyifa Rubelga	Jalan Raya Gandu Mlarak Ponorogo
+-7.91954	111.49680	20	Shop	Fadela Frozen Food	Gandu Kel., Mlarak, Ponorogo, Indonesia
+-7.91954	111.49680	23	Restaurant	Griyo duren ponorogo	Jalan Gandu 1
+-7.91954	111.49680	49	Car and motorbike	Dunia Mekanik	jl. Dahlia Gandu Mlarak Ponorogo
+-7.91956	111.49423	42	Other places	Pasar Tradisional Gandu Mlarak	Ponorogo
+-7.91958	111.49643	7	Restaurant	Depot Barokah	Jl. Raya Jabung - Mlarak, RT.01/RW.01
+-7.91958	111.49725	3	Restaurant	Syarifah Centre	Jl. Raya Jabung - Mlarak
+-7.91963	111.49792	7	Restaurant	Warung Nasi Bu Boirah	Jl. Raya Jabung - Mlarak, RT.01/RW.01
+-7.91966	111.47515	69	Other places	MI Mambaul Huda Ngabar	Jl. Sunan Kalijogo, Ngabar, Siman
+-7.91983	111.43807	67	Other places	Rohim Kaligrafi Ponorogo	Dukuh Krajan RT 003/RW 002, Desa Muneng, Kec. Balong
+-7.92004	111.48215	54	Other places	Azam Hotspot	Ponorogo
+-7.92005	111.49700	35	Restaurant	Warung Makan Bu Surati	Ponorogo
+-7.92058	111.49400	5	Shop	Fadela ATK	Jl. Sedapmalam
+-7.92074	111.49993	35	Other places	Darussalam Gontor Stadium	Gontor 1
+-7.92080	111.49439	37	Cafe	Kopi Kang Shi	Jalan Sedapmalam, RT.1/RW.1
+-7.92082	111.49753	6	Hotel	Wisma IKPM	Desa Mlarak Gontor
+-7.92092	111.48023	3	Cafe	Warkop President	Jl. Suko Sari
+-7.92111	111.41888	36	Other places	Bukit Dungkul	Ponorogo
+-7.92186	111.49701	37	Restaurant	Pabrik Roti La Tansa Gontor	Jl. Menur, RT.02/RW.01
+-7.92192	111.49782	11	Mosque	Masjid Al-Ikhtiar	Ponorogo
+-7.92226	111.46838	23	School	SMA Muhammadiyah 3 Ponorogo	Jalan Jenderal Sudirman 72
+-7.92226	111.49946	0	School	PAS Baitul Qur'an Kampus 1	Jl. Jkt No.2
+-7.92233	111.47973	62	Other places	Bengkel Las karya esa	Jl. Jamkhasari
+-7.92246	111.45354	2	Health	Klinik Harapan Bunda Ponorogo	Ngampel, Balong
+-7.92254	111.46848	16	Restaurant	Toko Roti Bethesda	Jalan Jenderal Sudirman 81
+-7.92260	111.45356	39	Car and motorbike	HOKKY KACA FILM Ponorogo	Jalan Ponorogo - Pacitan Desa Balong, Kec Balong.Kab Ponorog
+-7.92270	111.48108	37	Other places	Al qalam sablon	Jabung mlarak
+-7.92287	111.49699	50	Other places	SDN Gontor	Jl
+-7.92289	111.47858	2	Restaurant	Makaroni Bulan Sabit Ponorogo	Jln. Pengkeran RT 02/RW 02 Dukuh 4 Desa Demangan, Kecamatan
+-7.92294	111.47913	9	Government office	Balai Desa Demangan Siman Ponorogo	Balai Desa Demanga
+-7.92318	111.46873	19	Restaurant	Nam putra group	Jalan Jenderal Sudirman 78
+-7.92318	111.46904	15	Mosque	Masjid Muhammadiyah Baitul Makmur Josari	Jalan Jendral Sudirman
+-7.92321	111.46949	50	Other places	Kantor Urusan Agama (KUA) Jetis	Ponorogo
+-7.92330	111.46878	2	Cafe	Warunkwowkwb_png	Jalan Jenderal Sudirman 75
+-7.92332	111.49428	11	Restaurant	Dawet Jabung DANIS DJ	Jalan Ki Ageng Kutu, utara perempatan jabung
+-7.92335	111.49603	39	Other places	CV. Ilham Motor	Jalan Dahlia, RT.1/RW.1
+-7.92347	111.48526	21	Mosque	Masjid Al Muhtarom	Jl. Werkudoro No.64
+-7.92353	111.46891	5	Shop	Optik Surabaya	Jalan Jenderal Sudirman 65
+-7.92353	111.48273	56	Other places	BM.Agung Genteng Wringinanom Ponorogo	jalan werkudara
+-7.92353	111.48273	68	Other places	Jilbab murah dan berkualitas	Jalan Werkudoro 3
+-7.92353	111.49905	5	Hotel	Wisma Darussalam Gontor	Pondok Modern Darussalam Gontor
+-7.92358	111.46892	27	Government office	IPSI Kabupaten Ponorogo	Jalan Jenderal Sudirman 66
+-7.92359	111.49600	7	Car and motorbike	ILHAM OLIE Ganti oli Gratis Perawatan Mobil	Jl. Raya, Gandu Mlarak Ponorogo (Timur Pasar Gandu, Kanan Ja
+-7.92361	111.49843	36	Other places	Gedung Saudi Gontor	Gontor
+-7.92369	111.46809	22	Mosque	Musholla Al Hidayah	Turi I, ds
+-7.92374	111.47783	37	Park	Black Garden	Siman
+-7.92379	111.46904	67	Other places	Kanalindonesia.com	Jalan Jenderal Sudirman 58
+-7.92395	111.48070	28	Car and motorbike	Genius Service Matic dan Injeksi	Dkh jabung, RW.2
+-7.92402	111.46819	25	Restaurant	Putra Alam Nursery	Ponorogo
+-7.92414	111.46951	6	Government office	Kantor Desa Wonoketro	Jalan Jenderal Sudirman 381
+-7.92436	111.49859	18	Government office	Balai Desa Gontor	Ponorogo
+-7.92474	111.46930	45	Bank	KBPR JETIS	Jalan Jenderal Sudirman 701
+-7.92475	111.42747	24	Shop	Omah Interior Ponorogo	Jl. Sadewo, Desa Tatung, Balong
+-7.92483	111.48032	39	Cafe	Lin Coffe	Unnamed Road
+-7.92487	111.42033	3	Sport	Prengguk Floating Village	sedarat balong ponorogo
+-7.92488	111.45801	27	Other places	Sablon Kemasan Ponorogo	Jl. Suwatu RT. 4 RW. 2 Doyong Gempol
+-7.92489	111.48021	9	Shop	SEGTI CAT	Jl. Pengkeran No.1
+-7.92498	111.43925	29	Mosque	Masjid Darul Istiqomah	Jl. Sadewo
+-7.92514	111.49535	34	Shop	Kios Wawa	Jl. Nusa Indah No.20
+-7.92515	111.47297	68	Other places	Kebuli Ponorogo	Jl. Ustad Sabarudin No.23
+-7.92521	111.47059	39	Other places	Nizam Tirta Wash Laundry Jetis Ponorogo	Jl. KH. Mohammad Naim
+-7.92523	111.49506	43	Other places	Pondok Pesantren Darur Rohmah	Ponorogo
+-7.92534	111.48045	17	Cafe	Waroeng Erna	Jl. Nakulo, RT.01/RW.01
+-7.92539	111.45276	34	Travel	Paralayang Tatung	
+-7.92542	111.46942	24	Restaurant	Tasty Crab Ponorogo	Desa, RT.01/RW.01
+-7.92561	111.45061	50	Other places	Puskesmas Ngampel	Ponorogo
+-7.92568	111.49958	42	Clinic	Tukang Gigi Gontor	dkh
+-7.92576	111.47040	6	Shop	Semangatcomputer	Jalan Jendral Sudirman No.321
+-7.92583	111.47030	19	Shop	Banyumilistore	Jalan Raya Ponorogo-Trenggalek 4
+-7.92586	111.46857	27	Other places	SD Negeri Turi	Turi Jetis Ponorogo
+-7.92587	111.45226	38	Cafe	Warung Tepo Lek Bingat	Ponorogo
+-7.92604	111.45174	24	School	TK Dharma Wanita Ngampel Balong	Desa Ngampel
+-7.92604	111.47915	41	Shop	DONNY 88	Jalan Ki Ageng Kutu 43
+-7.92609	111.45195	31	Restaurant	Depot Sate Gule Kambing Bu Jamali	Jl. Nasional III RT. 2 RW. 3 Krajan
+-7.92616	111.47034	45	Other places	Eko Dealer Honda	Jalan Jenderal Sudirman 11
+-7.92617	111.47977	69	Other places	MwcNu Siman	Jalan Ki Ageng Kutu 53
+-7.92617	111.48022	7	Shop	DJS MART	Jalan Ki Ageng Kutu 21
+-7.92622	111.47296	33	Other places	X-TEN Shop Ekspres Jetis Ponorogo	Jl. Ustad Sabarudin No.19, RT.02/RW.01
+-7.92627	111.47061	64	Other places	dr. Freni Nawangwulan RT	Jl. Ponorogo - Trenggalek
+-7.92634	111.47892	38	Other places	Panah Sakti Ponorogo	Jalan Ki Ageng Kutu 2
+-7.92652	111.47860	2	School	Jagoan Ahe	Jalan Menur 2
+-7.92663	111.45625	41	Other places	Whusnet Ponorogo	Jl.Waseso Aji RT 01 RW 01 Doyong, Ngampel
+-7.92669	111.46869	39	Shop	endica canary	Jl. Sunan Kalijaga No.12
+-7.92669	111.47107	20	Cafe	Angkringan masD	Jl. Kh. Ridwan Hadjir No.329
+-7.92671	111.47071	0	School	MTsN 1 Ponorogo	Jl. Jendral Sudirman No. 24 A Jetis Ponorogo, Josari, PONORO
+-7.92684	111.46918	36	Sport	Fitri's Sports	Ponorogo
+-7.92695	111.47121	50	Other places	Utomo Tani	jl kh asngari josari jetis ponorogo
+-7.92707	111.46669	18	Government office	Desa Turi Jetis Ponorogo	Ponorogo
+-7.92710	111.47942	2	Shop	Pondok Jati Jeporo Demangan	Demangan, Siman, rt. 02 rw. 01
+-7.92712	111.49854	58	Other places	Perpustakaan OPPM Pondok Modern Darussalam Gontor	Gontor 1
+-7.92714	111.47268	63	Other places	PAUD Merak. Kompleks Pendopo Kabupaten Ponorogo. Jl. Aloon-aloon utara	Jalan Aloon-aloon utara
+-7.92715	111.49736	32	Sport	Lapangan Windu Mania	Ponorogo
+-7.92718	111.47069	13	Restaurant	Aditama Farm	Jl. Jenderal Sudirman No.24
+-7.92718	111.47069	15	Restaurant	Aditama_Jetis	Jalan Jenderal Sudirman 24
+-7.92732	111.49963	38	Other places	Gontor Putra 1	ponorogo pondok gontor 1
+-7.92733	111.47272	40	Other places	Kantor Camat Jetis	Ponorogo
+-7.92736	111.47385	58	Other places	Madin Miftahunnajah	Josari Jetis Ponorogo 63473
+-7.92739	111.47290	27	Restaurant	RM Artomoro	Ponorogo
+-7.92753	111.47168	36	Restaurant	BFC	Jl. Nasional 3
+-7.92766	111.48190	7	Mosque	Masjid Al Mu'min Nglawu	Jl. Puntodewo No.3, RT.01/RW.02
+-7.92779	111.47105	25	Sport	Lapangan Josari	Ponorogo
+-7.92785	111.49834	37	Other places	Menara Masjid Gontor	Ponorogo
+-7.92786	111.48945	34	Other places	Setrika uap Dragon Mas	Jl. Kenongo
+-7.92790	111.47163	34	Other places	mtsn1_ponorogo_jetis	Ponorogo
+-7.92806	111.47190	18	Government office	Kua Jetis Ponorogo	Jetis
+-7.92816	111.49805	12	Mosque	Masjid Jami' Pondok Modern Darussalam Gontor	Gontor Putra, Ponorogo Sub-District
+-7.92816	111.49870	28	School	BPPM Pondok Modern Darussalam Gontor	Ponorogo
+-7.92822	111.47232	59	Car and motorbike	Bengkel Tiar Motor	Jl. Ponorogo - Trenggalek, RT.01/RW.01
+-7.92823	111.45835	63	Other places	Remove Division	Jl. Raya Ngampel RT. 2 RW. 1 , Doyong
+-7.92827	111.47561	27	School	PKBM Karya Usaha Kecamatan Jetis	Jl. Jawa
+-7.92831	111.47133	26	Other places	Smpn 1 Jetis Ponorogo	Jalan Jenderal Sudirman 28a
+-7.92831	111.47265	17	Mosque	Masjid Al-Akbar	Ponorogo
+-7.92838	111.49692	26	Mosque	Mushola Darussholihin	Pundungroto Gontor-Ponorogo Jln. Jakarta 05. Rt:1 Rw:2
+-7.92840	111.49905	31	Other places	Ma'had Al-Muqoddasah Li Tahfizhil Qur'an	Ma'had Al Muqoddasah Li Tahfizhil Qur'an, Nglumpang, Mlarak
+-7.92841	111.47224	42	Other places	Koramil Jetis	Ponorogo
+-7.92851	111.49993	63	Other places	Darussalam Recording Studio	Ponorogo
+-7.92858	111.47242	29	Bank	BPR RASUNA Cabang Jetis	National Rte 3
+-7.92859	111.47130	39	Other places	Lab. Komputer - Smpn 1 Jetis	Jetis
+-7.92859	111.47149	1	School	Sdn 1 Josari-Jetis Ponorogo	Jalan Jenderal Sudirman 28
+-7.92863	111.47410	49	School	MI Tahfidz & Sains AL-Manshur	Utara Jenang Mirah Ds. Josari Kec. Jetis
+-7.92863	111.47820	36	Cafe	Warung Kopi Biru	Ponorogo
+-7.92875	111.49896	37	Other places	Pondok Modern Darussalam Gontor	Putra I
+-7.92894	111.40208	62	Other places	Sup Rayon Pondoklor	Perumahan Ringin Putih Permai B3
+-7.92914	111.49559	9	Mosque	Masjid Baiturrahmah Mambil	Mambil, Gandu, Kec. Mlarak, Kabupaten Ponorogo, Jawa Timur 6
+-7.92934	111.47102	29	Travel	Dyva Transport	Tempel Turi Jetis
+-7.92938	111.41042	8	Minimarket	Nur Iqbal	Jl. Sumoroto, RT.1/RW.2
+-7.92983	111.47810	34	Cafe	Warkop 35	Jalan S Sukowati
+-7.92985	111.47346	23	School	SMK Jetis 1	Dusun
+-7.93011	111.49976	23	School	Bapenta Baru Gontor	Ponorogo
+-7.93021	111.47772	5	Cafe	Angkringan Balindo	Jl. Ki Ageng Kutu
+-7.93035	111.48363	39	Other places	HappyCare Ponorogo Moms and Baby Spa	Dukuh Gendol, RT./RW/RW.: 001
+-7.93051	111.47899	7	Mosque	Masjid Baiturrohman Setono	Ponorogo
+-7.93052	111.49972	38	Other places	Gedung Satelit Pondok Modern Darussalam Gontor	Unnamed Road, Gontor, RW.1
+-7.93054	111.48434	62	Other places	Rampak Outdoor Gear	Ponorogo
+-7.93066	111.41491	34	Travel	Paralayang Tatung	
+-7.93071	111.47792	39	Other places	Pasar hewan Jetis Ponorogo	Jetis
+-7.93077	111.48551	41	Other places	Tegalsari	Jalan, RT.2/RW.Rawa 2, RT.2/RW.2
+-7.93087	111.49972	30	Other places	Pondok Pesantren	Gontor
+-7.93089	111.48042	44	Other places	Jembatan Shiratal Mustaqim - Tegalsari Ponorogo	Jalan Tegalsari-Setono
+-7.93095	111.48268	23	Church	Makam Mbah Kyai Kasan Besari	Ponorogo
+-7.93113	111.47744	43	Other places	Notaris PPAT Eka Apriyudi	Seberang Pasar Sapi, Jl. Raya Siman
+-7.93118	111.48296	5	Church	Desa Wisata Religi Tegalsari	Desa Wisata Religi Tegalsari
+-7.93122	111.48233	62	Other places	MTs MA Ronggowarsito Tegalsari	JL. KYAI AGENG MOH.BESARI
+-7.93123	111.47757	6	Government office	Desa Gupolo	Jalan Sukowati 18
+-7.93125	111.47746	49	Other places	Desa Jetis	Desa Jetis Kecamatan Jetis
+-7.93130	111.47940	48	Travel	Garasi Soer Pring	Dusun Setono Desa Tegalsari Jetis Ponorogo
+-7.93132	111.47491	46	Other places	Muhammadiyah Boarding School Jetis Ponorogo	Jl. Ponorogo - Trenggalek
+-7.93132	111.48956	42	Other places	Kali Kedungbawok	Ponorogo
+-7.93136	111.47732	6	Shop	Mitra Kencana Cell	Jalan Sukowati 18
+-7.93141	111.48290	14	Mosque	Masjid Besar Tegalsari	Wisata Masjid Kuno KH. Imam Besari
+-7.93141	111.48298	18	Mosque	Masjid Darussuban	Jl. Masjid
+-7.93158	111.47619	43	Other places	PASAR SAPI	Jetis
+-7.93159	111.48021	26	School	Sdn 2 Wonoketro	Jalan Kyai Taptojani 11
+-7.93161	111.47472	3	School	SMA Muhammadiyah 3 Ponorogo	Jalan Jenderal Sudirman 72
+-7.93164	111.47501	43	Other places	Puskesmas Jetis	Jalan Jendral Sudirman No.51, Jetis
+-7.93211	111.47697	14	Shop	HALTE DATA Cellular	Jl. Raya Jetis-Siman, No. 7A, Jetis, Ponorogo
+-7.93214	111.47884	30	Mosque	Darul Arqom	MI Ayam Jintap, Jalan Kyai Taptojani 1
+-7.93225	111.47588	7	Restaurant	Warung Jangkung	Jl. Ponorogo - Trenggalek, RT.02/RW.01
+-7.93239	111.47685	5	Restaurant	Salam Swalayan Jetis	Jl. Ki Ageng Kutu, RT.2/RW.2
+-7.93246	111.47699	14	Cafe	Angkringan 5758	Jetis
+-7.93248	111.47611	-14	Indomaret	Indomaret Jetis	Jl. Jend Sudirman Rt 00 Rw 00, Wonokerto, Jetis
+-7.93265	111.48029	12	Mosque	Masjid Baiturohmah Jintap	Bu tin kepala hd
+-7.93267	111.47609	32	Travel	PO Harapan Jaya	Jalan S. Sukowati Wonoketro Jetis
+-7.93268	111.47614	34	Restaurant	Depot Sederhana Pak Miskan	National Rte 3, RT.02/RW.01
+-7.93271	111.48038	57	Other places	PT. KSS Ponorogo	JL. KYAI TAPTOJANI NO.61 RT.002 RW.002 DUSUN JINTAP DESA WON
+-7.93275	111.47618	35	Restaurant	Nasi Lontong Tahu Bu Enog	Ponorogo
+-7.93275	111.47641	12	Restaurant	Prapatan,,paSar,,jEtisss	Jl Ponorogo - Trenggalek
+-7.93279	111.47684	28	Beauty and barber	Salon Rosana	Jl. Ki Ageng Kutu, RT.01/RW.01
+-7.93290	111.47654	32	Other places	Polsek Jetis	Jalan Jenderal Sudirman 2
+-7.93312	111.48117	64	Other places	Inkai Service ACDC	Jl. Kyai Taptojani, RT.03/RW.01
+-7.93315	111.47812	14	Mosque	Musholla Hidayatulloh Ngotok Jintap Jetis	Jl. K. Jayaniman Jintap Jetis Ponorogo
+-7.93335	111.47651	35	Restaurant	Sate Gule Kambing Sido Moro	Jl. S. Sukowati Desa Kutu Wetan Kec. Jetis
+-7.93336	111.48067	33	Other places	Pembolang Bee Farm	Jl. Kyai Taptojani
+-7.93341	111.47659	26	Cafe	Warung Kopi Perempatan Jetis	Jetis
+-7.93346	111.47614	10	Restaurant	Pasar Wage Jetis	Jalan Jendral Sudirman
+-7.93356	111.41840	59	Other places	Jln Watudakon	Jln Watudakon Prengguk Kidul
+-7.93358	111.47655	31	Restaurant	Warung Bu Garem	Jl. Gajahmada No.03
+-7.93361	111.46304	39	Other places	Kali Pentung (vattendrag i Indonesien, Jawa Timur)	Ponorogo
+-7.93381	111.47639	48	Other places	Kios Pupuk UD. TANI MULYA Ngasinan	Jalan Gajah Mada 6
+-7.93382	111.47629	31	Attraction	Stasiun Kereta Api	Ponorogo
+-7.93384	111.49902	6	Government office	Desa Mojorejo Jetis Ponorogo Jawa Timur	Ponorogo
+-7.93388	111.45010	3	Shop	Al Barokah	Jl. Bolo Dewo
+-7.93398	111.47623	49	Other places	Mertajaya Group	Jalan Gajah Mada 18
+-7.93403	111.49767	23	Sport	Lapangan Mojorejo Lestari	Ponorogo
+-7.93411	111.47726	32	Other places	Jago Juice Dan Es Teler	Jalan Raya Ponorogo-Trenggalek
+-7.93413	111.48089	38	Shop	Garasi Vespa 24A	MI Ayam Jintap, Jalan Kyai Taptojani 1
+-7.93420	111.49702	14	Park	Taman Mojorejo Lestari	Mojorejo
+-7.93474	111.48409	45	Other places	Madrasah Diniyah Al-Islamiyah Tegalsari	Dukuh Jinontro
+-7.93475	111.47766	31	Bank	Bank Jatim Jetis	Jalan Raya Ponorogo - Trenggalek
+-7.93477	111.47608	41	Cafe	Warung Kopi Mbahmin	Ponorogo
+-7.93478	111.47775	40	Other places	Kantor Pos Jetis	Jl. Ponorogo - Trenggalek
+-7.93516	111.43124	45	Health	Jas Hujan Bagus	jl raya ponorogo desa purworejo
+-7.93553	111.47574	9	Shop	CahayaHafidza & Brothers	Jalan Nakula 2
+-7.93567	111.48679	30	Car and motorbike	Bengkel Pradan Motor	Dkh.jinontro, RT.03/RW.02
+-7.93588	111.47891	48	Shop	BB Buana Baru	Jalan Raya Trenggalek - Ponorogo RT.04/RW.01
+-7.93591	111.47778	29	Other places	Isaku Niki	Jalan S. Sukowati No.22
+-7.93599	111.47872	51	Beauty and barber	May Salon	Jalan Raya Ponorogo-Trenggalek
+-7.93628	111.46069	46	Other places	Berl cosmetic ponorogo	jl. harjo pranoto RT. 1 RW. 1 JOSARI JETIS PONOROGO
+-7.93659	111.47944	7	Bank	Bank Mandiri	Jl. Suprapto Sukowati
+-7.93723	111.48868	41	Other places	Radiomatrixfm Ponorogo Indonesia	Desa Karanggebang Kecamatan Jetis
+-7.93737	111.48309	5	School	Panti Asuhan Al-Amin	Jl. Makali No.33
+-7.93740	111.47979	7	Cafe	Angkringan Surodeku 42	jln sukowati , jln raya ponorogo trenggalek timur pom jetis
+-7.93747	111.43306	55	Other places	Pangestu Design	Purworejo, Balong, Ponorogo Regency, East Java
+-7.93768	111.44961	47	Other places	Jasa Desain	Depan Masjid Darul Muttaqin, Jl. Punto Dewo
+-7.93778	111.46292	46	Other places	Cv sarana jaya angkasa	jalan kayu gede no 1 jawa timur
+-7.93801	111.48914	30	Other places	RA and MI Al-Jihad Karanggebang	Jl. Kalimantan No.18a
+-7.93807	111.48912	6	School	Yayasan Al-Jihad Ponorogo	Jl. Kalimantan
+-7.93822	111.48986	26	Other places	OSCAR Kaos dan Sablon	Jl. Kalimantan, RT.01/RW.01
+-7.93849	111.48121	53	Other places	Madrasah Diniyah Tarbiyah Ibtidaiyah Dipokerti	JL. Manggis, No. 24, Coper, Jetis
+-7.93870	111.48881	6	Cafe	Nawir coffe	Dusun karang asri karang gebang kecamatan jetis
+-7.93882	111.48625	19	Mosque	Masjid Al-Ikhlas Karanggebang	Karanggebang
+-7.93916	111.48872	45	Other places	Al Hasan Karanggebang Jetis Ponorogo	Jl. Kalimantan No.18a
+-7.93919	111.48132	22	Shop	Banyumilistore	Jalan Raya Ponorogo-Trenggalek 4
+-7.93919	111.48132	35	Other places	Mie Ayam Bakso Pak Di Ponorogo	jalan Trenggalek Ponorogo
+-7.93919	111.48132	40	Other places	Batara VISOR Ponorogo	Jalan Raya Ponorogo-Trenggalek 002
+-7.93923	111.48138	33	Travel	Nurti Cell	Jl. Mayjen Sukowati
+-7.93976	111.48736	6	Cafe	Warung Cokik	Rt 2 Rw 2
+-7.93978	111.48172	56	Other places	Foto Copy Tegalarum	Jl. Ponorogo - Trenggalek No.2, RT.3/RW.RW
+-7.94000	111.48194	20	Mosque	Masjid Muhammadiyah Tegalarum	Kutu Kulon
+-7.94015	111.44585	18	Pharmacy	Apotek Nur Rohmah	Dukuh Sumber Agung No.Rt/Rw 04/02
+-7.94023	111.48206	55	Other places	MTS Muhammadiyah 4 Jetis	Ponorogo
+-7.94030	111.48412	33	Government office	Makam Islam Tegalarum	Jalan Raya Ponorogo-Trenggalek
+-7.94032	111.48208	40	School	MA Muhammadiyah 3 Ponorogo	Ponorogo
+-7.94033	111.44543	30	Car and motorbike	Bintang Motor Ponorogo	Jalan raya Ponorogo - Pacitan, Balong
+-7.94035	111.48359	23	Shop	Toko Lampu Sugeng	Jalan Raya Ponorogo-Trenggalek
+-7.94045	111.48163	53	Other places	Arrofah Salon	Barat pom bensin kutu kulon
+-7.94062	111.47372	8	Restaurant	Warung Pentung Pak Nuri	Jl. Gajahmada, RT.1/RW.1
+-7.94085	111.48996	26	School	TK Dharma Wanita Karanggebang	Jl. Banda
+-7.94094	111.48254	37	Restaurant	Warung Nasi Pecel Malam	Ponorogo
+-7.94107	111.48275	20	Restaurant	Saladayujetis	Dukuh Jetis II, RT/RW 04/01, Desa Jetis, Kec. Jetis
+-7.94107	111.48275	23	Cafe	Warkop Bandrek Coper	Ponorogo
+-7.94107	111.48275	38	Other places	Pesantren Tahfizh Alam Qurán	Jalan Pandan Arum Desa Jetis
+-7.94107	111.48275	41	Other places	MIM 4 Jetis Ponorogo	Tempel Turi Jetis
+-7.94107	111.48275	44	Car and motorbike	U-Winfly SAE Jetis Ponorogo	Jl. Sukowati no. 4 Perempatan Pasar Jetis
+-7.94107	111.48275	49	Other places	Toko Pertanian Master Tani	Toko Master Tani Jl. Gajahmada RT/RW 1/1 Kel. Jetis Kec. Jet
+-7.94107	111.48275	52	Beauty and barber	Kartika tata rias temanten	Jalan Raya Ponorogo-Trenggalek 180
+-7.94118	111.42751	15	Shop	Rudi Madu Murni MM Ponorogo	Rudi Madu Murni MM Ponorogo
+-7.94152	111.48801	23	Mosque	Musholla Nurul Hidayah	RT.03/RW02/RW.Dsn. Tamanasri
+-7.94155	111.48360	54	Car and motorbike	Sinar Berkah Teknik	Jalan S. SUKOWATI
+-7.94218	111.48382	56	Other places	Alfath Center	Jl. S. Sukowati No.143
+-7.94234	111.43763	24	Shop	Cendana Dekorasi	jonggol
+-7.94278	111.41832	40	Other places	Kali Tengah (vattendrag i Indonesien, Jawa Timur, lat -7,94, long 111	Ponorogo
+-7.94300	111.48428	16	Government office	Desa Kutukulon	Desa Kutukulon, Kecamatan Jetis
+-7.94338	111.48457	9	Cafe	Warkop Giras 58	Jl. Ponorogo - Trenggalek, RT.02/RW.01
+-7.94413	111.49132	25	Shop	Dharma cloting. grosir jilbab ponorogo	Jalan Rajawali 25
+-7.94414	111.48438	28	Shop	Bintang Swalayan Mandiri	Jalan Sukowati 90
+-7.94437	111.48551	54	Other places	Batara Visor Ponorogo	Ponorogo
+-7.94439	111.49250	24	School	SD Negeri Kradenan	Ponorogo
+-7.94453	111.47234	15	Restaurant	Doro Gepak Ngasinan	Jalan Gajahmada
+-7.94459	111.42657	29	Car and motorbike	Mahkota Group Cuci & Salon Mobil	Jl. Krajan, RT.02/RW.01
+-7.94464	111.41591	48	Other places	Balai Desa Bringinan	Ponorogo
+-7.94480	111.48643	22	School	Pondok Niten	Jalan S Sukowati 1
+-7.94485	111.48625	70	Other places	Duta Pendawa CV	Jl. Letjend Suprapto Sukowati No.155
+-7.94502	111.48994	30	Church	Makam Kyai Mardliyyah	Ponorogo
+-7.94510	111.43636	53	Other places	RA Bunayya Bin Baz Ponorogo	Jl. Srikandi No.mor 9, RT.02/RW.02
+-7.94514	111.45949	46	Hotel	Rumahku istanaku	turi jetis ponorogo jawa timur indonesia
+-7.94521	111.49280	24	Shop	Agen Layangan Ponorogo	Ponorogo
+-7.94529	111.44301	34	Restaurant	Toko pertanian BAROKAH	Jl. Ponorogo - Pacitan, RT.02/RW.02
+-7.94540	111.48608	48	Other places	sman 1 jetis ponorogo	jl sukowati kutuwetan jetis
+-7.94572	111.44263	28	Car and motorbike	Ardiansyah Rims	Dukuh sumber, Jl. Agung
+-7.94595	111.44244	26	Beauty and barber	Y , A " Barbershop	Jalan Raya Ponorogo-Pacitan
+-7.94596	111.48701	42	Shop	Halte Gadget Jetis Ponorogo	Jalan Raya Ponorogo-Trenggalek 100m
+-7.94620	111.43681	46	Other places	Bin Baz Islamic School	Jl Srikandi Dusun Blender Desa Karangmojo Kecamatan Balong
+-7.94621	111.44252	33	Car and motorbike	Bengkel AMV Balong	Jl. Ponorogo - Pacitan, RT.02/RW.02
+-7.94625	111.43671	31	Other places	Pondok Tahfidz Al-Qur'an Karangmojo Ponorogo	Jalan Agung Dukuh Blender RT. 01/RW. 02, Desa Karangmojo, Ke
+-7.94645	111.44226	14	Restaurant	Bara Kopi Ponorogo	Jalan Ponorogo - Pacitan
+-7.94645	111.44226	6	Cafe	barakopi espresso bar	Jl. Ponorogo - Pacitan
+-7.94651	111.43267	14	School	Pondok Tahfidz Al-Qur'an Karangmojo Ponorogo	Jalan Agung Dukuh Blender RT. 01/RW. 02
+-7.94671	111.42763	11	Shop	Shelifa Shop & bag .souvenir ponorogo	shelifa Grosir indonesia
+-7.94673	111.42752	17	Shop	Rudi Madu Murni MM Ponorogo	Rudi Madu Murni MM Ponorogo
+-7.94698	111.40684	37	Restaurant	Barokah Snack Catering	Jl. Abdurrahman, Dukuh
+-7.94705	111.48845	24	Cafe	Angkringan rt kutuwetan	Ponorogo
+-7.94705	111.49222	12	Shop	Arsyila Woven Bag Manufacturer	dkh. krajan timur rt 03 rw 02 kutuwetan jetis
+-7.94705	111.49243	29	Mosque	Mushola Baitul Istiqomah	Jl. Pohsari
+-7.94712	111.44054	26	Mosque	Mushola Thoriqul Husna	JL AGUNG KARANGMOJO BALONG PONOROGO
+-7.94713	111.48837	17	Mosque	Masjid Al-Barokah	Jl. S. Sukowati Desa Kutu Wetan Kec. Jetis
+-7.94757	111.45237	43	Other places	Arema teknik jkt ponorogo	jl kamukten rt01/02 karangan balong ponorogo jawa timur
+-7.94758	111.48885	11	Restaurant	Cikhara	kutuwetan, jetis
+-7.94758	111.48885	21	Shop	Ototech Reload	Jl. Surya alam Krajan Barat Kutuwetan Jetis Ponorogo Jatim
+-7.94760	111.49937	49	Other places	desa_mojomati	Jl. Sinuwun, Mojomati II, Mojomati, Jetis
+-7.94808	111.48914	69	Other places	Praktik Dokter Hewan Ratna Kurnia Ramadhani	Jl. S. Sukowati No. 120, Dukuh, RT.02/RW.01
+-7.94814	111.47095	45	Other places	Jalsatuna Jalsah Itsnain Ponorogo	Jl. Sumatra\nhttps://goo.gl/maps/FGamxfr5ifB2
+-7.94814	111.47095	52	Other places	SDN 2 Karanggebang	Karanggebang, Jetis
+-7.94834	111.41019	14	Shop	Gombal Balap Konveksi Ponorogo	dukuh krajan rt002 rw003 Poko Jambon ponorogo
+-7.94846	111.44150	50	Other places	Sdn dadapan	Desa Dadapan Kecamatan Balong Kabupaten ponorogo
+-7.94846	111.44150	70	Other places	Hasanah Pigura Kaligrafi II	Utara Bangjo, Jl. Ponorogo-Pacitan, Dukuh Bangunsari, Balong
+-7.94868	111.49236	20	Cafe	Joglo Kembar Poh Gosong	Kutu Wetan Jetis Ponorogo Jawa Timur
+-7.94895	111.40517	9	Restaurant	Ayam Goreng Mbah Mitin	Jl. Suko Asri
+-7.94901	111.49966	26	Mosque	Masjid Jami Mojomati	Jaw Mojomatia Timur
+-7.94925	111.43347	39	Other places	Balong Ponorogo	Ponorogo
+-7.94942	111.48878	36	School	SMA Negeri 1 Jetis	Jalan Sukowati
+-7.94962	111.43906	23	School	MIT Al Madinah Ponorogo	Ponorogo
+-7.94968	111.49134	49	Travel	NTTS Tour and Travel	Jl. Ponorogo - Trenggalek, RT.004/RW.002
+-7.95007	111.45486	44	Other places	Kali Ketonggo	Ponorogo
+-7.95026	111.42908	14	School	Ma Ma'Arif Balong	Jalan Diponegoro 5
+-7.95030	111.44036	26	Cafe	kopicama	Jl RAYA PONOROGO-PACITAN
+-7.95030	111.44036	47	Beauty and barber	Pradita Salon	jalan raya ponorogo pacitan (balong) selatan kantor pos balo
+-7.95052	111.44041	29	Other places	Puskesmas Balong Ponorogo	Jl. Pemuda No. 4A, Desa Balong, Kec. Balong
+-7.95052	111.44041	46	Other places	SDN 1 Karangan	Jl. Kasatriyan No. 22 Karangan Balong
+-7.95052	111.44041	53	Other places	Sablon Kaos Ponorogo - JagoanSablon.com	Jl.Waseso Aji, Doyong, Ngampel, Balong
+-7.95052	111.44041	6	Shop	Toko besi sinar muda berkah	jl karaharjan
+-7.95061	111.43974	44	Other places	Zuna Baby Care	Jl. Raharjo
+-7.95068	111.42461	35	Restaurant	Supricell Kalimujur	Ponorogo
+-7.95165	111.44427	59	Other places	Dbl Furnitur Interior	jepun city
+-7.95198	111.43942	44	Other places	PLN ULP Balong	Jl. Jend. Sudirman No.12
+-7.95201	111.48615	52	Other places	Seni Gajah Hesti Mudo Kutuwetan Jetis Ponorogo	Sidorejo RT:02 RW:02 Sidorejo
+-7.95244	111.46975	20	Shop	Kios Pakan Ternak Jetis Ponorogo	Dukuh Krajan Barat, Desa Kutu Wetan, Kec. Jetis
+-7.95244	111.46975	39	Other places	Majelis Maulid Al Habsyi Ponorogo	Ponorogo
+-7.95244	111.46975	43	Beauty and barber	Masbhul barbershop	Ponorogo
+-7.95250	111.47017	39	Cafe	warung bu simpen	karanglo
+-7.95270	111.43941	28	Beauty and barber	Anny Salon	Jl. Ponorogo - Pacitan, RT.01/RW.02
+-7.95272	111.48104	52	Other places	Madrasah Ra Muslimat Nu 070 Puhlimo	Jl. Jawa, RT.01/RW.02
+-7.95276	111.43922	64	Other places	SPLU Kantor PLN Balong	Jl. Ponorogo - Pacitan No.5a
+-7.95278	111.45528	38	Other places	Kali Selopayung	
+-7.95284	111.43054	63	Other places	Kassandra Production	Jl. H. Agus Salim, RT.07/RW.03
+-7.95286	111.43919	45	Car and motorbike	AHASS Sastro Motor	Jl. Ponorogo - Pacitan No.5A
+-7.95290	111.49472	8	Restaurant	Warung Pojok Soto Ayam Kampung Bu Temu	Jl. Ponorogo - Trenggalek, RT.01/RW.01
+-7.95306	111.49712	48	Other places	Tanteka Merch	Jl. Nusantara Campursari Sambit Ponorogo
+-7.95324	111.49418	11	Cafe	Warung Gading Raya	Jl. Ponorogo - Trenggalek No.RT. 1
+-7.95327	111.46980	32	Hotel	Pondok Khitan Jayengsari	Jl. Gajahmada, RT.01/RW.01
+-7.95333	111.46981	43	Other places	IRFAN Tailor	Jl. Gajahmada, RT.02/RW.01
+-7.95338	111.41995	71	Other places	Gallery d'Rush Wedding	Jl. Kamboja 03/01 dukuh
+-7.95359	111.43525	36	Cafe	Warkop Mas Bondan	Ponorogo
+-7.95377	111.49008	35	Cafe	Warung Kopi Mbah Tolu	Ponorogo
+-7.95393	111.49450	53	Other places	Griya Chaliz Tailor	Campursari Sambit
+-7.95419	111.46983	28	Shop	Keraton Agri Nusantara	Jalan Gajah Mada 6
+-7.95438	111.43867	37	Shop	Java Ming Springbed	Ponorogo
+-7.95464	111.42458	19	Restaurant	Restu Ibu	Jalan Sadewo 1
+-7.95464	111.42458	27	Other places	Toko pertanian PARK EKO	Sedarat Kel., Balong, Ponorogo, Indonesia
+-7.95465	111.49995	24	Restaurant	Lontong Sayur Bu Pri	Ponorogo
+-7.95482	111.40431	7	Restaurant	Istana Bakso	Jl. Raya Ngumpul- Balong
+-7.95482	111.43835	8	Shop	Jatayu Cell	Jl. Raya Pacitan - Ponorogo RT.02 RW.02 Bajang
+-7.95489	111.45789	51	Other places	Tembakau Sumarsono	JL. Sidorukun, No. 08 RT. 001 RW. 02, Balong
+-7.95490	111.40092	27	Other places	Smp Negeri 2 Balong	Jl.Raya Karangpatihan, Sumberejo Kec.Balong,Kab.Ponorogo
+-7.95519	111.46780	27	Shop	GJCK Screen Printing	Ponorogo
+-7.95519	111.46780	29	Other places	SMPN 2 Jetis Ponorogo	Jalan Gajah Mada 13
+-7.95524	111.42258	7	Restaurant	Warung Tengah Sawah	Jl. Raya Ngumpul - Balong
+-7.95527	111.42957	33	School	SDN Jalen	Ponorogo
+-7.95541	111.43823	31	Other places	SMK 1 PEMDA Ponorogo Balong, Munggung, Pudak	Jl Raya Ponorogo - Pacitan Balong
+-7.95543	111.41341	39	Shop	Gema Elektro Ponorogo	Jl. Raya Ngumpul - Balong, RT.01/RW.01
+-7.95544	111.41017	39	Restaurant	"Nasi goreng "Tombo Luwe""	Jalan jndrl.Sudirman
+-7.95550	111.41541	9	Shop	Toko Yossa	Jl. Raya Ngumpul - Balong No.km 0, RW.5
+-7.95574	111.49442	10	Minimarket	Swalayan Anto Wijaya II	Jalan Raya Ponorogo-Trenggalek 83
+-7.95593	111.49355	14	Cafe	Aurora Caffe	dukuh mlandangan ,ds campurejo
+-7.95597	111.42636	17	Bank	Nyoto Brilink	Ponorogo
+-7.95602	111.40983	35	Restaurant	pecel malam	krajan Jl. Jodipati No.15
+-7.95602	111.43262	16	Government office	Samsat Balong	Ponorogo
+-7.95606	111.43797	7	Cafe	Angkringan Kopi Pak Wagiyo	jalan ponorogo pacitan balong
+-7.95609	111.40973	27	Restaurant	Toko Kue Ponorogo	Jl. Widodo 35 Jepun, Balong
+-7.95613	111.43792	44	Shop	Toko Anyar	Jl. Ponorogo - Pacitan, RT.01/RW.02
+-7.95617	111.49424	6	Shop	Bambang Elektronik	Jl. Ponorogo - Trenggalek, RT.4/RW.2
+-7.95624	111.43725	51	Other places	Galeri Seni Cakra Manggala	Jl basuki no 1 Rt 02 Rw O1 Dukuh
+-7.95637	111.41078	52	Other places	Kebunhampers	Jl. Hayam Wuruk 07, Desa Jalen, Kec. Balong
+-7.95642	111.43317	29	Other places	Puskesmas Balong	Jl. Pemuda No.4A
+-7.95659	111.42743	28	Other places	Polsek Balong	Jl. Raya Ngumpul - Balong
+-7.95670	111.43748	5	Shop	Toko Indah Ria Baru	Jl. Ponorogo - Pacitan, RT.1/RW.1
+-7.95670	111.49393	46	Shop	Arrin Co Parfume Refill	National Rte 3 No.RT.03, RT.03/RW.01
+-7.95672	111.43767	23	Restaurant	Angkringan rewozz Dan Ayam geprek	Ponorogo
+-7.95672	111.43767	28	Shop	Im-Mel cat & gardens ponorogo	Ponogoro
+-7.95698	111.43021	20	Shop	Poetri Collection	Jl. Pemuda No.15
+-7.95701	111.43185	40	Other places	Kolam Renang Balong	Ponorogo
+-7.95705	111.46756	49	Other places	Keraton Ayyu	jl. Gajah Mada, Ds. Jalen, Balong
+-7.95705	111.46756	53	Other places	Dreadrock Art Sticker	Jl. Kenongo
+-7.95713	111.43071	26	Other places	SMA Muhammadiyah 4	Jl. Pemuda No.11
+-7.95713	111.43256	2	School	SDN 1 Balong	Jalan Pemuda No. 6, Balong
+-7.95728	111.49395	20	Restaurant	Depot Lorek Sate dan Gule Kambing	Jl. Ponorogo - Trenggalek, RT.4/RW.2
+-7.95729	111.43723	32	Restaurant	Sate Gule Pak Sigit Balong	Jalan Raya Ponorogo - Pacitan
+-7.95729	111.43723	34	Restaurant	Warung Sate Pak Sigit Pasar Balong	Jalan Raya Ponorogo - Pacitan
+-7.95735	111.43277	23	Government office	Kantor Kepala Desa Balong	Jl. Pemuda
+-7.95738	111.43368	-22	Alfamart	Alfamart Balong	Jl. Pemuda, RT.01/RW.02
+-7.95740	111.43533	37	Restaurant	Mie Ayam Bakso Pak Lan	Jl. Raya Ngumpul - Balong
+-7.95740	111.49480	31	School	YPP Al-Jawahiriyyah	Dukuh
+-7.95744	111.43569	7	Restaurant	Onde & Molen Mini	Jl. Raya Balong - Ngasinan
+-7.95744	111.43875	14	Restaurant	Doro Gepak Ngasinan	Jalan Gajahmada
+-7.95745	111.40974	55	Other places	Sindy Baby Spa	Jl jodipati ngraket balong ponorogo
+-7.95747	111.43473	6	Restaurant	Swalayan Surya Balong	Jl. Pemuda Dukuh Sidorejo Balong
+-7.95748	111.43552	25	Restaurant	Warung Sego Pecel	Ponorogo
+-7.95748	111.44098	36	Shop	Cassava Computer	Jl. Kemuning No.9
+-7.95750	111.42360	39	Other places	Kali Brunjung	Ponorogo
+-7.95751	111.43636	9	Restaurant	Sumber Mapan	Jl. Raya Ngumpul - Balong No.32, Dukuh
+-7.95753	111.43645	3	Shop	Toko Putera Indah Ria Elektronik	Jl. Raya Ngumpul - Balong No.48
+-7.95754	111.43864	33	Cafe	Aqila coffe break	Stasiun
+-7.95756	111.43694	32	Shop	Inti Wangi Parfum	Ponorogo
+-7.95756	111.43706	5	Cafe	Angkring Gaul JOGJA	Pertokoan paling timur, Selatan Indomaret
+-7.95760	111.43768	33	Other places	Ponorogo, Jatim	Ponorogo
+-7.95761	111.43404	40	Other places	Balai Desa Balong, Kec. Balong	Ponorogo
+-7.95762	111.43723	59	Travel	Perempatan Balong	Ponorogo
+-7.95777	111.43246	19	Mosque	Masjid Al-Hidayah	Ponorogo
+-7.95779	111.43914	46	Other places	Stasiun Balong	Karangan, Balong
+-7.95785	111.43741	8	Restaurant	Nasi Pecel & Puyuh Goreng Pak Genal	National Rte 3
+-7.95793	111.43726	25	Cafe	Wakebo Caffe	Perempatan Balong Kec. Balong Ponorogo
+-7.95800	111.42910	9	Shop	Rockmale Artwear	Jalan Jend. Sudirman No.03
+-7.95803	111.43698	5	Shop	Evan Group Collection	Jl. Ponorogo - Pacitan Ruko Pasar Balong No.7
+-7.95804	111.43713	20	School	Smp Negeri 1 Balong	Karangan_Balong
+-7.95804	111.43713	29	Other places	SoboTani	Jl. Sakura Ds. Muneng Kec. Balong
+-7.95804	111.43713	5	School	Jafa Edu Center	Jl.Raya Pacitan-Ponorogo, batas desa Ngampel-balong. Sebelah
+-7.95804	111.43713	70	Other places	Hasanah Pigura Kaligrafi II	Utara Bangjo, Jl. Ponorogo-Pacitan, Dukuh Bangunsari, Balong
+-7.95805	111.45671	28	Shop	Tukang Pasang Lantai Carport Ponorogo, WA +62 857 3259 0133	Jl. Menur RT 02 RW 01 Dusun Taro, Desa Bajang, Kec. Balong
+-7.95811	111.49364	32	Beauty and barber	Slickboy barbershop & cuci sepatu	Jl. Ponorogo - Trenggalek
+-7.95817	111.44061	61	Other places	Puspita Laundry	Jl. Raya Balong - Ngasinan, RT.1/RW.2
+-7.95823	111.44147	70	Beauty and barber	ad beauty studio	karangan balong ponorogo
+-7.95835	111.49373	7	Restaurant	SOTO AYAM thok donk	Jl. Ponorogo - Trenggalek
+-7.95871	111.49910	35	School	SD Campurejo 1	Ponorogo
+-7.95872	111.43665	23	Shop	Pasar Balong	Ponorogo
+-7.95874	111.44080	28	Other places	Nikita Laundry	Jl. Kasatriyan No.01 rt01, RW.02
+-7.95875	111.42466	1	Restaurant	warung kita balong	Jl. Dr. Sutomo No.RT 03/02
+-7.95877	111.43680	19	Sport	Juve Muscle Gym	Jl. Ponorogo - Pacitan No.20
+-7.95878	111.49103	27	Other places	Smks Kimia Fathul Muna Sambit	JL TANGGULANGIN 20 A PONOROGO MLANDANGAN CAMPUREJO SAMBIT
+-7.95879	111.49689	13	Church	Desa Campurejo Kec Sambit Kab Ponorogo Jawa Timur Indonesia	Jln. Ponorogo-Trenggalek
+-7.95881	111.44676	4	School	SMP N 1 Balong Update	Jl. Diponegoro No.93 Karangan Balong
+-7.95886	111.43665	58	Other places	Arbilla Gorden	Jl. Ponorogo - Pacitan
+-7.95894	111.40943	56	Other places	Balai Desa Ngraket	Ponorogo
+-7.95898	111.40964	21	School	MTs Miftahul Ulum - MU	Jl Tasik Madu Desa Ngraket Balong
+-7.95899	111.49114	1	School	Pondok Pesantren Fathul Muna Mlandangan	Jl. Tanggulangin No.20 A
+-7.95905	111.42905	6	Car and motorbike	U-Winfly SAE Balong Ponorogo	Jalan Jenderal Sudirman 18
+-7.95910	111.43667	7	Restaurant	WR.Juragan Sambel	National Rte 3
+-7.95920	111.40953	6	School	SDN Ngraket	Jl. Raya Ngumpul Janti
+-7.95931	111.43090	45	Shop	Kirana Baby and Shop	Jl. Pemuda
+-7.95931	111.49439	39	Other places	Perempatan Pasar Pon Bibis, Campurejo, Sambit, Ponorogo	Desa Campurejo, Kec. Sambit
+-7.95935	111.49358	52	Beauty and barber	paralustra2barber	Jalan Raya Ponorogo-Trenggalek 15
+-7.95936	111.44873	37	Other places	Kali Tengah	Ponorogo
+-7.95942	111.49458	10	Cafe	Kandang Area Coffee State	Jl. Jetis Sambit
+-7.95944	111.43640	34	Bank	Bank Bni Balong	Jl. Ponorogo - Pacitan
+-7.95963	111.49477	18	Government office	Telkom	Jalan Raya Ponorogo-Trenggalek
+-7.95973	111.46289	19	Hotel	Panti Duafa Lansia Ponorogo	Ponorogo
+-7.95974	111.44053	28	Beauty and barber	Distributor Cream RD Asli	Jl. Kasatriyan No.16
+-7.95975	111.49737	34	Restaurant	warung kembar rama romi	Ponorogo
+-7.95977	111.49646	34	Restaurant	Warung Sate Madura Cak Udi	mbibis
+-7.95987	111.44254	6	School	SMA Negeri 1 Balong	SMU N 1 Balong
+-7.95993	111.43620	7	Shop	Minas Shofa Cell	Jl. Ahmad Yani Desa No.22
+-7.95999	111.44295	42	Cafe	Warung Mak Sarmi	Jalan Kemajuan 8
+-7.95999	111.49985	9	Cafe	Angkringan Lospengk Bilyard	Jl. Ponorogo - Trenggalek, RT.02/RW.02
+-7.96000	111.49883	44	Cafe	Warkop Joledheng	Jl. Ponorogo - Trenggalek
+-7.96009	111.45542	18	Government office	Balai Desa Bajang Balong	Ponorogo
+-7.96013	111.46736	38	Health	Bidan Setyami Nurhayati	Ponorogo
+-7.96026	111.44358	33	Other places	SMAN 1 Balong-Ponorogo	Jalan Kemajuan 8
+-7.96041	111.46898	10	Shop	Trejo Outdoor Wears	Jl. Jawa
+-7.96043	111.45482	50	Other places	Putra Mandiri plafon PVC & gypsum	jalan raya balong - ngasinan ( barat balaidesa bajang, selat
+-7.96052	111.43933	39	Car and motorbike	Mobil Car Care - Pak Henny Bengkel	Jl Nori
+-7.96052	111.43933	39	Car and motorbike	Mobil Car Care -Wien Motor	Ngasinan Rt2 Rw1,Glagah Karangan
+-7.96056	111.46993	9	Shop	Grosir Telur Murah Ngasinan	Jl. Jawa
+-7.96060	111.43587	15	Restaurant	Mirasa Ayam Bakar, Balong	Jalan Raya Ponorogo-Pacitan
+-7.96061	111.45889	28	Mosque	Mushola Bustanul Hidayah	Ponorogo
+-7.96062	111.44043	21	School	SDN 1 Karangan	Jl. Kasatriyan No.22
+-7.96068	111.43604	56	Beauty and barber	Ephie salon	Desa karangan, Utara pertigaan
+-7.96068	111.49337	6	School	SDN 1 Bancangan	Jalan Prahasto 37
+-7.96072	111.45445	55	Other places	Dreadrock Art Sticker	Jl. Kenongo
+-7.96073	111.43582	31	Mosque	Masjid Daarul Ihsan	Ponorogo
+-7.96082	111.44082	57	Other places	Balai Desa Karangan	Ponorogo
+-7.96094	111.46262	5	Cafe	Warkop Zor Asem Mas Jolompong	Jalan, RT.04/RW.01
+-7.96110	111.46606	14	Restaurant	Soto Ayam Ngasinan Jetis	Jl Gajahmada, Ngasinan Jetis
+-7.96136	111.46503	15	Restaurant	RM Garang Asem Bu Parti	Ngasinan
+-7.96154	111.46593	37	Restaurant	Soto Ayam Kampung Mak Ti	Jl. Irian, RT.2/RW.1
+-7.96154	111.46651	47	Beauty and barber	Rias Pengantin Ida Yudistira	Jl. Irian No.08
+-7.96175	111.44005	43	Other places	Arema teknik jkt ponorogo	jl kamukten rt01/02 karangan balong ponorogo jawa timur
+-7.96188	111.49323	32	Restaurant	Bakso Dan Mie Ayam Sejoli	Jl. Prahasto No.06
+-7.96190	111.45982	34	Other places	Pondok Pesantren Putri Darussaadah	Jl. Al Hidayah
+-7.96208	111.46937	9	Restaurant	Waroeng Prasmanan Doro Gepak Ngasinan	400 meter selatan Perempatan Ngasinan Jetis Ponorogo
+-7.96223	111.45940	26	Other places	Pondok Pesantren Chasanul Hidayah	Jl. Al Hidayah
+-7.96237	111.47014	12	Shop	Bata	JL IRIAN BARAT 419 PONOROGO JL.SOEKARNO HATTA 225
+-7.96255	111.47085	52	Other places	ARH Screen Printing Studio	Jl. Irian, RT.3/RW.1
+-7.96276	111.49493	17	Restaurant	Desa Bancangan Sambit Ponorogo	Ponorogo
+-7.96292	111.46570	14	School	Sdn 1 Ngasinan	jalan Gajah Mada No 24
+-7.96319	111.43454	33	Other places	LAZIS IKPA "Rahmatan lil'Alamin"	Jalan Raya Ponorogo-Pacitan 468
+-7.96340	111.43465	34	Bank	KUD Singkil Balong	Ponorogo
+-7.96387	111.47701	1	Minimarket	ToKo Rano	Jl. Tanggulangin, RT.2/RW.2
+-7.96395	111.42535	51	Other places	Berkah Mulya Beton	Jalan Sultan Agung 33
+-7.96421	111.46479	17	Government office	Pt Keraton Agri Nusantara	Ponorogo
+-7.96424	111.46489	49	Other places	Istana Tani Ponorogo	Jalan Gajah Mada, Mantup-Ngasinan
+-7.96447	111.49361	32	Other places	Ud.Ragiel Cetakan Fiber&silikon rubber	ds.bancangan sambit ponorogo
+-7.96449	111.49364	56	Other places	Bancangan,sambit/pasar bibis keselatan 200m.Timur Jembatan,Bancangan	bancangan
+-7.96461	111.49368	17	Restaurant	Desa Bancangan Sambit Ponorogo	Ponorogo
+-7.96468	111.42764	5	Mosque	Masjid AR-Rahmah	Ponorogo
+-7.96539	111.45347	56	Other places	CV Tama Graha	Ponorogo
+-7.96547	111.49978	35	Other places	SDN 2 Bancangan	Jl. Dasamuka No. 25
+-7.96614	111.42988	30	Mosque	Mushola Sabiluljannah	Jl. Sido Dadi
+-7.96617	111.45712	38	Shop	AM Tronik	RT.02/RW.02
+-7.96675	111.43323	25	Shop	Grezz Variasi Mobil	Ponorogo
+-7.96711	111.46368	54	Other places	Panti Dhuafa Lansia Ponorogo	ds ngasinan rt02 rw01
+-7.96796	111.49503	20	Cafe	Emprit Ganthil	Bukit Gemplah, Bedingin
+-7.96858	111.43294	8	Shop	Desa Singkil Balong Ponorogo	Jl. Ponorogo pacitan, Desa Singkil, Kec. Balong, Kab Ponorog
+-7.96858	111.47262	39	Other places	Monev Design	Simo bediwetan bungkal Ponorogo
+-7.96860	111.46503	40	Other places	Kali Sono	Ponorogo
+-7.96879	111.42780	32	Other places	Fitracenna Farm	Jl. Setono
+-7.96897	111.43191	23	School	SD Negeri Singkil	Ponorogo
+-7.96906	111.43017	43	Other places	Ardavt Konveksi Ponorogo	Jalan Brawijaya 11
+-7.96908	111.42795	14	Shop	Desa Singkil Balong Ponorogo	Jalan Ponorogo pacitan, Desa Singkil, Kec. Balong, Kab Ponor
+-7.96916	111.45607	11	Shop	Rangga Garden	Jln.B.Katamso Dukuh Krajan rt 001 rw 002 Desa Bedikulon Kec
+-7.96975	111.49950	52	Other places	Campursari	Ponorogo
+-7.97069	111.43114	21	Cafe	AE COFFE	Ponorogo
+-7.97203	111.44886	28	Beauty and barber	Salon Diva	Jalan Raya Bungkal
+-7.97222	111.40916	40	Other places	Kali Tuban (vattendrag i Indonesien, Jawa Timur, lat -7,97, long 111,4	Ponorogo
+-7.97236	111.45087	10	School	Bimbingan Belajar Aditya	Jl. Panjaitan No.27
+-7.97238	111.45029	58	Other places	Mas Su Sablon Plastik	jln.panjaitan no.08 RT/RW 001/001
+-7.97265	111.45262	38	School	Bimbingan Belajar An Najah	Jl. Panjaitan No.51
+-7.97282	111.43086	2	Shop	Aglint Elektrik Led Otomotif	Jl. Nasional 3
+-7.97303	111.45466	50	Other places	mas.su_sablon.plastik	Jln.panjaitan no.08 RT/RW 001/001, Bogem, Bedikulon, Bungkal
+-7.97339	111.49130	11	Government office	Pemerintah Desa Bedingin Sambit Ponorogo	Ponorogo
+-7.97367	111.45831	19	School	SDN Bediwetan	Warung
+-7.97386	111.43050	8	Cafe	Suwun Kopi	Nailan Slahung Ponorogo
+-7.97412	111.44254	30	Restaurant	Nova Madu Murni	Pas, Jl. Kori (Selatan SD Mojopitu
+-7.97416	111.44254	29	Other places	ZakkaTech	Jalan Kori (Selatan SDN Mojopitu
+-7.97445	111.46249	40	Other places	Kali Cangkring (vattendrag i Indonesien, Jawa Timur, lat -7,97, long 1	Ponorogo
+-7.97531	111.45779	10	Cafe	Warkop Mbah Nyami	Jalan Gajah Mada, Krajan, RT.2/RW.1
+-7.97572	111.42933	8	Mosque	Majid Al Jamaah	Jalan Raya Ponorogo-Pacitan
+-7.97578	111.42952	71	Other places	TB Bina Sejahtera	Jalan Raya Ponorogo - Pacitan 33
+-7.97613	111.40932	52	Other places	Pasar Kambing Digital	Jalan Mayjen D I Panjaitan 3
+-7.97632	111.42958	36	Other places	Percetakan Al-Kahfi 2	Jalan Ponorogo pacitan, RW No.2 RT.2
+-7.97634	111.45388	37	Other places	Kharindha Motor	Jln.Ahmad Yani
+-7.97745	111.45164	14	Shop	Kembar Computer	Jl. Ahmad Yani No.16 Desa Bedikulon
+-7.97749	111.48522	28	Mosque	Masjid Shubulul Huda	Ponorogo
+-7.97750	111.46889	40	Other places	Kali Nambang	
+-7.97767	111.49085	53	Other places	Pabrik Genteng Dwijaya	Ponorogo
+-7.97780	111.49058	6	Shop	PG Genteng Briaku	Jalan Dusun Krajan, RT.01/RW.01
+-7.97783	111.45949	27	Shop	Avi_kids	Ponorogo
+-7.97796	111.42841	43	Shop	UD El Logen	Jl. Pisang No.03
+-7.97797	111.42867	35	Restaurant	Warung Makan Nayamul	Ponorogo
+-7.97812	111.42113	29	School	SDN Gombang	Ponorogo
+-7.97822	111.42870	4	Bank	Bank BRI Unit Nailan	Jl. Ponorogo - Pacitan
+-7.97822	111.49679	39	Other places	Sanggar Bodronoyo	Ponorogo
+-7.97840	111.48168	7	Mosque	Masjid Darul Iman	Jl. Anila
+-7.97870	111.42966	40	Other places	PT. CCUK Nailan	Nailan, Slahung, Ponorogo
+-7.97888	111.42957	40	Restaurant	Warung Sederhana	Ponorogo
+-7.97900	111.42863	3	Shop	Gilang Meubel Nailan	Jl. Ponorogo - Pacitan No.Desa
+-7.97926	111.42853	29	Government office	Kelurahan PAJU	K Sholikin 63
+-7.97929	111.42853	29	Other places	Puskesmas Nailan	JL Raya Ponorogo - Pacitan, No. 59, Nailan, Slahung
+-7.97930	111.43153	37	School	SD Negeri Gundik	Ponorogo
+-7.97943	111.43246	30	Hotel	Pengajian Umum Ahad Pagi Arrisalah	Ds.Gundik,Slahung
+-7.97974	111.41802	7	Restaurant	Binka Bakery	Jalan Tirtoyudo, RT.01/RW.01
+-7.97975	111.45821	30	Restaurant	Soto Kwali Warung	Ponorogo
+-7.97980	111.43503	25	Shop	Agen Resmi NASA Ponorogo	Jl. Honggo Truno Gentong Gundik Slahung Ponorogo
+-7.97980	111.43503	3	School	Arrisalah Islamic International College	Ds. Gundik ,Slahung
+-7.97980	111.49358	48	School	PG TK Dharma Wanita Bedingin	Jl. Drupadi
+-7.98005	111.48940	46	Other places	Beji Sirah keteng	Bedingin Sambit Ponorogo Jawa Timur
+-7.98011	111.42838	14	Shop	Mustika Reog Ponorogo	Jalan Raya Ponorogo Pacitan Dengok Ponorogo
+-7.98011	111.42838	32	Mosque	Masjid Al Jama'ah Nailan	Jl. Raya Pacitan Dukuh Dongko Desa Nailan Kec. Slahung
+-7.98011	111.42838	42	Other places	Galery Griyo Pusoko	Jl. Raya Ponorogo - Pacitan, Nailan, Slahung, Ponorogo
+-7.98012	111.43783	51	Beauty and barber	NindyHana Drwskincare	Desa Crabak Slahung Ponorogo \nStokies Drwskincare
+-7.98026	111.42702	64	Other places	Garasi si orens	Gg. Apel
+-7.98054	111.42822	62	Other places	Dona Abadi	Jl. Ponorogo - Pacitan No.16
+-7.98054	111.43874	37	Other places	Terpal	Ponorogo
+-7.98057	111.48739	62	Other places	Rdvservis	Ponorogo
+-7.98066	111.43996	18	Government office	Desa Crabak Kec:slahung Kab)ponorogo	Desa Crabak kec:Slahung Kab:Ponorogo
+-7.98071	111.42822	53	Beauty and barber	Dhin Miranty DrWskincare Ponorogo	jl.raya ponorogo pacitan ds.nailan slahung ponorogo
+-7.98084	111.43265	22	School	Ponpes Arissalah	Ponorogo
+-7.98089	111.42798	51	Other places	KLC Ponorogo	Jl. Nasional III, Desa Nailan, Rt. 03/Rw. 01, Kecamatan Slah
+-7.98113	111.45813	8	Minimarket	Sahabat Mart	Jalan Dusun Duwet No.10
+-7.98127	111.42806	34	Other places	Sanjaya Screen Printing	Jalan al bukhori
+-7.98139	111.48933	46	Other places	Situs Sirah Keteng	Bedingin Sambit Ponorogo Jawa Timur
+-7.98209	111.45006	53	School	LPK Pradatya	dukuh nglodo rt3 rw3 bancar bungkal ponorogo
+-7.98234	111.45366	2	Shop	Bhumi Cell	Jl. Raya Nailan - Bancar
+-7.98244	111.42773	41	Other places	Erni Kebaya Bordir	Jl. Ponorogo - Pacitan, RT.2/RW.1
+-7.98247	111.42105	45	Government office	Palang Merah Indonesia	Jalan Pelabuhan, Singkil, Nanggroe Aceh Darussalam
+-7.98252	111.48732	9	Beauty and barber	Indi Rias Manten	Jl. Sambi
+-7.98255	111.43484	42	Other places	Pondok Modern Arrisalah	Kota-Santri Slahung
+-7.98257	111.45471	2	Minimarket	Toko Sayur Haykal	Jl. Raya Nailan - Bancar, RT.002/RW.003
+-7.98260	111.45468	41	Other places	Kali Sawoo	Ponorogo
+-7.98275	111.43468	40	Other places	Panoramic Aquarium Ponorogo	Ponorogo
+-7.98280	111.43942	73	Other places	Ali Baba Kitchen	Ds. Mojopitu, Slahung
+-7.98284	111.42271	8	Government office	Desa Nailan	Jalan Srikaya 9
+-7.98289	111.45724	8	Restaurant	Roti Bakar Bancar Bungkal	Jl. Raya Nailan - Bancar
+-7.98291	111.45705	4	Government office	Kantor Balai Desa Bancar	Jalan Beringin No. 01, Bancar, Bungkal
+-7.98307	111.45699	25	Cafe	Taman Krida Malang	Jalan Soekarno Hatta
+-7.98311	111.43803	58	Other places	Ponorogo terpal	Ds crabak dkh manyur rt1 rw1 kec slahung
+-7.98316	111.45692	25	Cafe	Kedai Kopi Jowo	Jalan Raya Bancar
+-7.98330	111.45854	26	Sport	Lapangan Desa Bancar	Ponorogo
+-7.98347	111.43453	47	Other places	SD Negeri Mojopitu	Jl. Kori No. 21
+-7.98349	111.45712	8	Restaurant	Sate Ayam Ponorogo Putri Kembar	Jl. Suwatu, RT.04/RW.03
+-7.98353	111.45711	9	Restaurant	Warung Ibu Kembar Bancar	Jl. Suwatu, RT.04/RW.03
+-7.98355	111.42723	-12	Gas station	SPBU Nailan	Jalan Raya Pacitan - Ponorogo, Kecamatan Ponorogo
+-7.98369	111.49294	1	Shop	Genteng Tunas Karya	Jl. Janoko
+-7.98404	111.46656	39	Cafe	Warung Kopi Pak Ji	Jl. Beringin
+-7.98455	111.47214	24	Restaurant	Depot Tembakau Lumintu	\n\nXCRV+JG7, Domas, Nambak, Kec. Bungkal, Kabupaten Ponorog
+-7.98455	111.47214	28	Restaurant	Toko Kelontong Pak Patokah	XCRX+J77, Nambak Tengah, Nambak, Kec. Bungkal, Kabupaten Pon
+-7.98456	111.47214	16	Shop	Kevin Cycle Shop - KCS	jl raya wringinanom bancar Kupuk bungkal
+-7.98472	111.42605	63	Beauty and barber	Hanin Griya Rias	Jl. Kawis
+-7.98492	111.48327	34	Other places	SDN 1 Sambilawang	Jalan Mayangkara 30
+-7.98521	111.40466	30	Other places	Miftahussalam Slahung Ponorogo	soborejo rt.01 rw.02 Desa Kambeng Kecamatan Slahung
+-7.98539	111.41675	54	Other places	SEC, Bimbel Ponorogo	Jalan Bangunsari RT.01 RW.02 Singkil, Balong
+-7.98550	111.48948	14	Restaurant	Tante Laundry (Bu Dwi Pentol)	Sambilawang,Bungkal
+-7.98553	111.47685	15	Restaurant	Toko Pertanian Berkah Agro	Jl. Beringin
+-7.98590	111.48341	35	Shop	JE ( Juara Elektronik)	Jl. Mayangkara
+-7.98603	111.48946	32	Restaurant	Warung Makan Bu Sup Soto Ayam	Jl. A.Yani, RT.03/RW.01
+-7.98618	111.46608	21	School	SDN BUNGU	Ponorogo
+-7.98631	111.42905	5	School	MI Kanzul Huda Gundik	Jl. Raden Patah, Gundik Slahung
+-7.98642	111.45315	6	Restaurant	Ayam Lodho Pedas Bu Ketun	Unnamed Road
+-7.98643	111.41872	6	School	SDN Ngloning	Jl. Pangeran No.14
+-7.98648	111.48450	11	Shop	Aby Collection	Jl. Beringin No.RT.2, RW.1
+-7.98672	111.48565	34	Restaurant	AHS Girbaya	Ponorogo
+-7.98681	111.48940	21	Shop	Toko Dara Jaya	Utara Pasar Wringinanom
+-7.98692	111.48399	51	Other places	Sdit Lentera Hati	Ponorogo
+-7.98726	111.48938	58	Other places	Tugu Reyog Wringinanom	Ponorogo
+-7.98740	111.43703	40	Cafe	Warung Mbok Mesiyem	Ponorogo
+-7.98793	111.48930	45	Other places	Puskesmas Wringinanom	Ponorogo
+-7.98821	111.44054	32	Mosque	Al-Hikmah	Ponorogo Regency
+-7.98834	111.49572	49	Other places	Kantor MWC NU Sambit	jln pergiwati 01 kambangrejo BEDINGIN
+-7.98852	111.49664	51	Other places	Genteng ponorogo by yuliadi 085236695037	genteng ponorogo
+-7.98855	111.49711	25	School	SDN 1 Wringinanom	Ponorogo
+-7.98867	111.49700	38	Other places	Genteng Wringinanom Sambit Ponorogo	WRINGINANOM SAMBIT PONOROGO
+-7.98887	111.47764	26	Shop	Wisma Busana	Jl. Diponegoro Gg. III, RT./RW/RW.001/002
+-7.98891	111.49545	26	Mosque	Masjid Baitussallam	Ponorogo
+-7.98916	111.48911	27	Restaurant	Soto Ayam THUK DUNK 2	Ponorogo
+-7.98958	111.48943	13	Shop	Home industri genteng wringinanom ponorogo bergaransi	wringinanom sambit ponorogo
+-7.98958	111.48943	18	Shop	Genteng SNI Wringinanom	desa Wringinanom kec. Sambit
+-7.98958	111.48943	25	Shop	Bumi Genteng	Wringinanom sambit ponorogo
+-7.98958	111.48943	27	Shop	Genteng wringinanom sambit	wringinanom sambit
+-7.98958	111.48943	34	Other places	Mamba'ul 'Ulum Ponorogo	Dukuh Nambabg Desa Wringinanom Kecamatan Sambit
+-7.98958	111.48943	43	Other places	Pusat Genteng Ponorogo	Kel.Wringinanom Kec.Sambit
+-7.98958	111.48943	52	Other places	Barokah genteng	wringinanom
+-7.98972	111.45707	38	Cafe	Wakochi	Ponorogo
+-7.98982	111.48631	64	Other places	PG Anse	Desa Kupuk Kecamatan Bungkal Kabupaten Ponorogo Jawa Timur
+-7.98996	111.42633	19	Restaurant	Warung Kuning Nailan	Ponorogo
+-7.98998	111.49166	4	School	MI Maarif Al-Faqih	Jl. Sadewo No.15, RT.02/RW.01
+-7.99109	111.49056	12	Shop	Fokus Komputer & Cellular	Jl
+-7.99178	111.49292	23	Mosque	Masjid Baiturrohman Wringinanom	Jl. Nambang Tengah 01, RT./RW:03
+-7.99197	111.48047	28	Mosque	Masjid Kepek	Ponorogo
+-7.99206	111.45502	37	Restaurant	Warung Ndeso	Jl. Pemuda No.73, RT.01/RW.02
+-7.99291	111.42485	29	Market	UD. Kusuma Tani Baru	Jl. Ponorogo - Pacitan No.235
+-7.99324	111.46253	32	Other places	Mina Mulya Catfish Farm	Jalan Jendral Sudirman No.64
+-7.99343	111.44575	33	Government office	Balai Desa Kunti Bungkal	Jl. Jend. Sudirman No.29
+-7.99361	111.46554	37	Other places	Gn. Panggringan	Ponorogo
+-7.99363	111.46188	8	School	SDN Padas	Jalan Jendral Sudirman No.64
+-7.99545	111.42472	40	Shop	Zakiya Fashion Shop	National Rte 3 Jl. Singo Dito No.RT. 01, RT.01/RW.01
+-7.99580	111.43358	35	Mosque	masjid al asyari	Ponorogo
+-7.99607	111.43309	48	School	SDN 2 Simo	Jl. Singodito Dusun Krajan Desa Simo_Slahung
+-7.99688	111.45427	13	Cafe	Kayla FriedChicken & DBS Cafe Bungkal	Barat perempatan pasar bungkal
+-7.99735	111.45370	18	Restaurant	Dungulan Bungkal Bungkal Ponorogo	Dungulan Bungkal Bungkal
+-7.99740	111.43780	47	Other places	Agro Mandiri Agriculture	Ponorogo
+-7.99797	111.49923	31	School	SDN 2 Wringinanom	Ponorogo
+-7.99915	111.41940	55	Beauty and barber	Nailan	Ponorogo
+-7.99918	111.44890	48	Other places	SMA Negeri 1 Bungkal	Jalan Ahmad Yani 19
+-7.99949	111.42239	32	Mosque	Musholla Baitul Muhsinin	Jl. Karangsari
+-7.99971	111.45431	4	School	SMP Negeri 1 Bungkal	Jl. Pemuda No.23
+-7.99978	111.42342	25	Shop	Furniture Ponorogo	jln.raya ponorogo pacitan utara pasar slahung
+-7.99978	111.42342	37	Other places	Sanjaya Screen Printing	Jalan al bukhori
+-7.99991	111.42329	44	Other places	Kharindha Motor	Desa Jebeng Dsn Banggel Kec Slahung Kab Ponorogo

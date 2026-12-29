@@ -1,0 +1,461 @@
+-3.20258	114.65764	55	Other places	Sman 1 Mandastana	JL. TABING RIMBAH KM. 4
+-3.20382	114.65800	33	School	SMP Negeri 1 Mandastana	Barito Kuala
+-3.20573	114.67129	30	Other places	Nuzhatul Muttaqin	Ray 7 Desa Tabing Rimbah RT. 011 RW. 003 Kec. Mandastana Kab
+-3.20758	114.68475	13	Beach	Pantai Hambawang	
+-3.21414	114.62964	7	Restaurant	Warung Ikan Bakar Sederhana	Jl. Banjarmasin - Marabahan
+-3.22355	114.62549	9	Shop	Toko Obral Al Aqsho	Puntik Luar, Kec. Mandastana, Kabupaten Barito Kuala, Kalima
+-3.22369	114.62474	34	Car and motorbike	Surya Timur Sakti	Jl. Banjarmasin - Marabahan
+-3.22559	114.66425	31	Other places	Mas Nurul Islam	Jl. Nurul Islam 34 Bangkit Baru Kec. Mandastana. kab. Barito
+-3.22659	114.66595	28	Government office	Polsek Mandastana	Jl. Banjarmasin - Marabahan
+-3.22675	114.62354	30	Restaurant	Warung Puntik Lontong Nasi Kuning	Barito Kuala
+-3.22765	114.66794	21	Mosque	Masjid Darul Aman	Barito Kuala
+-3.23139	114.61067	12	Hotel	Hotel O Adam Kost SyariahNearWisata Jembatan Barito	Jl. Handil Pinang 2 No.62, Sungai Lumbah, Kec. Alalak, Kalim
+-3.23306	114.61259	8	Car and motorbike	Honda Trio 2 Naga Handil Bakti	Handil Bakti, Kec. Alalak, Kabupaten Barito Kuala, Kalimanta
+-3.23384	114.61544	45	Other places	Pengacara Banjarmasin Advokat Khairani	Jl. Trans Kalimantan Perumahan Batola Residen Blok M No. 54
+-3.23435	114.62238	2	School	Politeknik Hasnur	Ray V, Jl. Brigjen H. hasan Basri
+-3.23463	114.62182	11	Mosque	Masjid Jamhuri Aisyah	Jl.Trans Kalimantan Handil Bakti, Barito Kuala
+-3.23463	114.62182	36	Other places	inforumahkalsel.id	Jalan Kareemaland Handil Bakti
+-3.23537	114.61996	42	Other places	Smp N 2 Alalak	Barito Kuala
+-3.23538	114.61905	22	Shop	tokoelen_handilbakti	TB. Ellen, Jl. Banjarmasin - Marabahan, Puntik Luar, Mandast
+-3.23550	114.61908	-11	Alfamart	Alfamart Alalak Barito	QJ79+QJW, Jl. Banjarmasin - Marabahan, Handil Bakti, Kec. Al
+-3.23691	114.64868	27	Mosque	Masjid Umar Bin Khattab Pesantren Intan Ilmu	jalan gubernur syarkawi, sungai bua permai, desa lok rawa, k
+-3.23755	114.60962	48	Other places	Komplek Lutfia Rafanda	Jalan Trans Kalimantan
+-3.23770	114.60979	1	Restaurant	Bingka Telur Hj.Uning	Jl. Trans - Kalimantan No.km 11
+-3.23789	114.61007	38	Restaurant	Rain Burger	Jl. Trans - Kalimantan No.16
+-3.24016	114.61401	8	Mosque	Mesjid Jamhuri Aisyah Handil Bakti	Jalan Trans Kalimantan
+-3.24104	114.61609	13	Mosque	Masjid Jamhuri Aisyah	Jl.Trans Kalimantan Handil Bakti, Barito Kuala
+-3.24291	114.61684	3	Government office	Balai Pelatihan Masyarakat Banjarmasin	Jalan Handil Bakti 5
+-3.24408	114.60771	14	Shop	Komp. Lili Permata Indah	Barito Kuala
+-3.24815	114.64309	46	Other places	Halaman Resmi Ahmad Zainuddin Al Banjary	Pesantren Intan Ilmu, Jl. Gubernur Sarkawi, Sungai Bua Perma
+-3.24837	114.61247	23	Restaurant	Jumbo Fried Chicken Handil Bakti	jl. Trans Kalimantan km 5 Handil Bakti Alalak
+-3.24848	114.62877	3	School	Universitas Muhammadiyah Banjarmasin	Jl. Gubernur Syarkawi
+-3.24956	114.61515	16	Park	Komp Taman Citra Raya	Barito Kuala
+-3.25067	114.60225	14	Hotel	Komp Grand Purnama II	Barito Kuala
+-3.25069	114.61102	44	Other places	Komplek Bumi Angkas Mandiri	Jl. Komplek Jl. Bumi Angkasa Mandiri No.RT. 05
+-3.25082	114.61278	39	Beauty and barber	Alta Store Banjarmasin	Komplek Persada Permai 5 26
+-3.25133	114.61090	27	School	GIB School	Jalan Trans Kalimantan
+-3.25137	114.61426	27	Other places	Kareema Residence	Jl. Kareemaland
+-3.25140	114.61419	39	Other places	inforumahkalsel.id	Jalan Kareemaland Handil Bakti
+-3.25152	114.64222	3	School	Pesantren Intan Ilmu	Jl. Gubernur Sarkawi, Sungai Bua Permai
+-3.25370	114.61007	31	Shop	Istana Walet Banjarmasin	Toko warna hijau Samping Indomaret, Jl. Trans - Kalimantan
+-3.25496	114.60894	43	Other places	Jembatan pulau bakut (Barito)	Barito Kuala
+-3.25504	114.60900	7	Shop	Istana Walet Banjarmasin	Toko warna hijau Samping Indomaret, Jl. Trans - Kalimantan
+-3.25574	114.60922	5	Hospital	RSUD Marabahan	Jl. Trans Kalimantan
+-3.25578	114.60860	51	Car and motorbike	Yamaha Surya Prima	Jl. Trans Kalimantan, Handil Bakti, Kec. Alalak, Kabupaten B
+-3.25668	114.60762	45	Other places	RA Al Mushallun	Barito Kuala
+-3.25691	114.60793	0	Gas station	SP Handil Bakti	jalan trans kalimantan km 2 handil bakti
+-3.25691	114.60793	2	Mosque	Masjid Arrahman Komp. Grand Purnama II	Jl. Trans Kalimantan Komp. Grand Purnama II Kec. Alalak Kab
+-3.25715	114.60394	18	Hotel	KompleK Teratai Putih Handil Bakti	Jl. Trans Kalimantan KM 7 (Handil Bakti)
+-3.25732	114.60786	24	Mosque	masjid almusholun	Barito Kuala
+-3.25774	114.60767	5	Government office	Kantor Kelurahan Handil Bakti	Jl. Trans - Kalimantan
+-3.25861	114.60737	16	Restaurant	fish_shakhra	Jalan Trans Kalimantan 5
+-3.25887	114.60749	11	Government office	Kantor Samsat Handil Bakti	Barito Kuala
+-3.25891	114.61207	30	Shop	TB Rizkina Azkia	Barito Kuala
+-3.25898	114.60761	41	Other places	Komplek.kemuning indah asri handil-bakti	Barito Kuala
+-3.25942	114.60650	44	Shop	Husri Permata	Jalan Trans Kalimantan 1
+-3.25950	114.60664	15	Shop	Indoka Sakti	Jalan Trans Kalimantan 5
+-3.25983	114.60585	27	Shop	South Borneo	Barito Kuala
+-3.25993	114.61031	22	Mosque	Masjid Rizhla	Barito Kuala
+-3.26010	114.60622	17	Restaurant	Soto Pa Haji Kuin	Barito Kuala
+-3.26024	114.60915	39	Other places	Komplek Perumahan Mutiara Kemuning Indah	Jalan Trans Kalimantan
+-3.26036	114.60635	13	Shop	Goedang Djadoel "Antiques Warehouse"	Jalan Trans Kalimantan 15
+-3.26037	114.60641	28	Restaurant	Sate Tegal Ortega	Jl Handil Bakti
+-3.26037	114.60957	23	Mosque	masjid almusholun	Barito Kuala
+-3.26041	114.62148	36	Other places	Perumahan Kurnia Indah	Jl. Komplek Griya Pemata - Handil Bakti, RT. 01, Desa Semang
+-3.26053	114.60622	11	Hospital	Klinik Handil Bakti	Jalan Trans Kalimantan 2
+-3.26053	114.60622	67	Other places	Yamaha SP Handil Bakti	jl.trans kalimantan,km.2 Handil bakti
+-3.26056	114.60625	1	Car and motorbike	Surya Prima Handil Bakti	Jalan Trans Kalimantan 2
+-3.26059	114.62096	30	School	SMAN 1 Anjir Pasar	Anjir Pasar
+-3.26080	114.60648	12	Car and motorbike	Showroom Salatiga Motor	Jalan Trans Kalimantan 5
+-3.26133	114.60642	9	Shop	TB Jimmy	Jl. Keruing Indah No.5-13
+-3.26151	114.62100	38	Other places	Agrabudi Madani Residence	Barito Kuala
+-3.26160	114.60901	47	Shop	Muthishopbjm	📌Handil bakti komplek kemuning indah jalur 8 no 14 RT 26 RW
+-3.26196	114.60542	42	Restaurant	Warung Sido Rahayu	Jalan Trans Kalimantan
+-3.26228	114.60500	28	Beauty and barber	Andina salon	Jl. Trans - Kalimantan No.km7
+-3.26269	114.61983	22	Government office	Komplek Papan Kemakmuran	Barito Kuala
+-3.26281	114.62016	26	Government office	Komplek Pinang Raya Block 2	Barito Kuala
+-3.26290	114.60923	59	Other places	Komp. Keruwing Indah	Jalan Trans Kalimantan km.7
+-3.26310	114.60538	3	Restaurant	Pawon Tlogo	Jl. Trans - Kalimantan No.2 KM.7 No
+-3.26315	114.61306	5	School	TK Abdus Salam	Jalan Rawasari
+-3.26317	114.61309	36	School	SDN Semangat Dalam 3	Handil Bakti Alalak Handil Bakti Barito Kuala
+-3.26328	114.62059	28	Hospital	Poskesdes Semangat Dalam	Barito Kuala
+-3.26340	114.62070	16	Government office	Kantor Kepala Desa Semangat Dalam	Jalan
+-3.26344	114.62183	21	Mosque	Masjid Aljihad	Jln Garis 1 Semangat Dalam
+-3.26355	114.61049	15	Hotel	Komplek Keruwing Indah	Barito Kuala
+-3.26371	114.61424	48	Other places	Handil Bakti Townhouse	Jl. Gubernur Syarkawi
+-3.26385	114.60409	47	Other places	Komplek Kenaungan Jaya	Jl. Trans - Kalimantan
+-3.26386	114.62447	48	Other places	Komplek Sajadah	Barito Kuala
+-3.26408	114.60536	31	Car and motorbike	Bengkel 98 Motor	Jl. Trans - Kalimantan
+-3.26421	114.66125	48	Other places	Pondok Pesantren Darul Falah Putri	Jl. Gubernur Syarkawi, RT.14/RW.013/004
+-3.26431	114.61046	24	Restaurant	Parking Area - PizzaHut DutaMall™	Duta Mall, Jalan A Yani 98
+-3.26439	114.60326	51	Other places	Grand Purnama 1	Jl. Jalur II No.1
+-3.26456	114.62299	9	Restaurant	Warung Berkat Ayah Bunda	Jl. Garis I
+-3.26525	114.60386	50	Travel	AlkahfiTourtravel Banjarmasin	Jl. Trans Kalimantan km 3.5, Handil Bakti (Bahtera Mart lt.2
+-3.26538	114.62592	10	Shop	Rumah Jahit Zwenshe	komplek permata Semangat Dalam no.5
+-3.26563	114.61495	25	School	SD Negeri Semangat Dalam 5	Barito Kuala
+-3.26590	114.60302	32	Other places	Pondok Pesantren Raudhatul Musthofa	Pawon Tlogo, Jalan Trans Kalimantan 2
+-3.26590	114.62103	48	Other places	Perumahan Antasari Village	Jl. Sungai Dua
+-3.26598	114.61702	47	Restaurant	Kedai ummi Aufa	Komplek keruing indah glatik 1a, Blk. B2 No.23
+-3.26601	114.63161	23	Hotel	Komplek Shalli Messi	Barito Kuala
+-3.26620	114.63327	12	Hotel	Hotel O Wilma Kost Syariah	Semangat Karya komp. Shalli Messi 3, Barito Kuala, Kalimanta
+-3.26635	114.60739	36	Other places	Komp Dalem Sakti Permai	Barito Kuala
+-3.26654	114.60314	30	Restaurant	Warung Iam	Jl. Trans - Kalimantan
+-3.26661	114.60363	32	Shop	Pasar Malam Griya	Komp. Griya Permata
+-3.26703	114.62805	47	Other places	Komplek Griya Antasari	Barito Kuala
+-3.26719	114.60282	20	Restaurant	Waroeng Mama Abi	Jalan Handil Bakti
+-3.26742	114.60399	1	Health	Klinik Sunat Gemilang Persada	Jl. Trans Kalimantan Komplek Persada Raya 3, Blk. A, RT.24/R
+-3.26748	114.60037	11	Hotel	Komplek persada raya IV Handil Bakti	Barito Kuala
+-3.26757	114.60738	33	Other places	Perpustakaan SMKN 4 Bjm	Jalan Brigjen H.Hasan Basri
+-3.26757	114.60738	55	Other places	SMP 27 Banjarmasin	Jalan Sungai Andai
+-3.26843	114.62443	43	Other places	Komplek Ronna J	jl semangat dalam blokan10koplek Ronna Jaya Mandiri 2 rt 01
+-3.26885	114.60186	27	Restaurant	Bakso Restu	Jl. Trans - Kalimantan No.1a
+-3.26922	114.60921	4	School	TK Shuhaib Arrumy	Jl. Trans - Kalimantan
+-3.26937	114.63708	26	School	T.K PAUD Semangat bunda	Unnamed Road
+-3.26963	114.60436	31	School	SDN Semangat Dalam	Jln
+-3.26967	114.60444	36	School	SDN Semangat Dalam 3	Handil Bakti Alalak Handil Bakti Barito Kuala
+-3.26974	114.60037	14	Mosque	Masjid Baiturrahim	Tim
+-3.26980	114.60140	30	Shop	Liquid Store	Barito Kuala
+-3.26983	114.62668	39	Other places	Barito Koi	KOMPLEK GRIYA ANTASARI, Blok Ceri Jl. Semangat Dalam No.21 R
+-3.26989	114.60144	24	Sport	Bugar Bahalap Club	Barito Kuala
+-3.26991	114.60896	28	Hotel	Komplek Persada Permai Baru 3	komplek persada permai baru #
+-3.26997	114.60154	13	Mosque	Masjid Jamhuri Aisyah	Jl.Trans Kalimantan Handil Bakti, Barito Kuala
+-3.26997	114.60154	28	Shop	Rumah Cetak-Jahit HAFYS Kalsel	handil bakti. alamanda residence. kareema land
+-3.26997	114.60154	41	Other places	inforumahkalsel.id	Jalan Kareemaland Handil Bakti
+-3.27006	114.60132	38	Shop	Henny'S Toys	Barito Kuala
+-3.27021	114.60426	43	Other places	putribanuagorden66	Komplek Persada Permai 5 14
+-3.27049	114.60107	17	Restaurant	Bakso Arul	Handil Bakti Alalak
+-3.27052	114.60313	46	Other places	Komplek Persada Raya 1	Handil Bakti
+-3.27057	114.61030	28	Sport	Sanggar Senam Lina Tirta	Komplek Pesona Persada 1
+-3.27073	114.60229	51	Other places	Bengkel Las Noor Willy	Jalan Persada Raya 2
+-3.27094	114.60088	14	Cafe	Meet Night	Jalan Trans Kalimantan 12
+-3.27098	114.60242	35	Restaurant	Shintya Cake	komp, Jl. Trans - Kalimantan Jl. Persada Raya 1 No.8, RT.21
+-3.27116	114.60072	62	Other places	Kantor Edelweiss Land	Jl. Trans - Kalimantan
+-3.27123	114.60068	68	Other places	Kumala Laundry	Barito Kuala
+-3.27146	114.61195	41	Other places	YPI Ponpes Istana Al Quran	Barito Kuala
+-3.27189	114.63587	33	Mosque	Masjid Jami As-Shodiqin	Barito Kuala
+-3.27192	114.60042	66	Other places	Muhammad Farhan	Barito Kuala, Handil Bakti, Komplek Griya Permata, Komplek W
+-3.27206	114.60017	35	Restaurant	Bakso Romo	Jalan Trans Kalimantan
+-3.27214	114.60040	64	Car and motorbike	Bengkel 9 Naga Motor	Jl. Griya Permata
+-3.27216	114.60040	7	Restaurant	Warung Sate Sagita	Jl. Griya Permata
+-3.27219	114.60020	24	Restaurant	Nasi Goreng Wahyu	Jl. Trans - Kalimantan
+-3.27219	114.60042	28	Car and motorbike	Dealer Yamaha SP.Pramuka	Jl. Trans Kalimantan Handil bakti
+-3.27229	114.60076	30	Cafe	Ice Cream Bowl Bjm	Jl. Griya Permata
+-3.27280	114.60112	28	Restaurant	Bebek Sinjays Griper	Barito Kuala
+-3.27295	114.60193	15	Restaurant	Rocket Chicken	Handil Bakti Alalak
+-3.27312	114.60214	26	Mosque	Masjid Nurul Iman	Handil Bakti Alalak Handil Bakti Barito Kuala
+-3.27328	114.60247	30	Other places	FAST Laundry Griya Permata	Jl. Mawar Raya No.44 Rt.14 komplek Griya Permata
+-3.27331	114.61014	27	Restaurant	Soto Banjar H. Anang Ayam Bapukah Cabang Pekapuran	Jalan Adhiyaksa
+-3.27363	114.60881	25	Cafe	tokyogorilla.bjmpegadaian	Jalan Veteran Komplek Irayasa 11
+-3.27420	114.60150	38	Cafe	Depot es teler 59	Jalan Veteran
+-3.27421	114.60438	31	Other places	Jalan Melati Raya	Komplek Griya Permata
+-3.27447	114.60554	29	Shop	Multikamera cctv	Jl. Griya Permata
+-3.27457	114.60739	33	Restaurant	Warung Nini Najwa	Jl. Griya Bakti
+-3.27458	114.60433	18	Hotel	Komp Griya Permata	Banjarmasin
+-3.27459	114.60057	14	Mosque	Masjid Ash Shabirin	Jl. Permata Raya No.50
+-3.27465	114.60035	25	Restaurant	Stokis Milagros Handil Bakti	Jl. Permata Raya No.1 Rt 12 No 50
+-3.27468	114.60101	18	Mosque	Masjid-al Nabawi Madinah	Banjarmasin
+-3.27470	114.60905	3	School	SD Islam Al-Fatih	Handil Bakti Alalak
+-3.27472	114.60699	41	Other places	Puskesmas Semangat Dalam	Jl.Melati XI Komplek Griya Permata Kec.Alalak Kab.Barito Kua
+-3.27560	114.60004	9	Restaurant	House Of Predator Fish	Jl. Permata Raya No.1
+-3.27590	114.60493	7	Minimarket	Toko ROTI	jl.trans kalimantan.komplek griya permata.komplek bakti lest
+-3.27661	114.60334	29	Government office	Komplek Bakti Karya	Banjarmasin
+-3.27685	114.60267	31	Cafe	Warung Acil Aluh	Jl. Meranti Raya
+-3.27700	114.61053	38	Other places	Komplek Cakra indah	Banjarmasin
+-3.27717	114.60879	21	School	Smpn 4 Alalak	Handil Bakti, Alalak, Kabupaten Barito Kuala, Kalimantan Sel
+-3.27745	114.60163	36	Restaurant	Wong Solo	Jalan Gatot soebroto
+-3.27746	114.60600	32	Mosque	Masjid Al-Fatah	Barito Kuala
+-3.27819	114.60374	53	Other places	Pesona Lobster Air Tawar	Handil Bakti . Bakti Karya. Belakang Musholla Al Jihad
+-3.28024	114.61106	42	Shop	Sinna Sasirangan	Jl. Padat Karya Komplek Herlina Perkasa jl. Cemara No. 11, K
+-3.28038	114.61041	28	School	Sdi Madinaturramlah	Jalan Meranti 3 8
+-3.28055	114.60812	24	Restaurant	Kemangi Catering Delivery Ala Chef	Jl. Agatis II
+-3.28089	114.60876	64	Other places	Bingkai Studio Foto	Jalan Akasia 1 5
+-3.28124	114.61124	62	Other places	VaVa Wallpaper Dinding - Jasa Pesan & Pemasangan Wallpaper Dinding	Jln padat karya Blok.Kayu Cemara No.41, RT.063
+-3.28150	114.61073	36	Other places	TK Kartini Tabukan	meranti
+-3.28174	114.61467	72	Other places	Tukang eyelash sungai andai	Jl.Cengkeh 6 No.32, sungai andai
+-3.28193	114.61114	52	Other places	CV Az-Star	Jalan Pinus 7
+-3.28202	114.61110	35	Other places	Bubble Wash Laundry Cabang Sultan Adam	Jalan Pinus 7
+-3.28213	114.60969	30	Other places	Pondok Pesantren Raudhatul Musthofa	Pawon Tlogo, Jalan Trans Kalimantan 2
+-3.28246	114.60814	14	School	SDN Sungai Andai 4 Banjarmasin	Mutiara Raya
+-3.28282	114.61001	18	Hotel	Sungai Andai, Banjarmasin, Kalsel, Indonesia	Banjarmasin
+-3.28351	114.60793	19	Mosque	Langgar Raudhatul Jannah	Barito Kuala
+-3.28416	114.60839	17	Mosque	Mesjid Arraudah Bawang Merah Komp.herlina	Banjarmasin
+-3.28513	114.61189	30	Other places	Rumah Quran At-Taisir	komplek herlina perkasa, Jl. Jeruk Purut I No.23, RT.69
+-3.28619	114.61053	31	Shop	Adila Fashion	Jl. Padat Karya Komp. Kayu Bulan
+-3.28658	114.61191	67	Other places	Jasa servis panggilan bergaransi Banjarmasin	Jalan Bawang Merah 10 21
+-3.28669	114.60828	36	Travel	Yahya Rent and Travel Banjarmasin	JL.Batu nilam V Sungai jingah Banjarmasin utara 70122
+-3.28749	114.60705	22	Mosque	Masjid Baitul Aqobah	Jalan Sungai Andai
+-3.28761	114.60676	46	Other places	Konstruksi	Komplek Perdana Mandiri 8
+-3.28786	114.60882	37	Other places	SDN Kelayan Selatan 6	Jalan Mutiara 49
+-3.28796	114.60708	48	Other places	Banjar Sushi	Komplek Perdana Mandiri 1
+-3.28801	114.60686	28	Other places	Salon Mahya	Komplek Perdana Mandiri 11
+-3.28809	114.61046	5	School	Sekolah Adiwiyata Sdn Sungai Andai 3 Banjarmasin	Komplek Kayu Bulan C/5
+-3.28854	114.61055	41	Other places	Bengkel Tristan	Jln.padat Karya Komplek Kayu Bulan
+-3.28855	114.60480	25	School	SMA Negeri 11 Banjarmasin	Komplek Purnama Permai 3 4
+-3.28947	114.66476	38	Cafe	Warung Anang Berkati	Banjar
+-3.28980	114.60721	72	Other places	Service ac Banjarmasin (Hs Tekhnik)	komplek perdana mandiri, Jl. Padat Karya
+-3.28991	114.60447	66	Other places	Sumber Rezeki88 Motor	Komplek Purnama Permai 3 381
+-3.29013	114.61754	22	Mosque	Langgar Al-Hidayah	Barito Kuala
+-3.29015	114.61301	2	School	SDN Sungai Andai 3 Banjarmasin	Komplek Kayu Bulan 57
+-3.29032	114.68904	23	Shop	Pasar Terapung Lok Baintan	Jl. Desa Lok Baintan Kecamatan Sungai Tabuk kabupaten Banjar
+-3.29047	114.60509	46	Shop	Pondok Rongsok	Bisa COD Di Indomaret Dekat Lampu Merah Jembatan SUNGAI ANDA
+-3.29049	114.66113	30	Restaurant	Pasar Terapung Lok Baintan	Lokbaintan
+-3.29053	114.60046	62	Other places	Majelis Mufti Ahmad	Barito Kuala
+-3.29059	114.60795	51	Other places	Smpn 27 Banjarmasin	Banjarmasin
+-3.29063	114.61081	44	Restaurant	Jajanan Asyid	Jl. Anggrek VI No.49
+-3.29077	114.61037	5	Mosque	Masjid Hijratul Khairat	Komplek Herlina Perkasa, Jl. Padat Karya Blok Anggrek Raya
+-3.29100	114.61156	52	Other places	Depo Air Isi Ulang	Jl. Anggrek III
+-3.29104	114.60983	4	Mosque	Masjid ar raudhah	jln sungai andai komplek herlina perkasa kayu manis
+-3.29104	114.60983	53	Other places	Penyewaan Dekorasi Taman - Mini Garden Air Flower	jl.Sungai Andai Komplek Herlina Perkasa
+-3.29115	114.66064	18	Shop	Lok Baintan Floating Market	Jalan Sungai Martapura Jl. Sungai Tandipah
+-3.29118	114.60238	27	School	SD IT Hunafaa	Komplek Hunafa
+-3.29118	114.62507	-8	Alfamart	Alfamart	Jalan Cemara
+-3.29126	114.61185	44	Restaurant	Iqbal Fried Chicken	blok anggrek ll Jl. Padat Karya
+-3.29144	114.61319	7	Restaurant	Tahu Gejrot Sunday	Jl. Padat Karya, Sungai Andai, Banjarmasin
+-3.29147	114.61201	61	Other places	CS Laundry	samping indomaret tikungan, Jalan Padat Karya, simpang Jl. A
+-3.29149	114.60671	47	Shop	Wiga shop	Banjarmasin, Jalan Pangeran Hidayat 5
+-3.29150	114.61195	26	Restaurant	Sundai	Jalan Padat Karya
+-3.29154	114.61506	25	School	SMAN 11 Banjarmasin	Jalan Sungai Andai 8
+-3.29160	114.60036	33	School	N Music Banjarmasin	Jl. Sultan Adam Komp. Bumi Graha Lestari Jalur II No.14
+-3.29163	114.60737	12	Shop	Ummu Faqih Collection	Komplek Perdana Mandiri, kelurahan
+-3.29164	114.61100	39	Restaurant	Catering Melati	Jalan Melati 31
+-3.29166	114.61162	34	Mosque	Masjid Al-Hijrah, Mutiara 3&4 Sungai Andai	Jalan Melati 3
+-3.29171	114.60933	4	Sport	Cafe Sepeda Aksesoris Sepeda Banjarmasin	Cafe Sepeda
+-3.29171	114.61372	47	Shop	Syaikhan Repair	Jl. Sungai Andai Komp. Kayu Bulan
+-3.29173	114.60037	39	Other places	Komplek Bumi Graha Lestari RT 14	Sultan Adam
+-3.29173	114.61198	41	Other places	Asyhila Residence	Jl. Padat Karya No.RT 037
+-3.29173	114.61361	51	Other places	Komplek Kayu Bulan	Komplek Kayu Bulan
+-3.29174	114.61163	40	Restaurant	Warung Riska	Jl. Melati
+-3.29176	114.61082	47	Other places	PT Lintang Gun Pratama	Jl. Padat Karya Komplek Taman Pesona Permai No.80, RT.57/RW
+-3.29177	114.61202	52	Other places	Cireng salju banjarmasin	melati sungai andai
+-3.29181	114.60095	38	School	Aula SMKN 4 Banjarmasin	Jalan Brigjend H Hasan Basri
+-3.29181	114.60860	28	Hospital	RSUD Ansari Saleh	Jalan Kayu Tangi
+-3.29190	114.61061	29	Hotel	Sungai Andai | Sei.Andai |	Kelurahan Sei.Andai {Banjarmasin Utara}
+-3.29190	114.61176	30	Restaurant	Rocket Chicken sungai andai	Jl. Padat Karya Jl.Sungai Andai, RT.13/RW.01
+-3.29195	114.60077	38	Restaurant	Salad buah Ummi Zein	Jl.Sultan adam Komp.Awang permai 1 rt.14 no.43 (samping Azky
+-3.29199	114.60184	10	School	PAUD Rumah Belajar Senyum	Jalan Sultan Adam 4
+-3.29214	114.60056	41	Other places	Komplek Bumi Graha Lestari	Sultan Adam
+-3.29215	114.60009	9	Restaurant	warung mama arsyi	jl.padat karya Blk. G Jalur I No.11 komplek perdana mandiri
+-3.29216	114.61172	14	Bank	Bank BTN	Jl. Padat Karya
+-3.29217	114.60064	68	Other places	Percetakan Imam	Jl. Sultan Adam komplek awang permai 1 No.RT. 14
+-3.29217	114.60997	55	Other places	Komplek Taman Pesona Permai	Barito Kuala
+-3.29236	114.60931	45	Other places	Komplek Perdana Mandiri Residence	Jl. Padat Karya
+-3.29239	114.60644	69	Other places	Make Up Artist	Komplek Purnama Permai 160
+-3.29242	114.60210	9	School	SMPN 24 Banjarmasin	Komplek madani I, Jl. Sultan Adam Jalur II No.05, RT.031/RW
+-3.29276	114.61187	53	Car and motorbike	Linus Palette CV.Exyons Nusa Prima	Jl. Purnasakti Komp. Permata Sari Blok no.05
+-3.29277	114.61125	41	Pharmacy	Apotek K-24 Sungai Andai	Jl. Padat Karya No.RT.03
+-3.29279	114.60138	9	Cafe	mada koffie	Jl. Sultan Adam komplek madani II No.2
+-3.29293	114.60248	50	Other places	BWA Banjarmasin	Komplek Mandiri Lestari 35
+-3.29298	114.60606	25	Restaurant	Bakso sukini	Jalur 2 B No.31
+-3.29303	114.60858	66	Other places	Sekretariat HDCI Pengda KalSel	Jalan Brigjen Hasan Basri 115a
+-3.29303	114.61095	13	Restaurant	WARUNG NZN	Jl. Padat Karya Kompleks Tamans Pesona Permai No.88
+-3.29310	114.61243	28	Shop	Boss Laku Indonesia	Jl. Tanjung Blok Matahari IV No.28 RT.13 RW.01
+-3.29325	114.61236	48	Other places	Artha Media Advertising	Jl. Padat Karya, Tanjung Blok, Jl. Matahari IV Jl. Sei Andai
+-3.29327	114.61420	26	Restaurant	Kost Puteri Banjarmasin	Komplek Kayutangi II
+-3.29334	114.60814	25	Hotel	Wisma/Kos Focus	Komplek Kadar Permai 6 4
+-3.29341	114.61251	33	Shop	Aqeela Sasirangan	Jl. Matahari IV No.23
+-3.29344	114.60370	45	Beauty and barber	Kangen water RN	Komplek Mandiri Lestari blok B4 RT., Jl. Sultan Adam No.RT 3
+-3.29349	114.61082	32	Restaurant	Mie Ayam Bakso Bapak Sardi	Jl. Padat Karya
+-3.29349	114.61546	58	Other places	CV Satubagian	Jl sungai andai komp permata hijau 4 no 29 RT 37
+-3.29350	114.61079	69	Other places	Zona kambing aqiqah umi syarifah	Sungai andai Jl padat karya. Depan komplek perdana mandiri s
+-3.29356	114.60401	54	Other places	PT Karya Sultan Group	Banjarmasin
+-3.29364	114.60014	58	Other places	SUPER AC	disamping indomaret, Jl. Sultan Adam No.91, RT.16/RW.02
+-3.29367	114.60078	43	Restaurant	Roti Raja	Jalan Sultan Adam 07
+-3.29369	114.60059	15	Cafe	Rabenshi Caffe	Sultan Adam
+-3.29371	114.61487	19	Restaurant	Dapur Permata	Jalan Blok 2 1
+-3.29378	114.60037	23	Shop	RAYA Stationery	Jalan Sei Miai Dalam 1
+-3.29379	114.60284	8	School	Arzeta Rumah Biola	komp mandiri lestari, Jl. sultan adam, Blk. B4 No.112
+-3.29379	114.60405	45	Shop	Cesun Store	Komplek Blok AV, Jl. Sultan Adam Komp. Mandiri IV No.1
+-3.29380	114.61250	5	Car and motorbike	Doni motor dan doni tenda	Jl. Matahari V No.5
+-3.29395	114.60058	32	Car and motorbike	Wahana jaya motor	Jl. Sultan Adam
+-3.29397	114.60307	27	Beauty and barber	Gosh Duta Mall	Jalan Ahmad Yani KM 2
+-3.29398	114.60081	26	Other places	Rumah Zakat Kalimantan Selatan	Jalan Sultan Adam 1
+-3.29398	114.60081	37	Other places	Banjarbakularealetaste	Jalan Sultan Adam 1
+-3.29398	114.60081	49	Travel	PT. Al Kamil Al Mubarok	Banjarmasin
+-3.29400	114.60075	29	Cafe	MOM's Cafe Sultan Adam	ruko no.11, Jl. Sultan Adam
+-3.29404	114.60299	24	Shop	Global Teleshop Duta Mall	Jalan Ahmad Yani KM2
+-3.29405	114.60068	43	Restaurant	Mom's Kedai	ruko No.11
+-3.29406	114.60081	30	Cafe	BunchBead Banjarmasin	Jalan Sultan Adam 1
+-3.29409	114.60120	17	Restaurant	Haysuki	Jln Sultan Adam
+-3.29412	114.60080	18	Beauty and barber	Toko Mahkota Ayu	Jl. Sultan Adam No.10, RT.24
+-3.29419	114.60284	27	Shop	Suskeringmanyambur	Komplek Mandiri Lestari 76
+-3.29424	114.60400	21	Hospital	RSU Siaga	Jalan Jend A Yani 5
+-3.29425	114.60326	49	Other places	Luna Music Banjarmasin	Jalan Sultan Adam B/3
+-3.29429	114.61013	28	Shop	Yanti Sya Collection Muslimah	Barito Kuala
+-3.29430	114.61012	56	Other places	Distributor air amanah	Jl. Padat Karya Jl. Sungai Andai No.10
+-3.29431	114.60733	32	Beauty and barber	RK Salon and Barbershop Banjarmasin	Jl. Sei Andai Jl. Komp. Kesehatan No.6
+-3.29433	114.60355	14	Restaurant	Warung Ibu Sri	Sultan Adam
+-3.29433	114.61033	47	Restaurant	Soto Betawi 1414	Jl. Padat Karya komp.pondok sungai andai permai
+-3.29434	114.60678	41	Other places	Komplek Kesehatan Grand River Side	Blk. E No.34
+-3.29434	114.61094	53	Other places	Haram Manyarah Waja Sampai Kaputing	Banjarmasin
+-3.29435	114.60106	31	Bank	Bank Pembiayaan Rakyat Syariah Barkah Gemadana	Jl. Sultan Adam Samping Bank BNI
+-3.29438	114.61003	39	Restaurant	Warung Acil Lia	Jl. Padat Karya
+-3.29445	114.60133	8	Cafe	Panfilo Coffee	Jl. Sultan Adam No.60
+-3.29449	114.60124	38	Shop	Lejel Home Shopping	Jalan Sultan Adam 9
+-3.29450	114.60110	14	Bank	BNI Adam Sultan	Jl. Sultan Adam No.8
+-3.29450	114.61382	34	Beauty and barber	Bebwhite C Agen Banjarmasin	Jalan Melati 1
+-3.29454	114.60162	60	Other places	Klinik Kecantikan dr. Sofie	Jalan Sultan Adam 99
+-3.29463	114.60115	67	Other places	Ganesha Teknik CV	Jalan Sultan Adam Kompl Perkasa Indah 6B
+-3.29463	114.60371	14	Mosque	Masjid Nurul Ishlah	Jl. Sultan Adam No.5a
+-3.29464	114.61221	60	Car and motorbike	Bengkel mobil rg motor banjarmasin	Jl. Sei Andai
+-3.29467	114.60160	23	Restaurant	Warung prambanan	Jl. Sultan Adam
+-3.29471	114.60204	39	Other places	Komplek Mandiri Lestari	Banjarmasin
+-3.29472	114.60982	59	Other places	Klikkalsel.com	Jalan Padat Karya 1
+-3.29474	114.65808	16	Market	Pasar Terapung Lokbaintan	Sungai Lulut
+-3.29480	114.60981	8	Restaurant	Rumah Makan Padang Putri Minang	Jl. Padat Karya Jl. Sei Andai No.1, RT.03
+-3.29482	114.61388	69	Car and motorbike	Amanah Salon Mobilindo	Jl.Dharma Bakti Lestari II Blok A Sungai Andai
+-3.29482	114.61430	27	Government office	Lapangan Tembak Brimob Kal-Sel	Banjarmasin
+-3.29484	114.60961	27	Other places	Rafisa Sei Andai	Jalan
+-3.29487	114.60181	7	Shop	Applehousebjm	Jl. Sultan Adam
+-3.29489	114.60159	13	Restaurant	Steak Milk And Shake	Jl. Sultan Adam No.10
+-3.29492	114.60159	57	Other places	DPC Demokrat Kota Banjarmasin	Jl. Sultan Adam
+-3.29497	114.60209	35	Restaurant	Tahu Sumedang Loktabat	Jalan Brigjend Hasan Basri Raya
+-3.29501	114.60197	5	Cafe	Foresthree Coffee	Jl. Sultan Adam
+-3.29502	114.60197	55	Beauty and barber	Lov's Medical Clinic	Jl. Sultan Adam No.2
+-3.29502	114.61002	66	Other places	Rahman syahkieb	Komplek Herlina Perkasa 56
+-3.29502	114.61002	69	Other places	Galeri gorden dan interior	Jalan Padat Karya 73
+-3.29503	114.61175	29	Shop	Toko kue Dapoer Salza	Sungai Andai
+-3.29503	114.61175	68	Other places	Papandayan Property	Sungai andai
+-3.29504	114.60167	24	Restaurant	Gardu Gardan	Jalan Sultan Adam, Antasan Kecil Tim., Banjarmasin Utara
+-3.29506	114.60197	39	Restaurant	Rumah Resto & Pastagio Banjarmasin	Jalan Sultan Adam
+-3.29509	114.60221	20	Restaurant	Rm Blitar	Jalan Adyaksa
+-3.29513	114.60799	18	Shop	Akmalindo Komputer	Jalan Sungai Andai, Padat Karya Jalan Kompleks Darma Bakti L
+-3.29514	114.60210	61	Other places	DPD ASTTI Provinsi Kalimantan Selatan	JL. Adiyaksa, No. R1 & R2, Komplek Pertokoan Kayu Tangi Perm
+-3.29516	114.60365	69	Other places	tara_production_bjm	Jalan Blok A1 2
+-3.29517	114.61459	51	Other places	CV. Nusantara Jaya Baru	Sungai Andai, Padat Karya, Jl. Tj. Blok, Jl. Matahari IV No
+-3.29519	114.60184	59	Other places	Raya wedding by yasmine	Jl. Sultan Adam No.13
+-3.29519	114.60387	11	Restaurant	golden horse chinese restaurant banjarmasin	Jalan Blok A1 5
+-3.29519	114.60387	62	Other places	percetakan_rezky	Komplek Bulakindo 5
+-3.29522	114.60176	50	Travel	Idah Roes Tour & Travel	Jalan Sultan Adam 13
+-3.29524	114.60232	18	Cafe	Maxboostvapor	Jalan Sultan Adam Ruko 8 No.3
+-3.29525	114.60229	41	Restaurant	Bakpao Delapan Sultan Adam	Jl. Sultan Adam No.7
+-3.29528	114.60429	69	Other places	Perumahan RJM	Jalan Blok A1 10
+-3.29532	114.61169	49	Other places	Komplek Pwi Sungai Andai	Banjarmasin
+-3.29534	114.60757	4	Sport	Cafe Sepeda Aksesoris Sepeda Banjarmasin	Cafe Sepeda
+-3.29537	114.60242	47	Shop	Bandung super sale	Jl. Sultan Adam No.4a
+-3.29540	114.61171	46	Shop	Sendhyshop	Blk F
+-3.29546	114.60225	37	Restaurant	Nasi Goreng Banyuwangi	Tim
+-3.29549	114.60676	27	Restaurant	Zabasa Barbeque BJM	Komplek Kesehatan 6
+-3.29550	114.60245	72	Travel	Al Batul Tour and Travels	Jl. Sultan Adam No.7
+-3.29552	114.60224	19	Car and motorbike	HY MOTOR	Jl. Sultan Adam No.03
+-3.29552	114.60232	34	Other places	Jok mobil banjarmasin	Jalan Sultan Adam 4
+-3.29552	114.60232	35	Other places	tukangjokmobil	Jalan Sultan Adam 4
+-3.29553	114.60251	61	Other places	Zensus 88	Barito Kuala
+-3.29556	114.60262	-5	Alfamart	Alfamart	Jl. Sultan Adam Ruko No 5-4 Rt.28, Kel
+-3.29556	114.60989	38	Clinic	Olive Dental Care	Jalan Padat Karya 6
+-3.29561	114.60240	5	Restaurant	Kebabblasan Sultan Adam	Jl. Sultan Adam
+-3.29561	114.60932	18	School	PAUD Terpadu Al-Azhar	Jl. Padat Karya Jl. Komp. Darma Bakti Lestari No.1
+-3.29563	114.61442	22	Hospital	Poskesdes sungai andai	Jalan sungai andai komp PWI
+-3.29568	114.60224	20	School	Nas English Academy "NEA"	Komplek Mandiri 1 35
+-3.29568	114.60224	38	Other places	Camp Tim Roberts - Curiak Island - South Kalimantan	Anjir Muara
+-3.29570	114.60274	7	Cafe	Pondok Cokelat Hatta	Jl. Sultan Adam No.13
+-3.29573	114.60270	34	Cafe	Warung Joe-Luck	Jl. Sultan Adam
+-3.29574	114.60287	27	Restaurant	Angkringan Mazz GR	Jl. Sultan Adam No.184
+-3.29580	114.60326	41	Hotel	Raujan Sweet Home Syariah	Jalan Sultan Adam 62
+-3.29581	114.60281	55	Car and motorbike	Mandiri Auto Services	Jl. Sultan Adam No.184
+-3.29582	114.60260	2	Restaurant	Fauzan Ikan Bakar Khas Banjar	Jalan Sultan Adam
+-3.29592	114.60264	2	Restaurant	Rumah Makan Haji Fauzan	Jl. Sultan Adam No.13
+-3.29594	114.60699	41	Restaurant	Kawasan Wisata Kuliner	Barito Kuala
+-3.29604	114.60279	-18	Indomaret	Indomaret Sultan Adam	No Jl. Sultan Adam No.28
+-3.29619	114.60684	55	Other places	CV Halmahaera Advertising	Jl. Sungai Andai Jl. Komp. Kesehatan No.03, RT.008
+-3.29630	114.60744	45	Car and motorbike	Kedai Pembasuhan Motor & Mobil	Jalan Sungai Andai
+-3.29630	114.60954	30	Restaurant	Nasi kepal kaganangan	Jl. Padat Karya
+-3.29635	114.69084	44	Mosque	Langgar Da'watul Khair	Banjar
+-3.29643	114.60599	68	Travel	Embun Nabawi Haji dan Umroh	Pemurus Dalam
+-3.29643	114.60866	43	Other places	Panti Asuhan Norhidayah	Jalan Sei Andai
+-3.29644	114.60312	67	Other places	Herbal Jeng Ana Banjarmasin	Komplek Mandiri Permai 1
+-3.29644	114.60741	46	School	SaranaPelatihan	Jalan Sungai Andai 7
+-3.29646	114.60355	14	Car and motorbike	Permana Cars Clinic	Jalan Sultan Adam, Surgi Mufti, Banjarmasin Utara
+-3.29648	114.60004	66	Other places	affiliate produk	Komplek Bulakindo 18
+-3.29649	114.60974	15	Sport	RZ GYm	Jl. Sei Andai Jl. Padat Karya
+-3.29650	114.60737	33	Beauty and barber	Royal Barbershop	Jalur 5 Jl. Sungai Andai
+-3.29651	114.61239	30	Shop	Rumah Muslim Syar'i Haazi	Jalan
+-3.29651	114.61440	70	Other places	Lins Gallery	Komplek Pandai Jaya Persada 8
+-3.29658	114.60393	16	Government office	Dpmptsp Banjarmasin	Jalan Sultan Adam
+-3.29658	114.61118	40	Other places	Komplek Andai Jaya Persada	Jalan
+-3.29660	114.60520	24	Mosque	Langgar At Taqwa	Jl. Sultan Adam
+-3.29662	114.60830	16	Hotel	Komplek Kesehatan	Komplek Kesehatan, Perumahan Jl. Sungai Andai No.34 blok i
+-3.29663	114.61458	34	Hotel	Sungai andai Jaya Persada	Sungai Andai Komp. Andai Jaya Persada
+-3.29664	114.60674	35	Other places	Jembatan Sungai Andai	Jl. Sungai Andai
+-3.29665	114.60355	53	Beauty and barber	DM beauty salon	Jalan Sultan Adam 5
+-3.29666	114.60947	30	Restaurant	Rocket Chicken	Jalan Sei Andai
+-3.29668	114.60941	28	Pharmacy	Apotek Nabawi	Jalan Padat Karya Rt. 1, Sungai Andai
+-3.29670	114.60378	6	Government office	Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu	Jl. Sultan Adam No.49
+-3.29671	114.60379	34	Government office	Dinas BP2TPM Kota Banjarmasin	Jl. Sultan Adam
+-3.29671	114.60383	24	Government office	Dinas Pemberdayaan Perempuan dan Perlindungan Anak	Gedung Capil, Jl. Sultan Adam No.49
+-3.29671	114.60399	3	Government office	Dinas Kependudukan dan Pencatatan Sipil Kota Banjarmasin	Jalan Sultan Adam 18 RT. 28
+-3.29672	114.60393	13	Government office	DisdukCapil Bjm	Banjarmasin
+-3.29673	114.60382	18	Government office	Kantor Dinas Pmptsp Banjarmasin	Sultan Adam
+-3.29673	114.60915	38	Shop	N-Three Collection	Jl. Sungai Andai
+-3.29674	114.60619	6	School	SDN Percontohan Surgi Mufti 5 Banjarmasin Utara	jl simpang mesjid jami
+-3.29675	114.60293	26	School	PAUD Blossom	Komplek Mandiri Permai 4
+-3.29680	114.60361	7	Restaurant	RM Bang John Ayam Goreng Kampung	Jl. Sultan Adam
+-3.29682	114.60405	9	Cafe	4 Titik Kopi	Jalan Sultan Adam RW No.18, RW No.RT. 28
+-3.29682	114.60986	14	Bank	BRI Teras pasar sungai andai Cs_0811342428	Jl Sungai Andai
+-3.29684	114.60866	55	Other places	SMA 11 Banjarmasin ( SMASES )	Jalan Sungai Andai 8
+-3.29686	114.61469	43	Restaurant	Hamran H Hamdan	Jl.Sungai Andai No.23
+-3.29688	114.60130	49	Other places	Komplek kelapa Gading No. 22	Jl. Klp. Gading No.74
+-3.29689	114.60055	43	Shop	TOKO BUKU	Komplek Bulakindo 6
+-3.29690	114.60924	2	School	PKBM Al Azhar Banjarmasin	Jalan Sungai Andai 7
+-3.29698	114.60406	43	Restaurant	Serbaada.id	Jalan Sultan Adam 2
+-3.29698	114.60406	50	Other places	DR Photo Studio Banjarmasin	Jalan Sultan Adam 2
+-3.29698	114.61076	68	Other places	Saskia furniture	Jl. Sungai Andai
+-3.29700	114.60372	18	Restaurant	Rumah Makan Bang Jhon	Banjarmasin
+-3.29701	114.60392	18	Sport	Chi Chi Fitness Center	Jl. Sultan Adam Jl. Sungai Andai No.16
+-3.29702	114.61004	16	Health	Majelis Ruqyah Syifa Rabbani	Jalan Sungai Andai 1
+-3.29702	114.61004	18	Restaurant	Rumah Arwana Banjarmasin	Komplek Bumi Indah Lestari 50
+-3.29711	114.60406	8	Restaurant	QQ Sultan Adam Depan SMA 5	Jalan Sultan Adam 5
+-3.29714	114.61268	6	Restaurant	Rumah Alam Sungai Andai	Perumahan Andai Jaya Persada, Jl.Sungai Andai Jl. Sungai And
+-3.29719	114.60251	23	Beach	Pantai Takisung	Barito Kuala
+-3.29720	114.60429	26	Other places	Kantor Notaris Yosua Ananta Tenardi	jalan sultan adam nomor 6, RT. 37
+-3.29722	114.60456	14	Cafe	Esi Cafe	Jl. Sultan Adam no.8-9 Lantai 3
+-3.29722	114.61152	73	Car and motorbike	Bengkel Motor Ns	Barito Kuala
+-3.29723	114.60957	44	Restaurant	Olahan Dapoer Ulun	Komplek Herlina Perkasa, Jl. Sungai Andai No.46 Blk A
+-3.29724	114.61071	8	Government office	Paud Istiqlal	Jalan AMD. Sei Andai RT. 17 No. 10
+-3.29745	114.61462	40	Other places	Perumahan Andai Jaya Persada	Komplek Andai Jaya Persada Kel. Sungai Andai Kec. Banjarmasi
+-3.29745	114.61462	40	Other places	Perumahan Andai Jaya Persada	Komplek Andai Jaya Persada Kel. Sungai Andai Kec. Banjarmasi
+-3.29746	114.60460	33	Shop	At Computer	Jl. Sultan Adam No.13 - 14
+-3.29752	114.60466	9	School	Kumon Sultan Adam	Jl. Sultan Adam No.15, RT. 28
+-3.29753	114.60484	14	School	UPBBJ UT Banjarmasin	Jalan Sultan Adam No.128 RT 26
+-3.29755	114.60245	41	Clinic	Kedai Herbal Fatih Fath	Komplek Mandiri Permai 39
+-3.29756	114.60472	42	Pharmacy	Apotik Kimia Farma	Jalan S. Parman 68
+-3.29763	114.61484	53	Other places	PT.BUMA Site SDJ	Desa Bayan Sari RT.004/RW.005 Blok H Kec.Angsana Kab.Tanah B
+-3.29764	114.60493	4	Shop	Toko Empat	Jl. Sultan Adam
+-3.29764	114.60599	52	Other places	RC Ngapak	Banjarmasin
+-3.29765	114.61404	43	Other places	Komplek Andai Jaya Persada blok f	Sungai Andai Komp. Andai Jaya Persada
+-3.29768	114.60480	8	Restaurant	Rumah Makan Dapur Banjar	Jl. Sultan Adam No.28
+-3.29773	114.60477	9	Cafe	Station Corner Musicafe	Jalan Pangeran Hidayatullah 2
+-3.29781	114.60426	28	School	Kementerian Pendidikan dan Kebudayaan	Jalan Adhyaksa, Kayutangi
+-3.29786	114.61404	33	Shop	Kios Aulia	Jalan Sungai Andai Rt.08
+-3.29789	114.60299	39	Other places	Komplek Mandiri Permai	Jalan Sultan Adam
+-3.29795	114.60471	27	Other places	Kantor PKB Kalsel	Jalan Sultan Adam 18
+-3.29796	114.60471	62	Other places	Salon Kecantikan Khusus Wanita 21	Jalan Sultan Adam 21 RT. 43
+-3.29799	114.61400	33	Restaurant	Sri Pahlawati	JL Sai Andai, Bok 1 No. 65 RT 014/03, Sungai Andai, Komplek
+-3.29821	114.60281	6	Restaurant	Ramen Akashi Cab. Sultan Adam	Jalan Pangeran Hidayat 2
+-3.29821	114.60474	-19	Gas station	SPBU Pertamina Sultan Adam	Jl. Sultan Adam
+-3.29898	114.60149	53	Other places	Griya Yatim Dan Dhuafa	Banjarmasin
+-3.29901	114.60488	32	Sport	Hafiyun Badminton Hall	Jl. Sultan Adam No.129
+-3.29901	114.60530	23	Restaurant	RM H Fauzan	Jalan Sultan adam
+-3.29901	114.60530	35	Other places	Borneo LAW FIRM	Jalan Sultan Adam, Banjarmasin, Kalimantan Selatan
+-3.29901	114.60530	47	Other places	CCTV Kalimantan Selatan dan Tengah	Jl. Sultan Adam, Jahari saleh
+-3.29901	114.60530	49	Other places	INOS - Kalsel	Jl. Sultan Adam - Puri Anggrek
+-3.29911	114.60489	48	Other places	Central Service	seberang STIH Sultan Adam, Jl. Sultan Adam No.125B
+-3.29920	114.60567	27	Cafe	Kosakata Coffee Banjarmasin	Jalan Pengeran Hidayatullah
+-3.29927	114.60062	67	Beauty and barber	Cantik Berseri	Komplek Taekwondo Permai 13
+-3.29930	114.60519	52	Beauty and barber	Viveh Salon Spa & Make Up Artist	Jalan Sultan Adam 122
+-3.29944	114.60644	5	Shop	Indra Meubel Jati Jepara	Jl. Pangeran Hidayatullah No.23
+-3.29945	114.60625	30	Car and motorbike	Mjm variasi	Jl. Pangeran Hidayatullah No.3B
+-3.29948	114.60630	8	Shop	MM Cellular	Jl. Pangeran Hidayatullah
+-3.29949	114.60558	19	School	STIHSA Banjarmasin	Jl. Sultan Adam
+-3.29949	114.60560	17	School	Sekolah Tinggi Ilmu Hukum Sultan Adam	Jalan Sultan Adam 130
+-3.29957	114.60646	8	Shop	Kangaroo Vape	Jl. Pangeran Hidayatullah Ruko No.3C
+-3.29960	114.60538	20	School	STIHSA Banjarmasin	Jl. Sultan Adam
+-3.29961	114.60664	33	Other places	CV. Inayah Travel	Jl. Pangeran Hidayatullah
+-3.29975	114.60497	34	Car and motorbike	Kahayan Carwash	Jl. Sultan Adam
+-3.29980	114.60665	7	Hotel	Wisma PGRI Kalsel	Jl. Pangeran Hidayatullah No.146
+-3.29984	114.60722	24	Cafe	Malam Rise and Me	Jl. Pangeran Hidayatullah No.9A
+-3.29985	114.61212	53	Other places	NOPA BJM	Jl. Sungai Andai Jalur 3 No.28, RT.06/RW.01
+-3.29988	114.60459	27	Restaurant	Soto Lamongan	Jalan Sultan Adam
+-3.29991	114.60484	8	School	Universitas Terbuka	Jl. Sultan Adam No.128
+-3.29992	114.60368	35	Hotel	Garuda Guest House	Jl. Sultan Adam Komp. Bumi Lestari Hijau No.7
+-3.29995	114.60748	73	Other places	Reka Daya Cipta. PT	Jalan Adhiyaksa 28
+-3.29997	114.60725	2	Shop	Borneo Store Banjarmasin	Jl. Pangeran Hidayatullah Ruko No.9E

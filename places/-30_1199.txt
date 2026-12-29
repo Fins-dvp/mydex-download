@@ -1,0 +1,373 @@
+-2.90016	119.95732	28	Church	Gereja Toraja Jemaat Tiroan	Tiroan
+-2.90092	119.93336	5	Church	Gereja Jemaat Tampan Bonga	Tampan bonga
+-2.90102	119.93299	8	School	SDN 1 Bangkelekila	Lome, Tampan Bonga
+-2.90285	119.91608	24	Attraction	Tongkonan Pangngala	Sangkaropi'
+-2.90292	119.94727	6	Mosque	Masjid Husain Mu'minin To Karau	Jl. Poros Rantepao - Sa'dan KM 12
+-2.90389	119.90111	37	Other places	Buntu Tinimbayo	Toraja Utara
+-2.90732	119.93974	59	Other places	Palawa'	Toraja Utara
+-2.90912	119.97124	26	School	SMP Negeri 2 Balusu	Toraja Utara
+-2.90917	119.94480	5	Church	Gereja Toraja Jemaat Palawa Klasis Sasi Utara	Palawa'
+-2.90967	119.95610	19	Church	Gereja Toraja Jemaat Buntu Tagari	Tagari
+-2.91436	119.93602	16	Church	Gereja Toraja Jemaat Rantetombang	Bori'
+-2.91493	119.94349	62	Other places	Tongkonan Sanglonga	Toraja Utara
+-2.91523	119.94692	15	Church	Gereja Toraja Jemaat Tagari	Toraja Utara
+-2.91542	119.96768	22	Church	Gereja Toraja Jemaat Kawasik	Toraja Utara
+-2.91770	119.94318	23	Shop	Toko Nadi Jaya	Toraja Utara
+-2.91770	119.94321	40	Shop	Toko Glen	Toraja Utara
+-2.91781	119.90864	33	Sport	Lapangan SD Deri	Toraja Utara
+-2.91822	119.96577	44	Hotel	To Semba Kawasik	Toraja Utara
+-2.91984	119.92429	9	Church	Gereja Toraja Jemaat Bori	Bori Sesean
+-2.92028	119.94805	40	Other places	Buntu Dengen	Toraja Utara
+-2.92030	119.92056	41	Other places	Kompleks Megalit Kalimbuang Bori'	Desa Kalimbuang Bori', Kecamatan Sesean, Kabupaten Toraja Ut
+-2.92070	119.99095	34	Government office	Lembang Ao'gading	Unnamed Road
+-2.92267	119.99608	37	Other places	Toraja pig mini farm	Jalan lili’kira Ao’gading
+-2.92276	119.94187	86	ATM	Bri Pangli	Toraja Utara
+-2.92343	119.94168	12	Government office	Kantor Kecamatan Sesean	Pangli Sesean
+-2.92375	119.94202	28	Bank	Ksp Balo'Ta	Unnamed Rd
+-2.92392	119.99934	44	Other places	Salu Pondo	Toraja Utara
+-2.92396	119.94194	4	School	SMA Negeri 1 Sesean	Pangli Sesean
+-2.92407	119.94025	19	Church	Gereja Toraja Jemaat Rantepangli	Gereja Toraja Jemaat Rante Pangli
+-2.92416	119.94049	30	School	SDN 5 Sesean	Toraja Utara
+-2.92426	119.94180	17	Church	Gereja Katolik Stasi Santa Maria Bonga,bangkelekila'	Bangkelekila'
+-2.92454	119.94247	43	Hotel	Tongkonan Rante Pangli	Toraja Utara
+-2.92496	119.92403	26	Church	Gereja Toraja Jemaat Lombongan	Toraja Utara
+-2.92514	119.91196	20	Government office	Kantor Kelurahan Deri	Parinding Sesean
+-2.92535	119.94203	14	Church	Gereja Katolik St. Petrus Pangli	Toraja Utara
+-2.92550	119.94224	47	Other places	Polsek Sesean	Toraja Utara
+-2.92555	119.94336	15	Church	Gereja Pantekosta Kamarampasan Pangli	Toraja Utara
+-2.92569	119.95507	18	Church	Gereja Toraja Jemaat Palangi’, Malakiri	Toraja Utara
+-2.92639	119.94244	50	Other places	PT.Usaha Mentari Sukses	Pangli
+-2.92647	119.94253	12	Church	Bori	Gereja Toraja Jemaat Bori'
+-2.92716	119.94345	29	Hospital	Puskesmas Pangli	Pangli Sesean
+-2.92877	119.95278	16	Church	Gereja Toraja Jemaat Palangi’, Malakiri	Toraja Utara
+-2.92896	119.94901	21	Attraction	Museum Negandeng	Malakiri Balusu
+-2.93105	119.92571	37	Other places	Tana Toraja, South Sulawesi	Toraja Utara
+-2.93143	119.93520	9	Church	Gereja Toraja Jemaat Gantaran	Gantaran, Sangallak,sulawesi Selatan,indonesia
+-2.93159	119.91507	23	Church	Gereja Toraja Jemaat Parinding	Toraja Utara
+-2.93496	119.93491	21	Church	Gereja Toraja Jemaat Buntu Kendek	Toraja Utara
+-2.93610	119.97939	39	Other places	Buntu Karua (berg i Indonesien, lat -2,94, long 119,98)	Palopo
+-2.93685	119.93790	53	Other places	SMKN 1 Sesean	sa'dan, Jl. Poros Bolu - Rantepao
+-2.93763	119.93422	26	School	SD Negeri 8 Sesean	Toraja Utara
+-2.93822	119.94205	12	Government office	Deri - Toraja Utara	Deri
+-2.94264	119.92110	4	Hospital	RSUD Pongtiku Mapaken Toraja Utara	Rantepao
+-2.94271	119.92125	5	Hospital	Rumah sakit Pong tiku	Parinding Sesean
+-2.94445	119.91132	17	Church	Gereja Katolik Stasi Santa Maria Ratu Rosari Tallunglipu	Tallunglipu
+-2.94455	119.91162	4	Government office	Kantor Camat Tallunglipu	Jalan Poros
+-2.94495	119.91993	26	Church	Gereja Toraja Jemaat Tandibulaan	Jalan Buntu
+-2.94501	119.91890	33	Other places	Gereja Toraja Jemaat Tandibulan, Klasis Tallunglipu	Lembang Buntu Tallunglipu. Toraja Utata
+-2.94533	119.90940	46	School	SD Negeri 3 Tallunglipu	Toraja Utara
+-2.94598	119.92203	32	Other places	Gereja Toraja Jemaat Tandibulan, Klasis Tallunglipu	Lembang Buntu Tallunglipu. Toraja Utata
+-2.94812	119.91257	58	Other places	Mutiara Gorden	Toraja Utara
+-2.94854	119.91054	23	Church	Gereja Katolik Stasi St. Maria Ratu Rosari	Toraja Utara
+-2.94862	119.98500	38	Other places	Buntu Paken	Toraja Utara
+-2.94922	119.91336	45	Hotel	Tongkonan Ne' Silolongan	Toraja Utara
+-2.94964	119.90745	17	Church	Gereja Katolik Stasi Santa Maria Ratu Rosari Tallunglipu	Tallunglipu
+-2.95050	119.93369	17	Church	Gereja Toraja Jemaat Kollo	Rantepao
+-2.95055	119.91079	30	School	SMP Kristen Tagari Rantepao	Toraja Utara
+-2.95095	119.90675	16	Church	Gereja Katolik Stasi Hati Kudus Yesus Tambunan	Jln. Poros Sangalla'- Rantepao, Lembang Tallung Penanian
+-2.95247	119.91819	23	Church	Gereja Katolik Stasi Tete	Toraja Utara
+-2.95287	119.99048	27	Government office	Polsek Tondon Nanggala	Polsek Tondon Nanggala, Toraja Utara, Sulawesi Selatan
+-2.95341	119.93201	34	School	SMP Negeri 1 Tondon	Toraja Utara
+-2.95357	119.92124	38	Other places	Museum Pongtiku Toraja Utara	Jl. Landorundun (Kompleks Art Center) Rantepao
+-2.95357	119.92124	46	Other places	Marimbunna Digital Studio	Jln. Objek wisata Marimbunna
+-2.95360	119.92148	2	School	Kampus 2 UKI Toraja	Sa'dan, Jl. Poros Rantepao-Palopo
+-2.95369	119.96986	16	Restaurant	Kios Asyifah Duri	Jl. Poros Rantepao-Palopo
+-2.95393	119.90874	29	Other places	Puskesmas Tallunglipu	Jl. Poros Tallunglipu
+-2.95410	119.91943	6	Restaurant	Kantin Prasmanan	Jl. Kampus 2 Uki Toraja, Kakondongan Tallunglipu
+-2.95443	119.98666	19	Restaurant	Toko Basokan	Jalan Poros Palopo
+-2.95470	119.90772	40	Other places	Tongkonan Ne’ Seppang Tallunglipu	Penanian Tallunglipu
+-2.95495	119.99104	14	Church	Gereja Toraja Jemaat Baba-Baba	Sendana
+-2.95506	119.93169	21	Hotel	Objek Wisata Marante	Jalan Poros Palopo
+-2.95508	119.91362	40	Shop	pongarDIYproduct	Toraja Utara
+-2.95521	119.98590	17	Church	Paroki Santo Petrus Nanggala ,Torut	Poros Palopo
+-2.95531	119.91332	35	Cafe	Kedai 23 Derajat	Unnamed Road
+-2.95538	119.90891	7	Church	GBI Filadelfia Rantepao	Jl. Dahlia No. 3 Tallunglipu
+-2.95539	119.90891	36	Other places	Tallunglipu Farm	Tallunglipu
+-2.95539	119.90891	4	Shop	Toko Cat Anugerah Baru Rantepao	Jalan Sadan 54
+-2.95578	119.98295	32	Other places	Tongkonan Kondongan Nanggala	Jalan Masuk Objek Wisata Penanian Belikan Coran 800 M Belok
+-2.95583	119.98290	42	Other places	Kondongan Farm Village	Tongkonan Kondongan Dusun Rante Nanggala
+-2.95595	119.91638	8	Church	Gereja Kibaid Jemaat Bolu	Jl. Pegadaian
+-2.95648	119.91288	34	Other places	GPSDI Jemaat Kasih Kristus Bolu	Jl. PDAM Bolu, Kel. Tallunglipu Matalo, Tallunglipu, Kabupat
+-2.95658	119.91804	68	Other places	Tongkonan Ne' Randanan	Jalan poros palopo, tallunglipu
+-2.95683	119.91747	41	Restaurant	Rasma Bakery	Jl. Poros Bolu - Rantepao
+-2.95698	119.91743	44	Other places	PT. Mitra Makassar Depo Toraja	Toraja Utara
+-2.95699	119.91804	4	Church	Gereja Advent Bolu	Toraja Utara
+-2.95701	119.92279	4	Hotel	Hotel Marante Toraja	Jalan Jurusan Palopo
+-2.95708	119.92385	34	Church	GPSDI Jemaat Bukit Hermon Tondon	Toraja Utara
+-2.95733	119.91865	3	Hotel	Toraja Prince Hotel	Jl. Poros Rantepao-Palopo
+-2.95736	119.91909	29	School	SD Negeri 1 Tallunglipu	Jalan Poros Palopo
+-2.95749	119.91566	16	Church	Gereja Katolik Stasi Hati Kudus Yesus Tambunan	Jln. Poros Sangalla'- Rantepao, Lembang Tallung Penanian
+-2.95759	119.92372	28	Hotel	Marante Highland Resort	Jalan Jurusan Palopo, Bolu
+-2.95774	119.92358	43	Other places	Kantor Bupati Toraja Utara	Toraja Utara
+-2.95775	119.91064	6	Church	YHS Church	Jalan Bo'ne Randanan, No. 1 Tallunglipu
+-2.95779	119.91727	33	Other places	Gereja Toraja Jemaat Rantepaku	Jl. poros Rantepao - Palopo km. 3
+-2.95814	119.91001	6	Church	Gereja Toraja Jemaat Tallunglipu	Jl. Tallung Lipu Rantepao 91831 Toraja Utara Sulsel
+-2.95814	119.91620	19	Hotel	Wisma Kambuno	Toraja Utara
+-2.95825	119.91431	3	Pharmacy	Apotek dan Klinik Kinaya	Jl. Pegadaian
+-2.95828	119.91404	7	Mosque	Masjid Nurul Taqwa Bolu	Toraja Utara
+-2.95838	119.90989	25	School	TK Siangkaran Tallunglipu	Toraja Utara
+-2.95841	119.91200	13	Government office	PDAM Toraja Utara	Pasar Bolu
+-2.95842	119.91190	48	Other places	Perumdam Amerta Toraya	Jl. Tedong Bonga kompleks pasar Bolu
+-2.95843	119.91142	43	Other places	Jembatan Bolu	Jl. Poros Bolu - Rantepao
+-2.95848	119.91630	8	Shop	Toko Bangunan Belypa Berkat	Jl. Poros Bolu - Rantepao
+-2.95856	119.91609	36	Cafe	Origen Cafe	Jl. Poros Bolu - Rantepao
+-2.95868	119.90915	-2	Indomaret	Indomaret Poros Sadan	8f95216402818c4
+-2.95873	119.90902	14	Clinic	Optik B Riski Rantepao	Jl. Sadan, Tampo Tallunglipu, Kec. Tallunglipu, Kabupaten To
+-2.95874	119.90955	34	Hotel	Tongkonan Rantelimbong	Jl. Sadan
+-2.95876	119.90691	63	Travel	Tambolang Outdoor	Toraja Utara
+-2.95883	119.91277	30	Restaurant	Toko Lody Jaya	Jl. Tedong Bonga
+-2.95886	119.91269	8	Pharmacy	Apotek Agnes Farma	Jl. Tedong Bonga
+-2.95886	119.91416	4	Bank	PT. Pegadaian persero	Jl. Tedong Bonga
+-2.95902	119.90466	28	Church	Gereja Katolik Stasi Santa Agatha, Tallunglipu Selatan	Toraja Utara
+-2.95906	119.91517	26	Sport	Lapangan Futsal JAYATA	Toraja Utara
+-2.95908	119.91325	7	Shop	City Queen Meubel	Jl. Tedong Bonga
+-2.95910	119.91254	16	Travel	Terminal Bolu	Toraja Utara
+-2.95919	119.91229	36	Restaurant	Warung Balusu Ma.pundu	Jl. Tedong Bonga
+-2.95920	119.91363	38	Restaurant	Bakso Babi Idaman	Jl. Tedong Bonga
+-2.95924	119.91360	35	Shop	Cahaya Bolu Meubel & Elektronik	Jl. Tedong Bonga
+-2.95930	119.90861	22	School	Stikes Tana Toraja	Jl. Sadan
+-2.95930	119.91489	13	Park	Jayata Waterboom	Pasa Bolu
+-2.95934	119.91722	22	Church	Gereja Katolik Stasi Bolu	Toraja Utara
+-2.95944	119.90839	28	Beauty and barber	Le Loviu Beautee Cosmetics	Poros Sa’dan, Sebelum pertigaan Tallunglipu, Jl. Andi Mappan
+-2.95949	119.91235	7	Church	Gereja Toraja Jemaat Musafir	Toraja Utara
+-2.95950	119.90873	19	Government office	Dinas Kebudayaan dan Pariwisata Tana Toraja	Jl Veteran No. 1 Makale Tana Toraja
+-2.95951	119.91380	58	Other places	Praktek dokter Daniel rantetondok	Toraja Utara
+-2.95953	119.91232	21	Government office	Kantor Dinas Perhubungan	Toraja Utara
+-2.95957	119.91470	16	Bank	Bank Sulselbar Cabang Rantepao	Jl. Poros Bolu - Rantepao
+-2.95958	119.92150	43	Other places	SP2T Bolu	Jl. Frateran HHK Bolu, Talunglipu
+-2.95973	119.90294	1	Hotel	Mentirotiku Guest House	Batutumonga street
+-2.95977	119.90694	35	Hotel	Tongkonan Pottopela	Toraja Utara
+-2.95978	119.91479	38	Restaurant	Toko Tujuh Jaya Bolu	Jl. Tedong Bonga
+-2.95988	119.91339	4	Shop	Pasar Bolu Toraja Utara	Toraja Utara
+-2.95993	119.93203	4	Hospital	RSUD Pongtiku	Jl. Poros Rantepao -Palopo (Marante) Tondon, Toraja Utara
+-2.95995	119.90681	29	Hotel	Rosa Wisma	Jalan Sa'dan 28
+-2.95998	119.91187	73	Beauty and barber	Salon Morgan	Toraja Utara
+-2.96006	119.91519	17	Gas station	PERTAMINA BOLU, Rantepao	Toraja Utara
+-2.96008	119.90525	21	Government office	Kantor Kelurahan Tampo Tallunglipu	Toraja Utara
+-2.96012	119.91518	-15	Indomaret	Indomaret Tallunglipu	8f95216414b6870
+-2.96019	119.91453	35	Other places	GPSDI Jemaat Kasih Kristus Bolu	Jl. PDAM Bolu, Kel. Tallunglipu Matalo, Tallunglipu, Kabupat
+-2.96023	119.91305	26	Mosque	Masjid Besar Rantepao	Toraja Utara
+-2.96035	119.91500	-23	Gas station	SPBU Pertamina Bolu	Jl. Tanete
+-2.96041	119.90108	28	Church	Gereja Katolik	Jalan Wolter Monginsidi
+-2.96051	119.91257	8	Shop	Toko Hosana Rantepao	Jl. Tedong Balian No.26
+-2.96053	119.91264	43	Other places	Torajaku Studio	Toraja Utara
+-2.96063	119.91306	41	Other places	Ksp Marendeng Cabang Bolu	Toraja Utara
+-2.96074	119.91388	53	Other places	Kantor FIF Group Toraja	arah pasar & terminal bolu, Jl. Tedong Balian
+-2.96077	119.91366	36	Shop	Toko Perhiasan Fim Jaya	Toraja Utara
+-2.96083	119.90591	45	Cafe	Anugrah Jaya CV	Jalan Rantepaku Km 3
+-2.96099	119.91196	18	Market	Pasar Hewan (Rantepao Bolu)	Toraja Utara
+-2.96100	119.91420	25	Church	GPdI Apostolik Bolu	Toraja Utara
+-2.96110	119.90530	47	Restaurant	Griya Buah & Frozen Food	Jl. Sadan
+-2.96117	119.90625	14	Shop	Alang Kaos	Jl. Pemuda No. 12 , Tagari Tallunglipu
+-2.96124	119.93695	19	Church	Gereja Katolik St. Petrus Rasul	Toraja Utara
+-2.96128	119.91149	23	Restaurant	Bull Market Bolu	Kompleks Pasar Bolu
+-2.96128	119.91229	45	Car and motorbike	Yamaha Ricwil Motor	Depan Pasar Hewan Bolu
+-2.96158	119.91390	44	Other places	Momwishel Baby Spa	Toraja Utara
+-2.96159	119.90671	26	Church	Gereja Toraja Jemaat Darra' Tallunglipu	Toraja Utara
+-2.96161	119.98798	36	Other places	Nanggala Toraja Utara	
+-2.96163	119.91103	8	Government office	Dinas Pertanian	Jl. Tedong Balian Komp. Ps. Hewan Bolu No.1
+-2.96168	119.90903	4	Hotel	Penginapan Darra Homestay Toraja	jl. pongo darra
+-2.96182	119.91206	26	Restaurant	Restaurant Alfa Sanur Bolu	Toraja Utara
+-2.96188	119.90211	11	Church	GKP Injili Rantepao	Toraja Utara
+-2.96190	119.91138	39	Other places	Bulo Sablon	BULO SABLON
+-2.96211	119.95126	26	School	Tk Kasih Bunda	
+-2.96231	119.90270	11	Church	GBI Filadelfia Blessing Family	Jl. Dahlia No.3
+-2.96245	119.91322	29	Other places	Mandala Finance	Cs (0812)_45405357, Jl. Poros Bolu - Rantepao
+-2.96289	119.90099	24	Restaurant	Restoran Mentirotiku Batu Tumonga	Toraja Utara
+-2.96294	119.90378	14	Church	Gereja Sidang Jemaat Allah Rantepao	Toraja Utara
+-2.96313	119.90398	35	Other places	GESBA Jemaat Sion Tallunglipu	Tallunglipu
+-2.96318	119.90384	27	Health	Aiko Sound	Tallunglipu, Toraja Utara
+-2.96326	119.90105	7	Church	Gereja Toraja Jemaat Penanian Ba'lele Kondongan	Jln.ba'lele Kondongan
+-2.96326	119.90370	15	Gas station	Spbu Tallunglipu	Toraja Utara
+-2.96326	119.90404	10	Hospital	Klinik Hikorla	Jalan Sadan Tampo Tallunglipu Tallunglipu
+-2.96328	119.90049	38	Beauty and barber	Serty Salon	jalan Serang
+-2.96329	119.90076	9	Shop	ICL Computer	Jl. Limbong No.15
+-2.96336	119.90415	12	Hotel	Hotel Bobatu Hera	Toraja Utara
+-2.96368	119.90290	31	School	SLB B Dharma Wanita	Jalan Sa'dan
+-2.96372	119.90300	20	Hotel	Madarana Hotel	Jalan Sungai Sadan 21
+-2.96372	119.91242	33	Other places	Cikita Laundry	Jl. Poros Bolu - Rantepao
+-2.96372	119.91248	10	Shop	Optik B Riski Rantepao	Alamat : Jl. Sadan, Tallunglipu, Kec. Tallunglipu, Kabupaten
+-2.96382	119.90033	51	Other places	Yayasan Pendidikan Kristen Buntu Ambaang	Jalan Frans Karangan 22
+-2.96395	119.90352	-4	Gas station	SPBU Pertamina Tallunglipu	Toraja Utara
+-2.96399	119.90062	5	Shop	Pangden Boutique	Jl. Frans Karangan
+-2.96400	119.90610	14	School	Tagari Christian Vocational School	Jalan Tagari 1
+-2.96414	119.91167	22	Church	GBT Kristus Bangkit	Toraja Utara
+-2.96429	119.90240	36	Other places	Lion Komputer	Jalan Sadan 54
+-2.96433	119.90238	65	Beauty and barber	Lomse Salon and Galeri Pernikahan	Jl. Andi Mappanyukki
+-2.96437	119.90263	26	Travel	Perwakilan Pedy Tulak	Jl. Tagari
+-2.96442	119.90256	35	Car and motorbike	Bengkel SAHABAT	Jalan Tagari 28
+-2.96446	119.90244	9	Church	GPSDI Filadelfia Rantepao	Jl. Andi Mappanyukki
+-2.96465	119.90148	34	Clinic	Praktek Umum dr. Hendrik K. Timang	Jl.Frans Karangan No.5 Kelurahan Tampo Tallungkipu, Kec. Tal
+-2.96466	119.90149	32	Clinic	Praktek Dokter	Jl. Frans Karangan No.5A
+-2.96490	119.91156	44	Travel	Barreallo Adventure Toraja	Jln. Diponegoro
+-2.96493	119.90405	28	Other places	Lion Komputer and Mobile	Jl. Tagari No.28
+-2.96530	119.90323	10	School	SD N 55 Rantepao	Jalan Dr Sam Ratulangi 33
+-2.96534	119.90160	57	Other places	Jembatan Malango	Jl. Andi Mappanyukki
+-2.96535	119.90462	49	Other places	Felicai flower Rack	Jln Sakdan no 44 tagari Tallunglupu toraja utara
+-2.96542	119.90002	8	Bank	Cu Sauan Sibarrung Tp Rantepao	Jl. Wolter Monginsidi No.16a
+-2.96547	119.90134	34	Shop	Jj Kids Store	Toraja Utara
+-2.96551	119.90027	28	Other places	Apotek Matabongi Farma	Jl. Wolter Monginsidi No.22
+-2.96554	119.90476	3	School	SMA Pelita Rantepao	Jl. Tagari
+-2.96560	119.90054	33	Restaurant	Rumah Makan Perdana Seafood	Jl. Wolter Monginsidi No.16b
+-2.96561	119.90471	23	School	TK Kristen Harapan Rantepao	Kompleks SMA Pelita Rantepao Jl. Tagari No.34
+-2.96561	119.91215	43	Other places	Perwakilan Bus Litha & Co	Jalan Andi Mappanyukki, Rantepao
+-2.96563	119.90031	39	Other places	Dr Jerisatrio Samban, Sp.og	Toraja Utara
+-2.96567	119.90468	33	Other places	SMP Pelita Harapan Rantepao	SMA Pelita, Jalan Tagari 34
+-2.96572	119.90658	1	Minimarket	Kios Wilvo	Jl. Tagari No.47
+-2.96574	119.90038	15	Government office	Badan Pertanahan Nasional Kabupaten Toraj	Kantor Pertanahan Kab. Toraja Utara
+-2.96578	119.90649	15	Minimarket	Mama Anno - Kios Juan	Jalan Tagari
+-2.96580	119.91247	20	Church	Gereja Bethel Indoneisia	Toraja Utara
+-2.96582	119.90033	59	Other places	praktek dr jerisatrio	Jl. Wolter Monginsidi No.5a
+-2.96585	119.90090	47	Other places	Jelo AC Toraja utara	jln.andi Mappanyukki no.129(samping Alfamidi monginsidi)\n
+-2.96592	119.91227	24	Cafe	Logikaa Coffee House	Rante PakuTallunglipu Tallunglipu
+-2.96593	119.90343	13	Hotel	Sangkombong......rantepao	Toraja Utara
+-2.96594	119.90086	28	Other places	Apotek Nirmala	Jl. Andi Mappanyukki No.118
+-2.96598	119.90874	16	Church	Gereja Toraja Jemaat Rante Tagari	Jl F. Lande
+-2.96605	119.90365	17	Church	Gereja Toraja Jemaat Sangkombong	Jl. Pongsakka
+-2.96606	119.90881	23	School	SMK Kristen 2 Rantepao	Toraja Utara
+-2.96612	119.91193	17	Cafe	Cafe Logika	jln poros bolu rantepao
+-2.96617	119.90996	41	Other places	Lapangan Tagari	Jl. Tagari, Tallung Lipu
+-2.96619	119.91154	42	Other places	Geoinfotech Indonesia	Jalan Poros Palopo 1
+-2.96627	119.90063	1	Beauty and barber	Windy Cosmetics	Jalan Andi Mappanyukki 85
+-2.96633	119.90063	1	School	SMK Kristen Harapan Rantepao	Jalan Limbong Lorong 1, Nomor 1 Tallunglipu
+-2.96634	119.90605	2	School	SMK Negeri 1 Toraja Utara	Jalan Tagari 34
+-2.96636	119.90042	4	Restaurant	Rumah Makan Saruran	Jl. Andi Mappanyukki No.119 A
+-2.96638	119.90060	4	Cafe	Iyoo kopi	Jl. Andi Mappanyukki No.104
+-2.96640	119.90044	10	Restaurant	Saruran Restaurant	Jalan Wolter Monginsidi 11
+-2.96641	119.91207	9	Shop	Toko Sinar Kasih Toban	Jl. Poros Bolu - Rantepao
+-2.96643	119.90038	11	Shop	Shopie Cell	Jl. Andi Mappanyukki No.119A
+-2.96644	119.90427	31	School	SMA Kristen Rantepao	Toraja Utara
+-2.96648	119.90049	1	Shop	Huey's Shop	Jl. Andi Mappanyukki No.100
+-2.96650	119.91216	7	Car and motorbike	Galang Variasi	Jl. Poros Bolu - Rantepao
+-2.96653	119.90032	23	Restaurant	New Rimiko Resto & Cafe	Jl. Andi Mappanyukki No.115
+-2.96653	119.90619	39	Other places	Room Digital Printing	Jalan Frans Karangan 09
+-2.96657	119.99331	63	Other places	Tammuan Pare	Toraja Utara
+-2.96658	119.91220	15	School	SMP Advent Toraja	Jalan Diponegoro
+-2.96659	119.91621	8	Church	Gereja Toraja Jemaat Pabiteran Klasis Tallunglipu	Jl. Poros Pa'biteran
+-2.96664	119.91084	47	Other places	Panti Asuhan Kristen Tangmentoe	Jl. Tagari No.91831
+-2.96665	119.90644	52	Other places	Smkn 1 Rantepao	JL. TAGARI RANTEPAO
+-2.96667	119.90102	9	School	Stikpar Toraja	Jl. Abdul Gani No.1D
+-2.96667	119.91244	4	Church	Gereja Advent Bolu	Toraja Utara
+-2.96668	119.90070	4	School	SMP Advent Toraja	Jalan Diponegoro
+-2.96671	119.90077	8	Shop	Toko Faunaka 1	Jl. Abdul Gani No.3
+-2.96671	119.90201	47	Other places	Marcia Salon & Beuty Care	Toraja Utara
+-2.96674	119.90042	7	Shop	MIBI Shop Rantepao	Jl. Andi Mappanyukki
+-2.96674	119.90154	7	School	Sekolah Tinggi Kateketik dan Pastoral Rantepao	Jl. Abdul Gani No.3
+-2.96675	119.90104	3	Hotel	Toraja Wisma Fios	Jl. Abdul Gani No.1D
+-2.96680	119.90092	31	Shop	Julian Elektrik	Jalan Andi Mappanyukki 70
+-2.96680	119.90187	5	Restaurant	Pasar Pagi Rantepao	Jl. Abdul Gani
+-2.96681	119.90174	30	Other places	Pasar Pagi Alat Dapur	Jl. Abdul Gani
+-2.96691	119.90240	26	School	SD Negeri 4 Tikala	Jl. Abdul Gani No.mor 14
+-2.96694	119.90245	28	Travel	Tosa Toraja One Stop Adventure	Jalan Abdul Gani No.14, Malango', Rantepao, North Toraja Reg
+-2.96694	119.90814	16	Government office	Rujab Bupati Toraja Utara	Jalan Tagari Tagari Tallunglipu Tallunglipu
+-2.96695	119.91210	6	Shop	Star Fotocopy & Stationery	Jl. Poros Bolu - Rantepao No.114
+-2.96698	119.90755	22	Cafe	Kafein Cafe and Rooftop	Toraja Utara
+-2.96699	119.90096	43	Sport	Gazebo	Toraja Utara
+-2.96707	119.90264	18	Hotel	Irama Wisma	JL. Abdul Gani 16, Rantepoa, 91831
+-2.96712	119.91258	53	Other places	Pondok bolu	Toraja Utara
+-2.96714	119.91003	4	School	SMK Kristen Tagari	Jl. Lapangan Tagari Timur No.1
+-2.96714	119.91003	43	Other places	SMK Kristen Tagari	Jl. Lapangan Tagari Timur No.1
+-2.96718	119.90003	9	Shop	Tokoh raja karpet	Jl. Andi Mappanyukki
+-2.96718	119.90014	14	Shop	Lian Bangunan	Jalan Andi Mappnykki
+-2.96718	119.91190	4	Hotel	Penginapan Sinar Surya	Jl. Poros Bolu - Rantepao
+-2.96726	119.90013	6	Cafe	Bayu Coffee House	Jl. Andi Mappanyukki No.88
+-2.96730	119.90022	35	Car and motorbike	Raya Motor	Jl. Andi Mappanyukki No.88
+-2.96730	119.90022	8	Shop	Diva Shop	Jl. Andi Mappanyukki No.88
+-2.96739	119.90154	27	Shop	Toko Siayoka	Jl. Taruna
+-2.96750	119.90016	33	Beauty and barber	Anggrek Salon	JL. Andi Mappanyukki, Rantepao, Rantepoa
+-2.96759	119.90115	42	Other places	Objek Wisata Hutan Bambu To' Kumila	Toraja Heritage Hotel
+-2.96767	119.90002	6	Shop	Trans HP Rantepao	Jl. Andi Mappanyukki No.76c
+-2.96802	119.90109	34	Other places	Gereja Toraja | Rantepao	Jalan Taruna No. 7
+-2.96803	119.90324	25	Church	Gereja Kibaid Rantepao	Jalan Abd Gani 14
+-2.96834	119.90101	7	Church	Gereja Toraja Jemaat Elim Rantepao	Jl. Taruna No.7
+-2.96846	119.90049	50	Travel	Toraja Palma	JL. Jurusan Palopo
+-2.96850	119.90057	57	Travel	Panorama Indah Tours	Jalan Pembangunan 29
+-2.96850	119.99518	26	Church	Gereja Toraja Jemaat Kole	Toraja Utara
+-2.96851	119.90384	23	Minimarket	Tk. Pelita	Jalan Diponegoro
+-2.96852	119.90002	39	Other places	Tana Toraja	Andi Mappanyukki
+-2.96857	119.90019	56	Other places	Toraja Tour Guide And Trekking	Jl. Andi Mappanyukki
+-2.96857	119.90055	44	School	Institut Teologi Gereja Toraja	Jl. Andi Mappanyukki No.85
+-2.96857	119.90099	70	Travel	sulawesi wisata	Jl. Taruna No.07
+-2.96868	119.90380	30	Other places	Merlin salon n spa	Jl. Diponegoro
+-2.96871	119.90423	45	Shop	Cakar	Depan Toko Eran Jaya tepatnya ( MK Thrift Store, Pasele To'S
+-2.96872	119.90172	8	School	Panti Asuhan Kris Tangmentoe	Jalan Tagari
+-2.96874	119.90147	10	Shop	JJ Thrift Fashion	gereja elim Rantepao, Jl. Taruna Lrg. I No.depan
+-2.96882	119.90416	31	Other places	SMK Pariwisata Matallo Rantepao	Jalan Diponegoro 100
+-2.96891	119.90119	52	Other places	Lembaga Keswadayan Masyarakat Tapparan Utara	Lembang Tapparan Utara, Tamaparan Utara, Tana Toraja
+-2.96892	119.90330	70	Other places	ke'te kesu toraja utara	Jl. Diponegoro
+-2.96908	119.90665	49	Other places	MP Metroxilon Parabola	Jl. Poros Rante Pao
+-2.96909	119.90033	31	Hotel	Duta 88 Cottages	Jln. Sawerigading 12, Rantepao
+-2.96915	119.90329	47	Other places	J&T Cargo Toraja Utara	Jalan Diponegoro 119
+-2.96922	119.90032	8	Shop	Megadisc Art Shop	Jl. Sawerigading No.9
+-2.96925	119.90263	8	Restaurant	Yahzeel bakery	Jl. Diponegoro Jl. Poros Bolu - Rantepao
+-2.96926	119.90034	24	Restaurant	Yellow Tree Restaurante	Calle 506, Hotel Brisas Arenal, 800 mtrs oeste de super Happ
+-2.96926	119.90061	18	Bank	BRI Unit Rantepao	Jl. Kostan
+-2.96928	119.90211	42	Beauty and barber	Andre Salon and Spa	Toraja Utara
+-2.96929	119.90201	15	Church	GPT Kristus Gembala	Jl. Diponegoro No.69
+-2.96931	119.90190	44	Travel	Rwntalmobiltoraja.com	jl.diponegro no 79B rantepao-toraja utara
+-2.96931	119.90190	46	Other places	Toraja Tours and Funeral ceremony	Jalan Diponegoro 51
+-2.96933	119.90150	44	Other places	Tilanga	Tana Toraja
+-2.96933	119.90229	2	Restaurant	Seldy Bakery	Jl. Diponegoro
+-2.96938	119.90726	30	Other places	Jembatan Tagari	Jembatan Tagari
+-2.96940	119.90472	45	Other places	Generation For Christ School	Jalan Pangeran Diponegoro No.100
+-2.96942	119.90135	41	Hotel	Penginapan Purnama	Jl. Diponegoro No.22
+-2.96955	119.90127	52	Beauty and barber	ASC Toraja	Jalan Diponegoro 100
+-2.96958	119.90106	39	Cafe	Kedai Kopi Melo	Jl. Sawerigading
+-2.96968	119.91046	53	Other places	Objek Wisata Kete' Kesu	Toraja Utara
+-2.96969	119.90122	33	Restaurant	RM. Toraya	Jl. Diponegoro Buntu No.74
+-2.96973	119.90807	9	Church	Gereja Toraja Jemaat Silo Pa'tinnoran	Toraja Utara
+-2.96975	119.90070	44	Sport	Wisma Tanabua	Jl. Diponegoro No.43
+-2.96981	119.90034	48	Shop	Luxe Thrift Store	Jl. Diponegoro No.41
+-2.96982	119.90096	11	Shop	Deyfan Computer	Jl. Diponegoro No.66A
+-2.96984	119.90015	36	Restaurant	Warung Padakita	Jl. Diponegoro No.37
+-2.96988	119.90031	4	School	Triyanegara	Jl. Diponegoro No.41
+-2.96997	119.90017	5	Bank	Bank Danamon Rantepao	Jl. Diponegoro No.58
+-2.97008	119.90003	34	Other places	Dr Welly Hosea, Rantepao	Toraja Utara
+-2.97009	119.90005	7	Restaurant	Kedai Ibu Neni	Pasele, Jl. Diponegoro No.54
+-2.97037	119.90089	25	Other places	Sekolah Lentera Harapan Toraja	Jl. Pacuan Kuda No.5
+-2.97052	119.90853	41	Other places	SMKS Nusantara Rantepao	Jl. Poros Bolu - Rantepao No.114
+-2.97057	119.90002	9	Restaurant	Warung Makan Kirana	Jl. Palapa No.4
+-2.97093	119.90446	16	Attraction	Tongkonan Talinga Batu	Pasale Rantepao
+-2.97115	119.90242	44	School	Akademi Kebidanan Sejahtera	Jalan Pramuka 27
+-2.97241	119.90002	27	Other places	Cokopacu Rental Mobil & Motor	Jl. Pacuan Kuda No.25
+-2.97279	119.90325	47	Other places	Rumah Baca Lantang Lantang	Jl. Gajah
+-2.97280	119.90062	65	Other places	Maruang, Kel. Nonongan, Toraja Utara	Nonongan
+-2.97316	119.90153	19	Church	Gereja Toraja Jemaat Rante Pasele	Jl. Gajah
+-2.97324	119.92686	14	Government office	Kantor Dinas Pekerja Umum Toraja Utara	Jalan Pasang Lambe
+-2.97329	119.92731	13	Government office	Kantor Diskominfo Kab. Toraja Utara	Jl. Pasang Lambe' Lt. II Kompleks Perkantoran Pemda Toraja U
+-2.97332	119.90469	31	Hotel	The Pasele Highland Resort	Jl. Gajah
+-2.97361	119.95583	38	Other places	Buntu Kondo	Toraja Utara
+-2.97418	119.90236	33	Hotel	Kost dan Catering Bintang	Jl. Kijang Lrg kancil No.39
+-2.97485	119.90300	8	Government office	KPU Kab. TORAJA UTARA	
+-2.97514	119.90302	13	Government office	Dinas Kesehatan Kabupaten Toraja Utara	panga
+-2.97520	119.90391	8	Hospital	Rumah Sakit Kusta	Jalan Taman Makam Pahlawan
+-2.97526	119.90414	23	Government office	Taman Makam Pahlawan Buntu Lepong	Toraja Utara
+-2.97578	119.90455	35	Church	Jemaat Batulelleng Klasis Rantepao	Batulelleng
+-2.97581	119.90289	2	Government office	Kantor Dinas Sosial	Jalan Taman Makam Pahlawan No.68
+-2.97706	119.90402	34	Other places	Kampong Batulelleng	Kampong Batulelleng
+-2.97780	119.90105	4	Hotel	Wisma Maestro	Jl. Pahlawan No.73
+-2.98196	119.90849	25	Church	GPI Jalan Suci	Ba'tan Padang
+-2.98266	119.98817	53	Travel	Stanis Tour Service	Jalan Poros Alang-alang Madandan\nKanuruan,, Nonogan Selatan
+-2.98388	119.94138	38	Other places	Buntu Layang	Toraja Utara
+-2.98535	119.94694	13	Church	Gereja Toraja Jamaat Pasang Klasis Kesu La'bo	Buntu Susan, Lembang Tandung La'bo'
+-2.98880	119.96930	42	Other places	Buntu Rangri (berg i Indonesien, lat -2,99, long 119,97)	
+-2.98917	119.90041	27	Restaurant	Dapoer Injo Iin	Jl. Ke'te Kesu'
+-2.99114	119.90041	66	Other places	Tongkonan To' Bubun	Toraja Utara
+-2.99156	119.91287	23	Hotel	Sallebayu Bungalows and Restaurant	Jl. Ke'te Kesu'
+-2.99182	119.90275	32	Other places	Smk 2 Toraja Utara	Jl Ke'te'Kesu' Toraja Utara
+-2.99191	119.90334	50	Other places	warung tarki	Jalan Poros Palopo 1
+-2.99229	119.90267	3	School	SMKN 1 Sanggalangi	Jl. Ke'te Kesu' No.km. 1.5
+-2.99319	119.93762	10	Church	Gereja Toraja Jemaat Tandung	Tandung, Toraja Utara
+-2.99328	119.90694	53	Other places	Kalebu	jln poros, Jl. Ke'te Kesu'
+-2.99334	119.91386	20	Church	Gereja Toraja Jemaat Bonoran	Unnamed Road
+-2.99515	119.91049	45	Other places	Kete Kesu	Unnamed Road
+-2.99526	119.91100	34	Sport	Istana Saleko	Jl. Ke'te Kesu'
+-2.99528	119.91061	1	Cafe	Manna Coffee House	Pintu Keluar Objek Wisata Ke'te' Kesu'
+-2.99570	119.90965	41	Cafe	Teras Ketekesu	Toraja Utara
+-2.99573	119.90183	31	School	SD Negeri To'nangka	Toraja Utara
+-2.99577	119.91039	55	Other places	Objek Wisata Kete' Kesu	Toraja Utara
+-2.99610	119.93810	35	School	SD Negeri 3 Sanggalangi	Toraja Utara
+-2.99633	119.90059	49	Other places	RBM Tangmentoe Toraja	Bua, Tangmentoee
+-2.99697	119.90647	38	Shop	S 1 8 9 7	Jl. Tonga
+-2.99715	119.93269	39	Church	Gereja Toraja Jemaat Tambuttana	Unnamed Road
+-2.99763	119.90289	24	Church	Gereja Toraja Jemaat Buntu Limbong	Unnamed Road

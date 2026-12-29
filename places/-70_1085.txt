@@ -1,0 +1,926 @@
+-6.90153	108.51473	8	School	MTs Darussalam	Jl. Haji Yusuf No.20
+-6.90156	108.56084	18	Government office	Ds.Buni Geulis Cigandamekar-Cilimus	Cilimus
+-6.90178	108.51519	34	School	SD Negeri 1 Japara	Kuningan
+-6.90181	108.51572	11	Government office	Desa Japara Kecamatan Japara Kabupaten Kuningan	Jalan Haji Yusuf 1
+-6.90184	108.51460	30	School	Ra Darussalam Japara	Jl. Padamenak-Cikeleng Jl. Haji Yusuf No.20
+-6.90277	108.50888	42	Other places	Pasir Mantaja	Kuningan
+-6.90302	108.52174	7	Government office	Desa Japara Kecamatan Japara Kabupaten Kuningan	Jalan Haji Yusuf 1
+-6.90303	108.52169	50	Other places	SMK Negeri 1 Japara	Jalan Raya Puskesmas Kec. Japara
+-6.90445	108.58389	43	Other places	Pasir Juwet	Kuningan
+-6.90451	108.50193	38	Other places	Yayasan Assa'adah Paksilaur	Jalan Raya Caracas-Sindanglaut 98
+-6.90590	108.52039	36	Other places	Ci Waru (periodiskt vattendrag i Indonesien, Jawa Barat, lat -6,91, lo	
+-6.90617	108.59873	72	Car and motorbike	Dewa Roda	Unnamed Road
+-6.90722	108.56554	49	Other places	Pasir Bul	Kuningan
+-6.90889	108.55966	19	School	SMP Negeri 2 Japara	Kuningan
+-6.90948	108.52257	36	Other places	Ci Tegalwangi	Kuningan
+-6.91328	108.55338	63	Car and motorbike	Miang Motor	Kuningan
+-6.91346	108.52083	29	Car and motorbike	ARJ Motor Kuningan	Kuningan
+-6.91449	108.53599	37	Other places	Ci Wates	Kuningan
+-6.91654	108.55212	23	Mosque	Masjid Al Barokah	Singkup, RT. 04 RW. 01, Japara
+-6.91695	108.55109	35	School	SMK Teknologi Nasional Ar Raswad	Jl. Dipati Ewangga
+-6.91732	108.54951	36	Shop	Amplop Kondangan Costum	Dusun 6 Rt/Rw 24/06, Desa
+-6.91814	108.52096	9	Park	Bumi Perkemahan Taman Kehati	Desa Dukuhalem - Kecamatan Japara
+-6.92019	108.55398	15	Shop	Saung Tape Spesial 3	Kuningan
+-6.92052	108.58828	43	Other places	Ci Gintung	Kuningan
+-6.92063	108.55074	12	Shop	Anisa Sanggar Rias Cellular	Jl. Dipati Ewangga, RT/RW 016/004, Desa
+-6.92087	108.55354	40	Other places	Cengal Japara Kuningan	Kuningan
+-6.92099	108.52274	28	Other places	Rm AuliaCatering rajadanu	JL SINDANGBARANG JAPARA
+-6.92110	108.55035	44	Other places	Alun-alun Desa Cengal	Kuningan
+-6.92129	108.55038	28	Government office	Bale Desa Cengal	Jl. Dipati Ewangga
+-6.92251	108.54987	9	Pharmacy	Apotek Cengal	Jl. Dipati Ewangga
+-6.92259	108.52383	53	Other places	PD Kurnia Jaya	Jl Sindangbarang - Japara, Desa Rajadanu, Kecamatan Japara
+-6.92394	108.52338	54	Other places	adam jaya utama	desa rajadanu rt05/02
+-6.92470	108.52669	36	Other places	Ci Leuwisembung	Kuningan
+-6.92505	108.50351	32	Other places	Pesona Karangmangu Kuningan	Jl. Lingkar Timur Karangmangu Kuningan
+-6.92584	108.52553	69	Travel	radityatrans travel Kuningan jakarta	Jalan Desa 4
+-6.92658	108.52205	14	Restaurant	Khalisa Fried Chicken	3GFC+9RF dusun 1, RT./rw/RW.002, 001, Rajadanu, Kec. Japara
+-6.92691	108.50087	3	Restaurant	Fadilah Fotocopy	Ciawi Gebang-Jalaksana, dusun pahing, RT.01/RW.01
+-6.92706	108.54107	44	Other places	Pamulihan Broiler	Jl. Raya Desa Pamulihan
+-6.92766	108.53900	40	Shop	Toko Nur Ary	Desa Pamulihan, Cantilan, RT.09/RW.03
+-6.92809	108.54047	6	Restaurant	Ayam Bakar Buybuy	Jl.Raya Desa Pamulihan Dusun Wage Desa Pamulihan Kec.Cipicun
+-6.92851	108.50123	17	Mosque	Masjid Nurul Amal	Kuningan
+-6.92902	108.51240	36	Other places	Ci Teureup	Kuningan
+-6.92946	108.50323	14	Cafe	Kedai Tresha	Jl. Lkr. Timur Kuningan, Karangmangu, Kec. Kramatmulya
+-6.92959	108.54002	22	Government office	Balai Desa Pamulihan, Kec. Cipicung, Kab. Kuningan	Unnamed Road
+-6.92996	108.50461	71	Other places	Tya Rumah Ciayumajakuning	Jl. Baru Lingkar Timur Kuningan Desa Karangmangu Kec. Kramat
+-6.93003	108.51215	34	Other places	Zahracell	hujung, Jl. Andalerang
+-6.93008	108.55610	17	Restaurant	@Salareuma Cipicung Kng	Ciawigebang
+-6.93052	108.53452	42	Other places	KB Nurul Hidayah Pamulihan	Dusun Puhun RT.05/RW.02 Desa Pamulihan, Kec.Cipicung
+-6.93058	108.50327	29	School	Madrasah Al Khoiriyyah	Jalan Karangmangu 23
+-6.93080	108.58086	23	Mosque	Mesjid Jami Al-Hidayah	Jalan Manglayang, Palasari
+-6.93082	108.58098	24	Mosque	Masjid Al-Hidayah	Kuningan
+-6.93185	108.57683	31	Other places	Sukaraja_ciawigebang-kuningan	Kuningan
+-6.93192	108.51309	24	Church	Tajug Pamanah Rasa	Gg. Bakso, Sindangbarang, Gg. Ke 3, belok kiri, (Belakang Ru
+-6.93262	108.57619	30	School	SDN 1Sukaraja	Jalan Sukaraja 1
+-6.93302	108.51575	34	Restaurant	Kedai Sindang Rajanya Seblak	Kuningan
+-6.93302	108.51641	42	Other places	Desa Sindangbarang, Kec. Jalaksana	Desa Sindang Barang
+-6.93307	108.51646	42	Pharmacy	Apotek Sindang Barang	Kuningan
+-6.93346	108.51683	22	Mosque	Masjid Al Ma'arif	Desa Sindang Barang, RT 03 RW 01, Jalaksana
+-6.93419	108.57574	2	School	Pon-Pes Nurul Huda Al-Ubaedah Kuningan Jawa Barat	RT.05 RW.02, Dusun Manis, Sukaraja, Ciawigebang, Kabupaten K
+-6.93536	108.51762	9	School	YPI Al Maemun	Jalan Raya Sindangbarang-Jalaksana 25
+-6.93762	108.52859	46	Other places	Kandang Domba Putra Wijaya	Bl. Tiga No.rt 16/06
+-6.93779	108.50773	41	Other places	Pesona Karangmangu Kuningan	Jl. Lingkar Timur Kuningan - Karang Mangu\nDesa Karang Mangu
+-6.93890	108.50922	2	Restaurant	Kedai Tresha	Jalan Lingkar Timur Kuningan, Karangmangu, Kec.Kramatmulya
+-6.93906	108.50574	8	Mosque	Bojong, Kramatmulya, Kuningan	bojong kramatmulya
+-6.93915	108.54247	36	Other places	Ci Nyatu	Kuningan
+-6.93940	108.53883	48	Other places	Bengkel Las Pamulihan	Jl.Raya Desa Pamulihan Dusun Wage Desa Pamulihan Kec.Cipicun
+-6.93973	108.55722	42	Other places	Pasir Halimun	Kuningan
+-6.93991	108.50611	30	Mosque	Masjid Baiturrohim	Jl. Cibapang
+-6.94114	108.53460	28	Mosque	Masjid Al Hidayah	Sukaraja, Ciawi Gebang
+-6.94168	108.50616	10	Restaurant	Waroeng Seblak Teh Irma	Jl. Bojo, Jl. Dusun Puhun, RT.11/RW.03
+-6.94217	108.53645	59	Other places	Puskesmas Cipicung	Jalan Mekarsari 136
+-6.94239	108.53662	22	Government office	Kantor Kecamatan Cipicung	Kuningan
+-6.94264	108.53734	25	School	SD Negeri Mekarsari	Kuningan
+-6.94304	108.53734	10	Restaurant	Kedai Nasi Goreng dan Fried Chicken	Ciawi Gebang-Jalaksana
+-6.94337	108.53722	8	Shop	Agen Galon LeMinerale Tk. Mutiara 99	Jl. Raya Susukan
+-6.94370	108.54636	36	Other places	Ci Maranten	Kuningan
+-6.94403	108.50956	22	Sport	Lapangan Sepak Bola Leube Damar Desa Cilaja	Jl. Cikaso
+-6.94412	108.50942	22	Sport	Lapangan Bola Pspk Cilaja	Jalan Raya Cilaja
+-6.94454	108.53651	2	Mosque	Masjid Miftahul Hidayah Cimaranten مسجد مفتاح الهداية جمارانتن	Cimaranten المسجد مفتاح الهداية جمارانتن
+-6.94483	108.52213	68	Other places	BUMDes Mandiri Widarasari	Desa Widarasari Kecamatan Kramatmulya
+-6.94526	108.51403	48	Other places	Pengacara Perceraian dan Gono Gini Kuningan	Jalan Mbah Dako, Dusun Pahing, RT. 006 RW. 002, Desa Ancaran
+-6.94585	108.50294	32	Restaurant	Warung Bpk. H. Daswa	8f8d89765905302
+-6.94585	108.50784	3	Hotel	Villa Sutan Raja Kuningan	Jalan Panawuan 123
+-6.94588	108.50281	15	Hotel	Griya Karimah Kuningan	Jalan Bojong Desa Cilaja
+-6.94588	108.50281	47	Other places	Rumah Indah Kuningan	Jalan Bojong Desa Cilaja
+-6.94598	108.50326	44	Restaurant	Bojong	Cidahu
+-6.94599	108.50330	66	Other places	Bawang Mentah & Bawang Goreng Sumenep Kuningan	Desa bojong
+-6.94610	108.50367	7	Shop	TB Cimalati 2	Kuningan
+-6.94641	108.50400	6	Government office	Kantor Pemerintahan Desa Bojong	Jl. raya ciloa-cikubangsari
+-6.94657	108.50716	26	Other places	Pondok Pesantren Hidayatul Mubtadi'ien	Blok Manis No.33, RT.014/RW.004
+-6.94662	108.50493	30	Other places	RA Nurul Hikmah	Jl. raya ciloa-cikubangsari
+-6.94663	108.50742	63	Other places	https://id.shp.ee/bm9zdqf?smtt=0.0.9 klik biar bisa terhubung ke shope	Jalan Raya Cilaja 2
+-6.94668	108.52452	31	Shop	Kebun Kurma Kembar Sibalong Ayu	Kuningan
+-6.94683	108.50671	33	Other places	Bawang Goreng KIM	Jl Raya Ciloa Cikubangsari Dusun Pahing Desa Cilaja Kec. Kra
+-6.94685	108.50722	14	Shop	Ria Amarta	Jalan Cilaja 15
+-6.94694	108.54916	47	Other places	Pasir Masang	Kuningan
+-6.94713	108.52439	20	Shop	Warung Jago Widarasari	Kuningan
+-6.94717	108.50735	24	School	SDN 1 Cilaja Official	Balai Desa Cilaja, Kecamatan Kramatmulya
+-6.94731	108.50767	26	Car and motorbike	Shella Motor	Desa Cilaja
+-6.94734	108.50624	24	Shop	TB Dulhasim 3	Jalan Desa Cilaja
+-6.94746	108.52997	56	Other places	Sikayu woodrustic Interior	Jl.Desa Taraju Blok puhun, RT.11/RW.2
+-6.94761	108.50253	35	School	Yayasan PAUD TPA DTA Al-Amin Bojong	Dusun Manis, RT.006/RW.002
+-6.94765	108.53410	6	School	SDN 1 Taraju	Gg. Gamparan Desa Taraju
+-6.94779	108.57757	51	Car and motorbike	Farhan Motor AC Mobil	mekarjaya ciawigebang
+-6.94813	108.53378	9	Beauty and barber	GIA MS Glow Kuningan	Jl. Desa Taraju No.1
+-6.94852	108.50603	2	Restaurant	Odong Cell	Jl. Kedung Arum-Cilaja
+-6.94874	108.50986	13	Shop	Broker Rumah Kuningan Cirebon	Jl. Moh. Toha, Kedungarum
+-6.94902	108.56915	29	School	TK Islam Nurul Imaniyah	JL. Situ, Cihaur, Ciawigebang
+-6.94909	108.54180	33	Other places	UPTD Puskesmas Cipicung	Jalan Raya Susukan-Ciawigebang
+-6.94921	108.52101	25	Mosque	Masjid Al-Muhajirin	Kuningan
+-6.94930	108.51269	37	Other places	Ci Kamalayan	Kuningan
+-6.94993	108.52074	43	Other places	Desa Widarasari Kuningan Jawa Barat	Ds.Widarasari
+-6.95016	108.54375	1	School	Yayasan Cendekia Islam Alfarabi	Jalan Cipicung 2
+-6.95045	108.54414	6	School	SD Negeri Cipicung	Jalan Raya Susukan-Ciawigebang
+-6.95048	108.54332	54	Other places	Khiladi Betta	Jalan raya Cipicung ciawi gebang
+-6.95114	108.54666	33	Restaurant	CSC Betta farm	Jl. Raya Susukan
+-6.95129	108.51871	9	School	Madrasah Aliyah Mursyidul Falah	Jl. Cikubangsari
+-6.95151	108.54646	4	Shop	CSC Store	Jalan Raya Susukan-Ciawigebang
+-6.95198	108.57741	27	Other places	Pondok Modern Al-Ikhlash	Pondok Modern Al-Ikhlash
+-6.95207	108.57708	40	Other places	puskesmas Cihaur	Cihaur
+-6.95210	108.57738	31	Other places	Smk Taufiq Mubarok	JL. CIAWIGEBANG-SUKARAJA CIHAUR NO.181
+-6.95240	108.53332	46	Other places	Cahaya Laser Advertising	Jalan Taraju 1
+-6.95263	108.50013	45	Beauty and barber	Emka Makeup	Perumahan Alam Asri, Jl. Akasia No.38 blok G
+-6.95266	108.54878	36	Other places	Mau Digital - Digital Agency Di Kuningan	Jl. Raya Susukan No.129
+-6.95287	108.50295	34	School	PAUD Mawar Desa Gereba	Jl. Kedung Arum-Cilaja
+-6.95291	108.54912	70	Other places	Sentral Digital SPPG	Jalan Raya Susukan-Ciawigebang 123
+-6.95323	108.56124	41	Restaurant	Kripik Kaca Seuhah Daun Jeruk	Desa sukamukti
+-6.95328	108.57747	34	Shop	Naura Grafika Offset	Kuningan
+-6.95340	108.53521	25	Shop	Hijrah Parfum by Aeri	dusun puhun rt 7 rw 2 desa dukuhlor
+-6.95340	108.56083	53	Other places	Graha Mas Sukamukti	Desa Sukamukti, kecamatan Cipicung
+-6.95366	108.50327	47	Restaurant	Cheese Roll 24	Kuningan
+-6.95386	108.55003	5	Restaurant	Toko Regan	Jl. Raya Susukan No.KM 3
+-6.95401	108.50101	34	Cafe	Seraya coffee	Jalan Randu blok E.6 perumahan Alam
+-6.95402	108.53545	48	Shop	Kitchen Set Kuningan	dusun puhun rt 7 rw 2 desa dukuhlor
+-6.95411	108.50013	70	Other places	Kantor Hukum Iskandar Arigayo Lawfirm	Jl. Jati Raya No.D45
+-6.95429	108.50038	56	Other places	Zayn Square	Perum Alam Asri, Jl. Jati Raya blok D no
+-6.95448	108.52051	18	School	Tkn Raudatul Ulum	Desa Cikubangsari
+-6.95469	108.53522	27	Shop	Hijrah Parfum by Aeri	dusun puhun rt 7 rw 2 desa dukuhlor
+-6.95469	108.53522	69	Car and motorbike	Fazri Toyota	Kertawangunan, Sindangagung Ancara
+-6.95470	108.57737	48	Other places	Hidayah Motor	Jalan Raya Cihaur 8
+-6.95513	108.53495	53	Other places	SD Dukuhlor	Kuningan
+-6.95537	108.53663	33	Mosque	Musholla Baitur Rahman	Jalan Karang Tawang
+-6.95545	108.57905	45	Other places	Varana Jagorawi Golf Estate-JGE	Jl. Karangkamulyan Cihaur
+-6.95625	108.55228	28	Government office	Kantor Lurah Susukan	Kuningan
+-6.95714	108.55309	40	Beauty and barber	Ibek Salon	Kuningan
+-6.95734	108.50652	5	Restaurant	Kebab Ateh	Jl. Kedung Arum-Cilaja, RT.5/RW.2
+-6.95736	108.55347	8	Restaurant	Ngariung Cafe	Jl. Raya Manislor, Sebelah Selatan Balai Desa Manislor, Kec
+-6.95754	108.50200	37	Other places	Perumahan Graha Alana Kuningan	Kedungarum Kel., Kuningan, Indonesia
+-6.95778	108.57925	39	School	Sdn 2 Karangkamulyan	Kuningan
+-6.95808	108.55559	6	School	staiku_	Jl. Raya Susukan, Cipicung
+-6.95820	108.58603	27	Hotel	Grand Karangakmulyan Asri Ciawigebang	Jl Raya Cihaur Desa Karangkamulyan Kecamatan ciawigebang Kab
+-6.95833	108.50958	21	Shop	Hibee Distro	Jl. Desa Padarek
+-6.95847	108.57922	54	Other places	Adhi Guppy Farm	Jl. Raya Cihaur
+-6.95853	108.50928	16	Government office	Pemdes Padarek	Desa Padarek Kuningan Jawa Barat
+-6.95890	108.54461	55	Other places	Karoya	Jl. Istiqomah
+-6.95920	108.53010	36	Other places	Ci Injuk (vattendrag i Indonesien, Jawa Barat, lat -6,96, long 108,53)	Kuningan
+-6.95942	108.51260	29	School	Raudhatul Athfal Miftahul Hidayah Padarek	Kuningan
+-6.95968	108.52850	35	Other places	Ababil Production Studio	Jl. Bilisuk Wage No. 238, Babakanreuma, Sindangagung
+-6.95976	108.50328	69	Other places	Rumah Oni Sahroni - Marketing Property	Blk. J No.02
+-6.95999	108.55573	4	Mosque	Masjid Susukan	Jalan Raya Susukan-Ciawigebang
+-6.96001	108.50010	66	Other places	Petani Sorgum Indonesia	Grand amelia blok D 9 -10 Kedungarum Kuningan Jawa barat
+-6.96005	108.50026	27	Restaurant	Saung Rafa	Kuningan
+-6.96008	108.50021	64	Other places	Cluster Subsidi dan Komersil Kuningan	Jl. Moh. Toha
+-6.96027	108.54997	39	Other places	Cv.azka Aluminium	Jalan Istiqomah 33
+-6.96043	108.55660	33	Other places	Indiegraph | All Printing	Jl. Raya Susukan No.158, RT.04/RW.01
+-6.96044	108.55776	32	Shop	Diva Parabola Kuningan	Dsn kliwon
+-6.96056	108.50389	26	Other places	Grand Amelia Kuningan	Jalan Moh. Toha, Kedungarum, Kec. Kuningan
+-6.96071	108.50301	54	Other places	Cluster Savian	Desa Kedungarum
+-6.96071	108.51031	45	Restaurant	Dapur Siguru	Dusun Pahing Rt.14/04 No.27, desa
+-6.96078	108.50135	48	School	Adslab Digital	Dusun Cikedung RT 002 RW 001, Desa Kedungarum
+-6.96082	108.50143	45	Other places	Marketing - Perumahan Kuningan Jawa Barat	Jl. Moh.Toha No.148 Desa Kedungarum
+-6.96108	108.50173	27	Other places	Pondok Pesantren Miftahul Hidayah Kedungarum	Kuningan
+-6.96125	108.55804	64	Other places	Syntax School	Jalan Raya Susukan-Ciawigebang 9
+-6.96126	108.50222	72	Other places	Arum Jaya uPVC	Jl. Moh. Toha No.44
+-6.96126	108.50637	14	Restaurant	Pluto Donuts	Dusun Cikole RT 12 RW 05 Desa Kedungarum
+-6.96139	108.57255	30	Other places	Pontren Raudlatul Huda Al-abrori	babakan ciawilor Ciawigebang kuningan
+-6.96159	108.56940	23	Travel	Boevitan Journey	Boevitan
+-6.96167	108.57321	19	Restaurant	Aldi Broiler "Rpa H. Jojo"	Jl. Karangkamulnyan, Desa Ciawilor, Kecamatan Ciawigebang, K
+-6.96173	108.55839	8	Shop	Akbar Cell	Jl. Raya Susukan
+-6.96174	108.50529	9	School	PAUD Bougenville	Jl. Moh. Toha No.76
+-6.96182	108.50410	8	Shop	TB. Harum	Jl. Moh. Toha
+-6.96188	108.50516	3	Government office	Kantor Kepala Desa Kedungarum	Jl. Moh. Toha No.01
+-6.96205	108.55369	25	Restaurant	Warung pojok cahya - seblak"	lingk. karoya Rt 16 rw 06 (warung pojok cahya)
+-6.96209	108.51043	3	Government office	dinas lingkungan hidup	Jl. Mochamad Yamin No.mor 15
+-6.96209	108.55350	39	Other places	Cv.azka Aluminium	Jalan Istiqomah 33
+-6.96216	108.50933	14	Government office	DLH Kab. Kuningan	Kuningan
+-6.96228	108.50652	0	Hospital	Klinik Az Ziva	Jl. Mochamad Yamin No.54
+-6.96235	108.57003	69	Other places	Laundry Kuningan Anna	Dusun manis 1, RT./RW:14/RW.7
+-6.96244	108.50549	21	Minimarket	Bitos Desa Kedungarum Kuningan	Jalan Muhammad Toha
+-6.96245	108.55781	36	Cafe	UBM Kertapati	Kuningan
+-6.96253	108.51007	15	Government office	Kantor Dpmptsp Kab. Kuningan	Jl. Muhammad Yamin No. 14
+-6.96253	108.53386	21	Sport	Lapangan Desa Babakan Reuma	Jalan Karapyak No.Desa
+-6.96257	108.57983	34	School	SD Negeri 1	Jalan Desa Ciawilor Kecamatan Ciawigebang Kabupaten Kuningan
+-6.96260	108.58749	37	Other places	Ci Bungkang	Kuningan
+-6.96263	108.55443	31	Other places	Alun-alun Desa Karoya	Kuningan
+-6.96265	108.50998	38	Other places	Dinas Penanaman Modal dan PTSP Kabupaten Kuningan	Kuningan
+-6.96288	108.50963	42	Car and motorbike	adi surya las	Desa padarek
+-6.96335	108.57129	28	Other places	Ponpes Al-Ikhlas Kuningan	jln Raya desa ciawilor
+-6.96349	108.52744	47	Other places	Bhumi Land Inti Property	Bhumiland Babakanreuma Jl Desa Babakan Reuma Kec Sindang Agu
+-6.96362	108.51126	28	Hotel	Perum Kuningan City View	Jl. Kecapi V No.A3 No.9
+-6.96383	108.52726	53	Other places	Hadi Putra Property	Babakanreuma
+-6.96386	108.51229	26	School	Bimba Rainbowkids Ancaran	Jl. Duren Raya No.6
+-6.96402	108.51852	7	Cafe	Saung Mang DOEL	Jl. Mochamad Yamin
+-6.96412	108.57481	30	School	SMKN 5 Kuningan	Kuningan
+-6.96429	108.54271	5	Shop	Parabola TV Digital Kuningan	Jl. Istiqomah
+-6.96430	108.53932	29	Shop	TB Nur Aeni Jaya Abadi	Kuningan
+-6.96438	108.57538	52	Other places	Al-Ikhlash Modern Islamic Boarding School	Ciawilor
+-6.96441	108.54068	35	Restaurant	Warung Nasi Ibu Maris	Jl. Raya Muncangela
+-6.96455	108.54203	25	Cafe	Sorabi Bi Enah Muncangela	Kuningan
+-6.96461	108.56589	40	Shop	Toko Sinar Terang Elektronik	Jl. Pangkalan No.58
+-6.96462	108.59090	10	School	SDN Pamijahan	Dusun Manis Desa Pamijahan
+-6.96463	108.59210	57	Other places	Warung Ibu Rokiah	Jalan, RT.003/RW.001
+-6.96469	108.51312	71	Other places	Salhab laundry	Jalan Manggis V 9
+-6.96480	108.52081	4	Hospital	Puskesmas Sindangagung	Jl. Mochamad Yamin
+-6.96484	108.56524	3	School	Mansyaul Anwar	Jalan Raya Susukan-Ciawigebang
+-6.96498	108.51611	14	Restaurant	Kuliner Dapur 61	Kuningan
+-6.96499	108.51891	27	Government office	TPU Desa Ancaran	Jl. Ancaran-Cikubangsari
+-6.96528	108.51790	30	Other places	Cahaya Laser Advertising	Jalan Taraju 1
+-6.96528	108.54360	14	Restaurant	Kedai Sate Arto Moro	Depan Bale
+-6.96535	108.51307	11	Shop	Hay Gadget Service iPhone Kuningan	Perumahan Kuningan City View, Jl. nanas 3 No.10 Blok G2
+-6.96546	108.54647	35	School	PAUD Melati	RT.7/RW.4
+-6.96549	108.56562	18	Hotel	Griya Ungu Pink Store Rabbbani Pangkalan Ciawigebang	Kuningan
+-6.96552	108.52295	38	Other places	SMPN 1 Sindangagung	Desa Babakanreuma
+-6.96552	108.52295	53	Other places	Hadi Putra Property	Babakanreuma
+-6.96552	108.52295	66	Other places	vmpro.id	Kuningan
+-6.96557	108.53074	59	Other places	GOR Serbaguna Tirtawangunan	Kuningan
+-6.96558	108.50952	47	Other places	Satria Hendry	terminal Kertawangunan
+-6.96565	108.56673	19	Mosque	Masjid Jami Baitul Muklisin	Jl. Raya Susukan
+-6.96574	108.51458	32	Beauty and barber	Ateu Dyah Salon	perumahan pesona ancaran blok E.6 no.03Ancaran
+-6.96577	108.56776	14	School	Madrasah hidayatul mubtadi'ien qiroati	Kuningan
+-6.96584	108.51892	8	Restaurant	Pabrik Baso Bejo	Jl. Desa Babakan Reuma
+-6.96591	108.56750	35	Other places	Toko Sinar Terang	Jalan Pangkalan 59
+-6.96602	108.56697	25	Government office	Kantor Desa Pangkalan Kec.Ciawigebang	Kuningan
+-6.96617	108.56644	39	Other places	Desa Pangkalan, Ciawigebang Kuningan	Kuningan
+-6.96629	108.53300	7	School	SD Negeri Tirtawangunan	Jl. Dalam Desa
+-6.96632	108.59478	34	Mosque	Masjid Kasepuhan Embah Nasibudin	Kuningan
+-6.96641	108.56917	6	School	SD Negeri Pangkalan	Jl. Pangkalan
+-6.96667	108.56699	12	Government office	Kua Kecamatan Ciawigebang	Kuningan
+-6.96667	108.56699	28	Cafe	Jenico	Jl Raya Ciawigebang No. 116 Ciawigebang Kuningan
+-6.96671	108.52973	58	Beauty and barber	Pangkas Rambut Asgar Erliandi	Jl. Kertawangunan
+-6.96690	108.54739	53	Other places	Yogimotret	Jl. Sindangagung - Purwasari
+-6.96705	108.56463	38	Beauty and barber	MS Glow Beauty	Dusun Puhun Rt 08 Rw 03 No. 28
+-6.96713	108.53957	42	Other places	Mujda Media	Desa Kertayasa Kecamatan Sindangagung
+-6.96713	108.57883	36	Car and motorbike	Surya Bengkel Motor	Jl. Raya Ciawilor No.94
+-6.96734	108.56623	15	School	Yayasan pondok pesantren yanmu	Jalan Pangkalan 9
+-6.96736	108.50526	30	Minimarket	Chiara Cake	Jl. Mawar 3 perumnas No.95
+-6.96740	108.57898	28	Car and motorbike	Surya Motor Ciawilor	Ds. Ciawilor
+-6.96750	108.50651	72	Other places	Milky Slay	Perumnas
+-6.96769	108.56593	7	Restaurant	AB Chicken Ciawigebang	Jl. Raya Siliwangi, Ciawigebang, Kabupaten Kuningan, Jawa Ba
+-6.96773	108.50653	72	Other places	BudizXpress	Jl. Melati III PERUMNAS No.119, RT.39/RW.06
+-6.96776	108.50700	62	Other places	Perumnas Ciporang	Jl. Melati III No.A-3
+-6.96787	108.52429	6	School	SD Negeri 2 Babakanrema	Jl. Desa Babakanreuma
+-6.96788	108.50905	72	Other places	Zaira stempel	kuningan
+-6.96788	108.50905	72	Other places	a.lindia	kuningan
+-6.96798	108.50291	28	Other places	Adam Wedding Gallery	Jalan Moh Toha 35
+-6.96798	108.50291	31	Sport	Berkah Global Transport	Jalan Moh Toha 35
+-6.96808	108.57178	10	Government office	Desa Dukuhdalem Kecamatan Ciawigebang Kabupaten Kuningan	Kuningan
+-6.96808	108.57178	26	Car and motorbike	Uhin Arista Jagabaya Kuningan	Ciawigebang, Kuningan, Indonesia
+-6.96808	108.57178	32	School	Smk Model Patriot Iv Ciawigebang	Kuningan
+-6.96808	108.57178	61	Other places	Kuningan ASRI	Ciawigebang Kabupaten Kuningan
+-6.96810	108.50423	34	School	TK Mawar 1	Kuningan
+-6.96817	108.50292	32	Clinic	Gigiku Dental Care	Jl. Moh. Toha No.18
+-6.96824	108.52412	70	Other places	Black Rose Parfum	Perum Babakanreuma Endah, Jalan baru, Babakanreuma, Sindanga
+-6.96836	108.50283	5	Restaurant	Angkringan Papap 21	Jl. Moh. Toha No.21
+-6.96842	108.50826	35	Other places	Randilagimoto Office & Studio	Bumi Bhayangkara No.Kavling 3 Blok A24
+-6.96842	108.51574	45	Other places	Jamur Tiram Ancaran	Jl. Kauman
+-6.96863	108.50449	46	Other places	Seblak wpc makanan & minuman	Jalan Anggrek Raya 44
+-6.96865	108.50683	54	Other places	Menyala	Perumahan Primadona Regency, Jalan Melati Raya 188
+-6.96865	108.51817	45	Other places	SMPN 5 Kuningan	Jalan Perjuangan 59
+-6.96867	108.56305	14	Cafe	Es Teh Desa Outlet Dukuhdalem	Jl. Dukuhdalem, Dusun Dukuh, Desa Dukuhdalem, Kec. Ciawigeba
+-6.96873	108.50604	16	Restaurant	Bakso Galuh	Jl. Nusa Indah Raya No.219
+-6.96880	108.52958	37	Restaurant	Bubur Abah	Kuningan
+-6.96880	108.56339	22	School	Ponpes Annur	Kuningan
+-6.96891	108.51268	39	Hotel	Kosan AMANAH Ancaran	Jl. Pengairan
+-6.96892	108.57342	49	Other places	Daya motor Kuningan	Jl. Raya Ciawi gebang Ciputat. Kec. Ciawi gebang kab. Kuning
+-6.96893	108.53901	16	School	SMP Negeri 2 Sindangagung	Kuningan
+-6.96897	108.50265	21	Mosque	Majelis Ta'lim Berkah	Jalan Muhammad Toha 5
+-6.96897	108.50265	29	Other places	Perumahan Grand Amelia Kuningan	Jl. Moch Toha Kedungarum Kuningan Jawa Barat 45513
+-6.96898	108.51160	58	Beauty and barber	Arban-Rias Pengantin	Jalan Pengairan 144
+-6.96899	108.53814	73	Other places	Kertamulya Residence	Jalan Kertayasa, Blok Congkleng, Kertayasa, Kec. Sindangagun
+-6.96910	108.53806	14	School	SD Negeri 2 Kertayasa	Dusun Kliwon
+-6.96912	108.53699	35	Other places	Azka Jaya Steel	Jalan Perumahan Green Nirwana 17
+-6.96914	108.50311	27	Restaurant	Restoran	Jl. RE. Martadinata
+-6.96914	108.58499	25	Restaurant	Panorama Ciawi	Kuningan
+-6.96920	108.50803	36	Shop	Emmaqueen Kuningan	Kuningan
+-6.96923	108.51029	42	Other places	proyekhijau.std	Jalan Emabah Dako no 46 Ancaran Kuningan Jawa Barat Indonesi
+-6.96923	108.51029	71	Other places	Info Property Kuningan	JL. Embah dako, Ancaran
+-6.96925	108.57384	6	Car and motorbike	Toko Aki BANDAR AKI KUNINGAN	Jl. Raya Susukan
+-6.96931	108.51489	4	Mosque	Masjid Agung Ancaran	Jl. Ancaran
+-6.96932	108.51810	1	Government office	DPMD Kabupaten Kuningan	Jl. Raya Perjuangan No.62
+-6.96932	108.53848	35	Sport	Lapangan Sepak Bola Kertayasa	Kuningan
+-6.96936	108.50443	1	Shop	Toko Buku Cahaya	Jl. Anggrek Raya Perumnas No.197
+-6.96942	108.57845	22	Hotel	Alam Asri Ciawigebang Official	Jl. Raya Ciawigebang Blok Gn. Celeng
+-6.96945	108.50033	26	Car and motorbike	Agoes Honda Motor Kuningan	Jalan RE Martadinata 1
+-6.96945	108.50033	42	Shop	wia honda	Jalan RE Martadinata 1
+-6.96945	108.50033	46	Car and motorbike	Ria Ria	Jalan RE Martadinata 1
+-6.96945	108.50033	52	Other places	Ana amarta motor kuningan	Jalan RE Martadinata 1
+-6.96945	108.50033	66	Other places	Jaka motor	Jalan RE Martadinata 1
+-6.96945	108.50455	67	Other places	Permaisuri Wedding Organizer	Jl. Dahlia I
+-6.96949	108.50057	54	Other places	Griya Cendana Kuningan	Jl.RE Martadinata,Pagundan,Kuningan
+-6.96955	108.50247	46	Other places	Sinar Baja Kuningan	WhatsApp toko (0878)& 39622919, Jl. Kedung Arum-Cilaja
+-6.96956	108.50796	54	Car and motorbike	Gina Amarta	Jalan R E Martadinata 1
+-6.96957	108.51874	15	Government office	Cabang Dinas Kehutanan Wilayah VIII	Kuningan
+-6.96959	108.50565	44	Other places	Sanggar seni dnr	Jl. Dahlia I
+-6.96963	108.51789	46	Other places	Pengacara Perceraian dan Gono Gini Kuningan	Jalan Mbah Dako, Dusun Pahing, RT. 006 RW. 002, Desa Ancaran
+-6.96963	108.53859	36	Shop	Toko Hj. Icah	Kuningan
+-6.96967	108.50426	57	Other places	Lanell Digital Printing	Jl. RE. Martadinata
+-6.96977	108.50053	41	Shop	Auto2000 Kuningan	Jalan RE Martadinata 112
+-6.96977	108.50060	34	Beauty and barber	IWASH.CO cuci perawatan sepatu tas helm Kuningan	Jl. RE. Martadinata No.108, RW.2
+-6.96977	108.50395	20	Cafe	Bubur Ayam M. Toha	Komplek Pertokoan Permunas Coporang
+-6.96977	108.57587	18	Pharmacy	Apotek Tiga Dara	Jalan Ciawigebang Susukan 1
+-6.96979	108.50186	41	Beauty and barber	Alea Salon N Spa	Jl. RE. Martadinata No.113
+-6.96979	108.50494	35	Other places	Zeal Photo	Jl. Dahlia I No.1, RW.02
+-6.96982	108.50146	14	School	Diklat RSU El-Syifa	Jalan RE Martadinata 108
+-6.96982	108.50355	37	Other places	SDN 1 Ciporang	Jl. RE. Martadinata
+-6.96983	108.50297	34	Restaurant	Martabak Bangka Ciporang	Jl. RE. Martadinata No.65
+-6.96983	108.50327	44	Restaurant	Kuliner Rujak Kangkung dan Tutut	Jl. RE. Martadinata No.111
+-6.96984	108.50310	16	Restaurant	Baso Solo Gac	Kuningan
+-6.96985	108.50224	48	Other places	SMK Muhammdiyah 1 Kuningan	Jalan RE Martadinata 154
+-6.96987	108.57610	28	Bank	Bank BRI Unit Ciawigebang	Jl. Raya Susukan No.01, RT.1
+-6.96990	108.50117	6	Government office	Kantor Lurah Ciporang	Jalan Re. Martadinata
+-6.96990	108.52824	67	Travel	PT Cahaya Madinah Mulia	Komplek PonPes Nurul Huda Dusun II RT. 03 RW. 02 Blok, Jl. T
+-6.96991	108.50150	29	Other places	Gassani guest house & fitnes	Jalan RE Martadinata 121
+-6.96992	108.50416	8	Restaurant	Bakso Idola Baru	Jl. RE. Martadinata
+-6.96993	108.50193	4	Shop	AL Computer	Jl. RE. Martadinata No.126, RT.06/RW.02
+-6.96994	108.50074	7	School	TK Smart Auladi	Jl. RE. Martadinata No.114
+-6.96995	108.50306	3	Shop	K Expert Part and Acc Handphone	Jl. RE. Martadinata No.28
+-6.96995	108.52851	26	Other places	Ponpes Nurul Huda Kertawangunan	Jalan Dusun Dua 2
+-6.96995	108.57664	52	Other places	Al-Ikhlash Modern Islamic Boarding School	Ciawilor
+-6.96996	108.50293	35	Restaurant	Goreng Ayam Ciporang (Cab. Ciporang)	Jl. RE. Martadinata
+-6.96997	108.50268	30	Other places	Zanuura Electric	Jl. RE. Martadinata No.140
+-6.96999	108.50167	3	Bank	KSP Bhina Raharja	Jl. RE. Martadinata No.122
+-6.97000	108.50240	10	Restaurant	KEDAI TRIS	Jl. Nanggeleng - Cirahayu
+-6.97000	108.51054	6	Travel	Desa ku Ancaran Kuningan Jawabarat	Ancaran
+-6.97000	108.57853	33	Restaurant	Bakso Ciawilor kuningan	Kuningan
+-6.97001	108.50346	14	School	SMK Pariwisata Muhammadiyah 1	Jalan RE Martadinata 154
+-6.97002	108.50134	5	Hotel	Gassani Guest House and Fitness	Jl. RE. Martadinata No.122
+-6.97002	108.50376	2	Car and motorbike	Shop & Drive Martadinata	Jl. RE. Martadinata No.154
+-6.97002	108.50376	26	Car and motorbike	Shop and drive kuningan jabar	Jalan RE Martadinata 154
+-6.97002	108.50379	26	Shop	Bintang Toko	Jl. RE. Martadinata No.154
+-6.97003	108.50183	16	Shop	CK Bandana	Jalan RE Martadinata 108
+-6.97005	108.55425	26	Other places	Pondok Pesantren Al-Ikhlas Modern Princess	Jl. Ciomas
+-6.97007	108.50447	13	Cafe	Otaku Coffee & Roastery	Jl. RE. Martadinata No.5
+-6.97009	108.50300	15	Shop	CK Bandana	Jalan RE Martadinata 140
+-6.97010	108.50697	25	Restaurant	Dapur Resto Saung Amil	Jl. RE. Martadinata No.155
+-6.97012	108.50619	7	Restaurant	Rumah Makan Padang Ampera	Jalan R e Martadinata
+-6.97014	108.50385	53	Other places	Bintang Studio Music	Ciporang
+-6.97014	108.50458	9	Shop	Signora Store	Jl. RE. Martadinata
+-6.97015	108.50539	30	Pharmacy	Apotek Kimia Farma Martadinata	Jl. RE. Martadinata No.160
+-6.97015	108.50667	20	Hotel	Cijoho Permai Hotel	Jalan RE Martadinata 103
+-6.97016	108.57652	2	School	SMP Negeri 1 Ciawigebang	Jl. Raya Susukan
+-6.97017	108.50501	33	Other places	Tianlala Kuningan	Jl. RE. Martadinata No.176
+-6.97018	108.50504	23	Cafe	Holland Martabak & Stasion Ngemil	Jl. RE. Martadinata No.176
+-6.97019	108.50523	-19	Alfamart	Alfamart	Ancaran Kuningan
+-6.97020	108.50498	29	Other places	Mayang Wedding Area	Jl. RE. Martadinata
+-6.97021	108.50343	24	School	Smk Pertiwi Kuningan	Jl. RE. Martadinata No.148 A
+-6.97022	108.50776	5	Health	Rumah khitan ibrahim	Jalan R E Martadinata 71c
+-6.97024	108.50503	33	Restaurant	Mayang Catering Kuningan	Jl. RE. Martadinata No.176
+-6.97024	108.53886	20	School	Pondok Pesantren Mujtama'ul Huda	Kuningan
+-6.97025	108.50732	27	School	Balita Qur'an QS	Jalan R E Martadinata 161
+-6.97025	108.50736	33	Beauty and barber	Pangkas Rambut Sahabat Ciporang	Jl. RE. Martadinata No.161, RT.36/RW.6
+-6.97026	108.50741	27	Other places	Quranic School Kuningan	Jl. RE. Martadinata No.163
+-6.97029	108.50680	22	Restaurant	RM SKC Sate Khas Cibingbin	Jalan R.E. Martadinata
+-6.97029	108.50808	7	Pharmacy	Apotek Wani Farma	Jl. RE. Martadinata No.4
+-6.97033	108.52940	34	School	TK Bina Tunas Warga 2 Tirtawangunan	Kuningan
+-6.97037	108.50504	21	Restaurant	Tsangoo Juice Bar	Jl. RE. Martadinata No.176
+-6.97040	108.50613	32	Bank	KK RS Wijaya Kusuma	Jl. RE. Martadinata No.172
+-6.97040	108.50690	37	Other places	Marshal Futsal	Jl. RE. Martadinata No.178
+-6.97040	108.57650	24	Cafe	Jenico	Jalan Susukan 61
+-6.97041	108.50757	60	Other places	Griya Martadinata Sarasi	Jl Griya Martadinata No.Sarasi
+-6.97043	108.58221	34	Other places	El Fata Entertainment	Dusun kliwon RT05/RW01, Desa
+-6.97045	108.50951	1	Cafe	Mokopi Cafè, Ancaran	Jalan R E Martadinata 10b
+-6.97047	108.50746	11	Shop	Cahaya Mart	Jl. RE. Martadinata No.113
+-6.97047	108.50790	38	Clinic	Praktek Dokter Gigi Drg. Herlin Sriwahyuni	Jalan R E Martadinata 2
+-6.97047	108.50806	5	Car and motorbike	Dealer Resmi Honda LPPM Kuningan	Jl. RE. Martadinata No.9
+-6.97047	108.51089	42	Shop	Toko Dua Putri Helm	Jl. Komp. Kaveling I
+-6.97047	108.57780	17	Pharmacy	Apotek Aviera Farma	Jalan Ciawigebang Susukan 1
+-6.97048	108.50820	29	Restaurant	The Camilan - Jamur Krispy	jln ir. H. Juanda, Awirarangan. Kuningan
+-6.97048	108.50832	5	Clinic	Optik Zolaris Apotek Salsa	Jl. RE. Martadinata No.220
+-6.97049	108.50909	9	Bank	Western Union	Jl Raya Re Marthadinata Blok 5 6, Ciporang Kuningan
+-6.97050	108.50713	-16	Indomaret	Indomaret	Jl. RE. Martadinata No.113
+-6.97051	108.50600	3	Hospital	Unit Gawat Darurat Rumah Sakit Wijaya Kusumah	Ciporang Kuningan
+-6.97051	108.50826	29	Other places	Klinik Utama Salsa Diagnostik	Jl. RE. Martadinata
+-6.97052	108.51013	19	Restaurant	Culinology Resto	Jl. RE. Martadinata No.19
+-6.97054	108.51057	42	Car and motorbike	Yamaha Pusat Kuningan	Jl. Nanggeleng - Cirahayu No.95
+-6.97055	108.50117	36	Restaurant	Holland Martabak Mayang Catering Area	Jalan Re.Martadinata
+-6.97060	108.50760	51	Other places	Feyfey Taste	Jalan RE Martadinata 103
+-6.97065	108.51121	49	Other places	Perumahan Ciayumajakuning	Kuningan
+-6.97066	108.50424	47	Other places	Al Kenzie Convention Hall	RM. Mayang, Jl. RE. Martadinata No.176
+-6.97066	108.50555	43	Other places	Zeal Photo - Fotografi & Videografi Kuningan	Jalan RE Martadinata 162
+-6.97068	108.51004	8	Restaurant	Baso Solo Yakiin Mas Widodo	Jl. RE. Martadinata
+-6.97070	108.57845	31	Shop	Palapa Celluler	Jl. Raya Siliwangi
+-6.97078	108.53776	46	Restaurant	Kertayasa	Kuningan
+-6.97082	108.50047	50	Other places	Dapur Aqiqah Kuningan	Jl Bhakti Pemuda Gg TPA Istiqomah, CIjoho, Kuningan
+-6.97083	108.57798	27	Other places	Pondok Modern Al-Ikhlash	Pondok Modern Al-Ikhlash
+-6.97083	108.57798	7	School	Ponpes NURUL IMAN Ciawigebang	Jl. Gunung Celeng, Ciawigebang, Kuningan, Jawa Barat
+-6.97083	108.57890	-22	Alfamart	Alfamart	Jl. Raya Siliwangi Desa No.87, RT.2/RW.01
+-6.97083	108.58241	26	School	Yayasan Tarbiyatul Islamiyyah Cilombang	RT.05/RW.01
+-6.97087	108.57790	17	Shop	Rabbani Ciawigebang	Kuningan
+-6.97087	108.57905	7	Indomaret	Indomaret ciawigebang	Kuningan
+-6.97091	108.57939	28	Shop	Sandang Murah Collection	Ciawi Gebang
+-6.97093	108.51880	30	Hotel	Asrama Polres Kuningan	Kuningan
+-6.97094	108.51064	15	Shop	Trinawa Vape Mart	Trinawa Vapemart, Jl. RE. Martadinata No.mor 24
+-6.97094	108.53362	22	Government office	Kursus Internet Marketing Di Kuningan, WA: +62 895-2443-5500	Jalan Cipetir 68
+-6.97095	108.57897	39	Shop	Toko Busana Indah	Jl. Raya Siliwangi
+-6.97095	108.57914	16	Restaurant	Mie Sambat	Desa ciawigebang
+-6.97095	108.57914	19	Sport	Jagabaya Stadium	Desa Ciomas,Kecamatan Ciawigebang,Kabupaten Kuningan
+-6.97095	108.57914	26	Shop	Azulf Didin Ijhadii	Ciawigebang Kel., Ciawigebang, Kuningan, Indonesia
+-6.97095	108.57914	27	Car and motorbike	Feby Amarta	Jln RE martadinata kertawangunan,kec sindangagung
+-6.97095	108.57914	33	Other places	SMAN 1 Ciawigebang	Ciawigebang
+-6.97095	108.57914	34	Other places	DQMedia	Desa. cikubangmulya kec.Ciawigebang
+-6.97095	108.57914	37	Other places	BMT Al-Bahjah Kuningan	Jl. Raya Siliwangi Pasar Ciawigebang (SM Futsal), Ciawigeban
+-6.97095	108.57914	43	Other places	LPI Miftahul Ulum Cirandeg Ciawigebang Kuningan	Desa cihaur kec ciawigebang
+-6.97095	108.57914	50	Beauty and barber	Juragan Cukur	Jalan raya ciawigebang
+-6.97095	108.57914	50	Other places	Ponpes Al-Falah Tuhfatul Muta'allimin	Desa Cigarukgak Kec Ciawigebang Kab Kuningan Jawa Barat
+-6.97097	108.57870	6	Restaurant	Terminal Ciawigebang	Jl. Raya Susukan
+-6.97098	108.52360	69	Car and motorbike	Rio GR Sport	Jl. RE Martadinata, Ds. Kertawangunan, Kec. Sindang Agung, K
+-6.97098	108.52360	71	Car and motorbike	Agung Toyota	Jl. RE Martadinata - Sindang Agung - Kuningan
+-6.97098	108.57942	14	Restaurant	Minimart Sehati Tiga	Jalan Raya Ciawigebang
+-6.97102	108.57934	26	Restaurant	Pasar Desa Ciputat Kec Ciawigebang	Jalan Siliwangi
+-6.97106	108.52391	28	Restaurant	Bubur Sop Ayam Mang Jai	Kuningan
+-6.97106	108.57792	51	Other places	Pegadaian	Jalan Siliwangi
+-6.97108	108.51400	51	Car and motorbike	AHASS 12294 Amarta	Jl. RE Martadinata No.1, Ancaran, Kec. Kuningan, Kabupaten K
+-6.97110	108.51408	32	Car and motorbike	Sales Dealer Honda LPPM Kuningan	Jalan R E Martadinata 09
+-6.97110	108.51408	32	Car and motorbike	Sintia Honda LPPM Kuningan	Jalan R E Martadinata 9
+-6.97111	108.57736	36	Other places	Studio Photo Matahari	Komplek Terminal
+-6.97112	108.57921	11	Restaurant	Bakso Putra Solo Mas Darno	Jl. Raya Susukan
+-6.97113	108.51371	27	Shop	Malika Florist	Jl. RE. Martadinata No.44
+-6.97113	108.52250	12	Mosque	Masjid As Safiri	Jalan Parenca Kulon, Desa Kertawangunan
+-6.97115	108.58009	42	Beauty and barber	Aeri Parfum Ciawigebang	Jl. Raya Siliwangi
+-6.97118	108.51037	3	Cafe	Dua4 Kopi	Jl. RE. Martadinata No.24
+-6.97118	108.52007	17	Mosque	Masjid Al-Aman	Jl. Nanggeleng - Cirahayu No.112-108
+-6.97122	108.58026	47	Shop	Nmg Jaya Store Ciawi	Jl. Raya Siliwangi
+-6.97125	108.50854	34	Other places	Platinum Residence	Komplek Platinum Residence, Jl. RE. Martadinata No.9 Blk C
+-6.97125	108.57999	16	Restaurant	Kedai Artha	Jl. Raya Siliwangi No.38
+-6.97128	108.51790	13	Government office	Kantor Catatan Sipil Kuningan	Jl. R.E. Martadinata Kuningan Jawa Barat Indonesia
+-6.97129	108.51361	7	Restaurant	Ayam Geprek Juara - 172 Kuningan Ancaran	Jl. RE Martadinata Jl. Ancaran No.278, Kertawangunan, Sindan
+-6.97129	108.52063	27	Sport	Lapangan Tenis Korpri	Kuningan
+-6.97130	108.57890	46	Shop	Toko Dahlia	Jalan Raya
+-6.97131	108.57995	22	Shop	Optik Zolaris	Jl. Raya Siliwangi
+-6.97132	108.51923	18	Government office	Dinas Sosial Pemberdayaan Perempuan Dan Perlindungan Anak	Jl RE Martadinata Ancaran Kuningan
+-6.97134	108.51482	20	Cafe	Dua4 Kopi	Jalan R E Martadinata 24
+-6.97134	108.58070	31	Other places	Okpukat Ciawigebang	Samping Bakso Bonex, Jl. Raya Ciawigebang No.21
+-6.97134	108.58076	8	Restaurant	Bakso BONEXT Ciawigebang	Jl. Raya Siliwangi No.125
+-6.97135	108.51817	17	Government office	Dukcapil Kan Kuningan	Kuningan
+-6.97136	108.51424	7	Restaurant	ACC Super Sambal Kuningan	Jl. RE. Martadinata No.44, RT.16/RW.3
+-6.97136	108.58046	6	Restaurant	Warung Sunda Cikuray	Jl. Raya Siliwangi No.178
+-6.97137	108.51469	29	Shop	Berkah Cellular	Kuningan
+-6.97140	108.51806	65	Other places	Putri Diva Decoration	Kuningan
+-6.97141	108.52216	29	Government office	PPID Bawaslu Kuningan	Jl RE Martadinata No 532 Desa Kertawangunan Kecamatan Sindan
+-6.97142	108.58098	29	Restaurant	Seafood Cak Wahyu	Jalan Raya
+-6.97143	108.57654	26	School	Pesantren Nurul Iman	Kuningan
+-6.97144	108.58118	5	Restaurant	Rocket Chicken Ciawigebang	Jl. Raya Siliwangi No.125, RT.03/RW.03
+-6.97147	108.50617	46	Other places	Bumi Kuningan Emas	Perumahan Bumi Kuningan Emas No.006 Blok C4, RT.048
+-6.97148	108.57745	48	Health	Homecare Kuningan	Ciawigebang.Kuningan Jawabarat
+-6.97148	108.58112	52	Car and motorbike	Griya Motor BP	Jalan Siliwangi 183
+-6.97158	108.51662	29	Restaurant	Mie Ayam Tunggal Rasa Pasar Ancaran	Komplek Pasar, Jl. Ancaran Jl. RE. Martadinata No.1
+-6.97158	108.57744	67	Other places	Mommy Marni	kuningan
+-6.97158	108.58162	3	Shop	Farida Meubel Kuningan	Jl. Raya Siliwangi No.91 & 133
+-6.97159	108.50156	56	Other places	Kisajati Meubel Kayu	Lingkungan Ciketug rt. 001 rw. 001 no. 3
+-6.97161	108.50805	49	Other places	Perumahan Griya Martadinata SarasiNo. 53	RT.47/RW.06
+-6.97163	108.58115	26	Car and motorbike	Honda Ahass 2660	Jl. Raya Susukan
+-6.97169	108.51738	43	Other places	Pasar Tradisional Ancaran Kuningan	Pasar Tradisional Ancaran jln martadinata Kuningan Jawa Bara
+-6.97170	108.51838	24	Restaurant	DPRD Kuningan	R.E Martadinata Kuningan
+-6.97170	108.51858	15	Restaurant	Zets Frozen food	Jalan RE Martadinata 526
+-6.97170	108.58179	4	School	SD Negeri 1 Ciawi	Kuningan
+-6.97171	108.51721	34	Shop	Toko Haji Hanan	Jl. RE. Martadinata No.101
+-6.97171	108.58167	34	Other places	Western Union	Jl Siliwangi No 51 Lebaksiuh, Ciawigebang
+-6.97173	108.52923	27	Hospital	Poskesdes Desa Kertawangunan	Kuningan
+-6.97175	108.57777	14	Bank	Bank BRI Ciawigebang	Jl. Raya Desa
+-6.97176	108.51750	42	Other places	Firma Hukum Konspirasi Keadilan	Jl. RE. Martadinata No.88, RW.02
+-6.97177	108.58251	35	Restaurant	Bacimut Ciawigebang	Depan yomart
+-6.97178	108.51997	67	Other places	KR Musica Studios	Jalan RE Martadinata 526
+-6.97180	108.57875	38	Sport	Perdana Billiard	Unnamed Road
+-6.97180	108.58217	9	Restaurant	Ramen Saga Cabang Ciawi	Ciawi Gebang
+-6.97182	108.51778	29	Car and motorbike	Dwi Lancar Ban Auto Car	Jl. RE. Martadinata
+-6.97182	108.58176	34	School	SDN Ciawigebang I	Kuningan
+-6.97183	108.50291	8	School	SD Negeri 4 Cijoho	Jl. Cut Nyak Dhien No.331
+-6.97183	108.57652	12	School	SMK PGRI Ciawigebang	Jl. Susukan - Ciawigebang, RT.01/RW.01, Ciputat
+-6.97185	108.51997	30	Other places	Polres Kuningan	Jl. RE. Martadinata No.526
+-6.97185	108.58212	14	Shop	Pusat Gadai Indonesia - Jl. Siliwangi	Jl. Siliwangi, RT/TW 006/002
+-6.97185	108.58227	46	Shop	Herbal Life	Ciawigebang
+-6.97187	108.51739	14	Shop	Pusat Gadai Indonesia - Desa Ancaran	Jl. RE Martadinata Desa Ancaran
+-6.97188	108.57941	7	Restaurant	AB Chicken Ciawigebang	Jl. Raya Siliwangi, Ciawigebang, Kabupaten Kuningan, Jawa Ba
+-6.97189	108.57789	43	Other places	Polsek Ciawi Gebang	Jl. Raya Siliwangi No.83
+-6.97189	108.58268	34	Restaurant	AFC Ciawigebang	Jl. Raya Siliwangi
+-6.97195	108.58060	28	School	MTs PUI Ciawigebang	Kuningan
+-6.97197	108.51976	40	Other places	Spkt Kuningan	Kuningan
+-6.97200	108.51828	2	Shop	Mobile Store	Kantor DPRD Kuningan, Jl. RE. Martadinata No.Depan
+-6.97201	108.58217	9	Car and motorbike	Dealer Motor Honda Ciawigebang	Jl. Raya Siliwangi No.60
+-6.97202	108.58218	42	Other places	Western Union - Bank Bjb Kcp Ciawi Gebang	Jl Siliwangi No 60, Jl. Pengkolan No. 18 Ciawigebang, Credit
+-6.97203	108.51823	35	Government office	Kantor Dinas Perhubungan Kuningan	Jalan R.E Martadinata
+-6.97210	108.58349	45	Other places	Mh Aesthetic Clinic	Jalan Siliwangi 186
+-6.97211	108.51836	48	Other places	Service AC Kuningan Cirebon	Jl. Eyang Hasan Maulani, Ancaran, Kec. Kuningan, Kabupaten K
+-6.97213	108.51867	31	Other places	Gibran Sablon dan Konveksi	JL RE MARTADINATA KOMPLEK RUKO ANCARAN (SAMPING PEGADAIAN AN
+-6.97213	108.57775	57	Other places	Koramil Ciawigebang	Jl. Raya Ciawigebang No.8
+-6.97213	108.58331	7	Shop	Dua Mutiara Cell	Jalan Raya
+-6.97221	108.52178	61	Other places	CV LIMA JAYA TEKNIK (Specialist Air Conditioners)	Jl. Parenca Kulon, RT.03/rw03
+-6.97221	108.58398	4	Restaurant	Fajar Swalayan	Jl. Raya Siliwangi
+-6.97223	108.58260	14	Mosque	Masjid At-Taqwa Ciawigebang	Jalan Raya Ciawigebang
+-6.97225	108.57773	43	Other places	Kantor Pos Ciawigebang	Jl. Raya Ciawigebang
+-6.97226	108.58514	37	Cafe	Kedai 17 (Seventeen)	Kuningan
+-6.97227	108.52057	29	Government office	Korpri Kuningan	Ancaran
+-6.97227	108.52166	29	Hotel	Desa Bunigeulis Kec Cigandamekar	Rt 13 RW 04 Dusun IV
+-6.97227	108.57776	14	Car and motorbike	Planet Ban Jalan Raya Ciawi gebang	Jl. Raya Ciputat
+-6.97229	108.51930	6	Government office	Rumah Dinas POLRES Kuningan	Jalan R e Martadinata
+-6.97230	108.57778	39	Other places	Pusat Gadai Indonesia - Ciawigebang	Jl. Siliwangi, RT/RW 002/002, Desa Ciawigebang
+-6.97231	108.51939	-22	Alfamart	Alfamart	Jl. RE. Martadinata No.Ds
+-6.97231	108.53797	52	Other places	Jasa Sumur Bor Kuningan	Jl. Dalam Desa
+-6.97233	108.57790	9	Shop	Tele Ring Ciawigebang	Jl. Siliwangi Dusun Wage Rt/Rw:01/02 Ciawigebang kec.ciawige
+-6.97237	108.58178	16	Restaurant	Bubur Salwa Acha ' Ciawigebang	Ciawigebang
+-6.97237	108.58178	39	Other places	Kawadanan.ciawigebang	Kuningan
+-6.97238	108.58183	6	School	MI PUI Ciawigebang	JL. Bale Desa No.240
+-6.97239	108.58447	38	Cafe	ARUMI Coffee House	Jl. Raya Siliwangi No.165
+-6.97242	108.58295	19	Sport	Alun-Alun Ciawigebang	Kuningan
+-6.97243	108.51614	31	Other places	SLB C YPALB Perwari Kuningan	Jl. Eyang Hasan Maulani
+-6.97243	108.58461	10	Beauty and barber	Alula Cosmetics	Jl. Raya Siliwangi No.23
+-6.97244	108.53220	7	Restaurant	Seblak Ceu Emi	Jl. Dalam Desa No.45573, RT.2/RW.001
+-6.97245	108.52929	6	School	Pesantren Manarul Istiqomah	Jalan Al Istiqomah Muncangela Cipicung
+-6.97245	108.57703	52	Other places	Kahfi Motor	Kuningan
+-6.97249	108.58186	39	Other places	Sanggar Pgri Ciawigebang	Kuningan
+-6.97252	108.51939	6	Sport	Lapangan Bola Desa. Kertawangunan	Jalan RE Martadinata
+-6.97253	108.58219	59	Other places	JERNIP kencana	desa, Jalan raya baledesa No.241
+-6.97255	108.58428	46	Shop	Optik B Riski Ciawigebang	jl. Raya siliwangi, ciawigebang, kec. ciawigebang kab. kunin
+-6.97257	108.51994	2	Hospital	RS El-Syifa	Jl. RE. Martadinata No.108
+-6.97259	108.50175	27	Other places	laundrykuningan	Adin Laundry Kuningan Cabang Cijoho
+-6.97260	108.58665	52	Other places	Atap kanopi baja ringan kuningan jawabarat	ciawigebang
+-6.97263	108.52214	0	Car and motorbike	Toyota Auto2000 Kuningan	Jl. RE. Martadinata No.112
+-6.97263	108.53097	50	Other places	Gandok Mahardika	Jl. Dalam Desa No.45573
+-6.97264	108.52044	26	Other places	Kuningan Mega Bangunan	Jl. RE. Martadinata Dusun Puhun, RT.016/RW.003
+-6.97265	108.52348	24	Restaurant	DPRD Kuningan	R.E Martadinata Kuningan
+-6.97266	108.58144	40	Other places	Kuningan Ciawi Gebang Nagog	Kuningan
+-6.97266	108.58530	10	Shop	Dian toys	Jl. Raya Siliwangi No.132
+-6.97267	108.58266	14	Government office	Balai Desa Ciawigebang	Kuningan
+-6.97269	108.57874	32	School	International Smart Course	Pasirian No. 36, RT.2/RW.2
+-6.97270	108.51598	42	Other places	proyekhijau	Jalan Emabah Dako no 46 Ancaran Kuningan Jawa Barat Indonesi
+-6.97272	108.52338	41	Other places	Terminal Tipe A Kertawangunan	Kuningan
+-6.97274	108.52232	45	Other places	Toyota Kuningan Cirebon Majalengka	Kuningan
+-6.97274	108.57867	73	Other places	CybermaXia / Cyber Matrix (PT. Cyber Inti Akselerasi)	Pasirian No. 36, RT.2/RW.2
+-6.97275	108.57780	26	Car and motorbike	Daya Honda Motor	Jalan Raya
+-6.97277	108.57750	33	Other places	FIF Group Ciawigebang	Jl. Raya Siliwangi, & Jl. Raya Ciputat
+-6.97282	108.58542	61	Other places	Luvie Salon and Wedding Gallery	Jl. Raya Siliwangi
+-6.97284	108.57819	42	Other places	Perumahan Kartika Lestari Ciawi Gebang	Ciputat Kel., Ciawigebang, Kuningan, Indonesia
+-6.97285	108.52209	4	Car and motorbike	Dealer Toyota Kuningan	jl. raya re martadinata - ancaran
+-6.97286	108.52191	3	Shop	Toko Karangan Bunga FAZ Florist Kuningan	Jl. RE. Martadinata No.2
+-6.97286	108.52231	37	Car and motorbike	Saphira Amarta Motor	Jalan RE Martadinata 19
+-6.97286	108.53183	8	School	SDN 1 Kertawangunan	Jl. Dalam Desa
+-6.97289	108.52225	29	Car and motorbike	Honda Amarta Room Digital	Jalan RE Martadinata 526
+-6.97289	108.52225	3	Car and motorbike	Amarta Motor Kuningan	Jalan RE Martadinata 1
+-6.97289	108.52225	37	Other places	Tiki Sindang Agung	Jl. RE. Martadinata, Desa Sindang Agung ( Cimindi Pasar )
+-6.97289	108.52225	53	Other places	CV Tiga Saudara	Jl RE Martadinata, Sindangagung, Kec. Sindangagung, Kab. Kun
+-6.97289	108.52225	7	Restaurant	Ayam Geprek Juara - 172 Kuningan Ancaran	Jl. RE Martadinata Jl. Ancaran No.278, Kertawangunan, Sindan
+-6.97294	108.58611	56	Other places	Kota Ciawigebang	Jalan Siliwangi Ciawigebang
+-6.97296	108.53195	28	Mosque	Masjid Al Kautsar	Jalan Ciloa-Kramat Mulya, Kramatmulya, Kec. Kuningan
+-6.97296	108.58570	24	Restaurant	Warung Sunda Cikuray	Jl. Raya Siliwangi No.178
+-6.97299	108.52398	53	Other places	DPRPP Kuningan	Jalan RE Martadinata Kertawangunan Sindangagung
+-6.97300	108.58624	4	Shop	Roemah Affandi	Jalan Siliwangi 128
+-6.97304	108.52241	47	Car and motorbike	Prima Jaya	Jl. RE. Martadinata
+-6.97305	108.58694	6	Government office	Kantor Kecamatan Ciawigebang	Jalan Raya Ciawigebang
+-6.97310	108.55634	32	Other places	Mitra Scaffolding Kuningan	Jl. Sidaraja - Ciomas
+-6.97317	108.53226	34	School	SD Negeri 2 Kertawangunan	Jl. Dalam Desa No.45573
+-6.97317	108.58743	34	Other places	UPTD Puskesmas Ciawigebang	Jl. Raya Siliwangi No.149
+-6.97318	108.54044	46	Other places	Balai Desa Mekarmukti	Mekarmukti Sindangagung Mekarmukti Kec. Kuningan
+-6.97318	108.54044	6	Government office	Desa Mekarmukti - Sindangagung	Desa Mekarmukti, Sindangagung
+-6.97321	108.58747	10	Pharmacy	Apotek Mitra Husada	Jl. Raya Siliwangi Ciawigebang No.190
+-6.97323	108.52298	-18	Gas station	Pom Bensin (SPBU) Ancaran	Ancaran
+-6.97324	108.50162	4	Hotel	Kosan Patra	Kosan Patra, Jalan Nanjung Mulya, RT.20/RW.2, Cijoho, , Kab
+-6.97331	108.50082	26	Other places	Farm Moina Cijoho	Jl. Nanjung Mulya, RT.20/RW.02
+-6.97332	108.53194	25	Government office	Balai Desa Kertawangunan	Desa Kertawangunan Kec. Sindang Agung
+-6.97333	108.58768	3	Hospital	RS Mitra Husada Ciawigebang	Jalan Siliwangi 151
+-6.97343	108.52442	49	Other places	Bawaslu Kuningan	Jalan RE Martadinata 526
+-6.97345	108.57755	16	Shop	Toko Bunga Leatherleaf	Jl. Raya Ciawigebang
+-6.97355	108.52877	8	Beauty and barber	M Beauty House	Jl. Blok babakan pengkolan Jl. Kertawangunan
+-6.97357	108.51569	35	Cafe	Teras Kosan	Kuningan
+-6.97357	108.52699	14	Restaurant	Bakso Dengkil Sapi Kertawangunan	Desa Kertawangunan blok babakan RT 01/Rw 03
+-6.97359	108.52507	16	Government office	Dinas Tenaga Kerja dan Transmigrasi	Jl. RE. Martadinata KM 6, Kertawangunan
+-6.97359	108.58897	33	Other places	Jeniper	Jalan Raya Ciawigebang
+-6.97361	108.58571	28	Mosque	Masjid Al-Hidayah	Jl. Gunung Celeng
+-6.97365	108.52695	5	Beauty and barber	Parfum Aeri	Jalan RE Martadinata 19
+-6.97365	108.52878	32	Clinic	Ahli Gigi Tiruan	Jl. Kertawangunan
+-6.97367	108.52664	3	Pharmacy	Apotek Agung Medika	Jl. RE. Martadinata No.530
+-6.97374	108.53380	26	Mosque	Masjid At Taqwa	Kertayasa, Kampung Manis
+-6.97375	108.52612	42	Hospital	KMC Hospital	Jl. RE. Martadinata No.1
+-6.97377	108.52718	7	Restaurant	Rumah Makan Ibu Sahyo	Jl. RE. Martadinata
+-6.97381	108.52623	21	Car and motorbike	Amarta Motor Kuningan	Jl. RE. Martadinata No.1
+-6.97382	108.52366	6	Government office	Dinas Pupr Kuningan Jawa Barat	Jalan RE Martadinata 526
+-6.97382	108.52367	6	Government office	Dinas Pupr Kuningan Jawa Barat	Jalan RE. Martadinata No. 530 Kuningan Jawa Barat
+-6.97382	108.52611	1	Hospital	Rumah Sakit Kuningan Medical Center	Jl. RE. Martadinata No.1
+-6.97386	108.50048	5	School	Program Studi Akuntansi	Jl. Cut Nyak Dhien No.36a
+-6.97386	108.52576	6	Park	Open Space Kertawangunan	Jl Sindangagung
+-6.97386	108.57740	37	School	PAUD Baetul Muttaqien	Kuningan
+-6.97386	108.58963	6	Restaurant	Warung Nasi Kasreng	Jl. Raya Siliwangi No.89
+-6.97388	108.52631	0	Car and motorbike	Amarta MOTOR Digital	Jalan RE Martadinata 19
+-6.97389	108.52658	45	Other places	DPC PKB Kabupaten Kuningan	Jl. RE. Martadinata No.03
+-6.97390	108.52840	20	Shop	Toko Mebel Cimindi Kuningan	Jalan RE Martadinata 51
+-6.97390	108.52840	37	Car and motorbike	Saphira Amarta Motor	Jalan RE Martadinata 19
+-6.97391	108.57909	6	Restaurant	Seblak Prasmanan Eatkuy	Gg. Parenca
+-6.97395	108.52719	16	Bank	Bank BRI	Jl. RE. Martadinata No.22, RT.01/RW.001
+-6.97396	108.58961	26	Beauty and barber	Jsalma Beauty Bar	Jl. Raya Siliwangi No.123
+-6.97398	108.57739	11	Restaurant	Kedai You n Me	Jl. Raya Kapandayan
+-6.97399	108.58916	6	School	SMA Negeri 1 Ciawigebang	Jl. Raya Siliwangi No.106
+-6.97400	108.52840	2	Restaurant	RM. Sate Beber Jaya	Jl. RE. Martadinata No.22
+-6.97401	108.52781	46	Other places	Sam Law Office and Partners	Jl. RE Martadinata, Blok Babakan, Rt.001, Jl. Dalam Desa No
+-6.97401	108.58920	36	Other places	SMAN 1 Ciawigebang	Ciawigebang
+-6.97402	108.52853	5	Restaurant	Ayam Goreng Jamyu Jaya	Jalan Pancasila
+-6.97403	108.52762	5	Pharmacy	Apotek Annisa	Jl. RE. Martadinata No.15
+-6.97404	108.52802	46	Minimarket	Rn Buah Segar kertawangunan	Kuningan
+-6.97408	108.50032	19	School	Fakultas Ekonomi	Jl. Cut Nyak Dhien A No.36
+-6.97409	108.52469	17	Government office	Blk Kab.kuningan	Kuningan
+-6.97411	108.52848	27	Restaurant	WA: 0858 0455 0099, Jual Bawang Goreng Pedas	Jalan Cipetir 10
+-6.97412	108.55547	72	Other places	Denz Computer	Jl. Kroya-Sidaraja
+-6.97414	108.58954	56	Other places	Kota Ciawigebang	Jalan Siliwangi Ciawigebang
+-6.97414	108.58975	8	Restaurant	Seafood and Pecel Lele Lembur Kuring	Jl. Raya Siliwangi No.106
+-6.97420	108.59012	6	Restaurant	Bakso Idola Ciawi	Jalan Raya Ciawigebang
+-6.97423	108.52912	14	Shop	Pusat Gadai Indonesia - Sindangagung	Jl. Kuningan Ciawigebang, RT/RW 001/003, Desa Kertawangunan
+-6.97428	108.58993	7	Cafe	Cilok Goang Kang Mus	Jl. Raya Siliwangi
+-6.97429	108.52375	14	Government office	Dinas Perumahan, Permukiman dan Pertanahan Kabupaten Kuningan	Jalan RE. Martadinata 528
+-6.97429	108.55898	9	Shop	Andi Jaya Konveksi	Jalan Sidaraja - Ciomas 7
+-6.97431	108.53067	8	Restaurant	Baso and Mie Ayam Kajojo	Jl. Pancasila
+-6.97431	108.59070	24	Restaurant	Kedai	Jl. Raya Siliwangi
+-6.97432	108.52924	35	Other places	Rumah Villa Kuningan	JL. Sindang Agung No.35
+-6.97435	108.50071	8	School	fkomunikuofficial	Jalan Cut Nyak Dien 36A
+-6.97436	108.57727	32	Restaurant	Warung Sate Pudunan	Kuningan
+-6.97438	108.57726	59	Car and motorbike	Akasia Motor	Jl. Raya Ciawigebang
+-6.97444	108.50221	7	Restaurant	Dapur Unique	Jl. Cut Nyak Dhien No.32
+-6.97445	108.50185	37	Restaurant	NASI JAMBLANG dua saudara SI ABAH	Jl. Cut Nyak Dhien No.33
+-6.97446	108.59051	30	Other places	MAN 2 Kuningan	Ciawigebang
+-6.97446	108.59051	42	Other places	MAN Ciawigebang	Jl. Raya Siliwangi No.108
+-6.97452	108.53036	14	Car and motorbike	Siti Naziah Amarta Motor Honda	Jalan RE Martadinata 19
+-6.97452	108.53036	17	Car and motorbike	Novia Honda Amarta Motor	Jalan RE Martadinata 19
+-6.97452	108.53036	17	Shop	Saung gypsum vandava	Jalan RE Martadinata 19
+-6.97453	108.53139	1	Car and motorbike	Ramarayo Motor Kuningan	Jalan Pancasila 23
+-6.97453	108.53139	5	Car and motorbike	Mora Yamaha Kuningan Jabar	Jalan Pancasila 23
+-6.97453	108.57726	26	Beauty and barber	Juragan Cukur HQ	Samping yamaha akasia motor, jalan raya ciawigebang - kapand
+-6.97454	108.55926	17	Health	Rumah Khitan Abifasha	Jl. Ciomas BLOK WAGE, RT.04/RW.04
+-6.97459	108.50061	21	School	Student Center	Universitas
+-6.97460	108.50113	14	School	Fakultas Keguruan dan Ilmu Pendidikan	Jl. Cut Nyak Dhien A No.36
+-6.97467	108.53152	47	Car and motorbike	Fajar Oil dan Steam	Desa Kertaungaran
+-6.97474	108.50221	41	Restaurant	Crispy Milk	Jl. Cut Nyak Dhien No.74
+-6.97477	108.52596	13	Hospital	Rs Medical	Jl.ancaran-kubangsari
+-6.97479	108.50076	34	Other places	Fakultas Ekonomi UNIKU	Kuningan
+-6.97482	108.50074	48	Other places	Ilmu Komputer Uniku	Kampus I Uniku
+-6.97484	108.53159	39	Car and motorbike	Fajar car wash	Jl.kertawangunan
+-6.97484	108.59151	41	Travel	Sate Taichan Bang Doel Ciawigebang	Jalan Siliwangi 125
+-6.97487	108.51527	5	Restaurant	Flamboyan Restaurant	Jl. Eyang Hasan Maulani No.1
+-6.97489	108.53217	59	Beauty and barber	Adit Salon	Jl. RE. Martadinata No.22
+-6.97493	108.53541	29	Other places	Kertamulya Residence	Jl. Kertayasa, Blok Congkleng, Desa Kertayasa, Kecamatan Sin
+-6.97493	108.53541	45	Other places	SMP N 2 SindangAgung	ds.kertayasa kec.sindangagung
+-6.97493	108.53541	48	Other places	Intifa Invitation	Jalan RE Martadinata 19
+-6.97502	108.50219	57	Other places	Laundry Sepatu Kuningan	Jl. Cut Nyak Dhien No.3
+-6.97502	108.59221	36	Other places	Toko Besi Bj Steel Ciawigebang Kuningan Jln Siliwangi No 33	Jalan Siliwangi 35
+-6.97504	108.50087	20	School	Kampus Uniku 1	Jl. Cut Nyak Dhien No.36A
+-6.97507	108.53353	8	Shop	Toserba Yogya	Jalan Laks L RE Martadinata 93
+-6.97514	108.50210	28	Other places	Adin Laundry Kuningan	Jl. Cut Nyak Dhien No.96
+-6.97517	108.50202	37	Cafe	Kedai Umah Daun	Jl. Cut Nyak Dhien
+-6.97522	108.53347	45	Other places	Terminal Tipe A Kertawangunan	Kuningan
+-6.97524	108.56232	37	Restaurant	Maharani Frozen Food	Kuningan
+-6.97526	108.53379	9	Shop	Toko Mainan & Aksesoris Yolanda Toys	Kompleks Pertokoan Cimindi, Jl. RE. Martadinata Pasar No. 7
+-6.97531	108.53356	60	Other places	Diana Motor	Jl. R E martadinata dusun manis, RT.3/RW.1
+-6.97531	108.59758	71	Other places	Shandro	Unnamed Road
+-6.97534	108.53404	46	Shop	Tamara Butik and Galeri	Kuningan
+-6.97534	108.58941	26	Other places	Perum Alam Asri	Jl. Gn. Bromo No.71
+-6.97535	108.50234	33	Hotel	Pondok Bunga	Jl. Cut Nyak Dhien No.4
+-6.97539	108.57690	52	Car and motorbike	Berkah Ac Mobil	Kuningan
+-6.97540	108.50194	23	Hotel	Kostan Vilage Navy Ganesha	Kuningan
+-6.97540	108.53354	18	Cafe	Cimindi Sindang Agung Kuningan	Kuningan
+-6.97542	108.56227	28	Travel	Saptanobi 17	Kecamatan Ciawigebang
+-6.97550	108.50203	40	Restaurant	Kedai Devo	area vilaage navy ganesa, Jl. Cut Nyak Dhien No.4
+-6.97557	108.57585	42	Other places	SMK Penerbangan Taufiq Mubarok	Kuningan
+-6.97558	108.50205	7	Restaurant	Bacitul Alfarizki	villa navy ganesha, Jl. Cut Nyak Dhien ruko no 7
+-6.97562	108.59531	24	Government office	Makam Rama Aliudin	Jalan Siliwangi
+-6.97565	108.50206	6	Shop	Senju Computer	Depan Kampus 1 UNIKU, Jl. Cut Nyak Dhien, RT.20/RW.02
+-6.97566	108.53481	41	Shop	Tape Ketan Super	Jl. RE. Martadinata Cimindi
+-6.97567	108.53304	13	Government office	Kantor Kecamatan Sindang Agung Kuningan Jabar	Jl Pancasila
+-6.97568	108.50200	9	Shop	EZ Cell Accessories	Jl. Cut Nyak Dhien No.17
+-6.97568	108.50204	7	Restaurant	Bakso Ceker Ayam	depan uniku, Jl. Cut Nyak Dhien
+-6.97573	108.57676	6	School	SDN Kapandayan I	Jl Raya Ciawigebang
+-6.97573	108.59274	43	Other places	Perumahan cikondang regency	Jl. Gunung Sampan, Ciawigebang, Kabupaten Kuningan, Jawa Bar
+-6.97578	108.50191	20	Hotel	Kostan Vilage Navy Ganesha	Kuningan
+-6.97579	108.51607	68	Other places	Aster Residence Sindangsari	Sindangsari
+-6.97579	108.58888	2	School	Ponpes NURUL IMAN Ciawigebang	Jl. Gunung Celeng, Ciawigebang, Kuningan, Jawa Barat
+-6.97581	108.53566	5	Car and motorbike	Mora Yamaha Kuningan Jabar	Jalan Pancasila 23
+-6.97584	108.56243	42	School	SD Negeri Ciomas I	Kuningan
+-6.97588	108.50201	14	Restaurant	Agra Resto	Kuningan
+-6.97588	108.59263	-16	Gas station	SPBU Kadurama Ciawigebang	Jalan Raya Kadurama
+-6.97592	108.55927	46	Shop	Rofita Collection	Manis, RT.001/RW.001
+-6.97599	108.59379	30	Minimarket	Yomart Ciawi Gebang	Kuningan
+-6.97600	108.50092	5	School	Universitas Kuningan	Jalan Cut Nyak Dien 36
+-6.97621	108.53490	28	Cafe	Pabrik Sofa JABAR	Jl. RE Martadinata Sindangagung Kuningan
+-6.97646	108.53718	55	Other places	Praktek Dokter Dedy Kurnia PS	Jl. Pancasila No.30
+-6.97649	108.58176	25	School	SMP Nurul Huda Ciputat	Kuningan
+-6.97662	108.59480	53	Other places	Cikondang Regency Kuningan	Cikondang Ciawigebang
+-6.97668	108.53104	24	Hotel	Perumahan Griya Kuningan Permai	Perumahan, Jl. Griya Kuningan Permai Jl. Andromeda B14 No.06
+-6.97671	108.53848	4	Shop	Ogi Cell and Grosir Pigura	Jl. Purwasari-Sindangagung
+-6.97682	108.51436	30	Other places	MTs Negeri 2 Kuningan	Jl. Eyang Hasan Maulani
+-6.97686	108.53912	33	Restaurant	Seafood 99 Lamongan	Jl. Pacasila
+-6.97688	108.56447	52	Other places	Termuda toko alat mobil	Pertokoan Graha Mutiara Blok F.04-05 Jl.Raya sidaraja oleced
+-6.97691	108.56442	10	School	SMP Negeri 4 Ciawigebang	2HF7+6P9, Ciomas, Kec. Ciawigebang, Kabupaten Kuningan, Jawa
+-6.97706	108.58205	11	Government office	Balai Desa Ciputat	Desa Ciputat
+-6.97708	108.53983	27	School	sitalmadani_kng	Jl. Sindangagung - Purwasari Dusun Puhun Desa Sindangagung K
+-6.97708	108.53984	2	Shop	Cimindi Meubel	Jl. Raya Cimindi, Sindang Agung, Kuningan, Jabar
+-6.97721	108.50188	0	Hospital	RS Permata Kuningan	Jl. Cut Nyak Dhien
+-6.97728	108.51819	25	School	Ponpes al Baasith	Kuningan
+-6.97730	108.54023	31	Other places	Saung Gypsum Vandava	Jl. RE. Martadinata No.16
+-6.97753	108.50777	29	Other places	Pondok Pesantren Nurul Huda Windusengkahan	windusengkahan
+-6.97759	108.56623	49	Other places	PT. Utama Korindah	Jl. Kroya-Sidaraja
+-6.97771	108.50144	15	Mosque	Masjid Dian Arrokhmat	Kuningan
+-6.97781	108.59875	47	Shop	ABP Stone Crusher	Kuningan
+-6.97790	108.50137	-6	Alfamart	Alfamart	Jl. Cut Nyak Dhien No.Kel
+-6.97790	108.53930	17	Hotel	Mekarmukti,sindang agung, kuningan	Kuningan
+-6.97804	108.51437	72	Other places	Temani Adventure Outdoor Store	Jl. Eyang Hasan Maulani
+-6.97807	108.58166	49	Other places	Rumah Subsidi Kartika Lestari	Jalan Raya Ciputat 2
+-6.97816	108.50113	35	Other places	Sekretariat HMI Cabang Kuningan	Jl. Cut Nyak Dhien
+-6.97816	108.54169	17	Government office	Kantor Kecamatan Sindangagung	Kuningan
+-6.97861	108.53667	19	Shop	Keyza Shop Kuningan	Dusun Pahing Rt. 02 Rw. 02 No. 23
+-6.97869	108.51517	17	School	MTsN Sindang Sari	Kuningan
+-6.97876	108.51787	56	Other places	And Betta	Jalan Daeng Sutigna 3
+-6.97886	108.57539	17	Mosque	Masjid Babussalam	Unnamed Road
+-6.97886	108.57547	42	Restaurant	tutut	desa kapandayan CIAWIGEBANG
+-6.97890	108.50087	28	Travel	PT Alzamzami Mekah Wisata	Jl. Ciporang-Windu H. No.5
+-6.97898	108.50064	3	Restaurant	Bakso Arto Moro	Jl. Cut Nyak Dhien No.28
+-6.97922	108.57539	5	School	SMK Taufiq Mubarok	SMK Penerbangan Taufiq Mubarok
+-6.97931	108.51331	1	Shop	MJ Cell	Jln. Rancah-Cisaga Samping Kantor POS Rancah
+-6.97933	108.59196	41	Shop	Caramel Hijab	Perum cikondang 2 BLOK A24
+-6.97958	108.52850	22	Hotel	Griya nuansa lestari Blok N no.7	Jl.rajawali perumahan Griya nuansa lestari No.rt023 Blok N n
+-6.97963	108.50036	38	Other places	Pondok Pesantren Syamsul Huda	Windusengkahan
+-6.97965	108.50148	43	Other places	Puskesmas Windusengkahan	Windusengkahan Kuningan
+-6.97966	108.55474	37	Other places	Ci Porang	Kuningan
+-6.97974	108.59218	36	Other places	Cikondang Regency 2	Jl. Gunung Sampan
+-6.97978	108.51994	22	Sport	Pemancingan Lauk Setan	Jl. Jagabaya
+-6.97990	108.52018	5	Restaurant	Kedai Kejo One	Jl. Daeng Sutigna
+-6.97993	108.58169	35	Shop	Sehati Toko	Jl. Raya Ciputat, RT.002/RW.03
+-6.98002	108.54578	34	Other places	Panda Motor	Jln raya raya oleced luragung sebrang mesjid al hikmah mangg
+-6.98008	108.52812	28	Hotel	Perum GNL Blok H2	Kuningan
+-6.98026	108.54635	32	Car and motorbike	Mora Yamaha Kuningan	Jl Pancasila No.38
+-6.98030	108.57096	4	School	SMK Model Patriot IV	Kuningan
+-6.98034	108.54631	21	Car and motorbike	Dealer Motor Yamaha Kuningan	Jln raya cimindi No.38
+-6.98034	108.58067	9	Restaurant	Albar Durian 78	Jl. Raya Ciputat
+-6.98035	108.54735	25	Mosque	Mushola At Taqwa	Jl. RE. Martadinata No.16
+-6.98038	108.58060	42	Other places	Pesona Regency Ciawigebang	Jl. Raya Ciputat - Geresik Desa Lebaksiuh kec. Ciawigebang
+-6.98079	108.54903	51	Other places	Gedung Hamida Kuningan	Jl. RE. Martadinata
+-6.98086	108.57146	26	Other places	Manba'ulhuda kuningan	Jl.Ciomas, Sidaraja, Ciawigebang, Kabupaten Kuningan, Jawa B
+-6.98099	108.53896	26	Shop	Cepz Farm	Jalan Babayak 2
+-6.98106	108.52604	33	Hotel	Imah Kayu Beubeura	Jl. K.Abdul Fatah
+-6.98107	108.50545	43	Car and motorbike	Frameless License Plate	Jl. Abah Madkur No.62 Rt.21/06
+-6.98141	108.50422	37	Hotel	Saung Al Honje	Jl. Abah Madkur No.77
+-6.98170	108.54134	31	Mosque	Masjid Jami Baiturrahman	kmp peundeuy
+-6.98175	108.50349	15	Mosque	Masjid Almashud	Kuningan
+-6.98208	108.56959	39	Beauty and barber	Amor Perfume Ciawigebang	Jalan Raya Siliwangi - Ciawigebang
+-6.98215	108.54659	34	School	SD Negeri Balong	Kuningan
+-6.98221	108.53557	27	School	SD Negeri Sindangagung	Kuningan
+-6.98235	108.57011	0	Cafe	Mokopi.Cafe, Ciawigebang	Jl. Raya Siliwangi
+-6.98235	108.57011	16	Shop	Toserba Fajar Ciawigebang	Jalan Raya Siliwangi 1
+-6.98314	108.57173	3	Mosque	Masjid Jami Al-Falah	Jalan Raya Siliwangi
+-6.98317	108.54202	39	Other places	Cepz Farm	Dusun Puhun Peundeuy, Sindangagung
+-6.98335	108.54147	28	Mosque	Mushola Baitul Muttaqin	kmp peundeuy
+-6.98349	108.57194	3	Government office	Kantor Kepala Desa Sidaraja	Jalan Raya
+-6.98409	108.50204	68	Other places	Guna Mekar. CV	Jalan Kebudayaan 21, Winduhaji
+-6.98427	108.54546	21	Cafe	Wedang Rempah BERKAH	Blok Wage No.001, RT.2
+-6.98448	108.53522	39	Other places	Rumah Sehat Cahaya Hati 165	Jl. Purwasari-Sindangagung
+-6.98473	108.59199	34	Other places	TRAVEL KUNINGAN - YOGYAKARTA	Lebaksiuh, Ciawigebang
+-6.98486	108.55711	5	Mosque	Masjid Assalam Pagundan	Jl. Pagundan
+-6.98525	108.55814	33	Car and motorbike	Ray Car Wash	Jl. Nanggeleng - Cirahayu No.184
+-6.98528	108.50187	34	Other places	Makam Waliyullah Syekh Muhibbat Al-Maghrobi	jl. cut nyak dien winduhaji kuningan jawa barat
+-6.98528	108.50187	40	Other places	Qotes Story	jl. cut nyak dien winduhaji kuningan jawa barat
+-6.98540	108.56209	42	Other places	Pasir Munjul (kulle i Indonesien, lat -6,98, long 108,56)	Kuningan
+-6.98572	108.56140	46	Other places	Griya cendana kuningan	griya cendana Blok C1 no 16
+-6.98574	108.57104	71	Other places	XL Home Kuningan	Dusun Manis Rt 01, Rw 01 Desa Sidaraja, Kecamatan Ciawigeban
+-6.98600	108.50249	37	Other places	Ci Kole (periodiskt vattendrag i Indonesien, lat -6,99, long 108,50)	Kuningan
+-6.98605	108.57091	38	School	Hidayatul Istiqomah	dusun manis rt 01 rw 01 desa sidaraja
+-6.98642	108.57688	28	School	SD Negri Pajawanlor	Kuningan
+-6.98660	108.55678	68	Other places	Ridwan Property Kuningan	Pagundan
+-6.98696	108.53931	27	School	sitalmadani_kng	Jl. Sindangagung - Purwasari Dusun Puhun Desa Sindangagung K
+-6.98697	108.53931	54	Other places	Sikayu WoodRustic & Metalworks	kuningan jawa barat
+-6.98719	108.56303	41	Other places	Perumahan Griya Cendana Kuningan	griya cendana Blok C1 no 16
+-6.98740	108.55999	9	Restaurant	Bakso Solo Donald	Komplek Mahkota Toserba
+-6.98748	108.55988	53	Car and motorbike	Specialis Urut Kabel Body Mobil	Jl. Pagundan
+-6.98787	108.56192	33	Other places	Perumahan Griya Cendana Kuningan	Jl.RE Martadinata,Pagundan,Kuningan
+-6.98821	108.58942	7	Mosque	Masjid Desa Lebaksiuh	Kuningan
+-6.98824	108.58707	38	School	SD Negeri 2 Lebaksiuh	Kuningan
+-6.98849	108.56984	38	Shop	Arfanuma Furniture	Kuningan
+-6.98852	108.56056	73	Other places	Ardy Property	Desa Pagundan Kecamatan Lebakwangi Kabupaten Kuningan
+-6.98861	108.53893	11	Government office	Sindangagung	Sindang Agung
+-6.98872	108.53818	38	Other places	Ci Bangka	Kuningan
+-6.98877	108.55415	29	School	SD Negeri 2 Pagundan	Lebakwangi
+-6.98899	108.54295	35	Mosque	Markaz Tabligh Kuningan	Kuningan
+-6.98913	108.56887	37	Other places	Gemilang Property	Pagundan, Kecamatan Lebakwangi, Kabupaten Kuningan, Jawa Bar
+-6.98921	108.56960	34	Restaurant	RM. Wa Apung	Jl. Raya Sidaraja Komplek Graha Mutiara Blok F 03
+-6.98932	108.56947	18	Car and motorbike	Kanya motor	Kuningan
+-6.98934	108.56952	41	Other places	Andra Daya Motor	Jalan Siliwangi 6
+-6.98951	108.57037	19	Hospital	Gerai Sehat Azza Kuningan	Jl. Raya Sidaraja Ruko Perum Graha Mutiara, Sidaraja – Ciawi
+-6.98968	108.50239	26	Other places	Majelis Al-Wasilah	Jl. PDAM. Winduhaji Link. Karanganyar
+-6.98981	108.50408	16	Government office	Komplek Bbi Jatinunggal	Desa Karangtawang,Kuningan
+-6.98986	108.51129	30	Other places	Yayasan Al-Amin Karangtawang	Kuningan
+-6.99005	108.57059	28	Hotel	Perumahan Graha Mutiara	Jl. Raya Ciawigebang No.2
+-6.99008	108.56915	29	Cafe	Sidaraja Coffee	Kuningan
+-6.99039	108.56892	6	Shop	B Fashion	Jl. Raya Ciawigebang No.1/8
+-6.99054	108.56894	3	Shop	TB. Fajar Sidaraja	Jl. Raya Ciawigebang
+-6.99060	108.51138	36	Other places	Pondok Pesantren Al Abshori	Jalan Eyang Hasan Maolani RT.07 RW.01 Dusun Pasawahan
+-6.99061	108.53751	35	Restaurant	Kedai 78	Kuningan
+-6.99096	108.51148	43	Other places	RNE Jasa Percetakan Undangan	Jl. Eyang Hasan maolani blok ponpes AL-ABSHORI RT.07/01 Dusu
+-6.99099	108.51141	26	Other places	RNE Percetakan	Jl. Eyang Hasan Maolani Blok Pontren Al-Abshori RT.07/01 Dus
+-6.99137	108.54217	69	Other places	Ronggolawe Mancagar	Dusun Puhun Desa.Mancagar Kec.Garawangi
+-6.99141	108.56621	33	Restaurant	Pasar Ikan Oleced	Kuningan
+-6.99141	108.56621	58	Other places	Pasar Ikan Oleced	Kuningan
+-6.99151	108.56602	24	School	Rumah Belajar Manggari	Jalan Pancasila 6
+-6.99162	108.50928	10	Cafe	Kedai Rahmah	Jl. Windu
+-6.99165	108.50748	4	School	MTs Yaspika Karangtawang	Jl. Karangtawang
+-6.99166	108.50891	36	School	SD Negeri 1 Karangtawang	Jl. Raya Garawangi No.114
+-6.99172	108.50835	10	School	TK Yaspika Karangtawang	Desa Karangtawang
+-6.99180	108.51301	35	Other places	Madrasah Salafiyah Syafi'iyah Al Idrus	Jln. Eyang Hasan Maolani
+-6.99183	108.56577	-19	Gas station	Spbu Manggari Oleced	Oleced - Manggari
+-6.99185	108.50789	19	Shop	Adi Cell	Jl. Windu
+-6.99187	108.50889	25	Shop	Syabiz Tech	Kulon Masjid Karangtawang
+-6.99187	108.51109	15	School	SMK Darul Ulum	Jl. Eyang Hasan Maulani No.15
+-6.99192	108.50729	8	Restaurant	Dapur Omah Kuningan	Jl. Raya Garawangi
+-6.99193	108.50450	54	Other places	Dusun Jatinunggal ,Desa Karangtawang	Dusun Jatinunggal
+-6.99208	108.56744	34	Other places	Perumahan Griya Cendana Kuningan	Jl.RE Martadinata,Pagundan,Kuningan
+-6.99222	108.56680	31	Other places	Kusen Cor Oleced Kuningan	Kuningan
+-6.99224	108.56641	21	Hospital	Puskesmas Manggari	Kuningan
+-6.99227	108.50632	49	Other places	kitchenset threequeen	jln. raya windu no 746. jatinunggal Karangtawang kab. kec Ku
+-6.99228	108.50859	18	Government office	Desa Karangtawang	Kuningan
+-6.99231	108.50626	70	Other places	ICHDSGN Creative Studio	Jl. Karangtawang
+-6.99237	108.50993	27	Minimarket	Toko Cicih	Jl. Karangtawang No.Rt.08/01
+-6.99238	108.51030	31	Travel	KJ Travel and Tour	Jl. Raya Garawangi No.209
+-6.99242	108.50592	36	Other places	Apotik Rafa & Praktek Dokter	Jalan Karangtawang 160
+-6.99247	108.50964	53	Other places	Posluhdes Karangtawang	Balai, Jl. Windu No.1
+-6.99249	108.50850	60	Beauty and barber	Nia Salon	Kuningan
+-6.99251	108.50671	33	Hotel	Karangtawang	Unnamed Road Dusun Babakan Cirama No.0418, RT.11/RW.02
+-6.99260	108.56853	14	Mosque	Masjid Al-Hikmah	Manggari
+-6.99261	108.51134	14	School	Sdit al-Fattah Lengkong	Kuningan
+-6.99275	108.51124	1	Restaurant	Toko Citra Mandiri	Jalan Raya
+-6.99295	108.56894	25	Government office	Balai Desa Manggari	Kuningan
+-6.99297	108.59696	32	Mosque	Mushola As-Salam	Kuningan
+-6.99318	108.56779	33	Other places	Kabsun Aqiqah Kuningan	Kuningan
+-6.99324	108.51122	27	Health	Kangen Water Kuningan	Kangen Water Kuningan\nJl. Raya Garawangi, Lengkong, Garawan
+-6.99338	108.51275	33	Beauty and barber	Anita Salon Lengkong	Jl. Lengkong 1
+-6.99407	108.54904	2	Government office	Desa Sukamulya Kecamatan Garawangi Kabupaten Kuningan	Jalan Cibadak Desa Sukamulya Nomor 015 Kecamatan Garawangi K
+-6.99409	108.53873	4	School	Smk Hidayatul Islam Garawangi	JLN.MANCAGAR-CITIUSARI RT.19 RW.04 KAMP.PUHUN
+-6.99424	108.51811	69	Other places	Galih Estetika PT	Jalan Pagundan Raya 207
+-6.99430	108.54006	12	Mosque	Masjid Jami At Taqwa	Kuningan
+-6.99445	108.54073	34	Cafe	Warkop NES78	Kuningan
+-6.99468	108.56732	28	School	MI Plus an-Nur	Jalan Buahgama
+-6.99477	108.50756	62	Other places	Mat Elektro	RT. 16, RW 02. Dusun Babakan, Desa
+-6.99515	108.50580	22	Government office	Yayasan Khairan	Jalan Babakan 1
+-6.99516	108.56544	65	Other places	Alwi's bunny Rabbitry	Jl. Buahgama
+-6.99528	108.57199	25	Restaurant	Bakso Tresno	Kuningan
+-6.99531	108.51797	34	Other places	Al-Qur'an Village	Jln.Raya Lengkong Depan Pasar No. 09 Desa Lengkong Kecamatan
+-6.99531	108.51797	41	School	Guru Oemar Bakri	Kuningan
+-6.99571	108.57314	40	Other places	Perpustakaan Desa Pasayangan	Jl. Pasayangan
+-6.99572	108.57320	18	Government office	Dkm Al Hidayah Pasayangan	Desa Pasayangan kecamatan lebakwangi kabupaten kuningan
+-6.99588	108.52058	13	School	SDIT Al Fattah Kuningan	Jl Lengkong Ds Lengkong Jec. Garawangi Kuningan
+-6.99589	108.57301	71	Other places	Leakfroop	Jl.Kigedeng Luragung Perum Sindang Asri
+-6.99594	108.52200	5	Hospital	Klinik Gafari	Jalan Lengkong
+-6.99646	108.56634	47	Other places	Desa manggari	Kuningan
+-6.99649	108.54938	27	Restaurant	Putra Panglayungan	Desa Sukamulya kecamatan Garawangi Kabupaten Kuningan
+-6.99649	108.54938	42	Shop	Jual Barang Berkah	Desa Sukamulya Kecamatan Garawangi Kabupaten Kuningan
+-6.99654	108.54765	35	Cafe	Keday Baraya	Jl. Cibadak
+-6.99656	108.54742	42	Other places	Desain Arsitektur Kuningan	Jl. Cibadak No.59
+-6.99656	108.54748	69	Other places	Arkana Land	Jl. Cibadak
+-6.99657	108.54764	22	Government office	Bale Desa Garawangi	Kuningan
+-6.99660	108.57304	34	Other places	Perpustakaan Jendela Dunia	Jalan Ki Gedeng Luragung 147
+-6.99661	108.53586	14	Hotel	Purwasari-Kuningan	Kuningan
+-6.99674	108.52536	47	Other places	Terminal Lengkong	Kuningan
+-6.99685	108.57121	32	School	SMP Negeri 2	Jalan Pasayangan
+-6.99687	108.54794	26	Mosque	Masjid Desa Sukamulya	Kuningan
+-6.99690	108.54077	9	School	SDN Garawangi	Jl. Veteran No.594
+-6.99691	108.54729	43	Other places	Desain Arsitektur Ciayumajakuning	Jl. Cibadak No. 59 Desa Sukamulya Kec Garawangi Kuningan
+-6.99696	108.54133	6	School	MTs Negeri 11 Kuningan	Jl. Veteran No.594
+-6.99714	108.54217	17	Cafe	Blok Karangken Garawangi Kuningan Jawa Barat	Kuningan
+-6.99732	108.58401	23	Cafe	Sindang	Kuningan
+-6.99736	108.53230	1	School	Darul Huda Islamic Boarding School	Jl. Raya Garawangi No.1
+-6.99736	108.53230	24	School	Pondok Pesantren Darul Huda	Jl. Raya Garawangi No.1
+-6.99740	108.54967	8	School	SD Negeri Sukamulya	Jl. Cibadak
+-6.99745	108.57491	43	Other places	SMPN 2 Lebakwangi	Desa Pasayangan
+-6.99757	108.52976	38	Other places	Ponpes Al-Madani	Jl. Raya Garawangi
+-6.99757	108.53002	38	Other places	Pesantren Al-Madani Purwasari Garawangi Kuningan	Purwasari garawangi
+-6.99759	108.52828	36	Other places	Kios Cilame Tani	jln.Purwasari-Sindangagung
+-6.99786	108.53107	33	Other places	Pondok Pesantren Al Muqoddasah	Jl. Purwasari
+-6.99800	108.58928	33	Mosque	Masjid Jami Al Muawanah	Jl. Bendungan No.125
+-6.99805	108.53010	16	Government office	Desa Lengkong	Garawangi, Kuningan, Indonesia
+-6.99807	108.52959	51	Other places	pd ugin sugiantoPerdagangan eceran bahan konstruksi dari kayu furnitur	jalan lengkong garawangi kuningan jawa Barat
+-6.99813	108.52982	6	Shop	Black Distro Kuningan	JL.Raya Purwasari Desa Purwasari Kec. Garawangi
+-6.99818	108.53030	6	School	Pon-Pes Darul Huda Purwasari	Jalan Lengkong
+-6.99825	108.53024	43	Other places	SMPN 1 Garawangi	Jl. Anggrek Raya
+-6.99832	108.53764	45	School	Yayasan Peta Ancab Tasikmalaya	Jalan Lengkong
+-6.99844	108.53191	24	Mosque	Musholla Darul Huda	Kuningan
+-6.99846	108.54070	43	Other places	Kantor POS Garawangi	Jl. Balong No.6
+-6.99847	108.57316	6	Government office	Pemerintah Desa Pasayangan	Jl. Raya Ki Gedeng Luragung
+-6.99849	108.58472	72	Other places	Pondok Pesantren Tarbiyyatul Huda	kuningan jawabarat kec lebakwangi desa sindang sinor rt 09 r
+-6.99854	108.53187	31	Bank	bank bjb KCP Garawangi	Jl.Raya Garawangi Kuningan Rt 05/02 Kab.Kunin
+-6.99862	108.53820	16	Cafe	Blok Karangken Garawangi Kuningan Jawa Barat	Kuningan
+-6.99865	108.53250	14	Restaurant	Mie Jupe Mamah Rocker	Kuningan
+-6.99870	108.54065	34	Other places	Western Union	Jl Balong No 6 Garawangi
+-6.99876	108.53368	53	Other places	TK Hidayatul Islam	Kuningan
+-6.99886	108.53365	8	Shop	Kurnia Cell	Jl. Raya Garawangi
+-6.99889	108.53434	16	Clinic	Dokter Deki Saifullah Mmkes	Jalan Lengkong
+-6.99890	108.54085	34	Government office	Koramil 1513 Garawangi	Kuningan
+-6.99893	108.54701	53	Other places	Gor Purwasari	Alun-Alun Purwasari
+-6.99900	108.53462	17	Government office	Alun-alun Purwasari-kuningan	Purwasari
+-6.99902	108.56100	39	Minimarket	Wajit 4 Putri	8f8d890ea124da8
+-6.99907	108.56506	51	Other places	Graha Ahmad Bagdja	Kuningan
+-6.99910	108.53784	34	Restaurant	Toko sajong	Jl. Raya Garawangi No.7
+-6.99920	108.53043	24	School	SDN 3 Purwasari	Desa Purwasari
+-6.99920	108.54076	1	Restaurant	Pasar Garawangi	Jl. Raya Garawangi No.28, RT.05/RW.02
+-6.99920	108.54190	36	Cafe	Kedai Kopibor	Jalan Raya
+-6.99925	108.53752	14	Shop	Pusat Gadai Indonesia - Garawangi	Jl. Raya Garawangi Desa Garawangi
+-6.99926	108.54004	1	Shop	Merdeka Cell POK	Jl. Raya Garawangi
+-6.99927	108.53951	72	Other places	Jasa Lukis MakeArt	Jl. Raya Garawangi No.10, RT.01Rw/RW.03
+-6.99931	108.53993	45	Beauty and barber	Pangkas Rambut Family	Jl. Raya Garawangi No.10
+-6.99931	108.56697	26	Shop	HasanBerkah	jl.cikalong no.362 ds.pajawan kidul kec.lebakwangi kab.kunin
+-6.99934	108.53892	26	Government office	Kantor Kecamatan Garawangi	Kuningan
+-6.99934	108.53983	36	Restaurant	POK_Pasar Online Kuningan	garawangi
+-6.99934	108.53983	7	Restaurant	Baso MM Lestari	Jalan Raya Garawangi 43, Karamatwangi Kel., Garawangi, Kunin
+-6.99940	108.53809	27	Mosque	Masjid Nurul Huda	RT.01/RW.01
+-6.99951	108.56889	38	Shop	Parabola Kuningan	Kuningan
+-6.99955	108.57993	29	Other places	Perumahan Griya Sindang Asri	Lebakwangi, Kuningan, Indonesia
+-6.99955	108.57993	47	Car and motorbike	Baraya Variasi Digital Printing & Cutting	http://bit.ly/MapsBarayaVariasi
+-6.99955	108.57993	51	Mosque	Masjid Al-Hikmatut Thohiroh Desa Cipetir	RT 08 RW
+-6.99957	108.54461	49	Other places	Saung Sajong Lesehan	Jl. Sajong Desa Garawangi
+-6.99959	108.57989	66	Other places	Feni Mkt. Padantya	Jl. RE. Martadinata, Pagundan, Lebakwangi
+-6.99961	108.54216	16	School	SMA Negeri 1 Garawangi	Jl. Raya Garawangi No.34 45571
+-6.99964	108.55971	37	Government office	Balai Desa Pajawan Kidul	Kuningan
+-6.99972	108.54586	12	Hospital	Poned Garawangi	Jalan Raya Garawangi
+-6.99983	108.54559	24	Hospital	Puskesmas Garawangi	Garawangi, Kuningan, Jawa Bar. 45571
+-6.99997	108.54533	25	Restaurant	Kedai_Boosque	Jalan Raya Citiusari 1

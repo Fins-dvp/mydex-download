@@ -1,0 +1,569 @@
+-5.10003	105.29272	64	Other places	SAPIKOE_29	Jl. Pattimura
+-5.10045	105.29494	50	Other places	TMII Water Boom	Jl. Imam Bonjol No.114
+-5.10053	105.27393	4	School	BLK Metro	Jl. Dewi Sartika No.90
+-5.10054	105.25813	29	Church	GITJ Sola Gracia	Lampung Tengah
+-5.10067	105.29465	14	Park	Waterboom Tmii Metro 29	Metro
+-5.10068	105.29047	14	Restaurant	Kue dan Jajanan Pasar Bu Nendes	Jalan Pattimura Gg. Hidayah 11
+-5.10080	105.27893	23	Restaurant	Warung Soto Pecel Mbak Min 29	Jl. Kiwi No.16
+-5.10086	105.27402	27	School	Lpk Kawamata 29 Training Center	Jalan Dewi Sartika
+-5.10112	105.27875	63	Other places	BesTea Kuy	Jl. Dewi Sartika
+-5.10121	105.28345	57	Other places	PKBM Sakura	Metro
+-5.10169	105.28009	13	Restaurant	CSL Grosir & Ecer	Jl Dt Sutomo 28 Purwosari Metro Utara
+-5.10182	105.27081	31	School	Pkbm Mathlaun Nur	Jl. Merica gg pesantren
+-5.10194	105.27621	15	School	SMA Negeri 3 Metro	Jl. Naga Jl. Dewi Sartika No.29
+-5.10201	105.27617	3	School	Lpk fujiyama metro	Jalan Dewi Sartika 29
+-5.10201	105.29974	25	Shop	EDIFA mode	Metro
+-5.10202	105.28535	47	Other places	Risma Al-Furqon	Jalan Jawa 59
+-5.10203	105.27054	8	School	PKBM Mathlaun Nur	Jl. Merica gg pesantren
+-5.10219	105.29961	10	Government office	Kantor Kelurahan Hadimulyo Barat	Jl. Dr. Sutomo
+-5.10229	105.29970	65	Car and motorbike	Bumi Mentari Motor	Jl. Dr. Sutomo
+-5.10239	105.29934	23	Shop	Toko Menara Metro 28	Jalan Dr Sutomo 27
+-5.10252	105.29961	42	Cafe	Kedai Jaya Rasa 88	Jalan Dr Sutomo 30
+-5.10253	105.29696	68	Other places	Mentari Digital Printing 22 Metro	Jl. Imam Bonjol No.4
+-5.10255	105.29729	2	Restaurant	Mie Rebus 22	Jl. Imam Bonjol No.4
+-5.10255	105.29922	72	Other places	Uhud Tour & Travel	Jl. Dr. Sutomo No.15
+-5.10280	105.29430	40	Other places	Smks Gajah Tunggal Metro	JL. NATUNA
+-5.10280	105.29748	35	Restaurant	Mie Pangsit Sentot	Metro
+-5.10297	105.29892	72	Travel	Riva Tour Dan Travel	Jl. Dr. Sutomo No.7
+-5.10330	105.29786	10	School	SMP Muhammadiyah 3 Metro	Jl. Imam Bonjol No.102
+-5.10338	105.29829	40	Other places	Polsek Metro Pusat	Jl. Imam Bonjol No.114
+-5.10369	105.29754	21	Sport	Lapangan Hadimulyo Barat	Jl. Veteran
+-5.10381	105.29829	64	Other places	Chopper Petshop	Jl. Imam Bonjol No.4
+-5.10423	105.29764	13	Shop	Wulandari Handmade	Jl. Veteran No.06
+-5.10432	105.29754	53	Other places	MD Studio M. Yusuf	Jl. Veteran No.2 22
+-5.10444	105.29726	32	Restaurant	Mie Rebus Edi	Jl. Veteran No.4
+-5.10469	105.29900	2	Shop	Toko Sabana Fashion Imam Bonjol Metro	Jl. Raya Punggur
+-5.10483	105.29247	25	School	Paud Kenanga	Metro
+-5.10500	105.24580	54	Other places	Smas Purnama Trimurjo	JL. KYAI NUSIN
+-5.10510	105.29913	53	Sport	J&T Cargo	Jl. Imam Bonjol No.107
+-5.10517	105.29639	19	Restaurant	Mie Rusli 22	Jl. Veteran
+-5.10528	105.29954	45	Shop	Fatimah Multi M	Jl. Raya Punggur
+-5.10537	105.29578	30	Restaurant	Mie Rebus Mas Rama	Jl. Merak No.22
+-5.10551	105.29243	36	Shop	Annasya Parfum Laundry	Jl. Kali Mantan, RT.005/RW.001
+-5.10556	105.29594	17	Restaurant	Mie Ayam Kang Rusli	jl. veteran 22 metro
+-5.10557	105.29962	2	Shop	Ada Com	Jl. Imam Bonjol
+-5.10559	105.29446	5	Restaurant	Rumah Makan Omega 2 Manohara	Jl. Batam No.16
+-5.10574	105.29967	35	Other places	Rosalia Indah Metro	Metro
+-5.10574	105.29989	3	Car and motorbike	Cv.HARAPAN JAYA Dealer Yamaha	JL. IMAM BONJOL
+-5.10582	105.20437	14	Hotel	Ponpes Walisongo Sukajadi	Jl. Walisongo Kp. Sukajadi Jwc Bumiratu Nuban Kab. Lampung T
+-5.10589	105.29305	68	Car and motorbike	Bengkel motor sugeng 22	Jl. Bangka No.26
+-5.10597	105.20448	48	Other places	Mas Wali Songo	Jl. Wali Songo, Des: Sukajadi, Kec: Bumiratu Nuban, Kab: Lam
+-5.10621	105.29461	11	Mosque	Masjid Al-Awwal	Jl. Veteran
+-5.10637	105.29070	5	Shop	Toko Ungu Iqbal	Jl. Jawa
+-5.10640	105.29436	41	Other places	mburi pawon bodypaint	Jalan Veteran 7
+-5.10650	105.24603	2	Restaurant	Tugu pasar welit	Jl. Karang Bolong
+-5.10662	105.20381	61	Other places	Panggungan Permai	Jalan Raya Lintas Sumatera
+-5.10670	105.29395	35	Restaurant	Mie Ayam 688	Jl. Veteran No.42
+-5.10676	105.29192	60	Other places	SSJT SHOP	Jalan Bangka 46
+-5.10690	105.29471	19	Government office	Kantor Walikota Metro	Metro
+-5.10712	105.27216	5	Shop	Sudut biru Playstation	Jl. Raya Metro Wates No.km 5
+-5.10737	105.29945	34	Shop	Adelia Furniture	Metro
+-5.10740	105.28226	45	Other places	Denosabeautysalon	Girikarto67b
+-5.10749	105.28104	39	Car and motorbike	Alkafi spesialis cat oven metro lampung	Jalan Raya Metro-Wates 18
+-5.10755	105.28114	32	Other places	Markaz Quran Abdullah bin Mubarak	Lampung Tengah
+-5.10760	105.24232	31	Other places	Ngamen id	ngamen id studio musik coffee & cafe
+-5.10761	105.29400	16	Restaurant	Mie Kokok (mie rebus/bihun rebus/bubur ayam)	Jalan.Madura no.86 Kebun Cengkeh - Metro,Lampung
+-5.10770	105.28118	5	Shop	TB. RR Jaya dan Toko DIAS	Wa O&l2lllOO74O, Jl. Raya Metro Wates
+-5.10777	105.28119	27	School	Pesantren Salafiyah AN-Nur	Jalan Raya Metro-Wates 13
+-5.10779	105.28103	37	Car and motorbike	Eko AJM bengkel	Jalan Raya Metro-Wates 17
+-5.10779	105.28103	51	Other places	UB Berkah Agro	Jalan Raya Metro-Wates 17
+-5.10781	105.29211	17	School	SD Negeri 11 Metro Pusat	Jl. Veteran No.50
+-5.10804	105.27039	9	School	Pon-Pes An-Nur	
+-5.10836	105.29966	68	Other places	Stokis Milagros Metro	masjid al-kirom, Jl. Poksai V komplek pemda Pemda (depan
+-5.10852	105.29160	27	Restaurant	Gubug Daun Salam	Jl. Veteran
+-5.10911	105.28393	52	Car and motorbike	Bima Motor"013"	Jalan Desa Purwodadi 13
+-5.10965	105.28609	30	Car and motorbike	Harnos Motor	Jalan Desa Purwodadi 2
+-5.10972	105.29342	15	Government office	Perumahan Magelangan Asri	Jl. Tanah
+-5.11028	105.28406	33	School	SDN 2 Purwodadi	Lampung Tengah
+-5.11037	105.24305	27	Sport	Lapangan 19 Polos	Jalan Sumber Waringin
+-5.11050	105.28368	16	Mosque	Masjid Al-Ikhlas	Jalan Raya Metro-Wates
+-5.11068	105.29932	18	School	TK Al Mukminun	Jl. Cengkeh No.1
+-5.11116	105.29736	29	Restaurant	Mie Rebus Kokok	Metro
+-5.11118	105.27155	35	Other places	Reject Guppy Farm	Jl. Lintas Sumatera
+-5.11127	105.28400	29	Shop	Mahaseti flowers	Jl. Hindun Juariah III
+-5.11132	105.27158	65	Other places	Mini Aviary Spin JR	Lampung Tengah
+-5.11139	105.29854	49	Other places	Sanggar Minang Lestari	Jalan Cut Nyak Dien 15B
+-5.11187	105.28654	14	Shop	Dixiema Photo Studio	V7QP+CHJ, Jalan veteran, Desa BD, RT.16/RW.5, Purwodadi, Kec
+-5.11187	105.28704	32	Other places	Diva AC Bengkel AC Mobil	Lampung Tengah
+-5.11196	105.29266	48	Other places	Toko Sinar Pramata Aluminium	Jl. Tanah No.29, Banjarsari, Metro Utara, Kota Metro, Lampun
+-5.11215	105.28744	29	Shop	Aneka Bibit Buah	Jalan Brigjen Katamso 20
+-5.11264	105.29977	40	Health	Praktek Dokter Soeradi Soedjarwo	Jl. Teuku Umar No.58
+-5.11277	105.29634	22	School	SMA Negeri 6 Metro	Jalan Raya Metro Kibang
+-5.11281	105.29954	9	Restaurant	Namira's Kitchen	Jl. Teuku Umar No.08
+-5.11294	105.22086	26	Sport	Lapangan Sukajadi	Lampung Tengah
+-5.11311	105.29418	68	Other places	Gigar AC	Jl. Enggano I No.10, RT.46/RW.10
+-5.11321	105.29758	5	Shop	Sarikaya indah	Imopuro Central Metro
+-5.11351	105.29555	52	Other places	Adira Finance	Jl. Jend. Sudirman
+-5.11356	105.28973	42	Restaurant	Senin Semangat	Jalan Sumbawa 1
+-5.11366	105.29377	41	Cafe	Betrix Cafe	Jl. Sumbawa II
+-5.11374	105.29913	3	Bank	BCA KCU Metro	Jl. Jendral Sudirman No.106
+-5.11376	105.28976	29	Other places	Radio Duta Paramita Kota Metro Lampung	Jalan Sumbawa 4
+-5.11389	105.29986	8	School	MI Swasta Al-Khairiyah	JL. Way Kerap Suka Agung, Bulok, Tanggamus
+-5.11396	105.29015	29	Minimarket	Top Cell	Jl. Sumbawa No.79
+-5.11396	105.29960	1	Restaurant	RM Sate Saleh	Jl. Jendral Sudirman No.105
+-5.11402	105.29947	43	Car and motorbike	Yamaha MOTOR METRO	Jalan Jenderal Sudirman 39
+-5.11407	105.29942	19	Shop	Utomo Jaya Medika Metro	Jl. Jendral Sudirman No.853/102
+-5.11410	105.29070	12	Restaurant	Holland Bakery	Jl. Jend Sudirman no. 43 C, Metro. Lampung 34111
+-5.11413	105.29021	49	Other places	Agen Resmi Nasa	Labuhan ratu, kec.Labuhan ratu VII, kab.Lampung Timur\n
+-5.11424	105.29879	14	Pharmacy	Apotik Denny	Jl. Jendral Sudirman No.133C
+-5.11428	105.29153	52	Travel	Travel Metro Jakarta Palembang PP	Jalan Sumbawa 57
+-5.11428	105.29688	39	Shop	Jual macam kebaya	jln.sumbawa gg paris.metro\n
+-5.11429	105.29684	9	Government office	UPTD BBI Kota Metro	Jl. Sumbawa
+-5.11431	105.29829	11	Restaurant	Baso Balong Pa Endut	Jalan Jenderal Sudirman
+-5.11433	105.29819	4	Bank	BPR Utomo Manunggal Sejahtera	Jl. Jendral Sudirman No.118
+-5.11434	105.29964	14	Shop	Oppo Store	Metro Phone, Jl. Jendral Sudirman No.66 C
+-5.11436	105.29552	5	School	TK Alquran Metro	Jalan Sumbawa
+-5.11437	105.23841	36	Other places	Nurul Haromain Lampung	Jalan Raya Trimurjo 1
+-5.11439	105.29633	39	Car and motorbike	Dealer Yamaha Lautan Teduh	Jl. Jend. Sudirman
+-5.11440	105.29757	72	Other places	Kwartir Cabang Gerakan Pramuka	Jalan Jenderal Sudirman
+-5.11454	105.29961	14	Beauty and barber	HNW METRO	Jl. Wijaya Kusuma No.43
+-5.11462	105.29762	45	Other places	Mandala Multifinance Tbk PT	Jalan Jenderal Sudirman 112
+-5.11472	105.29762	2	Government office	Dinas Kepemudaan Olahraga dan Pariwisata Kota Metro	Jl. Jendral Sudirman No.112
+-5.11473	105.29966	34	Other places	KTX Custom Sablon & Kaos Polos Metro	Jalan Jendral Sudirman
+-5.11475	105.29200	14	Restaurant	Martabak Bangka Sinar Fajar	Jl. Jendral Sudirman
+-5.11479	105.29792	30	Car and motorbike	Cv. Bhinneka Bagus	Jl. Jendral Sudirman No.747
+-5.11482	105.29784	40	Restaurant	Roti Seleste	JL. Jenderal Sudirman, 14/1, Ganjar Agung, Metro Raya, Lampu
+-5.11484	105.29784	39	Car and motorbike	AHASS Bhinneka Motor	Jl. Jend. Sudirman No. 747
+-5.11510	105.25230	4	School	SMA Negeri 1 Trimurjo	JL.KARANG BOLONG 11 F
+-5.11520	105.29738	16	Restaurant	Madam Pance	Jalan Jenderal Sudirman 66
+-5.11520	105.29738	54	Other places	Dinas Tata Kota Dan Perumahan Kota Metro	Jl. Jend Sudirman No.2 Kel. Metro
+-5.11527	105.29832	23	Mosque	Masjid Jami Al-Muttaqiin	Jalan Wijaya Kusuma 15
+-5.11537	105.28867	14	Restaurant	Candy Fried Chicken & Burger	Ruko Chandra Blok A1
+-5.11541	105.29998	67	Other places	Madrasah Tsanawiyah Negeri Metro	Jalan Batanghari, RT. 042/14
+-5.11544	105.29965	5	Restaurant	Pempek Favorite	Jl. Wijaya Kusuma No.38
+-5.11544	105.29977	1	Restaurant	Mie Awang 1	Jl. Wijaya Kusuma No.46
+-5.11549	105.29819	7	Shop	Aglaonema grosir lampung	Jalan Raya Sri Basuki 6
+-5.11554	105.29745	53	Other places	Sesat Agung Jurai Siwo Kota Metro	Metro
+-5.11555	105.29961	62	Other places	Shafa Cell	Jl. Wijaya Kusuma No.40/47
+-5.11556	105.29987	28	Mosque	Masjid At Taqwa	Asahan Jabung Metro Kec. Metro Pusat
+-5.11559	105.29809	72	Other places	Madrasah Aliyah Maarif 9	Jalan KH Hasyim Azhari 70
+-5.11560	105.29720	14	Restaurant	Warung Gudeg Kangen Jogja	Jl. Jenderal Sudirman No.128
+-5.11565	105.29996	29	Mosque	Masjid Baitussalam	Kel Metro, Metro Pusat, Kota Metro
+-5.11567	105.28946	1	Car and motorbike	Tunas Honda Trimurjo	Jalan Raya Simbarwaringin
+-5.11576	105.29784	30	Other places	Gedung Sesat Agung	Jalan Jenderal Sudirman
+-5.11582	105.29941	23	Restaurant	Yo Bakery	Jalan Sudirman 29
+-5.11583	105.29977	66	Other places	Circle	Pasar Panca Jaya Blok C No. 55, JL Antasari, RT 10 RW 06, Pa
+-5.11591	105.29726	37	Shop	Pretty florist	Jl. Jendral Sudirman No.130
+-5.11600	105.29893	40	Car and motorbike	Bengkel berkah motor	Jl. Jendral Sudirman, RT.18/RW.7, Simbawaringin, Kec. Metro
+-5.11603	105.29781	14	Government office	Puskeswan Metro	Metro
+-5.11606	105.28911	35	Other places	Mahel Photography	Jl. Brigjend Katamso No.49
+-5.11609	105.29752	42	Restaurant	Martabak Sinar Bangka Akhun	Depan Dinas Ketahanan Pangan Pertanian Perikanan, Jl. Jendra
+-5.11610	105.29894	24	Hospital	Rumah Sakit Umum Sukadana	Jalan Letnan Adnan Sanjaya
+-5.11610	105.29976	9	School	SMA PGRI 1 Seputih Raman	Jalan Rama Dewa
+-5.11611	105.29896	39	School	SMA Negeri 5 Metro	Jalan Hasanuddin, Rt. 021 Rw. 08
+-5.11612	105.29744	4	Government office	Dinas Ketahanan Pangan Pertanian dan Perikanan	Jl. Jendral Sudirman
+-5.11614	105.29774	46	Car and motorbike	Kiki Motor	Pasar Modern Kopindo Ground Floor, Jalan KH Agus Salim
+-5.11614	105.29774	46	Shop	Aof Elektro	Pasar Modern Kopindo Ground Floor, Jalan KH Agus Salim, Metr
+-5.11616	105.29082	4	Shop	TERAS boutique	Jl. Sulawesi No.25a
+-5.11617	105.28900	71	Other places	Wan Shot	Jl. Brigjend Katamso No.49
+-5.11626	105.29961	13	School	Universitas Muhammadiyah Metro	Jalan Ki Hajar Dewantara 166/15
+-5.11629	105.29996	30	School	SLB Wiyata Dharma Metro	Jalan Banteng 22
+-5.11649	105.29984	55	Other places	SMA Kosgoro Sekampung	Jalan Pasar Sumber Gede Sekampung, Metro
+-5.11663	105.29826	45	Shop	Inovatif Komputer	JL. Merdeka
+-5.11664	105.29842	58	Other places	Mega Auto Finance. PT	Jalan Raya Way Bungur, RT. 001/01
+-5.11666	105.29899	29	Restaurant	Bakso balong Kota Metro	Jl. Sudirman Metro
+-5.11667	105.30000	34	Shop	TB. Jaya Makmur	Karya Makmur, Labuhan Maringgai, Lampung Timur
+-5.11677	105.29962	69	Travel	Karno Putro Tour dan Travel	Jalan Jenderal Ahmad Yani 164/15
+-5.11680	105.29998	43	Hotel	Griya Pelangi	Jalan Alamsyah RPN, Gg. Lambang 55, RT.27/RW.05, 15
+-5.11695	105.29721	30	Hotel	Hotel indah permai	JL Jenderal Sudirman, No. 142, Ganjar Sari, Metro Barat
+-5.11696	105.29469	31	Shop	Blenz Cell	JL. Sulawesi, No. 84, Ganjar Asri, Metro Barat
+-5.11702	105.29087	7	Restaurant	Mie Asri	Jl. Lombok No.12
+-5.11708	105.29733	3	Restaurant	Veby gallery	Jalan merdeka karangrejo banjarsari 29 metro utara perumahan
+-5.11713	105.28924	46	Other places	Toko Tin Zaitun Bidara	Jl. Brigjend Katamso No. 623
+-5.11765	105.29622	70	Other places	Warnet W2 Net	Jalan Jenderal Sudirman, RT. 032/ RW. 11
+-5.11785	105.29183	15	Government office	Ganjar Asri, Metro Barat, Metro, Lampung	Ganjar Asri Metro Barat
+-5.11785	105.29183	5	School	Tbm Ronaa	Jl. Kurma, Ganjarasri, Kec. Metro Bar., Kota Metro, Lampung
+-5.11791	105.29145	27	Restaurant	STMJ Pak Min	Taman Santap Sumur Bandung
+-5.11795	105.29768	56	Other places	SMP Negeri 9 Metro	Jalan Piagam Jakarta, RT. 002/06
+-5.11799	105.29771	8	School	Sekolah Menengah Pertama Xaverius	Jalan Krakatau 21
+-5.11802	105.29720	51	Car and motorbike	Honda Sudirman	Jl Jendral Sudirman Imopuro Metro Pusat Kota Metro
+-5.11806	105.29131	21	Sport	Metro futsal	Ganjar agung metro barat
+-5.11814	105.29520	37	Car and motorbike	Lautan Berlian Metro	Ganjar Agung
+-5.11818	105.29162	63	Other places	Star One Family Karaoke	Jalan Jenderal Sudirman
+-5.11818	105.29646	1	Mosque	rs mardi waluyo	rs mardi waluyo
+-5.11829	105.29647	9	Hospital	Mardi Waluyo Metro Hospital	Jl. Jendral Sudirman No.156
+-5.11835	105.29658	11	Hospital	Aula RSMW	Jl. Jendral Sudirman No.35
+-5.11841	105.29307	33	Restaurant	Mie Agong	Jalan Nuban
+-5.11846	105.28998	5	Hospital	Chamart Urip Sumoharjo	Jalan Urip Sumoharjo 8
+-5.11850	105.28904	48	Other places	Globaltrip Tour and Travel	Jl. Brigjend Katamso No.1
+-5.11852	105.28907	31	Other places	PT. Wira Cipta Group	Jl. Brigjend Katamso No.21
+-5.11932	105.29619	26	Other places	Bpk Penabur Metro	Jl. Jendral Sudirman No.166
+-5.11946	105.29254	5	Shop	CV. Sumber Makmur	Jl. Bali Timur No.22
+-5.11948	105.29055	30	Restaurant	Dapoer mami	Jl. Lombok No.30
+-5.11994	105.29580	38	Car and motorbike	Len's Variasi	Jl. Jendral Sudirman
+-5.11996	105.29452	41	Car and motorbike	Shynta Yamaha Metro	Yamaha Lautan Teduh, Jalan Jenderal Sudirman 106
+-5.11996	105.29452	42	Car and motorbike	Ican Yamaha metro Lampung	Yamaha Lautan Teduh, Jalan Jenderal Sudirman 106
+-5.12007	105.28996	43	Other places	Kiosnya Prabu & Preenn	Jalan Brigjen Katamso 10
+-5.12012	105.29459	26	Car and motorbike	Dealer Yamaha Lautan Teduh Metro	Jl. Jendral Sudirman No.104
+-5.12034	105.28901	49	Other places	Mahel Photography	Jalan Brigjen Katamso 25
+-5.12034	105.29201	53	Other places	BFI Finance Indonesia	Jalan Jenderal Sudirman 867
+-5.12039	105.29491	58	Other places	Jembatan Hitam Metro	Jl. Khair Bras
+-5.12050	105.28905	14	Pharmacy	Apotik Arjuna	Jl. Seminung No. 21
+-5.12056	105.28928	96	ATM	Atm Bank Bca	Jalan Jenderal Sudirman, Indonesia
+-5.12062	105.29481	51	Car and motorbike	Matic Yamaha	Jalan Jenderal Sudirman 106
+-5.12062	105.29481	54	Other places	Dinas Tata Kota Dan Perumahan Kota Metro	Jalan Jenderal Sudirman 2
+-5.12075	105.29496	27	Minimarket	SRC Heppy Mart	Jl. Khair Bras
+-5.12083	105.25533	39	Clinic	BBI Trimurjo	Lampung Tengah
+-5.12095	105.29385	37	Restaurant	Raja Buah	Pasar Sinar Laga Blok AB No. 12, JL K.H. Abdul Saleh, RT 01
+-5.12095	105.29385	44	Shop	Toko Al Fatah Shop	Pasar Sinar Laga, Blok B, No. 64, JL K.H. Abdul Saleh, RT 01
+-5.12108	105.29261	53	Other places	Kantor Lurah Ganjar Asri	Metro
+-5.12112	105.29169	3	Mosque	Masjid Nurul Iman	Jl. Jendral Sudirman
+-5.12119	105.29124	5	Car and motorbike	LAUTAN BERLIAN UTAMA MOTOR, PT	JL. JEND. SUDIRMAN 198
+-5.12131	105.29478	30	School	SD Negeri 6 Metro Barat	Jalan Jenderal Sudirman 14
+-5.12133	105.29411	24	School	Paud Ak Mandiri	Metro
+-5.12134	105.29097	63	Beauty and barber	Meilleur - Beautyspecialist	Jalan Nias 12
+-5.12137	105.29519	37	School	SMK Darul Amal	Jalan Pondok Pesantren Darulamal, RT. 030
+-5.12140	105.29080	60	Other places	Armada Finance	JL Jenderal Sudirman, No. 224 G, Ruko Banjar Sari Center
+-5.12152	105.28806	2	School	SMA Kristen 1 Metro	Jl. Flores No.21
+-5.12160	105.28844	31	Mosque	Masjid Al-Huda	Metro
+-5.12198	105.29217	3	Car and motorbike	Lautan Teduh Metro	Jalan Jenderal Sudirman 106
+-5.12198	105.29217	6	Car and motorbike	Yamaha Metro Lampung	Jl Jendral Sudirman Ganjarasri Metro Barat (Depan Jembatan H
+-5.12258	105.29731	31	Restaurant	Ayam Geprek Azeleo	Jl. Cemara No.19
+-5.12259	105.29345	25	Minimarket	Lawang Abang Dekorasi	Jl. Sakura
+-5.12263	105.28790	29	Restaurant	Bakso Lek Pendek	Jl. Flores No.11
+-5.12266	105.29253	3	School	Smks Satu Juni Metro	Jalan Cemara 9
+-5.12308	105.29977	21	Hotel	Prasanti Garden	Jl. Salak 5
+-5.12320	105.29893	34	Sport	Wawai2 Futsal	Unnamed Road
+-5.12362	105.29955	26	School	Fnc with EQ Learning	Jalan ZA. Pagar Alam A/40
+-5.12404	105.28738	6	Hotel	Wisma Zahra	Jl. Madiun
+-5.12420	105.28753	14	Hotel	Airy Ganjar Agung Madiun 2 Metro Lampung	Jalan Madiun No. 2
+-5.12427	105.28770	52	Other places	Sunplus Indonesia	Jalan Jenderal Sudirman 260
+-5.12468	105.28723	20	Restaurant	Melita Bakery & Cake	Jl. Jenderal Sudirman
+-5.12468	105.29861	44	Shop	Yunita Shop Metro	PERUMAHAN PRASANTI GARDEN Jalan Cendana.2 blok d 1 no 16
+-5.12471	105.28711	32	Car and motorbike	Sriwijaya Metropersada	Jl. Jendral Sudirman No.262
+-5.12484	105.29466	1	School	SD Muhammadiyah Sang Pencerah Metro	SD Muhammadiyah Sang Pencerah Metro, Jalan Khair Bras 34
+-5.12496	105.28409	6	Health	metrofisioterapi	Jalan Panca Asri No.5, Ganjar Asri, Metro Barat
+-5.12518	105.28683	36	School	Politeknik Gajah Sakti	Jl. Jendral Sudirman No.14/4
+-5.12521	105.29420	14	Car and motorbike	Lautan Berlian Mitsubishi	Jl Jend. Sudirman no 198
+-5.12540	105.28819	44	Other places	Smas Taruna Gajah Mada	Metro
+-5.12541	105.28716	25	Park	Kolam Renang Palem Indah	Jalan Jenderal Sudirman 1
+-5.12547	105.28619	37	Shop	Planet	Jl. Jendral Sudirman
+-5.12563	105.28609	17	Restaurant	Martabak Sinar Fajar	jalan jendral sudirman
+-5.12599	105.29887	67	Other places	vidio vira dangdut koplo	jl srikaya
+-5.12607	105.29867	25	Shop	HarumaQueenStore	Jl ar prawiranegara
+-5.12607	105.29867	27	Cafe	Kedai Delussy Cangkir	Jl. Kedondong, Kota Metro, Lampug 34111, Metro, Indoesia 341
+-5.12607	105.29867	29	Sport	GIGA FC	Metro
+-5.12607	105.29867	41	Other places	Sekolah Seni Payungi	Jalan Kedondong 5
+-5.12607	105.29867	7	Hospital	RSBM Faaza Metro	Jalan AR Prawiranegara 88
+-5.12624	105.27445	43	Other places	Kolam Renang Abang Adek	Lampung Tengah
+-5.12635	105.28413	6	Car and motorbike	Nesya Yamaha Metro Lampung	Jalan Jenderal Sudirman 106
+-5.12650	105.28539	69	Travel	Red Elephant	JL Jl. Jendral Sudirman No.310
+-5.12656	105.28539	2	Restaurant	Warung IRMA	Jl. Jendral Sudirman No.310
+-5.12666	105.28525	5	Restaurant	satebanyumas2	Jalan Jenderal Sudirman 213
+-5.12686	105.28516	29	Shop	Mulya filter 2	Jl. Jendral Sudirman No.315
+-5.12692	105.28365	33	Shop	Seikocell	Jl. Joyodiharjo Ganjaragung, RT.32/RW.11
+-5.12714	105.29983	60	Other places	Bajana	Jl. Annur
+-5.12751	105.29956	28	Hotel	Bandar Lampung,G.Baru	Gaya baru 1
+-5.12758	105.25584	37	Government office	TPU 11C	Lampung Tengah
+-5.12760	105.29998	46	Restaurant	Rumpi Kuliner	Jl. Yos Sudarso No.3
+-5.12778	105.28459	23	School	Andante Music School Metro	Jl. Anak Tuha
+-5.12778	105.28465	12	School	Bright English School Metro	Kompleks Ruko, Jl. Jendral Sudirman No.324
+-5.12792	105.29674	26	Other places	PC Muhammadiyah Metro Barat	Jalan Khairbras II 65
+-5.12793	105.29314	43	Other places	Amrina Baby Spa	Jl.Sastro No.11 Ganjar Asri Metro Barat
+-5.12803	105.28494	27	Car and motorbike	Scuto Metro Lampung	Jl. Jendral Sudirman Ganjaragung, Kec. Metro Bar., Kota Metr
+-5.12804	105.29694	0	School	SMA Muhammadiyah 1 Metro	Jl. Khair Bras No.65
+-5.12814	105.21290	28	School	SMP Ikhsan Pancasila	Lampung Tengah
+-5.12815	105.29334	45	Shop	Ayda Kids	Herman, Jl
+-5.12840	105.29781	37	Shop	Air Minum Anugerah Alam	Unnamed Road
+-5.12862	105.29722	32	School	SD Negeri 7 Metro Barat	Jalan Khair Bras 72
+-5.12865	105.27108	43	Other places	Pondok Pesantren Roudlatul Qur'an 2 Tempuran	Tempuran, Kec. Trimurjo
+-5.12867	105.29555	19	Sport	Intan Sport Centre	Jl. Kaca Piring No.26
+-5.12868	105.29671	56	Other places	Ikatan Alumni SMK Muhammadiyah 2 Metro - Kampus Biru	Jalan Khairbras II 12
+-5.12873	105.28458	7	Car and motorbike	Bima Sakti Variasi	Jalan Jenderal Suedirman 338
+-5.12878	105.28491	32	Car and motorbike	SCUTO Metro Nano Ceramic	Jalan Jenderal Sudirman 324
+-5.12883	105.29282	32	Other places	Paud Matahari Ganjar Asri	Jl. Kaca Piring
+-5.12888	105.29642	12	School	SMK Muhammadiyah 2 Metro	Jalan Khairbras II No. 12 Ganjar Asri 14/IV
+-5.12896	105.28409	43	Shop	Metro Store 25	Jl. Unyai No.8
+-5.12911	105.28316	1	Restaurant	Warung Senja	Jl. Flores No.88
+-5.12933	105.28278	30	Bank	Bank Muamalat Indonesia	Jalan Jenderal Sudirman 282
+-5.12942	105.21478	26	Minimarket	Toko Sumartono	8f8cad05e92c473
+-5.12954	105.29700	50	Other places	Nagoya Course Center	Toko Mkm Kota Metro, Jalan Hasanuddin 116
+-5.12957	105.28342	46	Other places	Taman Dunia mini metro	jl.jendral Sudirman, Ganjar agung
+-5.12959	105.25470	16	School	LPK Kenshuu Japanese Center	Jalan Melati
+-5.12961	105.28291	30	Other places	Yamet Metro Lampung	Jl. Moh. Dalmar No.99
+-5.12969	105.27981	66	Beauty and barber	Ellfinta Beauty Salon	Jl. Joyo Diharjo
+-5.12981	105.28461	36	Shop	Toko Eiger	Jl. Jendral Sudirman, RT.40/RW.10
+-5.12988	105.28423	7	Shop	Denny CCTV	Jl. Jendral Sudirman No.358
+-5.12988	105.28524	14	Shop	TB Prima Jaya	Jalan Soekarno Hatta
+-5.12989	105.28269	72	Other places	Servis hp kota metro	jl. soekarno hatta
+-5.12990	105.28066	52	Other places	Mahatama Production	Metro
+-5.12991	105.29063	41	Pharmacy	Bumiayu Apotik	Jalan Teuku Umar
+-5.12995	105.28013	28	Cafe	SURA Indonesia	Jl. Letjend Amir Mahmud, Sebelah Masjid Kowi, Ganjar Agung
+-5.12996	105.29930	17	Mosque	Masjid Nurul Ihsan	Jl. Yos Sudarso
+-5.13001	105.28405	11	Hotel	Hotel Indah Permai	Jl. Jendral Sudirman No.370
+-5.13018	105.28548	15	School	SLB Insan Madani	Jalan Soekarno Hatta
+-5.13023	105.21336	7	School	Pondok Pesantren Raudhotul Jannah	Lampung Tengah
+-5.13032	105.29883	27	Other places	SMK N 2 Metro	Jl. Yos Sudarso, Ganjarasri, Kec. Metro Bar., Kota Metro, La
+-5.13041	105.29381	8	Shop	LA Store Metro	Jl. Klp. Gading
+-5.13045	105.28564	25	Car and motorbike	Haryovariasi	Jl. Soekarno Hatta No.15
+-5.13053	105.28373	31	Restaurant	Tenda Biru	Jl. Jendral Sudirman
+-5.13060	105.28570	10	Restaurant	Mie tek tek rama	Jl. Soekarno Hatta
+-5.13074	105.28381	33	Restaurant	Rumah Makan Sutina	Jl. Jendral Sudirman
+-5.13076	105.29922	4	Hotel	Green Wisma Al Varo 2	no. 3 ganjar asri, Jl. Yos Sudarso
+-5.13091	105.28297	49	Other places	Puskesmas Ganjar Agung	Jl. Jendral Sudirman
+-5.13092	105.28145	45	Other places	Sekolah Dasar Nurul Huda	Jalan Letjen Amir Mahmud 1
+-5.13108	105.28017	27	Beauty and barber	Uchie salon	Jl. Joyo Diharjo, Ganjaragung, Kec. Metro Bar., Kota Metro
+-5.13116	105.28645	53	Sport	Lion Parcel Metro Lampung	Metro
+-5.13127	105.28330	10	Restaurant	Sate Madura Cak Rudi	Jl. Jendral Sudirman No.16
+-5.13158	105.28181	1	School	SD Nurul Huda Islamic School	Jl. Letjend Amir Machmud No.1
+-5.13175	105.20527	45	Other places	Desi buket sidokerto	Sidokerto dsn 3
+-5.13175	105.28233	43	Restaurant	Baba Bubur Tim Bayi	Jln. Letjend Amir Machmud RT 27 Ganjar Agung 14.2, Samping M
+-5.13178	105.29346	24	Cafe	Kolam Pemancingan Ikan Mas Jagad	Metro
+-5.13181	105.28674	24	Car and motorbike	Yamaha Metro Lampung	Jl Jendral Sudirman Ganjarasri Metro Barat (Depan Jembatan H
+-5.13181	105.28674	28	Cafe	SURA Indonesia	Jl. Letjend Amir Mahmud, Sebelah Masjid Kowi, Ganjar Agung
+-5.13191	105.28232	21	Restaurant	Warung Mas Anton	Jl. Letjend Amir Machmud
+-5.13201	105.28039	28	Restaurant	Pempek Viral Barokah	Jalan Soekarno Hatta 20
+-5.13230	105.28208	42	Cafe	Warung Kopi Abah	Jalan Jenderal Sudirman
+-5.13240	105.28017	11	Shop	Zaara Craft	Jl. Kerta Negara
+-5.13272	105.29189	47	Other places	Laskar Sholawat Nurun Nabawi Pon-Pes Darul A'mal	Jalan Pesantren 16B
+-5.13282	105.29164	30	School	DARUL A'MAL Singa Putih Penjaga Rimba	Metro
+-5.13283	105.29208	41	Other places	Madrasah Aliyah Darul Amal	JL. Podnok Pesantren Mulyojati, 16B
+-5.13286	105.28837	27	Shop	TB. Tani Jaya	Jl. Soekarno Hatta No.7
+-5.13288	105.28860	0	Hospital	Rumah Sakit Umum Muhammadiyah Metro	Jalan Soekarno Hatta 42
+-5.13289	105.28179	27	Shop	Darren Sound	Jl. Jendral Sudirman No.223a
+-5.13289	105.29862	62	Other places	PT. Prima Langgeng Dian Agung	JL. Kom L Jl. Yos Sudarso No.255
+-5.13290	105.28814	28	Other places	Kara Akademi Indonesia	Jl. Soekarno Hatta
+-5.13291	105.29202	7	School	Darul a'mal	Metro
+-5.13292	105.28146	27	Car and motorbike	WAW Carwash and Café	Jl. Jendral Sudirman No.Jalur 2
+-5.13302	105.29160	27	School	Ww	Jalan Pesantren 16B
+-5.13303	105.28180	46	Car and motorbike	Sangkuriang Motor	Jalan Jenderal Sudirman 14
+-5.13311	105.28011	19	School	Pondok Pesantren Roudlotul Qur'an	Metro
+-5.13314	105.28197	57	Other places	Kaca Film JMM Metro	Jalan Jenderal Sudirman 223
+-5.13316	105.28191	67	Other places	Rizky Yamaha Metro Lampung	Jln jendral soedirman
+-5.13317	105.28159	4	Shop	Sinar konveksi	Jl. Jendral Sudirman No.227
+-5.13325	105.27824	64	Other places	Metro ArtWork	Ganjaragung West Metro
+-5.13327	105.28822	-19	Gas station	SPBU Ganjar Agung	Jl Soekarno Hatta
+-5.13333	105.29836	22	Sport	Centra Fitnes Metro	Jl. Yos Sudarso No.16c
+-5.13334	105.29859	31	Cafe	berwyn coffe	Jl. Yos Sudarso
+-5.13342	105.28651	65	Beauty and barber	Win Salon	Ganjaragung West Metro
+-5.13350	105.29832	5	Shop	Rajawallpapermetro	Jalan Yos Sudarso 16C
+-5.13354	105.29389	18	Mosque	Masjid At-Tibyan Roudlatul Quran	Metro
+-5.13365	105.29354	19	School	Pondok Pesantren Roudlotul Qur'an	Metro
+-5.13365	105.29819	31	School	Pt. Bima Yoshindo Hutama Lampung	Jl. Yos Sudarso No.16C
+-5.13366	105.29823	10	Restaurant	Mie Teluk Metro	Jl. Yos Sudarso No.16C
+-5.13370	105.29823	30	Other places	BIG STAR Pariwisata	Jl. Sawah Besar
+-5.13371	105.29288	28	Other places	Pondok Pesantren Roudlatul Quran Metro	Jl. Pratama Praja No.16C
+-5.13373	105.27154	6	School	MI Al-Qur'an PPRQ2 Lamteng	Jln. Buton 12 b Tempuran_Trimurjo_Lamteng
+-5.13392	105.29656	5	School	Kampung Literasi Metro	Jl. Qurma Kelurahan Mulyojati Kec. Metro Barat
+-5.13394	105.29107	42	Other places	Pesantren Inklusif Tri Bhakti Al Qudwah	Jl. FKPPI Rejomulyo Metro Selatan Kota Metro Lampung
+-5.13396	105.21550	12	School	SMA Negeri 1 Adiluwih	Trimurjo
+-5.13402	105.28928	3	Restaurant	Si Oemar Bakery	Jl. Soekarno Hatta No.36
+-5.13402	105.29672	14	School	PKBM RONAA	Jl. Yos Sudarso No.81
+-5.13403	105.28316	32	Other places	SMK Gajahmada Metro	Metro
+-5.13414	105.27883	26	School	Smp N 3 Metro	JL A.R PRAWIRA NEGARA NO. 01
+-5.13414	105.27883	50	Other places	SMP Negeri 1 Metro - Lampung	Jl. AR Prawiranegara No.4
+-5.13422	105.28952	25	Restaurant	Green Metro Resto	Jl. Soekarno Hatta
+-5.13427	105.24844	26	Restaurant	Warung Makan Buk Mun	Lampung Tengah
+-5.13431	105.28340	46	Other places	Smks Kp Gajah Mada 1 Metro	Jalan Jenderal Sudirman 14
+-5.13435	105.28970	50	Other places	Guppy Metro	Jl. pratama praja metro barat
+-5.13435	105.28970	50	Other places	Hidden Nature World	Jl. pratama praja metro barat
+-5.13435	105.28970	54	Other places	Second-phone-cell	Jalan Tawes 1
+-5.13437	105.28047	3	Car and motorbike	Hartono Mobil	Jl. Jenderal Sudirman
+-5.13438	105.28977	42	Shop	Mebel Laras Mandiri	Jl. Soekarno Hatta No.40 16B, RW.Mulyojati
+-5.13460	105.28022	56	Car and motorbike	Bengkel Prapto	Jl. Jendral Sudirman No.223a
+-5.13469	105.29012	32	Other places	Muhammadiyah Bisnis Centre - MBC Metro	Jalan Soekarno Hatta 43
+-5.13481	105.29808	17	Restaurant	Pempek dan Tekwan Aisyah	Jl. Yos Sudarso
+-5.13484	105.29057	50	Car and motorbike	AC MOBIL nira plus METRO	Jalan Soekarno Hatta 44
+-5.13485	105.29034	30	Car and motorbike	Bengkel Ac Mobil Yugo	Jl. Soekarno Hatta No.44
+-5.13486	105.29044	52	Other places	Balai Desa Mulyojati	Jalan Soekarno Hatta
+-5.13489	105.29810	69	Car and motorbike	Steam Motor SADEWA	Metro
+-5.13497	105.28976	41	Other places	As Salam RSUMM	Rumah Sakit Muhammadiyah Metro
+-5.13498	105.29053	5	Restaurant	Warung Bahagia	Jl. Al Muttaqin II
+-5.13511	105.23299	48	Other places	Nova Ira Wedding	Notoharjo Kel., Trimurjo, Lampung Tengah, Indonesia
+-5.13512	105.29355	19	School	Komplek 9, ponpes roudlatul quran	Jl. Madya Praja No.9
+-5.13512	105.29916	70	Other places	Metronews	Jalan Cempaka 16c
+-5.13513	105.28989	26	Other places	Poliklinik RSU Muhammadiyah Metro	Jl. Soekarno Hatta No.42
+-5.13514	105.29777	47	Travel	Pool Putra Remaja Mulyojati	Metro
+-5.13519	105.27952	27	School	SD Negeri 06 Metro Barat	Jalan Jenderal Sudirman
+-5.13523	105.27977	32	Shop	ICA Elektronik	Jl. Jendral Sudirman
+-5.13525	105.29478	5	Government office	Kantor Kecamatan Metro Barat	Jl. Bhakti Praja No.9
+-5.13526	105.29746	45	Sport	Raka Wijaya spott	Jl. Kenanga No.9
+-5.13531	105.29130	15	School	Pondok Pesantren Tahfidzul Quran	Jalan Soekarno Hatta
+-5.13538	105.27922	46	Car and motorbike	Pampam Wheels	Jl. Jendral Sudirman No.14-1
+-5.13539	105.29125	5	Shop	Astuti Cell	Jl. Soekarno Hatta No.52-46
+-5.13556	105.29972	1	Shop	Dokter Printer	Jl. Kenanga
+-5.13557	105.29766	31	Restaurant	Pondok Bakso Bintang	Jl. Yos Sudarso No.3
+-5.13561	105.29795	22	Mosque	Masjid Baiturrohman I	Jl. Yos Sudarso
+-5.13567	105.24849	41	Other places	Lapangan Simbarwaringin	Simbarwaringin
+-5.13569	105.29213	42	Restaurant	Martabak Bangka 93	Dekat Mie Kumis, Jl. Soekarno Hatta Jl. Sukarno Hatta No.16c
+-5.13583	105.29754	37	Shop	Toko Usaha Jaya	Jln.Yos Sudarso Depan Terminal Bus Mulyojati Metro -Lampung
+-5.13586	105.27916	69	Car and motorbike	Bengkel Mobil Abadi Motor	Jl. Jendral Sudirman No.223a
+-5.13589	105.29754	53	Other places	Sekolah Tahfizh Plus Khoiru Ummah Metro Lampung	Jalan Rambutan 36
+-5.13592	105.29245	10	School	STKIP Dharma Wacana Metro Lampung	Jl. Soekarno Hatta
+-5.13605	105.29256	6	Restaurant	RM Seroja	Jalan Soekarno Hatta
+-5.13608	105.29238	2	Shop	Radja Plafon PVC Metro	Jalan Soekarno Hatta 16
+-5.13608	105.29238	44	Other places	CG Laundry & Cellular	Jalan Soekarno Hatta 16C
+-5.13608	105.29238	51	Other places	212 cell 16c	Jalan Soekarno Hatta 16C
+-5.13608	105.29238	54	Beauty and barber	Maheswara Pangkas Rambut	Jalan Soekarno Hatta 16C
+-5.13608	105.29250	32	Restaurant	Bubur Mirasa	Jl. Soekarno Hatta No.16c
+-5.13609	105.29376	53	Other places	UPTD Puskesmas Mulyojati	Jl. Soekarno Hatta
+-5.13612	105.25172	28	Shop	Rumah Beras Mitra7	Jenderal Sudirman
+-5.13612	105.25172	3	School	Ponpes Nurul Anwar	Jalan PonPes Nurul Anwar No.01, Notoharjo, Kec. Trimurjo, Ka
+-5.13612	105.25172	30	Other places	Ngamen id	ngamen id studio musik coffee & cafe
+-5.13612	105.25172	71	Other places	Subayai	Lampung Tengah
+-5.13612	105.29761	35	Other places	Polsek Metro Barat	Jl. Yos Sudarso
+-5.13615	105.29298	52	Beauty and barber	REMON barbershop	Metro
+-5.13621	105.29212	52	Travel	Pandawatour lampung	metro
+-5.13625	105.29366	29	Government office	Kelurahan Mulyojati	Bar
+-5.13627	105.29743	36	Restaurant	Rumah Makan Minang Bersaudara	Jl. Yos Sudarso
+-5.13637	105.27869	13	Shop	Metro Distro Muslim	Jalan Jendral Soedirman 40
+-5.13642	105.29349	8	Hospital	BP2K Suryafarma Husada METRO	Jalan Soekarno Hatta 25
+-5.13643	105.29372	46	Other places	LAZISNU Kota Metro	Jalan Soekarno Hatta 73
+-5.13644	105.25084	48	Other places	SD Negeri 1 SIMBARWARINGIN	Jalan Raya Trimurjo
+-5.13649	105.28966	27	Restaurant	EltaraFarm	16c Mulyojati Metro Barat \nLampung, Indonesia
+-5.13649	105.29729	26	Shop	TOKO BINTANG JAYA ALUMUNIUM #furniture&interior#	Jl. Yos Sudarso
+-5.13649	105.29787	33	Shop	Warung Awis	Terminal Induk, Jl. Yos Sudarso No.1 16c
+-5.13654	105.29326	33	Other places	dr. Diah Astika Rini	Jl. Soekarno Hatta No.76
+-5.13658	105.29787	17	Government office	Terminal Bus 16 C Metro Barat Kota Metro	Metro
+-5.13663	105.29334	3	Pharmacy	Apotik Ciko	Jl. Soekarno Hatta No.77
+-5.13669	105.24992	58	Other places	Puskesmas Simbarwaringin	Lampung Tengah
+-5.13678	105.27820	37	Restaurant	Dahar Camilan Endah Kartini	Jl. Nusa Indah
+-5.13681	105.28941	28	School	TK gladi insan cendekia	Jl. Al Muttaqin II
+-5.13684	105.29442	44	Shop	Eldorado Semarang Cell	Jalan Soekarno Hatta 43
+-5.13688	105.24745	33	Other places	Mini ATM & Fotocopy	Jl. Ramai No.229
+-5.13691	105.27801	14	Restaurant	Mie Bakso Azzamchip	Metro
+-5.13695	105.27872	45	Shop	Enggal.a.a	Ganjar agung metro Barat
+-5.13705	105.25080	39	Other places	Rumah Dinas Dokter Pkm Simbarwaringin	jalan Raya simbarwaringin
+-5.13710	105.29483	2	Restaurant	Pondok Santap Gelompong	Jl. Soekarno Hatta
+-5.13710	105.29761	39	Other places	Terminal 16C	Metro
+-5.13721	105.24666	32	Hotel	bedeng 5	Lampung Tengah
+-5.13721	105.24928	31	Other places	Polsek Trimurjo	Jl. Raya Simbar Waringin No.1
+-5.13725	105.29523	22	Shop	Tiga Bintang Bangunan	Jalan Soekarno Hatta 16B
+-5.13727	105.24909	34	Car and motorbike	TDM Trimurjo	Jl. Raya Trimurjo No.248
+-5.13738	105.24671	11	Restaurant	Alvino Buah Segar	Jl. Karang Bolong
+-5.13740	105.29533	48	Other places	Rockzstar Studio Music & Digital Recording	Jalan Soekarno Hatta, Mulyojati, Metro Barat, Mulyojati, Met
+-5.13746	105.29387	61	Beauty and barber	Pangkas Rambut Agam Indah	Metro
+-5.13748	105.24898	3	Pharmacy	Apotek Arraya Farma	Jl. Raya Trimurjo No.248
+-5.13749	105.29362	6	School	SMK Praja Utama	Jl. Soekarno Hatta No.3
+-5.13754	105.29995	20	Shop	Sony Sticker	Jalan Soekarno Hatta 16
+-5.13760	105.28950	28	Other places	SMK Muhammadiyah 3 Metro	Jalan Soekarno Hatta 16
+-5.13760	105.29535	4	Restaurant	Mie Rebus Mulyojati	Rest area titik cahaya 16c, Jl. Soekarno Hatta No.16c
+-5.13761	105.24371	49	Other places	Simbarwaringin	Lampung Tengah
+-5.13764	105.29585	34	Other places	Umbul Teduh	Jl. Soekarno Hatta
+-5.13773	105.29570	38	Restaurant	Lesehan Nasrohun	No.16c
+-5.13784	105.28911	3	School	P.P. Roudlatul Qur'an Satu	Jalan Pesantren 16B
+-5.13784	105.28911	31	Other places	Laskar Sholawat Nurun Nabawi Pon-Pes Darul A'mal	Jalan Pesantren 16B
+-5.13784	105.28911	5	School	IAIDA Metro Lampung	Jalan Pesantren 16B
+-5.13796	105.29593	56	Car and motorbike	Star Car Wash	Jl. Soekarno Hatta
+-5.13804	105.29630	49	Car and motorbike	Poter Car Wash	Metro
+-5.13804	105.29630	49	Car and motorbike	Poter Carwash Metro	Metro
+-5.13814	105.24803	40	Other places	Kantor Notaris/ppat Bandari Septiana, SH, MH,M.Kn	Jalan Raya Trimurjo 90
+-5.13815	105.29661	1	Shop	Radja Plafon PVC Metro	Jalan Soekarno Hatta 16
+-5.13819	105.29723	10	Park	Hutan Kota 16C	16c
+-5.13820	105.29689	2	Shop	Nanamebel	Jalan Soekarno Hatta 126
+-5.13820	105.29689	24	Cafe	Kopi Koboy	Jalan Soekarno Hatta 126
+-5.13820	105.29689	44	Other places	Vocational High School Of KRIDA KARTIKATAMA	Metro
+-5.13820	105.29689	64	Other places	Faisal Jr	Metro
+-5.13829	105.26321	38	Other places	Trimurjo Swimmingpool Jaya	Jl. Raya Adipuro-Trimurjo gang rumah panjang masuk ke arah s
+-5.13833	105.29655	4	Restaurant	Geray Martabak Metro Raya	Jl. Soekarno Hatta, Mulyojati, Kec. Metro Bar., Kota Metro
+-5.13834	105.27859	33	Car and motorbike	Eka Jaya Variasi	Jl. Jendral Sudirman No.476 14, RW.1
+-5.13834	105.29819	8	Cafe	Angkringan Tante	Jl. Soekarno Hatta No.16c
+-5.13840	105.29923	31	Restaurant	Martabak Bangka 212	Jl. Soekarno Hatta No.16C
+-5.13846	105.29961	37	Restaurant	Dapoer Selera 1	Jl. Raya
+-5.13851	105.29848	37	Bank	Bank BRI Bantul	Metro
+-5.13856	105.29851	36	Restaurant	Lesehan Mbak Puji	Jl. Soekarno Hatta No.16c
+-5.13858	105.29860	8	School	PKBM Nusantara Metro	Jl. Tangkil, Kel. Mulyojati, Kec. Metro Barat
+-5.13862	105.29934	33	Other places	Famous Photo Studio	Jl. Yos Sudarso No.3
+-5.13865	105.24766	17	Shop	D'yp nursery aglonema	Jalan Raya Trimurjo 11d
+-5.13865	105.24766	40	Other places	LPK Kenshuu Japanese Center	Jalan Raya Trimurjo 11c
+-5.13869	105.24754	4	Car and motorbike	Ampalu Mobilindo	Jalan Raya Trimurjo 12a
+-5.13872	105.29852	41	Other places	Pontren Darul Muttaqin Metro	JL. Al Muttaqin II 16B Mulyojati, Metro Barat
+-5.13872	105.29979	69	Other places	rebel of justice	Metro
+-5.13887	105.29851	33	Restaurant	Tenda 505	Jl. Soekarno Hatta No.190
+-5.13888	105.29847	5	Car and motorbike	New Metro Jaya Mobil	JL. AR. Prawiranegara 101 Mulyojati 16c Metro Barat
+-5.13899	105.29695	7	Shop	Pasar 16C Margorejo	Jl. Kapten Tendean
+-5.13908	105.26900	3	Shop	Mekomtek CCTV & Security Solutions	Jl. Jendral Sudirman
+-5.13911	105.27576	39	Car and motorbike	Darren sound	JL. Jend sudirman No. 223B
+-5.13916	105.24519	28	Restaurant	RM. Sutini	Mulyojati Metro Barat
+-5.13925	105.29748	23	Bank	BRI Kanca METRO	Kota Metro
+-5.13930	105.26900	29	Restaurant	Warung Soto Mbah Sirep	Jl. Jendral Sudirman
+-5.13941	105.24551	28	Restaurant	Gudang Buah segar online	Jalan Raya Trimurjo - Metro
+-5.13944	105.27548	12	School	SD Negeri 8 Metro Barat	Jl. Nusa Indah No.6
+-5.13955	105.27571	53	Other places	Griya Khalisa 2	jln nusa indah
+-5.13988	105.26987	3	Mosque	Masjid Nurul Falah	Jl. Jendral Sudirman
+-5.14003	105.29904	18	School	LEC Kartikatama	jl.kapten p.tendean , margorejo, metro selatan
+-5.14017	105.27631	45	Shop	Kamboja Cocofiber Pot	Jalan Kamboja RT.05 RW.02 14, RW.1
+-5.14045	105.29899	29	Other places	Local Education Center Metro Lampung	Jl. Kapten.P.Tendean Marogrejo Metro Selatan
+-5.14068	105.29897	61	Other places	LEC Kartika Metro	Jalan Budi Utomo
+-5.14075	105.27605	25	Restaurant	Mie Bendot	Jl. Kamboja
+-5.14080	105.29792	47	School	SMP Kartikatama Metro	Jl. Kapten P. Tendean, Margorejo, Metro Selatan
+-5.14146	105.25320	72	Other places	noviyanti	jln ramayana rt/rw 020/010 dusun v liman benawi
+-5.14182	105.27294	33	Park	Taman UKS Kota Metro	Metro
+-5.14205	105.27724	22	Shop	TB Berkah Jaya	Jalan Jenderal Sudirman
+-5.14216	105.24373	33	Other places	SMP Negeri 2 Trimurjo	Jalan Raya Trimurjo 11
+-5.14227	105.28641	42	Other places	Pondok Pesantren Darul Muttaqin	Metro
+-5.14236	105.27711	40	School	Les Baca Tulis Ahe	Ganjar Agung
+-5.14262	105.27769	26	Restaurant	Siap Masak Metro	Jalan Proklamasi 10
+-5.14262	105.27769	31	Shop	Perjatex	Jalan Proklamasi 10
+-5.14262	105.27769	52	Other places	smpmu_attanwir	Jalan Proklamasi 22
+-5.14291	105.27765	59	Car and motorbike	Bengkel Motor CCRT Lophe-Lophe	Metro
+-5.14316	105.24297	30	Other places	Bimbel Al-Fajr	Jl. Arjuna Jl. Raya Trimurjo No.BD 5
+-5.14382	105.27691	31	Other places	Pondok Pesantren Attanwir Ganjar Agung	Ganjar Agung
+-5.14404	105.27748	4	School	Pondok Pesantren Muhammadiyah At Tanwir	Jl. Proklamasi No.01
+-5.14441	105.26822	58	Other places	Alba Jaya Las	Lampung Tengah
+-5.14451	105.29504	11	Hotel	Perum Rindang Lestari Regency	Jalan Letjen Suprapto, Kelurahan Margorejo, Kecamatan Metro
+-5.14466	105.29256	12	Cafe	Pasar caffe sawah metro 16	jalan mawar\n
+-5.14512	105.29370	5	Shop	Metro Phonsel	Jl. Letjend Soeprapto No.69
+-5.14517	105.27836	38	Other places	Folkfucking.mc	Jalan Proklamasi 22
+-5.14534	105.29568	21	Cafe	Kopigue	Jalan Kencana Indah 24
+-5.14549	105.29255	50	Other places	wisata jamur sawah 16B	jln \nmawar
+-5.14554	105.28088	31	Restaurant	Bakso Azzam	Jalan Nusantara
+-5.14555	105.29558	44	Other places	Yayasan Pondok Pesantren Miftahul Ulya	Bar
+-5.14563	105.28114	23	Cafe	Warung Kopi Mbah Sri	Jl. T Pelanjar I
+-5.14569	105.28166	28	Restaurant	UD Mega Jaya	Metro
+-5.14572	105.29581	63	Other places	Benih ikan metro lampung	Jalan Kencana Indah 6
+-5.14572	105.29581	63	Other places	Bibit Patin Kota Metro	Jalan Kencana Indah 6
+-5.14592	105.28809	60	Other places	Gubuk Gulma	Metro
+-5.14641	105.29185	52	Other places	wisata jamur sawah 16B	jln \nmawar
+-5.14644	105.27837	53	Other places	Perjatex	Jl. Nusantara No.4
+-5.14658	105.22240	19	Travel	TPU Tempat Pemakaman Umum Desa Sidorejo Kec Sidomulyo Lampung Selatan	desa Sidorejo kec Sidomulyo Lampung selatan lampung
+-5.14667	105.22400	22	Shop	Akhtaru Art	Jalan Setia II
+-5.14699	105.29222	27	Mosque	Masjid Nurul Iman Margorejo	Metro
+-5.14703	105.29994	31	Other places	SMK Kartikatama 1 Metro	Jalan Kapten P. Tendean 25
+-5.14708	105.27839	18	Restaurant	Lesehan La Arisna	Metro 16a .La Arisna
+-5.14757	105.27621	26	Government office	Kantor Kelurahan Mulyosari	Metro
+-5.14809	105.27849	1	School	SD Negeri 1 Metro Barat	Jl. Piagam Jkt, Ganjaragung, Kec. Metro Barat
+-5.14845	105.25863	27	Shop	Toni Service Elektronik	Lampung Tengah
+-5.14845	105.27416	5	School	Sman 2 Metro	Metro
+-5.14884	105.28714	22	Shop	NADA Konveksi & Sablon	jln.kebangsaan rt 18 rw 05 mulyosari 16b metro barat
+-5.14902	105.27358	13	Shop	Mulyosari 16 Polos Metro Barat	Jl. Mukadimah 57
+-5.14981	105.27042	22	Shop	Mulyosari Boutique	Jl. Piagam Jakarta No 27, Mulyosari 16 Polos, Metro Barat
+-5.15016	105.24614	62	Other places	Benua Cipta Niagatama	Jalan Raya Terbanggi Besar Way Kekah
+-5.15040	105.29776	20	Cafe	Rumah Kue Metro	Jalan Kencana Indah 24
+-5.15040	105.29776	51	Other places	Rumah Herbal Assyifa Metro, Lampung	Metro
+-5.15101	105.22695	8	School	SD N 2 Trimurjo	Trimurjo LK V
+-5.15235	105.29822	27	Shop	Dika Aluminium	Jl. Nusantara I
+-5.15300	105.29275	47	Other places	Perumahan Griya Pratiwi Metro	Jalan Jenderal Soeprapto
+-5.15483	105.25201	42	Other places	SMK	Jalan Bakti ABRI No.01
+-5.15496	105.23316	64	Other places	La Bambou	Lampung Tengah
+-5.15548	105.23110	40	School	TK Aisyiyah Busthanul Athfal Adipuro	Lampung Tengah
+-5.15581	105.23012	47	Shop	Mutiara Fashion	Pasar Trimurejo, Blok D, No. 13, JL. Tegi Neneng - Metro, Tr
+-5.15587	105.22993	47	Restaurant	Toko Jaya Maju	Jalan Melur 30c Pekanbaru
+-5.15647	105.29972	28	School	Kawamata29TC	Jalan Dewi Sartika
+-5.15674	105.29532	41	Other places	Smk Negeri 4 Metro	JL. LETJEND SOEPRAPTO
+-5.15702	105.22965	25	School	Sdn4adipuro	Adipuro
+-5.15715	105.28908	1	School	TK Aisyiyah Sumbersari	Jl. Gembira, Sumbersari Bantul
+-5.15751	105.27988	36	Travel	Nuwo Intan Kota Metro	Imopuro, Kec. Metro Pusat, Kota Metro, Lampung 34124
+-5.15834	105.22735	4	School	SMP Muhammadiyah 1 Trimurjo	Jalan Raya
+-5.15859	105.27840	47	Other places	Assunnah Lampung	Jalan Kelurahan Sumber Sari Bantul 2
+-5.15930	105.22439	52	Other places	Smkn 1 Tegineneng	JL.RAYA TEGINENENG
+-5.16047	105.22490	-16	Gas station	SPBU 24 341 130 Trimurjo	Jalan Raya
+-5.16050	105.29796	27	School	SD Aisyiyah Metro	Mayjend S Parman
+-5.16166	105.29312	55	Other places	Padepokan Paku Alam	Metro
+-5.16210	105.29518	25	Hospital	Puskesmas Bantul	Sumbersari South Metro
+-5.16279	105.29459	3	Shop	Tb.Berkah Bantul	bantul, Sumbersari, Sel
+-5.16343	105.23347	33	Other places	Lingkungan Widoro Kandang	Lk Widoro Kandang Kelurahan Adipuro Kecamatan Trimurjo Lampu
+-5.16384	105.29570	40	Other places	Silkie Record	Metro
+-5.16483	105.23872	39	Car and motorbike	Bengkel Hasan Motor Liman Benawi	Liman Benawi RT 04 RW 02
+-5.16543	105.26215	72	Car and motorbike	R.E Otomotif / R.E Sound Syestem	DEPOK REJO
+-5.16559	105.24979	36	Other places	Tk Nurul Huda Depokrejo	jalam masjid Nurul Huda dusun\n 2 kampung Depokrejo
+-5.16575	105.29396	40	Other places	SLB Negeri Metro	Jl Gatot Kaca, Sumbersari Bantul, Metro Selatan
+-5.16575	105.29396	42	Other places	MAS HERI	Ds.Sumber Sari, Gg.Way Simpur 3, Pekon Rawas
+-5.16642	105.22331	3	Restaurant	Arianzo Buah	Sebrang Pos Polisi Trimurjo, ±500 meter dari Gerbang Tol Met
+-5.16797	105.29713	27	School	SDN 7 Metro Selatan	Metro
+-5.16798	105.22060	12	Government office	Gerbang Tol Tegineneng Timur	Pesawaran
+-5.17260	105.21858	52	Other places	Hendra juanda	Dsn 3 raja bungsu. Batanghari ogan
+-5.17290	105.21324	55	Other places	Smkn 1 Tegineneng	JL.RAYA TEGINENENG
+-5.17429	105.21574	1	Mosque	Masjid Nurul Iman Rajabungsu	JL. Raya Metro, RT. 07 RW. 03, Tegineneng, Pesawaran
+-5.17768	105.20888	54	Other places	Smkn 1 Tegineneng	JL.RAYA TEGINENENG
+-5.18340	105.23133	17	Government office	Asa masyarakat dusun Jelujur Desa Rulung Mulya	MASJID AL-HIDAYAH JELUJUR

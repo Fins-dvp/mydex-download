@@ -1,0 +1,551 @@
+-6.70000	106.96298	20	Hotel	Villa Putri	Jalan Asia Afrika
+-6.70001	106.96242	5	Hotel	Villa Manis	Cisarua Puncak,bogor
+-6.70001	106.98333	43	Other places	Telaga Warna	Bogor Kabupaten
+-6.70006	106.97089	24	Minimarket	Ghanim Frozen Food	jl. raya puncak tugu utara
+-6.70010	106.92745	27	Restaurant	Liwet pak asep stroberi	Jl. Raya Nagrek
+-6.70012	106.98737	13	Park	Parkiran Masjid At Ta'awun	Jalan Raya Puncak
+-6.70013	106.95759	26	Hotel	Villa Shafa	Jl. Alternatif Gn. Mas No.79
+-6.70013	106.96149	10	Cafe	Kebun Teh Cisarua Bogor	Bogor
+-6.70015	106.94150	46	Other places	Zz stable puncak Bogor	Jln pasir tugu cisarua puncak
+-6.70020	106.98702	16	Hotel	"The Jayakarta "Inn & Villas""	Cisarua, Puncak
+-6.70022	106.98643	26	Restaurant	Warung Mang Ade Puncak - Posko Pesepeda Indonesia	Puncak
+-6.70024	106.98705	26	Restaurant	Soto Mie Bogor Puncak	Bogor
+-6.70024	106.98734	41	Restaurant	Cimory	Jalan Raya Puncak 415
+-6.70026	106.94173	24	Hotel	Homieztplace.Via28	Jalan Ganda Manah 12
+-6.70026	106.97279	16	Sport	Paralayang Puncak Bogor	Puncak Rd No.km. 86
+-6.70028	106.98138	2	Restaurant	Warung Sate & Jagung Bakar H. Ujang	Jalan Raya Puncak
+-6.70029	106.98140	20	Park	Gantole	Jalan raya puncak
+-6.70030	106.97161	34	Hotel	Homsetay bambu	Jl. Nasional 11
+-6.70031	106.96249	29	Hotel	Villa Cantik	Unnamed Road
+-6.70033	106.95438	38	Hotel	VILLA Abu Nabil	Bogor Kabupaten
+-6.70035	106.95439	26	Hotel	Villa Gardenia by Vilarian	selatan Jl. Rawa Dalang, RT.02 rw12
+-6.70037	106.94312	6	School	SD Negeri 02 Cibeureum	Jl. Pasir Tugu No.RT. 01/05
+-6.70038	106.95728	13	Hotel	Villa Shaffa,sampay,puncak	Bogor
+-6.70040	106.95753	31	Hotel	Villa Taraf	Jl. Alternatif Gn. Mas
+-6.70043	106.99131	23	Cafe	Warung Starbak Kopi - Puncak	Cisarua
+-6.70043	106.99166	27	Shop	iBox Senayan City	Bogor
+-6.70044	106.98666	38	Other places	Bukit Kebun Teh Rindu Alam	Jalan Raya Puncak
+-6.70044	106.99417	25	Cafe	Warung Kopi Sunda	Jalan Raya
+-6.70048	106.96973	14	Mosque	Masjid Besar Al Jabal	Tugu Selatan Puncak
+-6.70048	106.99189	16	Restaurant	Nasi Goreng Kambing Kebon Sirih	Jalan Raya
+-6.70050	106.90380	5	Hotel	Jasmine Palace	Jl. Taman H. Edi Salim
+-6.70056	106.96784	11	Hotel	Wisma Grafika	Jl. Tegalpanjang No.Km 86
+-6.70057	106.99139	28	Hotel	Grand Ussu Hotels and Convention Puncak	Jl. Raya Cisarua Puncak
+-6.70057	106.99193	21	Car and motorbike	Astra Daihatsu Cipanas	Jalan Raya Cipanas 10
+-6.70058	106.99167	30	Restaurant	Rumah Makan Puncak Minang	Puncak Rd North Tugu Cisarua
+-6.70058	106.99177	9	Hotel	Hotel Rizen Priemere	Jalan Raya Puncak KM77
+-6.70059	106.94537	30	Hotel	Villa Cemara 108	Bogor Kabupaten
+-6.70062	106.99157	21	Hotel	Beach Pool - Hotel Seruni 3	Jl.Pirus Kp.Baru Tegal Cibeureum
+-6.70062	106.99345	22	Restaurant	Area Parkir Restoran Rindu Alam	Restoran Rindu Alam
+-6.70065	106.95729	27	Hotel	Villa Citra Perdana 8	Jl. Sukamaju
+-6.70067	106.99155	19	Government office	Bakso @Puncak sebelah Patung Pramuka	Jalan Raya Puncak sebelah Patung
+-6.70071	106.99152	1	Restaurant	Sate Kiloan PSK	Jalan Raya Puncak KM 77
+-6.70072	106.99418	34	Other places	Danau Telaga Warna	Bogor
+-6.70073	106.95708	20	Hotel	villa opulentia	jl.gandamanah no rt 003/12 , tugu sel.,kec.cisarua,kabupaten
+-6.70076	106.94245	19	Hotel	Villa Permata Cisarua	Jl. Pasir Tugu No.17
+-6.70076	106.95709	28	Hotel	Vay Nhanh Trong Ngày	Bogor
+-6.70076	106.97198	30	Other places	Plataran Puncak Villas	Jl. Raya Puncak KM 85, Desa Tugu Selatan, Cisarua, Bogor, Ja
+-6.70077	106.99207	16	Hotel	Puncak Pass 1. Jawa Barat	Cianjur
+-6.70077	106.99305	65	Other places	Rindu Alam Bike Park	Cianjur
+-6.70079	106.95717	37	Hotel	Villa Al Jud	Jalan Raya Puncak, RT.03/RW.11
+-6.70080	106.99075	26	Restaurant	Tahu Sumedang Renyah	Jalan Raya Puncak Pass
+-6.70083	106.97186	62	Other places	Diantara kebun teh	Jalan raya puncak
+-6.70084	106.95707	7	Hotel	villa rehan	Jl.Gandamanah
+-6.70086	106.98640	35	Travel	Wisata Camping Mandalawangi	Jl. Raya Cibodas Cianjur
+-6.70092	106.98692	21	Restaurant	Kedai Jagung Bakar	Puncak
+-6.70096	106.96684	24	Hotel	Villa Griya Wiguna	Bogor Kabupaten
+-6.70097	106.99110	16	Restaurant	Warung H. Entis	Jalan Raya Puncak
+-6.70101	106.99103	29	Restaurant	Warung Nuansa Alam	Bogor
+-6.70102	106.95730	21	Hotel	Villa Alesta Puncak Bogor	Jalan Alternatif Gunung Mas 79
+-6.70102	106.98491	42	Other places	Villa Evergreen Puncak Bogor	Bogor
+-6.70105	106.97550	50	Other places	Wisma Agra Mulya	Cisarua
+-6.70119	106.96011	50	Other places	Rumis BI Merpati (Puncak-Cisarua)	Jl raya puncak - cisarua
+-6.70119	106.96805	31	Hotel	Noctua Tugu Villa Puncak	Jln. Raya Cisarua Tugu
+-6.70126	106.99388	45	Other places	Gunung Kencana, Telaga Warna, Puncak, Jawa Barat	Cianjur
+-6.70128	106.95721	37	Other places	Villa lembah cisampay	Jalan Raya Puncak
+-6.70135	106.93599	25	Other places	Gayatri Mountain Adventure	Citeko Cisarua Bogor Jawa Barat
+-6.70135	106.93599	29	Other places	Gayatri Mountain Adventure	Citeko Cisarua Bogor Jawa Barat
+-6.70138	106.94547	28	Park	Pesona Adventure	Jalan Taman Safari Raya 106
+-6.70146	106.94598	42	Hotel	Villa Kumbang	Jl. H.M Nur No.106, RT.03/RW.07
+-6.70146	106.96224	11	Hotel	Vila Romantik	Bogor Kabupaten
+-6.70147	106.99280	14	Restaurant	Bumi Aki Restaurant	Puncak Rd 59
+-6.70149	106.99297	3	Restaurant	Restoran Rindu Alam	Jalan Raya Puncak KM 79
+-6.70154	106.99267	46	Other places	Rindu Alam, @Pas7el Family ( Puncak, West Java )	Cianjur
+-6.70156	106.94520	29	Other places	Resort Prima Cisarua	Jl. Kapten Harun Kabir No.44
+-6.70158	106.91486	25	Hotel	Villa Napitu	Bogor Kabupaten
+-6.70163	106.99294	14	Restaurant	Asstro Passna Puncak	Jl. Raya Puncak No.Km. 89, Tugu Sel., Kec. Cisarua, Kabupate
+-6.70164	106.99118	33	Cafe	Warung Bikers	Jalan Raya Puncak
+-6.70167	106.99247	43	Travel	Stasiun Repeater Sungai Sumbul	Bogor
+-6.70170	106.99599	50	Other places	Kampoeng Awan	Bogor
+-6.70177	106.94678	2	Hotel	villa venus	Jl. Taman Safari, RT.02/RW.07
+-6.70184	106.95724	25	Hotel	Villa Restu	Jl.Gandamanah
+-6.70186	106.94810	16	Restaurant	Pine Deli	Pesona Alam Hotel
+-6.70186	106.96236	14	Hotel	Villa Puri Indah 2	Bogor Kabupaten
+-6.70189	106.93499	39	Other places	Annapurna Resort Puncak	Jalan Cibeureum
+-6.70191	106.94810	38	Other places	The Lake House - Pesona Alam Resort Puncak	Cisarua
+-6.70192	106.94811	10	Hotel	TerraSuaka at Pesona Alam Sedayu	Jalan Taman Safari No. 101, Kp. Baru Tegal. Desa Cibeureum C
+-6.70192	106.94811	28	Restaurant	YellowChicken	Jalan Taman Safari 101
+-6.70192	106.94814	16	Hotel	Villa Ragal (Cisarua-Puncak, West Java)	Puncak
+-6.70192	106.94814	33	Other places	Odetta Villa	Citeko, Cisarua, Bogor Regency, West Java 16750
+-6.70192	106.94814	5	Hotel	Resort Prima Cisarua	jalan taman safari indonesia
+-6.70192	106.94814	52	Other places	Villa Agung	Villa Agung
+-6.70192	106.94814	9	Hotel	Gardena Resort & Hotel	Jl. Megamendung, Cilember, Kec. Cisarua, Bogor, Jawa Barat 1
+-6.70192	106.96706	23	Hotel	Villa Anne	Jl.Tegal Panjang No.Rt 01/04
+-6.70193	106.98425	11	Hotel	Talita Resort, Ciloto Puncak	puncak bogoe
+-6.70193	106.98425	14	Hotel	Villa Teras Air Puncak Bogor	Taman Safari Komplek Bumi, Jl. Terobosan, Citeko, Kec. Cisar
+-6.70193	106.98425	15	Hotel	Villa Rasamala Puncak Bogor	Taman Safari Komplek Bumi, Jl. Terobosan, Citeko, Kec. Cisar
+-6.70193	106.98425	16	Hotel	Wisma Tugu Perhubungan	Jalan Raya Puncak
+-6.70193	106.98425	22	Restaurant	Area Parkir Restoran Rindu Alam	Restoran Rindu Alam
+-6.70193	106.98425	29	Other places	Gantole Puncak Pass	Puncak Gantole
+-6.70193	106.98425	36	Hotel	villa murah puncak bogor	Andi tour puncak Villa murah puncak
+-6.70194	106.94813	13	Restaurant	The Lake House	Jl. Taman Safari No.101. C
+-6.70195	106.95600	16	Hotel	Villa RTF	Jl.Gandamanah No.75A
+-6.70199	106.99590	26	Other places	Telaga Warna Resort & Resto	Puncak Rd No.KM 90
+-6.70201	106.98444	29	Sport	Take Off Paralayang Puncak	Bogor Kabupaten
+-6.70204	106.98055	45	Park	Puncak Raya Gunung Mas	Bogor Kabupaten
+-6.70208	106.98445	44	Other places	Kebun Teh Puncak Bogor	Cianjur
+-6.70208	106.98457	16	Park	Gantole Hill, Cisarua-Puncak	Jl. Raya Puncak,Bogor,Jawa Barat
+-6.70209	106.98459	44	Other places	Paralayang Puncak Bogor	Puncak Rd
+-6.70209	106.98461	13	Mosque	Mesjid Atta'awun Jl Raya Puncak Bogor	mesjid attaun puncak
+-6.70210	106.96096	35	Hotel	Villa Liesa	Jl. Pra Asia Afrika
+-6.70212	106.98447	29	Hotel	Flypuncak Air	Jl. Venue Paralayang
+-6.70221	106.97800	32	Park	Taman Safari Night, Jalan Raya Cisarua Puncak	Bogor
+-6.70222	106.98083	7	Hotel	Taman Wisata Riung Gunung	Jalan Raya Puncak Cisarua
+-6.70225	106.94785	33	Cafe	Club Huis	Jalan Taman Safari 101
+-6.70225	106.99359	26	Restaurant	Warung Sate Erna	Jalan Raya
+-6.70226	106.98069	46	Other places	Riung Gunung	Puncak Rd
+-6.70229	106.95640	5	Hotel	Villa nusantara	Taman wisata matahari
+-6.70229	106.99361	1	Restaurant	Puncak Asri	Puncak Rd No.Km 88
+-6.70243	106.95741	33	Hotel	Villa omar	Bogor Kabupaten
+-6.70243	106.98143	9	Restaurant	Nilagiri Resto	South Tugu, Cisarua, Bogor Regency, West Java
+-6.70248	106.95078	2	Cafe	Asmaralaya Coffee	asmaralaya Coffee, Jln.Taman Safari,Cibeureum Kecamatan Cisa
+-6.70248	106.95078	5	Hotel	Pertiwi Village	Jalan Taman Safari Kp. Paragajen RT/RW 002/006, Cibeureum, K
+-6.70248	106.95078	5	Restaurant	Cafe & Resto Rumah Mesir مقهى ومطعم البيت المصري	Jl.Taman Safari Cibeureum Cisarua Bogor
+-6.70259	106.95074	49	Travel	Zain Tour Travel	Jalan Taman Safari 2
+-6.70259	106.96592	16	Hotel	Villa Tamara	Bogor Kabupaten
+-6.70261	106.95081	9	Hotel	Villa Alam	Jl. Taman Safari No.2
+-6.70261	106.99377	25	Restaurant	Kedai Puncak Sejati	Jalan Raya
+-6.70270	106.96655	7	Hotel	Villa Bunny Flowers ~ Puncak	Jln. Tegal Panjang, Gunung Mas, Puncak
+-6.70271	106.94545	70	Other places	Villa 45	Jl. H.M Nur No.45
+-6.70276	106.94792	16	Cafe	Pesona Alam Cafe	Perum pesona alam kng ruko no. 12A cipari cigugur
+-6.70285	106.97495	29	Restaurant	saung riung - kota bunga	cipanas
+-6.70289	106.92223	53	Other places	Graha Qur'an Wadi Mubarak	Islamic Center Wadi Mubarak
+-6.70293	106.99366	18	Restaurant	Pondok Raos	Jalan Raya Puncak
+-6.70293	106.99380	25	Restaurant	saung abnh	Jl. Raya Puncak - Gadog
+-6.70294	106.93880	61	Other places	Holstein Farmstay	Jl. Citeko Panjang, Citeko, Cisarua
+-6.70296	106.99373	14	Cafe	Dara Cafe Puncak	Puncak
+-6.70297	106.96654	7	Hotel	Villa Bunny Flowers ~ Puncak	Jln. Tegal Panjang, Gunung Mas, Puncak
+-6.70303	106.94799	11	Cafe	Club Huis - Pesona Alam Resort	Jl. Taman Safari No.101 . B
+-6.70306	106.95939	16	Hotel	Villa Pesona Bambu	Jl.Gandamanah No.70
+-6.70310	106.94595	26	Hotel	Villa 87	Jl. H.M Nur No.80
+-6.70314	106.95715	10	Hotel	Villa Santafi	Bogor Kabupaten
+-6.70322	106.99440	40	Other places	Kebun Teh Puncak Cisarua, Bogor	Bogor
+-6.70323	106.93924	14	Hotel	Villa Rasamala Puncak Bogor	Taman Safari Komplek Bumi, Jl. Terobosan, Citeko, Kec. Cisar
+-6.70323	106.93924	14	Hotel	Villa Teras Air Puncak Bogor	Taman Safari Komplek Bumi, Jl. Terobosan, Citeko, Kec. Cisar
+-6.70323	106.93924	34	Hotel	Sewa Villa Puncak	Taman Safari Komplek Bumi, Jl. Terobosan, Citeko, Kec. Cisar
+-6.70333	106.99386	43	Restaurant	Rumah Makan Ampera Masakan Padang	Jalan Raya Puncak KM 76
+-6.70336	106.93884	26	Other places	Bromelia Resort	Jl. Citeko Panjang
+-6.70336	106.94342	40	Hotel	Villa Amir	Bogor Kabupaten
+-6.70338	106.97231	51	Other places	KebunTeh Gunung Mas	Bogor Kabupaten
+-6.70340	106.95821	16	Hotel	Villa HD	Jl. Alternatif Gn. Mas No.17
+-6.70344	106.94553	16	Hotel	Fourty Six Valley	Jl. H.M Nur No.46
+-6.70349	106.91426	16	School	iNest Education	Jl. Lembah Nendeut, kp.warung, karet, Kec. Megamendung, Kabu
+-6.70349	106.95138	9	Hotel	TerraSuaka at Pesona Alam Sedayu	Jalan Taman Safari 101
+-6.70350	106.94552	14	Hotel	Amaryllis Boutique Resort	Alan Taman Safari Tugu Selatan Cisarua
+-6.70358	106.99397	28	Restaurant	Pecel Lele Sate Kelinci	Jalan Raya Puncak KM 70
+-6.70361	106.94984	39	Other places	Casa de Monique Glamping Resort	Bogor Kabupaten
+-6.70361	106.94984	45	Other places	Camping Gayatri	Kp, Jl. Citeko Panjang, RT.03/RW.09, Citeko, Kec. Cisarua, B
+-6.70361	106.94984	48	Other places	Hotel Seruni	Jl. Pirus, Kampung Baru Tegal Cibereum
+-6.70362	106.95123	27	Restaurant	YellowChicken	Jalan Taman Safari 101
+-6.70364	106.95135	2	Restaurant	The Banyan Restaurant	Jalan Taman Safari No.101
+-6.70368	106.95115	0	Hotel	Pesona Alam Resort & Spa	Jl. Pesona Alam Sedayu No.101 A
+-6.70374	106.94273	10	Hotel	Villa Almultaqa	Bogor Kabupaten
+-6.70383	106.94319	35	Other places	Pondok Pesantren Al-Jazary	Villa Prabuputragus Cisarua
+-6.70397	106.94382	11	Hotel	Villa Ruby Pen's	Jl. Taman Safari
+-6.70402	106.95152	15	Hotel	Pesona Alam The Villas	Pesona Alam Resort
+-6.70403	106.97060	35	Other places	Pintu masuk Agrowisata Gunung mas	Jl. Pangrango Tugu Selatan
+-6.70404	106.94327	19	Hotel	Villa 354 Bawah (JohnKay)	Jalan Raya Puncak 4
+-6.70417	106.97046	61	Other places	family camp	Bogor Kabupaten
+-6.70430	106.99433	28	Cafe	Tahu Sumedang Renyah Puncak Pass	Talaga Warna Puncak
+-6.70433	106.99390	15	Restaurant	POSKO MTB Indonesia @ warung mang Ade PUNCAK	Jl Raya Puncak
+-6.70435	106.97021	44	Other places	Tea Corner Gunung Mas	Jl. Pangrango
+-6.70436	106.97018	42	Other places	Gunung Mas Bogor	Jl. Raya Puncak -Cisarua Bogor
+-6.70438	106.99382	28	Cafe	Alam sari cafe	Puncak
+-6.70438	106.99409	16	Hotel	Puncak Pass 1. Jawa Barat	Cianjur
+-6.70438	106.99416	39	Cafe	Warung cepi	Jl. Nasional No.11
+-6.70440	106.97023	29	Other places	Kebun Teh, Gunung Mas	Cisarua
+-6.70441	106.97018	37	Other places	Newra Agro Adventure	Kawasan Wisata Gunung Mas Jl. Pangrango, Gunung Mas, Kec. Ci
+-6.70446	106.95099	21	Hotel	Vila Pesona Alam	Jl. Taman Safari No.101
+-6.70455	106.99377	15	Hotel	Villa Teras Air Puncak Bogor	Taman Safari Komplek Bumi, Jl. Terobosan, Citeko, Kec. Cisar
+-6.70455	106.99377	16	School	Petroleum Technical School - Petrotekno	Jl. Poros Puncak Pass
+-6.70455	106.99377	36	Hotel	villa murah puncak bogor	Andi tour puncak Villa murah puncak
+-6.70459	106.97055	28	Park	Taman Rekreasi Dan Bermain	Perkebunan Teh Gunung Mas Puncak
+-6.70461	106.94587	19	Hotel	Villa Dian Sari	Jl. H.M Nur No.99
+-6.70468	106.95168	0	Hotel	The Botanica Sanctuary	Jl. Taman Safari No.101
+-6.70483	106.99380	38	Hotel	Hotel di Puncak	Jalan Raya Puncak Km. 83 3
+-6.70484	106.94449	18	Hotel	Villa 33	Jl. Djarum No.101
+-6.70484	106.95172	4	Restaurant	Gyu steak house	Jl. Taman Safari No.101
+-6.70485	106.99402	2	Hotel	The Anty Resort Puncak Cisarua Bogor	Jalan Ciburial 2
+-6.70485	106.99402	20	School	Cisarua puncak bogor	jln raya puncak cibogo mega mendung
+-6.70485	106.99402	26	Hospital	Klinik MH.Thamrin	Jalan raya puncak
+-6.70485	106.99402	26	Hotel	Kang Arif Villa Cisarua Puncak	Cianjur
+-6.70485	106.99402	28	Hotel	Valora Villas	Puncak Cisarua
+-6.70485	106.99402	32	Sport	Koroway	Jalan Raya Puncak
+-6.70485	106.99402	35	Hotel	Villa cisarua	jlan raya puncak
+-6.70485	106.99402	35	Other places	BUKIT SAUNG Geulis	Jalan Raya taman safari
+-6.70485	106.99402	42	Other places	Vimala hills	Cianjur
+-6.70485	106.99402	45	Other places	Halimun Puncak Sablon	Jalan Raya Puncak
+-6.70485	106.99402	46	Other places	Villaku Puncak	Taman Safari Komplek Bumi, Jl. Terobosan, Citeko, Kec. Cisar
+-6.70485	106.99402	7	Restaurant	Fairouz Restaurant Puncak	Jalan Raya Puncak 66
+-6.70488	106.99402	-22	Rest area	Rest Area Bang Ben	Jl. Raya Puncak Cisarua Bogor
+-6.70488	106.99402	11	Hotel	VILLA" & RESORT di PUNCAK	jln.raya puncak cisarua
+-6.70488	106.99402	12	Cafe	Garden Resto Cisarua	Jalan Raya Puncak 84
+-6.70488	106.99402	14	School	YPC Cisarua	Jalan Raya Puncak Cisarua
+-6.70488	106.99402	19	Hotel	Griya Astoeti Hotel	Jln. Raya Puncak Km. 79.3, Cisarua
+-6.70488	106.99402	19	Hotel	Hotel Graha Dinar	CISARUA PUNCAK
+-6.70488	106.99402	23	Cafe	Roti bakar vin	jl.Raya puncak cisarua dpn Bank Bri
+-6.70488	106.99402	25	Sport	Puncak Fitness _GYM	jl. raya puncak sampay km . 83 tugu utara,CISARUA-BOGOR
+-6.70488	106.99402	26	Restaurant	Rm. Singgalang	Jln.raya puncak cisarua (pafesta)
+-6.70488	106.99402	27	Cafe	Automobile USA	jl.raya pasir muncang kp pasir kaliki KM 62 dekat kantor MA
+-6.70488	106.99402	27	Hotel	Bukit Nostalgia	Jl Raya Puncak Cisarua Bogor
+-6.70488	106.99402	28	Sport	Bukitduabelas Eduventure	Cipanas -Puncak
+-6.70488	106.99402	29	Hotel	Tjokro Hotels and Villa	Jl. Raya Puncak KM. 84 Kp. Baru jeruk, Tugu Utara, Cisarua
+-6.70488	106.99402	34	Other places	LPQ Al-Muqsith	Jl.Raya Puncak Km 83,4 Tugu Utara Cisarua
+-6.70488	106.99402	45	Travel	Bintang adventure	jl Raya puncak cisarua Bogor
+-6.70488	106.99402	5	Hotel	Villa puncak	Jl. Raya Puncak Cisarua Bogor
+-6.70488	106.99402	7	Hotel	The Rizen Hotel	Jl. Raya Puncak No. Km 83 Cisarua
+-6.70491	106.99395	14	Hotel	"The Jayakarta "Inn & Villas""	Cisarua, Puncak
+-6.70491	106.99395	19	Hotel	Grand Dafam Cisarua Bogor	Jl Raya Puncak KM 84 Cisarua Puncak Bogor Jawa Barat
+-6.70491	106.99395	19	School	Taman Wisata Matahari - Ayby Management	jl. raya puncak km 77 cisarua puncak
+-6.70491	106.99395	23	Cafe	TEXAS 99	Jl. Raya Puncak Lembah Nyiur Cisarua-Bogor
+-6.70491	106.99395	26	Hotel	Villa kawasan tugu cisarua	Jalan raya puncak km 84 tugu utara cisarua bogir
+-6.70491	106.99395	3	Hotel	Paguyuban Hotel & Villa Puncak Cisarua	puncak cisarua
+-6.70491	106.99395	49	Travel	PT. Sultan Tour & Travel	Jalan Raya Puncak 2
+-6.70491	106.99395	7	Hotel	Green Valley Puncak	Jalan Raya Puncak 66
+-6.70492	106.99471	52	Other places	Gedung Nusantara V DPR/MPR RI	Jakarta
+-6.70495	106.95867	19	Hotel	Villa D'Sri	Jl. Alternatif Gn. Mas No.18
+-6.70501	106.94590	12	Hotel	Villa Anthurium	Jl. Taman Safari No.18
+-6.70510	106.99367	35	Cafe	Café M.Oten	Pacet, Puncak Pass
+-6.70513	106.95184	14	Hotel	The Botanica Hotel	Jln Taman Safari no 101
+-6.70513	106.95184	14	Restaurant	The Garden Brasserie	The Botanica Hotel
+-6.70526	106.94130	24	Hotel	Villa Joglo Maison	Bogor Kabupaten
+-6.70528	106.92152	50	Other places	Villa Elbrus	Jl. Lembah Nendeut No.RT 05/04
+-6.70528	106.99139	40	Other places	Gunung Mas	Cianjur
+-6.70534	106.97042	43	Shop	Giant Cimanggis	Jalan Raya Bogor KM. 31
+-6.70536	106.99454	17	Park	Taman Wisata Alam Jember	Puncak Rd Ciloto Cipanas
+-6.70542	106.95706	29	Hotel	Villa Harley	Jl. Alternatif Gn. Mas No.18
+-6.70546	106.94695	51	Other places	villa lumina	kp ciberem taman safari
+-6.70548	106.94311	28	Hotel	Villa kuning	Unnamed Road
+-6.70552	106.94362	23	Hotel	Villa Bahenol	Bogor Kabupaten
+-6.70561	106.94621	21	Hotel	Villa RAN	Jl. Taman Safari Gg. Villa Aneka 2
+-6.70563	106.94360	10	Hotel	The View Villa	Jl.Djarum, Kp.Joglo, RT.004/005
+-6.70566	106.99481	28	Restaurant	Segar Alam	Jalan Puncak
+-6.70567	106.96701	14	Hotel	pangrango 9	Argo Wisata Gunung Mas
+-6.70572	106.94627	17	Hotel	Villa Aneka	Jl. Taman Safari &, Jl. Taman Safari Gg. Villa Aneka 2
+-6.70576	106.94141	11	Hotel	Villa Tebat Gunung Cisarua	Bogor
+-6.70578	106.99452	32	Restaurant	Rumah Makan Kurnia 1	Cianjur
+-6.70580	106.99473	17	Restaurant	Warung Sate Erna 1	Jalan Raya Puncak, Tugu Selatan, Cipanas, Sindanglaya, Cianj
+-6.70581	106.99477	7	Restaurant	Warkop Patra 82	Jalan Raya Puncak Tugu Selatan Cipanas Sindanglaya Cianjur
+-6.70587	106.99397	50	Travel	Puncak Bogor	Jl. Raya Puncak Tugu Selatan Km 83 Cisarua Bogor
+-6.70587	106.99402	13	Cafe	Pallet Cafe	Jl.Raya Puncak KM90, Tugu Selatan, Cisarua Bogor
+-6.70587	106.99402	18	Hotel	Raziq Villa	New green valley hotel\njln Raya Puncak komplek evergreen de
+-6.70588	106.96567	27	Restaurant	A&W Itc Permata Hijau	Bogor
+-6.70591	106.95953	8	Hotel	BungaBunga Villa	Jl. Raya Puncak Tugu Indah
+-6.70599	106.94565	5	Hotel	Hotel Lembah Safari	Jl. Taman Safari No.116, Cibeureum, Kampung Baru, Cisarua
+-6.70601	106.95805	21	Hotel	Villa Mega Rosa	Jl. Alternatif Gn. Mas No.18
+-6.70611	106.94301	15	Hotel	Villa Dahlia	villa Dahlia
+-6.70613	106.91849	35	Other places	Pangrango Outbound & Adventure Camp	kampung lemah nendeut, desa sukagalih
+-6.70613	106.93818	3	Cafe	Nuansa Senja Cafe & Cabin	Jl. Citeko Panjang
+-6.70617	106.95088	26	Hotel	Villa Walikota	Unnamed Road
+-6.70620	106.93358	31	Other places	Pesantren Thursina YBM - Tahfizh Entrepreneur	Kp. Joglo, Cibeureum, Cisarua
+-6.70620	106.93358	38	Other places	Seruni Hotel The Fountains Hotel	Jl. Pirus, Cibeureum, Kec. Cisarua, Kabupaten Bogor, Jawa Ba
+-6.70620	106.93358	46	Hotel	Cisarua Farm Villa	Cibeurem Cisarua
+-6.70624	106.94332	17	Hotel	Villa Riri	Bogor Kabupaten
+-6.70627	106.96760	11	Hotel	Villa Pangrango	Villa Pangrango Gunung Mas Puncak
+-6.70633	106.94193	37	Hotel	Stagvilla	Jl. Arminah Kon Blok Kp. Baru
+-6.70640	106.94854	50	Travel	Zain Tour and Travel	Jalan Taman Safari Paragajen
+-6.70640	106.95897	37	Hotel	Villa Efansa	No Jl. Alternatif Gn. Mas No.9
+-6.70643	106.94619	19	Hotel	Villa 116	Jl. Taman Safari No.116
+-6.70643	106.94852	35	Hotel	Villa Zain	Jl. Taman Safari
+-6.70651	106.94386	17	Hotel	Villa Bumina Ayi 1	Bogor
+-6.70653	106.99361	40	Other places	Puncak Pass Resort, Cianjur - Jawa Barat	Bogor
+-6.70654	106.94329	11	Hotel	Vila Grap	Kampung Joglo, samping Taman Safari
+-6.70661	106.94314	20	Hotel	Villa lenie	Jalan Taman Safari 6
+-6.70663	106.96848	29	Hotel	Log Cabin Tugu Selatan	Jl.pangrango
+-6.70663	106.99293	72	Travel	Piknik Poppy	cipanas
+-6.70673	106.94330	17	Hotel	( Gen-X )Villa New Massa	Kp. Joglo, Jl. Taman Safari, RT.04/RW.05
+-6.70679	106.96888	39	Other places	Bobocabin Gunung Mas	Bobocabin Gunung Mas
+-6.70681	106.99359	52	Other places	Outbound Puncak Bogor	Jl Raya Puncak Desa Cilember Kp Kemanggede
+-6.70685	106.95831	24	Hotel	Villa Puri Indah 1	villa Puri indah 1, Jl. Pra Asia Afrika kp baru karamat No.R
+-6.70689	106.96763	39	Other places	Wisata agro Gunung Mas PTP VIII	Bogor Kabupaten
+-6.70696	106.99331	14	Cafe	Molinari Caffe Puncak pass	Jl. Raya Punyak Km 90 Sindanglaya Cianjur Jawa Barat Indones
+-6.70697	106.94620	28	Hotel	Hotel Seruni Office Center	Bogor
+-6.70697	106.94620	29	Other places	Gopuncak	Jl. Kapten Harun Kabir No. 016, Cibeureum
+-6.70697	106.94620	46	Other places	Sandramaga Village	Jl.Cibeureum Tanjakan,Sinarsari,Kec.Dramaga,Bogor,Jawa barat
+-6.70703	106.94316	16	Hotel	Vila naga	Kp joglo
+-6.70705	106.94181	19	Hotel	Villa Sultan	Jl. Babakan Bunga
+-6.70705	106.94614	27	Hotel	Lapor Pak Bos	Jalan raya ciawi
+-6.70705	106.94614	29	Hotel	Sewa villa puncak	Jalan raya ciawi
+-6.70707	106.94879	26	Hotel	Villa orange cibereum	Bogor Kabupaten
+-6.70709	106.94977	24	Restaurant	E-Yoci Yoghurt Asli Cisarua	Jl. Raya Taman Safari
+-6.70709	106.95003	5	Hotel	Villa Jenis	Jl. Kampung Paragajen
+-6.70709	106.95833	8	Hotel	Airis	Bogor Kabupaten
+-6.70716	106.94965	37	Other places	Cisarua Farm	Jalan Kampung Baru Tegal 1
+-6.70720	106.99352	25	Other places	Puncak Pass Resort	Puncak Rd No.90
+-6.70731	106.96786	34	Park	Perkebunan Teh Gunung Mas	Jalan Raya Puncak, Bogor, Indonesia
+-6.70734	106.94810	43	Hotel	Alaku villa	jalan taman safari desa cibeureum kecamatan cisaru
+-6.70748	106.95950	33	Other places	Harvest Mountain Farm	Jl Perhubungan Tugu Cisarua Puncak
+-6.70750	106.94651	14	Restaurant	Raffles Resto	Jl. Taman Safari No. 6
+-6.70751	106.95952	7	Hotel	Harvest Mountain Farm Guesthouse	kampung baru, Karamat
+-6.70751	106.99242	17	Cafe	Fahrenheit Resto & Cafe	Jl. Raya Puncak KM 85, Kel. Tugu Selatan Kec. Cisarua, Kabup
+-6.70751	106.99242	22	Restaurant	Warpalt Street Food	Jalan Raya Puncak
+-6.70753	106.99585	21	Hotel	Wisma Argasoka Mabes Polri	Cianjur
+-6.70754	106.95962	16	Hotel	Villa Cokro Cisarua Bogor	Jalan Pangrango 2
+-6.70757	106.94603	24	Hotel	Villa Ramadhan	Bogor Kabupaten
+-6.70758	106.95047	46	Hotel	Vilaku1	Bogor Kabupaten
+-6.70760	106.94723	34	Hotel	Villa Fuzi	Bogor Kabupaten
+-6.70768	106.95033	3	Hotel	ID room puncak	8X85+JQP, Jalan Prof. DR. Suhardiman, Tugu Utara, Kec. Cisar
+-6.70775	106.90188	60	Other places	KTH Sadar Tani Muda	Bojong Murni
+-6.70782	106.94627	5	Hotel	Villa Rosewood	Jl. Taman Safari
+-6.70782	106.94987	15	Hotel	Villa Aldo, Cibereum, Taman Safari, Puncak	Bogor
+-6.70786	106.94366	19	Hotel	Villa Emas Safari	Unnamed Road
+-6.70791	106.96455	33	Hotel	Villa Pondokan Gunung Mas	Agrowisata, Jl. Pangrango Jl. Raya Puncak No.KM. 87
+-6.70794	106.96552	14	Sport	Gokart Gunung Mas	Agrowisata, Jl. Pangrango Jl. Raya Puncak - Gadog No.Km 87
+-6.70798	106.94296	8	Mosque	Musala Nur Taufiq	Joglo, Rt. 04 / Rw. 05, Ciberem, Cisarua
+-6.70799	106.94884	7	Hotel	Villa Bukit Athaya	Bogor Kabupaten
+-6.70799	106.99702	31	Hotel	Wisma Mandiri Botol Kecap	Cianjur
+-6.70800	106.95818	24	Hotel	Villa Aswata	Bogor Kabupaten
+-6.70803	106.96602	14	Restaurant	KerenYes Chicken & Burger	Kios UMKM Agrowisata, Agrowisata Gunung Mas, Jl. Raya Puncak
+-6.70804	106.94459	23	Hotel	Melati boutique villa	TAMAN SAFARI (CISARUA)
+-6.70807	106.96571	45	Other places	Gunung Mas Puncak Inn	Puncak Pas
+-6.70811	106.94762	8	Hotel	Pertiwi Village	Bogor
+-6.70814	106.94772	14	Park	Villa Pertiwi, Taman Safari	Bogor Kabupaten
+-6.70817	106.96532	39	Other places	Tea Bridge	Tugu Selatan, Cisarua
+-6.70818	106.94842	7	Hotel	Vila jalur safari	Jl. Taman Safari
+-6.70821	106.94502	18	Hotel	Villa Almultaqa Kawasan Puncak	Villa Alam, Jalan Taman Safari 2
+-6.70821	106.94502	28	Hotel	RAVillas	Villa Alam, Jalan Taman Safari 2
+-6.70822	106.94748	39	Hotel	Rumah Mures	JL Kp. Paragajen, RT 02 RW 06, Cibereum, Cisarua
+-6.70824	106.92697	18	School	Markaz Syariah Pondok Pesantren Agrokultural	Ponpes Agrocultural Al Markaz
+-6.70825	106.94092	10	Restaurant	Kebuli Abu Syeikha & Kopi Sejati	boulevard graha raya, ruko cendana loka, blok G 10 No.08
+-6.70834	106.97639	33	Other places	Mata Air Ciburial	Gunung Mas
+-6.70837	106.94772	8	Hotel	Pertiwi Village	Bogor
+-6.70847	106.94629	12	Restaurant	Rumah Makan Doa Ibu	Bogor Kabupaten
+-6.70848	106.94827	9	Hotel	Villa Aneka Pesona	Jl. Taman Safari
+-6.70848	106.99512	44	Other places	Camping Ground Mandalawangi	Cianjur
+-6.70850	106.94504	15	Hotel	Villa Bundar	Jl. Taman Safari Jl. Raya Puncak
+-6.70851	106.99451	22	Park	Reservasi taman wisata matahari	Cianjur
+-6.70851	106.99451	8	Hotel	The Anty Resort Puncak	The Anty Resort Jalan Ciburial RT.02 RW.05 Tugu Utara Cisaru
+-6.70851	106.99451	8	Hotel	Villa Kayu Batulayang official	Jalan Raya Puncak 6
+-6.70856	106.94594	30	Hotel	Kantor ini villa	Rest area, Jl. Taman Safari
+-6.70856	106.95085	32	Hotel	Villa N	JL Kp. Baru Sierum, Jl. Cibeureum, RT.03/RW.06
+-6.70860	106.94362	8	Hotel	Villa mansari	Jl. Taman Safari kp.joglo No.Rt04/05
+-6.70860	106.94662	5	Restaurant	Lembur Kuring Cibeureum	Jl. Taman Safari No.168
+-6.70877	106.94479	62	Other places	Safari Resort id	Jl. Taman Safari Indonesia, Cibeureum, Cisarua, Indonesia
+-6.70881	106.96783	49	Other places	Tea corner Gunung Mas	Wisata Agro Kebun Gunung Mas
+-6.70882	106.95882	59	Other places	Villa Viona	Bogor Kabupaten
+-6.70887	106.94354	28	Hotel	Villaelhafz3	Bogor Kabupaten
+-6.70900	106.95545	18	Hotel	Villa Rose Puncak	Bogor Kabupaten
+-6.70901	106.94465	39	Other places	Taman Safari Indonesia	Jalan Raya Puncak No. 601
+-6.70908	106.99711	18	Pharmacy	Wisma Kimia Farma	Ciloto
+-6.70909	106.95905	15	Hotel	Villa fiona	Jl. Alternatif Gn. Mas
+-6.70911	106.95238	9	Church	Gereja St. Theresia Lembah Karmel	Lembah Karmel
+-6.70911	106.97319	17	Hotel	Tom's Cabin	Jl. Raya Cibodas
+-6.70912	106.94810	44	Other places	Villa Memory	villa memory, jl.taman sapari .paragajen
+-6.70924	106.99822	45	Hotel	Villa Botol Kecap	Jl. Nasional 11
+-6.70935	106.95131	28	Hotel	Wisma Asri, Cisarua	Bogor
+-6.70936	106.99802	23	Hotel	Villa Jakarta Lloyd Ciloto	Ciloto, Puncak
+-6.70942	106.94343	30	Other places	Villa Art Hill By The Villas 100	Kp. Joglo No.005, RT.004RW
+-6.70942	106.95330	5	Hotel	The Pinewood Lodge & Organic Farm	Jl.Gandamanah No.251
+-6.70958	106.99063	43	Other places	Station Repeater Pasir Sumbul	Jl. Puncak Pass Resort
+-6.70961	106.95838	25	Hotel	Villa Kalista 1 - 4	Bogor Kabupaten
+-6.70962	106.95294	15	Hotel	Pine Wood Hotel	Jalan Gandamanah, Ds. Tugu Selatan, Cisarua, Indonesia
+-6.70964	106.96613	14	Park	Rainbow Slide	Puncak Rd No.km.87, Tugu Selatan, Cisarua
+-6.70965	106.96613	26	Park	Parkir Camping Ground Gunung Mas	Bogor
+-6.70965	106.99815	14	Hotel	Vibes VillaBest puncak	Ciloto Kel., Cipanas, Cianjur, Indonesia
+-6.70965	106.99815	17	Hotel	Villa kotabunga puncak	Cianjur
+-6.70965	106.99815	2	Hotel	Hotel Bukit Indah	Jl. Raya Ciloto 116 Puncak - Cianjur 43255, West Java
+-6.70965	106.99815	49	Other places	Vila Eva Marga Ciloto	Ciloto
+-6.70965	106.99815	54	Beauty and barber	Debby Salon	Kp Puncak Gg. Cangkuang botol kecap ABC Ds. Ciloto
+-6.70973	106.96790	53	Other places	Museum Pabrik Teh Walini	Bogor Kabupaten
+-6.70984	106.94865	2	Hotel	Villa D'Green View	Jl. Taman Safari, Kp. Eldo
+-6.70986	106.94422	14	Hotel	Villa Aman Adem	Cibeureum, Cisarua
+-6.70989	106.95066	23	Hotel	Villa Saung Habib Puncak	Bogor Kabupaten
+-6.70994	106.94781	18	Hotel	Villa Eff Pangrango	Kp,Darusallam, Jl. Taman Safari, RT.03/RW.06
+-6.70995	106.94346	16	Hotel	Villa Saung Incu Bogor	Bogor
+-6.70997	106.94873	17	Hotel	Green10	Kp Paragajen, Jl. Taman Safari
+-6.71012	106.94818	12	Hotel	Villa Esva	Jl. Taman Safari, RT.03/RW06
+-6.71012	106.99628	8	Government office	Wisma Pendawa	Jl. Raya Puncak Km. BD, Jl. Ciloto-Colibah 88, RW.88
+-6.71015	106.96723	11	Restaurant	Restaurant Beranda	puncak cisarua
+-6.71015	106.99829	7	Restaurant	Mamifokobo Café and Kitchen	Jl. Raya Puncak - Gadog No.26
+-6.71019	106.94380	13	Hotel	Villa Pawon Gunung	Bogor Kabupaten
+-6.71022	106.94780	62	Other places	Villa Pesanggrahan Bulog	Bogor Kabupaten
+-6.71027	106.95492	25	Hotel	Villa Amaryllis	Bogor Kabupaten
+-6.71027	106.99907	14	Hotel	VILLA ABN	Jln raya puncak, desa ciloto, kampung bondol, RT 2 RW 2,VILL
+-6.71034	106.96671	5	Park	Taman Kelinci Indjanie Park	Bogor
+-6.71048	106.95184	30	Hotel	Villa JACK	Bogor Kabupaten
+-6.71056	106.94342	42	Other places	Villa Sekar Pangrango	Bogor
+-6.71057	106.95524	1	Hotel	Amaryllis Boutique Resort	Bogor Kabupaten
+-6.71064	106.95128	12	Hotel	Villa Alessa Puncak	Bogor Kabupaten
+-6.71065	106.99515	13	Restaurant	Bukit Indah Puncak Pass	Jalan Puncak Raya
+-6.71070	106.94843	22	Hotel	Villa BaBa	Jl. Taman Safari No.101
+-6.71070	106.99998	43	Other places	Wisma Kemnaker	Cianjur
+-6.71074	106.95114	9	Hotel	Villa Fiore Puncak	Jalan Taman Safari Indonesia
+-6.71078	106.99710	18	Hotel	Wisma Mandiri Miravell	Cianjur
+-6.71081	106.99165	24	Park	Newra Mountain Bike Park	Cianjur
+-6.71083	106.92583	39	Other places	Ci Hanjawar (vattendrag i Indonesien, lat -6,71, long 106,93)	Kuta
+-6.71088	106.99867	35	Hotel	Villa Bis Foods	Jl. Raya Puncak - Gadog No.41
+-6.71092	106.99685	6	Hotel	Hotel Metro Permai Puncak	Cianjur
+-6.71098	106.94692	24	Hotel	Villa disewakan cisarua puncak Bogor	jalan taman safari RT.002,RW.004
+-6.71098	106.99689	25	Hotel	Grandmetropuncak	Jln. Raya Puncak km88, Ciloto
+-6.71099	106.95193	34	Hotel	Villa Moi	Bogor Kabupaten
+-6.71100	106.95311	1	Hotel	Villa Bokiko	Kampung Barusierem RT 03/06
+-6.71101	106.99948	35	Other places	AGRO Campsite Puncak Simun	puncak simun jalan sadamaya desa cibanteng cipanas
+-6.71101	106.99948	47	Other places	ayampelung.cianjur	Jln raya cianjur - cipanas km 5
+-6.71104	106.99968	42	Hotel	villa Pondok 17	Cianjur
+-6.71108	106.99957	35	Hotel	Vila kimia farma	Jl. Ciloto Jl. Raya Puncak
+-6.71109	106.99685	3	Hotel	Grand Metro Hotel	88, Jl. Raya Puncak - Gadog No.KM
+-6.71116	106.94350	7	Hotel	Villa Lereng Pangrango D	Taman Safari
+-6.71123	106.94601	29	Other places	Greenprosa	Taman Safari Cisarua, jalan keluar wisata
+-6.71131	106.96845	13	Mosque	Masjid Al-Bustan	Jalan Puncak Raya
+-6.71148	106.99450	3	Hotel	Pesona Rinjani	Jalan Raya Puncak
+-6.71150	106.99954	30	Hotel	Wisma Argasari	Jl. Raya Puncak - Gadog
+-6.71155	106.99544	11	Hotel	Villa Harapan Masa	Jl. Raya Puncak - Gadog
+-6.71157	106.94328	36	Hotel	Villa DS 15	Kp joglo, RT.04/RW.05
+-6.71157	106.99515	24	Restaurant	Warung Mang Ade Puncak - Posko Pesepeda Indonesia	Puncak
+-6.71163	106.94329	23	Hotel	Villa Nazwa by Storyvillas	Unnamed Road
+-6.71177	106.99585	14	Restaurant	Bumi Aki Heritage Puncak	Jl. Raya Puncak
+-6.71178	106.95612	5	Hotel	Villa Kanaya Cisarua	Bogor Kabupaten
+-6.71179	106.99583	8	Restaurant	Bumi Aki Resto	Jalan Raya Puncak
+-6.71184	106.94411	23	Hotel	Villa Deyosya	Bogor Kabupaten
+-6.71184	106.99588	37	Other places	RM Bumi Nini Puncak	Puncak Rd 259
+-6.71187	106.99585	10	Restaurant	Rumah Makan Saba	Jl. Raya Puncak - Gadog No.259
+-6.71190	106.95160	5	Hotel	Villa Dewi Rosen Heim	Jalan Rosenheim Sireum Cisarua
+-6.71194	106.95154	12	Hotel	Villa Casablanca	Bogor Kabupaten
+-6.71202	106.99753	13	Hotel	Wisma TNI AL Resort.Puncak Pas	Jalan Raya Puncak
+-6.71209	106.99612	27	Cafe	Official Patio Cafe	Jl. Raya Puncak Pass
+-6.71221	106.99664	13	Hotel	Lembah Hijau Villa, Bungallow & Resot	Jl. Raya Puncak
+-6.71253	106.99871	18	Hotel	Wisma Agra Sari - Ciloto	Cianjur
+-6.71255	106.95424	14	Hotel	Hotel Ariandri	Jalan Raya Puncak
+-6.71270	106.94350	36	Hotel	Villa Meilody	Kp.Joglo
+-6.71284	106.95279	10	Hotel	Villa Ambon	PUNCAK BOGOR
+-6.71289	106.95686	13	Hotel	Villa Ajior	Bogor Kabupaten
+-6.71292	106.94888	37	Park	Parkir Taman Safari	Taman Safari Indonesia
+-6.71293	106.99386	27	Other places	Lembah Pasir Sumbul	Jalan Raya Puncak Kp Pangabetah, RT.01/RW.01
+-6.71302	106.94081	39	Other places	Giri Pangrango Camping Ground	Kp. Joglo Cibeureum Kec. Cisarua Kab. Bogor
+-6.71324	106.95312	8	Hotel	Villa Rosenheim Cisarua TamanSafari west java Bogortelp 0816 140 60 25	jl ROSENHEIM. DESA BARU SIREUM TAMANSAFARI CISARUA BOGOR
+-6.71359	106.94447	16	Hotel	Villa Pondok Sekar	Bogor Kabupaten
+-6.71377	106.94756	11	Park	Safari Park, Puncak, West Jawa	Bogor Kabupaten
+-6.71379	106.95315	3	Hotel	Villa Eaden	Jalan Kp.Darussalam Taman Safari, Rt 003/006
+-6.71384	106.95362	30	Hotel	Villa Sky By The Villas 100	Bogor Kabupaten
+-6.71394	106.95314	9	Restaurant	De Summit Resto & View	DE SUMMIT RESTO & VIEW
+-6.71405	106.95435	57	Other places	Jasmine	Jl. Darusalam, RT.003/RW.006
+-6.71407	106.94485	44	Other places	Pesantren Tahfidz and Entrepreneur	Kp Joglo
+-6.71424	106.94419	21	Hotel	Villa Pondok Sekar	Bogor Kabupaten
+-6.71426	106.99760	19	Government office	Pos PGA G.Gede	Ciloto Cipanas Ciloto Cianjur
+-6.71430	106.99976	12	Cafe	Kopi Kabut Wisata Alam Sevillage	Cianjur
+-6.71432	106.94723	2	Hotel	Safari Resort	Jl. Taman Safari Indonesia, Cibeureum
+-6.71432	106.94724	15	Hotel	Villa Teras Air Puncak Bogor	Taman Safari Komplek Bumi, Jl. Terobosan, Citeko, Kec. Cisar
+-6.71439	106.99973	-10	Indomaret	Indomaret Cipanas 2	Indomaret Cipanas 2
+-6.71439	106.99973	24	Hotel	Resort Prima Coolibah	Komplek Villa Coolibah Kav. 332 Cimacan, Cipanas
+-6.71439	106.99973	28	Church	Kapel St. Theresia	Lembah Karmel
+-6.71439	106.99973	3	Hotel	Hotel Grand Metro	Ciloto, Puncak
+-6.71439	106.99973	30	Other places	Mandalawangi Cibodas	PUNCAK CIBODAS
+-6.71439	106.99973	34	Hotel	sewavilla_puncak07	jalan raya puncak hanjawar palasari ,tegallega, villa bukit
+-6.71439	106.99973	34	Other places	Klinik Rabbani	Villa Bougenville Jalan Raya Tegalega Palasari Cipanas
+-6.71439	106.99973	6	Restaurant	Bebek Tepi Sawah Bogor Cabang Ubud	Kawasan Hotel Le Eminence Ciloto Puncak, Jl. Raya Hanjawar N
+-6.71439	106.99973	61	Other places	Erica Bonsai	Sukanagalih Cipanas
+-6.71439	106.99973	65	Other places	Toz Land	Puncak, Bogor
+-6.71443	106.95584	29	Hotel	Villa Orchid	Kp.darusalam, RT.03/RW.06
+-6.71462	106.94405	39	Other places	Villa Safier	Bogor Kabupaten
+-6.71489	106.94348	41	Other places	Villa Top View	Jl. Taman Safari Indonesia
+-6.71516	106.94299	32	Other places	Bukit joglo	Bukit joglo
+-6.71518	106.94348	34	Hotel	Villa Melayang	Taman Safari, Kp.joglo
+-6.71520	106.99953	18	Park	Perempatan Jalan Kebun Raya Cibodas	jalan kebun raya cibodas
+-6.71520	106.99953	23	Hotel	Villa Jakarta Lloyd Ciloto	Ciloto, Puncak
+-6.71520	106.99953	47	Other places	Mutiara Campground	Jl. Raya Cibodas
+-6.71520	106.99953	52	Other places	Puncak sunmori	Puncak bogor
+-6.71525	106.99939	40	Travel	Sevillage	Ciloto Kec. Cipanas
+-6.71530	106.99939	6	Park	Wisata Alam Sevillage	Wisata Alam Sevillage, Jl. Ziwa Besar, Kp. Parabon, Ciloto
+-6.71542	106.94279	27	Hotel	Villa Zalisni	Jalan Cibeureum Kampung Joglo RT.TR 04, RW.05
+-6.71549	106.94695	28	Hotel	Zebra cottage, Taman Safari Lodge	Bogor Kabupaten
+-6.71550	106.94688	16	Park	Caravan Taman Safari Indonesia	Cisarua, Bogor
+-6.71553	106.94329	15	Hotel	Villa AFY	Bogor Kabupaten
+-6.71562	106.94688	38	Other places	Caravan Camping Ground	Taman Safari Indonesia
+-6.71562	106.94688	42	Other places	Caravan 11 Safari Garden	Taman Safari
+-6.71564	106.94701	15	Hotel	Hotel Safari Lodge - Taman Safari Indonesia	Bogor
+-6.71570	106.95501	26	Hotel	Villa Berrarocha	Cisarua
+-6.71571	106.94687	39	Other places	Safari Lodge & Caravan	Taman Safari Indonesia
+-6.71582	106.94359	16	Hotel	Villa tania	Kampung Joglo, Kel.Cibeureum, Kec.Cisarua, Bogor
+-6.71648	106.94942	25	Shop	Bintaro Plaza	Bintaro Sektor 3
+-6.71729	106.95009	15	Park	Wahana bermain taman safari cisarua	Cisarua - bogor
+-6.71731	106.95004	28	Hotel	VILLA GAMMA (alfa resort hotel & conference)	Ciburial Kp.Baru Jeruk. Desa Tugu Utara , Cisarua
+-6.71732	106.94973	30	Other places	Baby Zoo	Taman Safari Indonesia
+-6.71740	106.94950	30	Other places	Citeko Tahfidz Camp	Jalan Citeko 10
+-6.71741	106.94997	43	Other places	Taman Safari Indonesia	Bogor Kabupaten
+-6.71744	106.95006	6	Cafe	Cafe Onta	Taman Safari, Jalan Kapten Harun Kabir No. 724, Cisarua
+-6.71761	106.95000	13	Sport	Restoran Rain forest	Taman Safari Indonesia
+-6.71809	106.95023	16	Park	Taman Safari Indonesia	Jl. Taman Safari Jl. Raya Puncak
+-6.71813	106.95161	32	Other places	Bukit Saung Geulis	Jalan Taman Safari 6
+-6.71819	106.95143	31	Hotel	Seruni The Fountain Hotel Panoramic Restaurant	Jalan Pirus - Cibereum
+-6.71860	106.94764	29	Hotel	Zebra Suite	Bogor Kabupaten
+-6.71930	106.94907	18	Park	Water Park Taman Safari Indonesia	Bogor Kabupaten
+-6.71940	106.93997	32	Other places	Bonsai	Pesona Bonsai Cibeureum Cisarua
+-6.72024	106.94978	26	Restaurant	Safari Chicken Food court	Bogor Kabupaten
+-6.72029	106.95071	68	Other places	Taman Safari Indonesia Bogor	Jalan Kapten Harun Kabir No.724
+-6.72053	106.94965	66	Other places	Tiger Show	Taman Safari Indonesia
+-6.72094	106.94981	11	Sport	HeHa Waterfall	HeHa Waterfall, Jalan Kapten Harun Kabir, Kp. Baru, RT.003/R
+-6.72128	106.95025	14	Mosque	Masjid Taman Safari	Taman Safari Indonesia
+-6.72154	106.94758	5	Hotel	Rumah Pohon Safari Resort	Jl. Kapten Harun Kabir No. 724 Taman Safari Indonesia Cisaru
+-6.72206	106.94783	12	Hotel	Tree House TSI	Taman Safari Bogor, Jl. Kapten Harun Kabir No.724
+-6.72309	106.95021	62	Other places	Penguin Expedition	Taman Safari Indonesia
+-6.72322	106.95080	67	Other places	Taman Safari Indonesia	Jalan Kapten Harun Kabir 724
+-6.72338	106.95438	6	Restaurant	Fivesenses Restaurant Puncak	Jl. Raya Taman Safari, Tugu Sel., Kec. Cisarua, Kabupaten Bo
+-6.72400	106.95042	30	Restaurant	Safari Kuring	Bogor Kabupaten
+-6.72452	106.94910	27	Hotel	Zebra cottage, Taman Safari Lodge	Bogor Kabupaten
+-6.72459	106.95262	8	Sport	Taman Safari Bogor Indonesia	Cisarua
+-6.72558	106.95117	46	Other places	Dolphin Show	Taman Safari Indonesia
+-6.72560	106.95728	51	Other places	Mas Nurul Hidayah Sidamulya	Jalan Raya Puncak Cisarua 5
+-6.72602	106.95184	30	Other places	Curug Cilember Camping Ground	Curug Cilember
+-6.72602	106.95184	35	Other places	Pondok Pesantren Al-Jazary	Villa Prabuputragus Cisarua
+-6.72602	106.95184	41	Other places	Air Terjun Curug Jaksa	Taman Safari Indonesia
+-6.72602	106.95184	62	Other places	Penguin Expedition	Taman Safari Indonesia
+-6.72606	106.95127	31	Park	parkiran A taman safari	Bogor Kabupaten
+-6.72644	106.95351	29	Other places	Taman Safari Bogor	Jalan Raya Puncak No. 601
+-6.72669	106.95220	19	Park	Cowboy Town Taman Safari Indonesia	Jalan Kapten Harun Kabir No.724
+-6.72671	106.95444	16	Hotel	Safari Lodge, Caravan and Bungalows, Taman Safari Cisarua Bogor	Taman Safari Indonesia | Cisarua, Puncak
+-6.72672	106.95563	48	Other places	Giant Panda Taman Safari Bogor	Cisarua
+-6.72676	106.95553	43	Other places	Istana Panda Indonesia	Jl. Safari Journey
+-6.72678	106.95214	69	Other places	Wild Wild West Cowboy Show	Taman Safari Indosnesia
+-6.72693	106.95558	35	Other places	Pondok Pesantren Al-Jazary	Villa Prabuputragus Cisarua
+-6.72711	106.94702	17	Park	Villa Hijau Taman Safari	puncak cisarua kabupaten bogor
+-6.72751	106.97166	38	Other places	Gunung Joglok	Tugu Selatan
+-6.72893	106.95331	41	Other places	Air Terjun Curug Jaksa	Taman Safari Indonesia
+-6.73056	106.95422	58	Other places	Curug Jaksa	Jl. Syaikh Moh. Al-Khidhir
+-6.73264	106.97406	21	Shop	Paris Van Java	Bandung
+-6.73473	106.98610	39	Other places	Pasir Gegerbentang	Tugu Selatan
+-6.74159	106.99831	29	Shop	Camp on cibodas 2	jalan kebun raya cibodas
+-6.74159	106.99831	41	Other places	Sriwedari Nursery Garden	Jalan Kebun Raya Cibodas 43
+-6.74159	106.99831	7	Hotel	Pojok Pangrango	Jl. Kebun Raya Cibodas, Sindangjaya, Kec. Cipanas, Kabupaten
+-6.74201	106.96805	39	Other places	Sanggar Tari Anggraeni 2 Beber Ligung Majalengka	Desa Beber, Kecamatan Ligung, Kabupaten Majalengka
+-6.74476	106.95418	27	Government office	Desa Cibeureum	Desa Cibeureum Cisarua
+-6.74476	106.95418	30	Other places	Pondok Yatim Dhuafa Thursina YBM PLN	Bogor
+-6.74763	106.99937	33	Other places	Curug Cibeureum Gede Pangrango	Cianjur
+-6.75001	106.93333	42	Other places	Pasir Gamblokselong	Bojong Murni
+-6.75289	106.90582	65	Other places	Bagus Jaya Tani	Bogor
+-6.75376	106.98628	42	Other places	Curug Cibereum - Gunung Gede	Cianjur
+-6.75401	106.90640	2	Hotel	Droyaltapos	Jl. Veteran III Cibedug, Tapos
+-6.75455	106.94200	51	Other places	Gunung Gede Pangrango	Jawa Barat
+-6.76139	106.93278	37	Other places	Gunung Lingkung	Pancawati
+-6.76667	106.93332	12	Park	Taman Wisata Gunung Gede Pangrango	
+-6.76667	106.93332	15	Park	Gunung Gede Pangrango National Park	Bogor Kabupaten
+-6.76667	106.95000	45	Other places	Pangrango	Sukabumi
+-6.77000	106.96387	36	Other places	Mount Gede	
+-6.77000	106.96387	37	Other places	Gunung Gede	cianjur jabar
+-6.77372	106.93371	51	Other places	Mount Pangrango	West Java
+-6.77730	106.98099	36	Other places	Mount Pangrango	
+-6.77782	106.93597	29	Hotel	A'Rondari Hotel Sukabumi	Jalan Sriwedari 53
+-6.78000	106.97999	36	Other places	Mount Pangrango	
+-6.78000	106.97999	37	Other places	Gunung Gede	cianjur jabar
+-6.78973	106.95084	39	Other places	Gunung Masigit	Sukabumi
+-6.79059	106.90221	4	Government office	Balai Diklat Basarnas	Jl Jonggol - Cariu KM 78, Ds. Tegalpanjang, Kec. Cariu
+-6.79722	106.99693	37	Other places	Gunung Sukaro	Cianjur

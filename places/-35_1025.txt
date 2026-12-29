@@ -1,0 +1,994 @@
+-3.40116	102.54601	25	Sport	Bukit Kemond	Unnamed Road
+-3.41094	102.57593	10	Restaurant	Desa Kayu Manis	Desa Kayu Manis,Kec.Selupu Rejang,Kab.Rejang Lebong,Prov.Ben
+-3.42546	102.54024	11	Government office	Desa Seguring, Curup Utara, Rejang Lebong	Desa Seguring
+-3.42829	102.53768	29	Mosque	Nurul Iman Mosque	Sumatera
+-3.42839	102.53159	31	Travel	Curup Water Tubing Adventure	Desa Kota Pagu, Curup Utara, Rejang Lebong , Bengkulu
+-3.42849	102.56653	38	Other places	Desa Wisata Kayu Manis S.R	Jl. Desa Kayu Manis, Kec. Selupu Rejang, Kab. Rejang Lebong
+-3.42953	102.56689	36	Travel	Desa Kayu Manis - Rejang Lebong	Jalan Desa Kayu Manis, Selupu Rejang
+-3.43163	102.51614	39	Other places	Air Dendan	Sumatera
+-3.43257	102.50645	29	Shop	Ponpes Imam Asy-Syaukani	Jl raya tabarenah-tl gambir, Kec. Curup Utara, kab. Rejang L
+-3.43276	102.50435	22	School	Pondok Pesantren Tahfidz Qur'an Al Fatah Cabang Temboro	Desa Tabarenah, KEC Curup Utara, KAB Rejang Lebong, Bengkulu
+-3.43855	102.59861	48	Other places	Panti asuhan anak shaleh curup	Jln AMd desa kampung baru Selupu rejang
+-3.43899	102.50853	23	School	Ponpes al Fatah	Curup
+-3.43985	102.50967	18	Attraction	Jembatan Tabarenah	Tabarenah North Curup
+-3.44102	102.51665	43	Shop	Secondlook_id	Perum. Bumi Ayu Residence Jl. Tasik Malaya Curup Utara Rejan
+-3.44156	102.52740	67	Other places	Pift Creative	Indonesia
+-3.44156	102.52740	67	Other places	Togar Qilantherans channel	Kp karoman
+-3.44156	102.52740	67	Other places	UnstoppableHer	Indonesia
+-3.44156	102.52740	71	Other places	Arjamukti Kencana Raya	jl. ceungceum
+-3.44163	102.58321	14	School	MA Muhammadiyah Gedong Tengen	Jalan Syahrial Kampung Delima, Rejang Lebong
+-3.44187	102.51735	43	Other places	Bumi Ayu Residance Tasik Malaya	Rejang Lebong
+-3.44236	102.52897	42	Car and motorbike	Bengkel Tri Cahaya Motor	Tasik Malaya , Curup Utara
+-3.44262	102.51690	26	Shop	Kebun Wak Jenggot	Sebelum tugu TASIK, Jl. Pemancar Tvri
+-3.44383	102.51228	25	Government office	Taman Makam Pahlawan Tabarenah	Sumatera
+-3.44439	102.51298	47	Mosque	Masjid Uswatun Hasanah Air Kuning Lubuk Kembang 003 Curup Utara	Curup utara
+-3.44450	102.51265	34	Other places	Aditya Copy Centre	Jln. Dr. AK. Gani. No.07 Kel. Dusun Curup Kec. Curup Utara K
+-3.44450	102.51265	41	Other places	Lbh Narendradhipa	Jl. Sapta Marga RT 06 RW 02 Kelurahan Air Putih Lama, Kec. C
+-3.44575	102.54465	44	Mosque	Masjid Pasar Tengah	Rejang Lebong
+-3.44621	102.55850	30	School	Smkn 2 Rejang Lebong	Curup
+-3.44638	102.51349	46	Other places	Danau Talang Kering - Curup	Curup Utara
+-3.44688	102.55673	8	School	SMK Negeri 1 Curup Timur	Sumatera
+-3.44703	102.56860	46	Other places	EJP project	Jl SMK IT Rabbiyah Cawang baru
+-3.44816	102.55740	26	School	Spnf Skb Rejang Lebong	Tim
+-3.44903	102.58223	44	Other places	Perumahan Pondok Palem Indah	Jl
+-3.44938	102.51590	44	Other places	SanSan Cellular	jalan dr. ak. gani\n
+-3.44956	102.58516	7	Minimarket	Duta Cell	Jl. Raya Curup - Lubuk Linggau
+-3.44967	102.58493	42	Other places	Perumahan Bella Recidence	Jalan Lintas Curup-Lubuk Linggau
+-3.44993	102.58792	13	Shop	Satnie Cell	Palbatu - Kampung Baru
+-3.44998	102.58562	50	Beauty and barber	Nelis Salon	Jl. Raya Curup - Lubuk Linggau
+-3.45006	102.58468	7	Minimarket	Toko Yusan	Jl. Raya Curup - Lubuk Linggau
+-3.45020	102.56012	6	Mosque	Masjid Al Muttaqin	Jl. Al-Muttaqin No.Kelurahan
+-3.45020	102.58507	17	Restaurant	Kito Jajan Curup	Jalan Raya 44
+-3.45031	102.55958	48	Other places	PKBM Ratu Rafa	Unnamed Road
+-3.45037	102.55984	36	School	PAUD Anak Cerdas	Jl. SMKN I No. 146, RT 12 / RW 12, Talang Ulu, Curup Timur
+-3.45069	102.53014	58	Other places	Perumahan Istana Siklus Regency	Jl. Syahrial
+-3.45070	102.51642	9	School	Tunas Harapan	Jl.KH.Agus salim.Mekarsari, Bekasi
+-3.45088	102.51740	24	Restaurant	Bakso Sapi and Mie Ayam Marem	Jalan
+-3.45090	102.58643	9	Government office	BPBD Kab. Rejang Lebong	Desa Kampung Baru Kec. Selupu Rejang Kab. Rejang Lebong
+-3.45094	102.57970	14	School	Paud Anak Cerdas	Jalan SMKN 1 No.146
+-3.45096	102.58115	33	Restaurant	Toko Arkha	Jalan Lintas Lubuk Linggau, RT.04/RW.06
+-3.45097	102.51666	5	Restaurant	Kue Tat Bik Uya	Depan Pull Barang Bekas/Pagar Seng, Jl. Perbo No.36, RT.02/R
+-3.45100	102.52267	49	Other places	UPT Perpustakaan IAIN Curup	Rejang Lebong
+-3.45103	102.51668	23	Restaurant	Citra Rasa	Tunas Harapan - Jalan Perbo
+-3.45117	102.58005	32	Other places	Klinik An Nisa Simpang Nangka	Rejang Lebong
+-3.45119	102.57998	10	Pharmacy	Apotek Simpang Nangka 74	Rejang Lebong
+-3.45121	102.58002	31	Other places	Klinik Utama Rawat Inap An-Nissa	Unnamed Road
+-3.45122	102.58176	-17	Gas station	Spbu Pal Batu	Simpang Nangka Selupu Rejang
+-3.45123	102.58166	32	Shop	Permata Cell	di depan SPBU
+-3.45136	102.57965	42	Other places	Diosi Mobilindo - Simpang Nangka Curup	Simpang Nangka - CURUP
+-3.45140	102.59322	47	Shop	NDH Hijab	Rejang Lebong Regency
+-3.45146	102.59329	39	Other places	Klinik kb Rahayu bidan Lusi Haryati	Jalan Lintas Curup-Lubuk Linggau 5
+-3.45156	102.52905	14	Restaurant	Bakso Prasmanan Naura	Perum ryu perdana estate 25
+-3.45209	102.55826	54	Other places	Puskesmas Curup Timur	Tim
+-3.45250	102.51823	45	Hotel	Bellezza kost	di sebrang gedung HMI, gg hegel
+-3.45253	102.53873	6	School	MTs Muhammadiyah Curup	Jl. Syahrial No.Desa
+-3.45255	102.51996	1	School	IAIN Curup	Jl. Dr. Ak. Gani No.01
+-3.45261	102.51943	28	Hotel	kosan bungsu	Unnamed Road
+-3.45290	102.52036	52	Other places	Sekolah Tinggi Agama Islam Negeri Curup	Rejang Lebong
+-3.45306	102.51905	22	Restaurant	Ayam Geprek Mhysel	Rejang Lebong
+-3.45306	102.58002	54	Other places	23racingdesign	jalan terminal simpang nangka curup
+-3.45310	102.51984	26	Mosque	Masjid Ulil Albab	Unnamed Road
+-3.45313	102.51910	33	Other places	Photo Copy Andhra Grafika	Jl. Dr. Ak. Gani
+-3.45319	102.58176	61	Other places	Ghaza Hotspot Area	Terminal, Jl. Raya Simpang Nangka
+-3.45334	102.58171	11	School	Prodi Peternakan Akrel Rejang Lebong, Bengkulu	Jl. Terminal Simpang Nangka Kec. Selupu Rejang Kab. Rejang L
+-3.45334	102.58171	28	Other places	SDN 37 Rejang Lebong	Wisata Bukit Kaba
+-3.45343	102.51974	53	Other places	Dinata	Jl. Ak Ghani, Rt 4 Rw 4, Ke.c Curup Utara
+-3.45362	102.57259	38	Other places	Cawang Baru	Rejang Lebong
+-3.45378	102.51952	41	Other places	Nagoya copy center	Jl. Curup - Lebong
+-3.45385	102.58012	44	Car and motorbike	sheto GARAGE	Rejang Lebong
+-3.45393	102.52074	30	Hotel	BTN Griya IAIN Curup	Jl. A. Gani
+-3.45406	102.51991	27	Restaurant	Pusat aneka paket kue lebaran	Jalan Dr Ak Gani 60
+-3.45413	102.56959	53	Other places	Sanak Bintang Coffee	Jl. curup - Lubuk linggau Perumahan Teratai Griya Asri No. 4
+-3.45414	102.52103	26	Government office	Kampus IAIN Curup	Jl. Dr. Ak. Gani
+-3.45414	102.56959	15	Hotel	Perumahan permata griya asri Curup	Jalan Lintas Curup-Lubuk Linggau
+-3.45426	102.51978	47	Restaurant	Rumah Makan Idaman	Jalan
+-3.45434	102.57061	36	School	TKIT Anak Cerdas Cawang Baru	Jalan Lintas Curup-Lubuk Linggau
+-3.45436	102.52005	34	Hotel	Green Kost	Jl. Curup - Lebong
+-3.45445	102.56451	18	Sport	Tebing Suban Curup	Tebing Suban Curup
+-3.45445	102.56451	26	Shop	testor_89	perumahan griya permata barokah blok b no 47I , air meles ba
+-3.45445	102.56451	41	Other places	Al Jaya Coffee Plantation	Jalan PGE Pertamina
+-3.45445	102.56451	43	Other places	MTsS. Bunayya Islamic School Curup	Gg. SDN 10 Kesambe Baru Curup Timur Rejang Lebong Bengkulu I
+-3.45485	102.53391	8	School	SMP Negeri 6 Rejang Lebong	Jl. Raya Kesambe Lama
+-3.45487	102.52034	39	Shop	Pipo House	Jl. Dr. Ak. Gani
+-3.45492	102.58141	35	Other places	Terminal Induk Simpang Nangka	Jalan Terminal Induk Simpang Nangka, Kel. Simp. Nangka, Kec
+-3.45545	102.52055	27	Cafe	Kedai Korelasi Kopi	Jalan Dr. AK. Gani 30
+-3.45546	102.53088	28	School	Mis Muhammadiyah 10 Karang Anyar	Rejang Lebong
+-3.45581	102.56300	42	Other places	DebiART-Racing design	Perumahan griya pesona raflesia No.19
+-3.45595	102.56139	0	Hotel	Hotel Musrel Alphard	Jl. Ahmad Yani Kelurahan No.38
+-3.45596	102.54891	58	Other places	Perumahan Marvel Residence	Jl. Raya Curup - Lubuk Linggau No.429
+-3.45610	102.52090	36	Shop	Toko Puput Vanessa	Rejang Lebong
+-3.45614	102.56071	34	Other places	SPN BUKIT KABA Polda Bengkulu	Jl. Lintas Curup - Lubuk Linggau. Rejang Lebong
+-3.45622	102.55908	4	Mosque	Masjid Al-Hikmah	Jl. Raya Langgak
+-3.45624	102.55139	32	Other places	H 18 Art Gallery	Jalan Padat Karya No.453
+-3.45625	102.56393	28	Other places	Kota Idaman	Jl. Raya Curup - Lubuk Linggau, Talang Ulu, Curup Tim
+-3.45632	102.54832	40	Other places	Green Calista	Green Calista Sambar Curtim
+-3.45633	102.52119	8	Shop	YD Cell	Jl. Curup - Lebong
+-3.45642	102.56620	41	Restaurant	Dapur Sakhi and Collections	Jl. Raya Curup - Lubuk Linggau
+-3.45646	102.55893	5	Restaurant	Ade Bakso Wra	Jl. Raya Curup - Lubuk Linggau
+-3.45646	102.59940	11	Mosque	Masjid nurul iman suban ayam	Masjid Nurul iman
+-3.45658	102.58051	18	Government office	Dinas Lingkungan Hidup Kab. Rejang Lebong	Jl. Raya Simpang Nangka
+-3.45661	102.55562	51	Car and motorbike	Servis Radiator Putra	Jl. Ahmad Yani
+-3.45667	102.52132	30	Shop	NR STORE	Jl. Dr. Ak. Gani
+-3.45670	102.55617	52	Other places	PT Bukit Kaba Permai	Rejang Lebong
+-3.45672	102.52153	34	Other places	Sanggar Teater Senyawa	Rejang Lebong
+-3.45694	102.55025	14	School	Sman 2 Rejang Lebong	Jalan A. Yani 433
+-3.45707	102.55434	43	Beauty and barber	Barbershop Agung	Jalan Lintas Sumatra Jl. Raya Curup - Lubuk Linggau
+-3.45733	102.55186	27	Sport	Kolam Renang Munatirta Curup	Rejang Lebong
+-3.45733	102.56267	38	Other places	Paud Anak Cerdas	Jalan SMKN 1 No.146 Kel. Talang Ulu Curup Timur
+-3.45733	102.56267	40	Other places	SD Negeri 36 Rejang Lebong	jln smkn talang ulu.curup timur.Rejang Lebong Propinsi Bengk
+-3.45733	102.56267	53	Travel	Pemandian Air Panas	Kel.Talang Ulu
+-3.45737	102.56272	33	School	Mis Muhammadiyah 14 Talang Ulu	Rejang Lebong
+-3.45740	102.53007	28	Minimarket	Rama Dani	Jl. Syahrial
+-3.45748	102.55042	28	School	SMA Negeri 1 Curup Timur	Jalan Lintas Curup-Lubuk Linggau
+-3.45749	102.52299	28	Cafe	Kedai Kito	Dusun Curup Estate
+-3.45766	102.55051	27	Shop	Sate Buk Aling	Jl. H. Rohim, Rt 13 Rw 4, No. 306. Kel. Karang Anyar, Kec. C
+-3.45766	102.55051	47	Other places	MTsS. Bunayya Islamic School Curup	Gg. SDN 10 Kesambe Baru Curup Timur Rejang Lebong Bengkulu I
+-3.45779	102.54962	2	Minimarket	Toko Dwi Jaya	Jl. Raya Curup - Lubuk Linggau No.433
+-3.45784	102.58208	52	Car and motorbike	Azka 999 Carwash	Jl. Raya Simpang Nangka
+-3.45811	102.53017	52	Other places	UD. H.Rozali	Rejang Lebong
+-3.45815	102.52380	0	School	MIN 1 Rejang Lebong	Dusun Curup North Curup
+-3.45816	102.52257	56	Beauty and barber	Raja Behel	Jalan Curup - Lebong Dusun Curup Curup Utara
+-3.45843	102.56869	3	Restaurant	Lesehan Pancur	Jl. Suban
+-3.45884	102.53499	6	Restaurant	Warung pojok si mardi	Jln Handayani, Desa
+-3.45891	102.52983	27	Mosque	Al Muhajirin Mosque	Jl. Syahrial
+-3.45896	102.52300	23	Hospital	Klinik Thamrin	Curup
+-3.45900	102.50699	37	Other places	Batu Panco, Curup Utara, Rejang Lebong	Rejang Lebong
+-3.45911	102.54724	9	Mosque	Masjid Baiturahman	Jalan Lintas Curup-Lubuk Linggau
+-3.45918	102.54684	72	Other places	Perumahan Subsidi Curup	JL.A.YANI,No.438, RT/RW 05/02, KEL. KESAMBE BARU, KEC. CURUP
+-3.45937	102.54246	23	Mosque	Masjid Sambe Baru	Jalan Lintas Curup-Lubuk Linggau
+-3.45949	102.52991	9	Restaurant	Rumah lele	Rejang Lebong
+-3.45952	102.54272	6	Car and motorbike	Medi Variasi	Jl. Ahmad Yani No.271
+-3.45976	102.53188	15	Restaurant	Sate Buk Aling	Jl. H. Rohim, No. 306, Kelurahan Karang Anyar, Kecamatan Cur
+-3.45982	102.50626	53	Other places	Perumahan Kiat Panco Asri	Rejang Lebong
+-3.46011	102.53070	64	Other places	Yudi Wallpaper Curup	Rejang Lebong
+-3.46019	102.52341	37	Mosque	Masjid As Sunnah	Rejang Lebong
+-3.46053	102.51954	21	Restaurant	Sate Mang Buyung	Unnamed
+-3.46057	102.52518	42	Car and motorbike	Kelurahan Jalan Baru Curup	Kelurahan Jalan Baru Curup
+-3.46057	102.53080	64	Other places	TK Al-Quran Hafadzah	jl. H. Rohim lk IV Kel
+-3.46059	102.54174	64	Other places	Pengobatan Tradisional Suku Rejang	Jl. Ahmad Yani
+-3.46062	102.52480	10	Beauty and barber	Arska Skincare	Jl. Sawah Baru Jl. Anggrek No.22
+-3.46062	102.53073	7	Pharmacy	Setia Medika Apotik	Jl. Merdeka, RT.001/RW.01No. 126
+-3.46064	102.52471	28	Other places	PAUD Terpadu Anggrek	Jalan Baru 35
+-3.46089	102.54139	20	Hotel	Perumahan Griya Kesambe Baru	Jl. Ahmad Yani No.25
+-3.46100	102.52099	37	Other places	Batu Dewa, Curup Utara, Rejang Lebong	Rejang Lebong
+-3.46132	102.52398	39	Beauty and barber	Vie Vie Salon	Jl. Curup - Lebong
+-3.46135	102.53948	1	Hospital	Klinik Caesar	Jl. Ahmad Yani No.170
+-3.46145	102.52908	9	Restaurant	Kepala Siring	Unnamed Road, Jl. Sultan Jamil
+-3.46145	102.53918	-17	Indomaret	Indomaret A.yani curup	8f8cf061eb359b1
+-3.46146	102.53905	16	Restaurant	Warung Sambo	Jalan A.Yani no.164 Sukarajo (sebelah indomaret lampu merah
+-3.46150	102.53896	5	Restaurant	Rumah Makan Sinar Family	Jl. Ahmad Yani
+-3.46166	102.53862	38	Restaurant	Alvin Cellular	Tim
+-3.46174	102.52398	33	Other places	Raja Meubel Curup	Jalan
+-3.46194	102.52985	27	Government office	Simpang Guru Agung, Padang Ulak Tanding	Rejang Lebong
+-3.46195	102.52704	51	Other places	Jalan baru	Rejang Lebong
+-3.46209	102.52415	8	Hotel	Vila Hijau	Jl Raya Curup - Lubuklinggau No.99 Kec. Selupu Rejang
+-3.46209	102.52417	53	Travel	Suban Hot Spring	Jalan Raya Lintas Curup
+-3.46210	102.52669	12	Shop	Gallery Computer	Jl. Syahrial
+-3.46212	102.53824	42	Shop	Pulau Mas Indah Toko	JL. Jenderal Ahmad Yani, No. 22, Kebon Keling, 38116
+-3.46213	102.52971	11	Shop	Herlita Outlet	Jl. Z. Abidin No.27
+-3.46214	102.52957	31	Other places	Reklame CITRA	Jl. Z. Abidin No.30
+-3.46225	102.52920	39	Other places	Lion Parcel - Rejang Lebong	Jl. Z Abidin No. 47,Kel.Kepala Siring
+-3.46229	102.53891	7	Cafe	PUCO KAWO	Jl. Kh. Hasyim Azhari
+-3.46229	102.53901	10	Restaurant	Kedai Dimas	Jl. Kh. Hasyim Azhari No.156
+-3.46233	102.52974	12	Shop	Herlita Store Curup	Jalan Zainal Abidin 30
+-3.46234	102.52903	17	Restaurant	Mie Pangsit Agung	Jl. Z. Abidin No.69
+-3.46237	102.53931	36	Health	Al Rayyan Medical Center	Jl. Kh. Hasyim Azhari
+-3.46252	102.52761	13	Shop	Toko Aneka Elektrik Curup	Jalan M Hasan 10
+-3.46257	102.53131	26	Minimarket	CV Lampung Tranz	Jl. Ahmad Yani
+-3.46265	102.52759	37	Car and motorbike	Toko Kencana Indah	Jl. M. Hasan No.11
+-3.46266	102.52577	6	Sport	Fian Sport	Jl. Syahrial
+-3.46269	102.53062	42	Other places	Kantor Polisi Militer	Jl. Merdeka No.228
+-3.46274	102.53114	7	Restaurant	Ocin Goton	Jl. Ahmad Yani
+-3.46275	102.52765	7	Restaurant	Bakso Dan Mie Pangsit Ayam Rasya	Jl. M. Hasan No.19
+-3.46275	102.53871	14	Restaurant	Sambal Cobex Putri Kencana	Jalan KH Hasyim Azhari
+-3.46276	102.53696	32	Mosque	Masjid Jama'ah Turohmah	Sukaraja
+-3.46281	102.53016	8	Hotel	Tebing Benteng	Rejang Lebong
+-3.46281	102.53056	10	Minimarket	Pro Star 88 Motor	Jalan Mh Thamrin
+-3.46282	102.52431	35	Shop	Curup Square	Simpang Lebong
+-3.46282	102.53437	49	Travel	Fast Tour and Travel Curup	Jalan M H Thamrin 165
+-3.46284	102.52841	27	Cafe	Warung Kopi Makmur	Jl. M. Hasan
+-3.46286	102.52770	6	Restaurant	Rm Kejora	Pasar Bang Mego
+-3.46290	102.52508	45	Car and motorbike	Toko Utama Mesin Curup	Rejang Lebong
+-3.46290	102.52795	14	Bank	Bank BRI Teras Pasar Bang Mego	Jalan M. Hasan 99
+-3.46293	102.52446	13	Restaurant	Rumah Makan Anak Pak Hasan	Jl.Dr.Ak Gani Jalan Baru/Simpang Lebong
+-3.46306	102.53134	49	Other places	Leah-O	@[472602562839265:] harapan
+-3.46306	102.53139	25	School	SDN 09 Curup Tengah	Rejang Lebong
+-3.46310	102.52639	39	Car and motorbike	Bengkel AHASS HONDA	Jalan Kartini
+-3.46312	102.52967	14	Restaurant	Anekakosmetikcurup	Jalan Merdeka 91
+-3.46315	102.52964	83	ATM	ATM Bank Syariah Mandiri	BSM Kantor Cabang Pembantu (KCP). Curup, Jl. Merdeka No.289
+-3.46315	102.52967	11	Shop	Abadi Elektrik	Jl. Merdeka No.287
+-3.46315	102.53524	33	Other places	FIF Group	Jl. Ahmad Yani No.188
+-3.46315	102.53871	27	Other places	Rifky Grafika	No. 14O, Jl. Kh. Hasyim Azhari
+-3.46317	102.53012	9	Hotel	Hotel Pelangi	Jl. Merdeka No.228
+-3.46317	102.53865	44	Shop	Riko Bird Shop	Jl. Kh. Hasyim Azhari
+-3.46318	102.53238	60	Other places	Skynet Photography	Jl. Ahmad Yani
+-3.46319	102.52858	43	Shop	Acil Furniture	Pasar Bang Mego, Lantai 1 No. 46AB, JL. Raya Merdeka
+-3.46319	102.52940	34	Other places	Western Union	Jl Merdeka No 289 Kel Kepala Siring, Curup
+-3.46319	102.53232	33	Shop	Play phone Cell	Jl. Ahmad Yani No.18
+-3.46321	102.53303	9	Shop	Second Shop Curup	Jl. Ahmad Yani
+-3.46325	102.52256	34	Other places	SMA Xaverius Curup	Jalan D I Panjaitan 17
+-3.46325	102.52422	7	Restaurant	Mie Pangsit Ayam BIBIN	Jl. D.I. Panjaitan
+-3.46325	102.53001	16	Restaurant	Guest House Pelangi Curup	Jl. Merdeka
+-3.46325	102.53400	14	Shop	Toko Kaba Adventure	Jalan Ahmad Yani
+-3.46326	102.52870	13	Shop	Zalfa Fashion Bang Mego Curup	Rejang Lebong
+-3.46329	102.52331	18	School	SMP Xaverius Curup	Jl. D.I. Panjaitan No.17
+-3.46329	102.53365	48	Travel	Tanjung Indah Travel	Jl. Ahmad Yani
+-3.46330	102.53889	29	Shop	Pegadaian UPC Pasar Atas	Jalan.Kh.Hasyim Ashari No.10
+-3.46331	102.52789	15	Restaurant	Pasar Bang Mego curup...kuliner	jl. merdeka
+-3.46332	102.52970	3	Mosque	Masjid Al Muqaddim	Jl. Merdeka No.228
+-3.46335	102.53859	15	Minimarket	Toko Muamalah	Jl. Kh. Hasyim Azhari
+-3.46336	102.53316	33	Car and motorbike	Bintang Vulkanisir Ban	Jl. Ahmad Yani No.42
+-3.46337	102.53165	42	Market	Toko Lira Tani	Rejang Lebong
+-3.46337	102.53355	44	Shop	Moment Florist	Rejang Lebong
+-3.46338	102.52914	30	Other places	Pegadaian. PT Persero	JL. Merdeka, No. 277, Karang Anyar
+-3.46338	102.53262	6	Cafe	Traso Coffee and Food Court	Jl. Ahmad Yani No.46
+-3.46340	102.52792	52	Other places	Dinas Sosial Rejang Lebong	Curup
+-3.46342	102.53329	38	Other places	Klinik kb Rahayu bidan Lusi Haryati	Jalan Lintas Curup-Lubuk Linggau 5
+-3.46343	102.52867	53	Travel	Suban Hot Spring	Jalan Raya Lintas Curup
+-3.46343	102.52933	58	Other places	Kodim 0409	Jl. Merdeka No.218
+-3.46343	102.53360	25	Hospital	Klinik Al-Fath	Jalan Lintas Curup-Lubuk Linggau
+-3.46345	102.52364	8	Church	Gereja Katolik St. Stephanus Martir	Jl. D.I. Panjaitan No.13
+-3.46346	102.52804	14	Restaurant	Nasi Goreng 88 Curup	jalan m Hasan
+-3.46346	102.52903	18	Restaurant	Bakso Muncul	Jl. Merdeka No.265-279
+-3.46350	102.52895	30	Other places	Danau Mas Harun Bastari	Jl. Lintas Curup-Lubuk Linggau, Ds. Karang Jaya Kec. Selupu
+-3.46350	102.53175	28	School	Tk Kartika Ii-20	Rejang Lebong
+-3.46351	102.52707	28	School	Sman 1 Curup Timur	JL. A.YANI NO.443 KESAMBE BARU
+-3.46351	102.54330	35	Other places	janiestudio	Jl. Air Meles Bawah
+-3.46352	102.54022	40	Cafe	Pojok Kuliner SERUNI 36	Gg. Seruni No.36
+-3.46357	102.54330	25	Restaurant	Dapur FF	Jl. Air Meles Bawah
+-3.46358	102.52409	29	Place of worship	Vihara Panca Karuna	Jl. D.I. Panjaitan No.7
+-3.46363	102.52328	3	School	SD Xaverius Curup	Jl. D.I. Panjaitan No.15
+-3.46363	102.52737	14	Shop	Adil Makmur Toko	Jalan Merdeka 214
+-3.46363	102.52737	14	Shop	Cahaya Toko	Jalan Merdeka
+-3.46364	102.53387	23	Mosque	Masjid Taqwa	Rejang Lebong
+-3.46367	102.53371	28	Other places	Bayu cell	Jalan Ahmad Yani 43
+-3.46368	102.54559	3	Beauty and barber	SR12 Curup	Perumahan Surani, Jalan BTN Brimob
+-3.46369	102.52826	41	Bank	Mandiri MBU Bengkulu Curup	Jalan Merdeka 225
+-3.46374	102.53883	57	Other places	Sukaraja belakang	Jl. Kh. Hasyim Azhari No.128
+-3.46376	102.52666	16	Mosque	Pkwi	Pasar Tengah, Pasar Tengah, Curup, Ps. Tengah, Curup
+-3.46379	102.52782	8	Shop	Olympic Indah Baru	Jalan Merdeka 148
+-3.46380	102.54269	43	Other places	Arjuna mobilindo	jalan desa air Meles bawah
+-3.46380	102.54269	54	Other places	Vutra Sport	air melestarikan bawah\ncurup timur
+-3.46382	102.52730	34	Shop	Joeda Optical	Jalan Merdeka 736
+-3.46382	102.52755	12	Cafe	anekakosmetikcurup	Jalan Merdeka 91
+-3.46383	102.53057	29	School	SMP Negeri 5	JL. Jenderal Basuki Rachmat No.6
+-3.46384	102.52791	39	Other places	Kantor pos	Jl kartini no 6
+-3.46384	102.53055	8	School	SD Negeri 17	JL. Bina Marga Dwi Tunggal, Air Putih Baru
+-3.46386	102.53056	34	Bank	Bank Danamon Indonesia	JL. Ade Irma Suryani Nasution, No. 11, Pasar Baru
+-3.46386	102.53056	59	Other places	Smk S-4 Pgri	JL. Ir H Juanda, RT. 009/02, Air Putih Baru
+-3.46391	102.53055	31	School	Institut Agama Islam Negeri Raden Curup	Jalan Dr AK Gani 1
+-3.46391	102.53056	7	School	SMA Negeri 3	Jalan Dr AK Gani
+-3.46392	102.52781	11	Shop	Maya Fashion	Jl. Merdeka No.241
+-3.46397	102.52751	9	Shop	Asia Toko	Jl. Merdeka No.670
+-3.46398	102.53345	14	Shop	CADAS Outdoor curup	Jalan Jaim 2 no 12
+-3.46400	102.52599	16	Shop	Pasar Tengah Curup	Rejang Lebong
+-3.46400	102.52763	38	Shop	Optik B Riski Curup	Jalan Merdeka 114
+-3.46401	102.52390	30	School	PAUD SD Pelita Kasih	Rejang Lebong
+-3.46401	102.52467	32	Shop	Optik Hafiz	Jl. Curup - Lebong
+-3.46402	102.52747	64	Other places	Eui Curup Rest Area	Jalan Merdeka 170
+-3.46404	102.52816	15	Shop	Toko Jelita	Jl. Merdeka No.196
+-3.46405	102.52754	39	Other places	CV Asia Motor Curup	Jalan Merdeka no 168
+-3.46406	102.53080	34	Mosque	Masjid Al-Falah	Jl. Ade Irma Suryani Nasution No.49
+-3.46407	102.53793	4	Mosque	Masjid Riyadhusolihin	Jl. Kh. Hasyim Azhari
+-3.46414	102.52647	26	Other places	Berkat Mesin	Jalan Merdeka 112
+-3.46414	102.52734	9	School	SD Negeri 5 Curup	Jl. Merdeka No.217
+-3.46415	102.52811	42	Shop	Tepat Waktu	Pasar Bang Mego, Jl. Merdeka No.190 Lt 2
+-3.46417	102.52404	45	Other places	Adhe_siba Barbershop	jlan D.I Panjaitan\nNana salon Dan barbershop \n
+-3.46417	102.52809	15	Shop	Toko Mas Jam Cantik	Jl. Merdeka
+-3.46418	102.52712	21	Bank	Bank Mandiri Bengkulu Curup	Jl. Merdeka No.225
+-3.46419	102.53126	14	Shop	KAMUS Frozen Food	Jl. Diponegoro No. 27 CDE, Pasar Atas, Curup Tengah
+-3.46420	102.52711	34	Other places	Nirwana Foto	Jl. Merdeka
+-3.46420	102.53728	17	Hospital	Klinik Dr Darwanto Suka Raja	Rejang Lebong
+-3.46426	102.52886	13	Bank	Bank Mandiri Taspen Graha Curup	Jl. Letjend Suprapto
+-3.46430	102.52400	29	Church	Gereja Kristen Injili Indonesia Curup	Jl. Dr. Sutomo No.5
+-3.46433	102.53096	30	Hotel	Garuda Hotel	Jalan RA Kartini 9
+-3.46433	102.53119	35	Government office	Sekretariat Daerah Kab. Rejang Lebong	Jalan Sukowati 51
+-3.46434	102.52826	27	Restaurant	Warung Nasi Etek Idah	Jl. Kartini
+-3.46434	102.53114	54	Other places	Kantor Notaris & PPAT Safado Nugroho Widiatmo SH	Jalan Kartini 1875
+-3.46434	102.53132	35	Health	Klinik Bersalin Perma	JL. Sukowati, No. 18, Air Putih Lama, Air Putih Baru
+-3.46437	102.52683	12	Shop	Bata	JL MERDEKA CURUP
+-3.46440	102.52618	14	Shop	Mutia Accessories	Jl. Merdeka No.172
+-3.46441	102.52697	14	Restaurant	Rumah Makan Ayam Kalasan 88	Jalan Merdeka
+-3.46444	102.53035	1	Hotel	Hotel Dioba Gite Syariah Bengkulu Mitra RedDoorz	Jl. Nur Arifin
+-3.46444	102.53200	16	Shop	Hadimurah curup	Curup
+-3.46445	102.53118	46	Other places	Mutiara Bengkel	Jalan Kartini 1875
+-3.46450	102.52605	15	Shop	Jl Merdeka Pasar Tengah	Rejang Lebong
+-3.46451	102.52570	10	Shop	Lucied Kortan	Pasar Tengah Blok C No. 15, JL. KH Abdul Rahmat, Rejang Lebo
+-3.46451	102.52982	30	Other places	Gedung PBSI	Jl. Letjend Suprapto No.11
+-3.46452	102.52827	14	Restaurant	Mie Pangsit Ganesa	Jl. Kartini No.69
+-3.46452	102.52897	38	Shop	Handayani Collection	Jl. Letjend Suprapto
+-3.46454	102.52569	33	Shop	Tri Sakti	Pasar Tengah Blok D 32, Jalan KH Abdul Rahmat, Rejang Lebong
+-3.46454	102.52569	39	Other places	Teknik Mandiri	Pasar Tengah Blok D 133, Jalan KH Abdul Rahmat, Rejang Lebon
+-3.46454	102.52678	9	Restaurant	Warung Empek-Empek Masih Wong Kito	Jl. Merdeka
+-3.46456	102.52668	-9	Alfamart	Alfamart Merdeka Curup	RW.GGPG+5M4Jl
+-3.46457	102.52418	37	Travel	Pasar D	sanggar senam ani
+-3.46458	102.50554	52	Other places	Perumahan Batu Panco	Rejang Lebong
+-3.46460	102.52737	31	Other places	Toris motor honda Curup	Rejang Lebong
+-3.46461	102.52649	41	Shop	ALZA AUDIO - curup Bengkulu	jl merdeka pasar tengah Curup bengkulu
+-3.46462	102.52563	10	Shop	Grandis Fashion	Pasar Tengah, JL. KH Abdul Rahmat No.99 Blok A
+-3.46463	102.52563	11	Shop	Fauzan Arloji	Pasar Tengah, JL. KH. Abdul Rahmat Blok A No. 4
+-3.46464	102.52571	8	Shop	Sumber Terang	Pasar Tengah, JL. KH Abdul Rahmat Blok B No.95
+-3.46464	102.52572	10	Shop	Elang Makmur	Pasar Tengah, JL. KH Abdul Rahmat Blok B No. 70
+-3.46465	102.52571	10	Shop	Aura Baby	Pasar Tengah Blok C, No. 53, JL. KH Abdul Rahmat, Rejang Leb
+-3.46465	102.52573	43	Restaurant	Terin Cake	Pasar Tengah, JL. KH Abdul Rahmat Blok B No. 66
+-3.46466	102.52566	10	Shop	DUnia Cell	Pasar Tengah Blok D No. 143, JL. KH. Abdul Rahmat, Rejang Le
+-3.46466	102.52568	71	Other places	Verimer	Pasar Tengah Blok D No. 146, JL. KH. Abdul Rahmat, Rejang Le
+-3.46467	102.52556	47	Shop	Shofia Susi	Jl. Merdeka
+-3.46467	102.52563	44	Shop	Sinar Mutiara	Pasar Tengah, Blok E No. 97, JL. KH. Abdul Rahmat, Limbio, R
+-3.46467	102.52567	47	Shop	Dwiky Jaya	Pasar Tengah Blok E No. 6, JL. KH. Abdul Rahmat, Limbio, Rej
+-3.46470	102.52555	8	Shop	S.A Disc	Jl. Merdeka
+-3.46470	102.53043	64	Other places	Palang Merah Indonesia	Jalan Sukowati 35
+-3.46471	102.52609	46	Car and motorbike	fahrul rozi sentosa	Jalan Cut Nyak Dien 62
+-3.46473	102.52589	18	Government office	Kota Curup Provinsi Bengkulu	Rejang Lebong
+-3.46475	102.52579	40	Shop	Polo	Pasar Tengah Blok A No. 128, JL. K.H. Abdul Rahmat, Limbio
+-3.46476	102.52539	1	Shop	Eva Fashion	Jl. Merdeka
+-3.46479	102.53101	44	Shop	TOKO RIETA gang Arenas	Rejang Lebong
+-3.46480	102.52574	4	Car and motorbike	Toko Berkat Mesin	Jl. Merdeka No.112
+-3.46480	102.53277	6	Restaurant	Warung Tongseng Pak Harjo	Jl. Kh. Hasyim Azhari
+-3.46480	102.53461	47	Restaurant	Pradana Plastik	Jalan.Kh.Hasyim Ashari
+-3.46481	102.52333	19	Sport	Sanggar Senam ANI	De, Gg. Darma Bakti
+-3.46481	102.52531	24	Shop	Counter Abdad Cell	Central Pasar Curup
+-3.46482	102.52561	41	Shop	Stars	Jl. Merdeka
+-3.46482	102.53065	15	Shop	Duta Obral Curup	LOKASI�Gang arenas, pasar atas
+-3.46484	102.52933	8	Shop	Toni Cell	Jl. Letjend Suprapto
+-3.46485	102.52961	15	Hotel	Curup Kota Idaman, Buana Rejang Pat Petulai	Rejang Lebong
+-3.46485	102.53217	7	Restaurant	Pasar Atas Curup	Jl. Ade Irma Suryani Nasution Gang Arenas, Pasar Atas
+-3.46486	102.52186	19	Restaurant	Pasar De Curup:	Curup
+-3.46487	102.53444	8	Shop	Toko Duta Baut	Jalan.Kh.Hasyim Ashari No.82
+-3.46488	102.52554	6	Restaurant	SATE Padang PAK DAYAT	jalan merdeka pasar tengah curup bengkulu
+-3.46488	102.53403	45	Travel	Pensyiar Baitullah	Jalan KH Hasyim Ashari 4
+-3.46489	102.52530	71	Other places	Rian Distributor plafon pvc curup	Curup rejang Lebong Bengkulu
+-3.46489	102.52921	36	Shop	Toko Mebel Jaya Sakti	Jl. Letjend Suprapto No.1229
+-3.46489	102.53377	23	Shop	Pondok Indah Ceramic	Jl. Kh. Hasyim Azhari No.28
+-3.46490	102.52542	5	Bank	BTPN KCP Curup	Jl. Merdeka No.96
+-3.46491	102.53155	40	Other places	Beautier Studio	Pelabuhan baru
+-3.46491	102.53519	33	Shop	Sifa Cell 2	Jl. Kh. Hasyim Azhari No.56
+-3.46492	102.52485	32	Other places	Poli Kesehatan & Kecantikan dr Ira Air Rambai Curup	Jalan Merdeka 81
+-3.46492	102.52625	8	Shop	Medina Babyshop	Cut nyak dien No.5
+-3.46492	102.53542	9	Market	Toko Tani Subur	Jl. Kh. Hasyim Azhari
+-3.46494	102.52627	27	Beauty and barber	Fitri salon curup	pempek cek dut, Jl.cut nyak din 07 Kelurahan pasar baru rt1
+-3.46494	102.52631	38	Shop	Bimbia	Jl. Cut Nya Dien
+-3.46494	102.52773	9	Shop	Toko Dwi Jasa	Jl. Kartini No.51
+-3.46495	102.52538	14	Bank	Kantor BTPN Curup	Jalan Kepahyang-Simpang Tabamulan
+-3.46495	102.54527	14	Hotel	Air Meles Bawah	Rejang Lebong
+-3.46497	102.52937	4	Shop	Toko Anti Mahal	Jl. Letjend Suprapto
+-3.46497	102.53047	42	Other places	Fifa Fashion Arenas Curup	arenas
+-3.46499	102.52194	63	Other places	Rafsista FM	Rejang Lebong
+-3.46501	102.52522	48	Restaurant	Sembako & Plastik Abi	Jl. Merdeka No.90
+-3.46511	102.53214	45	Shop	Tri Jaya	Pasar Atas Curup No. 142 C, JL. Pangeran Diponegoro
+-3.46512	102.52469	94	ATM	BNI KCP Curup	Jl. Merdeka No.95
+-3.46513	102.52498	1	Shop	Master Phone Curup	Jl. Merdeka , Simpang 4 lampu merah., Pasar Baru Curup
+-3.46513	102.52796	44	Other places	Mutiara Bengkel	Jalan Kartini 1875
+-3.46522	102.52485	39	Other places	Wave Aquatic	Jl. Merdeka No..81
+-3.46524	102.53214	42	Shop	Sinar Baru	Pasar Atas Curup Jl. P. Diponegoro No.29F
+-3.46526	102.52710	22	Restaurant	Warung Pempek Cek Lin	Jl. Kartini
+-3.46530	102.52962	14	Shop	Pasar Arenas Curup	Jalan Letjend Suprapto 11
+-3.46533	102.52477	27	Other places	Nicco Merdeka Print	Jl. Merdeka No.729
+-3.46534	102.52206	48	Other places	Teras Eleanor Store Curup	Jalan Kepahyang-Simpang Tabamulan 43
+-3.46536	102.53219	24	Shop	Sumber Karya	Jalan Pangeran Diponegoro
+-3.46536	102.53219	33	Shop	Toko Ling Ling	Jalan Pangeran Diponegoro
+-3.46539	102.52515	33	Car and motorbike	Randi 28 Motor	Jl. Imam Zam No.1706A
+-3.46540	102.54027	17	Shop	Aldanishop Souvenir	Rejang Lebong
+-3.46543	102.54434	25	Minimarket	Kenzy Sport	Unnamed Road
+-3.46550	102.52952	8	Shop	Toko Jam dan Kacamata Uni Wiwid	Jl. Letjend Suprapto
+-3.46551	102.52592	23	Restaurant	Lesehan Yakiniku	Pasar Baru Curup
+-3.46552	102.52625	18	Mosque	Masjid Al Jihad	Air Rambai Curup
+-3.46553	102.52806	38	Restaurant	Budi Kue	Jl. Zainal Bakti No.1824, RT.01/RW.01
+-3.46553	102.54488	42	Other places	SMP IT Rabbi Radhiyya	Rejang Lebong
+-3.46556	102.52427	9	Restaurant	Solo Asli	Jalan Merdeka 81
+-3.46557	102.52393	23	Shop	The CHiCago Bangmego	Jalan Merdeka 91
+-3.46560	102.52452	23	Bank	Bank Muamalat Bengkulu Curup	Jl. Merdeka No. 732, Pasar Baru, Curup
+-3.46560	102.52970	44	Shop	TB Dunia Bangunan	Jalan Letjen Suprapto 21
+-3.46561	102.52163	39	Other places	Dr.dian	Talang.benih
+-3.46563	102.52539	3	Restaurant	Rio Buah	Jl. Imam Zam
+-3.46563	102.53134	30	Other places	Penggilingan Daging Suseno	Jl. Belimbing No.1
+-3.46564	102.52163	71	Other places	Praktek dokter Dian	Jl. D.I. Panjaitan No.91
+-3.46569	102.52774	14	Hospital	RS DKT	Pasar Baru Curup
+-3.46570	102.52977	61	Other places	Toko Cibinong	Jl. Letjend Suprapto
+-3.46571	102.52955	43	Other places	Master Curup Cash & Credit	jl.merdeka
+-3.46575	102.54227	45	Beauty and barber	Drwskincare curup RL	Jalan Air Meles Bawah 21
+-3.46577	102.52146	40	Cafe	Dapoer Momm Kaffa	Jl. D.I. Panjaitan No.97
+-3.46577	102.52576	13	Hotel	Hotel Redita	Jl. Raden Hadi
+-3.46582	102.53687	29	Other places	SDIT Rabbi Radhiyya	Jl. Madrasah, Sidorejo, Curup Tengah, Rejang Lebong
+-3.46582	102.54876	44	Other places	Sekolah Alam SD it Ar-rayhan	Air Meles bawah
+-3.46582	102.54877	5	Church	Gereja Pantekosta di Indonesia Curup	Gereja Pantekosta di Indonesia Curup Jln.Air Meles Bawah
+-3.46583	102.53176	33	Market	Toko Pertanian Hafi Tani	Jl. P. Diponegoro No.10
+-3.46584	102.52145	68	Other places	Radio Namora 92.1 FM	Jl. D.I. Panjaitan
+-3.46584	102.54105	53	Other places	Suban Air Panas	Curup
+-3.46586	102.52425	28	Restaurant	Sate Padang Takana Juo	Jl. Merdeka No.58
+-3.46587	102.52146	35	Shop	Namora Store	Jl. S. PARMAN
+-3.46588	102.52135	5	Restaurant	Warung Namora Talang Benih Curup	Warung Namora Talang Benih
+-3.46588	102.52444	11	Mosque	Masjid Jamik Curup	Jl. Merdeka No.73
+-3.46589	102.52128	31	Other places	Entry Komputer	Jln D I Pandjaitan No 102, Talang Benih
+-3.46592	102.52699	20	Restaurant	Martabak india	Jl. Zainal Bakti No.1895
+-3.46596	102.54154	61	Car and motorbike	Bengkel Edi Kubu	Jl.Masjid As-Syuhada Air Meles Bawah
+-3.46597	102.55095	52	Car and motorbike	Bengkel mobil yanto curup #gurah mesin	jln air meles bawah .perumahan griya utama
+-3.46598	102.52631	34	Restaurant	Mie Pangsit Hendri Keluarga	Jl. Kartini
+-3.46600	102.52423	4	Restaurant	Aladinda Resto	Jl. Merdeka No.56
+-3.46600	102.54899	14	Hotel	Air Meles Bawah	Rejang Lebong
+-3.46601	102.53357	18	Hotel	Hotel Aman Jaya	Rejang Lebong
+-3.46604	102.52627	27	Other places	Lazismu Rejang Lebong	Jl. Kartini
+-3.46605	102.52101	11	Shop	Linda ZaFa Hijab	Jl. Setapak
+-3.46606	102.52006	6	Restaurant	Dapur Ara	Gg. Habdullah
+-3.46606	102.53501	11	Shop	Unix Cell	Jl. Setia Guna
+-3.46610	102.52428	20	Restaurant	Tongseng & Sate Mataram	Jl. Merdeka
+-3.46610	102.52589	14	Shop	Wira Plastik	Jalan Kartini Curup
+-3.46615	102.52341	14	Shop	Toko Jelita	Jalan Merdeka 655, Karang Anyar, Curup
+-3.46615	102.52956	34	Shop	TBK DOA IBU curup	Jl. Letjend Suprapto No.99
+-3.46621	102.53731	20	Shop	Warung Kito	Jalan Baru 35
+-3.46626	102.52427	31	Shop	Prioritas Curup	Jl Merdeka Pasar Baru
+-3.46628	102.52408	27	Pharmacy	Apotek Rizki	Jl. Merdeka No.52 Kel
+-3.46630	102.52065	25	Mosque	Masjid Uswatun Hasanah	Rejang Lebong
+-3.46631	102.53874	15	Mosque	Masjid Baitul Iman	Rejang Lebong
+-3.46632	102.52593	30	Hotel	Garuda Hotel	Jl. Kartini No. 09, Kec. Curup Tengah
+-3.46633	102.52550	31	Other places	Kantor Pos Curup	Jl. Kartini No.6
+-3.46633	102.54775	70	Other places	F&N Gorden	vila alam Jl. Air Meles Bawah No.08
+-3.46641	102.52585	13	Restaurant	Mie Pangsit Ferry	Jl. Kartini
+-3.46643	102.53391	2	Hotel	Ayi The Costel Syariah Bengkulu Mitra RedDoorz	Jl. Triguna
+-3.46644	102.53004	10	Restaurant	Larissa Cake and Bakery	Alamat : Jl. Letjend Suprapto Simpang Empat, Tl. Rimbo Baru
+-3.46647	102.52696	42	Other places	Repal salon	Jln. Dr. Ak. Gani jalan baru
+-3.46649	102.51716	42	Shop	Subur Toko	JL. H. Abdul Somad No.892
+-3.46654	102.53310	49	Other places	Desa Pal 100	Jl. Raya Curup-Muara Aman
+-3.46660	102.52218	5	Sport	Alba	Jl. S. PARMAN
+-3.46661	102.55415	20	Restaurant	Bakso Nglesot -lesehan. Tempel rejo,curup	tepel rejo curup
+-3.46665	102.53297	18	Government office	Pekan Rabu Padang Ulak Tanding	Padang Ulak Tanding
+-3.46665	102.53297	18	Restaurant	Waroeng Kampoeng Bang Jo	Jl. Jendral Sudirman
+-3.46665	102.53297	18	Shop	Warung Kito	Jalan Baru 35
+-3.46665	102.53297	20	Shop	Natasya Gemstone	Jl.A.Marzuki Gg.Tawwakal RT 06/23 Kel.Air Rambai Curup
+-3.46665	102.53297	21	Restaurant	Pizza as cetring	perum indotama regency
+-3.46665	102.53297	22	School	SMA Negeri 1 Binduriang	Binduriang
+-3.46665	102.53297	24	Cafe	Keday Santay - KS Exclusive	jln. Jendral soedirman no.122 air putih baru
+-3.46665	102.53297	24	Shop	Dewwy Accessories Xuping & Mainan Anak	Jalan Salak Belakang Terminal Pasar Atas
+-3.46665	102.53297	25	Restaurant	SATE Padang PAK DAYAT	jalan merdeka pasar tengah curup bengkulu
+-3.46665	102.53297	26	Cafe	Data Exclusive "DX Net"	Jl. Agus Salim, No. 164, Desa. Lubuk Ubar
+-3.46665	102.53297	26	School	Smp it rr	curup
+-3.46665	102.53297	26	Shop	Oci Garskin Curup	Jl. Iskandar Ong No. 41 Samping Mebel Rizky Kel. Timbul Rejo
+-3.46665	102.53297	26	Sport	Wisata	jln,nursirwan
+-3.46665	102.53297	27	Cafe	Kedai Kito	Dusun Curup Estate
+-3.46665	102.53297	27	Other places	Stasiun KA Kota Padang	Kec. Kota Padang
+-3.46665	102.53297	27	Restaurant	Bakso Gegana Tulang Sumsum	jl. lintas curup - Lubuk linggau, kp. baru palbatu
+-3.46665	102.53297	29	Government office	Trans Taba Tinggi, Padang Ulak Tanding	Desa Taba Tinggi, Padang Ulak Tanding
+-3.46665	102.53297	29	Restaurant	Rumah Kue KANZA	Jalan Letjen Suprapto 6
+-3.46665	102.53297	38	Other places	Air Terjun Kepala Curup	Desa Kepala Curup, Binduriang
+-3.46665	102.53297	43	Other places	TRF Home Base	Jln. Bhakti Abri Perum Graha Raflesia Blok D No 01 Kel. Temp
+-3.46665	102.53297	48	Other places	Distributor pupuk organik	jl.s.guna no.94
+-3.46665	102.53297	49	Other places	Jembatan Dua, Taba Padang	Binduriang
+-3.46665	102.53297	50	Other places	88 variasi curup	Jl.jend.soeprapto,talang rimbo
+-3.46665	102.53297	52	Beauty and barber	Azura Second Store 21	Jl.A.Yani Kel.Talang Ulu Kec.Curup Timur Kab.Rejang Lebong B
+-3.46665	102.53297	54	Other places	Gedung Putih Kab R/L	jl.Lintas sukowati
+-3.46666	102.54531	16	Church	Gereja GPdI Efata Curup	RT.IV/RW.IV
+-3.46667	102.52618	21	Restaurant	Hendri pangsit	jln.kartini,mie pangsit ayam Hendri depan apotek embar
+-3.46667	102.53300	13	Hotel	Pasar Padang Ulak Tanding	Jl. Lintas Curup-Lubuk Linggau
+-3.46667	102.53300	52	Other places	Leah-O	@[472602562839265:] harapan
+-3.46667	102.53300	62	Other places	Yahiko Channel	curup,bengkulu indonesia
+-3.46667	102.53811	56	Other places	Bermuda Fotografia	Jalan Rusin Sidorejo Curup Tengah
+-3.46670	102.52379	5	Cafe	Satu Hal Indonesia	Jl. Merdeka, Ps. Baru, Curup, Kabupaten Rejang Lebong, Bengk
+-3.46670	102.53020	10	Shop	Qory Hijab	Jl. Letjend Suprapto
+-3.46671	102.51699	71	Other places	Sumber Logam Toko	Jl. Merdeka No.648
+-3.46672	102.52457	6	Shop	Fakar Cell	Jl. Setianegara
+-3.46673	102.53519	67	Travel	Ebenhaezer Reservasi Tiketing Online	Jl. Setia Guna
+-3.46674	102.52433	28	Cafe	Toboko	Jalan Setianegara 34
+-3.46675	102.51595	39	Travel	San Travel. PO	Jalan Jenderal A Yani Curup
+-3.46677	102.50518	53	Other places	Perumahan Kiat Panco Asri	Rejang Lebong
+-3.46678	102.52271	36	Restaurant	Warung Geprek Teh Ika	Rejang Lebong
+-3.46680	102.52274	40	Travel	Dayat Travel Bengkulu Curup	Jl. S. PARMAN No. 10, Talang Benih, Belakang Gor
+-3.46680	102.52278	58	Travel	RPM Group Tour and Travel	Jl. S. PARMAN
+-3.46684	102.51585	14	Pharmacy	Apotek Rizki Curup	Jalan Merdeka nomor 52
+-3.46686	102.51691	40	Shop	Berkah Toko	JL. H Abdul Somad No.901
+-3.46688	102.52051	39	Other places	Peternak Ulat Hongkong Curup Bengkulu	Jalan DI Panjaitan Kel. Talang benih, Gg. Bendungan, Kec. Cu
+-3.46688	102.52051	7	Restaurant	Game More	Indonesia
+-3.46691	102.51681	37	Hotel	Asrama SPK	JL Sapta Marga, Air Putih Baru
+-3.46701	102.53018	68	Other places	Pangestu Bordir	Jl. Letjend Suprapto
+-3.46705	102.54588	25	Church	Gereja HKI	Air Meles
+-3.46712	102.53154	36	Other places	Zero7 Garage	Jl. Cokro No.14
+-3.46713	102.51713	24	Shop	Firman Taylor Collection Curup -Bengkulu	Jalan Merdeka 163
+-3.46719	102.52482	62	Other places	Setia Negara City Park	Rejang Lebong
+-3.46721	102.53033	48	Other places	NWD Karaokencoffee	Jalan Letjen Suprapto 6
+-3.46725	102.53045	12	School	Sempoa Sip - Tc Talang Rimbo	Jl. Letjend Suprapto
+-3.46729	102.52435	7	School	Gedung Pascasarjana Institut Agama Islam Curup	Pasar Baru Curup
+-3.46739	102.52551	49	Other places	Dokter Hewan Curup	Jl. Pramuka Air Bang
+-3.46750	102.52453	6	Park	Lapangan Setia Negara	Jalan Setianegara No.Kel Ps. Baru Curup
+-3.46751	102.52998	50	Other places	Madrasah Aliyah Negeri Rejang Lebong	Rejang Lebong
+-3.46755	102.52308	14	Government office	Gor Curup Kab. Rejang Lebong	Jl. Merdeka
+-3.46759	102.52370	8	Government office	DISPORA Rejang Lebong	Jl. Merdeka
+-3.46771	102.52335	6	Sport	Gedung Pemuda dan Olahraga	Jl. Merdeka
+-3.46771	102.52351	70	Other places	Home Credit Cab. Curup Kab. Rejang Lebong	Jalan Merdeka 39
+-3.46773	102.52007	55	Other places	Dinas Pertanian dan Ketahanan Pangan	Jalan Raya 4
+-3.46780	102.53399	6	Cafe	Warung Pulsa Keyra	Simpang Tiga Talang Tinggi Desa Tanjung Gelang, Kec. Kotapad
+-3.46784	102.53051	60	Beauty and barber	Salon Ria WO	Jl. Letjend Suprapto
+-3.46787	102.52581	41	Other places	Kuliphoto	Jl. Imam Bonjol No.004
+-3.46791	102.52320	63	Other places	Perpustakaan Daerah	Jalan Merdeka 47
+-3.46795	102.52363	23	Government office	Kantor Camat Curup	Jl. Merdeka No.47
+-3.46796	102.52589	35	Shop	Gonex Mx Shop	Gang Burhany 2
+-3.46798	102.52328	23	School	Dinas Perpustakaan dan Arsip Daerah Kabupaten Rejang Lebong	Jl. Merdeka
+-3.46802	102.52378	6	Restaurant	Ice Cream Zone	Jl. Setianegara
+-3.46811	102.52836	66	Other places	Gula Aren Curup	Talang Rimbo Baru
+-3.46812	102.52312	9	Bank	BRI Kanca Curup	Bank Bri Cabang Curup Samping Gor
+-3.46818	102.53101	4	Mosque	Masjid Al-Aman	Jl. Letjend Suprapto
+-3.46821	102.52620	32	Other places	Gotton Reklame	Jl. Imam Bonjol No.17
+-3.46823	102.52497	21	Sport	Renee Studio	Jl. Lap. Setia Negara
+-3.46837	102.51945	14	Shop	MD iPhone Curup	Curup, Kelurahan Talang Benih tepat depan kantor Lurah / SD
+-3.46838	102.52649	34	Other places	Mooma & Me Baby Spa	Jl. Imam Bonjol Kel No.11, RT.007/RW.003
+-3.46839	102.52651	31	Other places	Klinik Pratama Trias Medika	Jl. Imam Bonjol No.11
+-3.46840	102.52354	52	Other places	SDN 02 Centre	Rejang Lebong
+-3.46845	102.52339	24	Restaurant	Waroeng miso&bakso Pangraos	Jl mh tamrin air rambai curup
+-3.46847	102.53084	35	Restaurant	Lesehan Green Lope	Jln. Letjen Suprapto Talang Rimbo Baru (depan sekolah MAN Cu
+-3.46850	102.52489	66	Other places	Lux Picture	lapngan setia negara
+-3.46853	102.52412	33	Other places	Puskesmas Curup Kota	Jl. DR. Wahidin Sudiro Husodo No.3
+-3.46860	102.52304	39	Other places	UDD - PMI Kab. Rejang Lebong	Jalan Basuki Rahmat No. 10 A Kelurahan Dwi Tunggal Kecamatan
+-3.46871	102.53063	19	Hotel	Mira Hotel	Jalan Letjen Suprapto 106
+-3.46880	102.51920	22	Sport	JM Futsal Sport	Jl. DI.Panjaitan Kel. Talang Benih Kec. Curup
+-3.46886	102.55585	62	Other places	Perumahan griya permata barokah2	Rejang Lebong
+-3.46890	102.52835	15	Restaurant	Bakso Sentul	Talang Rimbo Baru Central Curup
+-3.46898	102.53088	20	Government office	TPU Talang Rimbo	Rejang Lebong
+-3.46905	102.52872	10	Shop	Meranti Indah Toko	Jalan Sukowati Kel Air Putih Lama Curup
+-3.46908	102.52320	52	Beauty and barber	Putri Raja Spa	Jl. Merdeka No.752
+-3.46908	102.52367	14	Hospital	RSUD Curup	Jl. Basuki Rahmat No. 10
+-3.46908	102.52368	27	Hotel	Wisma Lancar	Jalan Yos Sudarso, Jawa Kiri, Lubuk Linggau Tim. II
+-3.46914	102.52465	0	School	Aisyiyah Taman Harapan Curup	Jl. Imam Bonjol
+-3.46918	102.55485	37	Other places	Perumahan Pesona Senopatich	Rejang Lebong
+-3.46927	102.52602	5	School	Sekolah Kreatif SMP Aisyiyah	Jl. Kha Dahlan No.71, RT.09
+-3.46931	102.53437	24	Mosque	Masjid Taslim	Jl. Taslim
+-3.46933	102.52296	43	Shop	Apotek Mitra Prima Barokah Curup	Jalan Merdeka 10
+-3.46936	102.52285	27	Sport	Caca Gym	Jl. Merdeka
+-3.46937	102.53397	42	Other places	Banyumas, CurupTengah-RejangLebong, Bengkulu	Rejang Lebong
+-3.46942	102.54658	42	Other places	Sadoet Advertising	Jalan Ade Irma Suryani Nasution 12
+-3.46943	102.51854	31	Sport	Juventus Arena Stadium	Turin Lombardo, Italy
+-3.46948	102.51823	15	Hotel	Talang Benih Ujung	Jalan D.I. Panjaitan
+-3.46951	102.53226	48	Shop	Sinar Family Sport	Jl. Tirta Kencana No.34
+-3.46965	102.53389	7	Shop	Star Distro	Jl. Tirta Kencana
+-3.46966	102.52280	3	Shop	Santa Computer	Jl. Merdeka
+-3.46968	102.52275	32	Car and motorbike	Mobil Car Care - Inti Motor	Jl. Merdeka
+-3.46970	102.52833	31	Other places	Kirana Clinic Curup	Jl. Ahmad Marzuki
+-3.46973	102.54703	28	Hotel	Perumahan Satelit	Jl. Alpukat, RT.: 9/RW.: 4
+-3.46977	102.52275	14	Shop	Optik Tya	Jalan Merdeka 755
+-3.46986	102.53339	9	School	SDN 04	Jl. Tirta Kencana No.25
+-3.46987	102.52296	1	Hotel	Hotel Wisata Baru	Jl. Merdeka No.755 B
+-3.46991	102.51975	22	Government office	Rumah Psikologi	Jalan Bhayangkara 1
+-3.46995	102.52274	23	Shop	Masterphone Curup	Rejang Lebong
+-3.47007	102.52550	14	Shop	BELOKANAN WORK STATION	AIR PUTIH LAMA
+-3.47009	102.51949	7	Shop	Abadi Florist Curup	Jl. D. I. Panjaitan, Gg. Nurushollah II Kel No.303
+-3.47011	102.52282	26	Restaurant	Warung Nasi Padang Etek	Jl. Merdeka
+-3.47013	102.52263	12	Restaurant	Pecel Lele Mbak Restu	Jl. Merdeka
+-3.47013	102.53896	47	School	PAUD Anak Sholeh 2	Rejang Lebong
+-3.47015	102.53189	24	Restaurant	Bakso Soponyono	Rejang Lebong
+-3.47020	102.53641	33	Cafe	Rajo Kawo	Jl. Safi'i No.5, RT.013/RW.005
+-3.47021	102.51752	4	Restaurant	Bakso Zheo	Jl. D.I. Panjaitan
+-3.47027	102.53135	4	School	RA Ummatan Wahidah	Unnamed Road
+-3.47029	102.53250	67	Other places	Nana Laundry Curup	tepat di depan bengkel Yono motor, Jalan ledjen suprapto bel
+-3.47036	102.52244	4	Hospital	Klinik Assalam Curup	Jalan MH Thamrin 4
+-3.47039	102.52412	27	School	SD Negeri 31	Rejang Lebong
+-3.47039	102.53175	28	Restaurant	Pecel Lele Hidayah	Jl. Letjend Suprapto No.1
+-3.47043	102.52254	13	Cafe	Sikola Coffee	Jalan Merdeka 755
+-3.47043	102.52254	30	Other places	Berkat Mesin	Jalan Merdeka 112
+-3.47043	102.52254	50	Other places	Toko sound system dan sound karaoke	Pt.Ami Curup, Jalan Merdeka 170
+-3.47051	102.53162	11	Shop	Ten Second Id	Rejang Lebong
+-3.47052	102.52529	32	Other places	Sumur Bor Curup	Curup, Rejang Lebong, Indonesia
+-3.47055	102.52248	25	Shop	Youwash.id	Perum. Grand Diosi 999 No. 16, Air Bang
+-3.47055	102.52248	38	Other places	Air Terjun Kepala Curup	Desa Kepala Curup, Binduriang
+-3.47064	102.52351	17	Hotel	Goldenrich88hotel	Golden Rich 88 Hotel Curup, Jl. Iskandar Ong No.100, Talang
+-3.47065	102.52251	35	Beauty and barber	Gadis Salon	Jl. Moh. Husni Thamrin
+-3.47066	102.53170	65	Beauty and barber	Fetty Salon Beauty & Wo	Jl. Letjend Suprapto
+-3.47068	102.50481	53	Other places	Kud Mulya Usaha	Jl.DI.Panjaitan kelurahan talang benih kecamatan curup provi
+-3.47074	102.52272	44	Shop	Raja Babyshop	Jl. Moh. Husni Thamrin No.5
+-3.47075	102.51718	4	Shop	Solem Audio	Jl. D.I. Panjaitan
+-3.47081	102.52246	23	Shop	Rejang Mebel	Rejang Lebong
+-3.47083	102.52244	17	Shop	Toko Cermin Aluminium Talago	Jl. Moh. Husni Thamrin No.10
+-3.47090	102.54501	36	School	SD Negeri 112	Rejang Lebong
+-3.47091	102.52267	25	Shop	CK Bandana	EIGER-CONSINA DAMAVAND, Jl M.H Thamrin Air Rambai Curup (Dek
+-3.47094	102.52416	26	Shop	Rumah Kaos Curup	Jl. Iskandar Ong No.17
+-3.47110	102.52872	33	Cafe	Babacunuy Shop	Talang Rimbo Baru Central Curup
+-3.47111	102.53710	44	Other places	Stadion Air Bang	Jl. Stadion No.2
+-3.47114	102.52250	11	Shop	Cik Na Curup	Jl. Moh. Husni Thamrin Gg. Bambukuning
+-3.47118	102.52258	27	Shop	iCase Curup	Sebelah Nasdem, Jl. Moh. Husni Thamrin
+-3.47123	102.54427	46	Other places	Bimbel Bulan Kecil	Rejang Lebong
+-3.47126	102.52846	45	Other places	Stokis HNI HPAI Curup	Jl. Ahmad Marzuki No.87
+-3.47135	102.52528	51	Beauty and barber	Louisa Skin and Body Care	Jl. Iskandar Ong
+-3.47135	102.54163	19	Cafe	Kopi Bubuk Cap Jempol	Jl. Pramuka
+-3.47136	102.52228	3	Car and motorbike	Astra motor curup	Jl. Moh. Husni Thamrin
+-3.47137	102.54700	34	Shop	Ade Kucip Bangunan	Jln.Pramuka Air bang RT.09 RW.03 Curup Tengah
+-3.47141	102.52632	16	Shop	Nekooiji Petshop	Air Sengak, Jl. Imam Bonjol No.68
+-3.47142	102.52850	41	Other places	HPAI CURUP	Rejang Lebong
+-3.47143	102.52241	6	Restaurant	Lesehan Yani Bundaran Curup	Jl. Moh. Husni Thamrin
+-3.47145	102.52237	12	Shop	Eleanor Store Curup	Jl. Moh. Husni Thamrin
+-3.47147	102.52220	19	Restaurant	Pasar De Curup:	Curup
+-3.47147	102.52220	27	Restaurant	RM. Rakiti - Rimbo Recap Curup R/l	Curup
+-3.47147	102.52220	58	Other places	Man 2 Curup Bengkulu Indonesia	Curup
+-3.47147	102.53072	1	Hotel	Golden Rich Hotel	Jalan Iskandar Ong Talang Rimbo Baru Curup Tengah
+-3.47149	102.52460	14	Restaurant	Bakso Panghegar	Air Putih Baru
+-3.47151	102.54554	50	Other places	Pondok Pesantren AR-Rahmah Air Meles Atas Curup	Jl. Pramuka Air Meles Atas
+-3.47154	102.52238	30	Beauty and barber	Curup Wangi Parfume	Jl. Moh. Husni Thamrin No.33
+-3.47158	102.54544	30	Restaurant	Lesehan Ndeso JJS	Jl. Pramuka
+-3.47159	102.52145	58	Other places	Curup	Jl. Moh. Husni Thamrin No.48
+-3.47161	102.54659	1	Shop	Q-Store	Jl. Pramuka
+-3.47164	102.54704	53	Other places	Perumahan Satelit	Rejang Lebong
+-3.47166	102.52934	15	Hotel	Guest House 88 Curup	Jl Iskandar Ong
+-3.47167	102.51242	32	Mosque	Mesjid Al Muhajirin Talang Benih	Rejang Lebong
+-3.47168	102.53216	25	Government office	Rafflesia Advertising	Jln. Suprapto (simpang perumnas)
+-3.47181	102.52536	36	Shop	Jl Berlian Iskandar Ong	Rejang Lebong
+-3.47182	102.52637	23	Clinic	Klinik drg. Virginia Dwi Cahya	Jl. Iskandar Ong
+-3.47182	102.52934	14	Hotel	Golden Rich 88 Hotel	Jalan Iskandar Ong
+-3.47182	102.52966	52	Other places	Dpc Partai Demokrat Rejang Lebong	Jl. Iskandar Ong No.102
+-3.47184	102.55566	52	Other places	BPM titin haris	Jl. Pramuka No.61
+-3.47191	102.52707	35	Shop	Syar'i Center	Jl. Iskandar Ong
+-3.47192	102.53570	63	Other places	SD Negeri 49 Rejang Lebong	Rejang Lebong
+-3.47192	102.55680	25	Hotel	Btn Air Bang Blok C 03	Rejang Lebong
+-3.47197	102.52898	29	Restaurant	bikin_selero	Jl. M H Thamrin Kel. Air Rambai
+-3.47200	102.52700	4	Shop	Jellybee Style Curup	Jl. Iskandar Ong No.65
+-3.47200	102.52745	41	Shop	Akong Furniture	Jl. Iskandar Ong No.72
+-3.47203	102.52760	11	Cafe	Master's Voice Karaoke & Cafe	Jln Iskandar Ong No 84. Curup - Bengkulu
+-3.47211	102.52777	7	Restaurant	Warung Siomay Abang Adek	Jl. Iskandar Ong
+-3.47212	102.52769	23	Restaurant	Dapurkito cafe	Jl. Iskandar Ong No.84
+-3.47213	102.52216	32	Restaurant	Nasi Goreng Semoga Jaya	Jl. Moh. Husni Thamrin
+-3.47213	102.52842	38	Shop	Mila Fashion	Simpang empat lampu merah iskandar ong sebelum bikin selero
+-3.47213	102.52923	1	Hotel	Hotel Griya Anggita	Jl. Iskandar Ong No.24
+-3.47213	102.54200	24	Shop	IIN Fashion Store	Jl. Pramuka
+-3.47215	102.52197	18	Cafe	Mie Aceh Curup	Rejang Lebong
+-3.47217	102.54359	49	Other places	Curup taiyaki	Jalan Pramuka ( Samping TK Khoiru Umma )
+-3.47222	102.52843	18	Restaurant	Harum Bakery and Cake	Jl. Iskandar Ong
+-3.47224	102.52200	39	Beauty and barber	Pangeran Barbershop	Jl. Moh. Husni Thamrin No.54
+-3.47227	102.52924	21	Restaurant	Bunga laundry and Cake	Jalan Iskandar 3
+-3.47230	102.52206	10	Shop	Juragan Sepatu Curup	Jl. Moh. Husni Thamrin No.41
+-3.47235	102.52720	52	Other places	Gerindra Rejang Lebong	Jalan Iskandar Ong
+-3.47240	102.53263	38	Shop	FENDRA Collections	Jalan Letjend Suprapto Talang Rimbo Lama Curup Tengah
+-3.47251	102.52211	31	Shop	I AM Fashion Store	Rejang Lebong
+-3.47251	102.53970	14	Cafe	The Moments Sukiyaki & Grill	Jl. Stadion Air Bang
+-3.47255	102.55623	46	Other places	BTN Airbang	Blk. D No.5
+-3.47258	102.52477	24	Cafe	Juna Coffee	Jalan Batu Galing 35
+-3.47262	102.53976	14	Shop	Gudang Kamus Distribusi	Jl.Bakti Osis II RT. 04
+-3.47271	102.52206	18	Restaurant	RM Citra Sari	Jl. Moh. Husni Thamrin
+-3.47274	102.52209	11	Shop	Optik Tya	Jalan Kepahyang-Simpang Tabamulan 11
+-3.47276	102.55639	31	Other places	Smpn 1 Rsbi Curup	Jl.Basuki Rahmat
+-3.47284	102.52202	21	Restaurant	Pecel Lele Sambal Beligat	Jl. Moh. Husni Thamrin
+-3.47290	102.53768	48	Other places	Klinik Buah Hati	Gg. Lestari
+-3.47298	102.52184	17	Shop	Bankwawan: Kids Fashion & Collection	JL. Mh. Thamrin 84 - Air Rambai
+-3.47298	102.55959	26	Shop	testor_89	perumahan griya permata barokah blok b no 47I , air meles ba
+-3.47302	102.51288	53	Other places	Fathan Catering	Jl. Kenangan, Air Meles Bawah
+-3.47302	102.53616	42	Other places	Kaka Laundry	Jl. Mira kelurahan, RT.:003 Rw:004
+-3.47309	102.52179	17	Pharmacy	Apotek Adifa Farma	Jl. Moh. Husni Thamrin No.70
+-3.47309	102.52624	16	Cafe	Iskandar0ng tImbul Rejo curup	Rejang Lebong
+-3.47312	102.52197	39	Restaurant	Rumah Makan Dian	Sukowati
+-3.47312	102.52212	0	Restaurant	The Boat Resto	Jl. Moh. Husni Thamrin No.170
+-3.47312	102.52212	3	Cafe	The Boat Cafe -RDVcoffe	JL. M. H. Thamrin No.170, Air Rambai, Curup, Rejang Lebong
+-3.47313	102.55579	19	Shop	CayBer Florist	Blk. C No.30
+-3.47318	102.52203	14	Cafe	Gulapahit Coffee	Jl. Moh. Husni Thamrin
+-3.47332	102.53843	15	Mosque	Masjid Al-Muhajirin	Jln. Seruni Perumnas Batu Galing
+-3.47338	102.51214	28	Beauty and barber	Tb Auto Wash Detailing & Salon Mobil	JL. di panjaitan kelurahan talang benih ujung
+-3.47338	102.51247	19	School	Majelis Nurul Huda	Jalan DI Panjaitan 91
+-3.47338	102.56071	64	Other places	BTN Air Bang Blok M	Unnamed Road
+-3.47343	102.57291	14	Government office	Gor Curup Kab. Rejang Lebong	Jl. Merdeka
+-3.47345	102.52195	70	School	Ruang Pulih Perempuan	Curup
+-3.47345	102.52195	73	Car and motorbike	Yolan Yamaha Thamrin curup	Curup
+-3.47345	102.53997	5	Shop	Kios Arya	Jl. Bakti Osis II No.30
+-3.47348	102.52198	10	Government office	Rejang Lebong	Rejang Lebong
+-3.47348	102.52198	14	Restaurant	Maroxito	Jalan KH Hasyim Azhari 131
+-3.47348	102.52198	15	Mosque	Masjid Al-Muhajirin Karang Anyar	Rejang Lebong
+-3.47348	102.52198	16	Shop	Grandlh RumahJahit	Rejang Lebong
+-3.47348	102.52198	17	Restaurant	Bukit Barisan, kepahiang, Bengkulu	Jalan Desa Bukit Barisan
+-3.47348	102.52198	28	Car and motorbike	Suzuki Rejang Lebong	Curup Rejang Lebong Bengkulu
+-3.47348	102.52198	29	Shop	Anak karya Bangsa	Rejang Lebong
+-3.47348	102.52198	33	Other places	Sumur Bor Curup	Curup, Rejang Lebong, Indonesia
+-3.47348	102.52198	39	Other places	Rumah Qur'an Hidayatullah Rejang Lebong	Rejang Lebong
+-3.47348	102.52198	40	Other places	Perbo farming tools	Curup, Rejang Lebong, Indonesia
+-3.47348	102.52198	41	Car and motorbike	Pt Thamrin Brothers Cabang Curup	JLN LETJEND SOEPRAPTO talang rimbo lama
+-3.47348	102.52198	42	Other places	RUMAH Bekam CURUP	Jalan Air Meles Bawah 2
+-3.47348	102.52198	54	Other places	BPP Mojorejo Kec. Sindang Kelingi Kab.RL	Rejang Lebong
+-3.47348	102.52198	59	Other places	Lubuk Kembang	Rejang Lebong
+-3.47348	102.52198	71	Other places	Ghofur Shopping Center	Rejang Lebong
+-3.47351	102.52203	32	Other places	Deni Komputer	Jl. Moh. Husni Thamrin No.52
+-3.47352	102.53319	53	Car and motorbike	Bayu Yamaha	Jl.soeprapto kelurahan talang Rimbo lama, depan hotel mutiar
+-3.47359	102.52200	71	Other places	Zalfa Baby and Kids Shop	Jalan MH Thamrin Kelurahan Air Rambai,Curup,Bengkulu
+-3.47364	102.53935	21	Cafe	Tanah Rejang Coffee	Jl. Raflesia Belakang puskesmas No.27
+-3.47371	102.52201	27	Restaurant	jamur tiram	Pulo Geto Baru, Kec. Merigi, Kabupaten Kepahiang, Bengkulu 3
+-3.47374	102.53576	51	Car and motorbike	sheto GARAGE	Rejang Lebong
+-3.47375	102.56361	11	Shop	Ella Mart	Rejang Lebong
+-3.47380	102.52798	48	Other places	Dpc Partai Hanura	Jl. Merdeka
+-3.47380	102.54008	39	Shop	Toko Pakaian	Jl. Bakti Osis II
+-3.47381	102.52171	18	Mosque	Masjid Darussalam Air Rambai	Jl. Moh. Husni Thamrin No.83
+-3.47382	102.51047	53	Other places	Entry Komputer	Jalan DI Panjaitan 91
+-3.47383	102.52811	51	Other places	V86_tronik	Jl veteran no 78 Belakang kantor pos surat Lapangan
+-3.47399	102.52926	40	Other places	Timbul Rejo	Gang Cempaka
+-3.47400	102.53120	37	Restaurant	Yuni Rafik kitchen	rmh warna unggu pgar itam ad mobil cary, Jl. Soeprapto Gg. T
+-3.47400	102.53799	36	Other places	Batu Galing, Curup Tengah, Rejang Lebong	Rejang Lebong
+-3.47400	102.53870	56	Other places	SDN 7 Rejang Lebong	Jl. Ketahun
+-3.47401	102.53375	4	Car and motorbike	Yamaha - Thamrin Brothers Cabang Curup	Jl.Letjend Suprapto.Kel.Talang Rimbo lama Kec. Curup Tengah
+-3.47406	102.52184	23	Restaurant	Nasi Uduk CAK DIDI	Jl. Moh. Husni Thamrin
+-3.47406	102.56476	64	Other places	Santo Las Tralis Rafflesia	Rejang Lebong
+-3.47408	102.53197	36	Car and motorbike	Maestro	Jl. Soeprapto Gg. Tv Umum No.39
+-3.47416	102.53384	2	Sport	Shooter R.A.P Billiard	Jl. Letjend Suprapto No.160
+-3.47418	102.52132	6	Bank	BPR Maroba Ite PT	Jalan Baru 985
+-3.47423	102.52198	14	Shop	Alsenio Baby and Kids Shop	Jl. Moh. Husni Thamrin No.102
+-3.47425	102.53819	12	Government office	Perumnas Batu Galing	Jl. murai RT/RW 01/01 PERUMNAS BATU GALING
+-3.47425	102.53819	62	Other places	Yahiko Channel	curup,bengkulu indonesia
+-3.47429	102.53728	30	Government office	Trans Taba Tinggi, Padang Ulak Tanding	Desa Taba Tinggi, Padang Ulak Tanding
+-3.47432	102.52154	42	Other places	SMP Negeri 22 Rejang Lebong	Jl. Baru Manis
+-3.47432	102.52154	62	Other places	Les Calistung, Bimbel & Bahasa Inggris Curup	Jalan Jeruk 38 Talang Rimbo Baru Curup
+-3.47432	102.52154	71	Car and motorbike	Carles Suzuki Curup	Jl. A. Yani Kesambe baru
+-3.47439	102.52205	5	Restaurant	Bakso Jabrik Curup	Jl.MH Thamrin
+-3.47440	102.53365	10	Hotel	Hotel Mutiara	Jl. Letjend Suprapto
+-3.47440	102.56524	32	Other places	Praktik dr. Mely Rahmadhanty	Jl. Pramuka Desa No.3
+-3.47442	102.56537	8	Shop	Gula Semut Sari Aren	Jl. Pramuka No.,.5
+-3.47443	102.53318	36	Restaurant	Lesehan Green Lope	Jln. Letjen Suprapto Talang Rimbo Baru (depan sekolah MAN Cu
+-3.47452	102.54229	9	Restaurant	NaYo Frozen Food	Jl. Ir. H. Juanda
+-3.47465	102.52238	10	Restaurant	Warung Sate Keluarga Nona Manis	Jl. Moh. Husni Thamrin No.105
+-3.47472	102.53386	43	Beauty and barber	Hergun Salon	komplek indotama regensi blok b no 25
+-3.47475	102.52230	63	Other places	Bunda Laundry	Tamrin, Jl. Moh. Husni Thamrin
+-3.47480	102.52223	28	Shop	Rejang Mebel 2	Jl. Moh. Husni Thamrin No.139
+-3.47486	102.52750	40	Other places	SMK Negeri 1 Curup	Jalan Ahmad Marzuki 105
+-3.47488	102.52229	22	Restaurant	Seafood Mas Adi Curup	air rambai
+-3.47491	102.52230	35	Shop	Dina Jati Furniture	Jl. Moh. Husni Thamrin No.124
+-3.47491	102.52290	48	Other places	Teras Eleanor Store Curup	Jalan Kepahyang-Simpang Tabamulan 43
+-3.47491	102.54150	20	Shop	Wood ArtQu	jl Setia sentiko no 246 air merah kecamatan Curup tengah kab
+-3.47491	102.54150	31	Other places	Kedai Yura Food Curup	Btn air bang idaman permai blok O no 20 Curup tengah, Rejang
+-3.47494	102.52256	48	Restaurant	Teras Seratus Sebelas	Jl. Moh. Husni Thamrin
+-3.47496	102.52252	14	Cafe	Warung Kopi Bukit Daun	Jalan M H Thamrin 127
+-3.47506	102.54115	53	Other places	Agam Laundry	Jl. Batu Galing
+-3.47512	102.52090	10	Government office	Lapas Curup Klas Iia	Jalan Nusirwan 20
+-3.47521	102.53809	36	Other places	Batu Galing, Curup Tengah, Rejang Lebong	Rejang Lebong
+-3.47521	102.54407	25	Shop	Youwash.id	Perum. Grand Diosi 999 No. 16, Air Bang
+-3.47538	102.53178	15	Hotel	Guest House 88 Curup	Jl Iskandar Ong
+-3.47539	102.52294	7	Shop	Asrif Jati Curup	M.H No.121, Seberang Radio Four, Jl. Moh. Husni Thamrin
+-3.47542	102.58069	14	School	Pondok Pesantren Ar-Rahmah	Air Meles
+-3.47543	102.53662	34	School	Les Calistung Curup Baca Tulis Hitung	Jl. Djuang 4
+-3.47547	102.53458	13	Restaurant	Rumah Makan Anak Pak Hasan	Jalan Letjend Suprapto Talang Rimbo Lama Curup Tengah
+-3.47552	102.54039	34	Other places	dangreycar	Rejang Lebong
+-3.47555	102.52094	33	Sport	Kerta Gaya Pusaka. PT	Jl. Nusirwan No.01
+-3.47557	102.53448	38	Beauty and barber	Mr. O Barbershop	Jl. Letjend Suprapto
+-3.47558	102.52305	7	Restaurant	Mie Pangsit Athien	Jl. Moh. Husni Thamrin No.133
+-3.47563	102.52998	27	Beauty and barber	Shasie salon	Jalan Nusa Indah Air Rambai Curup
+-3.47566	102.53449	42	Restaurant	Pumpkin Donuts Tun Keme	Jl. Letjend Suprapto
+-3.47567	102.53465	51	Beauty and barber	EMI Salon Curup	Jalan Letjend Suprapto Talang Rimbo Lama Curup Tengah
+-3.47572	102.53452	30	Government office	Perumahan Green Garden	Rejang Lebong
+-3.47573	102.53928	50	Other places	Laundry Batu Galing 68	Jalan Batu Galing 9
+-3.47577	102.52180	38	Car and motorbike	Toyota Curup	Air putih lama
+-3.47582	102.53448	18	School	Man Curup	Jalan Letjen Suprapto 90
+-3.47583	102.53460	7	Cafe	NWD Family Karaoke and Coffee	Rejang Lebong
+-3.47589	102.52297	19	Restaurant	Lesehan Cipta Rasa 01	Jl. Moh. Husni Thamrin No.150
+-3.47594	102.52807	18	School	SMK Negeri 1 Rejang Lebong	Jalan Ahmad Marzuki 105
+-3.47597	102.53883	45	Car and motorbike	Afterdefect Garage Autodetailing	Jl. Batu Galing
+-3.47601	102.52300	36	Restaurant	Rumah Makan Metro	Jl. Moh. Husni Thamrin
+-3.47604	102.52344	39	Other places	Pengadilan Agama Curup Kelas IB	Jalan S. Sukowati No 24
+-3.47605	102.51734	13	Government office	Sekretariat Dprd Kabupaten Rejang Lebong	Jalan Basuki Rahmat 71
+-3.47605	102.53460	1	Hotel	Hotel Syakila	Jl. Letjend Suprapto
+-3.47607	102.53072	42	School	Sonic Music Studio	Jl. Sukowati gg Nusa Indah No.47
+-3.47611	102.53631	24	Mosque	Masjid An-Nurjasman	Gang Juang
+-3.47616	102.52326	41	Restaurant	Martabak Cipta Rasa	Rejang Lebong
+-3.47617	102.52320	35	Car and motorbike	Cahaya motor	Jl. Moh. Husni Thamrin No.274
+-3.47619	102.52261	42	Other places	LP Klas IIA Curup	Jl. Nusirwan No.35
+-3.47628	102.52415	41	Restaurant	Agasi Frozen Appetizers & Snacks	Jl. Gajah Mada Raya No.1
+-3.47641	102.53706	23	Cafe	Juna Coffee	Jalan Batu Galing 35
+-3.47648	102.51607	64	Other places	Dokter Umum Selvana	Jl. Asrama I
+-3.47651	102.51675	34	Other places	SMP Negeri 1 Rejang Lebong	Jalan Basuki Rahmat 6
+-3.47651	102.52299	8	Shop	Najogie Store	Air Rambai Curup
+-3.47656	102.53448	40	Other places	Indotama Regency	Rejang Lebong
+-3.47659	102.52294	52	Other places	A'Q Three Laundry	Jl. Moh. Husni Thamrin
+-3.47659	102.53455	7	Shop	Toko Bangunan Mandiri	Jl. Batu Galing No.5
+-3.47661	102.52319	19	Pharmacy	Apotek Wulan Medika	Jl. Moh. Husni Thamrin No.155
+-3.47663	102.58205	18	Hotel	Bukit Jipang Villa dan Resort	Air Meles Atas Kel., Selupu Rejang, Rejang Lebong, Indonesia
+-3.47664	102.53714	37	Other places	Danau Mas Curup	Danau Mas
+-3.47668	102.52321	4	Shop	Shafa Naziva Kids Fashion	simpang Jl. Gajah Mada Raya
+-3.47670	102.51245	26	Restaurant	Saung Kito	Jl. Santoso
+-3.47670	102.53466	25	Car and motorbike	Dealer Honda Daya Curup	Air Putih Lama Curup
+-3.47678	102.51669	51	Other places	Vosier Entertainment	Rejang Lebong
+-3.47678	102.51675	6	School	SD Negeri 10 Rejang Lebong	Jl. Basuki Rahmat No.23
+-3.47681	102.52309	2	School	SMK-S Pembangunan Curup	Jl. Moh. Husni Thamrin No.163
+-3.47686	102.51737	12	Government office	BAWASLU Kabupaten Rejang Lebong	Jl. Basuki Rahmat Kel No.19
+-3.47687	102.52303	72	Other places	Islamiah Herbal Curup	Rejang Lebong
+-3.47687	102.58433	31	School	Spn Bukit Kaba Curup	Curup
+-3.47692	102.51832	27	Other places	SMPN 5 Rejang Lebong	Jalan Basuki Rahmat 6
+-3.47697	102.51775	32	Other places	Pengadilan Negeri Curup	Jl. Basuki Rahmat No.15
+-3.47699	102.51733	7	Government office	KPU Rejang Lebong	Jalan Basuki Rahmat 15
+-3.47703	102.52296	5	Restaurant	Sate padang takana juo	Jl. Moh. Husni Thamrin
+-3.47705	102.51865	33	Other places	SMANSA NEWS (SMAN 1 Curup Kota)	Jalan Basuki Rahmat 1
+-3.47705	102.51868	21	School	Akademi Komunitas Negeri Rejang Lebong	Jalan Basuki Rahmat 15
+-3.47705	102.52402	63	Other places	Jogja	Jl. M.H Thamrin No.172
+-3.47707	102.51871	1	School	Universitas Pat Petulai	Jalan Basuki Rahmat 15
+-3.47712	102.51886	22	Government office	PPS Pelabuhan Baru	Jalan Basuki Rahmat 1
+-3.47718	102.52044	41	Other places	Sat Reskrim Polres Curup	jln basuki rahmat
+-3.47720	102.52258	19	Restaurant	The Bundaran Cafe and Resto	Jl. Moh. Husni Thamrin
+-3.47720	102.52489	41	Restaurant	Kelapa Muda Bakar Pakde Sarlan	Jalan Gajah Mada Raya 61
+-3.47727	102.53075	7	School	SMA PGRI 1	Jalan S Sukowati 39
+-3.47727	102.53149	28	Government office	Dinas Komunikasi dan Informatika Kabupaten Rejang Lebong	Rejang Lebong
+-3.47735	102.53062	68	Other places	Kemenag Rejang Lebong	Jalan S Sukowati 60
+-3.47740	102.52264	3	Shop	Az Ponsel Curup (Cash & Credit)	Jl. Moh. Husni Thamrin, RT.001/RW.002
+-3.47743	102.52967	22	Mosque	Mesjid Agung Sukowati - Curup	Jln.Sukowati - Curup
+-3.47744	102.51247	24	Cafe	Kaba Mountain Coffee House and Distro	Jl. Prof. M. Yamin No.35
+-3.47746	102.52081	29	Other places	Polres Rejang Lebong	Jl. Basuki Rahmat No.08
+-3.47746	102.53034	53	Other places	Pengadilan Agama Curup Kelas IB	Jalan S. Sukowati 24
+-3.47752	102.51514	42	Restaurant	Toko Laris	Jl. Santoso
+-3.47758	102.52092	1	School	SMK S3 Idhata	Jl. Basuki Rahmat No.08
+-3.47758	102.53200	4	Government office	BAPPEDA Kabupaten Rejang Lebong	Jalan S Sukowati 52
+-3.47758	102.55304	6	School	Sma Negeri 5 Rejang Lebong	Air Merah Central Curup
+-3.47759	102.52055	51	Other places	Kejaksaan Negeri Rejang Lebong	Jl. Basuki Rahmat No.9
+-3.47760	102.51910	3	Hospital	Rsud Curup	Jalan Basuki Rahmat 10
+-3.47763	102.51611	60	Beauty and barber	DCAHAYA Aesthetic	Jl. Santoso No.105
+-3.47763	102.51958	6	Hospital	Rumah Sakit Umum Daerah Curup	Jalan Sukowati
+-3.47766	102.53312	32	Restaurant	donat labu kuning kota curup	Rejang Lebong
+-3.47767	102.52871	17	Church	HKBP Rejang Lebong Curup	Jl. Nusa Indah No.1
+-3.47767	102.53059	37	Restaurant	Pivy Olshop	Rejang Lebong
+-3.47767	102.53426	25	Hotel	Perumahan Indotama Regency	Talang Rimbo
+-3.47772	102.52666	72	Other places	Wo Ju Catering	Jl. Gajah Mada Raya No.65
+-3.47779	102.53294	24	Government office	Kantor DPRD Rejang Lebong	Jalan S. Sukowati Talang Rimbo Lama Curup Tengah
+-3.47784	102.52161	24	School	Sam Prawiradirja	Jalan Basuki Rahmat 6
+-3.47784	102.52336	4	Bank	Bank Bengkulu Cabang	Jl. S. Sukowati No.6
+-3.47785	102.51510	26	Car and motorbike	KinKin21 Carwash	Jl. Prof. M Yamin I Kel. Dwi Tunggal
+-3.47785	102.51510	28	Sport	Kolam Pemancingan Harapan Fishing	Gg.Harapan No 15 Kel.Dwi Tunggal
+-3.47785	102.53147	10	Government office	Pemda Rejang Lebong	Rejang Lebong
+-3.47787	102.52440	26	Shop	Alinka Baby & Kids Shop	Jl. Gaja Mada Raya No. 24 Air Rambai Curup Bengkulu
+-3.47790	102.51946	61	Other places	Ppkh Kab. Rejang Lebong	Rejang Lebong
+-3.47790	102.52221	27	Restaurant	Lesehan Yani Bundaran Curup	Jl. Moh. Husni Thamrin
+-3.47790	102.53388	35	Government office	Kantor Pertanahan Kabupaten Rejang Lebong	Rejang Lebong
+-3.47791	102.51722	50	Other places	Maju Karya	TIMBUL REJO
+-3.47792	102.53497	50	Other places	88 variasi curup	Jl.jend.soeprapto,talang rimbo
+-3.47795	102.52026	46	Other places	Praktek Dr. Nici Apriyanti	Rejang Lebong
+-3.47795	102.52425	31	Shop	Cinta Flowers	Pasar Kepahiang Blok C 43, Jalan Santoso, Kepahiang, Air Put
+-3.47795	102.52425	43	Shop	Ruli Colection	Pasar Kepahiang Blok C 44, Jalan Santoso
+-3.47802	102.53039	49	Other places	Dinas Pemadam Kebakaran Kabupaten Rejang Lebong	Rejang Lebong
+-3.47802	102.53207	8	Government office	BPKD Rejang Lebong	Jl. S. Sukowati
+-3.47802	102.53654	51	Car and motorbike	Yien Vespa JIVES	Rejang Lebong
+-3.47803	102.52470	6	Hospital	Rumah Sakit Umum Daerah Curup	Jalan Sukowati
+-3.47806	102.52507	10	Hospital	RSB Permata Bunda	Air Putih Lama Curup
+-3.47808	102.51736	64	Other places	JS Kreasi Florist	Jalan Santoso 80
+-3.47810	102.53188	14	Government office	Kantor Bupati Rejang Lebong	Jalan S Sukowati 52
+-3.47810	102.53352	21	Government office	Kantor Kemenag Rejang Lebong	Jl. S. Sukowati No.62
+-3.47811	102.52338	3	Restaurant	Allbaik Chicken	Jl. S. Sukowati No.12
+-3.47812	102.52859	33	Sport	Lapangan Tenis Rumah Dinas Bupati Rejang Lebong	Jl. S. Sukowati
+-3.47813	102.52324	16	Bank	Bank BRI UNIT Sukowati	Jl. S. Sukowati No.9
+-3.47815	102.53060	17	Government office	Inspektorat Kab Rejang Lebong	Jl.S.Sukowati
+-3.47817	102.53641	38	Other places	Graha Alamanda	Rejang Lebong
+-3.47820	102.52233	25	Car and motorbike	Dealer Honda Daya Curup	Air Putih Lama Curup
+-3.47820	102.53005	6	School	PAUD Al-Fatih	Jl. S. Sukowati No.44
+-3.47821	102.52800	28	Restaurant	RM. Rakiti - Rimbo Recap Curup R/l	Curup
+-3.47824	102.52402	31	Restaurant	Nafi'ah Frozen Food	Jl. Wisata Bukit Kaba, Karang Jaya Selupu Rejang
+-3.47830	102.52232	14	Restaurant	Miso and Meat Ball Panghegar	Jalan Jenderal Sudirman
+-3.47832	102.53065	30	Government office	Dinas Pendapatan Daerah Rejang Lebong	Jl. S. Sukowati No.mor 46
+-3.47833	102.51892	30	Beauty and barber	ICA Salon	Jl. Santoso
+-3.47834	102.52582	38	Other places	Gedung Psc 119 Rejang Lebong	Jalan Sei Sukowati
+-3.47834	102.52908	20	Government office	Kantor Pertanahan Kabupaten Rejang Lebong	Jalan S Sukowati 60A
+-3.47834	102.53500	18	Government office	Dinas Dukcapil Rejang Lebong	Rejang Lebong
+-3.47836	102.52577	30	Bank	Bank Bengkulu PT	Jalan Kampung
+-3.47839	102.52414	14	Hotel	Hotel Grand Dhytan	AIR PUTIH LAMA
+-3.47847	102.52904	24	Government office	DWP Dinas Dikbud Rejang Lebong	Jalan S Sukowati 52
+-3.47848	102.51944	54	Other places	Galeri Biru Iwa K	Jl. Santoso
+-3.47848	102.52709	2	School	Politeknik Raflesia	Rejang Lebong
+-3.47851	102.51949	38	Restaurant	Sahabat Catering	Jl. Santoso No.39
+-3.47853	102.52229	18	Hotel	Miso Panghegar Bundaran, Curup	Rejang Lebong
+-3.47855	102.52946	16	Government office	Kantor Pelayanan Pajak Pratama Curup	Jl. S. Sukowati No.39
+-3.47856	102.52243	10	Restaurant	Miso dan Bakso Mang Midi	Jl. Jend. Sudirman
+-3.47865	102.53595	39	Other places	Lbh Narendradhipa	Jl. Sapta Marga RT 06 RW 02 Kelurahan Air Putih Lama, Kec. C
+-3.47866	102.52653	43	Other places	BULOG Kantor Cabang Rejang Lebong	Jalan S Sukowati 47
+-3.47867	102.52044	25	Other places	D'Lapan Learning Center	Belakang Kejaksaan, Jl. Adiyaksa
+-3.47868	102.52643	21	Government office	Pemkab Rejang Lebong	sukowati
+-3.47869	102.52058	43	Other places	Gor Stadion Semarak Kota Bengkulu	Jl. Merdeka
+-3.47869	102.52869	41	Other places	SMKS 6 Pertiwi Curup	Jalan S Sukowati 28
+-3.47870	102.52859	35	Other places	Markas PMI Kabupaten Rejang Lebong	Jalan S Sukowati 28
+-3.47872	102.52281	65	Other places	Media Teknik	Jl. Jend. Sudirman Gang Melati No.33
+-3.47877	102.53191	4	Government office	Dinas Pendidikan Kabupaten Rejang Lebong	Jalan Sukowati 51
+-3.47880	102.52228	47	Shop	Nando	Jl. Jend. Sudirman
+-3.47884	102.52799	31	Other places	Pengadilan Agama Curup	Jl. Dusun sawa
+-3.47885	102.52242	24	Restaurant	Faskey Jaya Plastik	Jl. Jend. Sudirman
+-3.47888	102.52242	7	Shop	Optik Utama	Jl. Jend. Sudirman No.28
+-3.47893	102.52240	14	Shop	Jendral Cell	Jl. Kepahiang - Curup
+-3.47895	102.51864	40	Restaurant	Tasya Tobacco	Jl. Santoso Jl. Harapan No.6, RT.,02/RW.03
+-3.47896	102.52583	9	Mosque	Masjid Agung Baitul Makmur	Jl. S. Sukowati
+-3.47904	102.52104	14	Restaurant	Mie Pangsit NN 21	Jl. Santoso No.43
+-3.47904	102.52142	28	Car and motorbike	Bengkel Sahabat Curup	Jl. Santoso No.08
+-3.47904	102.52346	46	Shop	Thariq Al-Barokah	Jl. Kaba I No.13
+-3.47911	102.52221	2	Shop	Ryo Cell	Jalan Santoso
+-3.47911	102.53317	23	Government office	Rumah Dinas Kppn Curup	Jl. Bhayangkara 1
+-3.47912	102.53470	14	Hospital	Klinik Bersalin Dr. Panji	Taba Jemekeh
+-3.47913	102.52841	32	Other places	PAUD Anak Sholeh Aswaja	Jl. S. Sukowati, Air Putih Lama, Curup, Rejang Lebong
+-3.47914	102.52223	34	Restaurant	Warung Mie Keluarga	Jl. Jend. Sudirman
+-3.47916	102.51637	16	Park	Dwitunggal 21	Curup,bengkulu
+-3.47920	102.51857	45	Restaurant	Dapoer momm kafa	Jl. Santoso Jl. Harapan No.8
+-3.47922	102.52254	42	Other places	ADIRA Finance Bengkulu Curup	Jalan Jenderal Sudirman, Rejang Lebong, Bengkulu, 39112
+-3.47930	102.52283	12	Restaurant	Pasar Kaget Curup	Jl. Letkol Iskandar
+-3.47931	102.51248	19	Mosque	Masjid Nurul Amal	Rejang Lebong
+-3.47936	102.52660	25	School	MTs. Baitul Makmur	Rejang Lebong
+-3.47941	102.53231	48	Other places	Rumah Bhayangkara	Jl. Bhayangkara 1 No.24
+-3.47942	102.52213	22	Restaurant	Ayam Bakar Solo Asli	Rejang Lebong
+-3.47947	102.51185	10	Cafe	KiniKola	Jln Inpres, gang langgar No.49
+-3.47954	102.52699	14	Shop	Amanah Bersama PS	Jl. Ir. Juanda
+-3.47958	102.53387	31	Other places	SDIT Khoiru Ummah Curup	Jl. Bhayangkara 1
+-3.47979	102.52206	1	School	MAN Rejang Lebong	Jalan Jenderal Sudirman 40
+-3.47980	102.52828	26	Other places	RYAN dan RAFFA Laundry	Jl. Ir. Juanda Gg. Setia Kawan II No.03
+-3.47981	102.52612	52	Other places	VDC Baby and Kids	Jalan Iskandar Ong no 6
+-3.47983	102.52808	17	Shop	Percetakan Adeviol	Jl. Ir. Juanda No.80
+-3.47999	102.52170	10	Restaurant	Dapur Mamiri	Jalan Jenderal Sudirman 155
+-3.47999	102.52220	43	Shop	Deeja Batik	Rejang Lebong
+-3.48006	102.53099	64	Other places	Chantique Seserahan	Jalan Bhayangkara 1
+-3.48016	102.53017	39	Other places	Belokanan Work Station	Air Putih Lama
+-3.48056	102.52722	46	Other places	Praktek Dr. Siti Munawaroh	Rejang Lebong
+-3.48072	102.52578	36	Other places	Sentra Majukarya	Jl.Ir H. Juanda
+-3.48076	102.50727	19	Government office	Yayasan Berkah Mandiri Rejang Lebong Lpks Abh Anak Bangsa	Rimbo Recap Kel., Curup Selatan, Rejang Lebong, Indonesia
+-3.48081	102.52763	33	School	SMP 1 Muhammadiyah	Jl. Ir. Juanda No.80
+-3.48090	102.53357	29	School	Politeknik Kesehatan Bengkulu	Jalan Sapta Marga 94
+-3.48098	102.52099	56	Other places	Perpustakaan Daerah Kabupaten Bengkulu Kota	Jalan Jenderal Sudirman
+-3.48101	102.53053	34	Shop	Kutus Kutus Curup	Jl. Bhayangkara No.8
+-3.48119	102.52148	27	Government office	Kantor Kelurahan Air Putih Lama	Jl. Jend. Sudirman No.39112
+-3.48146	102.52081	26	School	Universitas Ratu Samban	Jalan Jenderal Sudirman 87
+-3.48162	102.52112	2	School	MAN Rejang Lebong	Jalan Jenderal Sudirman 91
+-3.48186	102.51494	43	Other places	Desa Rimbo Recap, Curup Selatan	Desa Rimbo Recap
+-3.48191	102.51501	37	Cafe	Warnet Hotspot Farina	Rejang Lebong
+-3.48194	102.51051	21	Restaurant	Kuala Tripa Resto	Jl. H. Agus Salim
+-3.48223	102.52209	44	Bank	Bank Sinarmas PT Tbk	Jalan Jenderal Sudirman 39
+-3.48227	102.54015	23	School	Lailatul Jamil	Rejang Lebong
+-3.48231	102.53116	61	Other places	Perumahan Rapa Residence	Rejang Lebong
+-3.48262	102.52238	67	Other places	Segara Theater	Jalan Jenderal Sudirman 26
+-3.48285	102.50786	57	Other places	Kolam Pemancingan Galatama Lele Corner Group 1	Jalan Haji Agus Salim 9
+-3.48297	102.52150	39	Other places	D'Violet Hair Style Beauty Spa	Jl Jenderal Sudirman, Pintu Batu Bengkulu
+-3.48315	102.53311	20	Car and motorbike	Ghaly Mobilindo	Rejang Lebong
+-3.48337	102.52200	44	Cafe	Kedai Santai	Air putih baru, Curup, Propinsi Bengkulu
+-3.48348	102.55560	16	Hotel	air merah	Sumatera
+-3.48353	102.54189	31	Restaurant	Warung Togar	Rejang Lebong
+-3.48388	102.52178	51	Other places	RAPI ZWC 07 - Wilayah Rejang Lebong	Jalan Jenderal Sudirman 155
+-3.48425	102.53723	14	Government office	Bengkulu,Indonesia	Rejang Lebong
+-3.48485	102.52139	39	Car and motorbike	Tunas Daihatsu Pos Curup	Jalan Jenderal Sudirman
+-3.48496	102.54163	26	Restaurant	Yuni Rafik Kitchen and Rafik Las 2	Jl. Padat Karya, RT.01/RW.04
+-3.48497	102.53127	0	School	SMA Negeri 4 Rejang Lebong	Jalan Teladan No.3
+-3.48514	102.52264	47	Other places	Jembatan air putih	Rejang Lebong
+-3.48535	102.51919	60	Other places	Keke Kue Cake and Cookies	Jl. Jenderal sudirman, gang. Harapan, Air Putih Lama
+-3.48539	102.53149	13	School	Bimbel BEC	Jalan Sapta Marga 3
+-3.48576	102.52914	45	Other places	desa teladan	Rejang Lebong
+-3.48587	102.53251	14	School	Politeknik Kesehatan Bengkulu	Jalan Sapta Marga 94
+-3.48606	102.53291	1	School	Prodi Keperawatan Curup	Jalan Sapta Marga 94
+-3.48622	102.52093	6	Restaurant	Olaroti	Air Putih Baru South Curup
+-3.48623	102.50383	5	Restaurant	Pondok Lesehan Rakiti	Jalan H. Agus Salim Lubuk Ubar Curup Sel
+-3.48624	102.52221	52	Other places	Galaxy helm Curup	Air putih baru
+-3.48631	102.52106	40	Shop	Senyawa Phone	lampu merah simpang korem, Ruko pertama deretan rumah makan
+-3.48634	102.52055	5	Restaurant	O'Mame Frozen Food	Jalan H. Agus Salim No. 2, Air Putih Baru Kel., Curup Selata
+-3.48666	102.53156	22	Mosque	Masjid Alhamid	Rejang Lebong
+-3.48673	102.52384	5	Government office	Denpal II	Jl. Sapta Marga
+-3.48692	102.53320	47	Other places	SDN 77 Rejang Lebong	Rejang Lebong
+-3.48696	102.53100	35	Restaurant	Warung Model Buk Yati	Jalan Sapta Marga 52
+-3.48701	102.52624	63	Other places	SD Negeri 18	Rejang Lebong
+-3.48718	102.52637	10	Restaurant	Lesehan Pancur	Jl. Suban Air Panas
+-3.48719	102.51202	7	Restaurant	Tebo Leceak Bukit Basah	Rejang Lebong
+-3.48764	102.52859	26	Shop	Rania Decorasion Gorden	Jln.sapata marga,Ds teladan
+-3.48774	102.52033	33	Other places	Kolam Renang Tirta Yasa	Jl. Jend. Sudirman No.196a
+-3.48786	102.52056	3	Restaurant	Rumah Juice Paris	Jl. Jend. Sudirman
+-3.48800	102.52956	42	Other places	Perumahan Sapta Marga	Rejang Lebong
+-3.48813	102.52030	29	Shop	Zahid Car Painting	Air Putih Baru South Curup
+-3.48849	102.51876	65	Other places	Rumah Ruqyah Bekam Curup	Gg. Guru - Guru, RT.03/RW.01
+-3.48913	102.52025	73	Beauty and barber	Mr.Cut	Rejang Lebong
+-3.48913	102.53666	52	Beauty and barber	Azura Second Store 21	Jl.A.Yani Kel.Talang Ulu Kec.Curup Timur Kab.Rejang Lebong B
+-3.48967	102.51897	47	Mosque	Masjid Uswatun Hasanah Air Kuning Lubuk Kembang 003 Curup Utara	Curup utara
+-3.49018	102.53264	44	Car and motorbike	sheto GARAGE	Rejang Lebong
+-3.49028	102.51816	19	Sport	Blossom Studio	Jl. Jendral Sudirman Gang Guru/Gang Gumaranh Perumahan Graha
+-3.49084	102.51958	34	Restaurant	Pecel Lele Pakde Gaul	curup selatan tempel rejo depan Smp muhamadiya
+-3.49100	102.51980	-17	Alfamart	Alfamart jensud curup	Jl. Jendral Sudriman Rt. 01 Rw. 01 Kel.Air Putih Baru, Curup
+-3.49126	102.50023	5	School	Smkn_3_rejang_lebong	Jalan H Agus Salim, Desa Lubuk Ubar, Kec. Curup Selatan
+-3.49126	102.52865	51	Other places	Alea Percetakan & Fotocopy	Rejang Lebong
+-3.49127	102.51901	31	Hotel	Zafa Nursya Regency	Rejang Lebong
+-3.49181	102.52054	51	Other places	Lapangan Alap-Alap Yonif 144/Jy	Jl. Jend. Sudirman No.294
+-3.49221	102.52685	43	Other places	BS FARM	Jalan Purwodadi, Gang Rukun 1, Desa Teladan
+-3.49233	102.51394	28	Sport	Kolam pancing Mr.O	Gang gumarang Sebelum Balai Benih Ikan Kel.Tempel Rejo Curup
+-3.49236	102.51960	9	Shop	Gavin Fashion	Jl. Jend. Sudirman
+-3.49237	102.51962	7	Restaurant	Bakso Legend	Jl. Jend. Sudirman
+-3.49270	102.53019	55	Other places	Perumahan Zakyal Regency	Rejang Lebong
+-3.49287	102.51938	53	Other places	Percetakan dan Photocopy ALEA	jln SMAN 4 Ds. Teladan curup selatan Rejang Lebong
+-3.49320	102.52505	50	Other places	SLB Negeri Curup Selatan	Unnamed Rd, Curup Sel
+-3.49325	102.53088	14	Hotel	Housing Raflesia Graha Regency	Jl. Pembangunan
+-3.49328	102.52023	28	Restaurant	Padaloma Bakso Miso	Air Putih Lama Korem
+-3.49345	102.53142	70	Other places	Raw Honey Madu-Ku	Rejang Lebong
+-3.49372	102.51909	14	Shop	Deny Cellular	Jalan Jenderal Sudirman
+-3.49372	102.52045	6	Shop	Pakan Ternak Pakde Hidayah	Belakang sma muhammadyah, Jl. Sidomulyo gang SDLB rt09 rw 03
+-3.49379	102.51907	62	Other places	WIJAYA Studio	Jl. Jend. Sudirman
+-3.49399	102.52749	10	Restaurant	Entubi Food & Drink	Sidomulyo Tempel Rejo
+-3.49433	102.52241	28	Government office	Kantor Lurah Tempel Rejo	Gang kantor lurah
+-3.49446	102.51852	17	Hospital	Klinik Kaykausa	Gg. Sedorejo
+-3.49449	102.51853	42	Other places	Master Curup Cash & Credit	jl.merdeka
+-3.49456	102.51884	5	Shop	Fifa Fashion	Jl. Jend. Sudirman
+-3.49525	102.52605	35	Hotel	Zakyal Regency2	Jl. Jenderal Sidomulyo gang seroja
+-3.49606	102.51847	53	Other places	Tugu Perbatasan Kabupaten Rejang Lebong	Rejang Lebong
+-3.49633	102.51835	48	Beauty and barber	Biyan Salon	Jl. Kepahiang - Curup
+-3.49642	102.51845	46	Other places	Grafika X Mau-Buket	Jl.Jend Sudirman Tempel Rejo
+-3.49667	102.51836	30	Government office	Gedung Serba Guna Desa Simpang Kota Bingin	Jl. Kepahiang - Curup
+-3.49686	102.51828	40	Shop	TB Berkarya	Jln lintas curup
+-3.49764	102.51599	66	Other places	Arnold Studio	Rejang Lebong
+-3.49770	102.51828	6	School	SD Negeri 02 Merigi	Jalan Kepahyang-Simpang Tabamulan
+-3.49795	102.55788	58	Other places	Zero7 Garage Simpang Poak	Simpang poak Jalan lintas curup kepahiang, Jalur 2
+-3.49806	102.51817	28	Beauty and barber	Kiki salon curup	Kiki Salon curup
+-3.49807	102.51781	25	Shop	SM Cellular	Jl. Jend. Sudirman, Tempel Rejo, Curup, Bengkulu, Indonesia
+-3.49842	102.51762	59	Car and motorbike	Marvel Steam	Jl. Jend. Sudirman
+-3.49978	102.50579	30	Other places	Perumahan Villa Merigi Emas (Blok A No. 19)	Jl. H. Agus Salim

@@ -1,0 +1,822 @@
+2.70334	98.39571	28	Church	GPdI Agave Bangun	Parbuluan
+2.70357	98.34998	36	Church	GKPPD Lae Gerat	Unnamed Road
+2.70433	98.39798	15	Church	Gereja Katolik St. Yoseph Bangun	Jalan Dolok Sanggul
+2.70721	98.34398	3	Restaurant	Kios Jordan Sembiring	Lae Mbulan, Komplek Perumahan, Jl. Puri Asri No.15 Block C
+2.70772	98.31268	39	Other places	Pesantren Dairi	Sidiangkat Sidikalang
+2.70800	98.39999	39	Other places	Bangun, Parbuluan, Dairi	
+2.70805	98.39033	33	School	SD Inpres Bangun	Parbuluan
+2.70810	98.34116	10	Shop	UD Angel	Jl. Perumahan Lae Mbulan, Depan Blok A No.726, Kel
+2.70870	98.34099	5	Minimarket	Sean	Perum Puri Asri Blok A. No. 18, Lae, RW.Mbulan
+2.70897	98.39339	30	Church	GKPPD Bangun	Jalan Dolok Sanggul
+2.70903	98.30494	51	Other places	Puncak Garden	Jl. Runding No. 184
+2.70930	98.33337	71	Beauty and barber	Nita Salon	Jalan Purwopuran 24,Purwodiningratan,Jebres, Solo
+2.70958	98.34265	13	Church	Gmi Palmarum Laembulan,sidikalang	Laembulan
+2.71003	98.34140	17	Church	Gereja Hkbp Perumahan Puri Sidikalang Asri	Perumahan Puri Sidikalang Asri
+2.71072	98.39211	36	Church	GKPI Bangun	Parbuluan
+2.71191	98.36975	48	Other places	Smkn 1 Sitinjo	JL. PANJI PORSEA KM. 7 SIDIKALANG SIDIKALANG
+2.71200	98.33427	21	Church	GKPPD	Jl. Air Bersih Sidikalang
+2.71342	98.33395	20	Church	GKPPD Lae Mbulan	Jl. Air Bersih
+2.71533	98.38728	43	Other places	Pulang Pulang Ganteng	jln dolok sanggul desa LAE-HOLE
+2.71575	98.31020	27	Church	HKBP Sidiangkat Lutheran Church	Jl. Runding No.114
+2.71672	98.31071	10	Travel	Huta Rih Sidiangkat	Huta Rih, Kel: Sidiangkat, Kec: Sidikalang, Kab: Dairi
+2.71781	98.38593	58	Beauty and barber	Salon Sorta & Papan Bunga	Bangun 1 Kec. Parbuluan Kab. Dairi Sumut
+2.71782	98.33472	18	Church	HKBP Panji Dabutar Lutheran Church	Jalan Air Bersih
+2.71787	98.36049	45	Car and motorbike	Bengkel mobil sidikalang	Dairi
+2.71835	98.31233	26	Other places	CV Charly	Jl. Runding No.89 b
+2.71884	98.38554	23	Church	Gereja HKBP Bangun	Dairi
+2.71900	98.38399	40	Other places	Bangun I, Parbuluan, Dairi	Dairi
+2.71968	98.33404	6	Government office	Kantor lurah Panji Dabutar	Jl. Air Bersih No.201
+2.71997	98.35634	16	School	SMP-SMK Swasta Anugerah	Panji-Sidikalang
+2.72007	98.36017	35	Hotel	Penginapan Dalanta Jumpa	Dairi
+2.72009	98.31545	28	Church	Gereja Katolik St. Tadeus Sidiangkat	Jl. Subulussalam - Sidikalang No.79
+2.72034	98.35828	34	Other places	GBI Panji Cemerlang Panji Bako	Panji Bako
+2.72048	98.35851	12	Hotel	Capital O 92214 Beristera Hotel	Jalan Sidikalang - Medan KM 64, Panjibako II, Sitinjo, Kabup
+2.72084	98.35844	7	Hotel	Hotel Berristera Dairi - Sidikalang	Dairi
+2.72085	98.36452	13	Church	Hkbp Panji Porsea	Panji Porsea
+2.72098	98.31503	21	Government office	Kantor Lurah Sidiangkat	Sidiangkat Sidikalang
+2.72113	98.36237	27	Pharmacy	Toko Obat Merdeka	Jl. Panji Porsea 22219 No.55
+2.72128	98.36219	56	Car and motorbike	Cahaya Motor	Dairi
+2.72140	98.35163	51	Other places	Smp N 3 Sumbul	Dairi
+2.72141	98.35168	14	School	Smp Negeri 3 Siempatnempu Hulu	Dairi
+2.72143	98.35232	21	School	SD Negeri 030289 Panji	Jl. Subulussalam - Sidikalang No.356
+2.72147	98.35851	22	Church	GKKD Sidikalang	Desa Lae Hoe I
+2.72174	98.35390	60	Car and motorbike	Hutauruk Wayar	Jl. Subulussalam - Sidikalang No.356
+2.72237	98.35184	4	Church	Gereja Hkbp Panji Bako	Dairi
+2.72260	98.35342	60	Other places	Nduma Ternak	Dairi
+2.72294	98.31683	40	Other places	Perumahan Griya Modetra Sidiangkat, Sidikalang	Sidikalang
+2.72319	98.35266	-12	Indomaret	Indomaret	Jl. Subulussalam - Sidikalang
+2.72321	98.35278	25	Government office	Kantor Kepala Desa Sitinjo	Dairi
+2.72339	98.36259	6	Church	GMI Immanuel Panji Porsea	Jl. Panji Porsea
+2.72366	98.31752	5	Hotel	Lolona Hotel	40, Jl. Panter
+2.72388	98.36382	13	Church	Hkbp Panji Porsea	Panji Porsea
+2.72416	98.35198	59	Beauty and barber	LKP Putry beauty salon	Jl. Subulussalam - Sidikalang
+2.72444	98.35195	34	Other places	GBI Panji Cemerlang Panji Bako	Panji Bako
+2.72449	98.35172	71	Car and motorbike	Dika Motor	Jl. Subulussalam - Sidikalang No.356
+2.72457	98.35168	13	Hotel	Hotel Rizky	Jl. Subulussalam - Sidikalang No.356
+2.72457	98.35238	2	Mosque	Mesjid Al Ikhlas	Jl. Subulussalam - Sidikalang No.356
+2.72472	98.36417	15	Church	Gereja Katolik Santo Petrus Sitinjo	Sitinjo
+2.72481	98.34998	34	Government office	SKB Dairi	Gg. Bako
+2.72541	98.31895	33	Other places	Hastin hotel	Jl. Subulussalam - Sidikalang No.68
+2.72564	98.35084	25	School	akper dairi	Jl. Subulussalam - Sidikalang No.356
+2.72578	98.32066	33	Other places	PT Dairi Prima Mineral	Jalan Runding Gerbang III No.1A
+2.72578	98.36525	16	Restaurant	Rumah Makan Karina	Dairi
+2.72595	98.35066	73	Car and motorbike	Bengkel mobil bako	Panji bako
+2.72605	98.34988	38	Church	GPdI Immanuel Panji Bako	Jl. Subulussalam - Sidikalang No.356
+2.72612	98.33108	28	Restaurant	Gyyon Cafe dan Resto	Jl. Air Bersih No.112
+2.72616	98.33112	30	Cafe	Anju Coffee	Dairi
+2.72650	98.36312	61	Other places	Radio Get FM (Gema Evangelion Terpancar)	Jln.Padat Karya
+2.72661	98.36320	15	School	SD Negeri 030280 Sidikalang	Sidikalang
+2.72661	98.36320	8	School	SMTK Cahaya Negeri Sidikalang	Jln.Medan-Sidikalang
+2.72663	98.36331	14	School	Sma Kristen Cahaya Negeri Sidikalang	Jalan Padat Karya Dusun 1
+2.72707	98.33088	54	School	Marudut Parsaoran Anakampun	Jl. Air Bersih
+2.72737	98.32848	2	Minimarket	GKPPD Mart	Comp Centrum, Jl. Air Bersih
+2.72743	98.35517	2	Government office	Rutan Kelas II B Dairi	Jl. Rimbo Bunga No.40
+2.72780	98.32948	49	Other places	Jabu Simatua	Gang sentrum
+2.72789	98.35071	9	School	SDIT Hajjah Siti Mahanum	Unnamed Road
+2.72849	98.35037	38	Other places	Stadion Panji Bako	Jl. Subulussalam - Sidikalang No.31
+2.72875	98.35500	12	School	STTOI (Sekolah Tinggi Theologia Oikumene Injili) Sidikalang	Panji-Sidikalang
+2.72877	98.36643	22	Restaurant	RM. Napinadar Sagala	Dairi
+2.72882	98.34860	50	Other places	Kocu salon	Jl. Subulussalam - Sidikalang
+2.72904	98.34833	61	Other places	PT. Alamjaya Wirasentosa	Jl. Subulussalam - Sidikalang No.31
+2.72917	98.34700	22	Hotel	Penginapan Sitabotabo	Jl. Pahlawan No.31
+2.72925	98.34690	45	Other places	STAR Computer Sidikalang	Jl. Ahmad Yani
+2.72941	98.32959	40	Other places	Smk marantha sidikalang	SMK Negeri 1 Parbuluan, Jalan Air Bersih 64
+2.72978	98.32961	21	Restaurant	Ivana stand	Jl. Air Bersih No.mor 83
+2.72991	98.34758	19	Church	GMI Jemaat Syalom	Dairi
+2.72994	98.38366	27	Mosque	Masjid Taman Wisata Iman	Dairi
+2.73026	98.36694	35	Pharmacy	Toko Obat Hisarma	Dairi
+2.73033	98.36817	20	Church	HKBP Eben Ezer Sitinjo Lutheran Church	Simpang Tiga, Sitinjo
+2.73052	98.32922	35	Shop	Kios Merdeka	Jl. Air Bersih Kode No.48
+2.73052	98.36977	14	Government office	Smp N 1 Sitinjo	Dairi
+2.73126	98.32913	51	Other places	SMA Negeri 2	Jalan Air Bersih 64
+2.73129	98.32903	10	Shop	TB. Marni	Hub Wa:O&&1&OOI&&Air Bersih No.30B, Jl. Air Bersih No.30B
+2.73152	98.32876	51	Other places	Mawar D R Sembiring	Jalan Air Bersih 28c
+2.73157	98.34738	16	Restaurant	RM Ajo Sidikalang Sumatra Utara	Dairi
+2.73158	98.34682	54	Car and motorbike	Hasti Mobil	Dairi
+2.73169	98.37369	2	Restaurant	Warung Sampah Cintia Berutu	Jl. Dolok Sanggul - Sidikalang
+2.73175	98.33482	21	School	SMK Swasta Maranatha Sidikalang	Jl. Sepakat Panji Sibura bura Batang Baruh
+2.73201	98.36798	24	School	SMP Negeri 1 Sitinjo	Sidikalang
+2.73214	98.37105	32	Church	Gereja HKBP Punguan Nauli	Jl. Dolok Sanggul - Sidikalang
+2.73225	98.34630	42	Beauty and barber	Salon Yuyun	Jl. Subulussalam - Sidikalang No.34
+2.73226	98.34588	27	Government office	Kantor Kepala Desa Lae Hole II	Pancur Nauli
+2.73226	98.34588	35	Other places	Sopo Sahat Martua Sidikalang	Sidikalang
+2.73228	98.38284	12	Hotel	Hotel O Taman Wisata Iman Ii Near Taman Wisata Iman Sitinjo	Komplek Taman Wisata Iman, Sitinjo, Dairi, Sumatera Utara, I
+2.73238	98.34583	64	Other places	Yayasan Petrasa	Jl. Subulussalam - Sidikalang No.34
+2.73251	98.37210	2	Minimarket	Ud Rohasian	Jl. Dolok Sanggul - Sidikalang
+2.73260	98.32844	14	Government office	BKSDA Seksi Konservasi Wilayah Sidikalang	Jalan Air Bersih 6
+2.73261	98.32730	64	Car and motorbike	Doorsmer meiliala	Jl. Runding kel
+2.73289	98.32854	58	Other places	Studio Sidikalang TV	Jl. Air Bersih
+2.73292	98.32827	17	Church	Gkii Sidikalang	Jl. Sentosa No.21
+2.73303	98.32835	54	Other places	Magdafarmindustry	Jalan Air Bersih 2
+2.73358	98.33749	24	Government office	Taman Makam Pahlawan Panji Sibura-bura	Jl. Makam Pahlawan No.22218
+2.73360	98.32824	4	Church	GKPPD Sukadame	Gg. Bersama No.31
+2.73363	98.36926	42	Other places	DM Victory Tailor	Dairi
+2.73376	98.33698	10	Restaurant	Sop Lembu Pak Haji	Dairi
+2.73383	98.36887	40	Other places	Simpang Tiga Sidikalang	Dairi
+2.73387	98.33282	29	Minimarket	Toko M SijaBat	Jl. Subulussalam - Sidikalang No.52
+2.73388	98.32809	29	Car and motorbike	sianturi ban	batang beruh no 192
+2.73395	98.36857	26	Park	Simpang 3 Sitinjo	Dairi
+2.73398	98.33202	32	Car and motorbike	UD Naga Putra	Panji Sibura Bura
+2.73404	98.34275	46	Other places	Bintang Perkasa	Jl. Pahlawan No.64-20
+2.73405	98.33168	12	Restaurant	Rosin palm restauran	Dairi
+2.73405	98.35015	38	Hotel	Villa Bahagia Jimmy Marini	Dairi
+2.73406	98.33795	16	Government office	Kuta Kabo, sumbul	Dairi
+2.73406	98.33795	18	Restaurant	Donat Aira Sisada	Simpang SPG, Dekat Masjid Amaliyah
+2.73406	98.33795	25	Cafe	Kopi Sidikalang	Sidikalang
+2.73406	98.33795	27	Restaurant	Grosir DebataRaja collection sidikalang	sidikalang
+2.73407	98.32944	35	Hotel	Mess Pemprovsumut Sidikalang	Gg. Bersama No.31, Batang Beruh, Sidikalang, Kabupaten Dairi
+2.73407	98.33582	5	Restaurant	QnQ chicken	Jl. Pahlawan No.100
+2.73408	98.34138	33	School	Spekta Academy Sidikalang	Panji-Sidikalang 8
+2.73409	98.32812	4	Minimarket	Warung Berutu	Jalan Runding 38
+2.73409	98.33861	14	Government office	Gedung Sada Ahmo	Panji-Sidikalang 56
+2.73409	98.33861	25	Shop	Tenun "Rumah Mode Kezia.Sidikalang36	Panji-Sidikalang 56
+2.73409	98.33861	43	Other places	Smk Sw. Arina Sidikalang	Panji-Sidikalang 56
+2.73411	98.32800	16	Church	Simpang SPG Sidikalang	Dairi
+2.73413	98.33640	6	Shop	Toko Besi Dairi Steel	Jl. Pahlawan
+2.73413	98.33777	44	Restaurant	UD Via	UD VIA JLN PAHLAWAN SIDIKALANG
+2.73413	98.34356	16	Restaurant	RM BPK Arihta	Jl. Subulussalam - Sidikalang No.30a
+2.73414	98.33634	26	Cafe	Nur Caffe and Resto	Jln.panji Sumbul salam Panji Sibura bura
+2.73414	98.33820	4	School	SMTK Mulia Sidikalang Baru	Jl. Pahlawan
+2.73416	98.33040	47	Other places	Kelurahan Bintang Hulu Kec Sidikalang Kab Dairi Sumut	Panji-Sidikalang
+2.73416	98.33040	5	Restaurant	Kios Pangula Petrasa	Jalan Medan-Sidikalang, No. 17 B, Panji Sibura-bura, Sidikal
+2.73419	98.33747	2	Government office	Dinas Pertanian Ketahanan Pangan dan Perikanan	Jl. Pahlawan No.96
+2.73420	98.33616	10	Cafe	Ofal Cafe & Karaoke	Dairi
+2.73442	98.32988	20	Restaurant	RM BPK Kade-Kadenta	Dairi
+2.73445	98.32815	22	Restaurant	Roso Joyo	Jl. Subulussalam - Sidikalang
+2.73456	98.38943	24	Sport	Air Terjun Njuah Juah	Pegagan Julu I
+2.73458	98.32737	51	Other places	Rumah Tahfidz El-Wafa Dairi	Jl Abadi kelurahan Batang Beruh. Sidikalang
+2.73473	98.37164	22	Restaurant	Pinadar Malau	Simpang Tiga
+2.73474	98.36902	5	Restaurant	Rumah Makan Nasional Napinadar Malau	Sitinjo
+2.73476	98.37842	24	Shop	RIMBARU Accesories	Sitinjo I Sitinjo
+2.73484	98.36898	6	Restaurant	Nalambok Mart	Jl. Subulussalam - Sidikalang No.8
+2.73489	98.38206	19	Park	Taman Wisata Iman	Jalan Sidikalang - Dairi
+2.73489	98.38208	37	Other places	Lae pandaroh	Dairi
+2.73492	98.32924	38	Other places	Kantor Pengadilan Negeri Sidikalang	Dairi
+2.73493	98.32971	18	Restaurant	Rumah Makan Khas Batak RS	Jln.ahmad yani simpang salak depan kantor pengadilan
+2.73510	98.33939	29	Other places	Gardu Induk PLN Sidikalang	Jl. Subulussalam - Sidikalang No.52
+2.73514	98.38342	19	Park	Taman Wisata Iman	Jalan Sidikalang - Dairi
+2.73524	98.32831	40	Other places	Loket Himpak	Dairi
+2.73526	98.32834	38	Restaurant	RM Aceh Dairi	Jl. Subulussalam - Sidikalang No.1e
+2.73532	98.32819	62	Other places	Enliba Sound	Jl. Panter No.10
+2.73532	98.33668	25	Hotel	Jakarta	Dairi
+2.73534	98.32771	42	Hospital	Rumah Sakit Berutu	Jalan Runding 38
+2.73552	98.32819	29	School	SD 030288 Batang Beruh, Sidikalang, Dairi, Sumatera Utara	Jl. Subulussalam - Sidikalang No.1e
+2.73554	98.32583	19	Church	Gereja Bethany Indonesia Jemaat Sidikalang	Jalan Empat Lima 100
+2.73555	98.32835	26	Cafe	Kopi Sidikalang	Sidikalang
+2.73557	98.33246	23	Church	GKPS Sidikalang II	Jl. Subulussalam - Sidikalang No.100
+2.73558	98.32563	16	Church	Simpang SPG Sidikalang	Dairi
+2.73564	98.32581	51	Other places	Balai Karina Dairi	Jl. Empat Lima No.100
+2.73576	98.32230	40	Other places	GBR Rumah Pemulihan	Dairi
+2.73581	98.32827	73	Beauty and barber	Pangkas Aroka	Dairi
+2.73585	98.32925	10	Church	HKBP Perkembangan Lutheran Church	Jl. Ahmad Yani No.122
+2.73587	98.34073	12	Hospital	Puskesmas Batang Beruh	Jl. Subulussalam - Sidikalang No.52
+2.73590	98.32252	56	Other places	BRI Unit Sidikalang	Jalan SM Raja Bawah
+2.73604	98.32323	15	Restaurant	Pondok Kelapa	Jl. Empat Enam
+2.73620	98.32854	38	Government office	UPPKB Simpang Runding	Jl. Subulussalam - Sidikalang No.100
+2.73623	98.32851	59	Beauty and barber	Tasya Salon	Dairi
+2.73624	98.32854	43	Other places	Upt SD Negeri 037145 Lae Pinang	Desa Bintang Lae Pinang
+2.73624	98.32854	45	Other places	Penatapan Manna / Aha Coffee	Kutabuluh jalan kotacane -Medan
+2.73624	98.32854	62	Other places	Praktek DokBen	Jl SM RAJA BAWAH 355
+2.73624	98.32854	72	Other places	Romy Mariani	Dairi
+2.73628	98.32828	42	Other places	Perumahan Griya Modetra Sidiangkat, Sidikalang	Sidikalang
+2.73630	98.32845	14	Restaurant	Dalgona & Boba Lima Warna	Jalan Ahmad Yani 8
+2.73631	98.32854	48	School	Peti Jenazah	Jl. Ahmad Yani No.8
+2.73633	98.32530	30	Car and motorbike	Parda Car Wash	Jl. Empat Lima No.141
+2.73635	98.32800	59	Beauty and barber	Lkp Susi Salon	Jalan Ahmad Yani Batang Beruh Sidikalang
+2.73645	98.32835	14	Shop	Simpang Tiga Salak	Jl. Ahmad Yani
+2.73662	98.32812	54	Car and motorbike	Siburian Servis	Dairi
+2.73666	98.32804	65	Other places	Bandrek Toke	Jl. Ahmad Yani No.103
+2.73677	98.32753	16	Government office	Siringo-Ringo	Dairi
+2.73681	98.32786	26	Shop	MJ Fashion	jln SM raja Sidikalang\n
+2.73721	98.32542	39	Other places	Smk Swasta Arina Sidikalang	jln.45
+2.73722	98.38891	29	Park	Taman Rekreasi Keluarga	Jalan Sidikalang - Medan, Kab. Dairi
+2.73725	98.32756	17	Government office	Sopogodang Hkbp Sidikalang	Jalan Gereja
+2.73738	98.32407	64	Car and motorbike	Bengkel Raja Gukguk	Jl. Empat Lima
+2.73754	98.32703	10	School	SD Plus Ark	Jl. Ahmad Yani No.56
+2.73757	98.37018	21	Hotel	Rosin berkah	depan galon sasta, Jalan sitinjo
+2.73763	98.32665	27	Other places	Tamboro Jaya Studio Photo	Jl. Ahmad Yani No.57
+2.73766	98.32703	33	Other places	The Ark School & Private	Jalan Ahmad Yani 52
+2.73788	98.32671	30	Car and motorbike	Fortune Ac Sidikalang	Jl Sidikalang Medan Panji Bako (Fortune AC) Dekat Simpang Le
+2.73793	98.32100	34	Car and motorbike	Hyundai MBRC Jinro JO	JL. Lae Pinagar
+2.73793	98.32100	41	Government office	Pastoran Paroki Katolik	JL
+2.73794	98.32100	69	Other places	Susteran Katholik Santo Yosep	JL. Kelasen
+2.73806	98.32524	24	Church	GPdI Sion Batangberuh	Jl. Ahmad Yani No.88-121
+2.73817	98.32157	7	Restaurant	Cella Tart Sidikalang	Jl. Empat Enam masuk gang
+2.73825	98.32594	11	Shop	D'Atha Fashion	Jl. Ahmad Yani No.81
+2.73828	98.39046	49	Other places	Stadion Simpang Tiga Sumbul	Sidikalang
+2.73829	98.32578	40	Other places	Sopo Tampuarios	Jl. Ahmad Yani Gg. Bersama No.II
+2.73830	98.32561	48	Other places	Dpc Pkn Dairi	Jalan Ahmad Yani
+2.73830	98.37042	19	Government office	Kantor Camat Sitinjo	Jl. Besar Sitinjop-Sidikalang
+2.73833	98.37009	-17	Gas station	Spbu 14.222.236	Unnamed Road
+2.73837	98.37054	15	Government office	Smp N 1 Sitinjo	Dairi
+2.73848	98.37013	5	Gas station	Pertamina	Sitinjo
+2.73852	98.37038	-11	Gas station	SPBU Tambunan Sasta	Jalan Besar Sitinjo - Sidikalang
+2.73853	98.36998	38	Car and motorbike	Alvaro Motor	Sidikalang, Dairi, Indonesia
+2.73853	98.36998	51	Other places	Rumah Tahfidz El-Wafa Dairi	Jl Abadi kelurahan Batang Beruh. Sidikalang
+2.73853	98.36998	52	Other places	Sidikalang dairi sumatra utara	sidikalang
+2.73853	98.36998	53	Other places	Karang Taruna Kabupaten Dairi	Sidikalang
+2.73853	98.37003	17	Government office	Bpp Sitinjo	Sitinjo
+2.73860	98.32575	3	School	SMPN 3 Sidikalang	Jl. Empat Lima No.12c
+2.73864	98.32534	31	Car and motorbike	Sinar Baru Oil	Jl. Ahmad Yani
+2.73874	98.32193	10	Government office	Gedung Sada Ahmo	Jl. 45 Sidikalang
+2.73875	98.32195	15	Restaurant	Aula Pusdipra Sada Ahmo Jl 45 Sidikalang	Dairi
+2.73879	98.31995	8	School	Sekolah Tinggi Agama Islam Al-Ikhlas	Jalan Mesjid Sidikalang Dairi Sidikalang Batang Beruh Sidika
+2.73885	98.31976	62	Other places	PT. Barisan Nauli Radio	JL Barisan Nauli
+2.73885	98.32723	33	Other places	SD 034781 Batang Beruh	Jalan Sisingamangaraja 11
+2.73894	98.32480	49	Other places	Disparbudpora DAIRI	Jalan Ahmad Yani 115
+2.73896	98.32541	27	Restaurant	Pondok santai ayam pinadar	Dairi
+2.73901	98.32532	14	Shop	Ud.bagus Murah (Imas Group)	jl.ahmad yani no.114
+2.73915	98.32474	17	Government office	Dinas Pariwisata Dan Kebudayaan Kabupaten Dairi	Jalan Ahmad Yani 115
+2.73919	98.32629	39	Other places	SMP SW. Muhammadiyah 51 Sidikalang	Jl.Manunggal Simpang Gardu PLN Panji Sibura-bura, Batang Ber
+2.73921	98.32009	20	Cafe	Kopi Sidikalang Asli	sidikalang
+2.73921	98.32010	28	School	Akademi Pariwisata Taman Harapan Medan Cabang Dairi	Rsud Sidikalang, Jalan Rumah Sakit Umum 19
+2.73921	98.32010	7	Hospital	Rumah Sakit Umum Dairi	Rsud Sidikalang, Jalan Rumah Sakit Umum 19
+2.73923	98.32756	11	Church	Gereja Metodis PKMI Sidikalang	Dairi
+2.73924	98.32495	21	Beauty and barber	Elshadai Baby Kids Spa and Maternity Care	Jl. Ahmad Yani No.184
+2.73926	98.31956	2	Hospital	RSUD Sidikalang	Jalan Rumah Sakit 19
+2.73930	98.32464	35	Church	GPI Sidang Batang Beruh	Jl. Ahmad Yani Gg. Pentakosta/LLF No.119
+2.73936	98.31904	2	Restaurant	Ayam Penyet Pak Haji	Jln.Pahlawan No.97 Sidikalang, Kabupaten Dairi, Provinsi Sum
+2.73936	98.31904	24	Shop	Pestarianaelektronikfurniture	Jln ujung no 18 metro chas kredit sidikalang kabupaten Dairi
+2.73947	98.31915	44	Other places	PDAM Tirta Nciho	Jl. Rumah Sakit Umum No.28 A
+2.73949	98.39262	6	Church	GKPS Sumbul	Pegagan Julu 1
+2.73959	98.31911	24	Government office	UPT Kesatuan Pengelolaan Hutan Wilayah XIV Sidikalang	Jl. Pelita No.18
+2.73962	98.32153	40	Travel	Rental/Sewa Mobil Sidikalang (Perdana Trans)	Jl. Empat Lima No.51
+2.73967	98.32432	27	Mosque	Masjid Telaga Zam-Zam Batang Beruh, Kecamatan Sidikalang, Kabupaten Da	Jalan Ahmad Yani
+2.73970	98.31917	8	Government office	KP2KP Sidikalang	Jl. Rumah Sakit Umum No.28
+2.73988	98.32420	6	Minimarket	Toko Togar	Jl. Ahmad Yani No.138
+2.73993	98.39323	36	Church	HKI Sumbul Pegagan	Jl. Sm. Raja
+2.73996	98.32023	31	Other places	Perbunga Rintua	Jl. Sulang Silima No.35
+2.73996	98.32023	62	Other places	Penitipan kasih Ibu	Jalan Empat Lima 4
+2.74005	98.32056	5	Government office	Badan Pendapatan Daerah Kabupaten Dairi	Jl. Empat Lima No.04
+2.74005	98.39336	-20	Indomaret	Indomaret Sumatera Raja Sumbul	Jl. S.M. Raja No. 33 Kel. Pegagan Julu
+2.74016	98.32388	0	Restaurant	MR Cafe and Resto	Jl. Ahmad Yani No.154
+2.74019	98.32388	13	Cafe	Aisyah Cafe	Jl. Ahmad Yani
+2.74024	98.32389	13	Mosque	Masjid Ar-Rahman Parongil	Parongi/Dairi/Sumut
+2.74026	98.39359	8	Restaurant	Karina Resto Sumbul	Gkps Resort Sumbul, Jalan Sisingamangaraja 137
+2.74027	98.32040	52	Other places	SMP Swasta ARINA Sidikalang	jalan empat lima, kelurahan batang beruh
+2.74031	98.31991	25	Restaurant	JNR Cafe	Jl. Rumah Sakit Umum
+2.74033	98.31973	6	Government office	Kantor Kementerian Haji dan Umrah Kab. Dairi	Jl. Rumah Sakit Umum
+2.74033	98.32533	19	School	SMK Negeri 1 Sidikalang	Jl. Ahmad Yani No.136
+2.74035	98.31998	41	Other places	Kemeterian Agama Kab.dairi	jalan pelita
+2.74038	98.39511	4	Restaurant	Rumah makan Riston	Jl. Lintas Medan - Sidikalang No.97
+2.74054	98.32528	0	Hotel	One's Hotel	Jl. Ahmad Yani No.136
+2.74055	98.31944	37	Other places	Pengadilan Agama Klas 2 Sidikalang	Dairi
+2.74055	98.32214	37	Restaurant	Batang beruh	Jl. Mekar No.9
+2.74056	98.39548	16	Shop	Iren Collection	Jl. Sm. Raja No.110
+2.74059	98.31796	38	Car and motorbike	Dbm Carwash and Foodcourt	Jalan Makmur 57
+2.74059	98.32008	8	Sport	Wadokai GOR DAIRI Sumatera Utara	Jln. Rumah Sakit Umum
+2.74074	98.32040	44	Other places	Gedung Olahraga Sidikalang	Jalan Rumah Sakit Umum Batang Beruh Sidikalang
+2.74077	98.31935	44	Other places	Kantor Dinas Kehutanan dan Perkebunan	Jl. Pelita No.18
+2.74081	98.32027	49	Other places	GOR Sidikalang	Gor
+2.74081	98.32283	4	Restaurant	D'Tar Cake and Cookies	Jalan Ahmad Yani No. 179-c, Batang Beruh, Sidikalang Depan M
+2.74083	98.32492	28	Church	HKI Batang beruh	Jl. Martabe No.8
+2.74084	98.31930	34	School	Yayasan Seri Amal	Jl. Parongil
+2.74084	98.32311	9	Shop	Rhema Gypsum Sidikalang	Jl. Ahmad Yani No.215
+2.74086	98.39630	21	Bank	Bank Sumut	Jl. Sm. Raja
+2.74095	98.32265	-21	Indomaret	Indomaret	Jl. Ahmad Yani Kel. Batang Beruh
+2.74100	98.30700	42	Other places	Belang Malum, Sidikalang, Dairi	Dairi
+2.74101	98.31950	19	Government office	Kantor Kelurahan Batang Beruh	Jl. Pelita No.15
+2.74101	98.39525	41	Other places	Tk Mas Massa Sumbul	Jalan Merdeka 3
+2.74101	98.39625	14	Shop	Elcom Ponsel	Jalan Sm. Raja 137
+2.74102	98.31966	12	Government office	Bps Kabupaten Dairi	Jalan Pelita 14
+2.74102	98.32020	11	Government office	UPT Puskesmas Hutarakyat	Dairi
+2.74102	98.32020	13	Mosque	Masjid Ar-Rahman Parongil	Parongi/Dairi/Sumut
+2.74102	98.32020	13	School	Smp Negeri 3 Siempatnempu Hulu	Dairi
+2.74102	98.32020	14	Government office	Kecamatan Tigalingga	Sidikalang, Dairi, Indonesia
+2.74102	98.32020	16	Sport	Pantai Lupa Lelah Paropo	Desa Paropo
+2.74102	98.32020	29	Shop	DAIRI Bersinergi	Nanggar Boang Dusun III Sigambir-gambir Sidikalang Dairi
+2.74102	98.32020	34	Car and motorbike	Bengkel Girsang	Panji stadion baru Sidikalang Dairi
+2.74102	98.32020	34	Other places	OrSid Coffee & Farm	Dairi
+2.74102	98.32020	38	Car and motorbike	Alvaro Motor	Sidikalang, Dairi, Indonesia
+2.74102	98.32020	39	Car and motorbike	pincala service	Jalan Ahmad Yani 73
+2.74102	98.32020	42	Other places	Smp St Paulus Sidikalang	Dairi
+2.74105	98.32014	51	Other places	SMA Negeri 1 Laeparira	Laeparira
+2.74106	98.39640	39	Other places	Karya Kaca Aluminium Sumbul	Dairi
+2.74110	98.31647	25	School	Smp Sw Bukit Cahaya Sidikalang	Dairi
+2.74115	98.31947	22	Government office	Kantor camat sumbul	Jalan Pelita 25
+2.74117	98.32056	8	Government office	Samsat Sidikalang	Dairi
+2.74121	98.32397	44	Other places	Onick Art Printing	Jl. Sentosa
+2.74121	98.37404	23	Hotel	Cheagia Resort	Jln. Taman Wisata Iman Bukit Sitinjo Inside Komplek Taman Wi
+2.74122	98.32024	5	Hospital	RSU Daerah Sidikalang	Jalan Sakti 5
+2.74122	98.32024	9	Hospital	RSU Daerah Sidikalang	Rsud Sidikalang, Jalan Rumah Sakit Umum 19
+2.74122	98.32261	14	Hospital	Klinik Pratama Elshadai	Jl. Ahmad Yani
+2.74132	98.32223	17	Shop	Mende Craft	Jalan Ahmad Yani 188
+2.74133	98.32212	27	Other places	Gendari Printing Sidikalang	Jl. Ahmad Yani No.79
+2.74142	98.32282	39	Other places	Klinik Pratama Elshadai & Baby Spa Sidikalang	Dairi
+2.74143	98.39783	14	School	Smk Negeri 1 Pegagan Hilir	Jalan ujung Paropo, Desa Bandar Huta usang
+2.74143	98.39783	31	Other places	Smk Negeri 1 Pegagan Hilir	Jl.ujung Paropo, Desa Bandar Huta usang
+2.74147	98.39742	44	Other places	KANTOR NOTARIS-PPAT LUSINDA MARANATHA SIAHAAN, S.H., M.Kn	Jl. Sm. Raja I No.195
+2.74149	98.32162	19	School	SMK Negeri 1	Jalan Jenderal A Yani 91
+2.74149	98.39752	40	Other places	Puskesmas Sumbul	Jl. Sm. Raja No.199
+2.74151	98.32034	43	Park	Car Garage	Jl. F. L Tobing
+2.74151	98.32198	39	Restaurant	My Basso	Jl. Ahmad Yani No.200
+2.74153	98.31942	21	Church	P3mi Maranatha Sidikalang	Jalan Pelita 9
+2.74154	98.31934	23	Church	Gereja Methodist Indonesia	Jl. Pelita No.5
+2.74155	98.32024	27	Other places	GP Elektro Sidikalang	Jl. F. L Tobing No.08, RW.80
+2.74155	98.39825	36	Restaurant	Rumah Makan Syalom	Jl. Sm. Raja
+2.74156	98.34579	1	Government office	Dinas Pendidikan	Jl. Pandu
+2.74158	98.31909	38	Other places	SMK Swasta Teknik Dairi	Jl. Pelita No.14
+2.74161	98.32220	3	Restaurant	Stock Center HPAI Sidikalang	Jl. Ahmad Yani No.192
+2.74167	98.32012	44	Other places	Dr. Erwyson Saut Simanjuntak	Jl. F. L Tobing No.12
+2.74168	98.34596	18	Government office	Dispen Kab Dairi	Aula Dispen Dairi
+2.74168	98.34612	61	Other places	Dinas Kesehatan Sidikalang	Dairi
+2.74169	98.34596	14	Government office	Kantor Dinkes Kab.Dairi	Jl. Pandu Sidikalang
+2.74176	98.39448	0	Shop	Toko Mas S Sembiring	Jl. Lingga
+2.74180	98.32085	23	Government office	Dinas Kependudukan dan Pencatatan Sipil	Jl. Rumah Sakit Umum No.14
+2.74181	98.37349	20	Park	Taman Wisata Iman	Jalan Sidikalang - Dairi
+2.74183	98.31708	50	Other places	Smk Bukit Cahaya 1 Sidikalang	Dairi
+2.74184	98.31992	32	School	Ganesha Operation Sidikalang	Jl. F. L Tobing No.22
+2.74184	98.32198	10	School	Math Forum - SMKN 1 Sidikalang	Jalan Sisingamangaraja 136
+2.74184	98.32198	30	Beauty and barber	Widya Salon Sidikalang	Jalan Ahmad Yani 133
+2.74186	98.39465	29	Shop	Barel Ponsel	Jl. Koperasi
+2.74187	98.34624	3	Government office	Dinas Kependudukan dan Pencatatan Sipil	Jl. Pandu
+2.74189	98.32002	46	Other places	Xprezz Printing	Jalan Sisingamangaraja 17
+2.74189	98.32103	18	Restaurant	Pujasera Sidikalang	Jalan Ahmad Yani Sidikalang
+2.74189	98.39856	38	Bank	Bank Perkreditan Rakyat	Jl. Sidikalang - Medan No.97
+2.74190	98.32194	47	Other places	Disparbudpora DAIRI	Jalan Ahmad Yani 115
+2.74191	98.34515	13	Government office	Dinas Perindustrian dan Perdagangan UPTD Metrologi Legal	Jl. Pandu
+2.74195	98.32408	16	Church	Gkii Sidikalang	Jalan Sentosa 15
+2.74197	98.32407	31	Other places	SMA Santo Petrus Sidikalang	Jalan Parongil 97
+2.74197	98.32444	16	Government office	Dinas Sosial Kabupaten Daiti	Dairi
+2.74199	98.32089	15	Cafe	Wedang Coffee	Jalan Rumah Sakit Umum Batang Beruh Sidikalang
+2.74202	98.39954	40	Other places	Pos Damkar Sumbul Pegagan Julu	Sumbul Pegagan
+2.74205	98.32155	34	Restaurant	Sate Padang Bundo Kanduang	Jl. Ahmad Yani No.126
+2.74207	98.32428	26	Church	Gereja Kemenangan Iman Indonesia	Jl. Sentosa No.50
+2.74209	98.31947	32	Other places	The Ark School Sidikalang	Jalan Dr Fl Tobing 41
+2.74211	98.39799	14	Travel	Loket SAMPRI Sumbul/Pegagan	Dairi
+2.74215	98.31931	28	Shop	Juniors Cloth	Jl. F. L Tobing No.29
+2.74217	98.32107	34	Restaurant	Warung Danu	Dairi
+2.74229	98.32153	35	Other places	Kedai Coffee & Steak uwo77	jl. Ahmad Yani, Batang Beruh, Sebrang Pajus Makro
+2.74234	98.32127	35	Beauty and barber	ROMA SALON	Jl. Ahmad Yani
+2.74234	98.39967	26	Other places	Polsek Sumbul	Jl. Sm. Raja No.229
+2.74235	98.39920	26	Sport	Lapangan UDKP	Jl. Sidikalang - Seribudolok No.172
+2.74239	98.39275	14	Restaurant	Rumah Makan Panggang Pasaribu	Jl. Lingga No.mor 37
+2.74240	98.31538	53	Other places	Karang Taruna Kabupaten Dairi	Sidikalang
+2.74240	98.31920	50	Other places	Dairinews.co	Jalan Dr Fl Tobing 76
+2.74240	98.31920	52	Other places	Cv.Jorang Raja	Jalan Dr Fl Tobing 66
+2.74241	98.31918	29	Other places	Yayasan Perguruan Nasional Sidikalang	Jl. F. L Tobing No.42-44
+2.74243	98.32115	33	Shop	Elcom	Dairi
+2.74252	98.32008	60	Other places	Kwarsa Hexagon PT	Jalan Lau Pondom 4
+2.74258	98.32072	32	Restaurant	Rumah Makan Napanadara Malau	Dairi
+2.74258	98.39900	2	Government office	Kantor Camat Sumbul	Jl. Pelita No.43
+2.74263	98.32091	40	Restaurant	Warung Bunda Rezha	Dairi
+2.74264	98.39397	45	Restaurant	Kedai Malo	Jl. Lingga
+2.74271	98.32047	47	Beauty and barber	AT Barbershop	Jl. Ahmad Yani No.19
+2.74278	98.31863	2	Restaurant	Dilly's Patisserie Bakery	Jl Dr Jl. F. L Tobing No.66
+2.74285	98.31836	51	Other places	Yayasan Bukit Cahaya	Jl. F. L Tobing No.23
+2.74288	98.32040	54	Other places	Mitra Computer	Jl. Sisingamangaraja No.19
+2.74295	98.31476	39	Other places	MIS TA Sada Graha	Jl. SM. Raja, Gg. Sada Graha
+2.74295	98.32047	39	Other places	Jnt Express Sidiklang	Jalan Ahmad Yani
+2.74301	98.32048	31	Restaurant	Minang Raya	Jl. Ahmad Yani No.36
+2.74303	98.39912	19	School	SMA SMP SD Advent Sumbul	Dairi
+2.74308	98.32555	17	Church	GMI Marturia	Jl. Sentosa Sidikalang
+2.74317	98.31393	9	Park	Taman Rekreasi	Jalan Ki Hajar Dewantara 14
+2.74322	98.30897	9	Shop	Royanti Taylor	Belang Malum Sidikalang
+2.74322	98.32591	15	Church	Gereja Metodis PKMI Sidikalang	Dairi
+2.74325	98.31802	8	Shop	Enfafa Baby and Kids Shop	Jl. F. L Tobing No.76a
+2.74330	98.31967	41	Other places	Gsja Sentosa Ministry Jln Sm Raja 37.sidikalang	Jalan S M Raja 47
+2.74330	98.32597	17	School	TK-SD-SMP-SMPA PKMI Sidikalang	Dairi
+2.74333	98.32574	41	Other places	Tk Methodist Sidikalang	Jln Sentosa Sidikalang
+2.74334	98.31370	24	School	TK N Pembina Sidikalang	Jl. Olah Raga No.10
+2.74334	98.32568	14	School	Sma Methodist Sidikalang	Jalan Sentosa 100
+2.74336	98.31902	43	Other places	Pemerintah Kabupaten Dairi	Dairi
+2.74351	98.31472	5	Government office	Perpustakaan Daerah Kabupaten Dairi	Jalan S M Raja 143
+2.74354	98.31976	33	Restaurant	Mie Aceh	Jl. Ahmad Yani
+2.74360	98.31475	12	School	STTOI (Sekolah Tinggi Theologia Oikumene Injili) Sidikalang	Panji-Sidikalang
+2.74360	98.31476	47	Other places	Sigiro Ponsel	Jalan S M Raja 143
+2.74360	98.31654	5	Place of worship	Vihara Siddhi Maitreya	Jl. Pemuda
+2.74364	98.31773	58	Other places	SMP SMA SMK Yayasan Perguruan Nasional Sidikalang	Jalan Dr Fl Tobing 44
+2.74364	98.31936	54	Other places	Freshbon Star	Jalan Sisingamangaraja 78
+2.74367	98.31466	7	Government office	Upt Plut Kumkm Dairi	Jl. Olah Raga
+2.74370	98.31742	14	Shop	Robika Market	Jalan F. L Tobing 90
+2.74373	98.32616	7	Church	SD Methodist Sidikalang	JL.SENTOSA
+2.74379	98.31440	20	School	Smk Negeri 1 Siempat Nempu Hilir	Siempat Nempu Hilir
+2.74382	98.31703	32	Beauty and barber	Farida Salon	Jl. F. L Tobing No.123
+2.74390	98.31956	-3	Gas station	SPBU A Yani Sidikalang	Batang Beruh Sidikalang
+2.74394	98.31690	48	Other places	Rumah Cantik Sinsil	Jalan FL.Tobing (Barna)No.129, Sidikalang
+2.74395	98.31909	31	Other places	Demonte Percetakan dan Printing	Jl. Sisingamangaraja No.57
+2.74401	98.31882	29	Hotel	Penginapan Padang Raya	Jl. Sisingamangaraja No.65
+2.74407	98.31885	14	Restaurant	RM Padang Raya	Jalan Ahmad Yani
+2.74419	98.31818	14	Hotel	Hotel Cendrawasih, Sidikalang	Dairi
+2.74439	98.31841	17	Hotel	Penginapan Cendrawasih	Jl. Sisingamangaraja No.69 A
+2.74442	98.31538	40	Other places	Smansa Sidikalang	Jl. Dr. F. L. Tobing Sidikalang
+2.74461	98.31816	10	Government office	KPPN Sidikalang	Jl. Sisingamangaraja No.69A
+2.74472	98.31857	41	Church	Huria Kristen Batak Protestan Perkembangan	JL. Jend. A Yani 91, Sidikalang, 22212
+2.74474	98.31136	41	Other places	Gereja GKPI Bandar Selamat Sidikalang	Dairi
+2.74480	98.31837	64	Other places	Mikha Wedding Decoration	Jl. Sisingamangaraja No.94
+2.74499	98.31763	2	Hotel	The Sasta Hotel	Jl. Sisingamangaraja No.80
+2.74502	98.32007	6	Government office	KPU Pakpak Bharat Sumatera Utara	Jln. Lae Ordi No. 28-A
+2.74505	98.31464	36	Other places	SMP Negeri 3 Sidikalang	Dairi
+2.74513	98.31794	38	Restaurant	Ayam Bakar Suroboyo	Jl. Ahmad Yani No.108
+2.74517	98.31369	29	Other places	SMP Negeri 2 Sidikalang	Jalan Ki Hajar Dewantara 14
+2.74517	98.31789	3	Bank	BNI	Jl. Sisingamangaraja
+2.74518	98.31798	33	Beauty and barber	Masihol Barbershop	Samping BNI Depan Sasta Hotel
+2.74525	98.31785	3	Shop	UD. Bagus Murah	Jalan Sisingamangaraja 114
+2.74527	98.31774	32	Travel	Sarjun Travel	Jl. Ahmad Yani No.116
+2.74530	98.31770	42	Health	BIDAN R.bancin. Batang Beruh Depan Pasar Sasta Sidikalang 0821 6677 76	Jl. Sisimangaraja Atas Batang Beruh, Depan Pasar Sasta
+2.74532	98.31651	26	Restaurant	Ayam Bakar Warung Anda Sidikalang	Sidikalang
+2.74533	98.31538	39	Clinic	Drg. Berliana Sianturi	Jl. F. L Tobing No.126
+2.74541	98.31757	28	Other places	SMK Pariwisata Prima	Dairi
+2.74545	98.31762	17	School	SMKS Pariwisata Prima Sidikalang	Jalan Sisingamangaraja 122
+2.74547	98.32594	42	Other places	Km 11. Juma Robusta	Km 11.... Juma Robusta
+2.74550	98.31756	7	Restaurant	Bolu Menara Sidikalang	PT Telkom Sidikalang, Jalan Sisingamangaraja 130
+2.74552	98.32596	41	Other places	Alloicoffeehomestaykalsim	Kalsim Kekelengen
+2.74569	98.31713	26	Restaurant	Pondok Kolding	J Ahmad Yani
+2.74571	98.32829	6	Mosque	Masjid Al Muhajirin	Jln. Bambu Kuning Perumnas Simbara Permai
+2.74576	98.31316	8	Cafe	Teras 70	Jl. Ki Hajar Dewantara
+2.74576	98.31445	28	Mosque	Masjid Raya Sidikalang	Jalan Dr Fl Tobing
+2.74584	98.31738	11	Church	Gereja Katolik St Yosep Bangun	Jalan Dolok Sanggul ,Desa Bangun
+2.74586	98.31358	4	Church	Gereja Kristen Protestan Pakpak Dairi Resort Sidikalang	Jalan Kebaktian No. 3 Sidikalang
+2.74597	98.31660	11	Hospital	Rumah Sakit Umum Serenapita	Jl. Sisingamangaraja No.91
+2.74599	98.30080	8	Church	Gereja Pentakosta	Jl. Batu Kapur, Sidikalang
+2.74599	98.31410	49	School	LBB SSC Sidikalang	Jl. Kebaktian No.7
+2.74610	98.31687	14	Government office	Bappeda Kabupaten Dairi	Jl. Sisingamangaraja No.130
+2.74639	98.32846	21	Church	HKBP Ressort Persiapan Immanuel	Jl. Raflesia Perumnas Kalang Simbara
+2.74649	98.31346	14	Government office	KPU Kabupaten Dairi	Jalan Palapa 5
+2.74650	98.31414	10	Government office	Kantor Dispemdes Kabupaten Dairi	Jl.Kartini No.1.Sidikalang
+2.74651	98.31037	45	Other places	Desa Belang malum	Desa Belang Malum
+2.74663	98.31273	56	Beauty and barber	Mey elyzabeth	Jalan Dr Fl Tobing 1
+2.74674	98.31441	28	Other places	MTs Swasta Sidikalang	Jalan Mesjid, Sitinjo II, Sidikalang
+2.74676	98.31693	34	Other places	Aspol Dairi	sisingamangaraja
+2.74683	98.31478	37	School	MAS Sidikalang	Jl. Mesjid
+2.74696	98.31254	34	Other places	SMP Negeri 1 Sidikalang	Dairi
+2.74704	98.31432	5	Mosque	Masjid Agung Sidikalang Kab. Dairi	Sidikalang City Sidikalang
+2.74704	98.31477	14	School	Yayasan Al Ikhlas Dairi	Jln. Mesjid Sidikalang
+2.74706	98.31585	29	Other places	Polres Dairi	Jl. Sisingamangaraja
+2.74708	98.31526	70	Other places	Jajanyuk_sdk	Jalan Sisingamangaraja 125
+2.74711	98.31626	49	Other places	Kantor Pelayanan Perizinan	Jalan Palapa 2
+2.74722	98.31431	18	Cafe	Opank Resto & Beverage	Jalan Mesjid 44
+2.74731	98.31187	27	Other places	SMK HKBP Sidikalang	Jalan Gereja 1
+2.74731	98.31187	32	Other places	SMK Swasta HKBP Sidikalang	Jl. Gereja No.1
+2.74744	98.31418	5	Government office	Badan Keuangan dan Aset Daerah Kabupaten Dairi	Jl. Sisingamangaraja No.127
+2.74771	98.31573	6	School	PAUD Kemala Bhayangkari 15 Dairi	Jl. Sudirman
+2.74776	98.31393	47	Other places	Sigiro Ponsel	Jalan S M Raja 143
+2.74788	98.31403	29	Government office	LPSE Pemerintah Kabupaten Dairi	JL. Sisingamangaraja, No. 127, Sidikalang, North Sumatera, 2
+2.74791	98.31390	7	Government office	Kantor Bupati Dairi	Jalan Sisingamangaraja 127
+2.74793	98.31440	18	Government office	Kuta Kabo, sumbul	Dairi
+2.74794	98.31559	13	Church	GBKP Rg Sidikalang	Jalan Sudirman 4
+2.74795	98.31445	14	Restaurant	Rumah Makan Rico	Jalan Sisingamangaraja 20
+2.74811	98.31164	6	Church	Gereja HKBP 1 sidikalang kota	Jalan Gereja 1
+2.74813	98.31415	22	Restaurant	Teras ss	Jalan S M Raja 143
+2.74814	98.31244	7	Restaurant	Parongil shop	jalan lintas parongil-pardomuan
+2.74814	98.31408	10	Restaurant	Rumah Makan Rico Khas Minang	Jalan Sisingamangaraja 5
+2.74819	98.31487	2	Government office	Kantor Pertanahan Dairi	Jalan Sisingamangaraja 133
+2.74821	98.31406	16	Government office	Kota Sidikalang Sumut	siteha
+2.74822	98.31492	15	Government office	ATR BPN Dairi	Jl. Sisingamangaraja No.134
+2.74825	98.31348	18	Government office	Hal.Pendopo Bupati Dairi	Dairi
+2.74829	98.31400	27	Restaurant	Rumah Makan Mie Gomak (Mie Cupek)	Jl. Sim-Sim
+2.74829	98.32008	42	Travel	Rambah Rata City	jln.tigalingga-Gunungstember
+2.74830	98.31182	14	Church	HKBP Sidikalang Lutheran Church	Dairi
+2.74834	98.31702	40	Other places	kuta nangka	jalan tiga lingga
+2.74836	98.30337	15	Church	GPdI Kemenangan Iman	Jl. Batu Kapur
+2.74850	98.31263	7	Government office	Dinas Kominfo Kab. Dairi	Jalan Gereja 2
+2.74858	98.31291	11	Government office	Dinas Perhubungan Kab. Dairi	Jalan Dr Fl Tobing
+2.74858	98.31291	19	Church	Naposo HKBP Distrik VI Dairi	Jalan Gereja 1
+2.74864	98.31126	42	Other places	Sopo Godang HKBP Sidikalang	Jl Greja
+2.74881	98.31296	7	Government office	Balai Budaya Kantor Bupati Dairi	Jalan Sisingamangaraja
+2.74888	98.31334	13	Cafe	Tanpak Kopi Bubuk	Jl. Sisingamangaraja No.160
+2.74893	98.31346	42	Other places	Kantor Pos Sidikalang	Jl. Sisingamangaraja No.151
+2.74900	98.31646	38	Other places	SMP Negeri 3 Sidikalang	Dairi
+2.74905	98.31290	4	Restaurant	Warung Mie Aceh Aisyah	Dairi
+2.74914	98.31329	5	Government office	Kejaksaan Negeri Dairi	Jalan Sisingamangaraja
+2.74926	98.30286	29	School	SD Negeri 030285 Sidikalang	Dairi
+2.74926	98.30491	24	Church	Gereja Pentakosta Indonesia Sidang Sidikalang Kota	Jl. Saroha
+2.74933	98.31207	7	Restaurant	Kopi Pak Pos Cafe	Jalan Sekolah No 1 /Gedung Nasional
+2.74934	98.31691	35	Other places	Asrama Kodim Sidikalang	Jl. Sudirman
+2.74935	98.31297	7	Bank	BRI	Dairi
+2.74936	98.31535	42	Other places	Puncak Bukit Toba	Dairi
+2.74938	98.31106	36	Beauty and barber	Ensi Salon	Jalan Gereja 55
+2.74939	98.31400	15	Church	GPdI Shalom	Jl. KB No.12
+2.74947	98.31590	35	Other places	Kantor Kepolisian Resort Dairi	Jalan Sisingamangaraja 08
+2.74951	98.31270	39	Other places	Kolam Renang Tirta Yudha Karina	Jalan Sisingamangaraja 8
+2.74959	98.31097	49	Other places	SD Swasta HKBP	Jl. Gereja
+2.74965	98.31272	43	Other places	Sidikalang Kota Dingin	Sidikalang
+2.74967	98.31262	13	Government office	Sekretariat Dprd Kabupaten Dairi	Jalan Sisingamangaraja 170
+2.74968	98.31258	39	Other places	Kantor Dewan Perwakilan Rakyat Daerah (DPRD) Kabupaten Dairi	J Ahmad Yani
+2.74969	98.31368	11	Government office	UPT Perlindungan Perempuan dan Anak	Jl. K. Berencana No.3
+2.74971	98.31078	73	Car and motorbike	ABS	Jl. Gereja
+2.74973	98.31277	13	Government office	Dinas PPKB Kab Dairi	Jln. Tirta Nciho no 1
+2.74975	98.31248	22	Bank	Bank Rakyat Indonesia	Jalan Sisingamangaraja 164
+2.74976	98.30793	18	School	SD Negeri 030280 Sidikalang	Sidikalang
+2.74976	98.30793	25	Shop	Toko Pijor Jaya	Jln.Pekan No 20
+2.74976	98.30793	27	School	Sekolah Minggu HKBP Jumatakkar	juma takkar
+2.74976	98.30793	49	Other places	Morang audio	Dairi
+2.74978	98.31092	23	Church	Gereja SJA City-Harvest	Jl. Gereja No.6
+2.74980	98.32225	23	Restaurant	Pondok Santai Ayam Pinadar	Dairi
+2.74983	98.31223	2	Bank	Bank Sumut Kantor Cabang Sidikalang	Jl. Sisingamangaraja No.172
+2.74983	98.31586	17	Sport	Lapangan Sudirman	Jalan Sudirman
+2.74986	98.31076	1	Cafe	Noxi Coffee	Jl. Gereja No.06A
+2.74995	98.31234	11	Cafe	Brani Kopi	depan Bank Sumut, Jl. Sisingamangaraja No.172
+2.74995	98.31440	64	Other places	Sidikalang Pers Club	Jalan Jenderal Sudirman 81
+2.74999	98.30229	5	Church	GKPS Sidikalang	Jl. Syariah
+2.74999	98.31673	13	Government office	KPU Kabupaten Dairi	Jalan Palapa 5
+2.75000	98.31669	11	Hotel	Gurutuha, Kabanjulu	Jalan Ahmad Yani 116
+2.75000	98.31669	12	Travel	Lau Kinapan Nauli	LAU KINAPAN
+2.75000	98.31669	15	Hotel	Eva pebrina brilink	Barisan mesin\n
+2.75000	98.31669	23	Shop	BEE Mobile	Sigalingging, Parbuluan IV, Kec. Parbuluan, Sidikalang Kab
+2.75000	98.31669	25	Travel	Tanjung Beringin Kec Sumbul Kab Dairi Prov Sumatera Utara	Dusun I Desa Tanjung Beringin, Kec Sumbul
+2.75000	98.31669	26	Hotel	Sukanalu76	sukanalu123
+2.75000	98.31669	28	School	Akademi Pariwisata Taman Harapan Medan Cabang Dairi	Rsud Sidikalang, Jalan Rumah Sakit Umum 19
+2.75000	98.31669	31	Other places	BNKP Jemaat Persiapan Moria Sidikalang	Jln. BNKP Moria Sidikalang
+2.75000	98.31669	31	Other places	SMK Negeri 1 Parbuluan	Sidikalang
+2.75000	98.31669	32	Government office	Tigalingga	Dairi
+2.75000	98.31669	38	Other places	Smp Advent lumban gambiri	jln.Lumban gambiri
+2.75000	98.31669	4	Church	Gereja Beth-el Tabernakel Kristus Alfa Omega Sidikalang	Jl. Bunturaja No. 111 Desa Kabanjulu, Gurutuha
+2.75000	98.31669	44	Other places	STAR Computer Sidikalang	Jl. Ahmad Yani
+2.75000	98.31669	49	Other places	Margaretas Kasih Bangsa	Barisan Siming
+2.75000	98.31669	50	Beauty and barber	Yesi Saloon	Jalan Kemenyan 10
+2.75000	98.31669	53	Other places	Agen Utsukushhii SOP 100+ Sop Subarashi Kabanjahe Tanah Karo 0852 7755	Sibolga Sidikalang
+2.75000	98.31669	7	Restaurant	Parongil shop	jalan lintas parongil-pardomuan
+2.75000	98.31669	8	Government office	Desa Janji, Kec. Sinehi, Kab. Dairi, Sumatera Utara	Desa Janji
+2.75001	98.30507	16	Shop	Tobing Ulos	Jalan Dairi 43
+2.75015	98.30314	34	Cafe	Kedai Bekumpul	Dairi
+2.75019	98.31017	14	Hotel	Kalang Losmen	JL. Gereja 15, Kota Sidikalang, Sidikalang, 22211
+2.75019	98.31023	28	Travel	Semangat Ponsel	Jalan Gereja 24E
+2.75027	98.31176	5	Hotel	Hotel O Sidikalang Near KEJAKSAAN NEGERI DAIRI	JL. Sisingamangaraja, No. 130, 22211, Kota Sidikalang, Kec
+2.75032	98.30545	7	Restaurant	Dapur Natabo	Jl. Batu Kapur No.93
+2.75032	98.31676	23	Shop	Tama Florist	jl.sm raja no 90
+2.75033	98.31239	15	Government office	Kantor Camat Sidikalang	Jl. Merdeka No.02
+2.75033	98.31668	47	Other places	Disparbudpora DAIRI	Jalan Ahmad Yani 115
+2.75038	98.31137	26	Cafe	SM 145 Kedai Kopi & Resto	Jl. Sisingamangaraja
+2.75043	98.31354	44	Other places	Kolam Renang Tirta Yudha Karina	Jl. Sisingamangaraja No.8
+2.75043	98.31540	27	Shop	Sheesy Plastik Sidikalang	Jalan Kopi Sidikalang
+2.75044	98.31061	40	Church	Gereja Pentakosta di Indonesia	Jalan Gereja 9
+2.75044	98.31223	43	Other places	Notaris/PPAT Ivan Stevanus Situmorang	Dairi
+2.75045	98.31249	18	Government office	Dinas Lingkungan Hidup Kabupaten Dairi	Jalan Merdeka 4
+2.75046	98.31152	7	Shop	Java Cell	Jl. Sisingamangaraja
+2.75047	98.31125	31	Other places	Tohang JAYA Computer	Jalan Sisingamangaraja 151
+2.75050	98.31119	4	Car and motorbike	Eka Rajawali Andalas	PT Eka Rajawali Andalas, Jl. Sisingamangaraja No.155
+2.75058	98.30324	24	Church	Gereja Kristus Tabernakel	Jalan Hasoman
+2.75058	98.31236	73	Other places	Gratias Agodeo Spa	Jl. Sulang Silima No.49
+2.75060	98.30857	-18	Indomaret	Indomaret	Jalan Sisingamangaraja 172
+2.75060	98.31116	1	Restaurant	Poda Coffee and Chocolate	Depan hotel, Jl. Sisingamangaraja
+2.75064	98.30424	15	Restaurant	Dé Seré-Sira	Jalan Tapanuli (Delivery)
+2.75074	98.30978	66	Beauty and barber	Salon Massa Jilena	Jl. Gereja No.23
+2.75078	98.31628	40	Clinic	Tukang Gigi Tumanggor	ASMIL, Jl. Sudirman No.8
+2.75084	98.31093	36	Restaurant	Rumah Makan Bunda	Jl. Sisingamangaraja No.175
+2.75087	98.30310	40	Other places	Ud.bakti JAYA	Jalan Hasoman 38
+2.75087	98.31284	52	Other places	UPT Pemadam Kebakaran Kabupaten Dairi	Jalan Merdeka
+2.75099	98.31078	22	Restaurant	Teras ss	Jalan S M Raja 143
+2.75099	98.31078	28	Restaurant	Teras bakso	Jl. Sisingamangaraja No.181
+2.75106	98.31151	44	Other places	Partai Golongan Karya	Jalan Kapt Sihar Hutauruk 3
+2.75108	98.31180	6	School	SD Teladan	Jl. Kapten Sihar Hutauruk No.4
+2.75110	98.31139	9	Government office	Gednas Kab Dairi	Dairi
+2.75112	98.31295	59	Other places	Kreativindo	Jalan Merdeka / RSUD Lama nomor Pasar lama
+2.75112	98.31316	5	Cafe	Bubuk Kopi Zest	Jalan Merdeka 1
+2.75114	98.31153	15	Cafe	Linggom Coffee	Jl. Kapten Sihar Hutauruk
+2.75114	98.31179	46	Other places	PT Telkom Sidikalang	Dairi
+2.75115	98.31288	11	Cafe	Kopi Drip	Jl. Merdeka Pasar lama No.4
+2.75117	98.31056	14	Shop	Sriwijaya Exclusive Textile-Toko Bakal Kain Baju, Celana, Jas, Gaun, B	Jl. Sisingamangaraja No.191
+2.75117	98.31148	32	Other places	Gedung Nasional 'Djauli Manik' - Sidikalang	PT Telkom Sidikalang, Jalan Sisingamangaraja 130
+2.75125	98.30679	66	Beauty and barber	Evi Saloon	Jl. Batu Kapur Jl. Dalihan Natolu No.21
+2.75129	98.31052	34	Restaurant	Warung Barokah	Jl. Sisingamangaraja No.195
+2.75130	98.31083	33	Hotel	Cendrawasih 2	Jl. Sisingamangaraja No.180
+2.75131	98.30788	44	Other places	Sekretariat STB 88 SDK	Jl. Saroha No.08
+2.75131	98.31051	31	Other places	gerobak ijo	Jl. Sisingamangaraja
+2.75131	98.31099	41	Other places	Gedung Jauli Manik GedNas	Dairi
+2.75133	98.30929	43	Shop	Farida Toko	Jalan Nusantara 27
+2.75142	98.30907	0	Hotel	Hotel Angkasa Raya Sidikalang	Jalan Nusantara 5
+2.75145	98.31061	56	Other places	Binahar Hutapea	Jl. Sisingamangaraja No.188
+2.75148	98.30914	3	Restaurant	Quality Fried Chicken	Jl. Nusantara No.5a
+2.75148	98.30917	1	Hotel	Angkasa Raya Hotel	Jl. Nusantara No.5
+2.75149	98.30694	20	Hotel	Berampu Homestay	jalan sagala no 004
+2.75153	98.31033	60	Other places	CV Nathan	Jl. Sisingamangaraja No.209
+2.75155	98.30312	48	Other places	Bakso Jawara	Jalan Persada 15
+2.75155	98.31065	12	Shop	Toko Kain L. Angkat / Jne Express-Sidikalang	Jalan Sisingamangaraja 190
+2.75156	98.30975	57	Other places	FIFGROUP - Kepas	Jl. Kepas No.21
+2.75160	98.30908	31	Restaurant	Mie Pangsit Tapanuli	Jl. Nusantara No.9
+2.75163	98.31189	37	School	SD Negeri 030280 Sidikalang	Dairi
+2.75164	98.30626	17	Church	HKI Sidikalang Kota	Jl. Sitellu Nempu
+2.75166	98.31283	14	Government office	Kecamatan Sidikalang-Kabupaten Dairi	Jalan Merdeka 1
+2.75171	98.30967	33	Other places	Kantor Bpjs Sidikalang	Jl. SM. Raja
+2.75178	98.30916	15	Government office	Sidikalang, Kabupaten Dairi	Dairi
+2.75179	98.30983	2	Restaurant	Lestari Bakeri Cake and Shop	Jalan Ujung No.11
+2.75186	98.30656	12	Travel	Stasiun Sitra Sidikalang	Jln. Pakpak
+2.75190	98.30662	29	Shop	Nada Ponsel	Dairi
+2.75190	98.30757	51	Beauty and barber	Mei Saloon	Dairi
+2.75194	98.30564	49	Car and motorbike	Tipang Auto Service	Dairi
+2.75195	98.30702	35	Beauty and barber	MUA Aurel Salon	Jl. Pakpak
+2.75195	98.31026	21	Cafe	OGUT_net	Jalan Sisingamangaraja 212
+2.75196	98.38376	15	Church	Jumaramba City	Sidikalang
+2.75199	98.30572	5	Cafe	Satu Nusa CORNER	Jalan Sitelunempu No. 117 Sidikalang, Jl. Pakpak No.117
+2.75202	98.30560	24	Shop	Toko Gunung Kawi	Jalan Nempu Sitelu 14
+2.75202	98.30766	22	Cafe	Kedai Kopi Naro	Jl. Sitellu Nempu No.49
+2.75205	98.30437	26	Bank	Sinar Tama Sejahtera	Dairi
+2.75206	98.30492	-19	Gas station	Pertamina Gas Station	Jl. Pakpak No.179
+2.75206	98.30510	-1	Gas station	SPBU Naibaho	Jl. Sitellu Nempu No.153-155
+2.75206	98.31007	43	Shop	Toko Monora	Jl. Sisingamangaraja No.212
+2.75209	98.30983	31	Shop	Elya Fashion Store	Jl. Sisingamangaraja No.233
+2.75212	98.30306	7	Minimarket	Toko Obat Nasional Baru	Jl. Persada No.1
+2.75212	98.30399	38	Pharmacy	Apotek Sehat	Jl. Pakpak No.189
+2.75213	98.30339	39	Other places	Toko Kelontong ROMASI	Jalan Persada 5
+2.75213	98.30422	64	Beauty and barber	Enjela Salon	Jl. Pakpak No.177
+2.75215	98.30523	23	Hospital	Rumah Sakit Umum Dairi	Rumah Sakit Umum, Jalan
+2.75215	98.30540	6	Restaurant	CV Smart	Jl. Pakpak No.153
+2.75216	98.30446	39	Other places	Stasiun Bintang Utara Sidikalang	Jalan Pakpak
+2.75216	98.30509	71	Beauty and barber	Salon kecantikan	Kl. Sitelu, Jl. Pakpak
+2.75217	98.30980	7	Shop	Sigiro Ponsel	Jl. Sisingamangaraja
+2.75218	98.30782	63	Other places	Toko Buku Oxford	Jl. Sitellu Nempu
+2.75223	98.31004	45	Restaurant	Rm Stang Malam	Jl. Sisingamangaraja No.222
+2.75225	98.30685	16	Church	Gereja HKI	Jalan Sitelunempu 103
+2.75226	98.30184	16	Hospital	Klinik Agribisnis SUKSES TANI	Jalan Persada 55
+2.75226	98.30403	24	Hospital	Puskesmas Pembantu Sidikalang	Dairi
+2.75230	98.31097	21	Mosque	Masjid Lama Sidikalang	Jl. Sudirman Jl. Mesjid No.1
+2.75234	98.30647	41	Other places	P.O Datra Sidikalang	Jalan Merdeka Sidikalang
+2.75234	98.31651	30	Other places	Paud Smart Kids	Jl. Kantor Camat/tower No. 61, Desa Gunung Sitember, Kecamat
+2.75238	98.30863	53	Other places	Karya Foto	Jl. Nusantara
+2.75238	98.31378	22	Cafe	Kopi Sidikalang (Kopi Tanpak Sidikalang)	Jl. Sudirman No.71
+2.75240	98.30808	50	Other places	Kantor TDC Dairi	Jl. Sitellu Nempu No.10
+2.75242	98.30379	33	Shop	Eddy Cellular	Jl. Trikora No.99
+2.75242	98.30846	35	Restaurant	Kembar Kuliner	Jl. Sitellu Nempu No.23
+2.75245	98.30828	34	Restaurant	Chinese Food Bukti	Jl. Sitellu Nempu
+2.75248	98.30907	14	Restaurant	Bakso Lava Khas Malang Uwo77	Jalan Pegagan 7
+2.75248	98.30920	39	Other places	46 Digital Printing	Jalan Pegagan 7
+2.75249	98.30814	5	Shop	Optik Karunia	Jl. Sitellu Nempu No.40
+2.75249	98.30948	35	Clinic	Pratek Dokter Gigi Drg. J.S. Meliala	Jl. Sisingamangaraja No.253
+2.75254	98.30381	29	Shop	Nagasport Collection	Jl. Trikora No.91
+2.75260	98.30167	22	Cafe	Sidikalang Coffee	Jalan Persada 55
+2.75260	98.30851	6	Restaurant	RM Sehat	Jl. Pakpak
+2.75263	98.30832	17	Hotel	Kota Dingin Sidikalang	Dairi
+2.75263	98.30942	18	Restaurant	Rumah Makan Batu Sangkar	Jl. Sisingamangaraja No.263
+2.75263	98.30961	43	Hotel	Sigarua Penginapan	Jl. Sisingamangaraja No.250
+2.75267	98.31016	4	School	SMP Bukit Cahaya	JL. Makmur No.10 Blok Z
+2.75268	98.30846	35	Restaurant	Rumah Makan Sehat	Jl. Sitellu Nempu No.30
+2.75271	98.30116	44	Other places	Smas Santo Petrus Sidikalang	Jalan Ahmad Yani 116
+2.75274	98.30605	4	Church	Gereja Katolik St. Maria Pertolongan Orang Kristen	Jl. Merga Silima No.1
+2.75279	98.30633	5	Shop	Semangat ponsel	Jl. Merga Silima
+2.75279	98.31335	68	Beauty and barber	Lyf's Beauty Salon	Jl. Sudirman
+2.75280	98.30947	21	Bank	Bank Rakyat Indonesia	Jalan Sisingamangaraja 128
+2.75280	98.30947	25	Bank	Bank BRI Unit Sisingamangaraja Sidikalang	Jl. Sisingamangaraja No.256
+2.75281	98.30720	26	Restaurant	Didon Cake And Bakery	Jl. Sulang Silima No.55
+2.75281	98.30724	10	Church	Gereja Gkpi Sidikalang Kota	Jl.putri lopian
+2.75281	98.31287	9	Restaurant	PasarLama Sdk	Dairi
+2.75282	98.30154	25	Government office	Pusdalops PB BPBD Kab.Dairi	Jalan Persada 206
+2.75282	98.30924	4	Restaurant	Asia Baru 2	Jl. Sisingamangaraja No.271
+2.75282	98.31014	65	Other places	Amarta Karya	JL. Lae Pondom
+2.75283	98.31001	44	Shop	Arkonin. PT	JL. Lao Pondom
+2.75285	98.30733	30	Shop	UD. Chandra Shoes	Jl. Sulang Silima No.53
+2.75288	98.30811	52	Other places	N'MIA Clean	Jl. Damar
+2.75288	98.30922	7	Government office	Kantor Bank Mandiri Sidikalang	Dairi
+2.75288	98.30933	39	Other places	Kantor Dewan Perwakilan Rakyat Daerah (DPRD) Kabupaten Dairi	J Ahmad Yani
+2.75290	98.30384	30	Shop	Ud. Regar Mas	Jl. Boang
+2.75290	98.30934	41	Government office	Sekretariat DPRD Kabupaten Dairi	Jalan Sisingamangaraja 264
+2.75294	98.30934	9	Shop	Toko Bangunan Semangat	Jl. Sisingamangaraja No.268
+2.75295	98.30373	33	Other places	Kingstel Ponsel	Jalan Trikora 80
+2.75295	98.30946	13	Restaurant	Rumah Makan Sehati Chinese Food	Rumah makan sehati, Jl. Sisingamangaraja No.262
+2.75296	98.30386	5	Shop	Nusantara ponsel	Jl. Trikora No.71
+2.75297	98.30945	2	Government office	Dinas PUTR Dairi	Jalan Sisingamangaraja 100
+2.75297	98.31023	30	School	SDN 030288 Sidikalang	Jl. Runding No.2
+2.75298	98.30882	37	Shop	Toko Semarak	Jl. Sitellu Nempu
+2.75299	98.30792	3	Shop	Matahari Elektronik	Jl. Damar
+2.75300	98.30785	20	Clinic	Solo Gigi	Jl. Damar No.19
+2.75300	98.30929	31	Restaurant	Sempurna Baru	Jl. Sisingamangaraja No.270-282
+2.75301	98.30398	57	Beauty and barber	Sriningsih Salon	Jalan Boang Kota Sidikalang Sidikalang
+2.75301	98.30908	15	Restaurant	Rumah Makan Eropa	Jl. Sisingamangaraja No.273
+2.75301	98.30933	31	Church	Gereja Katolik Santo	Jalan Sisingamangaraja Atas 62
+2.75302	98.30672	16	Bank	Bank Sumut	Jl. Nilam
+2.75302	98.30759	38	Shop	Singh Satunusa Sport and Music Corner	Dairi
+2.75303	98.30497	3	Hospital	Klinik St Martina	Jl. Klasen No.1
+2.75303	98.30798	17	Restaurant	Bakso Baso	Jl. Damar
+2.75304	98.30003	35	Car and motorbike	Angkat Motor Service	Jl. Persada No.89
+2.75304	98.30933	9	Restaurant	Bakmie 88	Jl. Sisingamangaraja No.272
+2.75305	98.30933	30	Other places	Percetakan & Fotocopy ADVENTINA	Percetakan & Fotocopy, Jl. Sisingamangaraja No.270
+2.75307	98.30423	7	Shop	Rumah Balmut JO	Jl. Boang No.29
+2.75308	98.30389	22	Shop	Limbong Mulana Com	Jl. Trikora
+2.75309	98.30739	5	Restaurant	Merdeka Food Court	Jl. Nusantara No.47
+2.75310	98.30842	3	Government office	Lia Photo Studio	Jalan Kapur Barus
+2.75312	98.30625	10	School	SMP Santo Paulus	Jl. Merga Silima No.18
+2.75312	98.30887	37	Other places	Mini GraPARI	Jl. Sisingamangaraja No.281
+2.75313	98.30389	2	Shop	Girik Ponsel	Jl. Trikora
+2.75315	98.30779	38	Shop	Alvaro Merdeka Tobing	Dairi
+2.75316	98.30921	4	Shop	Toko Cempaka	Toko Cempaka, Jl SM Raja No.280
+2.75319	98.30907	11	Shop	sidikalang_poda_agro	Dairi
+2.75319	98.30907	14	School	Yayasan PGTK Karina Sumbul Pegagan	Jalan Sisingamangaraja 33
+2.75319	98.30907	69	Other places	Adelia Shopping Sidikalang	Jalan Sisingamangaraja 325
+2.75320	98.30722	4	Shop	Bintang terang electronic	Jalan Kopi 9
+2.75320	98.30891	42	Cafe	Kopi Tiam	Jl. Sisingamangaraja No.281
+2.75321	98.30503	4	School	TK Santa Maria	Jl. Klasen No.1
+2.75322	98.30789	7	Shop	Buku Paman Gober	Jl. Damar
+2.75328	98.30544	47	Other places	SD Santo Yosef Sidikalang	Jl. Merga Silima No.6
+2.75329	98.31128	41	Other places	PT. PLN (Persero) Rayon Sidikalang	jl.sudirman
+2.75330	98.30795	45	Other places	Kalsim	Kalsim
+2.75333	98.30446	27	Shop	Dani Ponsel	Jl. Boang No.73
+2.75335	98.38603	7	School	Paud Alvin Jumaramba	Tigabaru Road, No. 101 Jumaramba
+2.75336	98.31146	28	Restaurant	Pondok Santai Ayam Pinadar	Dairi
+2.75337	98.30795	3	Restaurant	Resep Makcik	Jl. Sulang Silima No.15
+2.75339	98.30397	12	Shop	Sidikalang Ponsel	Jl. Trikora No.31
+2.75340	98.30456	17	Government office	Pasar Induk Sidikalang Kab.Dairi	Dairi
+2.75341	98.30706	39	Shop	Toko Emas Satria	Jl. Kopi No.23
+2.75342	98.30775	43	Other places	Notaris/PPAT Ivan Stevanus Situmorang	Dairi
+2.75343	98.30875	70	Car and motorbike	AHASS Elektra Servis	Dairi
+2.75344	98.30444	6	Pharmacy	Apotek Nalambok	Jl. Boang No.44
+2.75350	98.30392	39	Shop	Toko bangunan hitado	Jl. Trikora No.54
+2.75352	98.30785	50	Other places	Karya Colour Photo Studio	Jl. Tembakau
+2.75352	98.30863	7	Cafe	Cahaya Melati Cake and Resto	Jl. Sisingamangaraja No.287
+2.75353	98.30815	5	Restaurant	R.M Anda	Jl. Sulang Silima No.7
+2.75357	98.30650	42	Other places	Puncak Bukit Toba	Dairi
+2.75357	98.30708	47	Shop	Nita Collection'S	Jl. Kopi No.8
+2.75357	98.30865	35	Other places	Pratami lab	Jl. Sisingamangaraja No.289
+2.75358	98.30809	48	Car and motorbike	Logam Servis	Jalan Merdeka
+2.75358	98.30882	23	Restaurant	Rm. Khas Batak Hasiholanta	Jl. Sisingamangaraja No.308
+2.75361	98.30650	4	Shop	Toko Sharon Mode	Jl. Merga Silima
+2.75367	98.30733	20	Restaurant	Warung Bakso Tembak	Sidikalang City Sidikalang
+2.75368	98.30560	2	Shop	Massa Ria	Jl. Niaga No.19
+2.75370	98.30874	39	Other places	Manunggal Village	SM Raja Belakang
+2.75372	98.30777	21	Restaurant	Sub Stokis Tiens	Jl. Tembakau No.10
+2.75372	98.30869	43	Other places	Loket Stasiun PAS Sidikalang	Dairi
+2.75374	98.30849	70	Other places	PT Dairi Harmoni Properti	Jl. Sisingamangaraja
+2.75375	98.30673	48	Shop	Toko Mas D.Tarigan.G	Jl. Kopi No.39
+2.75378	98.30748	41	Other places	Alloicoffeehomestaykalsim	Kalsim Kekelengen
+2.75378	98.30865	12	Travel	PT. PAS Transportasi Sidikalang	Jl. Sisingamangaraja No.310
+2.75380	98.30858	33	Park	Taman Wisata Iman Dairi - Sitinjo	Jalan Sidikalang - Dairi
+2.75380	98.30863	45	Other places	Notaris	Jl. Sisingamangaraja
+2.75381	98.30482	27	School	TK HKBP 2 Sidikalang	Dairi
+2.75381	98.30780	39	Other places	Dr. Nico	Jl. Tembakau No.14
+2.75383	98.30862	7	Restaurant	RM khas Batak Etadai	Jl. Sisingamangaraja No.322
+2.75385	98.30766	24	Restaurant	Warung Bakso Mas Kino	Jl. Tembakau
+2.75388	98.30542	16	Church	Gereja HKBP 2 Sidikalang Kota Distrik VI Dairi	Dairi
+2.75389	98.30773	18	Shop	Golantronik Ponsel	Jl. Tembakau No.24
+2.75394	98.30762	19	Shop	Toko Hafifah Sidikalang	Jalan Tembakau 20
+2.75398	98.30651	16	Restaurant	Gerpas Sidikalang	Jl. Mergasilima
+2.75402	98.30422	9	Shop	Nalambok Family Baby Shop	Jl.Niaga No.53
+2.75402	98.30836	17	Hotel	Jln.SM.Raja Sidikalang	Dairi
+2.75403	98.30810	46	Restaurant	Siang Malam	Jl. Sisingamangaraja No.313
+2.75405	98.30444	18	Cafe	Kafe Agajo	Jl. Merdeka
+2.75405	98.30836	69	Car and motorbike	Dainang Motor	Jl. Pakpak No.108
+2.75406	98.30655	32	Shop	UD Manik	Jl. Merga Silima
+2.75406	98.30807	5	Cafe	RC The Coffee Break	Jl. Sisingamangaraja No.315
+2.75407	98.30804	6	Pharmacy	Apotek Maha Farma	Jl. Sisingamangaraja No.315
+2.75413	98.30492	26	Government office	Pajak silaban	Dairi
+2.75414	98.30598	9	Shop	Elyzabeth Kids Shop	pusat pasar sidikalang
+2.75420	98.30553	13	Shop	Pusat Pasar Sidikalang	Jl. Pekan
+2.75420	98.30702	50	Beauty and barber	Yesi Saloon	Jalan Kemenyan 10
+2.75422	98.30751	18	Cafe	Kafe Agajo	Jl. Merdeka
+2.75424	98.30635	15	Shop	Steven Baby Kids	Jalan Nilam Kota Sidikalang Sidikalang
+2.75424	98.30637	47	Other places	Pasar sidikalang	Pasar
+2.75426	98.30616	17	Shop	Tobing Ulos	Jalan Dairi 43
+2.75427	98.30318	67	Other places	Petani Milenial	Dusun 3 Jl. Perluasan
+2.75427	98.30696	15	Restaurant	Bakso Mas Mul	jln.Tembakau
+2.75446	98.30654	41	Other places	Tukang Emas Binto Pusat Pasar Sidikalang Lantai 1 Blok A No 19 Sidikal	Rsud Sidikalang, Jalan Rumah Sakit Umum 19
+2.75452	98.30415	2	Bank	Bank BRI Unit Terminal Sidikalang	Jl. Trikora No.146
+2.75469	98.30796	4	Cafe	Wedang Coffee	Jl. Sisingamangaraja No.362
+2.75470	98.30166	25	Church	GPdI Penabur	Jl. Perluasan No.177
+2.75484	98.30759	41	Clinic	Praktek dr. Thomas Silaban, Sp.A	APOTIK ZEN FARMA, Jl Sisingamangaraja Bawah No.351, Jl. Sisi
+2.75489	98.30763	20	Clinic	dr. Akhmad Tarmizi Rangkuti	Jl. Sisingamangaraja No.351
+2.75493	98.31254	49	Other places	cv.sianturi teknik	Jalan Lingga 26
+2.75494	98.30424	35	Shop	Cinta Baby Kids	Jl. Trikora No.138
+2.75497	98.30656	35	Shop	Evi Fashion	Dairi
+2.75500	98.30200	43	Beauty and barber	Sindy Salon Sidikalang	Jl. Perluasan
+2.75503	98.33913	29	Church	HKI Pancuran	Dairi
+2.75505	98.30659	33	Beauty and barber	Rolasta Saloon	Jln DAIRI No.21
+2.75508	98.30432	14	Shop	Silvy busana	Pusat pasar kota sidikalang. Lt 2, 11
+2.75508	98.30759	29	Shop	Rumah Mode Tabitha	Jl.Sisingamangaraja no 369 Sidikalang dairi. Kabupaten Dairi
+2.75514	98.30714	8	Restaurant	Rm Baringin Partukkoan Ii	Jl. Tembakau No.80
+2.75521	98.30779	26	Health	Praktek SPESIALIS PENYAKIT DALAM SIDIKALANG	Jl. Sisingamangaraja No.380
+2.75535	98.30438	36	Shop	Tio Ponsel	City
+2.75537	98.30438	52	Other places	Naposo Terminal Sidikalang -NTS	Terminal sidikalang
+2.75537	98.30675	27	Shop	girsang Ps	Jl. Merga Silima
+2.75541	98.30439	8	Shop	Luhut Maida Ponsel	City
+2.75543	98.30351	17	Church	Kompleks HKBP Resort Sidikalang II	Jl. Damai No.51
+2.75547	98.30351	41	Other places	HKBP Sidikalang Dua Jln Damai Sidikalang	Dairi
+2.75551	98.30437	11	Shop	UD Surbakti	Jl. Trikora No.125 B
+2.75561	98.30772	58	Beauty and barber	Rouly salon	Jl. Sisingamangaraja bawah No.381
+2.75565	98.30765	4	Restaurant	Rumah Makan Elekta	Jl. Sisingamangaraja No.398
+2.75578	98.30492	69	Car and motorbike	Kaloko Motor	Jalan Trikora 96
+2.75592	98.30460	42	Other places	Anugrah sound	Jalan Trikora 96
+2.75613	98.30460	11	Pharmacy	Apotek Berkat	Jl. Trikora No.97
+2.75654	98.30606	22	Government office	Pemakaman	Dairi
+2.75685	98.30643	6	Church	GKPI Sidikalang	Jl. Sakti No.1
+2.75690	98.30639	5	Hospital	RSU Daerah Sidikalang	Jalan Sakti 5
+2.75691	98.30639	35	Hotel	Wisma Kasih	Jl. Sakti No.5
+2.75712	98.30640	38	Church	Rumah Pendeta	Jl. Sakti No.1
+2.75732	98.30484	26	Car and motorbike	Tipang Jaya Motor	Jl. Trikora
+2.75743	98.30505	6	Church	GPDI Pondok Daud	Jl. Trikora No.16
+2.75749	98.33880	24	Church	GKPI Pancuran	Jl Pandu Pancuran No.Kel
+2.75774	98.30659	40	Shop	Berdikari Toko	Jalan Sisingamangaraja 246
+2.75833	98.30619	28	Other places	Man Sidikalang	Jalan Sisingamangaraja 473
+2.75838	98.30422	9	Shop	Tb Borsak M	Jl. Lestari No.25
+2.75992	98.31210	13	Mosque	Masjid Jami Besar Bintang	Gg. Sejahtera
+2.76007	98.30375	12	Cafe	Sodip Coffee	Pegagan Julu X Sumbul Kabupaten Dairi, Sumatera Utara 22283
+2.76012	98.30388	23	Restaurant	Mie Gomak Yan	Kalang Baru
+2.76100	98.32200	39	Other places	Bintang Mersada	Dairi
+2.76116	98.30566	21	Shop	Florist dairi, sidikalang	Jln batukapur Sumatera utara, kab dairi
+2.76207	98.30584	48	Other places	bank mandiri sidikalang	Jalan Tigalingga KM 2 Sidikalang
+2.76207	98.30584	50	Other places	Toko Kevin Maju Elektronik/serba ada	Jalan lingga/gotong royong
+2.76224	98.30549	42	Car and motorbike	Km7 Service & Spare Parts	Jl. tiga lingga, km 7, sidikalang, kab dairi
+2.76224	98.30549	46	Other places	Agro Nasa Dairi	Tigalingga Dairi
+2.76224	98.30549	52	Car and motorbike	Bengkel parna motor.2610	jln lintas tigalingga pardomuan
+2.76421	98.38919	4	School	Yayasan Pendidikan Bukit Cahaya Huta Manik	Jl. Tigabaru No.48
+2.76461	98.38912	29	Other places	SMP - SMA Swasta Bukit Cahaya Hutamanik Sumbul	Jalan Tiga Baru 48
+2.76569	98.33963	8	Government office	Disperindagkopukm Kabupaten Dairi	Jl. Pandu Kel. Bintang Hulu Kec. Sidikalang Kab. Dairi
+2.76718	98.30393	65	Other places	MDA Sikerbo Julu	Dairi
+2.76808	98.36639	26	Church	Gereja Katolik Santa Maria Jumalubang	Dairi
+2.76932	98.37042	31	School	SD Negeri 030337 Batangari	Unnamed Road
+2.77000	98.33500	41	Other places	Bintang, Sidikalang, Dairi	
+2.77080	98.30112	42	Other places	UP.FM Dairi Lau pakpak	Desa lau pakpak
+2.77080	98.30112	49	Other places	LAPO TUAK AC Marluga	Laukinapan, Sidikalang, Sumatera Utara, Indonesia
+2.77550	98.32113	67	Other places	Bella Fotocopy and Cell	Lae Pinang
+2.77680	98.31944	43	Other places	Perumahan San Jose Bintang	Pasar Lama, Desa Bintang, Huta Rih
+2.77738	98.36369	28	Church	HKBP Batangari	Dairi
+2.77966	98.31651	42	Other places	Madu Deak Bee Farm	Lae pinang
+2.78230	98.36850	16	Church	Gereja HKI Sindula	Sumbul
+2.79436	98.37751	15	Cafe	Sodip Coffee	Pegagan Julu X Sumbul Kabupaten Dairi, Sumatera Utara 22283
